@@ -2,7 +2,7 @@
 // Added 2026-12-25. No maker outreach — independent PromptQuorum entry; no founder badge. Not installed or tested.
 // Facts verified 2026-12-25 against: bankmcp.dk (home, security, questions, banks), github.com/noskillish/bankmcp (README, LICENSE,
 // SECURITY.md, package.json, scripts/local-chat.ts, releases, commits, issues) and the npm registry entry for `bankmcp`.
-// Last upstream update: 2026-12-02 (release v0.1.16 and commits of that day) -> NOT stale.
+// Last upstream update: 2026-12-29 (release v0.1.17) -> NOT stale.
 // HQ: not stated anywhere read (no maker privacy policy or impressum; /privacy and /terms on bankmcp.dk are 404; the .dk domain is not
 // used as evidence) -> no flag.
 // platforms: Node 24+ package and Claude Desktop bundle (README names a MacBook Air and the changelog names Windows) plus linux/amd64 and
@@ -46,11 +46,11 @@ export const app: ToolRecord = {
     ko: '직접 호스팅하는 읽기 전용 MCP 서버. AI 어시스턴트나 로컬 Ollama 모델이 Enable Banking으로 유럽 은행 계좌를 조회',
   },
   reviewSlug: 'bankmcp-review',
-  pqReview: { date: '2026-12-25', version: '0.1.16', versionSourceUrl: 'https://github.com/noskillish/bankmcp/releases' },
+  pqReview: { date: '2027-01-01', version: '0.1.17', versionSourceUrl: 'https://github.com/noskillish/bankmcp/releases' },
   verdict: 'Best for people with European bank accounts who already run an MCP client and can manage a small server or a Node package; read-only and open source, but every bank request passes Enable Banking and the maker calls local-model use experimental.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { mcp: true, ollama: true, cliTool: true, dockerDeploy: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-02',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/noskillish/bankmcp/releases',
 }

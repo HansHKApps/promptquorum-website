@@ -6,7 +6,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -15,16 +15,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "originalSource": "https://www.zoocode.dev/",
     "nugget": {
-      "angle": "telemetry is on by default in the latest release",
-      "fact": "The privacy file shipped with v3.104.1 says telemetry is on by default. A change making it opt-in was merged on 24 December 2026, after that release.",
-      "sourceUrl": "https://github.com/Zoo-Code-Org/Zoo-Code/blob/v3.104.1/PRIVACY.md",
-      "readDate": "2026-12-25"
+      "angle": "optional Destructive Command Guard",
+      "fact": "When the optional Destructive Command Guard is enabled, commands it allows run automatically and blocked commands require approval, according to the v3.104.1 settings text.",
+      "sourceUrl": "https://github.com/Zoo-Code-Org/Zoo-Code/blob/v3.104.1/webview-ui/src/i18n/locales/en/settings.json",
+      "readDate": "2027-01-01"
     },
-    "title": "Zoo Code Review: Telemetry Is On by Default in v3.104.1",
-    "seoTitle": "Zoo Code Review: Telemetry On by Default in v3.104.1",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) is an Apache-2.0 coding agent extension for VS Code and JetBrains that continues the Roo Code project, according to its maintainers. It can use local models through Ollama or LM Studio, or cloud providers. Check the telemetry setting before you start, because the latest release read here sends usage data unless you decline. This review rests on the website, repository and documentation; PromptQuorum has not installed or tested Zoo Code.",
-    "metaDescription": "Zoo Code is a free Apache-2.0 VS Code agent that continues Roo Code. Telemetry is on by default in v3.104.1. Local models, auto-approve and price checked.",
-    "twitterDescription": "Zoo Code review: open-source successor to Roo Code. Telemetry is on by default in v3.104.1. Sources read, not tested.",
+    "title": "Zoo Code Review: Roo Code Successor With a Command Guard",
+    "seoTitle": "Zoo Code Review: Roo Code Successor With a Command Guard",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) is an Apache-2.0 coding agent extension for VS Code and JetBrains that continues the Roo Code project, according to its maintainers. It can use local models through Ollama or LM Studio, or cloud providers. Check the telemetry setting before you start, because the latest release read here sends usage data unless you decline.",
+    "metaDescription": "Zoo Code review: free Apache-2.0 agent continuing Roo Code, with an optional command guard, Ollama and LM Studio support, setup steps and privacy notes.",
+    "twitterDescription": "Zoo Code review: the Roo Code successor with an optional command guard and local models. Setup, limits and telemetry.",
     "audience": "VS Code and JetBrains users, including former Roo Code users, who need the data, local-model and cost facts first.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -39,11 +39,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code is a free, open-source coding agent for VS Code and JetBrains that works with local models or cloud providers.** In the latest release, v3.104.1, telemetry is on unless you turn it off, according to the privacy file of that release; a change to opt-in was merged afterwards.",
+    "leadAnswerBlock": "**Zoo Code, which its maintainers say continues Roo Code, offers an optional Destructive Command Guard: commands it allows run automatically, and blocked ones wait for your approval.** It is a free, open-source coding agent for VS Code and JetBrains with local or cloud models. Telemetry is on in v3.104.1 unless you decline; see Before You Install.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Zoo Code use a local model?",
-        "answer": "Yes, according to its documentation: it supports Ollama and LM Studio as local model providers, and it can work offline with them once the model is downloaded.",
+        "answer": "Yes, and it adds an optional command guard: according to its documentation, Zoo Code supports Ollama and LM Studio, works offline with them once the model is downloaded, and can run allowed commands automatically while blocked ones wait for approval.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace and .vsix files.",
           "Latest release read: v3.104.1, published on 21 December 2026.",
@@ -66,6 +66,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Set Up Zoo Code With a Local Model",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -76,6 +84,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Models and Local Use",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -120,8 +136,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Free and Apache-2.0 licensed; operated by Zoo Technologies Inc. in Canada.",
           "Local models with Ollama or LM Studio, or cloud providers with your own key.",
-          "Telemetry is on by default in v3.104.1; opt-in was merged later.",
-          "Auto-approve can run commands without asking; the docs warn about it."
+          "Optional Destructive Command Guard: allowed commands run, blocked ones wait for approval.",
+          "Before you start, set telemetry and auto-approve the way you want them."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Zoo Code. This review rests on the project’s website, repository and documentation."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -178,6 +200,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "The documentation requires VS Code 1.84.0 or later. Hardware needs depend on the local model you run."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up Zoo Code With a Local Model",
+        "content": [
+          "**The steps follow the project’s installation, Ollama and auto-approve docs.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Install the extension",
+            "whyItMatters": "Search for Zoo Code in VS Code 1.84.0 or later, or use Open VSX, JetBrains or a .vsix file."
+          },
+          {
+            "title": "Pick the provider",
+            "whyItMatters": "Open the settings gear, choose ollama or LM Studio as API Provider and enter your model. Ollama’s default address is http://localhost:11434."
+          },
+          {
+            "title": "Set the context window",
+            "whyItMatters": "For Ollama, save a model with a fitting num_ctx; the docs use 32768 as the example."
+          },
+          {
+            "title": "Decide approvals and telemetry",
+            "whyItMatters": "Choose which actions may run without asking, and switch telemetry off if you do not want it."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The extension itself lists no hardware requirement; the local model decides it.**"
+        ],
+        "items": [
+          "The Ollama page says local models need a powerful computer.",
+          "Lowering num_ctx helps against out-of-memory errors on limited hardware, according to the same page."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -254,11 +312,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "content": [
+          "**The README names these everyday tasks.**"
+        ],
+        "items": [
+          "Generate code from a natural-language description or a spec.",
+          "Refactor and debug existing code, or write and update documentation.",
+          "Ask questions about your codebase, using Code, Architect, Ask, Debug or custom modes."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "content": [
+          "**These come from the documentation.**"
+        ],
+        "items": [
+          "Out of memory on the first Ollama request: Ollama may load a larger context than expected on a cold start. Preload the model with `ollama run` or pin num_ctx.",
+          "LM Studio not answering: its local server must be running; for the developer-log error, adjust the context length.",
+          "Allowing `*` as a command prefix: the settings text says to use it with caution."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**With local models and telemetry disabled, the documentation says your code stays on your computer.** We did not inspect network traffic to check this."
+          "**With local models and telemetry disabled, the documentation says your code stays on your computer.**"
         ],
         "items": [
           "The [website privacy policy](https://www.zoocode.dev/legal/privacy) covers the gateway, the browser Cloud Agent and remote control, which store more data than the plain extension.",
@@ -353,18 +435,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code Review: Telemetrie ist in v3.104.1 voreingestellt",
-    "seoTitle": "Zoo Code Review: Telemetrie in v3.104.1 voreingestellt",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) ist eine Coding-Agent-Erweiterung für VS Code und JetBrains unter Apache-2.0, die laut ihren Betreuern das Projekt Roo Code weiterführt. Sie nutzt lokale Modelle über Ollama oder LM Studio oder Cloud-Anbieter. Prüfen Sie vor dem Start die Telemetrie-Einstellung: Die hier gelesene aktuelle Version sendet Nutzungsdaten, solange Sie nicht ablehnen. Grundlage sind Website, Repository und Dokumentation; PromptQuorum hat Zoo Code nicht installiert oder getestet.",
-    "metaDescription": "Zoo Code ist ein freier VS-Code-Agent, der Roo Code fortführt. In v3.104.1 ist Telemetrie voreingestellt. Lokale Modelle, Freigaben und Preis geprüft.",
-    "twitterDescription": "Zoo Code Review: Open-Source-Nachfolger von Roo Code. Telemetrie ist in v3.104.1 voreingestellt. Quellen gelesen, nicht getestet.",
+    "title": "Zoo Code Review: Roo-Code-Nachfolger mit Befehlsschutz",
+    "seoTitle": "Zoo Code Review: Roo-Code-Nachfolger mit Befehlsschutz",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) ist eine Coding-Agent-Erweiterung für VS Code und JetBrains unter Apache-2.0, die laut ihren Betreuern das Projekt Roo Code weiterführt. Sie nutzt lokale Modelle über Ollama oder LM Studio oder Cloud-Anbieter. Prüfen Sie vor dem Start die Telemetrie-Einstellung: Die hier gelesene aktuelle Version sendet Nutzungsdaten, solange Sie nicht ablehnen.",
+    "metaDescription": "Zoo Code Review: freier Apache-2.0-Agent, der Roo Code fortführt, mit optionalem Befehlsschutz, Ollama und LM Studio, Einrichtung und Datenschutz.",
+    "twitterDescription": "Zoo Code Review: der Roo-Code-Nachfolger mit optionalem Befehlsschutz und lokalen Modellen. Einrichtung, Grenzen, Telemetrie.",
     "audience": "Nutzer von VS Code und JetBrains, auch frühere Roo-Code-Nutzer, die zuerst Datenfluss, lokale Modelle und Kosten kennen müssen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -379,11 +461,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code ist ein kostenloser Open-Source-Coding-Agent für VS Code und JetBrains mit lokalen Modellen oder Cloud-Anbietern.** In der aktuellen Version v3.104.1 ist die Telemetrie laut Datenschutzdatei dieser Version eingeschaltet, bis Sie sie abschalten; eine Umstellung auf Zustimmung wurde erst danach eingepflegt.",
+    "leadAnswerBlock": "**Zoo Code führt laut den Betreuern Roo Code fort und bietet optional den Destructive Command Guard: Befehle, die er zulässt, laufen automatisch, blockierte warten auf Ihre Freigabe.** Der kostenlose Open-Source-Agent für VS Code und JetBrains nutzt lokale oder Cloud-Modelle. In v3.104.1 ist die Telemetrie aktiv, solange Sie nicht ablehnen; siehe „Vor der Installation“.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Zoo Code ein lokales Modell nutzen?",
-        "answer": "Ja, laut Dokumentation: Ollama und LM Studio werden als lokale Modellanbieter unterstützt, und nach dem Modell-Download geht es auch offline.",
+        "answer": "Ja, und dazu kommt ein optionaler Befehlsschutz: Laut Dokumentation unterstützt Zoo Code Ollama und LM Studio, arbeitet nach dem Modell-Download auch offline und kann erlaubte Befehle automatisch ausführen, während blockierte auf Freigabe warten.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace und .vsix-Dateien.",
           "Zuletzt gelesene Version: v3.104.1 vom 21. Dezember 2026.",
@@ -406,6 +488,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Zoo Code mit lokalem Modell einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -416,6 +506,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelle und lokale Nutzung",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -460,8 +558,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Kostenlos unter Apache-2.0; betrieben von Zoo Technologies Inc. in Kanada.",
           "Lokale Modelle mit Ollama oder LM Studio oder Cloud-Anbieter mit eigenem Schlüssel.",
-          "In v3.104.1 ist Telemetrie voreingestellt; das Zustimmungsmodell kam später.",
-          "Automatische Freigabe kann Befehle ohne Nachfrage ausführen; die Doku warnt davor."
+          "Optionaler Destructive Command Guard: erlaubte Befehle laufen, blockierte warten auf Freigabe.",
+          "Legen Sie vor dem Start Telemetrie und automatische Freigabe nach Ihren Wünschen fest."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Zoo Code nicht selbst getestet. Diese Rezension stützt sich auf Website, Repository und Dokumentation des Projekts."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -518,6 +622,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Die Dokumentation verlangt VS Code 1.84.0 oder neuer. Die Hardware hängt vom lokalen Modell ab."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Zoo Code mit lokalem Modell einrichten",
+        "content": [
+          "**Die Schritte folgen den Dokumentationsseiten zu Installation, Ollama und automatischer Freigabe.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Erweiterung installieren",
+            "whyItMatters": "Zoo Code in VS Code ab 1.84.0 suchen oder Open VSX, JetBrains oder eine .vsix-Datei nutzen."
+          },
+          {
+            "title": "Anbieter wählen",
+            "whyItMatters": "Im Zahnrad-Menü ollama oder LM Studio als API Provider wählen und das Modell eintragen. Ollama läuft standardmäßig unter http://localhost:11434."
+          },
+          {
+            "title": "Kontextfenster festlegen",
+            "whyItMatters": "Bei Ollama ein Modell mit passendem num_ctx speichern; die Dokumentation nennt 32768 als Beispiel."
+          },
+          {
+            "title": "Freigaben und Telemetrie entscheiden",
+            "whyItMatters": "Festlegen, welche Aktionen ohne Rückfrage laufen dürfen, und die Telemetrie abschalten, wenn Sie sie nicht wollen."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Für die Erweiterung selbst sind keine Hardware-Anforderungen genannt; entscheidend ist das lokale Modell.**"
+        ],
+        "items": [
+          "Laut Ollama-Seite brauchen lokale Modelle einen leistungsstarken Rechner.",
+          "Ein kleineres num_ctx hilft laut derselben Seite gegen Speicherfehler auf schwächerer Hardware."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -594,11 +734,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "content": [
+          "**Das README nennt diese Alltagsaufgaben.**"
+        ],
+        "items": [
+          "Code aus einer Beschreibung oder Spezifikation in normaler Sprache erzeugen.",
+          "Bestehenden Code überarbeiten und debuggen oder Dokumentation schreiben.",
+          "Fragen zur Codebasis stellen, in den Modi Code, Architect, Ask, Debug oder eigenen Modi."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "content": [
+          "**Diese Punkte stammen aus der Dokumentation.**"
+        ],
+        "items": [
+          "Speicherfehler beim ersten Ollama-Aufruf: Beim Kaltstart lädt Ollama eventuell einen größeren Kontext. Das Modell mit `ollama run` vorladen oder num_ctx fest setzen.",
+          "LM Studio antwortet nicht: Der lokale Server muss laufen; bei der Meldung zu den Entwickler-Logs die Kontextlänge anpassen.",
+          "`*` als Befehlspräfix erlauben: Der Einstellungstext rät zur Vorsicht."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Mit lokalen Modellen und abgeschalteter Telemetrie bleibt Ihr Code laut Dokumentation auf Ihrem Rechner.** Den Netzwerkverkehr haben wir nicht geprüft."
+          "**Mit lokalen Modellen und abgeschalteter Telemetrie bleibt Ihr Code laut Dokumentation auf Ihrem Rechner.**"
         ],
         "items": [
           "Die [Datenschutzerklärung der Website](https://www.zoocode.dev/legal/privacy) behandelt Gateway, Cloud Agent und Fernsteuerung, die mehr Daten speichern als die reine Erweiterung.",
@@ -693,18 +857,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code : la télémétrie est activée par défaut en v3.104.1",
-    "seoTitle": "Zoo Code : télémétrie activée par défaut en v3.104.1",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) est une extension d’agent de code pour VS Code et JetBrains, sous licence Apache-2.0, qui poursuit selon ses mainteneurs le projet Roo Code. Elle utilise des modèles locaux via Ollama ou LM Studio, ou des fournisseurs cloud. Vérifiez la télémétrie avant de commencer : la dernière version lue envoie des données d’usage tant que vous ne refusez pas. Cette fiche repose sur le site, le dépôt et la documentation ; PromptQuorum n’a ni installé ni testé Zoo Code.",
-    "metaDescription": "Zoo Code, agent VS Code gratuit qui poursuit Roo Code. En v3.104.1 la télémétrie est activée par défaut. Modèles locaux, approbation et prix vérifiés.",
-    "twitterDescription": "Zoo Code : successeur open source de Roo Code. Télémétrie activée par défaut en v3.104.1. Sources lues, non testé.",
+    "title": "Zoo Code Review : le successeur de Roo Code avec garde-fou",
+    "seoTitle": "Zoo Code Review : successeur de Roo Code avec garde-fou",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) est une extension d’agent de code pour VS Code et JetBrains, sous licence Apache-2.0, qui poursuit selon ses mainteneurs le projet Roo Code. Elle utilise des modèles locaux via Ollama ou LM Studio, ou des fournisseurs cloud. Vérifiez la télémétrie avant de commencer : la dernière version lue envoie des données d’usage tant que vous ne refusez pas.",
+    "metaDescription": "Zoo Code Review : agent gratuit Apache-2.0 qui poursuit Roo Code, garde-fou optionnel, Ollama et LM Studio, installation et confidentialité.",
+    "twitterDescription": "Zoo Code Review : le successeur de Roo Code, avec garde-fou optionnel et modèles locaux. Installation, limites, télémétrie.",
     "audience": "Les utilisateurs de VS Code et JetBrains, anciens de Roo Code compris, qui veulent d’abord les faits sur les données, les modèles locaux et le coût.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -719,11 +883,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code est un agent de code gratuit et open source pour VS Code et JetBrains, avec modèles locaux ou fournisseurs cloud.** Dans la dernière version, v3.104.1, la télémétrie est activée tant que vous ne la désactivez pas, selon le fichier de confidentialité de cette version ; le passage au consentement a été fusionné ensuite.",
+    "leadAnswerBlock": "**Zoo Code, qui poursuit Roo Code selon ses mainteneurs, propose un garde-fou optionnel, Destructive Command Guard : les commandes qu’il autorise s’exécutent seules, les commandes bloquées attendent votre accord.** C’est un agent de code gratuit et open source pour VS Code et JetBrains, avec modèles locaux ou cloud. En v3.104.1, la télémétrie reste activée tant que vous ne la refusez pas ; voir « Avant d’installer ».",
     "quickAnswerTop": {
       "fr": {
         "question": "Zoo Code peut-il utiliser un modèle local ?",
-        "answer": "Oui, selon sa documentation : Ollama et LM Studio sont pris en charge comme fournisseurs locaux et, une fois le modèle téléchargé, il fonctionne hors ligne.",
+        "answer": "Oui, avec en plus une protection des commandes en option : selon sa documentation, Zoo Code prend en charge Ollama et LM Studio, fonctionne hors ligne une fois le modèle téléchargé et peut exécuter les commandes autorisées tandis que les commandes bloquées attendent votre accord.",
         "bullets": [
           "Apache-2.0 ; VS Code Marketplace, Open VSX, JetBrains Marketplace et fichiers .vsix.",
           "Dernière version lue : v3.104.1, publiée le 21 décembre 2026.",
@@ -746,6 +910,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurer Zoo Code avec un modèle local",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
+      },
+      {
         "label": "En un coup d’œil",
         "anchor": "at-a-glance"
       },
@@ -756,6 +928,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles et usage local",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -800,8 +980,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Gratuit sous Apache-2.0 ; exploité par Zoo Technologies Inc. au Canada.",
           "Modèles locaux avec Ollama ou LM Studio, ou cloud avec votre clé.",
-          "En v3.104.1 la télémétrie est activée par défaut ; le consentement est venu après.",
-          "L’auto-approbation peut lancer des commandes sans demander ; la documentation met en garde."
+          "Destructive Command Guard en option : les commandes autorisées s’exécutent, les bloquées attendent votre accord.",
+          "Avant de commencer, réglez la télémétrie et l’approbation automatique à votre convenance."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Zoo Code en conditions réelles. Cet avis s’appuie sur le site, le dépôt et la documentation du projet."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -858,6 +1044,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "La documentation exige VS Code 1.84.0 ou plus récent. Le matériel dépend du modèle local."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurer Zoo Code avec un modèle local",
+        "content": [
+          "**Ces étapes suivent la documentation sur l’installation, Ollama et l’approbation automatique.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Installer l’extension",
+            "whyItMatters": "Cherchez Zoo Code dans VS Code 1.84.0 ou plus récent, ou utilisez Open VSX, JetBrains ou un fichier .vsix."
+          },
+          {
+            "title": "Choisir le fournisseur",
+            "whyItMatters": "Dans les réglages, choisissez ollama ou LM Studio comme API Provider et saisissez votre modèle. L’adresse Ollama par défaut est http://localhost:11434."
+          },
+          {
+            "title": "Régler la fenêtre de contexte",
+            "whyItMatters": "Avec Ollama, enregistrez un modèle avec un num_ctx adapté ; la documentation prend 32768 en exemple."
+          },
+          {
+            "title": "Décider des approbations et de la télémétrie",
+            "whyItMatters": "Choisissez les actions exécutées sans confirmation et désactivez la télémétrie si vous n’en voulez pas."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**L’extension n’indique aucune exigence matérielle : c’est le modèle local qui décide.**"
+        ],
+        "items": [
+          "Selon la page Ollama, les modèles locaux demandent un ordinateur puissant.",
+          "Réduire num_ctx aide contre les erreurs de mémoire sur un matériel limité, d’après la même page."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -934,11 +1156,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "content": [
+          "**Le README cite ces tâches courantes.**"
+        ],
+        "items": [
+          "Générer du code à partir d’une description ou d’une spécification en langage courant.",
+          "Refactoriser et déboguer du code, ou rédiger de la documentation.",
+          "Poser des questions sur la base de code, en mode Code, Architect, Ask, Debug ou personnalisé."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "content": [
+          "**Ces points viennent de la documentation.**"
+        ],
+        "items": [
+          "Mémoire insuffisante au premier appel Ollama : au démarrage à froid, Ollama peut charger un contexte plus grand que prévu. Préchargez le modèle avec `ollama run` ou fixez num_ctx.",
+          "LM Studio ne répond pas : son serveur local doit tourner ; pour l’erreur renvoyant aux journaux, ajustez la longueur de contexte.",
+          "Autoriser `*` comme préfixe de commande : le texte des réglages invite à la prudence."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Avec des modèles locaux et la télémétrie désactivée, la documentation indique que votre code reste sur votre ordinateur.** Nous n’avons pas inspecté le trafic réseau."
+          "**Avec des modèles locaux et la télémétrie désactivée, la documentation indique que votre code reste sur votre ordinateur.**"
         ],
         "items": [
           "La [politique de confidentialité du site](https://www.zoocode.dev/legal/privacy) couvre la passerelle, le Cloud Agent et la télécommande, qui conservent davantage que l’extension seule.",
@@ -1033,18 +1279,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code: la telemetría viene activada en v3.104.1",
-    "seoTitle": "Zoo Code: telemetría activada por defecto en v3.104.1",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) es una extensión de agente de programación para VS Code y JetBrains con licencia Apache-2.0 que, según sus responsables, continúa el proyecto Roo Code. Usa modelos locales con Ollama o LM Studio, o proveedores en la nube. Revisa la telemetría antes de empezar: la última versión leída envía datos de uso mientras no lo rechaces. Este análisis se basa en la web, el repositorio y la documentación; PromptQuorum no ha instalado ni probado Zoo Code.",
-    "metaDescription": "Zoo Code es un agente VS Code gratuito que continúa Roo Code. En la v3.104.1 la telemetría viene activada. Modelos locales, aprobaciones y precio.",
-    "twitterDescription": "Zoo Code: sucesor de código abierto de Roo Code. Telemetría activada por defecto en v3.104.1. Fuentes leídas, sin probar.",
+    "title": "Zoo Code Review: sucesor de Roo Code con guardia de comandos",
+    "seoTitle": "Zoo Code Review: sucesor de Roo Code con guardia",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) es una extensión de agente de programación para VS Code y JetBrains con licencia Apache-2.0 que, según sus responsables, continúa el proyecto Roo Code. Usa modelos locales con Ollama o LM Studio, o proveedores en la nube. Revisa la telemetría antes de empezar: la última versión leída envía datos de uso mientras no lo rechaces.",
+    "metaDescription": "Zoo Code Review: agente gratuito Apache-2.0 que continúa Roo Code, con guardia de comandos opcional, Ollama y LM Studio, instalación y privacidad.",
+    "twitterDescription": "Zoo Code Review: el sucesor de Roo Code con guardia de comandos opcional y modelos locales. Instalación, límites y telemetría.",
     "audience": "Usuarios de VS Code y JetBrains, incluidos los de Roo Code, que necesitan antes los datos sobre privacidad, modelos locales y coste.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1059,11 +1305,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code es un agente de programación gratuito y de código abierto para VS Code y JetBrains, con modelos locales o proveedores en la nube.** En la última versión, v3.104.1, la telemetría está activada mientras no la desactives, según el archivo de privacidad de esa versión; el cambio a consentimiento se fusionó después.",
+    "leadAnswerBlock": "**Zoo Code, que según sus responsables continúa Roo Code, ofrece de forma opcional Destructive Command Guard: los comandos que permite se ejecutan solos y los bloqueados esperan tu aprobación.** Es un agente de programación gratuito y de código abierto para VS Code y JetBrains, con modelos locales o en la nube. En v3.104.1 la telemetría está activa mientras no la rechaces; consulta «Antes de instalar».",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Zoo Code usar un modelo local?",
-        "answer": "Sí, según su documentación: Ollama y LM Studio son proveedores locales compatibles y, con el modelo descargado, funciona sin conexión.",
+        "answer": "Sí, y además ofrece una protección de comandos opcional: según su documentación, Zoo Code admite Ollama y LM Studio, funciona sin conexión con el modelo descargado y puede ejecutar los comandos permitidos mientras los bloqueados esperan aprobación.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace y archivos .vsix.",
           "Última versión leída: v3.104.1, publicada el 21 de diciembre de 2026.",
@@ -1086,6 +1332,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurar Zoo Code con un modelo local",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -1096,6 +1350,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos y uso local",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -1140,8 +1402,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Gratis con licencia Apache-2.0; la opera Zoo Technologies Inc. en Canadá.",
           "Modelos locales con Ollama o LM Studio, o en la nube con tu clave.",
-          "En v3.104.1 la telemetría viene activada; el consentimiento llegó después.",
-          "La aprobación automática puede ejecutar comandos sin preguntar; la documentación lo advierte."
+          "Destructive Command Guard opcional: los comandos permitidos se ejecutan y los bloqueados esperan aprobación.",
+          "Antes de empezar, ajusta la telemetría y la aprobación automática a tu gusto."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Zoo Code en la práctica. Esta reseña se basa en la web, el repositorio y la documentación del proyecto."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1198,6 +1466,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "La documentación exige VS Code 1.84.0 o posterior. El hardware depende del modelo local."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar Zoo Code con un modelo local",
+        "content": [
+          "**Los pasos siguen la documentación de instalación, Ollama y aprobación automática.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Instala la extensión",
+            "whyItMatters": "Busca Zoo Code en VS Code 1.84.0 o posterior, o usa Open VSX, JetBrains o un archivo .vsix."
+          },
+          {
+            "title": "Elige el proveedor",
+            "whyItMatters": "En los ajustes, elige ollama o LM Studio como API Provider e indica el modelo. La dirección predeterminada de Ollama es http://localhost:11434."
+          },
+          {
+            "title": "Ajusta la ventana de contexto",
+            "whyItMatters": "Con Ollama, guarda un modelo con un num_ctx adecuado; la documentación usa 32768 como ejemplo."
+          },
+          {
+            "title": "Decide aprobaciones y telemetría",
+            "whyItMatters": "Elige qué acciones pueden ejecutarse sin preguntar y desactiva la telemetría si no la quieres."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**La extensión no indica requisitos de hardware propios; los marca el modelo local.**"
+        ],
+        "items": [
+          "Según la página de Ollama, los modelos locales necesitan un equipo potente.",
+          "Reducir num_ctx ayuda contra los errores de memoria en equipos limitados, según la misma página."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1274,11 +1578,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "content": [
+          "**El README nombra estas tareas habituales.**"
+        ],
+        "items": [
+          "Generar código a partir de una descripción o especificación en lenguaje natural.",
+          "Refactorizar y depurar código, o escribir y actualizar documentación.",
+          "Hacer preguntas sobre tu código con los modos Code, Architect, Ask, Debug o personalizados."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "content": [
+          "**Estos puntos proceden de la documentación.**"
+        ],
+        "items": [
+          "Falta de memoria en la primera petición a Ollama: en el arranque en frío puede cargar un contexto mayor del esperado. Precarga el modelo con `ollama run` o fija num_ctx.",
+          "LM Studio no responde: su servidor local debe estar en marcha; ante el error de los registros, ajusta la longitud de contexto.",
+          "Permitir `*` como prefijo de comando: el texto de los ajustes pide precaución."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Con modelos locales y la telemetría desactivada, la documentación indica que tu código no sale de tu equipo.** No hemos inspeccionado el tráfico de red."
+          "**Con modelos locales y la telemetría desactivada, la documentación indica que tu código no sale de tu equipo.**"
         ],
         "items": [
           "La [política de privacidad de la web](https://www.zoocode.dev/legal/privacy) cubre la pasarela, el Cloud Agent y el control remoto, que guardan más datos que la extensión sola.",
@@ -1373,18 +1701,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code: a telemetria vem ativada na v3.104.1",
-    "seoTitle": "Zoo Code: telemetria ativada por padrão na v3.104.1",
-    "intro": "O [Zoo Code](https://www.zoocode.dev/) é uma extensão de agente de programação para VS Code e JetBrains, com licença Apache-2.0, que segundo seus mantenedores continua o projeto Roo Code. Usa modelos locais via Ollama ou LM Studio, ou provedores em nuvem. Confira a telemetria antes de começar: a última versão lida envia dados de uso enquanto você não recusar. Esta análise usa o site, o repositório e a documentação; a PromptQuorum não instalou nem testou o Zoo Code.",
-    "metaDescription": "Zoo Code é um agente VS Code gratuito que continua o Roo Code. Na v3.104.1 a telemetria vem ativada. Modelos locais, aprovações e preço conferidos.",
-    "twitterDescription": "Zoo Code: sucessor de código aberto do Roo Code. Telemetria ativada por padrão na v3.104.1. Fontes lidas, sem teste.",
+    "title": "Zoo Code Review: sucessor do Roo Code com guarda de comandos",
+    "seoTitle": "Zoo Code Review: sucessor do Roo Code com guarda",
+    "intro": "O [Zoo Code](https://www.zoocode.dev/) é uma extensão de agente de programação para VS Code e JetBrains, com licença Apache-2.0, que segundo seus mantenedores continua o projeto Roo Code. Usa modelos locais via Ollama ou LM Studio, ou provedores em nuvem. Confira a telemetria antes de começar: a última versão lida envia dados de uso enquanto você não recusar.",
+    "metaDescription": "Zoo Code Review: agente gratuito Apache-2.0 que continua o Roo Code, com guarda de comandos opcional, Ollama e LM Studio, instalação e privacidade.",
+    "twitterDescription": "Zoo Code Review: o sucessor do Roo Code com guarda de comandos opcional e modelos locais. Instalação, limites e telemetria.",
     "audience": "Usuários de VS Code e JetBrains, inclusive do Roo Code, que precisam antes dos fatos sobre dados, modelos locais e custo.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1399,11 +1727,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Zoo Code é um agente de programação gratuito e de código aberto para VS Code e JetBrains, com modelos locais ou provedores em nuvem.** Na versão mais recente, v3.104.1, a telemetria fica ligada até você desligá-la, segundo o arquivo de privacidade dessa versão; a mudança para consentimento foi integrada depois.",
+    "leadAnswerBlock": "**O Zoo Code, que segundo seus mantenedores continua o Roo Code, oferece como opção o Destructive Command Guard: os comandos que ele permite rodam sozinhos e os bloqueados aguardam sua aprovação.** É um agente de programação gratuito e de código aberto para VS Code e JetBrains, com modelos locais ou em nuvem. Na v3.104.1 a telemetria fica ligada até você recusar; veja “Antes de instalar”.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Zoo Code usa modelo local?",
-        "answer": "Sim, segundo a documentação: Ollama e LM Studio são provedores locais suportados e, com o modelo baixado, funciona offline.",
+        "answer": "Sim, e ainda oferece uma proteção de comandos opcional: segundo a documentação, o Zoo Code suporta Ollama e LM Studio, funciona offline com o modelo baixado e pode executar os comandos permitidos enquanto os bloqueados aguardam aprovação.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace e arquivos .vsix.",
           "Última versão lida: v3.104.1, publicada em 21 de dezembro de 2026.",
@@ -1426,6 +1754,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurar o Zoo Code com um modelo local",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -1436,6 +1772,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos e uso local",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -1480,8 +1824,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Grátis sob Apache-2.0; operado pela Zoo Technologies Inc., do Canadá.",
           "Modelos locais com Ollama ou LM Studio, ou em nuvem com sua chave.",
-          "Na v3.104.1 a telemetria vem ligada; o consentimento veio depois.",
-          "A aprovação automática pode rodar comandos sem perguntar; a documentação alerta."
+          "Destructive Command Guard opcional: comandos permitidos rodam e os bloqueados aguardam aprovação.",
+          "Antes de começar, ajuste a telemetria e a aprovação automática como preferir."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Zoo Code na prática. Esta análise se baseia no site, no repositório e na documentação do projeto."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1538,6 +1888,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "A documentação exige VS Code 1.84.0 ou mais recente. O hardware depende do modelo local."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o Zoo Code com um modelo local",
+        "content": [
+          "**Os passos seguem a documentação de instalação, Ollama e aprovação automática.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Instale a extensão",
+            "whyItMatters": "Procure Zoo Code no VS Code 1.84.0 ou superior, ou use Open VSX, JetBrains ou um arquivo .vsix."
+          },
+          {
+            "title": "Escolha o provedor",
+            "whyItMatters": "Nas configurações, escolha ollama ou LM Studio como API Provider e informe o modelo. O endereço padrão do Ollama é http://localhost:11434."
+          },
+          {
+            "title": "Defina a janela de contexto",
+            "whyItMatters": "No Ollama, salve um modelo com num_ctx adequado; a documentação usa 32768 como exemplo."
+          },
+          {
+            "title": "Decida aprovações e telemetria",
+            "whyItMatters": "Escolha o que pode rodar sem perguntar e desligue a telemetria se não quiser enviá-la."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**A extensão não informa requisitos próprios de hardware; quem define é o modelo local.**"
+        ],
+        "items": [
+          "Segundo a página do Ollama, modelos locais exigem um computador potente.",
+          "Reduzir num_ctx ajuda contra erros de memória em máquinas limitadas, segundo a mesma página."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1614,11 +2000,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "content": [
+          "**O README cita estas tarefas do dia a dia.**"
+        ],
+        "items": [
+          "Gerar código a partir de uma descrição ou especificação em linguagem natural.",
+          "Refatorar e depurar código, ou escrever e atualizar documentação.",
+          "Fazer perguntas sobre o código nos modos Code, Architect, Ask, Debug ou personalizados."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "content": [
+          "**Estes pontos vêm da documentação.**"
+        ],
+        "items": [
+          "Falta de memória no primeiro pedido ao Ollama: na partida a frio ele pode carregar um contexto maior que o esperado. Pré-carregue o modelo com `ollama run` ou fixe o num_ctx.",
+          "LM Studio não responde: o servidor local precisa estar ativo; no erro sobre os logs, ajuste o tamanho do contexto.",
+          "Permitir `*` como prefixo de comando: o texto das configurações pede cautela."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Com modelos locais e telemetria desligada, a documentação diz que seu código fica no seu computador.** Não inspecionamos o tráfego de rede."
+          "**Com modelos locais e telemetria desligada, a documentação diz que seu código fica no seu computador.**"
         ],
         "items": [
           "A [política de privacidade do site](https://www.zoocode.dev/legal/privacy) cobre o gateway, o Cloud Agent e o controle remoto, que guardam mais dados que a extensão sozinha.",
@@ -1713,18 +2123,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code：v3.104.1はテレメトリーが初期オン",
-    "seoTitle": "Zoo Code：v3.104.1はテレメトリーが初期設定でオン",
-    "intro": "[Zoo Code](https://www.zoocode.dev/)は、VS CodeとJetBrains向けのApache-2.0のコーディングエージェント拡張機能です。開発チームによるとRoo Codeの開発を引き継いでいます。OllamaやLM Studioのローカルモデル、またはクラウド提供元を使えます。始める前にテレメトリー設定を確認してください。確認した最新版は拒否しない限り利用データを送ります。本ページは公式サイト、リポジトリ、ドキュメントに基づきます。PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "Zoo CodeはRoo Codeを引き継ぐ無料のVS Code向けエージェントです。v3.104.1はテレメトリーが初期オン。ローカルモデル、自動承認、料金を確認。",
-    "twitterDescription": "Zoo Code：Roo Codeを引き継ぐオープンソース。v3.104.1はテレメトリーが初期オン。出典確認のみ、未テスト。",
+    "title": "Zoo Codeレビュー：コマンド保護付きRoo Code後継",
+    "seoTitle": "Zoo Codeレビュー：コマンド保護付きRoo Code後継",
+    "intro": "[Zoo Code](https://www.zoocode.dev/)は、VS CodeとJetBrains向けのApache-2.0のコーディングエージェント拡張機能です。開発チームによるとRoo Codeの開発を引き継いでいます。OllamaやLM Studioのローカルモデル、またはクラウド提供元を使えます。始める前にテレメトリー設定を確認してください。確認した最新版は拒否しない限り利用データを送ります。",
+    "metaDescription": "Zoo Codeレビュー：Roo Codeを引き継ぐ無料のApache-2.0エージェント。任意のコマンド保護、OllamaとLM Studio対応、設定手順とプライバシー。",
+    "twitterDescription": "Zoo Codeレビュー：任意のコマンド保護とローカルモデルに対応したRoo Codeの後継。設定手順と注意点。",
     "audience": "VS CodeやJetBrainsの利用者（Roo Codeの元利用者を含む）で、データ、ローカルモデル、費用を先に知りたい人。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1739,11 +2149,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Codeは、ローカルモデルやクラウド提供元を使える、VS CodeとJetBrains向けの無料のオープンソースコーディングエージェントです。**最新版v3.104.1のプライバシー文書によると、無効にしない限りテレメトリーは有効です。同意制への変更はその後にマージされました。",
+    "leadAnswerBlock": "**開発チームがRoo Codeを引き継ぐとするZoo Codeは、任意で使えるDestructive Command Guardを備えます。ガードが許可したコマンドは自動実行され、ブロックしたものは承認待ちになります。**VS CodeとJetBrains向けの無料オープンソースのコーディングエージェントで、ローカルとクラウドのモデルに対応します。v3.104.1では拒否しない限りテレメトリーが有効です。「インストール前に」を確認してください。",
     "quickAnswerTop": {
       "ja": {
         "question": "Zoo Codeはローカルモデルを使えますか？",
-        "answer": "はい。ドキュメントによるとOllamaとLM Studioに対応し、モデルを取得すればオフラインでも使えます。",
+        "answer": "はい。任意のコマンド保護機能もあります。ドキュメントによるとOllamaとLM Studioに対応し、モデル取得後はオフラインでも使え、許可されたコマンドは自動実行、ブロックされたコマンドは承認待ちにできます。",
         "bullets": [
           "Apache-2.0。VS Code Marketplace、Open VSX、JetBrains Marketplace、.vsixで入手できます。",
           "確認した最新版は2026年12月21日公開のv3.104.1です。",
@@ -1766,6 +2176,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "ローカルモデルでの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
         "label": "概要",
         "anchor": "at-a-glance"
       },
@@ -1776,6 +2194,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "モデルとローカル利用",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1820,8 +2246,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Apache-2.0で無料。運営はカナダのZoo Technologies Inc.です。",
           "OllamaやLM Studioのローカルモデル、または自分のキーのクラウド提供元。",
-          "v3.104.1はテレメトリーが初期オンで、同意制は後から追加されました。",
-          "自動承認はコマンドを確認なしで実行でき、ドキュメントも注意を促しています。"
+          "任意のDestructive Command Guard：許可されたコマンドは実行し、ブロックしたものは承認待ちにします。",
+          "使い始める前に、テレメトリーと自動承認を希望どおりに設定してください。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはZoo Codeを実機で試していません。本レビューはプロジェクトの公式サイト、リポジトリ、ドキュメントに基づきます。"
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1878,6 +2310,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "ドキュメントはVS Code 1.84.0以降を求めています。必要な性能はローカルモデル次第です。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "ローカルモデルでの設定手順",
+        "content": [
+          "**手順は導入、Ollama、自動承認の各ドキュメントに沿っています。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "拡張機能を導入する",
+            "whyItMatters": "VS Code 1.84.0以降でZoo Codeを検索するか、Open VSX、JetBrains、.vsixファイルを使います。"
+          },
+          {
+            "title": "提供元を選ぶ",
+            "whyItMatters": "設定でAPI Providerにollamaまたは LM Studioを選び、モデルを指定します。Ollamaの既定アドレスは http://localhost:11434 です。"
+          },
+          {
+            "title": "コンテキスト長を設定する",
+            "whyItMatters": "Ollamaでは適切なnum_ctxを指定したモデルを保存します。ドキュメントの例は32768です。"
+          },
+          {
+            "title": "承認とテレメトリーを決める",
+            "whyItMatters": "確認なしで実行してよい操作を選び、テレメトリーが不要ならオフにします。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "content": [
+          "**拡張機能自体の要件は記載がなく、ローカルモデル次第です。**"
+        ],
+        "items": [
+          "Ollamaのページは、ローカルモデルには高性能なコンピューターが必要だとしています。",
+          "同ページによると、num_ctxを下げると非力な環境のメモリ不足を避けやすくなります。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1954,11 +2422,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "content": [
+          "**READMEが挙げる日常的な作業です。**"
+        ],
+        "items": [
+          "自然言語の説明や仕様からコードを生成する。",
+          "既存コードのリファクタリングとデバッグ、ドキュメントの作成と更新。",
+          "Code、Architect、Ask、Debug、独自モードでコードベースについて質問する。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "content": [
+          "**以下はドキュメントに基づきます。**"
+        ],
+        "items": [
+          "Ollamaへの最初のリクエストでメモリ不足になる：起動直後は想定より大きいコンテキストを確保することがあります。`ollama run`で事前に読み込むか、num_ctxを固定します。",
+          "LM Studioが応答しない：ローカルサーバーを起動しておく必要があります。開発者ログを案内するエラーはコンテキスト長を調整します。",
+          "コマンドの接頭辞に`*`を許可する：設定画面の説明は注意を促しています。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ローカルモデルを使いテレメトリーを無効にすれば、コードは端末から出ないとドキュメントは説明しています。**通信は確認していません。"
+          "**ローカルモデルを使いテレメトリーを無効にすれば、コードは端末から出ないとドキュメントは説明しています。**"
         ],
         "items": [
           "[公式サイトのプライバシーポリシー](https://www.zoocode.dev/legal/privacy)はゲートウェイ、Cloud Agent、遠隔操作を扱い、拡張機能単体より多くのデータを保存します。",
@@ -2053,18 +2545,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code：v3.104.1 版本默认开启遥测功能",
-    "seoTitle": "Zoo Code 评测：v3.104.1 版本默认开启遥测功能",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) 是面向 VS Code 和 JetBrains 的 Apache-2.0 编程智能体扩展，维护者称其延续了 Roo Code 项目。它可通过 Ollama 或 LM Studio 使用本地模型，也可使用云端服务商。开始前请检查遥测设置：本页读取的最新版本在你拒绝之前会发送使用数据。本页依据官网、代码仓库和文档编写；PromptQuorum 未安装或测试过 Zoo Code。",
-    "metaDescription": "Zoo Code 是延续 Roo Code 的免费 VS Code 编程智能体。v3.104.1 版本默认开启遥测。本文核对本地模型支持、自动批准设置以及收费方案。",
-    "twitterDescription": "Zoo Code：Roo Code 的开源延续版本，v3.104.1 默认开启遥测。仅阅读资料，未实测。",
+    "title": "Zoo Code 评测：带命令防护的 Roo Code 继任者",
+    "seoTitle": "Zoo Code 评测：带命令防护的 Roo Code 继任者",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) 是面向 VS Code 和 JetBrains 的 Apache-2.0 编程智能体扩展，维护者称其延续了 Roo Code 项目。它可通过 Ollama 或 LM Studio 使用本地模型，也可使用云端服务商。开始前请检查遥测设置：本页读取的最新版本在你拒绝之前会发送使用数据。",
+    "metaDescription": "Zoo Code 评测：延续 Roo Code 的免费 Apache-2.0 编程智能体，提供可选命令防护，支持 Ollama 与 LM Studio，附设置步骤和隐私提示。",
+    "twitterDescription": "Zoo Code 评测：带可选命令防护、支持本地模型的 Roo Code 继任者。设置、限制与遥测。",
     "audience": "VS Code 和 JetBrains 用户（含原 Roo Code 用户），需要先了解数据、本地模型和费用情况。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -2079,11 +2571,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code 是面向 VS Code 和 JetBrains 的免费开源编程智能体，可用本地模型或云端服务商。**根据最新版本 v3.104.1 的隐私文件，除非你关闭，遥测处于开启状态；改为征得同意的修改在该版本之后才合并。",
+    "leadAnswerBlock": "**维护者称 Zoo Code 延续了 Roo Code，它提供可选的 Destructive Command Guard：防护放行的命令自动运行，被拦截的命令等待你批准。**它是面向 VS Code 和 JetBrains 的免费开源编程智能体，可用本地或云端模型。在 v3.104.1 中，除非你拒绝，遥测处于开启状态，详见“安装前须知”。",
     "quickAnswerTop": {
       "zh": {
         "question": "Zoo Code 能用本地模型吗？",
-        "answer": "可以。文档显示支持 Ollama 和 LM Studio，下载模型后可离线使用。",
+        "answer": "可以，并且还有可选的命令防护：文档显示 Zoo Code 支持 Ollama 和 LM Studio，下载模型后可离线使用，允许的命令可自动执行，被拦截的命令等待批准。",
         "bullets": [
           "Apache-2.0；可从 VS Code Marketplace、Open VSX、JetBrains Marketplace 或 .vsix 文件安装。",
           "读取到的最新版本为2026年12月21日发布的 v3.104.1。",
@@ -2106,6 +2598,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "用本地模型设置 Zoo Code",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
         "label": "一览",
         "anchor": "at-a-glance"
       },
@@ -2116,6 +2616,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "模型与本地使用",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -2160,8 +2668,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Apache-2.0 免费开源；运营方为加拿大的 Zoo Technologies Inc.。",
           "通过 Ollama 或 LM Studio 使用本地模型，或用自己的密钥使用云端服务商。",
-          "v3.104.1 默认开启遥测；征得同意的改动在之后合并。",
-          "自动批准可不经询问执行命令，文档对此有警告。"
+          "可选的 Destructive Command Guard：放行的命令直接运行，被拦截的等待批准。",
+          "开始前请按需设置遥测和自动批准。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Zoo Code 进行实测。本评测依据该项目的官网、代码仓库和文档。"
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2218,6 +2732,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "文档要求 VS Code 1.84.0 或更高版本。硬件需求取决于所用本地模型。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "用本地模型设置 Zoo Code",
+        "content": [
+          "**以下步骤依据安装、Ollama 和自动批准的官方文档。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "安装扩展",
+            "whyItMatters": "在 VS Code 1.84.0 及以上版本搜索 Zoo Code，或使用 Open VSX、JetBrains 或 .vsix 文件。"
+          },
+          {
+            "title": "选择服务商",
+            "whyItMatters": "在设置中把 API Provider 设为 ollama 或 LM Studio 并填写模型。Ollama 默认地址是 http://localhost:11434。"
+          },
+          {
+            "title": "设置上下文窗口",
+            "whyItMatters": "使用 Ollama 时，保存一个 num_ctx 合适的模型；文档以 32768 为例。"
+          },
+          {
+            "title": "决定批准与遥测",
+            "whyItMatters": "选择哪些操作可以不经询问执行；如不想发送数据，请关闭遥测。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**扩展本身没有列出硬件要求，取决于本地模型。**"
+        ],
+        "items": [
+          "Ollama 页面指出本地模型需要性能较强的电脑。",
+          "同一页面称，调低 num_ctx 有助于在硬件有限时避免内存不足。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2294,11 +2844,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "content": [
+          "**README 列出以下日常任务。**"
+        ],
+        "items": [
+          "根据自然语言描述或规格生成代码。",
+          "重构、调试现有代码，或编写和更新文档。",
+          "用 Code、Architect、Ask、Debug 或自定义模式就代码库提问。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "content": [
+          "**以下内容来自官方文档。**"
+        ],
+        "items": [
+          "首次向 Ollama 发请求时内存不足：冷启动时可能分配比预期更大的上下文。请先用 `ollama run` 预加载，或固定 num_ctx。",
+          "LM Studio 无响应：本地服务器必须运行；遇到提示查看开发者日志的错误时，调整上下文长度。",
+          "把 `*` 设为允许的命令前缀：设置说明提醒应谨慎使用。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**文档称，使用本地模型并关闭遥测时，代码不会离开你的电脑。**我们未检查网络流量。"
+          "**文档称，使用本地模型并关闭遥测时，代码不会离开你的电脑。**"
         ],
         "items": [
           "[官网隐私政策](https://www.zoocode.dev/legal/privacy)涵盖网关、Cloud Agent 和远程控制，它们存储的数据多于单纯的扩展。",
@@ -2393,18 +2967,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code: القياس عن بُعد مفعّل في v3.104.1",
-    "seoTitle": "مراجعة Zoo Code: القياس عن بُعد مفعّل في v3.104.1",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) إضافة لوكيل برمجة في VS Code وJetBrains برخصة Apache-2.0، ويقول القائمون عليها إنها تواصل مشروع Roo Code. تستخدم نماذج محلية عبر Ollama أو LM Studio، أو مزوّدين سحابيين. تحقّق من إعداد القياس عن بُعد قبل البدء: فأحدث إصدار قرأناه يرسل بيانات الاستخدام ما لم ترفض. تستند هذه المراجعة إلى الموقع والمستودع والتوثيق؛ ولم تثبّت PromptQuorum الإضافة أو تختبرها.",
-    "metaDescription": "Zoo Code وكيل برمجة مجاني لـ VS Code يواصل Roo Code. القياس عن بُعد مفعّل افتراضيًا في v3.104.1. النماذج المحلية والموافقة التلقائية والسعر.",
-    "twitterDescription": "Zoo Code: امتداد مفتوح المصدر لـ Roo Code، والقياس عن بُعد مفعّل في v3.104.1. قراءة للمصادر دون اختبار.",
+    "title": "مراجعة Zoo Code: خليفة Roo Code مع حارس للأوامر",
+    "seoTitle": "مراجعة Zoo Code: خليفة Roo Code مع حارس للأوامر",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) إضافة لوكيل برمجة في VS Code وJetBrains برخصة Apache-2.0، ويقول القائمون عليها إنها تواصل مشروع Roo Code. تستخدم نماذج محلية عبر Ollama أو LM Studio، أو مزوّدين سحابيين. تحقّق من إعداد القياس عن بُعد قبل البدء: فأحدث إصدار قرأناه يرسل بيانات الاستخدام ما لم ترفض.",
+    "metaDescription": "مراجعة Zoo Code: وكيل مجاني برخصة Apache-2.0 يواصل Roo Code، مع حارس أوامر اختياري ودعم Ollama وLM Studio وخطوات الإعداد والخصوصية.",
+    "twitterDescription": "مراجعة Zoo Code: خليفة Roo Code مع حارس أوامر اختياري ونماذج محلية. الإعداد والحدود والقياس عن بُعد.",
     "audience": "مستخدمو VS Code وJetBrains، ومنهم مستخدمو Roo Code السابقون، الذين يحتاجون أولًا إلى معرفة البيانات والنماذج المحلية والتكلفة.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2419,11 +2993,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code وكيل برمجة مجاني مفتوح المصدر لـ VS Code وJetBrains يعمل بنماذج محلية أو لدى مزوّدين سحابيين.** في أحدث إصدار v3.104.1 يكون القياس عن بُعد مفعّلًا ما لم توقفه، بحسب ملف الخصوصية لذلك الإصدار؛ أما التحويل إلى نظام الموافقة فدُمج بعده.",
+    "leadAnswerBlock": "**يقول القائمون على Zoo Code إنه يواصل Roo Code، وهو يوفّر خيارًا باسم Destructive Command Guard: الأوامر التي يسمح بها تُنفَّذ تلقائيًا، والمحظورة تنتظر موافقتك.** إنه وكيل برمجة مجاني مفتوح المصدر لـ VS Code وJetBrains بنماذج محلية أو سحابية. في الإصدار v3.104.1 يبقى القياس عن بُعد مفعّلًا ما لم ترفضه؛ انظر «قبل التثبيت».",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع Zoo Code استخدام نموذج محلي؟",
-        "answer": "نعم، بحسب توثيقه: يدعم Ollama وLM Studio، ويعمل دون اتصال بعد تنزيل النموذج.",
+        "answer": "نعم، ويضيف حماية اختيارية للأوامر: بحسب توثيقه يدعم Zoo Code برنامجي Ollama وLM Studio، ويعمل دون اتصال بعد تنزيل النموذج، ويمكنه تنفيذ الأوامر المسموحة تلقائيًا بينما تنتظر المحظورة موافقتك.",
         "bullets": [
           "رخصة Apache-2.0؛ متاح في VS Code Marketplace وOpen VSX وJetBrains Marketplace وملفات ‎.vsix.",
           "أحدث إصدار قرأناه: v3.104.1، نُشر في 21 ديسمبر 2026.",
@@ -2446,6 +3020,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد Zoo Code بنموذج محلي",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2456,6 +3038,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج والاستخدام المحلي",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2500,8 +3090,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "مجانية برخصة Apache-2.0؛ تديرها Zoo Technologies Inc. في كندا.",
           "نماذج محلية عبر Ollama أو LM Studio، أو سحابية بمفتاحك.",
-          "القياس عن بُعد مفعّل في v3.104.1، ونظام الموافقة جاء لاحقًا.",
-          "قد تنفّذ الموافقة التلقائية الأوامر دون سؤال، ويحذّر التوثيق من ذلك."
+          "حارس اختياري Destructive Command Guard: الأوامر المسموحة تُنفَّذ والمحظورة تنتظر الموافقة.",
+          "قبل البدء اضبط القياس عن بُعد والموافقة التلقائية كما تريد."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum إضافة Zoo Code عمليًا. تستند هذه المراجعة إلى موقع المشروع ومستودعه وتوثيقه."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2558,6 +3154,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "يشترط التوثيق VS Code 1.84.0 أو أحدث. متطلبات العتاد تعتمد على النموذج المحلي."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Zoo Code بنموذج محلي",
+        "content": [
+          "**تتبع الخطوات توثيق التثبيت وOllama والموافقة التلقائية.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "ثبّت الإضافة",
+            "whyItMatters": "ابحث عن Zoo Code في VS Code 1.84.0 أو أحدث، أو استخدم Open VSX أو JetBrains أو ملف ‎.vsix."
+          },
+          {
+            "title": "اختر المزوّد",
+            "whyItMatters": "من الإعدادات اختر ollama أو LM Studio في API Provider وأدخل النموذج. عنوان Ollama الافتراضي http://localhost:11434."
+          },
+          {
+            "title": "اضبط نافذة السياق",
+            "whyItMatters": "مع Ollama احفظ نموذجًا بقيمة num_ctx مناسبة؛ ومثال التوثيق 32768."
+          },
+          {
+            "title": "حدّد الموافقات والقياس عن بُعد",
+            "whyItMatters": "اختر ما يُنفَّذ دون سؤال، وعطّل القياس عن بُعد إن كنت لا تريده."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**لا تذكر الإضافة متطلبات عتاد خاصة بها؛ النموذج المحلي هو ما يحدّدها.**"
+        ],
+        "items": [
+          "تقول صفحة Ollama إن النماذج المحلية تحتاج إلى حاسوب قوي.",
+          "وتقول الصفحة نفسها إن خفض num_ctx يساعد على تجنّب نفاد الذاكرة على العتاد المحدود."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2634,11 +3266,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة استخدام",
+        "content": [
+          "**يذكر ملف README هذه المهام اليومية.**"
+        ],
+        "items": [
+          "توليد الشيفرة من وصف أو مواصفة بلغة طبيعية.",
+          "إعادة هيكلة الشيفرة وتصحيحها، أو كتابة التوثيق وتحديثه.",
+          "طرح أسئلة عن قاعدة الشيفرة بأوضاع Code وArchitect وAsk وDebug أو أوضاع مخصصة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "content": [
+          "**هذه النقاط من التوثيق.**"
+        ],
+        "items": [
+          "نفاد الذاكرة في أول طلب إلى Ollama: قد يخصّص عند التشغيل البارد سياقًا أكبر من المتوقع. حمّل النموذج مسبقًا بالأمر `ollama run` أو ثبّت num_ctx.",
+          "عدم استجابة LM Studio: يجب أن يعمل خادمه المحلي؛ وعند الخطأ الذي يحيل إلى سجلات المطوّر عدّل طول السياق.",
+          "السماح بـ `*` بادئةً للأوامر: ينصح نص الإعدادات بالحذر."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**مع النماذج المحلية وتعطيل القياس عن بُعد، يقول التوثيق إن شيفرتك تبقى على حاسوبك.** لم نفحص حركة الشبكة."
+          "**مع النماذج المحلية وتعطيل القياس عن بُعد، يقول التوثيق إن شيفرتك تبقى على حاسوبك.**"
         ],
         "items": [
           "تغطي [سياسة خصوصية الموقع](https://www.zoocode.dev/legal/privacy) البوابة وCloud Agent والتحكم عن بُعد، وهي تخزّن بيانات أكثر من الإضافة وحدها.",
@@ -2733,18 +3389,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Zoo Code: v3.104.1은 원격 측정이 기본 켜짐",
-    "seoTitle": "Zoo Code 리뷰: v3.104.1 원격 측정 기본값은 켜짐",
-    "intro": "[Zoo Code](https://www.zoocode.dev/)는 VS Code와 JetBrains용 Apache-2.0 코딩 에이전트 확장입니다. 관리자에 따르면 Roo Code 프로젝트를 이어갑니다. Ollama나 LM Studio의 로컬 모델 또는 클라우드 제공업체를 씁니다. 시작 전에 원격 측정 설정을 확인하세요. 여기서 확인한 최신 버전은 거부하지 않으면 사용 데이터를 보냅니다. 이 글은 웹사이트, 저장소, 문서를 바탕으로 하며 PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "Zoo Code는 Roo Code를 잇는 무료 VS Code 에이전트입니다. v3.104.1은 원격 측정이 기본 켜짐입니다. 로컬 모델, 자동 승인, 요금을 확인했습니다.",
-    "twitterDescription": "Zoo Code: Roo Code를 잇는 오픈소스. v3.104.1은 원격 측정이 기본 켜짐입니다. 테스트하지 않았습니다.",
+    "title": "Zoo Code 리뷰: 명령 보호를 갖춘 Roo Code 후속작",
+    "seoTitle": "Zoo Code 리뷰: 명령 보호를 갖춘 Roo Code 후속작",
+    "intro": "[Zoo Code](https://www.zoocode.dev/)는 VS Code와 JetBrains용 Apache-2.0 코딩 에이전트 확장입니다. 관리자에 따르면 Roo Code 프로젝트를 이어갑니다. Ollama나 LM Studio의 로컬 모델 또는 클라우드 제공업체를 씁니다. 시작 전에 원격 측정 설정을 확인하세요. 여기서 확인한 최신 버전은 거부하지 않으면 사용 데이터를 보냅니다.",
+    "metaDescription": "Zoo Code 리뷰: Roo Code를 잇는 무료 Apache-2.0 에이전트. 선택형 명령 보호, Ollama·LM Studio 지원, 설정 단계와 개인정보를 정리했습니다.",
+    "twitterDescription": "Zoo Code 리뷰: 선택형 명령 보호와 로컬 모델을 지원하는 Roo Code 후속작. 설정, 한계, 원격 측정.",
     "audience": "VS Code와 JetBrains 사용자(기존 Roo Code 사용자 포함)로 데이터, 로컬 모델, 비용을 먼저 확인하려는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2759,11 +3415,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Zoo Code는 로컬 모델이나 클라우드 제공업체를 쓰는 VS Code·JetBrains용 무료 오픈소스 코딩 에이전트입니다.** 최신 버전 v3.104.1의 개인정보 파일에 따르면 끄지 않는 한 원격 측정이 켜져 있으며, 동의 방식으로 바꾸는 변경은 이후에 병합되었습니다.",
+    "leadAnswerBlock": "**관리자가 Roo Code를 잇는다고 밝힌 Zoo Code는 선택 기능인 Destructive Command Guard를 제공합니다. 가드가 허용한 명령은 자동 실행되고, 차단한 명령은 승인을 기다립니다.** VS Code와 JetBrains용 무료 오픈소스 코딩 에이전트이며 로컬·클라우드 모델을 씁니다. v3.104.1에서는 거부하지 않으면 원격 측정이 켜져 있으니 ‘설치 전 확인’을 보세요.",
     "quickAnswerTop": {
       "ko": {
         "question": "Zoo Code는 로컬 모델을 쓸 수 있나요?",
-        "answer": "네. 문서에 따르면 Ollama와 LM Studio를 지원하며 모델을 받으면 오프라인에서도 작동합니다.",
+        "answer": "네, 선택형 명령 보호 기능도 있습니다. 문서에 따르면 Zoo Code는 Ollama와 LM Studio를 지원하고 모델을 받으면 오프라인에서도 작동하며, 허용된 명령은 자동 실행하고 차단된 명령은 승인을 기다리게 할 수 있습니다.",
         "bullets": [
           "Apache-2.0. VS Code Marketplace, Open VSX, JetBrains Marketplace, .vsix 파일로 제공합니다.",
           "확인한 최신 버전은 2026년 12월 21일에 공개된 v3.104.1입니다.",
@@ -2786,6 +3442,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "로컬 모델로 Zoo Code 설정하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2796,6 +3460,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "모델과 로컬 사용",
         "anchor": "models-and-local-use"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2840,8 +3512,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Apache-2.0 무료. 운영사는 캐나다의 Zoo Technologies Inc.입니다.",
           "Ollama·LM Studio 로컬 모델 또는 본인 키의 클라우드 제공업체.",
-          "v3.104.1은 원격 측정이 기본 켜짐이며 동의 방식은 이후에 병합되었습니다.",
-          "자동 승인은 확인 없이 명령을 실행할 수 있어 문서가 경고합니다."
+          "선택 기능 Destructive Command Guard: 허용된 명령은 실행하고 차단된 명령은 승인을 기다립니다.",
+          "시작 전에 원격 측정과 자동 승인을 원하는 대로 설정하세요."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Zoo Code를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 웹사이트, 저장소, 문서를 바탕으로 합니다."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2898,6 +3576,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "문서는 VS Code 1.84.0 이상을 요구합니다. 하드웨어는 로컬 모델에 따라 다릅니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "로컬 모델로 Zoo Code 설정하기",
+        "content": [
+          "**설치, Ollama, 자동 승인 문서를 따른 단계입니다.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "확장 설치",
+            "whyItMatters": "VS Code 1.84.0 이상에서 Zoo Code를 검색하거나 Open VSX, JetBrains, .vsix 파일을 사용합니다."
+          },
+          {
+            "title": "제공업체 선택",
+            "whyItMatters": "설정에서 API Provider를 ollama 또는 LM Studio로 고르고 모델을 입력합니다. Ollama 기본 주소는 http://localhost:11434 입니다."
+          },
+          {
+            "title": "컨텍스트 창 설정",
+            "whyItMatters": "Ollama에서는 알맞은 num_ctx를 지정한 모델을 저장합니다. 문서의 예는 32768입니다."
+          },
+          {
+            "title": "승인과 원격 측정 결정",
+            "whyItMatters": "묻지 않고 실행할 작업을 고르고, 원하지 않으면 원격 측정을 끕니다."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**확장 자체의 하드웨어 요구 사항은 없으며 로컬 모델에 따라 정해집니다.**"
+        ],
+        "items": [
+          "Ollama 문서는 로컬 모델에 고성능 컴퓨터가 필요하다고 설명합니다.",
+          "같은 문서에 따르면 num_ctx를 낮추면 사양이 낮은 기기의 메모리 부족을 줄일 수 있습니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2974,11 +3688,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "content": [
+          "**README가 꼽는 일상 작업입니다.**"
+        ],
+        "items": [
+          "자연어 설명이나 명세로 코드를 생성합니다.",
+          "기존 코드를 리팩터링·디버깅하거나 문서를 작성합니다.",
+          "Code, Architect, Ask, Debug, 사용자 지정 모드로 코드베이스에 대해 묻습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "content": [
+          "**다음은 문서에 나온 내용입니다.**"
+        ],
+        "items": [
+          "첫 Ollama 요청의 메모리 부족: 콜드 스타트 때 예상보다 큰 컨텍스트를 잡을 수 있습니다. `ollama run`으로 미리 불러오거나 num_ctx를 고정하세요.",
+          "LM Studio 무응답: 로컬 서버가 실행 중이어야 합니다. 개발자 로그를 안내하는 오류는 컨텍스트 길이를 조정하세요.",
+          "명령 접두사로 `*` 허용: 설정 설명은 주의해서 쓰라고 합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**로컬 모델을 쓰고 원격 측정을 끄면 코드는 컴퓨터를 벗어나지 않는다고 문서는 설명합니다.** 네트워크 트래픽은 확인하지 않았습니다."
+          "**로컬 모델을 쓰고 원격 측정을 끄면 코드는 컴퓨터를 벗어나지 않는다고 문서는 설명합니다.**"
         ],
         "items": [
           "[웹사이트 개인정보 처리방침](https://www.zoocode.dev/legal/privacy)은 게이트웨이, Cloud Agent, 원격 제어를 다루며 확장 단독보다 많은 데이터를 저장합니다.",
@@ -3072,5 +3810,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -7,28 +7,28 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom Quick Start Relays Your Chats via Its Server",
-    "seoTitle": "MindRoom Quick Start Relays Your Chats via Its Server",
-    "intro": "MindRoom is an open-source system that puts AI agents into Matrix chat rooms, with its own chat apps, described on its [website](https://mindroom.chat). The version reviewed is 2026.12.696, and its last update was on 25 December 2026. This review is based on the website, the repository and the documentation, read on 25 December 2026; PromptQuorum has not installed or tested it.",
-    "metaDescription": "MindRoom review: open-source AI agents in Matrix chat rooms. Which parts run on your computer, what the hosted server relays and how to self-host.",
-    "twitterDescription": "MindRoom review: in the quick start your agents run locally, but a hosted Matrix server carries the chat messages.",
+    "title": "MindRoom Review: AI Agents You Chat With Like Contacts",
+    "seoTitle": "MindRoom Review: AI Agents You Chat With Like Contacts",
+    "intro": "MindRoom is an open-source system that puts AI agents into Matrix chat rooms, with its own chat apps, described on its [website](https://mindroom.chat). The version reviewed is 2027.1.1, and its last update was on 1 January 2027.",
+    "metaDescription": "MindRoom review: open-source AI agents you message like contacts on Matrix, with local models. Setup, hosted relay, encryption and alternatives.",
+    "twitterDescription": "MindRoom review: AI agents as chat contacts on Matrix, with bridges and local models. Setup and data path.",
     "audience": "People who want to talk to their own agents from chat apps and care where the messages go.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "originalSource": "https://mindroom.chat/",
     "nugget": {
-      "angle": "quick start relays chats through the hosted Matrix server",
-      "fact": "In the quick start and the macOS app the agents run on your computer, while the hosted mindroom.chat Matrix server relays their chat messages.",
-      "sourceUrl": "https://docs.mindroom.chat/installation/macos-app/",
-      "readDate": "2026-12-25"
+      "angle": "AI agents as Matrix chat contacts",
+      "fact": "Every MindRoom agent is a Matrix user you message like a contact, and bridges bring the agents to Slack, Telegram, WhatsApp and Discord, according to the project.",
+      "sourceUrl": "https://github.com/mindroom-ai/mindroom",
+      "readDate": "2027-01-01"
     },
     "primaryTerm": "MindRoom Review",
     "targetKeywords": [
@@ -48,11 +48,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoom runs AI agents that you message like contacts, on Matrix and through bridges to other chat services.** **With the quick start they run on your computer, but your messages travel through the hosted mindroom.chat server.**",
+    "leadAnswerBlock": "**MindRoom turns AI agents into chat contacts on Matrix, with bridges to Slack, Telegram, WhatsApp and Discord.** With the quick start they run on your computer while messages travel through the hosted mindroom.chat server; a full self-hosted stack is documented.",
     "quickAnswerTop": {
       "en": {
         "question": "Does MindRoom keep everything on my computer?",
-        "answer": "No, not in the quick start. The documentation says agents run on your Mac while the hosted mindroom.chat Matrix server relays their messages. Self-hosting the server is the documented alternative.",
+        "answer": "No, not in the quick start: you message your agents as Matrix contacts, and those messages pass through a hosted server. The documentation says agents run on your Mac while the hosted mindroom.chat Matrix server relays their messages. Self-hosting the server is the documented alternative.",
         "bullets": [
           "Cloud or local models, including Ollama and llama.cpp.",
           "macOS app for Apple silicon, or one `uvx` command.",
@@ -79,8 +79,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Set Up MindRoom",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
         "label": "What It Does",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Permissions",
@@ -125,8 +141,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Quick start and macOS app use the hosted Matrix server for message relay.",
           "End-to-end encryption on Matrix is opt-in, according to the project.",
-          "Version 2026.12.696, last update 25 December 2026.",
+          "Version 2027.1.1, last update 1 January 2027.",
           "Releases appear very often, sometimes several in a day."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested MindRoom. This review rests on the project’s repository, documentation and website."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -139,8 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Tools: the [security documentation](https://docs.mindroom.chat/architecture/security-posture/) calls a worker container the only security boundary between an agent and the MindRoom runtime.",
           "Model logins: a subscription login such as Codex is offered; check that provider's terms first. The same applies to chat bridges: check each service's terms.",
           "Alternatives: [Moltis](/power-local-llm/moltis-review), [QwenPaw](/power-local-llm/qwenpaw-review) or [OpenAgent](/power-local-llm/openagent-review)."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested MindRoom."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -196,10 +217,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Last update",
-            "How to get it": "25 December 2026 (version 2026.12.696)"
+            "How to get it": "1 January 2027 (version 2027.1.1)"
           }
         ],
-        "note": "Version reviewed: 2026.12.696. The phone apps are chat clients; the agents run on the computer or server you set up."
+        "note": "Version reviewed: 2027.1.1. The phone apps are chat clients; the agents run on the computer or server you set up."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up MindRoom",
+        "content": [
+          "**Steps from the getting-started page.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Install uv and prepare a model",
+            "whyItMatters": "uv installs Python when needed; have an API key, a subscription login or a local model through Ollama or llama.cpp."
+          },
+          {
+            "title": "Sign in",
+            "whyItMatters": "Create your MindRoom Chat account at chat.mindroom.chat."
+          },
+          {
+            "title": "Run MindRoom",
+            "whyItMatters": "Run `uvx mindroom run`; press Enter for MindRoom Chat or pick your own Matrix server."
+          },
+          {
+            "title": "Choose the model",
+            "whyItMatters": "Pick a provider from the menu; running Ollama models are detected."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**Requirements depend on how you run it.**"
+        ],
+        "items": [
+          "macOS app: macOS 14 or later on Apple silicon; Intel Macs are not supported.",
+          "Built-in local models in the app range from Qwen 3.5 2B (8 to 15 GB of memory) to Qwen 3.8 27B (32 GB or more)."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -215,18 +272,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Deployment:** from one laptop to Kubernetes with Helm charts."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "content": [
+          "**Uses the project describes.**"
+        ],
+        "items": [
+          "Message an agent like a contact, or add agents and teams to a room with other people.",
+          "Send a voice message or join a voice call with an agent.",
+          "Approve a tool action before the agent runs it."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "content": [
+          "**Based on the documentation.**"
+        ],
+        "items": [
+          "Skipping provider setup: connect it later in the dashboard or `~/.mindroom/.env`, then restart `mindroom run`.",
+          "Trying the macOS app on an Intel Mac.",
+          "Assuming rooms are encrypted: end-to-end encryption is opt-in."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Permissions",
         "content": [
           "**Chat content and model requests are separate paths.** Messages go through the Matrix server you use; the text an agent processes goes to the model provider you pick, or stays on the machine with a local model.",
           "The macOS app offers built-in local models by memory size, from Qwen 3.5 2B on 8 to 15 GB up to Qwen 3.8 27B from 32 GB, with an 8,192-token local context."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "We did not inspect network traffic or verify the encryption."
-          }
         ]
       },
       "vsAlternatives": {
@@ -259,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Single binary with a web interface and document knowledge base"
           }
         ],
-        "note": "Check current platforms and prices on each page; none was tested against MindRoom."
+        "note": "Check current platforms and prices on each page."
       },
       "faq": {
         "id": "faq",
@@ -297,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — local models, requirements and the hosted relay",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — what a homeserver operator can read",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — where the security boundary lies",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — release published on 25 December 2026"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — release published on 1 January 2027"
         ]
       },
       "relatedReading": {
@@ -312,18 +387,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom-Schnellstart leitet Chats über eigenen Server",
-    "seoTitle": "MindRoom-Schnellstart leitet Chats über eigenen Server",
-    "intro": "MindRoom ist ein quelloffenes System, das KI-Agenten in Matrix-Chaträume setzt und eigene Chat-Apps mitbringt, beschrieben auf der [Website](https://mindroom.chat). Besprochen wird Version 2026.12.696, das letzte Update stammt vom 25. Dezember 2026. Grundlage sind Website, Repository und Dokumentation, gelesen am 25. Dezember 2026; PromptQuorum hat MindRoom weder installiert noch getestet.",
-    "metaDescription": "MindRoom Review: quelloffene KI-Agenten in Matrix-Chats. Was auf Ihrem Rechner läuft, was der gehostete Server weiterleitet und wie Selbsthosting geht.",
-    "twitterDescription": "MindRoom Review: Im Schnellstart laufen die Agenten lokal, die Chatnachrichten gehen aber über einen gehosteten Matrix-Server.",
+    "title": "MindRoom Review: KI-Agenten anschreiben wie Kontakte",
+    "seoTitle": "MindRoom Review: KI-Agenten anschreiben wie Kontakte",
+    "intro": "MindRoom ist ein quelloffenes System, das KI-Agenten in Matrix-Chaträume setzt und eigene Chat-Apps mitbringt, beschrieben auf der [Website](https://mindroom.chat). Besprochen wird Version 2027.1.1, das letzte Update stammt vom 1. Januar 2027.",
+    "metaDescription": "MindRoom Review: quelloffene KI-Agenten, die Sie auf Matrix wie Kontakte anschreiben, auch mit lokalen Modellen. Einrichtung, Datenweg, Alternativen.",
+    "twitterDescription": "MindRoom Review: KI-Agenten als Chatkontakte auf Matrix, mit Brücken und lokalen Modellen.",
     "audience": "Menschen, die eigene Agenten per Chat-App ansprechen wollen und wissen möchten, wohin die Nachrichten gehen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -346,11 +421,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoom betreibt KI-Agenten, die Sie wie Kontakte anschreiben, auf Matrix und über Brücken auch in anderen Chatdiensten.** **Im Schnellstart laufen sie auf Ihrem Rechner, Ihre Nachrichten gehen jedoch über den gehosteten Server mindroom.chat.**",
+    "leadAnswerBlock": "**MindRoom macht KI-Agenten zu Chatkontakten auf Matrix, mit Brücken zu Slack, Telegram, WhatsApp und Discord.** Im Schnellstart laufen sie auf Ihrem Rechner, die Nachrichten gehen über den gehosteten Server mindroom.chat; eine vollständig selbst gehostete Variante ist dokumentiert.",
     "quickAnswerTop": {
       "de": {
         "question": "Bleibt bei MindRoom alles auf meinem Rechner?",
-        "answer": "Im Schnellstart nicht. Laut Dokumentation laufen die Agenten auf Ihrem Mac, während der gehostete Matrix-Server mindroom.chat ihre Nachrichten weiterleitet. Den Server selbst zu hosten ist die dokumentierte Alternative.",
+        "answer": "Im Schnellstart nicht: Sie schreiben Ihren Agenten als Matrix-Kontakten, und die Nachrichten laufen über einen gehosteten Server. Laut Dokumentation laufen die Agenten auf Ihrem Mac, während der gehostete Matrix-Server mindroom.chat ihre Nachrichten weiterleitet. Den Server selbst zu hosten ist die dokumentierte Alternative.",
         "bullets": [
           "Cloud- oder lokale Modelle, darunter Ollama und llama.cpp.",
           "macOS-App für Apple Silicon oder ein `uvx`-Befehl.",
@@ -377,8 +452,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "MindRoom einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware"
+      },
+      {
         "label": "Was die Software kann",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Berechtigungen",
@@ -423,8 +514,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Schnellstart und macOS-App nutzen den gehosteten Matrix-Server für die Weiterleitung.",
           "Ende-zu-Ende-Verschlüsselung auf Matrix ist laut Projekt optional.",
-          "Version 2026.12.696, letztes Update 25. Dezember 2026.",
+          "Version 2027.1.1, letztes Update 1. Januar 2027.",
           "Versionen erscheinen sehr häufig, teils mehrere am Tag."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat MindRoom nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation und Website des Projekts."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -437,8 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Werkzeuge: Die [Sicherheitsdokumentation](https://docs.mindroom.chat/architecture/security-posture/) nennt einen Worker-Container die einzige Sicherheitsgrenze zwischen Agent und MindRoom-Laufzeit.",
           "Modellzugang: Angeboten wird auch die Anmeldung mit einem Abo wie Codex; prüfen Sie vorher die Bedingungen des Anbieters. Das gilt auch für Chat-Brücken: Prüfen Sie die Bedingungen jedes Dienstes.",
           "Alternativen: [Moltis](/de/power-local-llm/moltis-review), [QwenPaw](/de/power-local-llm/qwenpaw-review) oder [OpenAgent](/de/power-local-llm/openagent-review)."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat MindRoom nicht installiert oder getestet."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -494,10 +590,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Letztes Update",
-            "So bekommen Sie es": "25. Dezember 2026 (Version 2026.12.696)"
+            "So bekommen Sie es": "1. Januar 2027 (Version 2027.1.1)"
           }
         ],
-        "note": "Besprochene Version: 2026.12.696. Die Handy-Apps sind Chat-Clients; die Agenten laufen auf dem Rechner oder Server, den Sie einrichten."
+        "note": "Besprochene Version: 2027.1.1. Die Handy-Apps sind Chat-Clients; die Agenten laufen auf dem Rechner oder Server, den Sie einrichten."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "MindRoom einrichten",
+        "content": [
+          "**Schritte laut Einstiegsseite.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "uv installieren und Modell bereithalten",
+            "whyItMatters": "uv installiert bei Bedarf Python; nötig ist ein API-Schlüssel, ein Abo-Login oder ein lokales Modell über Ollama oder llama.cpp."
+          },
+          {
+            "title": "Anmelden",
+            "whyItMatters": "Das MindRoom-Chat-Konto unter chat.mindroom.chat anlegen."
+          },
+          {
+            "title": "MindRoom starten",
+            "whyItMatters": "`uvx mindroom run` ausführen; Enter für MindRoom Chat oder einen eigenen Matrix-Server wählen."
+          },
+          {
+            "title": "Modell wählen",
+            "whyItMatters": "Im Menü einen Anbieter wählen; laufende Ollama-Modelle werden erkannt."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Die Anforderungen hängen von der Betriebsart ab.**"
+        ],
+        "items": [
+          "macOS-App: macOS 14 oder neuer auf Apple Silicon; Intel-Macs werden nicht unterstützt.",
+          "Die lokalen Modelle der App reichen von Qwen 3.5 2B (8 bis 15 GB Speicher) bis Qwen 3.8 27B (ab 32 GB)."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -513,18 +645,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Betrieb:** vom einzelnen Laptop bis Kubernetes mit Helm-Charts."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "content": [
+          "**Nutzungen laut Projekt.**"
+        ],
+        "items": [
+          "Einem Agenten wie einem Kontakt schreiben oder Agenten und Teams in einen Raum mit anderen holen.",
+          "Eine Sprachnachricht senden oder mit einem Agenten telefonieren.",
+          "Eine Werkzeugaktion freigeben, bevor der Agent sie ausführt."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "content": [
+          "**Nach der Dokumentation.**"
+        ],
+        "items": [
+          "Anbieter-Einrichtung überspringen: später im Dashboard oder in `~/.mindroom/.env` nachholen und `mindroom run` neu starten.",
+          "Die macOS-App auf einem Intel-Mac versuchen.",
+          "Annehmen, Räume seien verschlüsselt: Ende-zu-Ende-Verschlüsselung muss aktiviert werden."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Berechtigungen",
         "content": [
           "**Chatinhalte und Modellanfragen sind getrennte Wege.** Nachrichten laufen über den genutzten Matrix-Server; der verarbeitete Text geht an den gewählten Modellanbieter oder bleibt bei einem lokalen Modell auf dem Rechner.",
           "Die macOS-App bietet eingebaute lokale Modelle nach Speichergröße an, von Qwen 3.5 2B bei 8 bis 15 GB bis Qwen 3.8 27B ab 32 GB, mit 8.192 Token Kontext lokal."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Wir haben weder den Netzwerkverkehr untersucht noch die Verschlüsselung geprüft."
-          }
         ]
       },
       "vsAlternatives": {
@@ -557,7 +707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Einzelne Programmdatei mit Weboberfläche und Dokumenten-Wissensbasis"
           }
         ],
-        "note": "Prüfen Sie aktuelle Plattformen und Preise auf den jeweiligen Seiten; keine wurde gegen MindRoom getestet."
+        "note": "Prüfen Sie aktuelle Plattformen und Preise auf den jeweiligen Seiten."
       },
       "faq": {
         "id": "faq",
@@ -595,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — lokale Modelle, Anforderungen und gehosteter Relay-Server",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — was ein Homeserver-Betreiber lesen kann",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — wo die Sicherheitsgrenze liegt",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — Version vom 25. Dezember 2026"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — Version vom 1. Januar 2027"
         ]
       },
       "relatedReading": {
@@ -610,18 +760,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom : le démarrage rapide passe par son serveur",
-    "seoTitle": "MindRoom : le démarrage rapide passe par son serveur",
-    "intro": "MindRoom est un système open source qui place des agents d'IA dans des salons de discussion Matrix, avec ses propres applications, présenté sur son [site](https://mindroom.chat). La version examinée est la 2026.12.696, dont la dernière mise à jour date du 25 décembre 2026. Cet avis repose sur le site, le dépôt et la documentation, consultés le 25 décembre 2026 ; PromptQuorum ne l'a ni installé ni testé.",
-    "metaDescription": "Avis MindRoom : agents d'IA open source dans des salons Matrix. Ce qui tourne chez vous, ce que le serveur hébergé relaie et comment tout héberger.",
-    "twitterDescription": "Avis MindRoom : avec le démarrage rapide, les agents tournent chez vous mais un serveur Matrix hébergé transporte les messages.",
+    "title": "MindRoom Review : des agents IA comme des contacts",
+    "seoTitle": "MindRoom Review : des agents IA comme des contacts",
+    "intro": "MindRoom est un système open source qui place des agents d'IA dans des salons de discussion Matrix, avec ses propres applications, présenté sur son [site](https://mindroom.chat). La version examinée est la 2027.1.1, dont la dernière mise à jour date du 1er janvier 2027.",
+    "metaDescription": "MindRoom Review : des agents IA open source à contacter sur Matrix, avec modèles locaux. Installation, relais hébergé, chiffrement et alternatives.",
+    "twitterDescription": "MindRoom Review : des agents IA comme contacts sur Matrix, avec passerelles et modèles locaux.",
     "audience": "Ceux qui veulent parler à leurs propres agents depuis une messagerie et savoir où vont les messages.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -644,11 +794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoom fait tourner des agents d'IA que vous contactez comme des personnes, sur Matrix et via des passerelles vers d'autres messageries.** **Avec le démarrage rapide ils tournent chez vous, mais vos messages passent par le serveur hébergé mindroom.chat.**",
+    "leadAnswerBlock": "**MindRoom fait des agents d’IA des contacts de messagerie sur Matrix, avec des passerelles vers Slack, Telegram, WhatsApp et Discord.** Avec le démarrage rapide ils tournent chez vous et les messages passent par le serveur hébergé mindroom.chat ; une installation entièrement auto-hébergée est documentée.",
     "quickAnswerTop": {
       "fr": {
         "question": "MindRoom garde-t-il tout sur mon ordinateur ?",
-        "answer": "Pas avec le démarrage rapide. La documentation indique que les agents tournent sur votre Mac tandis que le serveur Matrix hébergé mindroom.chat relaie leurs messages. Héberger soi-même le serveur est l'alternative documentée.",
+        "answer": "Pas avec le démarrage rapide : vous écrivez à vos agents comme à des contacts Matrix, et les messages passent par un serveur hébergé. La documentation indique que les agents tournent sur votre Mac tandis que le serveur Matrix hébergé mindroom.chat relaie leurs messages. Héberger soi-même le serveur est l'alternative documentée.",
         "bullets": [
           "Modèles cloud ou locaux, dont Ollama et llama.cpp.",
           "Application macOS pour Apple Silicon ou une commande `uvx`.",
@@ -675,8 +825,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurer MindRoom",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
+      },
+      {
         "label": "Ce que fait l'outil",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et autorisations",
@@ -721,8 +887,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Le démarrage rapide et l'app macOS passent par le serveur Matrix hébergé.",
           "Selon le projet, le chiffrement de bout en bout sur Matrix est optionnel.",
-          "Version 2026.12.696, dernière mise à jour le 25 décembre 2026.",
+          "Version 2027.1.1, dernière mise à jour le 1er janvier 2027.",
           "Les versions paraissent très souvent, parfois plusieurs par jour."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé MindRoom en conditions réelles. Cet avis s’appuie sur le dépôt, la documentation et le site du projet."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -735,8 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Outils : la [documentation de sécurité](https://docs.mindroom.chat/architecture/security-posture/) désigne un conteneur worker comme seule frontière entre un agent et le moteur MindRoom.",
           "Accès aux modèles : une connexion par abonnement comme Codex est proposée ; vérifiez d'abord les conditions du fournisseur. Il en va de même des passerelles : vérifiez les conditions de chaque service.",
           "Alternatives : [Moltis](/fr/power-local-llm/moltis-review), [QwenPaw](/fr/power-local-llm/qwenpaw-review) ou [OpenAgent](/fr/power-local-llm/openagent-review)."
-        ],
-        "note": "Consulté le 25 décembre 2026 ; PromptQuorum n'a ni installé ni testé MindRoom."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -792,10 +963,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Dernière mise à jour",
-            "Comment l'obtenir": "25 décembre 2026 (version 2026.12.696)"
+            "Comment l'obtenir": "1er janvier 2027 (version 2027.1.1)"
           }
         ],
-        "note": "Version examinée : 2026.12.696. Les applications mobiles sont des clients ; les agents tournent sur l'ordinateur ou le serveur que vous configurez."
+        "note": "Version examinée : 2027.1.1. Les applications mobiles sont des clients ; les agents tournent sur l'ordinateur ou le serveur que vous configurez."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurer MindRoom",
+        "content": [
+          "**Étapes de la page de démarrage.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Installer uv et prévoir un modèle",
+            "whyItMatters": "uv installe Python au besoin ; prévoyez une clé d’API, un abonnement ou un modèle local via Ollama ou llama.cpp."
+          },
+          {
+            "title": "Se connecter",
+            "whyItMatters": "Créez le compte MindRoom Chat sur chat.mindroom.chat."
+          },
+          {
+            "title": "Lancer MindRoom",
+            "whyItMatters": "Exécutez `uvx mindroom run` ; Entrée pour MindRoom Chat ou choisissez votre serveur Matrix."
+          },
+          {
+            "title": "Choisir le modèle",
+            "whyItMatters": "Sélectionnez un fournisseur ; les modèles Ollama en cours sont détectés."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Les exigences dépendent du mode d’installation.**"
+        ],
+        "items": [
+          "Application macOS : macOS 14 ou plus sur Apple Silicon ; les Mac Intel ne sont pas pris en charge.",
+          "Les modèles locaux de l’app vont de Qwen 3.5 2B (8 à 15 Go de mémoire) à Qwen 3.8 27B (32 Go et plus)."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -811,18 +1018,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Déploiement :** d'un portable à Kubernetes avec des charts Helm."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "content": [
+          "**Usages décrits par le projet.**"
+        ],
+        "items": [
+          "Écrire à un agent comme à un contact, ou ajouter agents et équipes à un salon avec d’autres personnes.",
+          "Envoyer un message vocal ou appeler un agent.",
+          "Approuver une action d’outil avant son exécution."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "content": [
+          "**D’après la documentation.**"
+        ],
+        "items": [
+          "Sauter la configuration du fournisseur : complétez-la dans le tableau de bord ou `~/.mindroom/.env`, puis relancez `mindroom run`.",
+          "Essayer l’app macOS sur un Mac Intel.",
+          "Croire les salons chiffrés : le chiffrement de bout en bout est à activer."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et autorisations",
         "content": [
           "**Les messages et les requêtes au modèle suivent deux chemins.** Les messages passent par le serveur Matrix utilisé ; le texte traité va au fournisseur choisi, ou reste sur la machine avec un modèle local.",
           "L'app macOS propose des modèles locaux selon la mémoire, de Qwen 3.5 2B avec 8 à 15 Go à Qwen 3.8 27B dès 32 Go, avec un contexte local de 8 192 tokens."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Nous n'avons ni inspecté le trafic réseau ni vérifié le chiffrement."
-          }
         ]
       },
       "vsAlternatives": {
@@ -855,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Binaire unique avec interface web et base documentaire"
           }
         ],
-        "note": "Vérifiez les plateformes et les prix actuels sur chaque page ; aucune n'a été testée face à MindRoom."
+        "note": "Vérifiez les plateformes et les prix actuels sur chaque page."
       },
       "faq": {
         "id": "faq",
@@ -893,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — modèles locaux, prérequis et relais hébergé",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — ce qu'un opérateur de serveur peut lire",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — où se situe la frontière de sécurité",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — version publiée le 25 décembre 2026"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — version publiée le 1er janvier 2027"
         ]
       },
       "relatedReading": {
@@ -908,18 +1133,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom: el inicio rápido pasa por su servidor propio",
-    "seoTitle": "MindRoom: el inicio rápido pasa por su servidor propio",
-    "intro": "MindRoom es un sistema de código abierto que coloca agentes de IA en salas de chat de Matrix, con sus propias apps, descrito en su [sitio](https://mindroom.chat). La versión reseñada es la 2026.12.696 y su última actualización es del 25 de diciembre de 2026. La reseña se basa en el sitio, el repositorio y la documentación, leídos el 25 de diciembre de 2026; PromptQuorum no lo ha instalado ni probado.",
-    "metaDescription": "Reseña de MindRoom: agentes de IA abiertos en salas Matrix. Qué corre en tu equipo, qué retransmite el servidor alojado y cómo alojarlo todo tú.",
-    "twitterDescription": "Reseña de MindRoom: con el inicio rápido los agentes corren en tu equipo, pero un servidor Matrix alojado lleva los mensajes.",
+    "title": "MindRoom Review: agentes de IA como contactos de chat",
+    "seoTitle": "MindRoom Review: agentes de IA como contactos de chat",
+    "intro": "MindRoom es un sistema de código abierto que coloca agentes de IA en salas de chat de Matrix, con sus propias apps, descrito en su [sitio](https://mindroom.chat). La versión reseñada es la 2027.1.1 y su última actualización es del 1 de enero de 2027.",
+    "metaDescription": "MindRoom Review: agentes de IA de código abierto a los que escribes en Matrix, con modelos locales. Instalación, servidor alojado y cifrado.",
+    "twitterDescription": "MindRoom Review: agentes de IA como contactos en Matrix, con puentes y modelos locales.",
     "audience": "Quienes quieren hablar con sus agentes desde una mensajería y saber adónde van los mensajes.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -942,11 +1167,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoom ejecuta agentes de IA a los que escribes como a contactos, en Matrix y mediante puentes en otros chats.** **Con el inicio rápido corren en tu equipo, pero tus mensajes pasan por el servidor alojado mindroom.chat.**",
+    "leadAnswerBlock": "**MindRoom convierte agentes de IA en contactos de chat en Matrix, con puentes a Slack, Telegram, WhatsApp y Discord.** Con el inicio rápido corren en tu equipo y los mensajes pasan por el servidor alojado mindroom.chat; hay una instalación completamente autoalojada documentada.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Se queda todo en mi equipo con MindRoom?",
-        "answer": "Con el inicio rápido, no. La documentación indica que los agentes corren en tu Mac mientras el servidor Matrix alojado mindroom.chat retransmite sus mensajes. Alojar el servidor por tu cuenta es la alternativa documentada.",
+        "answer": "Con el inicio rápido, no: escribes a tus agentes como contactos de Matrix y los mensajes pasan por un servidor alojado. La documentación indica que los agentes corren en tu Mac mientras el servidor Matrix alojado mindroom.chat retransmite sus mensajes. Alojar el servidor por tu cuenta es la alternativa documentada.",
         "bullets": [
           "Modelos en la nube o locales, incluidos Ollama y llama.cpp.",
           "App para macOS en Apple Silicon o una orden `uvx`.",
@@ -973,8 +1198,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurar MindRoom",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "Qué hace",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y permisos",
@@ -1019,8 +1260,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "El inicio rápido y la app de macOS usan el servidor Matrix alojado.",
           "Según el proyecto, el cifrado de extremo a extremo en Matrix es opcional.",
-          "Versión 2026.12.696, última actualización el 25 de diciembre de 2026.",
+          "Versión 2027.1.1, última actualización el 1 de enero de 2027.",
           "Salen versiones muy a menudo, a veces varias en un día."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado MindRoom en la práctica. Esta reseña se basa en el repositorio, la documentación y la web del proyecto."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1033,8 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Herramientas: la [documentación de seguridad](https://docs.mindroom.chat/architecture/security-posture/) describe un contenedor worker como la única frontera entre un agente y el motor de MindRoom.",
           "Acceso a modelos: se ofrece iniciar sesión con una suscripción como Codex; revisa antes las condiciones del proveedor. Lo mismo vale para los puentes de chat: revisa las condiciones de cada servicio.",
           "Alternativas: [Moltis](/es/power-local-llm/moltis-review), [QwenPaw](/es/power-local-llm/qwenpaw-review) u [OpenAgent](/es/power-local-llm/openagent-review)."
-        ],
-        "note": "Consultado el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado MindRoom."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -1090,10 +1336,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Última actualización",
-            "Cómo obtenerlo": "25 de diciembre de 2026 (versión 2026.12.696)"
+            "Cómo obtenerlo": "1 de enero de 2027 (versión 2027.1.1)"
           }
         ],
-        "note": "Versión reseñada: 2026.12.696. Las apps móviles son clientes de chat; los agentes corren en el equipo o servidor que configures."
+        "note": "Versión reseñada: 2027.1.1. Las apps móviles son clientes de chat; los agentes corren en el equipo o servidor que configures."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar MindRoom",
+        "content": [
+          "**Pasos de la página de inicio.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Instala uv y prepara un modelo",
+            "whyItMatters": "uv instala Python si hace falta; ten una clave de API, una suscripción o un modelo local con Ollama o llama.cpp."
+          },
+          {
+            "title": "Inicia sesión",
+            "whyItMatters": "Crea tu cuenta de MindRoom Chat en chat.mindroom.chat."
+          },
+          {
+            "title": "Ejecuta MindRoom",
+            "whyItMatters": "Lanza `uvx mindroom run`; pulsa Intro para MindRoom Chat o elige tu servidor Matrix."
+          },
+          {
+            "title": "Elige el modelo",
+            "whyItMatters": "Selecciona un proveedor; los modelos de Ollama en marcha se detectan."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Dependen de cómo lo ejecutes.**"
+        ],
+        "items": [
+          "App de macOS: macOS 14 o posterior en Apple silicon; no admite Mac Intel.",
+          "Los modelos locales de la app van de Qwen 3.5 2B (8 a 15 GB de memoria) a Qwen 3.8 27B (32 GB o más)."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -1109,18 +1391,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Despliegue:** desde un portátil hasta Kubernetes con charts de Helm."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "content": [
+          "**Usos que describe el proyecto.**"
+        ],
+        "items": [
+          "Escribir a un agente como a un contacto o sumar agentes y equipos a una sala con otras personas.",
+          "Enviar un mensaje de voz o hacer una llamada con un agente.",
+          "Aprobar una acción de herramienta antes de que se ejecute."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "content": [
+          "**Según la documentación.**"
+        ],
+        "items": [
+          "Saltarse la configuración del proveedor: complétala en el panel o en `~/.mindroom/.env` y reinicia `mindroom run`.",
+          "Probar la app de macOS en un Mac Intel.",
+          "Dar por cifradas las salas: el cifrado de extremo a extremo es opcional."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y permisos",
         "content": [
           "**Los mensajes y las peticiones al modelo siguen rutas distintas.** Los mensajes pasan por el servidor Matrix que uses; el texto procesado va al proveedor elegido o se queda en el equipo con un modelo local.",
           "La app de macOS ofrece modelos locales según la memoria, desde Qwen 3.5 2B con 8 a 15 GB hasta Qwen 3.8 27B desde 32 GB, con 8.192 tokens de contexto local."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "No inspeccionamos el tráfico de red ni verificamos el cifrado."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1153,7 +1453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Binario único con interfaz web y base documental"
           }
         ],
-        "note": "Comprueba las plataformas y precios actuales en cada página; ninguna se ha probado frente a MindRoom."
+        "note": "Comprueba las plataformas y precios actuales en cada página."
       },
       "faq": {
         "id": "faq",
@@ -1191,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — modelos locales, requisitos y relé alojado",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — qué puede leer el operador del servidor",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — dónde está la frontera de seguridad",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — versión publicada el 25 de diciembre de 2026"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — versión publicada el 1 de enero de 2027"
         ]
       },
       "relatedReading": {
@@ -1206,18 +1506,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom: o início rápido passa pelo servidor próprio",
-    "seoTitle": "MindRoom: o início rápido passa pelo servidor próprio",
-    "intro": "O MindRoom é um sistema de código aberto que coloca agentes de IA em salas de chat do Matrix, com apps próprios, descrito no [site](https://mindroom.chat). A versão analisada é a 2026.12.696, e a última atualização foi em 25 de dezembro de 2026. A análise se baseia no site, no repositório e na documentação, lidos em 25 de dezembro de 2026; o PromptQuorum não o instalou nem testou.",
-    "metaDescription": "Análise do MindRoom: agentes de IA abertos em salas Matrix. O que roda no seu computador, o que o servidor hospedado repassa e como hospedar tudo.",
-    "twitterDescription": "Análise do MindRoom: no início rápido os agentes rodam no seu computador, mas um servidor Matrix hospedado leva as mensagens.",
+    "title": "MindRoom Review: agentes de IA como contatos de chat",
+    "seoTitle": "MindRoom Review: agentes de IA como contatos de chat",
+    "intro": "O MindRoom é um sistema de código aberto que coloca agentes de IA em salas de chat do Matrix, com apps próprios, descrito no [site](https://mindroom.chat). A versão analisada é a 2027.1.1, e a última atualização foi em 1º de janeiro de 2027.",
+    "metaDescription": "MindRoom Review: agentes de IA de código aberto que você chama no Matrix, com modelos locais. Instalação, servidor hospedado e criptografia.",
+    "twitterDescription": "MindRoom Review: agentes de IA como contatos no Matrix, com pontes e modelos locais.",
     "audience": "Quem quer conversar com seus agentes por um mensageiro e saber para onde vão as mensagens.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1240,11 +1540,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**O MindRoom roda agentes de IA que você chama como contatos, no Matrix e, por pontes, em outros chats.** **No início rápido eles rodam no seu computador, mas suas mensagens passam pelo servidor hospedado mindroom.chat.**",
+    "leadAnswerBlock": "**O MindRoom transforma agentes de IA em contatos de chat no Matrix, com pontes para Slack, Telegram, WhatsApp e Discord.** No início rápido eles rodam no seu computador e as mensagens passam pelo servidor hospedado mindroom.chat; há uma instalação totalmente auto-hospedada documentada.",
     "quickAnswerTop": {
       "pt": {
         "question": "Com o MindRoom tudo fica no meu computador?",
-        "answer": "No início rápido, não. A documentação diz que os agentes rodam no seu Mac enquanto o servidor Matrix hospedado mindroom.chat repassa as mensagens. Hospedar o servidor por conta própria é a alternativa documentada.",
+        "answer": "No início rápido, não: você escreve aos agentes como contatos do Matrix, e as mensagens passam por um servidor hospedado. A documentação diz que os agentes rodam no seu Mac enquanto o servidor Matrix hospedado mindroom.chat repassa as mensagens. Hospedar o servidor por conta própria é a alternativa documentada.",
         "bullets": [
           "Modelos em nuvem ou locais, incluindo Ollama e llama.cpp.",
           "App para macOS em Apple Silicon ou um comando `uvx`.",
@@ -1271,8 +1571,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurar o MindRoom",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "O que ele faz",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e permissões",
@@ -1317,8 +1633,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Início rápido e app do macOS usam o servidor Matrix hospedado.",
           "Segundo o projeto, a criptografia de ponta a ponta no Matrix é opcional.",
-          "Versão 2026.12.696, última atualização em 25 de dezembro de 2026.",
+          "Versão 2027.1.1, última atualização em 1º de janeiro de 2027.",
           "Saem versões com muita frequência, às vezes várias no mesmo dia."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o MindRoom na prática. Esta análise se baseia no repositório, na documentação e no site do projeto."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1331,8 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ferramentas: a [documentação de segurança](https://docs.mindroom.chat/architecture/security-posture/) aponta um contêiner worker como o único limite entre um agente e o motor do MindRoom.",
           "Acesso a modelos: há login com assinatura como o Codex; confira antes os termos do provedor. O mesmo vale para as pontes de chat: confira os termos de cada serviço.",
           "Alternativas: [Moltis](/pt/power-local-llm/moltis-review), [QwenPaw](/pt/power-local-llm/qwenpaw-review) ou [OpenAgent](/pt/power-local-llm/openagent-review)."
-        ],
-        "note": "Consultado em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o MindRoom."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -1388,10 +1709,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Última atualização",
-            "Como obter": "25 de dezembro de 2026 (versão 2026.12.696)"
+            "Como obter": "1º de janeiro de 2027 (versão 2027.1.1)"
           }
         ],
-        "note": "Versão analisada: 2026.12.696. Os apps de celular são clientes de chat; os agentes rodam no computador ou servidor que você configurar."
+        "note": "Versão analisada: 2027.1.1. Os apps de celular são clientes de chat; os agentes rodam no computador ou servidor que você configurar."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o MindRoom",
+        "content": [
+          "**Passos da página de introdução.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Instale o uv e tenha um modelo",
+            "whyItMatters": "O uv instala o Python se preciso; tenha uma chave de API, uma assinatura ou um modelo local via Ollama ou llama.cpp."
+          },
+          {
+            "title": "Entre",
+            "whyItMatters": "Crie a conta do MindRoom Chat em chat.mindroom.chat."
+          },
+          {
+            "title": "Rode o MindRoom",
+            "whyItMatters": "Execute `uvx mindroom run`; Enter para o MindRoom Chat ou escolha seu servidor Matrix."
+          },
+          {
+            "title": "Escolha o modelo",
+            "whyItMatters": "Selecione um provedor; modelos do Ollama em execução são detectados."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Dependem da forma de execução.**"
+        ],
+        "items": [
+          "App macOS: macOS 14 ou superior em Apple silicon; Macs Intel não são suportados.",
+          "Os modelos locais do app vão do Qwen 3.5 2B (8 a 15 GB de memória) ao Qwen 3.8 27B (32 GB ou mais)."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -1407,18 +1764,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Implantação:** de um notebook ao Kubernetes com charts Helm."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "content": [
+          "**Usos descritos pelo projeto.**"
+        ],
+        "items": [
+          "Escrever a um agente como a um contato, ou colocar agentes e equipes numa sala com outras pessoas.",
+          "Enviar uma mensagem de voz ou ligar para um agente.",
+          "Aprovar uma ação de ferramenta antes de ela rodar."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "content": [
+          "**Conforme a documentação.**"
+        ],
+        "items": [
+          "Pular a configuração do provedor: conclua no painel ou em `~/.mindroom/.env` e reinicie `mindroom run`.",
+          "Tentar o app macOS num Mac Intel.",
+          "Achar que as salas são criptografadas: a criptografia de ponta a ponta é opcional."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e permissões",
         "content": [
           "**Mensagens e pedidos ao modelo seguem caminhos diferentes.** As mensagens passam pelo servidor Matrix usado; o texto processado vai ao provedor escolhido ou fica no computador com um modelo local.",
           "O app do macOS oferece modelos locais conforme a memória, do Qwen 3.5 2B com 8 a 15 GB ao Qwen 3.8 27B a partir de 32 GB, com 8.192 tokens de contexto local."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Não inspecionamos o tráfego de rede nem verificamos a criptografia."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1451,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Binário único com interface web e base de documentos"
           }
         ],
-        "note": "Confira plataformas e preços atuais em cada página; nenhuma foi testada contra o MindRoom."
+        "note": "Confira plataformas e preços atuais em cada página."
       },
       "faq": {
         "id": "faq",
@@ -1489,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — modelos locais, requisitos e retransmissor hospedado",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — o que o operador do servidor consegue ler",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — onde fica o limite de segurança",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — versão publicada em 25 de dezembro de 2026"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — versão publicada em 1º de janeiro de 2027"
         ]
       },
       "relatedReading": {
@@ -1504,18 +1879,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoomの簡易導入は自社サーバー経由で会話",
-    "seoTitle": "MindRoomの簡易導入は自社サーバー経由で会話",
-    "intro": "MindRoomは、AIエージェントをMatrixのチャットルームに参加させるオープンソースのシステムで、独自のチャットアプリもあります（[公式サイト](https://mindroom.chat)）。対象バージョンは2026.12.696、最終更新は2026年12月25日です。本稿は公式サイト、リポジトリ、ドキュメントを2026年12月25日に確認した内容に基づき、PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "MindRoomレビュー。Matrixのチャットで使うオープンソースAIエージェント。手元で動く部分、ホスト型サーバーが中継する内容、全体のセルフホスト方法を解説します。",
-    "twitterDescription": "MindRoomの簡易導入ではエージェントは手元で動きますが、メッセージはホスト型Matrixサーバーを通ります。",
+    "title": "MindRoomレビュー：連絡先のように話せるAIエージェント",
+    "seoTitle": "MindRoomレビュー：連絡先のように話せるAIエージェント",
+    "intro": "MindRoomは、AIエージェントをMatrixのチャットルームに参加させるオープンソースのシステムで、独自のチャットアプリもあります（[公式サイト](https://mindroom.chat)）。対象バージョンは2027.1.1、最終更新は2027年1月1日です。",
+    "metaDescription": "MindRoomレビュー：Matrixで連絡先のように話せるオープンソースのAIエージェント。ローカルモデル対応、導入手順、中継サーバー、暗号化。",
+    "twitterDescription": "MindRoomレビュー：Matrix上の連絡先として使うAIエージェント。ブリッジとローカルモデル対応。",
     "audience": "チャットアプリから自分のエージェントと話したい人で、メッセージの行き先が気になる人。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1538,11 +1913,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoomは、連絡先のようにメッセージを送れるAIエージェントをMatrix上で動かし、ブリッジで他のチャットにもつなぎます。** **簡易導入ではエージェントは手元で動きますが、メッセージはホスト型のmindroom.chatサーバーを経由します。**",
+    "leadAnswerBlock": "**MindRoomはAIエージェントをMatrixのチャット相手にし、SlackやTelegram、WhatsApp、Discordへのブリッジも備えます。**簡易導入ではエージェントは手元で動き、メッセージはホスト型のmindroom.chatサーバーを経由します。全体を自分で運用する構成も文書化されています。",
     "quickAnswerTop": {
       "ja": {
         "question": "MindRoomはすべて手元に残りますか。",
-        "answer": "簡易導入では残りません。ドキュメントによると、エージェントはMacで動き、ホスト型のMatrixサーバーmindroom.chatがメッセージを中継します。サーバーを自分で運用する方法も用意されています。",
+        "answer": "簡易導入では残りません。エージェントにはMatrixの連絡先としてメッセージを送り、そのメッセージはホスト型サーバーを経由します。ドキュメントによると、エージェントはMacで動き、ホスト型のMatrixサーバーmindroom.chatがメッセージを中継します。サーバーを自分で運用する方法も用意されています。",
         "bullets": [
           "Ollamaやllama.cppを含むローカルモデルとクラウドに対応。",
           "Apple Silicon向けmacOSアプリ、または`uvx`コマンド1つ。",
@@ -1569,8 +1944,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "MindRoomの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
         "label": "できること",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れと権限",
@@ -1615,8 +2006,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "簡易導入とmacOSアプリは中継にホスト型Matrixサーバーを使います。",
           "Matrixのエンドツーエンド暗号化は任意だとプロジェクトは説明しています。",
-          "2026.12.696、最終更新は2026年12月25日です。",
+          "2027.1.1、最終更新は2027年1月1日です。",
           "リリースは非常に頻繁で、1日に複数出ることもあります。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはMindRoomを実機で試していません。本レビューはプロジェクトのリポジトリ、ドキュメント、公式サイトに基づきます。"
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1629,8 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ツール：[セキュリティ文書](https://docs.mindroom.chat/architecture/security-posture/)は、ワーカーコンテナがエージェントとMindRoom本体の間の唯一のセキュリティ境界だとしています。",
           "モデルの認証：Codexのようなサブスクリプションでのログインも使えます。事前に各社の規約を確認してください。チャットのブリッジも同様で、各サービスの規約を確認してください。",
           "代替：[Moltis](/ja/power-local-llm/moltis-review)、[QwenPaw](/ja/power-local-llm/qwenpaw-review)、[OpenAgent](/ja/power-local-llm/openagent-review)。"
-        ],
-        "note": "2026年12月25日に確認。PromptQuorumはMindRoomをインストールもテストもしていません。"
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -1686,10 +2082,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "入手先・内容": "2026年12月25日（バージョン2026.12.696）"
+            "入手先・内容": "2027年1月1日（バージョン2027.1.1）"
           }
         ],
-        "note": "対象バージョン：2026.12.696。スマホアプリはチャット用クライアントで、エージェントは自分で用意したPCやサーバーで動きます。"
+        "note": "対象バージョン：2027.1.1。スマホアプリはチャット用クライアントで、エージェントは自分で用意したPCやサーバーで動きます。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "MindRoomの設定手順",
+        "content": [
+          "**導入ガイドの手順です。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "uvを入れてモデルを用意する",
+            "whyItMatters": "uvは必要に応じてPythonを導入します。APIキー、サブスクリプションのログイン、またはOllamaかllama.cppのローカルモデルを用意します。"
+          },
+          {
+            "title": "サインインする",
+            "whyItMatters": "chat.mindroom.chatでMindRoom Chatのアカウントを作ります。"
+          },
+          {
+            "title": "MindRoomを起動する",
+            "whyItMatters": "`uvx mindroom run`を実行し、EnterでMindRoom Chatを選ぶか自分のMatrixサーバーを指定します。"
+          },
+          {
+            "title": "モデルを選ぶ",
+            "whyItMatters": "メニューで提供元を選びます。稼働中のOllamaモデルは自動検出されます。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "content": [
+          "**使い方によって要件が変わります。**"
+        ],
+        "items": [
+          "macOSアプリ：Apple Silicon搭載のmacOS 14以降。Intel Macは非対応です。",
+          "アプリ内蔵のローカルモデルはQwen 3.5 2B（メモリ8〜15GB）からQwen 3.8 27B（32GB以上）までです。"
+        ]
       },
       "features": {
         "id": "key-features",
@@ -1705,18 +2137,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**配置：** ノートPC1台からHelmチャートによるKubernetesまで。"
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "content": [
+          "**プロジェクトが説明する使い方です。**"
+        ],
+        "items": [
+          "連絡先のようにエージェントへ送る、または他の人もいるルームにエージェントやチームを加える。",
+          "音声メッセージを送る、エージェントと通話する。",
+          "ツール操作を実行前に承認する。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "content": [
+          "**ドキュメントに基づきます。**"
+        ],
+        "items": [
+          "提供元の設定を飛ばす：後でダッシュボードか`~/.mindroom/.env`で設定し、`mindroom run`を再起動します。",
+          "Intel MacでmacOSアプリを使おうとする。",
+          "ルームが暗号化済みだと思い込む：エンドツーエンド暗号化は任意設定です。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れと権限",
         "content": [
           "**チャット内容とモデルへの要求は別の経路です。** メッセージは利用するMatrixサーバーを通り、処理するテキストは選んだ事業者に送られるか、ローカルモデルなら手元に残ります。",
           "macOSアプリはメモリ量に応じたローカルモデルを用意します。8〜15 GBはQwen 3.5 2B、32 GB以上はQwen 3.8 27Bで、ローカルの文脈長は8,192トークンです。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "通信内容の調査や暗号化の検証はしていません。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -1749,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "Web画面と文書ナレッジベースを持つ単一バイナリ"
           }
         ],
-        "note": "最新の対応環境と価格は各ページでご確認ください。MindRoomとの比較テストは行っていません。"
+        "note": "最新の対応環境と価格は各ページでご確認ください。"
       },
       "faq": {
         "id": "faq",
@@ -1787,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — ローカルモデル、要件、ホスト型中継",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — サーバー運営者が読めるもの",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — セキュリティ境界の位置",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — 2026年12月25日公開の版"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — 2027年1月1日公開の版"
         ]
       },
       "relatedReading": {
@@ -1802,18 +2252,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom 快速安装的聊天消息经由官方服务器",
-    "seoTitle": "MindRoom 快速安装的聊天消息经由官方服务器",
-    "intro": "MindRoom 是一套开源系统，让 AI 智能体进入 Matrix 聊天室，并提供自家聊天应用，见其[官网](https://mindroom.chat)。本文针对 2026.12.696 版，最近一次更新为2026年12月25日。内容依据2026年12月25日查阅的官网、代码仓库和文档；PromptQuorum 未安装或测试过它。",
-    "metaDescription": "MindRoom 评测介绍：在 Matrix 聊天中使用的开源 AI 智能体。了解哪些部分在本机运行、托管服务器转发什么内容，以及怎样把整套系统自行托管。",
-    "twitterDescription": "MindRoom 快速安装后智能体在本机运行，但聊天消息经由托管的 Matrix 服务器。",
+    "title": "MindRoom 评测：像联系人一样聊天的 AI 智能体",
+    "seoTitle": "MindRoom 评测：像联系人一样聊天的 AI 智能体",
+    "intro": "MindRoom 是一套开源系统，让 AI 智能体进入 Matrix 聊天室，并提供自家聊天应用，见其[官网](https://mindroom.chat)。本文针对 2027.1.1 版，最近一次更新为2027年1月1日。",
+    "metaDescription": "MindRoom 评测：在 Matrix 上像联系人一样聊天的开源 AI 智能体，支持本地模型。附安装步骤、托管中继服务器、端到端加密和同类替代方案说明。",
+    "twitterDescription": "MindRoom 评测：作为 Matrix 联系人的 AI 智能体，支持桥接和本地模型。",
     "audience": "想在聊天软件里和自己的智能体对话、并关心消息去向的人。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1836,11 +2286,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoom 运行可以像联系人一样发消息的 AI 智能体，基于 Matrix，并可桥接到其他聊天服务。** **按快速安装方式，它们在你的电脑上运行，但消息要经过托管的 mindroom.chat 服务器。**",
+    "leadAnswerBlock": "**MindRoom 把 AI 智能体变成 Matrix 上的聊天联系人，并可桥接到 Slack、Telegram、WhatsApp 和 Discord。**按快速安装方式，智能体在你的电脑上运行，消息经过托管的 mindroom.chat 服务器；也有完全自托管的部署文档。",
     "quickAnswerTop": {
       "zh": {
         "question": "用 MindRoom，数据都留在我的电脑上吗？",
-        "answer": "快速安装方式下并非如此。文档说明智能体在你的 Mac 上运行，而托管的 Matrix 服务器 mindroom.chat 转发聊天消息。文档给出的替代做法是自行托管服务器。",
+        "answer": "快速安装方式下并非如此：你像给 Matrix 联系人发消息一样与智能体对话，消息会经过托管服务器。文档说明智能体在你的 Mac 上运行，而托管的 Matrix 服务器 mindroom.chat 转发聊天消息。文档给出的替代做法是自行托管服务器。",
         "bullets": [
           "支持云端与本地模型，包括 Ollama 和 llama.cpp。",
           "Apple 芯片可用 macOS 应用，或一条 `uvx` 命令。",
@@ -1867,8 +2317,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "设置 MindRoom",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
         "label": "主要功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与权限",
@@ -1913,8 +2379,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "快速安装与 macOS 应用使用托管 Matrix 服务器转发消息。",
           "项目称 Matrix 端到端加密需要自行开启。",
-          "版本 2026.12.696，最近更新为2026年12月25日。",
+          "版本 2027.1.1，最近更新为2027年1月1日。",
           "发版非常频繁，有时一天数个。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 MindRoom 进行实测。本评测依据该项目的代码仓库、文档和官网。"
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1927,8 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "工具：[安全文档](https://docs.mindroom.chat/architecture/security-posture/)称工作容器是智能体与 MindRoom 运行环境之间唯一的安全边界。",
           "模型登录：支持用 Codex 之类的订阅账号登录，使用前请查看该服务商条款。聊天桥接同理，请查看各服务的条款。",
           "替代方案：[Moltis](/zh/power-local-llm/moltis-review)、[QwenPaw](/zh/power-local-llm/qwenpaw-review) 或 [OpenAgent](/zh/power-local-llm/openagent-review)。"
-        ],
-        "note": "2026年12月25日查阅；PromptQuorum 未安装或测试过 MindRoom。"
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -1984,10 +2455,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最近更新",
-            "获取方式与说明": "2026年12月25日（版本 2026.12.696）"
+            "获取方式与说明": "2027年1月1日（版本 2027.1.1）"
           }
         ],
-        "note": "本文版本：2026.12.696。手机应用只是聊天客户端，智能体运行在你配置的电脑或服务器上。"
+        "note": "本文版本：2027.1.1。手机应用只是聊天客户端，智能体运行在你配置的电脑或服务器上。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "设置 MindRoom",
+        "content": [
+          "**步骤来自入门页面。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "安装 uv 并准备模型",
+            "whyItMatters": "uv 会按需安装 Python；准备 API 密钥、订阅登录，或通过 Ollama/llama.cpp 运行的本地模型。"
+          },
+          {
+            "title": "登录",
+            "whyItMatters": "在 chat.mindroom.chat 创建 MindRoom Chat 账户。"
+          },
+          {
+            "title": "运行 MindRoom",
+            "whyItMatters": "执行 `uvx mindroom run`；回车使用 MindRoom Chat，或选择自己的 Matrix 服务器。"
+          },
+          {
+            "title": "选择模型",
+            "whyItMatters": "在菜单中选服务商；正在运行的 Ollama 模型会被检测到。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**要求取决于运行方式。**"
+        ],
+        "items": [
+          "macOS 应用：Apple 芯片上的 macOS 14 或更高版本，不支持 Intel Mac。",
+          "应用内置本地模型从 Qwen 3.5 2B（8–15GB 内存）到 Qwen 3.8 27B（32GB 及以上）。"
+        ]
       },
       "features": {
         "id": "key-features",
@@ -2003,18 +2510,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**部署：** 从一台笔记本到用 Helm chart 部署 Kubernetes。"
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "content": [
+          "**项目描述的用法。**"
+        ],
+        "items": [
+          "像给联系人发消息一样与智能体对话，或把智能体和团队拉进有他人的房间。",
+          "发送语音消息或与智能体语音通话。",
+          "在智能体执行工具操作前进行批准。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "content": [
+          "**依据官方文档。**"
+        ],
+        "items": [
+          "跳过服务商设置：之后在控制面板或 `~/.mindroom/.env` 补充，并重启 `mindroom run`。",
+          "在 Intel Mac 上尝试 macOS 应用。",
+          "以为房间默认加密：端到端加密需手动开启。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与权限",
         "content": [
           "**聊天内容与模型请求走不同路径。** 消息经过你使用的 Matrix 服务器；处理的文本发给所选模型服务商，使用本地模型则留在本机。",
           "macOS 应用按内存大小提供本地模型，8 到 15 GB 为 Qwen 3.5 2B，32 GB 以上为 Qwen 3.8 27B，本地上下文为 8,192 token。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "我们未检查网络流量，也未验证加密。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -2047,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "带网页界面和文档知识库的单一二进制程序"
           }
         ],
-        "note": "当前支持的平台和价格请以各页面为准；我们没有将它们与 MindRoom 做对比测试。"
+        "note": "当前支持的平台和价格请以各页面为准。"
       },
       "faq": {
         "id": "faq",
@@ -2085,7 +2610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — 本地模型、系统要求与托管中继",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — 服务器运营者能读到什么",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — 安全边界在哪里",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — 2026年12月25日发布的版本"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — 2027年1月1日发布的版本"
         ]
       },
       "relatedReading": {
@@ -2100,18 +2625,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom: البدء السريع يمرّر محادثاتك عبر خادمه الخاص",
-    "seoTitle": "MindRoom: البدء السريع يمرّر محادثاتك عبر خادمه الخاص",
-    "intro": "MindRoom نظام مفتوح المصدر يضع وكلاء الذكاء الاصطناعي في غرف محادثة Matrix وله تطبيقات محادثة خاصة، كما يصفه [موقعه](https://mindroom.chat). النسخة المعروضة 2026.12.696 وآخر تحديث لها في 25 ديسمبر 2026. تستند المراجعة إلى الموقع والمستودع والوثائق بعد قراءتها في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum البرنامج ولم تختبره.",
-    "metaDescription": "مراجعة MindRoom: وكلاء مفتوحو المصدر في محادثات Matrix. ما يعمل على جهازك وما ينقله الخادم المستضاف وكيف تستضيف كل شيء.",
-    "twitterDescription": "مراجعة MindRoom: في البدء السريع تعمل الوكلاء على جهازك، لكن خادم Matrix مستضافًا ينقل الرسائل.",
+    "title": "مراجعة MindRoom: وكلاء ذكاء اصطناعي تراسلهم كجهات اتصال",
+    "seoTitle": "مراجعة MindRoom: وكلاء ذكاء اصطناعي تراسلهم كجهات اتصال",
+    "intro": "MindRoom نظام مفتوح المصدر يضع وكلاء الذكاء الاصطناعي في غرف محادثة Matrix وله تطبيقات محادثة خاصة، كما يصفه [موقعه](https://mindroom.chat). النسخة المعروضة 2027.1.1 وآخر تحديث لها في 1 يناير 2027.",
+    "metaDescription": "مراجعة MindRoom: وكلاء ذكاء اصطناعي مفتوحو المصدر تراسلهم على Matrix مع دعم النماذج المحلية. التثبيت والخادم المستضاف والتشفير والبدائل.",
+    "twitterDescription": "مراجعة MindRoom: وكلاء ذكاء اصطناعي كجهات اتصال على Matrix مع جسور ونماذج محلية.",
     "audience": "من يريدون مخاطبة وكلائهم من تطبيق محادثة ويهتمون بوجهة رسائلهم.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2134,11 +2659,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**يشغّل MindRoom وكلاء ذكاء اصطناعي تراسلهم كجهات اتصال على Matrix، ويصلهم بخدمات محادثة أخرى عبر جسور.** **في البدء السريع يعملون على جهازك، لكن رسائلك تمر عبر الخادم المستضاف mindroom.chat.**",
+    "leadAnswerBlock": "**يحوّل MindRoom وكلاء الذكاء الاصطناعي إلى جهات اتصال على Matrix، مع جسور إلى Slack وTelegram وWhatsApp وDiscord.** في البدء السريع يعملون على جهازك وتمر الرسائل عبر الخادم المستضاف mindroom.chat، ويوجد إعداد موثّق مستضاف ذاتيًا بالكامل.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يبقى كل شيء على جهازي مع MindRoom؟",
-        "answer": "ليس في البدء السريع. تقول الوثائق إن الوكلاء يعملون على جهاز Mac بينما ينقل خادم Matrix المستضاف mindroom.chat رسائلهم. والبديل الموثّق هو استضافة الخادم بنفسك.",
+        "answer": "ليس في البدء السريع: تراسل وكلاءك كجهات اتصال على Matrix وتمر الرسائل عبر خادم مستضاف. تقول الوثائق إن الوكلاء يعملون على جهاز Mac بينما ينقل خادم Matrix المستضاف mindroom.chat رسائلهم. والبديل الموثّق هو استضافة الخادم بنفسك.",
         "bullets": [
           "نماذج سحابية أو محلية، منها Ollama وllama.cpp.",
           "تطبيق macOS لمعالجات Apple أو أمر `uvx` واحد.",
@@ -2165,8 +2690,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد MindRoom",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
         "label": "ماذا يفعل",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفّق البيانات والصلاحيات",
@@ -2211,8 +2752,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "البدء السريع وتطبيق macOS يعتمدان على خادم Matrix المستضاف لنقل الرسائل.",
           "يقول المشروع إن التشفير من طرف إلى طرف على Matrix اختياري.",
-          "النسخة 2026.12.696 وآخر تحديث في 25 ديسمبر 2026.",
+          "النسخة 2027.1.1 وآخر تحديث في 1 يناير 2027.",
           "تصدر النسخ بكثرة، وأحيانًا عدة نسخ في اليوم."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق MindRoom عمليًا. تستند هذه المراجعة إلى مستودع المشروع وتوثيقه وموقعه."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2225,8 +2772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الأدوات: تصف [وثائق الأمان](https://docs.mindroom.chat/architecture/security-posture/) حاوية العامل بأنها حدّ الأمان الوحيد بين الوكيل وبيئة تشغيل MindRoom.",
           "تسجيل الدخول للنماذج: يتاح الدخول باشتراك مثل Codex؛ راجع شروط المزوّد أولًا. وينطبق ذلك على جسور المحادثة: راجع شروط كل خدمة.",
           "البدائل: [Moltis](/ar/power-local-llm/moltis-review) أو [QwenPaw](/ar/power-local-llm/qwenpaw-review) أو [OpenAgent](/ar/power-local-llm/openagent-review)."
-        ],
-        "note": "تمت القراءة في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum تطبيق MindRoom ولم تختبره."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -2282,10 +2828,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "آخر تحديث",
-            "كيفية الحصول عليه": "25 ديسمبر 2026 (النسخة 2026.12.696)"
+            "كيفية الحصول عليه": "1 يناير 2027 (النسخة 2027.1.1)"
           }
         ],
-        "note": "النسخة المعروضة: 2026.12.696. تطبيقات الهاتف عملاء محادثة فقط، أما الوكلاء فيعملون على الحاسوب أو الخادم الذي تُعدّه."
+        "note": "النسخة المعروضة: 2027.1.1. تطبيقات الهاتف عملاء محادثة فقط، أما الوكلاء فيعملون على الحاسوب أو الخادم الذي تُعدّه."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد MindRoom",
+        "content": [
+          "**الخطوات من صفحة البدء.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "ثبّت uv وجهّز نموذجًا",
+            "whyItMatters": "يثبّت uv لغة Python عند الحاجة؛ جهّز مفتاح API أو تسجيل دخول باشتراك أو نموذجًا محليًا عبر Ollama أو llama.cpp."
+          },
+          {
+            "title": "سجّل الدخول",
+            "whyItMatters": "أنشئ حساب MindRoom Chat على chat.mindroom.chat."
+          },
+          {
+            "title": "شغّل MindRoom",
+            "whyItMatters": "نفّذ `uvx mindroom run`؛ اضغط Enter لاختيار MindRoom Chat أو حدّد خادم Matrix خاصًا بك."
+          },
+          {
+            "title": "اختر النموذج",
+            "whyItMatters": "اختر مزوّدًا من القائمة؛ تُكتشف نماذج Ollama العاملة."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**تختلف المتطلبات بحسب طريقة التشغيل.**"
+        ],
+        "items": [
+          "تطبيق macOS: ‏macOS 14 أو أحدث على Apple silicon، ولا يدعم أجهزة Intel.",
+          "تتراوح النماذج المحلية في التطبيق من Qwen 3.5 2B (ذاكرة 8 إلى 15 غيغابايت) إلى Qwen 3.8 27B (32 غيغابايت فأكثر)."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -2301,18 +2883,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**النشر:** من حاسوب محمول واحد إلى Kubernetes عبر مخططات Helm."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة استخدام",
+        "content": [
+          "**استخدامات يصفها المشروع.**"
+        ],
+        "items": [
+          "راسل وكيلًا كجهة اتصال، أو أضف وكلاء وفرقًا إلى غرفة مع آخرين.",
+          "أرسل رسالة صوتية أو أجرِ مكالمة مع وكيل.",
+          "وافق على إجراء أداة قبل أن ينفّذه الوكيل."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "content": [
+          "**بحسب التوثيق.**"
+        ],
+        "items": [
+          "تخطي إعداد المزوّد: أكمله لاحقًا من لوحة التحكم أو `~/.mindroom/.env` ثم أعد تشغيل `mindroom run`.",
+          "تجربة تطبيق macOS على جهاز Intel.",
+          "الظن أن الغرف مشفّرة: التشفير من طرف إلى طرف اختياري."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفّق البيانات والصلاحيات",
         "content": [
           "**محتوى المحادثة وطلبات النموذج مساران منفصلان.** تمر الرسائل عبر خادم Matrix الذي تستخدمه، ويذهب النص المعالَج إلى مزوّد النموذج المختار أو يبقى على الجهاز مع نموذج محلي.",
           "يقدّم تطبيق macOS نماذج محلية بحسب حجم الذاكرة، من Qwen 3.5 2B لذاكرة 8 إلى 15 GB حتى Qwen 3.8 27B من 32 GB، بسياق محلي قدره 8,192 رمزًا."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "لم نفحص حركة الشبكة ولم نتحقق من التشفير."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2345,7 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأساسي": "ملف تنفيذي واحد بواجهة ويب وقاعدة معرفة من المستندات"
           }
         ],
-        "note": "تحقّق من المنصات والأسعار الحالية في كل صفحة؛ لم يُختبر أيٌّ منها مقابل MindRoom."
+        "note": "تحقّق من المنصات والأسعار الحالية في كل صفحة."
       },
       "faq": {
         "id": "faq",
@@ -2383,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — النماذج المحلية والمتطلبات والمرحّل المستضاف",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — ما يمكن لمشغّل الخادم قراءته",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — أين يقع حدّ الأمان",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — إصدار 25 ديسمبر 2026"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — إصدار 1 يناير 2027"
         ]
       },
       "relatedReading": {
@@ -2398,18 +2998,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "MindRoom 빠른 시작은 자체 서버로 대화를 중계",
-    "seoTitle": "MindRoom 빠른 시작은 자체 서버로 대화를 중계",
-    "intro": "MindRoom은 AI 에이전트를 Matrix 채팅방에 참여시키는 오픈소스 시스템이며 자체 채팅 앱이 있습니다([공식 사이트](https://mindroom.chat)). 대상 버전은 2026.12.696이며 최근 업데이트는 2026년 12월 25일입니다. 2026년 12월 25일에 공식 사이트, 저장소, 문서를 확인해 작성했으며 PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "MindRoom 리뷰: Matrix 채팅에서 쓰는 오픈소스 AI 에이전트. 내 컴퓨터에서 도는 부분, 호스팅 서버가 중계하는 내용, 전체 셀프호스팅 방법을 정리했습니다.",
-    "twitterDescription": "MindRoom 빠른 시작에서는 에이전트가 내 컴퓨터에서 돌지만 메시지는 호스팅 Matrix 서버를 거칩니다.",
+    "title": "MindRoom 리뷰: 연락처처럼 대화하는 AI 에이전트",
+    "seoTitle": "MindRoom 리뷰: 연락처처럼 대화하는 AI 에이전트",
+    "intro": "MindRoom은 AI 에이전트를 Matrix 채팅방에 참여시키는 오픈소스 시스템이며 자체 채팅 앱이 있습니다([공식 사이트](https://mindroom.chat)). 대상 버전은 2027.1.1이며 최근 업데이트는 2027년 1월 1일입니다.",
+    "metaDescription": "MindRoom 리뷰: Matrix에서 연락처처럼 대화하는 오픈소스 AI 에이전트, 로컬 모델 지원. 설치, 호스팅 중계, 암호화.",
+    "twitterDescription": "MindRoom 리뷰: Matrix 연락처로 쓰는 AI 에이전트, 브리지와 로컬 모델 지원.",
     "audience": "채팅 앱에서 자신의 에이전트와 대화하고 싶고 메시지의 행방이 중요한 사람.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2432,11 +3032,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon Mac",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**MindRoom은 연락처처럼 메시지를 보낼 수 있는 AI 에이전트를 Matrix에서 실행하고, 브리지로 다른 채팅 서비스에도 연결합니다.** **빠른 시작에서는 에이전트가 내 컴퓨터에서 돌지만 메시지는 호스팅되는 mindroom.chat 서버를 거칩니다.**",
+    "leadAnswerBlock": "**MindRoom은 AI 에이전트를 Matrix의 채팅 상대로 만들고 Slack, Telegram, WhatsApp, Discord로 연결하는 브리지를 제공합니다.** 빠른 시작에서는 에이전트가 내 컴퓨터에서 돌고 메시지는 호스팅 서버 mindroom.chat을 거치며, 전체를 직접 호스팅하는 구성도 문서화되어 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "MindRoom은 모든 것을 내 컴퓨터에 둡니까?",
-        "answer": "빠른 시작에서는 아닙니다. 문서에 따르면 에이전트는 Mac에서 실행되고, 호스팅되는 Matrix 서버 mindroom.chat이 메시지를 중계합니다. 서버를 직접 운영하는 방법이 대안으로 문서화되어 있습니다.",
+        "answer": "빠른 시작에서는 아닙니다. 에이전트에게 Matrix 연락처처럼 메시지를 보내며 메시지는 호스팅 서버를 거칩니다. 문서에 따르면 에이전트는 Mac에서 실행되고, 호스팅되는 Matrix 서버 mindroom.chat이 메시지를 중계합니다. 서버를 직접 운영하는 방법이 대안으로 문서화되어 있습니다.",
         "bullets": [
           "Ollama, llama.cpp를 비롯한 로컬 모델과 클라우드를 지원합니다.",
           "Apple Silicon용 macOS 앱 또는 `uvx` 명령 하나.",
@@ -2463,8 +3063,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "MindRoom 설정하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
         "label": "주요 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 권한",
@@ -2509,8 +3125,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "빠른 시작과 macOS 앱은 호스팅 Matrix 서버로 메시지를 중계합니다.",
           "프로젝트에 따르면 Matrix 종단 간 암호화는 선택 사항입니다.",
-          "버전 2026.12.696, 최근 업데이트는 2026년 12월 25일입니다.",
+          "버전 2027.1.1, 최근 업데이트는 2027년 1월 1일입니다.",
           "릴리스가 매우 잦아 하루에 여러 번 나오기도 합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 MindRoom을(를) 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2523,8 +3145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "도구: [보안 문서](https://docs.mindroom.chat/architecture/security-posture/)는 워커 컨테이너가 에이전트와 MindRoom 런타임 사이의 유일한 보안 경계라고 설명합니다.",
           "모델 로그인: Codex 같은 구독 로그인도 가능합니다. 먼저 해당 업체 약관을 확인하십시오. 채팅 브리지도 마찬가지이므로 각 서비스의 약관을 확인하십시오.",
           "대안: [Moltis](/ko/power-local-llm/moltis-review), [QwenPaw](/ko/power-local-llm/qwenpaw-review), [OpenAgent](/ko/power-local-llm/openagent-review)."
-        ],
-        "note": "2026년 12월 25일에 확인했습니다. PromptQuorum은 MindRoom를 설치하거나 테스트하지 않았습니다."
+        ]
       },
       "overview": {
         "id": "what-is",
@@ -2580,10 +3201,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "받는 곳과 설명": "2026년 12월 25일(버전 2026.12.696)"
+            "받는 곳과 설명": "2027년 1월 1일(버전 2027.1.1)"
           }
         ],
-        "note": "대상 버전: 2026.12.696. 휴대전화 앱은 채팅 클라이언트이며 에이전트는 직접 준비한 컴퓨터나 서버에서 실행됩니다."
+        "note": "대상 버전: 2027.1.1. 휴대전화 앱은 채팅 클라이언트이며 에이전트는 직접 준비한 컴퓨터나 서버에서 실행됩니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "MindRoom 설정하기",
+        "content": [
+          "**시작 안내 페이지의 단계입니다.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "uv 설치와 모델 준비",
+            "whyItMatters": "uv는 필요하면 Python을 설치합니다. API 키, 구독 로그인, 또는 Ollama·llama.cpp 로컬 모델을 준비하세요."
+          },
+          {
+            "title": "로그인",
+            "whyItMatters": "chat.mindroom.chat에서 MindRoom Chat 계정을 만듭니다."
+          },
+          {
+            "title": "MindRoom 실행",
+            "whyItMatters": "`uvx mindroom run`을 실행하고 Enter로 MindRoom Chat을 쓰거나 직접 운영하는 Matrix 서버를 고릅니다."
+          },
+          {
+            "title": "모델 선택",
+            "whyItMatters": "메뉴에서 제공업체를 고릅니다. 실행 중인 Ollama 모델은 자동으로 감지됩니다."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**실행 방식에 따라 다릅니다.**"
+        ],
+        "items": [
+          "macOS 앱: Apple 실리콘의 macOS 14 이상. Intel Mac은 지원하지 않습니다.",
+          "앱의 로컬 모델은 Qwen 3.5 2B(메모리 8~15GB)부터 Qwen 3.8 27B(32GB 이상)까지입니다."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -2599,18 +3256,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**배포:** 노트북 한 대부터 Helm 차트를 이용한 Kubernetes까지."
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "content": [
+          "**프로젝트가 설명하는 용도입니다.**"
+        ],
+        "items": [
+          "연락처처럼 에이전트에게 메시지를 보내거나, 다른 사람이 있는 방에 에이전트와 팀을 초대합니다.",
+          "음성 메시지를 보내거나 에이전트와 통화합니다.",
+          "도구 작업을 실행하기 전에 승인합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "content": [
+          "**문서를 기준으로 합니다.**"
+        ],
+        "items": [
+          "제공업체 설정 건너뛰기: 나중에 대시보드나 `~/.mindroom/.env`에서 설정하고 `mindroom run`을 다시 시작하세요.",
+          "Intel Mac에서 macOS 앱 사용 시도.",
+          "방이 암호화되어 있다고 가정: 종단간 암호화는 선택 설정입니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 권한",
         "content": [
           "**채팅 내용과 모델 요청은 경로가 다릅니다.** 메시지는 사용하는 Matrix 서버를 거치고, 처리할 텍스트는 선택한 모델 업체로 가거나 로컬 모델이면 컴퓨터에 남습니다.",
           "macOS 앱은 메모리 크기에 따라 로컬 모델을 제공합니다. 8~15 GB는 Qwen 3.5 2B, 32 GB 이상은 Qwen 3.8 27B이며 로컬 컨텍스트는 8,192 토큰입니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "네트워크 트래픽을 조사하거나 암호화를 검증하지 않았습니다."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2643,7 +3318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "웹 화면과 문서 지식 베이스를 갖춘 단일 바이너리"
           }
         ],
-        "note": "최신 지원 플랫폼과 가격은 각 페이지에서 확인하십시오. MindRoom와 비교 테스트를 하지는 않았습니다."
+        "note": "최신 지원 플랫폼과 가격은 각 페이지에서 확인하십시오."
       },
       "faq": {
         "id": "faq",
@@ -2681,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Docs: macOS app](https://docs.mindroom.chat/installation/macos-app/) — 로컬 모델, 요구 사항, 호스팅 중계",
           "[Privacy policy](https://docs.mindroom.chat/privacy/) — 홈서버 운영자가 읽을 수 있는 것",
           "[Docs: security posture](https://docs.mindroom.chat/architecture/security-posture/) — 보안 경계의 위치",
-          "[v2026.12.696](https://github.com/mindroom-ai/mindroom/releases/tag/v2026.12.696) — 2026년 12월 25일 배포 버전"
+          "[v2027.1.1](https://github.com/mindroom-ai/mindroom/releases/tag/v2027.1.1) — 2027년 1월 1일 배포 버전"
         ]
       },
       "relatedReading": {
@@ -2695,5 +3370,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

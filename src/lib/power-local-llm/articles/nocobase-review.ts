@@ -5,7 +5,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -13,11 +13,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-en.webp",
-    "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
-    "seoTitle": "NocoBase Review: Self-Hosted No-Code with Ollama",
+    "title": "NocoBase Review: AI Employees That Follow Your Permissions",
+    "seoTitle": "NocoBase Review: AI Employees That Follow Your Permissions",
     "intro": "NocoBase is an open-source platform for building business systems with a no-code interface, and its AI employees can use cloud language models or local ones through Ollama. You host it yourself. This review covers installation, licence and editions, the local model setup, what goes online and what to compare.",
     "metaDescription": "NocoBase is a self-hosted no-code platform with AI employees: setup, licence and editions, Ollama local models, data flow and the alternatives.",
-    "twitterDescription": "NocoBase review: self-hosted no-code business apps with AI employees; Ollama local models are a listed option. Sources checked, not hands-on tested.",
+    "twitterDescription": "NocoBase review: self-hosted no-code business apps with AI employees; Ollama local models are a listed option.",
     "audience": "Teams and developers who want to build internal business systems on their own server, add AI agents with permissions, and need to know what stays local.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -32,11 +32,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase is a self-hostable no-code platform for business systems whose AI employees, according to its README, work inside the app under the same permissions as people, using cloud or local models.** It bundles no model, so your data stays on your server only if the model you connect is local too, for example through Ollama. This review is based on the repository, documentation and pricing page, not on hands-on testing.",
+    "leadAnswerBlock": "**NocoBase is a self-hostable no-code platform for business systems whose AI employees, according to its README, work inside the app under the same permissions as people, using cloud or local models.** It bundles no model, so your data stays on your server only if the model you connect is local too, for example through Ollama.",
     "quickAnswerTop": {
       "en": {
         "question": "Can NocoBase use a local model?",
-        "answer": "Yes, according to its documentation. The LLM service page lists Ollama local models next to OpenAI, Gemini, Claude, DeepSeek, Qwen and Kimi; a cloud provider you add receives the prompts and data sent to it.",
+        "answer": "Yes, according to its documentation, and NocoBase’s AI employees work under the same permissions as people. The LLM service page lists Ollama local models next to OpenAI, Gemini, Claude, DeepSeek, Qwen and Kimi; a cloud provider you add receives the prompts and data sent to it.",
         "bullets": [
           "Community Edition is free; the paid editions are one-time licences.",
           "Install with Docker Compose or the `nb` command-line tool; there is no desktop installer.",
@@ -55,6 +55,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Install NocoBase With Docker",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -65,6 +73,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI and Local Models",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -110,7 +126,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Describes itself as an AI plus no-code platform; coding agents such as Claude Code and Codex can build on it through a command-line tool and skills.",
           "AI employees can help in forms and analysis and run back-end tasks, and every AI action follows role and field permissions, per the README.",
           "External agent platforms connect through MCP, HTTP APIs and the command line.",
-          "Version 2.2.64 was released on 23 December 2026."
+          "Version 2.2.68 was released on 1 January 2027."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested NocoBase. This review rests on the project’s repository, documentation and website."
+          }
         ]
       },
       "getIt": {
@@ -147,6 +169,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "A terminal with Docker and Docker Compose is required; the README also describes `npm install -g @nocobase/cli` followed by `nb init`. The Releases page carries no download files, so there is no desktop installer. The docs name a default login that should be changed after the first sign-in."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Install NocoBase With Docker",
+        "content": [
+          "**Steps from the Docker installation page; the README also offers `nb init --ui`.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Create the compose file",
+            "whyItMatters": "Make a folder and add a docker-compose.yml with NocoBase and PostgreSQL, MySQL or MariaDB."
+          },
+          {
+            "title": "Set the app key",
+            "whyItMatters": "Replace APP_KEY with your own random string and pin an image version."
+          },
+          {
+            "title": "Start it",
+            "whyItMatters": "Run `docker compose pull` and `docker compose up -d`; the example maps port 13000."
+          },
+          {
+            "title": "Secure the login",
+            "whyItMatters": "Change the default password after the first login, then add an LLM service under AI Employees."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The system requirements page covers the application service itself, not the database.**"
+        ],
+        "items": [
+          "Minimum: 1 CPU core and 2 GB of memory, for trials and very small use.",
+          "Recommended: 2 cores and at least 4 GB.",
+          "A local model in Ollama needs its own hardware on top."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -157,11 +216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "Attribute": "Last updated",
-            "NocoBase": "23 December 2026"
+            "NocoBase": "1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -227,11 +286,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "content": [
+          "**Built-in AI employees listed in the quick start.**"
+        ],
+        "items": [
+          "Dex: translate, format and extract field data.",
+          "Viz: analyse trends and key figures.",
+          "Lexi translates, and Ellis writes and summarises email."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "content": [
+          "**Based on the installation and system requirements pages.**"
+        ],
+        "items": [
+          "Changing APP_KEY later: old tokens stop working.",
+          "Keeping the default admin password.",
+          "Running production on macOS: the docs suggest Linux servers.",
+          "Using the latest tag in production instead of a pinned version."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Self-hosting keeps your business data on your server only if the model behind the AI employees is local too.** PromptQuorum did not inspect the traffic."
+          "**Self-hosting keeps your business data on your server only if the model behind the AI employees is local too.**"
         ],
         "items": [
           "A cloud provider you add as LLM service (OpenAI, Gemini, Claude and others are listed) receives the prompts and the record data sent to it.",
@@ -291,11 +375,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which version does this review cover?",
-            "a": "The stable 2.x line, latest release 2.2.64. The repository’s default branch is NocoBase 3, published as beta builds under a newer licence text, so check which line you install."
+            "a": "The stable 2.x line, latest release 2.2.68. The repository’s default branch is NocoBase 3, published as beta builds under a newer licence text, so check which line you install."
           },
           {
             "q": "Which coding agents does it work with?",
-            "a": "The README names Claude Code, Cursor, Codex, OpenCode and TRAE and says agents get a command-line tool and skills. Whether such an agent runs a local model depends on the agent, which this review did not test."
+            "a": "The README names Claude Code, Cursor, Codex, OpenCode and TRAE and says agents get a command-line tool and skills. Whether such an agent runs a local model depends on the agent."
           }
         ]
       },
@@ -315,8 +399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM service](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — providers including Ollama.",
           "[Docker installation](https://nocode.docs.nocobase.com/get-started/installation/docker) — compose steps and default login.",
           "[Pricing](https://nocode.nocobase.com/en/pricing) — editions and what they add.",
-          "[Licence](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — licence text of the 2.2.64 release.",
-          "[Releases](https://github.com/nocobase/nocobase/releases) — version 2.2.64."
+          "[Licence](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — licence text of the 2.2.68 release.",
+          "[Releases](https://github.com/nocobase/nocobase/releases) — version 2.2.68."
         ]
       },
       "relatedReading": {
@@ -328,9 +412,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "AI employees work under the same permissions as users",
+      "fact": "The README says every AI action follows the same field-level permissions as human users and an audit log records data changes.",
+      "sourceUrl": "https://github.com/nocobase/nocobase",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://www.nocobase.com/"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -338,11 +429,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-de.webp",
-    "title": "NocoBase Test: Selbst gehostete No-Code-Plattform mit KI-Mitarbeitern",
-    "seoTitle": "NocoBase Test: Selbst gehostetes No-Code mit Ollama",
+    "title": "NocoBase Review: KI-Mitarbeiter, die Ihre Rechte beachten",
+    "seoTitle": "NocoBase Review: KI-Mitarbeiter, die Ihre Rechte beachten",
     "intro": "NocoBase ist eine Open-Source-Plattform, mit der Sie Geschäftssysteme über eine No-Code-Oberfläche bauen; die KI-Mitarbeiter können Cloud-Sprachmodelle oder lokale Modelle über Ollama nutzen. Sie hosten sie selbst. Dieser Test behandelt Installation, Lizenz und Editionen, das lokale Modell, den Datenverkehr und Alternativen.",
     "metaDescription": "NocoBase ist eine selbst gehostete No-Code-Plattform mit KI-Mitarbeitern: Einrichtung, Lizenz, Editionen, lokale Ollama-Modelle, Datenfluss, Alternativen.",
-    "twitterDescription": "NocoBase im Test: selbst gehostete No-Code-Geschäftsapps mit KI-Mitarbeitern; lokale Ollama-Modelle sind eine genannte Option. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "NocoBase Review: selbst gehostete No-Code-Geschäftsapps mit KI-Mitarbeitern; lokale Ollama-Modelle sind eine genannte Option.",
     "audience": "Teams und Entwickler, die interne Geschäftssysteme auf eigenem Server bauen, KI-Agenten mit Berechtigungen ergänzen und wissen müssen, was lokal bleibt.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -357,11 +448,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase ist eine selbst hostbare No-Code-Plattform für Geschäftssysteme, deren KI-Mitarbeiter laut README mit denselben Berechtigungen wie Personen in der App arbeiten, mit Cloud- oder lokalen Modellen.** Es wird kein Modell mitgeliefert; Ihre Daten bleiben nur dann auf Ihrem Server, wenn auch das angebundene Modell lokal läuft, etwa über Ollama. Dieser Test stützt sich auf Repository, Dokumentation und Preisseite, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**NocoBase ist eine selbst hostbare No-Code-Plattform für Geschäftssysteme, deren KI-Mitarbeiter laut README mit denselben Berechtigungen wie Personen in der App arbeiten, mit Cloud- oder lokalen Modellen.** Es wird kein Modell mitgeliefert; Ihre Daten bleiben nur dann auf Ihrem Server, wenn auch das angebundene Modell lokal läuft, etwa über Ollama.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann NocoBase ein lokales Modell nutzen?",
-        "answer": "Ja, laut Dokumentation. Die Seite zum LLM-Dienst nennt lokale Ollama-Modelle neben OpenAI, Gemini, Claude, DeepSeek, Qwen und Kimi; ein hinzugefügter Cloud-Anbieter erhält die gesendeten Prompts und Daten.",
+        "answer": "Ja, laut Dokumentation, und die KI-Mitarbeiter von NocoBase arbeiten mit denselben Berechtigungen wie Personen. Die Seite zum LLM-Dienst nennt lokale Ollama-Modelle neben OpenAI, Gemini, Claude, DeepSeek, Qwen und Kimi; ein hinzugefügter Cloud-Anbieter erhält die gesendeten Prompts und Daten.",
         "bullets": [
           "Die Community-Edition ist kostenlos; die kostenpflichtigen Editionen sind einmalige Lizenzen.",
           "Installation mit Docker Compose oder dem Kommandozeilenwerkzeug `nb`; einen Desktop-Installer gibt es nicht.",
@@ -380,6 +471,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "NocoBase mit Docker installieren",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -390,6 +489,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI und lokale Modelle",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -435,7 +542,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Versteht sich als KI-plus-No-Code-Plattform; Coding-Agenten wie Claude Code und Codex können über ein Kommandozeilenwerkzeug und Skills darauf aufbauen.",
           "KI-Mitarbeiter helfen in Formularen und Analysen und führen Hintergrundaufgaben aus; laut README folgt jede KI-Aktion den Rollen- und Feldberechtigungen.",
           "Externe Agentenplattformen verbinden sich über MCP, HTTP-APIs und die Kommandozeile.",
-          "Version 2.2.64 erschien am 23. Dezember 2026."
+          "Version 2.2.68 erschien am 1. Januar 2027."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat NocoBase nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation und Website des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -472,6 +585,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Nötig sind ein Terminal mit Docker und Docker Compose; die README beschreibt außerdem `npm install -g @nocobase/cli` gefolgt von `nb init`. Die Releases-Seite enthält keine Download-Dateien, einen Desktop-Installer gibt es also nicht. Die Doku nennt ein Standard-Login, das nach der ersten Anmeldung geändert werden sollte."
       },
+      "setup": {
+        "id": "setup",
+        "title": "NocoBase mit Docker installieren",
+        "content": [
+          "**Schritte laut Docker-Installationsseite; das README bietet auch `nb init --ui`.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Compose-Datei anlegen",
+            "whyItMatters": "Einen Ordner erstellen und eine docker-compose.yml mit NocoBase und PostgreSQL, MySQL oder MariaDB hinzufügen."
+          },
+          {
+            "title": "App-Schlüssel setzen",
+            "whyItMatters": "APP_KEY durch eine eigene Zufallszeichenfolge ersetzen und eine Image-Version festlegen."
+          },
+          {
+            "title": "Starten",
+            "whyItMatters": "`docker compose pull` und `docker compose up -d` ausführen; im Beispiel ist es Port 13000."
+          },
+          {
+            "title": "Anmeldung absichern",
+            "whyItMatters": "Nach der ersten Anmeldung das Standardpasswort ändern und unter AI Employees einen LLM-Dienst anlegen."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Die Seite zu den Systemanforderungen gilt für den Anwendungsdienst selbst, nicht für die Datenbank.**"
+        ],
+        "items": [
+          "Minimum: 1 CPU-Kern und 2 GB Arbeitsspeicher, für Tests und sehr kleine Nutzung.",
+          "Empfohlen: 2 Kerne und mindestens 4 GB.",
+          "Ein lokales Modell in Ollama braucht zusätzlich eigene Hardware."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -482,11 +632,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "Merkmal": "Letztes Update",
-            "NocoBase": "23. Dezember 2026"
+            "NocoBase": "1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -552,11 +702,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "content": [
+          "**Eingebaute KI-Mitarbeiter laut Schnellstart.**"
+        ],
+        "items": [
+          "Dex: Felddaten übersetzen, formatieren und extrahieren.",
+          "Viz: Trends und Kennzahlen auswerten.",
+          "Lexi übersetzt, Ellis schreibt und fasst E-Mails zusammen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "content": [
+          "**Nach den Seiten zu Installation und Systemanforderungen.**"
+        ],
+        "items": [
+          "APP_KEY nachträglich ändern: Alte Tokens werden ungültig.",
+          "Das Standard-Admin-Passwort behalten.",
+          "Produktiv auf macOS betreiben: Die Dokumentation empfiehlt Linux-Server.",
+          "In Produktion den latest-Tag statt einer festen Version nutzen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Selbst gehostet bleiben Ihre Geschäftsdaten nur dann auf Ihrem Server, wenn auch das Modell hinter den KI-Mitarbeitern lokal läuft.** PromptQuorum hat den Datenverkehr nicht geprüft."
+          "**Selbst gehostet bleiben Ihre Geschäftsdaten nur dann auf Ihrem Server, wenn auch das Modell hinter den KI-Mitarbeitern lokal läuft.**"
         ],
         "items": [
           "Ein als LLM-Dienst hinzugefügter Cloud-Anbieter (genannt werden OpenAI, Gemini, Claude und weitere) erhält die Prompts und die mitgesendeten Datensätze.",
@@ -615,12 +790,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "Die Community-Edition ist laut Preisseite kostenlos selbst hostbar, ohne Nutzer- oder App-Limit. Standard ($800) und Professional ($8,000) sind einmalige Lizenzen, Enterprise gibt es auf Anfrage; die zusätzlichen Funktionen stehen auf dieser Seite. Die Preise werden vom Anbieter in US-Dollar berechnet."
           },
           {
-            "q": "Welche Version behandelt dieser Test?",
-            "a": "Die stabile Linie 2.x, jüngstes Release 2.2.64. Der Standard-Branch des Repositorys ist NocoBase 3, veröffentlicht als Beta-Builds unter einem neueren Lizenztext; prüfen Sie daher, welche Linie Sie installieren."
+            "q": "Welche Version behandelt diese Rezension?",
+            "a": "Die stabile Linie 2.x, jüngstes Release 2.2.68. Der Standard-Branch des Repositorys ist NocoBase 3, veröffentlicht als Beta-Builds unter einem neueren Lizenztext; prüfen Sie daher, welche Linie Sie installieren."
           },
           {
             "q": "Mit welchen Coding-Agenten funktioniert es?",
-            "a": "Die README nennt Claude Code, Cursor, Codex, OpenCode und TRAE und sagt, Agenten erhielten ein Kommandozeilenwerkzeug und Skills. Ob ein solcher Agent ein lokales Modell nutzt, hängt vom Agenten ab; das wurde hier nicht getestet."
+            "a": "Die README nennt Claude Code, Cursor, Codex, OpenCode und TRAE und sagt, Agenten erhielten ein Kommandozeilenwerkzeug und Skills. Ob ein solcher Agent ein lokales Modell nutzt, hängt vom Agenten ab."
           }
         ]
       },
@@ -640,8 +815,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM-Dienst](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — Anbieter einschließlich Ollama.",
           "[Docker-Installation](https://nocode.docs.nocobase.com/get-started/installation/docker) — Compose-Schritte und Standard-Login.",
           "[Preise](https://nocode.nocobase.com/en/pricing) — Editionen und ihre Zusatzfunktionen.",
-          "[Lizenz](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — Lizenztext des Releases 2.2.64.",
-          "[Releases](https://github.com/nocobase/nocobase/releases) — Version 2.2.64."
+          "[Lizenz](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — Lizenztext des Releases 2.2.68.",
+          "[Releases](https://github.com/nocobase/nocobase/releases) — Version 2.2.68."
         ]
       },
       "relatedReading": {
@@ -655,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -663,11 +838,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-es.webp",
-    "title": "NocoBase: plataforma no-code autoalojada con empleados de IA",
-    "seoTitle": "NocoBase: plataforma no-code autoalojada con Ollama",
+    "title": "NocoBase Review: empleados de IA que respetan tus permisos",
+    "seoTitle": "NocoBase Review: empleados de IA que respetan tus permisos",
     "intro": "NocoBase es una plataforma de código abierto para crear sistemas de negocio con una interfaz no-code; sus empleados de IA pueden usar modelos de lenguaje en la nube o modelos locales mediante Ollama. La alojas tú. Esta reseña cubre la instalación, la licencia y las ediciones, el modelo local, qué datos salen y con qué compararla.",
     "metaDescription": "NocoBase es una plataforma no-code autoalojada con empleados de IA: instalación, licencia, ediciones, modelos locales con Ollama, datos y alternativas.",
-    "twitterDescription": "Reseña de NocoBase: apps de negocio no-code autoalojadas con empleados de IA; los modelos locales de Ollama son una opción indicada. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Reseña de NocoBase: apps de negocio no-code autoalojadas con empleados de IA; los modelos locales de Ollama son una opción indicada.",
     "audience": "Equipos y desarrolladores que quieren crear sistemas internos en su propio servidor, añadir agentes de IA con permisos y saber qué se queda en local.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -682,11 +857,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase es una plataforma no-code autoalojable para sistemas de negocio cuyos empleados de IA, según el README, trabajan dentro de la app con los mismos permisos que las personas, con modelos en la nube o locales.** No incluye ningún modelo, así que tus datos solo se quedan en tu servidor si el modelo conectado también es local, por ejemplo mediante Ollama. Esta reseña se basa en el repositorio, la documentación y la página de precios, no en pruebas propias.",
+    "leadAnswerBlock": "**NocoBase es una plataforma no-code autoalojable para sistemas de negocio cuyos empleados de IA, según el README, trabajan dentro de la app con los mismos permisos que las personas, con modelos en la nube o locales.** No incluye ningún modelo, así que tus datos solo se quedan en tu servidor si el modelo conectado también es local, por ejemplo mediante Ollama.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede NocoBase usar un modelo local?",
-        "answer": "Sí, según su documentación. La página del servicio LLM menciona los modelos locales de Ollama junto a OpenAI, Gemini, Claude, DeepSeek, Qwen y Kimi; un proveedor en la nube que añadas recibe los prompts y los datos enviados.",
+        "answer": "Sí, según su documentación, y los empleados de IA de NocoBase trabajan con los mismos permisos que las personas. La página del servicio LLM menciona los modelos locales de Ollama junto a OpenAI, Gemini, Claude, DeepSeek, Qwen y Kimi; un proveedor en la nube que añadas recibe los prompts y los datos enviados.",
         "bullets": [
           "La edición Community es gratuita; las ediciones de pago son licencias únicas.",
           "Se instala con Docker Compose o con la herramienta de línea de comandos `nb`; no hay instalador de escritorio.",
@@ -705,6 +880,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Instalar NocoBase con Docker",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -715,6 +898,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA y modelos locales",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -760,7 +951,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Se presenta como plataforma de IA más no-code; agentes de programación como Claude Code y Codex pueden construir sobre ella con una herramienta de línea de comandos y skills.",
           "Los empleados de IA ayudan en formularios y análisis y ejecutan tareas de fondo; según el README, cada acción de IA respeta los permisos de rol y de campo.",
           "Las plataformas de agentes externas se conectan mediante MCP, API HTTP y la línea de comandos.",
-          "La versión 2.2.64 se publicó el 23 de diciembre de 2026."
+          "La versión 2.2.68 se publicó el 1 de enero de 2027."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado NocoBase en la práctica. Esta reseña se basa en el repositorio, la documentación y la web del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -797,6 +994,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Hace falta un terminal con Docker y Docker Compose; el README describe además `npm install -g @nocobase/cli` seguido de `nb init`. La página de Releases no incluye archivos de descarga, así que no hay instalador de escritorio. La documentación indica un acceso por defecto que conviene cambiar tras el primer inicio de sesión."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Instalar NocoBase con Docker",
+        "content": [
+          "**Pasos de la página de instalación con Docker; el README ofrece además `nb init --ui`.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Crea el archivo compose",
+            "whyItMatters": "Crea una carpeta con un docker-compose.yml con NocoBase y PostgreSQL, MySQL o MariaDB."
+          },
+          {
+            "title": "Define la clave de la app",
+            "whyItMatters": "Sustituye APP_KEY por una cadena aleatoria propia y fija una versión de imagen."
+          },
+          {
+            "title": "Arranca",
+            "whyItMatters": "Ejecuta `docker compose pull` y `docker compose up -d`; el ejemplo usa el puerto 13000."
+          },
+          {
+            "title": "Protege el acceso",
+            "whyItMatters": "Cambia la contraseña por defecto y añade un servicio LLM en AI Employees."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**La página de requisitos cubre el servicio de la aplicación, no la base de datos.**"
+        ],
+        "items": [
+          "Mínimo: 1 núcleo y 2 GB de memoria, para pruebas o un uso muy pequeño.",
+          "Recomendado: 2 núcleos y al menos 4 GB.",
+          "Un modelo local en Ollama necesita hardware adicional."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -807,11 +1041,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "Atributo": "Última actualización",
-            "NocoBase": "23 de diciembre de 2026"
+            "NocoBase": "1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -877,11 +1111,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "content": [
+          "**Empleados de IA integrados según la guía rápida.**"
+        ],
+        "items": [
+          "Dex: traducir, dar formato y extraer datos.",
+          "Viz: analizar tendencias e indicadores.",
+          "Lexi traduce y Ellis redacta y resume correos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "content": [
+          "**Según las páginas de instalación y requisitos.**"
+        ],
+        "items": [
+          "Cambiar APP_KEY después: los tokens antiguos dejan de valer.",
+          "Mantener la contraseña de administrador por defecto.",
+          "Usar macOS en producción: la documentación recomienda Linux.",
+          "Usar la etiqueta latest en producción en lugar de una versión fija."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Autoalojar mantiene tus datos de negocio en tu servidor solo si el modelo que hay detrás de los empleados de IA también es local.** PromptQuorum no inspeccionó el tráfico."
+          "**Autoalojar mantiene tus datos de negocio en tu servidor solo si el modelo que hay detrás de los empleados de IA también es local.**"
         ],
         "items": [
           "Un proveedor en la nube añadido como servicio LLM (se citan OpenAI, Gemini, Claude y otros) recibe los prompts y los registros enviados con ellos.",
@@ -941,11 +1200,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué versión cubre esta reseña?",
-            "a": "La línea estable 2.x, última versión 2.2.64. La rama por defecto del repositorio es NocoBase 3, publicada como compilaciones beta con un texto de licencia más reciente; comprueba qué línea instalas."
+            "a": "La línea estable 2.x, última versión 2.2.68. La rama por defecto del repositorio es NocoBase 3, publicada como compilaciones beta con un texto de licencia más reciente; comprueba qué línea instalas."
           },
           {
             "q": "¿Con qué agentes de programación funciona?",
-            "a": "El README cita Claude Code, Cursor, Codex, OpenCode y TRAE y dice que los agentes reciben una herramienta de línea de comandos y skills. Si un agente así usa un modelo local depende del agente, algo que esta reseña no probó."
+            "a": "El README cita Claude Code, Cursor, Codex, OpenCode y TRAE y dice que los agentes reciben una herramienta de línea de comandos y skills. Que un agente así use un modelo local depende del agente."
           }
         ]
       },
@@ -965,8 +1224,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Servicio LLM](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — proveedores, incluido Ollama.",
           "[Instalación con Docker](https://nocode.docs.nocobase.com/get-started/installation/docker) — pasos de Compose y acceso por defecto.",
           "[Precios](https://nocode.nocobase.com/en/pricing) — ediciones y lo que añaden.",
-          "[Licencia](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — texto de la licencia de la versión 2.2.64.",
-          "[Versiones](https://github.com/nocobase/nocobase/releases) — versión 2.2.64."
+          "[Licencia](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — texto de la licencia de la versión 2.2.68.",
+          "[Versiones](https://github.com/nocobase/nocobase/releases) — versión 2.2.68."
         ]
       },
       "relatedReading": {
@@ -980,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -988,11 +1247,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-fr.webp",
-    "title": "Test de NocoBase : plateforme no-code auto-hébergée avec employés IA",
-    "seoTitle": "Test de NocoBase : no-code auto-hébergé avec Ollama",
+    "title": "NocoBase Review : des employés IA soumis à vos permissions",
+    "seoTitle": "NocoBase Review : des employés IA soumis à vos permissions",
     "intro": "NocoBase est une plateforme open source pour créer des systèmes métier avec une interface no-code ; ses employés IA peuvent utiliser des modèles de langage cloud ou des modèles locaux via Ollama. Vous l’hébergez vous-même. Ce test couvre l’installation, la licence et les éditions, le modèle local, ce qui sort en ligne et les alternatives.",
     "metaDescription": "NocoBase est une plateforme no-code auto-hébergée avec employés IA : installation, licence, éditions, modèles locaux Ollama, données et alternatives.",
-    "twitterDescription": "Test de NocoBase : apps métier no-code auto-hébergées avec employés IA ; les modèles locaux Ollama sont une option indiquée. Sources vérifiées, pas de test pratique.",
+    "twitterDescription": "NocoBase Review : apps métier no-code auto-hébergées avec employés IA ; les modèles locaux Ollama sont une option indiquée.",
     "audience": "Équipes et développeurs qui veulent créer des systèmes internes sur leur propre serveur, ajouter des agents IA avec permissions et savoir ce qui reste en local.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1007,11 +1266,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase est une plateforme no-code auto-hébergeable pour systèmes métier, dont les employés IA, selon le README, travaillent dans l’application avec les mêmes permissions que les personnes, avec des modèles cloud ou locaux.** Aucun modèle n’est fourni : vos données ne restent sur votre serveur que si le modèle connecté est lui aussi local, par exemple via Ollama. Ce test repose sur le dépôt, la documentation et la page de tarifs, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**NocoBase est une plateforme no-code auto-hébergeable pour systèmes métier, dont les employés IA, selon le README, travaillent dans l’application avec les mêmes permissions que les personnes, avec des modèles cloud ou locaux.** Aucun modèle n’est fourni : vos données ne restent sur votre serveur que si le modèle connecté est lui aussi local, par exemple via Ollama.",
     "quickAnswerTop": {
       "fr": {
         "question": "NocoBase peut-il utiliser un modèle local ?",
-        "answer": "Oui, selon sa documentation. La page du service LLM cite les modèles locaux Ollama à côté d’OpenAI, Gemini, Claude, DeepSeek, Qwen et Kimi ; un fournisseur cloud ajouté reçoit les prompts et les données envoyés.",
+        "answer": "Oui, selon sa documentation, et les employés IA de NocoBase travaillent avec les mêmes permissions que les personnes. La page du service LLM cite les modèles locaux Ollama à côté d’OpenAI, Gemini, Claude, DeepSeek, Qwen et Kimi ; un fournisseur cloud ajouté reçoit les prompts et les données envoyés.",
         "bullets": [
           "L’édition Community est gratuite ; les éditions payantes sont des licences uniques.",
           "Installation avec Docker Compose ou l’outil en ligne de commande `nb` ; il n’y a pas d’installateur de bureau.",
@@ -1030,6 +1289,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer NocoBase avec Docker",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
+      },
+      {
         "label": "En un coup d’œil",
         "anchor": "at-a-glance"
       },
@@ -1040,6 +1307,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA et modèles locaux",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1085,7 +1360,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Se présente comme une plateforme d’IA et de no-code ; des agents de codage comme Claude Code et Codex peuvent construire dessus via un outil en ligne de commande et des skills.",
           "Les employés IA aident dans les formulaires et l’analyse et exécutent des tâches en arrière-plan ; selon le README, chaque action IA suit les permissions de rôle et de champ.",
           "Les plateformes d’agents externes se connectent par MCP, API HTTP et ligne de commande.",
-          "La version 2.2.64 est sortie le 23 décembre 2026."
+          "La version 2.2.68 est sortie le 1er janvier 2027."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé NocoBase en conditions réelles. Cet avis s’appuie sur le dépôt, la documentation et le site du projet."
+          }
         ]
       },
       "getIt": {
@@ -1122,6 +1403,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Il faut un terminal avec Docker et Docker Compose ; le README décrit aussi `npm install -g @nocobase/cli` suivi de `nb init`. La page Releases ne propose aucun fichier à télécharger : il n’y a donc pas d’installateur de bureau. La documentation indique un identifiant par défaut à changer après la première connexion."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer NocoBase avec Docker",
+        "content": [
+          "**Étapes de la page d’installation Docker ; le README propose aussi `nb init --ui`.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Créer le fichier compose",
+            "whyItMatters": "Créez un dossier avec un docker-compose.yml comprenant NocoBase et PostgreSQL, MySQL ou MariaDB."
+          },
+          {
+            "title": "Définir la clé d’application",
+            "whyItMatters": "Remplacez APP_KEY par une chaîne aléatoire et fixez une version d’image."
+          },
+          {
+            "title": "Démarrer",
+            "whyItMatters": "Lancez `docker compose pull` puis `docker compose up -d` ; l’exemple utilise le port 13000."
+          },
+          {
+            "title": "Sécuriser la connexion",
+            "whyItMatters": "Changez le mot de passe par défaut, puis ajoutez un service LLM dans AI Employees."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**La page des prérequis concerne le service applicatif, pas la base de données.**"
+        ],
+        "items": [
+          "Minimum : 1 cœur et 2 Go de mémoire, pour des essais ou un très petit usage.",
+          "Recommandé : 2 cœurs et au moins 4 Go.",
+          "Un modèle local dans Ollama demande du matériel en plus."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En un coup d’œil",
@@ -1132,11 +1450,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribut": "Version",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "Attribut": "Dernière mise à jour",
-            "NocoBase": "23 décembre 2026"
+            "NocoBase": "1er janvier 2027"
           },
           {
             "Attribut": "Licence",
@@ -1202,11 +1520,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "content": [
+          "**Employés IA intégrés cités dans le démarrage rapide.**"
+        ],
+        "items": [
+          "Dex : traduire, mettre en forme et extraire des données.",
+          "Viz : analyser tendances et indicateurs.",
+          "Lexi traduit, Ellis rédige et résume les e-mails."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "content": [
+          "**D’après les pages d’installation et de prérequis.**"
+        ],
+        "items": [
+          "Changer APP_KEY après coup : les anciens jetons deviennent invalides.",
+          "Conserver le mot de passe admin par défaut.",
+          "Faire tourner la production sous macOS : la documentation conseille Linux.",
+          "Utiliser le tag latest en production au lieu d’une version fixée."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**L’auto-hébergement garde vos données métier sur votre serveur seulement si le modèle derrière les employés IA est lui aussi local.** PromptQuorum n’a pas inspecté le trafic."
+          "**L’auto-hébergement garde vos données métier sur votre serveur seulement si le modèle derrière les employés IA est lui aussi local.**"
         ],
         "items": [
           "Un fournisseur cloud ajouté comme service LLM (OpenAI, Gemini, Claude et d’autres sont cités) reçoit les prompts et les enregistrements envoyés avec eux.",
@@ -1265,12 +1608,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "L’édition Community s’auto-héberge gratuitement, sans limite d’utilisateurs ni d’apps, selon la page de tarifs. Standard ($800) et Professional ($8,000) sont des licences uniques et Enterprise est sur devis, avec les fonctions supplémentaires listées sur cette page. L’éditeur facture ces prix en dollars US ; les prix en France peuvent varier."
           },
           {
-            "q": "Quelle version ce test couvre-t-il ?",
-            "a": "La ligne stable 2.x, dernière version 2.2.64. La branche par défaut du dépôt est NocoBase 3, publiée en builds bêta sous un texte de licence plus récent ; vérifiez donc quelle ligne vous installez."
+            "q": "Quelle version cet avis couvre-t-il ?",
+            "a": "La ligne stable 2.x, dernière version 2.2.68. La branche par défaut du dépôt est NocoBase 3, publiée en builds bêta sous un texte de licence plus récent ; vérifiez donc quelle ligne vous installez."
           },
           {
             "q": "Avec quels agents de codage fonctionne-t-il ?",
-            "a": "Le README cite Claude Code, Cursor, Codex, OpenCode et TRAE et dit que les agents disposent d’un outil en ligne de commande et de skills. Savoir si un tel agent utilise un modèle local dépend de l’agent, ce que ce test n’a pas vérifié."
+            "a": "Le README cite Claude Code, Cursor, Codex, OpenCode et TRAE et dit que les agents disposent d’un outil en ligne de commande et de skills. L’usage d’un modèle local dépend de l’agent."
           }
         ]
       },
@@ -1290,8 +1633,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Service LLM](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — fournisseurs, dont Ollama.",
           "[Installation Docker](https://nocode.docs.nocobase.com/get-started/installation/docker) — étapes Compose et identifiant par défaut.",
           "[Tarifs](https://nocode.nocobase.com/en/pricing) — éditions et ce qu’elles ajoutent.",
-          "[Licence](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — texte de licence de la version 2.2.64.",
-          "[Versions](https://github.com/nocobase/nocobase/releases) — version 2.2.64."
+          "[Licence](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — texte de licence de la version 2.2.68.",
+          "[Versions](https://github.com/nocobase/nocobase/releases) — version 2.2.68."
         ]
       },
       "relatedReading": {
@@ -1305,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1313,11 +1656,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-ja.webp",
-    "title": "NocoBaseレビュー：AI従業員を備えたセルフホスト型ノーコード基盤",
-    "seoTitle": "NocoBaseレビュー：Ollama対応のノーコード基盤",
+    "title": "NocoBaseレビュー：権限に従って動くAI従業員",
+    "seoTitle": "NocoBaseレビュー：権限に従って動くAI従業員",
     "intro": "NocoBaseは、ノーコードの画面で業務システムを作るオープンソース基盤です。AI従業員はクラウドの言語モデルのほか、Ollama経由のローカルモデルも使えます。自分のサーバーでホストします。このレビューでは、導入方法、ライセンスとエディション、ローカルモデルの設定、外部に出るデータ、比較対象を整理します。",
     "metaDescription": "NocoBaseはAI従業員を備えたセルフホスト型ノーコード基盤です。導入、ライセンスとエディション、Ollamaのローカルモデル、データの流れ、代替ツールを解説します。",
-    "twitterDescription": "NocoBaseレビュー：AI従業員を備えたセルフホスト型ノーコード業務アプリ。Ollamaのローカルモデルも選べます。情報源を確認済み、実機テストなし。",
+    "twitterDescription": "NocoBaseレビュー：AI従業員を備えたセルフホスト型ノーコード業務アプリ。Ollamaのローカルモデルも選べます。",
     "audience": "自社サーバーで社内の業務システムを作り、権限付きのAIエージェントを加えたい方や、何がローカルに残るのかを知りたいチーム・開発者向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1332,11 +1675,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBaseは業務システム向けのセルフホスト可能なノーコード基盤で、READMEによればAI従業員が人と同じ権限でアプリ内の作業を行い、クラウドまたはローカルのモデルを使います。** モデルは同梱されないため、データが自社サーバーに留まるのは、接続するモデルもOllamaなどでローカルの場合に限られます。このレビューはリポジトリ、ドキュメント、料金ページに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**NocoBaseは業務システム向けのセルフホスト可能なノーコード基盤で、READMEによればAI従業員が人と同じ権限でアプリ内の作業を行い、クラウドまたはローカルのモデルを使います。** モデルは同梱されないため、データが自社サーバーに留まるのは、接続するモデルもOllamaなどでローカルの場合に限られます。",
     "quickAnswerTop": {
       "ja": {
         "question": "NocoBaseでローカルモデルは使えますか？",
-        "answer": "はい、ドキュメントによれば使えます。LLMサービスのページには、OpenAI、Gemini、Claude、DeepSeek、Qwen、Kimiと並んでOllamaのローカルモデルが挙げられています。追加したクラウドの提供元には、送信したプロンプトとデータが渡ります。",
+        "answer": "はい、ドキュメントによれば使えます。NocoBaseのAI従業員は人と同じ権限で働きます。LLMサービスのページには、OpenAI、Gemini、Claude、DeepSeek、Qwen、Kimiと並んでOllamaのローカルモデルが挙げられています。追加したクラウドの提供元には、送信したプロンプトとデータが渡ります。",
         "bullets": [
           "Community Editionは無料で、有料エディションは買い切りライセンスです。",
           "インストールはDocker Composeまたはコマンドラインツール`nb`で行い、デスクトップ版インストーラーはありません。",
@@ -1355,6 +1698,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "DockerでNocoBaseを導入する",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
         "label": "概要",
         "anchor": "at-a-glance"
       },
@@ -1365,6 +1716,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AIとローカルモデル",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1410,7 +1769,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AIとノーコードの基盤をうたい、Claude CodeやCodexなどのコーディングエージェントがコマンドラインツールとスキルを通じて開発できます。",
           "AI従業員はフォームや分析を支援し、バックエンドの処理も行います。READMEによれば、AIの操作はすべてロールとフィールドの権限に従います。",
           "外部のエージェント基盤は、MCP、HTTP API、コマンドラインから接続できます。",
-          "バージョン2.2.64は2026年12月23日にリリースされました。"
+          "バージョン2.2.68は2027年1月1日にリリースされました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはNocoBaseを実機で試していません。本レビューはプロジェクトのリポジトリ、ドキュメント、公式サイトに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1447,6 +1812,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "DockerとDocker Composeを使えるターミナルが必要です。READMEには`npm install -g @nocobase/cli`の後に`nb init`を実行する方法もあります。Releasesページにダウンロード用ファイルはなく、デスクトップ版インストーラーはありません。ドキュメントには初期ログインが記載されており、初回ログイン後の変更が推奨されています。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "DockerでNocoBaseを導入する",
+        "content": [
+          "**Dockerインストールのページの手順です。READMEには`nb init --ui`もあります。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "composeファイルを作る",
+            "whyItMatters": "フォルダーを作り、NocoBaseとPostgreSQL・MySQL・MariaDBのdocker-compose.ymlを置きます。"
+          },
+          {
+            "title": "アプリキーを設定する",
+            "whyItMatters": "APP_KEYを独自のランダム文字列に置き換え、イメージのバージョンを固定します。"
+          },
+          {
+            "title": "起動する",
+            "whyItMatters": "`docker compose pull`と`docker compose up -d`を実行します。例ではポート13000です。"
+          },
+          {
+            "title": "ログインを保護する",
+            "whyItMatters": "初回ログイン後に初期パスワードを変更し、AI EmployeesでLLMサービスを追加します。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "content": [
+          "**要件ページはアプリ本体のサービスが対象で、データベースは含みません。**"
+        ],
+        "items": [
+          "最小：CPU 1コアとメモリ2GB（試用やごく小規模向け）。",
+          "推奨：2コアと4GB以上。",
+          "Ollamaのローカルモデルには別途ハードウェアが必要です。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要",
@@ -1457,11 +1859,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "項目": "最終更新",
-            "NocoBase": "2026年12月23日"
+            "NocoBase": "2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1527,11 +1929,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "content": [
+          "**クイックスタートに載る組み込みAI従業員です。**"
+        ],
+        "items": [
+          "Dex：項目の翻訳、整形、抽出。",
+          "Viz：傾向や指標の分析。",
+          "Lexiは翻訳、Ellisはメールの作成と要約。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "content": [
+          "**インストールと要件のページに基づきます。**"
+        ],
+        "items": [
+          "後からAPP_KEYを変える：古いトークンが無効になります。",
+          "初期の管理者パスワードのまま使う。",
+          "本番をmacOSで動かす：ドキュメントはLinuxを推奨しています。",
+          "本番で固定せずにlatestタグを使う。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**セルフホストでも、AI従業員の裏側のモデルがローカルでなければ、業務データが自社サーバーに留まるとは限りません。** PromptQuorumは通信内容を調べていません。"
+          "**セルフホストでも、AI従業員の裏側のモデルがローカルでなければ、業務データが自社サーバーに留まるとは限りません。**"
         ],
         "items": [
           "LLMサービスとして追加したクラウドの提供元（OpenAI、Gemini、Claudeなどが記載）には、プロンプトと一緒に送ったレコードのデータが渡ります。",
@@ -1591,11 +2018,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "このレビューはどのバージョンが対象ですか？",
-            "a": "安定版の2.x系列で、最新リリースは2.2.64です。リポジトリの既定ブランチはNocoBase 3で、より新しいライセンス文のもとベータビルドとして公開されているため、どちらの系列を入れるか確認してください。"
+            "a": "安定版の2.x系列で、最新リリースは2.2.68です。リポジトリの既定ブランチはNocoBase 3で、より新しいライセンス文のもとベータビルドとして公開されているため、どちらの系列を入れるか確認してください。"
           },
           {
             "q": "どのコーディングエージェントと使えますか？",
-            "a": "READMEにはClaude Code、Cursor、Codex、OpenCode、TRAEが挙げられ、エージェントにはコマンドラインツールとスキルが提供されるとあります。そのようなエージェントがローカルモデルを使うかどうかはエージェント次第で、このレビューでは確認していません。"
+            "a": "READMEにはClaude Code、Cursor、Codex、OpenCode、TRAEが挙げられ、エージェントにはコマンドラインツールとスキルが提供されるとあります。そのようなエージェントがローカルモデルを使うかどうかはエージェント次第です。"
           }
         ]
       },
@@ -1615,8 +2042,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLMサービス](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — Ollamaを含む提供元。",
           "[Dockerでのインストール](https://nocode.docs.nocobase.com/get-started/installation/docker) — Composeの手順と初期ログイン。",
           "[料金](https://nocode.nocobase.com/en/pricing) — エディションと追加機能。",
-          "[ライセンス](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — リリース2.2.64のライセンス文。",
-          "[リリース](https://github.com/nocobase/nocobase/releases) — バージョン2.2.64。"
+          "[ライセンス](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — リリース2.2.68のライセンス文。",
+          "[リリース](https://github.com/nocobase/nocobase/releases) — バージョン2.2.68。"
         ]
       },
       "relatedReading": {
@@ -1630,7 +2057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1638,11 +2065,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-zh.webp",
-    "title": "NocoBase 评测：自托管无代码平台与 AI 员工",
-    "seoTitle": "NocoBase 评测：支持 Ollama 的无代码平台",
+    "title": "NocoBase 评测：遵循你权限设置的 AI 员工",
+    "seoTitle": "NocoBase 评测：遵循你权限设置的 AI 员工",
     "intro": "NocoBase 是一个开源平台，用无代码界面搭建业务系统，其 AI 员工既可使用云端语言模型，也可通过 Ollama 使用本地模型。你自己托管它。本文介绍安装方式、许可证与版本、本地模型设置、哪些数据会外发，以及可对比的替代方案。",
     "metaDescription": "NocoBase 是带 AI 员工的自托管无代码平台。本文介绍安装、许可证与版本、Ollama 本地模型、数据流向和替代方案，信息来自官方来源。",
-    "twitterDescription": "NocoBase 评测：带 AI 员工的自托管无代码业务应用，可选 Ollama 本地模型。已核对来源，未做实机测试。",
+    "twitterDescription": "NocoBase 评测：带 AI 员工的自托管无代码业务应用，可选 Ollama 本地模型。",
     "audience": "希望在自己的服务器上搭建内部业务系统、为 AI 智能体设置权限，并想知道哪些数据留在本地的团队和开发者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1657,11 +2084,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase 是可自托管的业务系统无代码平台，据 README，其 AI 员工在应用内以与人相同的权限工作，可使用云端或本地模型。** 它不自带模型，因此只有所连接的模型也是本地的（例如通过 Ollama），数据才会留在你的服务器上。本文基于代码仓库、文档和价格页，没有做实机测试。",
+    "leadAnswerBlock": "**NocoBase 是可自托管的业务系统无代码平台，据 README，其 AI 员工在应用内以与人相同的权限工作，可使用云端或本地模型。** 它不自带模型，因此只有所连接的模型也是本地的（例如通过 Ollama），数据才会留在你的服务器上。",
     "quickAnswerTop": {
       "zh": {
         "question": "NocoBase 能使用本地模型吗？",
-        "answer": "可以，据其文档。LLM 服务页面把 Ollama 本地模型与 OpenAI、Gemini、Claude、DeepSeek、Qwen、Kimi 并列；你添加的云端提供商会收到发送给它的提示词和数据。",
+        "answer": "可以，据其文档；NocoBase 的 AI 员工遵循与真人相同的权限。LLM 服务页面把 Ollama 本地模型与 OpenAI、Gemini、Claude、DeepSeek、Qwen、Kimi 并列；你添加的云端提供商会收到发送给它的提示词和数据。",
         "bullets": [
           "Community 版免费，付费版为一次性授权。",
           "通过 Docker Compose 或命令行工具 `nb` 安装，没有桌面安装程序。",
@@ -1680,6 +2107,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "用 Docker 安装 NocoBase",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
         "label": "一览",
         "anchor": "at-a-glance"
       },
@@ -1690,6 +2125,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 与本地模型",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1735,7 +2178,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "自称 AI 加无代码平台；Claude Code、Codex 等编码智能体可通过命令行工具和技能在其上开发。",
           "AI 员工可协助表单和分析并执行后台任务；据 README，每个 AI 操作都遵循角色和字段权限。",
           "外部智能体平台可通过 MCP、HTTP API 和命令行接入。",
-          "版本 2.2.64 于 2026年12月23日发布。"
+          "版本 2.2.68 于 2027年1月1日发布。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 NocoBase 进行实测。本评测依据该项目的代码仓库、文档和官网。"
+          }
         ]
       },
       "getIt": {
@@ -1772,6 +2221,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "需要装有 Docker 和 Docker Compose 的终端；README 还介绍了先运行 `npm install -g @nocobase/cli`、再运行 `nb init` 的方式。Releases 页面没有可下载的文件，因此没有桌面安装程序。文档给出了默认登录账号，建议首次登录后修改。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "用 Docker 安装 NocoBase",
+        "content": [
+          "**步骤来自 Docker 安装页面；README 还提供 `nb init --ui`。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "创建 compose 文件",
+            "whyItMatters": "新建文件夹，添加包含 NocoBase 与 PostgreSQL、MySQL 或 MariaDB 的 docker-compose.yml。"
+          },
+          {
+            "title": "设置应用密钥",
+            "whyItMatters": "把 APP_KEY 换成自己的随机字符串，并固定镜像版本。"
+          },
+          {
+            "title": "启动",
+            "whyItMatters": "执行 `docker compose pull` 和 `docker compose up -d`；示例使用 13000 端口。"
+          },
+          {
+            "title": "保护登录",
+            "whyItMatters": "首次登录后修改默认密码，再在 AI Employees 中添加 LLM 服务。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**系统要求页面只针对应用服务本身，不含数据库。**"
+        ],
+        "items": [
+          "最低：1 核 CPU、2GB 内存，适合试用和极小规模。",
+          "推荐：2 核、至少 4GB。",
+          "Ollama 本地模型需要额外的硬件。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "一览",
@@ -1782,11 +2268,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "属性": "版本",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "属性": "最近更新",
-            "NocoBase": "2026年12月23日"
+            "NocoBase": "2027年1月1日"
           },
           {
             "属性": "许可证",
@@ -1852,11 +2338,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "content": [
+          "**快速开始中列出的内置 AI 员工。**"
+        ],
+        "items": [
+          "Dex：字段翻译、格式化与提取。",
+          "Viz：分析趋势和关键指标。",
+          "Lexi 负责翻译，Ellis 撰写和总结邮件。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "content": [
+          "**依据安装与系统要求页面。**"
+        ],
+        "items": [
+          "事后更改 APP_KEY：旧令牌会失效。",
+          "沿用默认管理员密码。",
+          "在 macOS 上跑生产环境：文档建议用 Linux 服务器。",
+          "生产环境使用 latest 标签而不固定版本。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管只有在 AI 员工背后的模型也是本地的情况下，才能让业务数据留在你的服务器上。** PromptQuorum 没有检查网络流量。"
+          "**自托管只有在 AI 员工背后的模型也是本地的情况下，才能让业务数据留在你的服务器上。**"
         ],
         "items": [
           "你添加为 LLM 服务的云端提供商（文档列出 OpenAI、Gemini、Claude 等）会收到提示词和随之发送的记录数据。",
@@ -1916,11 +2427,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "本文评测的是哪个版本？",
-            "a": "稳定的 2.x 版本线，最新发布版本为 2.2.64。仓库默认分支是 NocoBase 3，以测试构建发布，许可证文本较新，因此请确认你安装的是哪条版本线。"
+            "a": "稳定的 2.x 版本线，最新发布版本为 2.2.68。仓库默认分支是 NocoBase 3，以测试构建发布，许可证文本较新，因此请确认你安装的是哪条版本线。"
           },
           {
             "q": "可以配合哪些编码智能体？",
-            "a": "README 提到 Claude Code、Cursor、Codex、OpenCode 和 TRAE，并称智能体可获得命令行工具和技能。这类智能体是否使用本地模型取决于智能体本身，本文未测试。"
+            "a": "README 提到 Claude Code、Cursor、Codex、OpenCode 和 TRAE，并称智能体可获得命令行工具和技能。这类智能体是否使用本地模型取决于智能体本身。"
           }
         ]
       },
@@ -1940,8 +2451,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM 服务](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — 包括 Ollama 在内的提供商。",
           "[Docker 安装](https://nocode.docs.nocobase.com/get-started/installation/docker) — Compose 步骤和默认登录。",
           "[价格](https://nocode.nocobase.com/en/pricing) — 各版本及其附加功能。",
-          "[许可证](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — 2.2.64 版本的许可证文本。",
-          "[发布版本](https://github.com/nocobase/nocobase/releases) — 版本 2.2.64。"
+          "[许可证](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — 2.2.68 版本的许可证文本。",
+          "[发布版本](https://github.com/nocobase/nocobase/releases) — 版本 2.2.68。"
         ]
       },
       "relatedReading": {
@@ -1955,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1963,11 +2474,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-pt.webp",
-    "title": "Análise do NocoBase: plataforma no-code auto-hospedada com funcionários de IA",
-    "seoTitle": "NocoBase: plataforma no-code auto-hospedada com Ollama",
+    "title": "NocoBase Review: funcionários de IA que seguem permissões",
+    "seoTitle": "NocoBase Review: funcionários de IA que seguem permissões",
     "intro": "O NocoBase é uma plataforma de código aberto para criar sistemas de negócio com uma interface no-code; seus funcionários de IA podem usar modelos de linguagem na nuvem ou modelos locais via Ollama. Você mesmo a hospeda. Esta análise cobre instalação, licença e edições, o modelo local, o que sai da sua máquina e com o que comparar.",
     "metaDescription": "O NocoBase é uma plataforma no-code auto-hospedada com funcionários de IA: instalação, licença, edições, modelos locais do Ollama, dados e alternativas.",
-    "twitterDescription": "Análise do NocoBase: apps de negócio no-code auto-hospedados com funcionários de IA; modelos locais do Ollama são uma opção listada. Fontes verificadas, sem teste prático.",
+    "twitterDescription": "Análise do NocoBase: apps de negócio no-code auto-hospedados com funcionários de IA; modelos locais do Ollama são uma opção listada.",
     "audience": "Equipes e desenvolvedores que querem criar sistemas internos no próprio servidor, adicionar agentes de IA com permissões e saber o que fica local.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1982,11 +2493,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O NocoBase é uma plataforma no-code auto-hospedável para sistemas de negócio, cujos funcionários de IA, segundo o README, trabalham dentro do app com as mesmas permissões das pessoas, usando modelos na nuvem ou locais.** Ele não inclui modelo: seus dados só ficam no seu servidor se o modelo conectado também for local, por exemplo via Ollama. Esta análise se baseia no repositório, na documentação e na página de preços, não em testes práticos.",
+    "leadAnswerBlock": "**O NocoBase é uma plataforma no-code auto-hospedável para sistemas de negócio, cujos funcionários de IA, segundo o README, trabalham dentro do app com as mesmas permissões das pessoas, usando modelos na nuvem ou locais.** Ele não inclui modelo: seus dados só ficam no seu servidor se o modelo conectado também for local, por exemplo via Ollama.",
     "quickAnswerTop": {
       "pt": {
         "question": "O NocoBase pode usar um modelo local?",
-        "answer": "Sim, segundo a documentação. A página do serviço de LLM lista modelos locais do Ollama ao lado de OpenAI, Gemini, Claude, DeepSeek, Qwen e Kimi; um provedor na nuvem que você adicionar recebe os prompts e os dados enviados.",
+        "answer": "Sim, segundo a documentação, e os funcionários de IA do NocoBase trabalham com as mesmas permissões das pessoas. A página do serviço de LLM lista modelos locais do Ollama ao lado de OpenAI, Gemini, Claude, DeepSeek, Qwen e Kimi; um provedor na nuvem que você adicionar recebe os prompts e os dados enviados.",
         "bullets": [
           "A edição Community é gratuita; as edições pagas são licenças únicas.",
           "Instala-se com Docker Compose ou com a ferramenta de linha de comando `nb`; não há instalador para desktop.",
@@ -2005,6 +2516,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Instalar o NocoBase com Docker",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2015,6 +2534,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA e modelos locais",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2060,7 +2587,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apresenta-se como plataforma de IA mais no-code; agentes de programação como Claude Code e Codex podem construir sobre ela com uma ferramenta de linha de comando e skills.",
           "Os funcionários de IA ajudam em formulários e análises e executam tarefas de segundo plano; segundo o README, toda ação de IA segue as permissões de papel e de campo.",
           "Plataformas de agentes externas se conectam por MCP, APIs HTTP e linha de comando.",
-          "A versão 2.2.64 foi lançada em 23 de dezembro de 2026."
+          "A versão 2.2.68 foi lançada em 1º de janeiro de 2027."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o NocoBase na prática. Esta análise se baseia no repositório, na documentação e no site do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2097,6 +2630,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "É preciso um terminal com Docker e Docker Compose; o README também descreve `npm install -g @nocobase/cli` seguido de `nb init`. A página de Releases não traz arquivos para baixar, então não há instalador para desktop. A documentação informa um login padrão que deve ser alterado após o primeiro acesso."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Instalar o NocoBase com Docker",
+        "content": [
+          "**Passos da página de instalação com Docker; o README oferece também `nb init --ui`.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Crie o arquivo compose",
+            "whyItMatters": "Crie uma pasta com um docker-compose.yml com NocoBase e PostgreSQL, MySQL ou MariaDB."
+          },
+          {
+            "title": "Defina a chave do app",
+            "whyItMatters": "Troque APP_KEY por uma string aleatória própria e fixe uma versão da imagem."
+          },
+          {
+            "title": "Inicie",
+            "whyItMatters": "Rode `docker compose pull` e `docker compose up -d`; o exemplo usa a porta 13000."
+          },
+          {
+            "title": "Proteja o acesso",
+            "whyItMatters": "Troque a senha padrão e adicione um serviço LLM em AI Employees."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**A página de requisitos cobre o serviço da aplicação, não o banco de dados.**"
+        ],
+        "items": [
+          "Mínimo: 1 núcleo e 2 GB de memória, para testes ou uso muito pequeno.",
+          "Recomendado: 2 núcleos e pelo menos 4 GB.",
+          "Um modelo local no Ollama precisa de hardware adicional."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2107,11 +2677,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "Atributo": "Última atualização",
-            "NocoBase": "23 de dezembro de 2026"
+            "NocoBase": "1º de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2177,11 +2747,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "content": [
+          "**Funcionários de IA integrados, conforme o início rápido.**"
+        ],
+        "items": [
+          "Dex: traduzir, formatar e extrair dados.",
+          "Viz: analisar tendências e indicadores.",
+          "Lexi traduz e Ellis escreve e resume e-mails."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "content": [
+          "**Conforme as páginas de instalação e requisitos.**"
+        ],
+        "items": [
+          "Mudar a APP_KEY depois: os tokens antigos deixam de valer.",
+          "Manter a senha padrão do administrador.",
+          "Usar macOS em produção: a documentação recomenda Linux.",
+          "Usar a tag latest em produção em vez de uma versão fixa."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Hospedar por conta própria mantém seus dados de negócio no seu servidor apenas se o modelo por trás dos funcionários de IA também for local.** O PromptQuorum não inspecionou o tráfego."
+          "**Hospedar por conta própria mantém seus dados de negócio no seu servidor apenas se o modelo por trás dos funcionários de IA também for local.**"
         ],
         "items": [
           "Um provedor na nuvem adicionado como serviço de LLM (OpenAI, Gemini, Claude e outros são listados) recebe os prompts e os registros enviados com eles.",
@@ -2241,11 +2836,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Qual versão esta análise cobre?",
-            "a": "A linha estável 2.x, com a versão mais recente 2.2.64. O branch padrão do repositório é o NocoBase 3, publicado como builds beta com um texto de licença mais novo; confira qual linha você vai instalar."
+            "a": "A linha estável 2.x, com a versão mais recente 2.2.68. O branch padrão do repositório é o NocoBase 3, publicado como builds beta com um texto de licença mais novo; confira qual linha você vai instalar."
           },
           {
             "q": "Com quais agentes de programação ele funciona?",
-            "a": "O README cita Claude Code, Cursor, Codex, OpenCode e TRAE e diz que os agentes recebem uma ferramenta de linha de comando e skills. Se um agente desses usa um modelo local depende do agente, o que esta análise não testou."
+            "a": "O README cita Claude Code, Cursor, Codex, OpenCode e TRAE e diz que os agentes recebem uma ferramenta de linha de comando e skills. Se um agente desses usa um modelo local depende do agente."
           }
         ]
       },
@@ -2265,8 +2860,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Serviço de LLM](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — provedores, incluindo o Ollama.",
           "[Instalação com Docker](https://nocode.docs.nocobase.com/get-started/installation/docker) — passos do Compose e login padrão.",
           "[Preços](https://nocode.nocobase.com/en/pricing) — edições e o que cada uma acrescenta.",
-          "[Licença](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — texto da licença da versão 2.2.64.",
-          "[Versões](https://github.com/nocobase/nocobase/releases) — versão 2.2.64."
+          "[Licença](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — texto da licença da versão 2.2.68.",
+          "[Versões](https://github.com/nocobase/nocobase/releases) — versão 2.2.68."
         ]
       },
       "relatedReading": {
@@ -2280,7 +2875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2288,11 +2883,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-ar.webp",
-    "title": "مراجعة NocoBase: منصة بلا كود مستضافة ذاتيًا مع موظفين بالذكاء الاصطناعي",
-    "seoTitle": "مراجعة NocoBase: منصة بلا كود مع نماذج Ollama المحلية",
+    "title": "مراجعة NocoBase: موظفو ذكاء اصطناعي يلتزمون بصلاحياتك",
+    "seoTitle": "مراجعة NocoBase: موظفو ذكاء اصطناعي يلتزمون بصلاحياتك",
     "intro": "NocoBase منصة مفتوحة المصدر لبناء أنظمة الأعمال عبر واجهة بلا كود، ويمكن لموظفيها العاملين بالذكاء الاصطناعي استخدام نماذج لغوية سحابية أو نماذج محلية عبر Ollama. تستضيفها بنفسك. تغطي هذه المراجعة التثبيت والترخيص والإصدارات وإعداد النموذج المحلي وما يخرج إلى الإنترنت وما يُقارَن به.",
     "metaDescription": "NocoBase منصة بلا كود مستضافة ذاتيًا مع موظفين بالذكاء الاصطناعي. التثبيت والترخيص والإصدارات ونماذج Ollama المحلية وتدفق البيانات والبدائل.",
-    "twitterDescription": "مراجعة NocoBase: تطبيقات أعمال بلا كود مستضافة ذاتيًا مع موظفين بالذكاء الاصطناعي؛ نماذج Ollama المحلية خيار مذكور. تم التحقق من المصادر دون اختبار عملي.",
+    "twitterDescription": "مراجعة NocoBase: تطبيقات أعمال بلا كود مستضافة ذاتيًا مع موظفين بالذكاء الاصطناعي؛ نماذج Ollama المحلية خيار مذكور.",
     "audience": "الفرق والمطورون الذين يريدون بناء أنظمة أعمال داخلية على خادمهم الخاص وإضافة وكلاء ذكاء اصطناعي بصلاحيات، ويحتاجون إلى معرفة ما يبقى محليًا.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2307,11 +2902,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase منصة بلا كود قابلة للاستضافة الذاتية لأنظمة الأعمال، يعمل موظفوها بالذكاء الاصطناعي، بحسب README، داخل التطبيق بالصلاحيات نفسها التي يملكها الأشخاص، بنماذج سحابية أو محلية.** لا تتضمن المنصة أي نموذج، لذا تبقى بياناتك على خادمك فقط إذا كان النموذج الذي تربطه محليًا أيضًا، مثلًا عبر Ollama. تستند هذه المراجعة إلى المستودع والوثائق وصفحة الأسعار، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**NocoBase منصة بلا كود قابلة للاستضافة الذاتية لأنظمة الأعمال، يعمل موظفوها بالذكاء الاصطناعي، بحسب README، داخل التطبيق بالصلاحيات نفسها التي يملكها الأشخاص، بنماذج سحابية أو محلية.** لا تتضمن المنصة أي نموذج، لذا تبقى بياناتك على خادمك فقط إذا كان النموذج الذي تربطه محليًا أيضًا، مثلًا عبر Ollama.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع NocoBase استخدام نموذج محلي؟",
-        "answer": "نعم، بحسب وثائقه. تذكر صفحة خدمة LLM نماذج Ollama المحلية إلى جانب OpenAI وGemini وClaude وDeepSeek وQwen وKimi؛ أما مزود سحابي تضيفه فيتلقى المطالبات والبيانات المرسلة إليه.",
+        "answer": "نعم، بحسب وثائقه، ويعمل موظفو الذكاء الاصطناعي في NocoBase بالصلاحيات نفسها الممنوحة للأشخاص. تذكر صفحة خدمة LLM نماذج Ollama المحلية إلى جانب OpenAI وGemini وClaude وDeepSeek وQwen وKimi؛ أما مزود سحابي تضيفه فيتلقى المطالبات والبيانات المرسلة إليه.",
         "bullets": [
           "إصدار Community مجاني، والإصدارات المدفوعة تراخيص لمرة واحدة.",
           "يُثبَّت عبر Docker Compose أو أداة سطر الأوامر `nb`؛ ولا يوجد مثبّت لسطح المكتب.",
@@ -2330,6 +2925,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "تثبيت NocoBase عبر Docker",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
         "label": "لمحة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2340,6 +2943,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الذكاء الاصطناعي والنماذج المحلية",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2385,7 +2996,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تصف نفسها بأنها منصة ذكاء اصطناعي وبلا كود؛ ويمكن لوكلاء البرمجة مثل Claude Code وCodex البناء عليها عبر أداة سطر أوامر ومهارات.",
           "يساعد موظفو الذكاء الاصطناعي في النماذج والتحليل وينفذون مهام خلفية؛ وبحسب README تتبع كل عملية صلاحيات الدور والحقل.",
           "تتصل منصات الوكلاء الخارجية عبر MCP وواجهات HTTP وسطر الأوامر.",
-          "صدر الإصدار 2.2.64 في 23 ديسمبر 2026."
+          "صدر الإصدار 2.2.68 في 1 يناير 2027."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق NocoBase عمليًا. تستند هذه المراجعة إلى مستودع المشروع وتوثيقه وموقعه."
+          }
         ]
       },
       "getIt": {
@@ -2422,6 +3039,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "يلزم طرفية مع Docker وDocker Compose؛ كما يصف README الأمر `npm install -g @nocobase/cli` متبوعًا بـ `nb init`. لا تحتوي صفحة Releases على ملفات للتنزيل، فلا يوجد مثبّت لسطح المكتب. تذكر الوثائق بيانات دخول افتراضية ينبغي تغييرها بعد أول تسجيل دخول."
       },
+      "setup": {
+        "id": "setup",
+        "title": "تثبيت NocoBase عبر Docker",
+        "content": [
+          "**الخطوات من صفحة التثبيت عبر Docker؛ ويعرض README أيضًا `nb init --ui`.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "أنشئ ملف compose",
+            "whyItMatters": "أنشئ مجلدًا وأضف docker-compose.yml يضم NocoBase وPostgreSQL أو MySQL أو MariaDB."
+          },
+          {
+            "title": "حدّد مفتاح التطبيق",
+            "whyItMatters": "استبدل APP_KEY بسلسلة عشوائية خاصة بك وثبّت إصدار الصورة."
+          },
+          {
+            "title": "شغّل",
+            "whyItMatters": "نفّذ `docker compose pull` ثم `docker compose up -d`؛ والمثال يستخدم المنفذ 13000."
+          },
+          {
+            "title": "أمّن تسجيل الدخول",
+            "whyItMatters": "غيّر كلمة المرور الافتراضية ثم أضف خدمة LLM من AI Employees."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**تخص صفحة المتطلبات خدمة التطبيق نفسها لا قاعدة البيانات.**"
+        ],
+        "items": [
+          "الحد الأدنى: نواة واحدة وذاكرة 2 غيغابايت للتجارب والاستخدام الصغير جدًا.",
+          "الموصى به: نواتان و4 غيغابايت على الأقل.",
+          "يحتاج النموذج المحلي في Ollama إلى عتاد إضافي."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "لمحة سريعة",
@@ -2432,11 +3086,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "السمة": "الإصدار",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "السمة": "آخر تحديث",
-            "NocoBase": "23 ديسمبر 2026"
+            "NocoBase": "1 يناير 2027"
           },
           {
             "السمة": "الرخصة",
@@ -2502,11 +3156,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة استخدام",
+        "content": [
+          "**موظفو الذكاء الاصطناعي المدمجون في دليل البدء السريع.**"
+        ],
+        "items": [
+          "Dex: ترجمة البيانات وتنسيقها واستخراجها.",
+          "Viz: تحليل الاتجاهات والمؤشرات.",
+          "Lexi للترجمة وEllis لكتابة البريد وتلخيصه."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "content": [
+          "**بحسب صفحتي التثبيت والمتطلبات.**"
+        ],
+        "items": [
+          "تغيير APP_KEY لاحقًا: تتوقف الرموز القديمة.",
+          "الإبقاء على كلمة مرور المدير الافتراضية.",
+          "تشغيل بيئة الإنتاج على macOS: يوصي التوثيق بخوادم Linux.",
+          "استخدام الوسم latest في الإنتاج بدل إصدار مثبّت."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**الاستضافة الذاتية تُبقي بيانات عملك على خادمك فقط إذا كان النموذج خلف موظفي الذكاء الاصطناعي محليًا أيضًا.** لم يفحص PromptQuorum حركة البيانات."
+          "**الاستضافة الذاتية تُبقي بيانات عملك على خادمك فقط إذا كان النموذج خلف موظفي الذكاء الاصطناعي محليًا أيضًا.**"
         ],
         "items": [
           "مزود سحابي تضيفه كخدمة LLM (تُذكر OpenAI وGemini وClaude وغيرها) يتلقى المطالبات وبيانات السجلات المرسلة معها.",
@@ -2566,11 +3245,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "أي إصدار تغطيه هذه المراجعة؟",
-            "a": "الخط المستقر 2.x وآخر إصدار له 2.2.64. الفرع الافتراضي للمستودع هو NocoBase 3، يُنشر بإصدارات تجريبية بنص ترخيص أحدث، فتحقق من الخط الذي ستثبّته."
+            "a": "الخط المستقر 2.x وآخر إصدار له 2.2.68. الفرع الافتراضي للمستودع هو NocoBase 3، يُنشر بإصدارات تجريبية بنص ترخيص أحدث، فتحقق من الخط الذي ستثبّته."
           },
           {
             "q": "مع أي وكلاء برمجة يعمل؟",
-            "a": "يذكر README كلًا من Claude Code وCursor وCodex وOpenCode وTRAE، ويقول إن الوكلاء يحصلون على أداة سطر أوامر ومهارات. أما استخدام وكيل كهذا لنموذج محلي فيتوقف على الوكيل نفسه، وهو ما لم تختبره هذه المراجعة."
+            "a": "يذكر README كلًا من Claude Code وCursor وCodex وOpenCode وTRAE، ويقول إن الوكلاء يحصلون على أداة سطر أوامر ومهارات. أما استخدام وكيل كهذا لنموذج محلي فيتوقف على الوكيل نفسه."
           }
         ]
       },
@@ -2590,8 +3269,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[خدمة LLM](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — المزودون ومنهم Ollama.",
           "[التثبيت عبر Docker](https://nocode.docs.nocobase.com/get-started/installation/docker) — خطوات Compose وبيانات الدخول الافتراضية.",
           "[الأسعار](https://nocode.nocobase.com/en/pricing) — الإصدارات وما تضيفه.",
-          "[الترخيص](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — نص ترخيص الإصدار 2.2.64.",
-          "[الإصدارات](https://github.com/nocobase/nocobase/releases) — الإصدار 2.2.64."
+          "[الترخيص](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — نص ترخيص الإصدار 2.2.68.",
+          "[الإصدارات](https://github.com/nocobase/nocobase/releases) — الإصدار 2.2.68."
         ]
       },
       "relatedReading": {
@@ -2605,7 +3284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2613,11 +3292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocobase-review-hero-ko.webp",
-    "title": "NocoBase 리뷰: AI 직원을 갖춘 셀프 호스팅 노코드 플랫폼",
-    "seoTitle": "NocoBase 리뷰: Ollama 지원 노코드 플랫폼",
+    "title": "NocoBase 리뷰: 사용자 권한을 따르는 AI 직원",
+    "seoTitle": "NocoBase 리뷰: 사용자 권한을 따르는 AI 직원",
     "intro": "NocoBase는 노코드 화면으로 업무 시스템을 만드는 오픈소스 플랫폼이며, AI 직원은 클라우드 언어 모델이나 Ollama를 통한 로컬 모델을 사용할 수 있습니다. 직접 호스팅합니다. 이 리뷰는 설치, 라이선스와 에디션, 로컬 모델 설정, 외부로 나가는 데이터, 비교 대상을 다룹니다.",
     "metaDescription": "NocoBase는 AI 직원을 갖춘 셀프 호스팅 노코드 플랫폼입니다. 설치, 라이선스와 에디션, Ollama 로컬 모델, 데이터 흐름, 대안을 정리했습니다.",
-    "twitterDescription": "NocoBase 리뷰: AI 직원을 갖춘 셀프 호스팅 노코드 업무 앱. Ollama 로컬 모델도 선택 가능. 출처 확인 완료, 직접 테스트는 하지 않았습니다.",
+    "twitterDescription": "NocoBase 리뷰: AI 직원을 갖춘 셀프 호스팅 노코드 업무 앱. Ollama 로컬 모델도 선택 가능.",
     "audience": "자체 서버에 사내 업무 시스템을 만들고 권한이 있는 AI 에이전트를 추가하려는 팀과 개발자, 무엇이 로컬에 남는지 알아야 하는 분께 적합합니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2632,11 +3311,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoBase는 업무 시스템용 셀프 호스팅 노코드 플랫폼으로, README에 따르면 AI 직원이 사람과 같은 권한으로 앱 안에서 일하며 클라우드 또는 로컬 모델을 사용합니다.** 모델은 포함되어 있지 않으므로, 연결하는 모델도 Ollama 등으로 로컬일 때만 데이터가 내 서버에 남습니다. 이 리뷰는 저장소, 문서, 가격 페이지를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**NocoBase는 업무 시스템용 셀프 호스팅 노코드 플랫폼으로, README에 따르면 AI 직원이 사람과 같은 권한으로 앱 안에서 일하며 클라우드 또는 로컬 모델을 사용합니다.** 모델은 포함되어 있지 않으므로, 연결하는 모델도 Ollama 등으로 로컬일 때만 데이터가 내 서버에 남습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "NocoBase에서 로컬 모델을 쓸 수 있나요?",
-        "answer": "네, 문서에 따르면 가능합니다. LLM 서비스 페이지에는 OpenAI, Gemini, Claude, DeepSeek, Qwen, Kimi와 함께 Ollama 로컬 모델이 나열되어 있으며, 추가한 클라우드 제공업체는 전송된 프롬프트와 데이터를 받습니다.",
+        "answer": "네, 문서에 따르면 가능하며, NocoBase의 AI 직원은 사람과 같은 권한으로 일합니다. LLM 서비스 페이지에는 OpenAI, Gemini, Claude, DeepSeek, Qwen, Kimi와 함께 Ollama 로컬 모델이 나열되어 있으며, 추가한 클라우드 제공업체는 전송된 프롬프트와 데이터를 받습니다.",
         "bullets": [
           "Community 에디션은 무료이고 유료 에디션은 1회성 라이선스입니다.",
           "Docker Compose 또는 명령줄 도구 `nb`로 설치하며, 데스크톱 설치 프로그램은 없습니다.",
@@ -2655,6 +3334,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Docker로 NocoBase 설치하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2665,6 +3352,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI와 로컬 모델",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 제약",
@@ -2710,7 +3405,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI와 노코드를 결합한 플랫폼을 표방하며, Claude Code와 Codex 같은 코딩 에이전트가 명령줄 도구와 스킬로 그 위에서 개발할 수 있습니다.",
           "AI 직원은 양식과 분석을 돕고 백엔드 작업을 수행하며, README에 따르면 모든 AI 작업은 역할과 필드 권한을 따릅니다.",
           "외부 에이전트 플랫폼은 MCP, HTTP API, 명령줄로 연결됩니다.",
-          "버전 2.2.64는 2026년 12월 23일에 출시되었습니다."
+          "버전 2.2.68는 2027년 1월 1일에 출시되었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 NocoBase을(를) 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2747,6 +3448,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Docker와 Docker Compose가 있는 터미널이 필요합니다. README에는 `npm install -g @nocobase/cli` 후 `nb init`을 실행하는 방법도 나와 있습니다. Releases 페이지에 내려받을 파일이 없어 데스크톱 설치 프로그램은 없습니다. 문서에 기본 로그인 정보가 있으며 첫 로그인 후 변경하도록 안내합니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Docker로 NocoBase 설치하기",
+        "content": [
+          "**Docker 설치 페이지의 단계이며 README는 `nb init --ui`도 안내합니다.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "compose 파일 만들기",
+            "whyItMatters": "폴더를 만들고 NocoBase와 PostgreSQL·MySQL·MariaDB를 담은 docker-compose.yml을 추가합니다."
+          },
+          {
+            "title": "앱 키 설정",
+            "whyItMatters": "APP_KEY를 직접 만든 임의 문자열로 바꾸고 이미지 버전을 고정합니다."
+          },
+          {
+            "title": "실행",
+            "whyItMatters": "`docker compose pull`과 `docker compose up -d`를 실행합니다. 예시는 13000 포트입니다."
+          },
+          {
+            "title": "로그인 보호",
+            "whyItMatters": "첫 로그인 후 기본 비밀번호를 바꾸고 AI Employees에서 LLM 서비스를 추가합니다."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**요구 사항 페이지는 애플리케이션 서비스 자체에 대한 것으로 데이터베이스는 제외됩니다.**"
+        ],
+        "items": [
+          "최소: CPU 1코어와 메모리 2GB(시험 및 아주 작은 규모).",
+          "권장: 2코어, 4GB 이상.",
+          "Ollama 로컬 모델에는 별도 하드웨어가 필요합니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -2757,11 +3495,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "NocoBase": "2.2.64"
+            "NocoBase": "2.2.68"
           },
           {
             "항목": "마지막 업데이트",
-            "NocoBase": "2026년 12월 23일"
+            "NocoBase": "2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2827,11 +3565,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "content": [
+          "**빠른 시작에 나오는 내장 AI 직원입니다.**"
+        ],
+        "items": [
+          "Dex: 필드 번역, 서식 정리, 추출.",
+          "Viz: 추세와 핵심 지표 분석.",
+          "Lexi는 번역, Ellis는 이메일 작성과 요약."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "content": [
+          "**설치 및 시스템 요구 사항 페이지 기준입니다.**"
+        ],
+        "items": [
+          "나중에 APP_KEY를 바꾸면 기존 토큰이 무효가 됩니다.",
+          "기본 관리자 비밀번호를 그대로 사용.",
+          "macOS에서 운영 환경 실행: 문서는 Linux 서버를 권합니다.",
+          "운영 환경에서 버전을 고정하지 않고 latest 태그 사용."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 제약",
         "content": [
-          "**셀프 호스팅이 업무 데이터를 내 서버에 남겨 두는 것은, AI 직원 뒤의 모델도 로컬일 때뿐입니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**셀프 호스팅이 업무 데이터를 내 서버에 남겨 두는 것은, AI 직원 뒤의 모델도 로컬일 때뿐입니다.**"
         ],
         "items": [
           "LLM 서비스로 추가한 클라우드 제공업체(OpenAI, Gemini, Claude 등이 나열됨)는 프롬프트와 함께 보낸 레코드 데이터를 받습니다.",
@@ -2891,11 +3654,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "이 리뷰는 어느 버전을 다루나요?",
-            "a": "안정 버전인 2.x 계열이며 최신 릴리스는 2.2.64입니다. 저장소의 기본 브랜치는 NocoBase 3으로, 더 새로운 라이선스 문구와 함께 베타 빌드로 공개되므로 어느 계열을 설치하는지 확인하세요."
+            "a": "안정 버전인 2.x 계열이며 최신 릴리스는 2.2.68입니다. 저장소의 기본 브랜치는 NocoBase 3으로, 더 새로운 라이선스 문구와 함께 베타 빌드로 공개되므로 어느 계열을 설치하는지 확인하세요."
           },
           {
             "q": "어떤 코딩 에이전트와 함께 쓸 수 있나요?",
-            "a": "README에는 Claude Code, Cursor, Codex, OpenCode, TRAE가 나와 있고 에이전트가 명령줄 도구와 스킬을 받는다고 설명합니다. 그런 에이전트가 로컬 모델을 쓰는지는 에이전트에 따라 다르며, 이 리뷰에서는 테스트하지 않았습니다."
+            "a": "README에는 Claude Code, Cursor, Codex, OpenCode, TRAE가 나와 있고 에이전트가 명령줄 도구와 스킬을 받는다고 설명합니다. 그런 에이전트가 로컬 모델을 쓰는지는 에이전트에 따라 다릅니다."
           }
         ]
       },
@@ -2915,8 +3678,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LLM 서비스](https://nocode.docs.nocobase.com/ai-employees/features/llm-service) — Ollama를 포함한 제공업체.",
           "[Docker 설치](https://nocode.docs.nocobase.com/get-started/installation/docker) — Compose 단계와 기본 로그인.",
           "[가격](https://nocode.nocobase.com/en/pricing) — 에디션과 추가 기능.",
-          "[라이선스](https://github.com/nocobase/nocobase/blob/v2.2.64/LICENSE.txt) — 2.2.64 릴리스의 라이선스 문구.",
-          "[릴리스](https://github.com/nocobase/nocobase/releases) — 버전 2.2.64."
+          "[라이선스](https://github.com/nocobase/nocobase/blob/v2.2.68/LICENSE.txt) — 2.2.68 릴리스의 라이선스 문구.",
+          "[릴리스](https://github.com/nocobase/nocobase/releases) — 버전 2.2.68."
         ]
       },
       "relatedReading": {
@@ -2929,5 +3692,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-en.webp",
-    "title": "SmartSub Review: Subtitles, Translation and Dubbing",
-    "seoTitle": "SmartSub Review: Free Subtitle and AI Dubbing App",
+    "title": "SmartSub Review: Subtitles and Dubbing Without API Keys",
+    "seoTitle": "SmartSub Review: Subtitles and Dubbing Without API Keys",
     "intro": "SmartSub (妙幕) is a free, open-source desktop app that turns video into subtitles, translations and dubbed audio. This review covers its engines, downloads, what runs locally, privacy and alternatives.",
     "metaDescription": "SmartSub is a free MIT-licensed desktop app for subtitles, translation and AI dubbing with local Whisper-family transcription. Engines and privacy.",
-    "twitterDescription": "SmartSub review: free open-source subtitle, translation and dubbing app with local transcription. Sources checked, not hands-on tested.",
+    "twitterDescription": "SmartSub review: free open-source subtitle, translation and dubbing app with local transcription.",
     "audience": "People who make or translate subtitles and want a free desktop pipeline, and who accept that some steps call online services by default.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub is a free, open-source desktop app that chains transcription, subtitle translation, proofreading, AI dubbing and subtitle burn-in.** It runs on Windows, macOS and Linux. Transcription can run on your machine, while translation and dubbing can use local or online services. This review rests on the repository, release and website, not on hands-on testing.",
+    "leadAnswerBlock": "**SmartSub can take a video through transcription, translation, AI dubbing and burn-in without any API key, according to the project.** It runs on Windows, macOS and Linux. Transcription can run on your machine, while translation and dubbing can use local or online services.",
     "quickAnswerTop": {
       "en": {
         "question": "Does SmartSub run locally?",
-        "answer": "Partly. According to the project, its local transcription engines and local dubbing voices work offline after the models are downloaded. Translation, the AI assistant and some voices call online services unless you pick Ollama.",
+        "answer": "Partly: according to the project, SmartSub can take a video through the whole pipeline without any API key, though some steps use online services. According to the project, its local transcription engines and local dubbing voices work offline after the models are downloaded. Translation, the AI assistant and some voices call online services unless you pick Ollama.",
         "bullets": [
           "MIT licence, free, no account needed for the local steps.",
           "Installers for Windows, macOS (Apple Silicon and Intel) and Linux.",
@@ -57,6 +57,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Set Up SmartSub",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -67,6 +75,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Engines and AI",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,6 +130,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Local dubbing voices include Kokoro, VITS and ZipVoice voice cloning.",
           "The app ships a CLI and 111 MCP tools for scripts and AI agents.",
           "The maker is an individual GitHub user; the site names no company or country."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested SmartSub. This review rests on the project’s repository, documentation and website."
+          }
         ]
       },
       "getIt": {
@@ -153,6 +175,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Files: SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg and _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb and _x86_64.AppImage. The Intel Mac build is CPU only. The project says Windows installers are code-signed from the first release after its certificate was issued; earlier ones are unsigned."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up SmartSub",
+        "content": [
+          "**Steps from the README.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Install",
+            "whyItMatters": "Take the package for your system from GitHub Releases, or on macOS run `brew tap buxuku/tap` and `brew install --cask smartsub`."
+          },
+          {
+            "title": "Get a speech model",
+            "whyItMatters": "Follow the onboarding guide to download one, or configure cloud recognition."
+          },
+          {
+            "title": "Add your media",
+            "whyItMatters": "Pick a task, drop in files or paste a link, and set source and target language."
+          },
+          {
+            "title": "Process and check",
+            "whyItMatters": "Proofread the result, then dub or burn in."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The project states no minimum memory or VRAM.**"
+        ],
+        "items": [
+          "GPU acceleration: NVIDIA CUDA, AMD or Intel Vulkan, Apple Core ML and Metal, with CPU fallback.",
+          "The Intel Mac build runs on the CPU only."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -238,11 +296,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "content": [
+          "**Uses the README describes.**"
+        ],
+        "items": [
+          "Transcribe a foreign-language lecture and export bilingual subtitles.",
+          "Dub a video with a local Kokoro or VITS voice.",
+          "Let an agent such as Cursor or Claude Code run the pipeline through the CLI or MCP tools."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "content": [
+          "**From the project’s FAQ and README.**"
+        ],
+        "items": [
+          "macOS reports the app as damaged: the FAQ gives `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`; run it only for a download from the official release page.",
+          "Slow model downloads: download the model by hand and import it.",
+          "Crash after enabling GPU acceleration: switch to CPU only or another engine.",
+          "Expecting free translation to stay offline: it calls online endpoints."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The project says it collects no usage data, but several features send your text or audio to services you choose.** PromptQuorum did not inspect the traffic."
+          "**The project says it collects no usage data, but several features send your text or audio to services you choose.**"
         ],
         "items": [
           "The privacy policy says SmartSub collects and uploads no usage data and has no analytics SDK. At start-up it contacts GitHub to check for updates, which can be switched off, plus a daily check for the faster-whisper runtime when that is installed.",
@@ -310,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "SmartSub suits people who want a free desktop tool for the full subtitle and dubbing workflow and are comfortable choosing which steps stay local.",
-          "The reservations: default translation uses online endpoints, the assistant needs an LLM provider, and no company or country is named. It was not hands-on tested."
+          "The reservations: default translation uses online endpoints, the assistant needs an LLM provider, and no company or country is named."
         ]
       },
       "sources": {
@@ -332,9 +415,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "the whole pipeline can run without API keys",
+      "fact": "The README says the entire pipeline can run at zero cost with no API keys: local transcription, built-in free translation, local TTS dubbing and ffmpeg burn-in.",
+      "sourceUrl": "https://github.com/buxuku/SmartSub/blob/master/README_EN.md",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/buxuku/SmartSub"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -342,11 +432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-de.webp",
-    "title": "SmartSub im Test: Untertitel, Übersetzung und Vertonung",
-    "seoTitle": "SmartSub im Test: Gratis-App für Untertitel, Vertonung",
-    "intro": "SmartSub (妙幕) ist eine kostenlose Open-Source-Desktop-App, die Videos in Untertitel, Übersetzungen und vertonte Audiospuren verwandelt. Der Test behandelt Engines, Downloads, lokale Verarbeitung, Datenschutz und Alternativen.",
+    "title": "SmartSub Review: Untertitel und Vertonung ohne API-Key",
+    "seoTitle": "SmartSub Review: Untertitel und Vertonung ohne API-Key",
+    "intro": "SmartSub (妙幕) ist eine kostenlose Open-Source-Desktop-App, die Videos in Untertitel, Übersetzungen und vertonte Audiospuren verwandelt. Diese Rezension behandelt Engines, Downloads, lokale Verarbeitung, Datenschutz und Alternativen.",
     "metaDescription": "SmartSub ist eine kostenlose Desktop-App (MIT) für Untertitel, Übersetzung und KI-Vertonung mit lokaler Whisper-Transkription. Engines, Datenschutz.",
-    "twitterDescription": "SmartSub im Test: kostenlose Open-Source-App für Untertitel, Übersetzung und Vertonung mit lokaler Transkription. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "SmartSub Review: kostenlose Open-Source-App für Untertitel, Übersetzung und Vertonung mit lokaler Transkription.",
     "audience": "Menschen, die Untertitel erstellen oder übersetzen und eine kostenlose Desktop-Pipeline suchen, und die akzeptieren, dass einzelne Schritte standardmäßig Online-Dienste nutzen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -361,11 +451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub ist eine kostenlose Open-Source-Desktop-App, die Transkription, Untertitelübersetzung, Korrektur, KI-Vertonung und das Einbrennen von Untertiteln verkettet.** Sie läuft unter Windows, macOS und Linux. Die Transkription kann auf Ihrem Rechner laufen, Übersetzung und Vertonung nutzen lokale oder Online-Dienste. Der Test stützt sich auf Repository, Releases und Website, nicht auf eigene Tests.",
+    "leadAnswerBlock": "**Laut Projekt bringt SmartSub ein Video ohne API-Schlüssel durch Transkription, Übersetzung, KI-Vertonung und das Einbrennen der Untertitel.** Sie läuft unter Windows, macOS und Linux. Die Transkription kann auf Ihrem Rechner laufen, Übersetzung und Vertonung nutzen lokale oder Online-Dienste.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft SmartSub lokal?",
-        "answer": "Teilweise. Laut Projekt arbeiten die lokalen Transkriptions-Engines und lokalen Vertonungsstimmen nach dem Modell-Download offline. Übersetzung, der KI-Assistent und manche Stimmen nutzen Online-Dienste, sofern Sie nicht Ollama wählen.",
+        "answer": "Teilweise: Laut Projekt durchläuft ein Video in SmartSub die ganze Kette ohne API-Schlüssel, einige Schritte nutzen aber Online-Dienste. Laut Projekt arbeiten die lokalen Transkriptions-Engines und lokalen Vertonungsstimmen nach dem Modell-Download offline. Übersetzung, der KI-Assistent und manche Stimmen nutzen Online-Dienste, sofern Sie nicht Ollama wählen.",
         "bullets": [
           "MIT-Lizenz, kostenlos, für die lokalen Schritte ist kein Konto nötig.",
           "Installer für Windows, macOS (Apple Silicon und Intel) und Linux.",
@@ -384,6 +474,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "SmartSub einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -394,6 +492,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Engines und KI",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -441,6 +547,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lokale Stimmen sind unter anderem Kokoro, VITS und ZipVoice mit Stimmklonen.",
           "Die App bringt eine Kommandozeile und 111 MCP-Werkzeuge für Skripte und KI-Agenten mit.",
           "Hinter dem Projekt steht ein einzelner GitHub-Nutzer; die Website nennt weder Firma noch Land."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat SmartSub nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation und Website des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -480,6 +592,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Dateien: SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg und _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb und _x86_64.AppImage. Der Intel-Mac-Build läuft nur auf der CPU. Laut Projekt sind Windows-Installer ab dem ersten Release nach Ausstellung des Zertifikats signiert; frühere sind unsigniert."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "SmartSub einrichten",
+        "content": [
+          "**Schritte laut README.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Installieren",
+            "whyItMatters": "Das passende Paket aus den GitHub-Releases nehmen oder unter macOS `brew tap buxuku/tap` und `brew install --cask smartsub` ausführen."
+          },
+          {
+            "title": "Sprachmodell laden",
+            "whyItMatters": "Der Einführung folgen und ein Modell herunterladen oder Cloud-Erkennung einrichten."
+          },
+          {
+            "title": "Medien hinzufügen",
+            "whyItMatters": "Aufgabe wählen, Dateien ablegen oder Link einfügen, Ausgangs- und Zielsprache festlegen."
+          },
+          {
+            "title": "Verarbeiten und prüfen",
+            "whyItMatters": "Ergebnis korrigieren, dann vertonen oder einbrennen."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Das Projekt nennt keinen Mindestwert für Arbeitsspeicher oder VRAM.**"
+        ],
+        "items": [
+          "GPU-Beschleunigung: NVIDIA CUDA, AMD oder Intel Vulkan, Apple Core ML und Metal, sonst CPU.",
+          "Die Version für Intel-Macs läuft nur auf der CPU."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -565,11 +713,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "content": [
+          "**Nutzungen laut README.**"
+        ],
+        "items": [
+          "Eine fremdsprachige Vorlesung transkribieren und zweisprachige Untertitel exportieren.",
+          "Ein Video mit einer lokalen Kokoro- oder VITS-Stimme vertonen.",
+          "Einen Agenten wie Cursor oder Claude Code die Abläufe über CLI oder MCP-Werkzeuge ausführen lassen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "content": [
+          "**Aus FAQ und README des Projekts.**"
+        ],
+        "items": [
+          "macOS meldet die App als beschädigt: Die FAQ nennt `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`; nur bei Downloads von der offiziellen Release-Seite ausführen.",
+          "Langsame Modell-Downloads: Modell manuell laden und importieren.",
+          "Absturz nach Aktivieren der GPU: auf CPU oder eine andere Engine umstellen.",
+          "Annehmen, die Gratis-Übersetzung bleibe offline: Sie nutzt Online-Dienste."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Das Projekt sagt, es erhebe keine Nutzungsdaten, aber mehrere Funktionen senden Ihren Text oder Ihr Audio an Dienste, die Sie wählen.** PromptQuorum hat den Datenverkehr nicht geprüft."
+          "**Das Projekt sagt, es erhebe keine Nutzungsdaten, aber mehrere Funktionen senden Ihren Text oder Ihr Audio an Dienste, die Sie wählen.**"
         ],
         "items": [
           "Die Datenschutzerklärung besagt, SmartSub erhebe und übertrage keine Nutzungsdaten und enthalte kein Analyse-SDK. Beim Start wird GitHub für die Update-Prüfung kontaktiert, die sich abschalten lässt, dazu täglich für die faster-whisper-Laufzeit, falls diese installiert ist.",
@@ -637,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "SmartSub eignet sich für alle, die ein kostenloses Desktop-Werkzeug für den gesamten Untertitel- und Vertonungs-Workflow suchen und selbst entscheiden, welche Schritte lokal bleiben.",
-          "Die Vorbehalte: Die Standardübersetzung nutzt Online-Endpunkte, der Assistent braucht einen LLM-Anbieter, und weder Firma noch Land werden genannt. Nicht selbst getestet."
+          "Die Vorbehalte: Die Standardübersetzung nutzt Online-Endpunkte, der Assistent braucht einen LLM-Anbieter, und weder Firma noch Land werden genannt."
         ]
       },
       "sources": {
@@ -661,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -669,11 +842,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-es.webp",
-    "title": "SmartSub: reseña de subtítulos, traducción y doblaje",
-    "seoTitle": "Reseña de SmartSub: app gratis de subtítulos y doblaje",
+    "title": "SmartSub Review: subtítulos y doblaje sin claves de API",
+    "seoTitle": "SmartSub Review: subtítulos y doblaje sin claves de API",
     "intro": "SmartSub (妙幕) es una aplicación de escritorio gratuita y de código abierto que convierte un vídeo en subtítulos, traducciones y audio doblado. La reseña cubre motores, descargas, qué se ejecuta en local, privacidad y alternativas.",
     "metaDescription": "SmartSub es una app de escritorio gratis (MIT) para subtítulos, traducción y doblaje con IA, con transcripción local tipo Whisper. Motores y privacidad.",
-    "twitterDescription": "Reseña de SmartSub: app gratuita y de código abierto de subtítulos, traducción y doblaje con transcripción local. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Reseña de SmartSub: app gratuita y de código abierto de subtítulos, traducción y doblaje con transcripción local.",
     "audience": "Personas que crean o traducen subtítulos y buscan un flujo de escritorio gratuito, y aceptan que algunos pasos usan servicios en línea por defecto.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -688,11 +861,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub es una aplicación de escritorio gratuita y de código abierto que encadena transcripción, traducción de subtítulos, revisión, doblaje con IA e incrustación de subtítulos.** Funciona en Windows, macOS y Linux. La transcripción puede ejecutarse en tu equipo, mientras que la traducción y el doblaje usan servicios locales o en línea. Esta reseña se basa en el repositorio, las versiones y el sitio web, no en pruebas propias.",
+    "leadAnswerBlock": "**Según el proyecto, SmartSub lleva un vídeo por transcripción, traducción, doblaje con IA e incrustación sin ninguna clave de API.** Funciona en Windows, macOS y Linux. La transcripción puede ejecutarse en tu equipo, mientras que la traducción y el doblaje usan servicios locales o en línea.",
     "quickAnswerTop": {
       "es": {
         "question": "¿SmartSub funciona en local?",
-        "answer": "En parte. Según el proyecto, sus motores de transcripción locales y las voces de doblaje locales funcionan sin conexión tras descargar los modelos. La traducción, el asistente de IA y algunas voces usan servicios en línea, salvo que elijas Ollama.",
+        "answer": "En parte: según el proyecto, SmartSub completa todo el proceso de un vídeo sin clave de API, aunque algunos pasos usan servicios en línea. Según el proyecto, sus motores de transcripción locales y las voces de doblaje locales funcionan sin conexión tras descargar los modelos. La traducción, el asistente de IA y algunas voces usan servicios en línea, salvo que elijas Ollama.",
         "bullets": [
           "Licencia MIT, gratis, sin cuenta para los pasos locales.",
           "Instaladores para Windows, macOS (Apple Silicon e Intel) y Linux.",
@@ -711,6 +884,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurar SmartSub",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -721,6 +902,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Motores e IA",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -768,6 +957,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las voces locales incluyen Kokoro, VITS y clonación de voz con ZipVoice.",
           "La app incluye una CLI y 111 herramientas MCP para scripts y agentes de IA.",
           "Detrás del proyecto hay un usuario individual de GitHub; el sitio no nombra empresa ni país."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado SmartSub en la práctica. Esta reseña se basa en el repositorio, la documentación y la web del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -807,6 +1002,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Archivos: SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg y _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb y _x86_64.AppImage. La versión para Mac Intel usa solo la CPU. Según el proyecto, los instaladores de Windows están firmados desde la primera versión posterior a la emisión de su certificado; los anteriores no."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar SmartSub",
+        "content": [
+          "**Pasos del README.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Instala",
+            "whyItMatters": "Descarga el paquete de tu sistema desde las releases de GitHub o, en macOS, ejecuta `brew tap buxuku/tap` y `brew install --cask smartsub`."
+          },
+          {
+            "title": "Consigue un modelo de voz",
+            "whyItMatters": "Sigue la guía inicial para descargar uno o configura el reconocimiento en la nube."
+          },
+          {
+            "title": "Añade tus archivos",
+            "whyItMatters": "Elige una tarea, suelta archivos o pega un enlace y define los idiomas."
+          },
+          {
+            "title": "Procesa y revisa",
+            "whyItMatters": "Corrige el resultado y después dobla o incrusta."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**El proyecto no indica un mínimo de memoria ni de VRAM.**"
+        ],
+        "items": [
+          "Aceleración por GPU: NVIDIA CUDA, AMD o Intel Vulkan, Apple Core ML y Metal, con vuelta a la CPU.",
+          "La versión para Mac Intel solo usa la CPU."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -892,11 +1123,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "content": [
+          "**Usos que describe el README.**"
+        ],
+        "items": [
+          "Transcribir una clase en otro idioma y exportar subtítulos bilingües.",
+          "Doblar un vídeo con una voz local Kokoro o VITS.",
+          "Dejar que un agente como Cursor o Claude Code ejecute el proceso con la CLI o las herramientas MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "content": [
+          "**Del FAQ y el README del proyecto.**"
+        ],
+        "items": [
+          "macOS dice que la app está dañada: el FAQ indica `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`; úsalo solo con descargas de la página oficial.",
+          "Descargas de modelos lentas: descarga el modelo a mano e impórtalo.",
+          "Cierre tras activar la GPU: cambia a CPU u otro motor.",
+          "Creer que la traducción gratuita no sale del equipo: usa servicios en línea."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**El proyecto dice que no recopila datos de uso, pero varias funciones envían tu texto o tu audio a servicios que tú eliges.** PromptQuorum no inspeccionó el tráfico."
+          "**El proyecto dice que no recopila datos de uso, pero varias funciones envían tu texto o tu audio a servicios que tú eliges.**"
         ],
         "items": [
           "La política de privacidad dice que SmartSub no recopila ni sube datos de uso y no incluye SDK de analítica. Al iniciar contacta con GitHub para buscar actualizaciones, algo que se puede desactivar, y a diario para el entorno de faster-whisper si está instalado.",
@@ -964,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "SmartSub encaja con quien quiere una herramienta de escritorio gratuita para todo el flujo de subtítulos y doblaje y decide qué pasos se quedan en local.",
-          "Las reservas: la traducción por defecto usa puntos de acceso en línea, el asistente necesita un proveedor de LLM y no se nombra empresa ni país. No se probó de forma práctica."
+          "Las reservas: la traducción por defecto usa puntos de acceso en línea, el asistente necesita un proveedor de LLM y no se nombra empresa ni país."
         ]
       },
       "sources": {
@@ -988,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -996,11 +1252,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-fr.webp",
-    "title": "SmartSub : test des sous-titres, de la traduction et du doublage",
-    "seoTitle": "Test de SmartSub : appli gratuite de sous-titres",
-    "intro": "SmartSub (妙幕) est une application de bureau libre et gratuite qui transforme une vidéo en sous-titres, traductions et audio doublé. Le test couvre les moteurs, les téléchargements, ce qui tourne en local, la confidentialité et les alternatives.",
+    "title": "SmartSub Review : sous-titres et doublage sans clé API",
+    "seoTitle": "SmartSub Review : sous-titres et doublage sans clé API",
+    "intro": "SmartSub (妙幕) est une application de bureau libre et gratuite qui transforme une vidéo en sous-titres, traductions et audio doublé. Cet avis couvre les moteurs, les téléchargements, ce qui tourne en local, la confidentialité et les alternatives.",
     "metaDescription": "SmartSub, appli de bureau gratuite (MIT) pour sous-titres, traduction et doublage par IA, avec transcription locale type Whisper. Moteurs, vie privée.",
-    "twitterDescription": "Test de SmartSub : appli libre et gratuite de sous-titres, traduction et doublage avec transcription locale. Sources vérifiées, non testée en pratique.",
+    "twitterDescription": "SmartSub Review : appli libre et gratuite de sous-titres, traduction et doublage avec transcription locale.",
     "audience": "Personnes qui créent ou traduisent des sous-titres et veulent une chaîne de bureau gratuite, en acceptant que certaines étapes appellent des services en ligne par défaut.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1015,11 +1271,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub est une application de bureau libre et gratuite qui enchaîne transcription, traduction des sous-titres, relecture, doublage par IA et incrustation des sous-titres.** Elle fonctionne sous Windows, macOS et Linux. La transcription peut tourner sur votre machine, tandis que la traduction et le doublage utilisent des services locaux ou en ligne. Ce test s’appuie sur le dépôt, les versions et le site, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Selon le projet, SmartSub mène une vidéo de la transcription à la traduction, au doublage IA et à l’incrustation sans aucune clé API.** Elle fonctionne sous Windows, macOS et Linux. La transcription peut tourner sur votre machine, tandis que la traduction et le doublage utilisent des services locaux ou en ligne.",
     "quickAnswerTop": {
       "fr": {
         "question": "SmartSub fonctionne-t-il en local ?",
-        "answer": "En partie. Selon le projet, ses moteurs de transcription locaux et ses voix de doublage locales fonctionnent hors ligne une fois les modèles téléchargés. La traduction, l’assistant d’IA et certaines voix passent par des services en ligne, sauf si vous choisissez Ollama.",
+        "answer": "En partie : selon le projet, SmartSub traite une vidéo de bout en bout sans clé d’API, mais certaines étapes utilisent des services en ligne. Selon le projet, ses moteurs de transcription locaux et ses voix de doublage locales fonctionnent hors ligne une fois les modèles téléchargés. La traduction, l’assistant d’IA et certaines voix passent par des services en ligne, sauf si vous choisissez Ollama.",
         "bullets": [
           "Licence MIT, gratuit, sans compte pour les étapes locales.",
           "Installateurs pour Windows, macOS (Apple Silicon et Intel) et Linux.",
@@ -1038,6 +1294,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurer SmartSub",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1048,6 +1312,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Moteurs et IA",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1095,6 +1367,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les voix locales comprennent Kokoro, VITS et le clonage ZipVoice.",
           "L’appli fournit une CLI et 111 outils MCP pour les scripts et les agents d’IA.",
           "Le projet est porté par un utilisateur GitHub individuel ; le site ne nomme ni société ni pays."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé SmartSub en conditions réelles. Cet avis s’appuie sur le dépôt, la documentation et le site du projet."
+          }
         ]
       },
       "getIt": {
@@ -1134,6 +1412,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Fichiers : SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg et _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb et _x86_64.AppImage. La version Mac Intel n’utilise que le processeur. Selon le projet, les installateurs Windows sont signés depuis la première version suivant l’émission de son certificat ; les précédents ne le sont pas."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurer SmartSub",
+        "content": [
+          "**Étapes du README.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Installer",
+            "whyItMatters": "Prenez le paquet adapté dans les releases GitHub, ou sur macOS lancez `brew tap buxuku/tap` et `brew install --cask smartsub`."
+          },
+          {
+            "title": "Obtenir un modèle vocal",
+            "whyItMatters": "Suivez le guide d’accueil pour en télécharger un, ou configurez la reconnaissance cloud."
+          },
+          {
+            "title": "Ajouter les médias",
+            "whyItMatters": "Choisissez une tâche, déposez des fichiers ou collez un lien, et réglez les langues."
+          },
+          {
+            "title": "Traiter et vérifier",
+            "whyItMatters": "Relisez le résultat, puis doublez ou incrustez."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Le projet n’indique aucun minimum de mémoire ou de VRAM.**"
+        ],
+        "items": [
+          "Accélération GPU : NVIDIA CUDA, AMD ou Intel Vulkan, Apple Core ML et Metal, avec repli sur le CPU.",
+          "La version Mac Intel fonctionne uniquement sur le CPU."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1219,11 +1533,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "content": [
+          "**Usages décrits dans le README.**"
+        ],
+        "items": [
+          "Transcrire un cours en langue étrangère et exporter des sous-titres bilingues.",
+          "Doubler une vidéo avec une voix locale Kokoro ou VITS.",
+          "Laisser un agent comme Cursor ou Claude Code piloter la chaîne via la CLI ou les outils MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "content": [
+          "**D’après la FAQ et le README du projet.**"
+        ],
+        "items": [
+          "macOS déclare l’app endommagée : la FAQ donne `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app` ; à réserver à un téléchargement de la page officielle.",
+          "Téléchargement lent des modèles : téléchargez le modèle à la main et importez-le.",
+          "Plantage après activation du GPU : repassez en CPU ou changez de moteur.",
+          "Croire que la traduction gratuite reste hors ligne : elle appelle des services en ligne."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Le projet dit ne collecter aucune donnée d’usage, mais plusieurs fonctions envoient votre texte ou votre audio à des services que vous choisissez.** PromptQuorum n’a pas inspecté le trafic."
+          "**Le projet dit ne collecter aucune donnée d’usage, mais plusieurs fonctions envoient votre texte ou votre audio à des services que vous choisissez.**"
         ],
         "items": [
           "La politique de confidentialité indique que SmartSub ne collecte ni n’envoie de données d’usage et ne contient aucun SDK d’analyse. Au démarrage, l’appli contacte GitHub pour vérifier les mises à jour, ce qu’on peut désactiver, ainsi que chaque jour pour l’environnement faster-whisper s’il est installé.",
@@ -1291,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "SmartSub convient à qui veut un outil de bureau gratuit pour tout le flux sous-titres et doublage et choisit lui-même les étapes qui restent en local.",
-          "Les réserves : la traduction par défaut passe par des points d’accès en ligne, l’assistant exige un fournisseur de LLM et ni société ni pays ne sont nommés. Non testé en pratique."
+          "Les réserves : la traduction par défaut passe par des points d’accès en ligne, l’assistant exige un fournisseur de LLM et ni société ni pays ne sont nommés."
         ]
       },
       "sources": {
@@ -1315,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1323,11 +1662,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-ja.webp",
-    "title": "SmartSubレビュー：字幕・翻訳・吹き替え",
-    "seoTitle": "SmartSubレビュー：無料の字幕・AI吹き替えアプリ",
+    "title": "SmartSubレビュー：APIキー不要の字幕作成と吹き替え",
+    "seoTitle": "SmartSubレビュー：APIキー不要の字幕作成と吹き替え",
     "intro": "SmartSub（妙幕）は、動画から字幕、翻訳、吹き替え音声までを作る無料のオープンソースのデスクトップアプリです。エンジン、ダウンロード、ローカルで動く範囲、プライバシー、代替ツールを解説します。",
     "metaDescription": "SmartSubはMITライセンスの無料デスクトップアプリ。字幕生成、翻訳、AI吹き替えをこなし、文字起こしはWhisper系のローカルエンジンで処理できます。",
-    "twitterDescription": "SmartSubレビュー：ローカル文字起こしに対応した無料のオープンソース字幕・翻訳・吹き替えアプリ。情報源を確認、実機検証は未実施です。",
+    "twitterDescription": "SmartSubレビュー：ローカル文字起こしに対応した無料のオープンソース字幕・翻訳・吹き替えアプリ。",
     "audience": "字幕の作成や翻訳に使える無料のデスクトップ環境を探していて、一部の工程が既定でオンラインのサービスを使うことを受け入れられる方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1342,11 +1681,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSubは、文字起こし、字幕翻訳、校正、AI吹き替え、字幕の焼き込みを一つにつなぐ無料のオープンソースのデスクトップアプリです。** Windows、macOS、Linuxで動作します。文字起こしは手元のパソコンで処理でき、翻訳と吹き替えはローカルまたはオンラインのサービスを選べます。このレビューはリポジトリ、リリース、公式サイトに基づいており、実機での検証は行っていません。",
+    "leadAnswerBlock": "**開発側によると、SmartSubはAPIキーなしで文字起こし、翻訳、AI吹き替え、字幕の焼き込みまで行えます。**文字起こしは手元のパソコンで処理でき、翻訳と吹き替えはローカルまたはオンラインのサービスを選べます。",
     "quickAnswerTop": {
       "ja": {
         "question": "SmartSubはローカルで動きますか？",
-        "answer": "一部はローカルです。プロジェクトによると、ローカルの文字起こしエンジンとローカルの吹き替え音声は、モデルをダウンロードした後はオフラインで動きます。翻訳、AIアシスタント、一部の音声は、Ollamaを選ばない限りオンラインのサービスを使います。",
+        "answer": "一部はローカルです。プロジェクトによると、SmartSubはAPIキーなしで動画の全工程を処理できますが、一部の工程はオンラインサービスを使います。プロジェクトによると、ローカルの文字起こしエンジンとローカルの吹き替え音声は、モデルをダウンロードした後はオフラインで動きます。翻訳、AIアシスタント、一部の音声は、Ollamaを選ばない限りオンラインのサービスを使います。",
         "bullets": [
           "MITライセンスで無料。ローカル工程にはアカウント不要です。",
           "Windows、macOS（Apple SiliconとIntel）、Linux用のインストーラーがあります。",
@@ -1365,6 +1704,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "SmartSubの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1375,6 +1722,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "エンジンとAI",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1422,6 +1777,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ローカルの音声にはKokoro、VITS、ZipVoiceによる声のクローンがあります。",
           "スクリプトやAIエージェント向けにCLIと111のMCPツールを備えます。",
           "開発者はGitHubの個人ユーザーで、サイトは会社名も国も示していません。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはSmartSubを実機で試していません。本レビューはプロジェクトのリポジトリ、ドキュメント、公式サイトに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1461,6 +1822,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "ファイル：SmartSub_Windows_3.13.0_x64.exe、SmartSub_Mac_3.13.0_arm64.dmg と _x64.dmg、SmartSub_Linux_3.13.0_amd64.deb と _x86_64.AppImage。Intel Mac版はCPUのみで動作します。プロジェクトによると、Windowsのインストーラーは証明書の発行後の最初のリリースから署名され、それ以前のものは署名されていません。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "SmartSubの設定手順",
+        "content": [
+          "**READMEの手順です。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "インストール",
+            "whyItMatters": "GitHubのReleasesから対応版を入手するか、macOSでは`brew tap buxuku/tap`と`brew install --cask smartsub`を実行します。"
+          },
+          {
+            "title": "音声モデルを用意する",
+            "whyItMatters": "初期ガイドに従ってモデルを取得するか、クラウド認識を設定します。"
+          },
+          {
+            "title": "素材を追加する",
+            "whyItMatters": "タスクを選び、ファイルを置くかリンクを貼って、元と訳の言語を指定します。"
+          },
+          {
+            "title": "処理して確認する",
+            "whyItMatters": "結果を校正してから、吹き替えや焼き込みを行います。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "content": [
+          "**メモリやVRAMの最低値は示されていません。**"
+        ],
+        "items": [
+          "GPU支援はNVIDIA CUDA、AMD・IntelのVulkan、AppleのCore MLとMetalに対応し、使えない場合はCPUで動きます。",
+          "Intel Mac版はCPUのみです。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1546,11 +1943,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "content": [
+          "**READMEが説明する使い方です。**"
+        ],
+        "items": [
+          "外国語の講義を文字起こしして二言語字幕を書き出す。",
+          "ローカルのKokoroやVITSの声で動画を吹き替える。",
+          "CursorやClaude CodeにCLIやMCPツール経由で処理を実行させる。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "content": [
+          "**プロジェクトのFAQとREADMEより。**"
+        ],
+        "items": [
+          "macOSで「壊れている」と表示される：FAQは`sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`を案内しています。公式リリースから入手した場合に限り実行してください。",
+          "モデルのダウンロードが遅い：手動で取得して読み込みます。",
+          "GPU支援を有効にすると落ちる：CPUのみか別のエンジンに切り替えます。",
+          "無料翻訳もオフラインだと思い込む：オンラインの窓口を使います。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**プロジェクトは利用データを収集しないとしていますが、複数の機能は選択したサービスにテキストや音声を送ります。** PromptQuorumは通信内容を検査していません。"
+          "**プロジェクトは利用データを収集しないとしていますが、複数の機能は選択したサービスにテキストや音声を送ります。**"
         ],
         "items": [
           "プライバシーポリシーによると、SmartSubは利用データを収集・送信せず、解析用SDKも含みません。起動時にはアップデート確認のためGitHubに接続し（無効にできます）、faster-whisperのランタイムがある場合は毎日確認します。",
@@ -1618,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "SmartSubは、字幕と吹き替えの全工程を無料のデスクトップツールで行い、どの工程をローカルに残すか自分で選べる方に向いています。",
-          "注意点：既定の翻訳はオンラインのエンドポイントを使い、アシスタントにはLLMプロバイダーが必要で、会社名も国も示されていません。実機検証は行っていません。"
+          "注意点：既定の翻訳はオンラインのエンドポイントを使い、アシスタントにはLLMプロバイダーが必要で、会社名も国も示されていません。"
         ]
       },
       "sources": {
@@ -1642,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1650,11 +2072,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-zh.webp",
-    "title": "SmartSub 评测：字幕、翻译与配音",
-    "seoTitle": "SmartSub 评测：免费的字幕翻译与 AI 配音桌面应用",
+    "title": "SmartSub 评测：无需 API 密钥的字幕与配音",
+    "seoTitle": "SmartSub 评测：无需 API 密钥的字幕与配音",
     "intro": "SmartSub（妙幕）是一款免费开源的桌面应用，可把视频变成字幕、译文和配音音频。本文介绍它的引擎、下载方式、哪些环节在本地运行、隐私和替代方案。",
     "metaDescription": "SmartSub 是 MIT 许可的免费桌面应用，支持字幕生成、翻译和 AI 配音，转写可用本地 Whisper 系列引擎。引擎、下载、隐私。",
-    "twitterDescription": "SmartSub 评测：支持本地转写的免费开源字幕、翻译与配音应用。已核对资料，未做实际测试。",
+    "twitterDescription": "SmartSub 评测：支持本地转写的免费开源字幕、翻译与配音应用。",
     "audience": "需要制作或翻译字幕、想找一套免费桌面流程，并接受部分环节默认调用在线服务的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1669,11 +2091,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub 是一款免费开源的桌面应用，把转写、字幕翻译、校对、AI 配音和字幕烧录串成一条流程。** 它可在 Windows、macOS 和 Linux 上运行。转写可以在本机完成，翻译和配音可选用本地或在线服务。本文依据代码仓库、发布页和官网，没有做实际测试。",
+    "leadAnswerBlock": "**项目方称，SmartSub 无需任何 API 密钥即可完成转写、翻译、AI 配音和字幕烧录。**转写可以在本机完成，翻译和配音可选用本地或在线服务。",
     "quickAnswerTop": {
       "zh": {
         "question": "SmartSub 能在本地运行吗？",
-        "answer": "部分可以。据项目介绍，本地转写引擎和本地配音音色在下载模型后可离线使用。翻译、AI 助手和部分音色会调用在线服务，除非选用 Ollama。",
+        "answer": "部分可以：项目方称 SmartSub 无需任何 API 密钥即可完成视频全流程，但部分步骤会使用在线服务。据项目介绍，本地转写引擎和本地配音音色在下载模型后可离线使用。翻译、AI 助手和部分音色会调用在线服务，除非选用 Ollama。",
         "bullets": [
           "MIT 许可，免费，本地环节无需账号。",
           "提供 Windows、macOS（Apple 芯片和 Intel）和 Linux 安装包。",
@@ -1692,6 +2114,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "设置 SmartSub",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1702,6 +2132,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "引擎与 AI",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1749,6 +2187,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "本地音色包括 Kokoro、VITS 以及 ZipVoice 声音克隆。",
           "自带命令行和 111 个 MCP 工具，供脚本和 AI 智能体调用。",
           "项目作者是 GitHub 上的个人用户，网站未提及公司或国家。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 SmartSub 进行实测。本评测依据该项目的代码仓库、文档和官网。"
+          }
         ]
       },
       "getIt": {
@@ -1788,6 +2232,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "文件：SmartSub_Windows_3.13.0_x64.exe、SmartSub_Mac_3.13.0_arm64.dmg 和 _x64.dmg、SmartSub_Linux_3.13.0_amd64.deb 和 _x86_64.AppImage。Intel Mac 版本仅使用 CPU。据项目说明，Windows 安装包从证书签发后的首个版本起已签名，此前的版本未签名。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "设置 SmartSub",
+        "content": [
+          "**步骤来自 README。**"
+        ],
+        "numberedItems": [
+          {
+            "title": "安装",
+            "whyItMatters": "从 GitHub Releases 下载对应系统的安装包；macOS 也可运行 `brew tap buxuku/tap` 和 `brew install --cask smartsub`。"
+          },
+          {
+            "title": "获取语音模型",
+            "whyItMatters": "按新手引导下载模型，或配置云端识别。"
+          },
+          {
+            "title": "添加素材",
+            "whyItMatters": "选择任务，拖入文件或粘贴链接，设置源语言和目标语言。"
+          },
+          {
+            "title": "处理并检查",
+            "whyItMatters": "先校对结果，再配音或烧录字幕。"
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**项目没有给出内存或显存的最低要求。**"
+        ],
+        "items": [
+          "GPU 加速支持 NVIDIA CUDA、AMD/Intel Vulkan、Apple Core ML 与 Metal，不可用时回退到 CPU。",
+          "Intel Mac 版本仅用 CPU。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1873,11 +2353,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "content": [
+          "**README 描述的用法。**"
+        ],
+        "items": [
+          "转写外语讲座并导出双语字幕。",
+          "用本地 Kokoro 或 VITS 声音给视频配音。",
+          "让 Cursor 或 Claude Code 等代理通过命令行或 MCP 工具执行流程。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "content": [
+          "**来自项目的常见问题和 README。**"
+        ],
+        "items": [
+          "macOS 提示应用已损坏：常见问题给出 `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`；仅对官方发布页下载的文件执行。",
+          "模型下载慢：手动下载后导入。",
+          "开启 GPU 加速后崩溃：改用 CPU 或换引擎。",
+          "以为免费翻译是离线的：它会调用在线接口。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**项目称不收集使用数据，但有多项功能会把你的文本或音频发送到你选择的服务。** PromptQuorum 没有检查网络流量。"
+          "**项目称不收集使用数据，但有多项功能会把你的文本或音频发送到你选择的服务。**"
         ],
         "items": [
           "隐私政策称，SmartSub 不收集也不上传使用数据，也不含统计 SDK。启动时会连接 GitHub 检查更新（可关闭），已安装 faster-whisper 运行时的话还会每天检查一次。",
@@ -1945,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "SmartSub 适合想用免费桌面工具完成整个字幕与配音流程，并自行决定哪些步骤留在本地的用户。",
-          "需要注意：默认翻译使用在线接口，助手需要大模型服务商，且未提及公司或国家。本文未做实际测试。"
+          "需要注意：默认翻译使用在线接口，助手需要大模型服务商，且未提及公司或国家。"
         ]
       },
       "sources": {
@@ -1969,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1977,11 +2482,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-pt.webp",
-    "title": "SmartSub: análise de legendas, tradução e dublagem",
-    "seoTitle": "Análise do SmartSub: app grátis de legendas e dublagem",
+    "title": "SmartSub Review: legendas e dublagem sem chave de API",
+    "seoTitle": "SmartSub Review: legendas e dublagem sem chave de API",
     "intro": "O SmartSub (妙幕) é um aplicativo desktop gratuito e de código aberto que transforma vídeo em legendas, traduções e áudio dublado. A análise cobre mecanismos, downloads, o que roda localmente, privacidade e alternativas.",
     "metaDescription": "O SmartSub é um app desktop gratuito (MIT) para legendas, tradução e dublagem com IA, com transcrição local da família Whisper. Mecanismos e privacidade.",
-    "twitterDescription": "Análise do SmartSub: app gratuito e de código aberto de legendas, tradução e dublagem com transcrição local. Fontes conferidas, sem teste prático.",
+    "twitterDescription": "Análise do SmartSub: app gratuito e de código aberto de legendas, tradução e dublagem com transcrição local.",
     "audience": "Quem cria ou traduz legendas e quer um fluxo desktop gratuito, e aceita que algumas etapas usem serviços online por padrão.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1996,11 +2501,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O SmartSub é um aplicativo desktop gratuito e de código aberto que encadeia transcrição, tradução de legendas, revisão, dublagem com IA e gravação das legendas no vídeo.** Ele roda no Windows, macOS e Linux. A transcrição pode rodar no seu computador, enquanto tradução e dublagem usam serviços locais ou online. Esta análise se baseia no repositório, nas versões e no site, não em testes práticos.",
+    "leadAnswerBlock": "**Segundo o projeto, o SmartSub leva um vídeo da transcrição à tradução, dublagem com IA e gravação das legendas sem nenhuma chave de API.** Ele roda no Windows, macOS e Linux. A transcrição pode rodar no seu computador, enquanto tradução e dublagem usam serviços locais ou online.",
     "quickAnswerTop": {
       "pt": {
         "question": "O SmartSub roda localmente?",
-        "answer": "Em parte. Segundo o projeto, os mecanismos locais de transcrição e as vozes locais de dublagem funcionam offline depois de baixar os modelos. A tradução, o assistente de IA e algumas vozes usam serviços online, a menos que você escolha o Ollama.",
+        "answer": "Em parte: segundo o projeto, o SmartSub leva um vídeo por todo o processo sem chave de API, mas algumas etapas usam serviços online. Segundo o projeto, os mecanismos locais de transcrição e as vozes locais de dublagem funcionam offline depois de baixar os modelos. A tradução, o assistente de IA e algumas vozes usam serviços online, a menos que você escolha o Ollama.",
         "bullets": [
           "Licença MIT, gratuito, sem conta para as etapas locais.",
           "Instaladores para Windows, macOS (Apple Silicon e Intel) e Linux.",
@@ -2019,6 +2524,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configurar o SmartSub",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2029,6 +2542,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Mecanismos e IA",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2076,6 +2597,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As vozes locais incluem Kokoro, VITS e clonagem de voz com ZipVoice.",
           "O app traz uma CLI e 111 ferramentas MCP para scripts e agentes de IA.",
           "Por trás do projeto há um usuário individual do GitHub; o site não cita empresa nem país."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o SmartSub na prática. Esta análise se baseia no repositório, na documentação e no site do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2115,6 +2642,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Arquivos: SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg e _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb e _x86_64.AppImage. A versão para Mac Intel usa apenas a CPU. Segundo o projeto, os instaladores do Windows são assinados desde a primeira versão após a emissão do certificado; os anteriores não são."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o SmartSub",
+        "content": [
+          "**Passos do README.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "Instale",
+            "whyItMatters": "Baixe o pacote do seu sistema nas releases do GitHub ou, no macOS, rode `brew tap buxuku/tap` e `brew install --cask smartsub`."
+          },
+          {
+            "title": "Obtenha um modelo de voz",
+            "whyItMatters": "Siga o guia inicial para baixar um ou configure o reconhecimento em nuvem."
+          },
+          {
+            "title": "Adicione a mídia",
+            "whyItMatters": "Escolha uma tarefa, solte arquivos ou cole um link e defina os idiomas."
+          },
+          {
+            "title": "Processe e confira",
+            "whyItMatters": "Revise o resultado e depois duble ou grave as legendas."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O projeto não informa mínimo de memória ou VRAM.**"
+        ],
+        "items": [
+          "Aceleração por GPU: NVIDIA CUDA, AMD ou Intel Vulkan, Apple Core ML e Metal, com volta à CPU.",
+          "A versão para Mac Intel usa apenas a CPU."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2200,11 +2763,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "content": [
+          "**Usos descritos no README.**"
+        ],
+        "items": [
+          "Transcrever uma aula em outro idioma e exportar legendas bilíngues.",
+          "Dublar um vídeo com uma voz local Kokoro ou VITS.",
+          "Deixar um agente como Cursor ou Claude Code rodar o fluxo pela CLI ou pelas ferramentas MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "content": [
+          "**Do FAQ e do README do projeto.**"
+        ],
+        "items": [
+          "O macOS diz que o app está danificado: o FAQ indica `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`; use só em downloads da página oficial.",
+          "Download lento de modelos: baixe o modelo manualmente e importe.",
+          "Travamento após ativar a GPU: mude para CPU ou outro motor.",
+          "Achar que a tradução grátis fica offline: ela usa serviços on-line."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O projeto diz que não coleta dados de uso, mas vários recursos enviam seu texto ou áudio a serviços que você escolhe.** O PromptQuorum não inspecionou o tráfego."
+          "**O projeto diz que não coleta dados de uso, mas vários recursos enviam seu texto ou áudio a serviços que você escolhe.**"
         ],
         "items": [
           "A política de privacidade diz que o SmartSub não coleta nem envia dados de uso e não contém SDK de análise. Ao iniciar, ele contata o GitHub para verificar atualizações, o que pode ser desativado, e diariamente para o ambiente do faster-whisper, se instalado.",
@@ -2272,7 +2860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O SmartSub serve para quem quer uma ferramenta desktop gratuita para todo o fluxo de legendas e dublagem e decide quais etapas ficam locais.",
-          "As ressalvas: a tradução padrão usa endpoints online, o assistente precisa de um provedor de LLM e não há empresa nem país citados. Não foi testado na prática."
+          "As ressalvas: a tradução padrão usa endpoints online, o assistente precisa de um provedor de LLM e não há empresa nem país citados."
         ]
       },
       "sources": {
@@ -2296,7 +2884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2304,11 +2892,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-ar.webp",
-    "title": "مراجعة SmartSub: الترجمات النصية والترجمة والدبلجة",
-    "seoTitle": "مراجعة SmartSub: تطبيق مجاني للترجمة النصية والدبلجة",
+    "title": "مراجعة SmartSub: ترجمة ودبلجة دون مفاتيح API",
+    "seoTitle": "مراجعة SmartSub: ترجمة ودبلجة دون مفاتيح API",
     "intro": "SmartSub (妙幕) تطبيق سطح مكتب مجاني ومفتوح المصدر يحوّل الفيديو إلى ترجمات نصية وترجمات لغوية وصوت مدبلج. تتناول المراجعة المحركات والتنزيلات وما يعمل محليًا والخصوصية والبدائل.",
     "metaDescription": "SmartSub تطبيق سطح مكتب مجاني برخصة MIT للترجمات النصية والدبلجة بالذكاء الاصطناعي، مع نسخ صوتي محلي من عائلة Whisper. المحركات والتنزيلات والخصوصية.",
-    "twitterDescription": "مراجعة SmartSub: تطبيق مجاني ومفتوح المصدر للترجمة النصية والدبلجة مع نسخ صوتي محلي. راجعنا المصادر دون تجربة عملية.",
+    "twitterDescription": "مراجعة SmartSub: تطبيق مجاني ومفتوح المصدر للترجمة النصية والدبلجة مع نسخ صوتي محلي.",
     "audience": "من ينشئون ترجمات نصية للفيديو أو يترجمونها ويريدون مسار عمل مجانيًا على سطح المكتب، ويقبلون أن بعض الخطوات تستخدم خدمات عبر الإنترنت افتراضيًا.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2323,11 +2911,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub تطبيق سطح مكتب مجاني ومفتوح المصدر يربط النسخ الصوتي وترجمة الترجمات النصية والتدقيق والدبلجة بالذكاء الاصطناعي ودمج الترجمات في الفيديو.** يعمل على Windows وmacOS وLinux. يمكن أن يعمل النسخ الصوتي على جهازك، بينما تستخدم الترجمة والدبلجة خدمات محلية أو عبر الإنترنت. تستند هذه المراجعة إلى المستودع والإصدارات والموقع، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**بحسب المشروع، ينقل SmartSub الفيديو عبر التفريغ والترجمة والدبلجة ودمج الترجمة دون أي مفتاح API.** يعمل على Windows وmacOS وLinux. يمكن أن يعمل النسخ الصوتي على جهازك، بينما تستخدم الترجمة والدبلجة خدمات محلية أو عبر الإنترنت.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل SmartSub محليًا؟",
-        "answer": "جزئيًا. بحسب المشروع، تعمل محركات النسخ الصوتي المحلية وأصوات الدبلجة المحلية دون اتصال بعد تنزيل النماذج. أما الترجمة ومساعد الذكاء الاصطناعي وبعض الأصوات فتستخدم خدمات عبر الإنترنت ما لم تختر Ollama.",
+        "answer": "جزئيًا: بحسب المشروع يُنجز SmartSub مراحل الفيديو كلها دون أي مفتاح API، لكن بعض الخطوات تستخدم خدمات عبر الإنترنت. بحسب المشروع، تعمل محركات النسخ الصوتي المحلية وأصوات الدبلجة المحلية دون اتصال بعد تنزيل النماذج. أما الترجمة ومساعد الذكاء الاصطناعي وبعض الأصوات فتستخدم خدمات عبر الإنترنت ما لم تختر Ollama.",
         "bullets": [
           "رخصة MIT ومجاني، ولا يلزم حساب للخطوات المحلية.",
           "مثبّتات لأنظمة Windows وmacOS (Apple Silicon وIntel) وLinux.",
@@ -2346,6 +2934,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد SmartSub",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2356,6 +2952,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "المحركات والذكاء الاصطناعي",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2403,6 +3007,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تشمل الأصوات المحلية Kokoro وVITS واستنساخ الصوت عبر ZipVoice.",
           "يضم التطبيق واجهة أوامر و111 أداة MCP للسكربتات ووكلاء الذكاء الاصطناعي.",
           "يقف وراء المشروع مستخدم فردي على GitHub، ولا يذكر الموقع شركة أو دولة."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق SmartSub عمليًا. تستند هذه المراجعة إلى مستودع المشروع وتوثيقه وموقعه."
+          }
         ]
       },
       "getIt": {
@@ -2442,6 +3052,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "الملفات: SmartSub_Windows_3.13.0_x64.exe وSmartSub_Mac_3.13.0_arm64.dmg و_x64.dmg وSmartSub_Linux_3.13.0_amd64.deb و_x86_64.AppImage. يعمل إصدار Intel Mac على المعالج فقط. بحسب المشروع، تُوقَّع مثبّتات Windows بدءًا من أول إصدار بعد إصدار الشهادة، أما السابقة فغير موقّعة."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد SmartSub",
+        "content": [
+          "**الخطوات من README.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "ثبّت",
+            "whyItMatters": "نزّل الحزمة المناسبة من إصدارات GitHub، أو على macOS نفّذ `brew tap buxuku/tap` ثم `brew install --cask smartsub`."
+          },
+          {
+            "title": "احصل على نموذج صوتي",
+            "whyItMatters": "اتبع دليل البدء لتنزيل نموذج أو اضبط التعرّف السحابي."
+          },
+          {
+            "title": "أضف الوسائط",
+            "whyItMatters": "اختر مهمة وأفلت الملفات أو الصق رابطًا وحدّد اللغتين."
+          },
+          {
+            "title": "عالج وراجع",
+            "whyItMatters": "دقّق النتيجة ثم دبلج أو ادمج الترجمة."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**لا يذكر المشروع حدًا أدنى للذاكرة أو ذاكرة الرسوم.**"
+        ],
+        "items": [
+          "تسريع الرسوم: NVIDIA CUDA وAMD أو Intel Vulkan وApple Core ML وMetal، مع الرجوع إلى المعالج.",
+          "إصدار أجهزة Mac بمعالج Intel يعمل بالمعالج فقط."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2527,11 +3173,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة استخدام",
+        "content": [
+          "**استخدامات يصفها README.**"
+        ],
+        "items": [
+          "تفريغ محاضرة بلغة أجنبية وتصدير ترجمة ثنائية اللغة.",
+          "دبلجة فيديو بصوت محلي من Kokoro أو VITS.",
+          "ترك وكيل مثل Cursor أو Claude Code يشغّل المسار عبر سطر الأوامر أو أدوات MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "content": [
+          "**من الأسئلة الشائعة وملف README.**"
+        ],
+        "items": [
+          "يقول macOS إن التطبيق تالف: تذكر الأسئلة الشائعة `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`؛ نفّذه فقط لملف من صفحة الإصدارات الرسمية.",
+          "بطء تنزيل النماذج: نزّل النموذج يدويًا واستورده.",
+          "تعطّل بعد تفعيل تسريع الرسوم: انتقل إلى المعالج أو محرك آخر.",
+          "الظن أن الترجمة المجانية تعمل دون إنترنت: فهي تستدعي خدمات متصلة."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يقول المشروع إنه لا يجمع بيانات استخدام، لكن عدة ميزات ترسل نصك أو صوتك إلى خدمات تختارها.** لم تفحص PromptQuorum حركة الشبكة."
+          "**يقول المشروع إنه لا يجمع بيانات استخدام، لكن عدة ميزات ترسل نصك أو صوتك إلى خدمات تختارها.**"
         ],
         "items": [
           "تقول سياسة الخصوصية إن SmartSub لا يجمع بيانات استخدام ولا يرفعها ولا يتضمن حزمة SDK للتحليلات. عند التشغيل يتصل بـGitHub للتحقق من التحديثات، ويمكن إيقاف ذلك، ويتحقق يوميًا من بيئة faster-whisper إن كانت مثبّتة.",
@@ -2599,7 +3270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب SmartSub من يريد أداة مجانية على سطح المكتب لمسار الترجمات النصية والدبلجة كاملًا ويقرر بنفسه أي الخطوات تبقى محلية.",
-          "التحفظات: الترجمة الافتراضية تستخدم نقاط وصول عبر الإنترنت، والمساعد يحتاج إلى مزود نماذج لغوية، ولا يُذكر اسم شركة أو دولة. لم تُجرَّب عمليًا."
+          "التحفظات: الترجمة الافتراضية تستخدم نقاط وصول عبر الإنترنت، والمساعد يحتاج إلى مزود نماذج لغوية، ولا يُذكر اسم شركة أو دولة."
         ]
       },
       "sources": {
@@ -2623,7 +3294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2631,11 +3302,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/smartsub-review-hero-ko.webp",
-    "title": "SmartSub 리뷰: 자막, 번역, 더빙",
-    "seoTitle": "SmartSub 리뷰: 무료 오픈소스 자막·번역·더빙 앱",
+    "title": "SmartSub 리뷰: API 키 없는 자막과 더빙",
+    "seoTitle": "SmartSub 리뷰: API 키 없는 자막과 더빙",
     "intro": "SmartSub(妙幕)는 영상을 자막, 번역, 더빙 음성으로 바꿔 주는 무료 오픈소스 데스크톱 앱입니다. 엔진, 다운로드, 로컬로 실행되는 범위, 개인정보 보호, 대안을 살펴봅니다.",
     "metaDescription": "SmartSub는 MIT 라이선스의 무료 데스크톱 앱으로 자막 생성, 번역, AI 더빙을 지원하며 음성 인식은 Whisper 계열 로컬 엔진으로 처리할 수 있습니다.",
-    "twitterDescription": "SmartSub 리뷰: 로컬 음성 인식을 지원하는 무료 오픈소스 자막·번역·더빙 앱. 자료만 확인했으며 직접 테스트하지는 않았습니다.",
+    "twitterDescription": "SmartSub 리뷰: 로컬 음성 인식을 지원하는 무료 오픈소스 자막·번역·더빙 앱.",
     "audience": "자막을 만들거나 번역하는 데 쓸 무료 데스크톱 도구를 찾으며, 일부 단계가 기본적으로 온라인 서비스를 쓴다는 점을 받아들이는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2650,11 +3321,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SmartSub는 음성 인식, 자막 번역, 교정, AI 더빙, 자막 입히기를 하나로 잇는 무료 오픈소스 데스크톱 앱입니다.** Windows, macOS, Linux에서 실행됩니다. 음성 인식은 내 컴퓨터에서 처리할 수 있고, 번역과 더빙은 로컬 또는 온라인 서비스를 고를 수 있습니다. 이 리뷰는 저장소, 릴리스, 공식 사이트를 근거로 하며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**프로젝트에 따르면 SmartSub는 API 키 없이 전사, 번역, AI 더빙, 자막 입히기까지 처리합니다.** Windows, macOS, Linux에서 실행됩니다. 음성 인식은 내 컴퓨터에서 처리할 수 있고, 번역과 더빙은 로컬 또는 온라인 서비스를 고를 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "SmartSub는 로컬로 실행되나요?",
-        "answer": "일부만 그렇습니다. 프로젝트에 따르면 로컬 음성 인식 엔진과 로컬 더빙 음성은 모델을 내려받은 뒤 오프라인으로 동작합니다. 번역, AI 어시스턴트, 일부 음성은 Ollama를 고르지 않는 한 온라인 서비스를 사용합니다.",
+        "answer": "일부만 그렇습니다. 프로젝트에 따르면 SmartSub는 API 키 없이 영상의 전 과정을 처리하지만 일부 단계는 온라인 서비스를 씁니다. 프로젝트에 따르면 로컬 음성 인식 엔진과 로컬 더빙 음성은 모델을 내려받은 뒤 오프라인으로 동작합니다. 번역, AI 어시스턴트, 일부 음성은 Ollama를 고르지 않는 한 온라인 서비스를 사용합니다.",
         "bullets": [
           "MIT 라이선스, 무료이며 로컬 단계에는 계정이 필요 없습니다.",
           "Windows, macOS(Apple Silicon 및 Intel), Linux용 설치 파일이 있습니다.",
@@ -2673,6 +3344,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "SmartSub 설정하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2683,6 +3362,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "엔진과 AI",
         "anchor": "engines-and-ai"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2730,6 +3417,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "로컬 음성에는 Kokoro, VITS, ZipVoice 음성 복제가 있습니다.",
           "스크립트와 AI 에이전트용 CLI와 MCP 도구 111개를 제공합니다.",
           "개발자는 GitHub의 개인 사용자이며 사이트에는 회사나 국가가 나와 있지 않습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 SmartSub을(를) 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2769,6 +3462,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "파일: SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg 및 _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb 및 _x86_64.AppImage. Intel Mac 버전은 CPU만 사용합니다. 프로젝트에 따르면 Windows 설치 파일은 인증서 발급 이후 첫 릴리스부터 서명되며, 그 이전 버전은 서명되지 않았습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "SmartSub 설정하기",
+        "content": [
+          "**README의 단계입니다.**"
+        ],
+        "numberedItems": [
+          {
+            "title": "설치",
+            "whyItMatters": "GitHub Releases에서 시스템에 맞는 파일을 받거나, macOS에서는 `brew tap buxuku/tap`과 `brew install --cask smartsub`를 실행합니다."
+          },
+          {
+            "title": "음성 모델 준비",
+            "whyItMatters": "안내에 따라 모델을 내려받거나 클라우드 인식을 설정합니다."
+          },
+          {
+            "title": "미디어 추가",
+            "whyItMatters": "작업을 고르고 파일을 끌어 놓거나 링크를 붙여 원본·대상 언어를 정합니다."
+          },
+          {
+            "title": "처리와 확인",
+            "whyItMatters": "결과를 교정한 뒤 더빙하거나 자막을 입힙니다."
+          }
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**메모리나 VRAM의 최소치는 제시되어 있지 않습니다.**"
+        ],
+        "items": [
+          "GPU 가속: NVIDIA CUDA, AMD·Intel Vulkan, Apple Core ML·Metal을 지원하며 안 되면 CPU로 처리합니다.",
+          "Intel Mac 빌드는 CPU만 사용합니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2854,11 +3583,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "content": [
+          "**README가 설명하는 용도입니다.**"
+        ],
+        "items": [
+          "외국어 강의를 전사해 이중 언어 자막으로 내보냅니다.",
+          "로컬 Kokoro·VITS 음성으로 영상을 더빙합니다.",
+          "Cursor나 Claude Code 같은 에이전트가 CLI나 MCP 도구로 작업을 실행하게 합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "content": [
+          "**프로젝트 FAQ와 README 내용입니다.**"
+        ],
+        "items": [
+          "macOS가 앱이 손상됐다고 표시: FAQ는 `sudo xattr -dr com.apple.quarantine /Applications/SmartSub.app`를 안내합니다. 공식 릴리스에서 받은 파일에만 실행하세요.",
+          "모델 다운로드가 느림: 직접 내려받아 가져옵니다.",
+          "GPU 가속을 켠 뒤 충돌: CPU 전용이나 다른 엔진으로 바꿉니다.",
+          "무료 번역도 오프라인이라고 생각함: 온라인 서비스를 호출합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**프로젝트는 사용 데이터를 수집하지 않는다고 하지만, 여러 기능은 내가 고른 서비스로 텍스트나 오디오를 보냅니다.** PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
+          "**프로젝트는 사용 데이터를 수집하지 않는다고 하지만, 여러 기능은 내가 고른 서비스로 텍스트나 오디오를 보냅니다.**"
         ],
         "items": [
           "개인정보 처리방침에 따르면 SmartSub는 사용 데이터를 수집하거나 업로드하지 않으며 분석용 SDK도 없습니다. 시작할 때 업데이트 확인을 위해 GitHub에 접속하며(끌 수 있음), faster-whisper 런타임이 설치되어 있으면 하루에 한 번 확인합니다.",
@@ -2926,7 +3680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "SmartSub는 자막과 더빙 전 과정을 무료 데스크톱 도구로 처리하고 어떤 단계를 로컬에 둘지 직접 정하려는 분에게 맞습니다.",
-          "유의할 점: 기본 번역은 온라인 엔드포인트를 쓰고, 어시스턴트에는 LLM 제공자가 필요하며, 회사나 국가가 밝혀져 있지 않습니다. 직접 테스트하지는 않았습니다."
+          "유의할 점: 기본 번역은 온라인 엔드포인트를 쓰고, 어시스턴트에는 LLM 제공자가 필요하며, 회사나 국가가 밝혀져 있지 않습니다."
         ]
       },
       "sources": {
@@ -2949,5 +3703,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
