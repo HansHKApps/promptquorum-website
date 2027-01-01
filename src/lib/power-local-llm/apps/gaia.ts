@@ -2,6 +2,7 @@
 // Added 2026-12-25. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts read 2026-12-25 from heygaia.io (pricing, privacy, terms), docs.heygaia.io, README, licence and posthog.py; GitHub API.
 // api-v0.28.0 released 2026-12-08; substantive commits on master 2026-12-25 -> NOT stale.
+// Re-read 2027-01-01: last commit on master 2026-12-31; api-v0.28.0 still the latest API release.
 
 import type { ToolRecord } from './types'
 
@@ -44,13 +45,13 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://heygaia.io/terms',
   reviewSlug: 'gaia-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '0.28.0',
     versionSourceUrl: 'https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0',
   },
   compare: { localLlm: true, voice: true, memory: true, toolUse: true },
   verdict: 'Best for people who want mail, calendar and chat apps handled by one assistant and accept a paid cloud or a server to maintain; limited by a noncommercial licence and app connections that run through Composio.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/theexperiencecompany/gaia/commits/master',
 }

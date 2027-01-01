@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for Linux users who want free offline dictation with hold-to-talk keys on any desktop; limited to Linux x86_64, needs an admin password once for its keyboard helper, and releases have come about weekly since October.',
   lastVerifiedDate: '2026-12-26',
-  lastUpstreamUpdate: '2026-12-22', // release v0.29.0 (newer commits since are website-only)
-  lastUpstreamUpdateSource: 'https://github.com/ronb1964/TuxTalk/releases/tag/v0.29.0',
+  lastUpstreamUpdate: '2026-12-27', // test build v0.30.0b1; stable release is v0.29.0 (2026-12-22)
+  lastUpstreamUpdateSource: 'https://github.com/ronb1964/TuxTalk/releases/tag/v0.30.0b1',
 }
