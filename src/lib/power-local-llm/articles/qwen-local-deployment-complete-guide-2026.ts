@@ -423,7 +423,7 @@ docker run --gpus all \\
         items: [
           'Basic Qwen Ollama setup (beginner): /local-llms/run-qwen-locally-guide',
           'GPU buying guide for local LLMs: /power-local-llm/best-gpu-buying-guide-local-llm',
-          'NAS storage for model files: /power-local-llm/best-nas-storage-local-ai-models-2026',
+          'NAS storage for model files: /power-local-llm/best-nas-storage-local-ai-models',
           'Cloud GPU comparison (Western providers): /power-local-llm/best-cloud-gpu-providers',
         ],
       },
@@ -1710,7 +1710,7 @@ docker run --gpus all \\
         items: [
           'Configuración básica de Qwen con Ollama (principiantes): /es/local-llms/run-qwen-locally-guide',
           'Guía de compra de GPU para LLMs locales: /es/power-local-llm/best-gpu-buying-guide-local-llm',
-          'Almacenamiento NAS para archivos de modelos: /es/power-local-llm/best-nas-storage-local-ai-models-2026',
+          'Almacenamiento NAS para archivos de modelos: /es/power-local-llm/best-nas-storage-local-ai-models',
           'Comparación de GPU en la nube (proveedores occidentales): /es/power-local-llm/best-cloud-gpu-providers',
         ],
       },
@@ -2279,7 +2279,7 @@ docker run --gpus all \\
         items: [
           'Configuração básica do Qwen com Ollama (iniciantes): /pt/local-llms/run-qwen-locally-guide',
           'Guia de compra de GPU para LLMs locais: /pt/power-local-llm/best-gpu-buying-guide-local-llm',
-          'Armazenamento NAS para arquivos de modelos: /pt/power-local-llm/best-nas-storage-local-ai-models-2026',
+          'Armazenamento NAS para arquivos de modelos: /pt/power-local-llm/best-nas-storage-local-ai-models',
           'Comparação de GPU na nuvem (provedores ocidentais): /pt/power-local-llm/best-cloud-gpu-providers',
         ],
       },
@@ -3265,7 +3265,7 @@ docker run --gpus all \\
         items: [
           'Ollama 기초 Qwen 설정 (입문): /ko/local-llms/run-qwen-locally-guide',
           '로컬 LLM용 GPU 구매 가이드: /ko/power-local-llm/best-gpu-buying-guide-local-llm',
-          '모델 파일용 NAS 스토리지: /ko/power-local-llm/best-nas-storage-local-ai-models-2026',
+          '모델 파일용 NAS 스토리지: /ko/power-local-llm/best-nas-storage-local-ai-models',
           '클라우드 GPU 비교 (서구 공급업체): /ko/power-local-llm/best-cloud-gpu-providers',
         ],
       },

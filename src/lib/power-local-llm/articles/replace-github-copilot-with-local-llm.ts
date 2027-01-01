@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — pick the right harness.',
-          '[Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/power-local-llm/best-local-coding-models-2026) — model deep-dive.',
+          '[Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/power-local-llm/best-local-coding-models) — model deep-dive.',
           '[Local Coding LLM Without Internet: Fully Offline Dev Setup](/power-local-llm/local-coding-llm-without-internet) — for travelers and air-gapped environments.',
           '[Local LLM in Your CI/CD: Automated Code Review Without Cloud](/power-local-llm/local-llm-code-review-ci-cd) — extending the stack to pipelines.',
           '[Best Local LLMs in 2026](/local-llms/best-local-llms) — full open-model landscape.',
@@ -453,7 +453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Ressourcen',
         items: [
           '[Continue.dev vs Cline vs Aider: Bester lokaler Code-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) – wählen Sie das richtige Tool.',
-          '[Beste lokale Code-Modelle 2026: Qwen3-Coder vs DeepSeek vs Codestral](/de/power-local-llm/best-local-coding-models-2026) – Model-Tiefenanalyse.',
+          '[Beste lokale Code-Modelle 2026: Qwen3-Coder vs DeepSeek vs Codestral](/de/power-local-llm/best-local-coding-models) – Model-Tiefenanalyse.',
           '[Lokales Code-LLM ohne Internet: Vollständig offline Dev Setup](/de/power-local-llm/local-coding-llm-without-internet) – für Reisende und isolierte Umgebungen.',
           '[Lokales LLM in Ihrer CI/CD: Automatisierte Code Review ohne Cloud](/de/power-local-llm/local-llm-code-review-ci-cd) – Stack auf Pipelines ausweiten.',
           '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) – vollständige Open-Model-Landschaft.',
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Continue.dev vs Cline vs Aider : Meilleur agent code local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) – choisissez la bonne interface.',
-          '[Meilleurs modèles de codage locaux 2026 : Qwen3-Coder vs DeepSeek vs Codestral](/fr/power-local-llm/best-local-coding-models-2026) – analyse approfondie du modèle.',
+          '[Meilleurs modèles de codage locaux 2026 : Qwen3-Coder vs DeepSeek vs Codestral](/fr/power-local-llm/best-local-coding-models) – analyse approfondie du modèle.',
           '[LLM code local sans Internet : Configuration dev complètement hors ligne](/fr/power-local-llm/local-coding-llm-without-internet) – pour les voyageurs et les environnements isolés.',
           '[LLM local dans votre CI/CD : Révision de code automatisée sans cloud](/fr/power-local-llm/local-llm-code-review-ci-cd) – étendre la pile aux pipelines.',
           '[Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms) – paysage complet des modèles ouverts.',
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Continue.dev vs Cline vs Aider：2026 年最高のローカルコードエージェント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) – 正しいツールを選択。',
-          '[2026 年最高のローカルコードモデル：Qwen3-Coder vs DeepSeek vs Codestral](/ja/power-local-llm/best-local-coding-models-2026) – モデル深掘り分析。',
+          '[2026 年最高のローカルコードモデル：Qwen3-Coder vs DeepSeek vs Codestral](/ja/power-local-llm/best-local-coding-models) – モデル深掘り分析。',
           '[ローカルコード LLM インターネット不要：完全オフライン開発セットアップ](/ja/power-local-llm/local-coding-llm-without-internet) – 旅行者と隔離環境向け。',
           '[ローカル LLM をあなたの CI/CD：クラウドなし自動コードレビュー](/ja/power-local-llm/local-llm-code-review-ci-cd) – パイプラインにスタック拡張。',
           '[2026 年最高のローカル LLM](/ja/local-llms/best-local-llms) – 完全オープンモデルランドスケープ。',
@@ -1143,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Continue.dev vs Cline vs Aider：2026 年最佳本地代码代理](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 选择正确工具。',
-          '[2026 年最佳本地代码模型：Qwen3-Coder vs DeepSeek vs Codestral](/zh/power-local-llm/best-local-coding-models-2026) — 模型深入分析。',
+          '[2026 年最佳本地代码模型：Qwen3-Coder vs DeepSeek vs Codestral](/zh/power-local-llm/best-local-coding-models) — 模型深入分析。',
           '[本地代码 LLM 无网络：完全离线开发设置](/zh/power-local-llm/local-coding-llm-without-internet) — 用于旅客和离线环境。',
           '[本地 LLM 在 CI/CD 中：无云自动化代码审查](/zh/power-local-llm/local-llm-code-review-ci-cd) — 扩展堆栈至管道。',
           '[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms) — 完整开模型全景。',
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Continue.dev vs Cline vs Aider: Mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — elige la herramienta adecuada.',
-          '[Mejores modelos de código local en 2026: Qwen3-Coder vs DeepSeek vs Codestral](/es/power-local-llm/best-local-coding-models-2026) — análisis profundo de modelos.',
+          '[Mejores modelos de código local en 2026: Qwen3-Coder vs DeepSeek vs Codestral](/es/power-local-llm/best-local-coding-models) — análisis profundo de modelos.',
           '[LLM de código local sin internet: Configuración de desarrollo completamente offline](/es/power-local-llm/local-coding-llm-without-internet) — para viajeros y entornos aislados.',
           '[LLM local en tu CI/CD: Revisión de código automatizada sin nube](/es/power-local-llm/local-llm-code-review-ci-cd) — extendiendo el stack a pipelines.',
           '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — panorama completo de modelos abiertos.',
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Continue.dev vs Cline vs Aider: melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — escolha a ferramenta certa.',
-          '[Melhores modelos de código local em 2026: Qwen3-Coder vs DeepSeek vs Codestral](/pt/power-local-llm/best-local-coding-models-2026) — análise aprofundada de modelos.',
+          '[Melhores modelos de código local em 2026: Qwen3-Coder vs DeepSeek vs Codestral](/pt/power-local-llm/best-local-coding-models) — análise aprofundada de modelos.',
           '[LLM de código local sem internet: configuração de desenvolvimento totalmente offline](/pt/power-local-llm/local-coding-llm-without-internet) — para viajantes e ambientes isolados.',
           '[LLM local no seu CI/CD: revisão de código automatizada sem nuvem](/pt/power-local-llm/local-llm-code-review-ci-cd) — estendendo o stack para pipelines.',
           '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — panorama completo de modelos abertos.',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل كود محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — اختيار الأداة الصحيحة.',
-          '[أفضل نماذج الكود المحلية في 2026: Qwen3-Coder مقابل DeepSeek مقابل Codestral](/ar/power-local-llm/best-local-coding-models-2026) — تحليل معمّق للنماذج.',
+          '[أفضل نماذج الكود المحلية في 2026: Qwen3-Coder مقابل DeepSeek مقابل Codestral](/ar/power-local-llm/best-local-coding-models) — تحليل معمّق للنماذج.',
           '[نموذج LLM محلي للكود بدون إنترنت: إعداد بيئة تطوير محلية بالكامل](/ar/power-local-llm/local-coding-llm-without-internet) — للمسافرين والبيئات المعزولة.',
           '[LLM محلي في CI/CD: مراجعة كود آلية بدون سحابة](/ar/power-local-llm/local-llm-code-review-ci-cd) — توسيع الحزمة لخطوط الأنابيب.',
           '[أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — نظرة شاملة على النماذج المفتوحة.',
@@ -2104,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽기',
         items: [
           '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 올바른 도구 선택.',
-          '[2026년 최고의 로컬 코딩 모델: Qwen3-Coder vs DeepSeek vs Codestral](/ko/power-local-llm/best-local-coding-models-2026) — 심층 모델 분석.',
+          '[2026년 최고의 로컬 코딩 모델: Qwen3-Coder vs DeepSeek vs Codestral](/ko/power-local-llm/best-local-coding-models) — 심층 모델 분석.',
           '[인터넷 없는 로컬 코딩 LLM: 완전 오프라인 개발 환경 설정](/ko/power-local-llm/local-coding-llm-without-internet) — 출장자 및 격리 환경을 위한 안내.',
           '[CI/CD에서의 로컬 LLM: 클라우드 없는 자동화된 코드 리뷰](/ko/power-local-llm/local-llm-code-review-ci-cd) — 파이프라인으로 스택 확장.',
           '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 오픈 모델 전체 개요.',

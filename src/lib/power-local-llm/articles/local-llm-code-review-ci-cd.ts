@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm): broader cost-replacement context for teams considering self-hosted AI tooling.',
           '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local): what runs in pipelines vs interactive editor work; the harness layer beneath the model.',
-          '[Best Local Coding Models in 2026](/power-local-llm/best-local-coding-models-2026): model side of the equation, including Qwen3-Coder, DeepSeek, Codestral and licensing.',
+          '[Best Local Coding Models in 2026](/power-local-llm/best-local-coding-models): model side of the equation, including Qwen3-Coder, DeepSeek, Codestral and licensing.',
           '[System Prompt vs User Prompt: What\'s the Difference](/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference): prompt-design grounding for the review system prompt.',
           '[llama.cpp vs Ollama vs vLLM](/local-llms/llamacpp-vs-ollama-vs-vllm): inference engine comparison; vLLM is the upgrade path past Ollama for high-concurrency teams.',
           '[Power Local LLM Hub](/power-local-llm): full guide library.',
@@ -934,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub Copilot durch ein lokales LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm): breiterer Kostenkontext für Teams, die selbstgehostete KI-Werkzeuge erwägen.',
           '[Continue.dev vs Cline vs Aider: der beste lokale Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local): was in Pipelines läuft und was in der interaktiven Editor-Arbeit; die Harness-Ebene unter dem Modell.',
-          '[Die besten lokalen Coding-Modelle 2026](/de/power-local-llm/best-local-coding-models-2026): die Modellseite, einschließlich Qwen3-Coder, DeepSeek, Codestral und Lizenzen.',
+          '[Die besten lokalen Coding-Modelle 2026](/de/power-local-llm/best-local-coding-models): die Modellseite, einschließlich Qwen3-Coder, DeepSeek, Codestral und Lizenzen.',
           '[System-Prompt vs. User-Prompt: Was ist der Unterschied?](/de/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference): Prompt-Design-Grundlagen für den Review-System-Prompt.',
           '[llama.cpp vs Ollama vs vLLM](/de/local-llms/llamacpp-vs-ollama-vs-vllm): Vergleich der Inferenz-Engines; vLLM ist der Upgrade-Pfad nach Ollama für Teams mit hoher Parallelität.',
           '[Power-Local-LLM-Hub](/de/power-local-llm): vollständige Leitfaden-Bibliothek.',
@@ -1345,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm) : contexte plus large de remplacement des coûts pour les équipes qui envisagent des outils d'IA auto-hébergés.",
           "[Continue.dev vs Cline vs Aider : le meilleur agent de code local en 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) : ce qui tourne en pipeline et ce qui relève du travail interactif dans l'éditeur ; la couche d'orchestration sous le modèle.",
-          "[Meilleurs modèles de code locaux en 2026](/fr/power-local-llm/best-local-coding-models-2026) : le volet modèle, y compris Qwen3-Coder, DeepSeek, Codestral et les licences.",
+          "[Meilleurs modèles de code locaux en 2026](/fr/power-local-llm/best-local-coding-models) : le volet modèle, y compris Qwen3-Coder, DeepSeek, Codestral et les licences.",
           "[Prompt système vs prompt utilisateur : quelle différence ?](/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) : bases de conception de prompt pour le prompt système de revue.",
           "[llama.cpp vs Ollama vs vLLM](/fr/local-llms/llamacpp-vs-ollama-vs-vllm) : comparaison des moteurs d'inférence ; vLLM est la voie d'évolution au-delà d'Ollama pour les équipes à forte concurrence.",
           "[Hub Power Local LLM](/fr/power-local-llm) : bibliothèque complète de guides.",
@@ -1779,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub Copilotをローカルのモデルに置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm)：セルフホストのAIツールを検討するチーム向けの、コスト置き換えの広い文脈。',
           '[Continue.dev、Cline、Aiderの比較：2026年のローカルコーディングエージェント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local)：パイプラインで動くものとエディターでの対話作業の違い、モデルの下にあるハーネス層。',
-          '[2026年のベストローカルコーディングモデル](/ja/power-local-llm/best-local-coding-models-2026)：Qwen3-Coder、DeepSeek、Codestral、ライセンスを含むモデル側の話。',
+          '[2026年のベストローカルコーディングモデル](/ja/power-local-llm/best-local-coding-models)：Qwen3-Coder、DeepSeek、Codestral、ライセンスを含むモデル側の話。',
           '[システムプロンプトとユーザープロンプトの違い](/ja/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)：レビュー用システムプロンプトの設計の基礎。',
           '[llama.cpp vs Ollama vs vLLM](/ja/local-llms/llamacpp-vs-ollama-vs-vllm)：推論エンジンの比較。同時実行の多いチームにとって、vLLMはOllamaの次に進む道です。',
           '[Power Local LLMハブ](/ja/power-local-llm)：ガイドの全ライブラリ。',
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[用本地LLM替代GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm)：为考虑自托管AI工具的团队提供更广的成本替代背景。',
           '[Continue.dev、Cline与Aider对比：2026年最佳本地编码智能体](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local)：流水线中运行的内容与编辑器中的交互式工作；模型之下的编排层。',
-          '[2026年最佳本地编码模型](/zh/power-local-llm/best-local-coding-models-2026)：模型一侧，包括Qwen3-Coder、DeepSeek、Codestral和许可证。',
+          '[2026年最佳本地编码模型](/zh/power-local-llm/best-local-coding-models)：模型一侧，包括Qwen3-Coder、DeepSeek、Codestral和许可证。',
           '[系统提示与用户提示：有什么区别](/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)：审查系统提示的提示设计基础。',
           '[llama.cpp vs Ollama vs vLLM](/zh/local-llms/llamacpp-vs-ollama-vs-vllm)：推理引擎对比；vLLM是高并发团队在Ollama之后的升级路径。',
           '[Power Local LLM中心](/zh/power-local-llm)：完整的指南库。',
@@ -2605,7 +2605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reemplazar GitHub Copilot con un LLM local](/es/power-local-llm/replace-github-copilot-with-local-llm): contexto más amplio de reemplazo de costes para equipos que consideran herramientas de IA autoalojadas.',
           '[Continue.dev vs Cline vs Aider: el mejor agente de programación local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local): qué corre en pipelines y qué en el trabajo interactivo del editor; la capa de orquestación bajo el modelo.',
-          '[Mejores modelos de programación locales en 2026](/es/power-local-llm/best-local-coding-models-2026): el lado del modelo, incluidos Qwen3-Coder, DeepSeek, Codestral y las licencias.',
+          '[Mejores modelos de programación locales en 2026](/es/power-local-llm/best-local-coding-models): el lado del modelo, incluidos Qwen3-Coder, DeepSeek, Codestral y las licencias.',
           '[Prompt de sistema vs prompt de usuario: ¿cuál es la diferencia?](/es/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference): fundamentos de diseño de prompts para el prompt de sistema de revisión.',
           '[llama.cpp vs Ollama vs vLLM](/es/local-llms/llamacpp-vs-ollama-vs-vllm): comparación de motores de inferencia; vLLM es la vía de mejora más allá de Ollama para equipos con alta concurrencia.',
           '[Hub de Power Local LLM](/es/power-local-llm): biblioteca completa de guías.',
@@ -3048,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Substituir o GitHub Copilot por um LLM local](/pt/power-local-llm/replace-github-copilot-with-local-llm): contexto mais amplo de substituição de custos para equipes que avaliam ferramentas de IA auto-hospedadas.',
           '[Continue.dev vs Cline vs Aider: o melhor agente de programação local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local): o que roda em pipelines e o que fica no trabalho interativo do editor; a camada de orquestração sob o modelo.',
-          '[Melhores modelos de programação locais em 2026](/pt/power-local-llm/best-local-coding-models-2026): o lado do modelo, incluindo Qwen3-Coder, DeepSeek, Codestral e licenças.',
+          '[Melhores modelos de programação locais em 2026](/pt/power-local-llm/best-local-coding-models): o lado do modelo, incluindo Qwen3-Coder, DeepSeek, Codestral e licenças.',
           '[Prompt de sistema vs prompt de usuário: qual é a diferença?](/pt/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference): fundamentos de design de prompt para o prompt de sistema da revisão.',
           '[llama.cpp vs Ollama vs vLLM](/pt/local-llms/llamacpp-vs-ollama-vs-vllm): comparação de motores de inferência; o vLLM é o caminho de evolução além do Ollama para equipes de alta concorrência.',
           '[Hub Power Local LLM](/pt/power-local-llm): biblioteca completa de guias.',
@@ -3490,7 +3490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[استبدال GitHub Copilot بنموذج LLM محلي](/ar/power-local-llm/replace-github-copilot-with-local-llm): سياق أوسع لاستبدال التكاليف للفرق التي تدرس أدوات ذكاء اصطناعي مستضافة ذاتياً.',
           '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل برمجة محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local): ما يعمل في خطوط الإنتاج مقابل العمل التفاعلي في المحرر؛ طبقة التنسيق تحت النموذج.',
-          '[أفضل نماذج البرمجة المحلية في 2026](/ar/power-local-llm/best-local-coding-models-2026): جانب النموذج، بما في ذلك Qwen3-Coder وDeepSeek وCodestral والتراخيص.',
+          '[أفضل نماذج البرمجة المحلية في 2026](/ar/power-local-llm/best-local-coding-models): جانب النموذج، بما في ذلك Qwen3-Coder وDeepSeek وCodestral والتراخيص.',
           '[الموجّه النظامي مقابل موجّه المستخدم: ما الفرق؟](/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference): أساس تصميم الموجّهات لموجّه المراجعة النظامي.',
           '[llama.cpp مقابل Ollama مقابل vLLM](/ar/local-llms/llamacpp-vs-ollama-vs-vllm): مقارنة محركات الاستدلال؛ وvLLM مسار الترقية بعد Ollama للفرق ذات التزامن العالي.',
           '[مركز Power Local LLM](/ar/power-local-llm): مكتبة الأدلة الكاملة.',
@@ -3933,7 +3933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub Copilot을 로컬 LLM으로 대체하기](/ko/power-local-llm/replace-github-copilot-with-local-llm): 셀프 호스팅 AI 도구를 검토하는 팀을 위한 더 넓은 비용 대체 맥락.',
           '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코딩 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local): 파이프라인에서 도는 것과 편집기의 대화형 작업의 차이, 모델 아래의 하네스 계층.',
-          '[2026년 최고의 로컬 코딩 모델](/ko/power-local-llm/best-local-coding-models-2026): Qwen3-Coder, DeepSeek, Codestral, 라이선스를 포함한 모델 쪽 이야기.',
+          '[2026년 최고의 로컬 코딩 모델](/ko/power-local-llm/best-local-coding-models): Qwen3-Coder, DeepSeek, Codestral, 라이선스를 포함한 모델 쪽 이야기.',
           '[시스템 프롬프트 vs 사용자 프롬프트: 차이점](/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference): 리뷰용 시스템 프롬프트를 위한 프롬프트 설계 기초.',
           '[llama.cpp vs Ollama vs vLLM](/ko/local-llms/llamacpp-vs-ollama-vs-vllm): 추론 엔진 비교. 동시성이 높은 팀에게 vLLM은 Ollama 다음 단계입니다.',
           '[Power Local LLM 허브](/ko/power-local-llm): 전체 가이드 라이브러리.',

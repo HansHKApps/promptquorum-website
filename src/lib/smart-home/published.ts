@@ -21,7 +21,7 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'history-of-smart-home-technology',
   'smart-home-ecosystems-compared',
   'smart-home-protocols-explained',
-  'best-smart-home-devices-2026',
+  'best-smart-home-devices',
   'smart-home-for-beginners-where-to-start',
   'smart-home-privacy-risks',
   // Category 2 — Local-First Smart Home
@@ -60,8 +60,8 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Category 6 — 2027 Protocols & Regulation
   'matter-1-6-explained',
   'thread-14-wifi-7-routers-guide',
-  'eu-data-act-smart-home-2027',
-  'ikea-matter-ecosystem-guide-2027',
+  'eu-data-act-smart-home',
+  'ikea-matter-ecosystem-guide',
   // Category 7 — Advanced Local AI
   'local-small-language-models-smart-home',
   'radar-presence-sensing-no-camera',
@@ -69,14 +69,14 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'sensor-fusion-smart-home',
   'home-digital-twin-explained',
   // Category 8 — Buyer's Guides
-  'best-local-security-cameras-2027',
-  'best-smart-locks-local-control-2027',
-  'best-smart-thermostats-local-ai-2027',
-  'best-zigbee-thread-dongles-2027',
-  'best-smart-home-hubs-2027',
+  'best-local-security-cameras',
+  'best-smart-locks-local-control',
+  'best-smart-thermostats-local-ai',
+  'best-zigbee-thread-dongles',
+  'best-smart-home-hubs',
   'home-assistant-green-successor',
   'nvidia-jetson-orin-nano-smart-home-review',
-  'best-energy-monitoring-smart-plugs-2027',
+  'best-energy-monitoring-smart-plugs',
 ])
 
 export const SMART_HOME_HUB_PUBLISHED = true

@@ -42,7 +42,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     internalLinks: [
       { ref: 'lm-studio-vs-jan-vs-gpt4all', reasoning: 'readers came from comparison, came here for OS-specific' },
       { ref: 'local-ai-app-with-built-in-rag', reasoning: 'natural next escalation' },
-      { ref: 'best-local-llm-apps-iphone-2026', reasoning: 'for readers who also want mobile' },
+      { ref: 'best-local-llm-apps-iphone', reasoning: 'for readers who also want mobile' },
     ],
     externalLinks: [
       { url: '/local-llms/best-laptops-local-llm', reasoning: 'hardware authority for OS-specific recommendations' },
@@ -86,7 +86,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Comprehensive RAG platform showdown. Test each system with identical 5,000-page corpus across 5 query types (factual lookup, multi-hop reasoning, summarization, citation accuracy, contradiction detection). Measure setup time, embedding model flexibility, chunk strategy options, retrieval latency, hallucination rate. Cover hidden costs: re-embedding when changing models, vector DB storage, GPU memory during indexing. Declare scenario-based winners. Include architecture diagram showing how each system handles documents. Address the "scaling cliff" where toy demos break. Strong technical opinion required — these readers know RAG and want depth. End with a "which to pick" decision tree.',
     internalLinks: [
       { ref: 'local-rag-on-your-pdfs-step-by-step', reasoning: 'practical follow-up' },
-      { ref: 'best-embedding-models-local-rag-2026', reasoning: 'deeper technical layer' },
+      { ref: 'best-embedding-models-local-rag', reasoning: 'deeper technical layer' },
       { ref: 'chat-with-1000-pdfs-locally', reasoning: 'scaling next step' },
       { ref: 'local-ai-app-with-built-in-rag', reasoning: 'for readers who realize they want simpler' },
     ],
@@ -135,7 +135,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Tutorial-style decision page that\'s also actionable. Walk through the fastest path to a working personal RAG system. Specific stack: Ollama + Llama 3.1 8B + AnythingLLM + nomic-embed-text. Hardware target: 16GB RAM laptop (covers the largest user segment). Include screenshots of every step. Cover what to do when things go wrong (model download fails, embeddings hang, retrieval returns garbage). End with troubleshooting FAQ. Position as "the article you wish you had when starting." Each step has a time estimate. Total elapsed time visible throughout. Final section shows sample queries and expected answers.',
     internalLinks: [
       { ref: 'anythingllm-vs-privategpt-vs-openwebui-rag', reasoning: 'for readers who want to evaluate alternatives' },
-      { ref: 'best-embedding-models-local-rag-2026', reasoning: 'for readers wanting better retrieval' },
+      { ref: 'best-embedding-models-local-rag', reasoning: 'for readers wanting better retrieval' },
       { ref: 'local-ai-app-with-built-in-rag', reasoning: 'for readers who realize they want even simpler' },
     ],
     externalLinks: [
@@ -163,7 +163,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Users follow along on phone while working on desktop. Each step on its own card with screenshot. Time estimates prominent.',
   },
 
-  'best-embedding-models-local-rag-2026': {
+  'best-embedding-models-local-rag': {
     title: 'Best Embedding Models for Local RAG in 2026 (Tested on Real Documents)',
     meta: 'Nomic, BGE, GTE, Mixedbread tested on legal contracts, research papers, code. One model dominates retrieval accuracy. Full benchmarks.',
     articleType: 'Comparison (technical, multi-model benchmark)',
@@ -214,7 +214,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Decision page for power users with large personal document collections. Address the "scaling cliff" where toy RAG demos break: chunking strategy at scale, hierarchical retrieval, metadata filtering, reranking, hybrid search (BM25 + vector). Compare scaling approaches in AnythingLLM, LlamaIndex local mode, custom Ollama+ChromaDB setups. Include real benchmarks at 100, 1000, 10000 documents. Cover storage requirements, indexing time, query latency degradation. Show specific architectures with diagrams. Position as the article power users bookmark. Lead with the architecture decision tree, then dive into each option.',
     internalLinks: [
       { ref: 'anythingllm-vs-privategpt-vs-openwebui-rag', reasoning: 'base context' },
-      { ref: 'best-embedding-models-local-rag-2026', reasoning: 'scaling embedding choice' },
+      { ref: 'best-embedding-models-local-rag', reasoning: 'scaling embedding choice' },
       { ref: 'local-rag-for-private-business-data', reasoning: 'natural escalation to enterprise' },
     ],
     externalLinks: [{ url: '/local-llms/local-llm-hardware-guide', reasoning: 'hardware sizing for scale' }],
@@ -302,7 +302,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Coding harness comparison. Test all three with the same local model (Qwen3-Coder 30B) on identical task: refactor a Next.js page to use server components, fix 3 bugs, add tests. Score on: context window usage, tool call reliability, multi-file edit accuracy, undo/rollback, IDE integration, agentic loop quality. Each harness has different strengths — Continue.dev for autocomplete-heavy workflows, Cline for autonomous agents, Aider for terminal-driven development. Declare winners per workflow. Comparison table in first 25%. Include screenshot of each harness in action. Show actual diffs from the test task.',
     internalLinks: [
       { ref: 'replace-github-copilot-with-local-llm', reasoning: 'broader replacement context' },
-      { ref: 'best-local-coding-models-2026', reasoning: 'model side of the equation' },
+      { ref: 'best-local-coding-models', reasoning: 'model side of the equation' },
       { ref: 'local-ai-agents-with-mcp', reasoning: 'for users who want extended tool calling' },
       { ref: 'best-local-models-tool-calling', reasoning: 'adjacent technical depth' },
     ],
@@ -336,7 +336,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     mobileAngle: 'Less mobile-critical (devs use dual monitors) but mobile-first formatting still applied.',
   },
 
-  'best-local-coding-models-2026': {
+  'best-local-coding-models': {
     title: 'Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral',
     meta: '6 coding models benchmarked on Python, TypeScript, Rust. One model crushes all three. Real HumanEval+ scores and actual project tests.',
     articleType: 'Comparison (multi-model benchmark)',
@@ -672,7 +672,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
 
   // ─── CATEGORY 6 — Mobile & Edge LLMs ─────────────────────────────────────
 
-  'best-local-llm-apps-iphone-2026': {
+  'best-local-llm-apps-iphone': {
     title: 'Best Local LLM Apps for iPhone in 2026 (Run AI Without WiFi)',
     meta: '5 iPhone apps that run real LLMs on-device. Tested on iPhone 16 Pro and 17 Pro. Speed, privacy, model selection compared. Plus 3 paid picks.',
     articleType: 'Comparison + decision (mobile-native)',
@@ -681,7 +681,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Mobile-native decision page. Test 5 iPhone apps (PocketPal AI, Private LLM, MLC Chat, LLM Farm, Apple Intelligence local mode) on iPhone 16 Pro and iPhone 17 Pro. Score: tokens/second on Apple Silicon, model library, RAM management, privacy posture (telemetry yes/no), iOS integration (Shortcuts, Siri). Cover Apple Neural Engine utilization. List which models actually run smoothly per device tier. Reference Apple Silicon facts (A18/A19 in iPhone 16/17 series). Pure mobile-first formatting — readers ARE on iPhone reading this. Strong FAQ on battery drain, thermal throttling, App Store availability, sideloading. Sources: Apple Neural Engine documentation, App Store listings for each tested app, MLC LLM iOS benchmarks.',
     internalLinks: [
-      { ref: 'best-local-llm-apps-android-2026', reasoning: 'sister article for Android readers' },
+      { ref: 'best-local-llm-apps-android', reasoning: 'sister article for Android readers' },
       { ref: 'run-ai-on-tablet-ipad-android', reasoning: 'adjacent platform for tablet readers' },
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model side of the equation' },
     ],
@@ -716,7 +716,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'This article IS mobile content. Readers are on iPhone reading it. Pure mobile-first throughout. Lead with the "if you have iPhone 14 or newer, install X" answer in the LAB.',
   },
 
-  'best-local-llm-apps-android-2026': {
+  'best-local-llm-apps-android': {
     title: 'Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones',
     meta: 'Pixel 9 Pro, Galaxy S25 Ultra, OnePlus 13 tested. 6 apps that run LLMs offline on Android. Different winners for stock vs power users.',
     articleType: 'Comparison + decision (mobile-native)',
@@ -725,7 +725,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Mobile-native Android version. Test 6 Android apps (MLC Chat, Maid, Layla, Ollama Android via Termux, Private AI, PocketPal AI) on flagship Android devices. Cover Snapdragon Hexagon NPU vs MediaTek APU vs Tensor G5 for inference. Address Android fragmentation (storage, RAM allocation, background limits). Score apps on: model library, NPU utilization, UI quality, integration with Android share sheet, offline reliability. Position differently from iPhone article — Android users care more about customization and Termux/sideload paths. Pure mobile-first format. Strong on real device benchmarks across all three major chipset families. Sources: Snapdragon 8 Gen 4 NPU documentation, MediaTek Dimensity 9400 APU specs, Tensor G5 specs (Pixel 9 series), each app\'s GitHub repo or Play Store listing.',
     internalLinks: [
-      { ref: 'best-local-llm-apps-iphone-2026', reasoning: 'sister article for iPhone readers' },
+      { ref: 'best-local-llm-apps-iphone', reasoning: 'sister article for iPhone readers' },
       { ref: 'run-ai-on-tablet-ipad-android', reasoning: 'adjacent platform for tablet readers' },
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model side of the equation' },
     ],
@@ -770,8 +770,8 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Tablet-specific decision page bridging mobile and desktop. Test local AI on 4 tablets (iPad Pro M4 with 16GB RAM, Galaxy Tab S10 Ultra, OnePlus Pad 2, Pixel Tablet). Cover: which model sizes actually fit, multitasking impact, keyboard/cursor app compatibility, accessory ecosystems. Highlight iPad Pro\'s unique advantage (16GB RAM with M4 = real LLM workstation). Address use cases: writing on the couch, RAG for students, offline travel companion. Reference Apple Silicon details (M4 still in iPad as of May 2026; M5 expected mid-2026). Touch-friendly tables. Sources: Apple M4 unified memory documentation, Galaxy Tab S10 Ultra specs, OnePlus Pad 2 specs, Pixel Tablet specs.',
     internalLinks: [
-      { ref: 'best-local-llm-apps-iphone-2026', reasoning: 'adjacent iOS platform' },
-      { ref: 'best-local-llm-apps-android-2026', reasoning: 'adjacent Android platform' },
+      { ref: 'best-local-llm-apps-iphone', reasoning: 'adjacent iOS platform' },
+      { ref: 'best-local-llm-apps-android', reasoning: 'adjacent Android platform' },
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model layer for tablets' },
       { ref: 'voice-assistant-local-mobile-offline', reasoning: 'workflow extension on tablet' },
     ],
@@ -814,8 +814,8 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Model decision page for mobile constraints. Benchmark 6 small models (Phi-4 Mini 3.8B, Gemma 3 1B/4B, SmolLM 2 1.7B, Qwen 2.5 1.5B, Llama 3.2 3B) on identical mobile hardware. Measure: tokens/second, memory footprint, quality on mobile-typical tasks (chat, summarize, translate, draft). Include quantization recommendations (Q4_K_M usually best for mobile). Acknowledge the speed-quality tradeoff. Show clear winners per phone tier (flagship vs mid-range vs budget). This is the model companion article to the iPhone and Android app articles. Sources: Phi-4 Mini Microsoft technical report, Gemma 3 Google DeepMind report, SmolLM 2 HuggingFace model card, Qwen 2.5 Alibaba report.',
     internalLinks: [
-      { ref: 'best-local-llm-apps-iphone-2026', reasoning: 'model + app pairing for iPhone' },
-      { ref: 'best-local-llm-apps-android-2026', reasoning: 'model + app pairing for Android' },
+      { ref: 'best-local-llm-apps-iphone', reasoning: 'model + app pairing for iPhone' },
+      { ref: 'best-local-llm-apps-android', reasoning: 'model + app pairing for Android' },
       { ref: 'voice-assistant-local-mobile-offline', reasoning: 'niche application of mobile models' },
     ],
     externalLinks: [
@@ -852,7 +852,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
 
   // ─── CATEGORY 7 — Productivity & Knowledge Tools ────────────────────────────
 
-  'local-llm-with-obsidian-2026': {
+  'local-llm-with-obsidian': {
     title: 'Obsidian + Local LLM: 5 Plugins That Turn Your Vault Into a Second Brain',
     meta: 'Smart Connections, Copilot, Text Generator, Local GPT, BMO Chatbot. 5 Obsidian plugins tested with Ollama. Best combo revealed.',
     articleType: 'List + decision (plugin-driven)',
@@ -862,7 +862,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Decision page for Obsidian power users. Test 5 plugins (Smart Connections, Copilot for Obsidian, Text Generator, Local GPT, BMO Chatbot) all configured to use local Ollama backend. Score: vault search quality, semantic linking, generation speed, prompt customization, mobile sync compatibility. Show how to combine 2–3 plugins for a complete "second brain" workflow. Include sample workflows: daily note summarization, MOC generation, contextual writing assistance. High-intent niche traffic — Obsidian users are loyal and search heavily. Reference vault sizes (target: works with 5,000+ note vaults). Mobile angle: Obsidian users sync between desktop and mobile. Address the "Obsidian Sync vs git vs iCloud" tradeoff for plugin compatibility. Smart Connections embeddings need to sync OR be regenerated per device — flag explicitly.',
     internalLinks: [
       { ref: 'local-llm-with-logseq-and-joplin', reasoning: 'adjacent open-source alternative for readers who prefer Logseq or Joplin' },
-      { ref: 'local-llm-personal-knowledge-base-2026', reasoning: 'broader PKB architecture that Obsidian feeds into' },
+      { ref: 'local-llm-personal-knowledge-base', reasoning: 'broader PKB architecture that Obsidian feeds into' },
       { ref: 'local-rag-on-your-pdfs-step-by-step', reasoning: 'RAG layer that powers semantic plugins like Smart Connections' },
       { ref: 'local-llm-screenwriting-and-novel-drafting', reasoning: 'Obsidian as drafting layer for long-form writing' },
     ],
@@ -906,8 +906,8 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Companion decision page to the Obsidian article covering open-source alternatives. Test Logseq with available AI plugins (logseq-copilot, GPT plugin variants) and Joplin with Ollama integrations (jarvis-plugin, AI assistant plugin). Score: privacy posture, AI feature depth, sync reliability (without cloud), mobile experience. Position as "the privacy alternative to Notion AI" — Notion sends data to OpenAI, these don\'t. Include migration guide from cloud notes (Notion export → Logseq). Strong EU/Germany angle on data sovereignty — both Logseq and Joplin are GDPR-friendlier than Notion by default architecture. Mobile: both Logseq and Joplin have mobile apps but neither has plugin support on mobile (as of 2026). Flag this gap explicitly — readers need to know they get full AI on desktop, manual workflows on mobile.',
     internalLinks: [
-      { ref: 'local-llm-with-obsidian-2026', reasoning: 'sister article — Obsidian is the power-user alternative these readers are choosing against' },
-      { ref: 'local-llm-personal-knowledge-base-2026', reasoning: 'broader PKB architecture that Logseq/Joplin feeds into' },
+      { ref: 'local-llm-with-obsidian', reasoning: 'sister article — Obsidian is the power-user alternative these readers are choosing against' },
+      { ref: 'local-llm-personal-knowledge-base', reasoning: 'broader PKB architecture that Logseq/Joplin feeds into' },
       { ref: 'replace-grammarly-notion-ai-with-local', reasoning: 'adjacent SaaS replacement — Notion AI specifically' },
       { ref: 'replace-zapier-with-local-ai-agents', reasoning: 'adjacent workflow replacement for productivity stack' },
     ],
@@ -940,7 +940,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Note-taking is mobile-heavy. Both Logseq and Joplin have mobile apps but neither supports plugins on mobile (as of 2026). Flag this gap explicitly — full AI on desktop, manual workflows on mobile.',
   },
 
-  'local-llm-personal-knowledge-base-2026': {
+  'local-llm-personal-knowledge-base': {
     title: 'Build a Personal Knowledge Base With Local AI: 2026 Stack Guide',
     meta: 'Notes + bookmarks + emails + documents = your local AI knowledge base. Architecture and tools that scale to 10,000+ items.',
     articleType: 'Tutorial + architecture decision',
@@ -949,7 +949,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Architecture-focused decision page. Cover the full personal knowledge base stack: capture (web clipper, email forwarder), storage (markdown vault), embeddings (local), retrieval (RAG), interface (chat or search). Compare 3 architectures: Obsidian-centric, AnythingLLM-centric, custom Python+ChromaDB. Address scaling: 1000 → 10000 → 100000 items. Cover backup, version control, multi-device sync. Reference Obsidian, Logseq/Joplin, and RAG articles for component depth — don\'t duplicate. This is a "blueprint" article — readers will follow it as a build guide. Hardware floor: 16 GB RAM laptop minimum; 32 GB recommended past 10,000 items. Mobile angle: capture-on-mobile is critical (most KB items get captured on phone, queried on desktop). Address the iOS Shortcuts → Obsidian / Working Copy / a-Shell capture paths.',
     internalLinks: [
-      { ref: 'local-llm-with-obsidian-2026', reasoning: 'Obsidian-centric architecture deep-dive' },
+      { ref: 'local-llm-with-obsidian', reasoning: 'Obsidian-centric architecture deep-dive' },
       { ref: 'local-llm-with-logseq-and-joplin', reasoning: 'alternative storage layers for the PKB' },
       { ref: 'chat-with-1000-pdfs-locally', reasoning: 'scaling the RAG layer specifically past 1000 items' },
       { ref: 'local-rag-on-your-pdfs-step-by-step', reasoning: 'RAG implementation for the retrieval layer' },
@@ -992,8 +992,8 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Forward-looking decision page on mobile voice AI. Stack: Whisper.cpp (mobile builds) + on-device LLM (Phi-4 Mini, Gemma 3) + local TTS (Piper or system TTS). Setup guides for iPhone (LLM Farm + Whisper Transcription) and Android (Layla + Whisper Android). Measure: speech-to-response latency, accuracy in noisy environments, battery drain over 1 hour. Address privacy guarantees (truly offline vs "cloud-assisted"). Include Shortcuts/Tasker integrations for hands-free use. Position as "Siri replacement that respects your privacy." Latency numbers prominent — speech-to-first-token under 2 seconds is the threshold for "feels usable." Sources: Whisper.cpp GitHub + mobile build docs, Piper TTS GitHub, iOS LLM Farm GitHub, Android Layla documentation.',
     internalLinks: [
-      { ref: 'best-local-llm-apps-iphone-2026', reasoning: 'base layer app for iOS pipeline' },
-      { ref: 'best-local-llm-apps-android-2026', reasoning: 'base layer app for Android pipeline' },
+      { ref: 'best-local-llm-apps-iphone', reasoning: 'base layer app for iOS pipeline' },
+      { ref: 'best-local-llm-apps-android', reasoning: 'base layer app for Android pipeline' },
       { ref: 'mobile-llm-models-phi4-gemma-smollm', reasoning: 'model layer for the voice stack' },
     ],
     externalLinks: [

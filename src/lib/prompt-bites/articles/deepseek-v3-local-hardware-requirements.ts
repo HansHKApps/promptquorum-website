@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'Users trying to run DeepSeek-V3 locally',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'Nutzer, die DeepSeek-V3 lokal ausführen möchten',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -436,7 +436,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs voulant faire tourner DeepSeek-V3 localement',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'DeepSeek V3をローカル実行しようとするユーザー',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -856,7 +856,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: '尝试在本地运行DeepSeek V3的用户',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1021,7 +1021,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[DeepSeek vs Qwen本地对比2026](/zh/power-local-llm/deepseek-vs-qwen-local-comparison-2026) — 本地运行DeepSeek v3与Qwen3的硬件需求与性能对比。',
+          '[DeepSeek vs Qwen本地对比2026](/zh/power-local-llm/deepseek-vs-qwen-local-comparison) — 本地运行DeepSeek v3与Qwen3的硬件需求与性能对比。',
         ],
       },
     },
@@ -1073,7 +1073,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'Usuários tentando rodar o DeepSeek-V3 localmente',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios que intentan ejecutar DeepSeek-V3 en local',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1493,7 +1493,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'المستخدمون الذين يحاولون تشغيل DeepSeek-V3 محلياً',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-05-19',
     educationalLevel: 'Intermediate',
     audience: 'DeepSeek V3를 로컬에서 실행하려는 사용자',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['vram-for-70b-model', 'best-moe-models-local-coding'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[로컬 LLM을 위한 VRAM 요구사항: 70B 모델 가이드](/ko/prompt-bites/vram-for-70b-model)',
           '[로컬 코딩용 최고의 MoE 모델](/ko/prompt-bites/best-moe-models-local-coding)',
-          '[DeepSeek vs Qwen 로컬 비교 2026](/ko/power-local-llm/deepseek-vs-qwen-local-comparison-2026)',
+          '[DeepSeek vs Qwen 로컬 비교 2026](/ko/power-local-llm/deepseek-vs-qwen-local-comparison)',
         ],
       },
     },

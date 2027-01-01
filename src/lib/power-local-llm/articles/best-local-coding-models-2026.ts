@@ -854,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-07',
       dateModified: '2026-12-11',
       inLanguage: 'de',
-      url: 'https://www.promptquorum.com/de/power-local-llm/best-local-coding-models-2026',
+      url: 'https://www.promptquorum.com/de/power-local-llm/best-local-coding-models',
       keywords: 'beste lokale Coding-Modelle 2026, qwen3-coder vs deepseek, codestral vs qwen, lokale LLM zum Programmieren, Open-Source Coding-Modell, lokale LLM HumanEval',
       about: [
         { '@type': 'Thing', name: 'Qwen3-Coder' },
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-07',
       dateModified: '2026-12-11',
       inLanguage: 'fr',
-      url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-coding-models-2026',
+      url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-coding-models',
       keywords: 'meilleur modèle de codage local 2026, qwen3-coder vs deepseek, codestral vs qwen, llm local pour codage, modèle de codage open source, llm local humaneval',
       about: [
         { '@type': 'Thing', name: 'Qwen3-Coder' },
@@ -2988,7 +2988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-07',
       dateModified: '2026-12-11',
       inLanguage: 'es',
-      url: 'https://www.promptquorum.com/es/power-local-llm/best-local-coding-models-2026',
+      url: 'https://www.promptquorum.com/es/power-local-llm/best-local-coding-models',
       keywords: 'mejor modelo de código local 2026, qwen3-coder vs deepseek, codestral vs qwen, llm local para programar, modelo de código open source, llm local humaneval',
       about: [
         { '@type': 'Thing', name: 'Qwen3-Coder' },
@@ -3638,7 +3638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-07',
       dateModified: '2026-12-11',
       inLanguage: 'pt-BR',
-      url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-coding-models-2026',
+      url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-coding-models',
       keywords: 'melhor modelo de código local 2026, qwen3-coder vs deepseek, codestral vs qwen, llm local para programar, modelo de código open source, llm local humaneval',
       about: [
         { '@type': 'Thing', name: 'Qwen3-Coder' },
@@ -4258,7 +4258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-07',
       dateModified: '2026-12-11',
       inLanguage: 'ar',
-      url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-coding-models-2026',
+      url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-coding-models',
       keywords: 'أفضل نموذج برمجة محلي 2026, مقارنة Qwen3-Coder وDeepSeek, مقارنة Codestral وQwen, نموذج لغوي محلي للبرمجة, نموذج برمجة مفتوح المصدر, نموذج لغوي محلي HumanEval',
       about: [
         { '@type': 'Thing', name: 'Qwen3-Coder' },
@@ -4908,7 +4908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       datePublished: '2026-05-07',
       dateModified: '2026-12-11',
       inLanguage: 'ko',
-      url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-coding-models-2026',
+      url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-coding-models',
       keywords: '로컬 코딩 모델 2026, qwen3-coder vs deepseek 비교, codestral vs qwen, 로컬 llm 코딩, 오픈소스 코딩 모델, llm 로컬 humaneval',
       about: [
         { '@type': 'Thing', name: 'Qwen3-Coder' },
@@ -5036,7 +5036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '@type': 'ListItem',
             position: 3,
             name: '2026년 최고의 로컬 코딩 모델',
-            item: '[www.promptquorum.com/ko/power-local-llm/best-local-coding-models-2026](https://www.promptquorum.com/ko/power-local-llm/best-local-coding-models-2026)',
+            item: '[www.promptquorum.com/ko/power-local-llm/best-local-coding-models](https://www.promptquorum.com/ko/power-local-llm/best-local-coding-models)',
           },
         ],
       },

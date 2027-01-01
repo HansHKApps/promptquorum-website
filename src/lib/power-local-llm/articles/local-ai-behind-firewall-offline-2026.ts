@@ -305,7 +305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Local RAG for Private Business Data](/power-local-llm/local-rag-for-private-business-data) — Full RAG pipeline setup with open-source tools',
-          '[Best NAS Storage for Local AI Models 2026](/power-local-llm/best-nas-storage-local-ai-models-2026) — NAS hardware comparison for model libraries',
+          '[Best NAS Storage for Local AI Models 2026](/power-local-llm/best-nas-storage-local-ai-models) — NAS hardware comparison for model libraries',
           '[Qwen Local Deployment Guide 2026](/local-llms/qwen-local-deployment-guide) — Hardware tiers for all Qwen3 variants',
           '[WeChat Bot with Local LLM: Personal Assistant 2026](/power-local-llm/wechat-bot-local-llm-personal-assistant) — build a private WeChat assistant with WeChatFerry + Ollama',
           '[On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm) — architecture for isolated server deployments',
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verwandte Artikel',
         items: [
           '[Lokales RAG für private Geschäftsdaten](/de/power-local-llm/local-rag-for-private-business-data)',
-          '[Bestes NAS für lokale KI-Modelle 2026](/de/power-local-llm/best-nas-storage-local-ai-models-2026)',
+          '[Bestes NAS für lokale KI-Modelle 2026](/de/power-local-llm/best-nas-storage-local-ai-models)',
           '[Qwen Lokal-Deployment-Guide 2026](/de/local-llms/qwen-local-deployment-guide)',
           '[On-Prem- und Air-Gap-LLM](/de/local-llms/on-prem-air-gapped-local-llm)',
           '[Sicherer Offline-Workflow für lokale LLMs](/de/local-llms/secure-offline-local-llm-workflow)',
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures connexes',
         items: [
           '[RAG local pour données professionnelles privées](/fr/power-local-llm/local-rag-for-private-business-data)',
-          '[Meilleur NAS pour modèles IA locaux 2026](/fr/power-local-llm/best-nas-storage-local-ai-models-2026)',
+          '[Meilleur NAS pour modèles IA locaux 2026](/fr/power-local-llm/best-nas-storage-local-ai-models)',
           '[LLM local sur site et en air gap](/fr/local-llms/on-prem-air-gapped-local-llm)',
           '[Flux de travail hors ligne sécurisé](/fr/local-llms/secure-offline-local-llm-workflow)',
           '[Guide de déploiement local de Qwen 2026](/fr/local-llms/qwen-local-deployment-guide)',
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[プライベートビジネスデータ用ローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)',
-          '[ローカルAIモデル向けNAS 2026](/ja/power-local-llm/best-nas-storage-local-ai-models-2026)',
+          '[ローカルAIモデル向けNAS 2026](/ja/power-local-llm/best-nas-storage-local-ai-models)',
           '[オンプレ・エアギャップのローカルLLM](/ja/local-llms/on-prem-air-gapped-local-llm)',
           '[安全なオフラインLLMワークフロー](/ja/local-llms/secure-offline-local-llm-workflow)',
           '[Qwenローカル展開ガイド 2026](/ja/local-llms/qwen-local-deployment-guide)',
@@ -1458,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地RAG用于私人业务数据](/zh/power-local-llm/local-rag-for-private-business-data)',
-          '[本地AI模型最佳NAS存储 2026](/zh/power-local-llm/best-nas-storage-local-ai-models-2026)',
+          '[本地AI模型最佳NAS存储 2026](/zh/power-local-llm/best-nas-storage-local-ai-models)',
           '[Qwen本地部署指南 2026](/zh/local-llms/qwen-local-deployment-guide)',
           '[微信本地LLM集成2026](/zh/power-local-llm/wechat-local-llm-integration) — 将离线Ollama后端接入微信机器人：技术路线与合规注意事项。',
           '[本地部署与隔离网络LLM](/zh/local-llms/on-prem-air-gapped-local-llm)',
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[RAG local para datos empresariales privados](/es/power-local-llm/local-rag-for-private-business-data) — Configuración completa de un pipeline RAG con herramientas de código abierto',
-          '[Mejor almacenamiento NAS para modelos de IA local 2026](/es/power-local-llm/best-nas-storage-local-ai-models-2026) — Comparativa de hardware NAS para bibliotecas de modelos',
+          '[Mejor almacenamiento NAS para modelos de IA local 2026](/es/power-local-llm/best-nas-storage-local-ai-models) — Comparativa de hardware NAS para bibliotecas de modelos',
           '[Guía de despliegue local de Qwen 2026](/es/local-llms/qwen-local-deployment-guide) — Niveles de hardware para todas las variantes de Qwen3',
           '[LLM local en instalaciones propias y air-gapped](/es/local-llms/on-prem-air-gapped-local-llm)',
           '[Flujo de trabajo offline seguro](/es/local-llms/secure-offline-local-llm-workflow)',
@@ -2032,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 자료',
         items: [
           '[비공개 비즈니스 데이터를 위한 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data) — 오픈소스 도구로 구성하는 완전한 RAG 파이프라인',
-          '[2026 로컬 AI 모델을 위한 최적 NAS 스토리지](/ko/power-local-llm/best-nas-storage-local-ai-models-2026) — 모델 라이브러리를 위한 NAS 하드웨어 비교',
+          '[2026 로컬 AI 모델을 위한 최적 NAS 스토리지](/ko/power-local-llm/best-nas-storage-local-ai-models) — 모델 라이브러리를 위한 NAS 하드웨어 비교',
           '[2026 Qwen 로컬 배포 가이드](/ko/local-llms/qwen-local-deployment-guide) — 모든 Qwen3 변형에 대한 하드웨어 등급 안내',
           '[온프레미스·에어갭 로컬 LLM](/ko/local-llms/on-prem-air-gapped-local-llm)',
           '[안전한 오프라인 로컬 LLM 워크플로](/ko/local-llms/secure-offline-local-llm-workflow)',
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[RAG local para dados empresariais privados](/pt/power-local-llm/local-rag-for-private-business-data) — Configuração completa de um pipeline RAG com ferramentas de código aberto',
-          '[Melhor armazenamento NAS para modelos de IA local 2026](/pt/power-local-llm/best-nas-storage-local-ai-models-2026) — Comparativo de hardware NAS para bibliotecas de modelos',
+          '[Melhor armazenamento NAS para modelos de IA local 2026](/pt/power-local-llm/best-nas-storage-local-ai-models) — Comparativo de hardware NAS para bibliotecas de modelos',
           '[Guia de implantação local do Qwen 2026](/pt/local-llms/qwen-local-deployment-guide) — Níveis de hardware para todas as variantes do Qwen3',
           '[LLM local on-premise e air-gapped](/pt/local-llms/on-prem-air-gapped-local-llm)',
           '[Fluxo de trabalho offline seguro](/pt/local-llms/secure-offline-local-llm-workflow)',
@@ -2630,7 +2630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[RAG المحلي للبيانات التجارية الخاصة](/ar/power-local-llm/local-rag-for-private-business-data) — إعداد خط أنابيب RAG كامل بأدوات مفتوحة المصدر',
-          '[أفضل تخزين NAS لنماذج الذكاء الاصطناعي المحلية 2026](/ar/power-local-llm/best-nas-storage-local-ai-models-2026) — مقارنة أجهزة NAS لمكتبات النماذج',
+          '[أفضل تخزين NAS لنماذج الذكاء الاصطناعي المحلية 2026](/ar/power-local-llm/best-nas-storage-local-ai-models) — مقارنة أجهزة NAS لمكتبات النماذج',
           '[دليل النشر المحلي لـ Qwen 2026](/ar/local-llms/qwen-local-deployment-guide) — مستويات الأجهزة لجميع أشكال Qwen3',
           '[نماذج LLM محلية معزولة داخل المؤسسة](/ar/local-llms/on-prem-air-gapped-local-llm)',
           '[سير عمل آمن دون اتصال](/ar/local-llms/secure-offline-local-llm-workflow)',
