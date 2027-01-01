@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install LunaTranslator",
         "content": "**Decide how you will handle an antivirus warning before you download.**",
         "items": [
-          "Not on the start page: the [download page](https://docs.lunatranslator.org/en/README.html) says that when the download is flagged, you can turn off real-time protection. It explains that hooking injects DLL files, which scanners often flag. We suggest keeping protection on and, only if you trust the file, excluding its folder.",
+          "The [download page](https://docs.lunatranslator.org/en/README.html) says that when the download is flagged, you can turn off real-time protection. It explains that hooking injects DLL files, which scanners often flag. We suggest keeping protection on and, only if you trust the file, excluding its folder.",
           "Updates install automatically by default, and the [updater](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py) sends your processor architecture and Windows build target to the project server.",
           "Network service: off unless you switch it on. When on, the [server code](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py) listens on all network interfaces, and we found no password check in it.",
           "Embedded translation: the [documentation](https://docs.lunatranslator.org/en/embedtranslate.html) warns that not all games support it and that it may crash a game.",
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vor der Installation von LunaTranslator",
         "content": "**Entscheiden Sie vor dem Download, wie Sie mit einer Virenwarnung umgehen.**",
         "items": [
-          "Nicht auf der Startseite: Laut [Download-Seite](https://docs.lunatranslator.org/en/README.html) kann man den Echtzeitschutz abschalten, wenn der Download gemeldet wird. Sie erklärt, dass beim Hooking DLL-Dateien eingeschleust werden, die Scanner oft melden. Wir raten, den Schutz eingeschaltet zu lassen und nur bei Vertrauen den Ordner auszunehmen.",
+          "Laut [Download-Seite](https://docs.lunatranslator.org/en/README.html) kann man den Echtzeitschutz abschalten, wenn der Download gemeldet wird. Sie erklärt, dass beim Hooking DLL-Dateien eingeschleust werden, die Scanner oft melden. Wir raten, den Schutz eingeschaltet zu lassen und nur bei Vertrauen den Ordner auszunehmen.",
           "Updates werden standardmäßig automatisch installiert; der [Updater](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py) sendet Prozessorarchitektur und Windows-Zielversion an den Projektserver.",
           "Netzwerkdienst: aus, solange Sie ihn nicht einschalten. Dann lauscht der [Servercode](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py) auf allen Netzwerkschnittstellen, und wir fanden darin keine Passwortprüfung.",
           "Eingebettete Übersetzung: Die [Dokumentation](https://docs.lunatranslator.org/en/embedtranslate.html) warnt, dass nicht alle Spiele sie unterstützen und ein Spiel abstürzen kann.",
@@ -934,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer LunaTranslator",
         "content": "**Décidez avant de télécharger comment réagir à une alerte antivirus.**",
         "items": [
-          "Absent de la page d’accueil : selon la [page de téléchargement](https://docs.lunatranslator.org/en/README.html), on peut couper la protection en temps réel si le fichier est signalé. Elle explique que les crochets injectent des DLL, souvent signalées. Nous conseillons de garder la protection active et, seulement si vous faites confiance au fichier, d’exclure son dossier.",
+          "Selon la [page de téléchargement](https://docs.lunatranslator.org/en/README.html), on peut couper la protection en temps réel si le fichier est signalé. Elle explique que les crochets injectent des DLL, souvent signalées. Nous conseillons de garder la protection active et, seulement si vous faites confiance au fichier, d’exclure son dossier.",
           "Les mises à jour s’installent automatiquement par défaut ; le [module de mise à jour](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py) envoie l’architecture du processeur et la version Windows visée au serveur du projet.",
           "Service réseau : désactivé tant que vous ne l’activez pas. Activé, le [code serveur](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py) écoute sur toutes les interfaces réseau, et nous n’y avons trouvé aucune vérification de mot de passe.",
           "Traduction intégrée au jeu : la [documentation](https://docs.lunatranslator.org/en/embedtranslate.html) prévient que tous les jeux ne la gèrent pas et qu’elle peut faire planter un jeu.",
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar LunaTranslator",
         "content": "**Decide antes de descargar cómo actuarás ante un aviso del antivirus.**",
         "items": [
-          "No está en la portada: según la [página de descarga](https://docs.lunatranslator.org/en/README.html), se puede apagar la protección en tiempo real si el archivo se marca. Explica que los ganchos inyectan archivos DLL, que los antivirus marcan a menudo. Aconsejamos mantener la protección y, solo si confías en el archivo, excluir su carpeta.",
+          "Según la [página de descarga](https://docs.lunatranslator.org/en/README.html), se puede apagar la protección en tiempo real si el archivo se marca. Explica que los ganchos inyectan archivos DLL, que los antivirus marcan a menudo. Aconsejamos mantener la protección y, solo si confías en el archivo, excluir su carpeta.",
           "Las actualizaciones se instalan solas por defecto; el [actualizador](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py) envía la arquitectura del procesador y la versión de Windows al servidor del proyecto.",
           "Servicio de red: apagado hasta que lo actives. Al activarlo, el [código del servidor](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py) escucha en todas las interfaces de red y no encontramos en él comprobación de contraseña.",
           "Traducción incrustada: la [documentación](https://docs.lunatranslator.org/en/embedtranslate.html) avisa de que no todos los juegos la admiten y puede hacer que un juego se cierre.",
@@ -1652,7 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o LunaTranslator",
         "content": "**Decida antes de baixar como vai lidar com um alerta do antivírus.**",
         "items": [
-          "Não está na página inicial: segundo a [página de download](https://docs.lunatranslator.org/en/README.html), dá para desligar a proteção em tempo real se o arquivo for marcado. Ela explica que os ganchos injetam arquivos DLL, muitas vezes marcados. Sugerimos manter a proteção e, só se você confiar no arquivo, excluir a pasta.",
+          "Segundo a [página de download](https://docs.lunatranslator.org/en/README.html), dá para desligar a proteção em tempo real se o arquivo for marcado. Ela explica que os ganchos injetam arquivos DLL, muitas vezes marcados. Sugerimos manter a proteção e, só se você confiar no arquivo, excluir a pasta.",
           "As atualizações são instaladas automaticamente por padrão; o [atualizador](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py) envia a arquitetura do processador e a versão do Windows ao servidor do projeto.",
           "Serviço de rede: desligado até você ativar. Ativado, o [código do servidor](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py) escuta em todas as interfaces de rede, e não encontramos nele verificação de senha.",
           "Tradução embutida: a [documentação](https://docs.lunatranslator.org/en/embedtranslate.html) avisa que nem todo jogo aceita e que ela pode travar o jogo.",
@@ -2011,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "LunaTranslatorを導入する前に",
         "content": "**ウイルス警告が出たときの対応を、ダウンロードの前に決めておきましょう。**",
         "items": [
-          "トップページには書かれていない点：[ダウンロードページ](https://docs.lunatranslator.org/ja/README.html)は、検出された場合にリアルタイム保護を切る手順を示します。フックはDLLを注入するため検出されやすいという説明です。当サイトは保護を有効のままにし、ファイルを信頼できる場合だけフォルダーを除外することを勧めます。",
+          "[ダウンロードページ](https://docs.lunatranslator.org/ja/README.html)は、検出された場合にリアルタイム保護を切る手順を示します。フックはDLLを注入するため検出されやすいという説明です。当サイトは保護を有効のままにし、ファイルを信頼できる場合だけフォルダーを除外することを勧めます。",
           "更新は初期設定で自動適用されます。[更新処理](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py)はCPUの種類とWindowsの対象版をプロジェクトのサーバーに送ります。",
           "ネットワークサービスは有効にしない限り停止しています。有効にすると[サーバーのコード](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py)は全ネットワークインターフェースで待ち受け、パスワード確認は見当たりませんでした。",
           "ゲーム内への埋め込み翻訳：[ドキュメント](https://docs.lunatranslator.org/ja/embedtranslate.html)は、非対応のゲームがあり、ゲームが落ちる場合があると注意しています。",
@@ -2370,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 LunaTranslator 之前",
         "content": "**下载前先想好遇到杀毒软件报警时怎么处理。**",
         "items": [
-          "首页没有写明的一点：[下载页](https://docs.lunatranslator.org/zh/README.html)说明文件被报毒时可以关闭实时保护，并解释 HOOK 需要向游戏注入 DLL，因而容易被查杀。我们建议保持防护开启，仅在信任该文件时为其文件夹添加排除项。",
+          "[下载页](https://docs.lunatranslator.org/zh/README.html)说明文件被报毒时可以关闭实时保护，并解释 HOOK 需要向游戏注入 DLL，因而容易被查杀。我们建议保持防护开启，仅在信任该文件时为其文件夹添加排除项。",
           "默认自动安装更新；[更新程序](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py)会把处理器架构和 Windows 目标版本发送给项目服务器。",
           "网络服务默认关闭。开启后，[服务端代码](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py)监听所有网络接口，我们在其中未发现密码校验。",
           "内嵌翻译：[文档](https://docs.lunatranslator.org/zh/embedtranslate.html)提醒并非所有游戏都支持，而且可能导致游戏崩溃。",
@@ -2729,7 +2729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت LunaTranslator",
         "content": "**قرّر قبل التنزيل كيف ستتعامل مع إنذار برنامج الحماية.**",
         "items": [
-          "ما لا تذكره الصفحة الأولى: تقول [صفحة التنزيل](https://docs.lunatranslator.org/en/README.html) إنه يمكن إيقاف الحماية الفورية إذا أُبلغ عن الملف، وتوضح أن الربط يحقن ملفات DLL فتثير برامج الفحص كثيرًا. ننصح بإبقاء الحماية مفعّلة، واستثناء المجلد فقط إن كنت تثق بالملف.",
+          "تقول [صفحة التنزيل](https://docs.lunatranslator.org/en/README.html) إنه يمكن إيقاف الحماية الفورية إذا أُبلغ عن الملف، وتوضح أن الربط يحقن ملفات DLL فتثير برامج الفحص كثيرًا. ننصح بإبقاء الحماية مفعّلة، واستثناء المجلد فقط إن كنت تثق بالملف.",
           "تُثبَّت التحديثات تلقائيًا افتراضيًا، ويرسل [برنامج التحديث](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py) معمارية المعالج وإصدار Windows المستهدف إلى خادم المشروع.",
           "خدمة الشبكة متوقفة ما لم تشغّلها. عند تشغيلها تستمع [شيفرة الخادم](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py) على جميع واجهات الشبكة، ولم نجد فيها تحققًا من كلمة مرور.",
           "الترجمة المدمجة في اللعبة: تحذّر [الوثائق](https://docs.lunatranslator.org/en/embedtranslate.html) من أن بعض الألعاب لا تدعمها وأنها قد تُعطّل اللعبة.",
@@ -3088,7 +3088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "LunaTranslator 설치 전 확인",
         "content": "**백신 경고가 떴을 때 어떻게 할지 내려받기 전에 정하십시오.**",
         "items": [
-          "첫 화면에 없는 점: [다운로드 페이지](https://docs.lunatranslator.org/ko/README.html)는 파일이 감지되면 실시간 보호를 끌 수 있다고 안내하며, 후킹이 DLL을 주입해 백신에 자주 걸린다고 설명합니다. 보호는 켜 두고, 파일을 신뢰할 때만 폴더를 예외로 두기를 권합니다.",
+          "[다운로드 페이지](https://docs.lunatranslator.org/ko/README.html)는 파일이 감지되면 실시간 보호를 끌 수 있다고 안내하며, 후킹이 DLL을 주입해 백신에 자주 걸린다고 설명합니다. 보호는 켜 두고, 파일을 신뢰할 때만 폴더를 예외로 두기를 권합니다.",
           "업데이트는 기본으로 자동 설치되며, [업데이트 코드](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/myutils/updater.py)는 CPU 구조와 Windows 대상 버전을 프로젝트 서버로 보냅니다.",
           "네트워크 서비스는 켜기 전까지 꺼져 있습니다. 켜면 [서버 코드](https://github.com/HIllya51/LunaTranslator/blob/main/src/LunaTranslator/network/server/tcpservice.py)가 모든 네트워크 인터페이스에서 대기하며, 비밀번호 확인은 찾지 못했습니다.",
           "게임 내 삽입 번역: [문서](https://docs.lunatranslator.org/ko/embedtranslate.html)는 지원하지 않는 게임이 있고 게임이 종료될 수 있다고 경고합니다.",

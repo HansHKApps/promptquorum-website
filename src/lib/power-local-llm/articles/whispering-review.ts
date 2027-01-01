@@ -2168,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Whisperingならハンズフリーで音声入力し、自分のローカルモデルで文章を整えられます。7.11.0のREADMEは、声で録音が始まるモードと、OllamaやLM StudioなどのOpenAI互換エンドポイントを紹介しています。**アプリは無料でAGPL-3.0ライセンス、macOS・Windows・Linux向けの配布があります。",
+    "leadAnswerBlock": "**Whisperingならハンズフリーで音声入力し、自分のローカルモデルで文章を整えられます。7.11.0のREADMEは、声で録音が始まるモードと、OllamaやLM StudioなどのOpenAI互換エンドポイントを紹介しています。** アプリは無料でAGPL-3.0ライセンス、macOS・Windows・Linux向けの配布があります。",
     "quickAnswerTop": {
       "ja": {
         "question": "Whisperingを試す価値は？",
@@ -2579,7 +2579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**用 Whispering 可以免提听写，并让你自己的本地模型整理文字：7.11.0 版 README 介绍了语音激活模式，以及任何兼容 OpenAI 的接口，例如 Ollama 或 LM Studio。**应用免费，采用 AGPL-3.0 许可证，提供 macOS、Windows 和 Linux 下载。",
+    "leadAnswerBlock": "**用 Whispering 可以免提听写，并让你自己的本地模型整理文字：7.11.0 版 README 介绍了语音激活模式，以及任何兼容 OpenAI 的接口，例如 Ollama 或 LM Studio。** 应用免费，采用 AGPL-3.0 许可证，提供 macOS、Windows 和 Linux 下载。",
     "quickAnswerTop": {
       "zh": {
         "question": "为什么值得试试 Whispering？",

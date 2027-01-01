@@ -5,8 +5,8 @@
 // GitHub API raycast/extensions (MIT, 7.9k stars not typed anywhere).
 // Scope of the review: the AI features, and which of them can use local models. Per the maker's Local Models page (a Raycast Pro feature): models installed through Ollama
 // work in Quick AI, AI Chat and AI Commands; "Conversations with local models stay on your machine and don't use AI credits"; the Extension AI API and Emoji Search still use Raycast AI;
-// server-side tools such as image generation still use a Raycast AI model (internet + credits). Everything else (Raycast AI models from OpenAI, Anthropic and others, dictation by ElevenLabs,
-// BYOK for Anthropic/Google/OpenAI via Raycast servers) is cloud per the maker -> hybrid. The Local Models page names no operating systems or hardware.
+// server-side tools such as image generation still use a Raycast AI model (internet + credits); Quick Fix always runs on Raycast AI. Everything else (Raycast AI models from OpenAI, Anthropic and others, dictation by ElevenLabs,
+// BYOK for Anthropic/Google/OpenAI via Raycast servers) is cloud per the maker -> hybrid. The manual's text version (ai/local-models.md, read 2027-01-01) lists Local Models for Mac and Windows; no minimum hardware stated.
 // Price (raycast.com/pricing, USD, read 2026-12-24): Free $0 (no AI); Pro $10/month or $96/year (500 credits, local models, MCP, dictation); Plus $20/$192; Max $50/$480.
 // Licence: proprietary app (no public app repository found); extensions are published in the MIT-licensed github.com/raycast/extensions.
 // HQ: terms of service name Raycast Technologies Ltd., "a private limited company registered in England and Wales", registered address Altrincham, Cheshire, UK, English law -> GB.
@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   categories: ['hotkey-menubar-assistants', 'personal-assistants'],
   interfaces: ['desktop'],
   locality: 'hybrid', // Raycast AI models run in the cloud per the maker; Local Models (Pro) use Ollama on the user's machine, so hybrid
-  platforms: ['mac', 'win', 'ios'], // Mac (macOS Tahoe, Apple Silicon per the home page), Windows 10+, iPhone; the Local Models page names no operating systems
+  platforms: ['mac', 'win', 'ios'], // Mac (macOS Tahoe, Apple Silicon per the home page), Windows 10+, iPhone; Local Models: Mac and Windows per manual.raycast.com/ai/local-models.md
   worksWith: ['Ollama', 'MCP', 'OpenRouter', 'Claude Code', 'Codex'],
   engine: 'external', // local models run in Ollama, which Raycast starts; no model engine of its own
   license: 'Proprietary (closed source)', // no public app repository found; extensions are MIT in github.com/raycast/extensions
@@ -62,7 +62,7 @@ export const app: ToolRecord = {
     version: '2.18',
     versionSourceUrl: 'https://www.raycast.com/changelog/macos',
   },
-  verdict: 'Best for Mac users who already work in Raycast and want Quick AI, AI Chat and AI Commands to use models from Ollama on their own machine; limited by the Pro subscription that local models also need, closed source, cloud-based dictation and server-side tools, and a manual page that names no operating systems or hardware, none of which PromptQuorum tested.',
+  verdict: 'Best for Mac users who already work in Raycast and want Quick AI, AI Chat and AI Commands to use models from Ollama on their own machine; limited by the Pro subscription that local models also need, closed source, cloud-based dictation and server-side tools, and Local Models listed for Mac and Windows only, none of which PromptQuorum tested.',
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-18', // macOS v2.18 changelog entry (December 18, 2026), read 2026-12-24
   lastUpstreamUpdateSource: 'https://www.raycast.com/changelog/macos',

@@ -177,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "The macOS build is unsigned, so macOS may block it on first launch. The release offers no Intel Mac installer. The address bolt.diy forwards to the GitHub repository."
+        "note": "The macOS build is unsigned, so macOS may block it on first launch. The release offers no Intel Mac installer. The address bolt.diy forwards to the GitHub repository. No separate privacy policy for the project was found."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "Der macOS-Build ist nicht signiert, daher kann macOS den ersten Start blockieren. Das Release bietet keinen Installer für Intel-Macs. Die Adresse bolt.diy leitet auf das GitHub-Repository weiter."
+        "note": "Der macOS-Build ist nicht signiert, daher kann macOS den ersten Start blockieren. Das Release bietet keinen Installer für Intel-Macs. Die Adresse bolt.diy leitet auf das GitHub-Repository weiter. Eine eigene Datenschutzerklärung des Projekts wurde nicht gefunden."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1000,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "La compilación de macOS no está firmada, por lo que macOS puede bloquearla en el primer arranque. La versión no ofrece instalador para Mac con Intel. La dirección bolt.diy redirige al repositorio de GitHub."
+        "note": "La compilación de macOS no está firmada, por lo que macOS puede bloquearla en el primer arranque. La versión no ofrece instalador para Mac con Intel. La dirección bolt.diy redirige al repositorio de GitHub. No se ha encontrado una política de privacidad propia del proyecto."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1408,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "La version macOS n’est pas signée : macOS peut la bloquer au premier lancement. La version publiée ne propose pas d’installateur pour Mac Intel. L’adresse bolt.diy renvoie au dépôt GitHub."
+        "note": "La version macOS n’est pas signée : macOS peut la bloquer au premier lancement. La version publiée ne propose pas d’installateur pour Mac Intel. L’adresse bolt.diy renvoie au dépôt GitHub. Aucune politique de confidentialité propre au projet n’a été trouvée."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "macOS版は未署名のため、初回起動時にmacOSがブロックすることがあります。このリリースにIntel Mac用インストーラーはありません。bolt.diyのアドレスはGitHubリポジトリに転送されます。"
+        "note": "macOS版は未署名のため、初回起動時にmacOSがブロックすることがあります。このリリースにIntel Mac用インストーラーはありません。bolt.diyのアドレスはGitHubリポジトリに転送されます。プロジェクト独自のプライバシーポリシーは見つかりませんでした。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2224,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "macOS 版本未签名，首次启动可能被系统拦截。该版本没有提供 Intel Mac 安装包。bolt.diy 网址会跳转到 GitHub 仓库。"
+        "note": "macOS 版本未签名，首次启动可能被系统拦截。该版本没有提供 Intel Mac 安装包。bolt.diy 网址会跳转到 GitHub 仓库。未找到该项目单独的隐私政策。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2632,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "A versão para macOS não é assinada, então o macOS pode bloqueá-la na primeira abertura. A versão não traz instalador para Mac com Intel. O endereço bolt.diy redireciona para o repositório no GitHub."
+        "note": "A versão para macOS não é assinada, então o macOS pode bloqueá-la na primeira abertura. A versão não traz instalador para Mac com Intel. O endereço bolt.diy redireciona para o repositório no GitHub. Não foi encontrada uma política de privacidade própria do projeto."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3040,7 +3040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "نسخة macOS غير موقّعة، لذا قد يمنع النظام تشغيلها أول مرة. ولا يتضمن الإصدار مثبّتًا لأجهزة Mac بمعالج Intel. يعيد العنوان bolt.diy التوجيه إلى مستودع GitHub."
+        "note": "نسخة macOS غير موقّعة، لذا قد يمنع النظام تشغيلها أول مرة. ولا يتضمن الإصدار مثبّتًا لأجهزة Mac بمعالج Intel. يعيد العنوان bolt.diy التوجيه إلى مستودع GitHub. ولم يُعثر على سياسة خصوصية خاصة بالمشروع."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3448,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "macOS 빌드는 서명되지 않아 첫 실행 때 macOS가 차단할 수 있습니다. 이 릴리스에는 Intel Mac용 설치 파일이 없습니다. bolt.diy 주소는 GitHub 저장소로 이동합니다."
+        "note": "macOS 빌드는 서명되지 않아 첫 실행 때 macOS가 차단할 수 있습니다. 이 릴리스에는 Intel Mac용 설치 파일이 없습니다. bolt.diy 주소는 GitHub 저장소로 이동합니다. 프로젝트의 별도 개인정보 처리방침은 찾지 못했습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",

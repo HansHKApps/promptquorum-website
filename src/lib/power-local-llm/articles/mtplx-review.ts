@@ -313,7 +313,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Web search in chat and publishing a converted model to Hugging Face send data out.",
           "The developer says logs are private by default from version 3.1.0.",
           "Codex 0.146 sends a web search tool by default, which MTPLX rejects with an error until you turn it off.",
-          "If you build a product on MTPLX, its [NOTICE file](https://github.com/youssofal/MTPLX/blob/main/NOTICE) asks you to show “Powered by MTPLX” inside the product."
+          "If you build a product on MTPLX, its [NOTICE file](https://github.com/youssofal/MTPLX/blob/main/NOTICE) asks you to show “Powered by MTPLX” inside the product.",
+          "No privacy policy was found on the website or in the repository on 18 December 2026."
         ]
       },
       "vsAlternatives": {
@@ -717,7 +718,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Websuche im Chat und das Veröffentlichen eines konvertierten Modells auf Hugging Face senden Daten nach außen.",
           "Laut Entwickler sind Protokolle ab Version 3.1.0 standardmäßig privat.",
           "Codex 0.146 sendet standardmäßig ein Websuche-Werkzeug, das MTPLX mit einem Fehler ablehnt, bis Sie es abschalten.",
-          "Wer ein Produkt auf MTPLX aufbaut, soll laut [NOTICE-Datei](https://github.com/youssofal/MTPLX/blob/main/NOTICE) im Produkt „Powered by MTPLX“ anzeigen."
+          "Wer ein Produkt auf MTPLX aufbaut, soll laut [NOTICE-Datei](https://github.com/youssofal/MTPLX/blob/main/NOTICE) im Produkt „Powered by MTPLX“ anzeigen.",
+          "Am 18. Dezember 2026 war weder auf der Website noch im Repository eine Datenschutzerklärung zu finden."
         ]
       },
       "vsAlternatives": {
@@ -1114,7 +1116,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La búsqueda web del chat y publicar un modelo convertido en Hugging Face envían datos fuera.",
           "El desarrollador dice que los registros son privados por defecto desde la versión 3.1.0.",
           "Codex 0.146 envía por defecto una herramienta de búsqueda web que MTPLX rechaza con un error hasta que la desactives.",
-          "Si creas un producto sobre MTPLX, su [archivo NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) pide mostrar «Powered by MTPLX» dentro del producto."
+          "Si creas un producto sobre MTPLX, su [archivo NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) pide mostrar «Powered by MTPLX» dentro del producto.",
+          "El 18 de diciembre de 2026 no se encontró política de privacidad en la web ni en el repositorio."
         ]
       },
       "vsAlternatives": {
@@ -1511,7 +1514,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La recherche web du chat et la publication d’un modèle converti sur Hugging Face envoient des données à l’extérieur.",
           "Selon le développeur, les journaux sont privés par défaut depuis la version 3.1.0.",
           "Codex 0.146 envoie par défaut un outil de recherche web, que MTPLX refuse avec une erreur tant qu’il reste activé.",
-          "Si vous bâtissez un produit sur MTPLX, son [fichier NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) demande d’afficher « Powered by MTPLX » dans le produit."
+          "Si vous bâtissez un produit sur MTPLX, son [fichier NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) demande d’afficher « Powered by MTPLX » dans le produit.",
+          "Le 18 décembre 2026, aucune politique de confidentialité n’a été trouvée sur le site ni dans le dépôt."
         ]
       },
       "vsAlternatives": {
@@ -1908,7 +1912,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "チャットのWeb検索と、変換モデルのHugging Faceへの公開はデータを外部に送ります。",
           "開発者によると、バージョン3.1.0からログは既定で非公開です。",
           "Codex 0.146は既定でWeb検索ツールを送るため、無効にするまでMTPLXはエラーを返します。",
-          "MTPLXを組み込んだ製品を作る場合、[NOTICEファイル](https://github.com/youssofal/MTPLX/blob/main/NOTICE)は製品内に「Powered by MTPLX」を表示するよう求めています。"
+          "MTPLXを組み込んだ製品を作る場合、[NOTICEファイル](https://github.com/youssofal/MTPLX/blob/main/NOTICE)は製品内に「Powered by MTPLX」を表示するよう求めています。",
+          "2026年12月18日時点で、公式サイトにもリポジトリにもプライバシーポリシーは見つかりませんでした。"
         ]
       },
       "vsAlternatives": {
@@ -2305,7 +2310,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "聊天中的联网搜索，以及将转换后的模型发布到Hugging Face，都会向外发送数据。",
           "开发者称，从3.1.0版起日志默认保密。",
           "Codex 0.146 默认发送网页搜索工具，在你关闭它之前，MTPLX 会返回错误。",
-          "如果你基于MTPLX开发产品，其[NOTICE文件](https://github.com/youssofal/MTPLX/blob/main/NOTICE)要求在产品内显示“Powered by MTPLX”。"
+          "如果你基于MTPLX开发产品，其[NOTICE文件](https://github.com/youssofal/MTPLX/blob/main/NOTICE)要求在产品内显示“Powered by MTPLX”。",
+          "截至2026年12月18日，官网和代码仓库中均未找到隐私政策。"
         ]
       },
       "vsAlternatives": {
@@ -2702,7 +2708,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A busca na web no chat e a publicação de um modelo convertido no Hugging Face enviam dados para fora.",
           "Segundo o desenvolvedor, os logs são privados por padrão desde a versão 3.1.0.",
           "O Codex 0.146 envia por padrão uma ferramenta de busca na web, que o MTPLX recusa com erro até você desativá-la.",
-          "Se você criar um produto sobre o MTPLX, o [arquivo NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) pede que “Powered by MTPLX” apareça dentro do produto."
+          "Se você criar um produto sobre o MTPLX, o [arquivo NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) pede que “Powered by MTPLX” apareça dentro do produto.",
+          "Em 18 de dezembro de 2026, nenhuma política de privacidade foi encontrada no site nem no repositório."
         ]
       },
       "vsAlternatives": {
@@ -3099,7 +3106,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "البحث في الويب داخل المحادثة ونشر نموذج محوّل على Hugging Face يرسلان بيانات إلى الخارج.",
           "يقول المطوّر إن السجلات خاصة افتراضيًا بدءًا من الإصدار 3.1.0.",
           "يرسل Codex 0.146 أداة بحث في الويب افتراضيًا، فيرفضها MTPLX برسالة خطأ إلى أن تعطّلها.",
-          "إذا بنيت منتجًا على MTPLX فإن [ملف NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) يطلب إظهار \"Powered by MTPLX\" داخل المنتج."
+          "إذا بنيت منتجًا على MTPLX فإن [ملف NOTICE](https://github.com/youssofal/MTPLX/blob/main/NOTICE) يطلب إظهار \"Powered by MTPLX\" داخل المنتج.",
+          "لم نعثر في 18 ديسمبر 2026 على سياسة خصوصية في الموقع أو المستودع."
         ]
       },
       "vsAlternatives": {
@@ -3496,7 +3504,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "채팅의 웹 검색과 변환한 모델을 Hugging Face에 게시하는 기능은 데이터를 외부로 보냅니다.",
           "개발자에 따르면 3.1.0 버전부터 로그는 기본적으로 비공개입니다.",
           "Codex 0.146은 기본적으로 웹 검색 도구를 보내며, 끄기 전까지 MTPLX는 오류를 반환합니다.",
-          "MTPLX를 기반으로 제품을 만들면 [NOTICE 파일](https://github.com/youssofal/MTPLX/blob/main/NOTICE)에 따라 제품 안에 \"Powered by MTPLX\"를 표시해야 합니다."
+          "MTPLX를 기반으로 제품을 만들면 [NOTICE 파일](https://github.com/youssofal/MTPLX/blob/main/NOTICE)에 따라 제품 안에 \"Powered by MTPLX\"를 표시해야 합니다.",
+          "2026년 12월 18일 기준으로 웹사이트와 저장소에서 개인정보 처리방침을 찾지 못했습니다."
         ]
       },
       "vsAlternatives": {

@@ -445,7 +445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Sendet open-wispr meine Stimme in die Cloud?",
-        "answer": "Laut Hersteller nicht. Die README sagt, alles laufe auf dem Gerät und weder Audio noch Text verließen den Rechner, und die FAQ der Website nennt keine Netzwerkanfragen während der Transkription. Die README nennt zwei Ausnahmen: den Download des Whisper-Modells beim ersten Start und das Modell zur Spracherkennung von Sprechpausen, falls Sie es aktivieren.",
+        "answer": "Laut Hersteller nicht. Die README sagt, alles laufe auf dem Gerät und weder Audio noch Text verließen den Rechner, und die FAQ der Website nennt keine Netzwerkanfragen während der Transkription. Die README nennt zwei Ausnahmen: den Download des Whisper-Modells beim ersten Start und das Modell zur Sprachaktivitätserkennung, falls Sie es aktivieren.",
         "bullets": [
           "Kein Konto und kein Abo: kostenlos und unter MIT-Lizenz, laut Repository und Website.",
           "Nur Mac: macOS 13 oder neuer auf Apple Silicon, laut Website.",

@@ -253,7 +253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Recognition happens on your computer.** The tool reads your input and writes the output; the security page shows a Docker run with no network and no access to your files.",
           "Some optional OCR plugins download model files on first use. Plugins are Python code, so only install ones you trust.",
-          "**A second local engine:** since 17.14.0 you can choose `--ocr-engine rapidocr`, which runs PP-OCR models on the CPU; the project says it often reads numbers and short table cells better than Tesseract."
+          "**A second local engine:** since 17.14.0 you can choose `--ocr-engine rapidocr`, which runs PP-OCR models on the CPU; the project says it often reads numbers and short table cells better than Tesseract.",
+          "We found no privacy policy page for the project."
         ]
       },
       "usage": {
@@ -704,7 +705,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Die Erkennung findet auf Ihrem Rechner statt.** Das Werkzeug liest die Eingabe und schreibt die Ausgabe; die Sicherheitsseite zeigt einen Docker-Aufruf ohne Netzwerk und ohne Zugriff auf Ihre Dateien.",
           "Manche optionalen OCR-Plugins laden beim ersten Einsatz Modelle herunter. Plugins sind Python-Code; installieren Sie nur vertrauenswürdige.",
-          "**Zweite lokale Engine:** seit 17.14.0 wählbar mit `--ocr-engine rapidocr`, das PP-OCR-Modelle auf der CPU ausführt; laut Projekt liest sie Zahlen und kurze Tabellenzellen oft besser als Tesseract."
+          "**Zweite lokale Engine:** seit 17.14.0 wählbar mit `--ocr-engine rapidocr`, das PP-OCR-Modelle auf der CPU ausführt; laut Projekt liest sie Zahlen und kurze Tabellenzellen oft besser als Tesseract.",
+          "Eine Datenschutzerklärung des Projekts haben wir nicht gefunden."
         ]
       },
       "usage": {
@@ -1067,7 +1069,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**La reconnaissance a lieu sur votre ordinateur.** L’outil lit l’entrée et écrit la sortie ; la page de sécurité montre une commande Docker sans réseau ni accès à vos fichiers.",
           "Certains greffons facultatifs téléchargent des modèles au premier usage. Les greffons sont du code Python : n’installez que des sources fiables.",
-          "**Un second moteur local :** depuis la 17.14.0, `--ocr-engine rapidocr` exécute les modèles PP-OCR sur le CPU ; selon le projet, il lit souvent mieux les chiffres et les petites cellules de tableau que Tesseract."
+          "**Un second moteur local :** depuis la 17.14.0, `--ocr-engine rapidocr` exécute les modèles PP-OCR sur le CPU ; selon le projet, il lit souvent mieux les chiffres et les petites cellules de tableau que Tesseract.",
+          "Nous n’avons trouvé aucune politique de confidentialité du projet."
         ]
       },
       "usage": {
@@ -1430,7 +1433,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**El reconocimiento ocurre en tu equipo.** La herramienta lee la entrada y escribe la salida; la página de seguridad muestra una ejecución de Docker sin red ni acceso a tus archivos.",
           "Algunos complementos opcionales descargan modelos en el primer uso. Son código Python; instala solo los de confianza.",
-          "**Un segundo motor local:** desde la 17.14.0 puedes usar `--ocr-engine rapidocr`, que ejecuta modelos PP-OCR en la CPU; según el proyecto, suele leer mejor que Tesseract los números y las celdas cortas."
+          "**Un segundo motor local:** desde la 17.14.0 puedes usar `--ocr-engine rapidocr`, que ejecuta modelos PP-OCR en la CPU; según el proyecto, suele leer mejor que Tesseract los números y las celdas cortas.",
+          "No hallamos una política de privacidad del proyecto."
         ]
       },
       "usage": {
@@ -1793,7 +1797,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**O reconhecimento acontece no seu computador.** A ferramenta lê a entrada e grava a saída; a página de segurança mostra um comando Docker sem rede nem acesso aos seus arquivos.",
           "Alguns plugins opcionais baixam modelos no primeiro uso. São código Python; instale só os confiáveis.",
-          "**Um segundo motor local:** desde a 17.14.0 há `--ocr-engine rapidocr`, que roda modelos PP-OCR na CPU; segundo o projeto, costuma ler números e células curtas melhor que o Tesseract."
+          "**Um segundo motor local:** desde a 17.14.0 há `--ocr-engine rapidocr`, que roda modelos PP-OCR na CPU; segundo o projeto, costuma ler números e células curtas melhor que o Tesseract.",
+          "Não encontramos uma política de privacidade do projeto."
         ]
       },
       "usage": {
@@ -2156,7 +2161,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**認識は手元の端末で行われます。** 入力を読み出力を書くツールで、ネットワークもファイルアクセスもないDocker実行例がセキュリティのページにあります。",
           "一部の任意プラグインは初回にモデルをダウンロードします。プラグインはPythonコードなので信頼できるものだけを使ってください。",
-          "**第2のローカルエンジン：** 17.14.0以降は `--ocr-engine rapidocr` を選べ、PP-OCRモデルをCPUで実行します。プロジェクトによると、数字や短い表のセルはTesseractより正確なことが多いです。"
+          "**第2のローカルエンジン：** 17.14.0以降は `--ocr-engine rapidocr` を選べ、PP-OCRモデルをCPUで実行します。プロジェクトによると、数字や短い表のセルはTesseractより正確なことが多いです。",
+          "プロジェクトのプライバシーポリシーは見つかりませんでした。"
         ]
       },
       "usage": {
@@ -2519,7 +2525,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**识别在你的电脑上进行。** 工具读取输入、写出结果；安全说明给出了无网络且不访问你文件的 Docker 运行示例。",
           "部分可选插件首次使用时下载模型。插件是 Python 代码，只安装可信来源的。",
-          "**第二个本地引擎：** 自 17.14.0 起可用 `--ocr-engine rapidocr`，在 CPU 上运行 PP-OCR 模型；项目称其对数字和表格短单元格常常比 Tesseract 读得更准。"
+          "**第二个本地引擎：** 自 17.14.0 起可用 `--ocr-engine rapidocr`，在 CPU 上运行 PP-OCR 模型；项目称其对数字和表格短单元格常常比 Tesseract 读得更准。",
+          "我们未找到该项目的隐私政策页面。"
         ]
       },
       "usage": {
@@ -2882,7 +2889,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**يجري التعرف على حاسوبك.** تقرأ الأداة المدخل وتكتب المخرج، وتعرض صفحة الأمان تشغيلا بـ Docker دون شبكة ودون وصول إلى ملفاتك.",
           "تنزّل بعض الإضافات الاختيارية نماذج عند أول استخدام. الإضافات شيفرة Python فلا تثبّت إلا الموثوق.",
-          "**محرك محلي ثانٍ:** منذ الإصدار 17.14.0 يمكن اختيار `--ocr-engine rapidocr` الذي يشغّل نماذج PP-OCR على CPU، ويقول المشروع إنه غالبًا أدق من Tesseract في الأرقام وخلايا الجداول القصيرة."
+          "**محرك محلي ثانٍ:** منذ الإصدار 17.14.0 يمكن اختيار `--ocr-engine rapidocr` الذي يشغّل نماذج PP-OCR على CPU، ويقول المشروع إنه غالبًا أدق من Tesseract في الأرقام وخلايا الجداول القصيرة.",
+          "لم نعثر على سياسة خصوصية للمشروع."
         ]
       },
       "usage": {
@@ -3245,7 +3253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**인식은 내 컴퓨터에서 이뤄집니다.** 입력을 읽고 결과를 쓰는 도구이며, 보안 안내에는 네트워크와 파일 접근 없이 실행하는 Docker 예시가 있습니다.",
           "일부 선택 플러그인은 처음 사용할 때 모델을 내려받습니다. 플러그인은 Python 코드이므로 믿을 수 있는 것만 설치하십시오.",
-          "**두 번째 로컬 엔진:** 17.14.0부터 `--ocr-engine rapidocr`로 PP-OCR 모델을 CPU에서 실행할 수 있으며, 프로젝트에 따르면 숫자와 짧은 표 셀은 Tesseract보다 잘 읽는 경우가 많습니다."
+          "**두 번째 로컬 엔진:** 17.14.0부터 `--ocr-engine rapidocr`로 PP-OCR 모델을 CPU에서 실행할 수 있으며, 프로젝트에 따르면 숫자와 짧은 표 셀은 Tesseract보다 잘 읽는 경우가 많습니다.",
+          "프로젝트의 개인정보 처리방침은 찾지 못했습니다."
         ]
       },
       "usage": {
