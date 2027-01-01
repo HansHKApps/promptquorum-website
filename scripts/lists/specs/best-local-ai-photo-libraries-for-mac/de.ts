@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       'Kostenlose Desktop-Bibliothek auf Apple Silicon oder Intel: digiKam. Kostenlose Apps für Apple Silicon: PictoPy für Gesichtsgruppierung und Rollfilm für die Suche per Beschreibung.',
       'Apple-Fotos-Mediathek anbinden oder umziehen: Mylio Photos verbindet sich damit, Ente Photos beschreibt einen Export aus Fotos mit anschließendem Upload.',
-      'Suche per Beschreibung gegen einen Einmalpreis: Excire Foto. Eine reine Mac-Bibliothek für Bilder, PDFs und Webseiten: Refto.',
+      'Suche per Beschreibung gegen einen Einmalpreis: Excire Foto. Eine Mac-Bibliothek für Bilder, PDFs und Webseiten: Refto.',
       'Eine Bibliothek im Browser, bereitgestellt von Ihrem Mac: PhotoPrism, das in Docker läuft.',
       'Retusche und RAW-Entwicklung sind eine andere Aufgabe: siehe die [Liste für Fotobearbeitung und Upscaling](/power-local-llm/best-local-photo-editing-upscaling-apps).',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       'Kostenlose Desktop-Bibliothek mit Mac-Installern für Apple Silicon und Intel: {app:digikam}. Anbindung an Ihre Apple-Fotos-Mediathek: {app:mylio-photos}.',
       'Suche per Beschreibung gegen einen Einmalpreis: {app:excire-foto}. Sicherungsdienst mit einer Mac-App: {app:ente-photos}.',
       'Kostenlose Apps mit Version für Apple Silicon: {app:pictopy} für Gesichtsgruppierung und {app:rollfilm} für die Suche per Beschreibung.',
-      'Eine reine Mac-Bibliothek für Bilder und Dokumente: {app:refto}. Eine Bibliothek im Browser, bereitgestellt von Ihrem Mac: {app:photoprism}.',
+      'Eine Mac-Bibliothek für Bilder und Dokumente: {app:refto}. Eine Bibliothek im Browser, bereitgestellt von Ihrem Mac: {app:photoprism}.',
       'Die Gesichtsgruppierung verarbeitet Daten über erkennbare Personen; lesen Sie „Häufige Fehler“, bevor Sie sie einschalten.',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: 'Reine Mac-Bibliothek für Bilder, PDFs und Webseiten',
+      role: 'Mac-Bibliothek für Bilder, PDFs und Webseiten',
       bestFor: 'Eine Mac-Bibliothek für Bilder und Dokumente',
-      why: '**Refto ist eine reine Mac-Bibliothek, die Bilder, Videos, Audio, PDFs und Webseiten zusammenhält und sie nach dem findet, was sie zeigen und sagen.** [Die Seite des Herstellers](https://refto.one) verlangt macOS 15 oder neuer auf Apple Silicon und sagt, dass die KI standardmäßig auf dem Mac läuft und die Bibliothek auf Ihrem Mac bleibt. Die [Datenschutzerklärung](https://refto.one/privacy) beschreibt eine optionale Cloud AI (Beta), die aus ist, bis Sie sie einschalten, und dann verkleinerte Kopien der von Ihnen gewählten Inhalte an einen Cloud-Dienst sendet. Die [Preisseite](https://refto.one/pricing) nennt eine kostenlose Testphase pro Mac, danach einen Einmalkauf mit enthaltenen Updates.',
-      skip: 'Verzichten Sie darauf, wenn Sie Gesichts- oder Personensuche brauchen oder einen Intel-Mac haben: Die Seiten des Herstellers erwähnen keine Gesichtserkennung und nennen nur Apple Silicon. Für den Download der Testversion ist ein kostenloses Refto-Konto nötig.',
+      why: '**Refto ist eine Bibliothek für Mac (und als Beta für Windows), die Bilder, Videos, Audio, PDFs und Webseiten zusammenhält und sie nach dem findet, was sie zeigen und sagen.** [Die Seite des Herstellers](https://refto.one) verlangt macOS 15 oder neuer auf Apple Silicon und sagt, dass die KI standardmäßig auf dem Mac läuft und die Bibliothek auf Ihrem Mac bleibt. Die [Datenschutzerklärung](https://refto.one/privacy) beschreibt eine optionale Cloud AI (Beta), die aus ist, bis Sie sie einschalten, und dann verkleinerte Kopien der von Ihnen gewählten Inhalte an einen Cloud-Dienst sendet. Die [Preisseite](https://refto.one/pricing) nennt eine kostenlose Testphase pro Mac, danach einen Einmalkauf mit enthaltenen Updates.',
+      skip: 'Verzichten Sie darauf, wenn Sie Gesichts- oder Personensuche brauchen oder einen Intel-Mac haben: Die Seiten des Herstellers erwähnen keine Gesichtserkennung und nennen für Macs nur Apple Silicon. Für den Download der Testversion ist ein kostenloses Refto-Konto nötig.',
     },
     {
       slug: 'photoprism',
