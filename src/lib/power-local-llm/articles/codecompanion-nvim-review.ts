@@ -109,7 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Who Should Skip It, and Open Points",
+        "label": "Who Should Skip It",
         "anchor": "limits"
       },
       {
@@ -320,7 +320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "Who Should Skip It, and Open Points",
+        "title": "Who Should Skip It",
         "items": [
           "**Not for** people who want a ready-made editor without Lua configuration.",
           "**Small local models:** the maker warns they often call the wrong tool or stop partway.",
@@ -509,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Local AI Agents & Tool Use",
     "title": "CodeCompanion.nvim Review: Codex und Ollama in Neovim",
     "seoTitle": "CodeCompanion.nvim Review: Codex und Ollama in Neovim",
-    "intro": "CodeCompanion.nvim ist ein KI-Coding-Plugin für Neovim von Oli Morris unter Apache-2.0, mit [Dokumentationsseite](https://codecompanion.olimorris.dev) und Code auf [GitHub](https://github.com/olimorris/codecompanion.nvim). Diese Rezension stützt sich auf diese Quellen, gelesen am 25.",
+    "intro": "CodeCompanion.nvim ist ein KI-Coding-Plugin für Neovim von Oli Morris unter Apache-2.0, mit [Dokumentationsseite](https://codecompanion.olimorris.dev) und Code auf [GitHub](https://github.com/olimorris/codecompanion.nvim). Diese Rezension stützt sich auf diese Quellen, gelesen am 25. Dezember 2026.",
     "metaDescription": "CodeCompanion.nvim Review: Chat, Inline-Änderungen und Agenten in Neovim mit Claude Code, Codex oder lokalem Ollama-Modell. Einrichtung und Standards.",
     "twitterDescription": "CodeCompanion.nvim Review: Codex, Claude Code oder ein lokales Ollama-Modell in Neovim. Installation, Adapter und häufige Fehler.",
     "audience": "Neovim-Nutzer, die ihr Modell selbst wählen wollen und zuerst Voreinstellungen und Berechtigungen kennen möchten.",
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Für wen es nicht passt und offene Punkte",
+        "label": "Für wen es nicht passt",
         "anchor": "limits"
       },
       {
@@ -804,7 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "Für wen es nicht passt und offene Punkte",
+        "title": "Für wen es nicht passt",
         "items": [
           "**Nicht für** alle, die einen fertigen Editor ohne Lua-Konfiguration wollen.",
           "**Kleine lokale Modelle:** Laut Entwickler rufen sie oft das falsche Werkzeug auf oder brechen ab.",
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Pour qui ce n’est pas adapté, et points ouverts",
+        "label": "Pour qui ce n’est pas adapté",
         "anchor": "limits"
       },
       {
@@ -1202,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "Pour qui ce n’est pas adapté, et points ouverts",
+        "title": "Pour qui ce n’est pas adapté",
         "items": [
           "**Pas pour** ceux qui veulent un éditeur prêt à l’emploi sans configuration Lua.",
           "**Petits modèles locaux :** l’auteur prévient qu’ils se trompent souvent d’outil ou s’arrêtent en route.",
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Quién no debería usarlo y puntos abiertos",
+        "label": "Quién no debería usarlo",
         "anchor": "limits"
       },
       {
@@ -1447,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": "**Fije el adaptador, el modelo y la versión antes de su primera petición.**",
         "items": [
           "Proveedor por defecto: el chat usa GitHub Copilot si no lo cambia ([primeros pasos](https://codecompanion.olimorris.dev/getting-started), [configuración](https://github.com/olimorris/codecompanion.nvim/blob/main/lua/codecompanion/config.lua)). Ajuste el adaptador para cada uso que quiera local.",
-          "Indique el modelo: si no, el adaptador de Ollama elige uno instalado, y la [guía](https://codecompanion.olimorris.dev/guides/running-local-models) dice que la elección no es predecible.",
+          "Indique el modelo: si no, el adaptador de Ollama elige uno de los modelos instalados, y la [guía](https://codecompanion.olimorris.dev/guides/running-local-models) dice que no se puede prever cuál elegirá.",
           "Versión: los [ejemplos de instalación](https://github.com/olimorris/codecompanion.nvim/blob/main/doc/installation.md) indicaban `^19.0.0` cuando la última versión era la 20.7.0. La [versión 20.0.0](https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.0.0) anuncia cambios incompatibles; elija el rango a propósito.",
           "Permisos: en [modo Auto](https://codecompanion.olimorris.dev/guides/tool-approvals) los cambios se escriben sin confirmación, y el modo YOLO ejecuta todas las herramientas, incluidas órdenes de shell.",
           "No es un aislamiento: según la [misma guía](https://codecompanion.olimorris.dev/guides/tool-approvals), las reglas de permisos no son una barrera de seguridad y no se aplican a agentes externos."
@@ -1600,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "Quién no debería usarlo y puntos abiertos",
+        "title": "Quién no debería usarlo",
         "items": [
           "**No es para** quien quiera un editor listo sin configuración en Lua.",
           "**Modelos locales pequeños:** el autor avisa de que a menudo eligen mal la herramienta o se detienen.",
@@ -1787,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Quem deve evitar e pontos em aberto",
+        "label": "Quem deve evitar",
         "anchor": "limits"
       },
       {
@@ -1998,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "Quem deve evitar e pontos em aberto",
+        "title": "Quem deve evitar",
         "items": [
           "**Não é para** quem quer um editor pronto sem configuração em Lua.",
           "**Modelos locais pequenos:** o autor avisa que muitas vezes erram a ferramenta ou param no meio.",
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "向かない人と未確認の点",
+        "label": "向かない人",
         "anchor": "limits"
       },
       {
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "向かない人と未確認の点",
+        "title": "向かない人",
         "items": [
           "**向かない人：** Lua設定なしで使える完成品エディタを求める場合。",
           "**小さなローカルモデル：** 開発者は、ツールの誤用や途中停止が多いと注意しています。",
@@ -2583,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "不适合谁，以及未解问题",
+        "label": "不适合谁",
         "anchor": "limits"
       },
       {
@@ -2794,7 +2794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "不适合谁，以及未解问题",
+        "title": "不适合谁",
         "items": [
           "**不适合**想要免 Lua 配置、开箱即用编辑器的人。",
           "**小型本地模型：** 作者提醒它们常选错工具或中途停止。",
@@ -2981,7 +2981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "لمن لا يناسب، ونقاط مفتوحة",
+        "label": "لمن لا يناسب",
         "anchor": "limits"
       },
       {
@@ -3192,7 +3192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "لمن لا يناسب، ونقاط مفتوحة",
+        "title": "لمن لا يناسب",
         "items": [
           "**لا تناسب** من يريد محررًا جاهزًا دون إعداد بلغة Lua.",
           "**النماذج المحلية الصغيرة:** ينبه المطور إلى أنها كثيرًا ما تختار أداة خاطئة أو تتوقف.",
@@ -3379,7 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "맞지 않는 사용자와 미확인 사항",
+        "label": "맞지 않는 사용자",
         "anchor": "limits"
       },
       {
@@ -3590,7 +3590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "limits": {
         "id": "limits",
-        "title": "맞지 않는 사용자와 미확인 사항",
+        "title": "맞지 않는 사용자",
         "items": [
           "**맞지 않는 경우:** Lua 설정 없이 바로 쓰는 편집기를 원하는 사람.",
           "**작은 로컬 모델:** 개발자는 잘못된 도구를 부르거나 중간에 멈추는 일이 잦다고 경고합니다.",

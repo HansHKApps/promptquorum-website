@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Free and open source under the MIT licence; no account.",
           "The model file is not part of the download; below 16 GB of memory no model is offered, but the SQL editor and terminal still work.",
-          "Latest release read: 0.4.1, published on 16 December 2026."
+          "Latest release: 0.4.1, published on 16 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Kostenlos und Open Source unter der MIT-Lizenz; kein Konto.",
           "Die Modelldatei gehört nicht zum Download; unter 16 GB Arbeitsspeicher wird kein Modell angeboten, SQL-Editor und Terminal funktionieren trotzdem.",
-          "Zuletzt gelesenes Release: 0.4.1 vom 16. Dezember 2026."
+          "Neuestes Release: 0.4.1 vom 16. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -809,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratis y de código abierto con licencia MIT; sin cuenta.",
           "El archivo del modelo no forma parte de la descarga; con menos de 16 GB de memoria no se ofrece modelo, pero el editor SQL y el terminal siguen funcionando.",
-          "Última versión leída: 0.4.1, publicada el 16 de diciembre de 2026."
+          "Última versión: 0.4.1, publicada el 16 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1189,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratuit et open source sous licence MIT ; pas de compte.",
           "Le fichier du modèle ne fait pas partie du téléchargement ; sous 16 Go de mémoire aucun modèle n’est proposé, mais l’éditeur SQL et le terminal fonctionnent.",
-          "Dernière version lue : 0.4.1, publiée le 16 décembre 2026."
+          "Dernière version : 0.4.1, publiée le 16 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Chat2DB](/fr/power-local-llm/chat2db-review) — un client SQL à IA.",
+          "[Chat2DB Review](/fr/power-local-llm/chat2db-review) — un client SQL à IA.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1569,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MITライセンスで無料のオープンソース、アカウント不要。",
           "モデルファイルはダウンロードに含まれず、メモリ16 GB未満ではモデルは提案されませんが、SQLエディタとターミナルは使えます。",
-          "確認した最新リリース：0.4.1（2026年12月16日公開）。"
+          "最新リリース：0.4.1（2026年12月16日公開）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1949,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MIT 许可，免费开源，无需账号。",
           "模型文件不含在下载包中；内存低于 16 GB 时不提供模型，但 SQL 编辑器和终端仍可使用。",
-          "已核对的最新版本：0.4.1，发布于2026年12月16日。"
+          "最新版本：0.4.1，发布于2026年12月16日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Grátis e de código aberto sob a licença MIT; sem conta.",
           "O arquivo do modelo não faz parte do download; abaixo de 16 GB de memória nenhum modelo é oferecido, mas o editor SQL e o terminal funcionam.",
-          "Última versão lida: 0.4.1, publicada em 16 de dezembro de 2026."
+          "Última versão: 0.4.1, publicada em 16 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مجاني ومفتوح المصدر برخصة MIT؛ دون حساب.",
           "ملف النموذج ليس جزءًا من التنزيل؛ وتحت 16 جيجابايت من الذاكرة لا يُعرض نموذج، لكن محرر SQL والطرفية يعملان.",
-          "آخر إصدار تمت قراءته: 0.4.1، نُشر في 16 ديسمبر 2026."
+          "أحدث إصدار: 0.4.1، نُشر في 16 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -3089,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MIT 라이선스의 무료 오픈소스이며 계정이 필요 없습니다.",
           "모델 파일은 다운로드에 포함되지 않으며, 메모리 16 GB 미만에서는 모델이 제안되지 않지만 SQL 편집기와 터미널은 쓸 수 있습니다.",
-          "확인한 최신 릴리스: 0.4.1(2026년 12월 16일 공개)."
+          "최신 릴리스: 0.4.1(2026년 12월 16일 공개)."
         ],
         "updatedDate": "2026-12-22"
       }

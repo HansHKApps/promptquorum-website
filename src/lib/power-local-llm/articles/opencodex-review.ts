@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Does opencodex run AI models on my computer?",
-        "answer": "No: opencodex is a gateway that brings models from many providers to Codex and Claude Code, with failover through combos. opencodex is a gateway on your machine that translates requests and forwards them to the provider you add. A model runs locally only if you point it at a local OpenAI-compatible server; the provider guide lists presets for Ollama, vLLM, LM Studio, oMLX and Rapid-MLX.",
+        "answer": "No: opencodex is a gateway on your machine that translates requests and forwards them to the provider you add, bringing models from many providers to Codex and Claude Code, with failover through combos. A model runs locally only if you point it at a local OpenAI-compatible server; the provider guide lists presets for Ollama, vLLM, LM Studio, oMLX and Rapid-MLX.",
         "bullets": [
           "Connects Codex, Claude Code, Claude Desktop and Grok Build, and other tools through managed configs or a custom base URL, per the README.",
           "Installs with one npm command (Node 18 or newer) or a desktop app that is still labelled beta.",
@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 2.100.40 was released on 30 December 2026 and the repository dates from 18 June 2026, so it is very active but about six months old; no stale-project warning applies.",
+          "Maintenance: version 2.100.40 was released on 30 December 2026 and the repository dates from 18 June 2026, so it is very active but about six months old.",
           "License: MIT, per the GitHub repository.",
           "Data flow: requests go to the provider you configure; with a local server, per the maker, they are not sent to a cloud provider.",
           "Installers: the desktop app is beta and the Windows installer is not code-signed yet, per the README."
@@ -164,8 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "What a quick install does not show: per the [installation guide](https://opencodex.me/getting-started/installation/), opencodex sits in front of OpenAI Codex and needs a provider account or API key; a local model needs a separate local server, with presets for Ollama, vLLM, LM Studio, oMLX and Rapid-MLX in the [provider guide](https://opencodex.me/guides/providers/).",
           "Data leaving the machine: the [telemetry guide](https://opencodex.me/guides/telemetry/) says one anonymous daily usage report is sent once you have seen the notice and not declined it, and that prompts, keys and file paths are never part of it; you can switch it off.",
           "Be careful: the Windows installer is not code-signed yet, and the site warns that some providers may restrict accounts that route traffic through third-party proxies, so check each provider’s terms.",
-          "Alternatives: [CC Switch](/power-local-llm/cc-switch-review), [LiteLLM](/power-local-llm/litellm-review) or [LLM Router](/power-local-llm/llm-router-review).",
-          "What this page adds: the local-versus-cloud split, the data flow and the install limits in one place."
+          "Alternatives: [CC Switch](/power-local-llm/cc-switch-review), [LiteLLM](/power-local-llm/litellm-review) or [LLM Router](/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {
@@ -539,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Führt opencodex KI-Modelle auf meinem Rechner aus?",
-        "answer": "Nein: opencodex ist ein Gateway, das Modelle vieler Anbieter in Codex und Claude Code bringt, mit Ausweichlogik über Combos. opencodex ist ein Gateway auf Ihrem Rechner, das Anfragen übersetzt und an den hinzugefügten Anbieter weiterreicht. Ein Modell läuft nur dann lokal, wenn Sie es auf einen lokalen OpenAI-kompatiblen Server richten; die Anbieter-Anleitung nennt Voreinstellungen für Ollama, vLLM, LM Studio, oMLX und Rapid-MLX.",
+        "answer": "Nein: opencodex ist ein Gateway auf Ihrem Rechner, das Anfragen übersetzt und an den hinzugefügten Anbieter weiterreicht; so kommen Modelle vieler Anbieter in Codex und Claude Code, mit Ausweichlogik über Combos. Ein Modell läuft nur dann lokal, wenn Sie es auf einen lokalen OpenAI-kompatiblen Server richten; die Anbieter-Anleitung nennt Voreinstellungen für Ollama, vLLM, LM Studio, oMLX und Rapid-MLX.",
         "bullets": [
           "Verbindet laut README Codex, Claude Code, Claude Desktop und Grok Build sowie weitere Werkzeuge über verwaltete Konfigurationen oder eine eigene Basis-URL.",
           "Installiert sich mit einem npm-Befehl (Node 18 oder neuer) oder als Desktop-App, die noch als Beta gekennzeichnet ist.",
@@ -635,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 2.100.40 erschien am 30. Dezember 2026, das Repository stammt vom 18. Juni 2026; das Projekt ist also sehr aktiv, aber etwa sechs Monate alt. Eine Warnung vor veralteten Projekten entfällt.",
+          "Pflege: Version 2.100.40 erschien am 30. Dezember 2026, das Repository stammt vom 18. Juni 2026; das Projekt ist also sehr aktiv, aber etwa sechs Monate alt.",
           "Lizenz: MIT, laut GitHub-Repository.",
           "Datenfluss: Anfragen gehen an den von Ihnen konfigurierten Anbieter; mit einem lokalen Server werden sie laut Hersteller nicht an einen Cloud-Anbieter gesendet.",
           "Installer: Die Desktop-App ist Beta, und der Windows-Installer ist laut README noch nicht code-signiert."
@@ -655,8 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Was die schnelle Installation nicht zeigt: Laut [Installationsanleitung](https://opencodex.me/getting-started/installation/) sitzt opencodex vor OpenAI Codex und braucht ein Anbieterkonto oder einen API-Schlüssel; ein lokales Modell braucht einen eigenen lokalen Server, Voreinstellungen für Ollama, vLLM, LM Studio, oMLX und Rapid-MLX stehen in der [Anbieter-Anleitung](https://opencodex.me/guides/providers/).",
           "Daten, die den Rechner verlassen: Laut [Telemetrie-Anleitung](https://opencodex.me/guides/telemetry/) wird ein anonymer Tagesbericht gesendet, sobald Sie den Hinweis gesehen und nicht abgelehnt haben; Prompts, Schlüssel und Dateipfade gehören nie dazu, und Sie können ihn abschalten.",
           "Vorsicht: Der Windows-Installer ist noch nicht code-signiert, und die Website warnt, dass manche Anbieter Konten einschränken könnten, deren Datenverkehr über Proxys von Drittanbietern läuft; prüfen Sie die Bedingungen des jeweiligen Anbieters.",
-          "Alternativen: [CC Switch](/de/power-local-llm/cc-switch-review), [LiteLLM](/de/power-local-llm/litellm-review) oder [LLM Router](/de/power-local-llm/llm-router-review).",
-          "Was diese Seite ergänzt: die Trennung zwischen lokal und Cloud, den Datenfluss und die Installationsgrenzen an einer Stelle."
+          "Alternativen: [CC Switch](/de/power-local-llm/cc-switch-review), [LiteLLM](/de/power-local-llm/litellm-review) oder [LLM Router](/de/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {
@@ -962,7 +960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿opencodex ejecuta modelos de IA en mi equipo?",
-        "answer": "No: opencodex es una pasarela que lleva modelos de muchos proveedores a Codex y Claude Code, con conmutación mediante combos. opencodex es una pasarela en tu equipo que traduce las peticiones y las reenvía al proveedor que añadas. Un modelo solo se ejecuta en local si apuntas a un servidor local compatible con OpenAI; la guía de proveedores lista ajustes predefinidos para Ollama, vLLM, LM Studio, oMLX y Rapid-MLX.",
+        "answer": "No: opencodex es una pasarela en tu equipo que traduce las peticiones y las reenvía al proveedor que añadas, y así lleva modelos de muchos proveedores a Codex y Claude Code, con conmutación mediante combos. Un modelo solo se ejecuta en local si apuntas a un servidor local compatible con OpenAI; la guía de proveedores lista ajustes predefinidos para Ollama, vLLM, LM Studio, oMLX y Rapid-MLX.",
         "bullets": [
           "Conecta Codex, Claude Code, Claude Desktop y Grok Build, y otras herramientas mediante configuraciones gestionadas o una URL base propia, según el README.",
           "Se instala con un comando de npm (Node 18 o posterior) o con una app de escritorio que aún figura como beta.",
@@ -1058,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 2.100.40 salió el 30 de diciembre de 2026 y el repositorio es del 18 de junio de 2026, así que es muy activo pero tiene unos seis meses; no se aplica advertencia de proyecto abandonado.",
+          "Mantenimiento: la versión 2.100.40 salió el 30 de diciembre de 2026 y el repositorio es del 18 de junio de 2026, así que es muy activo pero tiene unos seis meses.",
           "Licencia: MIT, según el repositorio de GitHub.",
           "Flujo de datos: las peticiones van al proveedor que configures; con un servidor local, según el fabricante, no se envían a un proveedor en la nube.",
           "Instaladores: la app de escritorio es beta y el instalador de Windows aún no está firmado, según el README."
@@ -1078,8 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lo que no muestra la instalación rápida: según la [guía de instalación](https://opencodex.me/es/getting-started/installation/), opencodex se sitúa delante de OpenAI Codex y necesita una cuenta de proveedor o una clave de API; un modelo local necesita un servidor local aparte, con ajustes para Ollama, vLLM, LM Studio, oMLX y Rapid-MLX en la [guía de proveedores](https://opencodex.me/es/guides/providers/).",
           "Datos que salen del equipo: según la [guía de telemetría](https://opencodex.me/es/guides/telemetry/), se envía un informe diario anónimo cuando has visto el aviso y no lo has rechazado; nunca incluye prompts, claves ni rutas de archivos, y puedes desactivarlo.",
           "Cuidado: el instalador de Windows aún no está firmado, y el sitio advierte de que algunos proveedores podrían restringir cuentas cuyo tráfico pasa por proxies de terceros, así que revisa las condiciones de cada proveedor.",
-          "Alternativas: [CC Switch](/es/power-local-llm/cc-switch-review), [LiteLLM](/es/power-local-llm/litellm-review) o [LLM Router](/es/power-local-llm/llm-router-review).",
-          "Lo que añade esta página: la separación entre local y nube, el flujo de datos y los límites de instalación en un solo lugar."
+          "Alternativas: [CC Switch](/es/power-local-llm/cc-switch-review), [LiteLLM](/es/power-local-llm/litellm-review) o [LLM Router](/es/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {
@@ -1385,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "opencodex exécute-t-il des modèles d’IA sur mon ordinateur ?",
-        "answer": "Non : opencodex est une passerelle qui apporte les modèles de nombreux fournisseurs à Codex et Claude Code, avec bascule via les combos. opencodex est une passerelle sur votre machine qui traduit les requêtes et les transmet au fournisseur que vous ajoutez. Un modèle ne tourne en local que si vous la dirigez vers un serveur local compatible OpenAI ; le guide des fournisseurs liste des préréglages pour Ollama, vLLM, LM Studio, oMLX et Rapid-MLX.",
+        "answer": "Non : opencodex est une passerelle sur votre machine qui traduit les requêtes et les transmet au fournisseur que vous ajoutez ; elle apporte ainsi les modèles de nombreux fournisseurs à Codex et Claude Code, avec bascule via les combos. Un modèle ne tourne en local que si vous la dirigez vers un serveur local compatible OpenAI ; le guide des fournisseurs liste des préréglages pour Ollama, vLLM, LM Studio, oMLX et Rapid-MLX.",
         "bullets": [
           "Relie Codex, Claude Code, Claude Desktop et Grok Build, ainsi que d’autres outils via des configurations gérées ou une URL de base personnalisée, selon le README.",
           "S’installe avec une commande npm (Node 18 ou plus récent) ou avec une application de bureau encore signalée comme bêta.",
@@ -1481,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 2.100.40 est sortie le 30 décembre 2026 et le dépôt date du 18 juin 2026 ; le projet est donc très actif mais vieux d’environ six mois. Aucun avertissement de projet abandonné ne s’applique.",
+          "Maintenance : la version 2.100.40 est sortie le 30 décembre 2026 et le dépôt date du 18 juin 2026 ; le projet est donc très actif mais vieux d’environ six mois.",
           "Licence : MIT, d’après le dépôt GitHub.",
           "Flux de données : les requêtes vont au fournisseur que vous configurez ; avec un serveur local, selon l’éditeur, elles ne sont pas envoyées à un fournisseur cloud.",
           "Installateurs : l’application de bureau est en bêta et l’installateur Windows n’est pas encore signé, selon le README."
@@ -1501,8 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ce que l’installation rapide ne montre pas : d’après le [guide d’installation](https://opencodex.me/fr/getting-started/installation/), opencodex se place devant OpenAI Codex et exige un compte fournisseur ou une clé d’API ; un modèle local exige un serveur local distinct, avec des préréglages pour Ollama, vLLM, LM Studio, oMLX et Rapid-MLX dans le [guide des fournisseurs](https://opencodex.me/fr/guides/providers/).",
           "Données qui quittent la machine : d’après le [guide de télémétrie](https://opencodex.me/fr/guides/telemetry/), un rapport quotidien anonyme est envoyé dès que vous avez vu l’avis sans le refuser ; il n’inclut jamais de prompts, de clés ni de chemins de fichiers, et vous pouvez le désactiver.",
           "Prudence : l’installateur Windows n’est pas encore signé, et le site avertit que certains fournisseurs pourraient restreindre les comptes dont le trafic passe par des proxys tiers ; vérifiez les conditions de chaque fournisseur.",
-          "Alternatives : [CC Switch](/fr/power-local-llm/cc-switch-review), [LiteLLM](/fr/power-local-llm/litellm-review) ou [LLM Router](/fr/power-local-llm/llm-router-review).",
-          "Ce que cette page apporte : la séparation entre local et cloud, le flux de données et les limites d’installation au même endroit."
+          "Alternatives : [CC Switch](/fr/power-local-llm/cc-switch-review), [LiteLLM](/fr/power-local-llm/litellm-review) ou [LLM Router](/fr/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {
@@ -1808,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "opencodexはAIモデルを自分のコンピューターで動かしますか？",
-        "answer": "いいえ。opencodexは多くのプロバイダーのモデルをCodexとClaude Codeで使えるようにするゲートウェイで、コンボによる切り替えもできます。opencodexは手元のマシン上のゲートウェイで、リクエストを変換して追加したプロバイダーへ転送します。モデルがローカルで動くのは、ローカルのOpenAI互換サーバーを指定した場合だけです。プロバイダーガイドには、Ollama、vLLM、LM Studio、oMLX、Rapid-MLXのプリセットが載っています。",
+        "answer": "いいえ。opencodexは手元のマシン上のゲートウェイで、リクエストを変換して追加したプロバイダーへ転送します。これにより多くのプロバイダーのモデルをCodexとClaude Codeで使え、コンボによる切り替えもできます。モデルがローカルで動くのは、ローカルのOpenAI互換サーバーを指定した場合だけです。プロバイダーガイドには、Ollama、vLLM、LM Studio、oMLX、Rapid-MLXのプリセットが載っています。",
         "bullets": [
           "READMEによると、Codex、Claude Code、Claude Desktop、Grok Buildに接続でき、他のツールも管理設定またはカスタムのベースURLで接続できます。",
           "導入はnpmコマンド1行（Node 18以降）か、まだベータ表記のデスクトップアプリです。",
@@ -1904,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：バージョン2.100.40は2026年12月30日に公開され、リポジトリは2026年6月18日に作成されました。更新は非常に活発ですが、約6か月の新しいプロジェクトです。放置プロジェクトの警告は該当しません。",
+          "保守状況：バージョン2.100.40は2026年12月30日に公開され、リポジトリは2026年6月18日に作成されました。更新は非常に活発ですが、約6か月の新しいプロジェクトです。",
           "ライセンス：GitHubリポジトリによるとMITです。",
           "データの流れ：リクエストは設定したプロバイダーへ送られます。ローカルサーバーを使う場合、開発元によればクラウドのプロバイダーへは送られません。",
           "インストーラー：READMEによると、デスクトップアプリはベータで、Windows版インストーラーはまだコード署名されていません。"
@@ -1924,8 +1920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "かんたん導入では分からないこと：[インストールガイド](https://opencodex.me/ja/getting-started/installation/)によると、opencodexはOpenAI Codexの手前に入り、プロバイダーのアカウントかAPIキーが必要です。ローカルモデルには別のローカルサーバーが必要で、Ollama、vLLM、LM Studio、oMLX、Rapid-MLXのプリセットが[プロバイダーガイド](https://opencodex.me/ja/guides/providers/)にあります。",
           "マシンの外へ出るデータ：[テレメトリのガイド](https://opencodex.me/ja/guides/telemetry/)によると、通知を見て拒否しなければ、匿名の日次利用レポートが1通送られます。プロンプト、キー、ファイルパスは含まれず、オフにできます。",
           "注意点：Windows版インストーラーはまだコード署名されていません。また、サードパーティのプロキシ経由のアカウントを制限するプロバイダーがあるとサイトが警告しているため、各プロバイダーの規約を確認してください。",
-          "代替候補：[CC Switch](/ja/power-local-llm/cc-switch-review)、[LiteLLM](/ja/power-local-llm/litellm-review)、[LLM Router](/ja/power-local-llm/llm-router-review)。",
-          "このページで分かること：ローカルとクラウドの区別、データの流れ、導入時の制限をまとめています。"
+          "代替候補：[CC Switch](/ja/power-local-llm/cc-switch-review)、[LiteLLM](/ja/power-local-llm/litellm-review)、[LLM Router](/ja/power-local-llm/llm-router-review)。"
         ]
       },
       "overview": {
@@ -2231,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "O opencodex executa modelos de IA no meu computador?",
-        "answer": "Não: o opencodex é um gateway que leva modelos de muitos provedores ao Codex e ao Claude Code, com failover via combos. O opencodex é um gateway na sua máquina que traduz as requisições e as encaminha ao provedor que você adicionar. Um modelo só roda localmente se você apontá-lo para um servidor local compatível com OpenAI; o guia de provedores lista predefinições para Ollama, vLLM, LM Studio, oMLX e Rapid-MLX.",
+        "answer": "Não: o opencodex é um gateway na sua máquina que traduz as requisições e as encaminha ao provedor que você adicionar, levando modelos de muitos provedores ao Codex e ao Claude Code, com failover via combos. Um modelo só roda localmente se você apontá-lo para um servidor local compatível com OpenAI; o guia de provedores lista predefinições para Ollama, vLLM, LM Studio, oMLX e Rapid-MLX.",
         "bullets": [
           "Conecta Codex, Claude Code, Claude Desktop e Grok Build, e outras ferramentas por configurações gerenciadas ou uma URL base própria, segundo o README.",
           "Instala-se com um comando npm (Node 18 ou mais recente) ou com um app de desktop ainda marcado como beta.",
@@ -2327,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 2.100.40 saiu em 30 de dezembro de 2026 e o repositório é de 18 de junho de 2026; o projeto é muito ativo, mas tem cerca de seis meses. Não se aplica aviso de projeto abandonado.",
+          "Manutenção: a versão 2.100.40 saiu em 30 de dezembro de 2026 e o repositório é de 18 de junho de 2026; o projeto é muito ativo, mas tem cerca de seis meses.",
           "Licença: MIT, segundo o repositório do GitHub.",
           "Fluxo de dados: as requisições vão ao provedor que você configurar; com um servidor local, segundo o desenvolvedor, não são enviadas a um provedor na nuvem.",
           "Instaladores: o app de desktop é beta e o instalador do Windows ainda não tem assinatura de código, segundo o README."
@@ -2347,8 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O que a instalação rápida não mostra: segundo o [guia de instalação](https://opencodex.me/getting-started/installation/), o opencodex fica na frente do OpenAI Codex e exige uma conta de provedor ou uma chave de API; um modelo local exige um servidor local separado, com predefinições para Ollama, vLLM, LM Studio, oMLX e Rapid-MLX no [guia de provedores](https://opencodex.me/guides/providers/).",
           "Dados que saem da máquina: segundo o [guia de telemetria](https://opencodex.me/guides/telemetry/), um relatório diário anônimo é enviado depois que você vê o aviso e não o recusa; ele nunca inclui prompts, chaves nem caminhos de arquivos, e você pode desativá-lo.",
           "Cuidado: o instalador do Windows ainda não tem assinatura de código, e o site avisa que alguns provedores podem restringir contas cujo tráfego passa por proxies de terceiros; confira os termos de cada provedor.",
-          "Alternativas: [CC Switch](/pt/power-local-llm/cc-switch-review), [LiteLLM](/pt/power-local-llm/litellm-review) ou [LLM Router](/pt/power-local-llm/llm-router-review).",
-          "O que esta página acrescenta: a separação entre local e nuvem, o fluxo de dados e os limites de instalação em um só lugar."
+          "Alternativas: [CC Switch](/pt/power-local-llm/cc-switch-review), [LiteLLM](/pt/power-local-llm/litellm-review) ou [LLM Router](/pt/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {
@@ -2654,7 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل opencodex نماذج الذكاء الاصطناعي على حاسوبي؟",
-        "answer": "لا: opencodex بوابة توصل نماذج مزوّدين كثيرين إلى Codex وClaude Code مع التحويل عبر المجموعات. opencodex بوابة على جهازك تترجم الطلبات وتمرّرها إلى المزوّد الذي تضيفه. لا يعمل النموذج محليًا إلا إذا وجّهتها إلى خادم محلي متوافق مع OpenAI؛ ويسرد دليل المزوّدين إعدادات جاهزة لـ Ollama وvLLM وLM Studio وoMLX وRapid-MLX.",
+        "answer": "لا: opencodex بوابة على جهازك تترجم الطلبات وتمرّرها إلى المزوّد الذي تضيفه، فتوصل نماذج مزوّدين كثيرين إلى Codex وClaude Code مع التحويل عبر المجموعات. لا يعمل النموذج محليًا إلا إذا وجّهتها إلى خادم محلي متوافق مع OpenAI؛ ويسرد دليل المزوّدين إعدادات جاهزة لـ Ollama وvLLM وLM Studio وoMLX وRapid-MLX.",
         "bullets": [
           "تربط Codex وClaude Code وClaude Desktop وGrok Build، وأدوات أخرى عبر إعدادات مُدارة أو عنوان أساسي مخصّص، بحسب README.",
           "تُثبَّت بأمر npm واحد (Node 18 أو أحدث) أو بتطبيق سطح مكتب ما زال موسومًا بأنه تجريبي (beta).",
@@ -2750,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 2.100.40 في 30 ديسمبر 2026 وأُنشئ المستودع في 18 يونيو 2026، فهو نشط جدًا لكن عمره نحو ستة أشهر؛ ولا ينطبق تحذير المشروع المهجور.",
+          "الصيانة: صدر الإصدار 2.100.40 في 30 ديسمبر 2026 وأُنشئ المستودع في 18 يونيو 2026، فهو نشط جدًا لكن عمره نحو ستة أشهر.",
           "الرخصة: MIT بحسب مستودع GitHub.",
           "مسار البيانات: تذهب الطلبات إلى المزوّد الذي تضبطه؛ ومع خادم محلي لا تُرسَل إلى مزوّد سحابي بحسب الجهة المطوّرة.",
           "المثبّتات: تطبيق سطح المكتب تجريبي (beta) ومثبّت Windows غير موقّع رقميًا بعد، بحسب README."
@@ -2770,8 +2764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ما لا يظهره التثبيت السريع: بحسب [دليل التثبيت](https://opencodex.me/getting-started/installation/)، يقف opencodex أمام OpenAI Codex ويحتاج إلى حساب مزوّد أو مفتاح API؛ أما النموذج المحلي فيحتاج إلى خادم محلي منفصل، مع إعدادات جاهزة لـ Ollama وvLLM وLM Studio وoMLX وRapid-MLX في [دليل المزوّدين](https://opencodex.me/guides/providers/).",
           "البيانات التي تغادر الجهاز: بحسب [دليل القياس عن بُعد](https://opencodex.me/guides/telemetry/)، يُرسَل تقرير يومي مجهول بعد أن ترى الإشعار ولا ترفضه؛ ولا يتضمن أبدًا المطالبات أو المفاتيح أو مسارات الملفات، ويمكنك إيقافه.",
           "احذر: مثبّت Windows غير موقّع رقميًا بعد، ويحذّر الموقع من أن بعض المزوّدين قد يقيّدون الحسابات التي يمرّ نشاطها عبر وكلاء (proxies) تابعة لجهات خارجية، فراجع شروط كل مزوّد.",
-          "البدائل: [CC Switch](/ar/power-local-llm/cc-switch-review) أو [LiteLLM](/ar/power-local-llm/litellm-review) أو [LLM Router](/ar/power-local-llm/llm-router-review).",
-          "ما تضيفه هذه الصفحة: الفصل بين المحلي والسحابي، ومسار البيانات، وحدود التثبيت في مكان واحد."
+          "البدائل: [CC Switch](/ar/power-local-llm/cc-switch-review) أو [LiteLLM](/ar/power-local-llm/litellm-review) أو [LLM Router](/ar/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {
@@ -3077,7 +3070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "opencodex 会在我的电脑上运行 AI 模型吗？",
-        "answer": "不会：opencodex 是一个网关，把众多服务商的模型接入 Codex 和 Claude Code，并可通过组合进行故障切换。opencodex 是你电脑上的网关，负责转换请求并转发给你添加的服务商。只有当你把它指向本地的 OpenAI 兼容服务器时，模型才会在本地运行；服务商指南列出了 Ollama、vLLM、LM Studio、oMLX 和 Rapid-MLX 的预设。",
+        "answer": "不会：opencodex 是你电脑上的网关，负责转换请求并转发给你添加的服务商，从而把众多服务商的模型接入 Codex 和 Claude Code，并可通过组合进行故障切换。只有当你把它指向本地的 OpenAI 兼容服务器时，模型才会在本地运行；服务商指南列出了 Ollama、vLLM、LM Studio、oMLX 和 Rapid-MLX 的预设。",
         "bullets": [
           "据 README，可连接 Codex、Claude Code、Claude Desktop 和 Grok Build，其他工具通过托管配置或自定义基础 URL 接入。",
           "用一条 npm 命令安装（需要 Node 18 或更高版本），或使用仍标注为 beta 的桌面应用。",
@@ -3173,7 +3166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：版本 2.100.40 于 2026年12月30日发布，仓库创建于 2026年6月18日，因此更新非常活跃，但仅有约六个月历史；不适用“项目已停更”警告。",
+          "维护情况：版本 2.100.40 于 2026年12月30日发布，仓库创建于 2026年6月18日，因此更新非常活跃，但仅有约六个月历史。",
           "许可证：据 GitHub 仓库为 MIT。",
           "数据流向：请求发往你配置的服务商；据开发方说明，使用本地服务器时不会发往云端服务商。",
           "安装包：据 README，桌面应用为 beta，Windows 安装包尚未代码签名。"
@@ -3193,8 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "快速安装时看不到的内容：据[安装指南](https://opencodex.me/zh-cn/getting-started/installation/)，opencodex 位于 OpenAI Codex 之前，需要服务商账号或 API 密钥；本地模型需要另外的本地服务器，[服务商指南](https://opencodex.me/zh-cn/guides/providers/)提供 Ollama、vLLM、LM Studio、oMLX 和 Rapid-MLX 的预设。",
           "离开设备的数据：据[遥测指南](https://opencodex.me/zh-cn/guides/telemetry/)，在你看到提示且未拒绝后，会发送每日一次的匿名使用报告；其中从不包含提示词、密钥或文件路径，你可以关闭。",
           "注意：Windows 安装包尚未代码签名，网站还警告说，部分服务商可能会限制流量经第三方代理转发的账号，请查看各服务商的条款。",
-          "替代方案：[CC Switch](/zh/power-local-llm/cc-switch-review)、[LiteLLM](/zh/power-local-llm/litellm-review) 或 [LLM Router](/zh/power-local-llm/llm-router-review)。",
-          "本页的补充：把本地与云端的区别、数据流向和安装限制汇总在一处。"
+          "替代方案：[CC Switch](/zh/power-local-llm/cc-switch-review)、[LiteLLM](/zh/power-local-llm/litellm-review) 或 [LLM Router](/zh/power-local-llm/llm-router-review)。"
         ]
       },
       "overview": {
@@ -3500,7 +3492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "opencodex는 AI 모델을 내 컴퓨터에서 실행합니까?",
-        "answer": "아닙니다. opencodex는 여러 제공업체의 모델을 Codex와 Claude Code에 연결하는 게이트웨이이며 콤보로 장애 전환을 지원합니다. opencodex는 내 컴퓨터에서 요청을 변환해 추가한 제공업체로 전달하는 게이트웨이입니다. 로컬 OpenAI 호환 서버를 지정했을 때만 모델이 로컬에서 실행되며, 제공업체 가이드에는 Ollama, vLLM, LM Studio, oMLX, Rapid-MLX 프리셋이 나와 있습니다.",
+        "answer": "아닙니다. opencodex는 내 컴퓨터에서 요청을 변환해 추가한 제공업체로 전달하는 게이트웨이로, 여러 제공업체의 모델을 Codex와 Claude Code에 연결하고 콤보로 장애 전환을 지원합니다. 로컬 OpenAI 호환 서버를 지정했을 때만 모델이 로컬에서 실행되며, 제공업체 가이드에는 Ollama, vLLM, LM Studio, oMLX, Rapid-MLX 프리셋이 나와 있습니다.",
         "bullets": [
           "README에 따르면 Codex, Claude Code, Claude Desktop, Grok Build를 연결하고, 다른 도구는 관리형 설정이나 사용자 지정 기본 URL로 연결합니다.",
           "npm 명령 한 줄(Node 18 이상) 또는 아직 베타로 표시된 데스크톱 앱으로 설치합니다.",
@@ -3596,7 +3588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 2.100.40는 2026년 12월 30일에 공개됐고 저장소는 2026년 6월 18일에 만들어졌습니다. 매우 활발하지만 약 6개월 된 프로젝트이며, 방치 프로젝트 경고는 해당되지 않습니다.",
+          "유지보수: 버전 2.100.40은 2026년 12월 30일에 공개됐고 저장소는 2026년 6월 18일에 만들어졌습니다. 매우 활발하지만 약 6개월 된 프로젝트입니다.",
           "라이선스: GitHub 저장소 기준 MIT입니다.",
           "데이터 흐름: 요청은 설정한 제공업체로 갑니다. 로컬 서버를 쓰면 개발 측 설명에 따라 클라우드 제공업체로는 전송되지 않습니다.",
           "설치 파일: README에 따르면 데스크톱 앱은 베타이고 Windows 설치 파일은 아직 코드 서명이 없습니다."
@@ -3616,8 +3608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "빠른 설치만으로는 알 수 없는 점: [설치 가이드](https://opencodex.me/ko/getting-started/installation/)에 따르면 opencodex는 OpenAI Codex 앞에 놓이며 제공업체 계정이나 API 키가 필요합니다. 로컬 모델에는 별도의 로컬 서버가 필요하고, Ollama, vLLM, LM Studio, oMLX, Rapid-MLX 프리셋은 [제공업체 가이드](https://opencodex.me/ko/guides/providers/)에 있습니다.",
           "기기 밖으로 나가는 데이터: [텔레메트리 가이드](https://opencodex.me/ko/guides/telemetry/)에 따르면 알림을 보고 거부하지 않으면 익명 일일 사용 보고서가 전송됩니다. 프롬프트, 키, 파일 경로는 포함되지 않으며 끌 수 있습니다.",
           "주의: Windows 설치 파일은 아직 코드 서명이 없고, 일부 제공업체가 제3자 프록시를 거치는 계정을 제한할 수 있다고 사이트가 경고하므로 각 제공업체의 약관을 확인하십시오.",
-          "대안: [CC Switch](/ko/power-local-llm/cc-switch-review), [LiteLLM](/ko/power-local-llm/litellm-review), [LLM Router](/ko/power-local-llm/llm-router-review).",
-          "이 페이지가 더하는 것: 로컬과 클라우드의 구분, 데이터 흐름, 설치 제한을 한곳에 모았습니다."
+          "대안: [CC Switch](/ko/power-local-llm/cc-switch-review), [LiteLLM](/ko/power-local-llm/litellm-review), [LLM Router](/ko/power-local-llm/llm-router-review)."
         ]
       },
       "overview": {

@@ -3131,7 +3131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 MindRoom을(를) 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
+            "text": "PromptQuorum은 MindRoom을 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
           }
         ]
       },

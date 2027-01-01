@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Does SmartSub run locally?",
-        "answer": "Partly: according to the project, SmartSub can take a video through the whole pipeline without any API key, though some steps use online services. According to the project, its local transcription engines and local dubbing voices work offline after the models are downloaded. Translation, the AI assistant and some voices call online services unless you pick Ollama.",
+        "answer": "Partly: according to the project, SmartSub can take a video through the whole pipeline without any API key, though some steps use online services. Its local transcription engines and local dubbing voices work offline after the models are downloaded. Translation, the AI assistant and some voices call online services unless you pick Ollama.",
         "bullets": [
           "MIT licence, free, no account needed for the local steps.",
           "Installers for Windows, macOS (Apple Silicon and Intel) and Linux.",
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Eight transcription engine families, with whisper.cpp built in, are switchable per task.",
           "About 20 translation services are listed; Ollama is the local option.",
-          "Local dubbing voices include Kokoro, VITS and ZipVoice voice cloning.",
+          "Local dubbing voices include Kokoro, VITS and ZipVoice voice cloning. Clone a voice only with that person’s consent.",
           "The app ships a CLI and 111 MCP tools for scripts and AI agents.",
           "The maker is an individual GitHub user; the site names no company or country."
         ],
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Läuft SmartSub lokal?",
-        "answer": "Teilweise: Laut Projekt durchläuft ein Video in SmartSub die ganze Kette ohne API-Schlüssel, einige Schritte nutzen aber Online-Dienste. Laut Projekt arbeiten die lokalen Transkriptions-Engines und lokalen Vertonungsstimmen nach dem Modell-Download offline. Übersetzung, der KI-Assistent und manche Stimmen nutzen Online-Dienste, sofern Sie nicht Ollama wählen.",
+        "answer": "Teilweise: Laut Projekt durchläuft ein Video in SmartSub die ganze Kette ohne API-Schlüssel, einige Schritte nutzen aber Online-Dienste. Die lokalen Transkriptions-Engines und lokalen Vertonungsstimmen arbeiten nach dem Modell-Download offline. Übersetzung, der KI-Assistent und manche Stimmen nutzen Online-Dienste, sofern Sie nicht Ollama wählen.",
         "bullets": [
           "MIT-Lizenz, kostenlos, für die lokalen Schritte ist kein Konto nötig.",
           "Installer für Windows, macOS (Apple Silicon und Intel) und Linux.",
@@ -544,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Acht Transkriptions-Engine-Familien, darunter das eingebaute whisper.cpp, sind pro Aufgabe wählbar.",
           "Rund 20 Übersetzungsdienste sind aufgeführt; Ollama ist die lokale Option.",
-          "Lokale Stimmen sind unter anderem Kokoro, VITS und ZipVoice mit Stimmklonen.",
+          "Lokale Stimmen sind unter anderem Kokoro, VITS und ZipVoice mit Stimmklonen. Klonen Sie eine Stimme nur mit Einwilligung der betreffenden Person.",
           "Die App bringt eine Kommandozeile und 111 MCP-Werkzeuge für Skripte und KI-Agenten mit.",
           "Hinter dem Projekt steht ein einzelner GitHub-Nutzer; die Website nennt weder Firma noch Land."
         ],
@@ -828,7 +828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[pyVideoTrans im Test](/de/power-local-llm/pyvideotrans-review) — eine ähnliche Videoübersetzungs-Pipeline.",
+          "[pyVideoTrans Review](/de/power-local-llm/pyvideotrans-review) — eine ähnliche Videoübersetzungs-Pipeline.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿SmartSub funciona en local?",
-        "answer": "En parte: según el proyecto, SmartSub completa todo el proceso de un vídeo sin clave de API, aunque algunos pasos usan servicios en línea. Según el proyecto, sus motores de transcripción locales y las voces de doblaje locales funcionan sin conexión tras descargar los modelos. La traducción, el asistente de IA y algunas voces usan servicios en línea, salvo que elijas Ollama.",
+        "answer": "En parte: según el proyecto, SmartSub completa todo el proceso de un vídeo sin clave de API, aunque algunos pasos usan servicios en línea. Sus motores de transcripción locales y las voces de doblaje locales funcionan sin conexión tras descargar los modelos. La traducción, el asistente de IA y algunas voces usan servicios en línea, salvo que elijas Ollama.",
         "bullets": [
           "Licencia MIT, gratis, sin cuenta para los pasos locales.",
           "Instaladores para Windows, macOS (Apple Silicon e Intel) y Linux.",
@@ -954,7 +954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Ocho familias de motores de transcripción, con whisper.cpp integrado, se pueden cambiar por tarea.",
           "Se listan unos 20 servicios de traducción; Ollama es la opción local.",
-          "Las voces locales incluyen Kokoro, VITS y clonación de voz con ZipVoice.",
+          "Las voces locales incluyen Kokoro, VITS y clonación de voz con ZipVoice. Clona una voz solo con el consentimiento de esa persona.",
           "La app incluye una CLI y 111 herramientas MCP para scripts y agentes de IA.",
           "Detrás del proyecto hay un usuario individual de GitHub; el sitio no nombra empresa ni país."
         ],
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "SmartSub fonctionne-t-il en local ?",
-        "answer": "En partie : selon le projet, SmartSub traite une vidéo de bout en bout sans clé d’API, mais certaines étapes utilisent des services en ligne. Selon le projet, ses moteurs de transcription locaux et ses voix de doublage locales fonctionnent hors ligne une fois les modèles téléchargés. La traduction, l’assistant d’IA et certaines voix passent par des services en ligne, sauf si vous choisissez Ollama.",
+        "answer": "En partie : selon le projet, SmartSub traite une vidéo de bout en bout sans clé d’API, mais certaines étapes utilisent des services en ligne. Ses moteurs de transcription locaux et ses voix de doublage locales fonctionnent hors ligne une fois les modèles téléchargés. La traduction, l’assistant d’IA et certaines voix passent par des services en ligne, sauf si vous choisissez Ollama.",
         "bullets": [
           "Licence MIT, gratuit, sans compte pour les étapes locales.",
           "Installateurs pour Windows, macOS (Apple Silicon et Intel) et Linux.",
@@ -1364,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Huit familles de moteurs de transcription, dont whisper.cpp intégré, se changent d’une tâche à l’autre.",
           "Une vingtaine de services de traduction sont listés ; Ollama est l’option locale.",
-          "Les voix locales comprennent Kokoro, VITS et le clonage ZipVoice.",
+          "Les voix locales comprennent Kokoro, VITS et le clonage ZipVoice. Ne clonez une voix qu’avec le consentement de la personne concernée.",
           "L’appli fournit une CLI et 111 outils MCP pour les scripts et les agents d’IA.",
           "Le projet est porté par un utilisateur GitHub individuel ; le site ne nomme ni société ni pays."
         ],
@@ -1648,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de pyVideoTrans](/fr/power-local-llm/pyvideotrans-review) — une chaîne de traduction vidéo comparable.",
+          "[pyVideoTrans Review](/fr/power-local-llm/pyvideotrans-review) — une chaîne de traduction vidéo comparable.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "SmartSubはローカルで動きますか？",
-        "answer": "一部はローカルです。プロジェクトによると、SmartSubはAPIキーなしで動画の全工程を処理できますが、一部の工程はオンラインサービスを使います。プロジェクトによると、ローカルの文字起こしエンジンとローカルの吹き替え音声は、モデルをダウンロードした後はオフラインで動きます。翻訳、AIアシスタント、一部の音声は、Ollamaを選ばない限りオンラインのサービスを使います。",
+        "answer": "一部はローカルです。プロジェクトによると、SmartSubはAPIキーなしで動画の全工程を処理できますが、一部の工程はオンラインサービスを使います。ローカルの文字起こしエンジンとローカルの吹き替え音声は、モデルをダウンロードした後はオフラインで動きます。翻訳、AIアシスタント、一部の音声は、Ollamaを選ばない限りオンラインのサービスを使います。",
         "bullets": [
           "MITライセンスで無料。ローカル工程にはアカウント不要です。",
           "Windows、macOS（Apple SiliconとIntel）、Linux用のインストーラーがあります。",
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "内蔵のwhisper.cppを含む8系統の文字起こしエンジンを、タスクごとに切り替えられます。",
           "翻訳サービスは約20種類が並び、ローカルの選択肢はOllamaです。",
-          "ローカルの音声にはKokoro、VITS、ZipVoiceによる声のクローンがあります。",
+          "ローカルの音声にはKokoro、VITS、ZipVoiceによる声のクローンがあります。声のクローンは本人の同意がある場合に限ってください。",
           "スクリプトやAIエージェント向けにCLIと111のMCPツールを備えます。",
           "開発者はGitHubの個人ユーザーで、サイトは会社名も国も示していません。"
         ],
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "SmartSub 能在本地运行吗？",
-        "answer": "部分可以：项目方称 SmartSub 无需任何 API 密钥即可完成视频全流程，但部分步骤会使用在线服务。据项目介绍，本地转写引擎和本地配音音色在下载模型后可离线使用。翻译、AI 助手和部分音色会调用在线服务，除非选用 Ollama。",
+        "answer": "部分可以：项目方称 SmartSub 无需任何 API 密钥即可完成视频全流程，但部分步骤会使用在线服务。本地转写引擎和本地配音音色在下载模型后可离线使用。翻译、AI 助手和部分音色会调用在线服务，除非选用 Ollama。",
         "bullets": [
           "MIT 许可，免费，本地环节无需账号。",
           "提供 Windows、macOS（Apple 芯片和 Intel）和 Linux 安装包。",
@@ -2184,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "支持 8 类转写引擎（内置 whisper.cpp），可按任务切换。",
           "列出约 20 个翻译服务，本地选项是 Ollama。",
-          "本地音色包括 Kokoro、VITS 以及 ZipVoice 声音克隆。",
+          "本地音色包括 Kokoro、VITS 以及 ZipVoice 声音克隆。仅在本人同意的情况下克隆其声音。",
           "自带命令行和 111 个 MCP 工具，供脚本和 AI 智能体调用。",
           "项目作者是 GitHub 上的个人用户，网站未提及公司或国家。"
         ],
@@ -2505,7 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "O SmartSub roda localmente?",
-        "answer": "Em parte: segundo o projeto, o SmartSub leva um vídeo por todo o processo sem chave de API, mas algumas etapas usam serviços online. Segundo o projeto, os mecanismos locais de transcrição e as vozes locais de dublagem funcionam offline depois de baixar os modelos. A tradução, o assistente de IA e algumas vozes usam serviços online, a menos que você escolha o Ollama.",
+        "answer": "Em parte: segundo o projeto, o SmartSub leva um vídeo por todo o processo sem chave de API, mas algumas etapas usam serviços online. Os mecanismos locais de transcrição e as vozes locais de dublagem funcionam offline depois de baixar os modelos. A tradução, o assistente de IA e algumas vozes usam serviços online, a menos que você escolha o Ollama.",
         "bullets": [
           "Licença MIT, gratuito, sem conta para as etapas locais.",
           "Instaladores para Windows, macOS (Apple Silicon e Intel) e Linux.",
@@ -2594,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Oito famílias de mecanismos de transcrição, com whisper.cpp embutido, podem ser trocadas por tarefa.",
           "Cerca de 20 serviços de tradução estão listados; o Ollama é a opção local.",
-          "As vozes locais incluem Kokoro, VITS e clonagem de voz com ZipVoice.",
+          "As vozes locais incluem Kokoro, VITS e clonagem de voz com ZipVoice. Clone uma voz apenas com o consentimento da pessoa.",
           "O app traz uma CLI e 111 ferramentas MCP para scripts e agentes de IA.",
           "Por trás do projeto há um usuário individual do GitHub; o site não cita empresa nem país."
         ],
@@ -2915,7 +2915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل SmartSub محليًا؟",
-        "answer": "جزئيًا: بحسب المشروع يُنجز SmartSub مراحل الفيديو كلها دون أي مفتاح API، لكن بعض الخطوات تستخدم خدمات عبر الإنترنت. بحسب المشروع، تعمل محركات النسخ الصوتي المحلية وأصوات الدبلجة المحلية دون اتصال بعد تنزيل النماذج. أما الترجمة ومساعد الذكاء الاصطناعي وبعض الأصوات فتستخدم خدمات عبر الإنترنت ما لم تختر Ollama.",
+        "answer": "جزئيًا: بحسب المشروع يُنجز SmartSub مراحل الفيديو كلها دون أي مفتاح API، لكن بعض الخطوات تستخدم خدمات عبر الإنترنت. تعمل محركات النسخ الصوتي المحلية وأصوات الدبلجة المحلية دون اتصال بعد تنزيل النماذج. أما الترجمة ومساعد الذكاء الاصطناعي وبعض الأصوات فتستخدم خدمات عبر الإنترنت ما لم تختر Ollama.",
         "bullets": [
           "رخصة MIT ومجاني، ولا يلزم حساب للخطوات المحلية.",
           "مثبّتات لأنظمة Windows وmacOS (Apple Silicon وIntel) وLinux.",
@@ -3004,7 +3004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "ثماني عائلات من محركات النسخ الصوتي، منها whisper.cpp المدمج، ويمكن التبديل بينها لكل مهمة.",
           "يُدرج المشروع نحو 20 خدمة ترجمة، والخيار المحلي هو Ollama.",
-          "تشمل الأصوات المحلية Kokoro وVITS واستنساخ الصوت عبر ZipVoice.",
+          "تشمل الأصوات المحلية Kokoro وVITS واستنساخ الصوت عبر ZipVoice. لا تستنسخ صوت أي شخص إلا بموافقته.",
           "يضم التطبيق واجهة أوامر و111 أداة MCP للسكربتات ووكلاء الذكاء الاصطناعي.",
           "يقف وراء المشروع مستخدم فردي على GitHub، ولا يذكر الموقع شركة أو دولة."
         ],
@@ -3325,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "SmartSub는 로컬로 실행되나요?",
-        "answer": "일부만 그렇습니다. 프로젝트에 따르면 SmartSub는 API 키 없이 영상의 전 과정을 처리하지만 일부 단계는 온라인 서비스를 씁니다. 프로젝트에 따르면 로컬 음성 인식 엔진과 로컬 더빙 음성은 모델을 내려받은 뒤 오프라인으로 동작합니다. 번역, AI 어시스턴트, 일부 음성은 Ollama를 고르지 않는 한 온라인 서비스를 사용합니다.",
+        "answer": "일부만 그렇습니다. 프로젝트에 따르면 SmartSub는 API 키 없이 영상의 전 과정을 처리하지만 일부 단계는 온라인 서비스를 씁니다. 로컬 음성 인식 엔진과 로컬 더빙 음성은 모델을 내려받은 뒤 오프라인으로 동작합니다. 번역, AI 어시스턴트, 일부 음성은 Ollama를 고르지 않는 한 온라인 서비스를 사용합니다.",
         "bullets": [
           "MIT 라이선스, 무료이며 로컬 단계에는 계정이 필요 없습니다.",
           "Windows, macOS(Apple Silicon 및 Intel), Linux용 설치 파일이 있습니다.",
@@ -3414,14 +3414,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "내장 whisper.cpp를 포함한 8개 계열의 음성 인식 엔진을 작업별로 바꿀 수 있습니다.",
           "번역 서비스는 약 20개가 나열되며 로컬 선택지는 Ollama입니다.",
-          "로컬 음성에는 Kokoro, VITS, ZipVoice 음성 복제가 있습니다.",
+          "로컬 음성에는 Kokoro, VITS, ZipVoice 음성 복제가 있습니다. 음성 복제는 당사자의 동의가 있을 때만 하세요.",
           "스크립트와 AI 에이전트용 CLI와 MCP 도구 111개를 제공합니다.",
           "개발자는 GitHub의 개인 사용자이며 사이트에는 회사나 국가가 나와 있지 않습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 SmartSub을(를) 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
+            "text": "PromptQuorum은 SmartSub를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
           }
         ]
       },

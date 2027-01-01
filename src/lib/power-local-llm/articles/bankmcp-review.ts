@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Local AI Agents & Tool Use",
     "title": "BankMCP Review: Konten nur lesend für Ollama oder Claude",
     "seoTitle": "BankMCP Review: Konten nur lesend für Ollama oder Claude",
-    "intro": "BankMCP ist ein quelloffener, rein lesender MCP-Server, mit dem ein KI-Assistent Ihre eigenen europäischen Bankkonten abfragen kann. Sie betreiben ihn auf dem eigenen Rechner oder Server. Grundlage sind Website und GitHub-Repository, gelesen am 25.",
+    "intro": "BankMCP ist ein quelloffener, rein lesender MCP-Server, mit dem ein KI-Assistent Ihre eigenen europäischen Bankkonten abfragen kann. Sie betreiben ihn auf dem eigenen Rechner oder Server. Grundlage sind Website und GitHub-Repository, gelesen am 25. Dezember 2026.",
     "metaDescription": "BankMCP Review: freier, selbst betriebener Nur-Lese-Bankzugriff für Claude oder Ollama. Einrichtung, Kontowarnungen, Datenweg und die Grenzen.",
     "twitterDescription": "BankMCP Review: selbst betriebener Nur-Lese-Bankzugriff für Claude, Ollama und andere MCP-Clients. Einrichtung und Datenweg.",
     "audience": "Menschen mit europäischen Bankkonten, die einen KI-Assistenten danach fragen wollen und wissen müssen, wohin die Daten gehen.",

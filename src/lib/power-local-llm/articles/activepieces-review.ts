@@ -851,8 +851,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[n8n Test](/de/power-local-llm/n8n-review) — ein weiteres selbst hostbares Workflow-Werkzeug mit LLM-Knoten.",
-          "[Dify Test](/de/power-local-llm/dify-ai-workflow-builder-review) — Baukasten für LLM-Apps mit RAG und Agenten.",
+          "[n8n Review](/de/power-local-llm/n8n-review) — ein weiteres selbst hostbares Workflow-Werkzeug mit LLM-Knoten.",
+          "[Dify Review](/de/power-local-llm/dify-ai-workflow-builder-review) — Baukasten für LLM-Apps mit RAG und Agenten.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1695,8 +1695,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de n8n](/fr/power-local-llm/n8n-review) — un autre outil de workflows auto-hébergeable avec nœuds LLM.",
-          "[Test de Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) — constructeur d’applications LLM avec RAG et agents.",
+          "[n8n Review](/fr/power-local-llm/n8n-review) — un autre outil de workflows auto-hébergeable avec nœuds LLM.",
+          "[Dify Review](/fr/power-local-llm/dify-ai-workflow-builder-review) — constructeur d’applications LLM avec RAG et agents.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

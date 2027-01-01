@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "title": "Zoo Code Review: Roo Code Successor With a Command Guard",
     "seoTitle": "Zoo Code Review: Roo Code Successor With a Command Guard",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) is an Apache-2.0 coding agent extension for VS Code and JetBrains that continues the Roo Code project, according to its maintainers. It can use local models through Ollama or LM Studio, or cloud providers. Check the telemetry setting before you start, because the latest release read here sends usage data unless you decline.",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) is an Apache-2.0 coding agent extension for VS Code and JetBrains that continues the Roo Code project, according to its maintainers. It can use local models through Ollama or LM Studio, or cloud providers. Check the telemetry setting before you start, because the current release, v3.104.1, sends usage data unless you decline.",
     "metaDescription": "Zoo Code review: free Apache-2.0 agent continuing Roo Code, with an optional command guard, Ollama and LM Studio support, setup steps and privacy notes.",
     "twitterDescription": "Zoo Code review: the Roo Code successor with an optional command guard and local models. Setup, limits and telemetry.",
     "audience": "VS Code and JetBrains users, including former Roo Code users, who need the data, local-model and cost facts first.",
@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Yes, and it adds an optional command guard: according to its documentation, Zoo Code supports Ollama and LM Studio, works offline with them once the model is downloaded, and can run allowed commands automatically while blocked ones wait for approval.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace and .vsix files.",
-          "Latest release read: v3.104.1, published on 21 December 2026.",
+          "Latest release: v3.104.1, published on 21 December 2026.",
           "The extension is free with your own key; team plans and a model gateway are paid."
         ],
         "updatedDate": "2026-12-25"
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Code Review: Roo-Code-Nachfolger mit Befehlsschutz",
     "seoTitle": "Zoo Code Review: Roo-Code-Nachfolger mit Befehlsschutz",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) ist eine Coding-Agent-Erweiterung für VS Code und JetBrains unter Apache-2.0, die laut ihren Betreuern das Projekt Roo Code weiterführt. Sie nutzt lokale Modelle über Ollama oder LM Studio oder Cloud-Anbieter. Prüfen Sie vor dem Start die Telemetrie-Einstellung: Die hier gelesene aktuelle Version sendet Nutzungsdaten, solange Sie nicht ablehnen.",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) ist eine Coding-Agent-Erweiterung für VS Code und JetBrains unter Apache-2.0, die laut ihren Betreuern das Projekt Roo Code weiterführt. Sie nutzt lokale Modelle über Ollama oder LM Studio oder Cloud-Anbieter. Prüfen Sie vor dem Start die Telemetrie-Einstellung: Die aktuelle Version v3.104.1 sendet Nutzungsdaten, solange Sie nicht ablehnen.",
     "metaDescription": "Zoo Code Review: freier Apache-2.0-Agent, der Roo Code fortführt, mit optionalem Befehlsschutz, Ollama und LM Studio, Einrichtung und Datenschutz.",
     "twitterDescription": "Zoo Code Review: der Roo-Code-Nachfolger mit optionalem Befehlsschutz und lokalen Modellen. Einrichtung, Grenzen, Telemetrie.",
     "audience": "Nutzer von VS Code und JetBrains, auch frühere Roo-Code-Nutzer, die zuerst Datenfluss, lokale Modelle und Kosten kennen müssen.",
@@ -468,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Ja, und dazu kommt ein optionaler Befehlsschutz: Laut Dokumentation unterstützt Zoo Code Ollama und LM Studio, arbeitet nach dem Modell-Download auch offline und kann erlaubte Befehle automatisch ausführen, während blockierte auf Freigabe warten.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace und .vsix-Dateien.",
-          "Zuletzt gelesene Version: v3.104.1 vom 21. Dezember 2026.",
+          "Aktuelle Version: v3.104.1 vom 21. Dezember 2026.",
           "Die Erweiterung ist mit eigenem Schlüssel kostenlos; Teamtarife und ein Modell-Gateway kosten Geld."
         ],
         "updatedDate": "2026-12-25"
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Code Review : le successeur de Roo Code avec garde-fou",
     "seoTitle": "Zoo Code Review : successeur de Roo Code avec garde-fou",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) est une extension d’agent de code pour VS Code et JetBrains, sous licence Apache-2.0, qui poursuit selon ses mainteneurs le projet Roo Code. Elle utilise des modèles locaux via Ollama ou LM Studio, ou des fournisseurs cloud. Vérifiez la télémétrie avant de commencer : la dernière version lue envoie des données d’usage tant que vous ne refusez pas.",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) est une extension d’agent de code pour VS Code et JetBrains, sous licence Apache-2.0, qui poursuit selon ses mainteneurs le projet Roo Code. Elle utilise des modèles locaux via Ollama ou LM Studio, ou des fournisseurs cloud. Vérifiez la télémétrie avant de commencer : la version actuelle, v3.104.1, envoie des données d’usage tant que vous ne refusez pas.",
     "metaDescription": "Zoo Code Review : agent gratuit Apache-2.0 qui poursuit Roo Code, garde-fou optionnel, Ollama et LM Studio, installation et confidentialité.",
     "twitterDescription": "Zoo Code Review : le successeur de Roo Code, avec garde-fou optionnel et modèles locaux. Installation, limites, télémétrie.",
     "audience": "Les utilisateurs de VS Code et JetBrains, anciens de Roo Code compris, qui veulent d’abord les faits sur les données, les modèles locaux et le coût.",
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Oui, avec en plus une protection des commandes en option : selon sa documentation, Zoo Code prend en charge Ollama et LM Studio, fonctionne hors ligne une fois le modèle téléchargé et peut exécuter les commandes autorisées tandis que les commandes bloquées attendent votre accord.",
         "bullets": [
           "Apache-2.0 ; VS Code Marketplace, Open VSX, JetBrains Marketplace et fichiers .vsix.",
-          "Dernière version lue : v3.104.1, publiée le 21 décembre 2026.",
+          "Dernière version : v3.104.1, publiée le 21 décembre 2026.",
           "L’extension est gratuite avec votre clé ; les offres d’équipe et la passerelle de modèles sont payantes."
         ],
         "updatedDate": "2026-12-25"
@@ -1288,7 +1288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Code Review: sucesor de Roo Code con guardia de comandos",
     "seoTitle": "Zoo Code Review: sucesor de Roo Code con guardia",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) es una extensión de agente de programación para VS Code y JetBrains con licencia Apache-2.0 que, según sus responsables, continúa el proyecto Roo Code. Usa modelos locales con Ollama o LM Studio, o proveedores en la nube. Revisa la telemetría antes de empezar: la última versión leída envía datos de uso mientras no lo rechaces.",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) es una extensión de agente de programación para VS Code y JetBrains con licencia Apache-2.0 que, según sus responsables, continúa el proyecto Roo Code. Usa modelos locales con Ollama o LM Studio, o proveedores en la nube. Revisa la telemetría antes de empezar: la versión actual, v3.104.1, envía datos de uso mientras no lo rechaces.",
     "metaDescription": "Zoo Code Review: agente gratuito Apache-2.0 que continúa Roo Code, con guardia de comandos opcional, Ollama y LM Studio, instalación y privacidad.",
     "twitterDescription": "Zoo Code Review: el sucesor de Roo Code con guardia de comandos opcional y modelos locales. Instalación, límites y telemetría.",
     "audience": "Usuarios de VS Code y JetBrains, incluidos los de Roo Code, que necesitan antes los datos sobre privacidad, modelos locales y coste.",
@@ -1312,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Sí, y además ofrece una protección de comandos opcional: según su documentación, Zoo Code admite Ollama y LM Studio, funciona sin conexión con el modelo descargado y puede ejecutar los comandos permitidos mientras los bloqueados esperan aprobación.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace y archivos .vsix.",
-          "Última versión leída: v3.104.1, publicada el 21 de diciembre de 2026.",
+          "Última versión: v3.104.1, publicada el 21 de diciembre de 2026.",
           "La extensión es gratis con tu clave; los planes de equipo y la pasarela de modelos son de pago."
         ],
         "updatedDate": "2026-12-25"
@@ -1710,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Code Review: sucessor do Roo Code com guarda de comandos",
     "seoTitle": "Zoo Code Review: sucessor do Roo Code com guarda",
-    "intro": "O [Zoo Code](https://www.zoocode.dev/) é uma extensão de agente de programação para VS Code e JetBrains, com licença Apache-2.0, que segundo seus mantenedores continua o projeto Roo Code. Usa modelos locais via Ollama ou LM Studio, ou provedores em nuvem. Confira a telemetria antes de começar: a última versão lida envia dados de uso enquanto você não recusar.",
+    "intro": "O [Zoo Code](https://www.zoocode.dev/) é uma extensão de agente de programação para VS Code e JetBrains, com licença Apache-2.0, que segundo seus mantenedores continua o projeto Roo Code. Usa modelos locais via Ollama ou LM Studio, ou provedores em nuvem. Confira a telemetria antes de começar: a versão atual, v3.104.1, envia dados de uso enquanto você não recusar.",
     "metaDescription": "Zoo Code Review: agente gratuito Apache-2.0 que continua o Roo Code, com guarda de comandos opcional, Ollama e LM Studio, instalação e privacidade.",
     "twitterDescription": "Zoo Code Review: o sucessor do Roo Code com guarda de comandos opcional e modelos locais. Instalação, limites e telemetria.",
     "audience": "Usuários de VS Code e JetBrains, inclusive do Roo Code, que precisam antes dos fatos sobre dados, modelos locais e custo.",
@@ -1734,7 +1734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Sim, e ainda oferece uma proteção de comandos opcional: segundo a documentação, o Zoo Code suporta Ollama e LM Studio, funciona offline com o modelo baixado e pode executar os comandos permitidos enquanto os bloqueados aguardam aprovação.",
         "bullets": [
           "Apache-2.0; VS Code Marketplace, Open VSX, JetBrains Marketplace e arquivos .vsix.",
-          "Última versão lida: v3.104.1, publicada em 21 de dezembro de 2026.",
+          "Última versão: v3.104.1, publicada em 21 de dezembro de 2026.",
           "A extensão é grátis com sua chave; os planos de equipe e o gateway de modelos são pagos."
         ],
         "updatedDate": "2026-12-25"
@@ -2132,7 +2132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Codeレビュー：コマンド保護付きRoo Code後継",
     "seoTitle": "Zoo Codeレビュー：コマンド保護付きRoo Code後継",
-    "intro": "[Zoo Code](https://www.zoocode.dev/)は、VS CodeとJetBrains向けのApache-2.0のコーディングエージェント拡張機能です。開発チームによるとRoo Codeの開発を引き継いでいます。OllamaやLM Studioのローカルモデル、またはクラウド提供元を使えます。始める前にテレメトリー設定を確認してください。確認した最新版は拒否しない限り利用データを送ります。",
+    "intro": "[Zoo Code](https://www.zoocode.dev/)は、VS CodeとJetBrains向けのApache-2.0のコーディングエージェント拡張機能です。開発チームによるとRoo Codeの開発を引き継いでいます。OllamaやLM Studioのローカルモデル、またはクラウド提供元を使えます。始める前にテレメトリー設定を確認してください。最新版のv3.104.1は拒否しない限り利用データを送ります。",
     "metaDescription": "Zoo Codeレビュー：Roo Codeを引き継ぐ無料のApache-2.0エージェント。任意のコマンド保護、OllamaとLM Studio対応、設定手順とプライバシー。",
     "twitterDescription": "Zoo Codeレビュー：任意のコマンド保護とローカルモデルに対応したRoo Codeの後継。設定手順と注意点。",
     "audience": "VS CodeやJetBrainsの利用者（Roo Codeの元利用者を含む）で、データ、ローカルモデル、費用を先に知りたい人。",
@@ -2156,7 +2156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "はい。任意のコマンド保護機能もあります。ドキュメントによるとOllamaとLM Studioに対応し、モデル取得後はオフラインでも使え、許可されたコマンドは自動実行、ブロックされたコマンドは承認待ちにできます。",
         "bullets": [
           "Apache-2.0。VS Code Marketplace、Open VSX、JetBrains Marketplace、.vsixで入手できます。",
-          "確認した最新版は2026年12月21日公開のv3.104.1です。",
+          "最新版は2026年12月21日公開のv3.104.1です。",
           "自分のキーなら拡張機能は無料で、チーム向けプランとモデルゲートウェイは有料です。"
         ],
         "updatedDate": "2026-12-25"
@@ -2554,7 +2554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Code 评测：带命令防护的 Roo Code 继任者",
     "seoTitle": "Zoo Code 评测：带命令防护的 Roo Code 继任者",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) 是面向 VS Code 和 JetBrains 的 Apache-2.0 编程智能体扩展，维护者称其延续了 Roo Code 项目。它可通过 Ollama 或 LM Studio 使用本地模型，也可使用云端服务商。开始前请检查遥测设置：本页读取的最新版本在你拒绝之前会发送使用数据。",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) 是面向 VS Code 和 JetBrains 的 Apache-2.0 编程智能体扩展，维护者称其延续了 Roo Code 项目。它可通过 Ollama 或 LM Studio 使用本地模型，也可使用云端服务商。开始前请检查遥测设置：当前最新版本 v3.104.1 在你拒绝之前会发送使用数据。",
     "metaDescription": "Zoo Code 评测：延续 Roo Code 的免费 Apache-2.0 编程智能体，提供可选命令防护，支持 Ollama 与 LM Studio，附设置步骤和隐私提示。",
     "twitterDescription": "Zoo Code 评测：带可选命令防护、支持本地模型的 Roo Code 继任者。设置、限制与遥测。",
     "audience": "VS Code 和 JetBrains 用户（含原 Roo Code 用户），需要先了解数据、本地模型和费用情况。",
@@ -2578,7 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "可以，并且还有可选的命令防护：文档显示 Zoo Code 支持 Ollama 和 LM Studio，下载模型后可离线使用，允许的命令可自动执行，被拦截的命令等待批准。",
         "bullets": [
           "Apache-2.0；可从 VS Code Marketplace、Open VSX、JetBrains Marketplace 或 .vsix 文件安装。",
-          "读取到的最新版本为2026年12月21日发布的 v3.104.1。",
+          "最新版本为2026年12月21日发布的 v3.104.1。",
           "使用自己的密钥时扩展免费；团队方案和模型网关收费。"
         ],
         "updatedDate": "2026-12-25"
@@ -2976,7 +2976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "مراجعة Zoo Code: خليفة Roo Code مع حارس للأوامر",
     "seoTitle": "مراجعة Zoo Code: خليفة Roo Code مع حارس للأوامر",
-    "intro": "[Zoo Code](https://www.zoocode.dev/) إضافة لوكيل برمجة في VS Code وJetBrains برخصة Apache-2.0، ويقول القائمون عليها إنها تواصل مشروع Roo Code. تستخدم نماذج محلية عبر Ollama أو LM Studio، أو مزوّدين سحابيين. تحقّق من إعداد القياس عن بُعد قبل البدء: فأحدث إصدار قرأناه يرسل بيانات الاستخدام ما لم ترفض.",
+    "intro": "[Zoo Code](https://www.zoocode.dev/) إضافة لوكيل برمجة في VS Code وJetBrains برخصة Apache-2.0، ويقول القائمون عليها إنها تواصل مشروع Roo Code. تستخدم نماذج محلية عبر Ollama أو LM Studio، أو مزوّدين سحابيين. تحقّق من إعداد القياس عن بُعد قبل البدء: فالإصدار الحالي v3.104.1 يرسل بيانات الاستخدام ما لم ترفض.",
     "metaDescription": "مراجعة Zoo Code: وكيل مجاني برخصة Apache-2.0 يواصل Roo Code، مع حارس أوامر اختياري ودعم Ollama وLM Studio وخطوات الإعداد والخصوصية.",
     "twitterDescription": "مراجعة Zoo Code: خليفة Roo Code مع حارس أوامر اختياري ونماذج محلية. الإعداد والحدود والقياس عن بُعد.",
     "audience": "مستخدمو VS Code وJetBrains، ومنهم مستخدمو Roo Code السابقون، الذين يحتاجون أولًا إلى معرفة البيانات والنماذج المحلية والتكلفة.",
@@ -3000,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "نعم، ويضيف حماية اختيارية للأوامر: بحسب توثيقه يدعم Zoo Code برنامجي Ollama وLM Studio، ويعمل دون اتصال بعد تنزيل النموذج، ويمكنه تنفيذ الأوامر المسموحة تلقائيًا بينما تنتظر المحظورة موافقتك.",
         "bullets": [
           "رخصة Apache-2.0؛ متاح في VS Code Marketplace وOpen VSX وJetBrains Marketplace وملفات ‎.vsix.",
-          "أحدث إصدار قرأناه: v3.104.1، نُشر في 21 ديسمبر 2026.",
+          "أحدث إصدار: v3.104.1، نُشر في 21 ديسمبر 2026.",
           "الإضافة مجانية بمفتاحك الخاص؛ أما خطط الفرق وبوابة النماذج فمدفوعة."
         ],
         "updatedDate": "2026-12-25"
@@ -3398,7 +3398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "Zoo Code 리뷰: 명령 보호를 갖춘 Roo Code 후속작",
     "seoTitle": "Zoo Code 리뷰: 명령 보호를 갖춘 Roo Code 후속작",
-    "intro": "[Zoo Code](https://www.zoocode.dev/)는 VS Code와 JetBrains용 Apache-2.0 코딩 에이전트 확장입니다. 관리자에 따르면 Roo Code 프로젝트를 이어갑니다. Ollama나 LM Studio의 로컬 모델 또는 클라우드 제공업체를 씁니다. 시작 전에 원격 측정 설정을 확인하세요. 여기서 확인한 최신 버전은 거부하지 않으면 사용 데이터를 보냅니다.",
+    "intro": "[Zoo Code](https://www.zoocode.dev/)는 VS Code와 JetBrains용 Apache-2.0 코딩 에이전트 확장입니다. 관리자에 따르면 Roo Code 프로젝트를 이어갑니다. Ollama나 LM Studio의 로컬 모델 또는 클라우드 제공업체를 씁니다. 시작 전에 원격 측정 설정을 확인하세요. 현재 최신 버전 v3.104.1은 거부하지 않으면 사용 데이터를 보냅니다.",
     "metaDescription": "Zoo Code 리뷰: Roo Code를 잇는 무료 Apache-2.0 에이전트. 선택형 명령 보호, Ollama·LM Studio 지원, 설정 단계와 개인정보를 정리했습니다.",
     "twitterDescription": "Zoo Code 리뷰: 선택형 명령 보호와 로컬 모델을 지원하는 Roo Code 후속작. 설정, 한계, 원격 측정.",
     "audience": "VS Code와 JetBrains 사용자(기존 Roo Code 사용자 포함)로 데이터, 로컬 모델, 비용을 먼저 확인하려는 분.",
@@ -3422,7 +3422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "네, 선택형 명령 보호 기능도 있습니다. 문서에 따르면 Zoo Code는 Ollama와 LM Studio를 지원하고 모델을 받으면 오프라인에서도 작동하며, 허용된 명령은 자동 실행하고 차단된 명령은 승인을 기다리게 할 수 있습니다.",
         "bullets": [
           "Apache-2.0. VS Code Marketplace, Open VSX, JetBrains Marketplace, .vsix 파일로 제공합니다.",
-          "확인한 최신 버전은 2026년 12월 21일에 공개된 v3.104.1입니다.",
+          "최신 버전은 2026년 12월 21일에 공개된 v3.104.1입니다.",
           "본인 키를 쓰면 확장은 무료이며 팀 요금제와 모델 게이트웨이는 유료입니다."
         ],
         "updatedDate": "2026-12-25"

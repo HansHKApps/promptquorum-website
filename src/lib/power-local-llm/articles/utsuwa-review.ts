@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Is Utsuwa worth trying as an open-source AI companion with a 3D avatar?",
-        "answer": "Yes, for a trial: per the maker it can run fully offline with on-device providers. It is worth a trial if you want a customizable companion with an avatar and a voice and are happy to bring your own model provider. The maker labels the software beta and the desktop builds unsigned, and the privacy picture depends on the providers you connect.",
+        "answer": "Yes, for a trial: per the maker it can run fully offline with on-device providers. It suits you if you want a customizable companion with an avatar and a voice and are happy to bring your own model provider. The maker labels the software beta and the desktop builds unsigned, and the privacy picture depends on the providers you connect.",
         "bullets": [
           "Start in the browser at app.utsuwa.ai, or install the desktop beta from GitHub Releases; the maker says the desktop builds are unsigned, so your operating system will warn you on first launch.",
           "Privacy depends on your setup: per the maker, desktop requests go straight to the provider you choose, and a setup with an on-device model, speech and transcription keeps everything on your device.",
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "Privacy and Open Questions",
+        "label": "Privacy",
         "anchor": "privacy"
       },
       {
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Platforms: a browser version at app.utsuwa.ai plus desktop builds for macOS, Windows and Linux; the maker labels the desktop app beta and unsigned.",
           "Features per the README: VRM avatars, voice input and output, lip sync, a relationship system with dating-sim style stages, semantic memory, photo mode, MCP tools and a desktop overlay.",
           "Maker: Juice Boxx Games LLC, which its privacy policy and terms describe as a limited liability company formed in Ohio, USA. Per its terms the app is for adults aged 18 and over.",
-          "Activity: version 0.24.0 was published on 18 December 2026 and the last change on GitHub is dated 21 December 2026, so no stale-project warning applies."
+          "Activity: version 0.24.0 was published on 18 December 2026 and the last change on GitHub is dated 21 December 2026."
         ],
         "callouts": [
           {
@@ -340,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "Privacy and Open Questions",
+        "title": "Privacy",
         "content": [
           "**The maker says Utsuwa has no accounts, no analytics and no ads, and that conversations, memories, settings and API keys are stored on your device.** According to its privacy policy (effective 3 July 2026), what happens to a message afterwards depends on the provider you chose. What to weigh:"
         ],
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Lohnt sich Utsuwa als quelloffener KI-Begleiter mit 3D-Avatar?",
-        "answer": "Ja, für einen Versuch: Laut Entwickler läuft er mit lokalen Anbietern vollständig offline. Ein Test lohnt sich, wenn Sie einen anpassbaren Begleiter mit Avatar und Stimme möchten und Ihren eigenen Modellanbieter mitbringen. Der Entwickler bezeichnet die Software als Beta und die Desktop-Builds als unsigniert, und der Datenschutz hängt von den angebundenen Anbietern ab.",
+        "answer": "Ja, für einen Versuch: Laut Entwickler läuft er mit lokalen Anbietern vollständig offline. Er passt, wenn Sie einen anpassbaren Begleiter mit Avatar und Stimme möchten und Ihren eigenen Modellanbieter mitbringen. Der Entwickler bezeichnet die Software als Beta und die Desktop-Builds als unsigniert, und der Datenschutz hängt von den angebundenen Anbietern ab.",
         "bullets": [
           "Starten Sie im Browser unter app.utsuwa.ai oder installieren Sie die Desktop-Beta von GitHub Releases; laut Entwickler sind die Desktop-Builds unsigniert, daher warnt Ihr Betriebssystem beim ersten Start.",
           "Der Datenschutz hängt von Ihrer Einrichtung ab: Laut Entwickler gehen Anfragen der Desktop-App direkt an den gewählten Anbieter, und mit einem Modell, Sprachausgabe und Transkription auf dem Gerät bleibt alles auf Ihrem Gerät.",
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "Datenschutz und offene Fragen",
+        "label": "Datenschutz",
         "anchor": "privacy"
       },
       {
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plattformen: eine Browser-Version unter app.utsuwa.ai sowie Desktop-Builds für macOS, Windows und Linux; der Entwickler bezeichnet die Desktop-App als Beta und unsigniert.",
           "Funktionen laut README: VRM-Avatare, Spracheingabe und -ausgabe, Lippensynchronisation, ein Beziehungssystem mit Stufen im Stil von Dating-Simulationen, semantisches Gedächtnis, Fotomodus, MCP-Werkzeuge und ein Desktop-Overlay.",
           "Entwickler: Juice Boxx Games LLC, laut Datenschutzerklärung und Nutzungsbedingungen eine in Ohio, USA, gegründete Gesellschaft mit beschränkter Haftung (LLC). Laut den Bedingungen ist die App für Erwachsene ab 18 Jahren.",
-          "Aktivität: Version 0.24.0 erschien am 18. Dezember 2026, und die letzte Änderung auf GitHub stammt vom 21. Dezember 2026; eine Warnung vor einem veralteten Projekt gilt daher nicht."
+          "Aktivität: Version 0.24.0 erschien am 18. Dezember 2026, und die letzte Änderung auf GitHub stammt vom 21. Dezember 2026."
         ],
         "callouts": [
           {
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Leere Modellliste in der Browser-Version: Ollama lehnt die Origin ab; OLLAMA_ORIGINS setzen und neu starten.",
           "Liste bleibt leer, meist unter Windows: http://127.0.0.1:11434 statt localhost versuchen.",
           "Mikrofontaste in der Desktop-App ohne Wirkung: Nötig ist ein lokaler Spracherkennungsserver oder ein Groq- bzw. OpenAI-Schlüssel.",
-          "Spielstände nicht exportieren: Die App ist Beta, frühe Versionen bleiben nicht unbedingt kompatibel."
+          "Speicherstände nicht exportieren: Die App ist Beta, frühe Versionen bleiben nicht unbedingt kompatibel."
         ]
       },
       "pricing": {
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "Datenschutz und offene Fragen",
+        "title": "Datenschutz",
         "content": [
           "**Der Entwickler sagt, Utsuwa habe keine Konten, keine Analyse und keine Werbung, und Gespräche, Erinnerungen, Einstellungen und API-Schlüssel lägen auf Ihrem Gerät.** Laut Datenschutzerklärung (gültig ab 3. Juli 2026) hängt es vom gewählten Anbieter ab, was danach mit einer Nachricht geschieht. Was Sie abwägen sollten:"
         ],
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "Utsuwa wirkt wie ein vernünftiger quelloffener Begleiter für einen Test, wenn Sie einen 3D-VRM-Avatar mit Stimme und Gedächtnis möchten, volljährig sind und gern Ihre eigenen Modellanbieter anbinden, in der Cloud oder auf dem Gerät, im Browser oder in der Desktop-Beta.",
+          "Utsuwa wirkt wie ein vernünftiger quelloffener Begleiter zum Ausprobieren, wenn Sie einen 3D-VRM-Avatar mit Stimme und Gedächtnis möchten, volljährig sind und gern Ihre eigenen Modellanbieter anbinden, in der Cloud oder auf dem Gerät, im Browser oder in der Desktop-Beta.",
           "Die Vorbehalte: Der Entwickler nennt die Software Beta und die Desktop-Builds unsigniert, und der Datenschutz hängt von den angebundenen Anbietern ab. Wenn Sie heute eine Mobil-App oder Live2D-Avatare brauchen, vergleichen Sie die Alternativen oben."
         ]
       },
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/utsuwa-review-hero-fr.webp",
     "title": "Utsuwa Review : compagnon IA 3D utilisable hors ligne",
     "seoTitle": "Utsuwa AI Review : compagnon 3D utilisable hors ligne",
-    "intro": "Utsuwa est une application de compagnon IA open source qui, selon son éditeur Juice Boxx Games LLC, donne à un modèle de langage un avatar VRM 3D, une voix parlée et une mémoire. Elle fonctionne dans un navigateur ou en version bêta de bureau pour macOS, Windows et Linux. Ce test présente ce que l’éditeur documente, où vont vos données selon les fournisseurs que vous connectez et ce qui reste non vérifié.",
+    "intro": "Utsuwa est une application de compagnon IA open source qui, selon son éditeur Juice Boxx Games LLC, donne à un modèle de langage un avatar VRM 3D, une voix parlée et une mémoire. Elle fonctionne dans un navigateur ou en version bêta de bureau pour macOS, Windows et Linux. Cet avis présente ce que l’éditeur documente, où vont vos données selon les fournisseurs que vous connectez et ce qui reste non vérifié.",
     "metaDescription": "Utsuwa Review : compagnon IA 3D gratuit (AGPL-3.0), hors ligne possible avec Ollama ou LM Studio selon l’éditeur. Installation, mémoire, données.",
     "twitterDescription": "Utsuwa Review : compagnon IA open source avec avatar VRM 3D, voix et mémoire. Fournisseurs cloud ou sur l’appareil, selon l’éditeur.",
     "audience": "Amateurs qui veulent un compagnon IA open source avec avatar 3D et voix, qui choisissent et configurent volontiers leurs fournisseurs de modèles, et qui sont majeurs, comme l’exigent les conditions d’utilisation de l’éditeur.",
@@ -942,7 +942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "Utsuwa vaut-il l’essai comme compagnon IA open source avec avatar 3D ?",
-        "answer": "Oui, pour un essai : selon l’éditeur, il peut fonctionner hors ligne avec des fournisseurs locaux. Il vaut l’essai si vous voulez un compagnon personnalisable avec avatar et voix et si vous apportez votre propre fournisseur de modèle. L’éditeur qualifie le logiciel de bêta et les versions de bureau de non signées, et la confidentialité dépend des fournisseurs que vous connectez.",
+        "answer": "Oui, pour un essai : selon l’éditeur, il peut fonctionner hors ligne avec des fournisseurs locaux. Il vous conviendra si vous voulez un compagnon personnalisable avec avatar et voix et si vous apportez votre propre fournisseur de modèle. L’éditeur qualifie le logiciel de bêta et les versions de bureau de non signées, et la confidentialité dépend des fournisseurs que vous connectez.",
         "bullets": [
           "Commencez dans le navigateur sur app.utsuwa.ai ou installez la bêta de bureau depuis GitHub Releases ; selon l’éditeur, les versions de bureau ne sont pas signées, donc votre système d’exploitation vous avertira au premier lancement.",
           "La confidentialité dépend de votre configuration : selon l’éditeur, les requêtes de l’application de bureau vont directement au fournisseur choisi, et avec un modèle, une voix et une transcription sur l’appareil, tout reste sur votre appareil.",
@@ -993,7 +993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "Confidentialité et questions ouvertes",
+        "label": "Confidentialité",
         "anchor": "privacy"
       },
       {
@@ -1038,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plateformes : une version navigateur sur app.utsuwa.ai et des versions de bureau pour macOS, Windows et Linux ; l’éditeur qualifie l’application de bureau de bêta non signée.",
           "Fonctions selon le README : avatars VRM, entrée et sortie vocales, synchronisation labiale, système de relation en étapes inspirées des jeux de rencontre, mémoire sémantique, mode photo, outils MCP et surcouche de bureau.",
           "Éditeur : Juice Boxx Games LLC, que sa politique de confidentialité et ses conditions d’utilisation décrivent comme une société à responsabilité limitée constituée dans l’Ohio, aux États-Unis. Selon ses conditions, l’application est réservée aux adultes de 18 ans et plus.",
-          "Activité : la version 0.24.0 est parue le 18 décembre 2026 et la dernière modification sur GitHub date du 21 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique donc."
+          "Activité : la version 0.24.0 est parue le 18 décembre 2026 et la dernière modification sur GitHub date du 21 décembre 2026."
         ],
         "callouts": [
           {
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "Confidentialité et questions ouvertes",
+        "title": "Confidentialité",
         "content": [
           "**L’éditeur affirme qu’Utsuwa n’a ni comptes, ni analyse d’audience, ni publicité, et que conversations, souvenirs, réglages et clés d’API sont stockés sur votre appareil.** Selon sa politique de confidentialité (en vigueur depuis le 3 juillet 2026), le sort d’un message ensuite dépend du fournisseur choisi. À prendre en compte :"
         ],
@@ -1349,9 +1349,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Pour aller plus loin",
         "items": [
-          "[Test d’AIRI](/fr/power-local-llm/airi-review) — un compagnon open source avec chat vocal et personnages Live2D ou VRM.",
-          "[Test d’Open-LLM-VTuber](/fr/power-local-llm/open-llm-vtuber-review) — un compagnon de chat vocal auto-hébergé avec avatar Live2D.",
-          "[Test de SillyTavern](/fr/local-llms/sillytavern-review) — une interface de chat de personnages avec lorebooks.",
+          "[AIRI Review](/fr/power-local-llm/airi-review) — un compagnon open source avec chat vocal et personnages Live2D ou VRM.",
+          "[Open-LLM-VTuber Review](/fr/power-local-llm/open-llm-vtuber-review) — un compagnon de chat vocal auto-hébergé avec avatar Live2D.",
+          "[SillyTavern Review](/fr/local-llms/sillytavern-review) — une interface de chat de personnages avec lorebooks.",
           "[L’annuaire complet des logiciels de LLM locaux](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "3DアバターつきのオープンソースAIコンパニオンとして、Utsuwaは試す価値がありますか？",
-        "answer": "はい、試す価値があります。開発元によるとローカルの提供元を使えばオフラインで動きます。アバターと音声を備えたカスタマイズ可能なコンパニオンがほしく、自分でモデルプロバイダーを用意できるなら、試す価値があります。開発元はソフトウェアをベータ、デスクトップ版を未署名としており、プライバシーは接続するプロバイダーしだいです。",
+        "answer": "はい、試す価値があります。開発元によるとローカルの提供元を使えばオフラインで動きます。アバターと音声を備えたカスタマイズ可能なコンパニオンがほしく、自分でモデルプロバイダーを用意できる人に向いています。開発元はソフトウェアをベータ、デスクトップ版を未署名としており、プライバシーは接続するプロバイダーしだいです。",
         "bullets": [
           "まずapp.utsuwa.aiのブラウザ版で試すか、GitHub Releasesからデスクトップ版（ベータ）をインストールします。開発元によるとデスクトップ版は未署名のため、初回起動時にOSが警告を表示します。",
           "プライバシーは構成しだいです。開発元によると、デスクトップ版のリクエストは選んだプロバイダーへ直接送られ、モデル・音声・文字起こしをすべて端末上で動かす構成なら、データは端末の外に出ません。",
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "プライバシーと未解決の点",
+        "label": "プライバシー",
         "anchor": "privacy"
       },
       {
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "プラットフォーム：app.utsuwa.aiのブラウザ版と、macOS・Windows・Linux向けのデスクトップ版。開発元はデスクトップ版をベータ・未署名としています。",
           "READMEによる機能：VRMアバター、音声の入力と出力、リップシンク、恋愛シミュレーション風の段階をもつ関係システム、意味ベースの記憶、フォトモード、MCPツール、デスクトップのオーバーレイ。",
           "開発元：Juice Boxx Games LLC。プライバシーポリシーと利用規約は、米国オハイオ州で設立された有限責任会社と説明しています。規約によると、アプリは18歳以上の成人向けです。",
-          "更新状況：バージョン0.24.0は2026年12月18日に公開され、GitHubの最終更新は2026年12月21日のため、放置プロジェクトの警告は該当しません。"
+          "更新状況：バージョン0.24.0は2026年12月18日に公開され、GitHubの最終更新は2026年12月21日です。"
         ],
         "callouts": [
           {
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "プライバシーと未解決の点",
+        "title": "プライバシー",
         "content": [
           "**開発元は、Utsuwaにはアカウントも分析もなく、広告もなく、会話、記憶、設定、APIキーは端末に保存されると述べています。** プライバシーポリシー（2026年7月3日施行）によると、メッセージがその後どう扱われるかは、選んだプロバイダーしだいです。検討すべき点："
         ],
@@ -1834,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "Utsuwa 作为带 3D 形象的开源 AI 伴侣值得一试吗？",
-        "answer": "可以一试：开发者称配合本地服务可离线运行。如果你想要可自定义、带形象和语音的伴侣，并且愿意自备模型服务商，值得一试。开发者将该软件标为测试版，桌面版未签名，隐私情况取决于你接入的服务商。",
+        "answer": "可以一试：开发者称配合本地服务可离线运行。如果你想要可自定义、带形象和语音的伴侣，并且愿意自备模型服务商，它会适合你。开发者将该软件标为测试版，桌面版未签名，隐私情况取决于你接入的服务商。",
         "bullets": [
           "可先在浏览器打开 app.utsuwa.ai，或从 GitHub Releases 安装桌面测试版；据开发者介绍，桌面版未签名，首次启动时系统会给出警告。",
           "隐私取决于你的配置：据开发者介绍，桌面版的请求直接发往你选择的服务商；若模型、语音和转写都在设备上运行，数据全程留在你的设备上。",
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "隐私与未解问题",
+        "label": "隐私",
         "anchor": "privacy"
       },
       {
@@ -1930,7 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "平台：app.utsuwa.ai 上的浏览器版，以及适用于 macOS、Windows 和 Linux 的桌面版；开发者将桌面版标为测试版且未签名。",
           "README 列出的功能：VRM 形象、语音输入与输出、口型同步、带恋爱模拟游戏式阶段的关系系统、语义记忆、拍照模式、MCP 工具和桌面悬浮层。",
           "开发者：Juice Boxx Games LLC，其隐私政策和使用条款称其为在美国俄亥俄州成立的有限责任公司。据条款，该应用面向年满 18 岁的成年人。",
-          "活跃度：0.24.0 版本发布于 2026 年 12 月 18 日，GitHub 上最近一次改动是 2026 年 12 月 21 日，因此不适用“项目已停更”警告。"
+          "活跃度：0.24.0 版本发布于 2026 年 12 月 18 日，GitHub 上最近一次改动是 2026 年 12 月 21 日。"
         ],
         "callouts": [
           {
@@ -2131,7 +2131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "隐私与未解问题",
+        "title": "隐私",
         "content": [
           "**开发者称，Utsuwa 没有账号、没有数据分析、没有广告，对话、记忆、设置和 API 密钥都保存在你的设备上。** 据其隐私政策（2026 年 7 月 3 日生效），消息之后如何处理取决于你选择的服务商。需要权衡的几点："
         ],
@@ -2280,7 +2280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿Merece la pena probar Utsuwa como compañero de IA de código abierto con avatar 3D?",
-        "answer": "Sí, para probarlo: según el desarrollador, puede funcionar sin conexión con proveedores locales. Merece una prueba si quieres un compañero personalizable con avatar y voz y traes tu propio proveedor de modelos. El desarrollador califica el software de beta y las compilaciones de escritorio de sin firmar, y la privacidad depende de los proveedores que conectes.",
+        "answer": "Sí, para probarlo: según el desarrollador, puede funcionar sin conexión con proveedores locales. Te encajará si quieres un compañero personalizable con avatar y voz y traes tu propio proveedor de modelos. El desarrollador califica el software de beta y las compilaciones de escritorio de sin firmar, y la privacidad depende de los proveedores que conectes.",
         "bullets": [
           "Empieza en el navegador en app.utsuwa.ai o instala la beta de escritorio desde GitHub Releases; según el desarrollador, las compilaciones de escritorio no están firmadas, así que tu sistema operativo mostrará una advertencia en el primer arranque.",
           "La privacidad depende de tu configuración: según el desarrollador, las solicitudes de la app de escritorio van directas al proveedor que elijas, y con un modelo, voz y transcripción en el dispositivo todo permanece en él.",
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "Privacidad y preguntas abiertas",
+        "label": "Privacidad",
         "anchor": "privacy"
       },
       {
@@ -2376,7 +2376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plataformas: una versión de navegador en app.utsuwa.ai y compilaciones de escritorio para macOS, Windows y Linux; el desarrollador califica la app de escritorio de beta y sin firmar.",
           "Funciones según el README: avatares VRM, entrada y salida de voz, sincronización labial, un sistema de relación con etapas al estilo de los juegos de citas, memoria semántica, modo foto, herramientas MCP y una superposición de escritorio.",
           "Desarrollador: Juice Boxx Games LLC, que su política de privacidad y sus condiciones describen como una sociedad de responsabilidad limitada constituida en Ohio, EE. UU. Según sus condiciones, la app es para adultos de 18 años o más.",
-          "Actividad: la versión 0.24.0 se publicó el 18 de diciembre de 2026 y el último cambio en GitHub es del 21 de diciembre de 2026, por lo que no corresponde una advertencia de proyecto abandonado."
+          "Actividad: la versión 0.24.0 se publicó el 18 de diciembre de 2026 y el último cambio en GitHub es del 21 de diciembre de 2026."
         ],
         "callouts": [
           {
@@ -2577,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "Privacidad y preguntas abiertas",
+        "title": "Privacidad",
         "content": [
           "**El desarrollador dice que Utsuwa no tiene cuentas, ni analítica, ni anuncios, y que las conversaciones, los recuerdos, los ajustes y las claves de API se guardan en tu dispositivo.** Según su política de privacidad (vigente desde el 3 de julio de 2026), lo que ocurre después con un mensaje depende del proveedor que elijas. Qué conviene sopesar:"
         ],
@@ -2726,7 +2726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "Vale a pena testar o Utsuwa como companheiro de IA de código aberto com avatar 3D?",
-        "answer": "Sim, para testar: segundo o desenvolvedor, ele roda offline com provedores locais. Vale um teste se você quer um companheiro personalizável com avatar e voz e traz seu próprio provedor de modelos. O desenvolvedor classifica o software como beta e as versões para desktop como não assinadas, e a privacidade depende dos provedores que você conecta.",
+        "answer": "Sim, para testar: segundo o desenvolvedor, ele roda offline com provedores locais. Combina com você se quer um companheiro personalizável com avatar e voz e traz seu próprio provedor de modelos. O desenvolvedor classifica o software como beta e as versões para desktop como não assinadas, e a privacidade depende dos provedores que você conecta.",
         "bullets": [
           "Comece no navegador em app.utsuwa.ai ou instale a beta para desktop pelo GitHub Releases; segundo o desenvolvedor, as versões para desktop não são assinadas, então seu sistema operacional vai avisar na primeira execução.",
           "A privacidade depende da sua configuração: segundo o desenvolvedor, as requisições do app para desktop vão direto ao provedor escolhido, e com modelo, voz e transcrição no dispositivo tudo fica no seu dispositivo.",
@@ -2777,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "Privacidade e perguntas em aberto",
+        "label": "Privacidade",
         "anchor": "privacy"
       },
       {
@@ -2822,7 +2822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plataformas: uma versão para navegador em app.utsuwa.ai e versões para desktop em macOS, Windows e Linux; o desenvolvedor classifica o app para desktop como beta e não assinado.",
           "Recursos segundo o README: avatares VRM, entrada e saída de voz, sincronização labial, um sistema de relacionamento com etapas no estilo de jogos de namoro, memória semântica, modo foto, ferramentas MCP e uma sobreposição na área de trabalho.",
           "Desenvolvedor: Juice Boxx Games LLC, que sua política de privacidade e seus termos descrevem como uma sociedade de responsabilidade limitada constituída em Ohio, EUA. Segundo os termos, o app é para adultos com 18 anos ou mais.",
-          "Atividade: a versão 0.24.0 saiu em 18 de dezembro de 2026 e a última alteração no GitHub é de 21 de dezembro de 2026, portanto não se aplica aviso de projeto abandonado."
+          "Atividade: a versão 0.24.0 saiu em 18 de dezembro de 2026 e a última alteração no GitHub é de 21 de dezembro de 2026."
         ],
         "callouts": [
           {
@@ -3023,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "Privacidade e perguntas em aberto",
+        "title": "Privacidade",
         "content": [
           "**O desenvolvedor diz que o Utsuwa não tem contas, análise de uso nem anúncios, e que conversas, lembranças, configurações e chaves de API ficam no seu dispositivo.** Segundo sua política de privacidade (em vigor desde 3 de julho de 2026), o que acontece com uma mensagem depois depende do provedor escolhido. O que ponderar:"
         ],
@@ -3172,7 +3172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستحق Utsuwa التجربة كرفيق ذكاء اصطناعي مفتوح المصدر بصورة ثلاثية الأبعاد؟",
-        "answer": "نعم للتجربة: يقول المطوّر إنه يعمل دون إنترنت مع المزوّدين المحليين. يستحق التجربة إذا أردت رفيقًا قابلًا للتخصيص بصورة وصوت وكنت مستعدًا لجلب مزوّد النماذج الخاص بك. يصف المطوّر البرنامج بأنه تجريبي ونسخ سطح المكتب بأنها غير موقّعة، وتتوقف الخصوصية على المزوّدين الذين تربطهم.",
+        "answer": "نعم للتجربة: يقول المطوّر إنه يعمل دون إنترنت مع المزوّدين المحليين. يناسبك إذا أردت رفيقًا قابلًا للتخصيص بصورة وصوت وكنت مستعدًا لجلب مزوّد النماذج الخاص بك. يصف المطوّر البرنامج بأنه تجريبي ونسخ سطح المكتب بأنها غير موقّعة، وتتوقف الخصوصية على المزوّدين الذين تربطهم.",
         "bullets": [
           "ابدأ في المتصفح عبر app.utsuwa.ai أو ثبّت النسخة التجريبية لسطح المكتب من GitHub Releases؛ يقول المطوّر إن نسخ سطح المكتب غير موقّعة، لذا سيحذّرك نظام التشغيل عند أول تشغيل.",
           "تتوقف الخصوصية على إعدادك: بحسب المطوّر، تذهب طلبات تطبيق سطح المكتب مباشرة إلى المزوّد الذي تختاره، وعند تشغيل النموذج والصوت والتفريغ النصي على جهازك يبقى كل شيء على جهازك.",
@@ -3223,7 +3223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "الخصوصية وأسئلة مفتوحة",
+        "label": "الخصوصية",
         "anchor": "privacy"
       },
       {
@@ -3268,7 +3268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "المنصات: نسخة متصفح على app.utsuwa.ai ونسخ لسطح المكتب على macOS وWindows وLinux؛ ويصف المطوّر تطبيق سطح المكتب بأنه تجريبي وغير موقّع.",
           "الميزات بحسب README: صور رمزية VRM، إدخال الصوت وإخراجه، مزامنة الشفاه، نظام علاقة بمراحل على غرار ألعاب المواعدة، ذاكرة دلالية، وضع التصوير، أدوات MCP، وطبقة عرض على سطح المكتب.",
           "المطوّر: Juice Boxx Games LLC، التي تصفها سياسة الخصوصية والشروط بأنها شركة ذات مسؤولية محدودة تأسست في ولاية أوهايو بالولايات المتحدة. وبحسب الشروط، التطبيق للبالغين ممن بلغوا 18 عامًا فأكثر.",
-          "النشاط: صدر الإصدار 0.24.0 في 18 ديسمبر 2026، وآخر تغيير على GitHub بتاريخ 21 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف."
+          "النشاط: صدر الإصدار 0.24.0 في 18 ديسمبر 2026، وآخر تغيير على GitHub بتاريخ 21 ديسمبر 2026."
         ],
         "callouts": [
           {
@@ -3469,7 +3469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "الخصوصية وأسئلة مفتوحة",
+        "title": "الخصوصية",
         "content": [
           "**يقول المطوّر إن Utsuwa بلا حسابات ولا تحليلات ولا إعلانات، وإن المحادثات والذكريات والإعدادات ومفاتيح API تُخزَّن على جهازك.** وبحسب سياسة الخصوصية (سارية من 3 يوليو 2026) فإن ما يحدث للرسالة بعد ذلك يتوقف على المزوّد الذي تختاره. ما ينبغي وزنه:"
         ],
@@ -3618,7 +3618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "3D 아바타를 갖춘 오픈소스 AI 컴패니언으로서 Utsuwa를 써 볼 만합니까?",
-        "answer": "네, 써 볼 만합니다. 개발사에 따르면 로컬 제공자로 오프라인 실행이 가능합니다. 아바타와 음성을 갖춘 맞춤형 컴패니언을 원하고 직접 모델 제공자를 준비할 수 있다면 써 볼 만합니다. 개발사는 소프트웨어를 베타, 데스크톱 빌드를 서명되지 않은 것으로 표기하며, 개인정보 보호는 연결하는 제공자에 따라 달라집니다.",
+        "answer": "네, 써 볼 만합니다. 개발사에 따르면 로컬 제공자로 오프라인 실행이 가능합니다. 아바타와 음성을 갖춘 맞춤형 컴패니언을 원하고 직접 모델 제공자를 준비할 수 있는 분께 맞습니다. 개발사는 소프트웨어를 베타, 데스크톱 빌드를 서명되지 않은 것으로 표기하며, 개인정보 보호는 연결하는 제공자에 따라 달라집니다.",
         "bullets": [
           "app.utsuwa.ai의 브라우저 버전으로 시작하거나 GitHub Releases에서 데스크톱 베타를 설치하십시오. 개발사에 따르면 데스크톱 빌드는 서명되지 않아 처음 실행할 때 운영체제가 경고를 표시합니다.",
           "개인정보 보호는 구성에 달려 있습니다. 개발사에 따르면 데스크톱 앱의 요청은 선택한 제공자로 직접 전송되며, 모델·음성·전사를 모두 기기에서 실행하면 모든 데이터가 기기에 머뭅니다.",
@@ -3669,7 +3669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "pricing"
       },
       {
-        "label": "개인정보와 남은 질문",
+        "label": "개인정보",
         "anchor": "privacy"
       },
       {
@@ -3714,7 +3714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "플랫폼: app.utsuwa.ai의 브라우저 버전과 macOS, Windows, Linux용 데스크톱 빌드. 개발사는 데스크톱 앱을 베타이며 서명되지 않은 것으로 표기합니다.",
           "README가 밝히는 기능: VRM 아바타, 음성 입력과 출력, 립싱크, 연애 시뮬레이션 스타일의 단계가 있는 관계 시스템, 의미 기반 기억, 포토 모드, MCP 도구, 데스크톱 오버레이.",
           "개발사: Juice Boxx Games LLC. 개인정보 처리방침과 이용 약관은 미국 오하이오주에서 설립된 유한책임회사라고 설명합니다. 약관에 따르면 이 앱은 만 18세 이상 성인을 위한 것입니다.",
-          "활동: 버전 0.24.0은 2026년 12월 18일에 공개되었고 GitHub의 마지막 변경은 2026년 12월 21일이므로 방치된 프로젝트 경고는 해당하지 않습니다."
+          "활동: 버전 0.24.0은 2026년 12월 18일에 공개되었고 GitHub의 마지막 변경은 2026년 12월 21일입니다."
         ],
         "callouts": [
           {
@@ -3915,7 +3915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "privacy": {
         "id": "privacy",
-        "title": "개인정보와 남은 질문",
+        "title": "개인정보",
         "content": [
           "**개발사는 Utsuwa에 계정, 분석, 광고가 없으며 대화, 기억, 설정, API 키가 사용자의 기기에 저장된다고 밝힙니다.** 개인정보 처리방침(2026년 7월 3일 시행)에 따르면 메시지가 이후 어떻게 처리되는지는 선택한 제공자에 달려 있습니다. 따져 볼 점은 다음과 같습니다."
         ],

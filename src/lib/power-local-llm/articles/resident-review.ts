@@ -149,10 +149,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: App Store version 1.0 of 2 December 2026, GitHub release v1.0 of 4 December, latest commit 20 December; no stale-project warning applies.",
+          "Maintenance: App Store version 1.0 of 2 December 2026, GitHub release v1.0 of 4 December, latest commit 20 December.",
           "Price and license: free on the App Store, with no in-app purchases listed, and Apache 2.0 on GitHub.",
           "Limits: the Shortcuts action needs iOS 27 and the 27B model needs a 12 GB iPhone, per the maker.",
-          "Maker: the App Store seller is an individual developer, and the privacy page names no company address or country, so no headquarters flag is shown."
+          "Maker: the App Store seller is an individual developer, and the privacy page names no company address or country."
         ],
         "callouts": [
           {
@@ -169,8 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "What the website does not lead with: the [FAQ](https://getresident.app) says the Shortcuts action needs iOS 27, Apple Intelligence needs iOS 26 and a supported device, and the 27B model needs 12 GB; the site’s result of 382 of 398 test cases comes from a suite whose services are simulated, as the site itself notes.",
           "Known limits: the maker says a small model can make mistakes and is far below the models behind Claude Code or Codex; the store lists English only, the age rating is 16+ with “Unrestricted Web Access”, and the App Store build (1.0, 2 December 2026) is older than the repository’s latest changes.",
           "Be careful: per the [privacy page](https://getresident.app/privacy/), a web search sends its search terms, reading a page requests its address, a connector receives what a tool call asks for, and a server you add, such as Ollama, receives your chat; each of the first three has a switch in every agent.",
-          "Alternatives: [PocketPal AI](/power-local-llm/pocketpal-ai-review), [Off Grid](/power-local-llm/off-grid-ai-review) or [Private LLM](/power-local-llm/private-llm-review).",
-          "What this page adds: version, memory and data-flow limits from the store page, privacy page and repository in one place."
+          "Alternatives: [PocketPal AI](/power-local-llm/pocketpal-ai-review), [Off Grid](/power-local-llm/off-grid-ai-review) or [Private LLM](/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -385,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Who makes Resident?",
-            "a": "The App Store seller is an individual developer, and the privacy page names no company address or country, so the directory shows no headquarters flag."
+            "a": "The App Store seller is an individual developer, and the privacy page names no company address or country."
           },
           {
             "q": "What is the latest version of Resident?",
@@ -494,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Local AI Agents & Tool Use",
     "title": "Resident Review: KI-Agent, der Pull-Requests öffnet",
     "seoTitle": "Resident Review: KI-Agent, der Pull-Requests öffnet",
-    "intro": "Resident ist eine quelloffene iPhone- und iPad-App, die laut Hersteller kleine KI-Modelle auf dem Gerät ausführt und ihnen Werkzeuge wie Websuche, Dateibearbeitung und Konnektoren gibt. Diese Rezension gibt Website, Datenschutzseite, GitHub-Repository und App-Store-Eintrag wieder, gelesen am 26.",
+    "intro": "Resident ist eine quelloffene iPhone- und iPad-App, die laut Hersteller kleine KI-Modelle auf dem Gerät ausführt und ihnen Werkzeuge wie Websuche, Dateibearbeitung und Konnektoren gibt. Diese Rezension gibt Website, Datenschutzseite, GitHub-Repository und App-Store-Eintrag wieder, gelesen am 26. Dezember 2026.",
     "metaDescription": "Resident Review: Kostenlose iPhone-App (Apache 2.0), die kleinen lokalen Modellen Werkzeuge gibt und laut Hersteller sogar Pull-Requests öffnet.",
     "twitterDescription": "Resident Review: Ein iPhone-Agent mit lokalen Modellen, der laut Hersteller Dateien bearbeitet und Pull-Requests öffnet. Einrichtung und Modelle.",
     "audience": "Menschen, die wissen möchten, ob Resident lokale KI-Modelle und Agenten-Werkzeuge auf einem iPhone ausführt, welche Funktionen neuere iOS-Versionen oder mehr Speicher brauchen, was das Gerät verlassen kann und welche Angaben die Quellen unbestätigt lassen.",
@@ -615,10 +614,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: App-Store-Version 1.0 vom 2. Dezember 2026, GitHub-Release v1.0 vom 4. Dezember, jüngster Commit vom 20. Dezember; eine Veraltet-Warnung gilt nicht.",
+          "Pflege: App-Store-Version 1.0 vom 2. Dezember 2026, GitHub-Release v1.0 vom 4. Dezember, jüngster Commit vom 20. Dezember.",
           "Preis und Lizenz: im App Store kostenlos, ohne gelistete In-App-Käufe, und Apache 2.0 auf GitHub.",
           "Grenzen: Die Kurzbefehl-Aktion braucht iOS 27 und das 27B-Modell ein iPhone mit 12 GB, laut Hersteller.",
-          "Hersteller: Verkäufer im App Store ist ein einzelner Entwickler, und die Datenschutzseite nennt weder Firmenadresse noch Land, daher gibt es keine Länderflagge."
+          "Hersteller: Verkäufer im App Store ist ein einzelner Entwickler, und die Datenschutzseite nennt weder Firmenadresse noch Land."
         ],
         "callouts": [
           {
@@ -635,8 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Was die Website nicht vorn nennt: Die [FAQ](https://getresident.app) sagt, dass die Kurzbefehl-Aktion iOS 27 braucht, Apple Intelligence iOS 26 und ein unterstütztes Gerät, das 27B-Modell 12 GB; das Ergebnis von 382 von 398 Testfällen stammt laut Website aus einer Suite mit simulierten Diensten.",
           "Bekannte Grenzen: Der Hersteller sagt, ein kleines Modell mache Fehler und liege weit unter den Modellen hinter Claude Code oder Codex; der Store nennt nur Englisch, die Altersfreigabe ist 16+ mit „Unrestricted Web Access“, und der App-Store-Stand (1.0, 2. Dezember 2026) ist älter als die jüngsten Änderungen im Repository.",
           "Vorsicht: Laut [Datenschutzseite](https://getresident.app/privacy/) sendet eine Websuche ihre Suchbegriffe, ein Seitenabruf fragt die Adresse an, ein Konnektor erhält, was der Werkzeugaufruf verlangt, und ein von Ihnen ergänzter Server wie Ollama erhält Ihren Chat; die ersten drei haben in jedem Agenten einen Schalter.",
-          "Alternativen: [PocketPal AI](/de/power-local-llm/pocketpal-ai-review), [Off Grid](/de/power-local-llm/off-grid-ai-review) oder [Private LLM](/de/power-local-llm/private-llm-review).",
-          "Was diese Seite ergänzt: Version, Speicher- und Datenfluss-Grenzen aus Store-Seite, Datenschutzseite und Repository an einem Ort."
+          "Alternativen: [PocketPal AI](/de/power-local-llm/pocketpal-ai-review), [Off Grid](/de/power-local-llm/off-grid-ai-review) oder [Private LLM](/de/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -851,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wer steckt hinter Resident?",
-            "a": "Verkäufer im App Store ist ein einzelner Entwickler, und die Datenschutzseite nennt weder Firmenadresse noch Land, daher zeigt das Verzeichnis keine Länderflagge."
+            "a": "Verkäufer im App Store ist ein einzelner Entwickler, und die Datenschutzseite nennt weder Firmenadresse noch Land."
           },
           {
             "q": "Was ist die neueste Version von Resident?",
@@ -1015,10 +1013,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: versión 1.0 de App Store del 2 de diciembre de 2026, versión v1.0 de GitHub del 4 de diciembre, último commit del 20 de diciembre; no se aplica aviso de abandono.",
+          "Mantenimiento: versión 1.0 de App Store del 2 de diciembre de 2026, versión v1.0 de GitHub del 4 de diciembre, último commit del 20 de diciembre.",
           "Precio y licencia: gratis en App Store, sin compras integradas listadas, y Apache 2.0 en GitHub.",
           "Límites: la acción de Atajos exige iOS 27 y el modelo de 27B un iPhone de 12 GB, según el autor.",
-          "Creador: el vendedor en App Store es un desarrollador individual y la página de privacidad no indica dirección ni país, así que no se muestra bandera de sede."
+          "Creador: el vendedor en App Store es un desarrollador individual y la página de privacidad no indica dirección ni país."
         ],
         "callouts": [
           {
@@ -1035,8 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lo que el sitio web no destaca: las [preguntas frecuentes](https://getresident.app) dicen que la acción de Atajos exige iOS 27, Apple Intelligence iOS 26 y un dispositivo compatible, y el modelo de 27B 12 GB; el resultado de 382 de 398 casos de prueba procede, según el sitio, de una batería con servicios simulados.",
           "Límites conocidos: el autor dice que un modelo pequeño puede equivocarse y queda muy por debajo de los modelos que hay detrás de Claude Code o Codex; la tienda lista solo inglés, la clasificación por edad es 16+ con «Unrestricted Web Access», y la compilación de App Store (1.0, 2 de diciembre de 2026) es anterior a los últimos cambios del repositorio.",
           "Cuidado: según la [página de privacidad](https://getresident.app/privacy/), una búsqueda web envía sus términos, leer una página solicita su dirección, un conector recibe lo que pide la llamada de la herramienta y un servidor que añadas, como Ollama, recibe tu chat; los tres primeros tienen un interruptor en cada agente.",
-          "Alternativas: [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), [Off Grid](/es/power-local-llm/off-grid-ai-review) o [Private LLM](/es/power-local-llm/private-llm-review).",
-          "Lo que añade esta página: versión, límites de memoria y flujo de datos de la ficha de la tienda, la página de privacidad y el repositorio, en un solo lugar."
+          "Alternativas: [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), [Off Grid](/es/power-local-llm/off-grid-ai-review) o [Private LLM](/es/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -1251,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Quién crea Resident?",
-            "a": "El vendedor en App Store es un desarrollador individual y la página de privacidad no indica dirección ni país, así que el directorio no muestra bandera."
+            "a": "El vendedor en App Store es un desarrollador individual y la página de privacidad no indica dirección ni país."
           },
           {
             "q": "¿Cuál es la última versión de Resident?",
@@ -1415,10 +1412,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : version 1.0 de l’App Store du 2 décembre 2026, version GitHub v1.0 du 4 décembre, dernier commit du 20 décembre ; aucun avertissement d’abandon ne s’applique.",
+          "Maintenance : version 1.0 de l’App Store du 2 décembre 2026, version GitHub v1.0 du 4 décembre, dernier commit du 20 décembre.",
           "Prix et licence : gratuit sur l’App Store, sans achat intégré listé, et Apache 2.0 sur GitHub.",
           "Limites : l’action Raccourcis exige iOS 27 et le modèle 27B un iPhone de 12 Go, selon l’auteur.",
-          "Éditeur : le vendeur sur l’App Store est un développeur individuel, et la page de confidentialité n’indique ni adresse ni pays, donc aucun drapeau de siège n’est affiché."
+          "Éditeur : le vendeur sur l’App Store est un développeur individuel, et la page de confidentialité n’indique ni adresse ni pays."
         ],
         "callouts": [
           {
@@ -1435,8 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ce que le site ne met pas en avant : la [FAQ](https://getresident.app) indique que l’action Raccourcis exige iOS 27, Apple Intelligence iOS 26 et un appareil compatible, et le modèle 27B 12 Go ; le résultat de 382 cas de test sur 398 vient, selon le site, d’une suite dont les services sont simulés.",
           "Limites connues : l’auteur dit qu’un petit modèle peut se tromper et reste très en dessous des modèles derrière Claude Code ou Codex ; la boutique n’indique que l’anglais, la classification d’âge est 16+ avec « Unrestricted Web Access », et la version de l’App Store (1.0, 2 décembre 2026) est plus ancienne que les derniers changements du dépôt.",
           "Prudence : selon la [page de confidentialité](https://getresident.app/privacy/), une recherche web envoie ses termes, la lecture d’une page demande son adresse, un connecteur reçoit ce que l’appel d’outil demande, et un serveur que vous ajoutez, comme Ollama, reçoit votre chat ; les trois premiers ont un interrupteur dans chaque agent.",
-          "Alternatives : [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), [Off Grid](/fr/power-local-llm/off-grid-ai-review) ou [Private LLM](/fr/power-local-llm/private-llm-review).",
-          "Ce que cette page ajoute : version, limites de mémoire et flux de données tirés de la fiche de la boutique, de la page de confidentialité et du dépôt, au même endroit."
+          "Alternatives : [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), [Off Grid](/fr/power-local-llm/off-grid-ai-review) ou [Private LLM](/fr/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -1651,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Qui édite Resident ?",
-            "a": "Le vendeur sur l’App Store est un développeur individuel, et la page de confidentialité n’indique ni adresse ni pays, donc l’annuaire n’affiche aucun drapeau."
+            "a": "Le vendeur sur l’App Store est un développeur individuel, et la page de confidentialité n’indique ni adresse ni pays."
           },
           {
             "q": "Quelle est la dernière version de Resident ?",
@@ -1815,10 +1811,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：App Store版1.0は2026年12月2日、GitHubのv1.0は12月4日、最新コミットは12月20日。放置プロジェクトの警告は該当しません。",
+          "メンテナンス：App Store版1.0は2026年12月2日、GitHubのv1.0は12月4日、最新コミットは12月20日。",
           "価格とライセンス：App Storeでは無料でアプリ内課金の記載はなく、GitHubではApache 2.0です。",
           "制約：作者によると、ショートカットのアクションにはiOS 27、27Bモデルには12GBのiPhoneが必要です。",
-          "開発元：App Storeの販売元は個人の開発者で、プライバシーページに住所や国の記載はないため、所在国の旗は表示しません。"
+          "開発元：App Storeの販売元は個人の開発者で、プライバシーページに住所や国の記載はありません。"
         ],
         "callouts": [
           {
@@ -1835,8 +1831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "公式サイトが前面に出していない点：[FAQ](https://getresident.app)によると、ショートカットのアクションにはiOS 27、Apple IntelligenceにはiOS 26と対応端末、27Bモデルには12GBが必要です。398件中382件という結果は、サイト自身が述べるとおりサービスを模擬したテストスイートによるものです。",
           "既知の制約：作者は、小型モデルは間違えることがあり、Claude CodeやCodexの背後にあるモデルよりはるかに劣ると述べています。ストアの対応言語は英語のみ、年齢区分は16+で「Unrestricted Web Access」の表記があり、App Store版（1.0、2026年12月2日）はリポジトリの最新の変更より古い版です。",
           "注意点：[プライバシーページ](https://getresident.app/privacy/)によると、ウェブ検索は検索語を送り、ページの読み取りはそのアドレスを要求し、コネクタはツール呼び出しが求める内容を受け取り、追加したOllamaなどのサーバーはチャットを受け取ります。最初の3つにはエージェントごとにスイッチがあります。",
-          "代替：[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、[Off Grid](/ja/power-local-llm/off-grid-ai-review)、[Private LLM](/ja/power-local-llm/private-llm-review)。",
-          "このページの付加価値：ストアのページ、プライバシーページ、リポジトリから、バージョン、メモリ、データの流れの制約を一か所にまとめています。"
+          "代替：[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、[Off Grid](/ja/power-local-llm/off-grid-ai-review)、[Private LLM](/ja/power-local-llm/private-llm-review)。"
         ]
       },
       "overview": {
@@ -2051,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Residentは誰が作っていますか？",
-            "a": "App Storeの販売元は個人の開発者で、プライバシーページに会社の住所や国の記載はないため、ディレクトリには旗を表示していません。"
+            "a": "App Storeの販売元は個人の開発者で、プライバシーページに会社の住所や国の記載はありません。"
           },
           {
             "q": "Residentの最新バージョンは？",
@@ -2215,10 +2210,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: versão 1.0 da App Store de 2 de dezembro de 2026, versão v1.0 do GitHub de 4 de dezembro, último commit de 20 de dezembro; não se aplica aviso de abandono.",
+          "Manutenção: versão 1.0 da App Store de 2 de dezembro de 2026, versão v1.0 do GitHub de 4 de dezembro, último commit de 20 de dezembro.",
           "Preço e licença: grátis na App Store, sem compras no app listadas, e Apache 2.0 no GitHub.",
           "Limites: a ação de Atalhos exige iOS 27 e o modelo de 27B um iPhone de 12 GB, segundo o autor.",
-          "Fabricante: o vendedor na App Store é um desenvolvedor individual e a página de privacidade não informa endereço nem país, então nenhuma bandeira de sede é exibida."
+          "Fabricante: o vendedor na App Store é um desenvolvedor individual e a página de privacidade não informa endereço nem país."
         ],
         "callouts": [
           {
@@ -2235,8 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O que o site não destaca: as [perguntas frequentes](https://getresident.app) dizem que a ação de Atalhos exige iOS 27, o Apple Intelligence iOS 26 e um aparelho compatível, e o modelo de 27B 12 GB; o resultado de 382 de 398 casos de teste vem, segundo o site, de uma suíte com serviços simulados.",
           "Limites conhecidos: o autor diz que um modelo pequeno pode errar e fica bem abaixo dos modelos por trás do Claude Code ou do Codex; a loja lista só inglês, a classificação etária é 16+ com “Unrestricted Web Access”, e a versão da App Store (1.0, 2 de dezembro de 2026) é anterior às mudanças mais recentes do repositório.",
           "Cuidado: segundo a [página de privacidade](https://getresident.app/privacy/), uma busca na web envia seus termos, ler uma página solicita o endereço dela, um conector recebe o que a chamada da ferramenta pede e um servidor que você adicionar, como o Ollama, recebe o seu chat; os três primeiros têm um interruptor em cada agente.",
-          "Alternativas: [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), [Off Grid](/pt/power-local-llm/off-grid-ai-review) ou [Private LLM](/pt/power-local-llm/private-llm-review).",
-          "O que esta página acrescenta: versão, limites de memória e fluxo de dados da página da loja, da página de privacidade e do repositório em um só lugar."
+          "Alternativas: [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), [Off Grid](/pt/power-local-llm/off-grid-ai-review) ou [Private LLM](/pt/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -2451,7 +2445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quem faz o Resident?",
-            "a": "O vendedor na App Store é um desenvolvedor individual e a página de privacidade não informa endereço nem país, então o diretório não mostra bandeira."
+            "a": "O vendedor na App Store é um desenvolvedor individual e a página de privacidade não informa endereço nem país."
           },
           {
             "q": "Qual é a versão mais recente do Resident?",
@@ -2615,10 +2609,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: إصدار App Store 1.0 بتاريخ 2 ديسمبر 2026، وإصدار GitHub v1.0 في 4 ديسمبر، وآخر إيداع في 20 ديسمبر؛ فلا ينطبق تحذير المشروع المهجور.",
+          "الصيانة: إصدار App Store 1.0 بتاريخ 2 ديسمبر 2026، وإصدار GitHub v1.0 في 4 ديسمبر، وآخر إيداع في 20 ديسمبر.",
           "السعر والترخيص: مجاني على App Store دون مشتريات داخلية مدرجة، وApache 2.0 على GitHub.",
           "القيود: بحسب المؤلف، يتطلب إجراء الاختصارات نظام iOS 27، ويتطلب نموذج 27B جهاز iPhone بذاكرة 12 غيغابايت.",
-          "المطوّر: البائع في App Store مطوّر فرد، ولا تذكر صفحة الخصوصية عنوانًا أو دولة، لذلك لا يظهر علم المقر."
+          "المطوّر: البائع في App Store مطوّر فرد، ولا تذكر صفحة الخصوصية عنوانًا أو دولة."
         ],
         "callouts": [
           {
@@ -2635,8 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ما لا يبرزه الموقع: تقول [الأسئلة الشائعة](https://getresident.app) إن إجراء الاختصارات يتطلب iOS 27، وApple Intelligence يتطلب iOS 26 وجهازًا مدعومًا، ونموذج 27B يتطلب 12 غيغابايت؛ ونتيجة 382 من 398 حالة اختبار تأتي، كما يذكر الموقع نفسه، من مجموعة اختبارات خدماتها محاكاة.",
           "قيود معروفة: يقول المؤلف إن النموذج الصغير قد يخطئ وإنه أدنى بكثير من النماذج التي تقف خلف Claude Code أو Codex؛ ويدرج المتجر الإنجليزية فقط، والتصنيف العمري 16+ مع «Unrestricted Web Access»، وإصدار App Store (1.0، 2 ديسمبر 2026) أقدم من آخر تغييرات المستودع.",
           "احذر: بحسب [صفحة الخصوصية](https://getresident.app/privacy/)، يرسل البحث على الويب مصطلحات البحث، وتطلب قراءة الصفحة عنوانها، ويتلقى الموصّل ما تطلبه استدعاءات الأداة، ويتلقى أي خادم تضيفه مثل Ollama محادثتك؛ وللثلاثة الأولى مفتاح في كل وكيل.",
-          "البدائل: [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Off Grid](/ar/power-local-llm/off-grid-ai-review) أو [Private LLM](/ar/power-local-llm/private-llm-review).",
-          "ما تضيفه هذه الصفحة: الإصدار وحدود الذاكرة وتدفق البيانات من صفحة المتجر وصفحة الخصوصية والمستودع في مكان واحد."
+          "البدائل: [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Off Grid](/ar/power-local-llm/off-grid-ai-review) أو [Private LLM](/ar/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -2851,7 +2844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "من يصنع Resident؟",
-            "a": "البائع في App Store مطوّر فرد، ولا تذكر صفحة الخصوصية عنوان شركة أو دولة، لذلك لا يعرض الدليل علمًا."
+            "a": "البائع في App Store مطوّر فرد، ولا تذكر صفحة الخصوصية عنوان شركة أو دولة."
           },
           {
             "q": "ما أحدث إصدار من Resident؟",
@@ -3015,10 +3008,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：App Store 1.0 版为 2026 年 12 月 2 日，GitHub v1.0 为 12 月 4 日，最新提交为 12 月 20 日；不适用停更警告。",
+          "维护情况：App Store 1.0 版为 2026 年 12 月 2 日，GitHub v1.0 为 12 月 4 日，最新提交为 12 月 20 日。",
           "价格与许可：App Store 免费，未列出应用内购买，GitHub 上为 Apache 2.0。",
           "限制：据作者称，快捷指令操作需要 iOS 27，27B 模型需要 12 GB 的 iPhone。",
-          "开发者：App Store 的卖家是个人开发者，隐私页面没有注明地址或国家，因此不显示总部旗帜。"
+          "开发者：App Store 的卖家是个人开发者，隐私页面没有注明地址或国家。"
         ],
         "callouts": [
           {
@@ -3035,8 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "官网没有突出的内容：[常见问题](https://getresident.app)称快捷指令操作需要 iOS 27，Apple Intelligence 需要 iOS 26 和受支持的设备，27B 模型需要 12 GB；398 个测试用例中通过 382 个的结果，来自一套服务为模拟的测试套件，网站自己也有说明。",
           "已知限制：作者表示小型模型可能出错，远不及 Claude Code 或 Codex 背后的模型；商店仅列出英语，年龄分级为 16+ 并标注“Unrestricted Web Access”，App Store 版本（1.0，2026 年 12 月 2 日）早于仓库的最新改动。",
           "需要留意：据[隐私页面](https://getresident.app/privacy/)，网页搜索会发送搜索词，读取页面会请求其地址，连接器会收到工具调用所要求的内容，你添加的服务器（如 Ollama）会收到你的聊天；前三项在每个智能体中都有开关。",
-          "替代方案：[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)、[Off Grid](/zh/power-local-llm/off-grid-ai-review) 或 [Private LLM](/zh/power-local-llm/private-llm-review)。",
-          "本页补充的内容：把商店页面、隐私页面和仓库中的版本、内存和数据流向限制集中在一处。"
+          "替代方案：[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)、[Off Grid](/zh/power-local-llm/off-grid-ai-review) 或 [Private LLM](/zh/power-local-llm/private-llm-review)。"
         ]
       },
       "overview": {
@@ -3251,7 +3243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "谁开发了 Resident？",
-            "a": "App Store 的卖家是个人开发者，隐私页面没有注明公司地址或国家，因此目录不显示旗帜。"
+            "a": "App Store 的卖家是个人开发者，隐私页面没有注明公司地址或国家。"
           },
           {
             "q": "Resident 的最新版本是什么？",
@@ -3415,10 +3407,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: App Store 1.0 버전은 2026년 12월 2일, GitHub v1.0은 12월 4일, 최신 커밋은 12월 20일입니다. 방치 프로젝트 경고는 해당하지 않습니다.",
+          "유지보수: App Store 1.0 버전은 2026년 12월 2일, GitHub v1.0은 12월 4일, 최신 커밋은 12월 20일입니다.",
           "가격과 라이선스: App Store에서 무료이며 앱 내 구매 표시는 없고, GitHub에서는 Apache 2.0입니다.",
           "제약: 제작자에 따르면 단축어 동작에는 iOS 27, 27B 모델에는 12GB iPhone이 필요합니다.",
-          "제작사: App Store 판매자는 개인 개발자이며 개인정보 페이지에 주소나 국가가 없어 본사 국기는 표시하지 않습니다."
+          "제작사: App Store 판매자는 개인 개발자이며 개인정보 페이지에는 주소나 국가가 없습니다."
         ],
         "callouts": [
           {
@@ -3435,8 +3427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "공식 사이트가 앞세우지 않는 점: [FAQ](https://getresident.app)는 단축어 동작에 iOS 27, Apple Intelligence에 iOS 26과 지원 기기, 27B 모델에 12GB가 필요하다고 밝힙니다. 398개 테스트 중 382개라는 결과는 사이트 스스로 밝히듯 서비스를 모의한 테스트 모음에서 나온 것입니다.",
           "알려진 한계: 제작자는 작은 모델이 틀릴 수 있고 Claude Code나 Codex 뒤의 모델보다 훨씬 못하다고 말합니다. 스토어는 영어만 표시하고, 연령 등급은 16+이며 “Unrestricted Web Access”가 표시되고, App Store 빌드(1.0, 2026년 12월 2일)는 저장소의 최신 변경보다 오래되었습니다.",
           "주의할 점: [개인정보 페이지](https://getresident.app/privacy/)에 따르면 웹 검색은 검색어를 보내고, 페이지 읽기는 그 주소를 요청하고, 커넥터는 도구 호출이 요구하는 내용을 받고, 직접 추가한 Ollama 같은 서버는 채팅을 받습니다. 앞의 세 가지에는 에이전트마다 스위치가 있습니다.",
-          "대안: [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), [Off Grid](/ko/power-local-llm/off-grid-ai-review), [Private LLM](/ko/power-local-llm/private-llm-review).",
-          "이 페이지가 더하는 것: 스토어 페이지, 개인정보 페이지, 저장소에서 가져온 버전, 메모리, 데이터 흐름의 한계를 한곳에 모았습니다."
+          "대안: [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), [Off Grid](/ko/power-local-llm/off-grid-ai-review), [Private LLM](/ko/power-local-llm/private-llm-review)."
         ]
       },
       "overview": {
@@ -3651,7 +3642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Resident는 누가 만드나요?",
-            "a": "App Store 판매자는 개인 개발자이며 개인정보 페이지에 회사 주소나 국가가 없어 디렉터리에는 국기를 표시하지 않습니다."
+            "a": "App Store 판매자는 개인 개발자이며 개인정보 페이지에는 회사 주소나 국가가 없습니다."
           },
           {
             "q": "Resident의 최신 버전은 무엇인가요?",

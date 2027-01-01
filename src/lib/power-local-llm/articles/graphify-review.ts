@@ -44,11 +44,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphify turns a code base into a graph your AI assistant can query, and according to its README it parses the code on your own machine with tree-sitter, across about 40 languages, without sending it to a language model.** Documents, PDFs and images are read by a model; choose `--backend ollama` to keep them local.",
+    "leadAnswerBlock": "**Graphify turns a code base into a graph your AI assistant can query, and according to its README it parses the code on your own machine with tree-sitter, across about 40 languages, without sending it to a language model.** Documents, PDFs and images are read by a model; `graphify extract --backend ollama` keeps them local, while the `/graphify` skill inside an assistant sends them to that assistant’s model.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Graphify run fully locally?",
-        "answer": "Yes for code: according to the README, Graphify parses it on your own machine into a graph your assistant can query. Other files stay local too if you choose Ollama as the backend, and a setting disables model backends altogether.",
+        "answer": "Yes for code: according to the README, Graphify parses it on your own machine into a graph your assistant can query. Other files stay local too with `graphify extract` and Ollama as the backend (the `/graphify` skill uses your assistant’s model), and a setting disables model backends altogether.",
         "bullets": [
           "Version 0.9.139, released 30 December 2026.",
           "Install the package graphifyy, spelled with two y.",
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.9.139 was released on GitHub on 30 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 0.9.139 was released on GitHub on 30 December 2026.",
           "Output: an interactive HTML page, a report and a JSON graph.",
           "Each link is marked as read from the source or inferred.",
           "Maker: Graphify Labs; the terms are governed by Delaware law."
@@ -464,9 +464,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "4 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "graphify test",
+    "primaryTerm": "graphify review",
     "targetKeywords": [
-      "graphify test",
+      "graphify review",
       "graphify ollama",
       "graphify datenschutz",
       "code wissensgraph",
@@ -478,11 +478,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphify macht aus einer Codebasis einen Graphen, den Ihr KI-Assistent abfragen kann, und parst den Code laut README mit tree-sitter auf Ihrem Rechner, in rund 40 Sprachen und ohne ihn an ein Sprachmodell zu senden.** Dokumente, PDFs und Bilder liest ein Modell; mit `--backend ollama` bleiben sie lokal.",
+    "leadAnswerBlock": "**Graphify macht aus einer Codebasis einen Graphen, den Ihr KI-Assistent abfragen kann, und parst den Code laut README mit tree-sitter auf Ihrem Rechner, in rund 40 Sprachen und ohne ihn an ein Sprachmodell zu senden.** Dokumente, PDFs und Bilder liest ein Modell; mit `graphify extract --backend ollama` bleiben sie lokal, der Skill `/graphify` in einem Assistenten schickt sie dagegen an dessen Modell.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Graphify vollständig lokal?",
-        "answer": "Für Code ja: Laut README parst Graphify ihn auf Ihrem Rechner zu einem Graphen, den Ihr Assistent abfragen kann. Andere Dateien bleiben mit Ollama als Backend ebenfalls lokal, und eine Einstellung schaltet Modell-Backends ganz ab.",
+        "answer": "Für Code ja: Laut README parst Graphify ihn auf Ihrem Rechner zu einem Graphen, den Ihr Assistent abfragen kann. Andere Dateien bleiben mit `graphify extract` und Ollama als Backend ebenfalls lokal (der Skill `/graphify` nutzt das Modell Ihres Assistenten), und eine Einstellung schaltet Modell-Backends ganz ab.",
         "bullets": [
           "Version 0.9.139, veröffentlicht am 30. Dezember 2026.",
           "Das Paket heißt graphifyy, mit zwei y.",
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.9.139 erschien am 30. Dezember 2026 auf GitHub, daher keine Warnung vor einem verwaisten Projekt.",
+          "Pflege: Version 0.9.139 erschien am 30. Dezember 2026 auf GitHub.",
           "Ausgabe: interaktive HTML-Seite, Bericht und JSON-Graph.",
           "Jede Verbindung ist als aus der Quelle gelesen oder als erschlossen markiert.",
           "Hersteller: Graphify Labs; die Bedingungen unterliegen dem Recht von Delaware."
@@ -830,11 +830,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphify transforme une base de code en graphe que votre assistant IA peut interroger et, selon son README, analyse le code sur votre machine avec tree-sitter, dans environ 40 langages, sans l’envoyer à un modèle de langage.** Documents, PDF et images sont lus par un modèle ; `--backend ollama` les garde en local.",
+    "leadAnswerBlock": "**Graphify transforme une base de code en graphe que votre assistant IA peut interroger et, selon son README, analyse le code sur votre machine avec tree-sitter, dans environ 40 langages, sans l’envoyer à un modèle de langage.** Documents, PDF et images sont lus par un modèle ; `graphify extract --backend ollama` les garde en local, alors que le skill `/graphify` dans un assistant les envoie au modèle de celui-ci.",
     "quickAnswerTop": {
       "fr": {
         "question": "Graphify peut-il fonctionner entièrement en local ?",
-        "answer": "Oui pour le code : selon le README, Graphify l’analyse sur votre machine pour en faire un graphe que l’assistant interroge. Les autres fichiers restent aussi en local avec Ollama comme backend, et un réglage désactive tout modèle.",
+        "answer": "Oui pour le code : selon le README, Graphify l’analyse sur votre machine pour en faire un graphe que l’assistant interroge. Les autres fichiers restent aussi en local avec `graphify extract` et Ollama comme backend (le skill `/graphify` utilise le modèle de l’assistant), et un réglage désactive tout modèle.",
         "bullets": [
           "Version 0.9.139, publiée le 30 décembre 2026.",
           "Le paquet s’appelle graphifyy, avec deux y.",
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Entretien : la version 0.9.139 est parue sur GitHub le 30 décembre 2026, aucun avertissement de projet délaissé ne s’applique.",
+          "Entretien : la version 0.9.139 est parue sur GitHub le 30 décembre 2026.",
           "Sortie : page HTML interactive, rapport et graphe JSON.",
           "Chaque lien est marqué comme lu dans la source ou déduit.",
           "Éditeur : Graphify Labs ; les conditions relèvent du droit du Delaware."
@@ -1182,11 +1182,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphify convierte un proyecto de código en un grafo que tu asistente de IA puede consultar y, según su README, analiza el código en tu equipo con tree-sitter, en unos 40 lenguajes, sin enviarlo a un modelo de lenguaje.** Documentos, PDF e imágenes los lee un modelo; con `--backend ollama` se quedan en local.",
+    "leadAnswerBlock": "**Graphify convierte un proyecto de código en un grafo que tu asistente de IA puede consultar y, según su README, analiza el código en tu equipo con tree-sitter, en unos 40 lenguajes, sin enviarlo a un modelo de lenguaje.** Documentos, PDF e imágenes los lee un modelo; con `graphify extract --backend ollama` se quedan en local, mientras que el skill `/graphify` dentro de un asistente los envía al modelo de ese asistente.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Graphify funcionar totalmente en local?",
-        "answer": "Sí para el código: según el README, Graphify lo analiza en tu equipo y crea un grafo que el asistente consulta. Los demás archivos también se quedan en local con Ollama como backend, y un ajuste desactiva todos los modelos.",
+        "answer": "Sí para el código: según el README, Graphify lo analiza en tu equipo y crea un grafo que el asistente consulta. Los demás archivos también se quedan en local con `graphify extract` y Ollama como backend (el skill `/graphify` usa el modelo de tu asistente), y un ajuste desactiva todos los modelos.",
         "bullets": [
           "Versión 0.9.139, publicada el 30 de diciembre de 2026.",
           "El paquete se llama graphifyy, con dos y.",
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.9.139 salió en GitHub el 30 de diciembre de 2026, así que no procede aviso de abandono.",
+          "Mantenimiento: la versión 0.9.139 salió en GitHub el 30 de diciembre de 2026.",
           "Salida: página HTML interactiva, informe y grafo JSON.",
           "Cada enlace se marca como leído en la fuente o inferido.",
           "Fabricante: Graphify Labs; sus condiciones se rigen por la ley de Delaware."
@@ -1534,11 +1534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**O Graphify transforma uma base de código em um grafo que seu assistente de IA consulta e, segundo o README, analisa o código no seu computador com tree-sitter, em cerca de 40 linguagens, sem enviá-lo a um modelo de linguagem.** Documentos, PDFs e imagens são lidos por um modelo; com `--backend ollama` eles ficam locais.",
+    "leadAnswerBlock": "**O Graphify transforma uma base de código em um grafo que seu assistente de IA consulta e, segundo o README, analisa o código no seu computador com tree-sitter, em cerca de 40 linguagens, sem enviá-lo a um modelo de linguagem.** Documentos, PDFs e imagens são lidos por um modelo; com `graphify extract --backend ollama` eles ficam locais, enquanto o skill `/graphify` dentro de um assistente os envia ao modelo desse assistente.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Graphify pode rodar totalmente local?",
-        "answer": "Sim para o código: segundo o README, o Graphify o analisa no seu computador e cria um grafo que o assistente consulta. Os outros arquivos também ficam locais com o Ollama como backend, e um ajuste desliga todos os modelos.",
+        "answer": "Sim para o código: segundo o README, o Graphify o analisa no seu computador e cria um grafo que o assistente consulta. Os outros arquivos também ficam locais com `graphify extract` e o Ollama como backend (o skill `/graphify` usa o modelo do seu assistente), e um ajuste desliga todos os modelos.",
         "bullets": [
           "Versão 0.9.139, lançada em 30 de dezembro de 2026.",
           "O pacote se chama graphifyy, com dois y.",
@@ -1629,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.9.139 saiu no GitHub em 30 de dezembro de 2026, portanto não há aviso de projeto parado.",
+          "Manutenção: a versão 0.9.139 saiu no GitHub em 30 de dezembro de 2026.",
           "Saída: página HTML interativa, relatório e grafo JSON.",
           "Cada ligação é marcada como lida na fonte ou inferida.",
           "Fabricante: Graphify Labs; os termos seguem a lei de Delaware."
@@ -1886,11 +1886,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphifyはコードベースを、AIアシスタントが検索できるグラフに変換します。READMEによると、コードはtree-sitterで手元の端末上で解析され（約40言語）、言語モデルには送られません。** 文書、PDF、画像はモデルが読み取るため、端末内に留めるには`--backend ollama`を指定します。",
+    "leadAnswerBlock": "**Graphifyはコードベースを、AIアシスタントが検索できるグラフに変換します。READMEによると、コードはtree-sitterで手元の端末上で解析され（約40言語）、言語モデルには送られません。** 文書、PDF、画像はモデルが読み取るため、端末内に留めるには`graphify extract --backend ollama`を使います。アシスタント内の`/graphify`スキルでは、そのアシスタントのモデルに送られます。",
     "quickAnswerTop": {
       "ja": {
         "question": "Graphifyは完全にローカルで動きますか？",
-        "answer": "コードは可能です。READMEによれば、Graphifyは端末内で解析して、アシスタントが検索できるグラフを作ります。他のファイルもバックエンドをOllamaにすれば端末内に留まり、モデル利用を無効にする設定もあります。",
+        "answer": "コードは可能です。READMEによれば、Graphifyは端末内で解析して、アシスタントが検索できるグラフを作ります。他のファイルも`graphify extract`でバックエンドをOllamaにすれば端末内に留まり（`/graphify`スキルはアシスタントのモデルを使います）、モデル利用を無効にする設定もあります。",
         "bullets": [
           "バージョン0.9.139（2026年12月30日公開）。",
           "パッケージ名はyが2つのgraphifyyです。",
@@ -1981,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：バージョン0.9.139が2026年12月30日にGitHubで公開されており、放置警告は該当しません。",
+          "保守状況：バージョン0.9.139が2026年12月30日にGitHubで公開されました。",
           "出力：対話型HTMLページ、レポート、JSONグラフ。",
           "各つながりは、ソースから読んだものか推定かが区別されます。",
           "開発元：Graphify Labs。規約の準拠法はデラウェア州法です。"
@@ -2238,11 +2238,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphify 把代码库变成 AI 助手可以查询的图谱；README 称，代码由 tree-sitter 在你自己的设备上解析（约 40 种语言），不会发送给语言模型。** 文档、PDF 和图片由模型读取；使用 `--backend ollama` 可让它们留在本地。",
+    "leadAnswerBlock": "**Graphify 把代码库变成 AI 助手可以查询的图谱；README 称，代码由 tree-sitter 在你自己的设备上解析（约 40 种语言），不会发送给语言模型。** 文档、PDF 和图片由模型读取；使用 `graphify extract --backend ollama` 可让它们留在本地；在助手中使用 `/graphify` 技能时，它们会发给该助手的模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "Graphify 能完全在本地运行吗？",
-        "answer": "代码可以：README 称 Graphify 在本机解析代码，生成助手可查询的图谱。后端选 Ollama 时其他文件也留在本地，另有设置可完全禁用模型后端。",
+        "answer": "代码可以：README 称 Graphify 在本机解析代码，生成助手可查询的图谱。用 `graphify extract` 并选 Ollama 后端时其他文件也留在本地（`/graphify` 技能使用助手的模型），另有设置可完全禁用模型后端。",
         "bullets": [
           "版本 0.9.139，发布于 2026年12月30日。",
           "安装包名为 graphifyy，末尾两个 y。",
@@ -2333,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.9.139 版于 2026年12月30日在 GitHub 发布，无需给出停滞警告。",
+          "维护情况：0.9.139 版于 2026年12月30日在 GitHub 发布。",
           "输出：可交互的 HTML 页面、报告和 JSON 图谱。",
           "每条关系都标明是从源码读出还是推断所得。",
           "开发方：Graphify Labs，条款适用特拉华州法律。"
@@ -2590,11 +2590,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**يحوّل Graphify مشروع الشيفرة إلى رسم يستطيع مساعدك الذكي الاستعلام منه، ووفق README يحلّل الشيفرة على جهازك بأداة tree-sitter، بنحو 40 لغة، دون إرسالها إلى نموذج لغوي.** أما المستندات وملفات PDF والصور فيقرؤها نموذج؛ استخدم `--backend ollama` لإبقائها محلية.",
+    "leadAnswerBlock": "**يحوّل Graphify مشروع الشيفرة إلى رسم يستطيع مساعدك الذكي الاستعلام منه، ووفق README يحلّل الشيفرة على جهازك بأداة tree-sitter، بنحو 40 لغة، دون إرسالها إلى نموذج لغوي.** أما المستندات وملفات PDF والصور فيقرؤها نموذج؛ يُبقيها الأمر `graphify extract --backend ollama` محلية، أما مهارة `/graphify` داخل مساعد فترسلها إلى نموذج ذلك المساعد.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Graphify محليًا بالكامل؟",
-        "answer": "نعم للشيفرة: وفق README يحلّلها Graphify على جهازك إلى رسم يستعلم منه المساعد. وتبقى الملفات الأخرى محلية أيضًا باختيار Ollama خلفية، ويوجد إعداد يعطّل النماذج كليًا.",
+        "answer": "نعم للشيفرة: وفق README يحلّلها Graphify على جهازك إلى رسم يستعلم منه المساعد. وتبقى الملفات الأخرى محلية أيضًا مع `graphify extract` واختيار Ollama خلفية (أما مهارة `/graphify` فتستخدم نموذج مساعدك)، ويوجد إعداد يعطّل النماذج كليًا.",
         "bullets": [
           "الإصدار 0.9.139 صدر في 30 ديسمبر 2026.",
           "اسم الحزمة graphifyy بحرفي y.",
@@ -2685,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.9.139 على GitHub في 30 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الصيانة: صدر الإصدار 0.9.139 على GitHub في 30 ديسمبر 2026.",
           "المخرجات: صفحة HTML تفاعلية وتقرير ورسم JSON.",
           "تُعلَّم كل صلة بأنها مقروءة من المصدر أو مستنتجة.",
           "الشركة: Graphify Labs، وتخضع الشروط لقانون ديلاوير."
@@ -2942,11 +2942,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Graphify는 코드베이스를 AI 어시스턴트가 조회할 수 있는 그래프로 바꾸며, README에 따르면 코드는 약 40개 언어를 tree-sitter로 내 컴퓨터에서 분석하고 언어 모델에 보내지 않습니다.** 문서, PDF, 이미지는 모델이 읽으므로 로컬에 두려면 `--backend ollama`를 사용하십시오.",
+    "leadAnswerBlock": "**Graphify는 코드베이스를 AI 어시스턴트가 조회할 수 있는 그래프로 바꾸며, README에 따르면 코드는 약 40개 언어를 tree-sitter로 내 컴퓨터에서 분석하고 언어 모델에 보내지 않습니다.** 문서, PDF, 이미지는 모델이 읽으므로 로컬에 두려면 `graphify extract --backend ollama`를 사용하십시오. 어시스턴트 안의 `/graphify` 스킬은 해당 어시스턴트의 모델로 보냅니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Graphify는 완전히 로컬에서 실행됩니까?",
-        "answer": "코드는 가능합니다. README에 따르면 Graphify가 내 컴퓨터에서 분석해 어시스턴트가 조회하는 그래프를 만듭니다. 백엔드를 Ollama로 하면 다른 파일도 로컬에 남고, 모델 백엔드를 아예 끄는 설정도 있습니다.",
+        "answer": "코드는 가능합니다. README에 따르면 Graphify가 내 컴퓨터에서 분석해 어시스턴트가 조회하는 그래프를 만듭니다. `graphify extract`에서 백엔드를 Ollama로 하면 다른 파일도 로컬에 남고(`/graphify` 스킬은 어시스턴트의 모델을 사용), 모델 백엔드를 아예 끄는 설정도 있습니다.",
         "bullets": [
           "버전 0.9.139, 2026년 12월 30일 공개.",
           "패키지 이름은 y가 두 개인 graphifyy입니다.",
@@ -3037,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 버전 0.9.139이 2026년 12월 30일 GitHub에 공개되어 방치 경고 대상이 아닙니다.",
+          "유지 관리: 버전 0.9.139가 2026년 12월 30일 GitHub에 공개되었습니다.",
           "출력: 대화형 HTML 페이지, 보고서, JSON 그래프.",
           "각 연결은 소스에서 읽은 것인지 추론인지 표시됩니다.",
           "개발사: Graphify Labs이며 약관에는 델라웨어주 법이 적용됩니다."

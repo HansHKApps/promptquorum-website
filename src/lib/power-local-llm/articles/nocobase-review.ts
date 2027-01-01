@@ -431,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/nocobase-review-hero-de.webp",
     "title": "NocoBase Review: KI-Mitarbeiter, die Ihre Rechte beachten",
     "seoTitle": "NocoBase Review: KI-Mitarbeiter, die Ihre Rechte beachten",
-    "intro": "NocoBase ist eine Open-Source-Plattform, mit der Sie Geschäftssysteme über eine No-Code-Oberfläche bauen; die KI-Mitarbeiter können Cloud-Sprachmodelle oder lokale Modelle über Ollama nutzen. Sie hosten sie selbst. Dieser Test behandelt Installation, Lizenz und Editionen, das lokale Modell, den Datenverkehr und Alternativen.",
+    "intro": "NocoBase ist eine Open-Source-Plattform, mit der Sie Geschäftssysteme über eine No-Code-Oberfläche bauen; die KI-Mitarbeiter können Cloud-Sprachmodelle oder lokale Modelle über Ollama nutzen. Sie hosten sie selbst. Diese Rezension behandelt Installation, Lizenz und Editionen, das lokale Modell, den Datenverkehr und Alternativen.",
     "metaDescription": "NocoBase ist eine selbst gehostete No-Code-Plattform mit KI-Mitarbeitern: Einrichtung, Lizenz, Editionen, lokale Ollama-Modelle, Datenfluss, Alternativen.",
     "twitterDescription": "NocoBase Review: selbst gehostete No-Code-Geschäftsapps mit KI-Mitarbeitern; lokale Ollama-Modelle sind eine genannte Option.",
     "audience": "Teams und Entwickler, die interne Geschäftssysteme auf eigenem Server bauen, KI-Agenten mit Berechtigungen ergänzen und wissen müssen, was lokal bleibt.",
@@ -666,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**NocoBase ist eine Plattform für Geschäftssysteme wie CRM, Ticketing oder Asset-Verwaltung, bei der Datenmodelle, Seiten, Workflows und Berechtigungen visuell eingerichtet werden.** Laut README bauen Menschen in einer visuellen No-Code-Oberfläche, während Coding-Agenten wie Claude Code, Codex und Cursor über ein Kommandozeilenwerkzeug und Skills arbeiten; beide können dasselbe System bearbeiten.",
           "KI-Mitarbeiter sind die Agenten in der App: Laut README erhalten sie den Geschäftskontext automatisch, helfen im Frontend bei Analyse, Fragen und Formularen und übernehmen im Backend Aufgaben wie Dokumentenerkennung. Jeder hat eine eigene Rolle mit feldgenauen Berechtigungen, und ein Audit-Log protokolliert Datenänderungen.",
-          "Externe Agentenplattformen wie Dify und n8n verbinden sich laut README über MCP, HTTP-APIs und die Kommandozeile. Das Repository enthält zwei Produktlinien: Der Standard-Branch ist NocoBase 3 in Beta-Builds; dieser Test behandelt die stabile Linie 2.x."
+          "Externe Agentenplattformen wie Dify und n8n verbinden sich laut README über MCP, HTTP-APIs und die Kommandozeile. Das Repository enthält zwei Produktlinien: Der Standard-Branch ist NocoBase 3 in Beta-Builds; diese Rezension behandelt die stabile Linie 2.x."
         ]
       },
       "details": {
@@ -823,8 +823,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Baserow Test](/de/power-local-llm/baserow-review) — selbst gehostete No-Code-Datenbank mit KI-Feld.",
-          "[n8n Test](/de/power-local-llm/n8n-review) — Workflow-Automatisierung mit Knoten für lokale Modelle.",
+          "[Baserow Review](/de/power-local-llm/baserow-review) — selbst gehostete No-Code-Datenbank mit KI-Feld.",
+          "[n8n Review](/de/power-local-llm/n8n-review) — Workflow-Automatisierung mit Knoten für lokale Modelle.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1641,8 +1641,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Baserow](/fr/power-local-llm/baserow-review) — base de données no-code auto-hébergée avec champ IA.",
-          "[Test de n8n](/fr/power-local-llm/n8n-review) — automatisation de workflows avec nœuds de modèles locaux.",
+          "[Baserow Review](/fr/power-local-llm/baserow-review) — base de données no-code auto-hébergée avec champ IA.",
+          "[n8n Review](/fr/power-local-llm/n8n-review) — automatisation de workflows avec nœuds de modèles locaux.",
           "[Annuaire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -3410,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 NocoBase을(를) 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
+            "text": "PromptQuorum은 NocoBase를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 웹사이트를 바탕으로 합니다."
           }
         ]
       },

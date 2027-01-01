@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "Test de GenieX",
+    "primaryTerm": "GenieX Review",
     "targetKeywords": [
       "test geniex",
       "qualcomm geniex",
@@ -1531,9 +1531,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Pour aller plus loin",
         "items": [
-          "[Test de Lemonade](/fr/power-local-llm/lemonade-review): Serveur local compatible OpenAI axé sur le matériel AMD",
-          "[Test de Foundry Local](/fr/power-local-llm/foundry-local-review): Moteur embarqué de Microsoft avec des SDK en plusieurs langages",
-          "[Test de Ollama](/fr/power-local-llm/ollama-review): Moteur généraliste avec une grande bibliothèque de modèles, non lié à un fabricant de puces",
+          "[Lemonade Review](/fr/power-local-llm/lemonade-review): Serveur local compatible OpenAI axé sur le matériel AMD",
+          "[Foundry Local Review](/fr/power-local-llm/foundry-local-review): Moteur embarqué de Microsoft avec des SDK en plusieurs langages",
+          "[Ollama Review](/fr/power-local-llm/ollama-review): Moteur généraliste avec une grande bibliothèque de modèles, non lié à un fabricant de puces",
           "[Annuaire des applications d’IA locale](/fr/directory) : le catalogue complet des outils d’IA locale."
         ]
       }
