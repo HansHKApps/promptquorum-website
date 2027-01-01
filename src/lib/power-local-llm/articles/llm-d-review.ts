@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "What makes llm-d worth trying?",
-        "answer": "Cache-aware and load-aware routing on your own cluster, with tested deployment recipes and support for several accelerator vendors. It is built for teams running Kubernetes, not for a single desktop.",
+        "answer": "Cache-aware and load-aware routing on your own cluster, with deployment recipes the project calls tested and support for several accelerator vendors. It is built for teams running Kubernetes, not for a single desktop.",
         "bullets": [
           "You can reduce replicas and tensor parallelism for a smaller NVIDIA setup.",
           "A CPU configuration with the smaller Qwen3-1.7B model is also documented.",
@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "Key Features",
         "anchor": "key-features"
       },
       {
@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Current version: 1.1.0, released 7 December 2026; last repository change seen 30 December 2026.",
+          "Current version: 1.1.0, released 7 December 2026; last repository change 30 December 2026.",
           "Licence: Apache 2.0; CNCF sandbox project.",
           "Model servers: vLLM and SGLang.",
           "Founders named by the project: Red Hat, Google Cloud, IBM Research, CoreWeave and NVIDIA."
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Key Features",
         "content": [
           "**These features come from the project documentation and repository.**"
         ],
@@ -468,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Warum lohnt sich llm-d?",
-        "answer": "Cache- und lastabhängiges Routing auf eigenem Cluster, mit geprüften Deployment-Rezepten und mehreren Beschleuniger-Anbietern. Gedacht für Teams mit Kubernetes, nicht für einen einzelnen Desktop-Rechner.",
+        "answer": "Cache- und lastabhängiges Routing auf eigenem Cluster, mit laut Projekt geprüften Deployment-Rezepten und mehreren Beschleuniger-Anbietern. Gedacht für Teams mit Kubernetes, nicht für einen einzelnen Desktop-Rechner.",
         "bullets": [
           "Für kleinere NVIDIA-Setups lassen sich Repliken und Tensor-Parallelität reduzieren.",
           "Auch eine CPU-Konfiguration mit dem kleineren Qwen3-1.7B ist dokumentiert.",
@@ -507,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funktionen laut Quellen",
+        "label": "Wichtige Funktionen",
         "anchor": "key-features"
       },
       {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Aktuelle Version: 1.1.0 vom 7. Dezember 2026; letzte gesehene Repository-Änderung am 30. Dezember 2026.",
+          "Aktuelle Version: 1.1.0 vom 7. Dezember 2026; letzte Repository-Änderung am 30. Dezember 2026.",
           "Lizenz: Apache 2.0; CNCF-Sandbox-Projekt.",
           "Modellserver: vLLM und SGLang.",
           "Vom Projekt genannte Gründer: Red Hat, Google Cloud, IBM Research, CoreWeave und NVIDIA."
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funktionen laut Quellen",
+        "title": "Wichtige Funktionen",
         "content": [
           "**Diese Funktionen stammen aus Dokumentation und Repository des Projekts.**"
         ],
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "Pourquoi essayer llm-d ?",
-        "answer": "Un routage tenant compte du cache et de la charge sur votre propre cluster, avec des recettes de déploiement éprouvées et plusieurs fabricants d’accélérateurs. Il vise les équipes Kubernetes, pas un poste isolé.",
+        "answer": "Un routage tenant compte du cache et de la charge sur votre propre cluster, avec des recettes de déploiement que le projet dit éprouvées et plusieurs fabricants d’accélérateurs. Il vise les équipes Kubernetes, pas un poste isolé.",
         "bullets": [
           "On peut réduire répliques et parallélisme tensoriel pour une installation NVIDIA plus petite.",
           "Une configuration CPU avec le petit Qwen3-1.7B est aussi documentée.",
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions principales",
         "anchor": "key-features"
       },
       {
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version actuelle : 1.1.0, publiée le 7 décembre 2026 ; dernier changement vu le 30 décembre 2026.",
+          "Version actuelle : 1.1.0, publiée le 7 décembre 2026 ; dernier changement du dépôt le 30 décembre 2026.",
           "Licence : Apache 2.0 ; projet sandbox de la CNCF.",
           "Serveurs de modèles : vLLM et SGLang.",
           "Fondateurs cités par le projet : Red Hat, Google Cloud, IBM Research, CoreWeave et NVIDIA."
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions principales",
         "content": [
           "**Ces fonctions viennent de la documentation et du dépôt du projet.**"
         ],
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿Por qué merece la pena probar llm-d?",
-        "answer": "Enrutado según caché y carga en tu propio clúster, con recetas de despliegue probadas y varios fabricantes de aceleradores. Está pensado para equipos con Kubernetes, no para un solo ordenador.",
+        "answer": "Enrutado según caché y carga en tu propio clúster, con recetas de despliegue que el proyecto da por probadas y varios fabricantes de aceleradores. Está pensado para equipos con Kubernetes, no para un solo ordenador.",
         "bullets": [
           "Se pueden reducir réplicas y paralelismo tensorial para un montaje NVIDIA menor.",
           "También se documenta una configuración de CPU con el pequeño Qwen3-1.7B.",
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones principales",
         "anchor": "key-features"
       },
       {
@@ -1273,7 +1273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión actual: 1.1.0, del 7 de diciembre de 2026; último cambio visto en el repositorio el 30 de diciembre de 2026.",
+          "Versión actual: 1.1.0, del 7 de diciembre de 2026; último cambio en el repositorio el 30 de diciembre de 2026.",
           "Licencia: Apache 2.0; proyecto sandbox de la CNCF.",
           "Servidores de modelos: vLLM y SGLang.",
           "Fundadores que cita el proyecto: Red Hat, Google Cloud, IBM Research, CoreWeave y NVIDIA."
@@ -1378,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones principales",
         "content": [
           "**Estas funciones proceden de la documentación y el repositorio del proyecto.**"
         ],
@@ -1533,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "Por que vale a pena testar o llm-d?",
-        "answer": "Roteamento ciente de cache e de carga no seu próprio cluster, com receitas de implantação testadas e vários fabricantes de aceleradores. É voltado a equipes com Kubernetes, não a um único computador.",
+        "answer": "Roteamento ciente de cache e de carga no seu próprio cluster, com receitas de implantação que o projeto diz ter testado e vários fabricantes de aceleradores. É voltado a equipes com Kubernetes, não a um único computador.",
         "bullets": [
           "Dá para reduzir réplicas e paralelismo de tensores para uma montagem NVIDIA menor.",
           "Também há uma configuração em CPU com o pequeno Qwen3-1.7B.",
@@ -1572,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Principais recursos",
         "anchor": "key-features"
       },
       {
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão atual: 1.1.0, de 7 de dezembro de 2026; última mudança vista no repositório em 30 de dezembro de 2026.",
+          "Versão atual: 1.1.0, de 7 de dezembro de 2026; última mudança no repositório em 30 de dezembro de 2026.",
           "Licença: Apache 2.0; projeto sandbox da CNCF.",
           "Servidores de modelos: vLLM e SGLang.",
           "Fundadores citados pelo projeto: Red Hat, Google Cloud, IBM Research, CoreWeave e NVIDIA."
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Principais recursos",
         "content": [
           "**Estes recursos vêm da documentação e do repositório do projeto.**"
         ],
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "llm-dを試す理由は？",
-        "answer": "自前クラスタでキャッシュと負荷を考慮した振り分けができ、検証済みの導入手順と複数ベンダーのアクセラレータ対応があります。1台のPCではなくKubernetesを運用するチーム向けです。",
+        "answer": "自前クラスタでキャッシュと負荷を考慮した振り分けができ、プロジェクトが検証済みとする導入手順と複数ベンダーのアクセラレータ対応があります。1台のPCではなくKubernetesを運用するチーム向けです。",
         "bullets": [
           "レプリカ数とテンソル並列を減らせば、より小さいNVIDIA構成にできます。",
           "小型のQwen3-1.7BをCPUで動かす構成も文書化されています。",
@@ -1927,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できる機能",
+        "label": "主な機能",
         "anchor": "key-features"
       },
       {
@@ -1983,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "現行版は2026年12月7日公開の1.1.0。リポジトリで確認した最後の変更は2026年12月30日。",
+          "現行版は2026年12月7日公開の1.1.0。リポジトリの最終変更は2026年12月30日。",
           "ライセンス：Apache 2.0。CNCFサンドボックス。",
           "モデルサーバー：vLLMとSGLang。",
           "プロジェクトが挙げる創設者：Red Hat、Google Cloud、IBM Research、CoreWeave、NVIDIA。"
@@ -2088,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できる機能",
+        "title": "主な機能",
         "content": [
           "**以下の機能はプロジェクトのドキュメントとリポジトリに基づきます。**"
         ],
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "llm-d 为什么值得一试？",
-        "answer": "可在自有集群上做缓存与负载感知路由，有经过验证的部署方案，并支持多家加速器。它面向运维 Kubernetes 的团队，而非单台电脑。",
+        "answer": "可在自有集群上做缓存与负载感知路由，有项目方称经过验证的部署方案，并支持多家加速器。它面向运维 Kubernetes 的团队，而非单台电脑。",
         "bullets": [
           "可减少副本数和张量并行度，以缩小NVIDIA部署规模。",
           "文档也提供用较小的Qwen3-1.7B在CPU上运行的配置。",
@@ -2282,7 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源可确认的功能",
+        "label": "主要功能",
         "anchor": "key-features"
       },
       {
@@ -2338,7 +2338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "当前版本为2026年12月7日发布的1.1.0；仓库最近一次变更见于2026年12月30日。",
+          "当前版本为2026年12月7日发布的1.1.0；仓库最近一次变更为2026年12月30日。",
           "许可证：Apache 2.0；CNCF沙箱项目。",
           "模型服务器：vLLM和SGLang。",
           "项目列出的发起方：Red Hat、Google Cloud、IBM Research、CoreWeave和NVIDIA。"
@@ -2443,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源可确认的功能",
+        "title": "主要功能",
         "content": [
           "**以下功能来自项目文档和代码仓库。**"
         ],
@@ -2598,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "لماذا يستحق llm-d التجربة؟",
-        "answer": "توجيه يراعي الذاكرة المؤقتة والحِمل على عنقودك، مع وصفات نشر مجرّبة ودعم عدة مصنّعين للمسرّعات. وهو موجّه لفرق تشغّل Kubernetes لا لحاسوب واحد.",
+        "answer": "توجيه يراعي الذاكرة المؤقتة والحِمل على عنقودك، مع وصفات نشر يقول المشروع إنها مجرّبة ودعم عدة مصنّعين للمسرّعات. وهو موجّه لفرق تشغّل Kubernetes لا لحاسوب واحد.",
         "bullets": [
           "يمكن تقليل عدد النسخ والتوازي لإعداد NVIDIA أصغر.",
           "يوجد أيضاً إعداد يعمل على CPU بالنموذج الأصغر Qwen3-1.7B.",
@@ -2637,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "ميزات تؤكدها المصادر",
+        "label": "الميزات الرئيسية",
         "anchor": "key-features"
       },
       {
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار الحالي 1.1.0 بتاريخ 7 ديسمبر 2026؛ وآخر تغيير في المستودع رُصد في 30 ديسمبر 2026.",
+          "الإصدار الحالي 1.1.0 بتاريخ 7 ديسمبر 2026؛ وآخر تغيير في المستودع في 30 ديسمبر 2026.",
           "الرخصة: Apache 2.0؛ مشروع sandbox في CNCF.",
           "خوادم النماذج: vLLM وSGLang.",
           "الجهات المؤسِّسة كما يذكرها المشروع: Red Hat وGoogle Cloud وIBM Research وCoreWeave وNVIDIA."
@@ -2798,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "ميزات تؤكدها المصادر",
+        "title": "الميزات الرئيسية",
         "content": [
           "**هذه الميزات مأخوذة من وثائق المشروع ومستودعه.**"
         ],
@@ -2953,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "llm-d를 써 볼 이유는?",
-        "answer": "내 클러스터에서 캐시와 부하를 고려해 라우팅하며, 검증된 배포 구성과 여러 가속기 업체를 지원합니다. 데스크톱 한 대가 아니라 Kubernetes를 운영하는 팀을 위한 것입니다.",
+        "answer": "내 클러스터에서 캐시와 부하를 고려해 라우팅하며, 프로젝트가 검증했다고 밝힌 배포 구성과 여러 가속기 업체를 지원합니다. 데스크톱 한 대가 아니라 Kubernetes를 운영하는 팀을 위한 것입니다.",
         "bullets": [
           "복제본 수와 텐서 병렬도를 줄이면 더 작은 NVIDIA 구성이 가능합니다.",
           "작은 Qwen3-1.7B를 CPU에서 돌리는 구성도 문서에 있습니다.",
@@ -2992,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인되는 기능",
+        "label": "주요 기능",
         "anchor": "key-features"
       },
       {
@@ -3048,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "현재 버전은 2026년 12월 7일 공개된 1.1.0이며, 저장소에서 확인한 마지막 변경일은 2026년 12월 30일입니다.",
+          "현재 버전은 2026년 12월 7일 공개된 1.1.0이며, 저장소의 마지막 변경일은 2026년 12월 30일입니다.",
           "라이선스: Apache 2.0, CNCF 샌드박스 프로젝트.",
           "모델 서버: vLLM과 SGLang.",
           "프로젝트가 밝힌 설립 참여사: Red Hat, Google Cloud, IBM Research, CoreWeave, NVIDIA."
@@ -3153,7 +3153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인되는 기능",
+        "title": "주요 기능",
         "content": [
           "**아래 기능은 프로젝트 문서와 저장소에 근거합니다.**"
         ],

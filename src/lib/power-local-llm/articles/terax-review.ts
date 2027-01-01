@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code, Codex and other agents talk to their own services under their own terms.",
           "By itself Terax contacts GitHub: an update check at start, which the [data page](https://terax.app/docs/reference/data) says cannot be turned off, and repository lookups if you use `gh`.",
           "API keys are kept in the system keychain on macOS and Windows and in a file only your user can read on Linux.",
-          "Ask Terax needs approval before it changes files or runs commands; an approved command is not sandboxed.",
+          "Ask Terax needs approval before it changes files or runs commands; an approved command is not sandboxed. Connect local model endpoints only to servers you trust.",
           "Terax replaces text that looks like a key or token before sending terminal output, but the developer says pattern matching can miss things."
         ]
       },
@@ -720,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code, Codex und andere Agenten sprechen mit ihren eigenen Diensten zu deren Bedingungen.",
           "Von sich aus kontaktiert Terax GitHub: eine Update-Prüfung beim Start, die sich laut [Datenseite](https://terax.app/docs/reference/data) nicht abschalten lässt, und Repository-Abfragen, wenn Sie `gh` nutzen.",
           "API-Schlüssel liegen unter macOS und Windows im Schlüsselbund des Systems, unter Linux in einer nur für Ihr Konto lesbaren Datei.",
-          "Ask Terax braucht Ihre Freigabe, bevor es Dateien ändert oder Befehle ausführt; ein freigegebener Befehl läuft nicht in einer Sandbox.",
+          "Ask Terax braucht Ihre Freigabe, bevor es Dateien ändert oder Befehle ausführt; ein freigegebener Befehl läuft nicht in einer Sandbox. Verbinden Sie lokale Modell-Endpunkte nur mit Servern, denen Sie vertrauen.",
           "Text, der wie ein Schlüssel oder Token aussieht, ersetzt Terax vor dem Senden von Terminalausgaben, laut Entwickler kann die Mustererkennung aber etwas übersehen."
         ]
       },
@@ -805,8 +805,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Aider Test](/de/power-local-llm/aider-review) — ein Terminal-Coding-Agent.",
-          "[OpenCode Test](/de/power-local-llm/opencode-review) — ein Terminal-Coding-Agent mit vielen Anbietern.",
+          "[Aider Review](/de/power-local-llm/aider-review) — ein Terminal-Coding-Agent.",
+          "[OpenCode Review](/de/power-local-llm/opencode-review) — ein Terminal-Coding-Agent mit vielen Anbietern.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code, Codex y otros agentes hablan con sus propios servicios según sus condiciones.",
           "Por sí sola, Terax contacta con GitHub: comprueba actualizaciones al arrancar, algo que según la [página de datos](https://terax.app/docs/reference/data) no se puede desactivar, y consulta repositorios si usas `gh`.",
           "Las claves de API se guardan en el llavero del sistema en macOS y Windows y en un archivo que solo tu usuario puede leer en Linux.",
-          "Ask Terax necesita tu aprobación para cambiar archivos o ejecutar comandos; un comando aprobado no corre en un entorno aislado.",
+          "Ask Terax necesita tu aprobación para cambiar archivos o ejecutar comandos; un comando aprobado no corre en un entorno aislado. Conecta modelos locales solo a servidores de confianza.",
           "Terax sustituye el texto que parece una clave o token antes de enviar salida de la terminal, pero el desarrollador advierte que el patrón puede fallar."
         ]
       },
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code, Codex et les autres agents parlent à leurs propres services, à leurs conditions.",
           "De lui-même, Terax contacte GitHub : une vérification des mises à jour au démarrage, que la [page des données](https://terax.app/docs/reference/data) dit impossible à désactiver, et des requêtes sur le dépôt si vous utilisez `gh`.",
           "Les clés d’API sont dans le trousseau du système sous macOS et Windows et dans un fichier lisible par vous seul sous Linux.",
-          "Ask Terax demande votre accord avant de modifier des fichiers ou d’exécuter des commandes ; une commande approuvée n’est pas isolée.",
+          "Ask Terax demande votre accord avant de modifier des fichiers ou d’exécuter des commandes ; une commande approuvée n’est pas isolée. Ne connectez des modèles locaux qu’à des serveurs de confiance.",
           "Terax remplace le texte ressemblant à une clé ou un jeton avant d’envoyer la sortie du terminal, mais le développeur prévient que des cas peuvent échapper."
         ]
       },
@@ -1603,8 +1603,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Aider](/fr/power-local-llm/aider-review) — un agent de code pour terminal.",
-          "[Test de OpenCode](/fr/power-local-llm/opencode-review) — un agent de code pour terminal avec de nombreux fournisseurs.",
+          "[Aider Review](/fr/power-local-llm/aider-review) — un agent de code pour terminal.",
+          "[OpenCode Review](/fr/power-local-llm/opencode-review) — un agent de code pour terminal avec de nombreux fournisseurs.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude CodeやCodexなどのエージェントは、それぞれの規約のもとで自社サービスと通信します。",
           "Terax自体はGitHubに接続します。起動時の更新確認は[データのページ](https://terax.app/docs/reference/data)によると無効化できず、`gh`を使う場合はリポジトリ照会も行います。",
           "APIキーはmacOSとWindowsではOSのキーチェーン、Linuxでは本人だけが読めるファイルに保存されます。",
-          "Ask Teraxはファイル変更やコマンド実行の前に承認を求めます。承認したコマンドはサンドボックス化されません。",
+          "Ask Teraxはファイル変更やコマンド実行の前に承認を求めます。承認したコマンドはサンドボックス化されません。ローカルモデルの接続先は信頼できるサーバーに限ってください。",
           "端末出力の送信前に鍵やトークンらしき文字列は置き換えられますが、開発者は見落としがあり得るとしています。"
         ]
       },
@@ -2316,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code、Codex 等智能体按各自条款与自己的服务通信。",
           "Terax 自身会连接 GitHub：启动时检查更新，据[数据页面](https://terax.app/docs/reference/data)该检查无法关闭；若使用 `gh`，还会查询仓库。",
           "API 密钥在 macOS 和 Windows 上存于系统钥匙串，在 Linux 上存于仅本人可读的文件。",
-          "Ask Terax 修改文件或执行命令前需要你批准；批准后的命令不在沙箱中运行。",
+          "Ask Terax 修改文件或执行命令前需要你批准；批准后的命令不在沙箱中运行。本地模型只应连接你信任的服务器。",
           "发送终端输出前，Terax 会替换形似密钥或令牌的文本，但开发者称模式匹配可能有遗漏。"
         ]
       },
@@ -2715,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code, Codex e outros agentes falam com os próprios serviços, sob os termos deles.",
           "Por conta própria, o Terax acessa o GitHub: uma checagem de atualização na inicialização, que segundo a [página de dados](https://terax.app/docs/reference/data) não pode ser desligada, e consultas ao repositório se você usa `gh`.",
           "As chaves de API ficam no chaveiro do sistema no macOS e no Windows e em um arquivo legível só pelo seu usuário no Linux.",
-          "O Ask Terax pede aprovação antes de alterar arquivos ou rodar comandos; um comando aprovado não roda em sandbox.",
+          "O Ask Terax pede aprovação antes de alterar arquivos ou rodar comandos; um comando aprovado não roda em sandbox. Conecte modelos locais apenas a servidores em que você confia.",
           "O Terax substitui textos que parecem chave ou token antes de enviar a saída do terminal, mas o desenvolvedor avisa que o padrão pode falhar."
         ]
       },
@@ -3114,7 +3114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يتصل Claude Code وCodex والوكلاء الآخرون بخدماتهم وفق شروطها.",
           "يتصل Terax من تلقاء نفسه بـ GitHub: فحص للتحديثات عند التشغيل لا يمكن إيقافه وفق [صفحة البيانات](https://terax.app/docs/reference/data)، واستعلامات عن المستودع إن كنت تستخدم `gh`.",
           "تُحفظ مفاتيح API في سلسلة مفاتيح النظام على macOS وWindows، وفي ملف لا يقرؤه إلا مستخدمك على Linux.",
-          "يطلب Ask Terax موافقتك قبل تعديل الملفات أو تشغيل الأوامر؛ والأمر الموافَق عليه لا يعمل في بيئة معزولة.",
+          "يطلب Ask Terax موافقتك قبل تعديل الملفات أو تشغيل الأوامر؛ والأمر الموافَق عليه لا يعمل في بيئة معزولة. ولا تصل النماذج المحلية إلا بخوادم تثق بها.",
           "يستبدل Terax النصوص التي تشبه المفاتيح أو الرموز قبل إرسال مخرجات الطرفية، لكن المطوّر يقول إن المطابقة قد تفوّت بعضها."
         ]
       },
@@ -3513,7 +3513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code, Codex 등 에이전트는 각자의 약관에 따라 자체 서비스와 통신합니다.",
           "Terax 자체는 GitHub에 접속합니다. 시작 시 업데이트 확인은 [데이터 문서](https://terax.app/docs/reference/data)에 따르면 끌 수 없고, `gh`를 쓰면 저장소도 조회합니다.",
           "API 키는 macOS와 Windows에서는 시스템 키체인에, Linux에서는 본인만 읽는 파일에 저장됩니다.",
-          "Ask Terax는 파일 수정이나 명령 실행 전에 승인을 요구합니다. 승인한 명령은 샌드박스 없이 실행됩니다.",
+          "Ask Terax는 파일 수정이나 명령 실행 전에 승인을 요구합니다. 승인한 명령은 샌드박스 없이 실행됩니다. 로컬 모델은 신뢰하는 서버에만 연결하세요.",
           "터미널 출력을 보내기 전에 키나 토큰처럼 보이는 문자열을 바꾸지만, 개발자는 놓칠 수 있다고 밝힙니다."
         ]
       },

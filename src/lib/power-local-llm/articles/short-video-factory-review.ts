@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0, no paid plan listed; installers for Windows, macOS and Linux.",
           "Script models: 30+ provider presets plus Ollama and LM Studio.",
-          "Latest release read: 1.5.0, published on 12 December 2026."
+          "Latest release: 1.5.0, published on 12 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Script generation uses an LLM through the OpenAI-compatible API format, with 30+ provider presets and Ollama and LM Studio presets for local models.",
           "Voice-over uses EdgeTTS; the credited edge-tts libraries are clients for a Microsoft online service, according to their README.",
           "The website says video processing runs locally.",
-          "Latest release read: 1.5.0, published on 12 December 2026; last commit on 29 December 2026."
+          "Latest release: 1.5.0, published on 12 December 2026; last commit on 29 December 2026."
         ],
         "callouts": [
           {
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0, kein kostenpflichtiger Tarif genannt; Installer für Windows, macOS und Linux.",
           "Skriptmodelle: über 30 Anbieter-Presets sowie Ollama und LM Studio.",
-          "Zuletzt gelesenes Release: 1.5.0 vom 12. Dezember 2026."
+          "Neuestes Release: 1.5.0 vom 12. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Skripterstellung nutzt ein LLM über das OpenAI-kompatible API-Format, mit über 30 Anbieter-Presets sowie Presets für Ollama und LM Studio für lokale Modelle.",
           "Der Sprechertext nutzt EdgeTTS; die genannten edge-tts-Bibliotheken sind laut ihrem README Clients für einen Online-Dienst von Microsoft.",
           "Laut Website läuft die Videoverarbeitung lokal.",
-          "Geprüftes Release: 1.5.0 vom 12. Dezember 2026; letzter Commit am 29. Dezember 2026."
+          "Release: 1.5.0 vom 12. Dezember 2026; letzter Commit am 29. Dezember 2026."
         ],
         "callouts": [
           {
@@ -819,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0, sin plan de pago listado; instaladores para Windows, macOS y Linux.",
           "Modelos de guion: más de 30 proveedores preestablecidos, además de Ollama y LM Studio.",
-          "Última versión leída: 1.5.0, publicada el 12 de diciembre de 2026."
+          "Última versión: 1.5.0, publicada el 12 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -906,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El guion usa un LLM con el formato de API compatible con OpenAI, con más de 30 proveedores preestablecidos y ajustes de Ollama y LM Studio para modelos locales.",
           "La voz en off usa EdgeTTS; las bibliotecas edge-tts citadas son clientes de un servicio en línea de Microsoft, según su README.",
           "Según el sitio web, el procesamiento de vídeo es local.",
-          "Versión consultada: 1.5.0, publicada el 12 de diciembre de 2026; último commit el 29 de diciembre de 2026."
+          "Versión: 1.5.0, publicada el 12 de diciembre de 2026; último commit el 29 de diciembre de 2026."
         ],
         "callouts": [
           {
@@ -1204,7 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0, aucune formule payante listée ; installateurs pour Windows, macOS et Linux.",
           "Modèles de script : plus de 30 fournisseurs préréglés, plus Ollama et LM Studio.",
-          "Dernière version lue : 1.5.0, publiée le 12 décembre 2026."
+          "Dernière version : 1.5.0, publiée le 12 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1589,7 +1589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0で、有料プランの記載なし。Windows、macOS、Linux用インストーラーあり。",
           "台本モデル：30以上の事業者プリセットに加え、OllamaとLM Studio。",
-          "確認した最新リリース：2026年12月12日公開の1.5.0。"
+          "最新リリース：2026年12月12日公開の1.5.0。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "台本はOpenAI互換のAPI形式でLLMを呼び出して生成します。30以上の事業者プリセットと、ローカルモデル用のOllama・LM Studioプリセットがあります。",
           "ナレーションにはEdgeTTSを使います。READMEで挙げられているedge-ttsライブラリは、そのREADMEによるとMicrosoftのオンラインサービスのクライアントです。",
           "Webサイトによると動画処理はローカルで行われます。",
-          "確認したリリース：1.5.0（2026年12月12日公開）。最終コミットは2026年12月29日。"
+          "リリース：1.5.0（2026年12月12日公開）。最終コミットは2026年12月29日。"
         ],
         "callouts": [
           {
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0，未列出付费方案；提供 Windows、macOS、Linux 安装包。",
           "文案模型：30 多个服务商预设，另有 Ollama 和 LM Studio。",
-          "已查看的最新版本：1.5.0，发布于 2026 年 12 月 12 日。"
+          "最新版本：1.5.0，发布于 2026 年 12 月 12 日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2061,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "文案通过 OpenAI 兼容的 API 格式调用 LLM，内置 30 多个服务商预设，以及用于本地模型的 Ollama 和 LM Studio 预设。",
           "配音使用 EdgeTTS；据 README 所述，所致谢的 edge-tts 库是微软在线服务的客户端。",
           "据网站介绍，视频处理在本地运行。",
-          "查阅的版本：1.5.0，发布于2026年12月12日；最后一次提交为2026年12月29日。"
+          "版本：1.5.0，发布于2026年12月12日；最后一次提交为2026年12月29日。"
         ],
         "callouts": [
           {
@@ -2359,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0, sem plano pago listado; instaladores para Windows, macOS e Linux.",
           "Modelos de roteiro: mais de 30 provedores predefinidos, além de Ollama e LM Studio.",
-          "Última versão lida: 1.5.0, publicada em 12 de dezembro de 2026."
+          "Última versão: 1.5.0, publicada em 12 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2446,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O roteiro usa um LLM pelo formato de API compatível com a OpenAI, com mais de 30 provedores predefinidos e presets de Ollama e LM Studio para modelos locais.",
           "A narração usa EdgeTTS; as bibliotecas edge-tts citadas são clientes de um serviço online da Microsoft, segundo o README delas.",
           "Segundo o site, o processamento de vídeo é local.",
-          "Versão consultada: 1.5.0, publicada em 12 de dezembro de 2026; último commit em 29 de dezembro de 2026."
+          "Versão: 1.5.0, publicada em 12 de dezembro de 2026; último commit em 29 de dezembro de 2026."
         ],
         "callouts": [
           {
@@ -2744,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0 ولا توجد خطة مدفوعة مذكورة؛ مثبّتات لـ Windows وmacOS وLinux.",
           "نماذج النص: أكثر من 30 إعدادًا مسبقًا لمزوّدين، إضافةً إلى Ollama وLM Studio.",
-          "آخر إصدار قُرئ: 1.5.0 المنشور في 12 ديسمبر 2026."
+          "آخر إصدار: 1.5.0 المنشور في 12 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يولّد النص عبر نموذج لغوي بصيغة واجهة برمجية متوافقة مع OpenAI، مع أكثر من 30 إعدادًا مسبقًا لمزوّدين وإعدادات Ollama وLM Studio للنماذج المحلية.",
           "يستخدم التعليق الصوتي EdgeTTS؛ ومكتبات edge-tts المذكورة هي عملاء لخدمة مايكروسوفت عبر الإنترنت بحسب README الخاص بها.",
           "بحسب الموقع تتم معالجة الفيديو محليًا.",
-          "الإصدار المطّلع عليه: 1.5.0 بتاريخ 12 ديسمبر 2026؛ وآخر commit في 29 ديسمبر 2026."
+          "الإصدار: 1.5.0 بتاريخ 12 ديسمبر 2026؛ وآخر commit في 29 ديسمبر 2026."
         ],
         "callouts": [
           {
@@ -3129,7 +3129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0이며 유료 플랜은 나와 있지 않습니다. Windows, macOS, Linux 설치 파일이 있습니다.",
           "대본 모델: 30개 이상의 제공업체 프리셋과 Ollama, LM Studio.",
-          "확인한 최신 릴리스: 2026년 12월 12일 공개된 1.5.0."
+          "최신 릴리스: 2026년 12월 12일 공개된 1.5.0."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -3216,7 +3216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "대본은 OpenAI 호환 API 형식으로 LLM을 호출해 생성합니다. 30개 이상의 제공업체 프리셋과 로컬 모델용 Ollama·LM Studio 프리셋이 있습니다.",
           "음성 해설은 EdgeTTS를 씁니다. README에 언급된 edge-tts 라이브러리는 해당 README에 따르면 Microsoft 온라인 서비스의 클라이언트입니다.",
           "웹사이트에 따르면 영상 처리는 로컬에서 실행됩니다.",
-          "확인한 릴리스: 1.5.0(2026년 12월 12일 공개). 마지막 커밋은 2026년 12월 29일."
+          "릴리스: 1.5.0(2026년 12월 12일 공개). 마지막 커밋은 2026년 12월 29일."
         ],
         "callouts": [
           {

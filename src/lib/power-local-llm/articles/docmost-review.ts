@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Community edition free under AGPL-3.0; AI needs a licence key, free for up to 2 members.",
           "AI search needs PostgreSQL with the pgvector extension.",
-          "Latest release read: 0.99.0, published on 31 December 2026."
+          "Latest release: 0.99.0, published on 31 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Self-hosted with Docker; AI requests go to the provider you choose, and Ollama on your own hardware keeps them local.",
           "AI features (Ask AI, AI Answers, AI Chat) and the MCP server need a Starter, Business or Enterprise licence.",
           "Supported AI providers include OpenAI and compatible endpoints, Google Gemini and Ollama; AI search needs PostgreSQL with pgvector.",
-          "Latest release read: 0.99.0, published on 31 December 2026; the pricing page lists Business at $6 per seat per month billed annually with a 10-seat minimum."
+          "Latest release: 0.99.0, published on 31 December 2026; the pricing page lists Business at $6 per seat per month billed annually with a 10-seat minimum."
         ],
         "callouts": [
           {
@@ -445,7 +445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Community-Edition kostenlos unter AGPL-3.0; KI braucht einen Lizenzschlüssel, für bis zu 2 Mitglieder gratis.",
           "Die KI-Suche braucht PostgreSQL mit der Erweiterung pgvector.",
-          "Gelesenes neuestes Release: 0.99.0, veröffentlicht am 31. Dezember 2026."
+          "Neuestes Release: 0.99.0, veröffentlicht am 31. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -532,7 +532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Selbst gehostet mit Docker; KI-Anfragen gehen an den gewählten Anbieter, mit Ollama auf eigener Hardware bleiben sie lokal.",
           "KI-Funktionen (Ask AI, AI Answers, AI Chat) und der MCP-Server brauchen eine Starter-, Business- oder Enterprise-Lizenz.",
           "Unterstützte KI-Anbieter sind unter anderem OpenAI und kompatible Endpunkte, Google Gemini und Ollama; die KI-Suche braucht PostgreSQL mit pgvector.",
-          "Gelesenes neuestes Release: 0.99.0, veröffentlicht am 31. Dezember 2026; die Preisseite nennt Business mit 6 $ pro Platz und Monat bei Jahresabrechnung und mindestens 10 Plätzen."
+          "Neuestes Release: 0.99.0, veröffentlicht am 31. Dezember 2026; die Preisseite nennt Business mit 6 $ pro Platz und Monat bei Jahresabrechnung und mindestens 10 Plätzen."
         ],
         "callouts": [
           {
@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Edición comunitaria gratuita bajo AGPL-3.0; la IA necesita clave, gratis para hasta 2 miembros.",
           "La búsqueda con IA necesita PostgreSQL con la extensión pgvector.",
-          "Última versión leída: 0.99.0, publicada el 31 de diciembre de 2026."
+          "Última versión: 0.99.0, publicada el 31 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Autoalojada con Docker; las consultas de IA van al proveedor que elijas y con Ollama en tu hardware se quedan en local.",
           "Las funciones de IA (Ask AI, AI Answers, AI Chat) y el servidor MCP necesitan licencia Starter, Business o Enterprise.",
           "Los proveedores de IA admitidos incluyen OpenAI y endpoints compatibles, Google Gemini y Ollama; la búsqueda con IA necesita PostgreSQL con pgvector.",
-          "Última versión leída: 0.99.0, publicada el 31 de diciembre de 2026; la página de precios indica Business a 6 $ por puesto al mes con facturación anual y mínimo de 10 puestos."
+          "Última versión: 0.99.0, publicada el 31 de diciembre de 2026; la página de precios indica Business a 6 $ por puesto al mes con facturación anual y mínimo de 10 puestos."
         ],
         "callouts": [
           {
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Édition communautaire gratuite sous AGPL-3.0 ; l’IA exige une clé, gratuite jusqu’à 2 membres.",
           "La recherche IA nécessite PostgreSQL avec l’extension pgvector.",
-          "Dernière version lue : 0.99.0, publiée le 31 décembre 2026."
+          "Dernière version : 0.99.0, publiée le 31 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Auto-hébergé avec Docker ; les requêtes IA vont au fournisseur choisi, et Ollama sur votre matériel les garde en local.",
           "Les fonctions d’IA (Ask AI, AI Answers, AI Chat) et le serveur MCP exigent une licence Starter, Business ou Enterprise.",
           "Les fournisseurs d’IA pris en charge incluent OpenAI et les endpoints compatibles, Google Gemini et Ollama ; la recherche IA nécessite PostgreSQL avec pgvector.",
-          "Dernière version lue : 0.99.0, publiée le 31 décembre 2026 ; la page tarifaire indique Business à 6 $ par poste et par mois en facturation annuelle, avec 10 postes minimum."
+          "Dernière version : 0.99.0, publiée le 31 décembre 2026 ; la page tarifaire indique Business à 6 $ par poste et par mois en facturation annuelle, avec 10 postes minimum."
         ],
         "callouts": [
           {
@@ -1633,7 +1633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "コミュニティ版はAGPL-3.0で無料。AIはライセンスキーが必要で、2人までは無料です。",
           "AI検索にはpgvector拡張付きのPostgreSQLが必要。",
-          "確認した最新版：0.99.0（2026年12月31日公開）。"
+          "最新版：0.99.0（2026年12月31日公開）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1720,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Dockerで自前運用。AIへの問い合わせは選んだ提供元に送られ、自分の機器のOllamaならローカルに留まります。",
           "AI機能（Ask AI、AI Answers、AI Chat）とMCPサーバーにはStarter、Business、Enterpriseのいずれかが必要です。",
           "対応するAIプロバイダーには、OpenAIと互換エンドポイント、Google Gemini、Ollamaがあり、AI検索にはpgvector付きのPostgreSQLが必要です。",
-          "確認した最新版は0.99.0（2026年12月31日公開）。料金ページではBusinessは年払いで1席月額6ドル、最低10席です。"
+          "最新版は0.99.0（2026年12月31日公開）。料金ページではBusinessは年払いで1席月額6ドル、最低10席です。"
         ],
         "callouts": [
           {
@@ -2029,7 +2029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "社区版按 AGPL-3.0 免费；AI 需要许可证密钥，2 人以内免费。",
           "AI 搜索需要带 pgvector 扩展的 PostgreSQL。",
-          "本文读取的最新版本：0.99.0，发布于2026年12月31日。"
+          "最新版本：0.99.0，发布于2026年12月31日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2116,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "用 Docker 自托管；AI 请求发给你选择的提供方，在自有硬件上用 Ollama 即可留在本地。",
           "AI 功能（Ask AI、AI Answers、AI Chat）和 MCP 服务器需要 Starter、Business 或 Enterprise 许可证。",
           "支持的 AI 提供商包括 OpenAI 及兼容端点、Google Gemini 和 Ollama；AI 搜索需要带 pgvector 的 PostgreSQL。",
-          "本文读取的最新版本为 0.99.0（2026年12月31日发布）；价格页显示 Business 按年付费每席每月 6 美元，最少 10 席。"
+          "最新版本为 0.99.0（2026年12月31日发布）；价格页显示 Business 按年付费每席每月 6 美元，最少 10 席。"
         ],
         "callouts": [
           {
@@ -2425,7 +2425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Edição comunitária grátis sob AGPL-3.0; a IA exige chave, grátis para até 2 membros.",
           "A busca com IA exige PostgreSQL com a extensão pgvector.",
-          "Última versão lida: 0.99.0, publicada em 31 de dezembro de 2026."
+          "Última versão: 0.99.0, publicada em 31 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2512,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Auto-hospedada com Docker; os pedidos de IA vão ao provedor escolhido e, com Ollama no seu hardware, ficam locais.",
           "Os recursos de IA (Ask AI, AI Answers, AI Chat) e o servidor MCP exigem licença Starter, Business ou Enterprise.",
           "Os provedores de IA aceitos incluem OpenAI e endpoints compatíveis, Google Gemini e Ollama; a busca com IA exige PostgreSQL com pgvector.",
-          "Última versão lida: 0.99.0, publicada em 31 de dezembro de 2026; a página de preços lista o Business a US$ 6 por assento ao mês com cobrança anual e mínimo de 10 assentos."
+          "Última versão: 0.99.0, publicada em 31 de dezembro de 2026; a página de preços lista o Business a US$ 6 por assento ao mês com cobrança anual e mínimo de 10 assentos."
         ],
         "callouts": [
           {
@@ -2821,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "النسخة المجتمعية مجانية برخصة AGPL-3.0؛ والذكاء الاصطناعي يحتاج مفتاحاً مجانياً حتى عضوين.",
           "يحتاج البحث بالذكاء الاصطناعي إلى PostgreSQL مع امتداد pgvector.",
-          "أحدث إصدار مقروء: 0.99.0، نُشر في 31 ديسمبر 2026."
+          "أحدث إصدار: 0.99.0، نُشر في 31 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2908,7 +2908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "استضافة ذاتية عبر Docker؛ تذهب طلبات الذكاء الاصطناعي إلى المزوّد الذي تختاره، وتبقى محلية مع Ollama على عتادك.",
           "ميزات الذكاء الاصطناعي (Ask AI وAI Answers وAI Chat) وخادم MCP تحتاج رخصة Starter أو Business أو Enterprise.",
           "تشمل مزوّدات الذكاء الاصطناعي المدعومة OpenAI ونقاط النهاية المتوافقة وGoogle Gemini وOllama؛ ويحتاج بحث الذكاء الاصطناعي إلى PostgreSQL مع pgvector.",
-          "أحدث إصدار مقروء 0.99.0 ونُشر في 31 ديسمبر 2026؛ وتذكر صفحة الأسعار Business بسعر 6 دولارات للمقعد شهرياً بفوترة سنوية وبحد أدنى 10 مقاعد."
+          "أحدث إصدار 0.99.0 ونُشر في 31 ديسمبر 2026؛ وتذكر صفحة الأسعار Business بسعر 6 دولارات للمقعد شهرياً بفوترة سنوية وبحد أدنى 10 مقاعد."
         ],
         "callouts": [
           {
@@ -3217,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "커뮤니티 에디션은 AGPL-3.0 무료. AI에는 라이선스 키가 필요하며 2명까지 무료입니다.",
           "AI 검색에는 pgvector 확장이 있는 PostgreSQL이 필요합니다.",
-          "확인한 최신 버전: 0.99.0, 2026년 12월 31일 공개."
+          "최신 버전: 0.99.0, 2026년 12월 31일 공개."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -3304,7 +3304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Docker로 자체 호스팅하며, AI 요청은 선택한 제공자로 가고 내 하드웨어의 Ollama를 쓰면 로컬에 남습니다.",
           "AI 기능(Ask AI, AI Answers, AI Chat)과 MCP 서버에는 Starter, Business, Enterprise 라이선스가 필요합니다.",
           "지원하는 AI 제공업체에는 OpenAI와 호환 엔드포인트, Google Gemini, Ollama가 있으며, AI 검색에는 pgvector가 있는 PostgreSQL이 필요합니다.",
-          "확인한 최신 버전은 0.99.0(2026년 12월 31일 공개)이며, 가격 페이지의 Business는 연간 결제 시 좌석당 월 6달러, 최소 10석입니다."
+          "최신 버전은 0.99.0(2026년 12월 31일 공개)이며, 가격 페이지의 Business는 연간 결제 시 좌석당 월 6달러, 최소 10석입니다."
         ],
         "callouts": [
           {

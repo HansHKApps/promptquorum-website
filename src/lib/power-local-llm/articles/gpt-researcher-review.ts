@@ -805,8 +805,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Local Deep Research Test](/de/power-local-llm/local-deep-research-review) — ein weiterer Recherche-Agent.",
-          "[Ollama Test](/de/power-local-llm/ollama-local-ai-review) — die oben genutzte lokale Laufzeit.",
+          "[Local Deep Research Review](/de/power-local-llm/local-deep-research-review) — ein weiterer Recherche-Agent.",
+          "[Ollama Review](/de/power-local-llm/ollama-local-ai-review) — die oben genutzte lokale Laufzeit.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }

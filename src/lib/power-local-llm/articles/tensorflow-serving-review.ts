@@ -42,11 +42,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving can serve several versions of a model side by side over gRPC and REST, so you can roll out a new version while clients keep the same interface.** It runs on hardware you control. Secure it before exposing it: gRPC is unencrypted unless you supply SSL or ALTS settings.",
+    "leadAnswerBlock": "**TensorFlow Serving can serve several versions of a model side by side over gRPC and REST, so you can roll out a new version while clients keep the same interface.** It runs on hardware you control. Secure it before exposing it: gRPC is unencrypted unless you supply SSL or ALTS settings, and the REST port is plain HTTP.",
     "quickAnswerTop": {
       "en": {
         "question": "What makes TensorFlow Serving worth using?",
-        "answer": "Versioned model serving: canary rollouts, A/B tests and request batching over gRPC or REST. It is a model server for developers, not a chat app, and it does not offer an OpenAI-compatible API in the sources we read.",
+        "answer": "Versioned model serving: canary rollouts, A/B tests and request batching over gRPC or REST. It is a model server for developers, not a chat app, and the project documentation describes no OpenAI-compatible API.",
         "bullets": [
           "Takes models exported in the SavedModel format.",
           "Docker is the route the project recommends.",
@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "What the Sources Confirm",
+        "label": "Key Features",
         "anchor": "key-features"
       },
       {
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 2.22.0 was released on 16 December 2026, and the latest commit read is dated 1 January 2027.",
+          "Maintenance: version 2.22.0 was released on 16 December 2026, and the latest commit is dated 1 January 2027.",
           "Serving: several models or versions side by side, canary rollouts and request batching.",
           "GPU: a separate Docker image for NVIDIA cards.",
           "Models: SavedModel files from TensorFlow, extendable to other model types."
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Export your trained model in the SavedModel format into a numbered version folder.",
           "Start the server: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "Send a prediction request to `http://localhost:8501/v1/models/my_model:predict`.",
-          "Before opening the ports to a network, configure SSL or ALTS, or put a proxy with access control in front."
+          "Before opening the ports to a network, configure SSL or ALTS for gRPC, and put a proxy with encryption and access control in front of the REST port."
         ]
       },
       "hardware": {
@@ -238,7 +238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "What the Sources Confirm",
+        "title": "Key Features",
         "items": [
           "**Two interfaces.** gRPC and a REST prediction API.",
           "**Versions.** Several versions of one model can be served at once, which supports A/B tests.",
@@ -259,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Common Mistakes",
         "items": [
-          "**Open ports.** Without SSL or ALTS, gRPC is unencrypted.",
+          "**Open ports.** Without SSL or ALTS, gRPC is unencrypted; neither setting covers the REST port.",
           "**Expecting batching by default.** It is off until you pass `--enable_batching`.",
           "**Wrong image for the task.** The [Docker guide](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) warns that GPU-bound operations will not run on the CPU.",
           "**Deeply nested REST input.** Since 2.22.0, JSON nested deeper than 256 levels is rejected."
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Data Flow and Care Points",
         "content": [
           "**Requests go to the server you run, so prediction data stays on that machine or cluster unless your own setup forwards it.** Who can reach the server is for you to decide.",
-          "For gRPC the server offers an SSL configuration file and Google ALTS. Without either, keep the ports on a private network or behind a proxy that handles encryption and access."
+          "For gRPC the server offers an SSL configuration file and Google ALTS. Neither covers the REST port. Keep REST, and gRPC without these settings, on a private network or behind a proxy that handles encryption and access."
         ],
         "callouts": []
       },
@@ -455,11 +455,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving stellt mehrere Versionen eines Modells nebeneinander per gRPC und REST bereit, sodass Sie eine neue Version ausrollen, während Clients dieselbe Schnittstelle behalten.** Es läuft auf Ihrer eigenen Hardware. Sichern Sie es vor dem Öffnen ab: gRPC ist ohne SSL- oder ALTS-Einstellungen unverschlüsselt.",
+    "leadAnswerBlock": "**TensorFlow Serving stellt mehrere Versionen eines Modells nebeneinander per gRPC und REST bereit, sodass Sie eine neue Version ausrollen, während Clients dieselbe Schnittstelle behalten.** Es läuft auf Ihrer eigenen Hardware. Sichern Sie es vor dem Öffnen ab: gRPC ist ohne SSL- oder ALTS-Einstellungen unverschlüsselt, und der REST-Port spricht reines HTTP.",
     "quickAnswerTop": {
       "de": {
         "question": "Warum lohnt sich TensorFlow Serving?",
-        "answer": "Versioniertes Model Serving: Canary-Rollouts, A/B-Tests und Request-Batching per gRPC oder REST. Es ist ein Modellserver für Entwickler, keine Chat-App, und die gelesenen Quellen nennen keine OpenAI-kompatible API.",
+        "answer": "Versioniertes Model Serving: Canary-Rollouts, A/B-Tests und Request-Batching per gRPC oder REST. Es ist ein Modellserver für Entwickler, keine Chat-App, und die Projektdokumentation beschreibt keine OpenAI-kompatible API.",
         "bullets": [
           "Nimmt Modelle im SavedModel-Format entgegen.",
           "Das Projekt empfiehlt den Weg über Docker.",
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Was die Quellen belegen",
+        "label": "Wichtige Funktionen",
         "anchor": "key-features"
       },
       {
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 2.22.0 erschien am 16. Dezember 2026, der neueste gelesene Commit stammt vom 1. Januar 2027.",
+          "Pflege: Version 2.22.0 erschien am 16. Dezember 2026, der neueste Commit stammt vom 1. Januar 2027.",
           "Betrieb: mehrere Modelle oder Versionen nebeneinander, Canary-Ausrollen und Bündeln von Anfragen.",
           "GPU: ein eigenes Docker-Image für NVIDIA-Karten.",
           "Modelle: SavedModel-Dateien aus TensorFlow, auf andere Modelltypen erweiterbar."
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Exportieren Sie Ihr Modell im SavedModel-Format in einen nummerierten Versionsordner.",
           "Starten Sie den Server: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "Senden Sie eine Vorhersageanfrage an `http://localhost:8501/v1/models/my_model:predict`.",
-          "Bevor Sie die Ports ins Netz öffnen: SSL oder ALTS einrichten oder einen Proxy mit Zugriffskontrolle vorschalten."
+          "Bevor Sie die Ports ins Netz öffnen: SSL oder ALTS für gRPC einrichten und vor den REST-Port einen Proxy mit Verschlüsselung und Zugriffskontrolle schalten."
         ]
       },
       "hardware": {
@@ -651,7 +651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Was die Quellen belegen",
+        "title": "Wichtige Funktionen",
         "items": [
           "**Zwei Schnittstellen.** gRPC und eine REST-API für Vorhersagen.",
           "**Versionen.** Mehrere Versionen eines Modells lassen sich parallel bedienen, etwa für A/B-Tests.",
@@ -672,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Häufige Fehler",
         "items": [
-          "**Offene Ports.** Ohne SSL oder ALTS ist gRPC unverschlüsselt.",
+          "**Offene Ports.** Ohne SSL oder ALTS ist gRPC unverschlüsselt; für den REST-Port gilt keine der beiden Einstellungen.",
           "**Batching erwarten.** Es ist aus, bis Sie `--enable_batching` setzen.",
           "**Falsches Image.** Der [Docker-Leitfaden](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) warnt, dass GPU-gebundene Operationen nicht auf der CPU laufen.",
           "**Tief verschachtelte REST-Eingaben.** Seit 2.22.0 wird JSON mit mehr als 256 Ebenen abgelehnt."
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Datenfluss und Vorsichtspunkte",
         "content": [
           "**Anfragen gehen an den Server, den Sie selbst betreiben; die Daten bleiben auf diesem Rechner oder Cluster, sofern Ihr Aufbau sie nicht weiterleitet.** Wer den Server erreicht, legen Sie fest.",
-          "Für gRPC bietet der Server eine SSL-Konfigurationsdatei und Google ALTS. Ohne beides sollten die Ports in einem privaten Netz bleiben oder hinter einem Proxy liegen, der Verschlüsselung und Zugriff regelt."
+          "Für gRPC bietet der Server eine SSL-Konfigurationsdatei und Google ALTS. Beides gilt nicht für den REST-Port. REST sowie gRPC ohne diese Einstellungen sollten in einem privaten Netz bleiben oder hinter einem Proxy liegen, der Verschlüsselung und Zugriff regelt."
         ],
         "callouts": []
       },
@@ -795,11 +795,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving sert plusieurs versions d’un modèle côte à côte en gRPC et REST : vous déployez une nouvelle version sans changer l’interface des clients.** Il tourne sur votre matériel. Sécurisez-le avant de l’exposer : gRPC n’est pas chiffré sans réglages SSL ou ALTS.",
+    "leadAnswerBlock": "**TensorFlow Serving sert plusieurs versions d’un modèle côte à côte en gRPC et REST : vous déployez une nouvelle version sans changer l’interface des clients.** Il tourne sur votre matériel. Sécurisez-le avant de l’exposer : gRPC n’est pas chiffré sans réglages SSL ou ALTS, et le port REST est en HTTP simple.",
     "quickAnswerTop": {
       "fr": {
         "question": "Pourquoi utiliser TensorFlow Serving ?",
-        "answer": "Le service de modèles versionnés : déploiements canari, tests A/B et regroupement des requêtes en gRPC ou REST. C’est un serveur de modèles pour développeurs, pas une appli de chat, et les sources lues ne décrivent pas d’API compatible OpenAI.",
+        "answer": "Le service de modèles versionnés : déploiements canari, tests A/B et regroupement des requêtes en gRPC ou REST. C’est un serveur de modèles pour développeurs, pas une appli de chat, et la documentation du projet ne décrit pas d’API compatible OpenAI.",
         "bullets": [
           "Accepte des modèles exportés au format SavedModel.",
           "Le projet recommande de passer par Docker.",
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Ce que confirment les sources",
+        "label": "Fonctions principales",
         "anchor": "key-features"
       },
       {
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 2.22.0 est sortie le 16 décembre 2026 et le dernier commit lu date du 1er janvier 2027.",
+          "Maintenance : la version 2.22.0 est sortie le 16 décembre 2026 et le dernier commit date du 1er janvier 2027.",
           "Service : plusieurs modèles ou versions en parallèle, déploiements progressifs et regroupement des requêtes.",
           "GPU : une image Docker distincte pour les cartes NVIDIA.",
           "Modèles : fichiers SavedModel de TensorFlow, extensible à d’autres types."
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Exportez votre modèle au format SavedModel dans un dossier de version numéroté.",
           "Démarrez le serveur : `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "Envoyez une requête de prédiction à `http://localhost:8501/v1/models/my_model:predict`.",
-          "Avant d’ouvrir les ports au réseau, configurez SSL ou ALTS, ou placez un proxy avec contrôle d’accès."
+          "Avant d’ouvrir les ports au réseau, configurez SSL ou ALTS pour gRPC et placez devant le port REST un proxy qui gère chiffrement et accès."
         ]
       },
       "hardware": {
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Ce que confirment les sources",
+        "title": "Fonctions principales",
         "items": [
           "**Deux interfaces.** gRPC et une API REST de prédiction.",
           "**Versions.** Plusieurs versions d’un modèle peuvent être servies en même temps, pratique pour les tests A/B.",
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Erreurs fréquentes",
         "items": [
-          "**Ports ouverts.** Sans SSL ni ALTS, gRPC n’est pas chiffré.",
+          "**Ports ouverts.** Sans SSL ni ALTS, gRPC n’est pas chiffré ; aucun de ces réglages ne couvre le port REST.",
           "**Attendre le regroupement par défaut.** Il est désactivé sans `--enable_batching`.",
           "**Mauvaise image.** Le [guide Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) avertit que les opérations liées au GPU ne tournent pas sur CPU.",
           "**Entrée REST très imbriquée.** Depuis la 2.22.0, un JSON de plus de 256 niveaux est refusé."
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flux de données et précautions",
         "content": [
           "**Les requêtes vont au serveur que vous exploitez : les données restent sur cette machine ou ce cluster, sauf si votre installation les transmet.** À vous de décider qui peut l’atteindre.",
-          "Pour gRPC, le serveur propose un fichier de configuration SSL et Google ALTS. Sans l’un ni l’autre, gardez les ports sur un réseau privé ou derrière un proxy qui gère chiffrement et accès."
+          "Pour gRPC, le serveur propose un fichier de configuration SSL et Google ALTS. Aucun ne couvre le port REST. Gardez REST, et gRPC sans ces réglages, sur un réseau privé ou derrière un proxy qui gère chiffrement et accès."
         ],
         "callouts": []
       },
@@ -1101,8 +1101,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[KServe Test](/fr/power-local-llm/kserve-review): Plateforme de service de modèles génératifs et prédictifs sur Kubernetes",
-          "[OpenLLM Test](/fr/power-local-llm/openllm-review): Exécute des modèles de langage ouverts derrière une API compatible OpenAI",
+          "[KServe Review](/fr/power-local-llm/kserve-review): Plateforme de service de modèles génératifs et prédictifs sur Kubernetes",
+          "[OpenLLM Review](/fr/power-local-llm/openllm-review): Exécute des modèles de langage ouverts derrière une API compatible OpenAI",
           "[Répertoire des applications d’IA locale](/fr/directory) : le catalogue complet des outils d’IA locale."
         ]
       }
@@ -1135,11 +1135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving sirve varias versiones de un modelo a la vez por gRPC y REST, así que puedes desplegar una nueva mientras los clientes usan la misma interfaz.** Funciona en tu propio hardware. Protégelo antes de exponerlo: gRPC va sin cifrar salvo que configures SSL o ALTS.",
+    "leadAnswerBlock": "**TensorFlow Serving sirve varias versiones de un modelo a la vez por gRPC y REST, así que puedes desplegar una nueva mientras los clientes usan la misma interfaz.** Funciona en tu propio hardware. Protégelo antes de exponerlo: gRPC va sin cifrar salvo que configures SSL o ALTS, y el puerto REST es HTTP sin cifrar.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Por qué merece la pena usar TensorFlow Serving?",
-        "answer": "Por el servicio de modelos con versiones: despliegues canario, pruebas A/B y agrupación de peticiones por gRPC o REST. Es un servidor de modelos para desarrolladores, no una app de chat, y las fuentes leídas no describen una API compatible con OpenAI.",
+        "answer": "Por el servicio de modelos con versiones: despliegues canario, pruebas A/B y agrupación de peticiones por gRPC o REST. Es un servidor de modelos para desarrolladores, no una app de chat, y la documentación del proyecto no describe una API compatible con OpenAI.",
         "bullets": [
           "Admite modelos exportados en formato SavedModel.",
           "El proyecto recomienda usar Docker.",
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Lo que confirman las fuentes",
+        "label": "Funciones principales",
         "anchor": "key-features"
       },
       {
@@ -1234,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 2.22.0 salió el 16 de diciembre de 2026 y el último commit leído es del 1 de enero de 2027.",
+          "Mantenimiento: la versión 2.22.0 salió el 16 de diciembre de 2026 y el último commit es del 1 de enero de 2027.",
           "Servicio: varios modelos o versiones a la vez, despliegues graduales y agrupación de peticiones.",
           "GPU: una imagen Docker aparte para tarjetas NVIDIA.",
           "Modelos: archivos SavedModel de TensorFlow, ampliable a otros tipos."
@@ -1307,7 +1307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Exporta tu modelo en formato SavedModel a una carpeta de versión numerada.",
           "Arranca el servidor: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "Envía una petición de predicción a `http://localhost:8501/v1/models/my_model:predict`.",
-          "Antes de abrir los puertos a la red, configura SSL o ALTS o pon delante un proxy con control de acceso."
+          "Antes de abrir los puertos a la red, configura SSL o ALTS para gRPC y pon delante del puerto REST un proxy con cifrado y control de acceso."
         ]
       },
       "hardware": {
@@ -1331,7 +1331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Lo que confirman las fuentes",
+        "title": "Funciones principales",
         "items": [
           "**Dos interfaces.** gRPC y una API REST de predicción.",
           "**Versiones.** Puede servir varias versiones de un modelo a la vez, útil para pruebas A/B.",
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Errores comunes",
         "items": [
-          "**Puertos abiertos.** Sin SSL ni ALTS, gRPC va sin cifrar.",
+          "**Puertos abiertos.** Sin SSL ni ALTS, gRPC va sin cifrar; ninguno de los dos cubre el puerto REST.",
           "**Esperar agrupación por defecto.** Está desactivada sin `--enable_batching`.",
           "**Imagen equivocada.** La [guía Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) avisa de que las operaciones ligadas a GPU no se ejecutan en CPU.",
           "**JSON muy anidado.** Desde la 2.22.0 se rechazan entradas REST con más de 256 niveles."
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flujo de datos y precauciones",
         "content": [
           "**Las peticiones van al servidor que tú gestionas, así que los datos se quedan en ese equipo o clúster salvo que tu montaje los reenvíe.** Tú decides quién puede llegar a él.",
-          "Para gRPC el servidor ofrece un archivo de configuración SSL y Google ALTS. Sin ninguno de los dos, deja los puertos en una red privada o detrás de un proxy que gestione cifrado y acceso."
+          "Para gRPC el servidor ofrece un archivo de configuración SSL y Google ALTS. Ninguno cubre el puerto REST. Deja REST, y gRPC sin estos ajustes, en una red privada o detrás de un proxy que gestione cifrado y acceso."
         ],
         "callouts": []
       },
@@ -1475,11 +1475,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**O TensorFlow Serving serve várias versões de um modelo lado a lado via gRPC e REST, então você publica uma nova versão enquanto os clientes mantêm a mesma interface.** Ele roda no seu hardware. Proteja antes de expor: o gRPC fica sem criptografia se você não configurar SSL ou ALTS.",
+    "leadAnswerBlock": "**O TensorFlow Serving serve várias versões de um modelo lado a lado via gRPC e REST, então você publica uma nova versão enquanto os clientes mantêm a mesma interface.** Ele roda no seu hardware. Proteja antes de expor: o gRPC fica sem criptografia se você não configurar SSL ou ALTS, e a porta REST usa HTTP simples.",
     "quickAnswerTop": {
       "pt": {
         "question": "Por que vale a pena usar o TensorFlow Serving?",
-        "answer": "Pelo serviço de modelos versionados: lançamentos canário, testes A/B e agrupamento de requisições via gRPC ou REST. É um servidor de modelos para desenvolvedores, não um app de chat, e as fontes lidas não descrevem API compatível com OpenAI.",
+        "answer": "Pelo serviço de modelos versionados: lançamentos canário, testes A/B e agrupamento de requisições via gRPC ou REST. É um servidor de modelos para desenvolvedores, não um app de chat, e a documentação do projeto não descreve API compatível com OpenAI.",
         "bullets": [
           "Aceita modelos exportados no formato SavedModel.",
           "O projeto recomenda usar o Docker.",
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "O que as fontes confirmam",
+        "label": "Principais recursos",
         "anchor": "key-features"
       },
       {
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 2.22.0 saiu em 16 de dezembro de 2026 e o último commit lido é de 1º de janeiro de 2027.",
+          "Manutenção: a versão 2.22.0 saiu em 16 de dezembro de 2026 e o último commit é de 1º de janeiro de 2027.",
           "Serviço: vários modelos ou versões ao mesmo tempo, liberação gradual e agrupamento de requisições.",
           "GPU: uma imagem Docker separada para placas NVIDIA.",
           "Modelos: arquivos SavedModel do TensorFlow, com extensão para outros tipos."
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Exporte seu modelo no formato SavedModel para uma pasta de versão numerada.",
           "Inicie o servidor: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "Envie uma requisição de previsão para `http://localhost:8501/v1/models/my_model:predict`.",
-          "Antes de abrir as portas para a rede, configure SSL ou ALTS ou coloque um proxy com controle de acesso na frente."
+          "Antes de abrir as portas para a rede, configure SSL ou ALTS para o gRPC e coloque um proxy com criptografia e controle de acesso na frente da porta REST."
         ]
       },
       "hardware": {
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "O que as fontes confirmam",
+        "title": "Principais recursos",
         "items": [
           "**Duas interfaces.** gRPC e uma API REST de predição.",
           "**Versões.** Várias versões de um modelo podem ser servidas juntas, o que ajuda em testes A/B.",
@@ -1692,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "Erros comuns",
         "items": [
-          "**Portas abertas.** Sem SSL ou ALTS, o gRPC não é criptografado.",
+          "**Portas abertas.** Sem SSL ou ALTS, o gRPC não é criptografado; nenhum dos dois cobre a porta REST.",
           "**Esperar agrupamento por padrão.** Fica desligado sem `--enable_batching`.",
           "**Imagem errada.** O [guia Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) avisa que operações presas à GPU não rodam na CPU.",
           "**JSON muito aninhado.** Desde a 2.22.0, entradas REST com mais de 256 níveis são rejeitadas."
@@ -1703,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fluxo de dados e cuidados",
         "content": [
           "**As requisições vão para o servidor que você opera, então os dados ficam nessa máquina ou cluster, a menos que sua montagem os repasse.** Quem alcança o servidor é decisão sua.",
-          "Para gRPC, o servidor oferece um arquivo de configuração SSL e o Google ALTS. Sem nenhum dos dois, mantenha as portas em uma rede privada ou atrás de um proxy que cuide de criptografia e acesso."
+          "Para gRPC, o servidor oferece um arquivo de configuração SSL e o Google ALTS. Nenhum dos dois cobre a porta REST. Mantenha o REST, e o gRPC sem essas configurações, em uma rede privada ou atrás de um proxy que cuide de criptografia e acesso."
         ],
         "callouts": []
       },
@@ -1815,11 +1815,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Servingはモデルの複数版をgRPCとRESTで並行配信でき、クライアントの接続方法を変えずに新しい版へ切り替えられます。** 自分のハードウェアで動きます。公開前に保護してください。SSLかALTSを設定しないとgRPCは暗号化されません。",
+    "leadAnswerBlock": "**TensorFlow Servingはモデルの複数版をgRPCとRESTで並行配信でき、クライアントの接続方法を変えずに新しい版へ切り替えられます。** 自分のハードウェアで動きます。公開前に保護してください。SSLかALTSを設定しないとgRPCは暗号化されず、RESTポートは平文のHTTPです。",
     "quickAnswerTop": {
       "ja": {
         "question": "TensorFlow Servingを使う理由は？",
-        "answer": "版管理されたモデル配信です。カナリアリリース、A/Bテスト、リクエストのバッチ処理をgRPCかRESTで行えます。開発者向けのモデルサーバーでチャットアプリではなく、参照した資料にOpenAI互換APIの記載はありません。",
+        "answer": "版管理されたモデル配信です。カナリアリリース、A/Bテスト、リクエストのバッチ処理をgRPCかRESTで行えます。開発者向けのモデルサーバーでチャットアプリではなく、プロジェクトのドキュメントにOpenAI互換APIの記載はありません。",
         "bullets": [
           "SavedModel形式で書き出したモデルを扱います。",
           "プロジェクトはDockerでの利用を推奨しています。",
@@ -1858,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できること",
+        "label": "主な機能",
         "anchor": "key-features"
       },
       {
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：2.22.0は2026年12月16日に公開され、確認した最新コミットは2027年1月1日付です。",
+          "メンテナンス：2.22.0は2026年12月16日に公開され、最新コミットは2027年1月1日付です。",
           "配信：複数のモデルやバージョンの同時提供、段階的な公開、リクエストのまとめ処理。",
           "GPU：NVIDIA向けの専用Dockerイメージがあります。",
           "モデル：TensorFlowのSavedModel。他の形式にも拡張できます。"
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "学習済みモデルをSavedModel形式で番号付きの版フォルダーに書き出します。",
           "サーバーを起動します：`docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`。",
           "`http://localhost:8501/v1/models/my_model:predict`に推論リクエストを送ります。",
-          "ネットワークに公開する前にSSLかALTSを設定するか、アクセス制御付きのプロキシを置きます。"
+          "ネットワークに公開する前にgRPCにはSSLかALTSを設定し、RESTポートの前には暗号化とアクセス制御を行うプロキシを置きます。"
         ]
       },
       "hardware": {
@@ -2011,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できること",
+        "title": "主な機能",
         "items": [
           "**2つのインターフェース。** gRPCと予測用のREST API。",
           "**バージョン。** 同じモデルの複数版を同時に配信でき、A/Bテストに使えます。",
@@ -2032,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "よくある失敗",
         "items": [
-          "**ポートを開けたまま。** SSLやALTSがないとgRPCは非暗号化です。",
+          "**ポートを開けたまま。** SSLやALTSがないとgRPCは非暗号化です。どちらの設定もRESTポートには効きません。",
           "**バッチが標準で有効と思う。** `--enable_batching`を付けるまで無効です。",
           "**イメージの選び間違い。** [Dockerガイド](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md)はGPU向け演算がCPUで動かないと注意しています。",
           "**深い入れ子のREST入力。** 2.22.0以降、256階層を超えるJSONは拒否されます。"
@@ -2043,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "データの流れと注意点",
         "content": [
           "**リクエストは自分が運用するサーバーに届くため、構成側で転送しない限り、データはそのマシンやクラスター内にとどまります。** 誰がアクセスできるかは自分で決めます。",
-          "gRPCにはSSL設定ファイルとGoogle ALTSが使えます。どちらも使わない場合は、ポートを社内ネットワークに限るか、暗号化とアクセス制御を行うプロキシの背後に置いてください。"
+          "gRPCにはSSL設定ファイルとGoogle ALTSが使えます。どちらもRESTポートには効きません。RESTと、これらを設定していないgRPCは、社内ネットワークに限るか、暗号化とアクセス制御を行うプロキシの背後に置いてください。"
         ],
         "callouts": []
       },
@@ -2155,11 +2155,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving 可经 gRPC 和 REST 同时提供同一模型的多个版本，上线新版本时客户端接口保持不变。** 它运行在你自己的硬件上。对外开放前务必加固：未配置 SSL 或 ALTS 时，gRPC 不加密。",
+    "leadAnswerBlock": "**TensorFlow Serving 可经 gRPC 和 REST 同时提供同一模型的多个版本，上线新版本时客户端接口保持不变。** 它运行在你自己的硬件上。对外开放前务必加固：未配置 SSL 或 ALTS 时，gRPC 不加密；REST 端口则是明文 HTTP。",
     "quickAnswerTop": {
       "zh": {
         "question": "TensorFlow Serving 为什么值得用？",
-        "answer": "胜在带版本管理的模型服务：灰度发布、A/B 测试和请求批处理，支持 gRPC 或 REST。它是面向开发者的模型服务器而非聊天应用，所查资料未提到兼容 OpenAI 的 API。",
+        "answer": "胜在带版本管理的模型服务：灰度发布、A/B 测试和请求批处理，支持 gRPC 或 REST。它是面向开发者的模型服务器而非聊天应用，项目文档未提到兼容 OpenAI 的 API。",
         "bullets": [
           "接收以 SavedModel 格式导出的模型。",
           "项目推荐使用 Docker 部署。",
@@ -2198,7 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源可确认的内容",
+        "label": "主要功能",
         "anchor": "key-features"
       },
       {
@@ -2254,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：2.22.0 版本于 2026 年 12 月 16 日发布，所读最新提交日期为 2027 年 1 月 1 日。",
+          "维护情况：2.22.0 版本于 2026 年 12 月 16 日发布，最新提交日期为 2027 年 1 月 1 日。",
           "服务能力：多个模型或版本并行、灰度发布、请求批处理。",
           "GPU：为 NVIDIA 显卡提供单独的 Docker 镜像。",
           "模型：TensorFlow 的 SavedModel，可扩展到其他类型。"
@@ -2327,7 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "把训练好的模型以 SavedModel 格式导出到带编号的版本文件夹。",
           "启动服务器：`docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`。",
           "向 `http://localhost:8501/v1/models/my_model:predict` 发送预测请求。",
-          "向网络开放端口前，配置 SSL 或 ALTS，或在前面放带访问控制的代理。"
+          "向网络开放端口前，为 gRPC 配置 SSL 或 ALTS，并在 REST 端口前放置负责加密和访问控制的代理。"
         ]
       },
       "hardware": {
@@ -2351,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源可确认的内容",
+        "title": "主要功能",
         "items": [
           "**两种接口。** gRPC 和 REST 预测接口。",
           "**版本管理。** 同一模型的多个版本可同时提供，便于做 A/B 测试。",
@@ -2372,7 +2372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "常见错误",
         "items": [
-          "**端口裸露。**没有 SSL 或 ALTS 时 gRPC 不加密。",
+          "**端口裸露。**没有 SSL 或 ALTS 时 gRPC 不加密；这两项设置都不作用于 REST 端口。",
           "**以为默认批处理。**需传入 `--enable_batching` 才启用。",
           "**镜像选错。**[Docker 指南](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md)提醒，绑定 GPU 的运算无法在 CPU 上执行。",
           "**REST 输入嵌套过深。**2.22.0 起拒绝超过 256 层的 JSON。"
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "数据流向与注意事项",
         "content": [
           "**请求发送到你自己运行的服务器，除非你的架构另行转发，数据留在该机器或集群内。** 谁能访问服务器由你决定。",
-          "gRPC 支持 SSL 配置文件和 Google ALTS。两者都不用时，请把端口限制在内网，或放在负责加密和访问控制的代理之后。"
+          "gRPC 支持 SSL 配置文件和 Google ALTS。两者都不作用于 REST 端口。请把 REST 端口以及未启用这些设置的 gRPC 端口限制在内网，或放在负责加密和访问控制的代理之后。"
         ],
         "callouts": []
       },
@@ -2495,11 +2495,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**يقدّم TensorFlow Serving عدة إصدارات من النموذج جنباً إلى جنب عبر gRPC وREST، فتطرح إصداراً جديداً مع بقاء واجهة العملاء نفسها.** ويعمل على عتادك. أمّنه قبل إتاحته: فـ gRPC غير مشفّر ما لم تضبط SSL أو ALTS.",
+    "leadAnswerBlock": "**يقدّم TensorFlow Serving عدة إصدارات من النموذج جنباً إلى جنب عبر gRPC وREST، فتطرح إصداراً جديداً مع بقاء واجهة العملاء نفسها.** ويعمل على عتادك. أمّنه قبل إتاحته: فـ gRPC غير مشفّر ما لم تضبط SSL أو ALTS، ومنفذ REST يعمل بـ HTTP دون تشفير.",
     "quickAnswerTop": {
       "ar": {
         "question": "لماذا يستحق TensorFlow Serving الاستخدام؟",
-        "answer": "لأنه يقدّم النماذج بإصدارات: طرح تدريجي واختبارات A/B وتجميع الطلبات عبر gRPC أو REST. وهو خادم نماذج للمطورين لا تطبيق دردشة، ولا تذكر المصادر التي قرأناها واجهة متوافقة مع OpenAI.",
+        "answer": "لأنه يقدّم النماذج بإصدارات: طرح تدريجي واختبارات A/B وتجميع الطلبات عبر gRPC أو REST. وهو خادم نماذج للمطورين لا تطبيق دردشة، ولا تذكر وثائق المشروع واجهة متوافقة مع OpenAI.",
         "bullets": [
           "يستقبل النماذج المصدَّرة بصيغة SavedModel.",
           "يوصي المشروع باستخدام Docker.",
@@ -2538,7 +2538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "ما تؤكده المصادر",
+        "label": "الميزات الرئيسية",
         "anchor": "key-features"
       },
       {
@@ -2594,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 2.22.0 في 16 ديسمبر 2026، وتاريخ أحدث التزام قرأناه 1 يناير 2027.",
+          "الصيانة: صدر الإصدار 2.22.0 في 16 ديسمبر 2026، وتاريخ أحدث التزام 1 يناير 2027.",
           "الخدمة: عدة نماذج أو إصدارات معاً، وطرح تدريجي، وتجميع الطلبات.",
           "GPU: صورة Docker منفصلة لبطاقات NVIDIA.",
           "النماذج: ملفات SavedModel من TensorFlow، ويمكن توسيعه لأنواع أخرى."
@@ -2667,7 +2667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "صدّر نموذجك بصيغة SavedModel إلى مجلد إصدار مرقّم.",
           "شغّل الخادم: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "أرسل طلب تنبؤ إلى `http://localhost:8501/v1/models/my_model:predict`.",
-          "قبل فتح المنافذ على الشبكة اضبط SSL أو ALTS، أو ضع أمامه وسيطاً يتحكم في الوصول."
+          "قبل فتح المنافذ على الشبكة اضبط SSL أو ALTS لـ gRPC، وضع أمام منفذ REST وسيطاً يتولى التشفير والتحكم في الوصول."
         ]
       },
       "hardware": {
@@ -2691,7 +2691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "ما تؤكده المصادر",
+        "title": "الميزات الرئيسية",
         "items": [
           "**واجهتان.** gRPC وواجهة REST للتنبؤ.",
           "**الإصدارات.** يمكن تقديم عدة إصدارات من نموذج واحد معاً لاختبارات A/B.",
@@ -2712,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "أخطاء شائعة",
         "items": [
-          "**منافذ مكشوفة.** دون SSL أو ALTS يبقى gRPC غير مشفّر.",
+          "**منافذ مكشوفة.** دون SSL أو ALTS يبقى gRPC غير مشفّر؛ ولا يشمل أيٌّ منهما منفذ REST.",
           "**توقّع التجميع افتراضياً.** يبقى متوقفاً حتى تمرّر `--enable_batching`.",
           "**صورة غير مناسبة.** يحذّر [دليل Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) من أن العمليات المرتبطة بـ GPU لا تعمل على المعالج.",
           "**مدخلات REST متداخلة بعمق.** منذ 2.22.0 يُرفض JSON الذي يتجاوز 256 مستوى."
@@ -2723,7 +2723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "تدفق البيانات ونقاط الحذر",
         "content": [
           "**تذهب الطلبات إلى الخادم الذي تديره أنت، فتبقى البيانات على ذلك الجهاز أو العنقود ما لم تُعِد بنيتك توجيهها.** وأنت من يقرر من يصل إليه.",
-          "يوفر الخادم لـ gRPC ملف إعدادات SSL وآلية Google ALTS. وإن لم تستخدم أياً منهما فأبقِ المنافذ داخل شبكة خاصة أو خلف وكيل يتولى التشفير والوصول."
+          "يوفر الخادم لـ gRPC ملف إعدادات SSL وآلية Google ALTS. ولا يشمل أيٌّ منهما منفذ REST. فأبقِ REST، وكذلك gRPC دون هذه الإعدادات، داخل شبكة خاصة أو خلف وكيل يتولى التشفير والوصول."
         ],
         "callouts": []
       },
@@ -2835,11 +2835,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving은 한 모델의 여러 버전을 gRPC와 REST로 동시에 서빙할 수 있어, 클라이언트 인터페이스는 그대로 두고 새 버전을 배포할 수 있습니다.** 내 하드웨어에서 동작합니다. 외부에 열기 전에 보호하세요. SSL이나 ALTS를 설정하지 않으면 gRPC는 암호화되지 않습니다.",
+    "leadAnswerBlock": "**TensorFlow Serving은 한 모델의 여러 버전을 gRPC와 REST로 동시에 서빙할 수 있어, 클라이언트 인터페이스는 그대로 두고 새 버전을 배포할 수 있습니다.** 내 하드웨어에서 동작합니다. 외부에 열기 전에 보호하세요. SSL이나 ALTS를 설정하지 않으면 gRPC는 암호화되지 않으며, REST 포트는 평문 HTTP입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "TensorFlow Serving을 쓸 이유는?",
-        "answer": "버전을 관리하는 모델 서빙입니다. 카나리 배포, A/B 테스트, 요청 배칭을 gRPC나 REST로 할 수 있습니다. 개발자용 모델 서버이지 채팅 앱이 아니며, 확인한 자료에는 OpenAI 호환 API가 없습니다.",
+        "answer": "버전을 관리하는 모델 서빙입니다. 카나리 배포, A/B 테스트, 요청 배칭을 gRPC나 REST로 할 수 있습니다. 개발자용 모델 서버이지 채팅 앱이 아니며, 프로젝트 문서에는 OpenAI 호환 API가 나오지 않습니다.",
         "bullets": [
           "SavedModel 형식으로 내보낸 모델을 받습니다.",
           "프로젝트는 Docker 사용을 권장합니다.",
@@ -2878,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인한 내용",
+        "label": "주요 기능",
         "anchor": "key-features"
       },
       {
@@ -2934,7 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 2.22.0 버전은 2026년 12월 16일에 출시되었고, 확인한 최신 커밋은 2027년 1월 1일자입니다.",
+          "유지 관리: 2.22.0 버전은 2026년 12월 16일에 출시되었고, 최신 커밋은 2027년 1월 1일자입니다.",
           "서비스: 여러 모델과 버전 동시 제공, 점진적 배포, 요청 묶음 처리.",
           "GPU: NVIDIA 카드용 별도 Docker 이미지가 있습니다.",
           "모델: TensorFlow SavedModel이며 다른 유형으로 확장할 수 있습니다."
@@ -3007,7 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "학습한 모델을 SavedModel 형식으로 번호가 붙은 버전 폴더에 내보냅니다.",
           "서버를 시작합니다: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
           "`http://localhost:8501/v1/models/my_model:predict`로 예측 요청을 보냅니다.",
-          "포트를 네트워크에 열기 전에 SSL이나 ALTS를 설정하거나 접근 제어가 있는 프록시를 앞에 둡니다."
+          "포트를 네트워크에 열기 전에 gRPC에는 SSL이나 ALTS를 설정하고, REST 포트 앞에는 암호화와 접근 제어를 처리하는 프록시를 둡니다."
         ]
       },
       "hardware": {
@@ -3031,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인한 내용",
+        "title": "주요 기능",
         "items": [
           "**두 가지 인터페이스.** gRPC와 예측용 REST API.",
           "**버전.** 한 모델의 여러 버전을 동시에 제공해 A/B 테스트에 쓸 수 있습니다.",
@@ -3052,7 +3052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "common-mistakes",
         "title": "자주 하는 실수",
         "items": [
-          "**포트 노출.** SSL이나 ALTS가 없으면 gRPC는 암호화되지 않습니다.",
+          "**포트 노출.** SSL이나 ALTS가 없으면 gRPC는 암호화되지 않으며, 두 설정 모두 REST 포트에는 적용되지 않습니다.",
           "**배칭이 기본이라고 가정.** `--enable_batching`을 줘야 켜집니다.",
           "**이미지 선택 오류.** [Docker 가이드](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md)는 GPU에 묶인 연산이 CPU에서 실행되지 않는다고 경고합니다.",
           "**깊게 중첩된 REST 입력.** 2.22.0부터 256단계를 넘는 JSON은 거부됩니다."
@@ -3063,7 +3063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "데이터 흐름과 주의점",
         "content": [
           "**요청은 직접 운영하는 서버로 가므로, 구성에서 전달하지 않는 한 데이터는 해당 장비나 클러스터에 남습니다.** 누가 접속할 수 있는지는 직접 정해야 합니다.",
-          "gRPC에는 SSL 설정 파일과 Google ALTS를 쓸 수 있습니다. 둘 다 없다면 포트를 사설망에 두거나 암호화와 접근을 처리하는 프록시 뒤에 두세요."
+          "gRPC에는 SSL 설정 파일과 Google ALTS를 쓸 수 있습니다. 두 설정 모두 REST 포트에는 적용되지 않습니다. REST 포트와 이 설정이 없는 gRPC 포트는 사설망에 두거나 암호화와 접근을 처리하는 프록시 뒤에 두세요."
         ],
         "callouts": []
       },

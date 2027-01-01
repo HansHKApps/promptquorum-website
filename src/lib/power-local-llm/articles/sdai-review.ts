@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "SDAI Review: AI Images on Your Phone or Your Own Server",
     "seoTitle": "SDAI Review: AI Images on Your Phone or Your Own Server",
     "intro": "SDAI is an open-source image generation app for Android and iOS that can run models on the phone or send your prompts to your own server or a cloud service. This review draws on the README, website, privacy policy and releases.",
-    "metaDescription": "SDAI review: free open-source Android and iPhone app that makes images on the phone or through your own AUTOMATIC1111 or SwarmUI server. Open source.",
+    "metaDescription": "SDAI review: free open-source Android and iPhone app that makes images on the phone or through your own AUTOMATIC1111 or SwarmUI server.",
     "twitterDescription": "SDAI: one phone app for on-device image generation and for your own image server.",
     "audience": "Android and iPhone users who want on-device image generation or a mobile remote for their own image server and want to know the limits first.",
     "readTime": "5 min read",
@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Details": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHub offers 1.4.1; the App Store listed 1.4.0 on 1 January 2027. The Android builds differ: the F-Droid build leaves out Google MediaPipe."
+        "note": "GitHub offers 1.4.1; the App Store listed 1.4.0 on 1 January 2027. F-Droid listed 1.2.0 on that day. The Android builds differ: the F-Droid build leaves out Google MediaPipe."
       },
       "requirements": {
         "id": "requirements",
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "@context": "https://schema.org",
       "@type": "TechArticle",
       "headline": "SDAI Review: AI Images on Your Phone or Your Own Server",
-      "description": "SDAI review: free open-source Android and iPhone app that makes images on the phone or through your own AUTOMATIC1111 or SwarmUI server. Open source.",
+      "description": "SDAI review: free open-source Android and iPhone app that makes images on the phone or through your own AUTOMATIC1111 or SwarmUI server.",
       "url": "https://www.promptquorum.com/power-local-llm/sdai-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Angaben": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHub bietet 1.4.1; im App Store stand am 1. Januar 2027 Version 1.4.0. Die Android-Builds unterscheiden sich: Der F-Droid-Build enthält Google MediaPipe nicht."
+        "note": "GitHub bietet 1.4.1; im App Store stand am 1. Januar 2027 Version 1.4.0. F-Droid führte an diesem Tag Version 1.2.0. Die Android-Builds unterscheiden sich: Der F-Droid-Build enthält Google MediaPipe nicht."
       },
       "requirements": {
         "id": "requirements",
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Detalles": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHub ofrece la 1.4.1; la App Store mostraba la 1.4.0 el 1 de enero de 2027. Las compilaciones de Android difieren: la de F-Droid no incluye Google MediaPipe."
+        "note": "GitHub ofrece la 1.4.1; la App Store mostraba la 1.4.0 el 1 de enero de 2027. F-Droid mostraba la 1.2.0 ese día. Las compilaciones de Android difieren: la de F-Droid no incluye Google MediaPipe."
       },
       "requirements": {
         "id": "requirements",
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Détails": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHub propose la 1.4.1 ; l’App Store affichait la 1.4.0 le 1er janvier 2027. Les builds Android diffèrent : celui de F-Droid n’inclut pas Google MediaPipe."
+        "note": "GitHub propose la 1.4.1 ; l’App Store affichait la 1.4.0 le 1er janvier 2027. F-Droid affichait la 1.2.0 ce jour-là. Les builds Android diffèrent : celui de F-Droid n’inclut pas Google MediaPipe."
       },
       "requirements": {
         "id": "requirements",
@@ -1692,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "内容": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHubは1.4.1、App Storeは2027年1月1日時点で1.4.0です。Androidはビルドごとに異なり、F-Droid版にはGoogle MediaPipeが含まれません。"
+        "note": "GitHubは1.4.1、App Storeは2027年1月1日時点で1.4.0です。同日、F-Droidは1.2.0でした。Androidはビルドごとに異なり、F-Droid版にはGoogle MediaPipeが含まれません。"
       },
       "requirements": {
         "id": "requirements",
@@ -2047,7 +2047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Detalhes": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "O GitHub oferece a 1.4.1; a App Store mostrava a 1.4.0 em 1º de janeiro de 2027. As builds Android diferem: a do F-Droid não inclui o Google MediaPipe."
+        "note": "O GitHub oferece a 1.4.1; a App Store mostrava a 1.4.0 em 1º de janeiro de 2027. O F-Droid listava a 1.2.0 nesse dia. As builds Android diferem: a do F-Droid não inclui o Google MediaPipe."
       },
       "requirements": {
         "id": "requirements",
@@ -2402,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "说明": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHub 提供 1.4.1；App Store 在2027年1月1日显示 1.4.0。Android 各版本构建不同：F-Droid 版不含 Google MediaPipe。"
+        "note": "GitHub 提供 1.4.1；App Store 在2027年1月1日显示 1.4.0。当天 F-Droid 显示 1.2.0。Android 各版本构建不同：F-Droid 版不含 Google MediaPipe。"
       },
       "requirements": {
         "id": "requirements",
@@ -2757,7 +2757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التفاصيل": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "يوفّر GitHub الإصدار 1.4.1، وكان App Store يعرض 1.4.0 في 1 يناير 2027. وتختلف نسخ Android: نسخة F-Droid لا تتضمن Google MediaPipe."
+        "note": "يوفّر GitHub الإصدار 1.4.1، وكان App Store يعرض 1.4.0 في 1 يناير 2027. وكان F-Droid يعرض 1.2.0 في اليوم نفسه. وتختلف نسخ Android: نسخة F-Droid لا تتضمن Google MediaPipe."
       },
       "requirements": {
         "id": "requirements",
@@ -3112,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "내용": "[github.com/ShiftHackZ/SDAI-KMP](https://github.com/ShiftHackZ/SDAI-KMP)"
           }
         ],
-        "note": "GitHub는 1.4.1을 제공하고, App Store에는 2027년 1월 1일 기준 1.4.0이 있었습니다. Android 빌드는 서로 달라 F-Droid 빌드에는 Google MediaPipe가 없습니다."
+        "note": "GitHub는 1.4.1을 제공하고, App Store에는 2027년 1월 1일 기준 1.4.0이 있었습니다. 같은 날 F-Droid에는 1.2.0이 있었습니다. Android 빌드는 서로 달라 F-Droid 빌드에는 Google MediaPipe가 없습니다."
       },
       "requirements": {
         "id": "requirements",
