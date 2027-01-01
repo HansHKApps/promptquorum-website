@@ -54,6 +54,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { mcp: true, cliTool: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-16', // newest commits on the default branch; latest release v2.4.0.1 published 2026-12-15
+  lastUpstreamUpdate: '2026-12-30', // newest commits on the default branch; latest release v2.4.0.1 published 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/tirth8205/code-review-graph/commits',
 }

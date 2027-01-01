@@ -1,7 +1,7 @@
 // Local AI App Directory — ArcReel (layer: self-run AI video creation workspace)
 // Added 2026-12-25 (batch intake). Independent PromptQuorum entry; no maker outreach, no founder badge.
 // Facts verified 2026-12-25: arc-reel.com, arc-reel.com/en/privacy, GitHub README/releases/NOTICE/SECURITY.md and docs sources.
-// Version 1.1.0 (released 2026-12-25); latest main commit 2026-12-25 -> not stale. No company or country named in the privacy policy; no HQ flag.
+// Re-checked 2027-01-01: version 1.2.0 (released 2026-12-29); main commit 2027-01-01 -> not stale. No company or country named in the privacy policy; no HQ flag.
 
 import type { ToolRecord } from './types'
 
@@ -33,7 +33,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/ArcReel/ArcReel',
   },
   installEffort: 'terminal-setup',
-  installEvidence: 'Docker: git clone, copy deploy/.env.example, docker compose up (README). Releases v1.1.0 also ship ArcReel-1.1.0-arm64.dmg and -x64-setup.exe, labelled beta by the project (Windows build unsigned); checked 2026-12-25',
+  installEvidence: 'Docker: git clone, copy deploy/.env.example, docker compose up (README). Release v1.2.0 ships ArcReel-1.2.0-arm64.dmg and -x64-setup.exe, labelled beta by the project (Windows build unsigned); checked 2027-01-01',
   tagline: {
     en: 'Open-source AI video workspace with an agent; you run the app, but by default the models are remote APIs that can bill you',
     de: 'Quelloffene KI-Videowerkstatt mit Agent; die App betreiben Sie selbst, die Modelle sind standardmäßig externe, ggf. kostenpflichtige APIs',
@@ -47,13 +47,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'arcreel-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.1.0',
+    date: '2027-01-01',
+    version: '1.2.0',
     versionSourceUrl: 'https://github.com/ArcReel/ArcReel/releases',
   },
   compare: { videoGeneration: true, extensions: true, },
   verdict: 'Best for creators who want an agent-assisted, reviewable path from story to short video; limited by remote model APIs that can bill as the default, a beta desktop app and an unsigned Windows installer.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/ArcReel/ArcReel/releases',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/ArcReel/ArcReel/commits/main',
 }
