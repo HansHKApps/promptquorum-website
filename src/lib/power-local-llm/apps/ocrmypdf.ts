@@ -28,7 +28,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installOn: ['mac', 'linux'],
-  installEvidence: 'Docs installation page: brew install ocrmypdf (macOS/Linux), apt install ocrmypdf; Windows needs Python, Tesseract and uv; checked 2026-12-25',
+  installEvidence: 'Docs installation page: brew install ocrmypdf (macOS/Linux), apt install ocrmypdf; Windows needs Tesseract and uv (Ghostscript recommended); checked 2027-01-01',
   tagline: {
     en: 'Adds a searchable text layer to scanned PDFs with Tesseract OCR, locally from the command line or Python',
     de: 'Ergänzt gescannte PDFs lokal um eine durchsuchbare Textebene (Tesseract), per Kommandozeile oder Python',
@@ -41,10 +41,10 @@ export const app: ToolRecord = {
     ko: 'Tesseract로 스캔 PDF에 검색 가능한 텍스트 층을 로컬에서 추가. 명령줄과 Python 지원',
   },
   reviewSlug: 'ocrmypdf-review',
-  pqReview: { date: '2026-12-25', version: '17.16.0', versionSourceUrl: 'https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.16.0' },
+  pqReview: { date: '2027-01-01', version: '17.16.1', versionSourceUrl: 'https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.16.1' },
   compare: { inputFormats: 'PDF, images', outputFormats: ['PDF/A', 'PDF', 'Plain text (sidecar)'], ocr: true, languageBindings: 1 },
   verdict: 'Best for anyone who wants searchable scans without a cloud service and is comfortable with a terminal; no handwriting recognition, no document structure, and the docs say to use it only on trusted PDFs.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // release v17.16.0 (published 2026-12-24) -> NOT stale
-  lastUpstreamUpdateSource: 'https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.16.0',
+  lastUpstreamUpdate: '2026-12-30', // release v17.16.1 (published 2026-12-30) -> NOT stale
+  lastUpstreamUpdateSource: 'https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.16.1',
 }

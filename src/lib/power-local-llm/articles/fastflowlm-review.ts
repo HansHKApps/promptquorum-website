@@ -6,7 +6,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -14,17 +14,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-25",
     "originalSource": "https://fastflowlm.com",
     "nugget": {
-      "angle": "NPU models need XDNA2; XDNA1 Ryzen AI chips are not supported",
-      "fact": "The Linux guide says Ryzen AI 7000, 8000 and 200 series chips have XDNA1, which is not supported for NPU models.",
-      "sourceUrl": "https://fastflowlm.com/docs/install_lin/",
-      "readDate": "2026-12-25"
+      "angle": "unique",
+      "fact": "The project describes a 17 MB runtime that installs in about 20 seconds and runs models on the XDNA2 NPU of Ryzen AI PCs with no discrete GPU.",
+      "sourceUrl": "https://github.com/ROCm/FastFlowLM#readme",
+      "readDate": "2027-01-01"
     },
     "theme": "Overview & Reference",
-    "title": "FastFlowLM Review: Its NPU Models Need XDNA2 Chips",
-    "seoTitle": "FastFlowLM Review: Its NPU Models Need XDNA2 Chips",
-    "intro": "FastFlowLM (FLM) is a free runtime that runs language, vision, speech and embedding models on the NPU and integrated GPU of AMD Ryzen AI computers. It is used from a command line and offers a local server. This review is based on the official website, documentation and repository, read on 25 December 2026; PromptQuorum has not installed or tested FastFlowLM.",
-    "metaDescription": "FastFlowLM review: run local AI on AMD Ryzen AI NPUs. XDNA1 chips are not supported for NPU models. Setup needs, server security and alternatives.",
-    "twitterDescription": "FastFlowLM runs local models on AMD Ryzen AI NPUs, but not on every Ryzen AI chip. Check which NPU you have first.",
+    "title": "FastFlowLM Review: Local AI on Your Ryzen AI NPU",
+    "seoTitle": "FastFlowLM Review: Local AI on Your Ryzen AI NPU",
+    "intro": "FastFlowLM (FLM) is a free command-line runtime and local server for AMD Ryzen AI computers, using the NPU and the integrated graphics. This review covers setup, models, server safety and alternatives, from the official website, documentation and repository read on 1 January 2027.",
+    "metaDescription": "FastFlowLM review: a small free runtime for chat, speech and embeddings on Ryzen AI NPUs (XDNA2). Setup steps, models, server safety and alternatives.",
+    "twitterDescription": "The project says FastFlowLM installs in about 20 seconds and runs local models on the NPU of XDNA2 Ryzen AI PCs, with no discrete GPU.",
     "audience": "Owners of AMD Ryzen AI laptops and mini PCs who want to use the NPU for local AI and need to know whether their chip is supported.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -52,11 +52,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLM runs models locally on the NPU of AMD Ryzen AI computers.** **Its NPU models need an XDNA2 chip; Ryzen AI 7000, 8000 and 200 series chips have XDNA1 and are not supported for them.**",
+    "leadAnswerBlock": "**FastFlowLM puts local AI on the NPU already inside an XDNA2 Ryzen AI PC: the project describes a 17 MB runtime that installs in about 20 seconds and needs no discrete graphics card ([README](https://github.com/ROCm/FastFlowLM#readme)).** It runs chat, vision, speech and embedding models and offers a local server. Its NPU models need an XDNA2 chip; Ryzen AI 7000, 8000 and 200 series chips have XDNA1.",
     "quickAnswerTop": {
       "en": {
         "question": "Will FastFlowLM run on your AMD PC?",
-        "answer": "Check the NPU generation first. The project names Strix, Strix Halo, Kraken and Gorgon Point as supported XDNA2 chips.",
+        "answer": "On an XDNA2 chip it should: the project names Strix, Strix Halo, Kraken and Gorgon Point. It then runs models on the NPU from a 17 MB runtime, per the project. Check your NPU generation first.",
         "bullets": [
           "Windows 11 or a supported Linux distribution.",
           "A recent AMD NPU driver is required on Windows.",
@@ -83,12 +83,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Setup Steps",
+        "anchor": "setup"
+      },
+      {
         "label": "Requirements",
         "anchor": "requirements"
       },
       {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -139,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version: release [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17) dates from December 21, 2026 and the repository had code changes on December 25, 2026; no stale-project warning applies.",
+          "Version: release [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) dates from 30 December 2026 and adds text-to-speech; the repository had commits on 1 January 2027.",
           "Models: chat, vision, speech-to-text and embeddings.",
           "Server: an OpenAI-compatible API on port 52625.",
           "Price: free; the project states the MIT license."
@@ -147,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not run FastFlowLM. Speed and power figures published by the project are not repeated as our findings."
+            "text": "PromptQuorum has not hands-on tested FastFlowLM. Speed and size figures are the project’s own."
           }
         ]
       },
@@ -162,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Memory: 32 GB of RAM or more is recommended; 16 GB can run some models.",
           "Server: the [server documentation](https://fastflowlm.com/docs/instructions/server/) says no route has authentication. It listens on 127.0.0.1 by default; keep it there."
         ],
-        "note": "Read on 25 December 2026."
+        "note": "Read on 1 January 2027."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -189,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "How to get it": "[.deb packages on the release page](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "How to get it": "[.deb packages on the release page](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "Option": "Website",
@@ -213,6 +229,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "On Linux the NPU also needs a kernel driver and the XRT stack."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Setup Steps",
+        "numberedItems": [
+          "Check for an XDNA2 NPU and Windows 11; Task Manager → Performance → NPU shows the chip and driver.",
+          "Update the AMD NPU driver to 32.0.203.311 or newer.",
+          "Download `flm-setup.msi` from the project’s GitHub release and run it. The guide says Windows may show a “Windows protected your PC” warning.",
+          "Open PowerShell and run `flm validate`.",
+          "Run `flm run llama3.2:1b`; the model downloads from Hugging Face. Leave with `/bye`.",
+          "For other apps, run `flm serve llama3.2:1b` and point them at port 52625 on 127.0.0.1."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -249,6 +277,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "See the [Linux guide](https://fastflowlm.com/docs/install_lin/) for distribution-specific steps."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "items": [
+          "**Chat and reasoning.** Families include Llama, Qwen, Gemma, gpt-oss, LFM and Phi; see the [model list](https://fastflowlm.com/docs/models/).",
+          "**Speech.** Whisper and Qwen3-ASR transcribe; Qwen3-TTS speaks with built-in voices or copies a voice from a short clip ([1.0.18 notes](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). Clone only voices you have permission to use.",
+          "**Vision and embeddings.** Image-capable models and EmbeddingGemma are supported.",
+          "**Memory.** The 1.0.18 notes give about 9.4 GiB for `bonsai2.5:27b` and about 3.5 GiB for Qwen3-TTS.",
+          "**Licenses differ per model.** The EXAONE 3.5 models, for example, are for non-commercial use."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features",
@@ -263,6 +302,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Model downloads from Hugging Face or ModelScope."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Chat in the terminal.** `flm run llama3.2:1b` opens a session.",
+          "**Feed a local app.** `flm serve` offers an OpenAI-compatible API on port 52625; the server documentation mentions Open WebUI as a client.",
+          "**Read text aloud.** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` writes a WAV file.",
+          "**Embed documents.** `flm serve lfm2:1.2b -e embed-gemma:300m` adds embeddings next to a chat model."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**XDNA1 chip.** Ryzen AI 7000, 8000 and 200 cannot run the NPU models.",
+          "**Old NPU driver.** Below 32.0.203.311 is no longer supported on Windows.",
+          "**Upgrading from 1.0.17.** The server now keeps a model with a long recent conversation loaded and answers HTTP 400 to a request for another model; `--hot-context-protect-tokens 0` restores the old behavior.",
+          "**Opening the server to others.** It has no authentication, so avoid `--cors-origins \"*\"` and keep it on 127.0.0.1.",
+          "**Broken model download.** Fetch it again with `flm pull <model_tag> --force`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
@@ -273,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "We did not inspect network traffic. The offline claim is the maker's statement."
+            "text": "The offline claim is the maker’s statement."
           }
         ]
       },
@@ -333,6 +393,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Frequently Asked Questions",
         "faqs": [
           {
+            "q": "Is FastFlowLM safe to use?",
+            "a": "The code is public under the MIT license. The main thing to watch is the local server: it has no authentication, so keep it on 127.0.0.1."
+          },
+          {
             "q": "Do I need a discrete graphics card?",
             "a": "No. The project states that the NPU and integrated graphics are used."
           },
@@ -353,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "FastFlowLM is worth a look if you own an XDNA2 Ryzen AI computer and want a small command-line runtime that uses the NPU. Check the chip and driver first, and leave the server on its local address. For other hardware, choose a different runtime."
+        "content": "FastFlowLM is worth a try if you own an XDNA2 Ryzen AI computer: a small MIT-licensed runtime that puts the NPU to work from one command. Check the chip and driver first and leave the server on its local address."
       },
       "sources": {
         "id": "sources",
@@ -365,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Command-line instructions](https://fastflowlm.com/docs/instructions/cli/)",
           "[Server documentation](https://fastflowlm.com/docs/instructions/server/)",
           "[README on GitHub](https://github.com/ROCm/FastFlowLM#readme)",
-          "[Release 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[Release 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[Third-party notices and license](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[XDNA1 support request](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -384,8 +448,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "FastFlowLM Review: Its NPU Models Need XDNA2 Chips",
-      "description": "FastFlowLM review: run local AI on AMD Ryzen AI NPUs. XDNA1 chips are not supported for NPU models. Setup needs, server security and alternatives.",
+      "headline": "FastFlowLM Review: Local AI on Your Ryzen AI NPU",
+      "description": "FastFlowLM review: a small free runtime for chat, speech and embeddings on Ryzen AI NPUs (XDNA2). Setup steps, models, server safety and alternatives.",
       "url": "https://www.promptquorum.com/power-local-llm/fastflowlm-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -450,18 +514,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM Review: Die NPU-Modelle brauchen XDNA2",
-    "seoTitle": "FastFlowLM Review: Die NPU-Modelle brauchen XDNA2",
-    "intro": "FastFlowLM (FLM) ist eine kostenlose Laufzeit, die Sprach-, Bild-, Spracherkennungs- und Embedding-Modelle auf der NPU und der integrierten GPU von AMD-Ryzen-AI-Rechnern ausführt. Bedient wird sie über die Kommandozeile, außerdem bietet sie einen lokalen Server. Grundlage sind die offizielle Website, Dokumentation und das Repository, gelesen am 25. Dezember 2026; PromptQuorum hat FastFlowLM nicht installiert oder getestet.",
-    "metaDescription": "FastFlowLM Review: lokale KI auf AMD-Ryzen-AI-NPUs. XDNA1-Chips werden für NPU-Modelle nicht unterstützt. Voraussetzungen, Server-Schutz, Alternativen.",
-    "twitterDescription": "FastFlowLM führt lokale Modelle auf AMD-Ryzen-AI-NPUs aus, aber nicht auf jedem Ryzen-AI-Chip. Prüfen Sie zuerst Ihre NPU.",
+    "title": "FastFlowLM Review: lokale KI auf Ihrer Ryzen-AI-NPU",
+    "seoTitle": "FastFlowLM Review: lokale KI auf Ihrer Ryzen-AI-NPU",
+    "intro": "FastFlowLM (FLM) ist eine kostenlose Kommandozeilen-Laufzeit und ein lokaler Server für AMD-Ryzen-AI-Rechner, die NPU und integrierte Grafik nutzen. Diese Rezension behandelt Einrichtung, Modelle, Server-Schutz und Alternativen, nach Website, Dokumentation und Repository, gelesen am 1. Januar 2027.",
+    "metaDescription": "FastFlowLM Review: kleine kostenlose Laufzeit für Chat, Sprache und Embeddings auf Ryzen-AI-NPUs (XDNA2). Einrichtung, Modelle, Server-Schutz.",
+    "twitterDescription": "Laut Projekt ist FastFlowLM in etwa 20 Sekunden installiert und führt Modelle auf der NPU von XDNA2-Ryzen-AI-PCs aus, ohne dedizierte GPU.",
     "audience": "Besitzer von AMD-Ryzen-AI-Laptops und Mini-PCs, die die NPU für lokale KI nutzen wollen und wissen müssen, ob ihr Chip unterstützt wird.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -489,11 +553,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLM führt Modelle als lokale KI auf der NPU von AMD-Ryzen-AI-Rechnern aus.** **Die NPU-Modelle brauchen einen XDNA2-Chip; Ryzen AI der Serien 7000, 8000 und 200 haben XDNA1 und werden dafür nicht unterstützt.**",
+    "leadAnswerBlock": "**FastFlowLM bringt lokale KI auf die NPU, die in einem XDNA2-Ryzen-AI-PC schon steckt: Das Projekt beschreibt eine 17 MB große Laufzeit, die in etwa 20 Sekunden installiert ist und keine dedizierte Grafikkarte braucht ([README](https://github.com/ROCm/FastFlowLM#readme)).** Sie führt Chat-, Bild-, Sprach- und Embedding-Modelle aus und bietet einen lokalen Server. Die NPU-Modelle brauchen einen XDNA2-Chip; Ryzen AI 7000, 8000 und 200 haben XDNA1.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft FastFlowLM auf Ihrem AMD-PC?",
-        "answer": "Prüfen Sie zuerst die NPU-Generation. Als unterstützte XDNA2-Chips nennt das Projekt Strix, Strix Halo, Kraken und Gorgon Point.",
+        "answer": "Mit XDNA2-Chip ja: Das Projekt nennt Strix, Strix Halo, Kraken und Gorgon Point. Dann laufen Modelle laut Projekt mit einer 17 MB großen Laufzeit auf der NPU. Prüfen Sie zuerst die NPU-Generation.",
         "bullets": [
           "Windows 11 oder eine unterstützte Linux-Distribution.",
           "Unter Windows ist ein aktueller AMD-NPU-Treiber nötig.",
@@ -520,12 +584,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Einrichtung Schritt für Schritt",
+        "anchor": "setup"
+      },
+      {
         "label": "Anforderungen",
         "anchor": "requirements"
       },
       {
+        "label": "Unterstützte lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -576,7 +656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version: Release [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17) vom 21. Dezember 2026, mit Codeänderungen im Repository am 25. Dezember 2026; kein Hinweis auf ein veraltetes Projekt.",
+          "Version: Release [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) vom 30. Dezember 2026 bringt Sprachausgabe; im Repository gab es Commits am 1. Januar 2027.",
           "Modelle: Chat, Bildverstehen, Spracherkennung und Embeddings.",
           "Server: eine OpenAI-kompatible API auf Port 52625.",
           "Preis: kostenlos; das Projekt nennt die MIT-Lizenz."
@@ -584,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat FastFlowLM nicht ausgeführt. Tempo- und Verbrauchsangaben des Projekts geben wir nicht als eigene Ergebnisse wieder."
+            "text": "PromptQuorum hat FastFlowLM nicht selbst getestet. Tempo- und Größenangaben stammen vom Projekt."
           }
         ]
       },
@@ -599,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Speicher: Empfohlen sind 32 GB RAM oder mehr; mit 16 GB laufen manche Modelle.",
           "Server: Laut [Server-Dokumentation](https://fastflowlm.com/docs/instructions/server/) hat keine Route eine Anmeldung. Standard ist 127.0.0.1; lassen Sie es dabei."
         ],
-        "note": "Gelesen am 25. Dezember 2026."
+        "note": "Gelesen am 1. Januar 2027."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -626,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "So geht es": "[.deb-Pakete auf der Release-Seite](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "So geht es": "[.deb-Pakete auf der Release-Seite](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "Option": "Website",
@@ -650,6 +730,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Unter Linux braucht die NPU zusätzlich einen Kernel-Treiber und den XRT-Stack."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Einrichtung Schritt für Schritt",
+        "numberedItems": [
+          "Auf XDNA2-NPU und Windows 11 prüfen; Task-Manager → Leistung → NPU zeigt Chip und Treiber.",
+          "Den AMD-NPU-Treiber auf 32.0.203.311 oder neuer aktualisieren.",
+          "`flm-setup.msi` aus dem GitHub-Release des Projekts laden und ausführen. Laut Anleitung kann Windows „Der Computer wurde durch Windows geschützt“ melden.",
+          "PowerShell öffnen und `flm validate` ausführen.",
+          "`flm run llama3.2:1b` starten; das Modell kommt von Hugging Face. Beenden mit `/bye`.",
+          "Für andere Apps `flm serve llama3.2:1b` starten und sie auf Port 52625 an 127.0.0.1 richten."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -686,6 +778,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Schritte je Distribution stehen in der [Linux-Anleitung](https://fastflowlm.com/docs/install_lin/)."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützte lokale Modelle",
+        "items": [
+          "**Chat und Reasoning.** Dazu zählen die Familien Llama, Qwen, Gemma, gpt-oss, LFM und Phi; siehe [Modellliste](https://fastflowlm.com/docs/models/).",
+          "**Sprache.** Whisper und Qwen3-ASR transkribieren; Qwen3-TTS spricht mit eingebauten Stimmen oder ahmt eine Stimme aus einem kurzen Clip nach ([Hinweise zu 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). Klonen Sie nur Stimmen, für die Sie eine Erlaubnis haben.",
+          "**Bild und Embeddings.** Bildfähige Modelle und EmbeddingGemma werden unterstützt.",
+          "**Speicher.** Die Hinweise zu 1.0.18 nennen rund 9,4 GiB für `bonsai2.5:27b` und rund 3,5 GiB für Qwen3-TTS.",
+          "**Lizenzen je Modell.** Die EXAONE-3.5-Modelle sind zum Beispiel nur für nichtkommerzielle Nutzung."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funktionen",
@@ -700,6 +803,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modell-Downloads von Hugging Face oder ModelScope."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Im Terminal chatten.** `flm run llama3.2:1b` öffnet eine Sitzung.",
+          "**Eine lokale App versorgen.** `flm serve` bietet eine OpenAI-kompatible API auf Port 52625; die Server-Dokumentation nennt Open WebUI als Client.",
+          "**Text vorlesen lassen.** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` schreibt eine WAV-Datei.",
+          "**Dokumente einbetten.** `flm serve lfm2:1.2b -e embed-gemma:300m` ergänzt Embeddings neben dem Chatmodell."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**XDNA1-Chip.** Ryzen AI 7000, 8000 und 200 führen die NPU-Modelle nicht aus.",
+          "**Alter NPU-Treiber.** Unter Windows wird alles vor 32.0.203.311 nicht mehr unterstützt.",
+          "**Umstieg von 1.0.17.** Der Server behält nun ein Modell mit langem, neuem Gespräch geladen und antwortet auf Anfragen an ein anderes Modell mit HTTP 400; `--hot-context-protect-tokens 0` stellt das alte Verhalten wieder her.",
+          "**Server für andere öffnen.** Er hat keine Anmeldung; vermeiden Sie `--cors-origins \"*\"` und lassen Sie ihn auf 127.0.0.1.",
+          "**Defekter Modell-Download.** Mit `flm pull <model_tag> --force` neu laden."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
@@ -710,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Den Netzwerkverkehr haben wir nicht untersucht. Die Offline-Aussage stammt vom Hersteller."
+            "text": "Die Offline-Aussage stammt vom Hersteller."
           }
         ]
       },
@@ -770,6 +894,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Häufige Fragen",
         "faqs": [
           {
+            "q": "Ist FastFlowLM sicher?",
+            "a": "Der Code ist unter MIT-Lizenz öffentlich. Achten Sie vor allem auf den lokalen Server: Er hat keine Anmeldung, also lassen Sie ihn auf 127.0.0.1."
+          },
+          {
             "q": "Brauche ich eine separate Grafikkarte?",
             "a": "Nein. Laut Projekt werden NPU und integrierte Grafik genutzt."
           },
@@ -790,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "FastFlowLM lohnt einen Blick, wenn Sie einen XDNA2-Ryzen-AI-Rechner haben und eine kleine Kommandozeilen-Laufzeit für die NPU suchen. Prüfen Sie zuerst Chip und Treiber und lassen Sie den Server auf der lokalen Adresse. Für andere Hardware wählen Sie eine andere Laufzeit."
+        "content": "FastFlowLM lohnt den Versuch, wenn Sie einen XDNA2-Ryzen-AI-Rechner haben: eine kleine Laufzeit unter MIT-Lizenz, die die NPU mit einem Befehl nutzt. Prüfen Sie zuerst Chip und Treiber und lassen Sie den Server auf der lokalen Adresse."
       },
       "sources": {
         "id": "sources",
@@ -802,7 +930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Anleitung zur Kommandozeile](https://fastflowlm.com/docs/instructions/cli/)",
           "[Server-Dokumentation](https://fastflowlm.com/docs/instructions/server/)",
           "[README auf GitHub](https://github.com/ROCm/FastFlowLM#readme)",
-          "[Release 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[Release 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[Drittanbieter-Hinweise und Lizenz](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[Anfrage zur XDNA1-Unterstützung](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -819,18 +947,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM : les modèles NPU exigent une puce XDNA2",
-    "seoTitle": "FastFlowLM : les modèles NPU exigent une puce XDNA2",
-    "intro": "FastFlowLM (FLM) est un moteur d'exécution gratuit qui fait tourner des modèles de langage, de vision, de reconnaissance vocale et d'embedding sur le NPU et le GPU intégré des ordinateurs AMD Ryzen AI. Il s'utilise en ligne de commande et propose un serveur local. Cet avis repose sur le site officiel, la documentation et le dépôt, lus le 25 décembre 2026 ; PromptQuorum n'a ni installé ni testé FastFlowLM.",
-    "metaDescription": "Avis sur FastFlowLM : IA locale sur les NPU AMD Ryzen AI. Les puces XDNA1 ne sont pas prises en charge par les modèles NPU. Prérequis et sécurité.",
-    "twitterDescription": "FastFlowLM exécute des modèles en local sur les NPU AMD Ryzen AI, mais pas sur toutes les puces Ryzen AI. Vérifiez d'abord votre NPU.",
+    "title": "FastFlowLM Review : l’IA locale sur votre NPU Ryzen AI",
+    "seoTitle": "FastFlowLM Review : l’IA locale sur votre NPU Ryzen AI",
+    "intro": "FastFlowLM (FLM) est un moteur en ligne de commande gratuit doublé d’un serveur local pour les ordinateurs AMD Ryzen AI, qui utilise le NPU et le GPU intégré. Cet avis couvre installation, modèles, sécurité du serveur et alternatives, d’après le site, la documentation et le dépôt lus le 1er janvier 2027.",
+    "metaDescription": "FastFlowLM : petit moteur gratuit pour le chat, la voix et les embeddings sur NPU Ryzen AI (XDNA2). Installation, modèles et sécurité du serveur.",
+    "twitterDescription": "Selon le projet, FastFlowLM s’installe en 20 secondes environ et exécute des modèles sur le NPU des PC Ryzen AI XDNA2, sans GPU dédié.",
     "audience": "Propriétaires de portables et mini-PC AMD Ryzen AI qui veulent utiliser le NPU pour l'IA locale et savoir si leur puce est prise en charge.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -858,11 +986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLM exécute des modèles en local sur le NPU des ordinateurs AMD Ryzen AI.** **Ses modèles NPU exigent une puce XDNA2 ; les séries Ryzen AI 7000, 8000 et 200 utilisent XDNA1 et ne sont pas prises en charge pour eux.**",
+    "leadAnswerBlock": "**FastFlowLM met l’IA locale sur le NPU déjà présent dans un PC Ryzen AI XDNA2 : le projet décrit un moteur de 17 Mo, installé en 20 secondes environ, sans carte graphique dédiée ([README](https://github.com/ROCm/FastFlowLM#readme)).** Il exécute des modèles de chat, de vision, de voix et d’embedding et propose un serveur local. Ses modèles NPU exigent une puce XDNA2 ; les Ryzen AI 7000, 8000 et 200 utilisent XDNA1.",
     "quickAnswerTop": {
       "fr": {
         "question": "FastFlowLM fonctionnera-t-il sur votre PC AMD ?",
-        "answer": "Vérifiez d'abord la génération du NPU. Le projet cite Strix, Strix Halo, Kraken et Gorgon Point parmi les puces XDNA2 prises en charge.",
+        "answer": "Avec une puce XDNA2, oui en principe : le projet cite Strix, Strix Halo, Kraken et Gorgon Point. Les modèles tournent alors sur le NPU avec un moteur de 17 Mo, selon le projet. Vérifiez d’abord la génération du NPU.",
         "bullets": [
           "Windows 11 ou une distribution Linux prise en charge.",
           "Un pilote NPU AMD récent est requis sous Windows.",
@@ -889,12 +1017,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Étapes d’installation",
+        "anchor": "setup"
+      },
+      {
         "label": "Prérequis",
         "anchor": "requirements"
       },
       {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -945,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version : la [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17) date du 21 décembre 2026 et le code a évolué le 25 décembre 2026 ; aucun avertissement de projet délaissé.",
+          "Version : la [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) du 30 décembre 2026 ajoute la synthèse vocale ; le dépôt a reçu des commits le 1er janvier 2027.",
           "Modèles : discussion, vision, reconnaissance vocale et embeddings.",
           "Serveur : une API compatible OpenAI sur le port 52625.",
           "Prix : gratuit ; le projet annonce la licence MIT."
@@ -953,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n'a pas exécuté FastFlowLM. Les chiffres de vitesse et de consommation publiés par le projet ne sont pas présentés comme nos résultats."
+            "text": "PromptQuorum n’a pas testé FastFlowLM en pratique. Les chiffres de vitesse et de taille viennent du projet."
           }
         ]
       },
@@ -968,7 +1112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mémoire : 32 Go de RAM ou plus sont conseillés ; 16 Go suffisent à certains modèles.",
           "Serveur : la [documentation du serveur](https://fastflowlm.com/docs/instructions/server/) précise qu'aucune route n'est authentifiée. Il écoute par défaut sur 127.0.0.1 ; gardez ce réglage."
         ],
-        "note": "Lu le 25 décembre 2026."
+        "note": "Lu le 1er janvier 2027."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -995,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Comment l'obtenir": "[Paquets .deb sur la page de release](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "Comment l'obtenir": "[Paquets .deb sur la page de release](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "Option": "Site",
@@ -1019,6 +1163,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Sous Linux, le NPU exige aussi un pilote noyau et la pile XRT."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Étapes d’installation",
+        "numberedItems": [
+          "Vérifiez la présence d’un NPU XDNA2 et de Windows 11 ; Gestionnaire des tâches → Performances → NPU affiche puce et pilote.",
+          "Mettez le pilote NPU AMD en version 32.0.203.311 ou plus récente.",
+          "Téléchargez `flm-setup.msi` depuis la release GitHub du projet et lancez-le. Le guide indique que Windows peut afficher « Windows a protégé votre ordinateur ».",
+          "Ouvrez PowerShell et lancez `flm validate`.",
+          "Lancez `flm run llama3.2:1b` ; le modèle vient de Hugging Face. Quittez avec `/bye`.",
+          "Pour d’autres applis, lancez `flm serve llama3.2:1b` et visez le port 52625 sur 127.0.0.1."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1055,6 +1211,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Les étapes par distribution figurent dans le [guide Linux](https://fastflowlm.com/docs/install_lin/)."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "items": [
+          "**Chat et raisonnement.** Familles Llama, Qwen, Gemma, gpt-oss, LFM et Phi ; voir la [liste des modèles](https://fastflowlm.com/docs/models/).",
+          "**Voix.** Whisper et Qwen3-ASR transcrivent ; Qwen3-TTS parle avec des voix intégrées ou copie une voix à partir d’un court extrait ([notes 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). Ne clonez que des voix pour lesquelles vous avez l’autorisation.",
+          "**Vision et embeddings.** Les modèles avec image et EmbeddingGemma sont pris en charge.",
+          "**Mémoire.** Les notes 1.0.18 indiquent environ 9,4 Gio pour `bonsai2.5:27b` et 3,5 Gio pour Qwen3-TTS.",
+          "**Licences propres à chaque modèle.** Les modèles EXAONE 3.5, par exemple, sont réservés à un usage non commercial."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions",
@@ -1069,6 +1236,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Téléchargement de modèles depuis Hugging Face ou ModelScope."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Discuter dans le terminal.** `flm run llama3.2:1b` ouvre une session.",
+          "**Alimenter une appli locale.** `flm serve` offre une API compatible OpenAI sur le port 52625 ; la documentation du serveur cite Open WebUI comme client.",
+          "**Lire un texte à voix haute.** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` écrit un fichier WAV.",
+          "**Vectoriser des documents.** `flm serve lfm2:1.2b -e embed-gemma:300m` ajoute les embeddings au modèle de chat."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Puce XDNA1.** Les Ryzen AI 7000, 8000 et 200 ne font pas tourner les modèles NPU.",
+          "**Pilote NPU ancien.** Sous Windows, les versions antérieures à 32.0.203.311 ne sont plus prises en charge.",
+          "**Mise à jour depuis la 1.0.17.** Le serveur garde désormais chargé un modèle à longue conversation récente et répond HTTP 400 à une demande pour un autre ; `--hot-context-protect-tokens 0` rétablit l’ancien comportement.",
+          "**Ouvrir le serveur à d’autres.** Il n’a pas d’authentification : évitez `--cors-origins \"*\"` et gardez-le sur 127.0.0.1.",
+          "**Téléchargement corrompu.** Relancez avec `flm pull <model_tag> --force`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
@@ -1079,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Nous n'avons pas examiné le trafic réseau. L'affirmation hors ligne vient de l'éditeur."
+            "text": "L’affirmation hors ligne vient de l’éditeur."
           }
         ]
       },
@@ -1139,6 +1327,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Questions fréquentes",
         "faqs": [
           {
+            "q": "FastFlowLM est-il sûr ?",
+            "a": "Le code est public sous licence MIT. Le point à surveiller est le serveur local : sans authentification, gardez-le sur 127.0.0.1."
+          },
+          {
             "q": "Faut-il une carte graphique dédiée ?",
             "a": "Non. Le projet indique utiliser le NPU et le graphique intégré."
           },
@@ -1159,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "FastFlowLM mérite l'essai si vous avez un ordinateur Ryzen AI XDNA2 et voulez un petit moteur en ligne de commande qui utilise le NPU. Vérifiez d'abord la puce et le pilote, et laissez le serveur sur son adresse locale. Pour un autre matériel, choisissez un autre moteur."
+        "content": "FastFlowLM vaut l’essai si vous avez un ordinateur Ryzen AI XDNA2 : un petit moteur sous licence MIT qui fait travailler le NPU en une commande. Vérifiez d’abord la puce et le pilote et laissez le serveur sur son adresse locale."
       },
       "sources": {
         "id": "sources",
@@ -1171,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Instructions en ligne de commande](https://fastflowlm.com/docs/instructions/cli/)",
           "[Documentation du serveur](https://fastflowlm.com/docs/instructions/server/)",
           "[README sur GitHub](https://github.com/ROCm/FastFlowLM#readme)",
-          "[Release 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[Release 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[Mentions tierces et licence](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[Demande de prise en charge XDNA1](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -1188,18 +1380,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM: los modelos de NPU exigen un chip XDNA2",
-    "seoTitle": "FastFlowLM: los modelos de NPU exigen un chip XDNA2",
-    "intro": "FastFlowLM (FLM) es un entorno de ejecución gratuito que corre modelos de lenguaje, visión, reconocimiento de voz y embeddings en la NPU y la GPU integrada de equipos AMD Ryzen AI. Se maneja desde la línea de comandos y ofrece un servidor local. Este análisis se basa en la web oficial, la documentación y el repositorio, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado FastFlowLM.",
-    "metaDescription": "Análisis de FastFlowLM: IA local en las NPU AMD Ryzen AI. Los chips XDNA1 no están admitidos para modelos NPU. Requisitos, seguridad y opciones.",
-    "twitterDescription": "FastFlowLM ejecuta modelos en local en las NPU AMD Ryzen AI, pero no en todos los chips Ryzen AI. Comprueba antes tu NPU.",
+    "title": "FastFlowLM Review: IA local en la NPU de tu Ryzen AI",
+    "seoTitle": "FastFlowLM Review: IA local en la NPU de tu Ryzen AI",
+    "intro": "FastFlowLM (FLM) es un entorno gratuito de línea de comandos y servidor local para equipos AMD Ryzen AI que usa la NPU y la gráfica integrada. Esta reseña cubre instalación, modelos, seguridad del servidor y alternativas, según la web, la documentación y el repositorio leídos el 1 de enero de 2027.",
+    "metaDescription": "FastFlowLM: entorno pequeño y gratuito para chat, voz y embeddings en NPU Ryzen AI (XDNA2). Instalación, modelos, seguridad y sus alternativas.",
+    "twitterDescription": "Según el proyecto, FastFlowLM se instala en unos 20 segundos y ejecuta modelos en la NPU de los PC Ryzen AI XDNA2, sin GPU dedicada.",
     "audience": "Dueños de portátiles y mini PC AMD Ryzen AI que quieren usar la NPU para IA local y necesitan saber si su chip está admitido.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1227,11 +1419,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLM ejecuta modelos en local en la NPU de los equipos AMD Ryzen AI.** **Sus modelos NPU exigen un chip XDNA2; las series Ryzen AI 7000, 8000 y 200 usan XDNA1 y no están admitidas para ellos.**",
+    "leadAnswerBlock": "**FastFlowLM lleva la IA local a la NPU que ya tiene un PC Ryzen AI XDNA2: el proyecto describe un entorno de 17 MB que se instala en unos 20 segundos y no necesita tarjeta gráfica dedicada ([README](https://github.com/ROCm/FastFlowLM#readme)).** Ejecuta modelos de chat, visión, voz y embeddings y ofrece un servidor local. Sus modelos NPU exigen un chip XDNA2; las series Ryzen AI 7000, 8000 y 200 usan XDNA1.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Funcionará FastFlowLM en tu PC AMD?",
-        "answer": "Comprueba primero la generación de la NPU. El proyecto cita Strix, Strix Halo, Kraken y Gorgon Point como chips XDNA2 admitidos.",
+        "answer": "Con un chip XDNA2, en principio sí: el proyecto cita Strix, Strix Halo, Kraken y Gorgon Point. Los modelos corren entonces en la NPU con un entorno de 17 MB, según el proyecto. Comprueba antes la generación de la NPU.",
         "bullets": [
           "Windows 11 o una distribución Linux admitida.",
           "En Windows hace falta un controlador NPU de AMD reciente.",
@@ -1258,12 +1450,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Pasos de instalación",
+        "anchor": "setup"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
       },
       {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1314,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión: la [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17) es del 21 de diciembre de 2026 y hubo cambios de código el 25 de diciembre de 2026; no corresponde aviso de proyecto parado.",
+          "Versión: la [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) del 30 de diciembre de 2026 añade síntesis de voz; el repositorio tuvo commits el 1 de enero de 2027.",
           "Modelos: chat, visión, voz a texto y embeddings.",
           "Servidor: una API compatible con OpenAI en el puerto 52625.",
           "Precio: gratis; el proyecto indica licencia MIT."
@@ -1322,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha ejecutado FastFlowLM. Las cifras de velocidad y consumo del proyecto no se presentan como resultados nuestros."
+            "text": "PromptQuorum no ha probado FastFlowLM en la práctica. Las cifras de velocidad y tamaño son del propio proyecto."
           }
         ]
       },
@@ -1337,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Memoria: se recomiendan 32 GB de RAM o más; con 16 GB funcionan algunos modelos.",
           "Servidor: la [documentación del servidor](https://fastflowlm.com/docs/instructions/server/) indica que ninguna ruta tiene autenticación. Escucha en 127.0.0.1 por defecto; déjalo así."
         ],
-        "note": "Leído el 25 de diciembre de 2026."
+        "note": "Leído el 1 de enero de 2027."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -1364,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Linux",
-            "Cómo conseguirlo": "[Paquetes .deb en la página de la versión](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "Cómo conseguirlo": "[Paquetes .deb en la página de la versión](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "Opción": "Web",
@@ -1388,6 +1596,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "En Linux la NPU necesita además un controlador del kernel y la pila XRT."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Pasos de instalación",
+        "numberedItems": [
+          "Comprueba que tienes NPU XDNA2 y Windows 11; Administrador de tareas → Rendimiento → NPU muestra chip y controlador.",
+          "Actualiza el controlador NPU de AMD a 32.0.203.311 o superior.",
+          "Descarga `flm-setup.msi` de la versión publicada en GitHub y ejecútalo. La guía avisa de que Windows puede mostrar «Windows protegió su PC».",
+          "Abre PowerShell y ejecuta `flm validate`.",
+          "Ejecuta `flm run llama3.2:1b`; el modelo se descarga de Hugging Face. Sal con `/bye`.",
+          "Para otras apps, ejecuta `flm serve llama3.2:1b` y apúntalas al puerto 52625 en 127.0.0.1."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1424,6 +1644,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Los pasos por distribución están en la [guía de Linux](https://fastflowlm.com/docs/install_lin/)."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "items": [
+          "**Chat y razonamiento.** Familias Llama, Qwen, Gemma, gpt-oss, LFM y Phi; consulta la [lista de modelos](https://fastflowlm.com/docs/models/).",
+          "**Voz.** Whisper y Qwen3-ASR transcriben; Qwen3-TTS habla con voces incluidas o copia una voz a partir de un clip corto ([notas de la 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). Clona solo voces para las que tengas permiso.",
+          "**Visión y embeddings.** Se admiten modelos con imagen y EmbeddingGemma.",
+          "**Memoria.** Las notas de la 1.0.18 indican unos 9,4 GiB para `bonsai2.5:27b` y 3,5 GiB para Qwen3-TTS.",
+          "**Cada modelo tiene su licencia.** Los modelos EXAONE 3.5, por ejemplo, son de uso no comercial."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones",
@@ -1438,6 +1669,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Descarga de modelos desde Hugging Face o ModelScope."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Chatear en el terminal.** `flm run llama3.2:1b` abre una sesión.",
+          "**Alimentar una app local.** `flm serve` ofrece una API compatible con OpenAI en el puerto 52625; la documentación del servidor menciona Open WebUI como cliente.",
+          "**Leer un texto en voz alta.** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` genera un archivo WAV.",
+          "**Generar embeddings.** `flm serve lfm2:1.2b -e embed-gemma:300m` añade embeddings junto al modelo de chat."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Chip XDNA1.** Ryzen AI 7000, 8000 y 200 no ejecutan los modelos NPU.",
+          "**Controlador NPU antiguo.** En Windows ya no se admite nada anterior a 32.0.203.311.",
+          "**Actualizar desde la 1.0.17.** El servidor ahora mantiene cargado un modelo con una conversación larga y reciente y responde HTTP 400 si se pide otro; `--hot-context-protect-tokens 0` recupera el comportamiento anterior.",
+          "**Abrir el servidor a otros.** No tiene autenticación: evita `--cors-origins \"*\"` y déjalo en 127.0.0.1.",
+          "**Descarga dañada.** Repítela con `flm pull <model_tag> --force`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
@@ -1448,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "No inspeccionamos el tráfico de red. La afirmación de funcionar sin conexión es del fabricante."
+            "text": "La afirmación de funcionar sin conexión es del fabricante."
           }
         ]
       },
@@ -1508,6 +1760,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Preguntas frecuentes",
         "faqs": [
           {
+            "q": "¿Es seguro usar FastFlowLM?",
+            "a": "El código es público con licencia MIT. Lo principal es vigilar el servidor local: no tiene autenticación, así que déjalo en 127.0.0.1."
+          },
+          {
             "q": "¿Necesito una tarjeta gráfica dedicada?",
             "a": "No. El proyecto indica que usa la NPU y la gráfica integrada."
           },
@@ -1528,7 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "FastFlowLM merece una prueba si tienes un equipo Ryzen AI XDNA2 y quieres un pequeño entorno de línea de comandos que use la NPU. Revisa antes chip y controlador y deja el servidor en su dirección local. Para otro hardware, elige otro entorno."
+        "content": "FastFlowLM merece una prueba si tienes un equipo Ryzen AI XDNA2: un entorno pequeño con licencia MIT que pone la NPU a trabajar con un comando. Revisa antes chip y controlador y deja el servidor en su dirección local."
       },
       "sources": {
         "id": "sources",
@@ -1540,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Instrucciones de línea de comandos](https://fastflowlm.com/docs/instructions/cli/)",
           "[Documentación del servidor](https://fastflowlm.com/docs/instructions/server/)",
           "[README en GitHub](https://github.com/ROCm/FastFlowLM#readme)",
-          "[Versión 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[Versión 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[Avisos de terceros y licencia](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[Petición de soporte XDNA1](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -1557,18 +1813,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM: os modelos de NPU exigem um chip XDNA2",
-    "seoTitle": "FastFlowLM: os modelos de NPU exigem um chip XDNA2",
-    "intro": "O FastFlowLM (FLM) é um ambiente de execução gratuito que roda modelos de linguagem, visão, reconhecimento de fala e embeddings na NPU e na GPU integrada de computadores AMD Ryzen AI. É usado pela linha de comando e oferece um servidor local. Esta análise se baseia no site oficial, na documentação e no repositório, lidos em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o FastFlowLM.",
-    "metaDescription": "Análise do FastFlowLM: IA local nas NPUs AMD Ryzen AI. Chips XDNA1 não são suportados nos modelos de NPU. Requisitos, segurança do servidor e opções.",
-    "twitterDescription": "O FastFlowLM roda modelos localmente nas NPUs AMD Ryzen AI, mas não em todo chip Ryzen AI. Confira sua NPU antes.",
+    "title": "FastFlowLM Review: IA local na NPU do seu Ryzen AI",
+    "seoTitle": "FastFlowLM Review: IA local na NPU do seu Ryzen AI",
+    "intro": "O FastFlowLM (FLM) é um runtime gratuito de linha de comando e servidor local para computadores AMD Ryzen AI, usando a NPU e o vídeo integrado. Esta análise cobre instalação, modelos, segurança do servidor e alternativas, com base no site, na documentação e no repositório lidos em 1º de janeiro de 2027.",
+    "metaDescription": "FastFlowLM: runtime pequeno e gratuito para chat, voz e embeddings em NPUs Ryzen AI (XDNA2). Instalação, modelos, segurança e as alternativas.",
+    "twitterDescription": "Segundo o projeto, o FastFlowLM instala em cerca de 20 segundos e roda modelos na NPU de PCs Ryzen AI XDNA2, sem GPU dedicada.",
     "audience": "Donos de notebooks e mini PCs AMD Ryzen AI que querem usar a NPU para IA local e precisam saber se o chip é suportado.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1596,11 +1852,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**O FastFlowLM roda modelos localmente na NPU de computadores AMD Ryzen AI.** **Os modelos de NPU exigem um chip XDNA2; as séries Ryzen AI 7000, 8000 e 200 usam XDNA1 e não são suportadas neles.**",
+    "leadAnswerBlock": "**O FastFlowLM leva a IA local para a NPU que um PC Ryzen AI XDNA2 já tem: o projeto descreve um runtime de 17 MB, instalado em cerca de 20 segundos, sem placa de vídeo dedicada ([README](https://github.com/ROCm/FastFlowLM#readme)).** Ele roda modelos de chat, visão, voz e embeddings e oferece um servidor local. Os modelos de NPU exigem um chip XDNA2; as séries Ryzen AI 7000, 8000 e 200 usam XDNA1.",
     "quickAnswerTop": {
       "pt": {
         "question": "O FastFlowLM vai rodar no seu PC AMD?",
-        "answer": "Confira primeiro a geração da NPU. O projeto cita Strix, Strix Halo, Kraken e Gorgon Point como chips XDNA2 suportados.",
+        "answer": "Com um chip XDNA2, em princípio sim: o projeto cita Strix, Strix Halo, Kraken e Gorgon Point. Os modelos rodam então na NPU com um runtime de 17 MB, segundo o projeto. Confira antes a geração da NPU.",
         "bullets": [
           "Windows 11 ou uma distribuição Linux suportada.",
           "No Windows é preciso um driver NPU da AMD recente.",
@@ -1627,12 +1883,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Passos de configuração",
+        "anchor": "setup"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
       },
       {
+        "label": "Modelos locais compatíveis",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1683,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão: a [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17) é de 21 de dezembro de 2026 e houve mudanças no código em 25 de dezembro de 2026; não se aplica aviso de projeto parado.",
+          "Versão: a [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) de 30 de dezembro de 2026 traz síntese de voz; o repositório teve commits em 1º de janeiro de 2027.",
           "Modelos: chat, visão, fala para texto e embeddings.",
           "Servidor: uma API compatível com a OpenAI na porta 52625.",
           "Preço: gratuito; o projeto informa a licença MIT."
@@ -1691,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "O PromptQuorum não executou o FastFlowLM. Os números de velocidade e consumo do projeto não são apresentados como resultados nossos."
+            "text": "A PromptQuorum não testou o FastFlowLM na prática. Os números de velocidade e tamanho são do próprio projeto."
           }
         ]
       },
@@ -1706,7 +1978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Memória: recomendam-se 32 GB de RAM ou mais; com 16 GB rodam alguns modelos.",
           "Servidor: a [documentação do servidor](https://fastflowlm.com/docs/instructions/server/) informa que nenhuma rota tem autenticação. Ele escuta em 127.0.0.1 por padrão; mantenha assim."
         ],
-        "note": "Lido em 25 de dezembro de 2026."
+        "note": "Lido em 1º de janeiro de 2027."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -1733,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Linux",
-            "Como obter": "[Pacotes .deb na página da versão](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "Como obter": "[Pacotes .deb na página da versão](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "Opção": "Site",
@@ -1757,6 +2029,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "No Linux a NPU também precisa de um driver de kernel e da pilha XRT."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Passos de configuração",
+        "numberedItems": [
+          "Confira se há NPU XDNA2 e Windows 11; Gerenciador de Tarefas → Desempenho → NPU mostra chip e driver.",
+          "Atualize o driver de NPU da AMD para 32.0.203.311 ou mais novo.",
+          "Baixe `flm-setup.msi` da release do projeto no GitHub e execute. O guia avisa que o Windows pode mostrar “O Windows protegeu o computador”.",
+          "Abra o PowerShell e rode `flm validate`.",
+          "Rode `flm run llama3.2:1b`; o modelo vem do Hugging Face. Saia com `/bye`.",
+          "Para outros apps, rode `flm serve llama3.2:1b` e aponte-os para a porta 52625 em 127.0.0.1."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1793,6 +2077,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Os passos por distribuição estão no [guia de Linux](https://fastflowlm.com/docs/install_lin/)."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais compatíveis",
+        "items": [
+          "**Chat e raciocínio.** Famílias Llama, Qwen, Gemma, gpt-oss, LFM e Phi; veja a [lista de modelos](https://fastflowlm.com/docs/models/).",
+          "**Voz.** Whisper e Qwen3-ASR transcrevem; o Qwen3-TTS fala com vozes incluídas ou copia uma voz a partir de um trecho curto ([notas da 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). Clone apenas vozes que você tenha permissão para usar.",
+          "**Visão e embeddings.** Há suporte a modelos com imagem e ao EmbeddingGemma.",
+          "**Memória.** As notas da 1.0.18 indicam cerca de 9,4 GiB para `bonsai2.5:27b` e 3,5 GiB para o Qwen3-TTS.",
+          "**Cada modelo tem sua licença.** Os modelos EXAONE 3.5, por exemplo, são de uso não comercial."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos",
@@ -1807,6 +2102,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Download de modelos do Hugging Face ou ModelScope."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Conversar no terminal.** `flm run llama3.2:1b` abre uma sessão.",
+          "**Abastecer um app local.** `flm serve` oferece uma API compatível com OpenAI na porta 52625; a documentação do servidor cita o Open WebUI como cliente.",
+          "**Ler um texto em voz alta.** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` grava um arquivo WAV.",
+          "**Gerar embeddings.** `flm serve lfm2:1.2b -e embed-gemma:300m` adiciona embeddings ao lado do modelo de chat."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Chip XDNA1.** Ryzen AI 7000, 8000 e 200 não rodam os modelos de NPU.",
+          "**Driver de NPU antigo.** No Windows, versões anteriores a 32.0.203.311 não são mais suportadas.",
+          "**Atualizar a partir da 1.0.17.** O servidor agora mantém carregado um modelo com conversa longa e recente e responde HTTP 400 a pedidos por outro; `--hot-context-protect-tokens 0` restaura o comportamento antigo.",
+          "**Abrir o servidor a terceiros.** Ele não tem autenticação: evite `--cors-origins \"*\"` e mantenha em 127.0.0.1.",
+          "**Download corrompido.** Baixe de novo com `flm pull <model_tag> --force`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
@@ -1817,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Não inspecionamos o tráfego de rede. A afirmação de funcionar offline é do fabricante."
+            "text": "A afirmação de funcionar offline é do fabricante."
           }
         ]
       },
@@ -1877,6 +2193,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Perguntas frequentes",
         "faqs": [
           {
+            "q": "É seguro usar o FastFlowLM?",
+            "a": "O código é público sob licença MIT. O principal cuidado é o servidor local: não há autenticação, então mantenha-o em 127.0.0.1."
+          },
+          {
             "q": "Preciso de placa de vídeo dedicada?",
             "a": "Não. O projeto informa que usa a NPU e os gráficos integrados."
           },
@@ -1897,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O FastFlowLM vale uma olhada se você tem um computador Ryzen AI XDNA2 e quer um ambiente pequeno de linha de comando que use a NPU. Confira chip e driver antes e deixe o servidor no endereço local. Para outro hardware, escolha outra opção."
+        "content": "O FastFlowLM vale o teste se você tem um computador Ryzen AI XDNA2: um runtime pequeno com licença MIT que põe a NPU para trabalhar com um comando. Confira chip e driver antes e deixe o servidor no endereço local."
       },
       "sources": {
         "id": "sources",
@@ -1909,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Instruções de linha de comando](https://fastflowlm.com/docs/instructions/cli/)",
           "[Documentação do servidor](https://fastflowlm.com/docs/instructions/server/)",
           "[README no GitHub](https://github.com/ROCm/FastFlowLM#readme)",
-          "[Versão 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[Versão 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[Avisos de terceiros e licença](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[Pedido de suporte a XDNA1](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -1926,18 +2246,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM評価:NPUモデルはXDNA2が必須",
-    "seoTitle": "FastFlowLM評価:NPUモデルはXDNA2が必須",
-    "intro": "FastFlowLM(FLM)は、AMD Ryzen AI搭載PCのNPUと内蔵GPUで言語、画像、音声認識、埋め込みモデルを実行する無料のランタイムです。コマンドラインで使い、ローカルサーバーも備えます。本レビューは2026年12月25日に読んだ公式サイト、ドキュメント、リポジトリに基づきます。PromptQuorumはFastFlowLMを導入・検証していません。",
-    "metaDescription": "FastFlowLMはAMD Ryzen AIのNPUでローカルAIを動かすランタイムです。XDNA1世代はNPUモデルに非対応です。必要な環境とサーバーの注意点を解説します。",
-    "twitterDescription": "FastFlowLMはAMD Ryzen AIのNPUでモデルをローカル実行します。ただしすべてのRyzen AIに対応するわけではありません。",
+    "title": "FastFlowLMレビュー：NPUで動くローカルAI",
+    "seoTitle": "FastFlowLMレビュー：NPUで動くローカルAI",
+    "intro": "FastFlowLM（FLM）はAMD Ryzen AI PC向けの無料のコマンドライン実行環境兼ローカルサーバーで、NPUと内蔵GPUを使います。本レビューは導入、モデル、サーバーの安全面、代替を扱います。2027年1月1日に確認した公式サイト、文書、リポジトリに基づきます。",
+    "metaDescription": "FastFlowLMはRyzen AIのNPU（XDNA2）でチャット、音声、埋め込みを動かす小さな無料ランタイムです。導入手順、対応モデル、サーバーの注意点と代替を解説します。",
+    "twitterDescription": "プロジェクトによると、FastFlowLMは約20秒で導入でき、XDNA2のRyzen AI PCのNPUで単体GPUなしにモデルを動かします。",
     "audience": "NPUをローカルAIに使いたいAMD Ryzen AIのノートPCやミニPCの所有者で、自分のチップが対応するか知りたい人向けです。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1965,11 +2285,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLMは、AMD Ryzen AI搭載PCのNPUでモデルをローカル実行します。** **NPUモデルにはXDNA2チップが必要です。Ryzen AI 7000、8000、200番台はXDNA1のため、NPUモデルに対応していません。**",
+    "leadAnswerBlock": "**FastFlowLMは、XDNA2のRyzen AI PCに元から載っているNPUでローカルAIを動かします。プロジェクトによると17MBのランタイムで、約20秒で導入でき、単体のグラフィックカードは不要です（[README](https://github.com/ROCm/FastFlowLM#readme)）。** チャット、画像、音声、埋め込みのモデルを実行し、ローカルサーバーも備えます。NPUモデルにはXDNA2チップが必要で、Ryzen AI 7000、8000、200番台はXDNA1です。",
     "quickAnswerTop": {
       "ja": {
         "question": "手元のAMD PCでFastFlowLMは動きますか?",
-        "answer": "まずNPUの世代を確認してください。プロジェクトはStrix、Strix Halo、Kraken、Gorgon Pointを対応するXDNA2チップとして挙げています。",
+        "answer": "XDNA2チップなら動く見込みです。プロジェクトはStrix、Strix Halo、Kraken、Gorgon Pointを挙げています。17MBのランタイムでNPU上でモデルを実行するとしています。まずNPUの世代を確認してください。",
         "bullets": [
           "Windows 11か対応するLinuxディストリビューション。",
           "Windowsでは新しいAMD NPUドライバーが必要です。",
@@ -1996,12 +2316,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "動作要件",
         "anchor": "requirements"
       },
       {
+        "label": "対応するローカルモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "主な機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -2052,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "バージョン:[1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)は2026年12月21日公開で、12月25日にもコードが更新されています。更新停止の警告は該当しません。",
+          "バージョン：[1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)は2026年12月30日公開で音声合成が加わりました。リポジトリには2027年1月1日にもコミットがあります。",
           "モデル:チャット、画像理解、音声認識、埋め込み。",
           "サーバー:ポート52625のOpenAI互換API。",
           "価格:無料。プロジェクトはMITライセンスと表明しています。"
@@ -2060,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumはFastFlowLMを実行していません。プロジェクトが公開する速度や消費電力の数値を当サイトの結果としては扱いません。"
+            "text": "PromptQuorumはFastFlowLMを実機で試していません。速度やサイズの数値はプロジェクトの公表値です。"
           }
         ]
       },
@@ -2075,7 +2411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "メモリ:RAM 32GB以上が推奨で、16GBでも一部のモデルは動きます。",
           "サーバー:[サーバー資料](https://fastflowlm.com/docs/instructions/server/)はどのルートにも認証がないと説明しています。初期値は127.0.0.1で、そのままにしてください。"
         ],
-        "note": "2026年12月25日に確認。"
+        "note": "2027年1月1日に確認。"
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -2102,7 +2438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Linux",
-            "入手方法": "[リリースページの.debパッケージ](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "入手方法": "[リリースページの.debパッケージ](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "項目": "公式サイト",
@@ -2126,6 +2462,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "LinuxでNPUを使うにはカーネルドライバーとXRTも必要です。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "導入手順",
+        "numberedItems": [
+          "XDNA2のNPUとWindows 11を確認します。タスクマネージャー → パフォーマンス → NPUでチップとドライバーが分かります。",
+          "AMDのNPUドライバーを32.0.203.311以降に更新します。",
+          "プロジェクトのGitHubリリースから`flm-setup.msi`を入手して実行します。ガイドによると、Windowsが「WindowsによってPCが保護されました」と表示する場合があります。",
+          "PowerShellで`flm validate`を実行します。",
+          "`flm run llama3.2:1b`を実行します。モデルはHugging Faceから取得されます。終了は`/bye`です。",
+          "他のアプリから使うには`flm serve llama3.2:1b`を起動し、127.0.0.1のポート52625を指定します。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2162,6 +2510,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "ディストリビューション別の手順は[Linuxガイド](https://fastflowlm.com/docs/install_lin/)を参照してください。"
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応するローカルモデル",
+        "items": [
+          "**チャットと推論。** Llama、Qwen、Gemma、gpt-oss、LFM、Phiなどがあります。[モデル一覧](https://fastflowlm.com/docs/models/)を参照してください。",
+          "**音声。** WhisperとQwen3-ASRは文字起こし、Qwen3-TTSは内蔵の声での読み上げや短い音声からの声の複製に対応します（[1.0.18のノート](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)）。許可を得た声だけを複製してください。",
+          "**画像と埋め込み。** 画像対応モデルとEmbeddingGemmaに対応します。",
+          "**メモリ。** 1.0.18のノートでは`bonsai2.5:27b`が約9.4GiB、Qwen3-TTSが約3.5GiBです。",
+          "**ライセンスはモデルごとに異なります。** たとえばEXAONE 3.5は非商用向けです。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "主な機能",
@@ -2176,6 +2535,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Hugging FaceまたはModelScopeからのモデル取得。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**ターミナルで会話。** `flm run llama3.2:1b`で始めます。",
+          "**ローカルアプリにつなぐ。** `flm serve`はポート52625でOpenAI互換APIを提供します。サーバー文書はクライアント例としてOpen WebUIを挙げています。",
+          "**読み上げ。** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav`でWAVファイルを作ります。",
+          "**文書の埋め込み。** `flm serve lfm2:1.2b -e embed-gemma:300m`でチャットモデルと併用できます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**XDNA1チップ。** Ryzen AI 7000、8000、200番台ではNPUモデルは動きません。",
+          "**古いNPUドライバー。** Windowsでは32.0.203.311より前は非対応です。",
+          "**1.0.17からの更新。** 長い会話を最近使ったモデルはサーバーに読み込まれたままになり、別モデルの要求にはHTTP 400を返します。`--hot-context-protect-tokens 0`で以前の動作に戻ります。",
+          "**サーバーの公開。** 認証がないため、`--cors-origins \"*\"`は避け、127.0.0.1のままにします。",
+          "**壊れたダウンロード。** `flm pull <model_tag> --force`で取り直します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
@@ -2186,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "通信内容は調べていません。オフライン動作はメーカーの説明です。"
+            "text": "オフライン動作はメーカーの説明です。"
           }
         ]
       },
@@ -2246,6 +2626,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "よくある質問",
         "faqs": [
           {
+            "q": "FastFlowLMは安全ですか？",
+            "a": "コードはMITライセンスで公開されています。注意点はローカルサーバーで、認証がないため127.0.0.1のままにしてください。"
+          },
+          {
             "q": "専用グラフィックカードは必要ですか?",
             "a": "不要です。NPUと内蔵グラフィックスを使うとされています。"
           },
@@ -2266,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "XDNA2のRyzen AI PCを持ち、NPUを使う小さなコマンドライン環境が欲しいならFastFlowLMは検討に値します。まずチップとドライバーを確認し、サーバーはローカルアドレスのままにしてください。それ以外の環境では別の実行環境を選びます。"
+        "content": "XDNA2のRyzen AI PCをお持ちなら試す価値があります。MITライセンスの小さなランタイムで、コマンド一つでNPUを使えます。まずチップとドライバーを確認し、サーバーはローカルアドレスのままにしてください。"
       },
       "sources": {
         "id": "sources",
@@ -2278,7 +2662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[コマンドラインの説明](https://fastflowlm.com/docs/instructions/cli/)",
           "[サーバー資料](https://fastflowlm.com/docs/instructions/server/)",
           "[GitHubのREADME](https://github.com/ROCm/FastFlowLM#readme)",
-          "[リリース1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[リリース1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[第三者表記とライセンス](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[XDNA1対応の要望](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -2295,18 +2679,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM评测:NPU模型需要XDNA2芯片",
-    "seoTitle": "FastFlowLM评测:NPU模型需要XDNA2芯片",
-    "intro": "FastFlowLM(FLM)是一款免费运行时,在AMD Ryzen AI电脑的NPU和集成GPU上运行语言、视觉、语音识别和嵌入模型。它通过命令行使用,并提供本地服务器。本评测依据2026年12月25日查阅的官网、文档和代码仓库;PromptQuorum没有安装或测试过FastFlowLM。",
-    "metaDescription": "FastFlowLM是在AMD Ryzen AI的NPU上运行本地AI的运行时。XDNA1芯片不支持其NPU模型。本文说明硬件与驱动要求、服务器安全注意点和替代方案。",
-    "twitterDescription": "FastFlowLM在AMD Ryzen AI的NPU上本地运行模型,但并非所有Ryzen AI芯片都支持。请先确认NPU型号。",
+    "title": "FastFlowLM 评测：Ryzen AI NPU 本地 AI",
+    "seoTitle": "FastFlowLM 评测：Ryzen AI NPU 本地 AI",
+    "intro": "FastFlowLM（FLM）是面向 AMD Ryzen AI 电脑的免费命令行运行时和本地服务器，使用 NPU 和集成显卡。本评测介绍安装、模型、服务器安全和替代方案，依据 2027年1月1日查阅的官网、文档和代码仓库。",
+    "metaDescription": "FastFlowLM 是一款小巧的免费运行时，在 Ryzen AI 的 NPU（XDNA2）上运行聊天、语音和嵌入模型。本文介绍安装步骤、模型、服务器安全和替代方案。",
+    "twitterDescription": "项目称 FastFlowLM 约 20 秒即可装好，在 XDNA2 Ryzen AI 电脑的 NPU 上运行模型，无需独立显卡。",
     "audience": "想用NPU运行本地AI、需要确认芯片是否受支持的AMD Ryzen AI笔记本和迷你主机用户。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2334,11 +2718,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLM在AMD Ryzen AI电脑的NPU上本地运行模型。** **其NPU模型需要XDNA2芯片;Ryzen AI 7000、8000和200系列为XDNA1,NPU模型不支持。**",
+    "leadAnswerBlock": "**FastFlowLM 让 XDNA2 Ryzen AI 电脑里现成的 NPU 跑起本地 AI：项目称这个运行时只有 17 MB，约 20 秒装好，无需独立显卡（[README](https://github.com/ROCm/FastFlowLM#readme)）。** 它可运行聊天、视觉、语音和嵌入模型，并提供本地服务器。NPU 模型需要 XDNA2 芯片；Ryzen AI 7000、8000、200 系列是 XDNA1。",
     "quickAnswerTop": {
       "zh": {
         "question": "FastFlowLM能在您的AMD电脑上运行吗?",
-        "answer": "先确认NPU代际。项目列出的受支持XDNA2芯片包括Strix、Strix Halo、Kraken和Gorgon Point。",
+        "answer": "XDNA2 芯片原则上可以：项目列出 Strix、Strix Halo、Kraken 和 Gorgon Point。项目称其 17 MB 的运行时即可在 NPU 上跑模型。请先确认 NPU 代际。",
         "bullets": [
           "需要Windows 11或受支持的Linux发行版。",
           "Windows上需要较新的AMD NPU驱动。",
@@ -2365,12 +2749,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "安装步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "系统要求",
         "anchor": "requirements"
       },
       {
+        "label": "支持的本地模型",
+        "anchor": "local-models"
+      },
+      {
         "label": "主要功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2421,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本:[1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)发布于2026年12月21日,仓库在12月25日仍有代码改动,不适用项目停更提示。",
+          "版本：[1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) 发布于 2026年12月30日，新增语音合成；仓库在 2027年1月1日仍有提交。",
           "模型:聊天、视觉、语音转文字和嵌入。",
           "服务器:端口52625上兼容OpenAI的API。",
           "价格:免费;项目标明MIT许可。"
@@ -2429,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum没有运行FastFlowLM。项目公布的速度和功耗数字不作为本站结果呈现。"
+            "text": "PromptQuorum 未对 FastFlowLM 进行实测。速度和体积数字来自项目方。"
           }
         ]
       },
@@ -2444,7 +2844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "内存:建议32GB及以上RAM,16GB可运行部分模型。",
           "服务器:[服务器文档](https://fastflowlm.com/docs/instructions/server/)说明所有接口都没有认证。默认监听127.0.0.1,请保持不变。"
         ],
-        "note": "查阅日期:2026年12月25日。"
+        "note": "查阅日期：2027年1月1日。"
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -2471,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Linux",
-            "获取方式": "[发布页上的.deb包](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "获取方式": "[发布页上的.deb包](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "项目": "官网",
@@ -2495,6 +2895,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Linux上使用NPU还需要内核驱动和XRT组件。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "安装步骤",
+        "numberedItems": [
+          "确认有 XDNA2 NPU 且为 Windows 11；任务管理器 → 性能 → NPU 可查看芯片和驱动。",
+          "将 AMD NPU 驱动更新到 32.0.203.311 或更高版本。",
+          "从项目的 GitHub 发布页下载 `flm-setup.msi` 并运行。指南称 Windows 可能弹出“Windows 已保护你的电脑”。",
+          "打开 PowerShell，运行 `flm validate`。",
+          "运行 `flm run llama3.2:1b`，模型从 Hugging Face 下载；用 `/bye` 退出。",
+          "供其他应用使用时运行 `flm serve llama3.2:1b`，让它们连接 127.0.0.1 的 52625 端口。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2531,6 +2943,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "各发行版步骤见[Linux指南](https://fastflowlm.com/docs/install_lin/)。"
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "支持的本地模型",
+        "items": [
+          "**聊天与推理。** 包括 Llama、Qwen、Gemma、gpt-oss、LFM、Phi 等系列，见[模型列表](https://fastflowlm.com/docs/models/)。",
+          "**语音。** Whisper 和 Qwen3-ASR 做转写；Qwen3-TTS 可用内置音色朗读，或根据短音频复制声音（[1.0.18 说明](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)）。只复制你获得许可的声音。",
+          "**视觉与嵌入。** 支持图像模型和 EmbeddingGemma。",
+          "**内存。** 1.0.18 说明称 `bonsai2.5:27b` 约需 9.4 GiB，Qwen3-TTS 约需 3.5 GiB。",
+          "**各模型许可证不同。** 例如 EXAONE 3.5 仅限非商业用途。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "主要功能",
@@ -2545,6 +2968,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "从Hugging Face或ModelScope下载模型。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**终端聊天。** `flm run llama3.2:1b` 即可开始。",
+          "**接入本地应用。** `flm serve` 在 52625 端口提供兼容 OpenAI 的 API；服务器文档提到 Open WebUI 可作为客户端。",
+          "**朗读文本。** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` 生成 WAV 文件。",
+          "**生成嵌入。** `flm serve lfm2:1.2b -e embed-gemma:300m` 在聊天模型旁加载嵌入模型。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**XDNA1 芯片。** Ryzen AI 7000、8000、200 系列跑不了 NPU 模型。",
+          "**NPU 驱动过旧。** Windows 上低于 32.0.203.311 的版本不再受支持。",
+          "**从 1.0.17 升级。** 服务器现在会保留近期有长对话的模型，对请求其他模型返回 HTTP 400；`--hot-context-protect-tokens 0` 可恢复旧行为。",
+          "**把服务器开放给他人。** 它没有身份验证，避免使用 `--cors-origins \"*\"`，保持在 127.0.0.1。",
+          "**模型下载损坏。** 用 `flm pull <model_tag> --force` 重新下载。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
@@ -2555,7 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "我们没有检查网络流量。离线运行是厂商的说法。"
+            "text": "离线运行是厂商的说法。"
           }
         ]
       },
@@ -2615,6 +3059,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "常见问题",
         "faqs": [
           {
+            "q": "FastFlowLM 安全吗？",
+            "a": "代码以 MIT 许可公开。主要注意本地服务器：它没有身份验证，请保持在 127.0.0.1。"
+          },
+          {
             "q": "需要独立显卡吗?",
             "a": "不需要。项目称使用NPU和集成显卡。"
           },
@@ -2635,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "如果您有XDNA2 Ryzen AI电脑,想要一个使用NPU的小型命令行运行时,可以考虑FastFlowLM。先核对芯片和驱动,并让服务器保持本地地址。其他硬件请选择别的运行时。"
+        "content": "如果你有 XDNA2 Ryzen AI 电脑，FastFlowLM 值得一试：一个 MIT 许可的小型运行时，一条命令就能用上 NPU。先确认芯片和驱动，并让服务器保持本地地址。"
       },
       "sources": {
         "id": "sources",
@@ -2647,7 +3095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[命令行说明](https://fastflowlm.com/docs/instructions/cli/)",
           "[服务器文档](https://fastflowlm.com/docs/instructions/server/)",
           "[GitHub上的README](https://github.com/ROCm/FastFlowLM#readme)",
-          "[1.0.17版本发布页](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[1.0.18版本发布页](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[第三方声明与许可](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[XDNA1支持请求](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -2664,18 +3112,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "مراجعة FastFlowLM: نماذج NPU تتطلب رقاقة من XDNA2",
-    "seoTitle": "مراجعة FastFlowLM: نماذج NPU تتطلب رقاقة من XDNA2",
-    "intro": "FastFlowLM (FLM) بيئة تشغيل مجانية تشغّل نماذج اللغة والرؤية والتعرف على الكلام والتضمين على وحدة NPU ومعالج الرسوميات المدمج في حواسيب AMD Ryzen AI. تُستخدم من سطر الأوامر وتوفّر خادماً محلياً. تستند هذه المراجعة إلى الموقع الرسمي والتوثيق والمستودع كما قُرئت في 25 ديسمبر 2026؛ ولم يثبّت PromptQuorum برنامج FastFlowLM ولم يختبره.",
-    "metaDescription": "مراجعة FastFlowLM: ذكاء اصطناعي محلي على وحدات NPU في AMD Ryzen AI. رقاقات XDNA1 غير مدعومة لنماذج NPU. المتطلبات وأمان الخادم والبدائل.",
-    "twitterDescription": "يشغّل FastFlowLM النماذج محلياً على NPU في AMD Ryzen AI، لكن ليس على كل رقاقة Ryzen AI. تحقّق من وحدتك أولاً.",
+    "title": "مراجعة FastFlowLM: ذكاء محلي على وحدة NPU في Ryzen AI",
+    "seoTitle": "مراجعة FastFlowLM: ذكاء محلي على وحدة NPU في Ryzen AI",
+    "intro": "FastFlowLM (FLM) بيئة تشغيل مجانية من سطر الأوامر وخادم محلي لحواسيب AMD Ryzen AI، تستخدم NPU ومعالج الرسوميات المدمج. تتناول هذه المراجعة الإعداد والنماذج وأمان الخادم والبدائل، استنادًا إلى الموقع والتوثيق والمستودع كما قُرئت في 1 يناير 2027.",
+    "metaDescription": "FastFlowLM بيئة صغيرة مجانية للمحادثة والصوت والتضمين على وحدات NPU من Ryzen AI (XDNA2). خطوات الإعداد والنماذج وأمان الخادم والبدائل.",
+    "twitterDescription": "يقول المشروع إن FastFlowLM يُثبَّت خلال نحو 20 ثانية ويشغّل النماذج على NPU في حواسيب Ryzen AI بمعمارية XDNA2 دون بطاقة رسوميات منفصلة.",
     "audience": "مالكو الحواسيب المحمولة والمصغرة بمعالجات AMD Ryzen AI الراغبون في استخدام NPU للذكاء الاصطناعي المحلي ومعرفة ما إذا كانت رقاقتهم مدعومة.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2703,11 +3151,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**يشغّل FastFlowLM النماذج محلياً على وحدة NPU في حواسيب AMD Ryzen AI.** **تتطلب نماذج NPU رقاقة XDNA2؛ أما سلاسل Ryzen AI 7000 و8000 و200 فتستخدم XDNA1 وهي غير مدعومة لتلك النماذج.**",
+    "leadAnswerBlock": "**يضع FastFlowLM الذكاء الاصطناعي المحلي على وحدة NPU الموجودة أصلاً في حاسوب Ryzen AI بمعمارية XDNA2: يصف المشروع بيئة تشغيل حجمها 17 ميغابايت تُثبَّت خلال نحو 20 ثانية ولا تحتاج إلى بطاقة رسوميات منفصلة ([README](https://github.com/ROCm/FastFlowLM#readme)).** وهي تشغّل نماذج المحادثة والرؤية والصوت والتضمين وتوفّر خادماً محلياً. تتطلب نماذج NPU رقاقة XDNA2، أما سلاسل Ryzen AI 7000 و8000 و200 فمعماريتها XDNA1.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل سيعمل FastFlowLM على حاسوبك من AMD؟",
-        "answer": "تحقّق أولاً من جيل وحدة NPU. يذكر المشروع Strix وStrix Halo وKraken وGorgon Point ضمن رقاقات XDNA2 المدعومة.",
+        "answer": "مع رقاقة XDNA2 يُفترض ذلك: يذكر المشروع Strix وStrix Halo وKraken وGorgon Point. وعندها تعمل النماذج على NPU ببيئة تشغيل حجمها 17 ميغابايت بحسب المشروع. تحقّق أولاً من جيل وحدة NPU.",
         "bullets": [
           "Windows 11 أو توزيعة Linux مدعومة.",
           "يلزم على Windows تعريف NPU حديث من AMD.",
@@ -2734,12 +3182,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "خطوات الإعداد",
+        "anchor": "setup"
+      },
+      {
         "label": "المتطلبات",
         "anchor": "requirements"
       },
       {
+        "label": "النماذج المحلية المدعومة",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2790,7 +3254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار: [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17) بتاريخ 21 ديسمبر 2026 وشهد المستودع تغييرات في 25 ديسمبر 2026؛ لا ينطبق تحذير المشروع المتوقف.",
+          "الإصدار: [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18) بتاريخ 30 ديسمبر 2026 ويضيف تحويل النص إلى كلام؛ وشهد المستودع إيداعات في 1 يناير 2027.",
           "النماذج: المحادثة والرؤية وتحويل الكلام إلى نص والتضمين.",
           "الخادم: واجهة متوافقة مع OpenAI على المنفذ 52625.",
           "السعر: مجاني؛ ويعلن المشروع رخصة MIT."
@@ -2798,7 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "لم يشغّل PromptQuorum برنامج FastFlowLM. ولا نقدّم أرقام السرعة والاستهلاك المنشورة من المشروع على أنها نتائجنا."
+            "text": "لم تختبر PromptQuorum أداة FastFlowLM عمليًا. أرقام السرعة والحجم صادرة عن المشروع نفسه."
           }
         ]
       },
@@ -2813,7 +3277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الذاكرة: يُنصح بذاكرة 32 غيغابايت أو أكثر؛ وتعمل بعض النماذج مع 16 غيغابايت.",
           "الخادم: تنص [وثائق الخادم](https://fastflowlm.com/docs/instructions/server/) على أنه لا مصادقة على أي مسار. يستمع افتراضياً على 127.0.0.1؛ فأبقِه كذلك."
         ],
-        "note": "قُرئت المصادر في 25 ديسمبر 2026."
+        "note": "قُرئت المصادر في 1 يناير 2027."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -2840,7 +3304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Linux",
-            "طريقة الحصول": "[حزم .deb في صفحة الإصدار](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "طريقة الحصول": "[حزم .deb في صفحة الإصدار](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "الخيار": "الموقع",
@@ -2864,6 +3328,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "يحتاج NPU على Linux أيضاً إلى تعريف في النواة وحزمة XRT."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات الإعداد",
+        "numberedItems": [
+          "تأكد من وجود NPU بمعمارية XDNA2 ومن Windows 11؛ يعرض مدير المهام ← الأداء ← NPU الرقاقة والتعريف.",
+          "حدّث تعريف NPU من AMD إلى 32.0.203.311 أو أحدث.",
+          "نزّل `flm-setup.msi` من إصدار المشروع على GitHub وشغّله. يذكر الدليل أن Windows قد يعرض تحذير «Windows protected your PC».",
+          "افتح PowerShell ونفّذ `flm validate`.",
+          "نفّذ `flm run llama3.2:1b`؛ يُنزَّل النموذج من Hugging Face. اخرج بالأمر `/bye`.",
+          "للتطبيقات الأخرى نفّذ `flm serve llama3.2:1b` ووجّهها إلى المنفذ 52625 على 127.0.0.1."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2900,6 +3376,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "خطوات كل توزيعة في [دليل Linux](https://fastflowlm.com/docs/install_lin/)."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية المدعومة",
+        "items": [
+          "**المحادثة والاستدلال.** عائلات مثل Llama وQwen وGemma وgpt-oss وLFM وPhi؛ راجع [قائمة النماذج](https://fastflowlm.com/docs/models/).",
+          "**الصوت.** يحوّل Whisper وQwen3-ASR الكلام إلى نص؛ وينطق Qwen3-TTS بأصوات مدمجة أو ينسخ صوتًا من مقطع قصير ([ملاحظات 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). لا تنسخ إلا الأصوات التي لديك إذن باستخدامها.",
+          "**الرؤية والتضمين.** النماذج الداعمة للصور وEmbeddingGemma مدعومة.",
+          "**الذاكرة.** تذكر ملاحظات 1.0.18 نحو 9.4 GiB لنموذج `bonsai2.5:27b` ونحو 3.5 GiB لنموذج Qwen3-TTS.",
+          "**لكل نموذج رخصته.** فنماذج EXAONE 3.5 مثلًا للاستخدام غير التجاري."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات",
@@ -2914,6 +3401,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تنزيل النماذج من Hugging Face أو ModelScope."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**المحادثة في الطرفية.** يفتح `flm run llama3.2:1b` جلسة.",
+          "**تغذية تطبيق محلي.** يوفّر `flm serve` واجهة متوافقة مع OpenAI على المنفذ 52625؛ وتذكر وثائق الخادم Open WebUI عميلًا.",
+          "**قراءة النص بصوت.** يكتب `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav` ملف WAV.",
+          "**تضمين المستندات.** يضيف `flm serve lfm2:1.2b -e embed-gemma:300m` التضمين إلى جانب نموذج المحادثة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**رقاقة XDNA1.** لا تشغّل Ryzen AI 7000 و8000 و200 نماذج NPU.",
+          "**تعريف NPU قديم.** على Windows لم يعد ما قبل 32.0.203.311 مدعومًا.",
+          "**الترقية من 1.0.17.** يُبقي الخادم الآن النموذج ذا المحادثة الطويلة الحديثة محمّلًا ويرد بـ HTTP 400 على طلب نموذج آخر؛ ويعيد `--hot-context-protect-tokens 0` السلوك القديم.",
+          "**فتح الخادم للآخرين.** لا توجد فيه مصادقة، فتجنب `--cors-origins \"*\"` وأبقِه على 127.0.0.1.",
+          "**تنزيل تالف للنموذج.** أعد تنزيله بـ `flm pull <model_tag> --force`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
@@ -2924,7 +3432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "لم نفحص حركة الشبكة. وادعاء العمل دون اتصال صادر عن الشركة."
+            "text": "ادعاء العمل دون اتصال صادر عن الشركة."
           }
         ]
       },
@@ -2984,6 +3492,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الأسئلة الشائعة",
         "faqs": [
           {
+            "q": "هل استخدام FastFlowLM آمن؟",
+            "a": "الشيفرة منشورة برخصة MIT. أهم ما يجب الانتباه له هو الخادم المحلي: لا مصادقة فيه، فأبقِه على 127.0.0.1."
+          },
+          {
             "q": "هل أحتاج إلى بطاقة رسوميات منفصلة؟",
             "a": "لا. يذكر المشروع أنه يستخدم NPU والرسوميات المدمجة."
           },
@@ -3004,7 +3516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يستحق FastFlowLM التجربة إذا كان لديك حاسوب Ryzen AI بوحدة XDNA2 وتريد بيئة صغيرة من سطر الأوامر تستخدم NPU. تحقّق أولاً من الرقاقة والتعريف وأبقِ الخادم على العنوان المحلي. ولعتاد آخر اختر بيئة مختلفة."
+        "content": "يستحق FastFlowLM التجربة إذا كان لديك حاسوب Ryzen AI بمعمارية XDNA2: بيئة صغيرة برخصة MIT تشغّل وحدة NPU بأمر واحد. تحقّق أولاً من الرقاقة والتعريف وأبقِ الخادم على العنوان المحلي."
       },
       "sources": {
         "id": "sources",
@@ -3016,7 +3528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[تعليمات سطر الأوامر](https://fastflowlm.com/docs/instructions/cli/)",
           "[وثائق الخادم](https://fastflowlm.com/docs/instructions/server/)",
           "[ملف README على GitHub](https://github.com/ROCm/FastFlowLM#readme)",
-          "[الإصدار 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[الإصدار 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[إشعارات الأطراف الأخرى والترخيص](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[طلب دعم XDNA1](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -3033,18 +3545,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "FastFlowLM 리뷰: NPU 모델은 XDNA2가 필수",
-    "seoTitle": "FastFlowLM 리뷰: NPU 모델은 XDNA2가 필수",
-    "intro": "FastFlowLM(FLM)은 AMD Ryzen AI 컴퓨터의 NPU와 내장 GPU에서 언어, 비전, 음성 인식, 임베딩 모델을 실행하는 무료 런타임입니다. 명령줄에서 사용하며 로컬 서버를 제공합니다. 이 리뷰는 2026년 12월 25일에 읽은 공식 웹사이트, 문서, 저장소를 바탕으로 합니다. PromptQuorum은 FastFlowLM을 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "FastFlowLM은 AMD Ryzen AI NPU에서 로컬 AI를 실행하는 런타임입니다. XDNA1 칩은 NPU 모델을 지원하지 않습니다. 필요 사양, 서버 보안, 대안을 정리했습니다.",
-    "twitterDescription": "FastFlowLM은 AMD Ryzen AI NPU에서 모델을 로컬로 실행하지만 모든 Ryzen AI 칩을 지원하지는 않습니다. NPU부터 확인하십시오.",
+    "title": "FastFlowLM 리뷰: Ryzen AI NPU로 돌리는 로컬 AI",
+    "seoTitle": "FastFlowLM 리뷰: Ryzen AI NPU로 돌리는 로컬 AI",
+    "intro": "FastFlowLM(FLM)은 NPU와 내장 그래픽을 쓰는 AMD Ryzen AI 컴퓨터용 무료 명령줄 런타임 겸 로컬 서버입니다. 이 리뷰는 설치, 모델, 서버 보안, 대안을 다루며 2027년 1월 1일에 확인한 공식 사이트, 문서, 저장소를 바탕으로 합니다.",
+    "metaDescription": "FastFlowLM은 Ryzen AI NPU(XDNA2)에서 채팅, 음성, 임베딩을 실행하는 작은 무료 런타임입니다. 설치 단계, 모델, 서버 보안, 대안을 정리했습니다.",
+    "twitterDescription": "프로젝트에 따르면 FastFlowLM은 약 20초면 설치되며, XDNA2 Ryzen AI PC의 NPU에서 외장 GPU 없이 모델을 실행합니다.",
     "audience": "NPU를 로컬 AI에 쓰려는 AMD Ryzen AI 노트북과 미니 PC 사용자 가운데 자신의 칩이 지원되는지 알아야 하는 분을 위한 글입니다.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -3072,11 +3584,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "XDNA2 NPU",
       "AMD iGPU"
     ],
-    "leadAnswerBlock": "**FastFlowLM은 AMD Ryzen AI 컴퓨터의 NPU에서 모델을 로컬로 실행합니다.** **NPU 모델에는 XDNA2 칩이 필요하며, Ryzen AI 7000, 8000, 200 시리즈는 XDNA1이라 NPU 모델이 지원되지 않습니다.**",
+    "leadAnswerBlock": "**FastFlowLM은 XDNA2 Ryzen AI PC에 이미 들어 있는 NPU로 로컬 AI를 돌립니다. 프로젝트에 따르면 17MB 런타임으로 약 20초면 설치되며 외장 그래픽카드가 필요 없습니다([README](https://github.com/ROCm/FastFlowLM#readme)).** 채팅, 비전, 음성, 임베딩 모델을 실행하고 로컬 서버를 제공합니다. NPU 모델에는 XDNA2 칩이 필요하며 Ryzen AI 7000, 8000, 200 시리즈는 XDNA1입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "내 AMD PC에서 FastFlowLM이 실행됩니까?",
-        "answer": "먼저 NPU 세대를 확인하십시오. 프로젝트는 Strix, Strix Halo, Kraken, Gorgon Point를 지원 XDNA2 칩으로 안내합니다.",
+        "answer": "XDNA2 칩이라면 원칙적으로 됩니다. 프로젝트는 Strix, Strix Halo, Kraken, Gorgon Point를 안내합니다. 프로젝트에 따르면 17MB 런타임으로 NPU에서 모델이 실행됩니다. NPU 세대부터 확인하십시오.",
         "bullets": [
           "Windows 11 또는 지원되는 Linux 배포판.",
           "Windows에서는 최신 AMD NPU 드라이버가 필요합니다.",
@@ -3103,12 +3615,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "설치 단계",
+        "anchor": "setup"
+      },
+      {
         "label": "요구 사항",
         "anchor": "requirements"
       },
       {
+        "label": "지원하는 로컬 모델",
+        "anchor": "local-models"
+      },
+      {
         "label": "주요 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -3159,7 +3687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "버전: [1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)은 2026년 12월 21일에 나왔고 12월 25일에도 코드가 바뀌었으므로 프로젝트 중단 경고는 해당하지 않습니다.",
+          "버전: [1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)은 2026년 12월 30일에 나왔고 음성 합성이 추가되었습니다. 저장소에는 2027년 1월 1일에도 커밋이 있습니다.",
           "모델: 채팅, 비전, 음성 인식, 임베딩.",
           "서버: 52625 포트의 OpenAI 호환 API.",
           "가격: 무료이며 프로젝트는 MIT 라이선스라고 밝힙니다."
@@ -3167,7 +3695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 FastFlowLM을 실행하지 않았습니다. 프로젝트가 공개한 속도와 전력 수치는 저희 결과로 제시하지 않습니다."
+            "text": "PromptQuorum은 FastFlowLM을 직접 테스트하지 않았습니다. 속도와 크기 수치는 프로젝트가 밝힌 값입니다."
           }
         ]
       },
@@ -3182,7 +3710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "메모리: 32GB 이상의 RAM을 권장하며 16GB에서도 일부 모델은 실행됩니다.",
           "서버: [서버 문서](https://fastflowlm.com/docs/instructions/server/)는 어떤 경로에도 인증이 없다고 밝힙니다. 기본값은 127.0.0.1이므로 그대로 두십시오."
         ],
-        "note": "2026년 12월 25일에 확인했습니다."
+        "note": "2027년 1월 1일에 확인했습니다."
       },
       "overview": {
         "id": "what-is-fastflowlm",
@@ -3209,7 +3737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Linux",
-            "받는 방법": "[릴리스 페이지의 .deb 패키지](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)"
+            "받는 방법": "[릴리스 페이지의 .deb 패키지](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)"
           },
           {
             "항목": "웹사이트",
@@ -3233,6 +3761,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Linux에서 NPU를 쓰려면 커널 드라이버와 XRT도 필요합니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "설치 단계",
+        "numberedItems": [
+          "XDNA2 NPU와 Windows 11인지 확인합니다. 작업 관리자 → 성능 → NPU에서 칩과 드라이버를 볼 수 있습니다.",
+          "AMD NPU 드라이버를 32.0.203.311 이상으로 업데이트합니다.",
+          "프로젝트의 GitHub 릴리스에서 `flm-setup.msi`를 받아 실행합니다. 가이드에 따르면 Windows의 PC 보호 경고가 나타날 수 있습니다.",
+          "PowerShell을 열고 `flm validate`를 실행합니다.",
+          "`flm run llama3.2:1b`를 실행하면 Hugging Face에서 모델을 받습니다. `/bye`로 종료합니다.",
+          "다른 앱에서 쓰려면 `flm serve llama3.2:1b`를 실행하고 127.0.0.1의 52625 포트를 지정합니다."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -3269,6 +3809,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "배포판별 절차는 [Linux 안내서](https://fastflowlm.com/docs/install_lin/)를 참고하십시오."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "지원하는 로컬 모델",
+        "items": [
+          "**채팅과 추론.** Llama, Qwen, Gemma, gpt-oss, LFM, Phi 계열 등이 있습니다. [모델 목록](https://fastflowlm.com/docs/models/)을 참고하십시오.",
+          "**음성.** Whisper와 Qwen3-ASR은 받아쓰기를 하고, Qwen3-TTS는 내장 음성으로 읽거나 짧은 클립의 목소리를 복제합니다([1.0.18 노트](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)). 허락받은 목소리만 복제하십시오.",
+          "**비전과 임베딩.** 이미지 지원 모델과 EmbeddingGemma를 지원합니다.",
+          "**메모리.** 1.0.18 노트 기준 `bonsai2.5:27b`는 약 9.4GiB, Qwen3-TTS는 약 3.5GiB입니다.",
+          "**라이선스는 모델마다 다릅니다.** 예를 들어 EXAONE 3.5는 비상업용입니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "주요 기능",
@@ -3283,6 +3834,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Hugging Face 또는 ModelScope에서 모델 내려받기."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**터미널에서 대화.** `flm run llama3.2:1b`로 시작합니다.",
+          "**로컬 앱에 연결.** `flm serve`는 52625 포트에서 OpenAI 호환 API를 제공합니다. 서버 문서는 클라이언트로 Open WebUI를 언급합니다.",
+          "**텍스트 읽어 주기.** `flm tts qwen3-tts:1.7b-customvoice \"Hello\" --voice ryan -o hello.wav`는 WAV 파일을 만듭니다.",
+          "**문서 임베딩.** `flm serve lfm2:1.2b -e embed-gemma:300m`은 채팅 모델 옆에 임베딩을 더합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**XDNA1 칩.** Ryzen AI 7000, 8000, 200에서는 NPU 모델이 실행되지 않습니다.",
+          "**오래된 NPU 드라이버.** Windows에서는 32.0.203.311 미만을 더 이상 지원하지 않습니다.",
+          "**1.0.17에서 업데이트.** 서버가 최근 긴 대화를 가진 모델을 계속 올려 두고 다른 모델 요청에 HTTP 400을 반환합니다. `--hot-context-protect-tokens 0`으로 이전 동작을 되돌립니다.",
+          "**서버를 남에게 열기.** 인증이 없으므로 `--cors-origins \"*\"`를 피하고 127.0.0.1에 두십시오.",
+          "**손상된 모델 다운로드.** `flm pull <model_tag> --force`로 다시 받습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
@@ -3293,7 +3865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "네트워크 트래픽은 조사하지 않았습니다. 오프라인 동작은 제작사의 설명입니다."
+            "text": "오프라인 동작은 제작사의 설명입니다."
           }
         ]
       },
@@ -3353,6 +3925,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "자주 묻는 질문",
         "faqs": [
           {
+            "q": "FastFlowLM은 안전합니까?",
+            "a": "코드는 MIT 라이선스로 공개되어 있습니다. 주의할 점은 로컬 서버입니다. 인증이 없으므로 127.0.0.1에 두십시오."
+          },
+          {
             "q": "별도 그래픽 카드가 필요합니까?",
             "a": "아닙니다. 프로젝트는 NPU와 내장 그래픽을 사용한다고 밝힙니다."
           },
@@ -3373,7 +3949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "XDNA2 Ryzen AI 컴퓨터가 있고 NPU를 쓰는 작은 명령줄 런타임을 원한다면 FastFlowLM을 살펴볼 만합니다. 칩과 드라이버를 먼저 확인하고 서버는 로컬 주소에 두십시오. 다른 하드웨어라면 다른 런타임을 고르십시오."
+        "content": "XDNA2 Ryzen AI 컴퓨터가 있다면 FastFlowLM은 써 볼 만합니다. 명령 하나로 NPU를 쓰는 MIT 라이선스의 작은 런타임입니다. 칩과 드라이버를 먼저 확인하고 서버는 로컬 주소에 두십시오."
       },
       "sources": {
         "id": "sources",
@@ -3385,7 +3961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[명령줄 설명](https://fastflowlm.com/docs/instructions/cli/)",
           "[서버 문서](https://fastflowlm.com/docs/instructions/server/)",
           "[GitHub README](https://github.com/ROCm/FastFlowLM#readme)",
-          "[릴리스 1.0.17](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17)",
+          "[릴리스 1.0.18](https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18)",
           "[서드파티 고지와 라이선스](https://github.com/ROCm/FastFlowLM/blob/main/THIRD_PARTY_NOTICES.txt)",
           "[XDNA1 지원 요청](https://github.com/ROCm/FastFlowLM/issues/567)"
         ]
@@ -3401,5 +3977,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

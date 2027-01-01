@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-en.webp",
-    "title": "Netron Review: Free Neural Network Model Viewer for Browser and Desktop",
-    "seoTitle": "Netron Review: Free Model Viewer for ONNX, GGUF and More, MIT",
-    "intro": "Netron is a free, open-source viewer for neural network, deep learning and machine learning model files. It runs in the browser, as a desktop app or from Python, and it draws the model graph without running the model. This review covers the licence, what the source code says about data and which formats it reads.",
-    "metaDescription": "Netron is a free MIT viewer for ONNX, TensorFlow Lite, PyTorch, Core ML and other model files, in the browser, on desktop or via pip. GGUF support is experimental. Sources checked.",
-    "twitterDescription": "Netron review: free open-source viewer for ONNX, PyTorch, Core ML and more, with experimental GGUF support. Sources checked, not hands-on tested.",
+    "title": "Netron Review: Free ONNX Model Viewer, No Install Needed",
+    "seoTitle": "Netron Review: Free ONNX Model Viewer, No Install Needed",
+    "intro": "Netron is a free, open-source viewer for neural network and machine learning model files. This review covers setup, usage, supported formats, common problems and what the source code says about data.",
+    "metaDescription": "Netron review: free MIT viewer that draws ONNX, PyTorch, Core ML and other model files as a graph, in the browser with nothing to install. Setup.",
+    "twitterDescription": "Netron review: free MIT viewer that draws ONNX, PyTorch, Core ML and other model files as a graph, in the browser with nothing to install. Setup.",
     "audience": "People who want to look inside a model file before using it, such as developers and local AI users checking an ONNX or GGUF file, and who want to know what the app reports before they open it.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,14 +34,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron is a free, open-source (MIT) viewer for neural network, deep learning and machine learning model files.** It does not run models: you open a model file in the browser, in the desktop app for macOS, Windows or Linux, or through the Python package, and it draws the graph. This review is based on the repository, the README and the source code, not on hands-on testing.",
+    "leadAnswerBlock": "**Netron lets you see inside a model file without installing anything: open [netron.app](https://netron.app), choose an ONNX, PyTorch, Core ML or other model and it draws the layers as a graph.** It is free and MIT-licensed, with desktop apps and a Python package too ([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Netron run my model or send my file anywhere?",
-        "answer": "According to the README, Netron is a viewer, so it shows a model's structure and does not run it. The README does not say where an opened file is processed. According to the source code, the packaged browser build shows a notice that it uses cookies to report errors and anonymous usage information; PromptQuorum did not inspect network traffic or test file handling.",
+        "question": "Why use Netron to inspect a model?",
+        "answer": "It draws the model graph in the browser with nothing to install, and you can click a layer to see its properties. It shows structure only and does not run the model. According to the source code, a file you choose is read by the browser with FileReader.",
         "bullets": [
-          "Free; MIT; no paid tier is mentioned.",
-          "Version 9.4.1, released on 18 December 2026; last commit on 22 December 2026.",
+          "Nothing to install for the browser version.",
+          "Version 9.4.3, released on 31 December 2026.",
           "Formats: ONNX, TensorFlow Lite, PyTorch, Core ML, Keras, Safetensors and more; GGUF is experimental."
         ],
         "updatedDate": "2026-12-22"
@@ -57,6 +57,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Setup Steps",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -67,6 +71,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI and Limits",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -109,18 +121,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Licence: MIT, with the source code on GitHub.",
+          "Nothing to install: the browser version at netron.app draws the model graph.",
           "Formats: ONNX, TensorFlow Lite, PyTorch, torch.export, ExecuTorch, TorchScript, TensorFlow, Core ML, OpenVINO, Keras, Caffe, Darknet, Safetensors and NumPy; GGUF is experimental, according to the README.",
           "Install: browser version, macOS .dmg or Homebrew, Linux .deb or .rpm, Windows .exe or winget, and pip install netron.",
-          "Privacy: PromptQuorum found no privacy policy; according to the source code the packaged browser build reports errors and anonymous usage information and shows a cookie notice.",
-          "Latest release read: 9.4.1 (18 December 2026); the last commit is from 22 December 2026."
+          "Licence: MIT, with the source code on GitHub.",
+          "Version 9.4.3, released on 31 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Netron. This review rests on the project’s repository, documentation and issue tracker."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get Netron",
         "content": [
-          "**Open Netron in the browser, or install it on macOS, Windows or Linux, or with pip.** The README lists a macOS .dmg or Homebrew cask, Linux .deb and .rpm packages, a Windows .exe or winget, and pip install netron; the 9.4.1 release carries the Windows, macOS and Linux files."
+          "**Open Netron in the browser, or install it on macOS, Windows or Linux, or with pip.** The README lists a macOS .dmg or Homebrew cask, Linux .deb and .rpm packages, a Windows .exe or winget, and pip install netron; the 9.4.3 release carries the Windows, macOS and Linux files."
         ],
         "columns": [
           "Item",
@@ -148,7 +166,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorum read the README and the source files on 22 December 2026. No account or API key is mentioned."
+        "note": "PromptQuorum read the README and the source files on 1 January 2027. No account or API key is mentioned."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Setup Steps",
+        "numberedItems": [
+          "Open [netron.app](https://netron.app) in your browser, or install: `brew install --cask netron` (macOS), `winget install -s winget netron` (Windows), the `.deb` or `.rpm` file (Linux), or `pip install netron` (Python).",
+          "Open a model file in the app or drag it onto the window.",
+          "Click a node or connection in the graph to read its properties.",
+          "From Python, run `netron model.onnx` or `netron.start('model.onnx')`; it serves the model locally and opens it."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -160,15 +188,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "Attribute": "Released",
-            "Netron": "18 December 2026"
+            "Netron": "31 December 2026"
           },
           {
             "Attribute": "Last commit on main",
-            "Netron": "22 December 2026"
+            "Netron": "1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -231,23 +259,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Updates",
             "What the project says": "Packaged desktop builds call an update check",
-            "Limit": "Per the source code; traffic not inspected"
+            "Limit": "Per the source code"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Try a sample.** [Open SqueezeNet (ONNX) in the browser](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx); the link comes from the README.",
+          "**Share a view by link.** Add `?url=` and the address of a public model file to netron.app.",
+          "**Find a layer.** Use Find in the menu to jump to a node by name.",
+          "**Save the picture.** Export the graph as PNG or SVG."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting it to run the model.** Netron shows structure; use a runtime such as llama.cpp or Ollama to run it.",
+          "**A damaged download.** For \"File format is not onnx.ModelProto\", one user [reported](https://github.com/lutzroeder/netron/issues/549) that the file was corrupted; download it again.",
+          "**Missing external data.** Some ONNX models keep weights in separate files; keep them with the `.onnx` file.",
+          "**Very large files.** An open [user report](https://github.com/lutzroeder/netron/issues/1596) describes heavy disk reads when opening large models."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**PromptQuorum found no privacy policy for Netron, so the statements here come from the README and the source code.** PromptQuorum read them on 22 December 2026 and did not inspect network traffic or test how files are handled."
+          "**PromptQuorum found no privacy policy for Netron, so the statements here come from the README and the source code, read on 1 January 2027.**"
         ],
         "items": [
-          "No privacy policy, terms or imprint exist in the repository or on the website, as of the date above.",
           "According to the source code (browser.js), the packaged browser build shows the notice \"This app uses cookies to report errors and anonymous usage information\" and sends page-view and error events through Google Analytics.",
           "The same code contacts ipinfo.io to look up the visitor's country before it decides whether to show that notice, according to the source code.",
           "According to the source code (app.js), packaged desktop builds call an update check through electron-updater.",
-          "The README does not say where a file you open is processed, and its sample links load a model into the browser version from a web address.",
-          "The repository belongs to an individual maintainer; no company address or country is named, so no HQ country is shown."
+          "According to the source code, a file you choose is read by the browser with FileReader; the README sample links also load a model from a web address."
         ]
       },
       "vsAlternatives": {
@@ -295,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does Netron support GGUF?",
-            "a": "The README lists GGUF among the formats with experimental support, next to MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle and scikit-learn. PromptQuorum did not test GGUF files."
+            "a": "GGUF is one of the experimental formats in the README, next to MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle and scikit-learn."
           },
           {
             "q": "How do I install Netron?",
@@ -303,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does Netron send usage data?",
-            "a": "According to the source code, the packaged browser build shows a cookie notice and reports errors and anonymous usage information through Google Analytics. PromptQuorum found no privacy policy and did not inspect network traffic."
+            "a": "According to the source code, the packaged browser build shows a cookie notice and reports errors and anonymous usage information through Google Analytics."
           }
         ]
       },
@@ -312,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Netron suits developers and local AI users who want to look inside an ONNX, PyTorch, Core ML or other model file, and who like that it is free, MIT-licensed and available in the browser, on desktop and from Python.",
-          "The reservations: it only views models, GGUF support is experimental, no privacy policy exists, the browser build reports anonymous usage according to its source code, no HQ country is stated, and PromptQuorum did not test the app."
+          "Keep in mind that it views models and does not run them, that GGUF support is experimental, and that the browser build reports anonymous usage according to its source code."
         ]
       },
       "sources": {
@@ -322,7 +368,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README and licence files.",
           "[Releases](https://github.com/lutzroeder/netron/releases) — Release history and assets.",
           "[Website](https://netron.app) — Features, platforms and providers.",
-          "[Browser source](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookie notice and usage reporting."
+          "[Browser source](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookie notice and usage reporting.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -332,9 +380,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "model graph in the browser, nothing to install",
+      "fact": "The README offers a browser version at netron.app that opens model files in ONNX, PyTorch, Core ML and other formats and draws them as a graph, with nothing to install.",
+      "sourceUrl": "https://github.com/lutzroeder/netron",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -342,11 +396,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-de.webp",
-    "title": "Netron Test: Kostenloser Viewer für neuronale Netze im Browser und auf dem Desktop",
-    "seoTitle": "Netron Test: Kostenloser Modell-Viewer für ONNX, GGUF und mehr, MIT",
-    "intro": "Netron ist ein kostenloser, quelloffener Viewer für Modelldateien neuronaler Netze, von Deep Learning und Machine Learning. Er läuft im Browser, als Desktop-App oder aus Python und zeichnet den Modellgraphen, ohne das Modell auszuführen. Der Test behandelt Lizenz, was der Quellcode zu Daten sagt und welche Formate er liest.",
-    "metaDescription": "Netron ist ein kostenloser MIT-Viewer für ONNX-, TensorFlow-Lite-, PyTorch-, Core-ML- und andere Modelldateien, im Browser, auf dem Desktop oder per pip. GGUF-Unterstützung ist experimentell. Quellen geprüft.",
-    "twitterDescription": "Netron im Test: kostenloser, quelloffener Viewer für ONNX, PyTorch, Core ML und mehr, mit experimenteller GGUF-Unterstützung. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Netron Review: ONNX-Modelle kostenlos im Browser ansehen",
+    "seoTitle": "Netron Review: ONNX-Modelle kostenlos im Browser ansehen",
+    "intro": "Netron ist ein kostenloser, quelloffener Viewer für Modelldateien neuronaler Netze und des maschinellen Lernens. Hier geht es um Einrichtung, Nutzung, Formate, typische Probleme und die Datenverarbeitung laut Quellcode.",
+    "metaDescription": "Netron Review: kostenloser MIT-Viewer, der ONNX-, PyTorch- und Core-ML-Modelle als Graph zeigt, im Browser ohne Installation. Einrichtung und Tipps.",
+    "twitterDescription": "Netron Review: kostenloser MIT-Viewer, der ONNX-, PyTorch- und Core-ML-Modelle als Graph zeigt, im Browser ohne Installation. Einrichtung und Tipps.",
     "audience": "Menschen, die vor der Nutzung in eine Modelldatei hineinsehen wollen, etwa Entwickler und lokale KI-Nutzer, die eine ONNX- oder GGUF-Datei prüfen, und die wissen möchten, was die App meldet, bevor sie sie öffnen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -361,14 +415,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron ist ein kostenloser, quelloffener (MIT) Viewer für Modelldateien neuronaler Netze, von Deep Learning und Machine Learning.** Er führt keine Modelle aus: Sie öffnen eine Modelldatei im Browser, in der Desktop-App für macOS, Windows oder Linux oder über das Python-Paket, und er zeichnet den Graphen. Der Test beruht auf Repository, README und Quellcode, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**Mit Netron sehen Sie in eine Modelldatei, ohne etwas zu installieren: [netron.app](https://netron.app) öffnen, ein ONNX-, PyTorch-, Core-ML- oder anderes Modell wählen, und die Schichten erscheinen als Graph.** Es ist kostenlos, MIT-lizenziert und auch als Desktop-App und Python-Paket verfügbar ([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "de": {
-        "question": "Führt Netron mein Modell aus oder sendet es meine Datei irgendwohin?",
-        "answer": "Laut README ist Netron ein Viewer, zeigt also die Struktur eines Modells und führt es nicht aus. Die README sagt nicht, wo eine geöffnete Datei verarbeitet wird. Laut Quellcode zeigt die paketierte Browser-Version einen Hinweis, dass sie Cookies nutzt, um Fehler und anonyme Nutzungsinformationen zu melden; PromptQuorum hat weder den Netzwerkverkehr geprüft noch die Dateiverarbeitung getestet.",
+        "question": "Warum Netron zum Ansehen eines Modells?",
+        "answer": "Es zeichnet den Modellgraphen im Browser ohne Installation; ein Klick auf eine Schicht zeigt ihre Eigenschaften. Es zeigt nur die Struktur und führt das Modell nicht aus. Laut Quellcode liest der Browser eine gewählte Datei mit FileReader.",
         "bullets": [
-          "Kostenlos; MIT; eine Bezahlstufe wird nicht erwähnt.",
-          "Version 9.4.1, veröffentlicht am 18. Dezember 2026; letzter Commit am 22. Dezember 2026.",
+          "Die Browser-Version braucht keine Installation.",
+          "Version 9.4.3, veröffentlicht am 31. Dezember 2026.",
           "Formate: ONNX, TensorFlow Lite, PyTorch, Core ML, Keras, Safetensors und mehr; GGUF ist experimentell."
         ],
         "updatedDate": "2026-12-22"
@@ -384,6 +438,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Einrichtung Schritt für Schritt",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -394,6 +452,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI und Grenzen",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -436,18 +502,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Lizenz: MIT, Quellcode auf GitHub.",
+          "Ohne Installation: Die Browser-Version auf netron.app zeichnet den Modellgraphen.",
           "Formate: ONNX, TensorFlow Lite, PyTorch, torch.export, ExecuTorch, TorchScript, TensorFlow, Core ML, OpenVINO, Keras, Caffe, Darknet, Safetensors und NumPy; GGUF ist laut README experimentell.",
           "Installation: Browser-Version, macOS-.dmg oder Homebrew, Linux-.deb oder -.rpm, Windows-.exe oder winget und pip install netron.",
-          "Datenschutz: PromptQuorum fand keine Datenschutzerklärung; laut Quellcode meldet die paketierte Browser-Version Fehler und anonyme Nutzungsinformationen und zeigt einen Cookie-Hinweis.",
-          "Gelesene aktuelle Version: 9.4.1 (18. Dezember 2026); der letzte Commit stammt vom 22. Dezember 2026."
+          "Lizenz: MIT, Quellcode auf GitHub.",
+          "Version 9.4.3, veröffentlicht am 31. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Netron nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation und Issue-Liste des Projekts."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Netron bekommen",
         "content": [
-          "**Öffnen Sie Netron im Browser oder installieren Sie es unter macOS, Windows oder Linux oder mit pip.** Die README nennt ein macOS-.dmg oder Homebrew-Cask, Linux-Pakete als .deb und .rpm, eine Windows-.exe oder winget sowie pip install netron; das Release 9.4.1 enthält die Dateien für Windows, macOS und Linux."
+          "**Öffnen Sie Netron im Browser oder installieren Sie es unter macOS, Windows oder Linux oder mit pip.** Die README nennt ein macOS-.dmg oder Homebrew-Cask, Linux-Pakete als .deb und .rpm, eine Windows-.exe oder winget sowie pip install netron; das Release 9.4.3 enthält die Dateien für Windows, macOS und Linux."
         ],
         "columns": [
           "Angebot",
@@ -475,7 +547,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorum hat die README und die Quelldateien am 22. Dezember 2026 gelesen. Ein Konto oder API-Schlüssel wird nicht erwähnt."
+        "note": "PromptQuorum hat die README und die Quelldateien am 1. Januar 2027 gelesen. Ein Konto oder API-Schlüssel wird nicht erwähnt."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Einrichtung Schritt für Schritt",
+        "numberedItems": [
+          "[netron.app](https://netron.app) im Browser öffnen oder installieren: `brew install --cask netron` (macOS), `winget install -s winget netron` (Windows), die `.deb`- oder `.rpm`-Datei (Linux) oder `pip install netron` (Python).",
+          "Eine Modelldatei öffnen oder ins Fenster ziehen.",
+          "Im Graphen auf einen Knoten oder eine Verbindung klicken, um die Eigenschaften zu lesen.",
+          "Aus Python `netron model.onnx` oder `netron.start('model.onnx')` ausführen; das Modell wird lokal bereitgestellt und geöffnet."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -487,15 +569,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "Netron": "18. Dezember 2026"
+            "Netron": "31. Dezember 2026"
           },
           {
             "Merkmal": "Letzter Commit auf main",
-            "Netron": "22. Dezember 2026"
+            "Netron": "1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -558,23 +640,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Punkt": "Updates",
             "Laut Projekt": "Paketierte Desktop-Builds rufen eine Update-Prüfung auf",
-            "Grenze": "Laut Quellcode; Verkehr nicht geprüft"
+            "Grenze": "Laut Quellcode"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Beispiel testen.** [SqueezeNet (ONNX) im Browser öffnen](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx); der Link stammt aus der README.",
+          "**Ansicht per Link teilen.** An netron.app `?url=` und die Adresse einer öffentlichen Modelldatei anhängen.",
+          "**Schicht suchen.** Mit „Find“ im Menü direkt zu einem Knoten springen.",
+          "**Bild speichern.** Den Graphen als PNG oder SVG exportieren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Erwarten, dass es das Modell ausführt.** Netron zeigt die Struktur; zum Ausführen dient eine Laufzeit wie llama.cpp oder Ollama.",
+          "**Beschädigter Download.** Bei „File format is not onnx.ModelProto“ [berichtete](https://github.com/lutzroeder/netron/issues/549) ein Nutzer von einer defekten Datei; neu herunterladen.",
+          "**Fehlende externe Daten.** Manche ONNX-Modelle speichern Gewichte in eigenen Dateien; diese beim `.onnx` aufbewahren.",
+          "**Sehr große Dateien.** Ein offener [Nutzerbericht](https://github.com/lutzroeder/netron/issues/1596) beschreibt starke Festplattenzugriffe beim Öffnen großer Modelle."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**PromptQuorum fand keine Datenschutzerklärung für Netron, daher stammen die Aussagen hier aus der README und dem Quellcode.** PromptQuorum hat sie am 22. Dezember 2026 gelesen und weder den Netzwerkverkehr geprüft noch getestet, wie Dateien verarbeitet werden."
+          "**PromptQuorum fand keine Datenschutzerklärung für Netron; die Angaben stammen aus README und Quellcode, gelesen am 1. Januar 2027.**"
         ],
         "items": [
-          "Weder im Repository noch auf der Website gibt es zum genannten Datum eine Datenschutzerklärung, Nutzungsbedingungen oder ein Impressum.",
           "Laut Quellcode (browser.js) zeigt die paketierte Browser-Version den Hinweis „This app uses cookies to report errors and anonymous usage information“ und sendet Seitenaufruf- und Fehlerereignisse über Google Analytics.",
           "Derselbe Code ruft ipinfo.io auf, um das Land des Besuchers zu ermitteln, bevor er entscheidet, ob der Hinweis angezeigt wird, laut Quellcode.",
           "Laut Quellcode (app.js) rufen paketierte Desktop-Builds über electron-updater eine Update-Prüfung auf.",
-          "Die README sagt nicht, wo eine geöffnete Datei verarbeitet wird, und ihre Beispiel-Links laden ein Modell per Webadresse in die Browser-Version.",
-          "Das Repository gehört einem einzelnen Maintainer; Firmenadresse oder Land werden nicht genannt, daher wird kein Herkunftsland des Anbieters angezeigt."
+          "Laut Quellcode liest der Browser eine gewählte Datei mit FileReader; die Beispiel-Links der README laden ein Modell auch per Webadresse."
         ]
       },
       "vsAlternatives": {
@@ -622,7 +722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Unterstützt Netron GGUF?",
-            "a": "Die README führt GGUF unter den Formaten mit experimenteller Unterstützung auf, neben MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle und scikit-learn. PromptQuorum hat keine GGUF-Dateien getestet."
+            "a": "GGUF gehört laut README zu den experimentellen Formaten, neben MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle und scikit-learn."
           },
           {
             "q": "Wie installiere ich Netron?",
@@ -630,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Sendet Netron Nutzungsdaten?",
-            "a": "Laut Quellcode zeigt die paketierte Browser-Version einen Cookie-Hinweis und meldet Fehler und anonyme Nutzungsinformationen über Google Analytics. PromptQuorum fand keine Datenschutzerklärung und hat den Netzwerkverkehr nicht geprüft."
+            "a": "Laut Quellcode zeigt die paketierte Browser-Version einen Cookie-Hinweis und meldet Fehler und anonyme Nutzungsinformationen über Google Analytics."
           }
         ]
       },
@@ -639,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Netron eignet sich für Entwickler und lokale KI-Nutzer, die in eine ONNX-, PyTorch-, Core-ML- oder andere Modelldatei hineinsehen wollen und schätzen, dass es kostenlos, MIT-lizenziert und im Browser, auf dem Desktop und aus Python verfügbar ist.",
-          "Die Vorbehalte: Es zeigt Modelle nur an, GGUF-Unterstützung ist experimentell, es gibt keine Datenschutzerklärung, die Browser-Version meldet laut Quellcode anonyme Nutzung, ein Herkunftsland wird nicht genannt, und PromptQuorum hat die App nicht getestet."
+          "Beachten Sie: Es zeigt Modelle an und führt sie nicht aus, die GGUF-Unterstützung ist experimentell, und die Browser-Version meldet laut Quellcode anonyme Nutzung."
         ]
       },
       "sources": {
@@ -649,7 +749,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README und Lizenzdateien.",
           "[Releases](https://github.com/lutzroeder/netron/releases) — Release-Verlauf und Dateien.",
           "[Website](https://netron.app) — Funktionen, Plattformen und Anbieter.",
-          "[Browser-Quellcode](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookie-Hinweis und Nutzungsberichte."
+          "[Browser-Quellcode](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookie-Hinweis und Nutzungsberichte.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -661,7 +763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -669,11 +771,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-es.webp",
-    "title": "Reseña de Netron: visor gratuito de modelos de redes neuronales para navegador y escritorio",
-    "seoTitle": "Reseña de Netron: visor gratuito de modelos ONNX, GGUF y más, MIT",
-    "intro": "Netron es un visor gratuito y de código abierto para archivos de modelos de redes neuronales, deep learning y machine learning. Funciona en el navegador, como app de escritorio o desde Python, y dibuja el grafo del modelo sin ejecutarlo. Esta reseña cubre la licencia, lo que dice el código fuente sobre los datos y qué formatos lee.",
-    "metaDescription": "Netron es un visor gratuito con licencia MIT para archivos ONNX, TensorFlow Lite, PyTorch, Core ML y otros, en el navegador, en escritorio o con pip. El soporte de GGUF es experimental. Fuentes revisadas.",
-    "twitterDescription": "Reseña de Netron: visor gratuito y de código abierto para ONNX, PyTorch, Core ML y más, con soporte experimental de GGUF. Fuentes revisadas, no probado en la práctica.",
+    "title": "Netron Review: ver modelos ONNX gratis en el navegador",
+    "seoTitle": "Netron Review: ver modelos ONNX gratis en el navegador",
+    "intro": "Netron es un visor gratuito y de código abierto para archivos de modelos de redes neuronales y machine learning. Aquí verás instalación, uso, formatos, problemas habituales y qué dice el código sobre los datos.",
+    "metaDescription": "Netron: visor MIT gratuito que dibuja como grafo modelos ONNX, PyTorch y Core ML, en el navegador y sin instalar nada. Instalación y consejos de uso.",
+    "twitterDescription": "Netron: visor MIT gratuito que dibuja como grafo modelos ONNX, PyTorch y Core ML, en el navegador y sin instalar nada. Instalación y consejos de uso.",
     "audience": "Personas que quieren mirar dentro de un archivo de modelo antes de usarlo, como desarrolladores y usuarios de IA local que revisan un archivo ONNX o GGUF, y que quieren saber qué informa la app antes de abrirla.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -688,14 +790,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron es un visor gratuito y de código abierto (MIT) para archivos de modelos de redes neuronales, deep learning y machine learning.** No ejecuta modelos: abres un archivo de modelo en el navegador, en la app de escritorio para macOS, Windows o Linux o con el paquete de Python, y dibuja el grafo. Esta reseña se basa en el repositorio, el README y el código fuente, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Netron permite ver el interior de un archivo de modelo sin instalar nada: abre [netron.app](https://netron.app), elige un modelo ONNX, PyTorch, Core ML u otro y dibuja las capas como un grafo.** Es gratuito, con licencia MIT, y también hay apps de escritorio y un paquete de Python ([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Netron ejecuta mi modelo o envía mi archivo a algún sitio?",
-        "answer": "Según el README, Netron es un visor: muestra la estructura de un modelo y no lo ejecuta. El README no dice dónde se procesa un archivo abierto. Según el código fuente, la versión empaquetada para navegador muestra un aviso de que usa cookies para informar de errores e información de uso anónima; PromptQuorum no inspeccionó el tráfico de red ni probó el tratamiento de archivos.",
+        "question": "¿Por qué usar Netron para inspeccionar un modelo?",
+        "answer": "Dibuja el grafo del modelo en el navegador sin instalar nada, y al pulsar una capa ves sus propiedades. Solo muestra la estructura, no ejecuta el modelo. Según el código fuente, el navegador lee el archivo elegido con FileReader.",
         "bullets": [
-          "Gratis; MIT; no se menciona ningún plan de pago.",
-          "Versión 9.4.1, publicada el 18 de diciembre de 2026; último commit el 22 de diciembre de 2026.",
+          "La versión web no requiere instalación.",
+          "Versión 9.4.3, publicada el 31 de diciembre de 2026.",
           "Formatos: ONNX, TensorFlow Lite, PyTorch, Core ML, Keras, Safetensors y más; GGUF es experimental."
         ],
         "updatedDate": "2026-12-22"
@@ -711,6 +813,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Pasos de instalación",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -721,6 +827,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA y límites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -763,18 +877,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Licencia: MIT, con el código fuente en GitHub.",
+          "Sin instalar nada: la versión web en netron.app dibuja el grafo del modelo.",
           "Formatos: ONNX, TensorFlow Lite, PyTorch, torch.export, ExecuTorch, TorchScript, TensorFlow, Core ML, OpenVINO, Keras, Caffe, Darknet, Safetensors y NumPy; GGUF es experimental, según el README.",
           "Instalación: versión de navegador, .dmg de macOS o Homebrew, .deb o .rpm de Linux, .exe de Windows o winget, y pip install netron.",
-          "Privacidad: PromptQuorum no encontró política de privacidad; según el código fuente, la versión empaquetada para navegador informa de errores e información de uso anónima y muestra un aviso de cookies.",
-          "Última versión leída: 9.4.1 (18 de diciembre de 2026); el último commit es del 22 de diciembre de 2026."
+          "Licencia: MIT, con el código fuente en GitHub.",
+          "Versión 9.4.3, publicada el 31 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Netron en la práctica. Esta reseña se basa en el repositorio, la documentación y las incidencias del proyecto."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Conseguir Netron",
         "content": [
-          "**Abre Netron en el navegador, o instálalo en macOS, Windows o Linux, o con pip.** El README cita un .dmg de macOS o cask de Homebrew, paquetes .deb y .rpm para Linux, un .exe de Windows o winget, y pip install netron; la versión 9.4.1 incluye los archivos de Windows, macOS y Linux."
+          "**Abre Netron en el navegador, o instálalo en macOS, Windows o Linux, o con pip.** El README cita un .dmg de macOS o cask de Homebrew, paquetes .deb y .rpm para Linux, un .exe de Windows o winget, y pip install netron; la versión 9.4.3 incluye los archivos de Windows, macOS y Linux."
         ],
         "columns": [
           "Elemento",
@@ -802,7 +922,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorum leyó el README y los archivos de código el 22 de diciembre de 2026. No se menciona ninguna cuenta ni clave de API."
+        "note": "PromptQuorum leyó el README y los archivos de código el 1 de enero de 2027. No se menciona ninguna cuenta ni clave de API."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Pasos de instalación",
+        "numberedItems": [
+          "Abre [netron.app](https://netron.app) en el navegador o instala: `brew install --cask netron` (macOS), `winget install -s winget netron` (Windows), el archivo `.deb` o `.rpm` (Linux) o `pip install netron` (Python).",
+          "Abre un archivo de modelo o arrástralo a la ventana.",
+          "Pulsa un nodo o una conexión del grafo para leer sus propiedades.",
+          "Desde Python, ejecuta `netron model.onnx` o `netron.start('model.onnx')`; sirve el modelo en local y lo abre."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -814,15 +944,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "Atributo": "Publicada",
-            "Netron": "18 de diciembre de 2026"
+            "Netron": "31 de diciembre de 2026"
           },
           {
             "Atributo": "Último commit en main",
-            "Netron": "22 de diciembre de 2026"
+            "Netron": "1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -885,23 +1015,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Actualizaciones",
             "Según el proyecto": "Las compilaciones de escritorio empaquetadas comprueban actualizaciones",
-            "Límite": "Según el código fuente; tráfico no inspeccionado"
+            "Límite": "Según el código fuente"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Prueba un ejemplo.** [Abrir SqueezeNet (ONNX) en el navegador](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx); el enlace viene del README.",
+          "**Compartir una vista.** Añade a netron.app `?url=` y la dirección de un modelo público.",
+          "**Buscar una capa.** Con Find en el menú vas a un nodo por su nombre.",
+          "**Guardar la imagen.** Exporta el grafo como PNG o SVG."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Esperar que ejecute el modelo.** Netron muestra la estructura; para ejecutarlo usa un motor como llama.cpp u Ollama.",
+          "**Descarga dañada.** Ante «File format is not onnx.ModelProto», un usuario [contó](https://github.com/lutzroeder/netron/issues/549) que el archivo estaba corrupto; descárgalo otra vez.",
+          "**Faltan datos externos.** Algunos modelos ONNX guardan los pesos aparte; conserva esos archivos junto al `.onnx`.",
+          "**Archivos muy grandes.** Un [informe de usuario](https://github.com/lutzroeder/netron/issues/1596) abierto describe muchas lecturas de disco al abrir modelos grandes."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**PromptQuorum no encontró política de privacidad de Netron, así que las afirmaciones de aquí proceden del README y del código fuente.** PromptQuorum los leyó el 22 de diciembre de 2026 y no inspeccionó el tráfico de red ni probó cómo se tratan los archivos."
+          "**PromptQuorum no encontró una política de privacidad de Netron; lo indicado procede del README y del código fuente, leídos el 1 de enero de 2027.**"
         ],
         "items": [
-          "Ni en el repositorio ni en el sitio web hay política de privacidad, términos o aviso legal en la fecha indicada.",
           "Según el código fuente (browser.js), la versión empaquetada para navegador muestra el aviso \"This app uses cookies to report errors and anonymous usage information\" y envía eventos de visita de página y de error mediante Google Analytics.",
           "El mismo código contacta con ipinfo.io para consultar el país del visitante antes de decidir si muestra ese aviso, según el código fuente.",
           "Según el código fuente (app.js), las compilaciones de escritorio empaquetadas comprueban actualizaciones mediante electron-updater.",
-          "El README no dice dónde se procesa un archivo que abres, y sus enlaces de ejemplo cargan un modelo en la versión de navegador desde una dirección web.",
-          "El repositorio pertenece a un mantenedor individual; no se nombra dirección de empresa ni país, así que no se muestra país de sede."
+          "Según el código fuente, el navegador lee el archivo elegido con FileReader; los enlaces de ejemplo del README también cargan un modelo desde una dirección web."
         ]
       },
       "vsAlternatives": {
@@ -949,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Netron admite GGUF?",
-            "a": "El README incluye GGUF entre los formatos con soporte experimental, junto a MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle y scikit-learn. PromptQuorum no probó archivos GGUF."
+            "a": "GGUF es uno de los formatos experimentales del README, junto a MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle y scikit-learn."
           },
           {
             "q": "¿Cómo instalo Netron?",
@@ -957,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Netron envía datos de uso?",
-            "a": "Según el código fuente, la versión empaquetada para navegador muestra un aviso de cookies e informa de errores e información de uso anónima mediante Google Analytics. PromptQuorum no encontró política de privacidad y no inspeccionó el tráfico de red."
+            "a": "Según el código fuente, la versión web empaquetada muestra un aviso de cookies y envía errores e información de uso anónima mediante Google Analytics."
           }
         ]
       },
@@ -966,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Netron es adecuado para desarrolladores y usuarios de IA local que quieren mirar dentro de un archivo ONNX, PyTorch, Core ML u otro modelo, y que valoran que sea gratuito, con licencia MIT y disponible en navegador, escritorio y Python.",
-          "Las reservas: solo muestra modelos, el soporte de GGUF es experimental, no hay política de privacidad, la versión de navegador informa de uso anónimo según su código fuente, no se indica país de sede y PromptQuorum no probó la app."
+          "Ten presente que visualiza modelos y no los ejecuta, que el soporte de GGUF es experimental y que la versión web envía datos de uso anónimos según su código."
         ]
       },
       "sources": {
@@ -976,7 +1124,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README y archivos de licencia.",
           "[Versiones](https://github.com/lutzroeder/netron/releases) — Historial de versiones y archivos.",
           "[Sitio web](https://netron.app) — Funciones, plataformas y proveedores.",
-          "[Código del navegador](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Aviso de cookies e informes de uso."
+          "[Código del navegador](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Aviso de cookies e informes de uso.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -988,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -996,11 +1146,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-fr.webp",
-    "title": "Test de Netron : visionneuse gratuite de modèles de réseaux de neurones pour navigateur et bureau",
-    "seoTitle": "Test de Netron : visionneuse gratuite de modèles ONNX, GGUF et plus, MIT",
-    "intro": "Netron est une visionneuse gratuite et open source pour les fichiers de modèles de réseaux de neurones, de deep learning et de machine learning. Elle fonctionne dans le navigateur, comme appli de bureau ou depuis Python, et dessine le graphe du modèle sans l’exécuter. Ce test couvre la licence, ce que dit le code source sur les données et les formats lus.",
-    "metaDescription": "Netron est une visionneuse gratuite sous licence MIT pour les fichiers ONNX, TensorFlow Lite, PyTorch, Core ML et autres, dans le navigateur, sur bureau ou via pip. La prise en charge de GGUF est expérimentale. Sources vérifiées.",
-    "twitterDescription": "Test de Netron : visionneuse gratuite et open source pour ONNX, PyTorch, Core ML et plus, avec prise en charge expérimentale de GGUF. Sources vérifiées, pas testé en pratique.",
+    "title": "Netron Review : voir vos modèles ONNX dans le navigateur",
+    "seoTitle": "Netron Review : voir vos modèles ONNX dans le navigateur",
+    "intro": "Netron est une visionneuse gratuite et open source pour les fichiers de modèles de réseaux de neurones et de machine learning. Au programme : installation, usage, formats, problèmes courants et données selon le code source.",
+    "metaDescription": "Netron : visionneuse MIT gratuite qui dessine en graphe les modèles ONNX, PyTorch et Core ML, dans le navigateur sans installation. Guide et astuces.",
+    "twitterDescription": "Netron : visionneuse MIT gratuite qui dessine en graphe les modèles ONNX, PyTorch et Core ML, dans le navigateur sans installation. Guide et astuces.",
     "audience": "Les personnes qui veulent regarder à l’intérieur d’un fichier de modèle avant de l’utiliser, par exemple des développeurs et des utilisateurs d’IA locale qui vérifient un fichier ONNX ou GGUF, et qui veulent savoir ce que l’appli rapporte avant de l’ouvrir.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1015,14 +1165,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron est une visionneuse gratuite et open source (MIT) pour les fichiers de modèles de réseaux de neurones, de deep learning et de machine learning.** Elle n’exécute pas de modèles : vous ouvrez un fichier de modèle dans le navigateur, dans l’appli de bureau pour macOS, Windows ou Linux ou via le paquet Python, et elle dessine le graphe. Ce test repose sur le dépôt, le README et le code source, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Netron montre l’intérieur d’un fichier de modèle sans rien installer : ouvrez [netron.app](https://netron.app), choisissez un modèle ONNX, PyTorch, Core ML ou autre, et les couches s’affichent en graphe.** Il est gratuit, sous licence MIT, et existe aussi en appli de bureau et en paquet Python ([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "fr": {
-        "question": "Netron exécute-t-il mon modèle ou envoie-t-il mon fichier quelque part ?",
-        "answer": "Selon le README, Netron est une visionneuse : elle montre la structure d’un modèle et ne l’exécute pas. Le README ne dit pas où un fichier ouvert est traité. Selon le code source, la version navigateur empaquetée affiche un avis indiquant qu’elle utilise des cookies pour signaler des erreurs et des informations d’usage anonymes ; PromptQuorum n’a pas inspecté le trafic réseau ni testé le traitement des fichiers.",
+        "question": "Pourquoi inspecter un modèle avec Netron ?",
+        "answer": "Il dessine le graphe du modèle dans le navigateur sans installation, et un clic sur une couche affiche ses propriétés. Il montre la structure sans exécuter le modèle. Selon le code source, le navigateur lit le fichier choisi avec FileReader.",
         "bullets": [
-          "Gratuit ; MIT ; aucune offre payante n’est mentionnée.",
-          "Version 9.4.1, publiée le 18 décembre 2026 ; dernier commit le 22 décembre 2026.",
+          "La version navigateur ne demande aucune installation.",
+          "Version 9.4.3, publiée le 31 décembre 2026.",
           "Formats : ONNX, TensorFlow Lite, PyTorch, Core ML, Keras, Safetensors et plus ; GGUF est expérimental."
         ],
         "updatedDate": "2026-12-22"
@@ -1038,6 +1188,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Étapes d’installation",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1048,6 +1202,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA et limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1090,18 +1252,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Licence : MIT, code source sur GitHub.",
+          "Rien à installer : la version web sur netron.app dessine le graphe du modèle.",
           "Formats : ONNX, TensorFlow Lite, PyTorch, torch.export, ExecuTorch, TorchScript, TensorFlow, Core ML, OpenVINO, Keras, Caffe, Darknet, Safetensors et NumPy ; GGUF est expérimental, selon le README.",
           "Installation : version navigateur, .dmg macOS ou Homebrew, .deb ou .rpm Linux, .exe Windows ou winget, et pip install netron.",
-          "Confidentialité : PromptQuorum n’a trouvé aucune politique de confidentialité ; selon le code source, la version navigateur empaquetée signale des erreurs et des informations d’usage anonymes et affiche un avis sur les cookies.",
-          "Dernière version lue : 9.4.1 (18 décembre 2026) ; le dernier commit date du 22 décembre 2026."
+          "Licence : MIT, code source sur GitHub.",
+          "Version 9.4.3, publiée le 31 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Netron en pratique. Cet avis s’appuie sur le dépôt, la documentation et le suivi des tickets du projet."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir Netron",
         "content": [
-          "**Ouvrez Netron dans le navigateur, ou installez-le sur macOS, Windows ou Linux, ou avec pip.** Le README cite un .dmg macOS ou cask Homebrew, des paquets .deb et .rpm pour Linux, un .exe Windows ou winget, et pip install netron ; la version 9.4.1 contient les fichiers Windows, macOS et Linux."
+          "**Ouvrez Netron dans le navigateur, ou installez-le sur macOS, Windows ou Linux, ou avec pip.** Le README cite un .dmg macOS ou cask Homebrew, des paquets .deb et .rpm pour Linux, un .exe Windows ou winget, et pip install netron ; la version 9.4.3 contient les fichiers Windows, macOS et Linux."
         ],
         "columns": [
           "Élément",
@@ -1129,7 +1297,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorum a lu le README et les fichiers sources le 22 décembre 2026. Aucun compte ni clé API n’est mentionné."
+        "note": "PromptQuorum a lu le README et les fichiers sources le 1er janvier 2027. Aucun compte ni clé API n’est mentionné."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Étapes d’installation",
+        "numberedItems": [
+          "Ouvrez [netron.app](https://netron.app) dans le navigateur ou installez : `brew install --cask netron` (macOS), `winget install -s winget netron` (Windows), le fichier `.deb` ou `.rpm` (Linux) ou `pip install netron` (Python).",
+          "Ouvrez un fichier de modèle ou glissez-le dans la fenêtre.",
+          "Cliquez sur un nœud ou une liaison du graphe pour lire ses propriétés.",
+          "Depuis Python, lancez `netron model.onnx` ou `netron.start('model.onnx')` : le modèle est servi en local puis ouvert."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1141,15 +1319,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "Critère": "Publiée le",
-            "Netron": "18 décembre 2026"
+            "Netron": "31 décembre 2026"
           },
           {
             "Critère": "Dernier commit sur main",
-            "Netron": "22 décembre 2026"
+            "Netron": "1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1212,23 +1390,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Mises à jour",
             "Selon le projet": "Les versions de bureau empaquetées vérifient les mises à jour",
-            "Limite": "Selon le code source ; trafic non inspecté"
+            "Limite": "Selon le code source"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Essayez un exemple.** [Ouvrir SqueezeNet (ONNX) dans le navigateur](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx) ; le lien vient du README.",
+          "**Partager une vue.** Ajoutez à netron.app `?url=` et l’adresse d’un fichier de modèle public.",
+          "**Trouver une couche.** La fonction Find du menu mène à un nœud par son nom.",
+          "**Garder l’image.** Exportez le graphe en PNG ou SVG."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Attendre qu’il exécute le modèle.** Netron montre la structure ; pour l’exécuter, utilisez un moteur comme llama.cpp ou Ollama.",
+          "**Téléchargement abîmé.** Pour « File format is not onnx.ModelProto », un utilisateur a [signalé](https://github.com/lutzroeder/netron/issues/549) un fichier corrompu ; retéléchargez-le.",
+          "**Données externes absentes.** Certains modèles ONNX stockent les poids à part ; gardez ces fichiers avec le `.onnx`.",
+          "**Fichiers très lourds.** Un [signalement ouvert](https://github.com/lutzroeder/netron/issues/1596) décrit de nombreuses lectures disque à l’ouverture de gros modèles."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**PromptQuorum n’a trouvé aucune politique de confidentialité pour Netron ; les déclarations ci-dessous viennent donc du README et du code source.** PromptQuorum les a lus le 22 décembre 2026 et n’a pas inspecté le trafic réseau ni testé le traitement des fichiers."
+          "**PromptQuorum n’a pas trouvé de politique de confidentialité pour Netron ; les informations viennent du README et du code source, lus le 1er janvier 2027.**"
         ],
         "items": [
-          "Ni le dépôt ni le site web ne contiennent de politique de confidentialité, de conditions ou de mentions légales à la date indiquée.",
           "Selon le code source (browser.js), la version navigateur empaquetée affiche l’avis « This app uses cookies to report errors and anonymous usage information » et envoie des événements de pages vues et d’erreurs via Google Analytics.",
           "Le même code contacte ipinfo.io pour déterminer le pays du visiteur avant de décider d’afficher cet avis, selon le code source.",
           "Selon le code source (app.js), les versions de bureau empaquetées lancent une vérification de mise à jour via electron-updater.",
-          "Le README ne dit pas où un fichier ouvert est traité, et ses liens d’exemple chargent un modèle dans la version navigateur depuis une adresse web.",
-          "Le dépôt appartient à un mainteneur individuel ; aucune adresse d’entreprise ni aucun pays n’est cité, aucun pays de siège n’est donc affiché."
+          "Selon le code source, le navigateur lit le fichier choisi avec FileReader ; les liens d’exemple du README chargent aussi un modèle depuis une adresse web."
         ]
       },
       "vsAlternatives": {
@@ -1276,7 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netron prend-il en charge GGUF ?",
-            "a": "Le README range GGUF parmi les formats à prise en charge expérimentale, avec MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle et scikit-learn. PromptQuorum n’a pas testé de fichiers GGUF."
+            "a": "GGUF fait partie des formats expérimentaux du README, avec MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle et scikit-learn."
           },
           {
             "q": "Comment installer Netron ?",
@@ -1284,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netron envoie-t-il des données d’usage ?",
-            "a": "Selon le code source, la version navigateur empaquetée affiche un avis sur les cookies et signale des erreurs et des informations d’usage anonymes via Google Analytics. PromptQuorum n’a trouvé aucune politique de confidentialité et n’a pas inspecté le trafic réseau."
+            "a": "Selon le code source, la version web distribuée affiche un avis sur les cookies et envoie erreurs et données d’usage anonymes via Google Analytics."
           }
         ]
       },
@@ -1293,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Netron convient aux développeurs et utilisateurs d’IA locale qui veulent regarder à l’intérieur d’un fichier ONNX, PyTorch, Core ML ou autre, et qui apprécient qu’il soit gratuit, sous licence MIT et disponible dans le navigateur, sur bureau et depuis Python.",
-          "Les réserves : il ne fait qu’afficher les modèles, la prise en charge de GGUF est expérimentale, il n’y a pas de politique de confidentialité, la version navigateur signale un usage anonyme selon son code source, aucun pays de siège n’est indiqué et PromptQuorum n’a pas testé l’appli."
+          "À garder en tête : il affiche les modèles sans les exécuter, la prise en charge de GGUF est expérimentale et la version web envoie des données d’usage anonymes selon son code."
         ]
       },
       "sources": {
@@ -1303,7 +1499,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README et fichiers de licence.",
           "[Versions](https://github.com/lutzroeder/netron/releases) — Historique des versions et fichiers.",
           "[Site web](https://netron.app) — Fonctionnalités, plateformes et fournisseurs.",
-          "[Code du navigateur](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Avis sur les cookies et rapports d’usage."
+          "[Code du navigateur](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Avis sur les cookies et rapports d’usage.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -1315,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1323,11 +1521,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-ja.webp",
-    "title": "Netronレビュー：ブラウザとデスクトップで使える無料のニューラルネットワークモデルビューア",
-    "seoTitle": "Netronレビュー：ONNX・GGUFなどに対応する無料モデルビューア、MIT",
-    "intro": "Netronは、ニューラルネットワーク、ディープラーニング、機械学習のモデルファイルを表示する無料のオープンソースのビューアです。ブラウザ、デスクトップアプリ、Pythonから使え、モデルを実行せずにグラフを描画します。このレビューでは、ライセンス、ソースコードが示すデータの扱い、読み込める形式を確認します。",
-    "metaDescription": "NetronはONNX、TensorFlow Lite、PyTorch、Core MLなどのモデルファイルを表示する無料のMITライセンスのビューア。ブラウザ、デスクトップ、pipで利用でき、GGUFは実験的対応。情報源を確認済み。",
-    "twitterDescription": "Netronレビュー：ONNX、PyTorch、Core MLなどを表示する無料のオープンソースビューアで、GGUFは実験的対応。情報源を確認済みで、実機での検証は行っていません。",
+    "title": "Netronレビュー：ONNXを導入不要で無料表示",
+    "seoTitle": "Netronレビュー：ONNXを導入不要で無料表示",
+    "intro": "Netronはニューラルネットワークや機械学習のモデルファイルを表示する無料のオープンソースビューアです。導入、使い方、対応形式、よくある問題、ソースコードから分かるデータの扱いを紹介します。",
+    "metaDescription": "Netronは無料のMITライセンスのビューア。ONNX、PyTorch、Core MLなどのモデルを、導入不要のブラウザ版でグラフ表示できます。導入方法、使い方、よくあるつまずきを解説します。",
+    "twitterDescription": "Netronは無料のMITライセンスのビューア。ONNX、PyTorch、Core MLなどのモデルを、導入不要のブラウザ版でグラフ表示できます。導入方法、使い方、よくあるつまずきを解説します。",
     "audience": "使う前にモデルファイルの中身を確認したい人（ONNXやGGUFのファイルを調べる開発者やローカルAIの利用者など）で、開く前にアプリが何を送信するか知りたい人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1342,14 +1540,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netronは、ニューラルネットワーク、ディープラーニング、機械学習のモデルファイルを表示する無料のオープンソース（MIT）ビューアです。** モデルは実行せず、ブラウザ、macOS・Windows・Linux用のデスクトップアプリ、またはPythonパッケージでモデルファイルを開くと、グラフを描画します。このレビューはリポジトリ、README、ソースコードに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Netronなら何も導入せずにモデルファイルの中身を確認できます。[netron.app](https://netron.app)を開いてONNXやPyTorch、Core MLなどのモデルを選ぶと、層がグラフで描かれます。** 無料のMITライセンスで、デスクトップアプリとPythonパッケージもあります（[README](https://github.com/lutzroeder/netron)）。",
     "quickAnswerTop": {
       "ja": {
-        "question": "Netronはモデルを実行したり、ファイルをどこかに送信したりしますか？",
-        "answer": "READMEによると、Netronはビューアで、モデルの構造を表示しますが実行はしません。READMEには、開いたファイルがどこで処理されるかの記載はありません。ソースコードによると、パッケージ版のブラウザ版は、エラーと匿名の利用情報を報告するためにCookieを使うという通知を表示します。PromptQuorumはネットワーク通信を検査しておらず、ファイルの扱いもテストしていません。",
+        "question": "モデルの確認にNetronを使う理由は？",
+        "answer": "導入不要でブラウザにモデルのグラフを描き、層をクリックするとプロパティが見られます。表示するのは構造だけで、モデルは実行しません。ソースコードによると、選んだファイルはブラウザがFileReaderで読み込みます。",
         "bullets": [
-          "無料、MIT。有料プランの記載はありません。",
-          "バージョン9.4.1、2026年12月18日公開。最終コミットは2026年12月22日。",
+          "ブラウザ版は導入不要です。",
+          "バージョン9.4.3、2026年12月31日公開。",
           "形式：ONNX、TensorFlow Lite、PyTorch、Core ML、Keras、Safetensorsなど。GGUFは実験的対応。"
         ],
         "updatedDate": "2026-12-22"
@@ -1365,6 +1563,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "セットアップ手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1375,6 +1577,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AIと制約",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1417,18 +1627,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "ライセンス：MIT。ソースコードはGitHubで公開。",
+          "導入不要：netron.appのブラウザ版がモデルのグラフを描画します。",
           "形式：ONNX、TensorFlow Lite、PyTorch、torch.export、ExecuTorch、TorchScript、TensorFlow、Core ML、OpenVINO、Keras、Caffe、Darknet、Safetensors、NumPy。READMEによるとGGUFは実験的対応。",
           "インストール：ブラウザ版、macOSの.dmgまたはHomebrew、Linuxの.debまたは.rpm、Windowsの.exeまたはwinget、pip install netron。",
-          "プライバシー：PromptQuorumはプライバシーポリシーを見つけられませんでした。ソースコードによると、パッケージ版のブラウザ版はエラーと匿名の利用情報を報告し、Cookieの通知を表示します。",
-          "確認した最新リリース：9.4.1（2026年12月18日）。最終コミットは2026年12月22日です。"
+          "ライセンス：MIT。ソースコードはGitHubで公開。",
+          "バージョン9.4.3、2026年12月31日公開。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはNetronを実機で試していません。本レビューはプロジェクトのリポジトリ、文書、Issueに基づきます。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Netronを入手する",
         "content": [
-          "**Netronはブラウザで開くか、macOS・Windows・Linuxにインストールするか、pipで入れて使えます。** READMEにはmacOSの.dmgまたはHomebrew cask、Linuxの.debと.rpm、Windowsの.exeまたはwinget、pip install netronが記載されており、9.4.1リリースにはWindows・macOS・Linux用のファイルがあります。"
+          "**Netronはブラウザで開くか、macOS・Windows・Linuxにインストールするか、pipで入れて使えます。** READMEにはmacOSの.dmgまたはHomebrew cask、Linuxの.debと.rpm、Windowsの.exeまたはwinget、pip install netronが記載されており、9.4.3リリースにはWindows・macOS・Linux用のファイルがあります。"
         ],
         "columns": [
           "項目",
@@ -1456,7 +1672,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorumは2026年12月22日にREADMEとソースファイルを読みました。アカウントやAPIキーの記載はありません。"
+        "note": "PromptQuorumは2027年1月1日にREADMEとソースファイルを読みました。アカウントやAPIキーの記載はありません。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "セットアップ手順",
+        "numberedItems": [
+          "ブラウザで[netron.app](https://netron.app)を開くか、インストールします：`brew install --cask netron`（macOS）、`winget install -s winget netron`（Windows）、`.deb`か`.rpm`（Linux）、`pip install netron`（Python）。",
+          "モデルファイルを開くか、ウィンドウにドラッグします。",
+          "グラフのノードや接続をクリックしてプロパティを確認します。",
+          "Pythonでは `netron model.onnx` か `netron.start('model.onnx')` を実行すると、ローカルで配信して開きます。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1468,15 +1694,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "項目": "公開日",
-            "Netron": "2026年12月18日"
+            "Netron": "2026年12月31日"
           },
           {
             "項目": "mainの最終コミット",
-            "Netron": "2026年12月22日"
+            "Netron": "2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1539,23 +1765,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "アップデート",
             "プロジェクトの説明": "パッケージ版デスクトップは更新確認を呼び出す",
-            "制約": "ソースコードによる。通信は未検査"
+            "制約": "ソースコードによる"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**サンプルを試す。** [SqueezeNet（ONNX）をブラウザで開く](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx)。READMEに載っているリンクです。",
+          "**リンクで共有。** netron.appに `?url=` と公開モデルのアドレスを付けます。",
+          "**層を探す。** メニューのFindで名前からノードに移動します。",
+          "**画像を保存。** グラフをPNGかSVGに書き出します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**モデルを実行できると期待する。** Netronは構造を表示します。実行にはllama.cppやOllamaなどを使います。",
+          "**壊れたダウンロード。**「File format is not onnx.ModelProto」では、ファイル破損だったという[ユーザー報告](https://github.com/lutzroeder/netron/issues/549)があります。再ダウンロードしてください。",
+          "**外部データの不足。** 重みを別ファイルに持つONNXモデルは、そのファイルを `.onnx` と一緒に置きます。",
+          "**巨大なファイル。** 大きなモデルを開くとディスク読み込みが多いという[未解決のユーザー報告](https://github.com/lutzroeder/netron/issues/1596)があります。"
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**PromptQuorumはNetronのプライバシーポリシーを見つけられなかったため、ここでの記述はREADMEとソースコードに基づきます。** PromptQuorumは2026年12月22日にそれらを読みましたが、ネットワーク通信は検査しておらず、ファイルの扱いもテストしていません。"
+          "**PromptQuorumはNetronのプライバシーポリシーを見つけられなかったため、ここの記述は2027年1月1日に確認したREADMEとソースコードに基づきます。**"
         ],
         "items": [
-          "上記の日付時点で、リポジトリにも公式サイトにも、プライバシーポリシー、利用規約、運営者情報は見当たりませんでした。",
           "ソースコード（browser.js）によると、パッケージ版のブラウザ版は「This app uses cookies to report errors and anonymous usage information」という通知を表示し、ページビューとエラーのイベントをGoogle Analytics経由で送信します。",
           "ソースコードによると、同じコードは、この通知を表示するか決める前に、ipinfo.ioに問い合わせて訪問者の国を調べます。",
           "ソースコード（app.js）によると、パッケージ版デスクトップはelectron-updaterで更新確認を呼び出します。",
-          "READMEには、開いたファイルがどこで処理されるかの記載がなく、サンプルリンクはWebアドレスからブラウザ版にモデルを読み込みます。",
-          "リポジトリは個人のメンテナーのもので、会社の住所や国の記載はないため、運営元の国は表示していません。"
+          "ソースコードによると、選んだファイルはブラウザがFileReaderで読み込みます。READMEのサンプルリンクはWebアドレスからもモデルを読み込みます。"
         ]
       },
       "vsAlternatives": {
@@ -1603,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "NetronはGGUFに対応していますか？",
-            "a": "READMEは、GGUFをMLIR、JAX、RKNN、ncnn、MNN、PaddlePaddle、scikit-learnと並べて実験的対応の形式に挙げています。PromptQuorumはGGUFファイルをテストしていません。"
+            "a": "READMEでは、GGUFはMLIR、JAX、RKNN、ncnn、MNN、PaddlePaddle、scikit-learnと並ぶ実験的対応の形式です。"
           },
           {
             "q": "Netronはどうインストールしますか？",
@@ -1611,7 +1855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netronは利用データを送信しますか？",
-            "a": "ソースコードによると、パッケージ版のブラウザ版はCookieの通知を表示し、エラーと匿名の利用情報をGoogle Analytics経由で報告します。PromptQuorumはプライバシーポリシーを見つけられず、ネットワーク通信も検査していません。"
+            "a": "ソースコードによると、パッケージ版のブラウザ版はCookieの通知を表示し、エラーと匿名の利用情報をGoogle Analytics経由で報告します。"
           }
         ]
       },
@@ -1620,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Netronは、ONNX、PyTorch、Core MLなどのモデルファイルの中身を確認したい開発者やローカルAIの利用者に向いています。無料でMITライセンスであり、ブラウザ、デスクトップ、Pythonで使える点が利点です。",
-          "注意点：モデルを表示するだけであること、GGUF対応が実験的であること、プライバシーポリシーがないこと、ソースコードによればブラウザ版が匿名の利用状況を報告すること、運営元の国が記載されていないこと、PromptQuorumがアプリを検証していないことです。"
+          "なお、モデルは表示するだけで実行はせず、GGUF対応は実験的で、ソースコードによるとブラウザ版は匿名の利用情報を送信します。"
         ]
       },
       "sources": {
@@ -1630,7 +1874,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — READMEとライセンスファイル。",
           "[リリース](https://github.com/lutzroeder/netron/releases) — リリース履歴と配布ファイル。",
           "[公式サイト](https://netron.app) — 機能、対応環境、対応プロバイダー。",
-          "[ブラウザ版のソース](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookieの通知と利用状況の送信。"
+          "[ブラウザ版のソース](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookieの通知と利用状況の送信。",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -1642,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1650,11 +1896,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-zh.webp",
-    "title": "Netron 评测：适用于浏览器和桌面的免费神经网络模型查看器",
-    "seoTitle": "Netron 评测：支持 ONNX、GGUF 等的免费模型查看器，MIT",
-    "intro": "Netron 是免费开源的神经网络、深度学习和机器学习模型文件查看器。可在浏览器、桌面应用或 Python 中使用，只绘制模型结构图，不运行模型。本评测涵盖许可证、源代码对数据的说明以及它能读取的格式。",
-    "metaDescription": "Netron 是免费的 MIT 许可查看器，可查看 ONNX、TensorFlow Lite、PyTorch、Core ML 等模型文件，支持浏览器、桌面和 pip。GGUF 为实验性支持。已核对来源。",
-    "twitterDescription": "Netron 评测：免费开源的 ONNX、PyTorch、Core ML 等模型查看器，GGUF 为实验性支持。已核对来源，未做实际测试。",
+    "title": "Netron 评测：浏览器里免安装查看 ONNX",
+    "seoTitle": "Netron 评测：浏览器里免安装查看 ONNX",
+    "intro": "Netron 是免费开源的神经网络与机器学习模型文件查看器。本文介绍安装、用法、支持的格式、常见问题，以及源代码反映的数据处理方式。",
+    "metaDescription": "Netron 是免费的 MIT 许可查看器，可把 ONNX、PyTorch、Core ML 等模型画成结构图，浏览器版无需安装。本文介绍安装方法、常用操作、常见问题和相关替代工具。",
+    "twitterDescription": "Netron 是免费的 MIT 许可查看器，可把 ONNX、PyTorch、Core ML 等模型画成结构图，浏览器版无需安装。本文介绍安装方法、常用操作、常见问题和相关替代工具。",
     "audience": "想在使用前查看模型文件内部的人，例如检查 ONNX 或 GGUF 文件的开发者和本地 AI 用户，并且想在打开之前了解该应用会上报什么。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1669,14 +1915,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron 是免费开源（MIT）的神经网络、深度学习和机器学习模型文件查看器。** 它不运行模型：你在浏览器、macOS、Windows 或 Linux 桌面应用，或通过 Python 包打开模型文件，它就会绘制出结构图。本评测依据代码仓库、README 和源代码，并非实测。",
+    "leadAnswerBlock": "**用 Netron 无需安装任何软件就能查看模型文件内部：打开 [netron.app](https://netron.app)，选择 ONNX、PyTorch、Core ML 等模型，各层会画成结构图。** 它免费、采用 MIT 许可，另有桌面应用和 Python 包（[README](https://github.com/lutzroeder/netron)）。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Netron 会运行我的模型，或把文件发送到别处吗？",
-        "answer": "据 README，Netron 是查看器，只显示模型结构，不运行模型。README 没有说明打开的文件在哪里处理。据源代码，打包的浏览器版会显示一条通知，称使用 Cookie 来上报错误和匿名使用信息；PromptQuorum 没有检查网络流量，也没有测试文件处理方式。",
+        "question": "为什么用 Netron 查看模型？",
+        "answer": "它无需安装就能在浏览器里画出模型结构图，点击某一层即可查看属性。它只显示结构，不运行模型。据源代码，你选择的文件由浏览器用 FileReader 读取。",
         "bullets": [
-          "免费；MIT；未提及付费档。",
-          "版本 9.4.1，发布于 2026年12月18日；最近一次提交为 2026年12月22日。",
+          "浏览器版无需安装。",
+          "版本 9.4.3，发布于 2026年12月31日。",
           "格式：ONNX、TensorFlow Lite、PyTorch、Core ML、Keras、Safetensors 等；GGUF 为实验性支持。"
         ],
         "updatedDate": "2026-12-22"
@@ -1692,6 +1938,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "设置步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1702,6 +1952,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 与限制",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1744,18 +2002,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "许可证：MIT，源代码在 GitHub 上。",
+          "无需安装：netron.app 浏览器版即可画出模型结构图。",
           "格式：ONNX、TensorFlow Lite、PyTorch、torch.export、ExecuTorch、TorchScript、TensorFlow、Core ML、OpenVINO、Keras、Caffe、Darknet、Safetensors 和 NumPy；据 README，GGUF 为实验性支持。",
           "安装：浏览器版、macOS 的 .dmg 或 Homebrew、Linux 的 .deb 或 .rpm、Windows 的 .exe 或 winget，以及 pip install netron。",
-          "隐私：PromptQuorum 没有找到隐私政策；据源代码，打包的浏览器版会上报错误和匿名使用信息，并显示 Cookie 提示。",
-          "已读取的最新版本：9.4.1（2026年12月18日）；最近一次提交为 2026年12月22日。"
+          "许可证：MIT，源代码在 GitHub 上。",
+          "版本 9.4.3，发布于 2026年12月31日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Netron 进行实测。本评测依据该项目的代码仓库、文档和问题追踪。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取 Netron",
         "content": [
-          "**可在浏览器中打开 Netron，也可在 macOS、Windows 或 Linux 上安装，或用 pip 安装。** README 列出了 macOS 的 .dmg 或 Homebrew cask、Linux 的 .deb 和 .rpm、Windows 的 .exe 或 winget，以及 pip install netron；9.4.1 版本包含 Windows、macOS 和 Linux 的文件。"
+          "**可在浏览器中打开 Netron，也可在 macOS、Windows 或 Linux 上安装，或用 pip 安装。** README 列出了 macOS 的 .dmg 或 Homebrew cask、Linux 的 .deb 和 .rpm、Windows 的 .exe 或 winget，以及 pip install netron；9.4.3 版本包含 Windows、macOS 和 Linux 的文件。"
         ],
         "columns": [
           "项目",
@@ -1783,7 +2047,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorum 于 2026年12月22日 阅读了 README 和源文件。未提及账号或 API 密钥。"
+        "note": "PromptQuorum 于 2027年1月1日 阅读了 README 和源文件。未提及账号或 API 密钥。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "设置步骤",
+        "numberedItems": [
+          "在浏览器打开 [netron.app](https://netron.app)，或安装：`brew install --cask netron`（macOS）、`winget install -s winget netron`（Windows）、`.deb` 或 `.rpm`（Linux）、`pip install netron`（Python）。",
+          "打开模型文件，或把它拖进窗口。",
+          "点击图中的节点或连线查看属性。",
+          "在 Python 中运行 `netron model.onnx` 或 `netron.start('model.onnx')`，会在本地提供服务并打开。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1795,15 +2069,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "项目": "发布日期",
-            "Netron": "2026年12月18日"
+            "Netron": "2026年12月31日"
           },
           {
             "项目": "main 最近提交",
-            "Netron": "2026年12月22日"
+            "Netron": "2027年1月1日"
           },
           {
             "项目": "许可证",
@@ -1866,23 +2140,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "更新",
             "项目方说明": "打包的桌面版会调用更新检查",
-            "限制": "据源代码；未检查流量"
+            "限制": "据源代码"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**试一个示例。** [在浏览器打开 SqueezeNet（ONNX）](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx)，链接来自 README。",
+          "**用链接分享视图。** 在 netron.app 后加 `?url=` 和公开模型文件的地址。",
+          "**查找某一层。** 用菜单中的 Find 按名称跳到节点。",
+          "**保存图片。** 把结构图导出为 PNG 或 SVG。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**以为它能运行模型。** Netron 只显示结构；运行请用 llama.cpp 或 Ollama 等。",
+          "**下载文件损坏。** 遇到“File format is not onnx.ModelProto”，有用户[报告](https://github.com/lutzroeder/netron/issues/549)原因是文件损坏，请重新下载。",
+          "**缺少外部数据。** 有些 ONNX 模型把权重存在单独文件里，请与 `.onnx` 放在一起。",
+          "**超大文件。** 有一条尚未关闭的[用户反馈](https://github.com/lutzroeder/netron/issues/1596)称，打开大模型时磁盘读取量很大。"
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**PromptQuorum 没有找到 Netron 的隐私政策，因此这里的说明来自 README 和源代码。** PromptQuorum 于 2026年12月22日 阅读了它们，没有检查网络流量，也没有测试文件的处理方式。"
+          "**PromptQuorum 未找到 Netron 的隐私政策，以下内容依据 2027年1月1日阅读的 README 和源代码。**"
         ],
         "items": [
-          "截至上述日期，代码仓库和官网都没有隐私政策、条款或公司信息。",
           "据源代码（browser.js），打包的浏览器版会显示“This app uses cookies to report errors and anonymous usage information”的提示，并通过 Google Analytics 发送页面浏览和错误事件。",
           "据源代码，同一段代码在决定是否显示该提示之前，会请求 ipinfo.io 查询访问者所在国家。",
           "据源代码（app.js），打包的桌面版通过 electron-updater 调用更新检查。",
-          "README 没有说明你打开的文件在哪里处理，其示例链接通过网址把模型加载到浏览器版中。",
-          "代码仓库属于个人维护者；未提及公司地址或国家，因此不显示总部国家。"
+          "据源代码，你选择的文件由浏览器用 FileReader 读取；README 的示例链接也能通过网址加载模型。"
         ]
       },
       "vsAlternatives": {
@@ -1930,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netron 支持 GGUF 吗？",
-            "a": "README 把 GGUF 列在实验性支持的格式中，与 MLIR、JAX、RKNN、ncnn、MNN、PaddlePaddle 和 scikit-learn 并列。PromptQuorum 没有测试 GGUF 文件。"
+            "a": "README 将 GGUF 列为实验性格式，与 MLIR、JAX、RKNN、ncnn、MNN、PaddlePaddle 和 scikit-learn 并列。"
           },
           {
             "q": "如何安装 Netron？",
@@ -1938,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netron 会发送使用数据吗？",
-            "a": "据源代码，打包的浏览器版会显示 Cookie 提示，并通过 Google Analytics 上报错误和匿名使用信息。PromptQuorum 没有找到隐私政策，也没有检查网络流量。"
+            "a": "据源代码，打包的浏览器版会显示 Cookie 提示，并通过 Google Analytics 上报错误和匿名使用信息。"
           }
         ]
       },
@@ -1947,7 +2239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Netron 适合想查看 ONNX、PyTorch、Core ML 等模型文件内部的开发者和本地 AI 用户，免费、采用 MIT 许可证，并可在浏览器、桌面和 Python 中使用。",
-          "保留意见：它只查看模型，GGUF 支持为实验性，没有隐私政策，据源代码浏览器版会上报匿名使用情况，未说明总部国家，PromptQuorum 也没有实测该应用。"
+          "请注意：它只查看模型、不运行模型，GGUF 支持为实验性，且据源代码浏览器版会上报匿名使用信息。"
         ]
       },
       "sources": {
@@ -1957,7 +2249,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README 与许可证文件。",
           "[发布版本](https://github.com/lutzroeder/netron/releases) — 发布历史与安装包。",
           "[官网](https://netron.app) — 功能、平台与服务商。",
-          "[浏览器版源码](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookie 提示与使用情况上报。"
+          "[浏览器版源码](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Cookie 提示与使用情况上报。",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -1969,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1977,11 +2271,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-pt.webp",
-    "title": "Análise do Netron: visualizador gratuito de modelos de redes neurais para navegador e desktop",
-    "seoTitle": "Análise do Netron: visualizador grátis de modelos ONNX, GGUF e mais, MIT",
-    "intro": "O Netron é um visualizador gratuito e de código aberto para arquivos de modelos de redes neurais, deep learning e machine learning. Ele funciona no navegador, como app de desktop ou a partir do Python, e desenha o grafo do modelo sem executá-lo. Esta análise cobre a licença, o que o código-fonte diz sobre dados e quais formatos ele lê.",
-    "metaDescription": "O Netron é um visualizador gratuito com licença MIT para arquivos ONNX, TensorFlow Lite, PyTorch, Core ML e outros, no navegador, no desktop ou via pip. O suporte a GGUF é experimental. Fontes verificadas.",
-    "twitterDescription": "Análise do Netron: visualizador gratuito e de código aberto para ONNX, PyTorch, Core ML e mais, com suporte experimental a GGUF. Fontes verificadas, não testado na prática.",
+    "title": "Netron Review: ver modelos ONNX grátis no navegador",
+    "seoTitle": "Netron Review: ver modelos ONNX grátis no navegador",
+    "intro": "O Netron é um visualizador gratuito e de código aberto para arquivos de modelos de redes neurais e machine learning. Aqui estão instalação, uso, formatos, problemas comuns e o que o código diz sobre dados.",
+    "metaDescription": "Netron: visualizador MIT gratuito que desenha em grafo modelos ONNX, PyTorch e Core ML, no navegador e sem instalar nada. Instalação e dicas de uso.",
+    "twitterDescription": "Netron: visualizador MIT gratuito que desenha em grafo modelos ONNX, PyTorch e Core ML, no navegador e sem instalar nada. Instalação e dicas de uso.",
     "audience": "Pessoas que querem olhar dentro de um arquivo de modelo antes de usá-lo, como desenvolvedores e usuários de IA local que checam um arquivo ONNX ou GGUF, e que querem saber o que o app reporta antes de abri-lo.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1996,14 +2290,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Netron é um visualizador gratuito e de código aberto (MIT) para arquivos de modelos de redes neurais, deep learning e machine learning.** Ele não executa modelos: você abre um arquivo de modelo no navegador, no app de desktop para macOS, Windows ou Linux ou pelo pacote Python, e ele desenha o grafo. Esta análise se baseia no repositório, no README e no código-fonte, não em testes práticos.",
+    "leadAnswerBlock": "**O Netron mostra o interior de um arquivo de modelo sem instalar nada: abra [netron.app](https://netron.app), escolha um modelo ONNX, PyTorch, Core ML ou outro e ele desenha as camadas em grafo.** É gratuito, sob licença MIT, e também há apps de desktop e um pacote Python ([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Netron executa meu modelo ou envia meu arquivo para algum lugar?",
-        "answer": "Segundo o README, o Netron é um visualizador: mostra a estrutura de um modelo e não o executa. O README não diz onde um arquivo aberto é processado. Segundo o código-fonte, a versão empacotada para navegador exibe um aviso de que usa cookies para reportar erros e informações de uso anônimas; a PromptQuorum não inspecionou o tráfego de rede nem testou o tratamento de arquivos.",
+        "question": "Por que usar o Netron para inspecionar um modelo?",
+        "answer": "Ele desenha o grafo do modelo no navegador sem instalar nada, e um clique numa camada mostra suas propriedades. Mostra só a estrutura, sem executar o modelo. Segundo o código-fonte, o navegador lê o arquivo escolhido com FileReader.",
         "bullets": [
-          "Grátis; MIT; nenhum plano pago é mencionado.",
-          "Versão 9.4.1, publicada em 18 de dezembro de 2026; último commit em 22 de dezembro de 2026.",
+          "A versão no navegador não exige instalação.",
+          "Versão 9.4.3, publicada em 31 de dezembro de 2026.",
           "Formatos: ONNX, TensorFlow Lite, PyTorch, Core ML, Keras, Safetensors e mais; GGUF é experimental."
         ],
         "updatedDate": "2026-12-22"
@@ -2019,6 +2313,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Passos de configuração",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2029,6 +2327,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA e limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2071,18 +2377,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Licença: MIT, com o código-fonte no GitHub.",
+          "Sem instalar nada: a versão em netron.app desenha o grafo do modelo.",
           "Formatos: ONNX, TensorFlow Lite, PyTorch, torch.export, ExecuTorch, TorchScript, TensorFlow, Core ML, OpenVINO, Keras, Caffe, Darknet, Safetensors e NumPy; GGUF é experimental, segundo o README.",
           "Instalação: versão para navegador, .dmg do macOS ou Homebrew, .deb ou .rpm do Linux, .exe do Windows ou winget, e pip install netron.",
-          "Privacidade: a PromptQuorum não encontrou política de privacidade; segundo o código-fonte, a versão empacotada para navegador reporta erros e informações de uso anônimas e exibe um aviso de cookies.",
-          "Última versão lida: 9.4.1 (18 de dezembro de 2026); o último commit é de 22 de dezembro de 2026."
+          "Licença: MIT, com o código-fonte no GitHub.",
+          "Versão 9.4.3, publicada em 31 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Netron na prática. Esta análise se baseia no repositório, na documentação e nas issues do projeto."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Baixar o Netron",
         "content": [
-          "**Abra o Netron no navegador, ou instale-o no macOS, Windows ou Linux, ou com pip.** O README cita um .dmg do macOS ou cask do Homebrew, pacotes .deb e .rpm para Linux, um .exe do Windows ou winget, e pip install netron; a versão 9.4.1 traz os arquivos para Windows, macOS e Linux."
+          "**Abra o Netron no navegador, ou instale-o no macOS, Windows ou Linux, ou com pip.** O README cita um .dmg do macOS ou cask do Homebrew, pacotes .deb e .rpm para Linux, um .exe do Windows ou winget, e pip install netron; a versão 9.4.3 traz os arquivos para Windows, macOS e Linux."
         ],
         "columns": [
           "Item",
@@ -2110,7 +2422,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "A PromptQuorum leu o README e os arquivos de código em 22 de dezembro de 2026. Nenhuma conta nem chave de API é mencionada."
+        "note": "A PromptQuorum leu o README e os arquivos de código em 1º de janeiro de 2027. Nenhuma conta nem chave de API é mencionada."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Passos de configuração",
+        "numberedItems": [
+          "Abra [netron.app](https://netron.app) no navegador ou instale: `brew install --cask netron` (macOS), `winget install -s winget netron` (Windows), o arquivo `.deb` ou `.rpm` (Linux) ou `pip install netron` (Python).",
+          "Abra um arquivo de modelo ou arraste-o para a janela.",
+          "Clique em um nó ou conexão do grafo para ler as propriedades.",
+          "No Python, execute `netron model.onnx` ou `netron.start('model.onnx')`; o modelo é servido localmente e aberto."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2122,15 +2444,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "Atributo": "Publicada em",
-            "Netron": "18 de dezembro de 2026"
+            "Netron": "31 de dezembro de 2026"
           },
           {
             "Atributo": "Último commit na main",
-            "Netron": "22 de dezembro de 2026"
+            "Netron": "1º de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2193,23 +2515,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Atualizações",
             "Segundo o projeto": "Builds de desktop empacotados chamam uma checagem de atualização",
-            "Limite": "Segundo o código-fonte; tráfego não inspecionado"
+            "Limite": "Segundo o código-fonte"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Teste um exemplo.** [Abrir SqueezeNet (ONNX) no navegador](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx); o link vem do README.",
+          "**Compartilhar uma visão.** Acrescente a netron.app `?url=` e o endereço de um modelo público.",
+          "**Achar uma camada.** Use Find no menu para ir a um nó pelo nome.",
+          "**Guardar a imagem.** Exporte o grafo em PNG ou SVG."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar que ele execute o modelo.** O Netron mostra a estrutura; para executar, use um motor como llama.cpp ou Ollama.",
+          "**Download corrompido.** Em \"File format is not onnx.ModelProto\", um usuário [relatou](https://github.com/lutzroeder/netron/issues/549) arquivo corrompido; baixe de novo.",
+          "**Dados externos ausentes.** Alguns modelos ONNX guardam pesos à parte; mantenha esses arquivos junto do `.onnx`.",
+          "**Arquivos muito grandes.** Um [relato de usuário](https://github.com/lutzroeder/netron/issues/1596) em aberto descreve muita leitura de disco ao abrir modelos grandes."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A PromptQuorum não encontrou política de privacidade do Netron, então as afirmações aqui vêm do README e do código-fonte.** A PromptQuorum os leu em 22 de dezembro de 2026 e não inspecionou o tráfego de rede nem testou como os arquivos são tratados."
+          "**A PromptQuorum não encontrou política de privacidade do Netron; as informações vêm do README e do código-fonte, lidos em 1º de janeiro de 2027.**"
         ],
         "items": [
-          "Nem o repositório nem o site têm política de privacidade, termos ou aviso legal na data indicada.",
           "Segundo o código-fonte (browser.js), a versão empacotada para navegador exibe o aviso \"This app uses cookies to report errors and anonymous usage information\" e envia eventos de visualização de página e de erro pelo Google Analytics.",
           "O mesmo código consulta o ipinfo.io para descobrir o país do visitante antes de decidir se exibe esse aviso, segundo o código-fonte.",
           "Segundo o código-fonte (app.js), os builds de desktop empacotados chamam uma checagem de atualização pelo electron-updater.",
-          "O README não diz onde um arquivo aberto é processado, e seus links de exemplo carregam um modelo na versão para navegador a partir de um endereço web.",
-          "O repositório pertence a um mantenedor individual; nenhum endereço de empresa ou país é citado, então nenhum país de sede é exibido."
+          "Segundo o código-fonte, o navegador lê o arquivo escolhido com FileReader; os links de exemplo do README também carregam um modelo de um endereço web."
         ]
       },
       "vsAlternatives": {
@@ -2257,7 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Netron aceita GGUF?",
-            "a": "O README lista GGUF entre os formatos com suporte experimental, ao lado de MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle e scikit-learn. A PromptQuorum não testou arquivos GGUF."
+            "a": "O GGUF é um dos formatos experimentais do README, ao lado de MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle e scikit-learn."
           },
           {
             "q": "Como instalo o Netron?",
@@ -2265,7 +2605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Netron envia dados de uso?",
-            "a": "Segundo o código-fonte, a versão empacotada para navegador exibe um aviso de cookies e reporta erros e informações de uso anônimas pelo Google Analytics. A PromptQuorum não encontrou política de privacidade e não inspecionou o tráfego de rede."
+            "a": "Segundo o código-fonte, a versão web empacotada mostra um aviso de cookies e envia erros e informações de uso anônimas pelo Google Analytics."
           }
         ]
       },
@@ -2274,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Netron serve a desenvolvedores e usuários de IA local que querem olhar dentro de um arquivo ONNX, PyTorch, Core ML ou outro modelo, e que valorizam que seja gratuito, com licença MIT e disponível no navegador, no desktop e no Python.",
-          "As ressalvas: ele só exibe modelos, o suporte a GGUF é experimental, não há política de privacidade, a versão para navegador reporta uso anônimo segundo seu código-fonte, nenhum país de sede é informado e a PromptQuorum não testou o app."
+          "Lembre que ele visualiza modelos e não os executa, que o suporte a GGUF é experimental e que a versão web envia dados de uso anônimos segundo o código."
         ]
       },
       "sources": {
@@ -2284,7 +2624,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README e arquivos de licença.",
           "[Versões](https://github.com/lutzroeder/netron/releases) — Histórico de versões e arquivos.",
           "[Site](https://netron.app) — Recursos, plataformas e provedores.",
-          "[Código do navegador](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Aviso de cookies e relatórios de uso."
+          "[Código do navegador](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — Aviso de cookies e relatórios de uso.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -2296,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2304,11 +2646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-ar.webp",
-    "title": "مراجعة Netron: عارض مجاني لنماذج الشبكات العصبية في المتصفح وعلى سطح المكتب",
-    "seoTitle": "مراجعة Netron: عارض نماذج مجاني لملفات ONNX وGGUF وغيرها، MIT",
-    "intro": "Netron عارض مجاني ومفتوح المصدر لملفات نماذج الشبكات العصبية والتعلم العميق وتعلّم الآلة. يعمل في المتصفح أو كتطبيق لسطح المكتب أو من Python، ويرسم مخطط النموذج دون تشغيله. تغطي هذه المراجعة الترخيص وما يقوله الكود المصدري عن البيانات والصيغ التي يقرأها.",
-    "metaDescription": "Netron عارض مجاني بترخيص MIT لملفات ONNX وTensorFlow Lite وPyTorch وCore ML وغيرها، في المتصفح أو على سطح المكتب أو عبر pip. دعم GGUF تجريبي. تم التحقق من المصادر.",
-    "twitterDescription": "مراجعة Netron: عارض مجاني ومفتوح المصدر لملفات ONNX وPyTorch وCore ML وغيرها مع دعم تجريبي لـ GGUF. تم التحقق من المصادر دون اختبار عملي.",
+    "title": "مراجعة Netron: عارض نماذج ONNX مجاني في المتصفح",
+    "seoTitle": "مراجعة Netron: عارض نماذج ONNX مجاني في المتصفح",
+    "intro": "Netron عارض مجاني ومفتوح المصدر لملفات نماذج الشبكات العصبية وتعلّم الآلة. تتناول المراجعة الإعداد والاستخدام والصيغ والمشكلات الشائعة وما يقوله الكود المصدري عن البيانات.",
+    "metaDescription": "Netron عارض مجاني برخصة MIT يرسم نماذج ONNX وPyTorch وCore ML كمخطط، في المتصفح دون تثبيت. مع خطوات الإعداد وأمثلة الاستخدام والأخطاء الشائعة.",
+    "twitterDescription": "Netron عارض مجاني برخصة MIT يرسم نماذج ONNX وPyTorch وCore ML كمخطط، في المتصفح دون تثبيت. مع خطوات الإعداد وأمثلة الاستخدام والأخطاء الشائعة.",
     "audience": "من يريدون النظر داخل ملف نموذج قبل استخدامه، مثل المطورين ومستخدمي الذكاء الاصطناعي المحلي الذين يفحصون ملف ONNX أو GGUF، ويريدون معرفة ما يرسله التطبيق قبل فتحه.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2323,14 +2665,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron عارض مجاني ومفتوح المصدر (MIT) لملفات نماذج الشبكات العصبية والتعلم العميق وتعلّم الآلة.** لا يشغّل النماذج: تفتح ملف نموذج في المتصفح أو في تطبيق سطح المكتب لأنظمة macOS أو Windows أو Linux أو عبر حزمة Python، فيرسم المخطط. تستند هذه المراجعة إلى المستودع وREADME والكود المصدري، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يتيح Netron رؤية ما داخل ملف النموذج دون تثبيت أي شيء: افتح [netron.app](https://netron.app) واختر نموذج ONNX أو PyTorch أو Core ML أو غيرها، فتُرسم الطبقات كمخطط.** وهو مجاني برخصة MIT، ومتاح أيضًا كتطبيق لسطح المكتب وحزمة Python ([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يشغّل Netron نموذجي أو يرسل ملفي إلى مكان ما؟",
-        "answer": "وفق README، Netron عارض: يعرض بنية النموذج ولا يشغّله. ولا يذكر README أين تُعالَج الملفات المفتوحة. وبحسب الكود المصدري، تعرض نسخة المتصفح المعبّأة إشعارًا بأنها تستخدم ملفات تعريف الارتباط للإبلاغ عن الأخطاء ومعلومات الاستخدام المجهولة؛ ولم تفحص PromptQuorum حركة الشبكة ولم تختبر معالجة الملفات.",
+        "question": "لماذا تستخدم Netron لفحص نموذج؟",
+        "answer": "يرسم مخطط النموذج في المتصفح دون تثبيت، وبالنقر على طبقة ترى خصائصها. يعرض البنية فقط ولا يشغّل النموذج. وبحسب الكود المصدري، يقرأ المتصفح الملف الذي تختاره عبر FileReader.",
         "bullets": [
-          "مجاني؛ MIT؛ لا تُذكر خطة مدفوعة.",
-          "الإصدار 9.4.1، نُشر في 18 ديسمبر 2026؛ آخر التزام في 22 ديسمبر 2026.",
+          "نسخة المتصفح لا تحتاج إلى تثبيت.",
+          "الإصدار 9.4.3، نُشر في 31 ديسمبر 2026.",
           "الصيغ: ONNX وTensorFlow Lite وPyTorch وCore ML وKeras وSafetensors وغيرها؛ وGGUF تجريبي."
         ],
         "updatedDate": "2026-12-22"
@@ -2346,6 +2688,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "خطوات الإعداد",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2356,6 +2702,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الذكاء الاصطناعي والحدود",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2398,18 +2752,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الترخيص: MIT، والشيفرة المصدرية على GitHub.",
+          "دون تثبيت: نسخة المتصفح على netron.app ترسم مخطط النموذج.",
           "الصيغ: ONNX وTensorFlow Lite وPyTorch وtorch.export وExecuTorch وTorchScript وTensorFlow وCore ML وOpenVINO وKeras وCaffe وDarknet وSafetensors وNumPy؛ وGGUF تجريبي وفق README.",
           "التثبيت: نسخة المتصفح، وملف dmg لنظام macOS أو Homebrew، وحزم deb وrpm لنظام Linux، وملف exe لنظام Windows أو winget، وpip install netron.",
-          "الخصوصية: لم تجد PromptQuorum سياسة خصوصية؛ وبحسب الكود المصدري تُبلغ نسخة المتصفح المعبّأة عن الأخطاء ومعلومات الاستخدام المجهولة وتعرض إشعار ملفات تعريف الارتباط.",
-          "آخر إصدار مقروء: 9.4.1 (18 ديسمبر 2026)؛ وآخر التزام في 22 ديسمبر 2026."
+          "الترخيص: MIT، والشيفرة المصدرية على GitHub.",
+          "الإصدار 9.4.3، نُشر في 31 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum أداة Netron عمليًا. تستند هذه المراجعة إلى مستودع المشروع ووثائقه ومتتبّع المشكلات."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على Netron",
         "content": [
-          "**افتح Netron في المتصفح، أو ثبّته على macOS أو Windows أو Linux، أو عبر pip.** يذكر README ملف dmg لنظام macOS أو Homebrew cask، وحزم deb وrpm لنظام Linux، وملف exe لنظام Windows أو winget، وpip install netron؛ ويضم إصدار 9.4.1 ملفات Windows وmacOS وLinux."
+          "**افتح Netron في المتصفح، أو ثبّته على macOS أو Windows أو Linux، أو عبر pip.** يذكر README ملف dmg لنظام macOS أو Homebrew cask، وحزم deb وrpm لنظام Linux، وملف exe لنظام Windows أو winget، وpip install netron؛ ويضم إصدار 9.4.3 ملفات Windows وmacOS وLinux."
         ],
         "columns": [
           "البند",
@@ -2437,7 +2797,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "قرأت PromptQuorum ملف README والملفات المصدرية في 22 ديسمبر 2026. لا يُذكر حساب ولا مفتاح API."
+        "note": "قرأت PromptQuorum ملف README والملفات المصدرية في 1 يناير 2027. لا يُذكر حساب ولا مفتاح API."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات الإعداد",
+        "numberedItems": [
+          "افتح [netron.app](https://netron.app) في المتصفح أو ثبّت: `brew install --cask netron` (على macOS) أو `winget install -s winget netron` (على Windows) أو ملف `.deb` أو `.rpm` (على Linux) أو `pip install netron` (لـ Python).",
+          "افتح ملف نموذج أو اسحبه إلى النافذة.",
+          "انقر على عقدة أو وصلة في المخطط لقراءة خصائصها.",
+          "من Python نفّذ `netron model.onnx` أو `netron.start('model.onnx')`، فيُقدَّم النموذج محليًا ويُفتح."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2449,15 +2819,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "البند": "تاريخ النشر",
-            "Netron": "18 ديسمبر 2026"
+            "Netron": "31 ديسمبر 2026"
           },
           {
             "البند": "آخر التزام على main",
-            "Netron": "22 ديسمبر 2026"
+            "Netron": "1 يناير 2027"
           },
           {
             "البند": "الترخيص",
@@ -2520,23 +2890,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "التحديثات",
             "ما يذكره المشروع": "تستدعي نسخ سطح المكتب المعبّأة فحص التحديثات",
-            "الحد": "وفق الكود المصدري؛ لم تُفحص حركة الشبكة"
+            "الحد": "وفق الكود المصدري"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**جرّب مثالًا.** [افتح SqueezeNet (ONNX) في المتصفح](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx)، والرابط من README.",
+          "**شارك العرض برابط.** أضف إلى netron.app المعامل `?url=` مع عنوان ملف نموذج عام.",
+          "**ابحث عن طبقة.** استخدم Find في القائمة للانتقال إلى عقدة باسمها.",
+          "**احفظ الصورة.** صدّر المخطط بصيغة PNG أو SVG."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**توقّع أن يشغّل النموذج.** يعرض Netron البنية فقط، وللتشغيل استخدم llama.cpp أو Ollama.",
+          "**تنزيل تالف.** عند ظهور «File format is not onnx.ModelProto» [أفاد](https://github.com/lutzroeder/netron/issues/549) أحد المستخدمين بأن الملف كان تالفًا، فأعد تنزيله.",
+          "**بيانات خارجية مفقودة.** تحفظ بعض نماذج ONNX الأوزان في ملفات منفصلة، فأبقها مع ملف `.onnx`.",
+          "**ملفات ضخمة.** يصف [بلاغ مستخدم](https://github.com/lutzroeder/netron/issues/1596) مفتوح قراءة كثيفة من القرص عند فتح نماذج كبيرة."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**لم تجد PromptQuorum سياسة خصوصية لـ Netron، لذلك تأتي العبارات هنا من README والكود المصدري.** قرأتها PromptQuorum في 22 ديسمبر 2026 ولم تفحص حركة الشبكة ولم تختبر كيفية معالجة الملفات."
+          "**لم تجد PromptQuorum سياسة خصوصية لـ Netron، لذا تستند المعلومات إلى README والكود المصدري كما قُرئا في 1 يناير 2027.**"
         ],
         "items": [
-          "لا توجد في المستودع ولا على الموقع سياسة خصوصية أو شروط أو بيانات قانونية حتى التاريخ المذكور.",
           "وفق الكود المصدري (browser.js)، تعرض نسخة المتصفح المعبّأة إشعار \"This app uses cookies to report errors and anonymous usage information\" وترسل أحداث مشاهدة الصفحة والأخطاء عبر Google Analytics.",
           "وفق الكود المصدري، يتصل الكود نفسه بـ ipinfo.io لمعرفة بلد الزائر قبل أن يقرر هل يعرض هذا الإشعار.",
           "وفق الكود المصدري (app.js)، تستدعي نسخ سطح المكتب المعبّأة فحص التحديثات عبر electron-updater.",
-          "لا يذكر README أين يُعالَج الملف الذي تفتحه، وتحمّل روابط الأمثلة فيه نموذجًا إلى نسخة المتصفح من عنوان ويب.",
-          "المستودع يعود لمطوّر فرد؛ ولا يُذكر عنوان شركة ولا دولة، لذلك لا تُعرض دولة المقر."
+          "بحسب الكود المصدري، يقرأ المتصفح الملف المختار عبر FileReader، كما تحمّل روابط الأمثلة في README نموذجًا من عنوان ويب."
         ]
       },
       "vsAlternatives": {
@@ -2584,7 +2972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يدعم Netron صيغة GGUF؟",
-            "a": "يضع README صيغة GGUF بين الصيغ ذات الدعم التجريبي، إلى جانب MLIR وJAX وRKNN وncnn وMNN وPaddlePaddle وscikit-learn. ولم تختبر PromptQuorum ملفات GGUF."
+            "a": "يُدرج README صيغة GGUF ضمن الصيغ التجريبية مع MLIR وJAX وRKNN وncnn وMNN وPaddlePaddle وscikit-learn."
           },
           {
             "q": "كيف أثبّت Netron؟",
@@ -2592,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يرسل Netron بيانات استخدام؟",
-            "a": "وفق الكود المصدري، تعرض نسخة المتصفح المعبّأة إشعار ملفات تعريف الارتباط وتُبلغ عن الأخطاء ومعلومات الاستخدام المجهولة عبر Google Analytics. ولم تجد PromptQuorum سياسة خصوصية ولم تفحص حركة الشبكة."
+            "a": "بحسب الكود المصدري، تعرض نسخة المتصفح المعبّأة إشعار ملفات تعريف الارتباط وتُبلغ عن الأخطاء ومعلومات الاستخدام المجهولة عبر Google Analytics."
           }
         ]
       },
@@ -2601,7 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Netron المطورين ومستخدمي الذكاء الاصطناعي المحلي الذين يريدون النظر داخل ملف ONNX أو PyTorch أو Core ML أو غيره، ويقدّرون أنه مجاني وبترخيص MIT ومتاح في المتصفح وعلى سطح المكتب ومن Python.",
-          "التحفظات: يكتفي بعرض النماذج، ودعم GGUF تجريبي، ولا توجد سياسة خصوصية، وتُبلغ نسخة المتصفح عن استخدام مجهول بحسب الكود المصدري، ولم تُذكر دولة المقر، ولم تختبر PromptQuorum التطبيق."
+          "تذكّر أنه يعرض النماذج ولا يشغّلها، وأن دعم GGUF تجريبي، وأن نسخة المتصفح تُبلغ عن استخدام مجهول بحسب الكود المصدري."
         ]
       },
       "sources": {
@@ -2611,7 +2999,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README وملفات الترخيص.",
           "[الإصدارات](https://github.com/lutzroeder/netron/releases) — سجل الإصدارات والملفات.",
           "[الموقع](https://netron.app) — الميزات والمنصات والمزودون.",
-          "[شيفرة المتصفح](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — إشعار ملفات تعريف الارتباط وإرسال بيانات الاستخدام."
+          "[شيفرة المتصفح](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — إشعار ملفات تعريف الارتباط وإرسال بيانات الاستخدام.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
@@ -2623,7 +3013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2631,11 +3021,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/netron-review-hero-ko.webp",
-    "title": "Netron 리뷰: 브라우저와 데스크톱에서 쓰는 무료 신경망 모델 뷰어",
-    "seoTitle": "Netron 리뷰: ONNX·GGUF 등을 보는 무료 모델 뷰어, MIT",
-    "intro": "Netron은 신경망, 딥러닝, 머신러닝 모델 파일을 보여 주는 무료 오픈소스 뷰어입니다. 브라우저, 데스크톱 앱, Python에서 쓸 수 있으며 모델을 실행하지 않고 모델 그래프를 그립니다. 이 리뷰는 라이선스, 소스 코드가 데이터에 대해 말하는 내용, 읽을 수 있는 형식을 다룹니다.",
-    "metaDescription": "Netron은 ONNX, TensorFlow Lite, PyTorch, Core ML 등의 모델 파일을 보는 무료 MIT 뷰어로, 브라우저, 데스크톱, pip로 쓸 수 있고 GGUF는 실험적 지원입니다. 출처 확인 완료.",
-    "twitterDescription": "Netron 리뷰: ONNX, PyTorch, Core ML 등을 보는 무료 오픈소스 뷰어로 GGUF는 실험적 지원. 출처를 확인했으며 직접 테스트하지는 않았습니다.",
+    "title": "Netron 리뷰: 설치 없이 ONNX 모델 열어 보기",
+    "seoTitle": "Netron 리뷰: 설치 없이 ONNX 모델 열어 보기",
+    "intro": "Netron은 신경망과 머신러닝 모델 파일을 보는 무료 오픈소스 뷰어입니다. 설치, 사용법, 지원 형식, 흔한 문제, 소스 코드로 본 데이터 처리를 다룹니다.",
+    "metaDescription": "Netron은 ONNX, PyTorch, Core ML 모델을 그래프로 보여 주는 무료 MIT 뷰어입니다. 브라우저에서는 설치가 필요 없습니다. 설치와 사용법.",
+    "twitterDescription": "Netron은 ONNX, PyTorch, Core ML 모델을 그래프로 보여 주는 무료 MIT 뷰어입니다. 브라우저에서는 설치가 필요 없습니다. 설치와 사용법.",
     "audience": "모델 파일을 쓰기 전에 내부를 들여다보고 싶은 사람(ONNX나 GGUF 파일을 확인하는 개발자와 로컬 AI 사용자 등)으로, 열기 전에 앱이 무엇을 보고하는지 알고 싶은 사람.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2650,14 +3040,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Netron은 신경망, 딥러닝, 머신러닝 모델 파일을 보여 주는 무료 오픈소스(MIT) 뷰어입니다.** 모델을 실행하지 않고, 브라우저, macOS·Windows·Linux 데스크톱 앱, 또는 Python 패키지로 모델 파일을 열면 그래프를 그립니다. 이 리뷰는 저장소, README, 소스 코드를 바탕으로 하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Netron은 아무것도 설치하지 않고 모델 파일 내부를 보여 줍니다. [netron.app](https://netron.app)을 열고 ONNX, PyTorch, Core ML 등의 모델을 고르면 레이어가 그래프로 그려집니다.** 무료 MIT 라이선스이며 데스크톱 앱과 Python 패키지도 있습니다([README](https://github.com/lutzroeder/netron)).",
     "quickAnswerTop": {
       "ko": {
-        "question": "Netron은 내 모델을 실행하거나 파일을 어딘가로 보내나요?",
-        "answer": "README에 따르면 Netron은 뷰어로, 모델의 구조를 보여 줄 뿐 실행하지 않습니다. README에는 열린 파일이 어디서 처리되는지 나와 있지 않습니다. 소스 코드에 따르면 패키지된 브라우저 버전은 오류와 익명 사용 정보를 보고하기 위해 쿠키를 쓴다는 안내를 표시합니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았고 파일 처리 방식도 테스트하지 않았습니다.",
+        "question": "모델 확인에 Netron을 쓰는 이유는?",
+        "answer": "설치 없이 브라우저에 모델 그래프를 그리며, 레이어를 클릭하면 속성을 볼 수 있습니다. 구조만 보여 주고 모델은 실행하지 않습니다. 소스 코드에 따르면 선택한 파일은 브라우저가 FileReader로 읽습니다.",
         "bullets": [
-          "무료, MIT. 유료 요금제는 언급되지 않습니다.",
-          "버전 9.4.1, 2026년 12월 18일 공개. 마지막 커밋은 2026년 12월 22일.",
+          "브라우저 버전은 설치가 필요 없습니다.",
+          "버전 9.4.3, 2026년 12월 31일 공개.",
           "형식: ONNX, TensorFlow Lite, PyTorch, Core ML, Keras, Safetensors 등. GGUF는 실험적 지원."
         ],
         "updatedDate": "2026-12-22"
@@ -2673,6 +3063,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "설정 단계",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2683,6 +3077,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI와 한계",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2725,18 +3127,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "라이선스: MIT. 소스 코드는 GitHub에 공개.",
+          "설치 불필요: netron.app의 브라우저 버전이 모델 그래프를 그립니다.",
           "형식: ONNX, TensorFlow Lite, PyTorch, torch.export, ExecuTorch, TorchScript, TensorFlow, Core ML, OpenVINO, Keras, Caffe, Darknet, Safetensors, NumPy. README에 따르면 GGUF는 실험적 지원.",
           "설치: 브라우저 버전, macOS용 .dmg 또는 Homebrew, Linux용 .deb 또는 .rpm, Windows용 .exe 또는 winget, pip install netron.",
-          "개인정보: PromptQuorum은 개인정보 처리방침을 찾지 못했습니다. 소스 코드에 따르면 패키지된 브라우저 버전은 오류와 익명 사용 정보를 보고하고 쿠키 안내를 표시합니다.",
-          "확인한 최신 릴리스: 9.4.1(2026년 12월 18일). 마지막 커밋은 2026년 12월 22일입니다."
+          "라이선스: MIT. 소스 코드는 GitHub에 공개.",
+          "버전 9.4.3, 2026년 12월 31일 공개."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Netron을 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 이슈 목록을 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Netron 받기",
         "content": [
-          "**Netron은 브라우저에서 열거나, macOS·Windows·Linux에 설치하거나, pip로 설치해 쓸 수 있습니다.** README에는 macOS용 .dmg 또는 Homebrew cask, Linux용 .deb와 .rpm, Windows용 .exe 또는 winget, pip install netron이 나와 있고, 9.4.1 릴리스에는 Windows·macOS·Linux용 파일이 있습니다."
+          "**Netron은 브라우저에서 열거나, macOS·Windows·Linux에 설치하거나, pip로 설치해 쓸 수 있습니다.** README에는 macOS용 .dmg 또는 Homebrew cask, Linux용 .deb와 .rpm, Windows용 .exe 또는 winget, pip install netron이 나와 있고, 9.4.3 릴리스에는 Windows·macOS·Linux용 파일이 있습니다."
         ],
         "columns": [
           "항목",
@@ -2764,7 +3172,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[browser.js](https://github.com/lutzroeder/netron/blob/main/source/browser.js)"
           }
         ],
-        "note": "PromptQuorum은 2026년 12월 22일에 README와 소스 파일을 읽었습니다. 계정이나 API 키는 언급되지 않습니다."
+        "note": "PromptQuorum은 2027년 1월 1일에 README와 소스 파일을 읽었습니다. 계정이나 API 키는 언급되지 않습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "설정 단계",
+        "numberedItems": [
+          "브라우저에서 [netron.app](https://netron.app)을 열거나 설치합니다: `brew install --cask netron`(macOS), `winget install -s winget netron`(Windows), `.deb` 또는 `.rpm`(Linux), `pip install netron`(Python).",
+          "모델 파일을 열거나 창에 끌어다 놓습니다.",
+          "그래프의 노드나 연결선을 클릭해 속성을 확인합니다.",
+          "Python에서는 `netron model.onnx` 또는 `netron.start('model.onnx')`를 실행하면 로컬에서 제공해 열어 줍니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2776,15 +3194,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Netron": "9.4.1"
+            "Netron": "9.4.3"
           },
           {
             "항목": "공개일",
-            "Netron": "2026년 12월 18일"
+            "Netron": "2026년 12월 31일"
           },
           {
             "항목": "main 마지막 커밋",
-            "Netron": "2026년 12월 22일"
+            "Netron": "2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2847,29 +3265,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "업데이트",
             "프로젝트 설명": "패키지된 데스크톱 빌드가 업데이트 확인을 호출",
-            "한계": "소스 코드 기준, 트래픽 미검사"
+            "한계": "소스 코드 기준"
           }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**예제 열어 보기.** [브라우저에서 SqueezeNet(ONNX) 열기](https://netron.app?url=https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.0-3.onnx). README에 있는 링크입니다.",
+          "**링크로 공유.** netron.app 뒤에 `?url=`과 공개 모델 파일 주소를 붙입니다.",
+          "**레이어 찾기.** 메뉴의 Find로 이름을 검색해 노드로 이동합니다.",
+          "**이미지 저장.** 그래프를 PNG나 SVG로 내보냅니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**모델을 실행해 줄 것으로 기대.** Netron은 구조를 보여 줍니다. 실행은 llama.cpp나 Ollama를 쓰십시오.",
+          "**손상된 다운로드.** \"File format is not onnx.ModelProto\" 오류는 파일 손상이었다는 [사용자 보고](https://github.com/lutzroeder/netron/issues/549)가 있습니다. 다시 내려받으십시오.",
+          "**외부 데이터 누락.** 일부 ONNX 모델은 가중치를 별도 파일에 저장하므로 `.onnx`와 함께 두십시오.",
+          "**매우 큰 파일.** 대형 모델을 열 때 디스크 읽기가 많다는 [미해결 사용자 보고](https://github.com/lutzroeder/netron/issues/1596)가 있습니다."
         ]
       },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**PromptQuorum은 Netron의 개인정보 처리방침을 찾지 못했으므로, 여기의 설명은 README와 소스 코드에서 나온 것입니다.** PromptQuorum은 2026년 12월 22일에 이를 읽었으며 네트워크 트래픽은 검사하지 않았고 파일 처리 방식도 테스트하지 않았습니다."
+          "**PromptQuorum은 Netron의 개인정보 처리방침을 찾지 못했으며, 아래 내용은 2027년 1월 1일에 확인한 README와 소스 코드에 근거합니다.**"
         ],
         "items": [
-          "위 날짜 기준으로 저장소와 웹사이트 어디에도 개인정보 처리방침, 약관, 운영자 정보가 없었습니다.",
           "소스 코드(browser.js)에 따르면 패키지된 브라우저 버전은 \"This app uses cookies to report errors and anonymous usage information\" 안내를 표시하고 페이지 조회와 오류 이벤트를 Google Analytics로 전송합니다.",
           "소스 코드에 따르면 같은 코드는 이 안내를 표시할지 정하기 전에 ipinfo.io에 접속해 방문자의 국가를 조회합니다.",
           "소스 코드(app.js)에 따르면 패키지된 데스크톱 빌드는 electron-updater로 업데이트 확인을 호출합니다.",
-          "README에는 열린 파일이 어디서 처리되는지 나와 있지 않으며, 샘플 링크는 웹 주소에서 브라우저 버전으로 모델을 불러옵니다.",
-          "저장소는 개인 유지관리자의 것이며 회사 주소나 국가가 명시되어 있지 않아 본사 국가를 표시하지 않았습니다."
+          "소스 코드에 따르면 선택한 파일은 브라우저가 FileReader로 읽으며, README의 샘플 링크는 웹 주소에서도 모델을 불러옵니다."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
         "itemHeadings": true,
-        "title": "Netron와 대안 비교",
+        "title": "Netron과 대안 비교",
         "content": [
           "Netron은 모델 파일을 보여 주는 도구이고, 아래는 모델을 실행하는 도구입니다. 디렉터리에도 있습니다."
         ],
@@ -2911,7 +3347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netron은 GGUF를 지원하나요?",
-            "a": "README는 GGUF를 MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle, scikit-learn과 함께 실험적 지원 형식으로 나열합니다. PromptQuorum은 GGUF 파일을 테스트하지 않았습니다."
+            "a": "README는 GGUF를 MLIR, JAX, RKNN, ncnn, MNN, PaddlePaddle, scikit-learn과 함께 실험적 형식으로 분류합니다."
           },
           {
             "q": "Netron은 어떻게 설치하나요?",
@@ -2919,7 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Netron은 사용 데이터를 보내나요?",
-            "a": "소스 코드에 따르면 패키지된 브라우저 버전은 쿠키 안내를 표시하고 오류와 익명 사용 정보를 Google Analytics로 보고합니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고 네트워크 트래픽도 검사하지 않았습니다."
+            "a": "소스 코드에 따르면 패키지된 브라우저 버전은 쿠키 안내를 표시하고 오류와 익명 사용 정보를 Google Analytics로 보고합니다."
           }
         ]
       },
@@ -2928,7 +3364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Netron은 ONNX, PyTorch, Core ML 등 모델 파일의 내부를 보고 싶은 개발자와 로컬 AI 사용자에게 맞으며, 무료이고 MIT 라이선스이며 브라우저, 데스크톱, Python에서 쓸 수 있다는 점이 장점입니다.",
-          "유의할 점: 모델을 보여 주기만 하고, GGUF 지원은 실험적이며, 개인정보 처리방침이 없고, 소스 코드에 따르면 브라우저 버전이 익명 사용 정보를 보고하며, 본사 국가가 명시되어 있지 않고, PromptQuorum이 앱을 테스트하지 않았습니다."
+          "모델을 보여 줄 뿐 실행하지 않고, GGUF 지원은 실험적이며, 소스 코드에 따르면 브라우저 버전은 익명 사용 정보를 보고한다는 점을 기억하십시오."
         ]
       },
       "sources": {
@@ -2938,7 +3374,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/lutzroeder/netron) — README와 라이선스 파일.",
           "[릴리스](https://github.com/lutzroeder/netron/releases) — 릴리스 기록과 배포 파일.",
           "[웹사이트](https://netron.app) — 기능, 플랫폼, 제공업체.",
-          "[브라우저 소스](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — 쿠키 안내와 사용 정보 전송."
+          "[브라우저 소스](https://github.com/lutzroeder/netron/blob/main/source/browser.js) — 쿠키 안내와 사용 정보 전송.",
+          "[Issue 549](https://github.com/lutzroeder/netron/issues/549)",
+          "[Issue 1596](https://github.com/lutzroeder/netron/issues/1596)"
         ]
       },
       "relatedReading": {
