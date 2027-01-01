@@ -329,13 +329,11 @@
       "reason": "All dollar amounts are vendor-billed USD plan prices from GrowthX Group, LLC (Ghosty Notes free plan $0, Pro $5 a month or $54 a year, stated in US dollars on the maker's pricing page); no hardware or retail prices.",
       "date": "2026-12-29"
     },
-<<<<<<< HEAD
     "src/lib/power-local-llm/articles/caretaky-review.ts": {
       "reason": "All amounts are vendor-billed Caretaky plan prices from the maker's own pages: USD $4.99, $29.99 and $69.99, with the maker's published euro prices shown in de, fr and es; no hardware or retail prices."
-=======
+    },
     "src/lib/power-local-llm/articles/dognugget-review.ts": {
       "reason": "The only price is the DogNugget office pack, billed by the vendor in US dollars ($199 once)."
->>>>>>> origin/main
     },
     "src/lib/power-local-llm/articles/timesheetme-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices stated in US dollars on the makers' own pricing pages: TimesheetMe Free $0 and Pro $9.95 a month, plus the alternatives table's Dayflow Pro $20 a month and ReMynd paid plans from $12 a month; no hardware or retail prices.",

@@ -1167,11 +1167,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'vocatim': 'vocatim',
   'ygor': 'ygor',
   'timesheetme': 'timesheetme',
-<<<<<<< HEAD
   'caretaky': 'caretaky',
-=======
   'dognugget': 'dognugget',
->>>>>>> origin/main
   'cedesk': 'cedesk',
 }
 

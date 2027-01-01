@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 920,
+    "totalCount": 921,
     "capped": true
   },
   "llama.cpp": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 442,
+    "totalCount": 443,
     "capped": true
   },
   "Atomic Chat": {
@@ -50989,11 +50989,6 @@
       },
       {
         "cluster": "power-local-llm",
-<<<<<<< HEAD
-        "slug": "caretaky-review",
-        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
-        "url": "/power-local-llm/caretaky-review",
-=======
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -51002,10 +50997,17 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "caretaky-review",
+        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
+        "url": "/power-local-llm/caretaky-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dognugget-review",
         "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
         "url": "/power-local-llm/dognugget-review",
->>>>>>> origin/main
         "dateModified": "2027-01-01",
         "tier": "about"
       },
@@ -51056,31 +51058,9 @@
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crisp-video-review",
-        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
-        "url": "/power-local-llm/crisp-video-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
-<<<<<<< HEAD
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dicta-actnow-review",
-        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
-        "url": "/power-local-llm/dicta-actnow-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1073,
-=======
-      }
-    ],
-    "totalCount": 1074,
->>>>>>> origin/main
+    "totalCount": 1075,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55189,7 +55169,6 @@
     "totalCount": 2,
     "capped": false
   },
-<<<<<<< HEAD
   "Caretaky": {
     "articles": [
       {
@@ -55197,7 +55176,37 @@
         "slug": "caretaky-review",
         "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
         "url": "/power-local-llm/caretaky-review",
-=======
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-mac",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "url": "/power-local-llm/best-local-mcp-servers-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-windows",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
+        "url": "/power-local-llm/best-local-mcp-servers-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
+        "url": "/power-local-llm/best-local-mcp-servers",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
   "DogNugget": {
     "articles": [
       {
@@ -55205,51 +55214,31 @@
         "slug": "dognugget-review",
         "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
         "url": "/power-local-llm/dognugget-review",
->>>>>>> origin/main
         "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-<<<<<<< HEAD
-        "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
-        "url": "/power-local-llm/best-local-mcp-servers-for-mac",
-=======
         "slug": "best-local-chat-with-documents-apps-for-mac",
         "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
->>>>>>> origin/main
         "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-<<<<<<< HEAD
-        "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
-        "url": "/power-local-llm/best-local-mcp-servers-for-windows",
-=======
         "slug": "best-local-chat-with-documents-apps-for-windows",
         "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
->>>>>>> origin/main
         "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-<<<<<<< HEAD
-        "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
-        "url": "/power-local-llm/best-local-mcp-servers",
-        "dateModified": "2026-12-26",
-=======
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
->>>>>>> origin/main
         "tier": "about"
       }
     ],
