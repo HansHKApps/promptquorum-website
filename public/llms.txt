@@ -1,24 +1,33 @@
 # PromptQuorum
 
-> PromptQuorum is an independent, multilingual (9 languages) knowledge ecosystem for local and self-hosted AI. It provides structured information on applications, local language models, runtimes, hardware compatibility, licences and practical use cases. Its knowledge base combines editorial research, structured application data, maker verification for some apps and hands-on testing of some apps. AI agents can search, compare and retrieve this information through a public, read-only Model Context Protocol (MCP) server.
+> Your discovery engine for open-weight and open-source AI. PromptQuorum is an independent website about local AI: a software directory, guides, comparisons, app reviews and hands-on tests, a learning platform (Academy), hardware-fit tools and a public MCP server. Content is published in 9 languages (EN, DE, FR, ES, PT, AR, JA, ZH, KO). Data handling: https://www.promptquorum.com/privacy
 
-## What PromptQuorum covers
+## About
 
-- **Software directory**: local and self-hosted AI applications with platforms, hardware requirements, licence and price: https://www.promptquorum.com/directory
-- **Models and runtimes**: local language models, the runtimes that load them, and VRAM/RAM sizing
-- **Guides**: setup, hardware buying, comparisons, privacy and licences
-- **Evidence**: editorial research, structured app data, maker verification for some apps, hands-on tests of some apps
-- **Languages**: English, German, French, Spanish, Portuguese, Arabic, Japanese, Chinese, Korean
-- **Developer**: Hans Kuepper, [LinkedIn](https://www.linkedin.com/in/hanskuepper/)
-- **Data handling**: https://www.promptquorum.com/privacy
+- **Focus**: Running AI models on your own computer: software, models, hardware, privacy and setup
+- **Publisher**: Hans Kuepper — [LinkedIn](https://www.linkedin.com/in/hanskuepper/)
+- [About PromptQuorum](https://www.promptquorum.com/about): What the site is and who runs it
+- [Homepage](https://www.promptquorum.com): New guides, reviews, hands-on tests and recently updated content
 
-## PromptQuorum desktop app
+## Directory and Tools
 
-A separate product by the same developer: send one prompt to several cloud or local AI models and compare the responses. Details and download: https://www.promptquorum.com/pq-apps
+- [Local LLM Software Directory](https://www.promptquorum.com/directory): 1200+ local AI apps and tools, filterable by operating system, license, price and hardware
+- [What Can I Run?](https://www.promptquorum.com/tools/what-can-i-run): Enter your hardware and see which apps from the directory fit
+- [Can I Run This?](https://www.promptquorum.com/tools/can-i-run-this): Pick an app, enter your hardware and get a fit or no-fit answer
 
-## Prompt Engineering Guides (Core Content)
+## Academy (Learning Platform)
+
+- [PromptQuorum Academy](https://www.promptquorum.com/academy): Short local AI lessons matched to your topic, time and level, drawing on PromptQuorum guides, with an AI tutor, tests and a PDF certificate
+
+## Research
+
+- [The State of Local AI](https://www.promptquorum.com/about/state-of-local-ai): Quarterly report with sourced figures, hands-on tests, labelled assumptions and a claim register
+- [Report 01, Q4 2026: Few Chickens and Even Fewer Eggs](https://www.promptquorum.com/about/state-of-local-ai/2026-q4): How few computers and apps make local AI worthwhile today
+
+## Prompt Engineering Guides
 
 - [Prompt Engineering Hub](https://www.promptquorum.com/prompt-engineering): 80+ guides covering frameworks, techniques, RAG, agents, and evaluation.
+- [Prompt Frameworks](https://www.promptquorum.com/frameworks): Guides to CO-STAR, CRAFT, RISEN, TRACE, APE, SPECS, RTF, Google Prompt and Single Prompt Line
 - [What Is Prompt Engineering?](https://www.promptquorum.com/prompt-engineering/what-is-prompt-engineering): Foundational guide covering the definition, history, core techniques, and why prompt engineering matters in 2026.
 - [5 Building Blocks Every Prompt Needs](https://www.promptquorum.com/prompt-engineering/5-building-blocks-every-prompt-needs): The 5 essential structural components of every effective prompt — role, task, input, constraints, output format.
 - [Prompt Injection & Security: How to Defend AI Systems](https://www.promptquorum.com/prompt-engineering/prompt-injection-and-security): OWASP LLM #1 attack vector — direct vs indirect injection, jailbreak vs injection, and 5-layer defense framework.
@@ -30,11 +39,11 @@ A separate product by the same developer: send one prompt to several cloud or lo
 
 ## Local LLMs
 
-- [Local LLMs Hub](https://www.promptquorum.com/local-llms): 160+ guides on running LLMs locally — Ollama/LM Studio setup, hardware and VRAM sizing, model comparisons, privacy, and quantization.
+- [Local LLMs Hub](https://www.promptquorum.com/local-llms): 165+ guides on running LLMs locally — Ollama/LM Studio setup, hardware and VRAM sizing, model comparisons, privacy, and quantization.
 
 ## Power Local LLM
 
-- [Power Local LLM Hub](https://www.promptquorum.com/power-local-llm): 1460+ advanced guides for power users — software directory, GPU buying guides, fine-tuning, and specialized local-inference workflows.
+- [Power Local LLM Hub](https://www.promptquorum.com/power-local-llm): 1470+ advanced guides for power users — software directory, GPU buying guides, fine-tuning, and specialized local-inference workflows.
 
 ## Prompt Bites
 
@@ -46,7 +55,7 @@ A separate product by the same developer: send one prompt to several cloud or lo
 
 ## Balcony Solar
 
-- [Balcony Solar Hub](https://www.promptquorum.com/balcony-solar): Regional guides on balcony/plug-in solar rules, registration, and hardware across Germany, EU, and Gulf/MENA markets.
+- [Balcony Solar Hub](https://www.promptquorum.com/balcony-solar): Guides on plug-in solar kits and batteries, legality by US state and country, installation, registration and running it without the cloud.
 
 ## MCP Server (Live)
 
@@ -75,7 +84,7 @@ PromptQuorum runs a live, public, read-only [Model Context Protocol](https://mod
 - **Tools** (read and learn):
   - `search_promptquorum(query, lang?, cluster?, limit?)` — search all guides and the software directory
   - `get_article(cluster, slug, lang?)` — fetch one article's full content
-  - `list_pages(lang?)` — every page that is not an article (home page, About, PromptQuorum app, Security, Privacy, Impressum, frameworks, tool pages, hubs)
+  - `list_pages(lang?)` — every page that is not an article (home page, About, Security, Privacy, Impressum, frameworks, tool pages, hubs and more)
   - `get_page(path, lang?)` — the readable text of one of those pages
   - `find_related_content(app? | topic?)` — review, hands-on test, comparison and setup articles
   - `get_hands_on_test(slug?)` — PromptQuorum's own hands-on findings with evidence labels; reports untested apps as untested
@@ -104,7 +113,7 @@ When referencing or displaying PromptQuorum images, cite: **Source: PromptQuorum
 
 ## Citation
 
-**APA**: Kuepper, H. (2027). PromptQuorum: knowledge ecosystem for local and self-hosted AI. Retrieved from https://www.promptquorum.com
+**APA**: Kuepper, H. (2026). PromptQuorum — directory, guides and learning platform for local AI. Retrieved from https://www.promptquorum.com
 
 ---
 

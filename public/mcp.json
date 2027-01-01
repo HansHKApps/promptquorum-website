@@ -50,7 +50,7 @@
     {
       "uri": "https://www.promptquorum.com/llms.txt",
       "name": "llms.txt: summary for AI agents",
-      "description": "What PromptQuorum is, its content sections, and how to connect to the MCP server. Start here.",
+      "description": "Machine-readable website summary following the llmstxt.org spec. Preferred entry point for all AI crawlers. Contains: site description, software directory and tools, Academy, research, guide sections, MCP server, image licensing and APA citation.",
       "mimeType": "text/plain",
       "priority": "high"
     },
@@ -123,13 +123,6 @@
       "description": "Who publishes PromptQuorum.",
       "mimeType": "text/html",
       "priority": "medium"
-    },
-    {
-      "uri": "https://www.promptquorum.com/pq-apps",
-      "name": "PromptQuorum desktop app",
-      "description": "A separate desktop app by the same developer for sending one prompt to several AI models.",
-      "mimeType": "text/html",
-      "priority": "low"
     },
     {
       "uri": "https://www.promptquorum.com/sitemap.xml",
