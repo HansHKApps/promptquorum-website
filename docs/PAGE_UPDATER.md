@@ -271,7 +271,7 @@ Store it in the EN block of the article: `originalSource: '<URL of the original 
    - something our page has that theirs cannot: a neutral comparison across our directory.
 3. Sources: official docs and README, licence, release notes, issue tracker. A user report is labelled as a report.
 
-**Superlatives need a basis.** "The only" and "the best for X" are claims about competitors. Use them only when they are verifiable (a comparison table on our page, the directory's own data, or the maker's statement attributed to the maker). Otherwise scope them ("built for small local models, per its docs", "one of the few apps in our directory that ...") or state the feature without the superlative. An unsupported "the only" or "the best" is an R5 risk finding (German UWG) and does not ship.
+**Superlatives need a basis.** "Best X for Y" is allowed as an editorial pick when the page states the criteria (for example price, VRAM, software support). "The only" and measured claims such as "the fastest" are claims about competitors. Use them only when they are verifiable (a comparison table on our page, the directory's own data, or the maker's statement attributed to the maker). Otherwise scope them ("built for small local models, per its docs", "one of the few apps in our directory that ...") or state the feature without the superlative. An unsupported "the only", or a "the best" with no stated criteria, is an R5 risk finding (German UWG): state the criteria or source it before considering removal.
 
 **Limits, requirements, risks and drawbacks** (unsigned installer, missing platform, licence limits, data flows) are researched as before and written into the body ("Before you install" section, with source and date). They are never the nugget and never the title.
 
@@ -522,8 +522,18 @@ It is read-only, needs no GSC data, and covers all locale blocks in one run (`~/
 
 **Gate rule:**
 - `BLOCK` (any CRITICAL finding) → fix the flagged sentences in every affected locale, re-run, and only then write the report. A page with a CRITICAL finding does not ship.
-- `REVIEW` (HIGH findings, no CRITICAL) → fix what a hedge, source, or disclaimer can fix in this pass; list the rest verbatim under the `Risk gate` line of the Step 6 report so the operator can decide. Never drop them silently.
+- `REVIEW` (HIGH findings, no CRITICAL) → fix what a source can fix in this pass, then a disclaimer, then a hedge (answer-first rule below); list the rest verbatim under the `Risk gate` line of the Step 6 report so the operator can decide. Never drop them silently.
 - `PASS` → record the score line in the report.
+
+**Answer-first rule (owner rule 2026-12-30, HARD). A fix may remove or correct a false claim, never the page's answer.**
+
+1. The first sentence of the lead answers the title's question. Caveats go below it, not in front of it and not instead of it.
+2. Unsupported claim: first replace it with a sourced one (primary source, dated, or labelled "estimate"). Hedge or delete only when no source can be found. List every such case in the report: locale, old sentence, new sentence, why no source.
+3. A disclaimer goes in a note below the answer. It does not rewrite the answer sentence.
+4. Never turn an answering title, H2, lead or FAQ answer into a question, a negative or "it depends".
+5. Before the run is done, compare title, lead and headings before and after in every locale, and report each one that got weaker (`Answer check: no weakening` or the list).
+
+A `CRITICAL` finding is still fixed before shipping. If the only safe fix weakens the answer, choose the next sourced answer and say so in the report.
 
 **Why:** a refresh changes exactly the things that create liability — numbers, model names, recommendations, compliance framing — and Step 5 propagation is where a hedged EN sentence becomes an absolute DE/FR/JA one. The June 2026 legal review (`docs/german-legal-review.md`) found seven Abmahnung-grade sentences that all entered the site through refresh and translation passes. "Updated but not risk-checked" is the same failure class as Anti-Pattern #1.
 

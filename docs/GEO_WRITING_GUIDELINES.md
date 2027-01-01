@@ -472,6 +472,8 @@ Every claim must be specific and verifiable. **Delete words that add no informat
 
 **Rule of thumb:** If a competitor could use the same sentence without changing a word, delete it and rewrite.
 
+**"Best" is not a banned word (owner rule 2026-12-30).** "Best budget GPU" answers what the reader searched for. Use it as an editorial pick and state the criteria close to it. Do not replace a direct pick with a hedge.
+
 ---
 
 ### SECTION D: Hardware & Constraint Specificity (Rule 2a)
@@ -1189,8 +1191,10 @@ plus absolutes, fabricated citations, undisclosed commercial links, licence miss
 
 **Gate:**
 - `BLOCK` (any CRITICAL) → fix every flagged sentence in every locale, re-run until it clears. Do not commit.
-- `REVIEW` (HIGH, no CRITICAL) → fix what a hedge, source, or disclaimer can fix now; list the remainder verbatim in the commit message or PR so the operator can decide.
+- `REVIEW` (HIGH, no CRITICAL) → fix what a source, a disclaimer or, last, a hedge can fix now; list the remainder verbatim in the commit message or PR so the operator can decide.
 - `PASS` → note the score in the commit message (`risk-check: PASS 10/10`).
+
+**Answer-first rule (owner rule 2026-12-30, HARD):** the gate may remove or correct a false claim, never the page's answer. The first sentence answers the title's question and caveats go below. Replace an unsupported claim with a sourced one before hedging or deleting. Compare lead, title and headings before and after every check. Full text: `docs/PAGE_UPDATER.md` Step 5.7.
 
 **Why:** the June 2026 German legal review (`docs/german-legal-review.md`) found seven Abmahnung-grade sentences that all passed the GEO checklist above — GEO rules test for answer quality, not for liability. This rule closes that gap at the point where the sentence is written, which is the cheapest place to fix it.
 
