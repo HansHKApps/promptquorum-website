@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Does it invent skills?",
-            "a": "The tailoring prompts forbid it and code checks revert new numbers, but you remain responsible for every line you send."
+            "a": "According to the maker, the tailoring prompts forbid it and code checks revert new numbers, but you remain responsible for every line you send."
           },
           {
             "q": "Which file formats go in and out?",
@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Erfindet die App Fähigkeiten?",
-            "a": "Die Vorgaben verbieten es und Codeprüfungen machen neue Zahlen rückgängig, verantwortlich für jede Zeile bleiben aber Sie."
+            "a": "Laut Hersteller verbieten es die Vorgaben und Codeprüfungen machen neue Zahlen rückgängig, verantwortlich für jede Zeile bleiben aber Sie."
           },
           {
             "q": "Welche Dateiformate gehen hinein und heraus?",
@@ -889,7 +889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Invente-t-il des compétences ?",
-            "a": "Les consignes l’interdisent et le code annule les nouveaux chiffres, mais vous restez responsable de chaque ligne envoyée."
+            "a": "Selon l’auteur, les consignes l’interdisent et le code annule les nouveaux chiffres, mais vous restez responsable de chaque ligne envoyée."
           },
           {
             "q": "Quels formats en entrée et en sortie ?",
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Se inventa competencias?",
-            "a": "Las instrucciones lo prohíben y el código revierte cifras nuevas, pero tú respondes de cada línea que envías."
+            "a": "Según el desarrollador, las instrucciones lo prohíben y el código revierte cifras nuevas, pero tú respondes de cada línea que envías."
           },
           {
             "q": "¿Qué formatos entran y salen?",
@@ -1461,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Ele inventa habilidades?",
-            "a": "As instruções proíbem e o código desfaz números novos, mas a responsabilidade por cada linha enviada é sua."
+            "a": "Segundo o desenvolvedor, as instruções proíbem e o código desfaz números novos, mas a responsabilidade por cada linha enviada é sua."
           },
           {
             "q": "Que formatos entram e saem?",
@@ -1747,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ないスキルを書き加えますか？",
-            "a": "指示で禁止され、新しい数字はコードが戻しますが、送る内容の責任は本人にあります。"
+            "a": "開発元によれば、指示で禁止され、新しい数字はコードが戻しますが、送る内容の責任は本人にあります。"
           },
           {
             "q": "入出力の形式は？",
@@ -2033,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "会虚构技能吗？",
-            "a": "提示词禁止虚构，代码也会撤销新增数字，但投出的每一行仍由你负责。"
+            "a": "据开发者称，提示词禁止虚构，代码也会撤销新增数字，但投出的每一行仍由你负责。"
           },
           {
             "q": "支持哪些输入输出格式？",
@@ -2319,7 +2319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل يختلق مهارات؟",
-            "a": "التعليمات تمنع ذلك والشيفرة تلغي الأرقام الجديدة، لكنك تبقى مسؤولًا عن كل سطر ترسله."
+            "a": "بحسب المطوّر، التعليمات تمنع ذلك والشيفرة تلغي الأرقام الجديدة، لكنك تبقى مسؤولًا عن كل سطر ترسله."
           },
           {
             "q": "ما صيغ الإدخال والإخراج؟",
@@ -2605,7 +2605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "없는 기술을 지어냅니까?",
-            "a": "지시문이 금지하고 새 숫자는 코드가 되돌리지만, 보내는 모든 줄의 책임은 본인에게 있습니다."
+            "a": "개발사에 따르면 지시문이 금지하고 새 숫자는 코드가 되돌리지만, 보내는 모든 줄의 책임은 본인에게 있습니다."
           },
           {
             "q": "입력과 출력 형식은 무엇입니까?",
