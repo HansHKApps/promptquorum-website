@@ -43,7 +43,9 @@ export default function ReaderPrompt({ app, lang, dir }: ReaderPromptProps) {
   function track(event: string): void {
     try {
       const device = window.matchMedia('(max-width: 639px)').matches ? 'mobile' : 'desktop'
-      window.umami?.track(event, { app, lang, device, ...testClickProps() })
+      const test = testClickProps()
+      // `combo` repeats the values in one property: Umami reports one property per request, so Heisenberg cannot join them.
+      window.umami?.track(event, { app, lang, device, ...test, combo: `${app}|${lang}|${device}|${test.is_test ? 'test' : 'live'}` })
     } catch {
       // analytics blocked
     }

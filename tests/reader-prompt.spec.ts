@@ -46,6 +46,7 @@ test.describe('reader prompt', () => {
     const [shown] = await events(page)
     expect(shown[0]).toBe('feedback_prompt_shown')
     expect(shown[1]).toMatchObject({ app: 'omlx', lang: 'en' })
+    expect(shown[1].combo).toBe(`omlx|en|${shown[1].device}|live`)
   })
 
   test('an idle open tab never triggers it', async ({ page }) => {
