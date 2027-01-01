@@ -1,12 +1,13 @@
 // Slug: nvidia-dgx-spark-local-ai-workstation
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { machineBuyLink } from '@/lib/affiliate-links'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -14,16 +15,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
+    affiliatePage: true,
+    originalSource: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/',
+    nugget: { angle: 'Clusters up to four', fact: 'ConnectX-7 at 200 Gbps; NVIDIA states clustering of up to four systems (four need a switch).', sourceUrl: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', readDate: '2027-01-01' },
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-en.webp',
     title: 'NVIDIA DGX Spark Price and Specs for Local AI',
-    seoTitle: 'NVIDIA DGX Spark Price, Specs and Who Should Buy It',
+    seoTitle: 'NVIDIA DGX Spark Price: Local AI, Clusters Up to Four',
     intro:
       'The NVIDIA DGX Spark is a 1.2 kg desktop computer built around the GB10 Grace Blackwell Superchip, with 128 GB of unified memory and a 200 Gbps ConnectX-7 network adapter for linking boxes. It targets developers who want CUDA and NVIDIA\'s AI software stack on a desk. Its price has risen since launch, so the price table below names a source for each line.',
     metaDescription:
-      'NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits.',
+      'NVIDIA DGX Spark price: $6,950 for 128 GB in the US, 64 GB from $4,999, from €8,490 in Germany. Local AI specs, alternatives and who should buy it.',
     twitterDescription:
-      'NVIDIA DGX Spark for local AI: sourced GB10 specs and US prices, independent test results and who it suits. Based on vendor data and third-party reports.',
+      'NVIDIA DGX Spark for local AI: dated US and German prices, GB10 specs, third-party test results, alternatives and who it suits.',
     readTime: '8 min read',
     educationalLevel: 'Intermediate',
     audience: 'Buyers and developers considering the NVIDIA DGX Spark (GB10) as a local AI workstation',
@@ -36,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**The NVIDIA DGX Spark Founders Edition was listed at $4,699 in February 2026, a 128 GB unit was reported at $6,950 on 2026-10-03, and the 64 GB OEM model starts at $4,999. It is a GB10 desktop for CUDA, fine-tuning or two-box clustering; NVIDIA lists DGX OS (Linux) only.**',
+      '**The NVIDIA DGX Spark costs $6,950 in the US for the 128 GB model, its price since October 2026; 64 GB OEM models start at $4,999, and in Germany the 128 GB Founders Edition is listed from €8,490. It is worth buying if you need CUDA, fine-tuning or clustering and work in Linux; for Windows or a lower price, see the alternatives below.**',
     quickAnswerTop: {
       en: {
         question: 'Is the NVIDIA DGX Spark worth buying for local AI?',
@@ -44,11 +49,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'It suits developers who need CUDA, NVIDIA\'s software stack or two-box clustering, and who can run Linux. It is less suited to buyers who want Windows or a low price per gigabyte of memory. Prices have risen since launch, so compare current listings first.',
         bullets: [
           'Hardware: GB10, 20 Arm cores, 128 GB unified memory at 273 GB/s',
-          'Price: Founders Edition $4,699 (NVIDIA, 2026-02-25); 64 GB OEM models from $4,999 (NVIDIA, 2026-10-02)',
-          'StorageReview vLLM test (2026-07-06): Spark ahead of the Ryzen AI Halo in all 18 scenarios; HotHardware found them roughly on par',
+          'Price: $6,950 for 128 GB in the US (2026-10-03); 64 GB OEM models from $4,999; from €8,490 in Germany (2027-01-01)',
+          'StorageReview vLLM test (2026-07-06): Spark ahead of the Ryzen AI Halo in all 18 scenarios',
           'NVIDIA lists DGX OS (Ubuntu-based) as the operating system; no Windows listed',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -59,6 +64,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'What Independent Reports Show', anchor: 'evidence' },
       { label: 'Who It Suits and Who Should Skip It', anchor: 'fit' },
       { label: 'Alternatives in the Same Class', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark Compared With Two Alternatives', anchor: 'comparison' },
+      { label: 'Where to Buy the NVIDIA DGX Spark', anchor: 'buy' },
       { label: 'FAQ', anchor: 'faq' },
       { label: 'Sources', anchor: 'sources' },
     ],
@@ -73,7 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Memory: 128 GB of LPDDR5x on a 256-bit bus at 273 GB/s; NVIDIA states inference on models up to 200B parameters.',
-          'Price: the Founders Edition MSRP was raised by NVIDIA, and other sellers differ; the price table names a source and date per line.',
+          'Price: $6,950 for the 128 GB model in the US and from €8,490 in Germany; 64 GB OEM models start at $4,999.',
           'Speed: in StorageReview\'s vLLM serving test the Spark beat the AMD Ryzen AI Halo in all 18 scenarios.',
           'Clustering: 200 Gbps ConnectX-7 with two QSFP ports links boxes; NVIDIA states 700B parameters across four systems.',
           'Software: NVIDIA lists DGX OS (Ubuntu-based) as the operating system. Buyers who need Windows should look at the alternatives below.',
@@ -84,15 +91,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'NVIDIA DGX Spark Price and Availability',
         itemHeadings: true,
         content:
-          '**US prices have risen since launch because of memory supply, and they differ by seller, so check the live listing.** All figures are US dollars from the stated source.',
-        columns: ['Configuration', 'US price', 'Source and date', 'Status'],
+          '**The 128 GB NVIDIA DGX Spark costs $6,950 in the US and is listed from €8,490 in Germany.** The 64 GB OEM models start at $4,999. Check the live listing before you order, because prices differ by seller. To compare all machines of this class, see [Local AI Workstations: Strix Halo vs. DGX Spark](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).',
+        columns: ['Configuration', 'Price', 'Source and date', 'Status'],
         rows: [
-          { 'Configuration': 'Launch price, 128 GB', 'US price': '$3,999', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'Replaced by the price below' },
-          { 'Configuration': 'Founders Edition, 128 GB', 'US price': '$4,699', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'MSRP set by NVIDIA; OEM systems not covered' },
-          { 'Configuration': '128 GB / 4 TB', 'US price': '$6,950', 'Source and date': 'ServeTheHome, 2026-10-03', 'Status': 'Reported; OEM prices vary' },
-          { 'Configuration': '64 GB (OEM only)', 'US price': 'From $4,999', 'Source and date': 'NVIDIA blog, 2026-10-02', 'Status': 'Available from 2026-10-23 via six OEMs' },
+          { 'Configuration': '128 GB / 4 TB, US', 'Price': '$6,950', 'Source and date': 'ServeTheHome, 2026-10-03', 'Status': 'Current US price' },
+          { 'Configuration': '64 GB (OEM only), US', 'Price': 'From $4,999', 'Source and date': 'NVIDIA blog, 2026-10-02', 'Status': 'Via six OEMs since 2026-10-23' },
+          { 'Configuration': '128 GB Founders Edition, Germany', 'Price': 'From €8,490', 'Source and date': '[Geizhals](https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html), 2027-01-01', 'Status': 'PNY listing; VAT incl., plus shipping' },
+          { 'Configuration': 'Founders Edition, 128 GB, US', 'Price': '$4,699', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'Replaced in October 2026' },
+          { 'Configuration': 'Launch price, 128 GB, US', 'Price': '$3,999', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'Replaced' },
         ],
-        note: 'NVIDIA\'s product page shows no price and sends buyers to the NVIDIA Marketplace and retail partners. StorageReview\'s review, published 2026-07-06, put the Founders Edition at $4,699 and noted that some OEM systems still sold near $4,000. Our sources conflict on what a 128 GB unit costs today, which is why each line is dated.',
+        note: 'NVIDIA\'s product page shows no price and sends buyers to the NVIDIA Marketplace and retail partners. German offers for NVIDIA\'s own Founders Edition listing started at €8,948.98 on [Geizhals](https://geizhals.de/nvidia-dgx-spark-founders-edition-940-54242-0005-000-a3635144.html) on 2027-01-01.',
       },
       overview: {
         id: 'overview',
@@ -128,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: 'What Independent Reports Show',
         content: [
-          '**The head-to-head with published numbers that we found is [StorageReview\'s Ryzen AI Halo review](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), published 2026-07-06, where the Spark led in all 18 vLLM scenarios.** The test used online serving on Linux at batch 64 with six models, including GPT OSS 120B. The Spark was ahead by about 1.9x to 13.4x in 16 scenarios and by about 11-12% in two decode-heavy runs. The same review notes the Ryzen AI Halo has a single 10GbE port and no 200G fabric. HotHardware\'s review of the Halo instead described the two machines as roughly on par in many models, so the gap depends on the test setup.',
+          '**The head-to-head with published numbers that we found is [StorageReview\'s Ryzen AI Halo review](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), published 2026-07-06, where the Spark led in all 18 vLLM scenarios.** The test used online serving on Linux at batch 64 with six models, including GPT OSS 120B. The Spark was ahead by about 1.9x to 13.4x in 16 scenarios and by about 11-12% in two decode-heavy runs. The same review notes the Ryzen AI Halo has a single 10GbE port and no 200G fabric.',
           '**[ServeTheHome\'s launch review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), published 2025-10-14, measured untuned Ollama at 14.48 tokens per second for gpt-oss 120B and often over 49 for gpt-oss 20B.** It describes an early sample, reports display and idle-power-state problems, and tested Linux only. Readers in its comments questioned the 120B figure, so treat it as an out-of-the-box number, not a ceiling.',
           'Tom\'s Hardware published a [DGX Spark review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) whose headline says the Spark beats the Ryzen AI Max+ 395; we could read only the headline, so we cite no figures from it. Published results also move with runtime and software version.',
         ],
@@ -151,9 +159,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternatives in the Same Class',
         items: [
           '[Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMD\'s 128 GB developer platform with Windows 11 Pro or Linux, but a single 10GbE port and slower in StorageReview\'s serving test.',
-          '[Framework Desktop](/local-llms/framework-desktop-local-ai-workstation): offers a 192 GB configuration on pre-order in a 4.5 L chassis, per Framework and Phoronix; batch status is on its page.',
-          '[Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation): 128 GB with dual 10GbE and a PCIe x16 slot (x4 electrically, per reviews), per the Minisforum store.',
+          '[Framework Desktop](/local-llms/framework-desktop-local-ai-workstation): offers a 192 GB configuration on pre-order in a 4.5 L chassis, per [Framework](https://frame.work/desktop); batch status is on its page.',
+          '[Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation): specs and dated prices are on its own page.',
           '[Local AI Workstations: Strix Halo vs. DGX Spark](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): the category comparison of all machines in this class.',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark Compared With Two Alternatives',
+        content:
+          '**The DGX Spark ships with a 200 Gbps network adapter for clustering; the AMD Ryzen AI Halo has one 10GbE port and was reported at $3,999 in July 2026.** Each price carries the date it was reported.',
+        columns: ['Machine', 'Memory', 'Bandwidth', 'US price and date', 'Operating system'],
+        rows: [
+          { 'Machine': 'NVIDIA DGX Spark', 'Memory': '128 GB', 'Bandwidth': '273 GB/s', 'US price and date': '$6,950 (2026-10-03)', 'Operating system': 'DGX OS (Linux)' },
+          { 'Machine': 'AMD Ryzen AI Halo', 'Memory': '128 GB', 'Bandwidth': '256 GB/s', 'US price and date': '$3,999 (2026-07-06)', 'Operating system': 'Windows 11 Pro or Linux' },
+          { 'Machine': 'Framework Desktop', 'Memory': '192 GB', 'Bandwidth': '273 GB/s', 'US price and date': '[frame.work](https://frame.work/desktop)', 'Operating system': 'Linux; no Windows on 192 GB' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'Where to Buy the NVIDIA DGX Spark',
+        content:
+          '**Buy it through NVIDIA\'s product page, which links to the NVIDIA Marketplace and retail partners.** These are plain links that earn no commission.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'en', 'NVIDIA product page'),
         ],
       },
       faqSection: {
@@ -180,6 +209,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Does the 64 GB model run the same software?',
             a: 'Yes, per NVIDIA. It uses the same GB10 chip, DGX OS and AI software stack, with a stated single-unit limit of 100B parameters for inference.',
           },
+          {
+            q: 'Can I buy a DGX Spark for less than $6,950?',
+            a: 'Yes, with less memory: NVIDIA states that 64 GB OEM models start at $4,999. The $6,950 figure is for the 128 GB / 4 TB model in the US.',
+          },
+          {
+            q: 'Should I buy one 128 GB DGX Spark or two 64 GB units?',
+            a: 'One 128 GB unit costs less: two 64 GB units start at $9,998 against $6,950. Two units add a second GB10 chip, and NVIDIA states support for models up to 200B parameters across the pair.',
+          },
+          {
+            q: 'Can the DGX Spark run a 70B model?',
+            a: 'Yes by memory: NVIDIA states inference on up to 200B parameters on 128 GB and fine-tuning up to 70B. We found no measured 70B speed that we could verify, so we state none.',
+          },
         ],
       },
       sources: {
@@ -191,9 +232,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — Founders Edition MSRP raised from $3,999 to $4,699, posted 2026-02-25.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Reported 2026-10-03: 128 GB at $6,950 and the 64 GB OEM start price.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — vLLM serving comparison published 2026-07-06.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Describes the Halo as roughly on par with the DGX Spark in many models.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Launch review published 2025-10-14 with untuned Ollama results.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Review whose headline compares the Spark with the Ryzen AI Max+ 395; only the headline was read.',
+          '[Geizhals: PNY NVIDIA DGX Spark Founders Edition](https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html) — German price, read 2027-01-01.',
         ],
       },
     },
@@ -201,9 +242,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark Price and Specs for Local AI',
-      'description': 'NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits.',
+      'description': 'NVIDIA DGX Spark price: $6,950 for 128 GB in the US, 64 GB from $4,999, from €8,490 in Germany. Local AI specs, alternatives and who should buy it.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -216,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'en',
       'url': 'https://www.promptquorum.com/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'The NVIDIA DGX Spark Founders Edition was listed at $4,699 in February 2026, a 128 GB unit was reported at $6,950 on 2026-10-03, and the 64 GB OEM model starts at $4,999. It is a GB10 desktop for CUDA, fine-tuning or two-box clustering; NVIDIA lists DGX OS (Linux) only.',
+      'articleBody': 'The NVIDIA DGX Spark costs $6,950 in the US for the 128 GB model, its price since October 2026; 64 GB OEM models start at $4,999, and in Germany the 128 GB Founders Edition is listed from €8,490. It is worth buying if you need CUDA, fine-tuning or clustering and work in Linux; for Windows or a lower price, see the alternatives below.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'Buyers and developers considering the NVIDIA DGX Spark (GB10) as a local AI workstation' },
@@ -225,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -233,16 +274,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-de.webp',
     title: 'NVIDIA DGX Spark Preis und Spezifikationen für lokale KI',
-    seoTitle: 'NVIDIA DGX Spark: Preis, Specs und für wen sie sich lohnt',
+    seoTitle: 'NVIDIA DGX Spark Preis: lokale KI, bis zu vier koppelbar',
     intro:
       'Die NVIDIA DGX Spark ist ein 1,2 kg schwerer Desktop-Computer auf Basis des GB10 Grace Blackwell Superchip, mit 128 GB Unified Memory und einem ConnectX-7-Netzwerkadapter (200 Gbit/s) zum Koppeln mehrerer Geräte. Sie richtet sich an Entwickler, die CUDA und NVIDIAs KI-Software-Stack auf dem Schreibtisch nutzen wollen. Der Preis ist seit dem Marktstart gestiegen, daher nennt die Preistabelle unten für jede Zeile eine Quelle.',
     metaDescription:
-      'NVIDIA DGX Spark Preis: 128 GB Founders Edition 4.699 $ Liste, 6.950 $ laut Berichten 2026; 64 GB ab 4.999 $. Specs (GB10, 273 GB/s) und für wen er passt.',
+      'NVIDIA DGX Spark Preis: 128 GB ab 8.490 € in Deutschland, 6.950 $ in den USA, 64 GB ab 4.999 $. Specs für lokale KI, Alternativen und Kaufrat.',
     twitterDescription:
-      'NVIDIA DGX Spark für lokale KI: belegte GB10-Daten und US-Preise, Ergebnisse unabhängiger Tests und für wen sie geeignet ist. Auf Basis von Herstellerangaben und Berichten Dritter.',
+      'NVIDIA DGX Spark für lokale KI: datierte Preise für Deutschland und die USA, GB10-Daten, Tests Dritter, Alternativen und für wen sie passt.',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Käufer und Entwickler, die die NVIDIA DGX Spark (GB10) als lokale KI-Workstation in Betracht ziehen',
@@ -255,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**Die Founders Edition der NVIDIA DGX Spark war im Februar 2026 mit 4.699 $ gelistet, ein 128-GB-Gerät wurde am 2026-10-03 mit 6.950 $ gemeldet, das 64-GB-OEM-Modell beginnt bei 4.999 $. Der GB10-Desktop zielt auf CUDA, Fine-Tuning und das Koppeln zweier Geräte; als Betriebssystem nennt NVIDIA nur DGX OS (Linux).**',
+      '**Die NVIDIA DGX Spark mit 128 GB wird in Deutschland als Founders Edition ab 8.490 € gelistet und kostet in den USA seit Oktober 2026 6.950 $; OEM-Modelle mit 64 GB beginnen bei 4.999 $. Der Kauf lohnt sich, wenn Sie CUDA, Fine-Tuning oder Clustering brauchen und unter Linux arbeiten; für Windows oder einen niedrigeren Preis sehen Sie sich die Alternativen unten an.**',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich die NVIDIA DGX Spark für lokale KI?',
@@ -263,11 +305,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sie eignet sich für Entwickler, die CUDA, NVIDIAs Software-Stack oder das Koppeln zweier Geräte brauchen und mit Linux arbeiten können. Weniger geeignet ist sie für Käufer, die Windows oder einen niedrigen Preis pro Gigabyte Speicher wollen. Die Preise sind seit dem Marktstart gestiegen, vergleichen Sie daher zuerst aktuelle Angebote.',
         bullets: [
           'Hardware: GB10, 20 Arm-Kerne, 128 GB Unified Memory mit 273 GB/s',
-          'Preis: Founders Edition 4.699 $ (NVIDIA, 2026-02-25); OEM-Modelle mit 64 GB ab 4.999 $ (NVIDIA, 2026-10-02)',
-          'vLLM-Test von StorageReview (2026-07-06): Spark in allen 18 Szenarien vor dem Ryzen AI Halo; HotHardware sah beide ungefähr gleichauf',
+          'Preis: ab 8.490 € in Deutschland (2027-01-01); 6.950 $ für 128 GB in den USA (2026-10-03); OEM-Modelle mit 64 GB ab 4.999 $',
+          'vLLM-Test von StorageReview (2026-07-06): Spark in allen 18 Szenarien vor dem Ryzen AI Halo',
           'NVIDIA nennt DGX OS (Ubuntu-basiert) als Betriebssystem; Windows wird nicht aufgeführt',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -278,6 +320,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Was unabhängige Berichte zeigen', anchor: 'evidence' },
       { label: 'Für wen sie geeignet ist und wer verzichten sollte', anchor: 'fit' },
       { label: 'Alternativen in derselben Klasse', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark im Vergleich mit zwei Alternativen', anchor: 'comparison' },
+      { label: 'Wo Sie die NVIDIA DGX Spark kaufen können', anchor: 'buy' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
       { label: 'Quellen', anchor: 'sources' },
     ],
@@ -292,7 +336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Speicher: 128 GB LPDDR5x an einem 256-Bit-Bus mit 273 GB/s; NVIDIA gibt Inferenz für Modelle bis 200B Parameter an.',
-          'Preis: NVIDIA hat die UVP der Founders Edition angehoben, andere Anbieter weichen ab; die Preistabelle nennt pro Zeile Quelle und Datum.',
+          'Preis: 128 GB ab 8.490 € in Deutschland und 6.950 $ in den USA; OEM-Modelle mit 64 GB ab 4.999 $.',
           'Tempo: In StorageReviews vLLM-Serving-Test schlug die Spark den AMD Ryzen AI Halo in allen 18 Szenarien.',
           'Clustering: ConnectX-7 mit 200 Gbit/s und zwei QSFP-Anschlüssen koppelt Geräte; NVIDIA gibt 700B Parameter über vier Systeme an.',
           'Software: NVIDIA nennt DGX OS (Ubuntu-basiert) als Betriebssystem. Käufer, die Windows brauchen, sollten sich die Alternativen unten ansehen.',
@@ -303,15 +347,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'NVIDIA DGX Spark Preis und Verfügbarkeit',
         itemHeadings: true,
         content:
-          '**Die US-Preise sind seit dem Marktstart wegen der Speicherversorgung gestiegen und unterscheiden sich je nach Anbieter, prüfen Sie daher das aktuelle Angebot.** Alle Angaben sind US-Dollar aus der genannten Quelle.',
-        columns: ['Konfiguration', 'US-Preis (gesehen)', 'Quelle und Datum', 'Status'],
+          '**Die NVIDIA DGX Spark mit 128 GB wird in Deutschland ab 8.490 € gelistet und kostet in den USA 6.950 $.** OEM-Modelle mit 64 GB beginnen bei 4.999 $. Prüfen Sie vor der Bestellung das aktuelle Angebot, denn die Preise unterscheiden sich je nach Anbieter. Den Vergleich aller Geräte dieser Klasse finden Sie unter [Lokale KI-Workstations: Strix Halo vs. DGX Spark](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).',
+        columns: ['Konfiguration', 'Preis', 'Quelle und Datum', 'Status'],
         rows: [
-          { 'Konfiguration': 'Marktstartpreis, 128 GB', 'US-Preis (gesehen)': '3.999 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'Durch den folgenden Preis ersetzt' },
-          { 'Konfiguration': 'Founders Edition, 128 GB', 'US-Preis (gesehen)': '4.699 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'UVP von NVIDIA; OEM-Systeme nicht erfasst' },
-          { 'Konfiguration': '128 GB / 4 TB', 'US-Preis (gesehen)': '6.950 $', 'Quelle und Datum': 'ServeTheHome, 2026-10-03', 'Status': 'Gemeldet; OEM-Preise variieren' },
-          { 'Konfiguration': '64 GB (nur OEM)', 'US-Preis (gesehen)': 'Ab 4.999 $', 'Quelle und Datum': 'NVIDIA-Blog, 2026-10-02', 'Status': 'Ab 2026-10-23 über sechs OEMs erhältlich' },
+          { 'Konfiguration': '128 GB Founders Edition, Deutschland', 'Preis': 'Ab 8.490 €', 'Quelle und Datum': '[Geizhals](https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html), 2027-01-01', 'Status': 'PNY-Angebot; inkl. MwSt., zzgl. Versand' },
+          { 'Konfiguration': '128 GB / 4 TB, USA', 'Preis': '6.950 $', 'Quelle und Datum': 'ServeTheHome, 2026-10-03', 'Status': 'Aktueller US-Preis' },
+          { 'Konfiguration': '64 GB (nur OEM), USA', 'Preis': 'Ab 4.999 $', 'Quelle und Datum': 'NVIDIA-Blog, 2026-10-02', 'Status': 'Seit 2026-10-23 über sechs OEMs' },
+          { 'Konfiguration': 'Founders Edition, 128 GB, USA', 'Preis': '4.699 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'Im Oktober 2026 ersetzt' },
+          { 'Konfiguration': 'Marktstartpreis, 128 GB, USA', 'Preis': '3.999 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'Ersetzt' },
         ],
-        note: 'Die Produktseite von NVIDIA nennt keinen Preis und verweist Käufer auf den NVIDIA Marketplace und Handelspartner. Der am 2026-07-06 veröffentlichte Test von StorageReview nannte für die Founders Edition 4.699 $ und vermerkte, dass einige OEM-Systeme noch für rund 4.000 $ verkauft wurden. Unsere Quellen widersprechen sich dazu, was ein Gerät mit 128 GB heute kostet; deshalb ist jede Zeile datiert. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+        note: 'Die Produktseite von NVIDIA nennt keinen Preis und verweist Käufer auf den NVIDIA Marketplace und Handelspartner. Angebote für NVIDIAs eigene Founders Edition begannen am 2027-01-01 auf [Geizhals](https://geizhals.de/nvidia-dgx-spark-founders-edition-940-54242-0005-000-a3635144.html) bei 8.948,98 €.',
       },
       overview: {
         id: 'overview',
@@ -347,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: 'Was unabhängige Berichte zeigen',
         content: [
-          '**Der Direktvergleich mit veröffentlichten Zahlen, den wir gefunden haben, ist der [Test des Ryzen AI Halo von StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), veröffentlicht am 2026-07-06; darin lag die Spark in allen 18 vLLM-Szenarien vorn.** Der Test nutzte Online-Serving unter Linux bei Batch 64 mit sechs Modellen, darunter GPT OSS 120B. In 16 Szenarien lag die Spark um etwa das 1,9- bis 13,4-Fache vorn, in zwei Decode-lastigen Läufen um rund 11–12 %. Derselbe Test vermerkt, dass der Ryzen AI Halo nur einen 10GbE-Anschluss und keine 200G-Fabric hat. HotHardware beschrieb die beiden Geräte in seinem Test des Halo dagegen bei vielen Modellen als ungefähr gleichauf; der Abstand hängt also vom Testaufbau ab.',
+          '**Der Direktvergleich mit veröffentlichten Zahlen, den wir gefunden haben, ist der [Test des Ryzen AI Halo von StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), veröffentlicht am 2026-07-06; darin lag die Spark in allen 18 vLLM-Szenarien vorn.** Der Test nutzte Online-Serving unter Linux bei Batch 64 mit sechs Modellen, darunter GPT OSS 120B. In 16 Szenarien lag die Spark um etwa das 1,9- bis 13,4-Fache vorn, in zwei Decode-lastigen Läufen um rund 11–12 %. Derselbe Test vermerkt, dass der Ryzen AI Halo nur einen 10GbE-Anschluss und keine 200G-Fabric hat.',
           '**Der [Launch-Test von ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), veröffentlicht am 2025-10-14, maß mit nicht optimiertem Ollama 14,48 Token pro Sekunde für gpt-oss 120B und oft über 49 für gpt-oss 20B.** Er beschreibt ein frühes Muster, berichtet von Problemen mit Display und Leerlauf-Energiezuständen und testete nur unter Linux. Leser stellten in den Kommentaren den Wert für 120B infrage; verstehen Sie ihn daher als Wert ab Werk, nicht als Obergrenze.',
           'Tom\'s Hardware hat einen [Test der DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) veröffentlicht, dessen Überschrift besagt, dass die Spark den Ryzen AI Max+ 395 schlägt; wir konnten nur die Überschrift lesen und nennen daher keine Zahlen daraus. Veröffentlichte Ergebnisse verschieben sich außerdem mit Laufzeitumgebung und Softwareversion.',
         ],
@@ -370,9 +415,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativen in derselben Klasse',
         items: [
           '[Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMDs Entwicklerplattform mit 128 GB und Windows 11 Pro oder Linux, aber nur einem 10GbE-Anschluss und im Serving-Test von StorageReview langsamer.',
-          '[Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation): bietet laut Framework und Phoronix eine Konfiguration mit 192 GB auf Vorbestellung in einem Gehäuse mit 4,5 l; der Stand der Chargen steht auf der zugehörigen Seite.',
-          '[Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation): 128 GB mit zwei 10GbE-Anschlüssen und einem PCIe-x16-Steckplatz (laut Tests elektrisch x4), laut Minisforum-Shop.',
+          '[Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation): bietet laut [Framework](https://frame.work/desktop) eine Konfiguration mit 192 GB auf Vorbestellung in einem Gehäuse mit 4,5 l; der Stand der Chargen steht auf der zugehörigen Seite.',
+          '[Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation): Daten und datierte Preise stehen auf der eigenen Seite.',
           '[Lokale KI-Workstations: Strix Halo vs. DGX Spark](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): der Kategorievergleich aller Geräte dieser Klasse.',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark im Vergleich mit zwei Alternativen',
+        content:
+          '**Die DGX Spark bringt einen 200-Gbit/s-Adapter zum Clustern mit; der AMD Ryzen AI Halo hat einen 10GbE-Anschluss und wurde im Juli 2026 mit 3.999 $ gemeldet.** Jeder Preis trägt das Datum der Meldung.',
+        columns: ['Gerät', 'Speicher', 'Bandbreite', 'US-Preis und Datum', 'Betriebssystem'],
+        rows: [
+          { 'Gerät': 'NVIDIA DGX Spark', 'Speicher': '128 GB', 'Bandbreite': '273 GB/s', 'US-Preis und Datum': '6.950 $ (2026-10-03)', 'Betriebssystem': 'DGX OS (Linux)' },
+          { 'Gerät': 'AMD Ryzen AI Halo', 'Speicher': '128 GB', 'Bandbreite': '256 GB/s', 'US-Preis und Datum': '3.999 $ (2026-07-06)', 'Betriebssystem': 'Windows 11 Pro oder Linux' },
+          { 'Gerät': 'Framework Desktop', 'Speicher': '192 GB', 'Bandbreite': '273 GB/s', 'US-Preis und Datum': '[frame.work](https://frame.work/desktop)', 'Betriebssystem': 'Linux; 192 GB ohne Windows' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'Wo Sie die NVIDIA DGX Spark kaufen können',
+        content:
+          '**Kaufen können Sie sie über NVIDIAs Produktseite mit Marketplace und Handelspartnern oder bei deutschen Händlern aus dem Preisvergleich.** Das sind einfache Links ohne Provision.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'geizhals', 'de', 'Preise bei Geizhals'),
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'de', 'NVIDIA-Produktseite'),
         ],
       },
       faqSection: {
@@ -399,6 +466,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Führt das Modell mit 64 GB dieselbe Software aus?',
             a: 'Ja, laut NVIDIA. Es nutzt denselben GB10-Chip, dasselbe DGX OS und denselben KI-Software-Stack, mit einer angegebenen Grenze von 100B Parametern für Inferenz auf einem einzelnen Gerät.',
           },
+          {
+            q: 'Gibt es die DGX Spark für weniger als 6.950 $?',
+            a: 'Ja, mit weniger Speicher: Laut NVIDIA beginnen OEM-Modelle mit 64 GB bei 4.999 $. Die 6.950 $ gelten für das Modell mit 128 GB und 4 TB in den USA.',
+          },
+          {
+            q: 'Lieber eine DGX Spark mit 128 GB oder zwei mit 64 GB?',
+            a: 'Ein Gerät mit 128 GB ist günstiger: Zwei mit 64 GB beginnen bei 9.998 $, eines mit 128 GB kostet 6.950 $. Zwei Geräte bringen einen zweiten GB10-Chip mit, und NVIDIA gibt für das Paar Modelle bis 200B Parameter an.',
+          },
+          {
+            q: 'Läuft ein 70B-Modell auf der DGX Spark?',
+            a: 'Vom Speicher her ja: NVIDIA gibt Inferenz bis 200B Parameter auf 128 GB und Fine-Tuning bis 70B an. Wir haben keinen gemessenen 70B-Wert gefunden, den wir prüfen konnten, und nennen daher keinen.',
+          },
         ],
       },
       sources: {
@@ -410,9 +489,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — UVP der Founders Edition von 3.999 $ auf 4.699 $ angehoben, veröffentlicht am 2026-02-25.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Gemeldet am 2026-10-03: 128 GB für 6.950 $ und der OEM-Startpreis für 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — vLLM-Serving-Vergleich, veröffentlicht am 2026-07-06.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Beschreibt den Halo bei vielen Modellen als ungefähr gleichauf mit der DGX Spark.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Launch-Test vom 2025-10-14 mit Ergebnissen für nicht optimiertes Ollama.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test, dessen Überschrift die Spark mit dem Ryzen AI Max+ 395 vergleicht; nur die Überschrift wurde gelesen.',
+          '[Geizhals: PNY NVIDIA DGX Spark Founders Edition](https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html) — Preis in Deutschland, gelesen am 2027-01-01.',
         ],
       },
     },
@@ -420,9 +499,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark Preis und Spezifikationen für lokale KI',
-      'description': 'NVIDIA DGX Spark Preis: 128 GB Founders Edition 4.699 $ Liste, 6.950 $ laut Berichten 2026; 64 GB ab 4.999 $. Specs (GB10, 273 GB/s) und für wen er passt.',
+      'description': 'NVIDIA DGX Spark Preis: 128 GB ab 8.490 € in Deutschland, 6.950 $ in den USA, 64 GB ab 4.999 $. Specs für lokale KI, Alternativen und Kaufrat.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -435,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'de',
       'url': 'https://www.promptquorum.com/de/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'Die Founders Edition der NVIDIA DGX Spark war im Februar 2026 mit 4.699 $ gelistet, ein 128-GB-Gerät wurde am 2026-10-03 mit 6.950 $ gemeldet, das 64-GB-OEM-Modell beginnt bei 4.999 $. Der GB10-Desktop zielt auf CUDA, Fine-Tuning und das Koppeln zweier Geräte; als Betriebssystem nennt NVIDIA nur DGX OS (Linux).',
+      'articleBody': 'Die NVIDIA DGX Spark mit 128 GB wird in Deutschland als Founders Edition ab 8.490 € gelistet und kostet in den USA seit Oktober 2026 6.950 $; OEM-Modelle mit 64 GB beginnen bei 4.999 $. Der Kauf lohnt sich, wenn Sie CUDA, Fine-Tuning oder Clustering brauchen und unter Linux arbeiten; für Windows oder einen niedrigeren Preis sehen Sie sich die Alternativen unten an.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'Käufer und Entwickler, die die NVIDIA DGX Spark (GB10) als lokale KI-Workstation in Betracht ziehen' },
@@ -444,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -452,16 +531,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-fr.webp',
     title: 'NVIDIA DGX Spark : prix et caractéristiques pour l\'IA locale',
-    seoTitle: 'NVIDIA DGX Spark : prix, specs et à qui elle s\'adresse',
+    seoTitle: 'NVIDIA DGX Spark prix : IA locale, cluster jusqu’à 4',
     intro:
       "Le NVIDIA DGX Spark est un ordinateur de bureau de 1.2 kg construit autour du GB10 Grace Blackwell Superchip, avec 128 Go de mémoire unifiée et un adaptateur réseau ConnectX-7 de 200 Gbit/s pour relier plusieurs machines. Il s'adresse aux développeurs qui veulent CUDA et la pile logicielle IA de NVIDIA sur leur bureau. Son prix a augmenté depuis le lancement : le tableau des prix ci-dessous indique donc une source pour chaque ligne.",
     metaDescription:
-      'NVIDIA DGX Spark prix : 128 Go Founders Edition $4,699 de liste, $6,950 signalé en 2026 ; 64 Go dès $4,999. Specs (GB10, 273 Go/s) et à qui il convient.',
+      'NVIDIA DGX Spark prix : 128 Go dès 9 400 € TTC en France, $6,950 aux États-Unis, 64 Go dès $4,999. Specs pour l’IA locale, alternatives et avis.',
     twitterDescription:
-      "NVIDIA DGX Spark pour l'IA locale : specs GB10 et prix US sourcés, résultats de tests indépendants et public visé. Fondé sur les données du constructeur et des rapports tiers.",
+      'NVIDIA DGX Spark pour l’IA locale : prix datés en France et aux États-Unis, specs GB10, tests de tiers, alternatives et profils concernés.',
     readTime: '8 min de lecture',
     educationalLevel: 'Intermediate',
     audience: "Acheteurs et développeurs qui envisagent le NVIDIA DGX Spark (GB10) comme station de travail IA locale",
@@ -474,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**La Founders Edition du NVIDIA DGX Spark était listée à $4,699 en février 2026, un modèle 128 Go signalé à $6,950 le 2026-10-03 et le modèle OEM 64 Go dès $4,999. Machine GB10 pour CUDA, fine-tuning ou clustering de deux machines ; NVIDIA n\'indique que DGX OS (Linux).**',
+      '**La NVIDIA DGX Spark 128 Go est affichée en France à partir de 9 400 € TTC et coûte $6,950 aux États-Unis depuis octobre 2026 ; les modèles OEM 64 Go débutent à $4,999. Elle vaut l’achat si vous avez besoin de CUDA, de fine-tuning ou de clustering et travaillez sous Linux ; pour Windows ou un prix plus bas, voyez les alternatives ci-dessous.**',
     quickAnswerTop: {
       fr: {
         question: "Le NVIDIA DGX Spark vaut-il l'achat pour l'IA locale ?",
@@ -482,11 +562,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Il convient aux développeurs qui ont besoin de CUDA, de la pile logicielle de NVIDIA ou d'un clustering de deux machines, et qui peuvent travailler sous Linux. Il convient moins à ceux qui veulent Windows ou un faible prix par gigaoctet de mémoire. Les prix ont augmenté depuis le lancement : comparez d'abord les annonces actuelles.",
         bullets: [
           'Matériel : GB10, 20 cœurs Arm, 128 Go de mémoire unifiée à 273 Go/s',
-          'Prix : Founders Edition $4,699 (NVIDIA, 2026-02-25) ; modèles OEM de 64 Go à partir de $4,999 (NVIDIA, 2026-10-02)',
-          'Test vLLM de StorageReview (2026-07-06) : le Spark devant le Ryzen AI Halo dans les 18 scénarios ; HotHardware les juge à peu près équivalents',
+          'Prix : dès 9 400 € TTC en France (2027-01-01) ; $6,950 pour 128 Go aux États-Unis (2026-10-03) ; modèles OEM 64 Go dès $4,999',
+          'Test vLLM de StorageReview (2026-07-06) : la Spark devant la Ryzen AI Halo dans les 18 scénarios',
           "NVIDIA indique DGX OS (basé sur Ubuntu) comme système d'exploitation ; Windows n'est pas mentionné",
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -497,6 +577,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ce que montrent les tests indépendants', anchor: 'evidence' },
       { label: 'À qui il convient, et qui devrait s\'abstenir', anchor: 'fit' },
       { label: 'Alternatives de la même classe', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark face à deux alternatives', anchor: 'comparison' },
+      { label: 'Où acheter la NVIDIA DGX Spark', anchor: 'buy' },
       { label: 'FAQ', anchor: 'faq' },
       { label: 'Sources', anchor: 'sources' },
     ],
@@ -511,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           "Mémoire : 128 Go de LPDDR5x sur un bus de 256 bits à 273 Go/s ; NVIDIA indique une inférence sur des modèles jusqu'à 200B de paramètres.",
-          "Prix : le prix public conseillé de la Founders Edition a été relevé par NVIDIA, et les autres vendeurs diffèrent ; le tableau des prix indique une source et une date par ligne.",
+          'Prix : 128 Go dès 9 400 € TTC en France et $6,950 aux États-Unis ; modèles OEM 64 Go dès $4,999.',
           "Vitesse : dans le test de service vLLM de StorageReview, le Spark a devancé l'AMD Ryzen AI Halo dans les 18 scénarios.",
           "Clustering : ConnectX-7 à 200 Gbit/s avec deux ports QSFP relie les machines ; NVIDIA indique 700B de paramètres sur quatre systèmes.",
           "Logiciel : NVIDIA indique DGX OS (basé sur Ubuntu) comme système d'exploitation. Les acheteurs qui ont besoin de Windows peuvent regarder les alternatives ci-dessous.",
@@ -522,15 +604,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Prix du NVIDIA DGX Spark et disponibilité',
         itemHeadings: true,
         content:
-          "**Les prix américains ont augmenté depuis le lancement à cause de l'approvisionnement en mémoire, et ils diffèrent selon le vendeur : consultez l'annonce en direct.** Tous les chiffres sont en dollars américains, tirés de la source indiquée.",
-        columns: ['Configuration', 'Prix US relevé', 'Source et date', 'Statut'],
+          '**La NVIDIA DGX Spark 128 Go est affichée en France à partir de 9 400 € TTC et coûte $6,950 aux États-Unis.** Les modèles OEM 64 Go débutent à $4,999. Vérifiez l’annonce avant de commander, car les prix varient selon le vendeur. Pour comparer toutes les machines de cette classe, voyez [Stations IA locales : Strix Halo ou DGX Spark](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).',
+        columns: ['Configuration', 'Prix', 'Source et date', 'Statut'],
         rows: [
-          { 'Configuration': 'Prix de lancement, 128 Go', 'Prix US relevé': '$3,999', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Remplacé par le prix ci-dessous' },
-          { 'Configuration': 'Founders Edition, 128 Go', 'Prix US relevé': '$4,699', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Prix public conseillé fixé par NVIDIA ; systèmes OEM non couverts' },
-          { 'Configuration': '128 Go / 4 To', 'Prix US relevé': '$6,950', 'Source et date': 'ServeTheHome, 2026-10-03', 'Statut': 'Signalé ; les prix OEM varient' },
-          { 'Configuration': '64 Go (OEM uniquement)', 'Prix US relevé': 'À partir de $4,999', 'Source et date': 'Blog NVIDIA, 2026-10-02', 'Statut': "Disponible à partir du 2026-10-23 via six OEM" },
+          { 'Configuration': '128 Go Founders Edition, France', 'Prix': 'Dès 9 400 € TTC', 'Source et date': '[IAMNUC](https://iamnuc.com/fr/dgx-spark/23810-dgx-spark-3760153658165.html), 2027-01-01', 'Statut': 'En stock à la lecture' },
+          { 'Configuration': '128 Go / 4 To, États-Unis', 'Prix': '$6,950', 'Source et date': 'ServeTheHome, 2026-10-03', 'Statut': 'Prix américain actuel' },
+          { 'Configuration': '64 Go (OEM seulement), États-Unis', 'Prix': 'Dès $4,999', 'Source et date': 'Blog NVIDIA, 2026-10-02', 'Statut': 'Via six OEM depuis le 2026-10-23' },
+          { 'Configuration': 'Founders Edition 128 Go, États-Unis', 'Prix': '$4,699', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Remplacé en octobre 2026' },
+          { 'Configuration': 'Prix de lancement 128 Go, États-Unis', 'Prix': '$3,999', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Remplacé' },
         ],
-        note: "La page produit de NVIDIA n'affiche aucun prix et renvoie les acheteurs vers le NVIDIA Marketplace et ses revendeurs partenaires. Le test de StorageReview, publié le 2026-07-06, situait la Founders Edition à $4,699 et notait que certains systèmes OEM se vendaient encore autour de $4,000. Nos sources se contredisent sur le prix actuel d'une machine de 128 Go, c'est pourquoi chaque ligne est datée. Prix en dollars US ; les prix en France peuvent varier.",
+        note: 'La page produit de NVIDIA n’affiche aucun prix et renvoie vers la NVIDIA Marketplace et les revendeurs partenaires.',
       },
       overview: {
         id: 'overview',
@@ -566,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: 'Ce que montrent les tests indépendants',
         content: [
-          "**Le duel direct avec des chiffres publiés que nous avons trouvé est [le test du Ryzen AI Halo par StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publié le 2026-07-06, où le Spark a mené dans les 18 scénarios vLLM.** Le test a utilisé du service en ligne sous Linux avec un lot de 64 sur six modèles, dont GPT OSS 120B. Le Spark était devant d'environ 1.9x à 13.4x dans 16 scénarios et d'environ 11-12 % dans deux exécutions à décodage dominant. Le même test note que le Ryzen AI Halo n'a qu'un seul port 10GbE et aucune interconnexion 200G. Le test de HotHardware décrit au contraire les deux machines comme à peu près équivalentes sur de nombreux modèles : l'écart dépend donc de la configuration du test.",
+          "**Le duel direct avec des chiffres publiés que nous avons trouvé est [le test du Ryzen AI Halo par StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publié le 2026-07-06, où le Spark a mené dans les 18 scénarios vLLM.** Le test a utilisé du service en ligne sous Linux avec un lot de 64 sur six modèles, dont GPT OSS 120B. Le Spark était devant d'environ 1.9x à 13.4x dans 16 scénarios et d'environ 11-12 % dans deux exécutions à décodage dominant. Le même test note que le Ryzen AI Halo n'a qu'un seul port 10GbE et aucune interconnexion 200G.",
           "**[Le test de lancement de ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publié le 2025-10-14, a mesuré 14.48 tokens par seconde pour gpt-oss 120B avec Ollama non optimisé, et souvent plus de 49 pour gpt-oss 20B.** Il décrit un échantillon précoce, signale des problèmes d'affichage et d'états de veille, et n'a été réalisé que sous Linux. Des lecteurs ont mis en doute le chiffre du 120B dans les commentaires : voyez-y une valeur de sortie d'usine, pas un plafond.",
           "Tom's Hardware a publié un [test du DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) dont le titre affirme que le Spark bat le Ryzen AI Max+ 395 ; nous n'avons pu lire que le titre et ne citons donc aucun chiffre qui en provienne. Les résultats publiés évoluent aussi avec le moteur d'exécution et la version du logiciel.",
         ],
@@ -589,9 +672,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternatives de la même classe',
         items: [
           "[Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation) : plateforme développeur de 128 Go d'AMD avec Windows 11 Pro ou Linux, mais un seul port 10GbE et plus lente dans le test de service de StorageReview.",
-          "[Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation) : propose une configuration de 192 Go en précommande dans un boîtier de 4.5 L, selon Framework et Phoronix ; l'état des lots figure sur sa page.",
-          "[Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation) : 128 Go avec double 10GbE et un emplacement PCIe x16 (x4 électriquement, selon les tests), d'après la boutique Minisforum.",
+          "[Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation) : propose une configuration de 192 Go en précommande dans un boîtier de 4.5 L, selon [Framework](https://frame.work/desktop) ; l'état des lots figure sur sa page.",
+          '[Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation): ses caractéristiques et prix datés figurent sur sa page.',
           "[Stations de travail IA locales : AMD Strix Halo contre NVIDIA DGX Spark](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) : le comparatif de catégorie de toutes les machines de cette classe.",
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark face à deux alternatives',
+        content:
+          '**La DGX Spark embarque un adaptateur 200 Gbit/s pour le clustering ; l’AMD Ryzen AI Halo a un port 10GbE et était annoncée à $3,999 en juillet 2026.** Chaque prix porte sa date de publication.',
+        columns: ['Machine', 'Mémoire', 'Bande passante', 'Prix US et date', 'Système'],
+        rows: [
+          { 'Machine': 'NVIDIA DGX Spark', 'Mémoire': '128 Go', 'Bande passante': '273 Go/s', 'Prix US et date': '$6,950 (2026-10-03)', 'Système': 'DGX OS (Linux)' },
+          { 'Machine': 'AMD Ryzen AI Halo', 'Mémoire': '128 Go', 'Bande passante': '256 Go/s', 'Prix US et date': '$3,999 (2026-07-06)', 'Système': 'Windows 11 Pro ou Linux' },
+          { 'Machine': 'Framework Desktop', 'Mémoire': '192 Go', 'Bande passante': '273 Go/s', 'Prix US et date': '[frame.work](https://frame.work/desktop)', 'Système': 'Linux ; pas de Windows en 192 Go' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'Où acheter la NVIDIA DGX Spark',
+        content:
+          '**Vous pouvez l’acheter via la page produit de NVIDIA, qui renvoie vers la Marketplace et les partenaires, ou chez un revendeur français.** Ce sont des liens simples, sans commission.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'iamnuc', 'fr', 'Offre IAMNUC'),
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'fr', 'Page produit NVIDIA'),
         ],
       },
       faqSection: {
@@ -618,6 +723,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Le modèle de 64 Go exécute-t-il le même logiciel ?',
             a: "Oui, selon NVIDIA. Il utilise la même puce GB10, le même DGX OS et la même pile logicielle IA, avec une limite indiquée de 100B de paramètres en inférence pour une seule machine.",
           },
+          {
+            q: 'Peut-on acheter une DGX Spark à moins de $6,950 ?',
+            a: 'Oui, avec moins de mémoire : selon NVIDIA, les modèles OEM 64 Go débutent à $4,999. Le montant de $6,950 concerne le modèle 128 Go / 4 To aux États-Unis.',
+          },
+          {
+            q: 'Une DGX Spark 128 Go ou deux de 64 Go ?',
+            a: 'Une machine 128 Go coûte moins cher : deux de 64 Go débutent à $9,998 contre $6,950. Deux unités ajoutent une seconde puce GB10, et NVIDIA annonce pour la paire des modèles jusqu’à 200B paramètres.',
+          },
+          {
+            q: 'La DGX Spark fait-elle tourner un modèle 70B ?',
+            a: 'Oui côté mémoire : NVIDIA annonce l’inférence jusqu’à 200B paramètres sur 128 Go et le fine-tuning jusqu’à 70B. Nous n’avons trouvé aucune vitesse 70B mesurée et vérifiable, nous n’en citons donc pas.',
+          },
         ],
       },
       sources: {
@@ -629,9 +746,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — Prix public conseillé de la Founders Edition relevé de $3,999 à $4,699, publié le 2026-02-25.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Signalé le 2026-10-03 : 128 Go à $6,950 et prix de départ des modèles OEM de 64 Go.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparaison de service vLLM publiée le 2026-07-06.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Décrit le Halo comme à peu près équivalent au DGX Spark sur de nombreux modèles.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Test de lancement publié le 2025-10-14, avec des résultats Ollama non optimisés.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test dont le titre compare le Spark au Ryzen AI Max+ 395 ; seul le titre a été lu.',
+          '[IAMNUC : DGX Spark Founders Edition](https://iamnuc.com/fr/dgx-spark/23810-dgx-spark-3760153658165.html) — prix en France, relevé le 2027-01-01.',
         ],
       },
     },
@@ -639,9 +756,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark : prix et caractéristiques pour l\'IA locale',
-      'description': 'NVIDIA DGX Spark prix : 128 Go Founders Edition $4,699 de liste, $6,950 signalé en 2026 ; 64 Go dès $4,999. Specs (GB10, 273 Go/s) et à qui il convient.',
+      'description': 'NVIDIA DGX Spark prix : 128 Go dès 9 400 € TTC en France, $6,950 aux États-Unis, 64 Go dès $4,999. Specs pour l’IA locale, alternatives et avis.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -654,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'fr',
       'url': 'https://www.promptquorum.com/fr/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'La Founders Edition du NVIDIA DGX Spark était listée à $4,699 en février 2026, un modèle 128 Go signalé à $6,950 le 2026-10-03 et le modèle OEM 64 Go dès $4,999. Machine GB10 pour CUDA, fine-tuning ou clustering de deux machines ; NVIDIA n\'indique que DGX OS (Linux).',
+      'articleBody': 'La NVIDIA DGX Spark 128 Go est affichée en France à partir de 9 400 € TTC et coûte $6,950 aux États-Unis depuis octobre 2026 ; les modèles OEM 64 Go débutent à $4,999. Elle vaut l’achat si vous avez besoin de CUDA, de fine-tuning ou de clustering et travaillez sous Linux ; pour Windows ou un prix plus bas, voyez les alternatives ci-dessous.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': "Acheteurs et développeurs qui envisagent le NVIDIA DGX Spark (GB10) comme station de travail IA locale" },
@@ -663,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -671,16 +788,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-ja.webp',
     title: 'ローカルAI向けNVIDIA DGX Sparkの価格と仕様',
-    seoTitle: 'NVIDIA DGX Spark 価格・仕様と向いている人',
+    seoTitle: 'NVIDIA DGX Spark価格｜ローカルAI・4台連結',
     intro:
       'NVIDIA DGX Sparkは、GB10 Grace Blackwell Superchipを中核とする重さ1.2kgのデスクトップコンピュータで、128GBのユニファイドメモリと、複数台を接続するための200Gbps ConnectX-7ネットワークアダプタを備えています。机の上でCUDAとNVIDIAのAIソフトウェアスタックを使いたい開発者向けの製品です。発売後に価格が上昇しているため、下の価格表では各行に情報源を明記しています。',
     metaDescription:
-      'NVIDIA DGX Sparkの価格：128GB版は定価$4,699、2026年に$6,950と報道、64GB版は$4,999から。GB10の仕様と向いている人を解説。',
+      'NVIDIA DGX Sparkの価格：米国で128GB版は$6,950、64GB版は$4,999から。ローカルAI向けの仕様、代替機との比較、向いている人を解説。',
     twitterDescription:
-      'ローカルAI向けNVIDIA DGX Spark: GB10の仕様、出典付きの米国価格、独立テストの結果、向いている人。ベンダー情報とサードパーティの報道に基づきます。',
+      'ローカルAI向けNVIDIA DGX Spark：日付入りの米国価格、GB10の仕様、第三者テスト、代替機、向いている人。',
     readTime: '8分で読める',
     educationalLevel: 'Intermediate',
     audience: 'ローカルAIワークステーションとしてNVIDIA DGX Spark（GB10）を検討している購入者と開発者',
@@ -693,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**NVIDIA DGX SparkのFounders Editionは2026年2月時点で$4,699、128GB版は2026-10-03に$6,950と報じられ、64GB版のOEMモデルは$4,999からです。** CUDA、ファインチューニング、2台クラスタリングが必要な開発者向けの、統合メモリ128GB（パートナー経由では64GB）のGB10デスクトップで、NVIDIAがOSとして挙げているのはLinuxベースのDGX OSのみです。',
+      '**NVIDIA DGX Sparkの128GB版は米国で2026年10月から$6,950、64GBのOEM版は$4,999からです。CUDA、ファインチューニング、複数台接続が必要でLinuxを使える人には買う価値があり、Windowsや低価格を重視する人は下の代替機を検討してください。**',
     quickAnswerTop: {
       ja: {
         question: 'ローカルAI向けにNVIDIA DGX Sparkを買う価値はありますか？',
@@ -701,11 +819,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'CUDAやNVIDIAのソフトウェアスタック、2台クラスタリングが必要で、Linuxを使える開発者に向いています。Windowsを使いたい人や、メモリ容量あたりの価格を重視する人にはあまり向きません。発売後に価格が上昇しているため、まず最新の掲載価格を比較してください。',
         bullets: [
           'ハードウェア: GB10、Arm 20コア、273GB/sの128GBユニファイドメモリ',
-          '価格: Founders Editionは$4,699（NVIDIA、2026-02-25）、OEMの64GB版は$4,999から（NVIDIA、2026-10-02）',
-          'StorageReviewのvLLMテスト（2026-07-06）: 18シナリオすべてでSparkがRyzen AI Haloを上回る。HotHardwareはほぼ同等と評価',
+          '価格：米国で128GB版$6,950（2026-10-03）、64GBのOEM版は$4,999から',
+          'StorageReviewのvLLMテスト（2026-07-06）：18シナリオすべてでSparkがRyzen AI Haloを上回る',
           'NVIDIAはOSとしてDGX OS（Ubuntuベース）を挙げており、Windowsの記載はなし',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -716,6 +834,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '独立した報道が示すこと', anchor: 'evidence' },
       { label: '向いている人と見送るべき人', anchor: 'fit' },
       { label: '同じクラスの代替機', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Sparkと代替2機種の比較', anchor: 'comparison' },
+      { label: 'NVIDIA DGX Sparkの購入先', anchor: 'buy' },
       { label: 'FAQ', anchor: 'faq' },
       { label: '情報源', anchor: 'sources' },
     ],
@@ -730,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'メモリ: 256ビットバス上の128GB LPDDR5xで273GB/s。NVIDIAは最大200Bパラメータのモデルの推論に対応すると述べています。',
-          '価格: Founders EditionのMSRPはNVIDIAによって引き上げられ、他の販売店では価格が異なります。価格表には行ごとに情報源と日付を記載しています。',
+          '価格：米国で128GB版は$6,950、64GBのOEM版は$4,999から。',
           '速度: StorageReviewのvLLMサービングテストでは、18シナリオすべてでSparkがAMD Ryzen AI Haloを上回りました。',
           'クラスタリング: 2つのQSFPポートを備えた200GbpsのConnectX-7で機器を接続できます。NVIDIAは4台で700Bパラメータに対応すると述べています。',
           'ソフトウェア: NVIDIAはOSとしてDGX OS（Ubuntuベース）を挙げています。Windowsが必要な人は、下の代替機を検討してください。',
@@ -741,15 +861,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'NVIDIA DGX Sparkの価格と入手性',
         itemHeadings: true,
         content:
-          '**米国価格はメモリ供給の影響で発売後に上昇しており、販売店によっても異なるため、最新の掲載内容を確認してください。** 記載の数値はすべて、示した情報源に基づく米ドルです。',
-        columns: ['構成', '米国価格', '情報源と日付', '状況'],
+          '**NVIDIA DGX Sparkの128GB版は米国で$6,950、64GBのOEM版は$4,999からです。** 価格は米ドル表記です。日本での価格は地域や販売店によって異なります。このクラスの全機種の比較は[ローカルAIワークステーション：Strix HaloとDGX Spark](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)をご覧ください。',
+        columns: ['構成', '価格', '情報源と日付', '状況'],
         rows: [
-          { '構成': '発売時価格、128GB', '米国価格': '$3,999', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': '下記の価格に置き換えられた' },
-          { '構成': 'Founders Edition、128GB', '米国価格': '$4,699', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': 'NVIDIA設定のMSRP。OEM機は対象外' },
-          { '構成': '128GB / 4TB', '米国価格': '$6,950', '情報源と日付': 'ServeTheHome、2026-10-03', '状況': '報道ベース。OEM価格は異なる' },
-          { '構成': '64GB（OEMのみ）', '米国価格': '$4,999から', '情報源と日付': 'NVIDIAブログ、2026-10-02', '状況': 'OEM 6社経由で2026-10-23から入手可能' },
+          { '構成': '128GB / 4TB、米国', '価格': '$6,950', '情報源と日付': 'ServeTheHome、2026-10-03', '状況': '現在の米国価格' },
+          { '構成': '64GB（OEMのみ）、米国', '価格': '$4,999から', '情報源と日付': 'NVIDIAブログ、2026-10-02', '状況': '2026-10-23から6社が販売' },
+          { '構成': 'Founders Edition 128GB、米国', '価格': '$4,699', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': '2026年10月に改定' },
+          { '構成': '発売時価格 128GB、米国', '価格': '$3,999', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': '改定済み' },
         ],
-        note: 'NVIDIAの製品ページには価格が載っておらず、NVIDIA Marketplaceと小売パートナーへ案内しています。2026-07-06公開のStorageReviewのレビューは、Founders Editionを$4,699とし、一部のOEM機は当時もなお$4,000前後で販売されていたと記しています。128GB機の現在の価格については情報源の間で食い違いがあるため、各行に日付を付けています。 価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+        note: 'NVIDIAの製品ページには価格が載っておらず、NVIDIA Marketplaceと小売パートナーへ案内しています。[ITmedia PC USER](https://www.itmedia.co.jp/pcuser/articles/2610/02/news072.html)は2026-10-02の時点で、日本国内価格の改定は発表されていないと報じています。',
       },
       overview: {
         id: 'overview',
@@ -785,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: '独立した報道が示すこと',
         content: [
-          '**数値が公開されている直接比較で確認できたのは、2026-07-06公開の[StorageReviewによるRyzen AI Haloのレビュー](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)のみで、vLLMの18シナリオすべてでSparkが上回りました。** テストはLinux上でバッチ64のオンラインサービングを行い、GPT OSS 120Bを含む6つのモデルを使用しています。Sparkは16シナリオで約1.9倍〜13.4倍、デコード中心の2つの実行では約11〜12%の差をつけました。同レビューは、Ryzen AI Haloには10GbEポートが1つしかなく、200Gのファブリックがないことにも触れています。一方、HotHardwareのHaloのレビューは、多くのモデルで両者はほぼ同等だと述べており、差はテスト条件によって変わります。',
+          '**数値が公開されている直接比較で確認できたのは、2026-07-06公開の[StorageReviewによるRyzen AI Haloのレビュー](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)のみで、vLLMの18シナリオすべてでSparkが上回りました。** テストはLinux上でバッチ64のオンラインサービングを行い、GPT OSS 120Bを含む6つのモデルを使用しています。Sparkは16シナリオで約1.9倍〜13.4倍、デコード中心の2つの実行では約11〜12%の差をつけました。同レビューは、Ryzen AI Haloには10GbEポートが1つしかなく、200Gのファブリックがないことにも触れています。',
           '**2025-10-14公開の[ServeTheHomeのローンチ時レビュー](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)は、チューニングなしのOllamaでgpt-oss 120Bが毎秒14.48トークン、gpt-oss 20Bがしばしば49超と測定しています。** 初期サンプルによるテストで、ディスプレイとアイドル時の電源状態に問題があったと報告しており、テストはLinuxのみです。コメント欄では120Bの数値に疑問を呈する読者もいたため、上限ではなく、初期設定のままの数値として扱ってください。',
           'Tom\'s Hardwareは、見出しでSparkがRyzen AI Max+ 395を上回るとする[DGX Sparkのレビュー](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)を公開していますが、読めたのは見出しだけだったため、数値は引用していません。公開されている結果は、ランタイムやソフトウェアのバージョンによっても変わります。',
         ],
@@ -808,9 +928,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '同じクラスの代替機',
         items: [
           '[Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMD自身の128GB開発者向けプラットフォーム。Windows 11 ProまたはLinuxに対応しますが、10GbEポートは1つで、StorageReviewのサービングテストではDGX Sparkより低速でした。',
-          '[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation): FrameworkとPhoronixによると、4.5Lの筐体で192GB構成を予約受付中。バッチの状況は同ページに記載しています。',
-          '[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation): Minisforumストアによると、128GBでデュアル10GbEとPCIe x16スロットを備えます（レビューによれば電気的にはx4）。',
+          '[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation): [Framework](https://frame.work/desktop)によると、4.5Lの筐体で192GB構成を予約受付中。バッチの状況は同ページに記載しています。',
+          '[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation)：仕様と日付入りの価格は専用ページをご覧ください。',
           '[ローカルAIワークステーション: Strix Halo vs. DGX Spark](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): このクラスの全機種を比較したカテゴリページ。',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Sparkと代替2機種の比較',
+        content:
+          '**DGX Sparkはクラスタ用の200Gbpsアダプタを備えています。AMD Ryzen AI Haloは10GbEポート1基で、2026年7月に$3,999と報じられました。** 各価格には報道日を付けています。',
+        columns: ['機種', 'メモリ', '帯域幅', '米国価格と日付', 'OS'],
+        rows: [
+          { '機種': 'NVIDIA DGX Spark', 'メモリ': '128GB', '帯域幅': '273GB/s', '米国価格と日付': '$6,950（2026-10-03）', 'OS': 'DGX OS（Linux）' },
+          { '機種': 'AMD Ryzen AI Halo', 'メモリ': '128GB', '帯域幅': '256GB/s', '米国価格と日付': '$3,999（2026-07-06）', 'OS': 'Windows 11 ProまたはLinux' },
+          { '機種': 'Framework Desktop', 'メモリ': '192GB', '帯域幅': '273GB/s', '米国価格と日付': '[frame.work](https://frame.work/desktop)', 'OS': 'Linux（192GB版はWindowsなし）' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'NVIDIA DGX Sparkの購入先',
+        content:
+          '**NVIDIAの製品ページから、NVIDIA Marketplaceと小売パートナーに進んで購入できます。** 手数料の発生しない通常のリンクです。',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'ja', 'NVIDIA製品ページ'),
         ],
       },
       faqSection: {
@@ -837,6 +978,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '64GBモデルでも同じソフトウェアが動きますか？',
             a: 'NVIDIAによれば、はい。同じGB10チップ、DGX OS、AIソフトウェアスタックを使用し、1台あたりの推論の上限は100Bパラメータとされています。',
           },
+          {
+            q: 'DGX Sparkは$6,950より安く買えますか？',
+            a: 'メモリを減らせば可能です。NVIDIAによると64GBのOEM版は$4,999からです。$6,950は米国の128GB / 4TB版の価格です。',
+          },
+          {
+            q: '128GB版1台と64GB版2台ではどちらがよいですか？',
+            a: '128GB版1台の方が安く済みます。64GB版2台は$9,998から、128GB版は$6,950です。2台構成ではGB10チップがもう1基増え、NVIDIAは2台で最大200Bパラメータのモデルに対応するとしています。',
+          },
+          {
+            q: 'DGX Sparkで70Bモデルは動きますか？',
+            a: 'メモリ上は可能です。NVIDIAは128GBで最大200Bパラメータの推論と、70Bまでのファインチューニングに対応するとしています。検証できる70Bの実測速度は見つからなかったため、記載していません。',
+          },
         ],
       },
       sources: {
@@ -848,9 +1001,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713)：Founders EditionのMSRPを$3,999から$4,699へ引き上げ、2026-02-25投稿。',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)：2026-10-03の報道: 128GB版$6,950とOEM 64GB版の開始価格。',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：2026-07-06公開のvLLMサービング比較。',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4)：Haloは多くのモデルでDGX Sparkとほぼ同等と評価。',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)：2025-10-14公開のローンチ時レビュー。チューニングなしのOllama結果を掲載。',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：見出しでSparkとRyzen AI Max+ 395を比較するレビュー。読めたのは見出しのみ。',
+          '[ITmedia PC USER：DGX Sparkの64GB版と価格改定](https://www.itmedia.co.jp/pcuser/articles/2610/02/news072.html) — 2026-10-02。日本国内価格の改定は未発表と報道。',
         ],
       },
     },
@@ -858,9 +1011,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'ローカルAI向けNVIDIA DGX Sparkの価格と仕様',
-      'description': 'NVIDIA DGX Sparkの価格：128GB版は定価$4,699、2026年に$6,950と報道、64GB版は$4,999から。GB10の仕様と向いている人を解説。',
+      'description': 'NVIDIA DGX Sparkの価格：米国で128GB版は$6,950、64GB版は$4,999から。ローカルAI向けの仕様、代替機との比較、向いている人を解説。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -872,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'ja',
       'url': 'https://www.promptquorum.com/ja/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'NVIDIA DGX SparkのFounders Editionは2026年2月時点で$4,699、128GB版は2026-10-03に$6,950と報じられ、64GB版のOEMモデルは$4,999からです。 CUDA、ファインチューニング、2台クラスタリングが必要な開発者向けの、統合メモリ128GB（パートナー経由では64GB）のGB10デスクトップで、NVIDIAがOSとして挙げているのはLinuxベースのDGX OSのみです。',
+      'articleBody': 'NVIDIA DGX Sparkの128GB版は米国で2026年10月から$6,950、64GBのOEM版は$4,999からです。CUDA、ファインチューニング、複数台接続が必要でLinuxを使える人には買う価値があり、Windowsや低価格を重視する人は下の代替機を検討してください。',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'ローカルAIワークステーションとしてNVIDIA DGX Spark（GB10）を検討している購入者と開発者' },
@@ -881,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -889,16 +1042,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-zh.webp',
     title: '用于本地AI的NVIDIA DGX Spark价格与规格',
-    seoTitle: 'NVIDIA DGX Spark价格、规格及适合人群',
+    seoTitle: 'NVIDIA DGX Spark价格与本地AI：最多四台互联',
     intro:
       'NVIDIA DGX Spark是一台重1.2 kg的桌面电脑，搭载GB10 Grace Blackwell Superchip，配有128 GB统一内存和一块200 Gbps的ConnectX-7网络适配器，可用于多台机器互联。它面向希望在桌面上使用CUDA和NVIDIA AI软件栈的开发者。自发布以来其价格已经上涨，因此下方价格表为每一行都标注了来源。',
     metaDescription:
-      'NVIDIA DGX Spark价格：128 GB版标价$4,699，2026年据报道$6,950；64 GB版$4,999起。含GB10规格及适合人群。',
+      'NVIDIA DGX Spark价格：美国128 GB版$6,950，64 GB版$4,999起。介绍本地AI相关规格、两款替代机型对比，以及哪些用户适合购买。',
     twitterDescription:
-      'NVIDIA DGX Spark本地AI指南：有来源的GB10规格和美国价格、独立测试结果以及适合人群。基于厂商数据和第三方报道。',
+      '用于本地AI的NVIDIA DGX Spark：带日期的美国价格、GB10规格、第三方测试、替代机型与适合人群。',
     readTime: '阅读约8分钟',
     educationalLevel: 'Intermediate',
     audience: '正在考虑将NVIDIA DGX Spark (GB10) 用作本地AI工作站的买家和开发者',
@@ -911,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark 对比 ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**NVIDIA DGX Spark Founders Edition在2026年2月的标价为$4,699，128 GB机型于2026-10-03据报道为$6,950，64 GB的OEM机型起价$4,999。** 它是一台GB10桌面机，配备128 GB（经合作伙伴为64 GB）统一内存，面向需要CUDA、微调或双机互联的开发者，且NVIDIA列出的操作系统仅有基于Linux的DGX OS。',
+      '**NVIDIA DGX Spark的128 GB版自2026年10月起在美国售价$6,950，64 GB的OEM版本$4,999起。如果你需要CUDA、微调或多机互联，并且使用Linux，它值得购买；若需要Windows或更低价格，请看下面的替代机型。**',
     quickAnswerTop: {
       zh: {
         question: 'NVIDIA DGX Spark值得买来做本地AI吗？',
@@ -919,11 +1073,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '它适合需要CUDA、NVIDIA软件栈或双机互联、且能使用Linux的开发者。对于想用Windows或在意每GB内存价格的买家，它就不那么合适。自发布以来价格已经上涨，请先对比当前报价。',
         bullets: [
           '硬件：GB10，20个Arm核心，128 GB统一内存，273 GB/s',
-          '价格：Founders Edition $4,699（NVIDIA，2026-02-25）；64 GB OEM机型$4,999起（NVIDIA，2026-10-02）',
-          'StorageReview的vLLM测试（2026-07-06）：Spark在全部18个场景中领先Ryzen AI Halo；HotHardware则认为两者大致相当',
+          '价格：美国128 GB版$6,950（2026-10-03）；64 GB OEM版$4,999起',
+          'StorageReview的vLLM测试（2026-07-06）：Spark在全部18个场景中领先Ryzen AI Halo',
           'NVIDIA将DGX OS（基于Ubuntu）列为操作系统，未列出Windows',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -934,6 +1088,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '独立报道显示了什么', anchor: 'evidence' },
       { label: '适合谁，谁该跳过', anchor: 'fit' },
       { label: '同级别的替代品', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark与两款替代机型对比', anchor: 'comparison' },
+      { label: '在哪里购买NVIDIA DGX Spark', anchor: 'buy' },
       { label: '常见问题', anchor: 'faq' },
       { label: '来源', anchor: 'sources' },
     ],
@@ -948,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '内存：128 GB LPDDR5x，256位总线，273 GB/s；NVIDIA声明可推理最高200B参数的模型。',
-          '价格：Founders Edition的建议零售价已被NVIDIA上调，其他卖家的价格各不相同；价格表为每一行标注了来源和日期。',
+          '价格：美国128 GB版$6,950；64 GB OEM版$4,999起。',
           '速度：在StorageReview的vLLM服务测试中，Spark在全部18个场景中领先AMD Ryzen AI Halo。',
           '互联：200 Gbps 的 ConnectX-7（两个QSFP端口）可连接多台机器；NVIDIA声明四台系统可支持700B参数。',
           '软件：NVIDIA将DGX OS（基于Ubuntu）列为操作系统。需要Windows的买家应查看下方的替代品。',
@@ -959,15 +1115,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'NVIDIA DGX Spark价格与供货',
         itemHeadings: true,
         content:
-          '**自发布以来，美国价格因内存供应而上涨，且因卖家而异，因此请查看实时报价。** 所有数字均为来自所述来源的美元价格。',
-        columns: ['配置', '美国价格', '来源与日期', '状态'],
+          '**NVIDIA DGX Spark的128 GB版在美国售价$6,950，64 GB的OEM版本$4,999起。** 下单前请查看实时报价，因为不同卖家价格不同。同级别全部机型对比见[本地AI工作站：Strix Halo与DGX Spark](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)。',
+        columns: ['配置', '价格', '来源与日期', '状态'],
         rows: [
-          { '配置': '发布价，128 GB', '美国价格': '$3,999', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': '已被下方价格取代' },
-          { '配置': 'Founders Edition，128 GB', '美国价格': '$4,699', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': 'NVIDIA设定的建议零售价；不涵盖OEM系统' },
-          { '配置': '128 GB / 4 TB', '美国价格': '$6,950', '来源与日期': 'ServeTheHome，2026-10-03', '状态': '据报道；OEM价格各异' },
-          { '配置': '64 GB（仅限OEM）', '美国价格': '$4,999起', '来源与日期': 'NVIDIA博客，2026-10-02', '状态': '2026-10-23起通过六家OEM供货' },
+          { '配置': '128 GB / 4 TB，美国', '价格': '$6,950', '来源与日期': 'ServeTheHome，2026-10-03', '状态': '当前美国价格' },
+          { '配置': '64 GB（仅OEM），美国', '价格': '$4,999起', '来源与日期': 'NVIDIA博客，2026-10-02', '状态': '2026-10-23起由六家OEM销售' },
+          { '配置': 'Founders Edition 128 GB，美国', '价格': '$4,699', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': '已于2026年10月调整' },
+          { '配置': '发布价 128 GB，美国', '价格': '$3,999', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': '已调整' },
         ],
-        note: 'NVIDIA的产品页面没有标价，而是引导买家前往NVIDIA Marketplace和零售合作伙伴。StorageReview于2026-07-06发布的评测将Founders Edition定价为$4,699，并指出部分OEM系统仍以接近$4,000的价格销售。我们的来源对如今128 GB机型的价格说法不一，这正是每一行都标注日期的原因。',
+        note: 'NVIDIA产品页面不显示价格，而是引导买家前往NVIDIA Marketplace和零售合作伙伴。',
       },
       overview: {
         id: 'overview',
@@ -1003,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: '独立报道显示了什么',
         content: [
-          '**我们找到的、有公开数据的正面对比，是[StorageReview对Ryzen AI Halo的评测](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)（发布于2026-07-06），其中Spark在全部18个vLLM场景中领先。** 该测试在Linux上以批量64对六个模型（包括GPT OSS 120B）进行在线服务。Spark在16个场景中领先约1.9倍至13.4倍，在两个解码密集型运行中领先约11-12%。同一评测指出，Ryzen AI Halo只有一个10GbE端口，没有200G互联。HotHardware对Halo的评测则称两台机器在许多模型上大致相当，因此差距取决于测试设置。',
+          '**我们找到的、有公开数据的正面对比，是[StorageReview对Ryzen AI Halo的评测](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)（发布于2026-07-06），其中Spark在全部18个vLLM场景中领先。** 该测试在Linux上以批量64对六个模型（包括GPT OSS 120B）进行在线服务。Spark在16个场景中领先约1.9倍至13.4倍，在两个解码密集型运行中领先约11-12%。同一评测指出，Ryzen AI Halo只有一个10GbE端口，没有200G互联。',
           '**[ServeTheHome的发布评测](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)（发布于2025-10-14）测得未调优的Ollama运行gpt-oss 120B为每秒14.48个token，运行gpt-oss 20B则常常超过49。** 该评测使用的是早期样机，报告了显示和空闲电源状态方面的问题，且仅在Linux上测试。评论区的读者对120B的数字提出了质疑，因此请把它视为开箱即用的数字，而不是上限。',
           'Tom\'s Hardware发表了一篇[DGX Spark评测](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)，其标题称Spark胜过Ryzen AI Max+ 395；我们只能读到标题，因此不引用其中任何数字。已发布的结果也会随运行时和软件版本而变化。',
         ],
@@ -1026,9 +1182,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '同级别的替代品',
         items: [
           '[Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)：AMD的128 GB开发者平台，可选Windows 11 Pro或Linux，但只有一个10GbE端口，在StorageReview的服务测试中速度较慢。',
-          '[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)：据Framework和Phoronix报道，提供4.5升机箱的192 GB预订配置；批次状态见其页面。',
-          '[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)：128 GB，配双10GbE和PCIe x16插槽（据评测，电气上为x4），依据Minisforum商店。',
+          '[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)：据[Framework](https://frame.work/desktop)介绍，提供4.5升机箱的192 GB预订配置；批次状态见其页面。',
+          '[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)：规格与带日期的价格见其专页。',
           '[本地AI工作站：Strix Halo对比DGX Spark](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)：对这一类别所有机器的分类对比。',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark与两款替代机型对比',
+        content:
+          '**DGX Spark配有用于集群的200 Gbps网络适配器；AMD Ryzen AI Halo只有一个10GbE接口，2026年7月报道价格为$3,999。** 每个价格都标注了报道日期。',
+        columns: ['机型', '内存', '带宽', '美国价格与日期', '操作系统'],
+        rows: [
+          { '机型': 'NVIDIA DGX Spark', '内存': '128 GB', '带宽': '273 GB/s', '美国价格与日期': '$6,950（2026-10-03）', '操作系统': 'DGX OS（Linux）' },
+          { '机型': 'AMD Ryzen AI Halo', '内存': '128 GB', '带宽': '256 GB/s', '美国价格与日期': '$3,999（2026-07-06）', '操作系统': 'Windows 11 Pro或Linux' },
+          { '机型': 'Framework Desktop', '内存': '192 GB', '带宽': '273 GB/s', '美国价格与日期': '[frame.work](https://frame.work/desktop)', '操作系统': 'Linux；192 GB版无Windows' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: '在哪里购买NVIDIA DGX Spark',
+        content:
+          '**可通过NVIDIA产品页面前往NVIDIA Marketplace和零售合作伙伴购买。** 这些是普通链接，不产生佣金。',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'zh', 'NVIDIA产品页面'),
         ],
       },
       faqSection: {
@@ -1055,6 +1232,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '64 GB机型运行相同的软件吗？',
             a: '是的，据NVIDIA称。它使用相同的GB10芯片、DGX OS和AI软件栈，单机推理的声明上限为100B参数。',
           },
+          {
+            q: '能以低于$6,950的价格买到DGX Spark吗？',
+            a: '可以，但内存更小：NVIDIA称64 GB的OEM版本$4,999起。$6,950是美国128 GB / 4 TB版的价格。',
+          },
+          {
+            q: '买一台128 GB版还是两台64 GB版？',
+            a: '一台128 GB版更便宜：两台64 GB版$9,998起，而128 GB版为$6,950。两台会多一颗GB10芯片，NVIDIA称两台组合支持最多200B参数的模型。',
+          },
+          {
+            q: 'DGX Spark能运行70B模型吗？',
+            a: '从内存看可以：NVIDIA称128 GB支持最多200B参数的推理和最多70B的微调。我们没有找到可核实的70B实测速度，因此不给出数值。',
+          },
         ],
       },
       sources: {
@@ -1066,7 +1255,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713)：Founders Edition建议零售价从$3,999上调至$4,699，发布于2026-02-25。',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)：2026-10-03报道：128 GB为$6,950，以及64 GB OEM起售价。',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：2026-07-06发布的vLLM服务对比。',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4)：称Halo在许多模型上与DGX Spark大致相当。',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)：2025-10-14发布的发布评测，含未调优的Ollama结果。',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：标题将Spark与Ryzen AI Max+ 395对比的评测；仅阅读了标题。',
         ],
@@ -1076,9 +1264,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': '用于本地AI的NVIDIA DGX Spark价格与规格',
-      'description': 'NVIDIA DGX Spark价格：128 GB版标价$4,699，2026年据报道$6,950；64 GB版$4,999起。含GB10规格及适合人群。',
+      'description': 'NVIDIA DGX Spark价格：美国128 GB版$6,950，64 GB版$4,999起。介绍本地AI相关规格、两款替代机型对比，以及哪些用户适合购买。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1090,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'zh',
       'url': 'https://www.promptquorum.com/zh/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'NVIDIA DGX Spark Founders Edition在2026年2月的标价为$4,699，128 GB机型于2026-10-03据报道为$6,950，64 GB的OEM机型起价$4,999。 它是一台GB10桌面机，配备128 GB（经合作伙伴为64 GB）统一内存，面向需要CUDA、微调或双机互联的开发者，且NVIDIA列出的操作系统仅有基于Linux的DGX OS。',
+      'articleBody': 'NVIDIA DGX Spark的128 GB版自2026年10月起在美国售价$6,950，64 GB的OEM版本$4,999起。如果你需要CUDA、微调或多机互联，并且使用Linux，它值得购买；若需要Windows或更低价格，请看下面的替代机型。',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': '正在考虑将NVIDIA DGX Spark (GB10) 用作本地AI工作站的买家和开发者' },
@@ -1099,7 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1107,16 +1295,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-es.webp',
     title: 'NVIDIA DGX Spark: precio y especificaciones para IA local',
-    seoTitle: 'NVIDIA DGX Spark: precio, specs y para quién es ideal',
+    seoTitle: 'NVIDIA DGX Spark precio: IA local, clúster de hasta 4',
     intro:
       'La NVIDIA DGX Spark es un ordenador de sobremesa de 1.2 kg construido en torno al GB10 Grace Blackwell Superchip, con 128 GB de memoria unificada y un adaptador de red ConnectX-7 de 200 Gbps para enlazar equipos. Está dirigida a desarrolladores que quieren CUDA y el software de IA de NVIDIA en su escritorio. Su precio ha subido desde el lanzamiento, así que la tabla de precios de abajo cita una fuente para cada línea.',
     metaDescription:
-      'NVIDIA DGX Spark precio: 128 GB Founders Edition $4,699 de lista, $6,950 informado en 2026; 64 GB desde $4,999. Specs (GB10, 273 GB/s) y para quién es.',
+      'NVIDIA DGX Spark precio: 128 GB por 7.999 € en España y $6,950 en EE. UU., 64 GB desde $4,999. Specs para IA local, alternativas y para quién es.',
     twitterDescription:
-      'NVIDIA DGX Spark para IA local: specs del GB10 y precios en EE. UU. con fuentes, resultados de pruebas independientes y para quién es. Basado en datos del fabricante e informes de terceros.',
+      'NVIDIA DGX Spark para IA local: precios con fecha en España y EE. UU., specs del GB10, pruebas de terceros, alternativas y para quién es.',
     readTime: '8 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores y desarrolladores que consideran la NVIDIA DGX Spark (GB10) como estación de trabajo de IA local',
@@ -1129,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**La Founders Edition de la NVIDIA DGX Spark figuraba a $4,699 en febrero de 2026, una de 128 GB se informó a $6,950 el 2026-10-03 y la OEM de 64 GB desde $4,999. GB10 para CUDA, fine-tuning o clustering de dos cajas; NVIDIA solo indica DGX OS (Linux).**',
+      '**La NVIDIA DGX Spark de 128 GB cuesta 7.999 € en PcComponentes en España y $6,950 en EE. UU. desde octubre de 2026; los modelos OEM de 64 GB parten de $4,999. Merece la compra si necesitas CUDA, fine-tuning o clústeres y trabajas en Linux; si quieres Windows o pagar menos, mira las alternativas de abajo.**',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena comprar la NVIDIA DGX Spark para IA local?',
@@ -1137,11 +1326,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Encaja con desarrolladores que necesitan CUDA, el software de NVIDIA o clustering de dos cajas, y que pueden usar Linux. Encaja peor con quienes quieren Windows o un precio bajo por gigabyte de memoria. Los precios han subido desde el lanzamiento, así que compara primero los anuncios actuales.',
         bullets: [
           'Hardware: GB10, 20 núcleos Arm, 128 GB de memoria unificada a 273 GB/s',
-          'Precio: Founders Edition $4,699 (NVIDIA, 2026-02-25); modelos OEM de 64 GB desde $4,999 (NVIDIA, 2026-10-02)',
-          'Prueba de vLLM de StorageReview (2026-07-06): la Spark por delante del Ryzen AI Halo en los 18 escenarios; HotHardware los ve más o menos equivalentes',
+          'Precio: 7.999 € en España (2027-01-01); $6,950 por 128 GB en EE. UU. (2026-10-03); modelos OEM de 64 GB desde $4,999',
+          'Prueba vLLM de StorageReview (2026-07-06): la Spark por delante del Ryzen AI Halo en los 18 escenarios',
           'NVIDIA indica DGX OS (basado en Ubuntu) como sistema operativo; no menciona Windows',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -1152,6 +1341,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qué muestran los informes independientes', anchor: 'evidence' },
       { label: 'Para quién es y quién debe descartarla', anchor: 'fit' },
       { label: 'Alternativas de la misma clase', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark frente a dos alternativas', anchor: 'comparison' },
+      { label: 'Dónde comprar la NVIDIA DGX Spark', anchor: 'buy' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
       { label: 'Fuentes', anchor: 'sources' },
     ],
@@ -1166,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Memoria: 128 GB de LPDDR5x en un bus de 256 bits a 273 GB/s; NVIDIA indica inferencia con modelos de hasta 200B parámetros.',
-          'Precio: NVIDIA subió el MSRP de la Founders Edition y otros vendedores difieren; la tabla de precios cita una fuente y una fecha por línea.',
+          'Precio: 128 GB por 7.999 € en España y $6,950 en EE. UU.; modelos OEM de 64 GB desde $4,999.',
           'Velocidad: en la prueba de servicio con vLLM de StorageReview, la Spark superó al AMD Ryzen AI Halo en los 18 escenarios.',
           'Clustering: ConnectX-7 de 200 Gbps con dos puertos QSFP enlaza equipos; NVIDIA indica 700B parámetros con cuatro sistemas.',
           'Software: NVIDIA indica DGX OS (basado en Ubuntu) como sistema operativo. Quien necesite Windows debería mirar las alternativas de abajo.',
@@ -1177,15 +1368,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Precio de la NVIDIA DGX Spark y disponibilidad',
         itemHeadings: true,
         content:
-          '**Los precios en EE. UU. han subido desde el lanzamiento por el suministro de memoria y difieren según el vendedor, así que consulta el anuncio en vivo.** Todas las cifras son dólares estadounidenses de la fuente indicada.',
-        columns: ['Configuración', 'Precio en EE. UU.', 'Fuente y fecha', 'Estado'],
+          '**La NVIDIA DGX Spark de 128 GB cuesta 7.999 € en PcComponentes en España y $6,950 en EE. UU.** Los modelos OEM de 64 GB parten de $4,999. Comprueba el anuncio antes de pedirla, porque el precio cambia según el vendedor. Para comparar todos los equipos de esta clase, consulta [Workstations de IA local: Strix Halo vs. DGX Spark](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).',
+        columns: ['Configuración', 'Precio', 'Fuente y fecha', 'Estado'],
         rows: [
-          { 'Configuración': 'Precio de lanzamiento, 128 GB', 'Precio en EE. UU.': '$3,999', 'Fuente y fecha': 'Foro de desarrolladores de NVIDIA, 2026-02-25', 'Estado': 'Sustituido por el precio de abajo' },
-          { 'Configuración': 'Founders Edition, 128 GB', 'Precio en EE. UU.': '$4,699', 'Fuente y fecha': 'Foro de desarrolladores de NVIDIA, 2026-02-25', 'Estado': 'MSRP fijado por NVIDIA; no incluye sistemas OEM' },
-          { 'Configuración': '128 GB / 4 TB', 'Precio en EE. UU.': '$6,950', 'Fuente y fecha': 'ServeTheHome, 2026-10-03', 'Estado': 'Informado; los precios OEM varían' },
-          { 'Configuración': '64 GB (solo OEM)', 'Precio en EE. UU.': 'Desde $4,999', 'Fuente y fecha': 'Blog de NVIDIA, 2026-10-02', 'Estado': 'Disponible desde el 2026-10-23 con seis OEM' },
+          { 'Configuración': '128 GB / 4 TB, España', 'Precio': '7.999 €', 'Fuente y fecha': '[PcComponentes](https://www.pccomponentes.com/mini-pc-pc-sobremesa-nvidia-dgx-spark-gb10-128gb-4tb-ssd-nvidia-blackwell-dgx-os-wifi7-bluetooth-54), 2027-01-01', 'Estado': 'Precio de oferta a la lectura' },
+          { 'Configuración': '128 GB / 4 TB, EE. UU.', 'Precio': '$6,950', 'Fuente y fecha': 'ServeTheHome, 2026-10-03', 'Estado': 'Precio actual en EE. UU.' },
+          { 'Configuración': '64 GB (solo OEM), EE. UU.', 'Precio': 'Desde $4,999', 'Fuente y fecha': 'Blog de NVIDIA, 2026-10-02', 'Estado': 'Vía seis OEM desde 2026-10-23' },
+          { 'Configuración': 'Founders Edition 128 GB, EE. UU.', 'Precio': '$4,699', 'Fuente y fecha': 'Foro de desarrolladores NVIDIA, 2026-02-25', 'Estado': 'Sustituido en octubre de 2026' },
+          { 'Configuración': 'Precio de lanzamiento 128 GB, EE. UU.', 'Precio': '$3,999', 'Fuente y fecha': 'Foro de desarrolladores NVIDIA, 2026-02-25', 'Estado': 'Sustituido' },
         ],
-        note: 'La página de producto de NVIDIA no muestra precio y remite a los compradores al NVIDIA Marketplace y a socios minoristas. La reseña de StorageReview, publicada el 2026-07-06, situó la Founders Edition en $4,699 y señaló que algunos sistemas OEM aún se vendían cerca de $4,000. Nuestras fuentes se contradicen sobre cuánto cuesta hoy una unidad de 128 GB, por eso cada línea lleva fecha. Los precios en tu país pueden variar según impuestos locales.',
+        note: 'La página de producto de NVIDIA no muestra precio y remite a la NVIDIA Marketplace y a distribuidores asociados.',
       },
       overview: {
         id: 'overview',
@@ -1221,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: 'Qué muestran los informes independientes',
         content: [
-          '**El cara a cara con cifras publicadas que encontramos es la [reseña del Ryzen AI Halo de StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publicada el 2026-07-06, en la que la Spark ganó en los 18 escenarios de vLLM.** La prueba usó servicio en línea en Linux con batch 64 y seis modelos, entre ellos GPT OSS 120B. La Spark fue más rápida entre aproximadamente 1.9x y 13.4x en 16 escenarios y en torno a un 11-12% en dos ejecuciones centradas en la decodificación. La misma reseña señala que el Ryzen AI Halo tiene un único puerto 10GbE y ninguna red de 200G. En cambio, la reseña de HotHardware sobre el Halo describió las dos máquinas como más o menos equivalentes en muchos modelos, así que la diferencia depende de la configuración de la prueba.',
+          '**El cara a cara con cifras publicadas que encontramos es la [reseña del Ryzen AI Halo de StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publicada el 2026-07-06, en la que la Spark ganó en los 18 escenarios de vLLM.** La prueba usó servicio en línea en Linux con batch 64 y seis modelos, entre ellos GPT OSS 120B. La Spark fue más rápida entre aproximadamente 1.9x y 13.4x en 16 escenarios y en torno a un 11-12% en dos ejecuciones centradas en la decodificación. La misma reseña señala que el Ryzen AI Halo tiene un único puerto 10GbE y ninguna red de 200G.',
           '**La [reseña de lanzamiento de ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publicada el 2025-10-14, midió Ollama sin ajustes en 14.48 tokens por segundo con gpt-oss 120B y a menudo más de 49 con gpt-oss 20B.** Describe una muestra temprana, informa de problemas de pantalla y de estados de bajo consumo, y probó solo Linux. Lectores en sus comentarios cuestionaron la cifra del 120B, así que tómala como un valor de fábrica, no como un techo.',
           'Tom\'s Hardware publicó una [reseña de la DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) cuyo titular dice que la Spark supera al Ryzen AI Max+ 395; solo pudimos leer el titular, así que no citamos ninguna cifra de ella. Los resultados publicados también cambian según el runtime y la versión del software.',
         ],
@@ -1244,9 +1436,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativas de la misma clase',
         items: [
           '[Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation): la plataforma de desarrollo de 128 GB de AMD con Windows 11 Pro o Linux, pero con un único puerto 10GbE y más lenta en la prueba de servicio de StorageReview.',
-          '[Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation): ofrece una configuración de 192 GB en reserva en un chasis de 4.5 L, según Framework y Phoronix; el estado de los lotes está en su página.',
-          '[Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation): 128 GB con doble 10GbE y una ranura PCIe x16 (x4 eléctricamente, según las reseñas), según la tienda de Minisforum.',
+          '[Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation): ofrece una configuración de 192 GB en reserva en un chasis de 4.5 L, según [Framework](https://frame.work/desktop); el estado de los lotes está en su página.',
+          '[Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation): sus especificaciones y precios con fecha están en su página.',
           '[Estaciones de trabajo de IA local: Strix Halo vs. DGX Spark](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): la comparativa de categoría con todas las máquinas de esta clase.',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark frente a dos alternativas',
+        content:
+          '**La DGX Spark incorpora un adaptador de 200 Gbps para clústeres; el AMD Ryzen AI Halo tiene un puerto 10GbE y se publicó a $3,999 en julio de 2026.** Cada precio indica su fecha de publicación.',
+        columns: ['Equipo', 'Memoria', 'Ancho de banda', 'Precio EE. UU. y fecha', 'Sistema operativo'],
+        rows: [
+          { 'Equipo': 'NVIDIA DGX Spark', 'Memoria': '128 GB', 'Ancho de banda': '273 GB/s', 'Precio EE. UU. y fecha': '$6,950 (2026-10-03)', 'Sistema operativo': 'DGX OS (Linux)' },
+          { 'Equipo': 'AMD Ryzen AI Halo', 'Memoria': '128 GB', 'Ancho de banda': '256 GB/s', 'Precio EE. UU. y fecha': '$3,999 (2026-07-06)', 'Sistema operativo': 'Windows 11 Pro o Linux' },
+          { 'Equipo': 'Framework Desktop', 'Memoria': '192 GB', 'Ancho de banda': '273 GB/s', 'Precio EE. UU. y fecha': '[frame.work](https://frame.work/desktop)', 'Sistema operativo': 'Linux; sin Windows en 192 GB' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'Dónde comprar la NVIDIA DGX Spark',
+        content:
+          '**Puedes comprarla en PcComponentes o desde la página de producto de NVIDIA, que enlaza a la Marketplace y a distribuidores.** Son enlaces simples, sin comisión.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'pccomponentes', 'es', 'Ver en PcComponentes'),
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'es', 'Página de NVIDIA'),
         ],
       },
       faqSection: {
@@ -1273,6 +1487,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿El modelo de 64 GB ejecuta el mismo software?',
             a: 'Sí, según NVIDIA. Usa el mismo chip GB10, DGX OS y pila de software de IA, con un límite indicado de 100B parámetros para inferencia en una sola unidad.',
           },
+          {
+            q: '¿Se puede comprar una DGX Spark por menos de $6,950?',
+            a: 'Sí, con menos memoria: según NVIDIA, los modelos OEM de 64 GB parten de $4,999. La cifra de $6,950 es del modelo de 128 GB / 4 TB en EE. UU.',
+          },
+          {
+            q: '¿Una DGX Spark de 128 GB o dos de 64 GB?',
+            a: 'Una de 128 GB sale más barata: dos de 64 GB parten de $9,998 frente a $6,950. Dos unidades añaden un segundo chip GB10, y NVIDIA indica modelos de hasta 200B parámetros para la pareja.',
+          },
+          {
+            q: '¿Puede la DGX Spark ejecutar un modelo de 70B?',
+            a: 'Por memoria sí: NVIDIA indica inferencia de hasta 200B parámetros en 128 GB y fine-tuning de hasta 70B. No encontramos ninguna velocidad medida con 70B que pudiéramos verificar, así que no damos ninguna.',
+          },
         ],
       },
       sources: {
@@ -1284,9 +1510,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — MSRP de la Founders Edition subido de $3,999 a $4,699, publicado el 2026-02-25.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Informado el 2026-10-03: 128 GB a $6,950 y precio inicial OEM de 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparación de servicio con vLLM publicada el 2026-07-06.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Describe el Halo como más o menos equivalente a la DGX Spark en muchos modelos.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Reseña de lanzamiento publicada el 2025-10-14 con resultados de Ollama sin ajustes.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Reseña cuyo titular compara la Spark con el Ryzen AI Max+ 395; solo se leyó el titular.',
+          '[PcComponentes: NVIDIA DGX Spark](https://www.pccomponentes.com/mini-pc-pc-sobremesa-nvidia-dgx-spark-gb10-128gb-4tb-ssd-nvidia-blackwell-dgx-os-wifi7-bluetooth-54) — precio en España, leído el 2027-01-01.',
         ],
       },
     },
@@ -1294,9 +1520,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark: precio y especificaciones para IA local',
-      'description': 'NVIDIA DGX Spark precio: 128 GB Founders Edition $4,699 de lista, $6,950 informado en 2026; 64 GB desde $4,999. Specs (GB10, 273 GB/s) y para quién es.',
+      'description': 'NVIDIA DGX Spark precio: 128 GB por 7.999 € en España y $6,950 en EE. UU., 64 GB desde $4,999. Specs para IA local, alternativas y para quién es.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1309,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'es',
       'url': 'https://www.promptquorum.com/es/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'La Founders Edition de la NVIDIA DGX Spark figuraba a $4,699 en febrero de 2026, una de 128 GB se informó a $6,950 el 2026-10-03 y la OEM de 64 GB desde $4,999. GB10 para CUDA, fine-tuning o clustering de dos cajas; NVIDIA solo indica DGX OS (Linux).',
+      'articleBody': 'La NVIDIA DGX Spark de 128 GB cuesta 7.999 € en PcComponentes en España y $6,950 en EE. UU. desde octubre de 2026; los modelos OEM de 64 GB parten de $4,999. Merece la compra si necesitas CUDA, fine-tuning o clústeres y trabajas en Linux; si quieres Windows o pagar menos, mira las alternativas de abajo.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'Compradores y desarrolladores que consideran la NVIDIA DGX Spark (GB10) como estación de trabajo de IA local' },
@@ -1318,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1326,16 +1552,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-pt.webp',
     title: 'NVIDIA DGX Spark: preço e especificações para IA local',
-    seoTitle: 'NVIDIA DGX Spark: preço, specs e para quem serve',
+    seoTitle: 'NVIDIA DGX Spark preço: IA local, cluster de até 4',
     intro:
       'O NVIDIA DGX Spark é um computador de mesa de 1.2 kg construído em torno do GB10 Grace Blackwell Superchip, com 128 GB de memória unificada e um adaptador de rede ConnectX-7 de 200 Gbps para ligar caixas entre si. Ele se destina a desenvolvedores que querem CUDA e a pilha de software de IA da NVIDIA em cima da mesa. O preço subiu desde o lançamento, por isso a tabela de preços abaixo indica a fonte de cada linha.',
     metaDescription:
-      'NVIDIA DGX Spark preço: 128 GB $4,699 de lista, $6,950 reportado em 2026; 64 GB a partir de $4,999. Specs (GB10, 273 GB/s) e para quem serve.',
+      'NVIDIA DGX Spark preço: 128 GB por $6,950 e 64 GB a partir de $4,999 nos EUA. Specs para IA local, alternativas comparadas e para quem vale a compra.',
     twitterDescription:
-      'NVIDIA DGX Spark para IA local: specs do GB10 e preços nos EUA com fonte, resultados de testes independentes e para quem serve. Baseado em dados do fabricante e relatos de terceiros.',
+      'NVIDIA DGX Spark para IA local: preços nos EUA com data, specs do GB10, testes de terceiros, alternativas e para quem serve.',
     readTime: '8 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores e desenvolvedores que avaliam o NVIDIA DGX Spark (GB10) como workstation de IA local',
@@ -1348,7 +1575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**A Founders Edition do NVIDIA DGX Spark estava listada a $4,699 em fevereiro de 2026, uma de 128 GB foi reportada a $6,950 em 2026-10-03 e a OEM de 64 GB desde $4,999. Desktop GB10 para CUDA, fine-tuning ou clustering de duas caixas; a NVIDIA lista só DGX OS (Linux).**',
+      '**A NVIDIA DGX Spark de 128 GB custa $6,950 nos EUA desde outubro de 2026, e os modelos OEM de 64 GB começam em $4,999; no Brasil, o preço com importação pode ser bem maior. Vale a compra se você precisa de CUDA, fine-tuning ou cluster e trabalha no Linux; para Windows ou um preço menor, veja as alternativas abaixo.**',
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena comprar o NVIDIA DGX Spark para IA local?',
@@ -1356,11 +1583,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ele serve a desenvolvedores que precisam de CUDA, da pilha de software da NVIDIA ou de clustering de duas caixas e que conseguem usar Linux. Serve menos a quem quer Windows ou um preço baixo por gigabyte de memória. Os preços subiram desde o lançamento, então compare os anúncios atuais primeiro.',
         bullets: [
           'Hardware: GB10, 20 núcleos Arm, 128 GB de memória unificada a 273 GB/s',
-          'Preço: Founders Edition $4,699 (NVIDIA, 2026-02-25); modelos OEM de 64 GB a partir de $4,999 (NVIDIA, 2026-10-02)',
-          'Teste de vLLM da StorageReview (2026-07-06): Spark à frente do Ryzen AI Halo nos 18 cenários; a HotHardware os vê como aproximadamente equivalentes',
+          'Preço: $6,950 por 128 GB nos EUA (2026-10-03); modelos OEM de 64 GB a partir de $4,999',
+          'Teste vLLM da StorageReview (2026-07-06): a Spark à frente do Ryzen AI Halo nos 18 cenários',
           'A NVIDIA lista o DGX OS (baseado em Ubuntu) como sistema operacional; Windows não consta',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -1371,6 +1598,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'O que mostram os relatos independentes', anchor: 'evidence' },
       { label: 'Para quem serve e quem deve evitar', anchor: 'fit' },
       { label: 'Alternativas na mesma classe', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark comparada com duas alternativas', anchor: 'comparison' },
+      { label: 'Onde comprar a NVIDIA DGX Spark', anchor: 'buy' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
       { label: 'Fontes', anchor: 'sources' },
     ],
@@ -1385,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Memória: 128 GB de LPDDR5x em um barramento de 256 bits a 273 GB/s; a NVIDIA indica inferência de modelos de até 200B parâmetros.',
-          'Preço: o MSRP da Founders Edition foi elevado pela NVIDIA e outros vendedores divergem; a tabela de preços indica fonte e data por linha.',
+          'Preço: 128 GB por $6,950 nos EUA; modelos OEM de 64 GB a partir de $4,999.',
           'Velocidade: no teste de serving com vLLM da StorageReview, o Spark superou o AMD Ryzen AI Halo nos 18 cenários.',
           'Clustering: ConnectX-7 de 200 Gbps com duas portas QSFP liga caixas entre si; a NVIDIA indica 700B parâmetros com quatro sistemas.',
           'Software: a NVIDIA lista o DGX OS (baseado em Ubuntu) como sistema operacional. Quem precisa de Windows deve olhar as alternativas abaixo.',
@@ -1396,15 +1625,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preço do NVIDIA DGX Spark e disponibilidade',
         itemHeadings: true,
         content:
-          '**Os preços nos EUA subiram desde o lançamento por causa da oferta de memória e variam conforme o vendedor, então confira o anúncio ao vivo.** Todos os valores são em dólares americanos, da fonte indicada. Os preços no Brasil podem variar bastante devido a impostos de importação.',
-        columns: ['Configuração', 'Preço nos EUA', 'Fonte e data', 'Status'],
+          '**A NVIDIA DGX Spark de 128 GB custa $6,950 nos EUA, e os modelos OEM de 64 GB começam em $4,999.** Os preços no Brasil podem variar bastante devido a impostos de importação. Para comparar todas as máquinas desta classe, veja [Workstations de IA local: Strix Halo vs. DGX Spark](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).',
+        columns: ['Configuração', 'Preço', 'Fonte e data', 'Status'],
         rows: [
-          { 'Configuração': 'Preço de lançamento, 128 GB', 'Preço nos EUA': '$3,999', 'Fonte e data': 'Fórum de desenvolvedores da NVIDIA, 2026-02-25', 'Status': 'Substituído pelo preço abaixo' },
-          { 'Configuração': 'Founders Edition, 128 GB', 'Preço nos EUA': '$4,699', 'Fonte e data': 'Fórum de desenvolvedores da NVIDIA, 2026-02-25', 'Status': 'MSRP definido pela NVIDIA; sistemas OEM não incluídos' },
-          { 'Configuração': '128 GB / 4 TB', 'Preço nos EUA': '$6,950', 'Fonte e data': 'ServeTheHome, 2026-10-03', 'Status': 'Reportado; preços OEM variam' },
-          { 'Configuração': '64 GB (apenas OEM)', 'Preço nos EUA': 'A partir de $4,999', 'Fonte e data': 'Blog da NVIDIA, 2026-10-02', 'Status': 'Disponível a partir de 2026-10-23 por seis OEMs' },
+          { 'Configuração': '128 GB / 4 TB, EUA', 'Preço': '$6,950', 'Fonte e data': 'ServeTheHome, 2026-10-03', 'Status': 'Preço atual nos EUA' },
+          { 'Configuração': '64 GB (apenas OEM), EUA', 'Preço': 'A partir de $4,999', 'Fonte e data': 'Blog da NVIDIA, 2026-10-02', 'Status': 'Por seis OEMs desde 2026-10-23' },
+          { 'Configuração': 'Founders Edition 128 GB, EUA', 'Preço': '$4,699', 'Fonte e data': 'Fórum de desenvolvedores NVIDIA, 2026-02-25', 'Status': 'Substituído em outubro de 2026' },
+          { 'Configuração': 'Preço de lançamento 128 GB, EUA', 'Preço': '$3,999', 'Fonte e data': 'Fórum de desenvolvedores NVIDIA, 2026-02-25', 'Status': 'Substituído' },
         ],
-        note: 'A página de produto da NVIDIA não mostra preço e encaminha os compradores ao NVIDIA Marketplace e a parceiros de varejo. A análise da StorageReview, publicada em 2026-07-06, colocou a Founders Edition a $4,699 e observou que alguns sistemas OEM ainda eram vendidos perto de $4,000. Nossas fontes divergem sobre quanto custa hoje uma unidade de 128 GB, e é por isso que cada linha tem data.',
+        note: 'A página de produto da NVIDIA não mostra preço e encaminha para a NVIDIA Marketplace e parceiros de varejo.',
       },
       overview: {
         id: 'overview',
@@ -1440,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: 'O que mostram os relatos independentes',
         content: [
-          '**O confronto direto com números publicados que encontramos é a [análise do Ryzen AI Halo da StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publicada em 2026-07-06, na qual o Spark liderou os 18 cenários com vLLM.** O teste usou serving online no Linux em batch 64 com seis modelos, incluindo o GPT OSS 120B. O Spark ficou à frente por cerca de 1.9x a 13.4x em 16 cenários e por cerca de 11-12% em duas execuções com carga predominante de decode. A mesma análise observa que o Ryzen AI Halo tem uma única porta 10GbE e nenhuma malha de 200G. A análise da HotHardware sobre o Halo descreveu, em vez disso, as duas máquinas como aproximadamente equivalentes em muitos modelos, então a diferença depende da configuração do teste.',
+          '**O confronto direto com números publicados que encontramos é a [análise do Ryzen AI Halo da StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publicada em 2026-07-06, na qual o Spark liderou os 18 cenários com vLLM.** O teste usou serving online no Linux em batch 64 com seis modelos, incluindo o GPT OSS 120B. O Spark ficou à frente por cerca de 1.9x a 13.4x em 16 cenários e por cerca de 11-12% em duas execuções com carga predominante de decode. A mesma análise observa que o Ryzen AI Halo tem uma única porta 10GbE e nenhuma malha de 200G.',
           '**A [análise de lançamento da ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publicada em 2025-10-14, mediu o Ollama sem ajustes em 14.48 tokens por segundo para o gpt-oss 120B e, muitas vezes, mais de 49 para o gpt-oss 20B.** Ela descreve uma amostra inicial, relata problemas de vídeo e de estados de baixo consumo em repouso e testou apenas Linux. Leitores nos comentários questionaram o valor do 120B, então trate-o como um número de fábrica, não como um teto.',
           'A Tom\'s Hardware publicou uma [análise do DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) cuja manchete diz que o Spark supera o Ryzen AI Max+ 395; só conseguimos ler a manchete, por isso não citamos nenhum número dela. Os resultados publicados também mudam conforme o runtime e a versão do software.',
         ],
@@ -1463,9 +1692,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alternativas na mesma classe',
         items: [
           '[Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation): a plataforma de 128 GB da AMD para desenvolvedores, com Windows 11 Pro ou Linux, mas com uma única porta 10GbE e mais lenta no teste de serving da StorageReview.',
-          '[Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation): oferece uma configuração de 192 GB em pré-encomenda em um gabinete de 4.5 L, segundo a Framework e a Phoronix; o status do lote está na página dele.',
-          '[Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation): 128 GB com 10GbE duplo e um slot PCIe x16 (x4 eletricamente, segundo análises), segundo a loja da Minisforum.',
+          '[Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation): oferece uma configuração de 192 GB em pré-encomenda em um gabinete de 4.5 L, segundo a [Framework](https://frame.work/desktop); o status do lote está na página dele.',
+          '[Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation): as especificações e preços com data estão na página própria.',
           '[Workstations de IA local: Strix Halo vs. DGX Spark](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): a comparação da categoria com todas as máquinas desta classe.',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark comparada com duas alternativas',
+        content:
+          '**A DGX Spark traz um adaptador de 200 Gbps para cluster; o AMD Ryzen AI Halo tem uma porta 10GbE e foi noticiado a $3,999 em julho de 2026.** Cada preço traz a data da publicação.',
+        columns: ['Máquina', 'Memória', 'Largura de banda', 'Preço EUA e data', 'Sistema'],
+        rows: [
+          { 'Máquina': 'NVIDIA DGX Spark', 'Memória': '128 GB', 'Largura de banda': '273 GB/s', 'Preço EUA e data': '$6,950 (2026-10-03)', 'Sistema': 'DGX OS (Linux)' },
+          { 'Máquina': 'AMD Ryzen AI Halo', 'Memória': '128 GB', 'Largura de banda': '256 GB/s', 'Preço EUA e data': '$3,999 (2026-07-06)', 'Sistema': 'Windows 11 Pro ou Linux' },
+          { 'Máquina': 'Framework Desktop', 'Memória': '192 GB', 'Largura de banda': '273 GB/s', 'Preço EUA e data': '[frame.work](https://frame.work/desktop)', 'Sistema': 'Linux; sem Windows em 192 GB' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'Onde comprar a NVIDIA DGX Spark',
+        content:
+          '**A compra passa pela página de produto da NVIDIA, que leva à Marketplace e a parceiros de varejo.** São links simples, sem comissão.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'pt', 'Página da NVIDIA'),
         ],
       },
       faqSection: {
@@ -1492,6 +1742,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O modelo de 64 GB roda o mesmo software?',
             a: 'Sim, segundo a NVIDIA. Ele usa o mesmo chip GB10, o mesmo DGX OS e a mesma pilha de software de IA, com um limite indicado de 100B parâmetros para inferência em uma única unidade.',
           },
+          {
+            q: 'Dá para comprar uma DGX Spark por menos de $6,950?',
+            a: 'Sim, com menos memória: segundo a NVIDIA, os modelos OEM de 64 GB começam em $4,999. O valor de $6,950 é do modelo de 128 GB / 4 TB nos EUA.',
+          },
+          {
+            q: 'Uma DGX Spark de 128 GB ou duas de 64 GB?',
+            a: 'Uma de 128 GB sai mais barata: duas de 64 GB começam em $9,998 contra $6,950. Duas unidades somam um segundo chip GB10, e a NVIDIA informa modelos de até 200B parâmetros para o par.',
+          },
+          {
+            q: 'A DGX Spark roda um modelo de 70B?',
+            a: 'Pela memória, sim: a NVIDIA informa inferência até 200B parâmetros em 128 GB e fine-tuning até 70B. Não encontramos velocidade medida em 70B que pudéssemos verificar, então não citamos nenhuma.',
+          },
         ],
       },
       sources: {
@@ -1503,7 +1765,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — MSRP da Founders Edition elevado de $3,999 para $4,699, publicado em 2026-02-25.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Reportado em 2026-10-03: 128 GB a $6,950 e o preço inicial OEM de 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparação de serving com vLLM publicada em 2026-07-06.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Descreve o Halo como aproximadamente equivalente ao DGX Spark em muitos modelos.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Análise de lançamento publicada em 2025-10-14 com resultados do Ollama sem ajustes.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Análise cuja manchete compara o Spark com o Ryzen AI Max+ 395; só a manchete foi lida.',
         ],
@@ -1513,9 +1774,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark: preço e especificações para IA local',
-      'description': 'NVIDIA DGX Spark preço: 128 GB $4,699 de lista, $6,950 reportado em 2026; 64 GB a partir de $4,999. Specs (GB10, 273 GB/s) e para quem serve.',
+      'description': 'NVIDIA DGX Spark preço: 128 GB por $6,950 e 64 GB a partir de $4,999 nos EUA. Specs para IA local, alternativas comparadas e para quem vale a compra.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1528,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'pt-BR',
       'url': 'https://www.promptquorum.com/pt/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'A Founders Edition do NVIDIA DGX Spark estava listada a $4,699 em fevereiro de 2026, uma de 128 GB foi reportada a $6,950 em 2026-10-03 e a OEM de 64 GB desde $4,999. Desktop GB10 para CUDA, fine-tuning ou clustering de duas caixas; a NVIDIA lista só DGX OS (Linux).',
+      'articleBody': 'A NVIDIA DGX Spark de 128 GB custa $6,950 nos EUA desde outubro de 2026, e os modelos OEM de 64 GB começam em $4,999; no Brasil, o preço com importação pode ser bem maior. Vale a compra se você precisa de CUDA, fine-tuning ou cluster e trabalha no Linux; para Windows ou um preço menor, veja as alternativas abaixo.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'Compradores e desenvolvedores que avaliam o NVIDIA DGX Spark (GB10) como workstation de IA local' },
@@ -1537,7 +1798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1545,16 +1806,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-ar.webp',
     title: 'سعر NVIDIA DGX Spark ومواصفاته للذكاء الاصطناعي المحلي',
-    seoTitle: 'سعر NVIDIA DGX Spark ومواصفاته ولمن تناسب',
+    seoTitle: 'سعر NVIDIA DGX Spark للذكاء المحلي: ربط حتى 4 أجهزة',
     intro:
       'NVIDIA DGX Spark حاسوب مكتبي بوزن 1.2 كغ مبني حول شريحة GB10 Grace Blackwell Superchip، بذاكرة موحدة سعتها 128 GB ومحوّل شبكة ConnectX-7 بسرعة 200 Gbps لربط الأجهزة ببعضها. يستهدف المطورين الذين يريدون CUDA وحزمة برمجيات NVIDIA للذكاء الاصطناعي على مكتبهم. وقد ارتفع سعره منذ الإطلاق، لذلك يذكر جدول الأسعار أدناه مصدرًا لكل سطر.',
     metaDescription:
-      'سعر NVIDIA DGX Spark: طراز 128 GB بسعر قائمة $4,699 وأُفيد بـ$6,950 في 2026، وطراز 64 GB يبدأ من $4,999. المواصفات ولمن يناسب.',
+      'سعر NVIDIA DGX Spark: نسخة 128 GB بـ $6,950 في أمريكا ونسخ 64 GB من $4,999. المواصفات للذكاء الاصطناعي المحلي والبدائل ولمن يناسب الشراء.',
     twitterDescription:
-      'NVIDIA DGX Spark للذكاء الاصطناعي المحلي: مواصفات GB10 وأسعار أمريكية بمصادرها ونتائج اختبارات مستقلة ولمن يناسب. مبني على بيانات المصنّع وتقارير أطراف ثالثة.',
+      'NVIDIA DGX Spark للذكاء الاصطناعي المحلي: أسعار أمريكية مؤرخة ومواصفات GB10 واختبارات أطراف ثالثة وبدائل ولمن يناسب.',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'المشترون والمطورون الذين يفكرون في NVIDIA DGX Spark (GB10) كمحطة عمل للذكاء الاصطناعي المحلي',
@@ -1567,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark مقابل ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**أُدرجت نسخة Founders Edition من NVIDIA DGX Spark بسعر $4,699 في فبراير 2026، وأُفيد بسعر $6,950 لطراز 128 GB في 2026-10-03، ويبدأ طراز OEM (64 GB) من $4,999. حاسوب GB10 لـ CUDA أو الضبط الدقيق أو ربط جهازين، ولا تذكر NVIDIA سوى نظام DGX OS القائم على لينكس.**',
+      '**يبلغ سعر NVIDIA DGX Spark بسعة 128 GB في الولايات المتحدة $6,950 منذ أكتوبر 2026، وتبدأ نسخ OEM بسعة 64 GB من $4,999. يستحق الشراء إذا كنت تحتاج إلى CUDA أو الضبط الدقيق أو ربط الأجهزة وتعمل على Linux؛ أما إذا أردت Windows أو سعرًا أقل فانظر البدائل أدناه.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق NVIDIA DGX Spark الشراء للذكاء الاصطناعي المحلي؟',
@@ -1575,11 +1837,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يناسب المطورين الذين يحتاجون CUDA وحزمة برمجيات NVIDIA أو ربط جهازين، ويستطيعون العمل على لينكس. وهو أقل ملاءمة لمن يريد ويندوز أو سعرًا منخفضًا لكل غيغابايت من الذاكرة. ارتفعت الأسعار منذ الإطلاق، لذا قارن العروض الحالية أولًا.',
         bullets: [
           'العتاد: GB10، و20 نواة Arm، وذاكرة موحدة 128 GB بسرعة 273 GB/s',
-          'السعر: Founders Edition بسعر $4,699 (NVIDIA، 2026-02-25)؛ وطرازات OEM بذاكرة 64 GB تبدأ من $4,999 (NVIDIA، 2026-10-02)',
-          'اختبار vLLM من StorageReview (2026-07-06): Spark متقدم على Ryzen AI Halo في السيناريوهات الـ18 جميعها؛ بينما تراهما HotHardware متقاربين تقريبًا',
+          'السعر: $6,950 لنسخة 128 GB في أمريكا (2026-10-03)؛ نسخ OEM بسعة 64 GB من $4,999',
+          'اختبار vLLM من StorageReview (2026-07-06): تقدمت Spark على Ryzen AI Halo في السيناريوهات الـ18 كلها',
           'تذكر NVIDIA نظام DGX OS (القائم على Ubuntu) كنظام تشغيل؛ ولا تذكر ويندوز',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -1590,6 +1852,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ما الذي تُظهره التقارير المستقلة', anchor: 'evidence' },
       { label: 'لمن يناسب ولمن لا يناسب', anchor: 'fit' },
       { label: 'بدائل من الفئة نفسها', anchor: 'alternatives' },
+      { label: 'مقارنة NVIDIA DGX Spark ببديلين', anchor: 'comparison' },
+      { label: 'أين تشتري NVIDIA DGX Spark', anchor: 'buy' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
       { label: 'المصادر', anchor: 'sources' },
     ],
@@ -1604,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'الذاكرة: 128 GB من LPDDR5x على ناقل بعرض 256 بت بسرعة 273 GB/s؛ وتذكر NVIDIA أنه يدعم الاستدلال على نماذج تصل إلى 200B معامل.',
-          'السعر: رفعت NVIDIA سعر Founders Edition الموصى به (MSRP)، وتختلف الأسعار لدى البائعين الآخرين؛ ويذكر جدول الأسعار مصدرًا وتاريخًا لكل سطر.',
+          'السعر: $6,950 لنسخة 128 GB في أمريكا؛ ونسخ OEM بسعة 64 GB من $4,999.',
           'السرعة: في اختبار خدمة vLLM من StorageReview تفوّق Spark على AMD Ryzen AI Halo في جميع السيناريوهات الـ18.',
           'الربط: يربط ConnectX-7 بسرعة 200 Gbps ومنفذي QSFP الأجهزة ببعضها؛ وتذكر NVIDIA نماذج بحجم 700B معامل عبر أربعة أنظمة.',
           'البرمجيات: تذكر NVIDIA نظام DGX OS (القائم على Ubuntu) كنظام تشغيل. على من يحتاج ويندوز أن ينظر في البدائل أدناه.',
@@ -1615,15 +1879,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'سعر NVIDIA DGX Spark وتوفره',
         itemHeadings: true,
         content:
-          '**ارتفعت الأسعار الأمريكية منذ الإطلاق بسبب إمدادات الذاكرة، وتختلف من بائع إلى آخر، لذا تحقق من العرض الحي.** جميع الأرقام بالدولار الأمريكي من المصدر المذكور.',
-        columns: ['الإعداد', 'السعر الأمريكي', 'المصدر والتاريخ', 'الحالة'],
+          '**يبلغ سعر NVIDIA DGX Spark بسعة 128 GB في الولايات المتحدة $6,950، وتبدأ نسخ OEM بسعة 64 GB من $4,999.** تحقق من العرض الحي قبل الطلب لأن الأسعار تختلف من بائع إلى آخر. لمقارنة جميع أجهزة هذه الفئة انظر [محطات الذكاء الاصطناعي المحلي: Strix Halo مقابل DGX Spark](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).',
+        columns: ['الإعداد', 'السعر', 'المصدر والتاريخ', 'الحالة'],
         rows: [
-          { 'الإعداد': 'سعر الإطلاق، 128 GB', 'السعر الأمريكي': '$3,999', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'حل محله السعر التالي' },
-          { 'الإعداد': 'Founders Edition، 128 GB', 'السعر الأمريكي': '$4,699', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'سعر MSRP تحدده NVIDIA؛ أنظمة OEM غير مشمولة' },
-          { 'الإعداد': '128 GB / 4 TB', 'السعر الأمريكي': '$6,950', 'المصدر والتاريخ': 'ServeTheHome، 2026-10-03', 'الحالة': 'مُبلَّغ عنه؛ أسعار OEM تختلف' },
-          { 'الإعداد': '64 GB (OEM فقط)', 'السعر الأمريكي': 'من $4,999', 'المصدر والتاريخ': 'مدونة NVIDIA، 2026-10-02', 'الحالة': 'متاح من 2026-10-23 عبر ست شركات OEM' },
+          { 'الإعداد': '128 GB / 4 TB، أمريكا', 'السعر': '$6,950', 'المصدر والتاريخ': 'ServeTheHome، 2026-10-03', 'الحالة': 'السعر الأمريكي الحالي' },
+          { 'الإعداد': '64 GB (عبر OEM فقط)، أمريكا', 'السعر': 'من $4,999', 'المصدر والتاريخ': 'مدونة NVIDIA، 2026-10-02', 'الحالة': 'عبر ست شركات منذ 2026-10-23' },
+          { 'الإعداد': 'Founders Edition 128 GB، أمريكا', 'السعر': '$4,699', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'استُبدل في أكتوبر 2026' },
+          { 'الإعداد': 'سعر الإطلاق 128 GB، أمريكا', 'السعر': '$3,999', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'استُبدل' },
         ],
-        note: 'لا تعرض صفحة منتج NVIDIA سعرًا، وتحيل المشترين إلى NVIDIA Marketplace وشركاء التجزئة. وضعت مراجعة StorageReview، المنشورة في 2026-07-06، سعر Founders Edition عند $4,699، ولاحظت أن بعض أنظمة OEM ما زالت تُباع بنحو $4,000. تتعارض مصادرنا في تكلفة وحدة 128 GB اليوم، ولهذا يحمل كل سطر تاريخًا.',
+        note: 'لا تعرض صفحة منتج NVIDIA سعرًا، بل توجه المشترين إلى NVIDIA Marketplace وشركاء البيع.',
       },
       overview: {
         id: 'overview',
@@ -1659,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: 'ما الذي تُظهره التقارير المستقلة',
         content: [
-          '**المواجهة المباشرة التي وجدنا لها أرقامًا منشورة هي [مراجعة StorageReview لـRyzen AI Halo](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)، المنشورة في 2026-07-06، حيث تقدّم Spark في جميع سيناريوهات vLLM الـ18.** استخدم الاختبار خدمة عبر الإنترنت على لينكس بدفعة 64 مع ستة نماذج، منها GPT OSS 120B. تقدّم Spark بنحو 1.9x إلى 13.4x في 16 سيناريو، وبنحو 11-12% في تشغيلين يعتمدان على فك الترميز (decode). وتذكر المراجعة نفسها أن Ryzen AI Halo يملك منفذ 10GbE واحدًا فقط ولا يملك نسيج 200G. أما مراجعة HotHardware لـHalo فوصفت الجهازين بأنهما متقاربان تقريبًا في كثير من النماذج، لذا تتوقف الفجوة على إعداد الاختبار.',
+          '**المواجهة المباشرة التي وجدنا لها أرقامًا منشورة هي [مراجعة StorageReview لـRyzen AI Halo](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)، المنشورة في 2026-07-06، حيث تقدّم Spark في جميع سيناريوهات vLLM الـ18.** استخدم الاختبار خدمة عبر الإنترنت على لينكس بدفعة 64 مع ستة نماذج، منها GPT OSS 120B. تقدّم Spark بنحو 1.9x إلى 13.4x في 16 سيناريو، وبنحو 11-12% في تشغيلين يعتمدان على فك الترميز (decode). وتذكر المراجعة نفسها أن Ryzen AI Halo يملك منفذ 10GbE واحدًا فقط ولا يملك نسيج 200G.',
           '**[مراجعة ServeTheHome عند الإطلاق](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)، المنشورة في 2025-10-14، قاست Ollama دون ضبط عند 14.48 توكن في الثانية لنموذج gpt-oss 120B، وغالبًا فوق 49 لنموذج gpt-oss 20B.** تصف المراجعة عينة مبكرة، وتذكر مشكلات في الشاشة وفي حالة الطاقة أثناء الخمول، واختبرت لينكس فقط. وشكّك قراء في تعليقاتها في رقم 120B، فاعتبره رقمًا جاهزًا من العلبة وليس حدًا أعلى.',
           'نشرت Tom\'s Hardware [مراجعة لـDGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) يقول عنوانها إن Spark يتفوق على Ryzen AI Max+ 395؛ ولم نستطع قراءة سوى العنوان، فلا نستشهد بأي أرقام منها. كما تتغير النتائج المنشورة بتغير بيئة التشغيل وإصدار البرنامج.',
         ],
@@ -1682,9 +1946,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'بدائل من الفئة نفسها',
         items: [
           '[Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation): منصة المطورين من AMD بذاكرة 128 GB مع ويندوز 11 Pro أو لينكس، لكن بمنفذ 10GbE واحد، وأبطأ في اختبار الخدمة من StorageReview.',
-          '[Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation): يقدّم إعدادًا بذاكرة 192 GB بالطلب المسبق في هيكل بسعة 4.5 L، بحسب Framework وPhoronix؛ وتوجد حالة الدفعات في صفحته.',
-          '[Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation): ذاكرة 128 GB مع منفذَي 10GbE وفتحة PCIe x16 (x4 كهربائيًا بحسب المراجعات)، بحسب متجر Minisforum.',
+          '[Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation): يقدّم إعدادًا بذاكرة 192 GB بالطلب المسبق في هيكل بسعة 4.5 L، بحسب [Framework](https://frame.work/desktop)؛ وتوجد حالة الدفعات في صفحته.',
+          '[Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation): المواصفات والأسعار المؤرخة في صفحته الخاصة.',
           '[محطات عمل الذكاء الاصطناعي المحلي: Strix Halo مقابل DGX Spark](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): المقارنة الشاملة لجميع الأجهزة في هذه الفئة.',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'مقارنة NVIDIA DGX Spark ببديلين',
+        content:
+          '**يأتي DGX Spark بمحوّل 200 Gbps لربط الأجهزة؛ أما AMD Ryzen AI Halo ففيه منفذ 10GbE واحد وذُكر سعره $3,999 في يوليو 2026.** يحمل كل سعر تاريخ نشره.',
+        columns: ['الجهاز', 'الذاكرة', 'عرض النطاق', 'السعر الأمريكي والتاريخ', 'نظام التشغيل'],
+        rows: [
+          { 'الجهاز': 'NVIDIA DGX Spark', 'الذاكرة': '128 GB', 'عرض النطاق': '273 GB/s', 'السعر الأمريكي والتاريخ': '$6,950 (2026-10-03)', 'نظام التشغيل': 'DGX OS (Linux)' },
+          { 'الجهاز': 'AMD Ryzen AI Halo', 'الذاكرة': '128 GB', 'عرض النطاق': '256 GB/s', 'السعر الأمريكي والتاريخ': '$3,999 (2026-07-06)', 'نظام التشغيل': 'Windows 11 Pro أو Linux' },
+          { 'الجهاز': 'Framework Desktop', 'الذاكرة': '192 GB', 'عرض النطاق': '273 GB/s', 'السعر الأمريكي والتاريخ': '[frame.work](https://frame.work/desktop)', 'نظام التشغيل': 'Linux؛ بلا Windows في 192 GB' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'أين تشتري NVIDIA DGX Spark',
+        content:
+          '**يمكنك الشراء عبر صفحة منتج NVIDIA التي تحيل إلى NVIDIA Marketplace وشركاء البيع.** هذه روابط عادية بلا عمولة.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'en', 'صفحة منتج NVIDIA'),
         ],
       },
       faqSection: {
@@ -1711,6 +1996,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يشغّل طراز 64 GB البرمجيات نفسها؟',
             a: 'نعم، بحسب NVIDIA. يستخدم شريحة GB10 نفسها ونظام DGX OS وحزمة برمجيات الذكاء الاصطناعي نفسها، مع حد معلن للجهاز الواحد يبلغ 100B معامل للاستدلال.',
           },
+          {
+            q: 'هل يمكن شراء DGX Spark بأقل من $6,950؟',
+            a: 'نعم، بذاكرة أقل: تذكر NVIDIA أن نسخ OEM بسعة 64 GB تبدأ من $4,999. أما $6,950 فهو سعر نسخة 128 GB / 4 TB في أمريكا.',
+          },
+          {
+            q: 'جهاز واحد بسعة 128 GB أم جهازان بسعة 64 GB؟',
+            a: 'الجهاز الواحد أرخص: يبدأ جهازان بسعة 64 GB من $9,998 مقابل $6,950. يضيف الجهازان شريحة GB10 ثانية، وتذكر NVIDIA دعم نماذج حتى 200B معاملًا للاثنين معًا.',
+          },
+          {
+            q: 'هل يشغّل DGX Spark نموذج 70B؟',
+            a: 'من حيث الذاكرة نعم: تذكر NVIDIA الاستدلال حتى 200B معاملًا على 128 GB والضبط الدقيق حتى 70B. لم نجد سرعة مقاسة لنموذج 70B يمكننا التحقق منها، لذلك لا نذكر رقمًا.',
+          },
         ],
       },
       sources: {
@@ -1722,7 +2019,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — رفع سعر Founders Edition الموصى به من $3,999 إلى $4,699، نُشر في 2026-02-25.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — أُفيد في 2026-10-03: طراز 128 GB بسعر $6,950 وسعر بداية طرازات OEM بذاكرة 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — مقارنة في خدمة vLLM نُشرت في 2026-07-06.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — تصف Halo بأنه متقارب تقريبًا مع DGX Spark في كثير من النماذج.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — مراجعة الإطلاق المنشورة في 2025-10-14 مع نتائج Ollama دون ضبط.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — مراجعة يقارن عنوانها Spark بـRyzen AI Max+ 395؛ قُرئ العنوان فقط.',
         ],
@@ -1732,9 +2028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'سعر NVIDIA DGX Spark ومواصفاته للذكاء الاصطناعي المحلي',
-      'description': 'سعر NVIDIA DGX Spark: طراز 128 GB بسعر قائمة $4,699 وأُفيد بـ$6,950 في 2026، وطراز 64 GB يبدأ من $4,999. المواصفات ولمن يناسب.',
+      'description': 'سعر NVIDIA DGX Spark: نسخة 128 GB بـ $6,950 في أمريكا ونسخ 64 GB من $4,999. المواصفات للذكاء الاصطناعي المحلي والبدائل ولمن يناسب الشراء.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1746,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'ar',
       'url': 'https://www.promptquorum.com/ar/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'أُدرجت نسخة Founders Edition من NVIDIA DGX Spark بسعر $4,699 في فبراير 2026، وأُفيد بسعر $6,950 لطراز 128 GB في 2026-10-03، ويبدأ طراز OEM (64 GB) من $4,999. حاسوب GB10 لـ CUDA أو الضبط الدقيق أو ربط جهازين، ولا تذكر NVIDIA سوى نظام DGX OS القائم على لينكس.',
+      'articleBody': 'يبلغ سعر NVIDIA DGX Spark بسعة 128 GB في الولايات المتحدة $6,950 منذ أكتوبر 2026، وتبدأ نسخ OEM بسعة 64 GB من $4,999. يستحق الشراء إذا كنت تحتاج إلى CUDA أو الضبط الدقيق أو ربط الأجهزة وتعمل على Linux؛ أما إذا أردت Windows أو سعرًا أقل فانظر البدائل أدناه.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'المشترون والمطورون الذين يفكرون في NVIDIA DGX Spark (GB10) كمحطة عمل للذكاء الاصطناعي المحلي' },
@@ -1755,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-24',
+    dateModified: '2027-01-01',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1763,16 +2059,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Ryzen AI Halo',
     ],
     designSkin: 'hub',
+    affiliateDisclosure: true,
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-ko.webp',
     title: '로컬 AI용 NVIDIA DGX Spark 가격과 사양',
-    seoTitle: 'NVIDIA DGX Spark 가격·사양과 적합한 사용자',
+    seoTitle: 'NVIDIA DGX Spark 가격: 로컬 AI, 최대 4대 연결',
     intro:
       'NVIDIA DGX Spark는 GB10 Grace Blackwell Superchip을 중심으로 만든 1.2kg의 데스크톱 컴퓨터로, 128GB 통합 메모리와 기기 간 연결용 200Gbps ConnectX-7 네트워크 어댑터를 갖추었습니다. 책상 위에서 CUDA와 NVIDIA의 AI 소프트웨어 스택을 쓰고자 하는 개발자를 대상으로 합니다. 출시 이후 가격이 올랐으므로, 아래 가격표에는 각 항목마다 출처를 표기했습니다.',
     metaDescription:
-      'NVIDIA DGX Spark 가격: 128GB 정가 $4,699, 2026년 $6,950 보도, 64GB는 $4,999부터. GB10 사양과 적합한 사용자.',
+      'NVIDIA DGX Spark 가격: 국내 128GB 최저 ₩12,500,000, 미국 $6,950, 64GB는 $4,999부터. 로컬 AI용 사양, 대안 비교, 추천 대상을 정리했습니다.',
     twitterDescription:
-      '로컬 AI용 NVIDIA DGX Spark: 출처 표기 GB10 사양과 미국 가격, 독립 테스트 결과, 적합한 사용자. 벤더 자료와 제3자 보고서를 바탕으로 합니다.',
+      '로컬 AI용 NVIDIA DGX Spark: 날짜가 표시된 국내·미국 가격, GB10 사양, 제3자 테스트, 대안과 추천 대상.',
     readTime: '8분 읽기',
     educationalLevel: 'Intermediate',
     audience: 'NVIDIA DGX Spark(GB10)를 로컬 AI 워크스테이션으로 고려하는 구매자와 개발자',
@@ -1785,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dgx spark vs ryzen ai halo',
     ],
     leadAnswerBlock:
-      '**NVIDIA DGX Spark Founders Edition은 2026년 2월 $4,699로 표기되었고, 128GB 모델은 2026-10-03에 $6,950로 보도되었으며, 64GB OEM 모델은 $4,999부터 시작합니다.** CUDA, 파인튜닝, 2대 클러스터링이 필요한 개발자를 위한 통합 메모리 128GB(파트너 모델은 64GB) GB10 데스크톱이며, NVIDIA가 명시한 운영체제는 Linux 기반 DGX OS뿐입니다.',
+      '**NVIDIA DGX Spark 128GB는 국내 다나와 최저가가 ₩12,500,000이고 미국에서는 2026년 10월부터 $6,950이며, 64GB OEM 모델은 $4,999부터입니다. CUDA, 파인튜닝, 클러스터링이 필요하고 Linux를 쓴다면 살 만하고, Windows나 더 낮은 가격을 원하면 아래 대안을 확인하십시오.**',
     quickAnswerTop: {
       ko: {
         question: 'NVIDIA DGX Spark는 로컬 AI용으로 구매할 만합니까?',
@@ -1793,11 +2090,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'CUDA, NVIDIA의 소프트웨어 스택 또는 2대 클러스터링이 필요하고 Linux를 사용할 수 있는 개발자에게 적합합니다. Windows를 원하거나 기가바이트당 낮은 가격을 중시하는 구매자에게는 덜 적합합니다. 출시 이후 가격이 올랐으므로 먼저 현재 판매 가격을 비교하십시오.',
         bullets: [
           '하드웨어: GB10, Arm 코어 20개, 273 GB/s의 128GB 통합 메모리',
-          '가격: Founders Edition $4,699(NVIDIA, 2026-02-25), 64GB OEM 모델은 $4,999부터(NVIDIA, 2026-10-02)',
-          'StorageReview vLLM 테스트(2026-07-06): 18개 시나리오 모두 Spark가 우세, HotHardware는 두 기기가 대체로 비슷하다고 평가',
+          '가격: 국내 최저 ₩12,500,000(2026-12-21 갱신), 미국 128GB $6,950(2026-10-03), 64GB OEM 모델 $4,999부터',
+          'StorageReview의 vLLM 테스트(2026-07-06): Spark가 18개 시나리오 모두에서 Ryzen AI Halo를 앞섰습니다',
           'NVIDIA는 운영체제로 DGX OS(Ubuntu 기반)를 명시하며 Windows는 명시하지 않음',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2027-01',
       },
     },
     toc: [
@@ -1808,6 +2105,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '독립 보고서가 보여 주는 것', anchor: 'evidence' },
       { label: '적합한 경우와 피해야 할 경우', anchor: 'fit' },
       { label: '같은 범주의 대안', anchor: 'alternatives' },
+      { label: 'NVIDIA DGX Spark와 대안 2종 비교', anchor: 'comparison' },
+      { label: 'NVIDIA DGX Spark 구매처', anchor: 'buy' },
       { label: '자주 묻는 질문', anchor: 'faq' },
       { label: '출처', anchor: 'sources' },
     ],
@@ -1822,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '메모리: 256비트 버스에 273 GB/s의 LPDDR5x 128GB이며, NVIDIA는 최대 200B 파라미터 모델의 추론을 지원한다고 밝히고 있습니다.',
-          '가격: NVIDIA가 Founders Edition 권장 소비자 가격을 인상했고 다른 판매처의 가격은 서로 다르므로, 가격표에 항목별 출처와 날짜를 표기했습니다.',
+          '가격: 128GB는 국내 최저 ₩12,500,000, 미국 $6,950이며 64GB OEM 모델은 $4,999부터입니다.',
           '속도: StorageReview의 vLLM 서빙 테스트에서 Spark는 18개 시나리오 모두에서 AMD Ryzen AI Halo를 앞섰습니다.',
           '클러스터링: QSFP 포트 두 개를 갖춘 200Gbps ConnectX-7로 기기를 연결하며, NVIDIA는 시스템 네 대로 700B 파라미터를 지원한다고 밝히고 있습니다.',
           '소프트웨어: NVIDIA는 운영체제로 DGX OS(Ubuntu 기반)를 명시합니다. Windows가 필요한 구매자는 아래 대안을 확인하십시오.',
@@ -1833,15 +2132,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'NVIDIA DGX Spark 가격 및 구매 가능 여부',
         itemHeadings: true,
         content:
-          '**미국 가격은 메모리 공급 문제로 출시 이후 올랐고 판매처마다 다르므로, 실시간 판매 페이지를 확인하십시오.** 모든 수치는 명시된 출처의 미국 달러 가격입니다.',
-        columns: ['구성', '미국 가격', '출처 및 날짜', '상태'],
+          '**NVIDIA DGX Spark 128GB는 국내 다나와 최저가가 ₩12,500,000이고 미국에서는 $6,950입니다.** 64GB OEM 모델은 $4,999부터입니다. 판매처마다 가격이 다르므로 주문 전에 실시간 판매 페이지를 확인하십시오. 같은 급의 모든 기기 비교는 [로컬 AI 워크스테이션: Strix Halo와 DGX Spark](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)를 참고하십시오.',
+        columns: ['구성', '가격', '출처 및 날짜', '상태'],
         rows: [
-          { '구성': '출시가, 128GB', '미국 가격': '$3,999', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': '아래 가격으로 대체됨' },
-          { '구성': 'Founders Edition, 128GB', '미국 가격': '$4,699', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': 'NVIDIA가 정한 권장 소비자 가격, OEM 시스템은 해당 없음' },
-          { '구성': '128GB / 4TB', '미국 가격': '$6,950', '출처 및 날짜': 'ServeTheHome, 2026-10-03', '상태': '보도된 가격, OEM 가격은 다양함' },
-          { '구성': '64GB(OEM 전용)', '미국 가격': '$4,999부터', '출처 및 날짜': 'NVIDIA 블로그, 2026-10-02', '상태': 'OEM 여섯 곳을 통해 2026-10-23부터 구매 가능' },
+          { '구성': '128GB / 4TB, 한국', '가격': '₩12,500,000부터', '출처 및 날짜': '[다나와](https://prod.danawa.com/info/?pcode=122686466), 2026-12-21', '상태': '다나와 최저가' },
+          { '구성': '128GB / 4TB, 미국', '가격': '$6,950', '출처 및 날짜': 'ServeTheHome, 2026-10-03', '상태': '현재 미국 가격' },
+          { '구성': '64GB(OEM 전용), 미국', '가격': '$4,999부터', '출처 및 날짜': 'NVIDIA 블로그, 2026-10-02', '상태': '2026-10-23부터 6개 OEM 판매' },
+          { '구성': 'Founders Edition 128GB, 미국', '가격': '$4,699', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': '2026년 10월 변경' },
+          { '구성': '출시가 128GB, 미국', '가격': '$3,999', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': '변경됨' },
         ],
-        note: 'NVIDIA 제품 페이지에는 가격이 없으며 구매자를 NVIDIA 마켓플레이스와 리테일 파트너로 안내합니다. 2026-07-06에 게시된 StorageReview 리뷰는 Founders Edition을 $4,699로 기재했고, 일부 OEM 시스템은 여전히 $4,000 안팎에 판매된다고 언급했습니다. 현재 128GB 모델의 가격에 대해서는 저희가 확인한 출처들이 서로 상충하며, 그래서 항목마다 날짜를 표기했습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
+        note: 'NVIDIA 제품 페이지에는 가격이 없으며 구매자를 NVIDIA 마켓플레이스와 리테일 파트너로 안내합니다. 국내 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       overview: {
         id: 'overview',
@@ -1877,7 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'evidence',
         title: '독립 보고서가 보여 주는 것',
         content: [
-          '**저희가 찾은, 수치가 공개된 직접 비교는 2026-07-06에 게시된 [StorageReview의 Ryzen AI Halo 리뷰](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)이며, 여기서 Spark는 vLLM 18개 시나리오 모두에서 앞섰습니다.** 이 테스트는 Linux에서 배치 64로 GPT OSS 120B를 포함한 여섯 개 모델에 대해 온라인 서빙을 실행했습니다. Spark는 16개 시나리오에서 약 1.9배~13.4배 앞섰고, 디코드 중심의 두 실행에서는 약 11~12% 앞섰습니다. 같은 리뷰는 Ryzen AI Halo에 10GbE 포트가 하나뿐이며 200G 패브릭이 없다고 언급합니다. 반면 HotHardware의 Halo 리뷰는 두 기기가 여러 모델에서 대체로 비슷한 수준이라고 평가했으므로, 격차는 테스트 환경에 따라 달라집니다.',
+          '**저희가 찾은, 수치가 공개된 직접 비교는 2026-07-06에 게시된 [StorageReview의 Ryzen AI Halo 리뷰](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)이며, 여기서 Spark는 vLLM 18개 시나리오 모두에서 앞섰습니다.** 이 테스트는 Linux에서 배치 64로 GPT OSS 120B를 포함한 여섯 개 모델에 대해 온라인 서빙을 실행했습니다. Spark는 16개 시나리오에서 약 1.9배~13.4배 앞섰고, 디코드 중심의 두 실행에서는 약 11~12% 앞섰습니다. 같은 리뷰는 Ryzen AI Halo에 10GbE 포트가 하나뿐이며 200G 패브릭이 없다고 언급합니다.',
           '**[ServeTheHome의 출시 리뷰](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)는 2025-10-14에 게시되었으며, 튜닝하지 않은 Ollama에서 gpt-oss 120B는 초당 14.48토큰, gpt-oss 20B는 종종 49토큰 이상을 측정했습니다.** 이 리뷰는 초기 샘플을 다루었고, 디스플레이와 유휴 전력 상태 문제를 보고했으며, Linux에서만 테스트했습니다. 댓글에서 독자들이 120B 수치에 의문을 제기했으므로, 상한이 아니라 기본 설정에서의 수치로 받아들이십시오.',
           'Tom\'s Hardware는 헤드라인에서 Spark가 Ryzen AI Max+ 395를 앞선다고 밝힌 [DGX Spark 리뷰](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)를 게시했습니다. 저희는 헤드라인만 읽을 수 있었으므로 이 리뷰의 수치는 인용하지 않습니다. 공개된 결과는 런타임과 소프트웨어 버전에 따라서도 달라집니다.',
         ],
@@ -1900,9 +2200,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '같은 범주의 대안',
         items: [
           '[Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation): Windows 11 Pro 또는 Linux를 지원하는 AMD의 128GB 개발자 플랫폼이지만, 10GbE 포트가 하나뿐이고 StorageReview의 서빙 테스트에서 더 느렸습니다.',
-          '[Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation): Framework와 Phoronix에 따르면 4.5L 케이스에 192GB 구성을 사전 주문으로 제공합니다. 배치 상태는 해당 페이지에서 확인하십시오.',
-          '[Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation): Minisforum 스토어에 따르면 128GB, 듀얼 10GbE, PCIe x16 슬롯(리뷰에 따르면 전기적으로는 x4)을 갖추었습니다.',
+          '[Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation): [Framework](https://frame.work/desktop)에 따르면 4.5L 케이스에 192GB 구성을 사전 주문으로 제공합니다. 배치 상태는 해당 페이지에서 확인하십시오.',
+          '[Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation): 사양과 날짜가 표시된 가격은 해당 페이지에 있습니다.',
           '[로컬 AI 워크스테이션: Strix Halo 대 DGX Spark](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): 이 범주의 모든 기기를 비교한 범주 비교 글입니다.',
+        ],
+      },
+      comparison: {
+        id: 'comparison',
+        title: 'NVIDIA DGX Spark와 대안 2종 비교',
+        content:
+          '**DGX Spark는 클러스터용 200Gbps 어댑터를 갖추었고, AMD Ryzen AI Halo는 10GbE 포트가 하나이며 2026년 7월 $3,999로 보도되었습니다.** 각 가격에는 보도일을 표시했습니다.',
+        columns: ['기기', '메모리', '대역폭', '미국 가격 및 날짜', '운영체제'],
+        rows: [
+          { '기기': 'NVIDIA DGX Spark', '메모리': '128GB', '대역폭': '273GB/s', '미국 가격 및 날짜': '$6,950(2026-10-03)', '운영체제': 'DGX OS(Linux)' },
+          { '기기': 'AMD Ryzen AI Halo', '메모리': '128GB', '대역폭': '256GB/s', '미국 가격 및 날짜': '$3,999(2026-07-06)', '운영체제': 'Windows 11 Pro 또는 Linux' },
+          { '기기': 'Framework Desktop', '메모리': '192GB', '대역폭': '273GB/s', '미국 가격 및 날짜': '[frame.work](https://frame.work/desktop)', '운영체제': 'Linux(192GB는 Windows 미지원)' },
+        ],
+      },
+      buy: {
+        id: 'buy',
+        title: 'NVIDIA DGX Spark 구매처',
+        content:
+          '**다나와의 국내 판매처 또는 NVIDIA 제품 페이지에서 연결되는 마켓플레이스와 파트너를 통해 구매할 수 있습니다.** 수수료가 없는 일반 링크입니다.',
+        affiliateLinks: [
+          machineBuyLink('nvidia-dgx-spark', 'danawa', 'ko', '다나와 가격 비교'),
+          machineBuyLink('nvidia-dgx-spark', 'nvidia', 'ko', 'NVIDIA 제품 페이지'),
         ],
       },
       faqSection: {
@@ -1929,6 +2251,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '64GB 모델도 같은 소프트웨어를 실행합니까?',
             a: 'NVIDIA에 따르면 그렇습니다. 같은 GB10 칩, DGX OS, AI 소프트웨어 스택을 사용하며, 단일 기기의 추론 한계는 100B 파라미터로 명시되어 있습니다.',
           },
+          {
+            q: 'DGX Spark를 $6,950보다 싸게 살 수 있나요?',
+            a: '메모리를 줄이면 가능합니다. NVIDIA에 따르면 64GB OEM 모델은 $4,999부터입니다. $6,950은 미국의 128GB / 4TB 모델 가격입니다.',
+          },
+          {
+            q: '128GB 한 대와 64GB 두 대 중 어느 쪽이 낫나요?',
+            a: '128GB 한 대가 더 저렴합니다. 64GB 두 대는 $9,998부터이고 128GB는 $6,950입니다. 두 대를 쓰면 GB10 칩이 하나 늘며, NVIDIA는 두 대 조합에서 최대 200B 파라미터 모델을 지원한다고 밝힙니다.',
+          },
+          {
+            q: 'DGX Spark에서 70B 모델이 돌아가나요?',
+            a: '메모리상으로는 가능합니다. NVIDIA는 128GB에서 최대 200B 파라미터 추론과 70B까지의 파인튜닝을 명시합니다. 검증 가능한 70B 실측 속도는 찾지 못해 수치를 싣지 않았습니다.',
+          },
         ],
       },
       sources: {
@@ -1940,9 +2274,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — Founders Edition 권장 소비자 가격을 $3,999에서 $4,699로 인상, 2026-02-25 게시.',
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — 2026-10-03 보도: 128GB $6,950와 64GB OEM 시작가.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — 2026-07-06에 게시된 vLLM 서빙 비교.',
-          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Halo가 여러 모델에서 DGX Spark와 대체로 비슷하다고 평가.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — 튜닝하지 않은 Ollama 결과가 포함된 2025-10-14 게시 출시 리뷰.',
           '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — 헤드라인에서 Spark를 Ryzen AI Max+ 395와 비교한 리뷰이며, 헤드라인만 읽었습니다.',
+          '[다나와: NVIDIA DGX Spark 128GB](https://prod.danawa.com/info/?pcode=122686466) — 국내 가격, 2026-12-21 갱신.',
         ],
       },
     },
@@ -1950,9 +2284,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': '로컬 AI용 NVIDIA DGX Spark 가격과 사양',
-      'description': 'NVIDIA DGX Spark 가격: 128GB 정가 $4,699, 2026년 $6,950 보도, 64GB는 $4,999부터. GB10 사양과 적합한 사용자.',
+      'description': 'NVIDIA DGX Spark 가격: 국내 128GB 최저 ₩12,500,000, 미국 $6,950, 64GB는 $4,999부터. 로컬 AI용 사양, 대안 비교, 추천 대상을 정리했습니다.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-12-24',
+      'dateModified': '2027-01-01',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1964,7 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       'inLanguage': 'ko',
       'url': 'https://www.promptquorum.com/ko/local-llms/nvidia-dgx-spark-local-ai-workstation',
-      'articleBody': 'NVIDIA DGX Spark Founders Edition은 2026년 2월 $4,699로 표기되었고, 128GB 모델은 2026-10-03에 $6,950로 보도되었으며, 64GB OEM 모델은 $4,999부터 시작합니다. CUDA, 파인튜닝, 2대 클러스터링이 필요한 개발자를 위한 통합 메모리 128GB(파트너 모델은 64GB) GB10 데스크톱이며, NVIDIA가 명시한 운영체제는 Linux 기반 DGX OS뿐입니다.',
+      'articleBody': 'NVIDIA DGX Spark 128GB는 국내 다나와 최저가가 ₩12,500,000이고 미국에서는 2026년 10월부터 $6,950이며, 64GB OEM 모델은 $4,999부터입니다. CUDA, 파인튜닝, 클러스터링이 필요하고 Linux를 쓴다면 살 만하고, Windows나 더 낮은 가격을 원하면 아래 대안을 확인하십시오.',
       'educationalLevel': 'Intermediate',
       'proficiencyLevel': 'Intermediate',
       'audience': { '@type': 'Audience', 'audienceType': 'NVIDIA DGX Spark(GB10)를 로컬 AI 워크스테이션으로 고려하는 구매자와 개발자' },
