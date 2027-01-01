@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import type { Language } from '@/lib/blog/blogContent'
 import type { ToolRecord } from '@/lib/power-local-llm/apps/types'
+import { isRecommendable } from '@/lib/power-local-llm/alternatives/eligibility'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import { matchCloudApp, SUPPORTED_APPS, type MatchResult } from '@/lib/power-local-llm/alternatives/match'
 import type { CloudAppCategory, LocalMatch, MatchTier } from '@/lib/power-local-llm/alternatives/types'
@@ -54,7 +55,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
   const [selectedId, setSelectedId] = useState<string>(SUPPORTED_APPS[0]?.id ?? '')
   const [expanded, setExpanded] = useState(false)
   const [open, setOpen] = useState(true)
-  const bySlug = useMemo(() => new Map(apps.map((a) => [a.slug, a])), [apps])
+  const bySlug = useMemo(() => new Map(apps.filter((a) => isRecommendable(a)).map((a) => [a.slug, a])), [apps])
   const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SUPPORTED_APPS[0]
 
   // Per-viewer convenience only: remember a collapsed panel. Storage may be unavailable, so it never gates rendering.
@@ -226,7 +227,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                     <span className="min-w-0">
                       <span className="block truncate text-sm font-semibold text-slate-900">{app.name}</span>
                       <span className="block whitespace-nowrap text-xs text-slate-500">
-                        {t('altCountAlternatives', ui, { count: app.localMatches.length })}
+                        {t('altCountAlternatives', ui, { count: app.localMatches.filter((m) => bySlug.has(m.slug)).length })}
                       </span>
                     </span>
                   </button>

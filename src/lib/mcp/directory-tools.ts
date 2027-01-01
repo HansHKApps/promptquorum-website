@@ -23,6 +23,7 @@ import {
 import { CATEGORY_SUB_GROUP } from '@/lib/power-local-llm/apps/categories'
 import type { OSKey, ToolRecord, UseCaseKey } from '@/lib/power-local-llm/apps/types'
 import { STACK_RECIPES } from '@/lib/power-local-llm/stacks'
+import { isRecommendable } from '@/lib/power-local-llm/alternatives/eligibility'
 import { ALL_CLOUD_APPS, matchCloudApp, normalizeQuery } from '@/lib/power-local-llm/alternatives/match'
 import { HANDS_ON_TEST_SLUGS, handsOnTestUrl } from '@/lib/hands-on-tests/links'
 import { getHandsOnTest } from '@/lib/hands-on-tests'
@@ -393,7 +394,7 @@ export function findLocalAlternative(args: { cloudApp: string }) {
     const alternatives = c.localMatches
       .map((lm) => {
         const app = localAiApps.find((a) => a.slug === lm.slug)
-        if (!app) return null
+        if (!app || !isRecommendable(app)) return null
         return { tier: lm.tier, basis: lm.basis, confidence: lm.confidence, app: summarize(app, 'unknown') }
       })
       .filter((x): x is NonNullable<typeof x> => x !== null)
