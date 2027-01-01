@@ -6183,5 +6183,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "siliconscope-review",
     "url": "/power-local-llm/siliconscope-review"
+  },
+  "x-anylabeling": {
+    "cluster": "power-local-llm",
+    "urlSlug": "x-anylabeling-review",
+    "url": "/power-local-llm/x-anylabeling-review"
   }
 }

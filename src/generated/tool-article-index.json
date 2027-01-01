@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 945,
+    "totalCount": 946,
     "capped": true
   },
   "llama.cpp": {
@@ -33517,6 +33517,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "x-anylabeling-review",
+        "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
+        "url": "/power-local-llm/x-anylabeling-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ilastik-review",
         "title": "ilastik Review: Free Image Segmentation From Brush Strokes",
         "url": "/power-local-llm/ilastik-review",
@@ -33532,7 +33540,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "FiftyOne": {
@@ -42441,6 +42449,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "x-anylabeling-review",
+        "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
+        "url": "/power-local-llm/x-anylabeling-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "esearch-review",
         "title": "eSearch Review: Free Screenshot Tool With Offline OCR",
         "url": "/power-local-llm/esearch-review",
@@ -42478,17 +42494,9 @@
         "url": "/power-local-llm/kotaemon-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-vision-models-llava-ollama-2026",
-        "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
-        "url": "/power-local-llm/local-vision-models-llava-ollama",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "PDFMathTranslate": {
@@ -51212,7 +51220,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1078,
+    "totalCount": 1079,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55486,6 +55494,20 @@
         "slug": "siliconscope-review",
         "title": "SiliconScope Review: See What Limits Your Local Model on a Mac",
         "url": "/power-local-llm/siliconscope-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "X-AnyLabeling": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "x-anylabeling-review",
+        "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
+        "url": "/power-local-llm/x-anylabeling-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }

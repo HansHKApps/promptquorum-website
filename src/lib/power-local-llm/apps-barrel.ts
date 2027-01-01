@@ -1253,6 +1253,7 @@ import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 import { app as app_agent_safehouse } from './apps/agent-safehouse'
 import { app as app_siliconscope } from './apps/siliconscope'
+import { app as app_x_anylabeling } from './apps/x-anylabeling'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2494,6 +2495,7 @@ export const localAiApps: ToolRecord[] = [
   app_cedesk,
   app_agent_safehouse,
   app_siliconscope,
+  app_x_anylabeling,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

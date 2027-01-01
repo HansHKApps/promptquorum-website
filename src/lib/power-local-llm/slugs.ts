@@ -1661,4 +1661,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'why-local-llm-refuses-harmless-requests': 'why-local-llm-refuses-harmless-requests',
   'agent-safehouse-review': 'agent-safehouse-review',
   'siliconscope-review': 'siliconscope-review',
+  'x-anylabeling-review': 'x-anylabeling-review',
 }
