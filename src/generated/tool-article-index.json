@@ -182,6 +182,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
         "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
@@ -242,14 +250,6 @@
         "slug": "best-local-rag-frameworks-for-windows",
         "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
-        "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
@@ -3214,7 +3214,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 35,
+    "totalCount": 34,
     "capped": true
   },
   "Cline": {
@@ -3300,7 +3300,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 77,
+    "totalCount": 76,
     "capped": true
   },
   "Atlarix": {
@@ -3308,21 +3308,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "PearAI": {
@@ -3446,7 +3438,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3918,7 +3910,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 60,
     "capped": true
   },
   "ShellGPT": {
@@ -9834,7 +9826,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Lemonade": {
@@ -10108,17 +10100,9 @@
         "url": "/power-local-llm/inferpal-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
+    "totalCount": 9,
     "capped": false
   },
   "OpenCode": {
@@ -15033,17 +15017,17 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
-        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -20057,6 +20041,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -20116,14 +20108,6 @@
         "slug": "best-local-ai-agents-for-mac",
         "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
@@ -30940,19 +30924,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "lucinate-review",
         "title": "lucinate Review: Terminal Chat Client for Ollama Servers",
         "url": "/power-local-llm/lucinate-review",
         "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
-        "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
