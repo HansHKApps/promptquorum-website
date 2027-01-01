@@ -471,9 +471,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "4 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "tradingagents test",
+    primaryTerm: "tradingagents rezension",
     targetKeywords: [
-      "tradingagents test",
+      "tradingagents rezension",
       "tradingagents ollama",
       "tradingagents lokales llm",
       "tauric api key",

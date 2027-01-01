@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**Guaardvark puts 15 local video models, image, music and voice generation, chat with your own files and desktop agents into one self-hosted studio, according to its maker.** It is free and MIT-licensed, and an NVIDIA card with 16 GB of video memory runs nearly the whole studio, per the maker. Version 3.12.3 was released on 30 December 2026.",
+    leadAnswerBlock: "**Guaardvark puts 15 local video models, image, music and voice generation, chat with your own files and desktop agents into one self-hosted studio, according to its maker.** It is free and MIT-licensed, and an NVIDIA card with 16 GB of video memory runs nearly the whole studio, per the maker. Version 3.12.3 was released on 1 January 2027.",
     quickAnswerTop: {
       en: {
         question: "Is Guaardvark worth trying if you want one self-hosted app for chat, agents and local media generation?",
@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Platforms, per the README: Linux with an NVIDIA GPU is the primary target, Windows 11 runs through WSL2 or Docker Desktop, Apple Silicon is supported with GPU features arriving through Metal, and AMD Radeon cards on Linux use a ROCm Docker image.",
           "Features, per the maker: chat and document search with citations, screen agents on a desktop of their own, parallel coding agents, 15 local video models, image, music and voice generation, LoRA training and a built-in MCP server.",
           "Hardware, per the maker: a CUDA GPU with 8 GB of video memory or more, 16 GB recommended for video; without an NVIDIA card only chat and document search, voice, the coding swarm, the video editor and the MCP server run.",
-          "Version covered: 3.12.3 of 30 December 2026; the repository was updated on 1 January 2027 and was created in March 2026.",
+          "Version covered: 3.12.3 of 1 January 2027; the repository was updated on 1 January 2027 and was created in March 2026.",
           "Maker: the site footer names Albenze, Inc. and the licence file names Dean Albenze; no address was found."
         ],
         callouts: [
@@ -441,8 +441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Sources",
         items: [
           "[Guaardvark website](https://guaardvark.com) — product description, platforms, downloads and footer.",
-          "[Guaardvark on GitHub](https://github.com/guaardvark/guaardvark) — source, README, MIT licence, SECURITY.md and TRADEMARK.md.",
-          "[Guaardvark releases](https://github.com/guaardvark/guaardvark/releases) — version 3.12.3 of 30 December 2026 and release notes.",
+          "[Guaardvark on GitHub](https://github.com/guaardvark/guaardvark) — source, README, MIT licence, SECURITY.md and TRADEMARK.md. Statements attributed to the README include its linked full guide, docs/guide.md.",
+          "[Guaardvark releases](https://github.com/guaardvark/guaardvark/releases) — version 3.12.3 of 1 January 2027 and release notes.",
           "[Install guide](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux, Windows 11 through WSL2, Docker and macOS on Apple Silicon.",
           "[Guaardvark pricing](https://guaardvark.com/pricing/) — free, MIT-licensed core and the maker’s statement on future commercial services.",
           "[Guaardvark privacy page](https://guaardvark.com/privacy/) — local processing, telemetry and website analytics."
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**Guaardvark vereint laut Entwickler 15 lokale Videomodelle, Bild-, Musik- und Spracherzeugung, Chat über eigene Dateien und Desktop-Agenten in einem selbst gehosteten Studio.** Es ist kostenlos und steht unter MIT-Lizenz; eine NVIDIA-Karte mit 16 GB Videospeicher führt laut Entwickler fast das ganze Studio aus. Version 3.12.3 erschien am 30. Dezember 2026.",
+    leadAnswerBlock: "**Guaardvark vereint laut Entwickler 15 lokale Videomodelle, Bild-, Musik- und Spracherzeugung, Chat über eigene Dateien und Desktop-Agenten in einem selbst gehosteten Studio.** Es ist kostenlos und steht unter MIT-Lizenz; eine NVIDIA-Karte mit 16 GB Videospeicher führt laut Entwickler fast das ganze Studio aus. Version 3.12.3 erschien am 1. Januar 2027.",
     quickAnswerTop: {
       de: {
         question: "Lohnt sich Guaardvark, wenn Sie eine selbst gehostete App für Chat, Agenten und lokale Mediengenerierung suchen?",
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plattformen laut README: Linux mit NVIDIA-GPU ist das Hauptziel, Windows 11 läuft über WSL2 oder Docker Desktop, Apple Silicon wird unterstützt, wobei GPU-Funktionen über Metal nachkommen, und AMD-Radeon-Karten unter Linux nutzen ein ROCm-Docker-Image.",
           "Funktionen laut Entwickler: Chat und Dokumentensuche mit Quellenangaben, Bildschirm-Agenten auf einem eigenen Desktop, parallele Coding-Agenten, 15 lokale Videomodelle, Bild-, Musik- und Sprachgenerierung, LoRA-Training und ein eingebauter MCP-Server.",
           "Hardware laut Entwickler: eine CUDA-GPU mit mindestens 8 GB Videospeicher, 16 GB für Video empfohlen; ohne NVIDIA-Karte laufen nur Chat und Dokumentensuche, Sprache, der Coding-Schwarm, der Videoeditor und der MCP-Server.",
-          "Behandelte Version: 3.12.3 vom 30. Dezember 2026; das Repository wurde am 1. Januar 2027 aktualisiert und im März 2026 angelegt.",
+          "Behandelte Version: 3.12.3 vom 1. Januar 2027; das Repository wurde am 1. Januar 2027 aktualisiert und im März 2026 angelegt.",
           "Entwickler: Die Fußzeile der Website nennt Albenze, Inc., die Lizenzdatei Dean Albenze; eine Anschrift wurde nicht gefunden."
         ],
         callouts: [
@@ -895,8 +895,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Quellen",
         items: [
           "[Guaardvark-Website](https://guaardvark.com) — Produktbeschreibung, Plattformen, Downloads und Fußzeile.",
-          "[Guaardvark auf GitHub](https://github.com/guaardvark/guaardvark) — Quellcode, README, MIT-Lizenz, SECURITY.md und TRADEMARK.md.",
-          "[Guaardvark-Releases](https://github.com/guaardvark/guaardvark/releases) — Version 3.12.3 vom 30. Dezember 2026 und Release-Notes.",
+          "[Guaardvark auf GitHub](https://github.com/guaardvark/guaardvark) — Quellcode, README, MIT-Lizenz, SECURITY.md und TRADEMARK.md. Aussagen, die dem README zugeschrieben werden, schließen die dort verlinkte ausführliche Anleitung docs/guide.md ein.",
+          "[Guaardvark-Releases](https://github.com/guaardvark/guaardvark/releases) — Version 3.12.3 vom 1. Januar 2027 und Release-Notes.",
           "[Installationsanleitung](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux, Windows 11 über WSL2, Docker und macOS auf Apple Silicon.",
           "[Guaardvark-Preisseite](https://guaardvark.com/pricing/) — kostenloser Kern unter MIT-Lizenz und die Aussage des Entwicklers zu künftigen kommerziellen Diensten.",
           "[Guaardvark-Datenschutzseite](https://guaardvark.com/privacy/) — lokale Verarbeitung, Telemetrie und Website-Analyse."
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**Selon son éditeur, Guaardvark réunit dans un seul studio auto-hébergé 15 modèles vidéo locaux, la génération d’images, de musique et de voix, le chat avec vos fichiers et des agents sur bureau.** Il est gratuit sous licence MIT, et une carte NVIDIA de 16 Go de mémoire vidéo fait tourner presque tout le studio, selon l’éditeur. La version 3.12.3 est sortie le 30 décembre 2026.",
+    leadAnswerBlock: "**Selon son éditeur, Guaardvark réunit dans un seul studio auto-hébergé 15 modèles vidéo locaux, la génération d’images, de musique et de voix, le chat avec vos fichiers et des agents sur bureau.** Il est gratuit sous licence MIT, et une carte NVIDIA de 16 Go de mémoire vidéo fait tourner presque tout le studio, selon l’éditeur. La version 3.12.3 est sortie le 1er janvier 2027.",
     quickAnswerTop: {
       fr: {
         question: "Guaardvark vaut-il un essai si vous voulez une seule application auto-hébergée pour le chat, les agents et la génération locale de médias ?",
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plateformes selon le README : Linux avec un GPU NVIDIA est la cible principale, Windows 11 passe par WSL2 ou Docker Desktop, Apple Silicon est pris en charge avec des fonctions GPU qui arrivent via Metal, et les cartes AMD Radeon sous Linux utilisent une image Docker ROCm.",
           "Fonctions selon l’éditeur : chat et recherche de documents avec citations, agents d’écran sur un bureau dédié, agents de code en parallèle, 15 modèles vidéo locaux, génération d’images, de musique et de voix, entraînement de LoRA et serveur MCP intégré.",
           "Matériel selon l’éditeur : un GPU CUDA avec 8 Go de mémoire vidéo ou plus, 16 Go recommandés pour la vidéo ; sans carte NVIDIA, seuls le chat et la recherche de documents, la voix, l’essaim d’agents de code, l’éditeur vidéo et le serveur MCP fonctionnent.",
-          "Version couverte : 3.12.3 du 30 décembre 2026 ; le dépôt a été mis à jour le 1er janvier 2027 et créé en mars 2026.",
+          "Version couverte : 3.12.3 du 1er janvier 2027 ; le dépôt a été mis à jour le 1er janvier 2027 et créé en mars 2026.",
           "Éditeur : le pied de page du site nomme Albenze, Inc. et le fichier de licence Dean Albenze ; aucune adresse trouvée."
         ],
         callouts: [
@@ -1343,8 +1343,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Sources",
         items: [
           "[Site web de Guaardvark](https://guaardvark.com) — description du produit, plateformes, téléchargements et pied de page.",
-          "[Guaardvark sur GitHub](https://github.com/guaardvark/guaardvark) — code source, README, licence MIT, SECURITY.md et TRADEMARK.md.",
-          "[Versions de Guaardvark](https://github.com/guaardvark/guaardvark/releases) — version 3.12.3 du 30 décembre 2026 et notes de version.",
+          "[Guaardvark sur GitHub](https://github.com/guaardvark/guaardvark) — code source, README, licence MIT, SECURITY.md et TRADEMARK.md. Les affirmations attribuées au README incluent le guide complet qu’il relie, docs/guide.md.",
+          "[Versions de Guaardvark](https://github.com/guaardvark/guaardvark/releases) — version 3.12.3 du 1er janvier 2027 et notes de version.",
           "[Guide d’installation](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux, Windows 11 via WSL2, Docker et macOS sur Apple Silicon.",
           "[Tarifs de Guaardvark](https://guaardvark.com/pricing/) — cœur gratuit sous licence MIT et déclaration de l’éditeur sur les services commerciaux futurs.",
           "[Page de confidentialité de Guaardvark](https://guaardvark.com/privacy/) — traitement local, télémétrie et analyse du site web."
@@ -1404,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**開発元によれば、Guaardvarkは15種のローカル動画モデル、画像・音楽・音声の生成、ファイルとの対話、デスクトップ操作エージェントを1つのセルフホストスタジオにまとめています。** MITライセンスで無料、ビデオメモリ16GBのNVIDIAカードならほぼ全機能が動くと開発元は説明しています。バージョン3.12.3は2026年12月30日に公開されました。",
+    leadAnswerBlock: "**開発元によれば、Guaardvarkは15種のローカル動画モデル、画像・音楽・音声の生成、ファイルとの対話、デスクトップ操作エージェントを1つのセルフホストスタジオにまとめています。** MITライセンスで無料、ビデオメモリ16GBのNVIDIAカードならほぼ全機能が動くと開発元は説明しています。バージョン3.12.3は2027年1月1日に公開されました。",
     quickAnswerTop: {
       ja: {
         question: "チャット、エージェント、ローカルメディア生成を1つのセルフホストアプリで使いたい場合、Guaardvarkは試す価値がありますか？",
@@ -1503,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "READMEによる対応環境：主な対象はNVIDIA GPU搭載のLinuxで、Windows 11はWSL2またはDocker Desktop経由、Apple SiliconはGPU機能がMetal経由で順次対応、LinuxのAMD RadeonカードはROCmのDockerイメージを使います。",
           "開発元による機能：出典付きのチャットと文書検索、専用デスクトップ上で動く画面操作エージェント、並列のコーディングエージェント、15種類のローカル動画モデル、画像・音楽・音声の生成、LoRA学習、MCPサーバーの内蔵。",
           "開発元によるハードウェア要件：ビデオメモリ8GB以上のCUDA対応GPU、動画には16GB推奨。NVIDIAカードがない場合は、チャットと文書検索、音声、コーディングエージェントの群れ、動画エディター、MCPサーバーのみが動作します。",
-          "対象バージョン：2026年12月30日の3.12.3。リポジトリは2027年1月1日に更新され、作成は2026年3月です。",
+          "対象バージョン：2027年1月1日の3.12.3。リポジトリは2027年1月1日に更新され、作成は2026年3月です。",
           "開発元：サイトのフッターはAlbenze, Inc.、ライセンスファイルはDean Albenzeと記載。住所は見つかりませんでした。"
         ],
         callouts: [
@@ -1791,8 +1791,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "情報源",
         items: [
           "[Guaardvarkのウェブサイト](https://guaardvark.com) — 製品説明、対応プラットフォーム、ダウンロード、フッター。",
-          "[GitHubのGuaardvark](https://github.com/guaardvark/guaardvark) — ソースコード、README、MITライセンス、SECURITY.md、TRADEMARK.md。",
-          "[Guaardvarkのリリース](https://github.com/guaardvark/guaardvark/releases) — 2026年12月30日のバージョン3.12.3とリリースノート。",
+          "[GitHubのGuaardvark](https://github.com/guaardvark/guaardvark) — ソースコード、README、MITライセンス、SECURITY.md、TRADEMARK.md。README の記載とした内容には、README からリンクされた詳細ガイド docs/guide.md も含みます。",
+          "[Guaardvarkのリリース](https://github.com/guaardvark/guaardvark/releases) — 2027年1月1日のバージョン3.12.3とリリースノート。",
           "[インストールガイド](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux、WSL2経由のWindows 11、Docker、Apple SiliconのmacOS。",
           "[Guaardvarkの料金ページ](https://guaardvark.com/pricing/) — 無料のMITライセンスのコアと、将来の商用サービスに関する開発元の記述。",
           "[Guaardvarkのプライバシーページ](https://guaardvark.com/privacy/) — ローカル処理、テレメトリー、ウェブサイトの解析。"
@@ -1852,7 +1852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**据开发者介绍，Guaardvark 把 15 个本地视频模型、图像、音乐和语音生成、文件对话以及桌面智能体整合进一个自托管工作室。** 它以 MIT 许可免费提供，16 GB 显存的 NVIDIA 显卡即可运行几乎全部功能（开发者说法）。3.12.3 版发布于 2026 年 12 月 30 日。",
+    leadAnswerBlock: "**据开发者介绍，Guaardvark 把 15 个本地视频模型、图像、音乐和语音生成、文件对话以及桌面智能体整合进一个自托管工作室。** 它以 MIT 许可免费提供，16 GB 显存的 NVIDIA 显卡即可运行几乎全部功能（开发者说法）。3.12.3 版发布于 2027 年 1 月 1 日。",
     quickAnswerTop: {
       zh: {
         question: "如果你想用一个自托管应用完成聊天、智能体和本地媒体生成，Guaardvark 值得一试吗？",
@@ -1951,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README 所述平台：以配备 NVIDIA GPU 的 Linux 为主要目标，Windows 11 通过 WSL2 或 Docker Desktop 运行，支持 Apple Silicon 且 GPU 功能通过 Metal 逐步到位，Linux 上的 AMD Radeon 显卡使用 ROCm Docker 镜像。",
           "开发者介绍的功能：带引用的聊天与文档搜索、在独立桌面上工作的屏幕智能体、并行的编程智能体、15 个本地视频模型、图像、音乐和语音生成、LoRA 训练，以及内置的 MCP 服务器。",
           "开发者给出的硬件要求：8 GB 以上显存的 CUDA GPU，视频生成建议 16 GB；没有 NVIDIA 显卡时，只能运行聊天与文档搜索、语音、编程智能体集群、视频编辑器和 MCP 服务器。",
-          "涵盖版本：2026 年 12 月 30 日的 3.12.3；仓库于 2027 年 1 月 1 日更新，创建于 2026 年 3 月。",
+          "涵盖版本：2027 年 1 月 1 日的 3.12.3；仓库于 2027 年 1 月 1 日更新，创建于 2026 年 3 月。",
           "开发者：网站页脚写 Albenze, Inc.，许可证文件写 Dean Albenze；未找到地址。"
         ],
         callouts: [
@@ -2239,8 +2239,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "来源",
         items: [
           "[Guaardvark 官网](https://guaardvark.com) — 产品介绍、平台、下载和页脚。",
-          "[GitHub 上的 Guaardvark](https://github.com/guaardvark/guaardvark) — 源代码、README、MIT 许可、SECURITY.md 和 TRADEMARK.md。",
-          "[Guaardvark 发布版本](https://github.com/guaardvark/guaardvark/releases) — 2026 年 12 月 30 日的 3.12.3 版本及发布说明。",
+          "[GitHub 上的 Guaardvark](https://github.com/guaardvark/guaardvark) — 源代码、README、MIT 许可、SECURITY.md 和 TRADEMARK.md。标注为 README 的内容，也包括其链接的完整指南 docs/guide.md。",
+          "[Guaardvark 发布版本](https://github.com/guaardvark/guaardvark/releases) — 2027 年 1 月 1 日的 3.12.3 版本及发布说明。",
           "[安装指南](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux、通过 WSL2 的 Windows 11、Docker 以及 Apple Silicon 上的 macOS。",
           "[Guaardvark 定价页](https://guaardvark.com/pricing/) — 免费的 MIT 许可核心，以及开发者关于未来商业服务的说明。",
           "[Guaardvark 隐私页面](https://guaardvark.com/privacy/) — 本地处理、遥测和网站分析。"
@@ -2300,7 +2300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**Según su desarrollador, Guaardvark reúne en un estudio autoalojado 15 modelos de vídeo locales, generación de imágenes, música y voz, chat con tus archivos y agentes de escritorio.** Es gratis con licencia MIT y una tarjeta NVIDIA con 16 GB de memoria de vídeo ejecuta casi todo el estudio, según el desarrollador. La versión 3.12.3 salió el 30 de diciembre de 2026.",
+    leadAnswerBlock: "**Según su desarrollador, Guaardvark reúne en un estudio autoalojado 15 modelos de vídeo locales, generación de imágenes, música y voz, chat con tus archivos y agentes de escritorio.** Es gratis con licencia MIT y una tarjeta NVIDIA con 16 GB de memoria de vídeo ejecuta casi todo el estudio, según el desarrollador. La versión 3.12.3 salió el 1 de enero de 2027.",
     quickAnswerTop: {
       es: {
         question: "¿Vale la pena probar Guaardvark si quieres una sola app autoalojada para chat, agentes y generación local de medios?",
@@ -2399,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plataformas, según el README: Linux con GPU NVIDIA es el objetivo principal, Windows 11 funciona con WSL2 o Docker Desktop, Apple Silicon es compatible con funciones de GPU que llegan a través de Metal, y las tarjetas AMD Radeon en Linux usan una imagen de Docker con ROCm.",
           "Funciones, según el desarrollador: chat y búsqueda de documentos con citas, agentes de pantalla en un escritorio propio, agentes de código en paralelo, 15 modelos de vídeo locales, generación de imágenes, música y voz, entrenamiento de LoRA y un servidor MCP integrado.",
           "Hardware, según el desarrollador: una GPU CUDA con 8 GB de memoria de vídeo o más, 16 GB recomendados para vídeo; sin tarjeta NVIDIA solo funcionan el chat y la búsqueda de documentos, la voz, el enjambre de agentes de código, el editor de vídeo y el servidor MCP.",
-          "Versión cubierta: 3.12.3 del 30 de diciembre de 2026; el repositorio se actualizó el 1 de enero de 2027 y se creó en marzo de 2026.",
+          "Versión cubierta: 3.12.3 del 1 de enero de 2027; el repositorio se actualizó el 1 de enero de 2027 y se creó en marzo de 2026.",
           "Desarrollador: el pie de la web nombra a Albenze, Inc. y el archivo de licencia a Dean Albenze; no se encontró dirección."
         ],
         callouts: [
@@ -2687,8 +2687,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fuentes",
         items: [
           "[Sitio web de Guaardvark](https://guaardvark.com) — descripción del producto, plataformas, descargas y pie de página.",
-          "[Guaardvark en GitHub](https://github.com/guaardvark/guaardvark) — código fuente, README, licencia MIT, SECURITY.md y TRADEMARK.md.",
-          "[Versiones de Guaardvark](https://github.com/guaardvark/guaardvark/releases) — versión 3.12.3 del 30 de diciembre de 2026 y notas de la versión.",
+          "[Guaardvark en GitHub](https://github.com/guaardvark/guaardvark) — código fuente, README, licencia MIT, SECURITY.md y TRADEMARK.md. Lo atribuido al README incluye la guía completa que enlaza, docs/guide.md.",
+          "[Versiones de Guaardvark](https://github.com/guaardvark/guaardvark/releases) — versión 3.12.3 del 1 de enero de 2027 y notas de la versión.",
           "[Guía de instalación](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux, Windows 11 con WSL2, Docker y macOS en Apple Silicon.",
           "[Precios de Guaardvark](https://guaardvark.com/pricing/) — núcleo gratuito con licencia MIT y la declaración del desarrollador sobre futuros servicios comerciales.",
           "[Página de privacidad de Guaardvark](https://guaardvark.com/privacy/) — procesamiento local, telemetría y analítica del sitio web."
@@ -2748,7 +2748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**Segundo o desenvolvedor, o Guaardvark reúne em um estúdio hospedado por você 15 modelos de vídeo locais, geração de imagens, música e voz, chat com seus arquivos e agentes de desktop.** É grátis sob licença MIT, e uma placa NVIDIA com 16 GB de memória de vídeo roda quase o estúdio inteiro, segundo o desenvolvedor. A versão 3.12.3 saiu em 30 de dezembro de 2026.",
+    leadAnswerBlock: "**Segundo o desenvolvedor, o Guaardvark reúne em um estúdio hospedado por você 15 modelos de vídeo locais, geração de imagens, música e voz, chat com seus arquivos e agentes de desktop.** É grátis sob licença MIT, e uma placa NVIDIA com 16 GB de memória de vídeo roda quase o estúdio inteiro, segundo o desenvolvedor. A versão 3.12.3 saiu em 1º de janeiro de 2027.",
     quickAnswerTop: {
       pt: {
         question: "Vale a pena testar o Guaardvark se você quer um único app hospedado por você para chat, agentes e geração local de mídia?",
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plataformas, segundo o README: Linux com GPU NVIDIA é o alvo principal, o Windows 11 roda por WSL2 ou Docker Desktop, o Apple Silicon é compatível com recursos de GPU que chegam por meio do Metal, e placas AMD Radeon no Linux usam uma imagem Docker com ROCm.",
           "Recursos, segundo o desenvolvedor: chat e busca em documentos com citações, agentes de tela em uma área de trabalho própria, agentes de código em paralelo, 15 modelos de vídeo locais, geração de imagens, música e voz, treinamento de LoRA e um servidor MCP integrado.",
           "Hardware, segundo o desenvolvedor: uma GPU CUDA com 8 GB de memória de vídeo ou mais, 16 GB recomendados para vídeo; sem placa NVIDIA rodam apenas o chat e a busca em documentos, a voz, o enxame de agentes de código, o editor de vídeo e o servidor MCP.",
-          "Versão coberta: 3.12.3 de 30 de dezembro de 2026; o repositório foi atualizado em 1º de janeiro de 2027 e criado em março de 2026.",
+          "Versão coberta: 3.12.3 de 1º de janeiro de 2027; o repositório foi atualizado em 1º de janeiro de 2027 e criado em março de 2026.",
           "Desenvolvedor: o rodapé do site cita a Albenze, Inc. e o arquivo de licença, Dean Albenze; nenhum endereço foi encontrado."
         ],
         callouts: [
@@ -3135,8 +3135,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fontes",
         items: [
           "[Site do Guaardvark](https://guaardvark.com) — descrição do produto, plataformas, downloads e rodapé.",
-          "[Guaardvark no GitHub](https://github.com/guaardvark/guaardvark) — código-fonte, README, licença MIT, SECURITY.md e TRADEMARK.md.",
-          "[Versões do Guaardvark](https://github.com/guaardvark/guaardvark/releases) — versão 3.12.3 de 30 de dezembro de 2026 e notas de versão.",
+          "[Guaardvark no GitHub](https://github.com/guaardvark/guaardvark) — código-fonte, README, licença MIT, SECURITY.md e TRADEMARK.md. O que é atribuído ao README inclui o guia completo que ele indica, docs/guide.md.",
+          "[Versões do Guaardvark](https://github.com/guaardvark/guaardvark/releases) — versão 3.12.3 de 1º de janeiro de 2027 e notas de versão.",
           "[Guia de instalação](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux, Windows 11 com WSL2, Docker e macOS no Apple Silicon.",
           "[Preços do Guaardvark](https://guaardvark.com/pricing/) — núcleo gratuito com licença MIT e a declaração do desenvolvedor sobre serviços comerciais futuros.",
           "[Página de privacidade do Guaardvark](https://guaardvark.com/privacy/) — processamento local, telemetria e análise do site."
@@ -3196,7 +3196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**بحسب مطوّره يجمع Guaardvark في استوديو مُستضاف ذاتيًا 15 نموذج فيديو محليًا وتوليد الصور والموسيقى والصوت والدردشة مع ملفاتك ووكلاء سطح المكتب.** وهو مجاني برخصة MIT، وبطاقة NVIDIA بذاكرة فيديو 16 GB تشغّل الاستوديو كله تقريبًا بحسب المطوّر. صدر الإصدار 3.12.3 في 30 ديسمبر 2026.",
+    leadAnswerBlock: "**بحسب مطوّره يجمع Guaardvark في استوديو مُستضاف ذاتيًا 15 نموذج فيديو محليًا وتوليد الصور والموسيقى والصوت والدردشة مع ملفاتك ووكلاء سطح المكتب.** وهو مجاني برخصة MIT، وبطاقة NVIDIA بذاكرة فيديو 16 GB تشغّل الاستوديو كله تقريبًا بحسب المطوّر. صدر الإصدار 3.12.3 في 1 يناير 2027.",
     quickAnswerTop: {
       ar: {
         question: "هل يستحق Guaardvark التجربة إذا أردت تطبيقًا واحدًا مُستضافًا ذاتيًا للدردشة والوكلاء وتوليد الوسائط محليًا؟",
@@ -3295,7 +3295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "المنصات بحسب README: Linux مع GPU من NVIDIA هو الهدف الرئيسي، ويعمل Windows 11 عبر WSL2 أو Docker Desktop، ويُدعم Apple Silicon مع وصول ميزات GPU تدريجيًا عبر Metal، وتستخدم بطاقات AMD Radeon على Linux صورة Docker مع ROCm.",
           "الميزات بحسب المطوّر: دردشة وبحث في المستندات مع إحالات إلى المصادر، ووكلاء شاشة يعملون على سطح مكتب خاص بهم، ووكلاء برمجة متوازيون، و15 نموذج فيديو محليًا، وتوليد الصور والموسيقى والصوت، وتدريب LoRA، وخادم MCP مدمج.",
           "العتاد بحسب المطوّر: وحدة GPU تدعم CUDA بذاكرة فيديو 8 GB أو أكثر، ويُوصى بـ 16 GB للفيديو؛ وبدون بطاقة NVIDIA تعمل الدردشة والبحث في المستندات والصوت وسرب وكلاء البرمجة ومحرر الفيديو وخادم MCP فقط.",
-          "الإصدار المغطى: 3.12.3 بتاريخ 30 ديسمبر 2026؛ حُدّث المستودع في 1 يناير 2027 وأُنشئ في مارس 2026.",
+          "الإصدار المغطى: 3.12.3 بتاريخ 1 يناير 2027؛ حُدّث المستودع في 1 يناير 2027 وأُنشئ في مارس 2026.",
           "المطوّر: يذكر تذييل الموقع Albenze, Inc. ويذكر ملف الترخيص Dean Albenze؛ ولم يُعثر على عنوان."
         ],
         callouts: [
@@ -3583,8 +3583,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "المصادر",
         items: [
           "[موقع Guaardvark](https://guaardvark.com) — وصف المنتج والمنصات والتنزيلات والتذييل.",
-          "[Guaardvark على GitHub](https://github.com/guaardvark/guaardvark) — الشيفرة المصدرية وREADME وترخيص MIT وSECURITY.md وTRADEMARK.md.",
-          "[إصدارات Guaardvark](https://github.com/guaardvark/guaardvark/releases) — الإصدار 3.12.3 بتاريخ 30 ديسمبر 2026 وملاحظات الإصدار.",
+          "[Guaardvark على GitHub](https://github.com/guaardvark/guaardvark) — الشيفرة المصدرية وREADME وترخيص MIT وSECURITY.md وTRADEMARK.md. ما يُنسب إلى README يشمل الدليل الكامل المرتبط به، docs/guide.md.",
+          "[إصدارات Guaardvark](https://github.com/guaardvark/guaardvark/releases) — الإصدار 3.12.3 بتاريخ 1 يناير 2027 وملاحظات الإصدار.",
           "[دليل التثبيت](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux وWindows 11 عبر WSL2 وDocker وmacOS على Apple Silicon.",
           "[أسعار Guaardvark](https://guaardvark.com/pricing/) — النواة المجانية بترخيص MIT وبيان المطوّر عن الخدمات التجارية المستقبلية.",
           "[صفحة خصوصية Guaardvark](https://guaardvark.com/privacy/) — المعالجة المحلية والقياس عن بُعد وتحليلات الموقع."
@@ -3644,7 +3644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "8 GB VRAM",
       "16 GB VRAM"
     ],
-    leadAnswerBlock: "**개발자에 따르면 Guaardvark는 로컬 영상 모델 15종, 이미지·음악·음성 생성, 내 파일과의 채팅, 데스크톱 에이전트를 하나의 셀프 호스팅 스튜디오에 담았습니다.** MIT 라이선스로 무료이며, 비디오 메모리 16GB의 NVIDIA 카드면 개발자에 따르면 거의 모든 기능이 돌아갑니다. 3.12.3 버전은 2026년 12월 30일에 나왔습니다.",
+    leadAnswerBlock: "**개발자에 따르면 Guaardvark는 로컬 영상 모델 15종, 이미지·음악·음성 생성, 내 파일과의 채팅, 데스크톱 에이전트를 하나의 셀프 호스팅 스튜디오에 담았습니다.** MIT 라이선스로 무료이며, 비디오 메모리 16GB의 NVIDIA 카드면 개발자에 따르면 거의 모든 기능이 돌아갑니다. 3.12.3 버전은 2027년 1월 1일에 나왔습니다.",
     quickAnswerTop: {
       ko: {
         question: "채팅, 에이전트, 로컬 미디어 생성을 하나의 셀프 호스팅 앱으로 쓰고 싶다면 Guaardvark를 써 볼 만합니까?",
@@ -3743,7 +3743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README의 플랫폼 정보: NVIDIA GPU를 갖춘 Linux가 주된 대상이고, Windows 11은 WSL2 또는 Docker Desktop을 통해 실행되며, Apple Silicon은 GPU 기능이 Metal을 통해 순차적으로 지원되고, Linux의 AMD Radeon 카드는 ROCm Docker 이미지를 사용합니다.",
           "개발자가 밝힌 기능: 출처를 표시하는 채팅과 문서 검색, 전용 데스크톱에서 동작하는 화면 에이전트, 병렬 코딩 에이전트, 15개의 로컬 영상 모델, 이미지·음악·음성 생성, LoRA 학습, 내장 MCP 서버.",
           "개발자가 밝힌 하드웨어: 비디오 메모리 8GB 이상의 CUDA GPU, 영상에는 16GB 권장. NVIDIA 카드가 없으면 채팅과 문서 검색, 음성, 코딩 에이전트 군집, 영상 편집기, MCP 서버만 실행됩니다.",
-          "다룬 버전: 2026년 12월 30일의 3.12.3. 저장소는 2027년 1월 1일에 갱신되었고 2026년 3월에 만들어졌습니다.",
+          "다룬 버전: 2027년 1월 1일의 3.12.3. 저장소는 2027년 1월 1일에 갱신되었고 2026년 3월에 만들어졌습니다.",
           "개발자: 사이트 하단은 Albenze, Inc., 라이선스 파일은 Dean Albenze로 표기합니다. 주소는 찾지 못했습니다."
         ],
         callouts: [
@@ -4031,8 +4031,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "출처",
         items: [
           "[Guaardvark 웹사이트](https://guaardvark.com) — 제품 설명, 플랫폼, 다운로드, 사이트 하단 정보.",
-          "[GitHub의 Guaardvark](https://github.com/guaardvark/guaardvark) — 소스 코드, README, MIT 라이선스, SECURITY.md, TRADEMARK.md.",
-          "[Guaardvark 릴리스](https://github.com/guaardvark/guaardvark/releases) — 2026년 12월 30일의 3.12.3 버전과 릴리스 노트.",
+          "[GitHub의 Guaardvark](https://github.com/guaardvark/guaardvark) — 소스 코드, README, MIT 라이선스, SECURITY.md, TRADEMARK.md. README에 따른다고 한 내용에는 README가 연결하는 전체 안내서 docs/guide.md도 포함됩니다.",
+          "[Guaardvark 릴리스](https://github.com/guaardvark/guaardvark/releases) — 2027년 1월 1일의 3.12.3 버전과 릴리스 노트.",
           "[설치 가이드](https://github.com/guaardvark/guaardvark/blob/main/INSTALL.md) — Linux, WSL2를 통한 Windows 11, Docker, Apple Silicon의 macOS.",
           "[Guaardvark 요금 페이지](https://guaardvark.com/pricing/) — 무료 MIT 라이선스 핵심 기능과 향후 상용 서비스에 대한 개발자의 설명.",
           "[Guaardvark 개인정보 페이지](https://guaardvark.com/privacy/) — 로컬 처리, 텔레메트리, 웹사이트 분석."

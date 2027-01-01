@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA is a personal assistant that triages your inbox every morning, saves reply drafts and briefs you before meetings, on the maker’s cloud or on your own server.** Self-hosting is free for noncommercial use and can run on a local Ollama model. Gmail and Calendar connect through your own Composio project.",
+    leadAnswerBlock: "**GAIA is a personal assistant that, according to its maker, triages your inbox every morning, saves reply drafts and briefs you before meetings, on the maker’s cloud or on your own server.** Self-hosting is free for noncommercial use and can run on a local Ollama model. Gmail and Calendar connect through your own Composio project.",
     quickAnswerTop: {
       en: {
         question: "Can GAIA run on my own server?",
@@ -269,9 +269,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Self-hosting keeps the database and files on your server, while hosted models and app connections still receive data.**"
         ],
         items: [
-          "With a hosted model, prompts go to that provider; with Composio, app connections and tool calls go through Composio.",
+          "With a hosted model, prompts go to that provider; with Composio, app connections and tool calls go through Composio. Optional search and sandbox keys, such as Tavily or E2B, add further services.",
           "The maker says email bodies, calendar events and documents are fetched when needed and not copied into GAIA’s database, and integration tokens are encrypted.",
-          "For the hosted service, the [privacy policy](https://heygaia.io/privacy) says content is shared with AI model providers; the [terms](https://heygaia.io/terms) say content from connected accounts is not used to improve the service.",
+          "For the hosted service, the [privacy policy](https://heygaia.io/privacy) says content is shared with AI model providers; the [terms](https://heygaia.io/terms) say content from connected accounts is not used to improve the service. Content you submit directly may be used to improve the service, per both documents.",
           "In the source, the [PostHog analytics client](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) starts only when a project token and host are configured."
         ],
         callouts: [
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA ist ein persönlicher Assistent, der jeden Morgen Ihr Postfach vorsortiert, Antwortentwürfe speichert und Sie vor Terminen brieft, in der Cloud des Herstellers oder auf Ihrem Server.** Selbst zu hosten ist für nichtkommerzielle Nutzung kostenlos und geht mit einem lokalen Ollama-Modell. Gmail und Kalender verbinden Sie über Ihr eigenes Composio-Projekt.",
+    leadAnswerBlock: "**GAIA ist ein persönlicher Assistent, der laut Hersteller jeden Morgen Ihr Postfach vorsortiert, Antwortentwürfe speichert und Sie vor Terminen brieft, in der Cloud des Herstellers oder auf Ihrem Server.** Selbst zu hosten ist für nichtkommerzielle Nutzung kostenlos und geht mit einem lokalen Ollama-Modell. Gmail und Kalender verbinden Sie über Ihr eigenes Composio-Projekt.",
     quickAnswerTop: {
       de: {
         question: "Läuft GAIA auf meinem eigenen Server?",
@@ -678,9 +678,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Selbsthosting hält Datenbank und Dateien auf Ihrem Server, doch gehostete Modelle und App-Verbindungen erhalten weiterhin Daten.**"
         ],
         items: [
-          "Bei gehostetem Modell gehen Prompts an den Anbieter; App-Verbindungen und Werkzeugaufrufe laufen über Composio.",
+          "Bei gehostetem Modell gehen Prompts an den Anbieter; App-Verbindungen und Werkzeugaufrufe laufen über Composio. Optionale Schlüssel für Suche und Sandbox, etwa Tavily oder E2B, beziehen weitere Dienste ein.",
           "Laut Hersteller werden Mailtexte, Termine und Dokumente bei Bedarf geholt und nicht in die GAIA-Datenbank kopiert; Zugangstoken sind verschlüsselt.",
-          "Für den gehosteten Dienst nennt die [Datenschutzerklärung](https://heygaia.io/privacy) die Weitergabe an KI-Anbieter; laut [Bedingungen](https://heygaia.io/terms) werden Inhalte verbundener Konten nicht zur Verbesserung genutzt.",
+          "Für den gehosteten Dienst nennt die [Datenschutzerklärung](https://heygaia.io/privacy) die Weitergabe an KI-Anbieter; laut [Bedingungen](https://heygaia.io/terms) werden Inhalte verbundener Konten nicht zur Verbesserung genutzt. Direkt eingegebene Inhalte dürfen laut beiden Dokumenten zur Verbesserung des Dienstes genutzt werden.",
           "Im Quellcode startet der [PostHog-Client](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) nur, wenn Token und Host gesetzt sind."
         ],
         callouts: [
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA est un assistant personnel qui trie votre boîte chaque matin, enregistre des brouillons de réponse et vous prépare avant les réunions, dans le cloud de l’éditeur ou sur votre serveur.** L’auto-hébergement est gratuit pour un usage non commercial et peut utiliser un modèle Ollama local. Gmail et l’agenda se connectent via votre propre projet Composio.",
+    leadAnswerBlock: "**GAIA est un assistant personnel qui, selon son éditeur, trie votre boîte chaque matin, enregistre des brouillons de réponse et vous prépare avant les réunions, dans le cloud de l’éditeur ou sur votre serveur.** L’auto-hébergement est gratuit pour un usage non commercial et peut utiliser un modèle Ollama local. Gmail et l’agenda se connectent via votre propre projet Composio.",
     quickAnswerTop: {
       fr: {
         question: "GAIA peut-il tourner sur mon propre serveur ?",
@@ -1019,9 +1019,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**L’auto-hébergement garde base et fichiers chez vous, mais les modèles hébergés et les connexions d’apps reçoivent toujours des données.**"
         ],
         items: [
-          "Avec un modèle hébergé, les prompts vont au fournisseur ; les connexions et appels d’outils passent par Composio.",
+          "Avec un modèle hébergé, les prompts vont au fournisseur ; les connexions et appels d’outils passent par Composio. Des clés facultatives de recherche et de bac à sable, comme Tavily ou E2B, ajoutent d’autres services.",
           "Selon l’éditeur, le contenu des e-mails, événements et documents est récupéré au besoin sans être copié dans la base, et les jetons sont chiffrés.",
-          "Pour le service hébergé, la [politique de confidentialité](https://heygaia.io/privacy) indique un partage avec des fournisseurs d’IA ; les [conditions](https://heygaia.io/terms) disent que le contenu des comptes connectés ne sert pas à améliorer le service.",
+          "Pour le service hébergé, la [politique de confidentialité](https://heygaia.io/privacy) indique un partage avec des fournisseurs d’IA ; les [conditions](https://heygaia.io/terms) disent que le contenu des comptes connectés ne sert pas à améliorer le service. Selon ces deux documents, le contenu que vous saisissez directement peut servir à améliorer le service.",
           "Dans le code, le [client PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) ne démarre que si jeton et hôte sont configurés."
         ],
         callouts: [
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA es un asistente personal que clasifica tu bandeja cada mañana, guarda borradores de respuesta y te pone al día antes de las reuniones, en la nube del desarrollador o en tu servidor.** El autoalojamiento es gratis para uso no comercial y puede usar un modelo local de Ollama. Gmail y Calendar se conectan con tu propio proyecto de Composio.",
+    leadAnswerBlock: "**GAIA es un asistente personal que, según su desarrollador, clasifica tu bandeja cada mañana, guarda borradores de respuesta y te pone al día antes de las reuniones, en la nube del desarrollador o en tu servidor.** El autoalojamiento es gratis para uso no comercial y puede usar un modelo local de Ollama. Gmail y Calendar se conectan con tu propio proyecto de Composio.",
     quickAnswerTop: {
       es: {
         question: "¿Puede GAIA funcionar en mi propio servidor?",
@@ -1360,9 +1360,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Autoalojar deja base de datos y archivos en tu servidor, pero los modelos alojados y las conexiones de apps siguen recibiendo datos.**"
         ],
         items: [
-          "Con un modelo alojado, los prompts van a ese proveedor; las conexiones y llamadas a herramientas pasan por Composio.",
+          "Con un modelo alojado, los prompts van a ese proveedor; las conexiones y llamadas a herramientas pasan por Composio. Las claves opcionales de búsqueda y sandbox, como Tavily o E2B, añaden más servicios.",
           "Según el desarrollador, correos, eventos y documentos se consultan cuando hacen falta y no se copian en la base; los tokens van cifrados.",
-          "Para el servicio alojado, la [política de privacidad](https://heygaia.io/privacy) indica que se comparten contenidos con proveedores de IA; los [términos](https://heygaia.io/terms) dicen que lo de cuentas conectadas no se usa para mejorar el servicio.",
+          "Para el servicio alojado, la [política de privacidad](https://heygaia.io/privacy) indica que se comparten contenidos con proveedores de IA; los [términos](https://heygaia.io/terms) dicen que lo de cuentas conectadas no se usa para mejorar el servicio. Según ambos documentos, el contenido que envías directamente puede usarse para mejorar el servicio.",
           "En el código, el [cliente PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) solo arranca si hay token y host configurados."
         ],
         callouts: [
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**O GAIA é um assistente pessoal que faz a triagem da sua caixa toda manhã, salva rascunhos de resposta e prepara você antes das reuniões, na nuvem do fabricante ou no seu servidor.** Auto-hospedar é grátis para uso não comercial e pode usar um modelo Ollama local. Gmail e Agenda se conectam pelo seu próprio projeto Composio.",
+    leadAnswerBlock: "**O GAIA é um assistente pessoal que, segundo o fabricante, faz a triagem da sua caixa toda manhã, salva rascunhos de resposta e prepara você antes das reuniões, na nuvem do fabricante ou no seu servidor.** Auto-hospedar é grátis para uso não comercial e pode usar um modelo Ollama local. Gmail e Agenda se conectam pelo seu próprio projeto Composio.",
     quickAnswerTop: {
       pt: {
         question: "O GAIA roda no meu próprio servidor?",
@@ -1701,9 +1701,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Auto-hospedar mantém banco e arquivos no seu servidor, mas modelos hospedados e conexões de apps continuam recebendo dados.**"
         ],
         items: [
-          "Com modelo hospedado, os prompts vão ao provedor; conexões e chamadas de ferramentas passam pelo Composio.",
+          "Com modelo hospedado, os prompts vão ao provedor; conexões e chamadas de ferramentas passam pelo Composio. Chaves opcionais de busca e sandbox, como Tavily ou E2B, acrescentam outros serviços.",
           "Segundo o fabricante, e-mails, eventos e documentos são buscados quando preciso e não são copiados para o banco; os tokens são criptografados.",
-          "No serviço hospedado, a [política de privacidade](https://heygaia.io/privacy) informa compartilhamento com provedores de IA; os [termos](https://heygaia.io/terms) dizem que o conteúdo de contas conectadas não é usado para melhorar o serviço.",
+          "No serviço hospedado, a [política de privacidade](https://heygaia.io/privacy) informa compartilhamento com provedores de IA; os [termos](https://heygaia.io/terms) dizem que o conteúdo de contas conectadas não é usado para melhorar o serviço. Segundo os dois documentos, o conteúdo que você envia diretamente pode ser usado para melhorar o serviço.",
           "No código, o [cliente PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) só inicia com token e host configurados."
         ],
         callouts: [
@@ -1824,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIAは毎朝メールを仕分け、返信の下書きを保存し、会議の前に要点をまとめる個人向けアシスタントで、提供元のクラウドでも自分のサーバーでも動きます。** 非商用のセルフホストは無料で、ローカルのOllamaモデルも使えます。Gmailやカレンダーはご自身のComposioプロジェクト経由で接続します。",
+    leadAnswerBlock: "**提供元によると、GAIAは毎朝メールを仕分け、返信の下書きを保存し、会議の前に要点をまとめる個人向けアシスタントで、提供元のクラウドでも自分のサーバーでも動きます。** 非商用のセルフホストは無料で、ローカルのOllamaモデルも使えます。Gmailやカレンダーはご自身のComposioプロジェクト経由で接続します。",
     quickAnswerTop: {
       ja: {
         question: "GAIAは自分のサーバーで動きますか？",
@@ -2042,9 +2042,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**セルフホストならデータベースとファイルは手元に残りますが、外部モデルとアプリ接続にはデータが送られます。**"
         ],
         items: [
-          "外部モデルを使うとプロンプトはその提供者へ、接続とツール呼び出しはComposioを経由します。",
+          "外部モデルを使うとプロンプトはその提供者へ、接続とツール呼び出しはComposioを経由します。任意の検索やサンドボックスのキー（TavilyやE2Bなど）を設定すると、利用するサービスが増えます。",
           "提供元によると、メール本文、予定、文書は必要時に取得され、データベースに複製されません。連携トークンは暗号化されます。",
-          "クラウド版の[プライバシーポリシー](https://heygaia.io/privacy)はAI提供者との共有を記し、[利用規約](https://heygaia.io/terms)は接続アカウントの内容を改善に使わないとしています。",
+          "クラウド版の[プライバシーポリシー](https://heygaia.io/privacy)はAI提供者との共有を記し、[利用規約](https://heygaia.io/terms)は接続アカウントの内容を改善に使わないとしています。一方、直接入力した内容は、両文書によるとサービス改善に使われることがあります。",
           "ソース上、[PostHogクライアント](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)はトークンとホストを設定した場合だけ起動します。"
         ],
         callouts: [
@@ -2165,7 +2165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA 是一款每天早上分拣收件箱、保存回复草稿、并在会议前为你准备要点的个人助手，可用官方云服务或部署在自己的服务器上。** 非商业用途自托管免费，可以使用本地 Ollama 模型。Gmail 和日历通过你自己的 Composio 项目连接。",
+    leadAnswerBlock: "**据开发者介绍，GAIA 是一款每天早上分拣收件箱、保存回复草稿、并在会议前为你准备要点的个人助手，可用官方云服务或部署在自己的服务器上。** 非商业用途自托管免费，可以使用本地 Ollama 模型。Gmail 和日历通过你自己的 Composio 项目连接。",
     quickAnswerTop: {
       zh: {
         question: "GAIA 能在我自己的服务器上运行吗？",
@@ -2383,9 +2383,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**自托管把数据库和文件留在你的服务器上，但云端模型和应用连接仍会接收数据。**"
         ],
         items: [
-          "使用云端模型时提示词发给该服务商；应用连接和工具调用经由 Composio。",
+          "使用云端模型时提示词发给该服务商；应用连接和工具调用经由 Composio。可选的搜索和沙箱密钥（如 Tavily 或 E2B）会引入更多服务。",
           "开发者称邮件正文、日程和文档仅在需要时读取，不复制进数据库，连接令牌经过加密。",
-          "云服务的[隐私政策](https://heygaia.io/privacy)称内容会与 AI 模型服务商共享；[条款](https://heygaia.io/terms)称已连接账户的内容不用于改进服务。",
+          "云服务的[隐私政策](https://heygaia.io/privacy)称内容会与 AI 模型服务商共享；[条款](https://heygaia.io/terms)称已连接账户的内容不用于改进服务。但两份文件称，你直接提交的内容可能用于改进服务。",
           "源码中 [PostHog 客户端](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)仅在配置了令牌和主机时启动。"
         ],
         callouts: [
@@ -2506,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA مساعد شخصي يفرز بريدك كل صباح ويحفظ مسودات الردود ويُطلعك على المطلوب قبل الاجتماعات، في سحابة المطوّر أو على خادمك.** الاستضافة الذاتية مجانية للاستخدام غير التجاري ويمكنها استخدام نموذج Ollama محلي. يتصل Gmail والتقويم عبر مشروع Composio خاص بك.",
+    leadAnswerBlock: "**GAIA مساعد شخصي يفرز، بحسب مطوّره، بريدك كل صباح ويحفظ مسودات الردود ويُطلعك على المطلوب قبل الاجتماعات، في سحابة المطوّر أو على خادمك.** الاستضافة الذاتية مجانية للاستخدام غير التجاري ويمكنها استخدام نموذج Ollama محلي. يتصل Gmail والتقويم عبر مشروع Composio خاص بك.",
     quickAnswerTop: {
       ar: {
         question: "هل يعمل GAIA على خادمي الخاص؟",
@@ -2724,9 +2724,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**تُبقي الاستضافة الذاتية قاعدة البيانات والملفات على خادمك، لكن النماذج السحابية واتصالات التطبيقات تتلقى بيانات.**"
         ],
         items: [
-          "مع نموذج سحابي تذهب المطالبات إلى مزوّده، وتمر الاتصالات واستدعاءات الأدوات عبر Composio.",
+          "مع نموذج سحابي تذهب المطالبات إلى مزوّده، وتمر الاتصالات واستدعاءات الأدوات عبر Composio. وتضيف مفاتيح البحث وبيئة العزل الاختيارية، مثل Tavily أو E2B، خدمات أخرى.",
           "بحسب المطوّر تُجلب نصوص البريد والمواعيد والمستندات عند الحاجة ولا تُنسخ إلى قاعدة البيانات، ورموز الوصول مشفّرة.",
-          "تذكر [سياسة الخصوصية](https://heygaia.io/privacy) للخدمة المستضافة مشاركة المحتوى مع مزوّدي النماذج، وتقول [الشروط](https://heygaia.io/terms) إن محتوى الحسابات المتصلة لا يُستخدم لتحسين الخدمة.",
+          "تذكر [سياسة الخصوصية](https://heygaia.io/privacy) للخدمة المستضافة مشاركة المحتوى مع مزوّدي النماذج، وتقول [الشروط](https://heygaia.io/terms) إن محتوى الحسابات المتصلة لا يُستخدم لتحسين الخدمة. أما المحتوى الذي ترسله مباشرة فقد يُستخدم لتحسين الخدمة بحسب الوثيقتين.",
           "في الشيفرة لا يبدأ [عميل PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) إلا عند ضبط الرمز والمضيف."
         ],
         callouts: [
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Linux server",
       "Mac"
     ],
-    leadAnswerBlock: "**GAIA는 아침마다 받은편지함을 분류하고 답장 초안을 저장하며 회의 전에 핵심을 알려 주는 개인 비서로, 개발사 클라우드나 내 서버에서 작동합니다.** 비상업적 용도의 자체 호스팅은 무료이며 로컬 Ollama 모델을 쓸 수 있습니다. Gmail과 캘린더는 내 Composio 프로젝트로 연결합니다.",
+    leadAnswerBlock: "**개발사에 따르면 GAIA는 아침마다 받은편지함을 분류하고 답장 초안을 저장하며 회의 전에 핵심을 알려 주는 개인 비서로, 개발사 클라우드나 내 서버에서 작동합니다.** 비상업적 용도의 자체 호스팅은 무료이며 로컬 Ollama 모델을 쓸 수 있습니다. Gmail과 캘린더는 내 Composio 프로젝트로 연결합니다.",
     quickAnswerTop: {
       ko: {
         question: "GAIA를 내 서버에서 실행할 수 있나요?",
@@ -3065,9 +3065,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**자체 호스팅은 데이터베이스와 파일을 내 서버에 두지만, 클라우드 모델과 앱 연결에는 데이터가 전달됩니다.**"
         ],
         items: [
-          "클라우드 모델을 쓰면 프롬프트가 해당 업체로 가고, 앱 연결과 도구 호출은 Composio를 거칩니다.",
+          "클라우드 모델을 쓰면 프롬프트가 해당 업체로 가고, 앱 연결과 도구 호출은 Composio를 거칩니다. Tavily나 E2B 같은 선택형 검색·샌드박스 키를 넣으면 서비스가 더 늘어납니다.",
           "개발자에 따르면 메일 본문, 일정, 문서는 필요할 때만 가져오며 데이터베이스에 복사하지 않고, 연동 토큰은 암호화됩니다.",
-          "클라우드 서비스의 [개인정보처리방침](https://heygaia.io/privacy)은 AI 모델 업체와의 공유를 명시하고, [약관](https://heygaia.io/terms)은 연결 계정의 콘텐츠를 개선에 쓰지 않는다고 밝힙니다.",
+          "클라우드 서비스의 [개인정보처리방침](https://heygaia.io/privacy)은 AI 모델 업체와의 공유를 명시하고, [약관](https://heygaia.io/terms)은 연결 계정의 콘텐츠를 개선에 쓰지 않는다고 밝힙니다. 다만 두 문서에 따르면 직접 입력한 콘텐츠는 서비스 개선에 쓰일 수 있습니다.",
           "소스상 [PostHog 클라이언트](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)는 토큰과 호스트가 설정된 경우에만 시작됩니다."
         ],
         callouts: [

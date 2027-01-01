@@ -16,7 +16,7 @@
 // - Hardware (maker): README requirements table "CUDA GPU 8 GB+ VRAM, 16 GB recommended for video generation"; no GPU or no NVIDIA card runs chat and RAG, voice, the coding Swarm, the video editor and the MCP server
 //   only; 16 GB card runs the whole studio except the two larger MiniMax H3 builds. Python 3.12, PostgreSQL, Redis, Node and Ollama are installed by ./start.sh.
 // - HQ: no page read names a country (home, pricing, privacy, download; no imprint/terms page found; repo files name a person and a company without an address or governing law). hqCountry UNSET on purpose.
-// Re-read 2027-01-01: release v3.12.3 (2026-12-30), last commit 2027-01-01.
+// Re-read 2027-01-01: release v3.12.3 (2027-01-01), last commit 2027-01-01.
 // Earlier: last upstream update 2026-12-23 (last push to main, commit d97392b, 2026-12-23T22:52Z); latest release v3.11.0 published 2026-12-22 -> NOT stale (3-month rule). Stale warning OFF.
 
 import type { ToolRecord } from './types'

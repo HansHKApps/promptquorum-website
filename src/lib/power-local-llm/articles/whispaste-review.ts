@@ -731,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Datenfluss und Datenschutz",
         content: [
           "**Mit einer lokalen Engine bleibt Audio laut Hersteller auf Ihrem Rechner.** Der Verlauf wird lokal gespeichert.",
-          "Statistik geht, sofern nicht abgeschaltet, an den eigenen Matomo-Server des Herstellers und Absturzberichte an Sentry in der EU; auch die Update-Prüfung ist standardmäßig an. Die [Datenschutzerklärung](https://whispaste.de/en/privacy/) beschreibt zudem ein optionales Abo WhisPaste Cloud, das Audio an Soniox in der EU sendet, bei Ausfall an ElevenLabs in den USA."
+          "Statistik geht, sofern nicht abgeschaltet, an den eigenen Matomo-Server des Herstellers und Absturzberichte an Sentry in der EU; auch die Update-Prüfung ist standardmäßig an. Die [Datenschutzerklärung](https://whispaste.de/datenschutz/) beschreibt zudem ein optionales Abo WhisPaste Cloud, das Audio an Soniox in der EU sendet, bei Ausfall an ElevenLabs in den USA."
         ]
       },
       vsAlternatives: {
@@ -797,10 +797,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "Quellen",
         items: [
-          "[Website von WhisPaste](https://whispaste.de/en/): Funktionen, Downloads und Store-Versionen.",
+          "[Website von WhisPaste](https://whispaste.de/): Funktionen, Downloads und Store-Versionen.",
           "[WhisPaste auf GitHub](https://github.com/whispaste/whispaste): README, Anforderungen, Lizenz und Releases.",
           "[Netzwerkhinweise](https://github.com/whispaste/whispaste/blob/main/NETWORK.md): alle Verbindungen der App.",
-          "[Datenschutzerklärung](https://whispaste.de/en/privacy/): Statistik, Absturzberichte und Cloud-Dienste.",
+          "[Datenschutzerklärung](https://whispaste.de/datenschutz/): Statistik, Absturzberichte und Cloud-Dienste.",
           "[Eintrag im Mac App Store](https://apps.apple.com/app/id6795319409): Preis und Versionsdatum.",
           "Alle gelesen am 1. Januar 2027."
         ]
