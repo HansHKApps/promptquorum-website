@@ -146,8 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Local models: supported, including offline use; the docs recommend cloud models for critical assessments.",
           "Setup: a running Docker installation; the first run downloads a sandbox image.",
           "License: Apache-2.0; a paid cloud platform exists alongside it.",
-          "Version: 1.8.1 of 11 December 2026; last code update 29 December 2026.",
-          "Telemetry: usage data is sent unless `STRIX_TELEMETRY=0` is set."
+          "Version: 1.8.1 of 11 December 2026; last code update 29 December 2026."
         ],
         "callouts": [
           {
@@ -544,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Strix lässt Teams von KI-Agenten eine Anwendung auf Sicherheitslücken untersuchen und jeden Fund mit einem funktionierenden Nachweis bestätigen."
+            "text": "Strix lässt Teams von KI-Agenten eine Anwendung auf Sicherheitslücken untersuchen und versucht, jeden Fund mit einem funktionierenden Nachweis zu bestätigen."
           },
           {
             "type": "plain-terms",
@@ -556,8 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lokale Modelle: unterstützt, auch offline; für kritische Prüfungen empfiehlt die Doku Cloud-Modelle.",
           "Einrichtung: ein laufendes Docker; beim ersten Lauf wird ein Sandbox-Image geladen.",
           "Lizenz: Apache 2.0; daneben gibt es eine kostenpflichtige Cloud-Plattform.",
-          "Version: 1.8.1 vom 11. Dezember 2026; letztes Code-Update am 29. Dezember 2026.",
-          "Telemetrie: Nutzungsdaten werden gesendet, sofern nicht `STRIX_TELEMETRY=0` gesetzt ist."
+          "Version: 1.8.1 vom 11. Dezember 2026; letztes Code-Update am 29. Dezember 2026."
         ],
         "callouts": [
           {
@@ -915,8 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modèles locaux : pris en charge, y compris hors ligne ; la documentation recommande le cloud pour les évaluations critiques.",
           "Installation : Docker en fonctionnement ; le premier lancement télécharge une image bac à sable.",
           "Licence : Apache 2.0 ; une plateforme cloud payante existe en parallèle.",
-          "Version : 1.8.1 du 11 décembre 2026 ; dernière mise à jour du code le 29 décembre 2026.",
-          "Télémétrie : des données d’usage sont envoyées sauf si `STRIX_TELEMETRY=0` est défini."
+          "Version : 1.8.1 du 11 décembre 2026 ; dernière mise à jour du code le 29 décembre 2026."
         ],
         "callouts": [
           {
@@ -1274,8 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos locales: compatibles, también sin conexión; la documentación recomienda la nube para evaluaciones críticas.",
           "Instalación: Docker en marcha; la primera ejecución descarga una imagen de entorno aislado.",
           "Licencia: Apache 2.0; además existe una plataforma en la nube de pago.",
-          "Versión: 1.8.1 del 11 de diciembre de 2026; último cambio de código el 29 de diciembre de 2026.",
-          "Telemetría: se envían datos de uso salvo que se defina `STRIX_TELEMETRY=0`."
+          "Versión: 1.8.1 del 11 de diciembre de 2026; último cambio de código el 29 de diciembre de 2026."
         ],
         "callouts": [
           {
@@ -1633,8 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos locais: suportados, inclusive offline; a documentação recomenda a nuvem para avaliações críticas.",
           "Instalação: Docker em execução; a primeira execução baixa uma imagem de sandbox.",
           "Licença: Apache 2.0; há também uma plataforma paga na nuvem.",
-          "Versão: 1.8.1 de 11 de dezembro de 2026; última atualização do código em 29 de dezembro de 2026.",
-          "Telemetria: dados de uso são enviados, a menos que se defina `STRIX_TELEMETRY=0`."
+          "Versão: 1.8.1 de 11 de dezembro de 2026; última atualização do código em 29 de dezembro de 2026."
         ],
         "callouts": [
           {
@@ -1992,8 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ローカルモデル：オフラインを含めて対応。重要な評価にはクラウドモデルが推奨されています。",
           "導入：Dockerが必要で、初回実行時にサンドボックス用イメージを取得します。",
           "ライセンス：Apache 2.0。別に有料のクラウド版があります。",
-          "バージョン：1.8.1（2026年12月11日）。最終コード更新は2026年12月29日。",
-          "テレメトリ：`STRIX_TELEMETRY=0`を設定しない限り利用データが送られます。"
+          "バージョン：1.8.1（2026年12月11日）。最終コード更新は2026年12月29日。"
         ],
         "callouts": [
           {
@@ -2351,8 +2345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "本地模型：支持，包括离线使用；关键评估文档建议用云端模型。",
           "安装：需要 Docker，首次运行会下载沙箱镜像。",
           "许可：Apache 2.0；另有付费云平台。",
-          "版本：1.8.1（2026 年 12 月 11 日）；代码最后更新于 2026 年 12 月 29 日。",
-          "遥测：除非设置 `STRIX_TELEMETRY=0`，否则会发送使用数据。"
+          "版本：1.8.1（2026 年 12 月 11 日）；代码最后更新于 2026 年 12 月 29 日。"
         ],
         "callouts": [
           {
@@ -2710,8 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "النماذج المحلية: مدعومة حتى دون اتصال، وتوصي الوثائق بالسحابة للتقييمات الحساسة.",
           "الإعداد: يلزم Docker، ويُنزَّل في أول تشغيل ملف صورة بيئة معزولة.",
           "الرخصة: Apache 2.0، وتوجد إلى جانبها منصة سحابية مدفوعة.",
-          "الإصدار: 1.8.1 بتاريخ 11 ديسمبر 2026، وآخر تحديث للشيفرة في 29 ديسمبر 2026.",
-          "القياس عن بعد: تُرسل بيانات الاستخدام ما لم يُضبط `STRIX_TELEMETRY=0`."
+          "الإصدار: 1.8.1 بتاريخ 11 ديسمبر 2026، وآخر تحديث للشيفرة في 29 ديسمبر 2026."
         ],
         "callouts": [
           {
@@ -3057,7 +3049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Strix는 여러 AI 에이전트가 애플리케이션의 보안 결함을 찾고 각 결과를 개념 증명으로 확인하도록 합니다."
+            "text": "Strix는 여러 AI 에이전트가 애플리케이션의 보안 결함을 찾고 각 결과를 개념 증명으로 확인하려 시도하게 합니다."
           },
           {
             "type": "plain-terms",
@@ -3069,8 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "로컬 모델: 오프라인 사용을 포함해 지원하며, 중요한 평가에는 문서가 클라우드 모델을 권합니다.",
           "설치: Docker가 필요하며 첫 실행 때 샌드박스 이미지를 내려받습니다.",
           "라이선스: Apache 2.0이며 유료 클라우드 플랫폼이 별도로 있습니다.",
-          "버전: 1.8.1(2026년 12월 11일). 마지막 코드 업데이트는 2026년 12월 29일입니다.",
-          "원격 측정: `STRIX_TELEMETRY=0`을 설정하지 않으면 사용 데이터가 전송됩니다."
+          "버전: 1.8.1(2026년 12월 11일). 마지막 코드 업데이트는 2026년 12월 29일입니다."
         ],
         "callouts": [
           {

@@ -143,7 +143,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Local models: `/llama` searches Hugging Face, downloads, loads and unloads GGUF models through a llama.cpp router.",
           "Current release: 1.12.0, published 25 December 2026, with commits on 1 January 2027.",
-          "Permissions: no built-in system that restricts files, processes, network or credentials.",
           "Models: subscriptions, API keys or local servers, chosen with `/login` and `/model`.",
           "Privacy: the policy says Pi sends no telemetry about your use."
         ],
@@ -572,7 +571,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Lokale Modelle: `/llama` durchsucht Hugging Face und lädt GGUF-Modelle herunter, lädt und entlädt sie über einen llama.cpp-Router.",
           "Aktuelle Version: 1.12.0, veröffentlicht am 25. Dezember 2026, mit Commits am 1. Januar 2027.",
-          "Berechtigungen: kein eingebautes System, das Dateien, Prozesse, Netzwerk oder Zugangsdaten einschränkt.",
           "Modelle: Abos, API-Schlüssel oder lokale Server, ausgewählt mit `/login` und `/model`.",
           "Datenschutz: Laut Erklärung sendet Pi keine Telemetrie über Ihre Nutzung."
         ],
@@ -925,7 +923,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Modèles locaux : `/llama` cherche sur Hugging Face, télécharge, charge et décharge des modèles GGUF via un routeur llama.cpp.",
           "Version actuelle : 1.12.0, publiée le 25 décembre 2026, avec des commits le 1er janvier 2027.",
-          "Autorisations : aucun système intégré ne restreint fichiers, processus, réseau ou identifiants.",
           "Modèles : abonnements, clés API ou serveurs locaux, choisis avec `/login` et `/model`.",
           "Confidentialité : selon la politique, Pi n’envoie aucune télémétrie sur votre usage."
         ],
@@ -1278,7 +1275,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Modelos locales: `/llama` busca en Hugging Face, descarga, carga y libera modelos GGUF mediante un router de llama.cpp.",
           "Versión actual: 1.12.0, publicada el 25 de diciembre de 2026, con commits el 1 de enero de 2027.",
-          "Permisos: no hay un sistema integrado que limite archivos, procesos, red o credenciales.",
           "Modelos: suscripciones, claves de API o servidores locales, con `/login` y `/model`.",
           "Privacidad: según la política, Pi no envía telemetría sobre tu uso."
         ],
@@ -1631,7 +1627,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Modelos locais: `/llama` busca no Hugging Face, baixa, carrega e descarrega modelos GGUF por um router do llama.cpp.",
           "Versão atual: 1.12.0, publicada em 25 de dezembro de 2026, com commits em 1º de janeiro de 2027.",
-          "Permissões: não há sistema embutido que restrinja arquivos, processos, rede ou credenciais.",
           "Modelos: assinaturas, chaves de API ou servidores locais, com `/login` e `/model`.",
           "Privacidade: segundo a política, o Pi não envia telemetria sobre o seu uso."
         ],
@@ -1984,7 +1979,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "ローカルモデル：`/llama`でHugging Faceを検索し、llama.cppルーター経由でGGUFモデルを取得、読み込み、解放できます。",
           "現行版：1.12.0（2026年12月25日公開）。2027年1月1日にもコミットがあります。",
-          "権限：ファイル、プロセス、ネットワーク、認証情報を制限する内蔵の仕組みはありません。",
           "モデル:サブスクリプション、APIキー、ローカルサーバーを`/login`と`/model`で選びます。",
           "プライバシー:ポリシーによると、利用状況のテレメトリーは送信しません。"
         ],
@@ -2337,7 +2331,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "本地模型：`/llama` 可搜索 Hugging Face，并通过 llama.cpp 路由器下载、加载和卸载 GGUF 模型。",
           "当前版本：1.12.0（2026 年 12 月 25 日发布），2027 年 1 月 1 日仍有提交。",
-          "权限：没有限制文件、进程、网络或凭据的内置机制。",
           "模型：订阅、API 密钥或本地服务器，通过 `/login` 和 `/model` 选择。",
           "隐私：政策称 Pi 不发送有关你使用情况的遥测数据。"
         ],
@@ -2690,7 +2683,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "النماذج المحلية: يبحث `/llama` في Hugging Face وينزّل نماذج GGUF ويحمّلها ويفرّغها عبر موجّه llama.cpp.",
           "الإصدار الحالي: 1.12.0، صدر في 25 ديسمبر 2026، مع إيداعات في 1 يناير 2027.",
-          "الأذونات: لا يوجد نظام مدمج يقيّد الملفات أو العمليات أو الشبكة أو بيانات الدخول.",
           "النماذج: اشتراكات أو مفاتيح API أو خوادم محلية عبر `/login` و`/model`.",
           "الخصوصية: تقول السياسة إن Pi لا يرسل بيانات قياس عن استخدامك."
         ],
@@ -3043,7 +3035,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "로컬 모델: `/llama`로 Hugging Face를 검색하고 llama.cpp 라우터를 통해 GGUF 모델을 내려받아 불러오거나 해제합니다.",
           "현재 버전: 1.12.0(2026년 12월 25일 배포). 2027년 1월 1일에도 커밋이 있습니다.",
-          "권한: 파일, 프로세스, 네트워크, 자격 증명을 제한하는 내장 장치는 없습니다.",
           "모델: 구독, API 키, 로컬 서버를 `/login`과 `/model`로 선택합니다.",
           "개인정보: 방침에 따르면 Pi는 사용 내역 텔레메트리를 보내지 않습니다."
         ],

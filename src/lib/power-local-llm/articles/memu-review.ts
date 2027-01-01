@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "One memory shared by Codex, Claude Code, Cursor, OpenClaw, Hermes Agent, WorkBuddy and pi.",
-          "Local storage: SQLite on your computer or your own Postgres server. Cloud storage is free but not encrypted at rest, according to the privacy policy.",
+          "Local storage: SQLite on your computer or your own Postgres server.",
           "Version: memu-cli 0.11.0 of 30 December 2026; last code update 30 December 2026.",
           "License: Apache-2.0; Python 3.11 or newer."
         ],
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "memU Test",
+    "primaryTerm": "memU Rezension",
     "targetKeywords": [
       "memU Test",
       "memU Gedächtnis für Agenten",
@@ -553,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Ein Gedächtnis für Codex, Claude Code, Cursor, OpenClaw, Hermes Agent, WorkBuddy und pi.",
-          "Lokaler Speicher: SQLite auf dem Rechner oder ein eigener Postgres-Server. Der Cloud-Speicher ist kostenlos, laut Datenschutzerklärung aber im Ruhezustand unverschlüsselt.",
+          "Lokaler Speicher: SQLite auf dem Rechner oder ein eigener Postgres-Server.",
           "Version: memu-cli 0.11.0 vom 30. Dezember 2026; letzte Code-Änderung am 30. Dezember 2026.",
           "Lizenz: Apache 2.0; Python 3.11 oder neuer."
         ],
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Una memoria compartida por Codex, Claude Code, Cursor, OpenClaw, Hermes Agent, WorkBuddy y pi.",
-          "Almacenamiento local: SQLite en tu equipo o tu propio servidor Postgres. La nube es gratuita pero, según la política de privacidad, no cifra los datos en reposo.",
+          "Almacenamiento local: SQLite en tu equipo o tu propio servidor Postgres.",
           "Versión: memu-cli 0.11.0 del 30 de diciembre de 2026; último cambio de código el 30 de diciembre de 2026.",
           "Licencia: Apache 2.0; Python 3.11 o posterior."
         ],
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "memU test",
+    "primaryTerm": "memU avis",
     "targetKeywords": [
       "memU test",
       "memU mémoire pour agents",
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Une mémoire partagée par Codex, Claude Code, Cursor, OpenClaw, Hermes Agent, WorkBuddy et pi.",
-          "Stockage local : SQLite sur votre machine ou votre serveur Postgres. Le cloud est gratuit mais, selon la politique de confidentialité, non chiffré au repos.",
+          "Stockage local : SQLite sur votre machine ou votre serveur Postgres.",
           "Version : memu-cli 0.11.0 du 30 décembre 2026 ; dernière mise à jour du code le 30 décembre 2026.",
           "Licence : Apache 2.0 ; Python 3.11 ou plus récent."
         ],
@@ -1624,7 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Codex、Claude Code、Cursor、OpenClaw、Hermes Agent、WorkBuddy、piで1つの記憶を共有します。",
-          "ローカル保存は自分のPC上のSQLiteか自前のPostgresサーバー。クラウドは無料ですが、プライバシーポリシーによると保存時に暗号化されません。",
+          "ローカル保存は自分のPC上のSQLiteか自前のPostgresサーバー。",
           "バージョン：memu-cli 0.11.0（2026年12月30日）。コードの最終更新も2026年12月30日です。",
           "ライセンス：Apache 2.0、Python 3.11以上。"
         ],
@@ -1981,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Uma memória compartilhada por Codex, Claude Code, Cursor, OpenClaw, Hermes Agent, WorkBuddy e pi.",
-          "Armazenamento local: SQLite no seu computador ou seu próprio servidor Postgres. A nuvem é gratuita, mas, segundo a política de privacidade, não criptografa os dados em repouso.",
+          "Armazenamento local: SQLite no seu computador ou seu próprio servidor Postgres.",
           "Versão: memu-cli 0.11.0 de 30 de dezembro de 2026; última atualização do código em 30 de dezembro de 2026.",
           "Licença: Apache 2.0; Python 3.11 ou superior."
         ],
@@ -2338,7 +2338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ذاكرة واحدة يتشاركها Codex وClaude Code وCursor وOpenClaw وHermes Agent وWorkBuddy وpi.",
-          "التخزين المحلي: SQLite على حاسوبك أو خادم Postgres خاص بك. التخزين السحابي مجاني لكنه، وفق سياسة الخصوصية، غير مشفّر أثناء التخزين.",
+          "التخزين المحلي: SQLite على حاسوبك أو خادم Postgres خاص بك.",
           "الإصدار: memu-cli 0.11.0 بتاريخ 30 ديسمبر 2026؛ آخر تحديث للشيفرة في 30 ديسمبر 2026.",
           "الترخيص: Apache 2.0، ويتطلب Python 3.11 أو أحدث."
         ],
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Codex、Claude Code、Cursor、OpenClaw、Hermes Agent、WorkBuddy 和 pi 共享一份记忆。",
-          "本地存储：本机 SQLite 或自建 Postgres 服务器。云端存储免费，但按隐私政策，静态数据不加密。",
+          "本地存储：本机 SQLite 或自建 Postgres 服务器。",
           "版本：memu-cli 0.11.0（2026 年 12 月 30 日）；代码最后更新于 2026 年 12 月 30 日。",
           "许可证：Apache 2.0；需要 Python 3.11 或更高版本。"
         ],
@@ -3052,7 +3052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Codex, Claude Code, Cursor, OpenClaw, Hermes Agent, WorkBuddy, pi가 하나의 메모리를 공유합니다.",
-          "로컬 저장: 내 컴퓨터의 SQLite 또는 직접 운영하는 Postgres 서버. 클라우드는 무료이지만 개인정보 처리방침에 따르면 저장 데이터가 암호화되지 않습니다.",
+          "로컬 저장: 내 컴퓨터의 SQLite 또는 직접 운영하는 Postgres 서버.",
           "버전: memu-cli 0.11.0(2026년 12월 30일). 마지막 코드 업데이트는 2026년 12월 30일입니다.",
           "라이선스: Apache 2.0, Python 3.11 이상."
         ],

@@ -471,16 +471,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
     "heroImage": "/images/dagu-review-hero-de.webp",
-    "title": "Dagu im Test: Skripte planen, ganz ohne Datenbank",
-    "seoTitle": "Dagu im Test: Skripte planen, ganz ohne Datenbank",
-    "intro": "Dagu ist eine quelloffene Workflow-Engine: Sie beschreiben Aufgaben in YAML-Dateien, Dagu plant sie, führt sie auf Ihren Rechnern aus und protokolliert sie. Dieser Testbericht stützt sich auf Projektwebsite, Dokumentation, Preisseite, Repository und Datenschutzerklärung.",
-    "metaDescription": "Dagu im Test: Skripte mit Zeitplan, Wiederholungen, Protokollen und Weboberfläche, ein quelloffenes Programm ohne Datenbank. Einrichtung und Sicherheit.",
+    "title": "Dagu Rezension: Skripte planen, ganz ohne Datenbank",
+    "seoTitle": "Dagu Rezension: Skripte planen, ganz ohne Datenbank",
+    "intro": "Dagu ist eine quelloffene Workflow-Engine: Sie beschreiben Aufgaben in YAML-Dateien, Dagu plant sie, führt sie auf Ihren Rechnern aus und protokolliert sie. Diese Rezension stützt sich auf Projektwebsite, Dokumentation, Preisseite, Repository und Datenschutzerklärung.",
+    "metaDescription": "Dagu-Rezension: Skripte mit Zeitplan, Wiederholungen, Protokollen und Weboberfläche, ein quelloffenes Programm ohne Datenbank. Einrichtung und Sicherheit.",
     "twitterDescription": "Ein quelloffenes Programm bringt Ihre Skripte auf Zeitplan, mit Wiederholungen, Protokollen und Weboberfläche. Ohne Datenbank.",
     "audience": "Für alle, die Skripte oder Container zeitgesteuert ausführen, dafür eine Weboberfläche wollen und eventuell ein lokales Modell ansprechen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "Dagu Test",
+    "primaryTerm": "Dagu Rezension",
     "targetKeywords": [
       "dagu test",
       "dagu workflow",
@@ -594,7 +594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Dieser Testbericht beruht auf den unten genannten Quellen, gelesen am 1. Januar 2027. PromptQuorum hat Dagu nicht selbst getestet."
+            "text": "Diese Rezension beruht auf den unten genannten Quellen, gelesen am 1. Januar 2027. PromptQuorum hat Dagu nicht selbst getestet."
           }
         ]
       },
