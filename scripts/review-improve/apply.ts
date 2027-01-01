@@ -92,7 +92,8 @@ async function main() {
   const body = JSON.stringify(mark(article), null, 2).replace(/"__AUTHOR__"/g, 'authorRef()')
   const rest = Object.keys(mod).filter((k) => k !== 'article')
   if (rest.length) throw new Error(`other exports in file (${rest.join(', ')}): edit by hand`)
-  fs.writeFileSync(file!, src.slice(0, at) + decl + body + '\n')
+  // site scripts match unquoted keys (en: {), so strip quotes from identifier keys
+  fs.writeFileSync(file!, src.slice(0, at) + decl + body.replace(/^(\s*)"([A-Za-z_][A-Za-z0-9_]*)":/gm, '$1$2:') + '\n')
   console.log(`${slug}: patched ${langs.join(' ')}`)
 }
 

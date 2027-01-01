@@ -62,3 +62,12 @@ Do not run git commands and do not edit shared files other than your own pages' 
 - Licence: read the repo's README and NOTICE for extra restrictions before naming a licence.
 - Invoke the risk-checker skill on every file. A judgement from the regex scan is not a PASS.
 - Do not delete pictures or heroImage fields; the main session handles pictures.
+
+## Faults the batch 2 reviews found
+- Cutting or rewriting dropped real warnings: licence conditions, security advice, telemetry details, sandbox limits. Before you finish a page, list every warning in the old EN block and check each is still there.
+- A hedged statement became flat ("data stays on your machine" while a setup command sends usage data).
+- Broken bold ("****"), sentences cut off after a date ("gelesen am 25."), doubled sentences: reread every edited paragraph.
+- No editor wording in reader text: "What this page adds", "Features Confirmed by the Sources", "latest release read", "sources we read", "no stale-project warning applies", headquarters-flag remarks.
+- fr/es/pt titles use the local word for review (Avis, Reseña, Análise); stay inside the meta budgets.
+- Read docs/geo-translation.md completely before writing non-English text.
+- Use your own scratchpad subfolder for helper scripts. Never run risk-scan.mjs without --file.
