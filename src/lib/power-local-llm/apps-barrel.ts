@@ -1253,6 +1253,7 @@ import { app as app_tabroost } from './apps/tabroost'
 import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 import { app as app_huiyi } from './apps/huiyi'
+import { app as app_resume_matcher } from './apps/resume-matcher'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2494,6 +2495,7 @@ export const localAiApps: ToolRecord[] = [
   app_dognugget,
   app_cedesk,
   app_huiyi,
+  app_resume_matcher,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

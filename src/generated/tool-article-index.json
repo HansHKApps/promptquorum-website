@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "resume-matcher-review",
+        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
+        "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
         "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
-        "url": "/power-local-llm/best-local-ai-agents-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 945,
+    "totalCount": 946,
     "capped": true
   },
   "llama.cpp": {
@@ -15794,7 +15794,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 206,
+    "totalCount": 207,
     "capped": true
   },
   "DoodleNote": {
@@ -20113,6 +20113,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "resume-matcher-review",
+        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
+        "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -20166,17 +20174,9 @@
         "url": "/power-local-llm/heynixi-review",
         "dateModified": "2026-12-30",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cedesk-review",
-        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
-        "url": "/power-local-llm/cedesk-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 628,
+    "totalCount": 629,
     "capped": true
   },
   "Qdrant": {
@@ -51203,6 +51203,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "resume-matcher-review",
+        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
+        "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -51256,17 +51264,9 @@
         "url": "/power-local-llm/tabroost-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "transcribeit-review",
-        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
-        "url": "/power-local-llm/transcribeit-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1078,
+    "totalCount": 1079,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55535,6 +55535,28 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Resume Matcher": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "resume-matcher-review",
+        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
+        "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
         "tier": "about"
       }
     ],

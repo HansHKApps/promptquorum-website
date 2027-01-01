@@ -6183,5 +6183,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "huiyi-review",
     "url": "/power-local-llm/huiyi-review"
+  },
+  "resume-matcher": {
+    "cluster": "power-local-llm",
+    "urlSlug": "resume-matcher-review",
+    "url": "/power-local-llm/resume-matcher-review"
   }
 }

@@ -1744,6 +1744,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'resume-matcher-review',
       'ultrajournal-review',
       'local-ai-notes-review',
       'cogitae-review',
