@@ -95,7 +95,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Topic': 'Local models', 'Before version 16': 'Ollama or LM Studio', 'Since version 16': 'Not supported' },
           { 'Topic': 'Your own API key', 'Before version 16': 'Supported', 'Since version 16': 'Not supported' },
           { 'Topic': 'Models', 'Before version 16': 'Local, own key or Atlarix', 'Since version 16': 'Hosted by Atlarix' },
-          { 'Topic': 'Pro price', 'Before version 16': '$19 a month', 'Since version 16': '$20 a month' },
         ],
       },
       faq: {
@@ -219,7 +218,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Thema': 'Lokale Modelle', 'Vor Version 16': 'Ollama oder LM Studio', 'Seit Version 16': 'Nicht unterstützt' },
           { 'Thema': 'Eigener API-Schlüssel', 'Vor Version 16': 'Unterstützt', 'Seit Version 16': 'Nicht unterstützt' },
           { 'Thema': 'Modelle', 'Vor Version 16': 'Lokal, eigener Schlüssel, Atlarix', 'Seit Version 16': 'Von Atlarix gehostet' },
-          { 'Thema': 'Pro-Preis', 'Vor Version 16': '19 $ pro Monat', 'Seit Version 16': '20 $ pro Monat' },
         ],
       },
       faq: {
@@ -343,7 +341,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sujet': 'Modèles locaux', 'Avant la version 16': 'Ollama ou LM Studio', 'Depuis la version 16': 'Non pris en charge' },
           { 'Sujet': 'Votre clé API', 'Avant la version 16': 'Prise en charge', 'Depuis la version 16': 'Non prise en charge' },
           { 'Sujet': 'Modèles', 'Avant la version 16': 'Locaux, clé perso ou Atlarix', 'Depuis la version 16': 'Hébergés par Atlarix' },
-          { 'Sujet': 'Prix Pro', 'Avant la version 16': '19 $ par mois', 'Depuis la version 16': '20 $ par mois' },
         ],
       },
       faq: {
@@ -467,7 +464,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'ローカルモデル', 'バージョン16より前': 'Ollama / LM Studio', 'バージョン16以降': '非対応' },
           { '項目': '自分のAPIキー', 'バージョン16より前': '対応', 'バージョン16以降': '非対応' },
           { '項目': 'モデル', 'バージョン16より前': 'ローカル / 自分のキー / Atlarix', 'バージョン16以降': 'Atlarixがホスト' },
-          { '項目': 'Proの料金', 'バージョン16より前': '月額$19', 'バージョン16以降': '月額$20' },
         ],
       },
       faq: {
@@ -591,7 +587,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '本地模型', '16 版之前': 'Ollama 或 LM Studio', '16 版起': '不支持' },
           { '项目': '自带 API 密钥', '16 版之前': '支持', '16 版起': '不支持' },
           { '项目': '模型来源', '16 版之前': '本地 / 自带密钥 / Atlarix', '16 版起': 'Atlarix 托管' },
-          { '项目': 'Pro 价格', '16 版之前': '每月 $19', '16 版起': '每月 $20' },
         ],
       },
       faq: {
@@ -715,7 +710,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tema': 'Modelos locales', 'Antes de la versión 16': 'Ollama o LM Studio', 'Desde la versión 16': 'No compatibles' },
           { 'Tema': 'Tu clave API', 'Antes de la versión 16': 'Compatible', 'Desde la versión 16': 'No compatible' },
           { 'Tema': 'Modelos', 'Antes de la versión 16': 'Locales, clave propia o Atlarix', 'Desde la versión 16': 'Alojados por Atlarix' },
-          { 'Tema': 'Precio de Pro', 'Antes de la versión 16': '19 $ al mes', 'Desde la versión 16': '20 $ al mes' },
         ],
       },
       faq: {
@@ -839,7 +833,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tema': 'Modelos locais', 'Antes da versão 16': 'Ollama ou LM Studio', 'Desde a versão 16': 'Sem suporte' },
           { 'Tema': 'Sua chave de API', 'Antes da versão 16': 'Com suporte', 'Desde a versão 16': 'Sem suporte' },
           { 'Tema': 'Modelos', 'Antes da versão 16': 'Locais, chave própria ou Atlarix', 'Desde a versão 16': 'Hospedados pelo Atlarix' },
-          { 'Tema': 'Preço do Pro', 'Antes da versão 16': 'US$ 19 por mês', 'Desde a versão 16': 'US$ 20 por mês' },
         ],
       },
       faq: {
@@ -963,7 +956,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الموضوع': 'النماذج المحلية', 'قبل الإصدار 16': 'Ollama أو LM Studio', 'منذ الإصدار 16': 'غير مدعومة' },
           { 'الموضوع': 'مفتاح API الخاص', 'قبل الإصدار 16': 'مدعوم', 'منذ الإصدار 16': 'غير مدعوم' },
           { 'الموضوع': 'النماذج', 'قبل الإصدار 16': 'محلية أو مفتاحك أو Atlarix', 'منذ الإصدار 16': 'تستضيفها Atlarix' },
-          { 'الموضوع': 'سعر Pro', 'قبل الإصدار 16': '$19 شهرياً', 'منذ الإصدار 16': '$20 شهرياً' },
         ],
       },
       faq: {
@@ -1087,7 +1079,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '로컬 모델', '버전 16 이전': 'Ollama 또는 LM Studio', '버전 16부터': '지원하지 않음' },
           { '항목': '사용자 API 키', '버전 16 이전': '지원', '버전 16부터': '지원하지 않음' },
           { '항목': '모델', '버전 16 이전': '로컬 / 사용자 키 / Atlarix', '버전 16부터': 'Atlarix 호스팅' },
-          { '항목': 'Pro 요금', '버전 16 이전': '월 $19', '버전 16부터': '월 $20' },
         ],
       },
       faq: {
