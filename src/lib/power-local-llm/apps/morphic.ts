@@ -8,7 +8,7 @@
 // The hosted app at chat.morphic.sh is operated by Shironel; its price is not stated on the site, so price follows the free, open-source software only.
 // Install: README Docker quick start = clone, `cp .env.local.example .env.local`, set one provider key (or Ollama), `docker compose up -d` (PostgreSQL, Redis, SearXNG and Morphic start), open http://localhost:3000 -> 'terminal-setup'.
 // HQ flag JP: the terms (morphic.sh/legal/terms) name "Shironel (operating under the service name Morphic), a Tokyo corporation" and are governed by Japanese law.
-// Last upstream update: 2026-12-23 (last commit; release v1.12.0 on 2026-12-19) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (release v1.12.1) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -24,7 +24,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // GitHub API and README
   price: 'free', // open-source software is free; the hosted app at chat.morphic.sh shows no price (not checked beyond the site text); provider API costs are separate
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirements stated; depends on the model you connect
-  stars: 9434, // GitHub API stargazers_count, read 2026-12-23
+  stars: 9456, // GitHub API stargazers_count, read 2027-01-01
   addedDate: '2026-12-23',
   status: 'listed',
   uses: ['chat', 'serve'],
@@ -34,9 +34,9 @@ export const app: ToolRecord = {
   installEvidence: 'github.com/miurla/morphic README (read 2026-12-23), Installation > Docker: git clone, `cp .env.local.example .env.local`, edit .env.local to set at least one AI provider API key, `docker compose up -d` starts PostgreSQL, Redis, SearXNG and Morphic, then open http://localhost:3000 and pick a model; SearXNG is included so no search API key is needed. Several steps and an env file, so terminal-setup; a hosted version at chat.morphic.sh needs no install.',
   hqCountry: 'JP',
   hqCountrySource: 'https://www.morphic.sh/legal/terms', // terms: Shironel (operating under the service name "Morphic"), a Tokyo corporation; governed by Japanese law
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/miurla/morphic/commits/main',
-  pqReview: { date: '2026-12-23', version: '1.12.0', versionSourceUrl: 'https://github.com/miurla/morphic/releases/tag/v1.12.0' },
+  pqReview: { date: '2027-01-01', version: '1.12.1', versionSourceUrl: 'https://github.com/miurla/morphic/releases/tag/v1.12.1' },
   // Comparison attributes verified 2026-12-23 against the README and docs: Ollama and OpenAI-compatible endpoints, web search (Tavily/SearXNG/Brave/Exa), cited answers; searching your own files is not stated, so that key stays out.
   compare: { localLlm: true, webSearch: true, citations: true },
   tagline: {
