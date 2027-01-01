@@ -4,7 +4,8 @@
 // /security/, /privacy/, /terms/, /impressum/, /opensource/, /de/ (EUR 22.99 / 89.99 / 154.99 incl. VAT; USD 24.99 / 99.99 / 169.99).
 // HQ: legal notice, privacy policy and terms name Aleksandr Kozhevnikov, autónomo, Tarragona, Spain as provider/controller/seller (Spanish law).
 // The publisher/signer Smart Technologies LLC d.o.o. is in Serbia and, per the policy, neither controller nor party to the EULA.
-// Last upstream update: 2026-12-15 (changelog) -> NOT stale.
+// 2027-01-01 re-read: 1.2.8; new list prices US$19.99 / 79.99 / 139.99 plus US$279.99 one-time (EUR 18.99 / 74.99 / 134.99 / 269.99, JPY 2,380 / 9,580 / 16,580 / 33,200).
+// Last upstream update: 2026-12-24 (changelog, 1.2.8) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -18,7 +19,7 @@ export const app: ToolRecord = {
   worksWith: null,
   engine: 'builtin', // Whisper models plus a bundled local summary model
   license: 'Proprietary (LGPL components published)',
-  price: 'freemium', // free 1 hour of audio a day; Pro US$24.99/month, $99.99/6 months, $169.99/year
+  price: 'freemium', // free 1 hour of audio a day; Pro US$19.99/month, $79.99/6 months, $139.99/year, or $279.99 one-time (read 2027-01-01)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // 8 GB recommended; no discrete GPU required
   stars: null,
   addedDate: '2026-12-25',
@@ -29,7 +30,7 @@ export const app: ToolRecord = {
     web: 'https://scrieb.com',
   },
   installEffort: 'installer',
-  installEvidence: 'scrieb.com/download offers signed installers for macOS, Windows x64 and Windows ARM64 (version 1.2.5), read 2026-12-25; files not downloaded',
+  installEvidence: 'scrieb.com/download offers signed installers for macOS, Windows x64 and Windows ARM64 (version 1.2.8), read 2027-01-01; files not downloaded',
   tagline: {
     en: 'Mac and Windows app that records meetings and transcribes and summarizes them on your own computer, with a free hour of audio a day',
     de: 'App für Mac und Windows, die Meetings aufnimmt und auf dem eigenen Rechner transkribiert und zusammenfasst, mit einer Gratisstunde pro Tag',
@@ -45,14 +46,14 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://scrieb.com/impressum/',
   reviewSlug: 'scrieb-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.2.5',
+    date: '2027-01-01',
+    version: '1.2.8',
     versionSourceUrl: 'https://scrieb.com/download/',
   },
   // Comparison attributes from the maker's pages on 2026-12-25 ("90+ languages"); a missing key = not stated, never false.
   compare: { languages: 90, realtime: true, speakerLabels: true, cpuUsable: true },
   verdict: 'Best for people who want a paid Mac and Windows app that transcribes and summarizes meetings locally without a meeting bot; limited by a free plan that checks with the server before each transcription, fully offline use being a Pro feature, closed source and no Linux, mobile or Intel Mac version; accuracy and network claims were not tested by PromptQuorum.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-15', // maker changelog: version 1.2.5 dated 2026-12-15, read 2026-12-25
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-24', // maker changelog: version 1.2.8 dated 2026-12-24, read 2027-01-01
   lastUpstreamUpdateSource: 'https://scrieb.com/download/',
 }
