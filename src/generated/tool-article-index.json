@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 391,
+    "totalCount": 392,
     "capped": true
   },
   "vLLM": {
@@ -6268,7 +6268,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "Voz": {
@@ -6286,6 +6286,14 @@
         "slug": "ai-go-review",
         "title": "AI:GO Review: Split Big Models Across Your Macs",
         "url": "/power-local-llm/ai-go-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "fully-local-transcribe-review",
+        "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
+        "url": "/power-local-llm/fully-local-transcribe-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
       },
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/separatevocals-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voxtmini-review",
-        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
-        "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 596,
+    "totalCount": 597,
     "capped": true
   },
   "Piper TTS": {
@@ -51189,6 +51189,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fully-local-transcribe-review",
+        "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
+        "url": "/power-local-llm/fully-local-transcribe-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
@@ -51210,17 +51218,9 @@
         "url": "/power-local-llm/tabroost-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "transcribeit-review",
-        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
-        "url": "/power-local-llm/transcribeit-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1077,
+    "totalCount": 1078,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55501,6 +55501,28 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Fully Local Transcribe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fully-local-transcribe-review",
+        "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
+        "url": "/power-local-llm/fully-local-transcribe-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

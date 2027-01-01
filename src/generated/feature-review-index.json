@@ -6178,5 +6178,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "ai-go-review",
     "url": "/power-local-llm/ai-go-review"
+  },
+  "fully-local-transcribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fully-local-transcribe-review",
+    "url": "/power-local-llm/fully-local-transcribe-review"
   }
 }

@@ -1660,4 +1660,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'ygor-review': 'ygor-review',
   'why-local-llm-refuses-harmless-requests': 'why-local-llm-refuses-harmless-requests',
   'ai-go-review': 'ai-go-review',
+  'fully-local-transcribe-review': 'fully-local-transcribe-review',
 }
