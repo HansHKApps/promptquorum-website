@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**메뉴 막대 아이콘:** {app:meeting-transcriber}는 메뉴 막대에 상주하고, {app:openoats}는 메뉴 막대 아이콘이나 단축키로 시작하며, {app:dicta-actnow}는 메뉴 막대 아이콘을 표시하거나 숨길 수 있습니다.',
       '**무료이면서 오픈소스:** {app:meeting-transcriber}, {app:humla}, {app:openoats}는 각 사이트에 따르면 MIT 라이선스이고, {app:muesli}는 GitHub에 소스를 공개하며, {app:biscotti}는 무료이지만 오픈소스가 아니라 소스 공개형입니다.',
       '**한 번만 결제:** {app:dicta-actnow}와 {app:aloe-scribe}는 무료 체험 뒤에 한 번 결제하는 라이선스를 판매하고, {app:talat}은 월간 및 연간 요금제와 함께 평생 라이선스 옵션을 명시합니다.',
-      '**개발사에 따르면 기본적으로 요약이 Mac 안에 머무는 앱:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe}, 그리고 기기 내 모드의 {app:humla}. {app:meeting-transcriber}는 공식 사이트에 따르면 로컬 모델로 바꾸지 않는 한 요약에 Claude 명령줄 도구를 씁니다.',
+      '**개발사에 따르면 기본적으로 요약이 Mac 안에 머무는 앱:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe}, 그리고 기기 내 모드의 {app:humla}. {app:meeting-transcriber}는 공식 사이트에 따르면 새로 설치하면 로컬 모델이나 클라우드 서비스를 고르기 전까지 요약을 만들지 않습니다.',
     ],
   },
   picks: [
@@ -63,7 +63,7 @@ export const copy: ListCopy = {
       role: '기기 내 전사를 쓰는 무료 메뉴 막대 녹음 앱',
       bestFor: '메뉴 막대, 무료, MIT 라이선스',
       why: '**Meeting Transcriber는 무료이며 MIT 라이선스인 Mac 메뉴 막대 앱으로, [공식 사이트](https://meetingtranscriber.app)에 따르면 봇 없이 Teams, Zoom, Webex 통화의 음성을 마이크와 별도의 트랙으로 가져옵니다.** 사이트에는 Apple 실리콘(M1 이상)의 macOS 14.2 이상이 명시되어 있고, WhisperKit 또는 Parakeet을 쓰는 전사와 화자 분리가 Mac에서 실행되며, 회의를 넘나들며 목소리를 기억하고, 계정이 필요 없다고 설명합니다.',
-      skip: '설정 없이 Mac에서 요약하고 싶거나 캘린더 연동이 필요하면 건너뛰십시오. [사이트](https://meetingtranscriber.app)는 요약 단계가 기본적으로 Claude Code 명령줄 도구를 쓰며 로컬 모델에는 OpenAI 호환 엔드포인트가 필요하다고 설명합니다. 캘린더에 대한 언급은 없고, 브라우저의 Google Meet는 켜기 전까지 꺼져 있으며, 시끄럽고 화자가 많은 통화에서는 화자 분리가 아직 들쭉날쭉하다고 밝힙니다.',
+      skip: '설정 없이 Mac에서 요약하고 싶거나 캘린더 연동이 필요하면 건너뛰십시오. [사이트](https://meetingtranscriber.app)는 새로 설치하면 제공자를 고르기 전까지 요약을 만들지 않으며 로컬 모델에는 OpenAI 호환 엔드포인트가 필요하다고 설명합니다. 캘린더에 대한 언급은 없고, 브라우저의 Google Meet는 켜기 전까지 꺼져 있으며, 시끄럽고 화자가 많은 통화에서는 화자 분리가 아직 들쭉날쭉하다고 밝힙니다.',
     },
     {
       slug: 'biscotti',
@@ -131,7 +131,7 @@ export const copy: ListCopy = {
     items: [
       '**먼저 macOS와 칩을 확인합니다.** 개발사는 추천 10개 모두에 Apple 실리콘을 명시했으며 Intel Mac을 언급한 앱은 없습니다. Aloe Scribe와 Humla는 macOS 13, Meeting Transcriber, Muesli, OpenOats는 macOS 14.2, talat, Biscotti, Dicta, Prokoll은 macOS 15를 명시합니다. Apple 메뉴의 "이 Mac에 관하여"에서 확인할 수 있습니다.',
       '**시스템 오디오 권한 안내가 나타날 것을 예상합니다.** 봇 없이 통화 상대의 음성을 가져오려면 macOS 권한이 필요합니다. Meeting Transcriber는 마이크와 시스템 오디오 녹음, Muesli는 화면 및 시스템 오디오 녹음, Biscotti는 마이크, 시스템 오디오, 캘린더 접근을 요청합니다. "시스템 설정"의 "개인정보 보호 및 보안"에서 허용하십시오.',
-      '**네 가지 작업을 나누어 봅니다.** 가져오기, 전사, 요약, 저장은 각각 다른 곳에서 실행될 수 있습니다. Meeting Transcriber는 Mac에서 전사하지만 요약에는 기본적으로 Claude 명령줄 도구를 쓰고, Humla와 Muesli는 선택 사항인 호스팅 엔진을 명시하며, Biscotti와 Dicta가 설명하는 MCP로 연결한 어시스턴트는 읽은 내용을 자체 제공업체에 보냅니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다.',
+      '**네 가지 작업을 나누어 봅니다.** 가져오기, 전사, 요약, 저장은 각각 다른 곳에서 실행될 수 있습니다. Meeting Transcriber는 Mac에서 전사하고 요약용 클라우드 서비스를 고른 경우에만 받아쓰기 내용을 보내며, Humla와 Muesli는 선택 사항인 호스팅 엔진을 명시하며, Biscotti와 Dicta가 설명하는 MCP로 연결한 어시스턴트는 읽은 내용을 자체 제공업체에 보냅니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다.',
       '**첫 실제 통화 전에 Wi-Fi를 끄고 테스트합니다.** 온라인일 때 모델을 내려받고 Wi-Fi를 끈 뒤 짧게 녹음해 전사와 요약이 여전히 나오는지 확인하십시오. Biscotti와 talat은 오프라인으로 동작한다고 밝히고, Aloe Scribe와 Dicta는 모델 다운로드와 업데이트 확인 같은 몇 가지 명시된 작업 때만 온라인에 연결된다고 밝힙니다.',
       '**캘린더와 메뉴 막대가 중요한지 정합니다.** talat, Biscotti, Muesli, Dicta는 캘린더 지원을, Meeting Transcriber와 OpenOats는 메뉴 막대 아이콘을 명시합니다. 둘 다 중요하지 않다면 가격 유형으로 고르십시오.',
       '**화자와 내보내기를 확인합니다.** talat과 Aloe Scribe는 목소리에 이름을 붙이고 나중에 알아보게 할 수 있고, Meeting Transcriber는 회의를 넘나들며 목소리를 기억한다고 밝히며, OpenOats는 "You"와 "Them"만 표시합니다. 내보내기는 OpenOats의 단일 Markdown 파일부터 Dicta의 7가지 형식까지 다양합니다. 3개월 넘게 업데이트가 없는 앱은 타일에, 추천 앱이라면 이 페이지에도 경고가 표시됩니다.',
@@ -152,7 +152,7 @@ export const copy: ListCopy = {
   mistakes: {
     title: '흔한 실수',
     items: [
-      '**"봇 없음"을 "Mac 밖으로 아무것도 나가지 않음"으로 착각하기.** 봇 없는 가져오기는 녹음 봇이 통화에 참여하지 않는다는 뜻일 뿐입니다. [Meeting Transcriber 사이트](https://meetingtranscriber.app)는 요약 단계가 기본적으로 Claude CLI를 통한 클라우드 모델을 쓴다고 밝히고, [Muesli 사이트](https://muesli.works)는 선택 사항인 호스팅 엔진을 명시합니다. "실행 방식" 열과 각 추천 항목의 설명을 확인하십시오.',
+      '**"봇 없음"을 "Mac 밖으로 아무것도 나가지 않음"으로 착각하기.** 봇 없는 가져오기는 녹음 봇이 통화에 참여하지 않는다는 뜻일 뿐입니다. [Meeting Transcriber 사이트](https://meetingtranscriber.app)는 요약에 Claude CLI를 고르면 받아쓰기 텍스트가 클라우드 모델로 전송된다고 밝히고, [Muesli 사이트](https://muesli.works)는 선택 사항인 호스팅 엔진을 명시합니다. "실행 방식" 열과 각 추천 항목의 설명을 확인하십시오.',
       '**Intel Mac이나 너무 오래된 macOS에 설치하기.** 개발사는 Apple 실리콘을 명시하며 macOS 최소 버전은 13에서 15까지 다양합니다. 설치 전에 Apple 메뉴의 "이 Mac에 관하여"를 여십시오.',
       '**시스템 오디오 권한 건너뛰기.** 통화 상대의 음성을 가져오려면 필요합니다. [Meeting Transcriber 사이트](https://meetingtranscriber.app)는 필수로 명시하고, [Muesli 사이트](https://muesli.works)는 화면 및 시스템 오디오 녹음 권한을 명시합니다. "시스템 설정"의 "개인정보 보호 및 보안"에서 허용하십시오.',
       '**테스트 없이 오프라인 동작을 믿기.** 온라인일 때 모델을 내려받고, Wi-Fi를 끈 뒤 짧은 테스트 회의를 녹음해 본 다음에 앱에 의존하십시오.',
