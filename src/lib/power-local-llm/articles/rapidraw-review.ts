@@ -9,13 +9,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://getrapidraw.com",
     "nugget": {
-      "angle": "not code-signed",
-      "fact": "The v1.7.4 release notes say RapidRAW is not yet code-signed on Windows and not yet notarized by Apple on macOS, so both may warn on first start.",
-      "sourceUrl": "https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4",
-      "readDate": "2026-12-25"
+      "angle": "Local AI masks",
+      "fact": "The README lists AI masking, denoise, RapidRes 2x super resolution and object removal as built-in local features of the free editor.",
+      "sourceUrl": "https://github.com/CyberTimon/RapidRAW",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -23,11 +23,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 Is Unsigned on Windows: Check First",
-    "seoTitle": "RapidRAW 1.7.4 Is Unsigned on Windows: Check First",
-    "intro": "[RapidRAW](https://getrapidraw.com) is a free, AGPL-3.0 RAW photo editor by Timon Käch for Windows, macOS, Linux and Android, with AI masks, denoise and object removal that run on your computer. The current release is 1.7.4 (17 December 2026). This review is based on the official site, documentation, privacy policy and repository, read on 25 December 2026; PromptQuorum has not installed or tested RapidRAW.",
-    "metaDescription": "RapidRAW 1.7.4: free RAW editor with AI masks and denoise on your computer. Unsigned builds, model downloads and what the paid Cloud option sends.",
-    "twitterDescription": "RapidRAW is a free RAW editor with local AI tools. Per its release notes, Windows is not yet signed and macOS not notarized. What to check before installing.",
+    "title": "RapidRAW Review: Free RAW Editor With Local AI Masks",
+    "seoTitle": "RapidRAW Review: Free RAW Editor With Local AI Masks",
+    "intro": "[RapidRAW](https://getrapidraw.com) is a free, AGPL-3.0 RAW photo editor by Timon Käch for Windows, macOS, Linux and Android. The current release is 1.7.5 (27 December 2026). This review draws on the official site, documentation, privacy policy and repository.",
+    "metaDescription": "RapidRAW review: a free, open-source RAW editor with AI masks, denoise and object removal on your own computer. Setup, hardware and warnings.",
+    "twitterDescription": "RapidRAW review: free RAW editing with AI masks and denoise that run on your own computer.",
     "audience": "Photographers who want to know whether to install RapidRAW and which of its AI features stay on their own computer.",
     "readTime": "5 min read",
     "educationalLevel": "Beginner",
@@ -53,11 +53,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW is a free RAW editor whose AI tools run on your own computer.** **Per its release notes, the Windows build is not yet code-signed and the macOS build is not notarized, so expect a warning on first start.**",
+    "leadAnswerBlock": "**RapidRAW is a free RAW editor whose AI masks, denoise and object removal run on your own computer.** Your original files stay unchanged, and catalogs from Lightroom Classic, Capture One, darktable and digiKam can be imported. Per the [installation guide](https://getrapidraw.com/docs/getting-started/installation), the Windows and macOS builds are not yet signed or notarized, so expect a warning on first start.",
     "quickAnswerTop": {
       "en": {
-        "question": "Why does RapidRAW trigger a security warning?",
-        "answer": "Because, per the [release notes](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4), the app is not yet code-signed on Windows or notarized by Apple on macOS.",
+        "question": "Does RapidRAW’s AI run on your own computer?",
+        "answer": "Yes. The README lists AI masking, denoise, 2x super resolution and object removal as built in and local. Only the optional Cloud subscription processes generative edits on remote servers.",
         "bullets": [
           "Download only from getrapidraw.com or the GitHub releases page.",
           "On Windows, SmartScreen needs \"More info\" and \"Run anyway\".",
@@ -84,8 +84,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up RapidRAW",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local AI Models",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -136,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version 1.7.4 was released on 17 December 2026; the latest commit on the main branch is from 24 December 2026.",
+          "Version 1.7.5 was released on 27 December 2026.",
           "AI masks, tagging, denoise and basic object removal run locally; models download from Hugging Face on first use, per the [privacy policy](https://getrapidraw.com/privacy-policy).",
           "An optional Cloud subscription at $14 a month runs generative removal on remote servers.",
           "Recommended memory is 16 GB or more; a dedicated GPU is recommended.",
@@ -145,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Based on the RapidRAW website, documentation, privacy policy and repository read on 25 December 2026. PromptQuorum has not installed, run or benchmarked RapidRAW."
+            "text": "Not hands-on tested: this review rests on the RapidRAW website, documentation, privacy policy and repository."
           }
         ]
       },
@@ -154,13 +174,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install RapidRAW",
         "content": "**Check the signing status, the network use and your RAM before you install.**",
         "items": [
-          "Not on the front page: the desktop builds are not yet signed (Windows) or notarized (macOS), and the [installation guide](https://getrapidraw.com/docs/getting-started/installation) walks through the Windows and macOS warnings.",
+          "The desktop builds are not yet signed (Windows) or notarized (macOS), and the [installation guide](https://getrapidraw.com/docs/getting-started/installation) walks through the Windows and macOS warnings.",
           "Network use: the app asks GitHub for new versions at start (can be turned off) and downloads AI models on first use.",
           "Be careful: an [open user report](https://github.com/CyberTimon/RapidRAW/issues/521) from December 2025 describes very slow editing and crashes on computers with 8 GB of RAM.",
-          "Camera tethering needs a separate build and works on macOS and Linux, not Windows.",
-          "What this page adds: the signing, network and Cloud facts and the alternatives in one place."
-        ],
-        "note": "Read on 25 December 2026; releases appear often, so check the release notes again."
+          "Camera tethering needs a separate build and works on macOS and Linux, not Windows."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -187,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Mac",
-            "How to get it": "[Disk image for Apple Silicon or Intel](https://getrapidraw.com/download), macOS 13 or later"
+            "How to get it": "[Disk image for Apple Silicon or Intel](https://getrapidraw.com/download), macOS 14 or later on Apple Silicon, 13 or later on Intel"
           },
           {
             "Option": "Linux",
@@ -212,18 +230,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The editor, its local AI and self-hosting are free. The only paid part found is the optional Cloud subscription, billed in US dollars at $14 per month."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up RapidRAW",
+        "content": [
+          "**These steps follow the [installation guide](https://getrapidraw.com/docs/getting-started/installation).**"
+        ],
+        "numberedItems": [
+          "Download the installer for your system from getrapidraw.com.",
+          "On Windows choose More info, then Run anyway; on macOS choose Open Anyway under Privacy and Security.",
+          "On Linux install the Flatpak from Flathub, or use the deb, rpm or AppImage.",
+          "Add a photo folder and open a RAW file.",
+          "Run an AI mask once so the model downloads."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Memory:** 16 GB or more recommended.",
+          "**GPU:** dedicated GPU recommended; integrated graphics work, cards from before about 2015 may struggle.",
+          "**Windows:** 10 or 11, x64 or ARM64.",
+          "**macOS:** 14 or newer on Apple Silicon, 13 or newer on Intel.",
+          "**Linux:** Ubuntu 22.04 or similar with working Vulkan drivers."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local AI Models",
+        "items": [
+          "**Masking:** SAM, BiRefNet and Depth Anything V2, per the README.",
+          "**Restoration:** AI denoise and RapidRes 2x super resolution.",
+          "**Object removal:** the local Object mode downloads a 2.7 GB model.",
+          "**Your own server:** generative edits can go to a local ComfyUI through RapidRAW-AI-Connector, which needs your own GPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**These items come from the README and documentation; none was tested here.**"
+          "**These items come from the README and documentation.**"
         ],
         "items": [
           "**AI masks.** Select subjects, skies, faces or typed objects; the [masks guide](https://getrapidraw.com/docs/other-panels/masks) says they are calculated on your computer.",
           "**AI denoise and 2x upscaling.** Runs locally on RAW files.",
-          "**Object removal.** A built-in model handles small distractions; a larger optional model erases objects with their shadows.",
+          "**Object removal.** Version [1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) offers Fast, Object (local, 2.7 GB model) and Generative (Cloud or your own AI Connector) modes.",
           "**Library.** Albums, smart albums, keywords, automatic tags from a local model and catalog import.",
           "**Automation.** A command-line export tool, plus a connection to your own ComfyUI server for generative edits."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Portraits:** select faces or skin with an AI mask and adjust only that area.",
+          "**Night shots:** apply AI denoise to the RAW file.",
+          "**Switching from Lightroom:** import the catalog; RapidRAW reads it and does not write to it.",
+          "**Batches:** export with the command-line tool."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Crash when opening an image.** The README says to pick a specific processing backend instead of Auto, or set RAW decoding to CPU.",
+          "**Blank window on Linux Wayland.** Enable Linux Compatibility Mode.",
+          "**Old edits looking different after an update.** In 1.7.5, Match Camera is on by default for unedited RAW files.",
+          "**Tethering on Windows.** It works on macOS and Linux only."
         ]
       },
       "privacy": {
@@ -232,12 +305,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**According to the privacy policy (effective 20 September 2026), the desktop app sends the developer no photos, edits or usage statistics.** It contacts GitHub for update checks and community presets, and Hugging Face for model downloads.",
           "If you use RapidRAW Cloud, a crop around the masked area and the mask are uploaded and processed by outside AI providers; the policy says the full RAW file is not sent. An AI-free switch in the settings turns the AI tools off."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "These are the developer's statements. PromptQuorum has not inspected network traffic."
-          }
         ]
       },
       "whoShouldUse": {
@@ -255,8 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Unsigned builds.** Some work computers block unsigned installers entirely.",
           "**Memory and GPU.** The documentation recommends 16 GB or more; very old GPUs may struggle.",
-          "**Platform gaps.** Android lacks video editing and Cloud sign-in, and tethering is not available on Windows.",
-          "**Speed and quality.** The project's speed claims and AI results were not measured by us."
+          "**Platform gaps.** Android lacks video editing and Cloud sign-in, and tethering is not available on Windows."
         ]
       },
       "vsAlternatives": {
@@ -294,8 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Price / license": "Free / AGPL-3.0",
             "Key difference": "Upscaling only"
           }
-        ],
-        "note": "Compare current terms on each page; none of these was tested side by side."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -316,6 +381,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Which cameras are supported?",
             "a": "RAW decoding relies on the dnglab library, and the [official site](https://getrapidraw.com) has a camera list; check your model there."
+          },
+          {
+            "q": "Can I automate RapidRAW, for example with MCP?",
+            "a": "The [README](https://github.com/CyberTimon/RapidRAW) describes a headless command-line batch export and lists no MCP server."
           }
         ]
       },
@@ -334,7 +403,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — release notes and files",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — effective 20 September 2026",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — effective 6 October 2026",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — user report on 8 GB computers"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — user report on 8 GB computers",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -350,9 +421,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle","author":authorRef(),
-      "headline": "RapidRAW 1.7.4 Is Unsigned on Windows: Check First",
-      "description": "RapidRAW 1.7.4: free RAW editor with AI masks and denoise on your computer. Unsigned builds, model downloads and what the paid Cloud option sends.",
+      "@type": "TechArticle",
+      "author": authorRef(),
+      "headline": "RapidRAW Review: Free RAW Editor With Local AI Masks",
+      "description": "RapidRAW review: a free, open-source RAW editor with AI masks, denoise and object removal on your own computer. Setup, hardware and warnings.",
       "url": "https://www.promptquorum.com/power-local-llm/rapidraw-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -416,18 +488,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 ist unter Windows unsigniert: Prüfen",
-    "seoTitle": "RapidRAW 1.7.4 ist unter Windows unsigniert: Prüfen",
-    "intro": "[RapidRAW](https://getrapidraw.com) ist ein kostenloser RAW-Editor unter AGPL-3.0 von Timon Käch für Windows, macOS, Linux und Android, mit KI-Masken, Entrauschen und Objektentfernung auf dem eigenen Rechner. Aktuell ist Version 1.7.4 (17. Dezember 2026). Grundlage sind Website, Dokumentation, Datenschutzerklärung und Repository, gelesen am 25. Dezember 2026; PromptQuorum hat RapidRAW nicht installiert oder getestet.",
-    "metaDescription": "RapidRAW 1.7.4: kostenloser RAW-Editor mit lokalen KI-Masken. Unsignierte Builds, Modell-Downloads und was die bezahlte Cloud-Option überträgt.",
-    "twitterDescription": "RapidRAW ist ein kostenloser RAW-Editor mit lokaler KI. Laut Versionshinweisen: Windows noch unsigniert, macOS nicht notarisiert.",
+    "title": "RapidRAW Review: Kostenloser RAW-Editor mit lokaler KI",
+    "seoTitle": "RapidRAW Review: Kostenloser RAW-Editor mit lokaler KI",
+    "intro": "[RapidRAW](https://getrapidraw.com) ist ein kostenloser RAW-Editor unter AGPL-3.0 von Timon Käch für Windows, macOS, Linux und Android. Aktuell ist Version 1.7.5 (27. Dezember 2026). Diese Rezension stützt sich auf Website, Dokumentation, Datenschutzerklärung und Repository.",
+    "metaDescription": "RapidRAW-Review: kostenloser Open-Source-RAW-Editor mit KI-Masken, Entrauschen und Objektentfernung auf dem eigenen Rechner. Einrichtung und Hardware.",
+    "twitterDescription": "RapidRAW: kostenlose RAW-Bearbeitung mit KI-Masken und Entrauschen auf dem eigenen Rechner.",
     "audience": "Für alle, die wissen wollen, ob sie RapidRAW installieren sollten und welche KI-Funktionen auf dem eigenen Rechner bleiben.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -453,15 +525,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW ist ein kostenloser RAW-Editor, dessen KI-Werkzeuge auf Ihrem Rechner laufen.** **Laut Versionshinweisen ist der Windows-Build noch nicht signiert und der macOS-Build nicht notarisiert; rechnen Sie beim ersten Start mit einer Sicherheitswarnung.**",
+    "leadAnswerBlock": "**RapidRAW ist ein kostenloser RAW-Editor, dessen KI-Masken, Entrauschen und Objektentfernung auf Ihrem Rechner laufen.** Originaldateien bleiben unverändert, und Kataloge aus Lightroom Classic, Capture One, darktable und digiKam lassen sich importieren. Laut [Installationsanleitung](https://getrapidraw.com/docs/getting-started/installation) sind die Windows- und macOS-Builds noch nicht signiert bzw. notarisiert; beim ersten Start erscheint also eine Warnung.",
     "quickAnswerTop": {
       "de": {
-        "question": "Warum löst RapidRAW eine Sicherheitswarnung aus?",
-        "answer": "Laut [Versionshinweisen](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) ist die App unter Windows noch nicht code-signiert und unter macOS noch nicht von Apple notarisiert.",
+        "question": "Läuft die KI von RapidRAW auf dem eigenen Rechner?",
+        "answer": "Ja. Laut README sind KI-Masken, Entrauschen, 2-fache Superauflösung und Objektentfernung eingebaut und lokal. Nur das optionale Cloud-Abo verarbeitet generative Bearbeitungen auf fremden Servern.",
         "bullets": [
-          "Nur von getrapidraw.com oder der GitHub-Releases-Seite laden.",
-          "Unter Windows bei SmartScreen „Weitere Informationen“ und „Trotzdem ausführen“ wählen.",
-          "Unter macOS „Dennoch öffnen“ unter Datenschutz und Sicherheit nutzen."
+          "Nur von getrapidraw.com oder den GitHub Releases herunterladen.",
+          "Unter Windows in SmartScreen auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken.",
+          "Unter macOS unter Datenschutz & Sicherheit „Dennoch öffnen“ wählen."
         ],
         "updatedDate": "2026-12"
       }
@@ -484,8 +556,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "RapidRAW einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Lokale KI-Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Durch Quellen belegte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -536,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version 1.7.4 erschien am 17. Dezember 2026; der letzte Commit im Hauptzweig ist vom 24. Dezember 2026.",
+          "Version 1.7.5 erschien am 27. Dezember 2026.",
           "KI-Masken, Verschlagwortung, Entrauschen und einfache Objektentfernung laufen lokal; Modelle werden laut [Datenschutzerklärung](https://getrapidraw.com/privacy-policy) beim ersten Gebrauch von Hugging Face geladen.",
           "Ein optionales Cloud-Abo für $14 im Monat führt generatives Entfernen auf entfernten Servern aus.",
           "Empfohlen sind mindestens 16 GB Arbeitsspeicher und eine eigene Grafikkarte.",
@@ -545,7 +637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage: Website, Dokumentation, Datenschutzerklärung und Repository von RapidRAW, gelesen am 25. Dezember 2026. PromptQuorum hat RapidRAW nicht installiert, ausgeführt oder vermessen."
+            "text": "Nicht selbst getestet: Diese Rezension beruht auf Website, Dokumentation, Datenschutzerklärung und Repository von RapidRAW."
           }
         ]
       },
@@ -554,13 +646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Bevor Sie RapidRAW installieren",
         "content": "**Prüfen Sie vor der Installation den Signaturstatus, die Netzwerkzugriffe und Ihren Arbeitsspeicher.**",
         "items": [
-          "Steht nicht auf der Startseite: Die Desktop-Builds sind unter Windows noch nicht signiert und unter macOS nicht notarisiert; die [Installationsanleitung](https://getrapidraw.com/docs/getting-started/installation) erklärt die Warnungen unter Windows und macOS.",
+          "Die Desktop-Builds sind unter Windows noch nicht signiert und unter macOS nicht notarisiert; die [Installationsanleitung](https://getrapidraw.com/docs/getting-started/installation) erklärt die Warnungen unter Windows und macOS.",
           "Netzwerk: Beim Start fragt die App bei GitHub nach neuen Versionen (abschaltbar) und lädt KI-Modelle beim ersten Gebrauch.",
           "Vorsicht: Ein [offener Nutzerbericht](https://github.com/CyberTimon/RapidRAW/issues/521) von Dezember 2025 schildert sehr langsames Arbeiten und Abstürze auf Rechnern mit 8 GB RAM.",
-          "Kamera-Tethering braucht einen eigenen Build und läuft unter macOS und Linux, nicht unter Windows.",
-          "Was diese Seite ergänzt: Signatur, Netzwerk, Cloud und Alternativen an einer Stelle."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; neue Versionen erscheinen oft, prüfen Sie die Hinweise erneut."
+          "Kamera-Tethering braucht einen eigenen Build und läuft unter macOS und Linux, nicht unter Windows."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -587,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Mac",
-            "So erhalten Sie es": "[Disk-Image für Apple Silicon oder Intel](https://getrapidraw.com/download), ab macOS 13"
+            "So erhalten Sie es": "[Disk-Image für Apple Silicon oder Intel](https://getrapidraw.com/download), macOS 14 oder neuer auf Apple Silicon, 13 oder neuer auf Intel"
           },
           {
             "Option": "Linux",
@@ -612,18 +702,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Editor, lokale KI und Selbsthosting sind kostenlos. Bezahlt ist nur das optionale Cloud-Abo, abgerechnet in US-Dollar mit $14 pro Monat. Preise in US-Dollar; die Preise in Deutschland können abweichen."
       },
+      "setup": {
+        "id": "setup",
+        "title": "RapidRAW einrichten",
+        "content": [
+          "**Die Schritte folgen der [Installationsanleitung](https://getrapidraw.com/docs/getting-started/installation).**"
+        ],
+        "numberedItems": [
+          "Installationsdatei für Ihr System von getrapidraw.com laden.",
+          "Unter Windows „Weitere Informationen“ und „Trotzdem ausführen“, unter macOS „Dennoch öffnen“ wählen.",
+          "Unter Linux das Flatpak von Flathub installieren oder deb, rpm bzw. AppImage nutzen.",
+          "Einen Fotoordner hinzufügen und eine RAW-Datei öffnen.",
+          "Einmal eine KI-Maske ausführen, damit das Modell geladen wird."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Arbeitsspeicher:** 16 GB oder mehr empfohlen.",
+          "**GPU:** dedizierte Grafikkarte empfohlen; integrierte Grafik geht, Karten von vor etwa 2015 können Probleme machen.",
+          "**Windows:** 10 oder 11, x64 oder ARM64.",
+          "**macOS:** 14 oder neuer auf Apple Silicon, 13 oder neuer auf Intel.",
+          "**Linux:** Ubuntu 22.04 oder ähnlich mit funktionierenden Vulkan-Treibern."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale KI-Modelle",
+        "items": [
+          "**Masken:** laut README SAM, BiRefNet und Depth Anything V2.",
+          "**Restaurierung:** KI-Entrauschen und RapidRes mit 2-facher Auflösung.",
+          "**Objektentfernung:** der lokale Object-Modus lädt ein Modell mit 2,7 GB.",
+          "**Eigener Server:** generative Bearbeitungen können über RapidRAW-AI-Connector an ein lokales ComfyUI gehen; dafür braucht es eine eigene GPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Durch Quellen belegte Funktionen",
         "content": [
-          "**Die Punkte stammen aus README und Dokumentation; keiner wurde hier getestet.**"
+          "**Diese Punkte stammen aus README und Dokumentation.**"
         ],
         "items": [
           "**KI-Masken.** Motive, Himmel, Gesichter oder eingetippte Objekte auswählen; laut [Maskenleitfaden](https://getrapidraw.com/docs/other-panels/masks) werden sie auf Ihrem Rechner berechnet.",
           "**KI-Entrauschen und 2-faches Hochskalieren.** Läuft lokal auf RAW-Dateien.",
-          "**Objektentfernung.** Ein integriertes Modell für kleine Störungen; ein größeres optionales Modell entfernt Objekte samt Schatten.",
+          "**Objektentfernung.** [Version 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) bietet die Modi Fast, Object (lokal, Modell mit 2,7 GB) und Generative (Cloud oder eigener AI Connector).",
           "**Bibliothek.** Alben, intelligente Alben, Stichwörter, automatische Tags aus einem lokalen Modell und Katalogimport.",
           "**Automatisierung.** Ein Export-Werkzeug für die Kommandozeile und die Anbindung an einen eigenen ComfyUI-Server für generative Bearbeitung."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Porträts:** Gesichter oder Haut per KI-Maske wählen und nur diesen Bereich anpassen.",
+          "**Nachtaufnahmen:** KI-Entrauschen auf die RAW-Datei anwenden.",
+          "**Umstieg von Lightroom:** Katalog importieren; RapidRAW liest ihn und schreibt nicht hinein.",
+          "**Stapel:** mit dem Kommandozeilenwerkzeug exportieren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Absturz beim Öffnen eines Bildes.** Laut README statt Auto ein festes Backend wählen oder RAW-Dekodierung auf CPU stellen.",
+          "**Leeres Fenster unter Linux Wayland.** Linux Compatibility Mode aktivieren.",
+          "**Anderes Aussehen nach dem Update.** In 1.7.5 ist Match Camera für unbearbeitete RAW-Dateien standardmäßig an.",
+          "**Tethering unter Windows.** Das geht nur auf macOS und Linux."
         ]
       },
       "privacy": {
@@ -632,12 +777,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Laut Datenschutzerklärung (gültig ab 20. September 2026) sendet die Desktop-App dem Entwickler weder Fotos noch Bearbeitungen oder Nutzungsstatistiken.** Sie kontaktiert GitHub für Updateprüfung und Community-Presets und Hugging Face für Modell-Downloads.",
           "Bei RapidRAW Cloud werden ein Ausschnitt um den maskierten Bereich und die Maske hochgeladen und von externen KI-Anbietern verarbeitet; laut Erklärung wird die vollständige RAW-Datei nicht gesendet. Ein Schalter für KI-freien Betrieb deaktiviert die KI-Werkzeuge."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Das sind Angaben des Entwicklers. PromptQuorum hat den Netzwerkverkehr nicht untersucht."
-          }
         ]
       },
       "whoShouldUse": {
@@ -655,8 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Unsignierte Builds.** Manche Firmenrechner blockieren unsignierte Installer vollständig.",
           "**Speicher und GPU.** Die Dokumentation empfiehlt mindestens 16 GB; sehr alte Grafikkarten können Probleme haben.",
-          "**Plattformlücken.** Android fehlen Videobearbeitung und Cloud-Anmeldung, Tethering gibt es unter Windows nicht.",
-          "**Tempo und Qualität.** Die Geschwindigkeitsangaben des Projekts und die KI-Ergebnisse haben wir nicht gemessen."
+          "**Plattformlücken.** Android fehlen Videobearbeitung und Cloud-Anmeldung, Tethering gibt es unter Windows nicht."
         ]
       },
       "vsAlternatives": {
@@ -694,8 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preis / Lizenz": "Kostenlos / AGPL-3.0",
             "Wichtigster Unterschied": "Nur Hochskalieren"
           }
-        ],
-        "note": "Vergleichen Sie die aktuellen Bedingungen auf den jeweiligen Seiten; keine davon wurde direkt verglichen."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -716,6 +853,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Welche Kameras werden unterstützt?",
             "a": "Die RAW-Dekodierung nutzt die Bibliothek dnglab; die [offizielle Website](https://getrapidraw.com) führt eine Kameraliste."
+          },
+          {
+            "q": "Lässt sich RapidRAW automatisieren, etwa per MCP?",
+            "a": "Das [README](https://github.com/CyberTimon/RapidRAW) beschreibt einen Stapelexport per Kommandozeile ohne Oberfläche und nennt keinen MCP-Server."
           }
         ]
       },
@@ -734,7 +875,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — Versionshinweise und Dateien",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — gültig ab 20. September 2026",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — gültig ab 6. Oktober 2026",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — Nutzerbericht zu 8-GB-Rechnern"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — Nutzerbericht zu 8-GB-Rechnern",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -749,18 +892,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 non signé sous Windows : à vérifier",
-    "seoTitle": "RapidRAW 1.7.4 non signé sous Windows : à vérifier",
-    "intro": "[RapidRAW](https://getrapidraw.com) est un éditeur RAW gratuit sous AGPL-3.0, créé par Timon Käch, pour Windows, macOS, Linux et Android, avec masques IA, débruitage et suppression d’objets sur votre ordinateur. La version actuelle est la 1.7.4 (17 décembre 2026). Cet avis repose sur le site, la documentation, la politique de confidentialité et le dépôt, consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé RapidRAW.",
-    "metaDescription": "RapidRAW 1.7.4 : éditeur RAW gratuit avec masques IA en local. Versions non signées, téléchargement des modèles et envois de l’option Cloud payante.",
-    "twitterDescription": "RapidRAW est un éditeur RAW gratuit avec IA locale. Selon ses notes : Windows non signé, macOS non notarié.",
+    "title": "RapidRAW Review : avis sur l'éditeur RAW à IA locale",
+    "seoTitle": "RapidRAW Review : avis sur l'éditeur RAW à IA locale",
+    "intro": "[RapidRAW](https://getrapidraw.com) est un éditeur RAW gratuit sous AGPL-3.0, de Timon Käch, pour Windows, macOS, Linux et Android. La version actuelle est la 1.7.5 (27 décembre 2026). Cet avis s'appuie sur le site officiel, la documentation, la politique de confidentialité et le dépôt.",
+    "metaDescription": "Avis RapidRAW : éditeur RAW gratuit et open source avec masques IA, débruitage et suppression d'objets sur votre ordinateur. Installation et matériel.",
+    "twitterDescription": "RapidRAW : retouche RAW gratuite avec masques IA et débruitage sur votre propre ordinateur.",
     "audience": "Pour les photographes qui se demandent s’ils doivent installer RapidRAW et quelles fonctions d’IA restent sur leur ordinateur.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",
@@ -786,15 +929,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW est un éditeur RAW gratuit dont les outils d’IA s’exécutent sur votre ordinateur.** **Selon les notes de version, la version Windows n’est pas encore signée et la version macOS n’est pas notariée : attendez-vous à une alerte au premier lancement.**",
+    "leadAnswerBlock": "**RapidRAW est un éditeur RAW gratuit dont les masques IA, le débruitage et la suppression d'objets tournent sur votre ordinateur.** Les fichiers d'origine restent intacts, et les catalogues Lightroom Classic, Capture One, darktable et digiKam peuvent être importés. Selon le [guide d'installation](https://getrapidraw.com/docs/getting-started/installation), les versions Windows et macOS ne sont pas encore signées ni notarisées : attendez-vous à un avertissement au premier lancement.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Pourquoi RapidRAW déclenche-t-il une alerte de sécurité ?",
-        "answer": "D’après les [notes de version](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4), l’application n’est pas encore signée sous Windows ni notariée par Apple sous macOS.",
+        "question": "L'IA de RapidRAW tourne-t-elle sur votre ordinateur ?",
+        "answer": "Oui. Le README indique que masques IA, débruitage, super-résolution 2x et suppression d'objets sont intégrés et locaux. Seul l'abonnement Cloud facultatif traite des retouches génératives sur des serveurs distants.",
         "bullets": [
-          "Téléchargez uniquement depuis getrapidraw.com ou la page des versions GitHub.",
-          "Sous Windows, choisissez « Informations complémentaires » puis « Exécuter quand même ».",
-          "Sous macOS, utilisez « Ouvrir quand même » dans Confidentialité et sécurité."
+          "Téléchargez uniquement depuis getrapidraw.com ou les GitHub Releases.",
+          "Sous Windows, dans SmartScreen : « Informations complémentaires » puis « Exécuter quand même ».",
+          "Sous macOS : « Ouvrir quand même » dans Confidentialité et sécurité."
         ],
         "updatedDate": "2026-12"
       }
@@ -817,8 +960,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Comment installer RapidRAW",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modèles d'IA locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d'utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -869,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "La version 1.7.4 date du 17 décembre 2026 ; le dernier commit de la branche principale date du 24 décembre 2026.",
+          "La version 1.7.5 est sortie le 27 décembre 2026.",
           "Masques, étiquetage, débruitage et suppression simple s’exécutent en local ; selon la [politique de confidentialité](https://getrapidraw.com/privacy-policy), les modèles viennent de Hugging Face à la première utilisation.",
           "Un abonnement Cloud facultatif à $14 par mois effectue la suppression générative sur des serveurs distants.",
           "Mémoire recommandée : 16 Go ou plus, avec de préférence une carte graphique dédiée.",
@@ -878,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "D’après le site, la documentation, la politique de confidentialité et le dépôt de RapidRAW, consultés le 25 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré RapidRAW."
+            "text": "Non testé en pratique : cet avis repose sur le site, la documentation, la politique de confidentialité et le dépôt de RapidRAW."
           }
         ]
       },
@@ -887,13 +1050,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer RapidRAW",
         "content": "**Avant d’installer, vérifiez la signature, l’usage du réseau et votre mémoire vive.**",
         "items": [
-          "Absent de la page d’accueil : les versions de bureau ne sont pas encore signées (Windows) ni notariées (macOS) ; le [guide d’installation](https://getrapidraw.com/docs/getting-started/installation) décrit les alertes Windows et macOS.",
+          "Les versions de bureau ne sont pas encore signées (Windows) ni notariées (macOS) ; le [guide d’installation](https://getrapidraw.com/docs/getting-started/installation) décrit les alertes Windows et macOS.",
           "Réseau : au démarrage, l’application interroge GitHub sur les nouvelles versions (désactivable) et télécharge les modèles d’IA à la première utilisation.",
           "Prudence : un [signalement d’utilisateur encore ouvert](https://github.com/CyberTimon/RapidRAW/issues/521) de décembre 2025 décrit des lenteurs et des plantages sur des ordinateurs à 8 Go de RAM.",
-          "La prise de vue connectée demande une version spéciale et fonctionne sous macOS et Linux, pas sous Windows.",
-          "Ce que cette page apporte : signature, réseau, Cloud et alternatives au même endroit."
-        ],
-        "note": "Consulté le 25 décembre 2026 ; les versions sortent souvent, relisez les notes."
+          "La prise de vue connectée demande une version spéciale et fonctionne sous macOS et Linux, pas sous Windows."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -920,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Mac",
-            "Comment l’obtenir": "[Image disque Apple Silicon ou Intel](https://getrapidraw.com/download), macOS 13 ou plus récent"
+            "Comment l’obtenir": "[Image disque Apple Silicon ou Intel](https://getrapidraw.com/download), macOS 14 ou plus sur Apple Silicon, 13 ou plus sur Intel"
           },
           {
             "Option": "Linux",
@@ -945,18 +1106,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "L’éditeur, son IA locale et l’auto-hébergement sont gratuits. Seul l’abonnement Cloud facultatif est payant, facturé en dollars à $14 par mois. Prix en dollars US ; les prix en France peuvent varier."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Comment installer RapidRAW",
+        "content": [
+          "**Ces étapes suivent le [guide d'installation](https://getrapidraw.com/docs/getting-started/installation).**"
+        ],
+        "numberedItems": [
+          "Téléchargez l'installateur pour votre système sur getrapidraw.com.",
+          "Sous Windows, « Informations complémentaires » puis « Exécuter quand même » ; sous macOS, « Ouvrir quand même ».",
+          "Sous Linux, installez le Flatpak depuis Flathub, ou utilisez deb, rpm ou AppImage.",
+          "Ajoutez un dossier de photos et ouvrez un fichier RAW.",
+          "Lancez une fois un masque IA pour télécharger le modèle."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "**Mémoire :** 16 Go ou plus recommandés.",
+          "**GPU :** carte dédiée recommandée ; la puce intégrée fonctionne, les cartes d'avant 2015 environ peuvent peiner.",
+          "**Windows :** 10 ou 11, x64 ou ARM64.",
+          "**macOS :** 14 ou plus sur Apple Silicon, 13 ou plus sur Intel.",
+          "**Linux :** Ubuntu 22.04 ou proche avec des pilotes Vulkan fonctionnels."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles d'IA locaux",
+        "items": [
+          "**Masques :** SAM, BiRefNet et Depth Anything V2, selon le README.",
+          "**Restauration :** débruitage IA et super-résolution 2x RapidRes.",
+          "**Suppression d'objets :** le mode local Object télécharge un modèle de 2,7 Go.",
+          "**Votre serveur :** les retouches génératives peuvent passer par un ComfyUI local via RapidRAW-AI-Connector, avec votre propre GPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Ces points viennent du README et de la documentation ; aucun n’a été testé ici.**"
+          "**Ces points viennent du README et de la documentation.**"
         ],
         "items": [
           "**Masques IA.** Sélection de sujets, ciels, visages ou objets saisis au clavier ; le [guide des masques](https://getrapidraw.com/docs/other-panels/masks) indique qu’ils sont calculés sur votre ordinateur.",
           "**Débruitage IA et agrandissement 2x.** Exécutés en local sur les fichiers RAW.",
-          "**Suppression d’objets.** Un modèle intégré pour les petites gênes ; un modèle plus lourd, facultatif, efface les objets avec leurs ombres.",
+          "**Suppression d'objets.** La [version 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) propose les modes Fast, Object (local, modèle de 2,7 Go) et Generative (Cloud ou votre propre AI Connector).",
           "**Photothèque.** Albums, albums intelligents, mots-clés, étiquettes automatiques par un modèle local et import de catalogues.",
           "**Automatisation.** Un outil d’export en ligne de commande et la connexion à votre propre serveur ComfyUI pour les retouches génératives."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d'utilisation",
+        "items": [
+          "**Portraits :** sélectionnez visages ou peau avec un masque IA et ne réglez que cette zone.",
+          "**Photos de nuit :** appliquez le débruitage IA au RAW.",
+          "**Depuis Lightroom :** importez le catalogue ; RapidRAW le lit sans y écrire.",
+          "**Lots :** exportez avec l'outil en ligne de commande."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Plantage à l'ouverture d'une image.** Selon le README, choisissez un moteur précis au lieu d'Auto, ou décodez le RAW sur CPU.",
+          "**Fenêtre vide sous Linux Wayland.** Activez Linux Compatibility Mode.",
+          "**Rendu différent après mise à jour.** En 1.7.5, Match Camera est activé par défaut pour les RAW non retouchés.",
+          "**Prise de vue connectée sous Windows.** Elle ne fonctionne que sur macOS et Linux."
         ]
       },
       "privacy": {
@@ -965,12 +1181,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Selon la politique de confidentialité (en vigueur le 20 septembre 2026), l’application de bureau n’envoie au développeur ni photos, ni retouches, ni statistiques d’usage.** Elle contacte GitHub pour les mises à jour et les préréglages, et Hugging Face pour les modèles.",
           "Avec RapidRAW Cloud, un recadrage autour de la zone masquée et le masque sont envoyés et traités par des fournisseurs d’IA externes ; le fichier RAW complet n’est pas transmis, d’après la politique. Un réglage sans IA désactive les outils d’IA."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Ce sont les déclarations du développeur. PromptQuorum n’a pas analysé le trafic réseau."
-          }
         ]
       },
       "whoShouldUse": {
@@ -988,8 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Versions non signées.** Certains postes professionnels bloquent totalement les installateurs non signés.",
           "**Mémoire et GPU.** La documentation recommande 16 Go ou plus ; les cartes très anciennes peuvent peiner.",
-          "**Manques par plateforme.** Android n’a ni montage vidéo ni connexion au Cloud, et la prise de vue connectée manque sous Windows.",
-          "**Vitesse et qualité.** Nous n’avons mesuré ni les performances annoncées ni les résultats de l’IA."
+          "**Manques par plateforme.** Android n’a ni montage vidéo ni connexion au Cloud, et la prise de vue connectée manque sous Windows."
         ]
       },
       "vsAlternatives": {
@@ -1027,8 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Prix / licence": "Gratuit / AGPL-3.0",
             "Différence principale": "Agrandissement seul"
           }
-        ],
-        "note": "Comparez les conditions actuelles sur chaque page ; aucun de ces outils n’a été comparé côte à côte."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1049,6 +1257,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Quels appareils sont pris en charge ?",
             "a": "Le décodage RAW s’appuie sur la bibliothèque dnglab ; le [site officiel](https://getrapidraw.com) publie une liste d’appareils."
+          },
+          {
+            "q": "Peut-on automatiser RapidRAW, par exemple avec MCP ?",
+            "a": "Le [README](https://github.com/CyberTimon/RapidRAW) décrit un export par lot en ligne de commande sans interface et ne mentionne aucun serveur MCP."
           }
         ]
       },
@@ -1067,7 +1279,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — notes de version et fichiers",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — en vigueur le 20 septembre 2026",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — en vigueur le 6 octobre 2026",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — signalement sur les machines à 8 Go"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — signalement sur les machines à 8 Go",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -1082,18 +1296,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 sin firma en Windows: qué revisar",
-    "seoTitle": "RapidRAW 1.7.4 sin firma en Windows: qué revisar",
-    "intro": "[RapidRAW](https://getrapidraw.com) es un editor RAW gratuito con licencia AGPL-3.0, de Timon Käch, para Windows, macOS, Linux y Android, con máscaras de IA, reducción de ruido y borrado de objetos en tu equipo. La versión actual es la 1.7.4 (17 de diciembre de 2026). Este análisis se basa en la web, la documentación, la política de privacidad y el repositorio, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado RapidRAW.",
-    "metaDescription": "RapidRAW 1.7.4: editor RAW gratis con máscaras de IA en local. Compilaciones sin firma, descarga de modelos y qué envía la opción Cloud de pago.",
-    "twitterDescription": "RapidRAW es un editor RAW gratuito con IA local. Según sus notas: Windows sin firma y macOS sin notarizar.",
+    "title": "RapidRAW Review: editor RAW gratis con IA local",
+    "seoTitle": "RapidRAW Review: editor RAW gratis con IA local",
+    "intro": "[RapidRAW](https://getrapidraw.com) es un editor RAW gratuito con licencia AGPL-3.0, de Timon Käch, para Windows, macOS, Linux y Android. La versión actual es la 1.7.5 (27 de diciembre de 2026). Esta reseña se basa en el sitio oficial, la documentación, la política de privacidad y el repositorio.",
+    "metaDescription": "Reseña de RapidRAW: editor RAW gratuito y de código abierto con máscaras de IA, reducción de ruido y borrado de objetos en tu equipo. Instalación.",
+    "twitterDescription": "RapidRAW: edición RAW gratis con máscaras de IA y reducción de ruido en tu propio equipo.",
     "audience": "Para fotógrafos que quieren saber si instalar RapidRAW y qué funciones de IA se quedan en su equipo.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Beginner",
@@ -1119,15 +1333,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW es un editor RAW gratuito cuyas herramientas de IA funcionan en tu propio equipo.** **Según las notas de versión, la de Windows aún no va firmada y la de macOS no está notarizada, así que verás un aviso de seguridad al abrirlo.**",
+    "leadAnswerBlock": "**RapidRAW es un editor RAW gratuito cuyas máscaras de IA, reducción de ruido y borrado de objetos se ejecutan en tu equipo.** Los archivos originales no cambian y se pueden importar catálogos de Lightroom Classic, Capture One, darktable y digiKam. Según la [guía de instalación](https://getrapidraw.com/docs/getting-started/installation), las versiones de Windows y macOS aún no están firmadas ni notarizadas: espera un aviso en el primer arranque.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Por qué RapidRAW muestra un aviso de seguridad?",
-        "answer": "Según las [notas de versión](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4), la app todavía no está firmada en Windows ni notarizada por Apple en macOS.",
+        "question": "¿La IA de RapidRAW funciona en tu propio equipo?",
+        "answer": "Sí. El README indica que las máscaras de IA, la reducción de ruido, la superresolución 2x y el borrado de objetos están integrados y son locales. Solo la suscripción Cloud opcional procesa ediciones generativas en servidores remotos.",
         "bullets": [
-          "Descarga solo desde getrapidraw.com o la página de versiones de GitHub.",
-          "En Windows, elige «Más información» y «Ejecutar de todas formas».",
-          "En macOS, usa «Abrir de todos modos» en Privacidad y seguridad."
+          "Descarga solo desde getrapidraw.com o GitHub Releases.",
+          "En Windows, en SmartScreen: «Más información» y «Ejecutar de todas formas».",
+          "En macOS: «Abrir igualmente» en Privacidad y seguridad."
         ],
         "updatedDate": "2026-12"
       }
@@ -1150,8 +1364,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar RapidRAW",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modelos de IA locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1202,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "La versión 1.7.4 salió el 17 de diciembre de 2026; el último commit de la rama principal es del 24 de diciembre de 2026.",
+          "La versión 1.7.5 se publicó el 27 de diciembre de 2026.",
           "Máscaras, etiquetado, ruido y borrado básico funcionan en local; según la [política de privacidad](https://getrapidraw.com/privacy-policy), los modelos se bajan de Hugging Face la primera vez.",
           "Una suscripción Cloud opcional de $14 al mes hace el borrado generativo en servidores remotos.",
           "Se recomiendan 16 GB de memoria o más y una GPU dedicada.",
@@ -1211,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Basado en la web, la documentación, la política de privacidad y el repositorio de RapidRAW leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido RapidRAW."
+            "text": "No probado de forma práctica: esta reseña se basa en el sitio, la documentación, la política de privacidad y el repositorio de RapidRAW."
           }
         ]
       },
@@ -1220,13 +1454,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar RapidRAW",
         "content": "**Antes de instalar, revisa la firma, el uso de red y tu memoria RAM.**",
         "items": [
-          "No está en la portada: las compilaciones de escritorio aún no van firmadas (Windows) ni notarizadas (macOS); la [guía de instalación](https://getrapidraw.com/docs/getting-started/installation) explica los avisos de Windows y macOS.",
+          "Las compilaciones de escritorio aún no van firmadas (Windows) ni notarizadas (macOS); la [guía de instalación](https://getrapidraw.com/docs/getting-started/installation) explica los avisos de Windows y macOS.",
           "Red: al arrancar, la app pregunta a GitHub por versiones nuevas (se puede desactivar) y descarga los modelos de IA la primera vez que se usan.",
           "Cuidado: un [informe de usuario abierto](https://github.com/CyberTimon/RapidRAW/issues/521) de diciembre de 2025 describe mucha lentitud y cierres en equipos con 8 GB de RAM.",
-          "El disparo conectado requiere una compilación aparte y funciona en macOS y Linux, no en Windows.",
-          "Qué añade esta página: firma, red, Cloud y alternativas en un solo sitio."
-        ],
-        "note": "Leído el 25 de diciembre de 2026; salen versiones a menudo, así que revisa las notas."
+          "El disparo conectado requiere una compilación aparte y funciona en macOS y Linux, no en Windows."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -1253,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Mac",
-            "Cómo conseguirlo": "[Imagen de disco para Apple Silicon o Intel](https://getrapidraw.com/download), macOS 13 o posterior"
+            "Cómo conseguirlo": "[Imagen de disco para Apple Silicon o Intel](https://getrapidraw.com/download), macOS 14 o posterior en Apple Silicon, 13 o posterior en Intel"
           },
           {
             "Opción": "Linux",
@@ -1278,18 +1510,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "El editor, su IA local y el autoalojamiento son gratis. Solo se paga la suscripción Cloud opcional, facturada en dólares a $14 al mes. Los precios en tu país pueden variar según impuestos locales."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar RapidRAW",
+        "content": [
+          "**Los pasos siguen la [guía de instalación](https://getrapidraw.com/docs/getting-started/installation).**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de tu sistema desde getrapidraw.com.",
+          "En Windows, «Más información» y «Ejecutar de todas formas»; en macOS, «Abrir igualmente».",
+          "En Linux instala el Flatpak de Flathub o usa deb, rpm o AppImage.",
+          "Añade una carpeta de fotos y abre un RAW.",
+          "Ejecuta una máscara de IA para que se descargue el modelo."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Memoria:** se recomiendan 16 GB o más.",
+          "**GPU:** se recomienda una dedicada; la integrada funciona y las anteriores a 2015 pueden fallar.",
+          "**Windows:** 10 u 11, x64 o ARM64.",
+          "**macOS:** 14 o posterior en Apple Silicon, 13 o posterior en Intel.",
+          "**Linux:** Ubuntu 22.04 o similar con controladores Vulkan."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos de IA locales",
+        "items": [
+          "**Máscaras:** SAM, BiRefNet y Depth Anything V2, según el README.",
+          "**Restauración:** reducción de ruido con IA y superresolución 2x RapidRes.",
+          "**Borrado de objetos:** el modo local Object descarga un modelo de 2,7 GB.",
+          "**Tu servidor:** las ediciones generativas pueden ir a un ComfyUI local con RapidRAW-AI-Connector y tu propia GPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Estos puntos salen del README y la documentación; ninguno se ha probado aquí.**"
+          "**Estos puntos proceden del README y la documentación.**"
         ],
         "items": [
           "**Máscaras de IA.** Selecciona sujetos, cielos, caras u objetos escritos; la [guía de máscaras](https://getrapidraw.com/docs/other-panels/masks) dice que se calculan en tu equipo.",
           "**Reducción de ruido y ampliación 2x con IA.** En local sobre archivos RAW.",
-          "**Borrado de objetos.** Un modelo integrado para pequeñas distracciones; otro opcional y más grande borra objetos con sus sombras.",
+          "**Borrado de objetos.** La [versión 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) ofrece los modos Fast, Object (local, modelo de 2,7 GB) y Generative (Cloud o tu propio AI Connector).",
           "**Biblioteca.** Álbumes, álbumes inteligentes, palabras clave, etiquetas automáticas con un modelo local e importación de catálogos.",
           "**Automatización.** Una herramienta de exportación por línea de comandos y conexión con tu propio servidor ComfyUI para ediciones generativas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Retratos:** selecciona caras o piel con una máscara de IA y ajusta solo esa zona.",
+          "**Fotos nocturnas:** aplica la reducción de ruido con IA al RAW.",
+          "**Desde Lightroom:** importa el catálogo; RapidRAW lo lee sin escribir en él.",
+          "**Lotes:** exporta con la herramienta de línea de comandos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Cierre al abrir una imagen.** Según el README, elige un motor concreto en vez de Auto o decodifica el RAW en la CPU.",
+          "**Ventana en blanco en Linux Wayland.** Activa Linux Compatibility Mode.",
+          "**Aspecto distinto tras actualizar.** En 1.7.5, Match Camera viene activado para los RAW sin editar.",
+          "**Captura conectada en Windows.** Solo funciona en macOS y Linux."
         ]
       },
       "privacy": {
@@ -1298,12 +1585,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Según la política de privacidad (vigente desde el 20 de septiembre de 2026), la app de escritorio no envía al desarrollador fotos, ediciones ni estadísticas de uso.** Contacta con GitHub para actualizaciones y preajustes, y con Hugging Face para los modelos.",
           "Con RapidRAW Cloud se suben un recorte alrededor de la zona enmascarada y la máscara, procesados por proveedores de IA externos; según la política no se envía el RAW completo. Un ajuste sin IA desactiva las herramientas de IA."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Son declaraciones del desarrollador. PromptQuorum no ha analizado el tráfico de red."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1321,8 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Sin firma.** Algunos equipos de trabajo bloquean por completo los instaladores sin firmar.",
           "**Memoria y GPU.** La documentación recomienda 16 GB o más; las GPU muy antiguas pueden sufrir.",
-          "**Carencias por plataforma.** Android no tiene edición de vídeo ni acceso a Cloud, y en Windows no hay disparo conectado.",
-          "**Velocidad y calidad.** No hemos medido las prestaciones que anuncia el proyecto ni los resultados de la IA."
+          "**Carencias por plataforma.** Android no tiene edición de vídeo ni acceso a Cloud, y en Windows no hay disparo conectado."
         ]
       },
       "vsAlternatives": {
@@ -1360,8 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Precio / licencia": "Gratis / AGPL-3.0",
             "Diferencia principal": "Solo ampliación"
           }
-        ],
-        "note": "Compara las condiciones actuales en cada página; no se han probado una junto a otra."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1382,6 +1661,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Qué cámaras admite?",
             "a": "El revelado RAW usa la biblioteca dnglab y la [web oficial](https://getrapidraw.com) tiene una lista de cámaras."
+          },
+          {
+            "q": "¿Se puede automatizar RapidRAW, por ejemplo con MCP?",
+            "a": "El [README](https://github.com/CyberTimon/RapidRAW) describe una exportación por lotes desde la línea de comandos sin interfaz y no menciona ningún servidor MCP."
           }
         ]
       },
@@ -1400,7 +1683,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — notas de versión y archivos",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — vigente desde el 20 de septiembre de 2026",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — vigente desde el 6 de octubre de 2026",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — informe sobre equipos de 8 GB"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — informe sobre equipos de 8 GB",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -1415,18 +1700,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 sem assinatura no Windows: confira",
-    "seoTitle": "RapidRAW 1.7.4 sem assinatura no Windows: confira",
-    "intro": "O [RapidRAW](https://getrapidraw.com) é um editor RAW gratuito sob AGPL-3.0, de Timon Käch, para Windows, macOS, Linux e Android, com máscaras de IA, redução de ruído e remoção de objetos no seu computador. A versão atual é a 1.7.4 (17 de dezembro de 2026). Esta análise se baseia no site, na documentação, na política de privacidade e no repositório, lidos em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o RapidRAW.",
-    "metaDescription": "RapidRAW 1.7.4: editor RAW gratuito com máscaras de IA locais. Versões sem assinatura, download de modelos e o que a opção Cloud paga envia.",
-    "twitterDescription": "O RapidRAW é um editor RAW gratuito com IA local. Segundo as notas: Windows sem assinatura e macOS sem notarização.",
+    "title": "RapidRAW Review: editor RAW grátis com IA local",
+    "seoTitle": "RapidRAW Review: editor RAW grátis com IA local",
+    "intro": "O [RapidRAW](https://getrapidraw.com) é um editor RAW gratuito sob AGPL-3.0, de Timon Käch, para Windows, macOS, Linux e Android. A versão atual é a 1.7.5 (27 de dezembro de 2026). Esta análise se baseia no site oficial, na documentação, na política de privacidade e no repositório.",
+    "metaDescription": "Análise do RapidRAW: editor RAW gratuito e de código aberto com máscaras de IA, redução de ruído e remoção de objetos no seu computador. Instalação.",
+    "twitterDescription": "RapidRAW: edição RAW grátis com máscaras de IA e redução de ruído no seu computador.",
     "audience": "Para fotógrafos que querem saber se devem instalar o RapidRAW e quais recursos de IA ficam no próprio computador.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Beginner",
@@ -1452,15 +1737,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**O RapidRAW é um editor RAW gratuito cujas ferramentas de IA rodam no seu computador.** **Segundo as notas da versão, a do Windows ainda não é assinada e a do macOS não é notarizada, então espere um alerta de segurança na primeira abertura.**",
+    "leadAnswerBlock": "**O RapidRAW é um editor RAW gratuito cujas máscaras de IA, redução de ruído e remoção de objetos rodam no seu computador.** Os arquivos originais não mudam, e catálogos do Lightroom Classic, Capture One, darktable e digiKam podem ser importados. Segundo o [guia de instalação](https://getrapidraw.com/docs/getting-started/installation), as versões de Windows e macOS ainda não são assinadas nem notarizadas: espere um aviso na primeira abertura.",
     "quickAnswerTop": {
       "pt": {
-        "question": "Por que o RapidRAW dispara um alerta de segurança?",
-        "answer": "Segundo as [notas da versão](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4), o app ainda não é assinado no Windows nem autenticado (notarizado) pela Apple no macOS.",
+        "question": "A IA do RapidRAW roda no seu próprio computador?",
+        "answer": "Sim. O README informa que máscaras de IA, redução de ruído, super-resolução 2x e remoção de objetos são integradas e locais. Só a assinatura Cloud opcional processa edições generativas em servidores remotos.",
         "bullets": [
-          "Baixe apenas de getrapidraw.com ou da página de versões no GitHub.",
-          "No Windows, escolha “Mais informações” e “Executar assim mesmo”.",
-          "No macOS, use “Abrir Mesmo Assim” em Privacidade e Segurança."
+          "Baixe apenas de getrapidraw.com ou do GitHub Releases.",
+          "No Windows, no SmartScreen: \"Mais informações\" e \"Executar assim mesmo\".",
+          "No macOS: \"Abrir Mesmo Assim\" em Privacidade e Segurança."
         ],
         "updatedDate": "2026-12"
       }
@@ -1483,8 +1768,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o RapidRAW",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modelos de IA locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1535,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "A versão 1.7.4 saiu em 17 de dezembro de 2026; o commit mais recente do ramo principal é de 24 de dezembro de 2026.",
+          "A versão 1.7.5 saiu em 27 de dezembro de 2026.",
           "Máscaras, marcação, ruído e remoção básica rodam localmente; segundo a [política de privacidade](https://getrapidraw.com/privacy-policy), os modelos vêm do Hugging Face no primeiro uso.",
           "Uma assinatura Cloud opcional de $14 por mês faz remoção generativa em servidores remotos.",
           "Recomendam-se 16 GB de memória ou mais e uma placa de vídeo dedicada.",
@@ -1544,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Com base no site, na documentação, na política de privacidade e no repositório do RapidRAW, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o RapidRAW."
+            "text": "Sem teste prático: esta análise se baseia no site, na documentação, na política de privacidade e no repositório do RapidRAW."
           }
         ]
       },
@@ -1553,13 +1858,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o RapidRAW",
         "content": "**Antes de instalar, verifique a assinatura, o uso de rede e a sua memória RAM.**",
         "items": [
-          "Não está na página inicial: as versões de desktop ainda não são assinadas (Windows) nem notarizadas (macOS); o [guia de instalação](https://getrapidraw.com/docs/getting-started/installation) explica os alertas do Windows e do macOS.",
+          "As versões de desktop ainda não são assinadas (Windows) nem notarizadas (macOS); o [guia de instalação](https://getrapidraw.com/docs/getting-started/installation) explica os alertas do Windows e do macOS.",
           "Rede: na abertura, o app pergunta ao GitHub por versões novas (dá para desligar) e baixa os modelos de IA no primeiro uso.",
           "Atenção: um [relato de usuário em aberto](https://github.com/CyberTimon/RapidRAW/issues/521), de dezembro de 2025, descreve muita lentidão e travamentos em computadores com 8 GB de RAM.",
-          "A captura conectada à câmera exige uma versão própria e funciona no macOS e no Linux, não no Windows.",
-          "O que esta página acrescenta: assinatura, rede, Cloud e alternativas num só lugar."
-        ],
-        "note": "Lido em 25 de dezembro de 2026; saem versões com frequência, então confira as notas."
+          "A captura conectada à câmera exige uma versão própria e funciona no macOS e no Linux, não no Windows."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -1586,7 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Mac",
-            "Como obter": "[Imagem de disco para Apple Silicon ou Intel](https://getrapidraw.com/download), macOS 13 ou mais novo"
+            "Como obter": "[Imagem de disco para Apple Silicon ou Intel](https://getrapidraw.com/download), macOS 14 ou posterior em Apple Silicon, 13 ou posterior em Intel"
           },
           {
             "Opção": "Linux",
@@ -1611,18 +1914,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "O editor, a IA local e a hospedagem própria são gratuitos. Só a assinatura Cloud opcional é paga, cobrada em dólares a $14 por mês. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o RapidRAW",
+        "content": [
+          "**Os passos seguem o [guia de instalação](https://getrapidraw.com/docs/getting-started/installation).**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador do seu sistema em getrapidraw.com.",
+          "No Windows, \"Mais informações\" e \"Executar assim mesmo\"; no macOS, \"Abrir Mesmo Assim\".",
+          "No Linux, instale o Flatpak do Flathub ou use deb, rpm ou AppImage.",
+          "Adicione uma pasta de fotos e abra um RAW.",
+          "Execute uma máscara de IA para baixar o modelo."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Memória:** 16 GB ou mais recomendados.",
+          "**GPU:** placa dedicada recomendada; a integrada funciona e placas anteriores a 2015 podem falhar.",
+          "**Windows:** 10 ou 11, x64 ou ARM64.",
+          "**macOS:** 14 ou posterior em Apple Silicon, 13 ou posterior em Intel.",
+          "**Linux:** Ubuntu 22.04 ou similar com drivers Vulkan."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos de IA locais",
+        "items": [
+          "**Máscaras:** SAM, BiRefNet e Depth Anything V2, segundo o README.",
+          "**Restauração:** redução de ruído com IA e super-resolução 2x RapidRes.",
+          "**Remoção de objetos:** o modo local Object baixa um modelo de 2,7 GB.",
+          "**Seu servidor:** edições generativas podem ir para um ComfyUI local via RapidRAW-AI-Connector, com GPU própria."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Os itens vêm do README e da documentação; nenhum foi testado aqui.**"
+          "**Estes itens vêm do README e da documentação.**"
         ],
         "items": [
           "**Máscaras de IA.** Selecione assuntos, céus, rostos ou objetos digitados; o [guia de máscaras](https://getrapidraw.com/docs/other-panels/masks) diz que são calculadas no seu computador.",
           "**Redução de ruído e ampliação 2x por IA.** Rodam localmente em arquivos RAW.",
-          "**Remoção de objetos.** Um modelo embutido para pequenas distrações; outro opcional e maior apaga objetos com as sombras.",
+          "**Remoção de objetos.** A [versão 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) oferece os modos Fast, Object (local, modelo de 2,7 GB) e Generative (Cloud ou seu próprio AI Connector).",
           "**Biblioteca.** Álbuns, álbuns inteligentes, palavras-chave, marcação automática por um modelo local e importação de catálogos.",
           "**Automação.** Uma ferramenta de exportação por linha de comando e conexão com seu próprio servidor ComfyUI para edições generativas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Retratos:** selecione rostos ou pele com uma máscara de IA e ajuste só essa área.",
+          "**Fotos noturnas:** aplique a redução de ruído com IA ao RAW.",
+          "**Vindo do Lightroom:** importe o catálogo; o RapidRAW lê sem gravar nele.",
+          "**Lotes:** exporte com a ferramenta de linha de comando."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Travamento ao abrir uma imagem.** Segundo o README, escolha um backend específico em vez de Auto ou decodifique o RAW na CPU.",
+          "**Janela em branco no Linux Wayland.** Ative o Linux Compatibility Mode.",
+          "**Visual diferente após atualizar.** Na 1.7.5, o Match Camera vem ligado para RAWs não editados.",
+          "**Tethering no Windows.** Funciona só no macOS e no Linux."
         ]
       },
       "privacy": {
@@ -1631,12 +1989,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Segundo a política de privacidade (em vigor desde 20 de setembro de 2026), o app de desktop não envia ao desenvolvedor fotos, edições nem estatísticas de uso.** Ele acessa o GitHub para atualizações e predefinições e o Hugging Face para os modelos.",
           "No RapidRAW Cloud, um recorte ao redor da área mascarada e a máscara são enviados e processados por provedores de IA externos; pela política, o RAW completo não é enviado. Um ajuste sem IA desliga as ferramentas de IA."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "São declarações do desenvolvedor. A PromptQuorum não analisou o tráfego de rede."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1654,8 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Sem assinatura.** Alguns computadores corporativos bloqueiam totalmente instaladores não assinados.",
           "**Memória e GPU.** A documentação recomenda 16 GB ou mais; placas muito antigas podem sofrer.",
-          "**Lacunas por plataforma.** O Android não tem edição de vídeo nem login no Cloud, e no Windows não há captura conectada.",
-          "**Velocidade e qualidade.** Não medimos o desempenho anunciado pelo projeto nem os resultados da IA."
+          "**Lacunas por plataforma.** O Android não tem edição de vídeo nem login no Cloud, e no Windows não há captura conectada."
         ]
       },
       "vsAlternatives": {
@@ -1693,8 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preço / licença": "Gratuito / AGPL-3.0",
             "Principal diferença": "Só ampliação"
           }
-        ],
-        "note": "Compare as condições atuais em cada página; nenhum deles foi testado lado a lado."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1715,6 +2065,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Quais câmeras são aceitas?",
             "a": "A decodificação RAW usa a biblioteca dnglab, e o [site oficial](https://getrapidraw.com) tem uma lista de câmeras."
+          },
+          {
+            "q": "Dá para automatizar o RapidRAW, por exemplo com MCP?",
+            "a": "O [README](https://github.com/CyberTimon/RapidRAW) descreve uma exportação em lote por linha de comando, sem interface, e não cita servidor MCP."
           }
         ]
       },
@@ -1733,7 +2087,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — notas da versão e arquivos",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — em vigor desde 20 de setembro de 2026",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — em vigor desde 6 de outubro de 2026",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — relato sobre máquinas de 8 GB"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — relato sobre máquinas de 8 GB",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -1748,18 +2104,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4はWindows版が未署名です",
-    "seoTitle": "RapidRAW 1.7.4はWindows版が未署名です",
-    "intro": "[RapidRAW](https://getrapidraw.com)は、Timon Käch氏が開発する無料のRAW現像ソフト（AGPL-3.0）です。Windows、macOS、Linux、Androidに対応し、AIマスク、ノイズ除去、オブジェクト除去を手元の機器で実行します。最新版は1.7.4（2026年12月17日）。公式サイト、ドキュメント、プライバシーポリシー、リポジトリを2026年12月25日に確認しました。PromptQuorumはRapidRAWをインストールもテストもしていません。",
-    "metaDescription": "RapidRAW 1.7.4はAIマスクを端末内で処理する無料RAW現像ソフト。未署名の配布、モデルのダウンロード、有料Cloudの送信内容を整理。",
-    "twitterDescription": "RapidRAWはローカルAI搭載の無料RAWエディター。Windows版は未署名、macOS版は未公証です。",
+    "title": "RapidRAW レビュー：ローカルAI搭載の無料RAW現像",
+    "seoTitle": "RapidRAW レビュー：ローカルAI搭載の無料RAW現像",
+    "intro": "[RapidRAW](https://getrapidraw.com)はTimon Käch氏による、AGPL-3.0の無料RAW現像ソフトで、Windows・macOS・Linux・Androidに対応します。最新版は1.7.5（2026年12月27日）です。本レビューは公式サイト、ドキュメント、プライバシーポリシー、リポジトリに基づきます。",
+    "metaDescription": "RapidRAWのレビュー。AIマスク、ノイズ除去、不要物除去を自分のPCで実行する無料オープンソースのRAW現像ソフト。導入手順と必要な機材。",
+    "twitterDescription": "RapidRAW：AIマスクとノイズ除去が自分のPCで動く無料のRAW現像。",
     "audience": "RapidRAWを入れるべきか、どのAI機能が自分の端末内で完結するのかを知りたい写真愛好家向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Beginner",
@@ -1785,15 +2141,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAWは、AI機能が自分のパソコンで動く無料のRAW現像ソフトです。** **リリースノートによるとWindows版は未署名、macOS版は未公証のため、初回起動時にセキュリティ警告が出ます。**",
+    "leadAnswerBlock": "**RapidRAWはAIマスク、ノイズ除去、不要物除去が自分のPCで動く無料のRAW現像ソフトです。** 元ファイルは変更されず、Lightroom Classic、Capture One、darktable、digiKamのカタログも読み込めます。[インストールガイド](https://getrapidraw.com/docs/getting-started/installation)によれば、Windows版は未署名、macOS版は未公証のため初回起動時に警告が出ます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "RapidRAWで警告が出るのはなぜですか？",
-        "answer": "[リリースノート](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4)によると、Windows版はコード署名、macOS版はAppleの公証がまだ済んでいないためです。",
+        "question": "RapidRAWのAIは自分のPCで動く？",
+        "answer": "はい。READMEはAIマスク、ノイズ除去、2倍の超解像、不要物除去を内蔵のローカル機能としています。生成系の編集をサーバーで処理するのは任意のCloud契約だけです。",
         "bullets": [
-          "getrapidraw.comかGitHubのリリースページからのみ入手する。",
-          "Windowsでは「詳細情報」から「実行」を選ぶ。",
-          "macOSでは「プライバシーとセキュリティ」の「このまま開く」を使う。"
+          "getrapidraw.comかGitHub Releasesからのみ入手する。",
+          "Windowsは SmartScreenで「詳細情報」→「実行」。",
+          "macOSは「プライバシーとセキュリティ」で「このまま開く」。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1816,8 +2172,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "RapidRAWの導入方法",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカルAIモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1868,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "1.7.4は2026年12月17日公開。メインブランチの最新コミットは2026年12月24日です。",
+          "バージョン1.7.5は2026年12月27日公開です。",
           "マスク、タグ付け、ノイズ除去、簡単な除去はローカル処理。[プライバシーポリシー](https://getrapidraw.com/privacy-policy)によるとモデルは初回使用時にHugging Faceから取得します。",
           "任意の月額$14のCloudは、生成AIによる除去をリモートサーバーで行います。",
           "メモリは16GB以上、専用GPUが推奨されています。",
@@ -1877,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "RapidRAWの公式サイト、ドキュメント、プライバシーポリシー、リポジトリを2026年12月25日に確認した内容です。インストール、実行、計測はしていません。"
+            "text": "実機テストはしていません。本レビューはRapidRAWの公式サイト、ドキュメント、プライバシーポリシー、リポジトリに基づきます。"
           }
         ]
       },
@@ -1886,13 +2262,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "RapidRAWをインストールする前に",
         "content": "**インストール前に、署名の有無、通信内容、搭載メモリを確認しましょう。**",
         "items": [
-          "トップページにない点：デスクトップ版はWindowsで未署名、macOSで未公証で、[インストールガイド](https://getrapidraw.com/docs/getting-started/installation)にWindowsとmacOSの警告への対処が書かれています。",
+          "デスクトップ版はWindowsで未署名、macOSで未公証で、[インストールガイド](https://getrapidraw.com/docs/getting-started/installation)にWindowsとmacOSの警告への対処が書かれています。",
           "通信：起動時にGitHubで新版を確認し（オフ可能）、AIモデルは初回使用時にダウンロードします。",
           "注意点：2025年12月の[未解決のユーザー報告](https://github.com/CyberTimon/RapidRAW/issues/521)は、8GB RAMの機器で非常に遅く、落ちることがあると述べています。",
-          "テザー撮影は専用ビルドが必要で、macOSとLinux向けです。Windowsは非対応です。",
-          "本ページの役割：署名、通信、Cloud、代替ソフトをまとめています。"
-        ],
-        "note": "2026年12月25日確認。更新が頻繁なので、リリースノートを再確認してください。"
+          "テザー撮影は専用ビルドが必要で、macOSとLinux向けです。Windowsは非対応です。"
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -1919,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Mac",
-            "入手先・内容": "[Apple Silicon／Intel用ディスクイメージ](https://getrapidraw.com/download)、macOS 13以降"
+            "入手先・内容": "[Apple Silicon／Intel向けディスクイメージ](https://getrapidraw.com/download)、Apple SiliconはmacOS 14以降、Intelは13以降"
           },
           {
             "項目": "Linux",
@@ -1944,18 +2318,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "エディター本体、ローカルAI、自前サーバー利用は無料です。有料は任意のCloud契約（米ドル建てで月$14）のみです。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "RapidRAWの導入方法",
+        "content": [
+          "**[インストールガイド](https://getrapidraw.com/docs/getting-started/installation)に沿った手順です。**"
+        ],
+        "numberedItems": [
+          "getrapidraw.comから自分のOS向けを入手する。",
+          "Windowsは「詳細情報」→「実行」、macOSは「このまま開く」。",
+          "LinuxはFlathubのFlatpak、またはdeb・rpm・AppImageを使う。",
+          "写真フォルダーを追加してRAWを開く。",
+          "AIマスクを一度実行してモデルを取得する。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "items": [
+          "**メモリ：** 16GB以上を推奨。",
+          "**GPU：** 専用GPUを推奨。内蔵でも動きますが2015年頃より前のものは不安定な場合があります。",
+          "**Windows：** 10か11（x64／ARM64）。",
+          "**macOS：** Apple Siliconは14以降、Intelは13以降。",
+          "**Linux：** Ubuntu 22.04相当とVulkanドライバー。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルAIモデル",
+        "items": [
+          "**マスク：** READMEによればSAM、BiRefNet、Depth Anything V2。",
+          "**修復：** AIノイズ除去と2倍超解像のRapidRes。",
+          "**不要物除去：** ローカルのObjectモードは2.7GBのモデルを取得します。",
+          "**自前サーバー：** 生成編集はRapidRAW-AI-Connector経由でローカルのComfyUIに送れます（GPUが必要）。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下はREADMEとドキュメントに基づくもので、当サイトでは未検証です。**"
+          "**以下はREADMEとドキュメントに基づきます。**"
         ],
         "items": [
           "**AIマスク。** 被写体、空、顔、入力した物体名で選択できます。[マスクの説明](https://getrapidraw.com/docs/other-panels/masks)によると計算は端末内で行います。",
           "**AIノイズ除去と2倍拡大。** RAWファイルをローカルで処理します。",
-          "**オブジェクト除去。** 小さな写り込みは内蔵モデルで、任意の大型モデルは影ごと消せます。",
+          "**不要物除去。** [1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)ではFast、Object（ローカル、2.7GBのモデル）、Generative（Cloudまたは自前のAI Connector）の3モードがあります。",
           "**ライブラリ。** アルバム、スマートアルバム、キーワード、ローカルモデルによる自動タグ、カタログ取り込み。",
           "**自動化。** コマンドラインの書き出しツールと、自分のComfyUIサーバーとの連携で生成的な編集ができます。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**人物写真：** AIマスクで顔や肌を選び、その部分だけ調整。",
+          "**夜景：** RAWにAIノイズ除去をかける。",
+          "**Lightroomから：** カタログを読み込む。書き込みはされません。",
+          "**一括処理：** コマンドラインツールで書き出す。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**画像を開くと落ちる。** READMEは処理バックエンドをAutoから指定に変えるか、RAWデコードをCPUにするよう案内しています。",
+          "**Linux Waylandで画面が空白。** Linux Compatibility Modeを有効にします。",
+          "**更新後に見た目が変わる。** 1.7.5では未編集RAWでMatch Cameraが既定でオンです。",
+          "**Windowsでのテザー撮影。** macOSとLinuxのみ対応です。"
         ]
       },
       "privacy": {
@@ -1964,12 +2393,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**プライバシーポリシー（2026年9月20日発効）によると、デスクトップ版は写真、編集内容、利用統計を開発者に送りません。** 更新確認とプリセットでGitHub、モデル取得でHugging Faceに接続します。",
           "RapidRAW Cloudを使う場合は、マスク周辺の切り抜きとマスクが送信され、外部のAI事業者が処理します。RAW全体は送らないとされています。AIを使わない設定に切り替えることもできます。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "これらは開発者の説明です。PromptQuorumは通信内容を検査していません。"
-          }
         ]
       },
       "whoShouldUse": {
@@ -1987,8 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**未署名の配布。** 会社のパソコンでは未署名のインストーラーが完全に禁止されることがあります。",
           "**メモリとGPU。** 16GB以上が推奨され、かなり古いGPUでは苦しい場合があります。",
-          "**対応差。** Android版は動画編集とCloudログインがなく、Windowsはテザー撮影に非対応です。",
-          "**速度と品質。** 公式の速度に関する説明やAIの結果は、当サイトでは計測していません。"
+          "**対応差。** Android版は動画編集とCloudログインがなく、Windowsはテザー撮影に非対応です。"
         ]
       },
       "vsAlternatives": {
@@ -2026,8 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "価格／ライセンス": "無料／AGPL-3.0",
             "主な違い": "拡大専用"
           }
-        ],
-        "note": "最新の条件は各ページで確認してください。並べての比較テストはしていません。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2048,6 +2469,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "対応カメラは？",
             "a": "RAWの読み込みはdnglabライブラリを使います。[公式サイト](https://getrapidraw.com)のカメラ一覧で確認してください。"
+          },
+          {
+            "q": "RapidRAWはMCPなどで自動化できる？",
+            "a": "[README](https://github.com/CyberTimon/RapidRAW)は画面なしのコマンドライン一括書き出しを説明しており、MCPサーバーの記載はありません。"
           }
         ]
       },
@@ -2066,7 +2491,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — リリースノートと配布ファイル",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — 2026年9月20日発効",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — 2026年10月6日発効",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — 8GB機に関するユーザー報告"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — 8GB機に関するユーザー報告",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -2081,18 +2508,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 Windows 版未签名：安装须知",
-    "seoTitle": "RapidRAW 1.7.4 Windows 版未签名：安装须知",
-    "intro": "[RapidRAW](https://getrapidraw.com) 是 Timon Käch 开发的免费 RAW 照片编辑器（AGPL-3.0），支持 Windows、macOS、Linux 和 Android，AI 蒙版、降噪和对象移除在本机运行。当前版本为 1.7.4（2026 年 12 月 17 日）。本文依据官网、文档、隐私政策和代码仓库（2026 年 12 月 25 日查阅）；PromptQuorum 未安装或测试过 RapidRAW。",
-    "metaDescription": "RapidRAW 1.7.4 是在本机运行 AI 蒙版的免费 RAW 编辑器。本文整理未签名安装包、模型下载，以及付费 Cloud 选项会上传哪些内容。",
-    "twitterDescription": "RapidRAW 是带本地 AI 的免费 RAW 编辑器，Windows 版尚未签名，macOS 版未公证。",
+    "title": "RapidRAW 评测：本地 AI 的免费 RAW 修图软件",
+    "seoTitle": "RapidRAW 评测：本地 AI 的免费 RAW 修图软件",
+    "intro": "[RapidRAW](https://getrapidraw.com) 是 Timon Käch 开发的免费 RAW 编辑器（AGPL-3.0），支持 Windows、macOS、Linux 和 Android。当前版本为 1.7.5（2026 年 12 月 27 日）。本评测依据官网、文档、隐私政策和代码仓库。",
+    "metaDescription": "RapidRAW 评测：免费开源的 RAW 编辑器，AI 蒙版、降噪和物体移除都在本机运行。含安装步骤、硬件要求和注意事项。",
+    "twitterDescription": "RapidRAW：AI 蒙版和降噪在本机运行的免费 RAW 编辑器。",
     "audience": "适合想知道是否应安装 RapidRAW、哪些 AI 功能留在本机的摄影者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Beginner",
@@ -2118,15 +2545,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW 是免费的 RAW 编辑器，AI 工具在你自己的电脑上运行。** **据发布说明，其 Windows 版尚未代码签名、macOS 版未经公证，首次启动会出现安全警告。**",
+    "leadAnswerBlock": "**RapidRAW 是一款免费 RAW 编辑器，AI 蒙版、降噪和物体移除都在你自己的电脑上运行。** 原始文件保持不变，可导入 Lightroom Classic、Capture One、darktable 和 digiKam 的目录。据[安装指南](https://getrapidraw.com/docs/getting-started/installation)，Windows 版尚未签名、macOS 版尚未公证，首次启动会出现警告。",
     "quickAnswerTop": {
       "zh": {
-        "question": "为什么 RapidRAW 会弹出安全警告？",
-        "answer": "据[发布说明](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4)，该应用在 Windows 上尚未做代码签名，在 macOS 上尚未通过 Apple 公证。",
+        "question": "RapidRAW 的 AI 在本机运行吗？",
+        "answer": "是的。README 列出 AI 蒙版、降噪、2 倍超分辨率和物体移除均为内置本地功能。只有可选的 Cloud 订阅在远程服务器上处理生成式编辑。",
         "bullets": [
-          "只从 getrapidraw.com 或 GitHub 发布页下载。",
-          "Windows 上选择“更多信息”再点“仍要运行”。",
-          "macOS 上在“隐私与安全性”中选择“仍要打开”。"
+          "只从 getrapidraw.com 或 GitHub Releases 下载。",
+          "Windows 上在 SmartScreen 中点“更多信息”再点“仍要运行”。",
+          "macOS 上在“隐私与安全性”中点“仍要打开”。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2149,8 +2576,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 RapidRAW",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地 AI 模型",
+        "anchor": "local-models"
+      },
+      {
         "label": "来源可证实的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2201,7 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "1.7.4 于 2026 年 12 月 17 日发布；主分支最新提交为 2026 年 12 月 24 日。",
+          "1.7.5 版发布于 2026 年 12 月 27 日。",
           "蒙版、打标签、降噪和基础移除在本地运行；[隐私政策](https://getrapidraw.com/privacy-policy)称模型在首次使用时从 Hugging Face 下载。",
           "可选的每月 $14 Cloud 订阅在远程服务器上做生成式移除。",
           "建议内存 16 GB 以上，最好有独立显卡。",
@@ -2210,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "依据 RapidRAW 官网、文档、隐私政策和代码仓库（2026 年 12 月 25 日查阅）。PromptQuorum 未安装、运行或跑分。"
+            "text": "未经实机测试：本评测依据 RapidRAW 官网、文档、隐私政策和代码仓库。"
           }
         ]
       },
@@ -2219,13 +2666,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 RapidRAW 之前",
         "content": "**安装前请确认签名状态、联网行为和内存容量。**",
         "items": [
-          "首页没有写：桌面安装包在 Windows 上尚未签名、在 macOS 上未公证，[安装指南](https://getrapidraw.com/docs/getting-started/installation)说明了如何处理 Windows 和 macOS 的警告。",
+          "桌面安装包在 Windows 上尚未签名、在 macOS 上未公证，[安装指南](https://getrapidraw.com/docs/getting-started/installation)说明了如何处理 Windows 和 macOS 的警告。",
           "联网：启动时向 GitHub 查询新版本（可关闭），AI 模型在首次使用时下载。",
           "注意：一条 2025 年 12 月的[未关闭用户报告](https://github.com/CyberTimon/RapidRAW/issues/521)称，8 GB 内存电脑上非常卡顿并会崩溃。",
-          "联机拍摄需要单独版本，支持 macOS 和 Linux，不支持 Windows。",
-          "本页补充：签名、联网、Cloud 和替代方案集中呈现。"
-        ],
-        "note": "查阅日期 2026 年 12 月 25 日；版本更新频繁，请再看发布说明。"
+          "联机拍摄需要单独版本，支持 macOS 和 Linux，不支持 Windows。"
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -2252,7 +2697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Mac",
-            "获取方式": "[Apple Silicon 或 Intel 磁盘映像](https://getrapidraw.com/download)，macOS 13 或更高"
+            "获取方式": "[Apple 芯片或 Intel 的磁盘映像](https://getrapidraw.com/download)，Apple 芯片需 macOS 14 及以上，Intel 需 13 及以上"
           },
           {
             "项目": "Linux",
@@ -2277,18 +2722,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "编辑器、本地 AI 和自托管均免费，唯一收费项是可选的 Cloud 订阅，以美元计价，每月 $14。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 RapidRAW",
+        "content": [
+          "**步骤依据[安装指南](https://getrapidraw.com/docs/getting-started/installation)。**"
+        ],
+        "numberedItems": [
+          "从 getrapidraw.com 下载适合系统的安装包。",
+          "Windows 点“更多信息”再“仍要运行”；macOS 点“仍要打开”。",
+          "Linux 从 Flathub 安装 Flatpak，或使用 deb、rpm、AppImage。",
+          "添加照片文件夹并打开 RAW 文件。",
+          "运行一次 AI 蒙版以下载模型。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**内存：** 建议 16 GB 及以上。",
+          "**显卡：** 建议独立显卡；核显可用，2015 年前的显卡可能吃力。",
+          "**Windows：** 10 或 11（x64 或 ARM64）。",
+          "**macOS：** Apple 芯片需 14 及以上，Intel 需 13 及以上。",
+          "**Linux：** Ubuntu 22.04 或类似系统并装好 Vulkan 驱动。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地 AI 模型",
+        "items": [
+          "**蒙版：** 据 README 为 SAM、BiRefNet 和 Depth Anything V2。",
+          "**修复：** AI 降噪和 2 倍超分 RapidRes。",
+          "**物体移除：** 本地 Object 模式需下载 2.7 GB 模型。",
+          "**自建服务器：** 生成式编辑可经 RapidRAW-AI-Connector 发到本地 ComfyUI，需要自己的显卡。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源可证实的功能",
         "content": [
-          "**以下内容来自 README 和文档，本站均未测试。**"
+          "**以下内容来自 README 和文档。**"
         ],
         "items": [
           "**AI 蒙版。** 可选主体、天空、人脸或输入的物体名；[蒙版指南](https://getrapidraw.com/docs/other-panels/masks)称在本机计算。",
           "**AI 降噪与 2 倍放大。** 在本地处理 RAW 文件。",
-          "**对象移除。** 内置模型处理小干扰；可选的更大模型能连同阴影一起移除。",
+          "**物体移除。** [1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) 提供 Fast、Object（本地，2.7 GB 模型）和 Generative（Cloud 或自建 AI Connector）三种模式。",
           "**照片库。** 相册、智能相册、关键词、本地模型自动标签和目录导入。",
           "**自动化。** 命令行导出工具，并可连接你自己的 ComfyUI 服务器做生成式编辑。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**人像：** 用 AI 蒙版选中人脸或皮肤，只调整该区域。",
+          "**夜景：** 对 RAW 应用 AI 降噪。",
+          "**从 Lightroom 迁移：** 导入目录，RapidRAW 只读不写。",
+          "**批量：** 用命令行工具导出。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**打开图片时崩溃。** README 建议把处理后端从 Auto 改为指定项，或用 CPU 解码 RAW。",
+          "**Linux Wayland 下空白窗口。** 开启 Linux Compatibility Mode。",
+          "**更新后画面不同。** 1.7.5 对未编辑的 RAW 默认开启 Match Camera。",
+          "**Windows 联机拍摄。** 仅 macOS 和 Linux 支持。"
         ]
       },
       "privacy": {
@@ -2297,12 +2797,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**据隐私政策（2026 年 9 月 20 日生效），桌面应用不向开发者发送照片、编辑内容或使用统计。** 它访问 GitHub 做更新检查和预设，访问 Hugging Face 下载模型。",
           "使用 RapidRAW Cloud 时，会上传蒙版区域周围的裁剪图和蒙版，由外部 AI 服务商处理；政策称不发送完整 RAW 文件。设置中的无 AI 开关可关闭 AI 工具。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "以上为开发者的说明。PromptQuorum 未检查网络流量。"
-          }
         ]
       },
       "whoShouldUse": {
@@ -2320,8 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**未签名。** 一些办公电脑会完全拦截未签名安装程序。",
           "**内存与 GPU。** 文档建议 16 GB 以上，很老的显卡可能吃力。",
-          "**平台差异。** Android 没有视频编辑和 Cloud 登录，Windows 不支持联机拍摄。",
-          "**速度与质量。** 本站未测量项目宣称的性能和 AI 效果。"
+          "**平台差异。** Android 没有视频编辑和 Cloud 登录，Windows 不支持联机拍摄。"
         ]
       },
       "vsAlternatives": {
@@ -2359,8 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "价格／许可证": "免费 / AGPL-3.0",
             "主要区别": "仅做放大"
           }
-        ],
-        "note": "请到各页面核对当前条款；这些工具未做过并排测试。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2381,6 +2873,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "支持哪些相机？",
             "a": "RAW 解码依赖 dnglab 库，[官网](https://getrapidraw.com)提供相机列表。"
+          },
+          {
+            "q": "RapidRAW 能自动化吗，比如用 MCP？",
+            "a": "[README](https://github.com/CyberTimon/RapidRAW) 介绍了无界面的命令行批量导出，未列出 MCP 服务器。"
           }
         ]
       },
@@ -2399,7 +2895,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — 发布说明与文件",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — 2026 年 9 月 20 日生效",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — 2026 年 10 月 6 日生效",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — 关于 8 GB 电脑的用户报告"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — 关于 8 GB 电脑的用户报告",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -2414,18 +2912,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 غير موقّع على Windows: افحص أولاً",
-    "seoTitle": "RapidRAW 1.7.4 غير موقّع على Windows: افحص أولاً",
-    "intro": "[RapidRAW](https://getrapidraw.com) محرر صور RAW مجاني برخصة AGPL-3.0 من تطوير Timon Käch لأنظمة Windows وmacOS وLinux وAndroid، بأقنعة ذكية وإزالة تشويش وحذف عناصر على جهازك. الإصدار الحالي 1.7.4 (17 ديسمبر 2026). تستند المراجعة إلى الموقع والتوثيق وسياسة الخصوصية والمستودع، وقد قُرئت في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum تطبيق RapidRAW ولم تختبره.",
-    "metaDescription": "RapidRAW 1.7.4 محرر RAW مجاني بأقنعة ذكية على جهازك. إصدارات غير موقّعة، وتنزيل النماذج، وما ترسله خدمة Cloud المدفوعة.",
-    "twitterDescription": "RapidRAW محرر RAW مجاني بذكاء محلي، وإصداراته لـ Windows غير موقّعة وإصدار macOS غير موثّق بعد.",
+    "title": "RapidRAW مراجعة: محرر RAW مجاني بذكاء محلي",
+    "seoTitle": "RapidRAW مراجعة: محرر RAW مجاني بذكاء محلي",
+    "intro": "[RapidRAW](https://getrapidraw.com) محرر صور RAW مجاني برخصة AGPL-3.0 من Timon Käch لأنظمة Windows وmacOS وLinux وAndroid. الإصدار الحالي 1.7.5 (27 ديسمبر 2026). تستند هذه المراجعة إلى الموقع الرسمي والتوثيق وسياسة الخصوصية والمستودع.",
+    "metaDescription": "مراجعة RapidRAW: محرر RAW مجاني مفتوح المصدر بأقنعة ذكية وإزالة تشويش وإزالة عناصر على حاسوبك. التثبيت ومتطلبات العتاد والتنبيهات.",
+    "twitterDescription": "RapidRAW: تحرير RAW مجاني بأقنعة ذكية وإزالة تشويش على حاسوبك.",
     "audience": "للمصورين الذين يريدون معرفة ما إذا كان تثبيت RapidRAW مناسباً وأي ميزات الذكاء تبقى على أجهزتهم.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2451,15 +2949,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW محرر RAW مجاني تعمل أدوات الذكاء فيه على حاسوبك.** **حسب ملاحظات الإصدار، نسخة Windows غير موقّعة ونسخة macOS غير موثّقة من Apple، فتوقّع تحذيراً أمنياً عند أول تشغيل.**",
+    "leadAnswerBlock": "**RapidRAW محرر RAW مجاني تعمل أقنعته الذكية وإزالة التشويش وإزالة العناصر على حاسوبك.** تبقى الملفات الأصلية دون تغيير ويمكن استيراد فهارس Lightroom Classic وCapture One وdarktable وdigiKam. وفق [دليل التثبيت](https://getrapidraw.com/docs/getting-started/installation) لم تُوقَّع نسخة Windows ولم توثَّق نسخة macOS لدى Apple بعد، فتوقّع تحذيراً عند أول تشغيل.",
     "quickAnswerTop": {
       "ar": {
-        "question": "لماذا يظهر تحذير أمني عند تشغيل RapidRAW؟",
-        "answer": "تقول [ملاحظات الإصدار](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) إن التطبيق غير موقّع رقمياً على Windows ولم توثّقه Apple بعد على macOS.",
+        "question": "هل يعمل ذكاء RapidRAW على حاسوبك؟",
+        "answer": "نعم. يذكر ملف README أن الأقنعة الذكية وإزالة التشويش ومضاعفة الدقة وإزالة العناصر مدمجة ومحلية. وحده اشتراك Cloud الاختياري يعالج التعديلات التوليدية على خوادم بعيدة.",
         "bullets": [
-          "نزّل فقط من getrapidraw.com أو صفحة الإصدارات في GitHub.",
-          "على Windows اختر «مزيد من المعلومات» ثم «التشغيل على أي حال».",
-          "على macOS استخدم «الفتح على أي حال» ضمن الخصوصية والأمان."
+          "نزّل من getrapidraw.com أو GitHub Releases فقط.",
+          "على Windows اختر «معلومات إضافية» ثم «تشغيل على أي حال» في SmartScreen.",
+          "على macOS اختر «فتح على أي حال» من الخصوصية والأمان."
         ],
         "updatedDate": "2026-12"
       }
@@ -2482,8 +2980,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية تثبيت RapidRAW",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "نماذج الذكاء الاصطناعي المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات المؤكدة من المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2534,7 +3052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "صدر الإصدار 1.7.4 في 17 ديسمبر 2026، وآخر إيداع في الفرع الرئيسي بتاريخ 24 ديسمبر 2026.",
+          "صدر الإصدار 1.7.5 في 27 ديسمبر 2026.",
           "الأقنعة والوسم وإزالة التشويش والحذف البسيط تعمل محلياً، وتُنزَّل النماذج من Hugging Face عند أول استخدام حسب [سياسة الخصوصية](https://getrapidraw.com/privacy-policy).",
           "اشتراك Cloud اختياري بسعر $14 شهرياً ينفّذ الحذف التوليدي على خوادم بعيدة.",
           "يُنصح بذاكرة 16 GB أو أكثر وببطاقة رسوميات منفصلة.",
@@ -2543,7 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "اعتماداً على موقع RapidRAW وتوثيقه وسياسة الخصوصية والمستودع كما قُرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقسه."
+            "text": "لم يُختبر عملياً: تستند هذه المراجعة إلى موقع RapidRAW وتوثيقه وسياسة خصوصيته ومستودعه."
           }
         ]
       },
@@ -2552,13 +3070,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت RapidRAW",
         "content": "**تحقّق من التوقيع واستخدام الشبكة وحجم الذاكرة قبل التثبيت.**",
         "items": [
-          "ليس في الصفحة الأولى: نسخ سطح المكتب غير موقّعة على Windows وغير موثّقة على macOS بعد، ويشرح [دليل التثبيت](https://getrapidraw.com/docs/getting-started/installation) تحذيرات Windows وmacOS.",
+          "نسخ سطح المكتب غير موقّعة على Windows وغير موثّقة على macOS بعد، ويشرح [دليل التثبيت](https://getrapidraw.com/docs/getting-started/installation) تحذيرات Windows وmacOS.",
           "الشبكة: يسأل التطبيق GitHub عن إصدارات جديدة عند التشغيل (ويمكن إيقاف ذلك) وينزّل نماذج الذكاء عند أول استخدام.",
           "انتبه: [بلاغ مستخدم لا يزال مفتوحاً](https://github.com/CyberTimon/RapidRAW/issues/521) من ديسمبر 2025 يصف بطئاً شديداً وانهيارات على أجهزة بذاكرة 8 GB.",
-          "التصوير المتصل بالكاميرا يحتاج إصداراً خاصاً ويعمل على macOS وLinux لا Windows.",
-          "ما تضيفه هذه الصفحة: التوقيع والشبكة وCloud والبدائل في مكان واحد."
-        ],
-        "note": "قُرئ في 25 ديسمبر 2026؛ تصدر النسخ كثيراً فراجع الملاحظات."
+          "التصوير المتصل بالكاميرا يحتاج إصداراً خاصاً ويعمل على macOS وLinux لا Windows."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -2585,7 +3101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Mac",
-            "طريقة الحصول": "[صورة قرص لـ Apple Silicon أو Intel](https://getrapidraw.com/download)، macOS 13 أو أحدث"
+            "طريقة الحصول": "[صورة قرص لمعالجات Apple أو Intel](https://getrapidraw.com/download)، ‏macOS 14 أو أحدث على Apple و13 أو أحدث على Intel"
           },
           {
             "الخيار": "Linux",
@@ -2610,18 +3126,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "المحرر والذكاء المحلي والاستضافة الذاتية مجانية، والمدفوع فقط اشتراك Cloud الاختياري بالدولار الأمريكي بقيمة $14 شهرياً."
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت RapidRAW",
+        "content": [
+          "**تتبع الخطوات [دليل التثبيت](https://getrapidraw.com/docs/getting-started/installation).**"
+        ],
+        "numberedItems": [
+          "نزّل المثبّت المناسب لنظامك من getrapidraw.com.",
+          "على Windows «معلومات إضافية» ثم «تشغيل على أي حال»، وعلى macOS «فتح على أي حال».",
+          "على Linux ثبّت Flatpak من Flathub أو استخدم deb أو rpm أو AppImage.",
+          "أضف مجلد صور وافتح ملف RAW.",
+          "شغّل قناعاً ذكياً مرة ليُنزَّل النموذج."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**الذاكرة:** يُنصح بـ16 غيغابايت أو أكثر.",
+          "**بطاقة الرسومات:** يُنصح ببطاقة مستقلة، وتعمل المدمجة، وقد تتعثر ما قبل 2015.",
+          "**Windows:** ‏10 أو 11 (x64 أو ARM64).",
+          "**macOS:** ‏14 أو أحدث على Apple و13 أو أحدث على Intel.",
+          "**Linux:** ‏Ubuntu 22.04 أو مشابه مع تعريفات Vulkan."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "نماذج الذكاء الاصطناعي المحلية",
+        "items": [
+          "**الأقنعة:** ‏SAM وBiRefNet وDepth Anything V2 وفق README.",
+          "**الترميم:** إزالة تشويش ذكية ومضاعفة الدقة عبر RapidRes.",
+          "**إزالة العناصر:** يُنزّل وضع Object المحلي نموذجاً بحجم 2.7 غيغابايت.",
+          "**خادمك:** يمكن إرسال التعديلات التوليدية إلى ComfyUI محلي عبر RapidRAW-AI-Connector ببطاقتك."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات المؤكدة من المصادر",
         "content": [
-          "**هذه البنود من ملف README والتوثيق ولم يُختبر أي منها هنا.**"
+          "**هذه البنود من ملف README والتوثيق.**"
         ],
         "items": [
           "**أقنعة ذكية.** اختر العناصر أو السماء أو الوجوه أو شيئاً تكتب اسمه، ويقول [دليل الأقنعة](https://getrapidraw.com/docs/other-panels/masks) إنها تُحسب على حاسوبك.",
           "**إزالة تشويش وتكبير 2x بالذكاء.** تعمل محلياً على ملفات RAW.",
-          "**حذف العناصر.** نموذج مدمج للشوائب الصغيرة، ونموذج أكبر اختياري يمحو العناصر مع ظلالها.",
+          "**إزالة العناصر.** يقدّم [الإصدار 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5) أوضاع Fast وObject (محلي بنموذج 2.7 غيغابايت) وGenerative (سحابة Cloud أو AI Connector خاص بك).",
           "**المكتبة.** ألبومات وألبومات ذكية وكلمات مفتاحية ووسوم تلقائية بنموذج محلي واستيراد الفهارس.",
           "**الأتمتة.** أداة تصدير من سطر الأوامر، واتصال بخادم ComfyUI خاص بك للتعديلات التوليدية."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**صور شخصية:** حدد الوجوه أو البشرة بقناع ذكي وعدّل تلك المنطقة فقط.",
+          "**صور ليلية:** طبّق إزالة التشويش الذكية على ملف RAW.",
+          "**من Lightroom:** استورد الفهرس؛ يقرؤه RapidRAW دون الكتابة فيه.",
+          "**دفعات:** صدّر بأداة سطر الأوامر."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**انهيار عند فتح صورة.** يقترح README اختيار محرك معالجة محدد بدل Auto أو فك RAW بالمعالج.",
+          "**نافذة فارغة على Linux Wayland.** فعّل Linux Compatibility Mode.",
+          "**اختلاف المظهر بعد التحديث.** في 1.7.5 يكون Match Camera مفعّلاً للملفات غير المعدّلة.",
+          "**التصوير المتصل على Windows.** يعمل على macOS وLinux فقط."
         ]
       },
       "privacy": {
@@ -2630,12 +3201,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**تقول سياسة الخصوصية (السارية من 20 سبتمبر 2026) إن تطبيق سطح المكتب لا يرسل إلى المطوّر صوراً ولا تعديلات ولا إحصاءات استخدام.** ويتصل بـ GitHub لفحص التحديثات والإعدادات المسبقة، وبـ Hugging Face لتنزيل النماذج.",
           "عند استخدام RapidRAW Cloud يُرفع جزء مقتطع حول المنطقة المقنّعة مع القناع ويعالجه مزوّدو ذكاء خارجيون، ولا يُرسل ملف RAW كاملاً حسب السياسة. ويوقف خيار «دون ذكاء» أدوات الذكاء."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذه تصريحات المطوّر. لم تفحص PromptQuorum حركة الشبكة."
-          }
         ]
       },
       "whoShouldUse": {
@@ -2653,8 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**إصدارات غير موقّعة.** بعض حواسيب العمل تمنع المثبّتات غير الموقّعة كلياً.",
           "**الذاكرة والبطاقة.** يوصي التوثيق بـ 16 GB أو أكثر، وقد تعاني البطاقات القديمة جداً.",
-          "**فروق المنصات.** نسخة Android بلا تحرير فيديو ولا تسجيل دخول Cloud، ولا تصوير متصل على Windows.",
-          "**السرعة والجودة.** لم نقس أداء المشروع المعلن ولا نتائج الذكاء."
+          "**فروق المنصات.** نسخة Android بلا تحرير فيديو ولا تسجيل دخول Cloud، ولا تصوير متصل على Windows."
         ]
       },
       "vsAlternatives": {
@@ -2692,8 +3256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "السعر / الترخيص": "مجاني / AGPL-3.0",
             "الفرق الرئيسي": "للتكبير فقط"
           }
-        ],
-        "note": "قارن الشروط الحالية في كل صفحة؛ لم تُختبر هذه الأدوات جنباً إلى جنب."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2714,6 +3277,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "ما الكاميرات المدعومة؟",
             "a": "يعتمد فك RAW على مكتبة dnglab، وفي [الموقع الرسمي](https://getrapidraw.com) قائمة بالكاميرات."
+          },
+          {
+            "q": "هل يمكن أتمتة RapidRAW مثلاً عبر MCP؟",
+            "a": "يصف [ملف README](https://github.com/CyberTimon/RapidRAW) تصديراً دفعياً من سطر الأوامر دون واجهة، ولا يذكر خادم MCP."
           }
         ]
       },
@@ -2732,7 +3299,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — ملاحظات الإصدار والملفات",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — سارية من 20 سبتمبر 2026",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — سارية من 6 أكتوبر 2026",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — بلاغ عن أجهزة 8 GB"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — بلاغ عن أجهزة 8 GB",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -2747,18 +3316,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "RapidRAW 1.7.4 Windows 서명 없음: 설치 전 확인",
-    "seoTitle": "RapidRAW 1.7.4 Windows 서명 없음: 설치 전 확인",
-    "intro": "[RapidRAW](https://getrapidraw.com)는 Timon Käch가 만든 무료 RAW 사진 편집기(AGPL-3.0)로 Windows, macOS, Linux, Android를 지원하며, AI 마스크·노이즈 제거·객체 제거가 내 기기에서 실행됩니다. 현재 버전은 1.7.4(2026년 12월 17일)입니다. 2026년 12월 25일에 공식 사이트, 문서, 개인정보처리방침, 저장소를 읽고 작성했으며 PromptQuorum은 RapidRAW를 설치하거나 시험하지 않았습니다.",
-    "metaDescription": "RapidRAW 1.7.4는 내 컴퓨터에서 AI 마스크를 처리하는 무료 RAW 편집기입니다. 서명 없는 설치 파일, 모델 다운로드, 유료 Cloud 전송 내용을 정리했습니다.",
-    "twitterDescription": "RapidRAW는 로컬 AI를 갖춘 무료 RAW 편집기입니다. Windows는 미서명, macOS는 미공증 상태입니다.",
+    "title": "RapidRAW 리뷰: 로컬 AI를 갖춘 무료 RAW 편집기",
+    "seoTitle": "RapidRAW 리뷰: 로컬 AI를 갖춘 무료 RAW 편집기",
+    "intro": "[RapidRAW](https://getrapidraw.com)는 Timon Käch가 만든 AGPL-3.0 무료 RAW 편집기로 Windows, macOS, Linux, Android를 지원합니다. 현재 버전은 1.7.5(2026년 12월 27일)입니다. 이 리뷰는 공식 사이트, 문서, 개인정보 처리방침, 저장소를 바탕으로 합니다.",
+    "metaDescription": "RapidRAW 리뷰: AI 마스크, 노이즈 제거, 객체 제거가 내 컴퓨터에서 도는 무료 오픈소스 RAW 편집기. 설치 순서와 하드웨어.",
+    "twitterDescription": "RapidRAW: AI 마스크와 노이즈 제거가 내 컴퓨터에서 도는 무료 RAW 편집기.",
     "audience": "RapidRAW를 설치해도 되는지, 어떤 AI 기능이 내 컴퓨터 안에서 끝나는지 알고 싶은 사진가를 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Beginner",
@@ -2784,15 +3353,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel"
     ],
-    "leadAnswerBlock": "**RapidRAW는 AI 도구가 내 컴퓨터에서 실행되는 무료 RAW 편집기입니다.** **릴리스 노트에 따르면 Windows 빌드는 서명이, macOS 빌드는 공증이 아직 없어 처음 실행할 때 보안 경고가 나옵니다.**",
+    "leadAnswerBlock": "**RapidRAW는 AI 마스크, 노이즈 제거, 객체 제거가 내 컴퓨터에서 실행되는 무료 RAW 편집기입니다.** 원본 파일은 바뀌지 않으며 Lightroom Classic, Capture One, darktable, digiKam 카탈로그를 가져올 수 있습니다. [설치 안내](https://getrapidraw.com/docs/getting-started/installation)에 따르면 Windows 빌드는 아직 서명되지 않았고 macOS 빌드는 공증 전이라 첫 실행 때 경고가 뜹니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "RapidRAW를 실행하면 왜 보안 경고가 뜹니까?",
-        "answer": "[릴리스 노트](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4)에 따르면 Windows에서는 코드 서명이, macOS에서는 Apple 공증이 아직 되어 있지 않기 때문입니다.",
+        "question": "RapidRAW의 AI는 내 컴퓨터에서 도나요?",
+        "answer": "네. README는 AI 마스크, 노이즈 제거, 2배 초해상도, 객체 제거를 내장 로컬 기능으로 소개합니다. 생성형 편집을 원격 서버에서 처리하는 것은 선택형 Cloud 구독뿐입니다.",
         "bullets": [
-          "getrapidraw.com이나 GitHub 릴리스 페이지에서만 받으십시오.",
-          "Windows에서는 \"추가 정보\"를 누른 뒤 \"실행\"을 선택합니다.",
-          "macOS에서는 개인정보 보호 및 보안의 \"그래도 열기\"를 사용합니다."
+          "getrapidraw.com이나 GitHub Releases에서만 받으세요.",
+          "Windows SmartScreen에서는 \"추가 정보\" 후 \"실행\"을 누릅니다.",
+          "macOS는 개인정보 보호 및 보안에서 \"그래도 열기\"를 선택합니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -2815,8 +3384,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "RapidRAW 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 AI 모델",
+        "anchor": "local-models"
+      },
+      {
         "label": "출처로 확인한 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -2867,7 +3456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "1.7.4는 2026년 12월 17일에 출시되었고, 기본 브랜치의 최근 커밋은 2026년 12월 24일입니다.",
+          "1.7.5는 2026년 12월 27일에 출시됐습니다.",
           "마스크, 태그, 노이즈 제거, 기본 제거는 로컬에서 실행되며 [개인정보처리방침](https://getrapidraw.com/privacy-policy)에 따르면 모델은 처음 쓸 때 Hugging Face에서 받습니다.",
           "선택형 Cloud 구독(월 $14)은 생성형 제거를 원격 서버에서 처리합니다.",
           "메모리 16 GB 이상과 전용 그래픽 카드를 권장합니다.",
@@ -2876,7 +3465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "2026년 12월 25일에 읽은 RapidRAW 웹사이트, 문서, 개인정보처리방침, 저장소를 근거로 합니다. PromptQuorum은 설치, 실행, 측정을 하지 않았습니다."
+            "text": "직접 사용해 보고 쓴 글이 아닙니다. RapidRAW 웹사이트, 문서, 개인정보 처리방침, 저장소를 바탕으로 합니다."
           }
         ]
       },
@@ -2885,13 +3474,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "RapidRAW 설치 전에 확인할 것",
         "content": "**설치 전에 서명 상태, 네트워크 사용, 메모리 용량을 확인하십시오.**",
         "items": [
-          "첫 화면에 없는 점: 데스크톱 빌드는 Windows 서명과 macOS 공증이 아직 없으며 [설치 안내](https://getrapidraw.com/docs/getting-started/installation)에 Windows와 macOS 경고 대처법이 있습니다.",
+          "데스크톱 빌드는 Windows 서명과 macOS 공증이 아직 없으며 [설치 안내](https://getrapidraw.com/docs/getting-started/installation)에 Windows와 macOS 경고 대처법이 있습니다.",
           "네트워크: 시작할 때 GitHub에서 새 버전을 확인하고(끌 수 있음), AI 모델은 처음 사용할 때 내려받습니다.",
           "주의: 2025년 12월에 올라와 아직 열려 있는 [사용자 보고](https://github.com/CyberTimon/RapidRAW/issues/521)는 RAM 8 GB 컴퓨터에서 매우 느리고 종료된다고 설명합니다.",
-          "테더링 촬영은 별도 빌드가 필요하며 macOS와 Linux용이고 Windows는 지원하지 않습니다.",
-          "이 페이지가 더하는 것: 서명, 네트워크, Cloud, 대안을 한곳에 정리했습니다."
-        ],
-        "note": "2026년 12월 25일 확인. 업데이트가 잦으니 릴리스 노트를 다시 보십시오."
+          "테더링 촬영은 별도 빌드가 필요하며 macOS와 Linux용이고 Windows는 지원하지 않습니다."
+        ]
       },
       "overview": {
         "id": "what-is-rapidraw",
@@ -2918,7 +3505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Mac",
-            "받는 방법": "[Apple Silicon 또는 Intel 디스크 이미지](https://getrapidraw.com/download), macOS 13 이상"
+            "받는 방법": "[Apple 실리콘 또는 Intel용 디스크 이미지](https://getrapidraw.com/download), Apple 실리콘은 macOS 14 이상, Intel은 13 이상"
           },
           {
             "항목": "Linux",
@@ -2943,18 +3530,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "편집기, 로컬 AI, 자체 호스팅은 무료입니다. 유료는 선택형 Cloud 구독(월 $14, 미국 달러 청구)뿐입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "RapidRAW 설치 방법",
+        "content": [
+          "**[설치 안내](https://getrapidraw.com/docs/getting-started/installation)를 따른 순서입니다.**"
+        ],
+        "numberedItems": [
+          "getrapidraw.com에서 운영체제에 맞는 설치 파일을 받습니다.",
+          "Windows는 \"추가 정보\" 후 \"실행\", macOS는 \"그래도 열기\".",
+          "Linux는 Flathub의 Flatpak 또는 deb, rpm, AppImage를 씁니다.",
+          "사진 폴더를 추가하고 RAW 파일을 엽니다.",
+          "AI 마스크를 한 번 실행해 모델을 받습니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**메모리:** 16GB 이상 권장.",
+          "**GPU:** 외장 GPU 권장. 내장도 동작하며 2015년 이전 GPU는 불안정할 수 있습니다.",
+          "**Windows:** 10 또는 11(x64, ARM64).",
+          "**macOS:** Apple 실리콘 14 이상, Intel 13 이상.",
+          "**Linux:** Ubuntu 22.04급과 Vulkan 드라이버."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 AI 모델",
+        "items": [
+          "**마스크:** README에 따르면 SAM, BiRefNet, Depth Anything V2.",
+          "**복원:** AI 노이즈 제거와 2배 초해상도 RapidRes.",
+          "**객체 제거:** 로컬 Object 모드는 2.7GB 모델을 받습니다.",
+          "**자체 서버:** 생성형 편집은 RapidRAW-AI-Connector로 로컬 ComfyUI에 보낼 수 있으며 GPU가 필요합니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인한 기능",
         "content": [
-          "**다음 항목은 README와 문서에 근거하며 직접 시험하지 않았습니다.**"
+          "**다음 항목은 README와 문서에서 가져왔습니다.**"
         ],
         "items": [
           "**AI 마스크.** 피사체, 하늘, 얼굴, 입력한 물체 이름으로 선택합니다. [마스크 안내](https://getrapidraw.com/docs/other-panels/masks)에 따르면 계산은 내 컴퓨터에서 합니다.",
           "**AI 노이즈 제거와 2배 확대.** RAW 파일을 로컬에서 처리합니다.",
-          "**객체 제거.** 작은 방해물은 내장 모델이, 선택형 대형 모델은 그림자까지 지웁니다.",
+          "**객체 제거.** [1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)는 Fast, Object(로컬, 2.7GB 모델), Generative(Cloud 또는 자체 AI Connector) 모드를 제공합니다.",
           "**라이브러리.** 앨범, 스마트 앨범, 키워드, 로컬 모델 자동 태그, 카탈로그 가져오기.",
           "**자동화.** 명령줄 내보내기 도구와 자체 ComfyUI 서버 연결로 생성형 편집을 할 수 있습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**인물:** AI 마스크로 얼굴이나 피부를 선택해 그 부분만 조정.",
+          "**야경:** RAW에 AI 노이즈 제거 적용.",
+          "**Lightroom에서 이전:** 카탈로그를 가져옵니다. 원본 카탈로그에는 쓰지 않습니다.",
+          "**일괄:** 명령줄 도구로 내보내기."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**이미지를 열면 종료.** README는 처리 백엔드를 Auto 대신 특정 항목으로 바꾸거나 RAW 디코딩을 CPU로 두라고 안내합니다.",
+          "**Linux Wayland에서 빈 창.** Linux Compatibility Mode를 켭니다.",
+          "**업데이트 후 색감 변화.** 1.7.5에서는 편집하지 않은 RAW에 Match Camera가 기본으로 켜집니다.",
+          "**Windows 테더링.** macOS와 Linux에서만 됩니다."
         ]
       },
       "privacy": {
@@ -2963,12 +3605,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**개인정보처리방침(2026년 9월 20일 시행)에 따르면 데스크톱 앱은 개발자에게 사진, 편집 내용, 사용 통계를 보내지 않습니다.** 업데이트 확인과 프리셋에는 GitHub, 모델 다운로드에는 Hugging Face에 접속합니다.",
           "RapidRAW Cloud를 쓰면 마스크 영역 주변의 잘라낸 이미지와 마스크가 업로드되어 외부 AI 업체가 처리합니다. 방침은 RAW 전체 파일은 보내지 않는다고 밝힙니다. AI 없음 설정으로 AI 도구를 끌 수 있습니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "개발자의 설명입니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
-          }
         ]
       },
       "whoShouldUse": {
@@ -2986,8 +3622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**서명 없음.** 일부 업무용 컴퓨터는 서명 없는 설치 프로그램을 완전히 차단합니다.",
           "**메모리와 GPU.** 문서는 16 GB 이상을 권장하며 아주 오래된 그래픽 카드는 버거울 수 있습니다.",
-          "**플랫폼 차이.** Android는 동영상 편집과 Cloud 로그인이 없고 Windows는 테더링이 안 됩니다.",
-          "**속도와 품질.** 프로젝트가 말하는 성능과 AI 결과는 측정하지 않았습니다."
+          "**플랫폼 차이.** Android는 동영상 편집과 Cloud 로그인이 없고 Windows는 테더링이 안 됩니다."
         ]
       },
       "vsAlternatives": {
@@ -3025,8 +3660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격 / 라이선스": "무료 / AGPL-3.0",
             "핵심 차이": "확대 전용"
           }
-        ],
-        "note": "최신 조건은 각 페이지에서 비교하십시오. 나란히 시험한 적은 없습니다."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -3047,6 +3681,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "어떤 카메라를 지원합니까?",
             "a": "RAW 해석은 dnglab 라이브러리를 사용하며 [공식 사이트](https://getrapidraw.com)의 카메라 목록에서 확인하십시오."
+          },
+          {
+            "q": "RapidRAW를 MCP 등으로 자동화할 수 있나요?",
+            "a": "[README](https://github.com/CyberTimon/RapidRAW)는 화면 없는 명령줄 일괄 내보내기를 설명하며 MCP 서버는 나열하지 않습니다."
           }
         ]
       },
@@ -3065,7 +3703,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[RapidRAW 1.7.4](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4) — 릴리스 노트와 파일",
           "[Privacy policy](https://getrapidraw.com/privacy-policy) — 2026년 9월 20일 시행",
           "[Terms of service](https://getrapidraw.com/terms-of-service) — 2026년 10월 6일 시행",
-          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — 8 GB 컴퓨터에 관한 사용자 보고"
+          "[Issue #521](https://github.com/CyberTimon/RapidRAW/issues/521) — 8 GB 컴퓨터에 관한 사용자 보고",
+          "[Release 1.7.5](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5)",
+          "[Installation guide](https://getrapidraw.com/docs/getting-started/installation)"
         ]
       },
       "relatedReading": {
@@ -3079,5 +3719,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

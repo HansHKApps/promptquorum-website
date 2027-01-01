@@ -9,7 +9,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "SUB/WAVE Review: Self-Hosted Radio Station With an AI DJ",
     "intro": "SUB/WAVE is open-source software for a personal internet radio station: one shared stream built from your own music library, with an AI DJ that picks the next track and talks between songs. You choose the language model and the voice, local or cloud. This review covers setup, the local route, privacy, the music-licensing duty and what to compare.",
     "metaDescription": "SUB/WAVE is an MIT-licensed personal radio station: your music library, one shared stream and an AI DJ with a language model and voice you choose.",
-    "twitterDescription": "SUB/WAVE review: self-hosted personal radio with an AI DJ, local or cloud models and voices, and apps for desktop and phones. Sources checked, not hands-on tested.",
+    "twitterDescription": "SUB/WAVE review: self-hosted personal radio with an AI DJ, local or cloud models and voices, and apps for desktop and phones.",
     "audience": "Self-hosters with a music library on Navidrome, Jellyfin or Plex who want a shared radio-style stream with an AI DJ, and who can run Docker or use the desktop app.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -40,14 +40,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE is self-hosted software that turns your own music library into one shared internet radio stream with an AI DJ.** The DJ picks tracks, writes short intros and speaks them with a voice you choose; the language model can be local through Ollama or a cloud provider. This review is based on the website, README and apps, not on hands-on testing.",
+    "leadAnswerBlock": "**SUB/WAVE turns your own music library into one shared internet radio stream with an AI DJ that can run on local models.** The DJ picks tracks, writes short intros and speaks them with a voice you choose; the language model can run through Ollama on your own hardware or at a cloud provider.",
     "quickAnswerTop": {
       "en": {
         "question": "Can SUB/WAVE run its AI DJ locally?",
         "answer": "Yes, according to the project: the language model can be Ollama or any OpenAI-compatible server, and the Piper and Kokoro speech engines run inside the station. Cloud models and voices are optional choices.",
         "bullets": [
           "MIT licence; the station software is free, the desktop Studio is free for 7 days and then takes a one-time licence, and paid DJ Brain and Hosted plans are optional.",
-          "Server v1.39.0 and desktop app v0.17.1 were both released on 22 December 2026; iPhone and Android listener apps are in the stores.",
+          "Server v1.41.0 and desktop app v0.20.0 were both released on 29 December 2026; iPhone and Android listener apps are in the stores.",
           "The software grants no music rights; streaming beyond private use is the operator’s licensing duty, per the README."
         ],
         "updatedDate": "2026-12-23"
@@ -71,8 +71,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "How to Set Up SUB/WAVE",
+        "anchor": "setup"
+      },
+      {
         "label": "Models, Voices and Hardware",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -120,6 +136,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The language model (Ollama, Anthropic, OpenAI, Google, DeepSeek, OpenRouter or an OpenAI-compatible server) and the voice (Piper, Kokoro, Chatterbox, PocketTTS, OpenAI, ElevenLabs) can be switched in the admin console.",
           "Players for macOS, Windows, Linux, iPhone, Android and the browser, plus an MCP server that other agents can call.",
           "The software grants no music rights; public streaming needs licences that the operator must clear."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review rests on the project’s website, documentation and repository."
+          }
         ]
       },
       "getIt": {
@@ -174,7 +196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Terms of use](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "The download page says the desktop app can install a whole station on the computer: on a Mac it brings what it needs, on Linux it uses Docker. The Studio is free for 7 days, then takes a one-time licence. Checked on 23 December 2026."
+        "note": "The download page says the desktop app can install a whole station on the computer: on a Mac it brings what it needs, on Linux it uses Docker. The Studio is free for 7 days, then takes a one-time licence. Checked on 1 January 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -186,11 +208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "SUB/WAVE": "1.39.0 (station software), released 22 December 2026"
+            "SUB/WAVE": "1.41.0 (station software), released 29 December 2026"
           },
           {
             "Attribute": "Last updated",
-            "SUB/WAVE": "22 December 2026 (release and last commit)"
+            "SUB/WAVE": "29 December 2026 (latest release)"
           },
           {
             "Attribute": "License",
@@ -225,6 +247,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVE turns your music library into a radio station with an AI DJ.** A station is one Icecast stream: the DJ persona picks the next track, writes a short intro and says it over the fade, and listeners can ask for music in plain language.",
           "Up to 24 personas can share a roster, a weekly schedule gives each slot its own persona and mood, and skills add segments such as weather and news that you can rewrite in the admin console. Playlists can be described in plain language and topped up as new music arrives.",
           "Around the station sit eight player skins, a Library Observatory map of analysed tracks, a private station mode with a password, multi-station profiles, scrobbling to Last.fm and ListenBrainz, Home Assistant recipes and an MCP server."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up SUB/WAVE",
+        "content": [
+          "**These steps follow the [README](https://github.com/perminder-klair/subwave) for a Linux host.**"
+        ],
+        "numberedItems": [
+          "Prepare a Linux host with Docker Compose and a music library; the README recommends Navidrome 0.62 or newer.",
+          "Run `curl -fsSL https://cli.getsubwave.com | sh`, then `subwave setup`.",
+          "Alternatively use `docker-compose.yml` with an `.env` file that sets `ADMIN_USER`, `ADMIN_PASS` and `SITE_URL`, then run `docker compose up -d`.",
+          "Open `/onboarding` and choose the music source, language model and voice.",
+          "Optional: add voice cloning and PocketTTS with `docker compose --profile tts-heavy up -d`."
         ]
       },
       "details": {
@@ -272,11 +308,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Host:** one Linux machine with Docker Compose, or the desktop app on a Mac or Linux computer.",
+          "**GPU:** optional; an NVIDIA GPU can be used through CUDA.",
+          "**Downloads:** the README gives about 1.1 GB for the analyzer image and 1.9 GB for the heavy image, plus about 5 to 6 GB of PyTorch for the heavy speech sidecar.",
+          "**Memory:** no fixed minimum is stated."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Ask in plain language:** listeners request music and the DJ picks from your library.",
+          "**Plan a week:** give each time slot its own persona and mood.",
+          "**Add segments:** weather and news skills can be rewritten in the admin console.",
+          "**Keep it private:** private station mode puts the player behind a password."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Changing the admin login without recreating the container.** The [update notes](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) say the values come from the root `.env` file.",
+          "**Repeated wrong passwords.** The same notes say ten failed attempts lock the login for 15 minutes.",
+          "**Silent stream while containers look healthy.** The notes point to Liquidsoap: check the broadcast logs and `state/logs/radio.log`, then restart the broadcast service.",
+          "**Rolling back without a backup.** The library database only migrates forward, so back it up before upgrading."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to its privacy policy, the SUB/WAVE apps have no account, analytics, ads or third-party trackers, and the station server is run by whoever operates the station.** PromptQuorum did not inspect the traffic."
+          "**According to its privacy policy, the SUB/WAVE apps have no account, analytics, ads or third-party trackers, and the station server is run by whoever operates the station.**"
         ],
         "items": [
           "The policy, updated on 30 October 2026, says the station list stays on your device and a playback log of the last 300 lines stays in memory and leaves the phone only if you share it. It names no operating company, address or governing country.",
@@ -343,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is it maintained?",
-            "a": "By the dates, yes: station software v1.39.0 and the desktop app v0.17.1 were both released on 22 December 2026, and the iPhone and Android apps were updated in the same week. The repository was created in May 2026."
+            "a": "By the dates, yes: station software v1.41.0 and the desktop app v0.20.0 were both released on 29 December 2026, and listener apps for iPhone and Android are in the stores. The repository was created in May 2026."
           }
         ]
       },
@@ -365,7 +431,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Setup walkthrough](https://www.getsubwave.com/setup) — installation and onboarding.",
           "[Privacy policy](https://www.getsubwave.com/privacy) — what the apps collect.",
           "[Terms of use](https://www.getsubwave.com/terms) — operator responsibility for music.",
-          "[Release v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — version and release date."
+          "[Release v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — current version and release date.",
+          "[Update and troubleshooting notes](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — upgrade and repair steps."
         ]
       },
       "relatedReading": {
@@ -377,9 +444,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://www.getsubwave.com/",
+    "nugget": {
+      "angle": "AI DJ with a local model option",
+      "fact": "The AI DJ can use a local language model through Ollama or an OpenAI-compatible server, and the Piper and Kokoro speech engines run inside the station.",
+      "sourceUrl": "https://github.com/perminder-klair/subwave",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -387,11 +461,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/subwave-review-hero-de.webp",
-    "title": "SUB/WAVE Test: Persönliches Radio mit KI-DJ",
-    "seoTitle": "SUB/WAVE Test: Selbst gehostetes Radio mit KI-DJ",
-    "intro": "SUB/WAVE ist quelloffene Software für einen persönlichen Internetradiosender: ein gemeinsamer Stream aus Ihrer eigenen Musikbibliothek, mit einem KI-DJ, der den nächsten Titel wählt und zwischen den Liedern spricht. Sprachmodell und Stimme wählen Sie selbst, lokal oder in der Cloud. Dieser Test behandelt Einrichtung, den lokalen Weg, Datenschutz, die Pflicht zur Musiklizenzierung und Alternativen.",
+    "title": "SUB/WAVE Review: Persönliches Radio mit KI-DJ",
+    "seoTitle": "SUB/WAVE Review: Selbst gehostetes Radio mit KI-DJ",
+    "intro": "SUB/WAVE ist quelloffene Software für einen persönlichen Internetradiosender: ein gemeinsamer Stream aus Ihrer eigenen Musikbibliothek, mit einem KI-DJ, der den nächsten Titel wählt und zwischen den Liedern spricht. Sprachmodell und Stimme wählen Sie selbst, lokal oder in der Cloud. Diese Rezension behandelt Einrichtung, den lokalen Weg, Datenschutz, die Pflicht zur Musiklizenzierung und Alternativen.",
     "metaDescription": "SUB/WAVE ist ein persönlicher Radiosender unter MIT-Lizenz: Ihre Musikbibliothek, ein gemeinsamer Stream und ein KI-DJ mit wählbarem Modell und Stimme.",
-    "twitterDescription": "SUB/WAVE im Test: selbst gehostetes persönliches Radio mit KI-DJ, lokalen oder Cloud-Modellen und -Stimmen sowie Apps. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "SUB/WAVE: selbst gehostetes persönliches Radio mit KI-DJ, lokalen oder Cloud-Modellen und -Stimmen sowie Apps für Desktop und Smartphone.",
     "audience": "Selbsthoster mit einer Musikbibliothek in Navidrome, Jellyfin oder Plex, die einen gemeinsamen Radio-Stream mit KI-DJ wollen und Docker betreiben oder die Desktop-App nutzen können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -410,14 +484,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE ist selbst gehostete Software, die Ihre eigene Musikbibliothek in einen gemeinsamen Internetradio-Stream mit KI-DJ verwandelt.** Der DJ wählt Titel, schreibt kurze Anmoderationen und spricht sie mit einer Stimme Ihrer Wahl; das Sprachmodell kann lokal über Ollama oder ein Cloud-Anbieter sein. Dieser Test stützt sich auf Website, README und Apps, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**SUB/WAVE verwandelt Ihre eigene Musikbibliothek in einen gemeinsamen Internetradio-Stream mit KI-DJ, der mit lokalen Modellen laufen kann.** Der DJ wählt Titel, schreibt kurze Anmoderationen und spricht sie mit einer Stimme Ihrer Wahl; das Sprachmodell läuft über Ollama auf eigener Hardware oder bei einem Cloud-Anbieter.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann SUB/WAVE den KI-DJ lokal betreiben?",
         "answer": "Ja, laut Projekt: Das Sprachmodell kann Ollama oder ein beliebiger OpenAI-kompatibler Server sein, und die Sprach-Engines Piper und Kokoro laufen im Sender selbst. Cloud-Modelle und -Stimmen sind optionale Alternativen.",
         "bullets": [
           "MIT-Lizenz; die Sender-Software ist kostenlos, das Desktop-Studio ist 7 Tage kostenlos und braucht danach eine Einmallizenz, und kostenpflichtige DJ-Brain- und Hosted-Tarife sind optional.",
-          "Server v1.39.0 und Desktop-App v0.17.1 erschienen beide am 22. Dezember 2026; Hörer-Apps für iPhone und Android sind in den Stores.",
+          "Server v1.41.0 und Desktop-App v0.20.0 erschienen beide am 29. Dezember 2026; Hörer-Apps für iPhone und Android sind in den Stores.",
           "Die Software gewährt keine Musikrechte; Streaming über den privaten Gebrauch hinaus ist laut README Lizenzpflicht des Betreibers."
         ],
         "updatedDate": "2026-12-23"
@@ -441,8 +515,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "SUB/WAVE einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelle, Stimmen und Hardware",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -490,6 +580,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sprachmodell (Ollama, Anthropic, OpenAI, Google, DeepSeek, OpenRouter oder ein OpenAI-kompatibler Server) und Stimme (Piper, Kokoro, Chatterbox, PocketTTS, OpenAI, ElevenLabs) lassen sich in der Admin-Konsole wechseln.",
           "Player für macOS, Windows, Linux, iPhone, Android und den Browser sowie ein MCP-Server, den andere Agenten aufrufen können.",
           "Die Software gewährt keine Musikrechte; öffentliches Streaming braucht Lizenzen, die der Betreiber einholen muss."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst getestet: Diese Rezension beruht auf Website, Dokumentation und Repository des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -544,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Nutzungsbedingungen](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "Laut Download-Seite kann die Desktop-App einen ganzen Sender auf dem Rechner einrichten: Auf dem Mac bringt sie mit, was sie braucht, unter Linux nutzt sie Docker. Das Studio ist 7 Tage kostenlos und braucht danach eine Einmallizenz. Geprüft am 23. Dezember 2026."
+        "note": "Laut Download-Seite kann die Desktop-App einen ganzen Sender auf dem Rechner einrichten: Auf dem Mac bringt sie mit, was sie braucht, unter Linux nutzt sie Docker. Das Studio ist 7 Tage kostenlos und braucht danach eine Einmallizenz. Geprüft am 1. Januar 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -556,11 +652,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "SUB/WAVE": "1.39.0 (Sender-Software), veröffentlicht am 22. Dezember 2026"
+            "SUB/WAVE": "1.41.0 (Sender-Software), veröffentlicht am 29. Dezember 2026"
           },
           {
             "Merkmal": "Letztes Update",
-            "SUB/WAVE": "22. Dezember 2026 (Release und letzter Commit)"
+            "SUB/WAVE": "29. Dezember 2026 (letztes Release)"
           },
           {
             "Merkmal": "Lizenz",
@@ -595,6 +691,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVE macht aus Ihrer Musikbibliothek einen Radiosender mit KI-DJ.** Ein Sender ist ein Icecast-Stream: Die DJ-Persona wählt den nächsten Titel, schreibt eine kurze Anmoderation und spricht sie über die Blende, und Hörer können Musik in normaler Sprache wünschen.",
           "Bis zu 24 Personas teilen sich eine Besetzung, ein Wochenplan gibt jedem Slot eigene Persona und Stimmung, und Skills ergänzen Beiträge wie Wetter und Nachrichten, die Sie in der Admin-Konsole umschreiben können. Playlists lassen sich in normaler Sprache beschreiben und mit neuer Musik auffüllen.",
           "Dazu kommen acht Player-Skins, eine Library-Observatory-Karte der analysierten Titel, ein privater Sendermodus mit Passwort, Mehrsender-Profile, Scrobbling zu Last.fm und ListenBrainz, Home-Assistant-Rezepte und ein MCP-Server."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "SUB/WAVE einrichten",
+        "content": [
+          "**Die Schritte folgen der [README](https://github.com/perminder-klair/subwave) für einen Linux-Rechner.**"
+        ],
+        "numberedItems": [
+          "Linux-Rechner mit Docker Compose und Musikbibliothek vorbereiten; die README empfiehlt Navidrome 0.62 oder neuer.",
+          "`curl -fsSL https://cli.getsubwave.com | sh` ausführen, danach `subwave setup`.",
+          "Alternativ `docker-compose.yml` mit einer `.env`-Datei nutzen, die `ADMIN_USER`, `ADMIN_PASS` und `SITE_URL` setzt, dann `docker compose up -d` ausführen.",
+          "`/onboarding` öffnen und Musikquelle, Sprachmodell und Stimme wählen.",
+          "Optional: Stimmklonen und PocketTTS mit `docker compose --profile tts-heavy up -d` ergänzen."
         ]
       },
       "details": {
@@ -642,11 +752,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Rechner:** eine Linux-Maschine mit Docker Compose oder die Desktop-App auf Mac oder Linux.",
+          "**GPU:** optional; eine NVIDIA-GPU lässt sich über CUDA nutzen.",
+          "**Downloads:** Laut README rund 1,1 GB für das Analyzer-Image und 1,9 GB für das Heavy-Image, dazu etwa 5 bis 6 GB PyTorch für den Heavy-Sprachdienst.",
+          "**Arbeitsspeicher:** Ein festes Minimum ist nicht genannt."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**In normaler Sprache wünschen:** Hörer fragen nach Musik, der DJ wählt aus Ihrer Bibliothek.",
+          "**Die Woche planen:** jedem Zeitfenster eine eigene Persona und Stimmung geben.",
+          "**Beiträge ergänzen:** Wetter- und Nachrichten-Skills lassen sich in der Admin-Konsole umschreiben.",
+          "**Privat halten:** Der private Sendermodus schützt den Player mit Passwort."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Admin-Zugang ändern, ohne den Container neu zu erstellen.** Laut den [Update-Hinweisen](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) stammen die Werte aus der `.env`-Datei im Hauptordner.",
+          "**Mehrfach falsches Passwort.** Laut denselben Hinweisen sperren zehn Fehlversuche die Anmeldung für 15 Minuten.",
+          "**Stiller Stream bei scheinbar gesunden Containern.** Die Hinweise verweisen auf Liquidsoap: Broadcast-Logs und `state/logs/radio.log` prüfen, dann den Broadcast-Dienst neu starten.",
+          "**Zurückrollen ohne Backup.** Die Bibliotheksdatenbank migriert nur vorwärts; vor dem Upgrade sichern."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Datenschutzerklärung haben die SUB/WAVE-Apps kein Konto, keine Analyse, keine Werbung und keine Tracker von Dritten, und der Sender-Server wird von demjenigen betrieben, der den Sender betreibt.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Datenschutzerklärung haben die SUB/WAVE-Apps kein Konto, keine Analyse, keine Werbung und keine Tracker von Dritten, und der Sender-Server wird von demjenigen betrieben, der den Sender betreibt.**"
         ],
         "items": [
           "Die am 30. Oktober 2026 aktualisierte Erklärung sagt, dass die Senderliste auf Ihrem Gerät bleibt und ein Wiedergabeprotokoll der letzten 300 Zeilen nur im Speicher liegt und das Handy nur verlässt, wenn Sie es teilen. Sie nennt keine Betreiberfirma, Adresse oder Rechtsordnung.",
@@ -713,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wird es gepflegt?",
-            "a": "Nach den Daten ja: Sender-Software v1.39.0 und Desktop-App v0.17.1 erschienen beide am 22. Dezember 2026, und die Apps für iPhone und Android wurden in derselben Woche aktualisiert. Das Repository wurde im Mai 2026 angelegt."
+            "a": "Nach den Daten ja: Sender-Software v1.41.0 und Desktop-App v0.20.0 erschienen beide am 29. Dezember 2026, und Hörer-Apps für iPhone und Android sind in den Stores. Das Repository wurde im Mai 2026 angelegt."
           }
         ]
       },
@@ -735,21 +875,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Einrichtungsanleitung](https://www.getsubwave.com/setup) — Installation und Onboarding.",
           "[Datenschutzerklärung](https://www.getsubwave.com/privacy) — was die Apps erfassen.",
           "[Nutzungsbedingungen](https://www.getsubwave.com/terms) — Verantwortung des Betreibers für die Musik.",
-          "[Release v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — Version und Veröffentlichungsdatum."
+          "[Release v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — aktuelle Version und Veröffentlichungsdatum.",
+          "[Hinweise zu Updates und Fehlersuche](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — Schritte für Upgrade und Reparatur."
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Murmur Test](/de/power-local-llm/murmur-review) — KI-Musik auf dem Gerät für das iPhone.",
-          "[YoVoice Test](/de/power-local-llm/yovoice-review) — Desktop-Studio für Sprache und Songs.",
+          "[Murmur Review](/de/power-local-llm/murmur-review) — KI-Musik auf dem Gerät für das iPhone.",
+          "[YoVoice Review](/de/power-local-llm/yovoice-review) — Desktop-Studio für Sprache und Songs.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Tools für lokale KI."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -761,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "SUB/WAVE: radio autoalojada con DJ de IA, análisis",
     "intro": "SUB/WAVE es un software de código abierto para una emisora de radio por internet personal: una emisión compartida a partir de tu propia biblioteca musical, con un DJ de IA que elige la siguiente canción y habla entre temas. Tú eliges el modelo de lenguaje y la voz, locales o en la nube. Este análisis cubre la instalación, la vía local, la privacidad, la obligación de licencias musicales y alternativas.",
     "metaDescription": "SUB/WAVE es una emisora personal con licencia MIT: tu biblioteca musical, una emisión compartida y un DJ de IA con el modelo y la voz que elijas.",
-    "twitterDescription": "Análisis de SUB/WAVE: radio personal autoalojada con DJ de IA, modelos y voces locales o en la nube, y apps. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "SUB/WAVE: radio personal autoalojada con DJ de IA, modelos y voces locales o en la nube, y apps para escritorio y móvil.",
     "audience": "Autoalojadores con una biblioteca musical en Navidrome, Jellyfin o Plex que quieren una emisión compartida estilo radio con DJ de IA y pueden ejecutar Docker o usar la app de escritorio.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -780,14 +921,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE es un software autoalojado que convierte tu propia biblioteca musical en una emisión de radio por internet compartida con un DJ de IA.** El DJ elige canciones, escribe presentaciones breves y las dice con la voz que elijas; el modelo de lenguaje puede ser local mediante Ollama o de un proveedor en la nube. Este análisis se basa en el sitio web, el README y las apps, no en pruebas propias.",
+    "leadAnswerBlock": "**SUB/WAVE convierte tu biblioteca musical en una emisión de radio por internet compartida con un DJ de IA que puede funcionar con modelos locales.** El DJ elige canciones, escribe presentaciones breves y las dice con la voz que elijas; el modelo de lenguaje funciona con Ollama en tu equipo o en un proveedor en la nube.",
     "quickAnswerTop": {
       "es": {
         "question": "¿SUB/WAVE puede ejecutar su DJ de IA en local?",
         "answer": "Sí, según el proyecto: el modelo de lenguaje puede ser Ollama o cualquier servidor compatible con OpenAI, y los motores de voz Piper y Kokoro funcionan dentro de la emisora. Los modelos y voces en la nube son opciones.",
         "bullets": [
           "Licencia MIT; el software de la emisora es gratuito, el Studio de escritorio es gratis 7 días y luego pide una licencia única, y los planes de pago DJ Brain y Hosted son opcionales.",
-          "El servidor v1.39.0 y la app de escritorio v0.17.1 se publicaron el 22 de diciembre de 2026; hay apps de oyente para iPhone y Android en las tiendas.",
+          "El servidor v1.41.0 y la app de escritorio v0.20.0 se publicaron el 29 de diciembre de 2026; hay apps de oyente para iPhone y Android en las tiendas.",
           "El software no concede derechos sobre la música; emitir más allá del uso privado es una obligación de licencias del operador, según el README."
         ],
         "updatedDate": "2026-12-23"
@@ -811,8 +952,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "Cómo instalar SUB/WAVE",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos, voces y hardware",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -860,6 +1017,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El modelo de lenguaje (Ollama, Anthropic, OpenAI, Google, DeepSeek, OpenRouter o un servidor compatible con OpenAI) y la voz (Piper, Kokoro, Chatterbox, PocketTTS, OpenAI, ElevenLabs) se cambian desde la consola de administración.",
           "Reproductores para macOS, Windows, Linux, iPhone, Android y el navegador, además de un servidor MCP al que pueden llamar otros agentes.",
           "El software no concede derechos sobre la música; emitir en público exige licencias que debe gestionar el operador."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "No probado de forma práctica: esta reseña se basa en el sitio web, la documentación y el repositorio del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -914,7 +1077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Términos de uso](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "Según la página de descargas, la app de escritorio puede instalar una emisora completa en el ordenador: en Mac trae lo que necesita, en Linux usa Docker. El Studio es gratis 7 días y luego pide una licencia única. Comprobado el 23 de diciembre de 2026."
+        "note": "Según la página de descargas, la app de escritorio puede instalar una emisora completa en el ordenador: en Mac trae lo que necesita, en Linux usa Docker. El Studio es gratis 7 días y luego pide una licencia única. Comprobado el 1 de enero de 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -926,11 +1089,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "SUB/WAVE": "1.39.0 (software de la emisora), publicada el 22 de diciembre de 2026"
+            "SUB/WAVE": "1.41.0 (software de la emisora), publicada el 29 de diciembre de 2026"
           },
           {
             "Atributo": "Última actualización",
-            "SUB/WAVE": "22 de diciembre de 2026 (versión y último commit)"
+            "SUB/WAVE": "29 de diciembre de 2026 (última versión)"
           },
           {
             "Atributo": "Licencia",
@@ -965,6 +1128,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVE convierte tu biblioteca musical en una emisora de radio con un DJ de IA.** Una emisora es una emisión Icecast: la persona DJ elige la siguiente canción, escribe una presentación breve y la dice sobre el fundido, y los oyentes pueden pedir música en lenguaje natural.",
           "Hasta 24 personas comparten un reparto, una parrilla semanal da a cada franja su persona y su ambiente, y las skills añaden secciones como el tiempo y las noticias, que puedes reescribir en la consola de administración. Las listas se pueden describir en lenguaje natural y rellenarse con la música nueva.",
           "Alrededor de la emisora hay ocho skins de reproductor, un mapa Library Observatory de las canciones analizadas, un modo de emisora privada con contraseña, perfiles de varias emisoras, scrobbling a Last.fm y ListenBrainz, recetas de Home Assistant y un servidor MCP."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar SUB/WAVE",
+        "content": [
+          "**Los pasos siguen el [README](https://github.com/perminder-klair/subwave) para un equipo Linux.**"
+        ],
+        "numberedItems": [
+          "Prepara un equipo Linux con Docker Compose y una biblioteca musical; el README recomienda Navidrome 0.62 o posterior.",
+          "Ejecuta `curl -fsSL https://cli.getsubwave.com | sh` y después `subwave setup`.",
+          "Como alternativa, usa `docker-compose.yml` con un archivo `.env` que defina `ADMIN_USER`, `ADMIN_PASS` y `SITE_URL`, y ejecuta `docker compose up -d`.",
+          "Abre `/onboarding` y elige la fuente de música, el modelo de lenguaje y la voz.",
+          "Opcional: añade clonación de voz y PocketTTS con `docker compose --profile tts-heavy up -d`."
         ]
       },
       "details": {
@@ -1012,11 +1189,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Equipo:** una máquina Linux con Docker Compose, o la app de escritorio en Mac o Linux.",
+          "**GPU:** opcional; se puede usar una NVIDIA mediante CUDA.",
+          "**Descargas:** el README indica unos 1,1 GB para la imagen de análisis y 1,9 GB para la imagen pesada, más unos 5 a 6 GB de PyTorch para el servicio de voz pesado.",
+          "**Memoria:** no se indica un mínimo."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Pide con lenguaje normal:** los oyentes piden música y el DJ elige en tu biblioteca.",
+          "**Planifica la semana:** da a cada franja su personaje y su ambiente.",
+          "**Añade secciones:** las habilidades de tiempo y noticias se pueden reescribir en la consola.",
+          "**Mantenlo privado:** el modo privado protege el reproductor con contraseña."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Cambiar el acceso de administrador sin recrear el contenedor.** Según las [notas de actualización](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md), los valores salen del archivo `.env` de la raíz.",
+          "**Contraseñas erróneas repetidas.** Según las mismas notas, diez fallos bloquean el acceso 15 minutos.",
+          "**Emisión muda con contenedores aparentemente sanos.** Las notas apuntan a Liquidsoap: revisa los registros de emisión y `state/logs/radio.log`, y reinicia el servicio.",
+          "**Volver atrás sin copia.** La base de datos de la biblioteca solo migra hacia delante; haz copia antes de actualizar."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según su política de privacidad, las apps de SUB/WAVE no tienen cuenta, analítica, publicidad ni rastreadores de terceros, y el servidor de la emisora lo gestiona quien opera la emisora.** PromptQuorum no inspeccionó el tráfico."
+          "**Según su política de privacidad, las apps de SUB/WAVE no tienen cuenta, analítica, publicidad ni rastreadores de terceros, y el servidor de la emisora lo gestiona quien opera la emisora.**"
         ],
         "items": [
           "La política, actualizada el 30 de octubre de 2026, dice que la lista de emisoras se queda en tu dispositivo y que un registro de reproducción de las últimas 300 líneas está solo en memoria y sale del teléfono únicamente si lo compartes. No nombra empresa operadora, dirección ni país de la ley aplicable.",
@@ -1083,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Se mantiene?",
-            "a": "Por las fechas, sí: el software de la emisora v1.39.0 y la app de escritorio v0.17.1 se publicaron el 22 de diciembre de 2026, y las apps de iPhone y Android se actualizaron esa misma semana. El repositorio se creó en mayo de 2026."
+            "a": "Por las fechas, sí: el software de la emisora v1.41.0 y la app de escritorio v0.20.0 se publicaron el 29 de diciembre de 2026, y hay apps de oyente para iPhone y Android en las tiendas. El repositorio se creó en mayo de 2026."
           }
         ]
       },
@@ -1105,7 +1312,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guía de puesta en marcha](https://www.getsubwave.com/setup) — instalación y configuración inicial.",
           "[Política de privacidad](https://www.getsubwave.com/privacy) — qué recogen las apps.",
           "[Términos de uso](https://www.getsubwave.com/terms) — responsabilidad del operador sobre la música.",
-          "[Versión v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — versión y fecha de publicación."
+          "[Versión v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — versión actual y fecha de publicación.",
+          "[Notas de actualización y solución de problemas](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — pasos para actualizar y reparar."
         ]
       },
       "relatedReading": {
@@ -1119,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1127,11 +1335,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/subwave-review-hero-fr.webp",
-    "title": "Test de SUB/WAVE : radio perso avec DJ IA",
-    "seoTitle": "Test de SUB/WAVE : radio auto-hébergée avec DJ IA",
-    "intro": "SUB/WAVE est un logiciel open source pour une station de radio internet personnelle : un flux partagé construit à partir de votre propre bibliothèque musicale, avec un DJ IA qui choisit le prochain morceau et parle entre les titres. Vous choisissez le modèle de langage et la voix, en local ou dans le cloud. Ce test couvre l’installation, la voie locale, la confidentialité, l’obligation de licences musicales et les alternatives.",
+    "title": "SUB/WAVE Review : radio perso avec DJ IA",
+    "seoTitle": "SUB/WAVE Review : radio auto-hébergée avec DJ IA",
+    "intro": "SUB/WAVE est un logiciel open source pour une station de radio internet personnelle : un flux partagé construit à partir de votre propre bibliothèque musicale, avec un DJ IA qui choisit le prochain morceau et parle entre les titres. Vous choisissez le modèle de langage et la voix, en local ou dans le cloud. Cet article couvre l’installation, la voie locale, la confidentialité, l’obligation de licences musicales et les alternatives.",
     "metaDescription": "SUB/WAVE est une station personnelle sous licence MIT : votre bibliothèque musicale, un flux partagé et un DJ IA avec le modèle et la voix de votre choix.",
-    "twitterDescription": "Test de SUB/WAVE : radio personnelle auto-hébergée avec DJ IA, modèles et voix locaux ou cloud, et applications. Sources vérifiées, pas de test pratique.",
+    "twitterDescription": "SUB/WAVE : radio personnelle auto-hébergée avec DJ IA, modèles et voix locaux ou cloud, et applications pour ordinateur et téléphone.",
     "audience": "Auto-hébergeurs avec une bibliothèque musicale dans Navidrome, Jellyfin ou Plex qui veulent un flux partagé façon radio avec DJ IA et peuvent faire tourner Docker ou utiliser l’application de bureau.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1150,14 +1358,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE est un logiciel auto-hébergé qui transforme votre propre bibliothèque musicale en un flux de radio internet partagé avec un DJ IA.** Le DJ choisit les titres, écrit de courtes présentations et les dit avec la voix de votre choix ; le modèle de langage peut être local via Ollama ou venir d’un fournisseur cloud. Ce test repose sur le site, le README et les applications, non sur un test pratique.",
+    "leadAnswerBlock": "**SUB/WAVE transforme votre bibliothèque musicale en un flux de radio internet partagé avec un DJ IA qui peut tourner sur des modèles locaux.** Le DJ choisit les titres, écrit de courtes présentations et les dit avec la voix de votre choix ; le modèle de langage tourne via Ollama sur votre matériel ou chez un fournisseur cloud.",
     "quickAnswerTop": {
       "fr": {
         "question": "SUB/WAVE peut-il faire tourner son DJ IA en local ?",
         "answer": "Oui, selon le projet : le modèle de langage peut être Ollama ou n’importe quel serveur compatible OpenAI, et les moteurs vocaux Piper et Kokoro tournent dans la station. Les modèles et voix cloud sont facultatifs.",
         "bullets": [
           "Licence MIT ; le logiciel de la station est gratuit, le Studio de bureau est gratuit 7 jours puis demande une licence unique, et les offres payantes DJ Brain et Hosted sont facultatives.",
-          "Le serveur v1.39.0 et l’application de bureau v0.17.1 sont sortis le 22 décembre 2026 ; des applications d’auditeur pour iPhone et Android sont dans les boutiques.",
+          "Le serveur v1.41.0 et l’application de bureau v0.20.0 sont sortis le 29 décembre 2026 ; des applications d’auditeur pour iPhone et Android sont dans les boutiques.",
           "Le logiciel n’accorde aucun droit sur la musique ; diffuser au-delà d’un usage privé relève de l’obligation de licences de l’exploitant, selon le README."
         ],
         "updatedDate": "2026-12-23"
@@ -1181,8 +1389,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "Comment installer SUB/WAVE",
+        "anchor": "setup"
+      },
+      {
         "label": "Modèles, voix et matériel",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1230,6 +1454,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le modèle de langage (Ollama, Anthropic, OpenAI, Google, DeepSeek, OpenRouter ou serveur compatible OpenAI) et la voix (Piper, Kokoro, Chatterbox, PocketTTS, OpenAI, ElevenLabs) se changent dans la console d’administration.",
           "Lecteurs pour macOS, Windows, Linux, iPhone, Android et navigateur, plus un serveur MCP que d’autres agents peuvent appeler.",
           "Le logiciel n’accorde aucun droit sur la musique ; la diffusion publique exige des licences que l’exploitant doit obtenir."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non testé en pratique : cet avis repose sur le site, la documentation et le dépôt du projet."
+          }
         ]
       },
       "getIt": {
@@ -1284,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Conditions d’utilisation](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "Selon la page de téléchargement, l’application de bureau peut installer une station entière sur l’ordinateur : sur Mac elle apporte ce qu’il faut, sous Linux elle utilise Docker. Le Studio est gratuit 7 jours puis demande une licence unique. Vérifié le 23 décembre 2026."
+        "note": "Selon la page de téléchargement, l’application de bureau peut installer une station entière sur l’ordinateur : sur Mac elle apporte ce qu’il faut, sous Linux elle utilise Docker. Le Studio est gratuit 7 jours puis demande une licence unique. Vérifié le 1er janvier 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1296,11 +1526,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "SUB/WAVE": "1.39.0 (logiciel de la station), publiée le 22 décembre 2026"
+            "SUB/WAVE": "1.41.0 (logiciel de la station), publiée le 29 décembre 2026"
           },
           {
             "Critère": "Dernière mise à jour",
-            "SUB/WAVE": "22 décembre 2026 (version et dernier commit)"
+            "SUB/WAVE": "29 décembre 2026 (dernière version)"
           },
           {
             "Critère": "Licence",
@@ -1335,6 +1565,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVE transforme votre bibliothèque musicale en station de radio avec un DJ IA.** Une station est un flux Icecast : le personnage DJ choisit le morceau suivant, écrit une courte présentation et la dit sur le fondu, et les auditeurs peuvent demander de la musique en langage courant.",
           "Jusqu’à 24 personnages partagent une distribution, une grille hebdomadaire donne à chaque créneau son personnage et son ambiance, et les skills ajoutent des rubriques comme la météo et l’actualité, que vous pouvez réécrire dans la console d’administration. Les playlists se décrivent en langage courant et se complètent avec la nouvelle musique.",
           "Autour de la station : huit skins de lecteur, une carte Library Observatory des morceaux analysés, un mode de station privée protégé par mot de passe, des profils multi-stations, le scrobbling vers Last.fm et ListenBrainz, des recettes Home Assistant et un serveur MCP."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Comment installer SUB/WAVE",
+        "content": [
+          "**Ces étapes suivent le [README](https://github.com/perminder-klair/subwave) pour un hôte Linux.**"
+        ],
+        "numberedItems": [
+          "Préparez un hôte Linux avec Docker Compose et une bibliothèque musicale ; le README recommande Navidrome 0.62 ou plus récent.",
+          "Lancez `curl -fsSL https://cli.getsubwave.com | sh`, puis `subwave setup`.",
+          "Sinon, utilisez `docker-compose.yml` avec un fichier `.env` qui définit `ADMIN_USER`, `ADMIN_PASS` et `SITE_URL`, puis `docker compose up -d`.",
+          "Ouvrez `/onboarding` et choisissez la source musicale, le modèle de langage et la voix.",
+          "Option : ajoutez le clonage de voix et PocketTTS avec `docker compose --profile tts-heavy up -d`."
         ]
       },
       "details": {
@@ -1382,11 +1626,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "**Hôte :** une machine Linux avec Docker Compose, ou l’application de bureau sur Mac ou Linux.",
+          "**GPU :** facultatif ; une carte NVIDIA peut être utilisée via CUDA.",
+          "**Téléchargements :** le README indique environ 1,1 Go pour l’image d’analyse et 1,9 Go pour l’image lourde, plus environ 5 à 6 Go de PyTorch pour le service vocal lourd.",
+          "**Mémoire :** aucun minimum n’est indiqué."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Demander en langage courant :** les auditeurs demandent une musique et le DJ puise dans votre bibliothèque.",
+          "**Planifier la semaine :** donnez à chaque créneau sa personnalité et son ambiance.",
+          "**Ajouter des rubriques :** les compétences météo et actualités se réécrivent dans la console d’administration.",
+          "**Rester privé :** le mode privé protège le lecteur par mot de passe."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Changer l’identifiant admin sans recréer le conteneur.** Selon les [notes de mise à jour](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md), les valeurs viennent du fichier `.env` à la racine.",
+          "**Mots de passe erronés répétés.** Selon les mêmes notes, dix échecs bloquent la connexion pendant 15 minutes.",
+          "**Flux muet avec des conteneurs apparemment sains.** Les notes désignent Liquidsoap : vérifiez les journaux de diffusion et `state/logs/radio.log`, puis redémarrez le service.",
+          "**Revenir en arrière sans sauvegarde.** La base de la bibliothèque ne migre que vers l’avant ; sauvegardez avant de mettre à niveau."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon sa politique de confidentialité, les applications SUB/WAVE n’ont ni compte, ni analytique, ni publicité, ni traceur tiers, et le serveur de la station est exploité par celui qui exploite la station.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Selon sa politique de confidentialité, les applications SUB/WAVE n’ont ni compte, ni analytique, ni publicité, ni traceur tiers, et le serveur de la station est exploité par celui qui exploite la station.**"
         ],
         "items": [
           "La politique, mise à jour le 30 octobre 2026, dit que la liste des stations reste sur votre appareil et qu’un journal de lecture des 300 dernières lignes reste en mémoire et ne quitte le téléphone que si vous le partagez. Elle ne nomme ni société exploitante, ni adresse, ni pays de droit applicable.",
@@ -1453,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Est-il maintenu ?",
-            "a": "D’après les dates, oui : le logiciel de la station v1.39.0 et l’application de bureau v0.17.1 sont sortis le 22 décembre 2026, et les applications iPhone et Android ont été mises à jour la même semaine. Le dépôt a été créé en mai 2026."
+            "a": "D’après les dates, oui : le logiciel de la station v1.41.0 et l’application de bureau v0.20.0 sont sortis le 29 décembre 2026, et des applications d’auditeur pour iPhone et Android sont dans les boutiques. Le dépôt a été créé en mai 2026."
           }
         ]
       },
@@ -1475,21 +1749,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guide de mise en route](https://www.getsubwave.com/setup) — installation et configuration initiale.",
           "[Politique de confidentialité](https://www.getsubwave.com/privacy) — ce que collectent les applications.",
           "[Conditions d’utilisation](https://www.getsubwave.com/terms) — responsabilité de l’exploitant pour la musique.",
-          "[Version v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — version et date de publication."
+          "[Version v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — version actuelle et date de sortie.",
+          "[Notes de mise à jour et dépannage](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — étapes de mise à niveau et de réparation."
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Murmur](/fr/power-local-llm/murmur-review) — musique IA sur l’appareil pour iPhone.",
-          "[Test de YoVoice](/fr/power-local-llm/yovoice-review) — studio de bureau pour la voix et les chansons.",
+          "[Avis Murmur](/fr/power-local-llm/murmur-review) — musique IA sur l’appareil pour iPhone.",
+          "[Avis YoVoice](/fr/power-local-llm/yovoice-review) — studio de bureau pour la voix et les chansons.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1501,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "SUB/WAVEレビュー：AI DJ付きセルフホスト型ラジオ",
     "intro": "SUB/WAVEは、個人用のインターネットラジオ局を動かすオープンソースのソフトです。自分の音楽ライブラリから1本の共有ストリームを作り、AI DJが次の曲を選び、曲の合間に話します。言語モデルと音声はローカルでもクラウドでも自分で選べます。このレビューでは導入、ローカルでの使い方、プライバシー、音楽ライセンスの義務、比較候補を扱います。",
     "metaDescription": "SUB/WAVEはMITライセンスの個人ラジオ局です。自分の音楽ライブラリ、1本の共有ストリーム、言語モデルと音声を選べるAI DJを備えます。",
-    "twitterDescription": "SUB/WAVEレビュー：AI DJ付きのセルフホスト型個人ラジオ。ローカルまたはクラウドのモデルと音声、デスクトップとスマホのアプリに対応。情報源は確認済みで、実機検証はしていません。",
+    "twitterDescription": "SUB/WAVEレビュー：AI DJ付きのセルフホスト型個人ラジオ。ローカルまたはクラウドのモデルと音声、デスクトップとスマホのアプリに対応。",
     "audience": "Navidrome、Jellyfin、PlexにあるライブラリでAI DJ付きのラジオ風ストリームを流したい人で、Dockerを動かせるか、デスクトップアプリを使えるセルフホスト派。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1520,14 +1795,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVEは、自分の音楽ライブラリを、AI DJ付きの共有インターネットラジオストリームに変えるセルフホスト型ソフトです。** DJは曲を選び、短い紹介文を書いて、選んだ音声で話します。言語モデルはOllama経由のローカルでも、クラウドのプロバイダーでも構いません。このレビューは公式サイト、README、アプリに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**SUB/WAVEは、自分の音楽ライブラリを、ローカルモデルでも動くAI DJ付きの共有インターネットラジオに変えます。** DJは曲を選び、短い紹介文を書いて、選んだ音声で話します。言語モデルは自分のハードウェア上のOllamaでも、クラウドのプロバイダーでも使えます。",
     "quickAnswerTop": {
       "ja": {
         "question": "SUB/WAVEのAI DJはローカルで動かせますか？",
         "answer": "プロジェクトによると動かせます。言語モデルにはOllamaやOpenAI互換のサーバーが使え、音声エンジンのPiperとKokoroは放送局の内部で動きます。クラウドのモデルや音声は任意の選択肢です。",
         "bullets": [
           "MITライセンス。放送局のソフトは無料で、デスクトップのStudioは7日間無料、その後は買い切りライセンス。有料のDJ BrainとHostedは任意です。",
-          "サーバーv1.39.0とデスクトップアプリv0.17.1はどちらも2026年12月22日に公開され、iPhoneとAndroidのリスナー向けアプリがストアにあります。",
+          "サーバーv1.41.0とデスクトップアプリv0.20.0はどちらも2026年12月29日に公開され、iPhoneとAndroidのリスナー向けアプリがストアにあります。",
           "このソフトは音楽の権利を付与せず、私的利用を超える配信は運営者のライセンス義務だとREADMEは述べています。"
         ],
         "updatedDate": "2026-12-23"
@@ -1551,8 +1826,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "SUB/WAVEの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "モデル・音声・ハードウェア",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1600,6 +1891,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "言語モデル（Ollama、Anthropic、OpenAI、Google、DeepSeek、OpenRouter、OpenAI互換サーバー）と音声（Piper、Kokoro、Chatterbox、PocketTTS、OpenAI、ElevenLabs）は管理コンソールで切り替えられます。",
           "macOS、Windows、Linux、iPhone、Android、ブラウザー用のプレーヤーに加え、他のエージェントが呼び出せるMCPサーバーがあります。",
           "このソフトは音楽の権利を付与せず、公開配信には運営者が取得すべきライセンスが必要です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機テストはしていません。本レビューはプロジェクトの公式サイト、ドキュメント、リポジトリに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1654,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[利用規約](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "ダウンロードページによると、デスクトップアプリは放送局一式をそのコンピューターに導入できます。Macでは必要なものを同梱し、LinuxではDockerを使います。Studioは7日間無料で、その後は買い切りライセンスです。2026年12月23日に確認しました。"
+        "note": "ダウンロードページによると、デスクトップアプリは放送局一式をそのコンピューターに導入できます。Macでは必要なものを同梱し、LinuxではDockerを使います。Studioは7日間無料で、その後は買い切りライセンスです。2027年1月1日に確認しました。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1666,11 +1963,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "SUB/WAVE": "1.39.0（放送局ソフト、2026年12月22日公開）"
+            "SUB/WAVE": "1.41.0（放送局ソフト、2026年12月29日公開）"
           },
           {
             "項目": "最終更新",
-            "SUB/WAVE": "2026年12月22日（リリースと最後のコミット）"
+            "SUB/WAVE": "2026年12月29日（最新リリース）"
           },
           {
             "項目": "ライセンス",
@@ -1705,6 +2002,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVEは、自分の音楽ライブラリをAI DJ付きのラジオ局に変えます。** 放送局は1本のIcecastストリームで、DJのペルソナが次の曲を選び、短い紹介文を書いてフェードにかぶせて話し、リスナーは普通の言葉で選曲をリクエストできます。",
           "最大24のペルソナを名簿に登録でき、週間スケジュールでは枠ごとにペルソナとムードを割り当てられます。天気やニュースなどのコーナーはスキルとして追加でき、管理コンソールで書き換えられます。プレイリストは普通の言葉で説明でき、新しい音楽が入ると補充されます。",
           "放送局の周りには、8種類のプレーヤースキン、解析済みの曲を地図にしたLibrary Observatory、パスワードで守る非公開局モード、複数局のプロファイル、Last.fmとListenBrainzへのスクロブル、Home Assistantのレシピ、MCPサーバーがあります。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "SUB/WAVEの導入手順",
+        "content": [
+          "**以下の手順はLinuxホスト向けの[README](https://github.com/perminder-klair/subwave)に沿っています。**"
+        ],
+        "numberedItems": [
+          "Docker Composeを入れたLinuxホストと音楽ライブラリを用意します。READMEはNavidrome 0.62以降を推奨しています。",
+          "`curl -fsSL https://cli.getsubwave.com | sh` を実行し、続けて `subwave setup` を実行します。",
+          "別の方法として、`ADMIN_USER`、`ADMIN_PASS`、`SITE_URL`を設定した`.env`と`docker-compose.yml`を使い、`docker compose up -d`を実行します。",
+          "`/onboarding`を開き、音楽ソース、言語モデル、音声を選びます。",
+          "任意：`docker compose --profile tts-heavy up -d`で音声クローンとPocketTTSを追加します。"
         ]
       },
       "details": {
@@ -1752,11 +2063,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "items": [
+          "**ホスト：**Docker Composeを入れたLinuxマシン1台、またはMacやLinuxのデスクトップアプリ。",
+          "**GPU：**任意です。NVIDIA GPUをCUDAで使えます。",
+          "**ダウンロード：**READMEによると解析イメージは約1.1GB、heavyイメージは約1.9GBで、heavy音声サービスのPyTorchが約5〜6GB加わります。",
+          "**メモリ：**固定の最小値は示されていません。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**ふつうの言葉でリクエスト：**リスナーが曲を頼むと、DJがライブラリから選びます。",
+          "**週の編成：**時間帯ごとにペルソナと雰囲気を設定します。",
+          "**コーナー追加：**天気やニュースのスキルは管理画面で書き換えられます。",
+          "**非公開で運用：**プライベート局モードはプレーヤーをパスワードで保護します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**コンテナを作り直さずに管理者ログインを変える。**[更新メモ](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md)によると、値はルートの`.env`から読み込まれます。",
+          "**パスワードを何度も間違える。**同じメモによると、10回失敗するとログインが15分ロックされます。",
+          "**コンテナは正常に見えるのに無音。**メモはLiquidsoapを挙げています。配信ログと`state/logs/radio.log`を確認し、配信サービスを再起動します。",
+          "**バックアップなしで旧版に戻す。**ライブラリDBは前方向にしか移行しないため、更新前にバックアップします。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**プライバシーポリシーによると、SUB/WAVEのアプリにはアカウント、分析、広告、第三者のトラッカーがなく、放送局のサーバーは放送局を運営する人が運用します。** PromptQuorumは通信内容を調べていません。"
+          "**プライバシーポリシーによると、SUB/WAVEのアプリにはアカウント、分析、広告、第三者のトラッカーがなく、放送局のサーバーは放送局を運営する人が運用します。**"
         ],
         "items": [
           "2026年10月30日更新のポリシーでは、局の一覧は端末内に残り、直近300行の再生ログはメモリ上のみで、共有しない限り端末から出ないとされています。運営会社、住所、準拠法の国は書かれていません。",
@@ -1823,7 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "メンテナンスされていますか？",
-            "a": "日付を見る限りされています。放送局ソフトv1.39.0とデスクトップアプリv0.17.1はどちらも2026年12月22日に公開され、iPhoneとAndroidのアプリも同じ週に更新されました。リポジトリは2026年5月に作られています。"
+            "a": "日付を見る限りされています。放送局ソフトv1.41.0とデスクトップアプリv0.20.0はどちらも2026年12月29日に公開され、iPhoneとAndroidのリスナー向けアプリがストアにあります。リポジトリは2026年5月に作られています。"
           }
         ]
       },
@@ -1845,7 +2186,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[セットアップの手順](https://www.getsubwave.com/setup) — インストールと初期設定。",
           "[プライバシーポリシー](https://www.getsubwave.com/privacy) — アプリが収集する情報。",
           "[利用規約](https://www.getsubwave.com/terms) — 音楽に対する運営者の責任。",
-          "[リリースv1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — バージョンと公開日。"
+          "[リリースv1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — 現行バージョンと公開日。",
+          "[更新とトラブル対処のメモ](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — 更新と復旧の手順。"
         ]
       },
       "relatedReading": {
@@ -1859,7 +2201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1871,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "SUB/WAVE 评测：自托管 AI DJ 个人网络电台",
     "intro": "SUB/WAVE 是用来搭建个人网络电台的开源软件：用你自己的音乐库生成一条共享流，由 AI DJ 选下一首歌，并在曲间说话。语言模型和声音由你自己选，可以本地也可以云端。本评测涵盖安装、本地用法、隐私、音乐授权责任和同类工具。",
     "metaDescription": "SUB/WAVE 是 MIT 许可的个人网络电台：用你自己的音乐库生成共享流，由可自选语言模型和声音的 AI DJ 主持，来源已核对，未做实际测试。",
-    "twitterDescription": "SUB/WAVE 评测：带 AI DJ 的自托管个人电台，模型和声音可本地或云端，并有桌面和手机应用。已核对来源，未做实际测试。",
+    "twitterDescription": "SUB/WAVE 评测：带 AI DJ 的自托管个人电台，模型和声音可本地或云端，并有桌面和手机应用。",
     "audience": "音乐库在 Navidrome、Jellyfin 或 Plex 上、想要带 AI DJ 的共享电台式音频流，并且能运行 Docker 或使用桌面应用的自托管用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1890,14 +2232,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE 是一款自托管软件，把你自己的音乐库变成带 AI DJ 的共享网络电台流。** DJ 负责选歌、写简短的串词，并用你选的声音念出来；语言模型可以通过 Ollama 在本地运行，也可以用云端服务商。本评测基于官网、README 和应用，未做实际测试。",
+    "leadAnswerBlock": "**SUB/WAVE 把你自己的音乐库变成一条共享网络电台流，配有可用本地模型运行的 AI DJ。** DJ 负责选歌、写简短串词，并用你选的声音念出来；语言模型可以通过 Ollama 在自己的硬件上运行，也可以用云端服务商。",
     "quickAnswerTop": {
       "zh": {
         "question": "SUB/WAVE 的 AI DJ 能在本地运行吗？",
         "answer": "据项目介绍可以：语言模型可以是 Ollama 或任何兼容 OpenAI 的服务器，Piper 和 Kokoro 语音引擎在电台内部运行。云端模型和声音是可选项。",
         "bullets": [
           "MIT 许可；电台软件免费，桌面 Studio 免费试用 7 天，之后需买断许可，付费的 DJ Brain 和 Hosted 为可选。",
-          "服务端 v1.39.0 和桌面应用 v0.17.1 都发布于 2026 年 12 月 22 日；iPhone 和 Android 听众应用已上架。",
+          "服务端 v1.41.0 和桌面应用 v0.20.0 都发布于 2026 年 12 月 29 日；iPhone 和 Android 听众应用已上架。",
           "该软件不授予任何音乐权利；据 README，超出私人使用的播放属于运营者的授权义务。"
         ],
         "updatedDate": "2026-12-23"
@@ -1921,8 +2263,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "如何安装 SUB/WAVE",
+        "anchor": "setup"
+      },
+      {
         "label": "模型、声音与硬件",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1970,6 +2328,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "语言模型（Ollama、Anthropic、OpenAI、Google、DeepSeek、OpenRouter 或兼容 OpenAI 的服务器）和声音（Piper、Kokoro、Chatterbox、PocketTTS、OpenAI、ElevenLabs）都可在管理控制台里切换。",
           "提供 macOS、Windows、Linux、iPhone、Android 和浏览器播放器，另有可供其他 Agent 调用的 MCP 服务器。",
           "该软件不授予音乐权利，公开播放需要运营者自行取得授权。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未做实际测试：本评测依据项目官网、文档和代码仓库。"
+          }
         ]
       },
       "getIt": {
@@ -2024,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[使用条款](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "据下载页面，桌面应用可在电脑上安装整套电台：在 Mac 上自带所需组件，在 Linux 上使用 Docker。Studio 免费 7 天，之后需买断许可。核对于 2026 年 12 月 23 日。"
+        "note": "据下载页面，桌面应用可在电脑上安装整套电台：在 Mac 上自带所需组件，在 Linux 上使用 Docker。Studio 免费 7 天，之后需买断许可。核对于 2027 年 1 月 1 日。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2036,11 +2400,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "SUB/WAVE": "1.39.0（电台软件），发布于 2026 年 12 月 22 日"
+            "SUB/WAVE": "1.41.0（电台软件），发布于 2026 年 12 月 29 日"
           },
           {
             "项目": "最后更新",
-            "SUB/WAVE": "2026 年 12 月 22 日（发布和最后一次提交）"
+            "SUB/WAVE": "2026 年 12 月 29 日（最新发布）"
           },
           {
             "项目": "许可证",
@@ -2075,6 +2439,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVE 把你的音乐库变成带 AI DJ 的电台。** 一个电台就是一条 Icecast 流：DJ 角色选下一首歌，写一段简短的串词并压在淡出上念出来，听众可以用日常语言点歌。",
           "最多 24 个角色可组成名册，每周节目表给每个时段指定角色和情绪，天气、新闻等环节以技能形式加入，可在管理控制台里改写。歌单可用日常语言描述，并在有新音乐时自动补充。",
           "电台周边还有八种播放器皮肤、展示已分析曲目的 Library Observatory 地图、带密码的私人电台模式、多电台配置、向 Last.fm 和 ListenBrainz 的听歌记录同步、Home Assistant 方案，以及 MCP 服务器。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 SUB/WAVE",
+        "content": [
+          "**以下步骤按照面向 Linux 主机的 [README](https://github.com/perminder-klair/subwave)。**"
+        ],
+        "numberedItems": [
+          "准备装有 Docker Compose 的 Linux 主机和音乐库；README 建议使用 Navidrome 0.62 或更高版本。",
+          "运行 `curl -fsSL https://cli.getsubwave.com | sh`，然后运行 `subwave setup`。",
+          "也可以使用 `docker-compose.yml` 和设置了 `ADMIN_USER`、`ADMIN_PASS`、`SITE_URL` 的 `.env` 文件，再运行 `docker compose up -d`。",
+          "打开 `/onboarding`，选择音乐来源、语言模型和声音。",
+          "可选：用 `docker compose --profile tts-heavy up -d` 添加声音克隆和 PocketTTS。"
         ]
       },
       "details": {
@@ -2122,11 +2500,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**主机：**一台装有 Docker Compose 的 Linux 机器，或在 Mac、Linux 上使用桌面应用。",
+          "**GPU：**可选；可通过 CUDA 使用 NVIDIA 显卡。",
+          "**下载量：**README 称分析镜像约 1.1 GB，heavy 镜像约 1.9 GB，heavy 语音服务的 PyTorch 另需约 5 至 6 GB。",
+          "**内存：**未给出固定的最低要求。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**用日常语言点歌：**听众提出要求，DJ 从你的音乐库中挑选。",
+          "**安排一周节目：**为每个时段设置不同的主持人设和氛围。",
+          "**添加栏目：**天气和新闻技能可在管理后台改写。",
+          "**保持私密：**私人电台模式用密码保护播放器。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**改了管理员账号却没有重建容器。**据[更新说明](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md)，这些值来自根目录的 `.env` 文件。",
+          "**反复输错密码。**同一说明指出，失败十次会锁定登录 15 分钟。",
+          "**容器看似正常却没有声音。**说明指向 Liquidsoap：查看广播日志和 `state/logs/radio.log`，然后重启广播服务。",
+          "**未备份就回退版本。**音乐库数据库只向前迁移，升级前请先备份。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据其隐私政策，SUB/WAVE 应用没有账户、分析、广告和第三方追踪器，电台服务器由运营该电台的人运行。** PromptQuorum 未检查网络流量。"
+          "**据其隐私政策，SUB/WAVE 应用没有账户、分析、广告和第三方追踪器，电台服务器由运营该电台的人运行。**"
         ],
         "items": [
           "该政策更新于 2026 年 10 月 30 日，称电台列表保留在你的设备上，最近 300 行的播放日志只存在内存中，只有你主动分享时才会离开手机。其中没有写明运营公司、地址或适用法律所属国家。",
@@ -2193,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "还在维护吗？",
-            "a": "从日期看是的：电台软件 v1.39.0 和桌面应用 v0.17.1 都发布于 2026 年 12 月 22 日，iPhone 和 Android 应用也在同一周更新。仓库创建于 2026 年 5 月。"
+            "a": "从日期看是的：电台软件 v1.41.0 和桌面应用 v0.20.0 都发布于 2026 年 12 月 29 日，iPhone 和 Android 听众应用已上架。仓库创建于 2026 年 5 月。"
           }
         ]
       },
@@ -2215,7 +2623,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[安装向导](https://www.getsubwave.com/setup) — 安装和初始设置。",
           "[隐私政策](https://www.getsubwave.com/privacy) — 应用收集的信息。",
           "[使用条款](https://www.getsubwave.com/terms) — 运营者对音乐的责任。",
-          "[发布版本 v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — 版本和发布日期。"
+          "[v1.41.0 版本发布](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — 当前版本和发布日期。",
+          "[更新与排错说明](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — 升级和修复步骤。"
         ]
       },
       "relatedReading": {
@@ -2229,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2241,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "SUB/WAVE: rádio auto-hospedada com DJ de IA, análise",
     "intro": "O SUB/WAVE é um software de código aberto para uma emissora de rádio pessoal na internet: uma transmissão compartilhada feita da sua própria biblioteca de músicas, com um DJ de IA que escolhe a próxima faixa e fala entre as músicas. Você escolhe o modelo de linguagem e a voz, locais ou na nuvem. Esta análise cobre instalação, o caminho local, privacidade, a obrigação de licenças musicais e alternativas.",
     "metaDescription": "O SUB/WAVE é uma emissora pessoal com licença MIT: sua biblioteca de músicas, uma transmissão compartilhada e um DJ de IA com modelo e voz à sua escolha.",
-    "twitterDescription": "Análise do SUB/WAVE: rádio pessoal auto-hospedada com DJ de IA, modelos e vozes locais ou na nuvem, e apps. Fontes verificadas, sem testes práticos.",
+    "twitterDescription": "SUB/WAVE: rádio pessoal auto-hospedada com DJ de IA, modelos e vozes locais ou na nuvem, e apps para computador e celular.",
     "audience": "Auto-hospedadores com biblioteca de músicas no Navidrome, Jellyfin ou Plex que querem uma transmissão compartilhada estilo rádio com DJ de IA e conseguem rodar Docker ou usar o app de desktop.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2260,14 +2669,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O SUB/WAVE é um software auto-hospedado que transforma sua própria biblioteca de músicas em uma transmissão de rádio na internet compartilhada, com um DJ de IA.** O DJ escolhe faixas, escreve introduções curtas e as fala com a voz que você escolher; o modelo de linguagem pode ser local, via Ollama, ou de um provedor na nuvem. Esta análise se baseia no site, no README e nos apps, não em testes práticos.",
+    "leadAnswerBlock": "**O SUB/WAVE transforma sua biblioteca de músicas em uma rádio compartilhada na internet com um DJ de IA que pode rodar em modelos locais.** O DJ escolhe faixas, escreve introduções curtas e as fala com a voz que você escolher; o modelo de linguagem roda via Ollama no seu hardware ou em um provedor na nuvem.",
     "quickAnswerTop": {
       "pt": {
         "question": "O SUB/WAVE consegue rodar o DJ de IA localmente?",
         "answer": "Sim, segundo o projeto: o modelo de linguagem pode ser o Ollama ou qualquer servidor compatível com a OpenAI, e os motores de voz Piper e Kokoro rodam dentro da emissora. Modelos e vozes na nuvem são opções.",
         "bullets": [
           "Licença MIT; o software da emissora é gratuito, o Studio de desktop é grátis por 7 dias e depois pede uma licença única, e os planos pagos DJ Brain e Hosted são opcionais.",
-          "O servidor v1.39.0 e o app de desktop v0.17.1 foram lançados em 22 de dezembro de 2026; apps de ouvinte para iPhone e Android estão nas lojas.",
+          "O servidor v1.41.0 e o app de desktop v0.20.0 foram lançados em 29 de dezembro de 2026; apps de ouvinte para iPhone e Android estão nas lojas.",
           "O software não concede direitos sobre a música; transmitir além do uso privado é obrigação de licenciamento do operador, segundo o README."
         ],
         "updatedDate": "2026-12-23"
@@ -2291,8 +2700,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "Como instalar o SUB/WAVE",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos, vozes e hardware",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2340,6 +2765,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O modelo de linguagem (Ollama, Anthropic, OpenAI, Google, DeepSeek, OpenRouter ou servidor compatível com a OpenAI) e a voz (Piper, Kokoro, Chatterbox, PocketTTS, OpenAI, ElevenLabs) são trocados no console de administração.",
           "Players para macOS, Windows, Linux, iPhone, Android e navegador, além de um servidor MCP que outros agentes podem chamar.",
           "O software não concede direitos sobre a música; a transmissão pública exige licenças que o operador deve providenciar."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste prático: esta análise se baseia no site, na documentação e no repositório do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2394,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Termos de uso](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "Segundo a página de downloads, o app de desktop pode instalar uma emissora inteira no computador: no Mac ele traz o que precisa, no Linux usa o Docker. O Studio é grátis por 7 dias e depois pede uma licença única. Verificado em 23 de dezembro de 2026."
+        "note": "Segundo a página de downloads, o app de desktop pode instalar uma emissora inteira no computador: no Mac ele traz o que precisa, no Linux usa o Docker. O Studio é grátis por 7 dias e depois pede uma licença única. Verificado em 1º de janeiro de 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2406,11 +2837,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "SUB/WAVE": "1.39.0 (software da emissora), publicada em 22 de dezembro de 2026"
+            "SUB/WAVE": "1.41.0 (software da emissora), publicada em 29 de dezembro de 2026"
           },
           {
             "Atributo": "Última atualização",
-            "SUB/WAVE": "22 de dezembro de 2026 (versão e último commit)"
+            "SUB/WAVE": "29 de dezembro de 2026 (versão mais recente)"
           },
           {
             "Atributo": "Licença",
@@ -2445,6 +2876,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O SUB/WAVE transforma sua biblioteca de músicas em uma emissora de rádio com um DJ de IA.** Uma emissora é uma transmissão Icecast: a persona de DJ escolhe a próxima faixa, escreve uma introdução curta e a fala sobre o fade, e os ouvintes podem pedir música em linguagem natural.",
           "Até 24 personas dividem um elenco, uma grade semanal dá a cada faixa horária sua persona e seu clima, e as skills acrescentam quadros como tempo e notícias, que você pode reescrever no console de administração. As playlists podem ser descritas em linguagem natural e completadas com músicas novas.",
           "Em volta da emissora há oito skins de player, um mapa Library Observatory das faixas analisadas, um modo de emissora privada com senha, perfis de várias emissoras, scrobbling para Last.fm e ListenBrainz, receitas do Home Assistant e um servidor MCP."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o SUB/WAVE",
+        "content": [
+          "**Os passos seguem o [README](https://github.com/perminder-klair/subwave) para um host Linux.**"
+        ],
+        "numberedItems": [
+          "Prepare um host Linux com Docker Compose e uma biblioteca de músicas; o README recomenda o Navidrome 0.62 ou mais recente.",
+          "Rode `curl -fsSL https://cli.getsubwave.com | sh` e depois `subwave setup`.",
+          "Como alternativa, use `docker-compose.yml` com um arquivo `.env` que defina `ADMIN_USER`, `ADMIN_PASS` e `SITE_URL` e rode `docker compose up -d`.",
+          "Abra `/onboarding` e escolha a fonte de música, o modelo de linguagem e a voz.",
+          "Opcional: adicione clonagem de voz e PocketTTS com `docker compose --profile tts-heavy up -d`."
         ]
       },
       "details": {
@@ -2492,11 +2937,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Host:** uma máquina Linux com Docker Compose ou o app de desktop em Mac ou Linux.",
+          "**GPU:** opcional; uma NVIDIA pode ser usada via CUDA.",
+          "**Downloads:** o README indica cerca de 1,1 GB para a imagem de análise e 1,9 GB para a imagem pesada, além de cerca de 5 a 6 GB de PyTorch para o serviço de voz pesado.",
+          "**Memória:** nenhum mínimo é informado."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Peça em linguagem comum:** os ouvintes pedem músicas e o DJ escolhe na sua biblioteca.",
+          "**Planeje a semana:** dê a cada horário sua persona e seu clima.",
+          "**Adicione quadros:** as habilidades de tempo e notícias podem ser reescritas no console.",
+          "**Mantenha privado:** o modo privado protege o player com senha."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Mudar o login de administrador sem recriar o contêiner.** Segundo as [notas de atualização](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md), os valores vêm do arquivo `.env` na raiz.",
+          "**Senhas erradas repetidas.** Segundo as mesmas notas, dez falhas bloqueiam o login por 15 minutos.",
+          "**Stream mudo com contêineres aparentemente saudáveis.** As notas apontam o Liquidsoap: confira os logs de transmissão e `state/logs/radio.log` e reinicie o serviço.",
+          "**Voltar de versão sem backup.** O banco da biblioteca só migra para frente; faça backup antes de atualizar."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo a política de privacidade, os apps do SUB/WAVE não têm conta, análise, anúncios nem rastreadores de terceiros, e o servidor da emissora é operado por quem opera a emissora.** O PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo a política de privacidade, os apps do SUB/WAVE não têm conta, análise, anúncios nem rastreadores de terceiros, e o servidor da emissora é operado por quem opera a emissora.**"
         ],
         "items": [
           "A política, atualizada em 30 de outubro de 2026, diz que a lista de emissoras fica no seu dispositivo e que um registro de reprodução das últimas 300 linhas fica só na memória e só sai do celular se você o compartilhar. Ela não cita empresa operadora, endereço nem país da lei aplicável.",
@@ -2563,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ele é mantido?",
-            "a": "Pelas datas, sim: o software da emissora v1.39.0 e o app de desktop v0.17.1 foram lançados em 22 de dezembro de 2026, e os apps de iPhone e Android foram atualizados na mesma semana. O repositório foi criado em maio de 2026."
+            "a": "Pelas datas, sim: o software da emissora v1.41.0 e o app de desktop v0.20.0 foram lançados em 29 de dezembro de 2026, e há apps de ouvinte para iPhone e Android nas lojas. O repositório foi criado em maio de 2026."
           }
         ]
       },
@@ -2585,7 +3060,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guia de configuração](https://www.getsubwave.com/setup) — instalação e configuração inicial.",
           "[Política de privacidade](https://www.getsubwave.com/privacy) — o que os apps coletam.",
           "[Termos de uso](https://www.getsubwave.com/terms) — responsabilidade do operador pela música.",
-          "[Versão v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — versão e data de publicação."
+          "[Versão v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — versão atual e data de lançamento.",
+          "[Notas de atualização e solução de problemas](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — passos para atualizar e reparar."
         ]
       },
       "relatedReading": {
@@ -2599,7 +3075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2611,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "مراجعة SUB/WAVE: راديو شخصي مستضاف ذاتيًا مع DJ ذكي",
     "intro": "SUB/WAVE برنامج مفتوح المصدر لمحطة راديو إنترنت شخصية: بث مشترك واحد من مكتبتك الموسيقية، مع DJ بالذكاء الاصطناعي يختار المقطع التالي ويتحدث بين الأغاني. تختار أنت نموذج اللغة والصوت، محليين أو سحابيين. تشمل المراجعة الإعداد والطريق المحلي والخصوصية واجب ترخيص الموسيقى والبدائل.",
     "metaDescription": "SUB/WAVE محطة راديو شخصية بترخيص MIT: مكتبتك الموسيقية وبث مشترك واحد وDJ بالذكاء الاصطناعي بنموذج لغة وصوت تختارهما، ويُثبَّت على خادمك أو حاسوبك.",
-    "twitterDescription": "مراجعة SUB/WAVE: راديو شخصي مستضاف ذاتيًا مع DJ ذكي ونماذج وأصوات محلية أو سحابية وتطبيقات. المصادر مفحوصة دون تجربة عملية.",
+    "twitterDescription": "مراجعة SUB/WAVE: راديو شخصي مستضاف ذاتيًا مع DJ ذكي ونماذج وأصوات محلية أو سحابية وتطبيقات للحاسوب والهاتف.",
     "audience": "مستضيفون ذاتيون لديهم مكتبة موسيقى على Navidrome أو Jellyfin أو Plex ويريدون بثًا مشتركًا بأسلوب الراديو مع DJ ذكي، ويستطيعون تشغيل Docker أو استخدام تطبيق سطح المكتب.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2630,14 +3106,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE برنامج مستضاف ذاتيًا يحوّل مكتبتك الموسيقية إلى بث راديو إنترنت مشترك مع DJ بالذكاء الاصطناعي.** يختار الـ DJ المقاطع ويكتب مقدمات قصيرة وينطقها بصوت تختاره؛ ويمكن أن يكون نموذج اللغة محليًا عبر Ollama أو من مزوّد سحابي. تعتمد المراجعة على الموقع وملف README والتطبيقات، لا على تجربة عملية.",
+    "leadAnswerBlock": "**يحوّل SUB/WAVE مكتبتك الموسيقية إلى بث راديو إنترنت مشترك مع DJ بالذكاء الاصطناعي يمكنه العمل بنماذج محلية.** يختار الـ DJ المقاطع ويكتب مقدمات قصيرة وينطقها بصوت تختاره؛ ويعمل نموذج اللغة عبر Ollama على جهازك أو لدى مزوّد سحابي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع SUB/WAVE تشغيل الـ DJ الذكي محليًا؟",
         "answer": "نعم بحسب المشروع: يمكن أن يكون نموذج اللغة Ollama أو أي خادم متوافق مع OpenAI، ويعمل محركا الصوت Piper وKokoro داخل المحطة. النماذج والأصوات السحابية خيارات إضافية.",
         "bullets": [
           "ترخيص MIT؛ برنامج المحطة مجاني، وStudio لسطح المكتب مجاني 7 أيام ثم يتطلب ترخيصًا لمرة واحدة، وخطط DJ Brain وHosted المدفوعة اختيارية.",
-          "صدر الخادم v1.39.0 وتطبيق سطح المكتب v0.17.1 في 22 ديسمبر 2026؛ وتطبيقات المستمع لـ iPhone وAndroid في المتجرين.",
+          "صدر الخادم v1.41.0 وتطبيق سطح المكتب v0.20.0 في 29 ديسمبر 2026؛ وتطبيقات المستمع لـ iPhone وAndroid في المتجرين.",
           "لا يمنح البرنامج أي حقوق موسيقية؛ والبث خارج الاستخدام الخاص واجب ترخيص على المشغّل بحسب README."
         ],
         "updatedDate": "2026-12-23"
@@ -2661,8 +3137,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "كيفية تثبيت SUB/WAVE",
+        "anchor": "setup"
+      },
+      {
         "label": "النماذج والأصوات والعتاد",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2710,6 +3202,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يمكن تبديل نموذج اللغة (Ollama وAnthropic وOpenAI وGoogle وDeepSeek وOpenRouter أو خادم متوافق مع OpenAI) والصوت (Piper وKokoro وChatterbox وPocketTTS وOpenAI وElevenLabs) من لوحة الإدارة.",
           "مشغّلات لأنظمة macOS وWindows وLinux وiPhone وAndroid والمتصفح، إضافة إلى خادم MCP يمكن لوكلاء آخرين استدعاؤه.",
           "لا يمنح البرنامج حقوقًا موسيقية؛ والبث العام يحتاج تراخيص على المشغّل تدبيرها."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يُجرَّب عمليًا: تعتمد هذه المراجعة على موقع المشروع ووثائقه ومستودعه."
+          }
         ]
       },
       "getIt": {
@@ -2764,7 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[شروط الاستخدام](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "بحسب صفحة التنزيل، يستطيع تطبيق سطح المكتب تثبيت محطة كاملة على الحاسوب: على Mac يجلب ما يحتاجه، وعلى Linux يستخدم Docker. وStudio مجاني 7 أيام ثم يتطلب ترخيصًا لمرة واحدة. جرى الفحص في 23 ديسمبر 2026."
+        "note": "بحسب صفحة التنزيل، يستطيع تطبيق سطح المكتب تثبيت محطة كاملة على الحاسوب: على Mac يجلب ما يحتاجه، وعلى Linux يستخدم Docker. وStudio مجاني 7 أيام ثم يتطلب ترخيصًا لمرة واحدة. جرى الفحص في 1 يناير 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2776,11 +3274,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "SUB/WAVE": "1.39.0 (برنامج المحطة)، صدر في 22 ديسمبر 2026"
+            "SUB/WAVE": "1.41.0 (برنامج المحطة)، صدر في 29 ديسمبر 2026"
           },
           {
             "البند": "آخر تحديث",
-            "SUB/WAVE": "22 ديسمبر 2026 (الإصدار وآخر commit)"
+            "SUB/WAVE": "29 ديسمبر 2026 (أحدث إصدار)"
           },
           {
             "البند": "الرخصة",
@@ -2815,6 +3313,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**يحوّل SUB/WAVE مكتبتك الموسيقية إلى محطة راديو مع DJ بالذكاء الاصطناعي.** المحطة بث Icecast واحد: تختار شخصية الـ DJ المقطع التالي وتكتب مقدمة قصيرة وتنطقها فوق التلاشي، ويمكن للمستمعين طلب الموسيقى بلغة عادية.",
           "يمكن لما يصل إلى 24 شخصية أن تشترك في قائمة، وجدول أسبوعي يمنح كل فترة شخصيتها ومزاجها، وتضيف المهارات فقرات مثل الطقس والأخبار يمكنك إعادة كتابتها في لوحة الإدارة. ويمكن وصف قوائم التشغيل بلغة عادية وإكمالها بالموسيقى الجديدة.",
           "حول المحطة ثمانية أغلفة للمشغّل، وخريطة Library Observatory للمقاطع المحلَّلة، ووضع محطة خاصة بكلمة مرور، وملفات لعدة محطات، وإرسال سجل الاستماع إلى Last.fm وListenBrainz، ووصفات Home Assistant، وخادم MCP."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت SUB/WAVE",
+        "content": [
+          "**تتبع هذه الخطوات ملف [README](https://github.com/perminder-klair/subwave) لمضيف Linux.**"
+        ],
+        "numberedItems": [
+          "جهّز مضيف Linux مع Docker Compose ومكتبة موسيقية؛ ويوصي README بإصدار Navidrome 0.62 أو أحدث.",
+          "شغّل `curl -fsSL https://cli.getsubwave.com | sh` ثم `subwave setup`.",
+          "أو استخدم `docker-compose.yml` مع ملف `.env` يحدد `ADMIN_USER` و`ADMIN_PASS` و`SITE_URL` ثم شغّل `docker compose up -d`.",
+          "افتح `/onboarding` واختر مصدر الموسيقى ونموذج اللغة والصوت.",
+          "اختياري: أضف استنساخ الصوت وPocketTTS عبر `docker compose --profile tts-heavy up -d`."
         ]
       },
       "details": {
@@ -2862,11 +3374,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**المضيف:** جهاز Linux واحد مع Docker Compose، أو تطبيق سطح المكتب على Mac أو Linux.",
+          "**GPU:** اختياري؛ يمكن استخدام بطاقة NVIDIA عبر CUDA.",
+          "**التنزيلات:** يذكر README نحو 1.1 غيغابايت لصورة التحليل و1.9 غيغابايت للصورة الثقيلة، إضافة إلى نحو 5 إلى 6 غيغابايت من PyTorch لخدمة الصوت الثقيلة.",
+          "**الذاكرة:** لا يُذكر حد أدنى ثابت."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**اطلب بلغة عادية:** يطلب المستمعون الموسيقى ويختار الـ DJ من مكتبتك.",
+          "**خطّط لأسبوع:** امنح كل فترة شخصيتها وأجواءها.",
+          "**أضف فقرات:** يمكن إعادة كتابة مهارات الطقس والأخبار من لوحة الإدارة.",
+          "**ابقَ خاصًا:** يحمي وضع المحطة الخاصة المشغّل بكلمة مرور."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تغيير دخول المدير دون إعادة إنشاء الحاوية.** بحسب [ملاحظات التحديث](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) تأتي القيم من ملف `.env` في المجلد الرئيسي.",
+          "**تكرار كلمة مرور خاطئة.** بحسب الملاحظات نفسها تقفل عشر محاولات فاشلة الدخول 15 دقيقة.",
+          "**بث صامت مع حاويات تبدو سليمة.** تشير الملاحظات إلى Liquidsoap: افحص سجلات البث و`state/logs/radio.log` ثم أعد تشغيل خدمة البث.",
+          "**الرجوع لإصدار أقدم دون نسخة احتياطية.** قاعدة بيانات المكتبة تُرحَّل للأمام فقط، فانسخها قبل الترقية."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**بحسب سياسة الخصوصية، لا تتضمن تطبيقات SUB/WAVE حسابًا ولا تحليلات ولا إعلانات ولا متتبعات من أطراف ثالثة، ويشغّل خادم المحطة من يدير المحطة.** لم يفحص PromptQuorum حركة الشبكة."
+          "**بحسب سياسة الخصوصية، لا تتضمن تطبيقات SUB/WAVE حسابًا ولا تحليلات ولا إعلانات ولا متتبعات من أطراف ثالثة، ويشغّل خادم المحطة من يدير المحطة.**"
         ],
         "items": [
           "تقول السياسة المحدّثة في 30 أكتوبر 2026 إن قائمة المحطات تبقى على جهازك وإن سجل التشغيل لآخر 300 سطر يبقى في الذاكرة فقط ولا يغادر الهاتف إلا إذا شاركته. ولا تذكر شركة مشغّلة ولا عنوانًا ولا بلد القانون المطبق.",
@@ -2933,7 +3475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل هو مُصان؟",
-            "a": "بحسب التواريخ نعم: صدر برنامج المحطة v1.39.0 وتطبيق سطح المكتب v0.17.1 في 22 ديسمبر 2026، وحُدّث تطبيقا iPhone وAndroid في الأسبوع نفسه. أُنشئ المستودع في مايو 2026."
+            "a": "بحسب التواريخ نعم: صدر برنامج المحطة v1.41.0 وتطبيق سطح المكتب v0.20.0 في 29 ديسمبر 2026، وتطبيقات المستمع لـ iPhone وAndroid متوفرة في المتجرين. أُنشئ المستودع في مايو 2026."
           }
         ]
       },
@@ -2955,7 +3497,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[دليل الإعداد](https://www.getsubwave.com/setup) — التثبيت والإعداد الأولي.",
           "[سياسة الخصوصية](https://www.getsubwave.com/privacy) — ما تجمعه التطبيقات.",
           "[شروط الاستخدام](https://www.getsubwave.com/terms) — مسؤولية المشغّل عن الموسيقى.",
-          "[الإصدار v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — النسخة وتاريخ النشر."
+          "[الإصدار v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — الإصدار الحالي وتاريخ صدوره.",
+          "[ملاحظات التحديث وحل المشكلات](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — خطوات الترقية والإصلاح."
         ]
       },
       "relatedReading": {
@@ -2969,7 +3512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2981,7 +3524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "SUB/WAVE 리뷰: AI DJ가 있는 셀프 호스팅 라디오",
     "intro": "SUB/WAVE는 개인 인터넷 라디오 방송국을 운영하는 오픈소스 소프트웨어입니다. 내 음악 라이브러리로 하나의 공유 스트림을 만들고, AI DJ가 다음 곡을 고르고 곡 사이에 말합니다. 언어 모델과 음성은 로컬이든 클라우드든 직접 고릅니다. 이 리뷰는 설치, 로컬 사용법, 개인정보, 음악 라이선스 의무, 비교 대상을 다룹니다.",
     "metaDescription": "SUB/WAVE는 MIT 라이선스 개인 라디오 방송국으로, 내 음악 라이브러리, 하나의 공유 스트림, 언어 모델과 음성을 고를 수 있는 AI DJ를 갖췄습니다.",
-    "twitterDescription": "SUB/WAVE 리뷰: AI DJ가 있는 셀프 호스팅 개인 라디오. 로컬 또는 클라우드 모델과 음성, 데스크톱·휴대폰 앱 지원. 출처 확인, 직접 테스트는 하지 않았습니다.",
+    "twitterDescription": "SUB/WAVE 리뷰: AI DJ가 있는 셀프 호스팅 개인 라디오. 로컬 또는 클라우드 모델과 음성, 데스크톱·휴대폰 앱 지원.",
     "audience": "Navidrome, Jellyfin, Plex에 음악 라이브러리가 있고, AI DJ가 있는 라디오식 공유 스트림을 원하며, Docker를 돌리거나 데스크톱 앱을 쓸 수 있는 셀프 호스팅 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -3000,14 +3543,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Kokoro"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SUB/WAVE는 내 음악 라이브러리를 AI DJ가 있는 공유 인터넷 라디오 스트림으로 바꾸는 셀프 호스팅 소프트웨어입니다.** DJ는 곡을 고르고 짧은 소개 멘트를 써서 고른 음성으로 말하며, 언어 모델은 Ollama를 통한 로컬일 수도, 클라우드 제공업체일 수도 있습니다. 이 리뷰는 공식 사이트, README, 앱을 바탕으로 하며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**SUB/WAVE는 내 음악 라이브러리를 로컬 모델로도 움직이는 AI DJ가 있는 공유 인터넷 라디오로 바꿉니다.** DJ는 곡을 고르고 짧은 소개 멘트를 써서 고른 음성으로 말하며, 언어 모델은 내 하드웨어의 Ollama나 클라우드 제공업체에서 실행할 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "SUB/WAVE의 AI DJ를 로컬에서 돌릴 수 있나요?",
         "answer": "프로젝트에 따르면 가능합니다. 언어 모델은 Ollama나 OpenAI 호환 서버를 쓸 수 있고, Piper와 Kokoro 음성 엔진은 방송국 안에서 실행됩니다. 클라우드 모델과 음성은 선택 사항입니다.",
         "bullets": [
           "MIT 라이선스. 방송국 소프트웨어는 무료이고, 데스크톱 Studio는 7일간 무료 후 1회 구매 라이선스가 필요하며, 유료 DJ Brain과 Hosted는 선택입니다.",
-          "서버 v1.39.0과 데스크톱 앱 v0.17.1이 모두 2026년 12월 22일에 공개되었고, iPhone과 Android 청취자 앱이 스토어에 있습니다.",
+          "서버 v1.41.0과 데스크톱 앱 v0.20.0이 모두 2026년 12월 29일에 공개되었고, iPhone과 Android 청취자 앱이 스토어에 있습니다.",
           "이 소프트웨어는 음악 권리를 주지 않으며, README에 따르면 사적 이용을 넘는 송출은 운영자의 라이선스 의무입니다."
         ],
         "updatedDate": "2026-12-23"
@@ -3031,8 +3574,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-subwave"
       },
       {
+        "label": "SUB/WAVE 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "모델, 음성, 하드웨어",
         "anchor": "models-and-voices"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -3080,6 +3639,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "언어 모델(Ollama, Anthropic, OpenAI, Google, DeepSeek, OpenRouter, OpenAI 호환 서버)과 음성(Piper, Kokoro, Chatterbox, PocketTTS, OpenAI, ElevenLabs)은 관리 콘솔에서 바꿀 수 있습니다.",
           "macOS, Windows, Linux, iPhone, Android, 브라우저용 플레이어와 다른 에이전트가 호출할 수 있는 MCP 서버가 있습니다.",
           "이 소프트웨어는 음악 권리를 주지 않으며, 공개 송출에는 운영자가 직접 해결해야 하는 라이선스가 필요합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 프로젝트 사이트, 문서, 저장소를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -3134,7 +3699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[이용약관](https://www.getsubwave.com/terms)"
           }
         ],
-        "note": "다운로드 페이지에 따르면 데스크톱 앱은 방송국 전체를 컴퓨터에 설치할 수 있습니다. Mac에서는 필요한 것을 함께 가져오고, Linux에서는 Docker를 씁니다. Studio는 7일간 무료이며 이후 1회 구매 라이선스가 필요합니다. 2026년 12월 23일에 확인했습니다."
+        "note": "다운로드 페이지에 따르면 데스크톱 앱은 방송국 전체를 컴퓨터에 설치할 수 있습니다. Mac에서는 필요한 것을 함께 가져오고, Linux에서는 Docker를 씁니다. Studio는 7일간 무료이며 이후 1회 구매 라이선스가 필요합니다. 2027년 1월 1일에 확인했습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3146,11 +3711,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "SUB/WAVE": "1.39.0(방송국 소프트웨어), 2026년 12월 22일 공개"
+            "SUB/WAVE": "1.41.0(방송국 소프트웨어), 2026년 12월 29일 공개"
           },
           {
             "항목": "최근 업데이트",
-            "SUB/WAVE": "2026년 12월 22일(릴리스와 마지막 커밋)"
+            "SUB/WAVE": "2026년 12월 29일(최신 릴리스)"
           },
           {
             "항목": "라이선스",
@@ -3185,6 +3750,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**SUB/WAVE는 내 음악 라이브러리를 AI DJ가 있는 라디오 방송국으로 바꿉니다.** 방송국은 하나의 Icecast 스트림이며, DJ 페르소나가 다음 곡을 고르고 짧은 소개 멘트를 써서 페이드 위에 얹어 말하고, 청취자는 평소 말투로 음악을 신청할 수 있습니다.",
           "최대 24개의 페르소나가 명단을 이루고, 주간 편성표는 시간대마다 페르소나와 분위기를 정하며, 날씨나 뉴스 같은 코너는 스킬로 추가되어 관리 콘솔에서 고쳐 쓸 수 있습니다. 플레이리스트는 평소 말투로 설명하면 새 음악이 들어올 때 채워집니다.",
           "방송국 주변에는 플레이어 스킨 8종, 분석된 곡을 지도로 보여 주는 Library Observatory, 비밀번호로 보호하는 비공개 방송국 모드, 다중 방송국 프로필, Last.fm과 ListenBrainz 스크로블, Home Assistant 레시피, MCP 서버가 있습니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "SUB/WAVE 설치 방법",
+        "content": [
+          "**다음 단계는 Linux 호스트용 [README](https://github.com/perminder-klair/subwave)를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Docker Compose가 있는 Linux 호스트와 음악 라이브러리를 준비합니다. README는 Navidrome 0.62 이상을 권장합니다.",
+          "`curl -fsSL https://cli.getsubwave.com | sh` 를 실행한 뒤 `subwave setup`을 실행합니다.",
+          "또는 `ADMIN_USER`, `ADMIN_PASS`, `SITE_URL`을 설정한 `.env`와 `docker-compose.yml`을 사용해 `docker compose up -d`를 실행합니다.",
+          "`/onboarding`을 열고 음악 소스, 언어 모델, 음성을 고릅니다.",
+          "선택: `docker compose --profile tts-heavy up -d`로 음성 복제와 PocketTTS를 추가합니다."
         ]
       },
       "details": {
@@ -3232,11 +3811,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**호스트:** Docker Compose가 있는 Linux 컴퓨터 한 대, 또는 Mac·Linux의 데스크톱 앱.",
+          "**GPU:** 선택 사항이며 NVIDIA GPU를 CUDA로 쓸 수 있습니다.",
+          "**다운로드:** README 기준 분석 이미지 약 1.1GB, heavy 이미지 약 1.9GB, heavy 음성 서비스용 PyTorch 약 5~6GB가 추가됩니다.",
+          "**메모리:** 고정된 최소값은 제시되어 있지 않습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**평소 말로 신청:** 청취자가 곡을 요청하면 DJ가 라이브러리에서 고릅니다.",
+          "**한 주 편성:** 시간대마다 페르소나와 분위기를 정합니다.",
+          "**코너 추가:** 날씨와 뉴스 스킬은 관리 콘솔에서 고쳐 쓸 수 있습니다.",
+          "**비공개 운영:** 비공개 방송국 모드는 플레이어를 비밀번호로 보호합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**컨테이너를 다시 만들지 않고 관리자 로그인을 바꾸기.** [업데이트 안내](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md)에 따르면 값은 루트 `.env` 파일에서 읽습니다.",
+          "**비밀번호를 반복해서 틀리기.** 같은 안내에 따르면 열 번 실패하면 15분간 로그인이 잠깁니다.",
+          "**컨테이너는 정상인데 소리가 안 남.** 안내는 Liquidsoap을 지목합니다. 방송 로그와 `state/logs/radio.log`를 확인한 뒤 방송 서비스를 다시 시작합니다.",
+          "**백업 없이 이전 버전으로 되돌리기.** 라이브러리 데이터베이스는 앞으로만 마이그레이션되므로 업그레이드 전에 백업합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개인정보 처리방침에 따르면 SUB/WAVE 앱에는 계정, 분석, 광고, 제3자 추적기가 없으며, 방송국 서버는 그 방송국을 운영하는 사람이 운영합니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**개인정보 처리방침에 따르면 SUB/WAVE 앱에는 계정, 분석, 광고, 제3자 추적기가 없으며, 방송국 서버는 그 방송국을 운영하는 사람이 운영합니다.**"
         ],
         "items": [
           "2026년 10월 30일에 갱신된 방침은 방송국 목록이 내 기기에 남고, 최근 300줄의 재생 로그는 메모리에만 있으며 공유할 때만 휴대폰을 떠난다고 말합니다. 운영 회사, 주소, 준거법 국가는 적혀 있지 않습니다.",
@@ -3303,7 +3912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "유지보수되고 있나요?",
-            "a": "날짜상 그렇습니다. 방송국 소프트웨어 v1.39.0과 데스크톱 앱 v0.17.1이 모두 2026년 12월 22일에 공개되었고, iPhone과 Android 앱도 같은 주에 업데이트되었습니다. 저장소는 2026년 5월에 만들어졌습니다."
+            "a": "날짜상 그렇습니다. 방송국 소프트웨어 v1.41.0과 데스크톱 앱 v0.20.0이 모두 2026년 12월 29일에 공개되었고, iPhone과 Android 청취자 앱이 스토어에 있습니다. 저장소는 2026년 5월에 만들어졌습니다."
           }
         ]
       },
@@ -3325,7 +3934,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[설정 안내](https://www.getsubwave.com/setup) — 설치와 초기 설정.",
           "[개인정보 처리방침](https://www.getsubwave.com/privacy) — 앱이 수집하는 정보.",
           "[이용약관](https://www.getsubwave.com/terms) — 음악에 대한 운영자의 책임.",
-          "[릴리스 v1.39.0](https://github.com/perminder-klair/subwave/releases/tag/v1.39.0) — 버전과 공개일."
+          "[릴리스 v1.41.0](https://github.com/perminder-klair/subwave/releases/tag/v1.41.0) — 현재 버전과 공개일.",
+          "[업데이트 및 문제 해결 안내](https://github.com/perminder-klair/subwave/blob/main/docs/updating.md) — 업그레이드와 복구 절차."
         ]
       },
       "relatedReading": {
@@ -3338,5 +3948,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

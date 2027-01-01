@@ -5,7 +5,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -13,17 +13,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-25",
     "originalSource": "https://mikaphone.com",
     "nugget": {
-      "angle": "acts without asking by default",
-      "fact": "Autonomous mode is on by default: Mika does not ask first, including the confirm before paying, placing calls and uninstalling apps.",
-      "sourceUrl": "https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md",
-      "readDate": "2026-12-25"
+      "angle": "Working in the background",
+      "fact": "The README says Mika works on a hidden background screen, so you keep using your phone as usual.",
+      "sourceUrl": "https://github.com/wangzan101/Mika",
+      "readDate": "2027-01-01"
     },
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika Android Agent: It Acts Without Asking by Default",
-    "seoTitle": "Mika Android Agent: It Acts Without Asking by Default",
-    "intro": "Mika is a free, open-source AI agent for Android that operates apps and websites for you. PromptQuorum has not installed or tested it; this review uses the maker's own pages.",
-    "metaDescription": "Mika is a free Android AI agent that runs on your phone. Autonomous mode is on by default, so check the permission settings, model options and risks.",
-    "twitterDescription": "Mika runs an AI agent on your Android phone. By default it acts without asking. What to change before you let it pay or call.",
+    "title": "Mika Review: Android AI Agent Working in the Background",
+    "seoTitle": "Mika Review: Android AI Agent Working in the Background",
+    "intro": "Mika is a free, open-source AI agent for Android that operates apps and websites for you. This review draws on the maker’s own pages and releases.",
+    "metaDescription": "Mika review: a free Android AI agent that runs tasks on a hidden background screen while you keep using your phone. Setup and local models.",
+    "twitterDescription": "Mika review: a free Android agent that works through your apps in the background, with your own choice of model.",
     "audience": "Android users who want to know what Mika can do on their phone, which model it needs and what to switch off first.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -40,11 +40,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika (version 0.1.73, released 24 December 2026) is a free, Apache-2.0 licensed Android app that runs an AI agent on the phone and operates other apps for you.** **Autonomous mode is switched on by default, so change that setting before you let it near money.**",
+    "leadAnswerBlock": "**Mika is a free Android agent that works through your apps on a hidden background screen, so you can keep using your phone.** It is Apache-2.0 licensed; version 0.1.74 was released on 29 December 2026. Autonomous mode is on by default, so switch it off if you want to confirm payments and calls.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Mika need a cloud model?",
-        "answer": "No. The agent runs on the phone, but Mika ships no model: you connect a provider, or point it at Ollama or LM Studio on a computer in your local network.",
+        "answer": "No. Mika ships no model, but you can connect Ollama or LM Studio on your local network, or run llama.cpp on the phone itself, per the [models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md). Cloud providers work too.",
         "bullets": [
           "Chat, web and files work from Android 10; operating apps needs Android 12 or later.",
           "The main model must support tool calling.",
@@ -72,12 +72,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Mika",
+        "anchor": "setup"
+      },
+      {
         "label": "Requirements",
         "anchor": "requirements"
       },
       {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -120,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.1.73 was published on 24 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 0.1.74 was released on 29 December 2026, so no stale-project warning applies.",
           "Model: none included; presets cover many providers, plus Ollama, LM Studio and custom endpoints.",
           "Licence: Apache-2.0; the APK also contains PRoot under GPL-2.0-or-later.",
           "Status: the maker calls it an early public beta, tested mainly on one Android 14 phone."
@@ -128,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Sources read on 25 December 2026; PromptQuorum has not installed or tested Mika."
+            "text": "Not hands-on tested: this review rests on the project’s repository, documentation and releases."
           }
         ]
       },
@@ -140,8 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Default behaviour: per the [modes page](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md), Autonomous mode skips the confirmation before paying, placing calls and uninstalling or clearing apps. Sending SMS and posting messages are not confirmed in either mode.",
           "Account risk: the [disclaimer](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md) says automating third-party apps may break their terms and lead to restrictions or bans.",
           "Install friction: the APK is sideloaded, and the [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md) says Google Play Protect or Samsung Auto Blocker can block it because of the permissions it asks for.",
-          "Alternatives: [PhoneClaw](/power-local-llm/phoneclaw-review) for iPhone, [Phone Harness](/power-local-llm/phone-harness-review) to drive a phone from a coding agent.",
-          "What this page adds: the default permissions, the local-model route and the limits in one place."
+          "Alternatives: [PhoneClaw](/power-local-llm/phoneclaw-review) for iPhone, [Phone Harness](/power-local-llm/phone-harness-review) to drive a phone from a coding agent."
         ]
       },
       "overview": {
@@ -165,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Download",
-            "How to get it": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK (about 166 MB for arm64)"
+            "How to get it": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "Option": "Price",
@@ -183,8 +198,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Option": "Source code",
             "How to get it": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Mika",
+        "content": [
+          "**These steps follow the README and [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md).**"
         ],
-        "note": "On 25 December 2026 the website download button still pointed to version 0.1.67; the Releases page had 0.1.73."
+        "numberedItems": [
+          "Download the APK from GitHub Releases and install it.",
+          "Open Settings, then Model, and add a provider or local server.",
+          "For app control, run the Set up phone control wizard and pair Wireless debugging once.",
+          "Run Settings, Phone control, Compatibility self-check.",
+          "Turn Autonomous mode off under Settings, Phone control, if you want confirmations ([modes](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -220,6 +248,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "content": [
+          "**Local servers have presets, per the [models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md).**"
+        ],
+        "items": [
+          "**Ollama:** enter the computer’s address on your Wi-Fi, for example `http://192.168.1.10:11434/v1`.",
+          "**LM Studio:** choose Local models and change the prefilled address to your computer.",
+          "**llama.cpp on the phone:** load a GGUF model in llama-server at `http://127.0.0.1:8080/v1` and match the context length.",
+          "**Requirement:** the model and its chat template must support tool calls."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features",
@@ -231,18 +272,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Replay.** The app shows the steps it took and token use per day."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Order food:** tell it to stop before checkout, as the README example does.",
+          "**Research:** compare two phones in a table from web sources.",
+          "**Paperwork:** combine receipt photos into one PDF.",
+          "**Schedule:** run a daily check of GitHub issues."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Install blocked.** Per the FAQ, Play Protect or Samsung Auto Blocker can stop the APK.",
+          "**Wireless debugging off after changing Wi-Fi.** Enable it once and allow the network.",
+          "**Locked phone.** On Android 12 with a PIN or password, tasks cannot run while locked; pattern locks cannot be unlocked.",
+          "**Payment and password screens.** Screenshots are blocked there, so take over by hand."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**Per the maker there is no Mika server: what you say and what is on screen go only to the model provider you set up.** API keys are stored encrypted on the phone, and memories and conversations stay on the device, though Android backup can carry them to another phone.",
           "With a cloud provider, screen contents and screenshots reach that provider. A model on your own network keeps them there; the app warns when an unencrypted address is outside your LAN."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "These are the maker's statements. PromptQuorum has not inspected the app's network traffic."
-          }
         ]
       },
       "vsAlternatives": {
@@ -274,8 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "License": "MIT",
             "Key difference": "Agent on the phone; model in cloud or on your server"
           }
-        ],
-        "note": "None of these was tested against Mika; check each project page before choosing."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -302,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Mika is a wide-ranging, actively updated open-source agent for Android users who accept an early beta. Its defaults are generous: switch Autonomous mode off, keep important accounts away from it and read the disclaimer first. PromptQuorum has not tested how reliably it completes tasks."
+        "content": "Mika is a wide-ranging, actively updated open-source agent for Android users who accept an early beta. Switch Autonomous mode off, keep important accounts away from it and read the disclaimer first."
       },
       "sources": {
         "id": "sources",
@@ -313,7 +367,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Autonomous and Ask modes](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[Models and sign-in](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[Disclaimer, data and privacy](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[Releases](https://github.com/wangzan101/Mika/releases)"
+          "[Releases](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -330,13 +386,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika Android Agent: It Acts Without Asking by Default",
-      "description": "Mika is a free Android AI agent that runs on your phone. Autonomous mode is on by default, so check the permission settings, model options and risks.",
+      "headline": "Mika Review: Android AI Agent Working in the Background",
+      "description": "Mika review: a free Android AI agent that runs tasks on a hidden background screen while you keep using your phone. Setup and local models.",
       "url": "https://www.promptquorum.com/power-local-llm/mika-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -385,18 +463,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika für Android: Handelt ab Werk ohne Rückfrage",
-    "seoTitle": "Mika für Android: Handelt ab Werk ohne Rückfrage",
-    "intro": "Mika ist ein kostenloser, quelloffener KI-Agent für Android, der Apps und Websites für Sie bedient. PromptQuorum hat ihn nicht installiert oder getestet; dieses Review stützt sich auf die Angaben des Anbieters.",
-    "metaDescription": "Mika ist ein kostenloser KI-Agent für Android, der auf dem Telefon läuft. Ab Werk fragt er nicht nach: Einstellungen, Modelle und Risiken im Überblick.",
-    "twitterDescription": "Mika ist ein KI-Agent auf Ihrem Android-Telefon und handelt ab Werk ohne Rückfrage. Das sollten Sie vorher umstellen.",
+    "title": "Mika Review: Android-KI-Agent, der im Hintergrund arbeitet",
+    "seoTitle": "Mika Review: Android-KI-Agent, der im Hintergrund arbeitet",
+    "intro": "Mika ist ein kostenloser Open-Source-KI-Agent für Android, der Apps und Websites für Sie bedient. Diese Rezension stützt sich auf die Seiten und Releases des Herstellers.",
+    "metaDescription": "Mika-Review: ein kostenloser Android-KI-Agent, der Aufgaben auf einem verborgenen Hintergrundbildschirm erledigt, während Sie das Telefon nutzen.",
+    "twitterDescription": "Mika: kostenloser Android-Agent, der Apps im Hintergrund bedient, mit einem Modell Ihrer Wahl.",
     "audience": "Android-Nutzer, die wissen möchten, was Mika auf dem Telefon tut, welches Modell nötig ist und was man zuerst abschalten sollte.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -413,16 +491,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika (Version 0.1.73, veröffentlicht am 24. Dezember 2026) ist eine kostenlose Android-App unter Apache-2.0, die einen KI-Agenten auf dem Telefon ausführt und andere Apps für Sie bedient.** **Der autonome Modus ist ab Werk aktiv; stellen Sie ihn um, bevor es um Geld geht.**",
+    "leadAnswerBlock": "**Mika ist ein kostenloser Android-Agent, der Ihre Apps auf einem verborgenen Hintergrundbildschirm bedient, sodass Sie das Telefon weiter nutzen können.** Er steht unter Apache 2.0; Version 0.1.74 erschien am 29. Dezember 2026. Der autonome Modus ist ab Werk an; schalten Sie ihn aus, wenn Sie Zahlungen und Anrufe bestätigen wollen.",
     "quickAnswerTop": {
       "de": {
         "question": "Braucht Mika ein Cloud-Modell?",
-        "answer": "Nein. Der Agent läuft auf dem Telefon, bringt aber kein Modell mit: Sie verbinden einen Anbieter oder verweisen auf Ollama beziehungsweise LM Studio auf einem Rechner im lokalen Netz.",
+        "answer": "Nein. Mika bringt kein Modell mit, aber Sie können Ollama oder LM Studio im lokalen Netz anbinden oder laut [Modell-Anleitung](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md) llama.cpp auf dem Telefon selbst betreiben. Cloud-Anbieter gehen auch.",
         "bullets": [
-          "Chat, Web und Dateien ab Android 10; für die App-Steuerung ist Android 12 oder neuer nötig.",
+          "Chat, Web und Dateien ab Android 10; Apps bedienen ab Android 12.",
           "Das Hauptmodell muss Tool Calling unterstützen.",
-          "Laut Anbieter gibt es keinen Mika-Server; Daten gehen an den von Ihnen eingerichteten Modellanbieter.",
-          "Der Anbieter warnt, dass diese Art der App-Steuerung gegen deren Nutzungsbedingungen verstoßen kann."
+          "Laut Hersteller gibt es keinen Mika-Server; Daten gehen an den von Ihnen eingerichteten Modellanbieter.",
+          "Der Hersteller warnt, dass das Bedienen fremder Apps deren Nutzungsbedingungen verletzen kann."
         ],
         "updatedDate": "2026-12"
       }
@@ -445,12 +523,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Mika einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Voraussetzungen",
         "anchor": "requirements"
       },
       {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -493,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.1.73 erschien am 24. Dezember 2026, daher gilt keine Warnung vor einem stillstehenden Projekt.",
+          "Pflege: Version 0.1.74 erschien am 29. Dezember 2026, daher gilt keine Veraltungswarnung.",
           "Modell: keines enthalten; Vorlagen für viele Anbieter sowie Ollama, LM Studio und eigene Endpunkte.",
           "Lizenz: Apache-2.0; das APK enthält außerdem PRoot unter GPL-2.0-or-later.",
           "Stand: Der Anbieter nennt es eine frühe öffentliche Beta, hauptsächlich auf einem Android-14-Telefon getestet."
@@ -501,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Quellen gelesen am 25. Dezember 2026; PromptQuorum hat Mika weder installiert noch getestet."
+            "text": "Nicht selbst getestet: Diese Rezension beruht auf Repository, Dokumentation und Releases des Projekts."
           }
         ]
       },
@@ -513,8 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voreinstellung: Laut [Seite zu den Modi](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md) entfällt im autonomen Modus die Bestätigung vor Zahlungen, Anrufen und dem Deinstallieren oder Leeren von Apps. SMS und Nachrichten werden in keinem Modus bestätigt.",
           "Kontorisiko: Der [Haftungsausschluss](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md) sagt, dass das Automatisieren fremder Apps deren Bedingungen verletzen und zu Sperren führen kann.",
           "Installationshürde: Das APK wird manuell installiert; laut [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md) können Google Play Protect oder Samsung Auto Blocker es wegen der Berechtigungen blockieren.",
-          "Alternativen: [PhoneClaw](/de/power-local-llm/phoneclaw-review) für das iPhone, [Phone Harness](/de/power-local-llm/phone-harness-review), um ein Telefon von einem Coding-Agenten steuern zu lassen.",
-          "Was diese Seite ergänzt: Voreinstellungen, der Weg zum lokalen Modell und die Grenzen an einer Stelle."
+          "Alternativen: [PhoneClaw](/de/power-local-llm/phoneclaw-review) für das iPhone, [Phone Harness](/de/power-local-llm/phone-harness-review), um ein Telefon von einem Coding-Agenten steuern zu lassen."
         ]
       },
       "overview": {
@@ -538,7 +631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Download",
-            "So bekommen Sie es": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK (etwa 166 MB für arm64)"
+            "So bekommen Sie es": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "Option": "Preis",
@@ -556,8 +649,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Option": "Quellcode",
             "So bekommen Sie es": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Mika einrichten",
+        "content": [
+          "**Die Schritte folgen README und [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md).**"
         ],
-        "note": "Am 25. Dezember 2026 verwies der Download-Knopf der Website noch auf Version 0.1.67; unter Releases lag 0.1.73."
+        "numberedItems": [
+          "APK aus den GitHub Releases laden und installieren.",
+          "Unter Einstellungen, Modell einen Anbieter oder lokalen Server hinzufügen.",
+          "Für die App-Steuerung den Assistenten Set up phone control ausführen und Wireless Debugging einmal koppeln.",
+          "Unter Einstellungen, Phone control den Kompatibilitätstest starten.",
+          "Dort den autonomen Modus ausschalten, wenn Sie Rückfragen wollen ([Modi](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -593,6 +699,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "content": [
+          "**Laut [Modell-Anleitung](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md) gibt es Voreinstellungen für lokale Server.**"
+        ],
+        "items": [
+          "**Ollama:** die Adresse des Rechners im WLAN eintragen, etwa `http://192.168.1.10:11434/v1`.",
+          "**LM Studio:** Local models wählen und die vorausgefüllte Adresse auf den Rechner ändern.",
+          "**llama.cpp auf dem Telefon:** GGUF-Modell in llama-server unter `http://127.0.0.1:8080/v1` laden und die Kontextlänge angleichen.",
+          "**Voraussetzung:** Modell und Chat-Template müssen Tool Calls unterstützen."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funktionen",
@@ -604,18 +723,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Nachvollziehen.** Die App zeigt die ausgeführten Schritte und den Tokenverbrauch pro Tag."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Essen bestellen:** wie im README-Beispiel ausdrücklich vor der Bezahlung stoppen lassen.",
+          "**Recherche:** zwei Telefone anhand von Webquellen in einer Tabelle vergleichen.",
+          "**Belege:** Fotos von Quittungen zu einem PDF zusammenfügen.",
+          "**Zeitplan:** täglich GitHub-Issues prüfen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Installation blockiert.** Laut FAQ können Play Protect oder Samsung Auto Blocker die APK stoppen.",
+          "**Wireless Debugging nach WLAN-Wechsel aus.** Einmal aktivieren und das Netz erlauben.",
+          "**Gesperrtes Telefon.** Unter Android 12 mit PIN oder Passwort laufen keine Aufgaben; Muster-Sperren lassen sich nicht entsperren.",
+          "**Zahlungs- und Passwortbildschirme.** Dort sind Screenshots gesperrt; selbst übernehmen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Laut Anbieter gibt es keinen Mika-Server: Was Sie sagen und was auf dem Bildschirm steht, geht nur an den eingerichteten Modellanbieter.** API-Schlüssel liegen verschlüsselt auf dem Telefon, Erinnerungen und Unterhaltungen bleiben auf dem Gerät, können aber per Android-Backup auf ein anderes Telefon gelangen.",
           "Bei einem Cloud-Anbieter erreichen Bildschirminhalte und Screenshots diesen Anbieter. Ein Modell im eigenen Netz behält sie dort; liegt eine unverschlüsselte Adresse außerhalb des LAN, warnt die App."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Das sind Angaben des Anbieters. PromptQuorum hat den Netzwerkverkehr der App nicht untersucht."
-          }
         ]
       },
       "vsAlternatives": {
@@ -647,8 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lizenz": "MIT",
             "Wichtigster Unterschied": "Agent auf dem Telefon; Modell in der Cloud oder auf eigenem Server"
           }
-        ],
-        "note": "Keine dieser Lösungen wurde gegen Mika getestet; prüfen Sie vor der Wahl die jeweilige Projektseite."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -675,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Mika ist ein breit angelegter, aktiv gepflegter Open-Source-Agent für Android-Nutzer, die eine frühe Beta akzeptieren. Die Voreinstellungen sind großzügig: Schalten Sie den autonomen Modus ab, halten Sie wichtige Konten fern und lesen Sie zuerst den Haftungsausschluss. Wie zuverlässig er Aufgaben erledigt, hat PromptQuorum nicht getestet."
+        "content": "Mika ist ein breit angelegter, aktiv gepflegter Open-Source-Agent für Android-Nutzer, die eine frühe Beta akzeptieren. Autonomen Modus ausschalten, wichtige Konten fernhalten und zuerst den Haftungshinweis lesen."
       },
       "sources": {
         "id": "sources",
@@ -686,7 +818,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Autonomer Modus und Rückfragemodus](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[Modelle und Anmeldung](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[Haftungsausschluss, Daten und Datenschutz](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[Releases](https://github.com/wangzan101/Mika/releases)"
+          "[Releases](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -703,13 +837,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika für Android: Handelt ab Werk ohne Rückfrage",
-      "description": "Mika ist ein kostenloser KI-Agent für Android, der auf dem Telefon läuft. Ab Werk fragt er nicht nach: Einstellungen, Modelle und Risiken im Überblick.",
+      "headline": "Mika Review: Android-KI-Agent, der im Hintergrund arbeitet",
+      "description": "Mika-Review: ein kostenloser Android-KI-Agent, der Aufgaben auf einem verborgenen Hintergrundbildschirm erledigt, während Sie das Telefon nutzen.",
       "url": "https://www.promptquorum.com/de/power-local-llm/mika-review",
       "inLanguage": "de",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -758,18 +914,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Agent Mika sur Android : il agit sans demander par défaut",
-    "seoTitle": "Agent Mika sur Android : il agit sans demander par défaut",
-    "intro": "Mika est un agent IA gratuit et open source pour Android qui manipule applications et sites à votre place. PromptQuorum ne l’a ni installé ni testé ; cet avis repose sur les pages de l’éditeur.",
-    "metaDescription": "Mika est un agent IA gratuit pour Android qui tourne sur le téléphone. Par défaut il agit sans demander : réglages, modèles et risques à connaître.",
-    "twitterDescription": "Mika est un agent IA sur votre téléphone Android et agit par défaut sans demander. Voici quoi modifier d’abord.",
+    "title": "Mika Review : agent IA Android en arrière-plan",
+    "seoTitle": "Mika Review : agent IA Android en arrière-plan",
+    "intro": "Mika est un agent IA gratuit et open source pour Android qui pilote des applications et des sites pour vous. Cet avis s'appuie sur les pages et versions publiées par l'éditeur.",
+    "metaDescription": "Avis Mika : un agent IA Android gratuit qui exécute des tâches sur un écran caché pendant que vous utilisez le téléphone. Installation et modèles locaux.",
+    "twitterDescription": "Mika : agent Android gratuit qui pilote vos applications en arrière-plan, avec le modèle de votre choix.",
     "audience": "Utilisateurs d’Android qui veulent savoir ce que fait Mika, quel modèle il lui faut et quel réglage désactiver en premier.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -786,16 +942,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika (version 0.1.73, publiée le 24 décembre 2026) est une application Android gratuite sous licence Apache-2.0 qui exécute un agent IA sur le téléphone et pilote d’autres applications.** **Le mode autonome est activé par défaut : changez ce réglage avant tout ce qui touche à l’argent.**",
+    "leadAnswerBlock": "**Mika est un agent Android gratuit qui agit dans vos applications sur un écran caché en arrière-plan : vous continuez à utiliser le téléphone.** Il est sous licence Apache 2.0 ; la version 0.1.74 date du 29 décembre 2026. Le mode autonome est activé par défaut : désactivez-le pour confirmer paiements et appels.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Mika a-t-il besoin d’un modèle dans le cloud ?",
-        "answer": "Non. L’agent tourne sur le téléphone mais ne fournit aucun modèle : vous connectez un fournisseur, ou visez Ollama ou LM Studio sur un ordinateur de votre réseau local.",
+        "question": "Mika a-t-il besoin d'un modèle cloud ?",
+        "answer": "Non. Aucun modèle n'est fourni, mais vous pouvez relier Ollama ou LM Studio sur votre réseau local, ou lancer llama.cpp sur le téléphone, selon le [guide des modèles](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md). Les services cloud fonctionnent aussi.",
         "bullets": [
-          "Chat, web et fichiers dès Android 10 ; le pilotage d’applications exige Android 12 ou plus.",
-          "Le modèle principal doit gérer l’appel d’outils.",
-          "Selon l’éditeur, il n’existe pas de serveur Mika ; les données vont au fournisseur que vous configurez.",
-          "L’éditeur avertit que piloter d’autres applications ainsi peut enfreindre leurs conditions d’utilisation."
+          "Discussion, web et fichiers dès Android 10 ; pilotage des applications dès Android 12.",
+          "Le modèle principal doit gérer l'appel d'outils.",
+          "L'éditeur affirme qu'il n'existe pas de serveur Mika ; les données vont au fournisseur de modèle choisi.",
+          "L'éditeur prévient que piloter d'autres applications peut enfreindre leurs conditions d'utilisation."
         ],
         "updatedDate": "2026-12"
       }
@@ -818,12 +974,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Comment installer Mika",
+        "anchor": "setup"
+      },
+      {
         "label": "Configuration requise",
         "anchor": "requirements"
       },
       {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d'utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -866,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 0.1.73 date du 24 décembre 2026, aucune alerte de projet à l’abandon ne s’applique.",
+          "Maintenance : la version 0.1.74 date du 29 décembre 2026, aucun avertissement d'abandon ne s'applique.",
           "Modèle : aucun n’est inclus ; préréglages pour de nombreux fournisseurs, plus Ollama, LM Studio et points d’accès personnalisés.",
           "Licence : Apache-2.0 ; l’APK contient aussi PRoot sous GPL-2.0-or-later.",
           "Statut : l’éditeur parle d’une bêta publique précoce, testée surtout sur un téléphone sous Android 14."
@@ -874,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Sources consultées le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Mika."
+            "text": "Non testé en pratique : cet avis repose sur le dépôt, la documentation et les versions du projet."
           }
         ]
       },
@@ -886,8 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Comportement par défaut : selon la [page des modes](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md), le mode autonome supprime la confirmation avant un paiement, un appel ou la désinstallation et l’effacement d’applications. Les SMS et messages ne sont confirmés dans aucun mode.",
           "Risque pour vos comptes : selon l’[avertissement légal](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md), automatiser des applications tierces peut violer leurs conditions et entraîner des restrictions ou des bannissements.",
           "Installation : l’APK s’installe hors boutique, et la [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md) indique que Google Play Protect ou Samsung Auto Blocker peuvent le bloquer à cause des autorisations demandées.",
-          "Alternatives : [PhoneClaw](/fr/power-local-llm/phoneclaw-review) sur iPhone, [Phone Harness](/fr/power-local-llm/phone-harness-review) pour piloter un téléphone depuis un agent de code.",
-          "Ce que cette page apporte : les réglages par défaut, la voie du modèle local et les limites au même endroit."
+          "Alternatives : [PhoneClaw](/fr/power-local-llm/phoneclaw-review) sur iPhone, [Phone Harness](/fr/power-local-llm/phone-harness-review) pour piloter un téléphone depuis un agent de code."
         ]
       },
       "overview": {
@@ -911,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Téléchargement",
-            "Comment l’obtenir": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK (environ 166 Mo en arm64)"
+            "Comment l’obtenir": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "Option": "Prix",
@@ -929,8 +1100,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Option": "Code source",
             "Comment l’obtenir": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Comment installer Mika",
+        "content": [
+          "**Ces étapes suivent le README et la [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md).**"
         ],
-        "note": "Le 25 décembre 2026, le bouton de téléchargement du site pointait encore vers la version 0.1.67 ; la page Releases proposait la 0.1.73."
+        "numberedItems": [
+          "Téléchargez l'APK depuis les GitHub Releases et installez-le.",
+          "Dans Réglages, Modèle, ajoutez un fournisseur ou un serveur local.",
+          "Pour piloter les applications, lancez l'assistant Set up phone control et associez le débogage sans fil une fois.",
+          "Dans Réglages, Phone control, lancez le test de compatibilité.",
+          "Désactivez-y le mode autonome pour être consulté ([modes](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -966,6 +1150,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "content": [
+          "**Des préréglages existent pour les serveurs locaux, selon le [guide des modèles](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md).**"
+        ],
+        "items": [
+          "**Ollama :** saisissez l'adresse de l'ordinateur sur le Wi-Fi, par exemple `http://192.168.1.10:11434/v1`.",
+          "**LM Studio :** choisissez Local models et remplacez l'adresse préremplie par celle de l'ordinateur.",
+          "**llama.cpp sur le téléphone :** chargez un modèle GGUF dans llama-server sur `http://127.0.0.1:8080/v1` et alignez la longueur de contexte.",
+          "**Condition :** le modèle et son gabarit de discussion doivent gérer les appels d'outils."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions",
@@ -977,18 +1174,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Relecture.** L’application montre les étapes effectuées et la consommation de tokens par jour."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d'utilisation",
+        "items": [
+          "**Commander un repas :** demandez-lui de s'arrêter avant le paiement, comme dans l'exemple du README.",
+          "**Recherche :** comparer deux téléphones dans un tableau à partir du web.",
+          "**Papiers :** réunir des photos de reçus dans un PDF.",
+          "**Planification :** vérifier chaque jour des tickets GitHub."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Installation bloquée.** Selon la FAQ, Play Protect ou Samsung Auto Blocker peuvent arrêter l'APK.",
+          "**Débogage sans fil coupé après changement de Wi-Fi.** Activez-le une fois et autorisez le réseau.",
+          "**Téléphone verrouillé.** Sous Android 12 avec code ou mot de passe, les tâches ne tournent pas ; le schéma ne peut pas être déverrouillé.",
+          "**Écrans de paiement et de mot de passe.** Les captures y sont bloquées : reprenez la main."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**Selon l’éditeur, il n’y a pas de serveur Mika : ce que vous dites et ce qui est à l’écran ne part que vers le fournisseur de modèle configuré.** Les clés API sont chiffrées sur le téléphone, souvenirs et conversations restent sur l’appareil, mais la sauvegarde Android peut les transférer vers un autre téléphone.",
           "Avec un fournisseur cloud, le contenu d’écran et les captures lui parviennent. Un modèle sur votre réseau les garde chez vous ; l’application avertit si une adresse non chiffrée sort du réseau local."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Il s’agit des déclarations de l’éditeur. PromptQuorum n’a pas inspecté le trafic réseau de l’application."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1020,8 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licence": "MIT",
             "Différence principale": "Agent sur le téléphone ; modèle cloud ou serveur perso"
           }
-        ],
-        "note": "Aucune de ces solutions n’a été comparée en test à Mika ; consultez chaque page de projet avant de choisir."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1048,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Mika est un agent open source ambitieux et activement mis à jour, pour les utilisateurs d’Android qui acceptent une bêta précoce. Ses réglages par défaut sont permissifs : désactivez le mode autonome, tenez vos comptes importants à l’écart et lisez d’abord l’avertissement. PromptQuorum n’a pas testé sa fiabilité."
+        "content": "Mika est un agent open source complet et activement mis à jour, pour les utilisateurs Android qui acceptent une bêta précoce. Désactivez le mode autonome, tenez les comptes importants à l'écart et lisez d'abord l'avertissement."
       },
       "sources": {
         "id": "sources",
@@ -1059,7 +1269,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Modes autonome et avec confirmation](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[Modèles et connexion](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[Avertissement, données et confidentialité](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[Versions publiées](https://github.com/wangzan101/Mika/releases)"
+          "[Versions publiées](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -1076,13 +1288,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Agent Mika sur Android : il agit sans demander par défaut",
-      "description": "Mika est un agent IA gratuit pour Android qui tourne sur le téléphone. Par défaut il agit sans demander : réglages, modèles et risques à connaître.",
+      "headline": "Mika Review : agent IA Android en arrière-plan",
+      "description": "Avis Mika : un agent IA Android gratuit qui exécute des tâches sur un écran caché pendant que vous utilisez le téléphone. Installation et modèles locaux.",
       "url": "https://www.promptquorum.com/fr/power-local-llm/mika-review",
       "inLanguage": "fr",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1131,18 +1365,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika en Android: por defecto actúa sin preguntarte",
-    "seoTitle": "Mika en Android: por defecto actúa sin preguntarte",
-    "intro": "Mika es un agente de IA gratuito y de código abierto para Android que maneja apps y webs por ti. PromptQuorum no lo ha instalado ni probado; este análisis se basa en las páginas del creador.",
-    "metaDescription": "Mika es un agente de IA gratuito para Android que se ejecuta en el teléfono. Por defecto actúa sin preguntar: revisa ajustes, modelos y riesgos.",
-    "twitterDescription": "Mika es un agente de IA en tu Android y por defecto actúa sin preguntar. Esto es lo que conviene cambiar antes.",
+    "title": "Mika Review: agente de IA para Android en segundo plano",
+    "seoTitle": "Mika Review: agente de IA para Android en segundo plano",
+    "intro": "Mika es un agente de IA gratuito y de código abierto para Android que maneja apps y webs por ti. Esta reseña se basa en las páginas y versiones publicadas por el desarrollador.",
+    "metaDescription": "Reseña de Mika: un agente de IA gratuito para Android que hace tareas en una pantalla oculta mientras usas el teléfono. Instalación y modelos locales.",
+    "twitterDescription": "Mika: agente gratuito para Android que maneja tus apps en segundo plano, con el modelo que elijas.",
     "audience": "Usuarios de Android que quieren saber qué hace Mika, qué modelo necesita y qué ajuste desactivar primero.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1159,16 +1393,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika (versión 0.1.73, publicada el 24 de diciembre de 2026) es una app de Android gratuita con licencia Apache-2.0 que ejecuta un agente de IA en el teléfono y maneja otras apps.** **El modo autónomo viene activado: cambia ese ajuste antes de dejarle tocar dinero.**",
+    "leadAnswerBlock": "**Mika es un agente gratuito para Android que trabaja en tus apps en una pantalla oculta, así puedes seguir usando el teléfono.** Tiene licencia Apache 2.0; la versión 0.1.74 salió el 29 de diciembre de 2026. El modo autónomo viene activado: desactívalo si quieres confirmar pagos y llamadas.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Necesita Mika un modelo en la nube?",
-        "answer": "No. El agente corre en el teléfono, pero no incluye modelo: conectas un proveedor o lo apuntas a Ollama o LM Studio en un equipo de tu red local.",
+        "answer": "No. No incluye ningún modelo, pero puedes conectar Ollama o LM Studio en tu red local, o ejecutar llama.cpp en el propio teléfono, según la [guía de modelos](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md). También admite proveedores en la nube.",
         "bullets": [
-          "Chat, web y archivos desde Android 10; para manejar apps hace falta Android 12 o posterior.",
+          "Chat, web y archivos desde Android 10; manejar apps requiere Android 12 o posterior.",
           "El modelo principal debe admitir llamadas a herramientas.",
-          "Según el creador no hay servidor de Mika; los datos van al proveedor que configures.",
-          "El creador advierte que manejar otras apps así puede incumplir sus condiciones de uso."
+          "El desarrollador dice que no hay servidor de Mika; los datos van al proveedor de modelo que configures.",
+          "El desarrollador advierte que manejar otras apps así puede incumplir sus condiciones de uso."
         ],
         "updatedDate": "2026-12"
       }
@@ -1191,12 +1425,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Mika",
+        "anchor": "setup"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
       },
       {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1239,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.1.73 es del 24 de diciembre de 2026, así que no aplica ningún aviso de proyecto abandonado.",
+          "Mantenimiento: la versión 0.1.74 salió el 29 de diciembre de 2026, así que no se aplica aviso de abandono.",
           "Modelo: no incluye ninguno; hay ajustes para muchos proveedores, además de Ollama, LM Studio y direcciones propias.",
           "Licencia: Apache-2.0; el APK también incluye PRoot bajo GPL-2.0-or-later.",
           "Estado: el creador lo llama beta pública temprana, probada sobre todo en un teléfono con Android 14."
@@ -1247,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Fuentes consultadas el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Mika."
+            "text": "No probado de forma práctica: esta reseña se basa en el repositorio, la documentación y las versiones del proyecto."
           }
         ]
       },
@@ -1259,8 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Comportamiento por defecto: según la [página de modos](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md), el modo autónomo omite la confirmación antes de pagar, llamar y desinstalar o vaciar apps. Los SMS y mensajes no se confirman en ningún modo.",
           "Riesgo para tus cuentas: el [aviso legal](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md) dice que automatizar apps de terceros puede incumplir sus condiciones y provocar restricciones o bloqueos.",
           "Instalación: el APK se instala fuera de la tienda y las [preguntas frecuentes](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md) indican que Google Play Protect o Samsung Auto Blocker pueden bloquearlo por los permisos que pide.",
-          "Alternativas: [PhoneClaw](/es/power-local-llm/phoneclaw-review) para iPhone, [Phone Harness](/es/power-local-llm/phone-harness-review) para manejar un teléfono desde un agente de programación.",
-          "Lo que añade esta página: los ajustes por defecto, la vía del modelo local y los límites en un solo lugar."
+          "Alternativas: [PhoneClaw](/es/power-local-llm/phoneclaw-review) para iPhone, [Phone Harness](/es/power-local-llm/phone-harness-review) para manejar un teléfono desde un agente de programación."
         ]
       },
       "overview": {
@@ -1284,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opción": "Descarga",
-            "Cómo obtenerlo": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK (unos 166 MB en arm64)"
+            "Cómo obtenerlo": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "Opción": "Precio",
@@ -1302,8 +1551,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Opción": "Código fuente",
             "Cómo obtenerlo": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Mika",
+        "content": [
+          "**Los pasos siguen el README y las [preguntas frecuentes](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md).**"
         ],
-        "note": "El 25 de diciembre de 2026 el botón de descarga de la web seguía apuntando a la versión 0.1.67; en Releases estaba la 0.1.73."
+        "numberedItems": [
+          "Descarga el APK de GitHub Releases e instálalo.",
+          "En Ajustes, Modelo, añade un proveedor o un servidor local.",
+          "Para controlar apps, ejecuta el asistente Set up phone control y vincula la depuración inalámbrica una vez.",
+          "En Ajustes, Phone control, ejecuta la autocomprobación de compatibilidad.",
+          "Desactiva allí el modo autónomo si quieres confirmaciones ([modos](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1339,6 +1601,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "content": [
+          "**Hay preajustes para servidores locales, según la [guía de modelos](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md).**"
+        ],
+        "items": [
+          "**Ollama:** escribe la dirección del ordenador en tu Wi-Fi, por ejemplo `http://192.168.1.10:11434/v1`.",
+          "**LM Studio:** elige Local models y cambia la dirección predefinida por la del ordenador.",
+          "**llama.cpp en el teléfono:** carga un modelo GGUF en llama-server en `http://127.0.0.1:8080/v1` e iguala la longitud de contexto.",
+          "**Requisito:** el modelo y su plantilla de chat deben admitir llamadas a herramientas."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones",
@@ -1350,18 +1625,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Repaso.** La app muestra los pasos realizados y los tokens usados por día."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Pedir comida:** pídele que pare antes del pago, como en el ejemplo del README.",
+          "**Investigación:** compara dos teléfonos en una tabla con fuentes web.",
+          "**Papeleo:** une fotos de recibos en un PDF.",
+          "**Programación:** revisa a diario incidencias de GitHub."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Instalación bloqueada.** Según las preguntas frecuentes, Play Protect o Samsung Auto Blocker pueden frenar el APK.",
+          "**Depuración inalámbrica apagada al cambiar de Wi-Fi.** Actívala una vez y permite la red.",
+          "**Teléfono bloqueado.** En Android 12 con PIN o contraseña no se ejecutan tareas; el patrón no se puede desbloquear.",
+          "**Pantallas de pago y contraseña.** Las capturas están bloqueadas; toma el control."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**Según el creador no hay servidor de Mika: lo que dices y lo que aparece en pantalla solo va al proveedor de modelo configurado.** Las claves se guardan cifradas en el teléfono, y recuerdos y conversaciones se quedan en el dispositivo, aunque la copia de Android puede llevarlos a otro teléfono.",
           "Con un proveedor en la nube, el contenido de pantalla y las capturas le llegan. Un modelo en tu red los mantiene ahí; la app avisa si una dirección sin cifrar está fuera de la red local."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Son declaraciones del creador. PromptQuorum no ha inspeccionado el tráfico de red de la app."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1393,8 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licencia": "MIT",
             "Diferencia principal": "Agente en el teléfono; modelo en nube o tu servidor"
           }
-        ],
-        "note": "Ninguna de estas opciones se probó frente a Mika; revisa cada proyecto antes de elegir."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1421,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Mika es un agente de código abierto amplio y con actualizaciones activas, para usuarios de Android que acepten una beta temprana. Sus ajustes iniciales son permisivos: desactiva el modo autónomo, mantén lejos las cuentas importantes y lee antes el aviso legal. PromptQuorum no ha probado su fiabilidad."
+        "content": "Mika es un agente de código abierto amplio y actualizado con frecuencia para usuarios de Android que aceptan una beta temprana. Desactiva el modo autónomo, aparta las cuentas importantes y lee antes el descargo."
       },
       "sources": {
         "id": "sources",
@@ -1432,7 +1720,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Modos autónomo y con confirmación](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[Modelos e inicio de sesión](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[Aviso, datos y privacidad](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[Versiones publicadas](https://github.com/wangzan101/Mika/releases)"
+          "[Versiones publicadas](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -1449,13 +1739,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika en Android: por defecto actúa sin preguntarte",
-      "description": "Mika es un agente de IA gratuito para Android que se ejecuta en el teléfono. Por defecto actúa sin preguntar: revisa ajustes, modelos y riesgos.",
+      "headline": "Mika Review: agente de IA para Android en segundo plano",
+      "description": "Reseña de Mika: un agente de IA gratuito para Android que hace tareas en una pantalla oculta mientras usas el teléfono. Instalación y modelos locales.",
       "url": "https://www.promptquorum.com/es/power-local-llm/mika-review",
       "inLanguage": "es",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1504,18 +1816,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika no Android: age sem perguntar por padrão de fábrica",
-    "seoTitle": "Mika no Android: age sem perguntar por padrão de fábrica",
-    "intro": "O Mika é um agente de IA gratuito e de código aberto para Android que opera apps e sites para você. O PromptQuorum não o instalou nem testou; esta análise usa as páginas do próprio desenvolvedor.",
-    "metaDescription": "Mika é um agente de IA gratuito para Android que roda no celular. Por padrão ele age sem perguntar: veja ajustes, modelos e riscos antes de usar.",
-    "twitterDescription": "O Mika é um agente de IA no seu Android e por padrão age sem perguntar. Veja o que mudar antes.",
+    "title": "Mika Review: agente de IA Android que age em segundo plano",
+    "seoTitle": "Mika Review: agente de IA Android que age em segundo plano",
+    "intro": "O Mika é um agente de IA gratuito e de código aberto para Android que opera apps e sites por você. Esta análise se baseia nas páginas e versões publicadas pelo desenvolvedor.",
+    "metaDescription": "Análise do Mika: um agente de IA gratuito para Android que faz tarefas numa tela oculta enquanto você usa o celular. Instalação e modelos locais.",
+    "twitterDescription": "Mika: agente gratuito para Android que opera seus apps em segundo plano, com o modelo que você escolher.",
     "audience": "Usuários de Android que querem saber o que o Mika faz no celular, qual modelo precisa e qual ajuste desligar primeiro.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1532,16 +1844,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**O Mika (versão 0.1.73, publicada em 24 de dezembro de 2026) é um app Android gratuito sob Apache-2.0 que executa um agente de IA no celular e opera outros apps.** **O modo autônomo vem ligado: mude esse ajuste antes de deixá-lo mexer com dinheiro.**",
+    "leadAnswerBlock": "**O Mika é um agente gratuito para Android que trabalha nos seus apps numa tela oculta em segundo plano, então você continua usando o celular.** Tem licença Apache 2.0; a versão 0.1.74 saiu em 29 de dezembro de 2026. O modo autônomo vem ligado: desligue-o para confirmar pagamentos e ligações.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Mika precisa de um modelo na nuvem?",
-        "answer": "Não. O agente roda no celular, mas não traz modelo: você conecta um provedor ou aponta para o Ollama ou LM Studio em um computador da sua rede local.",
+        "answer": "Não. Ele não traz modelo, mas você pode conectar Ollama ou LM Studio na rede local, ou rodar llama.cpp no próprio celular, segundo o [guia de modelos](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md). Provedores na nuvem também funcionam.",
         "bullets": [
           "Chat, web e arquivos a partir do Android 10; operar apps exige Android 12 ou mais recente.",
-          "O modelo principal precisa suportar chamada de ferramentas.",
-          "Segundo o desenvolvedor, não há servidor do Mika; os dados vão para o provedor que você configurar.",
-          "O desenvolvedor avisa que operar outros apps assim pode violar os termos de uso deles."
+          "O modelo principal precisa suportar chamadas de ferramentas.",
+          "O desenvolvedor diz que não há servidor do Mika; os dados vão ao provedor de modelo configurado.",
+          "O desenvolvedor avisa que operar outros apps assim pode violar os termos deles."
         ],
         "updatedDate": "2026-12"
       }
@@ -1564,12 +1876,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Mika",
+        "anchor": "setup"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
       },
       {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1612,7 +1940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.1.73 é de 24 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 0.1.74 saiu em 29 de dezembro de 2026, então não há aviso de abandono.",
           "Modelo: nenhum incluído; há predefinições para muitos provedores, além de Ollama, LM Studio e endereços próprios.",
           "Licença: Apache-2.0; o APK também traz o PRoot sob GPL-2.0-or-later.",
           "Situação: o desenvolvedor o chama de beta pública inicial, testada principalmente em um celular com Android 14."
@@ -1620,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Fontes lidas em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o Mika."
+            "text": "Sem teste prático: esta análise se baseia no repositório, na documentação e nas versões do projeto."
           }
         ]
       },
@@ -1632,8 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Comportamento padrão: segundo a [página de modos](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md), o modo autônomo dispensa a confirmação antes de pagar, ligar e desinstalar ou limpar apps. SMS e mensagens não são confirmados em nenhum modo.",
           "Risco para suas contas: o [aviso legal](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md) diz que automatizar apps de terceiros pode violar os termos deles e gerar restrições ou banimentos.",
           "Instalação: o APK é instalado fora da loja, e o [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md) informa que o Google Play Protect ou o Samsung Auto Blocker podem bloqueá-lo por causa das permissões.",
-          "Alternativas: [PhoneClaw](/pt/power-local-llm/phoneclaw-review) para iPhone, [Phone Harness](/pt/power-local-llm/phone-harness-review) para operar um celular por um agente de código.",
-          "O que esta página acrescenta: os padrões de fábrica, o caminho do modelo local e os limites em um só lugar."
+          "Alternativas: [PhoneClaw](/pt/power-local-llm/phoneclaw-review) para iPhone, [Phone Harness](/pt/power-local-llm/phone-harness-review) para operar um celular por um agente de código."
         ]
       },
       "overview": {
@@ -1657,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opção": "Download",
-            "Como obter": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK (cerca de 166 MB em arm64)"
+            "Como obter": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "Opção": "Preço",
@@ -1675,8 +2002,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Opção": "Código-fonte",
             "Como obter": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Mika",
+        "content": [
+          "**Os passos seguem o README e o [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md).**"
         ],
-        "note": "Em 25 de dezembro de 2026 o botão de download do site ainda apontava para a versão 0.1.67; no Releases estava a 0.1.73."
+        "numberedItems": [
+          "Baixe o APK no GitHub Releases e instale.",
+          "Em Configurações, Modelo, adicione um provedor ou servidor local.",
+          "Para controlar apps, rode o assistente Set up phone control e emparelhe a depuração por Wi-Fi uma vez.",
+          "Em Configurações, Phone control, rode o autoteste de compatibilidade.",
+          "Ali, desligue o modo autônomo se quiser confirmações ([modos](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1712,6 +2052,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "content": [
+          "**Há predefinições para servidores locais, segundo o [guia de modelos](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md).**"
+        ],
+        "items": [
+          "**Ollama:** informe o endereço do computador no Wi-Fi, por exemplo `http://192.168.1.10:11434/v1`.",
+          "**LM Studio:** escolha Local models e troque o endereço preenchido pelo do computador.",
+          "**llama.cpp no celular:** carregue um modelo GGUF no llama-server em `http://127.0.0.1:8080/v1` e iguale o tamanho de contexto.",
+          "**Requisito:** o modelo e o template de chat precisam suportar chamadas de ferramentas."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos",
@@ -1723,18 +2076,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Revisão.** O app mostra os passos executados e os tokens usados por dia."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Pedir comida:** peça para parar antes do pagamento, como no exemplo do README.",
+          "**Pesquisa:** compare dois celulares em uma tabela com fontes da web.",
+          "**Papelada:** junte fotos de recibos em um PDF.",
+          "**Agendamento:** verifique diariamente issues do GitHub."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Instalação bloqueada.** Segundo o FAQ, Play Protect ou Samsung Auto Blocker podem barrar o APK.",
+          "**Depuração por Wi-Fi desligada ao trocar de rede.** Ative uma vez e permita a rede.",
+          "**Celular bloqueado.** No Android 12 com PIN ou senha, as tarefas não rodam; o padrão não pode ser desbloqueado.",
+          "**Telas de pagamento e senha.** As capturas são bloqueadas; assuma o controle."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**Segundo o desenvolvedor, não há servidor do Mika: o que você diz e o que está na tela só vai para o provedor de modelo configurado.** As chaves ficam criptografadas no celular, e memórias e conversas ficam no aparelho, mas o backup do Android pode levá-las para outro celular.",
           "Com um provedor na nuvem, o conteúdo da tela e as capturas chegam até ele. Um modelo na sua rede os mantém ali; o app avisa quando um endereço sem criptografia está fora da rede local."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "São declarações do desenvolvedor. O PromptQuorum não inspecionou o tráfego de rede do app."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1766,8 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licença": "MIT",
             "Principal diferença": "Agente no celular; modelo na nuvem ou no seu servidor"
           }
-        ],
-        "note": "Nenhuma dessas opções foi testada contra o Mika; confira cada projeto antes de escolher."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1794,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Mika é um agente de código aberto abrangente e atualizado com frequência, para usuários de Android que aceitem uma beta inicial. Os padrões são permissivos: desligue o modo autônomo, mantenha contas importantes longe e leia antes o aviso legal. O PromptQuorum não testou sua confiabilidade."
+        "content": "O Mika é um agente de código aberto abrangente e atualizado com frequência para usuários de Android que aceitam um beta inicial. Desligue o modo autônomo, deixe contas importantes fora e leia antes o aviso legal."
       },
       "sources": {
         "id": "sources",
@@ -1805,7 +2171,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Modos autônomo e com confirmação](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[Modelos e login](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[Aviso, dados e privacidade](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[Versões publicadas](https://github.com/wangzan101/Mika/releases)"
+          "[Versões publicadas](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -1822,13 +2190,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika no Android: age sem perguntar por padrão de fábrica",
-      "description": "Mika é um agente de IA gratuito para Android que roda no celular. Por padrão ele age sem perguntar: veja ajustes, modelos e riscos antes de usar.",
+      "headline": "Mika Review: agente de IA Android que age em segundo plano",
+      "description": "Análise do Mika: um agente de IA gratuito para Android que faz tarefas numa tela oculta enquanto você usa o celular. Instalação e modelos locais.",
       "url": "https://www.promptquorum.com/pt/power-local-llm/mika-review",
       "inLanguage": "pt-BR",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1877,18 +2267,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika：初期設定では確認せず実行するAndroidエージェント",
-    "seoTitle": "Mika：初期設定では確認せず実行するAndroidエージェント",
-    "intro": "Mikaはアプリやウェブサイトを代わりに操作する、無料でオープンソースのAndroid向けAIエージェントです。PromptQuorumはインストールもテストもしておらず、開発者の公開情報に基づいています。",
-    "metaDescription": "MikaはAndroid端末上で動く無料のAIエージェントです。初期設定では確認せずに操作します。使う前に見直す設定、対応モデル、注意点を整理しました。",
-    "twitterDescription": "MikaはAndroid上のAIエージェントで、初期設定では確認せずに実行します。先に変える設定を紹介します。",
+    "title": "Mika レビュー：裏で動くAndroid向けAIエージェント",
+    "seoTitle": "Mika レビュー：裏で動くAndroid向けAIエージェント",
+    "intro": "Mikaはアプリやウェブサイトを代わりに操作する、無料オープンソースのAndroid向けAIエージェントです。本レビューは開発者の公開ページとリリースに基づきます。",
+    "metaDescription": "Mikaのレビュー。スマホを使い続けながら、隠れた背景画面で作業を進める無料のAndroid向けAIエージェント。導入手順、ローカルモデル、必要条件。",
+    "twitterDescription": "Mika：アプリを裏で操作する無料のAndroidエージェント。モデルは自由に選べます。",
     "audience": "Mikaがスマホで何をするのか、どのモデルが必要で、最初にどの設定を切るべきかを知りたいAndroidユーザー。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1905,16 +2295,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika（バージョン0.1.73、2026年12月24日公開）はApache-2.0ライセンスの無料Androidアプリで、端末上でAIエージェントを動かし、ほかのアプリを操作します。** **自律モードは初期状態でオンです。お金が絡む操作の前に設定を変えてください。**",
+    "leadAnswerBlock": "**Mikaは隠れた背景画面でアプリを操作する無料のAndroidエージェントで、その間もスマホを使い続けられます。** ライセンスはApache 2.0、0.1.74は2026年12月29日公開です。自律モードは初期状態でオンなので、支払いや通話を確認したい場合はオフにしてください。",
     "quickAnswerTop": {
       "ja": {
-        "question": "クラウドのモデルは必須ですか？",
-        "answer": "いいえ。エージェントは端末で動きますがモデルは同梱されません。プロバイダーを接続するか、同じネットワーク内のパソコンのOllamaやLM Studioを指定します。",
+        "question": "Mikaにクラウドモデルは必要？",
+        "answer": "いいえ。モデルは同梱されませんが、[モデルガイド](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)によれば同じネットワークのOllamaやLM Studioに接続するか、スマホ上でllama.cppを動かせます。クラウドも使えます。",
         "bullets": [
-          "チャット・ウェブ・ファイル操作はAndroid 10以降、アプリ操作はAndroid 12以降が必要です。",
-          "メインのモデルはツール呼び出しに対応している必要があります。",
-          "開発者によるとMikaのサーバーはなく、データは設定したモデル提供元に送られます。",
-          "開発者は、この方法での操作が各アプリの利用規約に反する場合があると注意しています。"
+          "チャット、ウェブ、ファイルはAndroid 10以降。アプリ操作はAndroid 12以降。",
+          "メインのモデルはツール呼び出し対応が必要です。",
+          "開発者によればMikaのサーバーはなく、データは設定したモデル提供者に送られます。",
+          "他のアプリをこう操作すると利用規約に反する場合があると開発者は注意しています。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1937,12 +2327,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Mikaの導入方法",
+        "anchor": "setup"
+      },
+      {
         "label": "動作要件",
         "anchor": "requirements"
       },
       {
+        "label": "ローカルモデルへの対応",
+        "anchor": "local-models"
+      },
+      {
         "label": "主な機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1985,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "更新状況：バージョン0.1.73は2026年12月24日公開で、更新停止の警告は不要です。",
+          "保守状況：0.1.74は2026年12月29日公開のため、更新停止の警告は該当しません。",
           "モデル：同梱なし。多数のプロバイダーに加え、Ollama・LM Studio・独自の接続先を使えます。",
           "ライセンス：Apache-2.0。APKにはGPL-2.0-or-laterのPRootも含まれます。",
           "状況：開発者は初期の公開ベータ版とし、主にAndroid 14端末1台で確認しています。"
@@ -1993,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "出典は2026年12月25日に確認しました。PromptQuorumはMikaをインストール・テストしていません。"
+            "text": "実機テストはしていません。本レビューはプロジェクトのリポジトリ、ドキュメント、リリースに基づきます。"
           }
         ]
       },
@@ -2005,8 +2411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "初期動作：[モードの説明](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)によると、自律モードでは支払い・発信・アプリの削除やデータ消去の前に確認しません。SMSやメッセージ送信はどちらのモードでも確認されません。",
           "アカウントのリスク：[免責事項](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)は、他社アプリの自動操作が規約に反し、機能制限やアカウント停止を招く可能性を示しています。",
           "インストール：APKは直接導入します。[FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md)によると、権限の関係でGoogle Play ProtectやSamsungのAuto Blockerに止められることがあります。",
-          "代替候補：iPhoneなら[PhoneClaw](/ja/power-local-llm/phoneclaw-review)、コーディングエージェントからスマホを操作するなら[Phone Harness](/ja/power-local-llm/phone-harness-review)。",
-          "このページで分かること：初期設定、ローカルモデルの使い方、制限をまとめています。"
+          "代替候補：iPhoneなら[PhoneClaw](/ja/power-local-llm/phoneclaw-review)、コーディングエージェントからスマホを操作するなら[Phone Harness](/ja/power-local-llm/phone-harness-review)。"
         ]
       },
       "overview": {
@@ -2030,7 +2435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "ダウンロード",
-            "入手方法": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest)のAPK（arm64版は約166 MB）"
+            "入手方法": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "項目": "料金",
@@ -2048,8 +2453,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "項目": "ソースコード",
             "入手方法": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Mikaの導入方法",
+        "content": [
+          "**READMEと[FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md)に沿った手順です。**"
         ],
-        "note": "2026年12月25日時点で、公式サイトのダウンロードボタンは0.1.67のままで、Releasesには0.1.73がありました。"
+        "numberedItems": [
+          "GitHub ReleasesからAPKを入手してインストールする。",
+          "設定の「モデル」でプロバイダーかローカルサーバーを追加する。",
+          "アプリ操作にはSet up phone controlのウィザードを実行し、ワイヤレスデバッグを一度ペアリングする。",
+          "設定のPhone controlで互換性セルフチェックを実行する。",
+          "確認を求めてほしい場合は同じ画面で自律モードをオフにする（[モード](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)）。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2085,6 +2503,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデルへの対応",
+        "content": [
+          "**[モデルガイド](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)によれば、ローカルサーバー用のプリセットがあります。**"
+        ],
+        "items": [
+          "**Ollama：** 同じWi-FiのPCのアドレスを入力。例：`http://192.168.1.10:11434/v1`。",
+          "**LM Studio：** Local modelsを選び、初期入力のアドレスをPCのものに変える。",
+          "**スマホ上のllama.cpp：** `http://127.0.0.1:8080/v1`のllama-serverにGGUFモデルを読み込み、コンテキスト長を合わせる。",
+          "**条件：** モデルとチャットテンプレートがツール呼び出しに対応していること。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "主な機能",
@@ -2096,18 +2527,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**操作の確認。** 実行した手順と1日ごとのトークン使用量を表示します。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**料理の注文：** READMEの例のように、支払い前に止まるよう指示します。",
+          "**調査：** ウェブ情報から2台のスマホを表で比較。",
+          "**書類：** レシート写真を1つのPDFにまとめる。",
+          "**定期実行：** GitHubのIssueを毎日確認。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**インストールがブロックされる。** FAQによればPlayプロテクトやSamsungのAuto BlockerがAPKを止めることがあります。",
+          "**Wi-Fi変更後にワイヤレスデバッグが切れる。** 一度有効にしてネットワークを許可します。",
+          "**ロック中の端末。** PINやパスワード設定のAndroid 12では実行できず、パターンロックは解除できません。",
+          "**支払い・パスワード画面。** スクリーンショットが禁止されるため手動で引き継ぎます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**開発者によるとMikaのサーバーはなく、発言や画面内容は設定したモデル提供元にだけ送られます。** APIキーは端末内で暗号化され、記憶や会話は端末に残りますが、Androidのバックアップで別の端末へ移ることがあります。",
           "クラウドのモデルを使うと、画面内容やスクリーンショットがその事業者に届きます。自分のネットワーク内のモデルなら外に出ません。暗号化されていないLAN外の接続先には警告が出ます。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "以上は開発者の説明です。PromptQuorumはアプリの通信内容を確認していません。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -2139,8 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ライセンス": "MIT",
             "主な違い": "端末上のエージェント。モデルはクラウドか自前サーバー"
           }
-        ],
-        "note": "いずれもMikaと比較テストはしていません。選ぶ前に各プロジェクトを確認してください。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2167,7 +2611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "まとめ",
-        "content": "Mikaは初期ベータを受け入れられるAndroidユーザー向けの、機能が広く更新も活発なオープンソースのエージェントです。初期設定は積極的なので、自律モードを切り、重要なアカウントは使わず、先に免責事項を読んでください。作業の成功率はPromptQuorumでは確認していません。"
+        "content": "Mikaは機能が幅広く更新も活発なオープンソースエージェントで、初期ベータを受け入れられるAndroidユーザー向けです。自律モードを切り、重要なアカウントは避け、先に免責事項を読みましょう。"
       },
       "sources": {
         "id": "sources",
@@ -2178,7 +2622,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[自律モードと確認モード](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[モデルとログイン](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[免責・データ・プライバシー](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[リリース一覧](https://github.com/wangzan101/Mika/releases)"
+          "[リリース一覧](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -2195,13 +2641,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika：初期設定では確認せず実行するAndroidエージェント",
-      "description": "MikaはAndroid端末上で動く無料のAIエージェントです。初期設定では確認せずに操作します。使う前に見直す設定、対応モデル、注意点を整理しました。",
+      "headline": "Mika レビュー：裏で動くAndroid向けAIエージェント",
+      "description": "Mikaのレビュー。スマホを使い続けながら、隠れた背景画面で作業を進める無料のAndroid向けAIエージェント。導入手順、ローカルモデル、必要条件。",
       "url": "https://www.promptquorum.com/ja/power-local-llm/mika-review",
       "inLanguage": "ja",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -2250,18 +2718,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika 安卓 AI 智能体评测：默认不询问就直接操作",
-    "seoTitle": "Mika 安卓 AI 智能体评测：默认不询问就直接操作",
-    "intro": "Mika 是免费开源的安卓 AI 智能体，可代你操作应用和网页。PromptQuorum 未安装或测试过它，本文依据开发者公开资料。",
-    "metaDescription": "Mika 是运行在手机上的免费安卓 AI 智能体。它默认开启自主模式，付款、拨号前不再确认。本文整理使用前应检查的权限设置、可选模型和主要风险。",
-    "twitterDescription": "Mika 是安卓手机上的 AI 智能体，默认不询问就执行。使用前建议先改这项设置。",
+    "title": "Mika 评测：在后台运行的 Android AI 智能体",
+    "seoTitle": "Mika 评测：在后台运行的 Android AI 智能体",
+    "intro": "Mika 是一款免费开源的 Android AI 智能体，可代你操作应用和网站。本评测依据开发者公开的页面和版本发布。",
+    "metaDescription": "Mika 评测：一款免费的 Android AI 智能体，在隐藏的后台屏幕上执行任务，你可以照常使用手机。含安装步骤、本地模型和系统要求。",
+    "twitterDescription": "Mika：免费的 Android 智能体，在后台操作应用，模型自选。",
     "audience": "想了解 Mika 能在手机上做什么、需要什么模型、应先关闭哪项设置的安卓用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -2278,16 +2746,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika（版本 0.1.73，2026年12月24日发布）是采用 Apache-2.0 许可证的免费安卓应用，在手机上运行 AI 智能体并操作其他应用。** **自主模式默认开启，涉及金钱前请先修改设置。**",
+    "leadAnswerBlock": "**Mika 是免费的 Android 智能体，在隐藏的后台屏幕上操作应用，你可以照常使用手机。** 采用 Apache 2.0 许可，0.1.74 版发布于 2026 年 12 月 29 日。自主模式默认开启，如需在付款和通话前确认，请将其关闭。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Mika 必须用云端模型吗？",
-        "answer": "不必。智能体在手机上运行，但不附带模型：你可以连接服务商，或指向局域网内电脑上的 Ollama、LM Studio。",
+        "question": "Mika 需要云端模型吗？",
+        "answer": "不需要。它不自带模型，但据[模型指南](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)，可连接局域网中的 Ollama 或 LM Studio，或直接在手机上运行 llama.cpp，也支持云端服务商。",
         "bullets": [
-          "聊天、网页和文件功能需 Android 10 以上；操作应用需 Android 12 以上。",
+          "聊天、网页和文件需 Android 10 起；操作应用需 Android 12 及以上。",
           "主模型必须支持工具调用。",
-          "开发者称没有 Mika 服务器，数据只发给你配置的模型服务商。",
-          "开发者提醒，这样操作第三方应用可能违反其服务条款。"
+          "开发者称没有 Mika 服务器，数据只发给你设置的模型服务商。",
+          "开发者提醒，以此方式操作其他应用可能违反其服务条款。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2310,12 +2778,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Mika",
+        "anchor": "setup"
+      },
+      {
         "label": "运行要求",
         "anchor": "requirements"
       },
       {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "主要功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2358,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.1.73 于 2026年12月24日发布，不适用停更警告。",
+          "维护情况：0.1.74 版发布于 2026 年 12 月 29 日，无需停更提醒。",
           "模型：不内置；提供多家服务商预设，也支持 Ollama、LM Studio 和自定义接口。",
           "许可证：Apache-2.0；APK 中还包含 GPL-2.0-or-later 的 PRoot。",
           "阶段：开发者称其为早期公开测试版，主要在一台 Android 14 手机上测试过。"
@@ -2366,7 +2850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "来源查阅日期为2026年12月25日；PromptQuorum 未安装或测试过 Mika。"
+            "text": "未经实机测试：本评测依据项目仓库、文档和版本发布。"
           }
         ]
       },
@@ -2378,8 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "默认行为：据[模式说明](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)，自主模式下付款、拨打电话、卸载或清除应用数据前都不再确认。发短信和发消息在两种模式下都不确认。",
           "账号风险：[免责声明](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)指出，自动化操作第三方应用可能违反其条款，导致功能受限或封号。",
           "安装门槛：APK 需自行安装，[常见问题](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md)称 Google Play Protect 或三星 Auto Blocker 可能因权限要求拦截。",
-          "替代选择：iPhone 可看 [PhoneClaw](/zh/power-local-llm/phoneclaw-review)，让编程智能体操控手机可看 [Phone Harness](/zh/power-local-llm/phone-harness-review)。",
-          "本页补充：默认设置、本地模型接法和限制汇总。"
+          "替代选择：iPhone 可看 [PhoneClaw](/zh/power-local-llm/phoneclaw-review)，让编程智能体操控手机可看 [Phone Harness](/zh/power-local-llm/phone-harness-review)。"
         ]
       },
       "overview": {
@@ -2403,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "下载",
-            "获取方式": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest) 的 APK（arm64 约 166 MB）"
+            "获取方式": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "项目": "价格",
@@ -2421,8 +2904,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "项目": "源代码",
             "获取方式": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Mika",
+        "content": [
+          "**步骤依据 README 和[常见问题](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md)。**"
         ],
-        "note": "2026年12月25日时，官网下载按钮仍指向 0.1.67 版，Releases 页面已有 0.1.73。"
+        "numberedItems": [
+          "从 GitHub Releases 下载 APK 并安装。",
+          "在设置的“模型”中添加服务商或本地服务器。",
+          "要操作应用，运行 Set up phone control 向导并配对一次无线调试。",
+          "在设置的 Phone control 中运行兼容性自检。",
+          "如需确认提示，在此关闭自主模式（[模式说明](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)）。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2458,6 +2954,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "content": [
+          "**据[模型指南](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)，本地服务器有预设。**"
+        ],
+        "items": [
+          "**Ollama：** 填写同一 Wi-Fi 下电脑的地址，例如 `http://192.168.1.10:11434/v1`。",
+          "**LM Studio：** 选择 Local models，把预填地址改为电脑地址。",
+          "**手机上的 llama.cpp：** 在 `http://127.0.0.1:8080/v1` 的 llama-server 中加载 GGUF 模型，并使上下文长度一致。",
+          "**要求：** 模型及其聊天模板需支持工具调用。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "主要功能",
@@ -2469,18 +2978,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**回放。** 可查看执行过的步骤和每日 token 用量。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**点外卖：** 像 README 示例那样，要求它在结账前停下。",
+          "**调研：** 根据网页资料把两款手机做成对比表。",
+          "**文件：** 将收据照片合并为一个 PDF。",
+          "**定时任务：** 每天检查 GitHub Issue。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**安装被拦截。** 常见问题称 Play 保护机制或三星 Auto Blocker 可能阻止 APK。",
+          "**换 Wi-Fi 后无线调试关闭。** 手动开启一次并允许该网络。",
+          "**锁屏状态。** 设有 PIN 或密码的 Android 12 无法在锁屏时执行任务；图案锁无法自动解锁。",
+          "**支付和密码界面。** 此处禁止截屏，需手动接管。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**开发者称没有 Mika 服务器：你说的话和屏幕内容只发给你配置的模型服务商。** API 密钥在手机上加密保存，记忆和对话留在设备上，但 Android 备份可能把它们带到另一台手机。",
           "使用云端服务商时，屏幕内容和截图会传给对方。使用自己网络内的模型则不外传；若未加密地址在局域网之外，应用会给出提示。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "以上为开发者的说法。PromptQuorum 未检查该应用的网络流量。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -2512,8 +3035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "许可证": "MIT",
             "主要区别": "智能体在手机上；模型在云端或自建服务器"
           }
-        ],
-        "note": "以上工具均未与 Mika 做过对比测试，选择前请查看各项目页面。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2540,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Mika 是功能广、更新勤的开源安卓智能体，适合能接受早期测试版的用户。默认设置很放手：请关闭自主模式，别让它碰重要账号，并先读免责声明。PromptQuorum 未测试其任务完成的可靠性。"
+        "content": "Mika 功能广、更新活跃，适合能接受早期测试版的 Android 用户。请关闭自主模式，避免让它接触重要账户，并先阅读免责声明。"
       },
       "sources": {
         "id": "sources",
@@ -2551,7 +3073,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[自主模式与询问模式](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[模型与登录](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[免责、数据与隐私](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[版本发布](https://github.com/wangzan101/Mika/releases)"
+          "[版本发布](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -2568,13 +3092,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika 安卓 AI 智能体评测：默认不询问就直接操作",
-      "description": "Mika 是运行在手机上的免费安卓 AI 智能体。它默认开启自主模式，付款、拨号前不再确认。本文整理使用前应检查的权限设置、可选模型和主要风险。",
+      "headline": "Mika 评测：在后台运行的 Android AI 智能体",
+      "description": "Mika 评测：一款免费的 Android AI 智能体，在隐藏的后台屏幕上执行任务，你可以照常使用手机。含安装步骤、本地模型和系统要求。",
       "url": "https://www.promptquorum.com/zh/power-local-llm/mika-review",
       "inLanguage": "zh",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -2623,18 +3169,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "وكيل Mika لأندرويد: ينفّذ الأوامر دون سؤال افتراضياً",
-    "seoTitle": "وكيل Mika لأندرويد: ينفّذ الأوامر دون سؤال افتراضياً",
-    "intro": "Mika وكيل ذكاء اصطناعي مجاني ومفتوح المصدر لأندرويد يشغّل التطبيقات والمواقع نيابةً عنك. لم تثبّته PromptQuorum ولم تختبره؛ تعتمد هذه المراجعة على صفحات المطوّر.",
-    "metaDescription": "Mika وكيل ذكاء اصطناعي مجاني يعمل على هاتف أندرويد وينفّذ دون سؤال افتراضياً. راجع الإعدادات والنماذج والمخاطر قبل استخدامه.",
-    "twitterDescription": "Mika وكيل ذكاء اصطناعي على هاتف أندرويد ينفّذ دون سؤال افتراضياً. غيّر هذا الإعداد أولاً.",
+    "title": "Mika مراجعة: وكيل ذكاء اصطناعي لأندرويد يعمل في الخلفية",
+    "seoTitle": "Mika مراجعة: وكيل ذكاء اصطناعي لأندرويد يعمل في الخلفية",
+    "intro": "Mika وكيل ذكاء اصطناعي مجاني مفتوح المصدر لأندرويد يشغّل التطبيقات والمواقع نيابةً عنك. تستند هذه المراجعة إلى صفحات المطوّر وإصداراته.",
+    "metaDescription": "مراجعة Mika: وكيل مجاني لأندرويد ينفذ المهام على شاشة خلفية مخفية بينما تستخدم هاتفك. التثبيت والنماذج المحلية والمتطلبات.",
+    "twitterDescription": "Mika: وكيل مجاني لأندرويد يشغّل تطبيقاتك في الخلفية بالنموذج الذي تختاره.",
     "audience": "مستخدمو أندرويد الذين يريدون معرفة ما يفعله Mika على الهاتف، وأي نموذج يحتاج، وما ينبغي إيقافه أولاً.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2651,16 +3197,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika (الإصدار 0.1.73، صدر في 24 ديسمبر 2026) تطبيق أندرويد مجاني بترخيص Apache-2.0 يشغّل وكيلاً ذكياً على الهاتف ويتحكم بتطبيقات أخرى.** **الوضع المستقل مفعّل افتراضياً، فغيّره قبل أي عملية تتعلق بالمال.**",
+    "leadAnswerBlock": "**Mika وكيل مجاني لأندرويد يعمل داخل تطبيقاتك على شاشة خلفية مخفية، فتواصل استخدام هاتفك.** رخصته Apache 2.0، وصدر الإصدار 0.1.74 في 29 ديسمبر 2026. الوضع المستقل مفعّل افتراضياً، فأوقفه إن أردت تأكيد المدفوعات والمكالمات.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يحتاج Mika إلى نموذج سحابي؟",
-        "answer": "لا. يعمل الوكيل على الهاتف لكنه لا يتضمن نموذجاً: تربطه بمزوّد، أو توجّهه إلى Ollama أو LM Studio على حاسوب في شبكتك المحلية.",
+        "answer": "لا. لا يأتي بنموذج، لكن يمكنك ربط Ollama أو LM Studio على شبكتك المحلية أو تشغيل llama.cpp على الهاتف نفسه وفق [دليل النماذج](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md). كما يعمل مع المزوّدين السحابيين.",
         "bullets": [
-          "الدردشة والويب والملفات من أندرويد 10، والتحكم بالتطبيقات يتطلب أندرويد 12 أو أحدث.",
+          "المحادثة والويب والملفات من أندرويد 10، وتشغيل التطبيقات من أندرويد 12.",
           "يجب أن يدعم النموذج الرئيسي استدعاء الأدوات.",
-          "يقول المطوّر إنه لا يوجد خادم لـ Mika، وتذهب البيانات إلى المزوّد الذي تضبطه.",
-          "يحذّر المطوّر من أن التحكم بالتطبيقات بهذه الطريقة قد يخالف شروط استخدامها."
+          "يقول المطوّر إنه لا يوجد خادم Mika، وتذهب البيانات إلى مزوّد النموذج الذي تضبطه.",
+          "يحذّر المطوّر من أن تشغيل تطبيقات أخرى بهذه الطريقة قد يخالف شروطها."
         ],
         "updatedDate": "2026-12"
       }
@@ -2683,12 +3229,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية تثبيت Mika",
+        "anchor": "setup"
+      },
+      {
         "label": "المتطلبات",
         "anchor": "requirements"
       },
       {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2731,7 +3293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.1.73 في 24 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: صدر الإصدار 0.1.74 في 29 ديسمبر 2026، فلا ينطبق تحذير التوقف.",
           "النموذج: لا يتضمن أي نموذج؛ توجد إعدادات جاهزة لمزوّدين كثيرين إضافةً إلى Ollama وLM Studio ونقاط اتصال مخصصة.",
           "الترخيص: Apache-2.0، وتتضمن حزمة APK أيضاً PRoot برخصة GPL-2.0-or-later.",
           "الحالة: يصفه المطوّر بأنه نسخة تجريبية عامة مبكرة، اختُبرت أساساً على هاتف أندرويد 14 واحد."
@@ -2739,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "قُرئت المصادر في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum تطبيق Mika ولم تختبره."
+            "text": "لم يُختبر عملياً: تستند هذه المراجعة إلى مستودع المشروع وتوثيقه وإصداراته."
           }
         ]
       },
@@ -2751,8 +3313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "السلوك الافتراضي: وفق [صفحة الأوضاع](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)، يتجاوز الوضع المستقل التأكيد قبل الدفع والاتصال وإلغاء تثبيت التطبيقات أو مسحها. ولا تُؤكَّد الرسائل النصية في أي وضع.",
           "خطر على حساباتك: يذكر [إخلاء المسؤولية](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md) أن أتمتة تطبيقات الغير قد تخالف شروطها وتؤدي إلى تقييد الحساب أو حظره.",
           "صعوبة التثبيت: تُثبَّت حزمة APK يدوياً، وتفيد [الأسئلة الشائعة](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md) بأن Google Play Protect أو Samsung Auto Blocker قد يمنعانها بسبب الأذونات.",
-          "البدائل: [PhoneClaw](/ar/power-local-llm/phoneclaw-review) على آيفون، و[Phone Harness](/ar/power-local-llm/phone-harness-review) للتحكم بالهاتف من وكيل برمجة.",
-          "ما تضيفه هذه الصفحة: الإعدادات الافتراضية وطريقة النموذج المحلي والقيود في مكان واحد."
+          "البدائل: [PhoneClaw](/ar/power-local-llm/phoneclaw-review) على آيفون، و[Phone Harness](/ar/power-local-llm/phone-harness-review) للتحكم بالهاتف من وكيل برمجة."
         ]
       },
       "overview": {
@@ -2776,7 +3337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخيار": "التنزيل",
-            "طريقة الحصول عليه": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest)، ملف APK (نحو 166 ميغابايت لـ arm64)"
+            "طريقة الحصول عليه": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "الخيار": "السعر",
@@ -2794,8 +3355,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الخيار": "الشيفرة المصدرية",
             "طريقة الحصول عليه": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت Mika",
+        "content": [
+          "**تتبع الخطوات ملف README و[الأسئلة الشائعة](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md).**"
         ],
-        "note": "في 25 ديسمبر 2026 كان زر التنزيل في الموقع لا يزال يشير إلى 0.1.67، بينما توفّر 0.1.73 في صفحة الإصدارات."
+        "numberedItems": [
+          "نزّل ملف APK من GitHub Releases وثبّته.",
+          "من الإعدادات ثم النموذج أضف مزوّداً أو خادماً محلياً.",
+          "للتحكم بالتطبيقات شغّل معالج Set up phone control واقرن تصحيح الأخطاء اللاسلكي مرة واحدة.",
+          "من الإعدادات ثم Phone control شغّل فحص التوافق.",
+          "أوقف الوضع المستقل من المكان نفسه إن أردت التأكيدات ([الأوضاع](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2831,6 +3405,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "content": [
+          "**توجد إعدادات جاهزة للخوادم المحلية وفق [دليل النماذج](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md).**"
+        ],
+        "items": [
+          "**Ollama:** أدخل عنوان الحاسوب على شبكة Wi-Fi مثل `http://192.168.1.10:11434/v1`.",
+          "**LM Studio:** اختر Local models وغيّر العنوان المعبأ إلى عنوان الحاسوب.",
+          "**llama.cpp على الهاتف:** حمّل نموذج GGUF في llama-server على `http://127.0.0.1:8080/v1` ووحّد طول السياق.",
+          "**الشرط:** أن يدعم النموذج وقالب المحادثة استدعاء الأدوات."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات",
@@ -2842,18 +3429,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**مراجعة الخطوات.** يعرض التطبيق ما نفّذه واستهلاك الرموز يومياً."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**طلب طعام:** اطلب منه التوقف قبل الدفع كما في مثال README.",
+          "**بحث:** قارن هاتفين في جدول من مصادر الويب.",
+          "**أوراق:** اجمع صور الإيصالات في ملف PDF.",
+          "**جدولة:** فحص يومي لمشكلات GitHub."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**حظر التثبيت.** وفق الأسئلة الشائعة قد يوقف Play Protect أو Samsung Auto Blocker الملف.",
+          "**توقف التصحيح اللاسلكي بعد تغيير الشبكة.** فعّله مرة واسمح للشبكة.",
+          "**الهاتف المقفل.** على أندرويد 12 برمز أو كلمة مرور لا تعمل المهام، ولا يمكن فتح قفل النمط.",
+          "**شاشات الدفع وكلمة المرور.** لقطات الشاشة محظورة فيها، فتولَّ الأمر يدوياً."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**يقول المطوّر إنه لا يوجد خادم لـ Mika: ما تقوله وما يظهر على الشاشة يذهب فقط إلى المزوّد الذي ضبطته.** تُحفظ مفاتيح API مشفّرة على الهاتف، وتبقى الذكريات والمحادثات على الجهاز، لكن النسخ الاحتياطي في أندرويد قد ينقلها إلى هاتف آخر.",
           "مع مزوّد سحابي يصله محتوى الشاشة ولقطاتها. أما النموذج داخل شبكتك فيبقيها لديك، وينبهك التطبيق إذا كان العنوان غير المشفّر خارج الشبكة المحلية."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذه تصريحات المطوّر، ولم تفحص PromptQuorum حركة بيانات التطبيق."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2885,8 +3486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الترخيص": "MIT",
             "الفرق الرئيسي": "وكيل على الهاتف؛ النموذج سحابي أو على خادمك"
           }
-        ],
-        "note": "لم تُقارَن هذه الأدوات بـ Mika بالاختبار؛ راجع صفحة كل مشروع قبل الاختيار."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2913,7 +3513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Mika وكيل مفتوح المصدر واسع الإمكانات ويُحدَّث باستمرار، لمن يقبل نسخة تجريبية مبكرة على أندرويد. إعداداته الأولية متساهلة: أوقف الوضع المستقل، وأبعد حساباتك المهمة، واقرأ إخلاء المسؤولية أولاً. لم تختبر PromptQuorum مدى موثوقيته."
+        "content": "Mika وكيل مفتوح المصدر واسع الإمكانات ونشط التحديث لمستخدمي أندرويد الذين يقبلون نسخة تجريبية مبكرة. أوقف الوضع المستقل وأبعد الحسابات المهمة واقرأ إخلاء المسؤولية أولاً."
       },
       "sources": {
         "id": "sources",
@@ -2924,7 +3524,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[الوضع المستقل ووضع السؤال](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[النماذج وتسجيل الدخول](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[إخلاء المسؤولية والبيانات والخصوصية](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[الإصدارات](https://github.com/wangzan101/Mika/releases)"
+          "[الإصدارات](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -2941,13 +3543,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "وكيل Mika لأندرويد: ينفّذ الأوامر دون سؤال افتراضياً",
-      "description": "Mika وكيل ذكاء اصطناعي مجاني يعمل على هاتف أندرويد وينفّذ دون سؤال افتراضياً. راجع الإعدادات والنماذج والمخاطر قبل استخدامه.",
+      "headline": "Mika مراجعة: وكيل ذكاء اصطناعي لأندرويد يعمل في الخلفية",
+      "description": "مراجعة Mika: وكيل مجاني لأندرويد ينفذ المهام على شاشة خلفية مخفية بينما تستخدم هاتفك. التثبيت والنماذج المحلية والمتطلبات.",
       "url": "https://www.promptquorum.com/ar/power-local-llm/mika-review",
       "inLanguage": "ar",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -2996,18 +3620,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Mika 안드로이드 에이전트: 기본값은 묻지 않고 실행",
-    "seoTitle": "Mika 안드로이드 에이전트: 기본값은 묻지 않고 실행",
-    "intro": "Mika는 앱과 웹사이트를 대신 조작하는 무료 오픈소스 안드로이드 AI 에이전트입니다. PromptQuorum은 설치하거나 테스트하지 않았으며 개발자의 공개 자료를 바탕으로 합니다.",
-    "metaDescription": "Mika는 휴대폰에서 실행되는 무료 안드로이드 AI 에이전트입니다. 기본값은 확인 없이 실행하므로 사용 전 설정, 모델 선택, 위험 요소를 정리했습니다.",
-    "twitterDescription": "Mika는 안드로이드의 AI 에이전트로 기본 설정에서는 묻지 않고 실행합니다. 먼저 바꿀 설정을 소개합니다.",
+    "title": "Mika 리뷰: 백그라운드에서 일하는 안드로이드 AI 에이전트",
+    "seoTitle": "Mika 리뷰: 백그라운드에서 일하는 안드로이드 AI 에이전트",
+    "intro": "Mika는 앱과 웹사이트를 대신 조작하는 무료 오픈소스 안드로이드 AI 에이전트입니다. 이 리뷰는 개발자의 공개 페이지와 릴리스를 바탕으로 합니다.",
+    "metaDescription": "Mika 리뷰: 휴대폰을 계속 쓰는 동안 숨은 배경 화면에서 작업하는 무료 안드로이드 AI 에이전트. 설치, 로컬 모델, 요구 사항.",
+    "twitterDescription": "Mika: 앱을 백그라운드에서 조작하는 무료 안드로이드 에이전트. 모델은 직접 고릅니다.",
     "audience": "Mika가 휴대폰에서 무엇을 하고 어떤 모델이 필요하며 무엇부터 꺼야 하는지 알고 싶은 안드로이드 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -3024,16 +3648,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "Android"
     ],
-    "leadAnswerBlock": "**Mika(버전 0.1.73, 2026년 12월 24일 출시)는 Apache-2.0 라이선스의 무료 안드로이드 앱으로, 휴대폰에서 AI 에이전트를 실행해 다른 앱을 조작합니다.** **자율 모드가 기본으로 켜져 있으므로 돈이 걸린 작업 전에 설정을 바꾸십시오.**",
+    "leadAnswerBlock": "**Mika는 숨은 배경 화면에서 앱을 조작하는 무료 안드로이드 에이전트라서, 그동안 휴대폰을 계속 쓸 수 있습니다.** Apache 2.0 라이선스이며 0.1.74는 2026년 12월 29일에 출시됐습니다. 자율 모드가 기본으로 켜져 있으니 결제와 통화를 확인하려면 끄세요.",
     "quickAnswerTop": {
       "ko": {
-        "question": "클라우드 모델이 꼭 필요합니까?",
-        "answer": "아닙니다. 에이전트는 휴대폰에서 실행되지만 모델은 포함되지 않습니다. 제공업체를 연결하거나 같은 네트워크의 컴퓨터에 있는 Ollama 또는 LM Studio를 지정합니다.",
+        "question": "Mika에 클라우드 모델이 필요한가요?",
+        "answer": "아니요. 모델은 포함되지 않지만, [모델 안내서](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)에 따르면 같은 네트워크의 Ollama나 LM Studio에 연결하거나 휴대폰에서 llama.cpp를 돌릴 수 있습니다. 클라우드 제공업체도 쓸 수 있습니다.",
         "bullets": [
-          "채팅, 웹, 파일은 Android 10부터, 앱 조작은 Android 12 이상이 필요합니다.",
+          "채팅, 웹, 파일은 안드로이드 10부터, 앱 조작은 12 이상이 필요합니다.",
           "주 모델은 도구 호출을 지원해야 합니다.",
-          "개발자에 따르면 Mika 서버는 없으며 데이터는 설정한 모델 제공업체로만 전송됩니다.",
-          "개발자는 이런 방식의 앱 조작이 해당 앱의 이용 약관에 어긋날 수 있다고 경고합니다."
+          "개발자에 따르면 Mika 서버는 없고 데이터는 설정한 모델 제공업체로 갑니다.",
+          "개발자는 이런 방식의 타 앱 조작이 이용 약관을 어길 수 있다고 알립니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -3056,12 +3680,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Mika 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "요구 사양",
         "anchor": "requirements"
       },
       {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "주요 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -3104,7 +3744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 0.1.73은 2026년 12월 24일에 출시되어 업데이트 중단 경고가 적용되지 않습니다.",
+          "유지보수: 0.1.74가 2026년 12월 29일에 출시되어 업데이트 중단 경고는 해당하지 않습니다.",
           "모델: 포함되지 않으며 여러 제공업체 설정과 Ollama, LM Studio, 사용자 지정 엔드포인트를 지원합니다.",
           "라이선스: Apache-2.0이며 APK에는 GPL-2.0-or-later의 PRoot도 포함됩니다.",
           "상태: 개발자는 초기 공개 베타라고 밝히며 주로 Android 14 기기 한 대에서 시험했다고 합니다."
@@ -3112,7 +3752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "출처는 2026년 12월 25일에 확인했습니다. PromptQuorum은 Mika를 설치하거나 테스트하지 않았습니다."
+            "text": "직접 사용해 보고 쓴 글이 아닙니다. 프로젝트 저장소, 문서, 릴리스를 바탕으로 합니다."
           }
         ]
       },
@@ -3124,8 +3764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "기본 동작: [모드 설명](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)에 따르면 자율 모드는 결제, 전화 걸기, 앱 삭제나 초기화 전에 확인하지 않습니다. 문자와 메시지 전송은 어느 모드에서도 확인하지 않습니다.",
           "계정 위험: [면책 조항](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)은 타사 앱 자동화가 약관 위반과 기능 제한, 계정 정지로 이어질 수 있다고 밝힙니다.",
           "설치 문턱: APK를 직접 설치해야 하며 [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md)에 따르면 권한 때문에 Google Play Protect나 삼성 Auto Blocker가 막을 수 있습니다.",
-          "대안: iPhone은 [PhoneClaw](/ko/power-local-llm/phoneclaw-review), 코딩 에이전트로 휴대폰을 조작하려면 [Phone Harness](/ko/power-local-llm/phone-harness-review)를 보십시오.",
-          "이 페이지가 더하는 것: 기본 설정, 로컬 모델 연결법, 제한 사항을 한곳에 정리했습니다."
+          "대안: iPhone은 [PhoneClaw](/ko/power-local-llm/phoneclaw-review), 코딩 에이전트로 휴대폰을 조작하려면 [Phone Harness](/ko/power-local-llm/phone-harness-review)를 보십시오."
         ]
       },
       "overview": {
@@ -3149,7 +3788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "다운로드",
-            "받는 방법": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest)의 APK(arm64 약 166 MB)"
+            "받는 방법": "[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest), APK"
           },
           {
             "항목": "가격",
@@ -3167,8 +3806,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "항목": "소스 코드",
             "받는 방법": "[github.com/wangzan101/Mika](https://github.com/wangzan101/Mika)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Mika 설치 방법",
+        "content": [
+          "**README와 [FAQ](https://github.com/wangzan101/Mika/blob/main/docs/faq.en.md)를 따른 순서입니다.**"
         ],
-        "note": "2026년 12월 25일 기준 웹사이트 다운로드 버튼은 여전히 0.1.67을 가리켰고 Releases에는 0.1.73이 있었습니다."
+        "numberedItems": [
+          "GitHub Releases에서 APK를 받아 설치합니다.",
+          "설정의 모델에서 제공업체나 로컬 서버를 추가합니다.",
+          "앱 조작에는 Set up phone control 마법사를 실행해 무선 디버깅을 한 번 페어링합니다.",
+          "설정의 Phone control에서 호환성 자가 점검을 실행합니다.",
+          "확인 요청을 원하면 같은 곳에서 자율 모드를 끕니다([모드](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md))."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -3204,6 +3856,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "content": [
+          "**[모델 안내서](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)에 따르면 로컬 서버용 프리셋이 있습니다.**"
+        ],
+        "items": [
+          "**Ollama:** 같은 Wi-Fi의 컴퓨터 주소를 입력합니다. 예: `http://192.168.1.10:11434/v1`.",
+          "**LM Studio:** Local models를 고르고 미리 채워진 주소를 컴퓨터 주소로 바꿉니다.",
+          "**휴대폰의 llama.cpp:** `http://127.0.0.1:8080/v1`의 llama-server에 GGUF 모델을 올리고 컨텍스트 길이를 맞춥니다.",
+          "**조건:** 모델과 채팅 템플릿이 도구 호출을 지원해야 합니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "주요 기능",
@@ -3215,18 +3880,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**단계 확인.** 실행한 단계와 하루 토큰 사용량을 볼 수 있습니다."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**음식 주문:** README 예시처럼 결제 전에 멈추라고 지시합니다.",
+          "**조사:** 웹 자료로 휴대폰 두 대를 표로 비교.",
+          "**서류:** 영수증 사진을 PDF 하나로 묶기.",
+          "**예약 작업:** GitHub 이슈를 매일 확인."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**설치 차단.** FAQ에 따르면 Play 프로텍트나 삼성 Auto Blocker가 APK를 막을 수 있습니다.",
+          "**Wi-Fi 변경 후 무선 디버깅 꺼짐.** 한 번 켜고 네트워크를 허용합니다.",
+          "**잠긴 휴대폰.** PIN이나 비밀번호가 있는 안드로이드 12에서는 작업이 안 되고 패턴 잠금은 해제할 수 없습니다.",
+          "**결제·비밀번호 화면.** 스크린샷이 차단되므로 직접 넘겨받습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**개발자에 따르면 Mika 서버는 없으며, 말한 내용과 화면 내용은 설정한 모델 제공업체에만 전송됩니다.** API 키는 휴대폰에 암호화되어 저장되고 메모리와 대화는 기기에 남지만, 안드로이드 백업을 통해 다른 휴대폰으로 옮겨질 수 있습니다.",
           "클라우드 제공업체를 쓰면 화면 내용과 스크린샷이 그쪽에 전달됩니다. 자체 네트워크의 모델은 내부에 머물며, 암호화되지 않은 주소가 LAN 밖이면 앱이 경고합니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "이는 개발자의 설명입니다. PromptQuorum은 앱의 네트워크 트래픽을 검사하지 않았습니다."
-          }
         ]
       },
       "vsAlternatives": {
@@ -3258,8 +3937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "라이선스": "MIT",
             "핵심 차이": "휴대폰 속 에이전트, 모델은 클라우드나 자체 서버"
           }
-        ],
-        "note": "어느 것도 Mika와 비교 테스트하지 않았습니다. 고르기 전에 각 프로젝트를 확인하십시오."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -3286,7 +3964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "Mika는 초기 베타를 감수할 수 있는 안드로이드 사용자를 위한, 기능이 넓고 업데이트가 활발한 오픈소스 에이전트입니다. 기본값이 과감하므로 자율 모드를 끄고 중요한 계정은 멀리하며 면책 조항부터 읽으십시오. 작업 성공률은 PromptQuorum이 확인하지 않았습니다."
+        "content": "Mika는 기능이 폭넓고 업데이트가 활발한 오픈소스 에이전트로, 초기 베타를 감수할 안드로이드 사용자에게 맞습니다. 자율 모드를 끄고 중요한 계정은 멀리하며 면책 고지를 먼저 읽으세요."
       },
       "sources": {
         "id": "sources",
@@ -3297,7 +3975,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[자율 모드와 확인 모드](https://github.com/wangzan101/Mika/blob/main/docs/modes.en.md)",
           "[모델과 로그인](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
           "[면책, 데이터, 개인정보](https://github.com/wangzan101/Mika/blob/main/docs/disclaimer.en.md)",
-          "[릴리스](https://github.com/wangzan101/Mika/releases)"
+          "[릴리스](https://github.com/wangzan101/Mika/releases)",
+          "[Models guide](https://github.com/wangzan101/Mika/blob/main/docs/models.en.md)",
+          "[Release 0.1.74](https://github.com/wangzan101/Mika/releases/latest)"
         ]
       },
       "relatedReading": {
@@ -3314,13 +3994,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mika 안드로이드 에이전트: 기본값은 묻지 않고 실행",
-      "description": "Mika는 휴대폰에서 실행되는 무료 안드로이드 AI 에이전트입니다. 기본값은 확인 없이 실행하므로 사용 전 설정, 모델 선택, 위험 요소를 정리했습니다.",
+      "headline": "Mika 리뷰: 백그라운드에서 일하는 안드로이드 AI 에이전트",
+      "description": "Mika 리뷰: 휴대폰을 계속 쓰는 동안 숨은 배경 화면에서 작업하는 무료 안드로이드 AI 에이전트. 설치, 로컬 모델, 요구 사항.",
       "url": "https://www.promptquorum.com/ko/power-local-llm/mika-review",
       "inLanguage": "ko",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -3368,5 +4070,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         }
       ]
     }
-  },
+  }
 }

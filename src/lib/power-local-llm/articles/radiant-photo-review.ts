@@ -8,18 +8,18 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5: One-Time Price, Six Months of Updates",
-    "seoTitle": "Radiant Photo 2.5 Price: Only Six Months of Updates",
-    "intro": "Radiant Photo is an AI-assisted photo editor for Mac and Windows from Radiant Imaging Labs, a United States company. Version 2.5 replaces Radiant Photo 2; the latest release, 2.5.5, is dated 19 December 2026. This review is based on the maker’s product, pricing, documentation and legal pages; PromptQuorum has not installed or tested the software.",
-    "metaDescription": "Radiant Photo 2.5 edits with AI on your own computer. The $159 one-time licence includes six months of updates. Activation and platform limits.",
-    "twitterDescription": "Radiant Photo 2.5 review: local AI editing on Mac and Windows, what $159 includes, activation rules and limits.",
+    "title": "Radiant Photo 2.5 Review: Local AI, Price and Download",
+    "seoTitle": "Radiant Photo 2.5 Review: Local AI, Price and Download",
+    "intro": "Radiant Photo is an AI-assisted photo editor for Mac and Windows from Radiant Imaging Labs, a United States company. Version 2.5 replaces Radiant Photo 2; the latest release, 2.5.5, is dated 19 December 2026. This review draws on the maker’s product, pricing, documentation and legal pages.",
+    "metaDescription": "Radiant Photo 2.5 review: AI photo editing on your own Mac or PC, as app or Lightroom plug-in. $159 one-time or $99 a year, with a 30-day trial.",
+    "twitterDescription": "Radiant Photo 2.5 review: AI corrections on your own computer, standalone or as a plug-in, with a 30-day trial.",
     "audience": "Photographers who want automatic corrections on their own computer and need to know what the price includes.",
     "readTime": "5 min read",
     "educationalLevel": "Beginner",
@@ -41,12 +41,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "originalSource": "https://radiantimaginglabs.com/en/products/radiant-photo",
     "nugget": {
-      "angle": "the one-time price includes six months of updates",
-      "fact": "The $159 one-time licence includes 6 months of updates; later updates need the $50-a-year Radiant Toolkit, or the buyer keeps the version owned.",
-      "sourceUrl": "https://radiantimaginglabs.com/en/pricing",
-      "readDate": "2026-12-25"
+      "angle": "Local AI",
+      "fact": "Radiant says its AI models run on your computer and analyzing a photo does not upload it; the app also works as a plug-in for Lightroom Classic, Photoshop, Capture One and others.",
+      "sourceUrl": "https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai",
+      "readDate": "2027-01-01"
     },
-    "leadAnswerBlock": "**Radiant Photo is a paid editor whose scene recognition and corrections run on your computer, according to Radiant.** **The one-time purchase covers six months of updates, not every future version.**",
+    "leadAnswerBlock": "**Radiant Photo applies AI corrections on your own Mac or PC, and the maker says analyzing a photo does not upload it.** It runs on its own or as a plug-in for editors such as Lightroom Classic, Photoshop and Capture One. The $159 one-time purchase includes six months of updates, and there is a 30-day trial without a card.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Radiant Photo send my photos to the cloud?",
@@ -77,8 +77,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Radiant Photo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local AI Models",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features the Sources Describe",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -125,6 +145,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Upgraders: a Radiant Photo 2 keycode does not activate version 2.5.",
           "Editing: non-destructive, with changes saved beside the photo.",
           "Generative AI: Radiant states the app has none."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review rests on Radiant Imaging Labs’ own product, pricing, documentation and legal pages."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -137,8 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Computers: one licence covers two computers, per the [licence agreement](https://radiantimaginglabs.com/en/company/eula).",
           "Windows codecs: HEIC, AVIF and JPEG XL need [Microsoft image extensions](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements), and HEIC also needs a paid HEVC extension.",
           "Known limits of 2.5.5: some raw formats need Adobe’s free DNG Converter, and on macOS 14 HDR photos edited through Apple Photos are saved as SDR."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested Radiant Photo."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -202,9 +227,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "First purchases have a 30-day money-back guarantee; renewals are not refunded. A subscription licence is deactivated when the subscription ends. Holiday bundle offers were listed until 10 January."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Radiant Photo",
+        "content": [
+          "**The steps follow Radiant’s [installation](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) and [quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start) guides.**"
+        ],
+        "numberedItems": [
+          "Update your operating system and close other photo editors.",
+          "Download the installer from your purchase email or the Downloads page in Support, and run it while online.",
+          "Start the app and choose the 30-day trial, or enter your keycode.",
+          "Click Open Photos or drag pictures into the window.",
+          "Adjust the Develop slider (100 is the starting point), add a Look if wanted, then click Save."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**Radiant names processors and system versions, but no RAM, graphics card or disk minimum.**"
+        ],
+        "items": [
+          "**Mac:** Apple silicon or Intel, macOS 14 or later.",
+          "**Windows:** 64-bit PC with Windows 10 22H2 or Windows 11; ARM PCs need Windows 11 and run it through emulation.",
+          "**Plug-ins:** Lightroom Classic 10 or later, Photoshop 23.3 or later, Photoshop Elements 2022 to 2027; the maker reports testing with Capture One 16.9."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local AI Models",
+        "content": [
+          "**Radiant’s models are installed with the app and run on your computer.**"
+        ],
+        "items": [
+          "**What they do:** recognize scenes and faces, detect skin type, suggest a noise method and crops, and find the sky on request.",
+          "**One extra download:** PRISM Photo Score and Auto Crop fetch a scoring model of about 360 MB once, in the background."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Features the Sources Describe",
+        "title": "Key Features",
         "items": [
           "**Scene-aware recipe.** The app recognizes faces, skin, skies and subjects, and a Develop slider sets how strongly the correction applies.",
           "**Tone and colour.** Levels, curves, colour wheels, selective colour and a graduated filter.",
@@ -213,18 +275,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Rating and batch.** PRISM Photo Score suggests star ratings; suggested Looks and keywords also need Radiant Flow. Selected photos can be exported together."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**A folder of event shots:** let the Develop correction run, copy settings between photos and batch export.",
+          "**A portrait:** use the skin, eyes and blemish tools on top of the automatic result.",
+          "**From Lightroom Classic:** send a photo to the Radiant Photo plug-in and return to your catalog."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Using a version 2 keycode.** It does not activate 2.5.",
+          "**Installing on an older Mac.** The [installation guide](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) says the installer needs macOS 14 or later.",
+          "**Missing HEIC support on Windows.** Install Microsoft’s image extensions; HEIC also needs the paid HEVC extension.",
+          "**Plug-in host missing from Mac privacy settings.** The guide says to add Radiant Photo Host from the Helpers folder inside the app."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**Radiant says photos and photo data are not sent to its servers.** Update checks send technical details such as IP address and app version, and activation sends the licence email address.",
           "Anonymised usage statistics are collected only with consent, according to the privacy policy. PRISM detects faces to judge eyes, focus and exposure and, per the documentation, does not identify anyone."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "These are the maker’s statements. PromptQuorum has not inspected the program’s network traffic."
-          }
         ]
       },
       "vsAlternatives": {
@@ -256,8 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Price / licence": "Paid / closed source",
             "Why pick it": "Layer-based editor in Apple’s ecosystem"
           }
-        ],
-        "note": "Details come from each app’s own review on this site; none was compared by test."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -284,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Radiant Photo suits photographers who want fast, adjustable corrections on their own Mac or PC, including as a plug-in. It does not suit people who expect lifelong updates from one payment, need Linux, or want generative editing. Image quality and speed were not tested."
+        "content": "Radiant Photo suits photographers who want fast, adjustable corrections on their own Mac or PC, including inside an editor they already use. It does not suit people who expect lifelong updates from one payment, need Linux, or want generative editing."
       },
       "sources": {
         "id": "sources",
@@ -296,7 +370,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[How we use AI](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[Activation](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[System requirements](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[Privacy policy](https://radiantimaginglabs.com/en/company/privacy)"
+          "[Privacy policy](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -312,9 +388,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle","author":authorRef(),
-      "headline": "Radiant Photo 2.5: One-Time Price, Six Months of Updates",
-      "description": "Radiant Photo 2.5 edits with AI on your own computer. The $159 one-time licence includes six months of updates. Activation and platform limits.",
+      "@type": "TechArticle",
+      "author": authorRef(),
+      "headline": "Radiant Photo 2.5 Review: Local AI, Price and Download",
+      "description": "Radiant Photo 2.5 review: AI photo editing on your own Mac or PC, as app or Lightroom plug-in. $159 one-time or $99 a year, with a 30-day trial.",
       "url": "https://www.promptquorum.com/power-local-llm/radiant-photo-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -364,18 +441,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5: Einmalpreis mit sechs Monaten Updates",
-    "seoTitle": "Radiant Photo 2.5 Preis: nur sechs Monate Updates",
-    "intro": "Radiant Photo ist ein KI-gestützter Fotoeditor für Mac und Windows von Radiant Imaging Labs aus den USA. Version 2.5 löst Radiant Photo 2 ab; die neueste Ausgabe 2.5.5 ist auf den 19. Dezember 2026 datiert. Grundlage sind Produkt-, Preis-, Dokumentations- und Rechtsseiten des Herstellers; PromptQuorum hat die Software weder installiert noch getestet.",
-    "metaDescription": "Radiant Photo 2.5 bearbeitet Fotos mit KI auf dem eigenen Rechner. Die Lizenz für 159 $ enthält sechs Monate Updates. Aktivierung und Grenzen.",
-    "twitterDescription": "Radiant Photo 2.5 im Check: lokale KI-Bearbeitung auf Mac und Windows, was 159 $ enthalten, Aktivierung und Grenzen.",
+    "title": "Radiant Photo 2.5 Review: Lokale KI, Preis und Download",
+    "seoTitle": "Radiant Photo 2.5 Review: Lokale KI, Preis und Download",
+    "intro": "Radiant Photo ist ein KI-gestützter Fotoeditor für Mac und Windows von Radiant Imaging Labs, einem US-Unternehmen. Version 2.5 ersetzt Radiant Photo 2; die neueste Ausgabe 2.5.5 stammt vom 19. Dezember 2026. Diese Rezension stützt sich auf die Produkt-, Preis-, Dokumentations- und Rechtsseiten des Herstellers.",
+    "metaDescription": "Radiant-Photo-2.5-Review: KI-Fotobearbeitung auf dem eigenen Mac oder PC, als App oder Lightroom-Plug-in. 159 $ einmalig, 30 Tage testen.",
+    "twitterDescription": "Radiant Photo 2.5: KI-Korrekturen auf dem eigenen Rechner, einzeln oder als Plug-in, mit 30-Tage-Testversion.",
     "audience": "Fotografen, die automatische Korrekturen auf dem eigenen Rechner wollen und wissen müssen, was der Preis umfasst.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -395,7 +472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photo ist ein kostenpflichtiger Editor, dessen Motiverkennung und Korrekturen laut Radiant auf Ihrem Rechner laufen.** **Der Einmalkauf deckt sechs Monate Updates ab, nicht jede künftige Version.**",
+    "leadAnswerBlock": "**Radiant Photo korrigiert Fotos per KI auf Ihrem eigenen Mac oder PC, und laut Hersteller lädt die Bildanalyse kein Foto hoch.** Es läuft einzeln oder als Plug-in für Programme wie Lightroom Classic, Photoshop und Capture One. Der Einmalkauf für 159 $ enthält sechs Monate Updates; 30 Tage lässt es sich ohne Kreditkarte ausprobieren.",
     "quickAnswerTop": {
       "de": {
         "question": "Schickt Radiant Photo meine Fotos in die Cloud?",
@@ -426,8 +503,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Radiant Photo einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Lokale KI-Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funktionen laut den Quellen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -474,6 +571,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Umsteiger: Ein Schlüssel von Radiant Photo 2 aktiviert Version 2.5 nicht.",
           "Bearbeitung: zerstörungsfrei, Änderungen liegen neben dem Foto.",
           "Generative KI: Laut Radiant enthält die App keine."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst getestet: Diese Rezension beruht auf den Produkt-, Preis-, Dokumentations- und Rechtsseiten von Radiant Imaging Labs."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -486,8 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Rechner: Laut [Lizenzvertrag](https://radiantimaginglabs.com/en/company/eula) gilt eine Lizenz für zwei Computer.",
           "Windows-Codecs: HEIC, AVIF und JPEG XL brauchen [Microsofts Bilderweiterungen](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements), HEIC zusätzlich eine kostenpflichtige HEVC-Erweiterung.",
           "Bekannte Grenzen von 2.5.5: Manche RAW-Formate benötigen Adobes kostenlosen DNG Converter, und unter macOS 14 werden über Apple Fotos bearbeitete HDR-Bilder als SDR gespeichert."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat Radiant Photo weder installiert noch getestet."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -551,9 +653,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Preise in US-Dollar; die Preise in Deutschland können abweichen. Erstkäufe haben 30 Tage Geld-zurück; Verlängerungen werden nicht erstattet. Eine Abo-Lizenz wird mit Ende des Abos deaktiviert. Feiertags-Bundles waren bis 10. Januar ausgewiesen."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Radiant Photo einrichten",
+        "content": [
+          "**Die Schritte folgen der [Installationsanleitung](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) und dem [Schnellstart](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start).**"
+        ],
+        "numberedItems": [
+          "Betriebssystem aktualisieren und andere Fotoprogramme schließen.",
+          "Installationsdatei aus der Kauf-E-Mail oder von der Downloads-Seite im Support laden und online ausführen.",
+          "App starten und die 30-Tage-Testversion wählen oder den Keycode eingeben.",
+          "Auf Open Photos klicken oder Bilder ins Fenster ziehen.",
+          "Den Develop-Regler einstellen (100 ist der Ausgangswert), bei Bedarf einen Look wählen und auf Save klicken."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Radiant nennt Prozessoren und Systemversionen, aber keine Mindestwerte für RAM, Grafikkarte oder Speicherplatz.**"
+        ],
+        "items": [
+          "**Mac:** Apple Silicon oder Intel, macOS 14 oder neuer.",
+          "**Windows:** 64-Bit-PC mit Windows 10 22H2 oder Windows 11; ARM-PCs brauchen Windows 11 und nutzen die Emulation.",
+          "**Plug-ins:** Lightroom Classic ab 10, Photoshop ab 23.3, Photoshop Elements 2022 bis 2027; laut Hersteller mit Capture One 16.9 getestet."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale KI-Modelle",
+        "content": [
+          "**Radiants Modelle werden mit der App installiert und laufen auf Ihrem Rechner.**"
+        ],
+        "items": [
+          "**Aufgaben:** Szenen und Gesichter erkennen, Hauttyp bestimmen, Rauschverfahren und Zuschnitt vorschlagen, auf Wunsch den Himmel finden.",
+          "**Ein Zusatz-Download:** PRISM Photo Score und Auto Crop laden einmalig im Hintergrund ein Bewertungsmodell von etwa 360 MB."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Funktionen laut den Quellen",
+        "title": "Wichtige Funktionen",
         "items": [
           "**Motivbezogenes Rezept.** Die App erkennt Gesichter, Haut, Himmel und Motive; der Regler Develop bestimmt die Stärke der Korrektur.",
           "**Ton und Farbe.** Tonwerte, Kurven, Farbräder, selektive Farbe und Verlaufsfilter.",
@@ -562,18 +701,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Bewertung und Stapel.** PRISM Photo Score schlägt Sterne vor; vorgeschlagene Looks und Stichwörter benötigen zusätzlich Radiant Flow. Ausgewählte Fotos lassen sich gemeinsam exportieren."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Ein Ordner Eventfotos:** Develop-Korrektur anwenden, Einstellungen übertragen und im Stapel exportieren.",
+          "**Ein Porträt:** Haut-, Augen- und Makelwerkzeuge auf das automatische Ergebnis anwenden.",
+          "**Aus Lightroom Classic:** Foto an das Radiant-Photo-Plug-in senden und in den Katalog zurückkehren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Keycode von Version 2 verwenden.** Er aktiviert 2.5 nicht.",
+          "**Installation auf älterem Mac.** Laut [Installationsanleitung](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) braucht das Programm macOS 14 oder neuer.",
+          "**Fehlende HEIC-Unterstützung unter Windows.** Microsofts Bilderweiterungen installieren; für HEIC ist zusätzlich die kostenpflichtige HEVC-Erweiterung nötig.",
+          "**Plug-in-Host fehlt in den Mac-Datenschutzeinstellungen.** Laut Anleitung Radiant Photo Host aus dem Ordner Helpers der App hinzufügen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Laut Radiant werden Fotos und Fotodaten nicht an seine Server gesendet.** Updateprüfungen übertragen technische Angaben wie IP-Adresse und App-Version, die Aktivierung die Lizenz-E-Mail-Adresse.",
           "Anonymisierte Nutzungsstatistiken werden laut Datenschutzerklärung nur mit Einwilligung erhoben. PRISM erkennt Gesichter, um Augen, Schärfe und Belichtung zu beurteilen, und identifiziert laut Dokumentation niemanden."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Dies sind Angaben des Herstellers. PromptQuorum hat den Netzwerkverkehr des Programms nicht untersucht."
-          }
         ]
       },
       "vsAlternatives": {
@@ -605,8 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preis / Lizenz": "Kostenpflichtig / Closed Source",
             "Dafür spricht": "Ebenenbasierter Editor im Apple-Umfeld"
           }
-        ],
-        "note": "Die Angaben stammen aus den jeweiligen Beiträgen dieser Website; keine App wurde im Test verglichen."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -633,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Radiant Photo passt zu Fotografen, die schnelle, anpassbare Korrekturen auf dem eigenen Mac oder PC wollen, auch als Plug-in. Es eignet sich nicht für alle, die von einer Zahlung dauerhafte Updates erwarten, Linux brauchen oder generative Bearbeitung wünschen. Bildqualität und Tempo wurden nicht getestet."
+        "content": "Radiant Photo passt zu Fotografen, die schnelle, einstellbare Korrekturen auf dem eigenen Mac oder PC wollen, auch innerhalb eines schon genutzten Editors. Es passt nicht, wenn Sie aus einer Zahlung lebenslange Updates erwarten, Linux brauchen oder generative Bearbeitung wünschen."
       },
       "sources": {
         "id": "sources",
@@ -645,7 +796,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Umgang mit KI](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[Aktivierung](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[Systemanforderungen](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[Datenschutzerklärung](https://radiantimaginglabs.com/en/company/privacy)"
+          "[Datenschutzerklärung](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -660,18 +813,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5: pago único y seis meses de actualizaciones",
-    "seoTitle": "Radiant Photo 2.5: seis meses de actualizaciones",
-    "intro": "Radiant Photo es un editor de fotos asistido por IA para Mac y Windows de Radiant Imaging Labs, empresa de Estados Unidos. La versión 2.5 sustituye a Radiant Photo 2; la última, 2.5.5, lleva fecha del 19 de diciembre de 2026. Este análisis se basa en las páginas de producto, precios, documentación y legales del fabricante; PromptQuorum no ha instalado ni probado el software.",
-    "metaDescription": "Radiant Photo 2.5 edita con IA en tu propio equipo. La licencia de 159 $ incluye seis meses de actualizaciones. Activación y límites por sistema.",
-    "twitterDescription": "Análisis de Radiant Photo 2.5: edición con IA local en Mac y Windows, qué incluyen los 159 $, activación y límites.",
+    "title": "Radiant Photo 2.5 Review: IA local, precio y descarga",
+    "seoTitle": "Radiant Photo 2.5 Review: IA local, precio y descarga",
+    "intro": "Radiant Photo es un editor de fotos con IA para Mac y Windows de Radiant Imaging Labs, una empresa de Estados Unidos. La versión 2.5 sustituye a Radiant Photo 2; la más reciente, 2.5.5, es del 19 de diciembre de 2026. Esta reseña se basa en las páginas de producto, precios, documentación y legales del fabricante.",
+    "metaDescription": "Reseña de Radiant Photo 2.5: edición con IA en tu Mac o PC, como app o complemento de Lightroom. 159 $ en pago único y prueba de 30 días.",
+    "twitterDescription": "Radiant Photo 2.5: correcciones con IA en tu equipo, solo o como complemento, con prueba de 30 días.",
     "audience": "Fotógrafos que quieren correcciones automáticas en su propio equipo y necesitan saber qué incluye el precio.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Beginner",
@@ -691,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photo es un editor de pago cuyo reconocimiento de escenas y correcciones funcionan en tu equipo, según Radiant.** **La compra única cubre seis meses de actualizaciones, no todas las versiones futuras.**",
+    "leadAnswerBlock": "**Radiant Photo aplica correcciones con IA en tu propio Mac o PC, y el fabricante dice que analizar una foto no la sube.** Funciona solo o como complemento de programas como Lightroom Classic, Photoshop y Capture One. El pago único de 159 $ incluye seis meses de actualizaciones y hay una prueba de 30 días sin tarjeta.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Envía Radiant Photo mis fotos a la nube?",
@@ -722,8 +875,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Radiant Photo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modelos de IA locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones que describen las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -770,6 +943,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Si vienes de la 2: la clave de Radiant Photo 2 no activa la versión 2.5.",
           "Edición: no destructiva, con los cambios guardados junto a la foto.",
           "IA generativa: según Radiant, la app no la tiene."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "No probado de forma práctica: esta reseña se basa en las páginas de producto, precios, documentación y legales de Radiant Imaging Labs."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -782,8 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Equipos: según el [contrato de licencia](https://radiantimaginglabs.com/en/company/eula), una licencia cubre dos ordenadores.",
           "Códecs en Windows: HEIC, AVIF y JPEG XL requieren las [extensiones de imagen de Microsoft](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements), y HEIC además una extensión HEVC de pago.",
           "Límites conocidos de la 2.5.5: algunos formatos RAW necesitan el DNG Converter gratuito de Adobe y en macOS 14 las fotos HDR editadas desde Fotos de Apple se guardan en SDR."
-        ],
-        "note": "Consultado el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Radiant Photo."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -847,9 +1025,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Los precios en tu país pueden variar según impuestos locales. La primera compra tiene 30 días de reembolso; las renovaciones no se devuelven. La licencia por suscripción se desactiva al terminar. Había paquetes navideños anunciados hasta el 10 de enero."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Radiant Photo",
+        "content": [
+          "**Los pasos siguen la [guía de instalación](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) y la [guía rápida](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start).**"
+        ],
+        "numberedItems": [
+          "Actualiza el sistema y cierra otros programas de fotos.",
+          "Descarga el instalador desde el correo de compra o la página Downloads de soporte y ejecútalo con conexión.",
+          "Abre la app y elige la prueba de 30 días o introduce tu clave.",
+          "Pulsa Open Photos o arrastra imágenes a la ventana.",
+          "Ajusta el control Develop (se parte de 100), añade un Look si quieres y pulsa Save."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Radiant indica procesadores y versiones del sistema, pero ningún mínimo de RAM, tarjeta gráfica ni disco.**"
+        ],
+        "items": [
+          "**Mac:** Apple silicon o Intel, macOS 14 o posterior.",
+          "**Windows:** PC de 64 bits con Windows 10 22H2 o Windows 11; los PC ARM necesitan Windows 11 y usan emulación.",
+          "**Complementos:** Lightroom Classic 10 o posterior, Photoshop 23.3 o posterior, Photoshop Elements 2022 a 2027; el fabricante indica pruebas con Capture One 16.9."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos de IA locales",
+        "content": [
+          "**Los modelos de Radiant se instalan con la app y se ejecutan en tu equipo.**"
+        ],
+        "items": [
+          "**Qué hacen:** reconocen escenas y caras, detectan el tipo de piel, sugieren el método de ruido y el recorte, y buscan el cielo si lo pides.",
+          "**Una descarga extra:** PRISM Photo Score y Auto Crop bajan una vez, en segundo plano, un modelo de puntuación de unos 360 MB."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Funciones que describen las fuentes",
+        "title": "Funciones principales",
         "items": [
           "**Receta según la escena.** Reconoce caras, piel, cielos y sujetos; el control Develop fija la intensidad de la corrección.",
           "**Tono y color.** Niveles, curvas, ruedas de color, color selectivo y filtro degradado.",
@@ -858,18 +1073,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Puntuación y lotes.** PRISM Photo Score sugiere estrellas; los Looks y palabras clave sugeridos requieren además Radiant Flow. Las fotos seleccionadas se exportan juntas."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Una carpeta de un evento:** aplica la corrección Develop, copia ajustes y exporta por lotes.",
+          "**Un retrato:** usa las herramientas de piel, ojos e imperfecciones sobre el resultado automático.",
+          "**Desde Lightroom Classic:** envía una foto al complemento Radiant Photo y vuelve al catálogo."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Usar una clave de la versión 2.** No activa la 2.5.",
+          "**Instalar en un Mac antiguo.** Según la [guía de instalación](https://radiantimaginglabs.com/en/docs/radiant-photo/installing), se necesita macOS 14 o posterior.",
+          "**Sin HEIC en Windows.** Instala las extensiones de imagen de Microsoft; HEIC requiere además la extensión HEVC de pago.",
+          "**El host del complemento no aparece en la privacidad del Mac.** Añade Radiant Photo Host desde la carpeta Helpers de la app."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**Radiant afirma que ni las fotos ni sus datos se envían a sus servidores.** La búsqueda de actualizaciones envía datos técnicos como la IP y la versión, y la activación el correo de la licencia.",
           "Según la política de privacidad, las estadísticas anónimas de uso solo se recogen con consentimiento. PRISM detecta caras para valorar ojos, enfoque y exposición y, según la documentación, no identifica a nadie."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Son declaraciones del fabricante. PromptQuorum no ha inspeccionado el tráfico de red del programa."
-          }
         ]
       },
       "vsAlternatives": {
@@ -901,8 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Precio / licencia": "De pago / código cerrado",
             "Cuándo elegirla": "Editor por capas en el entorno de Apple"
           }
-        ],
-        "note": "Los datos proceden del análisis de cada app en este sitio; no se compararon con pruebas."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -929,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Radiant Photo encaja con fotógrafos que quieren correcciones rápidas y ajustables en su Mac o PC, también como complemento. No sirve a quien espere actualizaciones de por vida con un solo pago, necesite Linux o quiera edición generativa. No se probaron la calidad de imagen ni la velocidad."
+        "content": "Radiant Photo encaja con fotógrafos que quieren correcciones rápidas y ajustables en su Mac o PC, también dentro de un editor que ya usan. No encaja si esperas actualizaciones de por vida con un solo pago, necesitas Linux o quieres edición generativa."
       },
       "sources": {
         "id": "sources",
@@ -941,7 +1168,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Cómo usan la IA](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[Activación](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[Requisitos del sistema](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[Política de privacidad](https://radiantimaginglabs.com/en/company/privacy)"
+          "[Política de privacidad](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -956,18 +1185,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5 : achat unique et six mois de mises à jour",
-    "seoTitle": "Radiant Photo 2.5 : seulement six mois de mises à jour",
-    "intro": "Radiant Photo est un logiciel de retouche assisté par IA pour Mac et Windows, édité par la société américaine Radiant Imaging Labs. La version 2.5 remplace Radiant Photo 2 ; la dernière, 2.5.5, est datée du 19 décembre 2026. Cet article s’appuie sur les pages produit, tarifs, documentation et mentions légales de l’éditeur ; PromptQuorum n’a ni installé ni testé le logiciel.",
-    "metaDescription": "Radiant Photo 2.5 retouche avec l’IA sur votre ordinateur. La licence à 159 $ inclut six mois de mises à jour. Activation et limites par système.",
-    "twitterDescription": "Radiant Photo 2.5 : retouche IA locale sur Mac et Windows, ce que couvrent les 159 $, activation et limites.",
+    "title": "Radiant Photo 2.5 Review : IA locale, prix, téléchargement",
+    "seoTitle": "Radiant Photo 2.5 Review : IA locale, prix, téléchargement",
+    "intro": "Radiant Photo est un éditeur photo assisté par IA pour Mac et Windows, édité par Radiant Imaging Labs, une société américaine. La version 2.5 remplace Radiant Photo 2 ; la dernière version, 2.5.5, date du 19 décembre 2026. Cet avis s'appuie sur les pages produit, tarifs, documentation et mentions légales de l'éditeur.",
+    "metaDescription": "Avis Radiant Photo 2.5 : retouche par IA sur votre Mac ou PC, en application ou module Lightroom. 159 $ à l'achat, essai de 30 jours.",
+    "twitterDescription": "Radiant Photo 2.5 : corrections par IA sur votre ordinateur, seul ou en module, avec essai de 30 jours.",
     "audience": "Photographes qui veulent des corrections automatiques sur leur ordinateur et doivent savoir ce que couvre le prix.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",
@@ -987,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photo est un éditeur payant dont la reconnaissance de scène et les corrections tournent sur votre ordinateur, selon Radiant.** **L’achat unique couvre six mois de mises à jour, pas toutes les versions à venir.**",
+    "leadAnswerBlock": "**Radiant Photo applique des corrections par IA sur votre propre Mac ou PC, et l'éditeur indique que l'analyse d'une photo ne la téléverse pas.** Il fonctionne seul ou comme module pour des logiciels tels que Lightroom Classic, Photoshop et Capture One. L'achat unique à 159 $ comprend six mois de mises à jour, et un essai de 30 jours est proposé sans carte.",
     "quickAnswerTop": {
       "fr": {
         "question": "Radiant Photo envoie-t-il mes photos dans le cloud ?",
@@ -1018,8 +1247,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Comment installer Radiant Photo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modèles d'IA locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions décrites par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d'utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -1066,6 +1315,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Depuis la version 2 : la clé de Radiant Photo 2 n’active pas la 2.5.",
           "Retouche : non destructive, les réglages sont enregistrés à côté de la photo.",
           "IA générative : selon Radiant, l’application n’en contient pas."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non testé en pratique : cet avis repose sur les pages produit, tarifs, documentation et juridiques de Radiant Imaging Labs."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1078,8 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ordinateurs : d’après le [contrat de licence](https://radiantimaginglabs.com/en/company/eula), une licence couvre deux ordinateurs.",
           "Codecs sous Windows : HEIC, AVIF et JPEG XL exigent les [extensions d’image Microsoft](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements), et HEIC une extension HEVC payante.",
           "Limites connues de la 2.5.5 : certains formats RAW nécessitent le DNG Converter gratuit d’Adobe, et sous macOS 14 les photos HDR retouchées via Photos d’Apple sont enregistrées en SDR."
-        ],
-        "note": "Consulté le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Radiant Photo."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -1143,9 +1397,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Prix en dollars US ; les prix en France peuvent varier. Le premier achat est remboursable sous 30 jours ; les renouvellements ne le sont pas. Une licence par abonnement est désactivée à son terme. Des offres groupées de fin d’année étaient affichées jusqu’au 10 janvier."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Comment installer Radiant Photo",
+        "content": [
+          "**Les étapes suivent le [guide d'installation](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) et le [démarrage rapide](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start).**"
+        ],
+        "numberedItems": [
+          "Mettez le système à jour et fermez les autres logiciels photo.",
+          "Téléchargez l'installateur depuis l'e-mail d'achat ou la page Downloads du support, puis lancez-le en étant connecté.",
+          "Ouvrez l'application et choisissez l'essai de 30 jours, ou saisissez votre code.",
+          "Cliquez sur Open Photos ou glissez des images dans la fenêtre.",
+          "Réglez le curseur Develop (100 au départ), ajoutez un Look si vous le souhaitez, puis cliquez sur Save."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "content": [
+          "**Radiant indique les processeurs et versions du système, sans minimum de RAM, de carte graphique ni de disque.**"
+        ],
+        "items": [
+          "**Mac :** puce Apple ou Intel, macOS 14 ou ultérieur.",
+          "**Windows :** PC 64 bits sous Windows 10 22H2 ou Windows 11 ; les PC ARM exigent Windows 11 et passent par l'émulation.",
+          "**Modules :** Lightroom Classic 10 ou ultérieur, Photoshop 23.3 ou ultérieur, Photoshop Elements 2022 à 2027 ; l'éditeur indique des essais avec Capture One 16.9."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles d'IA locaux",
+        "content": [
+          "**Les modèles de Radiant sont installés avec l'application et tournent sur votre ordinateur.**"
+        ],
+        "items": [
+          "**Rôle :** reconnaître scènes et visages, détecter le type de peau, proposer un traitement du bruit et un recadrage, trouver le ciel à la demande.",
+          "**Un téléchargement en plus :** PRISM Photo Score et Auto Crop récupèrent une fois, en arrière-plan, un modèle de notation d'environ 360 Mo."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Fonctions décrites par les sources",
+        "title": "Fonctions principales",
         "items": [
           "**Recette selon la scène.** Visages, peau, ciels et sujets sont reconnus ; le curseur Develop dose la correction.",
           "**Tons et couleurs.** Niveaux, courbes, roues chromatiques, couleur sélective et filtre gradué.",
@@ -1154,18 +1445,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Notation et lots.** PRISM Photo Score propose des étoiles ; les Looks et mots-clés suggérés exigent aussi Radiant Flow. Les photos sélectionnées s’exportent ensemble."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d'utilisation",
+        "items": [
+          "**Un dossier d'événement :** appliquez la correction Develop, copiez les réglages et exportez par lot.",
+          "**Un portrait :** utilisez les outils peau, yeux et imperfections sur le résultat automatique.",
+          "**Depuis Lightroom Classic :** envoyez une photo au module Radiant Photo puis revenez au catalogue."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Utiliser un code de la version 2.** Il n'active pas la 2.5.",
+          "**Installer sur un Mac ancien.** Selon le [guide d'installation](https://radiantimaginglabs.com/en/docs/radiant-photo/installing), macOS 14 ou ultérieur est nécessaire.",
+          "**HEIC illisible sous Windows.** Installez les extensions d'image Microsoft ; le HEIC exige aussi l'extension HEVC payante.",
+          "**Hôte du module absent des réglages de confidentialité du Mac.** Ajoutez Radiant Photo Host depuis le dossier Helpers de l'application."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**Radiant indique que les photos et leurs données ne sont pas envoyées à ses serveurs.** La recherche de mises à jour transmet des données techniques comme l’adresse IP et la version, et l’activation l’adresse e-mail de la licence.",
           "Selon la politique de confidentialité, les statistiques d’usage anonymisées ne sont collectées qu’avec consentement. PRISM détecte les visages pour juger les yeux, la netteté et l’exposition et, d’après la documentation, n’identifie personne."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Il s’agit des déclarations de l’éditeur. PromptQuorum n’a pas inspecté le trafic réseau du logiciel."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1197,8 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Prix / licence": "Payant / code fermé",
             "Pourquoi la choisir": "Éditeur à calques dans l’univers Apple"
           }
-        ],
-        "note": "Ces informations viennent de l’article consacré à chaque application sur ce site ; aucune comparaison par test."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1225,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Radiant Photo convient aux photographes qui veulent des corrections rapides et réglables sur leur Mac ou leur PC, y compris comme module. Il ne convient pas à qui attend des mises à jour à vie pour un seul paiement, a besoin de Linux ou veut de la retouche générative. Qualité d’image et vitesse n’ont pas été testées."
+        "content": "Radiant Photo convient aux photographes qui veulent des corrections rapides et réglables sur leur Mac ou PC, y compris dans un éditeur déjà utilisé. Il ne convient pas à qui attend des mises à jour à vie pour un seul paiement, a besoin de Linux ou veut de la retouche générative."
       },
       "sources": {
         "id": "sources",
@@ -1237,7 +1540,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Usage de l’IA](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[Activation](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[Configuration requise](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[Politique de confidentialité](https://radiantimaginglabs.com/en/company/privacy)"
+          "[Politique de confidentialité](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -1252,18 +1557,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5：買い切りの無料更新は6か月",
-    "seoTitle": "Radiant Photo 2.5価格：更新は6か月まで",
-    "intro": "Radiant Photoは、米国のRadiant Imaging LabsによるMac・Windows向けのAI写真編集ソフトです。2.5版がRadiant Photo 2に代わる現行版で、最新の2.5.5は2026年12月19日付です。メーカーの製品、価格、ドキュメント、法務の各ページをもとにしています。PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "Radiant Photo 2.5はPC上のAIで写真を補正します。159ドルの買い切りライセンスに含まれる更新は6か月分です。認証の条件やシステムの制限も確認できます。",
-    "twitterDescription": "Radiant Photo 2.5の評価：MacとWindowsで動くローカルAI編集、159ドルに含まれるもの、認証と制限。",
+    "title": "Radiant Photo 2.5 レビュー：ローカルAIと価格",
+    "seoTitle": "Radiant Photo 2.5 レビュー：ローカルAIと価格",
+    "intro": "Radiant Photoは、米国企業Radiant Imaging LabsによるMac・Windows向けのAI写真編集ソフトです。バージョン2.5はRadiant Photo 2の後継で、最新の2.5.5は2026年12月19日付です。本レビューは同社の製品、価格、ドキュメント、法務の各ページに基づきます。",
+    "metaDescription": "Radiant Photo 2.5のレビュー。自分のMacやPCで動くAI写真編集。単体でもLightroomプラグインでも使え、159ドルの買い切りと30日体験版があります。",
+    "twitterDescription": "Radiant Photo 2.5：自分のPCで動くAI補正。単体でもプラグインでも使え、30日間試せます。",
     "audience": "自分のパソコン上で自動補正をしたく、価格に何が含まれるかを知りたい写真愛好家。",
     "readTime": "5分で読める",
     "educationalLevel": "Beginner",
@@ -1283,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photoは、シーン認識と補正がパソコン上で動く（Radiantの説明）有料の編集ソフトです。** **買い切りに含まれるアップデートは6か月分で、将来の全バージョンではありません。**",
+    "leadAnswerBlock": "**Radiant PhotoはAI補正を自分のMacやPCで実行し、メーカーによれば写真を解析してもアップロードされません。** 単体でも、Lightroom Classic、Photoshop、Capture Oneなどのプラグインとしても動きます。159ドルの買い切りには6か月分の更新が含まれ、カード不要の30日体験版があります。",
     "quickAnswerTop": {
       "ja": {
         "question": "写真はクラウドに送られますか？",
@@ -1314,8 +1619,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Radiant Photoの導入方法",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカルAIモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源が説明している機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1362,6 +1687,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "乗り換え：Radiant Photo 2のキーでは2.5を認証できません。",
           "編集：非破壊で、調整内容は写真の横に保存されます。",
           "生成AI：Radiantは搭載していないと明記しています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機テストはしていません。本レビューはRadiant Imaging Labsの製品、価格、ドキュメント、法務ページに基づきます。"
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1374,8 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "台数：[使用許諾契約](https://radiantimaginglabs.com/en/company/eula)では、1ライセンスで2台までです。",
           "Windowsのコーデック：HEIC、AVIF、JPEG XLには[Microsoftの画像拡張](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)が必要で、HEICには有料のHEVC拡張も要ります。",
           "2.5.5の既知の制限：一部のRAW形式にはAdobeの無料DNG Converterが必要で、macOS 14ではApple写真経由で編集したHDR写真がSDRで保存されます。"
-        ],
-        "note": "2026年12月25日に確認しました。PromptQuorumはRadiant Photoをインストール・テストしていません。"
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -1439,9 +1769,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "価格は米ドル表記です。日本での価格は地域や販売店によって異なります。初回購入には30日間の返金保証があり、更新料は返金されません。定期購入のライセンスは契約終了で無効になります。ホリデー向けのセット販売は1月10日までと掲載されていました。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Radiant Photoの導入方法",
+        "content": [
+          "**手順は[インストールガイド](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)と[クイックスタート](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)に沿っています。**"
+        ],
+        "numberedItems": [
+          "OSを更新し、他の写真ソフトを終了する。",
+          "購入メールかサポートのDownloadsページからインストーラーを入手し、オンラインのまま実行する。",
+          "アプリを起動し、30日体験版を選ぶかキーコードを入力する。",
+          "Open Photosを押すか、写真をウインドウにドラッグする。",
+          "Developスライダーを調整し（開始値は100）、必要ならLookを加えてSaveを押す。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**プロセッサーとOSの条件は示されていますが、メモリ・グラフィックス・容量の最低値はありません。**"
+        ],
+        "items": [
+          "**Mac:** AppleシリコンまたはIntel、macOS 14以降。",
+          "**Windows:** 64ビットPCでWindows 10 22H2かWindows 11。ARM機はWindows 11が必要で、エミュレーションで動きます。",
+          "**プラグイン:** Lightroom Classic 10以降、Photoshop 23.3以降、Photoshop Elements 2022〜2027。Capture One 16.9で検証したとメーカーは記しています。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルAIモデル",
+        "content": [
+          "**Radiantのモデルはアプリと一緒にインストールされ、自分のPCで動きます。**"
+        ],
+        "items": [
+          "**役割:** シーンと顔の認識、肌タイプの判定、ノイズ処理やトリミングの提案、必要に応じた空の検出。",
+          "**追加ダウンロード:** PRISM Photo ScoreとAuto Cropは約360MBの評価モデルを一度だけ裏で取得します。"
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "情報源が説明している機能",
+        "title": "主な機能",
         "items": [
           "**シーン別の自動補正。** 顔、肌、空、被写体を認識し、Developスライダーで効き具合を決めます。",
           "**階調と色。** レベル、カーブ、カラーホイール、特定色の調整、段階フィルター。",
@@ -1450,18 +1817,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**評価と一括処理。** PRISM Photo Scoreが星の数を提案します。おすすめのLooksやキーワードにはRadiant Flowも必要です。選んだ写真はまとめて書き出せます。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**イベント写真のフォルダー:** Develop補正をかけ、設定をコピーして一括書き出し。",
+          "**ポートレート:** 自動結果の上に肌・目・シミ除去のツールを使う。",
+          "**Lightroom Classicから:** 写真をRadiant Photoプラグインに送り、カタログに戻る。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**バージョン2のキーコードを使う。** 2.5は有効化できません。",
+          "**古いMacに入れる。** [インストールガイド](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)によればmacOS 14以降が必要です。",
+          "**WindowsでHEICが開けない。** Microsoftの画像拡張を入れます。HEICには有料のHEVC拡張も必要です。",
+          "**Macのプライバシー設定にホストが出ない。** アプリ内のHelpersフォルダーからRadiant Photo Hostを追加します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**Radiantは、写真とその情報を同社サーバーに送らないと説明しています。** 更新確認ではIPアドレスやアプリのバージョンなどの技術情報が、認証ではライセンスのメールアドレスが送られます。",
           "プライバシーポリシーによると、匿名化した利用統計は同意がある場合のみ収集されます。PRISMは目、ピント、露出の判定のために顔を検出し、ドキュメントでは人物の特定はしないとされています。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "これらはメーカーの説明です。PromptQuorumは通信内容を調べていません。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -1493,8 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "価格・ライセンス": "有料 / 非公開",
             "選ぶ理由": "Apple環境のレイヤー型エディター"
           }
-        ],
-        "note": "内容は当サイトの各アプリ記事によるもので、実機で比較したものではありません。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1521,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "Radiant Photoは、手元のMacやPCで素早く調整できる補正を求める人に向き、プラグインとしても使えます。一度の支払いで永続的な更新を期待する人、Linuxを使う人、生成編集がほしい人には向きません。画質と速度は検証していません。"
+        "content": "Radiant Photoは、調整できる自動補正を自分のMacやPCで、使い慣れた編集ソフト内でも使いたい写真家に向いています。一度の支払いで永久に更新を受けたい人、Linuxが必要な人、生成系の編集を求める人には向きません。"
       },
       "sources": {
         "id": "sources",
@@ -1533,7 +1912,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AIの使い方](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[認証](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[動作環境](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[プライバシーポリシー](https://radiantimaginglabs.com/en/company/privacy)"
+          "[プライバシーポリシー](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -1548,18 +1929,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5: compra única e seis meses de atualizações",
-    "seoTitle": "Radiant Photo 2.5: só seis meses de atualizações",
-    "intro": "O Radiant Photo é um editor de fotos com IA para Mac e Windows da Radiant Imaging Labs, empresa dos Estados Unidos. A versão 2.5 substitui o Radiant Photo 2; a mais recente, 2.5.5, tem data de 19 de dezembro de 2026. Esta análise usa as páginas de produto, preços, documentação e jurídicas do fabricante; a PromptQuorum não instalou nem testou o software.",
-    "metaDescription": "O Radiant Photo 2.5 edita com IA no seu computador. A licença de US$ 159 inclui seis meses de atualizações. Ativação e limites por sistema operacional.",
-    "twitterDescription": "Análise do Radiant Photo 2.5: edição com IA local em Mac e Windows, o que os US$ 159 incluem, ativação e limites.",
+    "title": "Radiant Photo 2.5 Review: IA local, preço e download",
+    "seoTitle": "Radiant Photo 2.5 Review: IA local, preço e download",
+    "intro": "O Radiant Photo é um editor de fotos com IA para Mac e Windows da Radiant Imaging Labs, empresa dos Estados Unidos. A versão 2.5 substitui o Radiant Photo 2; a mais recente, 2.5.5, é de 19 de dezembro de 2026. Esta análise se baseia nas páginas de produto, preços, documentação e textos legais do fabricante.",
+    "metaDescription": "Análise do Radiant Photo 2.5: edição com IA no seu Mac ou PC, como app ou plug-in do Lightroom. US$ 159 em pagamento único e teste de 30 dias.",
+    "twitterDescription": "Radiant Photo 2.5: correções com IA no seu computador, sozinho ou como plug-in, com teste de 30 dias.",
     "audience": "Fotógrafos que querem correções automáticas no próprio computador e precisam saber o que o preço inclui.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Beginner",
@@ -1579,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**O Radiant Photo é um editor pago cujo reconhecimento de cena e correções rodam no seu computador, segundo a Radiant.** **A compra única cobre seis meses de atualizações, não todas as versões futuras.**",
+    "leadAnswerBlock": "**O Radiant Photo aplica correções com IA no seu próprio Mac ou PC, e o fabricante diz que analisar uma foto não a envia.** Funciona sozinho ou como plug-in de programas como Lightroom Classic, Photoshop e Capture One. A compra única de US$ 159 inclui seis meses de atualizações, e há teste de 30 dias sem cartão.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Radiant Photo envia minhas fotos para a nuvem?",
@@ -1610,8 +1991,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Radiant Photo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modelos de IA locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos descritos pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1658,6 +2059,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vindo da versão 2: a chave do Radiant Photo 2 não ativa a 2.5.",
           "Edição: não destrutiva, com os ajustes salvos ao lado da foto.",
           "IA generativa: segundo a Radiant, o app não tem."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste prático: esta análise se baseia nas páginas de produto, preços, documentação e textos legais da Radiant Imaging Labs."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1670,8 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Computadores: pelo [contrato de licença](https://radiantimaginglabs.com/en/company/eula), uma licença vale para duas máquinas.",
           "Codecs no Windows: HEIC, AVIF e JPEG XL exigem as [extensões de imagem da Microsoft](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements), e HEIC também uma extensão HEVC paga.",
           "Limites conhecidos da 2.5.5: alguns formatos RAW precisam do DNG Converter gratuito da Adobe, e no macOS 14 fotos HDR editadas pelo Fotos da Apple são salvas em SDR."
-        ],
-        "note": "Consultado em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Radiant Photo."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -1735,9 +2141,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Os preços no Brasil podem variar bastante devido a impostos de importação. A primeira compra tem reembolso em 30 dias; renovações não são devolvidas. A licença por assinatura é desativada quando termina. Pacotes de fim de ano apareciam até 10 de janeiro."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Radiant Photo",
+        "content": [
+          "**Os passos seguem o [guia de instalação](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) e o [início rápido](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start).**"
+        ],
+        "numberedItems": [
+          "Atualize o sistema e feche outros editores de fotos.",
+          "Baixe o instalador pelo e-mail da compra ou pela página Downloads do suporte e execute-o conectado.",
+          "Abra o app e escolha o teste de 30 dias ou informe sua chave.",
+          "Clique em Open Photos ou arraste imagens para a janela.",
+          "Ajuste o controle Develop (começa em 100), adicione um Look se quiser e clique em Save."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**A Radiant informa processadores e versões do sistema, mas nenhum mínimo de RAM, placa de vídeo ou disco.**"
+        ],
+        "items": [
+          "**Mac:** Apple silicon ou Intel, macOS 14 ou posterior.",
+          "**Windows:** PC de 64 bits com Windows 10 22H2 ou Windows 11; PCs ARM precisam do Windows 11 e usam emulação.",
+          "**Plug-ins:** Lightroom Classic 10 ou posterior, Photoshop 23.3 ou posterior, Photoshop Elements 2022 a 2027; o fabricante informa testes com Capture One 16.9."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos de IA locais",
+        "content": [
+          "**Os modelos da Radiant são instalados com o app e rodam no seu computador.**"
+        ],
+        "items": [
+          "**O que fazem:** reconhecem cenas e rostos, detectam o tipo de pele, sugerem o método de ruído e o corte e localizam o céu quando solicitado.",
+          "**Um download extra:** PRISM Photo Score e Auto Crop baixam uma vez, em segundo plano, um modelo de pontuação de cerca de 360 MB."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Recursos descritos pelas fontes",
+        "title": "Principais recursos",
         "items": [
           "**Receita conforme a cena.** Reconhece rostos, pele, céus e assuntos; o controle Develop define a força da correção.",
           "**Tom e cor.** Níveis, curvas, rodas de cor, cor seletiva e filtro graduado.",
@@ -1746,18 +2189,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Avaliação e lote.** O PRISM Photo Score sugere estrelas; Looks e palavras-chave sugeridos exigem também o Radiant Flow. Fotos selecionadas são exportadas juntas."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Uma pasta de evento:** aplique a correção Develop, copie os ajustes e exporte em lote.",
+          "**Um retrato:** use as ferramentas de pele, olhos e imperfeições sobre o resultado automático.",
+          "**A partir do Lightroom Classic:** envie uma foto ao plug-in Radiant Photo e volte ao catálogo."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Usar uma chave da versão 2.** Ela não ativa a 2.5.",
+          "**Instalar em um Mac antigo.** Segundo o [guia de instalação](https://radiantimaginglabs.com/en/docs/radiant-photo/installing), é preciso macOS 14 ou posterior.",
+          "**Sem HEIC no Windows.** Instale as extensões de imagem da Microsoft; o HEIC também exige a extensão HEVC paga.",
+          "**Host do plug-in ausente na privacidade do Mac.** Adicione o Radiant Photo Host pela pasta Helpers do app."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**A Radiant afirma que fotos e dados de fotos não são enviados aos seus servidores.** A busca de atualizações envia dados técnicos como IP e versão, e a ativação envia o e-mail da licença.",
           "Segundo a política de privacidade, estatísticas anônimas de uso só são coletadas com consentimento. O PRISM detecta rostos para avaliar olhos, foco e exposição e, pela documentação, não identifica ninguém."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "São declarações do fabricante. A PromptQuorum não inspecionou o tráfego de rede do programa."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1789,8 +2245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preço / licença": "Pago / código fechado",
             "Quando escolher": "Editor em camadas no ecossistema Apple"
           }
-        ],
-        "note": "As informações vêm da análise de cada app neste site; nenhum foi comparado por teste."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1817,7 +2272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "O Radiant Photo atende fotógrafos que querem correções rápidas e ajustáveis no próprio Mac ou PC, inclusive como plug-in. Não serve a quem espera atualizações vitalícias com um só pagamento, precisa de Linux ou quer edição generativa. Qualidade de imagem e velocidade não foram testadas."
+        "content": "O Radiant Photo serve a fotógrafos que querem correções rápidas e ajustáveis no próprio Mac ou PC, inclusive dentro de um editor que já usam. Não serve a quem espera atualizações vitalícias com um só pagamento, precisa de Linux ou quer edição generativa."
       },
       "sources": {
         "id": "sources",
@@ -1829,7 +2284,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Como usam IA](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[Ativação](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[Requisitos do sistema](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[Política de privacidade](https://radiantimaginglabs.com/en/company/privacy)"
+          "[Política de privacidade](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -1844,18 +2301,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5: دفعة واحدة وتحديثات ستة أشهر",
-    "seoTitle": "سعر Radiant Photo 2.5: تحديثات لمدة ستة أشهر فقط",
-    "intro": "Radiant Photo محرر صور يعتمد على الذكاء الاصطناعي لأنظمة Mac وWindows من شركة Radiant Imaging Labs الأمريكية. يحل الإصدار 2.5 محل Radiant Photo 2، وأحدث نسخة 2.5.5 بتاريخ 19 ديسمبر 2026. تستند هذه المراجعة إلى صفحات المنتج والأسعار والوثائق والصفحات القانونية لدى الشركة؛ ولم تقم PromptQuorum بتثبيت البرنامج أو اختباره.",
-    "metaDescription": "يعدّل Radiant Photo 2.5 الصور بالذكاء الاصطناعي على حاسوبك. رخصة 159 دولارًا تشمل تحديثات ستة أشهر. التفعيل وقيود الأنظمة.",
-    "twitterDescription": "مراجعة Radiant Photo 2.5: تحرير محلي بالذكاء الاصطناعي على Mac وWindows، وما تشمله الـ159 دولارًا، والتفعيل والقيود.",
+    "title": "Radiant Photo 2.5 مراجعة: ذكاء محلي وسعر وتنزيل",
+    "seoTitle": "Radiant Photo 2.5 مراجعة: ذكاء محلي وسعر وتنزيل",
+    "intro": "Radiant Photo محرر صور بالذكاء الاصطناعي لأنظمة Mac وWindows من شركة Radiant Imaging Labs الأمريكية. يحل الإصدار 2.5 محل Radiant Photo 2، وأحدث إصدار 2.5.5 مؤرخ في 19 ديسمبر 2026. تستند هذه المراجعة إلى صفحات المنتج والأسعار والتوثيق والصفحات القانونية للشركة.",
+    "metaDescription": "مراجعة Radiant Photo 2.5: تحرير صور بالذكاء الاصطناعي على جهازك، كتطبيق أو إضافة لـ Lightroom. شراء لمرة واحدة بـ159 دولاراً وتجربة 30 يوماً.",
+    "twitterDescription": "Radiant Photo 2.5: تصحيحات ذكية على حاسوبك، مستقلاً أو كإضافة، مع تجربة 30 يوماً.",
     "audience": "المصورون الذين يريدون تصحيحات تلقائية على حواسيبهم ويحتاجون إلى معرفة ما يشمله السعر.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -1875,7 +2332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photo محرر مدفوع تقول Radiant إن التعرف على المشهد والتصحيحات فيه تعمل على حاسوبك.** **الشراء لمرة واحدة يشمل تحديثات ستة أشهر، لا كل الإصدارات القادمة.**",
+    "leadAnswerBlock": "**يطبق Radiant Photo تصحيحات الذكاء الاصطناعي على جهاز Mac أو PC الخاص بك، وتقول الشركة إن تحليل الصورة لا يرفعها.** يعمل مستقلاً أو إضافةً لبرامج مثل Lightroom Classic وPhotoshop وCapture One. يشمل الشراء لمرة واحدة بـ159 دولاراً ستة أشهر من التحديثات، وتتوفر تجربة 30 يوماً دون بطاقة.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرسل Radiant Photo صوري إلى السحابة؟",
@@ -1906,8 +2363,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية تثبيت Radiant Photo",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "نماذج الذكاء الاصطناعي المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات التي تصفها المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -1954,6 +2431,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "للقادمين من الإصدار 2: مفتاح Radiant Photo 2 لا يفعّل الإصدار 2.5.",
           "التحرير: غير مُتلف، وتُحفظ التغييرات بجوار الصورة.",
           "الذكاء الاصطناعي التوليدي: تقول Radiant إن التطبيق خالٍ منه."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يُختبر عملياً: تستند هذه المراجعة إلى صفحات المنتج والأسعار والتوثيق والصفحات القانونية لشركة Radiant Imaging Labs."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -1966,8 +2449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الحواسيب: وفق [اتفاقية الرخصة](https://radiantimaginglabs.com/en/company/eula) تغطي الرخصة حاسوبين.",
           "ترميزات Windows: تتطلب صيغ HEIC وAVIF وJPEG XL [إضافات الصور من Microsoft](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)، وتحتاج HEIC أيضًا إلى إضافة HEVC مدفوعة.",
           "قيود معروفة في 2.5.5: تحتاج بعض صيغ RAW إلى DNG Converter المجاني من Adobe، وعلى macOS 14 تُحفظ صور HDR المعدلة عبر تطبيق الصور من Apple بصيغة SDR."
-        ],
-        "note": "اطّلعنا على المصادر في 25 ديسمبر 2026؛ ولم تقم PromptQuorum بتثبيت Radiant Photo أو اختباره."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -2031,9 +2513,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "للشراء الأول ضمان استرداد خلال 30 يومًا، ولا تُرد رسوم التجديد. تُعطَّل رخصة الاشتراك عند انتهائه. وكانت حزم العطلات معلنة حتى 10 يناير."
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت Radiant Photo",
+        "content": [
+          "**تتبع الخطوات [دليل التثبيت](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) و[البدء السريع](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start).**"
+        ],
+        "numberedItems": [
+          "حدّث نظام التشغيل وأغلق برامج الصور الأخرى.",
+          "نزّل المثبّت من بريد الشراء أو صفحة Downloads في الدعم وشغّله وأنت متصل.",
+          "شغّل التطبيق واختر تجربة 30 يوماً أو أدخل رمز التفعيل.",
+          "اضغط Open Photos أو اسحب الصور إلى النافذة.",
+          "اضبط منزلق Develop (البداية 100) وأضف Look إن شئت ثم اضغط Save."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**تحدد الشركة المعالجات وإصدارات النظام دون حد أدنى للذاكرة أو بطاقة الرسومات أو القرص.**"
+        ],
+        "items": [
+          "**Mac:** معالج Apple أو Intel مع macOS 14 أو أحدث.",
+          "**Windows:** حاسوب 64 بت مع Windows 10 22H2 أو Windows 11، وأجهزة ARM تحتاج Windows 11 وتعمل بالمحاكاة.",
+          "**الإضافات:** ‏Lightroom Classic 10 أو أحدث وPhotoshop 23.3 أو أحدث وPhotoshop Elements من 2022 إلى 2027، وتذكر الشركة اختبارها مع Capture One 16.9."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "نماذج الذكاء الاصطناعي المحلية",
+        "content": [
+          "**تُثبّت نماذج Radiant مع التطبيق وتعمل على حاسوبك.**"
+        ],
+        "items": [
+          "**وظيفتها:** التعرف على المشاهد والوجوه ونوع البشرة واقتراح معالجة التشويش والقص والعثور على السماء عند الطلب.",
+          "**تنزيل إضافي واحد:** يجلب PRISM Photo Score وAuto Crop مرة واحدة في الخلفية نموذج تقييم بحجم 360 ميغابايت تقريباً."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "الميزات التي تصفها المصادر",
+        "title": "أبرز المزايا",
         "items": [
           "**وصفة حسب المشهد.** يتعرف على الوجوه والبشرة والسماء والعناصر، ويحدد شريط Develop قوة التصحيح.",
           "**الدرجات والألوان.** المستويات والمنحنيات وعجلات الألوان واللون الانتقائي والمرشح المتدرج.",
@@ -2042,18 +2561,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**التقييم والدفعات.** يقترح PRISM Photo Score عدد النجوم، أما المظاهر والكلمات المفتاحية المقترحة فتتطلب أيضًا Radiant Flow. ويمكن تصدير الصور المحددة معًا."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**مجلد صور مناسبة:** طبّق تصحيح Develop وانسخ الإعدادات وصدّر دفعةً واحدة.",
+          "**صورة شخصية:** استخدم أدوات البشرة والعينين والعيوب فوق النتيجة التلقائية.",
+          "**من Lightroom Classic:** أرسل الصورة إلى إضافة Radiant Photo ثم عد إلى الكتالوغ."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**استخدام رمز الإصدار 2.** لا يفعّل الإصدار 2.5.",
+          "**التثبيت على Mac قديم.** يذكر [دليل التثبيت](https://radiantimaginglabs.com/en/docs/radiant-photo/installing) أن البرنامج يحتاج macOS 14 أو أحدث.",
+          "**تعذر فتح HEIC على Windows.** ثبّت امتدادات الصور من Microsoft، ويحتاج HEIC أيضاً إلى امتداد HEVC المدفوع.",
+          "**مضيف الإضافة غائب عن إعدادات خصوصية Mac.** أضف Radiant Photo Host من مجلد Helpers داخل التطبيق."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**تقول Radiant إن الصور وبياناتها لا تُرسل إلى خوادمها.** يرسل فحص التحديثات بيانات تقنية كعنوان IP وإصدار التطبيق، ويرسل التفعيل بريد الرخصة.",
           "ووفق سياسة الخصوصية لا تُجمع إحصاءات الاستخدام المجهّلة إلا بموافقة. ويكتشف PRISM الوجوه لتقييم العيون والتركيز والتعريض، وتقول الوثائق إنه لا يحدد هوية أحد."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذه تصريحات الشركة. لم تفحص PromptQuorum حركة الشبكة الخاصة بالبرنامج."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2085,8 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "السعر / الترخيص": "مدفوع / مغلق المصدر",
             "سبب اختياره": "محرر طبقات في منظومة Apple"
           }
-        ],
-        "note": "المعلومات مأخوذة من مراجعة كل تطبيق في هذا الموقع؛ ولم تُقارن بالاختبار."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2113,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يناسب Radiant Photo المصورين الذين يريدون تصحيحات سريعة قابلة للضبط على Mac أو PC، بما في ذلك كإضافة. ولا يناسب من ينتظر تحديثات مدى الحياة بدفعة واحدة، أو يحتاج إلى Linux، أو يريد تحريرًا توليديًا. لم تُختبر جودة الصور ولا السرعة."
+        "content": "يناسب Radiant Photo المصورين الذين يريدون تصحيحات سريعة قابلة للضبط على أجهزتهم، بما في ذلك داخل محرر يستخدمونه. ولا يناسب من ينتظر تحديثات مدى الحياة مقابل دفعة واحدة أو يحتاج Linux أو يريد تحريراً توليدياً."
       },
       "sources": {
         "id": "sources",
@@ -2125,7 +2656,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[كيف يُستخدم الذكاء الاصطناعي](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[التفعيل](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[متطلبات النظام](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[سياسة الخصوصية](https://radiantimaginglabs.com/en/company/privacy)"
+          "[سياسة الخصوصية](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -2140,18 +2673,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5：一次买断只含6个月更新",
-    "seoTitle": "Radiant Photo 2.5价格：买断只含6个月更新",
-    "intro": "Radiant Photo 是美国公司 Radiant Imaging Labs 推出的 Mac 与 Windows AI 照片编辑软件。2.5 版取代了 Radiant Photo 2，最新的 2.5.5 标注日期为2026年12月19日。本文依据厂商的产品、价格、文档和法律页面撰写；PromptQuorum 未安装或测试该软件。",
-    "metaDescription": "Radiant Photo 2.5 用本机AI修图。159美元买断授权只含6个月更新，之后的版本需另行付费。本文还整理了激活联网要求、电脑台数和系统限制，购买前值得先看。",
-    "twitterDescription": "Radiant Photo 2.5 评测：Mac 与 Windows 上的本地AI修图、159美元包含什么、激活与限制。",
+    "title": "Radiant Photo 2.5 评测：本地 AI、价格与下载",
+    "seoTitle": "Radiant Photo 2.5 评测：本地 AI、价格与下载",
+    "intro": "Radiant Photo 是美国公司 Radiant Imaging Labs 推出的 Mac 与 Windows AI 修图软件。2.5 版接替 Radiant Photo 2；最新的 2.5.5 发布于 2026 年 12 月 19 日。本评测依据厂商的产品、价格、文档和法律页面。",
+    "metaDescription": "Radiant Photo 2.5 评测：在自己的 Mac 或 PC 上运行的 AI 修图软件，可单独使用或作为 Lightroom 插件。159 美元买断，可免费试用 30 天。",
+    "twitterDescription": "Radiant Photo 2.5：在本机运行的 AI 校正，可单独使用或作插件，可试用 30 天。",
     "audience": "想在自己电脑上自动修图、并需要了解价格包含哪些内容的摄影爱好者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Beginner",
@@ -2171,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photo 是一款付费编辑软件，据 Radiant 称其场景识别和校正在你的电脑上运行。** **一次买断只涵盖6个月的更新，并不包括今后的所有版本。**",
+    "leadAnswerBlock": "**Radiant Photo 在你自己的 Mac 或 PC 上做 AI 校正，厂商称分析照片时不会上传。** 它可单独运行，也可作为 Lightroom Classic、Photoshop、Capture One 等软件的插件。159 美元买断含六个月更新，另有无需银行卡的 30 天试用。",
     "quickAnswerTop": {
       "zh": {
         "question": "Radiant Photo 会把照片上传到云端吗？",
@@ -2202,8 +2735,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Radiant Photo",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地 AI 模型",
+        "anchor": "local-models"
+      },
+      {
         "label": "资料中描述的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2250,6 +2803,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "从旧版升级：Radiant Photo 2 的密钥无法激活 2.5。",
           "编辑方式：非破坏性，调整内容保存在照片旁。",
           "生成式AI：Radiant 表示应用不含此类功能。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未经实机测试：本评测依据 Radiant Imaging Labs 的产品、价格、文档和法律页面。"
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2262,8 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "台数：按[许可协议](https://radiantimaginglabs.com/en/company/eula)，一份授权可用于两台电脑。",
           "Windows 解码：HEIC、AVIF 和 JPEG XL 需要[微软图像扩展](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)，HEIC 还需要付费的 HEVC 扩展。",
           "2.5.5 的已知限制：部分 RAW 格式需要 Adobe 的免费 DNG Converter；在 macOS 14 上经苹果“照片”编辑的 HDR 照片会保存为 SDR。"
-        ],
-        "note": "查阅日期：2026年12月25日；PromptQuorum 未安装或测试 Radiant Photo。"
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -2327,9 +2885,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "首次购买享30天退款保证，续费不退。订阅授权在订阅结束时停用。节日套装优惠标注至1月10日。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Radiant Photo",
+        "content": [
+          "**步骤依据[安装指南](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)和[快速入门](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)。**"
+        ],
+        "numberedItems": [
+          "更新操作系统并关闭其他修图软件。",
+          "从购买邮件或支持页面的 Downloads 下载安装程序，联网运行。",
+          "启动应用，选择 30 天试用或输入激活码。",
+          "点击 Open Photos，或把照片拖进窗口。",
+          "调整 Develop 滑块（起点为 100），按需添加 Look，然后点击 Save。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**厂商列出了处理器和系统版本，但没有内存、显卡或磁盘的最低要求。**"
+        ],
+        "items": [
+          "**Mac：** Apple 芯片或 Intel，macOS 14 或更高。",
+          "**Windows：** 64 位电脑，Windows 10 22H2 或 Windows 11；ARM 电脑需 Windows 11，通过模拟运行。",
+          "**插件：** Lightroom Classic 10 及以上、Photoshop 23.3 及以上、Photoshop Elements 2022 至 2027；厂商称用 Capture One 16.9 测试过。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地 AI 模型",
+        "content": [
+          "**Radiant 的模型随应用安装，在本机运行。**"
+        ],
+        "items": [
+          "**用途：** 识别场景和人脸、判断肤质、推荐降噪方式和裁剪，并按需查找天空。",
+          "**一次额外下载：** PRISM Photo Score 和 Auto Crop 会在后台下载一次约 360 MB 的评分模型。"
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "资料中描述的功能",
+        "title": "主要功能",
         "items": [
           "**按场景自动校正。** 识别人脸、皮肤、天空和主体，用 Develop 滑块控制校正强度。",
           "**影调与色彩。** 色阶、曲线、色轮、选择性颜色和渐变滤镜。",
@@ -2338,18 +2933,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**评分与批量。** PRISM Photo Score 给出星级建议；推荐的 Looks 和关键词还需要 Radiant Flow。所选照片可一并导出。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**一整夹活动照片：** 应用 Develop 校正、复制设置并批量导出。",
+          "**人像：** 在自动结果上使用皮肤、眼睛和瑕疵工具。",
+          "**从 Lightroom Classic 出发：** 把照片发送到 Radiant Photo 插件后返回目录。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**使用第 2 版激活码。** 它无法激活 2.5。",
+          "**装在旧版 Mac 上。** [安装指南](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)写明需要 macOS 14 或更高。",
+          "**Windows 打不开 HEIC。** 安装微软图像扩展；HEIC 还需要付费的 HEVC 扩展。",
+          "**Mac 隐私设置里找不到插件宿主。** 从应用内 Helpers 文件夹添加 Radiant Photo Host。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**Radiant 称照片及照片数据不会发送到其服务器。** 检查更新会发送 IP 地址和应用版本等技术信息，激活会发送授权邮箱。",
           "隐私政策称匿名使用统计仅在同意后收集。PRISM 检测人脸用于判断眼睛、对焦和曝光，文档称不识别任何人的身份。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "以上为厂商说明。PromptQuorum 未检查该软件的网络流量。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -2381,8 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "价格 / 许可": "付费 / 闭源",
             "适合理由": "苹果生态中的图层编辑器"
           }
-        ],
-        "note": "信息来自本站对各应用的评测文章，并未做实测对比。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2409,7 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Radiant Photo 适合想在自己的 Mac 或 PC 上快速、可调地校正照片的摄影者，也可作为插件使用。它不适合期望一次付款就永久更新、需要 Linux 或想要生成式编辑的人。画质和速度未经测试。"
+        "content": "Radiant Photo 适合想在自己的 Mac 或 PC 上快速做可调校正、并能在现有编辑软件中使用的摄影者。如果你期望一次付款终身更新、需要 Linux 或想要生成式编辑，它并不合适。"
       },
       "sources": {
         "id": "sources",
@@ -2421,7 +3028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AI 使用说明](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[激活](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[系统要求](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[隐私政策](https://radiantimaginglabs.com/en/company/privacy)"
+          "[隐私政策](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -2436,18 +3045,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Radiant Photo 2.5: 일회 구매에 업데이트는 6개월",
-    "seoTitle": "Radiant Photo 2.5 가격: 업데이트는 6개월만 포함",
-    "intro": "Radiant Photo는 미국 회사 Radiant Imaging Labs가 만든 Mac·Windows용 AI 사진 편집 프로그램입니다. 2.5 버전이 Radiant Photo 2를 대체했고 최신 2.5.5는 2026년 12월 19일자입니다. 제조사의 제품, 가격, 문서, 법적 고지 페이지를 바탕으로 했으며 PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "Radiant Photo 2.5는 내 컴퓨터의 AI로 사진을 보정합니다. 159달러 일회 구매에는 업데이트 6개월만 포함됩니다. 인증 조건과 시스템 제한.",
-    "twitterDescription": "Radiant Photo 2.5 리뷰: Mac과 Windows의 로컬 AI 편집, 159달러에 포함된 것, 인증과 제한.",
+    "title": "Radiant Photo 2.5 리뷰: 로컬 AI, 가격, 다운로드",
+    "seoTitle": "Radiant Photo 2.5 리뷰: 로컬 AI, 가격, 다운로드",
+    "intro": "Radiant Photo는 미국 회사 Radiant Imaging Labs의 Mac·Windows용 AI 사진 편집기입니다. 2.5 버전은 Radiant Photo 2를 대체하며, 최신 2.5.5는 2026년 12월 19일자입니다. 이 리뷰는 제조사의 제품, 가격, 문서, 법적 고지 페이지를 바탕으로 합니다.",
+    "metaDescription": "Radiant Photo 2.5 리뷰: 내 Mac이나 PC에서 도는 AI 사진 편집기. 단독 앱 또는 Lightroom 플러그인, 159달러 일회 구매와 30일 체험판.",
+    "twitterDescription": "Radiant Photo 2.5: 내 컴퓨터에서 도는 AI 보정. 단독 또는 플러그인, 30일 체험.",
     "audience": "자신의 컴퓨터에서 자동 보정을 원하며 가격에 무엇이 포함되는지 알아야 하는 사진 애호가.",
     "readTime": "5분 읽기",
     "educationalLevel": "Beginner",
@@ -2467,7 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Radiant Photo는 Radiant 설명에 따르면 장면 인식과 보정이 내 컴퓨터에서 실행되는 유료 편집 프로그램입니다.** **일회 구매에는 업데이트 6개월이 포함되며 이후의 모든 버전이 포함되지는 않습니다.**",
+    "leadAnswerBlock": "**Radiant Photo는 AI 보정을 내 Mac이나 PC에서 실행하며, 제조사에 따르면 사진을 분석해도 업로드되지 않습니다.** 단독으로 쓰거나 Lightroom Classic, Photoshop, Capture One 같은 프로그램의 플러그인으로 씁니다. 159달러 일회 구매에는 6개월 업데이트가 포함되고, 카드 없이 30일 체험할 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Radiant Photo가 사진을 클라우드로 보내나요?",
@@ -2498,8 +3107,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Radiant Photo 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 AI 모델",
+        "anchor": "local-models"
+      },
+      {
         "label": "자료에 나온 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -2546,6 +3175,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "업그레이드: Radiant Photo 2의 키로는 2.5를 인증할 수 없습니다.",
           "편집: 비파괴 방식이며 변경 내용은 사진 옆에 저장됩니다.",
           "생성형 AI: Radiant는 앱에 없다고 밝힙니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 사용해 보고 쓴 글이 아닙니다. Radiant Imaging Labs의 제품, 가격, 문서, 법적 고지 페이지를 바탕으로 합니다."
+          }
         ]
       },
       "beforeYouInstall": {
@@ -2558,8 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "컴퓨터: [라이선스 계약](https://radiantimaginglabs.com/en/company/eula)에 따르면 한 라이선스로 컴퓨터 2대를 씁니다.",
           "Windows 코덱: HEIC, AVIF, JPEG XL은 [Microsoft 이미지 확장](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)이 필요하고 HEIC는 유료 HEVC 확장도 필요합니다.",
           "2.5.5의 알려진 제한: 일부 RAW 형식은 Adobe의 무료 DNG Converter가 필요하고, macOS 14에서 Apple 사진으로 편집한 HDR 사진은 SDR로 저장됩니다."
-        ],
-        "note": "2026년 12월 25일에 확인했습니다. PromptQuorum은 Radiant Photo을(를) 설치하거나 테스트하지 않았습니다."
+        ]
       },
       "overview": {
         "id": "what-is-radiant-photo",
@@ -2623,9 +3257,46 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 첫 구매는 30일 환불 보장이 있고 갱신 요금은 환불되지 않습니다. 구독 라이선스는 구독이 끝나면 비활성화됩니다. 연말 묶음 할인은 1월 10일까지로 표시되어 있었습니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Radiant Photo 설치 방법",
+        "content": [
+          "**[설치 안내](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)와 [빠른 시작](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)을 따른 순서입니다.**"
+        ],
+        "numberedItems": [
+          "운영체제를 업데이트하고 다른 사진 편집기를 닫습니다.",
+          "구매 메일이나 지원 페이지의 Downloads에서 설치 파일을 받아 온라인 상태로 실행합니다.",
+          "앱을 열고 30일 체험을 고르거나 키코드를 입력합니다.",
+          "Open Photos를 누르거나 사진을 창으로 끌어옵니다.",
+          "Develop 슬라이더를 조절하고(시작값 100) 원하면 Look을 더한 뒤 Save를 누릅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**프로세서와 운영체제 버전은 명시돼 있지만 RAM, 그래픽카드, 저장 공간 최소치는 없습니다.**"
+        ],
+        "items": [
+          "**Mac:** Apple 실리콘 또는 Intel, macOS 14 이상.",
+          "**Windows:** 64비트 PC, Windows 10 22H2 또는 Windows 11. ARM PC는 Windows 11이 필요하며 에뮬레이션으로 실행됩니다.",
+          "**플러그인:** Lightroom Classic 10 이상, Photoshop 23.3 이상, Photoshop Elements 2022~2027. 제조사는 Capture One 16.9에서 시험했다고 밝힙니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 AI 모델",
+        "content": [
+          "**Radiant의 모델은 앱과 함께 설치되어 내 컴퓨터에서 실행됩니다.**"
+        ],
+        "items": [
+          "**역할:** 장면과 얼굴 인식, 피부 유형 판별, 노이즈 처리와 자르기 제안, 요청 시 하늘 찾기.",
+          "**추가 다운로드 한 번:** PRISM Photo Score와 Auto Crop은 약 360MB 채점 모델을 백그라운드에서 한 번 받습니다."
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "자료에 나온 기능",
+        "title": "주요 기능",
         "items": [
           "**장면별 자동 보정.** 얼굴, 피부, 하늘, 피사체를 인식하고 Develop 슬라이더로 적용 강도를 정합니다.",
           "**톤과 색.** 레벨, 커브, 컬러 휠, 선택 색상, 그라데이션 필터.",
@@ -2634,18 +3305,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**평가와 일괄 작업.** PRISM Photo Score가 별점을 제안하며, 추천 Looks와 키워드에는 Radiant Flow도 필요합니다. 선택한 사진은 함께 내보낼 수 있습니다."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**행사 사진 폴더:** Develop 보정을 적용하고 설정을 복사해 일괄 내보내기.",
+          "**인물 사진:** 자동 결과 위에 피부, 눈, 잡티 도구를 씁니다.",
+          "**Lightroom Classic에서:** 사진을 Radiant Photo 플러그인으로 보낸 뒤 카탈로그로 돌아옵니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**버전 2 키코드 사용.** 2.5는 활성화되지 않습니다.",
+          "**구형 Mac에 설치.** [설치 안내](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)에 따르면 macOS 14 이상이 필요합니다.",
+          "**Windows에서 HEIC가 안 열림.** Microsoft 이미지 확장을 설치합니다. HEIC는 유료 HEVC 확장도 필요합니다.",
+          "**Mac 개인정보 설정에 플러그인 호스트가 없음.** 앱의 Helpers 폴더에서 Radiant Photo Host를 추가합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**Radiant는 사진과 사진 데이터를 자사 서버로 보내지 않는다고 설명합니다.** 업데이트 확인 때 IP 주소와 앱 버전 같은 기술 정보가, 인증 때 라이선스 이메일 주소가 전송됩니다.",
           "개인정보처리방침에 따르면 익명화된 사용 통계는 동의할 때만 수집합니다. PRISM은 눈, 초점, 노출을 판단하려고 얼굴을 감지하며, 문서에 따르면 누구인지 식별하지 않습니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "제조사의 설명입니다. PromptQuorum은 프로그램의 네트워크 통신을 조사하지 않았습니다."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2677,8 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격 / 라이선스": "유료 / 비공개 소스",
             "선택 이유": "Apple 환경의 레이어 편집기"
           }
-        ],
-        "note": "이 사이트의 각 앱 리뷰를 바탕으로 했으며 실측 비교는 아닙니다."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2705,7 +3388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "Radiant Photo는 내 Mac이나 PC에서 빠르고 조절 가능한 보정을 원하는 사진가에게 맞으며 플러그인으로도 쓸 수 있습니다. 한 번의 결제로 평생 업데이트를 기대하거나, Linux가 필요하거나, 생성형 편집을 원하는 사람에게는 맞지 않습니다. 화질과 속도는 테스트하지 않았습니다."
+        "content": "Radiant Photo는 조절 가능한 빠른 보정을 내 Mac이나 PC에서, 이미 쓰는 편집기 안에서도 하고 싶은 사진가에게 맞습니다. 한 번 결제로 평생 업데이트를 기대하거나, Linux가 필요하거나, 생성형 편집을 원한다면 맞지 않습니다."
       },
       "sources": {
         "id": "sources",
@@ -2717,7 +3400,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AI 사용 방식](https://radiantimaginglabs.com/en/docs/radiant-photo/how-we-use-ai)",
           "[인증](https://radiantimaginglabs.com/en/docs/radiant-photo/how-to-activate)",
           "[시스템 요구 사항](https://radiantimaginglabs.com/en/docs/radiant-photo/system-requirements)",
-          "[개인정보처리방침](https://radiantimaginglabs.com/en/company/privacy)"
+          "[개인정보처리방침](https://radiantimaginglabs.com/en/company/privacy)",
+          "[Quick start](https://radiantimaginglabs.com/en/docs/radiant-photo/quick-start)",
+          "[Installing](https://radiantimaginglabs.com/en/docs/radiant-photo/installing)"
         ]
       },
       "relatedReading": {
@@ -2731,5 +3416,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
