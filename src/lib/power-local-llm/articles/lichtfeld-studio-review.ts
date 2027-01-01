@@ -53,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Is LichtFeld Studio free?",
-        "answer": "According to the project, you can drop a video of a still subject into LichtFeld Studio and it tracks the camera and builds the scene. The source code is free under GPLv3 for Windows and Linux; the ready-made Windows build is a paid, one-time purchase from $30.",
+        "answer": "The source code is free under GPLv3 for Windows and Linux; the ready-made Windows build is a paid, one-time purchase from $30. According to the project, you can drop a video of a still subject into LichtFeld Studio and it tracks the camera and builds the scene.",
         "bullets": [
           "A one-time purchase includes every v0.5.x update, according to the portal.",
           "AMD, Intel and GTX 10-series graphics cards are not supported.",
@@ -167,8 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Check the graphics card:** NVIDIA compute capability 7.5 or newer and driver 570 or newer; the prebuilt Windows build needs an RTX 20-series card or newer.",
           "**Know what you pay for:** [portal terms](https://portal.lichtfeld.io/terms/) say payments for activated access are non-refundable unless mandatory law says otherwise.",
           "**Updating from 0.5.4:** the [release notes](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5) warn that training results change and that new models are downloaded on first use.",
-          "**When an alternative fits:** choose [Modly](/power-local-llm/modly-review) if you want a 3D mesh from one image or a text prompt rather than a captured scene.",
-          "**What this page adds:** the free-versus-paid split, the GPU limits and the model downloads in one place."
+          "**When an alternative fits:** choose [Modly](/power-local-llm/modly-review) if you want a 3D mesh from one image or a text prompt rather than a captured scene."
         ]
       },
       "overview": {
@@ -325,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Data Flow and Privacy",
         "content": [
           "**Reconstruction runs on your own GPU, according to the project.** Model weights such as Depth Anything 3 are downloaded on first use and checked against a hash.",
-          "Optional uploads, for example to the online gallery or SuperSplat, send finished scenes to those services. The portal processes account, payment and download data, including IP addresses, according to its privacy policy."
+          "Optional uploads, for example to the online gallery or SuperSplat, send finished scenes to those services. The portal processes account, payment and download data, including IP addresses, according to its privacy policy. The sources read make no statement about telemetry in the desktop app."
         ]
       },
       "whoShouldUse": {
@@ -545,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Ist LichtFeld Studio kostenlos?",
-        "answer": "Laut Projekt ziehen Sie ein Video eines unbewegten Motivs in LichtFeld Studio, die App verfolgt die Kamera und baut die Szene auf. Der Quellcode ist unter GPLv3 für Windows und Linux frei; der fertige Windows-Build kostet einmalig ab 30 $.",
+        "answer": "Der Quellcode ist unter GPLv3 für Windows und Linux frei; der fertige Windows-Build kostet einmalig ab 30 $. Laut Projekt ziehen Sie ein Video eines unbewegten Motivs in LichtFeld Studio, die App verfolgt die Kamera und baut die Szene auf.",
         "bullets": [
           "Der einmalige Kauf umfasst laut Portal alle v0.5.x-Updates.",
           "AMD-, Intel- und GTX-10-Karten werden nicht unterstützt.",
@@ -659,8 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Grafikkarte prüfen:** NVIDIA mit Compute Capability 7.5 oder neuer und Treiber 570 oder neuer; der fertige Windows-Build braucht mindestens eine RTX-20-Karte.",
           "**Wofür man zahlt:** Laut [Portalbedingungen](https://portal.lichtfeld.io/terms/) werden Zahlungen für freigeschalteten Zugang nicht erstattet, soweit zwingendes Recht nichts anderes vorsieht.",
           "**Umstieg von 0.5.4:** Die [Versionshinweise](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5) warnen, dass sich Trainingsergebnisse ändern und beim ersten Gebrauch neue Modelle geladen werden.",
-          "**Wann eine Alternative passt:** [Modly](/de/power-local-llm/modly-review), wenn Sie ein 3D-Mesh aus einem Bild oder Textprompt statt einer aufgenommenen Szene wollen.",
-          "**Was diese Seite ergänzt:** die Trennung zwischen frei und bezahlt, die GPU-Grenzen und die Modell-Downloads an einem Ort."
+          "**Wann eine Alternative passt:** [Modly](/de/power-local-llm/modly-review), wenn Sie ein 3D-Mesh aus einem Bild oder Textprompt statt einer aufgenommenen Szene wollen."
         ]
       },
       "overview": {
@@ -817,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Die Rekonstruktion läuft laut Projekt auf Ihrer eigenen GPU.** Modellgewichte wie Depth Anything 3 werden beim ersten Gebrauch geladen und per Prüfsumme kontrolliert.",
-          "Optionale Uploads, etwa in die Online-Galerie oder zu SuperSplat, übertragen fertige Szenen an diese Dienste. Das Portal verarbeitet laut Datenschutzerklärung Konto-, Zahlungs- und Downloaddaten einschließlich IP-Adressen."
+          "Optionale Uploads, etwa in die Online-Galerie oder zu SuperSplat, übertragen fertige Szenen an diese Dienste. Das Portal verarbeitet laut Datenschutzerklärung Konto-, Zahlungs- und Downloaddaten einschließlich IP-Adressen. Zur Telemetrie der Desktop-App machen die gelesenen Quellen keine Angabe."
         ]
       },
       "whoShouldUse": {
@@ -917,8 +915,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "LichtFeld Studio Review : de la vidéo aux Gaussian splats",
-    "seoTitle": "LichtFeld Studio Review : de la vidéo aux Gaussian splats",
+    "title": "Avis LichtFeld Studio : de la vidéo aux Gaussian splats",
+    "seoTitle": "Avis LichtFeld Studio : de la vidéo aux Gaussian splats",
     "intro": "[LichtFeld Studio](https://lichtfeld.io) est une application de bureau open source pour le 3D Gaussian Splatting : elle transforme photos ou vidéos en scènes 3D et les retouche sur votre propre GPU NVIDIA. Cet avis s’appuie sur le site officiel, le portail de téléchargement et le dépôt GitHub.",
     "metaDescription": "Déposez une vidéo dans LichtFeld Studio : il suit la caméra et entraîne une scène 3D retouchable sur votre GPU NVIDIA. Code source libre.",
     "twitterDescription": "Déposez une vidéo dans LichtFeld Studio : il suit la caméra et entraîne une scène 3D retouchable sur votre GPU NVIDIA. Code source libre.",
@@ -947,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "LichtFeld Studio est-il gratuit ?",
-        "answer": "Selon le projet, vous déposez la vidéo d’un sujet immobile dans LichtFeld Studio, qui suit la caméra et construit la scène. Le code source est libre sous GPLv3 pour Windows et Linux ; le build Windows prêt à l’emploi s’achète une fois, à partir de 30 $.",
+        "answer": "Le code source est libre sous GPLv3 pour Windows et Linux ; le build Windows prêt à l’emploi s’achète une fois, à partir de 30 $. Selon le projet, vous déposez la vidéo d’un sujet immobile dans LichtFeld Studio, qui suit la caméra et construit la scène.",
         "bullets": [
           "Selon le portail, l’achat unique inclut toutes les mises à jour v0.5.x.",
           "Les cartes AMD, Intel et GTX série 10 ne sont pas prises en charge.",
@@ -1061,8 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Vérifiez la carte graphique :** NVIDIA avec capacité de calcul 7.5 ou plus et pilote 570 ou plus ; le build Windows prêt à l’emploi exige une RTX 20 ou plus récente.",
           "**Ce que vous payez :** les [conditions du portail](https://portal.lichtfeld.io/terms/) indiquent que les paiements pour un accès activé ne sont pas remboursés, sauf obligation légale impérative.",
           "**Passage depuis 0.5.4 :** les [notes de version](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5) préviennent que les résultats d’entraînement changent et que de nouveaux modèles sont téléchargés à la première utilisation.",
-          "**Quand préférer une alternative :** [Modly](/fr/power-local-llm/modly-review) pour un maillage 3D à partir d’une image ou d’un texte plutôt qu’une scène capturée.",
-          "**Ce que cette page ajoute :** la séparation gratuit ou payant, les limites GPU et les téléchargements de modèles au même endroit."
+          "**Quand préférer une alternative :** [Modly](/fr/power-local-llm/modly-review) pour un maillage 3D à partir d’une image ou d’un texte plutôt qu’une scène capturée."
         ]
       },
       "overview": {
@@ -1219,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flux de données et confidentialité",
         "content": [
           "**La reconstruction s’exécute sur votre GPU, selon le projet.** Les poids de modèles comme Depth Anything 3 sont téléchargés à la première utilisation et vérifiés par empreinte.",
-          "Les envois facultatifs, vers la galerie en ligne ou SuperSplat par exemple, transmettent les scènes finies à ces services. Le portail traite des données de compte, de paiement et de téléchargement, dont les adresses IP, d’après sa politique."
+          "Les envois facultatifs, vers la galerie en ligne ou SuperSplat par exemple, transmettent les scènes finies à ces services. Le portail traite des données de compte, de paiement et de téléchargement, dont les adresses IP, d’après sa politique. Les sources consultées ne disent rien d’une télémétrie dans l’application de bureau."
         ]
       },
       "whoShouldUse": {
@@ -1319,8 +1316,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "LichtFeld Studio Review: del vídeo a Gaussian splats",
-    "seoTitle": "LichtFeld Studio Review: del vídeo a Gaussian splats",
+    "title": "Reseña de LichtFeld Studio: del vídeo a Gaussian splats",
+    "seoTitle": "Reseña de LichtFeld Studio: del vídeo a Gaussian splats",
     "intro": "[LichtFeld Studio](https://lichtfeld.io) es una aplicación de escritorio de código abierto para 3D Gaussian Splatting: convierte fotos o vídeo en escenas 3D y las edita en tu propia GPU NVIDIA. Esta reseña se basa en la web oficial, el portal de descarga y el repositorio de GitHub.",
     "metaDescription": "Suelta un vídeo en LichtFeld Studio: sigue la cámara y entrena una escena 3D editable en tu GPU NVIDIA. El código fuente es libre.",
     "twitterDescription": "Suelta un vídeo en LichtFeld Studio: sigue la cámara y entrena una escena 3D editable en tu GPU NVIDIA. El código fuente es libre.",
@@ -1349,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿LichtFeld Studio es gratis?",
-        "answer": "Según el proyecto, sueltas en LichtFeld Studio el vídeo de un motivo quieto y la app sigue la cámara y construye la escena. El código fuente es libre bajo GPLv3 para Windows y Linux; la compilación para Windows es una compra única desde 30 $.",
+        "answer": "El código fuente es libre bajo GPLv3 para Windows y Linux; la compilación para Windows es una compra única desde 30 $. Según el proyecto, sueltas en LichtFeld Studio el vídeo de un motivo quieto y la app sigue la cámara y construye la escena.",
         "bullets": [
           "Según el portal, la compra única incluye todas las actualizaciones v0.5.x.",
           "No admite tarjetas AMD, Intel ni GTX de la serie 10.",
@@ -1463,8 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Revisa la gráfica:** NVIDIA con capacidad de cómputo 7.5 o superior y controlador 570 o superior; el binario de Windows exige una RTX 20 o posterior.",
           "**Qué pagas:** las [condiciones del portal](https://portal.lichtfeld.io/terms/) indican que los pagos por acceso activado no son reembolsables salvo que la ley obligue a otra cosa.",
           "**Al venir de 0.5.4:** las [notas de la versión](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5) avisan de que cambian los resultados de entrenamiento y de que se descargan modelos nuevos en el primer uso.",
-          "**Cuándo conviene otra opción:** [Modly](/es/power-local-llm/modly-review) si quieres una malla 3D a partir de una imagen o un texto en vez de una escena capturada.",
-          "**Qué aporta esta página:** lo gratuito frente a lo de pago, los límites de GPU y las descargas de modelos en un solo sitio."
+          "**Cuándo conviene otra opción:** [Modly](/es/power-local-llm/modly-review) si quieres una malla 3D a partir de una imagen o un texto en vez de una escena capturada."
         ]
       },
       "overview": {
@@ -1621,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flujo de datos y privacidad",
         "content": [
           "**La reconstrucción se ejecuta en tu GPU, según el proyecto.** Los pesos de modelos como Depth Anything 3 se descargan en el primer uso y se comprueban con un hash.",
-          "Las subidas opcionales, por ejemplo a la galería en línea o a SuperSplat, envían las escenas terminadas a esos servicios. Según su política, el portal trata datos de cuenta, pago y descarga, incluidas direcciones IP."
+          "Las subidas opcionales, por ejemplo a la galería en línea o a SuperSplat, envían las escenas terminadas a esos servicios. Según su política, el portal trata datos de cuenta, pago y descarga, incluidas direcciones IP. Las fuentes consultadas no dicen nada sobre telemetría en la app de escritorio."
         ]
       },
       "whoShouldUse": {
@@ -1721,8 +1717,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "LichtFeld Studio Review: do vídeo a Gaussian splats",
-    "seoTitle": "LichtFeld Studio Review: do vídeo a Gaussian splats",
+    "title": "Análise do LichtFeld Studio: do vídeo a Gaussian splats",
+    "seoTitle": "Análise do LichtFeld Studio: do vídeo a Gaussian splats",
     "intro": "[LichtFeld Studio](https://lichtfeld.io) é um aplicativo de desktop de código aberto para 3D Gaussian Splatting: transforma fotos ou vídeo em cenas 3D e as edita na sua própria GPU NVIDIA. Esta análise se baseia no site oficial, no portal de download e no repositório do GitHub.",
     "metaDescription": "Solte um vídeo no LichtFeld Studio: ele rastreia a câmera e treina uma cena 3D editável na sua GPU NVIDIA. O código-fonte é livre.",
     "twitterDescription": "Solte um vídeo no LichtFeld Studio: ele rastreia a câmera e treina uma cena 3D editável na sua GPU NVIDIA. O código-fonte é livre.",
@@ -1751,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "O LichtFeld Studio é gratuito?",
-        "answer": "Segundo o projeto, você solta no LichtFeld Studio o vídeo de um objeto parado e o app rastreia a câmera e monta a cena. O código-fonte é livre sob GPLv3 para Windows e Linux; a build pronta para Windows é uma compra única a partir de US$ 30.",
+        "answer": "O código-fonte é livre sob GPLv3 para Windows e Linux; a build pronta para Windows é uma compra única a partir de US$ 30. Segundo o projeto, você solta no LichtFeld Studio o vídeo de um objeto parado e o app rastreia a câmera e monta a cena.",
         "bullets": [
           "Segundo o portal, a compra única inclui todas as atualizações v0.5.x.",
           "Placas AMD, Intel e GTX série 10 não são suportadas.",
@@ -1865,8 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Confira a placa de vídeo:** NVIDIA com capacidade de computação 7.5 ou mais e driver 570 ou mais; o binário para Windows exige RTX 20 ou mais nova.",
           "**O que você paga:** os [termos do portal](https://portal.lichtfeld.io/terms/) dizem que pagamentos por acesso ativado não são reembolsáveis, salvo quando a lei obriga.",
           "**Vindo da 0.5.4:** as [notas da versão](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5) avisam que os resultados de treino mudam e que novos modelos são baixados no primeiro uso.",
-          "**Quando outra opção serve melhor:** [Modly](/pt/power-local-llm/modly-review) para gerar uma malha 3D de uma imagem ou texto em vez de capturar uma cena.",
-          "**O que esta página acrescenta:** o que é grátis ou pago, os limites de GPU e os downloads de modelos num só lugar."
+          "**Quando outra opção serve melhor:** [Modly](/pt/power-local-llm/modly-review) para gerar uma malha 3D de uma imagem ou texto em vez de capturar uma cena."
         ]
       },
       "overview": {
@@ -2023,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**A reconstrução roda na sua GPU, segundo o projeto.** Pesos de modelos como o Depth Anything 3 são baixados no primeiro uso e conferidos por hash.",
-          "Envios opcionais, por exemplo para a galeria on-line ou o SuperSplat, mandam as cenas prontas para esses serviços. Segundo a política, o portal trata dados de conta, pagamento e download, inclusive endereços IP."
+          "Envios opcionais, por exemplo para a galeria on-line ou o SuperSplat, mandam as cenas prontas para esses serviços. Segundo a política, o portal trata dados de conta, pagamento e download, inclusive endereços IP. As fontes consultadas não informam nada sobre telemetria no app de desktop."
         ]
       },
       "whoShouldUse": {
@@ -2153,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "LichtFeld Studioは無料ですか。",
-        "answer": "プロジェクトによれば、静止した被写体の動画をLichtFeld Studioに入れると、カメラを追跡してシーンを構築します。ソースコードはGPLv3で無料（Windows・Linux）、すぐ使えるWindowsビルドは30ドルからの買い切りです。",
+        "answer": "ソースコードはGPLv3で無料（Windows・Linux）、すぐ使えるWindowsビルドは30ドルからの買い切りです。プロジェクトによれば、静止した被写体の動画をLichtFeld Studioに入れると、カメラを追跡してシーンを構築します。",
         "bullets": [
           "ポータルによれば、一度の購入でv0.5.x系の更新がすべて含まれます。",
           "AMD、Intel、GTX 10シリーズのGPUは非対応です。",
@@ -2267,8 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**GPUを確認：**NVIDIAのCompute Capability 7.5以上とドライバー570以上が必要です。配布版のWindowsビルドはRTX 20世代以降が条件です。",
           "**支払いの扱い：**[ポータル規約](https://portal.lichtfeld.io/terms/)は、有効化されたアクセスの支払いは強行法規で定める場合を除き返金しないとしています。",
           "**0.5.4からの更新：**[リリースノート](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5)は学習結果が変わることと、初回利用時に新モデルを取得することを案内しています。",
-          "**別の製品が合う場合：**撮影ではなく画像1枚や文章から3Dメッシュを作るなら[Modly](/ja/power-local-llm/modly-review)。",
-          "**このページの付加価値：**無料と有料の区別、GPUの制限、モデル取得を一か所にまとめています。"
+          "**別の製品が合う場合：**撮影ではなく画像1枚や文章から3Dメッシュを作るなら[Modly](/ja/power-local-llm/modly-review)。"
         ]
       },
       "overview": {
@@ -2425,7 +2419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "データの流れとプライバシー",
         "content": [
           "**プロジェクトによれば再構成は自分のGPUで実行されます。** Depth Anything 3などのモデルは初回に取得し、ハッシュで確認します。",
-          "オンラインギャラリーやSuperSplatへの任意のアップロードは、完成シーンをそのサービスに送ります。ポータルはポリシーによれば、アカウント、支払い、ダウンロードの情報（IPアドレスを含む）を扱います。"
+          "オンラインギャラリーやSuperSplatへの任意のアップロードは、完成シーンをそのサービスに送ります。ポータルはポリシーによれば、アカウント、支払い、ダウンロードの情報（IPアドレスを含む）を扱います。確認した情報源には、デスクトップアプリのテレメトリーに関する記述がありません。"
         ]
       },
       "whoShouldUse": {
@@ -2555,7 +2549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "LichtFeld Studio 免费吗？",
-        "answer": "据项目介绍，把静止物体的视频拖入 LichtFeld Studio，它会跟踪相机并构建场景。源代码按 GPLv3 免费（Windows 和 Linux）；现成的 Windows 版本为一次性购买，30 美元起。",
+        "answer": "源代码按 GPLv3 免费（Windows 和 Linux）；现成的 Windows 版本为一次性购买，30 美元起。据项目介绍，把静止物体的视频拖入 LichtFeld Studio，它会跟踪相机并构建场景。",
         "bullets": [
           "据门户介绍，一次购买包含所有 v0.5.x 更新。",
           "不支持 AMD、Intel 和 GTX 10 系显卡。",
@@ -2669,8 +2663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**先查显卡：**需要计算能力 7.5 及以上的 NVIDIA 显卡和 570 及以上驱动；现成的 Windows 版本要求 RTX 20 系列或更新。",
           "**了解付费条款：**[门户条款](https://portal.lichtfeld.io/terms/)称，除强制性法律另有规定外，已开通访问权限的款项不予退还。",
           "**从 0.5.4 升级：**[版本说明](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5)提醒训练结果会变化，首次使用时会下载新模型。",
-          "**何时选别的：**如果想由单张图片或文字生成三维网格而非重建实景，可选 [Modly](/zh/power-local-llm/modly-review)。",
-          "**本页补充：**把免费与收费的区别、显卡限制和模型下载集中说明。"
+          "**何时选别的：**如果想由单张图片或文字生成三维网格而非重建实景，可选 [Modly](/zh/power-local-llm/modly-review)。"
         ]
       },
       "overview": {
@@ -2827,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "数据流向与隐私",
         "content": [
           "**据项目介绍，重建在你自己的显卡上运行。** Depth Anything 3 等模型权重首次使用时下载，并用哈希校验。",
-          "可选的上传（例如在线画廊或 SuperSplat）会把成品场景发送给相应服务。按其隐私政策，门户会处理账户、支付和下载数据，包括 IP 地址。"
+          "可选的上传（例如在线画廊或 SuperSplat）会把成品场景发送给相应服务。按其隐私政策，门户会处理账户、支付和下载数据，包括 IP 地址。查阅到的来源未说明桌面应用是否有遥测。"
         ]
       },
       "whoShouldUse": {
@@ -2957,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل LichtFeld Studio مجاني؟",
-        "answer": "بحسب المشروع، تُفلت فيديو لجسم ثابت في LichtFeld Studio فيتتبع الكاميرا ويبني المشهد. الشيفرة مجانية برخصة GPLv3 على ويندوز ولينكس؛ وإصدار ويندوز الجاهز شراء لمرة واحدة ابتداءً من 30 دولارًا.",
+        "answer": "الشيفرة مجانية برخصة GPLv3 على ويندوز ولينكس؛ وإصدار ويندوز الجاهز شراء لمرة واحدة ابتداءً من 30 دولارًا. بحسب المشروع، تُفلت فيديو لجسم ثابت في LichtFeld Studio فيتتبع الكاميرا ويبني المشهد.",
         "bullets": [
           "بحسب البوابة، يشمل الشراء لمرة واحدة كل تحديثات v0.5.x.",
           "لا تُدعم بطاقات AMD وIntel وسلسلة GTX 10.",
@@ -3071,8 +3064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**تحقق من البطاقة:** يلزم عتاد NVIDIA بقدرة حوسبة 7.5 أو أحدث وتعريف 570 أو أحدث؛ وتتطلب نسخة Windows الجاهزة بطاقة RTX 20 أو أحدث.",
           "**ما الذي تدفع ثمنه:** تنص [شروط البوابة](https://portal.lichtfeld.io/terms/) على أن المدفوعات مقابل وصول مفعّل غير قابلة للاسترداد إلا إذا أوجب القانون الإلزامي غير ذلك.",
           "**الترقية من 0.5.4:** تحذر [ملاحظات الإصدار](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5) من تغير نتائج التدريب وتنزيل نماذج جديدة عند أول استخدام.",
-          "**متى يناسبك بديل:** اختر [Modly](/ar/power-local-llm/modly-review) إن أردت مجسماً من صورة واحدة أو وصف نصي بدلاً من مشهد مصوّر.",
-          "**ما تضيفه هذه الصفحة:** الفرق بين المجاني والمدفوع، وحدود البطاقات، وتنزيلات النماذج في مكان واحد."
+          "**متى يناسبك بديل:** اختر [Modly](/ar/power-local-llm/modly-review) إن أردت مجسماً من صورة واحدة أو وصف نصي بدلاً من مشهد مصوّر."
         ]
       },
       "overview": {
@@ -3229,7 +3221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "مسار البيانات والخصوصية",
         "content": [
           "**تجري إعادة البناء على بطاقتك الرسومية بحسب المشروع.** تُنزّل أوزان مثل Depth Anything 3 عند أول استخدام ويُتحقق منها ببصمة.",
-          "وترسل عمليات الرفع الاختيارية، مثل المعرض الإلكتروني أو SuperSplat، المشاهد الجاهزة إلى تلك الخدمات. وتعالج البوابة وفق سياستها بيانات الحساب والدفع والتنزيل، ومنها عناوين IP."
+          "وترسل عمليات الرفع الاختيارية، مثل المعرض الإلكتروني أو SuperSplat، المشاهد الجاهزة إلى تلك الخدمات. وتعالج البوابة وفق سياستها بيانات الحساب والدفع والتنزيل، ومنها عناوين IP. لا تذكر المصادر المقروءة شيئًا عن القياس عن بُعد في تطبيق سطح المكتب."
         ]
       },
       "whoShouldUse": {
@@ -3359,7 +3351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "LichtFeld Studio는 무료입니까?",
-        "answer": "프로젝트에 따르면 정지한 피사체를 찍은 영상을 LichtFeld Studio에 넣으면 카메라를 추적해 장면을 만듭니다. 소스 코드는 GPLv3로 무료(Windows·Linux)이며, 바로 쓰는 Windows 빌드는 30달러부터의 1회 구매입니다.",
+        "answer": "소스 코드는 GPLv3로 무료(Windows·Linux)이며, 바로 쓰는 Windows 빌드는 30달러부터의 1회 구매입니다. 프로젝트에 따르면 정지한 피사체를 찍은 영상을 LichtFeld Studio에 넣으면 카메라를 추적해 장면을 만듭니다.",
         "bullets": [
           "포털에 따르면 한 번 구매하면 모든 v0.5.x 업데이트가 포함됩니다.",
           "AMD, Intel, GTX 10 시리즈 그래픽 카드는 지원하지 않습니다.",
@@ -3473,8 +3465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**그래픽 카드 확인:** NVIDIA Compute Capability 7.5 이상과 드라이버 570 이상이 필요하며, 배포 Windows판은 RTX 20 시리즈 이상이어야 합니다.",
           "**결제 조건:** [포털 약관](https://portal.lichtfeld.io/terms/)은 강행 법규가 달리 정하지 않는 한 활성화된 이용권의 결제는 환불되지 않는다고 밝힙니다.",
           "**0.5.4에서 업그레이드:** [릴리스 노트](https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5)는 학습 결과가 달라지고 첫 사용 때 새 모델을 내려받는다고 안내합니다.",
-          "**대안이 나은 경우:** 촬영 장면 대신 이미지 한 장이나 텍스트로 3D 메시를 만들려면 [Modly](/ko/power-local-llm/modly-review).",
-          "**이 페이지의 추가 가치:** 무료와 유료의 구분, GPU 제한, 모델 다운로드를 한곳에 정리했습니다."
+          "**대안이 나은 경우:** 촬영 장면 대신 이미지 한 장이나 텍스트로 3D 메시를 만들려면 [Modly](/ko/power-local-llm/modly-review)."
         ]
       },
       "overview": {
@@ -3631,7 +3622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**프로젝트에 따르면 복원은 내 GPU에서 실행됩니다.** Depth Anything 3 같은 모델 가중치는 첫 사용 때 내려받아 해시로 확인합니다.",
-          "온라인 갤러리나 SuperSplat 같은 선택적 업로드는 완성된 장면을 해당 서비스로 보냅니다. 포털은 방침에 따라 IP 주소를 포함한 계정, 결제, 다운로드 정보를 처리합니다."
+          "온라인 갤러리나 SuperSplat 같은 선택적 업로드는 완성된 장면을 해당 서비스로 보냅니다. 포털은 방침에 따라 IP 주소를 포함한 계정, 결제, 다운로드 정보를 처리합니다. 확인한 자료에는 데스크톱 앱의 원격 측정에 관한 설명이 없습니다."
         ]
       },
       "whoShouldUse": {

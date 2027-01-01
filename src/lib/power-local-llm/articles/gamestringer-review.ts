@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 on 17 August 2026; repository 19 December"
           }
         ],
-        "note": "Figures marked \"maker\" come from the README or website and were not checked. \"Not stated\" means unknown, not unsupported."
+        "note": "Figures marked \"maker\" come from the README or website and were not checked."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -827,7 +827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 am 17. August 2026; Repository 19. Dezember"
           }
         ],
-        "note": "Mit „Entwickler“ gekennzeichnete Angaben stammen aus README oder Website und wurden nicht geprüft. „Nicht genannt“ bedeutet unbekannt, nicht nicht unterstützt."
+        "note": "Mit „Entwickler“ gekennzeichnete Angaben stammen aus README oder Website und wurden nicht geprüft."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -1378,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 le 17 août 2026 ; dépôt le 19 décembre"
           }
         ],
-        "note": "Les chiffres marqués « développeur » viennent du README ou du site et n’ont pas été vérifiés. « Non précisé » signifie inconnu, pas non pris en charge."
+        "note": "Les chiffres marqués « développeur » viennent du README ou du site et n’ont pas été vérifiés."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -1929,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 el 17 de agosto de 2026; repositorio 19 de diciembre"
           }
         ],
-        "note": "Las cifras marcadas como «desarrollador» proceden del README o del sitio y no se comprobaron. «No indicado» significa desconocido, no no compatible."
+        "note": "Las cifras marcadas como «desarrollador» proceden del README o del sitio y no se comprobaron."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -2480,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 em 17 de agosto de 2026; repositório 19 de dezembro"
           }
         ],
-        "note": "Os dados marcados como «desenvolvedor» vêm do README ou do site e não foram verificados. «Não informado» significa desconhecido, não sem suporte."
+        "note": "Os dados marcados como «desenvolvedor» vêm do README ou do site e não foram verificados."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -3031,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0は2026年8月17日、リポジトリは12月19日"
           }
         ],
-        "note": "「開発者」と付けた数値はREADMEまたは公式サイトの記載で、確認していません。「記載なし」は不明を意味し、非対応という意味ではありません。"
+        "note": "「開発者」と付けた数値はREADMEまたは公式サイトの記載で、確認していません。"
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -3582,7 +3582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 于 2026 年 8 月 17 日；仓库 12 月 19 日"
           }
         ],
-        "note": "标注“开发者”的数据来自 README 或官网，未经核实。“未说明”表示未知，而不是不支持。"
+        "note": "标注“开发者”的数据来自 README 或官网，未经核实。"
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -4133,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0 في 17 أغسطس 2026؛ المستودع 19 ديسمبر"
           }
         ],
-        "note": "الأرقام المنسوبة إلى «المطوّر» مأخوذة من README أو الموقع ولم يُتحقق منها. «غير مذكور» تعني غير معروف، لا غير مدعوم."
+        "note": "الأرقام المنسوبة إلى «المطوّر» مأخوذة من README أو الموقع ولم يُتحقق منها."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",
@@ -4684,7 +4684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "GameStringer": "1.17.0은 2026년 8월 17일, 저장소는 12월 19일"
           }
         ],
-        "note": "\"개발자\"라고 표시한 수치는 README나 웹사이트에서 가져온 것이며 확인하지 않았습니다. \"언급 없음\"은 알 수 없다는 뜻이지 지원하지 않는다는 뜻이 아닙니다."
+        "note": "\"개발자\"라고 표시한 수치는 README나 웹사이트에서 가져온 것이며 확인하지 않았습니다."
       },
       "whatIsGamestringer": {
         "id": "what-is-gamestringer",

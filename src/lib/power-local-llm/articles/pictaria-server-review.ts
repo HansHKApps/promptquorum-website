@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Pictaria Server eignet sich für Immich-Nutzer mit eigenem Server, die Statistiken, Bestbild-Auswahl und regelbasierte Alben wollen und die KI auf einem lokalen Modell halten oder ein Cloud-Modell nutzen können.",
-          "Die Vorbehalte: Es braucht einen vorhandenen Immich-Server, es ist ein LAN-Werkzeug mit einem gemeinsamen Passwort, lokale KI müssen Sie selbst einrichten, während die Modellliste des Herstellers Cloud-Modelle als Ausgangspunkt nennt, das Repository wurde im August 2026 angelegt."
+          "Die Vorbehalte: Es braucht einen vorhandenen Immich-Server, es ist ein LAN-Werkzeug mit einem gemeinsamen Passwort, lokale KI müssen Sie selbst einrichten, während die Modellliste des Herstellers Cloud-Modelle als Ausgangspunkt nennt, und das Repository wurde im August 2026 angelegt."
         ]
       },
       "sources": {
@@ -908,8 +908,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-es.webp",
-    "title": "Pictaria Server Review: fotos con IA local en Immich",
-    "seoTitle": "Pictaria Server Review: fotos con IA local en Immich",
+    "title": "Reseña de Pictaria Server: fotos con IA local en Immich",
+    "seoTitle": "Reseña de Pictaria Server: fotos con IA local en Immich",
     "intro": "Pictaria Server es un complemento de código abierto para la fototeca Immich que el responsable ofrece gratis. Según el responsable, se ejecuta como un contenedor en tu propio hardware y ofrece estadísticas de la biblioteca, descripciones y etiquetas con IA opcionales, un flujo de revisión para tus mejores fotos y álbumes que se actualizan solos. Este análisis explica qué hace, qué proveedores de IA admite, qué sale de tu red y con qué compararlo.",
     "metaDescription": "Etiquetas con IA local, mejor foto y álbumes Best-of para Immich. Pictaria Server es gratis (AGPL-3.0) y usa Ollama, LM Studio o llama.cpp.",
     "twitterDescription": "Pictaria Server: etiquetas con IA local, revisión de mejores fotos y álbumes Best-of para Immich.",
@@ -1317,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Pictaria Server encaja con usuarios de Immich con servidor propio que quieren estadísticas, revisión de mejores fotos y álbumes basados en reglas, con libertad para mantener la IA en un modelo local o usar uno en la nube.",
-          "Las reservas: necesita un servidor Immich existente, es una herramienta de red local con una contraseña compartida, la IA local la configuras tú mientras la lista de modelos del propio responsable cita modelos en la nube como punto de partida, el repositorio se creó en agosto de 2026."
+          "Las reservas: necesita un servidor Immich existente, es una herramienta de red local con una contraseña compartida, la IA local la configuras tú mientras la lista de modelos del propio responsable cita modelos en la nube como punto de partida y el repositorio se creó en agosto de 2026."
         ]
       },
       "sources": {
@@ -1351,8 +1351,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-fr.webp",
-    "title": "Pictaria Server Review : IA locale pour les photos Immich",
-    "seoTitle": "Pictaria Server Review : IA locale pour les photos Immich",
+    "title": "Avis Pictaria Server : IA locale pour les photos Immich",
+    "seoTitle": "Avis Pictaria Server : IA locale pour les photos Immich",
     "intro": "Pictaria Server est un module complémentaire open source pour la photothèque Immich que l’éditeur propose gratuitement. Selon l’éditeur, il tourne dans un conteneur sur votre propre matériel et propose des statistiques de bibliothèque, des légendes et étiquettes d’IA en option, un parcours de tri de vos meilleures photos et des albums qui se mettent à jour seuls. Cet avis explique ce qu’il fait, quels fournisseurs d’IA il accepte, ce qui quitte votre réseau et avec quoi le comparer.",
     "metaDescription": "Tags IA en local, tri des meilleures photos et albums Best-of pour Immich. Pictaria Server est gratuit (AGPL-3.0) avec Ollama ou LM Studio.",
     "twitterDescription": "Pictaria Server : tags IA en local, tri des meilleures photos et albums Best-of pour votre bibliothèque Immich.",
@@ -1760,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Pictaria Server convient aux utilisateurs d’Immich avec serveur personnel qui veulent des statistiques, le tri des meilleures photos et des albums à règles, avec la liberté de garder l’IA sur un modèle local ou d’en utiliser un dans le cloud.",
-          "Les réserves : il faut un serveur Immich existant, c’est un outil de réseau local à mot de passe partagé, l’IA locale reste à configurer vous-même alors que la liste de modèles de l’éditeur cite des modèles cloud comme point de départ, le dépôt a été créé en août 2026."
+          "Les réserves : il faut un serveur Immich existant, c’est un outil de réseau local à mot de passe partagé, l’IA locale reste à configurer vous-même alors que la liste de modèles de l’éditeur cite des modèles cloud comme point de départ, et le dépôt a été créé en août 2026."
         ]
       },
       "sources": {
@@ -2680,8 +2680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-pt.webp",
-    "title": "Pictaria Server Review: fotos com IA local no Immich",
-    "seoTitle": "Pictaria Server Review: fotos com IA local no Immich",
+    "title": "Análise do Pictaria Server: fotos com IA local no Immich",
+    "seoTitle": "Análise do Pictaria Server: fotos com IA local no Immich",
     "intro": "O Pictaria Server é um complemento de código aberto para a biblioteca de fotos Immich que o desenvolvedor oferece gratuitamente. Segundo o desenvolvedor, ele roda como um contêiner no seu próprio hardware e oferece estatísticas da biblioteca, legendas e tags de IA opcionais, um fluxo de revisão das suas melhores fotos e álbuns que se atualizam sozinhos. Esta análise mostra o que ele faz, quais provedores de IA aceita, o que sai da sua rede e com o que compará-lo.",
     "metaDescription": "Tags com IA local, melhor foto e álbuns Best-of para o Immich. O Pictaria Server é grátis (AGPL-3.0) e usa Ollama, LM Studio ou llama.cpp.",
     "twitterDescription": "Pictaria Server: tags com IA local, revisão das melhores fotos e álbuns Best-of para o Immich.",
@@ -3089,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Pictaria Server serve para usuários do Immich com servidor próprio que querem estatísticas, revisão das melhores fotos e álbuns baseados em regras, com a liberdade de manter a IA em um modelo local ou usar um na nuvem.",
-          "As ressalvas: exige um servidor Immich existente, é uma ferramenta de rede local com uma senha compartilhada, a IA local precisa ser configurada por você enquanto a lista de modelos do próprio desenvolvedor cita modelos na nuvem como ponto de partida, o repositório foi criado em agosto de 2026."
+          "As ressalvas: exige um servidor Immich existente, é uma ferramenta de rede local com uma senha compartilhada, a IA local precisa ser configurada por você enquanto a lista de modelos do próprio desenvolvedor cita modelos na nuvem como ponto de partida e o repositório foi criado em agosto de 2026."
         ]
       },
       "sources": {

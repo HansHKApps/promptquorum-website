@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Does Superwhisper send my audio to the cloud?",
-        "answer": "The one app covers five platforms, and what leaves your device depends on the model you pick. The privacy policy says that with a local model audio and transcripts never leave the device, while cloud models send audio, transcript and any prompt for processing.",
+        "answer": "Not with a local model: the privacy policy says audio and transcripts then never leave the device. Cloud models send audio, transcript and any prompt for processing, so the model you pick decides.",
         "bullets": [
           "Free plan: unlimited use of Whisper models, according to the pricing section; Pro adds cloud models, meetings and file transcription.",
           "Pro costs $8.49 per month, $84.99 per year or $249.99 once, per the maker's price markup.",
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Sendet Superwhisper mein Audio in die Cloud?",
-        "answer": "Eine App deckt fünf Plattformen ab, und was das Gerät verlässt, hängt vom gewählten Modell ab. Laut Datenschutzerklärung verlassen Audio und Transkripte bei einem lokalen Modell das Gerät nie; Cloud-Modelle senden Audio, Transkript und Prompt zur Verarbeitung.",
+        "answer": "Mit einem lokalen Modell nicht: Laut Datenschutzerklärung verlassen Audio und Transkripte das Gerät dann nie. Cloud-Modelle senden Audio, Transkript und Prompt zur Verarbeitung; entscheidend ist also das gewählte Modell.",
         "bullets": [
           "Gratis-Tarif: unbegrenzte Nutzung von Whisper-Modellen laut Preisabschnitt; Pro ergänzt Cloud-Modelle, Meetings und Dateitranskription.",
           "Pro kostet 8,49 $ pro Monat, 84,99 $ pro Jahr oder einmalig 249,99 $, laut Preis-Markup des Herstellers.",
@@ -937,12 +937,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[VoiceInk](/de/power-local-llm/voiceink-review)",
             "Wählen, wenn": "Sie Mac-Diktat mit Open-Source-Code möchten",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[VoiceTypr](/de/power-local-llm/voicetypr-review)",
             "Wählen, wenn": "Sie Mac- und Windows-Diktat mit Einmalpreis möchten",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           }
         ]
       },
@@ -1013,8 +1013,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-es.webp",
-    "title": "Superwhisper Review: dictado local en cinco plataformas",
-    "seoTitle": "Superwhisper Review: dictado local en cinco plataformas",
+    "title": "Reseña de Superwhisper: dictado local en cinco plataformas",
+    "seoTitle": "Reseña de Superwhisper: dictado local en cinco plataformas",
     "intro": "Superwhisper es una app de dictado para Mac, Windows, Linux, iPhone y Android que escribe tu voz en la app que estás usando. Según el desarrollador, puede ejecutar modelos de voz en el dispositivo y también ofrece modelos en la nube. Esta reseña cubre plataformas, precios y qué se queda en local o sale a internet.",
     "metaDescription": "Superwhisper dicta en tus apps en Mac, Windows, Linux, iPhone y Android, con modelos de voz que pueden ejecutarse en tu equipo. Plan gratuito.",
     "twitterDescription": "Superwhisper: una app de dictado en cinco plataformas, con modelos locales o en la nube y plan gratuito.",
@@ -1036,7 +1036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿Superwhisper envía mi audio a la nube?",
-        "answer": "Una app cubre cinco plataformas, y lo que sale del dispositivo depende del modelo que elijas. La política de privacidad dice que con un modelo local el audio y las transcripciones nunca salen del dispositivo; los modelos en la nube envían audio, transcripción y prompt para procesarlos.",
+        "answer": "Con un modelo local, no: según la política de privacidad, el audio y las transcripciones nunca salen del dispositivo. Los modelos en la nube envían audio, transcripción y prompt para procesarlos, así que decide el modelo que elijas.",
         "bullets": [
           "Plan gratis: uso ilimitado de modelos Whisper, según la sección de precios; Pro añade modelos en la nube, reuniones y transcripción de archivos.",
           "Pro cuesta 8,49 $ al mes, 84,99 $ al año o 249,99 $ una vez, según el marcado de precios del desarrollador.",
@@ -1509,8 +1509,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-fr.webp",
-    "title": "Superwhisper Review : dictée locale, aussi en français",
-    "seoTitle": "Superwhisper Review : dictée locale, aussi en français",
+    "title": "Avis Superwhisper : dictée locale, aussi en français",
+    "seoTitle": "Avis Superwhisper : dictée locale, aussi en français",
     "intro": "Superwhisper est une appli de dictée pour Mac, Windows, Linux, iPhone et Android qui saisit votre voix dans l’appli que vous utilisez. Selon l’éditeur, elle peut exécuter des modèles vocaux sur l’appareil et propose aussi des modèles cloud. Cet avis couvre les plateformes, les prix et ce qui reste en local ou passe en ligne.",
     "metaDescription": "Superwhisper dicte dans vos applis sur Mac, Windows, Linux, iPhone et Android, en français aussi, avec des modèles vocaux locaux. Offre gratuite.",
     "twitterDescription": "Superwhisper : une appli de dictée sur cinq plateformes, modèles locaux ou cloud et offre gratuite.",
@@ -1532,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "Superwhisper envoie-t-il mon audio dans le cloud ?",
-        "answer": "Une appli couvre cinq plateformes, et ce qui quitte l’appareil dépend du modèle choisi. Selon la politique de confidentialité, avec un modèle local l’audio et les transcriptions ne quittent jamais l’appareil ; les modèles cloud envoient audio, transcription et consigne pour traitement.",
+        "answer": "Pas avec un modèle local : selon la politique de confidentialité, l’audio et les transcriptions ne quittent alors jamais l’appareil. Les modèles cloud envoient audio, transcription et consigne pour traitement ; tout dépend donc du modèle choisi.",
         "bullets": [
           "Offre gratuite : usage illimité des modèles Whisper, selon la section tarifs ; Pro ajoute modèles cloud, réunions et transcription de fichiers.",
           "Pro coûte 8,49 $ par mois, 84,99 $ par an ou 249,99 $ en une fois, d’après le balisage de prix de l’éditeur.",
@@ -1929,12 +1929,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[VoiceInk](/fr/power-local-llm/voiceink-review)",
             "À choisir si": "Vous voulez une dictée Mac à code open source",
-            "Prix": "Voir le test"
+            "Prix": "Voir l’avis"
           },
           {
             "Outil": "[VoiceTypr](/fr/power-local-llm/voicetypr-review)",
             "À choisir si": "Vous voulez une dictée Mac et Windows à prix unique",
-            "Prix": "Voir le test"
+            "Prix": "Voir l’avis"
           }
         ]
       },
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "Superwhisperは音声をクラウドに送りますか。",
-        "answer": "5つの環境に対応し、端末の外に出る内容は選ぶモデル次第です。プライバシーポリシーによれば、ローカルモデルでは音声と文字起こしは端末から出ず、クラウドモデルでは音声・文字起こし・プロンプトが処理のために送信されます。",
+        "answer": "ローカルモデルなら送信しません。プライバシーポリシーによれば、音声と文字起こしは端末から出ません。クラウドモデルでは音声・文字起こし・プロンプトが処理のために送信されるため、選ぶモデルで決まります。",
         "bullets": [
           "無料プラン：料金セクションによるとWhisperモデルを無制限に利用可能。Proでクラウドモデル、ミーティング、ファイル文字起こしが加わります。",
           "Proは月額8.49ドル、年額84.99ドル、買い切り249.99ドル（開発元の価格マークアップによる）。",
@@ -2524,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "Superwhisper 会把我的音频发送到云端吗？",
-        "answer": "一款应用覆盖五个平台，哪些数据离开设备取决于所选模型。隐私政策称，使用本地模型时音频和文字记录绝不离开设备；云端模型会发送音频、文字记录和提示词进行处理。",
+        "answer": "使用本地模型时不会：隐私政策称音频和文字记录绝不离开设备。云端模型会发送音频、文字记录和提示词进行处理，因此取决于你选择的模型。",
         "bullets": [
           "免费方案：据定价部分，可不限量使用 Whisper 模型；Pro 增加云端模型、会议和文件转写。",
           "Pro 每月 $8.49、每年 $84.99 或一次性 $249.99（据开发者的价格标记）。",
@@ -2997,8 +2997,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-pt.webp",
-    "title": "Superwhisper Review: ditado local em cinco plataformas",
-    "seoTitle": "Superwhisper Review: ditado local em cinco plataformas",
+    "title": "Análise do Superwhisper: ditado local em cinco plataformas",
+    "seoTitle": "Análise do Superwhisper: ditado local em cinco plataformas",
     "intro": "O Superwhisper é um app de ditado para Mac, Windows, Linux, iPhone e Android que digita sua voz no app que você está usando. Segundo o desenvolvedor, ele pode executar modelos de voz no dispositivo e também oferece modelos na nuvem. Esta análise cobre plataformas, preços e o que fica local ou vai para a internet.",
     "metaDescription": "O Superwhisper dita nos seus apps no Mac, Windows, Linux, iPhone e Android, com modelos de voz que podem rodar no aparelho. Há plano grátis.",
     "twitterDescription": "Superwhisper: um app de ditado em cinco plataformas, com modelos locais ou na nuvem e plano grátis.",
@@ -3020,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "O Superwhisper envia meu áudio para a nuvem?",
-        "answer": "Um app cobre cinco plataformas, e o que sai do aparelho depende do modelo escolhido. A política de privacidade diz que com um modelo local o áudio e as transcrições nunca saem do aparelho; os modelos na nuvem enviam áudio, transcrição e prompt para processamento.",
+        "answer": "Com um modelo local, não: segundo a política de privacidade, o áudio e as transcrições nunca saem do aparelho. Os modelos na nuvem enviam áudio, transcrição e prompt para processamento; quem decide é o modelo escolhido.",
         "bullets": [
           "Plano grátis: uso ilimitado de modelos Whisper, segundo a seção de preços; o Pro adiciona modelos na nuvem, reuniões e transcrição de arquivos.",
           "O Pro custa US$ 8,49 por mês, US$ 84,99 por ano ou US$ 249,99 uma vez, conforme a marcação de preços do desenvolvedor.",
@@ -3516,7 +3516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرسل Superwhisper صوتي إلى السحابة؟",
-        "answer": "يغطي تطبيق واحد خمس منصات، وما يغادر الجهاز يتوقف على النموذج الذي تختاره. تقول سياسة الخصوصية إن الصوت والنصوص لا تغادر الجهاز أبدًا مع النموذج المحلي، أما النماذج السحابية فترسل الصوت والنص والمطالبة للمعالجة.",
+        "answer": "لا، مع النموذج المحلي: تقول سياسة الخصوصية إن الصوت والنصوص لا تغادر الجهاز حينها أبدًا. أما النماذج السحابية فترسل الصوت والنص والمطالبة للمعالجة، فالنموذج الذي تختاره هو الفيصل.",
         "bullets": [
           "الخطة المجانية: استخدام غير محدود لنماذج Whisper بحسب قسم الأسعار؛ وتضيف Pro النماذج السحابية والاجتماعات وتفريغ الملفات.",
           "تكلّف Pro ‏8.49 دولارًا شهريًا أو 84.99 دولارًا سنويًا أو 249.99 دولارًا مرة واحدة، بحسب وسم الأسعار لدى المطوّر.",
@@ -4012,7 +4012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "Superwhisper는 내 음성을 클라우드로 보내나요?",
-        "answer": "앱 하나가 5개 플랫폼을 지원하며, 기기 밖으로 나가는 내용은 선택한 모델에 달려 있습니다. 개인정보 처리방침에 따르면 로컬 모델에서는 음성과 전사문이 기기를 벗어나지 않고, 클라우드 모델은 음성·전사문·프롬프트를 처리용으로 전송합니다.",
+        "answer": "로컬 모델을 쓰면 보내지 않습니다. 개인정보 처리방침에 따르면 음성과 전사문이 기기를 벗어나지 않습니다. 클라우드 모델은 음성·전사문·프롬프트를 처리용으로 전송하므로 선택한 모델에 따라 달라집니다.",
         "bullets": [
           "무료 요금제: 요금 섹션에 따르면 Whisper 모델을 무제한 사용할 수 있고, Pro에서 클라우드 모델, 회의, 파일 전사가 추가됩니다.",
           "Pro는 월 8.49달러, 연 84.99달러, 1회 249.99달러입니다(개발사의 가격 마크업 기준).",

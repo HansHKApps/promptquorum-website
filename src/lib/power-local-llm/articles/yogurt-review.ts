@@ -102,7 +102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Limits and What We Did Not Verify",
+        "label": "Limits to Know",
         "anchor": "who-should-not-use"
       },
       {
@@ -146,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence and price: MIT, free, no account.",
           "Maker: Frigade, Inc., San Francisco.",
           "Online: model downloads, update checks, and calendar link, Granola import or share links if you use them.",
-          "AI apps: access is off until you turn it on in Settings."
+          "AI apps: access is off until you turn it on in Settings. A connected app may send what it reads to its own online model."
         ],
         "callouts": [
           {
@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Yogurt website](https://yogurt.so), read 25 December 2026.",
+          "[Yogurt website](https://yogurt.so), read 1 January 2027.",
           "[Privacy policy](https://yogurt.so/privacy), updated 14 December 2026.",
           "[Security page](https://yogurt.so/security) and [terms](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) and [releases](https://github.com/FrigadeHQ/yogurt/releases/latest), version 0.3.128."
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Grenzen und Ungeprüftes",
+        "label": "Grenzen",
         "anchor": "who-should-not-use"
       },
       {
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lizenz und Preis: MIT, kostenlos, kein Konto.",
           "Anbieter: Frigade, Inc., San Francisco.",
           "Online: Modell-Downloads, Update-Prüfungen sowie Kalenderlink, Granola-Import oder Freigabelinks, falls genutzt.",
-          "KI-Apps: Der Zugriff ist aus, bis Sie ihn in den Einstellungen einschalten."
+          "KI-Apps: Der Zugriff ist aus, bis Sie ihn in den Einstellungen einschalten. Eine verbundene App kann Gelesenes an ihr eigenes Online-Modell senden."
         ],
         "callouts": [
           {
@@ -756,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Website von Yogurt](https://yogurt.so), gelesen am 25. Dezember 2026.",
+          "[Website von Yogurt](https://yogurt.so), gelesen am 1. Januar 2027.",
           "[Datenschutzerklärung](https://yogurt.so/privacy), Stand 14. Dezember 2026.",
           "[Sicherheitsseite](https://yogurt.so/security) und [Nutzungsbedingungen](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) und [Releases](https://github.com/FrigadeHQ/yogurt/releases/latest), Version 0.3.128."
@@ -766,9 +766,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Meetily im Test](/de/power-local-llm/meetily-review) — lokaler Meeting-Assistent mit Ollama-Zusammenfassungen.",
-          "[Anarlog im Test](/de/power-local-llm/anarlog-review) — Meeting-Notizblock ohne Bot.",
-          "[Muesli im Test](/de/power-local-llm/muesli-review) — Diktat und Transkription auf dem Mac.",
+          "[Meetily Rezension](/de/power-local-llm/meetily-review) — lokaler Meeting-Assistent mit Ollama-Zusammenfassungen.",
+          "[Anarlog Rezension](/de/power-local-llm/anarlog-review) — Meeting-Notizblock ohne Bot.",
+          "[Muesli Rezension](/de/power-local-llm/muesli-review) — Diktat und Transkription auf dem Mac.",
           "[Verzeichnis für lokale KI-Software](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -781,8 +781,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Yogurt Review : des notes de réunion sur votre ordinateur",
-    "seoTitle": "Yogurt Review : des notes de réunion sur votre ordinateur",
+    "title": "Avis Yogurt : des notes de réunion sur votre ordinateur",
+    "seoTitle": "Avis Yogurt : des notes de réunion sur votre ordinateur",
     "intro": "[Yogurt](https://yogurt.so) est une application gratuite et open source de notes de réunion, éditée par Frigade, Inc. (San Francisco). Elle enregistre les appels sans bot et, selon son éditeur, transcrit et résume sur votre propre ordinateur. La dernière version, 0.3.128, date du 29 décembre 2026. Le site, les politiques et le dépôt ont été lus le 1er janvier 2027.",
     "metaDescription": "Yogurt enregistre les appels sans bot et, selon l’éditeur, transcrit et résume sur votre ordinateur. Gratuit, MIT, sur Mac, Windows et Linux.",
     "twitterDescription": "Yogurt : notes de réunion gratuites sur votre ordinateur, avec réponses à partir de toutes vos réunions.",
@@ -790,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "6 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "test yogurt",
+    "primaryTerm": "avis yogurt",
     "targetKeywords": [
       "test yogurt",
       "yogurt notes de réunion",
@@ -864,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Limites et points non vérifiés",
+        "label": "Limites à connaître",
         "anchor": "who-should-not-use"
       },
       {
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence et prix : MIT, gratuit, sans compte.",
           "Éditeur : Frigade, Inc., San Francisco.",
           "En ligne : modèles, mises à jour, puis agenda, import Granola ou partage si vous les utilisez.",
-          "Applis IA : l’accès reste désactivé tant que vous ne l’activez pas dans les réglages."
+          "Applis IA : l’accès reste désactivé tant que vous ne l’activez pas dans les réglages. Une application connectée peut envoyer ce qu’elle lit à son propre modèle en ligne."
         ],
         "callouts": [
           {
@@ -1105,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site de Yogurt](https://yogurt.so), consulté le 25 décembre 2026.",
+          "[Site de Yogurt](https://yogurt.so), consulté le 1er janvier 2027.",
           "[Politique de confidentialité](https://yogurt.so/privacy), mise à jour le 14 décembre 2026.",
           "[Page sécurité](https://yogurt.so/security) et [conditions](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) et [versions](https://github.com/FrigadeHQ/yogurt/releases/latest), version 0.3.128."
@@ -1115,9 +1115,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Meetily](/fr/power-local-llm/meetily-review) — assistant de réunion local avec résumés Ollama.",
-          "[Test d’Anarlog](/fr/power-local-llm/anarlog-review) — bloc-notes de réunion sans bot.",
-          "[Test de Muesli](/fr/power-local-llm/muesli-review) — dictée et transcription sur Mac.",
+          "[Avis Meetily](/fr/power-local-llm/meetily-review) — assistant de réunion local avec résumés Ollama.",
+          "[Avis Anarlog](/fr/power-local-llm/anarlog-review) — bloc-notes de réunion sans bot.",
+          "[Avis Muesli](/fr/power-local-llm/muesli-review) — dictée et transcription sur Mac.",
           "[Annuaire des logiciels d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1130,8 +1130,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Yogurt Review: notas de reuniones en tu ordenador",
-    "seoTitle": "Yogurt Review: notas de reuniones en tu ordenador",
+    "title": "Reseña de Yogurt: notas de reuniones en tu ordenador",
+    "seoTitle": "Reseña de Yogurt: notas de reuniones en tu ordenador",
     "intro": "[Yogurt](https://yogurt.so) es una aplicación gratuita y de código abierto para notas de reuniones, de Frigade, Inc. (San Francisco). Graba llamadas sin bot y, según su desarrollador, transcribe y resume en tu propio ordenador. La última versión, 0.3.128, es del 29 de diciembre de 2026. La web, las políticas y el repositorio se leyeron el 1 de enero de 2027.",
     "metaDescription": "Yogurt graba llamadas sin bot y, según su desarrollador, transcribe y resume en tu ordenador. Gratis, MIT, para Mac, Windows y Linux.",
     "twitterDescription": "Yogurt: notas de reuniones gratis en tu ordenador, con respuestas a partir de todas tus reuniones.",
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Límites y lo que no verificamos",
+        "label": "Límites a tener en cuenta",
         "anchor": "who-should-not-use"
       },
       {
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licencia y precio: MIT, gratis, sin cuenta.",
           "Desarrollador: Frigade, Inc., San Francisco.",
           "En línea: modelos, actualizaciones y, si los usas, calendario, importación de Granola o enlaces.",
-          "Apps de IA: el acceso está desactivado hasta que lo actives en los ajustes."
+          "Apps de IA: el acceso está desactivado hasta que lo actives en los ajustes. Una app conectada puede enviar lo que lee a su propio modelo en línea."
         ],
         "callouts": [
           {
@@ -1454,7 +1454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Web de Yogurt](https://yogurt.so), consultada el 25 de diciembre de 2026.",
+          "[Web de Yogurt](https://yogurt.so), consultada el 1 de enero de 2027.",
           "[Política de privacidad](https://yogurt.so/privacy), actualizada el 14 de diciembre de 2026.",
           "[Página de seguridad](https://yogurt.so/security) y [términos](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) y [versiones](https://github.com/FrigadeHQ/yogurt/releases/latest), versión 0.3.128."
@@ -1479,8 +1479,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Yogurt Review: notas de reunião no seu computador",
-    "seoTitle": "Yogurt Review: notas de reunião no seu computador",
+    "title": "Análise do Yogurt: notas de reunião no seu computador",
+    "seoTitle": "Análise do Yogurt: notas de reunião no seu computador",
     "intro": "[Yogurt](https://yogurt.so) é um aplicativo gratuito e de código aberto para anotações de reuniões, da Frigade, Inc. (São Francisco). Ele grava chamadas sem bot e, segundo a empresa, transcreve e resume no seu próprio computador. A versão mais recente, 0.3.128, é de 29 de dezembro de 2026. O site, as políticas e o repositório foram lidos em 1º de janeiro de 2027.",
     "metaDescription": "O Yogurt grava chamadas sem bot e, segundo a empresa, transcreve e resume no seu computador. Grátis, MIT, para Mac, Windows e Linux.",
     "twitterDescription": "Yogurt: notas de reunião grátis no seu computador, com respostas a partir de todas as reuniões.",
@@ -1562,7 +1562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "Limites e o que não verificamos",
+        "label": "Limites a considerar",
         "anchor": "who-should-not-use"
       },
       {
@@ -1606,7 +1606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licença e preço: MIT, grátis, sem conta.",
           "Empresa: Frigade, Inc., São Francisco.",
           "Online: modelos, atualizações e, se usados, agenda, importação do Granola ou links.",
-          "Apps de IA: o acesso fica desligado até você ativá-lo nos ajustes."
+          "Apps de IA: o acesso fica desligado até você ativá-lo nos ajustes. Um app conectado pode enviar o que lê ao próprio modelo on-line."
         ],
         "callouts": [
           {
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Yogurt](https://yogurt.so), lido em 25 de dezembro de 2026.",
+          "[Site do Yogurt](https://yogurt.so), lido em 1º de janeiro de 2027.",
           "[Política de privacidade](https://yogurt.so/privacy), atualizada em 14 de dezembro de 2026.",
           "[Página de segurança](https://yogurt.so/security) e [termos](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) e [versões](https://github.com/FrigadeHQ/yogurt/releases/latest), versão 0.3.128."
@@ -1911,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "制限と未確認の点",
+        "label": "知っておきたい制限",
         "anchor": "who-should-not-use"
       },
       {
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ライセンスと価格：MIT、無料、アカウント不要。",
           "開発元：Frigade, Inc.（サンフランシスコ）。",
           "通信：モデル取得と更新確認。任意でカレンダー、Granola取り込み、共有リンク。",
-          "AIアプリ：設定でオンにするまでアクセスは無効です。"
+          "AIアプリ：設定でオンにするまでアクセスは無効です。接続したアプリは、読み取った内容を自身のオンラインモデルに送る場合があります。"
         ],
         "callouts": [
           {
@@ -2152,7 +2152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[Yogurt公式サイト](https://yogurt.so)（2026年12月25日確認）。",
+          "[Yogurt公式サイト](https://yogurt.so)（2027年1月1日確認）。",
           "[プライバシーポリシー](https://yogurt.so/privacy)（2026年12月14日更新）。",
           "[セキュリティページ](https://yogurt.so/security)と[利用規約](https://yogurt.so/terms)。",
           "[README](https://github.com/FrigadeHQ/yogurt#readme)と[リリース](https://github.com/FrigadeHQ/yogurt/releases/latest)、バージョン0.3.128。"
@@ -2260,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "局限与未核实之处",
+        "label": "需要了解的局限",
         "anchor": "who-should-not-use"
       },
       {
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "许可与价格：MIT，免费，无需账户。",
           "开发方：Frigade, Inc.，旧金山。",
           "联网场景：下载模型、检查更新，以及按需使用的日历、Granola 导入或分享链接。",
-          "AI 应用：在设置中开启之前，访问是关闭的。"
+          "AI 应用：在设置中开启之前，访问是关闭的。已连接的应用可能把读到的内容发送给它自己的在线模型。"
         ],
         "callouts": [
           {
@@ -2501,7 +2501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
-          "[Yogurt 官网](https://yogurt.so)，2026 年 12 月 25 日查阅。",
+          "[Yogurt 官网](https://yogurt.so)，2027 年 1 月 1 日查阅。",
           "[隐私政策](https://yogurt.so/privacy)，2026 年 12 月 14 日更新。",
           "[安全页面](https://yogurt.so/security)与[服务条款](https://yogurt.so/terms)。",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) 与[发布页](https://github.com/FrigadeHQ/yogurt/releases/latest)，版本 0.3.128。"
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "الحدود وما لم نتحقق منه",
+        "label": "حدود ينبغي معرفتها",
         "anchor": "who-should-not-use"
       },
       {
@@ -2653,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الرخصة والسعر: MIT، مجاني، دون حساب.",
           "المطوّر: Frigade, Inc. في سان فرانسيسكو.",
           "الاتصال: تنزيل النماذج والتحديثات، ثم التقويم أو Granola أو المشاركة إن استخدمتها.",
-          "تطبيقات الذكاء: الوصول متوقف حتى تفعّله من الإعدادات."
+          "تطبيقات الذكاء: الوصول متوقف حتى تفعّله من الإعدادات. قد يرسل التطبيق المتصل ما يقرأه إلى نموذجه الخاص على الإنترنت."
         ],
         "callouts": [
           {
@@ -2850,7 +2850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Yogurt](https://yogurt.so)، قُرئ في 25 ديسمبر 2026.",
+          "[موقع Yogurt](https://yogurt.so)، قُرئ في 1 يناير 2027.",
           "[سياسة الخصوصية](https://yogurt.so/privacy)، محدّثة في 14 ديسمبر 2026.",
           "[صفحة الأمان](https://yogurt.so/security) و[الشروط](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme) و[الإصدارات](https://github.com/FrigadeHQ/yogurt/releases/latest)، الإصدار 0.3.128."
@@ -2958,7 +2958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "privacy"
       },
       {
-        "label": "한계와 확인하지 못한 점",
+        "label": "알아 둘 한계",
         "anchor": "who-should-not-use"
       },
       {
@@ -3002,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "라이선스와 가격: MIT, 무료, 계정 불필요.",
           "개발사: Frigade, Inc., 샌프란시스코.",
           "인터넷 사용: 모델 다운로드, 업데이트 확인, 선택 시 캘린더·Granola 가져오기·공유 링크.",
-          "AI 앱: 설정에서 켜기 전까지 접근은 꺼져 있습니다."
+          "AI 앱: 설정에서 켜기 전까지 접근은 꺼져 있습니다. 연결된 앱은 읽은 내용을 자체 온라인 모델로 보낼 수 있습니다."
         ],
         "callouts": [
           {
@@ -3199,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Yogurt 공식 사이트](https://yogurt.so), 2026년 12월 25일 확인.",
+          "[Yogurt 공식 사이트](https://yogurt.so), 2027년 1월 1일 확인.",
           "[개인정보 처리방침](https://yogurt.so/privacy), 2026년 12월 14일 갱신.",
           "[보안 페이지](https://yogurt.so/security)와 [이용약관](https://yogurt.so/terms).",
           "[README](https://github.com/FrigadeHQ/yogurt#readme)와 [릴리스](https://github.com/FrigadeHQ/yogurt/releases/latest), 버전 0.3.128."

@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Where Your Data Goes",
         "content": [
-          ""
+          "**According to the maker's privacy policy, your translation content is only sent to the translation engine you select, and uploaded PDF files are encrypted and sent to a third-party provider, Mathpix, for processing.**"
         ],
         "items": [
           "The maker's security page says only the original text that needs translation is sent to the translation API, and that it does not store any user translation logs.",
@@ -971,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Wohin Ihre Daten gehen",
         "content": [
-          ""
+          "**Laut Datenschutzerklärung des Herstellers wird Ihr Übersetzungsinhalt nur an die gewählte Übersetzungs-Engine gesendet, und hochgeladene PDF-Dateien werden verschlüsselt zur Verarbeitung an einen Drittanbieter, Mathpix, übertragen.**"
         ],
         "items": [
           "Die Sicherheitsseite des Herstellers sagt, nur der Originaltext, der übersetzt werden soll, werde an die Übersetzungs-API gesendet, und es würden keine Übersetzungsprotokolle der Nutzer gespeichert.",
@@ -1156,8 +1156,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/immersive-translate-review-hero-es.webp",
-    "title": "Immersive Translate Review: páginas bilingües con Ollama",
-    "seoTitle": "Immersive Translate Review: páginas bilingües con Ollama",
+    "title": "Reseña de Immersive Translate: traducir con Ollama",
+    "seoTitle": "Reseña de Immersive Translate: traducir con Ollama",
     "intro": "Immersive Translate es una extensión de traducción con apps que muestra páginas web, PDF, subtítulos e imágenes en versión bilingüe. Según su fabricante, envía el texto al motor de traducción que elijas, como ChatGPT, DeepL, DeepSeek o Gemini, mientras que su documentación describe cómo conectar un servidor Ollama en tu propio equipo y una opción llamada Local Translation para miembros de pago.",
     "metaDescription": "Immersive Translate muestra webs, PDF y subtítulos en dos idiomas. Elige un motor en la nube o conecta Ollama en tu equipo.",
     "twitterDescription": "Immersive Translate: webs, PDF y subtítulos bilingües con el motor que elijas, incluido Ollama.",
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Adónde van tus datos",
         "content": [
-          ""
+          "**Según la política de privacidad del fabricante, tu contenido de traducción solo se envía al motor de traducción que selecciones, y los archivos PDF subidos se cifran y se envían a un proveedor externo, Mathpix, para su procesamiento.**"
         ],
         "items": [
           "La página de seguridad del fabricante dice que solo se envía a la API de traducción el texto original que debe traducirse y que no almacena registros de traducción de los usuarios.",
@@ -1676,8 +1676,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/immersive-translate-review-hero-fr.webp",
-    "title": "Immersive Translate Review : pages bilingues avec Ollama",
-    "seoTitle": "Immersive Translate Review : pages bilingues avec Ollama",
+    "title": "Avis Immersive Translate : pages bilingues avec Ollama",
+    "seoTitle": "Avis Immersive Translate : pages bilingues avec Ollama",
     "intro": "Immersive Translate est une extension de traduction, avec des applications, qui affiche en version bilingue les pages web, les PDF, les sous-titres et les images. Selon son éditeur, elle envoie le texte au moteur de traduction que vous choisissez, comme ChatGPT, DeepL, DeepSeek ou Gemini, tandis que sa documentation décrit le raccordement d’un serveur Ollama sur votre propre machine et une option nommée Local Translation pour les membres payants.",
     "metaDescription": "Immersive Translate affiche pages, PDF et sous-titres en deux langues. Choisissez un moteur cloud ou reliez Ollama sur votre machine.",
     "twitterDescription": "Immersive Translate : pages, PDF et sous-titres bilingues avec le moteur de votre choix, dont Ollama.",
@@ -1685,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "9 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "test d’Immersive Translate",
+    "primaryTerm": "avis Immersive Translate",
     "targetKeywords": [
       "test immersive translate",
       "immersive translate ollama",
@@ -1903,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Selon son éditeur, Immersive Translate affiche le texte d’origine et sa traduction côte à côte sur les pages web, et traite aussi les PDF, les livres numériques, les sous-titres vidéo, les images et les mangas.** La page d’accueil de l’éditeur dit qu’il intègre plus de 20 moteurs de traduction, dont ChatGPT, DeepL, DeepSeek et Gemini.",
           "La documentation de l’éditeur liste de nombreux services, dont Claude, Gemini, Grok, Groq, OpenRouter, Ollama et une option d’interface personnalisée. Une note de version du 11 décembre 2026 dit que la traduction du texte sélectionné et AI Write prennent en charge des services d’IA personnalisés compatibles avec Chat Completions SSE.",
-          "Ce test couvre les fonctions de traduction et les parties qui peuvent utiliser un modèle sur votre propre appareil. Les fonctions de compte, de synchronisation et d’abonnement sont hors de son périmètre."
+          "Cet article couvre les fonctions de traduction et les parties qui peuvent utiliser un modèle sur votre propre appareil. Les fonctions de compte, de synchronisation et d’abonnement sont hors de son périmètre."
         ]
       },
       "requirements": {
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Local Translation.** La note de version ne cite ni navigateurs, ni modèles, ni langues, ni fonctionnement hors ligne ; ce sur quoi elle s’exécute et ce qu’elle demande reste donc non confirmé.",
           "Les pages lues ne disent pas quelles fonctions marchent sans connexion."
         ],
-        "note": "L’éditeur ne dit pas quels modèles traduisent bien via Ollama. La question de savoir si Ollama lui-même est une IA locale est traitée dans le [test d’Ollama](/fr/power-local-llm/ollama-review)."
+        "note": "L’éditeur ne dit pas quels modèles traduisent bien via Ollama. La question de savoir si Ollama lui-même est une IA locale est traitée dans le [avis sur Ollama](/fr/power-local-llm/ollama-review)."
       },
       "setup": {
         "id": "setup",
@@ -2011,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Où vont vos données",
         "content": [
-          ""
+          "**Selon la politique de confidentialité de l’éditeur, votre contenu à traduire n’est envoyé qu’au moteur de traduction que vous sélectionnez, et les fichiers PDF téléversés sont chiffrés et transmis à un prestataire tiers, Mathpix, pour traitement.**"
         ],
         "items": [
           "La page de sécurité de l’éditeur dit que seul le texte d’origine à traduire est envoyé à l’API de traduction et qu’il ne conserve aucun journal de traduction des utilisateurs.",
@@ -2179,10 +2179,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — l’environnement d’exécution auquel la documentation de l’éditeur se connecte.",
-          "[Test d’Argos Translate](/fr/power-local-llm/argos-translate-review) — une bibliothèque de traduction open source.",
-          "[Test de LibreTranslate](/fr/power-local-llm/libretranslate-review) — une API de traduction que vous hébergez vous-même.",
-          "[Test d’On-Device AI Translator](/fr/power-local-llm/on-device-ai-translator-review) — un traducteur iPhone avec des modèles sur l’appareil.",
+          "[Avis sur Ollama](/fr/power-local-llm/ollama-review) — l’environnement d’exécution auquel la documentation de l’éditeur se connecte.",
+          "[Avis sur Argos Translate](/fr/power-local-llm/argos-translate-review) — une bibliothèque de traduction open source.",
+          "[Avis sur LibreTranslate](/fr/power-local-llm/libretranslate-review) — une API de traduction que vous hébergez vous-même.",
+          "[Avis sur On-Device AI Translator](/fr/power-local-llm/on-device-ai-translator-review) — un traducteur iPhone avec des modèles sur l’appareil.",
           "[Répertoire d’applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -2716,8 +2716,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/immersive-translate-review-hero-pt.webp",
-    "title": "Immersive Translate Review: páginas bilíngues com Ollama",
-    "seoTitle": "Immersive Translate Review: páginas bilíngues com Ollama",
+    "title": "Análise do Immersive Translate: traduzir com Ollama",
+    "seoTitle": "Análise do Immersive Translate: traduzir com Ollama",
     "intro": "O Immersive Translate é uma extensão de tradução, com aplicativos, que mostra páginas da web, PDFs, legendas e imagens em versão bilíngue. Segundo o fabricante, ele envia o texto ao mecanismo de tradução que você escolher, como ChatGPT, DeepL, DeepSeek ou Gemini, enquanto a documentação descreve a conexão com um servidor Ollama na sua própria máquina e uma opção chamada Local Translation para membros pagantes.",
     "metaDescription": "O Immersive Translate mostra páginas, PDFs e legendas em dois idiomas. Escolha um motor na nuvem ou conecte o Ollama no seu PC.",
     "twitterDescription": "Immersive Translate: páginas, PDFs e legendas bilíngues com o motor que você escolher, inclusive Ollama.",
@@ -3051,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Para onde vão os seus dados",
         "content": [
-          ""
+          "**Segundo a política de privacidade do fabricante, o seu conteúdo de tradução é enviado apenas ao mecanismo de tradução que você selecionar, e os arquivos PDF enviados são criptografados e transmitidos a um provedor terceirizado, a Mathpix, para processamento.**"
         ],
         "items": [
           "A página de segurança do fabricante diz que apenas o texto original a ser traduzido é enviado à API de tradução e que ele não armazena registros de tradução dos usuários.",
@@ -3571,7 +3571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "أين تذهب بياناتك",
         "content": [
-          ""
+          "**بحسب سياسة الخصوصية لدى الشركة، لا يُرسل محتوى الترجمة إلا إلى محرك الترجمة الذي تحدده، وتُشفَّر ملفات PDF المرفوعة وتُرسل إلى مزوّد خارجي هو Mathpix للمعالجة.**"
         ],
         "items": [
           "تقول صفحة الأمان لدى الشركة إن النص الأصلي المطلوب ترجمته فقط يُرسل إلى واجهة الترجمة، وإنها لا تخزّن أي سجلات ترجمة للمستخدمين.",
@@ -4611,7 +4611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "데이터가 가는 곳",
         "content": [
-          ""
+          "**개발사의 개인정보 처리방침에 따르면 번역 콘텐츠는 선택한 번역 엔진으로만 전송되며, 업로드한 PDF 파일은 암호화되어 처리를 위해 외부 제공업체 Mathpix로 전송됩니다.**"
         ],
         "items": [
           "개발사의 보안 페이지는 번역이 필요한 원문만 번역 API로 전송되며 사용자 번역 로그를 저장하지 않는다고 말합니다.",

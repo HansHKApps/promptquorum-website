@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mix Studio is a GPL-3.0 local web interface that builds and submits ComfyUI graphs for image generation, editing, video and upscaling. This review reflects its README, installation guide, changelog and the v1.3.1 release, as checked on 25 December 2026.",
     "metaDescription": "Use your own ComfyUI from desktop or phone: Mix Studio gives focused image, edit and video controls instead of node graphs. Free, GPL-3.0.",
     "twitterDescription": "Use your own ComfyUI from desktop or phone: Mix Studio gives focused image, edit and video controls instead of node graphs. Free, GPL-3.0.",
-    "audience": "People with a GPU who want a simpler front end for ComfyUI and need to know what it requires, what leaves the computer, which hardware it supports and which claims the sources leave unconfirmed.",
+    "audience": "People with a GPU who want a simpler front end for ComfyUI and need to know what it requires, what leaves the computer, which hardware it supports.",
     "readTime": "7 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "Features the Project Describes",
         "anchor": "key-features"
       },
       {
@@ -165,8 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "What a quick install does not show: per the [installation guide](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), Mix Studio needs Git, Node.js 22 or newer and a ComfyUI to connect to; macOS and Linux need a source-based ComfyUI environment, and the installers are Git checkouts, not packaged apps.",
           "Data leaving the machine: the README says remote prompt providers can receive prompts and images, smart voice input uses OpenAI even with a local planner, keys saved in Preferences are plain text in data/settings.json, and anonymous PostHog analytics are on by default with a first-run notice.",
           "Be careful: Qwen Image 2.1 weights use a research-only license, some Hugging Face files need license acceptance, and the guide lists memory crashes on Windows with pinned memory (issue 79) with a workaround for ComfyUI launch flags.",
-          "Alternatives: [ComfyUI](/power-local-llm/comfyui-review), [InvokeAI](/power-local-llm/invokeai-review) or [Stability Matrix](/power-local-llm/stability-matrix-review).",
-          "What this page adds: the ComfyUI dependency, the VRAM tiers, the data flow and the platform limits in one place."
+          "Alternatives: [ComfyUI](/power-local-llm/comfyui-review), [InvokeAI](/power-local-llm/invokeai-review) or [Stability Matrix](/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -327,7 +326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Features the Project Describes",
         "content": [
           "**The features below come from the README and guides.**"
         ],
@@ -545,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mix Studio ist eine lokale Weboberfläche unter GPL-3.0, die ComfyUI-Graphen für Bilderzeugung, Bearbeitung, Video und Hochskalierung aufbaut und abschickt. Diese Rezension gibt README, Installationsanleitung, Changelog und das Release v1.3.1 wieder, Stand 25. Dezember 2026.",
     "metaDescription": "Nutzen Sie Ihr ComfyUI am Rechner oder Handy: Mix Studio bietet klare Steuerung für Bild, Bearbeitung und Video statt Knotengraphen. Kostenlos.",
     "twitterDescription": "Nutzen Sie Ihr ComfyUI am Rechner oder Handy: Mix Studio bietet klare Steuerung für Bild, Bearbeitung und Video statt Knotengraphen. Kostenlos.",
-    "audience": "Menschen mit GPU, die eine einfachere Oberfläche für ComfyUI suchen und wissen müssen, was sie voraussetzt, was den Rechner verlässt, welche Hardware unterstützt wird und welche Angaben die Quellen unbestätigt lassen.",
+    "audience": "Menschen mit GPU, die eine einfachere Oberfläche für ComfyUI suchen und wissen müssen, was sie voraussetzt, was den Rechner verlässt, welche Hardware unterstützt wird.",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -603,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Von den Quellen bestätigte Funktionen",
+        "label": "Funktionen laut Projekt",
         "anchor": "key-features"
       },
       {
@@ -679,8 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Was die schnelle Installation nicht zeigt: Laut [Installationsanleitung](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md) braucht Mix Studio Git, Node.js 22 oder neuer und ein ComfyUI zum Verbinden; macOS und Linux brauchen eine quellbasierte ComfyUI-Umgebung, und die Installer sind Git-Checkouts, keine gepackten Apps.",
           "Daten, die den Rechner verlassen: Laut README können entfernte Prompt-Anbieter Prompts und Bilder erhalten, die intelligente Spracheingabe nutzt OpenAI auch mit lokalem Planer, in den Einstellungen gespeicherte Schlüssel liegen im Klartext in data/settings.json, und anonyme PostHog-Analytik ist nach einem Erststart-Hinweis standardmäßig aktiv.",
           "Vorsicht: Die Gewichte von Qwen Image 2.1 haben eine Nur-Forschung-Lizenz, manche Hugging-Face-Dateien erfordern eine Lizenzbestätigung, und die Anleitung nennt Speicherabstürze unter Windows mit fixiertem Speicher (Issue 79) samt Workaround über ComfyUI-Startparameter.",
-          "Alternativen: [ComfyUI](/de/power-local-llm/comfyui-review), [InvokeAI](/de/power-local-llm/invokeai-review) oder [Stability Matrix](/de/power-local-llm/stability-matrix-review).",
-          "Was diese Seite ergänzt: die ComfyUI-Abhängigkeit, die VRAM-Stufen, den Datenfluss und die Plattformgrenzen an einer Stelle."
+          "Alternativen: [ComfyUI](/de/power-local-llm/comfyui-review), [InvokeAI](/de/power-local-llm/invokeai-review) oder [Stability Matrix](/de/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -841,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Von den Quellen bestätigte Funktionen",
+        "title": "Funktionen laut Projekt",
         "content": [
           "**Die folgenden Funktionen stammen aus dem README und den Anleitungen.**"
         ],
@@ -986,12 +984,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studio Review: ComfyUI en el ordenador o el móvil",
-    "seoTitle": "Mix Studio Review: ComfyUI en el ordenador o el móvil",
+    "title": "Reseña de Mix Studio: ComfyUI en el ordenador o el móvil",
+    "seoTitle": "Reseña de Mix Studio: ComfyUI en el ordenador o el móvil",
     "intro": "Mix Studio es una interfaz web local con licencia GPL-3.0 que construye y envía grafos de ComfyUI para generar imágenes, editar, crear vídeo y ampliar. Esta reseña refleja su README, la guía de instalación, el registro de cambios y la versión v1.3.1, según lo comprobado el 25 de diciembre de 2026.",
     "metaDescription": "Usa tu ComfyUI desde el ordenador o el móvil: Mix Studio ofrece controles claros para imagen, edición y vídeo en vez de grafos. Gratis, GPL-3.0.",
     "twitterDescription": "Usa tu ComfyUI desde el ordenador o el móvil: Mix Studio ofrece controles claros para imagen, edición y vídeo en vez de grafos. Gratis, GPL-3.0.",
-    "audience": "Personas con GPU que quieren una interfaz más sencilla para ComfyUI y necesitan saber qué exige, qué sale del equipo, qué hardware admite y qué afirmaciones dejan sin confirmar las fuentes.",
+    "audience": "Personas con GPU que quieren una interfaz más sencilla para ComfyUI y necesitan saber qué exige, qué sale del equipo, qué hardware admite.",
     "readTime": "7 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1049,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones según el proyecto",
         "anchor": "key-features"
       },
       {
@@ -1125,8 +1123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lo que una instalación rápida no muestra: según la [guía de instalación](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), Mix Studio necesita Git, Node.js 22 o posterior y un ComfyUI al que conectarse; macOS y Linux requieren un entorno de ComfyUI basado en código fuente, y los instaladores son checkouts de Git, no aplicaciones empaquetadas.",
           "Datos que salen del equipo: el README dice que los proveedores remotos de prompts pueden recibir prompts e imágenes, la entrada de voz inteligente usa OpenAI incluso con un planificador local, las claves guardadas en Preferencias quedan en texto plano en data/settings.json y el análisis anónimo de PostHog está activo por defecto tras un aviso inicial.",
           "Ten cuidado: los pesos de Qwen Image 2.1 tienen licencia solo para investigación, algunos archivos de Hugging Face exigen aceptar una licencia y la guía menciona bloqueos de memoria en Windows con memoria fijada (incidencia 79), con una solución mediante parámetros de arranque de ComfyUI.",
-          "Alternativas: [ComfyUI](/es/power-local-llm/comfyui-review), [InvokeAI](/es/power-local-llm/invokeai-review) o [Stability Matrix](/es/power-local-llm/stability-matrix-review).",
-          "Lo que añade esta página: la dependencia de ComfyUI, los niveles de VRAM, el flujo de datos y los límites de plataforma en un solo lugar."
+          "Alternativas: [ComfyUI](/es/power-local-llm/comfyui-review), [InvokeAI](/es/power-local-llm/invokeai-review) o [Stability Matrix](/es/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -1287,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones según el proyecto",
         "content": [
           "**Las funciones siguientes proceden del README y las guías.**"
         ],
@@ -1432,12 +1429,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studio Review : ComfyUI sur ordinateur ou téléphone",
-    "seoTitle": "Mix Studio Review : ComfyUI sur ordinateur ou téléphone",
+    "title": "Avis Mix Studio : ComfyUI sur ordinateur ou téléphone",
+    "seoTitle": "Avis Mix Studio : ComfyUI sur ordinateur ou téléphone",
     "intro": "Mix Studio est une interface web locale sous licence GPL-3.0 qui construit et envoie des graphes ComfyUI pour la génération d’images, l’édition, la vidéo et l’agrandissement. Cet avis reflète son README, son guide d’installation, son journal des modifications et la version v1.3.1, vérifiés le 25 décembre 2026.",
     "metaDescription": "Utilisez votre ComfyUI sur ordinateur ou téléphone : Mix Studio offre des commandes ciblées pour image, retouche et vidéo, sans graphes. Gratuit.",
     "twitterDescription": "Utilisez votre ComfyUI sur ordinateur ou téléphone : Mix Studio offre des commandes ciblées pour image, retouche et vidéo, sans graphes. Gratuit.",
-    "audience": "Les personnes équipées d’un GPU qui veulent une interface plus simple pour ComfyUI et doivent savoir ce qu’elle exige, ce qui quitte l’ordinateur, quel matériel elle prend en charge et quelles affirmations les sources laissent non confirmées.",
+    "audience": "Les personnes équipées d’un GPU qui veulent une interface plus simple pour ComfyUI et doivent savoir ce qu’elle exige, ce qui quitte l’ordinateur, quel matériel elle prend en charge.",
     "readTime": "7 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1495,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions décrites par le projet",
         "anchor": "key-features"
       },
       {
@@ -1571,8 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ce qu’une installation rapide ne montre pas : d’après le [guide d’installation](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), Mix Studio exige Git, Node.js 22 ou plus récent et un ComfyUI auquel se connecter ; macOS et Linux exigent un environnement ComfyUI issu des sources, et les installeurs sont des dépôts Git clonés, pas des applications empaquetées.",
           "Données qui quittent la machine : le README dit que les fournisseurs distants de prompts peuvent recevoir prompts et images, que la saisie vocale intelligente utilise OpenAI même avec un planificateur local, que les clés enregistrées dans les Préférences sont en clair dans data/settings.json et que l’analyse anonyme PostHog est active par défaut après un avis de premier lancement.",
           "Soyez prudent : les poids de Qwen Image 2.1 sont sous licence réservée à la recherche, certains fichiers Hugging Face exigent l’acceptation d’une licence, et le guide signale des plantages mémoire sous Windows avec la mémoire épinglée (ticket 79), avec une parade via des paramètres de lancement de ComfyUI.",
-          "Alternatives : [ComfyUI](/fr/power-local-llm/comfyui-review), [InvokeAI](/fr/power-local-llm/invokeai-review) ou [Stability Matrix](/fr/power-local-llm/stability-matrix-review).",
-          "Ce que cette page ajoute : la dépendance à ComfyUI, les paliers de VRAM, le flux de données et les limites de plateforme au même endroit."
+          "Alternatives : [ComfyUI](/fr/power-local-llm/comfyui-review), [InvokeAI](/fr/power-local-llm/invokeai-review) ou [Stability Matrix](/fr/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -1733,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions décrites par le projet",
         "content": [
           "**Les fonctions ci-dessous viennent du README et des guides.**"
         ],
@@ -1883,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mix Studioは、画像生成、編集、動画、アップスケール向けのComfyUIグラフを組み立てて送信する、GPL-3.0のローカルWebインターフェースです。本レビューは、2026年12月25日に確認したREADME、インストールガイド、変更履歴、v1.3.1リリースの内容を反映しています。",
     "metaDescription": "自分のComfyUIをPCでもスマホでも。Mix Studioはノードグラフの代わりに、画像・編集・動画のわかりやすい操作画面を提供します。GPL-3.0で無料。",
     "twitterDescription": "自分のComfyUIをPCでもスマホでも。Mix Studioはノードグラフの代わりに、画像・編集・動画のわかりやすい操作画面を提供します。GPL-3.0で無料。",
-    "audience": "GPUを持ち、ComfyUIをより簡単に使いたい方で、必要条件、外部へ出るデータ、対応ハードウェア、出典が未確認とする主張を知りたい方。",
+    "audience": "GPUを持ち、ComfyUIをより簡単に使いたい方で、必要条件、外部へ出るデータ、対応ハードウェアを知りたい方。",
     "readTime": "7分で読める",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1941,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できた機能",
+        "label": "プロジェクトが説明する機能",
         "anchor": "key-features"
       },
       {
@@ -2017,8 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "手軽なインストールでは分からないこと：[インストールガイド](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)によると、Mix StudioにはGit、Node.js 22以降、接続先のComfyUIが必要です。macOSとLinuxではソースベースのComfyUI環境が必要で、インストーラーはGitチェックアウトでありパッケージ化されたアプリではありません。",
           "端末の外へ出るデータ：READMEによると、リモートのプロンプトプロバイダーはプロンプトと画像を受け取ることがあり、スマート音声入力はローカルのプランナーを使ってもOpenAIを使い、設定に保存したキーはdata/settings.jsonに平文で保存され、匿名のPostHog分析は初回起動時の通知のあと既定で有効です。",
           "注意：Qwen Image 2.1の重みは研究用途限定のライセンスで、一部のHugging Faceファイルはライセンスへの同意が必要です。ガイドにはピン留めメモリを使うWindowsでのメモリクラッシュ（issue 79）と、ComfyUI起動オプションによる回避策も記載されています。",
-          "代替案：[ComfyUI](/ja/power-local-llm/comfyui-review)、[InvokeAI](/ja/power-local-llm/invokeai-review)、[Stability Matrix](/ja/power-local-llm/stability-matrix-review)。",
-          "このページが加えること：ComfyUIへの依存、VRAMの目安、データの流れ、プラットフォームの制限を一か所にまとめています。"
+          "代替案：[ComfyUI](/ja/power-local-llm/comfyui-review)、[InvokeAI](/ja/power-local-llm/invokeai-review)、[Stability Matrix](/ja/power-local-llm/stability-matrix-review)。"
         ]
       },
       "overview": {
@@ -2179,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できた機能",
+        "title": "プロジェクトが説明する機能",
         "content": [
           "**以下の機能はREADMEと各ガイドに基づきます。**"
         ],
@@ -2324,12 +2319,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studio Review: ComfyUI no computador ou no celular",
-    "seoTitle": "Mix Studio Review: ComfyUI no computador ou no celular",
+    "title": "Análise do Mix Studio: ComfyUI no computador ou no celular",
+    "seoTitle": "Análise do Mix Studio: ComfyUI no computador ou no celular",
     "intro": "O Mix Studio é uma interface web local sob licença GPL-3.0 que monta e envia grafos do ComfyUI para geração de imagens, edição, vídeo e ampliação. Esta análise reflete o README, o guia de instalação, o changelog e a versão v1.3.1, conforme verificado em 25 de dezembro de 2026.",
     "metaDescription": "Use seu ComfyUI no computador ou no celular: o Mix Studio traz controles diretos para imagem, edição e vídeo em vez de grafos. Grátis, GPL-3.0.",
     "twitterDescription": "Use seu ComfyUI no computador ou no celular: o Mix Studio traz controles diretos para imagem, edição e vídeo em vez de grafos. Grátis, GPL-3.0.",
-    "audience": "Pessoas com GPU que querem uma interface mais simples para o ComfyUI e precisam saber o que ela exige, o que sai do computador, que hardware aceita e quais afirmações as fontes deixam sem confirmação.",
+    "audience": "Pessoas com GPU que querem uma interface mais simples para o ComfyUI e precisam saber o que ela exige, o que sai do computador, que hardware aceita.",
     "readTime": "7 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2387,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Recursos descritos pelo projeto",
         "anchor": "key-features"
       },
       {
@@ -2463,8 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O que uma instalação rápida não mostra: segundo o [guia de instalação](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), o Mix Studio precisa de Git, Node.js 22 ou mais recente e um ComfyUI para conectar; macOS e Linux exigem um ambiente ComfyUI baseado em código-fonte, e os instaladores são checkouts do Git, não aplicativos empacotados.",
           "Dados que saem da máquina: o README diz que provedores remotos de prompts podem receber prompts e imagens, a entrada de voz inteligente usa a OpenAI mesmo com um planejador local, as chaves salvas em Preferências ficam em texto simples em data/settings.json e a análise anônima do PostHog vem ativada por padrão após um aviso na primeira execução.",
           "Cuidado: os pesos do Qwen Image 2.1 têm licença só para pesquisa, alguns arquivos do Hugging Face exigem aceitar uma licença e o guia cita travamentos de memória no Windows com memória fixada (issue 79), com uma solução por parâmetros de inicialização do ComfyUI.",
-          "Alternativas: [ComfyUI](/pt/power-local-llm/comfyui-review), [InvokeAI](/pt/power-local-llm/invokeai-review) ou [Stability Matrix](/pt/power-local-llm/stability-matrix-review).",
-          "O que esta página acrescenta: a dependência do ComfyUI, as faixas de VRAM, o fluxo de dados e os limites de plataforma em um só lugar."
+          "Alternativas: [ComfyUI](/pt/power-local-llm/comfyui-review), [InvokeAI](/pt/power-local-llm/invokeai-review) ou [Stability Matrix](/pt/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -2625,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Recursos descritos pelo projeto",
         "content": [
           "**Os recursos abaixo vêm do README e dos guias.**"
         ],
@@ -2775,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mix Studio واجهة ويب محلية مرخّصة بموجب GPL-3.0 تبني رسومًا بيانية لـ ComfyUI وترسلها لتوليد الصور وتحريرها وإنشاء الفيديو والتكبير. تعكس هذه المراجعة ملف README ودليل التثبيت وسجل التغييرات والإصدار v1.3.1 كما جرى التحقق منها في 25 ديسمبر 2026.",
     "metaDescription": "استخدم ComfyUI الخاص بك من الحاسوب أو الهاتف: يقدم Mix Studio عناصر تحكم واضحة للصور والتحرير والفيديو بدل مخططات العقد. مجاني.",
     "twitterDescription": "استخدم ComfyUI الخاص بك من الحاسوب أو الهاتف: يقدم Mix Studio عناصر تحكم واضحة للصور والتحرير والفيديو بدل مخططات العقد. مجاني.",
-    "audience": "أصحاب بطاقات الرسوميات الذين يريدون واجهة أبسط لـ ComfyUI ويحتاجون إلى معرفة متطلباتها وما يغادر الحاسوب والعتاد المدعوم والادعاءات التي تتركها المصادر دون تأكيد.",
+    "audience": "أصحاب بطاقات الرسوميات الذين يريدون واجهة أبسط لـ ComfyUI ويحتاجون إلى معرفة متطلباتها وما يغادر الحاسوب والعتاد المدعوم.",
     "readTime": "7 دقائق للقراءة",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2833,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "الميزات التي أكدتها المصادر",
+        "label": "الميزات بحسب المشروع",
         "anchor": "key-features"
       },
       {
@@ -2909,8 +2903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ما لا يظهره التثبيت السريع: بحسب [دليل التثبيت](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)، يحتاج Mix Studio إلى Git وNode.js 22 أو أحدث وComfyUI للاتصال به؛ ويتطلب macOS وLinux بيئة ComfyUI من المصدر، والمثبّتات هي Git checkout لا تطبيقات مجمّعة.",
           "البيانات التي تغادر الجهاز: يقول README إن مزوّدي المطالبات البعيدين قد يتلقون المطالبات والصور، وإن الإدخال الصوتي الذكي يستخدم OpenAI حتى مع مخطِّط محلي، وإن المفاتيح المحفوظة في التفضيلات تُخزَّن كنص عادي في data/settings.json، وإن تحليلات PostHog المجهولة مفعّلة افتراضيًا بعد إشعار التشغيل الأول.",
           "احذر: أوزان Qwen Image 2.1 برخصة للأبحاث فقط، وبعض ملفات Hugging Face تتطلب قبول رخصة، ويذكر الدليل أعطال ذاكرة على Windows مع الذاكرة المثبّتة (المشكلة 79) مع حل عبر معاملات تشغيل ComfyUI.",
-          "البدائل: [ComfyUI](/ar/power-local-llm/comfyui-review) أو [InvokeAI](/ar/power-local-llm/invokeai-review) أو [Stability Matrix](/ar/power-local-llm/stability-matrix-review).",
-          "ما تضيفه هذه الصفحة: الاعتماد على ComfyUI ومستويات VRAM ومسار البيانات وحدود المنصات في مكان واحد."
+          "البدائل: [ComfyUI](/ar/power-local-llm/comfyui-review) أو [InvokeAI](/ar/power-local-llm/invokeai-review) أو [Stability Matrix](/ar/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -3071,7 +3064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "الميزات التي أكدتها المصادر",
+        "title": "الميزات بحسب المشروع",
         "content": [
           "**المزايا التالية مأخوذة من README والأدلة.**"
         ],
@@ -3221,7 +3214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mix Studio 是采用 GPL-3.0 许可证的本地网页界面，可构建并提交 ComfyUI 图用于图像生成、编辑、视频和放大。本文依据其 README、安装指南、更新日志和 v1.3.1 版本，核查日期为 2026年12月25日。",
     "metaDescription": "在电脑或手机上使用你自己的 ComfyUI：Mix Studio 用清晰的图像、编辑和视频控件代替节点图，按 GPL-3.0 免费提供。",
     "twitterDescription": "在电脑或手机上使用你自己的 ComfyUI：Mix Studio 用清晰的图像、编辑和视频控件代替节点图，按 GPL-3.0 免费提供。",
-    "audience": "拥有 GPU、想用更简单的界面操作 ComfyUI，并需要了解其要求、哪些数据会离开电脑、支持哪些硬件以及哪些说法来源未能证实的用户。",
+    "audience": "拥有 GPU、想用更简单的界面操作 ComfyUI，并需要了解其要求、哪些数据会离开电脑、支持哪些硬件的用户。",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3279,7 +3272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源已证实的功能",
+        "label": "项目介绍的功能",
         "anchor": "key-features"
       },
       {
@@ -3355,8 +3348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "快速安装时看不到的内容：据[安装指南](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)，Mix Studio 需要 Git、Node.js 22 或更高版本以及可连接的 ComfyUI；macOS 和 Linux 需要基于源码的 ComfyUI 环境，安装程序是 Git 检出而不是打包的应用。",
           "离开设备的数据：据 README，远程提示词服务商可能收到提示词和图像，智能语音输入即使使用本地规划器也会用到 OpenAI，保存在偏好设置里的密钥以明文存放在 data/settings.json 中，匿名的 PostHog 分析在首次运行提示后默认开启。",
           "注意：Qwen Image 2.1 的权重采用仅限研究的许可证，部分 Hugging Face 文件需要先同意许可证，指南还列出了 Windows 上使用固定内存时的内存崩溃（issue 79）及通过 ComfyUI 启动参数的解决办法。",
-          "替代方案：[ComfyUI](/zh/power-local-llm/comfyui-review)、[InvokeAI](/zh/power-local-llm/invokeai-review) 或 [Stability Matrix](/zh/power-local-llm/stability-matrix-review)。",
-          "本页的补充：把对 ComfyUI 的依赖、显存档位、数据流向和平台限制汇总在一处。"
+          "替代方案：[ComfyUI](/zh/power-local-llm/comfyui-review)、[InvokeAI](/zh/power-local-llm/invokeai-review) 或 [Stability Matrix](/zh/power-local-llm/stability-matrix-review)。"
         ]
       },
       "overview": {
@@ -3517,7 +3509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源已证实的功能",
+        "title": "项目介绍的功能",
         "content": [
           "**以下功能来自 README 和各指南。**"
         ],
@@ -3667,7 +3659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mix Studio는 이미지 생성, 편집, 비디오, 업스케일을 위한 ComfyUI 그래프를 만들어 제출하는 GPL-3.0 로컬 웹 인터페이스입니다. 이 글은 2026년 12월 25일에 확인한 README, 설치 가이드, 변경 내역, v1.3.1 릴리스를 반영합니다.",
     "metaDescription": "PC나 휴대폰에서 내 ComfyUI를 사용하세요. Mix Studio는 노드 그래프 대신 이미지·편집·영상용 간결한 조작 화면을 제공합니다. GPL-3.0 무료.",
     "twitterDescription": "PC나 휴대폰에서 내 ComfyUI를 사용하세요. Mix Studio는 노드 그래프 대신 이미지·편집·영상용 간결한 조작 화면을 제공합니다. GPL-3.0 무료.",
-    "audience": "GPU가 있고 ComfyUI를 더 쉽게 쓰고 싶으며, 요구 사항, 외부로 나가는 데이터, 지원 하드웨어, 출처가 확인하지 못한 주장을 알고 싶은 사용자.",
+    "audience": "GPU가 있고 ComfyUI를 더 쉽게 쓰고 싶으며, 요구 사항, 외부로 나가는 데이터, 지원 하드웨어을 알고 싶은 사용자.",
     "readTime": "7분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3725,7 +3717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인된 기능",
+        "label": "프로젝트가 설명하는 기능",
         "anchor": "key-features"
       },
       {
@@ -3801,8 +3793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "빠른 설치로는 알 수 없는 점: [설치 가이드](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)에 따르면 Mix Studio에는 Git, Node.js 22 이상, 연결할 ComfyUI가 필요합니다. macOS와 Linux는 소스 기반 ComfyUI 환경이 필요하고, 설치 프로그램은 패키지 앱이 아니라 Git 체크아웃입니다.",
           "기기 밖으로 나가는 데이터: README에 따르면 원격 프롬프트 제공업체는 프롬프트와 이미지를 받을 수 있고, 스마트 음성 입력은 로컬 플래너를 써도 OpenAI를 사용하며, 환경설정에 저장한 키는 data/settings.json에 평문으로 저장되고, 익명 PostHog 분석은 첫 실행 안내 후 기본으로 켜집니다.",
           "주의: Qwen Image 2.1 가중치는 연구용 한정 라이선스이고, 일부 Hugging Face 파일은 라이선스 동의가 필요합니다. 가이드에는 고정 메모리를 쓰는 Windows의 메모리 충돌(issue 79)과 ComfyUI 실행 옵션을 이용한 우회 방법도 나와 있습니다.",
-          "대안: [ComfyUI](/ko/power-local-llm/comfyui-review), [InvokeAI](/ko/power-local-llm/invokeai-review), [Stability Matrix](/ko/power-local-llm/stability-matrix-review).",
-          "이 페이지가 더하는 것: ComfyUI 의존성, VRAM 구간, 데이터 흐름, 플랫폼 제한을 한곳에 모았습니다."
+          "대안: [ComfyUI](/ko/power-local-llm/comfyui-review), [InvokeAI](/ko/power-local-llm/invokeai-review), [Stability Matrix](/ko/power-local-llm/stability-matrix-review)."
         ]
       },
       "overview": {
@@ -3963,7 +3954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인된 기능",
+        "title": "프로젝트가 설명하는 기능",
         "content": [
           "**아래 기능은 README와 가이드에서 가져왔습니다.**"
         ],
