@@ -6139,6 +6139,11 @@
     "urlSlug": "timesheetme-review",
     "url": "/power-local-llm/timesheetme-review"
   },
+  "dognugget": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dognugget-review",
+    "url": "/power-local-llm/dognugget-review"
+  },
   "cedesk": {
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",

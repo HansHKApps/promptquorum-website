@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAIドキュメントチャットアプリおすすめ8選：PCで自分のPDFやファイルに質問',
-  seoTitle: 'WindowsでPDFとチャット：ローカルAIアプリ8選',
-  metaDescription: 'Windows PC上で自分のPDFやファイルに質問できるアプリ8本：Vow Ask Your Files、AnythingLLM、Erudiなど。対応ファイル形式と必要メモリを比較します。',
-  twitterDescription: '自分のPDFやファイルとチャットするWindowsアプリはどれがよいでしょうか。ファイル形式、必要メモリ、価格で比べた8本を、開発元のページとアプリ記録の情報でまとめました。',
-  intro: 'WindowsのPCで自分のファイルに質問する主な方法を、8本のアプリでカバーします：{app:vow-ask-your-files}、{app:anythingllm}、{app:erudi}、{app:compunity}、{app:surfsense}、{app:better-vault}、{app:qube}、{app:hilbertraum}。このリストはWindows PC向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)と、[Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac)・[Android](/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたWindowsアプリ全{N}本を載せています。',
+  title: 'Windows向けローカルAIドキュメントチャットアプリおすすめ9選：PCで自分のPDFやファイルに質問',
+  seoTitle: 'WindowsでPDFとチャット：ローカルAIアプリ9選',
+  metaDescription: 'Windows PC上で自分のPDFやファイルに質問できるアプリ9本：Vow Ask Your Files、AnythingLLM、Erudiなど。対応ファイル形式と必要メモリを比較します。',
+  twitterDescription: '自分のPDFやファイルとチャットするWindowsアプリはどれがよいでしょうか。ファイル形式、必要メモリ、価格で比べた9本を、開発元のページとアプリ記録の情報でまとめました。',
+  intro: 'WindowsのPCで自分のファイルに質問する主な方法を、9本のアプリでカバーします：{app:vow-ask-your-files}、{app:anythingllm}、{app:erudi}、{app:compunity}、{app:surfsense}、{app:better-vault}、{app:qube}、{app:hilbertraum}。このリストはWindows PC向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)と、[Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac)・[Android](/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたWindowsアプリ全{N}本を載せています。9本目は、回答の根拠ページを確認したい小規模事務所向けの{app:dognugget}です。',
   audience: '自分のPDFやファイルに質問したく、PC上で動くモデルを好むWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けドキュメントチャットアプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windowsアプリ8本を、ファイル形式、必要メモリ、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Windowsアプリ9本を、ファイル形式、必要メモリ、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'ドキュメントとチャットするとは、PDFなどのファイルを追加し、その本文からアプリが答える質問をすることです。「ローカル」とは、ファイルをWebサービスに送る代わりに、ダウンロードしたモデルで自分のPC上でその処理を行うという意味です。リモートのモデルプロバイダーにも接続できるアプリがあるため、動作環境の列を確認してください。',
     items: [
       '追加のモデルのダウンロードなしでフォルダを検索し、一致する文をファイルとページ付きで表示：{app:vow-ask-your-files}。無料のオールインワンのワークスペースアプリ：{app:anythingllm}。',
@@ -103,9 +103,16 @@ export const copy: ListCopy = {
       why: '**HilbertRaumは、PDF、Word、テキストファイルを取り込み、引用付きの回答で質問できる、無料のGPLライセンスのポータブルアプリです。**[README](https://github.com/HilbertraumAI/HilbertRaum)にはポータブルなWindowsの.exe、スキャンしたPDFや写真のOCR、最小8 GBのRAMが載っており、セットアップ後はオフラインで動作でき、テレメトリはないと説明されています。',
       skip: '署名のないソフトウェアを避けたい方には向きません。READMEにはビルドが署名されていないため初回起動時にWindows SmartScreenが警告することがあると書かれ、Microsoft Visual C++ 2015～2022 x64ランタイムが必須とされています。ダウンロードする各モデルには固有のライセンスもあります。',
     },
+    {
+      slug: 'dognugget',
+      role: '回答の根拠ページを開く事務所向けアプリ',
+      bestFor: '小規模事務所の書類確認',
+      why: '**DogNuggetは不動産管理・工事・会計事務所向けのクローズドソースのアプリで、ファイルから回答し、根拠ページを開きます。**[開発元のサイト](https://dognugget.app/)はWindows 10/11とメモリ8GBを挙げ、AIは自分のコンピューターで動くとし、価格は事務所パックが199ドルの買い切りで最大10台です。',
+      skip: '無料やオープンソースのアプリ、試用版を求める場合は避けてください。[設定ドキュメント](https://dognugget.app/docs)によると初回起動時とその後ときどきライセンスコードをオンラインで確認します。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を読めばアプリ1本を評価でき、列を読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。',
   },
   how: {

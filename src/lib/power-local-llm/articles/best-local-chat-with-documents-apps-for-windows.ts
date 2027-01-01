@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "Scanned PDFs, 8 GB PCs"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "Small office files, page check"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "Gescannte PDFs, PCs mit 8 GB"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "Büroakten mit Seitenprüfung"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "PDF numérisés, PC de 8 Go"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "Dossiers de petit bureau"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "スキャンしたPDF、8 GBのPC"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "小規模事務所の書類確認"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "扫描 PDF、8 GB 内存的电脑"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "小型事务所文件核对"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "PDF escaneados, PC de 8 GB"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "Archivos de oficinas pequeñas"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "PDFs escaneados, PCs de 8 GB"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "Arquivos de pequenos escritórios"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "ملفات PDF الممسوحة، حواسيب بذاكرة 8 GB"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "ملفات المكاتب الصغيرة"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hilbertraum",
       "bestFor": "스캔한 PDF, 8 GB PC"
+    },
+    {
+      "slug": "dognugget",
+      "bestFor": "소규모 사무실 서류"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC`,
-    seoTitle: `Best Local Chat With Documents Apps for Windows: 8 Picks`,
-    intro: `Eight apps cover the main ways to ask questions about your own files on a Windows PC: ${reviewLink('vow-ask-your-files', 'en')}, ${reviewLink('anythingllm', 'en')}, ${reviewLink('erudi', 'en')}, ${reviewLink('compunity', 'en')}, ${reviewLink('surfsense', 'en')}, ${reviewLink('better-vault', 'en')}, ${reviewLink('qube', 'en')} and ${reviewLink('hilbertraum', 'en')}. This list is about Windows PCs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged document chat.`,
-    metaDescription: `Eight Windows apps that answer questions about your PDFs and files on your PC: Vow Ask Your Files, AnythingLLM, Erudi and more. File types and memory.`,
-    twitterDescription: `Which Windows app should you pick to chat with your own PDFs and files? Eight apps compared by file types, memory needs and price, with facts from the maker pages and app records.`,
+    title: `Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC`,
+    seoTitle: `Best Local Chat With Documents Apps for Windows: 9 Picks`,
+    intro: `Nine apps cover the main ways to ask questions about your own files on a Windows PC: ${reviewLink('vow-ask-your-files', 'en')}, ${reviewLink('anythingllm', 'en')}, ${reviewLink('erudi', 'en')}, ${reviewLink('compunity', 'en')}, ${reviewLink('surfsense', 'en')}, ${reviewLink('better-vault', 'en')}, ${reviewLink('qube', 'en')} and ${reviewLink('hilbertraum', 'en')}. This list is about Windows PCs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged document chat. ${reviewLink('dognugget', 'en')} is the ninth, for small offices that want the page behind each answer.`,
+    metaDescription: `Nine Windows apps that answer questions about your PDFs and files on your PC: Vow Ask Your Files, AnythingLLM, Erudi and more. File types and memory.`,
+    twitterDescription: `Which Windows app should you pick to chat with your own PDFs and files? Nine apps compared by file types, memory needs and price, with facts from the maker pages and app records.`,
     audience: `Windows users who want to ask questions about their own PDFs and files and prefer a model that runs on the PC`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: Open-Source Notebook Where You Bring Your Own Model`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: Open-Source App With a Document Library and Inspectable Retrieval`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: Portable App With OCR for Scanned PDFs`, anchor: 'pick-hilbertraum' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: Office App That Opens the Page Behind an Answer`, anchor: 'pick-dognugget' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by File Type, Memory, Price and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows Chat-With-Documents Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight Windows apps are picked by file types, memory needs, price and where the work runs, with platforms, price and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine Windows apps are picked by file types, memory needs, price and where the work runs, with platforms, price and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Chatting with documents means you add a PDF or another file and ask questions that the app answers from its text. “Local” means the app does that work on your own PC with a downloaded model instead of sending your files to a web service. Some apps also connect to remote model providers, so check the Runs column.` },
         ],
         items: [
@@ -619,9 +656,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you do not want unsigned software: the README says the builds are not signed, so Windows SmartScreen may warn on first launch, and it lists the Microsoft Visual C++ 2015–2022 x64 runtime as a requirement. Each model you download also carries its own licence.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: Office App That Opens the Page Behind an Answer`,
+        content: [
+          `**DogNugget is a closed-source app for property management, contractor and accounting offices that answers from your files and opens the page behind an answer.** [The maker’s site](https://dognugget.app/) lists Windows 10 or 11 and 8 GB of memory, says the AI runs on your computer and prices an office pack at $199 once for up to 10 computers.`,
+          `${factsLine('dognugget', 'en', LABELS.en)}`,
+          `Skip it if you want a free or open-source app or a trial copy. [The setup docs](https://dognugget.app/docs) say the app checks its licence code online at first start and now and then.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -704,8 +750,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC`,
-      description: `Eight Windows apps that answer questions about your PDFs and files on your PC: Vow Ask Your Files, AnythingLLM, Erudi and more. File types and memory.`,
+      headline: `Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC`,
+      description: `Nine Windows apps that answer questions about your PDFs and files on your PC: Vow Ask Your Files, AnythingLLM, Erudi and more. File types and memory.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -725,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -737,11 +783,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Beste lokale Apps zum Chatten mit Dokumenten für Windows: 8 Empfehlungen, um eigene Dateien am PC zu befragen`,
-    seoTitle: `Mit PDFs chatten unter Windows: 8 lokale Apps im Vergleich`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC Fragen zu eigenen Dateien zu stellen: ${reviewLink('vow-ask-your-files', 'de')}, ${reviewLink('anythingllm', 'de')}, ${reviewLink('erudi', 'de')}, ${reviewLink('compunity', 'de')}, ${reviewLink('surfsense', 'de')}, ${reviewLink('better-vault', 'de')}, ${reviewLink('qube', 'de')} und ${reviewLink('hilbertraum', 'de')}. Diese Liste gilt für Windows-PCs; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac) und [Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle ${N} Windows-Apps mit dem Tag Dokumenten-Chat.`,
-    metaDescription: `Acht Windows-Apps, die Fragen zu Ihren PDFs und Dateien auf dem PC beantworten: Vow Ask Your Files, AnythingLLM, Erudi u. a. Dateitypen und Speicher.`,
-    twitterDescription: `Welche Windows-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Acht Apps im Vergleich nach Dateitypen, Speicherbedarf und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.`,
+    title: `Beste lokale Apps zum Chatten mit Dokumenten für Windows: 9 Empfehlungen, um eigene Dateien am PC zu befragen`,
+    seoTitle: `Mit PDFs chatten unter Windows: 9 lokale Apps im Vergleich`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC Fragen zu eigenen Dateien zu stellen: ${reviewLink('vow-ask-your-files', 'de')}, ${reviewLink('anythingllm', 'de')}, ${reviewLink('erudi', 'de')}, ${reviewLink('compunity', 'de')}, ${reviewLink('surfsense', 'de')}, ${reviewLink('better-vault', 'de')}, ${reviewLink('qube', 'de')} und ${reviewLink('hilbertraum', 'de')}. Diese Liste gilt für Windows-PCs; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac) und [Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle ${N} Windows-Apps mit dem Tag Dokumenten-Chat. Als neunte kommt ${reviewLink('dognugget', 'de')} hinzu, für kleine Büros, die die Seite zur Antwort sehen wollen.`,
+    metaDescription: `Neun Windows-Apps, die Fragen zu Ihren PDFs und Dateien auf dem PC beantworten: Vow Ask Your Files, AnythingLLM, Erudi u. a. Dateitypen und Speicher.`,
+    twitterDescription: `Welche Windows-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Neun Apps im Vergleich nach Dateitypen, Speicherbedarf und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.`,
     audience: `Windows-Nutzer, die Fragen zu eigenen PDFs und Dateien stellen möchten und ein Modell bevorzugen, das auf dem PC läuft`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -783,7 +829,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: Open-Source-Notizbuch, in dem Sie Ihr eigenes Modell mitbringen`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: Open-Source-App mit Dokumentenbibliothek und nachprüfbarer Suche`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: Portable App mit OCR für gescannte PDFs`, anchor: 'pick-hilbertraum' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: Büro-App, die die Seite zur Antwort öffnet`, anchor: 'pick-dognugget' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Dateityp, Arbeitsspeicher, Preis und Ausführungsort wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-Apps zum Chatten mit Dokumenten im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -798,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Windows-Apps sind nach Dateitypen, Speicherbedarf, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Windows-Apps sind nach Dateitypen, Speicherbedarf, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Mit Dokumenten chatten heißt: Sie fügen ein PDF oder eine andere Datei hinzu und stellen Fragen, die die App aus dem Text beantwortet. „Lokal“ bedeutet, dass die App diese Arbeit mit einem heruntergeladenen Modell auf Ihrem eigenen PC erledigt, statt Ihre Dateien an einen Webdienst zu senden. Manche Apps binden zusätzlich entfernte Modellanbieter an, prüfen Sie also die Spalte „Ausführung“.` },
         ],
         items: [
@@ -894,9 +941,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Überspringen Sie sie, wenn Sie keine nicht signierte Software möchten: Das README sagt, dass die Builds nicht signiert sind, sodass Windows SmartScreen beim ersten Start warnen kann, und nennt die Microsoft-Visual-C++-2015–2022-x64-Runtime als Voraussetzung. Jedes heruntergeladene Modell hat außerdem eine eigene Lizenz.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: Büro-App, die die Seite zur Antwort öffnet`,
+        content: [
+          `**DogNugget ist eine Closed-Source-App für Hausverwaltung, Bau und Buchhaltung, die aus Ihren Dateien antwortet und die Seite zur Antwort öffnet.** [Die Herstellerseite](https://dognugget.app/) nennt Windows 10 oder 11 und 8 GB Arbeitsspeicher, sagt, dass die KI auf Ihrem Computer läuft, und nennt 199 $ einmalig pro Büropaket für bis zu 10 Computer.`,
+          `${factsLine('dognugget', 'de', LABELS.de)}`,
+          `Überspringen Sie sie, wenn Sie eine kostenlose oder quelloffene App oder eine Testversion suchen. Laut [Anleitung](https://dognugget.app/docs) prüft die App ihren Lizenzcode beim ersten Start und gelegentlich online.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -979,8 +1035,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale Apps zum Chatten mit Dokumenten für Windows: 8 Empfehlungen, um eigene Dateien am PC zu befragen`,
-      description: `Acht Windows-Apps, die Fragen zu Ihren PDFs und Dateien auf dem PC beantworten: Vow Ask Your Files, AnythingLLM, Erudi u. a. Dateitypen und Speicher.`,
+      headline: `Beste lokale Apps zum Chatten mit Dokumenten für Windows: 9 Empfehlungen, um eigene Dateien am PC zu befragen`,
+      description: `Neun Windows-Apps, die Fragen zu Ihren PDFs und Dateien auf dem PC beantworten: Vow Ask Your Files, AnythingLLM, Erudi u. a. Dateitypen und Speicher.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1000,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale Apps zum Chatten mit Dokumenten für Windows: 8 Empfehlungen, um eigene Dateien am PC zu befragen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale Apps zum Chatten mit Dokumenten für Windows: 9 Empfehlungen, um eigene Dateien am PC zu befragen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -1012,11 +1068,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Meilleures applis locales pour discuter avec ses documents sur Windows : 8 choix pour interroger ses fichiers sur un PC`,
-    seoTitle: `Discuter avec ses PDF sur Windows : 8 applis locales`,
-    intro: `Huit applis couvrent les principales façons d’interroger ses propres fichiers sur un PC Windows : ${reviewLink('vow-ask-your-files', 'fr')}, ${reviewLink('anythingllm', 'fr')}, ${reviewLink('erudi', 'fr')}, ${reviewLink('compunity', 'fr')}, ${reviewLink('surfsense', 'fr')}, ${reviewLink('better-vault', 'fr')}, ${reviewLink('qube', 'fr')} et ${reviewLink('hilbertraum', 'fr')}. Cette liste concerne les PC Windows ; pour la même idée sur d’autres appareils, voir les [applis d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag) et les listes [Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac) et [Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les ${N} applis Windows étiquetées discussion avec les documents.`,
-    metaDescription: `Huit applis Windows qui répondent à vos questions sur vos PDF et fichiers : Vow Ask Your Files, AnythingLLM, Erudi et plus. Formats et mémoire.`,
-    twitterDescription: `Quelle appli Windows choisir pour discuter avec vos PDF et fichiers ? Huit applis comparées selon les formats, la mémoire requise et le prix, avec des informations tirées des pages des éditeurs et des fiches d’applications.`,
+    title: `Meilleures applis locales pour discuter avec ses documents sur Windows : 9 choix pour interroger ses fichiers sur un PC`,
+    seoTitle: `Discuter avec ses PDF sur Windows : 9 applis locales`,
+    intro: `Neuf applis couvrent les principales façons d’interroger ses propres fichiers sur un PC Windows : ${reviewLink('vow-ask-your-files', 'fr')}, ${reviewLink('anythingllm', 'fr')}, ${reviewLink('erudi', 'fr')}, ${reviewLink('compunity', 'fr')}, ${reviewLink('surfsense', 'fr')}, ${reviewLink('better-vault', 'fr')}, ${reviewLink('qube', 'fr')} et ${reviewLink('hilbertraum', 'fr')}. Cette liste concerne les PC Windows ; pour la même idée sur d’autres appareils, voir les [applis d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag) et les listes [Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac) et [Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les ${N} applis Windows étiquetées discussion avec les documents. ${reviewLink('dognugget', 'fr')} est la neuvième, pour les petits bureaux qui veulent voir la page de la réponse.`,
+    metaDescription: `Neuf applis Windows qui répondent à vos questions sur vos PDF et fichiers : Vow Ask Your Files, AnythingLLM, Erudi et plus. Formats et mémoire.`,
+    twitterDescription: `Quelle appli Windows choisir pour discuter avec vos PDF et fichiers ? Neuf applis comparées selon les formats, la mémoire requise et le prix, avec des informations tirées des pages des éditeurs et des fiches d’applications.`,
     audience: `Utilisateurs de Windows qui veulent interroger leurs propres PDF et fichiers et préfèrent un modèle qui tourne sur le PC`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1058,7 +1114,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: Carnet open source où vous apportez votre propre modèle`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: Appli open source avec bibliothèque de documents et récupération vérifiable`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: Appli portable avec OCR pour les PDF numérisés`, anchor: 'pick-hilbertraum' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: Application de bureau qui ouvre la page de la réponse`, anchor: 'pick-dognugget' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon le type de fichier, la mémoire, le prix et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applis Windows pour discuter avec ses documents du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1073,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applis Windows sont choisies selon les types de fichiers, la mémoire requise, le prix et le lieu d’exécution ; plateformes, prix et licence sont lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applis Windows sont choisies selon les types de fichiers, la mémoire requise, le prix et le lieu d’exécution ; plateformes, prix et licence sont lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Discuter avec ses documents, c’est ajouter un PDF ou un autre fichier et poser des questions auxquelles l’appli répond à partir du texte. « Local » signifie que l’appli fait ce travail sur votre propre PC avec un modèle téléchargé, au lieu d’envoyer vos fichiers à un service web. Certaines applis se connectent aussi à des fournisseurs de modèles distants : consultez donc la colonne Exécution.` },
         ],
         items: [
@@ -1169,9 +1226,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre tour si vous ne voulez pas de logiciel non signé : le README dit que les versions ne sont pas signées, si bien que Windows SmartScreen peut avertir au premier lancement, et il indique le runtime Microsoft Visual C++ 2015–2022 x64 comme prérequis. Chaque modèle téléchargé a aussi sa propre licence.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: Application de bureau qui ouvre la page de la réponse`,
+        content: [
+          `**DogNugget est une application propriétaire pour la gestion immobilière, les travaux et la comptabilité, qui répond depuis vos fichiers et ouvre la page de la réponse.** [Le site de l’éditeur](https://dognugget.app/) indique Windows 10 ou 11 et 8 Go de mémoire, dit que l’IA tourne sur votre ordinateur et affiche 199 $ une fois par pack bureau pour 10 ordinateurs au plus.`,
+          `${factsLine('dognugget', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application gratuite ou ouverte, ou une version d’essai. Selon la [notice](https://dognugget.app/docs), l’application vérifie son code de licence en ligne au premier lancement puis de temps à autre.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une appli, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1254,8 +1320,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applis locales pour discuter avec ses documents sur Windows : 8 choix pour interroger ses fichiers sur un PC`,
-      description: `Huit applis Windows qui répondent à vos questions sur vos PDF et fichiers : Vow Ask Your Files, AnythingLLM, Erudi et plus. Formats et mémoire.`,
+      headline: `Meilleures applis locales pour discuter avec ses documents sur Windows : 9 choix pour interroger ses fichiers sur un PC`,
+      description: `Neuf applis Windows qui répondent à vos questions sur vos PDF et fichiers : Vow Ask Your Files, AnythingLLM, Erudi et plus. Formats et mémoire.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1275,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applis locales pour discuter avec ses documents sur Windows : 8 choix pour interroger ses fichiers sur un PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applis locales pour discuter avec ses documents sur Windows : 9 choix pour interroger ses fichiers sur un PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -1287,11 +1353,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Windows向けローカルAIドキュメントチャットアプリおすすめ8選：PCで自分のPDFやファイルに質問`,
-    seoTitle: `WindowsでPDFとチャット：ローカルAIアプリ8選`,
-    intro: `WindowsのPCで自分のファイルに質問する主な方法を、8本のアプリでカバーします：${reviewLink('vow-ask-your-files', 'ja')}、${reviewLink('anythingllm', 'ja')}、${reviewLink('erudi', 'ja')}、${reviewLink('compunity', 'ja')}、${reviewLink('surfsense', 'ja')}、${reviewLink('better-vault', 'ja')}、${reviewLink('qube', 'ja')}、${reviewLink('hilbertraum', 'ja')}。このリストはWindows PC向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/ja/power-local-llm/local-ai-app-with-built-in-rag)と、[Mac](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)・[Android](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたWindowsアプリ全${N}本を載せています。`,
-    metaDescription: `Windows PC上で自分のPDFやファイルに質問できるアプリ8本：Vow Ask Your Files、AnythingLLM、Erudiなど。対応ファイル形式と必要メモリを比較します。`,
-    twitterDescription: `自分のPDFやファイルとチャットするWindowsアプリはどれがよいでしょうか。ファイル形式、必要メモリ、価格で比べた8本を、開発元のページとアプリ記録の情報でまとめました。`,
+    title: `Windows向けローカルAIドキュメントチャットアプリおすすめ9選：PCで自分のPDFやファイルに質問`,
+    seoTitle: `WindowsでPDFとチャット：ローカルAIアプリ9選`,
+    intro: `WindowsのPCで自分のファイルに質問する主な方法を、9本のアプリでカバーします：${reviewLink('vow-ask-your-files', 'ja')}、${reviewLink('anythingllm', 'ja')}、${reviewLink('erudi', 'ja')}、${reviewLink('compunity', 'ja')}、${reviewLink('surfsense', 'ja')}、${reviewLink('better-vault', 'ja')}、${reviewLink('qube', 'ja')}、${reviewLink('hilbertraum', 'ja')}。このリストはWindows PC向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/ja/power-local-llm/local-ai-app-with-built-in-rag)と、[Mac](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)・[Android](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたWindowsアプリ全${N}本を載せています。9本目は、回答の根拠ページを確認したい小規模事務所向けの${reviewLink('dognugget', 'ja')}です。`,
+    metaDescription: `Windows PC上で自分のPDFやファイルに質問できるアプリ9本：Vow Ask Your Files、AnythingLLM、Erudiなど。対応ファイル形式と必要メモリを比較します。`,
+    twitterDescription: `自分のPDFやファイルとチャットするWindowsアプリはどれがよいでしょうか。ファイル形式、必要メモリ、価格で比べた9本を、開発元のページとアプリ記録の情報でまとめました。`,
     audience: `自分のPDFやファイルに質問したく、PC上で動くモデルを好むWindowsユーザー`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1333,7 +1399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: 自分のモデルを持ち込むオープンソースのノートブック`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: ドキュメントライブラリと検証できる検索を備えたオープンソースアプリ`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: スキャンしたPDF向けのOCRを備えたポータブルアプリ`, anchor: 'pick-hilbertraum' },
-      { label: `8つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: 回答の根拠ページを開く事務所向けアプリ`, anchor: 'pick-dognugget' },
+      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
       { label: `ファイル形式、メモリ、価格、動作場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向けドキュメントチャットアプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1348,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windowsアプリ8本を、ファイル形式、必要メモリ、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `Windowsアプリ9本を、ファイル形式、必要メモリ、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `ドキュメントとチャットするとは、PDFなどのファイルを追加し、その本文からアプリが答える質問をすることです。「ローカル」とは、ファイルをWebサービスに送る代わりに、ダウンロードしたモデルで自分のPC上でその処理を行うという意味です。リモートのモデルプロバイダーにも接続できるアプリがあるため、動作環境の列を確認してください。` },
         ],
         items: [
@@ -1444,9 +1511,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `署名のないソフトウェアを避けたい方には向きません。READMEにはビルドが署名されていないため初回起動時にWindows SmartScreenが警告することがあると書かれ、Microsoft Visual C++ 2015～2022 x64ランタイムが必須とされています。ダウンロードする各モデルには固有のライセンスもあります。`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: 回答の根拠ページを開く事務所向けアプリ`,
+        content: [
+          `**DogNuggetは不動産管理・工事・会計事務所向けのクローズドソースのアプリで、ファイルから回答し、根拠ページを開きます。**[開発元のサイト](https://dognugget.app/)はWindows 10/11とメモリ8GBを挙げ、AIは自分のコンピューターで動くとし、価格は事務所パックが199ドルの買い切りで最大10台です。`,
+          `${factsLine('dognugget', 'ja', LABELS.ja)}`,
+          `無料やオープンソースのアプリ、試用版を求める場合は避けてください。[設定ドキュメント](https://dognugget.app/docs)によると初回起動時とその後ときどきライセンスコードをオンラインで確認します。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨アプリの比較`,
+        title: `9つの推奨アプリの比較`,
         content: `行を読めばアプリ1本を評価でき、列を読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1529,8 +1605,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルAIドキュメントチャットアプリおすすめ8選：PCで自分のPDFやファイルに質問`,
-      description: `Windows PC上で自分のPDFやファイルに質問できるアプリ8本：Vow Ask Your Files、AnythingLLM、Erudiなど。対応ファイル形式と必要メモリを比較します。`,
+      headline: `Windows向けローカルAIドキュメントチャットアプリおすすめ9選：PCで自分のPDFやファイルに質問`,
+      description: `Windows PC上で自分のPDFやファイルに質問できるアプリ9本：Vow Ask Your Files、AnythingLLM、Erudiなど。対応ファイル形式と必要メモリを比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1550,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAIドキュメントチャットアプリおすすめ8選：PCで自分のPDFやファイルに質問`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAIドキュメントチャットアプリおすすめ9選：PCで自分のPDFやファイルに質問`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -1562,11 +1638,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Windows 本地 AI 文档对话应用推荐：8 款可在电脑上向自己的 PDF 和文件提问的应用`,
-    seoTitle: `Windows 本地 PDF 对话应用推荐：8 款文档问答`,
-    intro: `8 款应用涵盖了在 Windows 电脑上向自己的文件提问的主要方式：${reviewLink('vow-ask-your-files', 'zh')}、${reviewLink('anythingllm', 'zh')}、${reviewLink('erudi', 'zh')}、${reviewLink('compunity', 'zh')}、${reviewLink('surfsense', 'zh')}、${reviewLink('better-vault', 'zh')}、${reviewLink('qube', 'zh')} 和 ${reviewLink('hilbertraum', 'zh')}。本列表针对 Windows 电脑；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/zh/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Mac](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和[安卓](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 ${N} 款 Windows 应用。`,
-    metaDescription: `Windows 电脑上可向自己的 PDF 和文件提问的 8 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。`,
-    twitterDescription: `想和自己的 PDF 与文件对话，该选哪款 Windows 应用？我们按文件类型、内存需求和价格对比了 8 款应用，信息来自开发者页面和应用记录。`,
+    title: `Windows 本地 AI 文档对话应用推荐：9 款可在电脑上向自己的 PDF 和文件提问的应用`,
+    seoTitle: `Windows 本地 PDF 对话应用推荐：9 款文档问答`,
+    intro: `9 款应用涵盖了在 Windows 电脑上向自己的文件提问的主要方式：${reviewLink('vow-ask-your-files', 'zh')}、${reviewLink('anythingllm', 'zh')}、${reviewLink('erudi', 'zh')}、${reviewLink('compunity', 'zh')}、${reviewLink('surfsense', 'zh')}、${reviewLink('better-vault', 'zh')}、${reviewLink('qube', 'zh')} 和 ${reviewLink('hilbertraum', 'zh')}。本列表针对 Windows 电脑；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/zh/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Mac](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和[安卓](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 ${N} 款 Windows 应用。第九款是 ${reviewLink('dognugget', 'zh')}，适合想查看答案依据页面的小型事务所。`,
+    metaDescription: `Windows 电脑上可向自己的 PDF 和文件提问的 9 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。`,
+    twitterDescription: `想和自己的 PDF 与文件对话，该选哪款 Windows 应用？我们按文件类型、内存需求和价格对比了 9 款应用，信息来自开发者页面和应用记录。`,
     audience: `想向自己的 PDF 和文件提问、并倾向于在电脑上运行模型的 Windows 用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1608,7 +1684,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: 可自带模型的开源笔记本`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: 带文档库和可检查检索的开源应用`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: 支持扫描 PDF 的 OCR 的便携应用`, anchor: 'pick-hilbertraum' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: 打开答案依据页面的办公应用`, anchor: 'pick-dognugget' },
+      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按文件类型、内存、价格和运行位置选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Windows 文档对话应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1623,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `8 款 Windows 应用按文件类型、内存需求、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `9 款 Windows 应用按文件类型、内存需求、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。` },
           { type: 'plain-terms', text: `与文档对话，指的是添加 PDF 或其他文件后，向应用提问，应用根据文件文本回答。“本地”指应用用已下载的模型在你自己的电脑上完成这些工作，而不是把文件发送给网络服务。有些应用也能连接远程模型服务商，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1719,9 +1796,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你不想用未签名的软件，可以跳过它：README 称这些版本未签名，所以 Windows SmartScreen 在首次启动时可能会警告，并把 Microsoft Visual C++ 2015–2022 x64 运行库列为必需。你下载的每个模型也有各自的许可证。`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: 打开答案依据页面的办公应用`,
+        content: [
+          `**DogNugget 是面向物业、工程和会计事务所的闭源应用，根据你的文件作答并打开依据页面。**[开发者网站](https://dognugget.app/)列出 Windows 10/11 和 8 GB 内存，称 AI 在你的电脑上运行，办公套装一次性 199 美元，最多 10 台电脑。`,
+          `${factsLine('dognugget', 'zh', LABELS.zh)}`,
+          `如果你想要免费、开源应用或试用版，请跳过。[设置文档](https://dognugget.app/docs)称应用在首次启动时及之后不时在线核验授权码。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `9 款推荐应用对比`,
         content: `横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1804,8 +1890,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 AI 文档对话应用推荐：8 款可在电脑上向自己的 PDF 和文件提问的应用`,
-      description: `Windows 电脑上可向自己的 PDF 和文件提问的 8 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。`,
+      headline: `Windows 本地 AI 文档对话应用推荐：9 款可在电脑上向自己的 PDF 和文件提问的应用`,
+      description: `Windows 电脑上可向自己的 PDF 和文件提问的 9 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1825,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 文档对话应用推荐：8 款可在电脑上向自己的 PDF 和文件提问的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 文档对话应用推荐：9 款可在电脑上向自己的 PDF 和文件提问的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -1837,11 +1923,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mejores apps locales para chatear con documentos en Windows: 8 opciones para consultar tus archivos en el PC`,
-    seoTitle: `Chatear con PDF en Windows: 8 apps locales para probar`,
-    intro: `Ocho apps cubren las principales formas de hacer preguntas sobre tus propios archivos en un PC con Windows: ${reviewLink('vow-ask-your-files', 'es')}, ${reviewLink('anythingllm', 'es')}, ${reviewLink('erudi', 'es')}, ${reviewLink('compunity', 'es')}, ${reviewLink('surfsense', 'es')}, ${reviewLink('better-vault', 'es')}, ${reviewLink('qube', 'es')} y ${reviewLink('hilbertraum', 'es')}. Esta lista trata de PC con Windows; para la misma idea en otros dispositivos, mira las [apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag) y las listas de [Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac) y [Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps de Windows con la etiqueta de chat con documentos.`,
-    metaDescription: `Ocho apps de Windows que responden preguntas sobre tus PDF y archivos en tu PC: Vow Ask Your Files, AnythingLLM, Erudi y más. Formatos y memoria necesaria.`,
-    twitterDescription: `¿Qué app de Windows elegir para chatear con tus PDF y archivos? Ocho apps comparadas por formatos, memoria necesaria y precio, con datos de las páginas de los desarrolladores y de los registros de las apps.`,
+    title: `Mejores apps locales para chatear con documentos en Windows: 9 opciones para consultar tus archivos en el PC`,
+    seoTitle: `Chatear con PDF en Windows: 9 apps locales para probar`,
+    intro: `Nueve apps cubren las principales formas de hacer preguntas sobre tus propios archivos en un PC con Windows: ${reviewLink('vow-ask-your-files', 'es')}, ${reviewLink('anythingllm', 'es')}, ${reviewLink('erudi', 'es')}, ${reviewLink('compunity', 'es')}, ${reviewLink('surfsense', 'es')}, ${reviewLink('better-vault', 'es')}, ${reviewLink('qube', 'es')} y ${reviewLink('hilbertraum', 'es')}. Esta lista trata de PC con Windows; para la misma idea en otros dispositivos, mira las [apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag) y las listas de [Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac) y [Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps de Windows con la etiqueta de chat con documentos. La novena es ${reviewLink('dognugget', 'es')}, para oficinas pequeñas que quieren ver la página de la respuesta.`,
+    metaDescription: `Nueve apps de Windows que responden preguntas sobre tus PDF y archivos en tu PC: Vow Ask Your Files, AnythingLLM, Erudi y más. Formatos y memoria.`,
+    twitterDescription: `¿Qué app de Windows elegir para chatear con tus PDF y archivos? Nueve apps comparadas por formatos, memoria necesaria y precio, con datos de las páginas de los desarrolladores y de los registros de las apps.`,
     audience: `Usuarios de Windows que quieren hacer preguntas sobre sus propios PDF y archivos y prefieren un modelo que se ejecute en el PC`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1883,7 +1969,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: Cuaderno de código abierto en el que traes tu propio modelo`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: App de código abierto con biblioteca de documentos y recuperación comprobable`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: App portátil con OCR para PDF escaneados`, anchor: 'pick-hilbertraum' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: App de oficina que abre la página de la respuesta`, anchor: 'pick-dognugget' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según el tipo de archivo, la memoria, el precio y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de Windows para chatear con documentos del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1898,7 +1985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de Windows elegidas por tipos de archivo, memoria necesaria, precio y dónde se ejecuta el trabajo, con plataformas, precio y licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de Windows elegidas por tipos de archivo, memoria necesaria, precio y dónde se ejecuta el trabajo, con plataformas, precio y licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Chatear con documentos significa que añades un PDF u otro archivo y haces preguntas que la app responde a partir de su texto. «Local» significa que la app hace ese trabajo en tu propio PC con un modelo descargado, en lugar de enviar tus archivos a un servicio web. Algunas apps también conectan con proveedores de modelos remotos, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -1994,9 +2081,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si no quieres software sin firmar: el README dice que las compilaciones no están firmadas, así que Windows SmartScreen puede avisar en el primer arranque, y menciona el runtime de Microsoft Visual C++ 2015–2022 x64 como requisito. Cada modelo que descargas también tiene su propia licencia.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: App de oficina que abre la página de la respuesta`,
+        content: [
+          `**DogNugget es una app de código cerrado para fincas, contratistas y contabilidad que responde desde tus archivos y abre la página de la respuesta.** [El sitio del desarrollador](https://dognugget.app/) indica Windows 10 u 11 y 8 GB de memoria, dice que la IA se ejecuta en tu equipo y fija 199 $ una vez por paquete de oficina para hasta 10 equipos.`,
+          `${factsLine('dognugget', 'es', LABELS.es)}`,
+          `Descártala si quieres una app gratuita, de código abierto o una versión de prueba. La [guía](https://dognugget.app/docs) dice que comprueba su código de licencia en línea al primer arranque y de vez en cuando.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2079,8 +2175,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps locales para chatear con documentos en Windows: 8 opciones para consultar tus archivos en el PC`,
-      description: `Ocho apps de Windows que responden preguntas sobre tus PDF y archivos en tu PC: Vow Ask Your Files, AnythingLLM, Erudi y más. Formatos y memoria necesaria.`,
+      headline: `Mejores apps locales para chatear con documentos en Windows: 9 opciones para consultar tus archivos en el PC`,
+      description: `Nueve apps de Windows que responden preguntas sobre tus PDF y archivos en tu PC: Vow Ask Your Files, AnythingLLM, Erudi y más. Formatos y memoria.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2100,7 +2196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps locales para chatear con documentos en Windows: 8 opciones para consultar tus archivos en el PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps locales para chatear con documentos en Windows: 9 opciones para consultar tus archivos en el PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -2112,11 +2208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Melhores apps locais para conversar com documentos no Windows: 8 opções para consultar seus arquivos no PC`,
-    seoTitle: `Conversar com PDF no Windows: 8 apps locais para testar`,
-    intro: `Oito apps cobrem as principais formas de fazer perguntas sobre seus próprios arquivos em um PC com Windows: ${reviewLink('vow-ask-your-files', 'pt')}, ${reviewLink('anythingllm', 'pt')}, ${reviewLink('erudi', 'pt')}, ${reviewLink('compunity', 'pt')}, ${reviewLink('surfsense', 'pt')}, ${reviewLink('better-vault', 'pt')}, ${reviewLink('qube', 'pt')} e ${reviewLink('hilbertraum', 'pt')}. Esta lista trata de PCs com Windows; para a mesma ideia em outros dispositivos, veja os [apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag) e as listas de [Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac) e [Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os ${N} apps de Windows com a etiqueta de chat com documentos.`,
-    metaDescription: `Oito apps de Windows que respondem a perguntas sobre seus PDFs e arquivos no PC: Vow Ask Your Files, AnythingLLM, Erudi e mais. Formatos e memória exigida.`,
-    twitterDescription: `Qual app de Windows escolher para conversar com seus PDFs e arquivos? Oito apps comparados por formatos, memória exigida e preço, com dados das páginas dos desenvolvedores e dos registros dos apps.`,
+    title: `Melhores apps locais para conversar com documentos no Windows: 9 opções para consultar seus arquivos no PC`,
+    seoTitle: `Conversar com PDF no Windows: 9 apps locais para testar`,
+    intro: `Nove apps cobrem as principais formas de fazer perguntas sobre seus próprios arquivos em um PC com Windows: ${reviewLink('vow-ask-your-files', 'pt')}, ${reviewLink('anythingllm', 'pt')}, ${reviewLink('erudi', 'pt')}, ${reviewLink('compunity', 'pt')}, ${reviewLink('surfsense', 'pt')}, ${reviewLink('better-vault', 'pt')}, ${reviewLink('qube', 'pt')} e ${reviewLink('hilbertraum', 'pt')}. Esta lista trata de PCs com Windows; para a mesma ideia em outros dispositivos, veja os [apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag) e as listas de [Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac) e [Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os ${N} apps de Windows com a etiqueta de chat com documentos. O nono é o ${reviewLink('dognugget', 'pt')}, para pequenos escritórios que querem ver a página da resposta.`,
+    metaDescription: `Nove apps de Windows que respondem a perguntas sobre seus PDFs e arquivos no PC: Vow Ask Your Files, AnythingLLM, Erudi e mais. Formatos e memória exigida.`,
+    twitterDescription: `Qual app de Windows escolher para conversar com seus PDFs e arquivos? Nove apps comparados por formatos, memória exigida e preço, com dados das páginas dos desenvolvedores e dos registros dos apps.`,
     audience: `Usuários de Windows que querem fazer perguntas sobre seus próprios PDFs e arquivos e preferem um modelo que rode no PC`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2158,7 +2254,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: Caderno de código aberto em que você traz o seu próprio modelo`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: App de código aberto com biblioteca de documentos e recuperação verificável`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: App portátil com OCR para PDFs escaneados`, anchor: 'pick-hilbertraum' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: App de escritório que abre a página da resposta`, anchor: 'pick-dognugget' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo tipo de arquivo, pela memória, pelo preço e pelo lugar onde o app roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de Windows para conversar com documentos do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2173,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de Windows escolhidos por tipos de arquivo, memória exigida, preço e onde o trabalho roda, com plataformas, preço e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de Windows escolhidos por tipos de arquivo, memória exigida, preço e onde o trabalho roda, com plataformas, preço e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Conversar com documentos significa adicionar um PDF ou outro arquivo e fazer perguntas que o app responde a partir do texto. “Local” significa que o app faz esse trabalho no seu próprio PC com um modelo baixado, em vez de enviar seus arquivos a um serviço web. Alguns apps também se conectam a provedores de modelos remotos, então confira a coluna Execução.` },
         ],
         items: [
@@ -2269,9 +2366,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você não quer software sem assinatura: o README diz que as versões não são assinadas, então o Windows SmartScreen pode avisar na primeira abertura, e cita o runtime do Microsoft Visual C++ 2015–2022 x64 como requisito. Cada modelo baixado também tem sua própria licença.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: App de escritório que abre a página da resposta`,
+        content: [
+          `**O DogNugget é um app de código fechado para imóveis, obras e contabilidade que responde a partir dos seus arquivos e abre a página da resposta.** [O site do desenvolvedor](https://dognugget.app/) indica Windows 10 ou 11 e 8 GB de memória, diz que a IA roda no seu computador e cobra US$ 199 uma vez por pacote de escritório, para até 10 computadores.`,
+          `${factsLine('dognugget', 'pt', LABELS.pt)}`,
+          `Pule se quiser um app gratuito, de código aberto ou uma versão de teste. A [documentação](https://dognugget.app/docs) diz que o app verifica o código de licença online na primeira abertura e de vez em quando.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2354,8 +2460,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps locais para conversar com documentos no Windows: 8 opções para consultar seus arquivos no PC`,
-      description: `Oito apps de Windows que respondem a perguntas sobre seus PDFs e arquivos no PC: Vow Ask Your Files, AnythingLLM, Erudi e mais. Formatos e memória exigida.`,
+      headline: `Melhores apps locais para conversar com documentos no Windows: 9 opções para consultar seus arquivos no PC`,
+      description: `Nove apps de Windows que respondem a perguntas sobre seus PDFs e arquivos no PC: Vow Ask Your Files, AnythingLLM, Erudi e mais. Formatos e memória exigida.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2375,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps locais para conversar com documentos no Windows: 8 opções para consultar seus arquivos no PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps locais para conversar com documentos no Windows: 9 opções para consultar seus arquivos no PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -2387,11 +2493,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `أفضل تطبيقات الدردشة المحلية مع المستندات على Windows: 8 اختيارات للاستفسار عن ملفاتك على الحاسوب`,
-    seoTitle: `الدردشة مع ملفات PDF على Windows: 8 تطبيقات محلية`,
-    intro: `تغطي ثمانية تطبيقات أهم طرق طرح الأسئلة حول ملفاتك الخاصة على حاسوب Windows: ${reviewLink('vow-ask-your-files', 'ar')} و${reviewLink('anythingllm', 'ar')} و${reviewLink('erudi', 'ar')} و${reviewLink('compunity', 'ar')} و${reviewLink('surfsense', 'ar')} و${reviewLink('better-vault', 'ar')} و${reviewLink('qube', 'ar')} و${reviewLink('hilbertraum', 'ar')}. هذه القائمة لحواسيب Windows؛ أما الفكرة نفسها على أجهزة أخرى فانظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag) وقائمتي [Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac) و[أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول الأخير جميع تطبيقات Windows الـ ${N} الموسومة بالدردشة مع المستندات.`,
-    metaDescription: `ثمانية تطبيقات Windows تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: Vow Ask Your Files وAnythingLLM وErudi وغيرها. أنواع الملفات والذاكرة.`,
-    twitterDescription: `أي تطبيق Windows تختار للدردشة مع ملفات PDF وملفاتك؟ ثمانية تطبيقات مقارنة بأنواع الملفات واحتياج الذاكرة والسعر، بمعلومات من صفحات المطورين وسجلات التطبيقات.`,
+    title: `أفضل تطبيقات الدردشة المحلية مع المستندات على Windows: 9 اختيارات للاستفسار عن ملفاتك على الحاسوب`,
+    seoTitle: `الدردشة مع ملفات PDF على Windows: 9 تطبيقات محلية`,
+    intro: `تغطي تسعة تطبيقات أهم طرق طرح الأسئلة حول ملفاتك الخاصة على حاسوب Windows: ${reviewLink('vow-ask-your-files', 'ar')} و${reviewLink('anythingllm', 'ar')} و${reviewLink('erudi', 'ar')} و${reviewLink('compunity', 'ar')} و${reviewLink('surfsense', 'ar')} و${reviewLink('better-vault', 'ar')} و${reviewLink('qube', 'ar')} و${reviewLink('hilbertraum', 'ar')}. هذه القائمة لحواسيب Windows؛ أما الفكرة نفسها على أجهزة أخرى فانظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag) وقائمتي [Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac) و[أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول الأخير جميع تطبيقات Windows الـ ${N} الموسومة بالدردشة مع المستندات. والتاسع هو ${reviewLink('dognugget', 'ar')} للمكاتب الصغيرة التي تريد رؤية الصفحة التي تسند الإجابة.`,
+    metaDescription: `تسعة تطبيقات Windows تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: Vow Ask Your Files وAnythingLLM وErudi وغيرها. أنواع الملفات والذاكرة.`,
+    twitterDescription: `أي تطبيق Windows تختار للدردشة مع ملفات PDF وملفاتك؟ تسعة تطبيقات مقارنة بأنواع الملفات واحتياج الذاكرة والسعر، بمعلومات من صفحات المطورين وسجلات التطبيقات.`,
     audience: `مستخدمو Windows الراغبون في طرح أسئلة حول ملفات PDF وملفاتهم الخاصة ويفضلون نموذجًا يعمل على الحاسوب`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2433,7 +2539,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: دفتر ملاحظات مفتوح المصدر تجلب إليه نموذجك الخاص`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: تطبيق مفتوح المصدر بمكتبة مستندات واسترجاع يمكن فحصه`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: تطبيق محمول مع OCR لملفات PDF الممسوحة ضوئيًا`, anchor: 'pick-hilbertraum' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: تطبيق مكتبي يفتح الصفحة التي تسند الإجابة`, anchor: 'pick-dognugget' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب نوع الملف والذاكرة والسعر ومكان التشغيل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات Windows للدردشة مع المستندات في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2448,7 +2555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات Windows اختيرت بحسب أنواع الملفات واحتياج الذاكرة والسعر ومكان التشغيل، مع قراءة المنصات والسعر والرخصة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات Windows اختيرت بحسب أنواع الملفات واحتياج الذاكرة والسعر ومكان التشغيل، مع قراءة المنصات والسعر والرخصة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `الدردشة مع المستندات تعني أن تضيف ملف PDF أو ملفًا آخر وتطرح أسئلة يجيب عنها التطبيق من نصه. و«المحلي» يعني أن التطبيق ينجز هذا العمل على حاسوبك أنت بنموذج جرى تنزيله، بدل إرسال ملفاتك إلى خدمة ويب. وتتصل بعض التطبيقات أيضًا بمزودي نماذج بعيدين، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2544,9 +2651,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا كنت لا تريد برنامجًا غير موقَّع: يقول README إن الإصدارات غير موقَّعة، فقد يحذّر Windows SmartScreen عند أول تشغيل، ويذكر وقت تشغيل Microsoft Visual C++ 2015–2022 x64 متطلبًا. ولكل نموذج تنزّله رخصته الخاصة أيضًا.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: تطبيق مكتبي يفتح الصفحة التي تسند الإجابة`,
+        content: [
+          `**DogNugget تطبيق مغلق المصدر لمكاتب العقارات والمقاولات والمحاسبة، يجيب من ملفاتك ويفتح الصفحة التي تسند الإجابة.** يذكر [موقع المطور](https://dognugget.app/) Windows 10 أو 11 وذاكرة 8 GB، ويقول إن الذكاء الاصطناعي يعمل على حاسوبك، وسعر حزمة المكتب 199$ مرة واحدة لما يصل إلى 10 أجهزة.`,
+          `${factsLine('dognugget', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت تطبيقًا مجانيًا أو مفتوح المصدر أو نسخة تجريبية. تذكر [الوثائق](https://dognugget.app/docs) أنه يتحقق من رمز الترخيص عبر الإنترنت عند أول تشغيل ومن حين لآخر.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ صفًا لتقييم تطبيق واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2629,8 +2745,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الدردشة المحلية مع المستندات على Windows: 8 اختيارات للاستفسار عن ملفاتك على الحاسوب`,
-      description: `ثمانية تطبيقات Windows تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: Vow Ask Your Files وAnythingLLM وErudi وغيرها. أنواع الملفات والذاكرة.`,
+      headline: `أفضل تطبيقات الدردشة المحلية مع المستندات على Windows: 9 اختيارات للاستفسار عن ملفاتك على الحاسوب`,
+      description: `تسعة تطبيقات Windows تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: Vow Ask Your Files وAnythingLLM وErudi وغيرها. أنواع الملفات والذاكرة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2650,7 +2766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الدردشة المحلية مع المستندات على Windows: 8 اختيارات للاستفسار عن ملفاتك على الحاسوب`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الدردشة المحلية مع المستندات على Windows: 9 اختيارات للاستفسار عن ملفاتك على الحاسوب`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },
@@ -2662,11 +2778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Windows용 로컬 문서 채팅 앱 추천 8선: PC에서 내 파일에 질문하기`,
-    seoTitle: `Windows용 로컬 문서 채팅 앱 8선: 내 파일에 질문하기`,
-    intro: `Windows PC에서 내 파일에 질문하는 주요 방법을 앱 8개로 정리했습니다: ${reviewLink('vow-ask-your-files', 'ko')}, ${reviewLink('anythingllm', 'ko')}, ${reviewLink('erudi', 'ko')}, ${reviewLink('compunity', 'ko')}, ${reviewLink('surfsense', 'ko')}, ${reviewLink('better-vault', 'ko')}, ${reviewLink('qube', 'ko')}, ${reviewLink('hilbertraum', 'ko')}. 이 목록은 Windows PC용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/ko/power-local-llm/local-ai-app-with-built-in-rag)과 [Mac](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac), [안드로이드](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Windows 앱 ${N}개가 모두 있습니다.`,
-    metaDescription: `PDF와 내 파일에 대해 Windows PC에서 질문하는 앱 8개: Vow Ask Your Files, AnythingLLM, Erudi 등. 파일 형식, 필요 메모리, 가격을 비교합니다.`,
-    twitterDescription: `내 PDF와 파일과 채팅하려면 어떤 Windows 앱이 좋을까요? 파일 형식, 필요 메모리, 가격으로 비교한 앱 8개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.`,
+    title: `Windows용 로컬 문서 채팅 앱 추천 9선: PC에서 내 파일에 질문하기`,
+    seoTitle: `Windows용 로컬 문서 채팅 앱 9선: 내 파일에 질문하기`,
+    intro: `Windows PC에서 내 파일에 질문하는 주요 방법을 앱 9개로 정리했습니다: ${reviewLink('vow-ask-your-files', 'ko')}, ${reviewLink('anythingllm', 'ko')}, ${reviewLink('erudi', 'ko')}, ${reviewLink('compunity', 'ko')}, ${reviewLink('surfsense', 'ko')}, ${reviewLink('better-vault', 'ko')}, ${reviewLink('qube', 'ko')}, ${reviewLink('hilbertraum', 'ko')}. 이 목록은 Windows PC용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/ko/power-local-llm/local-ai-app-with-built-in-rag)과 [Mac](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac), [안드로이드](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Windows 앱 ${N}개가 모두 있습니다. 아홉 번째는 답변의 근거 페이지를 확인하려는 소규모 사무실용 ${reviewLink('dognugget', 'ko')}입니다.`,
+    metaDescription: `PDF와 내 파일에 대해 Windows PC에서 질문하는 앱 9개: Vow Ask Your Files, AnythingLLM, Erudi 등. 파일 형식, 필요 메모리, 가격을 비교합니다.`,
+    twitterDescription: `내 PDF와 파일과 채팅하려면 어떤 Windows 앱이 좋을까요? 파일 형식, 필요 메모리, 가격으로 비교한 앱 9개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.`,
     audience: `내 PDF와 파일에 대해 질문하고 싶고 PC에서 직접 실행되는 모델을 선호하는 Windows 사용자`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2708,7 +2824,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('better-vault').name}: 내 모델을 가져와 쓰는 오픈소스 노트북`, anchor: 'pick-better-vault' },
       { label: `${toolOf('qube').name}: 문서 라이브러리와 검증 가능한 검색을 갖춘 오픈소스 앱`, anchor: 'pick-qube' },
       { label: `${toolOf('hilbertraum').name}: 스캔한 PDF용 OCR을 갖춘 포터블 앱`, anchor: 'pick-hilbertraum' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('dognugget').name}: 답변의 근거 페이지를 여는 사무용 앱`, anchor: 'pick-dognugget' },
+      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
       { label: `파일 형식, 메모리, 가격, 실행 위치를 기준으로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows 문서 채팅 앱 전체 (${N}개)`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2723,7 +2840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows 앱 8개를 파일 형식, 필요 메모리, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Windows 앱 9개를 파일 형식, 필요 메모리, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `문서와 채팅한다는 것은 PDF나 다른 파일을 추가하고, 앱이 그 텍스트를 바탕으로 답하는 질문을 하는 것입니다. “로컬”은 파일을 웹 서비스로 보내는 대신 내려받은 모델로 내 PC에서 그 작업을 처리한다는 뜻입니다. 일부 앱은 원격 모델 제공업체에도 연결하므로 실행 방식 열을 확인하십시오.` },
         ],
         items: [
@@ -2819,9 +2936,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `서명되지 않은 소프트웨어를 원하지 않는다면 건너뛰십시오. README는 빌드가 서명되지 않아 첫 실행 때 Windows SmartScreen이 경고할 수 있다고 밝히며, Microsoft Visual C++ 2015–2022 x64 런타임을 필수 요건으로 표기합니다. 내려받는 각 모델에도 고유한 라이선스가 있습니다.`,
         ],
       },
+      pick_dognugget: {
+        id: 'pick-dognugget',
+        title: `${toolOf('dognugget').name}: 답변의 근거 페이지를 여는 사무용 앱`,
+        content: [
+          `**DogNugget은 부동산 관리, 시공, 회계 사무실용 비공개 소스 앱으로, 파일을 바탕으로 답하고 근거 페이지를 엽니다.** [개발사 사이트](https://dognugget.app/)는 Windows 10/11과 메모리 8 GB을 표기하고, AI가 내 컴퓨터에서 실행된다고 밝히며, 사무실 팩은 최대 10대에 199달러 일회 결제입니다.`,
+          `${factsLine('dognugget', 'ko', LABELS.ko)}`,
+          `무료 또는 오픈소스 앱이나 체험판을 원하면 건너뛰십시오. [설치 문서](https://dognugget.app/docs)에 따르면 첫 실행 때와 이후 가끔 라이선스 코드를 온라인으로 확인합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 9개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2904,8 +3030,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 문서 채팅 앱 추천 8선: PC에서 내 파일에 질문하기`,
-      description: `PDF와 내 파일에 대해 Windows PC에서 질문하는 앱 8개: Vow Ask Your Files, AnythingLLM, Erudi 등. 파일 형식, 필요 메모리, 가격을 비교합니다.`,
+      headline: `Windows용 로컬 문서 채팅 앱 추천 9선: PC에서 내 파일에 질문하기`,
+      description: `PDF와 내 파일에 대해 Windows PC에서 질문하는 앱 9개: Vow Ask Your Files, AnythingLLM, Erudi 등. 파일 형식, 필요 메모리, 가격을 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2925,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 문서 채팅 앱 추천 8선: PC에서 내 파일에 질문하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 문서 채팅 앱 추천 9선: PC에서 내 파일에 질문하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows' },
       ],
     },
   },

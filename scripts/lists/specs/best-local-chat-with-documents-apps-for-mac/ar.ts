@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 8 اختيارات للاستفسار عن ملفاتك على جهاز Mac',
-  seoTitle: 'الدردشة مع ملفات PDF على Mac: 8 تطبيقات محلية',
-  metaDescription: 'ثمانية تطبيقات Mac تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: AnythingLLM وErudi وMortise وغيرها. معالج Intel أو Apple silicon وأنواع الملفات.',
-  twitterDescription: 'أي تطبيق Mac تختار للدردشة مع ملفات PDF وملفاتك؟ ثمانية تطبيقات مقارنة بمعالج Intel أو Apple silicon وأنواع الملفات والسعر، بمعلومات من صفحات المطورين وسجلات التطبيقات.',
-  intro: 'تغطي ثمانية تطبيقات أهم طرق طرح الأسئلة حول ملفاتك الخاصة على جهاز Mac: {app:anythingllm} و{app:erudi} و{app:mortise} و{app:compunity} و{app:qube} و{app:knovum} و{app:hilbertraum} و{app:lyonesse}. هذه القائمة لأجهزة Mac؛ أما الفكرة نفسها على أجهزة أخرى فانظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/power-local-llm/local-ai-app-with-built-in-rag) وقائمتي [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[أندرويد](/power-local-llm/best-local-chat-with-documents-apps-for-android). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول الأخير جميع تطبيقات Mac الـ {N} الموسومة بالدردشة مع المستندات.',
+  title: 'أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 9 اختيارات للاستفسار عن ملفاتك على جهاز Mac',
+  seoTitle: 'الدردشة مع ملفات PDF على Mac: 9 تطبيقات محلية',
+  metaDescription: 'تسعة تطبيقات Mac تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: AnythingLLM وErudi وMortise وغيرها. معالج Intel أو Apple silicon وأنواع الملفات.',
+  twitterDescription: 'أي تطبيق Mac تختار للدردشة مع ملفات PDF وملفاتك؟ تسعة تطبيقات مقارنة بمعالج Intel أو Apple silicon وأنواع الملفات والسعر، بمعلومات من صفحات المطورين وسجلات التطبيقات.',
+  intro: 'تغطي تسعة تطبيقات أهم طرق طرح الأسئلة حول ملفاتك الخاصة على جهاز Mac: {app:anythingllm} و{app:erudi} و{app:mortise} و{app:compunity} و{app:qube} و{app:knovum} و{app:hilbertraum} و{app:lyonesse}. هذه القائمة لأجهزة Mac؛ أما الفكرة نفسها على أجهزة أخرى فانظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/power-local-llm/local-ai-app-with-built-in-rag) وقائمتي [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[أندرويد](/power-local-llm/best-local-chat-with-documents-apps-for-android). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول الأخير جميع تطبيقات Mac الـ {N} الموسومة بالدردشة مع المستندات. والتاسع هو {app:dognugget} للمكاتب الصغيرة التي تريد رؤية الصفحة التي تسند الإجابة.',
   audience: 'مستخدمو Mac الراغبون في طرح أسئلة حول ملفات PDF وملفاتهم الخاصة ويفضلون نموذجًا يعمل على الحاسوب',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيقات الدردشة مع المستندات على Mac',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: 'ما أفضل تطبيق Mac للدردشة محليًا مع مستنداتك؟',
     answer: 'يعتمد ذلك على معالجك وأنواع ملفاتك وطريقة الدفع التي تفضلها. AnythingLLM هو الخيار المجاني المتكامل لأجهزة Mac بمعالج Intel أو Apple silicon، وErudi يقرأ مجلدات كاملة، وMortise عملية شراء لمرة واحدة، وKnovum وHilbertRaum يذكران OCR للملفات الممسوحة ضوئيًا.',
     bullets: [
-      'جهاز Mac بمعالج Intel أو Apple silicon: AnythingLLM أو Qube أو Knovum. Apple silicon فقط: Erudi وMortise وCompunity وHilbertRaum وLyonesse.',
+      'جهاز Mac بمعالج Intel أو Apple silicon: AnythingLLM أو Qube أو Knovum أو DogNugget. Apple silicon فقط: Erudi وMortise وCompunity وHilbertRaum وLyonesse.',
       'مجاني ومفتوح المصدر: AnythingLLM وErudi وKnovum وHilbertRaum. الدفع مرة واحدة بدل الاشتراك: Mortise.',
       'مجلد كامل مع مقتطفات موثقة: Erudi. إجابات مرقمة يمكنك فحصها: Qube.',
       'ملفات PDF والصور الممسوحة ضوئيًا: يذكر Knovum وHilbertRaum وجود OCR. التفريغ النصي وملفات PDF معًا على macOS 26: Lyonesse.',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية تطبيقات Mac اختيرت بحسب دعم المعالج وأنواع الملفات والسعر ومكان التشغيل، مع قراءة المنصات والسعر والرخصة من سجل كل تطبيق.',
+    one: 'تسعة تطبيقات Mac اختيرت بحسب دعم المعالج وأنواع الملفات والسعر ومكان التشغيل، مع قراءة المنصات والسعر والرخصة من سجل كل تطبيق.',
     plain: 'الدردشة مع المستندات تعني أن تضيف ملف PDF أو ملفًا آخر وتطرح أسئلة يجيب عنها التطبيق من نصه. و«المحلي» يعني أن التطبيق ينجز هذا العمل على جهاز Mac الخاص بك بنموذج جرى تنزيله، بدل إرسال ملفاتك إلى خدمة ويب. وتتصل بعض التطبيقات أيضًا بمزودي سحابة، فراجع عمود «التشغيل».',
     items: [
       'تطبيق مجاني متكامل لأجهزة Mac بمعالج Intel أو Apple silicon: {app:anythingllm}. ويذكر {app:qube} و{app:knovum} أيضًا أجهزة Mac بمعالج Intel.',
@@ -103,15 +103,22 @@ export const copy: ListCopy = {
       why: '**Lyonesse تطبيق تفريغ نصي وملاحظات دون اتصال لأجهزة iPhone وiPad وMac، ويجيب أيضًا عن الأسئلة حول ملفات PDF وWord وExcel وPowerPoint والصور.** تذكر [صفحته في App Store](https://apps.apple.com/us/app/id6754086711) بحثًا في الملاحظات والتفريغات النصية وملفات PDF والصور مع إحالات إلى المصادر، ونظام macOS 26.0 أو أحدث لتطبيق Mac.',
       skip: 'تجاوزه إذا كان جهازك Mac يعمل بإصدار macOS أقدم من 26، أو إذا كنت لا تريد مزامنة iCloud التي تقول الصفحة إنها مفعّلة افتراضيًا. بحسب الصفحة، له مستوى مجاني واشتراك أو شراء مدى الحياة.',
     },
+    {
+      slug: 'dognugget',
+      role: 'تطبيق مكتبي يفتح الصفحة التي تسند الإجابة',
+      bestFor: 'ملفات المكاتب الصغيرة',
+      why: '**DogNugget تطبيق مغلق المصدر لمكاتب العقارات والمقاولات والمحاسبة، يجيب من ملفاتك ويفتح الصفحة التي تسند الإجابة.** يذكر [موقع المطور](https://dognugget.app/) نظام macOS 14 أو أحدث بشريحة Apple أو Intel، ويقول إن الذكاء الاصطناعي يعمل على حاسوبك، وسعر حزمة المكتب 199$ مرة واحدة لما يصل إلى 10 أجهزة.',
+      skip: 'تجاوزه إن أردت تطبيقًا مجانيًا أو مفتوح المصدر أو نسخة تجريبية. تذكر [الوثائق](https://dognugget.app/docs) أنه يتحقق من رمز الترخيص عبر الإنترنت عند أول تشغيل ومن حين لآخر، وأن Mac بمعالج Intel أبطأ.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ صفًا لتقييم تطبيق واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.',
   },
   how: {
     title: 'اختر حسب المعالج ونوع الملف والسعر ومكان التشغيل',
     items: [
-      '**تحقق أولًا من معالجك.** يذكر المطورون حدودهم بأنفسهم: يذكر AnythingLLM وQube وKnovum أجهزة Mac بمعالج Intel، ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26.',
+      '**تحقق أولًا من معالجك.** يذكر المطورون حدودهم بأنفسهم: يذكر AnythingLLM وQube وKnovum وDogNugget أجهزة Mac بمعالج Intel، ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26.',
       '**طابق التطبيق مع أنواع ملفاتك.** يذكر Erudi ملفات PDF وDOCX وXLSX وCSV وTXT وMD، ويذكر Mortise ملفات PDF وWord وPowerPoint وExcel وCSV، ويذكر Qube ملفات PDF وEPUB والنصوص.',
       '**قرر كيف تريد أن تدفع.** يعرض عمود «السعر» مجانيًا أو freemium أو مدفوعًا؛ وMortise شراء لمرة واحدة بحسب صفحته في App Store.',
       '**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا؛ ويمكن لـ AnythingLLM وKnovum ربط مزودي سحابة أيضًا، فانظر إلى النموذج الذي تختاره قبل أن تعتمد عليه.',
@@ -147,9 +154,9 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ما أفضل تطبيق Mac للدردشة محليًا مع مستنداتك؟', a: 'يعتمد ذلك على معالجك وأنواع ملفاتك وطريقة الدفع التي تفضلها. AnythingLLM هو الخيار المجاني المتكامل لأجهزة Mac بمعالج Intel أو Apple silicon، وErudi يقرأ مجلدات كاملة، وMortise عملية شراء لمرة واحدة، وKnovum وHilbertRaum يذكران OCR. وتعرض الاختيارات أعلاه سبب كل منها.' },
       { q: 'هل تعمل هذه التطبيقات دون إنترنت؟', a: 'يقول مطورو Erudi وCompunity وHilbertRaum إن التطبيق يعمل دون اتصال بعد تنزيل النماذج. أما تنزيل نموذج أو التحقق من التحديثات أو استخدام مزود سحابة اختياري فيحتاج إلى اتصال، ويعرض عمود «التشغيل» محليًا أو هجينًا. وللتحقق من إعدادك أنت، أوقف الشبكة بعد التنزيل واطرح سؤالًا واحدًا.' },
-      { q: 'أي من تطبيقات Mac هذه مجاني؟', a: 'AnythingLLM وErudi وKnovum وHilbertRaum مدرجة كمجانية. وCompunity وQube وLyonesse مدرجة كـ freemium، وMortise عملية شراء مدفوعة لمرة واحدة. راجع كل مراجعة لمعرفة القيود والأجزاء المدفوعة الاختيارية.' },
+      { q: 'أي من تطبيقات Mac هذه مجاني؟', a: 'AnythingLLM وErudi وKnovum وHilbertRaum مدرجة كمجانية. وCompunity وQube وLyonesse مدرجة كـ freemium، وMortise عملية شراء مدفوعة لمرة واحدة. راجع كل مراجعة لمعرفة القيود والأجزاء المدفوعة الاختيارية. أما DogNugget فيُدفع مرة واحدة لكل حزمة مكتب.' },
       { q: 'عن أي أنواع ملفات يمكنني طرح الأسئلة؟', a: 'يختلف ذلك بحسب التطبيق. يذكر Erudi الصيغ PDF وDOCX وXLSX وCSV وTXT وMD، ويذكر Mortise الصيغ PDF وWord وPowerPoint وExcel وCSV، ويذكر Qube الصيغ PDF وEPUB والنصوص، ويذكر Lyonesse الصيغ PDF وWord وExcel وPowerPoint والصور. تحقق من صفحة المطور المرتبطة في كل اختيار لمعرفة هل ملفاتك مشمولة.' },
-      { q: 'أيها يعمل على جهاز Mac بمعالج Intel؟', a: 'يذكر AnythingLLM وQube وKnovum أجهزة Mac بمعالج Intel. ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26 أو أحدث. أعد مراجعة صفحة المطور قبل التنزيل لأن الدعم قد يتغير.' },
+      { q: 'أيها يعمل على جهاز Mac بمعالج Intel؟', a: 'يذكر AnythingLLM وQube وKnovum وDogNugget أجهزة Mac بمعالج Intel. ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26 أو أحدث. أعد مراجعة صفحة المطور قبل التنزيل لأن الدعم قد يتغير.' },
       { q: 'كم أحتاج من الذاكرة؟', a: 'يعتمد ذلك على التطبيق والنموذج. يوصي Erudi بذاكرة موحدة سعتها 16 GB، ويذكر Qube حدًا أدنى 16 GB، ويذكر HilbertRaum 8 GB. والأرقام موجودة في صفحات المطورين المرتبطة في كل اختيار.' },
       { q: 'ما الفرق بينها وبين تطبيقات سطح المكتب في الصفحة الأم؟', a: 'تقارن الصفحة الأم، [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/power-local-llm/local-ai-app-with-built-in-rag)، بين AnythingLLM وLM Studio وJan على أجهزة سطح المكتب عمومًا. أما هذه الصفحة فتعرض تطبيقات تذكر إصدارًا لنظام macOS، وAnythingLLM هو التطبيق الوحيد الظاهر في الصفحتين.' },
       { q: 'هل تكسب PromptQuorum مالًا من هذه الروابط؟', a: 'ليس لدى PromptQuorum وقت الكتابة أي علاقة تابعة مع التطبيقات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.' },
