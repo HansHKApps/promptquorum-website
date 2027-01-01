@@ -293516,12 +293516,12 @@
       {
         "field": "page",
         "old": "(no page)",
-        "new": "Best Local Chat With Documents Apps"
+        "new": "Best Local Chat With Documents Apps: PC, Mac, Phone"
       }
     ],
     "reason": "New all-platform list page (brief 2027-01-01)",
     "queries": [
-      "PC, Mac, Phone:local chat with documents app",
+      "local chat with documents app",
       "chat with pdf offline app"
     ],
     "baseline": null,
@@ -293535,12 +293535,12 @@
       {
         "field": "page",
         "old": "(no page)",
-        "new": "Best Local RAG Frameworks"
+        "new": "Best Local RAG Frameworks: 10 Libraries and Servers"
       }
     ],
     "reason": "New all-platform list page (brief 2027-01-01)",
     "queries": [
-      "10 Libraries and Servers:local rag framework",
+      "local rag framework",
       "open source rag framework"
     ],
     "baseline": null,
@@ -293559,7 +293559,7 @@
     ],
     "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
     "baseline": {
-      "position": 0,
+      "position": 8.47,
       "impressions": 2647,
       "clicks": 14,
       "ctr": 0.005289006422364941,
@@ -293580,7 +293580,7 @@
     ],
     "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
     "baseline": {
-      "position": 0,
+      "position": 5.51,
       "impressions": 1484,
       "clicks": 11,
       "ctr": 0.007412398921832884,
@@ -293601,7 +293601,6 @@
     ],
     "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
     "baseline": {
-      "position": 0,
       "impressions": 367,
       "clicks": 1,
       "ctr": 0.0027247956403269754,
@@ -293622,7 +293621,7 @@
     ],
     "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
     "baseline": {
-      "position": 0,
+      "position": 16,
       "impressions": 534,
       "clicks": 0,
       "ctr": 0,
