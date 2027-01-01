@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'basil-review',
   pqReview: {
-    date: '2026-12-26',
+    date: '2027-01-01',
     version: '2.3.1',
     versionSourceUrl: 'https://apps.apple.com/us/app/private-ai-note-taker-basil/id6749776500',
   },

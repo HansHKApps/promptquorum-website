@@ -45,11 +45,11 @@ export const app: ToolRecord = {
   reviewSlug: 'cua-review',
   hqCountry: 'US',
   hqCountrySource: 'https://cua.ai/privacy-policy',
-  pqReview: { date: '2026-12-25', version: '0.45.8', versionSourceUrl: 'https://github.com/trycua/cua/releases/tag/cua-spaces-v0.45.8' },
+  pqReview: { date: '2027-01-01', version: '0.46.70', versionSourceUrl: 'https://github.com/trycua/cua/releases/tag/cua-spaces-v0.46.70' },
   // Comparison attributes from the official README and docs, 2026-12-25; memory is not stated, so it is left out.
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, sandbox: true, cliTool: true },
   verdict: 'For developers who want agents to work in real desktop apps and will set boundaries; the default permission mode acts without prompts, telemetry is on by default and Cua Spaces is in maintenance mode.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/trycua/cua/releases',
 }

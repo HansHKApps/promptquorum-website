@@ -7,7 +7,7 @@
 // Telemetry: env docs say NC_DISABLE_TELE turns it off (on by default); NC_DISABLE_MANAGED_GATEWAY turns off NocoDB-hosted services. Stated in the review as the vendor's docs.
 // HQ: US. Terms of service: governed by Delaware law, solely domiciled in Delaware; privacy policy operator NocoDB Inc with a Wilmington, Delaware mailing address.
 // Last upstream update: 2026-12-22 (last push; release 2026.12.0 on 2026-12-18) -> NOT stale.
-// Platforms: Docker (Linux/macOS/Windows hosts); prebuilt binaries no longer published; iOS app (NocoDB Cloud or self-hosted server); Android listed as coming soon in the README.
+// Platforms: Docker (Linux/macOS/Windows hosts); prebuilt binaries no longer published; iOS app (NocoDB Cloud or self-hosted server); Android was listed as coming soon. 2027-01-01: docs and README list the Android app (8.0+).
 // compare (workflow-builders segment): localLlm (vendor statement: OpenAI-compatible endpoints incl. self-hosted), dockerDeploy (docs), mcp (README built-in MCP server). visualBuilder/ollama omitted: not confirmed.
 
 import type { ToolRecord } from './types'
@@ -16,9 +16,9 @@ export const app: ToolRecord = {
   slug: 'nocodb',
   name: 'NocoDB',
   categories: ['workflow-node-builders', 'chat-with-data'],
-  interfaces: ['web', 'mobile'], // browser UI served by your own server; iOS app connects to Cloud or a self-hosted server
+  interfaces: ['web', 'mobile'], // browser UI served by your own server; iOS and Android apps connect to Cloud or a self-hosted server
   locality: 'hybrid', // self-hosted database and records; AI features call whichever model endpoint you configure (hosted or self-hosted)
-  platforms: ['selfhosted', 'linux', 'mac', 'win', 'web', 'ios'], // Docker on any host OS; web UI; iOS app
+  platforms: ['selfhosted', 'linux', 'mac', 'win', 'web', 'ios', 'android'], // Docker on any host OS; web UI; iOS app
   worksWith: ['Docker', 'PostgreSQL', 'MySQL', 'SQLite', 'OpenAI API', 'Claude', 'Gemini', 'MCP'],
   engine: 'external', // no model bundled; models are connected by base URL + API key
   license: 'Sustainable Use License (fair-code)', // LICENSE.md in the repo; GitHub API reports NOASSERTION
@@ -29,12 +29,12 @@ export const app: ToolRecord = {
   status: 'listed',
   uses: ['build', 'agent'],
   url: 'nocodb.com',
-  storeLinks: { web: 'https://nocodb.com', github: 'https://github.com/nocodb/nocodb', appStore: 'https://apps.apple.com/app/id6845404260' },
+  storeLinks: { web: 'https://nocodb.com', github: 'https://github.com/nocodb/nocodb', appStore: 'https://apps.apple.com/app/id6845404260', googlePlay: 'https://play.google.com/store/apps/details?id=com.nocodb.app' },
   installEffort: 'one-command',
   installEvidence: 'README and docs/self-hosting: one `docker run -d --name noco -v "$(pwd)"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest` command starts it with SQLite; a one-line installer script sets up PostgreSQL + Redis; prebuilt binaries are no longer published. checked 2026-12-23',
   hqCountry: 'US',
   hqCountrySource: 'https://nocodb.com/terms-of-service',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/nocodb/nocodb',
   pqReview: { date: '2026-12-23', version: '2026.12.0', versionSourceUrl: 'https://github.com/nocodb/nocodb/releases/tag/2026.12.0' },
   compare: { localLlm: true, dockerDeploy: true, mcp: true, databases: true },

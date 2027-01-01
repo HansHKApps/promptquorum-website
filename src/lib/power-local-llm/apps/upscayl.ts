@@ -12,8 +12,8 @@
 // - Price: free desktop app (download page: "completely free and open source"); Mac App Store listing paid; Upscayl Cloud has a free trial and paid plans on /pricing (amounts not repeated).
 // - Licence: AGPL-3.0 (GitHub API spdx, upscayl-ncnn README "AGPL-3.0"; README: backend "fully open-source under the AGPLv3 license"). The terms page states no licence for the desktop app.
 // - HQ: the Terms say "governed by and construed in accordance with the laws of India", arbitration seat New Delhi -> IN (owner rule 2026-11-15: governing law counts). No postal address anywhere.
-// - Releases: latest published release v2.15.0 (2024-12-25); tag v2.15.1 exists without a release; last commit on main 2026-03-27; last push 2026-12-23 to the development branch upgrade-codebase.
-// Last upstream update: 2026-12-23 (newer of latest release and last push, per CLAUDE.md; push on branch upgrade-codebase, not main) -> NOT stale by the 3-month rule. The review states the release date and the
+// - Releases: latest published release v2.15.0 (2024-12-25); tag v2.15.1 exists without a release; last commit on main 2026-03-27; last push 2026-12-28 (re-checked 2027-01-01) to the development branch upgrade-codebase.
+// Last upstream update: 2026-12-28 (newer of latest release and last push, per CLAUDE.md; push on branch upgrade-codebase, not main) -> NOT stale by the 3-month rule. The review states the release date and the
 // main-branch date next to it, so the gap stays visible.
 // - No compare block: editing-upscaling has no comparison segment in compare-schema.ts.
 
@@ -46,9 +46,9 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['win', 'mac', 'linux'],
   installEvidence: 'GitHub release v2.15.0 (2024-12-25) assets: upscayl-2.15.0-win.exe, upscayl-2.15.0-mac.dmg, upscayl-2.15.0-linux.AppImage, .deb, .rpm and .zip; README also lists Flathub, Snap, AUR, Homebrew cask and the Mac App Store; upscayl.org/download lists the AppImage, the Windows exe and the Mac App Store. Checked 2026-12-24.',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-28',
   lastUpstreamUpdateSource: 'https://github.com/upscayl/upscayl/commits/upgrade-codebase',
-  pqReview: { date: '2026-12-24', version: '2.15.0', versionSourceUrl: 'https://github.com/upscayl/upscayl/releases/tag/v2.15.0' },
+  pqReview: { date: '2027-01-01', version: '2.15.0', versionSourceUrl: 'https://github.com/upscayl/upscayl/releases/tag/v2.15.0' },
   tagline: {
     en: 'Free, AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan, with batch mode, custom model support and, per the maker, offline processing on your own GPU',
     de: 'Kostenloser KI-Bild-Upscaler für den Desktop unter AGPL-3.0 für Windows, macOS und Linux, auf Basis von Real-ESRGAN und NCNN/Vulkan, mit Stapelverarbeitung, eigenen Modellen und laut Hersteller Offline-Verarbeitung auf der eigenen GPU',

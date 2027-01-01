@@ -8,9 +8,9 @@
 // - AI is cloud-based: AFFiNE AI is a paid add-on ($8.9/month billed annually); self-hosters add OpenAI/Anthropic/Gemini/FAL keys (BYOK).
 //   Custom OpenAI-compatible endpoints need an admin flag, private-network endpoints a second flag (off by default); local engines are not named
 //   in the docs read -> locality 'hybrid' (workspace local-first, AI cloud), localLlm in `compare` left unset.
-// - Stable release v0.27.4 (2026-08-18); v0.27.5-beta.7 and daily canary builds are pre-releases (2026-12-21).
+// - Stable release v0.27.5 (2026-12-26); last push 2026-12-31 (read 2027-01-01).
 // - HQ: the terms give the company address (2 Havelock Rd, Singapore).
-// Last upstream update: 2026-12-21 (release + push) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (push; release 2026-12-26) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -40,11 +40,11 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=app.affine.pro',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v0.27.4 (stable, 2026-08-18) has .dmg (macOS arm64/x64), .exe (Windows x64/arm64), .AppImage/.deb/.flatpak (Linux); iOS App Store and Google Play listings and the web app also exist (affine.pro/download). Checked 2026-12-21.',
+  installEvidence: 'GitHub Releases v0.27.5 (stable, 2026-12-26) has .dmg (macOS arm64/x64), .exe (Windows x64/arm64), .appimage/.deb/.flatpak (Linux); iOS App Store and Google Play listings and the web app also exist (affine.pro/download). Checked 2026-12-21.',
   compare: { noteApp: 'AFFiNE (own workspace)', semanticSearch: true }, // docs.affine.pro AI page: Gemini key used for semantic indexing (embedding), 2026-12-21
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/toeverything/AFFiNE/releases',
-  pqReview: { date: '2026-12-21', version: '0.27.4', versionSourceUrl: 'https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4' },
+  pqReview: { date: '2027-01-01', version: '0.27.5', versionSourceUrl: 'https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5' },
   tagline: {
     en: 'Open-source, local-first workspace for docs, whiteboards and databases; the AI features call cloud providers such as OpenAI, Anthropic or Gemini',
     de: 'Quelloffener Local-First-Arbeitsbereich für Dokumente, Whiteboards und Datenbanken; die KI-Funktionen nutzen Cloud-Anbieter wie OpenAI, Anthropic oder Gemini',
@@ -57,5 +57,5 @@ export const app: ToolRecord = {
     ko: '문서, 화이트보드, 데이터베이스를 위한 오픈소스 로컬 우선 워크스페이스. AI 기능은 OpenAI, Anthropic, Gemini 같은 클라우드 제공자를 호출합니다',
   },
   reviewSlug: 'affine-review',
-  lastVerifiedDate: '2026-12-21',
+  lastVerifiedDate: '2027-01-01',
 }

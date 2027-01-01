@@ -29,7 +29,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/magnitudedev/magnitude',
   },
   installEffort: 'installer',
-  installEvidence: 'magnitude.dev/download and README offer .dmg (Apple silicon, Intel), Windows .exe (x64, ARM64) and Linux .deb/.rpm/.pkg.tar.zst installers; release @magnitudedev/cli@0.3.52; checked 2026-12-25',
+  installEvidence: 'magnitude.dev/download and README offer .dmg (Apple silicon, Intel), Windows .exe (x64, ARM64) and Linux .deb/.rpm/.pkg.tar.zst installers; release @magnitudedev/cli@0.3.60; checked 2027-01-01',
   tagline: {
     en: 'Free local inference engine and desktop app that spreads open models across GPU memory, RAM and SSD',
     de: 'Kostenlose lokale Inferenz-Engine mit Desktop-App, die offene Modelle auf Grafikspeicher, RAM und SSD verteilt',
@@ -45,12 +45,12 @@ export const app: ToolRecord = {
   // inference-engines segment, verified against the README and docs on 2026-12-25; distributed not stated in docs, so unset.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, cpuInference: true },
   pqReview: {
-    date: '2026-12-25',
-    version: '0.3.52',
+    date: '2027-01-01',
+    version: '0.3.60',
     versionSourceUrl: 'https://github.com/magnitudedev/magnitude/releases',
   },
   verdict: 'Best for people who want open models larger than their graphics memory served locally to coding agents; limited by operating-system and GPU requirements, open user reports about speed and model loading, a 0.3.x version that changes quickly and no published privacy policy.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // commit on main, read 2026-12-25 (latest release 0.3.52, 2026-12-24)
-  lastUpstreamUpdateSource: 'https://github.com/magnitudedev/magnitude/commits/main',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-30', // release 0.3.60, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/magnitudedev/magnitude/releases',
 }

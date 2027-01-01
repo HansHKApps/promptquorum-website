@@ -86,6 +86,8 @@ type ToolArticleEntry = { cluster: string; slug: string; title: string; url: str
 type ToolArticleIndex = Record<string, { articles: ToolArticleEntry[]; totalCount: number; capped: boolean }>
 
 interface Props {
+  /** Links to newer reviews in the same category (server-resolved, see lib/power-local-llm/inbound-links.ts). */
+  inboundLinks?: { heading: string; items: { href: string; label: string }[] }
   slug: string
   lang: Language
   articleData: Partial<Record<Language, LLMArticle>>
@@ -1454,7 +1456,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
   )
 }
 
-function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, directoryFunnel, directoryLink }: Props) {
+function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, inboundLinks, directoryFunnel, directoryLink }: Props) {
   const devicePathname = usePathname() ?? ''
   const devicePlan = useMemo(() => {
     const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
@@ -1956,6 +1958,18 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
               </>
             )
           })()}
+          {inboundLinks && (
+            <section className="mt-10" aria-labelledby="inbound-links-heading">
+              <h2 id="inbound-links-heading" className="text-xl font-bold text-text-primary mb-3">{inboundLinks.heading}</h2>
+              <ul className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
+                {inboundLinks.items.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} prefetch={false} className="underline hover:text-primary">{item.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <MoreLinks lang={lang} />
         </article>
 

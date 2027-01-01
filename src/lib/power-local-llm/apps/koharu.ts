@@ -1,7 +1,7 @@
 // Local AI App Directory — Koharu: local manga translation desktop app (layer: desktop translation + image editing)
 // Added 2026-12-25. Facts verified 2026-12-25 against koharu.rs (home, /hardware, /models/providers, /privacy), the GitHub repo
 // koharu-rs/koharu (README, licences, Releases, commits, issue #1961, sentry.rs and instrumentation-client.ts at tag 0.128.0).
-// Release 0.128.0 published 2026-12-23; newest substantive commit 2026-12-25. No country stated. No hands-on testing by PromptQuorum.
+// Release 0.128.0 published 2026-12-23; newest commit 2026-12-31 (checked 2027-01-01). No country stated. No hands-on testing by PromptQuorum.
 // Note: maintainer states official builds send crash/error reports with window screenshots, with no opt-out (issue #1961).
 
 import type { ToolRecord } from './types'
@@ -43,12 +43,12 @@ export const app: ToolRecord = {
   compare: { localEngine: true, ollama: true }, // koharu.rs/models/providers, read 2026-12-25
   reviewSlug: 'koharu-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '0.128.0',
     versionSourceUrl: 'https://github.com/koharu-rs/koharu/releases/latest',
   },
   verdict: 'For GPU owners who want a local manga pipeline; by the maintainer’s own account official builds send crash and error reports with window screenshots and offer no opt-out.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // newest substantive commit (release 0.128.0 2026-12-23)
+  lastUpstreamUpdate: '2026-12-31', // newest commit (release 0.128.0 2026-12-23)
   lastUpstreamUpdateSource: 'https://github.com/koharu-rs/koharu/commits/main',
 }

@@ -29,12 +29,12 @@ export const app: ToolRecord = {
     github: 'https://github.com/pasqualkreher/Rollfilm',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub release v0.2.6 ships Rollfilm-0.2.6-arm64.dmg, Rollfilm-Setup-0.2.6.exe and Rollfilm-0.2.6.AppImage. Checked 2026-12-25 (not downloaded).',
+  installEvidence: 'GitHub release v0.2.6 ships Rollfilm-0.2.6-arm64.dmg, Rollfilm-Setup-0.2.6.exe and Rollfilm-0.2.6.AppImage. Checked 2027-01-01 (not downloaded).',
   hqCountry: 'DE',
   hqCountrySource: 'https://rollfilm.org/impressum.html',
   lastUpstreamUpdate: '2026-11-17',
   lastUpstreamUpdateSource: 'https://github.com/pasqualkreher/Rollfilm/releases/tag/v0.2.6',
-  pqReview: { date: '2026-12-25', version: '0.2.6', versionSourceUrl: 'https://github.com/pasqualkreher/Rollfilm/releases/tag/v0.2.6' },
+  pqReview: { date: '2027-01-01', version: '0.2.6', versionSourceUrl: 'https://github.com/pasqualkreher/Rollfilm/releases/tag/v0.2.6' },
   tagline: {
     en: 'Free desktop photo manager and RAW editor with local search by description and optional Immich sync',
     de: 'Kostenlose Fotoverwaltung mit RAW-Editor, lokaler Suche nach Beschreibung und optionalem Immich-Sync',
@@ -48,5 +48,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'rollfilm-review',
   compare: { denoise: true },
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

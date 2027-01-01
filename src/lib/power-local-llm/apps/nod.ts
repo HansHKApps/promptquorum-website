@@ -53,6 +53,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who want to try a self-run personal agent that asks before consequential actions and will read each approval; limited by usage sharing to n8n being on by default, app calls through an n8n-hosted service, local models needing tool calls and 64,000 tokens of context, preview Windows and Linux builds and behavior PromptQuorum has not tested.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // nod-v0.11.4 release, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4',
+  lastUpstreamUpdate: '2026-12-31', // newest commit on main, read 2027-01-01 (release nod-v0.11.4: 2026-12-24)
+  lastUpstreamUpdateSource: 'https://github.com/n8n-io/nod/commits/main',
 }

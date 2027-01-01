@@ -45,10 +45,10 @@ export const app: ToolRecord = {
     ko: 'Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE 내장 엔진으로 이미지, GIF, 영상을 키우고 프레임을 보간하는 Windows GUI. 무료는 개인 사용만',
   },
   reviewSlug: 'waifu2x-extension-gui-review',
-  pqReview: { date: '2026-12-25', version: '3.144.01', versionSourceUrl: 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01' },
+  pqReview: { date: '2027-01-01', version: '3.144.01', versionSourceUrl: 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01' },
   verdict: 'For Windows users who want one program for upscaling and frame interpolation in personal projects and accept a roughly 1.5 GB download and a custom licence; limited by a Windows-only package, a personal-use-only free licence and no PromptQuorum testing.',
   compare: { upscaling: true },
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
   lastUpstreamUpdate: '2026-12-13',
   lastUpstreamUpdateSource: 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta',
 }

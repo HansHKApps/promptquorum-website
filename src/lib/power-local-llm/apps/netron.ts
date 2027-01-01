@@ -43,9 +43,9 @@ export const app: ToolRecord = {
   installEvidence: 'On 2026-12-22 the README offered the browser version at netron.app, a macOS .dmg (or brew cask), Linux .deb and .rpm, a Windows .exe (or winget) and `pip install netron`. GitHub release v9.4.1 (2026-12-18) listed Netron-Setup-9.4.1.exe, Netron-9.4.1.dmg, Netron-9.4.1-mac.zip, Netron-9.4.1-amd64.deb and Netron-9.4.1-x86_64.rpm. No account or API key is mentioned.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { desktopApp: true, webUi: true, cliTool: true },
-  lastUpstreamUpdate: '2026-12-22',
-  lastUpstreamUpdateSource: 'https://github.com/lutzroeder/netron/commits/main (last commit 2026-12-22; latest release v9.4.1, 2026-12-18)',
-  pqReview: { date: '2026-12-22', version: '9.4.1', versionSourceUrl: 'https://github.com/lutzroeder/netron/releases/tag/v9.4.1' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/lutzroeder/netron/commits/main (last commit 2027-01-01; latest release v9.4.3, 2026-12-31)',
+  pqReview: { date: '2027-01-01', version: '9.4.3', versionSourceUrl: 'https://github.com/lutzroeder/netron/releases/tag/v9.4.3' },
   tagline: {
     en: 'Free, open-source (MIT) viewer for neural network, deep learning and machine learning model files. It runs in the browser, as a desktop app for macOS, Windows and Linux, or from Python, and it draws the model graph without running the model',
     de: 'Kostenloser, quelloffener (MIT) Viewer für Modelldateien neuronaler Netze, Deep Learning und Machine Learning. Er läuft im Browser, als Desktop-App für macOS, Windows und Linux oder aus Python und zeichnet den Modellgraphen, ohne das Modell auszuführen',

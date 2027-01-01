@@ -4,7 +4,7 @@
 // Local/cloud (maker statements, attributed in the review): speech recognition runs on the device (Whisper via transformers.js in the browser, built in on the desktop); only subtitle text leaves the device if a cloud translator is chosen, trimmed audio only if cloud transcription is chosen.
 // Burning subtitles into a video in the web app takes a free sign-in and a connection (site FAQ). Credits "$5 for 1,000 credits" are vendor-billed USD for cloud translation.
 // HQ: not clear. Privacy page and terms name no company, address or country; the App Store seller is an individual name. Flag left unset.
-// Last upstream update: 2026-12-08 (App Store listing version 1.0 released); GitHub release v1.0.6 on 2026-10-27 -> NOT stale.
+// Last upstream update: 2026-12-22 (last repository commit, read 2027-01-01); GitHub release v1.0.6 on 2026-10-27 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -48,6 +48,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.0.6', versionSourceUrl: 'https://github.com/open-subs/opensubs/releases' },
   verdict: 'Best for people who want free, open-source subtitles for their own videos with speech recognition on the device, as the maker describes; limited by a free sign-in and connection for burning in the web app, unsigned GitHub desktop builds and no tested accuracy figures from PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-08',
-  lastUpstreamUpdateSource: 'https://apps.apple.com/app/id6814209431',
+  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdateSource: 'https://github.com/open-subs/opensubs/commits/main',
 }

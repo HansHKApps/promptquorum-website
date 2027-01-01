@@ -2,7 +2,7 @@
 // No maker outreach, no founder badge. Not the same project as the `pi-desktop` tile (vastsa/PI-Desktop).
 // Facts verified 2026-12-25 against: pi.dev (home, download, changelog, privacy effective 2026-12-21, terms), docs.earendil.com/pi
 // (quickstart, security, models, llama-cpp, mcp), github.com/earendil-works/pi (homepage links it; README, release v1.11.0, commits).
-// Last upstream update: code commits on 2026-12-25; release v1.11.0 on 2026-12-21 -> NOT stale.
+// Last upstream update: code commits on 2027-01-01; release v1.12.0 on 2026-12-25 -> NOT stale.
 // HQ: privacy policy and terms name Earendil Inc. but no country; no impressum page found -> no flag.
 
 import type { ToolRecord } from './types'
@@ -27,10 +27,10 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://pi.dev', github: 'https://github.com/earendil-works/pi' },
   installEffort: 'one-command',
   installEvidence: 'pi.dev/download and README, checked 2026-12-25: `curl -fsSL https://pi.dev/install.sh | sh`, PowerShell install.ps1, or `npm install -g @earendil-works/pi-coding-agent`.',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/earendil-works/pi/commits/main',
   mcpSupport: true, // docs.earendil.com/pi/latest/mcp
-  pqReview: { date: '2026-12-25', version: '1.11.0', versionSourceUrl: 'https://github.com/earendil-works/pi/releases/tag/v1.11.0' },
+  pqReview: { date: '2027-01-01', version: '1.12.0', versionSourceUrl: 'https://github.com/earendil-works/pi/releases/tag/v1.12.0' },
   compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, toolCalling: true },
   tagline: {
     en: 'Free, MIT-licensed terminal coding agent you extend yourself; hosted or local models, with no built-in permission system',

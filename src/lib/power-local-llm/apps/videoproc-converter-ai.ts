@@ -3,7 +3,7 @@
 // Sources read 2026-12-25: videoproc.com/video-converting-software (+ /guide-win/tech-specs, /guide-win/how-to-use-ai-agent, /how-to-use-mcp,
 // /buy, /buy-mac, /ui/update-history), de/fr/es buy pages (EUR), /company/end-user-license-agreement and /company/privacy-policy.
 // HQ: the EULA says it is signed in Chengdu, Sichuan and governed by mainland PRC law -> CN. The privacy policy names no country.
-// Last upstream update: 2026-12-21 (V9.0.1 in the version history) -> NOT stale.
+// Last upstream update: 2026-12-28 (V9.0.2 in the version history) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -41,10 +41,10 @@ export const app: ToolRecord = {
     ko: '제조사에 따르면 파일을 PC 안에서 처리하는 Windows·Mac용 동영상·이미지·오디오 AI 향상 및 변환 프로그램. 유료이며 제한된 무료 체험 제공',
   },
   reviewSlug: 'videoproc-converter-ai-review',
-  pqReview: { date: '2026-12-25', version: '9.0.1', versionSourceUrl: 'https://www.videoproc.com/video-converting-software/ui/update-history.htm' },
+  pqReview: { date: '2027-01-01', version: '9.0.2', versionSourceUrl: 'https://www.videoproc.com/video-converting-software/ui/update-history.htm' },
   compare: { upscaling: true, denoise: true, faceTools: true, batch: true, mcp: true },
   verdict: 'Best for Windows or Mac users who want upscaling, stabilization and conversion in one paid desktop app that works on local files; limited by closed source, trial caps, a licence text restricted to personal non-commercial use, DVD ripping missing from V9.0 and quality claims PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-28',
   lastUpstreamUpdateSource: 'https://www.videoproc.com/video-converting-software/ui/update-history.htm',
 }

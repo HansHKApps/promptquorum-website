@@ -4,7 +4,7 @@
 // local: training runs on your own GPU/CPU. The Cloud tab (Runpod or a remote Linux server) is optional and off by default; base models can be downloaded from Hugging Face.
 // No numbered releases (GitHub Releases is empty; the tags "pre-flux2"/"pre-upgrade" are not versions), so no pqReview.version.
 // HQ flag unset: no website, privacy policy, imprint or terms found; the maintainer's GitHub profile names no location.
-// Last upstream update 2026-12-20 (GitHub pushed_at / newest commit on master). Stale warning OFF.
+// Last upstream update 2026-12-23 (newest commit on master, read 2027-01-01). Stale warning OFF.
 // Install: git clone, then install.bat / install.sh (terminal-setup).
 
 import type { ToolRecord } from './types'
@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   compare: { loraQlora: true, lowVram: true, multiGpu: true },
   verdict: 'Best for people who want to train image or video LoRAs, embeddings or full fine-tunes on their own GPU with a desktop interface; limited by a clone-and-script setup, no numbered releases, VRAM needs that rise quickly with the model, and by PromptQuorum not having tested any training run.',
   lastVerifiedDate: '2026-12-21',
-  lastUpstreamUpdate: '2026-12-20', // GitHub API pushed_at 2026-12-20T18:22Z; no releases
+  lastUpstreamUpdate: '2026-12-23', // newest commit on master 2026-12-23T08:09Z (GitHub API, read 2027-01-01); no releases
   lastUpstreamUpdateSource: 'https://github.com/Nerogar/OneTrainer/commits/master',
 }

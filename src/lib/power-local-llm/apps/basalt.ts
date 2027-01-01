@@ -38,13 +38,13 @@ export const app: ToolRecord = {
   reviewSlug: 'basalt-review',
   compare: { openaiApi: true, nvidiaGpu: true, distributed: true },
   pqReview: {
-    date: '2026-12-19',
-    version: '0.9.0',
+    date: '2027-01-01',
+    version: '0.12.0',
     versionSourceUrl: 'https://github.com/jesdga95/basalt/releases',
   },
-  lastVerifiedDate: '2026-12-19',
-  lastUpstreamUpdate: '2026-12-18',
-  lastUpstreamUpdateSource: 'https://github.com/jesdga95/basalt/releases',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/jesdga95/basalt/commits/main',
   hqCountry: 'CO',
   hqCountrySource: 'https://jgulfo.com',
 }

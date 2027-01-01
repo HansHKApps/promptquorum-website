@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, agentMode: true, mcp: true }, // verified 2026-12-25
   verdict: 'Best for developers who already pay for ChatGPT or the API and want the option of a local model; limited for local-first use because a custom server must support the Responses API and telemetry is on by default.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // last commit on main, GitHub API
+  lastUpstreamUpdate: '2026-12-28', // last commit on main, GitHub API (read 2027-01-01)
   lastUpstreamUpdateSource: 'https://github.com/openai/codex/commits/main',
 }

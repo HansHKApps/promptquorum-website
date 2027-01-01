@@ -27,7 +27,7 @@ export const app: ToolRecord = {
   engine: 'builtin', // DaVinci Neural Engine (maker's own models, downloaded via the Extras Download Manager)
   license: 'Proprietary (closed source)', // no source repository for the desktop software found on the maker's pages
   price: 'paid', // Studio $295 on the US page (national pages show local prices); the free DaVinci Resolve is a separate download
-  hardware: { ramGb: 16, vramGb: null, cpuOnly: null, variesByModel: false }, // readme 21.2: "At least 16 GB for advanced AI tools" (Linux: 16 GB VRAM)
+  hardware: { ramGb: 16, vramGb: 16, cpuOnly: null, variesByModel: false }, // readme 21.2.2: advanced AI tools need at least 16 GB memory (Mac) / 16 GB VRAM (Windows, Linux)
   stars: null, // closed source, no public repository
   addedDate: '2026-12-24',
   status: 'listed',

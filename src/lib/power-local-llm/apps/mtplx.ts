@@ -26,10 +26,10 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://github.com/youssofal',
   storeLinks: { web: 'https://mtplx.com', github: 'https://github.com/youssofal/MTPLX' },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v3.1.0 ships MTPLX-3.1.0.dmg; README also lists brew and pip. checked 2026-12-18',
-  lastUpstreamUpdate: '2026-12-14',
+  installEvidence: 'GitHub Releases v3.2.1 ships MTPLX-3.2.1.dmg; README also lists brew and pip. checked 2027-01-01',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/youssofal/MTPLX/releases',
-  pqReview: { date: '2026-12-18', version: '3.1.0', versionSourceUrl: 'https://github.com/youssofal/MTPLX/releases' },
+  pqReview: { date: '2027-01-01', version: '3.2.1', versionSourceUrl: 'https://github.com/youssofal/MTPLX/releases' },
   compare: { openaiApi: true, appleSilicon: true },
   tagline: {
     "en": "Mac app and CLI that runs open models on Apple Silicon with multi-token prediction and a local OpenAI-compatible server",

@@ -25,7 +25,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0', // package.json + GitHub API, 2026-12-22
   price: 'free', // free and open source (chainner.app); Ko-fi donations
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // README: every framework has a CPU fallback; GPU strongly depends on the model
-  stars: 6255, // GitHub API, 2026-12-22
+  stars: 6273, // GitHub API, 2027-01-01
   addedDate: '2026-12-22',
   status: 'listed',
   uses: ['image'],
@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   installEvidence: 'chainner.app/download and GitHub Releases v0.26.1 (2026-10-27): Windows installer .exe and portable .zip, macOS universal .dmg, Linux .deb, .rpm and portable .zip; the page says chaiNNer sets up its own Python environment on first start. Checked 2026-12-22.',
   lastUpstreamUpdate: '2026-11-02',
   lastUpstreamUpdateSource: 'https://github.com/chaiNNer-org/chaiNNer/commits/main',
-  pqReview: { date: '2026-12-22', version: '0.26.1', versionSourceUrl: 'https://github.com/chaiNNer-org/chaiNNer/releases/tag/v0.26.1' },
+  pqReview: { date: '2027-01-01', version: '0.26.1', versionSourceUrl: 'https://github.com/chaiNNer-org/chaiNNer/releases/tag/v0.26.1' },
   tagline: {
     en: 'Free, open-source node-based image editor (GPL-3.0) for chaining AI upscaling, face restoration, background removal and other steps into pipelines that run on your own GPU or CPU',
     de: 'Kostenloser, quelloffener knotenbasierter Bildeditor (GPL-3.0), mit dem sich KI-Hochskalierung, Gesichtsrestaurierung, Hintergrundentfernung und weitere Schritte zu Pipelines verketten lassen, die auf Ihrer eigenen GPU oder CPU laufen',
@@ -54,5 +54,5 @@ export const app: ToolRecord = {
   reviewSlug: 'chainner-review',
   // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { upscaling: true, backgroundRemoval: true, batch: true },
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }
