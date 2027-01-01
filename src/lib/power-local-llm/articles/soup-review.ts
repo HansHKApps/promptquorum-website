@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Based on the project’s website, repository and documentation, read on 25 December 2026. PromptQuorum ran no training job, so speed and model quality are not assessed."
+            text: "Based on the project’s website, repository and documentation, read on 25 December 2026. PromptQuorum has not hands-on tested Soup or run a training job, so speed and model quality are not assessed."
           }
         ]
       },
@@ -488,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Trainiert Soup auf meinem eigenen Computer?",
-        answer: "Ja. Das Kommandozeilenwerkzeug läuft lokal und lädt nur die Basismodelle oder Pakete herunter, die Sie anfordern, etwa von Hugging Face oder PyPI.",
+        answer: "Ja. Das Kommandozeilenwerkzeug läuft lokal und lädt die Basismodelle oder Pakete herunter, die Sie anfordern, etwa von Hugging Face oder PyPI.",
         bullets: [
           "Python 3.11, 3.12 oder 3.13.",
           "Laut README ab 8 GB VRAM für 7B-Modelle mit QLoRA.",
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Grundlage sind Website, Repository und Dokumentation, gelesen am 25. Dezember 2026. PromptQuorum hat kein Training gestartet, Tempo und Modellqualität sind daher nicht bewertet."
+            text: "Grundlage sind Website, Repository und Dokumentation, gelesen am 25. Dezember 2026. PromptQuorum hat Soup nicht selbst getestet und kein Training gestartet, Tempo und Modellqualität sind daher nicht bewertet."
           }
         ]
       },
@@ -957,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Analyse fondée sur le site, le dépôt et la documentation, lus le 25 décembre 2026. PromptQuorum n’a lancé aucun entraînement : vitesse et qualité ne sont pas évaluées."
+            text: "Analyse fondée sur le site, le dépôt et la documentation, lus le 25 décembre 2026. PromptQuorum n’a pas testé Soup ni lancé d’entraînement : vitesse et qualité ne sont pas évaluées."
           }
         ]
       },
@@ -1323,7 +1323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Basado en la web, el repositorio y la documentación, leídos el 25 de diciembre de 2026. PromptQuorum no lanzó ningún entrenamiento, así que no evalúa velocidad ni calidad."
+            text: "Basado en la web, el repositorio y la documentación, leídos el 25 de diciembre de 2026. PromptQuorum no ha probado Soup ni lanzado ningún entrenamiento, así que no evalúa velocidad ni calidad."
           }
         ]
       },
@@ -1689,7 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Baseado no site, no repositório e na documentação, lidos em 25 de dezembro de 2026. A PromptQuorum não rodou nenhum treino, então velocidade e qualidade não foram avaliadas."
+            text: "Baseado no site, no repositório e na documentação, lidos em 25 de dezembro de 2026. A PromptQuorum não testou o Soup nem rodou nenhum treino, então velocidade e qualidade não foram avaliadas."
           }
         ]
       },
@@ -2055,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "2026年12月25日に読んだサイト、リポジトリ、ドキュメントに基づきます。学習は実行していないため、速度やモデル品質は評価していません。"
+            text: "2026年12月25日に読んだサイト、リポジトリ、ドキュメントに基づきます。PromptQuorumはSoupを実機で試しておらず、学習も実行していないため、速度やモデル品質は評価していません。"
           }
         ]
       },
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Soup 是在我自己的电脑上训练吗？",
-        answer: "是的。工具在本地运行，只会下载你指定的基础模型或软件包，例如从 Hugging Face 或 PyPI。",
+        answer: "是的。工具在本地运行，会下载你指定的基础模型或软件包，例如从 Hugging Face 或 PyPI。",
         bullets: [
           "支持 Python 3.11、3.12、3.13。",
           "README 称 7B 模型做 QLoRA 需 8 GB 以上显存。",
@@ -2421,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "依据 2026 年 12 月 25 日阅读的官网、仓库和文档。PromptQuorum 未运行训练，因此不评价速度和模型质量。"
+            text: "依据 2026 年 12 月 25 日阅读的官网、仓库和文档。PromptQuorum 未实际测试 Soup，也未运行训练，因此不评价速度和模型质量。"
           }
         ]
       },
@@ -2787,7 +2787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "استناداً إلى الموقع والمستودع والوثائق المقروءة في 25 ديسمبر 2026. لم تشغّل PromptQuorum أي تدريب، لذا لا تقيّم السرعة أو جودة النموذج."
+            text: "استناداً إلى الموقع والمستودع والوثائق المقروءة في 25 ديسمبر 2026. لم تختبر PromptQuorum أداة Soup ولم تشغّل أي تدريب، لذا لا تقيّم السرعة أو جودة النموذج."
           }
         ]
       },
@@ -3153,7 +3153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "2026년 12월 25일에 읽은 웹사이트, 저장소, 문서에 근거합니다. PromptQuorum은 학습을 실행하지 않았으므로 속도와 모델 품질은 평가하지 않았습니다."
+            text: "2026년 12월 25일에 읽은 웹사이트, 저장소, 문서에 근거합니다. PromptQuorum은 Soup를 직접 테스트하거나 학습을 실행하지 않았으므로 속도와 모델 품질은 평가하지 않았습니다."
           }
         ]
       },

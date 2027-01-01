@@ -707,7 +707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezug: "[github.com/amirfish1/ccc](https://github.com/amirfish1/ccc)"
           }
         ],
-        note: "Ein Skript aus dem Internet in die Shell zu leiten führt es direkt aus; lies es vorher. Auf der Website wurde keine Datenschutzerklärung gefunden."
+        note: "Ein Skript aus dem Internet in die Shell zu leiten führt es direkt aus; lesen Sie es vorher. Auf der Website wurde keine Datenschutzerklärung gefunden."
       },
       setup: {
         id: "setup",
@@ -830,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "who-should-not-use",
         title: "Grenzen, die Sie kennen sollten",
         items: [
-          "**Häufige Releases.** Neue Versionen erscheinen alle paar Tage; lies vor dem Update das Changelog.",
+          "**Häufige Releases.** Neue Versionen erscheinen alle paar Tage; lesen Sie vor dem Update das Changelog.",
           "**Aussagen über andere Werkzeuge.** Vergleiche auf der Projektseite stammen vom Hersteller.",
           "**Standort des Anbieters.** Weder Firma noch Anschrift oder Impressum wurden gefunden.",
           "**Windows.** Dort läuft es im Vordergrund; eine native Dienstinstallation gibt es nicht."
@@ -909,9 +909,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[opcode im Test](/de/power-local-llm/opcode-review): Desktop-Oberfläche für Claude Code.",
-          "[T3 Code im Test](/de/power-local-llm/t3-code-review): Oberfläche für Coding-Agenten.",
-          "[Emdash im Test](/de/power-local-llm/emdash-review): parallele Coding-Agenten.",
+          "[opcode-Rezension](/de/power-local-llm/opcode-review): Desktop-Oberfläche für Claude Code.",
+          "[T3-Code-Rezension](/de/power-local-llm/t3-code-review): Oberfläche für Coding-Agenten.",
+          "[Emdash-Rezension](/de/power-local-llm/emdash-review): parallele Coding-Agenten.",
           "[Verzeichnis lokaler KI-Software](/de/directory): alle lokalen KI-Werkzeuge."
         ]
       }

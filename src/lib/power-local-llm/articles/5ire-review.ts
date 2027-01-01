@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: "/images/5ire-review-hero-de.webp",
     title: "5ire Review: MCP-Client mit lokaler Wissensbasis, gratis",
     seoTitle: "5ire Review: MCP-Client mit lokaler Wissensbasis, gratis",
-    intro: "5ire ist ein kostenloser Desktop-KI-Assistent und MCP-Client für macOS, Windows und Linux. Er verbindet sich mit Cloud-Anbietern und Ollama, führt Werkzeuge über MCP-Server aus und führt eine lokale Wissensbasis. Diese Rezension behandelt Einrichtung, lokale Funktionen, Lizenz und Datenschutzaussagen.",
+    intro: "5ire ist ein kostenloser Desktop-KI-Assistent und MCP-Client für macOS, Windows und Linux. Er verbindet sich mit Cloud-Anbietern und Ollama, führt Werkzeuge über MCP-Server aus und pflegt eine lokale Wissensbasis. Diese Rezension behandelt Einrichtung, lokale Funktionen, Lizenz und Datenschutzaussagen.",
     metaDescription: "5ire Review: kostenloser Desktop-MCP-Client für macOS, Windows und Linux mit lokaler bge-m3-Wissensbasis für Dokumente, Cloud-Anbietern und Ollama.",
     twitterDescription: "5ire Review: kostenloser Desktop-MCP-Client mit lokaler Wissensbasis für Ihre Dokumente, mit Cloud-Anbietern oder Ollama.",
     audience: "Menschen, die einen kostenlosen Desktop-Chat-Client mit MCP-Werkzeugen und Suche in eigenen Dokumenten wollen und vor der Installation Lizenz und Datenschutzbedingungen lesen möchten.",

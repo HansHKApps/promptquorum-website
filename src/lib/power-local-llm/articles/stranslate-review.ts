@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Based on the project website, documentation and source code, read on 25 December 2026. Translation and OCR quality were not tested."
+            text: "Based on the project website, documentation and source code, read on 25 December 2026. PromptQuorum has not hands-on tested STranslate, so translation and OCR quality are not assessed."
           }
         ]
       },
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Grundlage sind Website, Dokumentation und Quellcode, gelesen am 25. Dezember 2026. Die Qualität von Übersetzung und OCR wurde nicht getestet."
+            text: "Grundlage sind Website, Dokumentation und Quellcode, gelesen am 25. Dezember 2026. PromptQuorum hat STranslate nicht selbst getestet; die Qualität von Übersetzung und OCR ist daher nicht bewertet."
           }
         ]
       },
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "**MTranServer-Plugin:** zeigt auf `localhost:8989`; der Server ist ein separates Programm, das Sie betreiben.",
-          "**Ollama-Plugin:** zeigt auf `localhost:11434`; wähle ein Modell ohne den Zusatz `:cloud`.",
+          "**Ollama-Plugin:** zeigt auf `localhost:11434`; wählen Sie ein Modell ohne den Zusatz `:cloud`.",
           "**OpenAI-kompatibles Plugin:** zeigt auf OpenAI, bis Sie die Adresse ändern."
         ]
       },
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Fondé sur le site, la documentation et le code source, lus le 25 décembre 2026. La qualité de traduction et d'OCR n'a pas été testée."
+            text: "Fondé sur le site, la documentation et le code source, lus le 25 décembre 2026. PromptQuorum n'a pas testé STranslate : la qualité de traduction et d'OCR n'est pas évaluée."
           }
         ]
       },
@@ -1311,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Basado en el sitio, la documentación y el código fuente, leídos el 25 de diciembre de 2026. No se probó la calidad de traducción ni de OCR."
+            text: "Basado en el sitio, la documentación y el código fuente, leídos el 25 de diciembre de 2026. PromptQuorum no ha probado STranslate, así que no evalúa la calidad de traducción ni de OCR."
           }
         ]
       },
@@ -1697,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Com base no site, na documentação e no código-fonte, lidos em 25 de dezembro de 2026. A qualidade de tradução e OCR não foi testada."
+            text: "Com base no site, na documentação e no código-fonte, lidos em 25 de dezembro de 2026. A PromptQuorum não testou o STranslate, portanto a qualidade de tradução e OCR não foi avaliada."
           }
         ]
       },
@@ -2083,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "公式サイト、ドキュメント、ソースコードを2026年12月25日に確認した内容です。翻訳やOCRの精度は試していません。"
+            text: "公式サイト、ドキュメント、ソースコードを2026年12月25日に確認した内容です。PromptQuorumはSTranslateを実機で試していないため、翻訳やOCRの精度は評価していません。"
           }
         ]
       },
@@ -2470,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "依据官网、文档和源代码，阅读日期2026年12月25日。翻译与OCR质量未经测试。"
+            text: "依据官网、文档和源代码，阅读日期2026年12月25日。PromptQuorum 未实际测试 STranslate，因此不评价翻译与 OCR 质量。"
           }
         ]
       },
@@ -2856,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "يستند هذا إلى الموقع والتوثيق والشيفرة، وقُرئت في 25 ديسمبر 2026. لم تُختبر جودة الترجمة أو التعرف الضوئي."
+            text: "يستند هذا إلى الموقع والتوثيق والشيفرة، وقُرئت في 25 ديسمبر 2026. لم تختبر PromptQuorum أداة STranslate عملياً، لذا لا تقيّم جودة الترجمة أو التعرف الضوئي."
           }
         ]
       },
@@ -3242,7 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "웹사이트, 문서, 소스 코드를 2026년 12월 25일에 확인했습니다. 번역과 OCR 품질은 테스트하지 않았습니다."
+            text: "웹사이트, 문서, 소스 코드를 2026년 12월 25일에 확인했습니다. PromptQuorum은 STranslate를 직접 테스트하지 않았으므로 번역과 OCR 품질은 평가하지 않았습니다."
           }
         ]
       },

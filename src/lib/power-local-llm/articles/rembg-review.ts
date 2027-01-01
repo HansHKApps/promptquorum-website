@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "before-you-install",
         title: "Vor der Installation",
         items: [
-          "**Lizenz:** Prüfen Sie das Modell, nicht nur das Werkzeug. Das Modell BEN3 bringt durch die DINOv3-Lizenz weitere Nutzungsverbote mit.",
+          "**Lizenz:** Prüfen Sie das Modell, nicht nur das Werkzeug. Das Modell BEN3 bringt durch die DINOv3-Lizenz weitere Nutzungsbeschränkungen mit.",
           "**Voraussetzungen:** Python und Terminal oder Docker; die Windows-Installer sind Kommandozeilenversionen.",
           "**Daten:** Die Backends withoutbg und atlascloud senden Ihre Bilder an diese Firmen.",
           "**Alternative:** Für eine grafische App siehe den Vergleich unten."
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Hauptunterschied: "Desktop- und Android-App zum Freistellen"
           },
           {
-            App: "[chaiNNer](/power-local-llm/chainner-review)",
+            App: "[chaiNNer](/de/power-local-llm/chainner-review)",
             Plattformen: "Windows, macOS, Linux",
             "Preis / Lizenz": "Kostenlos / GPL-3.0",
             Hauptunterschied: "Knotenbasierter Desktop-Editor mit Knoten zur Hintergrundentfernung, für Bild-Pipelines"
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Application de détourage pour bureau et Android"
           },
           {
-            Application: "[chaiNNer](/power-local-llm/chainner-review)",
+            Application: "[chaiNNer](/fr/power-local-llm/chainner-review)",
             Plateformes: "Windows, macOS, Linux",
             "Prix / licence": "Gratuit / GPL-3.0",
             "Différence principale": "Éditeur de bureau à nœuds avec un nœud de suppression d’arrière-plan, pour bâtir des chaînes de traitement"
@@ -1732,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "App de escritorio y Android para quitar fondos"
           },
           {
-            App: "[chaiNNer](/power-local-llm/chainner-review)",
+            App: "[chaiNNer](/es/power-local-llm/chainner-review)",
             Plataformas: "Windows, macOS, Linux",
             "Precio / licencia": "Gratis / GPL-3.0",
             "Diferencia principal": "Editor de escritorio por nodos con un nodo para quitar fondos, útil para crear flujos de imagen"
@@ -2159,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "App de desktop e Android para remover fundo"
           },
           {
-            App: "[chaiNNer](/power-local-llm/chainner-review)",
+            App: "[chaiNNer](/pt/power-local-llm/chainner-review)",
             Plataformas: "Windows, macOS, Linux",
             "Preço / licença": "Grátis / GPL-3.0",
             "Principal diferença": "Editor desktop baseado em nós com um nó de remoção de fundo, útil para montar fluxos de imagem"
@@ -2586,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "デスクトップとAndroidの背景除去アプリ"
           },
           {
-            "アプリ": "[chaiNNer](/power-local-llm/chainner-review)",
+            "アプリ": "[chaiNNer](/ja/power-local-llm/chainner-review)",
             "対応環境": "Windows, macOS, Linux",
             "価格／ライセンス": "無料／GPL-3.0",
             "主な違い": "背景除去ノードを備えたノード式デスクトップエディタで、画像処理の流れを組めます"
@@ -3013,7 +3013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "桌面与安卓抠图应用"
           },
           {
-            "应用": "[chaiNNer](/power-local-llm/chainner-review)",
+            "应用": "[chaiNNer](/zh/power-local-llm/chainner-review)",
             "平台": "Windows, macOS, Linux",
             "价格／许可": "免费／GPL-3.0",
             "主要区别": "带去背景节点的节点式桌面编辑器，适合搭建图像处理流程"
@@ -3440,7 +3440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "تطبيق لإزالة الخلفية على المكتب وAndroid"
           },
           {
-            "التطبيق": "[chaiNNer](/power-local-llm/chainner-review)",
+            "التطبيق": "[chaiNNer](/ar/power-local-llm/chainner-review)",
             "المنصات": "Windows, macOS, Linux",
             "السعر / الترخيص": "مجاني / GPL-3.0",
             "الفرق الرئيسي": "محرر مكتبي قائم على العُقد فيه عقدة لإزالة الخلفية، لبناء خطوط معالجة الصور"
@@ -3867,7 +3867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "데스크톱과 Android용 배경 제거 앱"
           },
           {
-            "앱": "[chaiNNer](/power-local-llm/chainner-review)",
+            "앱": "[chaiNNer](/ko/power-local-llm/chainner-review)",
             "플랫폼": "Windows, macOS, Linux",
             "가격 / 라이선스": "무료 / GPL-3.0",
             "주요 차이": "배경 제거 노드가 있는 노드 기반 데스크톱 편집기로, 이미지 처리 흐름을 만들 때 유용합니다"

@@ -448,8 +448,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Overview & Reference",
     heroImage: "/images/wake-review-hero-de.webp",
     title: "Wake-Rezension: neue Sitzungen kennen den letzten Stand",
-    seoTitle: "Wake-Rezension: Claude-Code- und Codex-Sitzungen weiter",
-    intro: "Wake ist eine kostenlose Open-Source-Desktop-App, die die Sitzungsverläufe Ihrer Coding-Agenten auf Ihrem Rechner in einer durchsuchbaren Liste bündelt. Sie enthält kein eigenes KI-Modell. Dieser Test behandelt Installation, MCP-Server und Kommandozeile, die Datenschutzangaben des Entwicklers und Vergleichsoptionen.",
+    seoTitle: "Wake-Rezension: Claude Code und Codex fortsetzen",
+    intro: "Wake ist eine kostenlose Open-Source-Desktop-App, die die Sitzungsverläufe Ihrer Coding-Agenten auf Ihrem Rechner in einer durchsuchbaren Liste bündelt. Sie enthält kein eigenes KI-Modell. Diese Rezension behandelt Installation, MCP-Server und Kommandozeile, die Datenschutzangaben des Entwicklers und Vergleichsoptionen.",
     metaDescription: "Mit Wake starten neue Claude-Code- und Codex-Sitzungen mit dem Stand Ihrer Agenten; alle Sitzungen lokal durchsuchbar. Kostenlos, MIT-Lizenz.",
     twitterDescription: "Wake-Rezension: kostenlose Open-Source-App, die Agenten-Sitzungen durchsucht und neuen Claude-Code- oder Codex-Sitzungen den Projektverlauf gibt.",
     audience: "Entwickler, die mehrere Coding-Agenten nutzen und alte Sitzungen durchsuchen, im Terminal fortsetzen oder von einem Agenten per MCP lesen lassen wollen.",
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fazit",
         content: [
           "Wake passt zu Entwicklern, die mit mehreren Coding-Agenten arbeiten und einen lokalen Ort zum Durchsuchen und Fortsetzen ihrer Sitzungen wollen.",
-          "Bedenke: Es ist überwiegend das Projekt einer Person, es enthält kein KI-Modell, die Linux- und Windows-Builds sind experimentell und der macOS-Build ist ad hoc signiert."
+          "Bedenken Sie: Es ist überwiegend das Projekt einer Person, es enthält kein KI-Modell, die Linux- und Windows-Builds sind experimentell und der macOS-Build ist ad hoc signiert."
         ]
       },
       sources: {
