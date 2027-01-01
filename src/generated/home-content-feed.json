@@ -13043,7 +13043,7 @@
   {
     "lang": "en",
     "title": "Best Budget GPU for Local LLMs 2026: RTX 3060 12GB & Alternatives",
-    "excerpt": "Best budget GPU for local LLMs 2026: our used pick is the RTX 3060 12GB, sold for $310–350 in the US. New pick: RTX 5060 Ti 16GB. Prices with sources.",
+    "excerpt": "Best budget GPU for local LLMs: a used RTX 3060 12GB, about $357, runs Qwen3 14B at 31–35 tok/s. New pick: RTX 5060 Ti 16GB, from about $770.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/local-llms/best-budget-gpus-local-llm",
@@ -13052,7 +13052,7 @@
   {
     "lang": "de",
     "title": "Beste Budget-GPU für lokale LLMs 2026: RTX 3060 12GB & Alternativen",
-    "excerpt": "Beste Budget-GPU für lokale LLMs 2026: gebraucht wählen wir die RTX 3060 12GB, in den USA für 310–350 $ verkauft. Neu: RTX 5060 Ti 16GB. Mit Quellen.",
+    "excerpt": "Beste Budget-GPU für lokale LLMs: RTX 3060 12GB gebraucht, rund 357 $, schafft Qwen3 14B mit 31–35 Tok/s. Neu: RTX 5060 Ti 16GB ab etwa 770 $.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/de/local-llms/best-budget-gpus-local-llm",
@@ -13061,7 +13061,7 @@
   {
     "lang": "fr",
     "title": "Meilleur GPU économique pour LLM locaux 2026 : RTX 3060 12GB et alternatives",
-    "excerpt": "Meilleur GPU économique pour LLM locaux 2026 : en occasion, la RTX 3060 12 Go, vendue 310–350 $ aux États-Unis. En neuf : RTX 5060 Ti 16 Go. Sources.",
+    "excerpt": "Meilleur GPU économique pour LLM locaux : RTX 3060 12 Go d’occasion, environ 357 $, Qwen3 14B à 31–35 tok/s. En neuf : RTX 5060 Ti 16 Go dès environ 770 $.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/fr/local-llms/best-budget-gpus-local-llm",
@@ -13070,7 +13070,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLM向けおすすめバジェットGPU",
-    "excerpt": "ローカルLLM向けバジェットGPU 2026：中古はRTX 3060 12GBを選定（米国成約$310〜350）。新品はRTX 5060 Ti 16GB。価格は出典付き。",
+    "excerpt": "ローカルLLM向け最適バジェットGPUは中古RTX 3060 12GB（約$357）。Qwen3 14Bが31〜35 tok/s。新品はRTX 5060 Ti 16GB。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/ja/local-llms/best-budget-gpus-local-llm",
@@ -13079,7 +13079,7 @@
   {
     "lang": "zh",
     "title": "本地LLM的最佳预算GPU",
-    "excerpt": "2026本地LLM预算显卡：二手首选RTX 3060 12GB（美国成交$310–350），全新首选RTX 5060 Ti 16GB。所有价格均注明来源和依据。",
+    "excerpt": "本地LLM最佳预算显卡：二手RTX 3060 12GB约$357，Qwen3 14B达31–35 tok/s。新卡选RTX 5060 Ti 16GB。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/zh/local-llms/best-budget-gpus-local-llm",
@@ -13088,7 +13088,7 @@
   {
     "lang": "es",
     "title": "Mejor GPU económica para LLMs locales 2026: RTX 3060 12GB",
-    "excerpt": "Mejor GPU económica para LLMs locales 2026: usada elegimos la RTX 3060 12GB, vendida a $310–350 en EE. UU. Nueva: RTX 5060 Ti 16GB. Con fuentes.",
+    "excerpt": "Mejor GPU económica para LLMs locales: RTX 3060 12GB usada, unos $357, ejecuta Qwen3 14B a 31–35 tok/s. Nueva: RTX 5060 Ti 16GB desde unos $770.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/es/local-llms/best-budget-gpus-local-llm",
@@ -13097,7 +13097,7 @@
   {
     "lang": "pt",
     "title": "Melhor GPU econômica para LLMs locais 2026: RTX 3060 12 GB",
-    "excerpt": "Melhor GPU econômica para LLMs locais 2026: usada, escolhemos a RTX 3060 12GB, vendida por US$ 310–350 nos EUA. Nova: RTX 5060 Ti 16GB. Com fontes.",
+    "excerpt": "Melhor GPU econômica para LLMs locais: RTX 3060 12GB usada, cerca de US$ 357, roda o Qwen3 14B a 31–35 tok/s. Nova: RTX 5060 Ti 16GB a partir de US$ 770.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/pt/local-llms/best-budget-gpus-local-llm",
@@ -13106,7 +13106,7 @@
   {
     "lang": "ar",
     "title": "أفضل ⁨GPU⁩ اقتصادية لنماذج ⁨LLM⁩ المحلية ⁨2026⁩: ⁨RTX 3060 12GB⁩",
-    "excerpt": "أفضل GPU اقتصادية للنماذج المحلية 2026: للمستعملة نختار RTX 3060 12GB، بيعت بين $310–350 في الولايات المتحدة. وللجديدة RTX 5060 Ti 16GB. مع المصادر.",
+    "excerpt": "أفضل GPU اقتصادية للنماذج المحلية: RTX 3060 12GB مستعملة بنحو $357، تشغّل Qwen3 14B بسرعة 31–35 tok/s. الجديدة: RTX 5060 Ti 16GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/ar/local-llms/best-budget-gpus-local-llm",
@@ -13115,7 +13115,7 @@
   {
     "lang": "ko",
     "title": "2026 로컬 LLM 예산형 GPU 추천: RTX 3060 12GB",
-    "excerpt": "2026 로컬 LLM 보급형 GPU: 중고는 RTX 3060 12GB(미국 체결 $310–350), 신품은 RTX 5060 Ti 16GB를 선택합니다. 가격마다 출처와 근거를 명시합니다.",
+    "excerpt": "로컬 LLM 가성비 GPU는 중고 RTX 3060 12GB(약 $357). Qwen3 14B 31–35 tok/s. 새 제품은 RTX 5060 Ti 16GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/ko/local-llms/best-budget-gpus-local-llm",
@@ -17336,7 +17336,7 @@
   {
     "lang": "en",
     "title": "Best GPU for LLM Inference Under $500 (2026)",
-    "excerpt": "Our under-$500 GPU pick for local LLMs: a used RTX 3060 12GB, sold for $310–350 in the US. Intel Arc B580 prices conflict, so check live listings.",
+    "excerpt": "The best GPU for LLM inference under $500 is a used RTX 3060 12GB at about $357: 12 GB VRAM, CUDA and 31–35 tok/s on Qwen3 14B. New from about $390.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17345,7 +17345,7 @@
   {
     "lang": "de",
     "title": "Beste GPU für LLM-Inferenz unter 500 $ (2026)",
-    "excerpt": "Unsere GPU-Wahl unter 500 $ für lokale LLMs: eine gebrauchte RTX 3060 12GB, in den USA für 310–350 $ verkauft. Zum Arc B580 widersprechen sich die Preise.",
+    "excerpt": "Die beste GPU unter 500 $ für LLM-Inferenz ist eine gebrauchte RTX 3060 12GB für rund 357 $: 12 GB VRAM, CUDA, Qwen3 14B mit 31–35 Tok/s. Neu ab 390 $.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/de/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17354,7 +17354,7 @@
   {
     "lang": "fr",
     "title": "Meilleure GPU pour l'inférence LLM à moins de 500 $ (2026)",
-    "excerpt": "Notre GPU sous 500 $ pour les LLM locaux : une RTX 3060 12 Go d’occasion, vendue 310–350 $ aux États-Unis. Les prix de l’Arc B580 se contredisent.",
+    "excerpt": "La meilleure GPU pour l’inférence LLM sous 500 $ est une RTX 3060 12 Go d’occasion à environ 357 $ : 12 Go de VRAM, CUDA et 31–35 tok/s avec Qwen3 14B.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/fr/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17363,7 +17363,7 @@
   {
     "lang": "ja",
     "title": "500ドル以下のLLM推論向けGPUおすすめランキング（2026年）",
-    "excerpt": "$500以下のローカルLLM向けに当サイトが選ぶのは中古RTX 3060 12GB。米国の成約価格は$310〜350。Arc B580の価格は情報源で食い違うため要確認。",
+    "excerpt": "$500以下のLLM推論向けで最もおすすめのGPUは約$357の中古RTX 3060 12GB。VRAM 12GBとCUDAを備え、Qwen3 14Bは31〜35 tok/s。新品は約$390から。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/ja/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17372,7 +17372,7 @@
   {
     "lang": "zh",
     "title": "2026年500美元以下LLM推理最佳GPU排行",
-    "excerpt": "$500以下本地LLM显卡，本站首选二手RTX 3060 12GB：美国成交价$310–350。Intel Arc B580的价格各来源不一致，购买前请查看实时挂牌信息。",
+    "excerpt": "$500以下LLM推理最值得买的显卡是约$357的二手RTX 3060 12GB：12GB显存、CUDA，Qwen3 14B可达31–35 tok/s。新卡约$390起。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/zh/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17381,7 +17381,7 @@
   {
     "lang": "es",
     "title": "Mejor GPU para inferencia LLM por menos de $500 (2026)",
-    "excerpt": "Nuestra GPU por menos de $500 para LLM locales: una RTX 3060 12GB usada, vendida a $310–350 en EE. UU. Los precios de la Arc B580 no coinciden.",
+    "excerpt": "La mejor GPU para inferencia LLM por menos de $500 es una RTX 3060 12GB usada por unos $357: 12 GB de VRAM, CUDA y 31–35 tok/s en Qwen3 14B.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/es/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17390,7 +17390,7 @@
   {
     "lang": "pt",
     "title": "Melhor GPU para inferência de LLM por menos de US$ 500 (2026)",
-    "excerpt": "Nossa GPU até US$ 500 para LLMs locais: uma RTX 3060 12GB usada, vendida por US$ 310–350 nos EUA. Os preços da Arc B580 não batem; confira os anúncios.",
+    "excerpt": "A melhor GPU para inferência de LLM até US$ 500 é uma RTX 3060 12GB usada por cerca de US$ 357: 12 GB de VRAM, CUDA e 31–35 tok/s no Qwen3 14B.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/pt/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17399,7 +17399,7 @@
   {
     "lang": "ar",
     "title": "أفضل ⁨GPU⁩ للاستدلال على نماذج ⁨LLM⁩ بأقل من $⁨500⁩ (⁨2026⁩)",
-    "excerpt": "اختيارنا بأقل من $500 للنماذج المحلية: RTX 3060 12GB مستعملة، بيعت بين $310–350 في الولايات المتحدة. أسعار Arc B580 متضاربة، فتحقق من العروض.",
+    "excerpt": "أفضل GPU للاستدلال على نماذج LLM بأقل من $500 هي RTX 3060 12GB مستعملة بنحو $357: ‏12 GB من VRAM وCUDA و31–35 tok/s مع Qwen3 14B. الجديدة من $390.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/ar/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17408,7 +17408,7 @@
   {
     "lang": "ko",
     "title": "500달러 이하 LLM 추론용 최고 GPU 순위 (2026년)",
-    "excerpt": "$500 이하 로컬 LLM용으로 저희는 중고 RTX 3060 12GB를 선택합니다. 미국 체결가 $310–350. Arc B580 가격은 출처마다 달라 매물 확인이 필요합니다.",
+    "excerpt": "$500 이하 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. 12GB VRAM, CUDA, Qwen3 14B 31–35 tok/s. 새 제품은 약 $390부터.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/ko/local-llms/best-gpu-for-llm-inference-under-500",
@@ -140374,8 +140374,8 @@
   },
   {
     "lang": "en",
-    "title": "RTX 3060 12GB for Local LLMs: Is It Still Under $300? (2026)",
-    "excerpt": "A used RTX 3060 12GB sold for $310–350 in the US, above $300. Under that line we dated a new 10GB Arc B570. See price sources and which models fit.",
+    "title": "Best GPU Under $300 for Local LLMs: RTX 2060 12GB vs 3060 (2027)",
+    "excerpt": "Best GPU under $300 for local LLMs: a used RTX 2060 12GB, about $291. Step up to an RTX 3060 12GB, about $357, for 31–35 tok/s on Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/prompt-bites/best-gpu-under-300-local-llm",
@@ -140383,8 +140383,8 @@
   },
   {
     "lang": "de",
-    "title": "RTX 3060 12GB für lokale LLMs: noch unter 300 $? (2026)",
-    "excerpt": "Gebraucht wurde die RTX 3060 12GB in den USA für 310–350 $ verkauft. Unter 300 $ fanden wir datiert die neue Arc B570 10GB. Mit Preisquellen.",
+    "title": "Beste GPU unter 300 $ für lokale LLMs: RTX 2060 12GB oder 3060 (2027)",
+    "excerpt": "Beste GPU unter 300 $ für lokale LLMs: gebrauchte RTX 2060 12GB, rund 291 $. Eine Stufe höher: RTX 3060 12GB, rund 357 $, 31–35 tok/s mit Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/de/prompt-bites/best-gpu-under-300-local-llm",
@@ -140392,8 +140392,8 @@
   },
   {
     "lang": "fr",
-    "title": "RTX 3060 12 Go pour LLM locaux : encore sous 300 $ ? (2026)",
-    "excerpt": "D’occasion, la RTX 3060 12 Go s’est vendue 310–350 $ aux États-Unis. Sous 300 $, nous datons l’Arc B570 10 Go neuve. Prix sourcés et modèles compatibles.",
+    "title": "Meilleur GPU sous 300 $ pour LLM locaux : RTX 2060 12 Go ou 3060 (2027)",
+    "excerpt": "Meilleur GPU sous 300 $ pour LLM locaux : RTX 2060 12 Go d’occasion, environ 291 $. Au-dessus : RTX 3060 12 Go, environ 357 $, 31–35 tok/s en Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/fr/prompt-bites/best-gpu-under-300-local-llm",
@@ -140401,8 +140401,8 @@
   },
   {
     "lang": "ja",
-    "title": "RTX 3060 12GBでローカルLLM：今も300ドル以下で買えるのか（2026年版）",
-    "excerpt": "中古RTX 3060 12GBの米国成約価格は310〜350ドルで300ドル超。300ドル以下では新品Arc B570 10GBを日付付きで確認しました。価格の出典と動くモデルを紹介します。",
+    "title": "300ドル以下のローカルLLM向けGPUはRTX 2060 12GB、次の一枚はRTX 3060（2027年版）",
+    "excerpt": "300ドル以下でローカルLLMを動かすなら中古RTX 2060 12GB（約291ドル）。ワンランク上は約357ドルの中古RTX 3060 12GBで、Qwen3 14Bが31〜35 tok/s。価格の出典と日付も掲載。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/ja/prompt-bites/best-gpu-under-300-local-llm",
@@ -140410,8 +140410,8 @@
   },
   {
     "lang": "zh",
-    "title": "RTX 3060 12GB跑本地LLM：还能在300美元以内买到吗？（2026年）",
-    "excerpt": "二手RTX 3060 12GB在美国的成交价为310–350美元，已超过300美元。300美元以内，我们查到有日期记录的是全新Arc B570 10GB。附价格来源与可运行的模型规模。",
+    "title": "300美元内本地LLM显卡首选RTX 2060 12GB，进阶选RTX 3060（2027年）",
+    "excerpt": "300美元以内跑本地LLM，首选二手RTX 2060 12GB，均价约291美元，配12GB显存和CUDA。进阶可选约357美元的二手RTX 3060 12GB，Qwen3 14B达31–35 tok/s。附价格来源。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/zh/prompt-bites/best-gpu-under-300-local-llm",
@@ -140419,8 +140419,8 @@
   },
   {
     "lang": "es",
-    "title": "RTX 3060 12GB para LLM locales: ¿sigue bajo $300? (2026)",
-    "excerpt": "La RTX 3060 12GB usada se vendió a $310–350 en EE. UU. Por debajo de $300 fechamos la Arc B570 10GB nueva. Consulta fuentes de precio y modelos.",
+    "title": "Mejor GPU bajo $300 para LLM locales: RTX 2060 12GB o 3060 (2027)",
+    "excerpt": "Mejor GPU bajo $300 para LLM locales: una RTX 2060 12GB usada, unos $291. Un paso más: RTX 3060 12GB, unos $357, con 31–35 tok/s en Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/es/prompt-bites/best-gpu-under-300-local-llm",
@@ -140428,8 +140428,8 @@
   },
   {
     "lang": "pt",
-    "title": "RTX 3060 12GB para LLMs locais: ainda abaixo de US$ 300? (2026)",
-    "excerpt": "A RTX 3060 12GB usada foi vendida por US$ 310–350 nos EUA. Abaixo de US$ 300, datamos a Arc B570 10GB nova. Veja fontes de preço e quais modelos cabem.",
+    "title": "Melhor GPU até US$ 300 para LLMs locais: RTX 2060 12GB ou 3060 (2027)",
+    "excerpt": "Melhor GPU até US$ 300 para LLMs locais: uma RTX 2060 12GB usada, cerca de US$ 291. Um degrau acima: RTX 3060 12GB, US$ 357, 31–35 tok/s no Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/pt/prompt-bites/best-gpu-under-300-local-llm",
@@ -140437,8 +140437,8 @@
   },
   {
     "lang": "ar",
-    "title": "RTX 3060 12GB للنماذج المحلية: هل ما زالت تحت 300 دولار؟ (2026)",
-    "excerpt": "بيعت RTX 3060 12GB المستعملة بين 310 و350 دولارًا في أمريكا. وتحت 300 دولار وثّقنا بطاقة Arc B570 10GB الجديدة. اطلع على مصادر الأسعار والنماذج المناسبة.",
+    "title": "أفضل بطاقة رسوميات تحت 300 دولار للنماذج المحلية: RTX 2060 12GB أم 3060 (2027)",
+    "excerpt": "أفضل بطاقة رسوميات تحت 300 دولار للنماذج المحلية: RTX 2060 12GB المستعملة بنحو 291 دولارًا. والدرجة الأعلى: RTX 3060 12GB بنحو 357 دولارًا.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/ar/prompt-bites/best-gpu-under-300-local-llm",
@@ -140446,8 +140446,8 @@
   },
   {
     "lang": "ko",
-    "title": "RTX 3060 12GB 로컬 LLM: 아직 300달러 이하입니까? (2026년)",
-    "excerpt": "중고 RTX 3060 12GB의 미국 실거래가는 310~350달러로 300달러를 넘습니다. 300달러 이하에서는 신품 Arc B570 10GB를 날짜와 함께 확인했습니다. 가격 출처와 실행 가능한 모델을 정리합니다.",
+    "title": "300달러 이하 로컬 LLM GPU 추천: RTX 2060 12GB, 한 단계 위는 RTX 3060 (2027년)",
+    "excerpt": "300달러 이하 로컬 LLM GPU는 중고 RTX 2060 12GB(약 291달러)를 추천합니다. 한 단계 위는 약 357달러 RTX 3060 12GB, Qwen3 14B 31~35 tok/s.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/ko/prompt-bites/best-gpu-under-300-local-llm",
@@ -143371,8 +143371,8 @@
   },
   {
     "lang": "en",
-    "title": "Best Intel Arc GPU for Local LLMs?",
-    "excerpt": "Our Intel Arc pick for local LLMs is the B580 12GB, but we found no current price under $300. See Arc B570 and A770 prices and the software setup.",
+    "title": "Best Intel Arc GPU for Local LLMs: Arc B580 12GB",
+    "excerpt": "The best Intel Arc GPU for local LLMs is the B580 12GB: from $379.99 new on 1 January 2027, about 70 tok/s on a 7B model. B570 and A770 compared.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143380,8 +143380,8 @@
   },
   {
     "lang": "de",
-    "title": "Die beste Intel-Arc-GPU für lokale LLMs?",
-    "excerpt": "Unsere Intel-Arc-Wahl für lokale LLMs ist die B580 12GB, doch aktuell fanden wir keinen Preis unter 300 $. Arc-B570- und A770-Preise plus Software.",
+    "title": "Die beste Intel-Arc-GPU für lokale LLMs: Arc B580 12GB",
+    "excerpt": "Beste Intel-Arc-GPU für lokale LLMs: die B580 12GB, am 1. Januar 2027 neu ab 379,99 $, etwa 70 Token/s mit einem 7B-Modell. B570 und A770 im Vergleich.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/de/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143389,8 +143389,8 @@
   },
   {
     "lang": "fr",
-    "title": "Meilleur GPU Intel Arc pour les LLM locaux ?",
-    "excerpt": "Notre choix Intel Arc pour les LLM locaux est la B580 12 Go, mais aucun prix actuel sous 300 $. Prix des Arc B570 et A770, et configuration logicielle.",
+    "title": "Meilleur GPU Intel Arc pour les LLM locaux : Arc B580 12 Go",
+    "excerpt": "Le meilleur GPU Intel Arc pour les LLM locaux est la B580 12 Go : dès 379,99 $ neuve au 1er janvier 2027, environ 70 tokens/s sur un modèle 7B.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/fr/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143398,8 +143398,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルLLMに最適なIntel Arc GPUは?",
-    "excerpt": "ローカルLLM向けのIntel Arcは当サイトではB580 12GBを選びますが、現在300ドル未満の価格は未確認です。B570・A770の価格とOllama、llama.cppの設定を解説します。",
+    "title": "ローカルLLMに最適なIntel Arc GPUはArc B580 12GB",
+    "excerpt": "ローカルLLMに最適なIntel Arc GPUはB580 12GB。2027年1月1日時点で新品379.99ドルから、7Bモデルで約70 tok/s。B570・A770と比較します。",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/ja/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143407,8 +143407,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地 LLM 的最佳 Intel Arc GPU 是什么？",
-    "excerpt": "跑本地LLM的Intel Arc我们选B580 12GB，但当前没查到低于300美元的价格。附Arc B570、A770价格，以及Ollama和llama.cpp的软件配置要点。",
+    "title": "本地 LLM 的最佳 Intel Arc GPU：Arc B580 12GB",
+    "excerpt": "本地LLM最佳Intel Arc显卡是B580 12GB：2027年1月1日全新起价379.99美元，7B模型约70 tok/s。附与B570、A770的价格和速度对比。",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/zh/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143416,8 +143416,8 @@
   },
   {
     "lang": "es",
-    "title": "¿Cuál es la Mejor GPU Intel Arc para LLMs Locales?",
-    "excerpt": "Nuestra Intel Arc para LLM locales es la B580 12GB, pero no hallamos precio actual bajo $300. Precios de la Arc B570 y A770, y configuración del software.",
+    "title": "La mejor GPU Intel Arc para LLMs locales: Arc B580 12GB",
+    "excerpt": "La mejor GPU Intel Arc para LLM locales es la B580 12GB: desde $379.99 nueva el 1 de enero de 2027 y unos 70 tok/s con un modelo 7B. Frente a B570 y A770.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/es/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143425,8 +143425,8 @@
   },
   {
     "lang": "pt",
-    "title": "Qual a Melhor GPU Intel Arc para LLMs Locais?",
-    "excerpt": "Nossa Intel Arc para LLMs locais é a B580 12GB, mas não achamos preço atual abaixo de US$ 300. Preços da Arc B570 e A770 e a configuração do software.",
+    "title": "Melhor GPU Intel Arc para LLMs locais: Arc B580 12GB",
+    "excerpt": "A melhor GPU Intel Arc para LLMs locais é a B580 12GB: nova a partir de US$ 379,99 em 1º de janeiro de 2027 e cerca de 70 tok/s num modelo 7B.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/pt/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143434,8 +143434,8 @@
   },
   {
     "lang": "ar",
-    "title": "أفضل بطاقة Intel Arc لتشغيل LLM محليًا؟",
-    "excerpt": "اختيارنا من Intel Arc للنماذج المحلية هو B580 12GB، لكن لم نجد له سعرًا حاليًا تحت 300 دولار. أسعار B570 وA770 وإعداد البرمجيات.",
+    "title": "أفضل بطاقة Intel Arc لتشغيل LLM محليًا: Arc B580 12GB",
+    "excerpt": "أفضل بطاقة Intel Arc للنماذج المحلية هي B580 12GB: جديدة من 379.99 دولارًا في 1 يناير 2027 ونحو 70 توكن/ث مع نموذج 7B. مقارنة مع B570 وA770.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/ar/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -143443,8 +143443,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 LLM에 최적의 Intel Arc GPU는?",
-    "excerpt": "로컬 LLM용 Intel Arc는 B580 12GB를 고르지만, 현재 300달러 미만 가격은 확인하지 못했습니다. Arc B570·A770 가격과 소프트웨어 설정을 정리합니다.",
+    "title": "로컬 LLM에 최적의 Intel Arc GPU는 Arc B580 12GB",
+    "excerpt": "로컬 LLM에 최적의 Intel Arc GPU는 B580 12GB입니다. 2027년 1월 1일 기준 신품 379.99달러부터, 7B 모델에서 약 70 tok/s. B570·A770 비교.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/ko/prompt-bites/best-intel-arc-gpu-local-llm",
