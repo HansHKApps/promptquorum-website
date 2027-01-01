@@ -1504,6 +1504,9 @@ import { article as a_ia_locale_facile_studio_review } from './articles/ia-local
 import { article as a_oats_review } from './articles/oats-review'
 import { article as a_braina_review } from './articles/braina-review'
 import { article as a_penguinharness_review } from './articles/penguinharness-review'
+import { article as a_agent_safehouse_review } from './articles/agent-safehouse-review'
+import { article as a_siliconscope_review } from './articles/siliconscope-review'
+import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3045,6 +3048,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'oats-review': a_oats_review,
   'braina-review': a_braina_review,
   'penguinharness-review': a_penguinharness_review,
+  'agent-safehouse-review': a_agent_safehouse_review,
+  'siliconscope-review': a_siliconscope_review,
+  'x-anylabeling-review': a_x_anylabeling_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

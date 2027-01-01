@@ -1670,4 +1670,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'oats-review': 'oats-review',
   'braina-review': 'braina-review',
   'penguinharness-review': 'penguinharness-review',
+  'agent-safehouse-review': 'agent-safehouse-review',
+  'siliconscope-review': 'siliconscope-review',
+  'x-anylabeling-review': 'x-anylabeling-review',
 }

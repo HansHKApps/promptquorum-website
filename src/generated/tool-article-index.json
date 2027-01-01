@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 390,
+    "totalCount": 391,
     "capped": true
   },
   "vLLM": {
@@ -1128,7 +1128,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 84,
+    "totalCount": 83,
     "capped": true
   },
   "GPT4All": {
@@ -3918,7 +3918,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 60,
+    "totalCount": 61,
     "capped": true
   },
   "ShellGPT": {
@@ -6283,22 +6283,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "oats-review",
-        "title": "OATS Review: Meeting Notes With a One-Switch Local Mode",
-        "url": "/power-local-llm/oats-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
         "url": "/power-local-llm/refto-review",
@@ -6352,9 +6336,25 @@
         "url": "/power-local-llm/separatevocals-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voxtmini-review",
+        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+        "url": "/power-local-llm/voxtmini-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "waveprompt-review",
+        "title": "WavePrompt Review: Hum a Tune and Get a Song on Your PC",
+        "url": "/power-local-llm/waveprompt-review",
+        "dateModified": "2026-12-27",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 597,
+    "totalCount": 595,
     "capped": true
   },
   "Piper TTS": {
@@ -8438,7 +8438,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -9780,7 +9780,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Zed": {
@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 115,
+    "totalCount": 116,
     "capped": true
   },
   "MaxKB": {
@@ -13078,7 +13078,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 157,
+    "totalCount": 156,
     "capped": true
   },
   "FluidVoice": {
@@ -19527,14 +19527,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "oats-review",
-        "title": "OATS Review: Meeting Notes With a One-Switch Local Mode",
-        "url": "/power-local-llm/oats-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "ghosty-notes-review",
         "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
         "url": "/power-local-llm/ghosty-notes-review",
@@ -19564,9 +19556,17 @@
         "url": "/power-local-llm/audioscript-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "biscotti-review",
+        "title": "Biscotti Review: A Free Mac Recorder With a Noncompete License",
+        "url": "/power-local-llm/biscotti-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 20,
     "capped": true
   },
   "TranscriptionSuite": {
@@ -20137,25 +20137,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "oats-review",
-        "title": "OATS Review: Meeting Notes With a One-Switch Local Mode",
-        "url": "/power-local-llm/oats-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
       },
@@ -20174,9 +20158,25 @@
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 630,
+    "totalCount": 628,
     "capped": true
   },
   "Qdrant": {
@@ -32911,14 +32911,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "oats-review",
-        "title": "OATS Review: Meeting Notes With a One-Switch Local Mode",
-        "url": "/power-local-llm/oats-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -32948,9 +32940,17 @@
         "url": "/power-local-llm/local-ai-app-non-technical-users",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "hexabot-review",
+        "title": "Hexabot Review: The Free Plan Is One User, Ten Workflows",
+        "url": "/power-local-llm/hexabot-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 105,
+    "totalCount": 104,
     "capped": true
   },
   "Chatwoot": {
@@ -33517,6 +33517,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "x-anylabeling-review",
+        "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
+        "url": "/power-local-llm/x-anylabeling-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ilastik-review",
         "title": "ilastik Review: Free Image Segmentation From Brush Strokes",
         "url": "/power-local-llm/ilastik-review",
@@ -33532,7 +33540,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "FiftyOne": {
@@ -42441,6 +42449,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "x-anylabeling-review",
+        "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
+        "url": "/power-local-llm/x-anylabeling-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "esearch-review",
         "title": "eSearch Review: Free Screenshot Tool With Offline OCR",
         "url": "/power-local-llm/esearch-review",
@@ -42478,17 +42494,9 @@
         "url": "/power-local-llm/kotaemon-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-vision-models-llava-ollama-2026",
-        "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
-        "url": "/power-local-llm/local-vision-models-llava-ollama",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "PDFMathTranslate": {
@@ -46435,6 +46443,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -46462,14 +46478,6 @@
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "penguinharness-review",
-        "title": "PenguinHarness Review: A Desktop Agent App for Your Own Models",
-        "url": "/power-local-llm/penguinharness-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
       },
@@ -51141,17 +51149,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       },
@@ -51189,25 +51197,25 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "oats-review",
-        "title": "OATS Review: Meeting Notes With a One-Switch Local Mode",
-        "url": "/power-local-llm/oats-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "penguinharness-review",
-        "title": "PenguinHarness Review: A Desktop Agent App for Your Own Models",
-        "url": "/power-local-llm/penguinharness-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
         "url": "/power-local-llm/refto-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "siliconscope-review",
+        "title": "SiliconScope Review: See What Limits Your Local Model on a Mac",
+        "url": "/power-local-llm/siliconscope-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tabroost-review",
+        "title": "Tabroost Review: Claude Code Can Ask Your Browser for RAM",
+        "url": "/power-local-llm/tabroost-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }
@@ -55465,86 +55473,46 @@
     "totalCount": 1,
     "capped": false
   },
-  "OATS": {
+  "Agent Safehouse": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "oats-review",
-        "title": "OATS Review: Meeting Notes With a One-Switch Local Mode",
-        "url": "/power-local-llm/oats-review",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openoats-review",
-        "title": "OpenOats Review: Check the Usage Stats Setting First",
-        "url": "/power-local-llm/openoats-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 1,
     "capped": false
   },
-  "Braina": {
+  "SiliconScope": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
+        "slug": "siliconscope-review",
+        "title": "SiliconScope Review: See What Limits Your Local Model on a Mac",
+        "url": "/power-local-llm/siliconscope-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 1,
     "capped": false
   },
-  "PenguinHarness": {
+  "X-AnyLabeling": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "penguinharness-review",
-        "title": "PenguinHarness Review: A Desktop Agent App for Your Own Models",
-        "url": "/power-local-llm/penguinharness-review",
+        "slug": "x-anylabeling-review",
+        "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
+        "url": "/power-local-llm/x-anylabeling-review",
         "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   }
 }

@@ -1262,6 +1262,9 @@ import { app as app_ia_locale_facile_studio } from './apps/ia-locale-facile-stud
 import { app as app_oats } from './apps/oats'
 import { app as app_braina } from './apps/braina'
 import { app as app_penguinharness } from './apps/penguinharness'
+import { app as app_agent_safehouse } from './apps/agent-safehouse'
+import { app as app_siliconscope } from './apps/siliconscope'
+import { app as app_x_anylabeling } from './apps/x-anylabeling'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2512,6 +2515,9 @@ export const localAiApps: ToolRecord[] = [
   app_oats,
   app_braina,
   app_penguinharness,
+  app_agent_safehouse,
+  app_siliconscope,
+  app_x_anylabeling,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -1836,6 +1836,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'oats-review',
   'braina-review',
   'penguinharness-review',
+  'agent-safehouse-review',
+  'siliconscope-review',
+  'x-anylabeling-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
