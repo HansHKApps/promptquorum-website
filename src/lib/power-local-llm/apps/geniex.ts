@@ -41,6 +41,6 @@ export const app: ToolRecord = {
   compare: { openaiApi: true, cpuInference: true },
   verdict: 'Best for Snapdragon owners who want local models on the NPU through a command line, SDK or local server; limited to Qualcomm chips, a developer preview, an unsigned Windows installer and proprietary Qualcomm files in the NPU path.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/qualcomm/GenieX/commits/main',
 }

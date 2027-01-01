@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-en.webp",
-    "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
-    "seoTitle": "Activepieces Review: Self-Hosted AI Agents and Flows",
+    "title": "Activepieces Review: Self-Hosted Automation With MCP Tools",
+    "seoTitle": "Activepieces Review: Self-Hosted Automation With MCP Tools",
     "intro": "Activepieces is an open-source workflow automation platform with AI agents, a chat that builds flows and an MCP server. You can host it yourself with Docker Compose and connect a local model through an OpenAI-compatible endpoint. This review covers installation, the local model setup, what is AI and what is not, the data flow and alternatives.",
-    "metaDescription": "Activepieces is a self-hostable workflow automation platform with an MIT core, AI agents and an MCP server. Local model setup, data flow, plans and limits.",
-    "twitterDescription": "Activepieces review: self-hosted workflow automation with AI agents and MCP; local models via OpenAI-compatible endpoints. Sources checked, not hands-on tested.",
+    "metaDescription": "Activepieces review: self-host an MIT-core automation platform whose integrations also work as MCP servers. Setup, local models, plans.",
+    "twitterDescription": "Activepieces review: self-hosted automation with AI agents, integrations usable as MCP tools, and how to connect a local model.",
     "audience": "Teams and self-hosters who want to automate work between apps, can run Docker and need to know which parts use AI and what stays local.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces is a self-hostable workflow automation platform, described by its README as an open-source replacement for Zapier, that adds AI agents, a chat that builds flows and an MCP server.** It bundles no model, so inference stays local only if you connect a local one. This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**Activepieces is a self-hostable automation platform with an MIT-licensed core whose integrations are also available as MCP servers for Claude Desktop, Cursor and other clients, according to its README.** It adds AI agents and a chat that builds flows; no model is bundled, so inference stays local only if you connect a local one.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Activepieces use a local model?",
@@ -61,12 +61,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "How to Set Up Activepieces",
+        "anchor": "setup"
+      },
+      {
         "label": "What It Does",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "Local Model Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,6 +130,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The AI parts are agents, chat-built flows and AI-written steps; triggers, branches and integrations are ordinary automation.",
           "Version 0.95.0 was released on 14 December 2026.",
           "The repository carries interface translations for Arabic, German, Spanish, French, Japanese, Dutch, Portuguese, Russian and Chinese."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the repository, documentation and pricing page; not hands-on tested."
+          }
         ]
       },
       "getIt": {
@@ -176,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Activepieces": "23 December 2026"
+            "Activepieces": "31 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -198,6 +220,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Attribute": "Maker",
             "Activepieces": "Activepieces Inc. (open-source project)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Activepieces",
+        "content": [
+          "**The steps follow the Docker Compose guide.**"
+        ],
+        "numberedItems": [
+          "Check `docker compose version`; version 2 is required, and on Windows run everything inside WSL2.",
+          "Run `curl -fsSL https://get.activepieces.com | sh` in the folder where Activepieces should live.",
+          "Check health with `docker compose -p activepieces ps` and `curl http://localhost:8080/api/v1/health`, then open `http://localhost:8080`.",
+          "Back up the generated `.env` file.",
+          "For a model, open Platform admin, AI Center, Providers and add Other (OpenAI Compatible) with your base URL (see the plan condition below)."
         ]
       },
       "whatIs": {
@@ -247,11 +283,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The platform itself is light; a local model needs its own memory on top.**"
+        ],
+        "items": [
+          "**Server:** at least 2 vCPU and 4 GB RAM, per the Docker Compose guide.",
+          "**Software:** Docker Compose v2; WSL2 on Windows.",
+          "**Port:** 8080 by default; use `--port` if it is taken."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Build a flow by chat.** Describe the automation, then edit the steps by hand before publishing.",
+          "**Brief an agent.** Give it a task in plain language and the integrations it may use as tools.",
+          "**Expose tools over MCP.** Connect Claude, ChatGPT or Cursor to your platform; admins can switch tool groups off."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Losing `.env`.** Without `AP_ENCRYPTION_KEY` stored connections cannot be decrypted.",
+          "**Using old `docker-compose`.** The guide says it will not work.",
+          "**Blank secrets in a manual install.** Without `openssl`, `tools/deploy.sh` reports success but leaves values empty.",
+          "**Local model unreachable.** The docs say private and loopback addresses are blocked unless listed in `AP_SSRF_ALLOW_LIST`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Self-hosting keeps flow data on your server only if the models and services you connect are local too.** PromptQuorum did not inspect the network traffic."
+          "**Self-hosting keeps flow data on your server only if the models and services you connect are local too.**"
         ],
         "items": [
           "Cloud model providers you add (the admin guide lists Anthropic, OpenAI, Google Gemini and others) receive the prompts your flows and agents send.",
@@ -334,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Activepieces suits teams that want self-hosted, MIT-core automation where agents and MCP are additions to ordinary integrations, and who are comfortable with Docker.",
-          "The reservations: no model is bundled, local-model support depends on the plan and edition and was not tested by PromptQuorum, enterprise features need a licence, and flow code can reach the worker’s network unless strict network mode is set."
+          "The reservations: no model is bundled, local-model support depends on the plan and edition, enterprise features need a licence, and flow code can reach the worker’s network unless strict network mode is set."
         ]
       },
       "sources": {
@@ -360,9 +427,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "integrations that also work as MCP servers",
+      "fact": "The integrations (pieces) are also available as MCP servers for clients such as Claude Desktop and Cursor, per the README.",
+      "sourceUrl": "https://github.com/activepieces/activepieces",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/activepieces/activepieces"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -370,11 +444,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-de.webp",
-    "title": "Activepieces Test: Selbst gehostete Workflow-Automatisierung mit KI-Agenten",
-    "seoTitle": "Activepieces Test: Selbst gehostete KI-Agenten und Flows",
-    "intro": "Activepieces ist eine Open-Source-Plattform zur Workflow-Automatisierung mit KI-Agenten, einem Chat, der Flows baut, und einem MCP-Server. Sie hosten sie selbst mit Docker Compose und können über einen OpenAI-kompatiblen Endpunkt ein lokales Modell anbinden. Dieser Test zeigt Installation, lokale Einrichtung, was KI ist und was nicht, den Datenfluss und Alternativen.",
-    "metaDescription": "Activepieces ist eine selbst hostbare Workflow-Automatisierung mit MIT-Kern, KI-Agenten und MCP-Server. Lokale Modelle, Datenfluss, Tarife, Grenzen.",
-    "twitterDescription": "Activepieces im Test: selbst gehostete Workflow-Automatisierung mit KI-Agenten und MCP; lokale Modelle über OpenAI-kompatible Endpunkte. Quellen geprüft, nicht selbst getestet.",
+    "title": "Activepieces Review: Eigene Flows als MCP-Werkzeuge",
+    "seoTitle": "Activepieces Review: Eigene Flows als MCP-Werkzeuge",
+    "intro": "Activepieces ist eine Open-Source-Plattform zur Workflow-Automatisierung mit KI-Agenten, einem Chat, der Flows baut, und einem MCP-Server. Sie hosten sie selbst mit Docker Compose und können über einen OpenAI-kompatiblen Endpunkt ein lokales Modell anbinden. Diese Rezension zeigt Installation, lokale Einrichtung, was KI ist und was nicht, den Datenfluss und Alternativen.",
+    "metaDescription": "Activepieces Review: Automatisierung mit MIT-Kern selbst hosten; Integrationen dienen auch als MCP-Server. Einrichtung, lokale Modelle, Tarife.",
+    "twitterDescription": "Activepieces Review: selbst gehostete Automatisierung mit KI-Agenten, Integrationen als MCP-Werkzeuge und lokale Modelle anbinden.",
     "audience": "Teams und Selbsthoster, die Arbeit zwischen Apps automatisieren wollen, Docker nutzen können und wissen müssen, welche Teile KI nutzen und was lokal bleibt.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -389,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces ist eine selbst hostbare Plattform zur Workflow-Automatisierung, die die README als Open-Source-Ersatz für Zapier beschreibt und um KI-Agenten, einen Chat zum Bauen von Flows und einen MCP-Server ergänzt.** Es wird kein Modell mitgeliefert; die Inferenz bleibt nur lokal, wenn Sie ein lokales Modell anbinden. Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Activepieces ist eine selbst hostbare Automatisierungsplattform mit MIT-lizenziertem Kern, deren Integrationen laut README auch als MCP-Server für Claude Desktop, Cursor und andere Clients verfügbar sind.** Dazu kommen KI-Agenten und ein Chat, der Flows baut; ein Modell ist nicht dabei, lokal bleibt die Inferenz also nur mit einem lokal angebundenen Modell.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Activepieces ein lokales Modell nutzen?",
@@ -416,12 +490,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Activepieces einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Funktionen",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "Lokales Modell einrichten",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -469,6 +559,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die KI-Teile sind Agenten, per Chat gebaute Flows und KI-geschriebene Schritte; Auslöser, Verzweigungen und Integrationen sind gewöhnliche Automatisierung.",
           "Version 0.95.0 erschien am 14. Dezember 2026.",
           "Das Repository enthält Oberflächenübersetzungen für Arabisch, Deutsch, Spanisch, Französisch, Japanisch, Niederländisch, Portugiesisch, Russisch und Chinesisch."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Repository, Dokumentation und Preisseite; nicht praktisch getestet."
+          }
         ]
       },
       "getIt": {
@@ -531,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Activepieces": "23. Dezember 2026"
+            "Activepieces": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -553,6 +649,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Merkmal": "Hersteller",
             "Activepieces": "Activepieces Inc. (Open-Source-Projekt)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Activepieces einrichten",
+        "content": [
+          "**Die Schritte folgen der Docker-Compose-Anleitung.**"
+        ],
+        "numberedItems": [
+          "`docker compose version` prüfen; Version 2 ist nötig, unter Windows alles in WSL2 ausführen.",
+          "`curl -fsSL https://get.activepieces.com | sh` im gewünschten Ordner ausführen.",
+          "Zustand mit `docker compose -p activepieces ps` und `curl http://localhost:8080/api/v1/health` prüfen, dann `http://localhost:8080` öffnen.",
+          "Die erzeugte `.env`-Datei sichern.",
+          "Für ein Modell unter Platform admin, AI Center, Providers den Eintrag Other (OpenAI Compatible) mit Ihrer Basis-URL anlegen (Tarifbedingung unten beachten)."
         ]
       },
       "whatIs": {
@@ -602,11 +712,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Die Plattform selbst ist genügsam; ein lokales Modell braucht zusätzlich eigenen Speicher.**"
+        ],
+        "items": [
+          "**Server:** laut Docker-Compose-Anleitung mindestens 2 vCPU und 4 GB RAM.",
+          "**Software:** Docker Compose v2; unter Windows WSL2.",
+          "**Port:** standardmäßig 8080; bei Belegung `--port` nutzen."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Flow per Chat bauen.** Die Automatisierung beschreiben und die Schritte vor der Veröffentlichung von Hand anpassen.",
+          "**Agenten beauftragen.** Eine Aufgabe in normaler Sprache und die erlaubten Integrationen als Werkzeuge angeben.",
+          "**Werkzeuge per MCP bereitstellen.** Claude, ChatGPT oder Cursor anbinden; Admins können Werkzeuggruppen abschalten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**`.env` verlieren.** Ohne `AP_ENCRYPTION_KEY` lassen sich gespeicherte Verbindungen nicht entschlüsseln.",
+          "**Altes `docker-compose` nutzen.** Laut Anleitung funktioniert es nicht.",
+          "**Leere Secrets bei manueller Installation.** Ohne `openssl` meldet `tools/deploy.sh` Erfolg, lässt die Werte aber leer.",
+          "**Lokales Modell nicht erreichbar.** Laut Dokumentation sind private und Loopback-Adressen gesperrt, solange sie nicht in `AP_SSRF_ALLOW_LIST` stehen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Selbsthosting hält Flow-Daten nur dann auf Ihrem Server, wenn auch die angebundenen Modelle und Dienste lokal sind.** PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**Selbsthosting hält Flow-Daten nur dann auf Ihrem Server, wenn auch die angebundenen Modelle und Dienste lokal sind.**"
         ],
         "items": [
           "Cloud-Modellanbieter, die Sie hinzufügen (die Admin-Anleitung nennt Anthropic, OpenAI, Google Gemini und weitere), erhalten die Prompts, die Ihre Flows und Agenten senden.",
@@ -689,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Activepieces passt zu Teams, die selbst gehostete Automatisierung mit MIT-Kern wollen, bei der Agenten und MCP Ergänzungen zu gewöhnlichen Integrationen sind, und die mit Docker zurechtkommen.",
-          "Die Vorbehalte: Es wird kein Modell mitgeliefert, die Unterstützung lokaler Modelle hängt von Tarif und Edition ab und wurde von PromptQuorum nicht getestet, Enterprise-Funktionen brauchen eine Lizenz, und Code in Flows erreicht das Netzwerk des Workers, solange der strikte Netzwerkmodus nicht gesetzt ist."
+          "Die Vorbehalte: Es wird kein Modell mitgeliefert, die Unterstützung lokaler Modelle hängt von Tarif und Edition ab, Enterprise-Funktionen brauchen eine Lizenz, und Code in Flows erreicht das Netzwerk des Workers, solange der strikte Netzwerkmodus nicht gesetzt ist."
         ]
       },
       "sources": {
@@ -717,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -725,11 +866,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-es.webp",
-    "title": "Reseña de Activepieces: automatización de flujos autoalojada con agentes de IA",
-    "seoTitle": "Reseña de Activepieces: agentes IA y flujos autoalojados",
+    "title": "Activepieces Review: flujos autoalojados como MCP",
+    "seoTitle": "Activepieces Review: flujos autoalojados como MCP",
     "intro": "Activepieces es una plataforma de automatización de flujos de código abierto con agentes de IA, un chat que construye flujos y un servidor MCP. Puedes alojarla tú mismo con Docker Compose y conectar un modelo local mediante un endpoint compatible con OpenAI. Esta reseña cubre la instalación, la configuración del modelo local, qué es IA y qué no, el flujo de datos y las alternativas.",
-    "metaDescription": "Activepieces es una plataforma de automatización autoalojable con núcleo MIT, agentes de IA y servidor MCP. Modelo local, flujo de datos, planes y límites.",
-    "twitterDescription": "Reseña de Activepieces: automatización autoalojada con agentes de IA y MCP; modelos locales con endpoints compatibles con OpenAI. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Activepieces Review: automatización con núcleo MIT para autoalojar, cuyas integraciones también sirven como servidores MCP. Instalación y modelos.",
+    "twitterDescription": "Activepieces Review: automatización autoalojada con agentes de IA, integraciones como herramientas MCP y modelo local.",
     "audience": "Equipos y autoalojadores que quieren automatizar el trabajo entre apps, saben usar Docker y necesitan saber qué partes usan IA y qué se queda en local.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -744,7 +885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces es una plataforma de automatización de flujos autoalojable, que su README describe como un reemplazo de código abierto de Zapier, y que añade agentes de IA, un chat que construye flujos y un servidor MCP.** No incluye ningún modelo, así que la inferencia solo es local si conectas uno local. Esta reseña se basa en el repositorio y la documentación, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Activepieces es una plataforma de automatización autoalojable, con núcleo bajo licencia MIT, cuyas integraciones también están disponibles como servidores MCP para Claude Desktop, Cursor y otros, según su README.** Añade agentes de IA y un chat que construye flujos; no incluye ningún modelo, así que la inferencia solo es local si conectas uno local.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Activepieces usar un modelo local?",
@@ -771,12 +912,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Cómo instalar Activepieces",
+        "anchor": "setup"
+      },
+      {
         "label": "Qué hace",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "Configurar un modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -824,6 +981,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las partes de IA son los agentes, los flujos creados por chat y los pasos escritos por IA; los disparadores, las ramas y las integraciones son automatización convencional.",
           "La versión 0.95.0 se publicó el 14 de diciembre de 2026.",
           "El repositorio incluye traducciones de la interfaz al árabe, alemán, español, francés, japonés, neerlandés, portugués, ruso y chino."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en el repositorio, la documentación y la página de precios; no probado en la práctica."
+          }
         ]
       },
       "getIt": {
@@ -886,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Activepieces": "23 de diciembre de 2026"
+            "Activepieces": "31 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -908,6 +1071,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Atributo": "Responsable",
             "Activepieces": "Activepieces Inc. (proyecto de código abierto)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Activepieces",
+        "content": [
+          "**Los pasos siguen la guía de Docker Compose.**"
+        ],
+        "numberedItems": [
+          "Comprueba `docker compose version`; hace falta la versión 2 y en Windows todo se ejecuta dentro de WSL2.",
+          "Ejecuta `curl -fsSL https://get.activepieces.com | sh` en la carpeta que prefieras.",
+          "Comprueba con `docker compose -p activepieces ps` y `curl http://localhost:8080/api/v1/health` y abre `http://localhost:8080`.",
+          "Haz copia del archivo `.env` generado.",
+          "Para un modelo: Platform admin, AI Center, Providers y añade Other (OpenAI Compatible) con tu URL base (mira abajo la condición del plan)."
         ]
       },
       "whatIs": {
@@ -957,11 +1134,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**La plataforma es ligera; un modelo local necesita memoria aparte.**"
+        ],
+        "items": [
+          "**Servidor:** al menos 2 vCPU y 4 GB de RAM según la guía de Docker Compose.",
+          "**Software:** Docker Compose v2; WSL2 en Windows.",
+          "**Puerto:** 8080 por defecto; usa `--port` si está ocupado."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Crear un flujo por chat.** Describe la automatización y ajusta los pasos antes de publicar.",
+          "**Encargar a un agente.** Dale una tarea en lenguaje natural y las integraciones que puede usar.",
+          "**Exponer herramientas por MCP.** Conecta Claude, ChatGPT o Cursor; los administradores pueden desactivar grupos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Perder `.env`.** Sin `AP_ENCRYPTION_KEY` no se descifran las conexiones guardadas.",
+          "**Usar el antiguo `docker-compose`.** La guía dice que no funciona.",
+          "**Secretos vacíos en instalación manual.** Sin `openssl`, `tools/deploy.sh` informa éxito pero deja valores vacíos.",
+          "**Modelo local inaccesible.** Según la documentación, las direcciones privadas y de loopback se bloquean salvo que estén en `AP_SSRF_ALLOW_LIST`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Autoalojar mantiene los datos de los flujos en tu servidor solo si los modelos y servicios que conectas también son locales.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Autoalojar mantiene los datos de los flujos en tu servidor solo si los modelos y servicios que conectas también son locales.**"
         ],
         "items": [
           "Los proveedores de modelos en la nube que añadas (la guía de administración lista Anthropic, OpenAI, Google Gemini y otros) reciben los prompts que envían tus flujos y agentes.",
@@ -1044,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Activepieces encaja con equipos que quieren automatización autoalojada con núcleo MIT, donde los agentes y MCP complementan integraciones convencionales, y que se manejan con Docker.",
-          "Las reservas: no incluye ningún modelo, la compatibilidad con modelos locales depende del plan y la edición y PromptQuorum no la probó, las funciones enterprise requieren licencia y el código de los flujos alcanza la red del worker salvo que se active el modo de red estricto."
+          "Las reservas: no incluye ningún modelo, la compatibilidad con modelos locales depende del plan y la edición, las funciones enterprise requieren licencia y el código de los flujos alcanza la red del worker salvo que se active el modo de red estricto."
         ]
       },
       "sources": {
@@ -1072,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1080,11 +1288,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-fr.webp",
-    "title": "Test d’Activepieces : automatisation de workflows auto-hébergée avec agents IA",
-    "seoTitle": "Test d’Activepieces : agents IA et flux auto-hébergés",
-    "intro": "Activepieces est une plateforme open source d’automatisation de workflows avec des agents IA, un chat qui construit des flux et un serveur MCP. Vous pouvez l’héberger vous-même avec Docker Compose et connecter un modèle local via un point d’accès compatible OpenAI. Ce test couvre l’installation, la configuration du modèle local, ce qui relève de l’IA ou non, le flux de données et les alternatives.",
-    "metaDescription": "Activepieces : automatisation auto-hébergeable au noyau MIT, avec agents IA et serveur MCP. Modèle local, flux de données, offres et limites.",
-    "twitterDescription": "Test d’Activepieces : automatisation auto-hébergée avec agents IA et MCP ; modèles locaux via des points d’accès compatibles OpenAI. Sources vérifiées, non testé en pratique.",
+    "title": "Activepieces Review : des flux auto-hébergés en outils MCP",
+    "seoTitle": "Activepieces Review : des flux auto-hébergés en outils MCP",
+    "intro": "Activepieces est une plateforme open source d’automatisation de workflows avec des agents IA, un chat qui construit des flux et un serveur MCP. Vous pouvez l’héberger vous-même avec Docker Compose et connecter un modèle local via un point d’accès compatible OpenAI. Cet article couvre l’installation, la configuration du modèle local, ce qui relève de l’IA ou non, le flux de données et les alternatives.",
+    "metaDescription": "Activepieces Review : automatisation au cœur MIT à héberger soi-même, dont les intégrations servent aussi de serveurs MCP. Installation et modèles.",
+    "twitterDescription": "Activepieces Review : automatisation auto-hébergée avec agents IA, intégrations utilisables en MCP et modèle local.",
     "audience": "Équipes et auto-hébergeurs qui veulent automatiser le travail entre applications, savent utiliser Docker et doivent savoir quelles parties utilisent l’IA et ce qui reste en local.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1099,7 +1307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces est une plateforme d’automatisation de workflows auto-hébergeable, que son README décrit comme un remplaçant open source de Zapier, et qui ajoute des agents IA, un chat qui construit des flux et un serveur MCP.** Elle n’embarque aucun modèle : l’inférence ne reste locale que si vous en connectez un. Ce test s’appuie sur le dépôt et la documentation, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Activepieces est une plateforme d’automatisation à héberger soi-même, au cœur sous licence MIT, dont les intégrations sont aussi disponibles comme serveurs MCP pour Claude Desktop, Cursor et d’autres, selon son README.** Elle ajoute des agents IA et un chat qui construit des flux ; aucun modèle n’est fourni, l’inférence ne reste donc locale que si vous en branchez un local.",
     "quickAnswerTop": {
       "fr": {
         "question": "Activepieces peut-il utiliser un modèle local ?",
@@ -1126,12 +1334,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Installer Activepieces",
+        "anchor": "setup"
+      },
+      {
         "label": "Ce qu’il fait",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "Configurer un modèle local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1179,6 +1403,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les parties IA sont les agents, les flux construits par chat et les étapes rédigées par l’IA ; les déclencheurs, branches et intégrations relèvent de l’automatisation classique.",
           "La version 0.95.0 est sortie le 14 décembre 2026.",
           "Le dépôt contient des traductions de l’interface en arabe, allemand, espagnol, français, japonais, néerlandais, portugais, russe et chinois."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "D’après le dépôt, la documentation et la page des tarifs ; non testé en pratique."
+          }
         ]
       },
       "getIt": {
@@ -1241,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Dernière mise à jour",
-            "Activepieces": "23 décembre 2026"
+            "Activepieces": "31 décembre 2026"
           },
           {
             "Attribut": "Licence",
@@ -1263,6 +1493,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Attribut": "Éditeur",
             "Activepieces": "Activepieces Inc. (projet open source)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Activepieces",
+        "content": [
+          "**Les étapes suivent le guide Docker Compose.**"
+        ],
+        "numberedItems": [
+          "Vérifiez `docker compose version` ; la version 2 est requise, et sous Windows tout se fait dans WSL2.",
+          "Lancez `curl -fsSL https://get.activepieces.com | sh` dans le dossier voulu.",
+          "Contrôlez avec `docker compose -p activepieces ps` et `curl http://localhost:8080/api/v1/health`, puis ouvrez `http://localhost:8080`.",
+          "Sauvegardez le fichier `.env` généré.",
+          "Pour un modèle : Platform admin, AI Center, Providers, puis Other (OpenAI Compatible) avec votre URL de base (voir la condition d’offre ci-dessous)."
         ]
       },
       "whatIs": {
@@ -1312,11 +1556,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**La plateforme est légère ; un modèle local demande sa propre mémoire en plus.**"
+        ],
+        "items": [
+          "**Serveur :** au moins 2 vCPU et 4 Go de RAM selon le guide Docker Compose.",
+          "**Logiciel :** Docker Compose v2 ; WSL2 sous Windows.",
+          "**Port :** 8080 par défaut ; utilisez `--port` s’il est pris."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Créer un flux par chat.** Décrivez l’automatisation puis ajustez les étapes avant publication.",
+          "**Briefer un agent.** Donnez-lui une tâche en langage courant et les intégrations autorisées.",
+          "**Exposer des outils en MCP.** Connectez Claude, ChatGPT ou Cursor ; les administrateurs peuvent couper des groupes d’outils."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Perdre `.env`.** Sans `AP_ENCRYPTION_KEY`, les connexions enregistrées ne se déchiffrent plus.",
+          "**Utiliser l’ancien `docker-compose`.** Selon le guide, il ne fonctionne pas.",
+          "**Secrets vides en installation manuelle.** Sans `openssl`, `tools/deploy.sh` annonce un succès mais laisse des valeurs vides.",
+          "**Modèle local injoignable.** Selon la documentation, les adresses privées et de bouclage sont bloquées hors `AP_SSRF_ALLOW_LIST`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**L’auto-hébergement garde les données des flux sur votre serveur seulement si les modèles et services connectés sont eux aussi locaux.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**L’auto-hébergement garde les données des flux sur votre serveur seulement si les modèles et services connectés sont eux aussi locaux.**"
         ],
         "items": [
           "Les fournisseurs de modèles cloud que vous ajoutez (le guide d’administration cite Anthropic, OpenAI, Google Gemini et d’autres) reçoivent les prompts envoyés par vos flux et agents.",
@@ -1399,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Activepieces convient aux équipes qui veulent une automatisation auto-hébergée au noyau MIT, où agents et MCP complètent des intégrations classiques, et qui sont à l’aise avec Docker.",
-          "Les réserves : aucun modèle n’est fourni, la prise en charge des modèles locaux dépend de l’offre et de l’édition et n’a pas été testée par PromptQuorum, les fonctions entreprise exigent une licence et le code des flux atteint le réseau du worker tant que le mode réseau strict n’est pas activé."
+          "Les réserves : aucun modèle n’est fourni, la prise en charge des modèles locaux dépend de l’offre et de l’édition, les fonctions entreprise exigent une licence et le code des flux atteint le réseau du worker tant que le mode réseau strict n’est pas activé."
         ]
       },
       "sources": {
@@ -1427,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1435,11 +1710,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-ja.webp",
-    "title": "Activepiecesレビュー：AIエージェント搭載のセルフホスト型ワークフロー自動化",
-    "seoTitle": "Activepieces：セルフホストのAIエージェントとフロー",
+    "title": "Activepiecesレビュー：MCPツールにもなる自動化基盤",
+    "seoTitle": "Activepiecesレビュー：MCPツールにもなる自動化基盤",
     "intro": "Activepiecesは、AIエージェント、フローを作るチャット、MCPサーバーを備えたオープンソースのワークフロー自動化基盤です。Docker Composeで自分で運用でき、OpenAI互換のエンドポイント経由でローカルモデルにつなげます。このレビューでは、導入方法、ローカルモデルの設定、AIとそうでない部分の違い、データの流れ、比較対象を整理します。",
-    "metaDescription": "ActivepiecesはMITコアのセルフホスト型ワークフロー自動化。AIエージェントとMCPサーバーを搭載。ローカルモデルの設定、データの流れ、プラン、制約を確認しました。",
-    "twitterDescription": "Activepiecesレビュー：AIエージェントとMCPを備えたセルフホスト自動化。OpenAI互換エンドポイントでローカルモデル。情報源は確認済み、実機検証は未実施です。",
+    "metaDescription": "Activepiecesレビュー：MITコアの自動化基盤をセルフホスト。連携機能はMCPサーバーとしても使えます。導入、ローカルモデル、料金。",
+    "twitterDescription": "Activepiecesレビュー：AIエージェント搭載のセルフホスト自動化。連携はMCPツールに。ローカルモデル接続も解説。",
     "audience": "アプリ間の作業を自動化したく、Dockerを使えて、どの部分がAIを使い何がローカルに残るかを知りたいチームやセルフホスト利用者向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1454,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepiecesはセルフホスト可能なワークフロー自動化基盤で、READMEはZapierのオープンソース代替と説明しています。AIエージェント、フローを作るチャット、MCPサーバーを加えています。** モデルは同梱されないため、推論がローカルに留まるのはローカルモデルをつないだ場合だけです。このレビューはリポジトリとドキュメントに基づき、実機検証は行っていません。",
+    "leadAnswerBlock": "**Activepiecesは、MITライセンスのコアを持つセルフホスト可能な自動化基盤で、READMEによると連携機能はClaude DesktopやCursorなどのMCPサーバーとしても使えます。**AIエージェントとフローを作るチャットも備えます。モデルは同梱されないため、推論がローカルになるのはローカルモデルをつないだ場合だけです。",
     "quickAnswerTop": {
       "ja": {
         "question": "Activepiecesでローカルモデルは使えますか？",
@@ -1481,12 +1756,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Activepiecesの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "主な機能",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "ローカルモデルの設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1534,6 +1825,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AIの部分はエージェント、チャットで作るフロー、AIが書くステップで、トリガー、分岐、連携は通常の自動化です。",
           "バージョン0.95.0は2026年12月14日に公開されました。",
           "リポジトリにはアラビア語、ドイツ語、スペイン語、フランス語、日本語、オランダ語、ポルトガル語、ロシア語、中国語の画面翻訳が含まれます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "リポジトリ、ドキュメント、料金ページに基づく内容で、実機テストはしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1596,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Activepieces": "2026年12月23日"
+            "Activepieces": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1618,6 +1915,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "項目": "提供元",
             "Activepieces": "Activepieces Inc.（オープンソースプロジェクト）"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Activepiecesの導入手順",
+        "content": [
+          "**手順はDocker Composeガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "`docker compose version`を確認します。v2が必要で、WindowsではWSL2内で実行します。",
+          "設置したいフォルダで`curl -fsSL https://get.activepieces.com | sh`を実行します。",
+          "`docker compose -p activepieces ps`と`curl http://localhost:8080/api/v1/health`で確認し、`http://localhost:8080`を開きます。",
+          "生成された`.env`ファイルをバックアップします。",
+          "モデルはPlatform admin→AI Center→ProvidersでOther (OpenAI Compatible)にベースURLを登録します（下のプラン条件を参照）。"
         ]
       },
       "whatIs": {
@@ -1667,11 +1978,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**基盤自体は軽量です。ローカルモデルには別途メモリが必要です。**"
+        ],
+        "items": [
+          "**サーバー：**Docker Composeガイドによると2 vCPUと4 GB RAM以上。",
+          "**ソフトウェア：**Docker Compose v2。WindowsはWSL2。",
+          "**ポート：**既定は8080。使用中なら`--port`を指定します。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**チャットでフローを作る。**自動化を説明し、公開前に手順を手直しします。",
+          "**エージェントに指示。**自然な言葉で仕事と使える連携を渡します。",
+          "**MCPでツール公開。**Claude、ChatGPT、Cursorを接続します。管理者はツール群を無効にできます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**`.env`をなくす。**`AP_ENCRYPTION_KEY`がないと保存した接続を復号できません。",
+          "**古い`docker-compose`を使う。**ガイドによると動きません。",
+          "**手動導入でシークレットが空。**`openssl`がないと`tools/deploy.sh`は成功と表示しても値が空のままです。",
+          "**ローカルモデルに届かない。**ドキュメントによると、プライベートやループバックのアドレスは`AP_SSRF_ALLOW_LIST`に入れないとブロックされます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**セルフホストでフローのデータが自分のサーバーに留まるのは、つなぐモデルやサービスもローカルの場合だけです。** PromptQuorumはネットワーク通信を調べていません。"
+          "**セルフホストでフローのデータが自分のサーバーに留まるのは、つなぐモデルやサービスもローカルの場合だけです。**"
         ],
         "items": [
           "追加するクラウドのモデル提供元（管理ガイドはAnthropic、OpenAI、Google Geminiなどを挙げています）は、フローやエージェントが送るプロンプトを受け取ります。",
@@ -1754,7 +2096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Activepiecesは、エージェントとMCPを通常の連携への追加機能として使いたい、MITコアのセルフホスト自動化を求めるチームに向きます。Dockerを扱えることが前提です。",
-          "留意点：モデルは同梱されず、ローカルモデルへの対応はプランとエディションに左右されPromptQuorumは検証しておらず、エンタープライズ機能にはライセンスが必要で、厳格なネットワークモードを設定しない限り、フロー内のコードはワーカーのネットワークに到達できます。"
+          "留意点：モデルは同梱されず、ローカルモデルへの対応はプランとエディションに左右され、エンタープライズ機能にはライセンスが必要で、厳格なネットワークモードを設定しない限り、フロー内のコードはワーカーのネットワークに到達できます。"
         ]
       },
       "sources": {
@@ -1782,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1790,11 +2132,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-zh.webp",
-    "title": "Activepieces 评测：带 AI 智能体的自托管工作流自动化",
-    "seoTitle": "Activepieces 评测：自托管 AI 智能体与流程",
+    "title": "Activepieces 评测：可当 MCP 工具的自托管流程",
+    "seoTitle": "Activepieces 评测：可当 MCP 工具的自托管流程",
     "intro": "Activepieces 是一个开源工作流自动化平台，带有 AI 智能体、能生成流程的聊天功能和 MCP 服务器。你可以用 Docker Compose 自行托管，并通过兼容 OpenAI 的端点连接本地模型。本评测涵盖安装、本地模型设置、哪些部分用 AI 哪些不用、数据流向和替代方案。",
-    "metaDescription": "Activepieces 是核心采用 MIT 许可的自托管工作流自动化平台，带 AI 智能体和 MCP 服务器。本地模型设置、数据流向、套餐与限制。",
-    "twitterDescription": "Activepieces 评测：带 AI 智能体和 MCP 的自托管自动化；通过兼容 OpenAI 的端点使用本地模型。已核对来源，未做实际测试。",
+    "metaDescription": "Activepieces 评测：自托管 MIT 核心的自动化平台，其集成也可作为 MCP 服务器。安装、本地模型与套餐。",
+    "twitterDescription": "Activepieces 评测：带 AI 智能体的自托管自动化，集成可作 MCP 工具，并可接入本地模型。",
     "audience": "想在应用之间自动化工作、会使用 Docker，并需要了解哪些部分用到 AI、哪些数据留在本地的团队和自托管用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1809,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces 是可自托管的工作流自动化平台，其 README 称之为 Zapier 的开源替代品，并加入了 AI 智能体、能生成流程的聊天功能和 MCP 服务器。** 它不内置模型，只有连接本地模型时推理才会留在本地。本评测基于代码仓库和文档，未做实际测试。",
+    "leadAnswerBlock": "**Activepieces 是一个可自托管、核心为 MIT 许可的自动化平台；据其 README，它的集成也可作为 MCP 服务器供 Claude Desktop、Cursor 等使用。**它还提供 AI 智能体和用对话生成流程的功能；不内置模型，只有接入本地模型，推理才在本地。",
     "quickAnswerTop": {
       "zh": {
         "question": "Activepieces 能使用本地模型吗？",
@@ -1836,12 +2178,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "如何安装 Activepieces",
+        "anchor": "setup"
+      },
+      {
         "label": "主要功能",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "本地模型设置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1889,6 +2247,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI 部分是智能体、聊天生成的流程和 AI 编写的步骤；触发器、分支和集成属于常规自动化。",
           "0.95.0 版于 2026 年 12 月 14 日发布。",
           "仓库包含阿拉伯语、德语、西班牙语、法语、日语、荷兰语、葡萄牙语、俄语和中文的界面翻译。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据仓库、文档和价格页面，未做实际测试。"
+          }
         ]
       },
       "getIt": {
@@ -1951,7 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最近更新",
-            "Activepieces": "2026 年 12 月 23 日"
+            "Activepieces": "2026 年 12 月 31 日"
           },
           {
             "属性": "许可证",
@@ -1973,6 +2337,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "属性": "开发方",
             "Activepieces": "Activepieces Inc.（开源项目）"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Activepieces",
+        "content": [
+          "**步骤依据 Docker Compose 指南。**"
+        ],
+        "numberedItems": [
+          "查看 `docker compose version`，需要 v2；Windows 上请在 WSL2 内操作。",
+          "在目标文件夹运行 `curl -fsSL https://get.activepieces.com | sh`。",
+          "用 `docker compose -p activepieces ps` 和 `curl http://localhost:8080/api/v1/health` 检查，然后打开 `http://localhost:8080`。",
+          "备份生成的 `.env` 文件。",
+          "接入模型：Platform admin → AI Center → Providers，添加 Other (OpenAI Compatible) 并填写基础 URL（注意下文套餐条件）。"
         ]
       },
       "whatIs": {
@@ -2022,11 +2400,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**平台本身很轻；本地模型还需要额外内存。**"
+        ],
+        "items": [
+          "**服务器：**Docker Compose 指南要求至少 2 vCPU 和 4 GB 内存。",
+          "**软件：**Docker Compose v2；Windows 用 WSL2。",
+          "**端口：**默认 8080；被占用时用 `--port`。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**用对话搭流程。**描述自动化需求，发布前手动调整步骤。",
+          "**给智能体下达任务。**用自然语言说明任务和可用的集成。",
+          "**通过 MCP 开放工具。**连接 Claude、ChatGPT 或 Cursor；管理员可关闭工具组。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**丢失 `.env`。**没有 `AP_ENCRYPTION_KEY`，已保存的连接无法解密。",
+          "**使用旧版 `docker-compose`。**指南称无法使用。",
+          "**手动安装时密钥为空。**缺少 `openssl` 时 `tools/deploy.sh` 会显示成功但值为空。",
+          "**连不上本地模型。**文档称私有和回环地址默认被拦截，需加入 `AP_SSRF_ALLOW_LIST`。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管只有在所连接的模型和服务也在本地时，才能让流程数据留在你的服务器上。** PromptQuorum 没有检查网络流量。"
+          "**自托管只有在所连接的模型和服务也在本地时，才能让流程数据留在你的服务器上。**"
         ],
         "items": [
           "你添加的云端模型提供方（管理指南列出 Anthropic、OpenAI、Google Gemini 等）会收到流程和智能体发送的提示词。",
@@ -2109,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Activepieces 适合想要自托管、核心采用 MIT 许可的自动化，并把智能体和 MCP 当作常规集成补充的团队，前提是会用 Docker。",
-          "需要注意：不内置模型；本地模型支持取决于套餐和版本，PromptQuorum 未测试；企业功能需要许可证；除非启用严格网络模式，流程中的代码能访问 worker 所在的网络。"
+          "需要注意：不内置模型；本地模型支持取决于套餐和版本；企业功能需要许可证；除非启用严格网络模式，流程中的代码能访问 worker 所在的网络。"
         ]
       },
       "sources": {
@@ -2137,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2145,11 +2554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-pt.webp",
-    "title": "Análise do Activepieces: automação de fluxos de trabalho auto-hospedada com agentes de IA",
-    "seoTitle": "Activepieces: análise de agentes de IA auto-hospedados",
+    "title": "Activepieces Review: fluxos auto-hospedados como MCP",
+    "seoTitle": "Activepieces Review: fluxos auto-hospedados como MCP",
     "intro": "O Activepieces é uma plataforma de automação de fluxos de trabalho de código aberto com agentes de IA, um chat que cria fluxos e um servidor MCP. Você pode hospedá-lo por conta própria com Docker Compose e conectar um modelo local por um endpoint compatível com OpenAI. Esta análise cobre a instalação, a configuração do modelo local, o que é IA e o que não é, o fluxo de dados e as alternativas.",
-    "metaDescription": "O Activepieces é uma automação auto-hospedável com núcleo MIT, agentes de IA e servidor MCP. Modelo local, fluxo de dados, planos e limites.",
-    "twitterDescription": "Análise do Activepieces: automação auto-hospedada com agentes de IA e MCP; modelos locais por endpoints compatíveis com OpenAI. Fontes verificadas, sem teste prático.",
+    "metaDescription": "Activepieces Review: automação com núcleo MIT para auto-hospedar, cujas integrações também funcionam como servidores MCP. Instalação e modelos.",
+    "twitterDescription": "Activepieces Review: automação auto-hospedada com agentes de IA, integrações como ferramentas MCP e modelo local.",
     "audience": "Equipes e auto-hospedadores que querem automatizar o trabalho entre apps, sabem usar Docker e precisam saber quais partes usam IA e o que fica local.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2164,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Activepieces é uma plataforma de automação de fluxos de trabalho auto-hospedável, descrita no README como substituta de código aberto do Zapier, que acrescenta agentes de IA, um chat que cria fluxos e um servidor MCP.** Ele não inclui modelo, então a inferência só fica local se você conectar um modelo local. Esta análise se baseia no repositório e na documentação, não em testes práticos.",
+    "leadAnswerBlock": "**O Activepieces é uma plataforma de automação auto-hospedável, com núcleo sob licença MIT, cujas integrações também estão disponíveis como servidores MCP para Claude Desktop, Cursor e outros, segundo o README.** Traz agentes de IA e um chat que monta fluxos; nenhum modelo vem incluído, então a inferência só fica local se você conectar um local.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Activepieces pode usar um modelo local?",
@@ -2191,12 +2600,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Como instalar o Activepieces",
+        "anchor": "setup"
+      },
+      {
         "label": "O que ele faz",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "Configurar um modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2244,6 +2669,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As partes de IA são os agentes, os fluxos criados por chat e as etapas escritas por IA; gatilhos, ramificações e integrações são automação convencional.",
           "A versão 0.95.0 foi lançada em 14 de dezembro de 2026.",
           "O repositório traz traduções da interface em árabe, alemão, espanhol, francês, japonês, holandês, português, russo e chinês."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Baseado no repositório, na documentação e na página de preços; não testado na prática."
+          }
         ]
       },
       "getIt": {
@@ -2306,7 +2737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Activepieces": "23 de dezembro de 2026"
+            "Activepieces": "31 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2328,6 +2759,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Atributo": "Responsável",
             "Activepieces": "Activepieces Inc. (projeto de código aberto)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Activepieces",
+        "content": [
+          "**Os passos seguem o guia do Docker Compose.**"
+        ],
+        "numberedItems": [
+          "Confira `docker compose version`; é preciso a versão 2 e, no Windows, tudo roda dentro do WSL2.",
+          "Rode `curl -fsSL https://get.activepieces.com | sh` na pasta escolhida.",
+          "Verifique com `docker compose -p activepieces ps` e `curl http://localhost:8080/api/v1/health` e abra `http://localhost:8080`.",
+          "Faça backup do arquivo `.env` gerado.",
+          "Para um modelo: Platform admin, AI Center, Providers e adicione Other (OpenAI Compatible) com sua URL base (veja a condição do plano abaixo)."
         ]
       },
       "whatIs": {
@@ -2377,11 +2822,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**A plataforma é leve; um modelo local precisa de memória própria.**"
+        ],
+        "items": [
+          "**Servidor:** pelo menos 2 vCPU e 4 GB de RAM, segundo o guia do Docker Compose.",
+          "**Software:** Docker Compose v2; WSL2 no Windows.",
+          "**Porta:** 8080 por padrão; use `--port` se estiver ocupada."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Montar um fluxo pelo chat.** Descreva a automação e ajuste as etapas antes de publicar.",
+          "**Orientar um agente.** Dê a tarefa em linguagem natural e as integrações que ele pode usar.",
+          "**Expor ferramentas via MCP.** Conecte Claude, ChatGPT ou Cursor; administradores podem desligar grupos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Perder o `.env`.** Sem `AP_ENCRYPTION_KEY`, as conexões salvas não são descriptografadas.",
+          "**Usar o antigo `docker-compose`.** O guia diz que não funciona.",
+          "**Segredos vazios na instalação manual.** Sem `openssl`, `tools/deploy.sh` informa sucesso mas deixa valores vazios.",
+          "**Modelo local inacessível.** Segundo a documentação, endereços privados e de loopback são bloqueados fora da `AP_SSRF_ALLOW_LIST`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Auto-hospedar mantém os dados dos fluxos no seu servidor só se os modelos e serviços conectados também forem locais.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**Auto-hospedar mantém os dados dos fluxos no seu servidor só se os modelos e serviços conectados também forem locais.**"
         ],
         "items": [
           "Provedores de modelos na nuvem que você adicionar (o guia de administração lista Anthropic, OpenAI, Google Gemini e outros) recebem os prompts enviados pelos seus fluxos e agentes.",
@@ -2464,7 +2940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Activepieces serve para equipes que querem automação auto-hospedada com núcleo MIT, em que agentes e MCP complementam integrações convencionais, e que se sentem à vontade com Docker.",
-          "As ressalvas: nenhum modelo é incluído, o suporte a modelos locais depende do plano e da edição e não foi testado pela PromptQuorum, os recursos enterprise exigem licença e o código dos fluxos alcança a rede do worker, a menos que o modo de rede estrito seja definido."
+          "As ressalvas: nenhum modelo é incluído, o suporte a modelos locais depende do plano e da edição, os recursos enterprise exigem licença e o código dos fluxos alcança a rede do worker, a menos que o modo de rede estrito seja definido."
         ]
       },
       "sources": {
@@ -2492,7 +2968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2500,11 +2976,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-ar.webp",
-    "title": "مراجعة Activepieces: أتمتة سير العمل بالاستضافة الذاتية مع وكلاء ذكاء اصطناعي",
-    "seoTitle": "مراجعة Activepieces: وكلاء ذكاء اصطناعي ذاتي الاستضافة",
+    "title": "مراجعة Activepieces: تدفقات ذاتية الاستضافة كأدوات MCP",
+    "seoTitle": "مراجعة Activepieces: تدفقات ذاتية الاستضافة كأدوات MCP",
     "intro": "Activepieces منصة مفتوحة المصدر لأتمتة سير العمل، فيها وكلاء ذكاء اصطناعي ودردشة تبني التدفقات وخادم MCP. يمكنك استضافتها بنفسك عبر Docker Compose وربط نموذج محلي من خلال نقطة نهاية متوافقة مع OpenAI. تغطي هذه المراجعة التثبيت وإعداد النموذج المحلي وما يعتمد على الذكاء الاصطناعي وما لا يعتمد عليه وتدفق البيانات والبدائل.",
-    "metaDescription": "Activepieces منصة أتمتة قابلة للاستضافة الذاتية بنواة MIT ووكلاء ذكاء اصطناعي وخادم MCP. إعداد النموذج المحلي وتدفق البيانات والخطط والحدود.",
-    "twitterDescription": "مراجعة Activepieces: أتمتة ذاتية الاستضافة مع وكلاء ذكاء اصطناعي وMCP؛ نماذج محلية عبر نقاط متوافقة مع OpenAI. المصادر مفحوصة دون تجربة عملية.",
+    "metaDescription": "مراجعة Activepieces: منصة أتمتة بنواة MIT تستضيفها بنفسك وتعمل تكاملاتها كخوادم MCP. الإعداد والنماذج المحلية والخطط.",
+    "twitterDescription": "مراجعة Activepieces: أتمتة ذاتية الاستضافة مع وكلاء ذكاء اصطناعي وتكاملات كأدوات MCP ونموذج محلي.",
     "audience": "الفرق ومستخدمو الاستضافة الذاتية الذين يريدون أتمتة العمل بين التطبيقات، ويستطيعون استخدام Docker، ويحتاجون إلى معرفة الأجزاء التي تستخدم الذكاء الاصطناعي وما يبقى محليًا.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2519,7 +2995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces منصة أتمتة سير عمل قابلة للاستضافة الذاتية، يصفها ملف README بأنها بديل مفتوح المصدر لـ Zapier، وتضيف وكلاء ذكاء اصطناعي ودردشة تبني التدفقات وخادم MCP.** لا تضم نموذجًا، لذا لا يبقى الاستدلال محليًا إلا إذا ربطت نموذجًا محليًا. تستند هذه المراجعة إلى المستودع والتوثيق، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**Activepieces منصة أتمتة يمكنك استضافتها بنفسك، نواتها مرخّصة بـ MIT، وتتوفر تكاملاتها أيضًا كخوادم MCP لتطبيقات مثل Claude Desktop وCursor بحسب README.** وتضيف وكلاء ذكاء اصطناعي ودردشة تبني التدفقات؛ ولا تتضمن نموذجًا، فيبقى الاستدلال محليًا فقط إذا وصلت نموذجًا محليًا.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع Activepieces استخدام نموذج محلي؟",
@@ -2546,12 +3022,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "طريقة إعداد Activepieces",
+        "anchor": "setup"
+      },
+      {
         "label": "ما الذي يفعله",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "إعداد نموذج محلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2599,6 +3091,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أجزاء الذكاء الاصطناعي هي الوكلاء والتدفقات المبنية بالدردشة والخطوات التي يكتبها الذكاء الاصطناعي؛ أما المشغّلات والتفرعات والتكاملات فأتمتة تقليدية.",
           "صدر الإصدار 0.95.0 في 14 ديسمبر 2026.",
           "يضم المستودع ترجمات للواجهة إلى العربية والألمانية والإسبانية والفرنسية واليابانية والهولندية والبرتغالية والروسية والصينية."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "استنادًا إلى المستودع والوثائق وصفحة الأسعار؛ ولم تُختبر عمليًا."
+          }
         ]
       },
       "getIt": {
@@ -2661,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخاصية": "آخر تحديث",
-            "Activepieces": "23 ديسمبر 2026"
+            "Activepieces": "31 ديسمبر 2026"
           },
           {
             "الخاصية": "الترخيص",
@@ -2683,6 +3181,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الخاصية": "الجهة المطوّرة",
             "Activepieces": "Activepieces Inc. (مشروع مفتوح المصدر)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد Activepieces",
+        "content": [
+          "**الخطوات بحسب دليل Docker Compose.**"
+        ],
+        "numberedItems": [
+          "تحقق من `docker compose version`؛ يلزم الإصدار 2، وعلى Windows نفّذ كل شيء داخل WSL2.",
+          "شغّل `curl -fsSL https://get.activepieces.com | sh` في المجلد الذي تريده.",
+          "تحقق بـ `docker compose -p activepieces ps` و`curl http://localhost:8080/api/v1/health` ثم افتح `http://localhost:8080`.",
+          "احتفظ بنسخة من ملف `.env` المُنشأ.",
+          "لإضافة نموذج: Platform admin ثم AI Center ثم Providers وأضف Other (OpenAI Compatible) بعنوانك الأساسي (انظر شرط الخطة أدناه)."
         ]
       },
       "whatIs": {
@@ -2732,11 +3244,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**المنصة خفيفة؛ أما النموذج المحلي فيحتاج ذاكرة إضافية.**"
+        ],
+        "items": [
+          "**الخادم:** معالجان افتراضيان و4 GB ذاكرة على الأقل بحسب دليل Docker Compose.",
+          "**البرمجيات:** Docker Compose v2؛ وWSL2 على Windows.",
+          "**المنفذ:** 8080 افتراضيًا؛ استخدم `--port` إن كان مشغولًا."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**بناء تدفق بالدردشة.** صف الأتمتة ثم عدّل الخطوات قبل النشر.",
+          "**تكليف وكيل.** أعطه مهمة بلغة طبيعية والتكاملات المسموح بها.",
+          "**إتاحة الأدوات عبر MCP.** صِل Claude أو ChatGPT أو Cursor؛ ويستطيع المسؤولون إيقاف مجموعات الأدوات."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**فقدان `.env`.** دون `AP_ENCRYPTION_KEY` لا يمكن فك تشفير الاتصالات المحفوظة.",
+          "**استخدام `docker-compose` القديم.** يقول الدليل إنه لن يعمل.",
+          "**أسرار فارغة في التثبيت اليدوي.** دون `openssl` يبلغ `tools/deploy.sh` بالنجاح ويترك القيم فارغة.",
+          "**تعذّر الوصول إلى النموذج المحلي.** بحسب الوثائق تُحجب العناوين الخاصة والمحلية ما لم تُدرج في `AP_SSRF_ALLOW_LIST`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**تُبقي الاستضافة الذاتية بيانات التدفقات على خادمك فقط إذا كانت النماذج والخدمات التي تربطها محلية أيضًا.** لم تفحص PromptQuorum حركة الشبكة."
+          "**تُبقي الاستضافة الذاتية بيانات التدفقات على خادمك فقط إذا كانت النماذج والخدمات التي تربطها محلية أيضًا.**"
         ],
         "items": [
           "مزوّدو النماذج السحابية الذين تضيفهم (يذكر دليل الإدارة Anthropic وOpenAI وGoogle Gemini وغيرهم) يتلقون المطالبات التي ترسلها تدفقاتك ووكلاؤك.",
@@ -2819,7 +3362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Activepieces الفرق التي تريد أتمتة ذاتية الاستضافة بنواة MIT، حيث يكون الوكلاء وMCP إضافات إلى تكاملات تقليدية، وتتعامل مع Docker بارتياح.",
-          "التحفظات: لا يُضم أي نموذج، ودعم النماذج المحلية يعتمد على الخطة والإصدار ولم تختبره PromptQuorum، وميزات المؤسسات تحتاج إلى ترخيص، ويصل الكود في التدفقات إلى شبكة العامل ما لم يُضبط وضع الشبكة الصارم."
+          "التحفظات: لا يُضم أي نموذج، ودعم النماذج المحلية يعتمد على الخطة والإصدار، وميزات المؤسسات تحتاج إلى ترخيص، ويصل الكود في التدفقات إلى شبكة العامل ما لم يُضبط وضع الشبكة الصارم."
         ]
       },
       "sources": {
@@ -2847,7 +3390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2855,11 +3398,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/activepieces-review-hero-ko.webp",
-    "title": "Activepieces 리뷰: AI 에이전트를 갖춘 직접 호스팅 워크플로 자동화",
-    "seoTitle": "Activepieces 리뷰: 직접 호스팅 AI 에이전트와 플로우",
+    "title": "Activepieces 리뷰: MCP도 되는 자체 호스팅 자동화",
+    "seoTitle": "Activepieces 리뷰: MCP도 되는 자체 호스팅 자동화",
     "intro": "Activepieces는 AI 에이전트, 플로우를 만들어 주는 채팅, MCP 서버를 갖춘 오픈소스 워크플로 자동화 플랫폼입니다. Docker Compose로 직접 호스팅할 수 있고 OpenAI 호환 엔드포인트로 로컬 모델을 연결할 수 있습니다. 이 리뷰는 설치, 로컬 모델 설정, AI인 부분과 아닌 부분, 데이터 흐름, 대안을 다룹니다.",
-    "metaDescription": "Activepieces는 MIT 코어의 직접 호스팅 워크플로 자동화로 AI 에이전트와 MCP 서버를 갖췄습니다. 로컬 모델 설정, 데이터 흐름, 요금제, 한계를 확인했습니다.",
-    "twitterDescription": "Activepieces 리뷰: AI 에이전트와 MCP를 갖춘 직접 호스팅 자동화. OpenAI 호환 엔드포인트로 로컬 모델 사용. 출처는 확인했으며 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "Activepieces 리뷰: MIT 코어 자동화 플랫폼을 직접 호스팅하며 통합 기능은 MCP 서버로도 사용. 설치, 로컬 모델, 요금제.",
+    "twitterDescription": "Activepieces 리뷰: AI 에이전트를 갖춘 자체 호스팅 자동화, MCP 도구로 쓰는 통합, 로컬 모델 연결.",
     "audience": "앱 사이의 작업을 자동화하려 하고, Docker를 다룰 수 있으며, 어느 부분이 AI를 쓰고 무엇이 로컬에 남는지 알아야 하는 팀과 직접 호스팅 사용자를 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2874,7 +3417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Activepieces는 직접 호스팅할 수 있는 워크플로 자동화 플랫폼으로, README는 Zapier의 오픈소스 대체재라고 설명하며 AI 에이전트, 플로우를 만드는 채팅, MCP 서버를 더했습니다.** 모델은 포함되어 있지 않으므로 로컬 모델을 연결해야만 추론이 로컬에 머뭅니다. 이 리뷰는 저장소와 문서를 바탕으로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Activepieces는 MIT 라이선스 코어를 갖춘 직접 호스팅형 자동화 플랫폼이며, README에 따르면 통합 기능을 Claude Desktop, Cursor 등의 MCP 서버로도 쓸 수 있습니다.** AI 에이전트와 플로우를 만드는 채팅도 제공합니다. 모델은 포함되지 않아 로컬 모델을 연결해야 추론이 로컬에 남습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Activepieces에서 로컬 모델을 쓸 수 있나요?",
@@ -2901,12 +3444,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Activepieces 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "주요 기능",
         "anchor": "what-is-activepieces"
       },
       {
         "label": "로컬 모델 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2954,6 +3513,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI인 부분은 에이전트, 채팅으로 만든 플로우, AI가 써 주는 단계이고, 트리거, 분기, 연동은 일반적인 자동화입니다.",
           "버전 0.95.0은 2026년 12월 14일에 공개되었습니다.",
           "저장소에는 아랍어, 독일어, 스페인어, 프랑스어, 일본어, 네덜란드어, 포르투갈어, 러시아어, 중국어 화면 번역이 들어 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "저장소, 문서, 요금 페이지를 바탕으로 하며 직접 테스트하지는 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -3016,7 +3581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최종 업데이트",
-            "Activepieces": "2026년 12월 23일"
+            "Activepieces": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -3038,6 +3603,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "항목": "개발사",
             "Activepieces": "Activepieces Inc.(오픈소스 프로젝트)"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Activepieces 설치 방법",
+        "content": [
+          "**단계는 Docker Compose 가이드를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "`docker compose version`을 확인합니다. v2가 필요하며 Windows는 WSL2 안에서 실행합니다.",
+          "설치할 폴더에서 `curl -fsSL https://get.activepieces.com | sh`를 실행합니다.",
+          "`docker compose -p activepieces ps`와 `curl http://localhost:8080/api/v1/health`로 확인한 뒤 `http://localhost:8080`을 엽니다.",
+          "생성된 `.env` 파일을 백업합니다.",
+          "모델은 Platform admin → AI Center → Providers에서 Other (OpenAI Compatible)에 기본 URL을 등록합니다(아래 요금제 조건 참고)."
         ]
       },
       "whatIs": {
@@ -3087,11 +3666,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**플랫폼 자체는 가볍고, 로컬 모델에는 메모리가 따로 필요합니다.**"
+        ],
+        "items": [
+          "**서버:** Docker Compose 가이드 기준 2 vCPU, RAM 4 GB 이상.",
+          "**소프트웨어:** Docker Compose v2, Windows는 WSL2.",
+          "**포트:** 기본 8080. 사용 중이면 `--port`를 씁니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**채팅으로 플로우 만들기.** 자동화를 설명하고 게시 전에 단계를 손봅니다.",
+          "**에이전트에게 맡기기.** 자연어로 작업과 사용할 통합을 알려 줍니다.",
+          "**MCP로 도구 공개.** Claude, ChatGPT, Cursor를 연결하며 관리자는 도구 그룹을 끌 수 있습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**`.env` 분실.** `AP_ENCRYPTION_KEY`가 없으면 저장된 연결을 복호화할 수 없습니다.",
+          "**구버전 `docker-compose` 사용.** 가이드에 따르면 동작하지 않습니다.",
+          "**수동 설치에서 빈 시크릿.** `openssl`이 없으면 `tools/deploy.sh`가 성공을 알리지만 값이 비어 있습니다.",
+          "**로컬 모델 연결 실패.** 문서에 따르면 사설·루프백 주소는 `AP_SSRF_ALLOW_LIST`에 넣지 않으면 차단됩니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**직접 호스팅이 플로우 데이터를 서버에 두는 것은, 연결한 모델과 서비스도 로컬일 때만입니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**직접 호스팅이 플로우 데이터를 서버에 두는 것은, 연결한 모델과 서비스도 로컬일 때만입니다.**"
         ],
         "items": [
           "추가한 클라우드 모델 제공자(관리 가이드는 Anthropic, OpenAI, Google Gemini 등을 나열)는 플로우와 에이전트가 보내는 프롬프트를 받습니다.",
@@ -3174,7 +3784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Activepieces는 에이전트와 MCP를 일반 연동의 부가 기능으로 쓰고 싶은, MIT 코어의 직접 호스팅 자동화를 원하는 팀에 어울리며 Docker를 다룰 수 있어야 합니다.",
-          "유의할 점: 모델이 포함되어 있지 않고, 로컬 모델 지원은 플랜과 에디션에 따라 다르며 PromptQuorum이 테스트하지 않았고, 엔터프라이즈 기능에는 라이선스가 필요하며, 엄격한 네트워크 모드를 설정하지 않으면 플로우의 코드가 워커의 네트워크에 접근할 수 있습니다."
+          "유의할 점: 모델이 포함되어 있지 않고, 로컬 모델 지원은 플랜과 에디션에 따라 다르며, 엔터프라이즈 기능에는 라이선스가 필요하고, 엄격한 네트워크 모드를 설정하지 않으면 플로우의 코드가 워커의 네트워크에 접근할 수 있습니다."
         ]
       },
       "sources": {
@@ -3201,5 +3811,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

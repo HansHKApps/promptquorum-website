@@ -56,6 +56,6 @@ export const app: ToolRecord = {
   compare: { realtime: true, cpuUsable: true, apiServer: true },
   verdict: 'Best for iPhone owners who already run Docker and want dictation through their own speech server; limited by Writing Tools text that can still go to Diction Cloud when the server has no AI model, a default pairing mode that accepts requests without a key, and an iPhone app whose source was not found.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-15',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/DictionLabs/Diction/releases',
 }

@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-en.webp",
-    "title": "dux Review: DuckDB Desktop App with a Local AI Model for Asking Questions About Your Data",
-    "seoTitle": "dux Review: Local AI for Your Data Files, DuckDB App",
+    "title": "dux DuckDB Review: Ask Your Files, See Every SQL Query",
+    "seoTitle": "dux DuckDB Review: Ask Your Files, See Every SQL Query",
     "intro": "dux is a free, MIT-licensed desktop app from the DuckDB Foundation for looking at and analysing your own data files. You ask questions in plain language and a model on your own computer answers with DuckDB queries; you can also write SQL or use the DuckDB command line in the same window. According to the project, nothing leaves your computer and the app has no telemetry. This review covers the model, privacy and limits.",
-    "metaDescription": "dux is a free MIT desktop app from the DuckDB Foundation: ask questions about CSV, Parquet or Excel files and a local AI model answers with DuckDB queries. Model, privacy and limits checked.",
-    "twitterDescription": "dux review: free MIT DuckDB desktop app that answers questions about your data files with a local AI model, no telemetry according to the project. Sources checked, not hands-on tested.",
+    "metaDescription": "dux review: free MIT app from the DuckDB Foundation. Ask CSV, Parquet or Excel files questions with a local model and see every SQL query it ran.",
+    "twitterDescription": "dux review: ask your data files questions on your own computer and check the SQL behind every answer. Setup, models and memory needs.",
     "audience": "Analysts, developers and data-curious users on a Mac or Windows PC who want to question CSV, Parquet, JSON or Excel files with a local model and need to know the hardware, privacy and licence facts.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux is a free, MIT-licensed desktop app from the DuckDB Foundation in which a model on your own computer answers plain-language questions about your data files with DuckDB queries; according to the project, your data, questions and answers never leave the computer and the app has no telemetry.** The model is a separate download, from about 2.7 GB, and the app offers none on computers with less than 16 GB of memory. This review rests on the repository and the foundation website, not on hands-on testing.",
+    "leadAnswerBlock": "**dux is a free DuckDB Foundation desktop app that answers plain-language questions about CSV, Parquet or Excel files with a local model, and lists the SQL queries behind every answer so you can check them.** According to the project, your data stays on your computer; the model is a separate download from about 2.7 GB and Ask needs 16 GB of memory.",
     "quickAnswerTop": {
       "en": {
         "question": "Does dux run its AI model locally?",
@@ -61,12 +61,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "How to Set Up dux",
+        "anchor": "setup"
+      },
+      {
         "label": "What It Does",
         "anchor": "what-is-dux"
       },
       {
         "label": "Editions and AI",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,6 +129,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ask mode uses a local model file that you download once (Qwen3.5 4B, 9B, 27B or 35B-A3B depending on your memory); no model is offered below 16 GB of memory.",
           "According to the project there is no telemetry, no account and no cloud inference; the app checks for updates about once a day and you can switch that off.",
           "The model only reads: statements that change data are shown as proposals and run only when you press Run This."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the repository and the foundation website; not hands-on tested."
+          }
         ]
       },
       "getIt": {
@@ -191,6 +213,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up dux",
+        "content": [
+          "**The steps follow the README.**"
+        ],
+        "numberedItems": [
+          "Download `dux.dmg` for Mac, or the x64 or ARM64 installer for Windows 11, from the releases page.",
+          "On a Mac, drag dux to Applications; on Windows, run the installer, which needs no administrator.",
+          "Open dux and press Get a Model… to download the model offered for your computer, or import a GGUF file.",
+          "Drop files or a folder on the start page, or try the bundled Palmer penguins sample.",
+          "Type a question in Ask mode and open the listed steps to read the SQL."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "What dux Does",
@@ -203,8 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Ask Mode and the Local Model",
         "content": [
-          "**Ask mode needs a model file that is not part of the download; the app offers one that fits your computer.** The README says the model runs in a helper process, writes DuckDB queries that run in a read-only transaction with limits on rows and time, and that you can import your own GGUF file.",
-          "PromptQuorum did not install dux or run a model with it."
+          "**Ask mode needs a model file that is not part of the download; the app offers one that fits your computer.** The README says the model runs in a helper process, writes DuckDB queries that run in a read-only transaction with limits on rows and time, and that you can import your own GGUF file."
         ],
         "columns": [
           "Item",
@@ -233,6 +268,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**Ask needs 16 GB of memory or more; the SQL editor and terminal work with less.**"
+        ],
+        "items": [
+          "**System:** macOS 13 or later on Apple silicon or Intel, or Windows 11 on x64 (AVX2) or ARM64.",
+          "**Memory for the model:** per the README, Qwen3.5 9B needs about 7.5 GB and the larger models 20.5 and 24 GB.",
+          "**Disk:** model downloads range from 2.7 GB (4B) to 22 GB (35B-A3B)."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Question a file.** Drop a CSV and ask which species is the heaviest.",
+          "**Ask for a chart.** For example: plot body mass against flipper length.",
+          "**Learn DuckDB.** Ask how to read a CSV file that uses semicolons; the answer comes from documentation inside the app."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Trusting an answer without its SQL.** The README says the small local model makes mistakes; read the listed queries.",
+          "**Model does not fit.** Close other apps or choose a smaller model under Models….",
+          "**Expecting a change to your files.** The model only reads; changes run only when you press Run This.",
+          "**Assuming nothing goes online.** Remote files and extensions are fetched when a query needs them; set the preview to Ask first or Off."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
@@ -242,8 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "The model download comes from Hugging Face when you press Download; the request carries the app name and version, and the file is checked against a SHA-256.",
           "Update checks go to GitHub about once a day and can be switched off in Settings; updates install only with your agreement and only if signed.",
-          "DuckDB extensions and remote files (https, s3) are fetched only when a query needs them; the request names DuckDB, its version and the kind of computer, and the remote preview can be set to Ask first or Off.",
-          "PromptQuorum did not inspect network traffic or verify these statements."
+          "DuckDB extensions and remote files (https, s3) are fetched only when a query needs them; the request names DuckDB, its version and the kind of computer, and the remote preview can be set to Ask first or Off."
         ]
       },
       "vsAlternatives": {
@@ -299,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "dux suits people on a recent Mac or a Windows 11 PC who want to question their own CSV, Parquet or Excel files with a local model, free and without an account, and who also use SQL.",
-          "The reservations: the project calls it a preview, the Windows version is newer and lacks some Mac features, Ask needs 16 GB of memory plus a multi-gigabyte model download, the small Windows model gets queries wrong more often per the README, and it was not hands-on tested."
+          "The reservations: the project calls it a preview, the Windows version is newer and lacks some Mac features, Ask needs 16 GB of memory plus a multi-gigabyte model download, the small Windows model gets queries wrong more often per the README."
         ]
       },
       "sources": {
@@ -320,9 +385,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "every SQL query shown with the answer",
+      "fact": "Every Ask answer lists the DuckDB queries it ran, per the README.",
+      "sourceUrl": "https://github.com/duckdb/dux",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/duckdb/dux"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -330,11 +402,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-de.webp",
-    "title": "dux im Test: DuckDB-Desktop-App mit lokalem KI-Modell für Fragen an Ihre Daten",
-    "seoTitle": "dux im Test: Lokale KI für Ihre Datendateien, DuckDB",
-    "intro": "dux ist eine kostenlose, MIT-lizenzierte Desktop-App der DuckDB Foundation zum Ansehen und Analysieren eigener Datendateien. Sie stellen Fragen in normaler Sprache, ein Modell auf Ihrem Rechner antwortet mit DuckDB-Abfragen; im selben Fenster können Sie auch SQL schreiben oder die DuckDB-Kommandozeile nutzen. Laut Projekt verlässt nichts den Rechner, und die App hat keine Telemetrie. Der Test behandelt Modell, Datenschutz und Grenzen.",
-    "metaDescription": "dux ist eine kostenlose MIT-Desktop-App der DuckDB Foundation: Fragen zu CSV-, Parquet- oder Excel-Dateien beantwortet ein lokales KI-Modell mit DuckDB-Abfragen. Modell, Datenschutz und Grenzen geprüft.",
-    "twitterDescription": "dux im Test: kostenlose MIT-DuckDB-Desktop-App, die Fragen zu Ihren Datendateien mit lokalem KI-Modell beantwortet, laut Projekt ohne Telemetrie. Quellen geprüft, nicht praktisch getestet.",
+    "title": "dux DuckDB Review: Dateien befragen, SQL immer sehen",
+    "seoTitle": "dux DuckDB Review: Dateien befragen, SQL immer sehen",
+    "intro": "dux ist eine kostenlose, MIT-lizenzierte Desktop-App der DuckDB Foundation zum Ansehen und Analysieren eigener Datendateien. Sie stellen Fragen in normaler Sprache, ein Modell auf Ihrem Rechner antwortet mit DuckDB-Abfragen; im selben Fenster können Sie auch SQL schreiben oder die DuckDB-Kommandozeile nutzen. Laut Projekt verlässt nichts den Rechner, und die App hat keine Telemetrie. Die Rezension behandelt Modell, Datenschutz und Grenzen.",
+    "metaDescription": "dux Review: freie MIT-App der DuckDB Foundation. Fragen an CSV, Parquet oder Excel per lokalem Modell, mit allen SQL-Abfragen zur Kontrolle.",
+    "twitterDescription": "dux Review: Datendateien am eigenen Rechner befragen und das SQL hinter jeder Antwort prüfen. Einrichtung, Modelle und Arbeitsspeicher.",
     "audience": "Analysten, Entwickler und Daten-Interessierte auf Mac oder Windows-PC, die CSV-, Parquet-, JSON- oder Excel-Dateien mit einem lokalen Modell befragen wollen und Hardware-, Datenschutz- und Lizenzfakten brauchen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -349,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux ist eine kostenlose, MIT-lizenzierte Desktop-App der DuckDB Foundation, in der ein Modell auf Ihrem eigenen Rechner Fragen zu Ihren Datendateien mit DuckDB-Abfragen beantwortet; laut Projekt verlassen Daten, Fragen und Antworten den Rechner nie, und die App hat keine Telemetrie.** Das Modell ist ein separater Download ab etwa 2,7 GB, und auf Rechnern mit weniger als 16 GB Arbeitsspeicher bietet die App keines an. Der Test beruht auf Repository und Stiftungs-Website, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**dux ist eine kostenlose Desktop-App der DuckDB Foundation, die Fragen in normaler Sprache zu CSV-, Parquet- oder Excel-Dateien mit einem lokalen Modell beantwortet und zu jeder Antwort die SQL-Abfragen auflistet.** Laut Projekt bleiben die Daten auf Ihrem Rechner; das Modell ist ein separater Download ab etwa 2,7 GB und Ask braucht 16 GB Arbeitsspeicher.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft das KI-Modell von dux lokal?",
@@ -376,12 +448,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "dux einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Was die App kann",
         "anchor": "what-is-dux"
       },
       {
         "label": "Editionen und KI",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -428,6 +516,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Der Ask-Modus nutzt eine lokale Modelldatei, die Sie einmal laden (Qwen3.5 4B, 9B, 27B oder 35B-A3B je nach Speicher); unter 16 GB Arbeitsspeicher wird kein Modell angeboten.",
           "Laut Projekt gibt es keine Telemetrie, kein Konto und keine Cloud-Inferenz; die App prüft etwa einmal täglich auf Updates, was sich abschalten lässt.",
           "Das Modell liest nur: Anweisungen, die Daten ändern, werden als Vorschlag gezeigt und erst mit „Run This“ ausgeführt."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Repository und Website der Stiftung; nicht praktisch getestet."
+          }
         ]
       },
       "getIt": {
@@ -506,6 +600,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "dux einrichten",
+        "content": [
+          "**Die Schritte folgen der README.**"
+        ],
+        "numberedItems": [
+          "`dux.dmg` für den Mac oder den x64- bzw. ARM64-Installer für Windows 11 von der Release-Seite laden.",
+          "Am Mac dux in den Programme-Ordner ziehen; unter Windows den Installer starten, er braucht keine Administratorrechte.",
+          "dux öffnen und über Get a Model… das angebotene Modell laden oder eine GGUF-Datei importieren.",
+          "Dateien oder Ordner auf die Startseite ziehen oder das Beispiel Palmer Penguins nutzen.",
+          "Im Modus Ask eine Frage stellen und die aufgelisteten Schritte mit dem SQL ansehen."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "Was dux kann",
@@ -518,8 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Ask-Modus und lokales Modell",
         "content": [
-          "**Der Ask-Modus braucht eine Modelldatei, die nicht zum Download gehört; die App bietet eine passend zu Ihrem Rechner an.** Laut README läuft das Modell in einem Hilfsprozess, schreibt DuckDB-Abfragen, die in einer schreibgeschützten Transaktion mit Zeilen- und Zeitlimit laufen, und eine eigene GGUF-Datei lässt sich importieren.",
-          "PromptQuorum hat dux nicht installiert und kein Modell damit betrieben."
+          "**Der Ask-Modus braucht eine Modelldatei, die nicht zum Download gehört; die App bietet eine passend zu Ihrem Rechner an.** Laut README läuft das Modell in einem Hilfsprozess, schreibt DuckDB-Abfragen, die in einer schreibgeschützten Transaktion mit Zeilen- und Zeitlimit laufen, und eine eigene GGUF-Datei lässt sich importieren."
         ],
         "columns": [
           "Punkt",
@@ -548,6 +655,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Ask braucht mindestens 16 GB Arbeitsspeicher; SQL-Editor und Terminal laufen auch mit weniger.**"
+        ],
+        "items": [
+          "**System:** macOS 13 oder neuer (Apple Silicon oder Intel) oder Windows 11 auf x64 (AVX2) bzw. ARM64.",
+          "**Speicher für das Modell:** Laut README braucht Qwen3.5 9B etwa 7,5 GB, die größeren Modelle 20,5 und 24 GB.",
+          "**Festplatte:** Modell-Downloads von 2,7 GB (4B) bis 22 GB (35B-A3B)."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Eine Datei befragen.** CSV ablegen und nach der schwersten Art fragen.",
+          "**Diagramm anfordern.** Zum Beispiel Körpermasse gegen Flossenlänge darstellen.",
+          "**DuckDB lernen.** Fragen, wie man eine CSV mit Semikolons liest; die Antwort kommt aus der Dokumentation in der App."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Antwort ohne SQL glauben.** Laut README macht das kleine lokale Modell Fehler; lesen Sie die Abfragen.",
+          "**Modell passt nicht.** Andere Apps schließen oder unter Models… ein kleineres Modell wählen.",
+          "**Änderungen an Dateien erwarten.** Das Modell liest nur; Änderungen laufen erst nach Run This.",
+          "**Annehmen, nichts gehe online.** Entfernte Dateien und Erweiterungen werden bei Bedarf geladen; Vorschau auf Ask first oder Off stellen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
@@ -557,8 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Der Modell-Download kommt von Hugging Face, wenn Sie auf „Download“ klicken; die Anfrage enthält App-Name und Version, die Datei wird gegen eine SHA-256-Prüfsumme geprüft.",
           "Update-Prüfungen gehen etwa einmal täglich an GitHub und lassen sich in den Einstellungen abschalten; Updates werden nur mit Ihrer Zustimmung und nur signiert installiert.",
-          "DuckDB-Erweiterungen und Remote-Dateien (https, s3) werden nur geladen, wenn eine Abfrage sie braucht; die Anfrage nennt DuckDB, Version und Rechnertyp, die Remote-Vorschau lässt sich auf „Ask first“ oder „Off“ stellen.",
-          "PromptQuorum hat den Netzwerkverkehr nicht untersucht und diese Angaben nicht überprüft."
+          "DuckDB-Erweiterungen und Remote-Dateien (https, s3) werden nur geladen, wenn eine Abfrage sie braucht; die Anfrage nennt DuckDB, Version und Rechnertyp, die Remote-Vorschau lässt sich auf „Ask first“ oder „Off“ stellen."
         ]
       },
       "vsAlternatives": {
@@ -614,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "dux eignet sich für Menschen mit aktuellem Mac oder Windows-11-PC, die eigene CSV-, Parquet- oder Excel-Dateien mit lokalem Modell befragen wollen, kostenlos und ohne Konto, und die auch SQL nutzen.",
-          "Die Vorbehalte: Das Projekt nennt es eine Vorschau, die Windows-Version ist neuer und hat weniger Funktionen als die Mac-Version, Ask braucht 16 GB Arbeitsspeicher und einen Modell-Download von mehreren Gigabyte, das kleine Windows-Modell antwortet laut README öfter falsch, und es wurde nicht praktisch getestet."
+          "Die Vorbehalte: Das Projekt nennt es eine Vorschau, die Windows-Version ist neuer und hat weniger Funktionen als die Mac-Version, Ask braucht 16 GB Arbeitsspeicher und einen Modell-Download von mehreren Gigabyte, das kleine Windows-Modell antwortet laut README öfter falsch."
         ]
       },
       "sources": {
@@ -631,13 +768,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Chat2DB im Test](/de/power-local-llm/chat2db-review) — ein KI-SQL-Client.",
+          "[Chat2DB Review](/de/power-local-llm/chat2db-review) — ein KI-SQL-Client.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -645,11 +782,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-es.webp",
-    "title": "Reseña de dux: app de escritorio de DuckDB con modelo de IA local para preguntar sobre tus datos",
-    "seoTitle": "Reseña de dux: IA local para tus archivos de datos, DuckDB",
+    "title": "dux DuckDB Review: pregunta a tus archivos y mira el SQL",
+    "seoTitle": "dux DuckDB Review: pregunta a tus archivos y mira el SQL",
     "intro": "dux es una app de escritorio gratuita con licencia MIT de la DuckDB Foundation para ver y analizar tus propios archivos de datos. Haces preguntas en lenguaje natural y un modelo en tu equipo responde con consultas de DuckDB; en la misma ventana también puedes escribir SQL o usar la línea de comandos de DuckDB. Según el proyecto, nada sale de tu equipo y la app no tiene telemetría. Esta reseña cubre el modelo, la privacidad y los límites.",
-    "metaDescription": "dux es una app de escritorio MIT gratuita de la DuckDB Foundation: haz preguntas sobre archivos CSV, Parquet o Excel y un modelo de IA local responde con consultas de DuckDB. Modelo, privacidad y límites revisados.",
-    "twitterDescription": "Reseña de dux: app de escritorio MIT de DuckDB que responde preguntas sobre tus archivos de datos con un modelo de IA local, sin telemetría según el proyecto. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "dux Review: app MIT gratuita de la DuckDB Foundation. Pregunta a tus CSV o Excel con un modelo local y revisa cada consulta SQL que ejecuta.",
+    "twitterDescription": "dux Review: pregunta a tus archivos en tu equipo y comprueba el SQL de cada respuesta. Instalación, modelos y memoria.",
     "audience": "Analistas, desarrolladores y curiosos de los datos con Mac o PC con Windows que quieren consultar archivos CSV, Parquet, JSON o Excel con un modelo local y necesitan datos de hardware, privacidad y licencia.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -664,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux es una app de escritorio gratuita con licencia MIT de la DuckDB Foundation en la que un modelo de tu propio equipo responde con consultas de DuckDB a preguntas en lenguaje natural sobre tus archivos de datos; según el proyecto, tus datos, preguntas y respuestas nunca salen del equipo y la app no tiene telemetría.** El modelo es una descarga aparte, desde unos 2,7 GB, y la app no ofrece ninguno en equipos con menos de 16 GB de memoria. Esta reseña se basa en el repositorio y el sitio de la fundación, no en pruebas prácticas.",
+    "leadAnswerBlock": "**dux es una app de escritorio gratuita de la DuckDB Foundation que responde preguntas en lenguaje natural sobre archivos CSV, Parquet o Excel con un modelo local, y muestra las consultas SQL de cada respuesta para que las compruebes.** Según el proyecto, tus datos se quedan en tu equipo; el modelo se descarga aparte (desde unos 2,7 GB) y Ask necesita 16 GB de memoria.",
     "quickAnswerTop": {
       "es": {
         "question": "¿dux ejecuta su modelo de IA en local?",
@@ -691,12 +828,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Cómo instalar dux",
+        "anchor": "setup"
+      },
+      {
         "label": "Qué hace",
         "anchor": "what-is-dux"
       },
       {
         "label": "Ediciones e IA",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -743,6 +896,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El modo Ask usa un archivo de modelo local que descargas una vez (Qwen3.5 4B, 9B, 27B o 35B-A3B según tu memoria); con menos de 16 GB de memoria no se ofrece modelo.",
           "Según el proyecto no hay telemetría, cuenta ni inferencia en la nube; la app busca actualizaciones una vez al día aproximadamente y puedes desactivarlo.",
           "El modelo solo lee: las sentencias que cambian datos se muestran como propuesta y solo se ejecutan al pulsar «Run This»."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en el repositorio y la web de la fundación; no probado en la práctica."
+          }
         ]
       },
       "getIt": {
@@ -821,6 +980,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar dux",
+        "content": [
+          "**Los pasos siguen el README.**"
+        ],
+        "numberedItems": [
+          "Descarga `dux.dmg` para Mac, o el instalador x64 o ARM64 para Windows 11, desde la página de versiones.",
+          "En Mac, arrastra dux a Aplicaciones; en Windows, ejecuta el instalador, sin permisos de administrador.",
+          "Abre dux y pulsa Get a Model… para el modelo que ofrece, o importa un archivo GGUF.",
+          "Suelta archivos o una carpeta en la página de inicio, o prueba el ejemplo Palmer penguins.",
+          "Escribe una pregunta en modo Ask y abre los pasos para leer el SQL."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "Qué hace dux",
@@ -833,8 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Modo Ask y modelo local",
         "content": [
-          "**El modo Ask necesita un archivo de modelo que no forma parte de la descarga; la app ofrece uno adecuado a tu equipo.** Según el README, el modelo se ejecuta en un proceso auxiliar, escribe consultas de DuckDB que corren en una transacción de solo lectura con límites de filas y tiempo, y puedes importar tu propio archivo GGUF.",
-          "PromptQuorum no instaló dux ni ejecutó ningún modelo con él."
+          "**El modo Ask necesita un archivo de modelo que no forma parte de la descarga; la app ofrece uno adecuado a tu equipo.** Según el README, el modelo se ejecuta en un proceso auxiliar, escribe consultas de DuckDB que corren en una transacción de solo lectura con límites de filas y tiempo, y puedes importar tu propio archivo GGUF."
         ],
         "columns": [
           "Elemento",
@@ -863,6 +1035,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Ask necesita al menos 16 GB de memoria; el editor SQL y el terminal funcionan con menos.**"
+        ],
+        "items": [
+          "**Sistema:** macOS 13 o posterior (Apple Silicon o Intel), o Windows 11 en x64 (AVX2) o ARM64.",
+          "**Memoria del modelo:** según el README, Qwen3.5 9B necesita unos 7,5 GB y los mayores 20,5 y 24 GB.",
+          "**Disco:** descargas de 2,7 GB (4B) a 22 GB (35B-A3B)."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Preguntar a un archivo.** Suelta un CSV y pregunta qué especie pesa más.",
+          "**Pedir un gráfico.** Por ejemplo, masa corporal frente a longitud de la aleta.",
+          "**Aprender DuckDB.** Pregunta cómo leer un CSV con punto y coma; la respuesta sale de la documentación de la app."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Creer una respuesta sin su SQL.** Según el README, el modelo local pequeño comete errores; lee las consultas.",
+          "**El modelo no cabe.** Cierra otras apps o elige uno menor en Models….",
+          "**Esperar cambios en tus archivos.** El modelo solo lee; los cambios se ejecutan al pulsar Run This.",
+          "**Dar por hecho que nada sale a la red.** Los archivos remotos y las extensiones se descargan si hace falta; pon la vista previa en Ask first u Off."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
@@ -872,8 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "La descarga del modelo viene de Hugging Face cuando pulsas Download; la solicitud lleva el nombre y la versión de la app y el archivo se comprueba con un SHA-256.",
           "Las comprobaciones de actualizaciones van a GitHub aproximadamente una vez al día y se pueden desactivar en Ajustes; las actualizaciones solo se instalan con tu acuerdo y si están firmadas.",
-          "Las extensiones de DuckDB y los archivos remotos (https, s3) solo se descargan cuando una consulta los necesita; la solicitud indica DuckDB, su versión y el tipo de equipo, y la vista previa remota puede ponerse en «Ask first» u «Off».",
-          "PromptQuorum no inspeccionó el tráfico de red ni verificó estas afirmaciones."
+          "Las extensiones de DuckDB y los archivos remotos (https, s3) solo se descargan cuando una consulta los necesita; la solicitud indica DuckDB, su versión y el tipo de equipo, y la vista previa remota puede ponerse en «Ask first» u «Off»."
         ]
       },
       "vsAlternatives": {
@@ -929,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "dux encaja con quienes tienen un Mac reciente o un PC con Windows 11 y quieren consultar sus propios archivos CSV, Parquet o Excel con un modelo local, gratis y sin cuenta, y que además usan SQL.",
-          "Las reservas: el proyecto lo llama versión preliminar, la versión de Windows es más reciente y le faltan funciones de la de Mac, Ask exige 16 GB de memoria y una descarga de varios gigabytes, el modelo pequeño de Windows falla más en las consultas según el README y no se probó en la práctica."
+          "Las reservas: el proyecto lo llama versión preliminar, la versión de Windows es más reciente y le faltan funciones de la de Mac, Ask exige 16 GB de memoria y una descarga de varios gigabytes."
         ]
       },
       "sources": {
@@ -952,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -960,11 +1162,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-fr.webp",
-    "title": "Test de dux : appli de bureau DuckDB avec modèle d’IA local pour interroger vos données",
-    "seoTitle": "Test de dux : IA locale pour vos fichiers de données, DuckDB",
-    "intro": "dux est une appli de bureau gratuite sous licence MIT de la DuckDB Foundation pour consulter et analyser vos propres fichiers de données. Vous posez des questions en langage naturel et un modèle sur votre ordinateur répond par des requêtes DuckDB ; dans la même fenêtre, vous pouvez aussi écrire du SQL ou utiliser la ligne de commande DuckDB. Selon le projet, rien ne quitte votre ordinateur et l’appli n’a pas de télémétrie. Ce test couvre le modèle, la confidentialité et les limites.",
-    "metaDescription": "dux est une appli de bureau MIT gratuite de la DuckDB Foundation : posez des questions sur des fichiers CSV, Parquet ou Excel et un modèle d’IA local répond par des requêtes DuckDB. Modèle, confidentialité et limites vérifiés.",
-    "twitterDescription": "Test de dux : appli de bureau MIT de DuckDB qui répond aux questions sur vos fichiers de données avec un modèle d’IA local, sans télémétrie selon le projet. Sources vérifiées, non testé en pratique.",
+    "title": "dux DuckDB Review : interrogez vos fichiers, voyez le SQL",
+    "seoTitle": "dux DuckDB Review : interrogez vos fichiers, voyez le SQL",
+    "intro": "dux est une appli de bureau gratuite sous licence MIT de la DuckDB Foundation pour consulter et analyser vos propres fichiers de données. Vous posez des questions en langage naturel et un modèle sur votre ordinateur répond par des requêtes DuckDB ; dans la même fenêtre, vous pouvez aussi écrire du SQL ou utiliser la ligne de commande DuckDB. Selon le projet, rien ne quitte votre ordinateur et l’appli n’a pas de télémétrie. Cet article couvre le modèle, la confidentialité et les limites.",
+    "metaDescription": "dux Review : appli MIT gratuite de la DuckDB Foundation. Posez des questions à vos CSV ou Excel avec un modèle local et voyez chaque requête SQL.",
+    "twitterDescription": "dux Review : interrogez vos fichiers sur votre ordinateur et vérifiez le SQL de chaque réponse. Installation, modèles et mémoire.",
     "audience": "Analystes, développeurs et curieux des données sur Mac ou PC Windows qui veulent interroger des fichiers CSV, Parquet, JSON ou Excel avec un modèle local et ont besoin des faits sur le matériel, la confidentialité et la licence.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -979,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux est une appli de bureau gratuite sous licence MIT de la DuckDB Foundation dans laquelle un modèle de votre propre ordinateur répond par des requêtes DuckDB à des questions en langage naturel sur vos fichiers de données ; selon le projet, vos données, vos questions et les réponses ne quittent jamais l’ordinateur et l’appli n’a pas de télémétrie.** Le modèle est un téléchargement à part, à partir d’environ 2,7 Go, et l’appli n’en propose aucun sur les ordinateurs de moins de 16 Go de mémoire. Ce test repose sur le dépôt et le site de la fondation, pas sur un test pratique.",
+    "leadAnswerBlock": "**dux est une application de bureau gratuite de la DuckDB Foundation qui répond en langage courant aux questions sur vos fichiers CSV, Parquet ou Excel avec un modèle local, et affiche les requêtes SQL de chaque réponse.** Selon le projet, vos données restent sur votre ordinateur ; le modèle se télécharge à part (dès 2,7 Go environ) et Ask exige 16 Go de mémoire.",
     "quickAnswerTop": {
       "fr": {
         "question": "dux exécute-t-il son modèle d’IA en local ?",
@@ -1006,12 +1208,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Installer dux",
+        "anchor": "setup"
+      },
+      {
         "label": "Ce que fait l’appli",
         "anchor": "what-is-dux"
       },
       {
         "label": "Éditions et IA",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1058,6 +1276,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le mode Ask utilise un fichier de modèle local téléchargé une fois (Qwen3.5 4B, 9B, 27B ou 35B-A3B selon la mémoire) ; sous 16 Go de mémoire, aucun modèle n’est proposé.",
           "Selon le projet, il n’y a ni télémétrie, ni compte, ni inférence dans le cloud ; l’appli cherche des mises à jour environ une fois par jour, ce qui peut être désactivé.",
           "Le modèle ne fait que lire : les instructions qui modifient des données sont présentées comme proposition et ne s’exécutent qu’avec « Run This »."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "D’après le dépôt et le site de la fondation ; non testé en pratique."
+          }
         ]
       },
       "getIt": {
@@ -1136,6 +1360,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer dux",
+        "content": [
+          "**Les étapes suivent le README.**"
+        ],
+        "numberedItems": [
+          "Téléchargez `dux.dmg` pour Mac, ou l’installateur x64 ou ARM64 pour Windows 11, depuis la page des versions.",
+          "Sur Mac, glissez dux dans Applications ; sous Windows, lancez l’installateur, sans droits administrateur.",
+          "Ouvrez dux et choisissez Get a Model… pour le modèle proposé, ou importez un fichier GGUF.",
+          "Déposez des fichiers ou un dossier sur la page d’accueil, ou essayez l’exemple Palmer penguins.",
+          "Posez une question en mode Ask et ouvrez les étapes pour lire le SQL."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "Ce que fait dux",
@@ -1148,8 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Mode Ask et modèle local",
         "content": [
-          "**Le mode Ask exige un fichier de modèle qui ne fait pas partie du téléchargement ; l’appli en propose un adapté à votre ordinateur.** Selon le README, le modèle tourne dans un processus auxiliaire, écrit des requêtes DuckDB exécutées dans une transaction en lecture seule avec limites de lignes et de temps, et vous pouvez importer votre propre fichier GGUF.",
-          "PromptQuorum n’a pas installé dux ni fait tourner de modèle avec."
+          "**Le mode Ask exige un fichier de modèle qui ne fait pas partie du téléchargement ; l’appli en propose un adapté à votre ordinateur.** Selon le README, le modèle tourne dans un processus auxiliaire, écrit des requêtes DuckDB exécutées dans une transaction en lecture seule avec limites de lignes et de temps, et vous pouvez importer votre propre fichier GGUF."
         ],
         "columns": [
           "Élément",
@@ -1178,6 +1415,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Ask demande au moins 16 Go de mémoire ; l’éditeur SQL et le terminal marchent avec moins.**"
+        ],
+        "items": [
+          "**Système :** macOS 13 ou plus (Apple Silicon ou Intel), ou Windows 11 en x64 (AVX2) ou ARM64.",
+          "**Mémoire du modèle :** selon le README, Qwen3.5 9B demande environ 7,5 Go, les plus grands 20,5 et 24 Go.",
+          "**Disque :** de 2,7 Go (4B) à 22 Go (35B-A3B) de téléchargement."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Interroger un fichier.** Déposez un CSV et demandez quelle espèce est la plus lourde.",
+          "**Demander un graphique.** Par exemple la masse en fonction de la longueur de la nageoire.",
+          "**Apprendre DuckDB.** Demandez comment lire un CSV à points-virgules ; la réponse vient de la documentation intégrée."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Croire une réponse sans son SQL.** Selon le README, le petit modèle local se trompe ; lisez les requêtes.",
+          "**Modèle trop gros.** Fermez d’autres applications ou choisissez un modèle plus petit dans Models….",
+          "**Attendre une modification des fichiers.** Le modèle ne fait que lire ; un changement ne s’exécute qu’avec Run This.",
+          "**Penser que rien ne passe en ligne.** Les fichiers distants et extensions sont chargés au besoin ; réglez l’aperçu sur Ask first ou Off."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
@@ -1187,8 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Le téléchargement du modèle vient de Hugging Face quand vous cliquez sur Download ; la requête porte le nom et la version de l’appli, et le fichier est vérifié par SHA-256.",
           "Les vérifications de mise à jour vont vers GitHub environ une fois par jour et peuvent être désactivées dans les réglages ; une mise à jour ne s’installe qu’avec votre accord et si elle est signée.",
-          "Les extensions DuckDB et les fichiers distants (https, s3) ne sont récupérés que si une requête en a besoin ; la requête indique DuckDB, sa version et le type d’ordinateur, et l’aperçu distant peut être réglé sur « Ask first » ou « Off ».",
-          "PromptQuorum n’a pas inspecté le trafic réseau ni vérifié ces affirmations."
+          "Les extensions DuckDB et les fichiers distants (https, s3) ne sont récupérés que si une requête en a besoin ; la requête indique DuckDB, sa version et le type d’ordinateur, et l’aperçu distant peut être réglé sur « Ask first » ou « Off »."
         ]
       },
       "vsAlternatives": {
@@ -1244,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "dux convient aux personnes avec un Mac récent ou un PC Windows 11 qui veulent interroger leurs propres fichiers CSV, Parquet ou Excel avec un modèle local, gratuitement et sans compte, et qui utilisent aussi le SQL.",
-          "Les réserves : le projet parle de préversion, la version Windows est plus récente et manque de fonctions de la version Mac, Ask exige 16 Go de mémoire et un téléchargement de plusieurs gigaoctets, le petit modèle Windows se trompe plus souvent selon le README, et il n’a pas été testé en pratique."
+          "Les réserves : le projet parle de préversion, la version Windows est plus récente et manque de fonctions de la version Mac, Ask exige 16 Go de mémoire et un téléchargement de plusieurs gigaoctets, le petit modèle Windows se trompe plus souvent selon le README."
         ]
       },
       "sources": {
@@ -1267,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1275,11 +1542,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-ja.webp",
-    "title": "duxレビュー：データについて質問できるローカルAIモデル搭載のDuckDBデスクトップアプリ",
-    "seoTitle": "duxレビュー：データファイル向けローカルAI、DuckDB",
+    "title": "dux DuckDBレビュー：ファイルに質問し、SQLを確認",
+    "seoTitle": "dux DuckDBレビュー：ファイルに質問し、SQLを確認",
     "intro": "duxは、DuckDB Foundationが提供する無料のMITライセンスのデスクトップアプリで、手元のデータファイルを見て分析するためのものです。自然な言葉で質問すると、自分のコンピューター上のモデルがDuckDBのクエリで答えます。同じウィンドウでSQLを書いたり、DuckDBのコマンドラインを使うこともできます。プロジェクトによると、データは端末の外に出ず、テレメトリもありません。このレビューでは、モデル、プライバシー、制約を確認します。",
-    "metaDescription": "duxはDuckDB Foundationの無料MITデスクトップアプリ。CSV、Parquet、Excelファイルについて質問すると、ローカルAIモデルがDuckDBクエリで回答します。モデル、プライバシー、制約を確認。",
-    "twitterDescription": "duxレビュー：データファイルへの質問にローカルAIモデルで答える、無料のMITのDuckDBデスクトップアプリ。プロジェクトによるとテレメトリなし。出典を確認済み、実機テストは未実施。",
+    "metaDescription": "duxレビュー：DuckDB Foundationの無料MITアプリ。ローカルモデルでCSVやExcelに質問し、実行されたSQLをすべて確認できます。",
+    "twitterDescription": "duxレビュー：自分のPCでデータファイルに質問し、回答のSQLを確認。導入手順、モデル、必要メモリ。",
     "audience": "MacまたはWindows PCで、CSV、Parquet、JSON、Excelのファイルをローカルモデルで問い合わせたく、ハードウェア、プライバシー、ライセンスの事実を知りたいアナリスト、開発者、データに関心のある方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1294,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**duxは、DuckDB Foundationが提供する無料のMITライセンスのデスクトップアプリで、自分のコンピューター上のモデルがデータファイルへの自然な言葉の質問にDuckDBのクエリで答えます。プロジェクトによると、データ、質問、回答は端末の外に出ず、テレメトリもありません。** モデルは別ダウンロードで約2.7 GBから、メモリが16 GB未満のコンピューターではアプリはモデルを提案しません。このレビューはリポジトリと財団のサイトに基づいており、実機テストは行っていません。",
+    "leadAnswerBlock": "**duxはDuckDB Foundationの無料デスクトップアプリで、CSV・Parquet・Excelへの質問にローカルモデルが答え、各回答の裏で実行したSQLクエリを一覧表示するので自分で確かめられます。**プロジェクトによると、データは端末内にとどまります。モデルは別途ダウンロード（約2.7 GBから）で、Askには16 GBのメモリが必要です。",
     "quickAnswerTop": {
       "ja": {
         "question": "duxはAIモデルをローカルで動かしますか？",
@@ -1321,12 +1588,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "duxの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "できること",
         "anchor": "what-is-dux"
       },
       {
         "label": "エディションとAI",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1373,6 +1656,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Askモードは一度ダウンロードするローカルのモデルファイルを使います（メモリに応じてQwen3.5 4B、9B、27B、35B-A3B）。メモリ16 GB未満ではモデルは提案されません。",
           "プロジェクトによると、テレメトリ、アカウント、クラウド推論はなく、アプリは1日に約1回アップデートを確認します（オフにできます）。",
           "モデルは読み取りのみ。データを変更する文は提案として表示され、「Run This」を押したときだけ実行されます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "リポジトリと財団のサイトに基づく内容で、実機テストはしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1451,6 +1740,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "duxの導入手順",
+        "content": [
+          "**手順はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "リリースページからMac用`dux.dmg`、またはWindows 11用のx64かARM64インストーラーを入手します。",
+          "Macは`アプリケーション`へドラッグ、Windowsはインストーラーを実行します（管理者権限は不要）。",
+          "duxを開き、Get a Model…で提示されたモデルを取得するか、GGUFファイルを取り込みます。",
+          "開始画面にファイルやフォルダをドロップするか、付属のPalmer penguinsを試します。",
+          "Askモードで質問し、手順を開いてSQLを確認します。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "duxでできること",
@@ -1463,8 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Askモードとローカルモデル",
         "content": [
-          "**Askモードにはダウンロードに含まれないモデルファイルが必要で、アプリがコンピューターに合うものを提案します。** READMEによると、モデルはヘルパープロセスで動き、行数と時間に上限のある読み取り専用トランザクションで実行されるDuckDBクエリを書き、手持ちのGGUFファイルをインポートすることもできます。",
-          "PromptQuorumはduxをインストールしておらず、モデルを動かしてもいません。"
+          "**Askモードにはダウンロードに含まれないモデルファイルが必要で、アプリがコンピューターに合うものを提案します。** READMEによると、モデルはヘルパープロセスで動き、行数と時間に上限のある読み取り専用トランザクションで実行されるDuckDBクエリを書き、手持ちのGGUFファイルをインポートすることもできます。"
         ],
         "columns": [
           "項目",
@@ -1493,6 +1795,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**Askには16 GB以上のメモリが必要です。SQLエディタとターミナルはそれ未満でも使えます。**"
+        ],
+        "items": [
+          "**OS：**macOS 13以降（Apple SiliconかIntel）、またはWindows 11（x64はAVX2、ARM64）。",
+          "**モデルのメモリ：**READMEによるとQwen3.5 9Bは約7.5 GB、より大きいモデルは20.5 GBと24 GB。",
+          "**ディスク：**モデルは2.7 GB（4B）〜22 GB（35B-A3B）。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**ファイルに質問。**CSVを置き、最も重い種を尋ねます。",
+          "**グラフを依頼。**体重と翼の長さの散布図などです。",
+          "**DuckDBを学ぶ。**セミコロン区切りCSVの読み方を尋ねると、アプリ内の文書から答えます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**SQLを見ずに信じる。**READMEによると小型のローカルモデルは誤ります。クエリを読んでください。",
+          "**モデルが入らない。**他のアプリを閉じるか、Models…で小さいモデルを選びます。",
+          "**ファイルが変わると思う。**モデルは読むだけで、変更はRun Thisを押すと実行されます。",
+          "**何もオンラインに出ないと思う。**リモートファイルや拡張は必要時に取得します。プレビューをAsk firstかOffに。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
@@ -1502,8 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "モデルのダウンロードは「Download」を押したときにHugging Faceから行われます。リクエストにはアプリ名とバージョンが含まれ、ファイルはSHA-256で検証されます。",
           "アップデートの確認は1日に約1回GitHubへ送られ、設定でオフにできます。アップデートは同意があり、署名されている場合のみインストールされます。",
-          "DuckDB拡張機能とリモートファイル（https、s3）は、クエリが必要としたときだけ取得されます。リクエストにはDuckDB、そのバージョン、コンピューターの種類が含まれ、リモートプレビューは「Ask first」や「Off」に設定できます。",
-          "PromptQuorumはネットワーク通信を検査しておらず、これらの記述も検証していません。"
+          "DuckDB拡張機能とリモートファイル（https、s3）は、クエリが必要としたときだけ取得されます。リクエストにはDuckDB、そのバージョン、コンピューターの種類が含まれ、リモートプレビューは「Ask first」や「Off」に設定できます。"
         ]
       },
       "vsAlternatives": {
@@ -1559,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "duxは、新しめのMacまたはWindows 11のPCで、自分のCSV、Parquet、Excelファイルをローカルモデルで、無料かつアカウントなしで問い合わせたい人、SQLも使う人に向いています。",
-          "留意点：プロジェクト自身がプレビュー版としていること、Windows版は新しくMac版の機能が一部ないこと、Askにはメモリ16 GBと数GBのモデルダウンロードが必要なこと、READMEによるとWindowsの小さなモデルはクエリを間違えやすいこと、そして実機テストを行っていないことです。"
+          "留意点：プロジェクト自身がプレビュー版としていること、Windows版は新しくMac版の機能が一部ないこと、Askにはメモリ16 GBと数GBのモデルダウンロードが必要なこと、READMEによるとWindowsの小さなモデルはクエリを間違えやすいことです。"
         ]
       },
       "sources": {
@@ -1582,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1590,11 +1922,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-zh.webp",
-    "title": "dux 评测：自带本地 AI 模型、可就数据提问的 DuckDB 桌面应用",
-    "seoTitle": "dux 评测：数据文件的本地 AI，DuckDB 应用",
+    "title": "dux DuckDB 评测：向文件提问，看到每条 SQL",
+    "seoTitle": "dux DuckDB 评测：向文件提问，看到每条 SQL",
     "intro": "dux 是 DuckDB Foundation 推出的免费 MIT 许可桌面应用，用于查看和分析你自己的数据文件。你用自然语言提问，本机上的模型用 DuckDB 查询来回答；同一窗口里也可以写 SQL 或使用 DuckDB 命令行。据项目介绍，数据不会离开你的电脑，应用也没有遥测。本文介绍模型、隐私和局限。",
-    "metaDescription": "dux 是 DuckDB Foundation 的免费 MIT 桌面应用：就 CSV、Parquet 或 Excel 文件提问，本地 AI 模型用 DuckDB 查询作答。已核对模型、隐私和局限。",
-    "twitterDescription": "dux 评测：免费 MIT 的 DuckDB 桌面应用，用本地 AI 模型回答关于数据文件的问题，据项目介绍无遥测。已核对来源，未实际测试。",
+    "metaDescription": "dux 评测：DuckDB Foundation 免费 MIT 应用。用本地模型向 CSV 或 Excel 提问，并查看执行的每条 SQL。",
+    "twitterDescription": "dux 评测：在自己电脑上向数据文件提问，核对每个回答背后的 SQL。安装、模型与内存需求。",
     "audience": "使用 Mac 或 Windows 电脑、想用本地模型查询 CSV、Parquet、JSON 或 Excel 文件，并需要了解硬件、隐私和许可证事实的分析师、开发者和数据爱好者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1609,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux 是 DuckDB Foundation 推出的免费 MIT 许可桌面应用，由你自己电脑上的模型用 DuckDB 查询回答关于数据文件的自然语言问题；据项目介绍，你的数据、问题和答案不会离开电脑，应用也没有遥测。** 模型需另行下载，约 2.7 GB 起，内存低于 16 GB 的电脑上应用不会提供模型。本文依据代码仓库和基金会网站，未做实际测试。",
+    "leadAnswerBlock": "**dux 是 DuckDB Foundation 推出的免费桌面应用，用本地模型回答你对 CSV、Parquet 或 Excel 文件的自然语言提问，并列出每个回答背后的 SQL 查询供你核对。**据项目介绍，数据留在你的电脑上；模型需另行下载（约 2.7 GB 起），Ask 需要 16 GB 内存。",
     "quickAnswerTop": {
       "zh": {
         "question": "dux 的 AI 模型在本地运行吗？",
@@ -1636,12 +1968,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "如何安装 dux",
+        "anchor": "setup"
+      },
+      {
         "label": "功能概览",
         "anchor": "what-is-dux"
       },
       {
         "label": "版本与 AI",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1688,6 +2036,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ask 模式使用只需下载一次的本地模型文件（按内存为 Qwen3.5 4B、9B、27B 或 35B-A3B）；内存低于 16 GB 时不提供模型。",
           "据项目介绍，没有遥测、账号和云端推理；应用约每天检查一次更新，可以关闭。",
           "模型只读：会更改数据的语句只作为建议显示，按下“Run This”才会执行。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据仓库和基金会网站，未做实际测试。"
+          }
         ]
       },
       "getIt": {
@@ -1766,6 +2120,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 dux",
+        "content": [
+          "**步骤依据 README。**"
+        ],
+        "numberedItems": [
+          "从发布页下载 Mac 用的 `dux.dmg`，或 Windows 11 的 x64 / ARM64 安装包。",
+          "Mac 上把 dux 拖到“应用程序”；Windows 上运行安装包，无需管理员。",
+          "打开 dux，点击 Get a Model… 下载推荐模型，或导入 GGUF 文件。",
+          "把文件或文件夹拖到起始页，或试用自带的 Palmer penguins 示例。",
+          "在 Ask 模式提问，展开步骤查看 SQL。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "dux 能做什么",
@@ -1778,8 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Ask 模式与本地模型",
         "content": [
-          "**Ask 模式需要不含在下载包中的模型文件，应用会提供适合你电脑的模型。** 据 README，模型运行在辅助进程中，编写在只读事务中执行、并限制行数和时间的 DuckDB 查询，你也可以导入自己的 GGUF 文件。",
-          "PromptQuorum 没有安装 dux，也没有用它运行模型。"
+          "**Ask 模式需要不含在下载包中的模型文件，应用会提供适合你电脑的模型。** 据 README，模型运行在辅助进程中，编写在只读事务中执行、并限制行数和时间的 DuckDB 查询，你也可以导入自己的 GGUF 文件。"
         ],
         "columns": [
           "项目",
@@ -1808,6 +2175,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**Ask 需要至少 16 GB 内存；SQL 编辑器和终端在更少内存下也可用。**"
+        ],
+        "items": [
+          "**系统：**macOS 13 或更新（Apple 芯片或 Intel），或 Windows 11 x64（AVX2）/ ARM64。",
+          "**模型内存：**README 称 Qwen3.5 9B 约需 7.5 GB，更大的模型需 20.5 和 24 GB。",
+          "**磁盘：**模型下载从 2.7 GB（4B）到 22 GB（35B-A3B）。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**向文件提问。**拖入 CSV，问哪个物种最重。",
+          "**要图表。**例如绘制体重与鳍长的关系。",
+          "**学习 DuckDB。**问如何读取分号分隔的 CSV，答案来自应用内置文档。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**不看 SQL 就相信答案。**README 称小型本地模型会出错，请阅读查询。",
+          "**模型放不下。**关闭其他应用，或在 Models… 中选更小的模型。",
+          "**以为会修改文件。**模型只读；改动只有点 Run This 才执行。",
+          "**以为完全不联网。**远程文件和扩展按需下载；可将预览设为 Ask first 或 Off。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
@@ -1817,8 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "点击 Download 时，模型从 Hugging Face 下载；请求包含应用名称和版本，文件用 SHA-256 校验。",
           "更新检查约每天一次发往 GitHub，可在设置中关闭；更新只有在你同意且签名有效时才会安装。",
-          "DuckDB 扩展和远程文件（https、s3）只在查询需要时才获取；请求包含 DuckDB 名称、版本和电脑类型，远程预览可设为“Ask first”或“Off”。",
-          "PromptQuorum 没有检查网络流量，也没有验证这些说法。"
+          "DuckDB 扩展和远程文件（https、s3）只在查询需要时才获取；请求包含 DuckDB 名称、版本和电脑类型，远程预览可设为“Ask first”或“Off”。"
         ]
       },
       "vsAlternatives": {
@@ -1874,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "dux 适合拥有较新 Mac 或 Windows 11 电脑、想免费且无账号地用本地模型查询自己的 CSV、Parquet 或 Excel 文件、同时也使用 SQL 的用户。",
-          "需要注意：项目自称预览版；Windows 版较新，缺少部分 Mac 版功能；Ask 需要 16 GB 内存和数 GB 的模型下载；据 README，Windows 上的小模型更容易写错查询；且没有实际测试。"
+          "需要注意：项目自称预览版；Windows 版较新，缺少部分 Mac 版功能；Ask 需要 16 GB 内存和数 GB 的模型下载；据 README，Windows 上的小模型更容易写错查询。"
         ]
       },
       "sources": {
@@ -1897,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1905,11 +2302,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-pt.webp",
-    "title": "Análise do dux: app de desktop do DuckDB com modelo de IA local para perguntar sobre seus dados",
-    "seoTitle": "Análise do dux: IA local para seus arquivos de dados, DuckDB",
+    "title": "dux DuckDB Review: pergunte aos arquivos e veja o SQL",
+    "seoTitle": "dux DuckDB Review: pergunte aos arquivos e veja o SQL",
     "intro": "O dux é um app de desktop gratuito com licença MIT da DuckDB Foundation para ver e analisar seus próprios arquivos de dados. Você faz perguntas em linguagem natural e um modelo no seu computador responde com consultas do DuckDB; na mesma janela também dá para escrever SQL ou usar a linha de comando do DuckDB. Segundo o projeto, nada sai do seu computador e o app não tem telemetria. Esta análise cobre o modelo, a privacidade e os limites.",
-    "metaDescription": "O dux é um app de desktop MIT gratuito da DuckDB Foundation: pergunte sobre arquivos CSV, Parquet ou Excel e um modelo de IA local responde com consultas do DuckDB. Modelo, privacidade e limites conferidos.",
-    "twitterDescription": "Análise do dux: app de desktop MIT do DuckDB que responde perguntas sobre seus arquivos de dados com um modelo de IA local, sem telemetria segundo o projeto. Fontes conferidas, sem teste prático.",
+    "metaDescription": "dux Review: app MIT gratuito da DuckDB Foundation. Pergunte aos seus CSV ou Excel com um modelo local e veja cada consulta SQL executada.",
+    "twitterDescription": "dux Review: pergunte aos seus arquivos no seu computador e confira o SQL de cada resposta. Instalação, modelos e memória.",
     "audience": "Analistas, desenvolvedores e curiosos de dados com Mac ou PC com Windows que querem consultar arquivos CSV, Parquet, JSON ou Excel com um modelo local e precisam saber o hardware, a privacidade e a licença.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1924,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O dux é um app de desktop gratuito com licença MIT da DuckDB Foundation em que um modelo do seu próprio computador responde com consultas do DuckDB a perguntas em linguagem natural sobre seus arquivos de dados; segundo o projeto, seus dados, perguntas e respostas nunca saem do computador e o app não tem telemetria.** O modelo é um download separado, a partir de cerca de 2,7 GB, e o app não oferece nenhum em computadores com menos de 16 GB de memória. Esta análise se baseia no repositório e no site da fundação, não em testes práticos.",
+    "leadAnswerBlock": "**O dux é um app de desktop gratuito da DuckDB Foundation que responde em linguagem natural sobre arquivos CSV, Parquet ou Excel com um modelo local e lista as consultas SQL de cada resposta para você conferir.** Segundo o projeto, os dados ficam no seu computador; o modelo é baixado à parte (a partir de cerca de 2,7 GB) e o Ask precisa de 16 GB de memória.",
     "quickAnswerTop": {
       "pt": {
         "question": "O dux executa seu modelo de IA localmente?",
@@ -1951,12 +2348,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Como instalar o dux",
+        "anchor": "setup"
+      },
+      {
         "label": "O que faz",
         "anchor": "what-is-dux"
       },
       {
         "label": "Edições e IA",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2003,6 +2416,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O modo Ask usa um arquivo de modelo local que você baixa uma vez (Qwen3.5 4B, 9B, 27B ou 35B-A3B conforme a memória); abaixo de 16 GB de memória nenhum modelo é oferecido.",
           "Segundo o projeto não há telemetria, conta nem inferência na nuvem; o app procura atualizações cerca de uma vez por dia, o que dá para desativar.",
           "O modelo só lê: instruções que alteram dados aparecem como proposta e só rodam ao clicar em \"Run This\"."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Baseado no repositório e no site da fundação; não testado na prática."
+          }
         ]
       },
       "getIt": {
@@ -2081,6 +2500,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o dux",
+        "content": [
+          "**Os passos seguem o README.**"
+        ],
+        "numberedItems": [
+          "Baixe `dux.dmg` para Mac, ou o instalador x64 ou ARM64 para Windows 11, na página de versões.",
+          "No Mac, arraste o dux para Aplicativos; no Windows, rode o instalador, sem exigir administrador.",
+          "Abra o dux e clique em Get a Model… para o modelo oferecido, ou importe um arquivo GGUF.",
+          "Solte arquivos ou uma pasta na tela inicial, ou teste o exemplo Palmer penguins.",
+          "Faça uma pergunta no modo Ask e abra as etapas para ler o SQL."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "O que o dux faz",
@@ -2093,8 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Modo Ask e modelo local",
         "content": [
-          "**O modo Ask precisa de um arquivo de modelo que não faz parte do download; o app oferece um adequado ao seu computador.** Segundo o README, o modelo roda em um processo auxiliar, escreve consultas do DuckDB executadas em uma transação somente leitura com limites de linhas e de tempo, e você pode importar seu próprio arquivo GGUF.",
-          "O PromptQuorum não instalou o dux nem rodou um modelo com ele."
+          "**O modo Ask precisa de um arquivo de modelo que não faz parte do download; o app oferece um adequado ao seu computador.** Segundo o README, o modelo roda em um processo auxiliar, escreve consultas do DuckDB executadas em uma transação somente leitura com limites de linhas e de tempo, e você pode importar seu próprio arquivo GGUF."
         ],
         "columns": [
           "Item",
@@ -2123,6 +2555,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O Ask precisa de pelo menos 16 GB de memória; o editor SQL e o terminal funcionam com menos.**"
+        ],
+        "items": [
+          "**Sistema:** macOS 13 ou mais recente (Apple Silicon ou Intel), ou Windows 11 em x64 (AVX2) ou ARM64.",
+          "**Memória do modelo:** segundo o README, o Qwen3.5 9B precisa de cerca de 7,5 GB e os maiores de 20,5 e 24 GB.",
+          "**Disco:** downloads de 2,7 GB (4B) a 22 GB (35B-A3B)."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Perguntar a um arquivo.** Solte um CSV e pergunte qual espécie é a mais pesada.",
+          "**Pedir um gráfico.** Por exemplo, massa corporal em função do comprimento da nadadeira.",
+          "**Aprender DuckDB.** Pergunte como ler um CSV com ponto e vírgula; a resposta vem da documentação do app."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Acreditar numa resposta sem ver o SQL.** Segundo o README, o modelo local pequeno erra; leia as consultas.",
+          "**O modelo não cabe.** Feche outros apps ou escolha um menor em Models….",
+          "**Esperar mudanças nos arquivos.** O modelo só lê; mudanças só rodam ao clicar em Run This.",
+          "**Supor que nada vai à rede.** Arquivos remotos e extensões são baixados quando preciso; ajuste a prévia para Ask first ou Off."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
@@ -2132,8 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "O download do modelo vem do Hugging Face quando você clica em Download; a solicitação leva o nome e a versão do app e o arquivo é verificado por SHA-256.",
           "As verificações de atualização vão ao GitHub cerca de uma vez por dia e podem ser desativadas nas configurações; atualizações só são instaladas com seu aval e se forem assinadas.",
-          "Extensões do DuckDB e arquivos remotos (https, s3) só são buscados quando uma consulta precisa deles; a solicitação indica o DuckDB, a versão e o tipo de computador, e a prévia remota pode ficar em \"Ask first\" ou \"Off\".",
-          "O PromptQuorum não inspecionou o tráfego de rede nem verificou essas afirmações."
+          "Extensões do DuckDB e arquivos remotos (https, s3) só são buscados quando uma consulta precisa deles; a solicitação indica o DuckDB, a versão e o tipo de computador, e a prévia remota pode ficar em \"Ask first\" ou \"Off\"."
         ]
       },
       "vsAlternatives": {
@@ -2189,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O dux serve a quem tem um Mac recente ou um PC com Windows 11 e quer consultar seus próprios arquivos CSV, Parquet ou Excel com um modelo local, de graça e sem conta, e que também usa SQL.",
-          "As ressalvas: o projeto o chama de prévia, a versão para Windows é mais nova e não tem alguns recursos do Mac, o Ask exige 16 GB de memória e um download de vários gigabytes, o modelo pequeno do Windows erra mais consultas segundo o README e não foi testado na prática."
+          "As ressalvas: o projeto o chama de prévia, a versão para Windows é mais nova e não tem alguns recursos do Mac, o Ask exige 16 GB de memória e um download de vários gigabytes."
         ]
       },
       "sources": {
@@ -2212,7 +2674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2220,11 +2682,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-ar.webp",
-    "title": "مراجعة dux: تطبيق DuckDB لسطح المكتب مع نموذج ذكاء اصطناعي محلي للاستعلام عن بياناتك",
-    "seoTitle": "مراجعة dux: ذكاء اصطناعي محلي لملفات بياناتك مع DuckDB",
+    "title": "مراجعة dux وDuckDB: اسأل ملفاتك وشاهد كل استعلام SQL",
+    "seoTitle": "مراجعة dux وDuckDB: اسأل ملفاتك وشاهد كل استعلام SQL",
     "intro": "dux تطبيق سطح مكتب مجاني برخصة MIT من مؤسسة DuckDB لعرض ملفات بياناتك وتحليلها. تطرح أسئلة بلغة عادية فيجيب نموذج على حاسوبك باستعلامات DuckDB؛ ويمكنك في النافذة نفسها كتابة SQL أو استخدام سطر أوامر DuckDB. بحسب المشروع لا يغادر شيء حاسوبك ولا يوجد قياس عن بُعد. تغطي المراجعة النموذج والخصوصية والحدود.",
-    "metaDescription": "dux تطبيق سطح مكتب مجاني برخصة MIT من مؤسسة DuckDB: اطرح أسئلة عن ملفات CSV أو Parquet أو Excel فيجيب نموذج ذكاء اصطناعي محلي باستعلامات DuckDB. تم فحص النموذج والخصوصية والحدود.",
-    "twitterDescription": "مراجعة dux: تطبيق DuckDB مجاني برخصة MIT يجيب عن أسئلة ملفات بياناتك بنموذج ذكاء اصطناعي محلي، دون قياس عن بُعد بحسب المشروع. المصادر مفحوصة دون اختبار عملي.",
+    "metaDescription": "مراجعة dux: تطبيق MIT مجاني من DuckDB Foundation. اسأل ملفات CSV أو Excel بنموذج محلي وشاهد كل استعلام SQL نفّذه.",
+    "twitterDescription": "مراجعة dux: اسأل ملفات بياناتك على حاسوبك وتحقق من SQL وراء كل إجابة. الإعداد والنماذج والذاكرة.",
     "audience": "المحللون والمطوّرون ومحبو البيانات على Mac أو حاسوب Windows ممن يريدون الاستعلام عن ملفات CSV وParquet وJSON وExcel بنموذج محلي ويحتاجون إلى حقائق العتاد والخصوصية والترخيص.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2239,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux تطبيق سطح مكتب مجاني برخصة MIT من مؤسسة DuckDB يجيب فيه نموذج على حاسوبك نفسه عن أسئلة بلغة عادية حول ملفات بياناتك باستعلامات DuckDB؛ وبحسب المشروع لا تغادر بياناتك وأسئلتك وإجاباتك الحاسوب ولا يوجد قياس عن بُعد.** النموذج تنزيل منفصل يبدأ من نحو 2.7 جيجابايت، ولا يعرض التطبيق أي نموذج على الحواسيب ذات الذاكرة الأقل من 16 جيجابايت. تستند المراجعة إلى المستودع وموقع المؤسسة، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**dux تطبيق مكتبي مجاني من DuckDB Foundation يجيب بنموذج محلي عن أسئلتك بلغة طبيعية حول ملفات CSV وParquet وExcel، ويعرض استعلامات SQL وراء كل إجابة لتتحقق منها.** بحسب المشروع تبقى بياناتك على حاسوبك؛ ويُنزَّل النموذج على حدة (من نحو 2.7 GB) ويتطلب Ask ذاكرة 16 GB.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل dux نموذج الذكاء الاصطناعي محليًا؟",
@@ -2266,12 +2728,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "طريقة إعداد dux",
+        "anchor": "setup"
+      },
+      {
         "label": "ما الذي يفعله",
         "anchor": "what-is-dux"
       },
       {
         "label": "الإصدارات والذكاء",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2318,6 +2796,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يستخدم وضع Ask ملف نموذج محليًا تنزّله مرة واحدة (Qwen3.5 4B أو 9B أو 27B أو 35B-A3B بحسب الذاكرة)؛ وتحت 16 جيجابايت لا يُعرض نموذج.",
           "بحسب المشروع لا يوجد قياس عن بُعد ولا حساب ولا استدلال سحابي؛ ويبحث التطبيق عن التحديثات مرة يوميًا تقريبًا ويمكن إيقاف ذلك.",
           "النموذج يقرأ فقط: العبارات التي تغيّر البيانات تظهر كاقتراح ولا تُنفَّذ إلا بالضغط على «Run This»."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "استنادًا إلى المستودع وموقع المؤسسة؛ ولم يُختبر عمليًا."
+          }
         ]
       },
       "getIt": {
@@ -2396,6 +2880,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد dux",
+        "content": [
+          "**الخطوات بحسب README.**"
+        ],
+        "numberedItems": [
+          "نزّل `dux.dmg` لنظام Mac أو مثبّت x64 أو ARM64 لـ Windows 11 من صفحة الإصدارات.",
+          "على Mac اسحب dux إلى التطبيقات؛ وعلى Windows شغّل المثبّت دون صلاحيات مسؤول.",
+          "افتح dux واضغط Get a Model… لتنزيل النموذج المقترح، أو استورد ملف GGUF.",
+          "أفلت ملفات أو مجلدًا على صفحة البدء أو جرّب مثال Palmer penguins المرفق.",
+          "اكتب سؤالًا في وضع Ask وافتح الخطوات لقراءة SQL."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "ما الذي يفعله dux",
@@ -2408,8 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "وضع Ask والنموذج المحلي",
         "content": [
-          "**يحتاج وضع Ask إلى ملف نموذج ليس جزءًا من التنزيل، ويعرض التطبيق ما يناسب حاسوبك.** بحسب README يعمل النموذج في عملية مساعدة ويكتب استعلامات DuckDB تُنفَّذ في معاملة للقراءة فقط مع حدود للصفوف والوقت، ويمكنك استيراد ملف GGUF خاص بك.",
-          "لم تثبّت PromptQuorum تطبيق dux ولم تشغّل نموذجًا به."
+          "**يحتاج وضع Ask إلى ملف نموذج ليس جزءًا من التنزيل، ويعرض التطبيق ما يناسب حاسوبك.** بحسب README يعمل النموذج في عملية مساعدة ويكتب استعلامات DuckDB تُنفَّذ في معاملة للقراءة فقط مع حدود للصفوف والوقت، ويمكنك استيراد ملف GGUF خاص بك."
         ],
         "columns": [
           "البند",
@@ -2438,6 +2935,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**يتطلب Ask ذاكرة 16 GB على الأقل؛ ويعمل محرر SQL والطرفية بأقل.**"
+        ],
+        "items": [
+          "**النظام:** macOS 13 أو أحدث (Apple silicon أو Intel)، أو Windows 11 على x64 (مع AVX2) أو ARM64.",
+          "**ذاكرة النموذج:** بحسب README يحتاج Qwen3.5 9B إلى نحو 7.5 GB والنماذج الأكبر إلى 20.5 و24 GB.",
+          "**القرص:** تنزيلات النماذج من 2.7 GB (4B) إلى 22 GB (35B-A3B)."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**اسأل ملفًا.** أفلت CSV واسأل أي الأنواع أثقل.",
+          "**اطلب رسمًا.** مثلًا كتلة الجسم مقابل طول الزعنفة.",
+          "**تعلّم DuckDB.** اسأل كيف تقرأ CSV بفواصل منقوطة؛ تأتي الإجابة من وثائق داخل التطبيق."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تصديق الإجابة دون SQL.** بحسب README يخطئ النموذج المحلي الصغير؛ اقرأ الاستعلامات.",
+          "**النموذج لا يتسع.** أغلق تطبيقات أخرى أو اختر نموذجًا أصغر من Models….",
+          "**توقع تغيير ملفاتك.** النموذج يقرأ فقط؛ ولا يُنفَّذ أي تغيير إلا بالضغط على Run This.",
+          "**افتراض أن لا شيء يخرج للشبكة.** تُنزَّل الملفات البعيدة والإضافات عند الحاجة؛ اضبط المعاينة على Ask first أو Off."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
@@ -2447,8 +2975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "يأتي تنزيل النموذج من Hugging Face عند الضغط على Download؛ ويحمل الطلب اسم التطبيق وإصداره، ويُتحقق من الملف بـ SHA-256.",
           "تذهب فحوص التحديث إلى GitHub مرة يوميًا تقريبًا ويمكن إيقافها من الإعدادات؛ ولا تُثبَّت التحديثات إلا بموافقتك وإذا كانت موقّعة.",
-          "لا تُجلب إضافات DuckDB والملفات البعيدة (https وs3) إلا عندما يحتاج إليها استعلام؛ ويذكر الطلب DuckDB وإصداره ونوع الحاسوب، ويمكن ضبط المعاينة البعيدة على «Ask first» أو «Off».",
-          "لم تفحص PromptQuorum حركة الشبكة ولم تتحقق من هذه الأقوال."
+          "لا تُجلب إضافات DuckDB والملفات البعيدة (https وs3) إلا عندما يحتاج إليها استعلام؛ ويذكر الطلب DuckDB وإصداره ونوع الحاسوب، ويمكن ضبط المعاينة البعيدة على «Ask first» أو «Off»."
         ]
       },
       "vsAlternatives": {
@@ -2504,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب dux من لديهم Mac حديث أو حاسوب Windows 11 ويريدون الاستعلام عن ملفات CSV وParquet وExcel الخاصة بهم بنموذج محلي، مجانًا ودون حساب، ويستخدمون SQL أيضًا.",
-          "التحفظات: يصفه المشروع بأنه نسخة تجريبية، ونسخة Windows أحدث وينقصها بعض ميزات Mac، ويتطلب Ask ذاكرة 16 جيجابايت وتنزيل نموذج بعدة جيجابايت، وبحسب README يخطئ نموذج Windows الصغير أكثر في الاستعلامات، ولم يُختبر عمليًا."
+          "التحفظات: يصفه المشروع بأنه نسخة تجريبية، ونسخة Windows أحدث وينقصها بعض ميزات Mac، ويتطلب Ask ذاكرة 16 جيجابايت وتنزيل نموذج بعدة جيجابايت، وبحسب README يخطئ نموذج Windows الصغير أكثر في الاستعلامات."
         ]
       },
       "sources": {
@@ -2527,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2535,11 +3062,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/dux-review-hero-ko.webp",
-    "title": "dux 리뷰: 데이터에 질문할 수 있는 로컬 AI 모델을 갖춘 DuckDB 데스크톱 앱",
-    "seoTitle": "dux 리뷰: 데이터 파일용 로컬 AI, DuckDB 앱",
+    "title": "dux DuckDB 리뷰: 파일에 질문하고 SQL까지 확인",
+    "seoTitle": "dux DuckDB 리뷰: 파일에 질문하고 SQL까지 확인",
     "intro": "dux는 DuckDB Foundation이 만든 무료 MIT 라이선스 데스크톱 앱으로, 내 데이터 파일을 보고 분석하는 도구입니다. 자연어로 질문하면 내 컴퓨터의 모델이 DuckDB 쿼리로 답하고, 같은 창에서 SQL을 쓰거나 DuckDB 명령줄을 쓸 수도 있습니다. 프로젝트에 따르면 데이터는 컴퓨터 밖으로 나가지 않고 텔레메트리도 없습니다. 이 리뷰는 모델, 개인정보, 한계를 다룹니다.",
-    "metaDescription": "dux는 DuckDB Foundation의 무료 MIT 데스크톱 앱으로, CSV, Parquet, Excel 파일에 질문하면 로컬 AI 모델이 DuckDB 쿼리로 답합니다. 모델, 개인정보, 한계를 확인했습니다.",
-    "twitterDescription": "dux 리뷰: 데이터 파일에 대한 질문에 로컬 AI 모델로 답하는 무료 MIT DuckDB 데스크톱 앱, 프로젝트에 따르면 텔레메트리 없음. 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "dux 리뷰: DuckDB Foundation의 무료 MIT 앱. 로컬 모델로 CSV나 Excel에 질문하고 실행된 모든 SQL을 확인합니다.",
+    "twitterDescription": "dux 리뷰: 내 컴퓨터에서 데이터 파일에 질문하고 답변 뒤의 SQL을 확인합니다. 설치, 모델, 메모리.",
     "audience": "Mac 또는 Windows PC에서 CSV, Parquet, JSON, Excel 파일을 로컬 모델로 질의하고 싶고, 하드웨어, 개인정보, 라이선스 사실을 알아야 하는 분석가, 개발자, 데이터에 관심 있는 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2554,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**dux는 DuckDB Foundation이 만든 무료 MIT 라이선스 데스크톱 앱으로, 내 컴퓨터의 모델이 데이터 파일에 대한 자연어 질문에 DuckDB 쿼리로 답합니다. 프로젝트에 따르면 데이터, 질문, 답변은 컴퓨터 밖으로 나가지 않고 텔레메트리도 없습니다.** 모델은 별도 다운로드로 약 2.7 GB부터이며, 메모리가 16 GB 미만인 컴퓨터에서는 앱이 모델을 제안하지 않습니다. 이 리뷰는 저장소와 재단 웹사이트를 근거로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**dux는 DuckDB Foundation의 무료 데스크톱 앱으로, CSV·Parquet·Excel 파일에 대한 자연어 질문에 로컬 모델이 답하고 각 답변의 SQL 쿼리를 보여 주어 직접 확인할 수 있습니다.** 프로젝트에 따르면 데이터는 컴퓨터에 남습니다. 모델은 별도 다운로드(약 2.7 GB부터)이며 Ask에는 메모리 16 GB가 필요합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "dux는 AI 모델을 로컬에서 실행합니까?",
@@ -2581,12 +3108,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "dux 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "하는 일",
         "anchor": "what-is-dux"
       },
       {
         "label": "에디션과 AI",
         "anchor": "ask-mode-and-model"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2633,6 +3176,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ask 모드는 한 번 내려받는 로컬 모델 파일을 씁니다(메모리에 따라 Qwen3.5 4B, 9B, 27B, 35B-A3B). 메모리 16 GB 미만에서는 모델이 제안되지 않습니다.",
           "프로젝트에 따르면 텔레메트리, 계정, 클라우드 추론이 없으며, 앱은 하루에 한 번 정도 업데이트를 확인하고 이를 끌 수 있습니다.",
           "모델은 읽기만 합니다. 데이터를 바꾸는 문장은 제안으로 표시되고 「Run This」를 눌러야 실행됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "저장소와 재단 웹사이트를 바탕으로 하며 직접 테스트하지는 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2711,6 +3260,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "dux 설치 방법",
+        "content": [
+          "**단계는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "릴리스 페이지에서 Mac용 `dux.dmg` 또는 Windows 11용 x64/ARM64 설치 파일을 받습니다.",
+          "Mac은 응용 프로그램 폴더로 끌어다 놓고, Windows는 설치 파일을 실행합니다(관리자 권한 불필요).",
+          "dux를 열고 Get a Model…로 추천 모델을 받거나 GGUF 파일을 가져옵니다.",
+          "시작 화면에 파일이나 폴더를 끌어다 놓거나 내장 Palmer penguins 예제를 써 봅니다.",
+          "Ask 모드에서 질문하고 단계를 열어 SQL을 읽습니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-dux",
         "title": "dux로 할 수 있는 일",
@@ -2723,8 +3286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ask-mode-and-model",
         "title": "Ask 모드와 로컬 모델",
         "content": [
-          "**Ask 모드에는 다운로드에 포함되지 않은 모델 파일이 필요하며, 앱이 내 컴퓨터에 맞는 모델을 제안합니다.** README에 따르면 모델은 보조 프로세스에서 실행되고, 행 수와 시간에 제한이 있는 읽기 전용 트랜잭션에서 실행되는 DuckDB 쿼리를 쓰며, 가지고 있는 GGUF 파일을 가져올 수도 있습니다.",
-          "PromptQuorum은 dux를 설치하지 않았고 모델도 실행하지 않았습니다."
+          "**Ask 모드에는 다운로드에 포함되지 않은 모델 파일이 필요하며, 앱이 내 컴퓨터에 맞는 모델을 제안합니다.** README에 따르면 모델은 보조 프로세스에서 실행되고, 행 수와 시간에 제한이 있는 읽기 전용 트랜잭션에서 실행되는 DuckDB 쿼리를 쓰며, 가지고 있는 GGUF 파일을 가져올 수도 있습니다."
         ],
         "columns": [
           "항목",
@@ -2753,6 +3315,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**Ask에는 메모리 16 GB 이상이 필요합니다. SQL 편집기와 터미널은 그보다 적어도 동작합니다.**"
+        ],
+        "items": [
+          "**시스템:** macOS 13 이상(Apple 실리콘 또는 Intel), 또는 Windows 11 x64(AVX2)/ARM64.",
+          "**모델 메모리:** README에 따르면 Qwen3.5 9B는 약 7.5 GB, 더 큰 모델은 20.5 GB와 24 GB입니다.",
+          "**디스크:** 모델 다운로드는 2.7 GB(4B)부터 22 GB(35B-A3B)까지입니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**파일에 질문.** CSV를 놓고 가장 무거운 종을 묻습니다.",
+          "**차트 요청.** 예를 들어 체중과 지느러미 길이의 관계를 그립니다.",
+          "**DuckDB 배우기.** 세미콜론 CSV를 읽는 법을 물으면 앱 내 문서에서 답합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**SQL을 보지 않고 믿기.** README에 따르면 작은 로컬 모델은 틀릴 수 있습니다. 쿼리를 확인하세요.",
+          "**모델이 안 들어감.** 다른 앱을 닫거나 Models…에서 더 작은 모델을 고릅니다.",
+          "**파일이 바뀔 것으로 기대.** 모델은 읽기만 하며 변경은 Run This를 눌러야 실행됩니다.",
+          "**아무것도 온라인으로 안 나간다고 생각.** 원격 파일과 확장은 필요할 때 받습니다. 미리보기를 Ask first나 Off로 설정하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
@@ -2762,8 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Download를 누르면 모델이 Hugging Face에서 내려받아지며, 요청에는 앱 이름과 버전이 담기고 파일은 SHA-256으로 검증됩니다.",
           "업데이트 확인은 하루에 한 번 정도 GitHub로 가며 설정에서 끌 수 있고, 업데이트는 동의했고 서명된 경우에만 설치됩니다.",
-          "DuckDB 확장과 원격 파일(https, s3)은 쿼리가 필요로 할 때만 가져오며, 요청에는 DuckDB 이름과 버전, 컴퓨터 종류가 담기고 원격 미리보기는 「Ask first」나 「Off」로 설정할 수 있습니다.",
-          "PromptQuorum은 네트워크 트래픽을 검사하지 않았고 이 설명들을 검증하지 않았습니다."
+          "DuckDB 확장과 원격 파일(https, s3)은 쿼리가 필요로 할 때만 가져오며, 요청에는 DuckDB 이름과 버전, 컴퓨터 종류가 담기고 원격 미리보기는 「Ask first」나 「Off」로 설정할 수 있습니다."
         ]
       },
       "vsAlternatives": {
@@ -2819,7 +3411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "dux는 비교적 새로운 Mac이나 Windows 11 PC에서 내 CSV, Parquet, Excel 파일을 로컬 모델로, 무료이고 계정 없이 질의하고 싶으며 SQL도 쓰는 사람에게 맞습니다.",
-          "유의할 점은 다음과 같습니다. 프로젝트가 프리뷰라고 밝히고, Windows 버전은 더 새롭고 Mac 기능 일부가 없으며, Ask에는 메모리 16 GB와 수 GB의 모델 다운로드가 필요하고, README에 따르면 Windows의 작은 모델은 쿼리를 더 자주 틀리며, 직접 테스트하지 않았습니다."
+          "유의할 점은 다음과 같습니다. 프로젝트가 프리뷰라고 밝히고, Windows 버전은 더 새롭고 Mac 기능 일부가 없으며, Ask에는 메모리 16 GB와 수 GB의 모델 다운로드가 필요하고, README에 따르면 Windows의 작은 모델은 쿼리를 더 자주 틀립니다."
         ]
       },
       "sources": {
@@ -2841,5 +3433,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

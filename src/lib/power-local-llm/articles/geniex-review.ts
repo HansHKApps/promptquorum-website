@@ -7,7 +7,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -16,16 +16,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "originalSource": "https://geniex.aihub.qualcomm.com",
     "nugget": {
-      "angle": "Snapdragon only, unsigned Windows installer",
-      "fact": "The troubleshooting page says the Windows CLI installer is not yet code-signed, so SmartScreen blocks it; GenieX has no x86 or non-Snapdragon build.",
-      "sourceUrl": "https://geniex.aihub.qualcomm.com/en/resources/troubleshooting",
-      "readDate": "2026-12-25"
+      "angle": "GGUF models on the Snapdragon NPU",
+      "fact": "GenieX runs GGUF models from Hugging Face, ModelScope or Docker Hub on the Hexagon NPU, Adreno GPU or CPU, per the README.",
+      "sourceUrl": "https://github.com/qualcomm/GenieX",
+      "readDate": "2027-01-01"
     },
-    "title": "GenieX Review: Snapdragon Only, Unsigned Windows Setup",
-    "seoTitle": "GenieX Review: Snapdragon Only, Unsigned Windows Setup",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) is Qualcomm’s runtime for running language and vision-language models on Snapdragon devices, using the Hexagon NPU, Adreno GPU or CPU. This review rests on the official docs, the GitHub repository and its release list, read on 25 December 2026. PromptQuorum has not installed or tested GenieX.",
-    "metaDescription": "GenieX runs local AI models only on Qualcomm Snapdragon, and its Windows installer is not yet code-signed. Licence split, limits and alternatives.",
-    "twitterDescription": "GenieX review: Qualcomm’s local AI runtime is Snapdragon only, in developer preview, and part of its NPU stack is not BSD-licensed.",
+    "title": "GenieX Review: Run GGUF Models on the Snapdragon NPU",
+    "seoTitle": "GenieX Review: Run GGUF Models on the Snapdragon NPU",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) is Qualcomm’s runtime for running language and vision-language models on Snapdragon devices, using the Hexagon NPU, Adreno GPU or CPU. This review rests on the official docs, the GitHub repository and its release list, read on 25 December 2026.",
+    "metaDescription": "GenieX review: Qualcomm’s free runtime runs GGUF models on the Snapdragon NPU, GPU or CPU with an OpenAI-style server. Setup and licences.",
+    "twitterDescription": "GenieX review: local GGUF models on the Snapdragon NPU, a command line, SDKs and an OpenAI-compatible server. Chips, setup and licences.",
     "audience": "Owners of Snapdragon PCs, phones or Dragonwing boards, and developers choosing a local inference runtime for them.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieX runs local AI models on Qualcomm Snapdragon hardware only, and its docs call it a developer preview.** **The Windows installer is not yet code-signed, so SmartScreen warns before it runs.**",
+    "leadAnswerBlock": "**GenieX is Qualcomm’s free runtime that runs GGUF models from Hugging Face on a Snapdragon’s Hexagon NPU, Adreno GPU or CPU, according to its README.** It runs on Snapdragon hardware only, and Qualcomm calls it a developer preview.",
     "quickAnswerTop": {
       "en": {
         "question": "Can I run GenieX on a normal Intel or AMD PC?",
@@ -74,8 +74,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "How to Set Up GenieX on Windows",
+        "anchor": "setup"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "What the Sources Confirm",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Care Points",
@@ -130,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Based on Qualcomm’s docs, repository and issue tracker, read on 25 December 2026. PromptQuorum ran no benchmark, so speed on your device is not assessed."
+            "text": "Based on Qualcomm’s docs, repository and issue tracker; not hands-on tested."
           }
         ]
       },
@@ -187,6 +207,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GenieX is free to download. The repository says use of the project is also subject to Qualcomm’s Terms of Use."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**GenieX needs a Qualcomm Snapdragon or Dragonwing chip; there is no x86 build.**"
+        ],
+        "items": [
+          "**Windows ARM64:** Snapdragon X Elite and X2 Elite; the docs map X Plus and X2 Plus parts to the same assets.",
+          "**Android:** Snapdragon 8 Elite and 8 Elite Gen 5.",
+          "**Linux ARM64:** Dragonwing IQ-9075 and IQ-8275.",
+          "**Drivers:** current Adreno GPU and Hexagon NPU drivers."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up GenieX on Windows",
+        "content": [
+          "**These are the command line steps from the README and troubleshooting page.**"
+        ],
+        "numberedItems": [
+          "Update the Hexagon NPU and Adreno GPU drivers and reboot.",
+          "Download the ARM64 installer from the project’s release page and run it; SmartScreen asks for More info, then Run anyway.",
+          "Open a new terminal; if `geniex` is not found, run `Set-Alias geniex (where.exe geniex)`.",
+          "Run `geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` to download a model and chat.",
+          "For other programs, pull a model with `geniex pull` and start `geniex serve`."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "content": [
+          "**Two back ends cover two kinds of model.**"
+        ],
+        "items": [
+          "**llama.cpp:** GGUF files from Hugging Face, ModelScope or Docker Hub, on NPU, GPU or CPU.",
+          "**Qualcomm AI Engine Direct:** pre-compiled Qualcomm AI Hub bundles, on the NPU only.",
+          "**Quantisation:** the FAQ recommends Q4_0 for the llama.cpp NPU path."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "What the Sources Confirm",
@@ -195,6 +254,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Vision and audio.** The docs cover image input and, for suitable models, audio input.",
           "**Manual model pull.** The server does not download models by itself; you run `geniex pull` first.",
           "**Context window.** The default is 4096 tokens; llama.cpp models can raise it, pre-compiled NPU bundles have a fixed window."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Chat in the terminal.** `geniex infer` with a GGUF repository; drag in an image for vision models.",
+          "**Serve other apps.** `geniex serve` answers OpenAI-style requests on `127.0.0.1:18181`.",
+          "**Boards and containers.** On Linux ARM64, `docker pull qualcomm/geniex` with `--privileged` for NPU access."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Serving a model that was not pulled.** The server does not download; run `geniex pull` first.",
+          "**Asking for CPU or GPU with an AI Hub bundle.** Those run on the NPU only; use a GGUF model instead.",
+          "**Long chats overflow.** The default context is 4096 tokens; raise it with `--nctx` for GGUF, or use `--sliding-window` on NPU bundles.",
+          "**Old drivers.** The docs blame many backend failures on them."
         ]
       },
       "privacy": {
@@ -207,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not inspected GenieX’s network traffic. An open GitHub report (#1767) says the server accepts `response_format` but silently ignores it; test structured output before relying on it."
+            "text": "An open GitHub report (#1767) says the server accepts `response_format` but silently ignores it; test structured output before relying on it."
           }
         ]
       },
@@ -301,13 +379,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "GenieX Review: Snapdragon Only, Unsigned Windows Setup",
-      "description": "GenieX runs local AI models only on Qualcomm Snapdragon, and its Windows installer is not yet code-signed. Licence split, limits and alternatives.",
+      "headline": "GenieX Review: Run GGUF Models on the Snapdragon NPU",
+      "description": "GenieX review: Qualcomm’s free runtime runs GGUF models on the Snapdragon NPU, GPU or CPU with an OpenAI-style server. Setup and licences.",
       "url": "https://www.promptquorum.com/power-local-llm/geniex-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -350,18 +450,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "GenieX-Rezension: Nur Snapdragon, Setup ohne Signatur",
-    "seoTitle": "GenieX-Rezension: Nur Snapdragon, Setup ohne Signatur",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) ist Qualcomms Laufzeitumgebung für Sprach- und Vision-Modelle auf Snapdragon-Geräten; sie nutzt Hexagon-NPU, Adreno-GPU oder CPU. Grundlage sind die offizielle Dokumentation, das GitHub-Repository und die Versionsliste, gelesen am 25. Dezember 2026. PromptQuorum hat GenieX weder installiert noch getestet.",
-    "metaDescription": "GenieX führt lokale KI-Modelle nur auf Qualcomm Snapdragon aus, und der Windows-Installer ist noch nicht signiert. Lizenzen, Grenzen, Alternativen.",
-    "twitterDescription": "GenieX-Rezension: Qualcomms Laufzeit für lokale KI läuft nur auf Snapdragon, ist eine Vorschau und nicht in allen Teilen BSD-lizenziert.",
+    "title": "GenieX Review: GGUF-Modelle auf der Snapdragon-NPU",
+    "seoTitle": "GenieX Review: GGUF-Modelle auf der Snapdragon-NPU",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) ist Qualcomms Laufzeitumgebung für Sprach- und Vision-Modelle auf Snapdragon-Geräten; sie nutzt Hexagon-NPU, Adreno-GPU oder CPU. Grundlage sind die offizielle Dokumentation, das GitHub-Repository und die Versionsliste, gelesen am 25. Dezember 2026.",
+    "metaDescription": "GenieX Review: Qualcomms kostenlose Laufzeit führt GGUF-Modelle auf Snapdragon-NPU, GPU oder CPU aus, mit OpenAI-Server. Einrichtung und Lizenzen.",
+    "twitterDescription": "GenieX Review: lokale GGUF-Modelle auf der Snapdragon-NPU, Kommandozeile, SDKs und OpenAI-kompatibler Server. Chips und Lizenzen.",
     "audience": "Besitzer von Snapdragon-PCs, -Smartphones oder Dragonwing-Boards und Entwickler, die dafür eine lokale Inferenz-Laufzeit suchen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -379,7 +479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieX führt lokale KI-Modelle ausschließlich auf Qualcomm-Snapdragon-Hardware aus, und die Dokumentation nennt es eine Entwicklervorschau.** **Der Windows-Installer ist noch nicht signiert, deshalb warnt SmartScreen vor dem Start.**",
+    "leadAnswerBlock": "**GenieX ist Qualcomms kostenlose Laufzeit, die laut README GGUF-Modelle von Hugging Face auf Hexagon-NPU, Adreno-GPU oder CPU eines Snapdragon ausführt.** Sie läuft nur auf Snapdragon-Hardware und Qualcomm nennt sie eine Entwicklervorschau.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft GenieX auf einem normalen Intel- oder AMD-PC?",
@@ -410,8 +510,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "GenieX unter Windows einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Was die Quellen belegen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Vorsichtspunkte",
@@ -466,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage sind Qualcomms Dokumentation, Repository und Issue-Tracker, gelesen am 25. Dezember 2026. PromptQuorum hat nichts gemessen; die Geschwindigkeit auf Ihrem Gerät ist nicht bewertet."
+            "text": "Grundlage sind Qualcomms Dokumentation, Repository und Issue-Tracker; nicht praktisch getestet."
           }
         ]
       },
@@ -523,6 +643,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GenieX lässt sich kostenlos herunterladen. Laut Repository gelten zusätzlich Qualcomms Nutzungsbedingungen."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**GenieX braucht einen Qualcomm-Chip (Snapdragon oder Dragonwing); einen x86-Build gibt es nicht.**"
+        ],
+        "items": [
+          "**Windows ARM64:** Snapdragon X Elite und X2 Elite; X-Plus-Chips nutzen laut Dokumentation dieselben Dateien.",
+          "**Android:** Snapdragon 8 Elite und 8 Elite Gen 5.",
+          "**Linux ARM64:** Dragonwing IQ-9075 und IQ-8275.",
+          "**Treiber:** aktuelle Adreno-GPU- und Hexagon-NPU-Treiber."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "GenieX unter Windows einrichten",
+        "content": [
+          "**Die Schritte stammen aus README und Fehlerbehebungsseite.**"
+        ],
+        "numberedItems": [
+          "Hexagon-NPU- und Adreno-GPU-Treiber aktualisieren und neu starten.",
+          "Den ARM64-Installer von der Release-Seite laden und starten; in SmartScreen Weitere Informationen und Trotzdem ausführen wählen.",
+          "Neues Terminal öffnen; wird `geniex` nicht gefunden, `Set-Alias geniex (where.exe geniex)` ausführen.",
+          "`geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` lädt ein Modell und startet den Chat.",
+          "Für andere Programme ein Modell mit `geniex pull` laden und `geniex serve` starten."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale Modelle",
+        "content": [
+          "**Zwei Backends decken zwei Modellarten ab.**"
+        ],
+        "items": [
+          "**llama.cpp:** GGUF-Dateien von Hugging Face, ModelScope oder Docker Hub auf NPU, GPU oder CPU.",
+          "**Qualcomm AI Engine Direct:** vorkompilierte Qualcomm-AI-Hub-Pakete, nur auf der NPU.",
+          "**Quantisierung:** Die FAQ empfiehlt Q4_0 für den NPU-Weg mit llama.cpp."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Was die Quellen belegen",
@@ -531,6 +690,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Bild und Ton.** Die Dokumentation beschreibt Bildeingabe und bei passenden Modellen Audioeingabe.",
           "**Modelle manuell laden.** Der Server lädt selbst nichts; zuerst ist `geniex pull` nötig.",
           "**Kontextfenster.** Standard sind 4096 Token; bei llama.cpp lässt es sich erhöhen, vorkompilierte NPU-Pakete haben ein festes Fenster."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Chat im Terminal.** `geniex infer` mit einem GGUF-Repository; für Bildmodelle ein Bild hineinziehen.",
+          "**Andere Apps bedienen.** `geniex serve` beantwortet OpenAI-artige Anfragen auf `127.0.0.1:18181`.",
+          "**Boards und Container.** Unter Linux ARM64 `docker pull qualcomm/geniex` mit `--privileged` für die NPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Nicht geladenes Modell bereitstellen.** Der Server lädt nichts selbst; zuerst `geniex pull`.",
+          "**CPU oder GPU mit AI-Hub-Paket verlangen.** Diese laufen nur auf der NPU; sonst ein GGUF-Modell nehmen.",
+          "**Lange Chats laufen über.** Standard sind 4096 Token; bei GGUF mit `--nctx` erhöhen, bei NPU-Paketen `--sliding-window`.",
+          "**Alte Treiber.** Laut Dokumentation Ursache vieler Backend-Fehler."
         ]
       },
       "privacy": {
@@ -543,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat den Netzwerkverkehr von GenieX nicht untersucht. Eine offene GitHub-Meldung (#1767) berichtet, der Server akzeptiere `response_format`, ignoriere es aber stillschweigend; testen Sie strukturierte Ausgaben vorher."
+            "text": "Eine offene GitHub-Meldung (#1767) berichtet, der Server akzeptiere `response_format`, ignoriere es aber stillschweigend; testen Sie strukturierte Ausgaben vorher."
           }
         ]
       },
@@ -635,18 +813,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Análisis de GenieX: solo Snapdragon e instalador sin firma",
-    "seoTitle": "Análisis de GenieX: solo Snapdragon, instalador sin firma",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) es el motor de Qualcomm para ejecutar modelos de lenguaje y de visión en dispositivos Snapdragon con la NPU Hexagon, la GPU Adreno o la CPU. Este análisis se basa en la documentación oficial, el repositorio de GitHub y su lista de versiones, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado GenieX.",
-    "metaDescription": "GenieX ejecuta modelos de IA local solo en Qualcomm Snapdragon y su instalador para Windows aún no está firmado. Licencias, límites y alternativas.",
-    "twitterDescription": "Análisis de GenieX: el motor de IA local de Qualcomm solo funciona en Snapdragon, está en vista previa y no todo tiene licencia BSD.",
+    "title": "GenieX Review: modelos GGUF en la NPU de Snapdragon",
+    "seoTitle": "GenieX Review: modelos GGUF en la NPU de Snapdragon",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) es el motor de Qualcomm para ejecutar modelos de lenguaje y de visión en dispositivos Snapdragon con la NPU Hexagon, la GPU Adreno o la CPU. Este análisis se basa en la documentación oficial, el repositorio de GitHub y su lista de versiones, leídos el 25 de diciembre de 2026.",
+    "metaDescription": "GenieX Review: el runtime gratuito de Qualcomm ejecuta modelos GGUF en NPU, GPU o CPU Snapdragon con servidor tipo OpenAI. Instalación y licencias.",
+    "twitterDescription": "GenieX Review: modelos GGUF locales en la NPU de Snapdragon, línea de comandos, SDK y servidor compatible con OpenAI.",
     "audience": "Quienes tienen un PC o móvil Snapdragon o una placa Dragonwing, y desarrolladores que buscan un motor de inferencia local para ellos.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -664,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieX ejecuta modelos de IA local únicamente en hardware Qualcomm Snapdragon, y su documentación lo llama vista previa para desarrolladores.** **El instalador de Windows aún no está firmado, así que SmartScreen avisa antes de ejecutarlo.**",
+    "leadAnswerBlock": "**GenieX es el runtime gratuito de Qualcomm que, según su README, ejecuta modelos GGUF de Hugging Face en la NPU Hexagon, la GPU Adreno o la CPU de un Snapdragon.** Funciona solo en hardware Snapdragon y Qualcomm lo presenta como versión preliminar para desarrolladores.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puedo usar GenieX en un PC normal con Intel o AMD?",
@@ -695,8 +873,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Cómo instalar GenieX en Windows",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Lo que confirman las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y precauciones",
@@ -751,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Basado en la documentación, el repositorio y las incidencias de Qualcomm, leídos el 25 de diciembre de 2026. PromptQuorum no hizo mediciones; la velocidad en tu equipo no está evaluada."
+            "text": "Basado en la documentación, el repositorio y las incidencias de Qualcomm; no probado en la práctica."
           }
         ]
       },
@@ -808,6 +1006,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GenieX se descarga gratis. El repositorio indica que su uso también está sujeto a las condiciones de uso de Qualcomm."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**GenieX necesita un chip Qualcomm (Snapdragon o Dragonwing); no hay versión x86.**"
+        ],
+        "items": [
+          "**Windows ARM64:** Snapdragon X Elite y X2 Elite; según la documentación, los X Plus usan los mismos archivos.",
+          "**Android:** Snapdragon 8 Elite y 8 Elite Gen 5.",
+          "**Linux ARM64:** Dragonwing IQ-9075 e IQ-8275.",
+          "**Controladores:** los de GPU Adreno y NPU Hexagon actualizados."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar GenieX en Windows",
+        "content": [
+          "**Los pasos vienen del README y la página de solución de problemas.**"
+        ],
+        "numberedItems": [
+          "Actualiza los controladores de NPU Hexagon y GPU Adreno y reinicia.",
+          "Descarga el instalador ARM64 de la página de versiones y ejecútalo; en SmartScreen, Más información y Ejecutar de todas formas.",
+          "Abre un terminal nuevo; si no encuentra `geniex`, ejecuta `Set-Alias geniex (where.exe geniex)`.",
+          "`geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` descarga un modelo y abre el chat.",
+          "Para otros programas, descarga un modelo con `geniex pull` y arranca `geniex serve`."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales",
+        "content": [
+          "**Dos motores para dos tipos de modelo.**"
+        ],
+        "items": [
+          "**llama.cpp:** archivos GGUF de Hugging Face, ModelScope o Docker Hub en NPU, GPU o CPU.",
+          "**Qualcomm AI Engine Direct:** paquetes precompilados de Qualcomm AI Hub, solo en NPU.",
+          "**Cuantización:** las FAQ recomiendan Q4_0 para la vía NPU de llama.cpp."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Lo que confirman las fuentes",
@@ -816,6 +1053,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Imagen y audio.** La documentación cubre la entrada de imágenes y, con modelos adecuados, de audio.",
           "**Descarga manual.** El servidor no baja modelos solo; antes hay que ejecutar `geniex pull`.",
           "**Ventana de contexto.** Por defecto son 4096 tokens; con llama.cpp se puede ampliar, los paquetes NPU precompilados tienen una ventana fija."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Chatear en el terminal.** `geniex infer` con un repositorio GGUF; arrastra una imagen en modelos de visión.",
+          "**Dar servicio a otras apps.** `geniex serve` atiende peticiones tipo OpenAI en `127.0.0.1:18181`.",
+          "**Placas y contenedores.** En Linux ARM64, `docker pull qualcomm/geniex` con `--privileged` para la NPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Servir un modelo no descargado.** El servidor no descarga; primero `geniex pull`.",
+          "**Pedir CPU o GPU con un paquete de AI Hub.** Solo corren en NPU; usa un modelo GGUF.",
+          "**Chats largos que desbordan.** 4096 tokens por defecto; súbelo con `--nctx` en GGUF o usa `--sliding-window` en NPU.",
+          "**Controladores antiguos.** La documentación les achaca muchos fallos."
         ]
       },
       "privacy": {
@@ -828,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha inspeccionado el tráfico de red de GenieX. Un informe abierto en GitHub (#1767) dice que el servidor acepta `response_format` pero lo ignora en silencio; prueba la salida estructurada antes de depender de ella."
+            "text": "Un informe abierto en GitHub (#1767) dice que el servidor acepta `response_format` pero lo ignora en silencio; prueba la salida estructurada antes de depender de ella."
           }
         ]
       },
@@ -920,18 +1176,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Test de GenieX : Snapdragon seulement, installeur non signé",
-    "seoTitle": "Test de GenieX : Snapdragon seul, installeur non signé",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) est le moteur de Qualcomm pour exécuter des modèles de langage et de vision sur les appareils Snapdragon, avec le NPU Hexagon, le GPU Adreno ou le CPU. Ce test s’appuie sur la documentation officielle, le dépôt GitHub et la liste des versions, lus le 25 décembre 2026. PromptQuorum n’a ni installé ni testé GenieX.",
-    "metaDescription": "GenieX exécute des modèles d’IA locale uniquement sur Qualcomm Snapdragon, et son installeur Windows n’est pas signé. Licences, limites, alternatives.",
-    "twitterDescription": "Test de GenieX : le moteur d’IA locale de Qualcomm ne tourne que sur Snapdragon, reste une préversion et n’est pas entièrement sous BSD.",
+    "title": "GenieX Review : des modèles GGUF sur le NPU Snapdragon",
+    "seoTitle": "GenieX Review : des modèles GGUF sur le NPU Snapdragon",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) est le moteur de Qualcomm pour exécuter des modèles de langage et de vision sur les appareils Snapdragon, avec le NPU Hexagon, le GPU Adreno ou le CPU. Cet avis s’appuie sur la documentation officielle, le dépôt GitHub et la liste des versions, lus le 25 décembre 2026.",
+    "metaDescription": "GenieX Review : le moteur gratuit de Qualcomm fait tourner des modèles GGUF sur NPU, GPU ou CPU Snapdragon, avec serveur OpenAI. Installation.",
+    "twitterDescription": "GenieX Review : modèles GGUF locaux sur le NPU Snapdragon, ligne de commande, SDK et serveur compatible OpenAI. Puces et licences.",
     "audience": "Possesseurs de PC ou de téléphones Snapdragon ou de cartes Dragonwing, et développeurs cherchant un moteur d’inférence local pour ces appareils.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -949,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieX exécute des modèles d’IA locale uniquement sur du matériel Qualcomm Snapdragon, et sa documentation le présente comme une préversion pour développeurs.** **L’installeur Windows n’est pas encore signé : SmartScreen affiche donc un avertissement.**",
+    "leadAnswerBlock": "**GenieX est le moteur gratuit de Qualcomm qui, selon son README, exécute des modèles GGUF de Hugging Face sur le NPU Hexagon, le GPU Adreno ou le processeur d’un Snapdragon.** Il fonctionne uniquement sur matériel Snapdragon et Qualcomm le présente comme une préversion pour développeurs.",
     "quickAnswerTop": {
       "fr": {
         "question": "GenieX fonctionne-t-il sur un PC Intel ou AMD ?",
@@ -980,8 +1236,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Installer GenieX sous Windows",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modèles locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Ce que confirment les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et points de vigilance",
@@ -1036,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Fondé sur la documentation, le dépôt et le suivi des tickets de Qualcomm, lus le 25 décembre 2026. PromptQuorum n’a rien mesuré ; la vitesse sur votre appareil n’est pas évaluée."
+            "text": "D’après la documentation, le dépôt et le suivi des tickets de Qualcomm ; non testé en pratique."
           }
         ]
       },
@@ -1093,6 +1369,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GenieX se télécharge gratuitement. Selon le dépôt, les conditions d’utilisation de Qualcomm s’appliquent aussi."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**GenieX demande une puce Qualcomm (Snapdragon ou Dragonwing) ; il n’existe pas de version x86.**"
+        ],
+        "items": [
+          "**Windows ARM64 :** Snapdragon X Elite et X2 Elite ; les puces X Plus utilisent les mêmes fichiers selon la documentation.",
+          "**Android :** Snapdragon 8 Elite et 8 Elite Gen 5.",
+          "**Linux ARM64 :** Dragonwing IQ-9075 et IQ-8275.",
+          "**Pilotes :** pilotes Adreno GPU et Hexagon NPU à jour."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer GenieX sous Windows",
+        "content": [
+          "**Ces étapes viennent du README et de la page de dépannage.**"
+        ],
+        "numberedItems": [
+          "Mettez à jour les pilotes NPU Hexagon et GPU Adreno puis redémarrez.",
+          "Téléchargez l’installateur ARM64 sur la page des versions et lancez-le ; dans SmartScreen, Informations complémentaires puis Exécuter quand même.",
+          "Ouvrez un nouveau terminal ; si `geniex` est introuvable, lancez `Set-Alias geniex (where.exe geniex)`.",
+          "`geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` télécharge un modèle et lance le chat.",
+          "Pour d’autres logiciels, récupérez un modèle avec `geniex pull` puis démarrez `geniex serve`."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux",
+        "content": [
+          "**Deux moteurs pour deux types de modèles.**"
+        ],
+        "items": [
+          "**llama.cpp :** fichiers GGUF de Hugging Face, ModelScope ou Docker Hub sur NPU, GPU ou CPU.",
+          "**Qualcomm AI Engine Direct :** paquets précompilés de Qualcomm AI Hub, sur NPU seulement.",
+          "**Quantification :** la FAQ recommande Q4_0 pour la voie NPU de llama.cpp."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Ce que confirment les sources",
@@ -1101,6 +1416,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Image et audio.** La documentation couvre l’entrée d’images et, avec des modèles adaptés, d’audio.",
           "**Téléchargement manuel.** Le serveur ne récupère pas les modèles seul ; lancez d’abord `geniex pull`.",
           "**Fenêtre de contexte.** Elle est de 4096 jetons par défaut ; on peut l’agrandir avec llama.cpp, pas pour les paquets NPU précompilés."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Discuter dans le terminal.** `geniex infer` avec un dépôt GGUF ; glissez une image pour les modèles de vision.",
+          "**Servir d’autres applis.** `geniex serve` répond aux requêtes de type OpenAI sur `127.0.0.1:18181`.",
+          "**Cartes et conteneurs.** Sous Linux ARM64, `docker pull qualcomm/geniex` avec `--privileged` pour le NPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Servir un modèle non téléchargé.** Le serveur ne télécharge pas ; faites d’abord `geniex pull`.",
+          "**Demander CPU ou GPU avec un paquet AI Hub.** Ils tournent sur NPU seulement ; prenez un modèle GGUF.",
+          "**Longs échanges qui débordent.** 4096 jetons par défaut ; augmentez avec `--nctx` en GGUF, ou `--sliding-window` sur NPU.",
+          "**Pilotes anciens.** La documentation leur attribue beaucoup de pannes."
         ]
       },
       "privacy": {
@@ -1113,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a pas inspecté le trafic réseau de GenieX. Un signalement ouvert sur GitHub (#1767) indique que le serveur accepte `response_format` mais l’ignore en silence ; testez la sortie structurée avant de vous y fier."
+            "text": "Un signalement ouvert sur GitHub (#1767) indique que le serveur accepte `response_format` mais l’ignore en silence ; testez la sortie structurée avant de vous y fier."
           }
         ]
       },
@@ -1205,18 +1539,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "GenieXレビュー：Snapdragon専用で署名なし",
-    "seoTitle": "GenieXレビュー：Snapdragon専用で署名なし",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com)は、Snapdragon機器のHexagon NPU、Adreno GPU、CPUで言語モデルや画像対応モデルを動かすQualcommのランタイムです。公式ドキュメント、GitHubリポジトリ、リリース一覧を2026年12月25日に確認して書いています。PromptQuorumはインストールも動作確認もしていません。",
-    "metaDescription": "GenieXはQualcomm Snapdragonでのみ動くローカルAIランタイムです。Windows用インストーラーは未署名。対応チップ、ライセンス、制限、代替を解説します。",
-    "twitterDescription": "GenieXレビュー：QualcommのローカルAIランタイムはSnapdragon専用の開発者プレビューで、一部はBSDライセンスではありません。",
+    "title": "GenieXレビュー：Snapdragon NPUでGGUF",
+    "seoTitle": "GenieXレビュー：Snapdragon NPUでGGUF",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com)は、Snapdragon機器のHexagon NPU、Adreno GPU、CPUで言語モデルや画像対応モデルを動かすQualcommのランタイムです。公式ドキュメント、GitHubリポジトリ、リリース一覧を2026年12月25日に確認して書いています。",
+    "metaDescription": "GenieXレビュー：Qualcommの無料ランタイム。GGUFモデルをSnapdragonのNPU・GPU・CPUで実行し、OpenAI互換サーバーも提供。導入とライセンス。",
+    "twitterDescription": "GenieXレビュー：SnapdragonのNPUでローカルGGUF。コマンドライン、SDK、OpenAI互換サーバー。対応チップとライセンス。",
     "audience": "Snapdragon搭載PCやスマートフォン、Dragonwingボードの利用者と、そのためのローカル推論環境を探す開発者。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1234,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieXが動くのはQualcomm Snapdragon搭載機だけで、公式ドキュメントは開発者プレビューと位置づけています。** **Windows用インストーラーはまだコード署名がなく、SmartScreenの警告が出ます。**",
+    "leadAnswerBlock": "**GenieXはQualcommの無料ランタイムで、READMEによるとHugging FaceのGGUFモデルをSnapdragonのHexagon NPU、Adreno GPU、CPUで実行できます。**対応はSnapdragon搭載機のみで、Qualcommは開発者向けプレビュー版としています。",
     "quickAnswerTop": {
       "ja": {
         "question": "IntelやAMDの一般的なPCで使えますか？",
@@ -1265,8 +1599,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "WindowsでのGenieX導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
         "label": "資料で確認できること",
         "anchor": "key-features"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れと注意点",
@@ -1321,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "2026年12月25日に確認した公式ドキュメント、リポジトリ、Issueに基づきます。速度は測定していません。"
+            "text": "Qualcommのドキュメント、リポジトリ、課題トラッカーに基づく内容で、実機テストはしていません。"
           }
         ]
       },
@@ -1378,6 +1732,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "ダウンロードは無料です。リポジトリによれば、Qualcommの利用規約も適用されます。"
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**GenieXにはQualcommのチップ（SnapdragonかDragonwing）が必要です。x86版はありません。**"
+        ],
+        "items": [
+          "**Windows ARM64：**Snapdragon X EliteとX2 Elite。ドキュメントではX Plus系も同じファイルを使います。",
+          "**Android：**Snapdragon 8 Eliteと8 Elite Gen 5。",
+          "**Linux ARM64：**Dragonwing IQ-9075とIQ-8275。",
+          "**ドライバー：**最新のAdreno GPUとHexagon NPUドライバー。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "WindowsでのGenieX導入手順",
+        "content": [
+          "**READMEとトラブルシューティングの手順です。**"
+        ],
+        "numberedItems": [
+          "Hexagon NPUとAdreno GPUのドライバーを更新して再起動します。",
+          "リリースページからARM64インストーラーを入手して実行します。SmartScreenでは詳細情報→実行を選びます。",
+          "新しいターミナルを開き、`geniex`が見つからなければ`Set-Alias geniex (where.exe geniex)`を実行します。",
+          "`geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf`でモデル取得とチャットを開始します。",
+          "他のソフトから使うには`geniex pull`で取得して`geniex serve`を起動します。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "content": [
+          "**2つのバックエンドが2種類のモデルに対応します。**"
+        ],
+        "items": [
+          "**llama.cpp：**Hugging Face、ModelScope、Docker HubのGGUFをNPU・GPU・CPUで実行。",
+          "**Qualcomm AI Engine Direct：**Qualcomm AI Hubのコンパイル済みバンドルでNPU専用。",
+          "**量子化：**FAQはllama.cppのNPU経路にQ4_0を推奨しています。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "資料で確認できること",
@@ -1386,6 +1779,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**画像と音声。** 画像入力のほか、対応モデルでは音声入力も案内されています。",
           "**モデルは手動取得。** サーバーは自動でダウンロードせず、先に `geniex pull` を実行します。",
           "**コンテキスト長。** 既定は4096トークンです。llama.cppでは拡張できますが、NPU用バンドルは固定です。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**ターミナルで会話。**GGUFリポジトリを指定して`geniex infer`。画像対応モデルには画像をドラッグします。",
+          "**他のアプリに提供。**`geniex serve`が`127.0.0.1:18181`でOpenAI形式の要求に応えます。",
+          "**ボードとコンテナ。**Linux ARM64では`docker pull qualcomm/geniex`。NPUには`--privileged`が必要です。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**取得していないモデルを提供する。**サーバーは自動取得しません。先に`geniex pull`を実行します。",
+          "**AI HubのバンドルでCPUやGPUを指定。**NPU専用なので、GGUFモデルを使います。",
+          "**長い会話が溢れる。**既定は4096トークン。GGUFは`--nctx`で拡張、NPUでは`--sliding-window`を使います。",
+          "**古いドライバー。**ドキュメントは多くの不具合の原因としています。"
         ]
       },
       "privacy": {
@@ -1398,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumは通信内容を調べていません。GitHubの未解決の報告（#1767）では、サーバーが `response_format` を受け付けながら黙って無視するとされています。構造化出力は事前に確認してください。"
+            "text": "GitHubの未解決の報告（#1767）では、サーバーが `response_format` を受け付けながら黙って無視するとされています。構造化出力は事前に確認してください。"
           }
         ]
       },
@@ -1490,18 +1902,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Análise do GenieX: só Snapdragon e instalador sem assinatura",
-    "seoTitle": "Análise do GenieX: só Snapdragon e instalador não assinado",
-    "intro": "O [GenieX](https://geniex.aihub.qualcomm.com) é o motor da Qualcomm para rodar modelos de linguagem e de visão em aparelhos Snapdragon, usando a NPU Hexagon, a GPU Adreno ou a CPU. Esta análise se baseia na documentação oficial, no repositório do GitHub e na lista de versões, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou nem testou o GenieX.",
-    "metaDescription": "O GenieX roda modelos de IA local apenas em Qualcomm Snapdragon, e o instalador para Windows ainda não é assinado. Licenças, limites e alternativas.",
-    "twitterDescription": "Análise do GenieX: o motor de IA local da Qualcomm só roda em Snapdragon, está em prévia e nem tudo tem licença BSD.",
+    "title": "GenieX Review: modelos GGUF na NPU do Snapdragon",
+    "seoTitle": "GenieX Review: modelos GGUF na NPU do Snapdragon",
+    "intro": "O [GenieX](https://geniex.aihub.qualcomm.com) é o motor da Qualcomm para rodar modelos de linguagem e de visão em aparelhos Snapdragon, usando a NPU Hexagon, a GPU Adreno ou a CPU. Esta análise se baseia na documentação oficial, no repositório do GitHub e na lista de versões, lidos em 25 de dezembro de 2026.",
+    "metaDescription": "GenieX Review: o runtime gratuito da Qualcomm roda modelos GGUF em NPU, GPU ou CPU Snapdragon com servidor no padrão OpenAI. Instalação e licenças.",
+    "twitterDescription": "GenieX Review: modelos GGUF locais na NPU do Snapdragon, linha de comando, SDKs e servidor compatível com OpenAI.",
     "audience": "Quem tem PC ou celular Snapdragon ou placa Dragonwing, e desenvolvedores que procuram um motor de inferência local para eles.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1519,7 +1931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**O GenieX roda modelos de IA local somente em hardware Qualcomm Snapdragon, e a documentação o chama de prévia para desenvolvedores.** **O instalador do Windows ainda não é assinado, por isso o SmartScreen avisa antes de executar.**",
+    "leadAnswerBlock": "**O GenieX é o runtime gratuito da Qualcomm que, segundo o README, roda modelos GGUF do Hugging Face na NPU Hexagon, na GPU Adreno ou na CPU de um Snapdragon.** Funciona apenas em hardware Snapdragon e a Qualcomm o chama de prévia para desenvolvedores.",
     "quickAnswerTop": {
       "pt": {
         "question": "Dá para usar o GenieX em um PC comum com Intel ou AMD?",
@@ -1550,8 +1962,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Como instalar o GenieX no Windows",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "O que as fontes confirmam",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e cuidados",
@@ -1606,7 +2038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Baseado na documentação, no repositório e nas issues da Qualcomm, lidos em 25 de dezembro de 2026. A PromptQuorum não mediu nada; a velocidade no seu aparelho não foi avaliada."
+            "text": "Baseado na documentação, no repositório e nas issues da Qualcomm; não testado na prática."
           }
         ]
       },
@@ -1663,6 +2095,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "O GenieX pode ser baixado de graça. Segundo o repositório, os termos de uso da Qualcomm também se aplicam."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O GenieX precisa de um chip Qualcomm (Snapdragon ou Dragonwing); não há versão x86.**"
+        ],
+        "items": [
+          "**Windows ARM64:** Snapdragon X Elite e X2 Elite; segundo a documentação, os X Plus usam os mesmos arquivos.",
+          "**Android:** Snapdragon 8 Elite e 8 Elite Gen 5.",
+          "**Linux ARM64:** Dragonwing IQ-9075 e IQ-8275.",
+          "**Drivers:** os de GPU Adreno e NPU Hexagon atualizados."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o GenieX no Windows",
+        "content": [
+          "**Os passos vêm do README e da página de solução de problemas.**"
+        ],
+        "numberedItems": [
+          "Atualize os drivers da NPU Hexagon e da GPU Adreno e reinicie.",
+          "Baixe o instalador ARM64 na página de versões e execute; no SmartScreen, Mais informações e Executar assim mesmo.",
+          "Abra um novo terminal; se `geniex` não for encontrado, rode `Set-Alias geniex (where.exe geniex)`.",
+          "`geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` baixa um modelo e abre o chat.",
+          "Para outros programas, baixe um modelo com `geniex pull` e inicie `geniex serve`."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais",
+        "content": [
+          "**Dois motores para dois tipos de modelo.**"
+        ],
+        "items": [
+          "**llama.cpp:** arquivos GGUF do Hugging Face, ModelScope ou Docker Hub em NPU, GPU ou CPU.",
+          "**Qualcomm AI Engine Direct:** pacotes pré-compilados do Qualcomm AI Hub, só na NPU.",
+          "**Quantização:** o FAQ recomenda Q4_0 para o caminho NPU do llama.cpp."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "O que as fontes confirmam",
@@ -1671,6 +2142,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Imagem e áudio.** A documentação cobre entrada de imagens e, em modelos adequados, de áudio.",
           "**Download manual.** O servidor não baixa modelos sozinho; rode `geniex pull` antes.",
           "**Janela de contexto.** O padrão é 4096 tokens; no llama.cpp dá para aumentar, nos pacotes NPU pré-compilados a janela é fixa."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Conversar no terminal.** `geniex infer` com um repositório GGUF; arraste uma imagem em modelos de visão.",
+          "**Atender outros apps.** `geniex serve` responde a requisições no padrão OpenAI em `127.0.0.1:18181`.",
+          "**Placas e contêineres.** No Linux ARM64, `docker pull qualcomm/geniex` com `--privileged` para a NPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Servir um modelo não baixado.** O servidor não baixa; faça antes `geniex pull`.",
+          "**Pedir CPU ou GPU com pacote do AI Hub.** Eles rodam só na NPU; use um modelo GGUF.",
+          "**Conversas longas que estouram.** 4096 tokens por padrão; aumente com `--nctx` no GGUF ou use `--sliding-window` na NPU.",
+          "**Drivers antigos.** A documentação atribui muitas falhas a eles."
         ]
       },
       "privacy": {
@@ -1683,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "A PromptQuorum não inspecionou o tráfego de rede do GenieX. Um relato aberto no GitHub (#1767) diz que o servidor aceita `response_format`, mas o ignora em silêncio; teste a saída estruturada antes de depender dela."
+            "text": "Um relato aberto no GitHub (#1767) diz que o servidor aceita `response_format`, mas o ignora em silêncio; teste a saída estruturada antes de depender dela."
           }
         ]
       },
@@ -1775,18 +2265,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "مراجعة GenieX: لمعالجات Snapdragon فقط ومثبّت غير موقّع",
-    "seoTitle": "مراجعة GenieX: لمعالجات Snapdragon فقط ومثبّت غير موقّع",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) محرك من Qualcomm لتشغيل النماذج اللغوية ونماذج الرؤية على أجهزة Snapdragon باستخدام Hexagon NPU أو Adreno GPU أو المعالج. تستند المراجعة إلى التوثيق الرسمي ومستودع GitHub وقائمة الإصدارات، وقد قُرئت في 25 ديسمبر 2026. لم يثبّت PromptQuorum أداة GenieX ولم يختبرها.",
-    "metaDescription": "يشغّل GenieX نماذج الذكاء الاصطناعي المحلي على Snapdragon فقط، ومثبّت Windows غير موقّع بعد. نعرض التراخيص والحدود والبدائل.",
-    "twitterDescription": "مراجعة GenieX: أداة Qualcomm للذكاء الاصطناعي المحلي تعمل على Snapdragon فقط، وهي نسخة معاينة وليست كلها برخصة BSD.",
+    "title": "مراجعة GenieX: تشغيل نماذج GGUF على NPU في Snapdragon",
+    "seoTitle": "مراجعة GenieX: تشغيل نماذج GGUF على NPU في Snapdragon",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) محرك من Qualcomm لتشغيل النماذج اللغوية ونماذج الرؤية على أجهزة Snapdragon باستخدام Hexagon NPU أو Adreno GPU أو المعالج. تستند المراجعة إلى التوثيق الرسمي ومستودع GitHub وقائمة الإصدارات، وقد قُرئت في 25 ديسمبر 2026.",
+    "metaDescription": "مراجعة GenieX: بيئة تشغيل مجانية من Qualcomm تشغّل نماذج GGUF على NPU أو GPU أو CPU في Snapdragon مع خادم متوافق مع OpenAI.",
+    "twitterDescription": "مراجعة GenieX: نماذج GGUF محلية على NPU في Snapdragon وسطر أوامر وحزم تطوير وخادم متوافق مع OpenAI.",
     "audience": "مالكو حواسيب وهواتف Snapdragon ولوحات Dragonwing، والمطورون الباحثون عن محرك استدلال محلي لها.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -1804,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**يشغّل GenieX نماذج الذكاء الاصطناعي المحلي على عتاد Qualcomm Snapdragon فقط، ويصفه التوثيق بأنه نسخة معاينة للمطورين.** **مثبّت Windows غير موقّع رقمياً بعد، لذا يظهر تحذير SmartScreen قبل تشغيله.**",
+    "leadAnswerBlock": "**GenieX بيئة تشغيل مجانية من Qualcomm تشغّل، بحسب README، نماذج GGUF من Hugging Face على Hexagon NPU أو Adreno GPU أو معالج Snapdragon.** وهي تعمل على عتاد Snapdragon فقط، وتصفها Qualcomm بأنها نسخة معاينة للمطورين.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل GenieX على حاسوب عادي بمعالج Intel أو AMD؟",
@@ -1835,8 +2325,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "طريقة إعداد GenieX على Windows",
+        "anchor": "setup"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "ما تؤكده المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات ونقاط الحذر",
@@ -1891,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند المعلومات إلى توثيق Qualcomm ومستودعها وسجل المشكلات، وقد قُرئت في 25 ديسمبر 2026. لم يُجرِ PromptQuorum أي قياس للسرعة."
+            "text": "استنادًا إلى وثائق Qualcomm ومستودعها ومتتبع المشكلات؛ ولم تُختبر عمليًا."
           }
         ]
       },
@@ -1948,6 +2458,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "تنزيل GenieX مجاني. ويذكر المستودع أن شروط استخدام Qualcomm تنطبق أيضاً."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**تحتاج GenieX إلى شريحة Qualcomm (Snapdragon أو Dragonwing)؛ ولا توجد نسخة x86.**"
+        ],
+        "items": [
+          "**Windows ARM64:** Snapdragon X Elite وX2 Elite؛ وبحسب الوثائق تستخدم شرائح X Plus الملفات نفسها.",
+          "**Android:** Snapdragon 8 Elite و8 Elite Gen 5.",
+          "**Linux ARM64:** Dragonwing IQ-9075 وIQ-8275.",
+          "**التعريفات:** أحدث تعريفات Adreno GPU وHexagon NPU."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد GenieX على Windows",
+        "content": [
+          "**الخطوات من README وصفحة استكشاف الأخطاء.**"
+        ],
+        "numberedItems": [
+          "حدّث تعريفات Hexagon NPU وAdreno GPU وأعد التشغيل.",
+          "نزّل مثبّت ARM64 من صفحة الإصدارات وشغّله؛ وفي SmartScreen اختر «مزيد من المعلومات» ثم «التشغيل على أي حال».",
+          "افتح طرفية جديدة؛ وإن لم يُعثر على `geniex` نفّذ `Set-Alias geniex (where.exe geniex)`.",
+          "نفّذ `geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` لتنزيل نموذج والدردشة.",
+          "للبرامج الأخرى نزّل نموذجًا بـ `geniex pull` ثم شغّل `geniex serve`."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "content": [
+          "**محركان لنوعين من النماذج.**"
+        ],
+        "items": [
+          "**llama.cpp:** ملفات GGUF من Hugging Face أو ModelScope أو Docker Hub على NPU أو GPU أو CPU.",
+          "**Qualcomm AI Engine Direct:** حزم Qualcomm AI Hub المُصرَّفة مسبقًا، على NPU فقط.",
+          "**التكميم:** توصي الأسئلة الشائعة بـ Q4_0 لمسار NPU في llama.cpp."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "ما تؤكده المصادر",
@@ -1956,6 +2505,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الصورة والصوت.** يشرح التوثيق إدخال الصور، والصوت مع النماذج المناسبة.",
           "**تنزيل يدوي.** لا ينزّل الخادم النماذج من تلقاء نفسه، بل يجب تشغيل `geniex pull` أولاً.",
           "**نافذة السياق.** القيمة الافتراضية 4096 رمزاً، ويمكن رفعها مع llama.cpp، أما حزم NPU فنافذتها ثابتة."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**الدردشة في الطرفية.** `geniex infer` مع مستودع GGUF؛ واسحب صورة مع النماذج البصرية.",
+          "**خدمة تطبيقات أخرى.** يجيب `geniex serve` على طلبات بنمط OpenAI على `127.0.0.1:18181`.",
+          "**اللوحات والحاويات.** على Linux ARM64 استخدم `docker pull qualcomm/geniex` مع `--privileged` للوصول إلى NPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تقديم نموذج لم يُنزَّل.** الخادم لا ينزّل؛ نفّذ `geniex pull` أولًا.",
+          "**طلب CPU أو GPU مع حزمة AI Hub.** تعمل على NPU فقط؛ استخدم نموذج GGUF.",
+          "**تجاوز السياق في المحادثات الطويلة.** الافتراضي 4096 رمزًا؛ زده بـ `--nctx` في GGUF أو استخدم `--sliding-window` في حزم NPU.",
+          "**تعريفات قديمة.** تعزو الوثائق إليها أعطالًا كثيرة."
         ]
       },
       "privacy": {
@@ -1968,7 +2536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "لم يفحص PromptQuorum حركة الشبكة. يفيد بلاغ مفتوح على GitHub (#1767) بأن الخادم يقبل `response_format` ثم يتجاهله بصمت، فاختبر المخرجات المنظمة قبل الاعتماد عليها."
+            "text": "يفيد بلاغ مفتوح على GitHub (#1767) بأن الخادم يقبل `response_format` ثم يتجاهله بصمت، فاختبر المخرجات المنظمة قبل الاعتماد عليها."
           }
         ]
       },
@@ -2060,18 +2628,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "GenieX 评测：仅支持 Snapdragon，安装包未签名",
-    "seoTitle": "GenieX 评测：仅支持 Snapdragon，安装包未签名",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) 是高通推出的运行时，用 Hexagon NPU、Adreno GPU 或 CPU 在 Snapdragon 设备上运行语言模型和视觉语言模型。本文依据 2026年12月25日查阅的官方文档、GitHub 仓库和版本列表撰写。PromptQuorum 未安装或测试过 GenieX。",
-    "metaDescription": "GenieX 是只能在高通 Snapdragon 上运行本地 AI 模型的推理运行时，Windows 安装程序尚未代码签名。本文说明支持芯片、许可划分、限制与替代方案。",
-    "twitterDescription": "GenieX 评测：高通的本地 AI 运行时仅支持 Snapdragon，仍是开发者预览版，部分组件并非 BSD 许可。",
+    "title": "GenieX 评测：NPU 上运行 GGUF 模型",
+    "seoTitle": "GenieX 评测：NPU 上运行 GGUF 模型",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com) 是高通推出的运行时，用 Hexagon NPU、Adreno GPU 或 CPU 在 Snapdragon 设备上运行语言模型和视觉语言模型。本文依据 2026年12月25日查阅的官方文档、GitHub 仓库和版本列表撰写。",
+    "metaDescription": "GenieX 评测：高通免费运行时，在 Snapdragon 的 NPU、GPU 或 CPU 上运行 GGUF 模型，带 OpenAI 兼容服务器。安装与许可。",
+    "twitterDescription": "GenieX 评测：在 Snapdragon NPU 上运行本地 GGUF，命令行、SDK 与 OpenAI 兼容服务器。芯片与许可。",
     "audience": "拥有 Snapdragon 电脑、手机或 Dragonwing 开发板的用户，以及为这些设备选择本地推理运行时的开发者。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2089,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieX 只能在高通 Snapdragon 硬件上运行本地 AI 模型，官方文档称其为开发者预览版。** **Windows 安装程序尚未代码签名，运行前会出现 SmartScreen 警告。**",
+    "leadAnswerBlock": "**GenieX 是高通的免费运行时；据其 README，可在 Snapdragon 的 Hexagon NPU、Adreno GPU 或 CPU 上运行 Hugging Face 上的 GGUF 模型。**它仅支持 Snapdragon 硬件，高通称其为开发者预览版。",
     "quickAnswerTop": {
       "zh": {
         "question": "普通的 Intel 或 AMD 电脑能用 GenieX 吗？",
@@ -2120,8 +2688,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "如何在 Windows 上安装 GenieX",
+        "anchor": "setup"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "资料可确认的内容",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与注意事项",
@@ -2176,7 +2764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "依据 2026年12月25日查阅的高通文档、仓库和问题追踪。PromptQuorum 未做任何测速。"
+            "text": "依据高通文档、仓库和问题跟踪器，未做实际测试。"
           }
         ]
       },
@@ -2233,6 +2821,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GenieX 可免费下载。仓库说明使用时还需遵守高通的使用条款。"
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**GenieX 需要高通芯片（Snapdragon 或 Dragonwing）；没有 x86 版本。**"
+        ],
+        "items": [
+          "**Windows ARM64：**Snapdragon X Elite 与 X2 Elite；文档称 X Plus 系列使用相同资源。",
+          "**Android：**Snapdragon 8 Elite 与 8 Elite Gen 5。",
+          "**Linux ARM64：**Dragonwing IQ-9075 与 IQ-8275。",
+          "**驱动：**最新的 Adreno GPU 与 Hexagon NPU 驱动。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何在 Windows 上安装 GenieX",
+        "content": [
+          "**步骤依据 README 与故障排查页面。**"
+        ],
+        "numberedItems": [
+          "更新 Hexagon NPU 和 Adreno GPU 驱动并重启。",
+          "从发布页下载 ARM64 安装包并运行；SmartScreen 中选“更多信息”→“仍要运行”。",
+          "打开新终端；若找不到 `geniex`，运行 `Set-Alias geniex (where.exe geniex)`。",
+          "运行 `geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf` 下载模型并对话。",
+          "供其他程序使用时，先 `geniex pull` 下载模型，再启动 `geniex serve`。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "content": [
+          "**两个后端对应两类模型。**"
+        ],
+        "items": [
+          "**llama.cpp：**来自 Hugging Face、ModelScope 或 Docker Hub 的 GGUF，可用 NPU、GPU 或 CPU。",
+          "**Qualcomm AI Engine Direct：**Qualcomm AI Hub 预编译包，仅 NPU。",
+          "**量化：**FAQ 建议 llama.cpp 的 NPU 路径用 Q4_0。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "资料可确认的内容",
@@ -2241,6 +2868,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**图像与音频。** 文档介绍了图像输入，以及适配模型的音频输入。",
           "**手动拉取模型。** 服务器不会自动下载，需要先运行 `geniex pull`。",
           "**上下文长度。** 默认 4096 个 token；llama.cpp 模型可调大，NPU 预编译包的窗口固定。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**终端对话。**用 GGUF 仓库运行 `geniex infer`；视觉模型可拖入图片。",
+          "**供其他应用调用。**`geniex serve` 在 `127.0.0.1:18181` 响应 OpenAI 格式请求。",
+          "**开发板与容器。**Linux ARM64 上 `docker pull qualcomm/geniex`，访问 NPU 需 `--privileged`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**提供未下载的模型。**服务器不会自动下载，请先 `geniex pull`。",
+          "**对 AI Hub 包指定 CPU 或 GPU。**它们只能用 NPU，请改用 GGUF 模型。",
+          "**长对话溢出。**默认上下文 4096 token；GGUF 用 `--nctx` 调大，NPU 包用 `--sliding-window`。",
+          "**驱动过旧。**文档认为许多后端故障源于此。"
         ]
       },
       "privacy": {
@@ -2253,7 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum 未检查 GenieX 的网络流量。GitHub 上一个未解决的报告（#1767）称服务器接受 `response_format` 却静默忽略，使用结构化输出前请先验证。"
+            "text": "GitHub 上一个未解决的报告（#1767）称服务器接受 `response_format` 却静默忽略，使用结构化输出前请先验证。"
           }
         ]
       },
@@ -2345,18 +2991,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "GenieX 리뷰: Snapdragon 전용, 서명 없는 설치 파일",
-    "seoTitle": "GenieX 리뷰: Snapdragon 전용, 서명 없는 설치 파일",
-    "intro": "[GenieX](https://geniex.aihub.qualcomm.com)는 Snapdragon 기기의 Hexagon NPU, Adreno GPU, CPU에서 언어 모델과 비전 언어 모델을 실행하는 Qualcomm의 런타임입니다. 2026년 12월 25일에 확인한 공식 문서, GitHub 저장소, 릴리스 목록을 바탕으로 작성했습니다. PromptQuorum은 GenieX를 설치하거나 시험하지 않았습니다.",
-    "metaDescription": "GenieX는 Qualcomm Snapdragon에서만 로컬 AI 모델을 실행하며 Windows 설치 파일은 아직 코드 서명이 없습니다. 지원 칩, 라이선스, 한계, 대안을 정리합니다.",
-    "twitterDescription": "GenieX 리뷰: Qualcomm의 로컬 AI 런타임은 Snapdragon 전용 개발자 프리뷰이며 일부 구성요소는 BSD 라이선스가 아닙니다.",
+    "title": "GenieX 리뷰: Snapdragon NPU에서 GGUF 모델 실행",
+    "seoTitle": "GenieX 리뷰: Snapdragon NPU에서 GGUF 모델 실행",
+    "intro": "[GenieX](https://geniex.aihub.qualcomm.com)는 Snapdragon 기기의 Hexagon NPU, Adreno GPU, CPU에서 언어 모델과 비전 언어 모델을 실행하는 Qualcomm의 런타임입니다. 2026년 12월 25일에 확인한 공식 문서, GitHub 저장소, 릴리스 목록을 바탕으로 작성했습니다.",
+    "metaDescription": "GenieX 리뷰: Qualcomm의 무료 런타임으로 Snapdragon NPU·GPU·CPU에서 GGUF 모델 실행, OpenAI 호환 서버 제공. 설치와 라이선스.",
+    "twitterDescription": "GenieX 리뷰: Snapdragon NPU의 로컬 GGUF, 명령줄, SDK, OpenAI 호환 서버. 지원 칩과 라이선스.",
     "audience": "Snapdragon PC·스마트폰 또는 Dragonwing 보드를 쓰는 사람과, 이 기기용 로컬 추론 런타임을 찾는 개발자.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2374,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Snapdragon 8 Elite",
       "Dragonwing IQ-9075"
     ],
-    "leadAnswerBlock": "**GenieX는 Qualcomm Snapdragon 하드웨어에서만 로컬 AI 모델을 실행하며, 공식 문서는 개발자 프리뷰라고 설명합니다.** **Windows 설치 파일은 아직 코드 서명이 없어 SmartScreen 경고가 표시됩니다.**",
+    "leadAnswerBlock": "**GenieX는 Qualcomm의 무료 런타임으로, README에 따르면 Hugging Face의 GGUF 모델을 Snapdragon의 Hexagon NPU, Adreno GPU, CPU에서 실행합니다.** Snapdragon 하드웨어에서만 동작하며 Qualcomm은 개발자 프리뷰라고 밝힙니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "일반 Intel·AMD PC에서도 쓸 수 있습니까?",
@@ -2405,8 +3051,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Windows에서 GenieX 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "자료로 확인되는 내용",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 주의점",
@@ -2461,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "2026년 12월 25일에 확인한 Qualcomm 문서, 저장소, 이슈를 바탕으로 합니다. 속도는 측정하지 않았습니다."
+            "text": "Qualcomm의 문서, 저장소, 이슈 트래커를 바탕으로 하며 직접 테스트하지는 않았습니다."
           }
         ]
       },
@@ -2518,6 +3184,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GenieX는 무료로 내려받을 수 있습니다. 저장소에 따르면 Qualcomm 이용약관도 적용됩니다."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**GenieX에는 Qualcomm 칩(Snapdragon 또는 Dragonwing)이 필요하며 x86 버전은 없습니다.**"
+        ],
+        "items": [
+          "**Windows ARM64:** Snapdragon X Elite, X2 Elite. 문서에 따르면 X Plus 계열도 같은 파일을 씁니다.",
+          "**Android:** Snapdragon 8 Elite, 8 Elite Gen 5.",
+          "**Linux ARM64:** Dragonwing IQ-9075, IQ-8275.",
+          "**드라이버:** 최신 Adreno GPU와 Hexagon NPU 드라이버."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Windows에서 GenieX 설치 방법",
+        "content": [
+          "**README와 문제 해결 문서의 단계입니다.**"
+        ],
+        "numberedItems": [
+          "Hexagon NPU와 Adreno GPU 드라이버를 업데이트하고 재부팅합니다.",
+          "릴리스 페이지에서 ARM64 설치 파일을 받아 실행합니다. SmartScreen에서 추가 정보 → 실행을 선택합니다.",
+          "새 터미널을 열고 `geniex`를 찾지 못하면 `Set-Alias geniex (where.exe geniex)`를 실행합니다.",
+          "`geniex infer google/gemma-4-E4B-it-qat-q4_0-gguf`로 모델을 받아 대화합니다.",
+          "다른 프로그램에서 쓰려면 `geniex pull`로 받은 뒤 `geniex serve`를 시작합니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "content": [
+          "**두 백엔드가 두 종류의 모델을 지원합니다.**"
+        ],
+        "items": [
+          "**llama.cpp:** Hugging Face, ModelScope, Docker Hub의 GGUF를 NPU·GPU·CPU에서 실행.",
+          "**Qualcomm AI Engine Direct:** Qualcomm AI Hub의 사전 컴파일 번들, NPU 전용.",
+          "**양자화:** FAQ는 llama.cpp NPU 경로에 Q4_0을 권장합니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "자료로 확인되는 내용",
@@ -2526,6 +3231,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**이미지와 음성.** 문서는 이미지 입력과, 지원 모델의 음성 입력을 안내합니다.",
           "**모델 수동 다운로드.** 서버는 스스로 내려받지 않으므로 먼저 `geniex pull`을 실행해야 합니다.",
           "**컨텍스트 길이.** 기본 4096 토큰이며 llama.cpp 모델은 늘릴 수 있고 NPU 번들은 고정입니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**터미널에서 대화.** GGUF 저장소로 `geniex infer`. 비전 모델에는 이미지를 끌어다 놓습니다.",
+          "**다른 앱에 제공.** `geniex serve`가 `127.0.0.1:18181`에서 OpenAI 형식 요청에 응답합니다.",
+          "**보드와 컨테이너.** Linux ARM64에서 `docker pull qualcomm/geniex`, NPU에는 `--privileged`가 필요합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**받지 않은 모델 서비스하기.** 서버는 자동으로 받지 않습니다. 먼저 `geniex pull`을 하세요.",
+          "**AI Hub 번들에 CPU·GPU 지정.** NPU 전용이므로 GGUF 모델을 쓰세요.",
+          "**긴 대화 초과.** 기본 컨텍스트는 4096토큰입니다. GGUF는 `--nctx`, NPU 번들은 `--sliding-window`를 씁니다.",
+          "**오래된 드라이버.** 문서는 많은 백엔드 오류의 원인으로 봅니다."
         ]
       },
       "privacy": {
@@ -2538,7 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다. GitHub의 미해결 제보(#1767)에 따르면 서버가 `response_format`을 받고도 조용히 무시하므로 구조화 출력은 먼저 확인하십시오."
+            "text": "GitHub의 미해결 제보(#1767)에 따르면 서버가 `response_format`을 받고도 조용히 무시하므로 구조화 출력은 먼저 확인하십시오."
           }
         ]
       },
@@ -2629,5 +3353,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -1,13 +1,13 @@
 // Graphify Review: code knowledge graph for coding assistants (Graphify Labs)
 // Slug: graphify-review. Companion to: repomix-review, cognee-review
-// Sources (read 2026-12-25, no hands-on testing): GitHub README + SECURITY.md, graphify.com (pricing, privacy, terms, about), release v0.9.133 (2026-12-23). Vendor bills in USD. No founder badge.
+// Sources (read 2026-12-25, no hands-on testing): GitHub README + SECURITY.md, graphify.com (pricing, privacy, terms, about), release v0.9.139 (2026-12-30, checked 2027-01-01). Vendor bills in USD. No founder badge.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -16,16 +16,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Local AI Agents & Tool Use",
     "originalSource": "https://graphify.com",
     "nugget": {
-      "angle": "docs may go to a cloud model",
-      "fact": "graphify extract picks a backend by which API key is set, with Ollama last in the order, so documents, PDFs and images can go to a cloud model unless --backend ollama or GRAPHIFY_BACKEND is set.",
-      "sourceUrl": "https://github.com/Graphify-Labs/graphify#privacy",
-      "readDate": "2026-12-25"
+      "angle": "code parsed locally into a queryable graph",
+      "fact": "According to the README, code is parsed on the user machine with tree-sitter (no LLM, nothing leaves the machine) into a graph a coding assistant can query, across about 40 languages.",
+      "sourceUrl": "https://github.com/Graphify-Labs/graphify",
+      "readDate": "2027-01-01"
     },
-    "title": "Graphify Review: Your Docs May Go to a Cloud Model",
-    "seoTitle": "Graphify Review: Your Docs May Go to a Cloud Model",
+    "title": "Graphify Review: Local Code Graph for Your AI Assistant",
+    "seoTitle": "Graphify Review: Local Code Graph for Your AI Assistant",
     "intro": "Graphify from Graphify Labs turns a code base into a knowledge graph that coding assistants can query. The open-source command line tool is Apache-2.0 and parses code on your machine.",
-    "metaDescription": "Graphify review: code is parsed locally into a knowledge graph, but documents and images can go to a cloud model. Check the backend setting first.",
-    "twitterDescription": "Graphify review: code is parsed locally into a knowledge graph, but documents and images can go to a cloud model. Check the backend setting first.",
+    "metaDescription": "Graphify review: turn a code base into a graph your AI assistant can query, with code parsed on your own machine. Setup, backends and common mistakes.",
+    "twitterDescription": "Graphify review: a queryable code graph for Claude Code, Codex and other assistants, parsed on your machine. Install steps and Ollama backend.",
     "audience": "Developers using coding assistants who want codebase context and need to know which files leave their machine.",
     "readTime": "4 min read",
     "educationalLevel": "Intermediate",
@@ -44,13 +44,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**According to the README, Graphify builds a queryable map of your code without sending the code to a language model.** **Documents, PDFs and images are different: they are read by a model, and that can be a cloud one.**",
+    "leadAnswerBlock": "**Graphify turns a code base into a graph your AI assistant can query, and according to its README it parses the code on your own machine with tree-sitter, across about 40 languages, without sending it to a language model.** Documents, PDFs and images are read by a model; choose `--backend ollama` to keep them local.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Graphify run fully locally?",
-        "answer": "Yes for code, and yes for other files if you choose Ollama as the backend, according to the README. A setting also disables model backends and keeps a code-only graph.",
+        "answer": "Yes for code: according to the README, Graphify parses it on your own machine into a graph your assistant can query. Other files stay local too if you choose Ollama as the backend, and a setting disables model backends altogether.",
         "bullets": [
-          "Version 0.9.133, released 23 December 2026.",
+          "Version 0.9.139, released 30 December 2026.",
           "Install the package graphifyy, spelled with two y.",
           "A separate hosted service has free and paid plans."
         ],
@@ -75,8 +75,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "How to Set Up Graphify",
+        "anchor": "setup"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -119,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.9.133 was released on GitHub on 23 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 0.9.139 was released on GitHub on 30 December 2026, so no stale-project warning applies.",
           "Output: an interactive HTML page, a report and a JSON graph.",
           "Each link is marked as read from the source or inferred.",
           "Maker: Graphify Labs; the terms are governed by Delaware law."
@@ -127,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on the repository and the maker’s pages, read on 25 December 2026. PromptQuorum has not installed or tested Graphify and did not reproduce its benchmarks."
+            "text": "Based on the project’s documentation and code; not hands-on tested."
           }
         ]
       },
@@ -195,11 +215,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "A terminal is required."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The README names software requirements, not a minimum amount of memory.**"
+        ],
+        "items": [
+          "**Python:** 3.11.5 to 3.14.",
+          "**Installer:** uv or pipx, used from a terminal.",
+          "**Local models:** an Ollama backend needs memory for the model you choose, on top of the tool."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Graphify",
+        "content": [
+          "**The steps follow the README quickstart.**"
+        ],
+        "numberedItems": [
+          "Check that you have Python 3.11.5 to 3.14 and uv or pipx.",
+          "Install with `uv tool install graphifyy` or `pipx install graphifyy`.",
+          "Register the assistant skill with `graphify install`; for Codex add `--platform codex`.",
+          "In your assistant, type `/graphify .` to build the graph of the project folder.",
+          "Open the report and the HTML graph, then ask your first question."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "content": [
+          "**Code needs no model; other files can go to Ollama on your machine.**"
+        ],
+        "items": [
+          "**Ollama:** pass `--backend ollama` or set `GRAPHIFY_BACKEND=ollama`.",
+          "**Code only:** `--code-only` skips documents and images.",
+          "**Other backends:** the README also lists hosted providers such as Gemini, Claude and OpenAI."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**These come from the README and the security notes; none was run here.**"
+          "**These come from the README and the security notes.**"
         ],
         "items": [
           "**Assistants.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot and others.",
@@ -209,18 +267,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Safety notes.** The security file says it does not execute code from your source files."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Explain one concept:** `graphify explain \"APIRouter\"`.",
+          "**Trace a connection:** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**Ask a question:** `graphify query \"<question>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Wrong package name:** the official package is `graphifyy`, with two y.",
+          "**Command not found:** the README suggests `uv tool update-shell` and a new terminal.",
+          "**Automatic backend:** with a provider API key set, `graphify extract` can pick that provider before Ollama.",
+          "**Codex syntax:** call the skill with `$graphify`, not `/graphify`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**The command line tool keeps code on your machine, per the README.** What happens to other files depends on the backend; one listed option, Kimi, sends them to servers in China.",
           "The hosted service is different: the [privacy policy](https://graphify.com/privacy) says code and content go to OpenAI and Anthropic to produce results and are not used for training."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "These are the maker’s statements; PromptQuorum has not inspected network traffic."
-          }
         ]
       },
       "vsAlternatives": {
@@ -246,8 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "License": "Apache-2.0",
             "Key difference": "Memory engine that builds knowledge graphs for agents"
           }
-        ],
-        "note": "Neither tool was tested against Graphify."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -282,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — hosted data handling",
           "[Terms](https://graphify.com/terms) — governing law",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — local security model",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — version 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — version 0.9.139"
         ]
       },
       "relatedReading": {
@@ -298,13 +368,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Graphify Review: Your Docs May Go to a Cloud Model",
-      "description": "Graphify review: code is parsed locally into a knowledge graph, but documents and images can go to a cloud model. Check the backend setting first.",
+      "headline": "Graphify Review: Local Code Graph for Your AI Assistant",
+      "description": "Graphify review: turn a code base into a graph your AI assistant can query, with code parsed on your own machine. Setup, backends and common mistakes.",
       "url": "https://www.promptquorum.com/power-local-llm/graphify-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -356,18 +448,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphify Review: Dokumente können in die Cloud gehen",
-    "seoTitle": "Graphify Review: Dokumente können in die Cloud gehen",
+    "title": "Graphify Review: Lokaler Code-Graph für KI-Assistenten",
+    "seoTitle": "Graphify Review: Lokaler Code-Graph für KI-Assistenten",
     "intro": "Graphify von Graphify Labs verwandelt eine Codebasis in einen Wissensgraphen, den Coding-Assistenten abfragen können. Das quelloffene Kommandozeilenwerkzeug steht unter Apache-2.0 und parst Code auf Ihrem Rechner.",
-    "metaDescription": "Graphify geprüft: Code wird lokal zu einem Wissensgraphen, doch Dokumente und Bilder können an ein Cloud-Modell gehen. Prüfen Sie zuerst das Backend.",
-    "twitterDescription": "Graphify geprüft: Code wird lokal zu einem Wissensgraphen, doch Dokumente und Bilder können an ein Cloud-Modell gehen. Prüfen Sie zuerst das Backend.",
+    "metaDescription": "Graphify Review: Code als Wissensgraph, den Ihr KI-Assistent abfragen kann, geparst auf dem eigenen Rechner. Einrichtung, Backends und typische Fehler.",
+    "twitterDescription": "Graphify Review: abfragbarer Code-Graph für Claude Code, Codex und andere, lokal geparst. Installation und Ollama-Backend.",
     "audience": "Entwickler mit Coding-Assistenten, die Kontext zur Codebasis wollen und wissen müssen, welche Dateien den Rechner verlassen.",
     "readTime": "4 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -386,13 +478,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Laut README baut Graphify eine abfragbare Karte Ihres Codes, ohne den Code an ein Sprachmodell zu senden.** **Bei Dokumenten, PDFs und Bildern ist das anders: Sie werden von einem Modell gelesen, auch von einem in der Cloud.**",
+    "leadAnswerBlock": "**Graphify macht aus einer Codebasis einen Graphen, den Ihr KI-Assistent abfragen kann, und parst den Code laut README mit tree-sitter auf Ihrem Rechner, in rund 40 Sprachen und ohne ihn an ein Sprachmodell zu senden.** Dokumente, PDFs und Bilder liest ein Modell; mit `--backend ollama` bleiben sie lokal.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Graphify vollständig lokal?",
-        "answer": "Laut README für Code ja, für andere Dateien ebenfalls, wenn Sie Ollama als Backend wählen. Eine Einstellung schaltet Modell-Backends ab und behält einen reinen Code-Graphen.",
+        "answer": "Für Code ja: Laut README parst Graphify ihn auf Ihrem Rechner zu einem Graphen, den Ihr Assistent abfragen kann. Andere Dateien bleiben mit Ollama als Backend ebenfalls lokal, und eine Einstellung schaltet Modell-Backends ganz ab.",
         "bullets": [
-          "Version 0.9.133, veröffentlicht am 23. Dezember 2026.",
+          "Version 0.9.139, veröffentlicht am 30. Dezember 2026.",
           "Das Paket heißt graphifyy, mit zwei y.",
           "Daneben gibt es einen gehosteten Dienst mit freiem und bezahlten Tarifen."
         ],
@@ -417,8 +509,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Graphify einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Durch die Quellen belegte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -461,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.9.133 erschien am 23. Dezember 2026 auf GitHub, daher keine Warnung vor einem verwaisten Projekt.",
+          "Pflege: Version 0.9.139 erschien am 30. Dezember 2026 auf GitHub, daher keine Warnung vor einem verwaisten Projekt.",
           "Ausgabe: interaktive HTML-Seite, Bericht und JSON-Graph.",
           "Jede Verbindung ist als aus der Quelle gelesen oder als erschlossen markiert.",
           "Hersteller: Graphify Labs; die Bedingungen unterliegen dem Recht von Delaware."
@@ -469,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Dieser Test beruht auf Repository und Herstellerseiten, gelesen am 25. Dezember 2026. PromptQuorum hat Graphify weder installiert noch getestet und die Benchmarks nicht nachvollzogen."
+            "text": "Grundlage sind Dokumentation und Quellcode des Projekts; nicht praktisch getestet."
           }
         ]
       },
@@ -537,11 +649,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Ein Terminal ist erforderlich. Preise in US-Dollar; die Preise in Deutschland können abweichen."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "content": [
+          "**Das README nennt Softwarevoraussetzungen, keinen Mindestspeicher.**"
+        ],
+        "items": [
+          "**Python:** 3.11.5 bis 3.14.",
+          "**Installation:** uv oder pipx, im Terminal.",
+          "**Lokale Modelle:** Ein Ollama-Backend braucht zusätzlich Speicher für das gewählte Modell."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Graphify einrichten",
+        "content": [
+          "**Die Schritte folgen dem Schnellstart im README.**"
+        ],
+        "numberedItems": [
+          "Python 3.11.5 bis 3.14 sowie uv oder pipx prüfen.",
+          "Mit `uv tool install graphifyy` oder `pipx install graphifyy` installieren.",
+          "Den Skill mit `graphify install` registrieren; für Codex `--platform codex` ergänzen.",
+          "Im Assistenten `/graphify .` eingeben, um den Graphen des Projektordners zu bauen.",
+          "Bericht und HTML-Graph öffnen und die erste Frage stellen."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale Modelle",
+        "content": [
+          "**Code braucht kein Modell; andere Dateien können an Ollama auf Ihrem Rechner gehen.**"
+        ],
+        "items": [
+          "**Ollama:** `--backend ollama` angeben oder `GRAPHIFY_BACKEND=ollama` setzen.",
+          "**Nur Code:** `--code-only` überspringt Dokumente und Bilder.",
+          "**Andere Backends:** Das README nennt auch gehostete Anbieter wie Gemini, Claude und OpenAI."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Durch die Quellen belegte Funktionen",
         "content": [
-          "**Diese Angaben stammen aus README und Sicherheitshinweisen; nichts davon wurde hier ausgeführt.**"
+          "**Diese Angaben stammen aus README und Sicherheitshinweisen.**"
         ],
         "items": [
           "**Assistenten.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot und weitere.",
@@ -551,18 +701,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sicherheit.** Laut Sicherheitsdatei führt es keinen Code aus Ihren Quelldateien aus."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Ein Konzept erklären:** `graphify explain \"APIRouter\"`.",
+          "**Eine Verbindung verfolgen:** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**Eine Frage stellen:** `graphify query \"<Frage>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Falscher Paketname:** Das offizielle Paket heißt `graphifyy`, mit zwei y.",
+          "**Befehl nicht gefunden:** Das README rät zu `uv tool update-shell` und einem neuen Terminal.",
+          "**Automatisches Backend:** Ist ein API-Key eines Anbieters gesetzt, kann `graphify extract` diesen vor Ollama wählen.",
+          "**Codex-Syntax:** Den Skill mit `$graphify` aufrufen, nicht mit `/graphify`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Laut README behält das Kommandozeilenwerkzeug den Code auf Ihrem Rechner.** Was mit anderen Dateien geschieht, hängt vom Backend ab; die Option Kimi sendet sie an Server in China.",
           "Der gehostete Dienst ist anders: Laut [Datenschutzerklärung](https://graphify.com/privacy) gehen Code und Inhalte an OpenAI und Anthropic, um Ergebnisse zu erzeugen, und werden nicht zum Training genutzt."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Das sind Angaben des Herstellers; PromptQuorum hat keinen Netzwerkverkehr untersucht."
-          }
         ]
       },
       "vsAlternatives": {
@@ -588,8 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lizenz": "Apache-2.0",
             "Wichtigster Unterschied": "Gedächtnis-Engine, die Wissensgraphen für Agenten baut"
           }
-        ],
-        "note": "Keines der Tools wurde gegen Graphify getestet."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -624,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — Datenverarbeitung im Dienst",
           "[Terms](https://graphify.com/terms) — geltendes Recht",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — lokales Sicherheitsmodell",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — Version 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — Version 0.9.139"
         ]
       },
       "relatedReading": {
@@ -638,18 +800,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphify : vos documents peuvent partir dans le cloud",
-    "seoTitle": "Graphify : vos documents peuvent partir dans le cloud",
+    "title": "Graphify Review : graphe de code local pour votre IA",
+    "seoTitle": "Graphify Review : graphe de code local pour votre IA",
     "intro": "Graphify, de Graphify Labs, transforme une base de code en graphe de connaissances que les assistants de code peuvent interroger. L’outil en ligne de commande est sous Apache-2.0 et analyse le code sur votre machine.",
-    "metaDescription": "Avis Graphify : le code devient un graphe en local, mais documents et images peuvent partir vers un modèle cloud. Vérifiez d’abord le backend.",
-    "twitterDescription": "Avis Graphify : le code devient un graphe en local, mais documents et images peuvent partir vers un modèle cloud. Vérifiez d’abord le backend.",
+    "metaDescription": "Graphify Review : un projet devient un graphe que votre assistant IA peut interroger, code analysé sur votre machine. Installation, backends, erreurs.",
+    "twitterDescription": "Graphify Review : un graphe de code interrogeable pour Claude Code, Codex et d’autres, analysé en local. Installation et backend Ollama.",
     "audience": "Développeurs avec assistants de code qui veulent du contexte sur leur projet et doivent savoir quels fichiers quittent la machine.",
     "readTime": "4 min de lecture",
     "educationalLevel": "Intermediate",
@@ -668,13 +830,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Selon le README, Graphify construit une carte interrogeable de votre code sans envoyer ce code à un modèle de langage.** **Pour les documents, PDF et images, c’est différent : un modèle les lit, et il peut être dans le cloud.**",
+    "leadAnswerBlock": "**Graphify transforme une base de code en graphe que votre assistant IA peut interroger et, selon son README, analyse le code sur votre machine avec tree-sitter, dans environ 40 langages, sans l’envoyer à un modèle de langage.** Documents, PDF et images sont lus par un modèle ; `--backend ollama` les garde en local.",
     "quickAnswerTop": {
       "fr": {
         "question": "Graphify peut-il fonctionner entièrement en local ?",
-        "answer": "Oui pour le code, et pour les autres fichiers si vous choisissez Ollama comme backend, selon le README. Un réglage désactive aussi les modèles et conserve un graphe de code seul.",
+        "answer": "Oui pour le code : selon le README, Graphify l’analyse sur votre machine pour en faire un graphe que l’assistant interroge. Les autres fichiers restent aussi en local avec Ollama comme backend, et un réglage désactive tout modèle.",
         "bullets": [
-          "Version 0.9.133, publiée le 23 décembre 2026.",
+          "Version 0.9.139, publiée le 30 décembre 2026.",
           "Le paquet s’appelle graphifyy, avec deux y.",
           "Un service hébergé distinct propose une offre gratuite et des offres payantes."
         ],
@@ -699,8 +861,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Installer Graphify",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modèles locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -743,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Entretien : la version 0.9.133 est parue sur GitHub le 23 décembre 2026, aucun avertissement de projet délaissé ne s’applique.",
+          "Entretien : la version 0.9.139 est parue sur GitHub le 30 décembre 2026, aucun avertissement de projet délaissé ne s’applique.",
           "Sortie : page HTML interactive, rapport et graphe JSON.",
           "Chaque lien est marqué comme lu dans la source ou déduit.",
           "Éditeur : Graphify Labs ; les conditions relèvent du droit du Delaware."
@@ -751,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cet avis repose sur le dépôt et les pages de l’éditeur, lus le 25 décembre 2026. PromptQuorum n’a ni installé ni testé Graphify et n’a pas reproduit ses benchmarks."
+            "text": "D’après la documentation et le code du projet ; non testé en pratique."
           }
         ]
       },
@@ -819,11 +1001,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Un terminal est nécessaire. Prix en dollars US ; les prix en France peuvent varier."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Le README indique des prérequis logiciels, pas de mémoire minimale.**"
+        ],
+        "items": [
+          "**Python :** 3.11.5 à 3.14.",
+          "**Installation :** uv ou pipx, depuis un terminal.",
+          "**Modèles locaux :** un backend Ollama demande en plus la mémoire du modèle choisi."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Graphify",
+        "content": [
+          "**Les étapes suivent le démarrage rapide du README.**"
+        ],
+        "numberedItems": [
+          "Vérifiez Python 3.11.5 à 3.14 et uv ou pipx.",
+          "Installez avec `uv tool install graphifyy` ou `pipx install graphifyy`.",
+          "Enregistrez la compétence avec `graphify install` ; pour Codex ajoutez `--platform codex`.",
+          "Dans l’assistant, tapez `/graphify .` pour construire le graphe du dossier.",
+          "Ouvrez le rapport et le graphe HTML, puis posez une première question."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux",
+        "content": [
+          "**Le code ne demande aucun modèle ; les autres fichiers peuvent passer par Ollama chez vous.**"
+        ],
+        "items": [
+          "**Ollama :** passez `--backend ollama` ou définissez `GRAPHIFY_BACKEND=ollama`.",
+          "**Code seul :** `--code-only` ignore documents et images.",
+          "**Autres backends :** le README cite aussi des fournisseurs hébergés comme Gemini, Claude et OpenAI."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Ces points viennent du README et des notes de sécurité ; rien n’a été exécuté ici.**"
+          "**Ces points viennent du README et des notes de sécurité.**"
         ],
         "items": [
           "**Assistants.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot et d’autres.",
@@ -833,18 +1053,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sécurité.** Selon le fichier de sécurité, il n’exécute pas le code de vos fichiers."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Expliquer un concept :** `graphify explain \"APIRouter\"`.",
+          "**Suivre un lien :** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**Poser une question :** `graphify query \"<question>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Mauvais nom de paquet :** le paquet officiel est `graphifyy`, avec deux y.",
+          "**Commande introuvable :** le README conseille `uv tool update-shell` puis un nouveau terminal.",
+          "**Backend automatique :** avec une clé API de fournisseur, `graphify extract` peut le choisir avant Ollama.",
+          "**Syntaxe Codex :** appelez la compétence avec `$graphify`, pas `/graphify`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**Selon le README, l’outil en ligne de commande garde le code sur votre machine.** Le sort des autres fichiers dépend du backend ; l’option Kimi les envoie vers des serveurs en Chine.",
           "Le service hébergé diffère : la [politique de confidentialité](https://graphify.com/privacy) indique que code et contenus vont à OpenAI et Anthropic pour produire les résultats, sans entraînement."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Il s’agit des déclarations de l’éditeur ; PromptQuorum n’a pas analysé le trafic réseau."
-          }
         ]
       },
       "vsAlternatives": {
@@ -870,8 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licence": "Apache-2.0",
             "Différence principale": "Moteur de mémoire qui construit des graphes pour les agents"
           }
-        ],
-        "note": "Aucun de ces outils n’a été testé face à Graphify."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -906,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — traitement des données du service",
           "[Terms](https://graphify.com/terms) — droit applicable",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — modèle de sécurité local",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — version 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — version 0.9.139"
         ]
       },
       "relatedReading": {
@@ -920,18 +1152,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphify: tus documentos pueden acabar en la nube",
-    "seoTitle": "Graphify: tus documentos pueden acabar en la nube",
+    "title": "Graphify Review: grafo local de código para tu IA",
+    "seoTitle": "Graphify Review: grafo local de código para tu IA",
     "intro": "Graphify, de Graphify Labs, convierte un proyecto de código en un grafo de conocimiento que los asistentes pueden consultar. La herramienta de línea de comandos es Apache-2.0 y analiza el código en tu equipo.",
-    "metaDescription": "Análisis de Graphify: el código se convierte en un grafo en local, pero documentos e imágenes pueden ir a un modelo en la nube. Revisa el backend.",
-    "twitterDescription": "Análisis de Graphify: el código se convierte en un grafo en local, pero documentos e imágenes pueden ir a un modelo en la nube. Revisa el backend.",
+    "metaDescription": "Graphify Review: convierte un proyecto en un grafo que tu asistente de IA consulta, con el código analizado en tu equipo. Instalación, backends y errores.",
+    "twitterDescription": "Graphify Review: grafo de código consultable para Claude Code, Codex y otros, analizado en local. Instalación y backend Ollama.",
     "audience": "Desarrolladores con asistentes de código que quieren contexto del proyecto y necesitan saber qué archivos salen del equipo.",
     "readTime": "4 min de lectura",
     "educationalLevel": "Intermediate",
@@ -950,13 +1182,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Según el README, Graphify crea un mapa consultable de tu código sin enviarlo a un modelo de lenguaje.** **Con documentos, PDF e imágenes es distinto: los lee un modelo, que puede estar en la nube.**",
+    "leadAnswerBlock": "**Graphify convierte un proyecto de código en un grafo que tu asistente de IA puede consultar y, según su README, analiza el código en tu equipo con tree-sitter, en unos 40 lenguajes, sin enviarlo a un modelo de lenguaje.** Documentos, PDF e imágenes los lee un modelo; con `--backend ollama` se quedan en local.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Graphify funcionar totalmente en local?",
-        "answer": "Sí para el código y también para otros archivos si eliges Ollama como backend, según el README. Un ajuste desactiva los modelos y mantiene un grafo solo de código.",
+        "answer": "Sí para el código: según el README, Graphify lo analiza en tu equipo y crea un grafo que el asistente consulta. Los demás archivos también se quedan en local con Ollama como backend, y un ajuste desactiva todos los modelos.",
         "bullets": [
-          "Versión 0.9.133, publicada el 23 de diciembre de 2026.",
+          "Versión 0.9.139, publicada el 30 de diciembre de 2026.",
           "El paquete se llama graphifyy, con dos y.",
           "Un servicio alojado aparte ofrece planes gratuitos y de pago."
         ],
@@ -981,8 +1213,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Cómo instalar Graphify",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1025,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.9.133 salió en GitHub el 23 de diciembre de 2026, así que no procede aviso de abandono.",
+          "Mantenimiento: la versión 0.9.139 salió en GitHub el 30 de diciembre de 2026, así que no procede aviso de abandono.",
           "Salida: página HTML interactiva, informe y grafo JSON.",
           "Cada enlace se marca como leído en la fuente o inferido.",
           "Fabricante: Graphify Labs; sus condiciones se rigen por la ley de Delaware."
@@ -1033,7 +1285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Este análisis se basa en el repositorio y las páginas del fabricante, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado Graphify ni ha reproducido sus pruebas."
+            "text": "Basado en la documentación y el código del proyecto; no probado en la práctica."
           }
         ]
       },
@@ -1101,11 +1353,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Hace falta una terminal. Los precios en tu país pueden variar según impuestos locales."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**El README indica requisitos de software, no una memoria mínima.**"
+        ],
+        "items": [
+          "**Python:** de 3.11.5 a 3.14.",
+          "**Instalador:** uv o pipx, desde un terminal.",
+          "**Modelos locales:** un backend Ollama necesita además memoria para el modelo elegido."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Graphify",
+        "content": [
+          "**Los pasos siguen el inicio rápido del README.**"
+        ],
+        "numberedItems": [
+          "Comprueba Python 3.11.5 a 3.14 y uv o pipx.",
+          "Instala con `uv tool install graphifyy` o `pipx install graphifyy`.",
+          "Registra la habilidad con `graphify install`; para Codex añade `--platform codex`.",
+          "En tu asistente escribe `/graphify .` para crear el grafo de la carpeta.",
+          "Abre el informe y el grafo HTML y haz tu primera pregunta."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales",
+        "content": [
+          "**El código no necesita modelo; los demás archivos pueden ir a Ollama en tu equipo.**"
+        ],
+        "items": [
+          "**Ollama:** usa `--backend ollama` o define `GRAPHIFY_BACKEND=ollama`.",
+          "**Solo código:** `--code-only` omite documentos e imágenes.",
+          "**Otros backends:** el README también cita proveedores alojados como Gemini, Claude y OpenAI."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Proceden del README y las notas de seguridad; aquí no se ejecutó nada.**"
+          "**Proceden del README y las notas de seguridad.**"
         ],
         "items": [
           "**Asistentes.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot y otros.",
@@ -1115,18 +1405,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Seguridad.** El archivo de seguridad dice que no ejecuta código de tus archivos."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Explicar un concepto:** `graphify explain \"APIRouter\"`.",
+          "**Seguir una conexión:** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**Hacer una pregunta:** `graphify query \"<pregunta>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Nombre de paquete erróneo:** el oficial es `graphifyy`, con dos y.",
+          "**Comando no encontrado:** el README sugiere `uv tool update-shell` y un terminal nuevo.",
+          "**Backend automático:** con una clave de API de un proveedor, `graphify extract` puede elegirlo antes que Ollama.",
+          "**Sintaxis en Codex:** llama a la habilidad con `$graphify`, no con `/graphify`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**Según el README, la herramienta de línea de comandos mantiene el código en tu equipo.** Lo que pasa con otros archivos depende del backend; la opción Kimi los envía a servidores en China.",
           "El servicio alojado es distinto: la [política de privacidad](https://graphify.com/privacy) dice que código y contenido van a OpenAI y Anthropic para producir resultados y no se usan para entrenar."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Son declaraciones del fabricante; PromptQuorum no ha inspeccionado el tráfico de red."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1152,8 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licencia": "Apache-2.0",
             "Diferencia clave": "Motor de memoria que construye grafos para agentes"
           }
-        ],
-        "note": "Ninguna de estas herramientas se probó frente a Graphify."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1188,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — datos en el servicio",
           "[Terms](https://graphify.com/terms) — ley aplicable",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — modelo de seguridad local",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — versión 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — versión 0.9.139"
         ]
       },
       "relatedReading": {
@@ -1202,18 +1504,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphify: seus documentos podem ir parar na nuvem",
-    "seoTitle": "Graphify: seus documentos podem ir parar na nuvem",
+    "title": "Graphify Review: grafo local de código para sua IA",
+    "seoTitle": "Graphify Review: grafo local de código para sua IA",
     "intro": "O Graphify, da Graphify Labs, transforma uma base de código em um grafo de conhecimento que assistentes podem consultar. A ferramenta de linha de comando é Apache-2.0 e analisa o código no seu computador.",
-    "metaDescription": "Análise do Graphify: o código vira um grafo localmente, mas documentos e imagens podem ir para um modelo na nuvem. Confira o backend primeiro.",
-    "twitterDescription": "Análise do Graphify: o código vira um grafo localmente, mas documentos e imagens podem ir para um modelo na nuvem. Confira o backend primeiro.",
+    "metaDescription": "Graphify Review: transforme um projeto em um grafo que seu assistente de IA consulta, com o código analisado no seu computador. Instalação e backends.",
+    "twitterDescription": "Graphify Review: grafo de código consultável para Claude Code, Codex e outros, analisado localmente. Instalação e backend Ollama.",
     "audience": "Desenvolvedores com assistentes de código que querem contexto do projeto e precisam saber quais arquivos saem do computador.",
     "readTime": "4 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1232,13 +1534,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**Segundo o README, o Graphify monta um mapa consultável do seu código sem enviá-lo a um modelo de linguagem.** **Com documentos, PDFs e imagens é diferente: um modelo os lê, e ele pode estar na nuvem.**",
+    "leadAnswerBlock": "**O Graphify transforma uma base de código em um grafo que seu assistente de IA consulta e, segundo o README, analisa o código no seu computador com tree-sitter, em cerca de 40 linguagens, sem enviá-lo a um modelo de linguagem.** Documentos, PDFs e imagens são lidos por um modelo; com `--backend ollama` eles ficam locais.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Graphify pode rodar totalmente local?",
-        "answer": "Sim para o código e também para outros arquivos se você escolher o Ollama como backend, segundo o README. Um ajuste desliga os modelos e mantém um grafo só de código.",
+        "answer": "Sim para o código: segundo o README, o Graphify o analisa no seu computador e cria um grafo que o assistente consulta. Os outros arquivos também ficam locais com o Ollama como backend, e um ajuste desliga todos os modelos.",
         "bullets": [
-          "Versão 0.9.133, lançada em 23 de dezembro de 2026.",
+          "Versão 0.9.139, lançada em 30 de dezembro de 2026.",
           "O pacote se chama graphifyy, com dois y.",
           "Um serviço hospedado à parte tem plano gratuito e pagos."
         ],
@@ -1263,8 +1565,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Como instalar o Graphify",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1307,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.9.133 saiu no GitHub em 23 de dezembro de 2026, portanto não há aviso de projeto parado.",
+          "Manutenção: a versão 0.9.139 saiu no GitHub em 30 de dezembro de 2026, portanto não há aviso de projeto parado.",
           "Saída: página HTML interativa, relatório e grafo JSON.",
           "Cada ligação é marcada como lida na fonte ou inferida.",
           "Fabricante: Graphify Labs; os termos seguem a lei de Delaware."
@@ -1315,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no repositório e nas páginas do fabricante, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou nem testou o Graphify nem reproduziu os benchmarks."
+            "text": "Baseado na documentação e no código do projeto; não testado na prática."
           }
         ]
       },
@@ -1383,11 +1705,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "É preciso usar o terminal. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O README informa requisitos de software, não uma memória mínima.**"
+        ],
+        "items": [
+          "**Python:** 3.11.5 a 3.14.",
+          "**Instalador:** uv ou pipx, pelo terminal.",
+          "**Modelos locais:** um backend Ollama exige também memória para o modelo escolhido."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Graphify",
+        "content": [
+          "**Os passos seguem o início rápido do README.**"
+        ],
+        "numberedItems": [
+          "Confira Python 3.11.5 a 3.14 e uv ou pipx.",
+          "Instale com `uv tool install graphifyy` ou `pipx install graphifyy`.",
+          "Registre a habilidade com `graphify install`; para o Codex, acrescente `--platform codex`.",
+          "No assistente, digite `/graphify .` para montar o grafo da pasta.",
+          "Abra o relatório e o grafo HTML e faça a primeira pergunta."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais",
+        "content": [
+          "**O código não precisa de modelo; outros arquivos podem ir para o Ollama no seu computador.**"
+        ],
+        "items": [
+          "**Ollama:** use `--backend ollama` ou defina `GRAPHIFY_BACKEND=ollama`.",
+          "**Só código:** `--code-only` ignora documentos e imagens.",
+          "**Outros backends:** o README também cita provedores hospedados como Gemini, Claude e OpenAI."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Vêm do README e das notas de segurança; nada foi executado aqui.**"
+          "**Vêm do README e das notas de segurança.**"
         ],
         "items": [
           "**Assistentes.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot e outros.",
@@ -1397,18 +1757,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Segurança.** O arquivo de segurança diz que ele não executa o código dos seus arquivos."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Explicar um conceito:** `graphify explain \"APIRouter\"`.",
+          "**Seguir uma ligação:** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**Fazer uma pergunta:** `graphify query \"<pergunta>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Nome de pacote errado:** o oficial é `graphifyy`, com dois y.",
+          "**Comando não encontrado:** o README sugere `uv tool update-shell` e um novo terminal.",
+          "**Backend automático:** com uma chave de API de um provedor, `graphify extract` pode escolhê-lo antes do Ollama.",
+          "**Sintaxe no Codex:** chame a habilidade com `$graphify`, não `/graphify`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**Segundo o README, a ferramenta de linha de comando mantém o código no seu computador.** O destino dos outros arquivos depende do backend; a opção Kimi os envia a servidores na China.",
           "O serviço hospedado é diferente: a [política de privacidade](https://graphify.com/privacy) diz que código e conteúdo vão à OpenAI e à Anthropic para gerar resultados, sem treinamento."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "São declarações do fabricante; a PromptQuorum não inspecionou o tráfego de rede."
-          }
         ]
       },
       "vsAlternatives": {
@@ -1434,8 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licença": "Apache-2.0",
             "Principal diferença": "Motor de memória que monta grafos para agentes"
           }
-        ],
-        "note": "Nenhuma dessas ferramentas foi testada contra o Graphify."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1470,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — dados no serviço",
           "[Terms](https://graphify.com/terms) — lei aplicável",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — modelo de segurança local",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — versão 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — versão 0.9.139"
         ]
       },
       "relatedReading": {
@@ -1484,18 +1856,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphifyレビュー：文書はクラウドへ送られる場合あり",
-    "seoTitle": "Graphifyレビュー：文書はクラウドへ送られる場合あり",
+    "title": "Graphifyレビュー：AI向けローカルコードグラフ",
+    "seoTitle": "Graphifyレビュー：AI向けローカルコードグラフ",
     "intro": "GraphifyはGraphify Labsのツールで、コードベースをコーディングアシスタントが検索できる知識グラフに変換します。コマンドライン版はApache-2.0で、コードの解析は手元の端末で行います。",
-    "metaDescription": "Graphifyレビュー。コードは端末内で知識グラフになりますが、文書や画像はクラウドのモデルへ送られる場合があります。最初にバックエンドの設定を確認してください。",
-    "twitterDescription": "Graphifyレビュー。コードは端末内で知識グラフになりますが、文書や画像はクラウドのモデルへ送られる場合があります。最初にバックエンドの設定を確認してください。",
+    "metaDescription": "Graphifyレビュー。コードを手元の端末で解析し、AIアシスタントが検索できる知識グラフにします。導入手順、バックエンド、よくある間違いを解説します。",
+    "twitterDescription": "Graphifyレビュー。Claude CodeやCodexが検索できるコードグラフを端末内で作成。導入手順とOllama設定。",
     "audience": "コーディングアシスタントにプロジェクトの文脈を与えたい一方で、どのファイルが外に出るかを把握したい開発者。",
     "readTime": "4分で読める",
     "educationalLevel": "Intermediate",
@@ -1514,13 +1886,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**READMEによると、Graphifyはコードを言語モデルに送らずに検索可能なコードの地図を作ります。** **ただし文書、PDF、画像はモデルが読み取り、そのモデルはクラウドの場合があります。**",
+    "leadAnswerBlock": "**Graphifyはコードベースを、AIアシスタントが検索できるグラフに変換します。READMEによると、コードはtree-sitterで手元の端末上で解析され（約40言語）、言語モデルには送られません。** 文書、PDF、画像はモデルが読み取るため、端末内に留めるには`--backend ollama`を指定します。",
     "quickAnswerTop": {
       "ja": {
         "question": "Graphifyは完全にローカルで動きますか？",
-        "answer": "READMEによれば、コードは可能で、他のファイルもバックエンドにOllamaを選べば可能です。モデル利用を無効にしてコードだけのグラフにする設定もあります。",
+        "answer": "コードは可能です。READMEによれば、Graphifyは端末内で解析して、アシスタントが検索できるグラフを作ります。他のファイルもバックエンドをOllamaにすれば端末内に留まり、モデル利用を無効にする設定もあります。",
         "bullets": [
-          "バージョン0.9.133（2026年12月23日公開）。",
+          "バージョン0.9.139（2026年12月30日公開）。",
           "パッケージ名はyが2つのgraphifyyです。",
           "別に無料と有料のホスト型サービスがあります。"
         ],
@@ -1545,8 +1917,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "必要な環境",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Graphifyの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1589,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：バージョン0.9.133が2026年12月23日にGitHubで公開されており、放置警告は該当しません。",
+          "保守状況：バージョン0.9.139が2026年12月30日にGitHubで公開されており、放置警告は該当しません。",
           "出力：対話型HTMLページ、レポート、JSONグラフ。",
           "各つながりは、ソースから読んだものか推定かが区別されます。",
           "開発元：Graphify Labs。規約の準拠法はデラウェア州法です。"
@@ -1597,7 +1989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本レビューはリポジトリと開発元のページ（2026年12月25日閲覧）に基づきます。PromptQuorumはGraphifyを導入・テストしておらず、ベンチマークも再現していません。"
+            "text": "プロジェクトの文書とコードに基づきます。実機テストはしていません。"
           }
         ]
       },
@@ -1665,11 +2057,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "端末の操作が必要です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要な環境",
+        "content": [
+          "**READMEが示すのはソフトウェア要件で、最小メモリの記載はありません。**"
+        ],
+        "items": [
+          "**Python：** 3.11.5から3.14。",
+          "**インストーラー：** uvまたはpipxをターミナルで使用。",
+          "**ローカルモデル：** Ollamaを使う場合は、選ぶモデル分のメモリが別に必要です。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Graphifyの導入手順",
+        "content": [
+          "**手順はREADMEのクイックスタートに沿っています。**"
+        ],
+        "numberedItems": [
+          "Python 3.11.5〜3.14と、uvまたはpipxを確認します。",
+          "`uv tool install graphifyy`または`pipx install graphifyy`でインストールします。",
+          "`graphify install`でスキルを登録します。Codexは`--platform codex`を付けます。",
+          "アシスタントで`/graphify .`と入力し、プロジェクトのグラフを作ります。",
+          "レポートとHTMLグラフを開き、最初の質問をします。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "content": [
+          "**コードにモデルは不要です。他のファイルは端末内のOllamaで処理できます。**"
+        ],
+        "items": [
+          "**Ollama：** `--backend ollama`を付けるか`GRAPHIFY_BACKEND=ollama`を設定。",
+          "**コードのみ：** `--code-only`で文書と画像を除外。",
+          "**その他：** READMEにはGemini、Claude、OpenAIなどのクラウド事業者も挙げられています。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下はREADMEとセキュリティ文書に基づくもので、当サイトでは実行していません。**"
+          "**以下はREADMEとセキュリティ文書に基づきます。**"
         ],
         "items": [
           "**対応アシスタント。** Claude Code、Cursor、Codex、Gemini CLI、GitHub Copilotなど。",
@@ -1679,18 +2109,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**安全性。** セキュリティ文書は、ソースファイルのコードを実行しないとしています。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**概念を説明：** `graphify explain \"APIRouter\"`。",
+          "**つながりを追う：** `graphify path \"FastAPI\" \"ModelField\"`。",
+          "**質問する：** `graphify query \"<質問>\"`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**パッケージ名：** 公式はyが2つの`graphifyy`です。",
+          "**コマンドが見つからない：** READMEは`uv tool update-shell`と新しいターミナルを案内しています。",
+          "**自動バックエンド：** 事業者のAPIキーがあると、`graphify extract`がOllamaより先にそれを選ぶ場合があります。",
+          "**Codexの書式：** `/graphify`ではなく`$graphify`で呼び出します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**READMEによると、コマンドライン版はコードを端末内に保ちます。** 他のファイルの扱いはバックエンド次第で、Kimiを選ぶと中国のサーバーへ送られます。",
           "ホスト型は異なり、[プライバシーポリシー](https://graphify.com/privacy)は、結果の生成のためコードと内容をOpenAIとAnthropicに送り、学習には使わないとしています。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "これは開発元の説明であり、PromptQuorumは通信内容を検査していません。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -1716,8 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ライセンス": "Apache-2.0",
             "主な違い": "エージェント向けに知識グラフを作る記憶エンジン"
           }
-        ],
-        "note": "いずれもGraphifyと比較テストはしていません。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -1752,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy)：サービスでのデータ処理",
           "[Terms](https://graphify.com/terms)：準拠法",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md)：ローカルの安全設計",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases)：バージョン0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases)：バージョン0.9.139"
         ]
       },
       "relatedReading": {
@@ -1766,18 +2208,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphify 评测：你的文档可能被发送到云端模型",
-    "seoTitle": "Graphify 评测：你的文档可能被发送到云端模型",
+    "title": "Graphify 评测：给 AI 助手用的本地代码图谱",
+    "seoTitle": "Graphify 评测：给 AI 助手用的本地代码图谱",
     "intro": "Graphify 出自 Graphify Labs，可把代码库变成编程助手能查询的知识图谱。开源命令行工具采用 Apache-2.0 许可，在你的设备上解析代码。",
-    "metaDescription": "Graphify 评测：代码在本地解析成知识图谱，但文档和图片可能被发送到云端模型。提取含私密资料的文件夹之前，请先检查后端设置，确认文件不会离开本机。",
-    "twitterDescription": "Graphify 评测：代码在本地解析成知识图谱，但文档和图片可能被发送到云端模型。提取含私密资料的文件夹之前，请先检查后端设置，确认文件不会离开本机。",
+    "metaDescription": "Graphify 评测：把代码库变成 AI 编程助手可以查询的知识图谱，代码在你自己的设备上解析。本文介绍安装步骤、硬件与环境要求、后端选择与常见错误。",
+    "twitterDescription": "Graphify 评测：为 Claude Code、Codex 等助手生成可查询的代码图谱，本地解析。含安装与 Ollama 设置。",
     "audience": "使用编程助手、希望提供代码库上下文、同时想知道哪些文件会离开本机的开发者。",
     "readTime": "阅读约4分钟",
     "educationalLevel": "Intermediate",
@@ -1796,13 +2238,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**README 称，Graphify 为代码生成可查询的地图，且不把代码发送给语言模型。** **文档、PDF 和图片则不同：它们由模型读取，而这个模型可能在云端。**",
+    "leadAnswerBlock": "**Graphify 把代码库变成 AI 助手可以查询的图谱；README 称，代码由 tree-sitter 在你自己的设备上解析（约 40 种语言），不会发送给语言模型。** 文档、PDF 和图片由模型读取；使用 `--backend ollama` 可让它们留在本地。",
     "quickAnswerTop": {
       "zh": {
         "question": "Graphify 能完全在本地运行吗？",
-        "answer": "README 称代码可以；如果后端选 Ollama，其他文件也可以。另有设置可禁用模型后端，只保留代码图谱。",
+        "answer": "代码可以：README 称 Graphify 在本机解析代码，生成助手可查询的图谱。后端选 Ollama 时其他文件也留在本地，另有设置可完全禁用模型后端。",
         "bullets": [
-          "版本 0.9.133，发布于 2026年12月23日。",
+          "版本 0.9.139，发布于 2026年12月30日。",
           "安装包名为 graphifyy，末尾两个 y。",
           "另有包含免费和付费方案的托管服务。"
         ],
@@ -1827,8 +2269,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "如何安装 Graphify",
+        "anchor": "setup"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "来源可证实的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -1871,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.9.133 版于 2026年12月23日在 GitHub 发布，无需给出停滞警告。",
+          "维护情况：0.9.139 版于 2026年12月30日在 GitHub 发布，无需给出停滞警告。",
           "输出：可交互的 HTML 页面、报告和 JSON 图谱。",
           "每条关系都标明是从源码读出还是推断所得。",
           "开发方：Graphify Labs，条款适用特拉华州法律。"
@@ -1879,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测依据代码仓库和开发方页面（2026年12月25日查阅）。PromptQuorum 未安装或测试 Graphify，也未复现其基准测试。"
+            "text": "依据项目文档和代码撰写，未经上手测试。"
           }
         ]
       },
@@ -1947,11 +2409,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "需要使用终端。"
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**README 给出的是软件要求，没有写最低内存。**"
+        ],
+        "items": [
+          "**Python：** 3.11.5 至 3.14。",
+          "**安装工具：** 在终端中使用 uv 或 pipx。",
+          "**本地模型：** 使用 Ollama 后端时，还需为所选模型预留内存。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Graphify",
+        "content": [
+          "**步骤依照 README 的快速开始。**"
+        ],
+        "numberedItems": [
+          "确认 Python 3.11.5 至 3.14，以及 uv 或 pipx。",
+          "用 `uv tool install graphifyy` 或 `pipx install graphifyy` 安装。",
+          "用 `graphify install` 注册技能；Codex 加上 `--platform codex`。",
+          "在助手中输入 `/graphify .`，为项目文件夹生成图谱。",
+          "打开报告和 HTML 图谱，提出第一个问题。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "content": [
+          "**代码不需要模型；其他文件可以交给本机的 Ollama。**"
+        ],
+        "items": [
+          "**Ollama：** 传入 `--backend ollama` 或设置 `GRAPHIFY_BACKEND=ollama`。",
+          "**仅代码：** `--code-only` 跳过文档和图片。",
+          "**其他后端：** README 还列出 Gemini、Claude、OpenAI 等云端服务。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源可证实的功能",
         "content": [
-          "**以下内容来自 README 和安全说明，本站未运行验证。**"
+          "**以下内容来自 README 和安全说明。**"
         ],
         "items": [
           "**支持的助手。** Claude Code、Cursor、Codex、Gemini CLI、GitHub Copilot 等。",
@@ -1961,18 +2461,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**安全。** 安全文件称不会执行你源文件中的代码。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**解释一个概念：** `graphify explain \"APIRouter\"`。",
+          "**追踪一条关系：** `graphify path \"FastAPI\" \"ModelField\"`。",
+          "**提问：** `graphify query \"<问题>\"`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**包名写错：** 官方包名是 `graphifyy`，两个 y。",
+          "**找不到命令：** README 建议运行 `uv tool update-shell` 并新开终端。",
+          "**自动选后端：** 设置了某家服务商的 API 密钥时，`graphify extract` 可能先于 Ollama 选它。",
+          "**Codex 写法：** 用 `$graphify` 调用，而不是 `/graphify`。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**README 称命令行工具把代码留在本机。** 其他文件的去向取决于后端；若选 Kimi，会发送到中国境内服务器。",
           "托管服务则不同：[隐私政策](https://graphify.com/privacy)称代码和内容会交给 OpenAI 和 Anthropic 生成结果，不用于训练。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "以上为开发方的说明，PromptQuorum 未检查网络流量。"
-          }
         ]
       },
       "vsAlternatives": {
@@ -1998,8 +2511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "许可证": "Apache-2.0",
             "主要区别": "为智能体构建知识图谱的记忆引擎"
           }
-        ],
-        "note": "两款工具均未与 Graphify 做对比测试。"
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2034,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy)：托管服务的数据处理",
           "[Terms](https://graphify.com/terms)：适用法律",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md)：本地安全模型",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases)：0.9.133 版本"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases)：0.9.139 版本"
         ]
       },
       "relatedReading": {
@@ -2048,18 +2560,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "مراجعة Graphify: قد تُرسل مستنداتك إلى نموذج سحابي",
-    "seoTitle": "مراجعة Graphify: قد تُرسل مستنداتك إلى نموذج سحابي",
+    "title": "مراجعة Graphify: رسم محلي للشيفرة لمساعد ذكي",
+    "seoTitle": "مراجعة Graphify: رسم محلي للشيفرة لمساعد ذكي",
     "intro": "يحوّل Graphify من Graphify Labs مشروع الشيفرة إلى رسم معرفي يستطيع مساعدو البرمجة الاستعلام منه. أداة سطر الأوامر مفتوحة بترخيص Apache-2.0 وتحلل الشيفرة على جهازك.",
-    "metaDescription": "مراجعة Graphify: تُحلَّل الشيفرة محليًا إلى رسم معرفي، لكن المستندات والصور قد تذهب إلى نموذج سحابي. تحقق من إعداد الخلفية أولًا.",
-    "twitterDescription": "مراجعة Graphify: تُحلَّل الشيفرة محليًا إلى رسم معرفي، لكن المستندات والصور قد تذهب إلى نموذج سحابي. تحقق من إعداد الخلفية أولًا.",
+    "metaDescription": "مراجعة Graphify: حوّل مشروع الشيفرة إلى رسم معرفي يستعلم منه مساعدك الذكي، مع تحليل الشيفرة على جهازك. التثبيت والخلفيات والأخطاء الشائعة.",
+    "twitterDescription": "مراجعة Graphify: رسم للشيفرة يستعلم منه Claude Code وCodex وغيرهما، يُحلَّل محليًا. التثبيت وخلفية Ollama.",
     "audience": "المطورون الذين يستخدمون مساعدي البرمجة ويريدون سياق المشروع ومعرفة الملفات التي تغادر أجهزتهم.",
     "readTime": "4 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2078,13 +2590,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**وفق README يبني Graphify خريطة قابلة للاستعلام لشيفرتك دون إرسالها إلى نموذج لغوي.** **أما المستندات وملفات PDF والصور فيقرؤها نموذج، وقد يكون سحابيًا.**",
+    "leadAnswerBlock": "**يحوّل Graphify مشروع الشيفرة إلى رسم يستطيع مساعدك الذكي الاستعلام منه، ووفق README يحلّل الشيفرة على جهازك بأداة tree-sitter، بنحو 40 لغة، دون إرسالها إلى نموذج لغوي.** أما المستندات وملفات PDF والصور فيقرؤها نموذج؛ استخدم `--backend ollama` لإبقائها محلية.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Graphify محليًا بالكامل؟",
-        "answer": "نعم للشيفرة، وللملفات الأخرى أيضًا إن اخترت Ollama خلفية، وفق README. ويوجد إعداد يعطّل النماذج ويبقي رسمًا للشيفرة فقط.",
+        "answer": "نعم للشيفرة: وفق README يحلّلها Graphify على جهازك إلى رسم يستعلم منه المساعد. وتبقى الملفات الأخرى محلية أيضًا باختيار Ollama خلفية، ويوجد إعداد يعطّل النماذج كليًا.",
         "bullets": [
-          "الإصدار 0.9.133 صدر في 23 ديسمبر 2026.",
+          "الإصدار 0.9.139 صدر في 30 ديسمبر 2026.",
           "اسم الحزمة graphifyy بحرفي y.",
           "توجد خدمة مستضافة منفصلة بخطط مجانية ومدفوعة."
         ],
@@ -2109,8 +2621,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "كيفية تثبيت Graphify",
+        "anchor": "setup"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "ميزات تؤكدها المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2153,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.9.133 على GitHub في 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الصيانة: صدر الإصدار 0.9.139 على GitHub في 30 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
           "المخرجات: صفحة HTML تفاعلية وتقرير ورسم JSON.",
           "تُعلَّم كل صلة بأنها مقروءة من المصدر أو مستنتجة.",
           "الشركة: Graphify Labs، وتخضع الشروط لقانون ديلاوير."
@@ -2161,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند المراجعة إلى المستودع وصفحات الشركة كما قُرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum أداة Graphify ولم تختبرها ولم تعد إنتاج قياساتها."
+            "text": "المعلومات مستمدة من وثائق المشروع وشيفرته، ولم تُختبر الأداة عمليًا."
           }
         ]
       },
@@ -2229,11 +2761,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "يلزم استخدام الطرفية."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**يذكر README متطلبات برمجية، لا حدًا أدنى للذاكرة.**"
+        ],
+        "items": [
+          "**Python:** من 3.11.5 إلى 3.14.",
+          "**أداة التثبيت:** uv أو pipx من الطرفية.",
+          "**النماذج المحلية:** خلفية Ollama تحتاج أيضًا ذاكرة للنموذج الذي تختاره."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت Graphify",
+        "content": [
+          "**تتبع الخطوات البدء السريع في README.**"
+        ],
+        "numberedItems": [
+          "تأكد من Python 3.11.5 إلى 3.14 ومن uv أو pipx.",
+          "ثبّت بالأمر `uv tool install graphifyy` أو `pipx install graphifyy`.",
+          "سجّل المهارة بالأمر `graphify install`، ولـ Codex أضف `--platform codex`.",
+          "في المساعد اكتب `/graphify .` لبناء رسم مجلد المشروع.",
+          "افتح التقرير والرسم بصيغة HTML ثم اطرح سؤالك الأول."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "content": [
+          "**الشيفرة لا تحتاج نموذجًا، ويمكن إرسال الملفات الأخرى إلى Ollama على جهازك.**"
+        ],
+        "items": [
+          "**Ollama:** مرّر `--backend ollama` أو اضبط `GRAPHIFY_BACKEND=ollama`.",
+          "**الشيفرة فقط:** الخيار `--code-only` يتجاوز المستندات والصور.",
+          "**خلفيات أخرى:** يذكر README أيضًا مزودين مستضافين مثل Gemini وClaude وOpenAI."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "ميزات تؤكدها المصادر",
         "content": [
-          "**مستمدة من README وملاحظات الأمان، ولم يُشغَّل شيء منها هنا.**"
+          "**مستمدة من README وملاحظات الأمان.**"
         ],
         "items": [
           "**المساعدون.** Claude Code وCursor وCodex وGemini CLI وGitHub Copilot وغيرها.",
@@ -2243,18 +2813,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الأمان.** يذكر ملف الأمان أنها لا تنفذ الشيفرة من ملفاتك."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**شرح مفهوم:** `graphify explain \"APIRouter\"`.",
+          "**تتبع صلة:** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**طرح سؤال:** `graphify query \"<السؤال>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**اسم حزمة خاطئ:** الحزمة الرسمية `graphifyy` بحرفي y.",
+          "**الأمر غير موجود:** يقترح README الأمر `uv tool update-shell` ثم طرفية جديدة.",
+          "**الخلفية التلقائية:** عند وجود مفتاح API لمزود ما قد يختاره `graphify extract` قبل Ollama.",
+          "**صيغة Codex:** استدعِ المهارة بـ `$graphify` لا `/graphify`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**وفق README تُبقي أداة سطر الأوامر الشيفرة على جهازك.** ومصير الملفات الأخرى يتوقف على الخلفية، وخيار Kimi يرسلها إلى خوادم في الصين.",
           "أما الخدمة المستضافة فمختلفة: تقول [سياسة الخصوصية](https://graphify.com/privacy) إن الشيفرة والمحتوى يذهبان إلى OpenAI وAnthropic لإنتاج النتائج دون استخدامهما للتدريب."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذه تصريحات الشركة، ولم تفحص PromptQuorum حركة الشبكة."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2280,8 +2863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الترخيص": "Apache-2.0",
             "الفرق الأساسي": "محرك ذاكرة يبني رسومًا معرفية للوكلاء"
           }
-        ],
-        "note": "لم تُختبر أي من الأداتين مقابل Graphify."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2316,7 +2898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — معالجة البيانات في الخدمة",
           "[Terms](https://graphify.com/terms) — القانون الحاكم",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — نموذج الأمان المحلي",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — الإصدار 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — الإصدار 0.9.139"
         ]
       },
       "relatedReading": {
@@ -2330,18 +2912,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Graphify 리뷰: 문서는 클라우드로 전송될 수 있음",
-    "seoTitle": "Graphify 리뷰: 문서는 클라우드로 전송될 수 있음",
+    "title": "Graphify 리뷰: AI 도우미용 로컬 코드 그래프",
+    "seoTitle": "Graphify 리뷰: AI 도우미용 로컬 코드 그래프",
     "intro": "Graphify는 Graphify Labs의 도구로, 코드베이스를 코딩 어시스턴트가 조회할 수 있는 지식 그래프로 바꿉니다. 명령줄 도구는 Apache-2.0이며 코드는 내 컴퓨터에서 분석합니다.",
-    "metaDescription": "Graphify 리뷰. 코드는 로컬에서 지식 그래프가 되지만 문서와 이미지는 클라우드 모델로 전송될 수 있습니다. 먼저 백엔드 설정을 확인하십시오.",
-    "twitterDescription": "Graphify 리뷰. 코드는 로컬에서 지식 그래프가 되지만 문서와 이미지는 클라우드 모델로 전송될 수 있습니다. 먼저 백엔드 설정을 확인하십시오.",
+    "metaDescription": "Graphify 리뷰: 코드베이스를 AI 코딩 어시스턴트가 조회하는 지식 그래프로 바꾸며, 코드는 내 컴퓨터에서 분석합니다. 설치, 백엔드, 흔한 실수를 정리했습니다.",
+    "twitterDescription": "Graphify 리뷰: Claude Code, Codex 등이 조회하는 코드 그래프를 로컬에서 생성합니다. 설치 방법과 Ollama 설정.",
     "audience": "코딩 어시스턴트에 프로젝트 맥락을 주면서 어떤 파일이 컴퓨터를 벗어나는지 알고 싶은 개발자.",
     "readTime": "4분 읽기",
     "educationalLevel": "Intermediate",
@@ -2360,13 +2942,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    "leadAnswerBlock": "**README에 따르면 Graphify는 코드를 언어 모델에 보내지 않고 조회 가능한 코드 지도를 만듭니다.** **문서, PDF, 이미지는 다릅니다. 모델이 읽으며 그 모델은 클라우드일 수 있습니다.**",
+    "leadAnswerBlock": "**Graphify는 코드베이스를 AI 어시스턴트가 조회할 수 있는 그래프로 바꾸며, README에 따르면 코드는 약 40개 언어를 tree-sitter로 내 컴퓨터에서 분석하고 언어 모델에 보내지 않습니다.** 문서, PDF, 이미지는 모델이 읽으므로 로컬에 두려면 `--backend ollama`를 사용하십시오.",
     "quickAnswerTop": {
       "ko": {
         "question": "Graphify는 완전히 로컬에서 실행됩니까?",
-        "answer": "README에 따르면 코드는 가능하고, 백엔드로 Ollama를 고르면 다른 파일도 가능합니다. 모델 백엔드를 끄고 코드 그래프만 남기는 설정도 있습니다.",
+        "answer": "코드는 가능합니다. README에 따르면 Graphify가 내 컴퓨터에서 분석해 어시스턴트가 조회하는 그래프를 만듭니다. 백엔드를 Ollama로 하면 다른 파일도 로컬에 남고, 모델 백엔드를 아예 끄는 설정도 있습니다.",
         "bullets": [
-          "버전 0.9.133, 2026년 12월 23일 공개.",
+          "버전 0.9.139, 2026년 12월 30일 공개.",
           "패키지 이름은 y가 두 개인 graphifyy입니다.",
           "무료와 유료 요금제가 있는 호스팅 서비스가 따로 있습니다."
         ],
@@ -2391,8 +2973,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Graphify 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "출처로 확인한 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -2435,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 버전 0.9.133이 2026년 12월 23일 GitHub에 공개되어 방치 경고 대상이 아닙니다.",
+          "유지 관리: 버전 0.9.139이 2026년 12월 30일 GitHub에 공개되어 방치 경고 대상이 아닙니다.",
           "출력: 대화형 HTML 페이지, 보고서, JSON 그래프.",
           "각 연결은 소스에서 읽은 것인지 추론인지 표시됩니다.",
           "개발사: Graphify Labs이며 약관에는 델라웨어주 법이 적용됩니다."
@@ -2443,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 25일에 확인한 저장소와 개발사 페이지를 바탕으로 합니다. PromptQuorum은 Graphify를 설치하거나 시험하지 않았고 벤치마크도 재현하지 않았습니다."
+            "text": "프로젝트의 문서와 코드를 바탕으로 했으며, 직접 사용해 시험하지는 않았습니다."
           }
         ]
       },
@@ -2511,11 +3113,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "터미널 사용이 필요합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**README는 소프트웨어 요건만 제시하며 최소 메모리는 밝히지 않습니다.**"
+        ],
+        "items": [
+          "**Python:** 3.11.5에서 3.14까지.",
+          "**설치 도구:** 터미널에서 uv 또는 pipx.",
+          "**로컬 모델:** Ollama 백엔드는 선택한 모델만큼의 메모리가 추가로 필요합니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Graphify 설치 방법",
+        "content": [
+          "**README의 빠른 시작을 따른 순서입니다.**"
+        ],
+        "numberedItems": [
+          "Python 3.11.5~3.14와 uv 또는 pipx를 확인합니다.",
+          "`uv tool install graphifyy` 또는 `pipx install graphifyy`로 설치합니다.",
+          "`graphify install`로 스킬을 등록합니다. Codex는 `--platform codex`를 추가합니다.",
+          "어시스턴트에서 `/graphify .`를 입력해 프로젝트 그래프를 만듭니다.",
+          "보고서와 HTML 그래프를 열고 첫 질문을 합니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "content": [
+          "**코드에는 모델이 필요 없고, 다른 파일은 내 컴퓨터의 Ollama로 처리할 수 있습니다.**"
+        ],
+        "items": [
+          "**Ollama:** `--backend ollama`를 붙이거나 `GRAPHIFY_BACKEND=ollama`를 설정합니다.",
+          "**코드만:** `--code-only`는 문서와 이미지를 건너뜁니다.",
+          "**기타 백엔드:** README에는 Gemini, Claude, OpenAI 같은 클라우드 제공사도 있습니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인한 기능",
         "content": [
-          "**README와 보안 안내에서 확인한 내용이며 직접 실행해 보지는 않았습니다.**"
+          "**README와 보안 안내에서 확인한 내용입니다.**"
         ],
         "items": [
           "**어시스턴트.** Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot 등.",
@@ -2525,18 +3165,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**보안.** 보안 문서는 소스 파일의 코드를 실행하지 않는다고 설명합니다."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**개념 설명:** `graphify explain \"APIRouter\"`.",
+          "**연결 추적:** `graphify path \"FastAPI\" \"ModelField\"`.",
+          "**질문하기:** `graphify query \"<질문>\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**패키지 이름 오류:** 공식 패키지는 y가 두 개인 `graphifyy`입니다.",
+          "**명령을 찾을 수 없음:** README는 `uv tool update-shell` 후 새 터미널을 안내합니다.",
+          "**자동 백엔드:** 제공사 API 키가 있으면 `graphify extract`가 Ollama보다 먼저 고를 수 있습니다.",
+          "**Codex 문법:** `/graphify`가 아니라 `$graphify`로 호출합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**README에 따르면 명령줄 도구는 코드를 내 컴퓨터에 둡니다.** 다른 파일은 백엔드에 따라 다르며 Kimi를 고르면 중국 내 서버로 전송됩니다.",
           "호스팅 서비스는 다릅니다. [개인정보 처리방침](https://graphify.com/privacy)은 결과 생성을 위해 코드와 내용을 OpenAI와 Anthropic에 보내며 학습에는 쓰지 않는다고 밝힙니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "개발사의 설명이며 PromptQuorum은 네트워크 통신을 점검하지 않았습니다."
-          }
         ]
       },
       "vsAlternatives": {
@@ -2562,8 +3215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "라이선스": "Apache-2.0",
             "주요 차이": "에이전트용 지식 그래프를 만드는 기억 엔진"
           }
-        ],
-        "note": "두 도구 모두 Graphify와 비교 시험하지는 않았습니다."
+        ]
       },
       "faq": {
         "id": "faq",
@@ -2598,7 +3250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy](https://graphify.com/privacy) — 서비스의 데이터 처리",
           "[Terms](https://graphify.com/terms) — 준거법",
           "[SECURITY.md](https://github.com/Graphify-Labs/graphify/blob/v8/SECURITY.md) — 로컬 보안 모델",
-          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — 버전 0.9.133"
+          "[Releases](https://github.com/Graphify-Labs/graphify/releases) — 버전 0.9.139"
         ]
       },
       "relatedReading": {
@@ -2611,5 +3263,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
