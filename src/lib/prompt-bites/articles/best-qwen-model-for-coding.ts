@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: ['RTX 3060', 'RTX 4060', 'RTX 4070', 'RTX 3090', 'RTX 4090', 'Mac 32 GB', 'Mac 48 GB'],
     educationalLevel: 'Intermediate',
     audience: 'Developers choosing a Qwen model for local coding',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -112,7 +112,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder vs DeepSeek Coder](/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[Can You Run Qwen3 on Ollama?](/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[Best Local Coding Models](/power-local-llm/best-local-coding-models-2026)',
+          '[Best Local Coding Models](/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -130,7 +130,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler, die ein Qwen-Modell für lokales Coding auswählen',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -224,7 +224,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder vs. DeepSeek Coder](/de/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[Läuft Qwen3 auf Ollama?](/de/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[Beste lokale Coding-Modelle](/de/power-local-llm/best-local-coding-models-2026)',
+          '[Beste lokale Coding-Modelle](/de/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs qui choisissent un modèle Qwen pour le codage local',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -336,7 +336,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder vs DeepSeek Coder](/fr/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[Peut-on exécuter Qwen3 sur Ollama ?](/fr/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[Meilleurs modèles de codage locaux](/fr/power-local-llm/best-local-coding-models-2026)',
+          '[Meilleurs modèles de codage locaux](/fr/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -354,7 +354,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'ローカルでのコーディング用にQwenモデルを選ぶ開発者',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder対DeepSeek Coder](/ja/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[Qwen3はOllamaで動かせる？](/ja/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[ローカルコーディングモデルのおすすめ](/ja/power-local-llm/best-local-coding-models-2026)',
+          '[ローカルコーディングモデルのおすすめ](/ja/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: '为本地编程选择Qwen模型的开发者',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder与DeepSeek Coder对比](/zh/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[能在Ollama上运行Qwen3吗？](/zh/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[最佳本地编程模型](/zh/power-local-llm/best-local-coding-models-2026)',
+          '[最佳本地编程模型](/zh/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores que eligen un modelo Qwen para programar en local',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -672,7 +672,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder vs DeepSeek Coder](/es/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[¿Se puede ejecutar Qwen3 en Ollama?](/es/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[Mejores modelos de programación locales](/es/power-local-llm/best-local-coding-models-2026)',
+          '[Mejores modelos de programación locales](/es/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores que escolhem um modelo Qwen para programar localmente',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder vs DeepSeek Coder](/pt/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[Dá para rodar o Qwen3 no Ollama?](/pt/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[Melhores modelos de programação locais](/pt/power-local-llm/best-local-coding-models-2026)',
+          '[Melhores modelos de programação locais](/pt/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'المطورون الذين يختارون نموذج Qwen للبرمجة المحلية',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder مقابل DeepSeek Coder](/ar/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[هل يمكن تشغيل Qwen3 على Ollama؟](/ar/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[أفضل نماذج البرمجة المحلية](/ar/power-local-llm/best-local-coding-models-2026)',
+          '[أفضل نماذج البرمجة المحلية](/ar/power-local-llm/best-local-coding-models)',
         ],
       },
     },
@@ -914,7 +914,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: '로컬 코딩용 Qwen 모델을 고르는 개발자',
-    parentArticle: '/power-local-llm/best-local-coding-models-2026',
+    parentArticle: '/power-local-llm/best-local-coding-models',
     siblingBites: ['qwen-coder-vs-deepseek-coder', 'can-you-run-qwen3-on-ollama'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Qwen Coder 대 DeepSeek Coder](/ko/prompt-bites/qwen-coder-vs-deepseek-coder)',
           '[Ollama에서 Qwen3를 실행할 수 있나요?](/ko/prompt-bites/can-you-run-qwen3-on-ollama)',
-          '[최고의 로컬 코딩 모델](/ko/power-local-llm/best-local-coding-models-2026)',
+          '[최고의 로컬 코딩 모델](/ko/power-local-llm/best-local-coding-models)',
         ],
       },
     },

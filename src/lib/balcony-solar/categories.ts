@@ -20,7 +20,7 @@ export const BALCONY_SOLAR_CATEGORIES: BalconySolarCategory[] = [
     descriptionEn: 'The basics and the main buying guides: what balcony solar is, the best kits, batteries, and micro-inverters, and running it all without the cloud.',
     articleSlugs: [
       'what-is-balcony-solar',
-      'best-balcony-solar-kits-2026',
+      'best-balcony-solar-kits',
       'best-balcony-solar-batteries',
       'best-balcony-solar-microinverters',
       'home-assistant-balcony-solar-no-cloud',

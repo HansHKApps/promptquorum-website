@@ -195,7 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best smart home hubs for local control](/smart-home/best-smart-home-hubs-2027) compares Green with Hubitat, Homey and others.',
+          '[Best smart home hubs for local control](/smart-home/best-smart-home-hubs) compares Green with Hubitat, Homey and others.',
           '[Home Assistant getting-started guide](/smart-home/home-assistant-getting-started) covers installing it on any of these devices.',
           '[GMKtec G3 Plus for local AI](/smart-home/gmktec-g3-plus-local-ai-review) is one mini-PC option.',
           '[Home Assistant Assist review](/power-local-llm/home-assistant-assist-review) looks at its built-in voice assistant.',
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Die besten Smart-Home-Hubs für lokale Steuerung](/de/smart-home/best-smart-home-hubs-2027) vergleicht den Green mit Hubitat, Homey und anderen.',
+          '[Die besten Smart-Home-Hubs für lokale Steuerung](/de/smart-home/best-smart-home-hubs) vergleicht den Green mit Hubitat, Homey und anderen.',
           '[Home-Assistant-Einsteiger-Leitfaden](/de/smart-home/home-assistant-getting-started) zeigt die Installation auf all diesen Geräten.',
           '[GMKtec G3 Plus für lokale KI](/de/smart-home/gmktec-g3-plus-local-ai-review) ist eine Mini-PC-Option.',
           '[Home Assistant Assist im Test](/de/power-local-llm/home-assistant-assist-review) betrachtet den eingebauten Sprachassistenten.',
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Pour aller plus loin',
         items: [
-          '[Meilleurs hubs de maison connectée pour un contrôle local](/fr/smart-home/best-smart-home-hubs-2027) compare le Green avec Hubitat, Homey et d\'autres.',
+          '[Meilleurs hubs de maison connectée pour un contrôle local](/fr/smart-home/best-smart-home-hubs) compare le Green avec Hubitat, Homey et d\'autres.',
           '[Guide de démarrage de Home Assistant](/fr/smart-home/home-assistant-getting-started) explique comment l\'installer sur chacun de ces appareils.',
           '[GMKtec G3 Plus pour l\'IA locale](/fr/smart-home/gmktec-g3-plus-local-ai-review) est une option de mini-PC.',
           '[Test de Home Assistant Assist](/fr/power-local-llm/home-assistant-assist-review) examine son assistant vocal intégré.',
@@ -750,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Los mejores hubs de smart home para control local](/es/smart-home/best-smart-home-hubs-2027) compara Green con Hubitat, Homey y otros.',
+          '[Los mejores hubs de smart home para control local](/es/smart-home/best-smart-home-hubs) compara Green con Hubitat, Homey y otros.',
           '[Guía para empezar con Home Assistant](/es/smart-home/home-assistant-getting-started) explica cómo instalarlo en cualquiera de estos dispositivos.',
           '[GMKtec G3 Plus para IA local](/es/smart-home/gmktec-g3-plus-local-ai-review) es una opción de mini PC.',
           '[Reseña de Home Assistant Assist](/es/power-local-llm/home-assistant-assist-review) analiza su asistente de voz integrado.',
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Melhores hubs de casa inteligente para controle local](/pt/smart-home/best-smart-home-hubs-2027) compara o Green com Hubitat, Homey e outros.',
+          '[Melhores hubs de casa inteligente para controle local](/pt/smart-home/best-smart-home-hubs) compara o Green com Hubitat, Homey e outros.',
           '[Guia para começar com o Home Assistant](/pt/smart-home/home-assistant-getting-started) cobre como instalá-lo em qualquer um desses dispositivos.',
           '[GMKtec G3 Plus para IA local](/pt/smart-home/gmktec-g3-plus-local-ai-review) é uma opção de mini PC.',
           '[Análise do Home Assistant Assist](/pt/power-local-llm/home-assistant-assist-review) examina seu assistente de voz integrado.',
@@ -1120,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカル制御に向いたスマートホームハブ比較](/ja/smart-home/best-smart-home-hubs-2027) — GreenをHubitat、Homeyなどと比較。',
+          '[ローカル制御に向いたスマートホームハブ比較](/ja/smart-home/best-smart-home-hubs) — GreenをHubitat、Homeyなどと比較。',
           '[Home Assistant完全入門ガイド](/ja/smart-home/home-assistant-getting-started) — いずれの機器にもインストールする方法。',
           '[ローカルAI向けGMKtec G3 Plus](/ja/smart-home/gmktec-g3-plus-local-ai-review) — ミニPCの一例。',
           '[Home Assistant Assistのレビュー](/ja/power-local-llm/home-assistant-assist-review) — 内蔵の音声アシスタントを解説。',
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[本地控制的最佳智能家居中枢](/zh/smart-home/best-smart-home-hubs-2027)把 Green 与 Hubitat、Homey 等做了对比。',
+          '[本地控制的最佳智能家居中枢](/zh/smart-home/best-smart-home-hubs)把 Green 与 Hubitat、Homey 等做了对比。',
           '[Home Assistant 入门指南](/zh/smart-home/home-assistant-getting-started)介绍如何在这些设备上安装它。',
           '[用于本地 AI 的 GMKtec G3 Plus](/zh/smart-home/gmktec-g3-plus-local-ai-review) 是一种迷你 PC 选择。',
           '[Home Assistant Assist 评测](/zh/power-local-llm/home-assistant-assist-review)介绍其内置语音助手。',
@@ -1490,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل مراكز المنزل الذكي للتحكم المحلي](/ar/smart-home/best-smart-home-hubs-2027) يقارن Green بـ Hubitat وHomey وغيرها.',
+          '[أفضل مراكز المنزل الذكي للتحكم المحلي](/ar/smart-home/best-smart-home-hubs) يقارن Green بـ Hubitat وHomey وغيرها.',
           '[دليل البدء مع Home Assistant](/ar/smart-home/home-assistant-getting-started) يشرح تثبيته على أي من هذه الأجهزة.',
           '[GMKtec G3 Plus للذكاء الاصطناعي المحلي](/ar/smart-home/gmktec-g3-plus-local-ai-review) أحد خيارات mini PC.',
           '[مراجعة Home Assistant Assist](/ar/power-local-llm/home-assistant-assist-review) تتناول مساعده الصوتي المدمج.',
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[로컬 제어를 위한 최고의 스마트 홈 허브](/ko/smart-home/best-smart-home-hubs-2027)에서 Green을 Hubitat, Homey 등과 비교합니다.',
+          '[로컬 제어를 위한 최고의 스마트 홈 허브](/ko/smart-home/best-smart-home-hubs)에서 Green을 Hubitat, Homey 등과 비교합니다.',
           '[Home Assistant 시작 가이드](/ko/smart-home/home-assistant-getting-started)는 이 기기들 어디에든 설치하는 방법을 다룹니다.',
           '[로컬 AI용 GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review)는 미니 PC 선택지 중 하나입니다.',
           '[Home Assistant Assist 리뷰](/ko/power-local-llm/home-assistant-assist-review)는 내장 음성 비서를 살펴봅니다.',

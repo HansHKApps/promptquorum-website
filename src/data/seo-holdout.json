@@ -90,16 +90,6 @@
     },
     {
       "wave": 1,
-      "cluster": "balcony-solar",
-      "edit": "/balcony-solar/best-balcony-solar-kits-2026",
-      "hold": "/balcony-solar/anker-solix-balcony-solar",
-      "editImpr28d": 4264,
-      "holdImpr28d": 3727,
-      "editClicks28d": 87,
-      "holdClicks28d": 14
-    },
-    {
-      "wave": 1,
       "cluster": "local-llms",
       "edit": "/local-llms/lobechat-review",
       "hold": "/local-llms/apple-silicon-vs-nvidia-gpu-local-llm",
@@ -127,16 +117,6 @@
       "holdImpr28d": 2080,
       "editClicks28d": 18,
       "holdClicks28d": 13
-    },
-    {
-      "wave": 1,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/best-monitors-ai-development-2026",
-      "hold": "/power-local-llm/dyad-review",
-      "editImpr28d": 2599,
-      "holdImpr28d": 2593,
-      "editClicks28d": 77,
-      "holdClicks28d": 11
     },
     {
       "wave": 1,
@@ -177,16 +157,6 @@
       "holdImpr28d": 4818,
       "editClicks28d": 31,
       "holdClicks28d": 65
-    },
-    {
-      "wave": 1,
-      "cluster": "prompt-bites",
-      "edit": "/prompt-bites/ollama-latest-version",
-      "hold": "/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
-      "editImpr28d": 6851,
-      "holdImpr28d": 7471,
-      "editClicks28d": 30,
-      "holdClicks28d": 178
     },
     {
       "wave": 1,
@@ -290,16 +260,6 @@
     },
     {
       "wave": 2,
-      "cluster": "local-llms",
-      "edit": "/local-llms/local-llm-commercial-license-guide-business",
-      "hold": "/local-llms/ollama-on-mac-apple-silicon-setup-2026",
-      "editImpr28d": 3509,
-      "holdImpr28d": 3366,
-      "editClicks28d": 37,
-      "holdClicks28d": 71
-    },
-    {
-      "wave": 2,
       "cluster": "prompt-bites",
       "edit": "/prompt-bites/rtx-4060-vs-rtx-3060-12gb",
       "hold": "/prompt-bites/best-llm-right-now",
@@ -317,16 +277,6 @@
       "holdImpr28d": 4499,
       "editClicks28d": 37,
       "holdClicks28d": 2
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/aichat-review",
-      "hold": "/power-local-llm/deepseek-offline-china-self-hosted-2026",
-      "editImpr28d": 2837,
-      "holdImpr28d": 2799,
-      "editClicks28d": 17,
-      "holdClicks28d": 29
     },
     {
       "wave": 2,
@@ -370,16 +320,6 @@
     },
     {
       "wave": 2,
-      "cluster": "local-llms",
-      "edit": "/local-llms/galaxy-s26-local-ai-on-device-2026",
-      "hold": "/local-llms/ollama-vs-lm-studio",
-      "editImpr28d": 8946,
-      "holdImpr28d": 8853,
-      "editClicks28d": 147,
-      "holdClicks28d": 71
-    },
-    {
-      "wave": 2,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/anythingllm-review",
       "hold": "/power-local-llm/unsloth-review",
@@ -397,26 +337,6 @@
       "holdImpr28d": 21777,
       "editClicks28d": 105,
       "holdClicks28d": 209
-    },
-    {
-      "wave": 2,
-      "cluster": "smart-home",
-      "edit": "/smart-home/best-smart-home-hubs-2027",
-      "hold": "/smart-home/ikea-matter-ecosystem-guide-2027",
-      "editImpr28d": 7197,
-      "holdImpr28d": 6824,
-      "editClicks28d": 96,
-      "holdClicks28d": 100
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/strata-review",
-      "hold": "/power-local-llm/best-mac-for-local-ai-2026",
-      "editImpr28d": 65194,
-      "holdImpr28d": 39566,
-      "editClicks28d": 589,
-      "holdClicks28d": 777
     },
     {
       "wave": 2,
@@ -471,62 +391,12 @@
     {
       "wave": 2,
       "cluster": "power-local-llm",
-      "edit": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
-      "hold": "/power-local-llm/xtts-v2-review",
-      "editImpr28d": 5736,
-      "holdImpr28d": 5779,
-      "editClicks28d": 61,
-      "holdClicks28d": 28
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/lemonade-review",
-      "hold": "/power-local-llm/best-local-llm-ide-plugins-2026",
-      "editImpr28d": 9430,
-      "holdImpr28d": 9494,
-      "editClicks28d": 80,
-      "holdClicks28d": 213
-    },
-    {
-      "wave": 2,
-      "cluster": "smart-home",
-      "edit": "/smart-home/best-zigbee-thread-dongles-2027",
-      "hold": "/smart-home/home-assistant-energy-dashboard-guide",
-      "editImpr28d": 13893,
-      "holdImpr28d": 11462,
-      "editClicks28d": 238,
-      "holdClicks28d": 217
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/best-nas-storage-local-ai-models-2026",
-      "hold": "/power-local-llm/openhands-review",
-      "editImpr28d": 7670,
-      "holdImpr28d": 7908,
-      "editClicks28d": 137,
-      "holdClicks28d": 21
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
       "edit": "/power-local-llm/local-llm-code-development-compared",
       "hold": "/power-local-llm/llmfit-review",
       "editImpr28d": 2679,
       "holdImpr28d": 2704,
       "editClicks28d": 15,
       "holdClicks28d": 25
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/best-local-coding-models-2026",
-      "hold": "/power-local-llm/uncensored-llm-models",
-      "editImpr28d": 4992,
-      "holdImpr28d": 4977,
-      "editClicks28d": 38,
-      "holdClicks28d": 106
     },
     {
       "wave": 2,
@@ -557,16 +427,6 @@
       "holdImpr28d": 2635,
       "editClicks28d": 53,
       "holdClicks28d": 12
-    },
-    {
-      "wave": 2,
-      "cluster": "power-local-llm",
-      "edit": "/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
-      "hold": "/power-local-llm/modly-review",
-      "editImpr28d": 3990,
-      "holdImpr28d": 3967,
-      "editClicks28d": 75,
-      "holdClicks28d": 49
     },
     {
       "wave": 2,
@@ -611,6 +471,174 @@
       "holdClicks28d": 59,
       "ended": "2026-12-28",
       "endedReason": "Owner ended this pair: HOLD page /smart-home/best-local-security-cameras-2027 was edited (third-party camera lookup link added). The pair no longer measures anything; its EDIT page is excluded from the comparison too."
+    },
+    {
+      "wave": 1,
+      "cluster": "balcony-solar",
+      "edit": "/balcony-solar/best-balcony-solar-kits-2026",
+      "hold": "/balcony-solar/anker-solix-balcony-solar",
+      "editImpr28d": 4264,
+      "holdImpr28d": 3727,
+      "editClicks28d": 87,
+      "holdClicks28d": 14,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 1,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-monitors-ai-development-2026",
+      "hold": "/power-local-llm/dyad-review",
+      "editImpr28d": 2599,
+      "holdImpr28d": 2593,
+      "editClicks28d": 77,
+      "holdClicks28d": 11,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 1,
+      "cluster": "prompt-bites",
+      "edit": "/prompt-bites/ollama-latest-version",
+      "hold": "/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+      "editImpr28d": 6851,
+      "holdImpr28d": 7471,
+      "editClicks28d": 30,
+      "holdClicks28d": 178,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/local-llm-commercial-license-guide-business",
+      "hold": "/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+      "editImpr28d": 3509,
+      "holdImpr28d": 3366,
+      "editClicks28d": 37,
+      "holdClicks28d": 71,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/aichat-review",
+      "hold": "/power-local-llm/deepseek-offline-china-self-hosted-2026",
+      "editImpr28d": 2837,
+      "holdImpr28d": 2799,
+      "editClicks28d": 17,
+      "holdClicks28d": 29,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "local-llms",
+      "edit": "/local-llms/galaxy-s26-local-ai-on-device-2026",
+      "hold": "/local-llms/ollama-vs-lm-studio",
+      "editImpr28d": 8946,
+      "holdImpr28d": 8853,
+      "editClicks28d": 147,
+      "holdClicks28d": 71,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/best-smart-home-hubs-2027",
+      "hold": "/smart-home/ikea-matter-ecosystem-guide-2027",
+      "editImpr28d": 7197,
+      "holdImpr28d": 6824,
+      "editClicks28d": 96,
+      "holdClicks28d": 100,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/strata-review",
+      "hold": "/power-local-llm/best-mac-for-local-ai-2026",
+      "editImpr28d": 65194,
+      "holdImpr28d": 39566,
+      "editClicks28d": 589,
+      "holdClicks28d": 777,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+      "hold": "/power-local-llm/xtts-v2-review",
+      "editImpr28d": 5736,
+      "holdImpr28d": 5779,
+      "editClicks28d": 61,
+      "holdClicks28d": 28,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/lemonade-review",
+      "hold": "/power-local-llm/best-local-llm-ide-plugins-2026",
+      "editImpr28d": 9430,
+      "holdImpr28d": 9494,
+      "editClicks28d": 80,
+      "holdClicks28d": 213,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/best-zigbee-thread-dongles-2027",
+      "hold": "/smart-home/home-assistant-energy-dashboard-guide",
+      "editImpr28d": 13893,
+      "holdImpr28d": 11462,
+      "editClicks28d": 238,
+      "holdClicks28d": 217,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-nas-storage-local-ai-models-2026",
+      "hold": "/power-local-llm/openhands-review",
+      "editImpr28d": 7670,
+      "holdImpr28d": 7908,
+      "editClicks28d": 137,
+      "holdClicks28d": 21,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/best-local-coding-models-2026",
+      "hold": "/power-local-llm/uncensored-llm-models",
+      "editImpr28d": 4992,
+      "holdImpr28d": 4977,
+      "editClicks28d": 38,
+      "holdClicks28d": 106,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
+    },
+    {
+      "wave": 2,
+      "cluster": "power-local-llm",
+      "edit": "/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+      "hold": "/power-local-llm/modly-review",
+      "editImpr28d": 3990,
+      "holdImpr28d": 3967,
+      "editClicks28d": 75,
+      "holdClicks28d": 49,
+      "ended": "2027-01-01",
+      "endedReason": "Owner ended this pair: years removed from all URLs (2027-01-01 order). The pair no longer measures anything."
     }
   ]
 }

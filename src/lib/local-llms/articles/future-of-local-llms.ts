@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**No-code fine-tuning has started.** Unsloth launched [Unsloth Studio](https://unsloth.ai/docs/new/studio) as a beta in March 2026, a no-code web interface for running and training open models. Many workflows still use configuration files and the command line, and preparing good data and evaluating results still takes skill.',
             'We expect these tools to mature through 2027. Training time depends on the hardware, the model and the dataset size.',
-            'For the full no-code fine-tuning workflow — including which tasks are ready for non-engineers today — see [No-Code Fine-Tuning: How Close Are We?](/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).',
+            'For the full no-code fine-tuning workflow — including which tasks are ready for non-engineers today — see [No-Code Fine-Tuning: How Close Are We?](/prompt-bites/local-ai-trend-no-code-fine-tuning).',
           ],
         },
         reasoning: {
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Real-time latency:** Total response time grows with answer length. At 150 tok/s, 500 ms covers at most 75 tokens, before any processing of the prompt. As a bandwidth-based estimate, not a measurement, an RTX 4090 might generate about 135–180 tok/s with a 7B Q4 model.',
             '**Infrastructure costs:** On-premises needs hardware, from several hundred to several thousand US dollars or more depending on model size, plus power, cooling and maintenance. "Local is free" is a misconception: costs move, they do not disappear.',
             '**Skills:** Running vLLM in production, managing model updates and tuning batch throughput take experience that not every team has.',
-            '**Regulatory uncertainty:** Rules that affect AI and data, such as the GDPR, HIPAA and China\'s Data Security Law, differ in scope, and their interpretation and enforcement vary. Local processing does not by itself satisfy any of them. This is not legal advice. See [Data Sovereignty and Compliance: The 2027 Outlook](/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance) for more.',
+            '**Regulatory uncertainty:** Rules that affect AI and data, such as the GDPR, HIPAA and China\'s Data Security Law, differ in scope, and their interpretation and enforcement vary. Local processing does not by itself satisfy any of them. This is not legal advice. See [Data Sovereignty and Compliance: The 2027 Outlook](/prompt-bites/local-ai-trend-data-sovereignty-compliance) for more.',
           ],
         },
         commonMistakes: {
@@ -180,11 +180,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'When will fine-tuning local LLMs become easy?',
-              a: 'It is getting easier already: Unsloth Studio, a no-code web interface, launched as a beta in March 2026. We expect such tools to mature through 2027, but data preparation and evaluation still need care. See [No-Code Fine-Tuning: How Close Are We?](/prompt-bites/local-ai-trend-2027-no-code-fine-tuning) for the workflow analysis.',
+              a: 'It is getting easier already: Unsloth Studio, a no-code web interface, launched as a beta in March 2026. We expect such tools to mature through 2027, but data preparation and evaluation still need care. See [No-Code Fine-Tuning: How Close Are We?](/prompt-bites/local-ai-trend-no-code-fine-tuning) for the workflow analysis.',
             },
             {
               q: 'How many enterprises will run local LLMs by 2027?',
-              a: 'This page has no reliable count or percentage. Our expectation is that organizations with sensitive data, for example in banking, healthcare and legal work, look at on-premises inference first, and that others follow if cost and effort fall. For the compliance background, see [Data Sovereignty and Compliance: The 2027 Outlook](/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+              a: 'This page has no reliable count or percentage. Our expectation is that organizations with sensitive data, for example in banking, healthcare and legal work, look at on-premises inference first, and that others follow if cost and effort fall. For the compliance background, see [Data Sovereignty and Compliance: The 2027 Outlook](/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
             },
             {
               q: 'What is the quality gap between local and cloud LLMs in 2026?',
@@ -424,7 +424,7 @@ schema: {
           content: [
             '**El fine-tuning sin código ya ha empezado.** Unsloth lanzó en marzo de 2026 [Unsloth Studio](https://unsloth.ai/docs/new/studio) en beta, una interfaz web sin código para ejecutar y entrenar modelos abiertos. Muchos flujos siguen usando archivos de configuración y línea de comandos, y preparar buenos datos y evaluar resultados sigue requiriendo destreza.',
             'Esperamos que estas herramientas maduren hasta 2027. El tiempo de entrenamiento depende del hardware, el modelo y el tamaño del dataset.',
-            'Para el flujo de trabajo completo de fine-tuning sin código — incluyendo qué tareas ya están al alcance de perfiles no técnicos — consulta [Fine-Tuning sin código: ¿qué tan cerca estamos?](/es/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).',
+            'Para el flujo de trabajo completo de fine-tuning sin código — incluyendo qué tareas ya están al alcance de perfiles no técnicos — consulta [Fine-Tuning sin código: ¿qué tan cerca estamos?](/es/prompt-bites/local-ai-trend-no-code-fine-tuning).',
           ],
         },
         reasoning: {
@@ -454,7 +454,7 @@ schema: {
             '**Latencia en tiempo real:** el tiempo total crece con la longitud de la respuesta. A 150 tok/s, en 500 ms caben como máximo 75 tokens, sin contar el procesamiento del prompt. Como estimación por ancho de banda, no como medición, una RTX 4090 podría generar unos 135–180 tok/s con un modelo 7B Q4.',
             '**Costes de infraestructura:** lo local exige hardware, desde varios cientos hasta varios miles de dólares o más según el tamaño del modelo, además de electricidad, refrigeración y mantenimiento. «Lo local es gratis» es un error: los costes se desplazan, no desaparecen.',
             '**Conocimientos:** llevar vLLM a producción, gestionar actualizaciones de modelos y ajustar el rendimiento por lotes exige una experiencia que no todos los equipos tienen.',
-            '**Incertidumbre regulatoria:** las normas que afectan a la IA y los datos, como el RGPD, la HIPAA, la ley de seguridad de datos de China o las leyes de protección de datos de México, Argentina y Colombia, tienen distinto alcance, y su interpretación y aplicación varían. El procesamiento local no basta por sí solo para cumplir ninguna. Esto no es asesoramiento legal. Más en [Soberanía de datos y cumplimiento: perspectivas para 2027](/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+            '**Incertidumbre regulatoria:** las normas que afectan a la IA y los datos, como el RGPD, la HIPAA, la ley de seguridad de datos de China o las leyes de protección de datos de México, Argentina y Colombia, tienen distinto alcance, y su interpretación y aplicación varían. El procesamiento local no basta por sí solo para cumplir ninguna. Esto no es asesoramiento legal. Más en [Soberanía de datos y cumplimiento: perspectivas para 2027](/es/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
           ],
         },
         commonMistakes: {
@@ -485,11 +485,11 @@ schema: {
             },
             {
               q: '¿Cuándo será fácil hacer fine-tuning de LLMs locales?',
-              a: 'Ya se está volviendo más fácil: Unsloth Studio, una interfaz web sin código, salió en beta en marzo de 2026. Esperamos que estas herramientas maduren hasta 2027, pero preparar datos y evaluar sigue exigiendo cuidado. Consulta [Fine-Tuning sin código: ¿qué tan cerca estamos?](/es/prompt-bites/local-ai-trend-2027-no-code-fine-tuning) para el análisis del flujo de trabajo.',
+              a: 'Ya se está volviendo más fácil: Unsloth Studio, una interfaz web sin código, salió en beta en marzo de 2026. Esperamos que estas herramientas maduren hasta 2027, pero preparar datos y evaluar sigue exigiendo cuidado. Consulta [Fine-Tuning sin código: ¿qué tan cerca estamos?](/es/prompt-bites/local-ai-trend-no-code-fine-tuning) para el análisis del flujo de trabajo.',
             },
             {
               q: '¿Cuántas empresas ejecutarán LLMs locales para 2027?',
-              a: 'Esta página no tiene una cifra ni un porcentaje fiables. Nuestra expectativa es que las organizaciones con datos sensibles, por ejemplo en banca, salud y derecho, estudien primero la inferencia en local y que otras sigan si bajan el coste y el esfuerzo. Para el contexto normativo, consulta [Soberanía de datos y cumplimiento: perspectivas para 2027](/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+              a: 'Esta página no tiene una cifra ni un porcentaje fiables. Nuestra expectativa es que las organizaciones con datos sensibles, por ejemplo en banca, salud y derecho, estudien primero la inferencia en local y que otras sigan si bajan el coste y el esfuerzo. Para el contexto normativo, consulta [Soberanía de datos y cumplimiento: perspectivas para 2027](/es/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
             },
             {
               q: '¿Cuál es la brecha de calidad entre los LLMs locales y los de la nube en 2026?',
@@ -735,7 +735,7 @@ schema: {
           content: [
             '**بدأ fine-tuning دون برمجة.** أطلقت Unsloth في مارس 2026 النسخة التجريبية من [Unsloth Studio](https://unsloth.ai/docs/new/studio)، وهي واجهة ويب دون برمجة لتشغيل النماذج المفتوحة وتدريبها. لا يزال كثير من مسارات العمل يستخدم ملفات الإعداد وسطر الأوامر، ويظل إعداد بيانات جيدة وتقييم النتائج يتطلبان مهارة.',
             'نتوقع أن تنضج هذه الأدوات حتى 2027. ويتوقف زمن التدريب على العتاد والنموذج وحجم مجموعة البيانات.',
-            'لمعرفة سير عمل fine-tuning بدون برمجة كاملاً — بما في ذلك المهام الجاهزة اليوم لغير المهندسين — راجع [Fine-Tuning بدون برمجة: إلى أي مدى اقتربنا؟](/ar/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).',
+            'لمعرفة سير عمل fine-tuning بدون برمجة كاملاً — بما في ذلك المهام الجاهزة اليوم لغير المهندسين — راجع [Fine-Tuning بدون برمجة: إلى أي مدى اقتربنا؟](/ar/prompt-bites/local-ai-trend-no-code-fine-tuning).',
           ],
         },
         reasoning: {
@@ -765,7 +765,7 @@ schema: {
             '**زمن الاستجابة الفوري:** يزيد الزمن الكلي بزيادة طول الإجابة. عند 150 tok/s لا تتسع 500 ms لأكثر من 75 token، دون احتساب معالجة المطالبة. وكتقدير من عرض النطاق لا كقياس، قد تولّد RTX 4090 نحو 135–180 tok/s مع نموذج 7B Q4.',
             '**تكاليف البنية التحتية:** يتطلب التشغيل داخل المنشأة عتاداً تتراوح كلفته من بضع مئات إلى عدة آلاف من الدولارات أو أكثر حسب حجم النموذج، إضافة إلى الكهرباء والتبريد والصيانة. «المحلي مجاني» فكرة خاطئة: التكاليف تنتقل ولا تختفي.',
             '**المهارات:** تشغيل vLLM في الإنتاج وإدارة تحديثات النماذج وضبط إنتاجية الدفعات تتطلب خبرة لا تتوافر لكل فريق.',
-            '**عدم اليقين التنظيمي:** تختلف القواعد المتعلقة بالذكاء الاصطناعي والبيانات، مثل GDPR وHIPAA وقانون أمن البيانات الصيني ونظام حماية البيانات الشخصية السعودي (PDPL) وقانون حماية البيانات الإماراتي، في نطاقها، ويتباين تفسيرها وتطبيقها. المعالجة المحلية وحدها لا تستوفي أياً منها. هذا لا يُعد استشارة قانونية. للمزيد راجع [السيادة على البيانات والامتثال: توقعات 2027](/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+            '**عدم اليقين التنظيمي:** تختلف القواعد المتعلقة بالذكاء الاصطناعي والبيانات، مثل GDPR وHIPAA وقانون أمن البيانات الصيني ونظام حماية البيانات الشخصية السعودي (PDPL) وقانون حماية البيانات الإماراتي، في نطاقها، ويتباين تفسيرها وتطبيقها. المعالجة المحلية وحدها لا تستوفي أياً منها. هذا لا يُعد استشارة قانونية. للمزيد راجع [السيادة على البيانات والامتثال: توقعات 2027](/ar/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
           ],
         },
         commonMistakes: {
@@ -796,11 +796,11 @@ schema: {
             },
             {
               q: 'متى سيصبح fine-tuning نماذج LLM المحلية سهلاً؟',
-              a: 'بدأ الأمر يسهل بالفعل: صدرت واجهة الويب Unsloth Studio دون برمجة بنسخة تجريبية في مارس 2026. نتوقع أن تنضج مثل هذه الأدوات حتى 2027، لكن إعداد البيانات والتقييم يظلان بحاجة إلى عناية. لتحليل سير العمل راجع [Fine-Tuning بدون برمجة: إلى أي مدى اقتربنا؟](/ar/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).',
+              a: 'بدأ الأمر يسهل بالفعل: صدرت واجهة الويب Unsloth Studio دون برمجة بنسخة تجريبية في مارس 2026. نتوقع أن تنضج مثل هذه الأدوات حتى 2027، لكن إعداد البيانات والتقييم يظلان بحاجة إلى عناية. لتحليل سير العمل راجع [Fine-Tuning بدون برمجة: إلى أي مدى اقتربنا؟](/ar/prompt-bites/local-ai-trend-no-code-fine-tuning).',
             },
             {
               q: 'كم عدد الشركات التي ستشغّل نماذج LLM محلية بحلول 2027؟',
-              a: 'ليس لدى هذه الصفحة عدد أو نسبة موثوقة. نتوقع أن تنظر المؤسسات ذات البيانات الحساسة، كما في المصارف والصحة والقانون، في الاستدلال المحلي أولاً، وأن تلحق بها غيرها إذا انخفضت التكلفة والجهد. لخلفية الامتثال راجع [السيادة على البيانات والامتثال: توقعات 2027](/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+              a: 'ليس لدى هذه الصفحة عدد أو نسبة موثوقة. نتوقع أن تنظر المؤسسات ذات البيانات الحساسة، كما في المصارف والصحة والقانون، في الاستدلال المحلي أولاً، وأن تلحق بها غيرها إذا انخفضت التكلفة والجهد. لخلفية الامتثال راجع [السيادة على البيانات والامتثال: توقعات 2027](/ar/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
             },
             {
               q: 'ما فجوة الجودة بين نماذج LLM المحلية والسحابية في 2026؟',
@@ -975,7 +975,7 @@ schema: {
             'Modelos de cerca de 1–3B rodam em muitos celulares topo de linha recentes com um app adequado. Velocidade e consumo de bateria variam; esta página não tem benchmark verificado de celulares.',
             'Modelos de raciocínio escrevem etapas intermediárias e podem se sair melhor em matemática e programação, ao custo de mais tokens. O ganho depende da tarefa.',
             'Previsão: o interesse pela inferência local cresce primeiro onde os dados são sensíveis, como em bancos, saúde e área jurídica.',
-            'O fine-tuning sem código já começou: o [Unsloth Studio](https://unsloth.ai/docs/new/studio), uma interface web, saiu em beta em março de 2026. Veja [Fine-tuning sem código: o quão perto estamos?](/pt/prompt-bites/local-ai-trend-2027-no-code-fine-tuning) para a análise completa.',
+            'O fine-tuning sem código já começou: o [Unsloth Studio](https://unsloth.ai/docs/new/studio), uma interface web, saiu em beta em março de 2026. Veja [Fine-tuning sem código: o quão perto estamos?](/pt/prompt-bites/local-ai-trend-no-code-fine-tuning) para a análise completa.',
           ],
         },
         trendsSummary: {
@@ -1037,7 +1037,7 @@ schema: {
           title: 'Previsões de adoção empresarial de LLM local',
           content: '**Previsão: o interesse pela inferência local deve começar onde os dados são sensíveis, em parte por questões de localização e confidencialidade dos dados.**',
           items: [
-            'Possíveis motivos: controle sobre onde os dados são processados, custos de API e privacidade. Processar localmente não garante, por si só, conformidade com a LGPD ou o GDPR; isto não é aconselhamento jurídico. Para o aprofundamento, veja [Soberania de dados e conformidade: o panorama para 2027](/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+            'Possíveis motivos: controle sobre onde os dados são processados, custos de API e privacidade. Processar localmente não garante, por si só, conformidade com a LGPD ou o GDPR; isto não é aconselhamento jurídico. Para o aprofundamento, veja [Soberania de dados e conformidade: o panorama para 2027](/pt/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
             'Um caso de uso a avaliar: RAG corporativo, isto é, perguntas e respostas sobre documentos internos.',
             'O hardware depende do tamanho do modelo e do número de usuários: pode ser um computador com bastante memória unificada, um mini PC ou um servidor com GPU. Teste com a sua carga antes de comprar.',
             'Para empresas brasileiras, câmbio e cobrança em dólar podem pesar na comparação com APIs, mas o resultado depende do volume de uso e do preço do hardware no Brasil. Para arquiteturas híbridas (local na rotina, nuvem nos picos), veja [Roteamento híbrido local-nuvem: o que muda em 2027?](/pt/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
@@ -1198,7 +1198,7 @@ schema: {
           content: [
             '**No-Code-Fine-Tuning hat begonnen.** Unsloth hat im März 2026 [Unsloth Studio](https://unsloth.ai/docs/new/studio) als Beta veröffentlicht, eine No-Code-Weboberfläche zum Ausführen und Trainieren offener Modelle. Viele Abläufe nutzen weiter Konfigurationsdateien und Kommandozeile, und gute Daten sowie die Bewertung der Ergebnisse erfordern weiterhin Können.',
             'Wir erwarten, dass diese Werkzeuge bis 2027 reifen. Die Trainingsdauer hängt von Hardware, Modell und Datensatzgröße ab.',
-            'Zum vollständigen No-Code-Fine-Tuning-Workflow — inklusive welcher Aufgaben schon heute für Nicht-Entwickler machbar sind — siehe [No-Code Fine-Tuning: Wie nah sind wir dran?](/de/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).',
+            'Zum vollständigen No-Code-Fine-Tuning-Workflow — inklusive welcher Aufgaben schon heute für Nicht-Entwickler machbar sind — siehe [No-Code Fine-Tuning: Wie nah sind wir dran?](/de/prompt-bites/local-ai-trend-no-code-fine-tuning).',
           ],
         },
         reasoning: {
@@ -1228,7 +1228,7 @@ schema: {
             '**Echtzeit-Latenz:** Die gesamte Antwortzeit wächst mit der Antwortlänge. Bei 150 Tok/s passen in 500 ms höchstens 75 Tokens, noch ohne Verarbeitung des Prompts. Als Schätzung aus der Speicherbandbreite, keine Messung, könnte eine RTX 4090 mit einem 7B-Q4-Modell etwa 135–180 Tok/s erreichen.',
             '**Infrastrukturkosten:** On-Premises braucht Hardware, je nach Modellgröße für einige Hundert bis mehrere Tausend US-Dollar oder mehr, dazu Strom, Kühlung und Wartung. „Lokal ist kostenlos“ ist ein Irrtum: Kosten verlagern sich, sie verschwinden nicht.',
             '**Fachkenntnisse:** vLLM produktiv zu betreiben, Modell-Updates zu verwalten und den Batch-Durchsatz abzustimmen, erfordert Erfahrung, die nicht jedes Team hat.',
-            '**Regulatorische Unsicherheit:** Regeln zu KI und Daten, etwa DSGVO, HIPAA und Chinas Datensicherheitsgesetz, haben unterschiedliche Anwendungsbereiche, und Auslegung und Durchsetzung variieren. Lokale Verarbeitung allein erfüllt keine davon. Dies ist keine Rechtsberatung. Mehr dazu unter [Data Sovereignty and Compliance: The 2027 Outlook](/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+            '**Regulatorische Unsicherheit:** Regeln zu KI und Daten, etwa DSGVO, HIPAA und Chinas Datensicherheitsgesetz, haben unterschiedliche Anwendungsbereiche, und Auslegung und Durchsetzung variieren. Lokale Verarbeitung allein erfüllt keine davon. Dies ist keine Rechtsberatung. Mehr dazu unter [Data Sovereignty and Compliance: The 2027 Outlook](/de/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
           ],
         },
         commonMistakes: {
@@ -1248,8 +1248,8 @@ schema: {
             { q: 'Was ist der größte lokale LLM-Trend 2026?', a: 'Mehr Leistung bei gleicher Modellgröße. Bessere Trainingsdaten, Destillation und Architekturverbesserungen machen kleine Modelle besser. Die Einordnung nach Einsatzmustern finden Sie unter [Sind kleine Sprachmodelle die richtige Wahl für Ihren Anwendungsfall?](/de/prompt-bites/local-ai-trend-small-language-models).' },
             { q: 'Können Smartphones 2026 lokale LLMs durchführen?', a: 'Ja, mit Grenzen. Viele aktuelle Spitzen-Smartphones können quantisierte Modelle mit etwa 1–3B für kurze Zusammenfassungen, Fragen und kurze Prompts ausführen; das Tempo hängt von Gerät und App ab. Modelle mit etwa 7B sind bei Speicher, Wärme und Akku knapp. Auf Smartphones nutzt man meist mobile Apps oder Laufzeiten wie llama.cpp oder MLC LLM; gehen Sie nicht davon aus, dass die Desktop-Versionen von Ollama oder LM Studio unter iOS oder Android laufen, und prüfen Sie die aktuellen Mobil-Angebote der Projekte.' },
             { q: 'Was sind Reasoning-Modelle und wie unterscheiden sie sich von Standard-LLMs?', a: 'Reasoning-Modelle wie DeepSeek-R1 und OpenAI o1 arbeiten vor der Antwort Zwischenschritte ab; manche zeigen sie, andere nicht. Das kann Ergebnisse bei Mathematik, Logik und mehrstufigen Aufgaben verbessern, in einem Umfang, der von der Aufgabe abhängt. Kompromiss: oft deutlich mehr erzeugte Tokens und damit längere Wartezeiten. Lokal möglich sind etwa die DeepSeek-R1-Distills und QwQ-32B.' },
-            { q: 'Wann wird Fine-Tuning von lokalen LLMs einfach?', a: 'Es wird bereits einfacher: Unsloth Studio, eine No-Code-Weboberfläche, erschien im März 2026 als Beta. Wir erwarten, dass solche Werkzeuge bis 2027 reifen, Datenvorbereitung und Bewertung brauchen aber weiter Sorgfalt. Die Workflow-Analyse finden Sie unter [No-Code Fine-Tuning: Wie nah sind wir dran?](/de/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).' },
-            { q: 'Wie viele Unternehmen führen lokale LLMs bis 2027 durch?', a: 'Diese Seite hat keine verlässliche Zahl und keinen Prozentwert. Unsere Erwartung: Organisationen mit sensiblen Daten, etwa in Banken, Gesundheitswesen und Recht, prüfen On-Premises-Inferenz zuerst, andere folgen, wenn Kosten und Aufwand sinken. Zum Compliance-Hintergrund siehe [Data Sovereignty and Compliance: The 2027 Outlook](/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).' },
+            { q: 'Wann wird Fine-Tuning von lokalen LLMs einfach?', a: 'Es wird bereits einfacher: Unsloth Studio, eine No-Code-Weboberfläche, erschien im März 2026 als Beta. Wir erwarten, dass solche Werkzeuge bis 2027 reifen, Datenvorbereitung und Bewertung brauchen aber weiter Sorgfalt. Die Workflow-Analyse finden Sie unter [No-Code Fine-Tuning: Wie nah sind wir dran?](/de/prompt-bites/local-ai-trend-no-code-fine-tuning).' },
+            { q: 'Wie viele Unternehmen führen lokale LLMs bis 2027 durch?', a: 'Diese Seite hat keine verlässliche Zahl und keinen Prozentwert. Unsere Erwartung: Organisationen mit sensiblen Daten, etwa in Banken, Gesundheitswesen und Recht, prüfen On-Premises-Inferenz zuerst, andere folgen, wenn Kosten und Aufwand sinken. Zum Compliance-Hintergrund siehe [Data Sovereignty and Compliance: The 2027 Outlook](/de/prompt-bites/local-ai-trend-data-sovereignty-compliance).' },
             { q: 'Was ist die Qualitätslücke zwischen lokalen und Cloud-LLMs 2026?', a: 'Es gibt keine einzelne Zahl. Die Lücke hängt von Modellen, Benchmark und Aufgabe ab. Meta gibt in der Model Card für Llama 3.3 70B 86,0 beim MMLU an, doch Werte verschiedener Anbieter nutzen unterschiedliche Testbedingungen und sind nicht direkt vergleichbar. Testen Sie beide an eigenen Aufgaben.' },
             { q: 'Ist lokale LLM-Inferenz schnell genug für Real-Time-Anwendungen?', a: 'Das hängt vom Latenzbudget und von der Antwortlänge ab. Bei 150 Tok/s passen in 500 ms höchstens 75 Tokens, noch vor der Prompt-Verarbeitung. Als Schätzung aus der Speicherbandbreite, keine Messung, könnte eine RTX 4090 mit einem 7B-Q4-Modell etwa 135–180 Tok/s erreichen. Kurze Ausgaben können lokal schnell sein, weil kein Netzwerk-Umweg anfällt; lange Antworten dauern Sekunden. Messen Sie Ihre eigene Pipeline.' },
             { q: 'Welche Hardware führt 2027 lokale LLMs durch?', a: 'Niemand weiß, welche Produkte 2027 bringt. Stand 2026: Aktuelle Smartphones führen kleine Modelle aus, und ein 70B-Modell in Q4 (43 GB in Ollama) passt nicht auf eine einzelne 32-GB-Grafikkarte; nötig sind etwa 48 GB oder mehr GPU-Speicher oder mindestens 64 GB Unified Memory. Im August 2026 hat Apple Mac mini und Mac Studio erneuert. US-Preise laut [Tabelle von Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios) vom 25. August 2026: Mac mini M6 ab 899 $ mit 16 GB (bis 32 GB), Mac mini M5 Pro ab 1.699 $ mit 24 GB (bis 64 GB; 64 GB ab 2.699 $), Mac Studio M5 Max ab 2.499 $ mit 36 GB (bis 128 GB) und M5 Ultra ab 5.499 $ mit 96 GB. [Apple nennt](https://www.apple.com/mac-studio/specs/) für den M5 Ultra Optionen mit 256 und 512 GB; Verfügbarkeit und Preise prüfen Sie in Apples Store. Sehr große Modelle können quantisiert auf diese Konfigurationen passen, was nichts über ihr Tempo sagt.' },
@@ -1527,7 +1527,7 @@ schema: {
           content: [
             '**Le fine-tuning sans code a commencé.** Unsloth a lancé en mars 2026 [Unsloth Studio](https://unsloth.ai/docs/new/studio) en bêta, une interface web sans code pour exécuter et entraîner des modèles ouverts. Beaucoup de flux utilisent encore des fichiers de configuration et la ligne de commande, et préparer de bonnes données puis évaluer les résultats demande toujours du savoir-faire.',
             'Nous attendons que ces outils mûrissent d\'ici 2027. La durée d\'entraînement dépend du matériel, du modèle et de la taille du jeu de données.',
-            'Pour l\'analyse complète du flux de travail de fine-tuning sans code — y compris les tâches déjà accessibles aux non-développeurs — voir [Fine-Tuning sans code : à quel point sommes-nous proches ?](/fr/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).',
+            'Pour l\'analyse complète du flux de travail de fine-tuning sans code — y compris les tâches déjà accessibles aux non-développeurs — voir [Fine-Tuning sans code : à quel point sommes-nous proches ?](/fr/prompt-bites/local-ai-trend-no-code-fine-tuning).',
           ],
         },
         reasoning: {
@@ -1557,7 +1557,7 @@ schema: {
             '**Latence en temps réel :** le temps total croît avec la longueur de la réponse. À 150 tok/s, 500 ms laissent au plus 75 tokens, avant même le traitement du prompt. À titre d\'estimation par la bande passante, et non de mesure, une RTX 4090 pourrait produire environ 135–180 tok/s avec un modèle 7B Q4.',
             '**Coûts d\'infrastructure :** le sur site exige du matériel, de quelques centaines à plusieurs milliers de dollars ou plus selon la taille du modèle, plus électricité, refroidissement et maintenance. « Le local est gratuit » est une idée fausse : les coûts se déplacent, ils ne disparaissent pas.',
             '**Compétences :** mettre vLLM en production, gérer les mises à jour de modèles et régler le débit par lots demandent une expérience que toutes les équipes n\'ont pas.',
-            '**Incertitude réglementaire :** les règles qui touchent l\'IA et les données, comme le RGPD, la loi HIPAA et la loi chinoise sur la sécurité des données, n\'ont pas le même champ, et leur interprétation comme leur application varient. Le traitement local seul n\'en satisfait aucune. Ceci n\'est pas un conseil juridique. Voir [Souveraineté des données et conformité : les perspectives 2027](/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+            '**Incertitude réglementaire :** les règles qui touchent l\'IA et les données, comme le RGPD, la loi HIPAA et la loi chinoise sur la sécurité des données, n\'ont pas le même champ, et leur interprétation comme leur application varient. Le traitement local seul n\'en satisfait aucune. Ceci n\'est pas un conseil juridique. Voir [Souveraineté des données et conformité : les perspectives 2027](/fr/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
           ],
         },
         commonMistakes: {
@@ -1588,11 +1588,11 @@ schema: {
             },
             {
               q: 'Quand le fine-tuning des LLM locaux deviendra-t-il facile?',
-              a: 'C\'est déjà plus simple : Unsloth Studio, une interface web sans code, est sorti en bêta en mars 2026. Nous attendons que ces outils mûrissent d\'ici 2027, mais la préparation des données et l\'évaluation demandent toujours de la rigueur. Voir [Fine-Tuning sans code : à quel point sommes-nous proches ?](/fr/prompt-bites/local-ai-trend-2027-no-code-fine-tuning) pour l\'analyse du flux de travail.',
+              a: 'C\'est déjà plus simple : Unsloth Studio, une interface web sans code, est sorti en bêta en mars 2026. Nous attendons que ces outils mûrissent d\'ici 2027, mais la préparation des données et l\'évaluation demandent toujours de la rigueur. Voir [Fine-Tuning sans code : à quel point sommes-nous proches ?](/fr/prompt-bites/local-ai-trend-no-code-fine-tuning) pour l\'analyse du flux de travail.',
             },
             {
               q: 'Combien d\'entreprises exécuteront des LLM locaux d\'ici 2027?',
-              a: 'Cette page ne dispose d\'aucun chiffre ni pourcentage fiable. Nous pensons que les organisations aux données sensibles, par exemple dans la banque, la santé et le droit, étudient en premier l\'inférence sur site, et que d\'autres suivront si le coût et l\'effort baissent. Pour le contexte de conformité, voir [Souveraineté des données et conformité : les perspectives 2027](/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
+              a: 'Cette page ne dispose d\'aucun chiffre ni pourcentage fiable. Nous pensons que les organisations aux données sensibles, par exemple dans la banque, la santé et le droit, étudient en premier l\'inférence sur site, et que d\'autres suivront si le coût et l\'effort baissent. Pour le contexte de conformité, voir [Souveraineté des données et conformité : les perspectives 2027](/fr/prompt-bites/local-ai-trend-data-sovereignty-compliance).',
             },
             {
               q: 'Quel est l\'écart de qualité entre les LLM locaux et les LLM cloud en 2026?',
@@ -1838,7 +1838,7 @@ schema: {
           content: [
             '**ノーコードのファインチューニングは始まっています。** Unslothは2026年3月、オープンモデルの実行と学習ができるノーコードのWeb画面[Unsloth Studio](https://unsloth.ai/docs/new/studio)をベータ公開しました。多くの作業手順は今も設定ファイルやコマンドラインを使い、良いデータの準備と結果の評価には引き続き技能が必要です。',
             'これらのツールは2027年にかけて成熟すると予測します。学習時間はハードウェア、モデル、データセットの大きさで変わります。',
-            'ノーコードファインチューニングの完全なワークフロー分析 — 非エンジニアが今日すでに扱えるタスクを含む — は[ノーコードファインチューニング：どこまで近づいたか？](/ja/prompt-bites/local-ai-trend-2027-no-code-fine-tuning)を参照。',
+            'ノーコードファインチューニングの完全なワークフロー分析 — 非エンジニアが今日すでに扱えるタスクを含む — は[ノーコードファインチューニング：どこまで近づいたか？](/ja/prompt-bites/local-ai-trend-no-code-fine-tuning)を参照。',
           ],
         },
         reasoning: {
@@ -1868,7 +1868,7 @@ schema: {
             '**リアルタイムの遅延：** 応答全体の時間は回答が長いほど延びます。150 tok/sなら500 msで生成できるのは最大75トークンで、プロンプト処理の時間は含みません。帯域幅からの推定（実測ではありません）では、RTX 4090と7B Q4モデルで約135〜180 tok/sの可能性があります。',
             '**インフラ費用：** オンプレミスには、モデルの大きさに応じて数百ドルから数千ドル以上のハードウェアと、電力、冷却、保守が必要です。「ローカルは無料」は誤解で、費用は移るだけでなくなりません。',
             '**人材と技能：** vLLMの本番運用、モデル更新の管理、バッチ処理性能の調整には経験が必要で、すべてのチームにあるとは限りません。',
-            '**規制の不確実性：** GDPR、HIPAA、中国のデータセキュリティ法など、AIとデータに関わる規則は適用範囲が異なり、解釈や運用もさまざまです。ローカル処理だけではいずれも満たせません。法的助言ではありません。詳しくは[データ主権とコンプライアンス：2027年の展望](/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance)を参照してください。',
+            '**規制の不確実性：** GDPR、HIPAA、中国のデータセキュリティ法など、AIとデータに関わる規則は適用範囲が異なり、解釈や運用もさまざまです。ローカル処理だけではいずれも満たせません。法的助言ではありません。詳しくは[データ主権とコンプライアンス：2027年の展望](/ja/prompt-bites/local-ai-trend-data-sovereignty-compliance)を参照してください。',
           ],
         },
         commonMistakes: {
@@ -1899,11 +1899,11 @@ schema: {
             },
             {
               q: 'ローカルLLMファインチューニング簡単いつ？',
-              a: 'すでに手軽になり始めています。ノーコードのWeb画面Unsloth Studioが2026年3月にベータ公開されました。こうしたツールは2027年にかけて成熟すると予測しますが、データ準備と評価には引き続き注意が必要です。手順の解説は[ノーコードファインチューニング：どこまで近づいたか？](/ja/prompt-bites/local-ai-trend-2027-no-code-fine-tuning)を参照してください。',
+              a: 'すでに手軽になり始めています。ノーコードのWeb画面Unsloth Studioが2026年3月にベータ公開されました。こうしたツールは2027年にかけて成熟すると予測しますが、データ準備と評価には引き続き注意が必要です。手順の解説は[ノーコードファインチューニング：どこまで近づいたか？](/ja/prompt-bites/local-ai-trend-no-code-fine-tuning)を参照してください。',
             },
             {
               q: '2027年までにローカルLLM実行企業何%？',
-              a: 'このページには信頼できる件数や割合はありません。銀行・医療・法務など機密データを扱う組織がまずオンプレミス推論を検討し、費用と手間が下がれば他の組織も続くと予想しています。コンプライアンスの背景は[データ主権とコンプライアンス：2027年の展望](/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance)を参照してください。',
+              a: 'このページには信頼できる件数や割合はありません。銀行・医療・法務など機密データを扱う組織がまずオンプレミス推論を検討し、費用と手間が下がれば他の組織も続くと予想しています。コンプライアンスの背景は[データ主権とコンプライアンス：2027年の展望](/ja/prompt-bites/local-ai-trend-data-sovereignty-compliance)を参照してください。',
             },
             {
               q: '2026年ローカル vs クラウドLLM品質ギャップ？',
@@ -2149,7 +2149,7 @@ schema: {
           content: [
             '**无代码微调已经起步。** Unsloth 于 2026 年 3 月发布了测试版 [Unsloth Studio](https://unsloth.ai/docs/new/studio)，这是一个用于运行和训练开放模型的无代码网页界面。许多流程仍使用配置文件和命令行，准备高质量数据和评估结果依然需要专业能力。',
             '我们预计这些工具到 2027 年会更成熟。训练时间取决于硬件、模型和数据集大小。',
-            '关于无代码微调完整工作流程的分析——包括哪些任务今天已可供非工程师使用——见[无代码微调：我们距离目标还有多远？](/zh/prompt-bites/local-ai-trend-2027-no-code-fine-tuning)。',
+            '关于无代码微调完整工作流程的分析——包括哪些任务今天已可供非工程师使用——见[无代码微调：我们距离目标还有多远？](/zh/prompt-bites/local-ai-trend-no-code-fine-tuning)。',
           ],
         },
         reasoning: {
@@ -2179,7 +2179,7 @@ schema: {
             '**实时延迟：** 回答越长，总耗时越长。按 150 tok/s，500 毫秒最多生成 75 个 token，尚未计入提示词处理时间。按带宽估算（非实测），RTX 4090 运行 7B Q4 模型约为 135–180 tok/s。',
             '**基础设施成本：** 本地部署需要硬件，视模型大小从几百到几千美元甚至更多，另有电费、散热和维护。“本地免费”是误解：成本只是转移，并未消失。',
             '**技能要求：** 在生产环境运行 vLLM、管理模型更新、调优批处理吞吐量都需要经验，并非每个团队都具备。',
-            '**监管不确定性：** GDPR、HIPAA、中国《数据安全法》等涉及 AI 和数据的规定适用范围不同，解释和执法也有差异。仅靠本地处理无法满足其中任何一项。本文不构成法律建议。详见[数据主权与合规：2027年展望](/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance)。',
+            '**监管不确定性：** GDPR、HIPAA、中国《数据安全法》等涉及 AI 和数据的规定适用范围不同，解释和执法也有差异。仅靠本地处理无法满足其中任何一项。本文不构成法律建议。详见[数据主权与合规：2027年展望](/zh/prompt-bites/local-ai-trend-data-sovereignty-compliance)。',
           ],
         },
         commonMistakes: {
@@ -2210,11 +2210,11 @@ schema: {
             },
             {
               q: '本地LLM微调何时变简单？',
-              a: '现在已经在变容易：无代码网页界面 Unsloth Studio 于 2026 年 3 月发布测试版。我们预计这类工具到 2027 年会更成熟，但数据准备和评估仍需谨慎。流程分析见[无代码微调：我们距离目标还有多远？](/zh/prompt-bites/local-ai-trend-2027-no-code-fine-tuning)。',
+              a: '现在已经在变容易：无代码网页界面 Unsloth Studio 于 2026 年 3 月发布测试版。我们预计这类工具到 2027 年会更成熟，但数据准备和评估仍需谨慎。流程分析见[无代码微调：我们距离目标还有多远？](/zh/prompt-bites/local-ai-trend-no-code-fine-tuning)。',
             },
             {
               q: '2027年前多少企业运行本地LLM？',
-              a: '本页没有可靠的数量或比例数据。我们的预期是：银行、医疗、法律等拥有敏感数据的组织会最先考察本地推理，如果成本和投入下降，其他组织也会跟进。合规背景见[数据主权与合规：2027年展望](/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance)。',
+              a: '本页没有可靠的数量或比例数据。我们的预期是：银行、医疗、法律等拥有敏感数据的组织会最先考察本地推理，如果成本和投入下降，其他组织也会跟进。合规背景见[数据主权与合规：2027年展望](/zh/prompt-bites/local-ai-trend-data-sovereignty-compliance)。',
             },
             {
               q: '2026年本地与云LLM品质差距？',
@@ -2487,7 +2487,7 @@ schema: {
           content: [
             '**노코드 파인튜닝은 이미 시작됐습니다.** Unsloth는 2026년 3월, 개방형 모델을 실행하고 학습시키는 노코드 웹 화면 [Unsloth Studio](https://unsloth.ai/docs/new/studio)를 베타로 출시했습니다. 많은 작업 흐름은 여전히 설정 파일과 명령줄을 사용하며, 좋은 데이터 준비와 결과 평가에는 계속 역량이 필요합니다.',
             '이 도구들은 2027년까지 성숙할 것으로 예상합니다. 학습 시간은 하드웨어, 모델, 데이터셋 크기에 따라 다릅니다.',
-            '비엔지니어도 오늘날 다룰 수 있는 작업을 포함한 전체 노코드 파인튜닝 워크플로 분석은 [노코드 파인튜닝: 얼마나 가까워졌는가?](/ko/prompt-bites/local-ai-trend-2027-no-code-fine-tuning)를 참고하세요.',
+            '비엔지니어도 오늘날 다룰 수 있는 작업을 포함한 전체 노코드 파인튜닝 워크플로 분석은 [노코드 파인튜닝: 얼마나 가까워졌는가?](/ko/prompt-bites/local-ai-trend-no-code-fine-tuning)를 참고하세요.',
           ],
         },
         reasoning: {
@@ -2517,7 +2517,7 @@ schema: {
             '**실시간 지연:** 전체 응답 시간은 답변이 길수록 늘어납니다. 150 tok/s에서 500 ms에는 프롬프트 처리 시간을 빼고도 최대 75토큰이 들어갑니다. 대역폭 기반 추정(실측 아님)으로 RTX 4090은 7B Q4 모델에서 약 135–180 tok/s를 낼 수 있습니다.',
             '**인프라 비용:** 온프레미스에는 모델 크기에 따라 수백에서 수천 달러 이상의 하드웨어와 전기, 냉각, 유지보수가 필요합니다. "로컬은 무료"라는 생각은 오해입니다. 비용은 옮겨 갈 뿐 사라지지 않습니다.',
             '**역량:** vLLM의 프로덕션 운영, 모델 업데이트 관리, 배치 처리량 조정에는 모든 팀이 갖추지는 못한 경험이 필요합니다.',
-            '**규제 불확실성:** GDPR, HIPAA, 중국 데이터보안법처럼 AI와 데이터에 관한 규정은 적용 범위가 다르고 해석과 집행도 다양합니다. 로컬 처리만으로는 어느 것도 충족되지 않습니다. 법률 자문이 아닙니다. 자세한 내용은 [데이터 주권과 컴플라이언스: 2027년 전망](/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance)를 참고하십시오.',
+            '**규제 불확실성:** GDPR, HIPAA, 중국 데이터보안법처럼 AI와 데이터에 관한 규정은 적용 범위가 다르고 해석과 집행도 다양합니다. 로컬 처리만으로는 어느 것도 충족되지 않습니다. 법률 자문이 아닙니다. 자세한 내용은 [데이터 주권과 컴플라이언스: 2027년 전망](/ko/prompt-bites/local-ai-trend-data-sovereignty-compliance)를 참고하십시오.',
           ],
         },
         commonMistakes: {
@@ -2548,11 +2548,11 @@ schema: {
             },
             {
               q: '로컬 LLM 파인튜닝은 언제 쉬워지나요?',
-              a: '이미 쉬워지기 시작했습니다. 노코드 웹 화면 Unsloth Studio가 2026년 3월 베타로 출시됐습니다. 이런 도구는 2027년까지 성숙할 것으로 예상하지만 데이터 준비와 평가는 여전히 주의가 필요합니다. 작업 흐름 분석은 [노코드 파인튜닝: 얼마나 가까워졌는가?](/ko/prompt-bites/local-ai-trend-2027-no-code-fine-tuning)를 참고하십시오.',
+              a: '이미 쉬워지기 시작했습니다. 노코드 웹 화면 Unsloth Studio가 2026년 3월 베타로 출시됐습니다. 이런 도구는 2027년까지 성숙할 것으로 예상하지만 데이터 준비와 평가는 여전히 주의가 필요합니다. 작업 흐름 분석은 [노코드 파인튜닝: 얼마나 가까워졌는가?](/ko/prompt-bites/local-ai-trend-no-code-fine-tuning)를 참고하십시오.',
             },
             {
               q: '2027년까지 몇 개의 기업이 로컬 LLM을 운영하게 되나요?',
-              a: '이 페이지에는 믿을 만한 숫자나 비율이 없습니다. 은행, 의료, 법률처럼 민감한 데이터를 가진 조직이 먼저 온프레미스 추론을 검토하고, 비용과 노력이 줄면 다른 조직도 뒤따를 것으로 예상합니다. 컴플라이언스 배경은 [데이터 주권과 컴플라이언스: 2027년 전망](/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance)를 참고하십시오.',
+              a: '이 페이지에는 믿을 만한 숫자나 비율이 없습니다. 은행, 의료, 법률처럼 민감한 데이터를 가진 조직이 먼저 온프레미스 추론을 검토하고, 비용과 노력이 줄면 다른 조직도 뒤따를 것으로 예상합니다. 컴플라이언스 배경은 [데이터 주권과 컴플라이언스: 2027년 전망](/ko/prompt-bites/local-ai-trend-data-sovereignty-compliance)를 참고하십시오.',
             },
             {
               q: '2026년 로컬과 클라우드 LLM 간의 품질 격차는 얼마인가요?',

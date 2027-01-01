@@ -41,14 +41,14 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'anythingllm-review',
   'anythingllm-vs-privategpt-vs-openwebui-rag',
   'local-rag-on-your-pdfs-step-by-step',
-  'best-embedding-models-local-rag-2026',
+  'best-embedding-models-local-rag',
   'chat-with-1000-pdfs-locally',
   'local-rag-for-private-business-data',
   'local-ai-app-with-built-in-rag',
 
   // Cat 3 — Coding
   'continue-dev-vs-cline-vs-aider-local',
-  'best-local-coding-models-2026',
+  'best-local-coding-models',
   'local-coding-llm-without-internet',
   'replace-github-copilot-with-local-llm',
   'local-llm-code-review-ci-cd',
@@ -100,8 +100,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'backyard-ai-review-local-roleplay',
 
   // Cat 6 — Mobile & Edge LLMs (6)
-  'best-local-llm-apps-iphone-2026',
-  'best-local-llm-apps-android-2026',
+  'best-local-llm-apps-iphone',
+  'best-local-llm-apps-android',
   'best-local-llm-apps-mac',
   'local-llm-app-alternatives',
   'loci-ai-review-offline-local-ai',
@@ -110,11 +110,11 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voice-assistant-local-mobile-offline',
 
   // Cat 7 — Productivity & Knowledge Tools (5)
-  'local-llm-with-obsidian-2026',
+  'local-llm-with-obsidian',
   'local-llm-with-logseq-and-joplin',
   // AI plugins for Obsidian and Logseq — evergreen feature comparison — 2026-09-05
   'obsidian-logseq-ai-plugins',
-  'local-llm-personal-knowledge-base-2026',
+  'local-llm-personal-knowledge-base',
   'local-llm-email-and-calendar-automation',
   'replace-grammarly-notion-ai-with-local',
 
@@ -126,42 +126,42 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'elevenlabs-vs-local-tts-piper-xtts',
   'voice-ai-writers-cloud-vs-local',
   'local-whisper-stt-comparison',
-  'local-vision-models-llava-ollama-2026',
+  'local-vision-models-llava-ollama',
   'local-tts-voice-cloning-piper-coqui-xtts',
-  'build-local-voice-assistant-2026',
+  'build-local-voice-assistant',
   'local-multimodal-pipeline-voice-vision-text',
 
   // Commercial Sprint 2026-05-26 — 6 new revenue pages
-  'qwen-local-deployment-complete-guide-2026',
+  'qwen-local-deployment-complete-guide',
   // China Sprint 2026-05-26
-  'deepseek-vs-qwen-local-comparison-2026',
-  'deepseek-vs-qwen-coding-local-2026',
-  'best-workstation-build-local-ai-2026',
-  'best-local-llm-ide-plugins-2026',
+  'deepseek-vs-qwen-local-comparison',
+  'deepseek-vs-qwen-coding-local',
+  'best-workstation-build-local-ai',
+  'best-local-llm-ide-plugins',
   'best-rag-tools-for-business-documents',
-  'wechat-bot-local-llm-personal-assistant-2026',
-  'local-ai-behind-firewall-offline-2026',
-  'wechat-local-llm-integration-2026',
+  'wechat-bot-local-llm-personal-assistant',
+  'local-ai-behind-firewall-offline',
+  'wechat-local-llm-integration',
 
   // Cat 10 — Hardware Buying Guides & Affiliate
-  'best-gpu-buying-guide-local-llm-2026',
+  'best-gpu-buying-guide-local-llm',
   'rtx-3090-local-llm-buy-or-rent',
-  'best-mac-for-local-ai-2026',
+  'best-mac-for-local-ai',
   'local-ai-workstation-build-guide',
-  'best-vpn-ai-privacy-local-llm-2026',
-  'best-nas-storage-local-ai-models-2026',
-  'best-ai-coding-tools-comparison-2026',
-  'best-monitors-ai-development-2026',
+  'best-vpn-ai-privacy-local-llm',
+  'best-nas-storage-local-ai-models',
+  'best-ai-coding-tools-comparison',
+  'best-monitors-ai-development',
   'best-laptop-for-local-llm',
-  'best-ai-courses-certifications-2026',
-  'best-affiliate-tools-ai-developers-2026',
-  'apple-mlx-vs-nvidia-cuda-local-llm-2026',
+  'best-ai-courses-certifications',
+  'best-affiliate-tools-ai-developers',
+  'apple-mlx-vs-nvidia-cuda-local-llm',
   'cursor-vs-windsurf-vs-copilot-cline',
   'pinecone-vs-weaviate-vs-qdrant-vs-chroma',
 
   // DeepSeek Series 2026-06-19
-  'deepseek-r1-vs-distills-explained-2026',
-  'deepseek-offline-china-self-hosted-2026',
+  'deepseek-r1-vs-distills-explained',
+  'deepseek-offline-china-self-hosted',
 
   // Category 11 — Image & Video Generation
   'local-ai-video-generation-vs-cloud',

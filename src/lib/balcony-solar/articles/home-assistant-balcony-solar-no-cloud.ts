@@ -124,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A no-cloud balcony solar stack starts with hardware selection, not software** — pick a panel/microinverter combination with confirmed local API support first, since no amount of Home Assistant configuration can add local access to a device that doesn\'t expose it. From there, layer in Home Assistant for monitoring and automation, and [optionally EVCC](/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives) if EV charging is part of your setup.',
         ],
         links: [
-          { url: '/balcony-solar/best-balcony-solar-kits-2026', title: 'Best Balcony Solar Kits', description: 'Buyer\'s guide including a dedicated local-control pick' },
+          { url: '/balcony-solar/best-balcony-solar-kits', title: 'Best Balcony Solar Kits', description: 'Buyer\'s guide including a dedicated local-control pick' },
           { url: '/balcony-solar/best-balcony-solar-microinverters', title: 'Best Balcony Solar Microinverters', description: 'Per-model cloud vs. local monitoring comparison' },
           { url: '/balcony-solar/best-balcony-solar-batteries', title: 'Best Balcony Solar Batteries', description: 'Storage options, including local-control picks' },
         ],
@@ -293,7 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein Cloud-freier Balkonkraftwerk-Stack beginnt bei der Hardware-Auswahl, nicht bei der Software** — wählen Sie zuerst eine Modul-/Mikrowechselrichter-Kombination mit bestätigtem lokalem API-Support, da keine Home-Assistant-Konfiguration der Welt lokalen Zugriff auf ein Gerät hinzufügen kann, das ihn nicht bereitstellt. Darauf aufbauend kommen Home Assistant für Monitoring und Automatisierung sowie [optional EVCC](/de/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives), wenn EV-Laden Teil Ihrer Anlage ist.',
         ],
         links: [
-          { url: '/de/balcony-solar/best-balcony-solar-kits-2026', title: 'Beste Balkonkraftwerk-Sets', description: 'Kaufratgeber mit einem eigenen Local-Control-Empfehlung' },
+          { url: '/de/balcony-solar/best-balcony-solar-kits', title: 'Beste Balkonkraftwerk-Sets', description: 'Kaufratgeber mit einem eigenen Local-Control-Empfehlung' },
           { url: '/de/balcony-solar/best-balcony-solar-microinverters', title: 'Beste Balkonkraftwerk-Mikrowechselrichter', description: 'Cloud- vs. lokale Monitoring-Vergleich je Modell' },
           { url: '/de/balcony-solar/best-balcony-solar-batteries', title: 'Beste Balkonkraftwerk-Batterien', description: 'Speicheroptionen, einschließlich Local-Control-Empfehlungen' },
         ],
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Una pila de solar de balcón sin nube empieza por la selección de hardware, no por el software** — elige una combinación de panel/microinversor con soporte de API local confirmado primero, ya que ninguna configuración de Home Assistant puede añadir acceso local a un dispositivo que no lo expone. A partir de ahí, añade Home Assistant para el monitoreo y la automatización, y [opcionalmente EVCC](/es/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives) si la carga de vehículos eléctricos forma parte de tu configuración.',
         ],
         links: [
-          { url: '/es/balcony-solar/best-balcony-solar-kits-2026', title: 'Los mejores kits de solar de balcón', description: 'Guía de compra que incluye una selección dedicada de control local' },
+          { url: '/es/balcony-solar/best-balcony-solar-kits', title: 'Los mejores kits de solar de balcón', description: 'Guía de compra que incluye una selección dedicada de control local' },
           { url: '/es/balcony-solar/best-balcony-solar-microinverters', title: 'Los mejores microinversores de solar de balcón', description: 'Comparación de monitoreo en la nube vs. local por modelo' },
           { url: '/es/balcony-solar/best-balcony-solar-batteries', title: 'Las mejores baterías de solar de balcón', description: 'Opciones de almacenamiento, incluyendo selecciones de control local' },
         ],
@@ -633,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Uma pilha de solar de varanda sem nuvem começa pela escolha do hardware, não do software** — escolha primeiro uma combinação de painel/microinversor com suporte a API local confirmado, já que nenhuma configuração do Home Assistant consegue adicionar acesso local a um dispositivo que não o expõe. A partir daí, adicione o Home Assistant para monitoramento e automação e, [opcionalmente, o EVCC](/pt/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives) se o carregamento de veículo elétrico fizer parte da sua configuração.',
         ],
         links: [
-          { url: '/pt/balcony-solar/best-balcony-solar-kits-2026', title: 'Melhores kits de solar de varanda', description: 'Guia de compra com uma recomendação dedicada de controle local' },
+          { url: '/pt/balcony-solar/best-balcony-solar-kits', title: 'Melhores kits de solar de varanda', description: 'Guia de compra com uma recomendação dedicada de controle local' },
           { url: '/pt/balcony-solar/best-balcony-solar-microinverters', title: 'Melhores microinversores de solar de varanda', description: 'Comparação de monitoramento em nuvem vs. local por modelo' },
           { url: '/pt/balcony-solar/best-balcony-solar-batteries', title: 'Melhores baterias de solar de varanda', description: 'Opções de armazenamento, incluindo recomendações de controle local' },
         ],
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تبدأ حزمة الطاقة الشمسية للشرفة بدون سحابة باختيار الأجهزة، وليس البرمجيات** — اختر أولاً مجموعة لوح/محول دقيق مع دعم local API مؤكد، لأنه لا يمكن لأي تكوين في Home Assistant إضافة وصول محلي إلى جهاز لا يوفره أصلاً. من هناك، أضف Home Assistant للمراقبة والأتمتة، [واختياريًا EVCC](/ar/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives) إذا كان شحن السيارة الكهربائية جزءًا من إعدادك.',
         ],
         links: [
-          { url: '/ar/balcony-solar/best-balcony-solar-kits-2026', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء يتضمن اختيارًا مخصصًا للتحكم المحلي' },
+          { url: '/ar/balcony-solar/best-balcony-solar-kits', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء يتضمن اختيارًا مخصصًا للتحكم المحلي' },
           { url: '/ar/balcony-solar/best-balcony-solar-microinverters', title: 'أفضل المحولات الدقيقة للطاقة الشمسية للشرفة', description: 'مقارنة المراقبة السحابية مقابل المحلية لكل طراز' },
           { url: '/ar/balcony-solar/best-balcony-solar-batteries', title: 'أفضل بطاريات الطاقة الشمسية للشرفة', description: 'خيارات التخزين، بما في ذلك اختيارات التحكم المحلي' },
         ],
@@ -969,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**クラウド不要のバルコニーソーラースタックは、ソフトウェアではなくハードウェア選定から始まる** — ローカルAPI対応が確認済みのパネル／マイクロインバーターの組み合わせを最初に選ぶこと。ローカルアクセスを公開していないデバイスに対しては、どれだけHome Assistantを設定してもローカルアクセスを追加することはできない。そこから監視・自動化のためにHome Assistantを重ね、EV充電が構成に含まれる場合は[オプションでEVCC](/ja/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives)を追加する。',
         ],
         links: [
-          { url: '/ja/balcony-solar/best-balcony-solar-kits-2026', title: 'おすすめのバルコニーソーラーキット', description: 'ローカル制御専用のおすすめを含む購入ガイド' },
+          { url: '/ja/balcony-solar/best-balcony-solar-kits', title: 'おすすめのバルコニーソーラーキット', description: 'ローカル制御専用のおすすめを含む購入ガイド' },
           { url: '/ja/balcony-solar/best-balcony-solar-microinverters', title: 'おすすめのバルコニーソーラー用マイクロインバーター', description: 'モデルごとのクラウド対ローカル監視の比較' },
           { url: '/ja/balcony-solar/best-balcony-solar-batteries', title: 'おすすめのバルコニーソーラー用バッテリー', description: 'ローカル制御対応の選択肢を含む蓄電オプション' },
         ],
@@ -1135,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**无云阳台光伏技术栈的起点是硬件选型，而不是软件**——先选一套已确认支持本地API的面板/微逆变器组合，因为再怎么配置Home Assistant，也无法给一个本身不开放本地访问的设备强行加上本地访问能力。在此基础上，再叠加Home Assistant用于监控和自动化，如果你的场景涉及电动车充电，[可以再选配EVCC](/zh/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives)。',
         ],
         links: [
-          { url: '/zh/balcony-solar/best-balcony-solar-kits-2026', title: '最佳阳台光伏套件推荐', description: '购买指南，包含专门的本地控制推荐款' },
+          { url: '/zh/balcony-solar/best-balcony-solar-kits', title: '最佳阳台光伏套件推荐', description: '购买指南，包含专门的本地控制推荐款' },
           { url: '/zh/balcony-solar/best-balcony-solar-microinverters', title: '最佳阳台光伏微逆变器推荐', description: '按型号对比云端与本地监控能力' },
           { url: '/zh/balcony-solar/best-balcony-solar-batteries', title: '最佳阳台光伏电池推荐', description: '储能方案选择，包含本地控制推荐款' },
         ],
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Une pile solaire de balcon sans cloud commence par le choix du matériel, pas du logiciel** — choisissez d\'abord une combinaison panneau/micro-onduleur avec un support d\'API locale confirmé, car aucune configuration de Home Assistant ne peut ajouter un accès local à un appareil qui ne l\'expose pas. À partir de là, ajoutez Home Assistant pour la surveillance et l\'automatisation, et [éventuellement EVCC](/fr/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives) si la charge de véhicule électrique fait partie de votre installation.',
         ],
         links: [
-          { url: '/fr/balcony-solar/best-balcony-solar-kits-2026', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat incluant une sélection dédiée au contrôle local' },
+          { url: '/fr/balcony-solar/best-balcony-solar-kits', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat incluant une sélection dédiée au contrôle local' },
           { url: '/fr/balcony-solar/best-balcony-solar-microinverters', title: 'Meilleurs micro-onduleurs pour solaire de balcon', description: 'Comparaison cloud vs. surveillance locale par modèle' },
           { url: '/fr/balcony-solar/best-balcony-solar-batteries', title: 'Meilleures batteries pour solaire de balcon', description: 'Options de stockage, y compris des sélections à contrôle local' },
         ],
@@ -1471,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**무클라우드 발코니 태양광 스택은 소프트웨어가 아니라 하드웨어 선택에서 시작한다** — 로컬 API 지원이 확인된 패널/마이크로인버터 조합을 먼저 선택해야 한다. 로컬 접근을 아예 제공하지 않는 기기에는 아무리 Home Assistant를 설정해도 로컬 접근을 추가할 수 없기 때문이다. 그런 다음 모니터링과 자동화를 위해 Home Assistant를 더하고, 전기차 충전이 구성에 포함된다면 [선택적으로 EVCC](/ko/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives)를 추가하면 된다.',
         ],
         links: [
-          { url: '/ko/balcony-solar/best-balcony-solar-kits-2026', title: '최고의 발코니 태양광 키트', description: '로컬 제어 전용 추천이 포함된 구매 가이드' },
+          { url: '/ko/balcony-solar/best-balcony-solar-kits', title: '최고의 발코니 태양광 키트', description: '로컬 제어 전용 추천이 포함된 구매 가이드' },
           { url: '/ko/balcony-solar/best-balcony-solar-microinverters', title: '최고의 발코니 태양광 마이크로인버터', description: '모델별 클라우드 대 로컬 모니터링 비교' },
           { url: '/ko/balcony-solar/best-balcony-solar-batteries', title: '최고의 발코니 태양광 배터리', description: '로컬 제어 지원 선택지를 포함한 저장 옵션' },
         ],

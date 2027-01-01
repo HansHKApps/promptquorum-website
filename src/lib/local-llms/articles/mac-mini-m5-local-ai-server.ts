@@ -30,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     nextStep: {
       text: 'Ready to set up Ollama on your Mac Mini M6 or M5 Pro? Here\'s the full installation guide.',
       label: 'Ollama on Mac — Setup Guide 2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       en: {
@@ -390,7 +390,7 @@ uptime`,
         items: [
           '[Apple Silicon for Local LLMs: Complete Guide](/local-llms/apple-silicon-local-llm-guide)',
           '[M5 Pro vs M5 Max for Local LLMs: Specs and Speed Estimates](/local-llms/m5-pro-max-llm-benchmarks)',
-          '[Ollama on Mac Setup Guide](/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[Ollama on Mac Setup Guide](/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[How Much Unified Memory for Local LLMs?](/local-llms/how-much-unified-memory-for-local-llm)',
           '[Best LLM Models for Apple Silicon](/local-llms/best-models-apple-silicon)',
           '[MLX vs Ollama vs llama.cpp Comparison](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -428,7 +428,7 @@ uptime`,
     nextStep: {
       text: 'Bereit, Ollama auf Ihrem Mac Mini M6 oder M5 Pro einzurichten? Hier ist der vollständige Installationsleitfaden.',
       label: 'Ollama auf Mac — Einrichtungsanleitung 2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       de: {
@@ -784,7 +784,7 @@ uptime`,
         items: [
           '[Apple Silicon für lokale LLMs: Vollständiger Leitfaden](/de/local-llms/apple-silicon-local-llm-guide)',
           '[M5 Pro vs. M5 Max für lokale LLMs: Spezifikationen und Geschwindigkeitsschätzungen](/de/local-llms/m5-pro-max-llm-benchmarks)',
-          '[Ollama auf Mac: Einrichtungsanleitung](/de/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[Ollama auf Mac: Einrichtungsanleitung](/de/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[Wie viel Unified Memory für lokale LLMs?](/de/local-llms/how-much-unified-memory-for-local-llm)',
           '[Beste LLM-Modelle für Apple Silicon](/de/local-llms/best-models-apple-silicon)',
           '[MLX vs Ollama vs llama.cpp Vergleich](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -822,7 +822,7 @@ uptime`,
     nextStep: {
       text: 'Prêt à installer Ollama sur votre Mac Mini M6 ou M5 Pro ? Voici le guide d\'installation complet.',
       label: 'Ollama sur Mac — Guide d\'installation 2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       fr: {
@@ -1176,7 +1176,7 @@ uptime`,
         items: [
           '[Apple Silicon pour les LLM locaux : guide complet](/fr/local-llms/apple-silicon-local-llm-guide)',
           '[M5 Pro vs M5 Max pour les LLM locaux : caractéristiques et vitesses estimées](/fr/local-llms/m5-pro-max-llm-benchmarks)',
-          '[Installer Ollama sur Mac : guide de configuration](/fr/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[Installer Ollama sur Mac : guide de configuration](/fr/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[Quelle quantité de mémoire unifiée pour les LLM locaux ?](/fr/local-llms/how-much-unified-memory-for-local-llm)',
           '[Meilleurs modèles LLM pour Apple Silicon](/fr/local-llms/best-models-apple-silicon)',
           '[Comparatif MLX vs Ollama vs llama.cpp](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -1214,7 +1214,7 @@ uptime`,
     nextStep: {
       text: 'Mac Mini M6またはM5 ProにOllamaをセットアップする準備はできましたか？完全インストールガイドをご紹介します。',
       label: 'Mac上のOllama — セットアップガイド2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       ja: {
@@ -1568,7 +1568,7 @@ uptime`,
         items: [
           '[Apple Siliconでのローカルモデル活用：完全ガイド](/ja/local-llms/apple-silicon-local-llm-guide)',
           '[ローカルLLM向けM5 Pro対M5 Max：仕様と推定速度](/ja/local-llms/m5-pro-max-llm-benchmarks)',
-          '[MacでのOllamaセットアップガイド](/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[MacでのOllamaセットアップガイド](/ja/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[ローカルLLMに必要なメモリ量は？](/ja/local-llms/how-much-unified-memory-for-local-llm)',
           '[Apple Siliconに最適なLLMモデル](/ja/local-llms/best-models-apple-silicon)',
           '[MLX vs Ollama vs llama.cpp 比較](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -1606,7 +1606,7 @@ uptime`,
     nextStep: {
       text: '准备好在Mac Mini M6或M5 Pro上设置Ollama了吗？这是完整的安装指南。',
       label: 'Mac上的Ollama — 设置指南2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       zh: {
@@ -1960,7 +1960,7 @@ uptime`,
         items: [
           '[Apple Silicon运行本地大模型：完整指南](/zh/local-llms/apple-silicon-local-llm-guide)',
           '[本地 LLM：M5 Pro 与 M5 Max 规格和速度估算](/zh/local-llms/m5-pro-max-llm-benchmarks)',
-          '[Mac上安装Ollama指南](/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[Mac上安装Ollama指南](/zh/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[本地大模型需要多少统一内存？](/zh/local-llms/how-much-unified-memory-for-local-llm)',
           '[Apple Silicon最佳大模型推荐](/zh/local-llms/best-models-apple-silicon)',
           '[MLX vs Ollama vs llama.cpp对比](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -1998,7 +1998,7 @@ uptime`,
     nextStep: {
       text: '¿Listo para configurar Ollama en tu Mac Mini M6 o M5 Pro? Aquí tienes la guía completa de instalación.',
       label: 'Ollama en Mac — Guía de configuración 2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       es: {
@@ -2354,7 +2354,7 @@ uptime`,
         items: [
           '[Apple Silicon para LLMs locales: guía completa](/es/local-llms/apple-silicon-local-llm-guide)',
           '[M5 Pro vs M5 Max para LLM locales: especificaciones y velocidades estimadas](/es/local-llms/m5-pro-max-llm-benchmarks)',
-          '[Guía de configuración de Ollama en Mac](/es/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[Guía de configuración de Ollama en Mac](/es/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[¿Cuánta memoria unificada necesitas para LLMs locales?](/es/local-llms/how-much-unified-memory-for-local-llm)',
           '[Mejores modelos LLM para Apple Silicon](/es/local-llms/best-models-apple-silicon)',
           '[Comparativa MLX vs Ollama vs llama.cpp](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -2405,7 +2405,7 @@ uptime`,
     nextStep: {
       text: 'هل أنت مستعد لإعداد Ollama على Mac Mini M6 أو M5 Pro لديك؟ إليك دليل التثبيت الكامل.',
       label: 'Ollama على Mac — دليل الإعداد 2026 ←',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       ar: {
@@ -2761,7 +2761,7 @@ uptime`,
         items: [
           '[Apple Silicon لنماذج LLM المحلية: دليل شامل](/ar/local-llms/apple-silicon-local-llm-guide)',
           '[M5 Pro مقابل M5 Max لنماذج LLM المحلية: المواصفات والسرعات التقديرية](/ar/local-llms/m5-pro-max-llm-benchmarks)',
-          '[دليل إعداد Ollama على Mac](/ar/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[دليل إعداد Ollama على Mac](/ar/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[كم من الذاكرة الموحدة تحتاج لنماذج LLM المحلية؟](/ar/local-llms/how-much-unified-memory-for-local-llm)',
           '[أفضل نماذج LLM لـ Apple Silicon](/ar/local-llms/best-models-apple-silicon)',
           '[مقارنة MLX مقابل Ollama مقابل llama.cpp](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',
@@ -2812,7 +2812,7 @@ uptime`,
     nextStep: {
       text: 'Pronto para configurar o Ollama no seu Mac Mini M6 ou M5 Pro? Aqui está o guia completo de instalação.',
       label: 'Ollama no Mac — Guia de configuração 2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       pt: {
@@ -3038,7 +3038,7 @@ uptime`,
     nextStep: {
       text: 'Mac Mini M6 또는 M5 Pro에 Ollama를 설정할 준비가 되셨습니까? 전체 설치 가이드를 확인하세요.',
       label: 'Mac용 Ollama — 설정 가이드 2026 →',
-      href: '/local-llms/ollama-on-mac-apple-silicon-setup-2026',
+      href: '/local-llms/ollama-on-mac-apple-silicon-setup',
     },
     quickAnswerTop: {
       ko: {
@@ -3394,7 +3394,7 @@ uptime`,
         items: [
           '[Apple Silicon 로컬 LLM 완전 가이드](/ko/local-llms/apple-silicon-local-llm-guide)',
           '[로컬 LLM용 M5 Pro vs M5 Max: 사양과 속도 추정치](/ko/local-llms/m5-pro-max-llm-benchmarks)',
-          '[Mac용 Ollama 설정 가이드](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
+          '[Mac용 Ollama 설정 가이드](/ko/local-llms/ollama-on-mac-apple-silicon-setup)',
           '[로컬 LLM에 필요한 통합 메모리 용량](/ko/local-llms/how-much-unified-memory-for-local-llm)',
           '[Apple Silicon 최적 LLM 모델](/ko/local-llms/best-models-apple-silicon)',
           '[MLX vs Ollama vs llama.cpp 비교](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)',

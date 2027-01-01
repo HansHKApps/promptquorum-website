@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Need an inexpensive RAG server?** See the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm).',
           '**Need GPU acceleration for larger models or more concurrent users?** See the [GPU buying guide for local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Need a complete workstation build?** See the [local AI workstation build guide](/power-local-llm/local-ai-workstation-build-guide).',
-          '**Prefer a quiet Mac-based server?** See the [best Mac for local AI](/power-local-llm/best-mac-for-local-ai-2026).',
+          '**Prefer a quiet Mac-based server?** See the [best Mac for local AI](/power-local-llm/best-mac-for-local-ai).',
         ],
         affiliateLinks: [
           { label: 'See best mini PCs for local AI →', url: '/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Brauchen Sie einen kostengünstigen RAG-Server?** Siehe die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm).',
           '**Brauchen Sie GPU-Beschleunigung für größere Modelle oder mehr gleichzeitige Nutzer?** Siehe den [GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Brauchen Sie einen kompletten Workstation-Build?** Siehe den [Leitfaden für den Bau einer lokalen KI-Workstation](/de/power-local-llm/local-ai-workstation-build-guide).',
-          '**Bevorzugen Sie einen leisen Mac-basierten Server?** Siehe den [besten Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai-2026).',
+          '**Bevorzugen Sie einen leisen Mac-basierten Server?** Siehe den [besten Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai).',
         ],
         affiliateLinks: [
           { label: 'Beste Mini-PCs für lokale KI ansehen →', url: '/de/local-llms/best-mini-pcs-local-llm', productName: 'Mini-PC', productCategory: 'Hardware' },
@@ -1643,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Besoin d\'un serveur RAG abordable ?** Voir les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm).',
           '**Besoin d\'accélération GPU pour de plus grands modèles ou plus d\'utilisateurs simultanés ?** Voir le [guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Besoin d\'une station de travail complète ?** Voir le [guide de construction d\'une station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide).',
-          '**Vous préférez un serveur Mac silencieux ?** Voir le [meilleur Mac pour l\'IA locale](/fr/power-local-llm/best-mac-for-local-ai-2026).',
+          '**Vous préférez un serveur Mac silencieux ?** Voir le [meilleur Mac pour l\'IA locale](/fr/power-local-llm/best-mac-for-local-ai).',
         ],
         affiliateLinks: [
           { label: 'Voir les meilleurs mini PC pour l\'IA locale →', url: '/fr/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -2283,7 +2283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**手頃な価格のRAGサーバーが必要ですか？** [ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)をご覧ください。',
           '**より大きなモデルや同時接続ユーザーが多い場合のGPUアクセラレーションが必要ですか？** [ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)をご覧ください。',
           '**完全なワークステーション構築が必要ですか？** [ローカルAIワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください。',
-          '**静音なMacベースのサーバーをお探しですか？** [ローカルAI向けベストMac](/ja/power-local-llm/best-mac-for-local-ai-2026)をご覧ください。',
+          '**静音なMacベースのサーバーをお探しですか？** [ローカルAI向けベストMac](/ja/power-local-llm/best-mac-for-local-ai)をご覧ください。',
         ],
         affiliateLinks: [
           { label: 'ローカルAI向けベストミニPCを見る →', url: '/ja/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -2912,7 +2912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**想要一台经济实惠的RAG服务器？** 参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。',
           '**需要为更大模型或更多并发用户提供GPU加速？** 参见[本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)。',
           '**需要完整的工作站构建方案？** 参见[本地AI工作站构建指南](/zh/power-local-llm/local-ai-workstation-build-guide)。',
-          '**偏好安静的Mac服务器？** 参见[本地AI最佳Mac选择](/zh/power-local-llm/best-mac-for-local-ai-2026)。',
+          '**偏好安静的Mac服务器？** 参见[本地AI最佳Mac选择](/zh/power-local-llm/best-mac-for-local-ai)。',
         ],
         affiliateLinks: [
           { label: '查看本地AI最佳迷你主机 →', url: '/zh/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -3556,7 +3556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**¿Necesitas un servidor RAG económico?** Consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm).',
           '**¿Necesitas aceleración por GPU para modelos más grandes o más usuarios simultáneos?** Consulta la [guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**¿Necesitas una estación de trabajo completa?** Consulta la [guía de construcción de estaciones de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide).',
-          '**¿Prefieres un servidor silencioso basado en Mac?** Consulta el [mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai-2026).',
+          '**¿Prefieres un servidor silencioso basado en Mac?** Consulta el [mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai).',
         ],
         affiliateLinks: [
           { label: 'Ver los mejores mini PC para IA local →', url: '/es/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -4196,7 +4196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Precisa de um servidor RAG de baixo custo?** Veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm).',
           '**Precisa de aceleração por GPU para modelos maiores ou mais usuários simultâneos?** Veja o [guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**Precisa de uma estação de trabalho completa?** Veja o [guia de montagem de estação de trabalho de IA local](/pt/power-local-llm/local-ai-workstation-build-guide).',
-          '**Prefere um servidor Mac silencioso?** Veja o [melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai-2026).',
+          '**Prefere um servidor Mac silencioso?** Veja o [melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai).',
         ],
         affiliateLinks: [
           { label: 'Veja os melhores mini PCs para IA local →', url: '/pt/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -4840,7 +4840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تحتاج خادم RAG غير مكلف؟** انظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm).',
           '**تحتاج تسريع GPU لنماذج أكبر أو مزيد من المستخدمين المتزامنين؟** انظر [دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm).',
           '**تحتاج بناء محطة عمل كاملة؟** انظر [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/local-ai-workstation-build-guide).',
-          '**تفضّل خادم Mac هادئاً؟** انظر [أفضل جهاز Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai-2026).',
+          '**تفضّل خادم Mac هادئاً؟** انظر [أفضل جهاز Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai).',
         ],
         affiliateLinks: [
           { label: 'شاهد أفضل أجهزة الكمبيوتر المصغرة للذكاء الاصطناعي المحلي ←', url: '/ar/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },
@@ -5480,7 +5480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**저렴한 RAG 서버가 필요하십니까?** [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
           '**더 큰 모델이나 더 많은 동시 사용자를 위한 GPU 가속이 필요하십니까?** [로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm)를 참고하십시오.',
           '**완전한 워크스테이션 구성이 필요하십니까?** [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하십시오.',
-          '**조용한 Mac 기반 서버를 선호하십니까?** [로컬 AI용 최고의 Mac](/ko/power-local-llm/best-mac-for-local-ai-2026)을 참고하십시오.',
+          '**조용한 Mac 기반 서버를 선호하십니까?** [로컬 AI용 최고의 Mac](/ko/power-local-llm/best-mac-for-local-ai)을 참고하십시오.',
         ],
         affiliateLinks: [
           { label: '로컬 AI용 최고의 미니 PC 보기 →', url: '/ko/local-llms/best-mini-pcs-local-llm', productName: 'Mini PC', productCategory: 'Hardware' },

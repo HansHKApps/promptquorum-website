@@ -91,7 +91,10 @@ for (const k of all) if (redirected.has(k)) fail(`${k}: this address is redirect
 const file = (k) => {
   const [, c, slug] = k.split('/')
   const name = maps[c]?.[slug] ?? slug
-  return path.join(ROOT, 'src/lib', c, 'articles', name + '.ts')
+  const dir = path.join(ROOT, 'src/lib', c, 'articles')
+  // Article files keep their old year name after a URL rename.
+  const withYear = [name, `${name}-2026`, `${name}-2027`, name.replace('-trend-', '-trend-2027-')].find((n) => fs.existsSync(path.join(dir, n + '.ts')))
+  return path.join(dir, (withYear ?? name) + '.ts')
 }
 for (const k of all) {
   const f = file(k)

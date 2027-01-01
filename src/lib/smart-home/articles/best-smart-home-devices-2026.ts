@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'privacy smart home devices',
     ],
     leadAnswerBlock:
-      '**Pick your architecture first, then buy by category: Home Assistant Green ($199/€179) as hub, a Zigbee/Thread coordinator like the [Home Assistant Connect ZBT-2](/smart-home/best-zigbee-thread-dongles-2027), and local cameras with [Frigate](/smart-home/local-ai-security-camera).** Specs and prices checked on August 25, 2026; not hands-on lab tests. Local-first or hybrid suits serious builds. → [Green price](https://www.home-assistant.io/green/)',
+      '**Pick your architecture first, then buy by category: Home Assistant Green ($199/€179) as hub, a Zigbee/Thread coordinator like the [Home Assistant Connect ZBT-2](/smart-home/best-zigbee-thread-dongles), and local cameras with [Frigate](/smart-home/local-ai-security-camera).** Specs and prices checked on August 25, 2026; not hands-on lab tests. Local-first or hybrid suits serious builds. → [Green price](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       en: {
         question: 'What are the best smart home devices to buy in 2026?',
@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Choose your architecture first: local-first (Home Assistant + Zigbee/Z-Wave/Matter), cloud-first (Alexa/Google/vendor hubs), or hybrid',
           'Hub: Home Assistant Green ($199/€179) for the easiest local setup; a mini PC if you also want local AI',
-          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/smart-home/best-zigbee-thread-dongles-2027) ($49/€45) or SONOFF ZBDongle-E (~$20–27, budget)',
+          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/smart-home/best-zigbee-thread-dongles) ($49/€45) or SONOFF ZBDongle-E (~$20–27, budget)',
           'Cameras: local RTSP cameras + [Frigate](/smart-home/local-ai-security-camera) avoid subscriptions and can keep footage at home for core functions',
           'Locks: prioritize local reliability (Z-Wave/Matter) over AI features — never let an LLM be the sole authority on your door lock',
           'A slightly more expensive local device is often cheaper than a cloud one over 3–5 years once subscriptions are counted',
@@ -208,8 +208,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 Best value: SONOFF ZBDongle-E (~$20–27).** Inexpensive, Home Assistant compatible, works with both Zigbee2MQTT and ZHA, and has a large supported-device ecosystem. Zigbee-only.',
           '**🥈 Best for Home Assistant-native Thread/Matter: Home Assistant Connect ZBT-2 ($49/€45).** Official first-party hardware with tighter Home Assistant integration and Thread/Matter capability — runs Zigbee or Thread, not simultaneously.',
-          '**Which should you buy?** The ZBDongle-E is the cheapest Zigbee-first option. The ZBT-2 is the better choice if you\'re building specifically around Home Assistant and want Thread/Matter capability from day one. Need both protocols running at once on a single dongle? Neither of these does that — see the full [Zigbee & Thread dongle comparison](/smart-home/best-zigbee-thread-dongles-2027) for the SONOFF Dongle Plus MG24, which does.',
-          'Full comparison, including Ethernet/PoE coordinators for large or multi-floor homes: [Best Zigbee & Thread USB Dongles for Home Assistant](/smart-home/best-zigbee-thread-dongles-2027).',
+          '**Which should you buy?** The ZBDongle-E is the cheapest Zigbee-first option. The ZBT-2 is the better choice if you\'re building specifically around Home Assistant and want Thread/Matter capability from day one. Need both protocols running at once on a single dongle? Neither of these does that — see the full [Zigbee & Thread dongle comparison](/smart-home/best-zigbee-thread-dongles) for the SONOFF Dongle Plus MG24, which does.',
+          'Full comparison, including Ethernet/PoE coordinators for large or multi-floor homes: [Best Zigbee & Thread USB Dongles for Home Assistant](/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'Check ZBDongle-E price →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '~$20–27' },
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beelink EQ14 Review](/smart-home/beelink-eq14-local-ai-review) — best budget mini PC hub pick',
           '[GMKtec G3 Plus Review](/smart-home/gmktec-g3-plus-local-ai-review) — RAM-headroom alternative',
           '[Minisforum UM890 Pro Review](/smart-home/minisforum-um890-pro-local-ai-review) — the local-AI step-up pick',
-          '[Best Zigbee & Thread Dongles 2027](/smart-home/best-zigbee-thread-dongles-2027) — full coordinator comparison',
+          '[Best Zigbee & Thread Dongles 2027](/smart-home/best-zigbee-thread-dongles) — full coordinator comparison',
           '[Local AI Security Cameras with Frigate](/smart-home/local-ai-security-camera) — private camera detection',
           '[Smart Home Protocols Explained](/smart-home/smart-home-protocols-explained) — which protocols are local',
           '[What Is Balcony Solar?](/balcony-solar/what-is-balcony-solar) — expand your local smart home toward energy monitoring',
@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'أجهزة المنزل الذكي للخصوصية',
     ],
     leadAnswerBlock:
-      '**اختر بنيتك المعمارية أولًا، ثم اشترِ حسب الفئة: Home Assistant Green ($199) كمركز، ومنسّق Zigbee/Thread مثل [Home Assistant Connect ZBT-2](/ar/smart-home/best-zigbee-thread-dongles-2027)، وكاميرات محلية مع [Frigate](/ar/smart-home/local-ai-security-camera).** المواصفات والأسعار تم التحقق منها في 25 أغسطس 2026، وليست اختبارًا مخبريًا عمليًا. النهج المحلي أولًا أو الهجين يناسب البناء الجاد. ← [سعر Green](https://www.home-assistant.io/green/)',
+      '**اختر بنيتك المعمارية أولًا، ثم اشترِ حسب الفئة: Home Assistant Green ($199) كمركز، ومنسّق Zigbee/Thread مثل [Home Assistant Connect ZBT-2](/ar/smart-home/best-zigbee-thread-dongles)، وكاميرات محلية مع [Frigate](/ar/smart-home/local-ai-security-camera).** المواصفات والأسعار تم التحقق منها في 25 أغسطس 2026، وليست اختبارًا مخبريًا عمليًا. النهج المحلي أولًا أو الهجين يناسب البناء الجاد. ← [سعر Green](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل أجهزة المنزل الذكي للشراء في 2026؟',
@@ -643,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'اختر بنيتك المعمارية أولًا: محلي أولًا (Home Assistant + Zigbee/Z-Wave/Matter)، أو سحابي أولًا (Alexa/Google/مراكز الشركات المصنّعة)، أو هجين',
           'المركز: Home Assistant Green ($199) لأسهل إعداد محلي؛ أو جهاز mini PC إذا أردت أيضًا ذكاءً اصطناعيًا محليًا',
-          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/ar/smart-home/best-zigbee-thread-dongles-2027) ($49) أو SONOFF ZBDongle-E (~$20–27، اقتصادي)',
+          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/ar/smart-home/best-zigbee-thread-dongles) ($49) أو SONOFF ZBDongle-E (~$20–27، اقتصادي)',
           'الكاميرات: كاميرات RTSP محلية + [Frigate](/ar/smart-home/local-ai-security-camera) تتجنب الاشتراكات ويمكنها إبقاء اللقطات في المنزل في الوظائف الأساسية',
           'الأقفال: أعطِ الأولوية للموثوقية المحلية (Z-Wave/Matter) على ميزات الذكاء الاصطناعي — لا تجعل نموذج LLM أبدًا السلطة الوحيدة على قفل بابك',
           'الجهاز المحلي الأغلى قليلًا غالبًا أرخص من الجهاز السحابي على مدى 3–5 سنوات عند احتساب الاشتراكات',
@@ -734,8 +734,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 الأفضل من حيث القيمة: SONOFF ZBDongle-E (~$20–27).** غير مكلف، متوافق مع Home Assistant، يعمل مع كل من Zigbee2MQTT وZHA، وله منظومة واسعة من الأجهزة المدعومة. Zigbee فقط.',
           '**🥈 الأفضل لـ Thread/Matter المدمج مع Home Assistant: Home Assistant Connect ZBT-2 ($49).** جهاز رسمي من الشركة نفسها بتكامل أوثق مع Home Assistant وقدرة Thread/Matter — يعمل بـ Zigbee أو Thread، وليس بكليهما في وقت واحد.',
-          '**أيهما تشتري؟** SONOFF ZBDongle-E هو الخيار الأرخص القائم على Zigbee أولًا. أما ZBT-2 فهو الخيار الأفضل إذا كنت تبني نظامك خصيصًا حول Home Assistant وتريد قدرة Thread/Matter منذ اليوم الأول. هل تحتاج تشغيل البروتوكولين معًا على دونجل واحد؟ لا يفعل أي منهما ذلك — راجع [مقارنة دونجلات Zigbee وThread الكاملة](/ar/smart-home/best-zigbee-thread-dongles-2027) لمعرفة SONOFF Dongle Plus MG24، الذي يفعل ذلك.',
-          'مقارنة كاملة، تشمل منسّقات Ethernet/PoE للمنازل الكبيرة أو متعددة الطوابق: [أفضل دونجلات USB لـ Zigbee وThread لـ Home Assistant](/ar/smart-home/best-zigbee-thread-dongles-2027).',
+          '**أيهما تشتري؟** SONOFF ZBDongle-E هو الخيار الأرخص القائم على Zigbee أولًا. أما ZBT-2 فهو الخيار الأفضل إذا كنت تبني نظامك خصيصًا حول Home Assistant وتريد قدرة Thread/Matter منذ اليوم الأول. هل تحتاج تشغيل البروتوكولين معًا على دونجل واحد؟ لا يفعل أي منهما ذلك — راجع [مقارنة دونجلات Zigbee وThread الكاملة](/ar/smart-home/best-zigbee-thread-dongles) لمعرفة SONOFF Dongle Plus MG24، الذي يفعل ذلك.',
+          'مقارنة كاملة، تشمل منسّقات Ethernet/PoE للمنازل الكبيرة أو متعددة الطوابق: [أفضل دونجلات USB لـ Zigbee وThread لـ Home Assistant](/ar/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'تحقق من سعر ZBDongle-E ←', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '~$20–27' },
@@ -955,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review) — أفضل اختيار اقتصادي لجهاز mini PC كمركز',
           '[مراجعة GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — بديل بمساحة ذاكرة أكبر',
           '[مراجعة Minisforum UM890 Pro](/ar/smart-home/minisforum-um890-pro-local-ai-review) — اختيار الترقية للذكاء الاصطناعي المحلي',
-          '[أفضل دونجلات Zigbee وThread 2027](/ar/smart-home/best-zigbee-thread-dongles-2027) — مقارنة منسّقات كاملة',
+          '[أفضل دونجلات Zigbee وThread 2027](/ar/smart-home/best-zigbee-thread-dongles) — مقارنة منسّقات كاملة',
           '[كاميرات الأمان بالذكاء الاصطناعي المحلي مع Frigate](/ar/smart-home/local-ai-security-camera) — كشف كاميرا خاص',
           '[بروتوكولات المنزل الذكي شرح](/ar/smart-home/smart-home-protocols-explained) — أي البروتوكولات محلية',
           '[ما هي الطاقة الشمسية للشرفة؟](/ar/balcony-solar/what-is-balcony-solar) — وسّع منزلك الذكي المحلي نحو مراقبة الطاقة',
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'datenschutz smart home geräte',
     ],
     leadAnswerBlock:
-      '**Wählen Sie zuerst die Architektur, dann kategorienweise: Home Assistant Green (179 €) als Hub, ein Zigbee/Thread-Koordinator wie der [Home Assistant Connect ZBT-2](/de/smart-home/best-zigbee-thread-dongles-2027) und lokale Kameras mit [Frigate](/de/smart-home/local-ai-security-camera).** Spezifikationen und Preise geprüft am 25. August 2026, kein praktischer Labortest. Local-first oder hybrid eignet sich für ernsthafte Aufbauten. → [Green-Preis](https://www.home-assistant.io/green/)',
+      '**Wählen Sie zuerst die Architektur, dann kategorienweise: Home Assistant Green (179 €) als Hub, ein Zigbee/Thread-Koordinator wie der [Home Assistant Connect ZBT-2](/de/smart-home/best-zigbee-thread-dongles) und lokale Kameras mit [Frigate](/de/smart-home/local-ai-security-camera).** Spezifikationen und Preise geprüft am 25. August 2026, kein praktischer Labortest. Local-first oder hybrid eignet sich für ernsthafte Aufbauten. → [Green-Preis](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       de: {
         question: 'Welche Smart-Home-Geräte sollte man 2026 kaufen?',
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Erst die Architektur wählen: local-first (Home Assistant, Zigbee/Z-Wave/Matter), cloud-first (Alexa/Google) oder hybrid',
           'Hub: Home Assistant Green (179 €) für die einfachste lokale Einrichtung; ein Mini-PC, wenn Sie auch lokale KI wollen',
-          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/de/smart-home/best-zigbee-thread-dongles-2027) (45 €) oder SONOFF ZBDongle-E (ca. 20–25 €, Budget)',
+          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/de/smart-home/best-zigbee-thread-dongles) (45 €) oder SONOFF ZBDongle-E (ca. 20–25 €, Budget)',
           'Kameras: lokale RTSP-Kameras + [Frigate](/de/smart-home/local-ai-security-camera) vermeiden Abonnements und können Aufnahmen für die Kernfunktionen zu Hause halten',
           'Schlösser: lokale Zuverlässigkeit (Z-Wave/Matter) hat Vorrang vor KI-Funktionen — lassen Sie nie ein LLM allein über Ihre Tür entscheiden',
           'Ein etwas teureres lokales Gerät ist über 3–5 Jahre oft günstiger als ein Cloud-Gerät, sobald Sie Abonnements mitrechnen',
@@ -1255,8 +1255,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 Beste Preis-Leistung: SONOFF ZBDongle-E (ca. 20–25 €).** Günstig, Home-Assistant-kompatibel, funktioniert sowohl mit Zigbee2MQTT als auch ZHA und hat ein großes unterstütztes Geräte-Ökosystem. Nur Zigbee.',
           '**🥈 Am besten für Home-Assistant-natives Thread/Matter: Home Assistant Connect ZBT-2 (45 €).** Offizielle Erstanbieter-Hardware mit engerer Home-Assistant-Integration und Thread/Matter-Fähigkeit — läuft mit Zigbee oder Thread, nicht gleichzeitig.',
-          '**Was sollten Sie kaufen?** Der ZBDongle-E ist die günstigste Zigbee-first-Option. Der ZBT-2 ist die bessere Wahl, wenn Sie speziell auf Home Assistant aufbauen und von Anfang an Thread/Matter-Fähigkeit wollen. Brauchen Sie beide Protokolle gleichzeitig auf einem Dongle? Keiner der beiden kann das — siehe den vollständigen [Zigbee- und Thread-Dongle-Vergleich](/de/smart-home/best-zigbee-thread-dongles-2027) für den SONOFF Dongle Plus MG24, der das kann.',
-          'Vollständiger Vergleich, inklusive Ethernet/PoE-Koordinatoren für große Häuser oder mehrere Stockwerke: [Beste Zigbee- und Thread-USB-Dongles für Home Assistant](/de/smart-home/best-zigbee-thread-dongles-2027).',
+          '**Was sollten Sie kaufen?** Der ZBDongle-E ist die günstigste Zigbee-first-Option. Der ZBT-2 ist die bessere Wahl, wenn Sie speziell auf Home Assistant aufbauen und von Anfang an Thread/Matter-Fähigkeit wollen. Brauchen Sie beide Protokolle gleichzeitig auf einem Dongle? Keiner der beiden kann das — siehe den vollständigen [Zigbee- und Thread-Dongle-Vergleich](/de/smart-home/best-zigbee-thread-dongles) für den SONOFF Dongle Plus MG24, der das kann.',
+          'Vollständiger Vergleich, inklusive Ethernet/PoE-Koordinatoren für große Häuser oder mehrere Stockwerke: [Beste Zigbee- und Thread-USB-Dongles für Home Assistant](/de/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'ZBDongle-E-Preis prüfen →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: 'ca. 20–25 €' },
@@ -1478,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beelink-EQ14-Test](/de/smart-home/beelink-eq14-local-ai-review) – beste günstige Mini-PC-Hub-Wahl',
           '[GMKtec-G3-Plus-Test](/de/smart-home/gmktec-g3-plus-local-ai-review) – Alternative mit mehr RAM-Spielraum',
           '[Minisforum-UM890-Pro-Test](/de/smart-home/minisforum-um890-pro-local-ai-review) – die lokale-KI-Upgrade-Wahl',
-          '[Beste Zigbee- und Thread-Dongles 2027](/de/smart-home/best-zigbee-thread-dongles-2027) – vollständiger Koordinator-Vergleich',
+          '[Beste Zigbee- und Thread-Dongles 2027](/de/smart-home/best-zigbee-thread-dongles) – vollständiger Koordinator-Vergleich',
           '[Lokale KI-Sicherheitskameras mit Frigate](/de/smart-home/local-ai-security-camera) – private Kamera-Erkennung',
           '[Smart-Home-Protokolle erklärt](/de/smart-home/smart-home-protocols-explained) – welche Protokolle lokal sind',
           '[Was ist ein Balkonkraftwerk?](/de/balcony-solar/what-is-balcony-solar) — Ihr lokales Smart Home um Energie-Monitoring erweitern',
@@ -1623,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'smart home local-first',
     ],
     leadAnswerBlock:
-      '**Elige la arquitectura y compra por categoría: Home Assistant Green (€179) como hub, un coordinador Zigbee/Thread como el [Home Assistant Connect ZBT-2](/es/smart-home/best-zigbee-thread-dongles-2027) y cámaras locales con [Frigate](/es/smart-home/local-ai-security-camera).** Datos y precios comprobados el 25 de agosto de 2026, sin prueba práctica de laboratorio. Local-first o híbrido para montajes serios. → [Precio](https://www.home-assistant.io/green/)',
+      '**Elige la arquitectura y compra por categoría: Home Assistant Green (€179) como hub, un coordinador Zigbee/Thread como el [Home Assistant Connect ZBT-2](/es/smart-home/best-zigbee-thread-dongles) y cámaras locales con [Frigate](/es/smart-home/local-ai-security-camera).** Datos y precios comprobados el 25 de agosto de 2026, sin prueba práctica de laboratorio. Local-first o híbrido para montajes serios. → [Precio](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       es: {
         question: '¿Cuáles son los mejores dispositivos smart home para comprar en 2026?',
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Elige primero tu arquitectura: local-first (Home Assistant + Zigbee/Z-Wave/Matter), cloud-first (Alexa/Google/hubs de marca) o híbrida',
           'Hub: Home Assistant Green (€179) para la instalación local más sencilla; una mini PC si también quieres IA local',
-          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/es/smart-home/best-zigbee-thread-dongles-2027) ($49/€45) o SONOFF ZBDongle-E (~$20–27, económico)',
+          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/es/smart-home/best-zigbee-thread-dongles) ($49/€45) o SONOFF ZBDongle-E (~$20–27, económico)',
           'Cámaras: cámaras RTSP locales + [Frigate](/es/smart-home/local-ai-security-camera) evitan suscripciones y pueden mantener las grabaciones en casa en las funciones básicas',
           'Cerraduras: prioriza la fiabilidad local (Z-Wave/Matter) por encima de funciones con IA — nunca dejes que un LLM sea la única autoridad sobre tu cerradura',
           'Un dispositivo local ligeramente más caro suele salir más barato a 3–5 años una vez que cuentas las suscripciones',
@@ -1793,8 +1793,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 Mejor relación calidad-precio: SONOFF ZBDongle-E (~$20–27).** Económico, compatible con Home Assistant, funciona tanto con Zigbee2MQTT como con ZHA, y tiene un ecosistema amplio de dispositivos soportados. Solo Zigbee.',
           '**🥈 Mejor para Thread/Matter nativo de Home Assistant: Home Assistant Connect ZBT-2 ($49/€45).** Hardware oficial de primera parte con integración más estrecha con Home Assistant y capacidad Thread/Matter — funciona con Zigbee o Thread, no simultáneamente.',
-          '**¿Cuál deberías comprar?** El ZBDongle-E es la opción Zigbee más barata. El ZBT-2 es la mejor opción si estás construyendo específicamente alrededor de Home Assistant y quieres capacidad Thread/Matter desde el primer día. ¿Necesitas ambos protocolos funcionando a la vez en un solo dongle? Ninguno de estos dos lo hace — ve la comparación completa de [dongles Zigbee y Thread](/es/smart-home/best-zigbee-thread-dongles-2027) para el SONOFF Dongle Plus MG24, que sí lo hace.',
-          'Comparación completa, incluidos coordinadores Ethernet/PoE para casas grandes o de varias plantas: [Mejores dongles USB Zigbee y Thread para Home Assistant](/es/smart-home/best-zigbee-thread-dongles-2027).',
+          '**¿Cuál deberías comprar?** El ZBDongle-E es la opción Zigbee más barata. El ZBT-2 es la mejor opción si estás construyendo específicamente alrededor de Home Assistant y quieres capacidad Thread/Matter desde el primer día. ¿Necesitas ambos protocolos funcionando a la vez en un solo dongle? Ninguno de estos dos lo hace — ve la comparación completa de [dongles Zigbee y Thread](/es/smart-home/best-zigbee-thread-dongles) para el SONOFF Dongle Plus MG24, que sí lo hace.',
+          'Comparación completa, incluidos coordinadores Ethernet/PoE para casas grandes o de varias plantas: [Mejores dongles USB Zigbee y Thread para Home Assistant](/es/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'Consulta el precio del ZBDongle-E →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '~$20–27' },
@@ -2014,7 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análisis del Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review) — la mejor mini PC económica como hub',
           '[Análisis del GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — alternativa con más margen de RAM',
           '[Análisis del Minisforum UM890 Pro](/es/smart-home/minisforum-um890-pro-local-ai-review) — el paso adelante para IA local',
-          '[Mejores dongles Zigbee y Thread 2027](/es/smart-home/best-zigbee-thread-dongles-2027) — comparación completa de coordinadores',
+          '[Mejores dongles Zigbee y Thread 2027](/es/smart-home/best-zigbee-thread-dongles) — comparación completa de coordinadores',
           '[Cámaras de seguridad con IA local con Frigate](/es/smart-home/local-ai-security-camera) — detección de cámara privada',
           '[Protocolos de smart home explicados](/es/smart-home/smart-home-protocols-explained) — qué protocolos son locales',
           '[¿Qué es la energía solar de balcón?](/es/balcony-solar/what-is-balcony-solar) — amplía tu smart home local hacia la monitorización energética',
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '프라이버시 스마트 홈 기기',
     ],
     leadAnswerBlock:
-      '**먼저 아키텍처를 선택한 다음 카테고리별로 구매하십시오: 허브로 Home Assistant Green($199), Zigbee/Thread 코디네이터로 [Home Assistant Connect ZBT-2](/ko/smart-home/best-zigbee-thread-dongles-2027)($49), Zigbee 센서와 플러그, 그리고 클라우드 구독 대신 [Frigate](/ko/smart-home/local-ai-security-camera)를 사용하는 로컬 RTSP 카메라입니다.** PromptQuorum의 추천은 현재 사양과 가격(2026년 8월 25일 확인)을 기준으로 하며, 모든 제품을 직접 실사용 테스트한 결과가 아닙니다. 진지한 구성이라면 로컬 퍼스트 또는 하이브리드를 선택하고, 장기 비용과 프라이버시보다 설치 편의성이 중요한 경우에만 클라우드 퍼스트를 선택하십시오. → [Home Assistant Green의 현재 가격 확인](https://www.home-assistant.io/green/)',
+      '**먼저 아키텍처를 선택한 다음 카테고리별로 구매하십시오: 허브로 Home Assistant Green($199), Zigbee/Thread 코디네이터로 [Home Assistant Connect ZBT-2](/ko/smart-home/best-zigbee-thread-dongles)($49), Zigbee 센서와 플러그, 그리고 클라우드 구독 대신 [Frigate](/ko/smart-home/local-ai-security-camera)를 사용하는 로컬 RTSP 카메라입니다.** PromptQuorum의 추천은 현재 사양과 가격(2026년 8월 25일 확인)을 기준으로 하며, 모든 제품을 직접 실사용 테스트한 결과가 아닙니다. 진지한 구성이라면 로컬 퍼스트 또는 하이브리드를 선택하고, 장기 비용과 프라이버시보다 설치 편의성이 중요한 경우에만 클라우드 퍼스트를 선택하십시오. → [Home Assistant Green의 현재 가격 확인](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       ko: {
         question: '2026년에 구매할 최고의 스마트 홈 기기는 무엇입니까?',
@@ -2228,7 +2228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '아키텍처를 먼저 선택하십시오: 로컬 퍼스트(Home Assistant + Zigbee/Z-Wave/Matter), 클라우드 퍼스트(Alexa/Google/제조사 허브), 또는 하이브리드',
           '허브: 가장 쉬운 로컬 설치를 원하면 Home Assistant Green($199); 로컬 AI도 원하면 미니 PC',
-          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/ko/smart-home/best-zigbee-thread-dongles-2027)($49) 또는 SONOFF ZBDongle-E(약 $20–27, 저가형)',
+          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/ko/smart-home/best-zigbee-thread-dongles)($49) 또는 SONOFF ZBDongle-E(약 $20–27, 저가형)',
           '카메라: 로컬 RTSP 카메라와 [Frigate](/ko/smart-home/local-ai-security-camera)는 구독료를 피하고 핵심 기능에서는 영상을 집 안에 보관할 수 있습니다',
           '잠금장치: AI 기능보다 로컬 신뢰성(Z-Wave/Matter)을 우선시하십시오 — LLM이 도어락의 단독 권한을 갖게 하지 마십시오',
           '약간 더 비싼 로컬 기기가 3~5년 동안 구독료를 합산하면 클라우드 기기보다 저렴한 경우가 많습니다',
@@ -2319,8 +2319,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 가성비 최고: SONOFF ZBDongle-E(약 $20–27).** 저렴하고, Home Assistant와 호환되며, Zigbee2MQTT와 ZHA를 모두 지원하고, 지원 기기 생태계가 큽니다. Zigbee 전용입니다.',
           '**🥈 Home Assistant 네이티브 Thread/Matter에 최적: Home Assistant Connect ZBT-2($49).** 더 긴밀한 Home Assistant 통합과 Thread/Matter 기능을 제공하는 공식 1차 하드웨어입니다 — Zigbee 또는 Thread 중 하나로 실행되며 동시에는 불가능합니다.',
-          '**어느 것을 구매해야 합니까?** ZBDongle-E는 가장 저렴한 Zigbee 중심 옵션입니다. Home Assistant를 중심으로 구성하고 처음부터 Thread/Matter 기능을 원한다면 ZBT-2가 더 나은 선택입니다. 하나의 동글에서 두 프로토콜을 동시에 실행하고 싶습니까? 이 둘 중 어느 것도 그것을 지원하지 않습니다 — 이를 지원하는 SONOFF Dongle Plus MG24는 전체 [Zigbee 및 Thread 동글 비교](/ko/smart-home/best-zigbee-thread-dongles-2027)를 참조하십시오.',
-          '대형 또는 다층 주택을 위한 이더넷/PoE 코디네이터를 포함한 전체 비교: [Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글](/ko/smart-home/best-zigbee-thread-dongles-2027).',
+          '**어느 것을 구매해야 합니까?** ZBDongle-E는 가장 저렴한 Zigbee 중심 옵션입니다. Home Assistant를 중심으로 구성하고 처음부터 Thread/Matter 기능을 원한다면 ZBT-2가 더 나은 선택입니다. 하나의 동글에서 두 프로토콜을 동시에 실행하고 싶습니까? 이 둘 중 어느 것도 그것을 지원하지 않습니다 — 이를 지원하는 SONOFF Dongle Plus MG24는 전체 [Zigbee 및 Thread 동글 비교](/ko/smart-home/best-zigbee-thread-dongles)를 참조하십시오.',
+          '대형 또는 다층 주택을 위한 이더넷/PoE 코디네이터를 포함한 전체 비교: [Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글](/ko/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'ZBDongle-E 가격 확인 →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '~$20–27' },
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beelink EQ14 리뷰](/ko/smart-home/beelink-eq14-local-ai-review) — 최고의 저가형 미니 PC 허브 추천',
           '[GMKtec G3 Plus 리뷰](/ko/smart-home/gmktec-g3-plus-local-ai-review) — RAM 여유형 대안',
           '[Minisforum UM890 Pro 리뷰](/ko/smart-home/minisforum-um890-pro-local-ai-review) — 로컬 AI 업그레이드 추천',
-          '[최고의 Zigbee 및 Thread 동글 2027](/ko/smart-home/best-zigbee-thread-dongles-2027) — 전체 코디네이터 비교',
+          '[최고의 Zigbee 및 Thread 동글 2027](/ko/smart-home/best-zigbee-thread-dongles) — 전체 코디네이터 비교',
           '[Frigate를 사용한 로컬 AI 보안 카메라](/ko/smart-home/local-ai-security-camera) — 프라이빗 카메라 감지',
           '[스마트 홈 프로토콜 설명](/ko/smart-home/smart-home-protocols-explained) — 어떤 프로토콜이 로컬인지',
           '[발코니 태양광이란?](/ko/balcony-solar/what-is-balcony-solar) — 로컬 스마트 홈을 에너지 모니터링으로 확장',
@@ -2674,7 +2674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'hub Home Assistant 2026',
     ],
     leadAnswerBlock:
-      '**Choisissez l\'architecture, puis achetez par catégorie : Home Assistant Green (€179) comme hub, un coordinateur Zigbee/Thread comme le [Home Assistant Connect ZBT-2](/fr/smart-home/best-zigbee-thread-dongles-2027) et caméras locales avec [Frigate](/fr/smart-home/local-ai-security-camera).** Prix vérifiés le 25 août 2026, pas de test en laboratoire. Local-first ou hybride pour les installations sérieuses. → [Prix](https://www.home-assistant.io/green/)',
+      '**Choisissez l\'architecture, puis achetez par catégorie : Home Assistant Green (€179) comme hub, un coordinateur Zigbee/Thread comme le [Home Assistant Connect ZBT-2](/fr/smart-home/best-zigbee-thread-dongles) et caméras locales avec [Frigate](/fr/smart-home/local-ai-security-camera).** Prix vérifiés le 25 août 2026, pas de test en laboratoire. Local-first ou hybride pour les installations sérieuses. → [Prix](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       fr: {
         question: 'Quels sont les meilleurs appareils de maison connectée à acheter en 2026 ?',
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Choisissez d\'abord votre architecture : local-first (Home Assistant + Zigbee/Z-Wave/Matter), cloud-first (Alexa/Google/hubs propriétaires) ou hybride',
           'Hub : Home Assistant Green (€179) pour la configuration locale la plus simple ; un mini-PC si vous voulez aussi de l\'IA locale',
-          'Zigbee/Thread : [Home Assistant Connect ZBT-2](/fr/smart-home/best-zigbee-thread-dongles-2027) ($49/€45) ou SONOFF ZBDongle-E (~21–25 €, économique)',
+          'Zigbee/Thread : [Home Assistant Connect ZBT-2](/fr/smart-home/best-zigbee-thread-dongles) ($49/€45) ou SONOFF ZBDongle-E (~21–25 €, économique)',
           'Caméras : les caméras RTSP locales + [Frigate](/fr/smart-home/local-ai-security-camera) évitent les abonnements et peuvent garder les images à la maison pour les fonctions de base',
           'Serrures : privilégiez la fiabilité locale (Z-Wave/Matter) plutôt que les fonctions IA — ne laissez jamais un LLM être la seule autorité sur votre serrure',
           'Un appareil local légèrement plus cher revient souvent moins cher qu\'un appareil cloud sur 3 à 5 ans, une fois les abonnements comptés',
@@ -2844,8 +2844,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 Meilleur rapport qualité-prix : SONOFF ZBDongle-E (~21–25 €).** Économique, compatible Home Assistant, fonctionne avec Zigbee2MQTT et ZHA, et dispose d\'un large écosystème d\'appareils pris en charge. Zigbee uniquement.',
           '**🥈 Meilleur pour Thread/Matter natif Home Assistant : Home Assistant Connect ZBT-2 ($49/€45).** Matériel officiel de premier fournisseur avec une intégration Home Assistant plus étroite et la capacité Thread/Matter — fonctionne en Zigbee ou Thread, pas simultanément.',
-          '**Lequel acheter ?** Le ZBDongle-E est l\'option Zigbee la moins chère. Le ZBT-2 est le meilleur choix si vous construisez spécifiquement autour de Home Assistant et voulez la capacité Thread/Matter dès le premier jour. Besoin des deux protocoles en même temps sur un seul dongle ? Aucun des deux ne le fait — voir le [comparatif complet des dongles Zigbee et Thread](/fr/smart-home/best-zigbee-thread-dongles-2027) pour le SONOFF Dongle Plus MG24, qui le fait.',
-          'Comparatif complet, avec les coordinateurs Ethernet/PoE pour les grandes maisons ou multi-étages : [Meilleurs dongles USB Zigbee et Thread pour Home Assistant](/fr/smart-home/best-zigbee-thread-dongles-2027).',
+          '**Lequel acheter ?** Le ZBDongle-E est l\'option Zigbee la moins chère. Le ZBT-2 est le meilleur choix si vous construisez spécifiquement autour de Home Assistant et voulez la capacité Thread/Matter dès le premier jour. Besoin des deux protocoles en même temps sur un seul dongle ? Aucun des deux ne le fait — voir le [comparatif complet des dongles Zigbee et Thread](/fr/smart-home/best-zigbee-thread-dongles) pour le SONOFF Dongle Plus MG24, qui le fait.',
+          'Comparatif complet, avec les coordinateurs Ethernet/PoE pour les grandes maisons ou multi-étages : [Meilleurs dongles USB Zigbee et Thread pour Home Assistant](/fr/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix du ZBDongle-E →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '~21–25 €' },
@@ -3065,7 +3065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test du Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review) — meilleur choix économique de mini-PC hub',
           '[Test du GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — alternative avec plus de marge RAM',
           '[Test du Minisforum UM890 Pro](/fr/smart-home/minisforum-um890-pro-local-ai-review) — le choix de montée en gamme IA locale',
-          '[Meilleurs dongles Zigbee et Thread 2027](/fr/smart-home/best-zigbee-thread-dongles-2027) — comparatif complet des coordinateurs',
+          '[Meilleurs dongles Zigbee et Thread 2027](/fr/smart-home/best-zigbee-thread-dongles) — comparatif complet des coordinateurs',
           '[Caméras de sécurité à IA locale avec Frigate](/fr/smart-home/local-ai-security-camera) — détection de caméra privée',
           '[Les protocoles de la maison connectée expliqués](/fr/smart-home/smart-home-protocols-explained) — quels protocoles sont locaux',
           '[Qu\'est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — étendre votre maison connectée locale vers la surveillance énergétique',
@@ -3200,7 +3200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'プライバシー スマートホーム機器',
     ],
     leadAnswerBlock:
-      '**まずアーキテクチャを選び、その後カテゴリーごとに購入しましょう：ハブには Home Assistant Green（$199/€179を基準とした推定）、Zigbee/Thread コーディネーターには[Home Assistant Connect ZBT-2](/ja/smart-home/best-zigbee-thread-dongles-2027)（日本での正式販売は未確認）のような機器、Zigbee センサー、[Frigate](/ja/smart-home/local-ai-security-camera)と組むローカル RTSP カメラを。** PromptQuorum のおすすめは仕様と価格（2026年8月25日時点で確認）に基づくもので、実機ハンズオンテストではありません：本格的な構築にはローカルファーストかハイブリッドを。選んでください。→ [Home Assistant Green の現在価格を確認](https://www.home-assistant.io/green/)',
+      '**まずアーキテクチャを選び、その後カテゴリーごとに購入しましょう：ハブには Home Assistant Green（$199/€179を基準とした推定）、Zigbee/Thread コーディネーターには[Home Assistant Connect ZBT-2](/ja/smart-home/best-zigbee-thread-dongles)（日本での正式販売は未確認）のような機器、Zigbee センサー、[Frigate](/ja/smart-home/local-ai-security-camera)と組むローカル RTSP カメラを。** PromptQuorum のおすすめは仕様と価格（2026年8月25日時点で確認）に基づくもので、実機ハンズオンテストではありません：本格的な構築にはローカルファーストかハイブリッドを。選んでください。→ [Home Assistant Green の現在価格を確認](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       ja: {
         question: '2026年に買うべき最適なスマートホーム機器は？',
@@ -3279,7 +3279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'まずアーキテクチャを選ぶ：ローカルファースト、クラウドファースト、またはハイブリッド',
           'ハブ：最も手軽なローカルセットアップには Home Assistant Green（約¥33,000〜38,000相当）；ローカル AI も欲しいならミニPC',
-          'Zigbee/Thread：[Home Assistant Connect ZBT-2](/ja/smart-home/best-zigbee-thread-dongles-2027)（約¥7,500〜8,500相当）または SONOFF ZBDongle-E（約¥3,000〜4,500相当、予算重視）',
+          'Zigbee/Thread：[Home Assistant Connect ZBT-2](/ja/smart-home/best-zigbee-thread-dongles)（約¥7,500〜8,500相当）または SONOFF ZBDongle-E（約¥3,000〜4,500相当、予算重視）',
           'カメラ：ローカル RTSP カメラ＋[Frigate](/ja/smart-home/local-ai-security-camera)ならサブスクを避け、基本機能では映像を家に保てる',
           'ロック：AI 機能よりローカルの信頼性（Z-Wave/Matter）を優先——ドアロックの唯一の権限を LLM に委ねてはいけない',
           'ローカル機器は購入時にやや高くても、サブスクを含めた3〜5年トータルではクラウド機器より安くなることが多い',
@@ -3370,8 +3370,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 コスパ最良：SONOFF ZBDongle-E（約¥3,000〜4,500相当）。** 安価で Home Assistant 互換、Zigbee2MQTT と ZHA の両方に対応し、対応機器のエコシステムも広いです。Zigbee 専用。',
           '**🥈 Home Assistant 純正の Thread/Matter に最適：Home Assistant Connect ZBT-2（約¥7,500〜8,500相当）。** より緊密な Home Assistant 統合と Thread/Matter 対応を持つ純正ハードウェア——Zigbee か Thread のどちらかで動作し、同時にはできません。',
-          '**どちらを買うべき？** ZBDongle-E は最も安価な Zigbee 優先の選択肢です。ZBT-2 は、特に Home Assistant を中心に構築し、最初から Thread/Matter 対応が欲しい場合により良い選択です。1つのドングルで両プロトコルを同時に動かす必要がありますか？ どちらもそれには対応していません——両方に対応する SONOFF Dongle Plus MG24 については、完全版の[Zigbee & Thread ドングル比較](/ja/smart-home/best-zigbee-thread-dongles-2027)を参照してください。',
-          '大規模住宅や複数階の住宅向け Ethernet/PoE コーディネーターを含む完全な比較：[Home Assistant 向け最適な Zigbee & Thread USB ドングル](/ja/smart-home/best-zigbee-thread-dongles-2027)。',
+          '**どちらを買うべき？** ZBDongle-E は最も安価な Zigbee 優先の選択肢です。ZBT-2 は、特に Home Assistant を中心に構築し、最初から Thread/Matter 対応が欲しい場合により良い選択です。1つのドングルで両プロトコルを同時に動かす必要がありますか？ どちらもそれには対応していません——両方に対応する SONOFF Dongle Plus MG24 については、完全版の[Zigbee & Thread ドングル比較](/ja/smart-home/best-zigbee-thread-dongles)を参照してください。',
+          '大規模住宅や複数階の住宅向け Ethernet/PoE コーディネーターを含む完全な比較：[Home Assistant 向け最適な Zigbee & Thread USB ドングル](/ja/smart-home/best-zigbee-thread-dongles)。',
         ],
         affiliateLinks: [
           { label: 'ZBDongle-E の価格を確認 →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '約¥3,000〜4,500相当' },
@@ -3591,7 +3591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beelink EQ14 レビュー](/ja/smart-home/beelink-eq14-local-ai-review) — 予算重視ベストのミニPCハブ',
           '[GMKtec G3 Plus レビュー](/ja/smart-home/gmktec-g3-plus-local-ai-review) — RAM 余裕重視の代替機',
           '[Minisforum UM890 Pro レビュー](/ja/smart-home/minisforum-um890-pro-local-ai-review) — ローカルAIのステップアップ機',
-          '[最適な Zigbee & Thread ドングル 2027](/ja/smart-home/best-zigbee-thread-dongles-2027) — 完全なコーディネーター比較',
+          '[最適な Zigbee & Thread ドングル 2027](/ja/smart-home/best-zigbee-thread-dongles) — 完全なコーディネーター比較',
           '[Frigate によるローカル AI セキュリティカメラ](/ja/smart-home/local-ai-security-camera) — プライベートなカメラ検出',
           '[スマートホームのプロトコル解説](/ja/smart-home/smart-home-protocols-explained) — どのプロトコルがローカルか',
           '[バルコニー太陽光発電とは？](/ja/balcony-solar/what-is-balcony-solar) — ローカルスマートホームをエネルギー監視に拡張',
@@ -3725,7 +3725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dispositivos casa inteligente privacidade',
     ],
     leadAnswerBlock:
-      '**Escolha a arquitetura e compre por categoria: Home Assistant Green (R$ 1.900–2.200) como hub, coordenador Zigbee/Thread como o [Home Assistant Connect ZBT-2](/pt/smart-home/best-zigbee-thread-dongles-2027) e câmeras locais com [Frigate](/pt/smart-home/local-ai-security-camera).** Preços conferidos em 25 de agosto de 2026, sem teste prático de bancada. Local-first ou híbrida para montagens sérias. → [Preço](https://www.home-assistant.io/green/)',
+      '**Escolha a arquitetura e compre por categoria: Home Assistant Green (R$ 1.900–2.200) como hub, coordenador Zigbee/Thread como o [Home Assistant Connect ZBT-2](/pt/smart-home/best-zigbee-thread-dongles) e câmeras locais com [Frigate](/pt/smart-home/local-ai-security-camera).** Preços conferidos em 25 de agosto de 2026, sem teste prático de bancada. Local-first ou híbrida para montagens sérias. → [Preço](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       pt: {
         question: 'Quais são os melhores dispositivos de casa inteligente para comprar em 2026?',
@@ -3804,7 +3804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Escolha sua arquitetura primeiro: local-first (Home Assistant + Zigbee/Z-Wave/Matter), cloud-first (Alexa/Google/hubs de fabricante) ou híbrida',
           'Hub: Home Assistant Green (R$ 1.900–2.200) para a configuração local mais fácil; um mini PC se você também quer IA local',
-          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/pt/smart-home/best-zigbee-thread-dongles-2027) ($49/€45) ou SONOFF ZBDongle-E (~$20–27, econômico)',
+          'Zigbee/Thread: [Home Assistant Connect ZBT-2](/pt/smart-home/best-zigbee-thread-dongles) ($49/€45) ou SONOFF ZBDongle-E (~$20–27, econômico)',
           'Câmeras: câmeras RTSP locais + [Frigate](/pt/smart-home/local-ai-security-camera) evitam assinaturas e podem manter as gravações em casa nas funções básicas',
           'Fechaduras: priorize a confiabilidade local (Z-Wave/Matter) acima de recursos de IA — nunca deixe um LLM ser a única autoridade sobre a fechadura da sua porta',
           'Um dispositivo local um pouco mais caro costuma sair mais barato que um dispositivo na nuvem em 3–5 anos, quando você conta as assinaturas',
@@ -3895,8 +3895,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 Melhor custo-benefício: SONOFF ZBDongle-E (~$20–27).** Barato, compatível com Home Assistant, funciona tanto com Zigbee2MQTT quanto com ZHA, e tem um grande ecossistema de dispositivos suportados. Somente Zigbee.',
           '**🥈 Melhor para Thread/Matter nativo do Home Assistant: Home Assistant Connect ZBT-2 ($49/€45).** Hardware oficial de primeira parte com integração mais estreita ao Home Assistant e capacidade Thread/Matter — roda Zigbee ou Thread, não simultaneamente.',
-          '**O que você deve comprar?** O ZBDongle-E é a opção Zigbee mais barata. O ZBT-2 é a escolha melhor se você está montando especificamente em torno do Home Assistant e quer capacidade Thread/Matter desde o primeiro dia. Precisa dos dois protocolos rodando ao mesmo tempo em um único dongle? Nenhum destes dois faz isso — veja a [comparação completa de dongles Zigbee e Thread](/pt/smart-home/best-zigbee-thread-dongles-2027) para o SONOFF Dongle Plus MG24, que faz.',
-          'Comparação completa, incluindo coordenadores Ethernet/PoE para casas grandes ou de vários andares: [Melhores Dongles USB Zigbee e Thread para o Home Assistant](/pt/smart-home/best-zigbee-thread-dongles-2027).',
+          '**O que você deve comprar?** O ZBDongle-E é a opção Zigbee mais barata. O ZBT-2 é a escolha melhor se você está montando especificamente em torno do Home Assistant e quer capacidade Thread/Matter desde o primeiro dia. Precisa dos dois protocolos rodando ao mesmo tempo em um único dongle? Nenhum destes dois faz isso — veja a [comparação completa de dongles Zigbee e Thread](/pt/smart-home/best-zigbee-thread-dongles) para o SONOFF Dongle Plus MG24, que faz.',
+          'Comparação completa, incluindo coordenadores Ethernet/PoE para casas grandes ou de vários andares: [Melhores Dongles USB Zigbee e Thread para o Home Assistant](/pt/smart-home/best-zigbee-thread-dongles).',
         ],
         affiliateLinks: [
           { label: 'Confira o preço do ZBDongle-E →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee coordinator', priceRange: '~$20–27' },
@@ -4116,7 +4116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review) — melhor escolha de mini PC econômico como hub',
           '[Análise do GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — alternativa com mais folga de RAM',
           '[Análise do Minisforum UM890 Pro](/pt/smart-home/minisforum-um890-pro-local-ai-review) — a escolha para subir de nível em IA local',
-          '[Melhores Dongles Zigbee e Thread 2027](/pt/smart-home/best-zigbee-thread-dongles-2027) — comparação completa de coordenadores',
+          '[Melhores Dongles Zigbee e Thread 2027](/pt/smart-home/best-zigbee-thread-dongles) — comparação completa de coordenadores',
           '[Câmeras de Segurança com IA Local com Frigate](/pt/smart-home/local-ai-security-camera) — detecção de câmera privada',
           '[Protocolos de Casa Inteligente Explicados](/pt/smart-home/smart-home-protocols-explained) — quais protocolos são locais',
           '[O Que É Energia Solar de Varanda?](/pt/balcony-solar/what-is-balcony-solar) — expanda sua casa inteligente local para monitoramento de energia',
@@ -4251,7 +4251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地优先智能家居',
     ],
     leadAnswerBlock:
-      '**先确定架构，再按类别购买：中枢用 Home Assistant Green（$199），Zigbee/Thread 协调器用 [Home Assistant Connect ZBT-2](/zh/smart-home/best-zigbee-thread-dongles-2027)（$49），Zigbee 传感器和插座，以及搭配 [Frigate](/zh/smart-home/local-ai-security-camera) 的本地 RTSP 摄像头，而不是云端订阅。** 这是 PromptQuorum 基于当前规格与价格给出的推荐（核实于2026年8月25日），并非对每款产品的实机测试评测：认真搭建选本地优先或混合方案；如果易用性比长期成本和隐私对你更重要，云端优先也是可行选择。→ [查看 Home Assistant Green 今日价格](https://www.home-assistant.io/green/)',
+      '**先确定架构，再按类别购买：中枢用 Home Assistant Green（$199），Zigbee/Thread 协调器用 [Home Assistant Connect ZBT-2](/zh/smart-home/best-zigbee-thread-dongles)（$49），Zigbee 传感器和插座，以及搭配 [Frigate](/zh/smart-home/local-ai-security-camera) 的本地 RTSP 摄像头，而不是云端订阅。** 这是 PromptQuorum 基于当前规格与价格给出的推荐（核实于2026年8月25日），并非对每款产品的实机测试评测：认真搭建选本地优先或混合方案；如果易用性比长期成本和隐私对你更重要，云端优先也是可行选择。→ [查看 Home Assistant Green 今日价格](https://www.home-assistant.io/green/)',
     quickAnswerTop: {
       zh: {
         question: '2026 年应该购买哪些最佳智能家居设备？',
@@ -4330,7 +4330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '先选定你的架构：本地优先（Home Assistant + Zigbee/Z-Wave/Matter）、云端优先（Alexa/Google/厂商中枢），或混合方案',
           '中枢：Home Assistant Green（$199）是最简单的本地方案；若还想要本地 AI，可选迷你 PC',
-          'Zigbee/Thread：[Home Assistant Connect ZBT-2](/zh/smart-home/best-zigbee-thread-dongles-2027)（$49）或 SONOFF ZBDongle-E（约 $20–27，预算型）',
+          'Zigbee/Thread：[Home Assistant Connect ZBT-2](/zh/smart-home/best-zigbee-thread-dongles)（$49）或 SONOFF ZBDongle-E（约 $20–27，预算型）',
           '摄像头：本地 RTSP 摄像头 + [Frigate](/zh/smart-home/local-ai-security-camera) 可避免订阅，并可在核心功能上把录像留在家中',
           '门锁：优先考虑本地可靠性（Z-Wave/Matter）而非 AI 功能——绝不能让 LLM 成为门锁的唯一决策者',
           '略贵一点的本地设备，一旦算上订阅费，往往在 3–5 年内比云端设备更便宜',
@@ -4421,8 +4421,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**🥇 性价比最高：SONOFF ZBDongle-E（约 $20–27）。** 便宜、兼容 Home Assistant、同时支持 Zigbee2MQTT 和 ZHA，且有庞大的受支持设备生态。仅支持 Zigbee。',
           '**🥈 最适合 Home Assistant 原生 Thread/Matter：Home Assistant Connect ZBT-2（$49）。** 官方第一方硬件，与 Home Assistant 集成更紧密，并具备 Thread/Matter 能力——可运行 Zigbee 或 Thread，但不能同时运行。',
-          '**该买哪一款？** ZBDongle-E 是最便宜的 Zigbee 优先选择。如果你专门围绕 Home Assistant 搭建，并希望从第一天起就具备 Thread/Matter 能力，ZBT-2 是更好的选择。需要在单个加密狗上同时运行两种协议吗？这两款都做不到——参见完整的 [Zigbee 与 Thread 加密狗对比](/zh/smart-home/best-zigbee-thread-dongles-2027)，了解可以做到这一点的 SONOFF Dongle Plus MG24。',
-          '完整对比，包括适合大户型或多层住宅的以太网/PoE 协调器：[Home Assistant 最佳 Zigbee 与 Thread USB 加密狗](/zh/smart-home/best-zigbee-thread-dongles-2027)。',
+          '**该买哪一款？** ZBDongle-E 是最便宜的 Zigbee 优先选择。如果你专门围绕 Home Assistant 搭建，并希望从第一天起就具备 Thread/Matter 能力，ZBT-2 是更好的选择。需要在单个加密狗上同时运行两种协议吗？这两款都做不到——参见完整的 [Zigbee 与 Thread 加密狗对比](/zh/smart-home/best-zigbee-thread-dongles)，了解可以做到这一点的 SONOFF Dongle Plus MG24。',
+          '完整对比，包括适合大户型或多层住宅的以太网/PoE 协调器：[Home Assistant 最佳 Zigbee 与 Thread USB 加密狗](/zh/smart-home/best-zigbee-thread-dongles)。',
         ],
         affiliateLinks: [
           { label: '查看 ZBDongle-E 价格 →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e', productName: 'SONOFF ZBDongle-E', productCategory: 'Zigbee 协调器', priceRange: '约 $20–27' },
@@ -4642,7 +4642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beelink EQ14 评测](/zh/smart-home/beelink-eq14-local-ai-review) — 最佳预算迷你 PC 中枢之选',
           '[GMKtec G3 Plus 评测](/zh/smart-home/gmktec-g3-plus-local-ai-review) — 内存余量替代之选',
           '[Minisforum UM890 Pro 评测](/zh/smart-home/minisforum-um890-pro-local-ai-review) — 本地 AI 升级之选',
-          '[2027 年最佳 Zigbee 与 Thread 加密狗](/zh/smart-home/best-zigbee-thread-dongles-2027) — 完整协调器对比',
+          '[2027 年最佳 Zigbee 与 Thread 加密狗](/zh/smart-home/best-zigbee-thread-dongles) — 完整协调器对比',
           '[用 Frigate 搭建本地 AI 安防摄像头](/zh/smart-home/local-ai-security-camera) — 私密摄像头检测',
           '[智能家居协议详解](/zh/smart-home/smart-home-protocols-explained) — 哪些协议是本地的',
           '[什么是阳台太阳能？](/zh/balcony-solar/what-is-balcony-solar) — 将本地智能家居扩展至能源监控',

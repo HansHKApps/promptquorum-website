@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Chinese-English bilingual users running local LLMs',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Chinesisch-Englisch-zweisprachige Nutzer lokaler LLMs',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs bilingues chinois-anglais de LLMs locaux',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -602,7 +602,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: '中国語・英語のバイリンガルなローカルLLMユーザー',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: '使用本地LLM的中英双语用户',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -993,7 +993,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Usuários bilíngues chinês-inglês executando LLMs locais',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1177,7 +1177,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios bilingües chino-inglés que ejecutan LLMs locales',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1361,7 +1361,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'مستخدمون ثنائيو اللغة (صيني-إنجليزي) يشغّلون نماذج LLM محلية',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1539,7 +1539,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: '로컬 LLM을 실행하는 중국어-영어 이중 언어 사용자',
-    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison-2026',
+    parentArticle: '/power-local-llm/deepseek-vs-qwen-local-comparison',
     siblingBites: ['can-you-run-qwen3-on-ollama', 'qwen-coder-vs-deepseek-coder'],
     is_living_page: false,
     quickAnswerTop: {
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[로컬에서 Qwen3 실행 방법](/ko/prompt-bites/can-you-run-qwen3-on-ollama)',
           '[Qwen Coder vs DeepSeek Coder 비교](/ko/prompt-bites/qwen-coder-vs-deepseek-coder)',
-          '[DeepSeek vs Qwen 로컬 비교 2026](/ko/power-local-llm/deepseek-vs-qwen-local-comparison-2026)',
+          '[DeepSeek vs Qwen 로컬 비교 2026](/ko/power-local-llm/deepseek-vs-qwen-local-comparison)',
         ],
       },
     },

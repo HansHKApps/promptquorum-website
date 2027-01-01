@@ -76,9 +76,9 @@ export const PROMPT_BITES_SLUG_TO_KEY: Record<string, string> = {
   'sillytavern-chinese-roleplay-setup':        'sillyTavernChineseRoleplaySetup',
 
   // Commercial Sprint 2026-05-26
-  'best-vpn-for-ai-development-china-2026':    'bestVpnForAiDevelopmentChina2026',
+  'best-vpn-for-ai-development-china':    'bestVpnForAiDevelopmentChina2026',
   'best-mini-pc-for-ollama-server-always-on':  'bestMiniPcForOllamaServerAlwaysOn',
-  'best-egpu-setup-for-macbook-local-llm-2026': 'bestEgpuSetupForMacbookLocalLlm2026',
+  'best-egpu-setup-for-macbook-local-llm': 'bestEgpuSetupForMacbookLocalLlm2026',
   'best-cloud-gpu-for-fine-tuning-under-1-per-hour': 'bestCloudGpuForFineTuningUnder1PerHour',
   'best-ai-text-to-speech-for-content-creators': 'bestAiTextToSpeechForContentCreators',
   'best-open-source-alternatives-to-chatgpt-plus': 'bestOpenSourceAlternativesToChatgptPlus',
@@ -177,14 +177,14 @@ export const PROMPT_BITES_SLUG_TO_KEY: Record<string, string> = {
 
   // Local AI Trends 2027 — 10-part series (not yet in PROMPT_BITES_PUBLISHED_SLUGS)
   'local-ai-trend-cloud-subsidy-collapse':      'localAiTrend2027CloudSubsidyCollapse',
-  'local-ai-trend-2027-ai-pc-npu-normalization':     'localAiTrend2027AiPcNpuNormalization',
+  'local-ai-trend-ai-pc-npu-normalization':     'localAiTrend2027AiPcNpuNormalization',
   'local-ai-trend-small-language-models':       'localAiTrend2027SmallLanguageModels',
-  'local-ai-trend-2027-private-rag':                 'localAiTrend2027PrivateRag',
+  'local-ai-trend-private-rag':                 'localAiTrend2027PrivateRag',
   'local-ai-trend-frontier-desktop-ai':          'localAiTrend2027FrontierDesktopAi',
   'local-ai-trend-hybrid-local-cloud-routing':  'localAiTrend2027HybridLocalCloudRouting',
-  'local-ai-trend-2027-ai-nas-home-server':           'localAiTrend2027AiNasHomeServer',
+  'local-ai-trend-ai-nas-home-server':           'localAiTrend2027AiNasHomeServer',
   'local-ai-trend-local-agentic-ai':                  'localAiTrend2027LocalAgenticAi',
-  'local-ai-trend-2027-data-sovereignty-compliance':  'localAiTrend2027DataSovereigntyCompliance',
-  'local-ai-trend-2027-no-code-fine-tuning':          'localAiTrend2027NoCodeFineTuning',
+  'local-ai-trend-data-sovereignty-compliance':  'localAiTrend2027DataSovereigntyCompliance',
+  'local-ai-trend-no-code-fine-tuning':          'localAiTrend2027NoCodeFineTuning',
   'are-uncensored-models-safe-to-download':            'areUncensoredModelsSafeToDownload',
 }

@@ -594,7 +594,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "monitor",
   "topics": "monitors for AI development",
-  "page": "/power-local-llm/best-monitors-ai-development-2026",
+  "page": "/power-local-llm/best-monitors-ai-development",
   "picture": "monitor"
  },
  {
