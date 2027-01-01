@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       'Biblioteca de escritorio gratuita en Apple silicon o Intel: digiKam. Apps gratuitas para Apple silicon: PictoPy para agrupar rostros y Rollfilm para buscar por descripción.',
       'Enlazar o mover una biblioteca de Fotos de Apple: Mylio Photos se enlaza con ella, Ente Photos describe una exportación desde Fotos y una subida.',
-      'Búsqueda por descripción con un pago único: Excire Foto. Una biblioteca solo para Mac con imágenes, PDF y páginas web: Refto.',
+      'Búsqueda por descripción con un pago único: Excire Foto. Una biblioteca para Mac con imágenes, PDF y páginas web: Refto.',
       'Una biblioteca en el navegador servida desde tu Mac: PhotoPrism, que se ejecuta en Docker.',
       'Retocar y revelar RAW es otra tarea: mira la [lista de edición y ampliación de fotos](/power-local-llm/best-local-photo-editing-upscaling-apps).',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       'Biblioteca de escritorio gratuita con instaladores de Mac para Apple silicon e Intel: {app:digikam}. Un enlace con tu biblioteca de Fotos de Apple: {app:mylio-photos}.',
       'Búsqueda por descripción con un pago único: {app:excire-foto}. Servicio de copia de seguridad con una app para Mac: {app:ente-photos}.',
       'Apps gratuitas con versión para Apple silicon: {app:pictopy} para agrupar rostros y {app:rollfilm} para buscar por descripción.',
-      'Una biblioteca solo para Mac con imágenes y documentos: {app:refto}. Una biblioteca en el navegador servida desde tu Mac: {app:photoprism}.',
+      'Una biblioteca para Mac con imágenes y documentos: {app:refto}. Una biblioteca en el navegador servida desde tu Mac: {app:photoprism}.',
       'Agrupar rostros trata datos de personas identificables; lee Errores frecuentes antes de activarlo.',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: 'Biblioteca solo para Mac con imágenes, PDF y páginas web',
+      role: 'Biblioteca para Mac con imágenes, PDF y páginas web',
       bestFor: 'Una biblioteca de Mac para imágenes y documentos',
-      why: '**Refto es una biblioteca solo para Mac que reúne imágenes, vídeos, audio, PDF y páginas web y los encuentra por lo que muestran y dicen.** [La página del desarrollador](https://refto.one) exige macOS 15 o posterior en Apple silicon y dice que la IA se ejecuta por defecto en el Mac y que la biblioteca se queda en tu Mac. Su [política de privacidad](https://refto.one/privacy) describe una Cloud AI opcional (beta) que está desactivada hasta que la activas y que entonces envía copias reducidas de los elementos que eliges a un servicio en la nube. La [página de precios](https://refto.one/pricing) menciona una prueba gratuita en cada Mac y después una compra única con las actualizaciones incluidas.',
-      skip: 'Descártala si necesitas buscar por rostro o persona, o si tienes un Mac Intel: las páginas del desarrollador no mencionan el reconocimiento facial y solo nombran Apple silicon. Para descargar la prueba hace falta una cuenta gratuita de Refto.',
+      why: '**Refto es una biblioteca para Mac (y, en beta, para Windows) que reúne imágenes, vídeos, audio, PDF y páginas web y los encuentra por lo que muestran y dicen.** [La página del desarrollador](https://refto.one) exige macOS 15 o posterior en Apple silicon y dice que la IA se ejecuta por defecto en el Mac y que la biblioteca se queda en tu Mac. Su [política de privacidad](https://refto.one/privacy) describe una Cloud AI opcional (beta) que está desactivada hasta que la activas y que entonces envía copias reducidas de los elementos que eliges a un servicio en la nube. La [página de precios](https://refto.one/pricing) menciona una prueba gratuita en cada Mac y después una compra única con las actualizaciones incluidas.',
+      skip: 'Descártala si necesitas buscar por rostro o persona, o si tienes un Mac Intel: las páginas del desarrollador no mencionan el reconocimiento facial y para Mac solo nombran Apple silicon. Para descargar la prueba hace falta una cuenta gratuita de Refto.',
     },
     {
       slug: 'photoprism',

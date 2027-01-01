@@ -1,6 +1,6 @@
 # Claim check: power-local-llm--dicta-actnow-review
 
-Checked: 2026-12-29
+Checked: 2027-01-01
 Publisher: ActionNow, LLC | https://actnow.dev/legal/terms
 
 Result per line: confirmed / changed (the line holds the new text) / removed / opinion (our own judgement, no facts in it).
@@ -38,7 +38,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 28 | Privacy policy | https://actnow.dev/legal/dicta-recorder | confirmed |
 | 29 | [ActNow privacy policy](https://actnow.dev/legal/privacy) | https://actnow.dev/legal/privacy | confirmed |
 | 30 | [Dicta Recorder privacy policy](https://actnow.dev/legal/dicta-recorder) | https://actnow.dev/legal/dicta-recorder | confirmed |
-| 31 | As read on 29 December 2026, the early-bird price is $5.99 for 2 Macs or $7.99 for 3 Macs, paid once with updates included; the developer shows $8.99 as the regular price. | https://actnow.dev/dicta | changed |
+| 31 | As read on 1 January 2027, a one-time licence costs $8.99 for 2 Macs or $11.99 for 3 Macs, with updates included. | https://actnow.dev/pricing ; https://actnow.dev/dicta | changed |
 | 32 | Each Mac has a 15-day free trial. | https://actnow.dev/dicta | confirmed |
 | 33 | Dicta Recorder for iPhone is free on the App Store and needs iOS 17 or later. | https://apps.apple.com/app/id6833270634 | confirmed |
 | 34 | 0.1.1 (stable) | https://actnow.dev/changelog | confirmed |
@@ -59,7 +59,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 49 | 16 GB recommended | https://actnow.dev/dicta | confirmed |
 | 50 | 8 GB works with lighter models | https://actnow.dev/dicta | confirmed |
 | 51 | According to the developer, transcription and summaries stay on the Mac, but the app still uses the internet for models, links, updates and licence checks. PromptQuorum did not inspect the network traffic. | https://actnow.dev/dicta ; https://actnow.dev/legal/privacy | confirmed |
-| 52 | The privacy policy says the apps keep data on the Mac and collect no usage data, crash reports or identifiers. | https://actnow.dev/legal/privacy ; https://actnow.dev/dicta | confirmed |
+| 52 | The privacy policy says the apps keep data on your computer unless you use a feature that sends it to a service you choose, and collect no usage statistics or send crash reports by themselves; Dicta sends actnow.dev an identifier of the computer for the free trial and the licence. | https://actnow.dev/legal/privacy | changed |
 | 53 | Licence checks send the code, app version, Mac name, model identifier, macOS version and a hashed hardware ID to actnow.dev about weekly, according to the policy; for free trials the policy lists the app version, a hashed Mac ID, a hashed IP address, the start and last check-in times, and the country and network. | https://actnow.dev/legal/privacy | changed |
 | 54 | If you turn on Agents, the developer says what an agent reads goes to that agent's AI provider, and Dicta itself sends nothing. | https://actnow.dev/dicta ; https://actnow.dev/changelog | confirmed |
 | 55 | Dicta Recorder for iPhone collects no data, according to its policy; paired recordings go to the Mac over the local network, encrypted, not through an internet server. | https://actnow.dev/legal/dicta-recorder ; https://apps.apple.com/app/id6833270634 | confirmed |
@@ -75,26 +75,27 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 65 | Free plan; paid Pro plan | https://www.wafflenote.com/pricing | confirmed |
 | 66 | York of ActNow sent this note on 29 December 2026. | https://actnow.dev/dicta (maker); note supplied by email to the owner | confirmed |
 | 67 | It is the maker’s own words, not PromptQuorum’s independent assessment. | https://actnow.dev/dicta (maker); note supplied by email to the owner | confirmed |
-| 68 | “Dicta is for people who want a written record of a meeting without inviting a bot to the call. | https://actnow.dev/dicta | confirmed |
-| 69 | You try it for 15 days, then buy it once; there is no subscription.” | https://actnow.dev/dicta | confirmed |
-| 70 | Each Mac has a 15-day free trial, then a one-time licence code is needed, with updates included, according to the developer. | https://actnow.dev/dicta | confirmed |
-| 71 | The current price is in the Get Dicta section. | https://actnow.dev/dicta | confirmed |
-| 72 | It needs macOS 15 or later and an Apple silicon Mac. | https://actnow.dev/dicta | confirmed |
-| 73 | The pages read list no Windows, Linux or Intel version. | https://actnow.dev/dicta ; https://actnow.dev/changelog ; https://actnow.dev/download/dicta | confirmed |
-| 74 | According to the developer, yes once the models are downloaded; only pasted links need the internet. | https://actnow.dev/dicta | confirmed |
-| 75 | The licence checks in with actnow.dev about weekly. | https://actnow.dev/dicta | confirmed |
-| 76 | According to the developer, no bot joins the call: Dicta captures the audio of the chosen call app and your microphone on the Mac. | https://actnow.dev/dicta | confirmed |
-| 77 | The pages read do not say whether Dicta notifies them, and this is not legal advice. | https://actnow.dev/dicta ; https://actnow.dev/legal/terms | confirmed |
-| 78 | The developer lists Chinese, English, Japanese, Korean, German, French and Spanish for Standard transcription, about 30 languages for Fast and 99 for multilingual transcription with Whisper. | https://actnow.dev/dicta | confirmed |
-| 79 | Dicta suits Apple silicon Mac users who want meeting notes, transcripts and summaries from models that, according to the developer, run on the Mac, and who accept a paid, closed-source app. | https://actnow.dev/dicta ; https://actnow.dev/legal/terms | confirmed |
-| 80 | The reservations: the changelog lists beta builds before a first stable release on 16 December 2026, no public source code was found, the privacy statements come from the developer and were not tested, the download needs an account, and the pages name no company address or country. | https://actnow.dev/changelog ; https://actnow.dev/dicta ; https://actnow.dev/download/dicta ; https://actnow.dev/legal/privacy ; https://actnow.dev/legal/terms | confirmed |
-| 81 | It does not run on Intel Macs. | https://actnow.dev/dicta | confirmed |
-| 82 | [Dicta product page](https://actnow.dev/dicta) — features, models, requirements and price. | https://actnow.dev/dicta | confirmed |
-| 83 | [Changelog](https://actnow.dev/changelog) — version 0.1.1 and release dates. | https://actnow.dev/changelog | confirmed |
-| 84 | [Privacy policy](https://actnow.dev/legal/privacy) — data handling and network use. | https://actnow.dev/legal/privacy | confirmed |
-| 85 | [Dicta Recorder on the App Store](https://apps.apple.com/app/id6833270634) — price and requirements of the iPhone app. | https://apps.apple.com/app/id6833270634 | confirmed |
-| 86 | [Dicta Recorder privacy policy](https://actnow.dev/legal/dicta-recorder) — iPhone app and pairing. | https://actnow.dev/legal/dicta-recorder | confirmed |
-| 87 | [Terms of service](https://actnow.dev/legal/terms) — licence terms. | https://actnow.dev/legal/terms | confirmed |
-| 88 | [Download page](https://actnow.dev/download/dicta) — account requirement. | https://actnow.dev/download/dicta | confirmed |
-| 89 | [Local LLM Voice and Audio Compared](/power-local-llm/local-llm-voice-audio-compared) — speech tools side by side. |  | opinion |
-| 90 | [Local AI App Directory](/directory) — more local AI tools. |  | opinion |
+| 68 | On 1 January 2027 York sent the current prices. | https://actnow.dev/pricing (prices); note supplied by email to the owner | changed |
+| 69 | “Dicta is for people who want a written record of a meeting without inviting a bot to the call. | https://actnow.dev/dicta | confirmed |
+| 70 | You try it for 15 days, then buy it once; there is no subscription.” | https://actnow.dev/dicta | confirmed |
+| 71 | Each Mac has a 15-day free trial, then a one-time licence code is needed, with updates included, according to the developer. | https://actnow.dev/dicta | confirmed |
+| 72 | The current price is in the Get Dicta section. | https://actnow.dev/dicta | confirmed |
+| 73 | It needs macOS 15 or later and an Apple silicon Mac. | https://actnow.dev/dicta | confirmed |
+| 74 | The pages read list no Windows, Linux or Intel version. | https://actnow.dev/dicta ; https://actnow.dev/changelog ; https://actnow.dev/download/dicta | confirmed |
+| 75 | According to the developer, yes once the models are downloaded; only pasted links need the internet. | https://actnow.dev/dicta | confirmed |
+| 76 | The licence checks in with actnow.dev about weekly. | https://actnow.dev/dicta | confirmed |
+| 77 | According to the developer, no bot joins the call: Dicta captures the audio of the chosen call app and your microphone on the Mac. | https://actnow.dev/dicta | confirmed |
+| 78 | The pages read do not say whether Dicta notifies them, and this is not legal advice. | https://actnow.dev/dicta ; https://actnow.dev/legal/terms | confirmed |
+| 79 | The developer lists Chinese, English, Japanese, Korean, German, French and Spanish for Standard transcription, about 30 languages for Fast and 99 for multilingual transcription with Whisper. | https://actnow.dev/dicta | confirmed |
+| 80 | Dicta suits Apple silicon Mac users who want meeting notes, transcripts and summaries from models that, according to the developer, run on the Mac, and who accept a paid, closed-source app. | https://actnow.dev/dicta ; https://actnow.dev/legal/terms | confirmed |
+| 81 | The reservations: the changelog lists beta builds before a first stable release on 16 December 2026, no public source code was found, the privacy statements come from the developer and were not tested, the download needs an account, and the pages name no company address or country. | https://actnow.dev/changelog ; https://actnow.dev/dicta ; https://actnow.dev/download/dicta ; https://actnow.dev/legal/privacy ; https://actnow.dev/legal/terms | confirmed |
+| 82 | It does not run on Intel Macs. | https://actnow.dev/dicta | confirmed |
+| 83 | [Dicta product page](https://actnow.dev/dicta) — features, models, requirements and price. | https://actnow.dev/dicta | confirmed |
+| 84 | [Changelog](https://actnow.dev/changelog) — version 0.1.1 and release dates. | https://actnow.dev/changelog | confirmed |
+| 85 | [Privacy policy](https://actnow.dev/legal/privacy) — data handling and network use. | https://actnow.dev/legal/privacy | confirmed |
+| 86 | [Dicta Recorder on the App Store](https://apps.apple.com/app/id6833270634) — price and requirements of the iPhone app. | https://apps.apple.com/app/id6833270634 | confirmed |
+| 87 | [Dicta Recorder privacy policy](https://actnow.dev/legal/dicta-recorder) — iPhone app and pairing. | https://actnow.dev/legal/dicta-recorder | confirmed |
+| 88 | [Terms of service](https://actnow.dev/legal/terms) — licence terms. | https://actnow.dev/legal/terms | confirmed |
+| 89 | [Download page](https://actnow.dev/download/dicta) — account requirement. | https://actnow.dev/download/dicta | confirmed |
+| 90 | [Local LLM Voice and Audio Compared](/power-local-llm/local-llm-voice-audio-compared) — speech tools side by side. |  | opinion |
+| 91 | [Local AI App Directory](/directory) — more local AI tools. |  | opinion |
