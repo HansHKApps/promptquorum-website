@@ -7,7 +7,7 @@
 // - locality 'hybrid': chat models come from cloud providers or Ollama; the README says the knowledge base uses the local bge-m3 embedding model.
 // - Privacy policy: chats, keys, knowledge bases and usage stats stay on the device; anonymous error/usage reports via Axiom and Sentry (opt-out by blocking requests).
 // - HQ flag unset: neither the privacy policy nor the terms (nor the site footer) name a company address or country.
-// Last upstream update: 2026-12-10 (last commit on the default branch; latest tagged release 0.15.4 is from 2026-03-18) -> NOT stale (3-month rule, newer of release and push).
+// Last upstream update: 2026-12-29 (last commit on the default branch, read 2027-01-01; latest tagged release 0.15.4 is from 2026-03-18) -> NOT stale (3-month rule, newer of release and push).
 
 import type { ToolRecord } from './types'
 
@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'GitHub Releases 0.15.4 (2026-03-18) has 5ire-0.15.4-arm64.dmg, 5ire-0.15.4.dmg, 5ire-Setup-0.15.4.exe and 5ire-0.15.4-x86_64.AppImage; MCP tools additionally need Python, Node.js and uv (INSTALLATION.md). Checked 2026-12-22.',
-  lastUpstreamUpdate: '2026-12-10',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/nanbingxyz/5ire/commits/main',
   pqReview: { date: '2026-12-22', version: '0.15.4', versionSourceUrl: 'https://github.com/nanbingxyz/5ire/releases/tag/v0.15.4' },
   tagline: {
@@ -52,5 +52,5 @@ export const app: ToolRecord = {
   // Comparison (desktop chat): verified 2026-12-22 against README, website and recent commits.
   compare: { builtInEngine: false, ollama: true, mcp: true, fileChat: true },
   reviewSlug: '5ire-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

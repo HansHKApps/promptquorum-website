@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against: tryatlas.cc (plans), tryatlas.cc/privacy and /terms (Antarys Inc., Dover DE 19904, Delaware law;
 // updated 2026-12-19; no impressum page), docs.tryatlas.cc (install, quickstart, ai-access, atlas-agent, capture, memory),
 // github.com/tryatlas/atlas (README, TELEMETRY.md, releases, src-tauri/src/commands/modelchat.rs). Not installed or tested.
-// Last upstream update: release alpha-0.6.0, published 2026-12-09 (GitHub API) -> NOT stale.
+// Last upstream update: 2027-01-01 (last push; latest release alpha-0.6.0, 2026-12-09), read 2027-01-01 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -29,8 +29,8 @@ export const app: ToolRecord = {
   installEvidence: 'github.com/tryatlas/atlas/releases/tag/alpha-0.6.0, checked 2026-12-25: assets include Atlas_0.6.0_aarch64.dmg and x86_64.dmg (macOS), Atlas_0.6.0_x64_en-US.msi (Windows) and AppImage/.deb/.rpm/tar.gz (Linux). The coding agents you want to run are added separately.',
   hqCountry: 'US',
   hqCountrySource: 'https://www.tryatlas.cc/privacy',
-  lastUpstreamUpdate: '2026-12-09',
-  lastUpstreamUpdateSource: 'https://github.com/tryatlas/atlas/releases/tag/alpha-0.6.0',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/tryatlas/atlas/commits/main',
   pqReview: { date: '2026-12-25', version: '0.6.0', versionSourceUrl: 'https://github.com/tryatlas/atlas/releases/tag/alpha-0.6.0' },
   // compare (coding-assistants segment): agentMode (Atlas Agent reads, edits files and runs commands). localLlm / ollama are not
   // stated for Atlas itself; MCP support is limited to its memory server, so it is covered in the review only.
@@ -48,5 +48,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'atlas-review',
   verdict: 'Best for developers and small teams who already pay for coding agents and want a searchable record of which session changed what; its own agent needs a synced organization with AI credits, releases are tagged alpha, usage analytics are on until switched off, and PromptQuorum has not tested it.',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }
