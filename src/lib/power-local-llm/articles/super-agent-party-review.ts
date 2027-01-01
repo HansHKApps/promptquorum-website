@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "Was Super Agent Party macht",
         content: [
-          "**Super Agent Party ist eine KI-Begleiter-Plattform: eine Desktop-App mit animierter Figur, Chat-Oberfläche und Aufgabenzentrale, verbunden mit den Sprach-, Bild- und Sprachmodellen, die Sie einrichten.** Das README beschreibt sie als KI-Desktop-Begleiter.",
+          "**Super Agent Party ist eine KI-Begleiter-Plattform: eine Desktop-App mit animierter Figur, Chat-Oberfläche und Aufgabenzentrale, verbunden mit den Text-, Bild- und Sprachmodellen, die Sie einrichten.** Das README beschreibt sie als KI-Desktop-Begleiter.",
           "In der Aufgabenzentrale arbeiten Agenten im Hintergrund mit MCP-Servern und Agent Skills. Die Computersteuerung verbindet Desktop-Bilderkennung mit Maus-, Tastatur- und Terminal-Werkzeugen, und ein KI-Browser gibt Agenten einen eigenen Browser. Außerdem nennt das README Codeausführung in einer Sandbox, ComfyUI-Steuerung für die Bilderzeugung, eine Wissensbasis und Smart-Home-Steuerung.",
           "Auf der Begleiter-Seite gibt es VRM-3D-Avatare mit eigenen Animationen, einen 2D-Sprechkopf-Modus, eine Anbindung an VTube Studio für Live2D-Modelle, Gruppenchats mit Tavern-Charakterkarten und Langzeitgedächtnis sowie Bots, die in QQ, WeChat, Feishu, DingTalk, Telegram, Discord und Slack oder in Livestreams auf Bilibili, YouTube und Twitch laufen. Ein Erweiterungssystem sowie OpenAI-artige und MCP-Schnittstellen erlauben die Anbindung anderer Software."
         ]
