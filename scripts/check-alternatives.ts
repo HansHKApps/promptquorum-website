@@ -1,6 +1,8 @@
 // Run: npx tsx scripts/check-alternatives.ts (tsx is not a repo dependency; alternatively compile with tsc --ignoreConfig and run the output with node).
 import { localAiApps } from '../src/lib/power-local-llm/apps-barrel'
 import { isRecommendable } from '../src/lib/power-local-llm/alternatives/eligibility'
+import { resolveMatches } from '../src/lib/power-local-llm/alternatives/resolve'
+import { LIST_RULES } from '../src/lib/power-local-llm/alternatives/rules'
 import { ALL_CLOUD_APPS, isLoggableQuery, matchCloudApp } from '../src/lib/power-local-llm/alternatives/match'
 
 let failures = 0
@@ -31,6 +33,17 @@ for (const app of ALL_CLOUD_APPS) {
   for (const text of [app.summary, app.gapNote, ...app.localMatches.map((m) => m.note)]) {
     if (text && LANGS.some((l) => !text[l]?.trim())) fail(`${app.id}: missing translation: ${text.en}`)
   }
+}
+
+// 1d. list rules: ids and hand-listed slugs exist; every list is free of duplicates
+for (const [id, rule] of Object.entries(LIST_RULES)) {
+  if (!ALL_CLOUD_APPS.some((a) => a.id === id)) fail(`rule for unknown cloud app ${id}`)
+  for (const slug of [...(rule.include ?? []), ...(rule.exclude ?? [])]) if (!slugs.has(slug)) fail(`${id}: unknown slug ${slug}`)
+}
+for (const app of ALL_CLOUD_APPS) {
+  const list = resolveMatches(app, localAiApps).map((m) => m.tool.slug)
+  if (new Set(list).size !== list.length) fail(`${app.id}: duplicate in resolved list`)
+  if (process.argv.includes('--print') || process.env.PRINT_LISTS) console.log(`${app.id} (${list.length}): ${list.join(' ')}`)
 }
 
 // 2. matcher behaviour

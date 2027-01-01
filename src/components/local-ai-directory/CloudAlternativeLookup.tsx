@@ -4,10 +4,10 @@ import Link from 'next/link'
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import type { Language } from '@/lib/blog/blogContent'
 import type { ToolRecord } from '@/lib/power-local-llm/apps/types'
-import { isRecommendable } from '@/lib/power-local-llm/alternatives/eligibility'
+import { resolveMatches } from '@/lib/power-local-llm/alternatives/resolve'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import { matchCloudApp, SUPPORTED_APPS, type MatchResult } from '@/lib/power-local-llm/alternatives/match'
-import type { CloudAppCategory, LocalMatch, MatchTier } from '@/lib/power-local-llm/alternatives/types'
+import type { CloudAppCategory, MatchTier } from '@/lib/power-local-llm/alternatives/types'
 import { t, type DirUi } from './directory-ui-client'
 import { featureReviewUrl } from './reviewLinks'
 
@@ -24,18 +24,7 @@ interface Props {
 const STORAGE_KEY = 'pq_alt_lookup_open'
 const WANT_FOR: Record<CloudAppCategory, 'image' | 'audio'> = { image: 'image', voice: 'audio' }
 
-const TIER_ORDER: readonly MatchTier[] = ['closest', 'similar', 'partial']
 const COLLAPSED_COUNT = 8
-
-const TIER_RANK: Record<MatchTier, number> = { closest: 0, similar: 1, partial: 2 }
-
-/** Matches ordered closest → similar → partial, keeping the data's own order within a tier. */
-function rankedMatches(matches: readonly LocalMatch[]): LocalMatch[] {
-  return matches
-    .map((m, i) => ({ m, i }))
-    .sort((a, b) => TIER_RANK[a.m.tier] - TIER_RANK[b.m.tier] || a.i - b.i)
-    .map(({ m }) => m)
-}
 
 function hardwareText(tool: ToolRecord, variesLabel: string): string | null {
   const h = tool.hardware
@@ -55,7 +44,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
   const [selectedId, setSelectedId] = useState<string>(SUPPORTED_APPS[0]?.id ?? '')
   const [expanded, setExpanded] = useState(false)
   const [open, setOpen] = useState(true)
-  const bySlug = useMemo(() => new Map(apps.filter((a) => isRecommendable(a)).map((a) => [a.slug, a])), [apps])
+  const lists = useMemo(() => new Map(SUPPORTED_APPS.map((c) => [c.id, resolveMatches(c, apps)])), [apps])
   const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SUPPORTED_APPS[0]
 
   // Per-viewer convenience only: remember a collapsed panel. Storage may be unavailable, so it never gates rendering.
@@ -123,7 +112,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
     partial: t('altTierPartial', ui),
   }
 
-  const ranked = selected ? rankedMatches(selected.localMatches).filter((m) => bySlug.has(m.slug)) : []
+  const ranked = (selected && lists.get(selected.id)) || []
   const visible = expanded ? ranked : ranked.slice(0, COLLAPSED_COUNT)
 
   return (
@@ -227,7 +216,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                     <span className="min-w-0">
                       <span className="block truncate text-sm font-semibold text-slate-900">{app.name}</span>
                       <span className="block whitespace-nowrap text-xs text-slate-500">
-                        {t('altCountAlternatives', ui, { count: app.localMatches.filter((m) => bySlug.has(m.slug)).length })}
+                        {t('altCountAlternatives', ui, { count: lists.get(app.id)?.length ?? 0 })}
                       </span>
                     </span>
                   </button>
@@ -246,12 +235,11 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
               {ranked.length > 0 && (
                 <ol className="mt-4 grid grid-cols-1 gap-x-8 md:grid-cols-2">
                   {visible.map((m, idx) => {
-                    const tool = bySlug.get(m.slug)
-                    if (!tool) return null
+                    const tool = m.tool
                     const hw = hardwareText(tool, t('altHwVaries', ui))
                     const review = featureReviewUrl(tool.slug, lang)
                     return (
-                      <li key={m.slug} className="flex gap-3 border-b border-slate-200 py-3">
+                      <li key={tool.slug} className="flex gap-3 border-b border-slate-200 py-3">
                         <span
                           aria-hidden="true"
                           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-hub-violet-tint text-sm font-bold text-hub-violet-ink"
@@ -271,10 +259,13 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                           </div>
                           <p className="mt-0.5 line-clamp-2 text-xs text-slate-600">{tool.tagline[lang] ?? tool.tagline.en}</p>
                           <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
-                            <span className="rounded-full border border-slate-200 px-1.5 py-0.5 font-semibold">{tierLabel[m.tier]}</span>
+                            {m.tier && <span className="rounded-full border border-slate-200 px-1.5 py-0.5 font-semibold">{tierLabel[m.tier]}</span>}
+                            {tool.locality === 'hybrid' && (
+                              <span className="rounded-full border border-slate-200 px-1.5 py-0.5 font-semibold">{t('localityHybridShort', ui)}</span>
+                            )}
                             <span>{tool.license}{tool.price !== 'TODO' ? ` · ${tool.price}` : ''}</span>
                             {hw && <span>{t('altHw', ui)}: {hw}</span>}
-                            {m.confidence === 'assumption' && (
+                            {m.uncertain && (
                               <span className="rounded-full border border-slate-300 px-1.5 py-0.5 font-semibold uppercase">
                                 {t('altAssumption', ui)}
                               </span>
@@ -321,6 +312,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                   </span>
                 ))}
               </p>
+              <p className="mt-1 text-xs text-slate-500">{t('altAutoNote', ui)}</p>
               <p className="mt-1 text-xs text-slate-500">{t('altDisclaimer', ui)}</p>
               <button type="button" onClick={() => onBrowseApps(WANT_FOR[selected.category])} className="mt-3 text-sm font-semibold text-hub-violet-ink underline">
                 {t(selected.category === 'image' ? 'altBrowseImage' : 'altBrowseAudio', ui)}
