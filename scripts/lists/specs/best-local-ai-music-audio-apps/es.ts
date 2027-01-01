@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza',
+  title: 'Mejores apps de música y audio con IA local: 11 opciones para canciones, stems y limpieza',
   seoTitle: 'Mejores apps de IA local para música, audio y stems',
-  metaDescription: 'Diez apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.',
-  twitterDescription: '¿Qué app de IA local elegir para música, stems o limpieza de audio? Diez apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.',
-  intro: 'Diez apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} y {app:openutau}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps con la etiqueta music-audio o stem-separation-cleanup.',
+  metaDescription: 'Once apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.',
+  twitterDescription: '¿Qué app de IA local elegir para música, stems o limpieza de audio? Once apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.',
+  intro: 'Once apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: {app:remiqora}, {app:vocal2midi}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} y {app:openutau}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps con la etiqueta music-audio o stem-separation-cleanup.',
   audience: 'Músicos, podcasters y creadores de video que quieren generar música, separar stems o limpiar grabaciones en su propio equipo o teléfono',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de música con IA local',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Diez apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.',
+    one: 'Once apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.',
     plain: 'Estas apps hacen su trabajo en tu propio equipo o teléfono en lugar de en un servicio web. La separación de stems divide una canción terminada en partes como la voz y la batería. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».',
     items: [
       'Generar música: {app:remiqora} o {app:mirli} en un equipo, {app:murmur} en un iPhone. {app:waveprompt} añade bucles y frases cantadas en un Mac o un PC con Windows.',
@@ -123,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau es un editor gratuito con licencia MIT que sintetiza canto a partir de las notas que escribes.** Su [README](https://github.com/stakira/OpenUtau) describe una plataforma abierta de síntesis de canto, sucesora de UTAU, para Windows, macOS y Linux, con fonemizadores, un remuestreador integrado y compatibilidad con los cantantes de IA ENUNU; [el sitio del desarrollador](https://openutau.com) menciona la compatibilidad con DiffSinger.',
       skip: 'Descártala si quieres música terminada a partir de un texto o un programa de mezcla completo: según el README, ofrece solo una mezcla mínima y no sustituye a una DAW. Los bancos de voces tienen sus propios términos; léelos antes de publicar una canción.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'De voz cantada a MIDI con letra',
+      bestFor: 'Convertir una toma cantada en notas con letra',
+      why: '**Vocal2Midi es una herramienta de escritorio gratuita que convierte una grabación de voz en MIDI o en un proyecto de síntesis de canto, con la letra alineada a las notas.** Su [README](https://github.com/Xiantaidu/Vocal2Midi) indica letras en chino, japonés, inglés y cantonés, modelos locales y exportaciones como USTX, VSQX y SVP.',
+      skip: 'No es para ti si buscas un instalador de doble clic: tienes que preparar Python y colocar los modelos, y espera una grabación de voz, no una mezcla completa.',
+    },
   ],
   table: {
-    title: 'Comparación de las 10 opciones',
+    title: 'Comparación de las 11 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

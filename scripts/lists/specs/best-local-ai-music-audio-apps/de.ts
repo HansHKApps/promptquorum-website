@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung',
+  title: 'Beste lokale KI-Musik- und Audio-Apps: 11 Empfehlungen für Songs, Stems und Bereinigung',
   seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Songs und Stems',
-  metaDescription: 'Zehn lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Zehn Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Zehn Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} und {app:openutau}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
+  metaDescription: 'Elf lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Elf Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Elf Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: {app:remiqora}, {app:vocal2midi}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} und {app:openutau}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
   audience: 'Musiker, Podcaster und Videoproduzenten, die auf dem eigenen Computer oder Smartphone Musik erzeugen, Stems trennen oder Aufnahmen bereinigen möchten',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'lokale KI-Musik-Apps',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Zehn lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Elf lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Computer oder Smartphone statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Musik erzeugen: {app:remiqora} oder {app:mirli} am Computer, {app:murmur} auf dem iPhone. {app:waveprompt} ergänzt Loops und Gesangsphrasen auf einem Mac oder Windows-PC.',
@@ -123,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau ist ein kostenloser Editor unter MIT-Lizenz, der aus selbst geschriebenen Noten Gesang synthetisiert.** Die [README](https://github.com/stakira/OpenUtau) beschreibt eine offene Gesangssynthese-Plattform und einen UTAU-Nachfolger für Windows, macOS und Linux mit Phonemizern, eingebautem Resampler und Unterstützung für ENUNU-KI-Sänger; [die Website des Herstellers](https://openutau.com) nennt DiffSinger-Unterstützung.',
       skip: 'Verzichten Sie darauf, wenn Sie fertige Musik aus einem Text-Prompt oder ein vollständiges Mischprogramm wollen: Laut README bietet es nur minimales Mischen und ersetzt keine DAW. Voicebanks haben eigene Bedingungen; lesen Sie diese, bevor Sie einen Song veröffentlichen.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Gesang zu MIDI mit Liedtext',
+      bestFor: 'Eine gesungene Aufnahme als Noten mit Text',
+      why: '**Vocal2Midi ist ein kostenloses Desktop-Werkzeug, das eine Gesangsaufnahme in MIDI oder ein Gesangssynthese-Projekt mit zugeordnetem Text umwandelt.** Die [README](https://github.com/Xiantaidu/Vocal2Midi) nennt Liedtexte auf Chinesisch, Japanisch, Englisch und Kantonesisch, lokale Modelle und Exporte wie USTX, VSQX und SVP.',
+      skip: 'Weniger passend, wenn Sie einen Installer per Doppelklick wollen: Python und Modelle richten Sie selbst ein, und erwartet wird eine Gesangsaufnahme, keine ganze Mischung.',
+    },
   ],
   table: {
-    title: 'Vergleich der 10 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

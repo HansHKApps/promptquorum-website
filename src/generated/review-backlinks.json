@@ -3210,6 +3210,9 @@
     "neuralnote",
     "openutau"
   ],
+  "neuralnote": [
+    "vocal2midi"
+  ],
   "new-api": [
     "apipark",
     "hermes-router",
@@ -3716,6 +3719,9 @@
     "reelsaw",
     "short-video-factory",
     "shotcut"
+  ],
+  "openutau": [
+    "vocal2midi"
   ],
   "openvino": [
     "ctranslate2",
@@ -4919,7 +4925,8 @@
     "sonible-pure-level",
     "sonible-pure-unmask",
     "sonible-smartchain",
-    "sonible-smarteq"
+    "sonible-smarteq",
+    "vocal2midi"
   ],
   "unbagrnd": [
     "rembg"

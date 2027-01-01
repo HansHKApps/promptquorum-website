@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-ai-music-audio-apps/ko'
 // List #26 (wave 1): music and audio. Question answered: "which local app do I pick to generate music, clean up audio or separate stems?"
 // Speech to text and text to speech have their own lists (best-offline-speech-to-text-apps, best-local-text-to-speech-apps); voice cloning is a later list.
 export const en: ListCopy = {
-  title: 'Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup',
+  title: 'Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup',
   seoTitle: 'Best Local AI Music and Audio Apps for Songs and Stems',
-  metaDescription: 'Ten local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.',
-  twitterDescription: 'Which local AI app should you pick for music, stems or audio cleanup? Ten apps that run on your own device, by job and platform, with price and licence from the app records.',
-  intro: 'Ten apps cover most ways to make music, split stems or clean up audio with local AI on your own device: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} and {app:openutau}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged music-audio or stem-separation-cleanup.',
+  metaDescription: 'Eleven local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.',
+  twitterDescription: 'Which local AI app should you pick for music, stems or audio cleanup? Eleven apps that run on your own device, by job and platform, with price and licence from the app records.',
+  intro: 'Eleven apps cover most ways to make music, split stems or clean up audio with local AI on your own device: {app:remiqora}, {app:vocal2midi}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} and {app:openutau}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged music-audio or stem-separation-cleanup.',
   audience: 'Musicians, podcasters and video makers who want to generate music, separate stems or clean up recordings on their own computer or phone',
   readTime: '7 min read',
   primaryTerm: 'local AI music apps',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.',
+    one: 'Eleven local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.',
     plain: 'These apps do their work on your own computer or phone instead of on a web service. Stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.',
     items: [
       'Generate music: {app:remiqora} or {app:mirli} on a computer, {app:murmur} on an iPhone. {app:waveprompt} adds loops and vocal phrases on a Mac or Windows PC.',
@@ -133,9 +133,16 @@ export const en: ListCopy = {
       why: '**OpenUtau is a free, MIT-licensed editor that synthesises singing from the notes you write.** Its [README](https://github.com/stakira/OpenUtau) describes an open singing synthesis platform and UTAU successor for Windows, macOS and Linux, with phonemizers, a built-in resampler and support for ENUNU AI singers, and [the maker’s site](https://openutau.com) lists DiffSinger support.',
       skip: 'Skip it if you want finished music from a text prompt or a full mixing program: the README says it offers minimal mixing and is not a DAW replacement. Voicebanks come with their own terms, so read them before you publish a song.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Sung Vocals to MIDI With Lyrics',
+      bestFor: 'Turning a sung take into notes with lyrics',
+      why: '**Vocal2Midi is a free desktop tool that turns a vocal recording into MIDI or a singing synthesis project with the lyrics aligned to the notes.** Its [README](https://github.com/Xiantaidu/Vocal2Midi) lists Chinese, Japanese, English and Cantonese lyrics, local models and exports including USTX, VSQX and SVP.',
+      skip: 'Skip it if you want a double-click installer: you set up Python and place the models yourself, and it expects a vocal recording, not a full mix.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

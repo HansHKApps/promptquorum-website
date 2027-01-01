@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Singing voice synthesis"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Turning a sung take into notes with lyrics"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Gesangssynthese"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Eine gesungene Aufnahme als Noten mit Text"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Synthèse de voix chantée"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformer une prise chantée en notes avec paroles"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "歌ったテイクを歌詞付きのノートにする"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "把演唱录音变成带词音符"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntesis de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Convertir una toma cantada en notas con letra"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntese de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformar um take cantado em notas com letra"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "تركيب صوت الغناء"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "تحويل أداء غنائي إلى نغمات مع الكلمات"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "노래 목소리 합성"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "부른 테이크를 가사가 있는 음표로 바꾸기"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format`,
-    seoTitle: `Best Local AI Music and Audio Apps for Windows: 9 Picks`,
-    intro: `Nine apps cover the main ways to make music, split stems or repair audio with local AI on a Windows PC: ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('yovoice', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('neural-amp-modeler', 'en')}, ${reviewLink('izotope-rx', 'en')} and ${reviewLink('openutau', 'en')}. This list is for Windows, so it sorts by graphics card, installer and plug-in format; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged music-audio or stem-separation-cleanup.`,
-    metaDescription: `Nine local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
-    twitterDescription: `Which local AI app should you pick for music, stems or audio repair on a Windows PC? Nine apps by graphics card and plug-in format, with price and licence from the app records.`,
+    title: `Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format`,
+    seoTitle: `Best Local AI Music and Audio Apps for Windows: 10 Picks`,
+    intro: `Ten apps cover the main ways to make music, split stems or repair audio with local AI on a Windows PC: ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('vocal2midi', 'en')}, ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('yovoice', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('neural-amp-modeler', 'en')}, ${reviewLink('izotope-rx', 'en')} and ${reviewLink('openutau', 'en')}. This list is for Windows, so it sorts by graphics card, installer and plug-in format; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged music-audio or stem-separation-cleanup.`,
+    metaDescription: `Ten local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
+    twitterDescription: `Which local AI app should you pick for music, stems or audio repair on a Windows PC? Ten apps by graphics card and plug-in format, with price and licence from the app records.`,
     audience: `Windows users who want to generate music, split stems or repair recordings with models that run on their own PC`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Free Guitar Amp Plug-In in VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Paid Audio Repair With VST3, AAX and ARA Plug-Ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Free Editor for Sung Voices on Windows`, anchor: 'pick-openutau' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`, anchor: 'pick-vocal2midi' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by Graphics Card, Installer, Plug-In Format and Licence`, anchor: 'how-to-choose' },
       { label: `All ${N} Music and Audio Apps for Windows in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine local AI music and audio apps are picked for Windows by graphics card, installer and plug-in format, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten local AI music and audio apps are picked for Windows by graphics card, installer and plug-in format, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `These apps do their work on your own PC instead of on a web service. A graphics card (GPU) makes some of them practical, a plug-in runs inside your music software, and stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.` },
         ],
         items: [
@@ -666,9 +703,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want music from a text prompt: you add voicebanks yourself, so read each voicebank’s own terms before you publish a song.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`,
+        content: [
+          `**Vocal2Midi is a free desktop tool that turns a vocal recording into MIDI or a singing synthesis project with the lyrics aligned to the notes.** Its [README](https://github.com/Xiantaidu/Vocal2Midi) lists Chinese, Japanese, English and Cantonese lyrics, local models and exports including USTX, VSQX and SVP.`,
+          `${factsLine('vocal2midi', 'en', LABELS.en)}`,
+          `Skip it if you want a double-click installer: you set up Python and place the models yourself, and it expects a vocal recording, not a full mix.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -752,8 +798,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format`,
-      description: `Nine local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
+      headline: `Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format`,
+      description: `Ten local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -773,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -785,11 +831,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format`,
-    seoTitle: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Tipps`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('yovoice', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('neural-amp-modeler', 'de')}, ${reviewLink('izotope-rx', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
-    metaDescription: `Neun lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
-    twitterDescription: `Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Neun Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.`,
+    title: `Beste lokale KI-Musik- und Audio-Apps für Windows: 10 Empfehlungen nach Grafikkarte und Plug-in-Format`,
+    seoTitle: `Beste lokale KI-Musik- und Audio-Apps für Windows: 10 Tipps`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('vocal2midi', 'de')}, ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('yovoice', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('neural-amp-modeler', 'de')}, ${reviewLink('izotope-rx', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
+    metaDescription: `Zehn lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
+    twitterDescription: `Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Zehn Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Windows-Nutzer, die mit Modellen auf dem eigenen PC Musik erzeugen, Stems trennen oder Aufnahmen reparieren möchten`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -832,7 +878,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Kostenloses Gitarrenverstärker-Plug-in als VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Kostenpflichtige Audio-Reparatur mit VST3-, AAX- und ARA-Plug-ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Kostenloser Editor für Gesangsstimmen unter Windows`, anchor: 'pick-openutau' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`, anchor: 'pick-vocal2midi' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Grafikkarte, Installationspaket, Plug-in-Format und Lizenz wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Musik- und Audio-Apps für Windows im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -847,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diese Apps erledigen ihre Arbeit auf Ihrem eigenen PC statt bei einem Webdienst. Eine Grafikkarte (GPU) macht manche von ihnen erst praktikabel, ein Plug-in läuft innerhalb Ihrer Musiksoftware, und Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -953,9 +1000,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Musik aus einem Textprompt wollen: Sie fügen Voicebanks selbst hinzu; lesen Sie daher die Bedingungen jeder Voicebank, bevor Sie einen Song veröffentlichen.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`,
+        content: [
+          `**Vocal2Midi ist ein kostenloses Desktop-Werkzeug, das eine Gesangsaufnahme in MIDI oder ein Gesangssynthese-Projekt mit zugeordnetem Text umwandelt.** Die [README](https://github.com/Xiantaidu/Vocal2Midi) nennt Liedtexte auf Chinesisch, Japanisch, Englisch und Kantonesisch, lokale Modelle und Exporte wie USTX, VSQX und SVP.`,
+          `${factsLine('vocal2midi', 'de', LABELS.de)}`,
+          `Weniger passend, wenn Sie einen Installer per Doppelklick wollen: Python und Modelle richten Sie selbst ein, und erwartet wird eine Gesangsaufnahme, keine ganze Mischung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1039,8 +1095,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format`,
-      description: `Neun lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
+      headline: `Beste lokale KI-Musik- und Audio-Apps für Windows: 10 Empfehlungen nach Grafikkarte und Plug-in-Format`,
+      description: `Zehn lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1060,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps für Windows: 10 Empfehlungen nach Grafikkarte und Plug-in-Format`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1072,11 +1128,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in`,
+    title: `Meilleures applications de musique et d’audio en IA locale pour Windows : 10 choix selon la carte graphique et le format de plug-in`,
     seoTitle: `Meilleures applis musique et audio IA locale pour Windows`,
-    intro: `Neuf applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer de l’audio avec une IA locale sur un PC Windows : ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('yovoice', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')}, ${reviewLink('izotope-rx', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vise Windows, elle classe donc selon la carte graphique, l’installateur et le format de plug-in ; la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans l’annuaire, et le tableau final recense les ${N} applications Windows classées music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Neuf applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
-    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou la réparation audio sur un PC Windows ? Neuf applications selon la carte graphique et le format de plug-in, avec prix et licence tirés des fiches.`,
+    intro: `Dix applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer de l’audio avec une IA locale sur un PC Windows : ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('vocal2midi', 'fr')}, ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('yovoice', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')}, ${reviewLink('izotope-rx', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vise Windows, elle classe donc selon la carte graphique, l’installateur et le format de plug-in ; la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans l’annuaire, et le tableau final recense les ${N} applications Windows classées music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Dix applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
+    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou la réparation audio sur un PC Windows ? Dix applications selon la carte graphique et le format de plug-in, avec prix et licence tirés des fiches.`,
     audience: `Utilisateurs de Windows qui veulent créer de la musique, séparer des stems ou réparer des enregistrements avec des modèles exécutés sur leur propre PC`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1119,7 +1175,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuit d’ampli de guitare en VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Réparation audio payante avec plug-ins VST3, AAX et ARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Éditeur gratuit de voix chantées sous Windows`, anchor: 'pick-openutau' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`, anchor: 'pick-vocal2midi' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la carte graphique, l’installateur, le format de plug-in et la licence`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de musique et d’audio pour Windows de l’annuaire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1134,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applications de musique et d’audio en IA locale sont choisies pour Windows selon la carte graphique, l’installateur et le format de plug-in, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix applications de musique et d’audio en IA locale sont choisies pour Windows selon la carte graphique, l’installateur et le format de plug-in, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Ces applications font leur travail sur votre propre PC plutôt que sur un service web. Une carte graphique (GPU) rend certaines d’entre elles praticables, un plug-in fonctionne à l’intérieur de votre logiciel de musique, et la séparation de stems découpe un morceau fini en parties comme la voix et la batterie. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1240,9 +1297,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez de la musique à partir d’un texte : vous ajoutez vous-même les voicebanks, alors lisez les conditions propres à chacune avant de publier une chanson.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`,
+        content: [
+          `**Vocal2Midi est un outil de bureau gratuit qui convertit un enregistrement vocal en MIDI ou en projet de synthèse vocale, paroles calées sur les notes.** Son [README](https://github.com/Xiantaidu/Vocal2Midi) annonce des paroles en chinois, japonais, anglais et cantonais, des modèles locaux et des exports comme USTX, VSQX et SVP.`,
+          `${factsLine('vocal2midi', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez un installateur en double-clic : vous configurez Python et placez les modèles vous-même, et l’outil attend une voix, pas un mixage complet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1326,8 +1392,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in`,
-      description: `Neuf applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
+      headline: `Meilleures applications de musique et d’audio en IA locale pour Windows : 10 choix selon la carte graphique et le format de plug-in`,
+      description: `Dix applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1347,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale pour Windows : 10 choix selon la carte graphique et le format de plug-in`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1359,11 +1425,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ`,
-    seoTitle: `Windows向けローカルAI音楽アプリ9選｜作曲・ステム分離`,
-    intro: `WindowsパソコンでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の9つのアプリでほぼカバーできます。${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('yovoice', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストはWindows向けなので、グラフィックスカード、インストーラー、プラグイン形式で整理しています。ほかの端末は[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたWindowsアプリ${N}件をすべて載せています。`,
-    metaDescription: `Windows向けローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
-    twitterDescription: `Windows PCで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。グラフィックスカードとプラグイン形式別に9つを紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `Windows向けローカルAI音楽・オーディオアプリおすすめ10選｜グラフィックスカードとプラグイン形式で選ぶ`,
+    seoTitle: `Windows向けローカルAI音楽アプリ10選｜作曲・ステム分離`,
+    intro: `WindowsパソコンでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の10のアプリでほぼカバーできます。${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('vocal2midi', 'ja')}、${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('yovoice', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストはWindows向けなので、グラフィックスカード、インストーラー、プラグイン形式で整理しています。ほかの端末は[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたWindowsアプリ${N}件をすべて載せています。`,
+    metaDescription: `Windows向けローカルAI音楽・オーディオアプリ10個を紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
+    twitterDescription: `Windows PCで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。グラフィックスカードとプラグイン形式別に10個を紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `自分のパソコン上で動くモデルで、音楽の生成、ステム分離、録音の補修をしたいWindowsユーザー`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1406,7 +1472,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: VST3形式の無料ギターアンププラグイン`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: VST3・AAX・ARAのプラグインがある有料の音声補修ソフト`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Windowsで使える、歌声を作る無料エディター`, anchor: 'pick-openutau' },
-      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`, anchor: 'pick-vocal2midi' },
+      { label: `10の推奨アプリの比較`, anchor: 'picks-table' },
       { label: `グラフィックスカード、インストーラー、プラグイン形式、ライセンスで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向け音楽・オーディオアプリ全${N}件`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1421,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ローカルAIの音楽・オーディオアプリ9つを、グラフィックスカード、インストーラー、プラグイン形式でWindows向けに選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。` },
+          { type: 'one-sentence', text: `ローカルAIの音楽・オーディオアプリ10個を、グラフィックスカード、インストーラー、プラグイン形式でWindows向けに選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。` },
           { type: 'plain-terms', text: `これらのアプリはWebサービスではなく、お使いのパソコン上で処理します。グラフィックスカード（GPU）があると実用的になるものがあり、プラグインは音楽ソフトの中で動き、ステム分離は完成した曲をボーカルやドラムなどのパートに分けます。オンラインの選択肢を持つアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1527,9 +1594,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `テキストから音楽を作りたい場合は見送ってください。ボイスバンクは自分で追加するため、曲を公開する前に各ボイスバンクの利用条件を読んでください。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`,
+        content: [
+          `**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。`,
+          `${factsLine('vocal2midi', 'ja', LABELS.ja)}`,
+          `ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの推奨アプリの比較`,
+        title: `10の推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1613,8 +1689,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ`,
-      description: `Windows向けローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
+      headline: `Windows向けローカルAI音楽・オーディオアプリおすすめ10選｜グラフィックスカードとプラグイン形式で選ぶ`,
+      description: `Windows向けローカルAI音楽・オーディオアプリ10個を紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1634,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAI音楽・オーディオアプリおすすめ10選｜グラフィックスカードとプラグイン形式で選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1646,11 +1722,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择`,
-    seoTitle: `Windows 本地AI音乐与音频应用：作曲分轨9款`,
-    intro: `下面9款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('yovoice', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')}、${reviewLink('izotope-rx', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 ${N} 款 Windows 应用。`,
-    metaDescription: `本文介绍9款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
-    twitterDescription: `在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按显卡和插件格式介绍，价格与许可证来自应用记录。`,
+    title: `Windows 本地AI音乐与音频应用推荐：10款按显卡和插件格式挑选的选择`,
+    seoTitle: `Windows 本地AI音乐与音频应用：作曲分轨10款`,
+    intro: `下面10款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('vocal2midi', 'zh')}、${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('yovoice', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')}、${reviewLink('izotope-rx', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 ${N} 款 Windows 应用。`,
+    metaDescription: `本文介绍10款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
+    twitterDescription: `在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？10款应用按显卡和插件格式介绍，价格与许可证来自应用记录。`,
     audience: `想用在自己电脑上运行的模型生成音乐、分离分轨或修复录音的 Windows 用户`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1693,7 +1769,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: VST3 格式的免费吉他音箱插件`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: 提供 VST3、AAX 和 ARA 插件的付费音频修复软件`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Windows 上用于制作歌声的免费编辑器`, anchor: 'pick-openutau' },
-      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`, anchor: 'pick-vocal2midi' },
+      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按显卡、安装包、插件格式和许可证选择`, anchor: 'how-to-choose' },
       { label: `目录中的全部 ${N} 款 Windows 音乐与音频应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1708,7 +1785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `10款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。` },
           { type: 'plain-terms', text: `这些应用在你自己的电脑上完成工作，而不是在网络服务上。显卡（GPU）让其中一些应用变得实用，插件在你的音乐软件里运行，分轨则把一首成品歌曲拆成人声和鼓等部分。有些应用还提供在线选项，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1814,9 +1891,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想根据文字提示生成音乐，请跳过：音源库需要你自己添加，所以发布歌曲前请先阅读每个音源库自己的条款。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`,
+        content: [
+          `**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。`,
+          `${factsLine('vocal2midi', 'zh', LABELS.zh)}`,
+          `如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9 款推荐应用对比`,
+        title: `10 款推荐应用对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1900,8 +1986,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择`,
-      description: `本文介绍9款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
+      headline: `Windows 本地AI音乐与音频应用推荐：10款按显卡和插件格式挑选的选择`,
+      description: `本文介绍10款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1921,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地AI音乐与音频应用推荐：10款按显卡和插件格式挑选的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1933,11 +2019,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de música y audio con IA local para Windows: 9 opciones según la tarjeta gráfica y el formato de plug-in`,
+    title: `Mejores apps de música y audio con IA local para Windows: 10 opciones según la tarjeta gráfica y el formato de plug-in`,
     seoTitle: `Mejores apps de música y audio con IA local para Windows`,
-    intro: `Nueve apps cubren las principales formas de crear música, separar stems o reparar audio con IA local en un PC con Windows: ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('yovoice', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('neural-amp-modeler', 'es')}, ${reviewLink('izotope-rx', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista es para Windows, así que ordena por tarjeta gráfica, instalador y formato de plug-in; la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) ofrece un panorama más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps de Windows etiquetadas music-audio o stem-separation-cleanup.`,
-    metaDescription: `Nueve apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
-    twitterDescription: `¿Qué app de IA local elegir para música, stems o reparación de audio en un PC con Windows? Nueve apps según la tarjeta gráfica y el formato de plug-in, con precio y licencia de los registros de las apps.`,
+    intro: `Diez apps cubren las principales formas de crear música, separar stems o reparar audio con IA local en un PC con Windows: ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('vocal2midi', 'es')}, ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('yovoice', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('neural-amp-modeler', 'es')}, ${reviewLink('izotope-rx', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista es para Windows, así que ordena por tarjeta gráfica, instalador y formato de plug-in; la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) ofrece un panorama más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps de Windows etiquetadas music-audio o stem-separation-cleanup.`,
+    metaDescription: `Diez apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
+    twitterDescription: `¿Qué app de IA local elegir para música, stems o reparación de audio en un PC con Windows? Diez apps según la tarjeta gráfica y el formato de plug-in, con precio y licencia de los registros de las apps.`,
     audience: `Usuarios de Windows que quieren crear música, separar stems o reparar grabaciones con modelos que se ejecutan en su propio PC`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1980,7 +2066,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuito de amplificador de guitarra en VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Reparación de audio de pago con plug-ins VST3, AAX y ARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Editor gratuito de voces cantadas en Windows`, anchor: 'pick-openutau' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elegir según la tarjeta gráfica, el instalador, el formato de plug-in y la licencia`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de música y audio para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1995,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de música y audio con IA local elegidas para Windows según la tarjeta gráfica, el instalador y el formato de plug-in, con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez apps de música y audio con IA local elegidas para Windows según la tarjeta gráfica, el instalador y el formato de plug-in, con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `Estas apps hacen su trabajo en tu propio PC en lugar de en un servicio web. Una tarjeta gráfica (GPU) hace prácticas a algunas de ellas, un plug-in funciona dentro de tu software de música y la separación de stems divide una canción terminada en partes como la voz y la batería. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2101,9 +2188,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres música a partir de un texto: añades los voicebanks tú mismo, así que lee las condiciones de cada voicebank antes de publicar una canción.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`,
+        content: [
+          `**Vocal2Midi es una herramienta de escritorio gratuita que convierte una grabación de voz en MIDI o en un proyecto de síntesis de canto, con la letra alineada a las notas.** Su [README](https://github.com/Xiantaidu/Vocal2Midi) indica letras en chino, japonés, inglés y cantonés, modelos locales y exportaciones como USTX, VSQX y SVP.`,
+          `${factsLine('vocal2midi', 'es', LABELS.es)}`,
+          `No es para ti si buscas un instalador de doble clic: tienes que preparar Python y colocar los modelos, y espera una grabación de voz, no una mezcla completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2187,8 +2283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de música y audio con IA local para Windows: 9 opciones según la tarjeta gráfica y el formato de plug-in`,
-      description: `Nueve apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
+      headline: `Mejores apps de música y audio con IA local para Windows: 10 opciones según la tarjeta gráfica y el formato de plug-in`,
+      description: `Diez apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2208,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local para Windows: 9 opciones según la tarjeta gráfica y el formato de plug-in`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local para Windows: 10 opciones según la tarjeta gráfica y el formato de plug-in`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -2220,11 +2316,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in`,
+    title: `Melhores apps de música e áudio com IA local para Windows: 10 opções por placa de vídeo e formato de plug-in`,
     seoTitle: `Melhores apps de música e áudio com IA local para Windows`,
-    intro: `Nove apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um PC com Windows: ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('yovoice', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')}, ${reviewLink('izotope-rx', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista é para Windows, então ordena por placa de vídeo, instalador e formato de plug-in; a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os ${N} apps de Windows marcados como music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Nove apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
-    twitterDescription: `Qual app de IA local escolher para música, stems ou reparo de áudio em um PC com Windows? Nove apps por placa de vídeo e formato de plug-in, com preço e licença dos registros dos apps.`,
+    intro: `Dez apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um PC com Windows: ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('vocal2midi', 'pt')}, ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('yovoice', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')}, ${reviewLink('izotope-rx', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista é para Windows, então ordena por placa de vídeo, instalador e formato de plug-in; a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os ${N} apps de Windows marcados como music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Dez apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
+    twitterDescription: `Qual app de IA local escolher para música, stems ou reparo de áudio em um PC com Windows? Dez apps por placa de vídeo e formato de plug-in, com preço e licença dos registros dos apps.`,
     audience: `Usuários de Windows que querem criar música, separar stems ou reparar gravações com modelos que rodam no próprio PC`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2267,7 +2363,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuito de amplificador de guitarra em VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Reparo de áudio pago com plug-ins VST3, AAX e ARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Editor gratuito de vozes cantadas no Windows`, anchor: 'pick-openutau' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolher por placa de vídeo, instalador, formato de plug-in e licença`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de música e áudio para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2282,7 +2379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de música e áudio com IA local escolhidos para Windows por placa de vídeo, instalador e formato de plug-in, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez apps de música e áudio com IA local escolhidos para Windows por placa de vídeo, instalador e formato de plug-in, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Estes apps fazem o trabalho no seu próprio PC em vez de em um serviço web. Uma placa de vídeo (GPU) torna alguns deles práticos, um plug-in roda dentro do seu software de música e a separação de stems divide uma música pronta em partes como voz e bateria. Alguns apps também oferecem opções on-line, então confira a coluna «Execução».` },
         ],
         items: [
@@ -2388,9 +2485,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você quer música a partir de um texto: você adiciona os voicebanks por conta própria, então leia os termos de cada voicebank antes de publicar uma música.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`,
+        content: [
+          `**O Vocal2Midi é uma ferramenta gratuita para computador que converte uma gravação de voz em MIDI ou em um projeto de síntese de canto, com a letra alinhada às notas.** O [README](https://github.com/Xiantaidu/Vocal2Midi) informa letras em chinês, japonês, inglês e cantonês, modelos locais e exportações como USTX, VSQX e SVP.`,
+          `${factsLine('vocal2midi', 'pt', LABELS.pt)}`,
+          `Evite se você quer um instalador de duplo clique: é preciso preparar o Python e colocar os modelos, e a ferramenta espera uma voz, não uma mixagem completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2474,8 +2580,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in`,
-      description: `Nove apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
+      headline: `Melhores apps de música e áudio com IA local para Windows: 10 opções por placa de vídeo e formato de plug-in`,
+      description: `Dez apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2495,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local para Windows: 10 opções por placa de vídeo e formato de plug-in`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -2507,11 +2613,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
-    seoTitle: `أفضل 9 تطبيقات موسيقى وصوت محلية لنظام Windows`,
-    intro: `تسعة تطبيقات تغطي أهم طرق إنشاء الموسيقى أو فصل المسارات أو إصلاح الصوت بالذكاء الاصطناعي المحلي على حاسوب Windows: ${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('yovoice', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('openutau', 'ar')}. هذه القائمة لنظام Windows، لذلك ترتّب التطبيقات حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة؛ وتعرض [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) صورة أوسع. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Windows الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
-    metaDescription: `تسعة تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
-    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار على حاسوب Windows للموسيقى أو فصل المسارات أو إصلاح الصوت؟ تسعة تطبيقات حسب بطاقة الرسوميات وصيغة الإضافة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
+    seoTitle: `أفضل 10 تطبيقات موسيقى وصوت محلية لنظام Windows`,
+    intro: `عشرة تطبيقات تغطي أهم طرق إنشاء الموسيقى أو فصل المسارات أو إصلاح الصوت بالذكاء الاصطناعي المحلي على حاسوب Windows: ${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('vocal2midi', 'ar')} و${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('yovoice', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('openutau', 'ar')}. هذه القائمة لنظام Windows، لذلك ترتّب التطبيقات حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة؛ وتعرض [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) صورة أوسع. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Windows الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
+    metaDescription: `عشرة تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
+    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار على حاسوب Windows للموسيقى أو فصل المسارات أو إصلاح الصوت؟ عشرة تطبيقات حسب بطاقة الرسوميات وصيغة الإضافة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `مستخدمو Windows الذين يريدون إنشاء الموسيقى أو فصل المسارات أو إصلاح التسجيلات بنماذج تعمل على حاسوبهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2554,6 +2660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: إضافة مجانية لمضخم الغيتار بصيغة VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: إصلاح صوت مدفوع بإضافات VST3 وAAX وARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: محرر مجاني للأصوات المغنّاة على Windows`, anchor: 'pick-openutau' },
+      { label: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`, anchor: 'pick-vocal2midi' },
       { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة والترخيص`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الموسيقى والصوت لنظام Windows في الدليل (${N})`, anchor: 'all-apps' },
@@ -2569,7 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي اختيرت لنظام Windows حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة، مع السعر والمنصات والترخيص من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `عشرة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي اختيرت لنظام Windows حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة، مع السعر والمنصات والترخيص من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `تؤدي هذه التطبيقات عملها على حاسوبك بدل خدمة ويب. تجعل بطاقة الرسوميات (GPU) بعضها عمليًا، وتعمل الإضافة داخل برنامج الموسيقى لديك، ويقسّم فصل المسارات أغنية جاهزة إلى أجزاء مثل الصوت والطبول. وتقدّم بعض التطبيقات خيارات عبر الإنترنت أيضًا، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2675,6 +2782,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت موسيقى من نص: أنت تضيف حزم الأصوات (voicebanks) بنفسك، فاقرأ شروط كل حزمة قبل نشر أغنية.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`,
+        content: [
+          `**‏Vocal2Midi أداة مكتبية مجانية تحوّل تسجيلًا صوتيًا إلى MIDI أو مشروع غناء اصطناعي مع مطابقة الكلمات للنغمات.** يذكر ملف [README](https://github.com/Xiantaidu/Vocal2Midi) كلمات بالصينية واليابانية والإنجليزية والكانتونية ونماذج محلية وتصديرًا إلى USTX وVSQX وSVP.`,
+          `${factsLine('vocal2midi', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن أردت مثبّتًا بنقرة مزدوجة: عليك إعداد Python ووضع النماذج بنفسك، وهي تتوقع صوتًا غنائيًا لا مزيجًا كاملًا.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
         title: `مقارنة الخيارات التسعة`,
@@ -2761,8 +2877,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
-      description: `تسعة تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
+      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
+      description: `عشرة تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2782,7 +2898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -2794,11 +2910,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선`,
-    seoTitle: `Windows용 로컬 AI 음악·오디오 앱 추천: 9선`,
-    intro: `Windows PC에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('yovoice', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 Windows 전용이므로 그래픽 카드, 설치 파일, 플러그인 형식에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Windows 앱 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `Windows용 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
-    twitterDescription: `Windows PC에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 그래픽 카드와 플러그인 형식별 9개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.`,
+    title: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 10선`,
+    seoTitle: `Windows용 로컬 AI 음악·오디오 앱 추천: 10선`,
+    intro: `Windows PC에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 10개 앱으로 대부분 해결됩니다. ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('vocal2midi', 'ko')}, ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('yovoice', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 Windows 전용이므로 그래픽 카드, 설치 파일, 플러그인 형식에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Windows 앱 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `Windows용 로컬 AI 음악·오디오 앱 10개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
+    twitterDescription: `Windows PC에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 그래픽 카드와 플러그인 형식별 10개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.`,
     audience: `자신의 PC에서 실행되는 모델로 음악을 만들고 스템을 분리하거나 녹음을 복원하려는 Windows 사용자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2841,7 +2957,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: VST3 형식의 무료 기타 앰프 플러그인`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: VST3, AAX, ARA 플러그인을 갖춘 유료 오디오 복원 소프트웨어`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Windows에서 쓰는 무료 노래 목소리 편집기`, anchor: 'pick-openutau' },
-      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`, anchor: 'pick-vocal2midi' },
+      { label: `추천 앱 10개 비교`, anchor: 'picks-table' },
       { label: `그래픽 카드, 설치 파일, 플러그인 형식, 라이선스로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 음악·오디오 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2856,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows용 로컬 AI 음악·오디오 앱 9개를 그래픽 카드, 설치 파일, 플러그인 형식에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Windows용 로컬 AI 음악·오디오 앱 10개를 그래픽 카드, 설치 파일, 플러그인 형식에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `이 앱들은 웹 서비스가 아니라 사용자의 PC에서 작업을 처리합니다. 그래픽 카드(GPU)가 있으면 실용적인 앱이 있고, 플러그인은 음악 소프트웨어 안에서 실행되며, 스템 분리는 완성된 곡을 보컬, 드럼 같은 부분으로 나누는 것입니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.` },
         ],
         items: [
@@ -2962,9 +3079,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `텍스트 프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 보이스뱅크는 직접 추가해야 하므로, 곡을 공개하기 전에 각 보이스뱅크의 이용 조건을 읽으십시오.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`,
+        content: [
+          `**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.`,
+          `${factsLine('vocal2midi', 'ko', LABELS.ko)}`,
+          `더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 9개 비교`,
+        title: `추천 앱 10개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3048,8 +3174,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선`,
-      description: `Windows용 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
+      headline: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 10선`,
+      description: `Windows용 로컬 AI 음악·오디오 앱 10개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3069,7 +3195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 10선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
