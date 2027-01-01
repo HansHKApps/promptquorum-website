@@ -1,7 +1,7 @@
 // Local AI App Directory — eSearch: screenshot OCR and translation tool (layer: desktop screenshot utility)
 // Added 2026-12-25. Facts verified 2026-12-25 against esearch-app.netlify.app and the GitHub repo xushengfeng/eSearch
 // (README, GPL-3.0 LICENSE, Releases, commits, docs/use/ai.md, issues #535 and #541, src/main/defaultSetting.ts and
-// src/renderer/editor/editor.ts at tag 15.8.0). Release 15.8.0 published 2026-11-11; newest substantive commit 2026-12-23.
+// src/renderer/editor/editor.ts at tag 15.8.0). Release 15.8.0 published 2026-11-11; newest commit 2026-12-25 (re-read 2027-01-01).
 // No country stated. No hands-on testing by PromptQuorum.
 
 import type { ToolRecord } from './types'
@@ -43,12 +43,12 @@ export const app: ToolRecord = {
   compare: { inputFormats: 'Screen captures, images', ocr: true, localEngine: true, ollama: true }, // repo docs, read 2026-12-25
   reviewSlug: 'esearch-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '15.8.0',
     versionSourceUrl: 'https://github.com/xushengfeng/eSearch/releases/latest',
   },
   verdict: 'For users who want screenshot OCR and translation on three desktop systems; per the 15.8.0 source code the defaults can open a recognised line in a web search or translator, so change them before capturing private text.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/xushengfeng/eSearch/commits/master',
 }
