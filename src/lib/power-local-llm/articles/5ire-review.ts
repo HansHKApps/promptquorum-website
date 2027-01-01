@@ -14,7 +14,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-en.webp",
     title: "5ire Review: Free MCP Client With a Local Knowledge Base",
     seoTitle: "5ire Review: Free MCP Client With a Local Knowledge Base",
     intro: "5ire is a free desktop AI assistant and MCP client for macOS, Windows and Linux. It connects to cloud providers and Ollama, runs tools through MCP servers and keeps a local knowledge base. This review covers setup, local features, the licence and privacy statements.",
@@ -121,7 +120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Licence: Apache 2.0 with additional conditions; a commercial licence is needed for some uses, such as serving more than 10 users with a modified version.",
+          "Licence: Apache 2.0 with additional conditions; a commercial licence is needed for some uses, such as distributing modified code to enterprise clients with more than 10 users.",
           "Providers: OpenAI, Azure, Anthropic, Google, Mistral, Doubao, Grok, DeepSeek, Ollama and others.",
           "Local knowledge base: bge-m3 embeddings; docx, xlsx, pptx, pdf, txt and csv files.",
           "Privacy policy: data stays on the device, with anonymous error and usage reports through Axiom and Sentry.",
@@ -401,7 +400,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-de.webp",
     title: "5ire Review: MCP-Client mit lokaler Wissensbasis, gratis",
     seoTitle: "5ire Review: MCP-Client mit lokaler Wissensbasis, gratis",
     intro: "5ire ist ein kostenloser Desktop-KI-Assistent und MCP-Client für macOS, Windows und Linux. Er verbindet sich mit Cloud-Anbietern und Ollama, führt Werkzeuge über MCP-Server aus und pflegt eine lokale Wissensbasis. Diese Rezension behandelt Einrichtung, lokale Funktionen, Lizenz und Datenschutzaussagen.",
@@ -508,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Lizenz: Apache 2.0 mit Zusatzbedingungen; für manche Nutzungen ist eine kommerzielle Lizenz nötig, etwa beim Betrieb einer modifizierten Version für mehr als 10 Nutzer.",
+          "Lizenz: Apache 2.0 mit Zusatzbedingungen; für manche Nutzungen ist eine kommerzielle Lizenz nötig, etwa bei der Weitergabe geänderten Codes an Unternehmenskunden mit mehr als 10 Nutzern.",
           "Anbieter: OpenAI, Azure, Anthropic, Google, Mistral, Doubao, Grok, DeepSeek, Ollama und weitere.",
           "Lokale Wissensbasis: bge-m3-Embeddings; Dateien in docx, xlsx, pptx, pdf, txt und csv.",
           "Datenschutzerklärung: Daten bleiben auf dem Gerät, mit anonymen Fehler- und Nutzungsberichten über Axiom und Sentry.",
@@ -781,7 +779,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-es.webp",
     title: "5ire reseña: cliente MCP gratis con documentos en local",
     seoTitle: "5ire reseña: cliente MCP gratis con documentos en local",
     intro: "5ire es un asistente de IA de escritorio y cliente MCP gratuito para macOS, Windows y Linux. Se conecta a proveedores en la nube y a Ollama, ejecuta herramientas mediante servidores MCP y mantiene una base de conocimiento local. Esta reseña cubre la instalación, las funciones locales, la licencia y las declaraciones de privacidad.",
@@ -888,7 +885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Licencia: Apache 2.0 con condiciones adicionales; algunos usos requieren una licencia comercial, como servir a más de 10 usuarios con una versión modificada.",
+          "Licencia: Apache 2.0 con condiciones adicionales; algunos usos requieren una licencia comercial, como distribuir código modificado a clientes empresariales con más de 10 usuarios.",
           "Proveedores: OpenAI, Azure, Anthropic, Google, Mistral, Doubao, Grok, DeepSeek, Ollama y otros.",
           "Base de conocimiento local: embeddings bge-m3; archivos docx, xlsx, pptx, pdf, txt y csv.",
           "Política de privacidad: los datos se quedan en el dispositivo, con informes anónimos de errores y uso mediante Axiom y Sentry.",
@@ -1161,7 +1158,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-fr.webp",
     title: "5ire avis : client MCP gratuit avec documents en local",
     seoTitle: "5ire avis : client MCP gratuit avec documents en local",
     intro: "5ire est un assistant IA de bureau et client MCP gratuit pour macOS, Windows et Linux. Il se connecte à des fournisseurs cloud et à Ollama, exécute des outils via des serveurs MCP et tient une base de connaissances locale. Cet avis couvre l’installation, les fonctions locales, la licence et les déclarations de confidentialité.",
@@ -1268,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Licence : Apache 2.0 avec conditions supplémentaires ; une licence commerciale est requise pour certains usages, par exemple servir plus de 10 utilisateurs avec une version modifiée.",
+          "Licence : Apache 2.0 avec conditions supplémentaires ; une licence commerciale est requise pour certains usages, par exemple distribuer du code modifié à des entreprises clientes de plus de 10 utilisateurs.",
           "Fournisseurs : OpenAI, Azure, Anthropic, Google, Mistral, Doubao, Grok, DeepSeek, Ollama et d’autres.",
           "Base de connaissances locale : embeddings bge-m3 ; fichiers docx, xlsx, pptx, pdf, txt et csv.",
           "Politique de confidentialité : les données restent sur l’appareil, avec des rapports anonymes d’erreurs et d’usage via Axiom et Sentry.",
@@ -1541,7 +1537,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-ja.webp",
     title: "5ireレビュー：ローカル知識ベース付き無料MCPクライアント",
     seoTitle: "5ireレビュー：ローカル知識ベース付き無料MCPクライアント",
     intro: "5ireはmacOS、Windows、Linux向けの無料のデスクトップAIアシスタント兼MCPクライアントです。クラウドのプロバイダーとOllamaに接続し、MCPサーバー経由でツールを実行し、ローカルの知識ベースを持ちます。このレビューでは導入手順、ローカル機能、ライセンス、プライバシーに関する記述を扱います。",
@@ -1648,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "ライセンス：追加条件付きのApache 2.0。改変版を10人超に提供する場合など、一部の用途には商用ライセンスが必要。",
+          "ライセンス：追加条件付きのApache 2.0。改変コードを10人超の企業顧客へ配布する場合など、一部の用途には商用ライセンスが必要。",
           "プロバイダー：OpenAI、Azure、Anthropic、Google、Mistral、Doubao、Grok、DeepSeek、Ollamaなど。",
           "ローカル知識ベース：bge-m3埋め込み。docx、xlsx、pptx、pdf、txt、csvに対応。",
           "プライバシーポリシー：データは端末内に保存。匿名のエラー・利用レポートはAxiomとSentry経由。",
@@ -1921,7 +1916,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-zh.webp",
     title: "5ire 评测：带本地知识库的免费 MCP 客户端",
     seoTitle: "5ire 评测：带本地知识库的免费 MCP 客户端",
     intro: "5ire 是适用于 macOS、Windows 和 Linux 的免费桌面 AI 助手和 MCP 客户端。它可连接云端服务商和 Ollama，通过 MCP 服务器运行工具，并带有本地知识库。本评测涵盖安装、本地功能、许可和隐私说明。",
@@ -2028,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "许可：附加条件的 Apache 2.0；某些用途需要商业许可，例如用修改版为超过 10 名用户提供服务。",
+          "许可：附加条件的 Apache 2.0；某些用途需要商业许可，例如向超过 10 名用户的企业客户分发修改后的代码。",
           "服务商：OpenAI、Azure、Anthropic、Google、Mistral、豆包、Grok、DeepSeek、Ollama 等。",
           "本地知识库：bge-m3 嵌入；支持 docx、xlsx、pptx、pdf、txt 和 csv 文件。",
           "隐私政策：数据保存在设备上，匿名错误与使用报告通过 Axiom 和 Sentry 发送。",
@@ -2301,7 +2295,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-pt.webp",
     title: "5ire análise: cliente MCP grátis com documentos locais",
     seoTitle: "5ire análise: cliente MCP grátis com documentos locais",
     intro: "O 5ire é um assistente de IA de desktop e cliente MCP gratuito para macOS, Windows e Linux. Conecta-se a provedores na nuvem e ao Ollama, executa ferramentas por servidores MCP e mantém uma base de conhecimento local. Esta análise trata da instalação, dos recursos locais, da licença e das declarações de privacidade.",
@@ -2408,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Licença: Apache 2.0 com condições adicionais; alguns usos exigem licença comercial, como atender mais de 10 usuários com uma versão modificada.",
+          "Licença: Apache 2.0 com condições adicionais; alguns usos exigem licença comercial, como distribuir código modificado a clientes corporativos com mais de 10 usuários.",
           "Provedores: OpenAI, Azure, Anthropic, Google, Mistral, Doubao, Grok, DeepSeek, Ollama e outros.",
           "Base de conhecimento local: embeddings bge-m3; arquivos docx, xlsx, pptx, pdf, txt e csv.",
           "Política de privacidade: os dados ficam no dispositivo, com relatórios anônimos de erros e uso via Axiom e Sentry.",
@@ -2681,7 +2674,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-ar.webp",
     title: "مراجعة 5ire: عميل MCP مجاني مع قاعدة معرفة محلية",
     seoTitle: "مراجعة 5ire: عميل MCP مجاني مع قاعدة معرفة محلية",
     intro: "5ire مساعد ذكاء اصطناعي وعميل MCP مجاني لسطح المكتب على macOS وWindows وLinux. يتصل بمزودين سحابيين وبـ Ollama، ويشغّل الأدوات عبر خوادم MCP، ويحتفظ بقاعدة معرفة محلية. تغطي هذه المراجعة التثبيت والميزات المحلية والترخيص وبيانات الخصوصية.",
@@ -2788,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "الترخيص: Apache 2.0 بشروط إضافية؛ بعض الاستخدامات تتطلب ترخيصًا تجاريًا، مثل خدمة أكثر من 10 مستخدمين بنسخة معدّلة.",
+          "الترخيص: Apache 2.0 بشروط إضافية؛ بعض الاستخدامات تتطلب ترخيصًا تجاريًا، مثل توزيع شيفرة معدّلة على عملاء مؤسسات بأكثر من 10 مستخدمين.",
           "المزودون: OpenAI وAzure وAnthropic وGoogle وMistral وDoubao وGrok وDeepSeek وOllama وغيرهم.",
           "قاعدة المعرفة المحلية: تضمينات bge-m3؛ ملفات docx وxlsx وpptx وpdf وtxt وcsv.",
           "سياسة الخصوصية: تبقى البيانات على الجهاز، مع تقارير مجهولة للأخطاء والاستخدام عبر Axiom وSentry.",
@@ -3061,7 +3053,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-22",
     next_refresh_due: "2027-06-22",
     theme: "Overview & Reference",
-    heroImage: "/images/5ire-review-hero-ko.webp",
     title: "5ire 리뷰: 로컬 지식 베이스를 갖춘 무료 MCP 클라이언트",
     seoTitle: "5ire 리뷰: 로컬 지식 베이스를 갖춘 무료 MCP 클라이언트",
     intro: "5ire는 macOS, Windows, Linux용 무료 데스크톱 AI 어시스턴트이자 MCP 클라이언트입니다. 클라우드 제공업체와 Ollama에 연결하고, MCP 서버로 도구를 실행하며, 로컬 지식 베이스를 갖추고 있습니다. 이 리뷰는 설치, 로컬 기능, 라이선스, 개인정보 관련 설명을 다룹니다.",
@@ -3168,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "라이선스: 추가 조건이 있는 Apache 2.0. 수정본으로 10명을 넘는 사용자를 지원하는 등 일부 용도에는 상용 라이선스가 필요합니다.",
+          "라이선스: 추가 조건이 있는 Apache 2.0. 10명을 넘는 기업 고객에게 수정 코드를 배포하는 경우처럼 일부 용도에는 상용 라이선스가 필요합니다.",
           "제공업체: OpenAI, Azure, Anthropic, Google, Mistral, Doubao, Grok, DeepSeek, Ollama 등.",
           "로컬 지식 베이스: bge-m3 임베딩, docx, xlsx, pptx, pdf, txt, csv 파일.",
           "개인정보 처리방침: 데이터는 기기에 남으며 익명 오류·사용 보고는 Axiom과 Sentry를 통해 전송됩니다.",
