@@ -1174,6 +1174,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'ai-go': 'ai-go',
   'fully-local-transcribe': 'fully-local-transcribe',
   'kea-voice': 'kea-voice',
+  'local-transcriber': 'local-transcriber',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

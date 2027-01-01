@@ -1254,6 +1254,7 @@ import { app as app_cedesk } from './apps/cedesk'
 import { app as app_ai_go } from './apps/ai-go'
 import { app as app_fully_local_transcribe } from './apps/fully-local-transcribe'
 import { app as app_kea_voice } from './apps/kea-voice'
+import { app as app_local_transcriber } from './apps/local-transcriber'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2496,6 +2497,7 @@ export const localAiApps: ToolRecord[] = [
   app_ai_go,
   app_fully_local_transcribe,
   app_kea_voice,
+  app_local_transcriber,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

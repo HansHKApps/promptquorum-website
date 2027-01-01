@@ -1828,6 +1828,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'ai-go-review',
   'fully-local-transcribe-review',
   'kea-voice-review',
+  'local-transcriber-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

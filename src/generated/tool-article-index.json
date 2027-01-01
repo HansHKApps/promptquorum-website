@@ -6268,7 +6268,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 44,
+    "totalCount": 45,
     "capped": true
   },
   "Voz": {
@@ -20153,6 +20153,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-transcriber-review",
+        "title": "Local Transcriber Review: Free Open Source With a Glossary",
+        "url": "/power-local-llm/local-transcriber-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "uncensored-ai-writing-cloud",
         "title": "Best Uncensored AI Writing Tools in the Cloud 2027: 5 Services Compared for Adult Fiction",
         "url": "/power-local-llm/uncensored-ai-writing-cloud",
@@ -20174,17 +20182,9 @@
         "url": "/power-local-llm/heynixi-review",
         "dateModified": "2026-12-30",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cedesk-review",
-        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
-        "url": "/power-local-llm/cedesk-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 628,
+    "totalCount": 629,
     "capped": true
   },
   "Qdrant": {
@@ -51213,14 +51213,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
-        "url": "/power-local-llm/refto-review",
+        "slug": "local-transcriber-review",
+        "title": "Local Transcriber Review: Free Open Source With a Glossary",
+        "url": "/power-local-llm/local-transcriber-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 1079,
+    "totalCount": 1080,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55532,6 +55532,28 @@
         "slug": "kea-voice-review",
         "title": "Kea Voice Review: Click a Minute to Hear the Moment",
         "url": "/power-local-llm/kea-voice-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Local Transcriber": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-transcriber-review",
+        "title": "Local Transcriber Review: Free Open Source With a Glossary",
+        "url": "/power-local-llm/local-transcriber-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       },

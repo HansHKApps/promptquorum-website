@@ -6188,5 +6188,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "kea-voice-review",
     "url": "/power-local-llm/kea-voice-review"
+  },
+  "local-transcriber": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-transcriber-review",
+    "url": "/power-local-llm/local-transcriber-review"
   }
 }
