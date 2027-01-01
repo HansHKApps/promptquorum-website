@@ -72,13 +72,21 @@ const cases: Array<[string, string]> = [
   ['Descript', 'descript'],
   ['amazon polly', 'amazon-polly'],
   ['elevenlabz', 'elevenlabs'],
+  ['ChatGPT', 'chatgpt'],
+  ['chatgpt images', 'chatgpt-images'],
+  ['chatgpt voice', 'openai-tts'],
+  ['wispr flow', 'wispr-flow'],
+  ['GitHub Copilot', 'github-copilot'],
+  ['notion ai', 'notion'],
+  ['google translate', 'deepl'],
+  ['bolt.new', 'lovable'],
 ]
 for (const [q, id] of cases) {
   const r = matchCloudApp(q)
   if (r.kind !== 'hit' || r.app.id !== id) fail(`"${q}" expected ${id}, got ${JSON.stringify(r.kind === 'hit' ? r.app.id : r)}`)
 }
-for (const q of ['chatgpt', 'Canva', 'Notion AI', 'gemini', 'openai', 'whisper', 'suno']) {
-  if (matchCloudApp(q).kind !== 'miss') fail(`"${q}" should be a miss (pilot is image-only; plain chat apps are out of scope)`)
+for (const q of ['Canva', 'gemini', 'openai', 'whisper', 'copilot', 'claude']) {
+  if (matchCloudApp(q).kind !== 'miss') fail(`"${q}" should be a miss (unmapped or ambiguous name)`)
 }
 if (matchCloudApp('').kind !== 'invalid') fail('empty query should be invalid')
 
