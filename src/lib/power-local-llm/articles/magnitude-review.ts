@@ -7,31 +7,31 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  "en": {
-    "originalSource": "https://magnitude.dev",
-    "nugget": {
-      "angle": "models bigger than your graphics memory",
-      "fact": "Magnitude spreads models across GPU memory, RAM and SSD and streams sparse MoE experts so models can exceed GPU memory (maker).",
-      "sourceUrl": "https://github.com/magnitudedev/magnitude#readme",
-      "readDate": "2027-01-01"
+  en: {
+    originalSource: "https://magnitude.dev",
+    nugget: {
+      angle: "models bigger than your graphics memory",
+      fact: "Magnitude spreads models across GPU memory, RAM and SSD and streams sparse MoE experts so models can exceed GPU memory (maker).",
+      sourceUrl: "https://github.com/magnitudedev/magnitude#readme",
+      readDate: "2027-01-01"
     },
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM Review: Run Models Bigger Than Your GPU",
-    "seoTitle": "Magnitude LLM Review: Run Models Bigger Than Your GPU",
-    "intro": "[Magnitude](https://magnitude.dev) is a free, Apache 2.0 inference engine and desktop app. Its standout, according to its maker: it spreads a model across GPU memory, system RAM and SSD, so large mixture-of-experts models can run on ordinary Macs and PCs.",
-    "metaDescription": "Magnitude LLM review: free engine that streams models from RAM and SSD so they can exceed GPU memory. Setup, hardware limits and common mistakes.",
-    "twitterDescription": "Magnitude LLM review: run models larger than your graphics memory and connect your coding agent in one click. Free and Apache 2.0.",
-    "audience": "People who want to run open models on their own Mac or PC and need to know the system limits, the privacy position and the known problems before they install Magnitude.",
-    "readTime": "5 min read",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM Review: Run Models Bigger Than Your GPU",
+    seoTitle: "Magnitude LLM Review: Run Models Bigger Than Your GPU",
+    intro: "[Magnitude](https://magnitude.dev) is a free, Apache 2.0 inference engine and desktop app. Its standout, according to its maker: it spreads a model across GPU memory, system RAM and SSD, so large mixture-of-experts models can run on ordinary Macs and PCs.",
+    metaDescription: "Magnitude LLM review: free engine that streams models from RAM and SSD so they can exceed GPU memory. Setup, hardware limits and common mistakes.",
+    twitterDescription: "Magnitude LLM review: run models larger than your graphics memory and connect your coding agent in one click. Free and Apache 2.0.",
+    audience: "People who want to run open models on their own Mac or PC and need to know the system limits, the privacy position and the known problems before they install Magnitude.",
+    readTime: "5 min read",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude review",
       "magnitude inference engine",
       "magnitude local ai",
@@ -39,109 +39,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "magnitude dev download",
       "run large models from ssd"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**Magnitude runs models bigger than your graphics memory by streaming parts of them from RAM and SSD, [according to its maker](https://github.com/magnitudedev/magnitude#readme).** It is free and open source, has a desktop app for macOS, Windows and Linux, and connects coding agents such as Codex, Claude Code and OpenCode with one click.",
-    "quickAnswerTop": {
-      "en": {
-        "question": "Is Magnitude LLM worth trying?",
-        "answer": "Yes, if you want to use a model that is larger than your graphics memory with a coding agent on your own machine. Per the maker, Magnitude keeps the busiest parts on the GPU and streams the rest from RAM and SSD.",
-        "bullets": [
+    leadAnswerBlock: "**Magnitude runs models bigger than your graphics memory by streaming parts of them from RAM and SSD, [according to its maker](https://github.com/magnitudedev/magnitude#readme).** It is free and open source, has a desktop app for macOS, Windows and Linux, and connects coding agents such as Codex, Claude Code and OpenCode with one click.",
+    quickAnswerTop: {
+      en: {
+        question: "Is Magnitude LLM worth trying?",
+        answer: "Yes, if you want to use a model that is larger than your graphics memory with a coding agent on your own machine. Per the maker, Magnitude keeps the busiest parts on the GPU and streams the rest from RAM and SSD.",
+        bullets: [
           "Runs on Apple Silicon (Metal), NVIDIA Ampere and newer (CUDA), Vulkan 1.3 GPUs or CPU only.",
           "A fast NVMe SSD matters when a model spills to disk.",
           "Any GGUF model in a supported family, including ones you already have in LM Studio or Ollama."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "Quick Answer",
-        "anchor": "quick-answer"
+        label: "Quick Answer",
+        anchor: "quick-answer"
       },
       {
-        "label": "Get It",
-        "anchor": "get-it"
+        label: "Get It",
+        anchor: "get-it"
       },
       {
-        "label": "What Is Magnitude?",
-        "anchor": "what-is-magnitude"
+        label: "What Is Magnitude?",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Set Up Magnitude",
-        "anchor": "setup"
+        label: "Set Up Magnitude",
+        anchor: "setup"
       },
       {
-        "label": "Hardware Requirements",
-        "anchor": "hardware-requirements"
+        label: "Hardware Requirements",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Local Models in the Magnitude Catalog",
-        "anchor": "local-models"
+        label: "Local Models in the Magnitude Catalog",
+        anchor: "local-models"
       },
       {
-        "label": "Features and API",
-        "anchor": "key-features"
+        label: "Features and API",
+        anchor: "key-features"
       },
       {
-        "label": "Usage Examples",
-        "anchor": "usage-examples"
+        label: "Usage Examples",
+        anchor: "usage-examples"
       },
       {
-        "label": "Before You Install",
-        "anchor": "before-you-install"
+        label: "Before You Install",
+        anchor: "before-you-install"
       },
       {
-        "label": "Common Mistakes",
-        "anchor": "common-mistakes"
+        label: "Common Mistakes",
+        anchor: "common-mistakes"
       },
       {
-        "label": "Competitors and Alternatives",
-        "anchor": "vs-alternatives"
+        label: "Competitors and Alternatives",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "Frequently Asked Questions",
-        "anchor": "faq"
+        label: "Frequently Asked Questions",
+        anchor: "faq"
       },
       {
-        "label": "Verdict",
-        "anchor": "verdict"
+        label: "Verdict",
+        anchor: "verdict"
       },
       {
-        "label": "Sources",
-        "anchor": "sources"
+        label: "Sources",
+        anchor: "sources"
       },
       {
-        "label": "Related Reading",
-        "anchor": "related-reading"
+        label: "Related Reading",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "TL;DR",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "TL;DR",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "Magnitude runs models bigger than your graphics memory by streaming parts of them from RAM and SSD, according to its maker."
+            type: "one-sentence",
+            text: "Magnitude runs models bigger than your graphics memory by streaming parts of them from RAM and SSD, according to its maker."
           },
           {
-            "type": "plain-terms",
-            "text": "You install one app, it measures your computer, suggests models and lets your coding agent talk to them on your own machine."
+            type: "plain-terms",
+            text: "You install one app, it measures your computer, suggests models and lets your coding agent talk to them on your own machine."
           }
         ],
-        "items": [
+        items: [
           "Standout: large mixture-of-experts models can exceed your graphics memory, per the maker.",
           "License: Apache 2.0, free, with no paid plan listed.",
           "Version 0.3.60, released on 30 December 2026.",
@@ -149,71 +149,71 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Speed figures on the maker’s benchmarks page are its own; measure on your machine.",
           "No privacy policy page was found on the website."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorum has not tested Magnitude hands-on. This review is based on the official website, documentation and repository, read on 1 January 2027."
+            type: "note",
+            text: "PromptQuorum has not tested Magnitude hands-on. This review is based on the official website, documentation and repository, read on 1 January 2027."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "Get It",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "Get It",
+        content: [
           "**Download the desktop installer from the [official download page](https://magnitude.dev/download), or install the command line only for a server.**"
         ],
-        "columns": [
+        columns: [
           "System",
           "How to get it"
         ],
-        "rows": [
+        rows: [
           {
-            "System": "macOS (Apple Silicon or Intel)",
+            System: "macOS (Apple Silicon or Intel)",
             "How to get it": "[.dmg installer](https://magnitude.dev/download)"
           },
           {
-            "System": "Windows (x64 or ARM64)",
+            System: "Windows (x64 or ARM64)",
             "How to get it": "[.exe installer](https://magnitude.dev/download)"
           },
           {
-            "System": "Linux (x64 or ARM64)",
+            System: "Linux (x64 or ARM64)",
             "How to get it": "[.deb, .rpm or .pkg.tar.zst](https://magnitude.dev/download); the Arch package is x64 only"
           },
           {
-            "System": "Server or terminal",
+            System: "Server or terminal",
             "How to get it": "[CLI only install](https://docs.magnitude.dev/installation/cli-only) or [Docker image](https://docs.magnitude.dev/installation/docker)"
           },
           {
-            "System": "Website",
+            System: "Website",
             "How to get it": "[magnitude.dev](https://magnitude.dev)"
           },
           {
-            "System": "Documentation",
+            System: "Documentation",
             "How to get it": "[docs.magnitude.dev](https://docs.magnitude.dev)"
           },
           {
-            "System": "Source code",
+            System: "Source code",
             "How to get it": "[GitHub](https://github.com/magnitudedev/magnitude)"
           },
           {
-            "System": "Privacy policy",
+            System: "Privacy policy",
             "How to get it": "No page found on magnitude.dev"
           }
         ],
-        "note": "Version reviewed: 0.3.60, published on 30 December 2026. Magnitude is free; model files carry their own licenses."
+        note: "Version reviewed: 0.3.60, published on 30 December 2026. Magnitude is free; model files carry their own licenses."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "What Is Magnitude?",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "What Is Magnitude?",
+        content: [
           "**Magnitude is an inference engine that loads an open model in tiers and serves it to your apps and agents.** Per the maker, the shared layers and busiest parts of a sparse mixture-of-experts model sit in GPU memory, the next tier in RAM and the rest on the SSD.",
           "The code is in [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude), and the website names Magnitude AI Inc. as the copyright holder. The app recommends models after measuring your machine, and the [models page](https://magnitude.dev/models) lists download sizes from about 1 GB to more than 250 GB."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Set Up Magnitude",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Set Up Magnitude",
+        numberedItems: [
           "Download the installer from the [download page](https://magnitude.dev/download) and open it (servers can use the [CLI only install](https://docs.magnitude.dev/installation/cli-only)).",
           "On first start, let Magnitude read your hardware and measure how models run on it.",
           "Choose one of up to three recommended models and click **Download**; Chat opens when the model is loaded.",
@@ -222,67 +222,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "For another device, turn on **Network access** and use the server address and API key."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "Hardware Requirements",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "Hardware Requirements",
+        columns: [
           "Machine",
           "Acceleration (docs)"
         ],
-        "rows": [
+        rows: [
           {
-            "Machine": "Apple Silicon Mac (macOS 15+)",
+            Machine: "Apple Silicon Mac (macOS 15+)",
             "Acceleration (docs)": "Metal"
           },
           {
-            "Machine": "Intel Mac",
+            Machine: "Intel Mac",
             "Acceleration (docs)": "CPU only"
           },
           {
-            "Machine": "Windows 10 1809+ / 11",
+            Machine: "Windows 10 1809+ / 11",
             "Acceleration (docs)": "CPU, CUDA (Ampere+) or Vulkan 1.3"
           },
           {
-            "Machine": "Linux (glibc 2.34+)",
+            Machine: "Linux (glibc 2.34+)",
             "Acceleration (docs)": "CPU, CUDA (Ampere+) or Vulkan 1.3"
           }
         ],
-        "note": "No fixed minimum memory. Per the docs, ROCm is not used, and several GPUs can share one model."
+        note: "No fixed minimum memory. Per the docs, ROCm is not used, and several GPUs can share one model."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Local Models in the Magnitude Catalog",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Local Models in the Magnitude Catalog",
+        columns: [
           "Size class",
           "Examples"
         ],
-        "rows": [
+        rows: [
           {
             "Size class": "Small",
-            "Examples": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
+            Examples: "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
           },
           {
             "Size class": "Medium",
-            "Examples": "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
+            Examples: "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
           },
           {
             "Size class": "Mixture of experts",
-            "Examples": "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
+            Examples: "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
           },
           {
             "Size class": "Largest",
-            "Examples": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
+            Examples: "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "Examples from the [maker’s model page](https://magnitude.dev/models). Other GGUF files in a supported family also work; run `magnitude models families` to list the families."
+        note: "Examples from the [maker’s model page](https://magnitude.dev/models). Other GGUF files in a supported family also work; run `magnitude models families` to list the families."
       },
-      "features": {
-        "id": "key-features",
-        "title": "Features and API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "Features and API",
+        content: [
           "**These points come from the maker’s documentation.**"
         ],
-        "items": [
+        items: [
           "**Local API.** OpenAI- and Anthropic-compatible endpoints on port 10100.",
           "**Closed by default.** The API is reachable only from the same computer until you turn on network access, which uses an API key.",
           "**Agent connections.** One-click setup for Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi and Cline.",
@@ -291,33 +291,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Speed figures.** The [benchmarks page](https://magnitude.dev/benchmarks) publishes developer-reported results per machine; treat them as the maker's numbers."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "Usage Examples",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "Usage Examples",
+        items: [
           "Check what Magnitude found: run `magnitude hardware`.",
           "Keep memory free for other apps: `magnitude memory set --vram-reserve 4G`.",
           "Serve without the desktop app: `magnitude serve`, then `magnitude app open`.",
           "Point your own client at the OpenAI-compatible URL `http://127.0.0.1:10100/inference/v1`."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Before You Install Magnitude",
-        "content": "**Check your operating system and graphics card first, then decide whether the maker's speed figures matter to you.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Before You Install Magnitude",
+        content: "**Check your operating system and graphics card first, then decide whether the maker's speed figures matter to you.**",
+        items: [
           "System limits: the docs list [macOS 15 or later](https://docs.magnitude.dev/installation/macos), [Windows 10 version 1809 or later](https://docs.magnitude.dev/installation/windows) and [glibc 2.34 or later](https://docs.magnitude.dev/installation/linux) on Linux.",
           "GPU limits: per the [hardware page](https://docs.magnitude.dev/hardware), CUDA is used from NVIDIA Ampere (RTX 30 series) upwards, other GPUs need Vulkan 1.3, and Docker on a Mac runs on the CPU only.",
           "Known problems: a user reported speed far below the estimate on an M1 Max ([issue 383](https://github.com/magnitudedev/magnitude/issues/383), closed on 28 December 2026; it was faster but still under the estimate on 0.3.51), and a Vulkan load failure was still open on 1 January 2027 ([issue 355](https://github.com/magnitudedev/magnitude/issues/355)).",
           "Privacy: the maker says prompts, files and models stay on your machine. We found no privacy policy or terms page, and the website itself uses analytics.",
           "Alternatives: [Strata](/power-local-llm/strata-review) for another engine that uses the SSD, [KoboldCpp](/power-local-llm/koboldcpp-review) for a long-standing single-file runner."
         ],
-        "note": "The bug reports are individual user reports on specific versions."
+        note: "The bug reports are individual user reports on specific versions."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "Common Mistakes",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Common Mistakes",
+        items: [
           "Expecting streamed models to be as fast as models that fit: the docs say streaming from RAM or SSD is slower than running fully in GPU memory.",
           "Adding RAM to GPU memory in your head: a PC with 64 GB of RAM and an 8 GB card still has 8 GB of GPU memory.",
           "Running it in Docker on a Mac and expecting GPU speed: the container runs on the CPU; use the macOS app.",
@@ -325,79 +325,79 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Taking a slow first reply as a fault: the model loads on demand after it has been idle."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "Competitors and Alternatives",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "Competitors and Alternatives",
+        columns: [
           "Tool",
           "Platforms",
           "License",
           "When it fits better"
         ],
-        "rows": [
+        rows: [
           {
-            "Tool": "[Strata](/power-local-llm/strata-review)",
-            "Platforms": "Windows, Linux, Mac",
-            "License": "MIT",
+            Tool: "[Strata](/power-local-llm/strata-review)",
+            Platforms: "Windows, Linux, Mac",
+            License: "MIT",
             "When it fits better": "You want another engine that places large models across GPU, RAM and SSD"
           },
           {
-            "Tool": "[KoboldCpp](/power-local-llm/koboldcpp-review)",
-            "Platforms": "Windows, Linux, Mac",
-            "License": "AGPL-3.0",
+            Tool: "[KoboldCpp](/power-local-llm/koboldcpp-review)",
+            Platforms: "Windows, Linux, Mac",
+            License: "AGPL-3.0",
             "When it fits better": "You want one portable program with many settings"
           },
           {
-            "Tool": "[Lemonade](/power-local-llm/lemonade-review)",
-            "Platforms": "Windows, Linux, Mac",
-            "License": "Apache 2.0",
+            Tool: "[Lemonade](/power-local-llm/lemonade-review)",
+            Platforms: "Windows, Linux, Mac",
+            License: "Apache 2.0",
             "When it fits better": "You want a local server with AMD hardware in focus"
           },
           {
-            "Tool": "[Rapid-MLX](/power-local-llm/rapid-mlx-review)",
-            "Platforms": "Mac",
-            "License": "Apache 2.0",
+            Tool: "[Rapid-MLX](/power-local-llm/rapid-mlx-review)",
+            Platforms: "Mac",
+            License: "Apache 2.0",
             "When it fits better": "You only use a Mac and want an MLX-based server"
           }
         ],
-        "note": "Check current platforms and licenses on each project page."
+        note: "Check current platforms and licenses on each project page."
       },
-      "faq": {
-        "id": "faq",
-        "title": "Frequently Asked Questions",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "Frequently Asked Questions",
+        faqs: [
           {
-            "q": "How does Magnitude run models bigger than my memory?",
-            "a": "According to the maker, many large open models are sparse mixture-of-experts models where only a small part works on each token. Magnitude keeps the most used parts in GPU memory, the next tier in RAM and the rest on the SSD, and fetches them ahead of time."
+            q: "How does Magnitude run models bigger than my memory?",
+            a: "According to the maker, many large open models are sparse mixture-of-experts models where only a small part works on each token. Magnitude keeps the most used parts in GPU memory, the next tier in RAM and the rest on the SSD, and fetches them ahead of time."
           },
           {
-            "q": "Does Magnitude need Ollama or LM Studio?",
-            "a": "No. The maker says it has its own inference engine, so neither program is required."
+            q: "Does Magnitude need Ollama or LM Studio?",
+            a: "No. The maker says it has its own inference engine, so neither program is required."
           },
           {
-            "q": "Does it work without internet?",
-            "a": "The documentation says no connection is needed once a model is downloaded. Downloads and updates still use the network."
+            q: "Does it work without internet?",
+            a: "The documentation says no connection is needed once a model is downloaded. Downloads and updates still use the network."
           },
           {
-            "q": "Will streaming from the SSD wear the drive out?",
-            "a": "The maker says streaming only reads from the SSD and therefore causes no flash wear; this is a developer statement."
+            q: "Will streaming from the SSD wear the drive out?",
+            a: "The maker says streaming only reads from the SSD and therefore causes no flash wear; this is a developer statement."
           },
           {
-            "q": "Can another computer use it?",
-            "a": "Yes, after you turn on network access in the settings and use the generated API key."
+            q: "Can another computer use it?",
+            a: "Yes, after you turn on network access in the settings and use the generated API key."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "Verdict",
-        "content": "Magnitude is worth a try if your models are bigger than your graphics memory and you want a coding agent to use them locally. It is at version 0.3.x, changes quickly, has an open Vulkan loading report and shows no privacy policy page, so start with a model you can easily remove and measure the speed yourself."
+      verdict: {
+        id: "verdict",
+        title: "Verdict",
+        content: "Magnitude is worth a try if your models are bigger than your graphics memory and you want a coding agent to use them locally. It is at version 0.3.x, changes quickly, has an open Vulkan loading report and shows no privacy policy page, so start with a model you can easily remove and measure the speed yourself."
       },
-      "sources": {
-        "id": "sources",
-        "title": "Sources",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "Sources",
+        items: [
           "[Magnitude website](https://magnitude.dev), [download page](https://magnitude.dev/download), [models](https://magnitude.dev/models) and [benchmarks](https://magnitude.dev/benchmarks), read 1 January 2027.",
           "[Magnitude documentation](https://docs.magnitude.dev), installation, hardware, network access and FAQ pages, read 1 January 2027.",
           "[GitHub repository](https://github.com/magnitudedev/magnitude), README, releases and issues 355, 383 and 460, read 1 January 2027.",
@@ -406,10 +406,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Magnitude network access guide](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "Related Reading",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "Related Reading",
+        items: [
           "[Strata Review](/power-local-llm/strata-review) — large models across GPU, RAM and SSD.",
           "[KoboldCpp Review](/power-local-llm/koboldcpp-review) — a portable runner for local models.",
           "[Lemonade Review](/power-local-llm/lemonade-review) — a local model server.",
@@ -418,89 +418,89 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     },
-    "schema": {
+    schema: {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Magnitude LLM Review: Run Models Bigger Than Your GPU",
-      "description": "Magnitude LLM review: free engine that streams models from RAM and SSD so they can exceed GPU memory. Setup, hardware limits and common mistakes.",
-      "url": "https://www.promptquorum.com/power-local-llm/magnitude-review",
-      "inLanguage": "en",
-      "datePublished": "2026-12-25",
-      "dateModified": "2026-12-25",
-      "author": authorRef(),
-      "publisher": {
+      headline: "Magnitude LLM Review: Run Models Bigger Than Your GPU",
+      description: "Magnitude LLM review: free engine that streams models from RAM and SSD so they can exceed GPU memory. Setup, hardware limits and common mistakes.",
+      url: "https://www.promptquorum.com/power-local-llm/magnitude-review",
+      inLanguage: "en",
+      datePublished: "2026-12-25",
+      dateModified: "2026-12-25",
+      author: authorRef(),
+      publisher: {
         "@type": "Organization",
-        "name": "PromptQuorum",
-        "url": "https://www.promptquorum.com"
+        name: "PromptQuorum",
+        url: "https://www.promptquorum.com"
       },
-      "educationalLevel": "Intermediate",
-      "proficiencyLevel": "Intermediate",
-      "audience": {
+      educationalLevel: "Intermediate",
+      proficiencyLevel: "Intermediate",
+      audience: {
         "@type": "Audience",
-        "audienceType": "People who run open models on their own computer"
+        audienceType: "People who run open models on their own computer"
       },
-      "about": [
+      about: [
         {
           "@type": "SoftwareApplication",
-          "name": "Magnitude",
-          "url": "https://magnitude.dev",
-          "operatingSystem": "macOS, Windows, Linux",
-          "softwareVersion": "0.3.60",
-          "license": "https://www.apache.org/licenses/LICENSE-2.0"
+          name: "Magnitude",
+          url: "https://magnitude.dev",
+          operatingSystem: "macOS, Windows, Linux",
+          softwareVersion: "0.3.60",
+          license: "https://www.apache.org/licenses/LICENSE-2.0"
         },
         {
           "@type": "Thing",
-          "name": "Local inference engine"
+          name: "Local inference engine"
         }
       ],
-      "mainEntityOfPage": {
+      mainEntityOfPage: {
         "@type": "WebPage",
         "@id": "https://www.promptquorum.com/power-local-llm/magnitude-review"
       }
     },
-    "breadcrumbSchema": {
+    breadcrumbSchema: {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "itemListElement": [
+      itemListElement: [
         {
           "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.promptquorum.com"
+          position: 1,
+          name: "Home",
+          item: "https://www.promptquorum.com"
         },
         {
           "@type": "ListItem",
-          "position": 2,
-          "name": "Power Local LLM",
-          "item": "https://www.promptquorum.com/power-local-llm"
+          position: 2,
+          name: "Power Local LLM",
+          item: "https://www.promptquorum.com/power-local-llm"
         },
         {
           "@type": "ListItem",
-          "position": 3,
-          "name": "Magnitude Review",
-          "item": "https://www.promptquorum.com/power-local-llm/magnitude-review"
+          position: 3,
+          name: "Magnitude Review",
+          item: "https://www.promptquorum.com/power-local-llm/magnitude-review"
         }
       ]
     }
   },
-  "de": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM Review: Modelle größer als Ihre GPU",
-    "seoTitle": "Magnitude LLM Review: Modelle größer als Ihre GPU",
-    "intro": "[Magnitude](https://magnitude.dev) ist eine kostenlose Inferenz-Engine mit Desktop-App unter Apache 2.0. Das Besondere laut Hersteller: Sie verteilt ein Modell auf Grafikspeicher, Arbeitsspeicher und SSD, sodass große Mixture-of-Experts-Modelle auf gewöhnlichen Macs und PCs laufen können.",
-    "metaDescription": "Magnitude LLM Review: kostenlose Engine, die Modelle aus RAM und SSD nachlädt, sodass sie größer als der Grafikspeicher sein dürfen. Einrichtung, Fehler.",
-    "twitterDescription": "Magnitude LLM Review: Modelle größer als der Grafikspeicher ausführen und den Coding-Agenten mit einem Klick verbinden. Kostenlos, Apache 2.0.",
-    "audience": "Für Menschen, die offene Modelle als lokale KI auf dem eigenen Mac oder PC betreiben wollen und vor der Installation Systemgrenzen, Datenschutzlage und bekannte Probleme kennen möchten.",
-    "readTime": "5 Min. Lesezeit",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  de: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM Review: Modelle größer als Ihre GPU",
+    seoTitle: "Magnitude LLM Review: Modelle größer als Ihre GPU",
+    intro: "[Magnitude](https://magnitude.dev) ist eine kostenlose Inferenz-Engine mit Desktop-App unter Apache 2.0. Das Besondere laut Hersteller: Sie verteilt ein Modell auf Grafikspeicher, Arbeitsspeicher und SSD, sodass große Mixture-of-Experts-Modelle auf gewöhnlichen Macs und PCs laufen können.",
+    metaDescription: "Magnitude LLM Review: kostenlose Engine, die Modelle aus RAM und SSD nachlädt, sodass sie größer als der Grafikspeicher sein dürfen. Einrichtung, Fehler.",
+    twitterDescription: "Magnitude LLM Review: Modelle größer als der Grafikspeicher ausführen und den Coding-Agenten mit einem Klick verbinden. Kostenlos, Apache 2.0.",
+    audience: "Für Menschen, die offene Modelle als lokale KI auf dem eigenen Mac oder PC betreiben wollen und vor der Installation Systemgrenzen, Datenschutzlage und bekannte Probleme kennen möchten.",
+    readTime: "5 Min. Lesezeit",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude erfahrungen",
       "magnitude inferenz engine",
       "magnitude lokale ki",
@@ -508,109 +508,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "magnitude download",
       "große modelle von ssd ausführen"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**Magnitude führt Modelle aus, die größer als Ihr Grafikspeicher sind, indem es Teile davon aus RAM und SSD nachlädt, [so der Hersteller](https://github.com/magnitudedev/magnitude#readme).** Die Engine ist kostenlos und quelloffen, hat eine Desktop-App für macOS, Windows und Linux und verbindet Coding-Agenten wie Codex, Claude Code und OpenCode mit einem Klick.",
-    "quickAnswerTop": {
-      "de": {
-        "question": "Lohnt sich Magnitude LLM?",
-        "answer": "Ja, wenn Sie ein Modell, das größer als Ihr Grafikspeicher ist, mit einem Coding-Agenten auf dem eigenen Rechner nutzen möchten. Laut Hersteller bleiben die meistgenutzten Teile auf der GPU, der Rest kommt aus RAM und SSD.",
-        "bullets": [
+    leadAnswerBlock: "**Magnitude führt Modelle aus, die größer als Ihr Grafikspeicher sind, indem es Teile davon aus RAM und SSD nachlädt, [so der Hersteller](https://github.com/magnitudedev/magnitude#readme).** Die Engine ist kostenlos und quelloffen, hat eine Desktop-App für macOS, Windows und Linux und verbindet Coding-Agenten wie Codex, Claude Code und OpenCode mit einem Klick.",
+    quickAnswerTop: {
+      de: {
+        question: "Lohnt sich Magnitude LLM?",
+        answer: "Ja, wenn Sie ein Modell, das größer als Ihr Grafikspeicher ist, mit einem Coding-Agenten auf dem eigenen Rechner nutzen möchten. Laut Hersteller bleiben die meistgenutzten Teile auf der GPU, der Rest kommt aus RAM und SSD.",
+        bullets: [
           "Läuft auf Apple Silicon (Metal), NVIDIA ab Ampere (CUDA), GPUs mit Vulkan 1.3 oder nur auf der CPU.",
           "Eine schnelle NVMe-SSD zählt, sobald ein Modell auf die SSD ausweicht.",
           "Jedes GGUF-Modell einer unterstützten Familie, auch bereits vorhandene aus LM Studio oder Ollama."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "Kurzantwort",
-        "anchor": "quick-answer"
+        label: "Kurzantwort",
+        anchor: "quick-answer"
       },
       {
-        "label": "Bezug",
-        "anchor": "get-it"
+        label: "Bezug",
+        anchor: "get-it"
       },
       {
-        "label": "Was ist Magnitude?",
-        "anchor": "what-is-magnitude"
+        label: "Was ist Magnitude?",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Magnitude einrichten",
-        "anchor": "setup"
+        label: "Magnitude einrichten",
+        anchor: "setup"
       },
       {
-        "label": "Hardwareanforderungen",
-        "anchor": "hardware-requirements"
+        label: "Hardwareanforderungen",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Lokale Modelle im Magnitude-Katalog",
-        "anchor": "local-models"
+        label: "Lokale Modelle im Magnitude-Katalog",
+        anchor: "local-models"
       },
       {
-        "label": "Funktionen und API",
-        "anchor": "key-features"
+        label: "Funktionen und API",
+        anchor: "key-features"
       },
       {
-        "label": "Anwendungsbeispiele",
-        "anchor": "usage-examples"
+        label: "Anwendungsbeispiele",
+        anchor: "usage-examples"
       },
       {
-        "label": "Vor der Installation",
-        "anchor": "before-you-install"
+        label: "Vor der Installation",
+        anchor: "before-you-install"
       },
       {
-        "label": "Häufige Fehler",
-        "anchor": "common-mistakes"
+        label: "Häufige Fehler",
+        anchor: "common-mistakes"
       },
       {
-        "label": "Alternativen",
-        "anchor": "vs-alternatives"
+        label: "Alternativen",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "Häufige Fragen",
-        "anchor": "faq"
+        label: "Häufige Fragen",
+        anchor: "faq"
       },
       {
-        "label": "Fazit",
-        "anchor": "verdict"
+        label: "Fazit",
+        anchor: "verdict"
       },
       {
-        "label": "Quellen",
-        "anchor": "sources"
+        label: "Quellen",
+        anchor: "sources"
       },
       {
-        "label": "Weiterlesen",
-        "anchor": "related-reading"
+        label: "Weiterlesen",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "Zusammenfassung",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "Zusammenfassung",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "Magnitude führt Modelle aus, die größer als Ihr Grafikspeicher sind, indem es Teile davon aus RAM und SSD nachlädt, so der Hersteller."
+            type: "one-sentence",
+            text: "Magnitude führt Modelle aus, die größer als Ihr Grafikspeicher sind, indem es Teile davon aus RAM und SSD nachlädt, so der Hersteller."
           },
           {
-            "type": "plain-terms",
-            "text": "Sie installieren eine App, sie misst Ihren Rechner, schlägt Modelle vor und lässt Ihren Coding-Agenten auf dem eigenen Gerät damit arbeiten."
+            type: "plain-terms",
+            text: "Sie installieren eine App, sie misst Ihren Rechner, schlägt Modelle vor und lässt Ihren Coding-Agenten auf dem eigenen Gerät damit arbeiten."
           }
         ],
-        "items": [
+        items: [
           "Besonderheit: Große Mixture-of-Experts-Modelle dürfen laut Hersteller größer als der Grafikspeicher sein.",
           "Lizenz: Apache 2.0, kostenlos, kein Bezahltarif angegeben.",
           "Version 0.3.60, veröffentlicht am 30. Dezember 2026.",
@@ -618,71 +618,71 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Tempowerte auf der Benchmark-Seite stammen vom Hersteller; messen Sie auf Ihrem Rechner.",
           "Auf der Website wurde keine Datenschutzerklärung gefunden."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorum hat Magnitude nicht selbst getestet. Diese Review beruht auf Website, Dokumentation und Repository, gelesen am 1. Januar 2027."
+            type: "note",
+            text: "PromptQuorum hat Magnitude nicht selbst getestet. Diese Review beruht auf Website, Dokumentation und Repository, gelesen am 1. Januar 2027."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "Bezug",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "Bezug",
+        content: [
           "**Laden Sie das Installationsprogramm von der [offiziellen Downloadseite](https://magnitude.dev/download) oder installieren Sie für einen Server nur die Kommandozeile.**"
         ],
-        "columns": [
+        columns: [
           "System",
           "Bezugsweg"
         ],
-        "rows": [
+        rows: [
           {
-            "System": "macOS (Apple Silicon oder Intel)",
-            "Bezugsweg": "[.dmg-Installer](https://magnitude.dev/download)"
+            System: "macOS (Apple Silicon oder Intel)",
+            Bezugsweg: "[.dmg-Installer](https://magnitude.dev/download)"
           },
           {
-            "System": "Windows (x64 oder ARM64)",
-            "Bezugsweg": "[.exe-Installer](https://magnitude.dev/download)"
+            System: "Windows (x64 oder ARM64)",
+            Bezugsweg: "[.exe-Installer](https://magnitude.dev/download)"
           },
           {
-            "System": "Linux (x64 oder ARM64)",
-            "Bezugsweg": "[.deb, .rpm oder .pkg.tar.zst](https://magnitude.dev/download); das Arch-Paket gibt es nur für x64"
+            System: "Linux (x64 oder ARM64)",
+            Bezugsweg: "[.deb, .rpm oder .pkg.tar.zst](https://magnitude.dev/download); das Arch-Paket gibt es nur für x64"
           },
           {
-            "System": "Server oder Terminal",
-            "Bezugsweg": "[Nur-CLI-Installation](https://docs.magnitude.dev/installation/cli-only) oder [Docker-Image](https://docs.magnitude.dev/installation/docker)"
+            System: "Server oder Terminal",
+            Bezugsweg: "[Nur-CLI-Installation](https://docs.magnitude.dev/installation/cli-only) oder [Docker-Image](https://docs.magnitude.dev/installation/docker)"
           },
           {
-            "System": "Website",
-            "Bezugsweg": "[magnitude.dev](https://magnitude.dev)"
+            System: "Website",
+            Bezugsweg: "[magnitude.dev](https://magnitude.dev)"
           },
           {
-            "System": "Dokumentation",
-            "Bezugsweg": "[docs.magnitude.dev](https://docs.magnitude.dev)"
+            System: "Dokumentation",
+            Bezugsweg: "[docs.magnitude.dev](https://docs.magnitude.dev)"
           },
           {
-            "System": "Quellcode",
-            "Bezugsweg": "[GitHub](https://github.com/magnitudedev/magnitude)"
+            System: "Quellcode",
+            Bezugsweg: "[GitHub](https://github.com/magnitudedev/magnitude)"
           },
           {
-            "System": "Datenschutz",
-            "Bezugsweg": "Keine Seite auf magnitude.dev gefunden"
+            System: "Datenschutz",
+            Bezugsweg: "Keine Seite auf magnitude.dev gefunden"
           }
         ],
-        "note": "Geprüfte Version: 0.3.60, veröffentlicht am 30. Dezember 2026. Magnitude ist kostenlos; Modelldateien haben eigene Lizenzen."
+        note: "Geprüfte Version: 0.3.60, veröffentlicht am 30. Dezember 2026. Magnitude ist kostenlos; Modelldateien haben eigene Lizenzen."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "Was ist Magnitude?",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "Was ist Magnitude?",
+        content: [
           "**Magnitude ist eine Inferenz-Engine, die ein offenes Modell stufenweise lädt und Ihren Apps und Agenten bereitstellt.** Laut Hersteller liegen die gemeinsamen Schichten und die meistgenutzten Teile eines dünn besetzten Mixture-of-Experts-Modells im Grafikspeicher, die nächste Stufe im RAM und der Rest auf der SSD.",
           "Der Code liegt unter [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude), als Rechteinhaber nennt die Website die Magnitude AI Inc. Die App empfiehlt Modelle, nachdem sie Ihren Rechner vermessen hat; die [Modellseite](https://magnitude.dev/models) nennt Downloadgrößen von rund 1 GB bis mehr als 250 GB."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Magnitude einrichten",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Magnitude einrichten",
+        numberedItems: [
           "Laden Sie das Installationsprogramm von der [Downloadseite](https://magnitude.dev/download) und öffnen Sie es (Server: [reine CLI-Installation](https://docs.magnitude.dev/installation/cli-only)).",
           "Beim ersten Start liest Magnitude Ihre Hardware aus und misst, wie Modelle darauf laufen.",
           "Wählen Sie eines von bis zu drei empfohlenen Modellen und klicken Sie auf **Download**; ist es geladen, öffnet sich Chat.",
@@ -691,67 +691,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Für ein anderes Gerät schalten Sie **Network access** ein und verwenden Serveradresse und API-Schlüssel."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "Hardwareanforderungen",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "Hardwareanforderungen",
+        columns: [
           "Rechner",
           "Beschleunigung (Doku)"
         ],
-        "rows": [
+        rows: [
           {
-            "Rechner": "Mac mit Apple Silicon (macOS 15+)",
+            Rechner: "Mac mit Apple Silicon (macOS 15+)",
             "Beschleunigung (Doku)": "Metal"
           },
           {
-            "Rechner": "Intel-Mac",
+            Rechner: "Intel-Mac",
             "Beschleunigung (Doku)": "nur CPU"
           },
           {
-            "Rechner": "Windows 10 1809+ / 11",
+            Rechner: "Windows 10 1809+ / 11",
             "Beschleunigung (Doku)": "CPU, CUDA (ab Ampere) oder Vulkan 1.3"
           },
           {
-            "Rechner": "Linux (glibc 2.34+)",
+            Rechner: "Linux (glibc 2.34+)",
             "Beschleunigung (Doku)": "CPU, CUDA (ab Ampere) oder Vulkan 1.3"
           }
         ],
-        "note": "Kein festes Mindestmaß an Speicher. ROCm wird laut Doku nicht genutzt; mehrere GPUs können sich ein Modell teilen."
+        note: "Kein festes Mindestmaß an Speicher. ROCm wird laut Doku nicht genutzt; mehrere GPUs können sich ein Modell teilen."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Lokale Modelle im Magnitude-Katalog",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Lokale Modelle im Magnitude-Katalog",
+        columns: [
           "Größenklasse",
           "Beispiele"
         ],
-        "rows": [
+        rows: [
           {
             "Größenklasse": "Klein",
-            "Beispiele": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
+            Beispiele: "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
           },
           {
             "Größenklasse": "Mittel",
-            "Beispiele": "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
+            Beispiele: "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
           },
           {
             "Größenklasse": "Mixture of Experts",
-            "Beispiele": "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
+            Beispiele: "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
           },
           {
             "Größenklasse": "Am größten",
-            "Beispiele": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
+            Beispiele: "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "Beispiele von der [Modellseite des Herstellers](https://magnitude.dev/models). Andere GGUF-Dateien einer unterstützten Familie funktionieren ebenfalls; `magnitude models families` listet die Familien."
+        note: "Beispiele von der [Modellseite des Herstellers](https://magnitude.dev/models). Andere GGUF-Dateien einer unterstützten Familie funktionieren ebenfalls; `magnitude models families` listet die Familien."
       },
-      "features": {
-        "id": "key-features",
-        "title": "Funktionen und API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "Funktionen und API",
+        content: [
           "**Diese Punkte stammen aus der Dokumentation des Herstellers.**"
         ],
-        "items": [
+        items: [
           "**Lokale API.** OpenAI- und Anthropic-kompatible Endpunkte auf Port 10100.",
           "**Standardmäßig geschlossen.** Die API ist nur vom selben Rechner erreichbar, bis Sie den Netzwerkzugriff mit API-Schlüssel einschalten.",
           "**Agenten-Anbindung.** Einrichtung per Klick für Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi und Cline.",
@@ -760,33 +760,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Tempoangaben.** Die [Benchmark-Seite](https://magnitude.dev/benchmarks) zeigt Herstellerwerte je Rechner; lesen Sie sie als Angaben des Anbieters."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "Anwendungsbeispiele",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "Anwendungsbeispiele",
+        items: [
           "Erkannte Hardware anzeigen: `magnitude hardware`.",
           "Speicher für andere Programme freihalten: `magnitude memory set --vram-reserve 4G`.",
           "Ohne Desktop-App starten: `magnitude serve`, danach `magnitude app open`.",
           "Eigenen Client auf die OpenAI-kompatible Adresse `http://127.0.0.1:10100/inference/v1` richten."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Vor der Installation von Magnitude",
-        "content": "**Prüfen Sie zuerst Betriebssystem und Grafikkarte und entscheiden Sie dann, wie viel Ihnen die Tempoangaben des Herstellers bedeuten.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Vor der Installation von Magnitude",
+        content: "**Prüfen Sie zuerst Betriebssystem und Grafikkarte und entscheiden Sie dann, wie viel Ihnen die Tempoangaben des Herstellers bedeuten.**",
+        items: [
           "Systemgrenzen: Die Dokumentation nennt [macOS 15 oder neuer](https://docs.magnitude.dev/installation/macos), [Windows 10 Version 1809 oder neuer](https://docs.magnitude.dev/installation/windows) und unter Linux [glibc 2.34 oder neuer](https://docs.magnitude.dev/installation/linux).",
           "GPU-Grenzen: Laut [Hardware-Seite](https://docs.magnitude.dev/hardware) wird CUDA ab NVIDIA Ampere (RTX-30-Serie) genutzt, andere GPUs brauchen Vulkan 1.3, und Docker auf dem Mac rechnet nur auf der CPU.",
           "Bekannte Probleme: Ein Nutzer meldete auf einem M1 Max deutlich weniger Tempo als geschätzt ([Issue 383](https://github.com/magnitudedev/magnitude/issues/383), am 28. Dezember 2026 geschlossen; mit 0.3.51 schneller, aber unter der Schätzung), und ein Vulkan-Ladefehler war am 1. Januar 2027 noch offen ([Issue 355](https://github.com/magnitudedev/magnitude/issues/355)).",
           "Datenschutz: Laut Hersteller bleiben Eingaben, Dateien und Modelle auf Ihrem Gerät. Eine Datenschutzerklärung oder Nutzungsbedingungen haben wir nicht gefunden, und die Website selbst setzt Analyse-Werkzeuge ein.",
           "Alternativen: [Strata](/de/power-local-llm/strata-review) als weitere Engine, die die SSD nutzt, [KoboldCpp](/de/power-local-llm/koboldcpp-review) als etabliertes Ein-Datei-Programm."
         ],
-        "note": "Die Fehlerberichte sind einzelne Nutzermeldungen zu bestimmten Versionen."
+        note: "Die Fehlerberichte sind einzelne Nutzermeldungen zu bestimmten Versionen."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "Häufige Fehler",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Häufige Fehler",
+        items: [
           "Bei nachgeladenen Modellen volles Tempo erwarten: Laut Doku ist das Nachladen aus RAM oder SSD langsamer als ein Lauf komplett im Grafikspeicher.",
           "RAM zum Grafikspeicher addieren: Ein PC mit 64 GB RAM und 8-GB-Karte hat weiterhin 8 GB Grafikspeicher.",
           "Unter Docker auf dem Mac GPU-Tempo erwarten: Der Container läuft auf der CPU; nutzen Sie die macOS-App.",
@@ -794,79 +794,79 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Eine langsame erste Antwort für einen Fehler halten: Nach Leerlauf wird das Modell erst bei Bedarf geladen."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "Alternativen",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "Alternativen",
+        columns: [
           "Werkzeug",
           "Plattformen",
           "Lizenz",
           "Passt besser, wenn"
         ],
-        "rows": [
+        rows: [
           {
-            "Werkzeug": "[Strata](/de/power-local-llm/strata-review)",
-            "Plattformen": "Windows, Linux, Mac",
-            "Lizenz": "MIT",
+            Werkzeug: "[Strata](/de/power-local-llm/strata-review)",
+            Plattformen: "Windows, Linux, Mac",
+            Lizenz: "MIT",
             "Passt besser, wenn": "Sie eine weitere Engine suchen, die große Modelle auf GPU, RAM und SSD verteilt"
           },
           {
-            "Werkzeug": "[KoboldCpp](/de/power-local-llm/koboldcpp-review)",
-            "Plattformen": "Windows, Linux, Mac",
-            "Lizenz": "AGPL-3.0",
+            Werkzeug: "[KoboldCpp](/de/power-local-llm/koboldcpp-review)",
+            Plattformen: "Windows, Linux, Mac",
+            Lizenz: "AGPL-3.0",
             "Passt besser, wenn": "Sie ein portables Programm mit vielen Einstellungen wollen"
           },
           {
-            "Werkzeug": "[Lemonade](/de/power-local-llm/lemonade-review)",
-            "Plattformen": "Windows, Linux, Mac",
-            "Lizenz": "Apache 2.0",
+            Werkzeug: "[Lemonade](/de/power-local-llm/lemonade-review)",
+            Plattformen: "Windows, Linux, Mac",
+            Lizenz: "Apache 2.0",
             "Passt besser, wenn": "Sie einen lokalen Server mit Schwerpunkt auf AMD-Hardware suchen"
           },
           {
-            "Werkzeug": "[Rapid-MLX](/de/power-local-llm/rapid-mlx-review)",
-            "Plattformen": "Mac",
-            "Lizenz": "Apache 2.0",
+            Werkzeug: "[Rapid-MLX](/de/power-local-llm/rapid-mlx-review)",
+            Plattformen: "Mac",
+            Lizenz: "Apache 2.0",
             "Passt besser, wenn": "Sie nur den Mac nutzen und einen MLX-Server wollen"
           }
         ],
-        "note": "Prüfen Sie Plattformen und Lizenzen auf den Projektseiten."
+        note: "Prüfen Sie Plattformen und Lizenzen auf den Projektseiten."
       },
-      "faq": {
-        "id": "faq",
-        "title": "Häufige Fragen",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "Häufige Fragen",
+        faqs: [
           {
-            "q": "Wie führt Magnitude Modelle aus, die größer als mein Speicher sind?",
-            "a": "Laut Hersteller sind viele große offene Modelle dünn besetzte Mixture-of-Experts-Modelle, bei denen pro Token nur ein kleiner Teil arbeitet. Magnitude hält die meistgenutzten Teile im Grafikspeicher, die nächsten im RAM und den Rest auf der SSD und lädt sie vorausschauend."
+            q: "Wie führt Magnitude Modelle aus, die größer als mein Speicher sind?",
+            a: "Laut Hersteller sind viele große offene Modelle dünn besetzte Mixture-of-Experts-Modelle, bei denen pro Token nur ein kleiner Teil arbeitet. Magnitude hält die meistgenutzten Teile im Grafikspeicher, die nächsten im RAM und den Rest auf der SSD und lädt sie vorausschauend."
           },
           {
-            "q": "Braucht Magnitude Ollama oder LM Studio?",
-            "a": "Nein. Laut Hersteller bringt es eine eigene Inferenz-Engine mit, keines der beiden Programme ist nötig."
+            q: "Braucht Magnitude Ollama oder LM Studio?",
+            a: "Nein. Laut Hersteller bringt es eine eigene Inferenz-Engine mit, keines der beiden Programme ist nötig."
           },
           {
-            "q": "Funktioniert es ohne Internet?",
-            "a": "Laut Dokumentation ist nach dem Modell-Download keine Verbindung nötig. Downloads und Updates laufen weiterhin über das Netz."
+            q: "Funktioniert es ohne Internet?",
+            a: "Laut Dokumentation ist nach dem Modell-Download keine Verbindung nötig. Downloads und Updates laufen weiterhin über das Netz."
           },
           {
-            "q": "Nutzt das Streaming die SSD ab?",
-            "a": "Der Hersteller sagt, beim Streaming werde nur gelesen, deshalb entstehe kein Flash-Verschleiß; das ist eine Herstellerangabe."
+            q: "Nutzt das Streaming die SSD ab?",
+            a: "Der Hersteller sagt, beim Streaming werde nur gelesen, deshalb entstehe kein Flash-Verschleiß; das ist eine Herstellerangabe."
           },
           {
-            "q": "Kann ein anderer Rechner darauf zugreifen?",
-            "a": "Ja, nachdem Sie den Netzwerkzugriff in den Einstellungen aktiviert haben und den erzeugten API-Schlüssel verwenden."
+            q: "Kann ein anderer Rechner darauf zugreifen?",
+            a: "Ja, nachdem Sie den Netzwerkzugriff in den Einstellungen aktiviert haben und den erzeugten API-Schlüssel verwenden."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "Fazit",
-        "content": "Magnitude ist einen Versuch wert, wenn Ihre Modelle größer als der Grafikspeicher sind und ein Coding-Agent sie lokal nutzen soll. Es steht bei Version 0.3.x, ändert sich schnell, hat eine offene Meldung zum Laden unter Vulkan und keine Datenschutzerklärung: Beginnen Sie mit einem leicht löschbaren Modell und messen Sie das Tempo selbst."
+      verdict: {
+        id: "verdict",
+        title: "Fazit",
+        content: "Magnitude ist einen Versuch wert, wenn Ihre Modelle größer als der Grafikspeicher sind und ein Coding-Agent sie lokal nutzen soll. Es steht bei Version 0.3.x, ändert sich schnell, hat eine offene Meldung zum Laden unter Vulkan und keine Datenschutzerklärung: Beginnen Sie mit einem leicht löschbaren Modell und messen Sie das Tempo selbst."
       },
-      "sources": {
-        "id": "sources",
-        "title": "Quellen",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "Quellen",
+        items: [
           "[Magnitude-Website](https://magnitude.dev), [Downloadseite](https://magnitude.dev/download), [Modelle](https://magnitude.dev/models) und [Benchmarks](https://magnitude.dev/benchmarks), gelesen am 1. Januar 2027.",
           "[Magnitude-Dokumentation](https://docs.magnitude.dev), Seiten zu Installation, Hardware, Netzwerkzugriff und FAQ, gelesen am 1. Januar 2027.",
           "[GitHub-Repository](https://github.com/magnitudedev/magnitude), README, Releases und Issues 355, 383 und 460, gelesen am 1. Januar 2027.",
@@ -875,10 +875,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Magnitude-Leitfaden Netzwerkzugriff](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "Weiterlesen",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "Weiterlesen",
+        items: [
           "[Strata im Überblick](/de/power-local-llm/strata-review) — große Modelle auf GPU, RAM und SSD.",
           "[KoboldCpp im Überblick](/de/power-local-llm/koboldcpp-review) — portables Programm für lokale Modelle.",
           "[Lemonade im Überblick](/de/power-local-llm/lemonade-review) — lokaler Modellserver.",
@@ -888,24 +888,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "fr": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM Review : des modèles plus gros que le GPU",
-    "seoTitle": "Magnitude LLM Review : des modèles plus gros que le GPU",
-    "intro": "[Magnitude](https://magnitude.dev) est un moteur d’inférence gratuit avec application de bureau, sous Apache 2.0. Son atout, selon l’éditeur : il répartit un modèle entre mémoire graphique, RAM et SSD, si bien que de grands modèles mixture-of-experts peuvent tourner sur des Mac et PC courants.",
-    "metaDescription": "Magnitude LLM Review : moteur gratuit qui lit des parties du modèle depuis la RAM et le SSD, au-delà de la mémoire graphique. Installation et limites.",
-    "twitterDescription": "Magnitude LLM Review : exécutez des modèles plus gros que votre mémoire graphique et connectez votre agent de code en un clic. Gratuit, Apache 2.0.",
-    "audience": "Pour les personnes qui veulent faire tourner des modèles ouverts en IA locale sur leur Mac ou PC et connaître avant l’installation les limites système, la confidentialité et les problèmes connus.",
-    "readTime": "5 min de lecture",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  fr: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM Review : des modèles plus gros que le GPU",
+    seoTitle: "Magnitude LLM Review : des modèles plus gros que le GPU",
+    intro: "[Magnitude](https://magnitude.dev) est un moteur d’inférence gratuit avec application de bureau, sous Apache 2.0. Son atout, selon l’éditeur : il répartit un modèle entre mémoire graphique, RAM et SSD, si bien que de grands modèles mixture-of-experts peuvent tourner sur des Mac et PC courants.",
+    metaDescription: "Magnitude LLM Review : moteur gratuit qui lit des parties du modèle depuis la RAM et le SSD, au-delà de la mémoire graphique. Installation et limites.",
+    twitterDescription: "Magnitude LLM Review : exécutez des modèles plus gros que votre mémoire graphique et connectez votre agent de code en un clic. Gratuit, Apache 2.0.",
+    audience: "Pour les personnes qui veulent faire tourner des modèles ouverts en IA locale sur leur Mac ou PC et connaître avant l’installation les limites système, la confidentialité et les problèmes connus.",
+    readTime: "5 min de lecture",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude avis",
       "magnitude moteur d’inférence",
       "magnitude ia locale",
@@ -913,109 +913,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "magnitude télécharger",
       "modèles sur ssd"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**Magnitude exécute des modèles plus gros que votre mémoire graphique en lisant une partie depuis la RAM et le SSD, [selon l’éditeur](https://github.com/magnitudedev/magnitude#readme).** Gratuit et open source, il propose une application pour macOS, Windows et Linux et connecte en un clic des agents de code comme Codex, Claude Code et OpenCode.",
-    "quickAnswerTop": {
-      "fr": {
-        "question": "Magnitude LLM vaut-il l’essai ?",
-        "answer": "Oui, si vous voulez faire utiliser par un agent de code, sur votre machine, un modèle plus gros que votre mémoire graphique. Selon l’éditeur, les parties les plus sollicitées restent sur le GPU et le reste vient de la RAM et du SSD.",
-        "bullets": [
+    leadAnswerBlock: "**Magnitude exécute des modèles plus gros que votre mémoire graphique en lisant une partie depuis la RAM et le SSD, [selon l’éditeur](https://github.com/magnitudedev/magnitude#readme).** Gratuit et open source, il propose une application pour macOS, Windows et Linux et connecte en un clic des agents de code comme Codex, Claude Code et OpenCode.",
+    quickAnswerTop: {
+      fr: {
+        question: "Magnitude LLM vaut-il l’essai ?",
+        answer: "Oui, si vous voulez faire utiliser par un agent de code, sur votre machine, un modèle plus gros que votre mémoire graphique. Selon l’éditeur, les parties les plus sollicitées restent sur le GPU et le reste vient de la RAM et du SSD.",
+        bullets: [
           "Fonctionne sur Apple Silicon (Metal), NVIDIA Ampere ou plus récent (CUDA), GPU Vulkan 1.3 ou CPU seul.",
           "Un SSD NVMe rapide compte quand le modèle s’appuie sur le disque.",
           "Tout modèle GGUF d’une famille prise en charge, y compris ceux déjà présents dans LM Studio ou Ollama."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "Réponse rapide",
-        "anchor": "quick-answer"
+        label: "Réponse rapide",
+        anchor: "quick-answer"
       },
       {
-        "label": "Obtenir",
-        "anchor": "get-it"
+        label: "Obtenir",
+        anchor: "get-it"
       },
       {
-        "label": "Qu’est-ce que Magnitude ?",
-        "anchor": "what-is-magnitude"
+        label: "Qu’est-ce que Magnitude ?",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Installer Magnitude",
-        "anchor": "setup"
+        label: "Installer Magnitude",
+        anchor: "setup"
       },
       {
-        "label": "Configuration matérielle requise",
-        "anchor": "hardware-requirements"
+        label: "Configuration matérielle requise",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Modèles locaux du catalogue Magnitude",
-        "anchor": "local-models"
+        label: "Modèles locaux du catalogue Magnitude",
+        anchor: "local-models"
       },
       {
-        "label": "Fonctions et API",
-        "anchor": "key-features"
+        label: "Fonctions et API",
+        anchor: "key-features"
       },
       {
-        "label": "Exemples d’utilisation",
-        "anchor": "usage-examples"
+        label: "Exemples d’utilisation",
+        anchor: "usage-examples"
       },
       {
-        "label": "Avant d’installer",
-        "anchor": "before-you-install"
+        label: "Avant d’installer",
+        anchor: "before-you-install"
       },
       {
-        "label": "Erreurs fréquentes",
-        "anchor": "common-mistakes"
+        label: "Erreurs fréquentes",
+        anchor: "common-mistakes"
       },
       {
-        "label": "Alternatives",
-        "anchor": "vs-alternatives"
+        label: "Alternatives",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "Questions fréquentes",
-        "anchor": "faq"
+        label: "Questions fréquentes",
+        anchor: "faq"
       },
       {
-        "label": "Verdict",
-        "anchor": "verdict"
+        label: "Verdict",
+        anchor: "verdict"
       },
       {
-        "label": "Sources",
-        "anchor": "sources"
+        label: "Sources",
+        anchor: "sources"
       },
       {
-        "label": "À lire aussi",
-        "anchor": "related-reading"
+        label: "À lire aussi",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "Points clés",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "Points clés",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "Magnitude exécute des modèles plus gros que votre mémoire graphique en lisant une partie depuis la RAM et le SSD, selon l’éditeur."
+            type: "one-sentence",
+            text: "Magnitude exécute des modèles plus gros que votre mémoire graphique en lisant une partie depuis la RAM et le SSD, selon l’éditeur."
           },
           {
-            "type": "plain-terms",
-            "text": "Vous installez une application, elle mesure votre ordinateur, propose des modèles et laisse votre agent de code les utiliser sur la machine."
+            type: "plain-terms",
+            text: "Vous installez une application, elle mesure votre ordinateur, propose des modèles et laisse votre agent de code les utiliser sur la machine."
           }
         ],
-        "items": [
+        items: [
           "Atout : selon l’éditeur, de grands modèles mixture-of-experts peuvent dépasser la mémoire graphique.",
           "Licence Apache 2.0, gratuit, aucune offre payante affichée.",
           "Version 0.3.60, publiée le 30 décembre 2026.",
@@ -1023,24 +1023,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les vitesses de la page de benchmarks viennent de l’éditeur ; mesurez sur votre machine.",
           "Aucune politique de confidentialité trouvée sur le site."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorum n’a pas testé Magnitude. Cette review s’appuie sur le site officiel, la documentation et le dépôt, consultés le 1er janvier 2027."
+            type: "note",
+            text: "PromptQuorum n’a pas testé Magnitude. Cette review s’appuie sur le site officiel, la documentation et le dépôt, consultés le 1er janvier 2027."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "Obtenir",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "Obtenir",
+        content: [
           "**Téléchargez l’installateur sur la [page officielle](https://magnitude.dev/download), ou installez seulement la ligne de commande sur un serveur.**"
         ],
-        "columns": [
+        columns: [
           "Système",
           "Comment l’obtenir"
         ],
-        "rows": [
+        rows: [
           {
             "Système": "macOS (Apple Silicon ou Intel)",
             "Comment l’obtenir": "[installateur .dmg](https://magnitude.dev/download)"
@@ -1074,20 +1074,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "Aucune page trouvée sur magnitude.dev"
           }
         ],
-        "note": "Version examinée : 0.3.60, publiée le 30 décembre 2026. Magnitude est gratuit ; les modèles ont leurs propres licences."
+        note: "Version examinée : 0.3.60, publiée le 30 décembre 2026. Magnitude est gratuit ; les modèles ont leurs propres licences."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "Qu’est-ce que Magnitude ?",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "Qu’est-ce que Magnitude ?",
+        content: [
           "**Magnitude est un moteur d’inférence qui charge un modèle ouvert par paliers et le sert à vos applications et agents.** Selon l’éditeur, les couches communes et les parties les plus sollicitées d’un modèle clairsemé à experts restent en mémoire graphique, le palier suivant en RAM et le reste sur le SSD.",
           "Le code est dans [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) et le site désigne Magnitude AI Inc. comme titulaire des droits. L’application recommande des modèles après avoir mesuré la machine ; la [page des modèles](https://magnitude.dev/models) indique des téléchargements d’environ 1 Go à plus de 250 Go."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Installer Magnitude",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Installer Magnitude",
+        numberedItems: [
           "Téléchargez l’installateur depuis la [page de téléchargement](https://magnitude.dev/download) et ouvrez-le (serveur : [CLI seule](https://docs.magnitude.dev/installation/cli-only)).",
           "Au premier lancement, Magnitude lit votre matériel et mesure le comportement des modèles.",
           "Choisissez l’un des trois modèles recommandés au plus et cliquez sur **Download** ; Chat s’ouvre une fois le modèle chargé.",
@@ -1096,67 +1096,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Pour un autre appareil, activez **Network access** et utilisez l’adresse du serveur et la clé API."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "Configuration matérielle requise",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "Configuration matérielle requise",
+        columns: [
           "Machine",
           "Accélération (doc)"
         ],
-        "rows": [
+        rows: [
           {
-            "Machine": "Mac Apple Silicon (macOS 15+)",
+            Machine: "Mac Apple Silicon (macOS 15+)",
             "Accélération (doc)": "Metal"
           },
           {
-            "Machine": "Mac Intel",
+            Machine: "Mac Intel",
             "Accélération (doc)": "CPU seul"
           },
           {
-            "Machine": "Windows 10 1809+ / 11",
+            Machine: "Windows 10 1809+ / 11",
             "Accélération (doc)": "CPU, CUDA (Ampere+) ou Vulkan 1.3"
           },
           {
-            "Machine": "Linux (glibc 2.34+)",
+            Machine: "Linux (glibc 2.34+)",
             "Accélération (doc)": "CPU, CUDA (Ampere+) ou Vulkan 1.3"
           }
         ],
-        "note": "Aucun minimum de mémoire fixe. D’après la doc, ROCm n’est pas utilisé et plusieurs GPU peuvent partager un modèle."
+        note: "Aucun minimum de mémoire fixe. D’après la doc, ROCm n’est pas utilisé et plusieurs GPU peuvent partager un modèle."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Modèles locaux du catalogue Magnitude",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Modèles locaux du catalogue Magnitude",
+        columns: [
           "Taille",
           "Exemples"
         ],
-        "rows": [
+        rows: [
           {
-            "Taille": "Petits",
-            "Exemples": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
+            Taille: "Petits",
+            Exemples: "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
           },
           {
-            "Taille": "Moyens",
-            "Exemples": "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
+            Taille: "Moyens",
+            Exemples: "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
           },
           {
-            "Taille": "Mixture of experts",
-            "Exemples": "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
+            Taille: "Mixture of experts",
+            Exemples: "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
           },
           {
-            "Taille": "Les plus grands",
-            "Exemples": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
+            Taille: "Les plus grands",
+            Exemples: "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "Exemples tirés de la [page des modèles](https://magnitude.dev/models). D’autres fichiers GGUF d’une famille prise en charge conviennent aussi ; `magnitude models families` liste les familles."
+        note: "Exemples tirés de la [page des modèles](https://magnitude.dev/models). D’autres fichiers GGUF d’une famille prise en charge conviennent aussi ; `magnitude models families` liste les familles."
       },
-      "features": {
-        "id": "key-features",
-        "title": "Fonctions et API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "Fonctions et API",
+        content: [
           "**Ces points viennent de la documentation de l’éditeur.**"
         ],
-        "items": [
+        items: [
           "**API locale.** Points d’accès compatibles OpenAI et Anthropic sur le port 10100.",
           "**Fermée par défaut.** L’API n’est accessible que depuis la même machine tant que vous n’activez pas l’accès réseau avec clé API.",
           "**Agents.** Configuration en un clic pour Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi et Cline.",
@@ -1165,33 +1165,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Vitesses.** La [page de benchmarks](https://magnitude.dev/benchmarks) publie des résultats de l’éditeur par machine ; ce sont ses chiffres."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "Exemples d’utilisation",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "Exemples d’utilisation",
+        items: [
           "Voir le matériel détecté : `magnitude hardware`.",
           "Garder de la mémoire pour d’autres applications : `magnitude memory set --vram-reserve 4G`.",
           "Servir sans l’application : `magnitude serve`, puis `magnitude app open`.",
           "Pointer votre client vers l’adresse compatible OpenAI `http://127.0.0.1:10100/inference/v1`."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Avant d’installer Magnitude",
-        "content": "**Vérifiez d’abord le système et la carte graphique, puis voyez quel poids donner aux vitesses annoncées par l’éditeur.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Avant d’installer Magnitude",
+        content: "**Vérifiez d’abord le système et la carte graphique, puis voyez quel poids donner aux vitesses annoncées par l’éditeur.**",
+        items: [
           "Limites système : la documentation indique [macOS 15 ou plus récent](https://docs.magnitude.dev/installation/macos), [Windows 10 version 1809 ou plus récent](https://docs.magnitude.dev/installation/windows) et [glibc 2.34 ou plus](https://docs.magnitude.dev/installation/linux) sous Linux.",
           "Limites GPU : selon la [page matériel](https://docs.magnitude.dev/hardware), CUDA sert à partir de NVIDIA Ampere (série RTX 30), les autres GPU demandent Vulkan 1.3 et Docker sur Mac calcule sur le CPU seul.",
           "Problèmes connus : un utilisateur a signalé une vitesse bien inférieure à l’estimation sur M1 Max ([ticket 383](https://github.com/magnitudedev/magnitude/issues/383), fermé le 28 décembre 2026 ; plus rapide en 0.3.51 mais sous l’estimation) et un échec de chargement Vulkan restait ouvert le 1er janvier 2027 ([ticket 355](https://github.com/magnitudedev/magnitude/issues/355)).",
           "Confidentialité : l’éditeur affirme que requêtes, fichiers et modèles restent sur votre machine. Nous n’avons trouvé ni politique de confidentialité ni conditions, et le site utilise des outils d’analyse.",
           "Alternatives : [Strata](/fr/power-local-llm/strata-review), autre moteur qui exploite le SSD, ou [KoboldCpp](/fr/power-local-llm/koboldcpp-review), exécutable unique établi."
         ],
-        "note": "Ces signalements émanent d’utilisateurs sur des versions précises."
+        note: "Ces signalements émanent d’utilisateurs sur des versions précises."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "Erreurs fréquentes",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Erreurs fréquentes",
+        items: [
           "Attendre la même vitesse d’un modèle lu depuis la RAM ou le SSD : la doc indique que c’est plus lent qu’un modèle tenant dans le GPU.",
           "Additionner la RAM et la mémoire graphique : un PC avec 64 Go de RAM et une carte de 8 Go n’a que 8 Go de mémoire graphique.",
           "Espérer la vitesse du GPU avec Docker sur Mac : le conteneur tourne sur le CPU ; utilisez l’application macOS.",
@@ -1199,79 +1199,79 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prendre une première réponse lente pour une panne : après une période d’inactivité, le modèle se charge à la demande."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "Alternatives",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "Alternatives",
+        columns: [
           "Outil",
           "Plateformes",
           "Licence",
           "Préférable si"
         ],
-        "rows": [
+        rows: [
           {
-            "Outil": "[Strata](/fr/power-local-llm/strata-review)",
-            "Plateformes": "Windows, Linux, Mac",
-            "Licence": "MIT",
+            Outil: "[Strata](/fr/power-local-llm/strata-review)",
+            Plateformes: "Windows, Linux, Mac",
+            Licence: "MIT",
             "Préférable si": "Vous voulez un autre moteur qui répartit de grands modèles entre GPU, RAM et SSD"
           },
           {
-            "Outil": "[KoboldCpp](/fr/power-local-llm/koboldcpp-review)",
-            "Plateformes": "Windows, Linux, Mac",
-            "Licence": "AGPL-3.0",
+            Outil: "[KoboldCpp](/fr/power-local-llm/koboldcpp-review)",
+            Plateformes: "Windows, Linux, Mac",
+            Licence: "AGPL-3.0",
             "Préférable si": "Vous voulez un programme portable aux nombreux réglages"
           },
           {
-            "Outil": "[Lemonade](/fr/power-local-llm/lemonade-review)",
-            "Plateformes": "Windows, Linux, Mac",
-            "Licence": "Apache 2.0",
+            Outil: "[Lemonade](/fr/power-local-llm/lemonade-review)",
+            Plateformes: "Windows, Linux, Mac",
+            Licence: "Apache 2.0",
             "Préférable si": "Vous cherchez un serveur local orienté matériel AMD"
           },
           {
-            "Outil": "[Rapid-MLX](/fr/power-local-llm/rapid-mlx-review)",
-            "Plateformes": "Mac",
-            "Licence": "Apache 2.0",
+            Outil: "[Rapid-MLX](/fr/power-local-llm/rapid-mlx-review)",
+            Plateformes: "Mac",
+            Licence: "Apache 2.0",
             "Préférable si": "Vous n’utilisez que le Mac et voulez un serveur MLX"
           }
         ],
-        "note": "Vérifiez plateformes et licences sur chaque projet."
+        note: "Vérifiez plateformes et licences sur chaque projet."
       },
-      "faq": {
-        "id": "faq",
-        "title": "Questions fréquentes",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "Questions fréquentes",
+        faqs: [
           {
-            "q": "Comment Magnitude exécute-t-il des modèles plus gros que ma mémoire ?",
-            "a": "Selon l’éditeur, beaucoup de grands modèles ouverts sont des mixture-of-experts clairsemés dont seule une petite partie travaille à chaque token. Magnitude garde les parties les plus utilisées en mémoire graphique, les suivantes en RAM et le reste sur le SSD, et les charge à l’avance."
+            q: "Comment Magnitude exécute-t-il des modèles plus gros que ma mémoire ?",
+            a: "Selon l’éditeur, beaucoup de grands modèles ouverts sont des mixture-of-experts clairsemés dont seule une petite partie travaille à chaque token. Magnitude garde les parties les plus utilisées en mémoire graphique, les suivantes en RAM et le reste sur le SSD, et les charge à l’avance."
           },
           {
-            "q": "Magnitude a-t-il besoin d’Ollama ou de LM Studio ?",
-            "a": "Non. L’éditeur indique qu’il embarque son propre moteur, aucun des deux n’est nécessaire."
+            q: "Magnitude a-t-il besoin d’Ollama ou de LM Studio ?",
+            a: "Non. L’éditeur indique qu’il embarque son propre moteur, aucun des deux n’est nécessaire."
           },
           {
-            "q": "Fonctionne-t-il sans Internet ?",
-            "a": "Selon la documentation, aucune connexion n’est nécessaire une fois le modèle téléchargé. Téléchargements et mises à jour passent toujours par le réseau."
+            q: "Fonctionne-t-il sans Internet ?",
+            a: "Selon la documentation, aucune connexion n’est nécessaire une fois le modèle téléchargé. Téléchargements et mises à jour passent toujours par le réseau."
           },
           {
-            "q": "La lecture depuis le SSD l’use-t-elle ?",
-            "a": "L’éditeur affirme que la diffusion ne fait que lire et n’use donc pas la mémoire flash ; c’est une déclaration de sa part."
+            q: "La lecture depuis le SSD l’use-t-elle ?",
+            a: "L’éditeur affirme que la diffusion ne fait que lire et n’use donc pas la mémoire flash ; c’est une déclaration de sa part."
           },
           {
-            "q": "Un autre ordinateur peut-il l’utiliser ?",
-            "a": "Oui, après activation de l’accès réseau dans les réglages et avec la clé API générée."
+            q: "Un autre ordinateur peut-il l’utiliser ?",
+            a: "Oui, après activation de l’accès réseau dans les réglages et avec la clé API générée."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "Verdict",
-        "content": "Magnitude mérite un essai si vos modèles dépassent la mémoire graphique et qu’un agent de code doit les utiliser en local. En version 0.3.x, il évolue vite, a un signalement ouvert sur le chargement Vulkan et n’affiche pas de politique de confidentialité : commencez par un modèle facile à supprimer et mesurez la vitesse."
+      verdict: {
+        id: "verdict",
+        title: "Verdict",
+        content: "Magnitude mérite un essai si vos modèles dépassent la mémoire graphique et qu’un agent de code doit les utiliser en local. En version 0.3.x, il évolue vite, a un signalement ouvert sur le chargement Vulkan et n’affiche pas de politique de confidentialité : commencez par un modèle facile à supprimer et mesurez la vitesse."
       },
-      "sources": {
-        "id": "sources",
-        "title": "Sources",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "Sources",
+        items: [
           "[Site Magnitude](https://magnitude.dev), [téléchargement](https://magnitude.dev/download), [modèles](https://magnitude.dev/models) et [benchmarks](https://magnitude.dev/benchmarks), consultés le 1er janvier 2027.",
           "[Documentation Magnitude](https://docs.magnitude.dev), pages installation, matériel, accès réseau et FAQ, consultées le 1er janvier 2027.",
           "[Dépôt GitHub](https://github.com/magnitudedev/magnitude), README, versions et tickets 355, 383 et 460, consultés le 1er janvier 2027.",
@@ -1280,10 +1280,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guide d’accès réseau de Magnitude](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "À lire aussi",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "À lire aussi",
+        items: [
           "[Présentation de Strata](/fr/power-local-llm/strata-review) — grands modèles sur GPU, RAM et SSD.",
           "[Présentation de KoboldCpp](/fr/power-local-llm/koboldcpp-review) — programme portable pour modèles locaux.",
           "[Présentation de Lemonade](/fr/power-local-llm/lemonade-review) — serveur de modèles local.",
@@ -1293,24 +1293,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "es": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM Review: modelos mayores que tu GPU",
-    "seoTitle": "Magnitude LLM Review: modelos mayores que tu GPU",
-    "intro": "[Magnitude](https://magnitude.dev) es un motor de inferencia gratuito con app de escritorio, bajo Apache 2.0. Lo que destaca, según su creador: reparte un modelo entre memoria gráfica, RAM y SSD, de modo que grandes modelos mixture-of-experts pueden funcionar en Mac y PC corrientes.",
-    "metaDescription": "Magnitude LLM Review: motor gratuito que lee partes del modelo desde RAM y SSD, así puede superar la memoria gráfica. Instalación, límites y errores.",
-    "twitterDescription": "Magnitude LLM Review: ejecuta modelos mayores que tu memoria gráfica y conecta tu agente de código con un clic. Gratis, Apache 2.0.",
-    "audience": "Para quienes quieren ejecutar modelos abiertos como IA local en su Mac o PC y conocer antes de instalar los límites del sistema, la privacidad y los problemas conocidos.",
-    "readTime": "5 min de lectura",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  es: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM Review: modelos mayores que tu GPU",
+    seoTitle: "Magnitude LLM Review: modelos mayores que tu GPU",
+    intro: "[Magnitude](https://magnitude.dev) es un motor de inferencia gratuito con app de escritorio, bajo Apache 2.0. Lo que destaca, según su creador: reparte un modelo entre memoria gráfica, RAM y SSD, de modo que grandes modelos mixture-of-experts pueden funcionar en Mac y PC corrientes.",
+    metaDescription: "Magnitude LLM Review: motor gratuito que lee partes del modelo desde RAM y SSD, así puede superar la memoria gráfica. Instalación, límites y errores.",
+    twitterDescription: "Magnitude LLM Review: ejecuta modelos mayores que tu memoria gráfica y conecta tu agente de código con un clic. Gratis, Apache 2.0.",
+    audience: "Para quienes quieren ejecutar modelos abiertos como IA local en su Mac o PC y conocer antes de instalar los límites del sistema, la privacidad y los problemas conocidos.",
+    readTime: "5 min de lectura",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude opiniones",
       "magnitude motor de inferencia",
       "magnitude ia local",
@@ -1318,109 +1318,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "descargar magnitude",
       "modelos desde ssd"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**Magnitude ejecuta modelos más grandes que tu memoria gráfica leyendo partes desde la RAM y el SSD, [según su creador](https://github.com/magnitudedev/magnitude#readme).** Es gratuito y de código abierto, tiene app de escritorio para macOS, Windows y Linux y conecta agentes de código como Codex, Claude Code y OpenCode con un clic.",
-    "quickAnswerTop": {
-      "es": {
-        "question": "¿Vale la pena probar Magnitude LLM?",
-        "answer": "Sí, si quieres usar con un agente de código, en tu equipo, un modelo más grande que tu memoria gráfica. Según el creador, las partes más usadas quedan en la GPU y el resto llega desde la RAM y el SSD.",
-        "bullets": [
+    leadAnswerBlock: "**Magnitude ejecuta modelos más grandes que tu memoria gráfica leyendo partes desde la RAM y el SSD, [según su creador](https://github.com/magnitudedev/magnitude#readme).** Es gratuito y de código abierto, tiene app de escritorio para macOS, Windows y Linux y conecta agentes de código como Codex, Claude Code y OpenCode con un clic.",
+    quickAnswerTop: {
+      es: {
+        question: "¿Vale la pena probar Magnitude LLM?",
+        answer: "Sí, si quieres usar con un agente de código, en tu equipo, un modelo más grande que tu memoria gráfica. Según el creador, las partes más usadas quedan en la GPU y el resto llega desde la RAM y el SSD.",
+        bullets: [
           "Funciona en Apple Silicon (Metal), NVIDIA Ampere o posterior (CUDA), GPU con Vulkan 1.3 o solo con CPU.",
           "Un SSD NVMe rápido importa cuando el modelo se apoya en el disco.",
           "Cualquier modelo GGUF de una familia compatible, incluidos los que ya tengas en LM Studio u Ollama."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "Respuesta rápida",
-        "anchor": "quick-answer"
+        label: "Respuesta rápida",
+        anchor: "quick-answer"
       },
       {
-        "label": "Cómo conseguirlo",
-        "anchor": "get-it"
+        label: "Cómo conseguirlo",
+        anchor: "get-it"
       },
       {
-        "label": "¿Qué es Magnitude?",
-        "anchor": "what-is-magnitude"
+        label: "¿Qué es Magnitude?",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Cómo instalar Magnitude",
-        "anchor": "setup"
+        label: "Cómo instalar Magnitude",
+        anchor: "setup"
       },
       {
-        "label": "Requisitos de hardware",
-        "anchor": "hardware-requirements"
+        label: "Requisitos de hardware",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Modelos locales del catálogo de Magnitude",
-        "anchor": "local-models"
+        label: "Modelos locales del catálogo de Magnitude",
+        anchor: "local-models"
       },
       {
-        "label": "Funciones y API",
-        "anchor": "key-features"
+        label: "Funciones y API",
+        anchor: "key-features"
       },
       {
-        "label": "Ejemplos de uso",
-        "anchor": "usage-examples"
+        label: "Ejemplos de uso",
+        anchor: "usage-examples"
       },
       {
-        "label": "Antes de instalar",
-        "anchor": "before-you-install"
+        label: "Antes de instalar",
+        anchor: "before-you-install"
       },
       {
-        "label": "Errores comunes",
-        "anchor": "common-mistakes"
+        label: "Errores comunes",
+        anchor: "common-mistakes"
       },
       {
-        "label": "Alternativas",
-        "anchor": "vs-alternatives"
+        label: "Alternativas",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "Preguntas frecuentes",
-        "anchor": "faq"
+        label: "Preguntas frecuentes",
+        anchor: "faq"
       },
       {
-        "label": "Veredicto",
-        "anchor": "verdict"
+        label: "Veredicto",
+        anchor: "verdict"
       },
       {
-        "label": "Fuentes",
-        "anchor": "sources"
+        label: "Fuentes",
+        anchor: "sources"
       },
       {
-        "label": "Lecturas relacionadas",
-        "anchor": "related-reading"
+        label: "Lecturas relacionadas",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "Puntos clave",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "Puntos clave",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "Magnitude ejecuta modelos más grandes que tu memoria gráfica leyendo partes desde la RAM y el SSD, según su creador."
+            type: "one-sentence",
+            text: "Magnitude ejecuta modelos más grandes que tu memoria gráfica leyendo partes desde la RAM y el SSD, según su creador."
           },
           {
-            "type": "plain-terms",
-            "text": "Instalas una app, mide tu equipo, sugiere modelos y deja que tu agente de código los use en tu propia máquina."
+            type: "plain-terms",
+            text: "Instalas una app, mide tu equipo, sugiere modelos y deja que tu agente de código los use en tu propia máquina."
           }
         ],
-        "items": [
+        items: [
           "Lo que destaca: según el creador, grandes modelos mixture-of-experts pueden superar la memoria gráfica.",
           "Licencia Apache 2.0, gratis, sin plan de pago anunciado.",
           "Versión 0.3.60, publicada el 30 de diciembre de 2026.",
@@ -1428,71 +1428,71 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las cifras de velocidad de la página de benchmarks son del creador; mide en tu equipo.",
           "No se encontró política de privacidad en la web."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorum no ha probado Magnitude. Esta review se basa en la web oficial, la documentación y el repositorio, leídos el 1 de enero de 2027."
+            type: "note",
+            text: "PromptQuorum no ha probado Magnitude. Esta review se basa en la web oficial, la documentación y el repositorio, leídos el 1 de enero de 2027."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "Cómo conseguirlo",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "Cómo conseguirlo",
+        content: [
           "**Descarga el instalador en la [página oficial](https://magnitude.dev/download), o instala solo la línea de comandos en un servidor.**"
         ],
-        "columns": [
+        columns: [
           "Sistema",
           "Cómo obtenerlo"
         ],
-        "rows": [
+        rows: [
           {
-            "Sistema": "macOS (Apple Silicon o Intel)",
+            Sistema: "macOS (Apple Silicon o Intel)",
             "Cómo obtenerlo": "[instalador .dmg](https://magnitude.dev/download)"
           },
           {
-            "Sistema": "Windows (x64 o ARM64)",
+            Sistema: "Windows (x64 o ARM64)",
             "Cómo obtenerlo": "[instalador .exe](https://magnitude.dev/download)"
           },
           {
-            "Sistema": "Linux (x64 o ARM64)",
+            Sistema: "Linux (x64 o ARM64)",
             "Cómo obtenerlo": "[.deb, .rpm o .pkg.tar.zst](https://magnitude.dev/download); el paquete de Arch es solo x64"
           },
           {
-            "Sistema": "Servidor o terminal",
+            Sistema: "Servidor o terminal",
             "Cómo obtenerlo": "[solo CLI](https://docs.magnitude.dev/installation/cli-only) o [imagen Docker](https://docs.magnitude.dev/installation/docker)"
           },
           {
-            "Sistema": "Web oficial",
+            Sistema: "Web oficial",
             "Cómo obtenerlo": "[magnitude.dev](https://magnitude.dev)"
           },
           {
-            "Sistema": "Documentación",
+            Sistema: "Documentación",
             "Cómo obtenerlo": "[docs.magnitude.dev](https://docs.magnitude.dev)"
           },
           {
-            "Sistema": "Código fuente",
+            Sistema: "Código fuente",
             "Cómo obtenerlo": "[GitHub](https://github.com/magnitudedev/magnitude)"
           },
           {
-            "Sistema": "Privacidad",
+            Sistema: "Privacidad",
             "Cómo obtenerlo": "No se encontró página en magnitude.dev"
           }
         ],
-        "note": "Versión revisada: 0.3.60, publicada el 30 de diciembre de 2026. Magnitude es gratuito; cada modelo tiene su licencia."
+        note: "Versión revisada: 0.3.60, publicada el 30 de diciembre de 2026. Magnitude es gratuito; cada modelo tiene su licencia."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "¿Qué es Magnitude?",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "¿Qué es Magnitude?",
+        content: [
           "**Magnitude es un motor de inferencia que carga un modelo abierto por niveles y lo sirve a tus apps y agentes.** Según el creador, las capas compartidas y las partes más usadas de un modelo disperso de expertos quedan en la memoria gráfica, el siguiente nivel en la RAM y el resto en el SSD.",
           "El código está en [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) y la web nombra a Magnitude AI Inc. como titular de los derechos. La app recomienda modelos tras medir tu equipo; la [página de modelos](https://magnitude.dev/models) indica descargas de aproximadamente 1 GB a más de 250 GB."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Cómo instalar Magnitude",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Cómo instalar Magnitude",
+        numberedItems: [
           "Descarga el instalador desde la [página de descarga](https://magnitude.dev/download) y ábrelo (en servidores, [solo CLI](https://docs.magnitude.dev/installation/cli-only)).",
           "En el primer arranque, Magnitude lee tu hardware y mide cómo funcionan los modelos.",
           "Elige uno de hasta tres modelos recomendados y pulsa **Download**; al cargarse se abre Chat.",
@@ -1501,67 +1501,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Para otro dispositivo, activa **Network access** y usa la dirección del servidor y la clave API."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "Requisitos de hardware",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "Requisitos de hardware",
+        columns: [
           "Equipo",
           "Aceleración (docs)"
         ],
-        "rows": [
+        rows: [
           {
-            "Equipo": "Mac Apple Silicon (macOS 15+)",
+            Equipo: "Mac Apple Silicon (macOS 15+)",
             "Aceleración (docs)": "Metal"
           },
           {
-            "Equipo": "Mac Intel",
+            Equipo: "Mac Intel",
             "Aceleración (docs)": "solo CPU"
           },
           {
-            "Equipo": "Windows 10 1809+ / 11",
+            Equipo: "Windows 10 1809+ / 11",
             "Aceleración (docs)": "CPU, CUDA (Ampere+) o Vulkan 1.3"
           },
           {
-            "Equipo": "Linux (glibc 2.34+)",
+            Equipo: "Linux (glibc 2.34+)",
             "Aceleración (docs)": "CPU, CUDA (Ampere+) o Vulkan 1.3"
           }
         ],
-        "note": "No hay un mínimo fijo de memoria. Según la documentación no usa ROCm y varias GPU pueden compartir un modelo."
+        note: "No hay un mínimo fijo de memoria. Según la documentación no usa ROCm y varias GPU pueden compartir un modelo."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Modelos locales del catálogo de Magnitude",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Modelos locales del catálogo de Magnitude",
+        columns: [
           "Tamaño",
           "Ejemplos"
         ],
-        "rows": [
+        rows: [
           {
             "Tamaño": "Pequeños",
-            "Ejemplos": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
+            Ejemplos: "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
           },
           {
             "Tamaño": "Medianos",
-            "Ejemplos": "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
+            Ejemplos: "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
           },
           {
             "Tamaño": "Mixture of experts",
-            "Ejemplos": "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
+            Ejemplos: "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
           },
           {
             "Tamaño": "Los mayores",
-            "Ejemplos": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
+            Ejemplos: "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "Ejemplos de la [página de modelos](https://magnitude.dev/models). Otros GGUF de una familia compatible también funcionan; `magnitude models families` muestra las familias."
+        note: "Ejemplos de la [página de modelos](https://magnitude.dev/models). Otros GGUF de una familia compatible también funcionan; `magnitude models families` muestra las familias."
       },
-      "features": {
-        "id": "key-features",
-        "title": "Funciones y API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "Funciones y API",
+        content: [
           "**Estos puntos proceden de la documentación del creador.**"
         ],
-        "items": [
+        items: [
           "**API local.** Puntos de acceso compatibles con OpenAI y Anthropic en el puerto 10100.",
           "**Cerrada por defecto.** La API solo es accesible desde el mismo equipo hasta que actives el acceso por red con clave API.",
           "**Agentes.** Configuración con un clic para Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi y Cline.",
@@ -1570,33 +1570,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Velocidad.** La [página de benchmarks](https://magnitude.dev/benchmarks) publica resultados del creador por equipo; son sus cifras."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "Ejemplos de uso",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "Ejemplos de uso",
+        items: [
           "Ver el hardware detectado: `magnitude hardware`.",
           "Reservar memoria para otras apps: `magnitude memory set --vram-reserve 4G`.",
           "Servir sin la app: `magnitude serve` y luego `magnitude app open`.",
           "Apuntar tu cliente a la URL compatible con OpenAI `http://127.0.0.1:10100/inference/v1`."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Antes de instalar Magnitude",
-        "content": "**Revisa primero el sistema y la tarjeta gráfica, y decide después cuánto peso dar a las cifras de velocidad del creador.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Antes de instalar Magnitude",
+        content: "**Revisa primero el sistema y la tarjeta gráfica, y decide después cuánto peso dar a las cifras de velocidad del creador.**",
+        items: [
           "Límites del sistema: la documentación indica [macOS 15 o posterior](https://docs.magnitude.dev/installation/macos), [Windows 10 versión 1809 o posterior](https://docs.magnitude.dev/installation/windows) y [glibc 2.34 o posterior](https://docs.magnitude.dev/installation/linux) en Linux.",
           "Límites de GPU: según la [página de hardware](https://docs.magnitude.dev/hardware), CUDA se usa desde NVIDIA Ampere (serie RTX 30), otras GPU necesitan Vulkan 1.3 y Docker en Mac calcula solo con CPU.",
           "Problemas conocidos: un usuario informó de una velocidad muy inferior a la estimada en un M1 Max ([issue 383](https://github.com/magnitudedev/magnitude/issues/383), cerrado el 28 de diciembre de 2026; con 0.3.51 fue más rápido pero por debajo de la estimación) y un fallo de carga con Vulkan seguía abierto el 1 de enero de 2027 ([issue 355](https://github.com/magnitudedev/magnitude/issues/355)).",
           "Privacidad: el creador afirma que las consultas, los archivos y los modelos se quedan en tu equipo. No encontramos política de privacidad ni condiciones, y la propia web usa analítica.",
           "Alternativas: [Strata](/es/power-local-llm/strata-review), otro motor que aprovecha el SSD, o [KoboldCpp](/es/power-local-llm/koboldcpp-review), un programa consolidado en un solo archivo."
         ],
-        "note": "Los avisos son informes de usuarios sobre versiones concretas."
+        note: "Los avisos son informes de usuarios sobre versiones concretas."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "Errores comunes",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Errores comunes",
+        items: [
           "Esperar la misma velocidad con un modelo servido desde RAM o SSD: la documentación dice que es más lento que uno que cabe en la GPU.",
           "Sumar la RAM a la memoria gráfica: un PC con 64 GB de RAM y una gráfica de 8 GB sigue teniendo 8 GB de memoria gráfica.",
           "Esperar velocidad de GPU con Docker en Mac: el contenedor usa la CPU; usa la app de macOS.",
@@ -1604,79 +1604,79 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Tomar por fallo una primera respuesta lenta: tras estar inactivo, el modelo se carga al pedirlo."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "Alternativas",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "Alternativas",
+        columns: [
           "Herramienta",
           "Plataformas",
           "Licencia",
           "Mejor si"
         ],
-        "rows": [
+        rows: [
           {
-            "Herramienta": "[Strata](/es/power-local-llm/strata-review)",
-            "Plataformas": "Windows, Linux, Mac",
-            "Licencia": "MIT",
+            Herramienta: "[Strata](/es/power-local-llm/strata-review)",
+            Plataformas: "Windows, Linux, Mac",
+            Licencia: "MIT",
             "Mejor si": "Buscas otro motor que reparta modelos grandes entre GPU, RAM y SSD"
           },
           {
-            "Herramienta": "[KoboldCpp](/es/power-local-llm/koboldcpp-review)",
-            "Plataformas": "Windows, Linux, Mac",
-            "Licencia": "AGPL-3.0",
+            Herramienta: "[KoboldCpp](/es/power-local-llm/koboldcpp-review)",
+            Plataformas: "Windows, Linux, Mac",
+            Licencia: "AGPL-3.0",
             "Mejor si": "Quieres un programa portátil con muchos ajustes"
           },
           {
-            "Herramienta": "[Lemonade](/es/power-local-llm/lemonade-review)",
-            "Plataformas": "Windows, Linux, Mac",
-            "Licencia": "Apache 2.0",
+            Herramienta: "[Lemonade](/es/power-local-llm/lemonade-review)",
+            Plataformas: "Windows, Linux, Mac",
+            Licencia: "Apache 2.0",
             "Mejor si": "Buscas un servidor local centrado en hardware AMD"
           },
           {
-            "Herramienta": "[Rapid-MLX](/es/power-local-llm/rapid-mlx-review)",
-            "Plataformas": "Mac",
-            "Licencia": "Apache 2.0",
+            Herramienta: "[Rapid-MLX](/es/power-local-llm/rapid-mlx-review)",
+            Plataformas: "Mac",
+            Licencia: "Apache 2.0",
             "Mejor si": "Solo usas Mac y quieres un servidor basado en MLX"
           }
         ],
-        "note": "Comprueba plataformas y licencias en cada proyecto."
+        note: "Comprueba plataformas y licencias en cada proyecto."
       },
-      "faq": {
-        "id": "faq",
-        "title": "Preguntas frecuentes",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "Preguntas frecuentes",
+        faqs: [
           {
-            "q": "¿Cómo ejecuta Magnitude modelos más grandes que mi memoria?",
-            "a": "Según el creador, muchos modelos abiertos grandes son mixture-of-experts dispersos en los que solo una pequeña parte trabaja en cada token. Magnitude deja lo más usado en la memoria gráfica, lo siguiente en la RAM y el resto en el SSD, y lo carga por adelantado."
+            q: "¿Cómo ejecuta Magnitude modelos más grandes que mi memoria?",
+            a: "Según el creador, muchos modelos abiertos grandes son mixture-of-experts dispersos en los que solo una pequeña parte trabaja en cada token. Magnitude deja lo más usado en la memoria gráfica, lo siguiente en la RAM y el resto en el SSD, y lo carga por adelantado."
           },
           {
-            "q": "¿Magnitude necesita Ollama o LM Studio?",
-            "a": "No. El creador indica que tiene su propio motor de inferencia, así que no hace falta ninguno."
+            q: "¿Magnitude necesita Ollama o LM Studio?",
+            a: "No. El creador indica que tiene su propio motor de inferencia, así que no hace falta ninguno."
           },
           {
-            "q": "¿Funciona sin Internet?",
-            "a": "Según la documentación, no hace falta conexión una vez descargado el modelo. Las descargas y actualizaciones siguen usando la red."
+            q: "¿Funciona sin Internet?",
+            a: "Según la documentación, no hace falta conexión una vez descargado el modelo. Las descargas y actualizaciones siguen usando la red."
           },
           {
-            "q": "¿Leer desde el SSD lo desgasta?",
-            "a": "El creador sostiene que la transmisión solo lee y por tanto no desgasta la memoria flash; es una afirmación suya."
+            q: "¿Leer desde el SSD lo desgasta?",
+            a: "El creador sostiene que la transmisión solo lee y por tanto no desgasta la memoria flash; es una afirmación suya."
           },
           {
-            "q": "¿Puede usarlo otro ordenador?",
-            "a": "Sí, tras activar el acceso por red en los ajustes y usar la clave API generada."
+            q: "¿Puede usarlo otro ordenador?",
+            a: "Sí, tras activar el acceso por red en los ajustes y usar la clave API generada."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "Veredicto",
-        "content": "Magnitude merece una prueba si tus modelos superan la memoria gráfica y quieres que un agente de código los use en local. Está en la versión 0.3.x, cambia deprisa, tiene abierto un aviso de carga con Vulkan y no muestra política de privacidad: empieza con un modelo fácil de borrar y mide la velocidad."
+      verdict: {
+        id: "verdict",
+        title: "Veredicto",
+        content: "Magnitude merece una prueba si tus modelos superan la memoria gráfica y quieres que un agente de código los use en local. Está en la versión 0.3.x, cambia deprisa, tiene abierto un aviso de carga con Vulkan y no muestra política de privacidad: empieza con un modelo fácil de borrar y mide la velocidad."
       },
-      "sources": {
-        "id": "sources",
-        "title": "Fuentes",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "Fuentes",
+        items: [
           "[Web de Magnitude](https://magnitude.dev), [descarga](https://magnitude.dev/download), [modelos](https://magnitude.dev/models) y [benchmarks](https://magnitude.dev/benchmarks), leídos el 1 de enero de 2027.",
           "[Documentación de Magnitude](https://docs.magnitude.dev), páginas de instalación, hardware, acceso por red y FAQ, leídas el 1 de enero de 2027.",
           "[Repositorio de GitHub](https://github.com/magnitudedev/magnitude), README, versiones e incidencias 355, 383 y 460, leídos el 1 de enero de 2027.",
@@ -1685,10 +1685,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guía de acceso en red de Magnitude](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "Lecturas relacionadas",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "Lecturas relacionadas",
+        items: [
           "[Reseña de Strata](/es/power-local-llm/strata-review) — modelos grandes en GPU, RAM y SSD.",
           "[Reseña de KoboldCpp](/es/power-local-llm/koboldcpp-review) — programa portátil para modelos locales.",
           "[Reseña de Lemonade](/es/power-local-llm/lemonade-review) — servidor local de modelos.",
@@ -1698,24 +1698,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "pt": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM Review: modelos maiores que a sua GPU",
-    "seoTitle": "Magnitude LLM Review: modelos maiores que a sua GPU",
-    "intro": "[Magnitude](https://magnitude.dev) é um motor de inferência gratuito com app de desktop, sob Apache 2.0. O destaque, segundo o criador: ele distribui um modelo entre memória de vídeo, RAM e SSD, de modo que grandes modelos mixture-of-experts podem rodar em Macs e PCs comuns.",
-    "metaDescription": "Magnitude LLM Review: motor gratuito que lê partes do modelo da RAM e do SSD, para passar da memória de vídeo. Instalação, limites e erros comuns.",
-    "twitterDescription": "Magnitude LLM Review: rode modelos maiores que a memória de vídeo e conecte seu agente de código com um clique. Grátis, Apache 2.0.",
-    "audience": "Para quem quer rodar modelos abertos como IA local no próprio Mac ou PC e conhecer, antes de instalar, os limites do sistema, a privacidade e os problemas conhecidos.",
-    "readTime": "5 min de leitura",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  pt: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM Review: modelos maiores que a sua GPU",
+    seoTitle: "Magnitude LLM Review: modelos maiores que a sua GPU",
+    intro: "[Magnitude](https://magnitude.dev) é um motor de inferência gratuito com app de desktop, sob Apache 2.0. O destaque, segundo o criador: ele distribui um modelo entre memória de vídeo, RAM e SSD, de modo que grandes modelos mixture-of-experts podem rodar em Macs e PCs comuns.",
+    metaDescription: "Magnitude LLM Review: motor gratuito que lê partes do modelo da RAM e do SSD, para passar da memória de vídeo. Instalação, limites e erros comuns.",
+    twitterDescription: "Magnitude LLM Review: rode modelos maiores que a memória de vídeo e conecte seu agente de código com um clique. Grátis, Apache 2.0.",
+    audience: "Para quem quer rodar modelos abertos como IA local no próprio Mac ou PC e conhecer, antes de instalar, os limites do sistema, a privacidade e os problemas conhecidos.",
+    readTime: "5 min de leitura",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude análise",
       "magnitude motor de inferência",
       "magnitude ia local",
@@ -1723,109 +1723,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "baixar magnitude",
       "modelos no ssd"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**O Magnitude roda modelos maiores que a sua memória de vídeo lendo partes deles da RAM e do SSD, [segundo o criador](https://github.com/magnitudedev/magnitude#readme).** É gratuito e de código aberto, tem app para macOS, Windows e Linux e conecta agentes de código como Codex, Claude Code e OpenCode com um clique.",
-    "quickAnswerTop": {
-      "pt": {
-        "question": "Vale a pena testar o Magnitude LLM?",
-        "answer": "Sim, se você quer usar, na sua máquina e com um agente de código, um modelo maior que a memória de vídeo. Segundo o criador, as partes mais usadas ficam na GPU e o resto vem da RAM e do SSD.",
-        "bullets": [
+    leadAnswerBlock: "**O Magnitude roda modelos maiores que a sua memória de vídeo lendo partes deles da RAM e do SSD, [segundo o criador](https://github.com/magnitudedev/magnitude#readme).** É gratuito e de código aberto, tem app para macOS, Windows e Linux e conecta agentes de código como Codex, Claude Code e OpenCode com um clique.",
+    quickAnswerTop: {
+      pt: {
+        question: "Vale a pena testar o Magnitude LLM?",
+        answer: "Sim, se você quer usar, na sua máquina e com um agente de código, um modelo maior que a memória de vídeo. Segundo o criador, as partes mais usadas ficam na GPU e o resto vem da RAM e do SSD.",
+        bullets: [
           "Roda em Apple Silicon (Metal), NVIDIA Ampere ou mais nova (CUDA), GPUs com Vulkan 1.3 ou só na CPU.",
           "Um SSD NVMe rápido importa quando o modelo recorre ao disco.",
           "Qualquer modelo GGUF de uma família suportada, inclusive os que você já tem no LM Studio ou no Ollama."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "Resposta rápida",
-        "anchor": "quick-answer"
+        label: "Resposta rápida",
+        anchor: "quick-answer"
       },
       {
-        "label": "Como obter",
-        "anchor": "get-it"
+        label: "Como obter",
+        anchor: "get-it"
       },
       {
-        "label": "O que é o Magnitude?",
-        "anchor": "what-is-magnitude"
+        label: "O que é o Magnitude?",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Como instalar o Magnitude",
-        "anchor": "setup"
+        label: "Como instalar o Magnitude",
+        anchor: "setup"
       },
       {
-        "label": "Requisitos de hardware",
-        "anchor": "hardware-requirements"
+        label: "Requisitos de hardware",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Modelos locais do catálogo do Magnitude",
-        "anchor": "local-models"
+        label: "Modelos locais do catálogo do Magnitude",
+        anchor: "local-models"
       },
       {
-        "label": "Recursos e API",
-        "anchor": "key-features"
+        label: "Recursos e API",
+        anchor: "key-features"
       },
       {
-        "label": "Exemplos de uso",
-        "anchor": "usage-examples"
+        label: "Exemplos de uso",
+        anchor: "usage-examples"
       },
       {
-        "label": "Antes de instalar",
-        "anchor": "before-you-install"
+        label: "Antes de instalar",
+        anchor: "before-you-install"
       },
       {
-        "label": "Erros comuns",
-        "anchor": "common-mistakes"
+        label: "Erros comuns",
+        anchor: "common-mistakes"
       },
       {
-        "label": "Alternativas",
-        "anchor": "vs-alternatives"
+        label: "Alternativas",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "Perguntas frequentes",
-        "anchor": "faq"
+        label: "Perguntas frequentes",
+        anchor: "faq"
       },
       {
-        "label": "Veredito",
-        "anchor": "verdict"
+        label: "Veredito",
+        anchor: "verdict"
       },
       {
-        "label": "Fontes",
-        "anchor": "sources"
+        label: "Fontes",
+        anchor: "sources"
       },
       {
-        "label": "Leitura relacionada",
-        "anchor": "related-reading"
+        label: "Leitura relacionada",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "Pontos principais",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "Pontos principais",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "O Magnitude roda modelos maiores que a sua memória de vídeo lendo partes deles da RAM e do SSD, segundo o criador."
+            type: "one-sentence",
+            text: "O Magnitude roda modelos maiores que a sua memória de vídeo lendo partes deles da RAM e do SSD, segundo o criador."
           },
           {
-            "type": "plain-terms",
-            "text": "Você instala um aplicativo, ele mede seu computador, sugere modelos e deixa seu agente de código usá-los na própria máquina."
+            type: "plain-terms",
+            text: "Você instala um aplicativo, ele mede seu computador, sugere modelos e deixa seu agente de código usá-los na própria máquina."
           }
         ],
-        "items": [
+        items: [
           "Destaque: segundo o criador, grandes modelos mixture-of-experts podem ultrapassar a memória de vídeo.",
           "Licença Apache 2.0, gratuito, sem plano pago anunciado.",
           "Versão 0.3.60, publicada em 30 de dezembro de 2026.",
@@ -1833,71 +1833,71 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Os números de velocidade da página de benchmarks são do criador; meça na sua máquina.",
           "Não encontramos política de privacidade no site."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "A PromptQuorum não testou o Magnitude na prática. Esta review se baseia no site oficial, na documentação e no repositório, lidos em 1º de janeiro de 2027."
+            type: "note",
+            text: "A PromptQuorum não testou o Magnitude na prática. Esta review se baseia no site oficial, na documentação e no repositório, lidos em 1º de janeiro de 2027."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "Como obter",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "Como obter",
+        content: [
           "**Baixe o instalador na [página oficial](https://magnitude.dev/download) ou instale apenas a linha de comando em um servidor.**"
         ],
-        "columns": [
+        columns: [
           "Sistema",
           "Como obter"
         ],
-        "rows": [
+        rows: [
           {
-            "Sistema": "macOS (Apple Silicon ou Intel)",
+            Sistema: "macOS (Apple Silicon ou Intel)",
             "Como obter": "[instalador .dmg](https://magnitude.dev/download)"
           },
           {
-            "Sistema": "Windows (x64 ou ARM64)",
+            Sistema: "Windows (x64 ou ARM64)",
             "Como obter": "[instalador .exe](https://magnitude.dev/download)"
           },
           {
-            "Sistema": "Linux (x64 ou ARM64)",
+            Sistema: "Linux (x64 ou ARM64)",
             "Como obter": "[.deb, .rpm ou .pkg.tar.zst](https://magnitude.dev/download); o pacote do Arch é só x64"
           },
           {
-            "Sistema": "Servidor ou terminal",
+            Sistema: "Servidor ou terminal",
             "Como obter": "[apenas CLI](https://docs.magnitude.dev/installation/cli-only) ou [imagem Docker](https://docs.magnitude.dev/installation/docker)"
           },
           {
-            "Sistema": "Site oficial",
+            Sistema: "Site oficial",
             "Como obter": "[magnitude.dev](https://magnitude.dev)"
           },
           {
-            "Sistema": "Documentação",
+            Sistema: "Documentação",
             "Como obter": "[docs.magnitude.dev](https://docs.magnitude.dev)"
           },
           {
-            "Sistema": "Código-fonte",
+            Sistema: "Código-fonte",
             "Como obter": "[GitHub](https://github.com/magnitudedev/magnitude)"
           },
           {
-            "Sistema": "Privacidade",
+            Sistema: "Privacidade",
             "Como obter": "Nenhuma página encontrada em magnitude.dev"
           }
         ],
-        "note": "Versão analisada: 0.3.60, publicada em 30 de dezembro de 2026. O Magnitude é gratuito; cada modelo tem sua licença."
+        note: "Versão analisada: 0.3.60, publicada em 30 de dezembro de 2026. O Magnitude é gratuito; cada modelo tem sua licença."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "O que é o Magnitude?",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "O que é o Magnitude?",
+        content: [
           "**Magnitude é um motor de inferência que carrega um modelo aberto em camadas e o entrega aos seus aplicativos e agentes.** Segundo o criador, as camadas comuns e as partes mais usadas de um modelo esparso de especialistas ficam na memória de vídeo, o nível seguinte na RAM e o resto no SSD.",
           "O código está em [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) e o site indica a Magnitude AI Inc. como titular dos direitos. O aplicativo recomenda modelos depois de medir o computador; a [página de modelos](https://magnitude.dev/models) informa downloads de cerca de 1 GB a mais de 250 GB."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Como instalar o Magnitude",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Como instalar o Magnitude",
+        numberedItems: [
           "Baixe o instalador na [página de download](https://magnitude.dev/download) e abra-o (em servidores, [só CLI](https://docs.magnitude.dev/installation/cli-only)).",
           "Na primeira execução, o Magnitude lê o hardware e mede como os modelos rodam.",
           "Escolha um de até três modelos recomendados e clique em **Download**; ao carregar, o Chat abre.",
@@ -1906,14 +1906,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Para outro aparelho, ative **Network access** e use o endereço do servidor e a chave de API."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "Requisitos de hardware",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "Requisitos de hardware",
+        columns: [
           "Máquina",
           "Aceleração (docs)"
         ],
-        "rows": [
+        rows: [
           {
             "Máquina": "Mac Apple Silicon (macOS 15+)",
             "Aceleração (docs)": "Metal"
@@ -1931,42 +1931,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Aceleração (docs)": "CPU, CUDA (Ampere+) ou Vulkan 1.3"
           }
         ],
-        "note": "Não há mínimo fixo de memória. Segundo a documentação, não usa ROCm e várias GPUs podem dividir um modelo."
+        note: "Não há mínimo fixo de memória. Segundo a documentação, não usa ROCm e várias GPUs podem dividir um modelo."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Modelos locais do catálogo do Magnitude",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Modelos locais do catálogo do Magnitude",
+        columns: [
           "Tamanho",
           "Exemplos"
         ],
-        "rows": [
+        rows: [
           {
-            "Tamanho": "Pequenos",
-            "Exemplos": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
+            Tamanho: "Pequenos",
+            Exemplos: "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
           },
           {
-            "Tamanho": "Médios",
-            "Exemplos": "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
+            Tamanho: "Médios",
+            Exemplos: "Gemma 4 12B, Qwen3.8 27B, Muse Glimmer 1.5 30B"
           },
           {
-            "Tamanho": "Mixture of experts",
-            "Exemplos": "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
+            Tamanho: "Mixture of experts",
+            Exemplos: "Qwen3.6 35B-A3B, Qwen4 35B-A3B, Qwen3.8 Flash Next"
           },
           {
-            "Tamanho": "Os maiores",
-            "Exemplos": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
+            Tamanho: "Os maiores",
+            Exemplos: "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "Exemplos da [página de modelos](https://magnitude.dev/models). Outros GGUF de uma família suportada também funcionam; `magnitude models families` lista as famílias."
+        note: "Exemplos da [página de modelos](https://magnitude.dev/models). Outros GGUF de uma família suportada também funcionam; `magnitude models families` lista as famílias."
       },
-      "features": {
-        "id": "key-features",
-        "title": "Recursos e API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "Recursos e API",
+        content: [
           "**Estes pontos vêm da documentação do criador.**"
         ],
-        "items": [
+        items: [
           "**API local.** Endpoints compatíveis com OpenAI e Anthropic na porta 10100.",
           "**Fechada por padrão.** A API só é acessível no mesmo computador até você ativar o acesso pela rede com chave de API.",
           "**Agentes.** Configuração em um clique para Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi e Cline.",
@@ -1975,33 +1975,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Velocidade.** A [página de benchmarks](https://magnitude.dev/benchmarks) publica resultados do criador por máquina; são números dele."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "Exemplos de uso",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "Exemplos de uso",
+        items: [
           "Ver o hardware detectado: `magnitude hardware`.",
           "Reservar memória para outros apps: `magnitude memory set --vram-reserve 4G`.",
           "Servir sem o app: `magnitude serve` e depois `magnitude app open`.",
           "Apontar seu cliente para o endereço compatível com OpenAI `http://127.0.0.1:10100/inference/v1`."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Antes de instalar o Magnitude",
-        "content": "**Confira primeiro o sistema e a placa de vídeo e depois decida quanto pesam os números de velocidade do criador.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Antes de instalar o Magnitude",
+        content: "**Confira primeiro o sistema e a placa de vídeo e depois decida quanto pesam os números de velocidade do criador.**",
+        items: [
           "Limites do sistema: a documentação cita [macOS 15 ou mais recente](https://docs.magnitude.dev/installation/macos), [Windows 10 versão 1809 ou mais recente](https://docs.magnitude.dev/installation/windows) e [glibc 2.34 ou mais recente](https://docs.magnitude.dev/installation/linux) no Linux.",
           "Limites de GPU: segundo a [página de hardware](https://docs.magnitude.dev/hardware), CUDA é usado a partir de NVIDIA Ampere (série RTX 30), outras GPUs precisam de Vulkan 1.3 e o Docker no Mac usa só a CPU.",
           "Problemas conhecidos: um usuário relatou velocidade muito abaixo da estimada em um M1 Max ([issue 383](https://github.com/magnitudedev/magnitude/issues/383), fechada em 28 de dezembro de 2026; na 0.3.51 ficou mais rápido, mas abaixo da estimativa) e uma falha de carregamento com Vulkan seguia aberta em 1º de janeiro de 2027 ([issue 355](https://github.com/magnitudedev/magnitude/issues/355)).",
           "Privacidade: o criador afirma que prompts, arquivos e modelos ficam na sua máquina. Não achamos política de privacidade nem termos, e o próprio site usa ferramentas de análise.",
           "Alternativas: [Strata](/pt/power-local-llm/strata-review), outro motor que usa o SSD, ou [KoboldCpp](/pt/power-local-llm/koboldcpp-review), um programa consolidado em arquivo único."
         ],
-        "note": "Os relatos são de usuários em versões específicas."
+        note: "Os relatos são de usuários em versões específicas."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "Erros comuns",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Erros comuns",
+        items: [
           "Esperar a mesma velocidade de um modelo lido da RAM ou do SSD: a documentação diz que é mais lento que um que cabe na GPU.",
           "Somar a RAM à memória de vídeo: um PC com 64 GB de RAM e placa de 8 GB continua com 8 GB de memória de vídeo.",
           "Esperar velocidade de GPU com Docker no Mac: o contêiner roda na CPU; use o app para macOS.",
@@ -2009,79 +2009,79 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Achar que uma primeira resposta lenta é defeito: depois de ocioso, o modelo carrega sob demanda."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "Alternativas",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "Alternativas",
+        columns: [
           "Ferramenta",
           "Plataformas",
           "Licença",
           "Melhor se"
         ],
-        "rows": [
+        rows: [
           {
-            "Ferramenta": "[Strata](/pt/power-local-llm/strata-review)",
-            "Plataformas": "Windows, Linux, Mac",
+            Ferramenta: "[Strata](/pt/power-local-llm/strata-review)",
+            Plataformas: "Windows, Linux, Mac",
             "Licença": "MIT",
             "Melhor se": "Você quer outro motor que distribua modelos grandes entre GPU, RAM e SSD"
           },
           {
-            "Ferramenta": "[KoboldCpp](/pt/power-local-llm/koboldcpp-review)",
-            "Plataformas": "Windows, Linux, Mac",
+            Ferramenta: "[KoboldCpp](/pt/power-local-llm/koboldcpp-review)",
+            Plataformas: "Windows, Linux, Mac",
             "Licença": "AGPL-3.0",
             "Melhor se": "Você quer um programa portátil com muitos ajustes"
           },
           {
-            "Ferramenta": "[Lemonade](/pt/power-local-llm/lemonade-review)",
-            "Plataformas": "Windows, Linux, Mac",
+            Ferramenta: "[Lemonade](/pt/power-local-llm/lemonade-review)",
+            Plataformas: "Windows, Linux, Mac",
             "Licença": "Apache 2.0",
             "Melhor se": "Você procura um servidor local voltado a hardware AMD"
           },
           {
-            "Ferramenta": "[Rapid-MLX](/pt/power-local-llm/rapid-mlx-review)",
-            "Plataformas": "Mac",
+            Ferramenta: "[Rapid-MLX](/pt/power-local-llm/rapid-mlx-review)",
+            Plataformas: "Mac",
             "Licença": "Apache 2.0",
             "Melhor se": "Você usa apenas Mac e quer um servidor baseado em MLX"
           }
         ],
-        "note": "Confira plataformas e licenças em cada projeto."
+        note: "Confira plataformas e licenças em cada projeto."
       },
-      "faq": {
-        "id": "faq",
-        "title": "Perguntas frequentes",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "Perguntas frequentes",
+        faqs: [
           {
-            "q": "Como o Magnitude roda modelos maiores que a minha memória?",
-            "a": "Segundo o criador, muitos modelos abertos grandes são mixture-of-experts esparsos em que só uma pequena parte trabalha a cada token. O Magnitude mantém o mais usado na memória de vídeo, o seguinte na RAM e o resto no SSD, e carrega antes de precisar."
+            q: "Como o Magnitude roda modelos maiores que a minha memória?",
+            a: "Segundo o criador, muitos modelos abertos grandes são mixture-of-experts esparsos em que só uma pequena parte trabalha a cada token. O Magnitude mantém o mais usado na memória de vídeo, o seguinte na RAM e o resto no SSD, e carrega antes de precisar."
           },
           {
-            "q": "O Magnitude precisa de Ollama ou LM Studio?",
-            "a": "Não. O criador informa que ele tem motor próprio, então nenhum dos dois é necessário."
+            q: "O Magnitude precisa de Ollama ou LM Studio?",
+            a: "Não. O criador informa que ele tem motor próprio, então nenhum dos dois é necessário."
           },
           {
-            "q": "Funciona sem internet?",
-            "a": "Segundo a documentação, não é preciso conexão depois de baixar o modelo. Downloads e atualizações continuam usando a rede."
+            q: "Funciona sem internet?",
+            a: "Segundo a documentação, não é preciso conexão depois de baixar o modelo. Downloads e atualizações continuam usando a rede."
           },
           {
-            "q": "Ler do SSD desgasta o disco?",
-            "a": "O criador diz que o streaming só lê e por isso não desgasta a memória flash; é uma declaração dele."
+            q: "Ler do SSD desgasta o disco?",
+            a: "O criador diz que o streaming só lê e por isso não desgasta a memória flash; é uma declaração dele."
           },
           {
-            "q": "Outro computador pode usar?",
-            "a": "Sim, depois de ativar o acesso pela rede nas configurações e usar a chave de API gerada."
+            q: "Outro computador pode usar?",
+            a: "Sim, depois de ativar o acesso pela rede nas configurações e usar a chave de API gerada."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "Veredito",
-        "content": "Vale testar o Magnitude se seus modelos não cabem na memória de vídeo e você quer que um agente de código os use localmente. Ele está na versão 0.3.x, muda depressa, tem um relato aberto de carregamento com Vulkan e não mostra política de privacidade: comece com um modelo fácil de apagar e meça a velocidade."
+      verdict: {
+        id: "verdict",
+        title: "Veredito",
+        content: "Vale testar o Magnitude se seus modelos não cabem na memória de vídeo e você quer que um agente de código os use localmente. Ele está na versão 0.3.x, muda depressa, tem um relato aberto de carregamento com Vulkan e não mostra política de privacidade: comece com um modelo fácil de apagar e meça a velocidade."
       },
-      "sources": {
-        "id": "sources",
-        "title": "Fontes",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "Fontes",
+        items: [
           "[Site do Magnitude](https://magnitude.dev), [download](https://magnitude.dev/download), [modelos](https://magnitude.dev/models) e [benchmarks](https://magnitude.dev/benchmarks), lidos em 1º de janeiro de 2027.",
           "[Documentação do Magnitude](https://docs.magnitude.dev), páginas de instalação, hardware, acesso pela rede e FAQ, lidas em 1º de janeiro de 2027.",
           "[Repositório no GitHub](https://github.com/magnitudedev/magnitude), README, versões e issues 355, 383 e 460, lidos em 1º de janeiro de 2027.",
@@ -2090,10 +2090,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guia de acesso pela rede do Magnitude](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "Leitura relacionada",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "Leitura relacionada",
+        items: [
           "[Análise do Strata](/pt/power-local-llm/strata-review) — modelos grandes em GPU, RAM e SSD.",
           "[Análise do KoboldCpp](/pt/power-local-llm/koboldcpp-review) — programa portátil para modelos locais.",
           "[Análise do Lemonade](/pt/power-local-llm/lemonade-review) — servidor local de modelos.",
@@ -2103,24 +2103,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "ja": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM レビュー：GPUより大きいモデル",
-    "seoTitle": "Magnitude LLM レビュー：GPUより大きいモデル",
-    "intro": "[Magnitude](https://magnitude.dev)はApache 2.0の無料推論エンジン兼デスクトップアプリです。開発元によると特長は、モデルをGPUメモリ、RAM、SSDに分散して配置することで、大型のMoE（専門家混合）モデルを一般的なMacやPCで動かせる点です。",
-    "metaDescription": "Magnitude LLM レビュー：モデルの一部をRAMやSSDから読み込み、グラフィックメモリを超えるモデルも動かせる無料エンジン。導入手順、対応環境、注意点を解説します。",
-    "twitterDescription": "Magnitude LLM レビュー：グラフィックメモリより大きいモデルを動かし、コーディングエージェントをワンクリックで接続。無料、Apache 2.0。",
-    "audience": "自分のMacやPCで公開モデルをローカルAIとして動かしたい人向けに、導入前のシステム条件、プライバシー、既知の問題を整理します。",
-    "readTime": "5分で読める",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  ja: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM レビュー：GPUより大きいモデル",
+    seoTitle: "Magnitude LLM レビュー：GPUより大きいモデル",
+    intro: "[Magnitude](https://magnitude.dev)はApache 2.0の無料推論エンジン兼デスクトップアプリです。開発元によると特長は、モデルをGPUメモリ、RAM、SSDに分散して配置することで、大型のMoE（専門家混合）モデルを一般的なMacやPCで動かせる点です。",
+    metaDescription: "Magnitude LLM レビュー：モデルの一部をRAMやSSDから読み込み、グラフィックメモリを超えるモデルも動かせる無料エンジン。導入手順、対応環境、注意点を解説します。",
+    twitterDescription: "Magnitude LLM レビュー：グラフィックメモリより大きいモデルを動かし、コーディングエージェントをワンクリックで接続。無料、Apache 2.0。",
+    audience: "自分のMacやPCで公開モデルをローカルAIとして動かしたい人向けに、導入前のシステム条件、プライバシー、既知の問題を整理します。",
+    readTime: "5分で読める",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude レビュー",
       "magnitude 推論エンジン",
       "magnitude ローカルAI",
@@ -2128,109 +2128,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "magnitude ダウンロード",
       "SSD 大規模モデル"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**MagnitudeはモデルをRAMやSSDから一部読み込むことで、グラフィックメモリより大きいモデルを動かします（[開発元の説明](https://github.com/magnitudedev/magnitude#readme)）。** 無料のオープンソースで、macOS・Windows・Linux向けのアプリがあり、Codex、Claude Code、OpenCodeなどのコーディングエージェントをワンクリックで接続できます。",
-    "quickAnswerTop": {
-      "ja": {
-        "question": "Magnitude LLMは試す価値がありますか？",
-        "answer": "はい。グラフィックメモリに収まらないモデルを、手元の端末でコーディングエージェントに使わせたい場合です。開発元によると、よく使う部分はGPUに置き、残りはRAMとSSDから読み込みます。",
-        "bullets": [
+    leadAnswerBlock: "**MagnitudeはモデルをRAMやSSDから一部読み込むことで、グラフィックメモリより大きいモデルを動かします（[開発元の説明](https://github.com/magnitudedev/magnitude#readme)）。** 無料のオープンソースで、macOS・Windows・Linux向けのアプリがあり、Codex、Claude Code、OpenCodeなどのコーディングエージェントをワンクリックで接続できます。",
+    quickAnswerTop: {
+      ja: {
+        question: "Magnitude LLMは試す価値がありますか？",
+        answer: "はい。グラフィックメモリに収まらないモデルを、手元の端末でコーディングエージェントに使わせたい場合です。開発元によると、よく使う部分はGPUに置き、残りはRAMとSSDから読み込みます。",
+        bullets: [
           "Apple Silicon（Metal）、Ampere世代以降のNVIDIA（CUDA）、Vulkan 1.3対応GPU、またはCPUのみで動作します。",
           "モデルがディスクにはみ出すときは高速なNVMe SSDが重要です。",
           "対応系列のGGUFならLM StudioやOllamaで入手済みのものも使えます。"
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "すぐに分かる答え",
-        "anchor": "quick-answer"
+        label: "すぐに分かる答え",
+        anchor: "quick-answer"
       },
       {
-        "label": "入手方法",
-        "anchor": "get-it"
+        label: "入手方法",
+        anchor: "get-it"
       },
       {
-        "label": "Magnitudeとは",
-        "anchor": "what-is-magnitude"
+        label: "Magnitudeとは",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Magnitudeの導入手順",
-        "anchor": "setup"
+        label: "Magnitudeの導入手順",
+        anchor: "setup"
       },
       {
-        "label": "必要な環境",
-        "anchor": "hardware-requirements"
+        label: "必要な環境",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Magnitudeのカタログにあるローカルモデル",
-        "anchor": "local-models"
+        label: "Magnitudeのカタログにあるローカルモデル",
+        anchor: "local-models"
       },
       {
-        "label": "機能とAPI",
-        "anchor": "key-features"
+        label: "機能とAPI",
+        anchor: "key-features"
       },
       {
-        "label": "使い方の例",
-        "anchor": "usage-examples"
+        label: "使い方の例",
+        anchor: "usage-examples"
       },
       {
-        "label": "インストール前に",
-        "anchor": "before-you-install"
+        label: "インストール前に",
+        anchor: "before-you-install"
       },
       {
-        "label": "よくある間違い",
-        "anchor": "common-mistakes"
+        label: "よくある間違い",
+        anchor: "common-mistakes"
       },
       {
-        "label": "代替ツール",
-        "anchor": "vs-alternatives"
+        label: "代替ツール",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "よくある質問",
-        "anchor": "faq"
+        label: "よくある質問",
+        anchor: "faq"
       },
       {
-        "label": "まとめ",
-        "anchor": "verdict"
+        label: "まとめ",
+        anchor: "verdict"
       },
       {
-        "label": "出典",
-        "anchor": "sources"
+        label: "出典",
+        anchor: "sources"
       },
       {
-        "label": "関連記事",
-        "anchor": "related-reading"
+        label: "関連記事",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "重要ポイント",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "重要ポイント",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "MagnitudeはモデルをRAMやSSDから一部読み込むことで、グラフィックメモリより大きいモデルを動かします（開発元の説明）。"
+            type: "one-sentence",
+            text: "MagnitudeはモデルをRAMやSSDから一部読み込むことで、グラフィックメモリより大きいモデルを動かします（開発元の説明）。"
           },
           {
-            "type": "plain-terms",
-            "text": "アプリを入れるとパソコンを測定してモデルを提案し、コーディングエージェントが自分のマシン上のモデルを使えるようになります。"
+            type: "plain-terms",
+            text: "アプリを入れるとパソコンを測定してモデルを提案し、コーディングエージェントが自分のマシン上のモデルを使えるようになります。"
           }
         ],
-        "items": [
+        items: [
           "特長：開発元によると、大型のMoEモデルはグラフィックメモリを超えても動かせます。",
           "ライセンスはApache 2.0で無料、有料プランの記載はありません。",
           "バージョン0.3.60、2026年12月30日公開。",
@@ -2238,24 +2238,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ベンチマークページの速度値は開発元のものです。自分の端末で測定してください。",
           "公式サイトにプライバシーポリシーは見つかりませんでした。"
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorumはMagnitudeを実機でテストしていません。本レビューは公式サイト、ドキュメント、リポジトリ（2027年1月1日閲覧）に基づきます。"
+            type: "note",
+            text: "PromptQuorumはMagnitudeを実機でテストしていません。本レビューは公式サイト、ドキュメント、リポジトリ（2027年1月1日閲覧）に基づきます。"
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "入手方法",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "入手方法",
+        content: [
           "**[公式ダウンロードページ](https://magnitude.dev/download)からインストーラーを取得するか、サーバーにはコマンドラインのみを入れます。**"
         ],
-        "columns": [
+        columns: [
           "対象",
           "入手方法"
         ],
-        "rows": [
+        rows: [
           {
             "対象": "macOS（Apple SiliconまたはIntel）",
             "入手方法": "[.dmgインストーラー](https://magnitude.dev/download)"
@@ -2289,20 +2289,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "magnitude.devにページは見つかりません"
           }
         ],
-        "note": "確認したバージョンは2026年12月30日公開の0.3.60です。Magnitudeは無料で、モデルには個別のライセンスがあります。"
+        note: "確認したバージョンは2026年12月30日公開の0.3.60です。Magnitudeは無料で、モデルには個別のライセンスがあります。"
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "Magnitudeとは",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "Magnitudeとは",
+        content: [
           "**Magnitudeは公開モデルを階層的に読み込み、アプリやエージェントに提供する推論エンジンです。** 開発元によると、疎なMoEモデルの共通層とよく使う部分はGPUメモリに、次の層はRAMに、残りはSSDに置かれます。",
           "コードは[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)にあり、サイトは権利者としてMagnitude AI Inc.を挙げています。アプリは端末を測定してからモデルを推奨し、[モデル一覧](https://magnitude.dev/models)ではダウンロード容量が約1 GBから250 GB超まで示されています。"
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Magnitudeの導入手順",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Magnitudeの導入手順",
+        numberedItems: [
           "[ダウンロードページ](https://magnitude.dev/download)からインストーラーを入手して開きます（サーバーは[CLIのみの導入](https://docs.magnitude.dev/installation/cli-only)も可能）。",
           "初回起動で、ハードウェアを読み取り、モデルの動作を測定させます。",
           "最大3つの推奨モデルから選んで**Download**を押します。読み込みが終わるとChatが開きます。",
@@ -2311,14 +2311,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "別の端末から使うには**Network access**を有効にし、サーバーのアドレスとAPIキーを指定します。"
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "必要な環境",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "必要な環境",
+        columns: [
           "端末",
           "アクセラレーション（公式）"
         ],
-        "rows": [
+        rows: [
           {
             "端末": "Apple Silicon Mac（macOS 15以降）",
             "アクセラレーション（公式）": "Metal"
@@ -2336,16 +2336,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "アクセラレーション（公式）": "CPU、CUDA（Ampere以降）、Vulkan 1.3"
           }
         ],
-        "note": "メモリの固定の下限はありません。公式ドキュメントによるとROCmは使わず、複数GPUで1つのモデルを分担できます。"
+        note: "メモリの固定の下限はありません。公式ドキュメントによるとROCmは使わず、複数GPUで1つのモデルを分担できます。"
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Magnitudeのカタログにあるローカルモデル",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Magnitudeのカタログにあるローカルモデル",
+        columns: [
           "規模",
           "例"
         ],
-        "rows": [
+        rows: [
           {
             "規模": "小型",
             "例": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
@@ -2363,15 +2363,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "例": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "例は[開発元のモデルページ](https://magnitude.dev/models)より。対応系列のほかのGGUFも使えます。`magnitude models families`で系列を表示できます。"
+        note: "例は[開発元のモデルページ](https://magnitude.dev/models)より。対応系列のほかのGGUFも使えます。`magnitude models families`で系列を表示できます。"
       },
-      "features": {
-        "id": "key-features",
-        "title": "機能とAPI",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "機能とAPI",
+        content: [
           "**以下は開発元ドキュメントの内容です。**"
         ],
-        "items": [
+        items: [
           "**ローカルAPI。** OpenAI互換とAnthropic互換のエンドポイントをポート10100で提供します。",
           "**初期状態は非公開。** APIキー付きのネットワークアクセスを有効にするまで、同じ端末からのみ利用できます。",
           "**エージェント連携。** Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi、Clineをワンクリックで設定できます。",
@@ -2380,33 +2380,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**速度値。** [ベンチマークページ](https://magnitude.dev/benchmarks)は開発元が報告した結果で、当サイトの測定ではありません。"
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "使い方の例",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "使い方の例",
+        items: [
           "認識されたハードウェアを確認：`magnitude hardware`。",
           "ほかのアプリ用にメモリを残す：`magnitude memory set --vram-reserve 4G`。",
           "デスクトップアプリなしで起動：`magnitude serve`のあと`magnitude app open`。",
           "自作クライアントはOpenAI互換の`http://127.0.0.1:10100/inference/v1`に接続します。"
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Magnitudeをインストールする前に",
-        "content": "**まずOSとグラフィックカードを確認し、そのうえで開発元の速度値をどこまで重視するか判断してください。**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Magnitudeをインストールする前に",
+        content: "**まずOSとグラフィックカードを確認し、そのうえで開発元の速度値をどこまで重視するか判断してください。**",
+        items: [
           "システム条件：ドキュメントは[macOS 15以降](https://docs.magnitude.dev/installation/macos)、[Windows 10 バージョン1809以降](https://docs.magnitude.dev/installation/windows)、Linuxは[glibc 2.34以降](https://docs.magnitude.dev/installation/linux)としています。",
           "GPU条件：[ハードウェアのページ](https://docs.magnitude.dev/hardware)によると、CUDAはNVIDIA Ampere（RTX 30シリーズ）以降で使われ、他のGPUはVulkan 1.3が必要で、MacのDockerはCPUのみです。",
           "既知の問題：M1 Maxで推定よりかなり遅いという利用者報告（[Issue 383](https://github.com/magnitudedev/magnitude/issues/383)、2026年12月28日にクローズ。0.3.51では高速化したものの推定には届かず）があり、Vulkanでの読み込み失敗（[Issue 355](https://github.com/magnitudedev/magnitude/issues/355)）は2027年1月1日時点で未解決です。",
           "プライバシー：開発元は、プロンプト、ファイル、モデルは手元の端末に残ると述べています。プライバシーポリシーや利用規約は見つからず、サイト自体はアクセス解析を使っています。",
           "代替：SSDを活用する別のエンジンの[Strata](/ja/power-local-llm/strata-review)や、実績ある単一ファイル型の[KoboldCpp](/ja/power-local-llm/koboldcpp-review)があります。"
         ],
-        "note": "これらは特定のバージョンに対する個別の利用者報告です。"
+        note: "これらは特定のバージョンに対する個別の利用者報告です。"
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "よくある間違い",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "よくある間違い",
+        items: [
           "RAMやSSDから読み込むモデルに同じ速度を期待する：公式ドキュメントによるとGPUに収まる場合より遅くなります。",
           "RAMをGPUメモリに足して考える：RAM 64GBでも8GBのグラフィックカードならGPUメモリは8GBです。",
           "MacのDockerでGPUの速度を期待する：コンテナはCPUで動きます。macOSアプリを使ってください。",
@@ -2414,17 +2414,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "最初の応答が遅いのを故障と考える：待機後はモデルを必要になってから読み込みます。"
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "代替ツール",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "代替ツール",
+        columns: [
           "ツール",
           "対応OS",
           "ライセンス",
           "向いている場合"
         ],
-        "rows": [
+        rows: [
           {
             "ツール": "[Strata](/ja/power-local-llm/strata-review)",
             "対応OS": "Windows, Linux, Mac",
@@ -2450,43 +2450,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "向いている場合": "Macだけを使い、MLXベースのサーバーがよい"
           }
         ],
-        "note": "対応OSとライセンスは各プロジェクトで確認してください。"
+        note: "対応OSとライセンスは各プロジェクトで確認してください。"
       },
-      "faq": {
-        "id": "faq",
-        "title": "よくある質問",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "よくある質問",
+        faqs: [
           {
-            "q": "Magnitudeはなぜメモリより大きいモデルを動かせるのですか？",
-            "a": "開発元によると、大型の公開モデルの多くは疎なMoEで、1トークンで働くのは一部だけです。Magnitudeはよく使う部分をGPUメモリ、次をRAM、残りをSSDに置き、先読みします。"
+            q: "Magnitudeはなぜメモリより大きいモデルを動かせるのですか？",
+            a: "開発元によると、大型の公開モデルの多くは疎なMoEで、1トークンで働くのは一部だけです。Magnitudeはよく使う部分をGPUメモリ、次をRAM、残りをSSDに置き、先読みします。"
           },
           {
-            "q": "OllamaやLM Studioは必要ですか？",
-            "a": "不要です。開発元は独自の推論エンジンを持つと説明しています。"
+            q: "OllamaやLM Studioは必要ですか？",
+            a: "不要です。開発元は独自の推論エンジンを持つと説明しています。"
           },
           {
-            "q": "インターネットなしで使えますか？",
-            "a": "ドキュメントによると、モデルを一度ダウンロードすれば接続は不要です。ダウンロードと更新にはネットワークを使います。"
+            q: "インターネットなしで使えますか？",
+            a: "ドキュメントによると、モデルを一度ダウンロードすれば接続は不要です。ダウンロードと更新にはネットワークを使います。"
           },
           {
-            "q": "SSDからの読み出しで寿命は縮みますか？",
-            "a": "開発元は読み出しのみのためフラッシュの摩耗はないとしています。これは開発元の説明です。"
+            q: "SSDからの読み出しで寿命は縮みますか？",
+            a: "開発元は読み出しのみのためフラッシュの摩耗はないとしています。これは開発元の説明です。"
           },
           {
-            "q": "別のパソコンから使えますか？",
-            "a": "はい。設定でネットワークアクセスを有効にし、生成されたAPIキーを使います。"
+            q: "別のパソコンから使えますか？",
+            a: "はい。設定でネットワークアクセスを有効にし、生成されたAPIキーを使います。"
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "まとめ",
-        "content": "モデルがGPUメモリに収まらず、コーディングエージェントからローカルで使いたい場合は試す価値があります。0.3.x台で変化が速く、Vulkanの読み込みに未解決の報告があり、プライバシーポリシーは見当たりません。削除しやすいモデルから始め、速度は自分で測ってください。"
+      verdict: {
+        id: "verdict",
+        title: "まとめ",
+        content: "モデルがGPUメモリに収まらず、コーディングエージェントからローカルで使いたい場合は試す価値があります。0.3.x台で変化が速く、Vulkanの読み込みに未解決の報告があり、プライバシーポリシーは見当たりません。削除しやすいモデルから始め、速度は自分で測ってください。"
       },
-      "sources": {
-        "id": "sources",
-        "title": "出典",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "出典",
+        items: [
           "[Magnitude公式サイト](https://magnitude.dev)、[ダウンロード](https://magnitude.dev/download)、[モデル](https://magnitude.dev/models)、[ベンチマーク](https://magnitude.dev/benchmarks)（2027年1月1日閲覧）。",
           "[Magnitudeドキュメント](https://docs.magnitude.dev)のインストール、ハードウェア、ネットワーク、FAQ（2027年1月1日閲覧）。",
           "[GitHubリポジトリ](https://github.com/magnitudedev/magnitude)のREADME、リリース、Issue 355・383・460（2027年1月1日閲覧）。",
@@ -2495,10 +2495,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Magnitude ネットワークアクセスガイド](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "関連記事",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "関連記事",
+        items: [
           "[Strataの紹介](/ja/power-local-llm/strata-review) — GPU・RAM・SSDで大きなモデルを動かす。",
           "[KoboldCppの紹介](/ja/power-local-llm/koboldcpp-review) — ポータブルなローカル実行ツール。",
           "[Lemonadeの紹介](/ja/power-local-llm/lemonade-review) — ローカルモデルサーバー。",
@@ -2508,24 +2508,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "zh": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM 评测：运行超出显存的模型",
-    "seoTitle": "Magnitude LLM 评测：运行超出显存的模型",
-    "intro": "[Magnitude](https://magnitude.dev) 是一款采用 Apache 2.0 许可的免费推理引擎和桌面应用。据开发者介绍，它的亮点是把模型分布到显存、内存和 SSD 上，让大型混合专家模型能在普通 Mac 和 PC 上运行。",
-    "metaDescription": "Magnitude LLM 评测：免费引擎可从内存和 SSD 读取模型的一部分，让模型超出显存也能运行。本文介绍安装步骤、硬件要求、本地模型、用法示例和常见错误。",
-    "twitterDescription": "Magnitude LLM 评测：运行超出显存的模型，一键连接编程智能体。免费，Apache 2.0。",
-    "audience": "适合想在自己的 Mac 或 PC 上把开放模型作为本地 AI 运行、并在安装前了解系统限制、隐私情况和已知问题的读者。",
-    "readTime": "阅读约5分钟",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  zh: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM 评测：运行超出显存的模型",
+    seoTitle: "Magnitude LLM 评测：运行超出显存的模型",
+    intro: "[Magnitude](https://magnitude.dev) 是一款采用 Apache 2.0 许可的免费推理引擎和桌面应用。据开发者介绍，它的亮点是把模型分布到显存、内存和 SSD 上，让大型混合专家模型能在普通 Mac 和 PC 上运行。",
+    metaDescription: "Magnitude LLM 评测：免费引擎可从内存和 SSD 读取模型的一部分，让模型超出显存也能运行。本文介绍安装步骤、硬件要求、本地模型、用法示例和常见错误。",
+    twitterDescription: "Magnitude LLM 评测：运行超出显存的模型，一键连接编程智能体。免费，Apache 2.0。",
+    audience: "适合想在自己的 Mac 或 PC 上把开放模型作为本地 AI 运行、并在安装前了解系统限制、隐私情况和已知问题的读者。",
+    readTime: "阅读约5分钟",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude 评测",
       "magnitude 推理引擎",
       "magnitude 本地 AI",
@@ -2533,109 +2533,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "magnitude 下载",
       "SSD 运行大模型"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**Magnitude 把模型的一部分放在内存和 SSD 上读取，从而运行超出显存的模型（[开发者说明](https://github.com/magnitudedev/magnitude#readme)）。** 它免费开源，提供 macOS、Windows 和 Linux 应用，并可一键连接 Codex、Claude Code、OpenCode 等编程智能体。",
-    "quickAnswerTop": {
-      "zh": {
-        "question": "Magnitude LLM 值得试用吗？",
-        "answer": "值得，如果你想在自己的电脑上让编程智能体使用超出显存的模型。开发者称最常用的部分放在显卡上，其余从内存和 SSD 读取。",
-        "bullets": [
+    leadAnswerBlock: "**Magnitude 把模型的一部分放在内存和 SSD 上读取，从而运行超出显存的模型（[开发者说明](https://github.com/magnitudedev/magnitude#readme)）。** 它免费开源，提供 macOS、Windows 和 Linux 应用，并可一键连接 Codex、Claude Code、OpenCode 等编程智能体。",
+    quickAnswerTop: {
+      zh: {
+        question: "Magnitude LLM 值得试用吗？",
+        answer: "值得，如果你想在自己的电脑上让编程智能体使用超出显存的模型。开发者称最常用的部分放在显卡上，其余从内存和 SSD 读取。",
+        bullets: [
           "支持 Apple Silicon（Metal）、Ampere 及更新的 NVIDIA 显卡（CUDA）、Vulkan 1.3 显卡或纯 CPU。",
           "模型溢出到磁盘时，高速 NVMe SSD 很重要。",
           "支持系列中的任意 GGUF 模型，包括你在 LM Studio 或 Ollama 里已有的。"
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "快速回答",
-        "anchor": "quick-answer"
+        label: "快速回答",
+        anchor: "quick-answer"
       },
       {
-        "label": "获取方式",
-        "anchor": "get-it"
+        label: "获取方式",
+        anchor: "get-it"
       },
       {
-        "label": "什么是 Magnitude",
-        "anchor": "what-is-magnitude"
+        label: "什么是 Magnitude",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "安装和设置 Magnitude",
-        "anchor": "setup"
+        label: "安装和设置 Magnitude",
+        anchor: "setup"
       },
       {
-        "label": "硬件要求",
-        "anchor": "hardware-requirements"
+        label: "硬件要求",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Magnitude 目录中的本地模型",
-        "anchor": "local-models"
+        label: "Magnitude 目录中的本地模型",
+        anchor: "local-models"
       },
       {
-        "label": "功能与 API",
-        "anchor": "key-features"
+        label: "功能与 API",
+        anchor: "key-features"
       },
       {
-        "label": "使用示例",
-        "anchor": "usage-examples"
+        label: "使用示例",
+        anchor: "usage-examples"
       },
       {
-        "label": "安装前须知",
-        "anchor": "before-you-install"
+        label: "安装前须知",
+        anchor: "before-you-install"
       },
       {
-        "label": "常见错误",
-        "anchor": "common-mistakes"
+        label: "常见错误",
+        anchor: "common-mistakes"
       },
       {
-        "label": "替代工具",
-        "anchor": "vs-alternatives"
+        label: "替代工具",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "常见问题",
-        "anchor": "faq"
+        label: "常见问题",
+        anchor: "faq"
       },
       {
-        "label": "结论",
-        "anchor": "verdict"
+        label: "结论",
+        anchor: "verdict"
       },
       {
-        "label": "来源",
-        "anchor": "sources"
+        label: "来源",
+        anchor: "sources"
       },
       {
-        "label": "相关阅读",
-        "anchor": "related-reading"
+        label: "相关阅读",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "核心要点",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "核心要点",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "Magnitude 把模型的一部分放在内存和 SSD 上读取，从而运行超出显存的模型（开发者说明）。"
+            type: "one-sentence",
+            text: "Magnitude 把模型的一部分放在内存和 SSD 上读取，从而运行超出显存的模型（开发者说明）。"
           },
           {
-            "type": "plain-terms",
-            "text": "安装一个应用后，它会测量你的电脑、推荐模型，并让你的编程智能体在本机使用这些模型。"
+            type: "plain-terms",
+            text: "安装一个应用后，它会测量你的电脑、推荐模型，并让你的编程智能体在本机使用这些模型。"
           }
         ],
-        "items": [
+        items: [
           "亮点：开发者称大型混合专家模型可以超出显存运行。",
           "许可证为 Apache 2.0，免费，未列出付费方案。",
           "版本 0.3.60，2026 年 12 月 30 日发布。",
@@ -2643,24 +2643,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "基准页面的速度来自开发者，请在自己的电脑上实测。",
           "官网未找到隐私政策页面。"
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorum 未对 Magnitude 做过实际测试。本评测依据官网、文档和仓库，读取日期为 2027 年 1 月 1 日。"
+            type: "note",
+            text: "PromptQuorum 未对 Magnitude 做过实际测试。本评测依据官网、文档和仓库，读取日期为 2027 年 1 月 1 日。"
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "获取方式",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "获取方式",
+        content: [
           "**从[官方下载页](https://magnitude.dev/download)获取安装程序，服务器上可只安装命令行版。**"
         ],
-        "columns": [
+        columns: [
           "系统",
           "获取方式"
         ],
-        "rows": [
+        rows: [
           {
             "系统": "macOS（Apple Silicon 或 Intel）",
             "获取方式": "[.dmg 安装程序](https://magnitude.dev/download)"
@@ -2694,20 +2694,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "magnitude.dev 上未找到相关页面"
           }
         ],
-        "note": "本文核对的版本为 2026 年 12 月 30 日发布的 0.3.60。Magnitude 免费，模型文件各有自己的许可证。"
+        note: "本文核对的版本为 2026 年 12 月 30 日发布的 0.3.60。Magnitude 免费，模型文件各有自己的许可证。"
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "什么是 Magnitude",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "什么是 Magnitude",
+        content: [
           "**Magnitude 是一款推理引擎，分层加载开放模型，并提供给你的应用和智能体使用。** 开发者称，稀疏 MoE 模型的共享层和最常用部分放在显存中，下一层放在内存中，其余放在 SSD 上。",
           "代码位于 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)，官网将 Magnitude AI Inc. 列为版权方。应用先测量电脑再推荐模型；[模型页面](https://magnitude.dev/models)列出的下载大小从约 1 GB 到 250 GB 以上。"
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "安装和设置 Magnitude",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "安装和设置 Magnitude",
+        numberedItems: [
           "从[下载页](https://magnitude.dev/download)下载并打开安装程序（服务器可[仅安装 CLI](https://docs.magnitude.dev/installation/cli-only)）。",
           "首次启动时，让 Magnitude 读取硬件并测量模型运行情况。",
           "从最多三个推荐模型中选择并点击 **Download**，加载完成后会打开 Chat。",
@@ -2716,14 +2716,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "要从其他设备访问，请开启 **Network access**，使用服务器地址和 API 密钥。"
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "硬件要求",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "硬件要求",
+        columns: [
           "设备",
           "加速方式（文档）"
         ],
-        "rows": [
+        rows: [
           {
             "设备": "Apple Silicon Mac（macOS 15 以上）",
             "加速方式（文档）": "Metal"
@@ -2741,16 +2741,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "加速方式（文档）": "CPU、CUDA（Ampere 以上）或 Vulkan 1.3"
           }
         ],
-        "note": "没有固定的最低内存要求。据文档，不使用 ROCm，多张显卡可以分担一个模型。"
+        note: "没有固定的最低内存要求。据文档，不使用 ROCm，多张显卡可以分担一个模型。"
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Magnitude 目录中的本地模型",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Magnitude 目录中的本地模型",
+        columns: [
           "规模",
           "示例"
         ],
-        "rows": [
+        rows: [
           {
             "规模": "小型",
             "示例": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
@@ -2768,15 +2768,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "示例": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "示例来自[开发者模型页](https://magnitude.dev/models)。支持系列中的其他 GGUF 文件也可使用，运行 `magnitude models families` 查看系列。"
+        note: "示例来自[开发者模型页](https://magnitude.dev/models)。支持系列中的其他 GGUF 文件也可使用，运行 `magnitude models families` 查看系列。"
       },
-      "features": {
-        "id": "key-features",
-        "title": "功能与 API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "功能与 API",
+        content: [
           "**以下内容来自开发者文档。**"
         ],
-        "items": [
+        items: [
           "**本地 API。** 在 10100 端口提供兼容 OpenAI 和 Anthropic 的接口。",
           "**默认不对外开放。** 启用带 API 密钥的网络访问之前，只能在本机访问。",
           "**智能体连接。** 可一键配置 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Oh My Pi 和 Cline。",
@@ -2785,33 +2785,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**速度数据。** [基准页面](https://magnitude.dev/benchmarks)是开发者公布的各机型结果，并非本站测量。"
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "使用示例",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "使用示例",
+        items: [
           "查看检测到的硬件：`magnitude hardware`。",
           "给其他程序留内存：`magnitude memory set --vram-reserve 4G`。",
           "不用桌面应用启动：`magnitude serve`，然后 `magnitude app open`。",
           "让自己的客户端连接 OpenAI 兼容地址 `http://127.0.0.1:10100/inference/v1`。"
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "安装 Magnitude 之前",
-        "content": "**先核对操作系统和显卡，再决定开发者公布的速度数据对你有多重要。**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "安装 Magnitude 之前",
+        content: "**先核对操作系统和显卡，再决定开发者公布的速度数据对你有多重要。**",
+        items: [
           "系统限制：文档要求 [macOS 15 或更高](https://docs.magnitude.dev/installation/macos)、[Windows 10 版本 1809 或更高](https://docs.magnitude.dev/installation/windows)，Linux 需 [glibc 2.34 或更高](https://docs.magnitude.dev/installation/linux)。",
           "显卡限制：根据[硬件页面](https://docs.magnitude.dev/hardware)，CUDA 从 NVIDIA Ampere（RTX 30 系列）起使用，其他显卡需要 Vulkan 1.3，Mac 上的 Docker 仅用 CPU。",
           "已知问题：有用户报告在 M1 Max 上速度远低于预估（[Issue 383](https://github.com/magnitudedev/magnitude/issues/383)，2026 年 12 月 28 日关闭；0.3.51 有提速但仍低于预估），Vulkan 下的加载失败（[Issue 355](https://github.com/magnitudedev/magnitude/issues/355)）截至 2027 年 1 月 1 日仍未关闭。",
           "隐私：开发者称提示词、文件和模型都保留在本机。我们没有找到隐私政策或使用条款，官网本身使用访问分析工具。",
           "替代方案：同样利用 SSD 的 [Strata](/zh/power-local-llm/strata-review)，或成熟的单文件程序 [KoboldCpp](/zh/power-local-llm/koboldcpp-review)。"
         ],
-        "note": "以上是针对特定版本的个别用户反馈。"
+        note: "以上是针对特定版本的个别用户反馈。"
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "常见错误",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "常见错误",
+        items: [
           "期望从内存或 SSD 读取的模型同样快：文档称这比完全放入显存要慢。",
           "把内存算进显存：64 GB 内存配 8 GB 显卡，显存仍是 8 GB。",
           "在 Mac 的 Docker 里期待 GPU 速度：容器在 CPU 上运行，请使用 macOS 应用。",
@@ -2819,17 +2819,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "把首次回复慢当作故障：空闲后模型按需加载。"
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "替代工具",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "替代工具",
+        columns: [
           "工具",
           "平台",
           "许可证",
           "更适合的情况"
         ],
-        "rows": [
+        rows: [
           {
             "工具": "[Strata](/zh/power-local-llm/strata-review)",
             "平台": "Windows, Linux, Mac",
@@ -2855,43 +2855,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "更适合的情况": "只用 Mac，想要基于 MLX 的服务器"
           }
         ],
-        "note": "请在各项目页面核对平台和许可证。"
+        note: "请在各项目页面核对平台和许可证。"
       },
-      "faq": {
-        "id": "faq",
-        "title": "常见问题",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "常见问题",
+        faqs: [
           {
-            "q": "Magnitude 为什么能运行超出内存的模型？",
-            "a": "开发者称，许多大型开放模型是稀疏的混合专家模型，每个词元只调用一小部分。Magnitude 把最常用的部分放在显存，次常用的放在内存，其余放在 SSD，并提前读取。"
+            q: "Magnitude 为什么能运行超出内存的模型？",
+            a: "开发者称，许多大型开放模型是稀疏的混合专家模型，每个词元只调用一小部分。Magnitude 把最常用的部分放在显存，次常用的放在内存，其余放在 SSD，并提前读取。"
           },
           {
-            "q": "需要 Ollama 或 LM Studio 吗？",
-            "a": "不需要。开发者称它自带推理引擎。"
+            q: "需要 Ollama 或 LM Studio 吗？",
+            a: "不需要。开发者称它自带推理引擎。"
           },
           {
-            "q": "不联网能用吗？",
-            "a": "文档称模型下载完成后无需联网。下载和更新仍需网络。"
+            q: "不联网能用吗？",
+            a: "文档称模型下载完成后无需联网。下载和更新仍需网络。"
           },
           {
-            "q": "从 SSD 读取会磨损硬盘吗？",
-            "a": "开发者称流式加载只读取，不会造成闪存磨损；这是开发者的说法。"
+            q: "从 SSD 读取会磨损硬盘吗？",
+            a: "开发者称流式加载只读取，不会造成闪存磨损；这是开发者的说法。"
           },
           {
-            "q": "其他电脑可以使用吗？",
-            "a": "可以，在设置中开启网络访问并使用生成的 API 密钥。"
+            q: "其他电脑可以使用吗？",
+            a: "可以，在设置中开启网络访问并使用生成的 API 密钥。"
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "结论",
-        "content": "如果模型超出显存，又想让编程智能体在本地使用，Magnitude 值得一试。它处于 0.3.x 版本，变化很快，有一条尚未关闭的 Vulkan 加载反馈，且未见隐私政策页面：建议先用容易删除的模型，并自己实测速度。"
+      verdict: {
+        id: "verdict",
+        title: "结论",
+        content: "如果模型超出显存，又想让编程智能体在本地使用，Magnitude 值得一试。它处于 0.3.x 版本，变化很快，有一条尚未关闭的 Vulkan 加载反馈，且未见隐私政策页面：建议先用容易删除的模型，并自己实测速度。"
       },
-      "sources": {
-        "id": "sources",
-        "title": "来源",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "来源",
+        items: [
           "[Magnitude 官网](https://magnitude.dev)、[下载页](https://magnitude.dev/download)、[模型](https://magnitude.dev/models)和[基准](https://magnitude.dev/benchmarks)，2027 年 1 月 1 日读取。",
           "[Magnitude 文档](https://docs.magnitude.dev)的安装、硬件、网络访问和常见问题页面，2027 年 1 月 1 日读取。",
           "[GitHub 仓库](https://github.com/magnitudedev/magnitude)的 README、版本发布以及 Issue 355、383、460，2027 年 1 月 1 日读取。",
@@ -2900,10 +2900,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Magnitude 网络访问指南](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "相关阅读",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "相关阅读",
+        items: [
           "[Strata 介绍](/zh/power-local-llm/strata-review) — 在显存、内存和 SSD 上运行大模型。",
           "[KoboldCpp 介绍](/zh/power-local-llm/koboldcpp-review) — 便携的本地模型运行器。",
           "[Lemonade 介绍](/zh/power-local-llm/lemonade-review) — 本地模型服务器。",
@@ -2913,24 +2913,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "ar": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "مراجعة Magnitude LLM: نماذج أكبر من بطاقتك",
-    "seoTitle": "مراجعة Magnitude LLM: نماذج أكبر من بطاقتك",
-    "intro": "[Magnitude](https://magnitude.dev) محرك استدلال مجاني مع تطبيق سطح مكتب بترخيص Apache 2.0. وميزته بحسب المطوّر أنه يوزّع النموذج بين ذاكرة الرسوميات وRAM وSSD، فتعمل نماذج mixture-of-experts الكبيرة على أجهزة Mac وPC العادية.",
-    "metaDescription": "مراجعة Magnitude LLM: محرك مجاني يقرأ أجزاء النموذج من RAM وSSD فيتجاوز ذاكرة الرسوميات. خطوات التثبيت ومتطلبات العتاد والأخطاء الشائعة.",
-    "twitterDescription": "مراجعة Magnitude LLM: شغّل نماذج أكبر من ذاكرة الرسوميات ووصّل وكيل البرمجة بنقرة واحدة. مجاني بترخيص Apache 2.0.",
-    "audience": "لمن يريد تشغيل النماذج المفتوحة كذكاء اصطناعي محلي على جهازه ومعرفة حدود النظام والخصوصية والمشكلات المعروفة قبل التثبيت.",
-    "readTime": "5 دقائق للقراءة",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  ar: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "مراجعة Magnitude LLM: نماذج أكبر من بطاقتك",
+    seoTitle: "مراجعة Magnitude LLM: نماذج أكبر من بطاقتك",
+    intro: "[Magnitude](https://magnitude.dev) محرك استدلال مجاني مع تطبيق سطح مكتب بترخيص Apache 2.0. وميزته بحسب المطوّر أنه يوزّع النموذج بين ذاكرة الرسوميات وRAM وSSD، فتعمل نماذج mixture-of-experts الكبيرة على أجهزة Mac وPC العادية.",
+    metaDescription: "مراجعة Magnitude LLM: محرك مجاني يقرأ أجزاء النموذج من RAM وSSD فيتجاوز ذاكرة الرسوميات. خطوات التثبيت ومتطلبات العتاد والأخطاء الشائعة.",
+    twitterDescription: "مراجعة Magnitude LLM: شغّل نماذج أكبر من ذاكرة الرسوميات ووصّل وكيل البرمجة بنقرة واحدة. مجاني بترخيص Apache 2.0.",
+    audience: "لمن يريد تشغيل النماذج المفتوحة كذكاء اصطناعي محلي على جهازه ومعرفة حدود النظام والخصوصية والمشكلات المعروفة قبل التثبيت.",
+    readTime: "5 دقائق للقراءة",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "مراجعة magnitude",
       "محرك استدلال magnitude",
       "magnitude ذكاء اصطناعي محلي",
@@ -2938,109 +2938,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "تنزيل magnitude",
       "تشغيل النماذج من ssd"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**يشغّل Magnitude نماذج أكبر من ذاكرة الرسوميات بقراءة أجزاء منها من RAM وSSD، [بحسب المطوّر](https://github.com/magnitudedev/magnitude#readme).** وهو مجاني مفتوح المصدر، له تطبيق لأنظمة macOS وWindows وLinux، ويربط وكلاء البرمجة مثل Codex وClaude Code وOpenCode بنقرة واحدة.",
-    "quickAnswerTop": {
-      "ar": {
-        "question": "هل يستحق Magnitude LLM التجربة؟",
-        "answer": "نعم، إذا أردت أن يستخدم وكيل برمجة على جهازك نموذجًا أكبر من ذاكرة الرسوميات. بحسب المطوّر تبقى الأجزاء الأكثر استخدامًا على GPU ويُقرأ الباقي من RAM وSSD.",
-        "bullets": [
+    leadAnswerBlock: "**يشغّل Magnitude نماذج أكبر من ذاكرة الرسوميات بقراءة أجزاء منها من RAM وSSD، [بحسب المطوّر](https://github.com/magnitudedev/magnitude#readme).** وهو مجاني مفتوح المصدر، له تطبيق لأنظمة macOS وWindows وLinux، ويربط وكلاء البرمجة مثل Codex وClaude Code وOpenCode بنقرة واحدة.",
+    quickAnswerTop: {
+      ar: {
+        question: "هل يستحق Magnitude LLM التجربة؟",
+        answer: "نعم، إذا أردت أن يستخدم وكيل برمجة على جهازك نموذجًا أكبر من ذاكرة الرسوميات. بحسب المطوّر تبقى الأجزاء الأكثر استخدامًا على GPU ويُقرأ الباقي من RAM وSSD.",
+        bullets: [
           "يعمل على Apple Silicon (Metal) وبطاقات NVIDIA من جيل Ampere فأحدث (CUDA) وبطاقات Vulkan 1.3 أو على المعالج وحده.",
           "يفيد قرص NVMe SSD سريع عندما يمتد النموذج إلى القرص.",
           "أي نموذج GGUF من عائلة مدعومة، بما فيها ما لديك في LM Studio أو Ollama."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "إجابة سريعة",
-        "anchor": "quick-answer"
+        label: "إجابة سريعة",
+        anchor: "quick-answer"
       },
       {
-        "label": "طريقة الحصول عليه",
-        "anchor": "get-it"
+        label: "طريقة الحصول عليه",
+        anchor: "get-it"
       },
       {
-        "label": "ما هو Magnitude؟",
-        "anchor": "what-is-magnitude"
+        label: "ما هو Magnitude؟",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "إعداد Magnitude",
-        "anchor": "setup"
+        label: "إعداد Magnitude",
+        anchor: "setup"
       },
       {
-        "label": "متطلبات العتاد",
-        "anchor": "hardware-requirements"
+        label: "متطلبات العتاد",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "النماذج المحلية في كتالوج Magnitude",
-        "anchor": "local-models"
+        label: "النماذج المحلية في كتالوج Magnitude",
+        anchor: "local-models"
       },
       {
-        "label": "الميزات وواجهة API",
-        "anchor": "key-features"
+        label: "الميزات وواجهة API",
+        anchor: "key-features"
       },
       {
-        "label": "أمثلة على الاستخدام",
-        "anchor": "usage-examples"
+        label: "أمثلة على الاستخدام",
+        anchor: "usage-examples"
       },
       {
-        "label": "قبل التثبيت",
-        "anchor": "before-you-install"
+        label: "قبل التثبيت",
+        anchor: "before-you-install"
       },
       {
-        "label": "أخطاء شائعة",
-        "anchor": "common-mistakes"
+        label: "أخطاء شائعة",
+        anchor: "common-mistakes"
       },
       {
-        "label": "البدائل",
-        "anchor": "vs-alternatives"
+        label: "البدائل",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "أسئلة شائعة",
-        "anchor": "faq"
+        label: "أسئلة شائعة",
+        anchor: "faq"
       },
       {
-        "label": "الخلاصة",
-        "anchor": "verdict"
+        label: "الخلاصة",
+        anchor: "verdict"
       },
       {
-        "label": "المصادر",
-        "anchor": "sources"
+        label: "المصادر",
+        anchor: "sources"
       },
       {
-        "label": "قراءات ذات صلة",
-        "anchor": "related-reading"
+        label: "قراءات ذات صلة",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "النقاط الرئيسية",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "النقاط الرئيسية",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "يشغّل Magnitude نماذج أكبر من ذاكرة الرسوميات بقراءة أجزاء منها من RAM وSSD، بحسب المطوّر."
+            type: "one-sentence",
+            text: "يشغّل Magnitude نماذج أكبر من ذاكرة الرسوميات بقراءة أجزاء منها من RAM وSSD، بحسب المطوّر."
           },
           {
-            "type": "plain-terms",
-            "text": "تثبّت تطبيقًا واحدًا فيقيس جهازك ويقترح نماذج ويتيح لوكيل البرمجة استخدامها على جهازك."
+            type: "plain-terms",
+            text: "تثبّت تطبيقًا واحدًا فيقيس جهازك ويقترح نماذج ويتيح لوكيل البرمجة استخدامها على جهازك."
           }
         ],
-        "items": [
+        items: [
           "الميزة: بحسب المطوّر يمكن لنماذج mixture-of-experts الكبيرة أن تتجاوز ذاكرة الرسوميات.",
           "الترخيص Apache 2.0 وهو مجاني دون خطة مدفوعة معلنة.",
           "الإصدار 0.3.60 الصادر في 30 ديسمبر 2026.",
@@ -3048,24 +3048,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أرقام السرعة في صفحة القياسات من المطوّر، فقسها على جهازك.",
           "لم نعثر على سياسة خصوصية في الموقع."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "لم تختبر PromptQuorum برنامج Magnitude عمليًا. تستند المراجعة إلى الموقع الرسمي والوثائق والمستودع، وقُرئت في 1 يناير 2027."
+            type: "note",
+            text: "لم تختبر PromptQuorum برنامج Magnitude عمليًا. تستند المراجعة إلى الموقع الرسمي والوثائق والمستودع، وقُرئت في 1 يناير 2027."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "طريقة الحصول عليه",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "طريقة الحصول عليه",
+        content: [
           "**نزّل المثبّت من [صفحة التنزيل الرسمية](https://magnitude.dev/download)، أو ثبّت سطر الأوامر فقط على الخادم.**"
         ],
-        "columns": [
+        columns: [
           "النظام",
           "طريقة الحصول"
         ],
-        "rows": [
+        rows: [
           {
             "النظام": "macOS (Apple Silicon أو Intel)",
             "طريقة الحصول": "[مثبّت ‎.dmg](https://magnitude.dev/download)"
@@ -3099,20 +3099,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "طريقة الحصول": "لم نجد صفحة على magnitude.dev"
           }
         ],
-        "note": "الإصدار الذي راجعناه 0.3.60 المنشور في 30 ديسمبر 2026. البرنامج مجاني، ولكل نموذج ترخيصه."
+        note: "الإصدار الذي راجعناه 0.3.60 المنشور في 30 ديسمبر 2026. البرنامج مجاني، ولكل نموذج ترخيصه."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "ما هو Magnitude؟",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "ما هو Magnitude؟",
+        content: [
           "**Magnitude محرك استدلال يحمّل النموذج المفتوح على مستويات ويقدمه لتطبيقاتك ووكلائك.** يقول المطور إن الطبقات المشتركة والأجزاء الأكثر استخدامًا من نموذج خبراء متناثر تبقى في ذاكرة الرسوميات، والمستوى التالي في RAM، والباقي على SSD.",
           "الكود في [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)، ويذكر الموقع Magnitude AI Inc. صاحبةً للحقوق. يقترح التطبيق النماذج بعد قياس جهازك، وتعرض [صفحة النماذج](https://magnitude.dev/models) أحجام تنزيل من نحو 1 GB إلى أكثر من 250 GB."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "إعداد Magnitude",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "إعداد Magnitude",
+        numberedItems: [
           "نزّل المثبّت من [صفحة التنزيل](https://magnitude.dev/download) وافتحه (للخوادم: [تثبيت CLI فقط](https://docs.magnitude.dev/installation/cli-only)).",
           "عند أول تشغيل دع Magnitude يقرأ العتاد ويقيس أداء النماذج.",
           "اختر واحدًا من ثلاثة نماذج مقترحة على الأكثر واضغط **Download**، فتُفتح المحادثة بعد التحميل.",
@@ -3121,14 +3121,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "للوصول من جهاز آخر فعّل **Network access** واستخدم عنوان الخادم ومفتاح API."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "متطلبات العتاد",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "متطلبات العتاد",
+        columns: [
           "الجهاز",
           "التسريع (الوثائق)"
         ],
-        "rows": [
+        rows: [
           {
             "الجهاز": "Mac بمعالج Apple (macOS 15+)",
             "التسريع (الوثائق)": "Metal"
@@ -3146,16 +3146,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التسريع (الوثائق)": "CPU أو CUDA (Ampere+) أو Vulkan 1.3"
           }
         ],
-        "note": "لا يوجد حد أدنى ثابت للذاكرة. بحسب الوثائق لا يُستخدم ROCm، ويمكن لعدة بطاقات تقاسم نموذج."
+        note: "لا يوجد حد أدنى ثابت للذاكرة. بحسب الوثائق لا يُستخدم ROCm، ويمكن لعدة بطاقات تقاسم نموذج."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "النماذج المحلية في كتالوج Magnitude",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "النماذج المحلية في كتالوج Magnitude",
+        columns: [
           "الحجم",
           "أمثلة"
         ],
-        "rows": [
+        rows: [
           {
             "الحجم": "صغيرة",
             "أمثلة": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
@@ -3173,15 +3173,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "أمثلة": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "الأمثلة من [صفحة النماذج](https://magnitude.dev/models). تعمل أيضًا ملفات GGUF أخرى من عائلة مدعومة، والأمر `magnitude models families` يعرض العائلات."
+        note: "الأمثلة من [صفحة النماذج](https://magnitude.dev/models). تعمل أيضًا ملفات GGUF أخرى من عائلة مدعومة، والأمر `magnitude models families` يعرض العائلات."
       },
-      "features": {
-        "id": "key-features",
-        "title": "الميزات وواجهة API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "الميزات وواجهة API",
+        content: [
           "**هذه النقاط مأخوذة من وثائق المطوّر.**"
         ],
-        "items": [
+        items: [
           "**واجهة API محلية.** نقاط وصول متوافقة مع OpenAI وAnthropic على المنفذ 10100.",
           "**مغلقة افتراضيًا.** لا يمكن الوصول إليها إلا من الجهاز نفسه حتى تفعّل الوصول عبر الشبكة بمفتاح API.",
           "**ربط الوكلاء.** إعداد بنقرة لكل من Pi وOpenCode وHermes وOpenClaw وCodex وClaude Code وOh My Pi وCline.",
@@ -3190,33 +3190,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**أرقام السرعة.** [صفحة القياسات](https://magnitude.dev/benchmarks) تنشر نتائج أعلنها المطور لكل جهاز."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "أمثلة على الاستخدام",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "أمثلة على الاستخدام",
+        items: [
           "عرض العتاد المكتشف: `magnitude hardware`.",
           "إبقاء ذاكرة لتطبيقات أخرى: `magnitude memory set --vram-reserve 4G`.",
           "التشغيل دون تطبيق سطح المكتب: `magnitude serve` ثم `magnitude app open`.",
           "وجّه عميلك إلى العنوان المتوافق مع OpenAI وهو `http://127.0.0.1:10100/inference/v1`."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "قبل تثبيت Magnitude",
-        "content": "**تحقق أولًا من نظام التشغيل وبطاقة الرسوميات، ثم قرر كم تعني لك أرقام السرعة التي ينشرها المطور.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "قبل تثبيت Magnitude",
+        content: "**تحقق أولًا من نظام التشغيل وبطاقة الرسوميات، ثم قرر كم تعني لك أرقام السرعة التي ينشرها المطور.**",
+        items: [
           "حدود النظام: تذكر الوثائق [macOS 15 أو أحدث](https://docs.magnitude.dev/installation/macos) و[Windows 10 إصدار 1809 أو أحدث](https://docs.magnitude.dev/installation/windows) وعلى Linux [glibc 2.34 أو أحدث](https://docs.magnitude.dev/installation/linux).",
           "حدود GPU: وفق [صفحة العتاد](https://docs.magnitude.dev/hardware) يُستخدم CUDA ابتداءً من NVIDIA Ampere (سلسلة RTX 30)، وتحتاج البطاقات الأخرى إلى Vulkan 1.3، ويعمل Docker على Mac بالمعالج فقط.",
           "مشكلات معروفة: أبلغ مستخدم عن سرعة أقل كثيرًا من المقدَّرة على M1 Max ([البلاغ 383](https://github.com/magnitudedev/magnitude/issues/383)، أُغلق في 28 ديسمبر 2026؛ تحسّنت السرعة في 0.3.51 لكنها بقيت دون التقدير)، وكان فشل تحميل مع Vulkan ما زال مفتوحًا في 1 يناير 2027 ([البلاغ 355](https://github.com/magnitudedev/magnitude/issues/355)).",
           "الخصوصية: يقول المطور إن الأوامر والملفات والنماذج تبقى على جهازك. لم نجد سياسة خصوصية أو شروط استخدام، والموقع نفسه يستخدم أدوات تحليل.",
           "بدائل: [Strata](/ar/power-local-llm/strata-review) وهو محرك آخر يستفيد من SSD، أو [KoboldCpp](/ar/power-local-llm/koboldcpp-review) وهو برنامج راسخ في ملف واحد."
         ],
-        "note": "هذه بلاغات فردية لمستخدمين على إصدارات محددة."
+        note: "هذه بلاغات فردية لمستخدمين على إصدارات محددة."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "أخطاء شائعة",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "أخطاء شائعة",
+        items: [
           "توقّع السرعة نفسها لنموذج يُقرأ من RAM أو SSD: تذكر الوثائق أنه أبطأ من نموذج يتسع في ذاكرة الرسوميات.",
           "جمع RAM مع ذاكرة الرسوميات: حاسوب بـ64 GB وبطاقة 8 GB تبقى ذاكرة رسومياته 8 GB.",
           "توقّع سرعة GPU مع Docker على Mac: تعمل الحاوية على المعالج، فاستخدم تطبيق macOS.",
@@ -3224,17 +3224,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "اعتبار بطء الرد الأول عطلًا: بعد الخمول يُحمَّل النموذج عند الطلب."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "البدائل",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "البدائل",
+        columns: [
           "الأداة",
           "المنصات",
           "الترخيص",
           "تناسبك أكثر إذا"
         ],
-        "rows": [
+        rows: [
           {
             "الأداة": "[Strata](/ar/power-local-llm/strata-review)",
             "المنصات": "Windows, Linux, Mac",
@@ -3260,43 +3260,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "تناسبك أكثر إذا": "كنت تستخدم Mac فقط وتريد خادمًا مبنيًا على MLX"
           }
         ],
-        "note": "تحقق من المنصات والتراخيص في صفحة كل مشروع."
+        note: "تحقق من المنصات والتراخيص في صفحة كل مشروع."
       },
-      "faq": {
-        "id": "faq",
-        "title": "أسئلة شائعة",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "أسئلة شائعة",
+        faqs: [
           {
-            "q": "كيف يشغّل Magnitude نماذج أكبر من ذاكرتي؟",
-            "a": "بحسب المطوّر، كثير من النماذج المفتوحة الكبيرة هي mixture-of-experts متفرقة لا يعمل منها مع كل token سوى جزء صغير. يضع Magnitude الأكثر استخدامًا في ذاكرة الرسوميات، والتالي في RAM، والباقي على SSD، ويحمّلها مسبقًا."
+            q: "كيف يشغّل Magnitude نماذج أكبر من ذاكرتي؟",
+            a: "بحسب المطوّر، كثير من النماذج المفتوحة الكبيرة هي mixture-of-experts متفرقة لا يعمل منها مع كل token سوى جزء صغير. يضع Magnitude الأكثر استخدامًا في ذاكرة الرسوميات، والتالي في RAM، والباقي على SSD، ويحمّلها مسبقًا."
           },
           {
-            "q": "هل يحتاج Magnitude إلى Ollama أو LM Studio؟",
-            "a": "لا. يقول المطور إن له محرك استدلال خاصًا، فلا يلزم أي منهما."
+            q: "هل يحتاج Magnitude إلى Ollama أو LM Studio؟",
+            a: "لا. يقول المطور إن له محرك استدلال خاصًا، فلا يلزم أي منهما."
           },
           {
-            "q": "هل يعمل دون إنترنت؟",
-            "a": "تذكر الوثائق أنه لا يلزم اتصال بعد تنزيل النموذج. أما التنزيلات والتحديثات فتستخدم الشبكة."
+            q: "هل يعمل دون إنترنت؟",
+            a: "تذكر الوثائق أنه لا يلزم اتصال بعد تنزيل النموذج. أما التنزيلات والتحديثات فتستخدم الشبكة."
           },
           {
-            "q": "هل تُتلف القراءة من SSD القرص؟",
-            "a": "يقول المطور إن البث يقرأ فقط ولذلك لا يسبب اهتراء للذاكرة؛ وهذا تصريح من المطور."
+            q: "هل تُتلف القراءة من SSD القرص؟",
+            a: "يقول المطور إن البث يقرأ فقط ولذلك لا يسبب اهتراء للذاكرة؛ وهذا تصريح من المطور."
           },
           {
-            "q": "هل يمكن لجهاز آخر استخدامه؟",
-            "a": "نعم، بعد تفعيل الوصول عبر الشبكة في الإعدادات واستخدام مفتاح API المُولَّد."
+            q: "هل يمكن لجهاز آخر استخدامه؟",
+            a: "نعم، بعد تفعيل الوصول عبر الشبكة في الإعدادات واستخدام مفتاح API المُولَّد."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "الخلاصة",
-        "content": "يستحق Magnitude التجربة إن كانت نماذجك أكبر من ذاكرة الرسوميات وتريد لوكيل برمجة استخدامها محليًا. لكنه في الإصدار 0.3.x ويتغير بسرعة، وعليه بلاغ مفتوح عن التحميل مع Vulkan ولا تظهر له سياسة خصوصية، فابدأ بنموذج يسهل حذفه وقِس السرعة بنفسك."
+      verdict: {
+        id: "verdict",
+        title: "الخلاصة",
+        content: "يستحق Magnitude التجربة إن كانت نماذجك أكبر من ذاكرة الرسوميات وتريد لوكيل برمجة استخدامها محليًا. لكنه في الإصدار 0.3.x ويتغير بسرعة، وعليه بلاغ مفتوح عن التحميل مع Vulkan ولا تظهر له سياسة خصوصية، فابدأ بنموذج يسهل حذفه وقِس السرعة بنفسك."
       },
-      "sources": {
-        "id": "sources",
-        "title": "المصادر",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "المصادر",
+        items: [
           "[موقع Magnitude](https://magnitude.dev) و[التنزيل](https://magnitude.dev/download) و[النماذج](https://magnitude.dev/models) و[القياسات](https://magnitude.dev/benchmarks)، قُرئت في 1 يناير 2027.",
           "[وثائق Magnitude](https://docs.magnitude.dev) عن التثبيت والعتاد والوصول عبر الشبكة والأسئلة الشائعة، قُرئت في 1 يناير 2027.",
           "[مستودع GitHub](https://github.com/magnitudedev/magnitude): ملف README والإصدارات والبلاغات 355 و383 و460، قُرئت في 1 يناير 2027.",
@@ -3305,10 +3305,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[دليل الوصول عبر الشبكة](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "قراءات ذات صلة",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "قراءات ذات صلة",
+        items: [
           "[مراجعة Strata](/ar/power-local-llm/strata-review) — نماذج كبيرة عبر GPU وRAM وSSD.",
           "[مراجعة KoboldCpp](/ar/power-local-llm/koboldcpp-review) — مشغّل محمول للنماذج المحلية.",
           "[مراجعة Lemonade](/ar/power-local-llm/lemonade-review) — خادم نماذج محلي.",
@@ -3318,24 +3318,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  "ko": {
-    "designSkin": "hub",
-    "freshness_tier": "semi_annual",
-    "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
-    "next_refresh_due": "2027-06-25",
-    "theme": "Overview & Reference",
-    "title": "Magnitude LLM 리뷰: GPU보다 큰 모델 실행",
-    "seoTitle": "Magnitude LLM 리뷰: GPU보다 큰 모델 실행",
-    "intro": "[Magnitude](https://magnitude.dev)는 Apache 2.0 라이선스의 무료 추론 엔진이자 데스크톱 앱입니다. 개발사에 따르면 특징은 모델을 그래픽 메모리, RAM, SSD에 나누어 배치해 대형 mixture-of-experts 모델을 일반 Mac과 PC에서 실행한다는 점입니다.",
-    "metaDescription": "Magnitude LLM 리뷰: 모델 일부를 RAM과 SSD에서 읽어 그래픽 메모리보다 큰 모델도 실행하는 무료 엔진입니다. 설치, 하드웨어, 흔한 실수를 정리했습니다.",
-    "twitterDescription": "Magnitude LLM 리뷰: 그래픽 메모리보다 큰 모델을 실행하고 코딩 에이전트를 클릭 한 번으로 연결합니다. 무료, Apache 2.0.",
-    "audience": "자신의 Mac이나 PC에서 공개 모델을 로컬 AI로 실행하려는 분이 설치 전에 시스템 제한, 개인정보 상황, 알려진 문제를 확인할 수 있도록 정리했습니다.",
-    "readTime": "5분 읽기",
-    "educationalLevel": "Intermediate",
-    "affiliateDisclosure": false,
-    "primaryTerm": "Magnitude review",
-    "targetKeywords": [
+  ko: {
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Overview & Reference",
+    title: "Magnitude LLM 리뷰: GPU보다 큰 모델 실행",
+    seoTitle: "Magnitude LLM 리뷰: GPU보다 큰 모델 실행",
+    intro: "[Magnitude](https://magnitude.dev)는 Apache 2.0 라이선스의 무료 추론 엔진이자 데스크톱 앱입니다. 개발사에 따르면 특징은 모델을 그래픽 메모리, RAM, SSD에 나누어 배치해 대형 mixture-of-experts 모델을 일반 Mac과 PC에서 실행한다는 점입니다.",
+    metaDescription: "Magnitude LLM 리뷰: 모델 일부를 RAM과 SSD에서 읽어 그래픽 메모리보다 큰 모델도 실행하는 무료 엔진입니다. 설치, 하드웨어, 흔한 실수를 정리했습니다.",
+    twitterDescription: "Magnitude LLM 리뷰: 그래픽 메모리보다 큰 모델을 실행하고 코딩 에이전트를 클릭 한 번으로 연결합니다. 무료, Apache 2.0.",
+    audience: "자신의 Mac이나 PC에서 공개 모델을 로컬 AI로 실행하려는 분이 설치 전에 시스템 제한, 개인정보 상황, 알려진 문제를 확인할 수 있도록 정리했습니다.",
+    readTime: "5분 읽기",
+    educationalLevel: "Intermediate",
+    affiliateDisclosure: false,
+    primaryTerm: "Magnitude review",
+    targetKeywords: [
       "magnitude 리뷰",
       "magnitude 추론 엔진",
       "magnitude 로컬 AI",
@@ -3343,109 +3343,109 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "magnitude 다운로드",
       "SSD 대형 모델"
     ],
-    "current_models_mentioned": [
+    current_models_mentioned: [
       "Qwen",
       "DeepSeek",
       "Gemma",
       "Mistral"
     ],
-    "current_hardware_mentioned": [
+    current_hardware_mentioned: [
       "Apple Silicon",
       "NVIDIA GPU",
       "AMD GPU",
       "CPU"
     ],
-    "leadAnswerBlock": "**Magnitude는 모델 일부를 RAM과 SSD에서 읽어 그래픽 메모리보다 큰 모델을 실행합니다([개발사 설명](https://github.com/magnitudedev/magnitude#readme)).** 무료 오픈 소스이며 macOS, Windows, Linux용 앱이 있고 Codex, Claude Code, OpenCode 같은 코딩 에이전트를 클릭 한 번으로 연결합니다.",
-    "quickAnswerTop": {
-      "ko": {
-        "question": "Magnitude LLM을 써 볼 만한가요?",
-        "answer": "네. 그래픽 메모리에 들어가지 않는 모델을 자신의 기기에서 코딩 에이전트에게 쓰게 하고 싶다면 그렇습니다. 개발사에 따르면 자주 쓰는 부분은 GPU에 두고 나머지는 RAM과 SSD에서 읽습니다.",
-        "bullets": [
+    leadAnswerBlock: "**Magnitude는 모델 일부를 RAM과 SSD에서 읽어 그래픽 메모리보다 큰 모델을 실행합니다([개발사 설명](https://github.com/magnitudedev/magnitude#readme)).** 무료 오픈 소스이며 macOS, Windows, Linux용 앱이 있고 Codex, Claude Code, OpenCode 같은 코딩 에이전트를 클릭 한 번으로 연결합니다.",
+    quickAnswerTop: {
+      ko: {
+        question: "Magnitude LLM을 써 볼 만한가요?",
+        answer: "네. 그래픽 메모리에 들어가지 않는 모델을 자신의 기기에서 코딩 에이전트에게 쓰게 하고 싶다면 그렇습니다. 개발사에 따르면 자주 쓰는 부분은 GPU에 두고 나머지는 RAM과 SSD에서 읽습니다.",
+        bullets: [
           "Apple Silicon(Metal), Ampere 이상 NVIDIA(CUDA), Vulkan 1.3 GPU 또는 CPU만으로 실행됩니다.",
           "모델이 디스크로 넘어갈 때는 빠른 NVMe SSD가 중요합니다.",
           "지원 계열의 GGUF 모델이면 되며 LM Studio나 Ollama에 이미 있는 것도 됩니다."
         ],
-        "updatedDate": "2026-12"
+        updatedDate: "2026-12"
       }
     },
-    "toc": [
+    toc: [
       {
-        "label": "빠른 답변",
-        "anchor": "quick-answer"
+        label: "빠른 답변",
+        anchor: "quick-answer"
       },
       {
-        "label": "설치 방법",
-        "anchor": "get-it"
+        label: "설치 방법",
+        anchor: "get-it"
       },
       {
-        "label": "Magnitude란 무엇입니까",
-        "anchor": "what-is-magnitude"
+        label: "Magnitude란 무엇입니까",
+        anchor: "what-is-magnitude"
       },
       {
-        "label": "Magnitude 설치 방법",
-        "anchor": "setup"
+        label: "Magnitude 설치 방법",
+        anchor: "setup"
       },
       {
-        "label": "하드웨어 요구 사항",
-        "anchor": "hardware-requirements"
+        label: "하드웨어 요구 사항",
+        anchor: "hardware-requirements"
       },
       {
-        "label": "Magnitude 카탈로그의 로컬 모델",
-        "anchor": "local-models"
+        label: "Magnitude 카탈로그의 로컬 모델",
+        anchor: "local-models"
       },
       {
-        "label": "기능과 API",
-        "anchor": "key-features"
+        label: "기능과 API",
+        anchor: "key-features"
       },
       {
-        "label": "사용 예시",
-        "anchor": "usage-examples"
+        label: "사용 예시",
+        anchor: "usage-examples"
       },
       {
-        "label": "설치하기 전에",
-        "anchor": "before-you-install"
+        label: "설치하기 전에",
+        anchor: "before-you-install"
       },
       {
-        "label": "자주 하는 실수",
-        "anchor": "common-mistakes"
+        label: "자주 하는 실수",
+        anchor: "common-mistakes"
       },
       {
-        "label": "대안 도구",
-        "anchor": "vs-alternatives"
+        label: "대안 도구",
+        anchor: "vs-alternatives"
       },
       {
-        "label": "자주 묻는 질문",
-        "anchor": "faq"
+        label: "자주 묻는 질문",
+        anchor: "faq"
       },
       {
-        "label": "결론",
-        "anchor": "verdict"
+        label: "결론",
+        anchor: "verdict"
       },
       {
-        "label": "출처",
-        "anchor": "sources"
+        label: "출처",
+        anchor: "sources"
       },
       {
-        "label": "관련 글",
-        "anchor": "related-reading"
+        label: "관련 글",
+        anchor: "related-reading"
       }
     ],
-    "sections": {
-      "tldr": {
-        "id": "tldr",
-        "title": "핵심 내용",
-        "isTldr": true,
-        "snippetBlocks": [
+    sections: {
+      tldr: {
+        id: "tldr",
+        title: "핵심 내용",
+        isTldr: true,
+        snippetBlocks: [
           {
-            "type": "one-sentence",
-            "text": "Magnitude는 모델 일부를 RAM과 SSD에서 읽어 그래픽 메모리보다 큰 모델을 실행합니다(개발사 설명)."
+            type: "one-sentence",
+            text: "Magnitude는 모델 일부를 RAM과 SSD에서 읽어 그래픽 메모리보다 큰 모델을 실행합니다(개발사 설명)."
           },
           {
-            "type": "plain-terms",
-            "text": "앱을 설치하면 컴퓨터를 측정해 모델을 추천하고 코딩 에이전트가 내 컴퓨터의 모델을 쓰도록 연결합니다."
+            type: "plain-terms",
+            text: "앱을 설치하면 컴퓨터를 측정해 모델을 추천하고 코딩 에이전트가 내 컴퓨터의 모델을 쓰도록 연결합니다."
           }
         ],
-        "items": [
+        items: [
           "특징: 개발사에 따르면 대형 mixture-of-experts 모델은 그래픽 메모리를 넘어도 실행됩니다.",
           "라이선스는 Apache 2.0이며 무료이고 유료 요금제는 표시되어 있지 않습니다.",
           "버전 0.3.60, 2026년 12월 30일 공개.",
@@ -3453,24 +3453,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "벤치마크 페이지의 속도 수치는 개발사 자료이므로 직접 측정하십시오.",
           "웹사이트에서 개인정보 처리방침을 찾지 못했습니다."
         ],
-        "callouts": [
+        callouts: [
           {
-            "type": "note",
-            "text": "PromptQuorum은 Magnitude를 직접 테스트하지 않았습니다. 이 리뷰는 공식 웹사이트, 문서, 저장소를 근거로 하며 2027년 1월 1일에 확인했습니다."
+            type: "note",
+            text: "PromptQuorum은 Magnitude를 직접 테스트하지 않았습니다. 이 리뷰는 공식 웹사이트, 문서, 저장소를 근거로 하며 2027년 1월 1일에 확인했습니다."
           }
         ]
       },
-      "getIt": {
-        "id": "get-it",
-        "title": "설치 방법",
-        "content": [
+      getIt: {
+        id: "get-it",
+        title: "설치 방법",
+        content: [
           "**[공식 다운로드 페이지](https://magnitude.dev/download)에서 설치 파일을 받거나 서버에는 명령줄 도구만 설치합니다.**"
         ],
-        "columns": [
+        columns: [
           "시스템",
           "받는 방법"
         ],
-        "rows": [
+        rows: [
           {
             "시스템": "macOS(Apple Silicon 또는 Intel)",
             "받는 방법": "[.dmg 설치 파일](https://magnitude.dev/download)"
@@ -3504,20 +3504,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "받는 방법": "magnitude.dev에서 페이지를 찾지 못함"
           }
         ],
-        "note": "확인한 버전은 2026년 12월 30일에 공개된 0.3.60입니다. Magnitude는 무료이고 모델 파일에는 별도 라이선스가 있습니다."
+        note: "확인한 버전은 2026년 12월 30일에 공개된 0.3.60입니다. Magnitude는 무료이고 모델 파일에는 별도 라이선스가 있습니다."
       },
-      "overview": {
-        "id": "what-is-magnitude",
-        "title": "Magnitude란 무엇입니까",
-        "content": [
+      overview: {
+        id: "what-is-magnitude",
+        title: "Magnitude란 무엇입니까",
+        content: [
           "**Magnitude는 공개 모델을 단계별로 불러와 앱과 에이전트에 제공하는 추론 엔진입니다.** 개발사에 따르면 희소 MoE 모델의 공통 층과 자주 쓰는 부분은 그래픽 메모리에, 다음 단계는 RAM에, 나머지는 SSD에 둡니다.",
           "코드는 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)에 있고 웹사이트는 저작권자로 Magnitude AI Inc.를 표시합니다. 앱은 컴퓨터를 측정한 뒤 모델을 추천하며 [모델 페이지](https://magnitude.dev/models)의 다운로드 크기는 약 1 GB부터 250 GB 이상까지입니다."
         ]
       },
-      "setup": {
-        "id": "setup",
-        "title": "Magnitude 설치 방법",
-        "numberedItems": [
+      setup: {
+        id: "setup",
+        title: "Magnitude 설치 방법",
+        numberedItems: [
           "[다운로드 페이지](https://magnitude.dev/download)에서 설치 파일을 받아 실행합니다(서버는 [CLI만 설치](https://docs.magnitude.dev/installation/cli-only) 가능).",
           "처음 실행하면 Magnitude가 하드웨어를 읽고 모델 동작을 측정합니다.",
           "최대 세 개의 추천 모델 중 하나를 골라 **Download**를 누르면, 로드 후 Chat이 열립니다.",
@@ -3526,14 +3526,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "다른 기기에서 쓰려면 **Network access**를 켜고 서버 주소와 API 키를 사용합니다."
         ]
       },
-      "hardware": {
-        "id": "hardware-requirements",
-        "title": "하드웨어 요구 사항",
-        "columns": [
+      hardware: {
+        id: "hardware-requirements",
+        title: "하드웨어 요구 사항",
+        columns: [
           "기기",
           "가속 방식(문서)"
         ],
-        "rows": [
+        rows: [
           {
             "기기": "Apple Silicon Mac(macOS 15+)",
             "가속 방식(문서)": "Metal"
@@ -3551,16 +3551,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가속 방식(문서)": "CPU, CUDA(Ampere+) 또는 Vulkan 1.3"
           }
         ],
-        "note": "고정된 최소 메모리는 없습니다. 문서에 따르면 ROCm은 쓰지 않으며 여러 GPU가 한 모델을 나눠 맡을 수 있습니다."
+        note: "고정된 최소 메모리는 없습니다. 문서에 따르면 ROCm은 쓰지 않으며 여러 GPU가 한 모델을 나눠 맡을 수 있습니다."
       },
-      "localModels": {
-        "id": "local-models",
-        "title": "Magnitude 카탈로그의 로컬 모델",
-        "columns": [
+      localModels: {
+        id: "local-models",
+        title: "Magnitude 카탈로그의 로컬 모델",
+        columns: [
           "규모",
           "예시"
         ],
-        "rows": [
+        rows: [
           {
             "규모": "소형",
             "예시": "Qwen3.5 4B, Nemotron 3.5 Bolt E4B, Liquid LFM3 1.7B"
@@ -3578,15 +3578,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "예시": "DeepSeek V4.1 Flash, GLM-5.3 Flash, Mistral 5 Flash 422B"
           }
         ],
-        "note": "예시는 [개발사 모델 페이지](https://magnitude.dev/models) 기준입니다. 지원 계열의 다른 GGUF 파일도 쓸 수 있으며 `magnitude models families`로 계열을 볼 수 있습니다."
+        note: "예시는 [개발사 모델 페이지](https://magnitude.dev/models) 기준입니다. 지원 계열의 다른 GGUF 파일도 쓸 수 있으며 `magnitude models families`로 계열을 볼 수 있습니다."
       },
-      "features": {
-        "id": "key-features",
-        "title": "기능과 API",
-        "content": [
+      features: {
+        id: "key-features",
+        title: "기능과 API",
+        content: [
           "**아래 내용은 개발사 문서에서 가져온 것입니다.**"
         ],
-        "items": [
+        items: [
           "**로컬 API.** 10100 포트에서 OpenAI·Anthropic 호환 엔드포인트를 제공합니다.",
           "**기본은 비공개.** API 키를 쓰는 네트워크 접근을 켜기 전까지 같은 컴퓨터에서만 접속됩니다.",
           "**에이전트 연결.** Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, Cline을 한 번의 클릭으로 설정합니다.",
@@ -3595,33 +3595,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**속도 수치.** [벤치마크 페이지](https://magnitude.dev/benchmarks)는 개발사가 보고한 기기별 결과입니다."
         ]
       },
-      "usage": {
-        "id": "usage-examples",
-        "title": "사용 예시",
-        "items": [
+      usage: {
+        id: "usage-examples",
+        title: "사용 예시",
+        items: [
           "감지된 하드웨어 확인: `magnitude hardware`.",
           "다른 앱용 메모리 남기기: `magnitude memory set --vram-reserve 4G`.",
           "데스크톱 앱 없이 실행: `magnitude serve` 후 `magnitude app open`.",
           "직접 만든 클라이언트는 OpenAI 호환 주소 `http://127.0.0.1:10100/inference/v1`에 연결합니다."
         ]
       },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Magnitude를 설치하기 전에",
-        "content": "**먼저 운영체제와 그래픽 카드를 확인한 뒤 개발사의 속도 수치를 얼마나 믿을지 판단하십시오.**",
-        "items": [
+      beforeYouInstall: {
+        id: "before-you-install",
+        title: "Magnitude를 설치하기 전에",
+        content: "**먼저 운영체제와 그래픽 카드를 확인한 뒤 개발사의 속도 수치를 얼마나 믿을지 판단하십시오.**",
+        items: [
           "시스템 제한: 문서는 [macOS 15 이상](https://docs.magnitude.dev/installation/macos), [Windows 10 1809 버전 이상](https://docs.magnitude.dev/installation/windows), Linux는 [glibc 2.34 이상](https://docs.magnitude.dev/installation/linux)을 요구합니다.",
           "GPU 제한: [하드웨어 문서](https://docs.magnitude.dev/hardware)에 따르면 CUDA는 NVIDIA Ampere(RTX 30 시리즈)부터 쓰이고 다른 GPU는 Vulkan 1.3이 필요하며 Mac의 Docker는 CPU만 사용합니다.",
           "알려진 문제: M1 Max에서 예상보다 훨씬 느리다는 사용자 보고([이슈 383](https://github.com/magnitudedev/magnitude/issues/383), 2026년 12월 28일 종료. 0.3.51에서 빨라졌지만 예상에는 미달)가 있었고, Vulkan 로딩 실패([이슈 355](https://github.com/magnitudedev/magnitude/issues/355))는 2027년 1월 1일 기준 미해결입니다.",
           "개인정보: 개발사는 프롬프트, 파일, 모델이 기기에 남는다고 밝힙니다. 처리방침이나 약관은 찾지 못했으며 웹사이트 자체는 분석 도구를 사용합니다.",
           "대안: SSD를 활용하는 다른 엔진인 [Strata](/ko/power-local-llm/strata-review)나 오래 쓰인 단일 파일 실행기 [KoboldCpp](/ko/power-local-llm/koboldcpp-review)가 있습니다."
         ],
-        "note": "위 신고는 특정 버전에 대한 개별 사용자 보고입니다."
+        note: "위 신고는 특정 버전에 대한 개별 사용자 보고입니다."
       },
-      "commonMistakes": {
-        "id": "common-mistakes",
-        "title": "자주 하는 실수",
-        "items": [
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "자주 하는 실수",
+        items: [
           "RAM이나 SSD에서 읽는 모델에 같은 속도 기대: 문서에 따르면 그래픽 메모리에 모두 들어갈 때보다 느립니다.",
           "RAM을 그래픽 메모리에 더해 계산: RAM 64GB와 8GB 카드라면 그래픽 메모리는 8GB입니다.",
           "Mac의 Docker에서 GPU 속도 기대: 컨테이너는 CPU에서 실행되므로 macOS 앱을 사용하십시오.",
@@ -3629,17 +3629,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "첫 응답이 느린 것을 고장으로 판단: 유휴 후에는 모델을 필요할 때 로드합니다."
         ]
       },
-      "vsAlternatives": {
-        "id": "vs-alternatives",
-        "itemHeadings": true,
-        "title": "대안 도구",
-        "columns": [
+      vsAlternatives: {
+        id: "vs-alternatives",
+        itemHeadings: true,
+        title: "대안 도구",
+        columns: [
           "도구",
           "플랫폼",
           "라이선스",
           "더 잘 맞는 경우"
         ],
-        "rows": [
+        rows: [
           {
             "도구": "[Strata](/ko/power-local-llm/strata-review)",
             "플랫폼": "Windows, Linux, Mac",
@@ -3665,43 +3665,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "더 잘 맞는 경우": "Mac만 쓰고 MLX 기반 서버를 원할 때"
           }
         ],
-        "note": "플랫폼과 라이선스는 각 프로젝트 페이지에서 확인하십시오."
+        note: "플랫폼과 라이선스는 각 프로젝트 페이지에서 확인하십시오."
       },
-      "faq": {
-        "id": "faq",
-        "title": "자주 묻는 질문",
-        "faqs": [
+      faq: {
+        id: "faq",
+        title: "자주 묻는 질문",
+        faqs: [
           {
-            "q": "Magnitude는 어떻게 메모리보다 큰 모델을 실행하나요?",
-            "a": "개발사에 따르면 많은 대형 공개 모델은 희소 mixture-of-experts 구조로, 토큰마다 일부만 작동합니다. Magnitude는 자주 쓰는 부분을 그래픽 메모리에, 다음을 RAM에, 나머지를 SSD에 두고 미리 불러옵니다."
+            q: "Magnitude는 어떻게 메모리보다 큰 모델을 실행하나요?",
+            a: "개발사에 따르면 많은 대형 공개 모델은 희소 mixture-of-experts 구조로, 토큰마다 일부만 작동합니다. Magnitude는 자주 쓰는 부분을 그래픽 메모리에, 다음을 RAM에, 나머지를 SSD에 두고 미리 불러옵니다."
           },
           {
-            "q": "Ollama나 LM Studio가 필요합니까?",
-            "a": "필요하지 않습니다. 개발사는 자체 추론 엔진이 있다고 설명합니다."
+            q: "Ollama나 LM Studio가 필요합니까?",
+            a: "필요하지 않습니다. 개발사는 자체 추론 엔진이 있다고 설명합니다."
           },
           {
-            "q": "인터넷 없이 작동합니까?",
-            "a": "문서에 따르면 모델을 내려받은 뒤에는 연결이 필요 없습니다. 다운로드와 업데이트에는 네트워크를 씁니다."
+            q: "인터넷 없이 작동합니까?",
+            a: "문서에 따르면 모델을 내려받은 뒤에는 연결이 필요 없습니다. 다운로드와 업데이트에는 네트워크를 씁니다."
           },
           {
-            "q": "SSD에서 읽으면 수명이 줄어듭니까?",
-            "a": "개발사는 읽기만 하므로 플래시 마모가 없다고 말합니다. 이는 개발사의 설명입니다."
+            q: "SSD에서 읽으면 수명이 줄어듭니까?",
+            a: "개발사는 읽기만 하므로 플래시 마모가 없다고 말합니다. 이는 개발사의 설명입니다."
           },
           {
-            "q": "다른 컴퓨터에서 사용할 수 있습니까?",
-            "a": "가능합니다. 설정에서 네트워크 접근을 켜고 생성된 API 키를 사용합니다."
+            q: "다른 컴퓨터에서 사용할 수 있습니까?",
+            a: "가능합니다. 설정에서 네트워크 접근을 켜고 생성된 API 키를 사용합니다."
           }
         ]
       },
-      "verdict": {
-        "id": "verdict",
-        "title": "결론",
-        "content": "모델이 그래픽 메모리보다 크고 코딩 에이전트가 이를 로컬에서 쓰게 하려면 Magnitude를 써 볼 만합니다. 0.3.x 버전으로 빠르게 바뀌고 Vulkan 로딩에 관한 미해결 신고가 있으며 처리방침 페이지가 보이지 않으므로, 삭제하기 쉬운 모델로 시작해 속도를 직접 재 보십시오."
+      verdict: {
+        id: "verdict",
+        title: "결론",
+        content: "모델이 그래픽 메모리보다 크고 코딩 에이전트가 이를 로컬에서 쓰게 하려면 Magnitude를 써 볼 만합니다. 0.3.x 버전으로 빠르게 바뀌고 Vulkan 로딩에 관한 미해결 신고가 있으며 처리방침 페이지가 보이지 않으므로, 삭제하기 쉬운 모델로 시작해 속도를 직접 재 보십시오."
       },
-      "sources": {
-        "id": "sources",
-        "title": "출처",
-        "items": [
+      sources: {
+        id: "sources",
+        title: "출처",
+        items: [
           "[Magnitude 웹사이트](https://magnitude.dev), [다운로드](https://magnitude.dev/download), [모델](https://magnitude.dev/models), [벤치마크](https://magnitude.dev/benchmarks), 2027년 1월 1일 확인.",
           "[Magnitude 문서](https://docs.magnitude.dev)의 설치, 하드웨어, 네트워크 접근, FAQ, 2027년 1월 1일 확인.",
           "[GitHub 저장소](https://github.com/magnitudedev/magnitude)의 README, 릴리스, 이슈 355·383·460, 2027년 1월 1일 확인.",
@@ -3710,10 +3710,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Magnitude 네트워크 접근 안내](https://docs.magnitude.dev/api/network-access)"
         ]
       },
-      "relatedReading": {
-        "id": "related-reading",
-        "title": "관련 글",
-        "items": [
+      relatedReading: {
+        id: "related-reading",
+        title: "관련 글",
+        items: [
           "[Strata 소개](/ko/power-local-llm/strata-review) — GPU·RAM·SSD에서 큰 모델 실행.",
           "[KoboldCpp 소개](/ko/power-local-llm/koboldcpp-review) — 휴대용 로컬 모델 실행기.",
           "[Lemonade 소개](/ko/power-local-llm/lemonade-review) — 로컬 모델 서버.",

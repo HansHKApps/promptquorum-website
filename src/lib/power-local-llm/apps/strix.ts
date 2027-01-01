@@ -4,7 +4,7 @@
 // Delaware corporation, New York address), usestrix/strix (README, docs/llm-providers/local.mdx, docs/advanced/configuration.mdx,
 // strix/telemetry/README.md, pyproject.toml, release v1.8.1, issue 1439).
 // Authorised use (README): only systems you own or have explicit written permission to test.
-// Last upstream update: commit 2026-12-24 -> NOT stale.
+// Last upstream update: commit 2026-12-29 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   // Comparison attributes: README and docs, 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, sandbox: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/usestrix/strix/commits/main',
   tagline: {
     en: 'Apache-2.0 command-line agents that test your own applications for security flaws, with a cloud or local model',

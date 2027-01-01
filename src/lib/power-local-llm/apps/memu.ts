@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against memu.pro, NevaMind-AI/memU (README, docs/site configuration + getting-started, events.py, config template),
 // memu.so/privacy (NEVAMIND AI PTE. LTD., effective 2026-09-20) and PyPI memu-cli.
 // No hqCountry: memu.so/privacy names a Singapore company, memu.pro/privacy-policy (2025) names MemU Technologies, Inc. operating from the US -> conflicting.
-// Last upstream update: substantive commit 2026-12-21 -> NOT stale.
+// Last upstream update: substantive commit 2026-12-30 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -30,11 +30,11 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installEvidence: 'getting-started guide: uv tool install memu-cli (then the host install command); GitHub release assets are a wheel and sdist only; checked 2026-12-25',
-  pqReview: { date: '2026-12-25', version: '0.10.0', versionSourceUrl: 'https://pypi.org/project/memu-cli/' },
+  pqReview: { date: '2027-01-01', version: '0.11.0', versionSourceUrl: 'https://pypi.org/project/memu-cli/' },
   // Comparison attributes: README + configuration reference, 2026-12-25; a missing key = not stated, never false.
   compare: { memory: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/NevaMind-AI/memU/commits/main',
   tagline: {
     en: "Apache-2.0 memory layer that shares Markdown memory across coding agents, stored locally or in MemU Cloud",

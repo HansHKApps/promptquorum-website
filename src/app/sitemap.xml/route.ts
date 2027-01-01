@@ -31,6 +31,9 @@ export async function GET() {
   let xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
   xml += '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 
+  // 10-language pilot: its own child sitemap (src/app/sitemap-pilot.xml).
+  xml += `  <sitemap>\n    <loc>${BASE}/sitemap-pilot.xml</loc>\n  </sitemap>\n`
+
   CHILDREN.forEach(({ slug, pages }) => {
     xml += '  <sitemap>\n'
     xml += `    <loc>${escapeXml(`${BASE}/sitemaps/${slug}.xml`)}</loc>\n`
