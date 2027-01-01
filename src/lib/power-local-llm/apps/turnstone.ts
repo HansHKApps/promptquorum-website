@@ -9,7 +9,7 @@
 // - Not the Turnstone Labs open-source project (turnstonelabs/turnstone) nor Turnstone.AI (aerospace); the vendor's llms.txt says so too.
 // - HQ: facts page says "made by Crow Inc. in San Francisco" (company's own statement); privacy policy and terms name no address or governing law -> US.
 // - Platforms: Mac and Windows available; Linux beta (Ubuntu 24.04+ .deb); iPhone beta via TestFlight; Android invite-only beta (facts page, 2026-12-20).
-// Last upstream update: 2026-12-18 (changelog 0.92.7) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-22 (changelog 0.93.1, read 2027-01-01) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -54,10 +54,10 @@ export const app: ToolRecord = {
   reviewSlug: 'turnstone-review',
   pqReview: {
     date: '2026-12-22',
-    version: '0.92.7',
+    version: '0.93.1',
     versionSourceUrl: 'https://turnstone.bot/changelog',
   },
   lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://turnstone.bot/changelog',
 }

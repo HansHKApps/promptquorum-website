@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-en.webp",
-    "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
-    "seoTitle": "ONLYOFFICE Docs Review: Self-Hosted Editors, Local AI",
+    "title": "ONLYOFFICE Docs Review: Self-Hosted Office With Local AI",
+    "seoTitle": "ONLYOFFICE Docs Review: Self-Hosted Office With Local AI",
     "intro": "ONLYOFFICE Docs is a self-hosted editor server for documents, spreadsheets, presentations and PDFs. It is not an AI product itself: its local-AI angle is an AI plugin that can connect the editors to Ollama, LM Studio or LocalAI. This review covers installation, the AI connection, data handling, edition limits and alternatives.",
-    "metaDescription": "ONLYOFFICE Docs is a self-hosted office editor server (AGPL-3.0 Community). Its AI plugin can use local models through Ollama, LM Studio or LocalAI.",
-    "twitterDescription": "ONLYOFFICE Docs review: self-hosted office editors whose AI plugin can use local models via Ollama or LM Studio. Sources checked, not hands-on tested.",
+    "metaDescription": "ONLYOFFICE Docs lets you co-edit files on your own server and connect a local model via Ollama or LM Studio. Setup, hardware, editions and alternatives.",
+    "twitterDescription": "ONLYOFFICE Docs lets you co-edit files on your own server and connect a local model via Ollama or LM Studio. Setup, hardware, editions and alternatives.",
     "audience": "Admins and small teams who already want to host office editors themselves and would like to point the editors’ AI tools at a local model, and who accept that AI features depend on edition and plugin.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs is a self-hosted editor server for documents, spreadsheets, presentations and PDFs (AGPL-3.0 in the free Community edition), and it belongs in a local-AI directory only through its AI plugin, which the help center documents for Ollama, LM Studio and LocalAI.** Docs itself is an office editor, not an AI product. The README edition table lists the in-editor AI tools and local or offline models for Enterprise and Developer only, while its What’s new section says the open-source version installs AI tools separately. This review is based on the repository, README, help center and website, not on hands-on testing.",
+    "leadAnswerBlock": "**ONLYOFFICE Docs lets your team co-edit documents, spreadsheets, presentations and PDFs on your own server, and its AI plugin can connect the editors to a local model through Ollama, LM Studio or LocalAI.** **The Community edition is free under AGPL-3.0. The README edition table lists in-editor AI tools for the paid editions, while its 10.0 notes say the open-source version installs them separately.**",
     "quickAnswerTop": {
       "en": {
-        "question": "Can ONLYOFFICE Docs use local AI models?",
-        "answer": "According to the help center, yes: the AI plugin can add Ollama (default URL http://localhost:11434), LM Studio or LocalAI as providers. The README edition table lists AI tools and local models for Enterprise and Developer only, while its What’s new section says the open-source version installs AI tools separately, so check which applies to your edition.",
+        "question": "Why try ONLYOFFICE Docs?",
+        "answer": "Because you get co-editing for office files on your own server and can point its AI plugin at a model you run yourself, so the text goes to your model rather than a cloud provider. The help center documents Ollama (default URL http://localhost:11434), LM Studio and LocalAI.",
         "bullets": [
           "Community is free under AGPL-3.0 and installs with one Docker command; the README recommends up to 20 users and promises no support response time.",
           "For Ollama, the help center says to set OLLAMA_ORIGINS to http://*,https://*,onlyoffice://* so the editors can reach it.",
@@ -65,12 +65,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Hardware Requirements",
+        "anchor": "requirements"
+      },
+      {
+        "label": "How to Set Up ONLYOFFICE Docs With Ollama",
+        "anchor": "setup"
+      },
+      {
         "label": "Models and Local Setup",
         "anchor": "local-setup"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -114,6 +130,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI: the plugin supports Ollama, LM Studio and LocalAI; the README says the open-source version installs AI tools separately, yet its edition table lists AI tools for the paid editions only.",
           "The free Desktop Editors are a separate app that the README says can use your own keys or local models.",
           "The latest release is v10.0.0 from 12 October 2026; the repository’s last push was on 13 November 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the repository, README, help center and website; ONLYOFFICE Docs was not hands-on tested."
+          }
         ]
       },
       "getIt": {
@@ -148,7 +170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Help Center: Ollama guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "The README gives `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` for Community, with JWT on by default; set your own JWT_SECRET and use the same value in your integration. The help center also documents Linux and Windows installs, and version 10.0 moves DEB and RPM installations to port 8083. For the Docker version it lists a dual-core 2 GHz CPU, 4 GB of RAM, 40 GB of free disk and 4 GB of swap. The editors are meant to be connected to a platform such as ONLYOFFICE Workspace or one of the 50+ connectors named in the README. PromptQuorum did not run the installer."
+        "note": "The README gives `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` for Community, with JWT on by default; set your own JWT_SECRET and use the same value in your integration. The help center also documents Linux and Windows installs, and version 10.0 moves DEB and RPM installations to port 8083. For the Docker version it lists a dual-core 2 GHz CPU, 4 GB of RAM, 40 GB of free disk and 4 GB of swap. The editors are meant to be connected to a platform such as ONLYOFFICE Workspace or one of the 50+ connectors named in the README."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -197,6 +219,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "On the AI side, version 10.0 adds an AI Tools tab, and the README says you can connect any model, including local ones, with the AI tools installed separately in the open-source version. The README describes the AI tools as summarising, rewriting, translating and analysing content inside documents. Because Docs is an office editor, only this AI connection brings it into a local-AI directory."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Server (Docker):** dual-core 2 GHz CPU, 4 GB RAM, 40 GB free disk and 4 GB swap on an amd64 or arm64 Linux host ([help center](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Local model with Ollama:** the help center gives 8 GB RAM for a 7B model, 16 GB for 13B and 64 GB for 70B ([guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Graphics card:** recommended for acceptable speed; CPU-only works but answers much more slowly, per the same guide."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up ONLYOFFICE Docs With Ollama",
+        "numberedItems": [
+          "**Start the server:** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, with your own secret.",
+          "**Connect your platform** using one of the connectors, such as Nextcloud, Moodle or Odoo, with the same JWT secret.",
+          "**Install Ollama,** set `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` and `OLLAMA_CONTEXT_LENGTH=32768`, and restart it ([guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Pull a model,** for example `ollama run llama3.2`.",
+          "**Add the AI plugin,** open the AI tab, then Settings, Edit AI models and Add; choose Ollama and `http://localhost:11434`.",
+          "**Assign the model** to tasks such as text, images or coding help."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Models and Local Setup",
@@ -230,17 +273,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Summarise, rewrite or translate** text inside a document with the AI tools.",
+          "**Co-edit with your team,** using comments, track changes and version history.",
+          "**Work with PDFs and forms** in the same editors.",
+          "**Add editing to a platform you already run** through a connector such as Nextcloud."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The ONLYOFFICE website says you can deploy ONLYOFFICE and its AI connections entirely inside your own infrastructure so that no data has to leave your network; PromptQuorum did not verify this or inspect network traffic.** With a cloud AI provider, the text you send to the AI tools goes to that provider."
+          "**The ONLYOFFICE website says you can deploy ONLYOFFICE and its AI connections entirely inside your own infrastructure so that no data has to leave your network.** With a cloud AI provider, the text you send to the AI tools goes to that provider."
         ],
         "items": [
-          "The [privacy policy](https://www.onlyoffice.com/privacy) PromptQuorum read is issued by Ascensio System SIA and covers its website and related services; it does not describe what a self-hosted Docs server does with your documents.",
+          "The [privacy policy](https://www.onlyoffice.com/privacy), issued by Ascensio System SIA, covers its website and related services; it does not describe what a self-hosted Docs server does with your documents.",
           "Version 10.0 turns JWT on by default; the README says to set your own JWT_SECRET and use the same value in your integration, otherwise the container generates a random one.",
           "The README lists 40+ security fixes in 10.0 and says Enterprise and Developer builds now run on Node.js 24.22.1, with fix branches 10.0.2 and 9.4.2 for older versions; a self-hosted server needs regular updates.",
           "The OLLAMA_ORIGINS value in the help center allows any http, https or onlyoffice origin, so keep the Ollama port reachable only from machines you trust."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Running without your own JWT_SECRET.** A random secret changes on restart and breaks connected integrations ([help center](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Using localhost for Ollama when Docs runs in a container.** Use an address both the browser and the server can reach ([guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Keeping a small context window.** AI Chat needs a large one; the guide sets 32768 tokens.",
+          "**Opening the Ollama port to everyone.** With `OLLAMA_HOST=0.0.0.0` it accepts connections without a password, so allow only a trusted network.",
+          "**Skipping storage volumes.** Mount them to keep data between restarts ([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -288,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does it include AI?",
-            "a": "The README says AI tools are installed separately in the open-source version, yet its edition table lists in-editor AI tools and local or offline models for Enterprise and Developer only. PromptQuorum could not reconcile the two from the sources, so check your edition and the plugin docs before relying on it."
+            "a": "The README says AI tools are installed separately in the open-source version, yet its edition table lists in-editor AI tools and local or offline models for Enterprise and Developer only. Check your edition and the plugin docs before relying on it."
           },
           {
             "q": "Can I use it without the AI part?",
@@ -305,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "ONLYOFFICE Docs suits teams that already want to host their own office editors and would like to try pointing the editors’ AI tools at Ollama, LM Studio or LocalAI.",
-          "The reservations: Docs is an office server, not an AI product; the sources disagree on which edition includes AI tools; Community has no guaranteed support and is recommended for up to 20 users; a self-hosted server needs regular security updates; and PromptQuorum did not test it."
+          "The reservations: Docs is an office server, not an AI product; the sources disagree on which edition includes AI tools; Community has no guaranteed support and is recommended for up to 20 users; a self-hosted server needs regular security updates."
         ]
       },
       "sources": {
@@ -329,9 +393,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://www.onlyoffice.com/",
+    "nugget": {
+      "angle": "your own co-editing office server with a local model connection",
+      "fact": "ONLYOFFICE Docs is a self-hosted editor server whose AI plugin the help center documents for Ollama, LM Studio and LocalAI.",
+      "sourceUrl": "https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -339,11 +410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-de.webp",
-    "title": "ONLYOFFICE Docs Test: Selbst gehostete Office-Editoren und ihre lokale KI-Anbindung",
-    "seoTitle": "ONLYOFFICE Docs Test: Selbst gehostet, lokale KI",
-    "intro": "ONLYOFFICE Docs ist ein selbst gehosteter Editor-Server für Dokumente, Tabellen, Präsentationen und PDFs. Es ist kein KI-Produkt: Der Bezug zu lokaler KI entsteht über ein KI-Plugin, das die Editoren mit Ollama, LM Studio oder LocalAI verbinden kann. Dieser Test behandelt Installation, KI-Anbindung, Datenverarbeitung, Editionsgrenzen und Alternativen.",
-    "metaDescription": "ONLYOFFICE Docs ist ein selbst gehosteter Office-Editor-Server (Community: AGPL-3.0). Das KI-Plugin nutzt lokale Modelle via Ollama oder LM Studio.",
-    "twitterDescription": "ONLYOFFICE Docs im Test: selbst gehostete Office-Editoren, deren KI-Plugin lokale Modelle über Ollama oder LM Studio nutzen kann. Quellen geprüft, nicht selbst getestet.",
+    "title": "ONLYOFFICE Docs Review: eigener Office-Server, lokale KI",
+    "seoTitle": "ONLYOFFICE Docs Review: eigener Office-Server, lokale KI",
+    "intro": "ONLYOFFICE Docs ist ein selbst gehosteter Editor-Server für Dokumente, Tabellen, Präsentationen und PDFs. Es ist kein KI-Produkt: Der Bezug zu lokaler KI entsteht über ein KI-Plugin, das die Editoren mit Ollama, LM Studio oder LocalAI verbinden kann. Diese Übersicht behandelt Installation, KI-Anbindung, Datenverarbeitung, Editionsgrenzen und Alternativen.",
+    "metaDescription": "Mit ONLYOFFICE Docs bearbeiten Sie Dateien gemeinsam auf eigenem Server und binden lokale Modelle über Ollama an. Einrichtung, Hardware, Editionen.",
+    "twitterDescription": "Mit ONLYOFFICE Docs bearbeiten Sie Dateien gemeinsam auf eigenem Server und binden lokale Modelle über Ollama an. Einrichtung, Hardware, Editionen.",
     "audience": "Admins und kleine Teams, die Office-Editoren ohnehin selbst hosten wollen und die KI-Werkzeuge der Editoren auf ein lokales Modell richten möchten, und die akzeptieren, dass KI-Funktionen von Edition und Plugin abhängen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -358,11 +429,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs ist ein selbst gehosteter Editor-Server für Dokumente, Tabellen, Präsentationen und PDFs (in der kostenlosen Community-Edition unter AGPL-3.0) und gehört nur über sein KI-Plugin in ein Verzeichnis für lokale KI, das die Hilfe-Seiten für Ollama, LM Studio und LocalAI beschreiben.** Docs selbst ist ein Office-Editor, kein KI-Produkt. Die Editionstabelle im README führt die KI-Werkzeuge im Editor sowie lokale oder Offline-Modelle nur für Enterprise und Developer auf, während der Abschnitt „What’s new“ sagt, die Open-Source-Version installiere KI-Werkzeuge separat. Dieser Test stützt sich auf Repository, README, Hilfe-Center und Website, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Mit ONLYOFFICE Docs bearbeitet Ihr Team Dokumente, Tabellen, Präsentationen und PDFs gemeinsam auf dem eigenen Server, und das KI-Plugin kann die Editoren über Ollama, LM Studio oder LocalAI mit einem lokalen Modell verbinden.** **Die Community-Edition ist unter AGPL-3.0 kostenlos. Die Editionstabelle im README führt KI-Werkzeuge im Editor bei den Bezahl-Editionen, die Hinweise zu 10.0 sagen dagegen, die Open-Source-Version installiere sie separat.**",
     "quickAnswerTop": {
       "de": {
-        "question": "Kann ONLYOFFICE Docs lokale KI-Modelle nutzen?",
-        "answer": "Laut Hilfe-Center ja: Das KI-Plugin kann Ollama (Standard-URL http://localhost:11434), LM Studio oder LocalAI als Anbieter hinzufügen. Die Editionstabelle im README führt KI-Werkzeuge und lokale Modelle nur für Enterprise und Developer auf, der Abschnitt „What’s new“ sagt dagegen, die Open-Source-Version installiere KI-Werkzeuge separat; prüfen Sie also, was für Ihre Edition gilt.",
+        "question": "Warum ONLYOFFICE Docs ausprobieren?",
+        "answer": "Weil Sie Office-Dateien auf eigenem Server gemeinsam bearbeiten und das KI-Plugin auf ein selbst betriebenes Modell richten können, sodass der Text an Ihr Modell statt an einen Cloud-Anbieter geht. Das Hilfe-Center beschreibt Ollama (Standard-URL http://localhost:11434), LM Studio und LocalAI.",
         "bullets": [
           "Community ist kostenlos unter AGPL-3.0 und lässt sich mit einem Docker-Befehl installieren; das README empfiehlt bis zu 20 Nutzer und sagt keine Reaktionszeit beim Support zu.",
           "Für Ollama sagt das Hilfe-Center, OLLAMA_ORIGINS auf http://*,https://*,onlyoffice://* zu setzen, damit die Editoren es erreichen.",
@@ -389,12 +460,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Hardware-Anforderungen",
+        "anchor": "requirements"
+      },
+      {
+        "label": "ONLYOFFICE Docs mit Ollama einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelle und lokale Einrichtung",
         "anchor": "local-setup"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -438,6 +525,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "KI: Das Plugin unterstützt Ollama, LM Studio und LocalAI; laut README installiert die Open-Source-Version KI-Werkzeuge separat, die Editionstabelle führt sie aber nur für die kostenpflichtigen Editionen auf.",
           "Die kostenlosen Desktop Editors sind eine eigene App, die laut README eigene Schlüssel oder lokale Modelle nutzen kann.",
           "Das jüngste Release ist v10.0.0 vom 12. Oktober 2026; der letzte Push im Repository war am 13. November 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Repository, README, Hilfe-Center und Website; ONLYOFFICE Docs wurde nicht praktisch getestet."
+          }
         ]
       },
       "getIt": {
@@ -472,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Hilfe-Center: Ollama-Anleitung](https://helpcenter.onlyoffice.com/de/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "Das README nennt für Community `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, JWT ist standardmäßig aktiv; setzen Sie ein eigenes JWT_SECRET und verwenden Sie denselben Wert in Ihrer Integration. Das Hilfe-Center beschreibt außerdem Installationen unter Linux und Windows, und Version 10.0 verlegt DEB- und RPM-Installationen auf Port 8083. Für die Docker-Version nennt es einen Dual-Core-Prozessor mit 2 GHz, 4 GB RAM, 40 GB freien Speicher und 4 GB Swap. Die Editoren sollen mit einer Plattform wie ONLYOFFICE Workspace oder einem der im README genannten über 50 Connectors verbunden werden. PromptQuorum hat den Installer nicht ausgeführt."
+        "note": "Das README nennt für Community `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, JWT ist standardmäßig aktiv; setzen Sie ein eigenes JWT_SECRET und verwenden Sie denselben Wert in Ihrer Integration. Das Hilfe-Center beschreibt außerdem Installationen unter Linux und Windows, und Version 10.0 verlegt DEB- und RPM-Installationen auf Port 8083. Für die Docker-Version nennt es einen Dual-Core-Prozessor mit 2 GHz, 4 GB RAM, 40 GB freien Speicher und 4 GB Swap. Die Editoren sollen mit einer Plattform wie ONLYOFFICE Workspace oder einem der im README genannten über 50 Connectors verbunden werden."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -521,6 +614,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bei der KI ergänzt Version 10.0 einen Reiter „AI Tools“, und laut README lässt sich jedes Modell einbinden, auch lokale, wobei die Open-Source-Version die KI-Werkzeuge separat installiert. Das README beschreibt die KI-Werkzeuge als Zusammenfassen, Umschreiben, Übersetzen und Analysieren von Inhalten in Dokumenten. Weil Docs ein Office-Editor ist, bringt erst diese KI-Anbindung es in ein Verzeichnis für lokale KI."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Server (Docker):** 2-GHz-Dualcore, 4 GB RAM, 40 GB freier Speicher und 4 GB Swap auf einem Linux-Host mit amd64 oder arm64 ([Hilfe-Center](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Lokales Modell mit Ollama:** Das Hilfe-Center nennt 8 GB RAM für 7B, 16 GB für 13B und 64 GB für 70B ([Anleitung](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Grafikkarte:** für brauchbares Tempo empfohlen; nur mit CPU läuft es laut Anleitung deutlich langsamer."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "ONLYOFFICE Docs mit Ollama einrichten",
+        "numberedItems": [
+          "**Server starten:** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, mit eigenem Secret.",
+          "**Plattform verbinden** über einen Connector wie Nextcloud, Moodle oder Odoo, mit demselben JWT-Secret.",
+          "**Ollama installieren,** `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` und `OLLAMA_CONTEXT_LENGTH=32768` setzen und neu starten ([Anleitung](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Modell laden,** etwa mit `ollama run llama3.2`.",
+          "**KI-Plugin hinzufügen,** im Reiter KI die Einstellungen öffnen, KI-Modelle bearbeiten, hinzufügen; Ollama und `http://localhost:11434` wählen.",
+          "**Modell zuweisen** für Aufgaben wie Text, Bilder oder Programmierhilfe."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelle und lokale Einrichtung",
@@ -554,17 +668,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Zusammenfassen, umschreiben oder übersetzen** direkt im Dokument mit den KI-Werkzeugen.",
+          "**Gemeinsam bearbeiten** mit Kommentaren, Änderungsverfolgung und Versionsverlauf.",
+          "**PDFs und Formulare** in denselben Editoren bearbeiten.",
+          "**Eine vorhandene Plattform erweitern** über einen Connector wie Nextcloud."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Die ONLYOFFICE-Website sagt, Sie könnten ONLYOFFICE und seine KI-Anbindungen vollständig in Ihrer eigenen Infrastruktur betreiben, sodass keine Daten Ihr Netzwerk verlassen müssen; PromptQuorum hat das nicht überprüft und den Datenverkehr nicht untersucht.** Bei einem Cloud-KI-Anbieter gehen die an die KI-Werkzeuge gesendeten Texte an diesen Anbieter."
+          "**Die ONLYOFFICE-Website sagt, Sie könnten ONLYOFFICE und seine KI-Anbindungen vollständig in Ihrer eigenen Infrastruktur betreiben, sodass keine Daten Ihr Netzwerk verlassen müssen.** Bei einem Cloud-KI-Anbieter gehen die an die KI-Werkzeuge gesendeten Texte an diesen Anbieter."
         ],
         "items": [
-          "Die [Datenschutzerklärung](https://www.onlyoffice.com/privacy), die PromptQuorum gelesen hat, stammt von Ascensio System SIA und betrifft die Website und zugehörige Dienste; sie beschreibt nicht, was ein selbst gehosteter Docs-Server mit Ihren Dokumenten macht.",
+          "Die [Datenschutzerklärung](https://www.onlyoffice.com/privacy) von Ascensio System SIA betrifft die Website und zugehörige Dienste; sie beschreibt nicht, was ein selbst gehosteter Docs-Server mit Ihren Dokumenten macht.",
           "Version 10.0 aktiviert JWT standardmäßig; laut README sollten Sie ein eigenes JWT_SECRET setzen und denselben Wert in Ihrer Integration verwenden, sonst erzeugt der Container ein zufälliges.",
           "Das README nennt über 40 Sicherheitsfixes in 10.0 und sagt, Enterprise- und Developer-Builds laufen nun auf Node.js 24.22.1, mit Fix-Zweigen 10.0.2 und 9.4.2 für ältere Versionen; ein selbst gehosteter Server braucht regelmäßige Updates.",
           "Der OLLAMA_ORIGINS-Wert aus dem Hilfe-Center erlaubt jeden http-, https- oder onlyoffice-Ursprung; halten Sie den Ollama-Port deshalb nur für Rechner erreichbar, denen Sie vertrauen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Ohne eigenes JWT_SECRET starten.** Ein zufälliges Secret ändert sich beim Neustart und bricht Integrationen ([Hilfe-Center](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**localhost für Ollama verwenden, wenn Docs im Container läuft.** Nutzen Sie eine Adresse, die Browser und Server erreichen ([Anleitung](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Ein kleines Kontextfenster lassen.** Der KI-Chat braucht ein großes; die Anleitung setzt 32768 Tokens.",
+          "**Den Ollama-Port für alle öffnen.** Mit `OLLAMA_HOST=0.0.0.0` nimmt er Verbindungen ohne Passwort an; nur im vertrauenswürdigen Netz erlauben.",
+          "**Keine Volumes einbinden.** Nur so bleiben Daten über Neustarts erhalten ([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -612,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Enthält es KI?",
-            "a": "Laut README installiert die Open-Source-Version KI-Werkzeuge separat, doch die Editionstabelle führt KI-Werkzeuge im Editor sowie lokale oder Offline-Modelle nur für Enterprise und Developer auf. PromptQuorum konnte beides anhand der Quellen nicht in Einklang bringen; prüfen Sie Ihre Edition und die Plugin-Doku, bevor Sie sich darauf verlassen."
+            "a": "Laut README installiert die Open-Source-Version KI-Werkzeuge separat, doch die Editionstabelle führt KI-Werkzeuge im Editor sowie lokale oder Offline-Modelle nur für Enterprise und Developer auf. Prüfen Sie Ihre Edition und die Plugin-Doku, bevor Sie sich darauf verlassen."
           },
           {
             "q": "Kann ich es ohne den KI-Teil nutzen?",
@@ -629,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "ONLYOFFICE Docs passt zu Teams, die ihre Office-Editoren ohnehin selbst hosten wollen und die KI-Werkzeuge der Editoren auf Ollama, LM Studio oder LocalAI richten möchten.",
-          "Die Vorbehalte: Docs ist ein Office-Server, kein KI-Produkt; die Quellen widersprechen sich, welche Edition KI-Werkzeuge enthält; Community hat keinen zugesagten Support und wird für bis zu 20 Nutzer empfohlen; ein selbst gehosteter Server braucht regelmäßige Sicherheitsupdates; und PromptQuorum hat ihn nicht getestet."
+          "Die Vorbehalte: Docs ist ein Office-Server, kein KI-Produkt; die Quellen widersprechen sich, welche Edition KI-Werkzeuge enthält; Community hat keinen zugesagten Support und wird für bis zu 20 Nutzer empfohlen; ein selbst gehosteter Server braucht regelmäßige Sicherheitsupdates."
         ]
       },
       "sources": {
@@ -648,14 +783,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[GenOffice Test](/de/power-local-llm/genoffice-review) — eine Desktop-Office-Suite mit eingebautem KI-Agenten.",
+          "[GenOffice Review](/de/power-local-llm/genoffice-review) — eine Desktop-Office-Suite mit eingebautem KI-Agenten.",
           "[Presenton-Rezension](/de/power-local-llm/presenton-review) — KI-Foliensätze mit lokalen Modellen.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -663,11 +798,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-es.webp",
-    "title": "Reseña de ONLYOFFICE Docs: editores de oficina autoalojados y su conexión con IA local",
-    "seoTitle": "Reseña de ONLYOFFICE Docs: editores propios e IA local",
+    "title": "Reseña de ONLYOFFICE Docs: oficina propia con IA local",
+    "seoTitle": "Reseña de ONLYOFFICE Docs: oficina propia con IA local",
     "intro": "ONLYOFFICE Docs es un servidor de editores autoalojado para documentos, hojas de cálculo, presentaciones y PDF. No es un producto de IA: su relación con la IA local es un complemento de IA que puede conectar los editores con Ollama, LM Studio o LocalAI. Esta reseña cubre la instalación, la conexión de IA, el tratamiento de datos, los límites por edición y las alternativas.",
-    "metaDescription": "ONLYOFFICE Docs es un servidor de editores autoalojado (Community con AGPL-3.0). Su complemento de IA usa modelos locales con Ollama o LM Studio.",
-    "twitterDescription": "Reseña de ONLYOFFICE Docs: editores de oficina autoalojados cuyo complemento de IA puede usar modelos locales con Ollama o LM Studio. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Con ONLYOFFICE Docs coeditas en tu propio servidor y conectas un modelo local con Ollama o LM Studio. Instalación, hardware, ediciones y alternativas.",
+    "twitterDescription": "Con ONLYOFFICE Docs coeditas en tu propio servidor y conectas un modelo local con Ollama o LM Studio. Instalación, hardware, ediciones y alternativas.",
     "audience": "Administradores y equipos pequeños que ya quieren alojar sus propios editores de oficina y desean apuntar las herramientas de IA de los editores a un modelo local, y que aceptan que las funciones de IA dependen de la edición y del complemento.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -682,11 +817,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs es un servidor de editores autoalojado para documentos, hojas de cálculo, presentaciones y PDF (con AGPL-3.0 en la edición Community gratuita) y solo entra en un directorio de IA local por su complemento de IA, que el centro de ayuda documenta para Ollama, LM Studio y LocalAI.** Docs en sí es un editor de oficina, no un producto de IA. La tabla de ediciones del README incluye las herramientas de IA en el editor y los modelos locales o sin conexión solo para Enterprise y Developer, mientras que su apartado «What’s new» dice que la versión de código abierto instala las herramientas de IA por separado. Esta reseña se basa en el repositorio, el README, el centro de ayuda y el sitio web, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Con ONLYOFFICE Docs tu equipo coedita documentos, hojas de cálculo, presentaciones y PDF en su propio servidor, y el complemento de IA puede conectar los editores con un modelo local mediante Ollama, LM Studio o LocalAI.** **La edición Community es gratuita con AGPL-3.0. La tabla de ediciones del README sitúa las herramientas de IA del editor en las ediciones de pago, mientras que las notas de la 10.0 dicen que la versión de código abierto las instala por separado.**",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Puede ONLYOFFICE Docs usar modelos de IA locales?",
-        "answer": "Según el centro de ayuda, sí: el complemento de IA puede añadir Ollama (URL por defecto http://localhost:11434), LM Studio o LocalAI como proveedores. La tabla de ediciones del README incluye herramientas de IA y modelos locales solo para Enterprise y Developer, mientras que su apartado «What’s new» dice que la versión de código abierto instala las herramientas de IA por separado; comprueba qué se aplica a tu edición.",
+        "question": "¿Por qué probar ONLYOFFICE Docs?",
+        "answer": "Porque coeditas archivos ofimáticos en tu servidor y puedes apuntar el complemento de IA a un modelo que ejecutas tú, de modo que el texto va a tu modelo y no a un proveedor en la nube. El centro de ayuda documenta Ollama (URL por defecto http://localhost:11434), LM Studio y LocalAI.",
         "bullets": [
           "Community es gratuita con AGPL-3.0 y se instala con un solo comando de Docker; el README recomienda hasta 20 usuarios y no promete tiempo de respuesta de soporte.",
           "Para Ollama, el centro de ayuda indica fijar OLLAMA_ORIGINS en http://*,https://*,onlyoffice://* para que los editores puedan acceder.",
@@ -713,12 +848,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "requirements"
+      },
+      {
+        "label": "Cómo instalar ONLYOFFICE Docs con Ollama",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos y configuración local",
         "anchor": "local-setup"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -762,6 +913,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "IA: el complemento admite Ollama, LM Studio y LocalAI; según el README, la versión de código abierto instala las herramientas de IA por separado, pero su tabla de ediciones solo las incluye en las ediciones de pago.",
           "Los Desktop Editors gratuitos son una app aparte que, según el README, puede usar tus propias claves o modelos locales.",
           "La última versión es v10.0.0 del 12 de octubre de 2026; el último push del repositorio fue el 13 de noviembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en el repositorio, el README, el centro de ayuda y el sitio; no se ha probado ONLYOFFICE Docs de forma práctica."
+          }
         ]
       },
       "getIt": {
@@ -796,7 +953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Centro de ayuda: guía de Ollama](https://helpcenter.onlyoffice.com/es/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "El README da `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` para Community, con JWT activado por defecto; define tu propio JWT_SECRET y usa el mismo valor en tu integración. El centro de ayuda también documenta instalaciones en Linux y Windows, y la versión 10.0 mueve las instalaciones DEB y RPM al puerto 8083. Para la versión Docker indica una CPU de doble núcleo a 2 GHz, 4 GB de RAM, 40 GB de disco libre y 4 GB de swap. Los editores están pensados para conectarse a una plataforma como ONLYOFFICE Workspace o a uno de los más de 50 conectores que cita el README. PromptQuorum no ejecutó el instalador."
+        "note": "El README da `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` para Community, con JWT activado por defecto; define tu propio JWT_SECRET y usa el mismo valor en tu integración. El centro de ayuda también documenta instalaciones en Linux y Windows, y la versión 10.0 mueve las instalaciones DEB y RPM al puerto 8083. Para la versión Docker indica una CPU de doble núcleo a 2 GHz, 4 GB de RAM, 40 GB de disco libre y 4 GB de swap. Los editores están pensados para conectarse a una plataforma como ONLYOFFICE Workspace o a uno de los más de 50 conectores que cita el README."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -845,6 +1002,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "En cuanto a la IA, la versión 10.0 añade una pestaña de herramientas de IA, y el README dice que puedes conectar cualquier modelo, también locales, con las herramientas de IA instaladas por separado en la versión de código abierto. El README describe las herramientas de IA como resumir, reescribir, traducir y analizar contenido dentro de los documentos. Como Docs es un editor de oficina, solo esta conexión de IA lo lleva a un directorio de IA local."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Servidor (Docker):** CPU de doble núcleo a 2 GHz, 4 GB de RAM, 40 GB libres y 4 GB de swap en un Linux amd64 o arm64 ([centro de ayuda](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Modelo local con Ollama:** el centro de ayuda indica 8 GB de RAM para 7B, 16 GB para 13B y 64 GB para 70B ([guía](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Tarjeta gráfica:** recomendable para una velocidad aceptable; solo con CPU es mucho más lento según la misma guía."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar ONLYOFFICE Docs con Ollama",
+        "numberedItems": [
+          "**Arranca el servidor:** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, con tu propio secreto.",
+          "**Conecta tu plataforma** con un conector como Nextcloud, Moodle u Odoo, usando el mismo secreto JWT.",
+          "**Instala Ollama,** define `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` y `OLLAMA_CONTEXT_LENGTH=32768` y reinícialo ([guía](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Descarga un modelo,** por ejemplo con `ollama run llama3.2`.",
+          "**Añade el complemento de IA,** abre la pestaña IA, Ajustes, editar modelos y añadir; elige Ollama y `http://localhost:11434`.",
+          "**Asigna el modelo** a tareas como texto, imágenes o ayuda con código."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos y configuración local",
@@ -878,17 +1056,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Resumir, reescribir o traducir** texto dentro del documento con las herramientas de IA.",
+          "**Coeditar en equipo** con comentarios, control de cambios e historial de versiones.",
+          "**Trabajar con PDF y formularios** en los mismos editores.",
+          "**Añadir edición a una plataforma existente** con un conector como Nextcloud."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**El sitio web de ONLYOFFICE dice que puedes desplegar ONLYOFFICE y sus conexiones de IA por completo dentro de tu propia infraestructura para que ningún dato tenga que salir de tu red; PromptQuorum no lo verificó ni inspeccionó el tráfico de red.** Con un proveedor de IA en la nube, el texto que envías a las herramientas de IA va a ese proveedor."
+          "**El sitio web de ONLYOFFICE dice que puedes desplegar ONLYOFFICE y sus conexiones de IA por completo dentro de tu propia infraestructura para que ningún dato tenga que salir de tu red.** Con un proveedor de IA en la nube, el texto que envías a las herramientas de IA va a ese proveedor."
         ],
         "items": [
-          "La [política de privacidad](https://www.onlyoffice.com/privacy) que PromptQuorum leyó la emite Ascensio System SIA y cubre su sitio web y servicios relacionados; no describe qué hace con tus documentos un servidor Docs autoalojado.",
+          "La [política de privacidad](https://www.onlyoffice.com/privacy) la emite Ascensio System SIA y cubre su sitio web y servicios relacionados; no describe qué hace con tus documentos un servidor Docs autoalojado.",
           "La versión 10.0 activa JWT por defecto; el README indica definir tu propio JWT_SECRET y usar el mismo valor en tu integración; de lo contrario, el contenedor genera uno aleatorio.",
           "El README cita más de 40 correcciones de seguridad en 10.0 y dice que las compilaciones Enterprise y Developer ahora usan Node.js 24.22.1, con ramas de corrección 10.0.2 y 9.4.2 para versiones anteriores; un servidor autoalojado necesita actualizaciones periódicas.",
           "El valor de OLLAMA_ORIGINS del centro de ayuda admite cualquier origen http, https u onlyoffice, así que deja el puerto de Ollama accesible solo desde equipos de confianza."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Arrancar sin tu propio JWT_SECRET.** Un secreto aleatorio cambia al reiniciar y rompe las integraciones ([centro de ayuda](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Usar localhost para Ollama si Docs va en un contenedor.** Usa una dirección accesible para navegador y servidor ([guía](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Dejar una ventana de contexto pequeña.** El chat de IA necesita una grande; la guía fija 32768 tokens.",
+          "**Abrir el puerto de Ollama a cualquiera.** Con `OLLAMA_HOST=0.0.0.0` acepta conexiones sin contraseña: limítalo a una red de confianza.",
+          "**No montar volúmenes.** Son necesarios para conservar los datos entre reinicios ([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -936,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Incluye IA?",
-            "a": "Según el README, la versión de código abierto instala las herramientas de IA por separado, pero su tabla de ediciones incluye las herramientas de IA en el editor y los modelos locales o sin conexión solo para Enterprise y Developer. PromptQuorum no pudo conciliar ambas cosas con las fuentes, así que comprueba tu edición y la documentación del complemento antes de depender de ello."
+            "a": "Según el README, la versión de código abierto instala las herramientas de IA por separado, pero su tabla de ediciones incluye las herramientas de IA en el editor y los modelos locales o sin conexión solo para Enterprise y Developer. Comprueba tu edición y la documentación del complemento antes de depender de ello."
           },
           {
             "q": "¿Puedo usarlo sin la parte de IA?",
@@ -953,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "ONLYOFFICE Docs encaja con equipos que ya quieren alojar sus propios editores de oficina y desean probar a dirigir las herramientas de IA de los editores a Ollama, LM Studio o LocalAI.",
-          "Las reservas: Docs es un servidor ofimático, no un producto de IA; las fuentes discrepan sobre qué edición incluye herramientas de IA; Community no tiene soporte garantizado y se recomienda hasta 20 usuarios; un servidor autoalojado necesita actualizaciones de seguridad periódicas; y PromptQuorum no lo probó."
+          "Las reservas: Docs es un servidor ofimático, no un producto de IA; las fuentes discrepan sobre qué edición incluye herramientas de IA; Community no tiene soporte garantizado y se recomienda hasta 20 usuarios; un servidor autoalojado necesita actualizaciones de seguridad periódicas."
         ]
       },
       "sources": {
@@ -979,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -987,11 +1186,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-fr.webp",
-    "title": "Test d’ONLYOFFICE Docs : éditeurs bureautiques auto-hébergés et connexion à l’IA locale",
-    "seoTitle": "Test d’ONLYOFFICE Docs : auto-hébergé et IA locale",
-    "intro": "ONLYOFFICE Docs est un serveur d’éditeurs auto-hébergé pour documents, feuilles de calcul, présentations et PDF. Ce n’est pas un produit d’IA : son lien avec l’IA locale passe par un module d’IA qui peut connecter les éditeurs à Ollama, LM Studio ou LocalAI. Ce test couvre l’installation, la connexion à l’IA, le traitement des données, les limites des éditions et les alternatives.",
-    "metaDescription": "ONLYOFFICE Docs est un serveur d’éditeurs auto-hébergé (Community sous AGPL-3.0). Son module d’IA utilise des modèles locaux via Ollama ou LM Studio.",
-    "twitterDescription": "Test d’ONLYOFFICE Docs : éditeurs bureautiques auto-hébergés dont le module d’IA peut utiliser des modèles locaux via Ollama ou LM Studio. Sources vérifiées, non testé en pratique.",
+    "title": "ONLYOFFICE Docs Review : bureautique hébergée, IA locale",
+    "seoTitle": "ONLYOFFICE Docs Review : bureautique hébergée, IA locale",
+    "intro": "ONLYOFFICE Docs est un serveur d’éditeurs auto-hébergé pour documents, feuilles de calcul, présentations et PDF. Ce n’est pas un produit d’IA : son lien avec l’IA locale passe par un module d’IA qui peut connecter les éditeurs à Ollama, LM Studio ou LocalAI. Cet article couvre l’installation, la connexion à l’IA, le traitement des données, les limites des éditions et les alternatives.",
+    "metaDescription": "ONLYOFFICE Docs : coédition sur votre propre serveur et modèle local via Ollama ou LM Studio. Installation, matériel, éditions et alternatives.",
+    "twitterDescription": "ONLYOFFICE Docs : coédition sur votre propre serveur et modèle local via Ollama ou LM Studio. Installation, matériel, éditions et alternatives.",
     "audience": "Administrateurs et petites équipes qui veulent déjà héberger leurs éditeurs bureautiques et pointer les outils d’IA des éditeurs vers un modèle local, en acceptant que les fonctions d’IA dépendent de l’édition et du module.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1006,11 +1205,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs est un serveur d’éditeurs auto-hébergé pour documents, feuilles de calcul, présentations et PDF (sous AGPL-3.0 dans l’édition Community gratuite) et n’entre dans un annuaire d’IA locale que par son module d’IA, que le centre d’aide documente pour Ollama, LM Studio et LocalAI.** Docs lui-même est un éditeur bureautique, pas un produit d’IA. Le tableau des éditions du README réserve les outils d’IA dans l’éditeur et les modèles locaux ou hors ligne à Enterprise et Developer, alors que sa section « What’s new » dit que la version open source installe les outils d’IA séparément. Ce test s’appuie sur le dépôt, le README, le centre d’aide et le site web, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Avec ONLYOFFICE Docs, votre équipe coédite documents, feuilles de calcul, présentations et PDF sur son propre serveur, et le module d’IA peut relier les éditeurs à un modèle local via Ollama, LM Studio ou LocalAI.** **L’édition Community est gratuite sous AGPL-3.0. Le tableau des éditions du README place les outils d’IA de l’éditeur dans les éditions payantes, tandis que les notes de la 10.0 indiquent que la version open source les installe séparément.**",
     "quickAnswerTop": {
       "fr": {
-        "question": "ONLYOFFICE Docs peut-il utiliser des modèles d’IA locaux ?",
-        "answer": "Selon le centre d’aide, oui : le module d’IA peut ajouter Ollama (URL par défaut http://localhost:11434), LM Studio ou LocalAI comme fournisseurs. Le tableau des éditions du README réserve les outils d’IA et les modèles locaux à Enterprise et Developer, alors que sa section « What’s new » dit que la version open source installe les outils d’IA séparément ; vérifiez donc ce qui s’applique à votre édition.",
+        "question": "Pourquoi essayer ONLYOFFICE Docs ?",
+        "answer": "Parce que vous coéditez vos fichiers bureautiques sur votre serveur et pouvez diriger le module d’IA vers un modèle que vous exploitez, de sorte que le texte va à votre modèle plutôt qu’à un fournisseur cloud. Le centre d’aide documente Ollama (URL par défaut http://localhost:11434), LM Studio et LocalAI.",
         "bullets": [
           "Community est gratuite sous AGPL-3.0 et s’installe avec une seule commande Docker ; le README recommande jusqu’à 20 utilisateurs et ne promet aucun délai de réponse du support.",
           "Pour Ollama, le centre d’aide indique de définir OLLAMA_ORIGINS sur http://*,https://*,onlyoffice://* afin que les éditeurs puissent l’atteindre.",
@@ -1037,12 +1236,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Matériel requis",
+        "anchor": "requirements"
+      },
+      {
+        "label": "Installer ONLYOFFICE Docs avec Ollama",
+        "anchor": "setup"
+      },
+      {
         "label": "Modèles et installation locale",
         "anchor": "local-setup"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1086,6 +1301,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "IA : le module prend en charge Ollama, LM Studio et LocalAI ; selon le README, la version open source installe les outils d’IA séparément, mais son tableau des éditions ne les liste que pour les éditions payantes.",
           "Les Desktop Editors gratuits sont une application distincte qui, selon le README, peut utiliser vos propres clés ou des modèles locaux.",
           "La dernière version est v10.0.0 du 12 octobre 2026 ; le dernier push du dépôt date du 13 novembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "D’après le dépôt, le README, le centre d’aide et le site ; ONLYOFFICE Docs n’a pas été essayé en pratique."
+          }
         ]
       },
       "getIt": {
@@ -1120,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Centre d’aide : guide Ollama](https://helpcenter.onlyoffice.com/fr/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "Le README donne `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` pour Community, avec JWT activé par défaut ; définissez votre propre JWT_SECRET et utilisez la même valeur dans votre intégration. Le centre d’aide documente aussi des installations sous Linux et Windows, et la version 10.0 déplace les installations DEB et RPM vers le port 8083. Pour la version Docker, il indique un processeur double cœur à 2 GHz, 4 Go de RAM, 40 Go d’espace disque libre et 4 Go de swap. Les éditeurs sont prévus pour être connectés à une plateforme comme ONLYOFFICE Workspace ou à l’un des plus de 50 connecteurs cités dans le README. PromptQuorum n’a pas exécuté l’installateur."
+        "note": "Le README donne `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` pour Community, avec JWT activé par défaut ; définissez votre propre JWT_SECRET et utilisez la même valeur dans votre intégration. Le centre d’aide documente aussi des installations sous Linux et Windows, et la version 10.0 déplace les installations DEB et RPM vers le port 8083. Pour la version Docker, il indique un processeur double cœur à 2 GHz, 4 Go de RAM, 40 Go d’espace disque libre et 4 Go de swap. Les éditeurs sont prévus pour être connectés à une plateforme comme ONLYOFFICE Workspace ou à l’un des plus de 50 connecteurs cités dans le README."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1169,6 +1390,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Côté IA, la version 10.0 ajoute un onglet d’outils d’IA, et le README dit que vous pouvez connecter n’importe quel modèle, y compris local, les outils d’IA étant installés séparément dans la version open source. Le README décrit les outils d’IA comme résumer, réécrire, traduire et analyser le contenu des documents. Comme Docs est un éditeur bureautique, seule cette connexion à l’IA le fait entrer dans un annuaire d’IA locale."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "Matériel requis",
+        "items": [
+          "**Serveur (Docker) :** processeur double cœur à 2 GHz, 4 Go de RAM, 40 Go libres et 4 Go de swap sur un hôte Linux amd64 ou arm64 ([centre d’aide](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Modèle local avec Ollama :** le centre d’aide indique 8 Go de RAM pour un 7B, 16 Go pour un 13B et 64 Go pour un 70B ([guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Carte graphique :** recommandée pour une vitesse correcte ; en CPU seul, les réponses sont bien plus lentes selon le même guide."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer ONLYOFFICE Docs avec Ollama",
+        "numberedItems": [
+          "**Démarrez le serveur :** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, avec votre propre secret.",
+          "**Reliez votre plateforme** avec un connecteur, par exemple Nextcloud, Moodle ou Odoo, avec le même secret JWT.",
+          "**Installez Ollama,** définissez `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` et `OLLAMA_CONTEXT_LENGTH=32768`, puis redémarrez-le ([guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Téléchargez un modèle,** par exemple avec `ollama run llama3.2`.",
+          "**Ajoutez le module d’IA,** ouvrez l’onglet IA puis les réglages, modification des modèles, ajouter ; choisissez Ollama et `http://localhost:11434`.",
+          "**Attribuez le modèle** à des tâches : texte, images ou aide au code."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modèles et installation locale",
@@ -1202,17 +1444,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Résumer, reformuler ou traduire** un texte dans le document avec les outils d’IA.",
+          "**Coéditer en équipe** avec commentaires, suivi des modifications et historique.",
+          "**Travailler sur PDF et formulaires** dans les mêmes éditeurs.",
+          "**Ajouter l’édition à une plateforme existante** avec un connecteur comme Nextcloud."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Le site d’ONLYOFFICE indique que vous pouvez déployer ONLYOFFICE et ses connexions d’IA entièrement dans votre propre infrastructure, sans qu’aucune donnée ait à quitter votre réseau ; PromptQuorum ne l’a pas vérifié et n’a pas inspecté le trafic réseau.** Avec un fournisseur d’IA cloud, le texte envoyé aux outils d’IA part chez ce fournisseur."
+          "**Le site d’ONLYOFFICE indique que vous pouvez déployer ONLYOFFICE et ses connexions d’IA entièrement dans votre propre infrastructure, sans qu’aucune donnée ait à quitter votre réseau.** Avec un fournisseur d’IA cloud, le texte envoyé aux outils d’IA part chez ce fournisseur."
         ],
         "items": [
-          "La [politique de confidentialité](https://www.onlyoffice.com/privacy) lue par PromptQuorum est publiée par Ascensio System SIA et couvre son site web et ses services associés ; elle ne décrit pas ce que fait un serveur Docs auto-hébergé de vos documents.",
+          "La [politique de confidentialité](https://www.onlyoffice.com/privacy), publiée par Ascensio System SIA, couvre son site web et ses services associés ; elle ne décrit pas ce que fait un serveur Docs auto-hébergé de vos documents.",
           "La version 10.0 active JWT par défaut ; le README indique de définir votre propre JWT_SECRET et d’utiliser la même valeur dans votre intégration, faute de quoi le conteneur en génère un aléatoire.",
           "Le README cite plus de 40 correctifs de sécurité dans la 10.0 et dit que les builds Enterprise et Developer tournent désormais sur Node.js 24.22.1, avec des branches de correctifs 10.0.2 et 9.4.2 pour les versions plus anciennes ; un serveur auto-hébergé exige des mises à jour régulières.",
           "La valeur OLLAMA_ORIGINS du centre d’aide autorise toute origine http, https ou onlyoffice ; ne laissez donc le port d’Ollama accessible qu’aux machines de confiance."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Démarrer sans votre propre JWT_SECRET.** Un secret aléatoire change au redémarrage et casse les intégrations ([centre d’aide](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Utiliser localhost pour Ollama quand Docs tourne dans un conteneur.** Prenez une adresse accessible au navigateur et au serveur ([guide](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Garder une petite fenêtre de contexte.** Le chat IA en demande une grande ; le guide règle 32768 jetons.",
+          "**Ouvrir le port d’Ollama à tous.** Avec `OLLAMA_HOST=0.0.0.0`, il accepte des connexions sans mot de passe : limitez-le à un réseau de confiance.",
+          "**Oublier les volumes.** Montez-les pour conserver les données entre redémarrages ([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -1260,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Inclut-il de l’IA ?",
-            "a": "Selon le README, la version open source installe les outils d’IA séparément, mais son tableau des éditions ne liste les outils d’IA dans l’éditeur et les modèles locaux ou hors ligne que pour Enterprise et Developer. PromptQuorum n’a pas pu concilier les deux à partir des sources ; vérifiez votre édition et la documentation du module avant de vous y fier."
+            "a": "Selon le README, la version open source installe les outils d’IA séparément, mais son tableau des éditions ne liste les outils d’IA dans l’éditeur et les modèles locaux ou hors ligne que pour Enterprise et Developer. Vérifiez votre édition et la documentation du module avant de vous y fier."
           },
           {
             "q": "Puis-je l’utiliser sans la partie IA ?",
@@ -1277,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "ONLYOFFICE Docs convient aux équipes qui veulent déjà héberger leurs propres éditeurs bureautiques et souhaitent essayer de pointer les outils d’IA des éditeurs vers Ollama, LM Studio ou LocalAI.",
-          "Les réserves : Docs est un serveur bureautique, pas un produit d’IA ; les sources divergent sur l’édition qui inclut les outils d’IA ; Community n’a pas de support garanti et est recommandée jusqu’à 20 utilisateurs ; un serveur auto-hébergé exige des mises à jour de sécurité régulières ; et PromptQuorum ne l’a pas testé."
+          "Les réserves : Docs est un serveur bureautique, pas un produit d’IA ; les sources divergent sur l’édition qui inclut les outils d’IA ; Community n’a pas de support garanti et est recommandée jusqu’à 20 utilisateurs ; un serveur auto-hébergé exige des mises à jour de sécurité régulières."
         ]
       },
       "sources": {
@@ -1296,14 +1559,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau avec agent d’IA intégré.",
+          "[GenOffice Review](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau avec agent d’IA intégré.",
           "[Avis sur Presenton](/fr/power-local-llm/presenton-review) — présentations générées par IA avec des modèles locaux.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1311,11 +1574,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-ja.webp",
-    "title": "ONLYOFFICE Docs レビュー：セルフホスト型オフィスエディタとローカルAI連携",
-    "seoTitle": "ONLYOFFICE Docs：セルフホストとローカルAI",
+    "title": "ONLYOFFICE Docsレビュー：ローカルAI対応",
+    "seoTitle": "ONLYOFFICE Docsレビュー：ローカルAI対応",
     "intro": "ONLYOFFICE Docsは、文書・表計算・プレゼン・PDFを扱うセルフホスト型のエディタサーバーです。AI製品ではなく、ローカルAIとの接点はAIプラグインで、エディタをOllama、LM Studio、LocalAIにつなげられます。このレビューでは、インストール、AI連携、データの扱い、エディションごとの制限、代替ツールを取り上げます。",
-    "metaDescription": "ONLYOFFICE Docsはセルフホスト型のオフィスエディタサーバーです（CommunityはAGPL-3.0）。AIプラグインでOllama、LM Studio、LocalAI経由のローカルモデルを利用できます。",
-    "twitterDescription": "ONLYOFFICE Docsレビュー：AIプラグインでOllamaやLM Studioのローカルモデルを使えるセルフホスト型オフィスエディタ。情報源を確認しましたが、実機では試していません。",
+    "metaDescription": "ONLYOFFICE Docsは自社サーバーで共同編集し、OllamaやLM Studioのモデルにつなげます。導入手順と要件を解説。",
+    "twitterDescription": "ONLYOFFICE Docsは自社サーバーで共同編集し、OllamaやLM Studioのモデルにつなげます。導入手順と要件を解説。",
     "audience": "すでにオフィスエディタを自前で運用したく、エディタのAI機能をローカルモデルに向けてみたい管理者や小規模チーム。AI機能がエディションとプラグインに左右されることを理解している方向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1330,11 +1593,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docsは、文書・表計算・プレゼン・PDF用のセルフホスト型エディタサーバー（無料のCommunity版はAGPL-3.0）で、ローカルAIディレクトリに載る理由はAIプラグインだけです。ヘルプセンターはOllama、LM Studio、LocalAIへの接続を解説しています。** Docs自体はオフィスエディタであり、AI製品ではありません。READMEのエディション表は、エディタ内のAIツールとローカル／オフラインモデルをEnterpriseとDeveloperのみに挙げていますが、「What’s new」には、オープンソース版ではAIツールを別途インストールするとあります。このレビューはリポジトリ、README、ヘルプセンター、公式サイトに基づくもので、実機での検証ではありません。",
+    "leadAnswerBlock": "**ONLYOFFICE Docsなら、文書・表計算・プレゼン・PDFを自社サーバーで共同編集でき、AIプラグインでOllama、LM Studio、LocalAI経由のローカルモデルに接続できます。** **Community版はAGPL-3.0で無料です。READMEのエディション表はエディタ内AIツールを有料版に挙げる一方、10.0の説明ではオープンソース版は別途インストールするとしています。**",
     "quickAnswerTop": {
       "ja": {
-        "question": "ONLYOFFICE Docsはローカルのモデルを使えますか。",
-        "answer": "ヘルプセンターによると、使えます。AIプラグインにOllama（既定のURLはhttp://localhost:11434）、LM Studio、LocalAIをプロバイダーとして追加できます。READMEのエディション表はAIツールとローカルモデルをEnterpriseとDeveloperのみに挙げる一方、「What’s new」はオープンソース版ではAIツールを別途インストールするとしているため、お使いのエディションでどちらが当てはまるか確認してください。",
+        "question": "ONLYOFFICE Docsを試す理由は？",
+        "answer": "自社サーバーでオフィス文書を共同編集でき、AIプラグインを自分で動かすモデルに向けられるため、テキストはクラウド事業者ではなく自分のモデルに送られます。ヘルプセンターはOllama（既定のURLはhttp://localhost:11434）、LM Studio、LocalAIを解説しています。",
         "bullets": [
           "CommunityはAGPL-3.0で無料、Dockerコマンド1つで導入できます。READMEは最大20ユーザーを推奨し、サポートの応答時間は約束していません。",
           "Ollamaを使う場合、ヘルプセンターはエディタから到達できるようOLLAMA_ORIGINSをhttp://*,https://*,onlyoffice://*に設定するよう案内しています。",
@@ -1361,12 +1624,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "必要なハードウェア",
+        "anchor": "requirements"
+      },
+      {
+        "label": "OllamaでONLYOFFICE Docsを使う手順",
+        "anchor": "setup"
+      },
+      {
         "label": "モデルとローカル設定",
         "anchor": "local-setup"
       },
       {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくあるミス",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1410,6 +1689,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI：プラグインはOllama、LM Studio、LocalAIに対応します。READMEはオープンソース版でAIツールを別途インストールするとしますが、エディション表では有料版のみに挙げています。",
           "無料のデスクトップエディタは別アプリで、READMEによれば自分のキーやローカルモデルを使えます。",
           "最新リリースは2026年10月12日のv10.0.0で、リポジトリの最終pushは2026年11月13日です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "リポジトリ、README、ヘルプセンター、公式サイトに基づきます。実機では検証していません。"
+          }
         ]
       },
       "getIt": {
@@ -1444,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[ヘルプセンター：Ollamaガイド](https://helpcenter.onlyoffice.com/ja/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "READMEはCommunity向けに`sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`を示しており、JWTは既定で有効です。独自のJWT_SECRETを設定し、連携側でも同じ値を使ってください。ヘルプセンターにはLinuxとWindowsへのインストールも記載があり、バージョン10.0ではDEBとRPMのインストールがポート8083に移りました。Docker版の要件として、2 GHzのデュアルコアCPU、RAM 4 GB、空きディスク40 GB、スワップ4 GBが挙げられています。エディタはONLYOFFICE WorkspaceやREADMEに記載の50以上のコネクタなど、プラットフォームに接続して使う想定です。PromptQuorumはインストーラーを実行していません。"
+        "note": "READMEはCommunity向けに`sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`を示しており、JWTは既定で有効です。独自のJWT_SECRETを設定し、連携側でも同じ値を使ってください。ヘルプセンターにはLinuxとWindowsへのインストールも記載があり、バージョン10.0ではDEBとRPMのインストールがポート8083に移りました。Docker版の要件として、2 GHzのデュアルコアCPU、RAM 4 GB、空きディスク40 GB、スワップ4 GBが挙げられています。エディタはONLYOFFICE WorkspaceやREADMEに記載の50以上のコネクタなど、プラットフォームに接続して使う想定です。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1493,6 +1778,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AIについては、バージョン10.0でAIツールのタブが加わり、READMEによればローカルモデルを含む任意のモデルに接続でき、オープンソース版ではAIツールを別途インストールします。READMEはAIツールを、文書内の内容の要約、書き換え、翻訳、分析と説明しています。Docsはオフィスエディタなので、このAI連携があって初めてローカルAIのディレクトリに載ります。"
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "必要なハードウェア",
+        "items": [
+          "**サーバー（Docker）：**2GHzのデュアルコアCPU、RAM 4GB、空きディスク40GB、スワップ4GB、amd64またはarm64のLinux（[ヘルプセンター](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)）。",
+          "**Ollamaのローカルモデル：**ヘルプセンターは7Bで8GB、13Bで16GB、70Bで64GBのRAMを挙げています（[手順](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)）。",
+          "**GPU：**実用的な速度には推奨。CPUのみでも動きますが、同ガイドによると応答はかなり遅くなります。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "OllamaでONLYOFFICE Docsを使う手順",
+        "numberedItems": [
+          "**サーバーを起動：**`sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`（秘密鍵は自分の値に）。",
+          "**プラットフォームを接続：**Nextcloud、Moodle、Odooなどのコネクタで、同じJWTの値を使います。",
+          "**Ollamaを導入し、**`OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"`と`OLLAMA_CONTEXT_LENGTH=32768`を設定して再起動します（[手順](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)）。",
+          "**モデルを取得：**例 `ollama run llama3.2`。",
+          "**AIプラグインを追加し、**AIタブの設定でAIモデルの編集から追加。Ollamaと`http://localhost:11434`を指定します。",
+          "**タスクに割り当て：**テキスト、画像、コーディング支援など。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "モデルとローカル設定",
@@ -1526,17 +1832,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**要約・書き換え・翻訳：**文書内でAIツールを使います。",
+          "**チームで共同編集：**コメント、変更履歴、版管理を利用します。",
+          "**PDFとフォーム：**同じエディタで扱えます。",
+          "**既存の基盤に編集機能を追加：**Nextcloudなどのコネクタを使います。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ONLYOFFICEの公式サイトは、ONLYOFFICEとそのAI連携を自社のインフラ内だけで展開でき、データがネットワークの外に出る必要はないと述べています。PromptQuorumはこれを検証しておらず、ネットワーク通信も調べていません。** クラウドのAIプロバイダーを使う場合、AIツールに送ったテキストはそのプロバイダーに渡ります。"
+          "**ONLYOFFICEの公式サイトは、ONLYOFFICEとそのAI連携を自社のインフラ内だけで展開でき、データがネットワークの外に出る必要はないと述べています。** クラウドのAIプロバイダーを使う場合、AIツールに送ったテキストはそのプロバイダーに渡ります。"
         ],
         "items": [
-          "PromptQuorumが読んだ[プライバシーポリシー](https://www.onlyoffice.com/privacy)はAscensio System SIAが発行したもので、同社のウェブサイトと関連サービスを対象としています。セルフホストしたDocsサーバーが文書をどう扱うかは書かれていません。",
+          "[プライバシーポリシー](https://www.onlyoffice.com/privacy)はAscensio System SIAが発行したもので、同社のウェブサイトと関連サービスを対象としています。セルフホストしたDocsサーバーが文書をどう扱うかは書かれていません。",
           "バージョン10.0ではJWTが既定で有効です。READMEは独自のJWT_SECRETを設定し、連携側で同じ値を使うよう求めており、未設定の場合はコンテナがランダムな値を生成します。",
           "READMEは10.0で40件以上のセキュリティ修正があったと述べ、EnterpriseとDeveloperのビルドはNode.js 24.22.1で動き、旧バージョン向けに10.0.2と9.4.2の修正ブランチがあるとしています。セルフホストのサーバーには定期的な更新が必要です。",
           "ヘルプセンターのOLLAMA_ORIGINSの値は、あらゆるhttp、https、onlyofficeのオリジンを許可するため、Ollamaのポートは信頼できるマシンからのみ到達できるようにしてください。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるミス",
+        "items": [
+          "**JWT_SECRETを指定しない。**ランダムな値は再起動で変わり、連携が切れます（[ヘルプセンター](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)）。",
+          "**コンテナ内のDocsからlocalhostのOllamaを指定する。**ブラウザとサーバーの両方から届くアドレスにします（[手順](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)）。",
+          "**コンテキストを小さいままにする。**AIチャットには大きな値が必要で、ガイドは32768トークンにしています。",
+          "**Ollamaのポートを誰にでも開く。**`OLLAMA_HOST=0.0.0.0`はパスワードなしで接続を受けるため、信頼できるネットワークに限定します。",
+          "**ボリュームをマウントしない。**再起動後もデータを保つには必要です（[README](https://github.com/ONLYOFFICE/DocumentServer#readme)）。"
         ]
       },
       "vsAlternatives": {
@@ -1584,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AI機能は含まれていますか。",
-            "a": "READMEはオープンソース版でAIツールを別途インストールするとしていますが、エディション表ではエディタ内のAIツールとローカル／オフラインモデルをEnterpriseとDeveloperのみに挙げています。PromptQuorumは情報源からこの食い違いを解消できなかったため、利用前にエディションとプラグインのドキュメントを確認してください。"
+            "a": "READMEはオープンソース版でAIツールを別途インストールするとしていますが、エディション表ではエディタ内のAIツールとローカル／オフラインモデルをEnterpriseとDeveloperのみに挙げています。利用前にエディションとプラグインのドキュメントを確認してください。"
           },
           {
             "q": "AI部分なしでも使えますか。",
@@ -1601,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "ONLYOFFICE Docsは、すでにオフィスエディタを自前で運用したく、エディタのAIツールをOllama、LM Studio、LocalAIに向けて試したいチームに向いています。",
-          "注意点は次のとおりです。Docsはオフィスサーバーであり、AI製品ではないこと、AIツールをどのエディションが含むかについて情報源の記述が食い違うこと、Communityには保証されたサポートがなく推奨は20ユーザーまでであること、セルフホストのサーバーには定期的なセキュリティ更新が要ること、そしてPromptQuorumが試していないことです。"
+          "注意点は次のとおりです。Docsはオフィスサーバーであり、AI製品ではないこと、AIツールをどのエディションが含むかについて情報源の記述が食い違うこと、Communityには保証されたサポートがなく推奨は20ユーザーまでであること、セルフホストのサーバーには定期的なセキュリティ更新が要ることです。"
         ]
       },
       "sources": {
@@ -1627,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1635,11 +1962,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-zh.webp",
-    "title": "ONLYOFFICE Docs 评测：自托管办公编辑器及其本地AI连接",
-    "seoTitle": "ONLYOFFICE Docs 评测：自托管办公编辑器与本地AI",
+    "title": "ONLYOFFICE Docs 评测：本地 AI 自托管办公",
+    "seoTitle": "ONLYOFFICE Docs 评测：本地 AI 自托管办公",
     "intro": "ONLYOFFICE Docs 是用于文档、表格、演示文稿和 PDF 的自托管编辑器服务器。它本身不是 AI 产品，与本地 AI 的关联在于 AI 插件，该插件可让编辑器连接 Ollama、LM Studio 或 LocalAI。本评测涵盖安装、AI 连接、数据处理、各版本限制和替代方案。",
-    "metaDescription": "ONLYOFFICE Docs 是自托管办公编辑器服务器（Community 版采用 AGPL-3.0）。其 AI 插件可通过 Ollama、LM Studio 或 LocalAI 使用本地模型。",
-    "twitterDescription": "ONLYOFFICE Docs 评测：自托管办公编辑器，其 AI 插件可通过 Ollama 或 LM Studio 使用本地模型。已核对资料来源，未进行实际测试。",
+    "metaDescription": "ONLYOFFICE Docs 可在自己的服务器上协同编辑，并通过 Ollama 或 LM Studio 连接本地模型。含安装与硬件要求。",
+    "twitterDescription": "ONLYOFFICE Docs 可在自己的服务器上协同编辑，并通过 Ollama 或 LM Studio 连接本地模型。含安装与硬件要求。",
     "audience": "本来就想自己托管办公编辑器、并希望把编辑器的 AI 工具指向本地模型的管理员和小团队，且能接受 AI 功能取决于版本和插件。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1654,11 +1981,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs 是用于文档、表格、演示文稿和 PDF 的自托管编辑器服务器（免费的 Community 版采用 AGPL-3.0），它之所以能进入本地 AI 目录，只因其 AI 插件；帮助中心记录了该插件对 Ollama、LM Studio 和 LocalAI 的支持。** Docs 本身是办公编辑器，不是 AI 产品。README 的版本表只在 Enterprise 和 Developer 中列出编辑器内的 AI 工具和本地或离线模型，而其“What’s new”部分称开源版需单独安装 AI 工具。本评测基于代码仓库、README、帮助中心和官网，并非实际测试。",
+    "leadAnswerBlock": "**ONLYOFFICE Docs 让团队在自己的服务器上协同编辑文档、表格、演示文稿和 PDF，其 AI 插件可通过 Ollama、LM Studio 或 LocalAI 把编辑器连接到本地模型。** **Community 版按 AGPL-3.0 免费提供。README 版本表把编辑器内 AI 工具列在付费版，而 10.0 说明称开源版需单独安装。**",
     "quickAnswerTop": {
       "zh": {
-        "question": "ONLYOFFICE Docs 能使用本地AI模型吗？",
-        "answer": "据帮助中心，可以：AI 插件可添加 Ollama（默认地址 http://localhost:11434）、LM Studio 或 LocalAI 作为提供商。README 的版本表只在 Enterprise 和 Developer 中列出 AI 工具和本地模型，而其“What’s new”部分称开源版需单独安装 AI 工具，因此请确认适用于您所用版本的是哪一种。",
+        "question": "为什么值得试试 ONLYOFFICE Docs？",
+        "answer": "因为你可以在自己的服务器上协同编辑办公文件，并把 AI 插件指向自己运行的模型，文本发给你的模型而非云端提供商。帮助中心记录了 Ollama（默认地址 http://localhost:11434）、LM Studio 和 LocalAI。",
         "bullets": [
           "Community 版采用 AGPL-3.0，免费，一条 Docker 命令即可安装；README 建议最多 20 名用户，且不承诺支持响应时间。",
           "使用 Ollama 时，帮助中心要求把 OLLAMA_ORIGINS 设为 http://*,https://*,onlyoffice://*，以便编辑器访问。",
@@ -1685,12 +2012,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "硬件要求",
+        "anchor": "requirements"
+      },
+      {
+        "label": "用 Ollama 配置 ONLYOFFICE Docs",
+        "anchor": "setup"
+      },
+      {
         "label": "模型与本地设置",
         "anchor": "local-setup"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
         "label": "隐私与局限",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1734,6 +2077,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI：插件支持 Ollama、LM Studio 和 LocalAI；README 称开源版需单独安装 AI 工具，但其版本表只在付费版本中列出这些工具。",
           "免费的桌面编辑器是另一款应用，README 称它可使用您自己的密钥或本地模型。",
           "最新发布为 2026年10月12日的 v10.0.0；仓库最近一次推送在 2026年11月13日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据代码仓库、README、帮助中心和官网撰写；未对 ONLYOFFICE Docs 进行实际测试。"
+          }
         ]
       },
       "getIt": {
@@ -1768,7 +2117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[帮助中心：Ollama 指南](https://helpcenter.onlyoffice.com/zh/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "README 给出的 Community 命令为 `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`，JWT 默认启用；请设置自己的 JWT_SECRET，并在集成中使用相同的值。帮助中心还记录了 Linux 和 Windows 上的安装，10.0 版把 DEB 和 RPM 安装改到 8083 端口。对 Docker 版，它列出 2 GHz 双核 CPU、4 GB 内存、40 GB 可用磁盘和 4 GB 交换空间。编辑器需连接到平台使用，例如 ONLYOFFICE Workspace 或 README 中提到的 50 多个连接器之一。PromptQuorum 未运行安装程序。"
+        "note": "README 给出的 Community 命令为 `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`，JWT 默认启用；请设置自己的 JWT_SECRET，并在集成中使用相同的值。帮助中心还记录了 Linux 和 Windows 上的安装，10.0 版把 DEB 和 RPM 安装改到 8083 端口。对 Docker 版，它列出 2 GHz 双核 CPU、4 GB 内存、40 GB 可用磁盘和 4 GB 交换空间。编辑器需连接到平台使用，例如 ONLYOFFICE Workspace 或 README 中提到的 50 多个连接器之一。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1817,6 +2166,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "在 AI 方面，10.0 版新增了 AI 工具选项卡，README 称可连接任何模型，包括本地模型，开源版需单独安装 AI 工具。README 把 AI 工具描述为对文档内容进行摘要、改写、翻译和分析。由于 Docs 是办公编辑器，只有这一 AI 连接才使它进入本地 AI 目录。"
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "硬件要求",
+        "items": [
+          "**服务器（Docker）：**2 GHz 双核 CPU、4 GB 内存、40 GB 可用磁盘、4 GB 交换空间，amd64 或 arm64 Linux（[帮助中心](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)）。",
+          "**Ollama 本地模型：**帮助中心给出 7B 需 8 GB、13B 需 16 GB、70B 需 64 GB 内存（[指南](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)）。",
+          "**显卡：**要有可接受的速度建议配备；指南称仅用 CPU 会慢很多。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "用 Ollama 配置 ONLYOFFICE Docs",
+        "numberedItems": [
+          "**启动服务器：**`sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`，密钥换成你自己的。",
+          "**连接平台：**用 Nextcloud、Moodle、Odoo 等连接器，并使用同一 JWT 密钥。",
+          "**安装 Ollama，**设置 `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` 和 `OLLAMA_CONTEXT_LENGTH=32768` 后重启（[指南](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)）。",
+          "**下载模型，**例如 `ollama run llama3.2`。",
+          "**添加 AI 插件，**在 AI 选项卡的设置中编辑 AI 模型并添加，选择 Ollama 与 `http://localhost:11434`。",
+          "**分配任务：**文本、图像或编程辅助等。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "模型与本地设置",
@@ -1850,17 +2220,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**在文档内总结、改写或翻译**文本。",
+          "**团队协同编辑：**使用批注、修订和版本历史。",
+          "**处理 PDF 和表单，**无需换工具。",
+          "**给现有平台增加编辑功能，**例如通过 Nextcloud 连接器。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与局限",
         "content": [
-          "**ONLYOFFICE 官网称，您可以把 ONLYOFFICE 及其 AI 连接完全部署在自己的基础设施内，数据无需离开您的网络；PromptQuorum 未验证这一点，也未检查网络流量。** 使用云端 AI 提供商时，您发送给 AI 工具的文本会进入该提供商。"
+          "**ONLYOFFICE 官网称，您可以把 ONLYOFFICE 及其 AI 连接完全部署在自己的基础设施内，数据无需离开您的网络。** 使用云端 AI 提供商时，您发送给 AI 工具的文本会进入该提供商。"
         ],
         "items": [
-          "PromptQuorum 阅读的[隐私政策](https://www.onlyoffice.com/privacy)由 Ascensio System SIA 发布，涵盖其网站和相关服务，并未说明自托管的 Docs 服务器如何处理您的文档。",
+          "[隐私政策](https://www.onlyoffice.com/privacy)由 Ascensio System SIA 发布，涵盖其网站和相关服务，并未说明自托管的 Docs 服务器如何处理您的文档。",
           "10.0 版默认启用 JWT；README 要求设置自己的 JWT_SECRET 并在集成中使用相同的值，否则容器会生成一个随机值。",
           "README 称 10.0 修复了 40 多个安全问题，并称 Enterprise 和 Developer 构建现运行于 Node.js 24.22.1，旧版本另有 10.0.2 和 9.4.2 两个修复分支；自托管服务器需要定期更新。",
           "帮助中心给出的 OLLAMA_ORIGINS 值允许任何 http、https 或 onlyoffice 来源，因此请让 Ollama 端口只对您信任的机器开放。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**不设置自己的 JWT_SECRET。**随机密钥重启后会变化，导致集成中断（[帮助中心](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)）。",
+          "**Docs 在容器里却用 localhost 访问 Ollama。**应使用浏览器和服务器都能访问的地址（[指南](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)）。",
+          "**保留过小的上下文窗口。**AI 聊天需要大窗口，指南设为 32768 token。",
+          "**向所有人开放 Ollama 端口。**设置 `OLLAMA_HOST=0.0.0.0` 后连接无需密码，只应允许可信网络。",
+          "**不挂载数据卷。**要在重启后保留数据必须挂载（[README](https://github.com/ONLYOFFICE/DocumentServer#readme)）。"
         ]
       },
       "vsAlternatives": {
@@ -1908,7 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "它包含 AI 功能吗？",
-            "a": "README 称开源版需单独安装 AI 工具，但其版本表只在 Enterprise 和 Developer 中列出编辑器内的 AI 工具和本地或离线模型。PromptQuorum 无法根据资料来源调和两者，因此请在依赖之前确认您的版本和插件文档。"
+            "a": "README 称开源版需单独安装 AI 工具，但其版本表只在 Enterprise 和 Developer 中列出编辑器内的 AI 工具和本地或离线模型。请在依赖之前确认您的版本和插件文档。"
           },
           {
             "q": "不使用 AI 部分也能用吗？",
@@ -1925,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "ONLYOFFICE Docs 适合本来就想自己托管办公编辑器、并希望尝试把编辑器的 AI 工具指向 Ollama、LM Studio 或 LocalAI 的团队。",
-          "需要注意：Docs 是办公服务器，不是 AI 产品；资料来源对哪个版本包含 AI 工具的说法不一致；Community 版没有保证的支持，建议最多 20 名用户；自托管服务器需要定期安装安全更新；PromptQuorum 未对其进行测试。"
+          "需要注意：Docs 是办公服务器，不是 AI 产品；资料来源对哪个版本包含 AI 工具的说法不一致；Community 版没有保证的支持，建议最多 20 名用户；自托管服务器需要定期安装安全更新。"
         ]
       },
       "sources": {
@@ -1951,7 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1959,11 +2350,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-pt.webp",
-    "title": "Análise do ONLYOFFICE Docs: editores de escritório auto-hospedados e sua conexão com IA local",
-    "seoTitle": "Análise do ONLYOFFICE Docs: auto-hospedado e IA local",
+    "title": "Análise do ONLYOFFICE Docs: escritório próprio, IA local",
+    "seoTitle": "Análise do ONLYOFFICE Docs: escritório próprio, IA local",
     "intro": "O ONLYOFFICE Docs é um servidor de editores auto-hospedado para documentos, planilhas, apresentações e PDFs. Não é um produto de IA: sua ligação com a IA local é um plugin de IA que pode conectar os editores ao Ollama, ao LM Studio ou ao LocalAI. Esta análise cobre instalação, conexão com a IA, tratamento de dados, limites por edição e alternativas.",
-    "metaDescription": "O ONLYOFFICE Docs é um servidor de editores auto-hospedado (Community sob AGPL-3.0). O plugin de IA usa modelos locais via Ollama ou LM Studio.",
-    "twitterDescription": "Análise do ONLYOFFICE Docs: editores de escritório auto-hospedados cujo plugin de IA pode usar modelos locais via Ollama ou LM Studio. Fontes conferidas, sem teste prático.",
+    "metaDescription": "No ONLYOFFICE Docs você coedita no seu próprio servidor e conecta um modelo local via Ollama ou LM Studio. Instalação, hardware, edições e alternativas.",
+    "twitterDescription": "No ONLYOFFICE Docs você coedita no seu próprio servidor e conecta um modelo local via Ollama ou LM Studio. Instalação, hardware, edições e alternativas.",
     "audience": "Administradores e equipes pequenas que já querem hospedar seus próprios editores de escritório e desejam apontar as ferramentas de IA dos editores para um modelo local, aceitando que os recursos de IA dependem da edição e do plugin.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1978,11 +2369,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O ONLYOFFICE Docs é um servidor de editores auto-hospedado para documentos, planilhas, apresentações e PDFs (sob AGPL-3.0 na edição Community gratuita) e só entra em um diretório de IA local pelo plugin de IA, que a central de ajuda documenta para Ollama, LM Studio e LocalAI.** O Docs em si é um editor de escritório, não um produto de IA. A tabela de edições do README lista as ferramentas de IA no editor e os modelos locais ou offline apenas para Enterprise e Developer, enquanto a seção «What’s new» diz que a versão de código aberto instala as ferramentas de IA separadamente. Esta análise se baseia no repositório, no README, na central de ajuda e no site, não em testes práticos.",
+    "leadAnswerBlock": "**Com o ONLYOFFICE Docs, sua equipe coedita documentos, planilhas, apresentações e PDFs no próprio servidor, e o plugin de IA pode conectar os editores a um modelo local via Ollama, LM Studio ou LocalAI.** **A edição Community é gratuita sob AGPL-3.0. A tabela de edições do README coloca as ferramentas de IA do editor nas edições pagas, enquanto as notas da 10.0 dizem que a versão de código aberto as instala separadamente.**",
     "quickAnswerTop": {
       "pt": {
-        "question": "O ONLYOFFICE Docs pode usar modelos de IA locais?",
-        "answer": "Segundo a central de ajuda, sim: o plugin de IA pode adicionar Ollama (URL padrão http://localhost:11434), LM Studio ou LocalAI como provedores. A tabela de edições do README lista ferramentas de IA e modelos locais apenas para Enterprise e Developer, enquanto a seção «What’s new» diz que a versão de código aberto instala as ferramentas de IA separadamente; confira qual vale para a sua edição.",
+        "question": "Por que experimentar o ONLYOFFICE Docs?",
+        "answer": "Porque você coedita arquivos de escritório no seu servidor e pode apontar o plugin de IA para um modelo que você mesmo roda, então o texto vai para o seu modelo e não para um provedor na nuvem. A central de ajuda documenta Ollama (URL padrão http://localhost:11434), LM Studio e LocalAI.",
         "bullets": [
           "A Community é gratuita sob AGPL-3.0 e se instala com um único comando Docker; o README recomenda até 20 usuários e não promete tempo de resposta do suporte.",
           "Para o Ollama, a central de ajuda manda definir OLLAMA_ORIGINS como http://*,https://*,onlyoffice://* para que os editores o alcancem.",
@@ -2009,12 +2400,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "requirements"
+      },
+      {
+        "label": "Como instalar o ONLYOFFICE Docs com Ollama",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos e configuração local",
         "anchor": "local-setup"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2058,6 +2465,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "IA: o plugin oferece suporte a Ollama, LM Studio e LocalAI; segundo o README, a versão de código aberto instala as ferramentas de IA separadamente, mas a tabela de edições só as lista nas edições pagas.",
           "Os Desktop Editors gratuitos são um aplicativo à parte que, segundo o README, pode usar suas próprias chaves ou modelos locais.",
           "A versão mais recente é a v10.0.0, de 12 de outubro de 2026; o último push do repositório foi em 13 de novembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Baseado no repositório, no README, na central de ajuda e no site; o ONLYOFFICE Docs não foi testado na prática."
+          }
         ]
       },
       "getIt": {
@@ -2092,7 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Central de ajuda: guia do Ollama](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "O README traz `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` para a Community, com JWT ativo por padrão; defina seu próprio JWT_SECRET e use o mesmo valor na sua integração. A central de ajuda também documenta instalações em Linux e Windows, e a versão 10.0 move as instalações DEB e RPM para a porta 8083. Para a versão Docker, lista CPU de dois núcleos a 2 GHz, 4 GB de RAM, 40 GB de disco livre e 4 GB de swap. Os editores foram feitos para se conectar a uma plataforma como o ONLYOFFICE Workspace ou a um dos mais de 50 conectores citados no README. A PromptQuorum não executou o instalador."
+        "note": "O README traz `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` para a Community, com JWT ativo por padrão; defina seu próprio JWT_SECRET e use o mesmo valor na sua integração. A central de ajuda também documenta instalações em Linux e Windows, e a versão 10.0 move as instalações DEB e RPM para a porta 8083. Para a versão Docker, lista CPU de dois núcleos a 2 GHz, 4 GB de RAM, 40 GB de disco livre e 4 GB de swap. Os editores foram feitos para se conectar a uma plataforma como o ONLYOFFICE Workspace ou a um dos mais de 50 conectores citados no README."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2141,6 +2554,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Na parte de IA, a versão 10.0 adiciona uma aba de ferramentas de IA, e o README diz que é possível conectar qualquer modelo, inclusive locais, com as ferramentas de IA instaladas separadamente na versão de código aberto. O README descreve as ferramentas de IA como resumir, reescrever, traduzir e analisar o conteúdo dos documentos. Como o Docs é um editor de escritório, só essa conexão com a IA o coloca em um diretório de IA local."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Servidor (Docker):** CPU de dois núcleos a 2 GHz, 4 GB de RAM, 40 GB livres e 4 GB de swap num Linux amd64 ou arm64 ([central de ajuda](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Modelo local com Ollama:** a central de ajuda indica 8 GB de RAM para 7B, 16 GB para 13B e 64 GB para 70B ([guia](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Placa de vídeo:** recomendada para velocidade aceitável; só com CPU fica bem mais lento, segundo o mesmo guia."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o ONLYOFFICE Docs com Ollama",
+        "numberedItems": [
+          "**Inicie o servidor:** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`, com o seu próprio segredo.",
+          "**Conecte sua plataforma** com um conector como Nextcloud, Moodle ou Odoo, com o mesmo segredo JWT.",
+          "**Instale o Ollama,** defina `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` e `OLLAMA_CONTEXT_LENGTH=32768` e reinicie ([guia](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Baixe um modelo,** por exemplo com `ollama run llama3.2`.",
+          "**Adicione o plugin de IA,** abra a aba IA, Configurações, editar modelos e adicionar; escolha Ollama e `http://localhost:11434`.",
+          "**Atribua o modelo** a tarefas como texto, imagens ou ajuda com código."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos e configuração local",
@@ -2174,17 +2608,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Resumir, reescrever ou traduzir** texto dentro do documento com as ferramentas de IA.",
+          "**Coeditar em equipe** com comentários, controle de alterações e histórico de versões.",
+          "**Trabalhar com PDFs e formulários** nos mesmos editores.",
+          "**Adicionar edição a uma plataforma existente** com um conector como o Nextcloud."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O site do ONLYOFFICE diz que você pode implantar o ONLYOFFICE e suas conexões de IA inteiramente dentro da sua própria infraestrutura, sem que nenhum dado precise sair da sua rede; a PromptQuorum não verificou isso nem inspecionou o tráfego de rede.** Com um provedor de IA na nuvem, o texto enviado às ferramentas de IA vai para esse provedor."
+          "**O site do ONLYOFFICE diz que você pode implantar o ONLYOFFICE e suas conexões de IA inteiramente dentro da sua própria infraestrutura, sem que nenhum dado precise sair da sua rede.** Com um provedor de IA na nuvem, o texto enviado às ferramentas de IA vai para esse provedor."
         ],
         "items": [
-          "A [política de privacidade](https://www.onlyoffice.com/privacy) lida pela PromptQuorum é emitida pela Ascensio System SIA e cobre o site e serviços relacionados; ela não descreve o que um servidor Docs auto-hospedado faz com seus documentos.",
+          "A [política de privacidade](https://www.onlyoffice.com/privacy) é emitida pela Ascensio System SIA e cobre o site e serviços relacionados; ela não descreve o que um servidor Docs auto-hospedado faz com seus documentos.",
           "A versão 10.0 ativa o JWT por padrão; o README manda definir seu próprio JWT_SECRET e usar o mesmo valor na integração; caso contrário, o contêiner gera um aleatório.",
           "O README cita mais de 40 correções de segurança na 10.0 e diz que as compilações Enterprise e Developer agora rodam em Node.js 24.22.1, com ramos de correção 10.0.2 e 9.4.2 para versões mais antigas; um servidor auto-hospedado precisa de atualizações regulares.",
           "O valor de OLLAMA_ORIGINS da central de ajuda permite qualquer origem http, https ou onlyoffice; por isso, deixe a porta do Ollama acessível apenas a máquinas em que você confia."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Iniciar sem o seu próprio JWT_SECRET.** Um segredo aleatório muda ao reiniciar e quebra as integrações ([central de ajuda](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Usar localhost para o Ollama com o Docs num contêiner.** Use um endereço que o navegador e o servidor alcancem ([guia](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**Deixar uma janela de contexto pequena.** O chat de IA precisa de uma grande; o guia define 32768 tokens.",
+          "**Abrir a porta do Ollama para todos.** Com `OLLAMA_HOST=0.0.0.0` ele aceita conexões sem senha: limite a uma rede confiável.",
+          "**Não montar volumes.** Eles são necessários para manter os dados entre reinícios ([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -2232,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ele inclui IA?",
-            "a": "Segundo o README, a versão de código aberto instala as ferramentas de IA separadamente, mas a tabela de edições lista as ferramentas de IA no editor e os modelos locais ou offline apenas para Enterprise e Developer. A PromptQuorum não conseguiu conciliar os dois pontos com as fontes; confira sua edição e a documentação do plugin antes de depender disso."
+            "a": "Segundo o README, a versão de código aberto instala as ferramentas de IA separadamente, mas a tabela de edições lista as ferramentas de IA no editor e os modelos locais ou offline apenas para Enterprise e Developer. Confira sua edição e a documentação do plugin antes de depender disso."
           },
           {
             "q": "Posso usá-lo sem a parte de IA?",
@@ -2249,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O ONLYOFFICE Docs combina com equipes que já querem hospedar seus próprios editores de escritório e desejam experimentar apontar as ferramentas de IA dos editores para Ollama, LM Studio ou LocalAI.",
-          "As ressalvas: o Docs é um servidor de escritório, não um produto de IA; as fontes divergem sobre qual edição inclui ferramentas de IA; a Community não tem suporte garantido e é recomendada para até 20 usuários; um servidor auto-hospedado precisa de atualizações de segurança regulares; e a PromptQuorum não o testou."
+          "As ressalvas: o Docs é um servidor de escritório, não um produto de IA; as fontes divergem sobre qual edição inclui ferramentas de IA; a Community não tem suporte garantido e é recomendada para até 20 usuários; um servidor auto-hospedado precisa de atualizações de segurança regulares."
         ]
       },
       "sources": {
@@ -2275,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2283,11 +2738,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-ar.webp",
-    "title": "مراجعة ONLYOFFICE Docs: محررات مكتبية مستضافة ذاتياً واتصالها بالذكاء الاصطناعي المحلي",
-    "seoTitle": "مراجعة ONLYOFFICE Docs: استضافة ذاتية وذكاء محلي",
+    "title": "مراجعة ONLYOFFICE Docs: مكتب مستضاف بذكاء اصطناعي محلي",
+    "seoTitle": "مراجعة ONLYOFFICE Docs: مكتب مستضاف بذكاء اصطناعي محلي",
     "intro": "ONLYOFFICE Docs خادم محررات مستضاف ذاتياً للمستندات وجداول البيانات والعروض التقديمية وملفات PDF. هو ليس منتج ذكاء اصطناعي: صلته بالذكاء الاصطناعي المحلي تأتي عبر إضافة ذكاء اصطناعي تتيح ربط المحررات بـ Ollama أو LM Studio أو LocalAI. تغطي هذه المراجعة التثبيت واتصال الذكاء الاصطناعي ومعالجة البيانات وحدود الإصدارات والبدائل.",
-    "metaDescription": "ONLYOFFICE Docs خادم محررات مستضاف ذاتياً (إصدار Community برخصة AGPL-3.0). تستخدم إضافته للذكاء الاصطناعي نماذج محلية عبر Ollama أو LM Studio.",
-    "twitterDescription": "مراجعة ONLYOFFICE Docs: محررات مكتبية مستضافة ذاتياً تستطيع إضافة الذكاء الاصطناعي فيها استخدام نماذج محلية عبر Ollama أو LM Studio. المصادر مراجعة دون اختبار عملي.",
+    "metaDescription": "حرّر ملفاتك مع فريقك على خادمك عبر ONLYOFFICE Docs واربطه بنموذج محلي عبر Ollama أو LM Studio. الإعداد والعتاد والإصدارات والبدائل.",
+    "twitterDescription": "حرّر ملفاتك مع فريقك على خادمك عبر ONLYOFFICE Docs واربطه بنموذج محلي عبر Ollama أو LM Studio. الإعداد والعتاد والإصدارات والبدائل.",
     "audience": "المسؤولون والفرق الصغيرة الذين يريدون أصلاً استضافة محرراتهم المكتبية ويرغبون في توجيه أدوات الذكاء الاصطناعي في المحررات إلى نموذج محلي، ويقبلون أن ميزات الذكاء الاصطناعي تعتمد على الإصدار والإضافة.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2302,11 +2757,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs خادم محررات مستضاف ذاتياً للمستندات وجداول البيانات والعروض التقديمية وملفات PDF (برخصة AGPL-3.0 في إصدار Community المجاني)، ولا يدخل دليل الذكاء الاصطناعي المحلي إلا عبر إضافة الذكاء الاصطناعي التي يوثّقها مركز المساعدة مع Ollama وLM Studio وLocalAI.** وDocs نفسه محرر مكتبي لا منتج ذكاء اصطناعي. يُدرج جدول الإصدارات في README أدوات الذكاء الاصطناعي داخل المحرر والنماذج المحلية أو غير المتصلة لإصداري Enterprise وDeveloper فقط، بينما يقول قسم «What’s new» إن النسخة المفتوحة المصدر تثبّت أدوات الذكاء الاصطناعي بشكل منفصل. تعتمد هذه المراجعة على المستودع وREADME ومركز المساعدة والموقع، لا على اختبار عملي.",
+    "leadAnswerBlock": "**يتيح ONLYOFFICE Docs لفريقك التحرير المشترك للمستندات والجداول والعروض وملفات PDF على خادمكم، وتستطيع إضافة الذكاء الاصطناعي ربط المحررات بنموذج محلي عبر Ollama أو LM Studio أو LocalAI.** **إصدار Community مجاني برخصة AGPL-3.0. يدرج جدول الإصدارات في README أدوات الذكاء الاصطناعي داخل المحرر ضمن الإصدارات المدفوعة، بينما تقول ملاحظات 10.0 إن النسخة المفتوحة المصدر تثبّتها بشكل منفصل.**",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يستطيع ONLYOFFICE Docs استخدام نماذج ذكاء اصطناعي محلية؟",
-        "answer": "وفق مركز المساعدة، نعم: تستطيع إضافة الذكاء الاصطناعي إضافة Ollama (العنوان الافتراضي http://localhost:11434) أو LM Studio أو LocalAI بوصفها مزوّدين. يُدرج جدول الإصدارات في README أدوات الذكاء الاصطناعي والنماذج المحلية لإصداري Enterprise وDeveloper فقط، بينما يقول قسم «What’s new» إن النسخة المفتوحة المصدر تثبّت أدوات الذكاء الاصطناعي بشكل منفصل، فتحقق مما ينطبق على إصدارك.",
+        "question": "لماذا تجرّب ONLYOFFICE Docs؟",
+        "answer": "لأنك تحرّر ملفات المكتب مع فريقك على خادمك، ويمكنك توجيه إضافة الذكاء الاصطناعي إلى نموذج تشغّله بنفسك، فيذهب النص إلى نموذجك لا إلى مزوّد سحابي. ويوثّق مركز المساعدة Ollama (العنوان الافتراضي http://localhost:11434) وLM Studio وLocalAI.",
         "bullets": [
           "إصدار Community مجاني برخصة AGPL-3.0 ويُثبَّت بأمر Docker واحد؛ ويوصي README بما يصل إلى 20 مستخدماً ولا يعد بزمن استجابة للدعم.",
           "مع Ollama يطلب مركز المساعدة ضبط OLLAMA_ORIGINS على http://*,https://*,onlyoffice://* ليتمكن المحرران من الوصول إليه.",
@@ -2333,12 +2788,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "متطلبات العتاد",
+        "anchor": "requirements"
+      },
+      {
+        "label": "إعداد ONLYOFFICE Docs مع Ollama",
+        "anchor": "setup"
+      },
+      {
         "label": "النماذج والإعداد المحلي",
         "anchor": "local-setup"
       },
       {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2382,6 +2853,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الذكاء الاصطناعي: تدعم الإضافة Ollama وLM Studio وLocalAI؛ ويقول README إن النسخة المفتوحة تثبّت أدوات الذكاء الاصطناعي بشكل منفصل، لكن جدول الإصدارات يدرجها للإصدارات المدفوعة فقط.",
           "محررات سطح المكتب المجانية تطبيق منفصل يقول README إنه يستطيع استخدام مفاتيحك أو نماذج محلية.",
           "أحدث إصدار هو v10.0.0 بتاريخ 12 أكتوبر 2026، وآخر دفع إلى المستودع كان في 13 نوفمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "يستند إلى المستودع وREADME ومركز المساعدة والموقع؛ ولم يُختبر ONLYOFFICE Docs عملياً."
+          }
         ]
       },
       "getIt": {
@@ -2416,7 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[مركز المساعدة: دليل Ollama](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "يورد README الأمر `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` لإصدار Community، مع تفعيل JWT افتراضياً؛ عيّن JWT_SECRET خاصاً بك واستخدم القيمة نفسها في تكاملك. ويوثّق مركز المساعدة أيضاً التثبيت على Linux وWindows، وينقل الإصدار 10.0 تثبيتات DEB وRPM إلى المنفذ 8083. ولنسخة Docker يذكر معالجاً ثنائي النواة بتردد 2 GHz و4 GB من الذاكرة و40 GB من القرص الحر و4 GB من ذاكرة التبديل. والمحررات مصممة لتُربط بمنصة مثل ONLYOFFICE Workspace أو بأحد الموصّلات التي تزيد على 50 والمذكورة في README. ولم تشغّل PromptQuorum المثبّت."
+        "note": "يورد README الأمر `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver` لإصدار Community، مع تفعيل JWT افتراضياً؛ عيّن JWT_SECRET خاصاً بك واستخدم القيمة نفسها في تكاملك. ويوثّق مركز المساعدة أيضاً التثبيت على Linux وWindows، وينقل الإصدار 10.0 تثبيتات DEB وRPM إلى المنفذ 8083. ولنسخة Docker يذكر معالجاً ثنائي النواة بتردد 2 GHz و4 GB من الذاكرة و40 GB من القرص الحر و4 GB من ذاكرة التبديل. والمحررات مصممة لتُربط بمنصة مثل ONLYOFFICE Workspace أو بأحد الموصّلات التي تزيد على 50 والمذكورة في README."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2465,6 +2942,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "في جانب الذكاء الاصطناعي يضيف الإصدار 10.0 تبويب أدوات الذكاء الاصطناعي، ويقول README إنه يمكن ربط أي نموذج، ومنه المحلي، مع تثبيت أدوات الذكاء الاصطناعي بشكل منفصل في النسخة المفتوحة المصدر. ويصف README هذه الأدوات بأنها تلخيص المحتوى وإعادة صياغته وترجمته وتحليله داخل المستندات. ولأن Docs محرر مكتبي، فإن هذا الاتصال بالذكاء الاصطناعي وحده هو ما يدخله دليلاً للذكاء الاصطناعي المحلي."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**الخادم (Docker):** معالج ثنائي النواة بتردد 2 غيغاهرتز و4 غيغابايت ذاكرة و40 غيغابايت حرة و4 غيغابايت تبديل على Linux بمعمارية amd64 أو arm64 ([مركز المساعدة](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**نموذج محلي عبر Ollama:** يذكر مركز المساعدة 8 غيغابايت للنموذج 7B و16 للنموذج 13B و64 للنموذج 70B ([الدليل](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**بطاقة الرسوميات:** موصى بها لسرعة مقبولة؛ ويقول الدليل إن المعالج وحده أبطأ بكثير."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد ONLYOFFICE Docs مع Ollama",
+        "numberedItems": [
+          "**شغّل الخادم:** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`، بمفتاح خاص بك.",
+          "**اربط منصتك** بموصّل مثل Nextcloud أو Moodle أو Odoo مستخدماً مفتاح JWT نفسه.",
+          "**ثبّت Ollama** واضبط `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"` و`OLLAMA_CONTEXT_LENGTH=32768` ثم أعد تشغيله ([الدليل](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**نزّل نموذجاً،** مثلاً `ollama run llama3.2`.",
+          "**أضف إضافة الذكاء الاصطناعي،** وافتح تبويبها ثم الإعدادات وتحرير النماذج والإضافة، واختر Ollama و`http://localhost:11434`.",
+          "**عيّن النموذج** للمهام مثل النص أو الصور أو المساعدة البرمجية."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "النماذج والإعداد المحلي",
@@ -2498,17 +2996,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تلخيص النص أو إعادة صياغته أو ترجمته** داخل المستند.",
+          "**تحرير مشترك للفريق** مع التعليقات وتتبّع التغييرات وسجل الإصدارات.",
+          "**العمل على ملفات PDF والنماذج** في المحررات نفسها.",
+          "**إضافة التحرير إلى منصة قائمة** عبر موصّل مثل Nextcloud."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يقول موقع ONLYOFFICE إنه يمكنك نشر ONLYOFFICE واتصالات الذكاء الاصطناعي فيه بالكامل داخل بنيتك التحتية، فلا يضطر أي بيان إلى مغادرة شبكتك؛ ولم تتحقق PromptQuorum من ذلك ولم تفحص حركة الشبكة.** ومع مزوّد ذكاء اصطناعي سحابي يذهب النص الذي ترسله إلى أدوات الذكاء الاصطناعي إلى ذلك المزوّد."
+          "**يقول موقع ONLYOFFICE إنه يمكنك نشر ONLYOFFICE واتصالات الذكاء الاصطناعي فيه بالكامل داخل بنيتك التحتية، فلا يضطر أي بيان إلى مغادرة شبكتك.** ومع مزوّد ذكاء اصطناعي سحابي يذهب النص الذي ترسله إلى أدوات الذكاء الاصطناعي إلى ذلك المزوّد."
         ],
         "items": [
-          "سياسة الخصوصية التي قرأتها PromptQuorum ([الرابط](https://www.onlyoffice.com/privacy)) صادرة عن Ascensio System SIA وتشمل موقعها وخدماتها ذات الصلة؛ ولا تصف ما يفعله خادم Docs المستضاف ذاتياً بمستنداتك.",
+          "سياسة الخصوصية ([الرابط](https://www.onlyoffice.com/privacy)) صادرة عن Ascensio System SIA وتشمل موقعها وخدماتها ذات الصلة؛ ولا تصف ما يفعله خادم Docs المستضاف ذاتياً بمستنداتك.",
           "يفعّل الإصدار 10.0 JWT افتراضياً؛ ويطلب README ضبط JWT_SECRET خاص بك واستخدام القيمة نفسها في تكاملك، وإلا ولّدت الحاوية قيمة عشوائية.",
           "يذكر README أكثر من 40 إصلاحاً أمنياً في 10.0 ويقول إن إصدارات Enterprise وDeveloper تعمل الآن على Node.js 24.22.1 مع فرعي إصلاح 10.0.2 و9.4.2 للإصدارات الأقدم؛ والخادم المستضاف ذاتياً يحتاج إلى تحديثات منتظمة.",
           "قيمة OLLAMA_ORIGINS في مركز المساعدة تسمح بأي أصل http أو https أو onlyoffice، فأبقِ منفذ Ollama متاحاً للأجهزة الموثوقة وحدها."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**التشغيل دون مفتاح JWT_SECRET خاص.** المفتاح العشوائي يتغير عند إعادة التشغيل فتنقطع التكاملات ([مركز المساعدة](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**استخدام localhost للوصول إلى Ollama وDocs داخل حاوية.** استخدم عنواناً يصل إليه المتصفح والخادم ([الدليل](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**ترك نافذة سياق صغيرة.** تحتاج محادثة الذكاء الاصطناعي إلى نافذة كبيرة، ويضبطها الدليل على 32768 رمزاً.",
+          "**فتح منفذ Ollama للجميع.** مع `OLLAMA_HOST=0.0.0.0` يقبل الاتصالات دون كلمة مرور، فاحصره في شبكة موثوقة.",
+          "**عدم ربط وحدات التخزين.** وهي لازمة لحفظ البيانات بين عمليات إعادة التشغيل ([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -2556,7 +3075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يتضمن ذكاءً اصطناعياً؟",
-            "a": "يقول README إن النسخة المفتوحة المصدر تثبّت أدوات الذكاء الاصطناعي بشكل منفصل، لكن جدول الإصدارات يدرج أدوات الذكاء الاصطناعي داخل المحرر والنماذج المحلية أو غير المتصلة لإصداري Enterprise وDeveloper فقط. ولم تستطع PromptQuorum التوفيق بين الأمرين من المصادر، فتحقق من إصدارك ومن توثيق الإضافة قبل الاعتماد عليه."
+            "a": "يقول README إن النسخة المفتوحة المصدر تثبّت أدوات الذكاء الاصطناعي بشكل منفصل، لكن جدول الإصدارات يدرج أدوات الذكاء الاصطناعي داخل المحرر والنماذج المحلية أو غير المتصلة لإصداري Enterprise وDeveloper فقط. فتحقق من إصدارك ومن توثيق الإضافة قبل الاعتماد عليه."
           },
           {
             "q": "هل يمكن استخدامه دون جزء الذكاء الاصطناعي؟",
@@ -2573,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب ONLYOFFICE Docs الفرق التي تريد أصلاً استضافة محرراتها المكتبية وترغب في تجربة توجيه أدوات الذكاء الاصطناعي في المحررات إلى Ollama أو LM Studio أو LocalAI.",
-          "التحفظات: Docs خادم مكتبي لا منتج ذكاء اصطناعي؛ والمصادر تتعارض في أي الإصدارات يتضمن أدوات الذكاء الاصطناعي؛ وإصدار Community بلا دعم مضمون ويُوصى به لما يصل إلى 20 مستخدماً؛ والخادم المستضاف ذاتياً يحتاج إلى تحديثات أمنية منتظمة؛ ولم تختبره PromptQuorum."
+          "التحفظات: Docs خادم مكتبي لا منتج ذكاء اصطناعي؛ والمصادر تتعارض في أي الإصدارات يتضمن أدوات الذكاء الاصطناعي؛ وإصدار Community بلا دعم مضمون ويُوصى به لما يصل إلى 20 مستخدماً؛ والخادم المستضاف ذاتياً يحتاج إلى تحديثات أمنية منتظمة."
         ]
       },
       "sources": {
@@ -2599,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2607,11 +3126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/onlyoffice-docs-review-hero-ko.webp",
-    "title": "ONLYOFFICE Docs 리뷰: 셀프 호스팅 오피스 편집기와 로컬 AI 연결",
-    "seoTitle": "ONLYOFFICE Docs 리뷰: 셀프 호스팅과 로컬 AI",
+    "title": "ONLYOFFICE Docs 리뷰: 로컬 AI 셀프 호스팅 오피스",
+    "seoTitle": "ONLYOFFICE Docs 리뷰: 로컬 AI 셀프 호스팅 오피스",
     "intro": "ONLYOFFICE Docs는 문서, 스프레드시트, 프레젠테이션, PDF를 다루는 셀프 호스팅 편집기 서버입니다. AI 제품은 아니며, 로컬 AI와의 접점은 편집기를 Ollama, LM Studio, LocalAI에 연결할 수 있는 AI 플러그인입니다. 이 리뷰는 설치, AI 연결, 데이터 처리, 에디션별 제한, 대안을 다룹니다.",
-    "metaDescription": "ONLYOFFICE Docs는 셀프 호스팅 오피스 편집기 서버입니다(Community는 AGPL-3.0). AI 플러그인으로 Ollama나 LM Studio의 로컬 모델을 쓸 수 있습니다.",
-    "twitterDescription": "ONLYOFFICE Docs 리뷰: AI 플러그인으로 Ollama나 LM Studio의 로컬 모델을 쓸 수 있는 셀프 호스팅 오피스 편집기. 자료를 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "ONLYOFFICE Docs로 내 서버에서 함께 편집하고 Ollama나 LM Studio의 로컬 모델을 연결합니다. 설치, 사양, 에디션, 대안을 정리했습니다.",
+    "twitterDescription": "ONLYOFFICE Docs로 내 서버에서 함께 편집하고 Ollama나 LM Studio의 로컬 모델을 연결합니다. 설치, 사양, 에디션, 대안을 정리했습니다.",
     "audience": "이미 오피스 편집기를 직접 운영하려 하고 편집기의 AI 도구를 로컬 모델로 연결해 보고 싶은 관리자와 소규모 팀으로, AI 기능이 에디션과 플러그인에 따라 달라진다는 점을 받아들일 수 있는 분께 맞습니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2626,11 +3145,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ONLYOFFICE Docs는 문서, 스프레드시트, 프레젠테이션, PDF용 셀프 호스팅 편집기 서버(무료 Community 에디션은 AGPL-3.0)이며, 로컬 AI 디렉터리에 오르는 이유는 AI 플러그인뿐입니다. 도움말 센터는 이 플러그인을 Ollama, LM Studio, LocalAI와 함께 설명합니다.** Docs 자체는 오피스 편집기이지 AI 제품이 아닙니다. README의 에디션 표는 편집기 안의 AI 도구와 로컬 또는 오프라인 모델을 Enterprise와 Developer에만 올려 두었지만, “What’s new” 부분은 오픈 소스 버전에서는 AI 도구를 따로 설치한다고 말합니다. 이 리뷰는 저장소, README, 도움말 센터, 공식 웹사이트에 근거하며 직접 테스트한 결과가 아닙니다.",
+    "leadAnswerBlock": "**ONLYOFFICE Docs를 쓰면 팀이 자체 서버에서 문서, 스프레드시트, 프레젠테이션, PDF를 함께 편집하고, AI 플러그인으로 Ollama, LM Studio, LocalAI를 통해 로컬 모델에 연결할 수 있습니다.** **Community 에디션은 AGPL-3.0으로 무료입니다. README 에디션 표는 편집기 안 AI 도구를 유료 에디션에 올려 두었고, 10.0 안내는 오픈 소스 버전에서 따로 설치한다고 합니다.**",
     "quickAnswerTop": {
       "ko": {
-        "question": "ONLYOFFICE Docs는 로컬 AI 모델을 쓸 수 있나요?",
-        "answer": "도움말 센터에 따르면 쓸 수 있습니다. AI 플러그인에 Ollama(기본 URL은 http://localhost:11434), LM Studio, LocalAI를 제공자로 추가할 수 있습니다. README의 에디션 표는 AI 도구와 로컬 모델을 Enterprise와 Developer에만 올려 두었지만 “What’s new”는 오픈 소스 버전에서 AI 도구를 따로 설치한다고 하므로, 사용 중인 에디션에 어느 쪽이 적용되는지 확인하세요.",
+        "question": "ONLYOFFICE Docs를 써 볼 이유는?",
+        "answer": "자체 서버에서 오피스 파일을 함께 편집하고 AI 플러그인을 직접 운영하는 모델로 연결할 수 있어, 텍스트가 클라우드 업체가 아닌 내 모델로 가기 때문입니다. 도움말 센터는 Ollama(기본 URL http://localhost:11434), LM Studio, LocalAI를 안내합니다.",
         "bullets": [
           "Community는 AGPL-3.0으로 무료이며 Docker 명령 하나로 설치합니다. README는 최대 20명을 권장하며 지원 응답 시간은 약속하지 않습니다.",
           "Ollama의 경우 도움말 센터는 편집기가 접근할 수 있도록 OLLAMA_ORIGINS를 http://*,https://*,onlyoffice://*로 설정하라고 안내합니다.",
@@ -2657,12 +3176,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "하드웨어 요구 사항",
+        "anchor": "requirements"
+      },
+      {
+        "label": "Ollama로 ONLYOFFICE Docs 설정하기",
+        "anchor": "setup"
+      },
+      {
         "label": "모델과 로컬 설정",
         "anchor": "local-setup"
       },
       {
+        "label": "활용 예시",
+        "anchor": "usage"
+      },
+      {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2706,6 +3241,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI: 플러그인은 Ollama, LM Studio, LocalAI를 지원합니다. README는 오픈 소스 버전이 AI 도구를 따로 설치한다고 하지만 에디션 표에서는 유료 에디션에만 올려 두었습니다.",
           "무료 데스크톱 에디터는 별도 앱이며, README에 따르면 본인의 키나 로컬 모델을 쓸 수 있습니다.",
           "최신 릴리스는 2026년 10월 12일의 v10.0.0이고, 저장소의 마지막 푸시는 2026년 11월 13일입니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "저장소, README, 도움말 센터, 공식 웹사이트를 바탕으로 하며, 직접 테스트하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2740,7 +3281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[도움말 센터: Ollama 가이드](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)"
           }
         ],
-        "note": "README는 Community용으로 `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`를 제시하며 JWT는 기본으로 켜져 있습니다. 본인의 JWT_SECRET을 설정하고 연동 쪽에서도 같은 값을 쓰세요. 도움말 센터는 Linux와 Windows 설치도 안내하며, 버전 10.0은 DEB와 RPM 설치를 포트 8083으로 옮겼습니다. Docker 버전에는 2 GHz 듀얼 코어 CPU, RAM 4 GB, 여유 디스크 40 GB, 스왑 4 GB를 안내합니다. 편집기는 ONLYOFFICE Workspace나 README에 나온 50개 이상의 커넥터 같은 플랫폼에 연결해 쓰도록 만들어졌습니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다."
+        "note": "README는 Community용으로 `sudo docker run -i -t -d -p 80:80 -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`를 제시하며 JWT는 기본으로 켜져 있습니다. 본인의 JWT_SECRET을 설정하고 연동 쪽에서도 같은 값을 쓰세요. 도움말 센터는 Linux와 Windows 설치도 안내하며, 버전 10.0은 DEB와 RPM 설치를 포트 8083으로 옮겼습니다. Docker 버전에는 2 GHz 듀얼 코어 CPU, RAM 4 GB, 여유 디스크 40 GB, 스왑 4 GB를 안내합니다. 편집기는 ONLYOFFICE Workspace나 README에 나온 50개 이상의 커넥터 같은 플랫폼에 연결해 쓰도록 만들어졌습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2789,6 +3330,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "AI 측면에서 버전 10.0은 AI 도구 탭을 추가했고, README에 따르면 로컬 모델을 포함해 어떤 모델이든 연결할 수 있으며 오픈 소스 버전에서는 AI 도구를 따로 설치합니다. README는 AI 도구를 문서 안의 내용을 요약, 재작성, 번역, 분석하는 기능으로 설명합니다. Docs는 오피스 편집기이므로 이 AI 연결이 있어야 로컬 AI 디렉터리에 오를 수 있습니다."
         ]
       },
+      "requirements": {
+        "id": "requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**서버(Docker):** 2GHz 듀얼 코어 CPU, RAM 4GB, 여유 디스크 40GB, 스왑 4GB, amd64 또는 arm64 Linux([도움말 센터](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Ollama 로컬 모델:** 도움말 센터는 7B에 8GB, 13B에 16GB, 70B에 64GB RAM을 안내합니다([안내](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**그래픽 카드:** 쓸 만한 속도를 위해 권장됩니다. CPU만으로는 같은 안내에 따르면 훨씬 느립니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Ollama로 ONLYOFFICE Docs 설정하기",
+        "numberedItems": [
+          "**서버 실행:** `sudo docker run -i -t -d -p 80:80 --restart=always -e JWT_SECRET=my_jwt_secret onlyoffice/documentserver`(비밀 키는 직접 정한 값).",
+          "**플랫폼 연결:** Nextcloud, Moodle, Odoo 등의 커넥터를 쓰고 같은 JWT 키를 사용합니다.",
+          "**Ollama 설치 후** `OLLAMA_ORIGINS=\"http://*,https://*,onlyoffice://*\"`와 `OLLAMA_CONTEXT_LENGTH=32768`를 설정하고 다시 시작합니다([안내](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**모델 받기:** 예) `ollama run llama3.2`.",
+          "**AI 플러그인을 추가하고** AI 탭의 설정에서 AI 모델 편집, 추가를 선택해 Ollama와 `http://localhost:11434`를 지정합니다.",
+          "**작업에 배정:** 텍스트, 이미지, 코딩 도움 등."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "모델과 로컬 설정",
@@ -2822,17 +3384,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "활용 예시",
+        "items": [
+          "**문서 안에서 요약, 다시 쓰기, 번역하기.**",
+          "**팀 공동 편집:** 댓글, 변경 내용 추적, 버전 기록을 사용합니다.",
+          "**PDF와 양식**도 같은 편집기에서 다룹니다.",
+          "**기존 플랫폼에 편집 기능 추가:** Nextcloud 같은 커넥터를 씁니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**ONLYOFFICE 웹사이트는 ONLYOFFICE와 그 AI 연결을 전부 자체 인프라 안에 배포할 수 있어 데이터가 네트워크 밖으로 나갈 필요가 없다고 말합니다. PromptQuorum은 이를 검증하지 않았고 네트워크 트래픽도 살펴보지 않았습니다.** 클라우드 AI 제공자를 쓰면 AI 도구로 보낸 텍스트는 그 제공자에게 전달됩니다."
+          "**ONLYOFFICE 웹사이트는 ONLYOFFICE와 그 AI 연결을 전부 자체 인프라 안에 배포할 수 있어 데이터가 네트워크 밖으로 나갈 필요가 없다고 말합니다.** 클라우드 AI 제공자를 쓰면 AI 도구로 보낸 텍스트는 그 제공자에게 전달됩니다."
         ],
         "items": [
-          "PromptQuorum이 읽은 [개인정보 처리방침](https://www.onlyoffice.com/privacy)은 Ascensio System SIA가 발행한 것으로 웹사이트와 관련 서비스를 대상으로 하며, 셀프 호스팅한 Docs 서버가 문서를 어떻게 다루는지는 설명하지 않습니다.",
+          "[개인정보 처리방침](https://www.onlyoffice.com/privacy)은 Ascensio System SIA가 발행한 것으로 웹사이트와 관련 서비스를 대상으로 하며, 셀프 호스팅한 Docs 서버가 문서를 어떻게 다루는지는 설명하지 않습니다.",
           "버전 10.0은 JWT를 기본으로 켭니다. README는 본인의 JWT_SECRET을 설정하고 연동에서 같은 값을 쓰라고 하며, 그렇지 않으면 컨테이너가 임의의 값을 생성합니다.",
           "README는 10.0에서 보안 수정이 40건 넘게 있었다고 하며, Enterprise와 Developer 빌드가 이제 Node.js 24.22.1에서 실행되고 이전 버전용으로 10.0.2와 9.4.2 수정 브랜치가 있다고 설명합니다. 셀프 호스팅 서버에는 정기적인 업데이트가 필요합니다.",
           "도움말 센터의 OLLAMA_ORIGINS 값은 모든 http, https, onlyoffice 출처를 허용하므로, Ollama 포트는 신뢰하는 기기에서만 접근할 수 있게 하세요."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**JWT_SECRET을 직접 지정하지 않기.** 임의 키는 다시 시작할 때 바뀌어 연동이 끊깁니다([도움말 센터](https://helpcenter.onlyoffice.com/docs/installation/community/docker/installing/install)).",
+          "**Docs가 컨테이너인데 Ollama에 localhost 쓰기.** 브라우저와 서버가 모두 접근할 주소를 쓰세요([안내](https://helpcenter.onlyoffice.com/ai/installation/local-ai-deployment/ollama)).",
+          "**작은 컨텍스트 창 유지하기.** AI 채팅에는 큰 값이 필요하며 안내는 32768 토큰으로 설정합니다.",
+          "**Ollama 포트를 모두에게 열기.** `OLLAMA_HOST=0.0.0.0`은 비밀번호 없이 연결을 받으므로 신뢰할 수 있는 네트워크로 제한하세요.",
+          "**볼륨을 마운트하지 않기.** 다시 시작해도 데이터를 유지하려면 필요합니다([README](https://github.com/ONLYOFFICE/DocumentServer#readme))."
         ]
       },
       "vsAlternatives": {
@@ -2880,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AI가 포함되어 있나요?",
-            "a": "README는 오픈 소스 버전에서 AI 도구를 따로 설치한다고 하지만, 에디션 표는 편집기 안의 AI 도구와 로컬 또는 오프라인 모델을 Enterprise와 Developer에만 올려 두었습니다. PromptQuorum은 자료만으로 둘을 조정할 수 없었으므로, 의존하기 전에 에디션과 플러그인 문서를 확인하세요."
+            "a": "README는 오픈 소스 버전에서 AI 도구를 따로 설치한다고 하지만, 에디션 표는 편집기 안의 AI 도구와 로컬 또는 오프라인 모델을 Enterprise와 Developer에만 올려 두었습니다. 의존하기 전에 에디션과 플러그인 문서를 확인하세요."
           },
           {
             "q": "AI 부분 없이 쓸 수 있나요?",
@@ -2897,7 +3480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "ONLYOFFICE Docs는 이미 오피스 편집기를 직접 호스팅하려 하고, 편집기의 AI 도구를 Ollama, LM Studio, LocalAI로 연결해 보고 싶은 팀에 맞습니다.",
-          "유의할 점: Docs는 오피스 서버이지 AI 제품이 아닙니다. 어느 에디션이 AI 도구를 포함하는지 자료마다 말이 엇갈립니다. Community에는 보장된 지원이 없고 최대 20명 사용이 권장됩니다. 셀프 호스팅 서버에는 정기적인 보안 업데이트가 필요합니다. 그리고 PromptQuorum은 직접 테스트하지 않았습니다."
+          "유의할 점: Docs는 오피스 서버이지 AI 제품이 아닙니다. 어느 에디션이 AI 도구를 포함하는지 자료마다 말이 엇갈립니다. Community에는 보장된 지원이 없고 최대 20명 사용이 권장됩니다. 셀프 호스팅 서버에는 정기적인 보안 업데이트가 필요합니다."
         ]
       },
       "sources": {
@@ -2922,5 +3505,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

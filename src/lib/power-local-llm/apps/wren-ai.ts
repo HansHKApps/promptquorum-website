@@ -6,7 +6,7 @@
 // NAME NOTE: the earlier chat-first Docker BI app is now "Wren GenBI Classic" on branch legacy/v1 (tag v1-final), no new features or security fixes; Wren Engine merged into this repo on 2026-05-07.
 // HQ: US. Wren Cloud privacy policy (https://www.getwren.ai/privacy-policy, last modified 2026-07-17): "Canner, Inc., 16192 Coastal Highway, Lewes, Delaware 19958, United States".
 // Telemetry: that policy says it does not govern a self-hosted deployment except for information sent to the company for licensing, telemetry, support, security or other services; whether the open-source CLI sends telemetry was NOT checked (the review says so).
-// Last upstream update: 2026-12-23 (last push on the default branch; release wren-v0.19.0 on 2026-12-18) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (last commit on the default branch, checked 2027-01-01; release wren-v0.19.0 on 2026-12-18) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -32,7 +32,7 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://www.getwren.ai/privacy-policy',
   installEffort: 'one-command',
   installEvidence: 'README Quickstart: "pip install wrenai" (PyPI 0.19.0, Python >=3.11.5, Beta) then "npx skills add Canner/WrenAI"; the agent then runs the onboarding skill. No GitHub Releases installers. checked 2026-12-23',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/Canner/WrenAI',
   pqReview: { date: '2026-12-23', version: '0.19.0', versionSourceUrl: 'https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0' },
   mcpSupport: true, // README: MCP server included in the Apache-2.0 engine

@@ -42,12 +42,12 @@ export const app: ToolRecord = {
     ko: 'OpenCode 기반의 오픈소스 데스크톱·웹 코딩 에이전트 작업 환경. diff 검토, 다중 모델 실행, 원격 접속 지원',
   },
   reviewSlug: 'openchamber-review',
-  pqReview: { date: '2026-12-25', version: '2.12.0', versionSourceUrl: 'https://github.com/openchamber/openchamber/releases/tag/v2.12.0' },
+  pqReview: { date: '2026-12-25', version: '2.12.1', versionSourceUrl: 'https://github.com/openchamber/openchamber/releases/tag/v2.12.1' },
   mcpSupport: true,
   // Comparison attributes from README + docs, 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, ollama: true, vscode: true, agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true },
   verdict: 'Best for developers who want a graphical, multi-device workspace around OpenCode and keep it updated; limited by a long security advisory history, wide machine access and pre-release phone apps.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/openchamber/openchamber/releases/tag/v2.12.0',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/openchamber/openchamber/commits/main',
 }

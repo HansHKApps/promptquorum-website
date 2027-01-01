@@ -1,14 +1,14 @@
 // PR-Agent Review: open-source AI pull-request reviewer, community-maintained (hybrid: cloud model by default, Ollama / vLLM documented)
 // Slug: pr-agent-review
 // Facts read 2026-12-21 from github.com/The-PR-Agent/pr-agent (README, SECURITY.md, LICENSE, configuration.toml, docs, Releases v0.51.0, GitHub API). Not hands-on tested, no network capture.
-// Stale-project warning is OFF (last push 2026-12-19; latest release v0.51.0 on 2026-11-30).
+// Stale-project warning is OFF (last commit on main 2026-12-30; latest release v0.51.0 on 2026-11-30).
 // Keep distinct from the commercial Qodo product.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-en.webp",
-    "title": "PR-Agent Review: Open-Source AI Pull Request Reviewer",
-    "seoTitle": "PR-Agent Review: Open-Source AI Code Review Tool",
+    "title": "PR-Agent Review: Free AI PR Reviewer for Ollama Users",
+    "seoTitle": "PR-Agent Review: Free AI PR Reviewer for Ollama Users",
     "intro": "PR-Agent is an MIT-licensed tool that uses a language model to review and describe pull requests. You run it yourself and choose the model, including a local one. This review covers setup, what stays on your machines, the limits the project states and how it differs from Qodo.",
-    "metaDescription": "PR-Agent reviews pull requests with the model you choose, including Ollama. MIT licence, setup, data flow, limits and how it differs from Qodo.",
-    "twitterDescription": "PR-Agent review: open-source AI pull request reviewer you run yourself. Sources checked, not hands-on tested.",
+    "metaDescription": "PR-Agent Review: an MIT-licensed AI reviewer that can check a local branch with Ollama, no hosted pull request needed. Setup, hardware, limits.",
+    "twitterDescription": "PR-Agent review: open-source AI pull request reviewer you run yourself, which can also review a local branch with an Ollama model.",
     "audience": "Developers and teams who want an automated first pass on pull requests and can configure a model and Git platform access.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,11 +35,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent is an open-source AI reviewer for pull requests that you run yourself, as a GitHub Action, command-line tool or server.** The default configuration uses an OpenAI cloud model; Ollama and vLLM are documented local options. This review rests on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**PR-Agent can review a branch on your own machine before any pull request exists: its local Git mode needs no Git platform token, and with Ollama or vLLM and no cloud fallback the model calls stay on your server.** It is a free, MIT-licensed reviewer for pull requests that you also run as a GitHub Action, command-line tool or server; the default configuration uses an OpenAI cloud model.",
     "quickAnswerTop": {
       "en": {
         "question": "Can PR-Agent run with a local model?",
-        "answer": "Yes, the documentation describes Ollama and vLLM. You have to set the model, the server address and the context size yourself; PromptQuorum did not test a local setup.",
+        "answer": "Yes, the documentation describes Ollama and vLLM. Its local Git mode can even review a branch without a hosted pull request or a Git platform token.",
         "bullets": [
           "MIT licence; a model provider you connect bills you directly.",
           "Works with GitHub, GitLab, Bitbucket, Azure DevOps and Gitea.",
@@ -66,8 +66,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "How to Set Up PR-Agent With a Local Model",
+        "anchor": "setup"
+      },
+      {
         "label": "Local Models",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,6 +130,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "It began at Qodo, which donated it to the community; maintenance continues under the PR-Agent organisation.",
           "Version 0.51.0 was released on 30 November 2026.",
           "Pick a local model to keep the code away from model vendors, then check its review quality on your own pull requests."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested PR-Agent. This review rests on the repository and the documentation."
+          }
         ]
       },
       "getIt": {
@@ -168,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "PR-Agent": "19 December 2026"
+            "PR-Agent": "30 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -205,6 +227,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent is not Qodo.** Qodo is the company that started it and now sells a separate review platform; the README says this repository is also not Qodo's free offer for open-source projects. Qodo is listed as a sponsor. The README says a donation to an open-source foundation is in progress."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up PR-Agent With a Local Model",
+        "content": [
+          "**This order follows the model and local Git documentation.**"
+        ],
+        "numberedItems": [
+          "Install it with `pip install \"pr-agent[github]\"` (Python 3.12 or newer) or pull the Docker image `pragent/pr-agent`.",
+          "Start Ollama with a larger context, for example `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`.",
+          "In your configuration set `model = \"ollama/qwen3.8:27b\"`, `fallback_models=[]`, `custom_model_max_tokens=32768` and the Ollama `api_base` ([model guide](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "Commit your change, then run `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review` in the repository.",
+          "Read `review.md` in the repository root."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Local Models",
@@ -239,11 +275,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**PR-Agent itself only sends the diff to a model, so the model you run sets the hardware.** No hardware floor is published for PR-Agent. The [model guide](https://docs.pr-agent.ai/usage-guide/changing_a_model/) uses a 27B model as its Ollama example and says Ollama recommends at least 64K of context for coding workloads when the model and memory allow it."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Before you push:** run `review` or `describe` in local mode against `main`.",
+          "**On a pull request:** comment `/review` for findings or `/describe` for a title and summary.",
+          "**Question about a change:** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Context left at the default.** Large diffs may not fit; check with `ollama ps` and set `custom_model_max_tokens` no higher.",
+          "**Keeping the cloud fallback.** Set `fallback_models=[]` for a local-only setup.",
+          "**Uncommitted changes in local mode.** It compares the committed HEAD, so keep the working tree clean.",
+          "**Following old `/improve` guides.** After 0.50.0 it runs `/review`.",
+          "**Pulling the old Docker name.** `codiumai/pr-agent` is a frozen archive; use `pragent/pr-agent`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**What leaves your machines depends on the model and Git platform you choose.** PromptQuorum did not inspect the traffic."
+          "**What leaves your machines depends on the model and Git platform you choose.**"
         ],
         "items": [
           "The security policy states that PR-Agent does not send your code to servers run by the project.",
@@ -318,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "PR-Agent suits teams that want a first automated reading of every pull request and are ready to run and configure it.",
-          "The reservations: the default model is a cloud service, local models need tuning and checking, and PromptQuorum has not tested review quality."
+          "Keep in mind: the default model is a cloud service, local models need tuning and checking, and review comments are model output that a person should check."
         ]
       },
       "sources": {
@@ -341,9 +404,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools"
         ]
       }
+    },
+    "originalSource": "https://github.com/The-PR-Agent/pr-agent",
+    "nugget": {
+      "angle": "reviews a local branch with a local model, no hosted pull request",
+      "fact": "The Local Git Provider compares the current HEAD with a local target branch and writes review.md; no hosted Git provider token is required.",
+      "sourceUrl": "https://docs.pr-agent.ai/usage-guide/local_git_provider/",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -351,11 +421,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-de.webp",
-    "title": "PR-Agent Test: Quelloffener KI-Reviewer für Pull Requests",
-    "seoTitle": "PR-Agent Test: Open-Source-KI für Code-Reviews prüfen",
-    "intro": "PR-Agent ist ein MIT-lizenziertes Werkzeug, das Pull Requests mit einem Sprachmodell prüft und beschreibt. Sie betreiben es selbst und wählen das Modell, auch ein lokales. Dieser Test behandelt Einrichtung, was auf Ihren Rechnern bleibt, die vom Projekt genannten Grenzen und den Unterschied zu Qodo.",
-    "metaDescription": "PR-Agent prüft Pull Requests mit dem Modell Ihrer Wahl, auch mit Ollama. MIT-Lizenz, Einrichtung, Datenfluss, Grenzen und Unterschied zu Qodo.",
-    "twitterDescription": "PR-Agent im Test: quelloffener KI-Reviewer für Pull Requests zum Selbstbetrieb. Quellen geprüft, nicht selbst getestet.",
+    "title": "PR-Agent Review: Kostenlose KI-Code-Reviews mit Ollama",
+    "seoTitle": "PR-Agent Review: Kostenlose KI-Code-Reviews mit Ollama",
+    "intro": "PR-Agent ist ein MIT-lizenziertes Werkzeug, das Pull Requests mit einem Sprachmodell prüft und beschreibt. Sie betreiben es selbst und wählen das Modell, auch ein lokales. Diese Rezension behandelt Einrichtung, was auf Ihren Rechnern bleibt, die vom Projekt genannten Grenzen und den Unterschied zu Qodo.",
+    "metaDescription": "PR-Agent Review: KI-Reviewer unter MIT-Lizenz, der einen lokalen Branch mit Ollama prüft, auch ohne gehosteten Pull Request. Einrichtung und Grenzen.",
+    "twitterDescription": "PR-Agent Review: quelloffener KI-Reviewer für Pull Requests, der auch einen lokalen Branch mit einem Ollama-Modell prüfen kann.",
     "audience": "Entwickler und Teams, die einen automatischen ersten Durchgang für Pull Requests wollen und Modell sowie Git-Zugang einrichten können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -370,11 +440,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent ist ein quelloffener KI-Reviewer für Pull Requests, den Sie selbst betreiben: als GitHub Action, Kommandozeilenwerkzeug oder Server.** Die Standardkonfiguration nutzt ein Cloud-Modell von OpenAI; Ollama und vLLM sind dokumentierte lokale Optionen. Dieser Test beruht auf Repository und Dokumentation, nicht auf eigenen Praxistests.",
+    "leadAnswerBlock": "**PR-Agent kann einen Branch auf Ihrem Rechner prüfen, bevor es einen Pull Request gibt: Der lokale Git-Modus braucht kein Token einer Git-Plattform, und mit Ollama oder vLLM ohne Cloud-Fallback bleiben die Modellaufrufe auf Ihrem Server.** Der kostenlose Reviewer unter MIT-Lizenz läuft auch als GitHub Action, Kommandozeilentool oder Server; die Standardkonfiguration nutzt ein Cloud-Modell von OpenAI.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft PR-Agent mit einem lokalen Modell?",
-        "answer": "Ja, die Dokumentation beschreibt Ollama und vLLM. Modell, Serveradresse und Kontextgröße stellen Sie selbst ein; PromptQuorum hat kein lokales Setup getestet.",
+        "answer": "Ja, die Dokumentation beschreibt Ollama und vLLM. Der lokale Git-Modus prüft sogar einen Branch ohne gehosteten Pull Request und ohne Plattform-Token.",
         "bullets": [
           "MIT-Lizenz; ein angebundener Modellanbieter rechnet direkt mit Ihnen ab.",
           "Arbeitet mit GitHub, GitLab, Bitbucket, Azure DevOps und Gitea.",
@@ -401,8 +471,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "PR-Agent mit lokalem Modell einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Lokale Modelle",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -449,6 +535,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Es entstand bei Qodo, das es an die Community übergeben hat; gepflegt wird es in der Organisation PR-Agent.",
           "Version 0.51.0 erschien am 30. November 2026.",
           "Mit einem lokalen Modell bleibt der Code vom Modellanbieter fern; prüfen Sie dann die Review-Qualität an eigenen Pull Requests."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat PR-Agent nicht selbst getestet. Diese Einschätzung beruht auf Repository und Dokumentation."
+          }
         ]
       },
       "getIt": {
@@ -503,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "PR-Agent": "19. Dezember 2026"
+            "PR-Agent": "30. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -540,6 +632,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent ist nicht Qodo.** Qodo hat das Projekt begonnen und verkauft heute eine eigene Review-Plattform; laut README ist dieses Repository auch nicht Qodos Gratisangebot für Open-Source-Projekte. Qodo wird als Sponsor geführt. Laut README läuft die Übergabe an eine Open-Source-Stiftung."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "PR-Agent mit lokalem Modell einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der Modell- und Local-Git-Dokumentation.**"
+        ],
+        "numberedItems": [
+          "Installieren Sie mit `pip install \"pr-agent[github]\"` (ab Python 3.12) oder laden Sie das Docker-Image `pragent/pr-agent`.",
+          "Starten Sie Ollama mit größerem Kontext, etwa `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`.",
+          "Setzen Sie in der Konfiguration `model = \"ollama/qwen3.8:27b\"`, `fallback_models=[]`, `custom_model_max_tokens=32768` und die Ollama-`api_base` ([Modellanleitung](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "Committen Sie Ihre Änderung und führen Sie im Repository `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review` aus.",
+          "Lesen Sie `review.md` im Wurzelverzeichnis."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Lokale Modelle",
@@ -574,11 +680,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**PR-Agent schickt nur den Diff an ein Modell; die Hardware bestimmt also das Modell.** Eine Mindestausstattung für PR-Agent ist nicht veröffentlicht. Die [Modellanleitung](https://docs.pr-agent.ai/usage-guide/changing_a_model/) nutzt ein 27B-Modell als Ollama-Beispiel und nennt Ollamas Empfehlung von mindestens 64K Kontext für Coding, wenn Modell und Speicher das zulassen."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Vor dem Push:** `review` oder `describe` im lokalen Modus gegen `main`.",
+          "**Im Pull Request:** `/review` für Befunde oder `/describe` für Titel und Zusammenfassung kommentieren.",
+          "**Frage zur Änderung:** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Standardkontext belassen.** Große Diffs passen dann womöglich nicht; mit `ollama ps` prüfen.",
+          "**Cloud-Fallback behalten.** Für rein lokalen Betrieb `fallback_models=[]` setzen.",
+          "**Nicht committete Änderungen.** Verglichen wird das committete HEAD; Arbeitsverzeichnis sauber halten.",
+          "**Alte `/improve`-Anleitungen befolgen.** Nach 0.50.0 führt es `/review` aus.",
+          "**Alten Docker-Namen laden.** `codiumai/pr-agent` ist ein eingefrorenes Archiv; `pragent/pr-agent` nutzen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Was Ihre Rechner verlässt, hängt von Modell und Git-Plattform ab.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Was Ihre Rechner verlässt, hängt von Modell und Git-Plattform ab.**"
         ],
         "items": [
           "Laut Sicherheitsrichtlinie sendet PR-Agent Ihren Code nicht an Server des Projekts.",
@@ -653,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "PR-Agent passt zu Teams, die jeden Pull Request automatisch vorprüfen lassen wollen und das Werkzeug selbst betreiben und einrichten.",
-          "Die Vorbehalte: Das Standardmodell ist ein Cloud-Dienst, lokale Modelle brauchen Abstimmung und Kontrolle, und PromptQuorum hat die Review-Qualität nicht getestet."
+          "Beachten: Das Standardmodell ist ein Cloud-Dienst, lokale Modelle brauchen Abstimmung und Kontrolle, und Review-Kommentare sind Modellausgaben, die ein Mensch prüfen sollte."
         ]
       },
       "sources": {
@@ -678,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -686,11 +819,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-es.webp",
-    "title": "PR-Agent: revisor de pull requests con IA y código abierto",
-    "seoTitle": "PR-Agent: revisión de código con IA de código abierto",
+    "title": "PR-Agent Review: revisión de código gratis con Ollama",
+    "seoTitle": "PR-Agent Review: revisión de código gratis con Ollama",
     "intro": "PR-Agent es una herramienta con licencia MIT que usa un modelo de lenguaje para revisar y describir pull requests. La ejecutas tú y eliges el modelo, también uno local. Este análisis cubre la instalación, qué se queda en tus equipos, los límites que declara el proyecto y en qué se diferencia de Qodo.",
-    "metaDescription": "PR-Agent revisa pull requests con el modelo que elijas, también con Ollama. Licencia MIT, instalación, flujo de datos, límites y relación con Qodo.",
-    "twitterDescription": "PR-Agent: revisor de pull requests con IA, de código abierto y que ejecutas tú. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "PR-Agent Review: revisor de IA con licencia MIT que analiza una rama local con Ollama, incluso sin pull request alojada. Instalación, hardware y límites.",
+    "twitterDescription": "PR-Agent Review: revisor de pull requests con IA y código abierto que también analiza una rama local con un modelo de Ollama.",
     "audience": "Desarrolladores y equipos que quieren una primera revisión automática de pull requests y pueden configurar un modelo y el acceso a Git.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -705,11 +838,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent es un revisor de pull requests con IA y código abierto que ejecutas tú, como GitHub Action, herramienta de terminal o servidor.** La configuración por defecto usa un modelo en la nube de OpenAI; Ollama y vLLM son opciones locales documentadas. Este análisis se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**PR-Agent puede revisar una rama en tu equipo antes de que exista una pull request: su modo Git local no necesita token de plataforma, y con Ollama o vLLM sin respaldo en la nube las llamadas al modelo se quedan en tu servidor.** Es un revisor gratuito con licencia MIT que también funciona como GitHub Action, herramienta de línea de comandos o servidor; la configuración por defecto usa un modelo en la nube de OpenAI.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede PR-Agent usar un modelo local?",
-        "answer": "Sí, la documentación describe Ollama y vLLM. Tienes que configurar el modelo, la dirección del servidor y el tamaño de contexto; PromptQuorum no probó una instalación local.",
+        "answer": "Sí, la documentación describe Ollama y vLLM. Su modo Git local incluso revisa una rama sin pull request alojada ni token de plataforma.",
         "bullets": [
           "Licencia MIT; el proveedor de modelo que conectes te factura directamente.",
           "Funciona con GitHub, GitLab, Bitbucket, Azure DevOps y Gitea.",
@@ -736,8 +869,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "Cómo instalar PR-Agent con un modelo local",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos locales",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -784,6 +933,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Nació en Qodo, que lo donó a la comunidad; se mantiene en la organización PR-Agent.",
           "La versión 0.51.0 se publicó el 30 de noviembre de 2026.",
           "Con un modelo local el código no llega a un proveedor de modelos; comprueba después la calidad con tus propios pull requests."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado PR-Agent de forma práctica. Esta reseña se basa en el repositorio y la documentación."
+          }
         ]
       },
       "getIt": {
@@ -838,7 +993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "PR-Agent": "19 de diciembre de 2026"
+            "PR-Agent": "30 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -875,6 +1030,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent no es Qodo.** Qodo inició el proyecto y hoy vende una plataforma de revisión distinta; el README indica que este repositorio tampoco es la oferta gratuita de Qodo para proyectos abiertos. Qodo figura como patrocinador. Según el README, la donación a una fundación de código abierto está en curso."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar PR-Agent con un modelo local",
+        "content": [
+          "**El orden sigue la documentación de modelos y de Git local.**"
+        ],
+        "numberedItems": [
+          "Instala con `pip install \"pr-agent[github]\"` (Python 3.12 o posterior) o descarga la imagen Docker `pragent/pr-agent`.",
+          "Arranca Ollama con más contexto, por ejemplo `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`.",
+          "En la configuración define `model = \"ollama/qwen3.8:27b\"`, `fallback_models=[]`, `custom_model_max_tokens=32768` y la `api_base` de Ollama ([guía de modelos](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "Confirma el cambio y ejecuta `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review` en el repositorio.",
+          "Lee `review.md` en la raíz del repositorio."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos locales",
@@ -909,11 +1078,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**PR-Agent solo envía el diff a un modelo, así que el modelo marca el hardware.** No se publica un mínimo para PR-Agent. La [guía de modelos](https://docs.pr-agent.ai/usage-guide/changing_a_model/) usa un modelo de 27B como ejemplo de Ollama y señala que Ollama recomienda al menos 64K de contexto para programación si el modelo y la memoria lo permiten."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Antes de subir:** `review` o `describe` en modo local contra `main`.",
+          "**En una pull request:** comenta `/review` para hallazgos o `/describe` para título y resumen.",
+          "**Pregunta sobre un cambio:** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Dejar el contexto por defecto.** Los diffs grandes pueden no caber; compruébalo con `ollama ps`.",
+          "**Mantener el respaldo en la nube.** Usa `fallback_models=[]` para trabajar solo en local.",
+          "**Cambios sin confirmar.** Se compara el HEAD confirmado; mantén limpio el árbol.",
+          "**Seguir guías antiguas de `/improve`.** Después de 0.50.0 ejecuta `/review`.",
+          "**Usar el nombre antiguo de Docker.** `codiumai/pr-agent` es un archivo congelado; usa `pragent/pr-agent`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Lo que sale de tus equipos depende del modelo y la plataforma Git que elijas.** PromptQuorum no inspeccionó el tráfico."
+          "**Lo que sale de tus equipos depende del modelo y la plataforma Git que elijas.**"
         ],
         "items": [
           "La política de seguridad indica que PR-Agent no envía tu código a servidores del proyecto.",
@@ -988,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "PR-Agent encaja con equipos que quieren una primera lectura automática de cada pull request y están dispuestos a ejecutarlo y configurarlo.",
-          "Las reservas: el modelo por defecto es un servicio en la nube, los modelos locales requieren ajuste y control, y PromptQuorum no ha probado la calidad de las revisiones."
+          "Ten en cuenta: el modelo por defecto es un servicio en la nube, los modelos locales requieren ajuste y control, y los comentarios son salida de un modelo que una persona debe comprobar."
         ]
       },
       "sources": {
@@ -1013,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1021,11 +1217,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-fr.webp",
-    "title": "PR-Agent : relecteur IA libre pour les pull requests",
-    "seoTitle": "PR-Agent : revue de code par IA, un outil open source",
+    "title": "PR-Agent Review : revue de code IA gratuite avec Ollama",
+    "seoTitle": "PR-Agent Review : revue de code IA gratuite avec Ollama",
     "intro": "PR-Agent est un outil sous licence MIT qui utilise un modèle de langage pour relire et décrire les pull requests. Vous l'exécutez vous-même et choisissez le modèle, y compris local. Au programme : installation, ce qui reste chez vous, limites annoncées par le projet et différence avec Qodo.",
-    "metaDescription": "PR-Agent relit les pull requests avec le modèle de votre choix, Ollama compris. Licence MIT, installation, flux de données, limites et lien avec Qodo.",
-    "twitterDescription": "PR-Agent : relecteur IA libre de pull requests, à exécuter soi-même. Sources vérifiées, non testé par nous.",
+    "metaDescription": "PR-Agent Review : relecteur IA sous licence MIT qui examine une branche locale avec Ollama, même sans pull request hébergée. Installation et limites.",
+    "twitterDescription": "PR-Agent Review : relecteur IA libre de pull requests, capable aussi d’examiner une branche locale avec un modèle Ollama.",
     "audience": "Développeurs et équipes qui veulent une première relecture automatique et savent configurer un modèle et un accès Git.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1040,11 +1236,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent est un relecteur IA libre de pull requests que vous exécutez vous-même : GitHub Action, ligne de commande ou serveur.** La configuration par défaut utilise un modèle cloud d'OpenAI ; Ollama et vLLM sont des options locales documentées. Cet avis repose sur le dépôt et la documentation, pas sur nos propres essais.",
+    "leadAnswerBlock": "**PR-Agent peut relire une branche sur votre machine avant toute pull request : son mode Git local ne demande aucun jeton de plateforme, et avec Ollama ou vLLM sans repli cloud les appels au modèle restent sur votre serveur.** Ce relecteur gratuit sous licence MIT fonctionne aussi en GitHub Action, en ligne de commande ou en serveur ; la configuration par défaut utilise un modèle cloud d’OpenAI.",
     "quickAnswerTop": {
       "fr": {
         "question": "PR-Agent peut-il utiliser un modèle local ?",
-        "answer": "Oui, la documentation décrit Ollama et vLLM. Vous réglez vous-même le modèle, l'adresse du serveur et la taille du contexte ; PromptQuorum n'a pas testé d'installation locale.",
+        "answer": "Oui, la documentation décrit Ollama et vLLM. Son mode Git local relit même une branche sans pull request hébergée ni jeton de plateforme.",
         "bullets": [
           "Licence MIT ; le fournisseur de modèle connecté vous facture directement.",
           "Compatible GitHub, GitLab, Bitbucket, Azure DevOps et Gitea.",
@@ -1071,8 +1267,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "Installer PR-Agent avec un modèle local",
+        "anchor": "setup"
+      },
+      {
         "label": "Modèles locaux",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1119,6 +1331,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Né chez Qodo, qui l'a donné à la communauté, il est maintenu par l'organisation PR-Agent.",
           "La version 0.51.0 est sortie le 30 novembre 2026.",
           "Un modèle local évite d'envoyer le code à un fournisseur de modèles ; vérifiez alors la qualité sur vos propres pull requests."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé PR-Agent en conditions réelles. Cet avis repose sur le dépôt et la documentation."
+          }
         ]
       },
       "getIt": {
@@ -1173,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "PR-Agent": "19 décembre 2026"
+            "PR-Agent": "30 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1210,6 +1428,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent n'est pas Qodo.** Qodo a lancé le projet et vend aujourd'hui une plateforme distincte ; le README précise que ce dépôt n'est pas non plus l'offre gratuite de Qodo pour l'open source. Qodo figure parmi les sponsors. Selon le README, un transfert à une fondation open source est en cours."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer PR-Agent avec un modèle local",
+        "content": [
+          "**L’ordre suit la documentation des modèles et du Git local.**"
+        ],
+        "numberedItems": [
+          "Installez avec `pip install \"pr-agent[github]\"` (Python 3.12 ou plus) ou récupérez l’image Docker `pragent/pr-agent`.",
+          "Lancez Ollama avec un contexte plus grand, par exemple `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`.",
+          "Dans la configuration, définissez `model = \"ollama/qwen3.8:27b\"`, `fallback_models=[]`, `custom_model_max_tokens=32768` et l’`api_base` d’Ollama ([guide des modèles](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "Validez votre changement puis exécutez `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review` dans le dépôt.",
+          "Lisez `review.md` à la racine du dépôt."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modèles locaux",
@@ -1244,11 +1476,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**PR-Agent ne fait qu’envoyer le diff à un modèle : c’est le modèle qui fixe le matériel.** Aucun minimum n’est publié pour PR-Agent. Le [guide des modèles](https://docs.pr-agent.ai/usage-guide/changing_a_model/) prend un modèle 27B comme exemple Ollama et rappelle qu’Ollama recommande au moins 64K de contexte pour le code, si le modèle et la mémoire le permettent."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Avant de pousser :** `review` ou `describe` en mode local face à `main`.",
+          "**Sur une pull request :** commentez `/review` pour les remarques ou `/describe` pour le titre et le résumé.",
+          "**Question sur un changement :** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Garder le contexte par défaut.** Les gros diffs risquent de ne pas tenir ; vérifiez avec `ollama ps`.",
+          "**Conserver le repli cloud.** Définissez `fallback_models=[]` pour rester en local.",
+          "**Changements non validés.** La comparaison porte sur le HEAD validé ; gardez l’arbre propre.",
+          "**Suivre d’anciens guides `/improve`.** Après la 0.50.0, il exécute `/review`.",
+          "**Utiliser l’ancien nom Docker.** `codiumai/pr-agent` est une archive figée ; prenez `pragent/pr-agent`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Ce qui quitte vos machines dépend du modèle et de la plateforme Git choisis.** PromptQuorum n'a pas inspecté le trafic."
+          "**Ce qui quitte vos machines dépend du modèle et de la plateforme Git choisis.**"
         ],
         "items": [
           "La politique de sécurité indique que PR-Agent n'envoie pas votre code à des serveurs du projet.",
@@ -1323,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "PR-Agent convient aux équipes qui veulent une première lecture automatique de chaque pull request et acceptent de l'exploiter et de le configurer.",
-          "Réserves : le modèle par défaut est un service cloud, les modèles locaux demandent réglage et contrôle, et PromptQuorum n'a pas testé la qualité des relectures."
+          "À garder en tête : le modèle par défaut est un service cloud, les modèles locaux demandent réglage et contrôle, et les commentaires sont des sorties de modèle qu’une personne doit vérifier."
         ]
       },
       "sources": {
@@ -1348,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1356,11 +1615,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-ja.webp",
-    "title": "PR-Agentレビュー：オープンソースのAIプルリクエストレビュー",
-    "seoTitle": "PR-Agentレビュー：オープンソースのAIコードレビュー",
+    "title": "PR-Agentレビュー：Ollamaで無料AIコードレビュー",
+    "seoTitle": "PR-Agentレビュー：Ollamaで無料AIコードレビュー",
     "intro": "PR-Agentは、言語モデルでプルリクエストをレビューし説明文を作るMITライセンスのツールです。自分で運用し、ローカルモデルを含めてモデルを選べます。このレビューでは、導入方法、手元に残るデータ、プロジェクトが示す制限、Qodoとの違いを説明します。",
-    "metaDescription": "PR-AgentはOllamaなど好きなモデルでプルリクエストをレビューするMITライセンスのツール。導入、データの流れ、制限、Qodoとの違いを解説します。",
-    "twitterDescription": "PR-Agent：自分で運用するオープンソースのAIレビューツール。一次情報を確認、実機テストはしていません。",
+    "metaDescription": "PR-Agentレビュー：MITライセンスのAIレビュアー。ホスト上のPRがなくても、ローカルブランチをOllamaで確認できます。導入手順と注意点を解説。",
+    "twitterDescription": "PR-Agentレビュー：自分で動かすオープンソースのAIプルリクエストレビュー。ローカルブランチもOllamaのモデルで確認できます。",
     "audience": "プルリクエストの一次レビューを自動化したく、モデルとGitの接続を設定できる開発者とチーム。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1375,11 +1634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agentは、GitHub Action、コマンドライン、サーバーとして自分で動かすオープンソースのAIレビューツールです。** 初期設定はOpenAIのクラウドモデルを使い、OllamaとvLLMがローカルの選択肢として文書化されています。この記事はリポジトリと公式文書に基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**PR-Agentは、プルリクエストを作る前に手元のブランチをレビューできます。ローカルGitモードはGitサービスのトークンが不要で、クラウドの代替モデルを外してOllamaやvLLMを使えばモデルへの送信は自分のサーバー内で完結します。** 無料のMITライセンスで、GitHub Action、CLI、サーバーとしても動きます。初期設定のモデルはOpenAIのクラウドモデルです。",
     "quickAnswerTop": {
       "ja": {
         "question": "ローカルモデルで使えますか？",
-        "answer": "はい。公式文書にOllamaとvLLMの手順があります。モデル、サーバーのアドレス、コンテキスト長は自分で設定します。PromptQuorumはローカル構成をテストしていません。",
+        "answer": "はい。公式文書にOllamaとvLLMの手順があります。モデル、サーバーのアドレス、コンテキスト長は自分で設定します。ローカルGitモードなら、ホスト上のプルリクエストやトークンがなくてもブランチを確認できます。",
         "bullets": [
           "MITライセンス。接続したモデル提供元から直接請求されます。",
           "GitHub、GitLab、Bitbucket、Azure DevOps、Giteaに対応します。",
@@ -1406,8 +1665,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "ローカルモデルでの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "ローカルモデル",
         "anchor": "local-setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1454,6 +1729,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Qodoで生まれ、コミュニティに寄贈されました。現在はPR-Agent組織で保守されています。",
           "バージョン0.51.0は2026年11月30日に公開されました。",
           "ローカルモデルを使えばコードをモデル提供元に送らずに済みます。その場合は自分のプルリクエストで品質を確かめてください。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはPR-Agentを実機で検証していません。本レビューはリポジトリと公式文書に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1508,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最終更新",
-            "PR-Agent": "2026年12月19日"
+            "PR-Agent": "2026年12月30日"
           },
           {
             "属性": "ライセンス",
@@ -1545,6 +1826,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-AgentはQodoではありません。** 開発を始めたQodoは現在、別のレビュー基盤を販売しています。READMEによると、このリポジトリはオープンソース向けのQodo無料版でもありません。Qodoはスポンサーとして掲載されています。READMEには、オープンソース財団への寄贈手続き中とあります。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "ローカルモデルでの導入手順",
+        "content": [
+          "**順序はモデル設定とローカルGitの公式文書に沿っています。**"
+        ],
+        "numberedItems": [
+          "`pip install \"pr-agent[github]\"`（Python 3.12以降）で導入するか、Dockerイメージ`pragent/pr-agent`を取得します。",
+          "`OLLAMA_CONTEXT_LENGTH=32768 ollama serve`のように、コンテキストを広げてOllamaを起動します。",
+          "設定に`model = \"ollama/qwen3.8:27b\"`、`fallback_models=[]`、`custom_model_max_tokens=32768`、Ollamaの`api_base`を指定します（[モデル設定ガイド](https://docs.pr-agent.ai/usage-guide/changing_a_model/)）。",
+          "変更をコミットし、リポジトリで`CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review`を実行します。",
+          "ルートに出力される`review.md`を読みます。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "ローカルモデル",
@@ -1579,11 +1874,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "content": [
+          "**PR-Agentは差分をモデルに送るだけなので、必要なハードウェアはモデルで決まります。** PR-Agent自体の最低要件は公開されていません。[モデル設定ガイド](https://docs.pr-agent.ai/usage-guide/changing_a_model/)はOllamaの例に27Bモデルを使い、モデルとメモリが許すならコーディング用途で64K以上というOllamaの推奨を紹介しています。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**プッシュ前：**ローカルモードで`main`に対して`review`や`describe`を実行します。",
+          "**プルリクエスト上：**`/review`で指摘、`/describe`でタイトルと要約を作ります。",
+          "**変更への質問：**`/ask \"What does this PR change?\"`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**コンテキストを初期値のままにする。** 大きな差分が収まらないことがあります。`ollama ps`で確認します。",
+          "**クラウドの代替モデルを残す。** ローカルのみなら`fallback_models=[]`にします。",
+          "**未コミットの変更。** 比較対象はコミット済みのHEADです。作業ツリーをきれいに保ちます。",
+          "**古い`/improve`の解説に従う。** 0.50.0より後は`/review`を実行します。",
+          "**古いDockerイメージ名を使う。** `codiumai/pr-agent`は凍結されたアーカイブです。`pragent/pr-agent`を使います。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**手元から出るデータは、選ぶモデルとGitサービスで決まります。** PromptQuorumは通信内容を検査していません。"
+          "**手元から出るデータは、選ぶモデルとGitサービスで決まります。**"
         ],
         "items": [
           "セキュリティ方針には、PR-Agentはプロジェクト運営のサーバーにコードを送らないとあります。",
@@ -1658,7 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "すべてのプルリクエストに自動の一次確認がほしく、自分で運用と設定ができるチームに向きます。",
-          "留意点は、初期モデルがクラウドサービスであること、ローカルモデルには調整と確認が必要なこと、PromptQuorumがレビュー品質をテストしていないことです。"
+          "留意点：初期モデルはクラウドサービスで、ローカルモデルには調整と確認が必要です。レビューコメントはモデルの出力なので人が確認してください。"
         ]
       },
       "sources": {
@@ -1683,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1691,11 +2013,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-zh.webp",
-    "title": "PR-Agent 评测：开源 AI 拉取请求评审工具",
-    "seoTitle": "PR-Agent 评测：可接本地模型的开源 AI 代码评审工具",
+    "title": "PR-Agent 评测：支持 Ollama 的免费代码评审",
+    "seoTitle": "PR-Agent 评测：支持 Ollama 的免费代码评审",
     "intro": "PR-Agent 是一款 MIT 许可的工具，用语言模型评审和描述拉取请求。由你自己运行并选择模型，包括本地模型。本文介绍安装方式、哪些数据留在本地、项目说明的限制，以及它与 Qodo 的区别。",
-    "metaDescription": "PR-Agent 用你选择的模型评审拉取请求，支持 Ollama。本文介绍 MIT 许可、安装方式、数据流向、使用限制，以及它与 Qodo 的区别。",
-    "twitterDescription": "PR-Agent：自行运行的开源 AI 拉取请求评审工具。已核对原始资料，未做实测。",
+    "metaDescription": "PR-Agent 评测：MIT 许可的 AI 评审工具，即使没有托管的拉取请求，也能用 Ollama 检查本地分支。介绍安装步骤、硬件要求、局限与常见错误。",
+    "twitterDescription": "PR-Agent 评测：自己运行的开源 AI 拉取请求评审工具，也能用 Ollama 模型评审本地分支。",
     "audience": "希望自动完成拉取请求初审、并能配置模型和 Git 访问权限的开发者与团队。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1710,11 +2032,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent 是开源的 AI 拉取请求评审工具，可作为 GitHub Action、命令行工具或服务器自行运行。** 默认配置使用 OpenAI 云端模型；Ollama 和 vLLM 是文档记载的本地方案。本文依据代码仓库和官方文档，并非实测。",
+    "leadAnswerBlock": "**PR-Agent 能在拉取请求出现之前就评审你本机上的分支：本地 Git 模式无需 Git 平台令牌，配合 Ollama 或 vLLM 且不设云端备用模型时，模型调用留在你的服务器上。** 它免费、采用 MIT 许可，也可作为 GitHub Action、命令行工具或服务器运行；默认配置使用 OpenAI 云端模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "PR-Agent 能用本地模型吗？",
-        "answer": "可以，官方文档介绍了 Ollama 和 vLLM。模型、服务器地址和上下文长度需要自行设置；PromptQuorum 没有测试本地部署。",
+        "answer": "可以，官方文档介绍了 Ollama 和 vLLM。本地 Git 模式甚至无需托管的拉取请求或平台令牌即可评审分支。",
         "bullets": [
           "MIT 许可；接入的模型服务商直接向你收费。",
           "支持 GitHub、GitLab、Bitbucket、Azure DevOps 和 Gitea。",
@@ -1741,8 +2063,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "用本地模型安装 PR-Agent",
+        "anchor": "setup"
+      },
+      {
         "label": "本地模型",
         "anchor": "local-setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1789,6 +2127,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "项目源自 Qodo，后捐给社区，现由 PR-Agent 组织维护。",
           "0.51.0 版本于 2026年11月30日发布。",
           "使用本地模型可不把代码交给模型服务商；随后请用自己的拉取请求检验评审质量。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 PR-Agent 做实机测试。本评测依据代码仓库和官方文档。"
+          }
         ]
       },
       "getIt": {
@@ -1843,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最近更新",
-            "PR-Agent": "2026年12月19日"
+            "PR-Agent": "2026年12月30日"
           },
           {
             "属性": "许可证",
@@ -1880,6 +2224,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent 不是 Qodo。** 项目由 Qodo 发起，Qodo 如今销售另一套评审平台；README 说明本仓库也不是 Qodo 面向开源项目的免费版。Qodo 被列为赞助方。README 称项目正在捐赠给某开源基金会。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "用本地模型安装 PR-Agent",
+        "content": [
+          "**步骤顺序依据模型与本地 Git 文档。**"
+        ],
+        "numberedItems": [
+          "用 `pip install \"pr-agent[github]\"`（Python 3.12 及以上）安装，或拉取 Docker 镜像 `pragent/pr-agent`。",
+          "以更大的上下文启动 Ollama，例如 `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`。",
+          "在配置中设置 `model = \"ollama/qwen3.8:27b\"`、`fallback_models=[]`、`custom_model_max_tokens=32768` 和 Ollama 的 `api_base`（[模型指南](https://docs.pr-agent.ai/usage-guide/changing_a_model/)）。",
+          "提交改动后，在仓库中运行 `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review`。",
+          "阅读仓库根目录的 `review.md`。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "本地模型",
@@ -1914,11 +2272,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**PR-Agent 只是把差异发给模型，所需硬件由模型决定。** 项目未公布 PR-Agent 的最低配置。[模型指南](https://docs.pr-agent.ai/usage-guide/changing_a_model/)以 27B 模型作 Ollama 示例，并提到 Ollama 建议编程场景在模型和内存允许时使用至少 64K 上下文。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**推送之前：**在本地模式下对 `main` 运行 `review` 或 `describe`。",
+          "**在拉取请求上：**评论 `/review` 获取问题点，`/describe` 生成标题和摘要。",
+          "**就改动提问：**`/ask \"What does this PR change?\"`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**沿用默认上下文。**大差异可能放不下，用 `ollama ps` 检查。",
+          "**保留云端备用模型。**纯本地运行请设 `fallback_models=[]`。",
+          "**有未提交的改动。**比较的是已提交的 HEAD，请保持工作区干净。",
+          "**照搬旧版 `/improve` 教程。**0.50.0 之后它运行的是 `/review`。",
+          "**拉取旧镜像名。**`codiumai/pr-agent` 是冻结归档，请用 `pragent/pr-agent`。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**哪些数据离开你的机器，取决于所选模型和 Git 平台。** PromptQuorum 没有检查网络流量。"
+          "**哪些数据离开你的机器，取决于所选模型和 Git 平台。**"
         ],
         "items": [
           "安全政策称，PR-Agent 不会把你的代码发送到项目运营的服务器。",
@@ -1993,7 +2378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "适合希望每个拉取请求都先经过自动检查、并愿意自行运行和配置的团队。",
-          "需要注意：默认模型是云服务，本地模型需要调试和复核，PromptQuorum 也未测试评审质量。"
+          "请注意：默认模型是云服务，本地模型需要调试和复核，评审意见是模型输出，应由人复查。"
         ]
       },
       "sources": {
@@ -2018,7 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2026,11 +2411,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-pt.webp",
-    "title": "PR-Agent: revisor de pull requests com IA e código aberto",
-    "seoTitle": "PR-Agent: revisão de código com IA de código aberto",
+    "title": "PR-Agent Review: revisão de código grátis com Ollama",
+    "seoTitle": "PR-Agent Review: revisão de código grátis com Ollama",
     "intro": "O PR-Agent é uma ferramenta com licença MIT que usa um modelo de linguagem para revisar e descrever pull requests. Você mesmo o executa e escolhe o modelo, inclusive um local. Esta análise cobre a instalação, o que fica nas suas máquinas, os limites informados pelo projeto e a diferença para o Qodo.",
-    "metaDescription": "O PR-Agent revisa pull requests com o modelo que você escolher, inclusive Ollama. Licença MIT, instalação, fluxo de dados, limites e o Qodo.",
-    "twitterDescription": "PR-Agent: revisor de pull requests com IA, de código aberto, executado por você. Fontes conferidas, sem teste próprio.",
+    "metaDescription": "PR-Agent Review: revisor de IA com licença MIT que analisa uma branch local com Ollama, mesmo sem pull request hospedado. Instalação, hardware e limites.",
+    "twitterDescription": "PR-Agent Review: revisor de pull requests com IA e código aberto que também analisa uma branch local com um modelo do Ollama.",
     "audience": "Desenvolvedores e equipes que querem uma primeira revisão automática e conseguem configurar um modelo e o acesso ao Git.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2045,11 +2430,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O PR-Agent é um revisor de pull requests com IA e código aberto que você mesmo executa, como GitHub Action, ferramenta de terminal ou servidor.** A configuração padrão usa um modelo em nuvem da OpenAI; Ollama e vLLM são opções locais documentadas. Esta análise se baseia no repositório e na documentação, não em testes próprios.",
+    "leadAnswerBlock": "**O PR-Agent pode revisar uma branch na sua máquina antes de existir um pull request: o modo Git local não exige token de plataforma, e com Ollama ou vLLM sem fallback em nuvem as chamadas ao modelo ficam no seu servidor.** É um revisor grátis com licença MIT que também roda como GitHub Action, linha de comando ou servidor; a configuração padrão usa um modelo em nuvem da OpenAI.",
     "quickAnswerTop": {
       "pt": {
         "question": "O PR-Agent funciona com um modelo local?",
-        "answer": "Sim, a documentação descreve Ollama e vLLM. Você configura o modelo, o endereço do servidor e o tamanho do contexto; a PromptQuorum não testou uma instalação local.",
+        "answer": "Sim, a documentação descreve Ollama e vLLM. O modo Git local revisa até uma branch sem pull request hospedado nem token de plataforma.",
         "bullets": [
           "Licença MIT; o provedor de modelo conectado cobra você diretamente.",
           "Funciona com GitHub, GitLab, Bitbucket, Azure DevOps e Gitea.",
@@ -2076,8 +2461,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "Como instalar o PR-Agent com um modelo local",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos locais",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2124,6 +2525,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Nasceu na Qodo, que o doou à comunidade; a manutenção segue na organização PR-Agent.",
           "A versão 0.51.0 foi lançada em 30 de novembro de 2026.",
           "Com um modelo local o código não vai para um provedor de modelos; depois confira a qualidade nos seus próprios pull requests."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o PR-Agent na prática. Esta análise se baseia no repositório e na documentação."
+          }
         ]
       },
       "getIt": {
@@ -2178,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "PR-Agent": "19 de dezembro de 2026"
+            "PR-Agent": "30 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2215,6 +2622,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O PR-Agent não é o Qodo.** A Qodo iniciou o projeto e hoje vende outra plataforma de revisão; o README diz que este repositório também não é a oferta gratuita da Qodo para código aberto. A Qodo aparece como patrocinadora. Segundo o README, a doação a uma fundação de código aberto está em andamento."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o PR-Agent com um modelo local",
+        "content": [
+          "**A ordem segue a documentação de modelos e de Git local.**"
+        ],
+        "numberedItems": [
+          "Instale com `pip install \"pr-agent[github]\"` (Python 3.12 ou mais recente) ou baixe a imagem Docker `pragent/pr-agent`.",
+          "Inicie o Ollama com mais contexto, por exemplo `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`.",
+          "Na configuração defina `model = \"ollama/qwen3.8:27b\"`, `fallback_models=[]`, `custom_model_max_tokens=32768` e a `api_base` do Ollama ([guia de modelos](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "Faça o commit da mudança e rode `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review` no repositório.",
+          "Leia o `review.md` na raiz do repositório."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos locais",
@@ -2249,11 +2670,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O PR-Agent só envia o diff a um modelo, então é o modelo que define o hardware.** Não há mínimo publicado para o PR-Agent. O [guia de modelos](https://docs.pr-agent.ai/usage-guide/changing_a_model/) usa um modelo de 27B como exemplo do Ollama e informa que o Ollama recomenda pelo menos 64K de contexto para programação, se o modelo e a memória permitirem."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Antes do push:** `review` ou `describe` no modo local contra `main`.",
+          "**Em um pull request:** comente `/review` para apontamentos ou `/describe` para título e resumo.",
+          "**Pergunta sobre uma mudança:** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Deixar o contexto padrão.** Diffs grandes podem não caber; confira com `ollama ps`.",
+          "**Manter o fallback em nuvem.** Use `fallback_models=[]` para ficar só local.",
+          "**Mudanças sem commit.** A comparação usa o HEAD com commit; mantenha a árvore limpa.",
+          "**Seguir guias antigos de `/improve`.** Depois da 0.50.0 ele roda `/review`.",
+          "**Usar o nome antigo no Docker.** `codiumai/pr-agent` é um arquivo congelado; use `pragent/pr-agent`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O que sai das suas máquinas depende do modelo e da plataforma Git escolhidos.** A PromptQuorum não inspecionou o tráfego."
+          "**O que sai das suas máquinas depende do modelo e da plataforma Git escolhidos.**"
         ],
         "items": [
           "A política de segurança diz que o PR-Agent não envia seu código a servidores do projeto.",
@@ -2328,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O PR-Agent atende equipes que querem uma primeira leitura automática de cada pull request e topam executá-lo e configurá-lo.",
-          "Ressalvas: o modelo padrão é um serviço em nuvem, modelos locais exigem ajuste e conferência, e a PromptQuorum não testou a qualidade das revisões."
+          "Tenha em mente: o modelo padrão é um serviço em nuvem, modelos locais exigem ajuste e conferência, e os comentários são saída de modelo que uma pessoa deve conferir."
         ]
       },
       "sources": {
@@ -2353,7 +2801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2361,11 +2809,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-ar.webp",
-    "title": "مراجعة PR-Agent: مراجع مفتوح المصدر لطلبات السحب",
-    "seoTitle": "مراجعة PR-Agent: مراجعة الكود بأداة ذكاء مفتوحة المصدر",
+    "title": "مراجعة PR-Agent: مراجعة كود مجانية مع Ollama",
+    "seoTitle": "مراجعة PR-Agent: مراجعة كود مجانية مع Ollama",
     "intro": "PR-Agent أداة برخصة MIT تستخدم نموذجًا لغويًا لمراجعة طلبات السحب ووصفها. تشغّلها بنفسك وتختار النموذج، ومنه المحلي. تغطي هذه المراجعة الإعداد، وما يبقى على أجهزتك، والقيود التي يذكرها المشروع، والفرق بينه وبين Qodo.",
-    "metaDescription": "يراجع PR-Agent طلبات السحب بالنموذج الذي تختاره، ومنه Ollama. نعرض رخصة MIT وطريقة الإعداد وتدفق البيانات والقيود وعلاقته بمنتج Qodo التجاري.",
-    "twitterDescription": "مراجعة PR-Agent: مراجع طلبات سحب مفتوح المصدر تشغّله بنفسك. فحصنا المصادر ولم نختبره عمليًا.",
+    "metaDescription": "مراجعة PR-Agent: مراجع ذكي برخصة MIT يفحص فرعًا محليًا باستخدام Ollama حتى دون طلب سحب مستضاف. خطوات التثبيت والعتاد والحدود والأخطاء الشائعة.",
+    "twitterDescription": "مراجعة PR-Agent: مراجع طلبات سحب مفتوح المصدر تشغّله بنفسك، ويفحص أيضًا فرعًا محليًا بنموذج من Ollama.",
     "audience": "المطورون والفرق الذين يريدون مراجعة أولى آلية لطلبات السحب ويستطيعون إعداد نموذج ووصول Git.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2380,11 +2828,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent مراجع مفتوح المصدر لطلبات السحب تشغّله بنفسك، كـ GitHub Action أو أداة طرفية أو خادم.** يستخدم الإعداد الافتراضي نموذجًا سحابيًا من OpenAI، ويوثّق المشروع Ollama وvLLM خيارين محليين. تعتمد هذه المراجعة على المستودع والتوثيق لا على اختبار عملي.",
+    "leadAnswerBlock": "**يستطيع PR-Agent مراجعة فرع على جهازك قبل وجود طلب سحب: وضع Git المحلي لا يحتاج إلى رمز منصة Git، ومع Ollama أو vLLM دون نموذج سحابي احتياطي تبقى استدعاءات النموذج على خادمك.** وهو مراجع مجاني برخصة MIT يعمل أيضًا كـ GitHub Action أو أداة سطر أوامر أو خادم؛ ويستخدم الإعداد الافتراضي نموذجًا سحابيًا من OpenAI.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل PR-Agent مع نموذج محلي؟",
-        "answer": "نعم، يصف التوثيق Ollama وvLLM. عليك ضبط النموذج وعنوان الخادم وحجم السياق بنفسك، ولم تختبر PromptQuorum إعدادًا محليًا.",
+        "answer": "نعم، يصف التوثيق Ollama وvLLM. ويمكن لوضع Git المحلي مراجعة فرع دون طلب سحب مستضاف ولا رمز منصة.",
         "bullets": [
           "رخصة MIT، ويحاسبك مزود النموذج الذي تربطه مباشرة.",
           "يعمل مع GitHub وGitLab وBitbucket وAzure DevOps وGitea.",
@@ -2411,8 +2859,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "تثبيت PR-Agent مع نموذج محلي",
+        "anchor": "setup"
+      },
+      {
         "label": "النماذج المحلية",
         "anchor": "local-setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2459,6 +2923,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بدأ لدى Qodo التي تبرعت به للمجتمع، وتستمر صيانته ضمن منظمة PR-Agent.",
           "صدر الإصدار 0.51.0 في 30 نوفمبر 2026.",
           "باختيار نموذج محلي لا يصل الكود إلى مزود نماذج، ثم تحقق من جودة المراجعة على طلبات السحب الخاصة بك."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum أداة PR-Agent عمليًا. تستند هذه المراجعة إلى المستودع والتوثيق."
+          }
         ]
       },
       "getIt": {
@@ -2513,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخاصية": "آخر تحديث",
-            "PR-Agent": "19 ديسمبر 2026"
+            "PR-Agent": "30 ديسمبر 2026"
           },
           {
             "الخاصية": "الترخيص",
@@ -2550,6 +3020,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent ليس Qodo.** بدأت Qodo المشروع وهي تبيع اليوم منصة مراجعة منفصلة، ويذكر ملف README أن هذا المستودع ليس أيضًا عرض Qodo المجاني للمشاريع مفتوحة المصدر. وتظهر Qodo ضمن الرعاة. ويقول README إن التبرع لمؤسسة مفتوحة المصدر قيد التنفيذ."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "تثبيت PR-Agent مع نموذج محلي",
+        "content": [
+          "**الترتيب وفق توثيق النماذج وGit المحلي.**"
+        ],
+        "numberedItems": [
+          "ثبّت عبر `pip install \"pr-agent[github]\"` (Python 3.12 فأحدث) أو اسحب صورة Docker باسم `pragent/pr-agent`.",
+          "شغّل Ollama بسياق أكبر، مثل `OLLAMA_CONTEXT_LENGTH=32768 ollama serve`.",
+          "في الإعداد حدّد `model = \"ollama/qwen3.8:27b\"` و`fallback_models=[]` و`custom_model_max_tokens=32768` وعنوان `api_base` الخاص بـ Ollama ([دليل النماذج](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "أودِع التغيير ثم شغّل `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review` داخل المستودع.",
+          "اقرأ ملف `review.md` في جذر المستودع."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "النماذج المحلية",
@@ -2584,11 +3068,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**لا يفعل PR-Agent سوى إرسال الفروقات إلى نموذج، لذا يحدد النموذج العتاد المطلوب.** لم يُنشر حد أدنى لعتاد PR-Agent. يستخدم [دليل النماذج](https://docs.pr-agent.ai/usage-guide/changing_a_model/) نموذج 27B مثالًا مع Ollama، ويذكر أن Ollama يوصي بسياق لا يقل عن 64K للبرمجة إذا سمح النموذج والذاكرة."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**قبل الدفع:** شغّل `review` أو `describe` في الوضع المحلي مقابل `main`.",
+          "**على طلب السحب:** علّق بـ `/review` للملاحظات أو `/describe` للعنوان والملخص.",
+          "**سؤال عن تغيير:** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**ترك السياق الافتراضي.** قد لا تتسع الفروقات الكبيرة؛ تحقق بالأمر `ollama ps`.",
+          "**الإبقاء على النموذج السحابي الاحتياطي.** عيّن `fallback_models=[]` للعمل محليًا فقط.",
+          "**تغييرات غير مودَعة.** المقارنة تكون مع HEAD المودَع؛ أبقِ شجرة العمل نظيفة.",
+          "**اتباع أدلة `/improve` القديمة.** بعد 0.50.0 يشغّل `/review`.",
+          "**سحب اسم Docker القديم.** `codiumai/pr-agent` أرشيف مجمّد؛ استخدم `pragent/pr-agent`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**ما يغادر أجهزتك يتوقف على النموذج ومنصة Git اللذين تختارهما.** لم تفحص PromptQuorum حركة البيانات."
+          "**ما يغادر أجهزتك يتوقف على النموذج ومنصة Git اللذين تختارهما.**"
         ],
         "items": [
           "تنص سياسة الأمان على أن PR-Agent لا يرسل الكود إلى خوادم يديرها المشروع.",
@@ -2663,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب PR-Agent الفرق التي تريد قراءة أولى آلية لكل طلب سحب وتقبل تشغيله وإعداده.",
-          "التحفظات: النموذج الافتراضي خدمة سحابية، والنماذج المحلية تحتاج ضبطًا وتحققًا، ولم تختبر PromptQuorum جودة المراجعة."
+          "ضع في اعتبارك: النموذج الافتراضي خدمة سحابية، والنماذج المحلية تحتاج ضبطًا وتحققًا، وتعليقات المراجعة مخرجات نموذج ينبغي أن يدققها إنسان."
         ]
       },
       "sources": {
@@ -2688,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2696,11 +3207,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/pr-agent-review-hero-ko.webp",
-    "title": "PR-Agent 리뷰: 오픈소스 AI 풀 리퀘스트 리뷰 도구",
-    "seoTitle": "PR-Agent 리뷰: 오픈소스 AI 코드 리뷰 도구 안내",
+    "title": "PR-Agent 리뷰: Ollama로 쓰는 무료 AI 코드 리뷰",
+    "seoTitle": "PR-Agent 리뷰: Ollama로 쓰는 무료 AI 코드 리뷰",
     "intro": "PR-Agent는 언어 모델로 풀 리퀘스트를 검토하고 설명하는 MIT 라이선스 도구입니다. 직접 운영하며 로컬 모델을 포함해 모델을 고를 수 있습니다. 이 글에서는 설치 방법, 내 장비에 남는 데이터, 프로젝트가 밝힌 제한, Qodo와의 차이를 다룹니다.",
-    "metaDescription": "PR-Agent는 Ollama 등 원하는 모델로 풀 리퀘스트를 검토합니다. MIT 라이선스, 설치, 데이터 흐름, 제한, Qodo와의 차이를 정리했습니다.",
-    "twitterDescription": "PR-Agent 리뷰: 직접 운영하는 오픈소스 AI 풀 리퀘스트 리뷰 도구. 원문 자료는 확인했고 직접 시험하지는 않았습니다.",
+    "metaDescription": "PR-Agent 리뷰: MIT 라이선스 AI 리뷰어로, 호스팅된 PR이 없어도 Ollama로 로컬 브랜치를 검토합니다. 설치 순서와 한계를 정리했습니다.",
+    "twitterDescription": "PR-Agent 리뷰: 직접 실행하는 오픈소스 AI 풀 리퀘스트 리뷰어로, Ollama 모델로 로컬 브랜치도 검토합니다.",
     "audience": "풀 리퀘스트 1차 검토를 자동화하려 하고 모델과 Git 접근 권한을 설정할 수 있는 개발자와 팀.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2715,11 +3226,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PR-Agent는 GitHub Action, 명령줄 도구, 서버로 직접 실행하는 오픈소스 AI 풀 리퀘스트 리뷰 도구입니다.** 기본 설정은 OpenAI 클라우드 모델을 사용하며 Ollama와 vLLM이 로컬 선택지로 문서화되어 있습니다. 이 글은 저장소와 문서를 근거로 하며 직접 시험한 결과가 아닙니다.",
+    "leadAnswerBlock": "**PR-Agent는 풀 리퀘스트를 만들기 전에 내 컴퓨터의 브랜치를 검토할 수 있습니다. 로컬 Git 모드는 Git 플랫폼 토큰이 필요 없고, 클라우드 대체 모델 없이 Ollama나 vLLM을 쓰면 모델 호출이 내 서버에 머뭅니다.** 무료 MIT 라이선스 도구이며 GitHub Action, 명령줄 도구, 서버로도 실행됩니다. 기본 설정은 OpenAI 클라우드 모델을 사용합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "PR-Agent를 로컬 모델로 쓸 수 있습니까?",
-        "answer": "네, 문서에 Ollama와 vLLM 설정이 있습니다. 모델, 서버 주소, 컨텍스트 크기는 직접 설정해야 하며 PromptQuorum은 로컬 구성을 시험하지 않았습니다.",
+        "answer": "네, 문서에 Ollama와 vLLM 설정이 있습니다. 로컬 Git 모드는 호스팅된 풀 리퀘스트나 플랫폼 토큰 없이도 브랜치를 검토합니다.",
         "bullets": [
           "MIT 라이선스이며, 연결한 모델 제공업체가 직접 요금을 청구합니다.",
           "GitHub, GitLab, Bitbucket, Azure DevOps, Gitea를 지원합니다.",
@@ -2746,8 +3257,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-pr-agent"
       },
       {
+        "label": "로컬 모델로 PR-Agent 설치하기",
+        "anchor": "setup"
+      },
+      {
         "label": "로컬 모델",
         "anchor": "local-setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2794,6 +3321,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Qodo에서 시작해 커뮤니티에 기증되었고 PR-Agent 조직에서 관리합니다.",
           "0.51.0 버전은 2026년 11월 30일에 출시되었습니다.",
           "로컬 모델을 쓰면 코드가 모델 제공업체로 가지 않습니다. 그 뒤에는 자신의 풀 리퀘스트로 품질을 확인해야 합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 PR-Agent를 직접 테스트하지 않았습니다. 이 리뷰는 저장소와 공식 문서를 근거로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2848,7 +3381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "속성": "최근 업데이트",
-            "PR-Agent": "2026년 12월 19일"
+            "PR-Agent": "2026년 12월 30일"
           },
           {
             "속성": "라이선스",
@@ -2885,6 +3418,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PR-Agent는 Qodo가 아닙니다.** 프로젝트를 시작한 Qodo는 현재 별도의 리뷰 플랫폼을 판매합니다. README는 이 저장소가 오픈소스용 Qodo 무료 버전도 아니라고 밝힙니다. Qodo는 후원사로 표시되어 있습니다. README에 따르면 오픈소스 재단 기증이 진행 중입니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "로컬 모델로 PR-Agent 설치하기",
+        "content": [
+          "**순서는 모델 문서와 로컬 Git 문서를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "`pip install \"pr-agent[github]\"`(Python 3.12 이상)로 설치하거나 Docker 이미지 `pragent/pr-agent`를 받습니다.",
+          "`OLLAMA_CONTEXT_LENGTH=32768 ollama serve`처럼 컨텍스트를 늘려 Ollama를 실행합니다.",
+          "설정에 `model = \"ollama/qwen3.8:27b\"`, `fallback_models=[]`, `custom_model_max_tokens=32768`, Ollama `api_base`를 지정합니다([모델 가이드](https://docs.pr-agent.ai/usage-guide/changing_a_model/)).",
+          "변경 사항을 커밋한 뒤 저장소에서 `CONFIG__GIT_PROVIDER=local python -m pr_agent.cli --pr_url main review`를 실행합니다.",
+          "저장소 루트의 `review.md`를 읽습니다."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "로컬 모델",
@@ -2919,11 +3466,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**PR-Agent는 diff를 모델에 보내는 역할이므로 필요한 하드웨어는 모델이 결정합니다.** PR-Agent 자체의 최소 사양은 공개되어 있지 않습니다. [모델 가이드](https://docs.pr-agent.ai/usage-guide/changing_a_model/)는 27B 모델을 Ollama 예시로 쓰며, 모델과 메모리가 허용하면 코딩 작업에 최소 64K 컨텍스트를 권장한다는 Ollama의 안내를 소개합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**푸시하기 전:** 로컬 모드에서 `main`을 기준으로 `review`나 `describe`를 실행합니다.",
+          "**풀 리퀘스트에서:** `/review`로 지적 사항을, `/describe`로 제목과 요약을 받습니다.",
+          "**변경에 대한 질문:** `/ask \"What does this PR change?\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**기본 컨텍스트를 그대로 두기.** 큰 diff가 들어가지 않을 수 있으니 `ollama ps`로 확인합니다.",
+          "**클라우드 대체 모델 남기기.** 로컬 전용이면 `fallback_models=[]`로 설정합니다.",
+          "**커밋하지 않은 변경.** 비교 대상은 커밋된 HEAD이므로 작업 트리를 깨끗이 유지합니다.",
+          "**오래된 `/improve` 안내 따르기.** 0.50.0 이후에는 `/review`를 실행합니다.",
+          "**옛 Docker 이름 사용.** `codiumai/pr-agent`는 동결된 보관본이므로 `pragent/pr-agent`를 쓰세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**장비 밖으로 나가는 데이터는 선택한 모델과 Git 플랫폼에 따라 달라집니다.** PromptQuorum은 통신 내용을 검사하지 않았습니다."
+          "**장비 밖으로 나가는 데이터는 선택한 모델과 Git 플랫폼에 따라 달라집니다.**"
         ],
         "items": [
           "보안 정책은 PR-Agent가 코드를 프로젝트가 운영하는 서버로 보내지 않는다고 밝힙니다.",
@@ -2998,7 +3572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "모든 풀 리퀘스트에 자동 1차 검토를 원하고 직접 운영·설정할 수 있는 팀에 맞습니다.",
-          "유의할 점은 기본 모델이 클라우드 서비스라는 것, 로컬 모델은 조정과 확인이 필요하다는 것, PromptQuorum이 리뷰 품질을 시험하지 않았다는 것입니다."
+          "유의할 점: 기본 모델은 클라우드 서비스이고 로컬 모델은 조정과 확인이 필요하며, 리뷰 댓글은 모델 출력이므로 사람이 확인해야 합니다."
         ]
       },
       "sources": {
@@ -3022,5 +3596,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -9,7 +9,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -17,11 +17,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-en.webp",
-    "title": "FUTO Voice Input Review: Android Speech-to-Text App",
-    "seoTitle": "FUTO Voice Input Review: Android Voice Typing App",
+    "title": "FUTO Voice Input Review: Voice Typing for Your Keyboard",
+    "seoTitle": "FUTO Voice Input Review: Voice Typing for Your Keyboard",
     "intro": "FUTO Voice Input is an Android app that adds speech-to-text to keyboards and apps that support Android voice input. According to the maker, it runs speech models entirely on the phone. This review covers features, licence, price and limits.",
-    "metaDescription": "FUTO Voice Input is an Android speech-to-text app that, per its maker, works offline on the phone. Licence, price, supported keyboards and limits checked.",
-    "twitterDescription": "FUTO Voice Input review: Android speech-to-text that the maker says runs on the phone. Sources checked, not hands-on tested.",
+    "metaDescription": "Keep your Android keyboard and add voice typing that, per the maker, runs on the phone. Setup, supported keyboards, models, price and licence.",
+    "twitterDescription": "FUTO Voice Input: add on-phone voice typing to HeliBoard and other keyboards, per the maker. Setup and limits.",
     "audience": "Android users who want voice typing in their keyboard or apps, and who want to know what the maker says stays on the phone, what the licence allows and which keyboards work.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -36,11 +36,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input is an Android app that adds speech-to-text to other keyboards and apps; according to its maker, all processing is done offline on the phone.** It works through Android voice input interfaces and with keyboards such as FUTO Keyboard and HeliBoard, and it supports Whisper, Parakeet and asr4all models. The code is published under the FUTO Source First License 1.0, which limits use to non-commercial purposes. This review is based on the maker's website, privacy policy, store listing and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**FUTO Voice Input lets you keep keyboards such as HeliBoard, FlorisBoard or AnySoftKeyboard and add voice typing that, according to the maker, runs entirely on your phone.** It is an Android app that plugs in through Android's voice input interfaces and supports Whisper, Parakeet and asr4all models. The code is published under the FUTO Source First License 1.0, which limits use to non-commercial purposes.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does FUTO Voice Input send my voice to the cloud?",
-        "answer": "Not according to the maker. The Google Play listing says all processing is done completely offline on the device and that recordings are never saved or sent anywhere, and the privacy policy says microphone data is always processed on the device. The policy lists other network uses: update checks, model downloads, payment and crash reports.",
+        "question": "Can I add private voice typing to the keyboard I already use?",
+        "answer": "Yes, if it is one of the supported ones. FUTO Voice Input works with keyboards such as HeliBoard and FUTO Keyboard, and the maker says all processing is done on the device and recordings are never saved or sent anywhere. The privacy policy lists other network uses: update checks, model downloads, payment and crash reports. Gboard and Samsung Keyboard are not supported.",
         "bullets": [
           "The maker offers the app for download and asks for an optional one-time licence, listed at $7 on FUTO Pay and also valid for FUTO Keyboard.",
           "Android only; the README lists FUTO Keyboard and HeliBoard as supported and Gboard and Samsung Keyboard as not supported.",
@@ -67,8 +67,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "Setup",
+        "anchor": "setup"
+      },
+      {
         "label": "Models and Limits",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
         "label": "Licence and Price",
@@ -77,6 +85,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -121,6 +133,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Price: the maker offers an optional one-time licence, listed at $7 on FUTO Pay.",
           "Latest version read: v2.1; last repository update on 19 November 2026.",
           "The README says development has largely shifted to FUTO Keyboard, which has voice input built in."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the maker's website, privacy policy, store listing and repository. PromptQuorum has not installed or tested FUTO Voice Input."
+          }
         ]
       },
       "getIt": {
@@ -212,6 +230,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The maker's keyboard page says FUTO Keyboard has Whisper models built in, but asr4all and Nemotron currently need the separate FUTO Voice Input app. The README adds that development has largely shifted to FUTO Keyboard and that FUTO Voice Input stays available for use with other keyboards."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up FUTO Voice Input",
+        "content": [
+          "**Install the app, pick a supported keyboard and use its voice button.**"
+        ],
+        "numberedItems": [
+          "Install the app from Google Play, the maker's F-Droid repository or the standalone APK on the [website](https://voiceinput.futo.tech/).",
+          "Use a supported keyboard, for example HeliBoard, FUTO Keyboard or AnySoftKeyboard; the app's Help section touches on keyboard support.",
+          "Let the app download a speech model when you choose one.",
+          "Tap the voice button on your keyboard; the voice panel opens in place of the keyboard.",
+          "With FUTO Keyboard, switch off its built-in voice input in its settings if you want it to use this app instead."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "Models and Limits",
@@ -227,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Models",
             "What the project says": "Whisper, Parakeet, asr4all",
-            "Limit": "Download sizes not stated on pages read"
+            "Limit": "Downloaded on demand"
           },
           {
             "Item": "Languages",
@@ -237,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Hardware",
             "What the project says": "No RAM figure stated",
-            "Limit": "Speed and accuracy not tested here"
+            "Limit": "–"
           },
           {
             "Item": "Android",
@@ -251,6 +283,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "The README lists these languages for the Whisper models: English, Chinese, German, Spanish, Russian, French, Portuguese, Korean, Japanese, Turkish, Polish, Italian, Swedish, Dutch, Catalan, Finnish and Indonesian. It says only languages with more than 1,000 training hours are offered, and that Chinese output can mix traditional and simplified characters."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Dictate a message.** Tap the voice button on a supported keyboard and speak; the text is typed where the cursor is.",
+          "**Speak inside apps.** Apps that use Android's speech recognition intent open a floating voice window.",
+          "**Use other models.** asr4all is available through this app; the maker says FUTO Keyboard needs this app for asr4all and Nemotron.",
+          "**Dictate in another language.** The README lists 17 languages for the Whisper models."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -290,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the maker, microphone data is processed on the phone; the network is used for update checks, model downloads, payment and crash reports.** PromptQuorum did not inspect the traffic."
+          "**According to the maker, microphone data is processed on the phone; the network is used for update checks, model downloads, payment and crash reports.**"
         ],
         "items": [
           "The Google Play listing says all processing is done completely offline on the device, that recordings are never saved or sent anywhere and that the app uses the internet only when you choose to download optional models.",
@@ -301,6 +343,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The Google Play data safety section, filled in by the developer, says no data is collected and no data is shared with third parties.",
           "The privacy policy is dated 19 June 2024 and says it is valid as of version 1.3.4; the version read is 2.1.",
           "A voice input hears whatever you say, and the text goes to the app you type into, which has its own policy. If you record other people, check which consent rules apply to you. This is general information, not legal advice."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting it in Gboard or Samsung Keyboard.** Both are hardcoded to their own voice input, per the README.",
+          "**FUTO Keyboard ignores the app.** Its built-in voice input is used until you disable it in the keyboard settings.",
+          "**User report, SwiftKey.** The README says users reported text sometimes not being inserted.",
+          "**An app with no response.** The SpeechRecognizer API is not supported yet, per the README.",
+          "**Rare languages on small models.** The README says accuracy is weaker where there was less training data."
         ]
       },
       "vsAlternatives": {
@@ -364,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which languages does it support?",
-            "a": "The README lists 17 languages for the Whisper models, including English, German, French, Spanish, Japanese, Korean and Chinese, and says smaller models do worse on languages with fewer training hours. PromptQuorum did not test accuracy."
+            "a": "The README lists 17 languages for the Whisper models, including English, German, French, Spanish, Japanese, Korean and Chinese, and says smaller models do worse on languages with fewer training hours."
           }
         ]
       },
@@ -373,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "FUTO Voice Input suits Android users who want speech-to-text that, according to the maker, runs on the phone and plugs into a keyboard such as FUTO Keyboard or HeliBoard.",
-          "The reservations: it is Android only, Gboard and Samsung Keyboard are not supported, the README says development has largely shifted to FUTO Keyboard, the privacy policy is dated 2024, the licence limits use to non-commercial purposes, and PromptQuorum did not test speed or accuracy or inspect network traffic."
+          "The reservations: it is Android only, Gboard and Samsung Keyboard are not supported, the README says development has largely shifted to FUTO Keyboard, the privacy policy is dated 2024, the licence limits use to non-commercial purposes."
         ]
       },
       "sources": {
@@ -398,9 +451,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "voice typing for the keyboard you keep",
+      "fact": "The app plugs into third-party keyboards such as HeliBoard, FlorisBoard and AnySoftKeyboard and, per the maker, runs speech models on the phone.",
+      "sourceUrl": "https://github.com/futo-org/voice-input#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -408,11 +467,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-de.webp",
-    "title": "FUTO Voice Input im Test: Android-App für Spracheingabe",
-    "seoTitle": "FUTO Voice Input Test: Android-App für Spracheingabe",
-    "intro": "FUTO Voice Input ist eine Android-App, die Tastaturen und Apps mit Android-Spracheingabe um Sprache-zu-Text erweitert. Laut Hersteller laufen die Sprachmodelle vollständig auf dem Handy. Der Test behandelt Funktionen, Lizenz, Preis und Grenzen.",
-    "metaDescription": "FUTO Voice Input ist eine Android-App für Spracheingabe, die laut Hersteller offline auf dem Handy läuft. Lizenz, Preis, Tastaturen und Grenzen geprüft.",
-    "twitterDescription": "FUTO Voice Input im Test: Android-Spracheingabe, die laut Hersteller auf dem Handy läuft. Quellen geprüft, nicht praktisch getestet.",
+    "title": "FUTO Voice Input Review: Diktieren in Ihrer Tastatur",
+    "seoTitle": "FUTO Voice Input Review: Diktieren in Ihrer Tastatur",
+    "intro": "FUTO Voice Input ist eine Android-App, die Tastaturen und Apps mit Android-Spracheingabe um Sprache-zu-Text erweitert. Laut Hersteller laufen die Sprachmodelle vollständig auf dem Handy. Diese Rezension behandelt Funktionen, Lizenz, Preis und Grenzen.",
+    "metaDescription": "Behalten Sie Ihre Android-Tastatur und ergänzen Sie Spracheingabe, die laut Anbieter auf dem Handy läuft. Einrichtung, Tastaturen, Preis und Lizenz.",
+    "twitterDescription": "FUTO Voice Input: Spracheingabe auf dem Handy für HeliBoard und andere Tastaturen, laut Anbieter. Einrichtung und Grenzen.",
     "audience": "Android-Nutzer, die per Sprache in ihrer Tastatur oder in Apps tippen möchten und wissen wollen, was laut Hersteller auf dem Handy bleibt, was die Lizenz erlaubt und welche Tastaturen funktionieren.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -427,11 +486,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input ist eine Android-App, die anderen Tastaturen und Apps Sprache-zu-Text hinzufügt; laut Hersteller läuft die gesamte Verarbeitung offline auf dem Handy.** Sie arbeitet über die Spracheingabe-Schnittstellen von Android und mit Tastaturen wie FUTO Keyboard und HeliBoard und unterstützt die Modelle Whisper, Parakeet und asr4all. Der Code steht unter der FUTO Source First License 1.0, die die Nutzung auf nichtkommerzielle Zwecke beschränkt. Der Test beruht auf Website, Datenschutzerklärung, Store-Eintrag und Repository des Herstellers, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**Mit FUTO Voice Input behalten Sie Tastaturen wie HeliBoard, FlorisBoard oder AnySoftKeyboard und ergänzen eine Spracheingabe, die laut Anbieter vollständig auf Ihrem Handy läuft.** Die Android-App nutzt die Spracheingabe-Schnittstellen von Android und unterstützt Whisper-, Parakeet- und asr4all-Modelle. Der Code steht unter der FUTO Source First License 1.0, die die Nutzung auf nichtkommerzielle Zwecke beschränkt.",
     "quickAnswerTop": {
       "de": {
-        "question": "Sendet FUTO Voice Input meine Stimme in die Cloud?",
-        "answer": "Laut Hersteller nicht. Der Google-Play-Eintrag sagt, die gesamte Verarbeitung erfolge vollständig offline auf dem Gerät, und Aufnahmen würden nie gespeichert oder irgendwohin gesendet; die Datenschutzerklärung sagt, Mikrofondaten würden immer auf dem Gerät verarbeitet. Die Erklärung nennt weitere Netzwerknutzungen: Update-Prüfung, Modell-Downloads, Zahlung und Absturzberichte.",
+        "question": "Kann ich meiner Tastatur eine private Spracheingabe hinzufügen?",
+        "answer": "Ja, wenn sie unterstützt wird. FUTO Voice Input arbeitet mit Tastaturen wie HeliBoard und FUTO Keyboard, und laut Anbieter wird alles auf dem Gerät verarbeitet, Aufnahmen werden weder gespeichert noch versendet. Die Datenschutzerklärung nennt weitere Netzzugriffe: Update-Prüfung, Modell-Downloads, Zahlung und Absturzberichte. Gboard und Samsung-Tastatur werden nicht unterstützt.",
         "bullets": [
           "Der Hersteller bietet die App zum Download an und bittet um eine optionale einmalige Lizenz, bei FUTO Pay mit 7 $ gelistet und auch für FUTO Keyboard gültig.",
           "Nur Android; laut README werden FUTO Keyboard und HeliBoard unterstützt, Gboard und die Samsung-Tastatur nicht.",
@@ -458,8 +517,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "Einrichtung",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelle und Grenzen",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
         "label": "Lizenz und Preis",
@@ -468,6 +535,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -512,6 +583,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Preis: Der Hersteller bietet eine optionale einmalige Lizenz an, bei FUTO Pay mit 7 $ gelistet.",
           "Gelesene aktuelle Version: v2.1; letzte Repository-Aktualisierung am 19. November 2026.",
           "Laut README hat sich die Entwicklung weitgehend zu FUTO Keyboard verlagert, das Spracheingabe eingebaut hat."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Website, Datenschutzerklärung, Store-Eintrag und Repository des Anbieters. PromptQuorum hat FUTO Voice Input weder installiert noch getestet."
+          }
         ]
       },
       "getIt": {
@@ -603,6 +680,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut der Tastaturseite des Herstellers hat FUTO Keyboard Whisper-Modelle eingebaut, asr4all und Nemotron brauchen aber derzeit die separate App FUTO Voice Input. Die README ergänzt, die Entwicklung habe sich weitgehend zu FUTO Keyboard verlagert, FUTO Voice Input bleibe für die Nutzung mit anderen Tastaturen verfügbar."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "FUTO Voice Input einrichten",
+        "content": [
+          "**App installieren, eine unterstützte Tastatur wählen und deren Mikrofontaste nutzen.**"
+        ],
+        "numberedItems": [
+          "Installieren Sie die App über Google Play, das F-Droid-Repository des Anbieters oder die eigenständige APK auf der [Website](https://voiceinput.futo.tech/).",
+          "Nutzen Sie eine unterstützte Tastatur, etwa HeliBoard, FUTO Keyboard oder AnySoftKeyboard; der Hilfebereich der App geht auf Tastaturen ein.",
+          "Lassen Sie die App ein Sprachmodell herunterladen, wenn Sie eines wählen.",
+          "Tippen Sie auf die Sprachtaste Ihrer Tastatur; das Sprachfeld öffnet sich anstelle der Tastatur.",
+          "Bei FUTO Keyboard schalten Sie dessen eingebaute Spracheingabe in den Einstellungen ab, wenn es diese App nutzen soll."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "Modelle und Grenzen",
@@ -618,7 +709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Punkt": "Modelle",
             "Laut Projekt": "Whisper, Parakeet, asr4all",
-            "Grenze": "Download-Größen nicht angegeben"
+            "Grenze": "Download nach Bedarf"
           },
           {
             "Punkt": "Sprachen",
@@ -628,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Punkt": "Hardware",
             "Laut Projekt": "Kein RAM-Wert angegeben",
-            "Grenze": "Tempo und Genauigkeit hier nicht getestet"
+            "Grenze": "–"
           },
           {
             "Punkt": "Android",
@@ -642,6 +733,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Die README nennt für die Whisper-Modelle diese Sprachen: Englisch, Chinesisch, Deutsch, Spanisch, Russisch, Französisch, Portugiesisch, Koreanisch, Japanisch, Türkisch, Polnisch, Italienisch, Schwedisch, Niederländisch, Katalanisch, Finnisch und Indonesisch. Es würden nur Sprachen mit mehr als 1.000 Trainingsstunden angeboten, und die chinesische Ausgabe könne traditionelle und vereinfachte Schriftzeichen mischen."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Nachricht diktieren.** Sprachtaste einer unterstützten Tastatur antippen und sprechen; der Text erscheint am Cursor.",
+          "**In Apps sprechen.** Apps, die Androids Spracherkennungs-Intent nutzen, öffnen ein schwebendes Sprachfenster.",
+          "**Weitere Modelle.** asr4all läuft über diese App; laut Anbieter braucht FUTO Keyboard sie für asr4all und Nemotron.",
+          "**In anderen Sprachen diktieren.** Das README nennt 17 Sprachen für die Whisper-Modelle."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -681,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Hersteller werden Mikrofondaten auf dem Handy verarbeitet; das Netz dient für Update-Prüfung, Modell-Downloads, Zahlung und Absturzberichte.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Hersteller werden Mikrofondaten auf dem Handy verarbeitet; das Netz dient für Update-Prüfung, Modell-Downloads, Zahlung und Absturzberichte.**"
         ],
         "items": [
           "Der Google-Play-Eintrag sagt, die gesamte Verarbeitung erfolge vollständig offline auf dem Gerät, Aufnahmen würden nie gespeichert oder irgendwohin gesendet, und die App nutze das Internet nur, wenn Sie optionale Modelle herunterladen.",
@@ -692,6 +793,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Der Abschnitt „Datensicherheit“ bei Google Play, vom Entwickler ausgefüllt, sagt, es würden keine Daten erhoben und keine Daten an Dritte weitergegeben.",
           "Die Datenschutzerklärung ist auf den 19. Juni 2024 datiert und gilt laut eigener Angabe ab Version 1.3.4; gelesen wurde Version 2.1.",
           "Eine Spracheingabe hört alles, was Sie sagen, und der Text geht an die App, in die Sie tippen, für die eine eigene Datenschutzerklärung gilt. Wenn Sie andere Personen aufnehmen, prüfen Sie, welche Einwilligungsregeln für Sie gelten. Das ist eine allgemeine Information, keine Rechtsberatung."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Gboard oder Samsung-Tastatur erwarten.** Beide sind laut README fest an ihre eigene Spracheingabe gebunden.",
+          "**FUTO Keyboard ignoriert die App.** Es nutzt die eingebaute Spracheingabe, bis Sie diese in den Tastatureinstellungen abschalten.",
+          "**Nutzerbericht, SwiftKey.** Laut README wurde Text manchmal nicht eingefügt.",
+          "**Eine App reagiert nicht.** Die SpeechRecognizer-API wird laut README noch nicht unterstützt.",
+          "**Seltene Sprachen mit kleinen Modellen.** Laut README ist die Genauigkeit bei weniger Trainingsdaten schwächer."
         ]
       },
       "vsAlternatives": {
@@ -720,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[Notely Voice](/de/power-local-llm/notely-voice-review)",
             "Wählen, wenn": "Sie Sprachnotizen auf Android und iPhone wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[Handy](/de/power-local-llm/handy-review)",
@@ -755,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Sprachen unterstützt die App?",
-            "a": "Die README nennt 17 Sprachen für die Whisper-Modelle, darunter Englisch, Deutsch, Französisch, Spanisch, Japanisch, Koreanisch und Chinesisch, und sagt, kleinere Modelle schnitten bei Sprachen mit weniger Trainingsstunden schlechter ab. PromptQuorum hat die Genauigkeit nicht getestet."
+            "a": "Die README nennt 17 Sprachen für die Whisper-Modelle, darunter Englisch, Deutsch, Französisch, Spanisch, Japanisch, Koreanisch und Chinesisch, und sagt, kleinere Modelle schnitten bei Sprachen mit weniger Trainingsstunden schlechter ab."
           }
         ]
       },
@@ -764,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "FUTO Voice Input passt zu Android-Nutzern, die Sprache-zu-Text wollen, das laut Hersteller auf dem Handy läuft und sich in eine Tastatur wie FUTO Keyboard oder HeliBoard einklinkt.",
-          "Die Vorbehalte: Es gibt die App nur für Android, Gboard und die Samsung-Tastatur werden nicht unterstützt, laut README hat sich die Entwicklung weitgehend zu FUTO Keyboard verlagert, die Datenschutzerklärung stammt von 2024, die Lizenz beschränkt die Nutzung auf nichtkommerzielle Zwecke, und PromptQuorum hat weder Tempo und Genauigkeit getestet noch den Datenverkehr untersucht."
+          "Die Vorbehalte: Es gibt die App nur für Android, Gboard und die Samsung-Tastatur werden nicht unterstützt, laut README hat sich die Entwicklung weitgehend zu FUTO Keyboard verlagert, die Datenschutzerklärung stammt von 2024, die Lizenz beschränkt die Nutzung auf nichtkommerzielle Zwecke."
         ]
       },
       "sources": {
@@ -791,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -799,11 +911,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-es.webp",
-    "title": "Reseña de FUTO Voice Input: app de dictado para Android",
-    "seoTitle": "Reseña de FUTO Voice Input: dictado por voz en Android",
+    "title": "FUTO Voice Input reseña: dictado en tu teclado",
+    "seoTitle": "FUTO Voice Input reseña: dictado en tu teclado",
     "intro": "FUTO Voice Input es una app de Android que añade voz a texto a teclados y apps compatibles con la entrada de voz de Android. Según el fabricante, ejecuta los modelos de voz por completo en el teléfono. Esta reseña cubre funciones, licencia, precio y límites.",
-    "metaDescription": "FUTO Voice Input es una app de voz a texto para Android que, según su fabricante, funciona sin conexión. Licencia, precio, teclados y límites.",
-    "twitterDescription": "Reseña de FUTO Voice Input: voz a texto en Android que, según el fabricante, se ejecuta en el teléfono. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Conserva tu teclado Android y añade dictado que, según el fabricante, funciona en el teléfono. Instalación, teclados, modelos, precio y licencia.",
+    "twitterDescription": "FUTO Voice Input: dictado en el teléfono para HeliBoard y otros teclados, según el fabricante. Instalación y límites.",
     "audience": "Usuarios de Android que quieren dictar en su teclado o en sus apps y quieren saber qué dice el fabricante que se queda en el teléfono, qué permite la licencia y qué teclados funcionan.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -818,11 +930,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input es una app de Android que añade voz a texto a otros teclados y apps; según su fabricante, todo el procesamiento se hace sin conexión en el teléfono.** Funciona mediante las interfaces de entrada de voz de Android y con teclados como FUTO Keyboard y HeliBoard, y admite los modelos Whisper, Parakeet y asr4all. El código se publica bajo la FUTO Source First License 1.0, que limita el uso a fines no comerciales. Esta reseña se basa en el sitio web, la política de privacidad, la ficha de la tienda y el repositorio del fabricante, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Con FUTO Voice Input conservas teclados como HeliBoard, FlorisBoard o AnySoftKeyboard y añades un dictado que, según el fabricante, funciona por completo en tu teléfono.** Es una app Android que se conecta mediante las interfaces de entrada de voz de Android y admite modelos Whisper, Parakeet y asr4all. El código se publica bajo la FUTO Source First License 1.0, que limita el uso a fines no comerciales.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿FUTO Voice Input envía mi voz a la nube?",
-        "answer": "No, según el fabricante. La ficha de Google Play dice que todo el procesamiento se hace por completo sin conexión en el dispositivo y que las grabaciones nunca se guardan ni se envían a ningún sitio, y la política de privacidad dice que los datos del micrófono siempre se procesan en el dispositivo. La política enumera otros usos de la red: comprobación de actualizaciones, descarga de modelos, pago e informes de fallos.",
+        "question": "¿Puedo añadir dictado privado al teclado que ya uso?",
+        "answer": "Sí, si es uno de los compatibles. FUTO Voice Input funciona con teclados como HeliBoard y FUTO Keyboard, y el fabricante dice que todo se procesa en el dispositivo y que las grabaciones no se guardan ni se envían. La política de privacidad enumera otros usos de red: actualizaciones, modelos, pagos e informes de fallos. Gboard y el teclado de Samsung no son compatibles.",
         "bullets": [
           "El fabricante ofrece la app para descargar y pide una licencia opcional de pago único, listada a 7 $ en FUTO Pay y válida también para FUTO Keyboard.",
           "Solo Android; el README indica que FUTO Keyboard y HeliBoard son compatibles y que Gboard y el teclado de Samsung no.",
@@ -849,8 +961,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "Instalación",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos y límites",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Licencia y precio",
@@ -859,6 +979,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -903,6 +1027,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Precio: el fabricante ofrece una licencia opcional de pago único, listada a 7 $ en FUTO Pay.",
           "Última versión leída: v2.1; última actualización del repositorio el 19 de noviembre de 2026.",
           "El README dice que el desarrollo se ha desplazado en gran parte a FUTO Keyboard, que incluye entrada de voz."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en el sitio web, la política de privacidad, la ficha de la tienda y el repositorio del fabricante. PromptQuorum no ha instalado ni probado FUTO Voice Input."
+          }
         ]
       },
       "getIt": {
@@ -994,6 +1124,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La página del teclado del fabricante dice que FUTO Keyboard trae modelos Whisper integrados, pero asr4all y Nemotron necesitan por ahora la app independiente FUTO Voice Input. El README añade que el desarrollo se ha desplazado en gran parte a FUTO Keyboard y que FUTO Voice Input seguirá disponible para usarla con otros teclados."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar FUTO Voice Input",
+        "content": [
+          "**Instala la app, elige un teclado compatible y usa su botón de voz.**"
+        ],
+        "numberedItems": [
+          "Instala la app desde Google Play, el repositorio F-Droid del fabricante o el APK independiente de la [web](https://voiceinput.futo.tech/).",
+          "Usa un teclado compatible, por ejemplo HeliBoard, FUTO Keyboard o AnySoftKeyboard; la ayuda de la app trata los teclados.",
+          "Deja que la app descargue un modelo de voz cuando elijas uno.",
+          "Toca el botón de voz del teclado: el panel de voz se abre en su lugar.",
+          "Con FUTO Keyboard, desactiva su dictado integrado en los ajustes si quieres que use esta app."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "Modelos y límites",
@@ -1009,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Modelos",
             "Según el proyecto": "Whisper, Parakeet, asr4all",
-            "Límite": "Tamaños de descarga no indicados"
+            "Límite": "Se descargan a demanda"
           },
           {
             "Elemento": "Idiomas",
@@ -1019,7 +1163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Hardware",
             "Según el proyecto": "Sin cifra de RAM indicada",
-            "Límite": "Velocidad y precisión no probadas aquí"
+            "Límite": "–"
           },
           {
             "Elemento": "Android",
@@ -1033,6 +1177,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "El README enumera estos idiomas para los modelos Whisper: inglés, chino, alemán, español, ruso, francés, portugués, coreano, japonés, turco, polaco, italiano, sueco, neerlandés, catalán, finés e indonesio. Dice que solo se ofrecen idiomas con más de 1.000 horas de entrenamiento y que la salida en chino puede mezclar caracteres tradicionales y simplificados."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Dictar un mensaje.** Toca el botón de voz de un teclado compatible y habla; el texto aparece en el cursor.",
+          "**Hablar dentro de apps.** Las que usan el intent de reconocimiento de voz de Android abren una ventana flotante.",
+          "**Otros modelos.** asr4all se usa mediante esta app; el fabricante dice que FUTO Keyboard la necesita para asr4all y Nemotron.",
+          "**Dictar en otro idioma.** El README enumera 17 idiomas para los modelos Whisper."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1072,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según el fabricante, los datos del micrófono se procesan en el teléfono; la red se usa para comprobar actualizaciones, descargar modelos, pagar y enviar informes de fallos.** PromptQuorum no inspeccionó el tráfico."
+          "**Según el fabricante, los datos del micrófono se procesan en el teléfono; la red se usa para comprobar actualizaciones, descargar modelos, pagar y enviar informes de fallos.**"
         ],
         "items": [
           "La ficha de Google Play dice que todo el procesamiento se hace por completo sin conexión en el dispositivo, que las grabaciones nunca se guardan ni se envían a ningún sitio y que la app usa internet solo cuando eliges descargar modelos opcionales.",
@@ -1083,6 +1237,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La sección de seguridad de los datos de Google Play, rellenada por el desarrollador, dice que no se recopilan datos y que no se comparten datos con terceros.",
           "La política de privacidad está fechada el 19 de junio de 2024 y dice que es válida desde la versión 1.3.4; la versión leída es la 2.1.",
           "Una entrada de voz oye todo lo que dices, y el texto va a la app en la que escribes, que tiene su propia política. Si grabas a otras personas, comprueba qué normas de consentimiento se aplican en tu caso. Es información general, no asesoramiento jurídico."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Esperarlo en Gboard o en el teclado Samsung.** Según el README, ambos usan solo su propia entrada de voz.",
+          "**FUTO Keyboard ignora la app.** Usa su dictado integrado hasta que lo desactives en los ajustes del teclado.",
+          "**Informe de usuarios, SwiftKey.** El README indica que a veces el texto no se inserta.",
+          "**Una app que no responde.** La API SpeechRecognizer aún no se admite, según el README.",
+          "**Idiomas poco frecuentes con modelos pequeños.** Según el README, la precisión baja con menos datos de entrenamiento."
         ]
       },
       "vsAlternatives": {
@@ -1146,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas admite?",
-            "a": "El README enumera 17 idiomas para los modelos Whisper, entre ellos inglés, alemán, francés, español, japonés, coreano y chino, y dice que los modelos pequeños rinden peor en idiomas con menos horas de entrenamiento. PromptQuorum no probó la precisión."
+            "a": "El README enumera 17 idiomas para los modelos Whisper, entre ellos inglés, alemán, francés, español, japonés, coreano y chino, y dice que los modelos pequeños rinden peor en idiomas con menos horas de entrenamiento."
           }
         ]
       },
@@ -1155,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "FUTO Voice Input encaja con usuarios de Android que quieren voz a texto que, según el fabricante, se ejecuta en el teléfono y se integra con un teclado como FUTO Keyboard o HeliBoard.",
-          "Las reservas: solo existe para Android, Gboard y el teclado de Samsung no son compatibles, el README dice que el desarrollo se ha desplazado en gran parte a FUTO Keyboard, la política de privacidad es de 2024, la licencia limita el uso a fines no comerciales y PromptQuorum no probó la velocidad ni la precisión ni inspeccionó el tráfico de red."
+          "Las reservas: solo existe para Android, Gboard y el teclado de Samsung no son compatibles, el README dice que el desarrollo se ha desplazado en gran parte a FUTO Keyboard, la política de privacidad es de 2024, la licencia limita el uso a fines no comerciales."
         ]
       },
       "sources": {
@@ -1182,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1190,11 +1355,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-fr.webp",
-    "title": "Test de FUTO Voice Input : appli de saisie vocale Android",
-    "seoTitle": "Test de FUTO Voice Input : saisie vocale Android",
-    "intro": "FUTO Voice Input est une appli Android qui ajoute la reconnaissance vocale aux claviers et applis compatibles avec la saisie vocale d’Android. Selon l’éditeur, elle exécute les modèles vocaux entièrement sur le téléphone. Ce test couvre les fonctions, la licence, le prix et les limites.",
-    "metaDescription": "FUTO Voice Input est une appli de saisie vocale Android qui, selon son éditeur, fonctionne hors ligne. Licence, prix, claviers et limites vérifiés.",
-    "twitterDescription": "Test de FUTO Voice Input : saisie vocale Android qui, selon l’éditeur, s’exécute sur le téléphone. Sources vérifiées, sans test pratique.",
+    "title": "Avis FUTO Voice Input : la dictée dans votre clavier",
+    "seoTitle": "Avis FUTO Voice Input : la dictée dans votre clavier",
+    "intro": "FUTO Voice Input est une appli Android qui ajoute la reconnaissance vocale aux claviers et applis compatibles avec la saisie vocale d’Android. Selon l’éditeur, elle exécute les modèles vocaux entièrement sur le téléphone. Cet article couvre les fonctions, la licence, le prix et les limites.",
+    "metaDescription": "Gardez votre clavier Android et ajoutez une dictée qui, selon l’éditeur, tourne sur le téléphone. Installation, claviers, modèles, prix et licence.",
+    "twitterDescription": "FUTO Voice Input : la dictée sur le téléphone pour HeliBoard et d’autres claviers, selon l’éditeur. Installation et limites.",
     "audience": "Utilisateurs d’Android qui veulent dicter dans leur clavier ou leurs applis et savoir ce qui, selon l’éditeur, reste sur le téléphone, ce que permet la licence et quels claviers fonctionnent.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1209,11 +1374,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input est une appli Android qui ajoute la reconnaissance vocale à d’autres claviers et applis ; selon son éditeur, tout le traitement se fait hors ligne sur le téléphone.** Elle passe par les interfaces de saisie vocale d’Android et par des claviers comme FUTO Keyboard et HeliBoard, et prend en charge les modèles Whisper, Parakeet et asr4all. Le code est publié sous la FUTO Source First License 1.0, qui limite l’usage à des fins non commerciales. Ce test repose sur le site, la politique de confidentialité, la fiche de la boutique et le dépôt de l’éditeur, pas sur un test pratique.",
+    "leadAnswerBlock": "**Avec FUTO Voice Input, vous gardez un clavier comme HeliBoard, FlorisBoard ou AnySoftKeyboard et ajoutez une saisie vocale qui, selon l’éditeur, tourne entièrement sur votre téléphone.** Cette application Android passe par les interfaces de saisie vocale d’Android et prend en charge les modèles Whisper, Parakeet et asr4all. Le code est publié sous FUTO Source First License 1.0, qui limite l’usage à des fins non commerciales.",
     "quickAnswerTop": {
       "fr": {
-        "question": "FUTO Voice Input envoie-t-elle ma voix dans le cloud ?",
-        "answer": "Pas selon l’éditeur. La fiche Google Play indique que tout le traitement se fait entièrement hors ligne sur l’appareil et que les enregistrements ne sont jamais conservés ni envoyés ailleurs, et la politique de confidentialité indique que les données du microphone sont toujours traitées sur l’appareil. La politique cite d’autres usages du réseau : vérification des mises à jour, téléchargement de modèles, paiement et rapports de plantage.",
+        "question": "Puis-je ajouter une dictée privée à mon clavier ?",
+        "answer": "Oui, s’il est pris en charge. FUTO Voice Input fonctionne avec des claviers comme HeliBoard et FUTO Keyboard, et l’éditeur indique que tout est traité sur l’appareil et que les enregistrements ne sont ni conservés ni envoyés. La politique de confidentialité cite d’autres usages du réseau : mises à jour, modèles, paiement et rapports de plantage. Gboard et le clavier Samsung ne sont pas pris en charge.",
         "bullets": [
           "L’éditeur propose l’appli en téléchargement et demande une licence facultative à paiement unique, affichée à 7 $ sur FUTO Pay et valable aussi pour FUTO Keyboard.",
           "Android uniquement ; le README indique que FUTO Keyboard et HeliBoard sont pris en charge, mais pas Gboard ni le clavier Samsung.",
@@ -1240,8 +1405,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "Installation",
+        "anchor": "setup"
+      },
+      {
         "label": "Modèles et limites",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
       },
       {
         "label": "Licence et prix",
@@ -1250,6 +1423,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1294,6 +1471,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prix : l’éditeur propose une licence facultative à paiement unique, affichée à 7 $ sur FUTO Pay.",
           "Dernière version lue : v2.1 ; dernière mise à jour du dépôt le 19 novembre 2026.",
           "Le README indique que le développement s’est surtout déplacé vers FUTO Keyboard, qui intègre la saisie vocale."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Fondé sur le site, la politique de confidentialité, la fiche de la boutique et le dépôt de l’éditeur. PromptQuorum n’a ni installé ni testé FUTO Voice Input."
+          }
         ]
       },
       "getIt": {
@@ -1385,6 +1568,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La page clavier de l’éditeur indique que FUTO Keyboard intègre des modèles Whisper, mais qu’asr4all et Nemotron exigent pour l’instant l’appli séparée FUTO Voice Input. Le README ajoute que le développement s’est surtout déplacé vers FUTO Keyboard et que FUTO Voice Input reste disponible pour une utilisation avec d’autres claviers."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer FUTO Voice Input",
+        "content": [
+          "**Installez l’application, choisissez un clavier compatible et utilisez sa touche vocale.**"
+        ],
+        "numberedItems": [
+          "Installez l’application depuis Google Play, le dépôt F-Droid de l’éditeur ou l’APK autonome du [site](https://voiceinput.futo.tech/).",
+          "Utilisez un clavier compatible, par exemple HeliBoard, FUTO Keyboard ou AnySoftKeyboard ; la section d’aide de l’application aborde les claviers.",
+          "Laissez l’application télécharger un modèle vocal quand vous en choisissez un.",
+          "Touchez la touche vocale du clavier : le panneau vocal s’ouvre à la place du clavier.",
+          "Avec FUTO Keyboard, désactivez sa dictée intégrée dans ses réglages s’il doit utiliser cette application."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "Modèles et limites",
@@ -1400,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Modèles",
             "Selon le projet": "Whisper, Parakeet, asr4all",
-            "Limite": "Tailles de téléchargement non indiquées"
+            "Limite": "Téléchargés à la demande"
           },
           {
             "Élément": "Langues",
@@ -1410,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Matériel",
             "Selon le projet": "Aucune valeur de RAM indiquée",
-            "Limite": "Vitesse et précision non testées ici"
+            "Limite": "–"
           },
           {
             "Élément": "Android",
@@ -1424,6 +1621,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Le README liste ces langues pour les modèles Whisper : anglais, chinois, allemand, espagnol, russe, français, portugais, coréen, japonais, turc, polonais, italien, suédois, néerlandais, catalan, finnois et indonésien. Il précise que seules les langues de plus de 1 000 heures d’entraînement sont proposées et que la sortie en chinois peut mélanger caractères traditionnels et simplifiés."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Dicter un message.** Touchez la touche vocale d’un clavier compatible et parlez ; le texte s’écrit au curseur.",
+          "**Parler dans les applications.** Celles qui utilisent l’intent de reconnaissance vocale d’Android ouvrent une fenêtre flottante.",
+          "**Autres modèles.** asr4all passe par cette application ; l’éditeur indique que FUTO Keyboard en a besoin pour asr4all et Nemotron.",
+          "**Dicter dans une autre langue.** Le README liste 17 langues pour les modèles Whisper."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1463,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon l’éditeur, les données du microphone sont traitées sur le téléphone ; le réseau sert à vérifier les mises à jour, télécharger des modèles, payer et envoyer des rapports de plantage.** PromptQuorum n’a pas inspecté le trafic."
+          "**Selon l’éditeur, les données du microphone sont traitées sur le téléphone ; le réseau sert à vérifier les mises à jour, télécharger des modèles, payer et envoyer des rapports de plantage.**"
         ],
         "items": [
           "La fiche Google Play indique que tout le traitement se fait entièrement hors ligne sur l’appareil, que les enregistrements ne sont jamais conservés ni envoyés ailleurs et que l’appli n’utilise internet que lorsque vous choisissez de télécharger des modèles facultatifs.",
@@ -1474,6 +1681,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La section sur la sécurité des données de Google Play, remplie par le développeur, indique qu’aucune donnée n’est collectée et qu’aucune donnée n’est partagée avec des tiers.",
           "La politique de confidentialité est datée du 19 juin 2024 et se dit valable à partir de la version 1.3.4 ; la version lue est la 2.1.",
           "Une saisie vocale entend tout ce que vous dites, et le texte part vers l’appli dans laquelle vous écrivez, qui a sa propre politique. Si vous enregistrez d’autres personnes, vérifiez quelles règles de consentement s’appliquent à vous. Il s’agit d’une information générale, pas d’un conseil juridique."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**L’attendre dans Gboard ou le clavier Samsung.** Selon le README, ils sont liés à leur propre saisie vocale.",
+          "**FUTO Keyboard ignore l’application.** Sa dictée intégrée est utilisée tant que vous ne la désactivez pas dans ses réglages.",
+          "**Signalement d’utilisateurs, SwiftKey.** Le README indique que le texte n’est parfois pas inséré.",
+          "**Une application sans réaction.** L’API SpeechRecognizer n’est pas encore prise en charge, selon le README.",
+          "**Langues rares avec petits modèles.** Selon le README, la précision baisse quand il y a moins de données d’entraînement."
         ]
       },
       "vsAlternatives": {
@@ -1502,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[Notely Voice](/fr/power-local-llm/notely-voice-review)",
             "À choisir si": "Vous voulez des notes vocales sur Android et iPhone",
-            "Prix": "Voir le test"
+            "Prix": "Voir l’avis"
           },
           {
             "Outil": "[Handy](/fr/power-local-llm/handy-review)",
@@ -1537,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues prend-elle en charge ?",
-            "a": "Le README liste 17 langues pour les modèles Whisper, dont l’anglais, l’allemand, le français, l’espagnol, le japonais, le coréen et le chinois, et indique que les petits modèles sont moins bons dans les langues peu représentées à l’entraînement. PromptQuorum n’a pas testé la précision."
+            "a": "Le README liste 17 langues pour les modèles Whisper, dont l’anglais, l’allemand, le français, l’espagnol, le japonais, le coréen et le chinois, et indique que les petits modèles sont moins bons dans les langues peu représentées à l’entraînement."
           }
         ]
       },
@@ -1546,7 +1764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "FUTO Voice Input convient aux utilisateurs d’Android qui veulent une reconnaissance vocale qui, selon l’éditeur, s’exécute sur le téléphone et s’intègre à un clavier comme FUTO Keyboard ou HeliBoard.",
-          "Les réserves : l’appli n’existe que pour Android, Gboard et le clavier Samsung ne sont pas pris en charge, le README indique que le développement s’est surtout déplacé vers FUTO Keyboard, la politique de confidentialité date de 2024, la licence limite l’usage à des fins non commerciales, et PromptQuorum n’a testé ni la vitesse ni la précision et n’a pas inspecté le trafic réseau."
+          "Les réserves : l’appli n’existe que pour Android, Gboard et le clavier Samsung ne sont pas pris en charge, le README indique que le développement s’est surtout déplacé vers FUTO Keyboard, la politique de confidentialité date de 2024, la licence limite l’usage à des fins non commerciales."
         ]
       },
       "sources": {
@@ -1573,7 +1791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1581,11 +1799,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-ja.webp",
-    "title": "FUTO Voice Inputレビュー：Android向け音声入力アプリ",
-    "seoTitle": "FUTO Voice Input：Android音声入力アプリ",
+    "title": "FUTO Voice Inputレビュー：音声入力を追加",
+    "seoTitle": "FUTO Voice Inputレビュー：音声入力を追加",
     "intro": "FUTO Voice Inputは、Androidの音声入力に対応したキーボードやアプリに音声認識を追加するAndroidアプリです。開発元によると、音声モデルはすべて端末上で動作します。このレビューでは機能、ライセンス、価格、限界を取り上げます。",
-    "metaDescription": "FUTO Voice Inputは、開発元によると端末上でオフライン動作するAndroid用の音声入力アプリです。ライセンス、価格、対応キーボード、限界を確認しました。",
-    "twitterDescription": "FUTO Voice Inputレビュー：開発元によると端末上で動くAndroid音声入力。出典を確認済みで、実機テストはしていません。",
+    "metaDescription": "いつものAndroidキーボードに、開発元によると端末内で動く音声入力を追加できます。導入手順、対応キーボード、モデル、価格、ライセンスを解説します。",
+    "twitterDescription": "FUTO Voice Input：HeliBoardなどに端末内の音声入力を追加（開発元の説明）。導入手順と制限。",
     "audience": "キーボードやアプリで音声入力を使いたいAndroidユーザーで、開発元の説明では何が端末内にとどまるのか、ライセンスで何が許されるのか、どのキーボードが使えるのかを知りたい方。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1600,11 +1818,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Inputは、他のキーボードやアプリに音声認識を追加するAndroidアプリで、開発元によると処理はすべて端末上でオフラインで行われます。** Androidの音声入力インターフェース経由で、FUTO KeyboardやHeliBoardなどのキーボードと連携し、Whisper、Parakeet、asr4allのモデルに対応します。コードはFUTO Source First License 1.0で公開されており、利用は非商用目的に限られます。このレビューは開発元のWebサイト、プライバシーポリシー、ストアの掲載情報、リポジトリに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**FUTO Voice Inputを使うと、HeliBoard、FlorisBoard、AnySoftKeyboardなどのキーボードはそのままに、開発元によるとすべて端末内で動く音声入力を追加できます。** Androidの音声入力インターフェースで連携するアプリで、Whisper、Parakeet、asr4allのモデルに対応します。コードはFUTO Source First License 1.0で公開され、利用は非商用目的に限られます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "FUTO Voice Inputは音声をクラウドに送りますか？",
-        "answer": "開発元によると、送りません。Google Playの掲載情報には、処理はすべて端末上で完全にオフラインで行われ、録音は保存も送信もされないとあります。プライバシーポリシーには、マイクのデータは常に端末上で処理されるとあります。ポリシーはそのほかのネットワーク利用として、更新の確認、モデルのダウンロード、支払い、クラッシュレポートを挙げています。",
+        "question": "今のキーボードにプライバシー重視の音声入力を追加できますか？",
+        "answer": "対応キーボードなら可能です。HeliBoardやFUTO Keyboardなどで使え、開発元は処理がすべて端末上で行われ、録音は保存も送信もされないと説明しています。プライバシーポリシーには更新確認、モデル取得、支払い、クラッシュレポートの通信も挙げられています。GboardとSamsungキーボードは非対応です。",
         "bullets": [
           "開発元はアプリをダウンロード提供しており、任意の買い切りライセンスを案内しています。FUTO Payでは7ドルで、FUTO Keyboardにも有効です。",
           "Android専用です。READMEではFUTO KeyboardとHeliBoardが対応、GboardとSamsungキーボードは非対応とされています。",
@@ -1631,8 +1849,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "モデルと限界",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
       },
       {
         "label": "ライセンスと価格",
@@ -1641,6 +1867,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "プライバシーと限界",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1685,6 +1915,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "価格：開発元は任意の買い切りライセンスを案内しており、FUTO Payでは7ドルです。",
           "確認した最新バージョンはv2.1で、リポジトリの最終更新は2026年11月19日です。",
           "READMEによると、開発の中心は音声入力を内蔵するFUTO Keyboardに移っています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "開発元のWebサイト、プライバシーポリシー、ストア情報、リポジトリに基づきます。PromptQuorumはFUTO Voice Inputをインストールもテストもしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1776,6 +2012,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "開発元のキーボードのページによると、FUTO KeyboardはWhisperモデルを内蔵していますが、asr4allとNemotronは現時点では別アプリのFUTO Voice Inputが必要です。READMEは、開発の中心がFUTO Keyboardに移った一方で、他のキーボードで使いたい人向けにFUTO Voice Inputは引き続き提供されると補足しています。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "FUTO Voice Inputの導入手順",
+        "content": [
+          "**アプリを入れ、対応キーボードを選び、音声ボタンを使います。**"
+        ],
+        "numberedItems": [
+          "Google Play、開発元のF-Droidリポジトリ、または[公式サイト](https://voiceinput.futo.tech/)の単体APKからインストールします。",
+          "HeliBoard、FUTO Keyboard、AnySoftKeyboardなどの対応キーボードを使います。アプリのヘルプでもキーボード対応に触れています。",
+          "音声モデルを選んだら、アプリにダウンロードさせます。",
+          "キーボードの音声ボタンを押すと、キーボードの代わりに音声パネルが開きます。",
+          "FUTO Keyboardでこのアプリを使う場合は、設定で内蔵の音声入力をオフにします。"
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "モデルと限界",
@@ -1791,7 +2041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "モデル",
             "プロジェクトの説明": "Whisper、Parakeet、asr4all",
-            "限界": "ダウンロードサイズは記載なし"
+            "限界": "必要時にダウンロード"
           },
           {
             "項目": "言語",
@@ -1801,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "ハードウェア",
             "プロジェクトの説明": "RAMの目安は記載なし",
-            "限界": "速度と精度はここでは未検証"
+            "限界": "–"
           },
           {
             "項目": "Android",
@@ -1815,6 +2065,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "READMEはWhisperモデル向けに次の言語を挙げています：英語、中国語、ドイツ語、スペイン語、ロシア語、フランス語、ポルトガル語、韓国語、日本語、トルコ語、ポーランド語、イタリア語、スウェーデン語、オランダ語、カタルーニャ語、フィンランド語、インドネシア語。学習データが1,000時間を超える言語だけを提供しているとあり、中国語の出力では繁体字と簡体字が混ざることがあるとされています。日本語も一覧に含まれています。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**メッセージを口述する。** 対応キーボードの音声ボタンを押して話すと、カーソル位置に入力されます。",
+          "**アプリ内で話す。** Androidの音声認識インテントを使うアプリでは、浮かぶウィンドウが開きます。",
+          "**他のモデルを使う。** asr4allはこのアプリ経由です。開発元は、FUTO Keyboardでasr4allとNemotronを使うにはこのアプリが必要としています。",
+          "**他の言語で入力する。** READMEはWhisperモデル向けに17言語を挙げています。"
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1854,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと限界",
         "content": [
-          "**開発元によると、マイクのデータは端末上で処理されます。ネットワークは、更新の確認、モデルのダウンロード、支払い、クラッシュレポートに使われます。** PromptQuorumは通信内容を検査していません。"
+          "**開発元によると、マイクのデータは端末上で処理されます。ネットワークは、更新の確認、モデルのダウンロード、支払い、クラッシュレポートに使われます。**"
         ],
         "items": [
           "Google Playの掲載情報には、処理はすべて端末上で完全にオフラインで行われ、録音は保存も送信もされず、任意のモデルをダウンロードするときだけインターネットを使うとあります。",
@@ -1865,6 +2125,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "開発者が記入したGoogle Playのデータセーフティの項目には、データは収集されず、第三者とも共有されないとあります。",
           "プライバシーポリシーの日付は2024年6月19日で、バージョン1.3.4時点で有効とされています。確認したバージョンは2.1です。",
           "音声入力は話した内容をすべて聞き取り、テキストは入力先のアプリに渡されます。そのアプリには別のポリシーが適用されます。他の人の声を録音する場合は、自分に適用される同意のルールを確認してください。これは一般的な情報であり、法的助言ではありません。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**GboardやSamsungキーボードで使おうとする。** READMEによると、どちらも自社などの音声入力に固定されています。",
+          "**FUTO Keyboardがアプリを使わない。** 設定で内蔵の音声入力をオフにするまで内蔵側が使われます。",
+          "**利用者の報告（SwiftKey）。** READMEには、テキストが挿入されないことがあるとの報告が記されています。",
+          "**アプリが反応しない。** READMEによるとSpeechRecognizer APIはまだ非対応です。",
+          "**小型モデルで話者の少ない言語を使う。** READMEは学習データが少ない言語で精度が下がるとしています。"
         ]
       },
       "vsAlternatives": {
@@ -1928,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "対応言語は何ですか？",
-            "a": "READMEはWhisperモデル向けに17言語を挙げており、英語、ドイツ語、フランス語、スペイン語、日本語、韓国語、中国語を含みます。学習時間が少ない言語では小型モデルの精度が下がるとも記しています。日本語の認識精度はPromptQuorumでは検証していません。"
+            "a": "READMEはWhisperモデル向けに17言語を挙げており、英語、ドイツ語、フランス語、スペイン語、日本語、韓国語、中国語を含みます。学習時間が少ない言語では小型モデルの精度が下がるとも記しています。"
           }
         ]
       },
@@ -1937,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "FUTO Voice Inputは、開発元によると端末上で動き、FUTO KeyboardやHeliBoardのようなキーボードと連携する音声認識を使いたいAndroidユーザーに向いています。",
-          "留意点：Android専用であること、GboardとSamsungキーボードは非対応であること、READMEによると開発の中心がFUTO Keyboardに移っていること、プライバシーポリシーが2024年のものであること、ライセンスが非商用利用に限られること、そしてPromptQuorumが速度と精度を検証せず、通信内容も検査していないことです。"
+          "留意点：Android専用であること、GboardとSamsungキーボードは非対応であること、READMEによると開発の中心がFUTO Keyboardに移っていること、プライバシーポリシーが2024年のものであること、ライセンスが非商用利用に限られることです。"
         ]
       },
       "sources": {
@@ -1964,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1972,11 +2243,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-zh.webp",
-    "title": "FUTO Voice Input 评测：Android 语音输入应用",
-    "seoTitle": "FUTO Voice Input 评测：Android 语音输入",
+    "title": "FUTO Voice Input评测：给键盘加语音",
+    "seoTitle": "FUTO Voice Input评测：给键盘加语音",
     "intro": "FUTO Voice Input 是一款 Android 应用，为支持 Android 语音输入的键盘和应用增加语音转文字功能。据开发方称，语音模型完全在手机上运行。本评测涵盖功能、许可、价格和限制。",
-    "metaDescription": "FUTO Voice Input 是一款 Android 语音输入应用，据开发方称可在手机上离线运行。本文核对了许可、价格、支持的键盘和限制，来源均已检查。",
-    "twitterDescription": "FUTO Voice Input 评测：据开发方称在手机上运行的 Android 语音输入。已核对来源，未做实测。",
+    "metaDescription": "保留你常用的安卓键盘，加上开发方称在手机上运行的语音输入。本文介绍安装步骤、支持的键盘、模型、价格和许可。",
+    "twitterDescription": "FUTO Voice Input：为HeliBoard等键盘添加手机本地语音输入（开发方说明）。安装与限制。",
     "audience": "想在键盘或应用中语音输入的 Android 用户，以及想了解开发方称哪些内容留在手机上、许可允许什么、哪些键盘可用的读者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1991,11 +2262,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input 是一款为其他键盘和应用增加语音转文字功能的 Android 应用；据其开发方称，所有处理都在手机上离线完成。** 它通过 Android 的语音输入接口工作，可与 FUTO Keyboard、HeliBoard 等键盘配合，支持 Whisper、Parakeet 和 asr4all 模型。代码按 FUTO Source First License 1.0 发布，该许可把使用限定在非商业目的。本评测依据开发方的网站、隐私政策、应用商店页面和代码仓库，并非实测。",
+    "leadAnswerBlock": "**使用 FUTO Voice Input，你可以保留 HeliBoard、FlorisBoard 或 AnySoftKeyboard 等键盘，并加上开发方称完全在手机上运行的语音输入。** 它通过 Android 的语音输入接口工作，支持 Whisper、Parakeet 和 asr4all 模型。代码按 FUTO Source First License 1.0 发布，该许可把使用限定在非商业目的。",
     "quickAnswerTop": {
       "zh": {
-        "question": "FUTO Voice Input 会把我的语音发到云端吗？",
-        "answer": "据开发方称不会。Google Play 页面称，所有处理都在设备上完全离线完成，录音不会被保存或发送到任何地方；隐私政策称，麦克风数据始终在设备上处理。政策还列出了其他网络用途：检查更新、下载模型、付款和崩溃报告。",
+        "question": "能给现在用的键盘加上注重隐私的语音输入吗？",
+        "answer": "如果是受支持的键盘就可以。FUTO Voice Input 可与 HeliBoard、FUTO Keyboard 等配合，开发方称全部处理在设备上完成，录音不会保存或发送。隐私政策另列出网络用途：检查更新、下载模型、付款和崩溃报告。不支持 Gboard 和三星键盘。",
         "bullets": [
           "开发方提供应用下载，并提供可选的一次性许可，FUTO Pay 标价 7 美元，也适用于 FUTO Keyboard。",
           "仅限 Android；README 列出 FUTO Keyboard 和 HeliBoard 受支持，Gboard 和三星键盘不受支持。",
@@ -2022,8 +2293,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "安装步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "模型与限制",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
         "label": "许可与价格",
@@ -2032,6 +2311,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "隐私与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -2076,6 +2359,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "价格：开发方提供可选的一次性许可，FUTO Pay 标价 7 美元。",
           "读取到的最新版本：v2.1；代码仓库最近更新于 2026 年 11 月 19 日。",
           "README 称开发重心已基本转向内置语音输入的 FUTO Keyboard。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据开发方网站、隐私政策、应用商店页面和代码仓库撰写。PromptQuorum 未安装或测试过 FUTO Voice Input。"
+          }
         ]
       },
       "getIt": {
@@ -2167,6 +2456,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "开发方的键盘页面称，FUTO Keyboard 内置了 Whisper 模型，但 asr4all 和 Nemotron 目前需要单独的 FUTO Voice Input 应用。README 补充说，开发重心已基本转向 FUTO Keyboard，而 FUTO Voice Input 仍可供搭配其他键盘使用。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 FUTO Voice Input",
+        "content": [
+          "**安装应用，选用受支持的键盘，点它的语音键。**"
+        ],
+        "numberedItems": [
+          "从 Google Play、开发方的 F-Droid 仓库或[官网](https://voiceinput.futo.tech/)的独立 APK 安装。",
+          "使用受支持的键盘，例如 HeliBoard、FUTO Keyboard 或 AnySoftKeyboard；应用的帮助部分提到键盘支持。",
+          "选定语音模型后，让应用下载。",
+          "点击键盘上的语音键，语音面板会替代键盘打开。",
+          "使用 FUTO Keyboard 时，如想改用本应用，请在键盘设置中关闭内置语音输入。"
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "模型与限制",
@@ -2182,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "模型",
             "项目所述": "Whisper、Parakeet、asr4all",
-            "限制": "已读页面未给出下载大小"
+            "限制": "按需下载"
           },
           {
             "项目": "语言",
@@ -2192,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "硬件",
             "项目所述": "未给出内存数值",
-            "限制": "速度与精度此处未测试"
+            "限制": "–"
           },
           {
             "项目": "Android",
@@ -2206,6 +2509,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "README 为 Whisper 模型列出以下语言：英语、中文、德语、西班牙语、俄语、法语、葡萄牙语、韩语、日语、土耳其语、波兰语、意大利语、瑞典语、荷兰语、加泰罗尼亚语、芬兰语和印度尼西亚语。它称只提供训练时长超过 1,000 小时的语言，并且中文输出可能混用繁体和简体字符。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**口述消息。** 点受支持键盘的语音键后说话，文字会输入到光标处。",
+          "**在应用内说话。** 使用 Android 语音识别意图的应用会打开悬浮窗口。",
+          "**使用其他模型。** asr4all 通过本应用使用；开发方称 FUTO Keyboard 用 asr4all 和 Nemotron 需要本应用。",
+          "**用其他语言输入。** README 为 Whisper 模型列出 17 种语言。"
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2245,7 +2558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据开发方称，麦克风数据在手机上处理；网络用于检查更新、下载模型、付款和崩溃报告。** PromptQuorum 没有检查网络流量。"
+          "**据开发方称，麦克风数据在手机上处理；网络用于检查更新、下载模型、付款和崩溃报告。**"
         ],
         "items": [
           "Google Play 页面称，所有处理都在设备上完全离线完成，录音不会被保存或发送到任何地方，应用仅在你选择下载可选模型时使用互联网。",
@@ -2256,6 +2569,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "由开发者填写的 Google Play 数据安全部分称，不收集数据，也不与第三方共享数据。",
           "隐私政策的日期为 2024 年 6 月 19 日，自称自 1.3.4 版起有效；读取到的版本为 2.1。",
           "语音输入会听到你说的所有内容，文字会交给你正在输入的应用，该应用有自己的政策。如果你录制他人的声音，请查看适用于你的同意规则。这是一般性信息，不构成法律意见。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**指望在 Gboard 或三星键盘里使用。** README 称两者固定使用各自指定的语音输入。",
+          "**FUTO Keyboard 不调用本应用。** 在键盘设置中关闭内置语音输入之前，它一直用内置的。",
+          "**用户反馈（SwiftKey）。** README 提到有用户反映文字有时未插入。",
+          "**某个应用没有反应。** README 称尚不支持 SpeechRecognizer API。",
+          "**用小模型识别训练数据少的语言。** README 称此类语言准确度较低。"
         ]
       },
       "vsAlternatives": {
@@ -2319,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "它支持哪些语言？",
-            "a": "README 为 Whisper 模型列出 17 种语言，包括英语、德语、法语、西班牙语、日语、韩语和中文，并称小模型在训练时长较少的语言上表现更差。PromptQuorum 未测试精度。"
+            "a": "README 为 Whisper 模型列出 17 种语言，包括英语、德语、法语、西班牙语、日语、韩语和中文，并称小模型在训练时长较少的语言上表现更差。"
           }
         ]
       },
@@ -2328,7 +2652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "FUTO Voice Input 适合想使用据开发方称在手机上运行、并能接入 FUTO Keyboard 或 HeliBoard 等键盘的语音转文字功能的 Android 用户。",
-          "需要注意：仅限 Android；Gboard 和三星键盘不受支持；README 称开发重心已基本转向 FUTO Keyboard；隐私政策是 2024 年的；许可把使用限定在非商业目的；PromptQuorum 没有测试速度和精度，也没有检查网络流量。"
+          "需要注意：仅限 Android；Gboard 和三星键盘不受支持；README 称开发重心已基本转向 FUTO Keyboard；隐私政策是 2024 年的；许可把使用限定在非商业目的。"
         ]
       },
       "sources": {
@@ -2355,7 +2679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2363,11 +2687,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-pt.webp",
-    "title": "Análise do FUTO Voice Input: app de voz para texto no Android",
-    "seoTitle": "Análise do FUTO Voice Input: voz para texto no Android",
+    "title": "FUTO Voice Input análise: ditado no seu teclado",
+    "seoTitle": "FUTO Voice Input análise: ditado no seu teclado",
     "intro": "O FUTO Voice Input é um app para Android que adiciona voz para texto a teclados e apps compatíveis com a entrada de voz do Android. Segundo o fabricante, ele executa os modelos de voz inteiramente no celular. A análise cobre recursos, licença, preço e limites.",
-    "metaDescription": "O FUTO Voice Input é um app de voz para texto no Android que, segundo o fabricante, funciona offline. Licença, preço, teclados e limites conferidos.",
-    "twitterDescription": "Análise do FUTO Voice Input: voz para texto no Android que, segundo o fabricante, roda no celular. Fontes conferidas, sem teste prático.",
+    "metaDescription": "Mantenha seu teclado Android e adicione ditado que, segundo o fabricante, roda no celular. Instalação, teclados, modelos, preço e licença.",
+    "twitterDescription": "FUTO Voice Input: ditado no celular para o HeliBoard e outros teclados, segundo o fabricante. Instalação e limites.",
     "audience": "Usuários de Android que querem ditar no teclado ou nos apps e querem saber o que, segundo o fabricante, fica no celular, o que a licença permite e quais teclados funcionam.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2382,11 +2706,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O FUTO Voice Input é um app para Android que adiciona voz para texto a outros teclados e apps; segundo o fabricante, todo o processamento é feito offline no celular.** Ele funciona pelas interfaces de entrada de voz do Android e com teclados como FUTO Keyboard e HeliBoard, e aceita os modelos Whisper, Parakeet e asr4all. O código é publicado sob a FUTO Source First License 1.0, que limita o uso a fins não comerciais. A análise se baseia no site, na política de privacidade, na página da loja e no repositório do fabricante, não em testes práticos.",
+    "leadAnswerBlock": "**Com o FUTO Voice Input você mantém teclados como HeliBoard, FlorisBoard ou AnySoftKeyboard e adiciona um ditado que, segundo o fabricante, roda inteiramente no seu celular.** É um app Android que se conecta pelas interfaces de entrada de voz do Android e aceita modelos Whisper, Parakeet e asr4all. O código é publicado sob a FUTO Source First License 1.0, que limita o uso a fins não comerciais.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O FUTO Voice Input envia minha voz para a nuvem?",
-        "answer": "Não, segundo o fabricante. A página do Google Play diz que todo o processamento é feito totalmente offline no dispositivo e que as gravações nunca são salvas nem enviadas a lugar nenhum, e a política de privacidade diz que os dados do microfone são sempre processados no dispositivo. A política lista outros usos da rede: verificação de atualizações, download de modelos, pagamento e relatórios de falhas.",
+        "question": "Posso adicionar ditado privado ao teclado que já uso?",
+        "answer": "Sim, se ele for compatível. O FUTO Voice Input funciona com teclados como HeliBoard e FUTO Keyboard, e o fabricante diz que tudo é processado no aparelho e que as gravações não são salvas nem enviadas. A política de privacidade lista outros usos de rede: atualizações, modelos, pagamento e relatórios de falhas. Gboard e o teclado Samsung não são compatíveis.",
         "bullets": [
           "O fabricante oferece o app para download e pede uma licença opcional de pagamento único, listada a US$ 7 no FUTO Pay e válida também para o FUTO Keyboard.",
           "Somente Android; o README lista FUTO Keyboard e HeliBoard como compatíveis e Gboard e o teclado da Samsung como não compatíveis.",
@@ -2413,8 +2737,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "Instalação",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos e limites",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Licença e preço",
@@ -2423,6 +2755,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2467,6 +2803,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Preço: o fabricante oferece uma licença opcional de pagamento único, listada a US$ 7 no FUTO Pay.",
           "Última versão lida: v2.1; última atualização do repositório em 19 de novembro de 2026.",
           "O README diz que o desenvolvimento se deslocou em grande parte para o FUTO Keyboard, que tem entrada de voz embutida."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Baseado no site, na política de privacidade, na página da loja e no repositório do fabricante. O PromptQuorum não instalou nem testou o FUTO Voice Input."
+          }
         ]
       },
       "getIt": {
@@ -2558,6 +2900,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A página do teclado do fabricante diz que o FUTO Keyboard traz modelos Whisper embutidos, mas asr4all e Nemotron precisam, por enquanto, do app separado FUTO Voice Input. O README acrescenta que o desenvolvimento se deslocou em grande parte para o FUTO Keyboard e que o FUTO Voice Input continua disponível para uso com outros teclados."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o FUTO Voice Input",
+        "content": [
+          "**Instale o app, escolha um teclado compatível e use o botão de voz dele.**"
+        ],
+        "numberedItems": [
+          "Instale o app pelo Google Play, pelo repositório F-Droid do fabricante ou pelo APK avulso no [site](https://voiceinput.futo.tech/).",
+          "Use um teclado compatível, por exemplo HeliBoard, FUTO Keyboard ou AnySoftKeyboard; a Ajuda do app fala sobre teclados.",
+          "Deixe o app baixar um modelo de voz quando você escolher um.",
+          "Toque no botão de voz do teclado: o painel de voz abre no lugar dele.",
+          "No FUTO Keyboard, desative o ditado embutido nas configurações se quiser que ele use este app."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "Modelos e limites",
@@ -2573,7 +2929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Modelos",
             "Segundo o projeto": "Whisper, Parakeet, asr4all",
-            "Limite": "Tamanhos de download não informados"
+            "Limite": "Baixados sob demanda"
           },
           {
             "Item": "Idiomas",
@@ -2583,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Hardware",
             "Segundo o projeto": "Nenhum valor de RAM informado",
-            "Limite": "Velocidade e precisão não testadas aqui"
+            "Limite": "–"
           },
           {
             "Item": "Android",
@@ -2597,6 +2953,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "O README lista estes idiomas para os modelos Whisper: inglês, chinês, alemão, espanhol, russo, francês, português, coreano, japonês, turco, polonês, italiano, sueco, holandês, catalão, finlandês e indonésio. Diz que só são oferecidos idiomas com mais de 1.000 horas de treinamento e que a saída em chinês pode misturar caracteres tradicionais e simplificados."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Ditar uma mensagem.** Toque no botão de voz de um teclado compatível e fale; o texto entra no cursor.",
+          "**Falar dentro de apps.** Apps que usam o intent de reconhecimento de voz do Android abrem uma janela flutuante.",
+          "**Outros modelos.** O asr4all é usado por este app; o fabricante diz que o FUTO Keyboard precisa dele para asr4all e Nemotron.",
+          "**Ditar em outro idioma.** O README lista 17 idiomas para os modelos Whisper."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2636,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo o fabricante, os dados do microfone são processados no celular; a rede é usada para verificar atualizações, baixar modelos, pagar e enviar relatórios de falhas.** O PromptQuorum não inspecionou o tráfego."
+          "**Segundo o fabricante, os dados do microfone são processados no celular; a rede é usada para verificar atualizações, baixar modelos, pagar e enviar relatórios de falhas.**"
         ],
         "items": [
           "A página do Google Play diz que todo o processamento é feito totalmente offline no dispositivo, que as gravações nunca são salvas nem enviadas a lugar nenhum e que o app só usa a internet quando você escolhe baixar modelos opcionais.",
@@ -2647,6 +3013,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A seção de segurança dos dados do Google Play, preenchida pelo desenvolvedor, diz que nenhum dado é coletado e nenhum dado é compartilhado com terceiros.",
           "A política de privacidade é datada de 19 de junho de 2024 e diz valer a partir da versão 1.3.4; a versão lida é a 2.1.",
           "Uma entrada de voz ouve tudo o que você diz, e o texto vai para o app em que você digita, que tem sua própria política. Se você grava outras pessoas, verifique quais regras de consentimento se aplicam a você. Isto é informação geral, não aconselhamento jurídico."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar uso no Gboard ou no teclado Samsung.** Segundo o README, ambos usam só a própria entrada de voz.",
+          "**O FUTO Keyboard ignora o app.** Ele usa o ditado embutido até você desativá-lo nas configurações do teclado.",
+          "**Relato de usuários, SwiftKey.** O README informa que às vezes o texto não é inserido.",
+          "**Um app que não responde.** A API SpeechRecognizer ainda não é aceita, segundo o README.",
+          "**Idiomas raros em modelos pequenos.** Segundo o README, a precisão cai onde há menos dados de treino."
         ]
       },
       "vsAlternatives": {
@@ -2710,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas ele aceita?",
-            "a": "O README lista 17 idiomas para os modelos Whisper, entre eles inglês, alemão, francês, espanhol, japonês, coreano e chinês, e diz que os modelos menores vão pior em idiomas com menos horas de treinamento. O PromptQuorum não testou a precisão."
+            "a": "O README lista 17 idiomas para os modelos Whisper, entre eles inglês, alemão, francês, espanhol, japonês, coreano e chinês, e diz que os modelos menores vão pior em idiomas com menos horas de treinamento."
           }
         ]
       },
@@ -2719,7 +3096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O FUTO Voice Input serve a usuários de Android que querem voz para texto que, segundo o fabricante, roda no celular e se integra a um teclado como FUTO Keyboard ou HeliBoard.",
-          "As ressalvas: existe só para Android, Gboard e o teclado da Samsung não são aceitos, o README diz que o desenvolvimento se deslocou em grande parte para o FUTO Keyboard, a política de privacidade é de 2024, a licença limita o uso a fins não comerciais, e o PromptQuorum não testou velocidade nem precisão nem inspecionou o tráfego de rede."
+          "As ressalvas: existe só para Android, Gboard e o teclado da Samsung não são aceitos, o README diz que o desenvolvimento se deslocou em grande parte para o FUTO Keyboard, a política de privacidade é de 2024, a licença limita o uso a fins não comerciais."
         ]
       },
       "sources": {
@@ -2746,7 +3123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2754,11 +3131,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-ar.webp",
-    "title": "مراجعة FUTO Voice Input: تطبيق إدخال صوتي لأندرويد",
-    "seoTitle": "مراجعة FUTO Voice Input: إدخال صوتي لأندرويد",
+    "title": "مراجعة FUTO Voice Input: إملاء صوتي داخل لوحة مفاتيحك",
+    "seoTitle": "مراجعة FUTO Voice Input: إملاء صوتي داخل لوحة مفاتيحك",
     "intro": "FUTO Voice Input تطبيق لأندرويد يضيف تحويل الكلام إلى نص إلى لوحات المفاتيح والتطبيقات التي تدعم الإدخال الصوتي في أندرويد. وبحسب الشركة المطوّرة تعمل نماذج الكلام بالكامل على الهاتف. تتناول المراجعة الميزات والترخيص والسعر والحدود.",
-    "metaDescription": "FUTO Voice Input تطبيق إدخال صوتي لأندرويد يعمل، بحسب مطوّره، دون إنترنت على الهاتف. تم التحقق من الترخيص والسعر ولوحات المفاتيح المدعومة والحدود.",
-    "twitterDescription": "مراجعة FUTO Voice Input: إدخال صوتي لأندرويد يعمل على الهاتف بحسب المطوّر. المصادر مفحوصة دون اختبار عملي.",
+    "metaDescription": "احتفظ بلوحة مفاتيح أندرويد وأضف إملاءً صوتياً يعمل على الهاتف بحسب المطوّر. التثبيت ولوحات المفاتيح المدعومة والنماذج والسعر والترخيص.",
+    "twitterDescription": "FUTO Voice Input: إملاء على الهاتف لـ HeliBoard ولوحات أخرى بحسب المطوّر. التثبيت والقيود.",
     "audience": "مستخدمو أندرويد الذين يريدون الإدخال الصوتي في لوحة المفاتيح أو التطبيقات، ويريدون معرفة ما يبقى على الهاتف بحسب المطوّر وما يسمح به الترخيص وأي لوحات مفاتيح تعمل معه.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2773,11 +3150,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input تطبيق لأندرويد يضيف تحويل الكلام إلى نص إلى لوحات مفاتيح وتطبيقات أخرى؛ وبحسب مطوّره تتم كل المعالجة دون اتصال بالإنترنت على الهاتف.** يعمل عبر واجهات الإدخال الصوتي في أندرويد ومع لوحات مفاتيح مثل FUTO Keyboard وHeliBoard، ويدعم نماذج Whisper وParakeet وasr4all. تُنشر الشيفرة بموجب FUTO Source First License 1.0 التي تقصر الاستخدام على الأغراض غير التجارية. تستند المراجعة إلى موقع المطوّر وسياسة الخصوصية وصفحة المتجر والمستودع، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**مع FUTO Voice Input تحتفظ بلوحات مفاتيح مثل HeliBoard أو FlorisBoard أو AnySoftKeyboard وتضيف إدخالاً صوتياً يعمل، بحسب المطوّر، بالكامل على هاتفك.** وهو تطبيق أندرويد يتصل عبر واجهات الإدخال الصوتي في أندرويد ويدعم نماذج Whisper وParakeet وasr4all. الشيفرة منشورة بموجب FUTO Source First License 1.0 التي تقصر الاستخدام على الأغراض غير التجارية.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يرسل FUTO Voice Input صوتي إلى السحابة؟",
-        "answer": "ليس بحسب المطوّر. تقول صفحة Google Play إن كل المعالجة تتم بالكامل دون اتصال على الجهاز وإن التسجيلات لا تُحفظ ولا تُرسل إلى أي مكان، وتقول سياسة الخصوصية إن بيانات الميكروفون تُعالج دائمًا على الجهاز. وتذكر السياسة استخدامات أخرى للشبكة: التحقق من التحديثات وتنزيل النماذج والدفع وتقارير الأعطال.",
+        "question": "هل يمكنني إضافة إملاء خاص إلى لوحة مفاتيحي الحالية؟",
+        "answer": "نعم إن كانت من المدعومة. يعمل FUTO Voice Input مع لوحات مثل HeliBoard وFUTO Keyboard، ويقول المطوّر إن المعالجة كلها على الجهاز وإن التسجيلات لا تُحفظ ولا تُرسل. وتذكر سياسة الخصوصية استخدامات أخرى للشبكة: التحديثات وتنزيل النماذج والدفع وتقارير الأعطال. ولا يدعم Gboard ولا لوحة Samsung.",
         "bullets": [
           "يوفّر المطوّر التطبيق للتنزيل ويطلب ترخيصًا اختياريًا بدفعة واحدة، مدرجًا بسعر 7 دولارات على FUTO Pay وصالحًا أيضًا لـ FUTO Keyboard.",
           "لأندرويد فقط؛ يذكر README أن FUTO Keyboard وHeliBoard مدعومان وأن Gboard ولوحة مفاتيح Samsung غير مدعومتين.",
@@ -2804,8 +3181,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "التثبيت",
+        "anchor": "setup"
+      },
+      {
         "label": "النماذج والحدود",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
       },
       {
         "label": "الترخيص والسعر",
@@ -2814,6 +3199,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الخصوصية والحدود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2858,6 +3247,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "السعر: يقدّم المطوّر ترخيصًا اختياريًا بدفعة واحدة، مدرجًا بسعر 7 دولارات على FUTO Pay.",
           "آخر إصدار تمت قراءته: v2.1؛ وآخر تحديث للمستودع في 19 نوفمبر 2026.",
           "يقول README إن التطوير انتقل في معظمه إلى FUTO Keyboard المزوّد بإدخال صوتي مدمج."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "المراجعة مبنية على موقع المطوّر وسياسة الخصوصية وصفحة المتجر والمستودع. لم يثبّت PromptQuorum تطبيق FUTO Voice Input ولم يختبره."
+          }
         ]
       },
       "getIt": {
@@ -2949,6 +3344,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تقول صفحة لوحة المفاتيح لدى المطوّر إن FUTO Keyboard يضم نماذج Whisper مدمجة، لكن asr4all وNemotron تحتاجان حاليًا إلى تطبيق FUTO Voice Input المنفصل. ويضيف README أن التطوير انتقل في معظمه إلى FUTO Keyboard وأن FUTO Voice Input يبقى متاحًا للاستخدام مع لوحات مفاتيح أخرى."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت FUTO Voice Input",
+        "content": [
+          "**ثبّت التطبيق واختر لوحة مفاتيح مدعومة واستخدم زر الصوت فيها.**"
+        ],
+        "numberedItems": [
+          "ثبّت التطبيق من Google Play أو من مستودع F-Droid الخاص بالمطوّر أو من ملف APK في [الموقع](https://voiceinput.futo.tech/).",
+          "استخدم لوحة مدعومة مثل HeliBoard أو FUTO Keyboard أو AnySoftKeyboard، ويتناول قسم المساعدة في التطبيق دعم اللوحات.",
+          "دع التطبيق ينزّل نموذج الصوت عندما تختاره.",
+          "اضغط زر الصوت في لوحة المفاتيح فتظهر لوحة الصوت مكانها.",
+          "مع FUTO Keyboard عطّل الإدخال الصوتي المدمج من إعداداتها إن أردت أن تستخدم هذا التطبيق."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "النماذج والحدود",
@@ -2964,7 +3373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "النماذج",
             "بحسب المشروع": "Whisper وParakeet وasr4all",
-            "الحد": "أحجام التنزيل غير مذكورة"
+            "الحد": "تُنزّل عند الطلب"
           },
           {
             "البند": "اللغات",
@@ -2974,7 +3383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "العتاد",
             "بحسب المشروع": "لا يوجد رقم لذاكرة RAM",
-            "الحد": "السرعة والدقة لم تُختبرا هنا"
+            "الحد": "–"
           },
           {
             "البند": "أندرويد",
@@ -2988,6 +3397,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "يذكر README هذه اللغات لنماذج Whisper: الإنجليزية والصينية والألمانية والإسبانية والروسية والفرنسية والبرتغالية والكورية واليابانية والتركية والبولندية والإيطالية والسويدية والهولندية والكاتالونية والفنلندية والإندونيسية. ويقول إن اللغات التي تزيد ساعات تدريبها على 1,000 ساعة فقط هي المعروضة، وإن الإخراج الصيني قد يخلط بين الأحرف التقليدية والمبسّطة."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**إملاء رسالة.** اضغط زر الصوت في لوحة مدعومة وتكلم فيُكتب النص عند المؤشر.",
+          "**التحدث داخل التطبيقات.** التطبيقات التي تستخدم قصد التعرف على الكلام في أندرويد تفتح نافذة عائمة.",
+          "**نماذج أخرى.** يتوفر asr4all عبر هذا التطبيق، ويقول المطوّر إن FUTO Keyboard تحتاجه لنموذجي asr4all وNemotron.",
+          "**الإملاء بلغة أخرى.** يذكر README 17 لغة لنماذج Whisper."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -3027,7 +3446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**بحسب المطوّر تُعالج بيانات الميكروفون على الهاتف؛ وتُستخدم الشبكة للتحقق من التحديثات وتنزيل النماذج والدفع وتقارير الأعطال.** لم تفحص PromptQuorum حركة الشبكة."
+          "**بحسب المطوّر تُعالج بيانات الميكروفون على الهاتف؛ وتُستخدم الشبكة للتحقق من التحديثات وتنزيل النماذج والدفع وتقارير الأعطال.**"
         ],
         "items": [
           "تقول صفحة Google Play إن كل المعالجة تتم بالكامل دون اتصال على الجهاز، وإن التسجيلات لا تُحفظ ولا تُرسل إلى أي مكان، وإن التطبيق يستخدم الإنترنت فقط حين تختار تنزيل نماذج اختيارية.",
@@ -3038,6 +3457,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يقول قسم أمان البيانات في Google Play، الذي يملؤه المطوّر، إنه لا تُجمع بيانات ولا تُشارك بيانات مع جهات خارجية.",
           "سياسة الخصوصية مؤرخة في 19 يونيو 2024 وتذكر أنها سارية اعتبارًا من الإصدار 1.3.4؛ والإصدار الذي قُرئ هو 2.1.",
           "الإدخال الصوتي يسمع كل ما تقوله، ويذهب النص إلى التطبيق الذي تكتب فيه ولديه سياسته الخاصة. وإذا سجّلت أشخاصًا آخرين فتحقق من قواعد الموافقة التي تنطبق عليك. هذه معلومات عامة وليست استشارة قانونية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**انتظاره داخل Gboard أو لوحة Samsung.** بحسب README كلتاهما مقيّدة بإدخالها الصوتي.",
+          "**تجاهل FUTO Keyboard للتطبيق.** تستخدم إدخالها المدمج حتى تعطّله من إعداداتها.",
+          "**بلاغ مستخدمين بخصوص SwiftKey.** يذكر README أن النص لا يُدرج أحياناً.",
+          "**تطبيق لا يستجيب.** بحسب README لا تُدعم واجهة SpeechRecognizer بعد.",
+          "**لغات قليلة البيانات مع نماذج صغيرة.** بحسب README تقل الدقة حيث كانت بيانات التدريب أقل."
         ]
       },
       "vsAlternatives": {
@@ -3101,7 +3531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما اللغات التي يدعمها؟",
-            "a": "يذكر README 17 لغة لنماذج Whisper، منها الإنجليزية والألمانية والفرنسية والإسبانية واليابانية والكورية والصينية، ويقول إن النماذج الأصغر أضعف في اللغات الأقل ساعات تدريب. لم تختبر PromptQuorum الدقة."
+            "a": "يذكر README 17 لغة لنماذج Whisper، منها الإنجليزية والألمانية والفرنسية والإسبانية واليابانية والكورية والصينية، ويقول إن النماذج الأصغر أضعف في اللغات الأقل ساعات تدريب."
           }
         ]
       },
@@ -3110,7 +3540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب FUTO Voice Input مستخدمي أندرويد الذين يريدون تحويل الكلام إلى نص يعمل بحسب المطوّر على الهاتف ويتكامل مع لوحة مفاتيح مثل FUTO Keyboard أو HeliBoard.",
-          "التحفظات: هو لأندرويد فقط، وGboard ولوحة مفاتيح Samsung غير مدعومتين، ويقول README إن التطوير انتقل في معظمه إلى FUTO Keyboard، وسياسة الخصوصية تعود إلى 2024، والترخيص يقصر الاستخدام على الأغراض غير التجارية، ولم تختبر PromptQuorum السرعة ولا الدقة ولم تفحص حركة الشبكة."
+          "التحفظات: هو لأندرويد فقط، وGboard ولوحة مفاتيح Samsung غير مدعومتين، ويقول README إن التطوير انتقل في معظمه إلى FUTO Keyboard، وسياسة الخصوصية تعود إلى 2024، والترخيص يقصر الاستخدام على الأغراض غير التجارية."
         ]
       },
       "sources": {
@@ -3137,7 +3567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -3145,11 +3575,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/futo-voice-input-review-hero-ko.webp",
-    "title": "FUTO Voice Input 리뷰: Android 음성 입력 앱",
-    "seoTitle": "FUTO Voice Input 리뷰: Android 음성 입력 앱",
+    "title": "FUTO Voice Input 리뷰: 내 키보드에 음성 입력",
+    "seoTitle": "FUTO Voice Input 리뷰: 내 키보드에 음성 입력",
     "intro": "FUTO Voice Input은 Android 음성 입력을 지원하는 키보드와 앱에 음성 인식 기능을 더해 주는 Android 앱입니다. 개발사에 따르면 음성 모델이 전적으로 휴대폰에서 실행됩니다. 이 리뷰는 기능, 라이선스, 가격, 한계를 다룹니다.",
-    "metaDescription": "FUTO Voice Input은 개발사에 따르면 휴대폰에서 오프라인으로 작동하는 Android 음성 입력 앱입니다. 라이선스, 가격, 지원 키보드, 한계를 확인했습니다.",
-    "twitterDescription": "FUTO Voice Input 리뷰: 개발사에 따르면 휴대폰에서 실행되는 Android 음성 입력. 출처 확인, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "쓰던 Android 키보드는 그대로 두고, 개발사에 따르면 휴대폰에서 동작하는 음성 입력을 추가합니다. 설치, 지원 키보드, 모델, 가격, 라이선스를 정리했습니다.",
+    "twitterDescription": "FUTO Voice Input: HeliBoard 등에 휴대폰 내 음성 입력 추가(개발사 설명). 설치와 한계.",
     "audience": "키보드나 앱에서 음성으로 입력하려는 Android 사용자로, 개발사가 말하는 휴대폰 내 처리 범위, 라이선스가 허용하는 것, 사용할 수 있는 키보드를 알고 싶은 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -3164,11 +3594,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**FUTO Voice Input은 다른 키보드와 앱에 음성 인식을 더해 주는 Android 앱이며, 개발사에 따르면 모든 처리가 휴대폰에서 오프라인으로 이루어집니다.** Android의 음성 입력 인터페이스를 통해 FUTO Keyboard, HeliBoard 같은 키보드와 함께 작동하며 Whisper, Parakeet, asr4all 모델을 지원합니다. 코드는 FUTO Source First License 1.0으로 공개되어 있고, 이 라이선스는 사용을 비상업적 목적으로 제한합니다. 이 리뷰는 개발사의 웹사이트, 개인정보 처리방침, 스토어 페이지, 저장소를 바탕으로 했으며 직접 테스트한 것이 아닙니다.",
+    "leadAnswerBlock": "**FUTO Voice Input을 쓰면 HeliBoard, FlorisBoard, AnySoftKeyboard 같은 키보드를 그대로 두고, 개발사에 따르면 휴대폰에서 전부 처리되는 음성 입력을 더할 수 있습니다.** Android의 음성 입력 인터페이스로 연결되는 앱이며 Whisper, Parakeet, asr4all 모델을 지원합니다. 코드는 FUTO Source First License 1.0으로 공개되어 있고 사용은 비상업적 목적으로 제한됩니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "FUTO Voice Input은 내 음성을 클라우드로 보내나요?",
-        "answer": "개발사에 따르면 보내지 않습니다. Google Play 페이지에는 모든 처리가 기기에서 완전히 오프라인으로 이루어지며 녹음은 저장되거나 어디로도 전송되지 않는다고 적혀 있고, 개인정보 처리방침에는 마이크 데이터가 항상 기기에서 처리된다고 적혀 있습니다. 방침은 그 밖의 네트워크 사용으로 업데이트 확인, 모델 다운로드, 결제, 비정상 종료 보고서를 듭니다.",
+        "question": "지금 쓰는 키보드에 개인정보를 지키는 음성 입력을 추가할 수 있습니까?",
+        "answer": "지원 키보드라면 가능합니다. HeliBoard와 FUTO Keyboard 등에서 동작하며, 개발사는 모든 처리가 기기에서 이뤄지고 녹음은 저장되거나 전송되지 않는다고 밝힙니다. 개인정보 처리방침에는 업데이트 확인, 모델 다운로드, 결제, 비정상 종료 보고서의 네트워크 사용도 적혀 있습니다. Gboard와 삼성 키보드는 지원하지 않습니다.",
         "bullets": [
           "개발사는 앱을 내려받도록 제공하면서 선택적인 1회 라이선스를 안내하며, FUTO Pay에는 7달러로 올라 있고 FUTO Keyboard에도 유효합니다.",
           "Android 전용입니다. README는 FUTO Keyboard와 HeliBoard를 지원, Gboard와 삼성 키보드는 지원 안 함으로 적고 있습니다.",
@@ -3195,8 +3625,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-futo-voice-input"
       },
       {
+        "label": "설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "모델과 한계",
         "anchor": "model-and-limits"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
       },
       {
         "label": "라이선스와 가격",
@@ -3205,6 +3643,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -3249,6 +3691,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "가격: 개발사는 선택적인 1회 라이선스를 안내하며 FUTO Pay에는 7달러로 올라 있습니다.",
           "확인한 최신 버전은 v2.1이며, 저장소의 마지막 업데이트는 2026년 11월 19일입니다.",
           "README에 따르면 개발은 음성 입력을 내장한 FUTO Keyboard 쪽으로 대부분 옮겨 갔습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "개발사의 웹사이트, 개인정보 처리방침, 스토어 페이지, 저장소를 바탕으로 합니다. PromptQuorum은 FUTO Voice Input을 설치하거나 테스트하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -3340,6 +3788,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개발사의 키보드 페이지에 따르면 FUTO Keyboard에는 Whisper 모델이 내장되어 있지만 asr4all과 Nemotron은 현재 별도 앱인 FUTO Voice Input이 필요합니다. README는 개발이 대부분 FUTO Keyboard로 옮겨 갔지만, 다른 키보드와 쓰려는 사용자를 위해 FUTO Voice Input은 계속 제공된다고 덧붙입니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "FUTO Voice Input 설치 방법",
+        "content": [
+          "**앱을 설치하고 지원 키보드를 고른 뒤 음성 버튼을 사용합니다.**"
+        ],
+        "numberedItems": [
+          "Google Play, 개발사의 F-Droid 저장소 또는 [웹사이트](https://voiceinput.futo.tech/)의 단독 APK로 설치합니다.",
+          "HeliBoard, FUTO Keyboard, AnySoftKeyboard 같은 지원 키보드를 사용합니다. 앱 도움말에서도 키보드 지원을 다룹니다.",
+          "음성 모델을 선택하면 앱이 내려받도록 합니다.",
+          "키보드의 음성 버튼을 누르면 키보드 자리에 음성 패널이 열립니다.",
+          "FUTO Keyboard에서 이 앱을 쓰려면 설정에서 내장 음성 입력을 끕니다."
+        ]
+      },
       "details": {
         "id": "model-and-limits",
         "title": "모델과 한계",
@@ -3355,7 +3817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "모델",
             "프로젝트 설명": "Whisper, Parakeet, asr4all",
-            "한계": "다운로드 크기는 명시 없음"
+            "한계": "필요할 때 내려받음"
           },
           {
             "항목": "언어",
@@ -3365,7 +3827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "하드웨어",
             "프로젝트 설명": "RAM 수치 명시 없음",
-            "한계": "속도와 정확도는 여기서 미검증"
+            "한계": "–"
           },
           {
             "항목": "Android",
@@ -3379,6 +3841,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "README는 Whisper 모델용 언어로 영어, 중국어, 독일어, 스페인어, 러시아어, 프랑스어, 포르투갈어, 한국어, 일본어, 튀르키예어, 폴란드어, 이탈리아어, 스웨덴어, 네덜란드어, 카탈루냐어, 핀란드어, 인도네시아어를 듭니다. 학습 시간이 1,000시간을 넘는 언어만 제공하며, 중국어 출력에서는 번체와 간체가 섞일 수 있다고 합니다. 한국어도 목록에 포함되어 있습니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**메시지 받아쓰기.** 지원 키보드의 음성 버튼을 누르고 말하면 커서 위치에 입력됩니다.",
+          "**앱 안에서 말하기.** Android 음성 인식 인텐트를 쓰는 앱에서는 떠 있는 창이 열립니다.",
+          "**다른 모델 쓰기.** asr4all은 이 앱으로 사용합니다. 개발사는 FUTO Keyboard에서 asr4all과 Nemotron을 쓰려면 이 앱이 필요하다고 합니다.",
+          "**다른 언어로 입력.** README는 Whisper 모델의 17개 언어를 나열합니다."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -3418,7 +3890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개발사에 따르면 마이크 데이터는 휴대폰에서 처리되며, 네트워크는 업데이트 확인, 모델 다운로드, 결제, 비정상 종료 보고서에 쓰입니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**개발사에 따르면 마이크 데이터는 휴대폰에서 처리되며, 네트워크는 업데이트 확인, 모델 다운로드, 결제, 비정상 종료 보고서에 쓰입니다.**"
         ],
         "items": [
           "Google Play 페이지에는 모든 처리가 기기에서 완전히 오프라인으로 이루어지고, 녹음은 저장되거나 어디로도 전송되지 않으며, 선택 모델을 내려받을 때만 인터넷을 쓴다고 적혀 있습니다.",
@@ -3429,6 +3901,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개발자가 작성한 Google Play 데이터 보안 항목에는 수집하는 데이터가 없고 제3자와 공유하는 데이터도 없다고 적혀 있습니다.",
           "개인정보 처리방침의 날짜는 2024년 6월 19일이며 버전 1.3.4부터 유효하다고 밝힙니다. 확인한 버전은 2.1입니다.",
           "음성 입력은 사용자가 하는 말을 모두 듣고, 텍스트는 입력 중인 앱으로 전달되며 그 앱에는 별도의 방침이 적용됩니다. 다른 사람의 목소리를 녹음한다면 본인에게 적용되는 동의 규칙을 확인하세요. 이는 일반 정보이며 법률 자문이 아닙니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**Gboard나 삼성 키보드에서 쓰려 하기.** README에 따르면 두 키보드는 정해진 음성 입력만 씁니다.",
+          "**FUTO Keyboard가 앱을 쓰지 않음.** 설정에서 내장 음성 입력을 끄기 전까지는 내장 기능을 씁니다.",
+          "**사용자 보고(SwiftKey).** README에는 텍스트가 가끔 입력되지 않는다는 보고가 있다고 적혀 있습니다.",
+          "**앱이 반응하지 않음.** README에 따르면 SpeechRecognizer API는 아직 지원하지 않습니다.",
+          "**작은 모델로 학습 데이터가 적은 언어 인식.** README는 이런 언어에서 정확도가 낮다고 밝힙니다."
         ]
       },
       "vsAlternatives": {
@@ -3492,7 +3975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "어떤 언어를 지원하나요?",
-            "a": "README는 Whisper 모델용으로 17개 언어를 들며 영어, 독일어, 프랑스어, 스페인어, 일본어, 한국어, 중국어가 포함됩니다. 학습 시간이 적은 언어에서는 소형 모델이 더 못한 성능을 보인다고도 적혀 있습니다. 한국어 인식 정확도는 PromptQuorum이 테스트하지 않았습니다."
+            "a": "README는 Whisper 모델용으로 17개 언어를 들며 영어, 독일어, 프랑스어, 스페인어, 일본어, 한국어, 중국어가 포함됩니다. 학습 시간이 적은 언어에서는 소형 모델이 더 못한 성능을 보인다고도 적혀 있습니다."
           }
         ]
       },
@@ -3501,7 +3984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "FUTO Voice Input은 개발사에 따르면 휴대폰에서 실행되고 FUTO Keyboard나 HeliBoard 같은 키보드와 연동되는 음성 인식을 원하는 Android 사용자에게 맞습니다.",
-          "유의할 점: Android 전용이고, Gboard와 삼성 키보드는 지원하지 않으며, README에 따르면 개발이 대부분 FUTO Keyboard로 옮겨 갔고, 개인정보 처리방침이 2024년 것이며, 라이선스가 사용을 비상업적 목적으로 제한하고, PromptQuorum이 속도와 정확도를 테스트하지 않았고 네트워크 트래픽도 검사하지 않았다는 점입니다."
+          "유의할 점: Android 전용이고, Gboard와 삼성 키보드는 지원하지 않으며, README에 따르면 개발이 대부분 FUTO Keyboard로 옮겨 갔고, 개인정보 처리방침이 2024년 것이며, 라이선스가 사용을 비상업적 목적으로 제한한다는 점입니다."
         ]
       },
       "sources": {
@@ -3527,5 +4010,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

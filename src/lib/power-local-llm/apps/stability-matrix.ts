@@ -44,11 +44,11 @@ export const app: ToolRecord = {
     github: 'https://github.com/LykosAI/StabilityMatrix',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub release v2.17.0 (2026-11-24) assets: StabilityMatrix-win-x64.zip (extract, run StabilityMatrix.exe), StabilityMatrix-macos-arm64.dmg (drag to Applications), StabilityMatrix-linux-x64.zip (contains an AppImage); docs: "Official releases are portable and self-contained", no global Python or Git needed. Checked 2026-12-24.',
+  installEvidence: 'GitHub release v2.17.1 (2026-12-26) assets: StabilityMatrix-win-x64.zip (extract, run StabilityMatrix.exe), StabilityMatrix-macos-arm64.dmg (drag to Applications), StabilityMatrix-linux-x64.zip (contains an AppImage); docs: "Official releases are portable and self-contained", no global Python or Git needed. Checked 2027-01-01.',
   compare: { desktopApp: true, modelLibrary: true, videoGeneration: true }, // desktop app (releases above); Model Browser for CivitAI and Hugging Face (README); Inference UI video tabs (release notes v2.17.0: Text to Video, Image to Video). Not stated: inpainting, local API server, headless mode, node editor of its own.
-  lastUpstreamUpdate: '2026-12-12',
-  lastUpstreamUpdateSource: 'https://github.com/LykosAI/StabilityMatrix/commits/main',
-  pqReview: { date: '2026-12-24', version: '2.17.0', versionSourceUrl: 'https://github.com/LykosAI/StabilityMatrix/releases/tag/v2.17.0' },
+  lastUpstreamUpdate: '2026-12-26',
+  lastUpstreamUpdateSource: 'https://github.com/LykosAI/StabilityMatrix/releases/tag/v2.17.1',
+  pqReview: { date: '2027-01-01', version: '2.17.1', versionSourceUrl: 'https://github.com/LykosAI/StabilityMatrix/releases/tag/v2.17.1' },
   tagline: {
     en: 'Free, AGPL-3.0 desktop package manager and launcher for Windows, macOS and Linux that installs and runs local Stable Diffusion UIs such as ComfyUI and Automatic1111, with a built-in Inference UI and a CivitAI and Hugging Face model browser',
     de: 'Kostenloser Desktop-Paketmanager und Launcher unter AGPL-3.0 für Windows, macOS und Linux, der lokale Stable-Diffusion-Oberflächen wie ComfyUI und Automatic1111 installiert und startet, mit eigener Inference-Oberfläche und Modell-Browser für CivitAI und Hugging Face',
@@ -62,5 +62,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'stability-matrix-review',
   verdict: 'Best for people with an NVIDIA, AMD (Windows or Linux), Intel Arc or Apple silicon computer who want one free launcher to install, update and switch between local Stable Diffusion UIs, as the maker describes; limited by the hardware and storage those packages need, optional online features (Lykos account, analytics, cloud prompt tools) that the maker documents, third-party packages and models that carry their own licences, and speed and privacy claims PromptQuorum could not verify.',
-  lastVerifiedDate: '2026-12-24',
+  lastVerifiedDate: '2027-01-01',
 }

@@ -7,19 +7,18 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-en.webp",
-    "title": "ON1 Photo RAW Review: AI RAW Editor for Mac and Windows",
-    "seoTitle": "ON1 Photo RAW Review: AI Tools, Cloud and Prices",
+    "title": "ON1 Photo RAW Review: AI RAW Editor You Can Buy Once",
+    "seoTitle": "ON1 Photo RAW Review: AI RAW Editor You Can Buy Once",
     "intro": "ON1 Photo RAW is a RAW photo editor and organizer for Mac and Windows with AI tools such as NoNoise AI and Resize AI. According to the maker, its AI engines run on your computer, while some MAX-edition features use the cloud. This review covers platforms, prices and what stays on your machine.",
-    "metaDescription": "ON1 Photo RAW is a RAW editor for Mac and Windows with AI tools. Per the maker, AI runs on your computer; some MAX features use the cloud. Sources checked.",
-    "twitterDescription": "ON1 Photo RAW review: RAW editor for Mac and Windows with AI tools, optional cloud rendering and one-time or yearly plans. Sources checked, not hands-on tested.",
+    "metaDescription": "ON1 Photo RAW review: a Mac and Windows RAW editor and organizer you can buy once, with AI noise reduction and masking that, per the maker, runs locally.",
+    "twitterDescription": "ON1 Photo RAW review: buy the RAW editor once and keep that version, with AI tools the maker says run on your computer. Setup, requirements, prices, alternatives.",
     "audience": "Photographers who edit RAW files on a Mac or Windows PC and want to know which ON1 Photo RAW AI tools the maker says run on their own computer, which use the cloud and what the editions cost.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +33,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW is a RAW photo editor and organizer for Mac and Windows with AI tools for noise reduction, resizing, sharpening, masking and culling.** According to the maker, its AI engines run on your computer; the MAX edition adds optional cloud rendering for Generative Erase and Crop and a cloud-only Restore AI. This review is based on the maker's website, blog, press release and legal pages, not on hands-on testing.",
+    "leadAnswerBlock": "**ON1 Photo RAW lets you buy a RAW editor once and keep that version: editing, organizing and AI noise reduction, resizing and masking in one app for Mac and Windows.** According to the maker, its AI engines run on your computer; the MAX edition adds optional cloud rendering for Generative Erase and Crop and a cloud-only Restore AI.",
     "quickAnswerTop": {
       "en": {
-        "question": "Do ON1 Photo RAW's AI tools run on my own computer?",
-        "answer": "According to the maker, mostly yes: its blog says the AI engines of desktop editors like ON1 Photo RAW run locally, and the AI Culling Assistant runs on your computer. Restore AI is cloud-only, and Generative Erase and Crop have an optional cloud mode in MAX.",
+        "question": "What makes ON1 Photo RAW worth trying?",
+        "answer": "One app organizes, edits and retouches your photos, and you can own it with a single payment; a subscription is optional. According to the maker, its AI engines run locally, and there is a free 30-day trial with no card required.",
         "bullets": [
-          "The maker's pages do not say tool by tool which AI features work without internet; its system requirements list internet for installation, activation, Cloud Sync, update checks, downloads and tutorials.",
-          "Photo RAW 2027 is a one-time purchase at $99.99; MAX is $169.99 one-time or $89.99 a year, per the maker's press release and buy page.",
-          "According to the maker, Restore AI processes photos in its cloud and needs no credits, tokens or per-image fees."
+          "Photo RAW 2027 is a one-time purchase at $99.99; MAX is $169.99 one-time or $89.99 a year, per the maker’s press release and buy page.",
+          "It browses your files where they are, with no import step, per the maker.",
+          "Restore AI (MAX) processes photos in the maker’s cloud and needs no credits or per-image fees.",
+          "The maker’s pages do not say tool by tool which AI features work without internet."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -65,8 +65,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "How to Set Up ON1 Photo RAW",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Requirements",
         "anchor": "requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
         "label": "Plans and Prices",
@@ -75,6 +83,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI, Cloud and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -118,13 +130,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Latest version read: 2027.1, a free update announced on 17 December 2026; Photo RAW 2027 was released on 2 November 2026.",
           "Prices: Photo RAW 2027 one-time $99.99; MAX one-time $169.99 or $89.99 a year, per the maker's press release and buy page.",
           "Source code: closed source; PromptQuorum found no public repository."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested ON1 Photo RAW. This review rests on the maker’s website, blog, press release and legal pages."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get ON1 Photo RAW",
         "content": [
-          "**ON1 Photo RAW is sold on the maker's website as a one-time purchase or a subscription; the product page links the download and the editions.** PromptQuorum did not download or run the installer."
+          "**ON1 Photo RAW is sold on the maker's website as a one-time purchase or a subscription; the product page links the download and the editions.**"
         ],
         "columns": [
           "Item",
@@ -158,6 +176,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Privacy policy",
             "Link": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "Item": "Free 30-day trial",
+            "Link": "[on1.com download](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "Requirements per the maker's product page: macOS 13 or later or Windows 11 (x86 or ARM), 64-bit only; see the requirements section for memory and GPU figures. The maker also offers a separate ON1 Photo RAW for Mobile app, which this review does not cover."
@@ -209,6 +231,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Two desktop editions exist: Photo RAW 2027 and Photo RAW MAX 2027. According to the maker, MAX adds the AI Culling Assistant, Restore AI, cloud-based Generative Erase and Crop, and plugin support for Adobe Photoshop, Lightroom and other editors; ON1 Photo Studio is a subscription that includes all ON1 apps, ON1 Plus and Cloud Sync."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "How to Set Up ON1 Photo RAW",
+        "content": [
+          "**The order follows the maker’s trial download page.**"
+        ],
+        "numberedItems": [
+          "Create a free ON1 account and verify your email address.",
+          "Download the installer: a .dmg for Mac or an .exe for Windows.",
+          "Run it and enter your computer’s admin password when asked, not your ON1 password.",
+          "Open Photo RAW and sign in; the 30-day trial starts at that point.",
+          "Browse to a photo folder; there is no import step, so you can start editing right away."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "Requirements",
@@ -243,6 +279,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "The maker's page also lists Vulkan 1.1 and OpenGL 4.2 for the GPU and recommends an SSD. It says Windows ML execution providers speed up AI tasks on supported hardware without naming which tasks."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Clean up a high-ISO shot.** Apply NoNoise AI; the 2027.1 update reworked its RAW and X-Trans models for fewer color shifts in dark tones.",
+          "**Edit only the sky or the subject.** Click it with Super Select AI, then adjust inside the mask.",
+          "**Remove a distraction.** Use Perfect Eraser, which the maker says works without AI, or Generative Erase.",
+          "**Sort a large shoot (MAX).** The AI Culling Assistant groups similar photos and flags closed eyes and soft focus; you make the final call."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -283,7 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "AI, Cloud and Limits",
         "content": [
-          "**According to the maker, ON1 Photo RAW's AI engines run on your computer, with a few named MAX-edition features that use the cloud.** PromptQuorum did not inspect network traffic."
+          "**According to the maker, ON1 Photo RAW's AI engines run on your computer, with a few named MAX-edition features that use the cloud.**"
         ],
         "items": [
           "The maker's blog FAQ (updated 10 November 2026) says desktop AI editors like ON1 Photo RAW and Luminar Neo \"offer full offline functionality\" and gives as the reason that their AI engines run locally; this is a general statement, not a per-feature specification.",
@@ -291,8 +337,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Restore AI (MAX only) \"uses cloud processing\", according to the maker, because its models are \"too large to run efficiently on desktop GPUs\"; the maker says it is exploring local operation with no confirmed timeline, and that Restore AI needs no credits, tokens or per-image fees.",
           "For Generative Erase and Crop, the maker's 2027 pages describe optional cloud-based rendering for MAX owners and subscribers. Its 2024 post about the 2025 version said you could run them locally (GPU with 4 GB VRAM, or Apple Silicon with 16 GB or more RAM) or use a partner cloud; the 2027.1 post adds support for Comfy accounts. The pages read do not say which data is uploaded.",
           "The system requirements list internet access for installation, ON1 Cloud Sync, activation, auto-update checking, content downloads and tutorials; they do not tie it to specific AI features.",
-          "The maker's terms of use carry an \"ON1 Guarantee\" that reads \"No cloud lock-in. No data mining. Complete privacy.\"; PromptQuorum did not verify it, and the privacy policy read does not address photo uploads for the cloud features.",
+          "The maker's terms of use carry an \"ON1 Guarantee\" that reads \"No cloud lock-in. No data mining. Complete privacy.\"; the privacy policy read does not address photo uploads for the cloud features.",
           "Before you use cloud rendering with photos of other people or client material, check the maker's privacy policy and your own obligations; this is not legal advice."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Buying the standard edition and expecting MAX tools.** Restore AI, the AI Culling Assistant, cloud rendering and the Photoshop and Lightroom plugins are MAX only.",
+          "**Expecting next year’s version free.** A one-time purchase keeps version 2027 and its free updates; annual upgrades come with the subscription.",
+          "**Installing on too many computers.** The buy page allows 2 for Photo RAW, 3 for MAX and 5 for Photo Studio.",
+          "**Typing the ON1 password into the installer.** It asks for your computer’s admin password."
         ]
       },
       "vsAlternatives": {
@@ -365,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "ON1 Photo RAW suits photographers who edit RAW files on a Mac or Windows PC and want AI noise reduction, resizing and masking in one editor that, according to the maker, runs its AI engines on the computer.",
-          "The reservations: closed source, internet needed for installation and activation per the maker's requirements, a cloud-only Restore AI and optional cloud rendering in the MAX edition, unspecified upload details for those cloud features, and PromptQuorum did not test result quality or speed."
+          "The reservations: closed source, internet needed for installation and activation per the maker's requirements, a cloud-only Restore AI and optional cloud rendering in the MAX edition, unspecified upload details for those cloud features."
         ]
       },
       "sources": {
@@ -392,21 +448,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://www.on1.com/products/photo-raw/",
+    "nugget": {
+      "angle": "own the RAW editor with one payment",
+      "fact": "The maker says Photo RAW is a one-time purchase with no subscription required and that you own version 2027 outright; its AI engines run locally per the maker blog.",
+      "sourceUrl": "https://www.on1.com/products/photo-raw/buy/",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-de.webp",
-    "title": "ON1 Photo RAW Test: KI-RAW-Editor für Mac und Windows",
-    "seoTitle": "ON1 Photo RAW Test: KI-Werkzeuge, Cloud und Preise",
-    "intro": "ON1 Photo RAW ist ein RAW-Fotoeditor mit Bildverwaltung für Mac und Windows mit KI-Werkzeugen wie NoNoise AI und Resize AI. Laut Hersteller laufen die KI-Engines auf Ihrem Rechner, einige Funktionen der MAX-Edition nutzen die Cloud. Der Test behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt.",
-    "metaDescription": "ON1 Photo RAW: RAW-Editor mit KI für Mac und Windows. Laut Hersteller läuft die KI auf Ihrem Rechner, manche MAX-Funktionen die Cloud. Quellen geprüft.",
-    "twitterDescription": "ON1 Photo RAW im Test: RAW-Editor für Mac und Windows mit KI-Werkzeugen, optionalem Cloud-Rendering und Einmalkauf oder Jahresabo. Quellen geprüft, nicht praktisch getestet.",
+    "title": "ON1 Photo RAW Review: KI-RAW-Editor zum Einmalkauf",
+    "seoTitle": "ON1 Photo RAW Review: KI-RAW-Editor zum Einmalkauf",
+    "intro": "ON1 Photo RAW ist ein RAW-Fotoeditor mit Bildverwaltung für Mac und Windows mit KI-Werkzeugen wie NoNoise AI und Resize AI. Laut Hersteller laufen die KI-Engines auf Ihrem Rechner, einige Funktionen der MAX-Edition nutzen die Cloud. Diese Rezension behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt.",
+    "metaDescription": "ON1 Photo RAW Review: RAW-Editor und Fotoverwaltung für Mac und Windows zum Einmalkauf, mit KI-Entrauschen und Masken, die laut Hersteller lokal laufen.",
+    "twitterDescription": "ON1 Photo RAW Review: einmal kaufen und die Version behalten, mit KI-Werkzeugen, die laut Hersteller auf Ihrem Rechner laufen. Einrichtung, Anforderungen, Preise.",
     "audience": "Fotografinnen und Fotografen, die RAW-Dateien auf Mac oder Windows bearbeiten und wissen wollen, welche KI-Werkzeuge von ON1 Photo RAW laut Hersteller auf dem eigenen Rechner laufen, welche die Cloud nutzen und was die Editionen kosten.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -421,15 +483,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW ist ein RAW-Fotoeditor mit Bildverwaltung für Mac und Windows, mit KI-Werkzeugen für Rauschreduzierung, Größenänderung, Schärfung, Maskierung und Bildauswahl.** Laut Hersteller laufen die KI-Engines auf Ihrem Rechner; die MAX-Edition ergänzt optionales Cloud-Rendering für Generative Erase und Crop sowie ein reines Cloud-Werkzeug namens Restore AI. Der Test stützt sich auf Website, Blog, Pressemitteilung und Rechtstexte des Herstellers, nicht auf praktisches Testen.",
+    "leadAnswerBlock": "**ON1 Photo RAW lässt sich einmal kaufen und als Version dauerhaft nutzen: Bearbeitung, Verwaltung sowie KI-Entrauschen, Vergrößern und Maskieren in einer App für Mac und Windows.** Laut Hersteller laufen die KI-Engines auf Ihrem Rechner; die MAX-Edition ergänzt optionales Cloud-Rendering für Generative Erase und Crop sowie ein reines Cloud-Werkzeug namens Restore AI.",
     "quickAnswerTop": {
       "de": {
-        "question": "Laufen die KI-Werkzeuge von ON1 Photo RAW auf meinem eigenen Rechner?",
-        "answer": "Laut Hersteller überwiegend ja: Sein Blog sagt, dass die KI-Engines von Desktop-Editoren wie ON1 Photo RAW lokal laufen, und der AI Culling Assistant arbeitet auf Ihrem Rechner. Restore AI läuft nur in der Cloud, und Generative Erase und Crop haben in MAX einen optionalen Cloud-Modus.",
+        "question": "Warum lohnt sich ein Blick auf ON1 Photo RAW?",
+        "answer": "Eine App verwaltet, bearbeitet und retuschiert Ihre Fotos, und Sie können sie mit einer einzigen Zahlung besitzen; ein Abo ist optional. Laut Hersteller laufen die KI-Engines lokal, und es gibt eine kostenlose 30-Tage-Testversion ohne Kreditkarte.",
         "bullets": [
-          "Die Seiten des Herstellers nennen nicht Werkzeug für Werkzeug, welche KI-Funktionen ohne Internet arbeiten; die Systemanforderungen nennen Internet für Installation, Aktivierung, Cloud Sync, Update-Prüfung, Downloads und Tutorials.",
-          "Photo RAW 2027 kostet als Einmalkauf 99,99 $; MAX kostet 169,99 $ einmalig oder 89,99 $ im Jahr, laut Pressemitteilung und Kaufseite des Herstellers.",
-          "Laut Hersteller verarbeitet Restore AI Fotos in seiner Cloud und braucht keine Credits, Tokens oder Gebühren pro Bild."
+          "Photo RAW 2027 kostet einmalig 99,99 US-Dollar, MAX einmalig 169,99 US-Dollar oder 89,99 US-Dollar pro Jahr, laut Pressemitteilung und Kaufseite.",
+          "Laut Hersteller durchsucht die App Ihre Dateien am Speicherort, ohne Importschritt.",
+          "Restore AI (MAX) verarbeitet Fotos in der Cloud des Herstellers und braucht keine Credits oder Bildgebühren.",
+          "Die Seiten des Herstellers sagen nicht je Werkzeug, welche KI-Funktionen ohne Internet laufen."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -452,8 +515,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "ON1 Photo RAW einrichten",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Anforderungen",
         "anchor": "requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
         "label": "Tarife und Preise",
@@ -462,6 +533,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI, Cloud und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -505,13 +580,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Gelesene aktuelle Version: 2027.1, ein kostenloses Update, angekündigt am 17. Dezember 2026; Photo RAW 2027 erschien am 2. November 2026.",
           "Preise: Photo RAW 2027 einmalig 99,99 $; MAX einmalig 169,99 $ oder 89,99 $ im Jahr, laut Pressemitteilung und Kaufseite des Herstellers.",
           "Quellcode: Closed Source; PromptQuorum fand kein öffentliches Repository."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat ON1 Photo RAW nicht praktisch getestet. Diese Rezension stützt sich auf Website, Blog, Pressemitteilung und Rechtsseiten des Herstellers."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "ON1 Photo RAW bekommen",
         "content": [
-          "**ON1 Photo RAW wird auf der Website des Herstellers als Einmalkauf oder im Abo verkauft; die Produktseite verlinkt Download und Editionen.** PromptQuorum hat den Installer nicht heruntergeladen oder ausgeführt."
+          "**ON1 Photo RAW wird auf der Website des Herstellers als Einmalkauf oder im Abo verkauft; die Produktseite verlinkt Download und Editionen.**"
         ],
         "columns": [
           "Angebot",
@@ -545,9 +626,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Angebot": "Datenschutzerklärung",
             "Link": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "Angebot": "30 Tage kostenlos testen",
+            "Link": "[on1.com Download](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
-        "note": "Anforderungen laut Produktseite des Herstellers: macOS 13 oder neuer oder Windows 11 (x86 oder ARM), nur 64 Bit; Speicher- und GPU-Werte stehen im Abschnitt Anforderungen. Der Hersteller bietet außerdem eine eigene App ON1 Photo RAW for Mobile an, die dieser Test nicht behandelt."
+        "note": "Anforderungen laut Produktseite des Herstellers: macOS 13 oder neuer oder Windows 11 (x86 oder ARM), nur 64 Bit; Speicher- und GPU-Werte stehen im Abschnitt Anforderungen. Der Hersteller bietet außerdem eine eigene App ON1 Photo RAW for Mobile an, die diese Rezension nicht behandelt."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -596,6 +681,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Es gibt zwei Desktop-Editionen: Photo RAW 2027 und Photo RAW MAX 2027. Laut Hersteller ergänzt MAX den AI Culling Assistant, Restore AI, cloudbasiertes Generative Erase und Crop sowie Plugin-Unterstützung für Adobe Photoshop, Lightroom und andere Editoren; ON1 Photo Studio ist ein Abo mit allen ON1-Apps, ON1 Plus und Cloud Sync."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "ON1 Photo RAW einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der Download-Seite des Herstellers zur Testversion.**"
+        ],
+        "numberedItems": [
+          "Legen Sie ein kostenloses ON1-Konto an und bestätigen Sie Ihre E-Mail-Adresse.",
+          "Laden Sie den Installer: .dmg für Mac oder .exe für Windows.",
+          "Starten Sie ihn und geben Sie auf Nachfrage das Administratorpasswort Ihres Rechners ein, nicht Ihr ON1-Passwort.",
+          "Öffnen Sie Photo RAW und melden Sie sich an; damit beginnt die 30-tägige Testphase.",
+          "Wechseln Sie in einen Fotoordner; ein Import entfällt, Sie können sofort bearbeiten."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "Anforderungen",
@@ -631,11 +730,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Die Seite des Herstellers nennt für die GPU außerdem Vulkan 1.1 und OpenGL 4.2 und empfiehlt eine SSD. Sie sagt, Windows-ML-Execution-Provider beschleunigten KI-Aufgaben auf unterstützter Hardware, ohne zu nennen, welche."
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Rauschende Aufnahme retten.** NoNoise AI anwenden; Update 2027.1 überarbeitete die Modelle für RAW und X-Trans für weniger Farbverschiebungen in dunklen Tönen.",
+          "**Nur Himmel oder Motiv bearbeiten.** Mit Super Select AI anklicken und innerhalb der Maske anpassen.",
+          "**Störendes entfernen.** Perfect Eraser (laut Hersteller ohne KI) oder Generative Erase nutzen.",
+          "**Große Serie sichten (MAX).** Der AI Culling Assistant gruppiert ähnliche Fotos und markiert geschlossene Augen und Unschärfe; entscheiden Sie selbst."
+        ]
+      },
       "pricing": {
         "id": "plans",
         "title": "Tarife und Preise",
         "content": [
-          "**Laut Hersteller ist Photo RAW 2027 ein Einmalkauf für 99,99 $, Photo RAW MAX 2027 kostet 169,99 $ einmalig oder 89,99 $ im Jahr, und ON1 Photo Studio kostet 179,99 $ im Jahr.** Die Einmalpreise stammen aus der Pressemitteilung des Herstellers vom 2. November 2026; die Jahrespreise sind die regulären Preise auf seiner Kaufseite, gelesen am 24. Dezember 2026 und in US-Dollar berechnet. Die Kaufseite zeigte damals auch eine befristete Aktion, die dieser Test nicht auflistet."
+          "**Laut Hersteller ist Photo RAW 2027 ein Einmalkauf für 99,99 $, Photo RAW MAX 2027 kostet 169,99 $ einmalig oder 89,99 $ im Jahr, und ON1 Photo Studio kostet 179,99 $ im Jahr.** Die Einmalpreise stammen aus der Pressemitteilung des Herstellers vom 2. November 2026; die Jahrespreise sind die regulären Preise auf seiner Kaufseite, gelesen am 24. Dezember 2026 und in US-Dollar berechnet. Die Kaufseite zeigte damals auch eine befristete Aktion, die diese Rezension nicht auflistet."
         ],
         "columns": [
           "Tarif",
@@ -670,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "KI, Cloud und Grenzen",
         "content": [
-          "**Laut Hersteller laufen die KI-Engines von ON1 Photo RAW auf Ihrem Rechner, mit einigen genannten MAX-Funktionen, die die Cloud nutzen.** PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**Laut Hersteller laufen die KI-Engines von ON1 Photo RAW auf Ihrem Rechner, mit einigen genannten MAX-Funktionen, die die Cloud nutzen.**"
         ],
         "items": [
           "Die Blog-FAQ des Herstellers (aktualisiert am 10. November 2026) sagt, Desktop-KI-Editoren wie ON1 Photo RAW und Luminar Neo böten „full offline functionality“, und nennt als Grund, dass ihre KI-Engines lokal laufen; das ist eine allgemeine Aussage, keine Spezifikation pro Funktion.",
@@ -678,8 +787,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Restore AI (nur MAX) „uses cloud processing“, laut Hersteller, weil die Modelle „too large to run efficiently on desktop GPUs“ seien; der Hersteller prüfe lokalen Betrieb ohne bestätigten Zeitplan, und Restore AI brauche keine Credits, Tokens oder Gebühren pro Bild.",
           "Für Generative Erase und Crop beschreiben die 2027-Seiten des Herstellers optionales Cloud-Rendering für MAX-Besitzer und Abonnenten. Sein Beitrag von 2024 zur Version 2025 sagte, man könne sie lokal ausführen (GPU mit 4 GB VRAM oder Apple Silicon mit 16 GB oder mehr RAM) oder eine Partner-Cloud nutzen; der Beitrag zu 2027.1 ergänzt Comfy-Konten. Welche Daten hochgeladen werden, nennen die gelesenen Seiten nicht.",
           "Die Systemanforderungen nennen Internet für Installation, ON1 Cloud Sync, Aktivierung, automatische Update-Prüfung, Inhalte-Downloads und Tutorials; sie ordnen es keinen bestimmten KI-Funktionen zu.",
-          "Die Nutzungsbedingungen des Herstellers enthalten eine „ON1 Guarantee“ mit dem Wortlaut „No cloud lock-in. No data mining. Complete privacy.“; PromptQuorum hat das nicht geprüft, und die gelesene Datenschutzerklärung behandelt Foto-Uploads für die Cloud-Funktionen nicht.",
+          "Die Nutzungsbedingungen des Herstellers enthalten eine „ON1 Guarantee“ mit dem Wortlaut „No cloud lock-in. No data mining. Complete privacy.“; die gelesene Datenschutzerklärung behandelt Foto-Uploads für die Cloud-Funktionen nicht.",
           "Prüfen Sie vor Cloud-Rendering mit Fotos anderer Personen oder Kundenmaterial die Datenschutzerklärung des Herstellers und Ihre eigenen Pflichten; das ist keine Rechtsberatung."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Standardversion kaufen und MAX-Werkzeuge erwarten.** Restore AI, AI Culling Assistant, Cloud-Rendering und die Photoshop- und Lightroom-Plugins gibt es nur in MAX.",
+          "**Das Folgejahr gratis erwarten.** Der Einmalkauf behält Version 2027 samt kostenlosen Updates; jährliche Upgrades gehören zum Abo.",
+          "**Auf zu vielen Rechnern installieren.** Laut Kaufseite 2 für Photo RAW, 3 für MAX, 5 für Photo Studio.",
+          "**Das ON1-Passwort im Installer eingeben.** Er fragt das Administratorpasswort des Rechners ab."
         ]
       },
       "vsAlternatives": {
@@ -713,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[Upscayl](/de/power-local-llm/upscayl-review)",
             "Wählen, wenn": "Sie nur einen quelloffenen Bild-Upscaler brauchen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           }
         ]
       },
@@ -752,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "ON1 Photo RAW passt zu Fotografen, die RAW-Dateien auf Mac oder Windows bearbeiten und KI-Rauschreduzierung, Größenänderung und Maskierung in einem Editor wollen, der laut Hersteller seine KI-Engines auf dem Rechner ausführt.",
-          "Die Vorbehalte: Closed Source, laut Systemanforderungen Internet für Installation und Aktivierung, ein reines Cloud-Werkzeug Restore AI und optionales Cloud-Rendering in der MAX-Edition, nicht genannte Upload-Details dieser Cloud-Funktionen, und PromptQuorum hat Ergebnisqualität und Geschwindigkeit nicht getestet."
+          "Die Vorbehalte: Closed Source, laut Systemanforderungen Internet für Installation und Aktivierung, ein reines Cloud-Werkzeug Restore AI und optionales Cloud-Rendering in der MAX-Edition, nicht genannte Upload-Details dieser Cloud-Funktionen."
         ]
       },
       "sources": {
@@ -781,19 +900,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-es.webp",
-    "title": "Reseña de ON1 Photo RAW: editor RAW con IA para Mac y Windows",
-    "seoTitle": "Reseña de ON1 Photo RAW: herramientas de IA y nube",
+    "title": "ON1 Photo RAW Review: editor RAW con IA de pago único",
+    "seoTitle": "ON1 Photo RAW Review: editor RAW con IA de pago único",
     "intro": "ON1 Photo RAW es un editor y organizador de fotos RAW para Mac y Windows con herramientas de IA como NoNoise AI y Resize AI. Según el fabricante, sus motores de IA se ejecutan en tu ordenador, mientras que algunas funciones de la edición MAX usan la nube. La reseña cubre plataformas, precios y qué se queda en tu equipo.",
-    "metaDescription": "ON1 Photo RAW: editor RAW con IA para Mac y Windows. Según el fabricante, la IA corre en tu equipo; algunas de MAX usan la nube. Fuentes revisadas.",
-    "twitterDescription": "Reseña de ON1 Photo RAW: editor RAW para Mac y Windows con herramientas de IA, renderizado en la nube opcional y compra única o plan anual. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "ON1 Photo RAW Review: editor RAW y organizador para Mac y Windows de pago único, con reducción de ruido y máscaras de IA en local según el fabricante.",
+    "twitterDescription": "ON1 Photo RAW Review: paga una vez y quédate con la versión, con herramientas de IA que según el fabricante se ejecutan en tu equipo. Instalación, requisitos y precios.",
     "audience": "Fotógrafos que editan archivos RAW en Mac o Windows y quieren saber qué herramientas de IA de ON1 Photo RAW se ejecutan, según el fabricante, en su propio ordenador, cuáles usan la nube y cuánto cuestan las ediciones.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -808,15 +926,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW es un editor y organizador de fotos RAW para Mac y Windows con herramientas de IA para reducir el ruido, cambiar el tamaño, enfocar, enmascarar y seleccionar.** Según el fabricante, sus motores de IA se ejecutan en tu ordenador; la edición MAX añade renderizado en la nube opcional para Generative Erase y Crop y un Restore AI solo en la nube. La reseña se basa en la web, el blog, la nota de prensa y las páginas legales del fabricante, no en pruebas prácticas.",
+    "leadAnswerBlock": "**ON1 Photo RAW se compra una vez y esa versión es tuya: edición, organización y reducción de ruido, ampliación y enmascarado con IA en una app para Mac y Windows.** Según el fabricante, sus motores de IA funcionan en tu ordenador; la edición MAX añade renderizado en la nube opcional para Generative Erase y Crop y un Restore AI solo en la nube.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Las herramientas de IA de ON1 Photo RAW se ejecutan en mi propio ordenador?",
-        "answer": "Según el fabricante, en su mayoría sí: su blog dice que los motores de IA de editores de escritorio como ON1 Photo RAW se ejecutan en local, y el AI Culling Assistant funciona en tu ordenador. Restore AI es solo en la nube, y Generative Erase y Crop tienen un modo en la nube opcional en MAX.",
+        "question": "¿Por qué merece la pena probar ON1 Photo RAW?",
+        "answer": "Una sola app organiza, edita y retoca tus fotos, y un único pago basta para tenerla; la suscripción es opcional. Según el fabricante, sus motores de IA se ejecutan en local y hay una prueba gratis de 30 días sin tarjeta.",
         "bullets": [
-          "Las páginas del fabricante no indican herramienta por herramienta qué funciones de IA funcionan sin internet; sus requisitos del sistema citan internet para la instalación, la activación, Cloud Sync, la búsqueda de actualizaciones, las descargas y los tutoriales.",
-          "Photo RAW 2027 es una compra única de 99,99 $; MAX cuesta 169,99 $ en compra única o 89,99 $ al año, según la nota de prensa y la página de compra del fabricante.",
-          "Según el fabricante, Restore AI procesa las fotos en su nube y no requiere créditos, tokens ni tarifas por imagen."
+          "Photo RAW 2027 cuesta 99,99 $ en pago único; MAX 169,99 $ en pago único o 89,99 $ al año, según la nota de prensa y la página de compra.",
+          "Según el fabricante, explora tus archivos donde están, sin importarlos.",
+          "Restore AI (MAX) procesa las fotos en la nube del fabricante y no necesita créditos ni tarifas por imagen.",
+          "Las páginas del fabricante no dicen herramienta por herramienta cuáles funcionan sin internet."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -839,8 +958,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "Cómo instalar ON1 Photo RAW",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Planes y precios",
@@ -849,6 +976,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA, nube y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -892,13 +1023,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Última versión leída: 2027.1, una actualización gratuita anunciada el 17 de diciembre de 2026; Photo RAW 2027 salió el 2 de noviembre de 2026.",
           "Precios: Photo RAW 2027 en compra única de 99,99 $; MAX en compra única de 169,99 $ o 89,99 $ al año, según la nota de prensa y la página de compra del fabricante.",
           "Código fuente: cerrado; PromptQuorum no encontró un repositorio público."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado ON1 Photo RAW en la práctica. Esta reseña se basa en la web, el blog, la nota de prensa y las páginas legales del fabricante."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Conseguir ON1 Photo RAW",
         "content": [
-          "**ON1 Photo RAW se vende en la web del fabricante como compra única o como suscripción; la página del producto enlaza la descarga y las ediciones.** PromptQuorum no descargó ni ejecutó el instalador."
+          "**ON1 Photo RAW se vende en la web del fabricante como compra única o como suscripción; la página del producto enlaza la descarga y las ediciones.**"
         ],
         "columns": [
           "Elemento",
@@ -932,6 +1069,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Política de privacidad",
             "Enlace": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "Elemento": "Prueba gratis de 30 días",
+            "Enlace": "[Descarga en on1.com](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "Requisitos según la página del producto del fabricante: macOS 13 o posterior o Windows 11 (x86 o ARM), solo 64 bits; las cifras de memoria y GPU están en la sección de requisitos. El fabricante ofrece además una app aparte, ON1 Photo RAW for Mobile, que esta reseña no cubre."
@@ -983,6 +1124,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Hay dos ediciones de escritorio: Photo RAW 2027 y Photo RAW MAX 2027. Según el fabricante, MAX añade el AI Culling Assistant, Restore AI, Generative Erase y Crop basados en la nube y compatibilidad con plugins para Adobe Photoshop, Lightroom y otros editores; ON1 Photo Studio es una suscripción que incluye todas las apps de ON1, ON1 Plus y Cloud Sync."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Cómo instalar ON1 Photo RAW",
+        "content": [
+          "**El orden sigue la página de descarga de la prueba del fabricante.**"
+        ],
+        "numberedItems": [
+          "Crea una cuenta gratuita de ON1 y verifica tu correo.",
+          "Descarga el instalador: .dmg para Mac o .exe para Windows.",
+          "Ejecútalo e introduce la contraseña de administrador de tu equipo, no la de ON1.",
+          "Abre Photo RAW e inicia sesión; ahí empieza la prueba de 30 días.",
+          "Entra en una carpeta de fotos: no hay importación y puedes editar al momento."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "Requisitos",
@@ -1017,6 +1172,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "La página del fabricante cita además Vulkan 1.1 y OpenGL 4.2 para la GPU y recomienda un SSD. Dice que los Windows ML execution providers aceleran tareas de IA en hardware compatible, sin indicar cuáles."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Limpiar una foto con ISO alto.** Aplica NoNoise AI; la actualización 2027.1 rehízo los modelos RAW y X-Trans para reducir cambios de color en tonos oscuros.",
+          "**Editar solo el cielo o el sujeto.** Haz clic con Super Select AI y ajusta dentro de la máscara.",
+          "**Quitar un elemento que distrae.** Usa Perfect Eraser (sin IA, según el fabricante) o Generative Erase.",
+          "**Seleccionar una sesión grande (MAX).** El AI Culling Assistant agrupa fotos parecidas y marca ojos cerrados y desenfoques; tú decides."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1057,7 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "IA, nube y límites",
         "content": [
-          "**Según el fabricante, los motores de IA de ON1 Photo RAW se ejecutan en tu ordenador, con algunas funciones MAX nombradas que usan la nube.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Según el fabricante, los motores de IA de ON1 Photo RAW se ejecutan en tu ordenador, con algunas funciones MAX nombradas que usan la nube.**"
         ],
         "items": [
           "Las FAQ del blog del fabricante (actualizadas el 10 de noviembre de 2026) dicen que los editores de IA de escritorio como ON1 Photo RAW y Luminar Neo \"offer full offline functionality\" y dan como motivo que sus motores de IA se ejecutan en local; es una afirmación general, no una especificación por función.",
@@ -1065,8 +1230,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Restore AI (solo MAX) \"uses cloud processing\", según el fabricante, porque sus modelos son \"too large to run efficiently on desktop GPUs\"; el fabricante estudia ofrecerlo en local sin plazo confirmado, y Restore AI no requiere créditos, tokens ni tarifas por imagen.",
           "Para Generative Erase y Crop, las páginas de 2027 del fabricante describen renderizado en la nube opcional para propietarios de MAX y suscriptores. Su entrada de 2024 sobre la versión 2025 decía que podían ejecutarse en local (GPU con 4 GB de VRAM, o Apple Silicon con 16 GB de RAM o más) o usar una nube de un socio; la entrada de 2027.1 añade cuentas de Comfy. Las páginas leídas no indican qué datos se suben.",
           "Los requisitos del sistema citan internet para la instalación, ON1 Cloud Sync, la activación, la búsqueda automática de actualizaciones, las descargas de contenido y los tutoriales; no lo vinculan a funciones de IA concretas.",
-          "Las condiciones de uso del fabricante incluyen una \"ON1 Guarantee\" con el texto \"No cloud lock-in. No data mining. Complete privacy.\"; PromptQuorum no la verificó, y la política de privacidad leída no trata la subida de fotos para las funciones en la nube.",
+          "Las condiciones de uso del fabricante incluyen una \"ON1 Guarantee\" con el texto \"No cloud lock-in. No data mining. Complete privacy.\"; la política de privacidad leída no trata la subida de fotos para las funciones en la nube.",
           "Antes de usar el renderizado en la nube con fotos de otras personas o material de clientes, revisa la política de privacidad del fabricante y tus propias obligaciones; esto no es asesoramiento jurídico."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Comprar la edición estándar y esperar lo de MAX.** Restore AI, el Culling Assistant, el renderizado en la nube y los plugins de Photoshop y Lightroom son solo de MAX.",
+          "**Esperar gratis la versión del año siguiente.** El pago único conserva la versión 2027 y sus actualizaciones gratuitas; las mejoras anuales van con la suscripción.",
+          "**Instalar en demasiados equipos.** La página de compra permite 2 con Photo RAW, 3 con MAX y 5 con Photo Studio.",
+          "**Escribir la contraseña de ON1 en el instalador.** Pide la de administrador del equipo."
         ]
       },
       "vsAlternatives": {
@@ -1139,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "ON1 Photo RAW encaja con fotógrafos que editan archivos RAW en Mac o Windows y quieren reducción de ruido, cambio de tamaño y enmascarado con IA en un solo editor que, según el fabricante, ejecuta sus motores de IA en el ordenador.",
-          "Las reservas: código cerrado, internet necesario para la instalación y la activación según sus requisitos, un Restore AI solo en la nube y renderizado en la nube opcional en la edición MAX, detalles de subida sin especificar para esas funciones, y PromptQuorum no probó la calidad de los resultados ni la velocidad."
+          "Las reservas: código cerrado, internet necesario para la instalación y la activación según sus requisitos, un Restore AI solo en la nube y renderizado en la nube opcional en la edición MAX, detalles de subida sin especificar para esas funciones."
         ]
       },
       "sources": {
@@ -1168,19 +1343,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-fr.webp",
-    "title": "Test d’ON1 Photo RAW : éditeur RAW à IA pour Mac et Windows",
-    "seoTitle": "Test d’ON1 Photo RAW : outils d’IA, cloud et prix",
-    "intro": "ON1 Photo RAW est un éditeur et organiseur de photos RAW pour Mac et Windows, doté d’outils d’IA comme NoNoise AI et Resize AI. Selon l’éditeur, ses moteurs d’IA tournent sur votre ordinateur, tandis que certaines fonctions de l’édition MAX passent par le cloud. Ce test couvre les plateformes, les prix et ce qui reste sur votre machine.",
-    "metaDescription": "ON1 Photo RAW : éditeur RAW à IA pour Mac et Windows. Selon l’éditeur, l’IA tourne en local ; des fonctions MAX passent par le cloud. Sources lues.",
-    "twitterDescription": "Test d’ON1 Photo RAW : éditeur RAW pour Mac et Windows avec outils d’IA, rendu cloud en option, achat unique ou abonnement annuel. Sources vérifiées, non testé en pratique.",
+    "title": "ON1 Photo RAW Review : éditeur RAW à IA en achat unique",
+    "seoTitle": "ON1 Photo RAW Review : éditeur RAW à IA en achat unique",
+    "intro": "ON1 Photo RAW est un éditeur et organiseur de photos RAW pour Mac et Windows, doté d’outils d’IA comme NoNoise AI et Resize AI. Selon l’éditeur, ses moteurs d’IA tournent sur votre ordinateur, tandis que certaines fonctions de l’édition MAX passent par le cloud. Cette review couvre les plateformes, les prix et ce qui reste sur votre machine.",
+    "metaDescription": "ON1 Photo RAW Review : éditeur RAW et gestion de photos Mac et Windows en achat unique, avec débruitage et masques IA exécutés en local, selon l’éditeur.",
+    "twitterDescription": "ON1 Photo RAW Review : achetez une fois et gardez la version, avec des outils IA qui tournent sur votre machine selon l’éditeur. Installation, configuration, prix.",
     "audience": "Photographes qui retouchent des fichiers RAW sur Mac ou Windows et veulent savoir quels outils d’IA d’ON1 Photo RAW tournent, selon l’éditeur, sur leur propre ordinateur, lesquels passent par le cloud et combien coûtent les éditions.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1195,15 +1369,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW est un éditeur et organiseur de photos RAW pour Mac et Windows, avec des outils d’IA pour la réduction du bruit, le redimensionnement, la netteté, le masquage et le tri.** Selon l’éditeur, ses moteurs d’IA tournent sur votre ordinateur ; l’édition MAX ajoute un rendu cloud en option pour Generative Erase et Crop, ainsi qu’un Restore AI uniquement cloud. Ce test s’appuie sur le site, le blog, le communiqué de presse et les pages juridiques de l’éditeur, pas sur un test pratique.",
+    "leadAnswerBlock": "**ON1 Photo RAW s’achète une fois et la version reste à vous : retouche, classement, débruitage, agrandissement et masquage par IA dans une app pour Mac et Windows.** Selon l’éditeur, ses moteurs d’IA tournent sur votre ordinateur ; l’édition MAX ajoute un rendu cloud en option pour Generative Erase et Crop et un Restore AI uniquement cloud.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Les outils d’IA d’ON1 Photo RAW tournent-ils sur mon propre ordinateur ?",
-        "answer": "Selon l’éditeur, en grande partie oui : son blog indique que les moteurs d’IA des éditeurs de bureau comme ON1 Photo RAW tournent en local, et l’AI Culling Assistant s’exécute sur votre ordinateur. Restore AI est uniquement cloud, et Generative Erase et Crop ont un mode cloud facultatif dans MAX.",
+        "question": "Qu’est-ce qui donne envie d’essayer ON1 Photo RAW ?",
+        "answer": "Une seule app classe, retouche et corrige vos photos, et un seul paiement suffit pour la posséder ; l’abonnement est facultatif. Selon l’éditeur, ses moteurs d’IA tournent en local, avec un essai gratuit de 30 jours sans carte bancaire.",
         "bullets": [
-          "Les pages de l’éditeur n’indiquent pas outil par outil quelles fonctions d’IA marchent sans internet ; sa configuration requise cite internet pour l’installation, l’activation, Cloud Sync, la vérification des mises à jour, les téléchargements et les tutoriels.",
-          "Photo RAW 2027 est un achat unique à 99,99 $ ; MAX coûte 169,99 $ en achat unique ou 89,99 $ par an, d’après le communiqué et la page d’achat de l’éditeur.",
-          "Selon l’éditeur, Restore AI traite les photos dans son cloud et n’exige ni crédits, ni jetons, ni frais par image."
+          "Photo RAW 2027 coûte 99,99 $ en achat unique ; MAX 169,99 $ en achat unique ou 89,99 $ par an, selon le communiqué et la page d’achat.",
+          "Selon l’éditeur, l’app parcourt vos fichiers là où ils sont, sans import.",
+          "Restore AI (MAX) traite les photos dans le cloud de l’éditeur, sans crédits ni frais par image.",
+          "Les pages de l’éditeur ne précisent pas outil par outil lesquels fonctionnent sans internet."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -1226,8 +1401,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "Installer ON1 Photo RAW",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Configuration requise",
         "anchor": "requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
       },
       {
         "label": "Offres et prix",
@@ -1236,6 +1419,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA, cloud et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1279,13 +1466,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Dernière version lue : 2027.1, mise à jour gratuite annoncée le 17 décembre 2026 ; Photo RAW 2027 est sorti le 2 novembre 2026.",
           "Prix : Photo RAW 2027 en achat unique à 99,99 $ ; MAX en achat unique à 169,99 $ ou 89,99 $ par an, d’après le communiqué et la page d’achat de l’éditeur.",
           "Code source : propriétaire ; PromptQuorum n’a trouvé aucun dépôt public."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé ON1 Photo RAW en pratique. Cet avis s’appuie sur le site, le blog, le communiqué et les pages juridiques de l’éditeur."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir ON1 Photo RAW",
         "content": [
-          "**ON1 Photo RAW est vendu sur le site de l’éditeur en achat unique ou en abonnement ; la page produit renvoie vers le téléchargement et les éditions.** PromptQuorum n’a pas téléchargé ni lancé l’installateur."
+          "**ON1 Photo RAW est vendu sur le site de l’éditeur en achat unique ou en abonnement ; la page produit renvoie vers le téléchargement et les éditions.**"
         ],
         "columns": [
           "Élément",
@@ -1319,9 +1512,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Politique de confidentialité",
             "Lien": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "Élément": "Essai gratuit 30 jours",
+            "Lien": "[Téléchargement on1.com](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
-        "note": "Configuration requise d’après la page produit de l’éditeur : macOS 13 ou plus récent ou Windows 11 (x86 ou ARM), 64 bits uniquement ; les valeurs de mémoire et de GPU figurent dans la section Configuration requise. L’éditeur propose aussi une appli distincte, ON1 Photo RAW for Mobile, que ce test ne couvre pas."
+        "note": "Configuration requise d’après la page produit de l’éditeur : macOS 13 ou plus récent ou Windows 11 (x86 ou ARM), 64 bits uniquement ; les valeurs de mémoire et de GPU figurent dans la section Configuration requise. L’éditeur propose aussi une appli distincte, ON1 Photo RAW for Mobile, que cette review ne couvre pas."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1370,6 +1567,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Il existe deux éditions de bureau : Photo RAW 2027 et Photo RAW MAX 2027. Selon l’éditeur, MAX ajoute l’AI Culling Assistant, Restore AI, Generative Erase et Crop basés sur le cloud, ainsi que la prise en charge de plugins pour Adobe Photoshop, Lightroom et d’autres éditeurs ; ON1 Photo Studio est un abonnement qui inclut toutes les applis ON1, ON1 Plus et Cloud Sync."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Installer ON1 Photo RAW",
+        "content": [
+          "**L’ordre suit la page de téléchargement d’essai de l’éditeur.**"
+        ],
+        "numberedItems": [
+          "Créez un compte ON1 gratuit et vérifiez votre adresse e-mail.",
+          "Téléchargez l’installateur : .dmg pour Mac ou .exe pour Windows.",
+          "Lancez-le et saisissez le mot de passe administrateur de votre ordinateur, pas celui d’ON1.",
+          "Ouvrez Photo RAW et connectez-vous ; l’essai de 30 jours commence alors.",
+          "Ouvrez un dossier de photos : aucun import, vous pouvez retoucher tout de suite."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "Configuration requise",
@@ -1405,11 +1616,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "La page de l’éditeur cite aussi Vulkan 1.1 et OpenGL 4.2 pour le GPU et recommande un SSD. Elle indique que des Windows ML execution providers accélèrent les tâches d’IA sur le matériel compatible, sans préciser lesquelles."
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Nettoyer une photo à haute sensibilité.** Appliquez NoNoise AI ; la mise à jour 2027.1 a retravaillé les modèles RAW et X-Trans pour limiter les dérives de couleur dans les tons sombres.",
+          "**Retoucher seulement le ciel ou le sujet.** Cliquez avec Super Select AI, puis réglez dans le masque.",
+          "**Supprimer un élément gênant.** Perfect Eraser (sans IA selon l’éditeur) ou Generative Erase.",
+          "**Trier une grosse séance (MAX).** L’AI Culling Assistant regroupe les photos semblables et signale yeux fermés et flou ; vous décidez."
+        ]
+      },
       "pricing": {
         "id": "plans",
         "title": "Offres et prix",
         "content": [
-          "**Selon l’éditeur, Photo RAW 2027 est un achat unique à 99,99 $, Photo RAW MAX 2027 coûte 169,99 $ en achat unique ou 89,99 $ par an, et ON1 Photo Studio coûte 179,99 $ par an.** Les prix d’achat unique viennent du communiqué de l’éditeur du 2 novembre 2026 ; les prix annuels sont les prix normaux de sa page d’achat, lus le 24 décembre 2026 et facturés en dollars américains. La page d’achat affichait aussi une promotion limitée dans le temps, que ce test n’indique pas."
+          "**Selon l’éditeur, Photo RAW 2027 est un achat unique à 99,99 $, Photo RAW MAX 2027 coûte 169,99 $ en achat unique ou 89,99 $ par an, et ON1 Photo Studio coûte 179,99 $ par an.** Les prix d’achat unique viennent du communiqué de l’éditeur du 2 novembre 2026 ; les prix annuels sont les prix normaux de sa page d’achat, lus le 24 décembre 2026 et facturés en dollars américains. La page d’achat affichait aussi une promotion limitée dans le temps, que cette review n’indique pas."
         ],
         "columns": [
           "Offre",
@@ -1444,7 +1665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "IA, cloud et limites",
         "content": [
-          "**Selon l’éditeur, les moteurs d’IA d’ON1 Photo RAW tournent sur votre ordinateur, avec quelques fonctions MAX nommées qui passent par le cloud.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Selon l’éditeur, les moteurs d’IA d’ON1 Photo RAW tournent sur votre ordinateur, avec quelques fonctions MAX nommées qui passent par le cloud.**"
         ],
         "items": [
           "La FAQ du blog de l’éditeur (mise à jour le 10 novembre 2026) indique que des éditeurs d’IA de bureau comme ON1 Photo RAW et Luminar Neo « offer full offline functionality » et en donne pour raison que leurs moteurs d’IA tournent en local ; c’est une déclaration générale, pas une spécification par fonction.",
@@ -1452,8 +1673,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Restore AI (MAX uniquement) « uses cloud processing », selon l’éditeur, car ses modèles sont « too large to run efficiently on desktop GPUs » ; l’éditeur étudie un fonctionnement local sans calendrier confirmé, et Restore AI n’exige ni crédits, ni jetons, ni frais par image.",
           "Pour Generative Erase et Crop, les pages 2027 de l’éditeur décrivent un rendu cloud en option pour les propriétaires MAX et les abonnés. Son billet de 2024 sur la version 2025 disait qu’on pouvait les exécuter en local (GPU avec 4 Go de VRAM, ou Apple Silicon avec 16 Go de RAM ou plus) ou passer par un cloud partenaire ; le billet 2027.1 ajoute la prise en charge des comptes Comfy. Les pages lues n’indiquent pas quelles données sont envoyées.",
           "La configuration requise cite internet pour l’installation, ON1 Cloud Sync, l’activation, la vérification automatique des mises à jour, les téléchargements de contenu et les tutoriels ; elle ne le rattache pas à des fonctions d’IA précises.",
-          "Les conditions d’utilisation de l’éditeur contiennent une « ON1 Guarantee » au libellé « No cloud lock-in. No data mining. Complete privacy. » ; PromptQuorum ne l’a pas vérifiée, et la politique de confidentialité lue ne traite pas l’envoi de photos pour les fonctions cloud.",
+          "Les conditions d’utilisation de l’éditeur contiennent une « ON1 Guarantee » au libellé « No cloud lock-in. No data mining. Complete privacy. » ; la politique de confidentialité lue ne traite pas l’envoi de photos pour les fonctions cloud.",
           "Avant d’utiliser le rendu cloud avec des photos d’autres personnes ou du matériel client, consultez la politique de confidentialité de l’éditeur et vos propres obligations ; ce n’est pas un conseil juridique."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Acheter l’édition standard et attendre les outils MAX.** Restore AI, le Culling Assistant, le rendu cloud et les plugins Photoshop et Lightroom sont réservés à MAX.",
+          "**Attendre gratuitement la version suivante.** L’achat unique conserve la version 2027 et ses mises à jour gratuites ; les montées de version annuelles vont avec l’abonnement.",
+          "**Installer sur trop d’ordinateurs.** La page d’achat en autorise 2 pour Photo RAW, 3 pour MAX et 5 pour Photo Studio.",
+          "**Taper le mot de passe ON1 dans l’installateur.** Il demande le mot de passe administrateur."
         ]
       },
       "vsAlternatives": {
@@ -1487,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[Upscayl](/fr/power-local-llm/upscayl-review)",
             "À choisir si": "Il vous faut seulement un upscaler d’images open source",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           }
         ]
       },
@@ -1526,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "ON1 Photo RAW convient aux photographes qui retouchent des fichiers RAW sur Mac ou Windows et veulent réduction du bruit, redimensionnement et masquage par IA dans un seul éditeur qui, selon l’éditeur, exécute ses moteurs d’IA sur l’ordinateur.",
-          "Les réserves : code propriétaire, internet nécessaire pour l’installation et l’activation selon sa configuration requise, un Restore AI uniquement cloud et un rendu cloud en option dans l’édition MAX, des détails d’envoi non précisés pour ces fonctions cloud, et PromptQuorum n’a pas testé la qualité des résultats ni la vitesse."
+          "Les réserves : code propriétaire, internet nécessaire pour l’installation et l’activation selon sa configuration requise, un Restore AI uniquement cloud et un rendu cloud en option dans l’édition MAX, des détails d’envoi non précisés pour ces fonctions cloud."
         ]
       },
       "sources": {
@@ -1555,19 +1786,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-ja.webp",
-    "title": "ON1 Photo RAWレビュー：MacとWindows向けAI搭載RAWエディター",
-    "seoTitle": "ON1 Photo RAWレビュー：AIツール、クラウド、価格",
+    "title": "ON1 Photo RAWレビュー：買い切りAI現像ソフト",
+    "seoTitle": "ON1 Photo RAWレビュー：買い切りAI現像ソフト",
     "intro": "ON1 Photo RAWは、NoNoise AIやResize AIなどのAIツールを備えた、MacとWindows向けのRAW写真エディター兼管理ソフトです。開発元によるとAIエンジンはお使いのコンピューター上で動作し、MAX版の一部機能はクラウドを使います。このレビューでは対応環境、価格、手元に残るものを整理します。",
-    "metaDescription": "ON1 Photo RAW：MacとWindows向けのAI搭載RAWエディター。開発元によるとAIはコンピューター上で動作し、MAXの一部機能はクラウドを利用。出典確認済み。",
-    "twitterDescription": "ON1 Photo RAWレビュー：MacとWindows向けのAI搭載RAWエディター。任意のクラウドレンダリング、買い切りと年間プランあり。出典確認済み、実機検証はしていません。",
+    "metaDescription": "ON1 Photo RAWレビュー：Mac・Windows対応の買い切りRAW現像・写真管理ソフト。メーカーによるとAIノイズ除去やマスクはPC上で動作します。",
+    "twitterDescription": "ON1 Photo RAWレビュー：一度買えばそのバージョンを使い続けられ、AIツールは開発元によるとPC上で動きます。導入手順、動作環境、価格、代替を紹介。",
     "audience": "MacやWindowsでRAWファイルを編集し、ON1 Photo RAWのどのAIツールが開発元の説明どおり手元のコンピューターで動き、どれがクラウドを使い、各エディションにいくらかかるかを知りたい写真家向けです。",
     "readTime": "読了6分",
     "educationalLevel": "Intermediate",
@@ -1582,15 +1812,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAWは、ノイズ除去、リサイズ、シャープ化、マスク、セレクト用のAIツールを備えた、MacとWindows向けのRAW写真エディター兼管理ソフトです。** 開発元によるとAIエンジンはお使いのコンピューター上で動作し、MAX版にはGenerative EraseとCropの任意のクラウドレンダリングと、クラウド専用のRestore AIが加わります。このレビューは開発元のサイト、ブログ、プレスリリース、法的ページに基づくもので、実機検証ではありません。",
+    "leadAnswerBlock": "**ON1 Photo RAWは一度の購入でそのバージョンを使い続けられ、現像・管理に加えAIノイズ除去、拡大、マスクを1本でこなすMac・Windows向けソフトです。** 開発元によるとAIエンジンはお使いのPC上で動作します。MAX版はGenerative EraseとCropの任意のクラウドレンダリングと、クラウド専用のRestore AIを追加します。",
     "quickAnswerTop": {
       "ja": {
-        "question": "ON1 Photo RAWのAIツールは自分のコンピューターで動きますか？",
-        "answer": "開発元によると、多くはそうです。ブログでは、ON1 Photo RAWのようなデスクトップ編集ソフトのAIエンジンはローカルで動作するとされ、AI Culling Assistantもお使いのコンピューター上で動きます。Restore AIはクラウド専用で、Generative EraseとCropにはMAXで任意のクラウドモードがあります。",
+        "question": "ON1 Photo RAWを試す価値はどこにありますか。",
+        "answer": "1つのソフトで写真の管理、編集、レタッチができ、1回の支払いで所有できます（サブスクリプションは任意）。開発元によるとAIエンジンはローカルで動き、カード不要の30日間無料体験があります。",
         "bullets": [
-          "どのAI機能がインターネットなしで動くかを、開発元のページはツールごとには示していません。システム要件には、インストール、アクティベーション、Cloud Sync、更新確認、ダウンロード、チュートリアルのためのインターネットが挙げられています。",
-          "Photo RAW 2027は買い切り99.99ドル、MAXは買い切り169.99ドルまたは年89.99ドルです（開発元のプレスリリースと購入ページによる）。",
-          "開発元によると、Restore AIは同社のクラウドで写真を処理し、クレジット、トークン、画像ごとの料金は不要です。"
+          "Photo RAW 2027は買い切り99.99ドル、MAXは買い切り169.99ドルまたは年89.99ドル（プレスリリースと購入ページ）。",
+          "開発元によると、取り込み作業なしでファイルをその場所のまま参照します。",
+          "Restore AI（MAX）は開発元のクラウドで処理し、クレジットや1枚ごとの料金は不要です。",
+          "どのAI機能がオフラインで使えるかは、ツールごとには示されていません。"
         ],
         "updatedDate": "2026-12-24"
       }
@@ -1613,8 +1844,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "ON1 Photo RAWの導入手順",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "動作要件",
         "anchor": "requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
       },
       {
         "label": "プランと価格",
@@ -1623,6 +1862,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI・クラウドと限界",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1666,13 +1909,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "確認した最新バージョン：2027.1（2026年12月17日に告知された無料アップデート）。Photo RAW 2027は2026年11月2日にリリースされました。",
           "価格：Photo RAW 2027は買い切り99.99ドル、MAXは買い切り169.99ドルまたは年89.99ドル（開発元のプレスリリースと購入ページによる）。",
           "ソースコード：非公開。PromptQuorumは公開リポジトリを確認できませんでした。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはON1 Photo RAWを実機で試していません。本レビューは開発元のサイト、ブログ、プレスリリース、法的ページに基づきます。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "ON1 Photo RAWを入手する",
         "content": [
-          "**ON1 Photo RAWは開発元のサイトで買い切りまたはサブスクリプションとして販売されており、製品ページからダウンロードとエディションを確認できます。** PromptQuorumはインストーラーのダウンロードも実行もしていません。"
+          "**ON1 Photo RAWは開発元のサイトで買い切りまたはサブスクリプションとして販売されており、製品ページからダウンロードとエディションを確認できます。**"
         ],
         "columns": [
           "項目",
@@ -1706,6 +1955,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "プライバシーポリシー",
             "リンク": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "項目": "30日間の無料体験",
+            "リンク": "[on1.comからダウンロード](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "開発元の製品ページによる要件：macOS 13以降またはWindows 11（x86またはARM）、64ビットのみ。メモリとGPUの数値は動作要件の項を参照してください。開発元は別アプリのON1 Photo RAW for Mobileも提供していますが、このレビューの対象外です。"
@@ -1757,6 +2010,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "デスクトップ版にはPhoto RAW 2027とPhoto RAW MAX 2027の2つのエディションがあります。開発元によるとMAXにはAI Culling Assistant、Restore AI、クラウドベースのGenerative EraseとCrop、Adobe PhotoshopやLightroomなど向けのプラグイン対応が加わります。ON1 Photo Studioは、ON1のすべてのアプリ、ON1 Plus、Cloud Syncを含むサブスクリプションです。"
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "ON1 Photo RAWの導入手順",
+        "content": [
+          "**手順は開発元の体験版ダウンロードページに沿っています。**"
+        ],
+        "numberedItems": [
+          "無料のON1アカウントを作成し、メールアドレスを確認します。",
+          "インストーラーを取得します（Macは.dmg、Windowsは.exe）。",
+          "実行し、求められたらON1のパスワードではなくPCの管理者パスワードを入力します。",
+          "Photo RAWを開いてサインインすると、30日間の体験が始まります。",
+          "写真フォルダを開きます。取り込みは不要で、すぐ編集できます。"
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "動作要件",
@@ -1791,6 +2058,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "開発元のページには、GPU向けにVulkan 1.1とOpenGL 4.2も挙げられ、SSDが推奨されています。また、対応ハードウェアではWindows MLのexecution providersによりAI処理が高速化するとありますが、どの処理かは示されていません。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**高感度写真のノイズ低減。** NoNoise AIを適用します。2027.1でRAWとX-Trans用モデルが更新され、暗部の色ずれが減りました。",
+          "**空や被写体だけを調整。** Super Select AIでクリックし、マスク内を調整します。",
+          "**邪魔な物を消す。** Perfect Eraser（開発元によるとAI不使用）かGenerative Eraseを使います。",
+          "**大量の撮影分を選別（MAX）。** AI Culling Assistantが似た写真をまとめ、目つぶりやピンぼけを示します。最終判断はご自身で。"
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1831,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "AI・クラウドと限界",
         "content": [
-          "**開発元によると、ON1 Photo RAWのAIエンジンはお使いのコンピューター上で動作し、MAX版の名前の挙がった一部機能のみクラウドを使います。** PromptQuorumはネットワーク通信を調べていません。"
+          "**開発元によると、ON1 Photo RAWのAIエンジンはお使いのコンピューター上で動作し、MAX版の名前の挙がった一部機能のみクラウドを使います。**"
         ],
         "items": [
           "開発元のブログFAQ（2026年11月10日更新）は、ON1 Photo RAWやLuminar NeoなどのデスクトップAI編集ソフトは「offer full offline functionality」とし、その理由としてAIエンジンがローカルで動作することを挙げています。これは機能ごとの仕様ではなく一般的な説明です。",
@@ -1839,8 +2116,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "開発元によると、Restore AI（MAXのみ）はモデルが「too large to run efficiently on desktop GPUs」ため「uses cloud processing」です。ローカル動作は検討中で確定時期はなく、Restore AIにクレジット、トークン、画像ごとの料金は不要とのことです。",
           "Generative EraseとCropについて、開発元の2027年版のページはMAX所有者とサブスクライバー向けの任意のクラウドレンダリングを説明しています。2025年版についての2024年の記事では、ローカル（VRAM 4 GBのGPU、またはRAM 16 GB以上のApple Silicon）でも提携先のクラウドでも使えるとされ、2027.1の記事でComfyアカウントへの対応が加わりました。どのデータが送信されるかは、確認したページには記載がありません。",
           "システム要件には、インストール、ON1 Cloud Sync、アクティベーション、自動更新確認、コンテンツのダウンロード、チュートリアルのためのインターネットが挙げられていますが、特定のAI機能とは結び付けられていません。",
-          "開発元の利用規約には「ON1 Guarantee」があり、「No cloud lock-in. No data mining. Complete privacy.」とあります。PromptQuorumはこれを検証しておらず、確認したプライバシーポリシーにはクラウド機能のための写真アップロードの記載がありません。",
+          "開発元の利用規約には「ON1 Guarantee」があり、「No cloud lock-in. No data mining. Complete privacy.」とあります。確認したプライバシーポリシーにはクラウド機能のための写真アップロードの記載がありません。",
           "他人の写真や顧客の素材でクラウドレンダリングを使う前に、開発元のプライバシーポリシーとご自身の義務を確認してください。これは法的助言ではありません。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**通常版を買ってMAXの機能を期待する。** Restore AI、Culling Assistant、クラウドレンダリング、Photoshop・Lightroomプラグインは MAXのみです。",
+          "**翌年版も無料と思い込む。** 買い切りは2027版と無料アップデートが対象で、毎年のアップグレードはサブスクリプションに含まれます。",
+          "**台数を超えてインストールする。** 購入ページでは通常版2台、MAX 3台、Photo Studio 5台です。",
+          "**インストーラーにON1のパスワードを入れる。** 求められるのはPCの管理者パスワードです。"
         ]
       },
       "vsAlternatives": {
@@ -1913,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "ON1 Photo RAWは、MacまたはWindowsでRAWファイルを編集し、開発元によるとAIエンジンをコンピューター上で動かす1つのエディターで、AIによるノイズ除去、リサイズ、マスクを使いたい写真家に向いています。",
-          "留意点：ソース非公開、開発元のシステム要件によればインストールとアクティベーションにインターネットが必要、MAX版のクラウド専用Restore AIと任意のクラウドレンダリング、それらのクラウド機能の送信内容が不明なこと、そしてPromptQuorumが結果の品質や速度を検証していないことです。"
+          "留意点：ソース非公開、開発元のシステム要件によればインストールとアクティベーションにインターネットが必要、MAX版のクラウド専用Restore AIと任意のクラウドレンダリング、それらのクラウド機能の送信内容が不明なことです。"
         ]
       },
       "sources": {
@@ -1942,19 +2229,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-zh.webp",
-    "title": "ON1 Photo RAW 评测：适用于 Mac 和 Windows 的 AI RAW 编辑器",
-    "seoTitle": "ON1 Photo RAW 评测：AI 工具、云端与价格",
+    "title": "ON1 Photo RAW 评测：买断制 AI RAW 编辑器",
+    "seoTitle": "ON1 Photo RAW 评测：买断制 AI RAW 编辑器",
     "intro": "ON1 Photo RAW 是适用于 Mac 和 Windows 的 RAW 照片编辑与管理软件，带有 NoNoise AI、Resize AI 等 AI 工具。据开发商称，其 AI 引擎在你的电脑上运行，MAX 版的部分功能使用云端。本评测涵盖平台、价格，以及哪些内容留在你的电脑上。",
-    "metaDescription": "ON1 Photo RAW：适用于 Mac 和 Windows 的 AI RAW 编辑器。据开发商称，AI 在你的电脑上运行，MAX 版部分功能使用云端。来源已核对。",
-    "twitterDescription": "ON1 Photo RAW 评测：适用于 Mac 和 Windows 的 AI RAW 编辑器，可选云端渲染，一次性购买或按年订阅。来源已核对，未实际测试。",
+    "metaDescription": "ON1 Photo RAW 评测：Mac 和 Windows 的 RAW 编辑与管理软件，可一次买断，据开发商称 AI 降噪与蒙版在本机运行。",
+    "twitterDescription": "ON1 Photo RAW 评测：一次购买即可保留该版本，据开发商称 AI 工具在本机运行。安装步骤、系统要求、价格与替代品。",
     "audience": "在 Mac 或 Windows 上编辑 RAW 文件、想了解 ON1 Photo RAW 的哪些 AI 工具据开发商称在自己电脑上运行、哪些使用云端，以及各版本价格的摄影师。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -1969,15 +2255,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW 是适用于 Mac 和 Windows 的 RAW 照片编辑与管理软件，带有降噪、调整尺寸、锐化、蒙版和筛选的 AI 工具。** 据开发商称，其 AI 引擎在你的电脑上运行；MAX 版增加了 Generative Erase 和 Crop 的可选云端渲染，以及仅限云端的 Restore AI。本评测基于开发商的网站、博客、新闻稿和法律页面，并非实际测试。",
+    "leadAnswerBlock": "**ON1 Photo RAW 可以一次购买、长期保留该版本：RAW 编辑、照片管理以及 AI 降噪、放大和蒙版集于一款 Mac 和 Windows 应用。** 据开发商称，其 AI 引擎在你的电脑上运行；MAX 版增加 Generative Erase 和 Crop 的可选云端渲染，以及仅限云端的 Restore AI。",
     "quickAnswerTop": {
       "zh": {
-        "question": "ON1 Photo RAW 的 AI 工具在我自己的电脑上运行吗？",
-        "answer": "据开发商称，大部分是：其博客称，ON1 Photo RAW 这类桌面编辑器的 AI 引擎在本地运行，AI Culling Assistant 也在你的电脑上运行。Restore AI 仅限云端，Generative Erase 和 Crop 在 MAX 版中有可选的云端模式。",
+        "question": "ON1 Photo RAW 为什么值得一试？",
+        "answer": "一款应用完成照片管理、编辑和修饰，一次付款即可拥有，订阅并非必需。据开发商称 AI 引擎本地运行，并提供 30 天免费试用，无需信用卡。",
         "bullets": [
-          "开发商的页面没有逐项说明哪些 AI 功能无需联网；其系统要求列出安装、激活、Cloud Sync、检查更新、下载和教程需要联网。",
-          "Photo RAW 2027 为一次性购买 $99.99；MAX 为一次性 $169.99 或每年 $89.99（依据开发商的新闻稿和购买页面）。",
-          "据开发商称，Restore AI 在其云端处理照片，不需要积分、令牌或按张收费。"
+          "Photo RAW 2027 一次买断 99.99 美元；MAX 一次买断 169.99 美元或每年 89.99 美元（据新闻稿和购买页面）。",
+          "据开发商称，直接在原位置浏览文件，无需导入。",
+          "Restore AI（MAX）在开发商云端处理照片，无需积分或按张收费。",
+          "开发商页面没有逐个工具说明哪些 AI 功能可离线使用。"
         ],
         "updatedDate": "2026-12-24"
       }
@@ -2000,8 +2287,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "ON1 Photo RAW 安装步骤",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "系统要求",
         "anchor": "requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
         "label": "方案与价格",
@@ -2010,6 +2305,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI、云端与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -2053,13 +2352,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "读取到的最新版本：2027.1，2026 年 12 月 17 日公布的免费更新；Photo RAW 2027 于 2026 年 11 月 2 日发布。",
           "价格：Photo RAW 2027 一次性 $99.99；MAX 一次性 $169.99 或每年 $89.99（依据开发商的新闻稿和购买页面）。",
           "源代码：闭源；PromptQuorum 未找到公开仓库。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 ON1 Photo RAW 进行实测。本评测依据开发商的网站、博客、新闻稿和法律页面。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取 ON1 Photo RAW",
         "content": [
-          "**ON1 Photo RAW 在开发商网站以一次性购买或订阅方式销售；产品页面链接到下载和各版本。** PromptQuorum 没有下载或运行安装程序。"
+          "**ON1 Photo RAW 在开发商网站以一次性购买或订阅方式销售；产品页面链接到下载和各版本。**"
         ],
         "columns": [
           "项目",
@@ -2093,6 +2398,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "隐私政策",
             "链接": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "项目": "30 天免费试用",
+            "链接": "[on1.com 下载](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "依据开发商产品页面的要求：macOS 13 或更高，或 Windows 11（x86 或 ARM），仅限 64 位；内存和 GPU 数值见系统要求一节。开发商还提供单独的 ON1 Photo RAW for Mobile 应用，本评测不涉及。"
@@ -2144,6 +2453,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "桌面版有两个版本：Photo RAW 2027 和 Photo RAW MAX 2027。据开发商称，MAX 增加了 AI Culling Assistant、Restore AI、基于云端的 Generative Erase 和 Crop，以及对 Adobe Photoshop、Lightroom 等编辑器的插件支持；ON1 Photo Studio 是包含全部 ON1 应用、ON1 Plus 和 Cloud Sync 的订阅。"
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "ON1 Photo RAW 安装步骤",
+        "content": [
+          "**步骤依据开发商的试用下载页面。**"
+        ],
+        "numberedItems": [
+          "创建免费的 ON1 账户并验证邮箱。",
+          "下载安装程序：Mac 用 .dmg，Windows 用 .exe。",
+          "运行安装程序，按提示输入电脑的管理员密码，而不是 ON1 密码。",
+          "打开 Photo RAW 并登录，30 天试用由此开始。",
+          "打开照片文件夹；无需导入，可直接编辑。"
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "系统要求",
@@ -2178,6 +2501,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "开发商页面还为 GPU 列出 Vulkan 1.1 和 OpenGL 4.2，并推荐使用 SSD。页面称 Windows ML execution providers 可在受支持的硬件上加速 AI 任务，但未说明具体是哪些任务。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**清理高感光照片。** 应用 NoNoise AI；2027.1 更新了 RAW 和 X-Trans 模型，减少暗部偏色。",
+          "**只调整天空或主体。** 用 Super Select AI 点击，再在蒙版内调整。",
+          "**去除干扰物。** 使用 Perfect Eraser（据开发商称不使用 AI）或 Generative Erase。",
+          "**筛选大批照片（MAX）。** AI Culling Assistant 归组相似照片并标记闭眼和失焦，最终由你决定。"
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2218,7 +2551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "AI、云端与限制",
         "content": [
-          "**据开发商称，ON1 Photo RAW 的 AI 引擎在你的电脑上运行，仅有几项点名的 MAX 版功能使用云端。** PromptQuorum 没有检查网络流量。"
+          "**据开发商称，ON1 Photo RAW 的 AI 引擎在你的电脑上运行，仅有几项点名的 MAX 版功能使用云端。**"
         ],
         "items": [
           "开发商博客 FAQ（2026 年 11 月 10 日更新）称，ON1 Photo RAW 和 Luminar Neo 等桌面 AI 编辑器 \"offer full offline functionality\"，理由是其 AI 引擎在本地运行；这是一般性说法，不是逐项功能规格。",
@@ -2226,8 +2559,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据开发商称，Restore AI（仅限 MAX）\"uses cloud processing\"，因为其模型 \"too large to run efficiently on desktop GPUs\"；开发商称正在研究本地运行，尚无确定时间表，并称 Restore AI 不需要积分、令牌或按张收费。",
           "关于 Generative Erase 和 Crop，开发商的 2027 版页面介绍了面向 MAX 用户和订阅用户的可选云端渲染。其 2024 年关于 2025 版的文章称可以在本地运行（4 GB 显存的 GPU，或 16 GB 及以上内存的 Apple Silicon），也可使用合作伙伴的云端；2027.1 的文章新增了对 Comfy 账户的支持。已读页面没有说明上传哪些数据。",
           "系统要求列出安装、ON1 Cloud Sync、激活、自动检查更新、内容下载和教程需要联网；没有把联网与具体 AI 功能对应起来。",
-          "开发商的使用条款包含一条 \"ON1 Guarantee\"，内容为 \"No cloud lock-in. No data mining. Complete privacy.\"；PromptQuorum 没有核实，已读的隐私政策也没有涉及云端功能的照片上传。",
+          "开发商的使用条款包含一条 \"ON1 Guarantee\"，内容为 \"No cloud lock-in. No data mining. Complete privacy.\"；已读的隐私政策也没有涉及云端功能的照片上传。",
           "在对他人的照片或客户素材使用云端渲染之前，请查看开发商的隐私政策和你自己的义务；这不是法律建议。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**买标准版却期待 MAX 功能。** Restore AI、Culling Assistant、云端渲染以及 Photoshop 和 Lightroom 插件仅限 MAX。",
+          "**以为次年版本免费。** 买断版保留 2027 版及其免费更新；年度升级随订阅提供。",
+          "**安装台数超限。** 购买页面规定标准版 2 台、MAX 3 台、Photo Studio 5 台。",
+          "**在安装程序里输入 ON1 密码。** 它要求的是电脑管理员密码。"
         ]
       },
       "vsAlternatives": {
@@ -2300,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "ON1 Photo RAW 适合在 Mac 或 Windows 上编辑 RAW 文件、想在一个编辑器里使用 AI 降噪、调整尺寸和蒙版的摄影师，据开发商称，该编辑器的 AI 引擎在电脑上运行。",
-          "保留意见：闭源，据开发商的系统要求，安装和激活需要联网，MAX 版有仅限云端的 Restore AI 和可选云端渲染，这些云端功能的上传细节未说明，PromptQuorum 也没有测试结果质量或速度。"
+          "保留意见：闭源，据开发商的系统要求，安装和激活需要联网，MAX 版有仅限云端的 Restore AI 和可选云端渲染，这些云端功能的上传细节未说明。"
         ]
       },
       "sources": {
@@ -2329,19 +2672,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-pt.webp",
-    "title": "Análise do ON1 Photo RAW: editor RAW com IA para Mac e Windows",
-    "seoTitle": "Análise do ON1 Photo RAW: ferramentas de IA e nuvem",
+    "title": "ON1 Photo RAW Review: editor RAW com IA em compra única",
+    "seoTitle": "ON1 Photo RAW Review: editor RAW com IA em compra única",
     "intro": "O ON1 Photo RAW é um editor e organizador de fotos RAW para Mac e Windows com ferramentas de IA como NoNoise AI e Resize AI. Segundo o fabricante, seus motores de IA rodam no seu computador, enquanto alguns recursos da edição MAX usam a nuvem. A análise cobre plataformas, preços e o que fica na sua máquina.",
-    "metaDescription": "ON1 Photo RAW: editor RAW com IA para Mac e Windows. Segundo o fabricante, a IA roda no seu computador; alguns do MAX usam a nuvem. Fontes conferidas.",
-    "twitterDescription": "Análise do ON1 Photo RAW: editor RAW para Mac e Windows com ferramentas de IA, renderização na nuvem opcional e compra única ou plano anual. Fontes conferidas, sem teste prático.",
+    "metaDescription": "ON1 Photo RAW Review: editor RAW e organizador para Mac e Windows em compra única, com redução de ruído e máscaras de IA locais, segundo o fabricante.",
+    "twitterDescription": "ON1 Photo RAW Review: compre uma vez e fique com a versão, com ferramentas de IA que, segundo o fabricante, rodam no seu computador. Instalação, requisitos e preços.",
     "audience": "Fotógrafos que editam arquivos RAW no Mac ou no Windows e querem saber quais ferramentas de IA do ON1 Photo RAW rodam, segundo o fabricante, no próprio computador, quais usam a nuvem e quanto custam as edições.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2356,15 +2698,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O ON1 Photo RAW é um editor e organizador de fotos RAW para Mac e Windows com ferramentas de IA para redução de ruído, redimensionamento, nitidez, máscaras e seleção.** Segundo o fabricante, seus motores de IA rodam no seu computador; a edição MAX acrescenta renderização na nuvem opcional para Generative Erase e Crop e um Restore AI só na nuvem. A análise se baseia no site, no blog, no comunicado de imprensa e nas páginas legais do fabricante, não em testes práticos.",
+    "leadAnswerBlock": "**O ON1 Photo RAW pode ser comprado uma vez e a versão fica com você: edição, organização e redução de ruído, ampliação e máscaras com IA em um app para Mac e Windows.** Segundo o fabricante, os mecanismos de IA rodam no seu computador; a edição MAX acrescenta renderização na nuvem opcional para Generative Erase e Crop e um Restore AI só na nuvem.",
     "quickAnswerTop": {
       "pt": {
-        "question": "As ferramentas de IA do ON1 Photo RAW rodam no meu próprio computador?",
-        "answer": "Segundo o fabricante, em grande parte sim: seu blog diz que os motores de IA de editores de desktop como o ON1 Photo RAW rodam localmente, e o AI Culling Assistant roda no seu computador. O Restore AI é só na nuvem, e Generative Erase e Crop têm um modo na nuvem opcional no MAX.",
+        "question": "Por que vale a pena experimentar o ON1 Photo RAW?",
+        "answer": "Um único app organiza, edita e retoca suas fotos, e um único pagamento basta para tê-lo; a assinatura é opcional. Segundo o fabricante, os mecanismos de IA rodam localmente, e há um teste grátis de 30 dias sem cartão.",
         "bullets": [
-          "As páginas do fabricante não dizem ferramenta por ferramenta quais recursos de IA funcionam sem internet; os requisitos do sistema citam internet para instalação, ativação, Cloud Sync, verificação de atualizações, downloads e tutoriais.",
-          "O Photo RAW 2027 é uma compra única de US$ 99,99; o MAX custa US$ 169,99 em compra única ou US$ 89,99 por ano, segundo o comunicado e a página de compra do fabricante.",
-          "Segundo o fabricante, o Restore AI processa as fotos na nuvem dele e não exige créditos, tokens nem taxas por imagem."
+          "Photo RAW 2027 custa US$ 99,99 em compra única; MAX US$ 169,99 em compra única ou US$ 89,99 por ano, conforme o comunicado e a página de compra.",
+          "Segundo o fabricante, ele navega pelos arquivos onde estão, sem importação.",
+          "O Restore AI (MAX) processa as fotos na nuvem do fabricante, sem créditos nem taxa por imagem.",
+          "As páginas do fabricante não dizem, ferramenta por ferramenta, quais funcionam sem internet."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -2387,8 +2730,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "Como configurar o ON1 Photo RAW",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Planos e preços",
@@ -2397,6 +2748,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA, nuvem e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2440,13 +2795,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Última versão lida: 2027.1, uma atualização gratuita anunciada em 17 de dezembro de 2026; o Photo RAW 2027 foi lançado em 2 de novembro de 2026.",
           "Preços: Photo RAW 2027 em compra única de US$ 99,99; MAX em compra única de US$ 169,99 ou US$ 89,99 por ano, segundo o comunicado e a página de compra do fabricante.",
           "Código-fonte: fechado; a PromptQuorum não encontrou repositório público."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o ON1 Photo RAW na prática. Esta análise se baseia no site, no blog, no comunicado à imprensa e nas páginas legais do fabricante."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obter o ON1 Photo RAW",
         "content": [
-          "**O ON1 Photo RAW é vendido no site do fabricante como compra única ou assinatura; a página do produto aponta o download e as edições.** A PromptQuorum não baixou nem executou o instalador."
+          "**O ON1 Photo RAW é vendido no site do fabricante como compra única ou assinatura; a página do produto aponta o download e as edições.**"
         ],
         "columns": [
           "Item",
@@ -2480,6 +2841,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Política de privacidade",
             "Link": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "Item": "Teste grátis de 30 dias",
+            "Link": "[Download em on1.com](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "Requisitos segundo a página do produto do fabricante: macOS 13 ou posterior ou Windows 11 (x86 ou ARM), somente 64 bits; os números de memória e GPU estão na seção de requisitos. O fabricante também oferece um app separado, o ON1 Photo RAW for Mobile, que esta análise não cobre."
@@ -2531,6 +2896,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Há duas edições para desktop: Photo RAW 2027 e Photo RAW MAX 2027. Segundo o fabricante, o MAX acrescenta o AI Culling Assistant, o Restore AI, Generative Erase e Crop baseados na nuvem e suporte a plugins para Adobe Photoshop, Lightroom e outros editores; o ON1 Photo Studio é uma assinatura que inclui todos os apps da ON1, o ON1 Plus e o Cloud Sync."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Como configurar o ON1 Photo RAW",
+        "content": [
+          "**A ordem segue a página de download do teste do fabricante.**"
+        ],
+        "numberedItems": [
+          "Crie uma conta ON1 gratuita e confirme seu e-mail.",
+          "Baixe o instalador: .dmg no Mac ou .exe no Windows.",
+          "Execute-o e digite a senha de administrador do computador, não a da ON1.",
+          "Abra o Photo RAW e entre na conta; o teste de 30 dias começa aí.",
+          "Abra uma pasta de fotos: não há importação e você já pode editar."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "Requisitos",
@@ -2565,6 +2944,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "A página do fabricante também cita Vulkan 1.1 e OpenGL 4.2 para a GPU e recomenda um SSD. Diz que os Windows ML execution providers aceleram tarefas de IA em hardware compatível, sem dizer quais."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Limpar uma foto com ISO alto.** Aplique o NoNoise AI; a atualização 2027.1 refez os modelos RAW e X-Trans para reduzir desvios de cor nos tons escuros.",
+          "**Editar só o céu ou o assunto.** Clique com o Super Select AI e ajuste dentro da máscara.",
+          "**Remover uma distração.** Use o Perfect Eraser (sem IA, segundo o fabricante) ou o Generative Erase.",
+          "**Selecionar um ensaio grande (MAX).** O AI Culling Assistant agrupa fotos parecidas e marca olhos fechados e falta de foco; a decisão é sua."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2605,7 +2994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "IA, nuvem e limites",
         "content": [
-          "**Segundo o fabricante, os motores de IA do ON1 Photo RAW rodam no seu computador, com alguns recursos MAX citados que usam a nuvem.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo o fabricante, os motores de IA do ON1 Photo RAW rodam no seu computador, com alguns recursos MAX citados que usam a nuvem.**"
         ],
         "items": [
           "O FAQ do blog do fabricante (atualizado em 10 de novembro de 2026) diz que editores de IA para desktop como o ON1 Photo RAW e o Luminar Neo \"offer full offline functionality\" e dá como motivo que seus motores de IA rodam localmente; é uma afirmação geral, não uma especificação por recurso.",
@@ -2613,8 +3002,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O Restore AI (somente MAX) \"uses cloud processing\", segundo o fabricante, porque seus modelos são \"too large to run efficiently on desktop GPUs\"; o fabricante estuda rodá-lo localmente, sem prazo confirmado, e o Restore AI não exige créditos, tokens nem taxas por imagem.",
           "Para Generative Erase e Crop, as páginas de 2027 do fabricante descrevem renderização na nuvem opcional para proprietários do MAX e assinantes. O post de 2024 sobre a versão 2025 dizia que era possível rodá-los localmente (GPU com 4 GB de VRAM, ou Apple Silicon com 16 GB ou mais de RAM) ou usar uma nuvem de parceiro; o post do 2027.1 acrescenta contas Comfy. As páginas lidas não dizem quais dados são enviados.",
           "Os requisitos do sistema citam internet para instalação, ON1 Cloud Sync, ativação, verificação automática de atualizações, downloads de conteúdo e tutoriais; não ligam isso a recursos de IA específicos.",
-          "Os termos de uso do fabricante trazem uma \"ON1 Guarantee\" com o texto \"No cloud lock-in. No data mining. Complete privacy.\"; a PromptQuorum não a verificou, e a política de privacidade lida não trata do envio de fotos para os recursos na nuvem.",
+          "Os termos de uso do fabricante trazem uma \"ON1 Guarantee\" com o texto \"No cloud lock-in. No data mining. Complete privacy.\"; a política de privacidade lida não trata do envio de fotos para os recursos na nuvem.",
           "Antes de usar a renderização na nuvem com fotos de outras pessoas ou material de clientes, confira a política de privacidade do fabricante e suas próprias obrigações; isto não é aconselhamento jurídico."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Comprar a edição padrão esperando recursos MAX.** Restore AI, Culling Assistant, renderização na nuvem e plugins de Photoshop e Lightroom são só da MAX.",
+          "**Esperar a versão do ano seguinte de graça.** A compra única mantém a versão 2027 e suas atualizações gratuitas; upgrades anuais vêm com a assinatura.",
+          "**Instalar em computadores demais.** A página de compra permite 2 no Photo RAW, 3 na MAX e 5 no Photo Studio.",
+          "**Digitar a senha da ON1 no instalador.** Ele pede a senha de administrador."
         ]
       },
       "vsAlternatives": {
@@ -2687,7 +3086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O ON1 Photo RAW serve a fotógrafos que editam arquivos RAW no Mac ou no Windows e querem redução de ruído, redimensionamento e máscaras com IA em um só editor que, segundo o fabricante, roda seus motores de IA no computador.",
-          "As ressalvas: código fechado, internet necessária para instalação e ativação segundo os requisitos do fabricante, um Restore AI só na nuvem e renderização na nuvem opcional na edição MAX, detalhes de envio não especificados para esses recursos, e a PromptQuorum não testou a qualidade dos resultados nem a velocidade."
+          "As ressalvas: código fechado, internet necessária para instalação e ativação segundo os requisitos do fabricante, um Restore AI só na nuvem e renderização na nuvem opcional na edição MAX, detalhes de envio não especificados para esses recursos."
         ]
       },
       "sources": {
@@ -2716,19 +3115,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-ar.webp",
-    "title": "مراجعة ON1 Photo RAW: محرر RAW بالذكاء الاصطناعي لأنظمة Mac وWindows",
-    "seoTitle": "مراجعة ON1 Photo RAW: أدوات الذكاء الاصطناعي والسحابة",
+    "title": "مراجعة ON1 Photo RAW: محرر RAW ذكي بشراء واحد",
+    "seoTitle": "مراجعة ON1 Photo RAW: محرر RAW ذكي بشراء واحد",
     "intro": "ON1 Photo RAW محرر ومنظّم لصور RAW لأنظمة Mac وWindows مع أدوات ذكاء اصطناعي مثل NoNoise AI وResize AI. بحسب الشركة المصنّعة تعمل محركات الذكاء الاصطناعي على حاسوبك، بينما تستخدم بعض ميزات إصدار MAX السحابة. تغطي المراجعة المنصات والأسعار وما يبقى على جهازك.",
-    "metaDescription": "ON1 Photo RAW: محرر RAW بالذكاء الاصطناعي لأنظمة Mac وWindows. بحسب الشركة يعمل على حاسوبك وتستخدم بعض ميزات MAX السحابة. المصادر مراجعة.",
-    "twitterDescription": "مراجعة ON1 Photo RAW: محرر RAW لأنظمة Mac وWindows بأدوات ذكاء اصطناعي وعرض سحابي اختياري وشراء لمرة واحدة أو اشتراك سنوي. المصادر مراجعة دون تجربة عملية.",
+    "metaDescription": "مراجعة ON1 Photo RAW: محرر RAW ومنظّم صور لـ Mac وWindows بشراء لمرة واحدة، مع إزالة ضوضاء وأقنعة ذكية تعمل محليًا وفق الشركة.",
+    "twitterDescription": "مراجعة ON1 Photo RAW: ادفع مرة واحدة واحتفظ بالإصدار، مع أدوات ذكاء اصطناعي تعمل على جهازك وفق الشركة. الإعداد والمتطلبات والأسعار والبدائل.",
     "audience": "المصوّرون الذين يحررون ملفات RAW على Mac أو Windows ويريدون معرفة أدوات الذكاء الاصطناعي في ON1 Photo RAW التي تعمل بحسب الشركة المصنّعة على حاسوبهم، وأيها يستخدم السحابة، وتكلفة كل إصدار.",
     "readTime": "قراءة 6 دقائق",
     "educationalLevel": "Intermediate",
@@ -2743,15 +3141,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW محرر ومنظّم لصور RAW لأنظمة Mac وWindows مع أدوات ذكاء اصطناعي لإزالة الضجيج وتغيير الحجم والحدّة والأقنعة والفرز.** بحسب الشركة المصنّعة تعمل محركات الذكاء الاصطناعي على حاسوبك؛ ويضيف إصدار MAX عرضًا سحابيًا اختياريًا لأداتي Generative Erase وCrop وأداة Restore AI السحابية فقط. تستند المراجعة إلى موقع الشركة ومدونتها وبيانها الصحفي وصفحاتها القانونية، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يمكنك شراء ON1 Photo RAW مرة واحدة والاحتفاظ بذلك الإصدار: تحرير وتنظيم وإزالة ضوضاء وتكبير وإخفاء بالذكاء الاصطناعي في تطبيق واحد لـ Mac وWindows.** وفق الشركة تعمل محركات الذكاء الاصطناعي على حاسوبك؛ ويضيف إصدار MAX عرضًا سحابيًا اختياريًا لـ Generative Erase وCrop وأداة Restore AI السحابية فقط.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل تعمل أدوات الذكاء الاصطناعي في ON1 Photo RAW على حاسوبي؟",
-        "answer": "بحسب الشركة المصنّعة، في معظمها نعم: تقول مدونتها إن محركات الذكاء الاصطناعي في محررات سطح المكتب مثل ON1 Photo RAW تعمل محليًا، وإن AI Culling Assistant يعمل على حاسوبك. أداة Restore AI سحابية فقط، ولأداتي Generative Erase وCrop وضع سحابي اختياري في MAX.",
+        "question": "ما الذي يجعل ON1 Photo RAW يستحق التجربة؟",
+        "answer": "تطبيق واحد ينظّم صورك ويحرّرها وينقّحها، ودفعة واحدة تكفي لامتلاكه، والاشتراك اختياري. وفق الشركة تعمل محركات الذكاء الاصطناعي محليًا، وتتوفر تجربة مجانية 30 يومًا دون بطاقة.",
         "bullets": [
-          "لا تذكر صفحات الشركة أداةً بأداة أي ميزات الذكاء الاصطناعي تعمل بلا إنترنت؛ وتذكر متطلبات النظام الحاجة إلى الإنترنت للتثبيت والتفعيل وCloud Sync والتحقق من التحديثات والتنزيلات والدروس.",
-          "سعر Photo RAW 2027 هو 99.99 دولارًا شراءً لمرة واحدة؛ وسعر MAX هو 169.99 دولارًا لمرة واحدة أو 89.99 دولارًا سنويًا، بحسب البيان الصحفي وصفحة الشراء للشركة.",
-          "بحسب الشركة، تعالج أداة Restore AI الصور في سحابتها ولا تحتاج إلى أرصدة أو رموز أو رسوم لكل صورة."
+          "Photo RAW 2027 بسعر 99.99 دولارًا لمرة واحدة، وMAX بسعر 169.99 دولارًا لمرة واحدة أو 89.99 دولارًا سنويًا، وفق البيان الصحفي وصفحة الشراء.",
+          "وفق الشركة يتصفح ملفاتك في مكانها دون استيراد.",
+          "تعالج Restore AI (في MAX) الصور في سحابة الشركة دون أرصدة أو رسوم لكل صورة.",
+          "لا تذكر صفحات الشركة أداةً أداةً أيّ الميزات تعمل دون إنترنت."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -2774,8 +3173,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "كيفية إعداد ON1 Photo RAW",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "المتطلبات",
         "anchor": "requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
       },
       {
         "label": "الخطط والأسعار",
@@ -2784,6 +3191,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الذكاء الاصطناعي والسحابة والحدود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2827,13 +3238,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أحدث إصدار تمت قراءته: 2027.1، وهو تحديث مجاني أُعلن في 17 ديسمبر 2026؛ وصدر Photo RAW 2027 في 2 نوفمبر 2026.",
           "الأسعار: Photo RAW 2027 بسعر 99.99 دولارًا لمرة واحدة؛ وMAX بسعر 169.99 دولارًا لمرة واحدة أو 89.99 دولارًا سنويًا، بحسب البيان الصحفي وصفحة الشراء للشركة.",
           "الشيفرة المصدرية: مغلقة؛ ولم تجد PromptQuorum مستودعًا عامًا."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق ON1 Photo RAW عمليًا. تستند هذه المراجعة إلى موقع الشركة ومدونتها وبيانها الصحفي وصفحاتها القانونية."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على ON1 Photo RAW",
         "content": [
-          "**يُباع ON1 Photo RAW على موقع الشركة بالشراء لمرة واحدة أو بالاشتراك؛ وتربط صفحة المنتج بالتنزيل والإصدارات.** لم تنزّل PromptQuorum المثبّت ولم تشغّله."
+          "**يُباع ON1 Photo RAW على موقع الشركة بالشراء لمرة واحدة أو بالاشتراك؛ وتربط صفحة المنتج بالتنزيل والإصدارات.**"
         ],
         "columns": [
           "البند",
@@ -2867,6 +3284,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "سياسة الخصوصية",
             "الرابط": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "البند": "تجربة مجانية 30 يومًا",
+            "الرابط": "[التنزيل من on1.com](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "المتطلبات بحسب صفحة المنتج لدى الشركة: macOS 13 أو أحدث أو Windows 11 (x86 أو ARM)، نظام 64 بت فقط؛ وأرقام الذاكرة وGPU في قسم المتطلبات. تقدّم الشركة أيضًا تطبيقًا منفصلًا هو ON1 Photo RAW for Mobile لا تغطيه هذه المراجعة."
@@ -2918,6 +3339,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يوجد إصداران لسطح المكتب: Photo RAW 2027 وPhoto RAW MAX 2027. بحسب الشركة يضيف MAX أداة AI Culling Assistant وRestore AI وأداتي Generative Erase وCrop السحابيتين ودعم الإضافات لبرامج Adobe Photoshop وLightroom وغيرها؛ أما ON1 Photo Studio فاشتراك يشمل جميع تطبيقات ON1 وON1 Plus وCloud Sync."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "كيفية إعداد ON1 Photo RAW",
+        "content": [
+          "**يتبع الترتيب صفحة تنزيل النسخة التجريبية لدى الشركة.**"
+        ],
+        "numberedItems": [
+          "أنشئ حساب ON1 مجانيًا وأكّد بريدك الإلكتروني.",
+          "نزّل المثبّت: ملف .dmg لـ Mac أو .exe لـ Windows.",
+          "شغّله وأدخل كلمة مرور مسؤول الحاسوب عند الطلب، لا كلمة مرور ON1.",
+          "افتح Photo RAW وسجّل الدخول، فتبدأ التجربة لمدة 30 يومًا.",
+          "افتح مجلد الصور؛ لا استيراد ويمكنك التحرير فورًا."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "المتطلبات",
@@ -2952,6 +3387,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "تذكر صفحة الشركة أيضًا Vulkan 1.1 وOpenGL 4.2 لوحدة GPU وتوصي بقرص SSD. وتقول إن Windows ML execution providers تسرّع مهام الذكاء الاصطناعي على العتاد المدعوم دون ذكر أي المهام."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تنظيف صورة بحساسية عالية.** طبّق NoNoise AI؛ وقد حدّث إصدار 2027.1 نماذج RAW وX-Trans لتقليل انحراف الألوان في الدرجات الداكنة.",
+          "**تعديل السماء أو الموضوع فقط.** انقر بأداة Super Select AI ثم عدّل داخل القناع.",
+          "**إزالة عنصر مشتّت.** استخدم Perfect Eraser (دون ذكاء اصطناعي وفق الشركة) أو Generative Erase.",
+          "**فرز جلسة كبيرة (MAX).** يجمّع AI Culling Assistant الصور المتشابهة ويعلّم العيون المغلقة وضعف التركيز، والقرار لك."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2992,7 +3437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الذكاء الاصطناعي والسحابة والحدود",
         "content": [
-          "**بحسب الشركة المصنّعة، تعمل محركات الذكاء الاصطناعي في ON1 Photo RAW على حاسوبك، مع بضع ميزات مسمّاة في إصدار MAX تستخدم السحابة.** لم تفحص PromptQuorum حركة الشبكة."
+          "**بحسب الشركة المصنّعة، تعمل محركات الذكاء الاصطناعي في ON1 Photo RAW على حاسوبك، مع بضع ميزات مسمّاة في إصدار MAX تستخدم السحابة.**"
         ],
         "items": [
           "تقول الأسئلة الشائعة في مدونة الشركة (حُدّثت في 10 نوفمبر 2026) إن محررات الذكاء الاصطناعي لسطح المكتب مثل ON1 Photo RAW وLuminar Neo \"offer full offline functionality\"، وتذكر سببًا لذلك أن محركاتها تعمل محليًا؛ وهذا قول عام وليس مواصفة لكل ميزة.",
@@ -3000,8 +3445,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بحسب الشركة، تستخدم Restore AI (في MAX فقط) \"uses cloud processing\" لأن نماذجها \"too large to run efficiently on desktop GPUs\"؛ وتقول الشركة إنها تدرس التشغيل المحلي دون موعد مؤكد، وإن Restore AI لا تحتاج إلى أرصدة أو رموز أو رسوم لكل صورة.",
           "بالنسبة إلى Generative Erase وCrop، تصف صفحات الشركة لإصدار 2027 عرضًا سحابيًا اختياريًا لمالكي MAX والمشتركين. وقالت تدوينتها لعام 2024 عن إصدار 2025 إنه يمكن تشغيلهما محليًا (GPU بذاكرة 4 GB أو Apple Silicon بذاكرة 16 GB أو أكثر) أو استخدام سحابة شريك؛ وتضيف تدوينة 2027.1 دعم حسابات Comfy. ولا تذكر الصفحات المقروءة أي بيانات تُرفع.",
           "تذكر متطلبات النظام الإنترنت للتثبيت وON1 Cloud Sync والتفعيل والتحقق التلقائي من التحديثات وتنزيل المحتوى والدروس؛ ولا تربطه بميزات ذكاء اصطناعي بعينها.",
-          "تتضمن شروط الاستخدام لدى الشركة \"ON1 Guarantee\" نصها \"No cloud lock-in. No data mining. Complete privacy.\"؛ ولم تتحقق PromptQuorum منها، ولا تتناول سياسة الخصوصية المقروءة رفع الصور لميزات السحابة.",
+          "تتضمن شروط الاستخدام لدى الشركة \"ON1 Guarantee\" نصها \"No cloud lock-in. No data mining. Complete privacy.\"؛ ولا تتناول سياسة الخصوصية المقروءة رفع الصور لميزات السحابة.",
           "قبل استخدام العرض السحابي مع صور أشخاص آخرين أو مواد عملاء، راجع سياسة الخصوصية لدى الشركة والتزاماتك؛ وهذا ليس استشارة قانونية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**شراء الإصدار العادي وتوقّع أدوات MAX.** أداة Restore AI ومساعد الفرز والعرض السحابي وإضافتا Photoshop وLightroom حصرية لـ MAX.",
+          "**توقّع إصدار العام التالي مجانًا.** الشراء لمرة واحدة يبقي إصدار 2027 وتحديثاته المجانية، أما الترقيات السنوية فمع الاشتراك.",
+          "**التثبيت على أجهزة أكثر من المسموح.** تسمح صفحة الشراء بجهازين لـ Photo RAW و3 لـ MAX و5 لـ Photo Studio.",
+          "**كتابة كلمة مرور ON1 في المثبّت.** يطلب كلمة مرور مسؤول الحاسوب."
         ]
       },
       "vsAlternatives": {
@@ -3074,7 +3529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب ON1 Photo RAW المصورين الذين يحررون ملفات RAW على Mac أو Windows ويريدون إزالة الضجيج وتغيير الحجم والأقنعة بالذكاء الاصطناعي في محرر واحد يشغّل، بحسب الشركة المصنّعة، محركاته على الحاسوب.",
-          "التحفظات: مصدر مغلق، والحاجة إلى الإنترنت للتثبيت والتفعيل بحسب متطلبات الشركة، وأداة Restore AI السحابية فقط وعرض سحابي اختياري في إصدار MAX، وتفاصيل رفع غير محددة لهذه الميزات السحابية، ولم تختبر PromptQuorum جودة النتائج ولا السرعة."
+          "التحفظات: مصدر مغلق، والحاجة إلى الإنترنت للتثبيت والتفعيل بحسب متطلبات الشركة، وأداة Restore AI السحابية فقط وعرض سحابي اختياري في إصدار MAX، وتفاصيل رفع غير محددة لهذه الميزات السحابية."
         ]
       },
       "sources": {
@@ -3103,19 +3558,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
-    "heroImage": "/images/on1-photo-raw-review-hero-ko.webp",
-    "title": "ON1 Photo RAW 리뷰: Mac·Windows용 AI RAW 편집기",
-    "seoTitle": "ON1 Photo RAW 리뷰: AI 도구·클라우드·가격",
+    "title": "ON1 Photo RAW 리뷰: 한 번 사는 AI RAW 편집기",
+    "seoTitle": "ON1 Photo RAW 리뷰: 한 번 사는 AI RAW 편집기",
     "intro": "ON1 Photo RAW는 NoNoise AI, Resize AI 같은 AI 도구를 갖춘 Mac·Windows용 RAW 사진 편집·관리 앱입니다. 개발사에 따르면 AI 엔진은 사용자의 컴퓨터에서 실행되고, MAX 버전의 일부 기능은 클라우드를 사용합니다. 이 리뷰는 지원 플랫폼, 가격, 내 컴퓨터에 남는 것을 다룹니다.",
-    "metaDescription": "ON1 Photo RAW: Mac·Windows용 AI RAW 편집기. 개발사에 따르면 AI는 내 컴퓨터에서 실행되며 MAX 일부 기능은 클라우드를 사용합니다. 출처 확인.",
-    "twitterDescription": "ON1 Photo RAW 리뷰: AI 도구와 선택형 클라우드 렌더링을 갖춘 Mac·Windows용 RAW 편집기, 일회성 구매와 연간 요금제. 출처 확인, 직접 테스트하지 않음.",
+    "metaDescription": "ON1 Photo RAW 리뷰: 한 번 구매하는 Mac·Windows용 RAW 편집·사진 관리 앱. 개발사에 따르면 AI 노이즈 제거와 마스크는 내 PC에서 동작합니다.",
+    "twitterDescription": "ON1 Photo RAW 리뷰: 한 번 구매해 해당 버전을 계속 쓰고, 개발사에 따르면 AI 도구는 내 PC에서 실행됩니다. 설치, 요구 사항, 가격, 대안.",
     "audience": "Mac이나 Windows에서 RAW 파일을 편집하며, ON1 Photo RAW의 어떤 AI 도구가 개발사 설명대로 내 컴퓨터에서 실행되고 어떤 도구가 클라우드를 쓰는지, 에디션별 가격이 얼마인지 알고 싶은 사진가를 위한 글입니다.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -3130,15 +3584,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ON1 Photo RAW는 노이즈 제거, 크기 조정, 선명화, 마스크, 선별용 AI 도구를 갖춘 Mac·Windows용 RAW 사진 편집·관리 앱입니다.** 개발사에 따르면 AI 엔진은 사용자의 컴퓨터에서 실행되며, MAX 버전에는 Generative Erase와 Crop의 선택형 클라우드 렌더링과 클라우드 전용 Restore AI가 추가됩니다. 이 리뷰는 개발사의 웹사이트, 블로그, 보도자료, 법적 고지 페이지를 바탕으로 하며 직접 테스트한 결과가 아닙니다.",
+    "leadAnswerBlock": "**ON1 Photo RAW는 한 번 구매해 해당 버전을 계속 쓰는 Mac·Windows용 앱으로, RAW 편집과 사진 관리, AI 노이즈 제거·확대·마스킹을 한곳에서 처리합니다.** 개발사에 따르면 AI 엔진은 사용자의 컴퓨터에서 실행되며, MAX 버전은 Generative Erase와 Crop의 선택형 클라우드 렌더링과 클라우드 전용 Restore AI를 더합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "ON1 Photo RAW의 AI 도구는 내 컴퓨터에서 실행됩니까?",
-        "answer": "개발사에 따르면 대부분 그렇습니다. 블로그는 ON1 Photo RAW 같은 데스크톱 편집기의 AI 엔진이 로컬에서 실행된다고 밝히며, AI Culling Assistant도 사용자의 컴퓨터에서 실행됩니다. Restore AI는 클라우드 전용이고, Generative Erase와 Crop은 MAX에서 선택형 클라우드 모드를 제공합니다.",
+        "question": "ON1 Photo RAW를 써 볼 만한 이유는 무엇입니까?",
+        "answer": "앱 하나로 사진 관리, 편집, 보정을 하고 한 번 결제하면 소유할 수 있으며 구독은 선택 사항입니다. 개발사에 따르면 AI 엔진은 로컬에서 실행되며, 카드 없이 30일 무료 체험이 가능합니다.",
         "bullets": [
-          "개발사의 페이지는 어떤 AI 기능이 인터넷 없이 작동하는지 도구별로 밝히지 않습니다. 시스템 요구 사항에는 설치, 정품 인증, Cloud Sync, 업데이트 확인, 다운로드, 튜토리얼을 위한 인터넷이 명시되어 있습니다.",
-          "Photo RAW 2027은 일회성 구매 $99.99이고, MAX는 일회성 $169.99 또는 연 $89.99입니다(개발사의 보도자료와 구매 페이지 기준).",
-          "개발사에 따르면 Restore AI는 개발사의 클라우드에서 사진을 처리하며 크레딧, 토큰, 이미지당 요금이 필요하지 않습니다."
+          "Photo RAW 2027은 1회 99.99달러, MAX는 1회 169.99달러 또는 연 89.99달러입니다(보도자료와 구매 페이지).",
+          "개발사에 따르면 가져오기 없이 파일이 있는 위치에서 바로 탐색합니다.",
+          "Restore AI(MAX)는 개발사 클라우드에서 처리하며 크레딧이나 장당 요금이 없습니다.",
+          "어떤 AI 기능이 인터넷 없이 동작하는지는 도구별로 설명되어 있지 않습니다."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -3161,8 +3616,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-on1-photo-raw"
       },
       {
+        "label": "ON1 Photo RAW 설치 방법",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "요구 사항",
         "anchor": "requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
       },
       {
         "label": "요금제와 가격",
@@ -3171,6 +3634,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI·클라우드와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -3214,13 +3681,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "확인한 최신 버전: 2027.1, 2026년 12월 17일에 공지된 무료 업데이트이며, Photo RAW 2027은 2026년 11월 2일에 출시되었습니다.",
           "가격: Photo RAW 2027은 일회성 $99.99, MAX는 일회성 $169.99 또는 연 $89.99(개발사의 보도자료와 구매 페이지 기준).",
           "소스 코드: 비공개이며 PromptQuorum은 공개 저장소를 찾지 못했습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 ON1 Photo RAW를 직접 테스트하지 않았습니다. 이 리뷰는 개발사의 웹사이트, 블로그, 보도자료, 법적 페이지를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "ON1 Photo RAW 받기",
         "content": [
-          "**ON1 Photo RAW는 개발사 웹사이트에서 일회성 구매 또는 구독으로 판매되며, 제품 페이지에서 다운로드와 에디션을 안내합니다.** PromptQuorum은 설치 프로그램을 다운로드하거나 실행하지 않았습니다."
+          "**ON1 Photo RAW는 개발사 웹사이트에서 일회성 구매 또는 구독으로 판매되며, 제품 페이지에서 다운로드와 에디션을 안내합니다.**"
         ],
         "columns": [
           "항목",
@@ -3254,6 +3727,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "개인정보 처리방침",
             "링크": "[on1.com/company/privacy](https://www.on1.com/company/privacy/)"
+          },
+          {
+            "항목": "30일 무료 체험",
+            "링크": "[on1.com 다운로드](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
         "note": "개발사 제품 페이지의 요구 사항: macOS 13 이상 또는 Windows 11(x86 또는 ARM), 64비트만 지원합니다. 메모리와 GPU 수치는 요구 사항 항목을 참고하세요. 개발사는 별도 앱인 ON1 Photo RAW for Mobile도 제공하지만 이 리뷰에서는 다루지 않습니다."
@@ -3305,6 +3782,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "데스크톱 에디션은 Photo RAW 2027과 Photo RAW MAX 2027 두 가지입니다. 개발사에 따르면 MAX는 AI Culling Assistant, Restore AI, 클라우드 기반 Generative Erase와 Crop, Adobe Photoshop·Lightroom 등을 위한 플러그인 지원을 더합니다. ON1 Photo Studio는 모든 ON1 앱, ON1 Plus, Cloud Sync를 포함하는 구독입니다."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "ON1 Photo RAW 설치 방법",
+        "content": [
+          "**순서는 개발사의 체험판 다운로드 페이지를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "무료 ON1 계정을 만들고 이메일을 인증합니다.",
+          "설치 파일을 받습니다(Mac은 .dmg, Windows는 .exe).",
+          "실행한 뒤 요청되면 ON1 비밀번호가 아니라 컴퓨터 관리자 비밀번호를 입력합니다.",
+          "Photo RAW를 열고 로그인하면 30일 체험이 시작됩니다.",
+          "사진 폴더를 엽니다. 가져오기가 없어 바로 편집할 수 있습니다."
+        ]
+      },
       "details": {
         "id": "requirements",
         "title": "요구 사항",
@@ -3339,6 +3830,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "개발사 페이지는 GPU에 Vulkan 1.1과 OpenGL 4.2도 명시하고 SSD를 권장합니다. 지원 하드웨어에서는 Windows ML execution providers가 AI 작업을 빠르게 한다고 밝히지만 어떤 작업인지는 밝히지 않습니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**고감도 사진 정리.** NoNoise AI를 적용합니다. 2027.1 업데이트가 RAW와 X-Trans 모델을 손봐 어두운 톤의 색 변화를 줄였습니다.",
+          "**하늘이나 피사체만 보정.** Super Select AI로 클릭한 뒤 마스크 안에서 조정합니다.",
+          "**방해 요소 제거.** Perfect Eraser(개발사에 따르면 AI 미사용)나 Generative Erase를 씁니다.",
+          "**많은 사진 고르기(MAX).** AI Culling Assistant가 비슷한 사진을 묶고 감은 눈과 초점 흐림을 표시하며, 최종 결정은 직접 합니다."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -3379,7 +3880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "AI·클라우드와 한계",
         "content": [
-          "**개발사에 따르면 ON1 Photo RAW의 AI 엔진은 내 컴퓨터에서 실행되며, 이름이 거론된 일부 MAX 기능만 클라우드를 사용합니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**개발사에 따르면 ON1 Photo RAW의 AI 엔진은 내 컴퓨터에서 실행되며, 이름이 거론된 일부 MAX 기능만 클라우드를 사용합니다.**"
         ],
         "items": [
           "개발사 블로그 FAQ(2026년 11월 10일 업데이트)는 ON1 Photo RAW와 Luminar Neo 같은 데스크톱 AI 편집기가 \"offer full offline functionality\"라고 하며, 그 이유로 AI 엔진이 로컬에서 실행된다는 점을 듭니다. 이는 기능별 사양이 아닌 일반적인 설명입니다.",
@@ -3387,8 +3888,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개발사에 따르면 Restore AI(MAX 전용)는 모델이 \"too large to run efficiently on desktop GPUs\"여서 \"uses cloud processing\"입니다. 개발사는 로컬 실행을 검토 중이며 확정된 일정은 없고, Restore AI에는 크레딧, 토큰, 이미지당 요금이 필요 없다고 밝힙니다.",
           "Generative Erase와 Crop에 대해 개발사의 2027 페이지는 MAX 사용자와 구독자를 위한 선택형 클라우드 렌더링을 설명합니다. 2025 버전에 관한 2024년 글은 로컬(VRAM 4 GB GPU 또는 RAM 16 GB 이상의 Apple Silicon)에서 실행하거나 파트너 클라우드를 쓸 수 있다고 했고, 2027.1 글은 Comfy 계정 지원을 추가합니다. 확인한 페이지에는 어떤 데이터가 업로드되는지 나와 있지 않습니다.",
           "시스템 요구 사항에는 설치, ON1 Cloud Sync, 정품 인증, 자동 업데이트 확인, 콘텐츠 다운로드, 튜토리얼을 위한 인터넷이 명시되어 있으며, 특정 AI 기능과 연결짓지는 않습니다.",
-          "개발사의 이용 약관에는 \"No cloud lock-in. No data mining. Complete privacy.\"라는 \"ON1 Guarantee\"가 있습니다. PromptQuorum은 이를 검증하지 않았으며, 확인한 개인정보 처리방침은 클라우드 기능을 위한 사진 업로드를 다루지 않습니다.",
+          "개발사의 이용 약관에는 \"No cloud lock-in. No data mining. Complete privacy.\"라는 \"ON1 Guarantee\"가 있습니다. 확인한 개인정보 처리방침은 클라우드 기능을 위한 사진 업로드를 다루지 않습니다.",
           "다른 사람의 사진이나 고객 자료로 클라우드 렌더링을 쓰기 전에 개발사의 개인정보 처리방침과 본인의 의무를 확인하세요. 법률 자문이 아닙니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**일반판을 사고 MAX 기능을 기대함.** Restore AI, Culling Assistant, 클라우드 렌더링, Photoshop·Lightroom 플러그인은 MAX 전용입니다.",
+          "**다음 해 버전도 무료라고 생각함.** 1회 구매는 2027 버전과 무료 업데이트만 해당하며, 연간 업그레이드는 구독에 포함됩니다.",
+          "**허용 대수를 넘겨 설치함.** 구매 페이지 기준 일반판 2대, MAX 3대, Photo Studio 5대입니다.",
+          "**설치 프로그램에 ON1 비밀번호를 입력함.** 컴퓨터 관리자 비밀번호를 요구합니다."
         ]
       },
       "vsAlternatives": {
@@ -3461,7 +3972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "ON1 Photo RAW는 Mac이나 Windows에서 RAW 파일을 편집하며, 개발사에 따르면 AI 엔진을 컴퓨터에서 실행하는 하나의 편집기에서 AI 노이즈 제거, 크기 조정, 마스크를 쓰고 싶은 사진가에게 맞습니다.",
-          "유의할 점: 비공개 소스, 개발사의 요구 사항에 따른 설치와 정품 인증용 인터넷, MAX 버전의 클라우드 전용 Restore AI와 선택형 클라우드 렌더링, 이들 클라우드 기능의 업로드 세부 사항이 불명확하다는 점, 그리고 PromptQuorum이 결과 품질과 속도를 테스트하지 않았다는 점입니다."
+          "유의할 점: 비공개 소스, 개발사의 요구 사항에 따른 설치와 정품 인증용 인터넷, MAX 버전의 클라우드 전용 Restore AI와 선택형 클라우드 렌더링, 이들 클라우드 기능의 업로드 세부 사항이 불명확하다는 점 등입니다."
         ]
       },
       "sources": {
@@ -3489,5 +4000,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

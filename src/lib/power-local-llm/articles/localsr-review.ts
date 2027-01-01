@@ -1,13 +1,13 @@
 // LocalSR Review: free open-source AI image and video upscaler that runs offline on your computer
 // Slug: localsr-review
-// Facts read 2026-12-22 from localsr.com (home, download, models, privacy, terms and licence, release notes, help, mobile page) and github.com/HerRei/local-upscale (README, LICENSE statement, GitHub API, releases v0.7.4-beta to v0.6.3-beta and mobile-v1.1.0, commits), App Store lookup (LocalSR: AI Image Upscaler). Not hands-on tested.
-// Stale-project warning is OFF (desktop release v0.7.4-beta on 2026-12-11, newest commit on main 2026-12-13). HQ flag CH: the privacy page names "Hermes Reisner, Basel, Switzerland" as the responsible party. Star count not typed (tile only). Not an LLM chat app: image upscaling networks, so no platform roundup.
+// Facts read 2026-12-22 from localsr.com (home, download, models, privacy, terms and licence, release notes, help, mobile page) and github.com/HerRei/local-upscale (README, LICENSE statement, GitHub API, releases v0.7.4-beta to v0.6.3-beta and mobile-v1.1.0, commits), App Store lookup (LocalSR: AI Image Upscaler). Re-read 2027-01-01 (releases up to v0.8.3-beta, README, download, guide, privacy, known limitations). v0.8.4-beta release notes and assets read 2027-01-01. Not hands-on tested.
+// Stale-project warning is OFF (desktop release v0.8.4-beta on 2027-01-01, read on the GitHub releases page the same day). HQ flag CH: the privacy page names "Hermes Reisner, Basel, Switzerland" as the responsible party. Star count not typed (tile only). Not an LLM chat app: image upscaling networks, so no platform roundup.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -17,9 +17,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/localsr-review-hero-en.webp",
     "title": "LocalSR Review: Free Open-Source AI Image and Video Upscaler That Runs Offline on Your Computer",
     "seoTitle": "LocalSR Review: Free Offline AI Image and Video Upscaler",
-    "intro": "LocalSR is a free desktop app that enlarges photos and video 2x, 3x or 4x and cleans up noise, blur and compression damage with neural-network models that run on your own computer. According to its website it makes no uploads, needs no account and shows no ads; the desktop app is open source under AGPL-3.0 and is still labelled beta. There is also a small phone app for iPhone and Android. This review covers the licence, the models, the hardware, the network connections the maker documents and the limits.",
-    "metaDescription": "LocalSR is a free AGPL-3.0 AI upscaler for photos and video on Mac, Windows and Linux, plus iPhone and Android apps. Models run offline; downloads, privacy and limits checked.",
-    "twitterDescription": "LocalSR review: free open-source AI image and video upscaler for Mac, Windows and Linux that runs offline, with phone apps. Sources checked, not hands-on tested.",
+    "intro": "LocalSR is a free desktop app that enlarges photos and video 2x, 3x or 4x and cleans up noise, blur and compression damage with neural-network models that run on your own computer. According to its website it never uploads your photos or videos, needs no account and shows no ads; the desktop app is open source under AGPL-3.0 and is still labelled beta. There is also a small phone app for iPhone and Android. This review covers the licence, the models, the hardware, the network connections the maker documents and the limits.",
+    "metaDescription": "LocalSR Review: a free AGPL-3.0 upscaler for photos and video that runs its models on your own computer. Setup, hardware, privacy and alternatives.",
+    "twitterDescription": "LocalSR review: free open-source AI image and video upscaler for Mac, Windows and Linux that runs offline on your own computer, with phone apps.",
     "audience": "Photographers and anyone with small or damaged photos and video who want AI upscaling on their own computer, and who need the licence, hardware, download and privacy facts first.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR is a free, open-source (AGPL-3.0) desktop app for macOS, Linux and Windows that upscales and restores photos and video with AI models running on your own computer, plus a small phone app for iPhone and Android.** According to its website your photos and videos are never uploaded and no account is needed; the desktop app downloads a model only when you choose it, and after that works offline. It is labelled beta (v0.7.4-beta), is made by one person, Hermes Reisner, and some of its models carry their own licences. This review rests on the website, the repository and the release notes, not on hands-on testing.",
+    "leadAnswerBlock": "**LocalSR upscales and restores your photos and video on your own computer, free: no account, no upload, and models that keep working offline once downloaded.** It is an open-source (AGPL-3.0) desktop app for macOS, Windows and Linux by Hermes Reisner, with a small phone app for iPhone and Android. The current release, v0.8.4-beta, is labelled beta, and some models carry their own licences.",
     "quickAnswerTop": {
       "en": {
         "question": "Does LocalSR upload my photos?",
         "answer": "No, according to its privacy page: LocalSR never uploads your photos or videos, and the phone app makes no network requests. The desktop app makes the connections the page lists in a table, mainly an update check, an optional anonymous usage count, and downloads of the app, engines and models that you choose.",
         "bullets": [
           "Free and open source under AGPL-3.0 from version 0.7.0; versions up to 0.6.4 and the phone app are under MIT.",
-          "Desktop: macOS 14+ on Apple silicon, Windows 10 or 11 and Linux on 64-bit Intel or AMD; phone: iPhone (iOS 27 or later) and Android 10 or later.",
-          "Latest desktop release read: v0.7.4-beta, published on 11 December 2026."
+          "Desktop: macOS 14+ (Apple silicon; Intel Macs get a processor-only Labs build), Windows 10 or 11 and 64-bit x86 Linux; phone: iPhone (iOS 27 or later) and Android 10 or later.",
+          "Latest desktop release: v0.8.4-beta, published on 1 January 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -65,8 +65,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "How to Set Up LocalSR",
+        "anchor": "setup"
+      },
+      {
         "label": "Editions and AI",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,13 +125,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Upscales photos and video 2x, 3x or 4x, cleans noise, blur and JPEG artifacts, adds colour and restores old photos, using models that run on your own hardware.",
           "No account and no upload according to the maker; the desktop app has documented, switchable connections for updates, a daily anonymous count and model downloads.",
           "Upscaling reconstructs detail, so faces, text and fine patterns can look sharp and still differ from the real scene."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested LocalSR. This review rests on the website, the repository and the release notes."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get LocalSR",
         "content": [
-          "**Download one installer for your system and let LocalSR pick the engine for your graphics card after setup.** The download page offers a .dmg for Apple silicon Macs (macOS 14 or later, also through a Homebrew cask), an .exe for Windows 10 or 11 and an AppImage or .deb for 64-bit Linux; the maker says the Windows installers are not code-signed, so SmartScreen warns before the first start. On Windows and Linux the app starts on the processor and offers a faster NVIDIA, AMD or Intel engine as a second download."
+          "**Download one installer for your system and let LocalSR offer the engine for your graphics card after setup.** The [download page](https://localsr.com/download/) offers a .dmg for Apple silicon Macs (also through Homebrew), a Labs .dmg for Intel Macs, an .exe for Windows 10 or 11 and an AppImage or .deb for 64-bit Linux; the Windows installers are not code-signed, so SmartScreen warns before the first start."
         ],
         "columns": [
           "Item",
@@ -163,15 +181,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Attribute": "Released",
-            "LocalSR": "11 December 2026"
+            "LocalSR": "1 January 2027"
           },
           {
             "Attribute": "Last updated",
-            "LocalSR": "Latest desktop release 13 December 2026"
+            "LocalSR": "Latest desktop release 1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -199,12 +217,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "It also lists an Edit mode that changes a photo from a text prompt, a job queue, and a Lightroom Classic and Photoshop plugin. The phone apps upscale photos 4x on the phone itself with built-in models."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up LocalSR",
+        "content": [
+          "**The order follows the project’s guide.**"
+        ],
+        "numberedItems": [
+          "Download the file for your system from the [download page](https://localsr.com/download/).",
+          "Mac: open the DMG and drag LocalSR to Applications. Windows: run the installer and choose More info, then Run anyway, if SmartScreen warns. Linux: make the AppImage executable, or install the .deb.",
+          "In the short first-run setup, switch the update check, anonymous count and crash reports on or off.",
+          "On Windows or Linux, accept the graphics engine offered for your card.",
+          "Drop a photo onto the preview, keep Upscale & restore and Quick, and press start; the model downloads on first use.",
+          "Compare with the slider, then open the saved file, on your Desktop unless you chose another folder."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "Models and Engines",
         "content": [
-          "**LocalSR runs 41 specialised neural networks, none of them a chatbot; only Edit takes a prompt, according to the models page.** The desktop app bundles no model: each one downloads when you choose it, from the source the app names, is pinned by SHA-256 and then runs offline. On a Mac it uses the Neural Engine and the Apple GPU, and Windows and Linux add CPU, CUDA, DirectML or ROCm engines that the app offers after setup.",
-          "PromptQuorum did not install LocalSR or run any model with it. It is not a language-model app: it is listed here as local AI software for images and video."
+          "**LocalSR offers 55 specialised neural networks, each for one job, according to its website.** The desktop app bundles no model: each one downloads when you choose it, showing size, licence and source first, and then runs offline. On a Mac it uses the Neural Engine and the Apple GPU; Windows and Linux add engines the app offers after setup.",
+          "It is not a language-model app: it is listed here as local AI software for images and video."
         ],
         "columns": [
           "Item",
@@ -213,15 +246,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Item": "Desktop platforms",
-            "What the project says": "macOS 14+ (Apple silicon), Windows 10 or 11 (x86-64), Linux (x86-64, glibc 2.35+)"
+            "What the project says": "macOS 14+ (Apple silicon; Intel as Labs build), Windows 10 or 11 (x86-64), Linux (x86-64, glibc 2.35+)"
           },
           {
             "Item": "Engines",
-            "What the project says": "Mac: Neural Engine, MPS and CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm"
+            "What the project says": "Mac: Neural Engine, MPS and CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm; Intel: DirectML or OpenVINO"
           },
           {
             "Item": "NVIDIA CUDA",
-            "What the project says": "RTX 20 series or newer and driver 580 or newer"
+            "What the project says": "GTX 16 or RTX 20 series or newer, driver 580+"
           },
           {
             "Item": "Install size",
@@ -233,14 +266,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Old family photo:** paint over dust and scratches, then upscale with the Best preset.",
+          "**Small web image:** pick the Web image (JPEG) workflow to clean compression damage and enlarge.",
+          "**Video clip:** tick the fixes you want and let it run frame by frame with source timing and audio kept."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Trusting every detail.** Faces, text and fine patterns can look sharp and still be wrong, most at 4× ([known limitations](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)); keep your originals.",
+          "**Source image too large.** A photo or video frame can have at most about 179 megapixels, and a 4× result has 16 times as many pixels.",
+          "**Phone videos fail on Linux.** H.264, HEVC and AAC need an FFmpeg you install yourself.",
+          "**Cancelling a first run with ROCm.** Some models compile GPU kernels for several minutes the first time."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Your photos and videos are not uploaded according to the maker, and the desktop app's own connections are listed in a table on its privacy page.** They are an update check at start-up (can be switched off), an anonymous daily count of app version, platform and release channel (can be switched off), downloads of updates, engines and models you choose, and crash reports that are only stored on your computer unless you open a GitHub issue yourself."
+          "**Your photos and videos are not uploaded according to the maker, and the desktop app's own connections are listed in a table on its privacy page.** They are an update check at start-up (can be switched off), an anonymous daily count of app version, platform and release channel (can be switched off), downloads of updates, engines and models you choose, and crash reports that are only stored on your computer unless you open a GitHub issue yourself. From 0.8.0 there is also an optional public benchmark leaderboard, contacted only after you click to load it or choose to share a result."
         ],
         "items": [
-          "The privacy page says the phone app makes no network requests, and the maker says the Android app does not hold the internet permission; PromptQuorum did not check the apps or their traffic.",
+          "The privacy page says the phone app makes no network requests, and the maker says the Android app does not hold the internet permission.",
           "Models and detectors download from the sources the app names: their authors, GitHub, Hugging Face, Amazon S3 or, for the face detector, Google; each of those servers records an ordinary download request.",
           "The maker's update feed is hosted on GitHub Pages, and the anonymous count goes to a Mac mini the maker runs; the page says it keeps only daily totals and no IP address or hash for the count.",
           "Windows installers are not code-signed, so Windows warns about an unknown publisher; the maker suggests comparing the checksum before the first start.",
@@ -301,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "LocalSR suits people with small, noisy or old photos and video who want AI upscaling on their own computer instead of a cloud service, and who accept a beta app made by one person.",
-          "The reservations: the desktop app is labelled beta, the Windows installers are not code-signed, upscaling can invent detail in faces, text and fine patterns, video can flicker, large jobs can take hours, some models carry their own licences, and it was not hands-on tested."
+          "Keep in mind: the desktop app is labelled beta, the Windows installers are not code-signed, upscaling can invent detail, video can flicker and take hours, and some models carry their own licences."
         ]
       },
       "sources": {
@@ -313,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Terms and licence](https://localsr.com/terms/) — AGPL-3.0 licence, model licences and terms of use.",
           "[Privacy page](https://localsr.com/privacy/) — documented network connections and responsible party.",
           "[GitHub repository and README](https://github.com/HerRei/local-upscale) — source, licence statement and limits.",
-          "[GitHub releases](https://github.com/HerRei/local-upscale/releases) — version v0.7.4-beta and its release date."
+          "[GitHub releases](https://github.com/HerRei/local-upscale/releases) — version v0.8.4-beta and its release date."
         ]
       },
       "relatedReading": {
@@ -324,9 +376,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://localsr.com",
+    "nugget": {
+      "angle": "free offline AI image and video upscaler",
+      "fact": "The README says there is no account, images and videos are never uploaded, and once models are downloaded LocalSR works offline.",
+      "sourceUrl": "https://github.com/HerRei/local-upscale#what-leaves-your-computer",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -334,11 +393,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/localsr-review-hero-de.webp",
-    "title": "LocalSR im Test: Kostenloser Open-Source-KI-Upscaler für Bilder und Videos, der offline auf Ihrem Computer läuft",
-    "seoTitle": "LocalSR im Test: Kostenloser Offline-KI-Upscaler für Bild und Video",
-    "intro": "LocalSR ist eine kostenlose Desktop-App, die Fotos und Videos um das Zwei-, Drei- oder Vierfache vergrößert und Rauschen, Unschärfe und Kompressionsschäden mit neuronalen Modellen bereinigt, die auf Ihrem eigenen Computer laufen. Laut Website lädt sie nichts hoch, braucht kein Konto und zeigt keine Werbung; die Desktop-App ist Open Source unter AGPL-3.0 und noch als Beta gekennzeichnet. Dazu gibt es eine kleine Handy-App für iPhone und Android. Der Test behandelt Lizenz, Modelle, Hardware, die vom Entwickler dokumentierten Netzwerkverbindungen und die Grenzen.",
-    "metaDescription": "LocalSR ist ein kostenloser AGPL-3.0-KI-Upscaler für Fotos und Videos unter Mac, Windows und Linux, dazu Apps für iPhone und Android. Modelle laufen offline; Downloads, Datenschutz und Grenzen geprüft.",
-    "twitterDescription": "LocalSR im Test: kostenloser Open-Source-KI-Upscaler für Bild und Video unter Mac, Windows und Linux, läuft offline, mit Handy-Apps. Quellen geprüft, nicht praktisch getestet.",
+    "title": "LocalSR Review: Kostenloser Open-Source-KI-Upscaler für Bilder und Videos, der offline auf Ihrem Computer läuft",
+    "seoTitle": "LocalSR Review: Gratis KI-Upscaler für Bild und Video",
+    "intro": "LocalSR ist eine kostenlose Desktop-App, die Fotos und Videos um das Zwei-, Drei- oder Vierfache vergrößert und Rauschen, Unschärfe und Kompressionsschäden mit neuronalen Modellen bereinigt, die auf Ihrem eigenen Computer laufen. Laut Website lädt sie weder Fotos noch Videos hoch, braucht kein Konto und zeigt keine Werbung; die Desktop-App ist Open Source unter AGPL-3.0 und noch als Beta gekennzeichnet. Dazu gibt es eine kleine Handy-App für iPhone und Android. Diese Einschätzung behandelt Lizenz, Modelle, Hardware, die vom Entwickler dokumentierten Netzwerkverbindungen und die Grenzen.",
+    "metaDescription": "LocalSR Review: kostenloser AGPL-3.0-Upscaler für Fotos und Videos, dessen Modelle auf dem eigenen Rechner laufen. Setup, Hardware, Datenschutz.",
+    "twitterDescription": "LocalSR Review: kostenloser Open-Source-KI-Upscaler für Bild und Video auf Mac, Windows und Linux, offline auf dem eigenen Rechner, mit Handy-Apps.",
     "audience": "Fotografen und alle mit kleinen oder beschädigten Fotos und Videos, die KI-Hochskalierung auf dem eigenen Computer wollen und zuerst Lizenz, Hardware, Downloads und Datenschutz kennen müssen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -353,15 +412,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR ist eine kostenlose Open-Source-Desktop-App (AGPL-3.0) für macOS, Linux und Windows, die Fotos und Videos mit KI-Modellen auf Ihrem eigenen Computer hochskaliert und restauriert, dazu eine kleine Handy-App für iPhone und Android.** Laut Website werden Ihre Fotos und Videos nie hochgeladen, und ein Konto ist nicht nötig; die Desktop-App lädt ein Modell erst, wenn Sie es auswählen, und arbeitet danach offline. Sie ist als Beta gekennzeichnet (v0.7.4-beta), stammt von einer Person, Hermes Reisner, und einige Modelle haben eigene Lizenzen. Der Test beruht auf Website, Repository und Versionshinweisen, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**LocalSR vergrößert und restauriert Fotos und Videos kostenlos auf Ihrem eigenen Rechner: ohne Konto, ohne Upload, und heruntergeladene Modelle arbeiten offline weiter.** Es ist eine quelloffene Desktop-App (AGPL-3.0) für macOS, Windows und Linux von Hermes Reisner, mit einer kleinen Handy-App für iPhone und Android. Die aktuelle Version v0.8.4-beta ist als Beta gekennzeichnet, und manche Modelle haben eigene Lizenzen.",
     "quickAnswerTop": {
       "de": {
         "question": "Lädt LocalSR meine Fotos hoch?",
         "answer": "Nein, laut Datenschutzseite: LocalSR lädt Ihre Fotos und Videos nie hoch, und die Handy-App stellt keine Netzwerkanfragen. Die Desktop-App baut die Verbindungen auf, die die Seite in einer Tabelle auflistet, vor allem eine Update-Prüfung, eine optionale anonyme Nutzungszählung und Downloads von App, Engines und Modellen, die Sie auswählen.",
         "bullets": [
           "Kostenlos und Open Source unter AGPL-3.0 ab Version 0.7.0; Versionen bis 0.6.4 und die Handy-App stehen unter MIT.",
-          "Desktop: macOS 14+ auf Apple Silicon, Windows 10 oder 11 und Linux auf 64-Bit-Intel oder -AMD; Handy: iPhone (iOS 27 oder neuer) und Android 10 oder neuer.",
-          "Zuletzt gelesene Desktop-Version: v0.7.4-beta vom 11. Dezember 2026."
+          "Desktop: macOS 14+ (Apple Silicon; Intel-Macs erhalten einen reinen Prozessor-Build aus den Labs), Windows 10 oder 11 und 64-Bit-x86-Linux; Handy: iPhone (iOS 27 oder neuer) und Android 10 oder neuer.",
+          "Neueste Desktop-Version: v0.8.4-beta, veröffentlicht am 1. Januar 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -384,8 +443,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "LocalSR einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Editionen und KI",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -432,13 +503,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Skaliert Fotos und Videos um das Zwei-, Drei- oder Vierfache hoch, bereinigt Rauschen, Unschärfe und JPEG-Artefakte, ergänzt Farbe und restauriert alte Fotos, mit Modellen auf Ihrer eigenen Hardware.",
           "Laut Entwickler kein Konto und kein Upload; die Desktop-App hat dokumentierte, abschaltbare Verbindungen für Updates, eine anonyme Tageszählung und Modell-Downloads.",
           "Hochskalierung rekonstruiert Details, sodass Gesichter, Text und feine Muster scharf wirken und doch von der echten Szene abweichen können."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat LocalSR nicht selbst getestet. Diese Einschätzung beruht auf Website, Repository und Release-Notes."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "LocalSR bekommen",
         "content": [
-          "**Laden Sie einen Installer für Ihr System und lassen Sie LocalSR nach der Einrichtung die Engine für Ihre Grafikkarte wählen.** Die Download-Seite bietet eine .dmg für Macs mit Apple Silicon (macOS 14 oder neuer, auch per Homebrew Cask), eine .exe für Windows 10 oder 11 und ein AppImage oder .deb für 64-Bit-Linux; laut Entwickler sind die Windows-Installer nicht code-signiert, sodass SmartScreen vor dem ersten Start warnt. Unter Windows und Linux startet die App auf dem Prozessor und bietet eine schnellere NVIDIA-, AMD- oder Intel-Engine als zweiten Download an."
+          "**Laden Sie einen Installer für Ihr System und lassen Sie sich nach dem Setup die passende Grafik-Engine anbieten.** Die [Download-Seite](https://localsr.com/download/) bietet eine .dmg für Apple-Silicon-Macs (auch über Homebrew), eine Labs-.dmg für Intel-Macs, eine .exe für Windows 10 oder 11 und ein AppImage oder .deb für 64-Bit-Linux; die Windows-Installer sind nicht codesigniert, SmartScreen warnt daher vor dem ersten Start."
         ],
         "columns": [
           "Angebot",
@@ -482,15 +559,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "LocalSR": "11. Dezember 2026"
+            "LocalSR": "1. Januar 2027"
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "LocalSR": "Letzte Desktop-Version 13. Dezember 2026"
+            "LocalSR": "Letzte Desktop-Version 1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -518,12 +595,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Außerdem nennt es einen Edit-Modus, der ein Foto per Textanweisung verändert, eine Warteschlange für Aufträge sowie ein Lightroom-Classic- und Photoshop-Plugin. Die Handy-Apps skalieren Fotos mit eingebauten Modellen um das Vierfache auf dem Handy selbst."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "LocalSR einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der Anleitung des Projekts.**"
+        ],
+        "numberedItems": [
+          "Laden Sie die Datei für Ihr System von der [Download-Seite](https://localsr.com/download/).",
+          "Mac: DMG öffnen und LocalSR in Programme ziehen. Windows: Installer starten und bei SmartScreen-Warnung „Weitere Informationen“, dann „Trotzdem ausführen“ wählen. Linux: AppImage ausführbar machen oder das .deb installieren.",
+          "Schalten Sie im kurzen Ersteinrichtungs-Dialog Update-Prüfung, anonyme Zählung und Absturzberichte ein oder aus.",
+          "Nehmen Sie unter Windows oder Linux die angebotene Grafik-Engine an.",
+          "Ziehen Sie ein Foto auf die Vorschau, lassen Sie „Upscale & restore“ und „Quick“ und starten Sie; das Modell lädt beim ersten Mal.",
+          "Vergleichen Sie mit dem Schieberegler und öffnen Sie die gespeicherte Datei, standardmäßig auf dem Schreibtisch."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "Modelle und Engines",
         "content": [
-          "**LocalSR führt 41 spezialisierte neuronale Netze aus, keines davon ein Chatbot; laut Modellseite nimmt nur Edit eine Eingabeaufforderung an.** Die Desktop-App bringt kein Modell mit: Jedes wird geladen, wenn Sie es auswählen, aus der Quelle, die die App nennt, ist per SHA-256 festgelegt und läuft danach offline. Auf einem Mac nutzt sie die Neural Engine und die Apple-GPU, unter Windows und Linux kommen CPU-, CUDA-, DirectML- oder ROCm-Engines hinzu, die die App nach der Einrichtung anbietet.",
-          "PromptQuorum hat LocalSR nicht installiert und kein Modell damit ausgeführt. Es ist keine Sprachmodell-App: Es ist hier als lokale KI-Software für Bilder und Videos aufgeführt."
+          "**LocalSR bietet laut Website 55 spezialisierte neuronale Netze, jedes für eine Aufgabe.** Die Desktop-App enthält kein Modell: Jedes wird bei Auswahl geladen, mit vorheriger Anzeige von Größe, Lizenz und Quelle, und läuft dann offline. Auf dem Mac nutzt sie Neural Engine und Apple-GPU; unter Windows und Linux bietet die App nach dem Setup weitere Engines an.",
+          "Es ist keine Sprachmodell-App: Sie steht hier als lokale KI-Software für Bild und Video."
         ],
         "columns": [
           "Punkt",
@@ -532,15 +624,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Punkt": "Desktop-Plattformen",
-            "Laut Projekt": "macOS 14+ (Apple Silicon), Windows 10 oder 11 (x86-64), Linux (x86-64, glibc 2.35+)"
+            "Laut Projekt": "macOS 14+ (Apple Silicon; Intel als Labs-Build), Windows 10 oder 11 (x86-64), Linux (x86-64, glibc 2.35+)"
           },
           {
             "Punkt": "Engines",
-            "Laut Projekt": "Mac: Neural Engine, MPS und CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm"
+            "Laut Projekt": "Mac: Neural Engine, MPS und CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm; Intel: DirectML oder OpenVINO"
           },
           {
             "Punkt": "NVIDIA CUDA",
-            "Laut Projekt": "RTX 20 oder neuer und Treiber 580 oder neuer"
+            "Laut Projekt": "GTX 16 oder RTX 20 und neuer, Treiber 580+"
           },
           {
             "Punkt": "Installationsgröße",
@@ -552,14 +644,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Altes Familienfoto:** Staub und Kratzer übermalen, dann mit der Stufe „Best“ vergrößern.",
+          "**Kleines Webbild:** Workflow „Web image (JPEG)“ wählen, um Kompressionsschäden zu entfernen und zu vergrößern.",
+          "**Videoclip:** Gewünschte Korrekturen anhaken; Bild für Bild verarbeitet, Timing und Ton bleiben erhalten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Jedem Detail vertrauen.** Gesichter, Text und feine Muster können scharf und dennoch falsch sein, vor allem bei 4× ([bekannte Grenzen](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)); Originale behalten.",
+          "**Zu große Ausgangsdatei.** Ein Foto oder Einzelbild darf höchstens rund 179 Megapixel haben, ein 4×-Ergebnis hat 16-mal so viele Pixel.",
+          "**Handyvideos scheitern unter Linux.** H.264, HEVC und AAC brauchen ein selbst installiertes FFmpeg.",
+          "**Ersten ROCm-Lauf abbrechen.** Manche Modelle kompilieren beim ersten Mal mehrere Minuten lang GPU-Kernel."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Ihre Fotos und Videos werden laut Entwickler nicht hochgeladen, und die eigenen Verbindungen der Desktop-App stehen in einer Tabelle auf der Datenschutzseite.** Es sind eine Update-Prüfung beim Start (abschaltbar), eine anonyme Tageszählung von App-Version, Plattform und Release-Kanal (abschaltbar), Downloads von Updates, Engines und Modellen, die Sie auswählen, und Absturzberichte, die nur auf Ihrem Computer gespeichert werden, sofern Sie nicht selbst ein GitHub-Issue öffnen."
+          "**Ihre Fotos und Videos werden laut Entwickler nicht hochgeladen, und die eigenen Verbindungen der Desktop-App stehen in einer Tabelle auf der Datenschutzseite.** Es sind eine Update-Prüfung beim Start (abschaltbar), eine anonyme Tageszählung von App-Version, Plattform und Release-Kanal (abschaltbar), Downloads von Updates, Engines und Modellen, die Sie auswählen, und Absturzberichte, die nur auf Ihrem Computer gespeichert werden, sofern Sie nicht selbst ein GitHub-Issue öffnen. Ab 0.8.0 gibt es zusätzlich eine optionale öffentliche Benchmark-Bestenliste, die erst nach Ihrem Klick zum Laden oder Teilen kontaktiert wird."
         ],
         "items": [
-          "Die Datenschutzseite sagt, die Handy-App stelle keine Netzwerkanfragen, und laut Entwickler besitzt die Android-App keine Internetberechtigung; PromptQuorum hat die Apps und ihren Datenverkehr nicht geprüft.",
+          "Die Datenschutzseite sagt, die Handy-App stelle keine Netzwerkanfragen, und laut Entwickler besitzt die Android-App keine Internetberechtigung.",
           "Modelle und Detektoren werden von den Quellen geladen, die die App nennt: ihre Autoren, GitHub, Hugging Face, Amazon S3 oder, beim Gesichtsdetektor, Google; jeder dieser Server protokolliert eine gewöhnliche Download-Anfrage.",
           "Der Update-Feed des Entwicklers liegt auf GitHub Pages, und die anonyme Zählung geht an einen Mac mini, den der Entwickler betreibt; laut Seite werden nur Tagessummen und weder IP-Adresse noch Hash der Zählung gespeichert.",
           "Die Windows-Installer sind nicht code-signiert, daher warnt Windows vor einem unbekannten Herausgeber; der Entwickler empfiehlt, vor dem ersten Start die Prüfsumme zu vergleichen.",
@@ -620,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "LocalSR eignet sich für Menschen mit kleinen, verrauschten oder alten Fotos und Videos, die KI-Hochskalierung auf dem eigenen Computer statt in einem Cloud-Dienst wollen und eine Beta-App einer einzelnen Person akzeptieren.",
-          "Die Vorbehalte: Die Desktop-App ist als Beta gekennzeichnet, die Windows-Installer sind nicht code-signiert, Hochskalierung kann bei Gesichtern, Text und feinen Mustern Details erfinden, Videos können flackern, große Aufträge können Stunden dauern, einige Modelle haben eigene Lizenzen, und es wurde nicht praktisch getestet."
+          "Beachten: Die Desktop-App ist als Beta gekennzeichnet, die Windows-Installer sind nicht codesigniert, Upscaling kann Details erfinden, Video kann flackern und Stunden dauern, und manche Modelle haben eigene Lizenzen."
         ]
       },
       "sources": {
@@ -632,20 +743,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Bedingungen und Lizenz](https://localsr.com/terms/) — AGPL-3.0-Lizenz, Modelllizenzen und Nutzungsbedingungen.",
           "[Datenschutzseite](https://localsr.com/privacy/) — dokumentierte Netzwerkverbindungen und Verantwortlicher.",
           "[GitHub-Repository und README](https://github.com/HerRei/local-upscale) — Quellcode, Lizenzangabe und Grenzen.",
-          "[GitHub-Releases](https://github.com/HerRei/local-upscale/releases) — Version v0.7.4-beta und ihr Veröffentlichungsdatum."
+          "[GitHub-Releases](https://github.com/HerRei/local-upscale/releases) — Version v0.8.4-beta und Datum."
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[chaiNNer-Test](/de/power-local-llm/chainner-review) — ein knotenbasiertes Bildwerkzeug mit KI-Hochskalierung.",
+          "[chaiNNer Review](/de/power-local-llm/chainner-review) — ein knotenbasiertes Bildwerkzeug mit KI-Hochskalierung.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -653,11 +764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/localsr-review-hero-es.webp",
-    "title": "Reseña de LocalSR: escalador de imágenes y vídeo con IA gratuito y de código abierto que funciona sin conexión en tu ordenador",
-    "seoTitle": "Reseña de LocalSR: escalador de imagen y vídeo con IA sin conexión",
-    "intro": "LocalSR es una app de escritorio gratuita que amplía fotos y vídeo 2x, 3x o 4x y limpia ruido, desenfoque y daños de compresión con modelos de redes neuronales que se ejecutan en tu propio ordenador. Según su web no sube nada, no necesita cuenta y no muestra anuncios; la app de escritorio es de código abierto bajo AGPL-3.0 y sigue marcada como beta. También hay una pequeña app para iPhone y Android. Esta reseña cubre la licencia, los modelos, el hardware, las conexiones de red que documenta el autor y los límites.",
-    "metaDescription": "LocalSR es un escalador con IA gratuito AGPL-3.0 para fotos y vídeo en Mac, Windows y Linux, y apps para iPhone y Android. Los modelos funcionan sin conexión; descargas, privacidad y límites revisados.",
-    "twitterDescription": "Reseña de LocalSR: escalador de imagen y vídeo con IA gratuito y de código abierto para Mac, Windows y Linux, sin conexión, con apps móviles. Fuentes revisadas, sin prueba práctica.",
+    "title": "LocalSR Review: escalador de imágenes y vídeo con IA gratuito y de código abierto que funciona sin conexión en tu ordenador",
+    "seoTitle": "LocalSR Review: escalador de foto y vídeo sin conexión",
+    "intro": "LocalSR es una app de escritorio gratuita que amplía fotos y vídeo 2x, 3x o 4x y limpia ruido, desenfoque y daños de compresión con modelos de redes neuronales que se ejecutan en tu propio ordenador. Según su web no sube tus fotos ni vídeos, no necesita cuenta y no muestra anuncios; la app de escritorio es de código abierto bajo AGPL-3.0 y sigue marcada como beta. También hay una pequeña app para iPhone y Android. Esta reseña cubre la licencia, los modelos, el hardware, las conexiones de red que documenta el autor y los límites.",
+    "metaDescription": "LocalSR Review: escalador AGPL-3.0 gratis de fotos y vídeo, con modelos que se ejecutan en tu ordenador. Instalación, hardware, privacidad y alternativas.",
+    "twitterDescription": "LocalSR Review: escalador de imagen y vídeo con IA, gratis y de código abierto para Mac, Windows y Linux, sin conexión en tu equipo y con apps móviles.",
     "audience": "Fotógrafos y cualquiera con fotos y vídeo pequeños o dañados que quiera escalado con IA en su propio ordenador y necesite primero los datos de licencia, hardware, descargas y privacidad.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -672,15 +783,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR es una app de escritorio gratuita y de código abierto (AGPL-3.0) para macOS, Linux y Windows que escala y restaura fotos y vídeo con modelos de IA que se ejecutan en tu propio ordenador, además de una pequeña app para iPhone y Android.** Según su web tus fotos y vídeos nunca se suben y no hace falta cuenta; la app de escritorio descarga un modelo solo cuando lo eliges y después funciona sin conexión. Está marcada como beta (v0.7.4-beta), la hace una sola persona, Hermes Reisner, y algunos modelos tienen sus propias licencias. Esta reseña se basa en la web, el repositorio y las notas de versión, no en una prueba práctica.",
+    "leadAnswerBlock": "**LocalSR amplía y restaura tus fotos y vídeos gratis en tu propio ordenador: sin cuenta, sin subidas, y los modelos ya descargados siguen funcionando sin conexión.** Es una aplicación de escritorio de código abierto (AGPL-3.0) para macOS, Windows y Linux, creada por Hermes Reisner, con una pequeña app para iPhone y Android. La versión actual, v0.8.4-beta, figura como beta y algunos modelos tienen licencias propias.",
     "quickAnswerTop": {
       "es": {
         "question": "¿LocalSR sube mis fotos?",
         "answer": "No, según su página de privacidad: LocalSR nunca sube tus fotos ni vídeos, y la app móvil no hace solicitudes de red. La app de escritorio hace las conexiones que la página enumera en una tabla, sobre todo una comprobación de actualizaciones, un recuento anónimo de uso opcional y descargas de la app, de motores y de modelos que eliges.",
         "bullets": [
           "Gratis y de código abierto bajo AGPL-3.0 desde la versión 0.7.0; las versiones hasta la 0.6.4 y la app móvil están bajo MIT.",
-          "Escritorio: macOS 14+ en Apple silicon, Windows 10 u 11 y Linux en Intel o AMD de 64 bits; móvil: iPhone (iOS 27 o posterior) y Android 10 o posterior.",
-          "Última versión de escritorio leída: v0.7.4-beta, publicada el 11 de diciembre de 2026."
+          "Escritorio: macOS 14+ (Apple silicon; los Mac Intel reciben una versión Labs solo de procesador), Windows 10 u 11 y Linux x86 de 64 bits; móvil: iPhone (iOS 27 o posterior) y Android 10 o posterior.",
+          "Última versión de escritorio: v0.8.4-beta, publicada el 1 de enero de 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -703,8 +814,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "Cómo instalar LocalSR",
+        "anchor": "setup"
+      },
+      {
         "label": "Ediciones e IA",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -751,13 +874,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Escala fotos y vídeo 2x, 3x o 4x, limpia ruido, desenfoque y artefactos JPEG, añade color y restaura fotos antiguas, con modelos que funcionan en tu propio hardware.",
           "Sin cuenta ni subida según el autor; la app de escritorio tiene conexiones documentadas y desactivables para actualizaciones, un recuento anónimo diario y descargas de modelos.",
           "El escalado reconstruye detalle, así que rostros, texto y patrones finos pueden verse nítidos y aun así diferir de la escena real."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado LocalSR de forma práctica. Esta reseña se basa en la web, el repositorio y las notas de versión."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Conseguir LocalSR",
         "content": [
-          "**Descarga un instalador para tu sistema y deja que LocalSR elija el motor para tu tarjeta gráfica tras la configuración.** La página de descarga ofrece un .dmg para Mac con Apple silicon (macOS 14 o posterior, también con un cask de Homebrew), un .exe para Windows 10 u 11 y un AppImage o .deb para Linux de 64 bits; el autor dice que los instaladores de Windows no están firmados, por lo que SmartScreen avisa antes del primer inicio. En Windows y Linux la app arranca en el procesador y ofrece un motor NVIDIA, AMD o Intel más rápido como segunda descarga."
+          "**Descarga un instalador para tu sistema y LocalSR te ofrecerá después el motor adecuado para tu gráfica.** La [página de descargas](https://localsr.com/download/) ofrece un .dmg para Mac con Apple silicon (también por Homebrew), un .dmg Labs para Mac Intel, un .exe para Windows 10 u 11 y un AppImage o .deb para Linux de 64 bits; los instaladores de Windows no están firmados, así que SmartScreen avisa antes del primer inicio."
         ],
         "columns": [
           "Elemento",
@@ -801,15 +930,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Atributo": "Publicada",
-            "LocalSR": "11 de diciembre de 2026"
+            "LocalSR": "1 de enero de 2027"
           },
           {
             "Atributo": "Última actualización",
-            "LocalSR": "Última versión de escritorio 13 de diciembre de 2026"
+            "LocalSR": "Última versión de escritorio 1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -837,12 +966,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "También lista un modo Edit que cambia una foto a partir de una instrucción de texto, una cola de trabajos y un complemento para Lightroom Classic y Photoshop. Las apps móviles escalan fotos 4x en el propio teléfono con modelos integrados."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar LocalSR",
+        "content": [
+          "**El orden sigue la guía del proyecto.**"
+        ],
+        "numberedItems": [
+          "Descarga el archivo de tu sistema en la [página de descargas](https://localsr.com/download/).",
+          "Mac: abre el DMG y arrastra LocalSR a Aplicaciones. Windows: ejecuta el instalador y, si SmartScreen avisa, elige «Más información» y «Ejecutar de todas formas». Linux: haz ejecutable el AppImage o instala el .deb.",
+          "En la breve configuración inicial, activa o no la búsqueda de actualizaciones, el recuento anónimo y los informes de fallos.",
+          "En Windows o Linux, acepta el motor gráfico que se ofrece para tu tarjeta.",
+          "Arrastra una foto a la vista previa, deja «Upscale & restore» y «Quick» e inicia; el modelo se descarga la primera vez.",
+          "Compara con el control deslizante y abre el archivo guardado, en el Escritorio si no elegiste otra carpeta."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "Modelos y motores",
         "content": [
-          "**LocalSR ejecuta 41 redes neuronales especializadas, ninguna un chatbot; según la página de modelos, solo Edit admite una instrucción.** La app de escritorio no incluye ningún modelo: cada uno se descarga cuando lo eliges, desde la fuente que indica la app, queda fijado con SHA-256 y luego funciona sin conexión. En un Mac usa el Neural Engine y la GPU de Apple, y en Windows y Linux se añaden motores CPU, CUDA, DirectML o ROCm que la app ofrece tras la configuración.",
-          "PromptQuorum no instaló LocalSR ni ejecutó ningún modelo con él. No es una app de modelos de lenguaje: figura aquí como software de IA local para imágenes y vídeo."
+          "**Según su web, LocalSR ofrece 55 redes neuronales especializadas, cada una para una tarea.** La aplicación de escritorio no incluye ningún modelo: cada uno se descarga cuando lo eliges, mostrando antes tamaño, licencia y origen, y luego funciona sin conexión. En Mac usa el Neural Engine y la GPU de Apple; en Windows y Linux ofrece otros motores tras la instalación.",
+          "No es una aplicación de modelos de lenguaje: figura aquí como software de IA local para imagen y vídeo."
         ],
         "columns": [
           "Elemento",
@@ -851,15 +995,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Elemento": "Plataformas de escritorio",
-            "Qué dice el proyecto": "macOS 14+ (Apple silicon), Windows 10 u 11 (x86-64), Linux (x86-64, glibc 2.35+)"
+            "Qué dice el proyecto": "macOS 14+ (Apple silicon; Intel como versión Labs), Windows 10 u 11 (x86-64), Linux (x86-64, glibc 2.35+)"
           },
           {
             "Elemento": "Motores",
-            "Qué dice el proyecto": "Mac: Neural Engine, MPS y CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm"
+            "Qué dice el proyecto": "Mac: Neural Engine, MPS y CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm; Intel: DirectML u OpenVINO"
           },
           {
             "Elemento": "NVIDIA CUDA",
-            "Qué dice el proyecto": "RTX serie 20 o posterior y controlador 580 o posterior"
+            "Qué dice el proyecto": "GTX 16 o RTX 20 o posterior, controlador 580+"
           },
           {
             "Elemento": "Tamaño instalado",
@@ -871,14 +1015,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Foto familiar antigua:** pinta sobre el polvo y los arañazos y amplía con «Best».",
+          "**Imagen web pequeña:** elige el flujo «Web image (JPEG)» para limpiar la compresión y ampliar.",
+          "**Clip de vídeo:** marca las correcciones; procesa fotograma a fotograma conservando ritmo y audio."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Fiarse de cada detalle.** Caras, texto y patrones finos pueden verse nítidos y ser erróneos, sobre todo a 4× ([límites conocidos](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)); conserva los originales.",
+          "**Archivo de origen demasiado grande.** Una foto o fotograma admite como máximo unos 179 megapíxeles, y un resultado 4× tiene 16 veces más píxeles.",
+          "**Vídeos del móvil que fallan en Linux.** H.264, HEVC y AAC necesitan un FFmpeg instalado por ti.",
+          "**Cancelar la primera ejecución con ROCm.** Algunos modelos compilan kernels de GPU durante varios minutos la primera vez."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Tus fotos y vídeos no se suben según el autor, y las conexiones propias de la app de escritorio figuran en una tabla de su página de privacidad.** Son una comprobación de actualizaciones al arrancar (se puede desactivar), un recuento diario anónimo de versión de la app, plataforma y canal de versión (se puede desactivar), descargas de actualizaciones, motores y modelos que eliges, e informes de fallos que solo se guardan en tu ordenador salvo que abras tú mismo una incidencia en GitHub."
+          "**Tus fotos y vídeos no se suben según el autor, y las conexiones propias de la app de escritorio figuran en una tabla de su página de privacidad.** Son una comprobación de actualizaciones al arrancar (se puede desactivar), un recuento diario anónimo de versión de la app, plataforma y canal de versión (se puede desactivar), descargas de actualizaciones, motores y modelos que eliges, e informes de fallos que solo se guardan en tu ordenador salvo que abras tú mismo una incidencia en GitHub. Desde la 0.8.0 hay además una clasificación pública de benchmarks opcional, que solo se contacta cuando pulsas para cargarla o compartir un resultado."
         ],
         "items": [
-          "La página de privacidad dice que la app móvil no hace solicitudes de red, y el autor dice que la app de Android no tiene el permiso de internet; PromptQuorum no comprobó las apps ni su tráfico.",
+          "La página de privacidad dice que la app móvil no hace solicitudes de red, y el autor dice que la app de Android no tiene el permiso de internet.",
           "Los modelos y detectores se descargan de las fuentes que indica la app: sus autores, GitHub, Hugging Face, Amazon S3 o, para el detector de rostros, Google; cada uno de esos servidores registra una solicitud de descarga normal.",
           "El canal de actualizaciones del autor está en GitHub Pages, y el recuento anónimo va a un Mac mini que gestiona el autor; la página dice que solo guarda totales diarios y ni la dirección IP ni un hash del recuento.",
           "Los instaladores de Windows no están firmados, así que Windows avisa de un editor desconocido; el autor sugiere comparar la suma de comprobación antes del primer inicio.",
@@ -939,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "LocalSR encaja con quienes tienen fotos y vídeo pequeños, ruidosos o antiguos, quieren escalado con IA en su propio ordenador en lugar de un servicio en la nube y aceptan una app beta de una sola persona.",
-          "Las reservas: la app de escritorio está marcada como beta, los instaladores de Windows no están firmados, el escalado puede inventar detalle en rostros, texto y patrones finos, el vídeo puede parpadear, los trabajos grandes pueden tardar horas, algunos modelos tienen sus propias licencias y no se probó en la práctica."
+          "Ten en cuenta: la app figura como beta, los instaladores de Windows no están firmados, el escalado puede inventar detalle, el vídeo puede parpadear y tardar horas, y algunos modelos tienen licencias propias."
         ]
       },
       "sources": {
@@ -951,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Términos y licencia](https://localsr.com/terms/) — licencia AGPL-3.0, licencias de modelos y términos de uso.",
           "[Página de privacidad](https://localsr.com/privacy/) — conexiones de red documentadas y responsable.",
           "[Repositorio de GitHub y README](https://github.com/HerRei/local-upscale) — código fuente, declaración de licencia y límites.",
-          "[Versiones de GitHub](https://github.com/HerRei/local-upscale/releases) — versión v0.7.4-beta y su fecha de publicación."
+          "[Versiones en GitHub](https://github.com/HerRei/local-upscale/releases) — versión v0.8.4-beta y fecha."
         ]
       },
       "relatedReading": {
@@ -964,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -972,11 +1135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/localsr-review-hero-fr.webp",
-    "title": "Test de LocalSR : upscaler d’images et de vidéos par IA gratuit et open source qui fonctionne hors ligne sur votre ordinateur",
-    "seoTitle": "Test de LocalSR : upscaler IA d’images et vidéos hors ligne",
-    "intro": "LocalSR est une appli de bureau gratuite qui agrandit photos et vidéos de 2x, 3x ou 4x et nettoie bruit, flou et dégâts de compression avec des modèles de réseaux de neurones exécutés sur votre propre ordinateur. Selon son site, elle n’envoie rien, n’exige aucun compte et n’affiche aucune publicité ; l’appli de bureau est open source sous AGPL-3.0 et reste signalée comme bêta. Il existe aussi une petite appli pour iPhone et Android. Ce test couvre la licence, les modèles, le matériel, les connexions réseau documentées par l’auteur et les limites.",
-    "metaDescription": "LocalSR est un upscaler IA gratuit AGPL-3.0 pour photos et vidéos sur Mac, Windows et Linux, avec des applis iPhone et Android. Modèles hors ligne ; téléchargements, confidentialité et limites vérifiés.",
-    "twitterDescription": "Test de LocalSR : upscaler IA d’images et vidéos gratuit et open source pour Mac, Windows et Linux, hors ligne, avec applis mobiles. Sources vérifiées, non testé en pratique.",
+    "title": "LocalSR Review : upscaler d’images et de vidéos par IA gratuit et open source qui fonctionne hors ligne sur votre ordinateur",
+    "seoTitle": "LocalSR Review : upscaler IA d’images et vidéos hors ligne",
+    "intro": "LocalSR est une appli de bureau gratuite qui agrandit photos et vidéos de 2x, 3x ou 4x et nettoie bruit, flou et dégâts de compression avec des modèles de réseaux de neurones exécutés sur votre propre ordinateur. Selon son site, elle n’envoie ni vos photos ni vos vidéos, n’exige aucun compte et n’affiche aucune publicité ; l’appli de bureau est open source sous AGPL-3.0 et reste signalée comme bêta. Il existe aussi une petite appli pour iPhone et Android. Cet avis couvre la licence, les modèles, le matériel, les connexions réseau documentées par l’auteur et les limites.",
+    "metaDescription": "LocalSR Review : upscaler AGPL-3.0 gratuit pour photos et vidéos, avec des modèles exécutés sur votre ordinateur. Installation, matériel, confidentialité.",
+    "twitterDescription": "LocalSR Review : upscaler IA open source et gratuit pour images et vidéos sur Mac, Windows et Linux, hors ligne sur votre machine, avec apps mobiles.",
     "audience": "Photographes et toute personne ayant de petites photos ou vidéos abîmées qui veut un upscaling par IA sur son propre ordinateur et a d’abord besoin des faits sur la licence, le matériel, les téléchargements et la confidentialité.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -991,15 +1154,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR est une appli de bureau gratuite et open source (AGPL-3.0) pour macOS, Linux et Windows qui agrandit et restaure photos et vidéos avec des modèles d’IA exécutés sur votre propre ordinateur, plus une petite appli pour iPhone et Android.** Selon son site, vos photos et vidéos ne sont jamais envoyées et aucun compte n’est nécessaire ; l’appli de bureau ne télécharge un modèle que lorsque vous le choisissez, puis fonctionne hors ligne. Elle est signalée comme bêta (v0.7.4-beta), est réalisée par une seule personne, Hermes Reisner, et certains modèles ont leurs propres licences. Ce test repose sur le site, le dépôt et les notes de version, pas sur un test pratique.",
+    "leadAnswerBlock": "**LocalSR agrandit et restaure vos photos et vidéos gratuitement sur votre propre ordinateur : sans compte, sans envoi, et les modèles téléchargés fonctionnent ensuite hors ligne.** C’est une application de bureau open source (AGPL-3.0) pour macOS, Windows et Linux, créée par Hermes Reisner, avec une petite application mobile pour iPhone et Android. La version actuelle, v0.8.4-beta, est marquée bêta et certains modèles ont leurs propres licences.",
     "quickAnswerTop": {
       "fr": {
         "question": "LocalSR envoie-t-il mes photos ?",
         "answer": "Non, selon sa page de confidentialité : LocalSR n’envoie jamais vos photos ni vos vidéos, et l’appli mobile ne fait aucune requête réseau. L’appli de bureau établit les connexions que la page liste dans un tableau, surtout une vérification des mises à jour, un comptage anonyme d’usage facultatif et des téléchargements de l’appli, de moteurs et de modèles que vous choisissez.",
         "bullets": [
           "Gratuit et open source sous AGPL-3.0 depuis la version 0.7.0 ; les versions jusqu’à 0.6.4 et l’appli mobile sont sous MIT.",
-          "Bureau : macOS 14+ sur Apple silicon, Windows 10 ou 11 et Linux sur Intel ou AMD 64 bits ; mobile : iPhone (iOS 27 ou plus) et Android 10 ou plus.",
-          "Dernière version de bureau lue : v0.7.4-beta, publiée le 11 décembre 2026."
+          "Bureau : macOS 14+ (Apple silicon ; les Mac Intel reçoivent une version Labs sur processeur seul), Windows 10 ou 11 et Linux x86 64 bits ; mobile : iPhone (iOS 27 ou plus) et Android 10 ou plus.",
+          "Dernière version de bureau : v0.8.4-beta, publiée le 1er janvier 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1022,8 +1185,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "Installer LocalSR",
+        "anchor": "setup"
+      },
+      {
         "label": "Éditions et IA",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1070,13 +1245,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Agrandit photos et vidéos de 2x, 3x ou 4x, nettoie bruit, flou et artefacts JPEG, ajoute de la couleur et restaure de vieilles photos, avec des modèles qui tournent sur votre propre matériel.",
           "Ni compte ni envoi selon l’auteur ; l’appli de bureau a des connexions documentées et désactivables pour les mises à jour, un comptage anonyme quotidien et les téléchargements de modèles.",
           "L’upscaling reconstruit du détail : visages, texte et motifs fins peuvent paraître nets et pourtant différer de la scène réelle."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé LocalSR en conditions réelles. Cet avis repose sur le site, le dépôt et les notes de version."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir LocalSR",
         "content": [
-          "**Téléchargez un installateur pour votre système et laissez LocalSR choisir le moteur de votre carte graphique après la configuration.** La page de téléchargement propose un .dmg pour les Mac Apple silicon (macOS 14 ou plus, aussi via un cask Homebrew), un .exe pour Windows 10 ou 11 et un AppImage ou .deb pour Linux 64 bits ; l’auteur indique que les installateurs Windows ne sont pas signés, si bien que SmartScreen avertit avant le premier lancement. Sous Windows et Linux, l’appli démarre sur le processeur et propose un moteur NVIDIA, AMD ou Intel plus rapide en second téléchargement."
+          "**Téléchargez un installateur pour votre système et LocalSR propose ensuite le moteur adapté à votre carte graphique.** La [page de téléchargement](https://localsr.com/download/) offre un .dmg pour Mac Apple silicon (aussi via Homebrew), un .dmg Labs pour Mac Intel, un .exe pour Windows 10 ou 11 et un AppImage ou .deb pour Linux 64 bits ; les installateurs Windows ne sont pas signés, SmartScreen avertit donc au premier lancement."
         ],
         "columns": [
           "Élément",
@@ -1120,15 +1301,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Critère": "Publiée le",
-            "LocalSR": "11 décembre 2026"
+            "LocalSR": "1er janvier 2027"
           },
           {
             "Critère": "Dernière mise à jour",
-            "LocalSR": "Dernière version de bureau 13 décembre 2026"
+            "LocalSR": "Dernière version de bureau 1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1156,12 +1337,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Il cite aussi un mode Edit qui modifie une photo à partir d’une consigne texte, une file de travaux et un module pour Lightroom Classic et Photoshop. Les applis mobiles agrandissent les photos 4x sur le téléphone avec des modèles intégrés."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer LocalSR",
+        "content": [
+          "**L’ordre suit le guide du projet.**"
+        ],
+        "numberedItems": [
+          "Téléchargez le fichier de votre système sur la [page de téléchargement](https://localsr.com/download/).",
+          "Mac : ouvrez le DMG et glissez LocalSR dans Applications. Windows : lancez l’installateur et, si SmartScreen avertit, choisissez « Informations complémentaires » puis « Exécuter quand même ». Linux : rendez l’AppImage exécutable ou installez le .deb.",
+          "Dans la courte configuration initiale, activez ou non la recherche de mises à jour, le comptage anonyme et les rapports de plantage.",
+          "Sous Windows ou Linux, acceptez le moteur graphique proposé pour votre carte.",
+          "Déposez une photo sur l’aperçu, gardez « Upscale & restore » et « Quick », puis lancez ; le modèle se télécharge au premier usage.",
+          "Comparez avec le curseur, puis ouvrez le fichier enregistré, sur le Bureau par défaut."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "Modèles et moteurs",
         "content": [
-          "**LocalSR exécute 41 réseaux de neurones spécialisés, dont aucun n’est un chatbot ; selon la page des modèles, seul Edit accepte une consigne.** L’appli de bureau n’embarque aucun modèle : chacun se télécharge quand vous le choisissez, depuis la source indiquée par l’appli, est figé par SHA-256 puis fonctionne hors ligne. Sur Mac, elle utilise le Neural Engine et le GPU Apple, et sous Windows et Linux s’ajoutent des moteurs CPU, CUDA, DirectML ou ROCm que l’appli propose après la configuration.",
-          "PromptQuorum n’a pas installé LocalSR ni exécuté de modèle avec lui. Ce n’est pas une appli de modèles de langage : elle figure ici comme logiciel d’IA locale pour images et vidéos."
+          "**Selon son site, LocalSR propose 55 réseaux de neurones spécialisés, chacun pour une tâche.** L’application de bureau n’embarque aucun modèle : chacun se télécharge quand vous le choisissez, avec taille, licence et source affichées d’abord, puis fonctionne hors ligne. Sur Mac, elle utilise le Neural Engine et le GPU Apple ; sous Windows et Linux, elle propose d’autres moteurs après l’installation.",
+          "Ce n’est pas une application de modèle de langage : elle figure ici comme logiciel d’IA locale pour l’image et la vidéo."
         ],
         "columns": [
           "Élément",
@@ -1170,15 +1366,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Élément": "Plateformes de bureau",
-            "Selon le projet": "macOS 14+ (Apple silicon), Windows 10 ou 11 (x86-64), Linux (x86-64, glibc 2.35+)"
+            "Selon le projet": "macOS 14+ (Apple silicon ; Intel en version Labs), Windows 10 ou 11 (x86-64), Linux (x86-64, glibc 2.35+)"
           },
           {
             "Élément": "Moteurs",
-            "Selon le projet": "Mac : Neural Engine, MPS et CPU ; Windows : CPU, DirectML, CUDA ; Linux : CPU, CUDA, ROCm"
+            "Selon le projet": "Mac : Neural Engine, MPS et CPU ; Windows : CPU, DirectML, CUDA ; Linux : CPU, CUDA, ROCm ; Intel : DirectML ou OpenVINO"
           },
           {
             "Élément": "NVIDIA CUDA",
-            "Selon le projet": "RTX série 20 ou plus récent et pilote 580 ou plus récent"
+            "Selon le projet": "GTX 16 ou RTX 20 ou plus, pilote 580+"
           },
           {
             "Élément": "Taille installée",
@@ -1190,14 +1386,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Vieille photo de famille :** peignez sur les poussières et rayures, puis agrandissez en qualité « Best ».",
+          "**Petite image web :** choisissez le workflow « Web image (JPEG) » pour nettoyer la compression et agrandir.",
+          "**Clip vidéo :** cochez les corrections voulues ; traitement image par image, synchronisation et son conservés."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Croire chaque détail.** Visages, texte et motifs fins peuvent être nets mais faux, surtout en 4× ([limites connues](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)) ; gardez les originaux.",
+          "**Fichier source trop grand.** Une photo ou une image vidéo ne dépasse pas environ 179 mégapixels, et un résultat 4× compte 16 fois plus de pixels.",
+          "**Vidéos de téléphone en échec sous Linux.** H.264, HEVC et AAC exigent un FFmpeg installé par vous.",
+          "**Annuler un premier lancement ROCm.** Certains modèles compilent des noyaux GPU pendant plusieurs minutes la première fois."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Vos photos et vidéos ne sont pas envoyées selon l’auteur, et les connexions propres à l’appli de bureau sont listées dans un tableau de sa page de confidentialité.** Ce sont une vérification des mises à jour au démarrage (désactivable), un comptage quotidien anonyme de la version, de la plateforme et du canal de version (désactivable), des téléchargements de mises à jour, de moteurs et de modèles que vous choisissez, et des rapports de plantage qui ne restent que sur votre ordinateur sauf si vous ouvrez vous-même un ticket GitHub."
+          "**Vos photos et vidéos ne sont pas envoyées selon l’auteur, et les connexions propres à l’appli de bureau sont listées dans un tableau de sa page de confidentialité.** Ce sont une vérification des mises à jour au démarrage (désactivable), un comptage quotidien anonyme de la version, de la plateforme et du canal de version (désactivable), des téléchargements de mises à jour, de moteurs et de modèles que vous choisissez, et des rapports de plantage qui ne restent que sur votre ordinateur sauf si vous ouvrez vous-même un ticket GitHub. Depuis la 0.8.0, un classement public de benchmarks, facultatif, n’est contacté qu’après votre clic pour le charger ou partager un résultat."
         ],
         "items": [
-          "La page de confidentialité indique que l’appli mobile ne fait aucune requête réseau, et l’auteur indique que l’appli Android n’a pas la permission internet ; PromptQuorum n’a pas vérifié les applis ni leur trafic.",
+          "La page de confidentialité indique que l’appli mobile ne fait aucune requête réseau, et l’auteur indique que l’appli Android n’a pas la permission internet.",
           "Les modèles et détecteurs se téléchargent depuis les sources que l’appli indique : leurs auteurs, GitHub, Hugging Face, Amazon S3 ou, pour le détecteur de visages, Google ; chacun de ces serveurs enregistre une requête de téléchargement ordinaire.",
           "Le flux de mises à jour de l’auteur est hébergé sur GitHub Pages, et le comptage anonyme va vers un Mac mini que l’auteur exploite ; la page dit qu’il ne garde que des totaux quotidiens, ni adresse IP ni hachage du comptage.",
           "Les installateurs Windows ne sont pas signés, donc Windows avertit d’un éditeur inconnu ; l’auteur suggère de comparer la somme de contrôle avant le premier lancement.",
@@ -1258,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "LocalSR convient à ceux qui ont de petites photos et vidéos, bruitées ou anciennes, veulent un upscaling par IA sur leur propre ordinateur plutôt qu’un service cloud et acceptent une appli bêta d’une seule personne.",
-          "Les réserves : l’appli de bureau est signalée comme bêta, les installateurs Windows ne sont pas signés, l’upscaling peut inventer du détail sur les visages, le texte et les motifs fins, la vidéo peut scintiller, les gros travaux peuvent prendre des heures, certains modèles ont leurs propres licences, et il n’a pas été testé en pratique."
+          "À garder en tête : l’application est marquée bêta, les installateurs Windows ne sont pas signés, l’agrandissement peut inventer des détails, la vidéo peut scintiller et durer des heures, et certains modèles ont leurs propres licences."
         ]
       },
       "sources": {
@@ -1270,20 +1485,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Conditions et licence](https://localsr.com/terms/) — licence AGPL-3.0, licences des modèles et conditions d’utilisation.",
           "[Page de confidentialité](https://localsr.com/privacy/) — connexions réseau documentées et responsable.",
           "[Dépôt GitHub et README](https://github.com/HerRei/local-upscale) — code source, mention de licence et limites.",
-          "[Versions GitHub](https://github.com/HerRei/local-upscale/releases) — version v0.7.4-beta et sa date de publication."
+          "[Versions GitHub](https://github.com/HerRei/local-upscale/releases) — version v0.8.4-beta et date."
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de chaiNNer](/fr/power-local-llm/chainner-review) — un outil d’image à nœuds avec upscaling par IA.",
+          "[chaiNNer Review](/fr/power-local-llm/chainner-review) — un outil d’image à nœuds avec upscaling par IA.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1292,10 +1507,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/localsr-review-hero-ja.webp",
     "title": "LocalSRレビュー：パソコン上でオフライン動作する無料のオープンソースAI画像・動画アップスケーラー",
-    "seoTitle": "LocalSRレビュー：無料のオフラインAI画像・動画アップスケーラー",
-    "intro": "LocalSRは、自分のパソコン上で動くニューラルネットワークのモデルで、写真や動画を2倍、3倍、4倍に拡大し、ノイズ、ぼけ、圧縮劣化を整える無料のデスクトップアプリです。公式サイトによると、アップロードはせず、アカウントも不要で、広告も表示しません。デスクトップ版はAGPL-3.0のオープンソースで、現在もベータ版と表記されています。iPhoneとAndroid向けの小さなアプリもあります。このレビューでは、ライセンス、モデル、ハードウェア、作者が文書化しているネットワーク接続、制約を扱います。",
-    "metaDescription": "LocalSRは、Mac、Windows、Linux向けの無料AGPL-3.0のAIアップスケーラーで、写真と動画に対応し、iPhoneとAndroidアプリもあります。モデルはオフライン動作。ダウンロード、プライバシー、制約を確認しました。",
-    "twitterDescription": "LocalSRレビュー：Mac、Windows、Linux向けの無料オープンソースAI画像・動画アップスケーラー。オフラインで動作しスマホアプリもあります。情報源を確認済みで、実機テストは行っていません。",
+    "seoTitle": "LocalSRレビュー：オフラインで使える無料AI拡大ソフト",
+    "intro": "LocalSRは、自分のパソコン上で動くニューラルネットワークのモデルで、写真や動画を2倍、3倍、4倍に拡大し、ノイズ、ぼけ、圧縮劣化を整える無料のデスクトップアプリです。公式サイトによると、写真や動画はアップロードせず、アカウントも不要で、広告も表示しません。デスクトップ版はAGPL-3.0のオープンソースで、現在もベータ版と表記されています。iPhoneとAndroid向けの小さなアプリもあります。このレビューでは、ライセンス、モデル、ハードウェア、作者が文書化しているネットワーク接続、制約を扱います。",
+    "metaDescription": "LocalSRレビュー：写真と動画を自分のPCで拡大・修復できる無料のAGPL-3.0アップスケーラー。導入手順、必要な環境、プライバシー、代替ソフトを解説。",
+    "twitterDescription": "LocalSRレビュー：Mac、Windows、Linuxで自分のPC上でオフライン動作する無料のオープンソースAI画像・動画アップスケーラー。スマホアプリもあります。",
     "audience": "小さな写真や傷んだ写真・動画を自分のパソコンでAIアップスケールしたい写真家などで、まずライセンス、ハードウェア、ダウンロード、プライバシーの事実を知りたい方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1310,15 +1525,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSRは、macOS、Linux、Windows向けの無料のオープンソース（AGPL-3.0）デスクトップアプリで、自分のパソコン上で動くAIモデルを使って写真と動画をアップスケールし、復元します。iPhoneとAndroid向けの小さなアプリもあります。** 公式サイトによると、写真や動画はアップロードされず、アカウントも不要です。デスクトップ版は、選んだときにだけモデルをダウンロードし、その後はオフラインで動作します。ベータ版（v0.7.4-beta）と表記され、作者はHermes Reisner氏1人で、一部のモデルには独自のライセンスがあります。このレビューはサイト、リポジトリ、リリースノートに基づき、実機テストは行っていません。",
+    "leadAnswerBlock": "**LocalSRは、写真や動画を自分のPCで無料で拡大・修復します。アカウント不要でアップロードもなく、ダウンロード済みのモデルはオフラインで使い続けられます。** Hermes Reisner氏によるmacOS、Windows、Linux向けのオープンソース（AGPL-3.0）デスクトップアプリで、iPhoneとAndroid向けの小さなアプリもあります。現行版v0.8.4-betaはベータ表記で、一部のモデルには独自ライセンスがあります。",
     "quickAnswerTop": {
       "ja": {
         "question": "LocalSRは写真をアップロードしますか？",
         "answer": "いいえ。プライバシーのページによると、LocalSRは写真や動画を一切アップロードせず、スマホアプリはネットワークリクエストを行いません。デスクトップ版は、ページが表にまとめている接続を行います。主なものは、更新の確認、任意の匿名の利用カウント、アプリ、エンジン、選んだモデルのダウンロードです。",
         "bullets": [
           "バージョン0.7.0以降はAGPL-3.0の無料オープンソースで、0.6.4までのバージョンとスマホアプリはMITです。",
-          "デスクトップ：Apple siliconのmacOS 14以降、Windows 10または11、64ビットIntelまたはAMDのLinux。スマホ：iPhone（iOS 27以降）とAndroid 10以降。",
-          "確認した最新のデスクトップ版：v0.7.4-beta（2026年12月11日公開）。"
+          "デスクトップ：macOS 14以降（Apple silicon。Intel MacはCPUのみのLabs版）、Windows 10または11、64ビットx86のLinux。スマホ：iPhone（iOS 27以降）とAndroid 10以降。",
+          "最新のデスクトップ版：v0.8.4-beta（2027年1月1日公開）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1341,8 +1556,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "LocalSRの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "エディションとAI",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1389,13 +1616,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "写真と動画を2倍、3倍、4倍に拡大し、ノイズ、ぼけ、JPEGのノイズを整え、色付けや古い写真の復元もでき、モデルは自分のハードウェアで動きます。",
           "作者によるとアカウントもアップロードもありません。デスクトップ版には、更新、1日1回の匿名カウント、モデルのダウンロードのための、文書化され切り替えできる接続があります。",
           "アップスケールはディテールを再構成するため、顔、文字、細かい模様はシャープに見えても実際の場面と異なることがあります。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはLocalSRを実機で検証していません。本レビューは公式サイト、リポジトリ、リリースノートに基づきます。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "LocalSRを入手する",
         "content": [
-          "**お使いのシステム用のインストーラーを1つダウンロードし、セットアップ後にLocalSRにグラフィックスカード用のエンジンを選ばせます。** ダウンロードページには、Apple silicon搭載Mac向けの.dmg（macOS 14以降、Homebrew caskも可）、Windows 10または11向けの.exe、64ビットLinux向けのAppImageまたは.debがあります。作者によるとWindowsのインストーラーはコード署名されていないため、初回起動前にSmartScreenが警告します。WindowsとLinuxではプロセッサーで起動し、より高速なNVIDIA、AMD、Intel用エンジンを2回目のダウンロードとして提案します。"
+          "**お使いのOS向けのインストーラーを1つ入れると、セットアップ後にグラフィックカードに合うエンジンが提示されます。** [ダウンロードページ](https://localsr.com/download/)にはApple silicon Mac用の.dmg（Homebrewも可）、Intel Mac用のLabs版.dmg、Windows 10/11用の.exe、64ビットLinux用のAppImageと.debがあります。Windows版は未署名のため、初回起動前にSmartScreenが警告します。"
         ],
         "columns": [
           "項目",
@@ -1439,15 +1672,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "項目": "公開日",
-            "LocalSR": "2026年12月11日"
+            "LocalSR": "2027年1月1日"
           },
           {
             "項目": "最終更新",
-            "LocalSR": "デスクトップ版の最新リリース 2026年12月13日"
+            "LocalSR": "デスクトップ版の最新リリース 2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1475,12 +1708,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ほかに、テキストの指示で写真を変更するEditモード、ジョブのキュー、Lightroom ClassicとPhotoshopのプラグインも挙げられています。スマホアプリは、内蔵モデルでスマホ上で写真を4倍にアップスケールします。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "LocalSRの導入手順",
+        "content": [
+          "**順序はプロジェクトのガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "[ダウンロードページ](https://localsr.com/download/)からお使いのOS向けファイルを入手します。",
+          "MacはDMGを開いてApplicationsへドラッグ。Windowsはインストーラーを実行し、SmartScreenが出たら「詳細情報」→「実行」。LinuxはAppImageに実行権限を付けるか.debを入れます。",
+          "初回の短い設定で、更新確認、匿名カウント、クラッシュレポートのオン・オフを選びます。",
+          "WindowsやLinuxでは、提示されるグラフィックエンジンを受け入れます。",
+          "写真をプレビューにドロップし、「Upscale & restore」と「Quick」のまま開始します。モデルは初回に取得されます。",
+          "スライダーで比較し、保存先（指定がなければデスクトップ）のファイルを開きます。"
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "モデルとエンジン",
         "content": [
-          "**LocalSRは41種類の特化したニューラルネットワークを動かし、いずれもチャットボットではありません。モデルのページによると、プロンプトを受け付けるのはEditだけです。** デスクトップ版にモデルは同梱されておらず、選んだときにアプリが示す入手元からダウンロードし、SHA-256で固定され、その後はオフラインで動作します。MacではNeural EngineとApple GPUを使い、WindowsとLinuxではセットアップ後にアプリが提案するCPU、CUDA、DirectML、ROCmのエンジンが加わります。",
-          "PromptQuorumはLocalSRをインストールせず、それでモデルを実行してもいません。言語モデルのアプリではなく、画像と動画向けのローカルAIソフトウェアとして掲載しています。"
+          "**公式サイトによると、LocalSRは目的ごとの専用ニューラルネットを55種類備えています。** デスクトップ版にモデルは同梱されません。選んだときに、サイズ、ライセンス、入手元を表示したうえでダウンロードされ、その後はオフラインで動きます。MacではNeural EngineとApple GPUを使い、WindowsとLinuxではセットアップ後に追加エンジンが提示されます。",
+          "言語モデルのアプリではありません。画像と動画向けのローカルAIソフトとして掲載しています。"
         ],
         "columns": [
           "項目",
@@ -1489,15 +1737,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "デスクトップ対応",
-            "プロジェクトの説明": "macOS 14以降（Apple silicon）、Windows 10または11（x86-64）、Linux（x86-64、glibc 2.35以降）"
+            "プロジェクトの説明": "macOS 14以降（Apple silicon、IntelはLabs版）、Windows 10/11（x86-64）、Linux（x86-64、glibc 2.35以降）"
           },
           {
             "項目": "エンジン",
-            "プロジェクトの説明": "Mac：Neural Engine、MPS、CPU。Windows：CPU、DirectML、CUDA。Linux：CPU、CUDA、ROCm"
+            "プロジェクトの説明": "Mac：Neural Engine、MPS、CPU。Windows：CPU、DirectML、CUDA。Linux：CPU、CUDA、ROCm。Intel：DirectMLかOpenVINO"
           },
           {
             "項目": "NVIDIA CUDA",
-            "プロジェクトの説明": "RTX 20シリーズ以降、ドライバー580以降"
+            "プロジェクトの説明": "GTX 16またはRTX 20以降、ドライバー580以降"
           },
           {
             "項目": "インストール容量",
@@ -1509,14 +1757,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**古い家族写真：**ほこりや傷を塗りつぶしてから「Best」で拡大します。",
+          "**小さなウェブ画像：**「Web image (JPEG)」ワークフローで圧縮の劣化を除いて拡大します。",
+          "**短い動画：**補正項目を選ぶと、元のタイミングと音声を保ったまま1コマずつ処理します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**細部をすべて信じる。** 顔、文字、細かい模様は鮮明でも誤りのことがあります（特に4倍。[既知の制限](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)）。元データは残してください。",
+          "**元画像が大きすぎる。** 写真や1フレームは約179メガピクセルまでで、4倍の出力は画素数が16倍になります。",
+          "**Linuxでスマホ動画が開けない。** H.264、HEVC、AACには自分で入れるFFmpegが必要です。",
+          "**ROCmの初回実行を中断する。** 一部のモデルは初回に数分かけてGPUカーネルをコンパイルします。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**作者によると写真や動画はアップロードされず、デスクトップ版自体の接続はプライバシーのページの表に載っています。** 起動時の更新確認（オフにできます）、アプリのバージョン、プラットフォーム、リリースチャンネルの1日1回の匿名カウント（オフにできます）、選んだ更新、エンジン、モデルのダウンロード、そして自分でGitHubのIssueを開かない限りパソコン内にだけ保存されるクラッシュレポートです。"
+          "**作者によると写真や動画はアップロードされず、デスクトップ版自体の接続はプライバシーのページの表に載っています。** 起動時の更新確認（オフにできます）、アプリのバージョン、プラットフォーム、リリースチャンネルの1日1回の匿名カウント（オフにできます）、選んだ更新、エンジン、モデルのダウンロード、そして自分でGitHubのIssueを開かない限りパソコン内にだけ保存されるクラッシュレポートです。 0.8.0からは任意の公開ベンチマーク順位表もあり、読み込みや結果共有を自分で選んだ場合にのみ接続します。"
         ],
         "items": [
-          "プライバシーのページはスマホアプリがネットワークリクエストを行わないとし、作者はAndroidアプリがインターネット権限を持たないとしています。PromptQuorumはアプリもその通信も確認していません。",
+          "プライバシーのページはスマホアプリがネットワークリクエストを行わないとし、作者はAndroidアプリがインターネット権限を持たないとしています。",
           "モデルと検出器は、アプリが示す入手元（作者、GitHub、Hugging Face、Amazon S3、顔検出器についてはGoogle）からダウンロードされ、それぞれのサーバーが通常のダウンロードリクエストを記録します。",
           "作者の更新フィードはGitHub Pagesにあり、匿名カウントは作者が運用するMac miniに送られます。ページによると、保持するのは日ごとの合計だけで、カウントのIPアドレスやハッシュは保持しません。",
           "Windowsのインストーラーはコード署名されていないため、Windowsが発行元不明と警告します。作者は初回起動前にチェックサムを照合するよう勧めています。",
@@ -1577,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "LocalSRは、小さい、ノイズの多い、古い写真や動画を、クラウドサービスではなく自分のパソコンでAIアップスケールしたく、1人の作者によるベータ版アプリを受け入れられる方に向いています。",
-          "留意点：デスクトップ版はベータ表記であること、Windowsのインストーラーはコード署名されていないこと、アップスケールは顔、文字、細かい模様でディテールを作り出すことがあること、動画はちらつくことがあること、大きな処理は数時間かかることがあること、一部のモデルには独自のライセンスがあること、そして実機テストを行っていないことです。"
+          "留意点：デスクトップ版はベータ表記で、Windowsインストーラーは未署名です。拡大で細部が作られることがあり、動画はちらつきや数時間の処理が起こり得ます。モデルごとにライセンスも異なります。"
         ]
       },
       "sources": {
@@ -1589,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[利用条件とライセンス](https://localsr.com/terms/) — AGPL-3.0ライセンス、モデルのライセンス、利用条件。",
           "[プライバシーのページ](https://localsr.com/privacy/) — 文書化されたネットワーク接続と責任者。",
           "[GitHubリポジトリとREADME](https://github.com/HerRei/local-upscale) — ソース、ライセンス表記、制約。",
-          "[GitHubのリリース](https://github.com/HerRei/local-upscale/releases) — バージョンv0.7.4-betaとその公開日。"
+          "[GitHubリリース](https://github.com/HerRei/local-upscale/releases) — バージョンv0.8.4-betaと公開日。"
         ]
       },
       "relatedReading": {
@@ -1602,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1612,9 +1879,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/localsr-review-hero-zh.webp",
     "title": "LocalSR 评测：在您电脑上离线运行的免费开源 AI 图像与视频放大工具",
     "seoTitle": "LocalSR 评测：免费离线 AI 图像与视频放大工具",
-    "intro": "LocalSR 是一款免费桌面应用，用运行在您自己电脑上的神经网络模型把照片和视频放大 2 倍、3 倍或 4 倍，并清理噪点、模糊和压缩损伤。据其官网，它不上传任何内容，无需账号，也不显示广告；桌面版基于 AGPL-3.0 开源，目前仍标注为测试版。另有适用于 iPhone 和 Android 的小型手机应用。本评测涵盖许可、模型、硬件、作者记录的网络连接和局限。",
-    "metaDescription": "LocalSR 是免费的 AGPL-3.0 AI 放大工具，适用于 Mac、Windows 和 Linux 上的照片和视频，另有 iPhone 和 Android 应用。模型离线运行；已核查下载、隐私和局限。",
-    "twitterDescription": "LocalSR 评测：适用于 Mac、Windows 和 Linux 的免费开源 AI 图像与视频放大工具，离线运行，并有手机应用。已核查来源，未实际上手测试。",
+    "intro": "LocalSR 是一款免费桌面应用，用运行在您自己电脑上的神经网络模型把照片和视频放大 2 倍、3 倍或 4 倍，并清理噪点、模糊和压缩损伤。据其官网，它不上传您的照片或视频，无需账号，也不显示广告；桌面版基于 AGPL-3.0 开源，目前仍标注为测试版。另有适用于 iPhone 和 Android 的小型手机应用。本评测涵盖许可、模型、硬件、作者记录的网络连接和局限。",
+    "metaDescription": "LocalSR 评测：免费 AGPL-3.0 照片与视频放大工具，模型在你自己的电脑上运行。安装步骤、硬件要求、隐私与替代软件一文看懂。",
+    "twitterDescription": "LocalSR 评测：适用于 Mac、Windows、Linux 的免费开源 AI 图像与视频放大工具，在本机离线运行，另有手机应用。",
     "audience": "有小尺寸或受损照片和视频、希望在自己电脑上用 AI 放大的摄影师等人群，需要先了解许可、硬件、下载和隐私事实。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1629,15 +1896,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR 是适用于 macOS、Linux 和 Windows 的免费开源（AGPL-3.0）桌面应用，用运行在您自己电脑上的 AI 模型放大并修复照片和视频，另有适用于 iPhone 和 Android 的小型应用。** 据其官网，您的照片和视频不会被上传，也无需账号；桌面版只在您选择时才下载模型，之后即可离线工作。它标注为测试版（v0.7.4-beta），由一个人 Hermes Reisner 开发，部分模型带有各自的许可。本评测基于官网、代码仓库和发布说明，而非实际上手测试。",
+    "leadAnswerBlock": "**LocalSR 免费在你自己的电脑上放大和修复照片与视频：无需账号、不上传，下载好的模型可离线继续使用。** 它是 Hermes Reisner 开发的开源（AGPL-3.0）桌面应用，支持 macOS、Windows 和 Linux，另有 iPhone 与 Android 小应用。当前版本 v0.8.4-beta 标注为测试版，部分模型有各自的许可证。",
     "quickAnswerTop": {
       "zh": {
         "question": "LocalSR 会上传我的照片吗？",
         "answer": "不会，据其隐私页面：LocalSR 从不上传您的照片或视频，手机应用不发出网络请求。桌面版会建立该页面以表格列出的连接，主要是检查更新、可选的匿名使用计数，以及您选择的应用、引擎和模型的下载。",
         "bullets": [
           "自 0.7.0 版起免费并基于 AGPL-3.0 开源；0.6.4 及更早版本和手机应用采用 MIT。",
-          "桌面：Apple 芯片上的 macOS 14+、Windows 10 或 11，以及 64 位 Intel 或 AMD 上的 Linux；手机：iPhone（iOS 27 或更高）和 Android 10 或更高。",
-          "已读取的最新桌面版本：v0.7.4-beta，发布于2026年12月11日。"
+          "桌面：macOS 14+（Apple 芯片；Intel Mac 为仅 CPU 的 Labs 版本）、Windows 10 或 11、64 位 x86 Linux；手机：iPhone（iOS 27 或更高）和 Android 10 或更高。",
+          "最新桌面版本：v0.8.4-beta，发布于2027年1月1日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1660,8 +1927,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "如何安装 LocalSR",
+        "anchor": "setup"
+      },
+      {
         "label": "版本与 AI",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1708,13 +1987,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "把照片和视频放大 2 倍、3 倍或 4 倍，清理噪点、模糊和 JPEG 伪影，上色并修复老照片，模型运行在您自己的硬件上。",
           "据作者称无需账号、不上传；桌面版有文档说明且可开关的连接，用于更新、每日匿名计数和模型下载。",
           "放大会重建细节，因此人脸、文字和细密图案可能看起来清晰，却与真实场景不同。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 LocalSR 做实机测试。本评测依据官网、代码仓库和发布说明。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取 LocalSR",
         "content": [
-          "**下载适合您系统的一个安装程序，设置完成后让 LocalSR 为您的显卡选择引擎。** 下载页提供适用于 Apple 芯片 Mac 的 .dmg（macOS 14 或更高，也可用 Homebrew cask）、适用于 Windows 10 或 11 的 .exe，以及适用于 64 位 Linux 的 AppImage 或 .deb；作者称 Windows 安装程序未经代码签名，因此首次启动前 SmartScreen 会发出警告。在 Windows 和 Linux 上应用先在处理器上启动，并把更快的 NVIDIA、AMD 或 Intel 引擎作为第二次下载提供。"
+          "**下载适合你系统的安装包，安装后 LocalSR 会推荐适合显卡的引擎。** [下载页](https://localsr.com/download/)提供 Apple 芯片 Mac 的 .dmg（也可用 Homebrew）、Intel Mac 的 Labs 版 .dmg、Windows 10/11 的 .exe，以及 64 位 Linux 的 AppImage 或 .deb；Windows 安装程序未做代码签名，首次启动前 SmartScreen 会提示。"
         ],
         "columns": [
           "项目",
@@ -1758,15 +2043,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "项目": "发布日期",
-            "LocalSR": "2026年12月11日"
+            "LocalSR": "2027年1月1日"
           },
           {
             "项目": "最近更新",
-            "LocalSR": "桌面版最新版本 2026年12月13日"
+            "LocalSR": "桌面版最新版本 2027年1月1日"
           },
           {
             "项目": "许可证",
@@ -1794,12 +2079,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "它还列出了按文字指令修改照片的 Edit 模式、任务队列，以及 Lightroom Classic 和 Photoshop 插件。手机应用用内置模型在手机上把照片放大 4 倍。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 LocalSR",
+        "content": [
+          "**步骤顺序依据项目指南。**"
+        ],
+        "numberedItems": [
+          "从[下载页](https://localsr.com/download/)下载适合系统的文件。",
+          "Mac：打开 DMG，把 LocalSR 拖到“应用程序”。Windows：运行安装程序，若 SmartScreen 提示，点“更多信息”再点“仍要运行”。Linux：给 AppImage 加执行权限，或安装 .deb。",
+          "在简短的首次设置中选择是否开启更新检查、匿名计数和崩溃报告。",
+          "在 Windows 或 Linux 上接受为你的显卡推荐的引擎。",
+          "把照片拖到预览区，保持“Upscale & restore”和“Quick”并开始；首次会下载模型。",
+          "用滑块对比，再打开保存的文件（未另选时在桌面）。"
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "模型与引擎",
         "content": [
-          "**LocalSR 运行 41 个专用神经网络，没有一个是聊天机器人；据模型页面，只有 Edit 接受提示词。** 桌面版不内置模型：每个模型在您选择时从应用指明的来源下载，以 SHA-256 固定，之后离线运行。在 Mac 上它使用 Neural Engine 和 Apple GPU，在 Windows 和 Linux 上则另有应用在设置后提供的 CPU、CUDA、DirectML 或 ROCm 引擎。",
-          "PromptQuorum 没有安装 LocalSR，也没有用它运行任何模型。它不是语言模型应用：在此作为面向图像和视频的本地 AI 软件列出。"
+          "**据官网介绍，LocalSR 提供 55 个各司一职的专用神经网络。** 桌面应用不内置模型：选用时才下载，并先显示大小、许可证和来源，之后可离线运行。Mac 上使用 Neural Engine 和 Apple GPU；Windows 和 Linux 在安装后由应用推荐其他引擎。",
+          "它不是语言模型应用：此处将其列为图像与视频的本地 AI 软件。"
         ],
         "columns": [
           "项目",
@@ -1808,15 +2108,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "桌面平台",
-            "项目的说法": "macOS 14+（Apple 芯片）、Windows 10 或 11（x86-64）、Linux（x86-64，glibc 2.35+）"
+            "项目的说法": "macOS 14+（Apple 芯片；Intel 为 Labs 版）、Windows 10/11（x86-64）、Linux（x86-64，glibc 2.35+）"
           },
           {
             "项目": "引擎",
-            "项目的说法": "Mac：Neural Engine、MPS 和 CPU；Windows：CPU、DirectML、CUDA；Linux：CPU、CUDA、ROCm"
+            "项目的说法": "Mac：Neural Engine、MPS、CPU；Windows：CPU、DirectML、CUDA；Linux：CPU、CUDA、ROCm；Intel：DirectML 或 OpenVINO"
           },
           {
             "项目": "NVIDIA CUDA",
-            "项目的说法": "RTX 20 系列或更新，驱动 580 或更新"
+            "项目的说法": "GTX 16 或 RTX 20 系列及更新，驱动 580+"
           },
           {
             "项目": "安装大小",
@@ -1828,14 +2128,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**老家庭照片：**涂抹灰尘和划痕后用“Best”放大。",
+          "**网页小图：**选“Web image (JPEG)”流程清理压缩痕迹并放大。",
+          "**视频片段：**勾选需要的修复项，逐帧处理并保留原时序和声音。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**相信所有细节。**人脸、文字和细纹可能看着清晰却是错的，4 倍时尤其如此（[已知限制](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)）；请保留原件。",
+          "**源文件过大。**单张照片或视频帧最多约 1.79 亿像素，4 倍结果的像素数是原来的 16 倍。",
+          "**Linux 上手机视频打不开。**H.264、HEVC 和 AAC 需要自行安装 FFmpeg。",
+          "**中断 ROCm 首次运行。**部分模型首次需花几分钟编译 GPU 内核。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据作者称您的照片和视频不会被上传，桌面版自身的连接列在其隐私页面的表格中。** 它们是启动时检查更新（可关闭）、应用版本、平台和发布渠道的每日匿名计数（可关闭）、您选择的更新、引擎和模型的下载，以及崩溃报告——除非您自己提交 GitHub issue，否则只保存在您的电脑上。"
+          "**据作者称您的照片和视频不会被上传，桌面版自身的连接列在其隐私页面的表格中。** 它们是启动时检查更新（可关闭）、应用版本、平台和发布渠道的每日匿名计数（可关闭）、您选择的更新、引擎和模型的下载，以及崩溃报告——除非您自己提交 GitHub issue，否则只保存在您的电脑上。 0.8.0 起还有可选的公开基准排行榜，只有当你点击加载或选择分享结果时才会连接。"
         ],
         "items": [
-          "隐私页面称手机应用不发出网络请求，作者称 Android 应用不持有互联网权限；PromptQuorum 没有检查这些应用或其流量。",
+          "隐私页面称手机应用不发出网络请求，作者称 Android 应用不持有互联网权限。",
           "模型和检测器从应用指明的来源下载：其作者、GitHub、Hugging Face、Amazon S3，人脸检测器则来自 Google；这些服务器各自记录普通的下载请求。",
           "作者的更新源托管在 GitHub Pages，匿名计数发往作者运营的一台 Mac mini；页面称只保留每日合计，不保留该计数的 IP 地址或哈希。",
           "Windows 安装程序未经代码签名，所以 Windows 会警告发布者未知；作者建议首次启动前先比对校验和。",
@@ -1896,7 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "LocalSR 适合有小尺寸、噪点多或老旧照片和视频，想在自己电脑上而非云服务里做 AI 放大，并能接受一个人开发的测试版应用的用户。",
-          "保留意见：桌面版标注为测试版，Windows 安装程序未经代码签名，放大可能在人脸、文字和细密图案上编造细节，视频可能闪烁，大任务可能耗时数小时，部分模型带有各自的许可，并且未经实际上手测试。"
+          "请注意：桌面版标注为测试版，Windows 安装程序未签名，放大可能虚构细节，视频可能闪烁且耗时数小时，部分模型有各自许可证。"
         ]
       },
       "sources": {
@@ -1908,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[条款与许可](https://localsr.com/terms/) — AGPL-3.0 许可、模型许可和使用条款。",
           "[隐私页面](https://localsr.com/privacy/) — 文档说明的网络连接和责任方。",
           "[GitHub 仓库与 README](https://github.com/HerRei/local-upscale) — 源代码、许可声明和局限。",
-          "[GitHub 发布页](https://github.com/HerRei/local-upscale/releases) — 版本 v0.7.4-beta 及其发布日期。"
+          "[GitHub 发布页](https://github.com/HerRei/local-upscale/releases)——版本 v0.8.4-beta 及发布日期。"
         ]
       },
       "relatedReading": {
@@ -1921,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1929,11 +2248,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/localsr-review-hero-pt.webp",
-    "title": "Análise do LocalSR: ampliador de imagens e vídeo com IA gratuito e de código aberto que roda offline no seu computador",
-    "seoTitle": "Análise do LocalSR: ampliador de imagem e vídeo com IA offline",
-    "intro": "O LocalSR é um app de desktop gratuito que amplia fotos e vídeo em 2x, 3x ou 4x e limpa ruído, desfoque e danos de compressão com modelos de redes neurais que rodam no seu próprio computador. Segundo o site, ele não envia nada, não exige conta e não mostra anúncios; o app de desktop é de código aberto sob AGPL-3.0 e ainda é marcado como beta. Há também um pequeno app para iPhone e Android. Esta análise cobre a licença, os modelos, o hardware, as conexões de rede que o autor documenta e os limites.",
-    "metaDescription": "O LocalSR é um ampliador com IA gratuito AGPL-3.0 para fotos e vídeo em Mac, Windows e Linux, com apps para iPhone e Android. Modelos offline; downloads, privacidade e limites verificados.",
-    "twitterDescription": "Análise do LocalSR: ampliador de imagem e vídeo com IA gratuito e de código aberto para Mac, Windows e Linux, offline, com apps de celular. Fontes verificadas, sem teste prático.",
+    "title": "LocalSR Review: ampliador de imagens e vídeo com IA gratuito e de código aberto que roda offline no seu computador",
+    "seoTitle": "LocalSR Review: ampliador de imagem e vídeo com IA offline",
+    "intro": "O LocalSR é um app de desktop gratuito que amplia fotos e vídeo em 2x, 3x ou 4x e limpa ruído, desfoque e danos de compressão com modelos de redes neurais que rodam no seu próprio computador. Segundo o site, ele não envia suas fotos nem vídeos, não exige conta e não mostra anúncios; o app de desktop é de código aberto sob AGPL-3.0 e ainda é marcado como beta. Há também um pequeno app para iPhone e Android. Esta análise cobre a licença, os modelos, o hardware, as conexões de rede que o autor documenta e os limites.",
+    "metaDescription": "LocalSR Review: ampliador AGPL-3.0 grátis de fotos e vídeo, com modelos que rodam no seu computador. Instalação, hardware, privacidade e alternativas.",
+    "twitterDescription": "LocalSR Review: ampliador de imagem e vídeo com IA, grátis e de código aberto para Mac, Windows e Linux, offline no seu computador, com apps de celular.",
     "audience": "Fotógrafos e qualquer pessoa com fotos e vídeos pequenos ou danificados que queira ampliação com IA no próprio computador e precise primeiro dos fatos de licença, hardware, downloads e privacidade.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1948,15 +2267,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O LocalSR é um app de desktop gratuito e de código aberto (AGPL-3.0) para macOS, Linux e Windows que amplia e restaura fotos e vídeo com modelos de IA que rodam no seu próprio computador, além de um pequeno app para iPhone e Android.** Segundo o site, suas fotos e vídeos nunca são enviados e não é preciso conta; o app de desktop só baixa um modelo quando você o escolhe e depois funciona offline. Ele é marcado como beta (v0.7.4-beta), é feito por uma só pessoa, Hermes Reisner, e alguns modelos têm licenças próprias. Esta análise se baseia no site, no repositório e nas notas de versão, não em um teste prático.",
+    "leadAnswerBlock": "**O LocalSR amplia e restaura suas fotos e vídeos de graça no seu próprio computador: sem conta, sem envio, e os modelos baixados continuam funcionando offline.** É um aplicativo de desktop de código aberto (AGPL-3.0) para macOS, Windows e Linux, feito por Hermes Reisner, com um pequeno app para iPhone e Android. A versão atual, v0.8.4-beta, é marcada como beta e alguns modelos têm licenças próprias.",
     "quickAnswerTop": {
       "pt": {
         "question": "O LocalSR envia minhas fotos?",
         "answer": "Não, segundo a página de privacidade: o LocalSR nunca envia suas fotos ou vídeos, e o app de celular não faz solicitações de rede. O app de desktop faz as conexões que a página lista em uma tabela, principalmente uma verificação de atualizações, uma contagem anônima de uso opcional e downloads do app, de motores e de modelos que você escolhe.",
         "bullets": [
           "Grátis e de código aberto sob AGPL-3.0 desde a versão 0.7.0; as versões até a 0.6.4 e o app de celular estão sob MIT.",
-          "Desktop: macOS 14+ em Apple silicon, Windows 10 ou 11 e Linux em Intel ou AMD de 64 bits; celular: iPhone (iOS 27 ou posterior) e Android 10 ou posterior.",
-          "Última versão de desktop lida: v0.7.4-beta, publicada em 11 de dezembro de 2026."
+          "Desktop: macOS 14+ (Apple silicon; Macs Intel recebem uma versão Labs só em processador), Windows 10 ou 11 e Linux x86 de 64 bits; celular: iPhone (iOS 27 ou posterior) e Android 10 ou posterior.",
+          "Versão de desktop mais recente: v0.8.4-beta, publicada em 1 de janeiro de 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1979,8 +2298,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "Como instalar o LocalSR",
+        "anchor": "setup"
+      },
+      {
         "label": "Edições e IA",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2027,13 +2358,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Amplia fotos e vídeo em 2x, 3x ou 4x, limpa ruído, desfoque e artefatos JPEG, adiciona cor e restaura fotos antigas, com modelos que rodam no seu próprio hardware.",
           "Sem conta nem upload segundo o autor; o app de desktop tem conexões documentadas e desativáveis para atualizações, uma contagem anônima diária e downloads de modelos.",
           "A ampliação reconstrói detalhes, então rostos, texto e padrões finos podem parecer nítidos e ainda assim diferir da cena real."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o LocalSR na prática. Esta análise se baseia no site, no repositório e nas notas de versão."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Baixar o LocalSR",
         "content": [
-          "**Baixe um instalador para o seu sistema e deixe o LocalSR escolher o motor da sua placa de vídeo depois da configuração.** A página de download oferece um .dmg para Macs com Apple silicon (macOS 14 ou posterior, também por um cask do Homebrew), um .exe para Windows 10 ou 11 e um AppImage ou .deb para Linux de 64 bits; o autor diz que os instaladores do Windows não têm assinatura de código, então o SmartScreen avisa antes da primeira execução. No Windows e no Linux o app começa no processador e oferece um motor NVIDIA, AMD ou Intel mais rápido como segundo download."
+          "**Baixe um instalador para o seu sistema e o LocalSR oferece depois o motor adequado à sua placa.** A [página de download](https://localsr.com/download/) traz um .dmg para Macs com Apple silicon (também via Homebrew), um .dmg Labs para Macs Intel, um .exe para Windows 10 ou 11 e um AppImage ou .deb para Linux de 64 bits; os instaladores do Windows não são assinados, então o SmartScreen avisa antes da primeira abertura."
         ],
         "columns": [
           "Item",
@@ -2077,15 +2414,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Atributo": "Publicada em",
-            "LocalSR": "11 de dezembro de 2026"
+            "LocalSR": "1 de janeiro de 2027"
           },
           {
             "Atributo": "Última atualização",
-            "LocalSR": "Última versão de desktop 13 de dezembro de 2026"
+            "LocalSR": "Versão de desktop mais recente 1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2113,12 +2450,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ele também lista um modo Edit que altera uma foto a partir de um comando de texto, uma fila de tarefas e um plugin para Lightroom Classic e Photoshop. Os apps de celular ampliam fotos 4x no próprio telefone com modelos embutidos."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o LocalSR",
+        "content": [
+          "**A ordem segue o guia do projeto.**"
+        ],
+        "numberedItems": [
+          "Baixe o arquivo do seu sistema na [página de download](https://localsr.com/download/).",
+          "Mac: abra o DMG e arraste o LocalSR para Aplicativos. Windows: rode o instalador e, se o SmartScreen avisar, escolha “Mais informações” e “Executar assim mesmo”. Linux: torne o AppImage executável ou instale o .deb.",
+          "Na configuração inicial, ligue ou desligue a busca de atualizações, a contagem anônima e os relatórios de falha.",
+          "No Windows ou Linux, aceite o motor gráfico oferecido para sua placa.",
+          "Arraste uma foto para a prévia, mantenha “Upscale & restore” e “Quick” e inicie; o modelo é baixado no primeiro uso.",
+          "Compare com o controle deslizante e abra o arquivo salvo, na Área de Trabalho se você não escolheu outra pasta."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "Modelos e motores",
         "content": [
-          "**O LocalSR executa 41 redes neurais especializadas, nenhuma delas um chatbot; segundo a página de modelos, só o Edit aceita um comando.** O app de desktop não inclui nenhum modelo: cada um é baixado quando você o escolhe, da fonte que o app indica, é fixado por SHA-256 e depois roda offline. Em um Mac ele usa o Neural Engine e a GPU da Apple, e no Windows e no Linux entram motores de CPU, CUDA, DirectML ou ROCm que o app oferece após a configuração.",
-          "A PromptQuorum não instalou o LocalSR nem executou nenhum modelo com ele. Não é um app de modelos de linguagem: está listado aqui como software de IA local para imagens e vídeo."
+          "**Segundo o site, o LocalSR oferece 55 redes neurais especializadas, cada uma para uma tarefa.** O app de desktop não traz nenhum modelo: cada um é baixado quando você o escolhe, mostrando antes tamanho, licença e origem, e depois roda offline. No Mac usa o Neural Engine e a GPU da Apple; no Windows e no Linux oferece outros motores após a instalação.",
+          "Não é um app de modelos de linguagem: está aqui como software de IA local para imagem e vídeo."
         ],
         "columns": [
           "Item",
@@ -2127,15 +2479,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Item": "Plataformas de desktop",
-            "O que o projeto diz": "macOS 14+ (Apple silicon), Windows 10 ou 11 (x86-64), Linux (x86-64, glibc 2.35+)"
+            "O que o projeto diz": "macOS 14+ (Apple silicon; Intel em versão Labs), Windows 10 ou 11 (x86-64), Linux (x86-64, glibc 2.35+)"
           },
           {
             "Item": "Motores",
-            "O que o projeto diz": "Mac: Neural Engine, MPS e CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm"
+            "O que o projeto diz": "Mac: Neural Engine, MPS e CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm; Intel: DirectML ou OpenVINO"
           },
           {
             "Item": "NVIDIA CUDA",
-            "O que o projeto diz": "RTX série 20 ou mais recente e driver 580 ou mais recente"
+            "O que o projeto diz": "GTX 16 ou RTX 20 ou mais recente, driver 580+"
           },
           {
             "Item": "Tamanho instalado",
@@ -2147,14 +2499,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Foto antiga de família:** pinte sobre poeira e riscos e amplie no modo “Best”.",
+          "**Imagem pequena da web:** escolha o fluxo “Web image (JPEG)” para limpar a compressão e ampliar.",
+          "**Clipe de vídeo:** marque as correções; o processamento é quadro a quadro, mantendo tempo e áudio."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Confiar em todo detalhe.** Rostos, texto e padrões finos podem parecer nítidos e estar errados, principalmente em 4× ([limites conhecidos](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)); guarde os originais.",
+          "**Arquivo de origem grande demais.** Uma foto ou quadro pode ter no máximo cerca de 179 megapixels, e um resultado 4× tem 16 vezes mais pixels.",
+          "**Vídeos do celular falham no Linux.** H.264, HEVC e AAC exigem um FFmpeg instalado por você.",
+          "**Cancelar a primeira execução com ROCm.** Alguns modelos compilam kernels de GPU por vários minutos na primeira vez."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Suas fotos e vídeos não são enviados segundo o autor, e as conexões próprias do app de desktop estão em uma tabela na página de privacidade.** São uma verificação de atualizações ao iniciar (pode ser desligada), uma contagem diária anônima de versão do app, plataforma e canal de lançamento (pode ser desligada), downloads de atualizações, motores e modelos que você escolhe e relatórios de falha que ficam só no seu computador, a menos que você mesmo abra uma issue no GitHub."
+          "**Suas fotos e vídeos não são enviados segundo o autor, e as conexões próprias do app de desktop estão em uma tabela na página de privacidade.** São uma verificação de atualizações ao iniciar (pode ser desligada), uma contagem diária anônima de versão do app, plataforma e canal de lançamento (pode ser desligada), downloads de atualizações, motores e modelos que você escolhe e relatórios de falha que ficam só no seu computador, a menos que você mesmo abra uma issue no GitHub. A partir da 0.8.0 há também um ranking público de benchmarks opcional, contatado só quando você clica para carregá-lo ou compartilhar um resultado."
         ],
         "items": [
-          "A página de privacidade diz que o app de celular não faz solicitações de rede, e o autor diz que o app Android não tem a permissão de internet; a PromptQuorum não verificou os apps nem o tráfego deles.",
+          "A página de privacidade diz que o app de celular não faz solicitações de rede, e o autor diz que o app Android não tem a permissão de internet.",
           "Modelos e detectores são baixados das fontes que o app indica: seus autores, GitHub, Hugging Face, Amazon S3 ou, no detector de rostos, o Google; cada um desses servidores registra uma solicitação de download comum.",
           "O feed de atualizações do autor fica no GitHub Pages, e a contagem anônima vai para um Mac mini operado pelo autor; a página diz que ele guarda só totais diários e nem endereço IP nem hash da contagem.",
           "Os instaladores do Windows não têm assinatura de código, então o Windows avisa sobre um editor desconhecido; o autor sugere comparar a soma de verificação antes da primeira execução.",
@@ -2215,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O LocalSR combina com quem tem fotos e vídeos pequenos, ruidosos ou antigos, quer ampliação com IA no próprio computador em vez de um serviço na nuvem e aceita um app beta de uma só pessoa.",
-          "As ressalvas: o app de desktop é marcado como beta, os instaladores do Windows não têm assinatura de código, a ampliação pode inventar detalhes em rostos, texto e padrões finos, o vídeo pode cintilar, trabalhos grandes podem levar horas, alguns modelos têm licenças próprias e ele não foi testado na prática."
+          "Tenha em mente: o app é marcado como beta, os instaladores do Windows não são assinados, a ampliação pode inventar detalhes, o vídeo pode cintilar e levar horas, e alguns modelos têm licenças próprias."
         ]
       },
       "sources": {
@@ -2227,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Termos e licença](https://localsr.com/terms/) — licença AGPL-3.0, licenças dos modelos e termos de uso.",
           "[Página de privacidade](https://localsr.com/privacy/) — conexões de rede documentadas e responsável.",
           "[Repositório do GitHub e README](https://github.com/HerRei/local-upscale) — código-fonte, declaração de licença e limites.",
-          "[Versões do GitHub](https://github.com/HerRei/local-upscale/releases) — versão v0.7.4-beta e sua data de publicação."
+          "[Versões no GitHub](https://github.com/HerRei/local-upscale/releases) — versão v0.8.4-beta e data."
         ]
       },
       "relatedReading": {
@@ -2240,7 +2611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2249,10 +2620,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/localsr-review-hero-ar.webp",
     "title": "مراجعة LocalSR: مكبّر صور وفيديو بالذكاء الاصطناعي مجاني ومفتوح المصدر يعمل دون إنترنت على حاسوبك",
-    "seoTitle": "مراجعة LocalSR: مكبّر صور وفيديو بالذكاء الاصطناعي دون إنترنت",
-    "intro": "LocalSR تطبيق سطح مكتب مجاني يكبّر الصور والفيديو مرتين أو ثلاث مرات أو أربع مرات وينظّف الضوضاء والضبابية وأضرار الضغط بنماذج شبكات عصبية تعمل على حاسوبك أنت. بحسب موقعه لا يرفع شيئًا ولا يحتاج إلى حساب ولا يعرض إعلانات؛ ونسخة سطح المكتب مفتوحة المصدر بترخيص AGPL-3.0 وما زالت موسومة تجريبية. وهناك أيضًا تطبيق هاتف صغير لأجهزة iPhone وAndroid. تغطي هذه المراجعة الترخيص والنماذج والعتاد واتصالات الشبكة التي يوثّقها المطوّر والحدود.",
-    "metaDescription": "LocalSR مكبّر مجاني بالذكاء الاصطناعي بترخيص AGPL-3.0 للصور والفيديو على Mac وWindows وLinux مع تطبيقي iPhone وAndroid. النماذج تعمل دون إنترنت؛ تم فحص التنزيلات والخصوصية والحدود.",
-    "twitterDescription": "مراجعة LocalSR: مكبّر صور وفيديو بالذكاء الاصطناعي مجاني ومفتوح المصدر لأنظمة Mac وWindows وLinux يعمل دون إنترنت مع تطبيقات للهاتف. المصادر مفحوصة دون تجربة عملية.",
+    "seoTitle": "مراجعة LocalSR: مكبّر صور وفيديو يعمل دون إنترنت",
+    "intro": "LocalSR تطبيق سطح مكتب مجاني يكبّر الصور والفيديو مرتين أو ثلاث مرات أو أربع مرات وينظّف الضوضاء والضبابية وأضرار الضغط بنماذج شبكات عصبية تعمل على حاسوبك أنت. بحسب موقعه لا يرفع صورك أو مقاطعك ولا يحتاج إلى حساب ولا يعرض إعلانات؛ ونسخة سطح المكتب مفتوحة المصدر بترخيص AGPL-3.0 وما زالت موسومة تجريبية. وهناك أيضًا تطبيق هاتف صغير لأجهزة iPhone وAndroid. تغطي هذه المراجعة الترخيص والنماذج والعتاد واتصالات الشبكة التي يوثّقها المطوّر والحدود.",
+    "metaDescription": "مراجعة LocalSR: أداة تكبير مجانية برخصة AGPL-3.0 للصور والفيديو تعمل نماذجها على حاسوبك. التثبيت والعتاد والخصوصية والبدائل.",
+    "twitterDescription": "مراجعة LocalSR: مكبّر صور وفيديو مجاني ومفتوح المصدر لـ Mac وWindows وLinux يعمل دون إنترنت على حاسوبك، مع تطبيقين للهاتف.",
     "audience": "المصورون وكل من لديه صور وفيديو صغيرة أو تالفة ويريد تكبيرًا بالذكاء الاصطناعي على حاسوبه، ويحتاج أولًا إلى حقائق الترخيص والعتاد والتنزيلات والخصوصية.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2267,15 +2638,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR تطبيق سطح مكتب مجاني ومفتوح المصدر (AGPL-3.0) لأنظمة macOS وLinux وWindows يكبّر الصور والفيديو ويرمّمها بنماذج ذكاء اصطناعي تعمل على حاسوبك أنت، إضافة إلى تطبيق هاتف صغير لـ iPhone وAndroid.** بحسب موقعه لا تُرفع صورك ومقاطعك أبدًا ولا حاجة إلى حساب؛ وتنزّل نسخة سطح المكتب النموذج فقط حين تختاره ثم تعمل دون إنترنت. وهو موسوم تجريبيًا (v0.7.4-beta) ويصنعه شخص واحد هو Hermes Reisner، وبعض نماذجه لها تراخيصها الخاصة. تستند هذه المراجعة إلى الموقع والمستودع وملاحظات الإصدار لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يكبّر LocalSR صورك ومقاطعك ويرممها مجانًا على حاسوبك: دون حساب ولا رفع للملفات، وتواصل النماذج المنزّلة عملها دون إنترنت.** وهو تطبيق مكتبي مفتوح المصدر (AGPL-3.0) لأنظمة macOS وWindows وLinux من Hermes Reisner، مع تطبيق صغير لـ iPhone وAndroid. الإصدار الحالي v0.8.4-beta مصنّف تجريبيًا، ولبعض النماذج تراخيص خاصة.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرفع LocalSR صوري؟",
         "answer": "لا، بحسب صفحة الخصوصية: لا يرفع LocalSR صورك أو مقاطعك أبدًا، ولا يرسل تطبيق الهاتف أي طلبات شبكة. أما نسخة سطح المكتب فتجري الاتصالات التي تسردها الصفحة في جدول، وأهمها التحقق من التحديثات وعدّاد استخدام مجهول اختياري وتنزيلات التطبيق والمحركات والنماذج التي تختارها.",
         "bullets": [
           "مجاني ومفتوح المصدر بترخيص AGPL-3.0 منذ الإصدار 0.7.0؛ والإصدارات حتى 0.6.4 وتطبيق الهاتف بترخيص MIT.",
-          "سطح المكتب: macOS 14 فأحدث على معالجات Apple وWindows 10 أو 11 وLinux على Intel أو AMD بنظام 64 بت؛ الهاتف: iPhone (iOS 27 فأحدث) وAndroid 10 فأحدث.",
-          "آخر إصدار لسطح المكتب تمت قراءته: v0.7.4-beta، نُشر في 11 ديسمبر 2026."
+          "سطح المكتب: macOS 14 فأحدث (معالجات Apple؛ ولأجهزة ماك بإنتل نسخة Labs على المعالج فقط)، وWindows 10 أو 11، وLinux x86 بنظام 64 بت؛ الهاتف: iPhone (iOS 27 فأحدث) وAndroid 10 فأحدث.",
+          "أحدث إصدار لسطح المكتب: v0.8.4-beta، نُشر في 1 يناير 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2298,8 +2669,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "طريقة تثبيت LocalSR",
+        "anchor": "setup"
+      },
+      {
         "label": "الإصدارات والذكاء",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2346,13 +2729,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يكبّر الصور والفيديو مرتين أو ثلاثًا أو أربعًا، وينظّف الضوضاء والضبابية وعيوب JPEG، ويضيف الألوان ويرمّم الصور القديمة، بنماذج تعمل على عتادك أنت.",
           "بلا حساب ولا رفع بحسب المطوّر؛ ولنسخة سطح المكتب اتصالات موثّقة ويمكن تبديلها للتحديثات وعدّاد يومي مجهول وتنزيلات النماذج.",
           "التكبير يعيد بناء التفاصيل، فقد تبدو الوجوه والنصوص والأنماط الدقيقة حادة ومع ذلك تختلف عن المشهد الحقيقي."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum تطبيق LocalSR عمليًا. تستند هذه المراجعة إلى الموقع والمستودع وملاحظات الإصدار."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على LocalSR",
         "content": [
-          "**نزّل مثبّتًا واحدًا لنظامك ودع LocalSR يختار المحرك المناسب لبطاقتك الرسومية بعد الإعداد.** تعرض صفحة التنزيل ملف .dmg لأجهزة Mac بمعالج Apple (macOS 14 فأحدث، وأيضًا عبر Homebrew cask) وملف .exe لنظام Windows 10 أو 11 وملف AppImage أو .deb لنظام Linux بـ 64 بت؛ ويقول المطوّر إن مثبّتات Windows غير موقّعة برمجيًا فيحذّر SmartScreen قبل أول تشغيل. وعلى Windows وLinux يبدأ التطبيق على المعالج ويعرض محرك NVIDIA أو AMD أو Intel أسرع كتنزيل ثانٍ."
+          "**نزّل مثبّتًا واحدًا لنظامك ثم يقترح LocalSR المحرك المناسب لبطاقة الرسوميات بعد الإعداد.** تقدّم [صفحة التنزيل](https://localsr.com/download/) ملف .dmg لأجهزة ماك بمعالجات Apple (وأيضًا عبر Homebrew)، وملف .dmg من Labs لأجهزة إنتل، وملف .exe لويندوز 10 أو 11، وAppImage أو .deb للينكس 64 بت؛ ومثبّتات ويندوز غير موقّعة فيحذّر SmartScreen قبل أول تشغيل."
         ],
         "columns": [
           "البند",
@@ -2396,15 +2785,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "البند": "تاريخ النشر",
-            "LocalSR": "11 ديسمبر 2026"
+            "LocalSR": "1 يناير 2027"
           },
           {
             "البند": "آخر تحديث",
-            "LocalSR": "آخر إصدار لسطح المكتب 13 ديسمبر 2026"
+            "LocalSR": "أحدث إصدار لسطح المكتب 1 يناير 2027"
           },
           {
             "البند": "الترخيص",
@@ -2432,12 +2821,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ويذكر أيضًا وضع Edit الذي يغيّر الصورة بتعليمة نصية، وقائمة انتظار للمهام، وإضافة لـ Lightroom Classic وPhotoshop. وتكبّر تطبيقات الهاتف الصور أربع مرات على الهاتف نفسه بنماذج مدمجة."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة تثبيت LocalSR",
+        "content": [
+          "**الترتيب وفق دليل المشروع.**"
+        ],
+        "numberedItems": [
+          "نزّل ملف نظامك من [صفحة التنزيل](https://localsr.com/download/).",
+          "ماك: افتح DMG واسحب LocalSR إلى التطبيقات. ويندوز: شغّل المثبّت، وعند تحذير SmartScreen اختر More info ثم Run anyway. لينكس: اجعل AppImage قابلًا للتنفيذ أو ثبّت .deb.",
+          "في الإعداد الأول القصير فعّل أو عطّل فحص التحديثات والعدّ المجهول وتقارير الأعطال.",
+          "في ويندوز أو لينكس وافق على محرك الرسوميات المقترح لبطاقتك.",
+          "أسقط صورة على المعاينة وأبقِ Upscale & restore وQuick وابدأ؛ يُنزَّل النموذج أول مرة.",
+          "قارن بالمنزلق ثم افتح الملف المحفوظ، على سطح المكتب إن لم تختر مجلدًا آخر."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "النماذج والمحركات",
         "content": [
-          "**يشغّل LocalSR ‏41 شبكة عصبية متخصصة، ولا واحدة منها روبوت دردشة؛ وبحسب صفحة النماذج وحده Edit يقبل تعليمة نصية.** لا تضم نسخة سطح المكتب أي نموذج: يُنزَّل كل نموذج حين تختاره من المصدر الذي يحدده التطبيق، ويُثبَّت بـ SHA-256 ثم يعمل دون إنترنت. وعلى Mac يستخدم Neural Engine ومعالج Apple الرسومي، وعلى Windows وLinux تُضاف محركات CPU وCUDA وDirectML وROCm التي يعرضها التطبيق بعد الإعداد.",
-          "لم تثبّت PromptQuorum تطبيق LocalSR ولم تشغّل أي نموذج به. وهو ليس تطبيق نماذج لغوية: أُدرج هنا كبرنامج ذكاء اصطناعي محلي للصور والفيديو."
+          "**يقدّم LocalSR بحسب موقعه 55 شبكة عصبية متخصصة، لكلٍّ منها مهمة.** لا يضم تطبيق سطح المكتب أي نموذج: يُنزَّل كل نموذج عند اختياره بعد عرض حجمه ورخصته ومصدره، ثم يعمل دون إنترنت. على ماك يستخدم Neural Engine ومعالج الرسوميات من Apple، وعلى ويندوز ولينكس يقترح التطبيق محركات أخرى بعد الإعداد.",
+          "ليس تطبيق نماذج لغوية: أُدرج هنا كبرنامج ذكاء اصطناعي محلي للصور والفيديو."
         ],
         "columns": [
           "البند",
@@ -2446,15 +2850,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "منصات سطح المكتب",
-            "ما يقوله المشروع": "macOS 14+ (معالج Apple) وWindows 10 أو 11 (x86-64) وLinux (x86-64، glibc 2.35+)"
+            "ما يقوله المشروع": "macOS 14 فأحدث (Apple silicon؛ إنتل بنسخة Labs)، Windows 10 أو 11 (x86-64)، Linux (x86-64، glibc 2.35+)"
           },
           {
             "البند": "المحركات",
-            "ما يقوله المشروع": "Mac: Neural Engine وMPS وCPU؛ Windows: CPU وDirectML وCUDA؛ Linux: CPU وCUDA وROCm"
+            "ما يقوله المشروع": "ماك: Neural Engine وMPS وCPU؛ ويندوز: CPU وDirectML وCUDA؛ لينكس: CPU وCUDA وROCm؛ إنتل: DirectML أو OpenVINO"
           },
           {
             "البند": "NVIDIA CUDA",
-            "ما يقوله المشروع": "سلسلة RTX 20 فأحدث ومشغّل 580 فأحدث"
+            "ما يقوله المشروع": "GTX 16 أو RTX 20 فأحدث، مشغّل 580+"
           },
           {
             "البند": "حجم التثبيت",
@@ -2466,14 +2870,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**صورة عائلية قديمة:** لوّن فوق الغبار والخدوش ثم كبّر بوضع Best.",
+          "**صورة ويب صغيرة:** اختر مسار Web image (JPEG) لإزالة تلف الضغط والتكبير.",
+          "**مقطع فيديو:** حدّد الإصلاحات المطلوبة فيُعالَج إطارًا إطارًا مع الحفاظ على التوقيت والصوت."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**الثقة بكل التفاصيل.** قد تبدو الوجوه والنصوص والنقوش الدقيقة حادة وهي خاطئة، خصوصًا عند 4× ([القيود المعروفة](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md))؛ احتفظ بالأصول.",
+          "**ملف مصدر كبير جدًا.** أقصى حجم للصورة أو الإطار نحو 179 ميغابكسل، ونتيجة 4× تضم 16 ضعف البكسلات.",
+          "**فشل فيديوهات الهاتف على لينكس.** تحتاج H.264 وHEVC وAAC إلى FFmpeg تثبّته بنفسك.",
+          "**إلغاء أول تشغيل مع ROCm.** بعض النماذج تُصرّف نوى معالج الرسوميات دقائق عدة في المرة الأولى."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**لا تُرفع صورك ومقاطعك بحسب المطوّر، واتصالات نسخة سطح المكتب نفسها مسرودة في جدول بصفحة الخصوصية.** وهي التحقق من التحديثات عند البدء (يمكن إيقافه)، وعدّاد يومي مجهول لإصدار التطبيق والمنصة وقناة الإصدار (يمكن إيقافه)، وتنزيلات التحديثات والمحركات والنماذج التي تختارها، وتقارير الأعطال التي تبقى على حاسوبك فقط ما لم تفتح أنت مسألة في GitHub."
+          "**لا تُرفع صورك ومقاطعك بحسب المطوّر، واتصالات نسخة سطح المكتب نفسها مسرودة في جدول بصفحة الخصوصية.** وهي التحقق من التحديثات عند البدء (يمكن إيقافه)، وعدّاد يومي مجهول لإصدار التطبيق والمنصة وقناة الإصدار (يمكن إيقافه)، وتنزيلات التحديثات والمحركات والنماذج التي تختارها، وتقارير الأعطال التي تبقى على حاسوبك فقط ما لم تفتح أنت مسألة في GitHub. ومنذ 0.8.0 توجد أيضًا لوحة قياس أداء عامة اختيارية، لا يتصل بها التطبيق إلا إذا نقرت لتحميلها أو اخترت مشاركة نتيجة."
         ],
         "items": [
-          "تقول صفحة الخصوصية إن تطبيق الهاتف لا يرسل طلبات شبكة، ويقول المطوّر إن تطبيق Android لا يحمل إذن الإنترنت؛ ولم تفحص PromptQuorum التطبيقين ولا حركة بياناتهما.",
+          "تقول صفحة الخصوصية إن تطبيق الهاتف لا يرسل طلبات شبكة، ويقول المطوّر إن تطبيق Android لا يحمل إذن الإنترنت.",
           "تُنزَّل النماذج وأجهزة الكشف من المصادر التي يسميها التطبيق: مؤلفوها وGitHub وHugging Face وAmazon S3 أو Google بالنسبة لكاشف الوجوه؛ ويسجّل كل خادم منها طلب تنزيل عاديًا.",
           "تُستضاف تغذية التحديثات لدى المطوّر على GitHub Pages، ويذهب العدّاد المجهول إلى جهاز Mac mini يشغّله المطوّر؛ وتقول الصفحة إنه يحتفظ بإجماليات يومية فقط دون عنوان IP أو تجزئة للعدّ.",
           "مثبّتات Windows غير موقّعة برمجيًا فيحذّر Windows من ناشر مجهول؛ ويقترح المطوّر مقارنة المجموع الاختباري قبل أول تشغيل.",
@@ -2534,7 +2957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب LocalSR من لديهم صور وفيديو صغيرة أو مليئة بالضوضاء أو قديمة ويريدون تكبيرًا بالذكاء الاصطناعي على حاسوبهم بدل خدمة سحابية، ويقبلون تطبيقًا تجريبيًا من صنع شخص واحد.",
-          "التحفظات: نسخة سطح المكتب موسومة تجريبية، ومثبّتات Windows غير موقّعة برمجيًا، وقد يختلق التكبير تفاصيل في الوجوه والنصوص والأنماط الدقيقة، وقد يومض الفيديو، وقد تستغرق المهام الكبيرة ساعات، وبعض النماذج لها تراخيصها الخاصة، ولم يُجرَّب عمليًا."
+          "ضع في اعتبارك: تطبيق سطح المكتب مصنّف تجريبيًا، ومثبّتات ويندوز غير موقّعة، وقد يختلق التكبير تفاصيل، وقد يومض الفيديو ويستغرق ساعات، ولبعض النماذج تراخيص خاصة."
         ]
       },
       "sources": {
@@ -2546,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[الشروط والترخيص](https://localsr.com/terms/) — ترخيص AGPL-3.0 وتراخيص النماذج وشروط الاستخدام.",
           "[صفحة الخصوصية](https://localsr.com/privacy/) — اتصالات الشبكة الموثّقة والمسؤول.",
           "[مستودع GitHub وREADME](https://github.com/HerRei/local-upscale) — المصدر وبيان الترخيص والحدود.",
-          "[إصدارات GitHub](https://github.com/HerRei/local-upscale/releases) — الإصدار v0.7.4-beta وتاريخ نشره."
+          "[إصدارات GitHub](https://github.com/HerRei/local-upscale/releases) — الإصدار v0.8.4-beta وتاريخه."
         ]
       },
       "relatedReading": {
@@ -2559,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2569,9 +2992,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/localsr-review-hero-ko.webp",
     "title": "LocalSR 리뷰: 내 컴퓨터에서 오프라인으로 실행되는 무료 오픈소스 AI 이미지·동영상 업스케일러",
     "seoTitle": "LocalSR 리뷰: 무료 오프라인 AI 이미지·동영상 업스케일러",
-    "intro": "LocalSR은 내 컴퓨터에서 실행되는 신경망 모델로 사진과 동영상을 2배, 3배, 4배로 확대하고 노이즈, 흐림, 압축 손상을 정리하는 무료 데스크톱 앱입니다. 웹사이트에 따르면 업로드하지 않고, 계정이 필요 없으며, 광고도 없습니다. 데스크톱 앱은 AGPL-3.0 오픈소스이며 아직 베타로 표시되어 있습니다. iPhone과 Android용 작은 앱도 있습니다. 이 리뷰는 라이선스, 모델, 하드웨어, 개발자가 문서로 밝힌 네트워크 연결, 한계를 다룹니다.",
-    "metaDescription": "LocalSR은 Mac, Windows, Linux에서 사진과 동영상을 다루는 무료 AGPL-3.0 AI 업스케일러이며 iPhone·Android 앱도 있습니다. 모델은 오프라인 실행. 다운로드, 개인정보, 한계를 확인했습니다.",
-    "twitterDescription": "LocalSR 리뷰: Mac, Windows, Linux용 무료 오픈소스 AI 이미지·동영상 업스케일러로 오프라인 실행, 휴대폰 앱도 있습니다. 출처 확인 완료, 직접 테스트하지 않았습니다.",
+    "intro": "LocalSR은 내 컴퓨터에서 실행되는 신경망 모델로 사진과 동영상을 2배, 3배, 4배로 확대하고 노이즈, 흐림, 압축 손상을 정리하는 무료 데스크톱 앱입니다. 웹사이트에 따르면 사진이나 동영상을 업로드하지 않고, 계정이 필요 없으며, 광고도 없습니다. 데스크톱 앱은 AGPL-3.0 오픈소스이며 아직 베타로 표시되어 있습니다. iPhone과 Android용 작은 앱도 있습니다. 이 리뷰는 라이선스, 모델, 하드웨어, 개발자가 문서로 밝힌 네트워크 연결, 한계를 다룹니다.",
+    "metaDescription": "LocalSR 리뷰: 내 컴퓨터에서 모델이 실행되는 무료 AGPL-3.0 사진·동영상 업스케일러. 설치 순서, 하드웨어, 개인정보, 대안까지 정리했습니다.",
+    "twitterDescription": "LocalSR 리뷰: Mac, Windows, Linux용 무료 오픈소스 AI 이미지·동영상 업스케일러. 내 컴퓨터에서 오프라인으로 실행되며 휴대폰 앱도 있습니다.",
     "audience": "작거나 손상된 사진과 동영상을 내 컴퓨터에서 AI로 키우고 싶은 사진가 등으로, 먼저 라이선스, 하드웨어, 다운로드, 개인정보에 관한 사실을 알아야 하는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2586,15 +3009,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR은 macOS, Linux, Windows용 무료 오픈소스(AGPL-3.0) 데스크톱 앱으로, 내 컴퓨터에서 실행되는 AI 모델로 사진과 동영상을 업스케일하고 복원하며, iPhone과 Android용 작은 앱도 있습니다.** 웹사이트에 따르면 사진과 동영상은 업로드되지 않고 계정도 필요 없습니다. 데스크톱 앱은 사용자가 고를 때만 모델을 내려받고 그 뒤에는 오프라인으로 작동합니다. 베타(v0.7.4-beta)로 표시되어 있고, 만든 사람은 Hermes Reisner 한 명이며, 일부 모델에는 자체 라이선스가 있습니다. 이 리뷰는 웹사이트, 저장소, 릴리스 노트에 근거하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**LocalSR은 사진과 동영상을 내 컴퓨터에서 무료로 확대·복원합니다. 계정이 필요 없고 업로드도 없으며, 내려받은 모델은 오프라인에서도 계속 작동합니다.** Hermes Reisner가 만든 macOS, Windows, Linux용 오픈소스(AGPL-3.0) 데스크톱 앱이며 iPhone과 Android용 작은 앱도 있습니다. 현재 버전 v0.8.4-beta는 베타로 표시되며 일부 모델에는 자체 라이선스가 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "LocalSR은 내 사진을 업로드하나요?",
         "answer": "아니요. 개인정보 페이지에 따르면 LocalSR은 사진이나 동영상을 절대 업로드하지 않으며, 휴대폰 앱은 네트워크 요청을 하지 않습니다. 데스크톱 앱은 페이지가 표로 정리한 연결을 하는데, 주로 업데이트 확인, 선택 사항인 익명 사용 집계, 사용자가 고른 앱, 엔진, 모델의 다운로드입니다.",
         "bullets": [
           "버전 0.7.0부터 AGPL-3.0 무료 오픈소스이며, 0.6.4까지의 버전과 휴대폰 앱은 MIT입니다.",
-          "데스크톱: Apple 실리콘의 macOS 14 이상, Windows 10 또는 11, 64비트 Intel 또는 AMD의 Linux. 휴대폰: iPhone(iOS 27 이상)과 Android 10 이상.",
-          "확인한 최신 데스크톱 버전: v0.7.4-beta, 2026년 12월 11일 공개."
+          "데스크톱: macOS 14 이상(Apple 실리콘, Intel Mac은 CPU 전용 Labs 빌드), Windows 10 또는 11, 64비트 x86 Linux. 휴대폰: iPhone(iOS 27 이상)과 Android 10 이상.",
+          "최신 데스크톱 버전: v0.8.4-beta, 2027년 1월 1일 공개."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2617,8 +3040,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-localsr"
       },
       {
+        "label": "LocalSR 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "에디션과 AI",
         "anchor": "models-and-engines"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2665,13 +3100,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "사진과 동영상을 2배, 3배, 4배로 확대하고, 노이즈, 흐림, JPEG 열화를 정리하며, 색을 입히고 오래된 사진을 복원합니다. 모델은 내 하드웨어에서 실행됩니다.",
           "개발자에 따르면 계정도 업로드도 없습니다. 데스크톱 앱에는 업데이트, 하루 한 번 익명 집계, 모델 다운로드를 위한 문서화되고 켜고 끌 수 있는 연결이 있습니다.",
           "업스케일은 디테일을 재구성하므로 얼굴, 글자, 미세한 무늬는 선명해 보여도 실제 장면과 다를 수 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 LocalSR을 직접 테스트하지 않았습니다. 이 리뷰는 웹사이트, 저장소, 릴리스 노트를 근거로 합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "LocalSR 받기",
         "content": [
-          "**내 시스템에 맞는 설치 파일 하나를 내려받고, 설정이 끝나면 LocalSR이 그래픽 카드에 맞는 엔진을 고르게 하세요.** 다운로드 페이지에는 Apple 실리콘 Mac용 .dmg(macOS 14 이상, Homebrew cask도 가능), Windows 10 또는 11용 .exe, 64비트 Linux용 AppImage 또는 .deb가 있습니다. 개발자에 따르면 Windows 설치 파일에는 코드 서명이 없어 처음 실행하기 전에 SmartScreen이 경고합니다. Windows와 Linux에서는 앱이 프로세서에서 시작하고, 더 빠른 NVIDIA, AMD, Intel 엔진을 두 번째 다운로드로 제안합니다."
+          "**시스템에 맞는 설치 파일 하나를 받으면 설치 후 그래픽 카드에 맞는 엔진을 제안합니다.** [다운로드 페이지](https://localsr.com/download/)에는 Apple 실리콘 Mac용 .dmg(Homebrew도 가능), Intel Mac용 Labs .dmg, Windows 10/11용 .exe, 64비트 Linux용 AppImage 또는 .deb가 있습니다. Windows 설치 파일은 코드 서명이 없어 첫 실행 전에 SmartScreen이 경고합니다."
         ],
         "columns": [
           "항목",
@@ -2715,15 +3156,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "LocalSR": "v0.7.4-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "항목": "공개일",
-            "LocalSR": "2026년 12월 11일"
+            "LocalSR": "2027년 1월 1일"
           },
           {
             "항목": "최근 업데이트",
-            "LocalSR": "데스크톱 최신 릴리스 2026년 12월 13일"
+            "LocalSR": "데스크톱 최신 릴리스 2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2751,12 +3192,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "그 밖에 텍스트 지시로 사진을 바꾸는 Edit 모드, 작업 대기열, Lightroom Classic과 Photoshop 플러그인도 안내되어 있습니다. 휴대폰 앱은 내장 모델로 휴대폰에서 직접 사진을 4배 업스케일합니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "LocalSR 설치 방법",
+        "content": [
+          "**순서는 프로젝트 가이드를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "[다운로드 페이지](https://localsr.com/download/)에서 시스템에 맞는 파일을 받습니다.",
+          "Mac: DMG를 열어 응용 프로그램으로 끌어다 놓습니다. Windows: 설치 파일을 실행하고 SmartScreen이 뜨면 추가 정보, 실행을 선택합니다. Linux: AppImage에 실행 권한을 주거나 .deb를 설치합니다.",
+          "짧은 첫 설정에서 업데이트 확인, 익명 집계, 충돌 보고를 켜거나 끕니다.",
+          "Windows나 Linux에서는 제안되는 그래픽 엔진을 수락합니다.",
+          "사진을 미리보기에 놓고 Upscale & restore와 Quick을 유지한 채 시작합니다. 모델은 처음에 내려받습니다.",
+          "슬라이더로 비교한 뒤 저장된 파일(별도 지정이 없으면 바탕 화면)을 엽니다."
+        ]
+      },
       "details": {
         "id": "models-and-engines",
         "title": "모델과 엔진",
         "content": [
-          "**LocalSR은 41개의 특화된 신경망을 실행하며 그중 챗봇은 없습니다. 모델 페이지에 따르면 프롬프트를 받는 것은 Edit뿐입니다.** 데스크톱 앱에는 모델이 들어 있지 않으며, 각 모델은 고를 때 앱이 안내하는 출처에서 내려받고 SHA-256으로 고정된 뒤 오프라인으로 실행됩니다. Mac에서는 Neural Engine과 Apple GPU를 사용하고, Windows와 Linux에서는 설정 후 앱이 제안하는 CPU, CUDA, DirectML, ROCm 엔진이 더해집니다.",
-          "PromptQuorum은 LocalSR을 설치하지 않았고 그것으로 모델을 실행하지도 않았습니다. 언어 모델 앱이 아니며, 이미지와 동영상용 로컬 AI 소프트웨어로 여기에 실었습니다."
+          "**웹사이트에 따르면 LocalSR은 작업별 전용 신경망 55개를 제공합니다.** 데스크톱 앱에는 모델이 포함되지 않습니다. 선택하면 크기, 라이선스, 출처를 먼저 보여 준 뒤 내려받고 이후 오프라인으로 실행됩니다. Mac에서는 Neural Engine과 Apple GPU를 사용하며 Windows와 Linux에서는 설치 후 추가 엔진을 제안합니다.",
+          "언어 모델 앱이 아니라 이미지·동영상용 로컬 AI 소프트웨어로 소개합니다."
         ],
         "columns": [
           "항목",
@@ -2765,15 +3221,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "데스크톱 플랫폼",
-            "프로젝트의 설명": "macOS 14 이상(Apple 실리콘), Windows 10 또는 11(x86-64), Linux(x86-64, glibc 2.35 이상)"
+            "프로젝트의 설명": "macOS 14 이상(Apple 실리콘, Intel은 Labs 빌드), Windows 10/11(x86-64), Linux(x86-64, glibc 2.35+)"
           },
           {
             "항목": "엔진",
-            "프로젝트의 설명": "Mac: Neural Engine, MPS, CPU. Windows: CPU, DirectML, CUDA. Linux: CPU, CUDA, ROCm"
+            "프로젝트의 설명": "Mac: Neural Engine, MPS, CPU; Windows: CPU, DirectML, CUDA; Linux: CPU, CUDA, ROCm; Intel: DirectML 또는 OpenVINO"
           },
           {
             "항목": "NVIDIA CUDA",
-            "프로젝트의 설명": "RTX 20 시리즈 이상, 드라이버 580 이상"
+            "프로젝트의 설명": "GTX 16 또는 RTX 20 이상, 드라이버 580 이상"
           },
           {
             "항목": "설치 용량",
@@ -2785,14 +3241,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**오래된 가족사진:** 먼지와 흠집을 칠해 지운 뒤 Best로 확대합니다.",
+          "**작은 웹 이미지:** Web image (JPEG) 워크플로로 압축 손상을 정리하고 확대합니다.",
+          "**짧은 동영상:** 원하는 보정을 선택하면 원래 타이밍과 음성을 유지하며 프레임별로 처리합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**모든 디테일을 믿는 것.** 얼굴, 글자, 미세한 무늬는 선명해 보여도 틀릴 수 있으며 특히 4배에서 그렇습니다([알려진 한계](https://github.com/HerRei/local-upscale/blob/main/KNOWN_LIMITATIONS.md)). 원본을 보관하세요.",
+          "**원본이 너무 큰 경우.** 사진이나 프레임은 최대 약 1억 7,900만 화소이며, 4배 결과는 화소 수가 16배입니다.",
+          "**Linux에서 휴대폰 동영상 실패.** H.264, HEVC, AAC는 직접 설치한 FFmpeg가 필요합니다.",
+          "**ROCm 첫 실행 취소.** 일부 모델은 처음에 몇 분 동안 GPU 커널을 컴파일합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개발자에 따르면 사진과 동영상은 업로드되지 않으며, 데스크톱 앱 자체의 연결은 개인정보 페이지의 표에 나와 있습니다.** 시작 시 업데이트 확인(끌 수 있음), 앱 버전·플랫폼·릴리스 채널의 하루 한 번 익명 집계(끌 수 있음), 사용자가 고른 업데이트·엔진·모델의 다운로드, 그리고 사용자가 직접 GitHub 이슈를 열지 않는 한 내 컴퓨터에만 저장되는 충돌 보고서입니다."
+          "**개발자에 따르면 사진과 동영상은 업로드되지 않으며, 데스크톱 앱 자체의 연결은 개인정보 페이지의 표에 나와 있습니다.** 시작 시 업데이트 확인(끌 수 있음), 앱 버전·플랫폼·릴리스 채널의 하루 한 번 익명 집계(끌 수 있음), 사용자가 고른 업데이트·엔진·모델의 다운로드, 그리고 사용자가 직접 GitHub 이슈를 열지 않는 한 내 컴퓨터에만 저장되는 충돌 보고서입니다. 0.8.0부터는 선택형 공개 벤치마크 순위표도 있으며, 직접 불러오거나 결과를 공유할 때만 접속합니다."
         ],
         "items": [
-          "개인정보 페이지는 휴대폰 앱이 네트워크 요청을 하지 않는다고 하고, 개발자는 Android 앱에 인터넷 권한이 없다고 밝힙니다. PromptQuorum은 앱이나 그 트래픽을 확인하지 않았습니다.",
+          "개인정보 페이지는 휴대폰 앱이 네트워크 요청을 하지 않는다고 하고, 개발자는 Android 앱에 인터넷 권한이 없다고 밝힙니다.",
           "모델과 감지기는 앱이 안내하는 출처(저작자, GitHub, Hugging Face, Amazon S3, 얼굴 감지기는 Google)에서 내려받으며, 각 서버는 일반적인 다운로드 요청을 기록합니다.",
           "개발자의 업데이트 피드는 GitHub Pages에 있고, 익명 집계는 개발자가 운영하는 Mac mini로 갑니다. 페이지에 따르면 일별 합계만 보관하고 집계의 IP 주소나 해시는 보관하지 않습니다.",
           "Windows 설치 파일은 코드 서명이 없어 Windows가 알 수 없는 게시자라고 경고합니다. 개발자는 처음 실행하기 전에 체크섬을 비교하라고 권합니다.",
@@ -2853,7 +3328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "LocalSR은 작거나 노이즈가 많거나 오래된 사진과 동영상을 클라우드 서비스가 아닌 내 컴퓨터에서 AI로 업스케일하고 싶고, 한 사람이 만든 베타 앱을 받아들일 수 있는 사용자에게 어울립니다.",
-          "유의할 점: 데스크톱 앱은 베타로 표시되어 있고, Windows 설치 파일은 코드 서명이 없으며, 업스케일은 얼굴, 글자, 미세한 무늬에서 디테일을 만들어 낼 수 있고, 동영상은 깜빡일 수 있으며, 큰 작업은 몇 시간 걸릴 수 있고, 일부 모델에는 자체 라이선스가 있으며, 직접 테스트하지 않았습니다."
+          "유의할 점: 데스크톱 앱은 베타로 표시되고 Windows 설치 파일은 서명이 없으며, 확대가 디테일을 만들어낼 수 있고 동영상은 깜빡이거나 몇 시간이 걸릴 수 있으며 일부 모델은 자체 라이선스가 있습니다."
         ]
       },
       "sources": {
@@ -2865,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[약관과 라이선스](https://localsr.com/terms/) — AGPL-3.0 라이선스, 모델 라이선스, 이용 약관.",
           "[개인정보 페이지](https://localsr.com/privacy/) — 문서화된 네트워크 연결과 책임자.",
           "[GitHub 저장소와 README](https://github.com/HerRei/local-upscale) — 소스, 라이선스 표기, 한계.",
-          "[GitHub 릴리스](https://github.com/HerRei/local-upscale/releases) — 버전 v0.7.4-beta와 공개일."
+          "[GitHub 릴리스](https://github.com/HerRei/local-upscale/releases) — 버전 v0.8.4-beta와 공개일."
         ]
       },
       "relatedReading": {
@@ -2877,5 +3352,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

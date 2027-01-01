@@ -41,6 +41,6 @@ export const app: ToolRecord = {
   // No compare block: the vision-ocr segment's attributes (OCR, multiple images per prompt, local API) are not stated in the pages read.
   verdict: 'Best for people who want a free desktop photo catalogue and editor with AI tagging on their own hardware; limited by the 16 GB RAM the manual lists for AI, packages the manual describes as unsigned and no phone-first backup.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // commits on the default branch; latest release 9.2.0 announced 2026-11-29
+  lastUpstreamUpdate: '2027-01-01', // commits on the default branch; latest release 9.2.0 announced 2026-11-29
   lastUpstreamUpdateSource: 'https://invent.kde.org/graphics/digikam/-/commits/master',
 }

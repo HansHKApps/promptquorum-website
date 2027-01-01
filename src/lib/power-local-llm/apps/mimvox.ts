@@ -3,7 +3,7 @@
 // Sources read 2026-12-25: github.com/tarpetos/mimvox (README, DISCLAIMER, LICENSE, COMMERCIAL-LICENSE, THIRD_PARTY_NOTICES, docs/usage.md,
 // releases, commits, issue 310), hevlich.com/mimvox, /mimvox/commercial, /mimvox/privacy, hevlich.com/privacy.
 // Source is PolyForm Noncommercial (source-available); paid work needs a licence (USD 29 plus tax once).
-// HQ: Czech Republic (privacy policy: responsible person at a Prague address). Last upstream update 2026-12-25 (commit on master) -> NOT stale.
+// HQ: Czech Republic (privacy policy: responsible person at a Prague address). Last upstream update 2027-01-01 (commit on master) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -46,10 +46,10 @@ export const app: ToolRecord = {
     ko: '내 목소리를 로컬에서 복제해 낭독, 오디오북, 영상 더빙에 쓰는 데스크톱 앱. 개인 사용은 무료, 상업 작업은 유료 라이선스',
   },
   reviewSlug: 'mimvox-review',
-  pqReview: { date: '2026-12-25', version: '0.13.3', versionSourceUrl: 'https://github.com/tarpetos/mimvox/releases/tag/v0.13.3' },
+  pqReview: { date: '2027-01-01', version: '0.14.1', versionSourceUrl: 'https://github.com/tarpetos/mimvox/releases/tag/v0.14.1' },
   compare: { languages: 70, voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true },
   verdict: 'Best for people who want to clone their own voice locally for personal narration, audiobooks or dubbing on a capable computer; limited by a commercial mode that excludes the 70-language voice model, marked output, unsigned installers and a project that is only weeks old.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/tarpetos/mimvox/commits/master',
 }

@@ -47,11 +47,11 @@ export const app: ToolRecord = {
   reviewSlug: 'deskdive-review',
   pqReview: {
     date: '2026-12-25',
-    version: '0.5.1',
-    versionSourceUrl: 'https://github.com/lymvista/DeskDive/releases/tag/v0.5.1',
+    version: '0.5.2',
+    versionSourceUrl: 'https://github.com/lymvista/DeskDive/releases/tag/v0.5.2',
   },
   verdict: 'Best for developers who already use a coding agent or Ollama and want it to operate a desktop and who accept unsigned macOS and Windows builds; limited by no paid independent audit, capture-only Wayland, a repository created in December 2026 and safety, privacy and speed claims PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // v0.5.1 release published 2026-12-25, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/lymvista/DeskDive/releases/tag/v0.5.1',
+  lastUpstreamUpdate: '2026-12-29', // last push 2026-12-29 (GitHub API); latest release v0.5.2 published 2026-12-26; read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/lymvista/DeskDive/commits/main',
 }

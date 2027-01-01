@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-en.webp",
-    "title": "Kelivo Review: Open-Source LLM Chat Client for iPhone, Android and Desktop",
-    "seoTitle": "Kelivo Review: Free LLM Chat App for iPhone and Android, AGPL-3.0",
+    "title": "Kelivo Review: LLM Chat With a Linux Sandbox on Your Phone",
+    "seoTitle": "Kelivo Review: LLM Chat With a Linux Sandbox on Phone",
     "intro": "Kelivo is a free, open-source LLM chat client for iPhone, Android, macOS, Windows and Linux. You bring your own API keys or an OpenAI-compatible endpoint, and it adds MCP servers, skills, memory and workspaces. This review covers the licence, privacy statements and what runs where.",
-    "metaDescription": "Kelivo is a free AGPL-3.0 LLM chat client for iPhone, Android, macOS, Windows and Linux with your own API keys, MCP servers and local chat storage. Sources checked.",
-    "twitterDescription": "Kelivo review: free open-source LLM chat client for iPhone and Android with MCP, skills and local chat storage. Sources checked, not hands-on tested.",
+    "metaDescription": "Kelivo review: a free AGPL-3.0 LLM chat app whose workspaces run files and commands in a Linux sandbox on iPhone or Android. Setup, devices, limits.",
+    "twitterDescription": "Kelivo review: free open-source LLM chat for iPhone, Android and desktop with a Linux sandbox on your phone, MCP, skills and local chat storage.",
     "audience": "People who want one free chat app on phone and desktop that works with their own API keys or endpoints, and who want to read the licence and privacy terms before installing.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo is a free, open-source (AGPL-3.0) LLM chat client for iPhone, Android, macOS, Windows and Linux.** It does not run models itself: you connect your own API keys, a supported subscription sign-in or an OpenAI-compatible endpoint, and chats are stored on the device, according to the project. This review is based on the repository, the App Store listing and the privacy policy, not on hands-on testing.",
+    "leadAnswerBlock": "**Kelivo puts a Linux sandbox on your phone: according to the project, the model you chat with can read and edit files and run commands there on iPhone or Android.** It is a free, open-source (AGPL-3.0) LLM chat client for iPhone, Android, macOS, Windows and Linux. You connect your own API keys, a supported subscription sign-in or an OpenAI-compatible endpoint, and chats are stored on the device, according to the project.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Kelivo run AI models on my phone?",
-        "answer": "According to the README, no: Kelivo is a client that connects to model providers or any OpenAI-compatible endpoint, including self-hosted models. Only speech recognition is listed with offline on-device models. Chats are stored locally, and the privacy policy says prompts go to the providers you configure.",
+        "answer": "According to the README, no: Kelivo is a client that connects to model providers or any OpenAI-compatible endpoint, including self-hosted models. Only speech recognition is listed with offline on-device models. Chats are stored locally, and the privacy policy says prompts go to the providers you configure. What does run on your phone is a Linux sandbox: the project says a model bound to a workspace can edit files and run commands there.",
         "bullets": [
           "Free; AGPL-3.0; model and search providers bill separately.",
           "iPhone from the App Store, Android as a GitHub APK, plus macOS, Windows and Linux.",
-          "Version 1.3.10, released on 14 December 2026; last commit on 20 December 2026."
+          "Version 1.3.11, released on 28 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -67,6 +67,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI and Limits",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Set Up Kelivo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware and System Requirements",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Local Models and Your Own Server",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,14 +133,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Providers: OpenAI, Gemini, Claude, DeepSeek, OpenRouter and any OpenAI-compatible endpoint; sign-in with ChatGPT, Grok or Kimi Code accounts.",
           "Agent features: MCP servers, skills and workspaces with shell and file tools; file access outside authorised folders and desktop commands ask for approval, according to the README.",
           "Privacy policy: says the developer collects no personal data and uses no analytics or ad SDKs; prompts go to the providers you configure.",
-          "Latest release read: 1.3.10 (14 December 2026); the last commit is from 20 December 2026."
+          "Latest release: 1.3.11 (28 December 2026)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Kelivo. The facts here come from the repository, the App Store listing and the privacy policy."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get Kelivo",
         "content": [
-          "**Get Kelivo from the App Store on iPhone and iPad, or from GitHub Releases on Android and desktop.** The 1.3.10 release lists Android APKs, an iOS IPA, a macOS DMG, Windows installers and a ZIP, and Linux AppImage, DEB, RPM and tar.gz packages."
+          "**Get Kelivo from the App Store on iPhone and iPad, or from GitHub Releases on Android and desktop.** The 1.3.11 release lists Android APKs, an iOS IPA, a macOS DMG, Windows installers and a ZIP, and Linux AppImage, DEB, RPM and tar.gz packages."
         ],
         "columns": [
           "Item",
@@ -152,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "On Android the app is installed from an APK file on GitHub; PromptQuorum found no Google Play listing on 22 December 2026. A model provider key or endpoint is needed before you can chat."
+        "note": "On Android the app is installed from an APK file on GitHub; a Google Play package page for it was not found on 1 January 2027. A model provider key or endpoint is needed before you can chat."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -164,15 +190,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "Attribute": "Released",
-            "Kelivo": "14 December 2026"
+            "Kelivo": "28 December 2026"
           },
           {
             "Attribute": "Last commit on main",
-            "Kelivo": "20 December 2026"
+            "Kelivo": "28 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -239,11 +265,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up Kelivo",
+        "content": [
+          "**Add a provider first, then chat; the workspace is optional.**"
+        ],
+        "numberedItems": [
+          "Install Kelivo from the App Store (iPhone, iPad) or from [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest).",
+          "Open Settings, then Providers: enter an API key for a preset provider or add your own endpoint, then fetch its model list.",
+          "Pick a model in the input bar and start chatting; web search, MCP servers, tools and reasoning are switched on from the same bar.",
+          "Optional: open Settings, then Workspace & environment, create a workspace and bind it to a chat. On Android, install the Linux environment there first; on iOS it is bundled."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware and System Requirements",
+        "content": [
+          "**The README lists operating-system versions: iOS or iPadOS 15.0, Android 7.0, macOS 12.0 (Apple silicon or Intel), Windows 10 or 11, and Linux x86_64.**"
+        ],
+        "items": [
+          "The chat models run at your provider or server, so the heavy hardware is needed there, not in the app.",
+          "On Linux, install ffmpeg if you use the AppImage or tar.gz build and want video covers."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Models and Your Own Server",
+        "content": [
+          "**Kelivo connects to any OpenAI-compatible endpoint, including self-hosted models, according to the README.**"
+        ],
+        "items": [
+          "Add your server as a custom provider under Settings, then Providers, and fetch its model list.",
+          "Custom headers and an HTTP, HTTPS or SOCKS5 proxy can be set per provider.",
+          "Speech recognition can run with offline on-device models."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Scripts on the go:** create a workspace and let the model write a Python script and run it in the Linux sandbox.",
+          "**A morning briefing:** a scheduled task runs a prompt with a chosen assistant (Android and desktop).",
+          "**Move over:** import your data from Cherry Studio or Chatbox."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Chatting without a provider:** add an API key, an account or an endpoint first.",
+          "**Expecting scheduled tasks on iPhone:** the README marks them for Android and desktop only.",
+          "**Turning off command approval on desktop:** workspace commands there run with your user account's permissions and are not sandboxed."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The privacy policy says Kelivo collects no personal data and that your prompts go to the providers you configure.** PromptQuorum read the policy, the README and the App Store listing on 22 December 2026 and did not inspect network traffic."
+          "**The privacy policy says Kelivo collects no personal data and that your prompts go to the providers you configure.**"
         ],
         "items": [
           "The policy says API keys, settings, chat history and attachments are stored locally on the device, and that the app uses no analytics or third-party advertising SDKs.",
@@ -306,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I use Kelivo with my own server?",
-            "a": "The README says Kelivo supports any OpenAI-compatible endpoint, including self-hosted models, with custom headers and an HTTP, HTTPS or SOCKS5 proxy per provider. PromptQuorum did not test a specific server setup."
+            "a": "The README says Kelivo supports any OpenAI-compatible endpoint, including self-hosted models, with custom headers and an HTTP, HTTPS or SOCKS5 proxy per provider."
           },
           {
             "q": "How do I install Kelivo on Android?",
@@ -323,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Kelivo suits people who want one free chat client on iPhone, Android and desktop that works with their own API keys or endpoints, and who like MCP, skills and workspaces in the same app.",
-          "The reservations: it does not run models itself, Android is installed from a GitHub APK, the privacy policy text read predates several features, no HQ country is stated, and PromptQuorum did not test the app."
+          "Before installing: Kelivo does not run models itself, Android is installed from a GitHub APK, and the privacy policy text predates several features, so check it against what you use."
         ]
       },
       "sources": {
@@ -345,9 +425,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/Chevey339/kelivo",
+    "nugget": {
+      "angle": "Linux sandbox on your phone",
+      "fact": "The README says a model bound to a workspace can read and edit files and run commands inside a Linux sandbox on the phone (PRoot on Android, iSH on iOS).",
+      "sourceUrl": "https://github.com/Chevey339/kelivo",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -355,11 +442,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-de.webp",
-    "title": "Kelivo Test: Quelloffener LLM-Chat-Client für iPhone, Android und Desktop",
-    "seoTitle": "Kelivo Test: Kostenlose LLM-Chat-App für iPhone und Android, AGPL-3.0",
-    "intro": "Kelivo ist ein kostenloser, quelloffener LLM-Chat-Client für iPhone, Android, macOS, Windows und Linux. Sie bringen eigene API-Schlüssel oder einen OpenAI-kompatiblen Endpunkt mit, und Kelivo ergänzt MCP-Server, Skills, Gedächtnis und Workspaces. Der Test behandelt Lizenz, Datenschutzaussagen und was wo läuft.",
-    "metaDescription": "Kelivo ist ein kostenloser LLM-Chat-Client unter AGPL-3.0 für iPhone, Android, macOS, Windows und Linux mit eigenen API-Schlüsseln, MCP-Servern und lokalem Chatspeicher. Quellen geprüft.",
-    "twitterDescription": "Kelivo im Test: kostenloser, quelloffener LLM-Chat-Client für iPhone und Android mit MCP, Skills und lokalem Chatspeicher. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Kelivo Rezension: LLM-Chat mit Linux-Sandbox am Handy",
+    "seoTitle": "Kelivo Rezension: LLM-Chat mit Linux am Handy",
+    "intro": "Kelivo ist ein kostenloser, quelloffener LLM-Chat-Client für iPhone, Android, macOS, Windows und Linux. Sie bringen eigene API-Schlüssel oder einen OpenAI-kompatiblen Endpunkt mit, und Kelivo ergänzt MCP-Server, Skills, Gedächtnis und Workspaces. Diese Rezension behandelt Lizenz, Datenschutzaussagen und was wo läuft.",
+    "metaDescription": "Kelivo Rezension: freie AGPL-3.0-Chat-App, deren Workspaces Dateien und Befehle in einer Linux-Sandbox auf iPhone oder Android nutzen. Mit Einrichtung.",
+    "twitterDescription": "Kelivo Rezension: kostenloser, quelloffener LLM-Chat für iPhone, Android und Desktop mit Linux-Sandbox am Handy, MCP, Skills und lokalen Chats.",
     "audience": "Menschen, die eine kostenlose Chat-App für Handy und Desktop wollen, die mit eigenen API-Schlüsseln oder Endpunkten arbeitet, und die vor der Installation Lizenz und Datenschutzbedingungen lesen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -374,15 +461,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo ist ein kostenloser, quelloffener (AGPL-3.0) LLM-Chat-Client für iPhone, Android, macOS, Windows und Linux.** Er führt keine Modelle selbst aus: Sie verbinden eigene API-Schlüssel, eine unterstützte Abo-Anmeldung oder einen OpenAI-kompatiblen Endpunkt, und Chats werden laut Projekt auf dem Gerät gespeichert. Der Test beruht auf Repository, App-Store-Eintrag und Datenschutzerklärung, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**Kelivo bringt eine Linux-Sandbox aufs Smartphone: Laut Projekt kann das Modell, mit dem Sie chatten, dort auf iPhone oder Android Dateien lesen und bearbeiten und Befehle ausführen.** Kelivo ist ein kostenloser, quelloffener (AGPL-3.0) LLM-Chat-Client für iPhone, Android, macOS, Windows und Linux. Sie verbinden eigene API-Schlüssel, eine Abo-Anmeldung oder einen OpenAI-kompatiblen Endpunkt; Chats werden laut Projekt auf dem Gerät gespeichert.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt Kelivo KI-Modelle auf meinem Handy aus?",
-        "answer": "Laut README nein: Kelivo ist ein Client, der sich mit Modellanbietern oder jedem OpenAI-kompatiblen Endpunkt verbindet, auch mit selbst gehosteten Modellen. Nur die Spracherkennung wird mit Offline-Modellen auf dem Gerät genannt. Chats werden lokal gespeichert, und laut Datenschutzerklärung gehen Prompts an die Anbieter, die Sie einrichten.",
+        "answer": "Laut README nein: Kelivo ist ein Client, der sich mit Modellanbietern oder jedem OpenAI-kompatiblen Endpunkt verbindet, auch mit selbst gehosteten Modellen. Nur die Spracherkennung wird mit Offline-Modellen auf dem Gerät genannt. Chats werden lokal gespeichert, und laut Datenschutzerklärung gehen Prompts an die Anbieter, die Sie einrichten. Auf dem Handy läuft dafür eine Linux-Sandbox: Laut Projekt kann ein an einen Workspace gebundenes Modell dort Dateien bearbeiten und Befehle ausführen.",
         "bullets": [
           "Kostenlos; AGPL-3.0; Modell- und Suchanbieter rechnen separat ab.",
           "iPhone über den App Store, Android als GitHub-APK, dazu macOS, Windows und Linux.",
-          "Version 1.3.10, veröffentlicht am 14. Dezember 2026; letzter Commit am 20. Dezember 2026."
+          "Version 1.3.11, veröffentlicht am 28. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -407,6 +494,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI und Grenzen",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Kelivo einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware- und Systemanforderungen",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Lokale Modelle und eigener Server",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -453,14 +560,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Anbieter: OpenAI, Gemini, Claude, DeepSeek, OpenRouter und jeder OpenAI-kompatible Endpunkt; Anmeldung mit ChatGPT-, Grok- oder Kimi-Code-Konten.",
           "Agent-Funktionen: MCP-Server, Skills und Workspaces mit Shell- und Dateiwerkzeugen; Dateizugriff außerhalb freigegebener Ordner und Desktop-Befehle verlangen laut README eine Freigabe.",
           "Datenschutzerklärung: nennt keine Erhebung personenbezogener Daten durch den Entwickler und keine Analyse- oder Werbe-SDKs; Prompts gehen an die Anbieter, die Sie einrichten.",
-          "Gelesene aktuelle Version: 1.3.10 (14. Dezember 2026); der letzte Commit stammt vom 20. Dezember 2026."
+          "Neueste Version: 1.3.11 (28. Dezember 2026)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Kelivo nicht selbst getestet. Die Angaben stammen aus dem Repository, dem App-Store-Eintrag und der Datenschutzerklärung."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Kelivo bekommen",
         "content": [
-          "**Laden Sie Kelivo auf iPhone und iPad aus dem App Store, auf Android und Desktop von GitHub Releases.** Das Release 1.3.10 enthält Android-APKs, eine iOS-IPA, ein macOS-DMG, Windows-Installer und ZIP sowie Linux-Pakete als AppImage, DEB, RPM und tar.gz."
+          "**Laden Sie Kelivo auf iPhone und iPad aus dem App Store, auf Android und Desktop von GitHub Releases.** Das Release 1.3.11 enthält Android-APKs, eine iOS-IPA, ein macOS-DMG, Windows-Installer und ZIP sowie Linux-Pakete als AppImage, DEB, RPM und tar.gz."
         ],
         "columns": [
           "Angebot",
@@ -492,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "Unter Android wird die App aus einer APK-Datei auf GitHub installiert; PromptQuorum fand am 22. Dezember 2026 keinen Google-Play-Eintrag. Vor dem Chatten wird ein Anbieter-Schlüssel oder Endpunkt benötigt."
+        "note": "Unter Android wird die App aus einer APK-Datei von GitHub installiert; eine Google-Play-Seite dazu war am 1. Januar 2027 nicht zu finden. Vor dem Chatten brauchen Sie einen Anbieter-Schlüssel oder Endpunkt."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -504,15 +617,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "Kelivo": "14. Dezember 2026"
+            "Kelivo": "28. Dezember 2026"
           },
           {
             "Merkmal": "Letzter Commit auf main",
-            "Kelivo": "20. Dezember 2026"
+            "Kelivo": "28. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -579,11 +692,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Kelivo einrichten",
+        "content": [
+          "**Zuerst einen Anbieter hinzufügen, dann chatten; der Workspace ist optional.**"
+        ],
+        "numberedItems": [
+          "Kelivo aus dem App Store (iPhone, iPad) oder von [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest) installieren.",
+          "Einstellungen → Anbieter öffnen, API-Schlüssel für einen voreingestellten Anbieter eingeben oder eigenen Endpunkt anlegen und die Modellliste abrufen.",
+          "Im Eingabefeld ein Modell wählen und chatten; Websuche, MCP-Server, Tools und Reasoning werden dort zugeschaltet.",
+          "Optional: unter Einstellungen → Workspace & Umgebung einen Workspace anlegen und mit einem Chat verbinden. Unter Android zuerst die Linux-Umgebung installieren; bei iOS ist sie enthalten."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware- und Systemanforderungen",
+        "content": [
+          "**Die README nennt Betriebssystemversionen: iOS oder iPadOS 15.0, Android 7.0, macOS 12.0 (Apple Silicon oder Intel), Windows 10 oder 11 und Linux x86_64.**"
+        ],
+        "items": [
+          "Die Chat-Modelle laufen beim Anbieter oder auf Ihrem Server; dort wird die starke Hardware gebraucht, nicht in der App.",
+          "Unter Linux ffmpeg installieren, wenn Sie AppImage oder tar.gz nutzen und Videovorschaubilder möchten."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale Modelle und eigener Server",
+        "content": [
+          "**Kelivo verbindet sich laut README mit jedem OpenAI-kompatiblen Endpunkt, auch mit selbst gehosteten Modellen.**"
+        ],
+        "items": [
+          "Den eigenen Server unter Einstellungen → Anbieter als eigenen Anbieter eintragen und die Modellliste abrufen.",
+          "Eigene Header und ein HTTP-, HTTPS- oder SOCKS5-Proxy sind je Anbieter einstellbar.",
+          "Die Spracherkennung kann mit Offline-Modellen auf dem Gerät laufen."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Skripte unterwegs:** Workspace anlegen und das Modell ein Python-Skript schreiben und in der Linux-Sandbox ausführen lassen.",
+          "**Morgenbriefing:** Eine geplante Aufgabe führt einen Prompt mit einem gewählten Assistenten aus (Android und Desktop).",
+          "**Umsteigen:** Daten aus Cherry Studio oder Chatbox importieren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Chatten ohne Anbieter:** Zuerst API-Schlüssel, Konto oder Endpunkt hinzufügen.",
+          "**Geplante Aufgaben am iPhone erwarten:** Laut README gibt es sie nur für Android und Desktop.",
+          "**Befehlsbestätigung am Desktop abschalten:** Workspace-Befehle laufen dort mit Ihren Benutzerrechten und ohne Sandbox."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Die Datenschutzerklärung sagt, dass Kelivo keine personenbezogenen Daten erhebt und dass Ihre Prompts an die von Ihnen eingerichteten Anbieter gehen.** PromptQuorum hat Erklärung, README und App-Store-Eintrag am 22. Dezember 2026 gelesen und den Netzwerkverkehr nicht geprüft."
+          "**Die Datenschutzerklärung sagt, dass Kelivo keine personenbezogenen Daten erhebt und dass Ihre Prompts an die von Ihnen eingerichteten Anbieter gehen.**"
         ],
         "items": [
           "Laut Erklärung liegen API-Schlüssel, Einstellungen, Chatverlauf und Anhänge lokal auf dem Gerät, und die App nutzt keine Analyse- oder Drittanbieter-Werbe-SDKs.",
@@ -646,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann ich Kelivo mit meinem eigenen Server nutzen?",
-            "a": "Laut README unterstützt Kelivo jeden OpenAI-kompatiblen Endpunkt, auch selbst gehostete Modelle, mit eigenen Headern und einem HTTP-, HTTPS- oder SOCKS5-Proxy je Anbieter. PromptQuorum hat keine bestimmte Server-Einrichtung getestet."
+            "a": "Laut README unterstützt Kelivo jeden OpenAI-kompatiblen Endpunkt, auch selbst gehostete Modelle, mit eigenen Headern und einem HTTP-, HTTPS- oder SOCKS5-Proxy je Anbieter."
           },
           {
             "q": "Wie installiere ich Kelivo unter Android?",
@@ -663,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Kelivo eignet sich für Menschen, die einen kostenlosen Chat-Client für iPhone, Android und Desktop wollen, der mit eigenen API-Schlüsseln oder Endpunkten arbeitet, und die MCP, Skills und Workspaces in derselben App schätzen.",
-          "Die Vorbehalte: Er führt keine Modelle selbst aus, Android wird aus einer GitHub-APK installiert, der gelesene Datenschutztext ist älter als mehrere Funktionen, ein Herkunftsland wird nicht genannt, und PromptQuorum hat die App nicht getestet."
+          "Vor der Installation: Kelivo führt selbst keine Modelle aus, Android wird aus einer GitHub-APK installiert, und der Datenschutztext ist älter als mehrere Funktionen."
         ]
       },
       "sources": {
@@ -687,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -695,11 +862,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-es.webp",
-    "title": "Reseña de Kelivo: cliente de chat LLM de código abierto para iPhone, Android y escritorio",
-    "seoTitle": "Reseña de Kelivo: app de chat LLM gratis para iPhone y Android, AGPL-3.0",
+    "title": "Kelivo: reseña del chat LLM con sandbox Linux en el móvil",
+    "seoTitle": "Kelivo: reseña, chat LLM con Linux en el móvil",
     "intro": "Kelivo es un cliente de chat LLM gratuito y de código abierto para iPhone, Android, macOS, Windows y Linux. Aportas tus propias claves de API o un endpoint compatible con OpenAI, y añade servidores MCP, skills, memoria y espacios de trabajo. Esta reseña cubre la licencia, las declaraciones de privacidad y qué se ejecuta dónde.",
-    "metaDescription": "Kelivo es un cliente de chat LLM gratuito con licencia AGPL-3.0 para iPhone, Android, macOS, Windows y Linux, con tus claves de API, servidores MCP y chats guardados en local. Fuentes comprobadas.",
-    "twitterDescription": "Reseña de Kelivo: cliente de chat LLM gratuito y de código abierto para iPhone y Android con MCP, skills y chats en local. Fuentes comprobadas, sin prueba práctica.",
+    "metaDescription": "Reseña de Kelivo: chat LLM gratuito AGPL-3.0 cuyos espacios de trabajo usan archivos y comandos en un Linux aislado en iPhone o Android.",
+    "twitterDescription": "Reseña de Kelivo: chat LLM gratuito y de código abierto para iPhone, Android y escritorio, con Linux aislado en el móvil, MCP y skills.",
     "audience": "Personas que quieren una app de chat gratuita para móvil y escritorio que funcione con sus propias claves de API o endpoints, y que quieren leer la licencia y las condiciones de privacidad antes de instalar.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -714,15 +881,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo es un cliente de chat LLM gratuito y de código abierto (AGPL-3.0) para iPhone, Android, macOS, Windows y Linux.** No ejecuta modelos por sí mismo: conectas tus claves de API, un inicio de sesión de suscripción compatible o un endpoint compatible con OpenAI, y los chats se guardan en el dispositivo, según el proyecto. Esta reseña se basa en el repositorio, la ficha de la App Store y la política de privacidad, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Kelivo mete un entorno Linux aislado en tu móvil: según el proyecto, el modelo con el que chateas puede leer y editar archivos y ejecutar comandos allí, en iPhone o Android.** Es un cliente de chat LLM gratuito y de código abierto (AGPL-3.0) para iPhone, Android, macOS, Windows y Linux. Conectas tus claves de API, una suscripción compatible o un endpoint compatible con OpenAI, y los chats se guardan en el dispositivo, según el proyecto.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Kelivo ejecuta modelos de IA en mi móvil?",
-        "answer": "Según el README, no: Kelivo es un cliente que se conecta a proveedores de modelos o a cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados. Solo el reconocimiento de voz figura con modelos sin conexión en el dispositivo. Los chats se guardan en local, y la política de privacidad dice que los prompts van a los proveedores que configures.",
+        "answer": "Según el README, no: Kelivo es un cliente que se conecta a proveedores de modelos o a cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados. Solo el reconocimiento de voz figura con modelos sin conexión en el dispositivo. Los chats se guardan en local, y la política de privacidad dice que los prompts van a los proveedores que configures. Lo que sí corre en el móvil es un sandbox Linux: según el proyecto, un modelo vinculado a un espacio de trabajo puede editar archivos y ejecutar comandos allí.",
         "bullets": [
           "Gratis; AGPL-3.0; los proveedores de modelos y búsqueda facturan aparte.",
           "iPhone desde la App Store, Android como APK de GitHub, además de macOS, Windows y Linux.",
-          "Versión 1.3.10, publicada el 14 de diciembre de 2026; último commit el 20 de diciembre de 2026."
+          "Versión 1.3.11, publicada el 28 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -747,6 +914,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA y límites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Configurar Kelivo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware y sistema",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modelos locales y tu propio servidor",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -793,14 +980,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Proveedores: OpenAI, Gemini, Claude, DeepSeek, OpenRouter y cualquier endpoint compatible con OpenAI; inicio de sesión con cuentas de ChatGPT, Grok o Kimi Code.",
           "Funciones de agente: servidores MCP, skills y espacios de trabajo con herramientas de shell y archivos; según el README, el acceso a archivos fuera de las carpetas autorizadas y los comandos de escritorio piden aprobación.",
           "Política de privacidad: dice que el desarrollador no recopila datos personales ni usa SDK de analítica o publicidad; los prompts van a los proveedores que configures.",
-          "Última versión leída: 1.3.10 (14 de diciembre de 2026); el último commit es del 20 de diciembre de 2026."
+          "Última versión: 1.3.11 (28 de diciembre de 2026)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Kelivo en la práctica. Los datos salen del repositorio, la ficha de la App Store y la política de privacidad."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Conseguir Kelivo",
         "content": [
-          "**Descarga Kelivo desde la App Store en iPhone y iPad, o desde las versiones de GitHub en Android y escritorio.** La versión 1.3.10 incluye APK de Android, un IPA de iOS, un DMG de macOS, instaladores y un ZIP de Windows, y paquetes de Linux en AppImage, DEB, RPM y tar.gz."
+          "**Consigue Kelivo en la App Store para iPhone y iPad, o en GitHub Releases para Android y escritorio.** La versión 1.3.11 incluye APK para Android, IPA para iOS, DMG para macOS, instaladores y ZIP para Windows y paquetes Linux AppImage, DEB, RPM y tar.gz."
         ],
         "columns": [
           "Elemento",
@@ -832,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "En Android la app se instala desde un archivo APK de GitHub; PromptQuorum no encontró ficha en Google Play el 22 de diciembre de 2026. Hace falta una clave de proveedor o un endpoint antes de poder chatear."
+        "note": "En Android la app se instala desde un archivo APK de GitHub; el 1 de enero de 2027 no se encontró página en Google Play. Necesitas una clave de proveedor o un endpoint antes de chatear."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -844,15 +1037,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "Atributo": "Publicada",
-            "Kelivo": "14 de diciembre de 2026"
+            "Kelivo": "28 de diciembre de 2026"
           },
           {
             "Atributo": "Último commit en main",
-            "Kelivo": "20 de diciembre de 2026"
+            "Kelivo": "28 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -919,11 +1112,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar Kelivo",
+        "content": [
+          "**Añade primero un proveedor y luego chatea; el espacio de trabajo es opcional.**"
+        ],
+        "numberedItems": [
+          "Instala Kelivo desde la App Store (iPhone, iPad) o desde [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest).",
+          "Abre Ajustes y Proveedores: escribe una clave de API o añade tu endpoint y descarga la lista de modelos.",
+          "Elige un modelo en la barra de entrada; la búsqueda web, los servidores MCP, las herramientas y el razonamiento se activan ahí.",
+          "Opcional: crea un espacio de trabajo en Ajustes, Espacio de trabajo y entorno, y vincúlalo a un chat. En Android instala antes el entorno Linux; en iOS viene incluido."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware y sistema",
+        "content": [
+          "**El README indica versiones de sistema: iOS o iPadOS 15.0, Android 7.0, macOS 12.0 (Apple silicon o Intel), Windows 10 u 11 y Linux x86_64.**"
+        ],
+        "items": [
+          "Los modelos se ejecutan en tu proveedor o servidor; allí hace falta el hardware potente.",
+          "En Linux, instala ffmpeg si usas AppImage o tar.gz y quieres miniaturas de vídeo."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales y tu propio servidor",
+        "content": [
+          "**Según el README, Kelivo se conecta a cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados.**"
+        ],
+        "items": [
+          "Añade tu servidor como proveedor propio en Ajustes, Proveedores, y descarga la lista de modelos.",
+          "Cada proveedor admite cabeceras propias y proxy HTTP, HTTPS o SOCKS5.",
+          "El reconocimiento de voz puede usar modelos sin conexión en el dispositivo."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Scripts fuera de casa:** crea un espacio de trabajo y deja que el modelo escriba y ejecute un script de Python en el Linux aislado.",
+          "**Resumen matinal:** una tarea programada lanza un prompt con el asistente elegido (Android y escritorio).",
+          "**Cambiarte:** importa tus datos de Cherry Studio o Chatbox."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Chatear sin proveedor:** añade antes una clave, una cuenta o un endpoint.",
+          "**Esperar tareas programadas en iPhone:** el README las marca solo para Android y escritorio.",
+          "**Quitar la aprobación de comandos en escritorio:** allí se ejecutan con tus permisos y sin aislamiento."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**La política de privacidad dice que Kelivo no recopila datos personales y que tus prompts van a los proveedores que configures.** PromptQuorum leyó la política, el README y la ficha de la App Store el 22 de diciembre de 2026 y no inspeccionó el tráfico de red."
+          "**La política de privacidad dice que Kelivo no recopila datos personales y que tus prompts van a los proveedores que configures.**"
         ],
         "items": [
           "La política dice que las claves de API, los ajustes, el historial de chat y los adjuntos se guardan en local en el dispositivo, y que la app no usa SDK de analítica ni de publicidad de terceros.",
@@ -986,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo usar Kelivo con mi propio servidor?",
-            "a": "El README dice que Kelivo admite cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados, con cabeceras personalizadas y un proxy HTTP, HTTPS o SOCKS5 por proveedor. PromptQuorum no probó una configuración de servidor concreta."
+            "a": "El README dice que Kelivo admite cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados, con cabeceras personalizadas y un proxy HTTP, HTTPS o SOCKS5 por proveedor."
           },
           {
             "q": "¿Cómo instalo Kelivo en Android?",
@@ -1003,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Kelivo encaja con quien quiere un cliente de chat gratuito para iPhone, Android y escritorio que funcione con sus propias claves de API o endpoints, y valora MCP, skills y espacios de trabajo en la misma app.",
-          "Las reservas: no ejecuta modelos por sí mismo, en Android se instala desde un APK de GitHub, el texto de privacidad leído es anterior a varias funciones, no se indica país de sede y PromptQuorum no probó la app."
+          "Antes de instalar: Kelivo no ejecuta modelos, en Android se instala desde un APK de GitHub y la política de privacidad es anterior a varias funciones."
         ]
       },
       "sources": {
@@ -1027,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1035,11 +1282,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-fr.webp",
-    "title": "Test de Kelivo : client de chat LLM open source pour iPhone, Android et bureau",
-    "seoTitle": "Test de Kelivo : appli de chat LLM gratuite pour iPhone et Android, AGPL-3.0",
-    "intro": "Kelivo est un client de chat LLM gratuit et open source pour iPhone, Android, macOS, Windows et Linux. Vous apportez vos propres clés API ou un point d’accès compatible OpenAI, et il ajoute des serveurs MCP, des skills, une mémoire et des espaces de travail. Ce test couvre la licence, les déclarations de confidentialité et ce qui s’exécute où.",
-    "metaDescription": "Kelivo est un client de chat LLM gratuit sous AGPL-3.0 pour iPhone, Android, macOS, Windows et Linux, avec vos clés API, des serveurs MCP et des conversations stockées en local. Sources vérifiées.",
-    "twitterDescription": "Test de Kelivo : client de chat LLM gratuit et open source pour iPhone et Android avec MCP, skills et stockage local. Sources vérifiées, pas d’essai pratique.",
+    "title": "Kelivo : avis sur le chat LLM avec sandbox Linux sur téléphone",
+    "seoTitle": "Kelivo : avis, chat LLM et sandbox Linux sur mobile",
+    "intro": "Kelivo est un client de chat LLM gratuit et open source pour iPhone, Android, macOS, Windows et Linux. Vous apportez vos propres clés API ou un point d’accès compatible OpenAI, et il ajoute des serveurs MCP, des skills, une mémoire et des espaces de travail. Cet article couvre la licence, les déclarations de confidentialité et ce qui s’exécute où.",
+    "metaDescription": "Avis Kelivo : chat LLM gratuit AGPL-3.0 dont les espaces de travail exécutent fichiers et commandes dans un Linux isolé sur iPhone ou Android.",
+    "twitterDescription": "Avis Kelivo : chat LLM gratuit et open source pour iPhone, Android et ordinateur, avec sandbox Linux sur téléphone, MCP et skills.",
     "audience": "Les personnes qui veulent une appli de chat gratuite sur mobile et ordinateur, fonctionnant avec leurs propres clés API ou points d’accès, et qui souhaitent lire la licence et les conditions de confidentialité avant d’installer.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1054,15 +1301,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo est un client de chat LLM gratuit et open source (AGPL-3.0) pour iPhone, Android, macOS, Windows et Linux.** Il n’exécute pas de modèles lui-même : vous connectez vos clés API, une connexion d’abonnement prise en charge ou un point d’accès compatible OpenAI, et les conversations sont stockées sur l’appareil, selon le projet. Ce test repose sur le dépôt, la fiche de l’App Store et la politique de confidentialité, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Kelivo met un environnement Linux isolé dans votre téléphone : selon le projet, le modèle avec lequel vous discutez peut y lire et modifier des fichiers et lancer des commandes, sur iPhone ou Android.** C’est un client de chat LLM gratuit et open source (AGPL-3.0) pour iPhone, Android, macOS, Windows et Linux. Vous connectez vos clés API, un abonnement pris en charge ou un point d’accès compatible OpenAI, et les conversations restent sur l’appareil, selon le projet.",
     "quickAnswerTop": {
       "fr": {
         "question": "Kelivo exécute-t-il des modèles d’IA sur mon téléphone ?",
-        "answer": "Selon le README, non : Kelivo est un client qui se connecte à des fournisseurs de modèles ou à tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés. Seule la reconnaissance vocale est citée avec des modèles hors ligne sur l’appareil. Les conversations sont stockées en local, et la politique de confidentialité indique que les prompts vont aux fournisseurs que vous configurez.",
+        "answer": "Selon le README, non : Kelivo est un client qui se connecte à des fournisseurs de modèles ou à tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés. Seule la reconnaissance vocale est citée avec des modèles hors ligne sur l’appareil. Les conversations sont stockées en local, et la politique de confidentialité indique que les prompts vont aux fournisseurs que vous configurez. En revanche, un bac à sable Linux tourne sur le téléphone : selon le projet, un modèle lié à un espace de travail peut y modifier des fichiers et exécuter des commandes.",
         "bullets": [
           "Gratuit ; AGPL-3.0 ; les fournisseurs de modèles et de recherche facturent à part.",
           "iPhone via l’App Store, Android en APK GitHub, plus macOS, Windows et Linux.",
-          "Version 1.3.10, publiée le 14 décembre 2026 ; dernier commit le 20 décembre 2026."
+          "Version 1.3.11, publiée le 28 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1087,6 +1334,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA et limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Configurer Kelivo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration requise",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modèles locaux et votre serveur",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1133,14 +1400,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Fournisseurs : OpenAI, Gemini, Claude, DeepSeek, OpenRouter et tout point d’accès compatible OpenAI ; connexion avec des comptes ChatGPT, Grok ou Kimi Code.",
           "Fonctions d’agent : serveurs MCP, skills et espaces de travail avec outils shell et fichiers ; selon le README, l’accès aux fichiers hors des dossiers autorisés et les commandes de bureau demandent une approbation.",
           "Politique de confidentialité : indique que le développeur ne collecte pas de données personnelles et n’utilise ni SDK d’analyse ni SDK publicitaire ; les prompts vont aux fournisseurs que vous configurez.",
-          "Dernière version lue : 1.3.10 (14 décembre 2026) ; le dernier commit date du 20 décembre 2026."
+          "Dernière version : 1.3.11 (28 décembre 2026)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Kelivo en pratique. Les informations proviennent du dépôt, de la fiche App Store et de la politique de confidentialité."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir Kelivo",
         "content": [
-          "**Téléchargez Kelivo depuis l’App Store sur iPhone et iPad, ou depuis les versions GitHub sur Android et ordinateur.** La version 1.3.10 propose des APK Android, un IPA iOS, un DMG macOS, des installeurs et un ZIP Windows, et des paquets Linux AppImage, DEB, RPM et tar.gz."
+          "**Installez Kelivo depuis l’App Store sur iPhone et iPad, ou depuis GitHub Releases sur Android et ordinateur.** La version 1.3.11 propose des APK Android, un IPA iOS, un DMG macOS, des installateurs et un ZIP Windows, et des paquets Linux AppImage, DEB, RPM et tar.gz."
         ],
         "columns": [
           "Élément",
@@ -1172,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "Sur Android, l’appli s’installe depuis un fichier APK sur GitHub ; PromptQuorum n’a trouvé aucune fiche Google Play le 22 décembre 2026. Une clé de fournisseur ou un point d’accès est nécessaire avant de pouvoir discuter."
+        "note": "Sur Android, l’app s’installe à partir d’un fichier APK sur GitHub ; aucune page Google Play n’a été trouvée le 1er janvier 2027. Une clé de fournisseur ou un point d’accès est nécessaire pour discuter."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1184,15 +1457,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "Critère": "Publiée le",
-            "Kelivo": "14 décembre 2026"
+            "Kelivo": "28 décembre 2026"
           },
           {
             "Critère": "Dernier commit sur main",
-            "Kelivo": "20 décembre 2026"
+            "Kelivo": "28 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1259,11 +1532,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurer Kelivo",
+        "content": [
+          "**Ajoutez d’abord un fournisseur, puis discutez ; l’espace de travail est facultatif.**"
+        ],
+        "numberedItems": [
+          "Installez Kelivo depuis l’App Store (iPhone, iPad) ou depuis [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest).",
+          "Ouvrez Réglages puis Fournisseurs : saisissez une clé API ou ajoutez votre point d’accès, puis récupérez la liste des modèles.",
+          "Choisissez un modèle dans la barre de saisie ; recherche web, serveurs MCP, outils et raisonnement s’activent au même endroit.",
+          "Facultatif : créez un espace de travail dans Réglages puis Espace de travail et environnement, et liez-le à une conversation. Sur Android, installez d’abord l’environnement Linux ; sur iOS il est inclus."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration requise",
+        "content": [
+          "**Le README indique les versions de système : iOS ou iPadOS 15.0, Android 7.0, macOS 12.0 (Apple silicon ou Intel), Windows 10 ou 11 et Linux x86_64.**"
+        ],
+        "items": [
+          "Les modèles tournent chez votre fournisseur ou sur votre serveur ; c’est là qu’il faut du matériel puissant.",
+          "Sous Linux, installez ffmpeg avec l’AppImage ou le tar.gz pour les vignettes vidéo."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux et votre serveur",
+        "content": [
+          "**Selon le README, Kelivo se connecte à tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés.**"
+        ],
+        "items": [
+          "Ajoutez votre serveur comme fournisseur personnalisé dans Réglages puis Fournisseurs et récupérez la liste des modèles.",
+          "En-têtes personnalisés et proxy HTTP, HTTPS ou SOCKS5 se règlent par fournisseur.",
+          "La reconnaissance vocale peut utiliser des modèles hors ligne sur l’appareil."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Scripts en mobilité :** créez un espace de travail et laissez le modèle écrire puis exécuter un script Python dans le Linux isolé.",
+          "**Briefing du matin :** une tâche planifiée lance un prompt avec l’assistant choisi (Android et ordinateur).",
+          "**Migrer :** importez vos données de Cherry Studio ou Chatbox."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Discuter sans fournisseur :** ajoutez d’abord une clé API, un compte ou un point d’accès.",
+          "**Attendre les tâches planifiées sur iPhone :** le README les réserve à Android et à l’ordinateur.",
+          "**Désactiver la validation des commandes sur ordinateur :** elles s’exécutent avec vos droits utilisateur, sans isolation."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**La politique de confidentialité indique que Kelivo ne collecte pas de données personnelles et que vos prompts vont aux fournisseurs que vous configurez.** PromptQuorum a lu la politique, le README et la fiche de l’App Store le 22 décembre 2026 et n’a pas inspecté le trafic réseau."
+          "**La politique de confidentialité indique que Kelivo ne collecte pas de données personnelles et que vos prompts vont aux fournisseurs que vous configurez.**"
         ],
         "items": [
           "La politique indique que les clés API, les réglages, l’historique de conversation et les pièces jointes sont stockés en local sur l’appareil, et que l’appli n’utilise ni SDK d’analyse ni SDK publicitaire tiers.",
@@ -1326,7 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je utiliser Kelivo avec mon propre serveur ?",
-            "a": "Le README indique que Kelivo prend en charge tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés, avec des en-têtes personnalisés et un proxy HTTP, HTTPS ou SOCKS5 par fournisseur. PromptQuorum n’a pas testé de configuration de serveur précise."
+            "a": "Le README indique que Kelivo prend en charge tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés, avec des en-têtes personnalisés et un proxy HTTP, HTTPS ou SOCKS5 par fournisseur."
           },
           {
             "q": "Comment installer Kelivo sur Android ?",
@@ -1343,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Kelivo convient à ceux qui veulent un client de chat gratuit pour iPhone, Android et ordinateur, fonctionnant avec leurs propres clés API ou points d’accès, et qui apprécient MCP, les skills et les espaces de travail dans la même appli.",
-          "Les réserves : il n’exécute pas de modèles lui-même, Android s’installe depuis un APK GitHub, le texte de confidentialité lu est antérieur à plusieurs fonctions, aucun pays de siège n’est indiqué et PromptQuorum n’a pas testé l’appli."
+          "Avant d’installer : Kelivo n’exécute aucun modèle lui-même, Android passe par un APK GitHub et la politique de confidentialité est antérieure à plusieurs fonctions."
         ]
       },
       "sources": {
@@ -1367,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1375,11 +1702,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-ja.webp",
-    "title": "Kelivoレビュー：iPhone・Android・デスクトップ対応のオープンソースLLMチャットクライアント",
-    "seoTitle": "Kelivoレビュー：iPhone・Android対応の無料LLMチャットアプリ、AGPL-3.0",
+    "title": "Kelivoレビュー：スマホにLinuxサンドボックスを持つLLMチャット",
+    "seoTitle": "Kelivoレビュー：スマホでLinux、LLMチャット",
     "intro": "Kelivoは、iPhone、Android、macOS、Windows、Linuxに対応した無料のオープンソースLLMチャットクライアントです。自分のAPIキーまたはOpenAI互換エンドポイントを使い、MCPサーバー、スキル、メモリ、ワークスペースを追加できます。このレビューではライセンス、プライバシーに関する記述、処理がどこで動くかを扱います。",
-    "metaDescription": "KelivoはiPhone、Android、macOS、Windows、Linux向けの無料LLMチャットクライアント（AGPL-3.0）。自分のAPIキー、MCPサーバー、端末内のチャット保存に対応。出典確認済み。",
-    "twitterDescription": "Kelivoレビュー：MCP、スキル、端末内保存に対応する、iPhone・Android向けの無料オープンソースLLMチャットクライアント。出典確認済み、実機未検証。",
+    "metaDescription": "Kelivoレビュー：無料のAGPL-3.0 LLMチャットアプリ。ワークスペースでiPhoneやAndroidのLinuxサンドボックス上のファイル操作とコマンド実行が可能。",
+    "twitterDescription": "Kelivoレビュー：iPhone・Android・PC対応の無料オープンソースLLMチャット。スマホ上のLinuxサンドボックス、MCP、スキルに対応。",
     "audience": "自分のAPIキーやエンドポイントで使える無料のチャットアプリを、スマートフォンとデスクトップの両方で使いたい人。インストール前にライセンスとプライバシー条件を読みたい人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1394,15 +1721,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivoは、iPhone、Android、macOS、Windows、Linux向けの無料のオープンソース（AGPL-3.0）LLMチャットクライアントです。** モデルを自分では実行せず、自分のAPIキー、対応するサブスクリプションのサインイン、またはOpenAI互換エンドポイントに接続します。プロジェクトによれば、チャットは端末内に保存されます。このレビューはリポジトリ、App Storeの掲載情報、プライバシーポリシーに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Kelivoはスマホの中にLinuxサンドボックスを用意します。プロジェクトによると、チャット相手のモデルがiPhoneやAndroid上でファイルを読み書きし、コマンドを実行できます。** iPhone、Android、macOS、Windows、Linux向けの無料オープンソース（AGPL-3.0）LLMチャットクライアントです。自分のAPIキー、対応サブスクリプションのサインイン、またはOpenAI互換エンドポイントを接続し、会話はプロジェクトによると端末内に保存されます。",
     "quickAnswerTop": {
       "ja": {
         "question": "KelivoはスマートフォンでAIモデルを実行しますか？",
-        "answer": "READMEによると、いいえ。Kelivoはモデルプロバイダーや、セルフホストのモデルを含むOpenAI互換エンドポイントに接続するクライアントです。端末内のオフラインモデルが挙げられているのは音声認識だけです。チャットは端末内に保存され、プライバシーポリシーによればプロンプトは設定したプロバイダーに送られます。",
+        "answer": "READMEによると、いいえ。Kelivoはモデルプロバイダーや、セルフホストのモデルを含むOpenAI互換エンドポイントに接続するクライアントです。端末内のオフラインモデルが挙げられているのは音声認識だけです。チャットは端末内に保存され、プライバシーポリシーによればプロンプトは設定したプロバイダーに送られます。端末上で動くのはLinuxサンドボックスです。プロジェクトによると、ワークスペースに紐づけたモデルがそこでファイルを編集し、コマンドを実行できます。",
         "bullets": [
           "無料。AGPL-3.0。モデルと検索のプロバイダーの利用料は別途かかります。",
           "iPhoneはApp Store、AndroidはGitHubのAPK。macOS、Windows、Linuxにも対応。",
-          "バージョン1.3.10（2026年12月14日公開）、最終コミットは2026年12月20日。"
+          "バージョン1.3.11、2026年12月28日公開。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1427,6 +1754,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AIと制約",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Kelivoの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェアとOS",
+        "anchor": "hardware"
+      },
+      {
+        "label": "ローカルモデルと自分のサーバー",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1473,14 +1820,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "プロバイダー：OpenAI、Gemini、Claude、DeepSeek、OpenRouter、任意のOpenAI互換エンドポイント。ChatGPT、Grok、Kimi Codeのアカウントでサインイン可能。",
           "エージェント機能：MCPサーバー、スキル、シェルとファイルのツールを使えるワークスペース。READMEによると、許可したフォルダ外のファイルアクセスとデスクトップのコマンドは承認が必要。",
           "プライバシーポリシー：開発者は個人データを収集せず、分析や広告のSDKも使わないと記載。プロンプトは設定したプロバイダーに送られる。",
-          "確認した最新リリース：1.3.10（2026年12月14日）。最新のコミットは2026年12月20日。"
+          "最新版：1.3.11（2026年12月28日）。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはKelivoを実機で検証していません。情報はリポジトリ、App Storeの掲載ページ、プライバシーポリシーによるものです。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Kelivoを入手する",
         "content": [
-          "**KelivoはiPhoneとiPadではApp Storeから、AndroidとデスクトップではGitHubのリリースページから入手します。** 1.3.10のリリースには、AndroidのAPK、iOSのIPA、macOSのDMG、Windowsのインストーラーとzip、LinuxのAppImage、DEB、RPM、tar.gzが並んでいます。"
+          "**KelivoはiPhoneとiPadではApp Storeから、AndroidとデスクトップではGitHubのリリースページから入手します。** 1.3.11のリリースには、AndroidのAPK、iOSのIPA、macOSのDMG、Windowsのインストーラーとzip、LinuxのAppImage、DEB、RPM、tar.gzがあります。"
         ],
         "columns": [
           "項目",
@@ -1512,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "Androidでは、GitHub上のAPKファイルからインストールします。PromptQuorumは2026年12月22日時点でGoogle Playの掲載を見つけられませんでした。チャットするには、モデルプロバイダーのキーまたはエンドポイントが必要です。"
+        "note": "AndroidではGitHubのAPKからインストールします。2027年1月1日時点でGoogle Playのページは見つかりませんでした。チャットにはプロバイダーのキーかエンドポイントが必要です。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1524,15 +1877,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "項目": "公開日",
-            "Kelivo": "2026年12月14日"
+            "Kelivo": "2026年12月28日"
           },
           {
             "項目": "mainの最終コミット",
-            "Kelivo": "2026年12月20日"
+            "Kelivo": "2026年12月28日"
           },
           {
             "項目": "ライセンス",
@@ -1599,11 +1952,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Kelivoの設定手順",
+        "content": [
+          "**まずプロバイダーを追加してからチャットします。ワークスペースは任意です。**"
+        ],
+        "numberedItems": [
+          "App Store（iPhone、iPad）か[GitHubのリリース](https://github.com/Chevey339/kelivo/releases/latest)からインストールします。",
+          "設定の「プロバイダー」でAPIキーを入力するか自分のエンドポイントを追加し、モデル一覧を取得します。",
+          "入力欄でモデルを選びます。ウェブ検索、MCPサーバー、ツール、推論も同じ場所で有効にします。",
+          "任意：設定の「ワークスペースと環境」でワークスペースを作り、会話に紐付けます。AndroidではまずLinux環境を導入します（iOSは同梱）。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェアとOS",
+        "content": [
+          "**READMEの対応OSは、iOS/iPadOS 15.0、Android 7.0、macOS 12.0（AppleシリコンまたはIntel）、Windows 10/11、Linux x86_64です。**"
+        ],
+        "items": [
+          "モデルはプロバイダーや自分のサーバーで動くため、高性能なハードウェアはそちらに必要です。",
+          "LinuxのAppImageやtar.gzで動画サムネイルを出すにはffmpegを入れます。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデルと自分のサーバー",
+        "content": [
+          "**READMEによると、Kelivoはセルフホストのモデルを含むOpenAI互換エンドポイントに接続できます。**"
+        ],
+        "items": [
+          "設定の「プロバイダー」で自分のサーバーを追加し、モデル一覧を取得します。",
+          "プロバイダーごとにカスタムヘッダーとHTTP・HTTPS・SOCKS5プロキシを設定できます。",
+          "音声認識は端末内のオフラインモデルでも動きます。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**外出先でスクリプト：** ワークスペースを作り、モデルにPythonを書かせてLinuxサンドボックスで実行します。",
+          "**朝のまとめ：** 定期タスクで指定アシスタントにプロンプトを実行させます（Androidとデスクトップ）。",
+          "**乗り換え：** Cherry StudioやChatboxのデータを取り込めます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**プロバイダー未設定でチャット：** 先にAPIキー、アカウント、エンドポイントを追加します。",
+          "**iPhoneで定期タスクを期待する：** READMEではAndroidとデスクトップのみです。",
+          "**デスクトップでコマンド承認を切る：** コマンドは自分のユーザー権限で、サンドボックスなしに実行されます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**プライバシーポリシーは、Kelivoは個人データを収集せず、プロンプトは設定したプロバイダーに送られると述べています。** PromptQuorumは2026年12月22日にポリシー、README、App Storeの掲載情報を読みましたが、ネットワーク通信は検査していません。"
+          "**プライバシーポリシーは、Kelivoは個人データを収集せず、プロンプトは設定したプロバイダーに送られると述べています。**"
         ],
         "items": [
           "ポリシーによると、APIキー、設定、チャット履歴、添付ファイルは端末内に保存され、アプリは分析用や第三者広告のSDKを使いません。",
@@ -1666,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "自分のサーバーでKelivoを使えますか？",
-            "a": "READMEによると、Kelivoはセルフホストのモデルを含む任意のOpenAI互換エンドポイントに対応し、プロバイダーごとにカスタムヘッダーとHTTP・HTTPS・SOCKS5プロキシを設定できます。PromptQuorumは特定のサーバー構成は試していません。"
+            "a": "READMEによると、Kelivoはセルフホストのモデルを含む任意のOpenAI互換エンドポイントに対応し、プロバイダーごとにカスタムヘッダーとHTTP・HTTPS・SOCKS5プロキシを設定できます。"
           },
           {
             "q": "AndroidにKelivoをインストールするには？",
@@ -1683,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Kelivoは、自分のAPIキーやエンドポイントで使える無料のチャットクライアントをiPhone、Android、デスクトップで使いたく、MCP、スキル、ワークスペースも同じアプリで使いたい人に向いています。",
-          "注意点：モデルを自分では実行しないこと、AndroidはGitHubのAPKからインストールすること、確認したプライバシーポリシーの本文が複数の機能より古いこと、運営元の国が記載されていないこと、PromptQuorumがアプリを検証していないことです。"
+          "インストール前に：Kelivo自体はモデルを実行せず、AndroidはGitHubのAPKを使い、プライバシーポリシーは複数の機能より古いものです。"
         ]
       },
       "sources": {
@@ -1707,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1715,11 +2122,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-zh.webp",
-    "title": "Kelivo 评测：支持 iPhone、Android 和桌面的开源 LLM 聊天客户端",
-    "seoTitle": "Kelivo 评测：适用于 iPhone 和 Android 的免费 LLM 聊天应用，AGPL-3.0",
+    "title": "Kelivo评测：手机里带Linux沙盒的LLM聊天应用",
+    "seoTitle": "Kelivo评测：手机上带Linux沙盒的LLM聊天",
     "intro": "Kelivo 是适用于 iPhone、Android、macOS、Windows 和 Linux 的免费开源 LLM 聊天客户端。你可以使用自己的 API 密钥或兼容 OpenAI 的接口，并加入 MCP 服务器、技能、记忆和工作区。本评测涵盖许可证、隐私说明，以及哪些部分在哪里运行。",
-    "metaDescription": "Kelivo 是适用于 iPhone、Android、macOS、Windows 和 Linux 的免费 LLM 聊天客户端（AGPL-3.0），支持自己的 API 密钥、MCP 服务器和本地聊天存储。已核对来源。",
-    "twitterDescription": "Kelivo 评测：支持 MCP、技能和本地聊天存储的免费开源 LLM 聊天客户端，适用于 iPhone 和 Android。已核对来源，未实测。",
+    "metaDescription": "Kelivo评测：免费开源（AGPL-3.0）LLM聊天应用，工作区可在iPhone或Android的Linux沙盒中读写文件、执行命令。含设置步骤、系统要求与限制。",
+    "twitterDescription": "Kelivo评测：支持iPhone、Android和桌面的免费开源LLM聊天，手机内置Linux沙盒，支持MCP和技能。",
     "audience": "想要在手机和桌面上使用同一款免费聊天应用、搭配自己的 API 密钥或接口，并希望安装前先阅读许可证和隐私条款的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1734,15 +2141,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo 是适用于 iPhone、Android、macOS、Windows 和 Linux 的免费开源（AGPL-3.0）LLM 聊天客户端。** 它自己不运行模型：你连接自己的 API 密钥、受支持的订阅登录或兼容 OpenAI 的接口，据项目称，聊天记录保存在设备上。本评测依据代码仓库、App Store 页面和隐私政策，并非实测。",
+    "leadAnswerBlock": "**Kelivo在手机里提供一个Linux沙盒：据项目介绍，与你聊天的模型可以在iPhone或Android上读写文件并执行命令。** 它是支持iPhone、Android、macOS、Windows和Linux的免费开源（AGPL-3.0）LLM聊天客户端。接入自己的API密钥、受支持的订阅账号或兼容OpenAI的接口，据项目称聊天记录保存在设备上。",
     "quickAnswerTop": {
       "zh": {
         "question": "Kelivo 会在我的手机上运行 AI 模型吗？",
-        "answer": "据 README，不会：Kelivo 是连接模型服务商或任何兼容 OpenAI 的接口（包括自托管模型）的客户端。只有语音识别被列为带离线设备端模型。聊天记录保存在本地，隐私政策称提示词会发送给你配置的服务商。",
+        "answer": "据 README，不会：Kelivo 是连接模型服务商或任何兼容 OpenAI 的接口（包括自托管模型）的客户端。只有语音识别被列为带离线设备端模型。聊天记录保存在本地，隐私政策称提示词会发送给你配置的服务商。手机上运行的是 Linux 沙盒：据项目介绍，绑定到工作区的模型可以在其中编辑文件并执行命令。",
         "bullets": [
           "免费；AGPL-3.0；模型和搜索服务商另行收费。",
           "iPhone 通过 App Store，Android 使用 GitHub 的 APK，另有 macOS、Windows 和 Linux。",
-          "版本 1.3.10，发布于 2026年12月14日；最近一次提交为 2026年12月20日。"
+          "版本1.3.11，2026年12月28日发布。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1767,6 +2174,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 与限制",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "设置Kelivo",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件与系统要求",
+        "anchor": "hardware"
+      },
+      {
+        "label": "本地模型与自建服务器",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1813,14 +2240,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "服务商：OpenAI、Gemini、Claude、DeepSeek、OpenRouter 和任何兼容 OpenAI 的接口；可用 ChatGPT、Grok 或 Kimi Code 账号登录。",
           "智能体功能：MCP 服务器、技能，以及带 shell 和文件工具的工作区；据 README，访问授权文件夹之外的文件和桌面命令需要批准。",
           "隐私政策：称开发者不收集个人数据，也不使用分析或广告 SDK；提示词会发送给你配置的服务商。",
-          "已读取的最新版本：1.3.10（2026年12月14日）；最近一次提交为 2026年12月20日。"
+          "最新版本：1.3.11（2026年12月28日）。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum未对Kelivo做实机测试。本文信息来自代码仓库、App Store页面和隐私政策。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取 Kelivo",
         "content": [
-          "**在 iPhone 和 iPad 上从 App Store 获取 Kelivo，在 Android 和桌面上从 GitHub 发布页获取。** 1.3.10 版本提供 Android APK、iOS IPA、macOS DMG、Windows 安装程序和 ZIP，以及 Linux 的 AppImage、DEB、RPM 和 tar.gz 包。"
+          "**iPhone和iPad从App Store安装Kelivo，Android和桌面从GitHub Releases下载。** 1.3.11版提供Android APK、iOS IPA、macOS DMG、Windows安装包与ZIP，以及Linux的AppImage、DEB、RPM和tar.gz。"
         ],
         "columns": [
           "项目",
@@ -1852,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "在 Android 上，应用通过 GitHub 上的 APK 文件安装；PromptQuorum 在 2026年12月22日 没有找到 Google Play 页面。开始聊天前需要模型服务商的密钥或接口。"
+        "note": "Android需从GitHub下载APK安装；2027年1月1日未找到Google Play页面。开始聊天前需要提供商密钥或接口地址。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1864,15 +2297,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "项目": "发布日期",
-            "Kelivo": "2026年12月14日"
+            "Kelivo": "2026年12月28日"
           },
           {
             "项目": "main 最近提交",
-            "Kelivo": "2026年12月20日"
+            "Kelivo": "2026年12月28日"
           },
           {
             "项目": "许可",
@@ -1939,11 +2372,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "设置Kelivo",
+        "content": [
+          "**先添加提供商，再开始聊天；工作区为可选项。**"
+        ],
+        "numberedItems": [
+          "从App Store（iPhone、iPad）或[GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest)安装。",
+          "打开设置中的提供商：填写预设提供商的API密钥或添加自己的接口，然后获取模型列表。",
+          "在输入栏选择模型即可聊天；联网搜索、MCP服务器、工具和推理也在此开启。",
+          "可选：在设置的工作区与环境中新建工作区并绑定到对话。Android需先安装Linux环境，iOS已内置。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件与系统要求",
+        "content": [
+          "**README列出的系统版本：iOS/iPadOS 15.0、Android 7.0、macOS 12.0（Apple芯片或Intel）、Windows 10或11、Linux x86_64。**"
+        ],
+        "items": [
+          "模型运行在提供商或你的服务器上，高性能硬件是那一端需要的。",
+          "在Linux上使用AppImage或tar.gz版本时，如需视频封面请安装ffmpeg。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型与自建服务器",
+        "content": [
+          "**据README，Kelivo可连接任何兼容OpenAI的接口，包括自托管模型。**"
+        ],
+        "items": [
+          "在设置的提供商中把自己的服务器添加为自定义提供商并获取模型列表。",
+          "每个提供商可设置自定义请求头和HTTP、HTTPS或SOCKS5代理。",
+          "语音识别可使用设备上的离线模型。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**随时写脚本：** 新建工作区，让模型编写Python脚本并在Linux沙盒中运行。",
+          "**晨间简报：** 定时任务让指定助手执行提示词（Android和桌面）。",
+          "**迁移数据：** 可从Cherry Studio或Chatbox导入。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**未添加提供商就聊天：** 请先添加API密钥、账号或接口。",
+          "**指望iPhone上的定时任务：** README仅标注支持Android和桌面。",
+          "**在桌面端关闭命令确认：** 命令以你的用户权限运行，没有沙盒隔离。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**隐私政策称 Kelivo 不收集个人数据，你的提示词会发送给你配置的服务商。** PromptQuorum 于 2026年12月22日 阅读了政策、README 和 App Store 页面，没有检查网络流量。"
+          "**隐私政策称 Kelivo 不收集个人数据，你的提示词会发送给你配置的服务商。**"
         ],
         "items": [
           "政策称，API 密钥、设置、聊天记录和附件保存在设备本地，应用不使用分析或第三方广告 SDK。",
@@ -2006,7 +2493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "可以把 Kelivo 用于我自己的服务器吗？",
-            "a": "据 README，Kelivo 支持任何兼容 OpenAI 的接口（包括自托管模型），可按服务商设置自定义请求头以及 HTTP、HTTPS 或 SOCKS5 代理。PromptQuorum 没有测试具体的服务器配置。"
+            "a": "据 README，Kelivo 支持任何兼容 OpenAI 的接口（包括自托管模型），可按服务商设置自定义请求头以及 HTTP、HTTPS 或 SOCKS5 代理。"
           },
           {
             "q": "怎样在 Android 上安装 Kelivo？",
@@ -2023,7 +2510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Kelivo 适合想要在 iPhone、Android 和桌面上使用同一款免费聊天客户端、搭配自己的 API 密钥或接口，并希望在同一应用里使用 MCP、技能和工作区的用户。",
-          "保留意见：它自己不运行模型，Android 需从 GitHub 安装 APK，已读取的隐私政策文本早于多项功能，未说明总部国家，PromptQuorum 也没有实测该应用。"
+          "安装前须知：Kelivo本身不运行模型，Android需用GitHub的APK安装，隐私政策文本早于多项功能。"
         ]
       },
       "sources": {
@@ -2047,7 +2534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2055,11 +2542,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-pt.webp",
-    "title": "Análise do Kelivo: cliente de chat LLM de código aberto para iPhone, Android e desktop",
-    "seoTitle": "Análise do Kelivo: app de chat LLM grátis para iPhone e Android, AGPL-3.0",
+    "title": "Kelivo: análise do chat LLM com sandbox Linux no celular",
+    "seoTitle": "Kelivo: análise, chat LLM com Linux no celular",
     "intro": "O Kelivo é um cliente de chat LLM gratuito e de código aberto para iPhone, Android, macOS, Windows e Linux. Você traz suas próprias chaves de API ou um endpoint compatível com OpenAI, e ele acrescenta servidores MCP, skills, memória e espaços de trabalho. Esta análise cobre a licença, as declarações de privacidade e o que roda onde.",
-    "metaDescription": "O Kelivo é um cliente de chat LLM gratuito sob AGPL-3.0 para iPhone, Android, macOS, Windows e Linux, com suas chaves de API, servidores MCP e chats guardados localmente. Fontes conferidas.",
-    "twitterDescription": "Análise do Kelivo: cliente de chat LLM gratuito e de código aberto para iPhone e Android com MCP, skills e armazenamento local. Fontes conferidas, sem teste prático.",
+    "metaDescription": "Análise do Kelivo: chat LLM grátis AGPL-3.0 cujos espaços de trabalho usam arquivos e comandos em um Linux isolado no iPhone ou Android.",
+    "twitterDescription": "Análise do Kelivo: chat LLM grátis e de código aberto para iPhone, Android e desktop, com Linux isolado no celular, MCP e skills.",
     "audience": "Pessoas que querem um app de chat gratuito para celular e desktop que funcione com as próprias chaves de API ou endpoints, e que querem ler a licença e as condições de privacidade antes de instalar.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2074,15 +2561,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Kelivo é um cliente de chat LLM gratuito e de código aberto (AGPL-3.0) para iPhone, Android, macOS, Windows e Linux.** Ele não executa modelos por conta própria: você conecta suas chaves de API, um login de assinatura compatível ou um endpoint compatível com OpenAI, e os chats ficam guardados no dispositivo, segundo o projeto. Esta análise se baseia no repositório, na página da App Store e na política de privacidade, não em testes práticos.",
+    "leadAnswerBlock": "**O Kelivo coloca um ambiente Linux isolado no seu celular: segundo o projeto, o modelo com quem você conversa pode ler e editar arquivos e rodar comandos ali, no iPhone ou no Android.** É um cliente de chat LLM gratuito e de código aberto (AGPL-3.0) para iPhone, Android, macOS, Windows e Linux. Você conecta suas chaves de API, uma assinatura compatível ou um endpoint compatível com OpenAI, e as conversas ficam no aparelho, segundo o projeto.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Kelivo executa modelos de IA no meu celular?",
-        "answer": "Segundo o README, não: o Kelivo é um cliente que se conecta a provedores de modelos ou a qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados. Só o reconhecimento de voz é listado com modelos offline no dispositivo. Os chats ficam guardados localmente, e a política de privacidade diz que os prompts vão para os provedores que você configurar.",
+        "answer": "Segundo o README, não: o Kelivo é um cliente que se conecta a provedores de modelos ou a qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados. Só o reconhecimento de voz é listado com modelos offline no dispositivo. Os chats ficam guardados localmente, e a política de privacidade diz que os prompts vão para os provedores que você configurar. O que roda no celular é um sandbox Linux: segundo o projeto, um modelo ligado a um espaço de trabalho pode editar arquivos e executar comandos ali.",
         "bullets": [
           "Grátis; AGPL-3.0; provedores de modelos e de busca cobram à parte.",
           "iPhone pela App Store, Android como APK do GitHub, além de macOS, Windows e Linux.",
-          "Versão 1.3.10, publicada em 14 de dezembro de 2026; último commit em 20 de dezembro de 2026."
+          "Versão 1.3.11, lançada em 28 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2107,6 +2594,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA e limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Configurar o Kelivo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware e sistema",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modelos locais e o seu servidor",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2153,14 +2660,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Provedores: OpenAI, Gemini, Claude, DeepSeek, OpenRouter e qualquer endpoint compatível com OpenAI; login com contas do ChatGPT, Grok ou Kimi Code.",
           "Recursos de agente: servidores MCP, skills e espaços de trabalho com ferramentas de shell e arquivos; segundo o README, o acesso a arquivos fora das pastas autorizadas e os comandos de desktop pedem aprovação.",
           "Política de privacidade: diz que o desenvolvedor não coleta dados pessoais nem usa SDKs de análise ou publicidade; os prompts vão para os provedores que você configurar.",
-          "Última versão lida: 1.3.10 (14 de dezembro de 2026); o último commit é de 20 de dezembro de 2026."
+          "Versão mais recente: 1.3.11 (28 de dezembro de 2026)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Kelivo na prática. As informações vêm do repositório, da página na App Store e da política de privacidade."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Baixar o Kelivo",
         "content": [
-          "**Baixe o Kelivo na App Store no iPhone e no iPad, ou nas versões do GitHub no Android e no desktop.** A versão 1.3.10 inclui APKs de Android, um IPA de iOS, um DMG de macOS, instaladores e um ZIP de Windows, e pacotes de Linux em AppImage, DEB, RPM e tar.gz."
+          "**Baixe o Kelivo na App Store no iPhone e iPad, ou no GitHub Releases no Android e desktop.** A versão 1.3.11 traz APKs para Android, IPA para iOS, DMG para macOS, instaladores e ZIP para Windows e pacotes Linux AppImage, DEB, RPM e tar.gz."
         ],
         "columns": [
           "Item",
@@ -2192,7 +2705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "No Android o app é instalado a partir de um arquivo APK no GitHub; a PromptQuorum não encontrou página no Google Play em 22 de dezembro de 2026. É preciso uma chave de provedor ou um endpoint antes de conversar."
+        "note": "No Android o app é instalado por um arquivo APK do GitHub; em 1º de janeiro de 2027 não foi encontrada página no Google Play. É preciso uma chave de provedor ou um endpoint antes de conversar."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2204,15 +2717,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "Atributo": "Publicada",
-            "Kelivo": "14 de dezembro de 2026"
+            "Kelivo": "28 de dezembro de 2026"
           },
           {
             "Atributo": "Último commit na main",
-            "Kelivo": "20 de dezembro de 2026"
+            "Kelivo": "28 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2279,11 +2792,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o Kelivo",
+        "content": [
+          "**Adicione primeiro um provedor e depois converse; o espaço de trabalho é opcional.**"
+        ],
+        "numberedItems": [
+          "Instale o Kelivo pela App Store (iPhone, iPad) ou pelo [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest).",
+          "Abra Configurações e Provedores: informe uma chave de API ou adicione seu endpoint e baixe a lista de modelos.",
+          "Escolha um modelo na barra de entrada; busca na web, servidores MCP, ferramentas e raciocínio são ativados ali.",
+          "Opcional: crie um espaço de trabalho em Configurações, Espaço de trabalho e ambiente, e vincule-o a uma conversa. No Android instale antes o ambiente Linux; no iOS ele já vem junto."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware e sistema",
+        "content": [
+          "**O README lista versões de sistema: iOS ou iPadOS 15.0, Android 7.0, macOS 12.0 (Apple silicon ou Intel), Windows 10 ou 11 e Linux x86_64.**"
+        ],
+        "items": [
+          "Os modelos rodam no seu provedor ou servidor; é lá que o hardware forte é necessário.",
+          "No Linux, instale o ffmpeg se usar AppImage ou tar.gz e quiser capas de vídeo."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais e o seu servidor",
+        "content": [
+          "**Segundo o README, o Kelivo se conecta a qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados.**"
+        ],
+        "items": [
+          "Adicione seu servidor como provedor próprio em Configurações, Provedores, e baixe a lista de modelos.",
+          "Cada provedor aceita cabeçalhos próprios e proxy HTTP, HTTPS ou SOCKS5.",
+          "O reconhecimento de fala pode usar modelos offline no aparelho."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Scripts fora de casa:** crie um espaço de trabalho e deixe o modelo escrever e rodar um script Python no Linux isolado.",
+          "**Resumo da manhã:** uma tarefa agendada roda um prompt com o assistente escolhido (Android e desktop).",
+          "**Migrar:** importe seus dados do Cherry Studio ou do Chatbox."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Conversar sem provedor:** adicione antes uma chave, uma conta ou um endpoint.",
+          "**Esperar tarefas agendadas no iPhone:** o README as marca só para Android e desktop.",
+          "**Desligar a aprovação de comandos no desktop:** lá eles rodam com as suas permissões, sem isolamento."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A política de privacidade diz que o Kelivo não coleta dados pessoais e que seus prompts vão para os provedores que você configurar.** A PromptQuorum leu a política, o README e a página da App Store em 22 de dezembro de 2026 e não inspecionou o tráfego de rede."
+          "**A política de privacidade diz que o Kelivo não coleta dados pessoais e que seus prompts vão para os provedores que você configurar.**"
         ],
         "items": [
           "A política diz que chaves de API, configurações, histórico de chat e anexos ficam guardados localmente no dispositivo, e que o app não usa SDKs de análise nem de publicidade de terceiros.",
@@ -2346,7 +2913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso usar o Kelivo com o meu próprio servidor?",
-            "a": "O README diz que o Kelivo aceita qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados, com cabeçalhos personalizados e um proxy HTTP, HTTPS ou SOCKS5 por provedor. A PromptQuorum não testou uma configuração de servidor específica."
+            "a": "O README diz que o Kelivo aceita qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados, com cabeçalhos personalizados e um proxy HTTP, HTTPS ou SOCKS5 por provedor."
           },
           {
             "q": "Como instalo o Kelivo no Android?",
@@ -2363,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Kelivo serve a quem quer um cliente de chat gratuito para iPhone, Android e desktop que funcione com as próprias chaves de API ou endpoints, e valoriza MCP, skills e espaços de trabalho no mesmo app.",
-          "As ressalvas: ele não executa modelos por conta própria, no Android a instalação é por um APK do GitHub, o texto de privacidade lido é anterior a vários recursos, nenhum país de sede é informado e a PromptQuorum não testou o app."
+          "Antes de instalar: o Kelivo não executa modelos, no Android é instalado por um APK do GitHub e a política de privacidade é anterior a várias funções."
         ]
       },
       "sources": {
@@ -2387,7 +2954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2395,11 +2962,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-ar.webp",
-    "title": "مراجعة Kelivo: عميل دردشة LLM مفتوح المصدر لـ iPhone وAndroid وسطح المكتب",
-    "seoTitle": "مراجعة Kelivo: تطبيق دردشة LLM مجاني لـ iPhone وAndroid بترخيص AGPL-3.0",
+    "title": "مراجعة Kelivo: دردشة LLM مع بيئة Linux معزولة على الهاتف",
+    "seoTitle": "مراجعة Kelivo: دردشة LLM وLinux على الهاتف",
     "intro": "Kelivo عميل دردشة LLM مجاني ومفتوح المصدر لأجهزة iPhone وAndroid وmacOS وWindows وLinux. تستخدم مفاتيح API الخاصة بك أو نقطة نهاية متوافقة مع OpenAI، ويضيف خوادم MCP والمهارات والذاكرة ومساحات العمل. تغطي هذه المراجعة الترخيص وبيانات الخصوصية وما يعمل وأين.",
-    "metaDescription": "Kelivo عميل دردشة LLM مجاني بترخيص AGPL-3.0 لأجهزة iPhone وAndroid وmacOS وWindows وLinux، بمفاتيح API الخاصة بك وخوادم MCP وتخزين محلي للمحادثات. تم التحقق من المصادر.",
-    "twitterDescription": "مراجعة Kelivo: عميل دردشة LLM مجاني ومفتوح المصدر لـ iPhone وAndroid مع MCP والمهارات وتخزين محلي للمحادثات. تم التحقق من المصادر دون اختبار عملي.",
+    "metaDescription": "مراجعة Kelivo: تطبيق دردشة LLM مجاني (AGPL-3.0) تتيح مساحات عمله التعامل مع الملفات والأوامر في بيئة Linux معزولة على iPhone أو Android.",
+    "twitterDescription": "مراجعة Kelivo: دردشة LLM مجانية ومفتوحة المصدر لـ iPhone وAndroid وسطح المكتب مع Linux على الهاتف وMCP والمهارات.",
     "audience": "من يريدون تطبيق دردشة مجانيًا للهاتف وسطح المكتب يعمل بمفاتيح API أو نقاط نهاية خاصة بهم، ويريدون قراءة الترخيص وشروط الخصوصية قبل التثبيت.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2414,15 +2981,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo عميل دردشة LLM مجاني ومفتوح المصدر (AGPL-3.0) لأجهزة iPhone وAndroid وmacOS وWindows وLinux.** لا يشغّل النماذج بنفسه: تربط مفاتيح API الخاصة بك أو تسجيل دخول اشتراك مدعومًا أو نقطة نهاية متوافقة مع OpenAI، وتُخزَّن المحادثات على الجهاز بحسب المشروع. تستند هذه المراجعة إلى المستودع وصفحة App Store وسياسة الخصوصية، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يضع Kelivo بيئة Linux معزولة داخل هاتفك: وفق المشروع، يستطيع النموذج الذي تحادثه قراءة الملفات وتعديلها وتنفيذ الأوامر فيها على iPhone أو Android.** وهو عميل دردشة LLM مجاني ومفتوح المصدر (AGPL-3.0) لأجهزة iPhone وAndroid وmacOS وWindows وLinux. تربطه بمفاتيح API الخاصة بك أو تسجيل دخول باشتراك مدعوم أو نقطة نهاية متوافقة مع OpenAI، وتُحفظ المحادثات على الجهاز وفق المشروع.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Kelivo نماذج الذكاء الاصطناعي على هاتفي؟",
-        "answer": "وفق README، لا: Kelivo عميل يتصل بمزودي النماذج أو بأي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا. وحده التعرف على الكلام مذكور بنماذج تعمل دون اتصال على الجهاز. تُخزَّن المحادثات محليًا، وتقول سياسة الخصوصية إن المطالبات تذهب إلى المزودين الذين تضبطهم.",
+        "answer": "وفق README، لا: Kelivo عميل يتصل بمزودي النماذج أو بأي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا. وحده التعرف على الكلام مذكور بنماذج تعمل دون اتصال على الجهاز. تُخزَّن المحادثات محليًا، وتقول سياسة الخصوصية إن المطالبات تذهب إلى المزودين الذين تضبطهم. أما ما يعمل على الهاتف فهو بيئة Linux معزولة: وفق المشروع يستطيع نموذج مرتبط بمساحة عمل تعديل الملفات وتنفيذ الأوامر فيها.",
         "bullets": [
           "مجاني؛ AGPL-3.0؛ يحاسب مزودو النماذج والبحث بشكل منفصل.",
           "iPhone عبر App Store، وAndroid بملف APK من GitHub، إضافةً إلى macOS وWindows وLinux.",
-          "الإصدار 1.3.10، نُشر في 14 ديسمبر 2026؛ وآخر commit في 20 ديسمبر 2026."
+          "الإصدار 1.3.11، صدر في 28 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2447,6 +3014,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الذكاء الاصطناعي والحدود",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "إعداد Kelivo",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد والنظام",
+        "anchor": "hardware"
+      },
+      {
+        "label": "النماذج المحلية وخادمك الخاص",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2493,14 +3080,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "المزودون: OpenAI وGemini وClaude وDeepSeek وOpenRouter وأي نقطة نهاية متوافقة مع OpenAI؛ مع تسجيل دخول بحسابات ChatGPT أو Grok أو Kimi Code.",
           "ميزات الوكيل: خوادم MCP والمهارات ومساحات عمل بأدوات shell وملفات؛ ووفق README يتطلب الوصول إلى ملفات خارج المجلدات المصرّح بها وأوامر سطح المكتب موافقة.",
           "سياسة الخصوصية: تقول إن المطوّر لا يجمع بيانات شخصية ولا يستخدم حزم SDK للتحليلات أو الإعلانات؛ وتذهب المطالبات إلى المزودين الذين تضبطهم.",
-          "آخر إصدار قُرئ: 1.3.10 (14 ديسمبر 2026)؛ وآخر commit في 20 ديسمبر 2026."
+          "أحدث إصدار: 1.3.11 (28 ديسمبر 2026)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق Kelivo عمليًا. المعلومات مأخوذة من المستودع وصفحة App Store وسياسة الخصوصية."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على Kelivo",
         "content": [
-          "**احصل على Kelivo من App Store على iPhone وiPad، أو من صفحة إصدارات GitHub على Android وسطح المكتب.** يتضمن الإصدار 1.3.10 ملفات APK لـ Android وملف IPA لـ iOS وملف DMG لـ macOS ومثبّتات Windows وملف ZIP وحزم Linux بصيغ AppImage وDEB وRPM وtar.gz."
+          "**احصل على Kelivo من App Store على iPhone وiPad، أو من GitHub Releases على Android وسطح المكتب.** يتضمن الإصدار 1.3.11 ملفات APK لنظام Android وملف IPA لنظام iOS وملف DMG لنظام macOS ومثبتات وZIP لنظام Windows وحزم AppImage وDEB وRPM وtar.gz لنظام Linux."
         ],
         "columns": [
           "البند",
@@ -2532,7 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "على Android يُثبَّت التطبيق من ملف APK على GitHub؛ ولم تجد PromptQuorum صفحة في Google Play بتاريخ 22 ديسمبر 2026. يلزم مفتاح مزود أو نقطة نهاية قبل أن تبدأ الدردشة."
+        "note": "على Android يُثبَّت التطبيق من ملف APK على GitHub؛ ولم نعثر على صفحة له في Google Play بتاريخ 1 يناير 2027. تحتاج إلى مفتاح مزود أو نقطة نهاية قبل الدردشة."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2544,15 +3137,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "البند": "تاريخ النشر",
-            "Kelivo": "14 ديسمبر 2026"
+            "Kelivo": "28 ديسمبر 2026"
           },
           {
             "البند": "آخر commit على main",
-            "Kelivo": "20 ديسمبر 2026"
+            "Kelivo": "28 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2619,11 +3212,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Kelivo",
+        "content": [
+          "**أضف مزودًا أولًا ثم ابدأ الدردشة؛ مساحة العمل اختيارية.**"
+        ],
+        "numberedItems": [
+          "ثبّت Kelivo من App Store (iPhone وiPad) أو من [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest).",
+          "افتح الإعدادات ثم المزودين: أدخل مفتاح API أو أضف نقطة النهاية الخاصة بك ثم اجلب قائمة النماذج.",
+          "اختر نموذجًا من شريط الإدخال؛ وفعّل من المكان نفسه البحث في الويب وخوادم MCP والأدوات والاستدلال.",
+          "اختياري: أنشئ مساحة عمل من الإعدادات ثم مساحة العمل والبيئة واربطها بمحادثة. على Android ثبّت بيئة Linux أولًا، وهي مضمّنة في iOS."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد والنظام",
+        "content": [
+          "**يذكر ملف README إصدارات الأنظمة: iOS أو iPadOS 15.0 وAndroid 7.0 وmacOS 12.0 (Apple silicon أو Intel) وWindows 10 أو 11 وLinux x86_64.**"
+        ],
+        "items": [
+          "تعمل النماذج عند المزود أو على خادمك، وهناك يلزم العتاد القوي.",
+          "على Linux ثبّت ffmpeg إذا استخدمت AppImage أو tar.gz وأردت صور مصغرة للفيديو."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية وخادمك الخاص",
+        "content": [
+          "**وفق ملف README، يتصل Kelivo بأي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا.**"
+        ],
+        "items": [
+          "أضف خادمك مزودًا مخصصًا من الإعدادات ثم المزودين واجلب قائمة النماذج.",
+          "يمكن ضبط ترويسات مخصصة ووكيل HTTP أو HTTPS أو SOCKS5 لكل مزود.",
+          "يمكن أن يعمل التعرف على الكلام بنماذج غير متصلة على الجهاز."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**برمجة أثناء التنقل:** أنشئ مساحة عمل ودع النموذج يكتب سكربت Python ويشغّله في بيئة Linux.",
+          "**موجز الصباح:** مهمة مجدولة تنفّذ أمرًا مع المساعد المختار (Android وسطح المكتب).",
+          "**الانتقال:** استورد بياناتك من Cherry Studio أو Chatbox."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**الدردشة دون مزود:** أضف مفتاح API أو حسابًا أو نقطة نهاية أولًا.",
+          "**انتظار المهام المجدولة على iPhone:** يحصرها README في Android وسطح المكتب.",
+          "**إيقاف الموافقة على الأوامر في سطح المكتب:** تعمل هناك بصلاحيات حسابك دون عزل."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**تقول سياسة الخصوصية إن Kelivo لا يجمع بيانات شخصية وإن مطالباتك تذهب إلى المزودين الذين تضبطهم.** قرأت PromptQuorum السياسة وREADME وصفحة App Store في 22 ديسمبر 2026 ولم تفحص حركة الشبكة."
+          "**تقول سياسة الخصوصية إن Kelivo لا يجمع بيانات شخصية وإن مطالباتك تذهب إلى المزودين الذين تضبطهم.**"
         ],
         "items": [
           "تقول السياسة إن مفاتيح API والإعدادات وسجل المحادثات والمرفقات تُخزَّن محليًا على الجهاز، وإن التطبيق لا يستخدم حزم SDK للتحليلات أو لإعلانات الجهات الخارجية.",
@@ -2686,7 +3333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يمكنني استخدام Kelivo مع خادمي الخاص؟",
-            "a": "يقول README إن Kelivo يدعم أي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا، مع ترويسات مخصصة ووكيل HTTP أو HTTPS أو SOCKS5 لكل مزود. لم تختبر PromptQuorum إعداد خادم بعينه."
+            "a": "يقول README إن Kelivo يدعم أي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا، مع ترويسات مخصصة ووكيل HTTP أو HTTPS أو SOCKS5 لكل مزود."
           },
           {
             "q": "كيف أثبّت Kelivo على Android؟",
@@ -2703,7 +3350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Kelivo من يريدون عميل دردشة مجانيًا على iPhone وAndroid وسطح المكتب يعمل بمفاتيح API أو نقاط نهاية خاصة بهم، ويقدّرون MCP والمهارات ومساحات العمل في التطبيق نفسه.",
-          "التحفظات: لا يشغّل النماذج بنفسه، ويُثبَّت على Android من ملف APK على GitHub، ونص سياسة الخصوصية المقروء أقدم من عدة ميزات، ولم تُذكر دولة المقر، ولم تختبر PromptQuorum التطبيق."
+          "قبل التثبيت: لا يشغّل Kelivo النماذج بنفسه، ويُثبَّت على Android من ملف APK من GitHub، ونص سياسة الخصوصية أقدم من عدة ميزات."
         ]
       },
       "sources": {
@@ -2727,7 +3374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2735,11 +3382,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/kelivo-review-hero-ko.webp",
-    "title": "Kelivo 리뷰: iPhone, Android, 데스크톱용 오픈소스 LLM 채팅 클라이언트",
-    "seoTitle": "Kelivo 리뷰: iPhone·Android용 무료 LLM 채팅 앱, AGPL-3.0",
+    "title": "Kelivo 리뷰: 휴대폰 속 Linux 샌드박스를 갖춘 LLM 채팅",
+    "seoTitle": "Kelivo 리뷰: 휴대폰에서 Linux를 쓰는 LLM 채팅",
     "intro": "Kelivo는 iPhone, Android, macOS, Windows, Linux용 무료 오픈소스 LLM 채팅 클라이언트입니다. 본인의 API 키나 OpenAI 호환 엔드포인트를 사용하며 MCP 서버, 스킬, 메모리, 워크스페이스를 더할 수 있습니다. 이 리뷰는 라이선스, 개인정보 관련 설명, 무엇이 어디서 실행되는지를 다룹니다.",
-    "metaDescription": "Kelivo는 iPhone, Android, macOS, Windows, Linux용 무료 LLM 채팅 클라이언트(AGPL-3.0)로, 본인의 API 키, MCP 서버, 기기 내 채팅 저장을 지원합니다. 출처 확인 완료.",
-    "twitterDescription": "Kelivo 리뷰: MCP, 스킬, 기기 내 채팅 저장을 지원하는 iPhone·Android용 무료 오픈소스 LLM 채팅 클라이언트. 출처 확인 완료, 직접 테스트하지 않음.",
+    "metaDescription": "Kelivo 리뷰: 무료 AGPL-3.0 LLM 채팅 앱으로, 워크스페이스가 iPhone이나 Android의 Linux 샌드박스에서 파일과 명령을 다룹니다. 설정과 제한 안내.",
+    "twitterDescription": "Kelivo 리뷰: iPhone, Android, 데스크톱용 무료 오픈소스 LLM 채팅. 휴대폰 속 Linux 샌드박스, MCP, 스킬 지원.",
     "audience": "휴대폰과 데스크톱에서 본인의 API 키나 엔드포인트로 쓸 수 있는 무료 채팅 앱을 원하고, 설치 전에 라이선스와 개인정보 조건을 읽고 싶은 사람.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2754,15 +3401,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Kelivo는 iPhone, Android, macOS, Windows, Linux용 무료 오픈소스(AGPL-3.0) LLM 채팅 클라이언트입니다.** 모델을 직접 실행하지 않고, 본인의 API 키, 지원되는 구독 로그인 또는 OpenAI 호환 엔드포인트에 연결합니다. 프로젝트에 따르면 채팅은 기기에 저장됩니다. 이 리뷰는 저장소, App Store 페이지, 개인정보 처리방침을 바탕으로 하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Kelivo는 휴대폰 안에 Linux 샌드박스를 제공합니다. 프로젝트에 따르면 대화 중인 모델이 iPhone이나 Android에서 파일을 읽고 수정하며 명령을 실행할 수 있습니다.** iPhone, Android, macOS, Windows, Linux용 무료 오픈소스(AGPL-3.0) LLM 채팅 클라이언트입니다. 본인의 API 키, 지원되는 구독 계정 로그인 또는 OpenAI 호환 엔드포인트를 연결하며, 프로젝트에 따르면 채팅은 기기에 저장됩니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Kelivo는 내 휴대폰에서 AI 모델을 실행하나요?",
-        "answer": "README에 따르면 아닙니다. Kelivo는 모델 제공업체나 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트에 연결하는 클라이언트입니다. 기기 내 오프라인 모델이 명시된 것은 음성 인식뿐입니다. 채팅은 로컬에 저장되며, 개인정보 처리방침은 프롬프트가 설정한 제공업체로 전송된다고 밝힙니다.",
+        "answer": "README에 따르면 아닙니다. Kelivo는 모델 제공업체나 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트에 연결하는 클라이언트입니다. 기기 내 오프라인 모델이 명시된 것은 음성 인식뿐입니다. 채팅은 로컬에 저장되며, 개인정보 처리방침은 프롬프트가 설정한 제공업체로 전송된다고 밝힙니다. 휴대폰에서 실제로 실행되는 것은 Linux 샌드박스입니다. 프로젝트에 따르면 워크스페이스에 연결한 모델이 그곳에서 파일을 편집하고 명령을 실행할 수 있습니다.",
         "bullets": [
           "무료, AGPL-3.0. 모델·검색 제공업체 비용은 별도 청구됩니다.",
           "iPhone은 App Store, Android는 GitHub APK이며 macOS, Windows, Linux도 지원합니다.",
-          "버전 1.3.10(2026년 12월 14일 공개), 마지막 커밋은 2026년 12월 20일."
+          "버전 1.3.11, 2026년 12월 28일 출시."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2787,6 +3434,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI와 한계",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Kelivo 설정하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 및 시스템 요구 사항",
+        "anchor": "hardware"
+      },
+      {
+        "label": "로컬 모델과 자체 서버",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2833,14 +3500,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "제공업체: OpenAI, Gemini, Claude, DeepSeek, OpenRouter와 모든 OpenAI 호환 엔드포인트. ChatGPT, Grok, Kimi Code 계정으로 로그인 가능.",
           "에이전트 기능: MCP 서버, 스킬, shell·파일 도구가 있는 워크스페이스. README에 따르면 허가된 폴더 밖의 파일 접근과 데스크톱 명령은 승인이 필요.",
           "개인정보 처리방침: 개발자가 개인 데이터를 수집하지 않고 분석·광고 SDK도 쓰지 않는다고 밝힘. 프롬프트는 설정한 제공업체로 전송됨.",
-          "확인한 최신 릴리스: 1.3.10(2026년 12월 14일). 마지막 커밋은 2026년 12월 20일."
+          "최신 버전: 1.3.11(2026년 12월 28일)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Kelivo를 직접 테스트하지 않았습니다. 이 내용은 저장소, App Store 페이지, 개인정보 처리방침을 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Kelivo 받기",
         "content": [
-          "**iPhone과 iPad에서는 App Store에서, Android와 데스크톱에서는 GitHub 릴리스 페이지에서 Kelivo를 받습니다.** 1.3.10 릴리스에는 Android APK, iOS IPA, macOS DMG, Windows 설치 프로그램과 ZIP, Linux AppImage·DEB·RPM·tar.gz 패키지가 있습니다."
+          "**iPhone과 iPad는 App Store에서, Android와 데스크톱은 GitHub Releases에서 Kelivo를 받습니다.** 1.3.11 릴리스에는 Android APK, iOS IPA, macOS DMG, Windows 설치 파일과 ZIP, Linux AppImage, DEB, RPM, tar.gz가 있습니다."
         ],
         "columns": [
           "항목",
@@ -2872,7 +3545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[Kelivo privacy policy](https://kelivo.psycheas.top/privacy-policy)"
           }
         ],
-        "note": "Android에서는 GitHub의 APK 파일로 설치합니다. PromptQuorum은 2026년 12월 22일 기준으로 Google Play 페이지를 찾지 못했습니다. 채팅하려면 모델 제공업체 키나 엔드포인트가 필요합니다."
+        "note": "Android에서는 GitHub의 APK 파일로 설치합니다. 2027년 1월 1일 기준 Google Play 페이지는 찾지 못했습니다. 채팅하려면 제공업체 키나 엔드포인트가 필요합니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2884,15 +3557,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Kelivo": "1.3.10"
+            "Kelivo": "1.3.11"
           },
           {
             "항목": "공개일",
-            "Kelivo": "2026년 12월 14일"
+            "Kelivo": "2026년 12월 28일"
           },
           {
             "항목": "main 마지막 커밋",
-            "Kelivo": "2026년 12월 20일"
+            "Kelivo": "2026년 12월 28일"
           },
           {
             "항목": "라이선스",
@@ -2959,11 +3632,65 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Kelivo 설정하기",
+        "content": [
+          "**먼저 제공업체를 추가한 뒤 채팅합니다. 워크스페이스는 선택 사항입니다.**"
+        ],
+        "numberedItems": [
+          "App Store(iPhone, iPad) 또는 [GitHub Releases](https://github.com/Chevey339/kelivo/releases/latest)에서 설치합니다.",
+          "설정의 제공업체에서 API 키를 입력하거나 직접 엔드포인트를 추가한 뒤 모델 목록을 가져옵니다.",
+          "입력 표시줄에서 모델을 고릅니다. 웹 검색, MCP 서버, 도구, 추론도 같은 곳에서 켭니다.",
+          "선택: 설정의 워크스페이스 및 환경에서 워크스페이스를 만들고 대화에 연결합니다. Android는 먼저 Linux 환경을 설치하고, iOS는 기본 포함입니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 및 시스템 요구 사항",
+        "content": [
+          "**README에 나온 OS 버전은 iOS/iPadOS 15.0, Android 7.0, macOS 12.0(Apple silicon 또는 Intel), Windows 10 또는 11, Linux x86_64입니다.**"
+        ],
+        "items": [
+          "모델은 제공업체나 사용자 서버에서 실행되므로 고성능 하드웨어는 그쪽에 필요합니다.",
+          "Linux에서 AppImage나 tar.gz를 쓰며 동영상 표지가 필요하면 ffmpeg를 설치합니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델과 자체 서버",
+        "content": [
+          "**README에 따르면 Kelivo는 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트에 연결됩니다.**"
+        ],
+        "items": [
+          "설정의 제공업체에서 자체 서버를 사용자 지정 제공업체로 추가하고 모델 목록을 가져옵니다.",
+          "제공업체별로 사용자 지정 헤더와 HTTP, HTTPS, SOCKS5 프록시를 설정할 수 있습니다.",
+          "음성 인식은 기기의 오프라인 모델로도 동작합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "items": [
+          "**이동 중 스크립트:** 워크스페이스를 만들고 모델이 Python 스크립트를 작성해 Linux 샌드박스에서 실행하게 합니다.",
+          "**아침 브리핑:** 예약 작업이 선택한 어시스턴트로 프롬프트를 실행합니다(Android, 데스크톱).",
+          "**이전:** Cherry Studio나 Chatbox의 데이터를 가져올 수 있습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**제공업체 없이 채팅하기:** 먼저 API 키, 계정 또는 엔드포인트를 추가하세요.",
+          "**iPhone에서 예약 작업 기대하기:** README는 Android와 데스크톱만 지원한다고 표시합니다.",
+          "**데스크톱에서 명령 승인 끄기:** 명령은 사용자 계정 권한으로 샌드박스 없이 실행됩니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개인정보 처리방침은 Kelivo가 개인 데이터를 수집하지 않으며 프롬프트가 설정한 제공업체로 전송된다고 밝힙니다.** PromptQuorum은 2026년 12월 22일에 방침, README, App Store 페이지를 읽었으며 네트워크 트래픽은 검사하지 않았습니다."
+          "**개인정보 처리방침은 Kelivo가 개인 데이터를 수집하지 않으며 프롬프트가 설정한 제공업체로 전송된다고 밝힙니다.**"
         ],
         "items": [
           "방침에 따르면 API 키, 설정, 채팅 기록, 첨부 파일은 기기에 로컬로 저장되며 앱은 분석용이나 제3자 광고 SDK를 쓰지 않습니다.",
@@ -3026,7 +3753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "제 서버에서 Kelivo를 쓸 수 있나요?",
-            "a": "README에 따르면 Kelivo는 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트를 지원하고, 제공업체별로 사용자 지정 헤더와 HTTP·HTTPS·SOCKS5 프록시를 설정할 수 있습니다. PromptQuorum은 특정 서버 구성을 테스트하지 않았습니다."
+            "a": "README에 따르면 Kelivo는 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트를 지원하고, 제공업체별로 사용자 지정 헤더와 HTTP·HTTPS·SOCKS5 프록시를 설정할 수 있습니다."
           },
           {
             "q": "Android에 Kelivo를 어떻게 설치하나요?",
@@ -3043,7 +3770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Kelivo는 본인의 API 키나 엔드포인트로 쓰는 무료 채팅 클라이언트를 iPhone, Android, 데스크톱에서 쓰고 싶고, MCP·스킬·워크스페이스도 같은 앱에서 쓰고 싶은 사용자에게 맞습니다.",
-          "유의할 점: 모델을 직접 실행하지 않고, Android는 GitHub APK로 설치하며, 확인한 개인정보 방침 본문이 여러 기능보다 오래되었고, 본사 국가가 명시되어 있지 않으며, PromptQuorum이 앱을 테스트하지 않았습니다."
+          "설치 전 확인: Kelivo는 모델을 직접 실행하지 않고, Android는 GitHub APK로 설치하며, 개인정보 처리방침은 여러 기능보다 이전에 작성되었습니다."
         ]
       },
       "sources": {

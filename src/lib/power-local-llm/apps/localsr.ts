@@ -3,14 +3,14 @@
 // Sources read 2026-12-22: localsr.com (home, download, models, privacy, terms and licence, release notes, help, mobile page, guide), github.com/HerRei/local-upscale (README, GitHub API, releases v0.7.4-beta to v0.6.3-beta
 // and mobile-v1.1.0, commits), App Store lookup (id6837801876).
 // Notes:
-// - Not an LLM app: 41 specialised upscaling / restoration networks (only the Edit mode takes a prompt). Same layer as chaiNNer and Real-ESRGAN, so editing-upscaling, no compare segment, no platform roundup (not a chat/LLM app).
+// - Not an LLM app: 55 specialised (website read 2027-01-01) upscaling / restoration networks (only the Edit mode takes a prompt). Same layer as chaiNNer and Real-ESRGAN, so editing-upscaling, no compare segment, no platform roundup (not a chat/LLM app).
 // - Locality 'local': models run on the user's CPU/GPU/Neural Engine; models download only when chosen (SHA-256 pinned) and then run offline. Privacy page lists the desktop app's connections: update check, optional daily anonymous count,
 //   downloads; crash reports stay local. Phone apps make no network requests (privacy page). No network capture, not tested.
 // - Licence: AGPL-3.0 (desktop, from 0.7.0, with LICENSE-EXCEPTIONS for GPU runtimes; GitHub API spdx AGPL-3.0). Versions up to 0.6.4, the phone app and Lightroom/Photoshop plugins MIT. Models keep their own licences (PolyForm Shield, FLUX Kommunity for one edit model).
 // - Price: free (website, terms; phone apps have no in-app purchases).
 // - HQ: CH. Privacy page: "Hermes Reisner, Basel, Switzerland ... is responsible for the processing described here".
-// - Desktop labelled beta (v0.7.4-beta); Windows installers not code-signed (download page, help). Repository created 2026-08-06.
-// Last upstream update: 2026-12-13 (newest commit on main; latest desktop release v0.7.4-beta 2026-12-11) -> NOT stale.
+// - Desktop labelled beta (v0.8.4-beta); Windows installers not code-signed (download page, help). Repository created 2026-08-06.
+// Last upstream update: 2027-01-01 (latest desktop release v0.8.4-beta, GitHub releases read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -41,9 +41,9 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux', 'ios', 'android'],
   installEvidence: 'localsr.com/download (read 2026-12-22): macOS .dmg (Apple silicon, macOS 14+, also brew install --cask localsr), Windows .exe (not code-signed), Linux AppImage or .deb; the app then offers a GPU engine as a second download. Phone apps: App Store (iOS 27+) and Android .apk (Android 10+).',
-  lastUpstreamUpdate: '2026-12-13',
-  lastUpstreamUpdateSource: 'https://github.com/HerRei/local-upscale/commits/main',
-  pqReview: { date: '2026-12-22', version: '0.7.4-beta', versionSourceUrl: 'https://github.com/HerRei/local-upscale/releases/tag/v0.7.4-beta' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/HerRei/local-upscale/releases/tag/v0.8.4-beta',
+  pqReview: { date: '2027-01-01', version: '0.8.4-beta', versionSourceUrl: 'https://github.com/HerRei/local-upscale/releases/tag/v0.8.4-beta' },
   tagline: {
     en: 'Free open-source AI image and video upscaler for Mac, Windows and Linux (AGPL-3.0, beta) with iPhone and Android apps; models run offline on your own computer, no account and no upload according to the maker',
     de: 'Kostenloser Open-Source-KI-Upscaler für Bild und Video unter Mac, Windows und Linux (AGPL-3.0, Beta) mit Apps für iPhone und Android; die Modelle laufen offline auf Ihrem Computer, laut Entwickler ohne Konto und ohne Upload',

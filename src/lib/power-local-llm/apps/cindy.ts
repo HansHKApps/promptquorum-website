@@ -49,11 +49,11 @@ export const app: ToolRecord = {
   reviewSlug: 'cindy-review',
   pqReview: {
     date: '2026-12-23',
-    version: '0.1.200',
-    versionSourceUrl: 'https://github.com/makecindy/cindy/releases/tag/v0.1.200',
+    version: '0.1.218',
+    versionSourceUrl: 'https://github.com/makecindy/cindy/releases/tag/v0.1.218',
   },
   verdict: 'Best for people who want one app for Claude Code, Codex and Pi across desktop and phone and are willing to try local models while they are labelled beta; official builds send usage analytics unless switched off, the backend is not in the repository and PromptQuorum did not test it hands-on.',
   lastVerifiedDate: '2026-12-23',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API: last push 2026-12-23, stable release v0.1.200 on 2026-12-22, beta v0.1.202-beta on 2026-12-23
+  lastUpstreamUpdate: '2027-01-01', // GitHub API: last push 2027-01-01, stable release v0.1.218 on 2026-12-31
   lastUpstreamUpdateSource: 'https://github.com/makecindy/cindy',
 }

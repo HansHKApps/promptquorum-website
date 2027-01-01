@@ -1,7 +1,7 @@
-// Nod Review: Open-Source Personal Agent With Its Own Computer
+// Nod Review: a personal agent that asks before it acts
 // Slug: nod-review
 // Companion to: hermes-agent-review, agent-zero-review, browser-use-review
-// Sources (all read 2026-12-25, no hands-on testing): github.com/n8n-io/nod (README, Apache-2.0, nod-v0.11.4 release and assets),
+// Sources (first read 2026-12-25, re-read 2027-01-01, no hands-on testing): github.com/n8n-io/nod (README, Apache-2.0, nod-v0.11.4 release and assets),
 // nod.n8n.io/docs (what-is-nod, install-desktop, trust/privacy, connect/local-models, connect/models, use/browser, trust/approvals),
 // n8n.io/legal/privacy, n8n.io/imprint (n8n GmbH, Berlin), n8n.io/legal/nod-terms-of-use (governing law England and Wales: conflicting country, so no HQ flag).
 // Free app, no vendor prices: no currency note. Flagged to the owner: documented experimental Claude-plan sign-in and ChatGPT sign-in, and CAPTCHA attempts in the browser.
@@ -11,13 +11,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://nod.n8n.io",
     "nugget": {
-      "angle": "it shares usage data with n8n by default",
-      "fact": "The privacy page says usage sharing starts on for new owners and sends feature use, task types, failures and onboarding answers to n8n, and that managed app calls pass through n8n’s connection service and Composio; it can be turned off in Settings, Privacy and data.",
-      "sourceUrl": "https://nod.n8n.io/docs/trust/privacy/",
-      "readDate": "2026-12-25"
+      "angle": "asks before it sends, posts or deletes anything you did not ask for",
+      "fact": "The docs say Nod is designed to check with you before it sends, posts or deletes anything you did not ask for; an AI model makes the call, and Vault fills saved secrets without returning them to the model.",
+      "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -25,11 +25,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Nod Review: Open-Source Personal Agent With Its Own Computer",
-    "seoTitle": "Before You Install Nod: It Shares Usage Data by Default",
-    "intro": "Nod is an Apache-2.0 personal agent from the team behind n8n that works in its own Linux workspace and browser, connects to your apps and asks before it acts for you, with the model you choose. This review reflects the project’s README, documentation, privacy page and the Nod desktop 0.11.4 release of 24 December 2026, as checked on 25 December 2026; PromptQuorum has not installed or tested it.",
-    "metaDescription": "Nod, the open-source agent from n8n, runs on your computer, but usage sharing is on by default and a local model needs tool calls. Facts and limits.",
-    "twitterDescription": "Nod, the open-source agent from n8n, runs on your computer, but usage sharing is on by default and a local model needs tool calls. Facts and limits.",
+    "title": "Nod Review: A Personal Agent That Asks Before It Acts",
+    "seoTitle": "Nod Review: A Personal Agent That Asks Before It Acts",
+    "intro": "Nod comes from the team behind n8n. It has its own Linux workspace and browser, connects to apps such as Gmail and Slack, runs scheduled tasks and checks with you before consequential actions. This review covers setup, local models, privacy and alternatives, based on desktop 0.11.4 of 24 December 2026.",
+    "metaDescription": "Nod review: free Apache-2.0 agent by n8n with its own browser and Linux workspace. It asks before unrequested sends or deletes. Setup and local models.",
+    "twitterDescription": "Nod review: free Apache-2.0 agent by n8n with its own browser and Linux workspace. It asks before unrequested sends or deletes. Setup and local models.",
     "audience": "People who want a personal agent that runs on their own computer and need to know what leaves it, which models work, how mature it is and what it costs.",
     "readTime": "8 min read",
     "educationalLevel": "Intermediate",
@@ -49,11 +49,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod (desktop version 0.11.4, released 24 December 2026) is a free, Apache-2.0 personal agent that runs on your computer, uses its own Linux workspace and browser, and sends model requests to the provider you choose or to a local server such as Ollama.** The statements about Nod come from the project’s repository and documentation; PromptQuorum has not installed or tested it.",
+    "leadAnswerBlock": "**Nod is a free, Apache-2.0 personal agent by n8n that works in its own browser and Linux workspace and is designed to ask before it sends, posts or deletes anything you did not ask for.** Per its documentation, saved passwords are filled on websites without being returned to the model. It runs on your computer or your server, with a cloud model you choose or a local one such as Ollama.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Nod keep my data on my computer?",
-        "answer": "Per its documentation, your files, memory and saved logins stay on the machine that runs Nod, but your model provider receives what each task needs, app connections go through a service that n8n hosts by default, and basic usage data goes to n8n unless you turn it off.",
+        "question": "What makes Nod different?",
+        "answer": "Nod does errands in its own browser and workspace and is designed to check with you before it sends, posts or deletes anything you did not ask for. Per its privacy page, passwords saved in its Vault are filled without being returned to the model.",
         "bullets": [
           "Free and open source; you pay your own model provider, or nothing with a local model.",
           "Desktop app for macOS, Windows 11 and a Linux preview; also runs from source or on a server.",
@@ -69,10 +69,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Before You Install Nod",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "What Is Nod?",
         "anchor": "what-is-nod"
       },
@@ -81,20 +77,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Nod",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "What You Need",
         "anchor": "requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
       },
       {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
       },
       {
-        "label": "Privacy and Network Use",
-        "anchor": "privacy"
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Privacy and Network Use",
+        "anchor": "privacy"
       },
       {
         "label": "Competitors and Alternatives",
@@ -133,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: desktop 0.11.4 was released on 24 December 2026 and the repository was created on 25 September 2026, so it is very active but only three months old; no stale-project warning applies.",
+          "Maintenance: desktop 0.11.4 was released on 24 December 2026 and the repository has commits from 31 December 2026; it was created on 25 September 2026.",
           "License: Apache-2.0, per the repository.",
           "Cost: free; you bring and pay for your own model provider.",
           "Models: OpenAI, Anthropic, Gemini and 20+ other providers, or a local OpenAI-compatible server such as Ollama.",
@@ -142,22 +150,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not installed, tested or benchmarked Nod. Statements below are the project’s own."
+            "text": "PromptQuorum has not installed or tested Nod. This review relies on the repository, releases and documentation, read on 1 January 2027; statements about how Nod behaves are the project’s own."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Before You Install Nod",
-        "content": "**Nod runs on your computer, but usage data goes to n8n by default for new users, your model provider sees what each task needs, and the maker calls it an early preview.**",
-        "items": [
-          "What a quick install does not show: per the [privacy page](https://nod.n8n.io/docs/trust/privacy/), usage sharing starts on for new owners and can be turned off under Settings, Privacy and data; app connections go through a connection service that n8n hosts by default.",
-          "Known limit: a local model must support tool calls and offer at least 64,000 tokens of context, and the safety check uses that model at its lowest reasoning setting by default, per the [local models guide](https://nod.n8n.io/docs/connect/local-models/).",
-          "Be careful: the [maker says](https://nod.n8n.io/docs/get-started/what-is-nod/) to expect rough edges and breaking changes, and that its safety check is a model’s judgement and can be wrong. Pick a capable model and read what Nod proposes before you approve it.",
-          "Alternatives: [Hermes Agent](/power-local-llm/hermes-agent-review), [Agent Zero](/power-local-llm/agent-zero-review) or [Browser Use](/power-local-llm/browser-use-review).",
-          "What this page adds: what leaves your computer, which models work, the install requirements and what the sources leave unconfirmed."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested Nod."
       },
       "overview": {
         "id": "what-is-nod",
@@ -207,7 +202,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Download": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "Per the [install guide](https://nod.n8n.io/docs/get-started/install-desktop/), Windows shows n8n GmbH as the publisher and Mac and Windows update automatically. PromptQuorum did not download any file."
+        "note": "Per the [install guide](https://nod.n8n.io/docs/get-started/install-desktop/), Windows shows n8n GmbH as the publisher (SmartScreen can still warn about a new release), and Mac and Windows update automatically."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "How to Set Up Nod",
+        "content": [
+          "**On a Mac, download the DMG, open Nod and let it set up its runtime; then connect a model.**"
+        ],
+        "numberedItems": [
+          "Download the installer for your system (table above): Apple silicon or Intel DMG, Windows x64 installer or Linux Flatpak.",
+          "Open Nod and choose Get started for a local assistant, or Connect to a server.",
+          "Wait while Nod downloads its runtime (about 1.8 GB on a Mac); keep the internet on.",
+          "Add a model under Settings, Models: an API key, a plan sign-in or your own server.",
+          "Review Settings, Privacy & data, then connect the apps you want under Apps."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -243,11 +252,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "content": [
+          "**Nod can use a model on your own computer or any OpenAI-compatible server.**"
+        ],
+        "items": [
+          "Supported in the [local models guide](https://nod.n8n.io/docs/connect/local-models/): Ollama, LM Studio, vLLM and llama.cpp.",
+          "The model needs tool calls and at least 64,000 tokens of context.",
+          "Ollama example: pull `gpt-oss:20b`, start with `OLLAMA_CONTEXT_LENGTH=65536 ollama serve`, and use `http://localhost:11434/v1` in Nod.",
+          "Your chat requests go to the address you enter; you can choose a separate action checker for the safety check."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**Every item below comes from the README or the project’s documentation; none has been tested.**"
+          "**These features come from the README and the project’s documentation.**"
         ],
         "items": [
           "**Own browser and workspace.** Nod works in a private Linux workspace and its own browser, which you can take over when a site needs you.",
@@ -258,29 +280,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Channels and apps.** The desktop app, Telegram and WhatsApp, plus Gmail, Calendar, Slack, Notion, Linear, MCP servers, HTTP APIs and command-line tools."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Research: compare three project tools for a small team and put the prices in a table.",
+          "Email: find client emails that still need a reply and draft answers.",
+          "Websites: download last month’s invoice from a billing site with your saved login.",
+          "Schedules: get a Friday recap of the week; it runs while the computer running Nod is on."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "Leaving the local server at its default context. Most servers start with 4,096 tokens and some cut Nod’s instructions off without an error.",
+          "Choosing a model without tool calls; it can only chat.",
+          "Approving without reading. The approval check is a model’s judgement and can be wrong ([approvals](https://nod.n8n.io/docs/trust/approvals/)); smaller local models decide less reliably.",
+          "Missing Windows requirements: a local workspace needs WSL 2, hardware virtualization and 20 GB free disk; Windows on Arm is not supported by the desktop app.",
+          "Connecting a Claude plan without checking terms: the [model guide](https://nod.n8n.io/docs/connect/models/) calls it experimental and says Anthropic has not approved Claude subscriptions inside third-party products.",
+          "Pointing it at sites that forbid automation: the [browser guide](https://nod.n8n.io/docs/use/browser/) says it tries a CAPTCHA up to three times."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Network Use",
         "content": [
           "**Per its documentation, Nod keeps your files, memory and saved logins on the machine that runs it, while your model provider, connected apps and, by default, n8n receive some data.** Usage sharing starts on for new owners and sends feature use, task types, failures and onboarding answers; the page says chat messages, saved memory and screen recordings stay out. Conversation traces start off; if you turn on n8n’s default trace service, the Nod team can review your conversations and app results, kept for 14 days.",
           "Managed app calls pass through n8n’s connection service and Composio, which the page says runs with Zero Data Retention for covered calls. Private content visible in screenshots can still reach your model service. n8n GmbH’s [privacy policy](https://n8n.io/legal/privacy/) and [imprint](https://n8n.io/imprint/) name Berlin, Germany."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "These are the project’s declarations. PromptQuorum has not inspected network traffic or the source code."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Real-world reliability.** The project publishes its own benchmarks; PromptQuorum did not repeat them and ran no tasks.",
-          "**Safety of actions.** The documentation says the approval check is a model’s judgement and can be wrong; how often it fails with your chosen model is unknown here.",
-          "**Subscription sign-in.** The model guide says Claude plan sign-in is experimental and that Anthropic has not approved Claude subscriptions inside third-party products; check the provider’s terms before using a plan instead of an API key.",
-          "**Websites and CAPTCHAs.** The browser guide says Nod tries a CAPTCHA up to three times before it hands the browser to you; check the rules of each site you point it at.",
-          "**Local-model quality.** Smaller models decide less reliably for the safety check, per the local models guide; no model results were tested here."
         ]
       },
       "vsAlternatives": {
@@ -336,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Nod is a young, free, Apache-2.0 personal agent that works in its own browser and workspace on your computer, asks before consequential actions and lets you choose a cloud or local model. Against that, usage sharing is on by default, app connections run through a service n8n hosts, local models must support tool calls and a large context, Windows and Linux builds are previews, and none of its behavior was tested here. It suits people who want to try a self-run agent and will read each approval; anyone who needs nothing to leave the machine should turn off usage sharing and traces, use a local model and check which apps are connected before they start."
+        "content": "Nod is worth trying if you want a free, self-run agent that has its own browser and workspace and asks before consequential actions, with a cloud or local model. Before you rely on it: it is an early preview, usage sharing is on by default and can be turned off, and its safety check is a model’s judgement that can be wrong."
       },
       "sources": {
         "id": "sources",
@@ -362,8 +389,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Nod Review: Open-Source Personal Agent With Its Own Computer",
-      "description": "Nod review: a free, Apache-2.0 personal agent from the team behind n8n that works in its own browser and Linux workspace. What leaves your computer, which models work, install requirements and what the sources leave unconfirmed.",
+      "headline": "Nod Review: A Personal Agent That Asks Before It Acts",
+      "description": "Nod review: free Apache-2.0 agent by n8n with its own browser and Linux workspace. It asks before unrequested sends or deletes. Setup and local models.",
       "url": "https://www.promptquorum.com/power-local-llm/nod-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -428,18 +455,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Nod-Rezension: Open-Source-Agent mit eigenem Computer",
-    "seoTitle": "Vor der Installation: Nod teilt standardmäßig Daten",
-    "intro": "Nod ist ein Personal Agent unter Apache-2.0 vom Team hinter n8n, der in einem eigenen Linux-Arbeitsbereich und Browser arbeitet, sich mit Ihren Apps verbindet und vor dem Handeln fragt, mit dem Modell Ihrer Wahl. Diese Rezension stützt sich auf README, Dokumentation, Datenschutzseite und das Release Nod Desktop 0.11.4 vom 24. Dezember 2026, geprüft am 25. Dezember 2026; PromptQuorum hat Nod weder installiert noch getestet.",
-    "metaDescription": "Nod, der Open-Source-Agent von n8n, läuft auf Ihrem Rechner, teilt aber standardmäßig Nutzungsdaten; lokale Modelle brauchen Tool-Aufrufe. Fakten, Grenzen.",
-    "twitterDescription": "Nod, der Open-Source-Agent von n8n, läuft auf Ihrem Rechner, teilt aber standardmäßig Nutzungsdaten, und lokale Modelle brauchen Tool-Aufrufe. Fakten und Grenzen.",
+    "title": "Nod Review: Persönlicher Agent, der vor dem Handeln fragt",
+    "seoTitle": "Nod Review: Persönlicher Agent, der vor dem Handeln fragt",
+    "intro": "Nod stammt vom n8n-Team. Er hat einen eigenen Linux-Arbeitsbereich und Browser, verbindet sich mit Apps wie Gmail und Slack, führt geplante Aufgaben aus und fragt vor folgenreichen Aktionen nach. Diese Review behandelt Einrichtung, lokale Modelle, Datenschutz und Alternativen, Stand Desktop 0.11.4 vom 24. Dezember 2026.",
+    "metaDescription": "Nod Review: kostenloser Apache-2.0-Agent von n8n mit eigenem Browser und Linux-Arbeitsbereich. Fragt vor ungewolltem Senden. Einrichtung, lokale Modelle.",
+    "twitterDescription": "Nod Review: kostenloser Apache-2.0-Agent von n8n mit eigenem Browser und Linux-Arbeitsbereich. Fragt vor ungewolltem Senden. Einrichtung, lokale Modelle.",
     "audience": "Menschen, die einen Personal Agent auf dem eigenen Rechner suchen und wissen möchten, was ihn verlässt, welche Modelle funktionieren, wie ausgereift er ist und was er kostet.",
     "readTime": "8 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -459,11 +486,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod (Desktop-Version 0.11.4, veröffentlicht am 24. Dezember 2026) ist ein kostenloser Personal Agent unter Apache-2.0, der auf Ihrem Rechner läuft, einen eigenen Linux-Arbeitsbereich und Browser nutzt und Modellanfragen an den gewählten Anbieter oder an einen lokalen Server wie Ollama schickt.** Die Aussagen zu Nod stammen aus dem Repository und der Dokumentation des Projekts; PromptQuorum hat es weder installiert noch getestet.",
+    "leadAnswerBlock": "**Nod ist ein kostenloser Apache-2.0-Agent von n8n, der in eigenem Browser und Linux-Arbeitsbereich arbeitet und vor dem Senden, Posten oder Löschen ungewünschter Dinge nachfragen soll.** Laut Dokumentation werden gespeicherte Passwörter auf Websites eingesetzt, ohne an das Modell zurückzugehen. Er läuft auf Ihrem Rechner oder Server, mit einem Cloud-Modell Ihrer Wahl oder einem lokalen wie Ollama.",
     "quickAnswerTop": {
       "de": {
-        "question": "Bleiben meine Daten bei Nod auf meinem Rechner?",
-        "answer": "Laut Dokumentation bleiben Ihre Dateien, Ihr Gedächtnis und gespeicherte Logins auf dem Rechner, auf dem Nod läuft; Ihr Modellanbieter erhält jedoch, was jede Aufgabe braucht, App-Verbindungen laufen standardmäßig über einen von n8n betriebenen Dienst, und grundlegende Nutzungsdaten gehen an n8n, solange Sie das nicht abschalten.",
+        "question": "Was macht Nod besonders?",
+        "answer": "Nod erledigt Besorgungen in eigenem Browser und Arbeitsbereich und soll vor dem Senden, Posten oder Löschen ungewünschter Dinge nachfragen. Laut Datenschutzseite werden Vault-Passwörter eingesetzt, ohne an das Modell zurückzugehen.",
         "bullets": [
           "Kostenlos und Open Source; Sie zahlen Ihren Modellanbieter oder mit lokalem Modell nichts.",
           "Desktop-App für macOS, Windows 11 und eine Linux-Vorschau; läuft auch aus dem Quellcode oder auf einem Server.",
@@ -479,10 +506,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Bevor Sie Nod installieren",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Was ist Nod?",
         "anchor": "what-is-nod"
       },
@@ -491,20 +514,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Nod einrichten",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Das brauchen Sie",
         "anchor": "requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
       },
       {
         "label": "Von den Quellen bestätigte Funktionen",
         "anchor": "key-features"
       },
       {
-        "label": "Datenschutz und Netzwerknutzung",
-        "anchor": "privacy"
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
-        "label": "Was wir nicht überprüfen konnten",
-        "anchor": "who-should-not-use"
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Datenschutz und Netzwerknutzung",
+        "anchor": "privacy"
       },
       {
         "label": "Wettbewerber und Alternativen",
@@ -543,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Desktop 0.11.4 erschien am 24. Dezember 2026, das Repository wurde am 25. September 2026 angelegt; das Projekt ist sehr aktiv, aber erst drei Monate alt, eine Warnung vor einem veralteten Projekt entfällt.",
+          "Pflege: Desktop 0.11.4 erschien am 24. Dezember 2026, im Repository gibt es Commits vom 31. Dezember 2026; angelegt wurde es am 25. September 2026.",
           "Lizenz: Apache-2.0 laut Repository.",
           "Kosten: kostenlos; Sie bringen Ihren eigenen Modellanbieter mit und bezahlen ihn selbst.",
           "Modelle: OpenAI, Anthropic, Gemini und über 20 weitere Anbieter oder ein lokaler OpenAI-kompatibler Server wie Ollama.",
@@ -552,22 +587,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Nod weder installiert noch getestet oder gemessen. Die folgenden Aussagen stammen vom Projekt selbst."
+            "text": "PromptQuorum hat Nod nicht installiert oder getestet. Grundlage sind Repository, Releases und Dokumentation, gelesen am 1. Januar 2027; Aussagen zum Verhalten stammen vom Projekt."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Bevor Sie Nod installieren",
-        "content": "**Nod läuft auf Ihrem Rechner, doch Nutzungsdaten gehen für neue Nutzer standardmäßig an n8n, Ihr Modellanbieter sieht, was jede Aufgabe braucht, und der Hersteller nennt es eine frühe Vorschau.**",
-        "items": [
-          "Was die schnelle Installation nicht zeigt: Laut [Datenschutzseite](https://nod.n8n.io/docs/trust/privacy/) ist die Nutzungsdatenfreigabe für neue Besitzer eingeschaltet und lässt sich unter Einstellungen, Datenschutz und Daten abschalten; App-Verbindungen laufen standardmäßig über einen von n8n betriebenen Verbindungsdienst.",
-          "Bekannte Grenze: Ein lokales Modell muss Tool-Aufrufe unterstützen und mindestens 64.000 Token Kontext bieten, und die Sicherheitsprüfung nutzt dieses Modell standardmäßig mit der niedrigsten Denkstufe, so die [Anleitung zu lokalen Modellen](https://nod.n8n.io/docs/connect/local-models/).",
-          "Vorsicht: Der [Hersteller sagt](https://nod.n8n.io/docs/get-started/what-is-nod/), man solle mit Ecken, Kanten und Brüchen rechnen, und dass seine Sicherheitsprüfung das Urteil eines Modells und damit fehlbar ist. Wählen Sie ein leistungsfähiges Modell und lesen Sie, was Nod vorschlägt, bevor Sie zustimmen.",
-          "Alternativen: [Hermes Agent](/de/power-local-llm/hermes-agent-review), [Agent Zero](/de/power-local-llm/agent-zero-review) oder [Browser Use](/de/power-local-llm/browser-use-review).",
-          "Was diese Seite ergänzt: was Ihren Rechner verlässt, welche Modelle funktionieren, die Installationsvoraussetzungen und was die Quellen offenlassen."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat Nod nicht installiert oder getestet."
       },
       "overview": {
         "id": "what-is-nod",
@@ -617,7 +639,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Download": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "Laut [Installationsanleitung](https://nod.n8n.io/docs/get-started/install-desktop/) zeigt Windows n8n GmbH als Herausgeber, und Mac und Windows aktualisieren automatisch. PromptQuorum hat keine Datei heruntergeladen."
+        "note": "Laut [Installationsanleitung](https://nod.n8n.io/docs/get-started/install-desktop/) zeigt Windows n8n GmbH als Herausgeber (SmartScreen kann bei neuen Releases dennoch warnen); Mac und Windows aktualisieren automatisch."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Nod einrichten",
+        "content": [
+          "**Auf dem Mac das DMG laden, Nod öffnen, die Laufzeit einrichten lassen und dann ein Modell verbinden.**"
+        ],
+        "numberedItems": [
+          "Installer für Ihr System laden (Tabelle oben): DMG für Apple Silicon oder Intel, Windows-x64-Installer oder Linux-Flatpak.",
+          "Nod öffnen und „Get started“ für einen lokalen Assistenten oder „Connect to a server“ wählen.",
+          "Warten, bis die Laufzeit geladen ist (auf dem Mac etwa 1,8 GB); Internet anlassen.",
+          "Unter Settings, Models ein Modell hinzufügen: API-Schlüssel, Abo-Anmeldung oder eigener Server.",
+          "Settings, Privacy & data prüfen und unter Apps die gewünschten Apps verbinden."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -653,11 +689,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "content": [
+          "**Nod kann ein Modell auf Ihrem Rechner oder jeden OpenAI-kompatiblen Server nutzen.**"
+        ],
+        "items": [
+          "Laut [Anleitung für lokale Modelle](https://nod.n8n.io/docs/connect/local-models/): Ollama, LM Studio, vLLM und llama.cpp.",
+          "Das Modell braucht Tool-Aufrufe und mindestens 64.000 Token Kontext.",
+          "Beispiel Ollama: `gpt-oss:20b` laden, mit `OLLAMA_CONTEXT_LENGTH=65536 ollama serve` starten und in Nod `http://localhost:11434/v1` eintragen.",
+          "Chat-Anfragen gehen an die eingetragene Adresse; für die Sicherheitsprüfung lässt sich ein eigener Prüfer wählen."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
         "content": [
-          "**Jeder Punkt unten stammt aus der README oder der Dokumentation des Projekts; nichts davon wurde getestet.**"
+          "**Diese Funktionen stammen aus der README und der Projektdokumentation.**"
         ],
         "items": [
           "**Eigener Browser und Arbeitsbereich.** Nod arbeitet in einem privaten Linux-Arbeitsbereich und einem eigenen Browser, den Sie übernehmen können, wenn eine Seite Sie braucht.",
@@ -668,29 +717,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kanäle und Apps.** Desktop-App, Telegram und WhatsApp sowie Gmail, Kalender, Slack, Notion, Linear, MCP-Server, HTTP-APIs und Kommandozeilenwerkzeuge."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Recherche: drei Projektwerkzeuge für ein kleines Team vergleichen und Preise tabellieren.",
+          "E-Mail: Kundenmails ohne Antwort finden und Entwürfe schreiben.",
+          "Websites: mit gespeichertem Login die letzte Rechnung von einem Abrechnungsportal laden.",
+          "Zeitpläne: freitags eine Wochenzusammenfassung; läuft, solange der Nod-Rechner an ist."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "Den Server beim Standardkontext lassen. Die meisten starten mit 4.096 Token, manche schneiden Nods Anweisungen ohne Fehlermeldung ab.",
+          "Ein Modell ohne Tool-Aufrufe wählen; es kann nur chatten.",
+          "Ungelesen bestätigen. Die Prüfung ist ein Modellurteil und kann irren ([Freigaben](https://nod.n8n.io/docs/trust/approvals/)); kleine lokale Modelle entscheiden weniger zuverlässig.",
+          "Windows-Voraussetzungen übersehen: Der lokale Arbeitsbereich braucht WSL 2, Hardware-Virtualisierung und 20 GB freien Speicher; die Desktop-App unterstützt Windows on Arm nicht.",
+          "Ein Claude-Abo ohne Prüfung der Bedingungen verbinden: Die [Modellanleitung](https://nod.n8n.io/docs/connect/models/) nennt das experimentell und sagt, Anthropic habe Claude-Abos in Drittprodukten nicht freigegeben.",
+          "Auf Seiten ansetzen, die Automatisierung verbieten: Laut [Browser-Anleitung](https://nod.n8n.io/docs/use/browser/) versucht Nod ein CAPTCHA bis zu dreimal."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Netzwerknutzung",
         "content": [
           "**Laut Dokumentation hält Nod Ihre Dateien, Ihr Gedächtnis und gespeicherte Logins auf dem Rechner, auf dem es läuft, während Ihr Modellanbieter, verbundene Apps und standardmäßig n8n Daten erhalten.** Die Nutzungsdatenfreigabe ist für neue Besitzer eingeschaltet und sendet Funktionsnutzung, Aufgabentypen, Fehler und Antworten beim Einstieg; laut Seite bleiben Chatnachrichten, gespeichertes Gedächtnis und Bildschirmaufzeichnungen draußen. Konversationsspuren sind zunächst aus; schalten Sie n8ns Standarddienst für Spuren ein, kann das Nod-Team Ihre Unterhaltungen und App-Ergebnisse einsehen, 14 Tage lang gespeichert.",
           "Verwaltete App-Aufrufe laufen über n8ns Verbindungsdienst und Composio, der laut Seite für erfasste Aufrufe mit Zero Data Retention arbeitet. Private Inhalte in Screenshots können dennoch Ihren Modelldienst erreichen. Die [Datenschutzerklärung](https://n8n.io/legal/privacy/) und das [Impressum](https://n8n.io/imprint/) der n8n GmbH nennen Berlin, Deutschland."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Dies sind Angaben des Projekts. PromptQuorum hat weder den Netzwerkverkehr noch den Quellcode geprüft."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht überprüfen konnten",
-        "items": [
-          "**Zuverlässigkeit im Alltag.** Das Projekt veröffentlicht eigene Benchmarks; PromptQuorum hat sie nicht wiederholt und keine Aufgaben ausgeführt.",
-          "**Sicherheit der Aktionen.** Laut Dokumentation ist die Freigabeprüfung das Urteil eines Modells und kann falsch liegen; wie oft das mit Ihrem Modell passiert, ist hier unbekannt.",
-          "**Abo-Anmeldung.** Die Modellanleitung nennt die Claude-Plan-Anmeldung experimentell und sagt, Anthropic habe Claude-Abos in Drittprodukten nicht genehmigt; prüfen Sie die Bedingungen des Anbieters, bevor Sie einen Plan statt eines API-Schlüssels nutzen.",
-          "**Websites und CAPTCHAs.** Laut Browser-Anleitung versucht Nod ein CAPTCHA bis zu dreimal, bevor es Ihnen den Browser übergibt; prüfen Sie die Regeln jeder Seite, auf die Sie es ansetzen.",
-          "**Qualität lokaler Modelle.** Kleinere Modelle entscheiden bei der Sicherheitsprüfung laut Anleitung zu lokalen Modellen weniger zuverlässig; Modellergebnisse wurden hier nicht getestet."
         ]
       },
       "vsAlternatives": {
@@ -746,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Nod ist ein junger, kostenloser Personal Agent unter Apache-2.0, der in einem eigenen Browser und Arbeitsbereich auf Ihrem Rechner arbeitet, vor folgenreichen Aktionen fragt und die Wahl zwischen Cloud- und lokalem Modell lässt. Dagegen ist die Nutzungsdatenfreigabe standardmäßig an, App-Verbindungen laufen über einen von n8n betriebenen Dienst, lokale Modelle brauchen Tool-Aufrufe und großen Kontext, die Windows- und Linux-Builds sind Vorschauen, und nichts davon wurde hier getestet. Es eignet sich für Menschen, die einen selbst betriebenen Agenten ausprobieren und jede Freigabe lesen; wer will, dass nichts den Rechner verlässt, sollte Nutzungsdaten und Spuren abschalten, ein lokales Modell nutzen und vorab prüfen, welche Apps verbunden sind."
+        "content": "Nod lohnt einen Versuch, wenn Sie einen kostenlosen, selbst betriebenen Agenten mit eigenem Browser und Arbeitsbereich wollen, der vor folgenreichen Aktionen fragt, mit Cloud- oder lokalem Modell. Vorher bedenken: Es ist eine frühe Vorschau, die Nutzungsdatenfreigabe ist standardmäßig an und abschaltbar, und die Sicherheitsprüfung ist ein Modellurteil, das irren kann."
       },
       "sources": {
         "id": "sources",
@@ -770,18 +824,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Test de Nod : agent open source avec son propre ordinateur",
-    "seoTitle": "Avant d’installer Nod : il partage des données d’usage",
-    "intro": "Nod est un agent personnel sous licence Apache-2.0, de l’équipe derrière n8n, qui travaille dans son propre espace Linux et son propre navigateur, se connecte à vos applications et demande avant d’agir, avec le modèle de votre choix. Ce test s’appuie sur le README, la documentation, la page de confidentialité et la version Nod desktop 0.11.4 du 24 décembre 2026, consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Nod.",
-    "metaDescription": "Nod, l’agent open source de n8n, tourne sur votre ordinateur, mais partage des données d’usage par défaut ; un modèle local exige des appels d’outils.",
-    "twitterDescription": "Nod, l’agent open source de n8n, tourne sur votre ordinateur, mais le partage de données d’usage est activé par défaut et un modèle local exige des appels d’outils.",
+    "title": "Nod Review : un agent personnel qui demande avant d’agir",
+    "seoTitle": "Nod Review : un agent personnel qui demande avant d’agir",
+    "intro": "Nod vient de l’équipe de n8n. Il dispose de son propre espace Linux et navigateur, se connecte à des applis comme Gmail et Slack, exécute des tâches planifiées et demande avant les actions importantes. Cet avis couvre l’installation, les modèles locaux, la confidentialité et les alternatives, d’après Desktop 0.11.4 du 24 décembre 2026.",
+    "metaDescription": "Nod Review : agent gratuit Apache-2.0 de n8n avec navigateur et espace Linux. Il demande avant un envoi non voulu. Installation, modèles locaux.",
+    "twitterDescription": "Nod Review : agent gratuit Apache-2.0 de n8n avec navigateur et espace Linux. Il demande avant un envoi non voulu. Installation, modèles locaux.",
     "audience": "Les personnes qui veulent un agent personnel sur leur propre ordinateur et doivent savoir ce qui en sort, quels modèles fonctionnent, quelle est sa maturité et ce qu’il coûte.",
     "readTime": "8 min de lecture",
     "educationalLevel": "Intermediate",
@@ -801,11 +855,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod (version desktop 0.11.4, publiée le 24 décembre 2026) est un agent personnel gratuit sous licence Apache-2.0, qui tourne sur votre ordinateur, utilise son propre espace Linux et son propre navigateur, et envoie ses requêtes de modèle au fournisseur choisi ou à un serveur local comme Ollama.** Les affirmations sur Nod proviennent du dépôt et de la documentation du projet ; PromptQuorum ne l’a ni installé ni testé.",
+    "leadAnswerBlock": "**Nod est un agent personnel gratuit sous Apache-2.0, signé n8n, qui travaille dans son propre navigateur et espace Linux et est conçu pour demander avant d’envoyer, publier ou supprimer ce que vous n’avez pas demandé.** Selon sa documentation, les mots de passe enregistrés sont saisis sans être renvoyés au modèle. Il tourne sur votre machine ou votre serveur, avec un modèle cloud au choix ou local comme Ollama.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Nod garde-t-il mes données sur mon ordinateur ?",
-        "answer": "Selon sa documentation, vos fichiers, votre mémoire et vos connexions enregistrées restent sur la machine qui exécute Nod, mais votre fournisseur de modèle reçoit ce dont chaque tâche a besoin, les connexions aux applications passent par défaut par un service hébergé par n8n, et des données d’usage de base vont à n8n tant que vous ne les désactivez pas.",
+        "question": "Qu’est-ce qui distingue Nod ?",
+        "answer": "Nod fait des courses numériques dans son navigateur et son espace et est conçu pour demander avant d’envoyer, publier ou supprimer ce que vous n’avez pas demandé. Selon la page confidentialité, les mots de passe du Vault ne sont pas renvoyés au modèle.",
         "bullets": [
           "Gratuit et open source ; vous payez votre fournisseur de modèle, ou rien avec un modèle local.",
           "Application de bureau pour macOS, Windows 11 et un aperçu Linux ; fonctionne aussi depuis les sources ou sur un serveur.",
@@ -821,10 +875,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Avant d’installer Nod",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Qu’est-ce que Nod ?",
         "anchor": "what-is-nod"
       },
@@ -833,20 +883,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Nod",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Ce qu’il vous faut",
         "anchor": "requirements"
+      },
+      {
+        "label": "Modèles locaux",
+        "anchor": "local-models"
       },
       {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
       },
       {
-        "label": "Confidentialité et usage du réseau",
-        "anchor": "privacy"
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
       },
       {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "who-should-not-use"
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Confidentialité et usage du réseau",
+        "anchor": "privacy"
       },
       {
         "label": "Concurrents et alternatives",
@@ -885,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version desktop 0.11.4 est sortie le 24 décembre 2026 et le dépôt a été créé le 25 septembre 2026 ; le projet est très actif mais n’a que trois mois, et aucun avertissement de projet abandonné ne s’applique.",
+          "Suivi : Desktop 0.11.4 est sorti le 24 décembre 2026 et le dépôt compte des commits du 31 décembre 2026 ; il a été créé le 25 septembre 2026.",
           "Licence : Apache-2.0, selon le dépôt.",
           "Coût : gratuit ; vous apportez et payez votre propre fournisseur de modèle.",
           "Modèles : OpenAI, Anthropic, Gemini et plus de 20 autres fournisseurs, ou un serveur local compatible OpenAI comme Ollama.",
@@ -894,22 +956,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a ni installé, ni testé, ni mesuré Nod. Les affirmations ci-dessous sont celles du projet."
+            "text": "PromptQuorum n’a ni installé ni testé Nod. Cet avis s’appuie sur le dépôt, les versions et la documentation, lus le 1er janvier 2027 ; le comportement décrit est celui annoncé par le projet."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Avant d’installer Nod",
-        "content": "**Nod tourne sur votre ordinateur, mais les données d’usage vont par défaut à n8n pour les nouveaux utilisateurs, votre fournisseur de modèle voit ce dont chaque tâche a besoin, et le créateur parle d’un aperçu précoce.**",
-        "items": [
-          "Ce que l’installation rapide ne montre pas : selon la [page de confidentialité](https://nod.n8n.io/docs/trust/privacy/), le partage des données d’usage est activé pour les nouveaux propriétaires et peut être coupé dans Réglages, Confidentialité et données ; les connexions aux applications passent par défaut par un service de connexion hébergé par n8n.",
-          "Limite connue : un modèle local doit gérer les appels d’outils et offrir au moins 64 000 jetons de contexte, et la vérification de sécurité utilise par défaut ce modèle au plus bas niveau de raisonnement, selon le [guide des modèles locaux](https://nod.n8n.io/docs/connect/local-models/).",
-          "Prudence : le [créateur indique](https://nod.n8n.io/docs/get-started/what-is-nod/) qu’il faut s’attendre à des aspérités et à des changements incompatibles, et que sa vérification de sécurité est un jugement de modèle qui peut se tromper. Choisissez un modèle capable et lisez ce que Nod propose avant d’approuver.",
-          "Alternatives : [Hermes Agent](/fr/power-local-llm/hermes-agent-review), [Agent Zero](/fr/power-local-llm/agent-zero-review) ou [Browser Use](/fr/power-local-llm/browser-use-review).",
-          "Ce que cette page apporte : ce qui quitte votre ordinateur, quels modèles fonctionnent, les prérequis d’installation et ce que les sources laissent ouvert."
-        ],
-        "note": "Consulté le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Nod."
       },
       "overview": {
         "id": "what-is-nod",
@@ -959,7 +1008,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Téléchargement": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "Selon le [guide d’installation](https://nod.n8n.io/docs/get-started/install-desktop/), Windows affiche n8n GmbH comme éditeur et Mac et Windows se mettent à jour automatiquement. PromptQuorum n’a téléchargé aucun fichier."
+        "note": "Selon le [guide d’installation](https://nod.n8n.io/docs/get-started/install-desktop/), Windows affiche n8n GmbH comme éditeur (SmartScreen peut avertir sur une nouvelle version) ; Mac et Windows se mettent à jour automatiquement."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Installer Nod",
+        "content": [
+          "**Sur Mac, téléchargez le DMG, ouvrez Nod, laissez installer son environnement puis reliez un modèle.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installeur de votre système (tableau ci-dessus) : DMG Apple Silicon ou Intel, installeur Windows x64 ou Flatpak Linux.",
+          "Ouvrez Nod et choisissez Get started pour un assistant local ou Connect to a server.",
+          "Attendez le téléchargement de l’environnement (environ 1,8 Go sur Mac) ; gardez Internet.",
+          "Ajoutez un modèle dans Settings, Models : clé d’API, connexion d’abonnement ou votre serveur.",
+          "Vérifiez Settings, Privacy & data, puis reliez vos applis dans Apps."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -995,11 +1058,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux",
+        "content": [
+          "**Nod peut utiliser un modèle sur votre machine ou tout serveur compatible OpenAI.**"
+        ],
+        "items": [
+          "Le [guide des modèles locaux](https://nod.n8n.io/docs/connect/local-models/) cite Ollama, LM Studio, vLLM et llama.cpp.",
+          "Le modèle doit gérer les appels d’outils avec au moins 64 000 jetons de contexte.",
+          "Exemple Ollama : récupérez `gpt-oss:20b`, lancez `OLLAMA_CONTEXT_LENGTH=65536 ollama serve` et saisissez `http://localhost:11434/v1` dans Nod.",
+          "Vos requêtes vont à l’adresse saisie ; un vérificateur distinct peut être choisi pour le contrôle de sécurité."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Chaque point ci-dessous vient du README ou de la documentation du projet ; aucun n’a été testé.**"
+          "**Ces fonctions viennent du README et de la documentation du projet.**"
         ],
         "items": [
           "**Navigateur et espace de travail propres.** Nod travaille dans un espace Linux privé et son propre navigateur, que vous pouvez reprendre quand un site a besoin de vous.",
@@ -1010,29 +1086,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Canaux et applications.** L’application de bureau, Telegram et WhatsApp, ainsi que Gmail, Agenda, Slack, Notion, Linear, des serveurs MCP, des API HTTP et des outils en ligne de commande."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "Recherche : comparer trois outils de projet pour une petite équipe, prix en tableau.",
+          "E-mail : trouver les messages clients sans réponse et rédiger des brouillons.",
+          "Sites : télécharger la dernière facture d’un portail avec votre identifiant enregistré.",
+          "Planification : un récapitulatif le vendredi, tant que l’ordinateur qui héberge Nod est allumé."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "Laisser le contexte par défaut. La plupart des serveurs démarrent à 4 096 jetons et certains tronquent les consignes sans erreur.",
+          "Choisir un modèle sans appels d’outils : il ne peut que discuter.",
+          "Valider sans lire. Le contrôle est un jugement de modèle qui peut se tromper ([validations](https://nod.n8n.io/docs/trust/approvals/)) ; les petits modèles locaux sont moins fiables.",
+          "Oublier les prérequis Windows : l’espace local exige WSL 2, la virtualisation matérielle et 20 Go libres ; l’appli de bureau ne gère pas Windows on Arm.",
+          "Brancher un abonnement Claude sans lire les conditions : le [guide des modèles](https://nod.n8n.io/docs/connect/models/) le dit expérimental et précise qu’Anthropic n’a pas approuvé les abonnements Claude dans des produits tiers.",
+          "Viser des sites qui interdisent l’automatisation : selon le [guide du navigateur](https://nod.n8n.io/docs/use/browser/), Nod tente un CAPTCHA jusqu’à trois fois."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et usage du réseau",
         "content": [
           "**Selon sa documentation, Nod garde vos fichiers, votre mémoire et vos connexions enregistrées sur la machine qui l’exécute, tandis que votre fournisseur de modèle, les applications connectées et, par défaut, n8n reçoivent des données.** Le partage des données d’usage est activé pour les nouveaux propriétaires et envoie l’usage des fonctions, les types de tâches, les échecs et les réponses d’accueil ; selon la page, les messages de chat, la mémoire enregistrée et les enregistrements d’écran en sont exclus. Les traces de conversation sont désactivées au départ ; si vous activez le service de traces par défaut de n8n, l’équipe Nod peut examiner vos conversations et résultats d’applications, conservés 14 jours.",
           "Les appels d’applications gérés passent par le service de connexion de n8n et Composio, qui, selon la page, fonctionne en Zero Data Retention pour les appels couverts. Un contenu privé visible sur des captures d’écran peut quand même atteindre votre service de modèle. La [politique de confidentialité](https://n8n.io/legal/privacy/) et les [mentions légales](https://n8n.io/imprint/) de n8n GmbH indiquent Berlin, Allemagne."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Ce sont les déclarations du projet. PromptQuorum n’a inspecté ni le trafic réseau ni le code source."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Fiabilité en conditions réelles.** Le projet publie ses propres benchmarks ; PromptQuorum ne les a pas répétés et n’a exécuté aucune tâche.",
-          "**Sûreté des actions.** La documentation dit que la vérification d’approbation est un jugement de modèle et peut se tromper ; sa fréquence d’échec avec votre modèle est inconnue ici.",
-          "**Connexion par abonnement.** Le guide des modèles qualifie la connexion à un forfait Claude d’expérimentale et dit qu’Anthropic n’a pas approuvé les abonnements Claude dans des produits tiers ; vérifiez les conditions du fournisseur avant d’utiliser un forfait au lieu d’une clé d’API.",
-          "**Sites web et CAPTCHA.** Selon le guide du navigateur, Nod tente un CAPTCHA jusqu’à trois fois avant de vous passer le navigateur ; vérifiez les règles de chaque site visé.",
-          "**Qualité des modèles locaux.** Les petits modèles décident moins fiablement pour la vérification de sécurité, selon le guide des modèles locaux ; aucun résultat de modèle n’a été testé ici."
         ]
       },
       "vsAlternatives": {
@@ -1088,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Nod est un agent personnel récent, gratuit et sous licence Apache-2.0, qui travaille dans son propre navigateur et espace de travail sur votre ordinateur, demande avant les actions lourdes de conséquences et laisse le choix entre modèle cloud et local. En revanche, le partage des données d’usage est activé par défaut, les connexions aux applications passent par un service hébergé par n8n, les modèles locaux doivent gérer les appels d’outils et un grand contexte, les versions Windows et Linux sont des aperçus, et rien de son comportement n’a été testé ici. Il convient à qui veut essayer un agent exécuté chez soi et lira chaque approbation ; qui veut que rien ne quitte la machine devrait désactiver les données d’usage et les traces, utiliser un modèle local et vérifier les applications connectées avant de commencer."
+        "content": "Nod mérite un essai si vous voulez un agent gratuit, géré par vous, avec son navigateur et son espace, qui demande avant les actions importantes, avec un modèle cloud ou local. Avant de vous y fier : c’est un aperçu précoce, le partage des données d’usage est activé par défaut et désactivable, et la vérification de sécurité est un jugement de modèle qui peut se tromper."
       },
       "sources": {
         "id": "sources",
@@ -1104,26 +1185,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent personnel avec application de bureau et ligne de commande.",
-          "[Test d’Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent autonome avec interface web.",
-          "[Test de Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque Python pour agents de navigateur.",
+          "[Hermes Agent Review](/fr/power-local-llm/hermes-agent-review) — un agent personnel avec application de bureau et ligne de commande.",
+          "[Agent Zero Review](/fr/power-local-llm/agent-zero-review) — un agent autonome avec interface web.",
+          "[Browser Use Review](/fr/power-local-llm/browser-use-review) — une bibliothèque Python pour agents de navigateur.",
           "[Agents locaux autonomes : ce qui marche vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) — ce que les modèles locaux savent faire dans des agents autonomes."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Reseña de Nod: agente de código abierto con su propio ordenador",
-    "seoTitle": "Antes de instalar Nod: comparte datos de uso por defecto",
-    "intro": "Nod es un agente personal con licencia Apache-2.0 del equipo detrás de n8n, que trabaja en su propio espacio Linux y su propio navegador, se conecta a tus aplicaciones y pregunta antes de actuar, con el modelo que elijas. Esta reseña refleja el README, la documentación, la página de privacidad y la versión Nod desktop 0.11.4 del 24 de diciembre de 2026, consultados el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Nod.",
-    "metaDescription": "Nod, el agente de código abierto de n8n, funciona en tu ordenador, pero comparte datos de uso por defecto; un modelo local necesita herramientas.",
-    "twitterDescription": "Nod, el agente de código abierto de n8n, funciona en tu ordenador, pero comparte datos de uso por defecto y un modelo local necesita llamadas a herramientas.",
+    "title": "Nod Review: agente personal que pregunta antes de actuar",
+    "seoTitle": "Nod Review: agente personal que pregunta antes de actuar",
+    "intro": "Nod es del equipo de n8n. Tiene su propio espacio Linux y navegador, se conecta con apps como Gmail y Slack, ejecuta tareas programadas y pregunta antes de acciones importantes. Esta reseña cubre instalación, modelos locales, privacidad y alternativas, según Desktop 0.11.4 del 24 de diciembre de 2026.",
+    "metaDescription": "Nod Review: agente gratuito Apache-2.0 de n8n con navegador y espacio Linux propios. Pregunta antes de un envío no pedido. Instalación y modelos locales.",
+    "twitterDescription": "Nod Review: agente gratuito Apache-2.0 de n8n con navegador y espacio Linux propios. Pregunta antes de un envío no pedido. Instalación y modelos locales.",
     "audience": "Personas que quieren un agente personal en su propio ordenador y necesitan saber qué sale de él, qué modelos funcionan, cuán maduro es y cuánto cuesta.",
     "readTime": "8 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1143,11 +1224,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod (versión de escritorio 0.11.4, publicada el 24 de diciembre de 2026) es un agente personal gratuito con licencia Apache-2.0 que funciona en tu ordenador, usa su propio espacio Linux y navegador, y envía las peticiones de modelo al proveedor que elijas o a un servidor local como Ollama.** Lo que se dice sobre Nod procede del repositorio y la documentación del proyecto; PromptQuorum no lo ha instalado ni probado.",
+    "leadAnswerBlock": "**Nod es un agente personal gratuito bajo Apache-2.0, de n8n, que trabaja en su propio navegador y espacio Linux y está diseñado para preguntar antes de enviar, publicar o borrar algo que no pediste.** Según su documentación, las contraseñas guardadas se rellenan sin devolverse al modelo. Funciona en tu equipo o tu servidor, con un modelo en la nube a tu elección o local como Ollama.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Nod mantiene mis datos en mi ordenador?",
-        "answer": "Según su documentación, tus archivos, tu memoria y tus inicios de sesión guardados permanecen en la máquina que ejecuta Nod, pero tu proveedor de modelo recibe lo que cada tarea necesita, las conexiones a aplicaciones pasan por defecto por un servicio alojado por n8n, y datos básicos de uso van a n8n salvo que los desactives.",
+        "question": "¿Qué hace especial a Nod?",
+        "answer": "Nod hace recados en su propio navegador y espacio y está diseñado para preguntar antes de enviar, publicar o borrar algo que no pediste. Según la página de privacidad, las contraseñas del Vault no se devuelven al modelo.",
         "bullets": [
           "Gratis y de código abierto; pagas a tu proveedor de modelo, o nada con un modelo local.",
           "Aplicación de escritorio para macOS, Windows 11 y una vista previa de Linux; también desde el código fuente o en un servidor.",
@@ -1163,10 +1244,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Antes de instalar Nod",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "¿Qué es Nod?",
         "anchor": "what-is-nod"
       },
@@ -1175,20 +1252,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Nod",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Qué necesitas",
         "anchor": "requirements"
+      },
+      {
+        "label": "Modelos locales",
+        "anchor": "local-models"
       },
       {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
       },
       {
-        "label": "Privacidad y uso de la red",
-        "anchor": "privacy"
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Privacidad y uso de la red",
+        "anchor": "privacy"
       },
       {
         "label": "Competidores y alternativas",
@@ -1227,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión de escritorio 0.11.4 salió el 24 de diciembre de 2026 y el repositorio se creó el 25 de septiembre de 2026; es muy activo pero tiene solo tres meses, y no se aplica ninguna advertencia de proyecto abandonado.",
+          "Mantenimiento: Desktop 0.11.4 salió el 24 de diciembre de 2026 y el repositorio tiene commits del 31 de diciembre de 2026; se creó el 25 de septiembre de 2026.",
           "Licencia: Apache-2.0, según el repositorio.",
           "Coste: gratis; traes y pagas tu propio proveedor de modelo.",
           "Modelos: OpenAI, Anthropic, Gemini y más de 20 proveedores, o un servidor local compatible con OpenAI como Ollama.",
@@ -1236,22 +1325,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha instalado, probado ni medido Nod. Las afirmaciones siguientes son del propio proyecto."
+            "text": "PromptQuorum no ha instalado ni probado Nod. Esta reseña se basa en el repositorio, las versiones y la documentación, leídos el 1 de enero de 2027; el comportamiento descrito es el que declara el proyecto."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Antes de instalar Nod",
-        "content": "**Nod funciona en tu ordenador, pero los datos de uso van por defecto a n8n para los usuarios nuevos, tu proveedor de modelo ve lo que cada tarea necesita y el creador lo llama una vista previa temprana.**",
-        "items": [
-          "Lo que no muestra la instalación rápida: según la [página de privacidad](https://nod.n8n.io/docs/trust/privacy/), compartir datos de uso empieza activado para los propietarios nuevos y se desactiva en Ajustes, Privacidad y datos; las conexiones a aplicaciones pasan por defecto por un servicio de conexión alojado por n8n.",
-          "Límite conocido: un modelo local debe admitir llamadas a herramientas y ofrecer al menos 64,000 tokens de contexto, y la comprobación de seguridad usa por defecto ese modelo con el menor nivel de razonamiento, según la [guía de modelos locales](https://nod.n8n.io/docs/connect/local-models/).",
-          "Cuidado: el [creador indica](https://nod.n8n.io/docs/get-started/what-is-nod/) que cabe esperar asperezas y cambios incompatibles, y que su comprobación de seguridad es un juicio de modelo y puede equivocarse. Elige un modelo capaz y lee lo que Nod propone antes de aprobar.",
-          "Alternativas: [Hermes Agent](/es/power-local-llm/hermes-agent-review), [Agent Zero](/es/power-local-llm/agent-zero-review) o [Browser Use](/es/power-local-llm/browser-use-review).",
-          "Lo que añade esta página: qué sale de tu ordenador, qué modelos funcionan, los requisitos de instalación y lo que las fuentes dejan abierto."
-        ],
-        "note": "Consultado el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Nod."
       },
       "overview": {
         "id": "what-is-nod",
@@ -1301,7 +1377,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Descarga": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "Según la [guía de instalación](https://nod.n8n.io/docs/get-started/install-desktop/), Windows muestra n8n GmbH como editor y Mac y Windows se actualizan solos. PromptQuorum no descargó ningún archivo."
+        "note": "Según la [guía de instalación](https://nod.n8n.io/docs/get-started/install-desktop/), Windows muestra n8n GmbH como editor (SmartScreen puede avisar con una versión nueva); Mac y Windows se actualizan solos."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Cómo instalar Nod",
+        "content": [
+          "**En Mac, descarga el DMG, abre Nod, deja que prepare su entorno y conecta un modelo.**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de tu sistema (tabla anterior): DMG para Apple Silicon o Intel, instalador Windows x64 o Flatpak para Linux.",
+          "Abre Nod y elige Get started para un asistente local o Connect to a server.",
+          "Espera a que descargue el entorno (unos 1,8 GB en Mac) con internet.",
+          "Añade un modelo en Settings, Models: clave de API, inicio de sesión de suscripción o tu servidor.",
+          "Revisa Settings, Privacy & data y conecta tus apps en Apps."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1337,11 +1427,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales",
+        "content": [
+          "**Nod puede usar un modelo en tu equipo o cualquier servidor compatible con OpenAI.**"
+        ],
+        "items": [
+          "La [guía de modelos locales](https://nod.n8n.io/docs/connect/local-models/) cita Ollama, LM Studio, vLLM y llama.cpp.",
+          "El modelo necesita llamadas a herramientas y al menos 64.000 tokens de contexto.",
+          "Ejemplo con Ollama: descarga `gpt-oss:20b`, arranca con `OLLAMA_CONTEXT_LENGTH=65536 ollama serve` y pon `http://localhost:11434/v1` en Nod.",
+          "Tus peticiones van a la dirección indicada; puedes elegir un verificador aparte para la comprobación de seguridad."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Cada punto siguiente procede del README o de la documentación del proyecto; ninguno se ha probado.**"
+          "**Estas funciones proceden del README y de la documentación del proyecto.**"
         ],
         "items": [
           "**Navegador y espacio de trabajo propios.** Nod trabaja en un espacio Linux privado y en su propio navegador, que puedes tomar cuando un sitio te necesita.",
@@ -1352,29 +1455,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Canales y aplicaciones.** La aplicación de escritorio, Telegram y WhatsApp, además de Gmail, Calendar, Slack, Notion, Linear, servidores MCP, API HTTP y herramientas de línea de comandos."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Investigación: comparar tres herramientas de proyectos para un equipo pequeño con precios en tabla.",
+          "Correo: localizar mensajes de clientes sin respuesta y redactar borradores.",
+          "Webs: descargar la última factura de un portal con tu acceso guardado.",
+          "Programación: un resumen los viernes mientras el equipo que ejecuta Nod esté encendido."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "Dejar el contexto por defecto. La mayoría de servidores arrancan con 4.096 tokens y algunos cortan las instrucciones sin error.",
+          "Elegir un modelo sin llamadas a herramientas: solo puede chatear.",
+          "Aprobar sin leer. La comprobación es el juicio de un modelo y puede fallar ([aprobaciones](https://nod.n8n.io/docs/trust/approvals/)); los modelos locales pequeños aciertan menos.",
+          "Olvidar los requisitos de Windows: el espacio local exige WSL 2, virtualización por hardware y 20 GB libres; la app de escritorio no admite Windows on Arm.",
+          "Conectar una suscripción de Claude sin revisar las condiciones: la [guía de modelos](https://nod.n8n.io/docs/connect/models/) lo llama experimental y dice que Anthropic no ha aprobado las suscripciones de Claude en productos de terceros.",
+          "Usarlo en sitios que prohíben la automatización: según la [guía del navegador](https://nod.n8n.io/docs/use/browser/), intenta un CAPTCHA hasta tres veces."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y uso de la red",
         "content": [
           "**Según su documentación, Nod mantiene tus archivos, tu memoria y tus inicios de sesión guardados en la máquina que lo ejecuta, mientras que tu proveedor de modelo, las aplicaciones conectadas y, por defecto, n8n reciben datos.** Compartir datos de uso empieza activado para los propietarios nuevos y envía el uso de funciones, los tipos de tarea, los fallos y las respuestas de incorporación; según la página, los mensajes de chat, la memoria guardada y las grabaciones de pantalla quedan fuera. Las trazas de conversación empiezan desactivadas; si activas el servicio de trazas por defecto de n8n, el equipo de Nod puede revisar tus conversaciones y resultados de aplicaciones, conservados 14 días.",
           "Las llamadas gestionadas a aplicaciones pasan por el servicio de conexión de n8n y Composio, que según la página funciona con Zero Data Retention para las llamadas cubiertas. El contenido privado visible en capturas de pantalla aún puede llegar a tu servicio de modelo. La [política de privacidad](https://n8n.io/legal/privacy/) y el [aviso legal](https://n8n.io/imprint/) de n8n GmbH indican Berlín, Alemania."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Son declaraciones del proyecto. PromptQuorum no ha inspeccionado el tráfico de red ni el código fuente."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Fiabilidad real.** El proyecto publica sus propios benchmarks; PromptQuorum no los repitió y no ejecutó ninguna tarea.",
-          "**Seguridad de las acciones.** La documentación dice que la comprobación de aprobación es un juicio de modelo y puede equivocarse; aquí se desconoce con qué frecuencia falla con tu modelo.",
-          "**Inicio de sesión con suscripción.** La guía de modelos describe el inicio de sesión con plan de Claude como experimental y dice que Anthropic no ha aprobado las suscripciones de Claude en productos de terceros; revisa las condiciones del proveedor antes de usar un plan en lugar de una clave de API.",
-          "**Sitios web y CAPTCHA.** Según la guía del navegador, Nod intenta un CAPTCHA hasta tres veces antes de pasarte el navegador; revisa las reglas de cada sitio al que lo dirijas.",
-          "**Calidad de los modelos locales.** Los modelos pequeños deciden con menos fiabilidad en la comprobación de seguridad, según la guía de modelos locales; no se probaron resultados de modelos aquí."
         ]
       },
       "vsAlternatives": {
@@ -1430,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Nod es un agente personal joven, gratuito y con licencia Apache-2.0 que trabaja en su propio navegador y espacio de trabajo en tu ordenador, pregunta antes de las acciones con consecuencias y deja elegir entre modelo en la nube y local. En contra, compartir datos de uso viene activado por defecto, las conexiones a aplicaciones pasan por un servicio alojado por n8n, los modelos locales necesitan llamadas a herramientas y un contexto grande, las versiones de Windows y Linux son vistas previas, y nada de su comportamiento se ha probado aquí. Encaja con quien quiere probar un agente propio y leerá cada aprobación; quien necesite que nada salga del equipo debería desactivar los datos de uso y las trazas, usar un modelo local y revisar qué aplicaciones están conectadas antes de empezar."
+        "content": "Merece la pena probar Nod si quieres un agente gratuito que gestionas tú, con navegador y espacio propios, que pregunta antes de acciones importantes, con modelo en la nube o local. Antes de confiar: es una versión preliminar, el envío de datos de uso está activado por defecto y se puede desactivar, y la comprobación de seguridad es el juicio de un modelo que puede fallar."
       },
       "sources": {
         "id": "sources",
@@ -1454,18 +1562,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Análise do Nod: agente de código aberto com seu próprio computador",
-    "seoTitle": "Antes de instalar o Nod: ele compartilha dados de uso",
-    "intro": "O Nod é um agente pessoal com licença Apache-2.0 da equipe por trás do n8n, que trabalha em seu próprio espaço Linux e navegador, conecta-se aos seus aplicativos e pergunta antes de agir, com o modelo que você escolher. Esta análise reflete o README, a documentação, a página de privacidade e a versão Nod desktop 0.11.4 de 24 de dezembro de 2026, consultados em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Nod.",
-    "metaDescription": "O Nod, agente de código aberto do n8n, roda no seu computador, mas compartilha dados de uso por padrão; um modelo local precisa de ferramentas.",
-    "twitterDescription": "O Nod, agente de código aberto do n8n, roda no seu computador, mas compartilha dados de uso por padrão e um modelo local precisa de chamadas de ferramentas.",
+    "title": "Nod Review: um agente pessoal que pergunta antes de agir",
+    "seoTitle": "Nod Review: um agente pessoal que pergunta antes de agir",
+    "intro": "O Nod vem da equipe do n8n. Tem espaço Linux e navegador próprios, conecta apps como Gmail e Slack, executa tarefas agendadas e pergunta antes de ações importantes. Esta análise cobre instalação, modelos locais, privacidade e alternativas, com base no Desktop 0.11.4 de 24 de dezembro de 2026.",
+    "metaDescription": "Nod Review: agente gratuito Apache-2.0 da n8n com navegador e espaço Linux próprios. Pergunta antes de um envio não pedido. Instalação e modelos locais.",
+    "twitterDescription": "Nod Review: agente gratuito Apache-2.0 da n8n com navegador e espaço Linux próprios. Pergunta antes de um envio não pedido. Instalação e modelos locais.",
     "audience": "Pessoas que querem um agente pessoal no próprio computador e precisam saber o que sai dele, quais modelos funcionam, quão maduro é e quanto custa.",
     "readTime": "8 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1485,11 +1593,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**O Nod (versão desktop 0.11.4, lançada em 24 de dezembro de 2026) é um agente pessoal gratuito com licença Apache-2.0 que roda no seu computador, usa seu próprio espaço Linux e navegador, e envia as requisições de modelo ao provedor escolhido ou a um servidor local como o Ollama.** O que se diz sobre o Nod vem do repositório e da documentação do projeto; a PromptQuorum não o instalou nem o testou.",
+    "leadAnswerBlock": "**O Nod é um agente pessoal gratuito sob Apache-2.0, da n8n, que trabalha em seu próprio navegador e espaço Linux e foi feito para perguntar antes de enviar, publicar ou apagar algo que você não pediu.** Segundo a documentação, senhas salvas são preenchidas sem voltar ao modelo. Roda no seu computador ou servidor, com um modelo em nuvem à sua escolha ou local como o Ollama.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Nod mantém meus dados no meu computador?",
-        "answer": "Segundo a documentação, seus arquivos, sua memória e seus logins salvos ficam na máquina que executa o Nod, mas seu provedor de modelo recebe o que cada tarefa precisa, as conexões com aplicativos passam por padrão por um serviço hospedado pela n8n, e dados básicos de uso vão para a n8n, a menos que você os desative.",
+        "question": "O que torna o Nod diferente?",
+        "answer": "O Nod resolve tarefas no próprio navegador e espaço e foi feito para perguntar antes de enviar, publicar ou apagar algo que você não pediu. Segundo a página de privacidade, senhas do Vault não voltam ao modelo.",
         "bullets": [
           "Grátis e de código aberto; você paga seu provedor de modelo, ou nada com um modelo local.",
           "Aplicativo desktop para macOS, Windows 11 e uma prévia de Linux; também roda a partir do código-fonte ou em um servidor.",
@@ -1505,10 +1613,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Antes de instalar o Nod",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "O que é o Nod?",
         "anchor": "what-is-nod"
       },
@@ -1517,20 +1621,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Nod",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "O que você precisa",
         "anchor": "requirements"
+      },
+      {
+        "label": "Modelos locais",
+        "anchor": "local-models"
       },
       {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
       },
       {
-        "label": "Privacidade e uso da rede",
-        "anchor": "privacy"
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Privacidade e uso da rede",
+        "anchor": "privacy"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -1569,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão desktop 0.11.4 saiu em 24 de dezembro de 2026 e o repositório foi criado em 25 de setembro de 2026; é muito ativo, mas tem só três meses, e nenhum aviso de projeto parado se aplica.",
+          "Manutenção: o Desktop 0.11.4 saiu em 24 de dezembro de 2026 e o repositório tem commits de 31 de dezembro de 2026; foi criado em 25 de setembro de 2026.",
           "Licença: Apache-2.0, segundo o repositório.",
           "Custo: grátis; você traz e paga seu próprio provedor de modelo.",
           "Modelos: OpenAI, Anthropic, Gemini e mais de 20 provedores, ou um servidor local compatível com OpenAI como o Ollama.",
@@ -1578,22 +1694,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "A PromptQuorum não instalou, testou nem mediu o Nod. As afirmações abaixo são do próprio projeto."
+            "text": "A PromptQuorum não instalou nem testou o Nod. Esta análise usa o repositório, as versões e a documentação, lidos em 1º de janeiro de 2027; o comportamento descrito é o declarado pelo projeto."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Antes de instalar o Nod",
-        "content": "**O Nod roda no seu computador, mas os dados de uso vão por padrão para a n8n para novos usuários, seu provedor de modelo vê o que cada tarefa precisa e o criador o chama de prévia inicial.**",
-        "items": [
-          "O que a instalação rápida não mostra: segundo a [página de privacidade](https://nod.n8n.io/docs/trust/privacy/), o compartilhamento de dados de uso começa ativado para novos proprietários e pode ser desligado em Configurações, Privacidade e dados; as conexões com aplicativos passam por padrão por um serviço de conexão hospedado pela n8n.",
-          "Limite conhecido: um modelo local precisa oferecer chamadas de ferramentas e pelo menos 64.000 tokens de contexto, e a verificação de segurança usa por padrão esse modelo no menor nível de raciocínio, segundo o [guia de modelos locais](https://nod.n8n.io/docs/connect/local-models/).",
-          "Cuidado: o [criador diz](https://nod.n8n.io/docs/get-started/what-is-nod/) para esperar arestas e mudanças incompatíveis, e que sua verificação de segurança é um julgamento de modelo e pode errar. Escolha um modelo capaz e leia o que o Nod propõe antes de aprovar.",
-          "Alternativas: [Hermes Agent](/pt/power-local-llm/hermes-agent-review), [Agent Zero](/pt/power-local-llm/agent-zero-review) ou [Browser Use](/pt/power-local-llm/browser-use-review).",
-          "O que esta página acrescenta: o que sai do seu computador, quais modelos funcionam, os requisitos de instalação e o que as fontes deixam em aberto."
-        ],
-        "note": "Consultado em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Nod."
       },
       "overview": {
         "id": "what-is-nod",
@@ -1643,7 +1746,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Download": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "Segundo o [guia de instalação](https://nod.n8n.io/docs/get-started/install-desktop/), o Windows mostra n8n GmbH como editor e Mac e Windows atualizam sozinhos. A PromptQuorum não baixou nenhum arquivo."
+        "note": "Segundo o [guia de instalação](https://nod.n8n.io/docs/get-started/install-desktop/), o Windows mostra n8n GmbH como editora (o SmartScreen pode avisar numa versão nova); Mac e Windows atualizam sozinhos."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Como instalar o Nod",
+        "content": [
+          "**No Mac, baixe o DMG, abra o Nod, deixe preparar o ambiente e conecte um modelo.**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador do seu sistema (tabela acima): DMG para Apple Silicon ou Intel, instalador Windows x64 ou Flatpak para Linux.",
+          "Abra o Nod e escolha Get started para um assistente local ou Connect to a server.",
+          "Aguarde o download do ambiente (cerca de 1,8 GB no Mac) com internet.",
+          "Adicione um modelo em Settings, Models: chave de API, login de assinatura ou seu servidor.",
+          "Revise Settings, Privacy & data e conecte os apps em Apps."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1679,11 +1796,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais",
+        "content": [
+          "**O Nod pode usar um modelo no seu computador ou qualquer servidor compatível com OpenAI.**"
+        ],
+        "items": [
+          "O [guia de modelos locais](https://nod.n8n.io/docs/connect/local-models/) cita Ollama, LM Studio, vLLM e llama.cpp.",
+          "O modelo precisa de chamadas de ferramentas e pelo menos 64.000 tokens de contexto.",
+          "Exemplo com Ollama: baixe `gpt-oss:20b`, inicie com `OLLAMA_CONTEXT_LENGTH=65536 ollama serve` e use `http://localhost:11434/v1` no Nod.",
+          "Seus pedidos vão para o endereço informado; dá para escolher um verificador separado para a checagem de segurança."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Cada item abaixo vem do README ou da documentação do projeto; nenhum foi testado.**"
+          "**Estes recursos vêm do README e da documentação do projeto.**"
         ],
         "items": [
           "**Navegador e espaço de trabalho próprios.** O Nod trabalha em um espaço Linux privado e em seu próprio navegador, que você pode assumir quando um site precisa de você.",
@@ -1694,29 +1824,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Canais e aplicativos.** O aplicativo desktop, o Telegram e o WhatsApp, além de Gmail, Calendar, Slack, Notion, Linear, servidores MCP, APIs HTTP e ferramentas de linha de comando."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Pesquisa: comparar três ferramentas de projeto para uma equipe pequena, com preços em tabela.",
+          "E-mail: achar mensagens de clientes sem resposta e redigir rascunhos.",
+          "Sites: baixar a última fatura de um portal com seu login salvo.",
+          "Agendamento: um resumo às sextas enquanto o computador que roda o Nod estiver ligado."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "Deixar o contexto padrão. A maioria dos servidores começa com 4.096 tokens e alguns cortam as instruções sem erro.",
+          "Escolher um modelo sem chamadas de ferramentas: ele só conversa.",
+          "Aprovar sem ler. A checagem é o julgamento de um modelo e pode errar ([aprovações](https://nod.n8n.io/docs/trust/approvals/)); modelos locais pequenos acertam menos.",
+          "Ignorar os requisitos do Windows: o espaço local exige WSL 2, virtualização por hardware e 20 GB livres; o app de desktop não suporta Windows on Arm.",
+          "Conectar uma assinatura do Claude sem ver os termos: o [guia de modelos](https://nod.n8n.io/docs/connect/models/) chama de experimental e diz que a Anthropic não aprovou assinaturas do Claude em produtos de terceiros.",
+          "Usar em sites que proíbem automação: segundo o [guia do navegador](https://nod.n8n.io/docs/use/browser/), ele tenta um CAPTCHA até três vezes."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e uso da rede",
         "content": [
           "**Segundo a documentação, o Nod mantém seus arquivos, sua memória e seus logins salvos na máquina que o executa, enquanto seu provedor de modelo, os aplicativos conectados e, por padrão, a n8n recebem dados.** O compartilhamento de dados de uso começa ativado para novos proprietários e envia uso de recursos, tipos de tarefa, falhas e respostas de integração; segundo a página, mensagens de chat, memória salva e gravações de tela ficam de fora. Os rastros de conversa começam desativados; se você ativar o serviço de rastros padrão da n8n, a equipe do Nod pode revisar suas conversas e resultados de aplicativos, guardados por 14 dias.",
           "As chamadas gerenciadas a aplicativos passam pelo serviço de conexão da n8n e pela Composio, que segundo a página opera com Zero Data Retention nas chamadas cobertas. Conteúdo privado visível em capturas de tela ainda pode chegar ao seu serviço de modelo. A [política de privacidade](https://n8n.io/legal/privacy/) e o [aviso legal](https://n8n.io/imprint/) da n8n GmbH indicam Berlim, Alemanha."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Estas são declarações do projeto. A PromptQuorum não inspecionou o tráfego de rede nem o código-fonte."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Confiabilidade real.** O projeto publica seus próprios benchmarks; a PromptQuorum não os repetiu e não executou nenhuma tarefa.",
-          "**Segurança das ações.** A documentação diz que a verificação de aprovação é um julgamento de modelo e pode errar; com que frequência isso ocorre com seu modelo é desconhecido aqui.",
-          "**Login com assinatura.** O guia de modelos chama o login com plano do Claude de experimental e diz que a Anthropic não aprovou assinaturas do Claude em produtos de terceiros; confira os termos do provedor antes de usar um plano em vez de uma chave de API.",
-          "**Sites e CAPTCHAs.** Segundo o guia do navegador, o Nod tenta um CAPTCHA até três vezes antes de passar o navegador a você; confira as regras de cada site que você apontar.",
-          "**Qualidade de modelos locais.** Modelos menores decidem com menos confiabilidade na verificação de segurança, segundo o guia de modelos locais; nenhum resultado de modelo foi testado aqui."
         ]
       },
       "vsAlternatives": {
@@ -1772,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "O Nod é um agente pessoal jovem, gratuito e com licença Apache-2.0 que trabalha em seu próprio navegador e espaço de trabalho no seu computador, pergunta antes de ações com consequências e permite escolher entre modelo de nuvem e local. Em contrapartida, o compartilhamento de dados de uso vem ativado por padrão, as conexões com aplicativos passam por um serviço hospedado pela n8n, os modelos locais precisam de chamadas de ferramentas e contexto grande, as versões de Windows e Linux são prévias, e nada do seu comportamento foi testado aqui. Serve a quem quer experimentar um agente próprio e vai ler cada aprovação; quem precisa que nada saia da máquina deve desativar os dados de uso e os rastros, usar um modelo local e conferir os aplicativos conectados antes de começar."
+        "content": "Vale a pena experimentar o Nod se você quer um agente gratuito que você mesmo roda, com navegador e espaço próprios, que pergunta antes de ações importantes, com modelo em nuvem ou local. Antes de confiar: é uma prévia inicial, o compartilhamento de dados de uso vem ligado e pode ser desligado, e a checagem de segurança é o julgamento de um modelo que pode errar."
       },
       "sources": {
         "id": "sources",
@@ -1796,18 +1931,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Nodレビュー：専用のコンピューターを持つオープンソースのエージェント",
-    "seoTitle": "Nodは既定で利用データをn8nへ送信：導入前の確認点",
-    "intro": "Nodは、n8nのチームによるApache-2.0のパーソナルエージェントです。専用のLinux作業環境とブラウザで作業し、アプリに接続し、実行前に確認を求めます。使うモデルは自分で選べます。このレビューは、README、ドキュメント、プライバシーページ、2026年12月24日のNod desktop 0.11.4リリースを2026年12月25日に確認した内容に基づきます。PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "n8n製のオープンソースエージェントNodは自分のPCで動きますが、利用データの共有は既定でオンで、ローカルモデルにはツール呼び出し対応が必要です。",
-    "twitterDescription": "n8n製のオープンソースエージェントNodは自分のPCで動きますが、利用データの共有は既定でオンで、ローカルモデルにはツール呼び出しが必要です。",
+    "title": "Nodレビュー：実行前に確認する自分用エージェント",
+    "seoTitle": "Nodレビュー：実行前に確認する自分用エージェント",
+    "intro": "Nodはn8nのチームが開発しています。専用のLinux作業環境とブラウザーを持ち、GmailやSlackなどに接続し、定期タスクを実行し、影響の大きい操作の前に確認します。本レビューは2026年12月24日のDesktop 0.11.4をもとに、導入、ローカルモデル、プライバシー、代替ツールを扱います。",
+    "metaDescription": "Nodレビュー：n8n製の無料Apache-2.0エージェント。専用ブラウザーとLinux環境を持ち、頼んでいない送信や削除の前に確認します。導入とローカルモデル。",
+    "twitterDescription": "Nodレビュー：n8n製の無料Apache-2.0エージェント。専用ブラウザーとLinux環境を持ち、頼んでいない送信や削除の前に確認します。導入とローカルモデル。",
     "audience": "自分のPCで動くパーソナルエージェントを探していて、何が外へ出るか、使えるモデル、成熟度、費用を知りたい方。",
     "readTime": "8分で読める",
     "educationalLevel": "Intermediate",
@@ -1827,11 +1962,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod（デスクトップ版0.11.4、2026年12月24日公開）は、自分のPCで動く無料のApache-2.0パーソナルエージェントで、専用のLinux作業環境とブラウザを使い、モデルへのリクエストを選んだプロバイダーまたはOllamaなどのローカルサーバーへ送ります。** Nodに関する記述はプロジェクトのリポジトリとドキュメントに基づいており、PromptQuorumはインストールもテストもしていません。",
+    "leadAnswerBlock": "**Nodは、n8nが作る無料のApache-2.0パーソナルエージェントで、専用のブラウザーとLinux作業環境を持ち、頼んでいない送信・投稿・削除の前に確認するよう設計されています。** ドキュメントによると、保存したパスワードはモデルに返さずにサイトへ入力されます。自分のPCやサーバーで動き、クラウドのモデルかOllamaなどのローカルモデルを選べます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "Nodはデータを自分のPCに保てますか？",
-        "answer": "ドキュメントによると、ファイル、メモリ、保存したログインはNodを動かすマシンにとどまりますが、モデルのプロバイダーには各タスクに必要な内容が渡り、アプリ連携は既定でn8nが運営するサービスを通り、基本的な利用データはオフにしない限りn8nに送られます。",
+        "question": "Nodの特徴は何ですか？",
+        "answer": "専用のブラウザーと作業環境で用事を片づけ、頼んでいない送信・投稿・削除の前に確認するよう設計されています。プライバシーページによると、Vaultのパスワードはモデルに返されません。",
         "bullets": [
           "無料のオープンソースで、費用はモデルのプロバイダーに自分で支払うか、ローカルモデルならゼロです。",
           "macOS、Windows 11、Linuxプレビュー向けのデスクトップアプリがあり、ソースやサーバーでも動きます。",
@@ -1847,10 +1982,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Nodをインストールする前に",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Nodとは",
         "anchor": "what-is-nod"
       },
@@ -1859,20 +1990,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Nodの導入手順",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "必要な環境",
         "anchor": "requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
       },
       {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
       },
       {
-        "label": "プライバシーとネットワーク利用",
-        "anchor": "privacy"
+        "label": "使い方の例",
+        "anchor": "usage-examples"
       },
       {
-        "label": "確認できなかった点",
-        "anchor": "who-should-not-use"
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "プライバシーとネットワーク利用",
+        "anchor": "privacy"
       },
       {
         "label": "競合と代替ツール",
@@ -1911,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：デスクトップ0.11.4は2026年12月24日に公開され、リポジトリは2026年9月25日に作成されました。非常に活発ですが、まだ3か月で、放置プロジェクトの警告は付きません。",
+          "保守状況：Desktop 0.11.4は2026年12月24日公開で、リポジトリには12月31日のコミットがあります。作成日は2026年9月25日です。",
           "ライセンス：リポジトリによるとApache-2.0。",
           "費用：無料。モデルのプロバイダーは自分で用意して支払います。",
           "モデル：OpenAI、Anthropic、Geminiなど20以上のプロバイダー、またはOllamaのようなOpenAI互換のローカルサーバー。",
@@ -1920,22 +2063,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumはNodをインストール、テスト、ベンチマークしていません。以下の記述はプロジェクト側の説明です。"
+            "text": "PromptQuorumはNodをインストール・テストしていません。本レビューは2027年1月1日に確認したリポジトリ、リリース、ドキュメントに基づき、動作の説明はプロジェクトの主張です。"
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Nodをインストールする前に",
-        "content": "**Nodは自分のPCで動きますが、新規ユーザーの利用データは既定でn8nに送られ、モデルのプロバイダーは各タスクに必要な内容を見ることになり、作者は初期プレビューと呼んでいます。**",
-        "items": [
-          "かんたん導入では分からないこと：[プライバシーページ](https://nod.n8n.io/docs/trust/privacy/)によると、利用データの共有は新規オーナーでオンから始まり、設定のプライバシーとデータでオフにできます。アプリ連携は既定でn8nが運営する接続サービスを通ります。",
-          "既知の制限：ローカルモデルはツール呼び出しに対応し、64,000トークン以上のコンテキストが必要です。安全確認は既定でそのモデルを最低の推論設定で使います（[ローカルモデルのガイド](https://nod.n8n.io/docs/connect/local-models/)より）。",
-          "注意点：[作者は](https://nod.n8n.io/docs/get-started/what-is-nod/)粗削りな点や互換性のない変更を想定するよう述べ、安全確認はモデルの判断であり誤ることがあるとしています。性能の高いモデルを選び、承認する前にNodの提案を読んでください。",
-          "代替候補：[Hermes Agent](/ja/power-local-llm/hermes-agent-review)、[Agent Zero](/ja/power-local-llm/agent-zero-review)、[Browser Use](/ja/power-local-llm/browser-use-review)。",
-          "このページで分かること：PCから外へ出るもの、使えるモデル、インストール要件、情報源が未確認のままにしている点。"
-        ],
-        "note": "2026年12月25日に確認しました。PromptQuorumはNodをインストール・テストしていません。"
       },
       "overview": {
         "id": "what-is-nod",
@@ -1985,7 +2115,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ダウンロード": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "[インストールガイド](https://nod.n8n.io/docs/get-started/install-desktop/)によると、Windowsでは発行元がn8n GmbHと表示され、MacとWindowsは自動更新されます。PromptQuorumはどのファイルもダウンロードしていません。"
+        "note": "[インストールガイド](https://nod.n8n.io/docs/get-started/install-desktop/)によると、Windowsは発行元をn8n GmbHと表示します（新しい版ではSmartScreenが警告することがあります）。MacとWindowsは自動更新です。"
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Nodの導入手順",
+        "content": [
+          "**MacではDMGを入手してNodを開き、実行環境の準備を待ってからモデルを接続します。**"
+        ],
+        "numberedItems": [
+          "上の表から自分のOS向けを入手：Apple SiliconかIntelのDMG、Windows x64インストーラー、LinuxのFlatpak。",
+          "Nodを開き、ローカルで使うならGet started、サーバー接続ならConnect to a serverを選びます。",
+          "実行環境のダウンロードを待ちます（Macで約1.8GB）。接続を保ってください。",
+          "Settings → Modelsでモデルを追加：APIキー、プランのサインイン、自分のサーバー。",
+          "Settings → Privacy & dataを確認し、Appsで使うアプリを接続します。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2021,11 +2165,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "content": [
+          "**Nodは自分のPCのモデルや、OpenAI互換のサーバーを使えます。**"
+        ],
+        "items": [
+          "[ローカルモデルのガイド](https://nod.n8n.io/docs/connect/local-models/)はOllama、LM Studio、vLLM、llama.cppを挙げています。",
+          "モデルにはツール呼び出しと64,000トークン以上のコンテキストが必要です。",
+          "Ollamaの例：`gpt-oss:20b`を取得し、`OLLAMA_CONTEXT_LENGTH=65536 ollama serve`で起動して、Nodに`http://localhost:11434/v1`を入力します。",
+          "チャットの要求は入力したアドレスに送られます。安全確認用の判定モデルは別に選べます。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下はすべてREADMEまたはプロジェクトのドキュメントの記載で、テストはしていません。**"
+          "**以下の機能はREADMEとプロジェクトのドキュメントに基づきます。**"
         ],
         "items": [
           "**専用のブラウザと作業環境。** Nodは非公開のLinux作業環境と専用ブラウザで作業し、サイトが必要とするときはあなたが操作を引き継げます。",
@@ -2036,29 +2193,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**チャンネルとアプリ。** デスクトップアプリ、Telegram、WhatsApp、およびGmail、カレンダー、Slack、Notion、Linear、MCPサーバー、HTTP API、コマンドラインツール。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "調査：小さなチーム向けの3つのプロジェクトツールを比べ、価格を表にする。",
+          "メール：返信が必要な顧客メールを探して下書きを作る。",
+          "サイト：保存したログインで先月の請求書をダウンロードする。",
+          "定期実行：金曜に週のまとめを受け取る（NodのPCが起動中のみ）。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "サーバーを既定のコンテキストのまま使う。多くは4,096トークンで始まり、指示が無警告で切れることがあります。",
+          "ツール呼び出し非対応のモデルを選ぶ。チャットしかできません。",
+          "読まずに承認する。確認はモデルの判断で誤ることがあります（[承認の仕組み](https://nod.n8n.io/docs/trust/approvals/)）。小型のローカルモデルは判断が不安定です。",
+          "Windowsの要件を見落とす：ローカル環境にはWSL 2、ハードウェア仮想化、20GBの空きが必要で、デスクトップ版はWindows on Armに対応しません。",
+          "Claudeのプランを規約を確認せずに接続する：[モデルのガイド](https://nod.n8n.io/docs/connect/models/)は実験的機能とし、Anthropicは第三者製品でのClaudeサブスクリプションを承認していないと説明しています。",
+          "自動化を禁じるサイトで使う：[ブラウザーのガイド](https://nod.n8n.io/docs/use/browser/)によるとCAPTCHAを最大3回試します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーとネットワーク利用",
         "content": [
           "**ドキュメントによると、Nodはファイル、メモリ、保存したログインを自分が動かすマシンに置き、モデルのプロバイダー、接続したアプリ、そして既定ではn8nがデータを受け取ります。** 利用データの共有は新規オーナーでオンから始まり、機能の利用、タスクの種類、失敗、オンボーディングの回答を送ります。ページによると、チャットメッセージ、保存したメモリ、画面録画は含まれません。会話トレースは初期状態でオフで、n8nの既定のトレースサービスをオンにすると、Nodチームが会話とアプリの結果を確認でき、14日間保管されます。",
           "管理されたアプリ呼び出しはn8nの接続サービスとComposioを通り、ページによると対象の呼び出しはZero Data Retentionで動きます。スクリーンショットに映る非公開の内容は、モデルのサービスに届くことがあります。n8n GmbHの[プライバシーポリシー](https://n8n.io/legal/privacy/)と[法的表記](https://n8n.io/imprint/)にはドイツのベルリンと記載されています。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "これらはプロジェクト側の説明です。PromptQuorumはネットワーク通信もソースコードも検査していません。"
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかった点",
-        "items": [
-          "**実際の信頼性。** プロジェクトは独自のベンチマークを公開しており、PromptQuorumは再現も、タスクの実行もしていません。",
-          "**操作の安全性。** ドキュメントによると承認確認はモデルの判断で誤ることがあり、選んだモデルでどのくらいの頻度かはここでは不明です。",
-          "**サブスクリプションでのサインイン。** モデルのガイドは、Claudeプランでのサインインを実験的とし、AnthropicはサードパーティのプロダクトでのClaudeサブスクリプションを承認していないとしています。APIキーの代わりにプランを使う前に提供元の規約を確認してください。",
-          "**Webサイトとキャプチャ。** ブラウザのガイドによると、Nodはキャプチャを最大3回試してからブラウザをあなたに渡します。対象にするサイトのルールを確認してください。",
-          "**ローカルモデルの品質。** ローカルモデルのガイドによると、小さなモデルは安全確認の判断が不安定です。モデルの結果はここではテストしていません。"
         ]
       },
       "vsAlternatives": {
@@ -2114,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "Nodは、自分のPC上で専用のブラウザと作業環境で動き、影響の大きい操作の前に確認し、クラウドとローカルのモデルを選べる、新しい無料のApache-2.0パーソナルエージェントです。一方で、利用データの共有は既定でオンで、アプリ連携はn8nが運営するサービスを通り、ローカルモデルにはツール呼び出しと大きなコンテキストが必要で、WindowsとLinux版はプレビューであり、挙動はここではテストしていません。自前のエージェントを試したく、承認を毎回読む人に向いています。何もPCから出したくない人は、利用データとトレースをオフにし、ローカルモデルを使い、始める前に接続済みのアプリを確認してください。"
+        "content": "専用のブラウザーと作業環境を持ち、重要な操作の前に確認する無料のセルフ運用エージェントを試したい人に向いています。モデルはクラウドでもローカルでも選べます。使う前に：早期プレビューであること、利用データの共有は標準でオン（オフにできる）こと、安全確認はモデルの判断で誤ることがある点に注意してください。"
       },
       "sources": {
         "id": "sources",
@@ -2138,18 +2300,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Nod 评测：拥有自己电脑的开源个人智能体",
-    "seoTitle": "安装 Nod 之前：它默认向 n8n 共享使用数据",
-    "intro": "Nod 是 n8n 团队推出的 Apache-2.0 个人智能体，在自己的 Linux 工作区和浏览器中工作，连接你的应用，并在行动前征求同意，使用你选择的模型。本评测依据项目的 README、文档、隐私页面和 2026 年 12 月 24 日的 Nod desktop 0.11.4 版本，于 2026 年 12 月 25 日核对；PromptQuorum 没有安装或测试过 Nod。",
-    "metaDescription": "n8n 推出的开源智能体 Nod 在你的电脑上运行，但默认开启使用数据共享，本地模型需要支持工具调用。以下整理了安装前应知道的事实、平台要求与限制。",
-    "twitterDescription": "n8n 推出的开源智能体 Nod 在你的电脑上运行，但默认开启使用数据共享，本地模型需要支持工具调用。事实与限制。",
+    "title": "Nod 评测：行动前先征求同意的个人智能体",
+    "seoTitle": "Nod 评测：行动前先征求同意的个人智能体",
+    "intro": "Nod 出自 n8n 团队，拥有自己的 Linux 工作区和浏览器，可连接 Gmail、Slack 等应用，执行定时任务，并在重要操作前征求同意。本评测基于 2026 年 12 月 24 日的 Desktop 0.11.4，涵盖安装、本地模型、隐私与替代方案。",
+    "metaDescription": "Nod 评测：n8n 出品的免费 Apache-2.0 智能体，自带浏览器和 Linux 工作区，未经要求的发送或删除前会先询问。涵盖安装与本地模型。",
+    "twitterDescription": "Nod 评测：n8n 出品的免费 Apache-2.0 智能体，自带浏览器和 Linux 工作区，未经要求的发送或删除前会先询问。涵盖安装与本地模型。",
     "audience": "想在自己电脑上运行个人智能体，并需要了解哪些数据会离开电脑、哪些模型可用、成熟度如何以及费用的人。",
     "readTime": "阅读约8分钟",
     "educationalLevel": "Intermediate",
@@ -2169,11 +2331,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod（桌面版 0.11.4，2026 年 12 月 24 日发布）是一款免费、采用 Apache-2.0 的个人智能体，在你的电脑上运行，使用自己的 Linux 工作区和浏览器，并把模型请求发给你选择的提供商或 Ollama 等本地服务器。** 关于 Nod 的说法来自项目的仓库和文档；PromptQuorum 没有安装或测试过它。",
+    "leadAnswerBlock": "**Nod 是 n8n 推出的免费 Apache-2.0 个人智能体，在自己的浏览器和 Linux 工作区中工作，设计为在发送、发布或删除你未要求的内容前先征求同意。** 文档称，保存的密码填入网站时不会返回给模型。它运行在你的电脑或服务器上，可选云端模型或 Ollama 等本地模型。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Nod 会把我的数据留在我的电脑上吗？",
-        "answer": "据其文档，你的文件、记忆和已保存的登录留在运行 Nod 的机器上，但模型提供商会收到每项任务所需的内容，应用连接默认经过 n8n 托管的服务，除非关闭，基本使用数据也会发给 n8n。",
+        "question": "Nod 有什么特别之处？",
+        "answer": "Nod 在自己的浏览器和工作区里办事，设计为在发送、发布或删除你未要求的内容前先询问。隐私页面称 Vault 中的密码不会返回给模型。",
         "bullets": [
           "免费开源；模型提供商自付，使用本地模型则无需付费。",
           "提供 macOS、Windows 11 和 Linux 预览版桌面应用，也可从源码或服务器运行。",
@@ -2189,10 +2351,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "安装 Nod 之前",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Nod 是什么？",
         "anchor": "what-is-nod"
       },
@@ -2201,20 +2359,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Nod",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "配置要求",
         "anchor": "requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
       },
       {
         "label": "来源已证实的功能",
         "anchor": "key-features"
       },
       {
-        "label": "隐私与网络使用",
-        "anchor": "privacy"
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
-        "label": "我们未能核实的内容",
-        "anchor": "who-should-not-use"
+        "label": "常见错误",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "隐私与网络使用",
+        "anchor": "privacy"
       },
       {
         "label": "竞品与替代方案",
@@ -2253,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：桌面版 0.11.4 发布于 2026 年 12 月 24 日，仓库创建于 2026 年 9 月 25 日；非常活跃但仅三个月，因此不适用“项目停更”警告。",
+          "维护情况：Desktop 0.11.4 于 2026 年 12 月 24 日发布，仓库有 12 月 31 日的提交；仓库创建于 2026 年 9 月 25 日。",
           "许可证：根据仓库为 Apache-2.0。",
           "费用：免费；你自备并自付模型提供商。",
           "模型：OpenAI、Anthropic、Gemini 等 20 多家提供商，或 Ollama 等兼容 OpenAI 的本地服务器。",
@@ -2262,22 +2432,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum 没有安装、测试或评测过 Nod。以下说法均来自项目自身。"
+            "text": "PromptQuorum 没有安装或测试过 Nod。本评测依据 2027 年 1 月 1 日读取的仓库、发布版本和文档；行为描述均为项目方说法。"
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "安装 Nod 之前",
-        "content": "**Nod 在你的电脑上运行，但新用户的使用数据默认发给 n8n，模型提供商会看到每项任务所需的内容，作者称它是早期预览版。**",
-        "items": [
-          "快速安装看不出来的是：根据[隐私页面](https://nod.n8n.io/docs/trust/privacy/)，使用数据共享对新用户默认开启，可在设置的“隐私与数据”中关闭；应用连接默认经过 n8n 托管的连接服务。",
-          "已知限制：本地模型必须支持工具调用，并提供至少 64,000 个 token 的上下文；安全检查默认以最低推理级别使用该模型，见[本地模型指南](https://nod.n8n.io/docs/connect/local-models/)。",
-          "需要谨慎：[作者表示](https://nod.n8n.io/docs/get-started/what-is-nod/)会有不完善之处和不兼容的变更，其安全检查是模型的判断，可能出错。请选择能力足够的模型，并在批准前阅读 Nod 的提议。",
-          "替代方案：[Hermes Agent](/zh/power-local-llm/hermes-agent-review)、[Agent Zero](/zh/power-local-llm/agent-zero-review)或 [Browser Use](/zh/power-local-llm/browser-use-review)。",
-          "本页补充的内容：哪些数据会离开你的电脑、哪些模型可用、安装要求，以及来源尚未证实的内容。"
-        ],
-        "note": "2026 年 12 月 25 日阅读；PromptQuorum 没有安装或测试过 Nod。"
       },
       "overview": {
         "id": "what-is-nod",
@@ -2327,7 +2484,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "下载": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "据[安装指南](https://nod.n8n.io/docs/get-started/install-desktop/)，Windows 显示发布者为 n8n GmbH，Mac 和 Windows 会自动更新。PromptQuorum 没有下载任何文件。"
+        "note": "据[安装指南](https://nod.n8n.io/docs/get-started/install-desktop/)，Windows 显示发行者为 n8n GmbH（新版本仍可能触发 SmartScreen 提示）；Mac 和 Windows 自动更新。"
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "如何安装 Nod",
+        "content": [
+          "**Mac 上下载 DMG，打开 Nod，等它准备好运行环境后连接模型。**"
+        ],
+        "numberedItems": [
+          "按系统下载安装包（见上表）：Apple Silicon 或 Intel 版 DMG、Windows x64 安装程序或 Linux Flatpak。",
+          "打开 Nod，本地使用选 Get started，连接服务器选 Connect to a server。",
+          "等待运行环境下载（Mac 约 1.8 GB），保持联网。",
+          "在 Settings → Models 添加模型：API 密钥、订阅登录或自己的服务器。",
+          "检查 Settings → Privacy & data，再在 Apps 中连接需要的应用。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2363,11 +2534,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "content": [
+          "**Nod 可使用本机模型或任何 OpenAI 兼容服务器。**"
+        ],
+        "items": [
+          "[本地模型指南](https://nod.n8n.io/docs/connect/local-models/)列出 Ollama、LM Studio、vLLM 和 llama.cpp。",
+          "模型需支持工具调用，并提供至少 64,000 token 的上下文。",
+          "Ollama 示例：拉取 `gpt-oss:20b`，用 `OLLAMA_CONTEXT_LENGTH=65536 ollama serve` 启动，在 Nod 中填写 `http://localhost:11434/v1`。",
+          "聊天请求发往你填写的地址；安全检查可另选检查模型。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源已证实的功能",
         "content": [
-          "**以下每一项都来自 README 或项目文档；均未经测试。**"
+          "**以下功能来自 README 和项目文档。**"
         ],
         "items": [
           "**自己的浏览器和工作区。** Nod 在私有的 Linux 工作区和自己的浏览器中工作，网站需要你时你可以接管。",
@@ -2378,29 +2562,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**渠道与应用。** 桌面应用、Telegram 和 WhatsApp，以及 Gmail、日历、Slack、Notion、Linear、MCP 服务器、HTTP API 和命令行工具。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "调研：为小团队比较三款项目工具，把价格做成表格。",
+          "邮件：找出仍需回复的客户邮件并起草回信。",
+          "网站：用保存的登录信息下载上月账单。",
+          "定时任务：每周五收到总结（运行 Nod 的电脑需开机）。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "让服务器保持默认上下文。多数从 4,096 token 起步，有些会无提示地截断 Nod 的指令。",
+          "选择不支持工具调用的模型，它只能聊天。",
+          "不阅读就批准。检查是模型判断，可能出错（[审批机制](https://nod.n8n.io/docs/trust/approvals/)）；小型本地模型更不可靠。",
+          "忽略 Windows 要求：本地工作区需 WSL 2、硬件虚拟化和 20 GB 空间；桌面版不支持 Windows on Arm。",
+          "未看条款就连接 Claude 订阅：[模型指南](https://nod.n8n.io/docs/connect/models/)称其为实验功能，并称 Anthropic 未批准在第三方产品中使用 Claude 订阅。",
+          "用于禁止自动化的网站：据[浏览器指南](https://nod.n8n.io/docs/use/browser/)，它最多尝试三次 CAPTCHA。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与网络使用",
         "content": [
           "**据其文档，Nod 把你的文件、记忆和已保存的登录留在运行它的机器上，而模型提供商、已连接的应用以及默认情况下的 n8n 会收到数据。** 使用数据共享对新用户默认开启，会发送功能使用情况、任务类型、失败和引导问卷答案；页面称聊天消息、已保存的记忆和屏幕录制不包含在内。对话追踪默认关闭；若开启 n8n 的默认追踪服务，Nod 团队可查看你的对话和应用结果，保存 14 天。",
           "托管的应用调用经过 n8n 的连接服务和 Composio，页面称对涵盖的调用启用 Zero Data Retention。截图中可见的私密内容仍可能到达你的模型服务。n8n GmbH 的[隐私政策](https://n8n.io/legal/privacy/)和[法律声明](https://n8n.io/imprint/)写明柏林，德国。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "这些是项目方的说明。PromptQuorum 没有检查网络流量或源代码。"
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们未能核实的内容",
-        "items": [
-          "**实际可靠性。** 项目发布了自己的基准测试；PromptQuorum 没有复现，也没有运行任何任务。",
-          "**操作的安全性。** 文档称审批检查是模型的判断，可能出错；用你选的模型出错的频率在此未知。",
-          "**订阅登录。** 模型指南称使用 Claude 套餐登录属于实验性功能，并称 Anthropic 未批准在第三方产品中使用 Claude 订阅；用套餐代替 API 密钥之前请先查看提供商的条款。",
-          "**网站与验证码。** 据浏览器指南，Nod 会先尝试验证码最多三次，再把浏览器交给你；请查看你让它访问的每个网站的规则。",
-          "**本地模型质量。** 据本地模型指南，较小的模型在安全检查中的判断不够可靠；这里没有测试任何模型结果。"
         ]
       },
       "vsAlternatives": {
@@ -2456,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Nod 是一款较新的免费 Apache-2.0 个人智能体，在你的电脑上用自己的浏览器和工作区工作，在有后果的操作前征求同意，并可在云端和本地模型之间选择。另一方面，使用数据共享默认开启，应用连接经过 n8n 托管的服务，本地模型需要支持工具调用和较大的上下文，Windows 和 Linux 版本仍是预览版，其行为也没有在这里测试过。它适合想尝试自运行智能体并会阅读每次审批的人；需要任何数据都不离开电脑的人，应关闭使用数据和追踪、使用本地模型，并在开始前检查已连接的应用。"
+        "content": "如果你想试一个免费的自托管智能体，拥有自己的浏览器和工作区、重要操作前先询问、可用云端或本地模型，Nod 值得一试。使用前请注意：它仍是早期预览版，使用数据共享默认开启（可关闭），安全检查是模型的判断，可能出错。"
       },
       "sources": {
         "id": "sources",
@@ -2480,18 +2669,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "مراجعة Nod: وكيل مفتوح المصدر بحاسوبه الخاص",
-    "seoTitle": "قبل تثبيت Nod: يشارك بيانات الاستخدام افتراضيًا مع n8n",
-    "intro": "Nod وكيل شخصي برخصة Apache-2.0 من الفريق الذي يقف وراء n8n، يعمل في مساحة Linux ومتصفح خاصين به، ويتصل بتطبيقاتك ويسأل قبل أن يتصرف، بالنموذج الذي تختاره. تعتمد هذه المراجعة على ملف README والوثائق وصفحة الخصوصية وإصدار Nod desktop 0.11.4 الصادر في 24 ديسمبر 2026، وقد راجعناها في 25 ديسمبر 2026؛ ولم تثبّت PromptQuorum الأداة ولم تختبرها.",
-    "metaDescription": "يعمل Nod، وكيل n8n المفتوح المصدر، على حاسوبك، لكن مشاركة بيانات الاستخدام مفعّلة افتراضيًا ويحتاج النموذج المحلي إلى استدعاء الأدوات.",
-    "twitterDescription": "يعمل Nod، وكيل n8n المفتوح المصدر، على حاسوبك، لكن مشاركة بيانات الاستخدام مفعّلة افتراضيًا ويحتاج النموذج المحلي إلى استدعاء الأدوات.",
+    "title": "مراجعة Nod: وكيل شخصي يسأل قبل أن يتصرف",
+    "seoTitle": "مراجعة Nod: وكيل شخصي يسأل قبل أن يتصرف",
+    "intro": "يأتي Nod من فريق n8n. له مساحة Linux ومتصفح خاصان، ويتصل بتطبيقات مثل Gmail وSlack، وينفّذ مهام مجدولة، ويسأل قبل الإجراءات المهمة. تتناول هذه المراجعة التثبيت والنماذج المحلية والخصوصية والبدائل، استناداً إلى Desktop 0.11.4 الصادر في 24 ديسمبر 2026.",
+    "metaDescription": "مراجعة Nod: وكيل مجاني برخصة Apache-2.0 من n8n بمتصفح ومساحة Linux خاصين به، يسأل قبل إرسال أو حذف لم تطلبه. التثبيت والنماذج المحلية.",
+    "twitterDescription": "مراجعة Nod: وكيل مجاني برخصة Apache-2.0 من n8n بمتصفح ومساحة Linux خاصين به، يسأل قبل إرسال أو حذف لم تطلبه. التثبيت والنماذج المحلية.",
     "audience": "من يريدون وكيلًا شخصيًا على حاسوبهم ويحتاجون إلى معرفة ما يغادره وأي النماذج تعمل ومدى نضجه وكم يكلف.",
     "readTime": "8 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2511,11 +2700,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod (إصدار سطح المكتب 0.11.4 الصادر في 24 ديسمبر 2026) وكيل شخصي مجاني برخصة Apache-2.0 يعمل على حاسوبك، ويستخدم مساحة Linux ومتصفحًا خاصين به، ويرسل طلبات النموذج إلى المزوّد الذي تختاره أو إلى خادم محلي مثل Ollama.** العبارات المتعلقة بـ Nod مصدرها مستودع المشروع ووثائقه؛ ولم تثبّت PromptQuorum الأداة ولم تختبرها.",
+    "leadAnswerBlock": "**Nod وكيل شخصي مجاني برخصة Apache-2.0 من n8n، يعمل في متصفحه ومساحة Linux الخاصة به، وصُمّم ليسأل قبل أن يرسل أو ينشر أو يحذف شيئاً لم تطلبه.** بحسب توثيقه تُعبّأ كلمات المرور المحفوظة دون إعادتها إلى النموذج. يعمل على حاسوبك أو خادمك بنموذج سحابي تختاره أو محلي مثل Ollama.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يُبقي Nod بياناتي على حاسوبي؟",
-        "answer": "بحسب وثائقه تبقى ملفاتك وذاكرتك وعمليات تسجيل الدخول المحفوظة على الجهاز الذي يشغّل Nod، لكن مزوّد النموذج يتلقى ما تحتاجه كل مهمة، وتمر اتصالات التطبيقات افتراضيًا عبر خدمة تستضيفها n8n، وتذهب بيانات استخدام أساسية إلى n8n ما لم توقفها.",
+        "question": "ما الذي يميّز Nod؟",
+        "answer": "ينجز Nod المهام في متصفحه ومساحته، وصُمّم ليسأل قبل أن يرسل أو ينشر أو يحذف ما لم تطلبه. وبحسب صفحة الخصوصية لا تُعاد كلمات مرور Vault إلى النموذج.",
         "bullets": [
           "مجاني ومفتوح المصدر؛ تدفع لمزوّد النموذج، أو لا شيء مع نموذج محلي.",
           "تطبيق لسطح المكتب لأنظمة macOS وWindows 11 ونسخة تجريبية لـ Linux؛ ويعمل أيضًا من الشيفرة المصدرية أو على خادم.",
@@ -2531,10 +2720,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "قبل أن تثبّت Nod",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "ما هو Nod؟",
         "anchor": "what-is-nod"
       },
@@ -2543,20 +2728,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيف تثبّت Nod",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "ما تحتاجه",
         "anchor": "requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
       },
       {
         "label": "الميزات التي أكدتها المصادر",
         "anchor": "key-features"
       },
       {
-        "label": "الخصوصية واستخدام الشبكة",
-        "anchor": "privacy"
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
       },
       {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "الخصوصية واستخدام الشبكة",
+        "anchor": "privacy"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2595,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر إصدار سطح المكتب 0.11.4 في 24 ديسمبر 2026 وأُنشئ المستودع في 25 سبتمبر 2026؛ فهو نشط جدًا لكن عمره ثلاثة أشهر، ولا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: صدر Desktop 0.11.4 في 24 ديسمبر 2026 وفي المستودع تحديثات بتاريخ 31 ديسمبر 2026، وأُنشئ في 25 سبتمبر 2026.",
           "الرخصة: Apache-2.0 بحسب المستودع.",
           "التكلفة: مجاني؛ تحضر مزوّد النموذج وتدفع له بنفسك.",
           "النماذج: OpenAI وAnthropic وGemini وأكثر من 20 مزوّدًا آخر، أو خادم محلي متوافق مع OpenAI مثل Ollama.",
@@ -2604,22 +2801,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "لم تثبّت PromptQuorum أداة Nod ولم تختبرها ولم تقِس أداءها. العبارات التالية من المشروع نفسه."
+            "text": "لم تثبّت PromptQuorum أداة Nod ولم تختبرها. تعتمد هذه المراجعة على المستودع والإصدارات والتوثيق، وقد قُرئت في 1 يناير 2027، ووصف السلوك هو ما يعلنه المشروع."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "قبل أن تثبّت Nod",
-        "content": "**يعمل Nod على حاسوبك، لكن بيانات الاستخدام تذهب افتراضيًا إلى n8n للمستخدمين الجدد، ويرى مزوّد النموذج ما تحتاجه كل مهمة، ويصفه صانعه بأنه معاينة مبكرة.**",
-        "items": [
-          "ما لا يظهره التثبيت السريع: بحسب [صفحة الخصوصية](https://nod.n8n.io/docs/trust/privacy/) تبدأ مشاركة بيانات الاستخدام مفعّلة للمالكين الجدد ويمكن إيقافها من الإعدادات ثم الخصوصية والبيانات؛ وتمر اتصالات التطبيقات افتراضيًا عبر خدمة اتصال تستضيفها n8n.",
-          "حد معروف: يجب أن يدعم النموذج المحلي استدعاء الأدوات وأن يوفر سياقًا لا يقل عن 64,000 رمز، ويستخدم فحص الأمان هذا النموذج افتراضيًا بأدنى مستوى استدلال بحسب [دليل النماذج المحلية](https://nod.n8n.io/docs/connect/local-models/).",
-          "احذر: [يقول الصانع](https://nod.n8n.io/docs/get-started/what-is-nod/) أن تتوقع خشونة وتغييرات غير متوافقة، وأن فحص الأمان لديه حكم نموذج وقد يخطئ. اختر نموذجًا قادرًا واقرأ ما يقترحه Nod قبل أن توافق.",
-          "بدائل: [Hermes Agent](/ar/power-local-llm/hermes-agent-review) أو [Agent Zero](/ar/power-local-llm/agent-zero-review) أو [Browser Use](/ar/power-local-llm/browser-use-review).",
-          "ما تضيفه هذه الصفحة: ما يغادر حاسوبك وأي النماذج تعمل ومتطلبات التثبيت وما تتركه المصادر دون تأكيد."
-        ],
-        "note": "قُرئ في 25 ديسمبر 2026؛ ولم تثبّت PromptQuorum أداة Nod ولم تختبرها."
       },
       "overview": {
         "id": "what-is-nod",
@@ -2669,7 +2853,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التنزيل": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "بحسب [دليل التثبيت](https://nod.n8n.io/docs/get-started/install-desktop/) يعرض Windows الناشر n8n GmbH ويتحدث Mac وWindows تلقائيًا. ولم تنزّل PromptQuorum أي ملف."
+        "note": "بحسب [دليل التثبيت](https://nod.n8n.io/docs/get-started/install-desktop/) يعرض Windows اسم n8n GmbH ناشراً (وقد يحذّر SmartScreen من إصدار جديد)، ويتحدّث Mac وWindows تلقائياً."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "كيف تثبّت Nod",
+        "content": [
+          "**على Mac نزّل ملف DMG وافتح Nod ودعه يجهّز بيئته ثم صِل نموذجاً.**"
+        ],
+        "numberedItems": [
+          "نزّل المثبّت المناسب (الجدول أعلاه): DMG لمعالجات Apple أو Intel، أو مثبّت Windows x64، أو Flatpak لنظام Linux.",
+          "افتح Nod واختر Get started لمساعد محلي أو Connect to a server.",
+          "انتظر تنزيل البيئة (نحو 1.8 غيغابايت على Mac) مع بقاء الاتصال.",
+          "أضف نموذجاً من Settings ثم Models: مفتاح API أو تسجيل دخول باشتراك أو خادمك.",
+          "راجع Settings ثم Privacy & data، وصِل التطبيقات من Apps."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2705,11 +2903,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "content": [
+          "**يستطيع Nod استخدام نموذج على حاسوبك أو أي خادم متوافق مع OpenAI.**"
+        ],
+        "items": [
+          "يذكر [دليل النماذج المحلية](https://nod.n8n.io/docs/connect/local-models/) Ollama وLM Studio وvLLM وllama.cpp.",
+          "يحتاج النموذج إلى استدعاء الأدوات وسياق لا يقل عن 64,000 رمز.",
+          "مثال Ollama: نزّل `gpt-oss:20b` وشغّله بالأمر `OLLAMA_CONTEXT_LENGTH=65536 ollama serve` وأدخل `http://localhost:11434/v1` في Nod.",
+          "تذهب طلبات المحادثة إلى العنوان الذي تدخله، ويمكن اختيار نموذج فحص مستقل للأمان."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات التي أكدتها المصادر",
         "content": [
-          "**كل بند أدناه مصدره README أو وثائق المشروع؛ ولم يُختبر أي منها.**"
+          "**هذه الميزات مأخوذة من ملف README وتوثيق المشروع.**"
         ],
         "items": [
           "**متصفح ومساحة عمل خاصان.** يعمل Nod في مساحة Linux خاصة وفي متصفحه الخاص، ويمكنك تولّيه عندما يحتاجك موقع ما.",
@@ -2720,29 +2931,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**القنوات والتطبيقات.** تطبيق سطح المكتب وTelegram وWhatsApp، إضافة إلى Gmail والتقويم وSlack وNotion وLinear وخوادم MCP وواجهات HTTP وأدوات سطر الأوامر."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "البحث: مقارنة ثلاث أدوات مشاريع لفريق صغير مع جدول للأسعار.",
+          "البريد: العثور على رسائل العملاء التي تنتظر رداً وصياغة ردود.",
+          "المواقع: تنزيل فاتورة الشهر الماضي باستخدام بيانات الدخول المحفوظة.",
+          "الجدولة: ملخص كل جمعة ما دام الحاسوب المشغّل لـNod يعمل."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "ترك سياق الخادم الافتراضي. تبدأ معظم الخوادم بـ4,096 رمزاً وبعضها يقتطع تعليمات Nod دون تنبيه.",
+          "اختيار نموذج بلا استدعاء أدوات؛ فلن يفعل سوى المحادثة.",
+          "الموافقة دون قراءة. الفحص حكم نموذج وقد يخطئ ([الموافقات](https://nod.n8n.io/docs/trust/approvals/))، والنماذج المحلية الصغيرة أقل موثوقية.",
+          "إغفال متطلبات Windows: المساحة المحلية تحتاج WSL 2 وافتراضية عتادية و20 غيغابايت، ولا يدعم تطبيق سطح المكتب Windows on Arm.",
+          "ربط اشتراك Claude دون قراءة الشروط: يصفه [دليل النماذج](https://nod.n8n.io/docs/connect/models/) بالتجريبي ويذكر أن Anthropic لم توافق على اشتراكات Claude داخل منتجات الطرف الثالث.",
+          "استخدامه في مواقع تمنع الأتمتة: بحسب [دليل المتصفح](https://nod.n8n.io/docs/use/browser/) يحاول حل CAPTCHA حتى ثلاث مرات."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية واستخدام الشبكة",
         "content": [
           "**بحسب وثائقه يُبقي Nod ملفاتك وذاكرتك وعمليات تسجيل الدخول المحفوظة على الجهاز الذي يشغّله، بينما يتلقى مزوّد النموذج والتطبيقات المتصلة، وn8n افتراضيًا، بعض البيانات.** تبدأ مشاركة بيانات الاستخدام مفعّلة للمالكين الجدد وترسل استخدام الميزات وأنواع المهام والأعطال وإجابات التهيئة؛ وتقول الصفحة إن رسائل الدردشة والذاكرة المحفوظة وتسجيلات الشاشة لا تدخل فيها. وتبدأ آثار المحادثات متوقفة؛ وإن فعّلت خدمة الآثار الافتراضية لدى n8n يستطيع فريق Nod مراجعة محادثاتك ونتائج التطبيقات، وتُحفظ 14 يومًا.",
           "تمر استدعاءات التطبيقات المُدارة عبر خدمة الاتصال لدى n8n وComposio، وتقول الصفحة إنها تعمل بنظام Zero Data Retention للاستدعاءات المشمولة. وقد يصل المحتوى الخاص الظاهر في لقطات الشاشة إلى خدمة النموذج لديك. وتذكر [سياسة الخصوصية](https://n8n.io/legal/privacy/) و[البيانات القانونية](https://n8n.io/imprint/) لدى n8n GmbH مدينة برلين في ألمانيا."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذه إفادات المشروع نفسه. لم تفحص PromptQuorum حركة الشبكة ولا الشيفرة المصدرية."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**الموثوقية الفعلية.** ينشر المشروع قياسات أداء خاصة به؛ ولم تكررها PromptQuorum ولم تشغّل أي مهمة.",
-          "**سلامة الإجراءات.** تقول الوثائق إن فحص الموافقة حكم نموذج وقد يخطئ؛ وتواتر خطئه مع نموذجك غير معروف هنا.",
-          "**تسجيل الدخول بالاشتراك.** يصف دليل النماذج تسجيل الدخول بخطة Claude بأنه تجريبي ويقول إن Anthropic لم توافق على اشتراكات Claude داخل منتجات الأطراف الثالثة؛ راجع شروط المزوّد قبل استخدام خطة بدل مفتاح API.",
-          "**المواقع وCAPTCHA.** بحسب دليل المتصفح يحاول Nod حل CAPTCHA حتى ثلاث مرات قبل أن يسلّمك المتصفح؛ راجع قواعد كل موقع توجّهه إليه.",
-          "**جودة النماذج المحلية.** تقرر النماذج الأصغر بدرجة أقل من الموثوقية في فحص الأمان بحسب دليل النماذج المحلية؛ ولم تُختبر نتائج النماذج هنا."
         ]
       },
       "vsAlternatives": {
@@ -2798,7 +3014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Nod وكيل شخصي حديث ومجاني برخصة Apache-2.0 يعمل في متصفح ومساحة عمل خاصين به على حاسوبك، ويسأل قبل الإجراءات ذات العواقب، ويتيح الاختيار بين النموذج السحابي والمحلي. في المقابل مشاركة بيانات الاستخدام مفعّلة افتراضيًا، وتمر اتصالات التطبيقات عبر خدمة تستضيفها n8n، وتحتاج النماذج المحلية إلى استدعاء الأدوات وسياق كبير، ونسخ Windows وLinux معاينات، ولم يُختبر أي من سلوكه هنا. يناسب من يريد تجربة وكيل يشغّله بنفسه ويقرأ كل موافقة؛ ومن يحتاج ألا يغادر شيء جهازه عليه إيقاف بيانات الاستخدام والآثار واستخدام نموذج محلي ومراجعة التطبيقات المتصلة قبل البدء."
+        "content": "يستحق Nod التجربة إن أردت وكيلاً مجانياً تديره بنفسك، له متصفحه ومساحته، ويسأل قبل الإجراءات المهمة، بنموذج سحابي أو محلي. انتبه قبل الاعتماد عليه: هو معاينة مبكرة، ومشاركة بيانات الاستخدام مفعّلة افتراضياً ويمكن إيقافها، وفحص الأمان حكم يصدره نموذج وقد يخطئ."
       },
       "sources": {
         "id": "sources",
@@ -2822,18 +3038,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Local AI Agents & Tool Use",
-    "title": "Nod 리뷰: 자기 컴퓨터를 가진 오픈소스 개인 에이전트",
-    "seoTitle": "Nod 설치 전 확인: 기본적으로 사용 데이터를 공유",
-    "intro": "Nod는 n8n 팀이 만든 Apache-2.0 개인 에이전트로, 자체 Linux 작업 공간과 브라우저에서 일하고, 앱에 연결하며, 행동하기 전에 물어봅니다. 사용할 모델은 직접 고릅니다. 이 리뷰는 README, 문서, 개인정보 페이지, 2026년 12월 24일의 Nod desktop 0.11.4 릴리스를 2026년 12월 25일에 확인한 내용에 기반하며, PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "n8n의 오픈소스 에이전트 Nod는 내 컴퓨터에서 실행되지만 사용 데이터 공유가 기본으로 켜져 있고 로컬 모델은 도구 호출이 필요합니다.",
-    "twitterDescription": "n8n의 오픈소스 에이전트 Nod는 내 컴퓨터에서 실행되지만 사용 데이터 공유가 기본으로 켜져 있고 로컬 모델은 도구 호출이 필요합니다.",
+    "title": "Nod 리뷰: 행동하기 전에 먼저 묻는 개인 에이전트",
+    "seoTitle": "Nod 리뷰: 행동하기 전에 먼저 묻는 개인 에이전트",
+    "intro": "Nod는 n8n 팀이 만듭니다. 전용 Linux 작업 공간과 브라우저를 갖추고 Gmail, Slack 같은 앱에 연결하며 예약 작업을 실행하고 중요한 행동 전에 확인합니다. 이 리뷰는 2026년 12월 24일의 Desktop 0.11.4를 기준으로 설치, 로컬 모델, 개인정보, 대안을 다룹니다.",
+    "metaDescription": "Nod 리뷰: n8n의 무료 Apache-2.0 에이전트. 전용 브라우저와 Linux 작업 공간을 갖추고 요청하지 않은 전송이나 삭제 전에 묻습니다. 설치와 로컬 모델.",
+    "twitterDescription": "Nod 리뷰: n8n의 무료 Apache-2.0 에이전트. 전용 브라우저와 Linux 작업 공간을 갖추고 요청하지 않은 전송이나 삭제 전에 묻습니다. 설치와 로컬 모델.",
     "audience": "자기 컴퓨터에서 개인 에이전트를 쓰려는 분으로, 무엇이 밖으로 나가는지, 어떤 모델이 되는지, 얼마나 성숙했는지, 비용이 얼마인지 알고 싶은 분.",
     "readTime": "8분 읽기",
     "educationalLevel": "Intermediate",
@@ -2853,11 +3069,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows 11 PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Nod(데스크톱 버전 0.11.4, 2026년 12월 24일 공개)는 내 컴퓨터에서 실행되는 무료 Apache-2.0 개인 에이전트로, 자체 Linux 작업 공간과 브라우저를 쓰며 모델 요청을 선택한 제공업체나 Ollama 같은 로컬 서버로 보냅니다.** Nod에 관한 내용은 프로젝트의 저장소와 문서에서 가져왔으며, PromptQuorum은 설치하거나 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Nod는 n8n이 만든 무료 Apache-2.0 개인 에이전트로, 전용 브라우저와 Linux 작업 공간에서 일하며 요청하지 않은 전송, 게시, 삭제 전에 확인하도록 설계되었습니다.** 문서에 따르면 저장된 비밀번호는 모델에 반환되지 않은 채 사이트에 입력됩니다. 내 컴퓨터나 서버에서 실행하며 원하는 클라우드 모델이나 Ollama 같은 로컬 모델을 씁니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Nod는 데이터를 내 컴퓨터에 보관합니까?",
-        "answer": "문서에 따르면 파일, 메모리, 저장된 로그인은 Nod를 실행하는 기기에 남지만, 모델 제공업체는 각 작업에 필요한 내용을 받고, 앱 연결은 기본적으로 n8n이 호스팅하는 서비스를 거치며, 기본 사용 데이터는 끄지 않으면 n8n으로 전송됩니다.",
+        "question": "Nod의 특징은 무엇인가요?",
+        "answer": "Nod는 전용 브라우저와 작업 공간에서 일을 처리하며, 요청하지 않은 전송, 게시, 삭제 전에 확인하도록 설계되었습니다. 개인정보 페이지에 따르면 Vault의 비밀번호는 모델에 반환되지 않습니다.",
         "bullets": [
           "무료 오픈소스이며 모델 제공업체 비용은 직접 내고, 로컬 모델이면 무료입니다.",
           "macOS, Windows 11, Linux 미리보기용 데스크톱 앱이 있으며 소스나 서버에서도 실행됩니다.",
@@ -2873,10 +3089,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Nod 설치 전에",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Nod란",
         "anchor": "what-is-nod"
       },
@@ -2885,20 +3097,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Nod 설치 방법",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "필요한 사양",
         "anchor": "requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
       },
       {
         "label": "출처로 확인된 기능",
         "anchor": "key-features"
       },
       {
-        "label": "개인정보 보호와 네트워크 사용",
-        "anchor": "privacy"
+        "label": "사용 예시",
+        "anchor": "usage-examples"
       },
       {
-        "label": "확인하지 못한 사항",
-        "anchor": "who-should-not-use"
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "개인정보 보호와 네트워크 사용",
+        "anchor": "privacy"
       },
       {
         "label": "경쟁 제품과 대안",
@@ -2937,7 +3161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 데스크톱 0.11.4는 2026년 12월 24일에 공개되었고 저장소는 2026년 9월 25일에 만들어졌습니다. 매우 활발하지만 석 달밖에 되지 않았으며 방치 프로젝트 경고는 적용되지 않습니다.",
+          "유지보수: Desktop 0.11.4는 2026년 12월 24일에 출시되었고 저장소에 12월 31일 커밋이 있습니다. 저장소는 2026년 9월 25일에 만들어졌습니다.",
           "라이선스: 저장소 기준 Apache-2.0.",
           "비용: 무료이며 모델 제공업체는 직접 마련해 비용을 냅니다.",
           "모델: OpenAI, Anthropic, Gemini 등 20곳 이상, 또는 Ollama 같은 OpenAI 호환 로컬 서버.",
@@ -2946,22 +3170,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 Nod를 설치, 테스트, 벤치마크하지 않았습니다. 아래 내용은 프로젝트 측 설명입니다."
+            "text": "PromptQuorum은 Nod를 설치하거나 테스트하지 않았습니다. 이 리뷰는 2027년 1월 1일에 확인한 저장소, 릴리스, 문서를 바탕으로 하며 동작 설명은 프로젝트의 주장입니다."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Nod 설치 전에",
-        "content": "**Nod는 내 컴퓨터에서 실행되지만 신규 사용자의 사용 데이터는 기본적으로 n8n으로 전송되고, 모델 제공업체는 각 작업에 필요한 내용을 보며, 제작자는 이를 초기 미리보기라고 합니다.**",
-        "items": [
-          "간단한 설치로는 알 수 없는 점: [개인정보 페이지](https://nod.n8n.io/docs/trust/privacy/)에 따르면 사용 데이터 공유는 신규 소유자에게 켜진 상태로 시작하며 설정의 개인정보 및 데이터에서 끌 수 있습니다. 앱 연결은 기본적으로 n8n이 호스팅하는 연결 서비스를 거칩니다.",
-          "알려진 제한: 로컬 모델은 도구 호출을 지원하고 최소 64,000토큰의 컨텍스트를 제공해야 하며, 안전 점검은 기본적으로 그 모델을 가장 낮은 추론 수준으로 사용합니다([로컬 모델 가이드](https://nod.n8n.io/docs/connect/local-models/) 기준).",
-          "주의: [제작자는](https://nod.n8n.io/docs/get-started/what-is-nod/) 거친 부분과 호환되지 않는 변경을 예상하라고 하며, 안전 점검은 모델의 판단이라 틀릴 수 있다고 말합니다. 성능이 충분한 모델을 고르고 승인하기 전에 Nod의 제안을 읽으세요.",
-          "대안: [Hermes Agent](/ko/power-local-llm/hermes-agent-review), [Agent Zero](/ko/power-local-llm/agent-zero-review), [Browser Use](/ko/power-local-llm/browser-use-review).",
-          "이 페이지가 더하는 것: 내 컴퓨터를 떠나는 것, 쓸 수 있는 모델, 설치 요구 사항, 출처가 확인하지 못한 점."
-        ],
-        "note": "2026년 12월 25일에 확인했습니다. PromptQuorum은 Nod를 설치하거나 테스트하지 않았습니다."
       },
       "overview": {
         "id": "what-is-nod",
@@ -3011,7 +3222,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "다운로드": "[n8n-io/nod](https://github.com/n8n-io/nod)"
           }
         ],
-        "note": "[설치 가이드](https://nod.n8n.io/docs/get-started/install-desktop/)에 따르면 Windows는 게시자를 n8n GmbH로 표시하며 Mac과 Windows는 자동으로 업데이트됩니다. PromptQuorum은 어떤 파일도 내려받지 않았습니다."
+        "note": "[설치 안내](https://nod.n8n.io/docs/get-started/install-desktop/)에 따르면 Windows는 게시자를 n8n GmbH로 표시합니다(새 버전은 SmartScreen이 경고할 수 있음). Mac과 Windows는 자동 업데이트됩니다."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Nod 설치 방법",
+        "content": [
+          "**Mac에서는 DMG를 받아 Nod를 열고 실행 환경 준비를 기다린 뒤 모델을 연결합니다.**"
+        ],
+        "numberedItems": [
+          "위 표에서 내 시스템용 설치 파일을 받습니다. Apple Silicon 또는 Intel용 DMG, Windows x64 설치 파일, Linux Flatpak.",
+          "Nod를 열고 로컬 도우미는 Get started, 서버 연결은 Connect to a server를 선택합니다.",
+          "실행 환경이 내려받아질 때까지 기다립니다(Mac 기준 약 1.8GB). 인터넷을 유지하세요.",
+          "Settings → Models에서 모델을 추가합니다. API 키, 요금제 로그인 또는 내 서버.",
+          "Settings → Privacy & data를 확인하고 Apps에서 필요한 앱을 연결합니다."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -3047,11 +3272,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "content": [
+          "**Nod는 내 컴퓨터의 모델이나 OpenAI 호환 서버를 사용할 수 있습니다.**"
+        ],
+        "items": [
+          "[로컬 모델 안내](https://nod.n8n.io/docs/connect/local-models/)는 Ollama, LM Studio, vLLM, llama.cpp를 언급합니다.",
+          "모델은 도구 호출을 지원하고 컨텍스트가 64,000토큰 이상이어야 합니다.",
+          "Ollama 예: `gpt-oss:20b`를 받고 `OLLAMA_CONTEXT_LENGTH=65536 ollama serve`로 실행한 뒤 Nod에 `http://localhost:11434/v1`을 입력합니다.",
+          "채팅 요청은 입력한 주소로 가며, 안전 확인용 검사 모델은 따로 고를 수 있습니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인된 기능",
         "content": [
-          "**아래 항목은 모두 README 또는 프로젝트 문서에서 가져왔으며 테스트하지 않았습니다.**"
+          "**아래 기능은 README와 프로젝트 문서에 근거합니다.**"
         ],
         "items": [
           "**자체 브라우저와 작업 공간.** Nod는 비공개 Linux 작업 공간과 자체 브라우저에서 일하며, 사이트가 사용자를 필요로 하면 직접 넘겨받을 수 있습니다.",
@@ -3062,29 +3300,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**채널과 앱.** 데스크톱 앱, Telegram, WhatsApp, 그리고 Gmail, 캘린더, Slack, Notion, Linear, MCP 서버, HTTP API, 명령줄 도구."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "조사: 소규모 팀을 위한 프로젝트 도구 세 가지를 비교해 가격표로 정리합니다.",
+          "이메일: 답장이 필요한 고객 메일을 찾아 초안을 씁니다.",
+          "웹사이트: 저장된 로그인으로 지난달 청구서를 내려받습니다.",
+          "예약: 금요일마다 주간 요약을 받습니다(Nod가 실행 중인 컴퓨터가 켜져 있어야 함)."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "서버를 기본 컨텍스트로 두기. 대부분 4,096토큰으로 시작하며 일부는 오류 없이 지시문을 잘라냅니다.",
+          "도구 호출이 없는 모델 고르기. 대화만 할 수 있습니다.",
+          "읽지 않고 승인하기. 확인은 모델의 판단이라 틀릴 수 있고([승인 방식](https://nod.n8n.io/docs/trust/approvals/)) 작은 로컬 모델은 덜 믿을 만합니다.",
+          "Windows 요구 사항 놓치기: 로컬 작업 공간에는 WSL 2, 하드웨어 가상화, 20GB 여유 공간이 필요하며 데스크톱 앱은 Windows on Arm을 지원하지 않습니다.",
+          "약관을 확인하지 않고 Claude 요금제 연결하기: [모델 안내](https://nod.n8n.io/docs/connect/models/)는 실험 기능이며 Anthropic이 타사 제품 내 Claude 구독을 승인하지 않았다고 설명합니다.",
+          "자동화를 금지하는 사이트에 쓰기: [브라우저 안내](https://nod.n8n.io/docs/use/browser/)에 따르면 CAPTCHA를 최대 세 번 시도합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보 보호와 네트워크 사용",
         "content": [
           "**문서에 따르면 Nod는 파일, 메모리, 저장된 로그인을 실행하는 기기에 두지만, 모델 제공업체, 연결된 앱, 그리고 기본적으로 n8n이 데이터를 받습니다.** 사용 데이터 공유는 신규 소유자에게 켜진 상태로 시작하며 기능 사용, 작업 유형, 실패, 온보딩 응답을 보냅니다. 페이지에 따르면 채팅 메시지, 저장된 메모리, 화면 녹화는 제외됩니다. 대화 추적은 기본으로 꺼져 있으며, n8n의 기본 추적 서비스를 켜면 Nod 팀이 대화와 앱 결과를 검토할 수 있고 14일간 보관됩니다.",
           "관리형 앱 호출은 n8n의 연결 서비스와 Composio를 거치며, 페이지에 따르면 대상 호출에는 Zero Data Retention이 적용됩니다. 스크린샷에 보이는 비공개 내용은 여전히 모델 서비스에 도달할 수 있습니다. n8n GmbH의 [개인정보 처리방침](https://n8n.io/legal/privacy/)과 [법적 고지](https://n8n.io/imprint/)에는 독일 베를린이 기재되어 있습니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "이는 프로젝트 측의 설명입니다. PromptQuorum은 네트워크 트래픽과 소스 코드를 검사하지 않았습니다."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 사항",
-        "items": [
-          "**실제 신뢰성.** 프로젝트는 자체 벤치마크를 공개하며 PromptQuorum은 이를 재현하지도 작업을 실행하지도 않았습니다.",
-          "**동작의 안전성.** 문서에 따르면 승인 점검은 모델의 판단이라 틀릴 수 있으며, 선택한 모델에서 얼마나 자주 틀리는지는 여기서 알 수 없습니다.",
-          "**구독 로그인.** 모델 가이드는 Claude 플랜 로그인을 실험적이라 하고 Anthropic이 서드파티 제품 안의 Claude 구독을 승인하지 않았다고 말합니다. API 키 대신 플랜을 쓰기 전에 제공업체의 약관을 확인하세요.",
-          "**웹사이트와 캡차.** 브라우저 가이드에 따르면 Nod는 캡차를 최대 세 번 시도한 뒤 브라우저를 사용자에게 넘깁니다. 대상으로 삼는 각 사이트의 규칙을 확인하세요.",
-          "**로컬 모델 품질.** 로컬 모델 가이드에 따르면 작은 모델은 안전 점검 판단이 덜 안정적입니다. 모델 결과는 여기서 테스트하지 않았습니다."
         ]
       },
       "vsAlternatives": {
@@ -3140,7 +3383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "Nod는 내 컴퓨터에서 자체 브라우저와 작업 공간으로 일하고, 영향이 큰 동작 전에 묻고, 클라우드와 로컬 모델 중에서 고를 수 있는 새롭고 무료인 Apache-2.0 개인 에이전트입니다. 반면 사용 데이터 공유는 기본으로 켜져 있고, 앱 연결은 n8n이 호스팅하는 서비스를 거치며, 로컬 모델에는 도구 호출과 큰 컨텍스트가 필요하고, Windows와 Linux 빌드는 미리보기이며, 동작은 여기서 테스트되지 않았습니다. 직접 운영하는 에이전트를 시험해 보고 승인을 하나씩 읽을 사람에게 맞으며, 아무것도 컴퓨터 밖으로 나가면 안 되는 사람은 시작하기 전에 사용 데이터와 추적을 끄고 로컬 모델을 쓰며 연결된 앱을 확인해야 합니다."
+        "content": "전용 브라우저와 작업 공간을 갖추고 중요한 행동 전에 묻는 무료 자체 운영 에이전트를 원한다면 Nod를 써 볼 만합니다. 모델은 클라우드나 로컬 중에서 고릅니다. 쓰기 전에 확인하세요. 초기 프리뷰이며, 사용 데이터 공유가 기본으로 켜져 있고(끌 수 있음), 안전 확인은 모델의 판단이라 틀릴 수 있습니다."
       },
       "sources": {
         "id": "sources",
@@ -3163,5 +3406,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

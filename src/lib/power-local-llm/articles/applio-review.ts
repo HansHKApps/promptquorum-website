@@ -1,25 +1,24 @@
 // Applio Review: free open-source voice conversion suite that runs on your own machine
 // Slug: applio-review
 // Facts read 2026-12-22 from applio.org (home, download, security), docs.applio.org (installation), github.com/IAHispano/Applio (README, TERMS_OF_USE.md, releases, commits, GitHub API) and github.com/IAHispano/Applio-App (releases, commits). No privacy policy page (404). Not hands-on tested, no network capture.
-// Stale-project warning is OFF (engine commit 2026-12-19, Desktop v1.1.1 on 2026-12-09). HQ flag unset (no country in Terms of Use or on the site; community project).
+// Stale-project warning is OFF (repository commit 2026-12-31, engine 3.8.1 and Desktop v1.2.1 on 2026-12-30). HQ flag unset (no country in Terms of Use or on the site; community project).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-en.webp",
-    "title": "Applio Review: Free Open-Source Voice Conversion Suite for Your Own Machine",
-    "seoTitle": "Applio Review: Free MIT Voice Conversion, Runs Locally",
+    "title": "Applio Review: Free Local Voice Conversion and Cloning",
+    "seoTitle": "Applio Review: Free Local Voice Conversion and Cloning",
     "intro": "Applio is a free, open-source voice conversion suite that converts audio into another voice, changes your voice in real time and trains custom voice models. It ships as a desktop app and as a Python app with a browser interface, for Windows, macOS and Linux. This review covers setup, features, privacy, the Terms of Use and limits.",
-    "metaDescription": "Applio is a free MIT-licensed voice conversion suite for Windows, macOS and Linux: audio conversion, real-time voice change and model training on your own machine. Setup, privacy and Terms of Use checked.",
-    "twitterDescription": "Applio review: free open-source voice conversion with a desktop app and a Gradio interface, real-time voice change and model training. Sources checked, not hands-on tested.",
+    "metaDescription": "Applio review: free MIT voice converter for Windows, macOS and Linux with voice training and one-shot cloning on your own machine. Setup, hardware, terms.",
+    "twitterDescription": "Applio review: convert, clone and train voices on your own computer with a free MIT app for Windows, macOS and Linux.",
     "audience": "People who convert or cover audio with voice models, train their own voice from a dataset, or want a local alternative to online voice changers, and who need to know the setup steps and the usage rules.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +33,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio is a free, open-source (MIT) voice conversion suite that converts audio into another voice, changes your voice in real time and trains custom voice models on your own computer.** It comes as Applio Desktop for Windows, macOS and Linux and as a Python app with a Gradio browser interface. The project describes itself as local-first with no account and no telemetry, but setup, downloads and the Edge TTS voices need internet access. This review rests on the website, documentation and repositories, not on hands-on testing.",
+    "leadAnswerBlock": "**Applio converts, clones and trains voices on your own computer, free and under the MIT licence.** Since engine 3.8.1 it also offers cloning from a 3 to 10 second reference clip with the new HSVC V5 engine, which the project labels a research preview. It runs as Applio Desktop for Windows, macOS and Linux or as a Python app in your browser; setup and downloads need internet access.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Applio run locally?",
-        "answer": "According to the project, yes: conversion and training run on your own machine, with no account, no telemetry and no cloud dependency for core features. First-run setup, model downloads and the Edge TTS text-to-speech voices need internet access.",
+        "answer": "Yes. According to the project, conversion and training run on your own machine with no account, no telemetry and no cloud dependency for core features. First-run setup, model downloads and Edge TTS voices need internet access.",
         "bullets": [
           "MIT licence, free; Desktop installers for Windows, macOS and Linux.",
           "Features: voice conversion, real-time voice change, model training, voice blending, text to speech and audio separation.",
-          "Latest releases read: Desktop 1.1.1 (9 December 2026) and engine 3.7.2 (19 November 2026)."
+          "Latest releases: Desktop 1.2.1 and engine 3.8.1 (both 30 December 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -65,8 +64,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "How to Set Up Applio",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Ways to run it",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Local Models",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Rules",
@@ -110,10 +129,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licence: MIT for the engine and the Desktop app; the official version also asks you to follow its Terms of Use.",
-          "Two interfaces share one engine: Applio Desktop (version 1.1.1) and a Python app with a Gradio browser interface (engine release 3.7.2).",
+          "Two interfaces share one engine: Applio Desktop 1.2.1 and a Python app with a Gradio browser interface (engine 3.8.1), both released on 30 December 2026.",
           "The security page says there is no account, no telemetry and no cloud dependency for core features; setup, downloads and Edge TTS voices need the internet.",
-          "The engine README says Applio will no longer receive frequent updates, only security patches, dependency updates and occasional features.",
+          "HSVC V5, a research preview, adds one-shot cloning from a 3 to 10 second clip and offline speech in nine languages; RVC stays the default.",
           "The Terms of Use prohibit harmful, deceptive and unauthorised uses, and ask that you own or have permission for the audio you process."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Applio. This review relies on the website, documentation and repositories, read on 1 January 2027."
+          }
         ]
       },
       "getIt": {
@@ -146,9 +171,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Releases",
             "Link": "[Releases](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "Item": "Compiled Windows package",
+            "Link": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "The download page says the macOS build is not Apple-notarized yet and shows a Terminal command to clear the quarantine flag if macOS reports it as damaged. First-run setup installs the Python environment and needs internet access."
+        "note": "The download page says macOS builds are ad-hoc signed, not Apple-notarized: after the first try, choose Open Anyway under System Settings, Privacy & Security. First-run setup installs the Python environment and needs internet access."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -160,15 +189,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Applio": "Desktop 1.1.1; engine 3.7.2"
+            "Applio": "Desktop 1.2.1; engine 3.8.1"
           },
           {
             "Attribute": "Released",
-            "Applio": "Desktop 1.1.1 on 9 December 2026"
+            "Applio": "Both on 30 December 2026"
           },
           {
             "Attribute": "Last updated",
-            "Applio": "Last engine commit 19 December 2026"
+            "Applio": "31 December 2026 (repository commits)"
           },
           {
             "Attribute": "Licence",
@@ -197,12 +226,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The text-to-speech feature generates speech and then runs it through a voice model; the documentation says the Edge TTS voices need internet access."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "How to Set Up Applio",
+        "content": [
+          "**Pick one route, finish setup, then test one voice model on a short recording.**"
+        ],
+        "numberedItems": [
+          "Download Applio Desktop from the [official releases](https://github.com/IAHispano/Applio-App/releases), or the compiled Windows zip for the browser version.",
+          "Install it as a normal user in a folder you can write to; the Windows app keeps its data in a `data` folder beside the program.",
+          "Open Applio, accept the terms and let first-run setup finish; use Install / Repair if a check fails.",
+          "Add a voice model under Models.",
+          "Convert a 10 to 20 second recording with pitch 0 and WAV or FLAC output, then compare it with the original."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Ways to Install and Run Applio",
         "content": [
-          "**Choose one route: the Desktop app, the compiled Windows Gradio package or a source install.** The documentation says you do not need both interfaces.",
-          "PromptQuorum did not install or run any of them."
+          "**Choose one route: the Desktop app, the compiled Windows Gradio package or a source install.** The documentation says you do not need both interfaces."
         ],
         "columns": [
           "Route",
@@ -231,18 +273,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The documentation gives no fixed minimum; what you need depends on whether you convert, train or go live.**"
+        ],
+        "items": [
+          "Graphics: the [installation guide](https://docs.applio.org/getting-started/installation/) names NVIDIA CUDA, AMD ROCm or ZLUDA and Apple MPS.",
+          "Systems: Windows 10 or 11 (64-bit), macOS 12 or newer, Linux AppImage or .deb.",
+          "Training example from the maker: an HSVC V5 fine-tune takes about 13 minutes on an 8 GB consumer GPU.",
+          "FFmpeg must be installed on Linux and macOS; the Windows package includes it."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Models",
+        "content": [
+          "**Applio runs voice models on your machine, not chat models.**"
+        ],
+        "items": [
+          "RVC is the default architecture and works with existing third-party RVC v2 .pth models and .index files.",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/) is a 48 kHz research preview with the index built into the model file.",
+          "Only use models from sources you trust; the security page asks you to check downloads."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Convert an isolated vocal for a cover using a voice model you have the right to use.",
+          "Change your own voice live in Realtime, with headphones to avoid feedback.",
+          "Train a model from your own recordings, keeping one clip out to compare results.",
+          "Generate speech from text with Edge TTS or offline native HSVC."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "Starting with a whole song. Use an isolated vocal, not the full mix.",
+          "Using a training embedder or index that does not match the model.",
+          "Installing the Windows browser version in a OneDrive folder or a path with spaces or non-ASCII characters, which its startup check rejects.",
+          "Running out of GPU memory in training: close other GPU work and lower the batch size ([troubleshooting](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy, Terms of Use and Limits",
         "content": [
-          "**Applio describes itself as local-first, but PromptQuorum found no privacy policy.** The page applio.org/privacy returns not-found, and PromptQuorum did not inspect network traffic."
+          "**Applio describes itself as local-first; no privacy policy was found at applio.org/privacy on 1 January 2027.**"
         ],
         "items": [
           "The security page says Applio runs on your machine and that audio and models do not leave it unless you share them, with no account and no telemetry.",
           "The documentation says setup, downloads and Edge TTS need internet access, and audio separation may download packages and models on first use.",
           "The Terms of Use say you must own the audio or have permission, and they prohibit content that defames or harms others, unauthorised distribution and deceptive practices.",
           "The Terms of Use state that Applio and its contributors disclaim liability for misuse; legal duties around voice likeness and consent depend on your country and are not covered here.",
-          "The engine README says development will focus mainly on security patches, dependency updates and occasional improvements. No company or address is given, so no headquarters country is shown."
+          "The project is run by IAHispano as a community project. No company or address is given, so no headquarters country is shown."
         ]
       },
       "vsAlternatives": {
@@ -285,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does Applio need an internet connection?",
-            "a": "Setup, downloads and the Edge TTS voices need it. Once models are downloaded, the documentation says they can be used for local conversion; PromptQuorum did not test offline use."
+            "a": "Setup, downloads and the Edge TTS voices need it. Once models are downloaded, the documentation says they can be used for local conversion."
           },
           {
             "q": "Can I use Applio for commercial work?",
@@ -293,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is Applio still developed?",
-            "a": "Yes, with a lower pace: the README says it will no longer receive frequent updates, and the repository showed commits as recently as 19 December 2026."
+            "a": "Yes. Engine 3.8.1 and Desktop 1.2.1 were released on 30 December 2026."
           }
         ]
       },
@@ -301,8 +388,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "Applio suits people who want to convert, cover or train voices on their own machine with a free tool that has both a desktop app and a browser interface, and who accept the Terms of Use.",
-          "The reservations: setup needs the internet and a suitable GPU is advisable, there is no privacy policy, the macOS build is not notarized, the pace of updates has slowed by the project’s own statement, and it was not hands-on tested."
+          "Applio is worth it if you want to convert, clone or train voices on your own machine with a free MIT tool that has both a desktop app and a browser interface.",
+          "Check before you rely on it: accept the Terms of Use, plan a suitable GPU for training, and note that no privacy policy was found."
         ]
       },
       "sources": {
@@ -315,7 +402,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Installation docs](https://docs.applio.org/getting-started/installation) — setup, hardware and network notes.",
           "[GitHub engine repository](https://github.com/IAHispano/Applio) — README, licence and releases.",
           "[Terms of Use](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — permitted and prohibited uses.",
-          "[Desktop releases](https://github.com/IAHispano/Applio-App/releases) — version 1.1.1 and release notes."
+          "[Desktop releases](https://github.com/IAHispano/Applio-App/releases) — version 1.2.1 and release notes.",
+          "[HSVC V5 guide](https://docs.applio.org/getting-started/hsvc/) — research preview, cloning and offline speech.",
+          "[Troubleshooting](https://docs.applio.org/getting-started/report-error/) — common problems."
         ]
       },
       "relatedReading": {
@@ -326,21 +415,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/IAHispano/Applio",
+    "nugget": {
+      "angle": "free MIT local voice conversion, training and one-shot cloning",
+      "fact": "Per the project docs, Applio converts, trains and (with the HSVC V5 research preview in 3.8.1) clones from a 3-10 s reference clip on your own machine; MIT licensed.",
+      "sourceUrl": "https://docs.applio.org/getting-started/hsvc/",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-de.webp",
-    "title": "Applio im Test: Kostenlose quelloffene Sprachkonvertierung für den eigenen Rechner",
-    "seoTitle": "Applio im Test: Gratis MIT Sprachkonvertierung, lokal",
-    "intro": "Applio ist eine kostenlose, quelloffene Suite zur Sprachkonvertierung: Sie wandelt Audio in eine andere Stimme um, verändert Ihre Stimme in Echtzeit und trainiert eigene Stimmmodelle. Sie kommt als Desktop-App und als Python-App mit Browser-Oberfläche für Windows, macOS und Linux. Der Test behandelt Einrichtung, Funktionen, Datenschutz, Nutzungsbedingungen und Grenzen.",
-    "metaDescription": "Applio: kostenlose Sprachkonvertierung unter MIT-Lizenz für Windows, macOS und Linux mit Audio-Umwandlung, Echtzeit-Stimmwechsel und Modelltraining auf dem eigenen Rechner. Einrichtung, Datenschutz und Bedingungen geprüft.",
-    "twitterDescription": "Applio im Test: kostenlose quelloffene Sprachkonvertierung mit Desktop-App und Gradio-Oberfläche, Echtzeit-Stimmwechsel und Modelltraining. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Applio Review: Stimmen lokal umwandeln und klonen, gratis",
+    "seoTitle": "Applio Review: Stimmen lokal umwandeln und klonen, gratis",
+    "intro": "Applio ist eine kostenlose, quelloffene Suite zur Sprachkonvertierung: Sie wandelt Audio in eine andere Stimme um, verändert Ihre Stimme in Echtzeit und trainiert eigene Stimmmodelle. Sie kommt als Desktop-App und als Python-App mit Browser-Oberfläche für Windows, macOS und Linux. Diese Rezension behandelt Einrichtung, Funktionen, Datenschutz, Nutzungsbedingungen und Grenzen.",
+    "metaDescription": "Applio Review: kostenloser MIT-Stimmenwandler für Windows, macOS und Linux mit Training und One-Shot-Klonen auf dem eigenen Rechner. Einrichtung, Hardware.",
+    "twitterDescription": "Applio Review: Stimmen auf dem eigenen Rechner umwandeln, klonen und trainieren – kostenlos, MIT, für Windows, macOS und Linux.",
     "audience": "Menschen, die Audio mit Stimmmodellen umwandeln oder covern, ihre eigene Stimme aus einem Datensatz trainieren oder eine lokale Alternative zu Online-Stimmwechslern suchen und die Einrichtungsschritte und Nutzungsregeln kennen müssen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -355,15 +450,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio ist eine kostenlose, quelloffene (MIT) Suite zur Sprachkonvertierung, die Audio in eine andere Stimme umwandelt, Ihre Stimme in Echtzeit verändert und eigene Stimmmodelle auf Ihrem Computer trainiert.** Sie gibt es als Applio Desktop für Windows, macOS und Linux und als Python-App mit Gradio-Browseroberfläche. Das Projekt beschreibt sich als lokal ausgerichtet, ohne Konto und ohne Telemetrie, doch Einrichtung, Downloads und die Edge-TTS-Stimmen brauchen Internet. Der Test beruht auf Website, Dokumentation und Repositories, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**Applio wandelt Stimmen um, klont und trainiert sie auf Ihrem Rechner, kostenlos unter MIT-Lizenz.** Seit Engine 3.8.1 klont die neue Engine HSVC V5 auch aus einem 3 bis 10 Sekunden langen Referenzclip; das Projekt nennt sie eine Forschungsvorschau. Applio läuft als Applio Desktop unter Windows, macOS und Linux oder als Python-App im Browser; Einrichtung und Downloads brauchen Internet.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Applio lokal?",
-        "answer": "Laut Projekt ja: Konvertierung und Training laufen auf Ihrem eigenen Rechner, ohne Konto, ohne Telemetrie und ohne Cloud-Abhängigkeit für die Kernfunktionen. Die Ersteinrichtung, Modell-Downloads und die Text-to-Speech-Stimmen von Edge TTS brauchen Internet.",
+        "answer": "Ja. Laut Projekt laufen Konvertierung und Training auf Ihrem Rechner, ohne Konto, ohne Telemetrie und ohne Cloud-Zwang für Kernfunktionen. Ersteinrichtung, Modell-Downloads und Edge-TTS-Stimmen brauchen Internet.",
         "bullets": [
           "MIT-Lizenz, kostenlos; Desktop-Installer für Windows, macOS und Linux.",
           "Funktionen: Sprachkonvertierung, Echtzeit-Stimmwechsel, Modelltraining, Stimmenmischung, Text-to-Speech und Audiotrennung.",
-          "Zuletzt gelesene Releases: Desktop 1.1.1 (9. Dezember 2026) und Engine 3.7.2 (19. November 2026)."
+          "Neueste Releases: Desktop 1.2.1 und Engine 3.8.1 (beide 30. Dezember 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -386,8 +481,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "Applio einrichten",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Wege zur Nutzung",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Regeln",
@@ -431,10 +546,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Lizenz: MIT für die Engine und die Desktop-App; die offizielle Version verlangt zusätzlich die Einhaltung ihrer Nutzungsbedingungen.",
-          "Zwei Oberflächen teilen sich eine Engine: Applio Desktop (Version 1.1.1) und eine Python-App mit Gradio-Browseroberfläche (Engine-Release 3.7.2).",
+          "Zwei Oberflächen teilen eine Engine: Applio Desktop 1.2.1 und eine Python-App mit Gradio-Oberfläche im Browser (Engine 3.8.1), beide vom 30. Dezember 2026.",
           "Laut Sicherheitsseite gibt es kein Konto, keine Telemetrie und keine Cloud-Abhängigkeit für die Kernfunktionen; Einrichtung, Downloads und Edge-TTS-Stimmen brauchen Internet.",
-          "Das README der Engine sagt, Applio erhalte künftig keine häufigen Updates mehr, nur noch Sicherheitspatches, Abhängigkeits-Updates und gelegentliche Funktionen.",
+          "HSVC V5, eine Forschungsvorschau, bringt One-Shot-Klonen aus 3 bis 10 Sekunden Audio und Offline-Sprachausgabe in neun Sprachen; RVC bleibt Standard.",
           "Die Nutzungsbedingungen verbieten schädliche, täuschende und unbefugte Verwendung und verlangen, dass Sie die Rechte am verarbeiteten Audio besitzen oder eine Erlaubnis haben."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Applio nicht praktisch getestet. Grundlage sind Website, Dokumentation und Repositorys, gelesen am 1. Januar 2027."
+          }
         ]
       },
       "getIt": {
@@ -467,9 +588,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Angebot": "Releases",
             "Link": "[Releases](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "Angebot": "Kompiliertes Windows-Paket",
+            "Link": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "Laut Download-Seite ist der macOS-Build noch nicht von Apple notarisiert; sie zeigt einen Terminal-Befehl, der das Quarantäne-Flag entfernt, falls macOS ihn als beschädigt meldet. Die Ersteinrichtung installiert die Python-Umgebung und braucht Internet."
+        "note": "Laut Download-Seite sind macOS-Builds nur ad hoc signiert, nicht von Apple notarisiert: nach dem ersten Versuch unter Systemeinstellungen, Datenschutz & Sicherheit „Dennoch öffnen“ wählen. Die Ersteinrichtung installiert die Python-Umgebung und braucht Internet."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -481,15 +606,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Applio": "Desktop 1.1.1; Engine 3.7.2"
+            "Applio": "Desktop 1.2.1; Engine 3.8.1"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "Applio": "Desktop 1.1.1 am 9. Dezember 2026"
+            "Applio": "Beide am 30. Dezember 2026"
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "Applio": "Letzter Engine-Commit am 19. Dezember 2026"
+            "Applio": "31. Dezember 2026 (Commits im Repository)"
           },
           {
             "Merkmal": "Lizenz",
@@ -518,12 +643,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Text-to-Speech-Funktion erzeugt Sprache und schickt sie dann durch ein Stimmmodell; laut Dokumentation brauchen die Edge-TTS-Stimmen Internet."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Applio einrichten",
+        "content": [
+          "**Wählen Sie einen Weg, schließen Sie die Einrichtung ab und testen Sie dann ein Stimmmodell mit einer kurzen Aufnahme.**"
+        ],
+        "numberedItems": [
+          "Applio Desktop von den [offiziellen Releases](https://github.com/IAHispano/Applio-App/releases) laden oder das kompilierte Windows-Zip für die Browserversion.",
+          "Als normaler Benutzer in einen beschreibbaren Ordner installieren; die Windows-App legt ihre Daten in einem Ordner `data` neben dem Programm ab.",
+          "Applio öffnen, Bedingungen akzeptieren und die Ersteinrichtung abschließen lassen; bei Fehlern Install / Repair nutzen.",
+          "Unter Models ein Stimmmodell hinzufügen.",
+          "Eine 10 bis 20 Sekunden lange Aufnahme mit Pitch 0 als WAV oder FLAC umwandeln und mit dem Original vergleichen."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Wege, Applio zu installieren und auszuführen",
         "content": [
-          "**Wählen Sie einen Weg: die Desktop-App, das kompilierte Windows-Gradio-Paket oder eine Quellinstallation.** Laut Dokumentation brauchen Sie nicht beide Oberflächen.",
-          "PromptQuorum hat keinen davon installiert oder ausgeführt."
+          "**Wählen Sie einen Weg: die Desktop-App, das kompilierte Windows-Gradio-Paket oder eine Quellinstallation.** Laut Dokumentation brauchen Sie nicht beide Oberflächen."
         ],
         "columns": [
           "Weg",
@@ -552,18 +690,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardwareanforderungen",
+        "content": [
+          "**Die Dokumentation nennt kein festes Minimum; der Bedarf hängt davon ab, ob Sie umwandeln, trainieren oder live sprechen.**"
+        ],
+        "items": [
+          "Grafik: Die [Installationsanleitung](https://docs.applio.org/getting-started/installation/) nennt NVIDIA CUDA, AMD ROCm oder ZLUDA und Apple MPS.",
+          "Systeme: Windows 10 oder 11 (64 Bit), macOS 12 oder neuer, Linux als AppImage oder .deb.",
+          "Beispiel des Herstellers: Ein HSVC-V5-Feintuning dauert auf einer 8-GB-Consumer-GPU rund 13 Minuten.",
+          "Unter Linux und macOS muss FFmpeg installiert sein; das Windows-Paket enthält es."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale Modelle",
+        "content": [
+          "**Applio führt Stimmmodelle auf Ihrem Rechner aus, keine Chat-Modelle.**"
+        ],
+        "items": [
+          "RVC ist die Standardarchitektur und arbeitet mit vorhandenen RVC-v2-Modellen (.pth) und .index-Dateien anderer Quellen.",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/) ist eine 48-kHz-Forschungsvorschau mit dem Index in der Modelldatei.",
+          "Nutzen Sie nur Modelle aus vertrauenswürdigen Quellen; die Sicherheitsseite bittet, Downloads zu prüfen."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Eine isolierte Gesangsspur für ein Cover mit einem Modell umwandeln, das Sie nutzen dürfen.",
+          "Die eigene Stimme in Realtime live verändern, mit Kopfhörern gegen Rückkopplung.",
+          "Ein Modell aus eigenen Aufnahmen trainieren und eine Aufnahme zum Vergleichen zurückhalten.",
+          "Sprache aus Text mit Edge TTS oder offline mit nativem HSVC erzeugen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "Mit einem ganzen Song anfangen. Nutzen Sie die isolierte Gesangsspur, nicht den Mix.",
+          "Einen Trainings-Embedder oder Index verwenden, der nicht zum Modell passt.",
+          "Die Windows-Browserversion in einen OneDrive-Ordner oder einen Pfad mit Leer- oder Nicht-ASCII-Zeichen legen; die Startprüfung lehnt das ab.",
+          "Beim Training geht der GPU-Speicher aus: andere GPU-Aufgaben beenden und die Batch-Größe senken ([Fehlerhilfe](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz, Nutzungsbedingungen und Grenzen",
         "content": [
-          "**Applio beschreibt sich als lokal ausgerichtet, aber PromptQuorum fand keine Datenschutzerklärung.** Die Seite applio.org/privacy liefert „nicht gefunden“, und PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**Applio beschreibt sich als lokal ausgerichtet; unter applio.org/privacy fand sich am 1. Januar 2027 keine Datenschutzerklärung.**"
         ],
         "items": [
           "Laut Sicherheitsseite läuft Applio auf Ihrem Rechner, Audio und Modelle verlassen ihn nicht, solange Sie sie nicht teilen, ohne Konto und ohne Telemetrie.",
           "Laut Dokumentation brauchen Einrichtung, Downloads und Edge TTS Internet, und die Audiotrennung kann beim ersten Einsatz Pakete und Modelle herunterladen.",
           "Die Nutzungsbedingungen verlangen, dass Sie das Audio besitzen oder eine Erlaubnis haben, und verbieten Inhalte, die andere diffamieren oder schädigen, unbefugte Verbreitung und täuschende Praktiken.",
           "Die Nutzungsbedingungen schließen die Haftung von Applio und seinen Mitwirkenden bei Missbrauch aus; rechtliche Pflichten rund um Stimmähnlichkeit und Einwilligung hängen von Ihrem Land ab und werden hier nicht behandelt.",
-          "Das README der Engine sagt, die Entwicklung konzentriere sich vor allem auf Sicherheitspatches, Abhängigkeits-Updates und gelegentliche Verbesserungen. Es gibt weder Firma noch Adresse, daher wird kein Sitzland angezeigt."
+          "Hinter Applio steht IAHispano als Community-Projekt. Genannt werden weder Firma noch Anschrift, daher wird kein Sitzland angezeigt."
         ]
       },
       "vsAlternatives": {
@@ -606,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Braucht Applio eine Internetverbindung?",
-            "a": "Einrichtung, Downloads und die Edge-TTS-Stimmen brauchen sie. Laut Dokumentation lassen sich heruntergeladene Modelle danach lokal für die Konvertierung nutzen; PromptQuorum hat den Offline-Betrieb nicht getestet."
+            "a": "Einrichtung, Downloads und die Edge-TTS-Stimmen brauchen es. Laut Dokumentation lassen sich heruntergeladene Modelle danach lokal zur Konvertierung nutzen."
           },
           {
             "q": "Darf ich Applio gewerblich nutzen?",
@@ -614,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wird Applio noch entwickelt?",
-            "a": "Ja, aber langsamer: Laut README gibt es keine häufigen Updates mehr, und das Repository zeigte Commits bis zum 19. Dezember 2026."
+            "a": "Ja. Engine 3.8.1 und Desktop 1.2.1 erschienen am 30. Dezember 2026."
           }
         ]
       },
@@ -622,8 +805,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "Applio eignet sich für Menschen, die Stimmen auf dem eigenen Rechner umwandeln, covern oder trainieren wollen, mit einem kostenlosen Tool mit Desktop-App und Browseroberfläche, und die die Nutzungsbedingungen akzeptieren.",
-          "Die Vorbehalte: Die Einrichtung braucht Internet, eine passende GPU ist ratsam, es gibt keine Datenschutzerklärung, der macOS-Build ist nicht notarisiert, das Update-Tempo ist laut Projekt gesunken, und es wurde nicht praktisch getestet."
+          "Applio lohnt sich, wenn Sie Stimmen auf dem eigenen Rechner umwandeln, klonen oder trainieren wollen – mit einem kostenlosen MIT-Werkzeug mit Desktop-App und Browseroberfläche.",
+          "Vorher bedenken: Nutzungsbedingungen akzeptieren, für Training eine passende GPU einplanen; eine Datenschutzerklärung wurde nicht gefunden."
         ]
       },
       "sources": {
@@ -636,7 +819,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Installationsdokumentation](https://docs.applio.org/getting-started/installation) — Einrichtung, Hardware- und Netzwerkhinweise.",
           "[GitHub-Repository der Engine](https://github.com/IAHispano/Applio) — README, Lizenz und Releases.",
           "[Nutzungsbedingungen](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — erlaubte und verbotene Nutzung.",
-          "[Desktop-Releases](https://github.com/IAHispano/Applio-App/releases) — Version 1.1.1 und Release Notes."
+          "[Desktop-Releases](https://github.com/IAHispano/Applio-App/releases) — Version 1.2.1 und Release Notes.",
+          "[HSVC-V5-Anleitung](https://docs.applio.org/getting-started/hsvc/) — Forschungsvorschau, Klonen und Offline-Sprache.",
+          "[Fehlerhilfe](https://docs.applio.org/getting-started/report-error/) — häufige Probleme."
         ]
       },
       "relatedReading": {
@@ -649,19 +834,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-es.webp",
-    "title": "Reseña de Applio: conversión de voz gratuita y de código abierto para tu propio equipo",
-    "seoTitle": "Reseña de Applio: conversión de voz gratis MIT, local",
+    "title": "Applio Review: convierte y clona voces en local gratis",
+    "seoTitle": "Applio Review: convierte y clona voces en local gratis",
     "intro": "Applio es una suite gratuita y de código abierto de conversión de voz: convierte audio a otra voz, cambia tu voz en tiempo real y entrena modelos de voz propios. Se ofrece como app de escritorio y como app de Python con interfaz en el navegador, para Windows, macOS y Linux. Esta reseña cubre instalación, funciones, privacidad, condiciones de uso y límites.",
-    "metaDescription": "Applio es una suite gratuita de conversión de voz con licencia MIT para Windows, macOS y Linux: conversión de audio, cambio de voz en tiempo real y entrenamiento de modelos en tu equipo. Instalación, privacidad y condiciones revisadas.",
-    "twitterDescription": "Reseña de Applio: conversión de voz gratuita y de código abierto con app de escritorio e interfaz Gradio, cambio de voz en tiempo real y entrenamiento de modelos. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Applio Review: conversor de voz MIT gratuito para Windows, macOS y Linux, con entrenamiento y clonación en tu equipo. Instalación y hardware.",
+    "twitterDescription": "Applio Review: convierte, clona y entrena voces en tu equipo con una app MIT gratuita.",
     "audience": "Personas que convierten o versionan audio con modelos de voz, entrenan su propia voz a partir de un conjunto de datos o buscan una alternativa local a los cambiadores de voz en línea, y necesitan conocer los pasos de instalación y las reglas de uso.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -676,15 +860,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio es una suite gratuita y de código abierto (MIT) de conversión de voz que convierte audio a otra voz, cambia tu voz en tiempo real y entrena modelos de voz propios en tu ordenador.** Se ofrece como Applio Desktop para Windows, macOS y Linux y como app de Python con interfaz web Gradio. El proyecto se describe como local, sin cuenta y sin telemetría, pero la instalación, las descargas y las voces de Edge TTS necesitan internet. Esta reseña se basa en el sitio web, la documentación y los repositorios, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Applio convierte, clona y entrena voces en tu propio equipo, gratis y con licencia MIT.** Desde el motor 3.8.1, el nuevo motor HSVC V5 clona también a partir de un audio de 3 a 10 segundos; el proyecto lo califica de vista previa de investigación. Funciona como Applio Desktop en Windows, macOS y Linux o como app de Python en el navegador; la instalación y las descargas necesitan internet.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Applio funciona en local?",
-        "answer": "Según el proyecto, sí: la conversión y el entrenamiento se ejecutan en tu propio equipo, sin cuenta, sin telemetría y sin dependencia de la nube para las funciones principales. La instalación inicial, las descargas de modelos y las voces de texto a voz de Edge TTS necesitan internet.",
+        "answer": "Sí. Según el proyecto, la conversión y el entrenamiento se hacen en tu equipo, sin cuenta, sin telemetría y sin depender de la nube para las funciones principales. La primera configuración, los modelos y las voces de Edge TTS necesitan internet.",
         "bullets": [
           "Licencia MIT, gratis; instaladores de escritorio para Windows, macOS y Linux.",
           "Funciones: conversión de voz, cambio de voz en tiempo real, entrenamiento de modelos, mezcla de voces, texto a voz y separación de audio.",
-          "Últimas versiones leídas: Desktop 1.1.1 (9 de diciembre de 2026) y motor 3.7.2 (19 de noviembre de 2026)."
+          "Últimas versiones: Desktop 1.2.1 y motor 3.8.1 (ambas del 30 de diciembre de 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -707,8 +891,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "Cómo instalar Applio",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Formas de usarlo",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y reglas",
@@ -752,10 +956,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licencia: MIT para el motor y la app de escritorio; la versión oficial pide además cumplir sus condiciones de uso.",
-          "Dos interfaces comparten un motor: Applio Desktop (versión 1.1.1) y una app de Python con interfaz de navegador Gradio (versión 3.7.2 del motor).",
+          "Dos interfaces comparten un motor: Applio Desktop 1.2.1 y una app de Python con interfaz Gradio en el navegador (motor 3.8.1), ambas del 30 de diciembre de 2026.",
           "La página de seguridad dice que no hay cuenta, ni telemetría, ni dependencia de la nube para las funciones principales; la instalación, las descargas y las voces de Edge TTS necesitan internet.",
-          "El README del motor dice que Applio dejará de recibir actualizaciones frecuentes, solo parches de seguridad, actualizaciones de dependencias y funciones ocasionales.",
+          "HSVC V5, una vista previa de investigación, añade clonación con 3 a 10 segundos de audio y voz sin conexión en nueve idiomas; RVC sigue por defecto.",
           "Las condiciones de uso prohíben usos dañinos, engañosos y no autorizados, y piden que seas titular del audio que procesas o tengas permiso."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Applio. Esta reseña se basa en el sitio web, la documentación y los repositorios, leídos el 1 de enero de 2027."
+          }
         ]
       },
       "getIt": {
@@ -788,9 +998,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Versiones",
             "Enlace": "[Versiones](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "Elemento": "Paquete compilado para Windows",
+            "Enlace": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "La página de descargas indica que la versión de macOS aún no está notarizada por Apple y muestra un comando de Terminal para quitar la marca de cuarentena si macOS la declara dañada. La instalación inicial prepara el entorno de Python y necesita internet."
+        "note": "Según la página de descargas, las versiones de macOS van firmadas ad hoc y sin notarizar por Apple: tras el primer intento, elige «Abrir igualmente» en Ajustes del Sistema, Privacidad y seguridad. La primera configuración instala el entorno de Python y necesita internet."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -802,15 +1016,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Applio": "Desktop 1.1.1; motor 3.7.2"
+            "Applio": "Desktop 1.2.1; motor 3.8.1"
           },
           {
             "Atributo": "Publicada",
-            "Applio": "Desktop 1.1.1 el 9 de diciembre de 2026"
+            "Applio": "Ambas el 30 de diciembre de 2026"
           },
           {
             "Atributo": "Última actualización",
-            "Applio": "Último commit del motor el 19 de diciembre de 2026"
+            "Applio": "31 de diciembre de 2026 (commits del repositorio)"
           },
           {
             "Atributo": "Licencia",
@@ -839,12 +1053,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La función de texto a voz genera habla y la pasa por un modelo de voz; la documentación dice que las voces de Edge TTS necesitan internet."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Cómo instalar Applio",
+        "content": [
+          "**Elige una vía, termina la configuración y prueba un modelo de voz con una grabación corta.**"
+        ],
+        "numberedItems": [
+          "Descarga Applio Desktop desde las [versiones oficiales](https://github.com/IAHispano/Applio-App/releases), o el zip compilado de Windows para la versión de navegador.",
+          "Instala como usuario normal en una carpeta con permisos de escritura; la app de Windows guarda sus datos en una carpeta `data` junto al programa.",
+          "Abre Applio, acepta las condiciones y deja terminar la configuración; usa Install / Repair si falla.",
+          "Añade un modelo de voz en Models.",
+          "Convierte una grabación de 10 a 20 segundos con pitch 0 en WAV o FLAC y compárala con el original."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Formas de instalar y ejecutar Applio",
         "content": [
-          "**Elige una vía: la app de escritorio, el paquete Gradio compilado para Windows o una instalación desde el código fuente.** La documentación dice que no necesitas las dos interfaces.",
-          "PromptQuorum no instaló ni ejecutó ninguna."
+          "**Elige una vía: la app de escritorio, el paquete Gradio compilado para Windows o una instalación desde el código fuente.** La documentación dice que no necesitas las dos interfaces."
         ],
         "columns": [
           "Vía",
@@ -873,18 +1100,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**La documentación no fija un mínimo; depende de si conviertes, entrenas o hablas en directo.**"
+        ],
+        "items": [
+          "Gráficos: la [guía de instalación](https://docs.applio.org/getting-started/installation/) cita NVIDIA CUDA, AMD ROCm o ZLUDA y Apple MPS.",
+          "Sistemas: Windows 10 u 11 (64 bits), macOS 12 o superior, Linux con AppImage o .deb.",
+          "Ejemplo del desarrollador: un ajuste fino HSVC V5 tarda unos 13 minutos en una GPU de consumo de 8 GB.",
+          "En Linux y macOS hay que instalar FFmpeg; el paquete de Windows lo incluye."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales",
+        "content": [
+          "**Applio ejecuta modelos de voz en tu equipo, no modelos de chat.**"
+        ],
+        "items": [
+          "RVC es la arquitectura por defecto y admite modelos RVC v2 de terceros (.pth) y sus archivos .index.",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/) es una vista previa de investigación a 48 kHz con el índice dentro del modelo.",
+          "Usa solo modelos de fuentes fiables; la página de seguridad pide verificar las descargas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Convierte una voz aislada para una versión con un modelo que tengas derecho a usar.",
+          "Cambia tu voz en directo en Realtime, con auriculares para evitar el acople.",
+          "Entrena un modelo con tus grabaciones y reserva un clip para comparar.",
+          "Genera voz a partir de texto con Edge TTS o con HSVC nativo sin conexión."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "Empezar con una canción entera. Usa la voz aislada, no la mezcla.",
+          "Usar un embedder o índice que no coincide con el modelo.",
+          "Poner la versión de navegador para Windows en OneDrive o en una ruta con espacios o caracteres no ASCII, que la comprobación de arranque rechaza.",
+          "Quedarte sin memoria de GPU al entrenar: cierra otras tareas de GPU y baja el tamaño de lote ([solución de problemas](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad, condiciones de uso y límites",
         "content": [
-          "**Applio se describe como local, pero PromptQuorum no encontró política de privacidad.** La página applio.org/privacy devuelve «no encontrado», y PromptQuorum no inspeccionó el tráfico de red."
+          "**Applio se describe como local; no se encontró política de privacidad en applio.org/privacy el 1 de enero de 2027.**"
         ],
         "items": [
           "La página de seguridad dice que Applio funciona en tu equipo y que el audio y los modelos no salen de él salvo que los compartas, sin cuenta y sin telemetría.",
           "La documentación dice que la instalación, las descargas y Edge TTS necesitan internet, y que la separación de audio puede descargar paquetes y modelos en el primer uso.",
           "Las condiciones de uso piden que seas titular del audio o tengas permiso, y prohíben contenido que difame o dañe a otros, la distribución no autorizada y las prácticas engañosas.",
           "Las condiciones de uso excluyen la responsabilidad de Applio y sus colaboradores por el mal uso; las obligaciones legales sobre la semejanza de la voz y el consentimiento dependen de tu país y no se tratan aquí.",
-          "El README del motor dice que el desarrollo se centrará sobre todo en parches de seguridad, actualizaciones de dependencias y mejoras ocasionales. No se indica empresa ni dirección, así que no se muestra país de sede."
+          "Applio es un proyecto comunitario de IAHispano. No se indica empresa ni dirección, así que no se muestra país de sede."
         ]
       },
       "vsAlternatives": {
@@ -927,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Applio necesita conexión a internet?",
-            "a": "La instalación, las descargas y las voces de Edge TTS la necesitan. Según la documentación, los modelos descargados se pueden usar después para la conversión local; PromptQuorum no probó el uso sin conexión."
+            "a": "La configuración, las descargas y las voces de Edge TTS lo necesitan. Según la documentación, los modelos descargados sirven después para convertir en local."
           },
           {
             "q": "¿Puedo usar Applio para trabajo comercial?",
@@ -935,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Applio sigue en desarrollo?",
-            "a": "Sí, a un ritmo menor: el README dice que ya no recibirá actualizaciones frecuentes, y el repositorio mostraba commits hasta el 19 de diciembre de 2026."
+            "a": "Sí. El motor 3.8.1 y Desktop 1.2.1 se publicaron el 30 de diciembre de 2026."
           }
         ]
       },
@@ -943,8 +1215,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "Applio encaja con quienes quieren convertir, versionar o entrenar voces en su propio equipo con una herramienta gratuita que ofrece app de escritorio e interfaz de navegador, y aceptan las condiciones de uso.",
-          "Las reservas: la instalación necesita internet y conviene una GPU adecuada, no hay política de privacidad, la versión de macOS no está notarizada, el ritmo de actualizaciones ha bajado según el propio proyecto y no se probó en la práctica."
+          "Applio merece la pena para convertir, clonar o entrenar voces en tu equipo con una herramienta MIT gratuita con app de escritorio e interfaz web.",
+          "Antes de usarlo: acepta las condiciones, prevé una GPU adecuada para entrenar y ten presente que no se encontró política de privacidad."
         ]
       },
       "sources": {
@@ -957,7 +1229,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentación de instalación](https://docs.applio.org/getting-started/installation) — instalación, hardware y red.",
           "[Repositorio del motor en GitHub](https://github.com/IAHispano/Applio) — README, licencia y versiones.",
           "[Condiciones de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — usos permitidos y prohibidos.",
-          "[Versiones de Desktop](https://github.com/IAHispano/Applio-App/releases) — versión 1.1.1 y notas de versión."
+          "[Versiones de Desktop](https://github.com/IAHispano/Applio-App/releases) — versión 1.2.1 y notas de versión.",
+          "[Guía de HSVC V5](https://docs.applio.org/getting-started/hsvc/) — vista previa, clonación y voz sin conexión.",
+          "[Solución de problemas](https://docs.applio.org/getting-started/report-error/) — fallos comunes."
         ]
       },
       "relatedReading": {
@@ -970,19 +1244,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-fr.webp",
-    "title": "Test d’Applio : suite de conversion vocale gratuite et open source pour votre propre machine",
-    "seoTitle": "Test d’Applio : conversion vocale gratuite MIT, locale",
-    "intro": "Applio est une suite de conversion vocale gratuite et open source : elle convertit un audio vers une autre voix, change votre voix en temps réel et entraîne des modèles de voix personnalisés. Elle existe en application de bureau et en application Python avec interface dans le navigateur, pour Windows, macOS et Linux. Ce test couvre l’installation, les fonctions, la confidentialité, les conditions d’utilisation et les limites.",
-    "metaDescription": "Applio : suite de conversion vocale gratuite sous licence MIT pour Windows, macOS et Linux, avec conversion audio, changement de voix en temps réel et entraînement de modèles sur votre machine. Installation, confidentialité et conditions vérifiées.",
-    "twitterDescription": "Test d’Applio : conversion vocale gratuite et open source avec appli de bureau et interface Gradio, changement de voix en temps réel et entraînement de modèles. Sources vérifiées, pas de test pratique.",
+    "title": "Applio Review : convertir et cloner des voix en local",
+    "seoTitle": "Applio Review : convertir et cloner des voix en local",
+    "intro": "Applio est une suite de conversion vocale gratuite et open source : elle convertit un audio vers une autre voix, change votre voix en temps réel et entraîne des modèles de voix personnalisés. Elle existe en application de bureau et en application Python avec interface dans le navigateur, pour Windows, macOS et Linux. Cette review couvre l’installation, les fonctions, la confidentialité, les conditions d’utilisation et les limites.",
+    "metaDescription": "Applio Review : convertisseur vocal MIT gratuit pour Windows, macOS et Linux, avec entraînement et clonage sur votre machine. Installation, matériel.",
+    "twitterDescription": "Applio Review : convertissez, clonez et entraînez des voix sur votre ordinateur avec une appli MIT gratuite.",
     "audience": "Personnes qui convertissent ou reprennent de l’audio avec des modèles de voix, entraînent leur propre voix à partir d’un jeu de données ou cherchent une alternative locale aux changeurs de voix en ligne, et doivent connaître les étapes d’installation et les règles d’usage.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -997,15 +1270,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio est une suite de conversion vocale gratuite et open source (MIT) qui convertit un audio vers une autre voix, change votre voix en temps réel et entraîne des modèles de voix personnalisés sur votre ordinateur.** Elle existe sous la forme d’Applio Desktop pour Windows, macOS et Linux et d’une appli Python avec interface web Gradio. Le projet se décrit comme local, sans compte ni télémétrie, mais l’installation, les téléchargements et les voix Edge TTS nécessitent internet. Ce test s’appuie sur le site web, la documentation et les dépôts, pas sur un test pratique.",
+    "leadAnswerBlock": "**Applio convertit, clone et entraîne des voix sur votre ordinateur, gratuitement et sous licence MIT.** Depuis le moteur 3.8.1, le nouveau moteur HSVC V5 clone aussi à partir d’un extrait de 3 à 10 secondes ; le projet le présente comme un aperçu de recherche. Applio fonctionne en application de bureau sous Windows, macOS et Linux ou en application Python dans le navigateur ; l’installation et les téléchargements demandent Internet.",
     "quickAnswerTop": {
       "fr": {
         "question": "Applio fonctionne-t-il en local ?",
-        "answer": "Selon le projet, oui : la conversion et l’entraînement s’exécutent sur votre propre machine, sans compte, sans télémétrie et sans dépendance au cloud pour les fonctions principales. L’installation initiale, les téléchargements de modèles et les voix de synthèse vocale d’Edge TTS nécessitent internet.",
+        "answer": "Oui. Selon le projet, la conversion et l’entraînement se font sur votre machine, sans compte, sans télémétrie et sans dépendance au cloud pour les fonctions principales. La première configuration, les modèles et les voix Edge TTS demandent Internet.",
         "bullets": [
           "Licence MIT, gratuit ; installateurs de bureau pour Windows, macOS et Linux.",
           "Fonctions : conversion vocale, changement de voix en temps réel, entraînement de modèles, mélange de voix, synthèse vocale et séparation audio.",
-          "Dernières versions lues : Desktop 1.1.1 (9 décembre 2026) et moteur 3.7.2 (19 novembre 2026)."
+          "Dernières versions : Desktop 1.2.1 et moteur 3.8.1 (toutes deux le 30 décembre 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1028,8 +1301,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "Installer Applio",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Façons de l’utiliser",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et règles",
@@ -1073,10 +1366,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licence : MIT pour le moteur et l’appli de bureau ; la version officielle demande aussi de respecter ses conditions d’utilisation.",
-          "Deux interfaces partagent un moteur : Applio Desktop (version 1.1.1) et une appli Python avec interface navigateur Gradio (version 3.7.2 du moteur).",
+          "Deux interfaces partagent un moteur : Applio Desktop 1.2.1 et une application Python avec interface Gradio dans le navigateur (moteur 3.8.1), parus le 30 décembre 2026.",
           "La page de sécurité indique qu’il n’y a ni compte, ni télémétrie, ni dépendance au cloud pour les fonctions principales ; l’installation, les téléchargements et les voix Edge TTS nécessitent internet.",
-          "Le README du moteur dit qu’Applio ne recevra plus de mises à jour fréquentes, seulement des correctifs de sécurité, des mises à jour de dépendances et des fonctions occasionnelles.",
+          "HSVC V5, un aperçu de recherche, ajoute le clonage à partir de 3 à 10 secondes et la synthèse vocale hors ligne en neuf langues ; RVC reste le défaut.",
           "Les conditions d’utilisation interdisent les usages nuisibles, trompeurs et non autorisés, et demandent que vous déteniez les droits sur l’audio traité ou ayez une autorisation."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas essayé Applio. Cet avis s’appuie sur le site, la documentation et les dépôts, lus le 1er janvier 2027."
+          }
         ]
       },
       "getIt": {
@@ -1109,9 +1408,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Versions",
             "Lien": "[Versions](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "Élément": "Paquet Windows compilé",
+            "Lien": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "La page de téléchargement précise que la version macOS n’est pas encore notarisée par Apple et donne une commande Terminal pour retirer le drapeau de quarantaine si macOS la déclare endommagée. L’installation initiale prépare l’environnement Python et nécessite internet."
+        "note": "Selon la page de téléchargement, les versions macOS sont signées ad hoc et non notariées par Apple : après un premier essai, choisissez « Ouvrir quand même » dans Réglages Système, Confidentialité et sécurité. La première configuration installe l’environnement Python et demande Internet."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1123,15 +1426,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Applio": "Desktop 1.1.1 ; moteur 3.7.2"
+            "Applio": "Desktop 1.2.1 ; moteur 3.8.1"
           },
           {
             "Critère": "Publiée le",
-            "Applio": "Desktop 1.1.1 le 9 décembre 2026"
+            "Applio": "Les deux le 30 décembre 2026"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Applio": "Dernier commit du moteur le 19 décembre 2026"
+            "Applio": "31 décembre 2026 (commits du dépôt)"
           },
           {
             "Critère": "Licence",
@@ -1160,12 +1463,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La fonction de synthèse vocale génère de la parole puis la fait passer par un modèle de voix ; la documentation précise que les voix Edge TTS nécessitent internet."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Installer Applio",
+        "content": [
+          "**Choisissez une voie, terminez la configuration, puis testez un modèle de voix sur un court enregistrement.**"
+        ],
+        "numberedItems": [
+          "Téléchargez Applio Desktop depuis les [versions officielles](https://github.com/IAHispano/Applio-App/releases), ou le zip Windows compilé pour la version navigateur.",
+          "Installez en utilisateur normal dans un dossier inscriptible ; l’appli Windows garde ses données dans un dossier `data` à côté du programme.",
+          "Ouvrez Applio, acceptez les conditions et laissez finir la configuration ; utilisez Install / Repair en cas d’échec.",
+          "Ajoutez un modèle de voix dans Models.",
+          "Convertissez un enregistrement de 10 à 20 secondes avec pitch 0 en WAV ou FLAC, puis comparez avec l’original."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Façons d’installer et de lancer Applio",
         "content": [
-          "**Choisissez une voie : l’appli de bureau, le paquet Gradio compilé pour Windows ou une installation depuis les sources.** La documentation précise qu’il n’est pas nécessaire d’avoir les deux interfaces.",
-          "PromptQuorum n’en a installé ni lancé aucune."
+          "**Choisissez une voie : l’appli de bureau, le paquet Gradio compilé pour Windows ou une installation depuis les sources.** La documentation précise qu’il n’est pas nécessaire d’avoir les deux interfaces."
         ],
         "columns": [
           "Voie",
@@ -1194,18 +1510,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**La documentation ne donne pas de minimum fixe ; tout dépend de la conversion, de l’entraînement ou du direct.**"
+        ],
+        "items": [
+          "Graphique : le [guide d’installation](https://docs.applio.org/getting-started/installation/) cite NVIDIA CUDA, AMD ROCm ou ZLUDA et Apple MPS.",
+          "Systèmes : Windows 10 ou 11 (64 bits), macOS 12 ou plus récent, Linux en AppImage ou .deb.",
+          "Exemple de l’éditeur : un affinage HSVC V5 prend environ 13 minutes sur un GPU grand public de 8 Go.",
+          "FFmpeg doit être installé sous Linux et macOS ; le paquet Windows l’inclut."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux",
+        "content": [
+          "**Applio fait tourner des modèles de voix sur votre machine, pas des modèles de discussion.**"
+        ],
+        "items": [
+          "RVC est l’architecture par défaut et accepte les modèles RVC v2 tiers (.pth) et leurs fichiers .index.",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/) est un aperçu de recherche en 48 kHz avec l’index intégré au fichier du modèle.",
+          "N’utilisez que des modèles de sources fiables ; la page sécurité demande de vérifier les téléchargements."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "Convertir une voix isolée pour une reprise avec un modèle que vous avez le droit d’utiliser.",
+          "Modifier sa voix en direct dans Realtime, avec un casque contre l’effet larsen.",
+          "Entraîner un modèle avec ses propres enregistrements en gardant un extrait pour comparer.",
+          "Générer de la parole à partir d’un texte avec Edge TTS ou HSVC natif hors ligne."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "Commencer par une chanson entière. Utilisez la voix isolée, pas le mix.",
+          "Utiliser un embedder ou un index qui ne correspond pas au modèle.",
+          "Placer la version Windows navigateur dans OneDrive ou dans un chemin avec espaces ou caractères non ASCII, que le contrôle de démarrage refuse.",
+          "Manquer de mémoire GPU à l’entraînement : fermez les autres tâches GPU et réduisez la taille de lot ([dépannage](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité, conditions d’utilisation et limites",
         "content": [
-          "**Applio se décrit comme local, mais PromptQuorum n’a trouvé aucune politique de confidentialité.** La page applio.org/privacy renvoie « introuvable », et PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Applio se décrit comme local ; aucune politique de confidentialité n’a été trouvée sur applio.org/privacy le 1er janvier 2027.**"
         ],
         "items": [
           "La page de sécurité indique qu’Applio fonctionne sur votre machine et que l’audio et les modèles n’en sortent pas sauf si vous les partagez, sans compte et sans télémétrie.",
           "La documentation précise que l’installation, les téléchargements et Edge TTS nécessitent internet, et que la séparation audio peut télécharger des paquets et des modèles à la première utilisation.",
           "Les conditions d’utilisation demandent que vous déteniez l’audio ou ayez une autorisation, et interdisent les contenus qui diffament ou nuisent à autrui, la diffusion non autorisée et les pratiques trompeuses.",
           "Les conditions d’utilisation excluent la responsabilité d’Applio et de ses contributeurs en cas de mauvais usage ; les obligations légales liées à la ressemblance vocale et au consentement dépendent de votre pays et ne sont pas traitées ici.",
-          "Le README du moteur dit que le développement portera surtout sur les correctifs de sécurité, les mises à jour de dépendances et des améliorations occasionnelles. Ni société ni adresse ne sont indiquées, aucun pays de siège n’est donc affiché."
+          "Applio est un projet communautaire d’IAHispano. Aucune société ni adresse n’est indiquée, donc aucun pays de siège n’est affiché."
         ]
       },
       "vsAlternatives": {
@@ -1248,7 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Applio a-t-il besoin d’internet ?",
-            "a": "L’installation, les téléchargements et les voix Edge TTS en ont besoin. Selon la documentation, les modèles téléchargés peuvent ensuite servir à la conversion en local ; PromptQuorum n’a pas testé l’usage hors ligne."
+            "a": "La configuration, les téléchargements et les voix Edge TTS en ont besoin. Selon la documentation, les modèles téléchargés servent ensuite à la conversion en local."
           },
           {
             "q": "Puis-je utiliser Applio pour un usage commercial ?",
@@ -1256,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Applio est-il toujours développé ?",
-            "a": "Oui, à un rythme plus lent : le README dit qu’il ne recevra plus de mises à jour fréquentes, et le dépôt montrait des commits jusqu’au 19 décembre 2026."
+            "a": "Oui. Le moteur 3.8.1 et Desktop 1.2.1 sont sortis le 30 décembre 2026."
           }
         ]
       },
@@ -1264,8 +1625,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "Applio convient aux personnes qui veulent convertir, reprendre ou entraîner des voix sur leur propre machine avec un outil gratuit offrant une appli de bureau et une interface navigateur, et qui acceptent les conditions d’utilisation.",
-          "Les réserves : l’installation nécessite internet et un GPU adapté est conseillé, il n’y a pas de politique de confidentialité, la version macOS n’est pas notarisée, le rythme des mises à jour a ralenti selon le projet lui-même, et l’outil n’a pas été testé en pratique."
+          "Applio vaut le coup pour convertir, cloner ou entraîner des voix sur votre machine avec un outil MIT gratuit doté d’une application de bureau et d’une interface web.",
+          "À vérifier avant : accepter les conditions d’utilisation, prévoir un GPU adapté à l’entraînement ; aucune politique de confidentialité n’a été trouvée."
         ]
       },
       "sources": {
@@ -1278,7 +1639,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentation d’installation](https://docs.applio.org/getting-started/installation) — installation, matériel et réseau.",
           "[Dépôt GitHub du moteur](https://github.com/IAHispano/Applio) — README, licence et versions.",
           "[Conditions d’utilisation](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — usages permis et interdits.",
-          "[Versions de Desktop](https://github.com/IAHispano/Applio-App/releases) — version 1.1.1 et notes de version."
+          "[Versions de Desktop](https://github.com/IAHispano/Applio-App/releases) — version 1.2.1 et notes de version.",
+          "[Guide HSVC V5](https://docs.applio.org/getting-started/hsvc/) — aperçu de recherche, clonage et parole hors ligne.",
+          "[Dépannage](https://docs.applio.org/getting-started/report-error/) — problèmes courants."
         ]
       },
       "relatedReading": {
@@ -1291,19 +1654,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-ja.webp",
-    "title": "Applioレビュー：自分のマシンで使える無料オープンソースの音声変換スイート",
-    "seoTitle": "Applioレビュー：無料MITの音声変換、ローカル動作",
+    "title": "Applioレビュー：無料で声の変換とクローンをローカルで",
+    "seoTitle": "Applioレビュー：無料で声の変換とクローンをローカルで",
     "intro": "Applioは、音声を別の声に変換し、リアルタイムで声を変え、独自の音声モデルを学習できる、無料のオープンソース音声変換スイートです。Windows、macOS、Linux向けに、デスクトップアプリとブラウザー画面を持つPythonアプリの2種類があります。このレビューでは、セットアップ、機能、プライバシー、利用規約、制約を確認します。",
-    "metaDescription": "ApplioはWindows・macOS・Linux対応の無料MITライセンス音声変換スイート。音声変換、リアルタイム音声チェンジ、モデル学習を自分のマシンで実行。セットアップ、プライバシー、利用規約を確認。",
-    "twitterDescription": "Applioのレビュー：デスクトップアプリとGradio画面を備えた、無料のオープンソース音声変換。リアルタイム音声チェンジとモデル学習に対応。出典確認済み、実機検証なし。",
+    "metaDescription": "Applioレビュー：Windows・macOS・Linux対応の無料MITボイスチェンジャー。音声学習とワンショットのクローンを自分のPCで。導入手順、ハードウェア、規約。",
+    "twitterDescription": "Applioレビュー：無料のMITアプリで、自分のPC上で声の変換・クローン・学習ができます。",
     "audience": "音声モデルで音声を変換したりカバーしたりする人、データセットから自分の声を学習したい人、オンラインのボイスチェンジャーのローカルな代替を探す人で、セットアップ手順と利用ルールを知りたい人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1318,15 +1680,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applioは、音声を別の声に変換し、リアルタイムで声を変え、独自の音声モデルを自分のPCで学習できる、無料のオープンソース（MIT）音声変換スイートです。** Windows、macOS、Linux向けのApplio Desktopと、Gradioのブラウザー画面を持つPythonアプリがあります。プロジェクトはアカウント不要・テレメトリーなしのローカル重視と説明していますが、セットアップ、ダウンロード、Edge TTSの音声にはインターネットが必要です。このレビューはWebサイト、ドキュメント、リポジトリに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Applioは、無料・MITライセンスで、自分のPC上で声の変換、クローン、学習ができます。** エンジン3.8.1からは、新エンジンHSVC V5により3〜10秒の参照音声からのクローンにも対応します。プロジェクトはこれを研究プレビューとしています。Windows・macOS・LinuxのApplio Desktop、またはブラウザーで使うPython版があり、導入とダウンロードにはインターネットが必要です。",
     "quickAnswerTop": {
       "ja": {
         "question": "Applioはローカルで動きますか？",
-        "answer": "プロジェクトによれば動きます。変換と学習は自分のマシン上で実行され、主要機能にアカウント、テレメトリー、クラウド依存はありません。初回セットアップ、モデルのダウンロード、Edge TTSの音声合成にはインターネットが必要です。",
+        "answer": "はい。プロジェクトによると、変換と学習は自分のPCで実行され、アカウントもテレメトリーもなく、主要機能はクラウドに依存しません。初回セットアップ、モデルの取得、Edge TTSの音声には接続が必要です。",
         "bullets": [
           "MITライセンスで無料。Windows、macOS、Linux用のデスクトップインストーラーあり。",
           "機能：音声変換、リアルタイム音声チェンジ、モデル学習、声のブレンド、音声合成、音声分離。",
-          "確認した最新リリース：Desktop 1.1.1（2026年12月9日）とエンジン3.7.2（2026年11月19日）。"
+          "最新版：Desktop 1.2.1とエンジン3.8.1（いずれも2026年12月30日）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1349,8 +1711,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "Applioの導入手順",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "使い方の選択肢",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware"
+      },
+      {
+        "label": "ローカルモデル",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーとルール",
@@ -1394,10 +1776,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ライセンスは、エンジンとデスクトップアプリがMIT。公式版は加えて利用規約の順守を求めています。",
-          "2つの画面が1つのエンジンを共有します：Applio Desktop（バージョン1.1.1）と、Gradioブラウザー画面のPythonアプリ（エンジンのリリース3.7.2）。",
+          "2つの画面が1つのエンジンを共有します。Applio Desktop 1.2.1と、ブラウザーで使うGradio版のPythonアプリ（エンジン3.8.1）で、どちらも2026年12月30日公開です。",
           "セキュリティページによれば、主要機能にアカウント、テレメトリー、クラウド依存はありません。セットアップ、ダウンロード、Edge TTSの音声にはインターネットが必要です。",
-          "エンジンのREADMEには、Applioは今後頻繁な更新を受けず、セキュリティパッチ、依存関係の更新、時折の機能追加が中心になるとあります。",
+          "研究プレビューのHSVC V5は、3〜10秒の音声からのワンショットクローンと9言語のオフライン読み上げを追加します。標準はRVCのままです。",
           "利用規約は、有害、欺瞞的、無許可の利用を禁じ、処理する音声の権利を持つか許可を得ることを求めています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはApplioを実機で検証していません。本レビューは2027年1月1日に確認した公式サイト、ドキュメント、リポジトリに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1430,9 +1818,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "リリース",
             "リンク": "[リリース](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "項目": "Windows用コンパイル版",
+            "リンク": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "ダウンロードページによると、macOS版はまだAppleの公証を受けておらず、macOSが「壊れている」と表示した場合に隔離フラグを外すTerminalコマンドが示されています。初回セットアップではPython環境をインストールし、インターネット接続が必要です。"
+        "note": "ダウンロードページによると、macOS版はアドホック署名でAppleの公証はありません。一度開こうとした後、システム設定の「プライバシーとセキュリティ」で「このまま開く」を選びます。初回セットアップではPython環境を導入するため、接続が必要です。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1444,15 +1836,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Applio": "Desktop 1.1.1、エンジン3.7.2"
+            "Applio": "Desktop 1.2.1、エンジン3.8.1"
           },
           {
             "項目": "公開日",
-            "Applio": "Desktop 1.1.1：2026年12月9日"
+            "Applio": "いずれも2026年12月30日"
           },
           {
             "項目": "最終更新",
-            "Applio": "エンジンの最終コミット 2026年12月19日"
+            "Applio": "2026年12月31日（リポジトリのコミット）"
           },
           {
             "項目": "ライセンス",
@@ -1481,12 +1873,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "音声合成機能は音声を生成してから音声モデルに通します。ドキュメントによると、Edge TTSの音声にはインターネットが必要です。"
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Applioの導入手順",
+        "content": [
+          "**方法を1つ選んでセットアップを終え、短い録音で音声モデルを試します。**"
+        ],
+        "numberedItems": [
+          "[公式リリース](https://github.com/IAHispano/Applio-App/releases)からApplio Desktopを入手します。ブラウザー版はWindows用コンパイル版zipもあります。",
+          "通常ユーザーで書き込み可能なフォルダーに入れます。Windows版はプログラムの隣の`data`フォルダーにデータを保存します。",
+          "Applioを開いて規約に同意し、初回セットアップの完了を待ちます。失敗したらInstall / Repairを使います。",
+          "Modelsで音声モデルを追加します。",
+          "10〜20秒の録音をpitch 0でWAVかFLACに変換し、元の音声と比べます。"
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Applioのインストールと実行方法",
         "content": [
-          "**方法は、デスクトップアプリ、コンパイル済みのWindows向けGradioパッケージ、ソースからのインストールのいずれかを選びます。** ドキュメントによると、両方の画面は必要ありません。",
-          "PromptQuorumはどれもインストールも実行もしていません。"
+          "**方法は、デスクトップアプリ、コンパイル済みのWindows向けGradioパッケージ、ソースからのインストールのいずれかを選びます。** ドキュメントによると、両方の画面は必要ありません。"
         ],
         "columns": [
           "方法",
@@ -1515,18 +1920,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "ハードウェア要件",
+        "content": [
+          "**ドキュメントに固定の最低要件はなく、変換、学習、リアルタイムのどれを使うかで変わります。**"
+        ],
+        "items": [
+          "GPU：[インストールガイド](https://docs.applio.org/getting-started/installation/)はNVIDIA CUDA、AMD ROCmまたはZLUDA、Apple MPSを挙げています。",
+          "対応OS：Windows 10/11（64ビット）、macOS 12以降、LinuxのAppImageか.deb。",
+          "開発元の例：HSVC V5のファインチューニングは8GBの一般向けGPUで約13分です。",
+          "LinuxとmacOSではFFmpegの導入が必要で、Windows版には同梱されています。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル",
+        "content": [
+          "**Applioが動かすのは音声モデルで、チャットモデルではありません。**"
+        ],
+        "items": [
+          "標準の構成はRVCで、他で配布されるRVC v2の.pthモデルと.indexファイルが使えます。",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/)はインデックスをモデルに内蔵する48kHzの研究プレビューです。",
+          "信頼できる配布元のモデルだけを使ってください。セキュリティページは確認を求めています。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "使用権のあるモデルで、分離したボーカルを変換してカバーを作る。",
+          "Realtimeで自分の声をライブ変換する。ハウリング防止にヘッドホンを使います。",
+          "自分の録音でモデルを学習し、比較用に1本は学習に入れず残す。",
+          "Edge TTSやオフラインのネイティブHSVCで、テキストから読み上げる。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "曲全体から始める。ミックスではなく分離したボーカルを使います。",
+          "モデルと合わないエンベッダーやインデックスを使う。",
+          "Windowsのブラウザー版をOneDrive内や、空白・非ASCII文字を含むパスに置く。起動時の確認で拒否されます。",
+          "学習中にGPUメモリーが不足する。他のGPU作業を止め、バッチサイズを下げます（[トラブル対処](https://docs.applio.org/getting-started/report-error/)）。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシー、利用規約、制約",
         "content": [
-          "**Applioはローカル重視と説明していますが、PromptQuorumはプライバシーポリシーを見つけられませんでした。** applio.org/privacyのページは「見つかりません」となり、ネットワーク通信の確認も行っていません。"
+          "**Applioはローカル重視を掲げています。2027年1月1日時点でapplio.org/privacyにプライバシーポリシーは見当たりませんでした。**"
         ],
         "items": [
           "セキュリティページによると、Applioは自分のマシン上で動作し、共有しない限り音声とモデルはマシンの外に出ません。アカウントもテレメトリーもありません。",
           "ドキュメントによると、セットアップ、ダウンロード、Edge TTSにはインターネットが必要で、音声分離は初回利用時にパッケージとモデルをダウンロードすることがあります。",
           "利用規約は、音声の権利を持つか許可を得ることを求め、他者を中傷・害する内容、無許可の配布、欺瞞的な行為を禁じています。",
           "利用規約は、悪用についてApplioと貢献者の責任を負わないとしています。声の類似性や同意に関する法的義務は国によって異なり、ここでは扱いません。",
-          "エンジンのREADMEには、開発はセキュリティパッチ、依存関係の更新、時折の改善が中心になるとあります。会社や住所の記載はないため、本社所在国は表示していません。"
+          "ApplioはIAHispanoのコミュニティプロジェクトです。会社名も住所も示されていないため、本社所在国は表示しません。"
         ]
       },
       "vsAlternatives": {
@@ -1569,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "インターネット接続は必要ですか？",
-            "a": "セットアップ、ダウンロード、Edge TTSの音声には必要です。ドキュメントによれば、ダウンロードしたモデルはその後ローカルの変換に使えます。オフライン利用はPromptQuorumでは試していません。"
+            "a": "セットアップ、ダウンロード、Edge TTSの音声には必要です。ドキュメントによると、取得したモデルはその後ローカル変換に使えます。"
           },
           {
             "q": "商用利用はできますか？",
@@ -1577,7 +2027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Applioは今も開発されていますか？",
-            "a": "はい。ただしペースは落ちています。READMEは今後頻繁な更新は行わないとしており、リポジトリには2026年12月19日までのコミットがありました。"
+            "a": "はい。エンジン3.8.1とDesktop 1.2.1が2026年12月30日に公開されました。"
           }
         ]
       },
@@ -1585,8 +2035,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "Applioは、デスクトップアプリとブラウザー画面を備えた無料ツールで、声の変換、カバー、学習を自分のマシンで行いたく、利用規約を受け入れられる人に向いています。",
-          "留保点：セットアップにインターネットが必要で適したGPUがあると望ましいこと、プライバシーポリシーがないこと、macOS版が公証されていないこと、プロジェクト自身の説明で更新ペースが落ちていること、実機での検証を行っていないこと。"
+          "デスクトップ版とブラウザー版の両方がある無料のMITツールで、自分のPC上で声を変換・クローン・学習したい人に向いています。",
+          "使う前に：利用規約への同意が必要で、学習には適したGPUを用意してください。プライバシーポリシーは見つかりませんでした。"
         ]
       },
       "sources": {
@@ -1599,7 +2049,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[インストールのドキュメント](https://docs.applio.org/getting-started/installation) — セットアップ、ハードウェア、ネットワークの注意。",
           "[エンジンのGitHubリポジトリ](https://github.com/IAHispano/Applio) — README、ライセンス、リリース。",
           "[利用規約](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — 許可される利用と禁止される利用。",
-          "[Desktopのリリース](https://github.com/IAHispano/Applio-App/releases) — バージョン1.1.1とリリースノート。"
+          "[Desktopのリリース](https://github.com/IAHispano/Applio-App/releases) — バージョン1.2.1とリリースノート。",
+          "[HSVC V5ガイド](https://docs.applio.org/getting-started/hsvc/) — 研究プレビュー、クローン、オフライン読み上げ。",
+          "[トラブル対処](https://docs.applio.org/getting-started/report-error/) — よくある問題。"
         ]
       },
       "relatedReading": {
@@ -1612,19 +2064,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-zh.webp",
-    "title": "Applio 评测：可在自己电脑上使用的免费开源语音转换套件",
-    "seoTitle": "Applio 评测：免费 MIT 语音转换，本地运行",
+    "title": "Applio 评测：免费的本地变声与声音克隆",
+    "seoTitle": "Applio 评测：免费的本地变声与声音克隆",
     "intro": "Applio 是一款免费的开源语音转换套件，可把音频转换成另一种声音、实时变声，并训练自定义声音模型。它提供桌面应用和带浏览器界面的 Python 应用，支持 Windows、macOS 和 Linux。本评测涵盖安装、功能、隐私、使用条款和限制。",
-    "metaDescription": "Applio 是支持 Windows、macOS、Linux 的免费 MIT 许可语音转换套件：音频转换、实时变声，并在你自己的电脑上训练模型。已核查安装、隐私与使用条款。",
-    "twitterDescription": "Applio 评测：免费开源的语音转换，提供桌面应用和 Gradio 界面，支持实时变声和模型训练。已核查来源，未实机测试。",
+    "metaDescription": "Applio 评测：免费 MIT 变声工具，支持 Windows、macOS、Linux，可在本机训练声音和单样本克隆。涵盖安装、硬件要求与使用条款。",
+    "twitterDescription": "Applio 评测：用免费 MIT 应用在自己电脑上变声、克隆和训练声音。",
     "audience": "用声音模型转换或翻唱音频、用数据集训练自己声音、或想找在线变声器本地替代品的用户，需要了解安装步骤和使用规则。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1639,15 +2090,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio 是一款免费开源（MIT）的语音转换套件，可把音频转换成另一种声音、实时变声，并在你自己的电脑上训练自定义声音模型。** 它提供面向 Windows、macOS 和 Linux 的 Applio Desktop，以及带 Gradio 浏览器界面的 Python 应用。项目称自己以本地为先、无需账号、无遥测，但安装、下载和 Edge TTS 语音都需要联网。本评测依据网站、文档和代码仓库，未做实机测试。",
+    "leadAnswerBlock": "**Applio 可在你自己的电脑上变声、克隆和训练声音，免费并采用 MIT 许可证。** 从引擎 3.8.1 起，新的 HSVC V5 引擎还能用 3 到 10 秒参考音频克隆声音，项目将其标为研究预览版。它有 Windows、macOS、Linux 版 Applio Desktop，也可作为浏览器中的 Python 应用运行；安装和下载需要联网。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Applio 在本地运行吗？",
-        "answer": "据项目介绍是的：转换和训练在你自己的电脑上运行，核心功能无需账号、无遥测，也不依赖云。首次安装、模型下载以及 Edge TTS 的语音合成需要联网。",
+        "question": "Applio 能在本地运行吗？",
+        "answer": "能。项目称转换和训练都在本机进行，无需账号、没有遥测，核心功能不依赖云。首次设置、下载模型和 Edge TTS 语音需要联网。",
         "bullets": [
           "MIT 许可证，免费；提供 Windows、macOS、Linux 桌面安装包。",
           "功能：语音转换、实时变声、模型训练、声音混合、语音合成和音频分离。",
-          "已查看的最新版本：Desktop 1.1.1（2026 年 12 月 9 日）和引擎 3.7.2（2026 年 11 月 19 日）。"
+          "最新版本：Desktop 1.2.1 与引擎 3.8.1（均为 2026 年 12 月 30 日）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1670,8 +2121,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "如何安装 Applio",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "使用方式",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
+        "label": "本地模型",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与规则",
@@ -1715,10 +2186,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "许可证：引擎和桌面应用为 MIT；官方版本还要求遵守其使用条款。",
-          "两个界面共用一个引擎：Applio Desktop（1.1.1 版）和带 Gradio 浏览器界面的 Python 应用（引擎 3.7.2 版）。",
+          "两个界面共用一个引擎：Applio Desktop 1.2.1，以及浏览器中使用 Gradio 界面的 Python 应用（引擎 3.8.1），均于 2026 年 12 月 30 日发布。",
           "安全页面称核心功能无需账号、无遥测、不依赖云；安装、下载和 Edge TTS 语音需要联网。",
-          "引擎 README 称 Applio 今后不再频繁更新，只做安全补丁、依赖更新和偶尔的新功能。",
+          "研究预览版 HSVC V5 增加了 3 到 10 秒音频单样本克隆和九种语言的离线语音合成；默认仍是 RVC。",
           "使用条款禁止有害、欺骗性和未经授权的用途，并要求你拥有所处理音频的权利或已获许可。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未实际上手测试 Applio。本评测依据官网、文档和代码仓库，读取日期为 2027 年 1 月 1 日。"
+          }
         ]
       },
       "getIt": {
@@ -1751,9 +2228,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "发布版本",
             "链接": "[发布版本](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "项目": "Windows 编译包",
+            "链接": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "下载页面称 macOS 版尚未通过 Apple 公证，并给出了在 macOS 提示“已损坏”时清除隔离标记的终端命令。首次安装会搭建 Python 环境，需要联网。"
+        "note": "下载页称 macOS 版为临时签名，未经 Apple 公证：尝试打开一次后，在系统设置的“隐私与安全性”中选择“仍要打开”。首次设置会安装 Python 环境，需要联网。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1765,15 +2246,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Applio": "Desktop 1.1.1；引擎 3.7.2"
+            "Applio": "Desktop 1.2.1；引擎 3.8.1"
           },
           {
             "项目": "发布日期",
-            "Applio": "Desktop 1.1.1：2026 年 12 月 9 日"
+            "Applio": "均为 2026 年 12 月 30 日"
           },
           {
             "项目": "最近更新",
-            "Applio": "引擎最后一次提交：2026 年 12 月 19 日"
+            "Applio": "2026 年 12 月 31 日（仓库提交）"
           },
           {
             "项目": "许可证",
@@ -1802,12 +2283,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "语音合成功能先生成语音，再交给声音模型处理；文档称 Edge TTS 语音需要联网。"
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "如何安装 Applio",
+        "content": [
+          "**选一种方式，完成设置，再用短录音测试一个声音模型。**"
+        ],
+        "numberedItems": [
+          "从[官方发布页](https://github.com/IAHispano/Applio-App/releases)下载 Applio Desktop；浏览器版可用 Windows 编译 zip。",
+          "以普通用户身份装到可写文件夹；Windows 版把数据存放在程序旁的 `data` 文件夹。",
+          "打开 Applio，接受条款并等首次设置完成；失败时使用 Install / Repair。",
+          "在 Models 中添加声音模型。",
+          "用 pitch 0 将 10 到 20 秒录音转换为 WAV 或 FLAC，并与原声对比。"
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "安装和运行 Applio 的方式",
         "content": [
-          "**可在桌面应用、已编译的 Windows Gradio 包或源码安装中选择一种。** 文档称不需要两种界面都装。",
-          "PromptQuorum 没有安装或运行其中任何一种。"
+          "**可在桌面应用、已编译的 Windows Gradio 包或源码安装中选择一种。** 文档称不需要两种界面都装。"
         ],
         "columns": [
           "方式",
@@ -1836,18 +2330,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**文档没有固定的最低配置，取决于你做转换、训练还是实时变声。**"
+        ],
+        "items": [
+          "显卡：[安装指南](https://docs.applio.org/getting-started/installation/)列出 NVIDIA CUDA、AMD ROCm 或 ZLUDA、Apple MPS。",
+          "系统：Windows 10/11（64 位）、macOS 12 及以上、Linux 的 AppImage 或 .deb。",
+          "开发方示例：在 8GB 消费级显卡上，HSVC V5 微调约需 13 分钟。",
+          "Linux 和 macOS 需自行安装 FFmpeg；Windows 包已内置。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型",
+        "content": [
+          "**Applio 在本机运行的是声音模型，而非聊天模型。**"
+        ],
+        "items": [
+          "默认架构为 RVC，可用第三方的 RVC v2 .pth 模型和 .index 文件。",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/) 是 48kHz 研究预览版，索引内置于模型文件。",
+          "只使用可信来源的模型；安全页面建议核验下载文件。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "用你有权使用的模型转换分离出的人声，制作翻唱。",
+          "在 Realtime 中实时变声，戴耳机避免啸叫。",
+          "用自己的录音训练模型，留一段不参与训练用于对比。",
+          "用 Edge TTS 或离线原生 HSVC 把文字转为语音。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "一开始就用整首歌。请用分离出的人声，而非混音。",
+          "使用与模型不匹配的 embedder 或索引。",
+          "把 Windows 浏览器版放在 OneDrive 或含空格、非 ASCII 字符的路径中，启动检查会拒绝。",
+          "训练时显存不足：关闭其他占用显卡的任务并调小批大小（[故障排查](https://docs.applio.org/getting-started/report-error/)）。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私、使用条款与限制",
         "content": [
-          "**Applio 称自己以本地为先，但 PromptQuorum 未找到隐私政策。** applio.org/privacy 页面返回“未找到”，PromptQuorum 也未检查网络流量。"
+          "**Applio 称以本地为先；2027 年 1 月 1 日在 applio.org/privacy 未找到隐私政策。**"
         ],
         "items": [
           "安全页面称 Applio 在你的电脑上运行，除非你主动分享，音频和模型不会离开设备，无需账号，也无遥测。",
           "据文档，安装、下载和 Edge TTS 需要联网，音频分离在首次使用时可能下载软件包和模型。",
           "使用条款要求你拥有音频的权利或已获许可，并禁止诽谤或伤害他人的内容、未经授权的传播和欺骗性做法。",
           "使用条款声明 Applio 及其贡献者对滥用不承担责任；与声音肖像和同意有关的法律义务因国家而异，本文不涉及。",
-          "引擎 README 称开发将主要集中在安全补丁、依赖更新和偶尔的改进。没有提供公司或地址信息，因此不显示总部所在国家。"
+          "Applio 是 IAHispano 的社区项目。未给出公司或地址，因此不显示总部所在国家。"
         ]
       },
       "vsAlternatives": {
@@ -1890,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Applio 需要联网吗？",
-            "a": "安装、下载和 Edge TTS 语音需要联网。据文档，下载后的模型之后可在本地用于转换；PromptQuorum 未测试离线使用。"
+            "a": "设置、下载和 Edge TTS 语音需要联网。文档称下载好的模型之后可用于本地转换。"
           },
           {
             "q": "可以用于商业用途吗？",
@@ -1898,7 +2437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Applio 还在开发吗？",
-            "a": "是，但节奏放缓：README 称不再频繁更新，仓库最近的提交是 2026 年 12 月 19 日。"
+            "a": "是的。引擎 3.8.1 和 Desktop 1.2.1 于 2026 年 12 月 30 日发布。"
           }
         ]
       },
@@ -1906,8 +2445,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "Applio 适合想在自己电脑上转换、翻唱或训练声音的用户，它免费，同时提供桌面应用和浏览器界面，前提是接受其使用条款。",
-          "需要保留的地方：安装需要联网，且最好有合适的 GPU；没有隐私政策；macOS 版未经公证；项目自己说明更新节奏已放缓；也未做实机测试。"
+          "如果你想在自己电脑上变声、克隆或训练声音，Applio 值得一用：免费、MIT，既有桌面应用也有网页界面。",
+          "使用前请注意：需接受使用条款，训练需合适的显卡，且未找到隐私政策。"
         ]
       },
       "sources": {
@@ -1920,7 +2459,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[安装文档](https://docs.applio.org/getting-started/installation) — 安装、硬件和网络说明。",
           "[引擎的 GitHub 仓库](https://github.com/IAHispano/Applio) — README、许可证和发行版。",
           "[使用条款](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — 允许和禁止的用途。",
-          "[Desktop 发行版](https://github.com/IAHispano/Applio-App/releases) — 1.1.1 版和发行说明。"
+          "[Desktop 发行版](https://github.com/IAHispano/Applio-App/releases) — 1.2.1 版和发行说明。",
+          "[HSVC V5 指南](https://docs.applio.org/getting-started/hsvc/) — 研究预览、克隆与离线语音。",
+          "[故障排查](https://docs.applio.org/getting-started/report-error/) — 常见问题。"
         ]
       },
       "relatedReading": {
@@ -1933,19 +2474,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-pt.webp",
-    "title": "Análise do Applio: conversão de voz gratuita e de código aberto para a sua própria máquina",
-    "seoTitle": "Análise do Applio: conversão de voz grátis MIT, local",
+    "title": "Applio Review: converta e clone vozes localmente, grátis",
+    "seoTitle": "Applio Review: converta e clone vozes localmente, grátis",
     "intro": "O Applio é uma suíte gratuita e de código aberto de conversão de voz: converte áudio para outra voz, muda sua voz em tempo real e treina modelos de voz próprios. Vem como app de desktop e como app Python com interface no navegador, para Windows, macOS e Linux. Esta análise cobre instalação, recursos, privacidade, termos de uso e limites.",
-    "metaDescription": "O Applio é uma suíte gratuita de conversão de voz com licença MIT para Windows, macOS e Linux: conversão de áudio, troca de voz em tempo real e treino de modelos na sua máquina. Instalação, privacidade e termos verificados.",
-    "twitterDescription": "Análise do Applio: conversão de voz gratuita e de código aberto com app de desktop e interface Gradio, troca de voz em tempo real e treino de modelos. Fontes verificadas, sem testes práticos.",
+    "metaDescription": "Applio Review: conversor de voz MIT gratuito para Windows, macOS e Linux, com treino e clonagem de uma amostra na sua máquina. Instalação e hardware.",
+    "twitterDescription": "Applio Review: converta, clone e treine vozes no seu computador com um app MIT gratuito.",
     "audience": "Pessoas que convertem ou fazem covers de áudio com modelos de voz, treinam a própria voz a partir de um conjunto de dados ou buscam uma alternativa local aos modificadores de voz online, e precisam conhecer as etapas de instalação e as regras de uso.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1960,15 +2500,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Applio é uma suíte gratuita e de código aberto (MIT) de conversão de voz que converte áudio para outra voz, muda sua voz em tempo real e treina modelos de voz próprios no seu computador.** Vem como Applio Desktop para Windows, macOS e Linux e como app Python com interface de navegador Gradio. O projeto se descreve como local, sem conta e sem telemetria, mas a instalação, os downloads e as vozes do Edge TTS precisam de internet. Esta análise se baseia no site, na documentação e nos repositórios, não em testes práticos.",
+    "leadAnswerBlock": "**O Applio converte, clona e treina vozes no seu próprio computador, de graça e com licença MIT.** Desde o motor 3.8.1, o novo motor HSVC V5 também clona a partir de um áudio de 3 a 10 segundos; o projeto o chama de prévia de pesquisa. Ele roda como Applio Desktop no Windows, macOS e Linux ou como app Python no navegador; instalação e downloads precisam de internet.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Applio roda localmente?",
-        "answer": "Segundo o projeto, sim: a conversão e o treino rodam na sua própria máquina, sem conta, sem telemetria e sem dependência de nuvem nas funções principais. A instalação inicial, os downloads de modelos e as vozes de texto para fala do Edge TTS precisam de internet.",
+        "answer": "Sim. Segundo o projeto, conversão e treino rodam na sua máquina, sem conta, sem telemetria e sem dependência de nuvem nas funções principais. A primeira configuração, os modelos e as vozes do Edge TTS precisam de internet.",
         "bullets": [
           "Licença MIT, grátis; instaladores de desktop para Windows, macOS e Linux.",
           "Recursos: conversão de voz, troca de voz em tempo real, treino de modelos, mistura de vozes, texto para fala e separação de áudio.",
-          "Últimas versões lidas: Desktop 1.1.1 (9 de dezembro de 2026) e motor 3.7.2 (19 de novembro de 2026)."
+          "Últimas versões: Desktop 1.2.1 e motor 3.8.1 (ambas de 30 de dezembro de 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1991,8 +2531,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "Como instalar o Applio",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Formas de usar",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e regras",
@@ -2036,10 +2596,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licença: MIT para o motor e o app de desktop; a versão oficial também pede que você siga seus termos de uso.",
-          "Duas interfaces compartilham um motor: Applio Desktop (versão 1.1.1) e um app Python com interface de navegador Gradio (versão 3.7.2 do motor).",
+          "Duas interfaces dividem um motor: Applio Desktop 1.2.1 e um app Python com interface Gradio no navegador (motor 3.8.1), ambos de 30 de dezembro de 2026.",
           "A página de segurança diz que não há conta, telemetria nem dependência de nuvem nas funções principais; instalação, downloads e vozes do Edge TTS precisam de internet.",
-          "O README do motor diz que o Applio deixará de receber atualizações frequentes, apenas correções de segurança, atualizações de dependências e recursos ocasionais.",
+          "O HSVC V5, uma prévia de pesquisa, traz clonagem com 3 a 10 segundos de áudio e fala offline em nove idiomas; o RVC segue como padrão.",
           "Os termos de uso proíbem usos prejudiciais, enganosos e não autorizados e pedem que você tenha os direitos do áudio processado ou permissão."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Applio. Esta análise usa o site, a documentação e os repositórios, lidos em 1º de janeiro de 2027."
+          }
         ]
       },
       "getIt": {
@@ -2072,9 +2638,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Versões",
             "Link": "[Versões](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "Item": "Pacote compilado para Windows",
+            "Link": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "A página de download diz que a versão para macOS ainda não é notarizada pela Apple e mostra um comando de Terminal para remover o sinalizador de quarentena caso o macOS a declare danificada. A instalação inicial prepara o ambiente Python e precisa de internet."
+        "note": "Segundo a página de download, as versões para macOS têm assinatura ad hoc e não são notarizadas pela Apple: depois da primeira tentativa, escolha «Abrir Mesmo Assim» em Ajustes do Sistema, Privacidade e Segurança. A primeira configuração instala o ambiente Python e precisa de internet."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2086,15 +2656,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Applio": "Desktop 1.1.1; motor 3.7.2"
+            "Applio": "Desktop 1.2.1; motor 3.8.1"
           },
           {
             "Atributo": "Publicada em",
-            "Applio": "Desktop 1.1.1 em 9 de dezembro de 2026"
+            "Applio": "Ambos em 30 de dezembro de 2026"
           },
           {
             "Atributo": "Última atualização",
-            "Applio": "Último commit do motor em 19 de dezembro de 2026"
+            "Applio": "31 de dezembro de 2026 (commits do repositório)"
           },
           {
             "Atributo": "Licença",
@@ -2123,12 +2693,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O recurso de texto para fala gera fala e depois a passa por um modelo de voz; a documentação diz que as vozes do Edge TTS precisam de internet."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Como instalar o Applio",
+        "content": [
+          "**Escolha um caminho, conclua a configuração e teste um modelo de voz com uma gravação curta.**"
+        ],
+        "numberedItems": [
+          "Baixe o Applio Desktop nas [versões oficiais](https://github.com/IAHispano/Applio-App/releases), ou o zip compilado para Windows para a versão de navegador.",
+          "Instale como usuário comum em uma pasta gravável; o app para Windows guarda os dados em uma pasta `data` ao lado do programa.",
+          "Abra o Applio, aceite os termos e deixe a configuração terminar; use Install / Repair se falhar.",
+          "Adicione um modelo de voz em Models.",
+          "Converta uma gravação de 10 a 20 segundos com pitch 0 em WAV ou FLAC e compare com o original."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Formas de instalar e executar o Applio",
         "content": [
-          "**Escolha um caminho: o app de desktop, o pacote Gradio compilado para Windows ou a instalação a partir do código-fonte.** A documentação diz que você não precisa das duas interfaces.",
-          "A PromptQuorum não instalou nem executou nenhum deles."
+          "**Escolha um caminho: o app de desktop, o pacote Gradio compilado para Windows ou a instalação a partir do código-fonte.** A documentação diz que você não precisa das duas interfaces."
         ],
         "columns": [
           "Caminho",
@@ -2157,18 +2740,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**A documentação não define mínimo fixo; depende de converter, treinar ou falar ao vivo.**"
+        ],
+        "items": [
+          "Gráficos: o [guia de instalação](https://docs.applio.org/getting-started/installation/) cita NVIDIA CUDA, AMD ROCm ou ZLUDA e Apple MPS.",
+          "Sistemas: Windows 10 ou 11 (64 bits), macOS 12 ou mais recente, Linux com AppImage ou .deb.",
+          "Exemplo do desenvolvedor: um ajuste fino HSVC V5 leva cerca de 13 minutos em uma GPU de consumo de 8 GB.",
+          "No Linux e no macOS é preciso instalar o FFmpeg; o pacote para Windows já o inclui."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais",
+        "content": [
+          "**O Applio executa modelos de voz na sua máquina, não modelos de chat.**"
+        ],
+        "items": [
+          "O RVC é a arquitetura padrão e aceita modelos RVC v2 de terceiros (.pth) e seus arquivos .index.",
+          "O [HSVC V5](https://docs.applio.org/getting-started/hsvc/) é uma prévia de pesquisa em 48 kHz com o índice dentro do modelo.",
+          "Use só modelos de fontes confiáveis; a página de segurança pede para verificar os downloads."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Converter uma voz isolada para um cover com um modelo que você tenha direito de usar.",
+          "Mudar sua voz ao vivo no Realtime, com fones para evitar microfonia.",
+          "Treinar um modelo com suas gravações e separar um trecho para comparar.",
+          "Gerar fala a partir de texto com Edge TTS ou com HSVC nativo offline."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "Começar por uma música inteira. Use a voz isolada, não a mixagem.",
+          "Usar um embedder ou índice que não combina com o modelo.",
+          "Colocar a versão de navegador para Windows no OneDrive ou em um caminho com espaços ou caracteres não ASCII, que a verificação de inicialização recusa.",
+          "Faltar memória de GPU no treino: feche outras tarefas de GPU e reduza o tamanho do lote ([solução de problemas](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade, termos de uso e limites",
         "content": [
-          "**O Applio se descreve como local, mas a PromptQuorum não encontrou política de privacidade.** A página applio.org/privacy retorna «não encontrado», e a PromptQuorum não inspecionou o tráfego de rede."
+          "**O Applio se descreve como local; nenhuma política de privacidade foi encontrada em applio.org/privacy em 1º de janeiro de 2027.**"
         ],
         "items": [
           "A página de segurança diz que o Applio roda na sua máquina e que áudio e modelos não saem dela, a menos que você os compartilhe, sem conta e sem telemetria.",
           "A documentação diz que instalação, downloads e Edge TTS precisam de internet, e que a separação de áudio pode baixar pacotes e modelos no primeiro uso.",
           "Os termos de uso pedem que você tenha o áudio ou permissão, e proíbem conteúdo que difame ou prejudique outras pessoas, distribuição não autorizada e práticas enganosas.",
           "Os termos de uso excluem a responsabilidade do Applio e de seus colaboradores por mau uso; as obrigações legais sobre semelhança de voz e consentimento dependem do seu país e não são tratadas aqui.",
-          "O README do motor diz que o desenvolvimento se concentrará principalmente em correções de segurança, atualizações de dependências e melhorias ocasionais. Não há empresa nem endereço, então nenhum país de sede é exibido."
+          "O Applio é um projeto comunitário da IAHispano. Não há empresa nem endereço informados, por isso nenhum país-sede é mostrado."
         ]
       },
       "vsAlternatives": {
@@ -2211,7 +2839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Applio precisa de internet?",
-            "a": "Instalação, downloads e vozes do Edge TTS precisam. Segundo a documentação, modelos baixados podem depois ser usados para conversão local; a PromptQuorum não testou o uso offline."
+            "a": "A configuração, os downloads e as vozes do Edge TTS precisam. Segundo a documentação, modelos baixados servem depois para conversão local."
           },
           {
             "q": "Posso usar o Applio em trabalho comercial?",
@@ -2219,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Applio ainda é desenvolvido?",
-            "a": "Sim, em ritmo menor: o README diz que não receberá mais atualizações frequentes, e o repositório mostrava commits até 19 de dezembro de 2026."
+            "a": "Sim. O motor 3.8.1 e o Desktop 1.2.1 saíram em 30 de dezembro de 2026."
           }
         ]
       },
@@ -2227,8 +2855,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O Applio serve a quem quer converter, fazer covers ou treinar vozes na própria máquina com uma ferramenta gratuita que oferece app de desktop e interface de navegador, e aceita os termos de uso.",
-          "As ressalvas: a instalação precisa de internet e convém ter uma GPU adequada, não há política de privacidade, a versão para macOS não é notarizada, o ritmo de atualizações diminuiu segundo o próprio projeto e não foi testado na prática."
+          "O Applio vale a pena para converter, clonar ou treinar vozes na sua máquina com uma ferramenta MIT gratuita que tem app de desktop e interface web.",
+          "Antes de usar: aceite os termos, planeje uma GPU adequada para treinar e note que não se encontrou política de privacidade."
         ]
       },
       "sources": {
@@ -2241,7 +2869,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentação de instalação](https://docs.applio.org/getting-started/installation) — instalação, hardware e rede.",
           "[Repositório do motor no GitHub](https://github.com/IAHispano/Applio) — README, licença e versões.",
           "[Termos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — usos permitidos e proibidos.",
-          "[Versões do Desktop](https://github.com/IAHispano/Applio-App/releases) — versão 1.1.1 e notas de versão."
+          "[Versões do Desktop](https://github.com/IAHispano/Applio-App/releases) — versão 1.2.1 e notas de versão.",
+          "[Guia do HSVC V5](https://docs.applio.org/getting-started/hsvc/) — prévia, clonagem e fala offline.",
+          "[Solução de problemas](https://docs.applio.org/getting-started/report-error/) — falhas comuns."
         ]
       },
       "relatedReading": {
@@ -2254,19 +2884,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-ar.webp",
-    "title": "مراجعة Applio: حزمة تحويل صوت مجانية ومفتوحة المصدر لجهازك الخاص",
-    "seoTitle": "مراجعة Applio: تحويل صوت مجاني MIT يعمل محليًا",
+    "title": "مراجعة Applio: تحويل واستنساخ الصوت محلياً مجاناً",
+    "seoTitle": "مراجعة Applio: تحويل واستنساخ الصوت محلياً مجاناً",
     "intro": "Applio حزمة تحويل صوت مجانية ومفتوحة المصدر: تحوّل الصوت إلى صوت آخر وتغيّر صوتك لحظيًا وتدرّب نماذج صوت مخصصة. تأتي تطبيقَ سطح مكتب وتطبيق Python بواجهة في المتصفح لأنظمة Windows وmacOS وLinux. تغطي المراجعة الإعداد والميزات والخصوصية وشروط الاستخدام والحدود.",
-    "metaDescription": "Applio حزمة تحويل صوت مجانية برخصة MIT لأنظمة Windows وmacOS وLinux: تحويل الصوت وتغيير الصوت لحظيًا وتدريب النماذج على جهازك. راجعنا الإعداد والخصوصية وشروط الاستخدام.",
-    "twitterDescription": "مراجعة Applio: تحويل صوت مجاني ومفتوح المصدر بتطبيق سطح مكتب وواجهة Gradio وتغيير صوت لحظي وتدريب نماذج. المصادر مراجعة ولم يُجرَّب عمليًا.",
+    "metaDescription": "مراجعة Applio: محوّل صوت مجاني برخصة MIT لـWindows وmacOS وLinux مع تدريب الأصوات واستنساخ من عينة واحدة على جهازك. التثبيت والعتاد والشروط.",
+    "twitterDescription": "مراجعة Applio: حوّل الأصوات واستنسخها ودرّبها على حاسوبك بتطبيق MIT مجاني.",
     "audience": "من يحوّلون الصوت أو يعيدون أداءه بنماذج صوتية، أو يدرّبون صوتهم من مجموعة بيانات، أو يبحثون عن بديل محلي لمغيّرات الصوت عبر الإنترنت، ويحتاجون إلى معرفة خطوات الإعداد وقواعد الاستخدام.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2281,15 +2910,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio حزمة تحويل صوت مجانية ومفتوحة المصدر (MIT) تحوّل الصوت إلى صوت آخر وتغيّر صوتك لحظيًا وتدرّب نماذج صوت مخصصة على حاسوبك.** تأتي بصيغة Applio Desktop لأنظمة Windows وmacOS وLinux وتطبيق Python بواجهة Gradio في المتصفح. يصف المشروع نفسه بأنه محلي أولًا بلا حساب وبلا قياس عن بُعد، لكن الإعداد والتنزيلات وأصوات Edge TTS تحتاج إلى الإنترنت. تستند المراجعة إلى الموقع والوثائق والمستودعات، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يحوّل Applio الأصوات ويستنسخها ويدرّبها على حاسوبك، مجاناً وبرخصة MIT.** ومنذ المحرك 3.8.1 يستنسخ المحرك الجديد HSVC V5 أيضاً من مقطع مرجعي مدته 3 إلى 10 ثوانٍ، ويصفه المشروع بأنه معاينة بحثية. يعمل كتطبيق Applio Desktop على Windows وmacOS وLinux أو كتطبيق Python في المتصفح، ويحتاج التثبيت والتنزيل إلى الإنترنت.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل Applio محليًا؟",
-        "answer": "نعم بحسب المشروع: يجري التحويل والتدريب على جهازك، بلا حساب وبلا قياس عن بُعد وبلا اعتماد على السحابة في الوظائف الأساسية. أما الإعداد الأول وتنزيل النماذج وأصوات تحويل النص إلى كلام من Edge TTS فتحتاج إلى الإنترنت.",
+        "question": "هل يعمل Applio محلياً؟",
+        "answer": "نعم. بحسب المشروع يجري التحويل والتدريب على جهازك دون حساب ولا قياس عن بُعد ولا اعتماد على السحابة في الوظائف الأساسية. يحتاج الإعداد الأول وتنزيل النماذج وأصوات Edge TTS إلى الإنترنت.",
         "bullets": [
           "رخصة MIT ومجاني؛ مثبّتات سطح المكتب لـ Windows وmacOS وLinux.",
           "الميزات: تحويل الصوت وتغيير الصوت لحظيًا وتدريب النماذج ومزج الأصوات وتحويل النص إلى كلام وفصل الصوت.",
-          "آخر إصدارين قُرئا: Desktop 1.1.1 (9 ديسمبر 2026) والمحرك 3.7.2 (19 نوفمبر 2026)."
+          "أحدث الإصدارات: Desktop 1.2.1 والمحرك 3.8.1 (كلاهما في 30 ديسمبر 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2312,8 +2941,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "كيف تثبّت Applio",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "طرق التشغيل",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
+        "label": "النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقواعد",
@@ -2357,10 +3006,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "الرخصة: MIT للمحرك وتطبيق سطح المكتب؛ وتطلب النسخة الرسمية أيضًا الالتزام بشروط استخدامها.",
-          "واجهتان تتشاركان محركًا واحدًا: Applio Desktop (الإصدار 1.1.1) وتطبيق Python بواجهة متصفح Gradio (إصدار المحرك 3.7.2).",
+          "واجهتان تتشاركان محركاً واحداً: Applio Desktop 1.2.1 وتطبيق Python بواجهة Gradio في المتصفح (المحرك 3.8.1)، وكلاهما صدر في 30 ديسمبر 2026.",
           "تقول صفحة الأمان إنه لا حساب ولا قياس عن بُعد ولا اعتماد على السحابة في الوظائف الأساسية؛ والإعداد والتنزيلات وأصوات Edge TTS تحتاج إلى الإنترنت.",
-          "يذكر README الخاص بالمحرك أن Applio لن يتلقى تحديثات متكررة بعد الآن، بل تصحيحات أمنية وتحديثات للتبعيات وميزات عرضية.",
+          "يضيف HSVC V5، وهو معاينة بحثية، استنساخاً من مقطع 3 إلى 10 ثوانٍ ونطقاً دون اتصال بتسع لغات، ويبقى RVC الافتراضي.",
           "تحظر شروط الاستخدام الاستخدامات الضارة والمضللة وغير المصرّح بها، وتطلب أن تملك حقوق الصوت الذي تعالجه أو تحصل على إذن."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق Applio عملياً. تعتمد هذه المراجعة على الموقع والتوثيق والمستودعات، وقد قُرئت في 1 يناير 2027."
+          }
         ]
       },
       "getIt": {
@@ -2393,9 +3048,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "الإصدارات",
             "الرابط": "[الإصدارات](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "البند": "حزمة Windows المجمّعة",
+            "الرابط": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "تذكر صفحة التنزيل أن نسخة macOS لم تحصل بعد على توثيق Apple (notarization) وتعرض أمر Terminal لإزالة علامة الحجر إذا أبلغ macOS أنها تالفة. ويثبّت الإعداد الأول بيئة Python ويحتاج إلى الإنترنت."
+        "note": "تذكر صفحة التنزيل أن نسخ macOS موقّعة توقيعاً محلياً (ad hoc) وغير موثّقة من Apple: بعد المحاولة الأولى اختر «فتح على أي حال» من إعدادات النظام ثم الخصوصية والأمن. يثبّت الإعداد الأول بيئة Python ويحتاج إلى الإنترنت."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2407,15 +3066,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Applio": "Desktop 1.1.1؛ المحرك 3.7.2"
+            "Applio": "Desktop 1.2.1؛ المحرك 3.8.1"
           },
           {
             "البند": "تاريخ النشر",
-            "Applio": "Desktop 1.1.1 في 9 ديسمبر 2026"
+            "Applio": "كلاهما في 30 ديسمبر 2026"
           },
           {
             "البند": "آخر تحديث",
-            "Applio": "آخر commit للمحرك في 19 ديسمبر 2026"
+            "Applio": "31 ديسمبر 2026 (تحديثات المستودع)"
           },
           {
             "البند": "الترخيص",
@@ -2444,12 +3103,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تولّد ميزة تحويل النص إلى كلام الكلام ثم تمرّره عبر نموذج صوتي؛ وتذكر الوثائق أن أصوات Edge TTS تحتاج إلى الإنترنت."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "كيف تثبّت Applio",
+        "content": [
+          "**اختر طريقة واحدة، وأكمل الإعداد، ثم جرّب نموذج صوت على تسجيل قصير.**"
+        ],
+        "numberedItems": [
+          "نزّل Applio Desktop من [الإصدارات الرسمية](https://github.com/IAHispano/Applio-App/releases)، أو ملف zip المجمّع لـWindows لنسخة المتصفح.",
+          "ثبّته كمستخدم عادي في مجلد قابل للكتابة؛ يحفظ تطبيق Windows بياناته في مجلد `data` بجوار البرنامج.",
+          "افتح Applio واقبل الشروط ودع الإعداد الأول يكتمل، واستخدم Install / Repair إن فشل.",
+          "أضف نموذج صوت من Models.",
+          "حوّل تسجيلاً من 10 إلى 20 ثانية بقيمة pitch 0 إلى WAV أو FLAC ثم قارنه بالأصل."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "طرق تثبيت Applio وتشغيله",
         "content": [
-          "**اختر مسارًا واحدًا: تطبيق سطح المكتب أو حزمة Gradio المجمّعة لـ Windows أو التثبيت من المصدر.** تقول الوثائق إنك لا تحتاج إلى الواجهتين معًا.",
-          "لم تثبّت PromptQuorum أيًّا منها ولم تشغّله."
+          "**اختر مسارًا واحدًا: تطبيق سطح المكتب أو حزمة Gradio المجمّعة لـ Windows أو التثبيت من المصدر.** تقول الوثائق إنك لا تحتاج إلى الواجهتين معًا."
         ],
         "columns": [
           "المسار",
@@ -2478,18 +3150,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**لا يحدد التوثيق حداً أدنى ثابتاً؛ يتوقف الأمر على التحويل أو التدريب أو البث المباشر.**"
+        ],
+        "items": [
+          "الرسوميات: يذكر [دليل التثبيت](https://docs.applio.org/getting-started/installation/) NVIDIA CUDA وAMD ROCm أو ZLUDA وApple MPS.",
+          "الأنظمة: Windows 10 أو 11 ‏(64 بت)، وmacOS 12 فأحدث، وLinux بصيغة AppImage أو .deb.",
+          "مثال من المطوّر: ضبط دقيق لـHSVC V5 يستغرق نحو 13 دقيقة على معالج رسوميات بسعة 8 غيغابايت.",
+          "يجب تثبيت FFmpeg على Linux وmacOS، وتتضمنه حزمة Windows."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية",
+        "content": [
+          "**يشغّل Applio نماذج صوت على جهازك، لا نماذج محادثة.**"
+        ],
+        "items": [
+          "RVC هو البنية الافتراضية ويقبل نماذج RVC v2 من أطراف أخرى (.pth) وملفات .index.",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/) معاينة بحثية بتردد 48 كيلوهرتز والفهرس مدمج في ملف النموذج.",
+          "استخدم نماذج من مصادر موثوقة فقط، وتطلب صفحة الأمان التحقق من التنزيلات."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "حوّل صوتاً معزولاً لأداء أغنية بنموذج يحق لك استخدامه.",
+          "غيّر صوتك مباشرة في Realtime مع سماعات لتجنب الصفير.",
+          "درّب نموذجاً على تسجيلاتك واترك مقطعاً خارج التدريب للمقارنة.",
+          "ولّد كلاماً من نص عبر Edge TTS أو HSVC المحلي دون اتصال."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "البدء بأغنية كاملة. استخدم الصوت المعزول لا المزيج.",
+          "استخدام embedder أو فهرس لا يطابق النموذج.",
+          "وضع نسخة المتصفح لـWindows داخل OneDrive أو في مسار فيه مسافات أو أحرف غير ASCII، وهو ما يرفضه فحص التشغيل.",
+          "نفاد ذاكرة الرسوميات أثناء التدريب: أوقف المهام الأخرى وقلّل حجم الدفعة ([استكشاف الأخطاء](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية وشروط الاستخدام والحدود",
         "content": [
-          "**يصف Applio نفسه بأنه محلي أولًا، لكن PromptQuorum لم تجد سياسة خصوصية.** صفحة applio.org/privacy تعيد «غير موجود»، ولم تفحص PromptQuorum حركة الشبكة."
+          "**يصف Applio نفسه بأنه محلي أولاً، ولم توجد سياسة خصوصية في applio.org/privacy بتاريخ 1 يناير 2027.**"
         ],
         "items": [
           "تقول صفحة الأمان إن Applio يعمل على جهازك وإن الصوت والنماذج لا تغادره ما لم تشاركها، بلا حساب وبلا قياس عن بُعد.",
           "تذكر الوثائق أن الإعداد والتنزيلات وEdge TTS تحتاج إلى الإنترنت، وأن فصل الصوت قد ينزّل حزمًا ونماذج عند أول استخدام.",
           "تطلب شروط الاستخدام أن تملك الصوت أو تحصل على إذن، وتحظر المحتوى الذي يشهّر بالآخرين أو يضرّهم، والتوزيع غير المصرّح به، والممارسات المضللة.",
           "تنفي شروط الاستخدام مسؤولية Applio ومساهميه عن إساءة الاستخدام؛ أما الالتزامات القانونية المتعلقة بتشابه الصوت والموافقة فتختلف بحسب بلدك ولا تتناولها هذه المراجعة.",
-          "يذكر README الخاص بالمحرك أن التطوير سيركّز أساسًا على التصحيحات الأمنية وتحديثات التبعيات وتحسينات عرضية. ولا يُذكر اسم شركة ولا عنوان، لذلك لا يُعرض بلد المقر."
+          "Applio مشروع مجتمعي تديره IAHispano. لم تُذكر شركة ولا عنوان، لذا لا يُعرض بلد للمقر."
         ]
       },
       "vsAlternatives": {
@@ -2532,7 +3249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يحتاج Applio إلى اتصال بالإنترنت؟",
-            "a": "يحتاج إليه الإعداد والتنزيلات وأصوات Edge TTS. وبحسب الوثائق يمكن بعد ذلك استخدام النماذج المنزّلة للتحويل محليًا؛ ولم تجرّب PromptQuorum الاستخدام دون اتصال."
+            "a": "يحتاج إليه الإعداد والتنزيل وأصوات Edge TTS. وبحسب التوثيق يمكن بعدها استخدام النماذج المنزّلة للتحويل محلياً."
           },
           {
             "q": "هل يمكن استخدام Applio تجاريًا؟",
@@ -2540,7 +3257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل لا يزال Applio قيد التطوير؟",
-            "a": "نعم، لكن بوتيرة أقل: يذكر README أنه لن يتلقى تحديثات متكررة، وأظهر المستودع commits حتى 19 ديسمبر 2026."
+            "a": "نعم. صدر المحرك 3.8.1 وDesktop 1.2.1 في 30 ديسمبر 2026."
           }
         ]
       },
@@ -2548,8 +3265,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يناسب Applio من يريدون تحويل الأصوات أو إعادة أدائها أو تدريبها على جهازهم بأداة مجانية بتطبيق سطح مكتب وواجهة متصفح، ويقبلون شروط الاستخدام.",
-          "التحفظات: يحتاج الإعداد إلى الإنترنت ويُستحسن وجود GPU مناسبة، ولا توجد سياسة خصوصية، ونسخة macOS غير موثّقة، وقد تباطأ وتيرة التحديثات بحسب المشروع نفسه، ولم يُجرَّب عمليًا."
+          "يستحق Applio التجربة إن أردت تحويل الأصوات أو استنساخها أو تدريبها على جهازك بأداة مجانية برخصة MIT لها تطبيق مكتبي وواجهة ويب.",
+          "انتبه قبل الاعتماد عليه: اقبل شروط الاستخدام، وجهّز معالج رسوميات مناسباً للتدريب، ولم توجد سياسة خصوصية."
         ]
       },
       "sources": {
@@ -2562,7 +3279,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[وثائق التثبيت](https://docs.applio.org/getting-started/installation) — الإعداد والعتاد والشبكة.",
           "[مستودع المحرك على GitHub](https://github.com/IAHispano/Applio) — README والرخصة والإصدارات.",
           "[شروط الاستخدام](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — الاستخدامات المسموحة والمحظورة.",
-          "[إصدارات Desktop](https://github.com/IAHispano/Applio-App/releases) — الإصدار 1.1.1 وملاحظات الإصدار."
+          "[إصدارات Desktop](https://github.com/IAHispano/Applio-App/releases) — الإصدار 1.2.1 وملاحظات الإصدار.",
+          "[دليل HSVC V5](https://docs.applio.org/getting-started/hsvc/) — المعاينة البحثية والاستنساخ والنطق دون اتصال.",
+          "[استكشاف الأخطاء](https://docs.applio.org/getting-started/report-error/) — المشكلات الشائعة."
         ]
       },
       "relatedReading": {
@@ -2575,19 +3294,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/applio-review-hero-ko.webp",
-    "title": "Applio 리뷰: 내 컴퓨터에서 쓰는 무료 오픈소스 음성 변환 스위트",
-    "seoTitle": "Applio 리뷰: 무료 MIT 음성 변환, 로컬 실행",
+    "title": "Applio 리뷰: 무료로 내 PC에서 음성 변환과 복제",
+    "seoTitle": "Applio 리뷰: 무료로 내 PC에서 음성 변환과 복제",
     "intro": "Applio는 오디오를 다른 목소리로 바꾸고, 실시간으로 목소리를 변조하며, 맞춤 음성 모델을 학습하는 무료 오픈소스 음성 변환 스위트입니다. Windows, macOS, Linux용 데스크톱 앱과 브라우저 화면을 가진 Python 앱으로 제공됩니다. 이 리뷰는 설치, 기능, 개인정보, 이용 약관, 한계를 다룹니다.",
-    "metaDescription": "Applio는 Windows·macOS·Linux용 무료 MIT 라이선스 음성 변환 스위트로, 오디오 변환, 실시간 음성 변조, 모델 학습을 내 컴퓨터에서 실행합니다. 설치, 개인정보, 이용 약관을 확인했습니다.",
-    "twitterDescription": "Applio 리뷰: 데스크톱 앱과 Gradio 화면을 갖춘 무료 오픈소스 음성 변환, 실시간 음성 변조와 모델 학습 지원. 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "Applio 리뷰: Windows, macOS, Linux용 무료 MIT 음성 변환기. 내 컴퓨터에서 음성 학습과 원샷 복제. 설치, 하드웨어, 이용 약관.",
+    "twitterDescription": "Applio 리뷰: 무료 MIT 앱으로 내 컴퓨터에서 음성을 변환·복제·학습합니다.",
     "audience": "음성 모델로 오디오를 변환하거나 커버하는 사람, 데이터셋으로 자기 목소리를 학습하려는 사람, 온라인 음성 변조기의 로컬 대안을 찾는 사람으로, 설치 절차와 이용 규칙을 알고 싶은 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2602,15 +3320,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Applio는 오디오를 다른 목소리로 바꾸고, 실시간으로 목소리를 변조하며, 내 컴퓨터에서 맞춤 음성 모델을 학습하는 무료 오픈소스(MIT) 음성 변환 스위트입니다.** Windows, macOS, Linux용 Applio Desktop과 Gradio 브라우저 화면을 가진 Python 앱으로 제공됩니다. 프로젝트는 계정과 텔레메트리 없이 로컬을 우선한다고 설명하지만, 설치와 다운로드, Edge TTS 음성에는 인터넷이 필요합니다. 이 리뷰는 웹사이트, 문서, 저장소를 근거로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Applio는 무료 MIT 라이선스로 내 컴퓨터에서 음성을 변환하고 복제하며 학습합니다.** 엔진 3.8.1부터는 새 HSVC V5 엔진이 3~10초 참조 음성만으로도 복제하며, 프로젝트는 이를 연구 프리뷰라고 밝힙니다. Windows, macOS, Linux용 Applio Desktop이나 브라우저에서 쓰는 Python 앱으로 실행하며, 설치와 다운로드에는 인터넷이 필요합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Applio는 로컬에서 실행됩니까?",
-        "answer": "프로젝트에 따르면 그렇습니다. 변환과 학습은 내 컴퓨터에서 실행되며, 핵심 기능에는 계정, 텔레메트리, 클라우드 의존이 없습니다. 첫 설정, 모델 다운로드, Edge TTS의 음성 합성에는 인터넷이 필요합니다.",
+        "question": "Applio는 로컬에서 실행되나요?",
+        "answer": "네. 프로젝트에 따르면 변환과 학습은 내 컴퓨터에서 실행되며 계정과 원격 분석이 없고 핵심 기능은 클라우드에 의존하지 않습니다. 최초 설정, 모델 다운로드, Edge TTS 음성에는 인터넷이 필요합니다.",
         "bullets": [
           "MIT 라이선스, 무료. Windows, macOS, Linux용 데스크톱 설치 파일 제공.",
           "기능: 음성 변환, 실시간 음성 변조, 모델 학습, 목소리 블렌딩, 음성 합성, 오디오 분리.",
-          "확인한 최신 릴리스: Desktop 1.1.1(2026년 12월 9일)과 엔진 3.7.2(2026년 11월 19일)."
+          "최신 버전: Desktop 1.2.1, 엔진 3.8.1(둘 다 2026년 12월 30일)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2633,8 +3351,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-applio"
       },
       {
+        "label": "Applio 설치 방법",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "사용 방법",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
+        "label": "로컬 모델",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 규칙",
@@ -2678,10 +3416,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "라이선스는 엔진과 데스크톱 앱이 MIT입니다. 공식 버전은 이용 약관 준수도 요구합니다.",
-          "두 화면이 하나의 엔진을 공유합니다: Applio Desktop(버전 1.1.1)과 Gradio 브라우저 화면의 Python 앱(엔진 릴리스 3.7.2).",
+          "두 가지 화면이 하나의 엔진을 공유합니다. Applio Desktop 1.2.1과 브라우저에서 Gradio 화면을 쓰는 Python 앱(엔진 3.8.1)이며 둘 다 2026년 12월 30일에 나왔습니다.",
           "보안 페이지는 핵심 기능에 계정, 텔레메트리, 클라우드 의존이 없다고 밝히며, 설치, 다운로드, Edge TTS 음성에는 인터넷이 필요합니다.",
-          "엔진 README는 Applio가 더 이상 자주 업데이트되지 않고 보안 패치, 의존성 업데이트, 가끔의 기능 개선 위주가 된다고 밝힙니다.",
+          "연구 프리뷰인 HSVC V5는 3~10초 음성 원샷 복제와 9개 언어 오프라인 음성 합성을 추가합니다. 기본값은 여전히 RVC입니다.",
           "이용 약관은 유해하거나 기만적이거나 허가받지 않은 사용을 금지하며, 처리하는 오디오에 대한 권리를 갖거나 허락을 받을 것을 요구합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Applio를 직접 사용해 테스트하지 않았습니다. 이 리뷰는 2027년 1월 1일에 확인한 공식 사이트, 문서, 저장소를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2714,9 +3458,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "릴리스",
             "링크": "[릴리스](https://github.com/IAHispano/Applio-App/releases)"
+          },
+          {
+            "항목": "Windows 컴파일 패키지",
+            "링크": "[Hugging Face](https://huggingface.co/IAHispano/Applio/tree/main/Compiled/Windows)"
           }
         ],
-        "note": "다운로드 페이지에 따르면 macOS 빌드는 아직 Apple 공증을 받지 않았으며, macOS가 손상되었다고 표시할 때 격리 플래그를 제거하는 터미널 명령이 안내되어 있습니다. 첫 설정에서 Python 환경을 설치하며 인터넷이 필요합니다."
+        "note": "다운로드 페이지에 따르면 macOS 빌드는 임시(ad hoc) 서명이며 Apple 공증을 받지 않았습니다. 한 번 실행을 시도한 뒤 시스템 설정의 개인정보 보호 및 보안에서 \"그래도 열기\"를 선택하세요. 최초 설정은 Python 환경을 설치하며 인터넷이 필요합니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2728,15 +3476,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Applio": "Desktop 1.1.1, 엔진 3.7.2"
+            "Applio": "Desktop 1.2.1, 엔진 3.8.1"
           },
           {
             "항목": "공개일",
-            "Applio": "Desktop 1.1.1: 2026년 12월 9일"
+            "Applio": "둘 다 2026년 12월 30일"
           },
           {
             "항목": "최근 업데이트",
-            "Applio": "엔진 마지막 커밋 2026년 12월 19일"
+            "Applio": "2026년 12월 31일(저장소 커밋)"
           },
           {
             "항목": "라이선스",
@@ -2765,12 +3513,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "음성 합성 기능은 음성을 만든 뒤 음성 모델에 통과시키며, 문서에 따르면 Edge TTS 음성에는 인터넷이 필요합니다."
         ]
       },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Applio 설치 방법",
+        "content": [
+          "**한 가지 방법을 골라 설정을 마친 뒤 짧은 녹음으로 음성 모델을 시험합니다.**"
+        ],
+        "numberedItems": [
+          "[공식 릴리스](https://github.com/IAHispano/Applio-App/releases)에서 Applio Desktop을 받거나, 브라우저판은 Windows용 컴파일 zip을 받습니다.",
+          "일반 사용자 권한으로 쓰기 가능한 폴더에 설치합니다. Windows 앱은 프로그램 옆 `data` 폴더에 데이터를 저장합니다.",
+          "Applio를 열어 약관에 동의하고 최초 설정이 끝날 때까지 기다립니다. 실패하면 Install / Repair를 사용합니다.",
+          "Models에서 음성 모델을 추가합니다.",
+          "10~20초 녹음을 pitch 0으로 WAV 또는 FLAC으로 변환해 원본과 비교합니다."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Applio 설치와 실행 방법",
         "content": [
-          "**데스크톱 앱, 컴파일된 Windows용 Gradio 패키지, 소스 설치 중 한 가지 경로를 고릅니다.** 문서에 따르면 두 화면을 모두 설치할 필요는 없습니다.",
-          "PromptQuorum은 어느 것도 설치하거나 실행하지 않았습니다."
+          "**데스크톱 앱, 컴파일된 Windows용 Gradio 패키지, 소스 설치 중 한 가지 경로를 고릅니다.** 문서에 따르면 두 화면을 모두 설치할 필요는 없습니다."
         ],
         "columns": [
           "경로",
@@ -2799,18 +3560,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**문서에는 고정된 최소 사양이 없으며 변환, 학습, 실시간 사용에 따라 달라집니다.**"
+        ],
+        "items": [
+          "그래픽: [설치 가이드](https://docs.applio.org/getting-started/installation/)는 NVIDIA CUDA, AMD ROCm 또는 ZLUDA, Apple MPS를 언급합니다.",
+          "지원 OS: Windows 10/11(64비트), macOS 12 이상, Linux AppImage 또는 .deb.",
+          "개발사 예시: HSVC V5 미세 조정은 8GB 일반 GPU에서 약 13분이 걸립니다.",
+          "Linux와 macOS는 FFmpeg를 설치해야 하며 Windows 패키지에는 포함되어 있습니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델",
+        "content": [
+          "**Applio가 실행하는 것은 음성 모델이며 채팅 모델이 아닙니다.**"
+        ],
+        "items": [
+          "기본 구조는 RVC이며 다른 곳에서 배포하는 RVC v2 .pth 모델과 .index 파일을 쓸 수 있습니다.",
+          "[HSVC V5](https://docs.applio.org/getting-started/hsvc/)는 인덱스를 모델 파일에 담은 48kHz 연구 프리뷰입니다.",
+          "신뢰할 수 있는 출처의 모델만 사용하세요. 보안 페이지는 다운로드 확인을 권합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "사용 권한이 있는 모델로 분리한 보컬을 변환해 커버를 만듭니다.",
+          "Realtime에서 목소리를 실시간으로 바꿉니다. 하울링을 막으려면 헤드폰을 쓰세요.",
+          "내 녹음으로 모델을 학습하고 비교용 클립 하나는 남겨 둡니다.",
+          "Edge TTS나 오프라인 네이티브 HSVC로 텍스트를 음성으로 만듭니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "곡 전체로 시작하기. 믹스가 아니라 분리한 보컬을 사용하세요.",
+          "모델과 맞지 않는 임베더나 인덱스를 사용하기.",
+          "Windows 브라우저판을 OneDrive 안이나 공백·비ASCII 문자가 있는 경로에 두기. 시작 검사에서 거부됩니다.",
+          "학습 중 GPU 메모리 부족: 다른 GPU 작업을 멈추고 배치 크기를 줄이세요([문제 해결](https://docs.applio.org/getting-started/report-error/))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보, 이용 약관, 한계",
         "content": [
-          "**Applio는 로컬 우선이라고 설명하지만, PromptQuorum은 개인정보 처리방침을 찾지 못했습니다.** applio.org/privacy 페이지는 “찾을 수 없음”으로 응답하며, PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다."
+          "**Applio는 로컬 우선을 내세웁니다. 2027년 1월 1일 기준 applio.org/privacy에서 개인정보 처리방침은 확인되지 않았습니다.**"
         ],
         "items": [
           "보안 페이지에 따르면 Applio는 내 컴퓨터에서 실행되며, 직접 공유하지 않는 한 오디오와 모델은 기기를 떠나지 않습니다. 계정도 텔레메트리도 없습니다.",
           "문서에 따르면 설정, 다운로드, Edge TTS에는 인터넷이 필요하며, 오디오 분리는 처음 사용할 때 패키지와 모델을 내려받을 수 있습니다.",
           "이용 약관은 오디오에 대한 권리를 갖거나 허락을 받을 것을 요구하며, 타인을 비방하거나 해치는 콘텐츠, 허가받지 않은 배포, 기만적 행위를 금지합니다.",
           "이용 약관은 오남용에 대한 Applio와 기여자의 책임을 부인합니다. 목소리 유사성과 동의에 관한 법적 의무는 국가마다 다르며 여기서는 다루지 않습니다.",
-          "엔진 README는 개발이 주로 보안 패치, 의존성 업데이트, 가끔의 개선에 집중된다고 밝힙니다. 회사나 주소 정보가 없어 본사 소재 국가는 표시하지 않습니다."
+          "Applio는 IAHispano의 커뮤니티 프로젝트입니다. 회사나 주소가 제시되지 않아 본사 국가는 표시하지 않습니다."
         ]
       },
       "vsAlternatives": {
@@ -2853,7 +3659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "인터넷 연결이 필요합니까?",
-            "a": "설정, 다운로드, Edge TTS 음성에는 필요합니다. 문서에 따르면 내려받은 모델은 이후 로컬 변환에 사용할 수 있으며, PromptQuorum은 오프라인 사용을 테스트하지 않았습니다."
+            "a": "설정, 다운로드, Edge TTS 음성에는 필요합니다. 문서에 따르면 내려받은 모델은 이후 로컬 변환에 쓸 수 있습니다."
           },
           {
             "q": "상업적으로 사용할 수 있습니까?",
@@ -2861,7 +3667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Applio는 아직 개발됩니까?",
-            "a": "네, 다만 속도는 느려졌습니다. README는 더 이상 자주 업데이트하지 않는다고 하며, 저장소에는 2026년 12월 19일까지의 커밋이 있었습니다."
+            "a": "네. 엔진 3.8.1과 Desktop 1.2.1이 2026년 12월 30일에 나왔습니다."
           }
         ]
       },
@@ -2869,8 +3675,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "Applio는 데스크톱 앱과 브라우저 화면을 갖춘 무료 도구로 자기 컴퓨터에서 목소리를 변환하거나 커버하거나 학습하려 하고, 이용 약관을 받아들이는 사람에게 맞습니다.",
-          "유의할 점: 설치에 인터넷이 필요하고 적절한 GPU가 권장되며, 개인정보 처리방침이 없고, macOS 빌드가 공증되지 않았으며, 프로젝트 스스로 밝힌 대로 업데이트 속도가 느려졌고, 직접 테스트하지 않았습니다."
+          "데스크톱 앱과 웹 화면을 모두 갖춘 무료 MIT 도구로 내 컴퓨터에서 음성을 변환·복제·학습하고 싶다면 Applio는 쓸 만합니다.",
+          "쓰기 전에 확인하세요. 이용 약관에 동의해야 하고 학습에는 알맞은 GPU가 필요하며, 개인정보 처리방침은 확인되지 않았습니다."
         ]
       },
       "sources": {
@@ -2883,7 +3689,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[설치 문서](https://docs.applio.org/getting-started/installation) — 설정, 하드웨어, 네트워크 안내.",
           "[엔진 GitHub 저장소](https://github.com/IAHispano/Applio) — README, 라이선스, 릴리스.",
           "[이용 약관](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) — 허용되는 사용과 금지되는 사용.",
-          "[Desktop 릴리스](https://github.com/IAHispano/Applio-App/releases) — 버전 1.1.1과 릴리스 노트."
+          "[Desktop 릴리스](https://github.com/IAHispano/Applio-App/releases) — 버전 1.2.1과 릴리스 노트.",
+          "[HSVC V5 가이드](https://docs.applio.org/getting-started/hsvc/) — 연구 프리뷰, 복제, 오프라인 음성.",
+          "[문제 해결](https://docs.applio.org/getting-started/report-error/) — 자주 생기는 문제."
         ]
       },
       "relatedReading": {
@@ -2895,5 +3703,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

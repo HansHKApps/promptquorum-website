@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-en.webp",
-    "title": "bolt.diy Review: AI Web App Builder With Local Model Support",
-    "seoTitle": "bolt.diy Review: AI App Builder With Local Model Support",
+    "title": "bolt.diy Review: Free App Builder With Small-Model Prompt",
+    "seoTitle": "bolt.diy Review: Free App Builder With Small-Model Prompt",
     "intro": "bolt.diy is an open-source workspace that turns a chat prompt into a web application you can run, edit and deploy. You choose the model provider, cloud or local. This review covers installation, what stays on your machine, licensing and alternatives.",
-    "metaDescription": "bolt.diy is an MIT-licensed AI web app builder for cloud models, Ollama or LM Studio. Desktop installers, data flow, WebContainer licence, limits.",
-    "twitterDescription": "bolt.diy review: open-source AI web app builder with cloud or local models. Sources checked, not hands-on tested.",
+    "metaDescription": "bolt.diy review: free MIT-licensed AI web app builder with Ollama and LM Studio support and a built-in Tiny Tim prompt for small models. Setup steps.",
+    "twitterDescription": "bolt.diy review: free MIT-licensed AI web app builder with Ollama and LM Studio support and a built-in Tiny Tim prompt for small models. Setup steps.",
     "audience": "Developers and builders who want to generate web apps from prompts with a model provider of their choice.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diy builds web apps from prompts, with the model provider picked per prompt.** It is a hybrid: it can point at Ollama or LM Studio, but its in-browser runtime comes from StackBlitz. This review rests on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**bolt.diy ships a built-in system prompt called Tiny Tim, which the project labels as optimized for small models, next to Ollama and LM Studio support.** It is a free, MIT-licensed builder that turns prompts into web apps, with desktop installers for Windows, macOS and Linux.",
     "quickAnswerTop": {
       "en": {
-        "question": "Can bolt.diy run fully offline?",
-        "answer": "PromptQuorum cannot confirm that. A local model can write the code, but the runtime that executes the generated project is loaded from stackblitz.com by default.",
+        "question": "Why try bolt.diy with a local model?",
+        "answer": "It includes Tiny Tim, a system prompt the project describes as optimized for small models, and it connects to Ollama and LM Studio.",
         "bullets": [
           "Free to download under the MIT licence; paid model providers bill you directly.",
           "Desktop installers exist, so a terminal is not required.",
-          "The maintainers plan no new features."
+          "The runtime that executes generated projects is loaded from stackblitz.com by default."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -65,8 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "Setup Steps",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "What Runs Locally",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Licence, Privacy and Limits",
@@ -109,11 +125,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "A built-in Tiny Tim system prompt, described by the project as optimized for small models.",
           "More than 20 model providers, both hosted services and local servers.",
           "An editor, terminal, diff view and live preview sit next to the chat.",
-          "Projects can be exported as ZIP, pushed to Git or deployed to Netlify, Vercel or GitHub Pages.",
-          "Development is in maintenance mode: fixes and dependency updates.",
-          "Commercial production use of the underlying WebContainers API needs a separate licence."
+          "Projects can be exported as ZIP, pushed to Git or deployed to Netlify, Vercel or GitHub Pages."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested bolt.diy. This review rests on the project’s repository, documentation and issue tracker."
+          }
         ]
       },
       "getIt": {
@@ -156,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "The macOS build is unsigned, so macOS may block it on first launch. The release offers no Intel Mac installer. The address bolt.diy forwards to the GitHub repository; PromptQuorum found no separate privacy policy for the project."
+        "note": "The macOS build is unsigned, so macOS may block it on first launch. The release offers no Intel Mac installer. The address bolt.diy forwards to the GitHub repository. No separate privacy policy for the project was found."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -208,12 +229,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "OpenRouter, Anthropic, OpenAI and Google are switched on by default. Other providers are enabled under Settings, and an \"OpenAI Like\" entry accepts compatible services. The project was started by Cole Medin and is now a community effort."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Setup Steps",
+        "numberedItems": [
+          "Install a desktop release, or clone the repository, run `pnpm install` and `pnpm run dev`, then open http://localhost:5173.",
+          "For a local model, start Ollama or LM Studio and load a model there.",
+          "Open Settings, then Providers, enable the provider and set its address if needed (Ollama: `http://127.0.0.1:11434`, LM Studio: `http://127.0.0.1:1234`).",
+          "Pick the provider and model in the chat box.",
+          "For a small model, choose Tiny Tim under Settings → Workspace → Features."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Desktop app:** Windows x64, Apple silicon Mac, or x86-64 Linux (AppImage or .deb).",
+          "**From source:** Node.js 22.12 or newer and pnpm.",
+          "**Ollama memory:** bolt.diy asks for a 65,536-token context window by default; set `DEFAULT_NUM_CTX` to a lower number to reduce memory use."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "What Runs Locally",
         "content": [
-          "**A local model covers code generation only; the runtime and several features are still online.**",
-          "For Ollama, the default context window in the source code is 65,536 tokens, which raises memory needs. The project states no RAM or VRAM figure."
+          "**A local model covers code generation only; the runtime and several features are still online.**"
         ],
         "columns": [
           "Part",
@@ -246,18 +286,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Prototype from one sentence.** Name a framework in your request and bolt.diy picks a matching starter, then shows a live preview.",
+          "**Take the code with you.** Export the project as ZIP or push it to Git.",
+          "**Publish a test version.** Deploy to Netlify, Vercel or GitHub Pages."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Using 127.0.0.1 inside Docker.** It points to the container; the project FAQ suggests `http://host.docker.internal:11434`.",
+          "**Editing `.env.local` without a restart.** Restart the development server after changing variables.",
+          "**Trusting the key indicator.** It shows that a value is saved, not that the provider accepts it.",
+          "**Clearing browser data before exporting.** Chats and snapshots live in the browser profile."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Licence, Privacy and Limits",
         "content": [
-          "**Check the licence of the runtime and the handling of your API keys before commercial use.** PromptQuorum did not inspect network traffic."
+          "**Check the licence of the runtime and the handling of your API keys before commercial use.**"
         ],
         "items": [
           "The code is MIT, but the README notes commercial terms for WebContainers, and webcontainers.io says for-profit production use of that API needs a licence (prototypes do not).",
           "Keys entered in the interface are stored in browser cookies and sent to the application server with requests.",
           "There are no user accounts or sync; clearing browser data can delete chats and projects.",
           "Cloud providers receive your prompts and the project context sent with them.",
-          "A maintainer wrote in October 2026 that no new features are planned and that the platform sets much of the direction."
+          "A maintainer wrote in October 2026 that no new features are planned and that the platform sets much of the direction.",
+          "A [user report](https://github.com/stackblitz-labs/bolt.diy/issues/2384), open at the time of writing, says the Git proxy writes authorization headers, including access tokens, to the server log.",
+          "Another open [user report](https://github.com/stackblitz-labs/bolt.diy/issues/2386) describes a file-path check in the desktop app that lets requests reach files outside the intended folder."
         ]
       },
       "vsAlternatives": {
@@ -300,6 +361,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Frequently Asked Questions",
         "faqs": [
           {
+            "q": "Can bolt.diy run fully offline?",
+            "a": "A local model can write the code on your machine. The runtime that executes the generated project is loaded from stackblitz.com by default, so plan for an internet connection."
+          },
+          {
             "q": "Is bolt.diy the same as Bolt.new?",
             "a": "No. Bolt.new is the application StackBlitz operates as a service; bolt.diy is the open-source repository you run with your own providers."
           },
@@ -321,8 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "bolt.diy suits people who want to prototype web apps from prompts and keep a free choice of model, including a local one.",
-          "The reservations: it is not a sealed offline tool, the runtime carries its own commercial terms, no new features are planned, and PromptQuorum has not tested the quality of generated apps with any model."
+          "Worth trying if you want prompt-to-web-app with a free choice of model, including a small local one. Plan for an online runtime, and read the WebContainers licence terms before commercial use."
         ]
       },
       "sources": {
@@ -335,7 +399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — maintainer statement on project scope.",
           "[Architecture notes](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — where code runs and data is kept.",
           "[WebContainers commercial usage](https://webcontainers.io/enterprise) — when a licence is required.",
-          "[WebContainer API package](https://www.npmjs.com/package/@webcontainer/api) — default stackblitz.com runtime address."
+          "[WebContainer API package](https://www.npmjs.com/package/@webcontainer/api) — default stackblitz.com runtime address.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -346,9 +413,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/stackblitz-labs/bolt.diy",
+    "nugget": {
+      "angle": "built-in prompt for small models",
+      "fact": "The repository ships a system prompt called Tiny Tim, described in its source as optimized for small models with terse format; the README names it for smaller models, and it is present in release 1.0.3.",
+      "sourceUrl": "https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -356,11 +430,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-de.webp",
-    "title": "bolt.diy Test: KI-App-Builder für Web-Apps mit lokalen Modellen",
-    "seoTitle": "bolt.diy Test: KI-App-Builder auch mit lokalen Modellen",
-    "intro": "bolt.diy ist eine quelloffene Arbeitsumgebung, die aus einer Chat-Eingabe eine Web-Anwendung macht, die Sie ausführen, bearbeiten und veröffentlichen können. Den Modellanbieter wählen Sie selbst, Cloud oder lokal. Dieser Test behandelt Installation, lokale Verarbeitung, Lizenzen und Alternativen.",
-    "metaDescription": "bolt.diy ist ein KI-App-Builder (MIT-Lizenz) für Cloud-Modelle, Ollama oder LM Studio. Desktop-Installer, Datenfluss, WebContainer-Lizenz, Grenzen.",
-    "twitterDescription": "bolt.diy im Test: quelloffener KI-App-Builder mit Cloud- oder lokalen Modellen. Quellen geprüft, nicht selbst getestet.",
+    "title": "bolt.diy Review: Gratis App-Builder mit Small-Model-Prompt",
+    "seoTitle": "bolt.diy Review: Gratis App-Builder mit Small-Model-Prompt",
+    "intro": "bolt.diy ist eine quelloffene Arbeitsumgebung, die aus einer Chat-Eingabe eine Web-Anwendung macht, die Sie ausführen, bearbeiten und veröffentlichen können. Den Modellanbieter wählen Sie selbst, Cloud oder lokal. Diese Rezension behandelt Installation, lokale Verarbeitung, Lizenzen und Alternativen.",
+    "metaDescription": "bolt.diy Review: kostenloser KI-App-Builder (MIT) mit Ollama, LM Studio und eingebautem Tiny-Tim-Prompt für kleine Modelle. Installer und Einrichtung.",
+    "twitterDescription": "bolt.diy Review: kostenloser KI-App-Builder (MIT) mit Ollama, LM Studio und eingebautem Tiny-Tim-Prompt für kleine Modelle. Installer und Einrichtung.",
     "audience": "Entwickler und Macher, die Web-Apps aus Prompts mit einem Modellanbieter ihrer Wahl erzeugen wollen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -375,15 +449,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diy erstellt Web-Apps aus Prompts; den Modellanbieter wählen Sie pro Eingabe.** Es ist ein Hybrid: Ollama oder LM Studio lassen sich anbinden, doch die Laufzeit im Browser stammt von StackBlitz. Grundlage sind Repository und Dokumentation, keine eigenen Praxistests.",
+    "leadAnswerBlock": "**bolt.diy bringt mit Tiny Tim einen eingebauten System-Prompt mit, den das Projekt als für kleine Modelle optimiert bezeichnet, und unterstützt Ollama und LM Studio.** Der Builder ist kostenlos (MIT-Lizenz), macht aus Prompts Web-Apps und bietet Desktop-Installer für Windows, macOS und Linux.",
     "quickAnswerTop": {
       "de": {
-        "question": "Läuft bolt.diy vollständig offline?",
-        "answer": "Das kann PromptQuorum nicht bestätigen. Ein lokales Modell kann den Code schreiben, die Laufzeit für das erzeugte Projekt wird aber standardmäßig von stackblitz.com geladen.",
+        "question": "Warum bolt.diy mit einem lokalen Modell ausprobieren?",
+        "answer": "Es enthält Tiny Tim, einen System-Prompt, den das Projekt als für kleine Modelle optimiert beschreibt, und verbindet sich mit Ollama und LM Studio.",
         "bullets": [
           "Kostenlos unter MIT-Lizenz; bezahlte Modellanbieter rechnen direkt mit Ihnen ab.",
           "Es gibt Desktop-Installer, ein Terminal ist also nicht nötig.",
-          "Neue Funktionen sind nicht geplant."
+          "Die Laufzeit für erzeugte Projekte wird standardmäßig von stackblitz.com geladen."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -406,8 +480,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "Einrichtung Schritt für Schritt",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Was lokal läuft",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Lizenz, Datenschutz und Grenzen",
@@ -450,11 +540,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Eingebauter System-Prompt Tiny Tim, laut Projekt für kleine Modelle optimiert.",
           "Mehr als 20 Modellanbieter, sowohl gehostete Dienste als auch lokale Server.",
           "Neben dem Chat liegen Editor, Terminal, Diff-Ansicht und Live-Vorschau.",
-          "Projekte lassen sich als ZIP exportieren, nach Git übertragen oder auf Netlify, Vercel oder GitHub Pages veröffentlichen.",
-          "Die Entwicklung ist im Wartungsmodus: Fehlerbehebungen und Aktualisierung der Abhängigkeiten.",
-          "Die kommerzielle Produktivnutzung der zugrunde liegenden WebContainers-API braucht eine eigene Lizenz."
+          "Projekte lassen sich als ZIP exportieren, nach Git übertragen oder auf Netlify, Vercel oder GitHub Pages veröffentlichen."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat bolt.diy nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation und Issue-Liste des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -497,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "Der macOS-Build ist nicht signiert, daher kann macOS den ersten Start blockieren. Das Release bietet keinen Installer für Intel-Macs. Die Adresse bolt.diy leitet auf das GitHub-Repository weiter; eine eigene Datenschutzerklärung des Projekts hat PromptQuorum nicht gefunden."
+        "note": "Der macOS-Build ist nicht signiert, daher kann macOS den ersten Start blockieren. Das Release bietet keinen Installer für Intel-Macs. Die Adresse bolt.diy leitet auf das GitHub-Repository weiter. Eine eigene Datenschutzerklärung des Projekts wurde nicht gefunden."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -549,12 +644,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "OpenRouter, Anthropic, OpenAI und Google sind standardmäßig aktiviert. Weitere Anbieter schalten Sie in den Einstellungen ein, und ein Eintrag \"OpenAI Like\" nimmt kompatible Dienste auf. Begonnen wurde das Projekt von Cole Medin, heute ist es ein Gemeinschaftsprojekt."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Einrichtung Schritt für Schritt",
+        "numberedItems": [
+          "Desktop-Version installieren oder das Repository klonen, `pnpm install` und `pnpm run dev` ausführen und http://localhost:5173 öffnen.",
+          "Für ein lokales Modell Ollama oder LM Studio starten und dort ein Modell laden.",
+          "Unter Settings → Providers den Anbieter aktivieren und bei Bedarf die Adresse setzen (Ollama: `http://127.0.0.1:11434`, LM Studio: `http://127.0.0.1:1234`).",
+          "Im Chatfeld Anbieter und Modell wählen.",
+          "Für ein kleines Modell unter Settings → Workspace → Features den Prompt Tiny Tim wählen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Desktop-App:** Windows x64, Mac mit Apple Silicon oder Linux x86-64 (AppImage oder .deb).",
+          "**Aus dem Quellcode:** Node.js 22.12 oder neuer und pnpm.",
+          "**Speicher bei Ollama:** bolt.diy fordert standardmäßig ein Kontextfenster von 65.536 Token an; ein kleinerer Wert in `DEFAULT_NUM_CTX` senkt den Speicherbedarf."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Was lokal läuft",
         "content": [
-          "**Ein lokales Modell deckt nur die Code-Erzeugung ab; Laufzeit und mehrere Funktionen bleiben online.**",
-          "Für Ollama beträgt das Standard-Kontextfenster im Quellcode 65.536 Token, was den Speicherbedarf erhöht. Angaben zu RAM oder VRAM macht das Projekt nicht."
+          "**Ein lokales Modell deckt nur die Code-Erzeugung ab; Laufzeit und mehrere Funktionen bleiben online.**"
         ],
         "columns": [
           "Teil",
@@ -587,18 +701,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Prototyp aus einem Satz.** Nennen Sie im Prompt ein Framework; bolt.diy wählt die passende Vorlage und zeigt eine Live-Vorschau.",
+          "**Den Code mitnehmen.** Projekt als ZIP exportieren oder nach Git übertragen.",
+          "**Testversion veröffentlichen.** Auf Netlify, Vercel oder GitHub Pages bereitstellen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**127.0.0.1 in Docker verwenden.** Die Adresse zeigt auf den Container; das Projekt-FAQ schlägt `http://host.docker.internal:11434` vor.",
+          "**`.env.local` ändern, ohne neu zu starten.** Nach Änderungen den Entwicklungsserver neu starten.",
+          "**Dem Schlüssel-Symbol vertrauen.** Es zeigt nur, dass ein Wert gespeichert ist, nicht dass der Anbieter ihn annimmt.",
+          "**Browserdaten vor dem Export löschen.** Chats und Snapshots liegen im Browserprofil."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Lizenz, Datenschutz und Grenzen",
         "content": [
-          "**Prüfen Sie vor kommerzieller Nutzung die Lizenz der Laufzeit und den Umgang mit Ihren API-Schlüsseln.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Prüfen Sie vor kommerzieller Nutzung die Lizenz der Laufzeit und den Umgang mit Ihren API-Schlüsseln.**"
         ],
         "items": [
           "Der Code steht unter MIT, doch die README verweist auf kommerzielle Bedingungen für WebContainers, und laut webcontainers.io braucht die gewinnorientierte Produktivnutzung dieser API eine Lizenz (Prototypen nicht).",
           "In der Oberfläche eingegebene Schlüssel werden in Browser-Cookies gespeichert und mit den Anfragen an den Anwendungsserver gesendet.",
           "Es gibt weder Benutzerkonten noch Synchronisierung; das Löschen der Browserdaten kann Chats und Projekte entfernen.",
           "Cloud-Anbieter erhalten Ihre Prompts und den mitgesendeten Projektkontext.",
-          "Ein Maintainer schrieb im Oktober 2026, dass keine neuen Funktionen geplant sind und die Plattform die Richtung stark vorgibt."
+          "Ein Maintainer schrieb im Oktober 2026, dass keine neuen Funktionen geplant sind und die Plattform die Richtung stark vorgibt.",
+          "Ein offener [Nutzerbericht](https://github.com/stackblitz-labs/bolt.diy/issues/2384) besagt, dass der Git-Proxy Authorization-Header samt Zugriffstoken ins Serverprotokoll schreibt.",
+          "Ein weiterer offener [Nutzerbericht](https://github.com/stackblitz-labs/bolt.diy/issues/2386) beschreibt eine Pfadprüfung in der Desktop-App, durch die Anfragen Dateien außerhalb des vorgesehenen Ordners erreichen."
         ]
       },
       "vsAlternatives": {
@@ -641,6 +776,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Häufige Fragen",
         "faqs": [
           {
+            "q": "Läuft bolt.diy vollständig offline?",
+            "a": "Ein lokales Modell kann den Code auf Ihrem Rechner schreiben. Die Laufzeit für das erzeugte Projekt wird standardmäßig von stackblitz.com geladen, planen Sie also eine Internetverbindung ein."
+          },
+          {
             "q": "Ist bolt.diy dasselbe wie Bolt.new?",
             "a": "Nein. Bolt.new ist die von StackBlitz als Dienst betriebene Anwendung; bolt.diy ist das Open-Source-Repository, das Sie mit eigenen Anbietern betreiben."
           },
@@ -662,8 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "bolt.diy passt zu Menschen, die Web-Apps per Prompt als Prototyp bauen und das Modell frei wählen wollen, auch ein lokales.",
-          "Die Vorbehalte: Es ist kein abgeschottetes Offline-Werkzeug, die Laufzeit hat eigene kommerzielle Bedingungen, neue Funktionen sind nicht geplant, und PromptQuorum hat die Qualität erzeugter Apps mit keinem Modell getestet."
+          "Einen Versuch wert, wenn Sie Web-Apps per Prompt bauen und das Modell frei wählen wollen, auch ein kleines lokales. Rechnen Sie mit einer Online-Laufzeit und lesen Sie vor kommerzieller Nutzung die WebContainers-Lizenzbedingungen."
         ]
       },
       "sources": {
@@ -676,7 +814,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — Aussage eines Maintainers zum Projektumfang.",
           "[Architekturnotizen](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — wo Code läuft und Daten liegen.",
           "[WebContainers, kommerzielle Nutzung](https://webcontainers.io/enterprise) — wann eine Lizenz nötig ist.",
-          "[WebContainer-API-Paket](https://www.npmjs.com/package/@webcontainer/api) — Standardadresse der Laufzeit bei stackblitz.com."
+          "[WebContainer-API-Paket](https://www.npmjs.com/package/@webcontainer/api) — Standardadresse der Laufzeit bei stackblitz.com.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -689,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -697,11 +838,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-es.webp",
-    "title": "bolt.diy: análisis del creador de apps web con IA y modelos locales",
-    "seoTitle": "bolt.diy: creador de apps con IA y modelos locales",
+    "title": "bolt.diy Review: creador gratis para modelos pequeños",
+    "seoTitle": "bolt.diy Review: creador gratis para modelos pequeños",
     "intro": "bolt.diy es un espacio de trabajo de código abierto que convierte un mensaje de chat en una aplicación web que puedes ejecutar, editar y publicar. Tú eliges el proveedor del modelo, en la nube o local. Este análisis cubre la instalación, qué se queda en tu equipo, las licencias y las alternativas.",
-    "metaDescription": "bolt.diy es un creador de apps web con IA (licencia MIT) para modelos en la nube, Ollama o LM Studio. Instaladores, datos, WebContainer y límites.",
-    "twitterDescription": "bolt.diy: creador de apps web con IA de código abierto, con modelos en la nube o locales. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "bolt.diy: creador de apps web con IA, gratis (MIT), con Ollama, LM Studio y el prompt Tiny Tim para modelos pequeños. Descargas y configuración.",
+    "twitterDescription": "bolt.diy: creador de apps web con IA, gratis (MIT), con Ollama, LM Studio y el prompt Tiny Tim para modelos pequeños. Descargas y configuración.",
     "audience": "Desarrolladores y creadores que quieren generar apps web a partir de prompts con el proveedor de modelos que prefieran.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -716,15 +857,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diy crea apps web a partir de prompts y permite elegir el proveedor del modelo en cada mensaje.** Es híbrido: puede conectarse a Ollama o LM Studio, pero su entorno de ejecución en el navegador viene de StackBlitz. Nos basamos en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**bolt.diy incluye un prompt de sistema llamado Tiny Tim, que el proyecto describe como optimizado para modelos pequeños, y es compatible con Ollama y LM Studio.** Es un creador gratuito con licencia MIT que convierte prompts en apps web, con instaladores para Windows, macOS y Linux.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Funciona bolt.diy totalmente sin conexión?",
-        "answer": "PromptQuorum no puede confirmarlo. Un modelo local puede escribir el código, pero el entorno que ejecuta el proyecto generado se carga por defecto desde stackblitz.com.",
+        "question": "¿Por qué probar bolt.diy con un modelo local?",
+        "answer": "Incluye Tiny Tim, un prompt de sistema que el proyecto describe como optimizado para modelos pequeños, y se conecta a Ollama y LM Studio.",
         "bullets": [
           "Gratis con licencia MIT; los proveedores de pago te facturan directamente.",
           "Hay instaladores de escritorio, así que no hace falta terminal.",
-          "No se planean funciones nuevas."
+          "El entorno que ejecuta los proyectos generados se carga por defecto desde stackblitz.com."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -747,8 +888,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "Pasos de instalación",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Qué funciona en local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Licencia, privacidad y límites",
@@ -791,11 +948,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Un prompt de sistema Tiny Tim integrado, optimizado para modelos pequeños según el proyecto.",
           "Más de 20 proveedores de modelos, tanto servicios alojados como servidores locales.",
           "Junto al chat hay editor, terminal, vista de diferencias y vista previa en vivo.",
-          "Puedes exportar el proyecto en ZIP, subirlo a Git o publicarlo en Netlify, Vercel o GitHub Pages.",
-          "El desarrollo está en modo de mantenimiento: correcciones y actualización de dependencias.",
-          "El uso comercial en producción de la API WebContainers subyacente requiere una licencia aparte."
+          "Puedes exportar el proyecto en ZIP, subirlo a Git o publicarlo en Netlify, Vercel o GitHub Pages."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado bolt.diy en la práctica. Esta reseña se basa en el repositorio, la documentación y las incidencias del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -838,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "La compilación de macOS no está firmada, por lo que macOS puede bloquearla en el primer arranque. La versión no ofrece instalador para Mac con Intel. La dirección bolt.diy redirige al repositorio de GitHub; PromptQuorum no encontró una política de privacidad propia del proyecto."
+        "note": "La compilación de macOS no está firmada, por lo que macOS puede bloquearla en el primer arranque. La versión no ofrece instalador para Mac con Intel. La dirección bolt.diy redirige al repositorio de GitHub. No se ha encontrado una política de privacidad propia del proyecto."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -890,12 +1052,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "OpenRouter, Anthropic, OpenAI y Google vienen activados. Los demás proveedores se activan en los ajustes y una entrada \"OpenAI Like\" admite servicios compatibles. Cole Medin inició el proyecto, que hoy es un esfuerzo de la comunidad."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Pasos de instalación",
+        "numberedItems": [
+          "Instala la versión de escritorio, o clona el repositorio, ejecuta `pnpm install` y `pnpm run dev` y abre http://localhost:5173.",
+          "Para un modelo local, inicia Ollama o LM Studio y carga un modelo.",
+          "En Settings → Providers, activa el proveedor y ajusta su dirección si hace falta (Ollama: `http://127.0.0.1:11434`, LM Studio: `http://127.0.0.1:1234`).",
+          "Elige proveedor y modelo en la caja del chat.",
+          "Para un modelo pequeño, elige Tiny Tim en Settings → Workspace → Features."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**App de escritorio:** Windows x64, Mac con Apple Silicon o Linux x86-64 (AppImage o .deb).",
+          "**Desde el código:** Node.js 22.12 o superior y pnpm.",
+          "**Memoria con Ollama:** bolt.diy pide por defecto una ventana de contexto de 65.536 tokens; un valor menor en `DEFAULT_NUM_CTX` reduce el uso de memoria."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Qué funciona en local",
         "content": [
-          "**Un modelo local solo cubre la generación de código; el entorno de ejecución y varias funciones siguen en línea.**",
-          "Para Ollama, la ventana de contexto por defecto en el código fuente es de 65.536 tokens, lo que aumenta la memoria necesaria. El proyecto no indica cifras de RAM ni VRAM."
+          "**Un modelo local solo cubre la generación de código; el entorno de ejecución y varias funciones siguen en línea.**"
         ],
         "columns": [
           "Parte",
@@ -928,18 +1109,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Prototipo a partir de una frase.** Nombra un framework en la petición y bolt.diy elige una plantilla inicial y muestra la vista previa.",
+          "**Llévate el código.** Exporta el proyecto en ZIP o súbelo a Git.",
+          "**Publica una versión de prueba.** Despliega en Netlify, Vercel o GitHub Pages."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Usar 127.0.0.1 dentro de Docker.** Apunta al contenedor; las preguntas frecuentes del proyecto proponen `http://host.docker.internal:11434`.",
+          "**Cambiar `.env.local` sin reiniciar.** Reinicia el servidor de desarrollo tras cambiar variables.",
+          "**Fiarse del indicador de clave.** Muestra que hay un valor guardado, no que el proveedor lo acepte.",
+          "**Borrar los datos del navegador sin exportar.** Los chats y las instantáneas están en el perfil del navegador."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Licencia, privacidad y límites",
         "content": [
-          "**Antes de un uso comercial, revisa la licencia del entorno de ejecución y el tratamiento de tus claves API.** PromptQuorum no analizó el tráfico de red."
+          "**Antes de un uso comercial, revisa la licencia del entorno de ejecución y el tratamiento de tus claves API.**"
         ],
         "items": [
           "El código es MIT, pero el README advierte de condiciones comerciales para WebContainers, y webcontainers.io indica que el uso lucrativo en producción de esa API exige licencia (los prototipos no).",
           "Las claves introducidas en la interfaz se guardan en cookies del navegador y se envían al servidor de la aplicación con las peticiones.",
           "No hay cuentas ni sincronización; borrar los datos del navegador puede eliminar chats y proyectos.",
           "Los proveedores en la nube reciben tus prompts y el contexto del proyecto que se envía con ellos.",
-          "Un responsable escribió en octubre de 2026 que no se planean funciones nuevas y que la plataforma marca gran parte del rumbo."
+          "Un responsable escribió en octubre de 2026 que no se planean funciones nuevas y que la plataforma marca gran parte del rumbo.",
+          "Un [informe de usuario](https://github.com/stackblitz-labs/bolt.diy/issues/2384) aún abierto indica que el proxy de Git escribe las cabeceras de autorización, incluidos los tokens de acceso, en el registro del servidor.",
+          "Otro [informe abierto](https://github.com/stackblitz-labs/bolt.diy/issues/2386) describe una comprobación de rutas en la app de escritorio que permite alcanzar archivos fuera de la carpeta prevista."
         ]
       },
       "vsAlternatives": {
@@ -982,6 +1184,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Preguntas frecuentes",
         "faqs": [
           {
+            "q": "¿Funciona bolt.diy totalmente sin conexión?",
+            "a": "Un modelo local puede escribir el código en tu equipo. El entorno que ejecuta el proyecto generado se carga por defecto desde stackblitz.com, así que cuenta con tener conexión."
+          },
+          {
             "q": "¿Es bolt.diy lo mismo que Bolt.new?",
             "a": "No. Bolt.new es la aplicación que StackBlitz ofrece como servicio; bolt.diy es el repositorio de código abierto que ejecutas con tus propios proveedores."
           },
@@ -1003,8 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "bolt.diy encaja con quien quiere prototipar apps web a partir de prompts y elegir el modelo libremente, incluido uno local.",
-          "Las reservas: no es una herramienta aislada sin conexión, el entorno de ejecución tiene sus propias condiciones comerciales, no se planean funciones nuevas y PromptQuorum no ha probado la calidad de las apps generadas con ningún modelo."
+          "Merece la pena si quieres crear apps web a partir de prompts eligiendo el modelo, incluido uno local pequeño. Cuenta con un entorno de ejecución en línea y revisa la licencia de WebContainers antes de un uso comercial."
         ]
       },
       "sources": {
@@ -1017,7 +1222,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — declaración de un responsable sobre el alcance.",
           "[Notas de arquitectura](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — dónde se ejecuta el código y se guardan los datos.",
           "[Uso comercial de WebContainers](https://webcontainers.io/enterprise) — cuándo hace falta licencia.",
-          "[Paquete de la API WebContainer](https://www.npmjs.com/package/@webcontainer/api) — dirección por defecto en stackblitz.com."
+          "[Paquete de la API WebContainer](https://www.npmjs.com/package/@webcontainer/api) — dirección por defecto en stackblitz.com.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -1030,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1038,11 +1246,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-fr.webp",
-    "title": "bolt.diy : test du créateur d’apps web par IA avec modèles locaux",
-    "seoTitle": "bolt.diy : créateur d’apps par IA et modèles locaux",
-    "intro": "bolt.diy est un environnement open source qui transforme une demande en chat en application web à exécuter, modifier et déployer. Vous choisissez le fournisseur de modèle, cloud ou local. Ce test couvre l’installation, ce qui reste sur votre machine, les licences et les alternatives.",
-    "metaDescription": "bolt.diy est un créateur d’apps web par IA (licence MIT) pour modèles cloud, Ollama ou LM Studio. Installateurs, données, WebContainer, limites.",
-    "twitterDescription": "bolt.diy : créateur d’apps web par IA open source, avec modèles cloud ou locaux. Sources vérifiées, sans test maison.",
+    "title": "bolt.diy Review : app builder gratuit pour petits modèles",
+    "seoTitle": "bolt.diy Review : app builder gratuit pour petits modèles",
+    "intro": "bolt.diy est un environnement open source qui transforme une demande en chat en application web à exécuter, modifier et déployer. Vous choisissez le fournisseur de modèle, cloud ou local. Cette review couvre l’installation, ce qui reste sur votre machine, les licences et les alternatives.",
+    "metaDescription": "bolt.diy : créateur d’apps web par IA, gratuit (MIT), avec Ollama, LM Studio et un prompt Tiny Tim pour petits modèles. Installation et limites.",
+    "twitterDescription": "bolt.diy : créateur d’apps web par IA, gratuit (MIT), avec Ollama, LM Studio et un prompt Tiny Tim pour petits modèles. Installation et limites.",
     "audience": "Développeurs et créateurs qui veulent générer des apps web par prompt avec le fournisseur de modèles de leur choix.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1057,15 +1265,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diy crée des apps web à partir de prompts, avec un fournisseur de modèle choisi à chaque demande.** C’est un hybride : il peut viser Ollama ou LM Studio, mais son moteur d’exécution dans le navigateur vient de StackBlitz. Ce test s’appuie sur le dépôt et la documentation, sans essai pratique.",
+    "leadAnswerBlock": "**bolt.diy intègre un prompt système nommé Tiny Tim, que le projet présente comme optimisé pour les petits modèles, et prend en charge Ollama et LM Studio.** Ce créateur gratuit sous licence MIT transforme des prompts en apps web et propose des installateurs pour Windows, macOS et Linux.",
     "quickAnswerTop": {
       "fr": {
-        "question": "bolt.diy fonctionne-t-il entièrement hors ligne ?",
-        "answer": "PromptQuorum ne peut pas le confirmer. Un modèle local peut écrire le code, mais l’environnement qui exécute le projet généré est chargé par défaut depuis stackblitz.com.",
+        "question": "Pourquoi essayer bolt.diy avec un modèle local ?",
+        "answer": "Il inclut Tiny Tim, un prompt système que le projet décrit comme optimisé pour les petits modèles, et se connecte à Ollama et LM Studio.",
         "bullets": [
           "Gratuit sous licence MIT ; les fournisseurs payants vous facturent directement.",
           "Des installateurs de bureau existent, le terminal n’est donc pas obligatoire.",
-          "Aucune nouvelle fonction n’est prévue."
+          "L’environnement qui exécute les projets générés est chargé par défaut depuis stackblitz.com."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -1088,8 +1296,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "Étapes d’installation",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Ce qui tourne en local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Licence, confidentialité et limites",
@@ -1132,11 +1356,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Un prompt système Tiny Tim intégré, optimisé pour les petits modèles selon le projet.",
           "Plus de 20 fournisseurs de modèles, services hébergés comme serveurs locaux.",
           "Éditeur, terminal, comparaison de fichiers et aperçu en direct accompagnent le chat.",
-          "Export en ZIP, envoi vers Git ou déploiement sur Netlify, Vercel ou GitHub Pages.",
-          "Le développement est en mode maintenance : correctifs et mises à jour des dépendances.",
-          "L’usage commercial en production de l’API WebContainers sous-jacente exige une licence distincte."
+          "Export en ZIP, envoi vers Git ou déploiement sur Netlify, Vercel ou GitHub Pages."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé bolt.diy en pratique. Cet avis s’appuie sur le dépôt, la documentation et le suivi des tickets du projet."
+          }
         ]
       },
       "getIt": {
@@ -1179,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "La version macOS n’est pas signée : macOS peut la bloquer au premier lancement. La version publiée ne propose pas d’installateur pour Mac Intel. L’adresse bolt.diy renvoie au dépôt GitHub ; PromptQuorum n’a trouvé aucune politique de confidentialité propre au projet."
+        "note": "La version macOS n’est pas signée : macOS peut la bloquer au premier lancement. La version publiée ne propose pas d’installateur pour Mac Intel. L’adresse bolt.diy renvoie au dépôt GitHub. Aucune politique de confidentialité propre au projet n’a été trouvée."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1231,12 +1460,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "OpenRouter, Anthropic, OpenAI et Google sont activés par défaut. Les autres fournisseurs s’activent dans les réglages, et une entrée « OpenAI Like » accepte les services compatibles. Lancé par Cole Medin, le projet est aujourd’hui porté par la communauté."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Étapes d’installation",
+        "numberedItems": [
+          "Installez la version de bureau, ou clonez le dépôt, lancez `pnpm install` puis `pnpm run dev` et ouvrez http://localhost:5173.",
+          "Pour un modèle local, démarrez Ollama ou LM Studio et chargez-y un modèle.",
+          "Dans Settings → Providers, activez le fournisseur et indiquez son adresse si besoin (Ollama : `http://127.0.0.1:11434`, LM Studio : `http://127.0.0.1:1234`).",
+          "Choisissez le fournisseur et le modèle dans la zone de saisie.",
+          "Pour un petit modèle, choisissez Tiny Tim dans Settings → Workspace → Features."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "**Application de bureau :** Windows x64, Mac Apple Silicon ou Linux x86-64 (AppImage ou .deb).",
+          "**Depuis les sources :** Node.js 22.12 ou plus récent et pnpm.",
+          "**Mémoire avec Ollama :** bolt.diy demande par défaut une fenêtre de contexte de 65 536 tokens ; une valeur plus basse dans `DEFAULT_NUM_CTX` réduit la mémoire utilisée."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Ce qui tourne en local",
         "content": [
-          "**Un modèle local ne couvre que la génération de code ; le moteur d’exécution et plusieurs fonctions restent en ligne.**",
-          "Pour Ollama, la fenêtre de contexte par défaut dans le code source est de 65 536 tokens, ce qui augmente la mémoire nécessaire. Le projet n’indique aucun chiffre de RAM ou de VRAM."
+          "**Un modèle local ne couvre que la génération de code ; le moteur d’exécution et plusieurs fonctions restent en ligne.**"
         ],
         "columns": [
           "Partie",
@@ -1269,18 +1517,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Un prototype en une phrase.** Citez un framework dans la demande : bolt.diy choisit un modèle de départ adapté et affiche un aperçu en direct.",
+          "**Récupérer le code.** Exportez le projet en ZIP ou envoyez-le vers Git.",
+          "**Publier une version d’essai.** Déployez sur Netlify, Vercel ou GitHub Pages."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Utiliser 127.0.0.1 dans Docker.** L’adresse désigne le conteneur ; la FAQ du projet propose `http://host.docker.internal:11434`.",
+          "**Modifier `.env.local` sans redémarrer.** Relancez le serveur de développement après un changement.",
+          "**Se fier au voyant de la clé.** Il indique qu’une valeur est enregistrée, pas que le fournisseur l’accepte.",
+          "**Effacer les données du navigateur avant d’exporter.** Chats et instantanés se trouvent dans le profil du navigateur."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Licence, confidentialité et limites",
         "content": [
-          "**Avant tout usage commercial, vérifiez la licence du moteur d’exécution et le traitement de vos clés API.** PromptQuorum n’a pas analysé le trafic réseau."
+          "**Avant tout usage commercial, vérifiez la licence du moteur d’exécution et le traitement de vos clés API.**"
         ],
         "items": [
           "Le code est sous MIT, mais le README signale des conditions commerciales pour WebContainers, et webcontainers.io précise que la production à but lucratif avec cette API demande une licence (pas les prototypes).",
           "Les clés saisies dans l’interface sont stockées dans des cookies du navigateur et envoyées au serveur de l’application avec les requêtes.",
           "Il n’y a ni comptes ni synchronisation ; effacer les données du navigateur peut supprimer conversations et projets.",
           "Les fournisseurs cloud reçoivent vos prompts et le contexte de projet qui les accompagne.",
-          "Un mainteneur a écrit en octobre 2026 qu’aucune nouvelle fonction n’est prévue et que la plateforme oriente largement le projet."
+          "Un mainteneur a écrit en octobre 2026 qu’aucune nouvelle fonction n’est prévue et que la plateforme oriente largement le projet.",
+          "Un [signalement d’utilisateur](https://github.com/stackblitz-labs/bolt.diy/issues/2384) encore ouvert indique que le proxy Git inscrit les en-têtes d’autorisation, jetons d’accès compris, dans le journal du serveur.",
+          "Un autre [signalement ouvert](https://github.com/stackblitz-labs/bolt.diy/issues/2386) décrit un contrôle de chemin dans l’app de bureau qui permet d’atteindre des fichiers hors du dossier prévu."
         ]
       },
       "vsAlternatives": {
@@ -1323,6 +1592,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Questions fréquentes",
         "faqs": [
           {
+            "q": "bolt.diy fonctionne-t-il entièrement hors ligne ?",
+            "a": "Un modèle local peut écrire le code sur votre machine. L’environnement qui exécute le projet généré est chargé par défaut depuis stackblitz.com : prévoyez une connexion internet."
+          },
+          {
             "q": "bolt.diy est-il la même chose que Bolt.new ?",
             "a": "Non. Bolt.new est l’application que StackBlitz exploite comme service ; bolt.diy est le dépôt open source que vous lancez avec vos propres fournisseurs."
           },
@@ -1344,8 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "bolt.diy convient à qui veut prototyper des apps web par prompt en choisissant librement le modèle, y compris local.",
-          "Les réserves : ce n’est pas un outil isolé hors ligne, le moteur d’exécution a ses propres conditions commerciales, aucune nouvelle fonction n’est prévue et PromptQuorum n’a testé la qualité des apps générées avec aucun modèle."
+          "À essayer si vous voulez créer des apps web par prompt avec le modèle de votre choix, y compris un petit modèle local. Prévoyez un environnement d’exécution en ligne et lisez les conditions de licence de WebContainers avant tout usage commercial."
         ]
       },
       "sources": {
@@ -1358,7 +1630,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — position d’un mainteneur sur le périmètre.",
           "[Notes d’architecture](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — où le code s’exécute et où vont les données.",
           "[Usage commercial de WebContainers](https://webcontainers.io/enterprise) — quand une licence est requise.",
-          "[Paquet de l’API WebContainer](https://www.npmjs.com/package/@webcontainer/api) — adresse par défaut sur stackblitz.com."
+          "[Paquet de l’API WebContainer](https://www.npmjs.com/package/@webcontainer/api) — adresse par défaut sur stackblitz.com.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -1371,7 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1379,11 +1654,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-ja.webp",
-    "title": "bolt.diyレビュー：ローカルモデルも使えるAIアプリ作成ツール",
-    "seoTitle": "bolt.diyレビュー：ローカルLLM対応のAIアプリ作成",
+    "title": "bolt.diyレビュー：小型モデル向けプロンプト内蔵",
+    "seoTitle": "bolt.diyレビュー：小型モデル向けプロンプト内蔵",
     "intro": "bolt.diyは、チャットの指示からWebアプリを作り、実行・編集・公開できるオープンソースの作業環境です。モデルの提供元はクラウドかローカルかを自分で選べます。このレビューでは導入方法、手元に残る処理、ライセンス、代替ツールを扱います。",
-    "metaDescription": "bolt.diyはMITライセンスのAI Webアプリ作成ツール。クラウド、Ollama、LM Studioに対応。インストーラー、データの流れ、WebContainerのライセンスと制限を解説します。",
-    "twitterDescription": "bolt.diyレビュー。クラウドでもローカルでも使えるオープンソースのAIアプリ作成ツール。出典確認のみで実機テストはしていません。",
+    "metaDescription": "bolt.diyはMITライセンスの無料AI Webアプリ作成ツール。OllamaとLM Studioに対応し、小型モデル向けプロンプトTiny Timを内蔵。導入手順とインストーラーも紹介します。",
+    "twitterDescription": "bolt.diyはMITライセンスの無料AI Webアプリ作成ツール。OllamaとLM Studioに対応し、小型モデル向けプロンプトTiny Timを内蔵。導入手順とインストーラーも紹介します。",
     "audience": "好きなモデル提供元を使ってプロンプトからWebアプリを作りたい開発者や制作者向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1398,15 +1673,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diyはプロンプトからWebアプリを作り、モデル提供元を指示ごとに選べます。** OllamaやLM Studioにも接続できますが、ブラウザ内の実行環境はStackBlitzから提供されるハイブリッド型です。内容はリポジトリと文書に基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**bolt.diyには、プロジェクトが小型モデル向けに最適化したとする内蔵システムプロンプト「Tiny Tim」があり、OllamaとLM Studioにも対応します。** プロンプトからWebアプリを作るMITライセンスの無料ツールで、Windows・macOS・Linux向けインストーラーがあります。",
     "quickAnswerTop": {
       "ja": {
-        "question": "bolt.diyは完全にオフラインで動きますか？",
-        "answer": "PromptQuorumでは確認できません。ローカルモデルでコードは書けますが、生成したプロジェクトを動かす実行環境は標準でstackblitz.comから読み込まれます。",
+        "question": "ローカルモデルでbolt.diyを試す理由は？",
+        "answer": "小型モデル向けに最適化したとプロジェクトが説明するシステムプロンプトTiny Timがあり、OllamaとLM Studioに接続できます。",
         "bullets": [
           "MITライセンスで無料。有料のモデル提供元は利用者に直接請求します。",
           "デスクトップ版インストーラーがあるため、ターミナルは必須ではありません。",
-          "新機能の追加予定はありません。"
+          "生成したプロジェクトを動かす実行環境は、標準でstackblitz.comから読み込まれます。"
         ],
         "updatedDate": "2026-12-21"
       }
@@ -1429,8 +1704,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "セットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ローカルで動く範囲",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "ライセンス・プライバシー・制限",
@@ -1473,11 +1764,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "小型モデル向けに最適化したというシステムプロンプトTiny Timを内蔵。",
           "クラウドサービスとローカルサーバーを含む20以上のモデル提供元に対応します。",
           "チャットの横にエディタ、ターミナル、差分表示、ライブプレビューがあります。",
-          "ZIP出力、Gitへのプッシュ、Netlify・Vercel・GitHub Pagesへの公開ができます。",
-          "開発は保守モードで、修正と依存関係の更新が中心です。",
-          "基盤のWebContainers APIを商用の本番環境で使うには別途ライセンスが必要です。"
+          "ZIP出力、Gitへのプッシュ、Netlify・Vercel・GitHub Pagesへの公開ができます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはbolt.diyを実機で試していません。本レビューはプロジェクトのリポジトリ、文書、Issueに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1572,12 +1868,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "標準ではOpenRouter、Anthropic、OpenAI、Googleが有効です。他の提供元は設定で有効にでき、「OpenAI Like」で互換サービスも使えます。Cole Medin氏が始めたプロジェクトで、現在はコミュニティが支えています。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "セットアップ手順",
+        "numberedItems": [
+          "デスクトップ版をインストールするか、リポジトリをクローンして `pnpm install` と `pnpm run dev` を実行し、http://localhost:5173 を開きます。",
+          "ローカルモデルを使う場合は、OllamaかLM Studioを起動してモデルを読み込みます。",
+          "Settings → Providersで提供元を有効にし、必要ならアドレスを設定します（Ollama：`http://127.0.0.1:11434`、LM Studio：`http://127.0.0.1:1234`）。",
+          "チャット欄で提供元とモデルを選びます。",
+          "小型モデルでは、Settings → Workspace → FeaturesでTiny Timを選びます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "items": [
+          "**デスクトップ版：** Windows x64、Appleシリコン搭載Mac、x86-64 Linux（AppImageまたは.deb）。",
+          "**ソースから：** Node.js 22.12以上とpnpm。",
+          "**Ollamaのメモリ：** 標準で65,536トークンのコンテキスト長を要求します。`DEFAULT_NUM_CTX` を小さくするとメモリ使用量を抑えられます。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "ローカルで動く範囲",
         "content": [
-          "**ローカルモデルが担うのはコード生成だけで、実行環境やいくつかの機能はオンラインのままです。**",
-          "ソースコード上のOllamaの標準コンテキスト長は65,536トークンで、必要なメモリが増えます。RAMやVRAMの目安は示されていません。"
+          "**ローカルモデルが担うのはコード生成だけで、実行環境やいくつかの機能はオンラインのままです。**"
         ],
         "columns": [
           "処理",
@@ -1610,18 +1925,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**一文から試作。** 依頼にフレームワーク名を入れると、対応するスターターが選ばれ、ライブプレビューが表示されます。",
+          "**コードを持ち出す。** ZIPで出力するか、Gitへプッシュします。",
+          "**試作版を公開。** Netlify、Vercel、GitHub Pagesにデプロイします。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**Docker内で127.0.0.1を指定する。** コンテナ自身を指します。プロジェクトのFAQは `http://host.docker.internal:11434` を案内しています。",
+          "**`.env.local` を変えて再起動しない。** 変数を変えたら開発サーバーを再起動します。",
+          "**キーの表示を過信する。** 値が保存されたことを示すだけで、提供元が受け付けるかは分かりません。",
+          "**出力前にブラウザデータを消す。** チャットとスナップショットはブラウザのプロファイル内にあります。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "ライセンス・プライバシー・制限",
         "content": [
-          "**商用利用の前に、実行環境のライセンスとAPIキーの扱いを確認してください。** PromptQuorumは通信内容を調査していません。"
+          "**商用利用の前に、実行環境のライセンスとAPIキーの扱いを確認してください。**"
         ],
         "items": [
           "コードはMITですが、READMEはWebContainersの商用条件を明記しており、webcontainers.ioによると営利の本番利用にはライセンスが必要です（試作は不要）。",
           "画面で入力したキーはブラウザのCookieに保存され、リクエストと一緒にアプリのサーバーへ送られます。",
           "ユーザーアカウントや同期はなく、ブラウザのデータを消すとチャットやプロジェクトが失われることがあります。",
           "クラウド提供元には、プロンプトと一緒に送られるプロジェクトの内容が渡ります。",
-          "保守担当者は2026年10月、新機能の予定はなく、方向性の多くは基盤側が決めると述べています。"
+          "保守担当者は2026年10月、新機能の予定はなく、方向性の多くは基盤側が決めると述べています。",
+          "未解決の[ユーザー報告](https://github.com/stackblitz-labs/bolt.diy/issues/2384)によると、Gitプロキシがアクセストークンを含む認証ヘッダーをサーバーのログに出力します。",
+          "別の未解決の[ユーザー報告](https://github.com/stackblitz-labs/bolt.diy/issues/2386)は、デスクトップ版のパス確認に不備があり、想定外のフォルダのファイルに到達できると指摘しています。"
         ]
       },
       "vsAlternatives": {
@@ -1664,6 +2000,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "よくある質問",
         "faqs": [
           {
+            "q": "bolt.diyは完全にオフラインで動きますか？",
+            "a": "ローカルモデルなら手元のマシンでコードを書けます。生成したプロジェクトの実行環境は標準でstackblitz.comから読み込まれるため、インターネット接続を想定してください。"
+          },
+          {
             "q": "bolt.diyはBolt.newと同じですか？",
             "a": "いいえ。Bolt.newはStackBlitzがサービスとして運営するアプリで、bolt.diyは自分の提供元を使って動かすオープンソースのリポジトリです。"
           },
@@ -1685,8 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "まとめ",
         "content": [
-          "bolt.diyは、ローカルを含めモデルを自由に選びながら、プロンプトでWebアプリを試作したい人に向いています。",
-          "注意点は、完全なオフラインツールではないこと、実行環境に独自の商用条件があること、新機能の予定がないこと、生成アプリの品質をPromptQuorumがどのモデルでも検証していないことです。"
+          "小型のローカルモデルを含めて自由にモデルを選び、プロンプトでWebアプリを作りたいなら試す価値があります。実行環境がオンラインであることを前提にし、商用利用の前にWebContainersのライセンス条件を確認してください。"
         ]
       },
       "sources": {
@@ -1699,7 +2038,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — 開発範囲に関する保守担当者の発言。",
           "[設計メモ](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — コードの実行場所とデータの保存先。",
           "[WebContainersの商用利用](https://webcontainers.io/enterprise) — ライセンスが必要な条件。",
-          "[WebContainer APIパッケージ](https://www.npmjs.com/package/@webcontainer/api) — stackblitz.comを使う標準設定。"
+          "[WebContainer APIパッケージ](https://www.npmjs.com/package/@webcontainer/api) — stackblitz.comを使う標準設定。",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -1712,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1720,11 +2062,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-zh.webp",
-    "title": "bolt.diy 评测：支持本地模型的 AI 网页应用生成工具",
-    "seoTitle": "bolt.diy 评测：支持本地模型的 AI 应用生成器",
+    "title": "bolt.diy 评测：内置小模型专用提示词的生成器",
+    "seoTitle": "bolt.diy 评测：内置小模型专用提示词的生成器",
     "intro": "bolt.diy 是一个开源工作区，能把聊天中的需求变成可以运行、编辑和部署的网页应用。模型提供商由你选择，云端或本地均可。本文介绍安装方式、哪些部分留在本机、许可条款以及替代工具。",
-    "metaDescription": "bolt.diy 是 MIT 许可的 AI 网页应用生成工具，可接云端模型、Ollama 或 LM Studio。本文介绍桌面安装包、数据流向、WebContainer 商业许可条件以及使用限制与替代工具。",
-    "twitterDescription": "bolt.diy 评测：开源 AI 应用生成器，支持云端或本地模型。仅核对公开资料，未实际测试。",
+    "metaDescription": "bolt.diy 是 MIT 许可的免费 AI 网页应用生成工具，支持 Ollama 与 LM Studio，并内置面向小模型的 Tiny Tim 提示词。本文介绍安装包、设置步骤、本地模型支持与注意事项。",
+    "twitterDescription": "bolt.diy 是 MIT 许可的免费 AI 网页应用生成工具，支持 Ollama 与 LM Studio，并内置面向小模型的 Tiny Tim 提示词。本文介绍安装包、设置步骤、本地模型支持与注意事项。",
     "audience": "想用自己选定的模型提供商、通过提示词生成网页应用的开发者和创作者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1739,15 +2081,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diy 根据提示词生成网页应用，每次提问都可以选择模型提供商。** 它属于混合型工具：可以连接 Ollama 或 LM Studio，但浏览器内的运行环境来自 StackBlitz。本文依据代码仓库和文档，未进行实际测试。",
+    "leadAnswerBlock": "**bolt.diy 内置名为 Tiny Tim 的系统提示词（项目称其针对小模型优化），并支持 Ollama 和 LM Studio。** 它是 MIT 许可的免费工具，可根据提示词生成网页应用，并提供 Windows、macOS 和 Linux 桌面安装包。",
     "quickAnswerTop": {
       "zh": {
-        "question": "bolt.diy 能完全离线运行吗？",
-        "answer": "PromptQuorum 无法确认。本地模型可以编写代码，但运行生成项目的环境默认从 stackblitz.com 加载。",
+        "question": "为什么用本地模型试试 bolt.diy？",
+        "answer": "它内置项目称为针对小模型优化的系统提示词 Tiny Tim，并可连接 Ollama 和 LM Studio。",
         "bullets": [
           "MIT 许可，免费下载；付费模型提供商直接向你收费。",
           "提供桌面安装包，不一定需要终端。",
-          "项目不再计划新功能。"
+          "运行生成项目的环境默认从 stackblitz.com 加载。"
         ],
         "updatedDate": "2026-12-21"
       }
@@ -1770,8 +2112,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "哪些在本地运行",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "许可、隐私与限制",
@@ -1814,11 +2172,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "内置系统提示词 Tiny Tim，项目称其针对小模型优化。",
           "支持二十多家模型提供商，包括托管服务和本地服务器。",
           "聊天窗口旁有编辑器、终端、差异视图和实时预览。",
-          "项目可导出为 ZIP、推送到 Git，或部署到 Netlify、Vercel、GitHub Pages。",
-          "开发已进入维护状态：以修复问题和更新依赖为主。",
-          "将底层 WebContainers API 用于商业生产环境需要另行取得许可。"
+          "项目可导出为 ZIP、推送到 Git，或部署到 Netlify、Vercel、GitHub Pages。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 bolt.diy 进行实测。本评测依据该项目的代码仓库、文档和问题追踪。"
+          }
         ]
       },
       "getIt": {
@@ -1861,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "macOS 版本未签名，首次启动可能被系统拦截。该版本没有提供 Intel Mac 安装包。bolt.diy 网址会跳转到 GitHub 仓库；PromptQuorum 未找到该项目单独的隐私政策。"
+        "note": "macOS 版本未签名，首次启动可能被系统拦截。该版本没有提供 Intel Mac 安装包。bolt.diy 网址会跳转到 GitHub 仓库。未找到该项目单独的隐私政策。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1913,12 +2276,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "默认启用 OpenRouter、Anthropic、OpenAI 和 Google，其他提供商可在设置中开启，“OpenAI Like” 选项可接入兼容服务。项目最初由 Cole Medin 发起，现由社区维护。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "设置步骤",
+        "numberedItems": [
+          "安装桌面版，或克隆仓库后运行 `pnpm install` 和 `pnpm run dev`，再打开 http://localhost:5173。",
+          "使用本地模型时，先启动 Ollama 或 LM Studio 并加载模型。",
+          "在 Settings → Providers 中启用提供商，必要时填写地址（Ollama：`http://127.0.0.1:11434`，LM Studio：`http://127.0.0.1:1234`）。",
+          "在聊天输入框中选择提供商和模型。",
+          "使用小模型时，在 Settings → Workspace → Features 中选择 Tiny Tim。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**桌面版：** Windows x64、Apple 芯片 Mac，或 x86-64 Linux（AppImage 或 .deb）。",
+          "**源码运行：** Node.js 22.12 或更高版本以及 pnpm。",
+          "**Ollama 内存：** bolt.diy 默认请求 65,536 token 的上下文长度；将 `DEFAULT_NUM_CTX` 设为更小的值可降低内存占用。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "哪些在本地运行",
         "content": [
-          "**本地模型只负责生成代码；运行环境和若干功能仍需联网。**",
-          "源代码中 Ollama 的默认上下文长度为 65,536 个 token，会增加内存需求。项目未给出内存或显存要求。"
+          "**本地模型只负责生成代码；运行环境和若干功能仍需联网。**"
         ],
         "columns": [
           "环节",
@@ -1951,18 +2333,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**一句话做原型。** 在需求中写明框架，bolt.diy 会选择匹配的起始模板并显示实时预览。",
+          "**带走代码。** 将项目导出为 ZIP 或推送到 Git。",
+          "**发布测试版。** 部署到 Netlify、Vercel 或 GitHub Pages。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**在 Docker 里使用 127.0.0.1。** 它指向容器本身；项目 FAQ 建议使用 `http://host.docker.internal:11434`。",
+          "**修改 `.env.local` 后不重启。** 改完变量需重启开发服务器。",
+          "**只看密钥指示灯。** 它只表示已保存了值，不代表提供商接受该密钥。",
+          "**导出前清除浏览器数据。** 聊天记录和快照保存在浏览器配置文件中。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "许可、隐私与限制",
         "content": [
-          "**商业使用前，请确认运行环境的许可以及 API 密钥的处理方式。** PromptQuorum 未检查网络流量。"
+          "**商业使用前，请确认运行环境的许可以及 API 密钥的处理方式。**"
         ],
         "items": [
           "代码采用 MIT 许可，但 README 指出 WebContainers 有商业条款；webcontainers.io 称营利性生产环境使用该 API 需要许可（原型除外）。",
           "在界面中输入的密钥保存在浏览器 Cookie 中，并随请求发送到应用服务器。",
           "没有用户账户和同步功能；清除浏览器数据可能删除聊天和项目。",
           "云端提供商会收到你的提示词以及随之发送的项目内容。",
-          "一位维护者在 2026 年 10 月表示不计划新功能，项目方向在很大程度上取决于底层平台。"
+          "一位维护者在 2026 年 10 月表示不计划新功能，项目方向在很大程度上取决于底层平台。",
+          "一条尚未关闭的[用户报告](https://github.com/stackblitz-labs/bolt.diy/issues/2384)称，Git 代理会把包含访问令牌的授权请求头写入服务器日志。",
+          "另一条未关闭的[用户报告](https://github.com/stackblitz-labs/bolt.diy/issues/2386)描述了桌面版的路径检查问题：请求可访问预期文件夹之外的文件。"
         ]
       },
       "vsAlternatives": {
@@ -2005,6 +2408,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "常见问题",
         "faqs": [
           {
+            "q": "bolt.diy 能完全离线运行吗？",
+            "a": "本地模型可以在你的电脑上编写代码。运行生成项目的环境默认从 stackblitz.com 加载，因此请按需要联网来规划。"
+          },
+          {
             "q": "bolt.diy 和 Bolt.new 是一回事吗？",
             "a": "不是。Bolt.new 是 StackBlitz 以服务形式运营的应用；bolt.diy 是你用自己的提供商运行的开源仓库。"
           },
@@ -2026,8 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "bolt.diy 适合想用提示词快速做网页应用原型、并自由选择模型（包括本地模型）的人。",
-          "需要注意：它不是封闭的离线工具，运行环境有独立的商业条款，项目不计划新功能，PromptQuorum 也没有用任何模型测试过生成应用的质量。"
+          "如果你想用提示词生成网页应用，并自由选择模型（包括小型本地模型），值得一试。请按在线运行环境来规划，商业使用前阅读 WebContainers 的许可条款。"
         ]
       },
       "sources": {
@@ -2040,7 +2446,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — 维护者关于项目范围的说明。",
           "[架构说明](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — 代码在哪里运行、数据存在哪里。",
           "[WebContainers 商业使用](https://webcontainers.io/enterprise) — 何时需要许可。",
-          "[WebContainer API 软件包](https://www.npmjs.com/package/@webcontainer/api) — 默认使用 stackblitz.com 的设置。"
+          "[WebContainer API 软件包](https://www.npmjs.com/package/@webcontainer/api) — 默认使用 stackblitz.com 的设置。",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -2053,7 +2462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2061,11 +2470,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-pt.webp",
-    "title": "bolt.diy: análise do criador de apps web com IA e modelos locais",
-    "seoTitle": "bolt.diy: criador de apps com IA e modelos locais",
+    "title": "bolt.diy Review: criador grátis para modelos pequenos",
+    "seoTitle": "bolt.diy Review: criador grátis para modelos pequenos",
     "intro": "bolt.diy é um ambiente de código aberto que transforma um pedido no chat em um aplicativo web que você pode executar, editar e publicar. Você escolhe o provedor do modelo, na nuvem ou local. Esta análise cobre instalação, o que fica no seu computador, licenças e alternativas.",
-    "metaDescription": "bolt.diy é um criador de apps web com IA (licença MIT) para modelos na nuvem, Ollama ou LM Studio. Instaladores, dados, WebContainer e limites.",
-    "twitterDescription": "bolt.diy: criador de apps web com IA de código aberto, com modelos na nuvem ou locais. Fontes conferidas, sem teste próprio.",
+    "metaDescription": "bolt.diy: criador de apps web com IA, grátis (MIT), com Ollama, LM Studio e o prompt Tiny Tim para modelos pequenos. Downloads e configuração.",
+    "twitterDescription": "bolt.diy: criador de apps web com IA, grátis (MIT), com Ollama, LM Studio e o prompt Tiny Tim para modelos pequenos. Downloads e configuração.",
     "audience": "Desenvolvedores e criadores que querem gerar apps web a partir de prompts com o provedor de modelos que preferirem.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2080,15 +2489,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O bolt.diy cria apps web a partir de prompts, com o provedor de modelo escolhido a cada mensagem.** É híbrido: pode usar Ollama ou LM Studio, mas o ambiente de execução no navegador vem da StackBlitz. A análise se baseia no repositório e na documentação, sem testes práticos.",
+    "leadAnswerBlock": "**O bolt.diy traz um prompt de sistema chamado Tiny Tim, que o projeto descreve como otimizado para modelos pequenos, e funciona com Ollama e LM Studio.** É um criador gratuito sob licença MIT que transforma prompts em apps web, com instaladores para Windows, macOS e Linux.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O bolt.diy funciona totalmente offline?",
-        "answer": "A PromptQuorum não pode confirmar isso. Um modelo local pode escrever o código, mas o ambiente que executa o projeto gerado é carregado por padrão de stackblitz.com.",
+        "question": "Por que experimentar o bolt.diy com um modelo local?",
+        "answer": "Ele inclui o Tiny Tim, um prompt de sistema que o projeto descreve como otimizado para modelos pequenos, e se conecta ao Ollama e ao LM Studio.",
         "bullets": [
           "Gratuito sob licença MIT; provedores pagos cobram você diretamente.",
           "Há instaladores para desktop, então o terminal não é obrigatório.",
-          "Não há novos recursos planejados."
+          "O ambiente que executa os projetos gerados é carregado por padrão de stackblitz.com."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -2111,8 +2520,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "Passos de configuração",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "O que roda localmente",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Licença, privacidade e limites",
@@ -2155,11 +2580,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Um prompt de sistema Tiny Tim integrado, otimizado para modelos pequenos segundo o projeto.",
           "Mais de 20 provedores de modelos, entre serviços hospedados e servidores locais.",
           "Ao lado do chat há editor, terminal, comparação de arquivos e prévia ao vivo.",
-          "Dá para exportar em ZIP, enviar ao Git ou publicar no Netlify, Vercel ou GitHub Pages.",
-          "O desenvolvimento está em manutenção: correções e atualização de dependências.",
-          "O uso comercial em produção da API WebContainers usada por baixo exige licença à parte."
+          "Dá para exportar em ZIP, enviar ao Git ou publicar no Netlify, Vercel ou GitHub Pages."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o bolt.diy na prática. Esta análise se baseia no repositório, na documentação e nas issues do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2202,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "A versão para macOS não é assinada, então o macOS pode bloqueá-la na primeira abertura. A versão não traz instalador para Mac com Intel. O endereço bolt.diy redireciona para o repositório no GitHub; a PromptQuorum não encontrou uma política de privacidade própria do projeto."
+        "note": "A versão para macOS não é assinada, então o macOS pode bloqueá-la na primeira abertura. A versão não traz instalador para Mac com Intel. O endereço bolt.diy redireciona para o repositório no GitHub. Não foi encontrada uma política de privacidade própria do projeto."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2254,12 +2684,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "OpenRouter, Anthropic, OpenAI e Google vêm ativados. Outros provedores são ativados nas configurações, e uma opção \"OpenAI Like\" aceita serviços compatíveis. O projeto foi iniciado por Cole Medin e hoje é mantido pela comunidade."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Passos de configuração",
+        "numberedItems": [
+          "Instale a versão de desktop, ou clone o repositório, rode `pnpm install` e `pnpm run dev` e abra http://localhost:5173.",
+          "Para um modelo local, inicie o Ollama ou o LM Studio e carregue um modelo.",
+          "Em Settings → Providers, ative o provedor e ajuste o endereço se preciso (Ollama: `http://127.0.0.1:11434`, LM Studio: `http://127.0.0.1:1234`).",
+          "Escolha provedor e modelo na caixa do chat.",
+          "Para um modelo pequeno, selecione Tiny Tim em Settings → Workspace → Features."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**App de desktop:** Windows x64, Mac com Apple Silicon ou Linux x86-64 (AppImage ou .deb).",
+          "**Pelo código-fonte:** Node.js 22.12 ou mais recente e pnpm.",
+          "**Memória com Ollama:** o bolt.diy pede por padrão uma janela de contexto de 65.536 tokens; um valor menor em `DEFAULT_NUM_CTX` reduz o uso de memória."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "O que roda localmente",
         "content": [
-          "**Um modelo local cobre só a geração de código; o ambiente de execução e vários recursos continuam online.**",
-          "Para o Ollama, a janela de contexto padrão no código-fonte é de 65.536 tokens, o que aumenta a memória necessária. O projeto não informa RAM nem VRAM."
+          "**Um modelo local cobre só a geração de código; o ambiente de execução e vários recursos continuam online.**"
         ],
         "columns": [
           "Parte",
@@ -2292,18 +2741,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Protótipo a partir de uma frase.** Cite um framework no pedido e o bolt.diy escolhe um modelo inicial e mostra a prévia.",
+          "**Leve o código.** Exporte o projeto em ZIP ou envie ao Git.",
+          "**Publique uma versão de teste.** Faça o deploy no Netlify, Vercel ou GitHub Pages."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Usar 127.0.0.1 dentro do Docker.** O endereço aponta para o contêiner; o FAQ do projeto sugere `http://host.docker.internal:11434`.",
+          "**Editar `.env.local` sem reiniciar.** Reinicie o servidor de desenvolvimento depois de mudar variáveis.",
+          "**Confiar no indicador da chave.** Ele mostra que há um valor salvo, não que o provedor o aceita.",
+          "**Limpar os dados do navegador antes de exportar.** Chats e snapshots ficam no perfil do navegador."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Licença, privacidade e limites",
         "content": [
-          "**Antes do uso comercial, verifique a licença do ambiente de execução e o tratamento das suas chaves de API.** A PromptQuorum não analisou o tráfego de rede."
+          "**Antes do uso comercial, verifique a licença do ambiente de execução e o tratamento das suas chaves de API.**"
         ],
         "items": [
           "O código é MIT, mas o README cita condições comerciais para o WebContainers, e o webcontainers.io informa que o uso com fins lucrativos em produção dessa API exige licença (protótipos não).",
           "As chaves digitadas na interface ficam em cookies do navegador e são enviadas ao servidor do aplicativo com as requisições.",
           "Não há contas nem sincronização; limpar os dados do navegador pode apagar conversas e projetos.",
           "Provedores na nuvem recebem seus prompts e o contexto do projeto enviado junto.",
-          "Um mantenedor escreveu em outubro de 2026 que não há novos recursos planejados e que a plataforma define boa parte do rumo."
+          "Um mantenedor escreveu em outubro de 2026 que não há novos recursos planejados e que a plataforma define boa parte do rumo.",
+          "Um [relato de usuário](https://github.com/stackblitz-labs/bolt.diy/issues/2384) ainda aberto diz que o proxy Git grava os cabeçalhos de autorização, inclusive tokens de acesso, no log do servidor.",
+          "Outro [relato aberto](https://github.com/stackblitz-labs/bolt.diy/issues/2386) descreve uma checagem de caminho no app de desktop que permite alcançar arquivos fora da pasta prevista."
         ]
       },
       "vsAlternatives": {
@@ -2346,6 +2816,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Perguntas frequentes",
         "faqs": [
           {
+            "q": "O bolt.diy funciona totalmente offline?",
+            "a": "Um modelo local pode escrever o código na sua máquina. O ambiente que executa o projeto gerado é carregado por padrão de stackblitz.com, então conte com uma conexão."
+          },
+          {
             "q": "O bolt.diy é o mesmo que o Bolt.new?",
             "a": "Não. O Bolt.new é o aplicativo que a StackBlitz opera como serviço; o bolt.diy é o repositório de código aberto que você roda com seus próprios provedores."
           },
@@ -2367,8 +2841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O bolt.diy serve a quem quer prototipar apps web por prompt com liberdade para escolher o modelo, inclusive local.",
-          "As ressalvas: não é uma ferramenta isolada offline, o ambiente de execução tem condições comerciais próprias, não há novos recursos planejados e a PromptQuorum não testou a qualidade dos apps gerados com nenhum modelo."
+          "Vale experimentar se você quer criar apps web por prompt escolhendo o modelo, inclusive um local pequeno. Conte com um ambiente de execução online e leia a licença do WebContainers antes do uso comercial."
         ]
       },
       "sources": {
@@ -2381,7 +2854,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Issue #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — declaração de um mantenedor sobre o escopo.",
           "[Notas de arquitetura](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — onde o código roda e os dados ficam.",
           "[Uso comercial do WebContainers](https://webcontainers.io/enterprise) — quando a licença é necessária.",
-          "[Pacote da API WebContainer](https://www.npmjs.com/package/@webcontainer/api) — endereço padrão em stackblitz.com."
+          "[Pacote da API WebContainer](https://www.npmjs.com/package/@webcontainer/api) — endereço padrão em stackblitz.com.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -2394,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2402,11 +2878,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-ar.webp",
-    "title": "مراجعة bolt.diy: أداة بناء تطبيقات ويب بالذكاء الاصطناعي تدعم النماذج المحلية",
-    "seoTitle": "مراجعة bolt.diy: بناء تطبيقات ويب بنماذج محلية",
+    "title": "مراجعة bolt.diy: بانٍ مجاني بموجّه للنماذج الصغيرة",
+    "seoTitle": "مراجعة bolt.diy: بانٍ مجاني بموجّه للنماذج الصغيرة",
     "intro": "bolt.diy بيئة عمل مفتوحة المصدر تحوّل طلبًا في المحادثة إلى تطبيق ويب يمكنك تشغيله وتعديله ونشره. أنت من يختار مزوّد النموذج، سحابيًا كان أو محليًا. تتناول هذه المراجعة التثبيت وما يبقى على جهازك والتراخيص والبدائل.",
-    "metaDescription": "bolt.diy أداة مفتوحة المصدر برخصة MIT لبناء تطبيقات الويب مع نماذج سحابية أو Ollama أو LM Studio. المثبّتات وتدفق البيانات وترخيص WebContainer والقيود.",
-    "twitterDescription": "مراجعة bolt.diy: أداة مفتوحة المصدر لبناء التطبيقات بنماذج سحابية أو محلية. راجعنا المصادر دون تجربة عملية.",
+    "metaDescription": "bolt.diy أداة مجانية برخصة MIT لبناء تطبيقات الويب، تدعم Ollama وLM Studio ومعها موجّه Tiny Tim للنماذج الصغيرة. المثبّتات وخطوات الإعداد.",
+    "twitterDescription": "bolt.diy أداة مجانية برخصة MIT لبناء تطبيقات الويب، تدعم Ollama وLM Studio ومعها موجّه Tiny Tim للنماذج الصغيرة. المثبّتات وخطوات الإعداد.",
     "audience": "المطورون وصنّاع المنتجات الراغبون في توليد تطبيقات ويب من الأوامر النصية مع مزوّد نماذج يختارونه.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2421,15 +2897,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**يبني bolt.diy تطبيقات ويب من الأوامر النصية، وتختار مزوّد النموذج مع كل طلب.** وهو أداة هجينة: يمكنه الاتصال بـ Ollama أو LM Studio، لكن بيئة التشغيل داخل المتصفح تأتي من StackBlitz. تستند المراجعة إلى المستودع والوثائق لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يتضمن bolt.diy موجّه نظام مدمجًا باسم Tiny Tim يصفه المشروع بأنه مهيأ للنماذج الصغيرة، ويدعم Ollama وLM Studio.** وهو أداة مجانية برخصة MIT تحوّل الأوامر النصية إلى تطبيقات ويب، ولها مثبّتات لأنظمة Windows وmacOS وLinux.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل bolt.diy دون اتصال تمامًا؟",
-        "answer": "لا تستطيع PromptQuorum تأكيد ذلك. يمكن لنموذج محلي كتابة الشيفرة، لكن البيئة التي تشغّل المشروع المولَّد تُحمَّل افتراضيًا من stackblitz.com.",
+        "question": "لماذا تجرّب bolt.diy مع نموذج محلي؟",
+        "answer": "يتضمن Tiny Tim، وهو موجّه نظام يصفه المشروع بأنه مهيأ للنماذج الصغيرة، ويتصل بـ Ollama وLM Studio.",
         "bullets": [
           "مجاني برخصة MIT، ومزوّدو النماذج المدفوعون يحاسبونك مباشرة.",
           "تتوفر مثبّتات لسطح المكتب، فالطرفية ليست ضرورية.",
-          "لا توجد ميزات جديدة مخططة."
+          "البيئة التي تشغّل المشاريع المولَّدة تُحمَّل افتراضيًا من stackblitz.com."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -2452,8 +2928,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "خطوات الإعداد",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ما يعمل محليًا",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الترخيص والخصوصية والقيود",
@@ -2496,11 +2988,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "موجّه نظام مدمج باسم Tiny Tim، يقول المشروع إنه مهيأ للنماذج الصغيرة.",
           "أكثر من 20 مزوّدًا للنماذج، من خدمات مستضافة وخوادم محلية.",
           "بجوار المحادثة محرر وطرفية وعرض للفروقات ومعاينة حية.",
-          "يمكن تصدير المشروع بصيغة ZIP أو دفعه إلى Git أو نشره على Netlify أو Vercel أو GitHub Pages.",
-          "التطوير في وضع الصيانة: إصلاحات وتحديث للاعتماديات.",
-          "الاستخدام التجاري في بيئة الإنتاج لواجهة WebContainers التي يقوم عليها يتطلب ترخيصًا منفصلًا."
+          "يمكن تصدير المشروع بصيغة ZIP أو دفعه إلى Git أو نشره على Netlify أو Vercel أو GitHub Pages."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum أداة bolt.diy عمليًا. تستند هذه المراجعة إلى مستودع المشروع ووثائقه ومتتبّع المشكلات."
+          }
         ]
       },
       "getIt": {
@@ -2543,7 +3040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "نسخة macOS غير موقّعة، لذا قد يمنع النظام تشغيلها أول مرة. ولا يتضمن الإصدار مثبّتًا لأجهزة Mac بمعالج Intel. يعيد العنوان bolt.diy التوجيه إلى مستودع GitHub، ولم تجد PromptQuorum سياسة خصوصية خاصة بالمشروع."
+        "note": "نسخة macOS غير موقّعة، لذا قد يمنع النظام تشغيلها أول مرة. ولا يتضمن الإصدار مثبّتًا لأجهزة Mac بمعالج Intel. يعيد العنوان bolt.diy التوجيه إلى مستودع GitHub. ولم يُعثر على سياسة خصوصية خاصة بالمشروع."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2595,12 +3092,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تكون OpenRouter وAnthropic وOpenAI وGoogle مفعّلة افتراضيًا، وتُفعَّل البقية من الإعدادات، ويقبل خيار «OpenAI Like» الخدمات المتوافقة. بدأ المشروعَ Cole Medin وصار اليوم جهدًا مجتمعيًا."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات الإعداد",
+        "numberedItems": [
+          "ثبّت نسخة سطح المكتب، أو انسخ المستودع ونفّذ `pnpm install` ثم `pnpm run dev` وافتح http://localhost:5173.",
+          "لاستخدام نموذج محلي، شغّل Ollama أو LM Studio وحمّل فيه نموذجًا.",
+          "من Settings → Providers فعّل المزوّد واضبط عنوانه عند الحاجة (Ollama: `http://127.0.0.1:11434`، وLM Studio: `http://127.0.0.1:1234`).",
+          "اختر المزوّد والنموذج من صندوق المحادثة.",
+          "مع نموذج صغير، اختر Tiny Tim من Settings → Workspace → Features."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**تطبيق سطح المكتب:** Windows x64 أو Mac بمعالج Apple أو Linux x86-64 (AppImage أو .deb).",
+          "**من الشيفرة المصدرية:** Node.js 22.12 أو أحدث مع pnpm.",
+          "**الذاكرة مع Ollama:** يطلب bolt.diy افتراضيًا نافذة سياق من 65,536 رمزًا؛ خفض قيمة `DEFAULT_NUM_CTX` يقلل استهلاك الذاكرة."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "ما يعمل محليًا",
         "content": [
-          "**النموذج المحلي يغطي توليد الشيفرة فقط، أما بيئة التشغيل وعدة ميزات فتبقى عبر الإنترنت.**",
-          "نافذة السياق الافتراضية لـ Ollama في الشيفرة المصدرية هي 65,536 رمزًا، ما يزيد الحاجة إلى الذاكرة. ولا يذكر المشروع متطلبات RAM أو VRAM."
+          "**النموذج المحلي يغطي توليد الشيفرة فقط، أما بيئة التشغيل وعدة ميزات فتبقى عبر الإنترنت.**"
         ],
         "columns": [
           "الجزء",
@@ -2633,18 +3149,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**نموذج أولي من جملة واحدة.** اذكر إطار العمل في طلبك فيختار bolt.diy قالب بداية مناسبًا ويعرض معاينة حية.",
+          "**خذ الشيفرة معك.** صدّر المشروع بصيغة ZIP أو ادفعه إلى Git.",
+          "**انشر نسخة تجريبية.** على Netlify أو Vercel أو GitHub Pages."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**استخدام 127.0.0.1 داخل Docker.** العنوان يشير إلى الحاوية نفسها؛ وتقترح الأسئلة الشائعة للمشروع `http://host.docker.internal:11434`.",
+          "**تعديل `.env.local` دون إعادة تشغيل.** أعد تشغيل خادم التطوير بعد تغيير المتغيرات.",
+          "**الاكتفاء بمؤشر المفتاح.** إنه يدل على حفظ قيمة، لا على قبول المزوّد لها.",
+          "**مسح بيانات المتصفح قبل التصدير.** المحادثات واللقطات محفوظة في ملف المتصفح."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الترخيص والخصوصية والقيود",
         "content": [
-          "**قبل الاستخدام التجاري تحقّق من ترخيص بيئة التشغيل ومن طريقة التعامل مع مفاتيح API.** لم تفحص PromptQuorum حركة الشبكة."
+          "**قبل الاستخدام التجاري تحقّق من ترخيص بيئة التشغيل ومن طريقة التعامل مع مفاتيح API.**"
         ],
         "items": [
           "الشيفرة برخصة MIT، لكن ملف README يشير إلى شروط تجارية لـ WebContainers، ويذكر webcontainers.io أن الاستخدام الربحي في الإنتاج يتطلب ترخيصًا (لا النماذج الأولية).",
           "تُحفظ المفاتيح المُدخلة في الواجهة في ملفات تعريف الارتباط وتُرسل مع الطلبات إلى خادم التطبيق.",
           "لا توجد حسابات أو مزامنة، وقد يؤدي مسح بيانات المتصفح إلى حذف المحادثات والمشاريع.",
           "يستلم المزوّدون السحابيون أوامرك وسياق المشروع المرسل معها.",
-          "كتب أحد القائمين على الصيانة في أكتوبر 2026 أنه لا ميزات جديدة مخططة وأن المنصة تحدد جزءًا كبيرًا من الاتجاه."
+          "كتب أحد القائمين على الصيانة في أكتوبر 2026 أنه لا ميزات جديدة مخططة وأن المنصة تحدد جزءًا كبيرًا من الاتجاه.",
+          "يفيد [بلاغ مستخدم](https://github.com/stackblitz-labs/bolt.diy/issues/2384) ما زال مفتوحًا بأن وكيل Git يكتب ترويسات التفويض، بما فيها رموز الوصول، في سجل الخادم.",
+          "ويصف [بلاغ مفتوح آخر](https://github.com/stackblitz-labs/bolt.diy/issues/2386) خللًا في فحص المسارات بتطبيق سطح المكتب يتيح الوصول إلى ملفات خارج المجلد المقصود."
         ]
       },
       "vsAlternatives": {
@@ -2687,6 +3224,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الأسئلة الشائعة",
         "faqs": [
           {
+            "q": "هل يعمل bolt.diy دون اتصال تمامًا؟",
+            "a": "يمكن لنموذج محلي كتابة الشيفرة على جهازك. أما بيئة تشغيل المشروع المولَّد فتُحمَّل افتراضيًا من stackblitz.com، فاحسب حساب الاتصال بالإنترنت."
+          },
+          {
             "q": "هل bolt.diy هو نفسه Bolt.new؟",
             "a": "لا. Bolt.new تطبيق تشغّله StackBlitz خدمةً، أما bolt.diy فمستودع مفتوح المصدر تشغّله بمزوّديك."
           },
@@ -2708,8 +3249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الحكم",
         "content": [
-          "يناسب bolt.diy من يريد بناء نماذج أولية لتطبيقات الويب بالأوامر النصية مع حرية اختيار النموذج، بما فيه المحلي.",
-          "التحفظات: ليس أداة معزولة دون اتصال، ولبيئة التشغيل شروط تجارية خاصة، ولا توجد ميزات جديدة مخططة، ولم تختبر PromptQuorum جودة التطبيقات المولَّدة بأي نموذج."
+          "تستحق التجربة إن أردت تطبيقات ويب من الأوامر النصية مع حرية اختيار النموذج، ومنه النماذج المحلية الصغيرة. ضع في الحسبان بيئة تشغيل عبر الإنترنت، واقرأ شروط ترخيص WebContainers قبل الاستخدام التجاري."
         ]
       },
       "sources": {
@@ -2722,7 +3262,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[المسألة #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — تصريح أحد القائمين على الصيانة عن نطاق المشروع.",
           "[ملاحظات البنية](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — أين تعمل الشيفرة وأين تُحفظ البيانات.",
           "[الاستخدام التجاري لـ WebContainers](https://webcontainers.io/enterprise) — متى يلزم الترخيص.",
-          "[حزمة WebContainer API](https://www.npmjs.com/package/@webcontainer/api) — العنوان الافتراضي على stackblitz.com."
+          "[حزمة WebContainer API](https://www.npmjs.com/package/@webcontainer/api) — العنوان الافتراضي على stackblitz.com.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -2735,7 +3278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2743,11 +3286,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Coding Assistants",
     "heroImage": "/images/bolt-diy-review-hero-ko.webp",
-    "title": "bolt.diy 리뷰: 로컬 모델을 지원하는 AI 웹 앱 빌더",
-    "seoTitle": "bolt.diy 리뷰: 로컬 모델 지원 AI 웹 앱 빌더",
+    "title": "bolt.diy 리뷰: 소형 모델용 프롬프트를 갖춘 무료 빌더",
+    "seoTitle": "bolt.diy 리뷰: 소형 모델용 프롬프트를 갖춘 무료 빌더",
     "intro": "bolt.diy는 채팅 요청을 실행·편집·배포할 수 있는 웹 애플리케이션으로 만들어 주는 오픈소스 작업 공간입니다. 모델 제공업체는 클라우드든 로컬이든 직접 고릅니다. 이 리뷰는 설치 방법, 내 컴퓨터에 남는 처리, 라이선스, 대안을 다룹니다.",
-    "metaDescription": "bolt.diy는 클라우드 모델, Ollama, LM Studio를 지원하는 MIT AI 웹 앱 빌더입니다. 설치 파일, 데이터 흐름, WebContainer 상용 라이선스와 한계를 정리했습니다.",
-    "twitterDescription": "bolt.diy 리뷰: 클라우드와 로컬 모델을 지원하는 오픈소스 AI 앱 빌더. 출처만 확인했으며 직접 테스트하지 않았습니다.",
+    "metaDescription": "bolt.diy는 무료 MIT AI 웹 앱 빌더입니다. Ollama·LM Studio를 지원하고 소형 모델용 Tiny Tim 프롬프트를 내장했습니다. 설치 파일과 설정 단계를 정리했습니다.",
+    "twitterDescription": "bolt.diy는 무료 MIT AI 웹 앱 빌더입니다. Ollama·LM Studio를 지원하고 소형 모델용 Tiny Tim 프롬프트를 내장했습니다. 설치 파일과 설정 단계를 정리했습니다.",
     "audience": "원하는 모델 제공업체로 프롬프트에서 웹 앱을 만들고 싶은 개발자와 제작자를 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2762,15 +3305,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**bolt.diy는 프롬프트로 웹 앱을 만들며, 요청마다 모델 제공업체를 고를 수 있습니다.** Ollama나 LM Studio에 연결할 수 있지만 브라우저 내 실행 환경은 StackBlitz에서 오는 하이브리드 도구입니다. 저장소와 문서를 근거로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**bolt.diy에는 프로젝트가 소형 모델에 최적화했다고 설명하는 내장 시스템 프롬프트 Tiny Tim이 있으며, Ollama와 LM Studio를 지원합니다.** 프롬프트를 웹 앱으로 만드는 MIT 라이선스 무료 빌더이며 Windows·macOS·Linux 설치 파일을 제공합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "bolt.diy는 완전히 오프라인으로 작동합니까?",
-        "answer": "PromptQuorum은 이를 확인할 수 없습니다. 로컬 모델로 코드를 작성할 수 있지만, 생성된 프로젝트를 실행하는 환경은 기본적으로 stackblitz.com에서 불러옵니다.",
+        "question": "로컬 모델로 bolt.diy를 써 볼 이유는?",
+        "answer": "프로젝트가 소형 모델에 최적화했다고 설명하는 시스템 프롬프트 Tiny Tim이 있고, Ollama와 LM Studio에 연결됩니다.",
         "bullets": [
           "MIT 라이선스로 무료이며, 유료 모델 제공업체는 사용자에게 직접 청구합니다.",
           "데스크톱 설치 파일이 있어 터미널이 필수는 아닙니다.",
-          "새 기능은 계획되어 있지 않습니다."
+          "생성된 프로젝트를 실행하는 환경은 기본적으로 stackblitz.com에서 불러옵니다."
         ],
         "updatedDate": "2026-12-21"
       }
@@ -2793,8 +3336,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-bolt-diy"
       },
       {
+        "label": "설정 단계",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "로컬에서 실행되는 부분",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "라이선스·개인정보·한계",
@@ -2837,11 +3396,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "프로젝트가 소형 모델에 최적화했다고 밝힌 시스템 프롬프트 Tiny Tim 내장.",
           "호스팅 서비스와 로컬 서버를 포함해 20곳이 넘는 모델 제공업체를 지원합니다.",
           "채팅 옆에 편집기, 터미널, 변경 비교, 실시간 미리보기가 있습니다.",
-          "ZIP 내보내기, Git 푸시, Netlify·Vercel·GitHub Pages 배포가 가능합니다.",
-          "개발은 유지보수 단계로, 오류 수정과 의존성 업데이트가 중심입니다.",
-          "기반인 WebContainers API를 상용 프로덕션에 사용하려면 별도 라이선스가 필요합니다."
+          "ZIP 내보내기, Git 푸시, Netlify·Vercel·GitHub Pages 배포가 가능합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 bolt.diy를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트의 저장소, 문서, 이슈 목록을 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2884,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[GitHub Releases](https://github.com/stackblitz-labs/bolt.diy/releases)"
           }
         ],
-        "note": "macOS 빌드는 서명되지 않아 첫 실행 때 macOS가 차단할 수 있습니다. 이 릴리스에는 Intel Mac용 설치 파일이 없습니다. bolt.diy 주소는 GitHub 저장소로 이동하며, PromptQuorum은 프로젝트 자체의 개인정보 처리방침을 찾지 못했습니다."
+        "note": "macOS 빌드는 서명되지 않아 첫 실행 때 macOS가 차단할 수 있습니다. 이 릴리스에는 Intel Mac용 설치 파일이 없습니다. bolt.diy 주소는 GitHub 저장소로 이동합니다. 프로젝트의 별도 개인정보 처리방침은 찾지 못했습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2936,12 +3500,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "OpenRouter, Anthropic, OpenAI, Google은 기본으로 켜져 있습니다. 다른 제공업체는 설정에서 켜고, \"OpenAI Like\" 항목으로 호환 서비스를 연결합니다. Cole Medin이 시작했고 현재는 커뮤니티가 함께합니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "설정 단계",
+        "numberedItems": [
+          "데스크톱 버전을 설치하거나 저장소를 클론해 `pnpm install`과 `pnpm run dev`를 실행한 뒤 http://localhost:5173 을 엽니다.",
+          "로컬 모델을 쓰려면 Ollama 또는 LM Studio를 실행하고 모델을 불러옵니다.",
+          "Settings → Providers에서 제공업체를 켜고 필요하면 주소를 지정합니다(Ollama: `http://127.0.0.1:11434`, LM Studio: `http://127.0.0.1:1234`).",
+          "채팅 입력창에서 제공업체와 모델을 고릅니다.",
+          "소형 모델이라면 Settings → Workspace → Features에서 Tiny Tim을 선택합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**데스크톱 앱:** Windows x64, Apple Silicon Mac 또는 x86-64 Linux(AppImage 또는 .deb).",
+          "**소스 실행:** Node.js 22.12 이상과 pnpm.",
+          "**Ollama 메모리:** bolt.diy는 기본적으로 65,536 토큰 컨텍스트를 요청합니다. `DEFAULT_NUM_CTX` 값을 낮추면 메모리 사용량이 줄어듭니다."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "로컬에서 실행되는 부분",
         "content": [
-          "**로컬 모델이 맡는 것은 코드 생성뿐이며, 실행 환경과 여러 기능은 온라인 상태입니다.**",
-          "소스 코드의 Ollama 기본 컨텍스트 길이는 65,536 토큰이어서 메모리 요구량이 늘어납니다. 프로젝트는 RAM이나 VRAM 수치를 밝히지 않습니다."
+          "**로컬 모델이 맡는 것은 코드 생성뿐이며, 실행 환경과 여러 기능은 온라인 상태입니다.**"
         ],
         "columns": [
           "구성",
@@ -2974,18 +3557,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**한 문장으로 시제품 만들기.** 요청에 프레임워크를 적으면 bolt.diy가 맞는 스타터를 고르고 실시간 미리보기를 보여 줍니다.",
+          "**코드 가져가기.** 프로젝트를 ZIP으로 내보내거나 Git에 푸시합니다.",
+          "**테스트 버전 공개.** Netlify, Vercel, GitHub Pages에 배포합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Docker 안에서 127.0.0.1 사용.** 컨테이너 자신을 가리킵니다. 프로젝트 FAQ는 `http://host.docker.internal:11434`를 안내합니다.",
+          "**`.env.local` 수정 후 재시작하지 않기.** 변수를 바꾸면 개발 서버를 다시 시작합니다.",
+          "**키 표시만 믿기.** 값이 저장됐다는 뜻일 뿐, 제공업체가 받아들인다는 뜻은 아닙니다.",
+          "**내보내기 전에 브라우저 데이터 삭제.** 채팅과 스냅샷은 브라우저 프로필에 있습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "라이선스·개인정보·한계",
         "content": [
-          "**상용으로 쓰기 전에 실행 환경의 라이선스와 API 키 처리 방식을 확인하십시오.** PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다."
+          "**상용으로 쓰기 전에 실행 환경의 라이선스와 API 키 처리 방식을 확인하십시오.**"
         ],
         "items": [
           "코드는 MIT이지만 README는 WebContainers의 상용 조건을 언급하며, webcontainers.io에 따르면 영리 목적의 프로덕션 사용에는 라이선스가 필요합니다(프로토타입 제외).",
           "화면에서 입력한 키는 브라우저 쿠키에 저장되고 요청과 함께 앱 서버로 전송됩니다.",
           "사용자 계정과 동기화가 없어 브라우저 데이터를 지우면 채팅과 프로젝트가 삭제될 수 있습니다.",
           "클라우드 제공업체는 프롬프트와 함께 전송되는 프로젝트 내용을 받습니다.",
-          "한 메인테이너는 2026년 10월에 새 기능 계획이 없으며 방향의 상당 부분을 기반 플랫폼이 정한다고 밝혔습니다."
+          "한 메인테이너는 2026년 10월에 새 기능 계획이 없으며 방향의 상당 부분을 기반 플랫폼이 정한다고 밝혔습니다.",
+          "아직 해결되지 않은 [사용자 보고](https://github.com/stackblitz-labs/bolt.diy/issues/2384)에 따르면 Git 프록시가 액세스 토큰이 포함된 인증 헤더를 서버 로그에 남깁니다.",
+          "또 다른 미해결 [사용자 보고](https://github.com/stackblitz-labs/bolt.diy/issues/2386)는 데스크톱 앱의 경로 검사 문제로 지정 폴더 밖의 파일에 접근할 수 있다고 설명합니다."
         ]
       },
       "vsAlternatives": {
@@ -3028,6 +3632,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "자주 묻는 질문",
         "faqs": [
           {
+            "q": "bolt.diy는 완전히 오프라인으로 작동합니까?",
+            "a": "로컬 모델로 내 컴퓨터에서 코드를 작성할 수 있습니다. 생성한 프로젝트를 실행하는 환경은 기본적으로 stackblitz.com에서 불러오므로 인터넷 연결이 필요하다고 보면 됩니다."
+          },
+          {
             "q": "bolt.diy와 Bolt.new는 같은 것입니까?",
             "a": "아닙니다. Bolt.new는 StackBlitz가 서비스로 운영하는 앱이고, bolt.diy는 직접 고른 제공업체로 실행하는 오픈소스 저장소입니다."
           },
@@ -3049,8 +3657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "bolt.diy는 로컬 모델을 포함해 모델을 자유롭게 고르면서 프롬프트로 웹 앱 시제품을 만들려는 분께 맞습니다.",
-          "유의할 점은 완전한 오프라인 도구가 아니라는 것, 실행 환경에 별도의 상용 조건이 있다는 것, 새 기능 계획이 없다는 것, PromptQuorum이 어떤 모델로도 생성 앱의 품질을 테스트하지 않았다는 것입니다."
+          "작은 로컬 모델을 포함해 모델을 자유롭게 고르며 프롬프트로 웹 앱을 만들고 싶다면 써 볼 만합니다. 실행 환경이 온라인이라는 점을 감안하고, 상용 사용 전에 WebContainers 라이선스 조건을 읽으십시오."
         ]
       },
       "sources": {
@@ -3063,7 +3670,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[이슈 #2097](https://github.com/stackblitz-labs/bolt.diy/issues/2097) — 프로젝트 범위에 관한 메인테이너의 설명.",
           "[아키텍처 노트](https://github.com/stackblitz-labs/bolt.diy/blob/main/PROJECT.md) — 코드 실행 위치와 데이터 저장 위치.",
           "[WebContainers 상용 이용](https://webcontainers.io/enterprise) — 라이선스가 필요한 경우.",
-          "[WebContainer API 패키지](https://www.npmjs.com/package/@webcontainer/api) — stackblitz.com 기본 설정."
+          "[WebContainer API 패키지](https://www.npmjs.com/package/@webcontainer/api) — stackblitz.com 기본 설정.",
+          "[prompt-library.ts](https://github.com/stackblitz-labs/bolt.diy/blob/main/app/lib/common/prompt-library.ts) — Tiny Tim.",
+          "[Issue #2384](https://github.com/stackblitz-labs/bolt.diy/issues/2384)",
+          "[Issue #2386](https://github.com/stackblitz-labs/bolt.diy/issues/2386)"
         ]
       },
       "relatedReading": {
@@ -3075,5 +3685,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

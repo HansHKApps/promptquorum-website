@@ -9,10 +9,10 @@
 //   The Windows app does three read-only online fetches (update check via GitHub API with a gh-proxy.com mirror, advertising text and pictures, interface hint text); the Android app checks GitHub for new versions. Label: local.
 // - Price/licence: free, GPL-3.0 (LICENSE file in both repos = GPL-3.0, COPYRIGHT.txt "Copyright (C) 2026 AlL.H", GitHub spdx GPL-3.0). The site says no membership, no in-app purchases, no paywalled features. A paid edition "ALH Pro Max" is listed as coming soon on Steam
 //   (store.steampowered.com/app/5654960); no price is stated and it is a separate product, not covered by this tile. The Windows app shows advertising cards (privacy page: can be hidden per card or per run, no permanent switch).
-// - Install: Windows installer ALHPro_v1.5.0_Setup.exe (1,933,330,907 bytes, GitHub release v1.5.0, 2026-12-24; earlier releases split a standard installer and a models zip). The maker says the installer carries no commercial code-signing certificate, so Windows may show "unknown publisher".
+// - Install (2026-12-24, since superseded by v1.5.3): Windows installer ALHPro_v1.5.0_Setup.exe (1,933,330,907 bytes, GitHub release v1.5.0, 2026-12-24; earlier releases split a standard installer and a models zip). The maker says the installer carries no commercial code-signing certificate, so Windows may show "unknown publisher".
 //   Android: ALH-Pro-Mobile.apk (GitHub release v1.1.1, 2026-12-24, 156,530,695 bytes). The maker's download page still listed v1.4.12 and v1.1.0 on 2026-12-24 while GitHub already had v1.5.0 and v1.1.1.
 // - HQ: neither the privacy page, the licences page, the FAQ, the download page nor the repos name a country, company, address or governing law (footer: "software copyright belongs to AlL.H", official QQ group). Unset on purpose, listed in the report.
-// Last upstream update: 2026-12-24 (GitHub releases v1.5.0 Windows 01:30 UTC and v1.1.1 Android 04:52 UTC; last push to both repos 2026-12-23/24) -> NOT stale.
+// Last upstream update (checked 2027-01-01): 2027-01-01 (GitHub release v1.2.5 Android 11:16 UTC; Windows v1.5.3 on 2026-12-30) -> NOT stale.
 // - No compare block: editing-upscaling has no comparison segment in compare-schema.ts. Platform roundups (step 4b): N/A, the Android part is a media tool, not an LLM chat app; category editing-upscaling is outside the roundup scope in validate-platform-roundups.mjs.
 
 import type { ToolRecord } from './types'
@@ -23,13 +23,13 @@ export const app: ToolRecord = {
   categories: ['editing-upscaling'],
   interfaces: ['desktop', 'mobile'],
   locality: 'local', // maker: processing stays on the device, files are not uploaded; Windows app fetches update info, ad assets and hint text online (privacy page)
-  platforms: ['win', 'android'], // site FAQ: Windows 10 (1809+) / 11 x64 and Android 7.0+; no iOS, macOS or Linux version
+  platforms: ['win', 'android'], // site FAQ and release notes: Windows 10 (2004+) / 11 x64 and Android 7.0+; no iOS, macOS or Linux version
   worksWith: ['Real-ESRGAN', 'Real-CUGAN', 'RIFE', 'waifu2x', 'BiRefNet', 'Demucs', 'FFmpeg'], // README and privacy page (Windows); Android README lists RIFE, ALH Frame and Real-ESRGAN
   engine: 'builtin', // all engines and models ship inside the installer / APK
   license: 'GPL-3.0', // LICENSE + COPYRIGHT.txt in the repo, GitHub spdx GPL-3.0, site licences page, 2026-12-24
   price: 'free', // maker: free and open source, no membership or in-app purchases; separate paid edition ALH Pro Max announced for Steam
   hardware: { ramGb: 8, vramGb: 6, cpuOnly: null }, // maker (home page, Windows): 8 GB RAM or more (16 GB for 4K or long video); dedicated NVIDIA/AMD GPU with 6 GB+ VRAM recommended, integrated or no GPU "also runs, slower"
-  stars: 422, // GitHub API ALH-Pro, 2026-12-24
+  stars: 599, // GitHub API ALH-Pro, 2027-01-01
   addedDate: '2026-12-24',
   status: 'listed',
   uses: ['image', 'audio', 'phone'],
@@ -40,10 +40,10 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['win', 'android'],
-  installEvidence: 'GitHub release v1.5.0 (2026-12-24) asset ALHPro_v1.5.0_Setup.exe (1.93 GB, full installer with all free engines and models); GitHub release v1.1.1 of AlLHHH/ALH-Pro-Mobile (2026-12-24) asset ALH-Pro-Mobile.apk (156.5 MB); alhpro.cn/download lists the same installers and a Baidu Netdisk mirror. Checked 2026-12-24.',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/AlLHHH/ALH-Pro/releases/tag/v1.5.0',
-  pqReview: { date: '2026-12-24', version: '1.5.0', versionSourceUrl: 'https://github.com/AlLHHH/ALH-Pro/releases/tag/v1.5.0' },
+  installEvidence: 'GitHub release v1.5.3 (2026-12-30) asset ALHPro_v1.5.3_Setup.exe (1.93 GB, full installer with all free engines and models); GitHub release v1.2.5 of AlLHHH/ALH-Pro-Mobile (2027-01-01) asset ALH-Pro-Mobile.apk (302.6 MB). Checked 2027-01-01.',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/AlLHHH/ALH-Pro-Mobile/releases/tag/v1.2.5',
+  pqReview: { date: '2027-01-01', version: '1.5.3', versionSourceUrl: 'https://github.com/AlLHHH/ALH-Pro/releases/tag/v1.5.3' },
   tagline: {
     en: 'Free GPL-3.0 video upscaler, frame interpolator and image upscaler for Windows and Android that, according to the maker, processes files on your own device and offline; Windows adds background removal and audio cleanup',
     de: 'Kostenloser GPL-3.0-Video-Upscaler, Zwischenbild-Generator und Bild-Upscaler für Windows und Android, der Dateien laut Hersteller auf dem eigenen Gerät und offline verarbeitet; unter Windows kommen Freistellen und Audio-Aufbereitung dazu',

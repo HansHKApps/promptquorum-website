@@ -3,7 +3,7 @@
 // Added 2026-12-25 at the operator's request. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against: omp.sh and omp.sh/docs (approvals, privacy, providers, install), README,
 // releases, repo homepage field (https://omp.sh), stencil.so/legal/terms and /legal/privacy. Not installed or tested.
-// Last upstream update: commit on main 2026-12-25; latest release v19.8.14 on 2026-12-24 (GitHub API) -> NOT stale.
+// Last upstream update: push 2027-01-01; latest release v19.9.1 on 2026-12-30 (GitHub API) -> NOT stale.
 // HQ: Stencil terms name Stencil Labs, Inc., a Delaware corporation, with Delaware governing law -> US.
 
 import type { ToolRecord } from './types'
@@ -29,10 +29,10 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['mac', 'linux', 'win'],
   installEvidence: 'omp.sh/docs/install, checked 2026-12-25: `curl -fsSL https://omp.sh/install | sh` (macOS/Linux), `irm https://omp.sh/install.ps1 | iex` (Windows); Homebrew, Bun, Nix, mise.',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/can1357/oh-my-pi/commits/main',
   mcpSupport: true, // README: reads project MCP server configuration; not tested
-  pqReview: { date: '2026-12-25', version: '19.8.14', versionSourceUrl: 'https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14' },
+  pqReview: { date: '2027-01-01', version: '19.9.1', versionSourceUrl: 'https://github.com/can1357/oh-my-pi/releases/tag/v19.9.1' },
   tagline: {
     en: 'Free, open-source (MIT) terminal coding agent, a fork of Pi, that can use local models; runs tools without asking by default',
     de: 'Kostenloser Open-Source-Coding-Agent (MIT) fürs Terminal, ein Fork von Pi mit lokalen Modellen; Werkzeuge laufen ohne Rückfrage',
@@ -49,5 +49,5 @@ export const app: ToolRecord = {
   verdict: 'Best for terminal users who want a feature-rich agent on local or cloud models; set an approval mode first, because the documented default runs tools without asking. PromptQuorum has not tested it.',
   hqCountry: 'US',
   hqCountrySource: 'https://stencil.so/legal/terms',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

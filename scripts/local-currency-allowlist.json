@@ -5,6 +5,10 @@
       "reason": "All dollar amounts are Atlarix plan and credit prices (Pro $20, credit from $10, former Pro $19), billed by Norah Labs in US dollars only",
       "date": "2027-01-01"
     },
+    "src/lib/power-local-llm/articles/appflowy-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices of AppFlowy's own cloud plans and add-ons from its pricing page; no hardware, shop or retail prices.",
+      "date": "2027-01-01"
+    },
     "src/lib/power-local-llm/articles/backyard-ai-review-local-roleplay-2026.ts": {
       "reason": "All dollar amounts are the former monthly subscription prices of the discontinued Backyard AI cloud service, billed by the vendor in US dollars; historical list, nothing on sale, no hardware or retail prices.",
       "date": "2026-12-26"

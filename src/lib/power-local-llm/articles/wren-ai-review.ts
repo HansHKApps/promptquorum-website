@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-en.webp",
-    "title": "Wren AI Review: Open-Source Semantic Layer for AI Agents",
-    "seoTitle": "Wren AI Review: Semantic Layer and MCP for AI Agents",
+    "title": "Wren AI Review: Data Definitions in Git for AI Agents",
+    "seoTitle": "Wren AI Review: Data Definitions in Git for AI Agents",
     "intro": "Wren AI is an open-source context layer for the AI agents you already run: it describes your data in a semantic model, runs SQL against more than 20 data sources and offers an MCP server, a command line and Python SDKs. It is no longer a chat app of its own. This review covers what the open-source part does, how to install it, where your data goes and what is commercial.",
-    "metaDescription": "Per its README, Wren AI is an Apache-2.0 semantic layer with a CLI and MCP server that lets your own AI agents query 20+ sources; the chat app is legacy.",
-    "twitterDescription": "Wren AI review: open-source semantic layer, CLI and MCP server for your own AI agents; the README describes an open-core split. Sources checked, not hands-on tested.",
+    "metaDescription": "Wren AI review: keep metric definitions as files in Git and let your own AI agents query 20+ data sources. Setup, common mistakes and alternatives.",
+    "twitterDescription": "Wren AI review: keep metric definitions as files in Git and let your own AI agents query 20+ data sources. Setup, common mistakes and alternatives.",
     "audience": "Data engineers, analysts and agent builders who want their AI agents to query company databases through shared metric definitions and who can use Python and the command line.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI is an open-source semantic layer and context layer for AI agents that query your databases; according to the README it is \"a layer, not another chat UI\".** The engine, CLI, MCP server and skills are Apache-2.0, and the language model is the one your own agent uses, so questions and results go wherever that agent sends them. The earlier Docker chat app is frozen on a legacy branch. This review is based on the README, PyPI and the company privacy policy, not on hands-on testing.",
+    "leadAnswerBlock": "**Wren keeps your metric definitions and approved joins as YAML and Markdown files you review in Git, and the AI agents you already use query your databases through them.** It is an open-source semantic layer with a CLI, an MCP server and Python SDKs, Apache-2.0 at the core according to the README. The language model is your agent’s own, so questions and results go wherever that agent sends them.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Wren AI run a local AI model?",
-        "answer": "The README describes Wren as a layer for agents you already run, such as Claude Code, Cursor or MCP clients, so the model is the one your agent uses; PromptQuorum found no built-in model in the README.",
+        "answer": "The README describes no built-in model: Wren is a layer for agents you already run, such as Claude Code, Cursor or MCP clients, so the model is the one your agent uses. What stays yours are the metric definitions and approved joins, kept as files you can review and version in Git.",
         "bullets": [
           "Engine, CLI, SDKs and skills are Apache-2.0 according to the README; Wren AI Cloud and Enterprise Plus are commercial.",
           "Install with `pip install wrenai`; PyPI lists Python 3.11.5 or newer and marks the package as Beta.",
@@ -61,12 +61,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "How to Set Up Wren AI",
+        "anchor": "setup"
+      },
+      {
         "label": "What It Does",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "Models, Data and Open Core",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,8 +124,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Version 0.19.0 was released on 18 December 2026 and is marked Beta on PyPI.",
           "The core is Apache-2.0; row-level security, the dashboard UI and enterprise features are commercial.",
           "Per the README, the open-source package ships no chat interface; you work through your own agent.",
-          "Wren Engine merged into this repository on 7 May 2026; the old Docker app is frozen.",
-          "PromptQuorum did not check whether the open-source CLI sends telemetry."
+          "Wren Engine merged into this repository on 7 May 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Wren AI and did not check whether the open-source CLI sends telemetry."
+          }
         ]
       },
       "getIt": {
@@ -144,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorum could not confirm which operating systems are supported; the package lists only Python 3 classifiers. PromptQuorum did not run the installation."
+        "note": "PromptQuorum could not confirm which operating systems are supported; the package lists only Python 3 classifiers."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -160,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Wren AI": "23 December 2026"
+            "Wren AI": "31 December 2026"
           },
           {
             "Attribute": "License",
@@ -192,12 +209,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Wren AI",
+        "content": [
+          "**These steps follow the project’s [installation guide](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) and [quickstart](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md).**"
+        ],
+        "numberedItems": [
+          "Use Python 3.11.5 or newer and create a virtual environment with `python3 -m venv ~/.venvs/wren`, then activate it.",
+          "Run `pip install \"wrenai[memory,main]\"` and add your database’s extra, such as `postgres`; DuckDB is included. `wren version` confirms the install.",
+          "Add the agent skill with `npx skills add Canner/WrenAI`; this needs Node.js.",
+          "Start a new agent session in your project folder and ask: “Use Wren to set up my Postgres database.”",
+          "No database at hand? Ask the agent to use Wren with the bundled `jaffle_shop` sample instead."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "What Wren AI Does",
         "content": [
           "**Wren AI turns your database schema and business definitions into a semantic model that AI agents query instead of guessing SQL.** The model is written in the Modeling Definition Language (MDL) and holds tables, relationships, metrics and context such as enums and approved joins as YAML and Markdown files that you can keep in Git.",
-          "According to the README, the engine is based on Apache DataFusion and connects to more than 20 sources, including BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks and DuckDB. It plans queries against the model, checks them with a dry plan, applies row limits and returns structured errors. The project calls this governed SQL; PromptQuorum did not test how well it works.",
+          "According to the README, the engine is based on Apache DataFusion and connects to more than 20 sources, including BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks and DuckDB. It plans queries against the model, checks them with a dry plan, applies row limits and returns structured errors. The project calls this governed SQL.",
           "Your agent talks to Wren through the `wren` command line, an MCP server, or the `wren-langchain` and `wren-pydantic` SDKs. A local LanceDB index keeps memory of context and past queries. For dashboards, the `genbi` skill has the agent build a browser-side app and deploy it to your own Vercel or Cloudflare Pages account.",
           "On 7 May 2026 Wren Engine merged into this repository, and the earlier chat-first BI app became Wren GenBI Classic on the `legacy/v1` branch, which according to the README gets no new features or security fixes. Teams can connect a project to Wren AI Cloud or a self-hosted Enterprise Plus installation with Git Sync."
         ]
@@ -236,16 +267,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Ask a business question:** “Who are our top 10 customers by sales this quarter?”",
+          "**Add business context:** “Enrich my Wren project with the business context in `raw/`.”",
+          "**Publish a dashboard:** “Turn that into a dashboard I can filter and share, deployed to Vercel.”",
+          "**Connect an MCP client:** run `wren serve mcp` in the project folder."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Staying in the old agent session.** Skills load at session start, so open a new one after installing.",
+          "**Forgetting the virtual environment.** Activate it again in every new terminal.",
+          "**Starting the MCP server too early.** It needs the `mcp` extra and a built `target/mdl.json` (`wren context build`).",
+          "**Connecting with a broad database account.** By default a query may name a table the model does not define; the MCP guide says to use a read account limited to what the agent should see, and offers `--strict`."
+        ],
+        "note": "Sources: [installation](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [quickstart](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) and [MCP guide](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The Wren AI Cloud privacy policy says it does not govern a self-hosted deployment, except for information sent to the company for licensing, telemetry, support, security or other services.** PromptQuorum did not check whether the open-source command line sends telemetry or usage data, did not inspect network traffic and did not run the software."
+          "**The Wren AI Cloud privacy policy says it does not govern a self-hosted deployment, except for information sent to the company for licensing, telemetry, support, security or other services.** PromptQuorum did not check whether the open-source command line sends telemetry or usage data."
         ],
         "items": [
           "The privacy policy (last modified 17 July 2026) names Canner, Inc., Lewes, Delaware, United States, as the company behind Wren AI Cloud.",
           "According to the README, the Git Sync key is stored in `~/.wren/cloud.yml` with file mode `0600`, and each push uses a token that expires after 600 seconds.",
-          "The README lists row limits, dry-plan validation and structured errors as guardrails for agent-written SQL; PromptQuorum did not test them.",
+          "The README lists row limits, dry-plan validation and structured errors as guardrails for agent-written SQL.",
           "The README mentions an `HF_ENDPOINT` setting for slow Hugging Face model downloads, so the command line can download models from Hugging Face.",
           "Dashboards built with the `genbi` skill are deployed to your own Vercel or Cloudflare Pages account, so published pages are hosted there."
         ]
@@ -295,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can Wren AI work with a local AI model?",
-            "a": "Wren itself describes no built-in model, because it is a layer for agents you already run. If your agent uses a local AI model, the questions stay with that model; PromptQuorum has not tested this combination."
+            "a": "Wren itself describes no built-in model, because it is a layer for agents you already run. If your agent uses a local AI model, the questions stay with that model."
           },
           {
             "q": "Is Wren AI still a chat app?",
@@ -312,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Wren AI suits data teams and agent builders who want their own AI agents to query company databases through shared, version-controlled metric definitions and who are comfortable with Python and the command line.",
-          "The reservations: the open-source package is Beta and, per the README, has no chat interface, the model and its data handling are those of your own agent, the commercial features sit behind Wren AI Cloud or Enterprise Plus, the older Docker app is frozen, telemetry of the open-source command line was not checked, and PromptQuorum did not run the software."
+          "The reservations: the open-source package is Beta and, per the README, has no chat interface, the model and its data handling are those of your own agent, the commercial features sit behind Wren AI Cloud or Enterprise Plus, the older Docker app is frozen, and telemetry of the open-source command line was not checked."
         ]
       },
       "sources": {
@@ -322,7 +374,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub README](https://github.com/Canner/WrenAI) — features, install steps, open-core split and the legacy app.",
           "[wrenai on PyPI](https://pypi.org/project/wrenai/) — version, licence, Python requirement and Beta classifier.",
           "[Release wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — version and release date.",
-          "[Wren AI privacy policy](https://www.getwren.ai/privacy-policy) — company name, address and self-hosted scope."
+          "[Wren AI privacy policy](https://www.getwren.ai/privacy-policy) — company name, address and self-hosted scope.",
+          "[Installation guide](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [quickstart](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) and [MCP guide](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — read 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -335,9 +388,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/Canner/WrenAI",
+    "nugget": {
+      "angle": "Data definitions as files in your Git repo",
+      "fact": "Metric definitions, enums, approved joins and examples are versioned YAML and Markdown files in your own repository, used by the AI agents you already run.",
+      "sourceUrl": "https://github.com/Canner/WrenAI#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -345,11 +405,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-de.webp",
-    "title": "Wren AI im Test: Open-Source-Semantikebene für KI-Agenten",
-    "seoTitle": "Wren AI Test: Semantikebene und MCP für KI-Agenten",
-    "intro": "Wren AI ist eine quelloffene Kontextebene für die KI-Agenten, die Sie bereits nutzen: Sie beschreibt Ihre Daten in einem semantischen Modell, führt SQL gegen mehr als 20 Datenquellen aus und bietet einen MCP-Server, eine Kommandozeile und Python-SDKs. Eine eigene Chat-App ist es nicht mehr. Der Test zeigt, was der quelloffene Teil leistet, wie Sie ihn installieren, wohin Ihre Daten gehen und was kostenpflichtig ist.",
-    "metaDescription": "Laut README ist Wren AI eine Apache-2.0-Semantikebene mit CLI und MCP-Server, über die Ihre KI-Agenten 20+ Datenquellen abfragen; die Chat-App ist veraltet.",
-    "twitterDescription": "Wren AI im Test: quelloffene Semantikebene, CLI und MCP-Server für Ihre eigenen KI-Agenten; laut README mit Open-Core-Aufteilung. Quellen geprüft, nicht selbst getestet.",
+    "title": "Wren AI Rezension: Kennzahlen in Git für KI-Agenten",
+    "seoTitle": "Wren AI Rezension: Kennzahlen in Git für KI-Agenten",
+    "intro": "Wren AI ist eine quelloffene Kontextebene für die KI-Agenten, die Sie bereits nutzen: Sie beschreibt Ihre Daten in einem semantischen Modell, führt SQL gegen mehr als 20 Datenquellen aus und bietet einen MCP-Server, eine Kommandozeile und Python-SDKs. Eine eigene Chat-App ist es nicht mehr. Diese Rezension zeigt, was der quelloffene Teil leistet, wie Sie ihn installieren, wohin Ihre Daten gehen und was kostenpflichtig ist.",
+    "metaDescription": "Wren AI Rezension: Kennzahlen als Dateien in Git pflegen und eigene KI-Agenten 20+ Datenquellen abfragen lassen. Einrichtung, Fehler und Alternativen.",
+    "twitterDescription": "Wren AI Rezension: Kennzahlen als Dateien in Git pflegen und eigene KI-Agenten 20+ Datenquellen abfragen lassen. Einrichtung, Fehler und Alternativen.",
     "audience": "Dateningenieure, Analysten und Agenten-Entwickler, die ihre KI-Agenten über gemeinsame Kennzahlendefinitionen auf Firmendatenbanken zugreifen lassen wollen und Python sowie die Kommandozeile beherrschen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -364,11 +424,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI ist eine quelloffene Semantik- und Kontextebene für KI-Agenten, die Ihre Datenbanken abfragen; laut README ist es „a layer, not another chat UI“.** Engine, CLI, MCP-Server und Skills stehen unter Apache-2.0, und das Sprachmodell ist das Ihres eigenen Agenten, sodass Fragen und Ergebnisse dorthin gehen, wohin dieser Agent sie sendet. Die frühere Docker-Chat-App ist auf einem Legacy-Branch eingefroren. Dieser Test stützt sich auf README, PyPI und die Datenschutzerklärung des Unternehmens, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Wren hält Ihre Kennzahlen-Definitionen und freigegebenen Joins als YAML- und Markdown-Dateien fest, die Sie in Git prüfen, und die KI-Agenten, die Sie schon nutzen, fragen Ihre Datenbanken darüber ab.** Es ist eine quelloffene Semantikebene mit CLI, MCP-Server und Python-SDKs, laut README im Kern unter Apache-2.0. Das Sprachmodell ist das Ihres Agenten, Fragen und Ergebnisse gehen also dorthin, wohin er sie sendet.",
     "quickAnswerTop": {
       "de": {
         "question": "Betreibt Wren AI ein lokales KI-Modell?",
-        "answer": "Das README beschreibt Wren als Ebene für Agenten, die Sie ohnehin nutzen, etwa Claude Code, Cursor oder MCP-Clients; das Modell ist also das Ihres Agenten. PromptQuorum fand im README kein eingebautes Modell.",
+        "answer": "Das README beschreibt kein eingebautes Modell: Wren ist eine Ebene für Agenten, die Sie ohnehin nutzen, etwa Claude Code, Cursor oder MCP-Clients; das Modell ist das Ihres Agenten. Bei Ihnen bleiben die Kennzahlen-Definitionen und freigegebenen Joins als Dateien, die Sie in Git prüfen und versionieren.",
         "bullets": [
           "Engine, CLI, SDKs und Skills stehen laut README unter Apache-2.0; Wren AI Cloud und Enterprise Plus sind kommerziell.",
           "Installation mit `pip install wrenai`; PyPI nennt Python 3.11.5 oder neuer und stuft das Paket als Beta ein.",
@@ -391,12 +451,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Wren AI einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Funktionen",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "Modelle, Daten und Open Core",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -442,8 +514,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Version 0.19.0 erschien am 18. Dezember 2026 und ist auf PyPI als Beta gekennzeichnet.",
           "Der Kern steht unter Apache-2.0; Zugriffsschutz auf Zeilenebene, Dashboard-Oberfläche und Enterprise-Funktionen sind kommerziell.",
           "Laut README liefert das quelloffene Paket keine Chat-Oberfläche; Sie arbeiten über Ihren eigenen Agenten.",
-          "Wren Engine ging am 7. Mai 2026 in dieses Repository über; die alte Docker-App ist eingefroren.",
-          "PromptQuorum hat nicht geprüft, ob die quelloffene CLI Telemetrie sendet."
+          "Wren Engine ging am 7. Mai 2026 in dieses Repository über."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Wren AI nicht selbst getestet und nicht geprüft, ob die quelloffene CLI Telemetrie sendet."
+          }
         ]
       },
       "getIt": {
@@ -474,7 +551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorum konnte nicht bestätigen, welche Betriebssysteme unterstützt werden; das Paket nennt nur Python-3-Klassifikatoren. PromptQuorum hat die Installation nicht ausgeführt."
+        "note": "PromptQuorum konnte nicht bestätigen, welche Betriebssysteme unterstützt werden; das Paket nennt nur Python-3-Klassifikatoren."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -490,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Wren AI": "23. Dezember 2026"
+            "Wren AI": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -522,12 +599,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Wren AI einrichten",
+        "content": [
+          "**Die Schritte folgen der [Installationsanleitung](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) und dem [Schnellstart](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) des Projekts.**"
+        ],
+        "numberedItems": [
+          "Python 3.11.5 oder neuer verwenden, mit `python3 -m venv ~/.venvs/wren` eine virtuelle Umgebung anlegen und aktivieren.",
+          "`pip install \"wrenai[memory,main]\"` ausführen und das Extra Ihrer Datenbank ergänzen, etwa `postgres`; DuckDB ist enthalten. `wren version` bestätigt die Installation.",
+          "Den Agenten-Skill mit `npx skills add Canner/WrenAI` hinzufügen; dafür braucht es Node.js.",
+          "Im Projektordner eine neue Agentensitzung starten und bitten: „Use Wren to set up my Postgres database.“",
+          "Keine Datenbank zur Hand? Den Agenten bitten, Wren mit dem mitgelieferten Beispiel `jaffle_shop` zu nutzen."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "Was Wren AI macht",
         "content": [
           "**Wren AI macht aus Ihrem Datenbankschema und Ihren Geschäftsdefinitionen ein semantisches Modell, das KI-Agenten abfragen, statt SQL zu raten.** Das Modell wird in der Modeling Definition Language (MDL) geschrieben und enthält Tabellen, Beziehungen, Kennzahlen und Kontext wie Aufzählungen und freigegebene Joins als YAML- und Markdown-Dateien, die Sie in Git halten können.",
-          "Laut README basiert die Engine auf Apache DataFusion und verbindet sich mit mehr als 20 Quellen, darunter BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks und DuckDB. Sie plant Abfragen gegen das Modell, prüft sie per Dry Plan, wendet Zeilenlimits an und liefert strukturierte Fehler. Das Projekt nennt das „governed SQL“; PromptQuorum hat nicht getestet, wie gut es funktioniert.",
+          "Laut README basiert die Engine auf Apache DataFusion und verbindet sich mit mehr als 20 Quellen, darunter BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks und DuckDB. Sie plant Abfragen gegen das Modell, prüft sie per Dry Plan, wendet Zeilenlimits an und liefert strukturierte Fehler. Das Projekt nennt das „governed SQL“.",
           "Ihr Agent spricht mit Wren über die Kommandozeile `wren`, einen MCP-Server oder die SDKs `wren-langchain` und `wren-pydantic`. Ein lokaler LanceDB-Index speichert Kontext und frühere Abfragen. Für Dashboards lässt der Skill `genbi` den Agenten eine Browser-App bauen und in Ihrem eigenen Vercel- oder Cloudflare-Pages-Konto bereitstellen.",
           "Am 7. Mai 2026 ging Wren Engine in dieses Repository über, und die frühere Chat-BI-App wurde zu Wren GenBI Classic im Branch `legacy/v1`, die laut README keine neuen Funktionen oder Sicherheitsupdates erhält. Teams können ein Projekt per Git Sync mit Wren AI Cloud oder einer selbst gehosteten Enterprise-Plus-Installation verbinden."
         ]
@@ -566,16 +657,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Geschäftsfrage stellen:** „Who are our top 10 customers by sales this quarter?“",
+          "**Fachwissen ergänzen:** „Enrich my Wren project with the business context in `raw/`.“",
+          "**Dashboard veröffentlichen:** „Turn that into a dashboard I can filter and share, deployed to Vercel.“",
+          "**MCP-Client anbinden:** im Projektordner `wren serve mcp` starten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**In der alten Agentensitzung bleiben.** Skills werden beim Sitzungsstart geladen; nach der Installation eine neue öffnen.",
+          "**Die virtuelle Umgebung vergessen.** In jedem neuen Terminal erneut aktivieren.",
+          "**Den MCP-Server zu früh starten.** Er braucht das Extra `mcp` und eine gebaute `target/mdl.json` (`wren context build`).",
+          "**Ein Datenbankkonto mit zu vielen Rechten verbinden.** Standardmäßig darf eine Abfrage auch Tabellen nennen, die das Modell nicht definiert; laut MCP-Anleitung ein Lesekonto verwenden, das nur sieht, was der Agent sehen soll. Zusätzlich gibt es `--strict`."
+        ],
+        "note": "Quellen: [Installation](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [Schnellstart](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) und [MCP-Anleitung](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Die Datenschutzerklärung von Wren AI Cloud sagt, dass sie eine selbst gehostete Installation nicht regelt, außer für Informationen, die für Lizenzierung, Telemetrie, Support, Sicherheit oder andere Dienste an das Unternehmen gesendet werden.** PromptQuorum hat nicht geprüft, ob die quelloffene Kommandozeile Telemetrie- oder Nutzungsdaten sendet, hat den Netzwerkverkehr nicht untersucht und die Software nicht ausgeführt."
+          "**Die Datenschutzerklärung von Wren AI Cloud sagt, dass sie eine selbst gehostete Installation nicht regelt, außer für Informationen, die für Lizenzierung, Telemetrie, Support, Sicherheit oder andere Dienste an das Unternehmen gesendet werden.** PromptQuorum hat nicht geprüft, ob die quelloffene Kommandozeile Telemetrie- oder Nutzungsdaten sendet."
         ],
         "items": [
           "Die Datenschutzerklärung (zuletzt geändert am 17. Juli 2026) nennt Canner, Inc., Lewes, Delaware, USA, als Unternehmen hinter Wren AI Cloud.",
           "Laut README liegt der Git-Sync-Schlüssel in `~/.wren/cloud.yml` mit den Dateirechten `0600`, und jeder Push nutzt ein Token, das nach 600 Sekunden abläuft.",
-          "Das README nennt Zeilenlimits, Dry-Plan-Prüfung und strukturierte Fehler als Leitplanken für von Agenten geschriebenes SQL; PromptQuorum hat sie nicht getestet.",
+          "Das README nennt Zeilenlimits, Dry-Plan-Prüfung und strukturierte Fehler als Leitplanken für von Agenten geschriebenes SQL.",
           "Das README erwähnt eine Einstellung `HF_ENDPOINT` für langsame Hugging-Face-Modelldownloads; die Kommandozeile kann also Modelle von Hugging Face laden.",
           "Mit dem Skill `genbi` gebaute Dashboards werden in Ihrem eigenen Vercel- oder Cloudflare-Pages-Konto bereitgestellt; veröffentlichte Seiten liegen also dort."
         ]
@@ -625,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann Wren AI mit einem lokalen KI-Modell arbeiten?",
-            "a": "Wren selbst beschreibt kein eingebautes Modell, weil es eine Ebene für Agenten ist, die Sie ohnehin nutzen. Verwendet Ihr Agent ein lokales KI-Modell, bleiben die Fragen bei diesem Modell; PromptQuorum hat diese Kombination nicht getestet."
+            "a": "Wren selbst beschreibt kein eingebautes Modell, weil es eine Ebene für Agenten ist, die Sie ohnehin nutzen. Verwendet Ihr Agent ein lokales KI-Modell, bleiben die Fragen bei diesem Modell."
           },
           {
             "q": "Ist Wren AI noch eine Chat-App?",
@@ -642,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Wren AI passt zu Datenteams und Agenten-Entwicklern, die ihre eigenen KI-Agenten über gemeinsame, versionierte Kennzahlendefinitionen auf Firmendatenbanken zugreifen lassen wollen und mit Python und der Kommandozeile zurechtkommen.",
-          "Die Vorbehalte: Das quelloffene Paket ist Beta und hat laut README keine Chat-Oberfläche, Modell und Datenverarbeitung sind die Ihres eigenen Agenten, die kommerziellen Funktionen stecken hinter Wren AI Cloud oder Enterprise Plus, die ältere Docker-App ist eingefroren, die Telemetrie der quelloffenen Kommandozeile wurde nicht geprüft, und PromptQuorum hat die Software nicht ausgeführt."
+          "Die Vorbehalte: Das quelloffene Paket ist Beta und hat laut README keine Chat-Oberfläche, Modell und Datenverarbeitung sind die Ihres eigenen Agenten, die kommerziellen Funktionen stecken hinter Wren AI Cloud oder Enterprise Plus, die ältere Docker-App ist eingefroren, und die Telemetrie der quelloffenen Kommandozeile wurde nicht geprüft."
         ]
       },
       "sources": {
@@ -652,22 +764,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub-README](https://github.com/Canner/WrenAI) — Funktionen, Installation, Open-Core-Aufteilung und die Legacy-App.",
           "[wrenai auf PyPI](https://pypi.org/project/wrenai/) — Version, Lizenz, Python-Anforderung und Beta-Einstufung.",
           "[Release wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — Version und Veröffentlichungsdatum.",
-          "[Datenschutzerklärung von Wren AI](https://www.getwren.ai/privacy-policy) — Firmenname, Adresse und Geltungsbereich bei Selbsthosting."
+          "[Datenschutzerklärung von Wren AI](https://www.getwren.ai/privacy-policy) — Firmenname, Adresse und Geltungsbereich bei Selbsthosting.",
+          "[Installation](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [Schnellstart](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md), [MCP-Anleitung](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — gelesen am 2027-01-01."
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Test: Chat2DB](/de/power-local-llm/chat2db-review) — ein SQL-Client mit KI-Assistent.",
-          "[Test: dux](/de/power-local-llm/dux-review) — eine DuckDB-Desktop-App mit lokalem Modell.",
-          "[Test: BambooAI](/de/power-local-llm/bambooai-review) — eine Umgebung für KI-Datenanalyse.",
+          "[Chat2DB Review](/de/power-local-llm/chat2db-review) — ein SQL-Client mit KI-Assistent.",
+          "[dux Review](/de/power-local-llm/dux-review) — eine DuckDB-Desktop-App mit lokalem Modell.",
+          "[BambooAI Review](/de/power-local-llm/bambooai-review) — eine Umgebung für KI-Datenanalyse.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -675,11 +788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-es.webp",
-    "title": "Wren AI: capa semántica de código abierto para agentes de IA",
-    "seoTitle": "Wren AI: capa semántica y MCP para agentes de IA",
+    "title": "Wren AI reseña: definiciones de datos en Git para agentes",
+    "seoTitle": "Wren AI reseña: definiciones de datos en Git para agentes",
     "intro": "Wren AI es una capa de contexto de código abierto para los agentes de IA que ya usas: describe tus datos en un modelo semántico, ejecuta SQL contra más de 20 fuentes de datos y ofrece un servidor MCP, una línea de comandos y SDK de Python. Ya no es una app de chat propia. Este análisis cubre qué hace la parte abierta, cómo instalarla, adónde van tus datos y qué es de pago.",
-    "metaDescription": "Según su README, Wren AI es una capa semántica Apache-2.0 con CLI y servidor MCP para que tus agentes de IA consulten 20+ fuentes; la app de chat es heredada.",
-    "twitterDescription": "Análisis de Wren AI: capa semántica de código abierto, CLI y servidor MCP para tus propios agentes de IA; el README describe un reparto open core. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Wren AI, reseña: tus métricas como archivos en Git y consultas de tus agentes de IA a más de 20 fuentes. Instalación, errores comunes y alternativas.",
+    "twitterDescription": "Wren AI, reseña: tus métricas como archivos en Git y consultas de tus agentes de IA a más de 20 fuentes. Instalación, errores comunes y alternativas.",
     "audience": "Ingenieros de datos, analistas y desarrolladores de agentes que quieren que sus agentes de IA consulten bases de datos de la empresa con definiciones de métricas compartidas y que dominan Python y la línea de comandos.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -694,11 +807,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI es una capa semántica y de contexto de código abierto para agentes de IA que consultan tus bases de datos; según el README es «a layer, not another chat UI».** El motor, la CLI, el servidor MCP y las skills tienen licencia Apache-2.0, y el modelo de lenguaje es el de tu propio agente, de modo que las preguntas y los resultados van adonde ese agente los envíe. La antigua app de chat en Docker está congelada en una rama heredada. Este análisis se basa en el README, PyPI y la política de privacidad de la empresa, no en pruebas propias.",
+    "leadAnswerBlock": "**Wren guarda tus definiciones de métricas y uniones aprobadas en archivos YAML y Markdown que revisas en Git, y los agentes de IA que ya usas consultan tus bases de datos a través de ellos.** Es una capa semántica de código abierto con CLI, servidor MCP y SDK de Python, con el núcleo bajo Apache-2.0 según el README. El modelo de lenguaje es el de tu agente, así que preguntas y resultados van adonde él los envíe.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Wren AI ejecuta un modelo de IA local?",
-        "answer": "El README describe Wren como una capa para agentes que ya usas, como Claude Code, Cursor o clientes MCP, así que el modelo es el de tu agente; PromptQuorum no encontró ningún modelo integrado en el README.",
+        "answer": "El README no describe ningún modelo integrado: Wren es una capa para agentes que ya usas, como Claude Code, Cursor o clientes MCP, así que el modelo es el de tu agente. Lo que se queda contigo son las definiciones de métricas y las uniones aprobadas, en archivos que revisas y versionas en Git.",
         "bullets": [
           "Motor, CLI, SDK y skills tienen licencia Apache-2.0 según el README; Wren AI Cloud y Enterprise Plus son comerciales.",
           "Se instala con `pip install wrenai`; PyPI indica Python 3.11.5 o superior y marca el paquete como Beta.",
@@ -721,12 +834,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Cómo configurar Wren AI",
+        "anchor": "setup"
+      },
+      {
         "label": "Qué hace",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "Modelos, datos y open core",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -772,8 +897,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La versión 0.19.0 se publicó el 18 de diciembre de 2026 y figura como Beta en PyPI.",
           "El núcleo tiene licencia Apache-2.0; la seguridad por filas, la interfaz de paneles y las funciones empresariales son comerciales.",
           "Según el README, el paquete de código abierto no incluye interfaz de chat; trabajas a través de tu propio agente.",
-          "Wren Engine se fusionó con este repositorio el 7 de mayo de 2026; la antigua app de Docker está congelada.",
-          "PromptQuorum no comprobó si la CLI de código abierto envía telemetría."
+          "Wren Engine se fusionó con este repositorio el 7 de mayo de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Wren AI de forma práctica ni ha comprobado si la CLI de código abierto envía telemetría."
+          }
         ]
       },
       "getIt": {
@@ -804,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorum no pudo confirmar qué sistemas operativos se admiten; el paquete solo indica clasificadores de Python 3. PromptQuorum no ejecutó la instalación."
+        "note": "PromptQuorum no pudo confirmar qué sistemas operativos se admiten; el paquete solo indica clasificadores de Python 3."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -820,7 +950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Wren AI": "23 de diciembre de 2026"
+            "Wren AI": "31 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -852,12 +982,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Wren AI",
+        "content": [
+          "**Estos pasos siguen la [guía de instalación](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) y el [inicio rápido](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) del proyecto.**"
+        ],
+        "numberedItems": [
+          "Usa Python 3.11.5 o posterior, crea un entorno virtual con `python3 -m venv ~/.venvs/wren` y actívalo.",
+          "Ejecuta `pip install \"wrenai[memory,main]\"` y añade el extra de tu base de datos, como `postgres`; DuckDB viene incluido. `wren version` confirma la instalación.",
+          "Añade la skill del agente con `npx skills add Canner/WrenAI`; requiere Node.js.",
+          "Abre una sesión nueva del agente en la carpeta del proyecto y pide: «Use Wren to set up my Postgres database.»",
+          "¿Sin base de datos a mano? Pide al agente que use Wren con el ejemplo incluido `jaffle_shop`."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "Qué hace Wren AI",
         "content": [
           "**Wren AI convierte el esquema de tu base de datos y tus definiciones de negocio en un modelo semántico que los agentes de IA consultan en lugar de adivinar el SQL.** El modelo se escribe en Modeling Definition Language (MDL) y reúne tablas, relaciones, métricas y contexto, como enumeraciones y joins aprobados, en archivos YAML y Markdown que puedes guardar en Git.",
-          "Según el README, el motor se basa en Apache DataFusion y se conecta a más de 20 fuentes, entre ellas BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks y DuckDB. Planifica las consultas contra el modelo, las valida con un plan de prueba, aplica límites de filas y devuelve errores estructurados. El proyecto lo llama SQL gobernado; PromptQuorum no probó su eficacia.",
+          "Según el README, el motor se basa en Apache DataFusion y se conecta a más de 20 fuentes, entre ellas BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks y DuckDB. Planifica las consultas contra el modelo, las valida con un plan de prueba, aplica límites de filas y devuelve errores estructurados. El proyecto lo llama SQL gobernado.",
           "Tu agente habla con Wren mediante la línea de comandos `wren`, un servidor MCP o los SDK `wren-langchain` y `wren-pydantic`. Un índice local de LanceDB guarda memoria del contexto y de consultas anteriores. Para paneles, la skill `genbi` hace que el agente cree una app en el navegador y la despliegue en tu propia cuenta de Vercel o Cloudflare Pages.",
           "El 7 de mayo de 2026 Wren Engine se fusionó con este repositorio y la antigua app de BI con chat pasó a ser Wren GenBI Classic en la rama `legacy/v1`, que según el README no recibe nuevas funciones ni correcciones de seguridad. Los equipos pueden conectar un proyecto a Wren AI Cloud o a una instalación autoalojada de Enterprise Plus con Git Sync."
         ]
@@ -896,16 +1040,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Hacer una pregunta de negocio:** «Who are our top 10 customers by sales this quarter?»",
+          "**Añadir contexto de negocio:** «Enrich my Wren project with the business context in `raw/`.»",
+          "**Publicar un panel:** «Turn that into a dashboard I can filter and share, deployed to Vercel.»",
+          "**Conectar un cliente MCP:** ejecuta `wren serve mcp` en la carpeta del proyecto."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Seguir en la sesión antigua del agente.** Las skills se cargan al iniciar la sesión; abre una nueva tras instalar.",
+          "**Olvidar el entorno virtual.** Actívalo de nuevo en cada terminal nueva.",
+          "**Arrancar el servidor MCP demasiado pronto.** Necesita el extra `mcp` y un `target/mdl.json` generado (`wren context build`).",
+          "**Conectar una cuenta de base de datos demasiado amplia.** Por defecto, una consulta puede nombrar una tabla que el modelo no define; la guía MCP pide una cuenta de lectura limitada a lo que el agente deba ver y ofrece `--strict`."
+        ],
+        "note": "Fuentes: [instalación](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [inicio rápido](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) y [guía MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**La política de privacidad de Wren AI Cloud dice que no rige una instalación autoalojada, salvo la información enviada a la empresa para licencias, telemetría, soporte, seguridad u otros servicios.** PromptQuorum no comprobó si la línea de comandos de código abierto envía telemetría o datos de uso, no inspeccionó el tráfico de red y no ejecutó el software."
+          "**La política de privacidad de Wren AI Cloud dice que no rige una instalación autoalojada, salvo la información enviada a la empresa para licencias, telemetría, soporte, seguridad u otros servicios.** PromptQuorum no comprobó si la línea de comandos de código abierto envía telemetría o datos de uso."
         ],
         "items": [
           "La política de privacidad (última modificación el 17 de julio de 2026) nombra a Canner, Inc., Lewes, Delaware, Estados Unidos, como la empresa detrás de Wren AI Cloud.",
           "Según el README, la clave de Git Sync se guarda en `~/.wren/cloud.yml` con permisos `0600`, y cada push usa un token que caduca a los 600 segundos.",
-          "El README enumera límites de filas, validación con plan de prueba y errores estructurados como salvaguardas para el SQL escrito por agentes; PromptQuorum no los probó.",
+          "El README enumera límites de filas, validación con plan de prueba y errores estructurados como salvaguardas para el SQL escrito por agentes.",
           "El README menciona un ajuste `HF_ENDPOINT` para descargas lentas de modelos de Hugging Face, por lo que la línea de comandos puede descargar modelos de Hugging Face.",
           "Los paneles creados con la skill `genbi` se despliegan en tu propia cuenta de Vercel o Cloudflare Pages, así que las páginas publicadas se alojan allí."
         ]
@@ -955,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puede Wren AI funcionar con un modelo de IA local?",
-            "a": "Wren no describe ningún modelo integrado, porque es una capa para agentes que ya usas. Si tu agente usa un modelo de IA local, las preguntas se quedan con ese modelo; PromptQuorum no probó esta combinación."
+            "a": "Wren no describe ningún modelo integrado, porque es una capa para agentes que ya usas. Si tu agente usa un modelo de IA local, las preguntas se quedan con ese modelo."
           },
           {
             "q": "¿Sigue siendo Wren AI una app de chat?",
@@ -972,7 +1137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Wren AI encaja con equipos de datos y desarrolladores de agentes que quieren que sus propios agentes de IA consulten bases de datos de la empresa con definiciones de métricas compartidas y versionadas, y que se manejan con Python y la línea de comandos.",
-          "Las reservas: el paquete de código abierto es Beta y, según el README, no tiene interfaz de chat, el modelo y su tratamiento de datos son los de tu propio agente, las funciones comerciales están tras Wren AI Cloud o Enterprise Plus, la antigua app de Docker está congelada, no se comprobó la telemetría de la línea de comandos de código abierto y PromptQuorum no ejecutó el software."
+          "Las reservas: el paquete de código abierto es Beta y, según el README, no tiene interfaz de chat, el modelo y su tratamiento de datos son los de tu propio agente, las funciones comerciales están tras Wren AI Cloud o Enterprise Plus, la antigua app de Docker está congelada y no se comprobó la telemetría de la línea de comandos de código abierto."
         ]
       },
       "sources": {
@@ -982,7 +1147,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README de GitHub](https://github.com/Canner/WrenAI) — funciones, instalación, reparto open core y la app heredada.",
           "[wrenai en PyPI](https://pypi.org/project/wrenai/) — versión, licencia, requisito de Python y clasificador Beta.",
           "[Release wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — versión y fecha de publicación.",
-          "[Política de privacidad de Wren AI](https://www.getwren.ai/privacy-policy) — nombre de la empresa, dirección y alcance en autoalojamiento."
+          "[Política de privacidad de Wren AI](https://www.getwren.ai/privacy-policy) — nombre de la empresa, dirección y alcance en autoalojamiento.",
+          "[Instalación](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [inicio rápido](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md), [guía MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — leídos el 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -997,7 +1163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1005,11 +1171,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-fr.webp",
-    "title": "Wren AI : couche sémantique open source pour agents IA",
-    "seoTitle": "Wren AI : couche sémantique et MCP pour agents IA",
-    "intro": "Wren AI est une couche de contexte open source pour les agents IA que vous utilisez déjà : elle décrit vos données dans un modèle sémantique, exécute du SQL sur plus de 20 sources de données et propose un serveur MCP, une ligne de commande et des SDK Python. Ce n’est plus une application de chat à part entière. Ce test couvre ce que fait la partie open source, son installation, la destination de vos données et ce qui est payant.",
-    "metaDescription": "D’après son README, Wren AI est une couche sémantique Apache-2.0 avec CLI et serveur MCP pour que vos agents interrogent 20+ sources ; l’appli chat est ancienne.",
-    "twitterDescription": "Test de Wren AI : couche sémantique open source, CLI et serveur MCP pour vos propres agents IA ; le README décrit un partage open core. Sources vérifiées, non testé en conditions réelles.",
+    "title": "Wren AI : avis sur les définitions de données dans Git",
+    "seoTitle": "Wren AI : avis sur les définitions de données dans Git",
+    "intro": "Wren AI est une couche de contexte open source pour les agents IA que vous utilisez déjà : elle décrit vos données dans un modèle sémantique, exécute du SQL sur plus de 20 sources de données et propose un serveur MCP, une ligne de commande et des SDK Python. Ce n’est plus une application de chat à part entière. Cette review couvre ce que fait la partie open source, son installation, la destination de vos données et ce qui est payant.",
+    "metaDescription": "Wren AI, avis : vos indicateurs en fichiers dans Git, interrogés par vos agents IA sur 20+ sources. Installation, erreurs fréquentes et alternatives.",
+    "twitterDescription": "Wren AI, avis : vos indicateurs en fichiers dans Git, interrogés par vos agents IA sur 20+ sources. Installation, erreurs fréquentes et alternatives.",
     "audience": "Ingénieurs données, analystes et développeurs d’agents qui veulent que leurs agents IA interrogent les bases de l’entreprise via des définitions de métriques partagées et qui maîtrisent Python et la ligne de commande.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1024,11 +1190,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI est une couche sémantique et de contexte open source pour des agents IA qui interrogent vos bases de données ; selon le README, c’est « a layer, not another chat UI ».** Le moteur, la CLI, le serveur MCP et les skills sont sous licence Apache-2.0, et le modèle de langage est celui de votre propre agent : questions et résultats vont là où cet agent les envoie. L’ancienne appli de chat sous Docker est figée sur une branche héritée. Ce test repose sur le README, PyPI et la politique de confidentialité de l’entreprise, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Wren conserve vos définitions d’indicateurs et vos jointures validées dans des fichiers YAML et Markdown relus dans Git, et les agents IA que vous utilisez déjà interrogent vos bases à travers eux.** C’est une couche sémantique open source avec CLI, serveur MCP et SDK Python, dont le cœur est sous Apache-2.0 selon le README. Le modèle de langage est celui de votre agent : questions et résultats vont là où il les envoie.",
     "quickAnswerTop": {
       "fr": {
         "question": "Wren AI exécute-t-il un modèle d’IA local ?",
-        "answer": "Le README décrit Wren comme une couche pour des agents que vous utilisez déjà, comme Claude Code, Cursor ou des clients MCP ; le modèle est donc celui de votre agent. PromptQuorum n’a trouvé aucun modèle intégré dans le README.",
+        "answer": "Le README ne décrit aucun modèle intégré : Wren est une couche pour des agents que vous utilisez déjà, comme Claude Code, Cursor ou des clients MCP, et le modèle est celui de votre agent. Ce qui reste chez vous, ce sont les définitions d’indicateurs et les jointures validées, en fichiers versionnés dans Git.",
         "bullets": [
           "Moteur, CLI, SDK et skills sont sous Apache-2.0 selon le README ; Wren AI Cloud et Enterprise Plus sont commerciaux.",
           "Installation avec `pip install wrenai` ; PyPI indique Python 3.11.5 ou plus récent et classe le paquet en Beta.",
@@ -1051,12 +1217,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Installer et configurer Wren AI",
+        "anchor": "setup"
+      },
+      {
         "label": "Fonctions",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "Modèles, données et open core",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1102,8 +1280,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La version 0.19.0 est sortie le 18 décembre 2026 et est classée Beta sur PyPI.",
           "Le cœur est sous Apache-2.0 ; la sécurité par ligne, l’interface de tableaux de bord et les fonctions entreprise sont commerciales.",
           "D’après le README, le paquet open source n’a pas d’interface de chat ; vous passez par votre propre agent.",
-          "Wren Engine a fusionné avec ce dépôt le 7 mai 2026 ; l’ancienne appli Docker est figée.",
-          "PromptQuorum n’a pas vérifié si la CLI open source envoie de la télémétrie."
+          "Wren Engine a fusionné avec ce dépôt le 7 mai 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Wren AI en conditions réelles et n’a pas vérifié si la CLI open source envoie de la télémétrie."
+          }
         ]
       },
       "getIt": {
@@ -1134,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorum n’a pas pu confirmer les systèmes d’exploitation pris en charge ; le paquet n’indique que des classificateurs Python 3. PromptQuorum n’a pas exécuté l’installation."
+        "note": "PromptQuorum n’a pas pu confirmer les systèmes d’exploitation pris en charge ; le paquet n’indique que des classificateurs Python 3."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1150,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "Wren AI": "23 décembre 2026"
+            "Wren AI": "31 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1182,12 +1365,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer Wren AI",
+        "content": [
+          "**Ces étapes suivent le [guide d’installation](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) et le [démarrage rapide](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) du projet.**"
+        ],
+        "numberedItems": [
+          "Utilisez Python 3.11.5 ou plus récent, créez un environnement virtuel avec `python3 -m venv ~/.venvs/wren` et activez-le.",
+          "Lancez `pip install \"wrenai[memory,main]\"` avec l’extra de votre base, par exemple `postgres` ; DuckDB est inclus. `wren version` confirme l’installation.",
+          "Ajoutez le skill de l’agent avec `npx skills add Canner/WrenAI` ; Node.js est nécessaire.",
+          "Ouvrez une nouvelle session d’agent dans le dossier du projet et demandez : « Use Wren to set up my Postgres database. »",
+          "Pas de base sous la main ? Demandez à l’agent d’utiliser Wren avec l’exemple fourni `jaffle_shop`."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "Ce que fait Wren AI",
         "content": [
           "**Wren AI transforme le schéma de votre base de données et vos définitions métier en un modèle sémantique que les agents IA interrogent au lieu de deviner le SQL.** Le modèle s’écrit en Modeling Definition Language (MDL) et réunit tables, relations, métriques et contexte, comme les énumérations et les jointures approuvées, dans des fichiers YAML et Markdown que vous pouvez garder dans Git.",
-          "Selon le README, le moteur repose sur Apache DataFusion et se connecte à plus de 20 sources, dont BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks et DuckDB. Il planifie les requêtes par rapport au modèle, les valide par un plan à blanc, applique des limites de lignes et renvoie des erreurs structurées. Le projet parle de SQL encadré ; PromptQuorum n’a pas testé son efficacité.",
+          "Selon le README, le moteur repose sur Apache DataFusion et se connecte à plus de 20 sources, dont BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks et DuckDB. Il planifie les requêtes par rapport au modèle, les valide par un plan à blanc, applique des limites de lignes et renvoie des erreurs structurées. Le projet parle de SQL encadré.",
           "Votre agent parle à Wren par la ligne de commande `wren`, un serveur MCP ou les SDK `wren-langchain` et `wren-pydantic`. Un index LanceDB local conserve la mémoire du contexte et des requêtes passées. Pour les tableaux de bord, la skill `genbi` fait construire par l’agent une appli dans le navigateur et la déploie sur votre propre compte Vercel ou Cloudflare Pages.",
           "Le 7 mai 2026, Wren Engine a fusionné avec ce dépôt, et l’ancienne appli de BI par chat est devenue Wren GenBI Classic sur la branche `legacy/v1`, qui selon le README ne reçoit ni nouvelles fonctions ni correctifs de sécurité. Les équipes peuvent relier un projet à Wren AI Cloud ou à une installation Enterprise Plus auto-hébergée avec Git Sync."
         ]
@@ -1226,16 +1423,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Poser une question métier :** « Who are our top 10 customers by sales this quarter? »",
+          "**Ajouter du contexte métier :** « Enrich my Wren project with the business context in `raw/`. »",
+          "**Publier un tableau de bord :** « Turn that into a dashboard I can filter and share, deployed to Vercel. »",
+          "**Brancher un client MCP :** lancez `wren serve mcp` dans le dossier du projet."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Rester dans l’ancienne session d’agent.** Les skills se chargent au démarrage : ouvrez-en une nouvelle après l’installation.",
+          "**Oublier l’environnement virtuel.** Réactivez-le dans chaque nouveau terminal.",
+          "**Démarrer le serveur MCP trop tôt.** Il faut l’extra `mcp` et un `target/mdl.json` construit (`wren context build`).",
+          "**Connecter un compte de base trop large.** Par défaut, une requête peut nommer une table que le modèle ne définit pas ; le guide MCP recommande un compte en lecture limité à ce que l’agent doit voir, et propose `--strict`."
+        ],
+        "note": "Sources : [installation](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [démarrage rapide](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) et [guide MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**La politique de confidentialité de Wren AI Cloud indique qu’elle ne régit pas une installation auto-hébergée, sauf pour les informations envoyées à l’entreprise pour la licence, la télémétrie, le support, la sécurité ou d’autres services.** PromptQuorum n’a pas vérifié si la ligne de commande open source envoie de la télémétrie ou des données d’usage, n’a pas inspecté le trafic réseau et n’a pas exécuté le logiciel."
+          "**La politique de confidentialité de Wren AI Cloud indique qu’elle ne régit pas une installation auto-hébergée, sauf pour les informations envoyées à l’entreprise pour la licence, la télémétrie, le support, la sécurité ou d’autres services.** PromptQuorum n’a pas vérifié si la ligne de commande open source envoie de la télémétrie ou des données d’usage."
         ],
         "items": [
           "La politique de confidentialité (dernière modification le 17 juillet 2026) nomme Canner, Inc., Lewes, Delaware, États-Unis, comme l’entreprise derrière Wren AI Cloud.",
           "Selon le README, la clé de Git Sync est stockée dans `~/.wren/cloud.yml` avec les droits `0600`, et chaque push utilise un jeton qui expire après 600 secondes.",
-          "Le README cite les limites de lignes, la validation par plan à blanc et les erreurs structurées comme garde-fous pour le SQL écrit par les agents ; PromptQuorum ne les a pas testés.",
+          "Le README cite les limites de lignes, la validation par plan à blanc et les erreurs structurées comme garde-fous pour le SQL écrit par les agents.",
           "Le README mentionne un réglage `HF_ENDPOINT` pour les téléchargements lents de modèles Hugging Face ; la ligne de commande peut donc télécharger des modèles depuis Hugging Face.",
           "Les tableaux de bord créés avec la skill `genbi` sont déployés sur votre propre compte Vercel ou Cloudflare Pages ; les pages publiées y sont donc hébergées."
         ]
@@ -1285,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wren AI peut-il fonctionner avec un modèle d’IA local ?",
-            "a": "Wren ne décrit aucun modèle intégré, car c’est une couche pour des agents que vous utilisez déjà. Si votre agent utilise un modèle d’IA local, les questions restent avec ce modèle ; PromptQuorum n’a pas testé cette combinaison."
+            "a": "Wren ne décrit aucun modèle intégré, car c’est une couche pour des agents que vous utilisez déjà. Si votre agent utilise un modèle d’IA local, les questions restent avec ce modèle."
           },
           {
             "q": "Wren AI est-il encore une appli de chat ?",
@@ -1302,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Wren AI convient aux équipes data et aux développeurs d’agents qui veulent que leurs propres agents IA interrogent les bases de l’entreprise via des définitions de métriques partagées et versionnées, et qui sont à l’aise avec Python et la ligne de commande.",
-          "Les réserves : le paquet open source est en Beta et, d’après le README, n’a pas d’interface de chat, le modèle et son traitement des données sont ceux de votre propre agent, les fonctions commerciales sont derrière Wren AI Cloud ou Enterprise Plus, l’ancienne appli Docker est figée, la télémétrie de la ligne de commande open source n’a pas été vérifiée et PromptQuorum n’a pas exécuté le logiciel."
+          "Les réserves : le paquet open source est en Beta et, d’après le README, n’a pas d’interface de chat, le modèle et son traitement des données sont ceux de votre propre agent, les fonctions commerciales sont derrière Wren AI Cloud ou Enterprise Plus, l’ancienne appli Docker est figée et la télémétrie de la ligne de commande open source n’a pas été vérifiée."
         ]
       },
       "sources": {
@@ -1312,22 +1530,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README GitHub](https://github.com/Canner/WrenAI) — fonctions, installation, partage open core et appli héritée.",
           "[wrenai sur PyPI](https://pypi.org/project/wrenai/) — version, licence, exigence Python et classement Beta.",
           "[Release wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — version et date de sortie.",
-          "[Politique de confidentialité de Wren AI](https://www.getwren.ai/privacy-policy) — nom de l’entreprise, adresse et portée en auto-hébergement."
+          "[Politique de confidentialité de Wren AI](https://www.getwren.ai/privacy-policy) — nom de l’entreprise, adresse et portée en auto-hébergement.",
+          "[Installation](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [démarrage rapide](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md), [guide MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — lus le 2027-01-01."
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Chat2DB](/fr/power-local-llm/chat2db-review) — un client SQL avec assistant IA.",
-          "[Test de dux](/fr/power-local-llm/dux-review) — une appli de bureau DuckDB avec un modèle local.",
-          "[Test de BambooAI](/fr/power-local-llm/bambooai-review) — un atelier d’analyse de données par IA.",
+          "[Chat2DB Review](/fr/power-local-llm/chat2db-review) — un client SQL avec assistant IA.",
+          "[dux Review](/fr/power-local-llm/dux-review) — une appli de bureau DuckDB avec un modèle local.",
+          "[BambooAI Review](/fr/power-local-llm/bambooai-review) — un atelier d’analyse de données par IA.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1335,11 +1554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-ja.webp",
-    "title": "Wren AIレビュー：AIエージェント向けオープンソースのセマンティックレイヤー",
-    "seoTitle": "Wren AI：エージェント向けセマンティック層のレビュー",
+    "title": "Wren AIレビュー：指標の定義をGitで管理できるAI向け層",
+    "seoTitle": "Wren AIレビュー：指標の定義をGitで管理できるAI向け層",
     "intro": "Wren AIは、すでに使っているAIエージェント向けのオープンソースのコンテキスト層です。データをセマンティックモデルで記述し、20を超えるデータソースにSQLを実行し、MCPサーバー、コマンドライン、PythonのSDKを提供します。もう独自のチャットアプリではありません。オープンソース部分の機能、インストール、データの行き先、有料部分を整理します。",
-    "metaDescription": "READMEによると、Wren AIはApache-2.0のセマンティックレイヤーで、CLIとMCPサーバーにより自分のAIエージェントが20以上のデータソースへ問い合わせます。旧チャットアプリは更新終了です。",
-    "twitterDescription": "Wren AIレビュー：自分のAIエージェント向けのオープンソースのセマンティックレイヤー、CLI、MCPサーバー。READMEではオープンコア型とされています。情報源を確認済みで、実機テストは未実施です。",
+    "metaDescription": "Wren AIレビュー。指標の定義をファイルとしてGitで管理し、自分のAIエージェントから20以上のデータソースへ問い合わせる方法、設定手順、よくある失敗、代替候補を紹介します。",
+    "twitterDescription": "Wren AIレビュー。指標の定義をファイルとしてGitで管理し、自分のAIエージェントから20以上のデータソースへ問い合わせる方法、設定手順、よくある失敗、代替候補を紹介します。",
     "audience": "AIエージェントに共通の指標定義を通して社内データベースへ問い合わせさせたく、Pythonとコマンドラインを扱えるデータエンジニア、アナリスト、エージェント開発者向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1354,11 +1573,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AIは、データベースに問い合わせるAIエージェント向けのオープンソースのセマンティック層・コンテキスト層で、READMEでは「a layer, not another chat UI」と説明されています。** エンジン、CLI、MCPサーバー、スキルはApache-2.0で、言語モデルは自分のエージェントが使うものなので、質問と結果はそのエージェントの送り先に届きます。以前のDockerチャットアプリはレガシーブランチで凍結されています。このレビューはREADME、PyPI、同社のプライバシーポリシーに基づき、実機テストは行っていません。",
+    "leadAnswerBlock": "**Wrenは指標の定義や承認済みの結合条件をYAMLとMarkdownのファイルとしてGitでレビューでき、使い慣れたAIエージェントがそれを通してデータベースに問い合わせます。** CLI、MCPサーバー、Python SDKを備えたオープンソースのセマンティック層で、READMEによれば中核はApache-2.0です。言語モデルはエージェント側のものなので、質問と結果はそのエージェントの送り先に届きます。",
     "quickAnswerTop": {
       "ja": {
         "question": "Wren AIはローカルAIモデルを動かしますか？",
-        "answer": "READMEはWrenを、Claude Code、Cursor、MCPクライアントなど既に使っているエージェント向けの層と説明しており、モデルはエージェントが使うものです。PromptQuorumはREADMEに内蔵モデルを見つけられませんでした。",
+        "answer": "READMEに内蔵モデルの記載はありません。WrenはClaude Code、Cursor、MCPクライアントなど、すでに使っているエージェント向けの層なので、モデルはエージェントが使うものです。手元に残るのは指標の定義と承認済みの結合条件で、Gitでレビューと版管理ができるファイルです。",
         "bullets": [
           "READMEによると、エンジン、CLI、SDK、スキルはApache-2.0です。Wren AI CloudとEnterprise Plusは商用です。",
           "`pip install wrenai`でインストールします。PyPIはPython 3.11.5以降を示し、パッケージをBetaに分類しています。",
@@ -1381,12 +1600,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Wren AIの設定手順",
+        "anchor": "setup"
+      },
+      {
         "label": "できること",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "モデル、データ、オープンコア",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1432,8 +1663,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "バージョン0.19.0は2026年12月18日に公開され、PyPIではBetaと分類されています。",
           "コアはApache-2.0です。行レベルのセキュリティ、ダッシュボードUI、エンタープライズ機能は商用です。",
           "READMEによると、オープンソースのパッケージにはチャット画面がなく、自分のエージェント経由で使います。",
-          "Wren Engineは2026年5月7日にこのリポジトリへ統合され、旧Dockerアプリは凍結されています。",
-          "オープンソースのCLIがテレメトリーを送るかどうかは、PromptQuorumは確認していません。"
+          "Wren Engineは2026年5月7日にこのリポジトリへ統合されました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはWren AIを実機で検証しておらず、オープンソースのCLIがテレメトリーを送るかも確認していません。"
+          }
         ]
       },
       "getIt": {
@@ -1464,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorumは対応OSを確認できませんでした。パッケージにはPython 3の分類子しかありません。PromptQuorumはインストールを実行していません。"
+        "note": "PromptQuorumは対応OSを確認できませんでした。パッケージにはPython 3の分類子しかありません。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1480,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Wren AI": "2026年12月23日"
+            "Wren AI": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1512,12 +1748,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Wren AIの設定手順",
+        "content": [
+          "**手順はプロジェクトの[インストールガイド](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)と[クイックスタート](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)に沿っています。**"
+        ],
+        "numberedItems": [
+          "Python 3.11.5以降を使い、`python3 -m venv ~/.venvs/wren`で仮想環境を作成して有効化します。",
+          "`pip install \"wrenai[memory,main]\"`を実行し、`postgres`などデータベース用の追加パッケージを加えます。DuckDBは同梱です。`wren version`でインストールを確認します。",
+          "`npx skills add Canner/WrenAI`でエージェント用スキルを追加します。Node.jsが必要です。",
+          "プロジェクトのフォルダーで新しいエージェントセッションを始め、「Use Wren to set up my Postgres database.」と依頼します。",
+          "データベースがない場合は、同梱サンプル`jaffle_shop`でWrenを使うようエージェントに依頼します。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "Wren AIでできること",
         "content": [
           "**Wren AIは、データベースのスキーマと業務上の定義を、AIエージェントがSQLを推測する代わりに問い合わせるセマンティックモデルに変えます。** モデルはModeling Definition Language（MDL）で記述し、テーブル、リレーション、指標、列挙値や承認済みの結合といったコンテキストを、Gitで管理できるYAMLとMarkdownのファイルに持ちます。",
-          "READMEによると、エンジンはApache DataFusionをベースにし、BigQuery、Snowflake、PostgreSQL、ClickHouse、Redshift、Databricks、DuckDBなど20を超えるソースに接続します。モデルに沿ってクエリを計画し、ドライプランで検証し、行数の上限を適用し、構造化されたエラーを返します。プロジェクトはこれを統制されたSQLと呼んでいますが、PromptQuorumは効果を検証していません。",
+          "READMEによると、エンジンはApache DataFusionをベースにし、BigQuery、Snowflake、PostgreSQL、ClickHouse、Redshift、Databricks、DuckDBなど20を超えるソースに接続します。モデルに沿ってクエリを計画し、ドライプランで検証し、行数の上限を適用し、構造化されたエラーを返します。プロジェクトはこれを統制されたSQLと呼んでいます。",
           "エージェントは、`wren`コマンドライン、MCPサーバー、または`wren-langchain`と`wren-pydantic`のSDKを通してWrenと連携します。ローカルのLanceDBインデックスがコンテキストと過去のクエリを記憶します。ダッシュボードでは、`genbi`スキルによりエージェントがブラウザ側のアプリを作り、自分のVercelまたはCloudflare Pagesのアカウントへデプロイします。",
           "2026年5月7日にWren Engineがこのリポジトリへ統合され、以前のチャット中心のBIアプリは`legacy/v1`ブランチのWren GenBI Classicになりました。READMEによると、新機能もセキュリティ修正もありません。チームはGit SyncでプロジェクトをWren AI Cloudまたはセルフホストの Enterprise Plus に接続できます。"
         ]
@@ -1556,16 +1806,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**業務の質問をする：**「Who are our top 10 customers by sales this quarter?」",
+          "**業務知識を追加する：**「Enrich my Wren project with the business context in `raw/`.」",
+          "**ダッシュボードを公開する：**「Turn that into a dashboard I can filter and share, deployed to Vercel.」",
+          "**MCPクライアントをつなぐ：**プロジェクトのフォルダーで`wren serve mcp`を実行します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**前のエージェントセッションのまま使う。** スキルはセッション開始時に読み込まれるため、インストール後は新しく開きます。",
+          "**仮想環境を忘れる。** 新しいターミナルではもう一度有効化します。",
+          "**MCPサーバーを早く起動しすぎる。** `mcp`の追加パッケージと、生成済みの`target/mdl.json`（`wren context build`）が必要です。",
+          "**権限の広いデータベースアカウントをつなぐ。** 初期設定では、モデルに定義していないテーブルもクエリで指定できます。MCPガイドはエージェントに見せる範囲だけを読めるアカウントを勧めており、`--strict`も用意されています。"
+        ],
+        "note": "出典：[インストール](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)、[クイックスタート](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)、[MCPガイド](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)。"
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**Wren AI Cloudのプライバシーポリシーは、セルフホスト環境には適用されないとしています。ただし、ライセンス、テレメトリー、サポート、セキュリティなどのサービスのために同社へ送られる情報は除きます。** PromptQuorumは、オープンソースのコマンドラインがテレメトリーや利用データを送るかを確認しておらず、通信内容の検査もソフトの実行もしていません。"
+          "**Wren AI Cloudのプライバシーポリシーは、セルフホスト環境には適用されないとしています。ただし、ライセンス、テレメトリー、サポート、セキュリティなどのサービスのために同社へ送られる情報は除きます。** PromptQuorumは、オープンソースのコマンドラインがテレメトリーや利用データを送るかを確認していません。"
         ],
         "items": [
           "プライバシーポリシー（最終更新2026年7月17日）は、Wren AI Cloudを運営する会社としてCanner, Inc.（米国デラウェア州Lewes）を挙げています。",
           "READMEによると、Git Syncの鍵は`~/.wren/cloud.yml`にファイルモード`0600`で保存され、プッシュごとに600秒で失効するトークンを使います。",
-          "READMEは、行数の上限、ドライプランの検証、構造化エラーをエージェントが書くSQLのガードレールとして挙げています。PromptQuorumは検証していません。",
+          "READMEは、行数の上限、ドライプランの検証、構造化エラーをエージェントが書くSQLのガードレールとして挙げています。",
           "READMEにはHugging Faceのモデルのダウンロードが遅い場合の`HF_ENDPOINT`設定の記述があり、コマンドラインがHugging Faceからモデルをダウンロードすることがわかります。",
           "`genbi`スキルで作ったダッシュボードは自分のVercelまたはCloudflare Pagesのアカウントにデプロイされ、公開ページはそこでホストされます。"
         ]
@@ -1615,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wren AIはローカルAIモデルで使えますか？",
-            "a": "Wren自体は内蔵モデルを説明しておらず、すでに使っているエージェント向けの層です。エージェントがローカルAIモデルを使うなら、質問はそのモデルにとどまります。PromptQuorumはこの組み合わせを試していません。"
+            "a": "Wren自体は内蔵モデルを説明しておらず、すでに使っているエージェント向けの層です。エージェントがローカルAIモデルを使うなら、質問はそのモデルにとどまります。"
           },
           {
             "q": "Wren AIは今もチャットアプリですか？",
@@ -1632,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Wren AIは、自分のAIエージェントに共通でバージョン管理された指標定義を通して社内データベースへ問い合わせさせたく、Pythonとコマンドラインを扱えるデータチームやエージェント開発者に向いています。",
-          "留意点は、オープンソースのパッケージがBetaで、READMEによればチャット画面がないこと、モデルとデータの扱いは自分のエージェントのものになること、商用機能がWren AI CloudやEnterprise Plusの側にあること、旧Dockerアプリが凍結されていること、オープンソースのコマンドラインのテレメトリーが未確認であること、そしてPromptQuorumがソフトを実行していないことです。"
+          "留意点は、オープンソースのパッケージがBetaで、READMEによればチャット画面がないこと、モデルとデータの扱いは自分のエージェントのものになること、商用機能がWren AI CloudやEnterprise Plusの側にあること、旧Dockerアプリが凍結されていること、オープンソースのコマンドラインのテレメトリーが未確認であることです。"
         ]
       },
       "sources": {
@@ -1642,7 +1913,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHubのREADME](https://github.com/Canner/WrenAI) — 機能、インストール、オープンコアの区分、旧アプリ。",
           "[PyPIのwrenai](https://pypi.org/project/wrenai/) — バージョン、ライセンス、Pythonの要件、Beta分類。",
           "[リリースwren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — バージョンと公開日。",
-          "[Wren AIのプライバシーポリシー](https://www.getwren.ai/privacy-policy) — 会社名、住所、セルフホストの適用範囲。"
+          "[Wren AIのプライバシーポリシー](https://www.getwren.ai/privacy-policy) — 会社名、住所、セルフホストの適用範囲。",
+          "[インストール](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)、[クイックスタート](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)、[MCPガイド](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — 2027-01-01確認。"
         ]
       },
       "relatedReading": {
@@ -1657,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1665,11 +1937,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-zh.webp",
-    "title": "Wren AI 评测：面向 AI 智能体的开源语义层",
-    "seoTitle": "Wren AI 评测：面向 AI 智能体的开源语义层与 MCP",
+    "title": "Wren AI 评测：指标定义存进 Git 的 AI 语义层",
+    "seoTitle": "Wren AI 评测：指标定义存进 Git 的 AI 语义层",
     "intro": "Wren AI 是为你已在使用的 AI 智能体准备的开源上下文层：它用语义模型描述你的数据，对 20 多个数据源执行 SQL，并提供 MCP 服务器、命令行和 Python SDK。它已不再是独立的聊天应用。本文介绍开源部分的功能、安装方式、数据流向以及哪些部分收费。",
-    "metaDescription": "据其 README，Wren AI 是 Apache-2.0 的语义层，带 CLI 和 MCP 服务器，让你自己的 AI 智能体查询 20 多个数据源；旧的聊天应用已停止更新。",
-    "twitterDescription": "Wren AI 评测：面向你自己的 AI 智能体的开源语义层、CLI 和 MCP 服务器；README 称其采用开放核心模式。已核对来源，未做实机测试。",
+    "metaDescription": "Wren AI 评测：把指标定义作为文件保存在 Git 中，让你自己的 AI 智能体查询 20 多个数据源。本文介绍安装设置步骤、常见错误以及可替代的同类工具。",
+    "twitterDescription": "Wren AI 评测：把指标定义作为文件保存在 Git 中，让你自己的 AI 智能体查询 20 多个数据源。本文介绍安装设置步骤、常见错误以及可替代的同类工具。",
     "audience": "希望让 AI 智能体通过统一的指标定义查询公司数据库、并能使用 Python 和命令行的数据工程师、分析师和智能体开发者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1684,11 +1956,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI 是为查询数据库的 AI 智能体准备的开源语义层和上下文层，README 称它是“a layer, not another chat UI”。** 引擎、CLI、MCP 服务器和技能采用 Apache-2.0，语言模型是你自己的智能体所用的模型，因此问题和结果会送到该智能体发送的地方。早先的 Docker 聊天应用已冻结在旧分支上。本文基于 README、PyPI 和公司隐私政策，没有做实机测试。",
+    "leadAnswerBlock": "**Wren 把指标定义和经确认的关联关系保存为可在 Git 中审阅的 YAML 与 Markdown 文件，你已经在用的 AI 智能体通过它们查询数据库。** 它是带 CLI、MCP 服务器和 Python SDK 的开源语义层，据 README 核心部分采用 Apache-2.0。语言模型是你的智能体所用的模型，因此问题和结果会送到该智能体发送的地方。",
     "quickAnswerTop": {
       "zh": {
         "question": "Wren AI 会运行本地 AI 模型吗？",
-        "answer": "README 把 Wren 描述为面向你已在使用的智能体（如 Claude Code、Cursor 或 MCP 客户端）的一层，所以模型就是你的智能体所用的模型；PromptQuorum 在 README 中没有找到内置模型。",
+        "answer": "README 没有描述内置模型：Wren 是面向你已在使用的智能体（如 Claude Code、Cursor 或 MCP 客户端）的一层，所以模型就是你的智能体所用的模型。留在你手里的是指标定义和经确认的关联关系，它们是可在 Git 中审阅和做版本管理的文件。",
         "bullets": [
           "据 README，引擎、CLI、SDK 和技能采用 Apache-2.0；Wren AI Cloud 和 Enterprise Plus 是商业版本。",
           "用 `pip install wrenai` 安装；PyPI 标明需要 Python 3.11.5 或更高版本，并将该包归为 Beta。",
@@ -1711,12 +1983,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "如何设置 Wren AI",
+        "anchor": "setup"
+      },
+      {
         "label": "功能",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "模型、数据与开放核心",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1762,8 +2046,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "0.19.0 版于 2026年12月18日 发布，在 PyPI 上标为 Beta。",
           "核心采用 Apache-2.0；行级安全、仪表板界面和企业功能是商业版本。",
           "据 README，开源包不提供聊天界面；你通过自己的智能体使用它。",
-          "Wren Engine 于 2026年5月7日 并入该仓库；旧的 Docker 应用已冻结。",
-          "PromptQuorum 没有核实开源 CLI 是否发送遥测数据。"
+          "Wren Engine 于 2026年5月7日 并入该仓库。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未实际上手测试过 Wren AI，也没有核实开源 CLI 是否发送遥测数据。"
+          }
         ]
       },
       "getIt": {
@@ -1794,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorum 无法确认支持哪些操作系统；该包只列出了 Python 3 分类。PromptQuorum 没有运行安装。"
+        "note": "PromptQuorum 无法确认支持哪些操作系统；该包只列出了 Python 3 分类。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1810,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最后更新",
-            "Wren AI": "2026年12月23日"
+            "Wren AI": "2026年12月31日"
           },
           {
             "项目": "许可证",
@@ -1842,12 +2131,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 Wren AI",
+        "content": [
+          "**步骤依据项目的[安装指南](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)和[快速开始](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)。**"
+        ],
+        "numberedItems": [
+          "使用 Python 3.11.5 或更高版本，用 `python3 -m venv ~/.venvs/wren` 创建虚拟环境并激活。",
+          "运行 `pip install \"wrenai[memory,main]\"`，并加上数据库对应的扩展包，如 `postgres`；DuckDB 已内置。用 `wren version` 确认安装。",
+          "用 `npx skills add Canner/WrenAI` 添加智能体技能，需要 Node.js。",
+          "在项目文件夹中开启新的智能体会话，并提出：“Use Wren to set up my Postgres database.”",
+          "手头没有数据库？让智能体用随附示例 `jaffle_shop` 运行 Wren。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "Wren AI 的功能",
         "content": [
           "**Wren AI 把你的数据库表结构和业务定义变成语义模型，让 AI 智能体去查询它，而不是猜测 SQL。** 模型用 Modeling Definition Language（MDL）编写，包含表、关系、指标，以及枚举值和已批准的连接等上下文，保存为可放进 Git 的 YAML 和 Markdown 文件。",
-          "据 README，引擎基于 Apache DataFusion，可连接 20 多个数据源，包括 BigQuery、Snowflake、PostgreSQL、ClickHouse、Redshift、Databricks 和 DuckDB。它按模型规划查询，用试运行计划校验，应用行数限制并返回结构化错误。项目称之为受控 SQL；PromptQuorum 没有测试其效果。",
+          "据 README，引擎基于 Apache DataFusion，可连接 20 多个数据源，包括 BigQuery、Snowflake、PostgreSQL、ClickHouse、Redshift、Databricks 和 DuckDB。它按模型规划查询，用试运行计划校验，应用行数限制并返回结构化错误。项目称之为受控 SQL。",
           "你的智能体通过 `wren` 命令行、MCP 服务器，或 `wren-langchain` 和 `wren-pydantic` SDK 与 Wren 交互。本地 LanceDB 索引保存上下文和过往查询的记忆。对于仪表板，`genbi` 技能会让智能体构建浏览器端应用，并部署到你自己的 Vercel 或 Cloudflare Pages 账号。",
           "2026年5月7日，Wren Engine 并入该仓库，早先以聊天为主的 BI 应用成为 `legacy/v1` 分支上的 Wren GenBI Classic，据 README 没有新功能，也没有安全修复。团队可以通过 Git Sync 把项目连接到 Wren AI Cloud 或自托管的 Enterprise Plus。"
         ]
@@ -1886,16 +2189,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**提出业务问题：**“Who are our top 10 customers by sales this quarter?”",
+          "**补充业务背景：**“Enrich my Wren project with the business context in `raw/`.”",
+          "**发布仪表盘：**“Turn that into a dashboard I can filter and share, deployed to Vercel.”",
+          "**连接 MCP 客户端：**在项目文件夹中运行 `wren serve mcp`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**继续用旧的智能体会话。** 技能在会话开始时加载，安装后请新开一个会话。",
+          "**忘记虚拟环境。** 每个新终端都要重新激活。",
+          "**过早启动 MCP 服务器。** 它需要 `mcp` 扩展包和已生成的 `target/mdl.json`（`wren context build`）。",
+          "**连接权限过大的数据库账号。** 默认情况下，查询可以引用模型未定义的表；MCP 指南建议使用只能读取智能体应看内容的账号，并提供 `--strict`。"
+        ],
+        "note": "来源：[安装指南](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)、[快速开始](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)和 [MCP 指南](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)。"
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**Wren AI Cloud 的隐私政策称，它不适用于自托管部署，但为许可、遥测、支持、安全或其他服务发送给公司的信息除外。** PromptQuorum 没有核实开源命令行是否发送遥测或使用数据，没有检查网络流量，也没有运行该软件。"
+          "**Wren AI Cloud 的隐私政策称，它不适用于自托管部署，但为许可、遥测、支持、安全或其他服务发送给公司的信息除外。** PromptQuorum 没有核实开源命令行是否发送遥测或使用数据。"
         ],
         "items": [
           "隐私政策（最近修改于 2026年7月17日）把 Canner, Inc.（美国特拉华州 Lewes）列为 Wren AI Cloud 背后的公司。",
           "据 README，Git Sync 密钥保存在 `~/.wren/cloud.yml`，文件权限为 `0600`，每次推送使用 600 秒后过期的令牌。",
-          "README 把行数限制、试运行计划校验和结构化错误列为智能体所写 SQL 的护栏；PromptQuorum 没有测试它们。",
+          "README 把行数限制、试运行计划校验和结构化错误列为智能体所写 SQL 的护栏。",
           "README 提到一个 `HF_ENDPOINT` 设置，用于 Hugging Face 模型下载缓慢的情况，所以命令行可以从 Hugging Face 下载模型。",
           "用 `genbi` 技能构建的仪表板会部署到你自己的 Vercel 或 Cloudflare Pages 账号，发布的页面托管在那里。"
         ]
@@ -1945,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wren AI 能配合本地 AI 模型使用吗？",
-            "a": "Wren 本身没有描述内置模型，因为它是面向你已在使用的智能体的一层。如果你的智能体使用本地 AI 模型，问题就留在该模型处；PromptQuorum 没有测试这种组合。"
+            "a": "Wren 本身没有描述内置模型，因为它是面向你已在使用的智能体的一层。如果你的智能体使用本地 AI 模型，问题就留在该模型处。"
           },
           {
             "q": "Wren AI 还是聊天应用吗？",
@@ -1962,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Wren AI 适合希望让自己的 AI 智能体通过统一、受版本控制的指标定义查询公司数据库、并熟悉 Python 和命令行的数据团队和智能体开发者。",
-          "需要注意的是：该开源包是 Beta，且据 README 没有聊天界面，模型及其数据处理方式取决于你自己的智能体，商业功能在 Wren AI Cloud 或 Enterprise Plus 之后，旧的 Docker 应用已冻结，开源命令行的遥测情况未核实，而且 PromptQuorum 没有运行过该软件。"
+          "需要注意的是：该开源包是 Beta，且据 README 没有聊天界面，模型及其数据处理方式取决于你自己的智能体，商业功能在 Wren AI Cloud 或 Enterprise Plus 之后，旧的 Docker 应用已冻结，开源命令行的遥测情况未核实。"
         ]
       },
       "sources": {
@@ -1972,7 +2296,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub README](https://github.com/Canner/WrenAI) — 功能、安装、开放核心的划分和旧应用。",
           "[PyPI 上的 wrenai](https://pypi.org/project/wrenai/) — 版本、许可、Python 要求和 Beta 分类。",
           "[发布 wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — 版本和发布日期。",
-          "[Wren AI 隐私政策](https://www.getwren.ai/privacy-policy) — 公司名称、地址和自托管适用范围。"
+          "[Wren AI 隐私政策](https://www.getwren.ai/privacy-policy) — 公司名称、地址和自托管适用范围。",
+          "[安装指南](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)、[快速开始](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)、[MCP 指南](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — 2027-01-01 阅读。"
         ]
       },
       "relatedReading": {
@@ -1987,7 +2312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1995,11 +2320,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-pt.webp",
-    "title": "Wren AI: camada semântica de código aberto para agentes de IA",
-    "seoTitle": "Wren AI: camada semântica e MCP para agentes de IA",
+    "title": "Wren AI: análise das definições de dados em Git para IA",
+    "seoTitle": "Wren AI: análise das definições de dados em Git para IA",
     "intro": "O Wren AI é uma camada de contexto de código aberto para os agentes de IA que você já usa: descreve seus dados em um modelo semântico, executa SQL em mais de 20 fontes de dados e oferece um servidor MCP, uma linha de comando e SDKs Python. Ele não é mais um app de chat próprio. Esta análise cobre o que a parte aberta faz, como instalar, para onde vão seus dados e o que é pago.",
-    "metaDescription": "Segundo o README, o Wren AI é uma camada semântica Apache-2.0 com CLI e servidor MCP para seus agentes de IA consultarem 20+ fontes; o app de chat é legado.",
-    "twitterDescription": "Análise do Wren AI: camada semântica de código aberto, CLI e servidor MCP para seus próprios agentes de IA; o README descreve um modelo open core. Fontes verificadas, sem teste prático.",
+    "metaDescription": "Wren AI, análise: suas métricas em arquivos no Git e consultas dos seus agentes de IA a mais de 20 fontes. Instalação, erros comuns e alternativas.",
+    "twitterDescription": "Wren AI, análise: suas métricas em arquivos no Git e consultas dos seus agentes de IA a mais de 20 fontes. Instalação, erros comuns e alternativas.",
     "audience": "Engenheiros de dados, analistas e desenvolvedores de agentes que querem que seus agentes de IA consultem bancos de dados da empresa com definições de métricas compartilhadas e que sabem usar Python e a linha de comando.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2014,11 +2339,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Wren AI é uma camada semântica e de contexto de código aberto para agentes de IA que consultam seus bancos de dados; segundo o README, é “a layer, not another chat UI”.** O motor, a CLI, o servidor MCP e as skills têm licença Apache-2.0, e o modelo de linguagem é o do seu próprio agente, então perguntas e resultados vão para onde esse agente os enviar. O antigo app de chat em Docker está congelado em um branch legado. Esta análise se baseia no README, no PyPI e na política de privacidade da empresa, não em teste prático.",
+    "leadAnswerBlock": "**O Wren guarda suas definições de métricas e junções aprovadas em arquivos YAML e Markdown revisados no Git, e os agentes de IA que você já usa consultam seus bancos de dados por meio deles.** É uma camada semântica de código aberto com CLI, servidor MCP e SDKs Python, com o núcleo sob Apache-2.0 segundo o README. O modelo de linguagem é o do seu agente, então perguntas e resultados vão para onde ele os enviar.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Wren AI executa um modelo de IA local?",
-        "answer": "O README descreve o Wren como uma camada para agentes que você já usa, como Claude Code, Cursor ou clientes MCP, então o modelo é o do seu agente; a PromptQuorum não encontrou modelo embutido no README.",
+        "answer": "O README não descreve nenhum modelo embutido: o Wren é uma camada para agentes que você já usa, como Claude Code, Cursor ou clientes MCP, então o modelo é o do seu agente. O que fica com você são as definições de métricas e as junções aprovadas, em arquivos revisados e versionados no Git.",
         "bullets": [
           "Motor, CLI, SDKs e skills têm licença Apache-2.0 segundo o README; Wren AI Cloud e Enterprise Plus são comerciais.",
           "Instala-se com `pip install wrenai`; o PyPI indica Python 3.11.5 ou mais recente e classifica o pacote como Beta.",
@@ -2041,12 +2366,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Como configurar o Wren AI",
+        "anchor": "setup"
+      },
+      {
         "label": "O que faz",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "Modelos, dados e open core",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2092,8 +2429,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A versão 0.19.0 saiu em 18 de dezembro de 2026 e está marcada como Beta no PyPI.",
           "O núcleo tem licença Apache-2.0; segurança por linha, interface de painéis e recursos corporativos são comerciais.",
           "Segundo o README, o pacote de código aberto não traz interface de chat; você trabalha pelo seu próprio agente.",
-          "O Wren Engine foi incorporado a este repositório em 7 de maio de 2026; o antigo app Docker está congelado.",
-          "A PromptQuorum não verificou se a CLI de código aberto envia telemetria."
+          "O Wren Engine foi incorporado a este repositório em 7 de maio de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não fez teste prático do Wren AI e não verificou se a CLI de código aberto envia telemetria."
+          }
         ]
       },
       "getIt": {
@@ -2124,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "A PromptQuorum não conseguiu confirmar quais sistemas operacionais são aceitos; o pacote lista apenas classificadores de Python 3. A PromptQuorum não executou a instalação."
+        "note": "A PromptQuorum não conseguiu confirmar quais sistemas operacionais são aceitos; o pacote lista apenas classificadores de Python 3."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2140,7 +2482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Wren AI": "23 de dezembro de 2026"
+            "Wren AI": "31 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2172,12 +2514,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Wren AI",
+        "content": [
+          "**Os passos seguem o [guia de instalação](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) e o [início rápido](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) do projeto.**"
+        ],
+        "numberedItems": [
+          "Use Python 3.11.5 ou mais recente, crie um ambiente virtual com `python3 -m venv ~/.venvs/wren` e ative-o.",
+          "Execute `pip install \"wrenai[memory,main]\"` e acrescente o extra do seu banco, como `postgres`; o DuckDB já vem incluído. `wren version` confirma a instalação.",
+          "Adicione a skill do agente com `npx skills add Canner/WrenAI`; é preciso ter Node.js.",
+          "Abra uma nova sessão do agente na pasta do projeto e peça: “Use Wren to set up my Postgres database.”",
+          "Sem banco de dados à mão? Peça ao agente para usar o Wren com o exemplo incluído `jaffle_shop`."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "O que o Wren AI faz",
         "content": [
           "**O Wren AI transforma o esquema do seu banco de dados e suas definições de negócio em um modelo semântico que os agentes de IA consultam em vez de adivinhar o SQL.** O modelo é escrito na Modeling Definition Language (MDL) e reúne tabelas, relações, métricas e contexto, como enumerações e joins aprovados, em arquivos YAML e Markdown que você pode manter no Git.",
-          "Segundo o README, o motor é baseado no Apache DataFusion e se conecta a mais de 20 fontes, incluindo BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks e DuckDB. Ele planeja as consultas contra o modelo, valida com um plano de teste, aplica limites de linhas e devolve erros estruturados. O projeto chama isso de SQL governado; a PromptQuorum não testou a eficácia.",
+          "Segundo o README, o motor é baseado no Apache DataFusion e se conecta a mais de 20 fontes, incluindo BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks e DuckDB. Ele planeja as consultas contra o modelo, valida com um plano de teste, aplica limites de linhas e devolve erros estruturados. O projeto chama isso de SQL governado.",
           "Seu agente fala com o Wren pela linha de comando `wren`, por um servidor MCP ou pelos SDKs `wren-langchain` e `wren-pydantic`. Um índice LanceDB local guarda memória do contexto e de consultas anteriores. Para painéis, a skill `genbi` faz o agente criar um app no navegador e publicá-lo na sua própria conta do Vercel ou do Cloudflare Pages.",
           "Em 7 de maio de 2026, o Wren Engine foi incorporado a este repositório, e o antigo app de BI com chat virou o Wren GenBI Classic no branch `legacy/v1`, que segundo o README não recebe novos recursos nem correções de segurança. Equipes podem conectar um projeto ao Wren AI Cloud ou a uma instalação auto-hospedada do Enterprise Plus com o Git Sync."
         ]
@@ -2216,16 +2572,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Fazer uma pergunta de negócio:** “Who are our top 10 customers by sales this quarter?”",
+          "**Acrescentar contexto de negócio:** “Enrich my Wren project with the business context in `raw/`.”",
+          "**Publicar um painel:** “Turn that into a dashboard I can filter and share, deployed to Vercel.”",
+          "**Conectar um cliente MCP:** execute `wren serve mcp` na pasta do projeto."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Continuar na sessão antiga do agente.** As skills são carregadas no início da sessão; abra outra após instalar.",
+          "**Esquecer o ambiente virtual.** Ative-o de novo em cada novo terminal.",
+          "**Iniciar o servidor MCP cedo demais.** Ele precisa do extra `mcp` e de um `target/mdl.json` gerado (`wren context build`).",
+          "**Conectar uma conta de banco ampla demais.** Por padrão, uma consulta pode citar uma tabela que o modelo não define; o guia MCP pede uma conta de leitura limitada ao que o agente deve ver e oferece `--strict`."
+        ],
+        "note": "Fontes: [instalação](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [início rápido](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) e [guia MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A política de privacidade do Wren AI Cloud diz que não rege uma instalação auto-hospedada, exceto as informações enviadas à empresa para licenciamento, telemetria, suporte, segurança ou outros serviços.** A PromptQuorum não verificou se a linha de comando de código aberto envia telemetria ou dados de uso, não inspecionou o tráfego de rede e não executou o software."
+          "**A política de privacidade do Wren AI Cloud diz que não rege uma instalação auto-hospedada, exceto as informações enviadas à empresa para licenciamento, telemetria, suporte, segurança ou outros serviços.** A PromptQuorum não verificou se a linha de comando de código aberto envia telemetria ou dados de uso."
         ],
         "items": [
           "A política de privacidade (última alteração em 17 de julho de 2026) nomeia a Canner, Inc., Lewes, Delaware, Estados Unidos, como a empresa por trás do Wren AI Cloud.",
           "Segundo o README, a chave do Git Sync fica em `~/.wren/cloud.yml` com permissão `0600`, e cada push usa um token que expira após 600 segundos.",
-          "O README lista limites de linhas, validação por plano de teste e erros estruturados como proteções para o SQL escrito por agentes; a PromptQuorum não os testou.",
+          "O README lista limites de linhas, validação por plano de teste e erros estruturados como proteções para o SQL escrito por agentes.",
           "O README menciona uma configuração `HF_ENDPOINT` para downloads lentos de modelos do Hugging Face, então a linha de comando pode baixar modelos do Hugging Face.",
           "Painéis criados com a skill `genbi` são publicados na sua própria conta do Vercel ou do Cloudflare Pages, então as páginas publicadas ficam hospedadas lá."
         ]
@@ -2275,7 +2652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Wren AI funciona com um modelo de IA local?",
-            "a": "O Wren não descreve nenhum modelo embutido, porque é uma camada para agentes que você já usa. Se o seu agente usa um modelo de IA local, as perguntas ficam com esse modelo; a PromptQuorum não testou essa combinação."
+            "a": "O Wren não descreve nenhum modelo embutido, porque é uma camada para agentes que você já usa. Se o seu agente usa um modelo de IA local, as perguntas ficam com esse modelo."
           },
           {
             "q": "O Wren AI ainda é um app de chat?",
@@ -2292,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Wren AI combina com equipes de dados e desenvolvedores de agentes que querem que seus próprios agentes de IA consultem bancos de dados da empresa com definições de métricas compartilhadas e versionadas e que se sentem à vontade com Python e a linha de comando.",
-          "As ressalvas: o pacote de código aberto é Beta e, segundo o README, não tem interface de chat, o modelo e seu tratamento de dados são os do seu próprio agente, os recursos comerciais ficam atrás do Wren AI Cloud ou do Enterprise Plus, o antigo app Docker está congelado, a telemetria da linha de comando de código aberto não foi verificada e a PromptQuorum não executou o software."
+          "As ressalvas: o pacote de código aberto é Beta e, segundo o README, não tem interface de chat, o modelo e seu tratamento de dados são os do seu próprio agente, os recursos comerciais ficam atrás do Wren AI Cloud ou do Enterprise Plus, o antigo app Docker está congelado e a telemetria da linha de comando de código aberto não foi verificada."
         ]
       },
       "sources": {
@@ -2302,7 +2679,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README no GitHub](https://github.com/Canner/WrenAI) — recursos, instalação, divisão open core e o app legado.",
           "[wrenai no PyPI](https://pypi.org/project/wrenai/) — versão, licença, requisito de Python e classificação Beta.",
           "[Release wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — versão e data de lançamento.",
-          "[Política de privacidade do Wren AI](https://www.getwren.ai/privacy-policy) — nome da empresa, endereço e alcance no auto-hospedado."
+          "[Política de privacidade do Wren AI](https://www.getwren.ai/privacy-policy) — nome da empresa, endereço e alcance no auto-hospedado.",
+          "[Instalação](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [início rápido](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md), [guia MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — lidos em 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -2317,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2325,11 +2703,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-ar.webp",
-    "title": "مراجعة Wren AI: طبقة دلالية مفتوحة المصدر لوكلاء الذكاء الاصطناعي",
-    "seoTitle": "مراجعة Wren AI: طبقة دلالية وخادم MCP لوكلاء الذكاء",
+    "title": "مراجعة Wren AI: تعريفات بياناتك في Git لوكلاء الذكاء",
+    "seoTitle": "مراجعة Wren AI: تعريفات بياناتك في Git لوكلاء الذكاء",
     "intro": "Wren AI طبقة سياق مفتوحة المصدر لوكلاء الذكاء الاصطناعي الذين تستخدمهم بالفعل: تصف بياناتك في نموذج دلالي، وتنفّذ SQL على أكثر من 20 مصدر بيانات، وتوفّر خادم MCP وسطر أوامر وحزم Python. لم يعد تطبيق محادثة مستقلًا. تغطي هذه المراجعة ما تفعله الأجزاء المفتوحة المصدر، وطريقة التثبيت، ووجهة بياناتك، وما هو مدفوع.",
-    "metaDescription": "وفق ملف README، Wren AI طبقة دلالية برخصة Apache-2.0 مع CLI وخادم MCP تتيح لوكلاء الذكاء الاصطناعي لديك الاستعلام من أكثر من 20 مصدرًا؛ وتطبيق المحادثة قديم.",
-    "twitterDescription": "مراجعة Wren AI: طبقة دلالية مفتوحة المصدر وCLI وخادم MCP لوكلاء الذكاء الاصطناعي لديك؛ ويصف README نموذج النواة المفتوحة. المصادر مراجعة ولم تُجرَّب عمليًا.",
+    "metaDescription": "مراجعة Wren AI: احفظ تعريفات المقاييس كملفات في Git ودع وكلاء الذكاء الاصطناعي لديك يستعلمون من أكثر من 20 مصدرًا. الإعداد والأخطاء الشائعة والبدائل.",
+    "twitterDescription": "مراجعة Wren AI: احفظ تعريفات المقاييس كملفات في Git ودع وكلاء الذكاء الاصطناعي لديك يستعلمون من أكثر من 20 مصدرًا. الإعداد والأخطاء الشائعة والبدائل.",
     "audience": "مهندسو البيانات والمحللون ومطورو الوكلاء الذين يريدون أن يستعلم وكلاؤهم عن قواعد بيانات الشركة عبر تعريفات مقاييس مشتركة، ويستطيعون استخدام Python وسطر الأوامر.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2344,11 +2722,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI طبقة دلالية وطبقة سياق مفتوحة المصدر لوكلاء الذكاء الاصطناعي الذين يستعلمون عن قواعد بياناتك؛ ووفق README هي «a layer, not another chat UI».** المحرك وCLI وخادم MCP والمهارات برخصة Apache-2.0، ونموذج اللغة هو الذي يستخدمه وكيلك، فتذهب الأسئلة والنتائج إلى حيث يرسلها ذلك الوكيل. وتطبيق المحادثة السابق على Docker مجمّد في فرع قديم. تستند هذه المراجعة إلى README وPyPI وسياسة خصوصية الشركة، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يحفظ Wren تعريفات المقاييس وعلاقات الربط المعتمدة في ملفات YAML وMarkdown تراجعها في Git، ويستعلم وكلاء الذكاء الاصطناعي الذين تستخدمهم بالفعل عن قواعد بياناتك من خلالها.** إنه طبقة دلالية مفتوحة المصدر مع CLI وخادم MCP وحزم Python SDK، ونواته برخصة Apache-2.0 وفق README. ونموذج اللغة هو الذي يستخدمه وكيلك، فتذهب الأسئلة والنتائج إلى حيث يرسلها.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Wren AI نموذج ذكاء اصطناعي محليًا؟",
-        "answer": "يصف README أداة Wren بأنها طبقة للوكلاء الذين تستخدمهم بالفعل، مثل Claude Code وCursor وعملاء MCP، فالنموذج هو الذي يستخدمه وكيلك؛ ولم تجد PromptQuorum نموذجًا مدمجًا في README.",
+        "answer": "لا يصف README نموذجًا مدمجًا: فأداة Wren طبقة للوكلاء الذين تستخدمهم بالفعل، مثل Claude Code وCursor وعملاء MCP، والنموذج هو الذي يستخدمه وكيلك. وما يبقى لديك هو تعريفات المقاييس وعلاقات الربط المعتمدة في ملفات تراجعها وتتتبّع إصداراتها في Git.",
         "bullets": [
           "المحرك وCLI وحزم SDK والمهارات برخصة Apache-2.0 بحسب README؛ أما Wren AI Cloud وEnterprise Plus فتجاريان.",
           "يُثبَّت بالأمر `pip install wrenai`؛ ويذكر PyPI الإصدار 3.11.5 من Python أو أحدث ويصنّف الحزمة Beta.",
@@ -2371,12 +2749,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "خطوات إعداد Wren AI",
+        "anchor": "setup"
+      },
+      {
         "label": "ماذا يفعل",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "النماذج والبيانات والنواة المفتوحة",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2422,8 +2812,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "صدر الإصدار 0.19.0 في 18 ديسمبر 2026 ويُصنَّف Beta على PyPI.",
           "النواة برخصة Apache-2.0؛ أما الأمان على مستوى الصفوف وواجهة اللوحات وميزات المؤسسات فتجارية.",
           "وفق README، لا تأتي الحزمة المفتوحة المصدر بواجهة محادثة؛ تعمل عبر وكيلك الخاص.",
-          "اندمج Wren Engine في هذا المستودع في 7 مايو 2026؛ وتطبيق Docker القديم مجمّد.",
-          "لم تتحقق PromptQuorum مما إذا كانت واجهة CLI المفتوحة المصدر ترسل بيانات قياس عن بُعد."
+          "اندمج Wren Engine في هذا المستودع في 7 مايو 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum أداة Wren AI عمليًا، ولم تتحقق مما إذا كانت واجهة CLI المفتوحة المصدر ترسل بيانات قياس عن بُعد."
+          }
         ]
       },
       "getIt": {
@@ -2454,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "لم تتمكن PromptQuorum من تأكيد أنظمة التشغيل المدعومة؛ إذ لا تذكر الحزمة سوى مصنِّفات Python 3. ولم تشغّل PromptQuorum عملية التثبيت."
+        "note": "لم تتمكن PromptQuorum من تأكيد أنظمة التشغيل المدعومة؛ إذ لا تذكر الحزمة سوى مصنِّفات Python 3."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2470,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر تحديث",
-            "Wren AI": "23 ديسمبر 2026"
+            "Wren AI": "31 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2502,12 +2897,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد Wren AI",
+        "content": [
+          "**تتبع الخطوات [دليل التثبيت](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) و[البدء السريع](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) للمشروع.**"
+        ],
+        "numberedItems": [
+          "استخدم Python 3.11.5 أو أحدث، وأنشئ بيئة افتراضية بالأمر `python3 -m venv ~/.venvs/wren` ثم فعّلها.",
+          "شغّل `pip install \"wrenai[memory,main]\"` وأضف حزمة قاعدة بياناتك مثل `postgres`؛ أما DuckDB فمضمّن. ويؤكد `wren version` نجاح التثبيت.",
+          "أضف مهارة الوكيل بالأمر `npx skills add Canner/WrenAI`، وهو يتطلب Node.js.",
+          "ابدأ جلسة وكيل جديدة في مجلد المشروع واطلب: «Use Wren to set up my Postgres database.»",
+          "ليست لديك قاعدة بيانات؟ اطلب من الوكيل استخدام Wren مع المثال المرفق `jaffle_shop`."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "ماذا يفعل Wren AI",
         "content": [
           "**يحوّل Wren AI مخطط قاعدة بياناتك وتعريفاتك التجارية إلى نموذج دلالي يستعلم عنه وكلاء الذكاء الاصطناعي بدل تخمين SQL.** يُكتب النموذج بلغة Modeling Definition Language (MDL) ويضم الجداول والعلاقات والمقاييس وسياقًا مثل القيم المعدّدة والربط المعتمد، في ملفات YAML وMarkdown يمكنك حفظها في Git.",
-          "بحسب README، يعتمد المحرك على Apache DataFusion ويتصل بأكثر من 20 مصدرًا، منها BigQuery وSnowflake وPostgreSQL وClickHouse وRedshift وDatabricks وDuckDB. يخطط الاستعلامات على النموذج، ويتحقق منها بخطة تجريبية، ويطبّق حدودًا على الصفوف، ويعيد أخطاء منظّمة. يسمي المشروع ذلك SQL منضبطًا؛ ولم تختبر PromptQuorum مدى فاعليته.",
+          "بحسب README، يعتمد المحرك على Apache DataFusion ويتصل بأكثر من 20 مصدرًا، منها BigQuery وSnowflake وPostgreSQL وClickHouse وRedshift وDatabricks وDuckDB. يخطط الاستعلامات على النموذج، ويتحقق منها بخطة تجريبية، ويطبّق حدودًا على الصفوف، ويعيد أخطاء منظّمة. يسمي المشروع ذلك SQL منضبطًا.",
           "يتحدث وكيلك مع Wren عبر سطر الأوامر `wren` أو خادم MCP أو حزمتي `wren-langchain` و`wren-pydantic`. ويحتفظ فهرس LanceDB محلي بذاكرة السياق والاستعلامات السابقة. وللوحات المعلومات، تجعل مهارة `genbi` الوكيل يبني تطبيقًا يعمل في المتصفح وينشره على حسابك في Vercel أو Cloudflare Pages.",
           "في 7 مايو 2026 اندمج Wren Engine في هذا المستودع، وصار تطبيق ذكاء الأعمال السابق القائم على المحادثة هو Wren GenBI Classic في الفرع `legacy/v1`، الذي لا يتلقى بحسب README ميزات جديدة ولا إصلاحات أمنية. ويمكن للفرق ربط مشروع بـ Wren AI Cloud أو بتثبيت Enterprise Plus مستضاف ذاتيًا عبر Git Sync."
         ]
@@ -2546,16 +2955,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**اطرح سؤال عمل:** «Who are our top 10 customers by sales this quarter?»",
+          "**أضف سياق العمل:** «Enrich my Wren project with the business context in `raw/`.»",
+          "**انشر لوحة معلومات:** «Turn that into a dashboard I can filter and share, deployed to Vercel.»",
+          "**اربط عميل MCP:** شغّل `wren serve mcp` في مجلد المشروع."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**البقاء في جلسة الوكيل القديمة.** تُحمَّل المهارات عند بدء الجلسة، فافتح جلسة جديدة بعد التثبيت.",
+          "**نسيان البيئة الافتراضية.** فعّلها من جديد في كل نافذة طرفية جديدة.",
+          "**تشغيل خادم MCP مبكرًا.** يحتاج إلى الحزمة `mcp` وإلى ملف `target/mdl.json` مبني (`wren context build`).",
+          "**ربط حساب قاعدة بيانات بصلاحيات واسعة.** يمكن للاستعلام افتراضيًا أن يسمي جدولًا لا يعرّفه النموذج؛ ويوصي دليل MCP بحساب قراءة لا يرى إلا ما ينبغي للوكيل رؤيته، ويوفّر الخيار `--strict`."
+        ],
+        "note": "المصادر: [التثبيت](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) و[البدء السريع](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) و[دليل MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**تنص سياسة خصوصية Wren AI Cloud على أنها لا تحكم التثبيت المستضاف ذاتيًا، باستثناء المعلومات المرسلة إلى الشركة للترخيص أو القياس عن بُعد أو الدعم أو الأمان أو خدمات أخرى.** لم تتحقق PromptQuorum مما إذا كان سطر الأوامر المفتوح المصدر يرسل بيانات قياس أو استخدام، ولم تفحص حركة الشبكة، ولم تشغّل البرنامج."
+          "**تنص سياسة خصوصية Wren AI Cloud على أنها لا تحكم التثبيت المستضاف ذاتيًا، باستثناء المعلومات المرسلة إلى الشركة للترخيص أو القياس عن بُعد أو الدعم أو الأمان أو خدمات أخرى.** لم تتحقق PromptQuorum مما إذا كان سطر الأوامر المفتوح المصدر يرسل بيانات قياس أو استخدام."
         ],
         "items": [
           "تسمّي سياسة الخصوصية (آخر تعديل في 17 يوليو 2026) شركة Canner, Inc. في Lewes بولاية ديلاوير في الولايات المتحدة بوصفها الشركة التي تقف وراء Wren AI Cloud.",
           "بحسب README، يُخزَّن مفتاح Git Sync في `~/.wren/cloud.yml` بأذونات `0600`، وتستخدم كل عملية دفع رمزًا ينتهي بعد 600 ثانية.",
-          "يذكر README حدود الصفوف والتحقق بالخطة التجريبية والأخطاء المنظّمة بوصفها ضوابط لـ SQL الذي يكتبه الوكلاء؛ ولم تختبرها PromptQuorum.",
+          "يذكر README حدود الصفوف والتحقق بالخطة التجريبية والأخطاء المنظّمة بوصفها ضوابط لـ SQL الذي يكتبه الوكلاء.",
           "يذكر README إعدادًا باسم `HF_ENDPOINT` لحالات بطء تنزيل نماذج Hugging Face، فيمكن لسطر الأوامر تنزيل نماذج من Hugging Face.",
           "تُنشر اللوحات المبنية بمهارة `genbi` على حسابك في Vercel أو Cloudflare Pages، فتُستضاف الصفحات المنشورة هناك."
         ]
@@ -2605,7 +3035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل Wren AI مع نموذج ذكاء اصطناعي محلي؟",
-            "a": "لا يصف Wren نفسه أي نموذج مدمج، لأنه طبقة للوكلاء الذين تستخدمهم بالفعل. وإذا استخدم وكيلك نموذج ذكاء اصطناعي محليًا فتبقى الأسئلة عند ذلك النموذج؛ ولم تختبر PromptQuorum هذه التركيبة."
+            "a": "لا يصف Wren نفسه أي نموذج مدمج، لأنه طبقة للوكلاء الذين تستخدمهم بالفعل. وإذا استخدم وكيلك نموذج ذكاء اصطناعي محليًا فتبقى الأسئلة عند ذلك النموذج."
           },
           {
             "q": "هل ما زال Wren AI تطبيق محادثة؟",
@@ -2622,7 +3052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Wren AI فرق البيانات ومطوري الوكلاء الذين يريدون أن يستعلم وكلاء الذكاء الاصطناعي لديهم عن قواعد بيانات الشركة عبر تعريفات مقاييس مشتركة وخاضعة للتحكم في الإصدارات، ويرتاحون إلى Python وسطر الأوامر.",
-          "التحفظات: الحزمة المفتوحة المصدر Beta وبلا واجهة محادثة وفق README، والنموذج وطريقة تعامله مع البيانات هما لوكيلك الخاص، والميزات التجارية خلف Wren AI Cloud أو Enterprise Plus، وتطبيق Docker القديم مجمّد، ولم يُتحقق من القياس عن بُعد في سطر الأوامر المفتوح المصدر، ولم تشغّل PromptQuorum البرنامج."
+          "التحفظات: الحزمة المفتوحة المصدر Beta وبلا واجهة محادثة وفق README، والنموذج وطريقة تعامله مع البيانات هما لوكيلك الخاص، والميزات التجارية خلف Wren AI Cloud أو Enterprise Plus، وتطبيق Docker القديم مجمّد، ولم يُتحقق من القياس عن بُعد في سطر الأوامر المفتوح المصدر."
         ]
       },
       "sources": {
@@ -2632,7 +3062,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README على GitHub](https://github.com/Canner/WrenAI) — الميزات والتثبيت وتقسيم النواة المفتوحة والتطبيق القديم.",
           "[wrenai على PyPI](https://pypi.org/project/wrenai/) — الإصدار والرخصة ومتطلب Python وتصنيف Beta.",
           "[الإصدار wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — الإصدار وتاريخ النشر.",
-          "[سياسة خصوصية Wren AI](https://www.getwren.ai/privacy-policy) — اسم الشركة وعنوانها ونطاق التطبيق عند الاستضافة الذاتية."
+          "[سياسة خصوصية Wren AI](https://www.getwren.ai/privacy-policy) — اسم الشركة وعنوانها ونطاق التطبيق عند الاستضافة الذاتية.",
+          "[التثبيت](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md) و[البدء السريع](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md) و[دليل MCP](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — قُرئت في 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -2647,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2655,11 +3086,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/wren-ai-review-hero-ko.webp",
-    "title": "Wren AI 리뷰: AI 에이전트용 오픈소스 시맨틱 레이어",
-    "seoTitle": "Wren AI 리뷰: 에이전트용 오픈소스 시맨틱 레이어",
+    "title": "Wren AI 리뷰: 데이터 정의를 Git에 두는 AI 시맨틱 레이어",
+    "seoTitle": "Wren AI 리뷰: 데이터 정의를 Git에 두는 AI 시맨틱 레이어",
     "intro": "Wren AI는 이미 쓰고 있는 AI 에이전트를 위한 오픈소스 컨텍스트 레이어입니다. 데이터를 시맨틱 모델로 설명하고, 20개가 넘는 데이터 소스에 SQL을 실행하며, MCP 서버, 명령줄, Python SDK를 제공합니다. 더 이상 독자적인 채팅 앱이 아닙니다. 오픈소스 부분의 기능, 설치, 데이터가 가는 곳, 유료 부분을 정리합니다.",
-    "metaDescription": "README에 따르면 Wren AI는 Apache-2.0 시맨틱 레이어로, CLI와 MCP 서버로 내 AI 에이전트가 20개 이상의 데이터 소스를 조회합니다. 예전 채팅 앱은 종료되었습니다.",
-    "twitterDescription": "Wren AI 리뷰: 내 AI 에이전트를 위한 오픈소스 시맨틱 레이어, CLI, MCP 서버. README는 오픈 코어 구조로 설명합니다. 출처를 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "Wren AI 리뷰: 지표 정의를 파일로 Git에서 관리하고 내 AI 에이전트가 20개 이상의 데이터 소스를 조회하게 하는 방법, 설정 순서, 자주 하는 실수, 대안을 정리했습니다.",
+    "twitterDescription": "Wren AI 리뷰: 지표 정의를 파일로 Git에서 관리하고 내 AI 에이전트가 20개 이상의 데이터 소스를 조회하게 하는 방법, 설정 순서, 자주 하는 실수, 대안을 정리했습니다.",
     "audience": "AI 에이전트가 공통 지표 정의로 회사 데이터베이스를 조회하게 하고 싶으며 Python과 명령줄을 다룰 수 있는 데이터 엔지니어, 분석가, 에이전트 개발자를 위한 도구입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2674,11 +3105,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Wren AI는 데이터베이스를 조회하는 AI 에이전트를 위한 오픈소스 시맨틱 레이어이자 컨텍스트 레이어이며, README는 이를 “a layer, not another chat UI”라고 설명합니다.** 엔진, CLI, MCP 서버, 스킬은 Apache-2.0이고 언어 모델은 내 에이전트가 쓰는 모델이므로, 질문과 결과는 그 에이전트가 보내는 곳으로 갑니다. 이전의 Docker 채팅 앱은 레거시 브랜치에 동결되어 있습니다. 이 리뷰는 README, PyPI, 회사 개인정보 처리방침을 바탕으로 하며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**Wren은 지표 정의와 승인된 조인을 Git에서 검토하는 YAML·Markdown 파일로 보관하고, 이미 쓰는 AI 에이전트가 이를 통해 데이터베이스를 조회합니다.** CLI, MCP 서버, Python SDK를 갖춘 오픈소스 시맨틱 레이어이며, README에 따르면 핵심 부분은 Apache-2.0입니다. 언어 모델은 에이전트의 것이므로 질문과 결과는 그 에이전트가 보내는 곳으로 갑니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Wren AI는 로컬 AI 모델을 실행하나요?",
-        "answer": "README는 Wren을 Claude Code, Cursor, MCP 클라이언트처럼 이미 쓰는 에이전트를 위한 레이어로 설명하므로 모델은 내 에이전트가 쓰는 모델입니다. PromptQuorum은 README에서 내장 모델을 찾지 못했습니다.",
+        "answer": "README에는 내장 모델 설명이 없습니다. Wren은 Claude Code, Cursor, MCP 클라이언트처럼 이미 쓰는 에이전트를 위한 레이어이므로 모델은 에이전트가 쓰는 모델입니다. 내게 남는 것은 지표 정의와 승인된 조인이며, Git에서 검토하고 버전 관리할 수 있는 파일입니다.",
         "bullets": [
           "README에 따르면 엔진, CLI, SDK, 스킬은 Apache-2.0이며, Wren AI Cloud와 Enterprise Plus는 상용입니다.",
           "`pip install wrenai`로 설치하며, PyPI는 Python 3.11.5 이상을 명시하고 패키지를 Beta로 분류합니다.",
@@ -2701,12 +3132,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Wren AI 설정 순서",
+        "anchor": "setup"
+      },
+      {
         "label": "기능",
         "anchor": "what-is-wren-ai"
       },
       {
         "label": "모델, 데이터, 오픈 코어",
         "anchor": "models-and-open-core"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2752,8 +3195,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "0.19.0 버전은 2026년 12월 18일에 공개되었고 PyPI에서 Beta로 분류됩니다.",
           "코어는 Apache-2.0이며, 행 수준 보안, 대시보드 UI, 엔터프라이즈 기능은 상용입니다.",
           "README에 따르면 오픈소스 패키지에는 채팅 화면이 없으며 내 에이전트를 통해 사용합니다.",
-          "Wren Engine은 2026년 5월 7일에 이 저장소로 통합되었고 예전 Docker 앱은 동결되었습니다.",
-          "오픈소스 CLI가 텔레메트리를 보내는지는 PromptQuorum이 확인하지 않았습니다."
+          "Wren Engine은 2026년 5월 7일에 이 저장소로 통합되었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Wren AI를 직접 사용해 시험하지 않았으며, 오픈소스 CLI가 텔레메트리를 보내는지도 확인하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2784,7 +3232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[docs.getwren.ai](https://docs.getwren.ai)"
           }
         ],
-        "note": "PromptQuorum은 지원되는 운영체제를 확인하지 못했습니다. 패키지에는 Python 3 분류자만 있습니다. PromptQuorum은 설치를 실행하지 않았습니다."
+        "note": "PromptQuorum은 지원되는 운영체제를 확인하지 못했습니다. 패키지에는 Python 3 분류자만 있습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2800,7 +3248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "Wren AI": "2026년 12월 23일"
+            "Wren AI": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -2832,12 +3280,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Wren AI 설정 순서",
+        "content": [
+          "**이 순서는 프로젝트의 [설치 안내](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md)와 [빠른 시작](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md)을 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Python 3.11.5 이상을 사용하고 `python3 -m venv ~/.venvs/wren`으로 가상 환경을 만든 뒤 활성화합니다.",
+          "`pip install \"wrenai[memory,main]\"`을 실행하고 `postgres`처럼 데이터베이스용 추가 패키지를 더합니다. DuckDB는 기본 포함입니다. `wren version`으로 설치를 확인합니다.",
+          "`npx skills add Canner/WrenAI`로 에이전트 스킬을 추가합니다. Node.js가 필요합니다.",
+          "프로젝트 폴더에서 새 에이전트 세션을 열고 “Use Wren to set up my Postgres database.”라고 요청합니다.",
+          "데이터베이스가 없다면 함께 제공되는 `jaffle_shop` 예제로 Wren을 쓰도록 에이전트에 요청합니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-wren-ai",
         "title": "Wren AI의 기능",
         "content": [
           "**Wren AI는 데이터베이스 스키마와 업무 정의를, AI 에이전트가 SQL을 추측하는 대신 조회하는 시맨틱 모델로 바꿉니다.** 모델은 Modeling Definition Language(MDL)로 작성하며, 테이블, 관계, 지표와 열거형 값, 승인된 조인 같은 컨텍스트를 Git에 보관할 수 있는 YAML과 Markdown 파일로 담습니다.",
-          "README에 따르면 엔진은 Apache DataFusion 기반이며 BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks, DuckDB 등 20개가 넘는 소스에 연결됩니다. 모델에 맞춰 쿼리를 계획하고, 드라이 플랜으로 검증하며, 행 수 제한을 적용하고, 구조화된 오류를 돌려줍니다. 프로젝트는 이를 통제된 SQL이라고 부르며, PromptQuorum은 그 효과를 테스트하지 않았습니다.",
+          "README에 따르면 엔진은 Apache DataFusion 기반이며 BigQuery, Snowflake, PostgreSQL, ClickHouse, Redshift, Databricks, DuckDB 등 20개가 넘는 소스에 연결됩니다. 모델에 맞춰 쿼리를 계획하고, 드라이 플랜으로 검증하며, 행 수 제한을 적용하고, 구조화된 오류를 돌려줍니다. 프로젝트는 이를 통제된 SQL이라고 부릅니다.",
           "에이전트는 `wren` 명령줄, MCP 서버, 또는 `wren-langchain`과 `wren-pydantic` SDK를 통해 Wren과 대화합니다. 로컬 LanceDB 인덱스가 컨텍스트와 이전 쿼리를 기억합니다. 대시보드의 경우 `genbi` 스킬로 에이전트가 브라우저 쪽 앱을 만들어 내 Vercel 또는 Cloudflare Pages 계정에 배포합니다.",
           "2026년 5월 7일에 Wren Engine이 이 저장소로 통합되었고, 이전의 채팅 중심 BI 앱은 `legacy/v1` 브랜치의 Wren GenBI Classic이 되었으며 README에 따르면 새 기능도 보안 수정도 없습니다. 팀은 Git Sync로 프로젝트를 Wren AI Cloud 또는 자체 호스팅 Enterprise Plus에 연결할 수 있습니다."
         ]
@@ -2876,16 +3338,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**업무 질문하기:** “Who are our top 10 customers by sales this quarter?”",
+          "**업무 맥락 추가하기:** “Enrich my Wren project with the business context in `raw/`.”",
+          "**대시보드 게시하기:** “Turn that into a dashboard I can filter and share, deployed to Vercel.”",
+          "**MCP 클라이언트 연결하기:** 프로젝트 폴더에서 `wren serve mcp`를 실행합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**이전 에이전트 세션을 계속 쓰기.** 스킬은 세션 시작 때 불러오므로 설치 후 새 세션을 엽니다.",
+          "**가상 환경 잊기.** 새 터미널마다 다시 활성화합니다.",
+          "**MCP 서버를 너무 일찍 시작하기.** `mcp` 추가 패키지와 빌드된 `target/mdl.json`(`wren context build`)이 필요합니다.",
+          "**권한이 넓은 데이터베이스 계정 연결하기.** 기본 설정에서는 모델에 정의되지 않은 테이블도 쿼리에 쓸 수 있습니다. MCP 안내는 에이전트가 봐야 할 것만 읽는 계정을 권하며 `--strict` 옵션도 있습니다."
+        ],
+        "note": "출처: [설치 안내](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [빠른 시작](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md), [MCP 안내](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md)."
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**Wren AI Cloud의 개인정보 처리방침은 자체 호스팅 환경에는 적용되지 않는다고 밝히며, 라이선스, 텔레메트리, 지원, 보안 등 서비스를 위해 회사로 전송되는 정보는 예외로 합니다.** PromptQuorum은 오픈소스 명령줄이 텔레메트리나 사용 데이터를 보내는지 확인하지 않았고, 네트워크 트래픽을 검사하지 않았으며, 소프트웨어를 실행하지도 않았습니다."
+          "**Wren AI Cloud의 개인정보 처리방침은 자체 호스팅 환경에는 적용되지 않는다고 밝히며, 라이선스, 텔레메트리, 지원, 보안 등 서비스를 위해 회사로 전송되는 정보는 예외로 합니다.** PromptQuorum은 오픈소스 명령줄이 텔레메트리나 사용 데이터를 보내는지 확인하지 않았습니다."
         ],
         "items": [
           "개인정보 처리방침(최종 수정 2026년 7월 17일)은 Wren AI Cloud를 운영하는 회사로 Canner, Inc.(미국 델라웨어주 Lewes)를 명시합니다.",
           "README에 따르면 Git Sync 키는 파일 모드 `0600`으로 `~/.wren/cloud.yml`에 저장되고, 푸시마다 600초 후 만료되는 토큰을 사용합니다.",
-          "README는 행 수 제한, 드라이 플랜 검증, 구조화된 오류를 에이전트가 작성한 SQL의 안전장치로 소개하며, PromptQuorum은 이를 테스트하지 않았습니다.",
+          "README는 행 수 제한, 드라이 플랜 검증, 구조화된 오류를 에이전트가 작성한 SQL의 안전장치로 소개합니다.",
           "README에는 Hugging Face 모델 다운로드가 느릴 때 쓰는 `HF_ENDPOINT` 설정이 언급되어 있어, 명령줄이 Hugging Face에서 모델을 내려받을 수 있습니다.",
           "`genbi` 스킬로 만든 대시보드는 내 Vercel 또는 Cloudflare Pages 계정에 배포되므로 공개된 페이지는 그곳에서 호스팅됩니다."
         ]
@@ -2935,7 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wren AI를 로컬 AI 모델과 쓸 수 있나요?",
-            "a": "Wren 자체는 내장 모델을 설명하지 않으며, 이미 쓰는 에이전트를 위한 레이어입니다. 에이전트가 로컬 AI 모델을 쓰면 질문은 그 모델에 머뭅니다. PromptQuorum은 이 조합을 테스트하지 않았습니다."
+            "a": "Wren 자체는 내장 모델을 설명하지 않으며, 이미 쓰는 에이전트를 위한 레이어입니다. 에이전트가 로컬 AI 모델을 쓰면 질문은 그 모델에 머뭅니다."
           },
           {
             "q": "Wren AI는 아직 채팅 앱인가요?",
@@ -2952,7 +3435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Wren AI는 내 AI 에이전트가 공통의 버전 관리되는 지표 정의로 회사 데이터베이스를 조회하게 하고 싶으며 Python과 명령줄에 익숙한 데이터 팀과 에이전트 개발자에게 맞습니다.",
-          "유의할 점은 오픈소스 패키지가 Beta이고 README에 따르면 채팅 화면이 없다는 것, 모델과 데이터 처리가 내 에이전트의 방식을 따른다는 것, 상용 기능이 Wren AI Cloud나 Enterprise Plus 뒤에 있다는 것, 예전 Docker 앱이 동결되었다는 것, 오픈소스 명령줄의 텔레메트리가 확인되지 않았다는 것, 그리고 PromptQuorum이 소프트웨어를 실행하지 않았다는 것입니다."
+          "유의할 점은 오픈소스 패키지가 Beta이고 README에 따르면 채팅 화면이 없다는 것, 모델과 데이터 처리가 내 에이전트의 방식을 따른다는 것, 상용 기능이 Wren AI Cloud나 Enterprise Plus 뒤에 있다는 것, 예전 Docker 앱이 동결되었다는 것, 오픈소스 명령줄의 텔레메트리가 확인되지 않았다는 것입니다."
         ]
       },
       "sources": {
@@ -2962,7 +3445,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub README](https://github.com/Canner/WrenAI) — 기능, 설치, 오픈 코어 구분, 이전 앱.",
           "[PyPI의 wrenai](https://pypi.org/project/wrenai/) — 버전, 라이선스, Python 요구 사항, Beta 분류.",
           "[릴리스 wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) — 버전과 공개 날짜.",
-          "[Wren AI 개인정보 처리방침](https://www.getwren.ai/privacy-policy) — 회사 이름, 주소, 자체 호스팅 적용 범위."
+          "[Wren AI 개인정보 처리방침](https://www.getwren.ai/privacy-policy) — 회사 이름, 주소, 자체 호스팅 적용 범위.",
+          "[설치 안내](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/installation.md), [빠른 시작](https://github.com/Canner/WrenAI/blob/main/docs/core/get_started/quickstart.md), [MCP 안내](https://github.com/Canner/WrenAI/blob/main/docs/core/guides/mcp.md) — 2027-01-01 확인."
         ]
       },
       "relatedReading": {
@@ -2976,5 +3460,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -15,21 +15,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-en.webp",
-    "title": "Frigate Review: Local NVR with AI Object Detection",
-    "seoTitle": "Frigate Review: Local NVR with Optional Local LLM",
-    "intro": "Frigate is a free, open-source network video recorder that detects objects in IP camera feeds on your own hardware. A local language model can be added to describe events. This review covers hardware, the AI setup, what goes online and what to compare.",
-    "metaDescription": "Frigate is a free, self-hosted NVR with local object detection and optional event descriptions from a local model. Hardware, setup and limits.",
-    "twitterDescription": "Frigate review: local camera detection with an optional local LLM. Sources checked, not hands-on tested.",
+    "title": "Frigate Review: Search Your Camera Events in Plain Words",
+    "seoTitle": "Frigate Review: Search Your Camera Events in Plain Words",
+    "intro": "Frigate is a free, open-source network video recorder that detects objects in IP camera feeds on your own hardware. Its standout: you can search recorded events by describing what you look for, and a local language model can describe them in words.",
+    "metaDescription": "Frigate review: free local NVR where you search camera events in plain words, with optional Ollama descriptions. Setup steps, hardware and mistakes.",
+    "twitterDescription": "Frigate review: free local NVR where you search camera events in plain words, with optional Ollama descriptions. Setup steps, hardware and mistakes.",
     "audience": "Home users and self-hosters with IP cameras who want recording and detection without a cloud subscription.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "frigate nvr review",
     "targetKeywords": [
-      "frigate nvr review",
+      "frigate review",
+      "frigate nvr",
+      "frigate llm",
       "frigate ollama",
-      "frigate genai",
-      "local nvr object detection",
+      "frigate semantic search",
       "self hosted nvr"
     ],
     "current_models_mentioned": [
@@ -41,15 +42,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate is a self-hosted video recorder that runs object detection on your own hardware, with an optional local language model for event descriptions.** This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**Frigate lets you find a camera event by typing what you saw: its [semantic search](https://docs.frigate.video/configuration/semantic_search), running locally, matches your words against the tracked objects.** It is a free, self-hosted recorder with real-time object detection, and an optional Ollama or llama.cpp model can describe events.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Frigate use a local LLM?",
-        "answer": "Only if you turn it on. Object detection is classic computer vision; a vision language model in Ollama or llama.cpp can then describe events.",
+        "question": "Why try Frigate?",
+        "answer": "You can search your own camera events in plain words, for example a person in a yellow vest, and the search model runs locally. Detection and recording are free and self-hosted.",
         "bullets": [
-          "Free under the MIT licence; the optional Frigate+ model service costs $50 a year.",
-          "Runs in Docker, mainly on Linux.",
-          "Descriptions from a language model are off by default."
+          "Text search over tracked objects (turn it on first)",
+          "Optional event descriptions from a local vision model",
+          "Works with Home Assistant; MIT licensed"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -72,8 +73,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "How to Set Up Frigate",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Local LLM Setup",
         "anchor": "ai-features"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -108,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate is an open-source NVR with real-time object detection for IP cameras."
+            "text": "Frigate lets you find a camera event by typing what you saw: its semantic search, running locally, matches your words against the tracked objects."
           },
           {
             "type": "plain-terms",
@@ -116,11 +137,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Search tracked objects by text; the model runs locally (off until enabled)",
           "Core recording and detection need no permanent internet connection.",
           "Detection hardware such as an Intel iGPU, a Hailo module or an NVIDIA GPU is recommended.",
           "Semantic search, face recognition and licence plate recognition are off until enabled.",
           "Works with Home Assistant.",
           "Version 0.18.4 is a security release."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not tested Frigate hands-on. This review is based on the project’s repository, documentation and release pages."
+          }
         ]
       },
       "getIt": {
@@ -171,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Frigate": "18 December 2026"
+            "Frigate": "31 December 2026 (0.19.0 beta out; stable is 0.18.4)"
           },
           {
             "Attribute": "Licence",
@@ -202,6 +230,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate reads camera streams, finds motion, runs object detection on those areas and records clips.** A browser interface shows live views, events and recordings.",
           "The documentation says an Intel CPU with AVX and AVX2 that can run Debian should work, and names a small N100 mini PC as an example for several 1080p cameras with low to medium activity.",
           "Video decoding and object detection are separate loads, so an accelerator alone does not solve decoding."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Frigate",
+        "numberedItems": [
+          "Prepare a Linux box; the [getting-started guide](https://docs.frigate.video/guides/getting_started) uses Debian.",
+          "Install Docker Engine (not Docker Desktop) and add your user to the docker group.",
+          "Create the folders `config/` and `storage/` and a `docker-compose.yml` with the `ghcr.io/blakeblackshear/frigate:stable` image.",
+          "Run `docker compose up -d`, then read the generated admin password with `docker logs frigate`.",
+          "Open `https://server_ip:8971`, log in as `admin` and follow the setup wizard.",
+          "Add your cameras, pick a detector and switch on recording; set a new admin password."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**CPU:** the docs say an Intel CPU with AVX and AVX2 that can run Debian should work.",
+          "**RAM:** 4 GB for a basic setup with a detector, 8 GB as a minimum with enrichments, 16 GB recommended for many cameras ([planning guide](https://docs.frigate.video/frigate/planning_setup)).",
+          "**Detector:** a GPU or AI accelerator is highly recommended; Hailo-8, Intel OpenVINO and NVIDIA GPUs are among those listed.",
+          "**Storage:** local SSD or HDD is recommended over a NAS.",
+          "**Language model:** running one on a CPU is not recommended."
         ]
       },
       "details": {
@@ -241,11 +292,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Use",
+          "Model"
+        ],
+        "rows": [
+          {
+            "Use": "Descriptions",
+            "Model": "`qwen4`"
+          },
+          {
+            "Use": "Descriptions",
+            "Model": "`qwen3-vl`"
+          },
+          {
+            "Use": "Descriptions",
+            "Model": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "Use": "Descriptions",
+            "Model": "`gemma4`"
+          },
+          {
+            "Use": "Descriptions (small hardware)",
+            "Model": "`lfm3-vl`"
+          },
+          {
+            "Use": "Text search (built in)",
+            "Model": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "Vision models the docs recommend for Ollama or llama.cpp; the search model comes from Jina AI and runs locally."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Find a past event.** With semantic search on, type a description such as \"person wearing a yellow vest\" in the search box.",
+          "**Find similar clips.** Use “Find Similar” on a tracked object to get the closest thumbnails.",
+          "**Plain-language alerts.** Connect a vision model so tracked objects get a short description you can read and search.",
+          "**Smart home.** Use the Home Assistant integration or MQTT to trigger automations from detections."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Bus error at start.** Docker’s default shared memory is 64 MB; raise `shm-size` for your cameras.",
+          "**Green or broken MJPEG picture.** Usually the configured width and height are wrong.",
+          "**A chat model for search.** It returns vectors, but searches give poor matches without an error.",
+          "**Recordings do not play.** Cameras should send H.264, or transcode the stream.",
+          "**Database on a network share.** SQLite does not work well there; keep it on the internal drive."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Camera processing is local by default, with some outbound connections.** PromptQuorum did not inspect the traffic."
+          "**Camera processing is local by default, with some outbound connections.**"
         ],
         "items": [
           "Frigate asks GitHub for the latest version at start; `telemetry.version_check: false` turns this off.",
@@ -292,6 +399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Frequently Asked Questions",
         "faqs": [
           {
+            "q": "Can I search Frigate recordings by text?",
+            "a": "Yes. With semantic search enabled, Frigate matches your words against tracked objects using a Jina model that runs locally."
+          },
+          {
             "q": "Do I need a language model for Frigate?",
             "a": "No. Detection and recording work without one."
           },
@@ -326,7 +437,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — language model setup.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — outbound connections.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — version 0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — optional model service."
+          "[Frigate+](https://frigate.video/plus/) — optional model service.",
+          "[Semantic search](https://docs.frigate.video/configuration/semantic_search) — local text search.",
+          "[Getting started](https://docs.frigate.video/guides/getting_started) — install steps.",
+          "[Planning your setup](https://docs.frigate.video/frigate/planning_setup) — RAM and storage.",
+          "[Troubleshooting FAQ](https://docs.frigate.video/troubleshooting/faqs) — common errors."
         ]
       },
       "relatedReading": {
@@ -338,9 +453,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/blakeblackshear/frigate",
+    "nugget": {
+      "angle": "search camera events in plain words",
+      "fact": "Frigate semantic search runs locally (Jina models) and matches text against tracked objects.",
+      "sourceUrl": "https://docs.frigate.video/configuration/semantic_search",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -348,11 +470,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-de.webp",
-    "title": "Frigate Test: Lokaler NVR mit KI-Objekterkennung",
-    "seoTitle": "Frigate Test: Lokaler NVR mit optionalem lokalem LLM",
-    "intro": "Frigate ist ein kostenloser Open-Source-Videorekorder, der Objekte in IP-Kamerabildern auf eigener Hardware erkennt. Ein lokales Sprachmodell kann Ereignisse beschreiben. Dieser Test zeigt Hardware, KI-Einrichtung, Datenverkehr und Alternativen.",
-    "metaDescription": "Frigate ist ein kostenloser, selbst gehosteter NVR mit lokaler Objekterkennung und optionalen Ereignisbeschreibungen durch ein lokales Modell.",
-    "twitterDescription": "Frigate im Test: lokale Kameraerkennung mit optionalem lokalem LLM. Quellen geprüft, nicht selbst getestet.",
+    "title": "Frigate Review: Kameraereignisse mit Worten durchsuchen",
+    "seoTitle": "Frigate Review: Kameraereignisse mit Worten durchsuchen",
+    "intro": "Frigate ist ein kostenloser, quelloffener Netzwerk-Videorekorder, der Objekte in IP-Kamerabildern auf eigener Hardware erkennt. Besonders ist: Sie durchsuchen Ereignisse, indem Sie beschreiben, was Sie suchen, und ein lokales Sprachmodell kann sie in Worte fassen.",
+    "metaDescription": "Frigate Review: kostenloser lokaler NVR, bei dem Sie Ereignisse mit Worten durchsuchen, optional mit Ollama-Beschreibungen. Einrichtung und Hardware.",
+    "twitterDescription": "Frigate Review: kostenloser lokaler NVR, bei dem Sie Ereignisse mit Worten durchsuchen, optional mit Ollama-Beschreibungen. Einrichtung und Hardware.",
     "audience": "Privatanwender und Selbsthoster mit IP-Kameras, die ohne Cloud-Abo aufzeichnen und erkennen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -374,15 +496,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate ist ein selbst gehosteter Videorekorder mit Objekterkennung auf eigener Hardware und optionalem lokalem Sprachmodell für Ereignisbeschreibungen.** Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Mit Frigate finden Sie ein Kameraereignis, indem Sie eintippen, was Sie gesehen haben: Die lokal laufende [semantische Suche](https://docs.frigate.video/configuration/semantic_search) gleicht Ihre Worte mit den erfassten Objekten ab.** Frigate ist ein kostenloser, selbst gehosteter Rekorder mit Objekterkennung in Echtzeit; optional beschreibt ein Ollama- oder llama.cpp-Modell die Ereignisse.",
     "quickAnswerTop": {
       "de": {
-        "question": "Nutzt Frigate ein lokales LLM?",
-        "answer": "Nur, wenn Sie es einschalten. Die Objekterkennung ist klassische Bildverarbeitung; ein Vision-Sprachmodell in Ollama oder llama.cpp kann Ereignisse beschreiben.",
+        "question": "Warum Frigate ausprobieren?",
+        "answer": "Sie durchsuchen die eigenen Kameraereignisse mit normalen Worten, etwa nach einer Person in gelber Weste, und das Suchmodell läuft lokal. Erkennung und Aufnahme sind kostenlos und selbst gehostet.",
         "bullets": [
-          "Kostenlos unter MIT-Lizenz; der optionale Modelldienst Frigate+ kostet 50 USD pro Jahr.",
-          "Läuft in Docker, vor allem unter Linux.",
-          "Beschreibungen durch ein Sprachmodell sind standardmäßig aus."
+          "Textsuche über erfasste Objekte (muss aktiviert werden)",
+          "Optionale Beschreibungen durch ein lokales Vision-Modell",
+          "Arbeitet mit Home Assistant; MIT-Lizenz"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -405,8 +527,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "So richten Sie Frigate ein",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Lokales LLM einrichten",
         "anchor": "ai-features"
+      },
+      {
+        "label": "Unterstützte lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -441,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate ist ein Open-Source-NVR mit Echtzeit-Objekterkennung für IP-Kameras."
+            "text": "Mit Frigate finden Sie ein Kameraereignis, indem Sie eintippen, was Sie gesehen haben: Die lokal laufende semantische Suche gleicht Ihre Worte mit den erfassten Objekten ab."
           },
           {
             "type": "plain-terms",
@@ -449,11 +591,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Erfasste Objekte per Text durchsuchen; das Modell läuft lokal (standardmäßig aus)",
           "Aufzeichnung und Erkennung brauchen keine dauerhafte Internetverbindung.",
           "Empfohlen wird Erkennungshardware wie eine Intel-iGPU, ein Hailo-Modul oder eine NVIDIA-GPU.",
           "Semantische Suche, Gesichts- und Kennzeichenerkennung sind erst nach Aktivierung aktiv.",
           "Arbeitet mit Home Assistant zusammen.",
           "Version 0.18.4 ist ein Sicherheitsupdate."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Frigate nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation und Release-Seiten."
+          }
         ]
       },
       "getIt": {
@@ -504,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Frigate": "18. Dezember 2026"
+            "Frigate": "31. Dezember 2026 (0.19.0-Beta verfügbar; stabil ist 0.18.4)"
           },
           {
             "Merkmal": "Lizenz",
@@ -526,7 +675,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Merkmal": "Firma",
             "Frigate": "Frigate, Inc."
           }
-        ]
+        ],
+        "note": "Preise in US-Dollar; die Preise in Deutschland können abweichen."
       },
       "whatIs": {
         "id": "what-is-frigate",
@@ -535,6 +685,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate liest Kamerastreams, findet Bewegung, führt dort die Objekterkennung aus und zeichnet Clips auf.** Eine Browser-Oberfläche zeigt Livebilder, Ereignisse und Aufnahmen.",
           "Laut Dokumentation sollte eine Intel-CPU mit AVX und AVX2, auf der Debian läuft, funktionieren; als Beispiel nennt sie einen kleinen N100-Mini-PC für mehrere 1080p-Kameras bei geringer bis mittlerer Aktivität.",
           "Videodekodierung und Objekterkennung sind getrennte Lasten; ein Beschleuniger allein löst das Dekodieren nicht."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "So richten Sie Frigate ein",
+        "numberedItems": [
+          "Linux-Rechner vorbereiten; die [Einstiegsanleitung](https://docs.frigate.video/guides/getting_started) nutzt Debian.",
+          "Docker Engine (nicht Docker Desktop) installieren und den Benutzer zur Gruppe docker hinzufügen.",
+          "Ordner `config/` und `storage/` sowie `docker-compose.yml` mit dem Image `ghcr.io/blakeblackshear/frigate:stable` anlegen.",
+          "`docker compose up -d` ausführen und das erzeugte Admin-Passwort mit `docker logs frigate` auslesen.",
+          "`https://server_ip:8971` öffnen, als `admin` anmelden und dem Einrichtungsassistenten folgen.",
+          "Kameras hinzufügen, Detektor wählen, Aufnahme einschalten und das Admin-Passwort ändern."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**CPU:** Laut Doku sollte ein Intel-Prozessor mit AVX und AVX2, der Debian ausführt, funktionieren.",
+          "**RAM:** 4 GB für ein Basissystem mit Beschleuniger, mindestens 8 GB mit Zusatzfunktionen, 16 GB empfohlen bei vielen Kameras ([Planungsleitfaden](https://docs.frigate.video/frigate/planning_setup)).",
+          "**Detektor:** GPU oder KI-Beschleuniger werden dringend empfohlen; u. a. Hailo-8, Intel OpenVINO und NVIDIA-GPUs.",
+          "**Speicher:** Lokale SSD oder HDD ist einem NAS vorzuziehen.",
+          "**Sprachmodell:** Auf der CPU nicht empfohlen."
         ]
       },
       "details": {
@@ -574,11 +747,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützte lokale Modelle",
+        "columns": [
+          "Zweck",
+          "Modell"
+        ],
+        "rows": [
+          {
+            "Zweck": "Beschreibungen",
+            "Modell": "`qwen4`"
+          },
+          {
+            "Zweck": "Beschreibungen",
+            "Modell": "`qwen3-vl`"
+          },
+          {
+            "Zweck": "Beschreibungen",
+            "Modell": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "Zweck": "Beschreibungen",
+            "Modell": "`gemma4`"
+          },
+          {
+            "Zweck": "Beschreibungen (schwache Hardware)",
+            "Modell": "`lfm3-vl`"
+          },
+          {
+            "Zweck": "Textsuche (integriert)",
+            "Modell": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "Von der Doku empfohlene Vision-Modelle für Ollama oder llama.cpp; das Suchmodell stammt von Jina AI und läuft lokal."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Ein früheres Ereignis finden.** Mit aktivierter semantischer Suche etwa „Person in gelber Weste“ ins Suchfeld eingeben.",
+          "**Ähnliche Clips finden.** Bei einem erfassten Objekt „Find Similar“ nutzen.",
+          "**Beschreibungen in Klartext.** Ein Vision-Modell verbinden, damit Objekte eine kurze lesbare und durchsuchbare Beschreibung erhalten.",
+          "**Smart Home.** Über die Home-Assistant-Integration oder MQTT Automationen aus Erkennungen auslösen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Bus error beim Start.** Docker vergibt standardmäßig 64 MB Shared Memory; `shm-size` an die Kameras anpassen.",
+          "**Grünes oder kaputtes MJPEG-Bild.** Meist sind Breite und Höhe falsch konfiguriert.",
+          "**Chat-Modell für die Suche.** Es liefert Vektoren, aber schlechte Treffer ohne Fehlermeldung.",
+          "**Aufnahmen laufen nicht.** Kameras sollten H.264 senden, sonst transkodieren.",
+          "**Datenbank auf Netzlaufwerk.** SQLite verträgt das schlecht; intern speichern."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Die Kameraverarbeitung läuft standardmäßig lokal, mit einigen ausgehenden Verbindungen.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Die Kameraverarbeitung läuft standardmäßig lokal, mit einigen ausgehenden Verbindungen.**"
         ],
         "items": [
           "Beim Start fragt Frigate bei GitHub die neueste Version ab; `telemetry.version_check: false` schaltet das aus.",
@@ -625,6 +854,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Häufige Fragen",
         "faqs": [
           {
+            "q": "Kann ich Frigate-Aufnahmen per Text durchsuchen?",
+            "a": "Ja. Mit aktivierter semantischer Suche gleicht Frigate Ihre Worte mit erfassten Objekten ab, mit einem lokal laufenden Jina-Modell."
+          },
+          {
             "q": "Braucht Frigate ein Sprachmodell?",
             "a": "Nein. Erkennung und Aufzeichnung funktionieren ohne."
           },
@@ -659,7 +892,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — Sprachmodell einrichten.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — ausgehende Verbindungen.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — Version 0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — optionaler Modelldienst."
+          "[Frigate+](https://frigate.video/plus/) — optionaler Modelldienst.",
+          "[Semantische Suche](https://docs.frigate.video/configuration/semantic_search) — lokale Textsuche.",
+          "[Einstieg](https://docs.frigate.video/guides/getting_started) — Installationsschritte.",
+          "[Planung](https://docs.frigate.video/frigate/planning_setup) — RAM und Speicher.",
+          "[Fehlerbehebung](https://docs.frigate.video/troubleshooting/faqs) — häufige Fehler."
         ]
       },
       "relatedReading": {
@@ -673,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -681,11 +918,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-es.webp",
-    "title": "Frigate: NVR local con detección de objetos por IA",
-    "seoTitle": "Frigate: NVR local con LLM local opcional para cámaras",
-    "intro": "Frigate es un grabador de vídeo en red gratuito y de código abierto que detecta objetos en cámaras IP con tu propio hardware. Un modelo de lenguaje local puede describir los eventos. Aquí ves el hardware, la configuración, qué sale a internet y las alternativas.",
-    "metaDescription": "Frigate es un NVR gratuito y autoalojado con detección de objetos local y descripciones opcionales con un modelo local. Hardware, ajustes y límites.",
-    "twitterDescription": "Análisis de Frigate: detección local en cámaras con LLM local opcional. Fuentes revisadas, sin pruebas propias.",
+    "title": "Frigate Review: busca en tus cámaras con tus palabras",
+    "seoTitle": "Frigate Review: busca en tus cámaras con tus palabras",
+    "intro": "Frigate es un grabador de vídeo en red gratuito y de código abierto que detecta objetos en cámaras IP con tu propio hardware. Lo más destacado: puedes buscar eventos describiendo lo que quieres encontrar, y un modelo de lenguaje local puede describirlos.",
+    "metaDescription": "Frigate Review: NVR local y gratuito donde buscas eventos con palabras, con descripciones opcionales con Ollama. Instalación, hardware y errores.",
+    "twitterDescription": "Frigate Review: NVR local y gratuito donde buscas eventos con palabras, con descripciones opcionales con Ollama. Instalación, hardware y errores.",
     "audience": "Usuarios domésticos y de autoalojamiento con cámaras IP que quieren grabar y detectar sin suscripción en la nube.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -707,15 +944,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate es un grabador autoalojado que detecta objetos en tu propio hardware, con un modelo de lenguaje local opcional para describir eventos.** Este análisis se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**Con Frigate encuentras un evento de cámara escribiendo lo que viste: su [búsqueda semántica](https://docs.frigate.video/configuration/semantic_search), que se ejecuta en local, compara tus palabras con los objetos rastreados.** Es un grabador autoalojado y gratuito con detección en tiempo real; opcionalmente, un modelo de Ollama o llama.cpp describe los eventos.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Usa Frigate un LLM local?",
-        "answer": "Solo si lo activas. La detección es visión por computador clásica; un modelo de visión y lenguaje en Ollama o llama.cpp puede describir los eventos.",
+        "question": "¿Por qué probar Frigate?",
+        "answer": "Puedes buscar tus propios eventos con palabras normales, por ejemplo una persona con chaleco amarillo, y el modelo de búsqueda se ejecuta en local. La detección y la grabación son gratuitas y autoalojadas.",
         "bullets": [
-          "Gratis con licencia MIT; el servicio opcional Frigate+ cuesta 50 USD al año.",
-          "Funciona en Docker, sobre todo en Linux.",
-          "Las descripciones con modelo de lenguaje vienen desactivadas."
+          "Búsqueda por texto en objetos rastreados (hay que activarla)",
+          "Descripciones opcionales con un modelo de visión local",
+          "Funciona con Home Assistant; licencia MIT"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -738,8 +975,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "Cómo instalar Frigate",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Configurar un LLM local",
         "anchor": "ai-features"
+      },
+      {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -774,7 +1031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate es un NVR de código abierto con detección de objetos en tiempo real para cámaras IP."
+            "text": "Con Frigate encuentras un evento de cámara escribiendo lo que viste: su búsqueda semántica, que se ejecuta en local, compara tus palabras con los objetos rastreados."
           },
           {
             "type": "plain-terms",
@@ -782,11 +1039,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Busca objetos rastreados por texto; el modelo se ejecuta en local (desactivado por defecto)",
           "La grabación y la detección no necesitan conexión permanente a internet.",
           "Se recomienda hardware de detección como una iGPU Intel, un módulo Hailo o una GPU NVIDIA.",
           "La búsqueda semántica y el reconocimiento de caras y matrículas están desactivados hasta activarlos.",
           "Se integra con Home Assistant.",
           "La versión 0.18.4 es de seguridad."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Frigate en la práctica. Esta reseña se basa en el repositorio, la documentación y las páginas de versiones."
+          }
         ]
       },
       "getIt": {
@@ -837,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Frigate": "18 de diciembre de 2026"
+            "Frigate": "31 de diciembre de 2026 (0.19.0 beta disponible; la estable es 0.18.4)"
           },
           {
             "Atributo": "Licencia",
@@ -859,7 +1123,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Atributo": "Empresa",
             "Frigate": "Frigate, Inc."
           }
-        ]
+        ],
+        "note": "Los precios en tu país pueden variar según impuestos locales."
       },
       "whatIs": {
         "id": "what-is-frigate",
@@ -868,6 +1133,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate lee las cámaras, busca movimiento, detecta objetos en esas zonas y graba clips.** Una interfaz web muestra directo, eventos y grabaciones.",
           "La documentación dice que una CPU Intel con AVX y AVX2 capaz de ejecutar Debian debería servir, y cita un miniPC N100 como ejemplo para varias cámaras 1080p con actividad baja o media.",
           "Decodificar el vídeo y detectar objetos son cargas distintas; un acelerador por sí solo no resuelve la decodificación."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Frigate",
+        "numberedItems": [
+          "Prepara un equipo Linux; la [guía inicial](https://docs.frigate.video/guides/getting_started) usa Debian.",
+          "Instala Docker Engine (no Docker Desktop) y añade tu usuario al grupo docker.",
+          "Crea las carpetas `config/` y `storage/` y un `docker-compose.yml` con la imagen `ghcr.io/blakeblackshear/frigate:stable`.",
+          "Ejecuta `docker compose up -d` y lee la contraseña de admin generada con `docker logs frigate`.",
+          "Abre `https://server_ip:8971`, entra como `admin` y sigue el asistente.",
+          "Añade las cámaras, elige un detector, activa la grabación y cambia la contraseña."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**CPU:** según la documentación, debería servir una CPU Intel con AVX y AVX2 capaz de ejecutar Debian.",
+          "**RAM:** 4 GB para una instalación básica con acelerador, 8 GB mínimo con funciones extra y 16 GB recomendados con muchas cámaras ([guía](https://docs.frigate.video/frigate/planning_setup)).",
+          "**Detector:** se recomienda mucho una GPU o un acelerador; entre ellos Hailo-8, Intel OpenVINO y GPU NVIDIA.",
+          "**Almacenamiento:** mejor SSD o HDD local que un NAS.",
+          "**Modelo de lenguaje:** no se recomienda en CPU."
         ]
       },
       "details": {
@@ -907,11 +1195,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "columns": [
+          "Uso",
+          "Modelo"
+        ],
+        "rows": [
+          {
+            "Uso": "Descripciones",
+            "Modelo": "`qwen4`"
+          },
+          {
+            "Uso": "Descripciones",
+            "Modelo": "`qwen3-vl`"
+          },
+          {
+            "Uso": "Descripciones",
+            "Modelo": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "Uso": "Descripciones",
+            "Modelo": "`gemma4`"
+          },
+          {
+            "Uso": "Descripciones (hardware modesto)",
+            "Modelo": "`lfm3-vl`"
+          },
+          {
+            "Uso": "Búsqueda por texto (integrada)",
+            "Modelo": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "Modelos de visión recomendados por la documentación para Ollama o llama.cpp; el modelo de búsqueda es de Jina AI y corre en local."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Encontrar un evento pasado.** Con la búsqueda semántica activada, escribe por ejemplo «persona con chaleco amarillo».",
+          "**Clips parecidos.** Usa «Find Similar» en un objeto rastreado.",
+          "**Descripciones legibles.** Conecta un modelo de visión para que cada objeto tenga una descripción que puedas leer y buscar.",
+          "**Hogar inteligente.** Usa la integración con Home Assistant o MQTT para automatizar."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Bus error al arrancar.** Docker asigna 64 MB de memoria compartida por defecto; sube `shm-size`.",
+          "**Imagen MJPEG verde o rota.** Suele ser ancho y alto mal configurados.",
+          "**Usar un modelo de chat para buscar.** Devuelve vectores, pero resultados malos sin error.",
+          "**No se reproducen grabaciones.** Las cámaras deben enviar H.264 o hay que transcodificar.",
+          "**Base de datos en una unidad de red.** SQLite funciona mal ahí; guárdala en el disco interno."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**El procesamiento de cámaras es local por defecto, con algunas conexiones salientes.** PromptQuorum no ha inspeccionado el tráfico."
+          "**El procesamiento de cámaras es local por defecto, con algunas conexiones salientes.**"
         ],
         "items": [
           "Al arrancar, Frigate consulta en GitHub la última versión; `telemetry.version_check: false` lo desactiva.",
@@ -958,6 +1302,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Preguntas frecuentes",
         "faqs": [
           {
+            "q": "¿Puedo buscar en las grabaciones de Frigate por texto?",
+            "a": "Sí. Con la búsqueda semántica activada, Frigate compara tus palabras con los objetos rastreados mediante un modelo Jina local."
+          },
+          {
             "q": "¿Frigate necesita un modelo de lenguaje?",
             "a": "No. Detectar y grabar funciona sin él."
           },
@@ -992,7 +1340,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — configuración del modelo.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — conexiones salientes.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — versión 0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — servicio opcional de modelos."
+          "[Frigate+](https://frigate.video/plus/) — servicio opcional de modelos.",
+          "[Búsqueda semántica](https://docs.frigate.video/configuration/semantic_search) — búsqueda local.",
+          "[Primeros pasos](https://docs.frigate.video/guides/getting_started) — instalación.",
+          "[Planificación](https://docs.frigate.video/frigate/planning_setup) — RAM y disco.",
+          "[Preguntas de problemas](https://docs.frigate.video/troubleshooting/faqs) — errores habituales."
         ]
       },
       "relatedReading": {
@@ -1006,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1014,11 +1366,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-fr.webp",
-    "title": "Frigate : NVR local avec détection d’objets par IA",
-    "seoTitle": "Frigate : un NVR local avec LLM local pour vos caméras",
-    "intro": "Frigate est un enregistreur vidéo réseau gratuit et open source qui détecte les objets de caméras IP sur votre matériel. Un modèle de langage local peut décrire les événements. Voici le matériel, la configuration, ce qui part en ligne et les alternatives.",
-    "metaDescription": "Frigate est un NVR gratuit et auto-hébergé avec détection d’objets locale et descriptions optionnelles par un modèle local. Matériel et limites.",
-    "twitterDescription": "Avis sur Frigate : détection locale sur caméras avec LLM local en option. Sources vérifiées, sans test pratique.",
+    "title": "Frigate Review : chercher dans vos caméras en mots",
+    "seoTitle": "Frigate Review : chercher dans vos caméras en mots",
+    "intro": "Frigate est un enregistreur vidéo réseau gratuit et open source qui détecte les objets des caméras IP sur votre propre matériel. Son atout : vous cherchez un événement en le décrivant, et un modèle de langage local peut le raconter en mots.",
+    "metaDescription": "Frigate Review : NVR local gratuit où l’on cherche les événements avec des mots, descriptions Ollama en option. Installation, matériel et erreurs.",
+    "twitterDescription": "Frigate Review : NVR local gratuit où l’on cherche les événements avec des mots, descriptions Ollama en option. Installation, matériel et erreurs.",
     "audience": "Particuliers et adeptes de l’auto-hébergement avec caméras IP, sans abonnement cloud.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1040,15 +1392,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate est un enregistreur auto-hébergé qui détecte les objets sur votre matériel, avec un modèle de langage local en option pour décrire les événements.** Cet avis s’appuie sur le dépôt et la documentation, sans test pratique.",
+    "leadAnswerBlock": "**Avec Frigate, vous retrouvez un événement caméra en écrivant ce que vous avez vu : sa [recherche sémantique](https://docs.frigate.video/configuration/semantic_search), exécutée en local, compare vos mots aux objets suivis.** C’est un enregistreur auto-hébergé gratuit avec détection en temps réel ; un modèle Ollama ou llama.cpp peut décrire les événements.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Frigate utilise-t-il un LLM local ?",
-        "answer": "Seulement si vous l’activez. La détection relève de la vision par ordinateur classique ; un modèle vision-langage dans Ollama ou llama.cpp peut ensuite décrire les événements.",
+        "question": "Pourquoi essayer Frigate ?",
+        "answer": "Vous cherchez vos propres événements avec des mots courants, par exemple une personne en gilet jaune, et le modèle de recherche tourne en local. La détection et l’enregistrement sont gratuits et auto-hébergés.",
         "bullets": [
-          "Gratuit sous licence MIT ; le service optionnel Frigate+ coûte 50 USD par an.",
-          "Fonctionne dans Docker, surtout sous Linux.",
-          "Les descriptions par modèle de langage sont désactivées par défaut."
+          "Recherche par texte sur les objets suivis (à activer)",
+          "Descriptions optionnelles par un modèle de vision local",
+          "Fonctionne avec Home Assistant ; licence MIT"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -1071,8 +1423,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "Installer Frigate",
+        "anchor": "setup"
+      },
+      {
+        "label": "Matériel requis",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Configurer un LLM local",
         "anchor": "ai-features"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1107,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate est un NVR open source avec détection d’objets en temps réel pour caméras IP."
+            "text": "Avec Frigate, vous retrouvez un événement caméra en écrivant ce que vous avez vu : sa recherche sémantique, exécutée en local, compare vos mots aux objets suivis."
           },
           {
             "type": "plain-terms",
@@ -1115,11 +1487,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Recherche par texte dans les objets suivis ; modèle local (désactivé par défaut)",
           "L’enregistrement et la détection ne demandent pas de connexion permanente.",
           "Un accélérateur est conseillé : iGPU Intel, module Hailo ou GPU NVIDIA.",
           "Recherche sémantique et reconnaissance de visages ou de plaques sont désactivées par défaut.",
           "Compatible avec Home Assistant.",
           "La version 0.18.4 est une mise à jour de sécurité."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Frigate en conditions réelles. Cet avis s’appuie sur le dépôt, la documentation et les pages de versions."
+          }
         ]
       },
       "getIt": {
@@ -1170,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "Frigate": "18 décembre 2026"
+            "Frigate": "31 décembre 2026 (0.19.0 bêta disponible ; la stable est 0.18.4)"
           },
           {
             "Critère": "Licence",
@@ -1192,7 +1571,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Critère": "Société",
             "Frigate": "Frigate, Inc."
           }
-        ]
+        ],
+        "note": "Prix en dollars US ; les prix en France peuvent varier."
       },
       "whatIs": {
         "id": "what-is-frigate",
@@ -1201,6 +1581,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate lit les flux des caméras, repère le mouvement, détecte les objets dans ces zones et enregistre des clips.** Une interface web montre le direct, les événements et les enregistrements.",
           "La documentation indique qu’un processeur Intel avec AVX et AVX2 capable de faire tourner Debian devrait convenir, et cite un mini-PC N100 pour plusieurs caméras 1080p à activité faible ou moyenne.",
           "Le décodage vidéo et la détection sont deux charges distinctes ; un accélérateur ne règle pas à lui seul le décodage."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Frigate",
+        "numberedItems": [
+          "Préparez une machine Linux ; le [guide de démarrage](https://docs.frigate.video/guides/getting_started) utilise Debian.",
+          "Installez Docker Engine (pas Docker Desktop) et ajoutez votre utilisateur au groupe docker.",
+          "Créez les dossiers `config/` et `storage/` et un `docker-compose.yml` avec l’image `ghcr.io/blakeblackshear/frigate:stable`.",
+          "Lancez `docker compose up -d`, puis lisez le mot de passe admin généré avec `docker logs frigate`.",
+          "Ouvrez `https://server_ip:8971`, connectez-vous en `admin` et suivez l’assistant.",
+          "Ajoutez les caméras, choisissez un détecteur, activez l’enregistrement et changez le mot de passe."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Matériel requis",
+        "items": [
+          "**Processeur :** selon la doc, un CPU Intel avec AVX et AVX2 capable d’exécuter Debian devrait convenir.",
+          "**RAM :** 4 Go pour une base avec accélérateur, 8 Go minimum avec les fonctions avancées, 16 Go recommandés avec beaucoup de caméras ([guide](https://docs.frigate.video/frigate/planning_setup)).",
+          "**Détecteur :** GPU ou accélérateur vivement recommandé, dont Hailo-8, Intel OpenVINO et GPU NVIDIA.",
+          "**Stockage :** un SSD ou disque local vaut mieux qu’un NAS.",
+          "**Modèle de langage :** déconseillé sur CPU."
         ]
       },
       "details": {
@@ -1240,11 +1643,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "columns": [
+          "Usage",
+          "Modèle"
+        ],
+        "rows": [
+          {
+            "Usage": "Descriptions",
+            "Modèle": "`qwen4`"
+          },
+          {
+            "Usage": "Descriptions",
+            "Modèle": "`qwen3-vl`"
+          },
+          {
+            "Usage": "Descriptions",
+            "Modèle": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "Usage": "Descriptions",
+            "Modèle": "`gemma4`"
+          },
+          {
+            "Usage": "Descriptions (petit matériel)",
+            "Modèle": "`lfm3-vl`"
+          },
+          {
+            "Usage": "Recherche texte (intégrée)",
+            "Modèle": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "Modèles de vision recommandés par la doc pour Ollama ou llama.cpp ; le modèle de recherche vient de Jina AI et tourne en local."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Retrouver un événement.** Recherche sémantique activée, tapez « personne en gilet jaune ».",
+          "**Clips similaires.** Utilisez « Find Similar » sur un objet suivi.",
+          "**Descriptions en clair.** Reliez un modèle de vision pour obtenir une description lisible et cherchable.",
+          "**Maison connectée.** Déclenchez des automatisations via l’intégration Home Assistant ou MQTT."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Bus error au démarrage.** Docker alloue 64 Mo de mémoire partagée par défaut ; augmentez `shm-size`.",
+          "**Image MJPEG verte ou cassée.** Largeur et hauteur sont souvent mal réglées.",
+          "**Modèle de chat pour la recherche.** Il renvoie des vecteurs, mais de mauvais résultats sans erreur.",
+          "**Enregistrements illisibles.** Les caméras doivent envoyer du H.264, sinon transcodez.",
+          "**Base de données sur un partage réseau.** SQLite le supporte mal ; gardez-la en local."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Le traitement des caméras est local par défaut, avec quelques connexions sortantes.** PromptQuorum n’a pas analysé le trafic."
+          "**Le traitement des caméras est local par défaut, avec quelques connexions sortantes.**"
         ],
         "items": [
           "Au démarrage, Frigate demande à GitHub la dernière version ; `telemetry.version_check: false` le désactive.",
@@ -1291,6 +1750,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Questions fréquentes",
         "faqs": [
           {
+            "q": "Peut-on chercher dans les enregistrements Frigate par texte ?",
+            "a": "Oui. Avec la recherche sémantique, Frigate compare vos mots aux objets suivis grâce à un modèle Jina local."
+          },
+          {
             "q": "Faut-il un modèle de langage pour Frigate ?",
             "a": "Non. La détection et l’enregistrement fonctionnent sans."
           },
@@ -1325,7 +1788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — configuration du modèle.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — connexions sortantes.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — version 0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — service de modèles optionnel."
+          "[Frigate+](https://frigate.video/plus/) — service de modèles optionnel.",
+          "[Recherche sémantique](https://docs.frigate.video/configuration/semantic_search) — recherche locale.",
+          "[Démarrage](https://docs.frigate.video/guides/getting_started) — installation.",
+          "[Préparer l’installation](https://docs.frigate.video/frigate/planning_setup) — RAM et stockage.",
+          "[Dépannage](https://docs.frigate.video/troubleshooting/faqs) — erreurs courantes."
         ]
       },
       "relatedReading": {
@@ -1339,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1347,11 +1814,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-ja.webp",
-    "title": "Frigateレビュー：AI物体検知のローカルNVR",
-    "seoTitle": "Frigateレビュー：ローカルLLM対応の録画サーバー",
-    "intro": "Frigateは、IPカメラの映像内の物体を自分の機器で検知する無料のオープンソース録画サーバーです。ローカル言語モデルでイベントを説明させることもできます。必要な機材、設定、通信内容、代替ツールを説明します。",
-    "metaDescription": "Frigateは物体検知をローカルで行う無料のセルフホストNVRです。任意でローカルモデルによるイベント説明も可能。機材、設定、制限を解説します。",
-    "twitterDescription": "Frigateレビュー：カメラ映像のローカル検知と任意のローカルLLM。出典確認済み、実機テストなし。",
+    "title": "Frigateレビュー：言葉で検索できるローカルNVR",
+    "seoTitle": "Frigateレビュー：言葉で検索できるローカルNVR",
+    "intro": "Frigateは、自分の機器でIPカメラ映像の物体を検知する無料のオープンソース録画サーバーです。特長は、探したい内容を言葉で書いて出来事を検索でき、ローカル言語モデルで説明文も付けられることです。",
+    "metaDescription": "Frigateレビュー。カメラの出来事を言葉で検索できる無料のローカルNVRです。Ollamaによる説明も任意で追加できます。導入手順、必要な機器、つまずき方を解説します。",
+    "twitterDescription": "Frigateレビュー。カメラの出来事を言葉で検索できる無料のローカルNVRです。Ollamaによる説明も任意で追加できます。導入手順、必要な機器、つまずき方を解説します。",
     "audience": "クラウド契約なしで録画と検知をしたい、IPカメラ利用者やセルフホスト愛好者。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1373,15 +1840,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigateは自分の機器で物体検知を行うセルフホスト型録画サーバーで、任意でローカル言語モデルによるイベント説明を追加できます。** 本記事はリポジトリと文書に基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**Frigateなら、見たものを文章で入力してカメラの出来事を探せます。ローカルで動く[セマンティック検索](https://docs.frigate.video/configuration/semantic_search)が、言葉と追跡した物体を照合します。** リアルタイム物体検知を備えた無料のセルフホスト録画サーバーで、Ollamaやllama.cppのモデルによるイベント説明も任意で追加できます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "FrigateはローカルLLMを使いますか？",
-        "answer": "有効にした場合だけです。物体検知は従来型の画像認識で、OllamaやLlama.cppの視覚言語モデルがイベントを説明します。",
+        "question": "Frigateを試す理由は？",
+        "answer": "「黄色いベストの人」のような普通の言葉で自分のカメラの出来事を検索でき、検索モデルはローカルで動きます。検知と録画は無料でセルフホストです。",
         "bullets": [
-          "MITライセンスで無料。任意のモデルサービスFrigate+は年50米ドルです。",
-          "Dockerで動作し、主にLinux向けです。",
-          "言語モデルによる説明は初期状態でオフです。"
+          "追跡した物体を文章で検索（有効化が必要）",
+          "ローカルの視覚モデルによる任意の説明文",
+          "Home Assistantと連携、MITライセンス"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -1404,8 +1871,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "Frigateの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ローカルLLMの設定",
         "anchor": "ai-features"
+      },
+      {
+        "label": "対応するローカルモデル",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1440,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigateは、IPカメラ向けのリアルタイム物体検知を備えたオープンソースNVRです。"
+            "text": "Frigateなら、見たものを文章で入力してカメラの出来事を探せます。ローカルで動くセマンティック検索が、言葉と追跡した物体を照合します。"
           },
           {
             "type": "plain-terms",
@@ -1448,11 +1935,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "追跡した物体を文章で検索。モデルはローカルで動作（初期設定はオフ）",
           "録画と検知に常時のインターネット接続は不要です。",
           "Intel内蔵GPU、Hailoモジュール、NVIDIA GPUなどの検知用ハードウェアが推奨されます。",
           "意味検索、顔認識、ナンバープレート認識は有効にするまで動きません。",
           "Home Assistantと連携します。",
           "バージョン0.18.4はセキュリティ更新です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはFrigateを実機で試していません。本レビューはプロジェクトのリポジトリ、ドキュメント、リリースページに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1503,7 +1997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Frigate": "2026年12月18日"
+            "Frigate": "2026年12月31日（0.19.0ベータあり、安定版は0.18.4）"
           },
           {
             "項目": "ライセンス",
@@ -1525,7 +2019,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "項目": "会社",
             "Frigate": "Frigate, Inc."
           }
-        ]
+        ],
+        "note": "価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
       "whatIs": {
         "id": "what-is-frigate",
@@ -1534,6 +2029,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigateはカメラ映像を読み込み、動きを検出し、その領域で物体検知を行ってクリップを録画します。** ブラウザ画面でライブ映像、イベント、録画を確認できます。",
           "文書では、Debianが動くAVX・AVX2対応のIntel CPUなら動作するはずとし、例として小型のN100ミニPCを、動きが少〜中程度の複数の1080pカメラ向けに挙げています。",
           "映像のデコードと物体検知は別の負荷で、アクセラレーターだけではデコードは解決しません。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Frigateの導入手順",
+        "numberedItems": [
+          "Linuxマシンを用意します。[入門ガイド](https://docs.frigate.video/guides/getting_started)はDebianを使います。",
+          "Docker Engine（Docker Desktopではありません）を入れ、ユーザーをdockerグループに追加します。",
+          "`config/`と`storage/`フォルダー、`ghcr.io/blakeblackshear/frigate:stable`を使う`docker-compose.yml`を作ります。",
+          "`docker compose up -d`を実行し、生成された管理者パスワードを`docker logs frigate`で確認します。",
+          "`https://server_ip:8971`を開いて`admin`でログインし、ウィザードに従います。",
+          "カメラを追加して検出器を選び、録画を有効にし、パスワードを変更します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**CPU：** ドキュメントによると、AVXとAVX2に対応しDebianが動くIntel CPUなら動作するはずです。",
+          "**RAM：** 検出用アクセラレーターを使う基本構成で4GB、追加機能ありで最低8GB、カメラが多い場合は16GB推奨（[計画ガイド](https://docs.frigate.video/frigate/planning_setup)）。",
+          "**検出器：** GPUやAIアクセラレーターを強く推奨。Hailo-8、Intel OpenVINO、NVIDIA GPUなど。",
+          "**ストレージ：** NASよりローカルのSSDやHDDを推奨。",
+          "**言語モデル：** CPUでの実行は非推奨。"
         ]
       },
       "details": {
@@ -1573,11 +2091,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応するローカルモデル",
+        "columns": [
+          "用途",
+          "モデル"
+        ],
+        "rows": [
+          {
+            "用途": "説明文",
+            "モデル": "`qwen4`"
+          },
+          {
+            "用途": "説明文",
+            "モデル": "`qwen3-vl`"
+          },
+          {
+            "用途": "説明文",
+            "モデル": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "用途": "説明文",
+            "モデル": "`gemma4`"
+          },
+          {
+            "用途": "説明文（低性能機向け）",
+            "モデル": "`lfm3-vl`"
+          },
+          {
+            "用途": "テキスト検索（内蔵）",
+            "モデル": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "OllamaやLlama.cpp向けにドキュメントが推奨する視覚モデルです。検索モデルはJina AI製でローカル実行します。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**過去の出来事を探す。** セマンティック検索を有効にし、「黄色いベストを着た人」のように入力します。",
+          "**似た映像を探す。** 追跡した物体で「Find Similar」を使います。",
+          "**読める説明文。** 視覚モデルを接続し、読めて検索もできる説明を付けます。",
+          "**スマートホーム。** Home Assistant連携やMQTTで検知を自動化に使います。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**起動時のBus error。** Dockerの共有メモリは既定で64MBです。`shm-size`を増やします。",
+          "**MJPEG映像が緑や崩れた表示。** 幅と高さの設定違いが多い原因です。",
+          "**検索にチャットモデルを使う。** ベクトルは返っても、エラーなしに精度が落ちます。",
+          "**録画が再生できない。** カメラはH.264を送るか、トランスコードします。",
+          "**データベースをネットワーク共有に置く。** SQLiteは苦手なので内蔵ドライブに置きます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**カメラ処理は初期状態でローカルですが、外部への接続もあります。** PromptQuorumは通信を調査していません。"
+          "**カメラ処理は初期状態でローカルですが、外部への接続もあります。**"
         ],
         "items": [
           "起動時にGitHubへ最新版を問い合わせます。`telemetry.version_check: false`で無効化できます。",
@@ -1624,6 +2198,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "よくある質問",
         "faqs": [
           {
+            "q": "Frigateの録画は文章で検索できますか？",
+            "a": "はい。セマンティック検索を有効にすると、ローカルで動くJinaモデルが言葉と追跡した物体を照合します。"
+          },
+          {
             "q": "Frigateに言語モデルは必要ですか？",
             "a": "いいえ。検知と録画はモデルなしで動きます。"
           },
@@ -1658,7 +2236,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — 言語モデルの設定.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — 外部への接続.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — バージョン0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — 任意のモデルサービス."
+          "[Frigate+](https://frigate.video/plus/) — 任意のモデルサービス.",
+          "[セマンティック検索](https://docs.frigate.video/configuration/semantic_search) — ローカル検索。",
+          "[入門ガイド](https://docs.frigate.video/guides/getting_started) — 導入手順。",
+          "[構成の計画](https://docs.frigate.video/frigate/planning_setup) — RAMと保存先。",
+          "[トラブルシューティング](https://docs.frigate.video/troubleshooting/faqs) — よくあるエラー。"
         ]
       },
       "relatedReading": {
@@ -1672,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1680,11 +2262,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-zh.webp",
-    "title": "Frigate评测：带AI目标检测的本地NVR",
-    "seoTitle": "Frigate评测：可接本地大模型的监控录像系统",
-    "intro": "Frigate是一款免费开源的网络录像机，在你自己的硬件上检测IP摄像头画面中的目标，还可接入本地语言模型描述事件。本文介绍硬件、模型配置、联网内容和替代方案。",
-    "metaDescription": "Frigate是免费自托管的监控录像系统，目标检测在本地完成，可选用本地模型生成事件描述。本文介绍硬件要求、Ollama配置方法、联网情况与使用限制。",
-    "twitterDescription": "Frigate评测：摄像头本地检测，可选本地大模型。已核对来源，未亲自实测。",
+    "title": "Frigate 评测：用一句话搜索摄像头里的事件",
+    "seoTitle": "Frigate 评测：用一句话搜索摄像头里的事件",
+    "intro": "Frigate 是一款免费开源的网络录像机，在你自己的硬件上检测 IP 摄像头画面中的目标。亮点是：用文字描述想找的内容就能搜索事件，还可让本地语言模型为事件写描述。",
+    "metaDescription": "Frigate 评测：免费的本地网络录像系统，可以用文字搜索摄像头事件，并可选用 Ollama 生成描述。本文介绍安装步骤、硬件要求与常见错误。",
+    "twitterDescription": "Frigate 评测：免费的本地网络录像系统，可以用文字搜索摄像头事件，并可选用 Ollama 生成描述。本文介绍安装步骤、硬件要求与常见错误。",
     "audience": "想不订阅云服务就能录像和检测的IP摄像头用户与自托管爱好者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1706,15 +2288,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate是自托管录像系统，在你自己的硬件上做目标检测，并可选接入本地语言模型描述事件。** 本文依据代码仓库和文档撰写，未做实机测试。",
+    "leadAnswerBlock": "**用 Frigate，输入你看到的内容就能找到摄像头事件：本地运行的[语义搜索](https://docs.frigate.video/configuration/semantic_search)会把你的文字与已跟踪目标进行匹配。** 它是免费自托管的录像系统，支持实时目标检测，还可选用 Ollama 或 llama.cpp 模型描述事件。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Frigate会使用本地大模型吗？",
-        "answer": "只有开启后才会。目标检测属于传统计算机视觉，Ollama或llama.cpp中的视觉语言模型可以再为事件生成描述。",
+        "question": "为什么值得试 Frigate？",
+        "answer": "可以用日常语言搜索自己摄像头的事件，例如“穿黄色马甲的人”，而且搜索模型在本地运行。检测和录像免费且自托管。",
         "bullets": [
-          "MIT许可证免费使用；可选的Frigate+模型服务每年50美元。",
-          "以Docker运行，主要面向Linux。",
-          "语言模型生成描述默认关闭。"
+          "按文字搜索已跟踪目标（需先启用）",
+          "可选的本地视觉模型事件描述",
+          "支持 Home Assistant；MIT 许可证"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -1737,8 +2319,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "Frigate 安装步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "配置本地大模型",
         "anchor": "ai-features"
+      },
+      {
+        "label": "支持的本地模型",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1773,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate是面向IP摄像头、带实时目标检测的开源NVR。"
+            "text": "用 Frigate，输入你看到的内容就能找到摄像头事件：本地运行的语义搜索会把你的文字与已跟踪目标进行匹配。"
           },
           {
             "type": "plain-terms",
@@ -1781,11 +2383,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "按文字搜索已跟踪目标，模型本地运行（默认关闭）",
           "录像和检测不需要持续联网。",
           "建议使用Intel核显、Hailo模块或NVIDIA GPU等检测硬件。",
           "语义搜索、人脸识别和车牌识别默认关闭。",
           "可与Home Assistant配合。",
           "0.18.4是一个安全更新版本。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Frigate 进行实测。本评测依据项目仓库、文档和发布页面。"
+          }
         ]
       },
       "getIt": {
@@ -1836,7 +2445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最近更新",
-            "Frigate": "2026年12月18日"
+            "Frigate": "2026年12月31日（0.19.0 测试版已发布，稳定版为 0.18.4）"
           },
           {
             "项目": "许可证",
@@ -1867,6 +2476,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate读取摄像头视频流，发现运动后在该区域做目标检测并录制片段。** 网页界面可查看实时画面、事件和录像。",
           "文档称能运行Debian且支持AVX和AVX2的Intel CPU应可胜任，并以一台小型N100迷你主机为例，可处理活动量低到中等的多路1080p摄像头。",
           "视频解码和目标检测是两种负载，仅靠加速器并不能解决解码问题。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Frigate 安装步骤",
+        "numberedItems": [
+          "准备一台 Linux 主机，[入门指南](https://docs.frigate.video/guides/getting_started)使用 Debian。",
+          "安装 Docker Engine（不是 Docker Desktop），并把用户加入 docker 组。",
+          "创建 `config/`、`storage/` 文件夹和使用 `ghcr.io/blakeblackshear/frigate:stable` 镜像的 `docker-compose.yml`。",
+          "运行 `docker compose up -d`，再用 `docker logs frigate` 查看生成的管理员密码。",
+          "打开 `https://server_ip:8971`，用 `admin` 登录并按向导操作。",
+          "添加摄像头、选择检测器、开启录像，并修改管理员密码。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**CPU：** 文档称支持 AVX 和 AVX2、能运行 Debian 的 Intel CPU 应可使用。",
+          "**内存：** 带加速器的基础配置 4 GB，启用增强功能至少 8 GB，摄像头多时建议 16 GB（[规划指南](https://docs.frigate.video/frigate/planning_setup)）。",
+          "**检测器：** 强烈建议使用 GPU 或 AI 加速器，例如 Hailo-8、Intel OpenVINO 和 NVIDIA GPU。",
+          "**存储：** 本地 SSD 或 HDD 优于 NAS。",
+          "**语言模型：** 不建议用 CPU 运行。"
         ]
       },
       "details": {
@@ -1906,11 +2538,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "支持的本地模型",
+        "columns": [
+          "用途",
+          "模型"
+        ],
+        "rows": [
+          {
+            "用途": "事件描述",
+            "模型": "`qwen4`"
+          },
+          {
+            "用途": "事件描述",
+            "模型": "`qwen3-vl`"
+          },
+          {
+            "用途": "事件描述",
+            "模型": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "用途": "事件描述",
+            "模型": "`gemma4`"
+          },
+          {
+            "用途": "事件描述（低配硬件）",
+            "模型": "`lfm3-vl`"
+          },
+          {
+            "用途": "文字搜索（内置）",
+            "模型": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "文档为 Ollama 或 llama.cpp 推荐的视觉模型；搜索模型来自 Jina AI，在本地运行。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**查找过去的事件。** 启用语义搜索后，在搜索框输入如“穿黄色马甲的人”。",
+          "**查找相似片段。** 在已跟踪目标上使用“Find Similar”。",
+          "**可读的描述。** 接入视觉模型，让目标带有可阅读、可搜索的描述。",
+          "**智能家居。** 通过 Home Assistant 集成或 MQTT 由检测触发自动化。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**启动时报 Bus error。** Docker 默认共享内存仅 64 MB，请按摄像头调大 `shm-size`。",
+          "**MJPEG 画面发绿或错乱。** 通常是宽高配置错误。",
+          "**用聊天模型做搜索。** 会返回向量，但匹配很差且不报错。",
+          "**录像无法播放。** 摄像头应输出 H.264，否则需转码。",
+          "**把数据库放在网络共享上。** SQLite 不适合，请放在本机硬盘。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**摄像头处理默认在本地完成，但仍有一些对外连接。** PromptQuorum未检查其流量。"
+          "**摄像头处理默认在本地完成，但仍有一些对外连接。**"
         ],
         "items": [
           "启动时Frigate会向GitHub查询最新版本，设置`telemetry.version_check: false`可关闭。",
@@ -1957,6 +2645,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "常见问题",
         "faqs": [
           {
+            "q": "可以按文字搜索 Frigate 录像吗？",
+            "a": "可以。启用语义搜索后，Frigate 用本地运行的 Jina 模型把你的文字与已跟踪目标匹配。"
+          },
+          {
             "q": "使用Frigate必须有语言模型吗？",
             "a": "不必。检测和录像无需模型即可运行。"
           },
@@ -1991,7 +2683,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — 语言模型配置.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — 对外连接.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — 0.18.4版.",
-          "[Frigate+](https://frigate.video/plus/) — 可选模型服务."
+          "[Frigate+](https://frigate.video/plus/) — 可选模型服务.",
+          "[语义搜索](https://docs.frigate.video/configuration/semantic_search)——本地文字搜索。",
+          "[入门指南](https://docs.frigate.video/guides/getting_started)——安装步骤。",
+          "[规划指南](https://docs.frigate.video/frigate/planning_setup)——内存与存储。",
+          "[故障排查](https://docs.frigate.video/troubleshooting/faqs)——常见错误。"
         ]
       },
       "relatedReading": {
@@ -2005,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2013,11 +2709,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-pt.webp",
-    "title": "Frigate: NVR local com detecção de objetos por IA",
-    "seoTitle": "Frigate: NVR local para câmeras com LLM local opcional",
-    "intro": "O Frigate é um gravador de vídeo em rede gratuito e de código aberto que detecta objetos em câmeras IP no seu próprio hardware. Um modelo de linguagem local pode descrever os eventos. Veja o hardware, a configuração, o que vai para a internet e as alternativas.",
-    "metaDescription": "O Frigate é um NVR gratuito e auto-hospedado com detecção local de objetos e descrições opcionais por um modelo local. Hardware, ajustes e limites.",
-    "twitterDescription": "Análise do Frigate: detecção local em câmeras com LLM local opcional. Fontes conferidas, sem teste próprio.",
+    "title": "Frigate Review: busque nas câmeras usando palavras",
+    "seoTitle": "Frigate Review: busque nas câmeras usando palavras",
+    "intro": "O Frigate é um gravador de vídeo em rede gratuito e de código aberto que detecta objetos em câmeras IP no seu próprio hardware. O destaque: você busca eventos descrevendo o que procura, e um modelo de linguagem local pode descrevê-los.",
+    "metaDescription": "Frigate Review: NVR local grátis em que você busca eventos com palavras, com descrições opcionais pelo Ollama. Instalação, hardware e erros comuns.",
+    "twitterDescription": "Frigate Review: NVR local grátis em que você busca eventos com palavras, com descrições opcionais pelo Ollama. Instalação, hardware e erros comuns.",
     "audience": "Usuários domésticos e de auto-hospedagem com câmeras IP que querem gravar e detectar sem assinatura de nuvem.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2039,15 +2735,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**O Frigate é um gravador auto-hospedado que detecta objetos no seu próprio hardware, com um modelo de linguagem local opcional para descrever eventos.** Esta análise se baseia no repositório e na documentação, sem teste próprio.",
+    "leadAnswerBlock": "**Com o Frigate você encontra um evento da câmera digitando o que viu: a [busca semântica](https://docs.frigate.video/configuration/semantic_search), rodando localmente, compara suas palavras com os objetos rastreados.** É um gravador auto-hospedado e gratuito com detecção em tempo real; um modelo do Ollama ou llama.cpp pode descrever os eventos.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Frigate usa um LLM local?",
-        "answer": "Só se você ativar. A detecção é visão computacional clássica; um modelo de visão e linguagem no Ollama ou llama.cpp pode depois descrever os eventos.",
+        "question": "Por que testar o Frigate?",
+        "answer": "Dá para buscar os próprios eventos com palavras comuns, como uma pessoa de colete amarelo, e o modelo de busca roda localmente. Detecção e gravação são grátis e auto-hospedadas.",
         "bullets": [
-          "Gratuito sob licença MIT; o serviço opcional Frigate+ custa US$ 50 por ano.",
-          "Roda em Docker, principalmente no Linux.",
-          "As descrições por modelo de linguagem vêm desativadas."
+          "Busca por texto em objetos rastreados (precisa ativar)",
+          "Descrições opcionais por um modelo de visão local",
+          "Funciona com Home Assistant; licença MIT"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -2070,8 +2766,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "Como instalar o Frigate",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Configurar um LLM local",
         "anchor": "ai-features"
+      },
+      {
+        "label": "Modelos locais compatíveis",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2106,7 +2822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "O Frigate é um NVR de código aberto com detecção de objetos em tempo real para câmeras IP."
+            "text": "Com o Frigate você encontra um evento da câmera digitando o que viu: a busca semântica, rodando localmente, compara suas palavras com os objetos rastreados."
           },
           {
             "type": "plain-terms",
@@ -2114,11 +2830,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Busca objetos rastreados por texto; o modelo roda localmente (desligado por padrão)",
           "Gravação e detecção não exigem internet permanente.",
           "Recomenda-se hardware de detecção como iGPU Intel, módulo Hailo ou GPU NVIDIA.",
           "Busca semântica e reconhecimento de rostos e placas ficam desligados até ativar.",
           "Funciona com o Home Assistant.",
           "A versão 0.18.4 é de segurança."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Frigate na prática. Esta análise se baseia no repositório, na documentação e nas páginas de versões."
+          }
         ]
       },
       "getIt": {
@@ -2169,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Frigate": "18 de dezembro de 2026"
+            "Frigate": "31 de dezembro de 2026 (0.19.0 beta disponível; a estável é 0.18.4)"
           },
           {
             "Atributo": "Licença",
@@ -2191,7 +2914,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Atributo": "Empresa",
             "Frigate": "Frigate, Inc."
           }
-        ]
+        ],
+        "note": "Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
       "whatIs": {
         "id": "what-is-frigate",
@@ -2200,6 +2924,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O Frigate lê as câmeras, encontra movimento, detecta objetos nessas áreas e grava trechos.** A interface no navegador mostra imagens ao vivo, eventos e gravações.",
           "A documentação diz que uma CPU Intel com AVX e AVX2 capaz de rodar Debian deve servir e cita um mini PC N100 como exemplo para várias câmeras 1080p com atividade baixa a média.",
           "Decodificar o vídeo e detectar objetos são cargas diferentes; um acelerador sozinho não resolve a decodificação."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Frigate",
+        "numberedItems": [
+          "Prepare um computador Linux; o [guia inicial](https://docs.frigate.video/guides/getting_started) usa Debian.",
+          "Instale o Docker Engine (não o Docker Desktop) e adicione seu usuário ao grupo docker.",
+          "Crie as pastas `config/` e `storage/` e um `docker-compose.yml` com a imagem `ghcr.io/blakeblackshear/frigate:stable`.",
+          "Rode `docker compose up -d` e veja a senha de admin gerada com `docker logs frigate`.",
+          "Abra `https://server_ip:8971`, entre como `admin` e siga o assistente.",
+          "Adicione as câmeras, escolha um detector, ative a gravação e troque a senha."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**CPU:** segundo a documentação, um processador Intel com AVX e AVX2 que rode Debian deve funcionar.",
+          "**RAM:** 4 GB numa configuração básica com acelerador, 8 GB no mínimo com recursos extras e 16 GB recomendados com muitas câmeras ([guia](https://docs.frigate.video/frigate/planning_setup)).",
+          "**Detector:** GPU ou acelerador é muito recomendado; entre eles Hailo-8, Intel OpenVINO e GPUs NVIDIA.",
+          "**Armazenamento:** SSD ou HD local é melhor que NAS.",
+          "**Modelo de linguagem:** não recomendado em CPU."
         ]
       },
       "details": {
@@ -2239,11 +2986,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais compatíveis",
+        "columns": [
+          "Uso",
+          "Modelo"
+        ],
+        "rows": [
+          {
+            "Uso": "Descrições",
+            "Modelo": "`qwen4`"
+          },
+          {
+            "Uso": "Descrições",
+            "Modelo": "`qwen3-vl`"
+          },
+          {
+            "Uso": "Descrições",
+            "Modelo": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "Uso": "Descrições",
+            "Modelo": "`gemma4`"
+          },
+          {
+            "Uso": "Descrições (hardware fraco)",
+            "Modelo": "`lfm3-vl`"
+          },
+          {
+            "Uso": "Busca por texto (embutida)",
+            "Modelo": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "Modelos de visão recomendados pela documentação para Ollama ou llama.cpp; o modelo de busca é da Jina AI e roda localmente."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Achar um evento antigo.** Com a busca semântica ativa, digite por exemplo \"pessoa de colete amarelo\".",
+          "**Clipes parecidos.** Use \"Find Similar\" num objeto rastreado.",
+          "**Descrições legíveis.** Conecte um modelo de visão para ter uma descrição que se lê e se busca.",
+          "**Casa inteligente.** Use a integração com Home Assistant ou MQTT para automações."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Bus error ao iniciar.** O Docker reserva 64 MB de memória compartilhada por padrão; aumente o `shm-size`.",
+          "**Imagem MJPEG verde ou quebrada.** Em geral, largura e altura estão erradas.",
+          "**Modelo de chat para busca.** Retorna vetores, mas resultados ruins sem erro.",
+          "**Gravações não tocam.** As câmeras devem enviar H.264 ou transcodifique.",
+          "**Banco de dados em pasta de rede.** O SQLite funciona mal; guarde no disco interno."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O processamento das câmeras é local por padrão, com algumas conexões externas.** A PromptQuorum não inspecionou o tráfego."
+          "**O processamento das câmeras é local por padrão, com algumas conexões externas.**"
         ],
         "items": [
           "Ao iniciar, o Frigate consulta a versão mais recente no GitHub; `telemetry.version_check: false` desliga isso.",
@@ -2290,6 +3093,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Perguntas frequentes",
         "faqs": [
           {
+            "q": "Dá para buscar nas gravações do Frigate por texto?",
+            "a": "Sim. Com a busca semântica ativada, o Frigate compara suas palavras com os objetos rastreados usando um modelo Jina local."
+          },
+          {
             "q": "O Frigate precisa de um modelo de linguagem?",
             "a": "Não. Detecção e gravação funcionam sem ele."
           },
@@ -2324,7 +3131,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — configuração do modelo.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — conexões externas.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — versão 0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — serviço opcional de modelos."
+          "[Frigate+](https://frigate.video/plus/) — serviço opcional de modelos.",
+          "[Busca semântica](https://docs.frigate.video/configuration/semantic_search) — busca local.",
+          "[Primeiros passos](https://docs.frigate.video/guides/getting_started) — instalação.",
+          "[Planejamento](https://docs.frigate.video/frigate/planning_setup) — RAM e armazenamento.",
+          "[Solução de problemas](https://docs.frigate.video/troubleshooting/faqs) — erros comuns."
         ]
       },
       "relatedReading": {
@@ -2338,7 +3149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2346,11 +3157,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-ar.webp",
-    "title": "مراجعة Frigate: مسجل محلي مع كشف الأجسام بالذكاء الاصطناعي",
-    "seoTitle": "مراجعة Frigate: مسجل محلي مع نموذج LLM اختياري",
-    "intro": "Frigate مسجل فيديو شبكي مجاني مفتوح المصدر يكشف الأجسام في بث كاميرات IP على عتادك، ويمكن إضافة نموذج لغوي محلي لوصف الأحداث. تشرح المراجعة العتاد والإعداد وما يخرج إلى الإنترنت والبدائل.",
-    "metaDescription": "Frigate مسجل كاميرات مجاني تستضيفه بنفسك مع كشف محلي للأجسام ووصف اختياري للأحداث بنموذج محلي. تعرّف على العتاد والإعداد والقيود.",
-    "twitterDescription": "مراجعة Frigate: كشف محلي للكاميرات مع نموذج محلي اختياري. المصادر مدققة دون اختبار عملي.",
+    "title": "مراجعة Frigate: ابحث في أحداث الكاميرات بالكلمات",
+    "seoTitle": "مراجعة Frigate: ابحث في أحداث الكاميرات بالكلمات",
+    "intro": "Frigate مسجل فيديو شبكي مجاني ومفتوح المصدر يكشف الأجسام في بث كاميرات IP على عتادك. وأبرز ما فيه أنك تبحث عن الأحداث بوصف ما تريده، ويمكن لنموذج لغوي محلي وصفها بالكلمات.",
+    "metaDescription": "مراجعة Frigate: مسجل كاميرات محلي مجاني تبحث فيه عن الأحداث بالكلمات، مع وصف اختياري عبر Ollama. خطوات التثبيت ومتطلبات العتاد والأخطاء الشائعة.",
+    "twitterDescription": "مراجعة Frigate: مسجل كاميرات محلي مجاني تبحث فيه عن الأحداث بالكلمات، مع وصف اختياري عبر Ollama. خطوات التثبيت ومتطلبات العتاد والأخطاء الشائعة.",
     "audience": "أصحاب كاميرات IP ومحبو الاستضافة الذاتية الذين يريدون التسجيل والكشف دون اشتراك سحابي.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2372,15 +3183,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate مسجل فيديو تستضيفه بنفسك ويكشف الأجسام على عتادك، مع نموذج لغوي محلي اختياري لوصف الأحداث.** تعتمد المراجعة على المستودع والوثائق دون اختبار عملي.",
+    "leadAnswerBlock": "**مع Frigate تعثر على حدث من الكاميرا بكتابة ما رأيته: [البحث الدلالي](https://docs.frigate.video/configuration/semantic_search) يعمل محليًا ويطابق كلماتك مع الأجسام المتتبَّعة.** وهو مسجل مجاني تستضيفه بنفسك مع كشف فوري للأجسام، ويمكن لنموذج Ollama أو llama.cpp وصف الأحداث اختياريًا.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يستخدم Frigate نموذج LLM محليًا؟",
-        "answer": "فقط إذا فعّلته. كشف الأجسام رؤية حاسوبية تقليدية، ثم يمكن لنموذج رؤية ولغة في Ollama أو llama.cpp وصف الأحداث.",
+        "question": "لماذا تجرّب Frigate؟",
+        "answer": "لأنك تبحث في أحداث كاميراتك بكلمات عادية، مثل شخص يرتدي سترة صفراء، ويعمل نموذج البحث محليًا. الكشف والتسجيل مجانيان وتستضيفهما بنفسك.",
         "bullets": [
-          "مجاني بترخيص MIT، وخدمة Frigate+ الاختيارية بـ 50 دولارًا سنويًا.",
-          "يعمل ضمن Docker، على Linux أساسًا.",
-          "وصف الأحداث بنموذج لغوي معطّل افتراضيًا."
+          "بحث نصي في الأجسام المتتبَّعة (يجب تفعيله)",
+          "وصف اختياري بنموذج رؤية محلي",
+          "يعمل مع Home Assistant بترخيص MIT"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -2403,8 +3214,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "خطوات إعداد Frigate",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "إعداد نموذج محلي",
         "anchor": "ai-features"
+      },
+      {
+        "label": "النماذج المحلية المدعومة",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2439,7 +3270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate مسجل شبكي مفتوح المصدر بكشف لحظي للأجسام لكاميرات IP."
+            "text": "مع Frigate تعثر على حدث من الكاميرا بكتابة ما رأيته: البحث الدلالي يعمل محليًا ويطابق كلماتك مع الأجسام المتتبَّعة."
           },
           {
             "type": "plain-terms",
@@ -2447,11 +3278,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "ابحث في الأجسام المتتبَّعة بالنص، والنموذج يعمل محليًا (معطل افتراضيًا)",
           "لا يحتاج التسجيل والكشف إلى اتصال دائم بالإنترنت.",
           "يُنصح بعتاد كشف مثل معالج Intel الرسومي المدمج أو وحدة Hailo أو بطاقة NVIDIA.",
           "البحث الدلالي والتعرف على الوجوه واللوحات معطلة حتى تفعّلها.",
           "يعمل مع Home Assistant.",
           "الإصدار 0.18.4 تحديث أمني."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum برنامج Frigate عمليًا. تستند هذه المراجعة إلى المستودع والوثائق وصفحات الإصدارات."
+          }
         ]
       },
       "getIt": {
@@ -2502,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "آخر تحديث",
-            "Frigate": "18 ديسمبر 2026"
+            "Frigate": "31 ديسمبر 2026 (توجد نسخة 0.19.0 تجريبية، والمستقرة 0.18.4)"
           },
           {
             "السمة": "الترخيص",
@@ -2533,6 +3371,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**يقرأ Frigate بث الكاميرات ويرصد الحركة ثم يكشف الأجسام في تلك المناطق ويسجل مقاطع.** وتعرض واجهة المتصفح البث المباشر والأحداث والتسجيلات.",
           "تقول الوثائق إن معالج Intel يدعم AVX و AVX2 ويستطيع تشغيل Debian يفترض أن يكفي، وتذكر جهازًا صغيرًا بمعالج N100 مثالًا لعدة كاميرات 1080p بنشاط منخفض إلى متوسط.",
           "فك ترميز الفيديو وكشف الأجسام حملان منفصلان، فلا يحل المسرّع وحده مشكلة فك الترميز."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد Frigate",
+        "numberedItems": [
+          "جهّز جهاز Linux؛ ويستخدم [دليل البدء](https://docs.frigate.video/guides/getting_started) نظام Debian.",
+          "ثبّت Docker Engine (وليس Docker Desktop) وأضف مستخدمك إلى مجموعة docker.",
+          "أنشئ المجلدين `config/` و`storage/` وملف `docker-compose.yml` بالصورة `ghcr.io/blakeblackshear/frigate:stable`.",
+          "نفّذ `docker compose up -d` ثم اقرأ كلمة مرور المدير المولّدة بالأمر `docker logs frigate`.",
+          "افتح `https://server_ip:8971` وادخل باسم `admin` واتبع معالج الإعداد.",
+          "أضف الكاميرات واختر كاشفًا وفعّل التسجيل ثم غيّر كلمة المرور."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**المعالج:** تقول الوثائق إن معالج Intel يدعم AVX وAVX2 ويشغّل Debian ينبغي أن يكفي.",
+          "**الذاكرة:** 4 جيجابايت لإعداد أساسي مع مسرّع، و8 جيجابايت على الأقل مع الميزات الإضافية، و16 جيجابايت موصى بها مع كاميرات كثيرة ([دليل التخطيط](https://docs.frigate.video/frigate/planning_setup)).",
+          "**الكاشف:** يوصى بشدة بمسرّع أو بطاقة رسوميات، ومنها Hailo-8 وIntel OpenVINO وبطاقات NVIDIA.",
+          "**التخزين:** قرص محلي SSD أو HDD أفضل من NAS.",
+          "**النموذج اللغوي:** لا يوصى بتشغيله على المعالج."
         ]
       },
       "details": {
@@ -2572,11 +3433,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية المدعومة",
+        "columns": [
+          "الاستخدام",
+          "النموذج"
+        ],
+        "rows": [
+          {
+            "الاستخدام": "وصف الأحداث",
+            "النموذج": "`qwen4`"
+          },
+          {
+            "الاستخدام": "وصف الأحداث",
+            "النموذج": "`qwen3-vl`"
+          },
+          {
+            "الاستخدام": "وصف الأحداث",
+            "النموذج": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "الاستخدام": "وصف الأحداث",
+            "النموذج": "`gemma4`"
+          },
+          {
+            "الاستخدام": "وصف الأحداث (عتاد ضعيف)",
+            "النموذج": "`lfm3-vl`"
+          },
+          {
+            "الاستخدام": "البحث النصي (مدمج)",
+            "النموذج": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "نماذج الرؤية التي توصي بها الوثائق لـ Ollama أو llama.cpp، ونموذج البحث من Jina AI ويعمل محليًا."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**العثور على حدث سابق.** بعد تفعيل البحث الدلالي اكتب مثلًا «شخص يرتدي سترة صفراء».",
+          "**مقاطع مشابهة.** استخدم «Find Similar» على جسم متتبَّع.",
+          "**أوصاف مقروءة.** اربط نموذج رؤية لتحصل على وصف تقرؤه وتبحث فيه.",
+          "**المنزل الذكي.** شغّل الأتمتة من الاكتشافات عبر تكامل Home Assistant أو MQTT."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**خطأ Bus error عند التشغيل.** يخصص Docker افتراضيًا 64 ميجابايت للذاكرة المشتركة؛ زد `shm-size`.",
+          "**صورة MJPEG خضراء أو مشوهة.** غالبًا بسبب خطأ في العرض والارتفاع.",
+          "**استخدام نموذج محادثة للبحث.** يعيد متجهات لكن بنتائج ضعيفة دون رسالة خطأ.",
+          "**التسجيلات لا تعمل.** يجب أن ترسل الكاميرات H.264 أو تُحوَّل الترميزات.",
+          "**قاعدة البيانات على قرص شبكي.** لا يناسب SQLite؛ احفظها على القرص الداخلي."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**معالجة الكاميرات محلية افتراضيًا مع بعض الاتصالات الخارجية.** لم تفحص PromptQuorum حركة البيانات."
+          "**معالجة الكاميرات محلية افتراضيًا مع بعض الاتصالات الخارجية.**"
         ],
         "items": [
           "يسأل Frigate موقع GitHub عن أحدث إصدار عند التشغيل، ويعطّل ذلك الخيار `telemetry.version_check: false`.",
@@ -2623,6 +3540,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الأسئلة الشائعة",
         "faqs": [
           {
+            "q": "هل يمكن البحث في تسجيلات Frigate بالنص؟",
+            "a": "نعم. مع تفعيل البحث الدلالي يطابق Frigate كلماتك مع الأجسام المتتبَّعة بنموذج Jina يعمل محليًا."
+          },
+          {
             "q": "هل يحتاج Frigate إلى نموذج لغوي؟",
             "a": "لا. يعمل الكشف والتسجيل دونه."
           },
@@ -2657,7 +3578,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — إعداد النموذج اللغوي.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — الاتصالات الخارجية.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — الإصدار 0.18.4.",
-          "[Frigate+](https://frigate.video/plus/) — خدمة النماذج الاختيارية."
+          "[Frigate+](https://frigate.video/plus/) — خدمة النماذج الاختيارية.",
+          "[البحث الدلالي](https://docs.frigate.video/configuration/semantic_search) — بحث محلي.",
+          "[دليل البدء](https://docs.frigate.video/guides/getting_started) — خطوات التثبيت.",
+          "[تخطيط الإعداد](https://docs.frigate.video/frigate/planning_setup) — الذاكرة والتخزين.",
+          "[استكشاف الأخطاء](https://docs.frigate.video/troubleshooting/faqs) — الأخطاء الشائعة."
         ]
       },
       "relatedReading": {
@@ -2671,7 +3596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2679,11 +3604,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/frigate-review-hero-ko.webp",
-    "title": "Frigate 리뷰: AI 객체 감지를 갖춘 로컬 NVR",
-    "seoTitle": "Frigate 리뷰: 로컬 LLM을 붙일 수 있는 NVR",
-    "intro": "Frigate는 IP 카메라 영상 속 객체를 자체 하드웨어에서 감지하는 무료 오픈소스 네트워크 녹화기입니다. 로컬 언어 모델로 이벤트를 설명하게 할 수도 있습니다. 하드웨어, 설정, 외부 통신, 대안을 설명합니다.",
-    "metaDescription": "Frigate는 객체 감지를 로컬에서 처리하는 무료 자체 호스팅 NVR입니다. 선택적으로 로컬 모델 이벤트 설명을 지원합니다. 하드웨어와 설정, 제한을 정리했습니다.",
-    "twitterDescription": "Frigate 리뷰: 카메라 로컬 감지와 선택형 로컬 LLM. 출처를 확인했으며 직접 테스트하지 않았습니다.",
+    "title": "Frigate 리뷰: 말로 검색하는 무료 로컬 NVR",
+    "seoTitle": "Frigate 리뷰: 말로 검색하는 무료 로컬 NVR",
+    "intro": "Frigate는 자체 하드웨어에서 IP 카메라 영상의 객체를 감지하는 무료 오픈 소스 네트워크 녹화기입니다. 돋보이는 점은 찾는 내용을 글로 적어 이벤트를 검색할 수 있고, 로컬 언어 모델이 설명을 붙일 수 있다는 것입니다.",
+    "metaDescription": "Frigate 리뷰: 카메라 이벤트를 글로 검색할 수 있는 무료 로컬 NVR입니다. Ollama 설명 기능도 선택할 수 있습니다. 설치 순서, 하드웨어 요구 사항, 흔한 실수를 정리했습니다.",
+    "twitterDescription": "Frigate 리뷰: 카메라 이벤트를 글로 검색할 수 있는 무료 로컬 NVR입니다. Ollama 설명 기능도 선택할 수 있습니다. 설치 순서, 하드웨어 요구 사항, 흔한 실수를 정리했습니다.",
     "audience": "클라우드 구독 없이 녹화와 감지를 원하는 IP 카메라 사용자와 셀프호스팅 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2705,15 +3630,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Hailo-8",
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**Frigate는 자체 하드웨어에서 객체를 감지하는 자체 호스팅 녹화기이며, 선택적으로 로컬 언어 모델이 이벤트를 설명합니다.** 이 리뷰는 직접 테스트가 아니라 저장소와 문서를 바탕으로 합니다.",
+    "leadAnswerBlock": "**Frigate에서는 본 내용을 글로 입력해 카메라 이벤트를 찾을 수 있습니다. 로컬에서 실행되는 [시맨틱 검색](https://docs.frigate.video/configuration/semantic_search)이 입력한 말과 추적 객체를 대조합니다.** 실시간 객체 감지를 갖춘 무료 자체 호스팅 녹화기이며, Ollama나 llama.cpp 모델의 이벤트 설명도 선택할 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Frigate는 로컬 LLM을 사용합니까?",
-        "answer": "켠 경우에만 사용합니다. 객체 감지는 전통적인 컴퓨터 비전이며, Ollama나 llama.cpp의 비전 언어 모델이 이벤트를 설명할 수 있습니다.",
+        "question": "Frigate를 써 볼 이유는 무엇입니까?",
+        "answer": "\"노란 조끼를 입은 사람\" 같은 일상 표현으로 내 카메라 이벤트를 검색할 수 있고 검색 모델은 로컬에서 실행됩니다. 감지와 녹화는 무료 자체 호스팅입니다.",
         "bullets": [
-          "MIT 라이선스로 무료이며, 선택 서비스 Frigate+는 연 50달러입니다.",
-          "Docker로 실행하며 주로 Linux용입니다.",
-          "언어 모델 설명 기능은 기본적으로 꺼져 있습니다."
+          "추적 객체를 글로 검색(직접 켜야 함)",
+          "로컬 비전 모델의 선택형 이벤트 설명",
+          "Home Assistant 연동, MIT 라이선스"
         ],
         "updatedDate": "2026-12-18"
       }
@@ -2736,8 +3661,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-frigate"
       },
       {
+        "label": "Frigate 설치 순서",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "로컬 LLM 설정",
         "anchor": "ai-features"
+      },
+      {
+        "label": "지원하는 로컬 모델",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 제한",
@@ -2772,7 +3717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Frigate는 IP 카메라용 실시간 객체 감지를 갖춘 오픈소스 NVR입니다."
+            "text": "Frigate에서는 본 내용을 글로 입력해 카메라 이벤트를 찾을 수 있습니다. 로컬에서 실행되는 시맨틱 검색이 입력한 말과 추적 객체를 대조합니다."
           },
           {
             "type": "plain-terms",
@@ -2780,11 +3725,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "추적 객체를 글로 검색하며 모델은 로컬에서 실행됩니다(기본값은 꺼짐)",
           "녹화와 감지에는 상시 인터넷 연결이 필요 없습니다.",
           "Intel 내장 GPU, Hailo 모듈, NVIDIA GPU 같은 감지 하드웨어를 권장합니다.",
           "의미 검색, 얼굴 인식, 번호판 인식은 켜기 전까지 꺼져 있습니다.",
           "Home Assistant와 연동됩니다.",
           "0.18.4는 보안 업데이트 버전입니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Frigate를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트 저장소, 문서, 릴리스 페이지를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2835,7 +3787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최종 업데이트",
-            "Frigate": "2026년 12월 18일"
+            "Frigate": "2026년 12월 31일(0.19.0 베타 공개, 안정판은 0.18.4)"
           },
           {
             "항목": "라이선스",
@@ -2857,7 +3809,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "항목": "회사",
             "Frigate": "Frigate, Inc."
           }
-        ]
+        ],
+        "note": "가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
       "whatIs": {
         "id": "what-is-frigate",
@@ -2866,6 +3819,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate는 카메라 영상을 읽고 움직임을 찾은 뒤 그 영역에서 객체를 감지해 클립을 녹화합니다.** 브라우저 화면에서 실시간 영상, 이벤트, 녹화를 봅니다.",
           "문서에 따르면 Debian을 실행할 수 있는 AVX·AVX2 지원 Intel CPU면 작동할 것이며, 활동이 적거나 보통인 여러 1080p 카메라의 예로 소형 N100 미니 PC를 듭니다.",
           "영상 디코딩과 객체 감지는 별개의 부하이므로 가속기만으로는 디코딩이 해결되지 않습니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Frigate 설치 순서",
+        "numberedItems": [
+          "Linux 장비를 준비합니다. [시작 가이드](https://docs.frigate.video/guides/getting_started)는 Debian을 사용합니다.",
+          "Docker Engine(Docker Desktop 아님)을 설치하고 사용자를 docker 그룹에 추가합니다.",
+          "`config/`, `storage/` 폴더와 `ghcr.io/blakeblackshear/frigate:stable` 이미지를 쓰는 `docker-compose.yml`을 만듭니다.",
+          "`docker compose up -d`를 실행하고 `docker logs frigate`에서 생성된 관리자 암호를 확인합니다.",
+          "`https://server_ip:8971`을 열고 `admin`으로 로그인해 설정 마법사를 따릅니다.",
+          "카메라를 추가하고 감지기를 고른 뒤 녹화를 켜고 암호를 바꿉니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**CPU:** 문서에 따르면 AVX와 AVX2를 지원하고 Debian이 실행되는 Intel CPU면 동작합니다.",
+          "**RAM:** 가속기를 쓰는 기본 구성 4GB, 부가 기능 사용 시 최소 8GB, 카메라가 많으면 16GB 권장([계획 가이드](https://docs.frigate.video/frigate/planning_setup)).",
+          "**감지기:** GPU나 AI 가속기를 강력히 권장합니다. Hailo-8, Intel OpenVINO, NVIDIA GPU 등이 있습니다.",
+          "**저장 장치:** NAS보다 로컬 SSD나 HDD를 권장합니다.",
+          "**언어 모델:** CPU 실행은 권장하지 않습니다."
         ]
       },
       "details": {
@@ -2905,11 +3881,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "지원하는 로컬 모델",
+        "columns": [
+          "용도",
+          "모델"
+        ],
+        "rows": [
+          {
+            "용도": "이벤트 설명",
+            "모델": "`qwen4`"
+          },
+          {
+            "용도": "이벤트 설명",
+            "모델": "`qwen3-vl`"
+          },
+          {
+            "용도": "이벤트 설명",
+            "모델": "`qwen3.6 / qwen3.8`"
+          },
+          {
+            "용도": "이벤트 설명",
+            "모델": "`gemma4`"
+          },
+          {
+            "용도": "이벤트 설명(저사양)",
+            "모델": "`lfm3-vl`"
+          },
+          {
+            "용도": "텍스트 검색(내장)",
+            "모델": "Jina CLIP (jinav1)"
+          }
+        ],
+        "note": "문서가 Ollama나 llama.cpp용으로 권장하는 비전 모델입니다. 검색 모델은 Jina AI 제품이며 로컬에서 실행됩니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**지난 이벤트 찾기.** 시맨틱 검색을 켠 뒤 \"노란 조끼를 입은 사람\"처럼 입력합니다.",
+          "**비슷한 영상 찾기.** 추적 객체에서 \"Find Similar\"를 사용합니다.",
+          "**읽을 수 있는 설명.** 비전 모델을 연결해 읽고 검색할 수 있는 설명을 붙입니다.",
+          "**스마트 홈.** Home Assistant 연동이나 MQTT로 감지를 자동화에 씁니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**시작 시 Bus error.** Docker 공유 메모리 기본값은 64MB입니다. `shm-size`를 늘리십시오.",
+          "**MJPEG 화면이 초록색이거나 깨짐.** 대개 너비와 높이 설정이 잘못되었습니다.",
+          "**검색에 채팅 모델 사용.** 벡터는 나오지만 오류 없이 결과가 나빠집니다.",
+          "**녹화가 재생되지 않음.** 카메라는 H.264를 보내거나 트랜스코딩해야 합니다.",
+          "**네트워크 공유에 데이터베이스 저장.** SQLite에 맞지 않으니 내부 디스크에 두십시오."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 제한",
         "content": [
-          "**카메라 처리는 기본적으로 로컬이지만 일부 외부 연결이 있습니다.** PromptQuorum은 통신을 검사하지 않았습니다."
+          "**카메라 처리는 기본적으로 로컬이지만 일부 외부 연결이 있습니다.**"
         ],
         "items": [
           "시작할 때 GitHub에서 최신 버전을 확인합니다. `telemetry.version_check: false`로 끌 수 있습니다.",
@@ -2956,6 +3988,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "자주 묻는 질문",
         "faqs": [
           {
+            "q": "Frigate 녹화를 글로 검색할 수 있습니까?",
+            "a": "네. 시맨틱 검색을 켜면 로컬에서 실행되는 Jina 모델이 입력한 말과 추적 객체를 대조합니다."
+          },
+          {
             "q": "Frigate에 언어 모델이 꼭 필요합니까?",
             "a": "아니요. 감지와 녹화는 모델 없이 작동합니다."
           },
@@ -2990,7 +4026,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GenAI configuration](https://docs.frigate.video/configuration/genai/genai_config) — 언어 모델 설정.",
           "[Network requirements](https://docs.frigate.video/frigate/network_requirements) — 외부 연결.",
           "[Releases](https://github.com/blakeblackshear/frigate/releases) — 0.18.4 버전.",
-          "[Frigate+](https://frigate.video/plus/) — 선택형 모델 서비스."
+          "[Frigate+](https://frigate.video/plus/) — 선택형 모델 서비스.",
+          "[시맨틱 검색](https://docs.frigate.video/configuration/semantic_search) — 로컬 검색.",
+          "[시작 가이드](https://docs.frigate.video/guides/getting_started) — 설치 순서.",
+          "[구성 계획](https://docs.frigate.video/frigate/planning_setup) — RAM과 저장 장치.",
+          "[문제 해결](https://docs.frigate.video/troubleshooting/faqs) — 흔한 오류."
         ]
       },
       "relatedReading": {
@@ -3003,5 +4043,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

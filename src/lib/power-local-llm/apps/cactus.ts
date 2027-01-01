@@ -2,7 +2,7 @@
 // Added 2026-12-25 from the owner's app list; independent PromptQuorum entry, no maker outreach, no founder badge.
 // Facts verified 2026-12-25 against github.com/cactus-compute/cactus (README, llms.txt, LICENSE Apache-2.0), pypi.org/project/cactus-compute,
 // huggingface.co/Cactus-Compute/cactus (platform table) and cactuscompute.com (home, device guide, Privacy Policy, Terms).
-// Freshness: cactus-compute 4.4.1 on PyPI 2026-12-23; default-branch code commits the same day -> NOT stale.
+// Freshness: cactus-compute 4.4.3 on PyPI 2026-12-31 (read 2027-01-01) -> NOT stale.
 // HQ: US — Privacy Policy and Terms (both 2026-09-21): "Cactus Compute, Inc., a Delaware corporation ... Dover, DE".
 // Price: package free (Apache 2.0); hosted fine-tuning platform has paid monthly plans (Terms), amounts only on the billing page.
 
@@ -48,13 +48,13 @@ export const app: ToolRecord = {
   reviewSlug: 'cactus-review',
   pqReview: {
     date: '2026-12-25',
-    version: '4.4.1',
+    version: '4.4.3',
     versionSourceUrl: 'https://pypi.org/project/cactus-compute/',
   },
   // Verified 2026-12-25; OpenAI-compatible server exists only via the Mac-only MLX command, so it is not set here.
   compare: { appleSilicon: true, cpuInference: true },
   verdict: 'Best for developers who need a few reliable text or voice triggered actions on modest hardware; not a general chat runner, speech covers seven European languages and the image text reader reads Latin script only.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // cactus-compute 4.4.1 on PyPI
+  lastUpstreamUpdate: '2026-12-31', // cactus-compute 4.4.3 on PyPI, read 2027-01-01
   lastUpstreamUpdateSource: 'https://pypi.org/project/cactus-compute/',
 }

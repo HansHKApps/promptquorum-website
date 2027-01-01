@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-en.webp",
-    "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
-    "seoTitle": "Topaz Video Review: AI Video Upscaling and Cloud",
+    "title": "Topaz Video Review: AI Upscaling on Your Own GPU",
+    "seoTitle": "Topaz Video Review: AI Upscaling on Your Own GPU",
     "intro": "Topaz Video is a desktop app for Windows and Mac that upscales and cleans up video with AI models. According to the maker, it renders on your own GPU and also offers credit-based cloud rendering. This review covers platforms, prices, and what stays on your computer or goes online.",
-    "metaDescription": "Topaz Video is a Windows and Mac video enhancement app with GPU and cloud rendering. Subscriptions from $299 a year, per the maker. Sources checked.",
-    "twitterDescription": "Topaz Video review: AI video upscaling for Windows and Mac with GPU and cloud rendering and subscription plans. Sources checked, not hands-on tested.",
+    "metaDescription": "Topaz Video upscales and denoises on your own GPU, per the maker. Setup steps, hardware needs, local and cloud models, plans from $299 a year.",
+    "twitterDescription": "Topaz Video review: AI upscaling on your own GPU with unlimited local renders per the maker, optional cloud rendering and subscription plans.",
     "audience": "People who upscale, denoise or restore video on Windows or Mac and want to know which Topaz Video models render on their own GPU, which use cloud credits and what the plans cost.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video is a desktop app for Windows and Mac that enhances existing footage with AI models: upscaling, denoising and frame interpolation.** According to the maker, it renders on your own GPU and also offers credit-based cloud rendering, with some models available only in the cloud. This review is based on the maker's website, documentation, release post and legal pages, not on hands-on testing.",
+    "leadAnswerBlock": "**Topaz Video runs AI upscaling, denoising and frame interpolation on your own GPU, with unlimited local rendering on desktop plans, according to the maker.** It is a subscription app for Windows and Mac that works standalone or as a plugin. Credit-based cloud rendering is optional, and some models are cloud-only.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Topaz Video render on my own computer?",
@@ -57,6 +57,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Get Started With Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -69,12 +73,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Which Models Run on Your Computer",
+        "anchor": "local-models"
+      },
+      {
         "label": "Plans and Prices",
         "anchor": "plans"
       },
       {
         "label": "GPU, Cloud and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -117,14 +133,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Platforms: Windows 10 and 11, and Macs with an M-series chip, per the system requirements page.",
           "Latest version read: 1.8.0, posted on 11 December 2026; earlier releases carried the name Topaz Video AI.",
           "Prices: subscriptions only; Personal $299 a year, Pro $699 a year, per the pricing page.",
-          "Source code: closed source; PromptQuorum found no public repository."
+          "Source code: closed source, licensed under the maker's licence agreement."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Topaz Video. This review is based on the maker's website, documentation, release post and legal pages."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get Topaz Video",
         "content": [
-          "**Topaz Video is a subscription desktop app; the maker's product page links the download and the plans.** PromptQuorum did not download or run the installers."
+          "**Topaz Video is a subscription desktop app; the maker's product page links the download and the plans.**"
         ],
         "columns": [
           "Item",
@@ -161,6 +183,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "According to the release post, Windows uses an MSI installer and Mac a PKG installer. Requirements per the maker's docs: macOS 13 or later on an M-series Mac, or Windows 10 or later; see the requirements section for memory and GPU figures."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Get Started With Topaz Video",
+        "content": [
+          "**The steps follow the maker's quick start guide.**"
+        ],
+        "numberedItems": [
+          "Compare your computer with the [system requirements](https://docs.topazlabs.com/topaz-video/system-requirements).",
+          "Download the installer from your Topaz Labs account and install it on the startup disk, not an external drive.",
+          "Activate with the email account you used to buy it; installing, activating and updating need internet.",
+          "In the Neuroserver Model Manager, choose which models to download; greyed-out models exceed your hardware or plan.",
+          "Import a video by drag and drop or with Ctrl+I (Windows) or Cmd+I (Mac).",
+          "Start from a preset or from scratch, set output resolution and video type, then pick a model; the guide suggests Proteus first.",
+          "Render a preview (up to 30 seconds), then export with your chosen encoder and container."
+        ],
+        "note": "Source: [quick start guide](https://docs.topazlabs.com/topaz-video/quick-start), read 1 January 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -232,6 +271,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Recommended": "Windows 11, 32 GB+ RAM, 8 GB+ VRAM, 60 GB disk"
           },
           {
+            "Platform": "Starlight Mini (Windows)",
+            "Minimum": "NVIDIA 10 GB or AMD 20 GB VRAM, 32 GB RAM",
+            "Recommended": "16 GB VRAM or more (NVIDIA)"
+          },
+          {
             "Platform": "Starlight Fast 3 (Mac)",
             "Minimum": "macOS 15, 16 GB",
             "Recommended": "24 GB"
@@ -243,6 +287,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "The release post says Starlight Fast 3 renders locally on Nvidia and Mac only (AMD marked coming soon) and flags a known issue that blocks 12 GB Nvidia cards. The requirements page lists Starlight Sharp and HQ as cloud rendering only on Mac. Snapdragon processors, virtual machines and external GPUs are not supported."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Which Models Run on Your Computer",
+        "items": [
+          "**Local rendering:** the maker says desktop plans include unlimited local rendering on your GPU.",
+          "**Cloud only:** Astra 2 and Starlight Precise 2.7, per the product page.",
+          "**Starlight Sharp and HQ:** local for all subscribers since 1.8.0, but not yet on Macs (Sharp also not on AMD GPUs), per the system requirements page.",
+          "**Starlight Fast 3:** local on Nvidia and Mac; AMD is marked as coming soon in the release post.",
+          "**Extra filters:** local Starlight renders cannot be combined with other enhancements or filters."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -288,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU, Cloud and Limits",
         "content": [
-          "**Rendering on your GPU keeps files on your computer; cloud rendering uploads them, according to the maker.** PromptQuorum did not inspect network traffic."
+          "**Rendering on your GPU keeps files on your computer; cloud rendering uploads them, according to the maker.**"
         ],
         "items": [
           "The FAQ says Topaz Video \"runs locally on your GPU\", and the product page says of local rendering: \"Your files never leave your computer.\"",
@@ -299,6 +354,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The maker's privacy policy PDF (dated 15 September 2025) says Topaz Labs will not use your media content, including images and videos, to train its AI models without your prior consent, and allows de-identified, aggregated or synthetic data derived from it to improve its algorithms.",
           "Before you send footage of other people or client material to cloud rendering, check the maker's privacy policy and your own obligations; this is not legal advice."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Old footage to 4K.** The product page names upscaling archival video as a use.",
+          "**Smoother or slow motion.** Frame interpolation adds frames between existing ones.",
+          "**Inside an editor.** Run it as a plugin; the product page shows After Effects and DaVinci Resolve.",
+          "**Long videos on a weak laptop.** The docs suggest cloud rendering for videos of 30 minutes or longer; it costs credits and uploads the file."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Installing to an external drive.** The guide says the app needs to be on the startup disk.",
+          "**Moving the models or project folders.** The troubleshooting page says this can cause missing models and export errors.",
+          "**Stacking filters.** The guide recommends no more than two per file for faster performance.",
+          "**Running out of memory.** Close other apps, process fewer files or filters, or lower memory usage in Preferences.",
+          "**Blocked model downloads.** Check whether a VPN, proxy, firewall or antivirus blocks the app.",
+          "**Forgetting cloud downloads.** Finished cloud renders are removed after 7 days."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -353,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is Topaz Video open source?",
-            "a": "PromptQuorum found no public source repository, and the maker's licence agreement says its services are provided under licence, not sold."
+            "a": "No. The maker's licence agreement says its services are provided under licence, not sold, and the app is closed source."
           },
           {
             "q": "Was Topaz Video called Topaz Video AI?",
@@ -370,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Topaz Video suits people who enhance or upscale video on Windows or Mac and want, according to the maker, rendering on their own GPU with optional cloud rendering.",
-          "The reservations: subscription-only pricing, cloud-only models that use credits and upload the video, a higher hardware floor for the Starlight models, closed source, and PromptQuorum did not test output quality or speed."
+          "The reservations: subscription-only pricing, cloud-only models that use credits and upload the video, a higher hardware floor for the Starlight models, and closed source."
         ]
       },
       "sources": {
@@ -394,9 +472,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://www.topazlabs.com/topaz-video",
+    "nugget": {
+      "angle": "AI upscaling on your own GPU with unlimited local rendering",
+      "fact": "The product page says Topaz Video runs locally on your GPU and desktop plans include unlimited local rendering.",
+      "sourceUrl": "https://www.topazlabs.com/topaz-video",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -404,11 +489,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-de.webp",
-    "title": "Topaz Video Test: KI-Videoverbesserung für Windows und Mac",
-    "seoTitle": "Topaz Video Test: KI-Video-Upscaling und Cloud-Rendering",
-    "intro": "Topaz Video ist eine Desktop-App für Windows und Mac, die Videos mit KI-Modellen hochskaliert und aufbereitet. Laut Hersteller rendert sie auf Ihrer eigenen GPU und bietet zusätzlich Cloud-Rendering gegen Credits. Der Test behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt oder online geht.",
-    "metaDescription": "Topaz Video: Videoverbesserung für Windows und Mac mit GPU- und Cloud-Rendering. Abos ab 299 $ im Jahr laut Hersteller. Quellen geprüft, nicht getestet.",
-    "twitterDescription": "Topaz Video im Test: KI-Video-Upscaling für Windows und Mac mit GPU- und Cloud-Rendering und Abo-Tarifen. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Topaz Video Review: KI-Upscaling auf der eigenen GPU",
+    "seoTitle": "Topaz Video Review: KI-Upscaling auf der eigenen GPU",
+    "intro": "Topaz Video ist eine Desktop-App für Windows und Mac, die Videos mit KI-Modellen hochskaliert und aufbereitet. Laut Hersteller rendert sie auf Ihrer eigenen GPU und bietet zusätzlich Cloud-Rendering gegen Credits. Diese Rezension behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt oder online geht.",
+    "metaDescription": "Topaz Video skaliert und entrauscht laut Hersteller auf der eigenen GPU. Einrichtung, Hardware, lokale und Cloud-Modelle, Tarife ab 299 US-Dollar.",
+    "twitterDescription": "Topaz Video Review: KI-Upscaling auf der eigenen GPU mit laut Hersteller unbegrenztem lokalem Rendering, optionaler Cloud und Abo.",
     "audience": "Menschen, die unter Windows oder Mac Videos hochskalieren, entrauschen oder restaurieren und wissen wollen, welche Topaz-Video-Modelle auf der eigenen GPU rendern, welche Cloud-Credits brauchen und was die Tarife kosten.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -423,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video ist eine Desktop-App für Windows und Mac, die vorhandenes Videomaterial mit KI-Modellen verbessert: Hochskalierung, Entrauschen und Zwischenbildberechnung.** Laut Hersteller rendert sie auf Ihrer eigenen GPU und bietet zusätzlich Cloud-Rendering gegen Credits, wobei einige Modelle nur in der Cloud verfügbar sind. Der Test beruht auf Website, Dokumentation, Release-Beitrag und Rechtstexten des Herstellers, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**Topaz Video führt KI-Upscaling, Entrauschen und Zwischenbildberechnung auf Ihrer eigenen GPU aus; laut Hersteller ist lokales Rendering in Desktop-Tarifen unbegrenzt.** Die Abo-App für Windows und Mac läuft eigenständig oder als Plugin. Cloud-Rendering gegen Credits ist optional, einige Modelle gibt es nur in der Cloud.",
     "quickAnswerTop": {
       "de": {
         "question": "Rendert Topaz Video auf meinem eigenen Rechner?",
@@ -446,6 +531,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "So starten Sie mit Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -458,12 +547,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Welche Modelle auf Ihrem Rechner laufen",
+        "anchor": "local-models"
+      },
+      {
         "label": "Tarife und Preise",
         "anchor": "plans"
       },
       {
         "label": "GPU, Cloud und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -506,14 +607,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plattformen: Windows 10 und 11 sowie Macs mit M-Chip, laut Seite zu den Systemanforderungen.",
           "Gelesene aktuelle Version: 1.8.0, veröffentlicht am 11. Dezember 2026; frühere Versionen hießen Topaz Video AI.",
           "Preise: nur Abos; Personal 299 $ pro Jahr, Pro 699 $ pro Jahr, laut Preisseite.",
-          "Quellcode: Closed Source; PromptQuorum fand kein öffentliches Repository."
+          "Quellcode: Closed Source, lizenziert nach dem Lizenzvertrag des Herstellers."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Topaz Video nicht selbst getestet. Diese Rezension beruht auf Website, Dokumentation, Release-Beitrag und Rechtstexten des Herstellers."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Topaz Video bekommen",
         "content": [
-          "**Topaz Video ist eine Desktop-App im Abo; die Produktseite des Herstellers verlinkt Download und Tarife.** PromptQuorum hat die Installer nicht heruntergeladen oder ausgeführt."
+          "**Topaz Video ist eine Desktop-App im Abo; die Produktseite des Herstellers verlinkt Download und Tarife.**"
         ],
         "columns": [
           "Angebot",
@@ -550,6 +657,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Laut Release-Beitrag nutzt Windows einen MSI-Installer und der Mac einen PKG-Installer. Voraussetzungen laut Doku des Herstellers: macOS 13 oder neuer auf einem Mac mit M-Chip oder Windows 10 oder neuer; Arbeitsspeicher und GPU stehen im Abschnitt Anforderungen."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "So starten Sie mit Topaz Video",
+        "content": [
+          "**Die Schritte folgen der Kurzanleitung des Herstellers.**"
+        ],
+        "numberedItems": [
+          "Vergleichen Sie Ihren Rechner mit den [Systemanforderungen](https://docs.topazlabs.com/topaz-video/system-requirements).",
+          "Installer aus dem Topaz-Labs-Konto laden und auf dem Systemlaufwerk installieren, nicht auf einer externen Festplatte.",
+          "Mit dem E-Mail-Konto des Kaufs aktivieren; Installation, Aktivierung und Updates brauchen Internet.",
+          "Im Neuroserver Model Manager die Modelle zum Download wählen; ausgegraute übersteigen Hardware oder Tarif.",
+          "Video per Drag-and-drop oder mit Strg+I (Windows) bzw. Cmd+I (Mac) importieren.",
+          "Mit Preset oder von Grund auf starten, Ausgabeauflösung und Videotyp setzen, Modell wählen; die Anleitung empfiehlt zuerst Proteus.",
+          "Vorschau rendern (bis 30 Sekunden), dann mit gewähltem Encoder und Container exportieren."
+        ],
+        "note": "Quelle: [Kurzanleitung](https://docs.topazlabs.com/topaz-video/quick-start), gelesen am 1. Januar 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -621,6 +745,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Empfohlen": "Windows 11, 32 GB+ RAM, 8 GB+ VRAM, 60 GB"
           },
           {
+            "Plattform": "Starlight Mini (Windows)",
+            "Minimum": "NVIDIA 10 GB oder AMD 20 GB VRAM, 32 GB RAM",
+            "Empfohlen": "16 GB VRAM oder mehr (NVIDIA)"
+          },
+          {
             "Plattform": "Starlight Fast 3 (Mac)",
             "Minimum": "macOS 15, 16 GB",
             "Empfohlen": "24 GB"
@@ -632,6 +761,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Laut Release-Beitrag rendert Starlight Fast 3 lokal nur auf Nvidia und Mac (AMD: „coming soon“) und hat ein bekanntes Problem, das 12-GB-Nvidia-Karten blockiert. Die Anforderungsseite führt Starlight Sharp und HQ auf dem Mac nur als Cloud-Rendering. Snapdragon-Prozessoren, virtuelle Maschinen und externe GPUs werden nicht unterstützt."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Welche Modelle auf Ihrem Rechner laufen",
+        "items": [
+          "**Lokales Rendering:** Laut Hersteller enthalten Desktop-Tarife unbegrenztes lokales Rendering auf Ihrer GPU.",
+          "**Nur Cloud:** Astra 2 und Starlight Precise 2.7, laut Produktseite.",
+          "**Starlight Sharp und HQ:** seit 1.8.0 für alle Abonnenten lokal, laut Systemanforderungen aber noch nicht auf Macs (Sharp auch nicht auf AMD-GPUs).",
+          "**Starlight Fast 3:** lokal auf Nvidia und Mac; AMD ist im Release-Beitrag als „bald“ markiert.",
+          "**Zusätzliche Filter:** Lokale Starlight-Renderings lassen sich nicht mit anderen Verbesserungen oder Filtern kombinieren."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -677,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU, Cloud und Grenzen",
         "content": [
-          "**Rendering auf Ihrer GPU hält Dateien laut Hersteller auf Ihrem Rechner; Cloud-Rendering lädt sie hoch.** PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**Rendering auf Ihrer GPU hält Dateien laut Hersteller auf Ihrem Rechner; Cloud-Rendering lädt sie hoch.**"
         ],
         "items": [
           "Die FAQ sagt, Topaz Video „runs locally on your GPU“, und die Produktseite sagt zum lokalen Rendering: „Your files never leave your computer.“",
@@ -688,6 +828,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut PDF der Datenschutzerklärung des Herstellers (Stand 15. September 2025) nutzt Topaz Labs Ihre Medieninhalte, auch Bilder und Videos, nicht ohne Ihre vorherige Zustimmung zum Training seiner KI-Modelle, erlaubt aber abgeleitete, de-identifizierte, aggregierte oder synthetische Daten zur Verbesserung seiner Algorithmen.",
           "Bevor Sie Aufnahmen anderer Personen oder Kundenmaterial ins Cloud-Rendering schicken, prüfen Sie die Datenschutzerklärung des Herstellers und Ihre eigenen Pflichten; das ist keine Rechtsberatung."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Altes Material auf 4K.** Die Produktseite nennt das Hochskalieren von Archivvideos.",
+          "**Flüssigere Bewegung oder Zeitlupe.** Die Zwischenbildberechnung fügt Bilder ein.",
+          "**Im Schnittprogramm.** Als Plugin nutzbar; die Produktseite zeigt After Effects und DaVinci Resolve.",
+          "**Lange Videos auf schwachem Laptop.** Die Dokumentation empfiehlt Cloud-Rendering ab etwa 30 Minuten; es kostet Credits und lädt die Datei hoch."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Installation auf externer Festplatte.** Laut Anleitung muss die App auf dem Systemlaufwerk liegen.",
+          "**Modell- oder Projektordner verschieben.** Laut Fehlerbehebung kann das fehlende Modelle und Exportfehler verursachen.",
+          "**Zu viele Filter.** Die Anleitung empfiehlt höchstens zwei pro Datei für mehr Tempo.",
+          "**Zu wenig Speicher.** Andere Apps schließen, weniger Dateien oder Filter verarbeiten oder die Speichernutzung in den Einstellungen senken.",
+          "**Blockierte Modell-Downloads.** Prüfen, ob VPN, Proxy, Firewall oder Virenschutz die App blockieren.",
+          "**Cloud-Ergebnisse nicht laden.** Fertige Cloud-Renderings werden nach 7 Tagen entfernt."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -710,17 +873,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[LocalSR](/de/power-local-llm/localsr-review)",
             "Wählen, wenn": "Sie einen quelloffenen Bild- und Video-Upscaler wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[Upscayl](/de/power-local-llm/upscayl-review)",
             "Wählen, wenn": "Sie einen quelloffenen Bild-Upscaler für den Desktop wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[Real-ESRGAN](/de/power-local-llm/real-esrgan-ai-image-upscaler-review)",
             "Wählen, wenn": "Sie einen Bild-Upscaler für die Kommandozeile wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           }
         ]
       },
@@ -742,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist Topaz Video quelloffen?",
-            "a": "PromptQuorum fand kein öffentliches Quellcode-Repository, und laut Lizenzvertrag des Herstellers werden die Dienste unter Lizenz bereitgestellt und nicht verkauft."
+            "a": "Nein. Laut Lizenzvertrag des Herstellers werden die Dienste unter Lizenz bereitgestellt und nicht verkauft; die App ist Closed Source."
           },
           {
             "q": "Hieß Topaz Video früher Topaz Video AI?",
@@ -759,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Topaz Video eignet sich für Menschen, die unter Windows oder Mac Videos verbessern oder hochskalieren und laut Hersteller auf der eigenen GPU rendern möchten, mit optionalem Cloud-Rendering.",
-          "Die Vorbehalte: reine Abo-Preise, Cloud-only-Modelle, die Credits verbrauchen und das Video hochladen, höhere Hardware-Anforderungen für die Starlight-Modelle, Closed Source, und PromptQuorum hat weder Ausgabequalität noch Geschwindigkeit getestet."
+          "Die Vorbehalte: reine Abo-Preise, Cloud-only-Modelle, die Credits verbrauchen und das Video hochladen, höhere Hardware-Anforderungen für die Starlight-Modelle und Closed Source."
         ]
       },
       "sources": {
@@ -785,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -793,11 +956,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-es.webp",
-    "title": "Reseña de Topaz Video: mejora de vídeo con IA para Windows y Mac",
-    "seoTitle": "Reseña de Topaz Video: escalado de vídeo con IA y nube",
+    "title": "Topaz Video Review: escalado con IA en tu propia GPU",
+    "seoTitle": "Topaz Video Review: escalado con IA en tu propia GPU",
     "intro": "Topaz Video es una app de escritorio para Windows y Mac que escala y limpia vídeo con modelos de IA. Según el fabricante, renderiza en tu propia GPU y también ofrece renderizado en la nube por créditos. Esta reseña cubre plataformas, precios y qué se queda en tu equipo o va a internet.",
-    "metaDescription": "Topaz Video: app de mejora de vídeo para Windows y Mac con renderizado en GPU y en la nube. Suscripciones desde 299 $ al año, según el fabricante.",
-    "twitterDescription": "Reseña de Topaz Video: escalado de vídeo con IA para Windows y Mac con renderizado en GPU y nube y suscripciones. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Topaz Video escala y limpia vídeo en tu propia GPU, según el fabricante. Instalación, requisitos, modelos locales y en la nube, desde 299 dólares.",
+    "twitterDescription": "Topaz Video Review: escalado con IA en tu GPU con renderizado local ilimitado según el fabricante, nube opcional y suscripción.",
     "audience": "Personas que escalan, limpian de ruido o restauran vídeo en Windows o Mac y quieren saber qué modelos de Topaz Video renderizan en su propia GPU, cuáles usan créditos en la nube y cuánto cuestan los planes.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -812,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video es una app de escritorio para Windows y Mac que mejora vídeo ya grabado con modelos de IA: escalado, reducción de ruido e interpolación de fotogramas.** Según el fabricante, renderiza en tu propia GPU y también ofrece renderizado en la nube por créditos, con algunos modelos disponibles solo en la nube. Esta reseña se basa en la web, la documentación, la publicación de la versión y los textos legales del fabricante, no en pruebas propias.",
+    "leadAnswerBlock": "**Topaz Video ejecuta escalado, reducción de ruido e interpolación de fotogramas con IA en tu propia GPU; según el fabricante, el renderizado local es ilimitado en los planes de escritorio.** Es una app por suscripción para Windows y Mac que funciona sola o como plugin. La nube con créditos es opcional y algunos modelos son solo de nube.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Topaz Video renderiza en mi propio equipo?",
@@ -835,6 +998,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo empezar con Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -847,12 +1014,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Qué modelos se ejecutan en tu equipo",
+        "anchor": "local-models"
+      },
+      {
         "label": "Planes y precios",
         "anchor": "plans"
       },
       {
         "label": "GPU, nube y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -895,14 +1074,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plataformas: Windows 10 y 11, y Mac con chip serie M, según la página de requisitos del sistema.",
           "Última versión consultada: 1.8.0, publicada el 11 de diciembre de 2026; las versiones anteriores se llamaban Topaz Video AI.",
           "Precios: solo suscripciones; Personal 299 $ al año, Pro 699 $ al año, según la página de precios.",
-          "Código fuente: cerrado; PromptQuorum no encontró un repositorio público."
+          "Código fuente: cerrado, bajo el contrato de licencia del fabricante."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Topaz Video. Esta reseña se basa en la web, la documentación, la publicación de la versión y los textos legales del fabricante."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Conseguir Topaz Video",
         "content": [
-          "**Topaz Video es una app de escritorio por suscripción; la página de producto del fabricante enlaza la descarga y los planes.** PromptQuorum no descargó ni ejecutó los instaladores."
+          "**Topaz Video es una app de escritorio por suscripción; la página de producto del fabricante enlaza la descarga y los planes.**"
         ],
         "columns": [
           "Elemento",
@@ -939,6 +1124,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Según la publicación de la versión, Windows usa un instalador MSI y Mac un instalador PKG. Requisitos según la documentación del fabricante: macOS 13 o posterior en un Mac con chip serie M, o Windows 10 o posterior; la memoria y la GPU figuran en la sección de requisitos."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo empezar con Topaz Video",
+        "content": [
+          "**Los pasos siguen la guía rápida del fabricante.**"
+        ],
+        "numberedItems": [
+          "Compara tu equipo con los [requisitos del sistema](https://docs.topazlabs.com/topaz-video/system-requirements).",
+          "Descarga el instalador desde tu cuenta de Topaz Labs e instálalo en el disco de arranque, no en uno externo.",
+          "Actívalo con el correo de la compra; instalar, activar y actualizar requiere internet.",
+          "En el Neuroserver Model Manager elige qué modelos descargar; los atenuados superan tu hardware o plan.",
+          "Importa un vídeo arrastrándolo o con Ctrl+I (Windows) o Cmd+I (Mac).",
+          "Parte de un ajuste predefinido o de cero, fija resolución y tipo de vídeo y elige modelo; la guía sugiere empezar con Proteus.",
+          "Genera una vista previa (hasta 30 segundos) y exporta con el codificador y contenedor elegidos."
+        ],
+        "note": "Fuente: [guía rápida](https://docs.topazlabs.com/topaz-video/quick-start), leída el 1 de enero de 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1010,6 +1212,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Recomendado": "Windows 11, 32 GB+ de RAM, 8 GB+ de VRAM, 60 GB"
           },
           {
+            "Plataforma": "Starlight Mini (Windows)",
+            "Mínimo": "NVIDIA 10 GB o AMD 20 GB de VRAM, 32 GB de RAM",
+            "Recomendado": "16 GB de VRAM o más (NVIDIA)"
+          },
+          {
             "Plataforma": "Starlight Fast 3 (Mac)",
             "Mínimo": "macOS 15, 16 GB",
             "Recomendado": "24 GB"
@@ -1021,6 +1228,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Según la publicación de la versión, Starlight Fast 3 renderiza localmente solo en Nvidia y Mac (AMD figura como próximamente) e indica un problema conocido que bloquea las tarjetas Nvidia de 12 GB. La página de requisitos lista Starlight Sharp y HQ solo con renderizado en la nube en Mac. No se admiten procesadores Snapdragon, máquinas virtuales ni GPU externas."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Qué modelos se ejecutan en tu equipo",
+        "items": [
+          "**Renderizado local:** según el fabricante, los planes de escritorio incluyen renderizado local ilimitado en tu GPU.",
+          "**Solo nube:** Astra 2 y Starlight Precise 2.7, según la página del producto.",
+          "**Starlight Sharp y HQ:** locales para todos los suscriptores desde 1.8.0, pero aún no en Mac (Sharp tampoco en GPU AMD), según los requisitos del sistema.",
+          "**Starlight Fast 3:** local en Nvidia y Mac; AMD figura como próximamente en la publicación de la versión.",
+          "**Filtros extra:** los renderizados Starlight locales no se pueden combinar con otras mejoras o filtros."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1066,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU, nube y límites",
         "content": [
-          "**Según el fabricante, renderizar en tu GPU mantiene los archivos en tu equipo; el renderizado en la nube los sube.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Según el fabricante, renderizar en tu GPU mantiene los archivos en tu equipo; el renderizado en la nube los sube.**"
         ],
         "items": [
           "La FAQ dice que Topaz Video «runs locally on your GPU», y la página de producto dice del renderizado local: «Your files never leave your computer.»",
@@ -1077,6 +1295,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El PDF de la política de privacidad del fabricante (fechado el 15 de septiembre de 2025) dice que Topaz Labs no usará tu contenido multimedia, incluidas imágenes y vídeos, para entrenar sus modelos de IA sin tu consentimiento previo, y permite usar datos derivados desidentificados, agregados o sintéticos para mejorar sus algoritmos.",
           "Antes de enviar grabaciones de otras personas o material de clientes al renderizado en la nube, revisa la política de privacidad del fabricante y tus propias obligaciones; esto no es asesoramiento jurídico."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Material antiguo a 4K.** La página del producto cita el escalado de vídeo de archivo.",
+          "**Movimiento más fluido o cámara lenta.** La interpolación añade fotogramas.",
+          "**Dentro del editor.** Funciona como plugin; la página muestra After Effects y DaVinci Resolve.",
+          "**Vídeos largos en un portátil modesto.** La documentación sugiere la nube para vídeos de 30 minutos o más; cuesta créditos y sube el archivo."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Instalar en un disco externo.** La guía dice que la app debe estar en el disco de arranque.",
+          "**Mover las carpetas de modelos o proyectos.** La página de solución de problemas indica que causa modelos perdidos y errores de exportación.",
+          "**Acumular filtros.** La guía recomienda un máximo de dos por archivo para ir más rápido.",
+          "**Quedarse sin memoria.** Cierra otras apps, procesa menos archivos o filtros o reduce el uso de memoria en Preferencias.",
+          "**Descargas de modelos bloqueadas.** Comprueba si una VPN, proxy, cortafuegos o antivirus bloquea la app.",
+          "**No descargar los renders de la nube.** Se eliminan a los 7 días."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -1131,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Topaz Video es de código abierto?",
-            "a": "PromptQuorum no encontró un repositorio público de código fuente, y según el contrato de licencia del fabricante sus servicios se ofrecen bajo licencia, no se venden."
+            "a": "No. Según el contrato de licencia del fabricante, sus servicios se ofrecen bajo licencia y no se venden; la app es de código cerrado."
           },
           {
             "q": "¿Topaz Video se llamaba antes Topaz Video AI?",
@@ -1148,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Topaz Video encaja con quien mejora o escala vídeo en Windows o Mac y quiere, según el fabricante, renderizar en su propia GPU con renderizado en la nube opcional.",
-          "Las reservas: precios solo por suscripción, modelos solo de nube que usan créditos y suben el vídeo, un mínimo de hardware más alto para los modelos Starlight, código cerrado, y PromptQuorum no probó la calidad de salida ni la velocidad."
+          "Las reservas: precios solo por suscripción, modelos solo de nube que usan créditos y suben el vídeo, un mínimo de hardware más alto para los modelos Starlight y código cerrado."
         ]
       },
       "sources": {
@@ -1174,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1182,11 +1423,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-fr.webp",
-    "title": "Test de Topaz Video : amélioration vidéo par IA pour Windows et Mac",
-    "seoTitle": "Topaz Video : upscaling vidéo par IA et rendu cloud",
-    "intro": "Topaz Video est une application de bureau pour Windows et Mac qui agrandit et nettoie la vidéo avec des modèles d’IA. Selon l’éditeur, elle effectue le rendu sur votre propre GPU et propose aussi un rendu cloud payé en crédits. Ce test couvre les plateformes, les prix et ce qui reste sur votre ordinateur ou part en ligne.",
-    "metaDescription": "Topaz Video : amélioration vidéo pour Windows et Mac, rendu GPU et cloud. Abonnements dès 299 $ par an, selon l’éditeur. Sources vérifiées, non testé.",
-    "twitterDescription": "Test de Topaz Video : upscaling vidéo par IA pour Windows et Mac avec rendu GPU et cloud et abonnements. Sources vérifiées, non testé en pratique.",
+    "title": "Topaz Video Review: upscaling IA sur votre propre GPU",
+    "seoTitle": "Topaz Video Review: upscaling IA sur votre propre GPU",
+    "intro": "Topaz Video est une application de bureau pour Windows et Mac qui agrandit et nettoie la vidéo avec des modèles d’IA. Selon l’éditeur, elle effectue le rendu sur votre propre GPU et propose aussi un rendu cloud payé en crédits. Cette review couvre les plateformes, les prix et ce qui reste sur votre ordinateur ou part en ligne.",
+    "metaDescription": "Topaz Video agrandit et débruite sur votre propre GPU, selon l’éditeur. Installation, configuration, modèles locaux et cloud, dès 299 dollars.",
+    "twitterDescription": "Topaz Video Review : upscaling IA sur votre GPU avec rendu local illimité selon l’éditeur, cloud en option et abonnement.",
     "audience": "Les personnes qui agrandissent, débruitent ou restaurent de la vidéo sous Windows ou Mac et veulent savoir quels modèles de Topaz Video effectuent le rendu sur leur propre GPU, lesquels utilisent des crédits cloud et ce que coûtent les offres.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1201,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video est une application de bureau pour Windows et Mac qui améliore des vidéos existantes avec des modèles d’IA : upscaling, réduction du bruit et interpolation d’images.** Selon l’éditeur, elle effectue le rendu sur votre propre GPU et propose aussi un rendu cloud payé en crédits, certains modèles n’existant que dans le cloud. Ce test s’appuie sur le site, la documentation, l’annonce de version et les textes juridiques de l’éditeur, pas sur un test pratique.",
+    "leadAnswerBlock": "**Topaz Video exécute l’upscaling, la réduction du bruit et l’interpolation d’images par IA sur votre propre GPU ; selon l’éditeur, le rendu local est illimité avec les offres de bureau.** Cette application par abonnement pour Windows et Mac fonctionne seule ou en plugin. Le rendu cloud à crédits est optionnel et certains modèles n’existent que dans le cloud.",
     "quickAnswerTop": {
       "fr": {
         "question": "Topaz Video effectue-t-il le rendu sur mon propre ordinateur ?",
@@ -1224,6 +1465,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Bien démarrer avec Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1236,12 +1481,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Quels modèles tournent sur votre machine",
+        "anchor": "local-models"
+      },
+      {
         "label": "Offres et prix",
         "anchor": "plans"
       },
       {
         "label": "GPU, cloud et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1284,14 +1541,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plateformes : Windows 10 et 11, et Mac avec puce série M, selon la page des configurations requises.",
           "Dernière version consultée : 1.8.0, publiée le 11 décembre 2026 ; les versions précédentes s’appelaient Topaz Video AI.",
           "Prix : abonnements uniquement ; Personal 299 $ par an, Pro 699 $ par an, selon la page de tarifs.",
-          "Code source : fermé ; PromptQuorum n’a trouvé aucun dépôt public."
+          "Code source : fermé, sous le contrat de licence de l’éditeur."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Topaz Video en pratique. Cette review s’appuie sur le site, la documentation, l’annonce de version et les textes juridiques de l’éditeur."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir Topaz Video",
         "content": [
-          "**Topaz Video est une application de bureau par abonnement ; la page produit de l’éditeur renvoie vers le téléchargement et les offres.** PromptQuorum n’a ni téléchargé ni exécuté les installateurs."
+          "**Topaz Video est une application de bureau par abonnement ; la page produit de l’éditeur renvoie vers le téléchargement et les offres.**"
         ],
         "columns": [
           "Élément",
@@ -1328,6 +1591,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Selon l’annonce de version, Windows utilise un installateur MSI et le Mac un installateur PKG. Prérequis selon la documentation de l’éditeur : macOS 13 ou plus récent sur un Mac à puce série M, ou Windows 10 ou plus récent ; la mémoire et le GPU figurent dans la section sur la configuration requise."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Bien démarrer avec Topaz Video",
+        "content": [
+          "**Les étapes suivent le guide de démarrage de l’éditeur.**"
+        ],
+        "numberedItems": [
+          "Comparez votre machine à la [configuration requise](https://docs.topazlabs.com/topaz-video/system-requirements).",
+          "Téléchargez l’installateur depuis votre compte Topaz Labs et installez-le sur le disque de démarrage, pas sur un disque externe.",
+          "Activez avec l’e-mail utilisé à l’achat ; l’installation, l’activation et les mises à jour demandent internet.",
+          "Dans le Neuroserver Model Manager, choisissez les modèles à télécharger ; les modèles grisés dépassent votre matériel ou votre offre.",
+          "Importez une vidéo par glisser-déposer ou avec Ctrl+I (Windows) ou Cmd+I (Mac).",
+          "Partez d’un préréglage ou de zéro, réglez résolution et type de vidéo, puis choisissez un modèle ; le guide conseille Proteus pour débuter.",
+          "Lancez un aperçu (jusqu’à 30 secondes), puis exportez avec l’encodeur et le conteneur voulus."
+        ],
+        "note": "Source : [guide de démarrage](https://docs.topazlabs.com/topaz-video/quick-start), lu le 1er janvier 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1399,6 +1679,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Recommandé": "Windows 11, 32 Go+ de RAM, 8 Go+ de VRAM, 60 Go"
           },
           {
+            "Plateforme": "Starlight Mini (Windows)",
+            "Minimum": "NVIDIA 10 Go ou AMD 20 Go de VRAM, 32 Go de RAM",
+            "Recommandé": "16 Go de VRAM ou plus (NVIDIA)"
+          },
+          {
             "Plateforme": "Starlight Fast 3 (Mac)",
             "Minimum": "macOS 15, 16 Go",
             "Recommandé": "24 Go"
@@ -1410,6 +1695,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Selon l’annonce de version, Starlight Fast 3 effectue un rendu local uniquement sur Nvidia et Mac (AMD annoncé comme bientôt disponible) et signale un problème connu qui bloque les cartes Nvidia de 12 Go. La page de configuration liste Starlight Sharp et HQ en rendu cloud uniquement sur Mac. Les processeurs Snapdragon, les machines virtuelles et les GPU externes ne sont pas pris en charge."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Quels modèles tournent sur votre machine",
+        "items": [
+          "**Rendu local :** selon l’éditeur, les offres de bureau incluent un rendu local illimité sur votre GPU.",
+          "**Cloud uniquement :** Astra 2 et Starlight Precise 2.7, d’après la page produit.",
+          "**Starlight Sharp et HQ :** en local pour tous les abonnés depuis la 1.8.0, mais pas encore sur Mac (ni Sharp sur les GPU AMD) selon la configuration requise.",
+          "**Starlight Fast 3 :** en local sur Nvidia et Mac ; AMD est annoncé comme à venir dans l’annonce de version.",
+          "**Filtres supplémentaires :** un rendu Starlight local ne se combine pas avec d’autres améliorations ou filtres."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1455,7 +1751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU, cloud et limites",
         "content": [
-          "**Selon l’éditeur, le rendu sur votre GPU garde les fichiers sur votre ordinateur ; le rendu cloud les envoie en ligne.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Selon l’éditeur, le rendu sur votre GPU garde les fichiers sur votre ordinateur ; le rendu cloud les envoie en ligne.**"
         ],
         "items": [
           "La FAQ dit que Topaz Video « runs locally on your GPU », et la page produit dit du rendu local : « Your files never leave your computer. »",
@@ -1466,6 +1762,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le PDF de la politique de confidentialité de l’éditeur (daté du 15 septembre 2025) indique que Topaz Labs n’utilisera pas vos contenus multimédias, images et vidéos compris, pour entraîner ses modèles d’IA sans votre consentement préalable, et autorise l’usage de données dérivées désidentifiées, agrégées ou synthétiques pour améliorer ses algorithmes.",
           "Avant d’envoyer au rendu cloud des images d’autres personnes ou des contenus de clients, consultez la politique de confidentialité de l’éditeur et vos propres obligations ; ceci n’est pas un conseil juridique."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Anciennes vidéos en 4K.** La page produit cite l’agrandissement de vidéos d’archives.",
+          "**Mouvement plus fluide ou ralenti.** L’interpolation ajoute des images.",
+          "**Dans le logiciel de montage.** Utilisable en plugin ; la page montre After Effects et DaVinci Resolve.",
+          "**Longues vidéos sur un portable modeste.** La documentation propose le cloud à partir de 30 minutes ; cela coûte des crédits et envoie le fichier."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Installer sur un disque externe.** Le guide indique que l’application doit être sur le disque de démarrage.",
+          "**Déplacer les dossiers de modèles ou de projets.** La page de dépannage signale des modèles introuvables et des erreurs d’export.",
+          "**Empiler les filtres.** Le guide recommande deux au maximum par fichier pour aller plus vite.",
+          "**Manquer de mémoire.** Fermez d’autres applications, traitez moins de fichiers ou de filtres, ou réduisez la mémoire utilisée dans les préférences.",
+          "**Téléchargements de modèles bloqués.** Vérifiez qu’un VPN, un proxy, un pare-feu ou un antivirus ne bloque pas l’application.",
+          "**Oublier les rendus cloud.** Ils sont supprimés après 7 jours."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -1488,17 +1807,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[LocalSR](/fr/power-local-llm/localsr-review)",
             "À choisir si": "Vous voulez un upscaler d’images et de vidéo open source",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           },
           {
             "Outil": "[Upscayl](/fr/power-local-llm/upscayl-review)",
             "À choisir si": "Vous voulez un upscaler d’images open source pour le bureau",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           },
           {
             "Outil": "[Real-ESRGAN](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review)",
             "À choisir si": "Vous voulez un upscaler d’images en ligne de commande",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           }
         ]
       },
@@ -1520,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Topaz Video est-il open source ?",
-            "a": "PromptQuorum n’a trouvé aucun dépôt public de code source, et selon le contrat de licence de l’éditeur ses services sont fournis sous licence, non vendus."
+            "a": "Non. Selon le contrat de licence de l’éditeur, ses services sont fournis sous licence et non vendus ; l’application est à code fermé."
           },
           {
             "q": "Topaz Video s’appelait-il Topaz Video AI ?",
@@ -1537,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Topaz Video convient à celles et ceux qui améliorent ou agrandissent de la vidéo sous Windows ou Mac et veulent, selon l’éditeur, effectuer le rendu sur leur propre GPU, avec un rendu cloud en option.",
-          "Les réserves : tarification uniquement par abonnement, modèles réservés au cloud qui consomment des crédits et envoient la vidéo, exigences matérielles plus élevées pour les modèles Starlight, code fermé, et PromptQuorum n’a testé ni la qualité de sortie ni la vitesse."
+          "Les réserves : tarification uniquement par abonnement, modèles réservés au cloud qui consomment des crédits et envoient la vidéo, exigences matérielles plus élevées pour les modèles Starlight et code fermé."
         ]
       },
       "sources": {
@@ -1563,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1571,11 +1890,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-ja.webp",
-    "title": "Topaz Videoレビュー：Windows・Mac向けAI動画高画質化アプリ",
-    "seoTitle": "Topaz Videoレビュー：AI動画アップスケールとクラウド",
+    "title": "Topaz Videoレビュー：自分のGPUでAI高画質化",
+    "seoTitle": "Topaz Videoレビュー：自分のGPUでAI高画質化",
     "intro": "Topaz Videoは、AIモデルで動画をアップスケールし画質を整えるWindows・Mac向けのデスクトップアプリです。メーカーによると、自分のGPUでレンダリングでき、クレジット制のクラウドレンダリングも利用できます。このレビューでは、対応環境、価格、手元に残るものとオンラインに送られるものを整理します。",
-    "metaDescription": "Topaz VideoはGPUとクラウドでレンダリングするWindows・Mac向け動画高画質化アプリ。メーカー情報では年299ドルから。出典確認済み。",
-    "twitterDescription": "Topaz Videoレビュー：WindowsとMacのAI動画アップスケール。GPUとクラウドのレンダリング、サブスクリプション制。出典確認済み、実機テストなし。",
+    "metaDescription": "Topaz Videoはメーカーによると自分のGPUでアップスケールとノイズ除去を行います。導入手順、必要環境、ローカルとクラウドのモデル、年299ドルからの料金を解説。",
+    "twitterDescription": "Topaz Videoレビュー：メーカーによると自分のGPUでAIアップスケールでき、ローカルレンダリングは無制限。クラウドは任意のサブスク。",
     "audience": "WindowsまたはMacで動画のアップスケール、ノイズ除去、復元を行い、どのTopaz Videoモデルが自分のGPUで動き、どれがクラウドクレジットを使い、プランがいくらかを知りたい方。",
     "readTime": "読了6分",
     "educationalLevel": "Intermediate",
@@ -1590,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Videoは、既存の映像をAIモデルで高画質化するWindows・Mac向けデスクトップアプリで、アップスケール、ノイズ除去、フレーム補間に対応します。**メーカーによると、自分のGPUでレンダリングでき、クレジット制のクラウドレンダリングも利用でき、一部のモデルはクラウド専用です。このレビューはメーカーのサイト、ドキュメント、リリース投稿、法的文書に基づいており、実機テストは行っていません。",
+    "leadAnswerBlock": "**Topaz Videoは、AIによるアップスケール、ノイズ除去、フレーム補間を自分のGPUで実行でき、メーカーによるとデスクトッププランのローカルレンダリングは無制限です。**Windows・Mac向けのサブスクリプションアプリで、単体でもプラグインでも使えます。クレジット制のクラウドレンダリングは任意で、一部のモデルはクラウド専用です。",
     "quickAnswerTop": {
       "ja": {
         "question": "Topaz Videoは自分のパソコンでレンダリングしますか？",
@@ -1613,6 +1932,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Topaz Videoの始め方",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1625,12 +1948,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "手元で動くモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "プランと価格",
         "anchor": "plans"
       },
       {
         "label": "GPU・クラウドと限界",
         "anchor": "privacy"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1673,14 +2008,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "対応環境：システム要件ページによると、Windows 10・11と、Mシリーズチップ搭載のMac。",
           "確認した最新バージョン：1.8.0（2026年12月11日投稿）。以前のリリースの名称はTopaz Video AIでした。",
           "価格：サブスクリプションのみ。価格ページによるとPersonalは年299ドル、Proは年699ドル。",
-          "ソースコード：非公開。PromptQuorumは公開リポジトリを見つけられませんでした。"
+          "ソースコード：非公開。メーカーのライセンス契約の下で提供されます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはTopaz Videoを実機で試していません。このレビューはメーカーのサイト、ドキュメント、リリース投稿、法的文書に基づいています。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Topaz Videoを入手する",
         "content": [
-          "**Topaz Videoはサブスクリプション制のデスクトップアプリで、メーカーの製品ページからダウンロードとプランに進めます。**PromptQuorumはインストーラーのダウンロードも実行もしていません。"
+          "**Topaz Videoはサブスクリプション制のデスクトップアプリで、メーカーの製品ページからダウンロードとプランに進めます。**"
         ],
         "columns": [
           "項目",
@@ -1717,6 +2058,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "リリース投稿によると、WindowsはMSIインストーラー、MacはPKGインストーラーです。メーカーのドキュメントによる要件は、MシリーズのMacでmacOS 13以降、またはWindows 10以降。メモリとGPUの数値は動作要件の節をご覧ください。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Topaz Videoの始め方",
+        "content": [
+          "**手順はメーカーのクイックスタートガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "[システム要件](https://docs.topazlabs.com/topaz-video/system-requirements)と自分のパソコンを照らし合わせます。",
+          "Topaz Labsのアカウントからインストーラーを取得し、外付けではなく起動ディスクにインストールします。",
+          "購入に使ったメールアカウントで認証します。インストール、認証、更新にはネット接続が必要です。",
+          "Neuroserver Model Managerでダウンロードするモデルを選びます。グレー表示はハードウェアかプランの条件外です。",
+          "ドラッグ＆ドロップ、またはCtrl+I（Windows）／Cmd+I（Mac）で動画を読み込みます。",
+          "プリセットまたは白紙から始め、出力解像度と動画タイプを設定してモデルを選びます。ガイドは最初にProteusを勧めています。",
+          "プレビュー（最長30秒）を確認し、エンコーダーとコンテナを選んで書き出します。"
+        ],
+        "note": "出典：[クイックスタート](https://docs.topazlabs.com/topaz-video/quick-start)、2027年1月1日に確認。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1788,6 +2146,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "推奨": "Windows 11、RAM 32GB以上、VRAM 8GB以上、60GB"
           },
           {
+            "環境": "Starlight Mini (Windows)",
+            "最小": "NVIDIA 10GBまたはAMD 20GBのVRAM、RAM 32GB",
+            "推奨": "VRAM 16GB以上（NVIDIA）"
+          },
+          {
             "環境": "Starlight Fast 3（Mac）",
             "最小": "macOS 15、16GB",
             "推奨": "24GB"
@@ -1799,6 +2162,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "リリース投稿によると、Starlight Fast 3のローカルレンダリングはNvidiaとMacのみ（AMDは近日対応予定）で、12GBのNvidiaカードで動かない既知の問題があります。要件ページはMacでStarlight SharpとHQをクラウドレンダリングのみとしています。Snapdragonプロセッサ、仮想マシン、外付けGPUは非対応です。"
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "手元で動くモデル",
+        "items": [
+          "**ローカルレンダリング：**メーカーによると、デスクトッププランには自分のGPUでの無制限レンダリングが含まれます。",
+          "**クラウド専用：**製品ページによると、Astra 2とStarlight Precise 2.7。",
+          "**Starlight SharpとHQ：**1.8.0から全加入者がローカルで利用可能。ただしシステム要件ではMacは未対応です（SharpはAMD GPUも未対応）。",
+          "**Starlight Fast 3：**NvidiaとMacでローカル実行。AMDはリリース投稿で近日対応とされています。",
+          "**追加フィルター：**ローカルのStarlightレンダリングは他の補正やフィルターと併用できません。"
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -1844,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU・クラウドと限界",
         "content": [
-          "**メーカーによると、自分のGPUでレンダリングすればファイルは手元のパソコンに残り、クラウドレンダリングではアップロードされます。**PromptQuorumはネットワーク通信を検査していません。"
+          "**メーカーによると、自分のGPUでレンダリングすればファイルは手元のパソコンに残り、クラウドレンダリングではアップロードされます。**"
         ],
         "items": [
           "FAQにはTopaz Videoが「runs locally on your GPU」とあり、製品ページはローカルレンダリングについて「Your files never leave your computer.」と述べています。",
@@ -1855,6 +2229,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "メーカーのプライバシーポリシーPDF（2025年9月15日付）によると、Topaz Labsはメディアコンテンツ（画像・動画を含む）を事前の同意なしにAIモデルの学習に使わないとしつつ、そこから得た匿名化・集計・合成データはアルゴリズムの改善に使えるとしています。",
           "他人が映った映像や顧客の素材をクラウドレンダリングに送る前に、メーカーのプライバシーポリシーとご自身の義務を確認してください。これは法的助言ではありません。"
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**古い映像を4Kに。**製品ページはアーカイブ映像のアップスケールを挙げています。",
+          "**滑らかな動きやスロー。**フレーム補間で中間フレームを追加します。",
+          "**編集ソフト内で。**プラグインとして利用でき、製品ページにはAfter EffectsとDaVinci Resolveが示されています。",
+          "**非力なノートで長尺動画。**ドキュメントは30分以上の動画にクラウドレンダリングを勧めています。クレジットがかかり、ファイルはアップロードされます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**外付けドライブにインストールする。**ガイドによると起動ディスクに置く必要があります。",
+          "**モデルやプロジェクトのフォルダーを移動する。**トラブルシューティングページでは、モデルが見つからない、書き出しエラーの原因になるとされています。",
+          "**フィルターを重ねすぎる。**速度のため1ファイルにつき2つまでが推奨です。",
+          "**メモリ不足。**他のアプリを閉じる、処理するファイルやフィルターを減らす、環境設定でメモリ使用量を下げます。",
+          "**モデルのダウンロードが遮断される。**VPN、プロキシ、ファイアウォール、ウイルス対策を確認します。",
+          "**クラウドの結果を取り忘れる。**7日後に削除されます。"
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -1909,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Topaz Videoはオープンソースですか？",
-            "a": "PromptQuorumは公開ソースリポジトリを見つけられず、メーカーのライセンス契約には、サービスはライセンスの下で提供され販売されるものではないとあります。"
+            "a": "いいえ。メーカーのライセンス契約には、サービスはライセンスの下で提供され販売されるものではないとあり、アプリは非公開ソースです。"
           },
           {
             "q": "Topaz Videoは以前Topaz Video AIという名前でしたか？",
@@ -1926,7 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Topaz Videoは、WindowsやMacで動画を高画質化・アップスケールし、メーカーによると自分のGPUでのレンダリングと、任意のクラウドレンダリングを使いたい方に向いています。",
-          "留意点：サブスクリプションのみの価格、クレジットを使い動画をアップロードするクラウド専用モデル、Starlightモデルで高くなるハードウェア要件、非公開ソース。PromptQuorumは出力品質も速度も検証していません。"
+          "留意点：サブスクリプションのみの価格、クレジットを使い動画をアップロードするクラウド専用モデル、Starlightモデルで高くなるハードウェア要件、非公開ソースです。"
         ]
       },
       "sources": {
@@ -1952,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1960,11 +2357,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-zh.webp",
-    "title": "Topaz Video 评测：适用于 Windows 和 Mac 的 AI 视频增强",
-    "seoTitle": "Topaz Video 评测：AI 视频放大与云端渲染",
+    "title": "Topaz Video 评测：用自己的显卡做 AI 视频放大",
+    "seoTitle": "Topaz Video 评测：用自己的显卡做 AI 视频放大",
     "intro": "Topaz Video 是一款适用于 Windows 和 Mac 的桌面应用，用 AI 模型放大并优化视频画质。据厂商介绍，它可在你自己的 GPU 上渲染，也提供按积分计费的云端渲染。本评测介绍平台、价格，以及哪些内容留在你的电脑上、哪些会上传到网上。",
-    "metaDescription": "Topaz Video 是适用于 Windows 和 Mac 的视频增强应用，支持 GPU 与云端渲染。据厂商介绍，订阅每年 $299 起。已核对来源。",
-    "twitterDescription": "Topaz Video 评测：Windows 和 Mac 上的 AI 视频放大，支持 GPU 与云端渲染，订阅制。已核对来源，未实际上手测试。",
+    "metaDescription": "据厂商介绍，Topaz Video 在你自己的显卡上放大和降噪视频。本文整理安装步骤、硬件要求、本地与云端模型，以及每年 299 美元起的订阅价格。",
+    "twitterDescription": "Topaz Video 评测：据厂商介绍可在自己的显卡上做 AI 放大，本地渲染不限量，云端可选，订阅制。",
     "audience": "在 Windows 或 Mac 上放大、降噪或修复视频，并想知道 Topaz Video 的哪些模型在自己的 GPU 上渲染、哪些使用云端积分、各方案多少钱的用户。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -1979,7 +2376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video 是一款适用于 Windows 和 Mac 的桌面应用，用 AI 模型增强已有视频：放大、降噪和补帧。**据厂商介绍，它可在你自己的 GPU 上渲染，也提供按积分计费的云端渲染，部分模型仅限云端。本评测基于厂商的官网、文档、版本发布帖和法律文件，并非实际上手测试。",
+    "leadAnswerBlock": "**Topaz Video 用你自己的显卡做 AI 放大、降噪和补帧，据厂商介绍，桌面方案的本地渲染不限量。**它是 Windows 和 Mac 上的订阅应用，可独立运行或作为插件使用。按积分计费的云端渲染是可选项，部分模型仅限云端。",
     "quickAnswerTop": {
       "zh": {
         "question": "Topaz Video 会在我自己的电脑上渲染吗？",
@@ -2002,6 +2399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何开始使用 Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -2014,12 +2415,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "哪些模型在本机运行",
+        "anchor": "local-models"
+      },
+      {
         "label": "方案与价格",
         "anchor": "plans"
       },
       {
         "label": "GPU、云端与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -2062,14 +2475,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "平台：据系统要求页，Windows 10 和 11，以及搭载 M 系列芯片的 Mac。",
           "已查阅的最新版本：1.8.0，发布于 2026年12月11日；早期版本名为 Topaz Video AI。",
           "价格：仅订阅制；据价格页，Personal 每年 $299，Pro 每年 $699。",
-          "源代码：闭源；PromptQuorum 未找到公开代码仓库。"
+          "源代码：闭源，按厂商许可协议授权使用。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 没有实际上手测试过 Topaz Video。本评测基于厂商的官网、文档、版本发布帖和法律文件。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取 Topaz Video",
         "content": [
-          "**Topaz Video 是订阅制桌面应用；厂商的产品页链接了下载和方案。**PromptQuorum 没有下载或运行安装程序。"
+          "**Topaz Video 是订阅制桌面应用；厂商的产品页链接了下载和方案。**"
         ],
         "columns": [
           "项目",
@@ -2106,6 +2525,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "据发布帖，Windows 使用 MSI 安装程序，Mac 使用 PKG 安装程序。据厂商文档，要求为搭载 M 系列芯片 Mac 上的 macOS 13 或更高版本，或 Windows 10 或更高版本；内存和 GPU 数据见系统要求一节。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何开始使用 Topaz Video",
+        "content": [
+          "**步骤依据厂商的快速入门指南。**"
+        ],
+        "numberedItems": [
+          "先对照[系统要求](https://docs.topazlabs.com/topaz-video/system-requirements)检查电脑。",
+          "从 Topaz Labs 账户下载安装程序，安装到系统启动盘，而不是外置硬盘。",
+          "用购买时的邮箱账户激活；安装、激活和更新需要联网。",
+          "在 Neuroserver Model Manager 中选择要下载的模型；灰色项超出硬件或方案范围。",
+          "拖放导入视频，或按 Ctrl+I（Windows）/ Cmd+I（Mac）。",
+          "选择预设或从零开始，设定输出分辨率和视频类型后选模型；指南建议先试 Proteus。",
+          "渲染预览（最长 30 秒），然后选择编码器和封装格式导出。"
+        ],
+        "note": "来源：[快速入门](https://docs.topazlabs.com/topaz-video/quick-start)，2027 年 1 月 1 日阅读。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2177,6 +2613,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "推荐": "Windows 11，32 GB+ 内存，8 GB+ 显存，60 GB"
           },
           {
+            "平台": "Starlight Mini (Windows)",
+            "最低": "NVIDIA 10 GB 或 AMD 20 GB 显存，32 GB 内存",
+            "推荐": "16 GB 或更多显存（NVIDIA）"
+          },
+          {
             "平台": "Starlight Fast 3（Mac）",
             "最低": "macOS 15，16 GB",
             "推荐": "24 GB"
@@ -2188,6 +2629,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "据发布帖，Starlight Fast 3 仅支持在 Nvidia 和 Mac 上本地渲染（AMD 标注为即将支持），并提示存在一个已知问题，会导致 12 GB 的 Nvidia 显卡无法运行。要求页将 Mac 上的 Starlight Sharp 和 HQ 列为仅限云端渲染。不支持 Snapdragon 处理器、虚拟机和外接 GPU。"
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "哪些模型在本机运行",
+        "items": [
+          "**本地渲染：**据厂商介绍，桌面方案包含在你显卡上的不限量本地渲染。",
+          "**仅限云端：**产品页列出 Astra 2 和 Starlight Precise 2.7。",
+          "**Starlight Sharp 和 HQ：**自 1.8.0 起对所有订阅者开放本地渲染，但系统要求页注明 Mac 暂不支持（Sharp 也暂不支持 AMD 显卡）。",
+          "**Starlight Fast 3：**在 Nvidia 和 Mac 上本地运行；发布帖称 AMD 即将支持。",
+          "**附加滤镜：**本地 Starlight 渲染无法与其他增强或滤镜组合。"
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2233,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU、云端与限制",
         "content": [
-          "**据厂商介绍，在你的 GPU 上渲染时文件留在你的电脑上；云端渲染则会上传文件。**PromptQuorum 没有检查网络流量。"
+          "**据厂商介绍，在你的 GPU 上渲染时文件留在你的电脑上；云端渲染则会上传文件。**"
         ],
         "items": [
           "FAQ 称 Topaz Video “runs locally on your GPU”，产品页对本地渲染的说法是：“Your files never leave your computer.”",
@@ -2244,6 +2696,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据厂商隐私政策 PDF（日期为 2025年9月15日），未经你事先同意，Topaz Labs 不会使用你的媒体内容（包括图像和视频）来训练其 AI 模型，但允许使用由其衍生的去标识化、汇总或合成数据来改进算法。",
           "把他人的影像或客户素材发送到云端渲染之前，请查看厂商的隐私政策和你自己的义务；这不构成法律建议。"
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**老素材升到 4K。**产品页提到放大档案视频。",
+          "**更流畅或慢动作。**补帧功能在原有帧之间插入新帧。",
+          "**在剪辑软件内使用。**可作为插件，产品页展示了 After Effects 和 DaVinci Resolve。",
+          "**弱笔记本处理长视频。**文档建议 30 分钟及以上的视频用云端渲染；需消耗积分并上传文件。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**装到外置硬盘。**指南要求安装在系统启动盘。",
+          "**移动模型或项目文件夹。**故障排查页称这会导致模型丢失和导出错误。",
+          "**滤镜叠得太多。**指南建议每个文件最多两个以保证速度。",
+          "**内存不足。**关闭其他应用，减少文件或滤镜数量，或在偏好设置中降低内存占用。",
+          "**模型下载被拦截。**检查 VPN、代理、防火墙或杀毒软件是否拦截了应用。",
+          "**忘记下载云端结果。**云端渲染结果 7 天后删除。"
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -2298,7 +2773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Topaz Video 是开源的吗？",
-            "a": "PromptQuorum 没有找到公开的源代码仓库，且据厂商许可协议，其服务以许可方式提供，而非出售。"
+            "a": "不是。厂商许可协议写明其服务以许可方式提供而非出售，应用为闭源软件。"
           },
           {
             "q": "Topaz Video 以前叫 Topaz Video AI 吗？",
@@ -2315,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Topaz Video 适合在 Windows 或 Mac 上增强或放大视频、并希望据厂商介绍在自己的 GPU 上渲染（可选云端渲染）的用户。",
-          "需要注意：仅订阅制定价，仅限云端的模型会消耗积分并上传视频，Starlight 模型的硬件门槛更高，闭源，而且 PromptQuorum 没有测试输出质量和速度。"
+          "需要注意：仅订阅制定价，仅限云端的模型会消耗积分并上传视频，Starlight 模型的硬件门槛更高，并且闭源。"
         ]
       },
       "sources": {
@@ -2341,7 +2816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2349,11 +2824,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-pt.webp",
-    "title": "Análise do Topaz Video: melhoria de vídeo com IA para Windows e Mac",
-    "seoTitle": "Topaz Video: ampliação de vídeo com IA, GPU e nuvem",
+    "title": "Topaz Video Review: upscaling com IA na sua própria GPU",
+    "seoTitle": "Topaz Video Review: upscaling com IA na sua própria GPU",
     "intro": "O Topaz Video é um app de desktop para Windows e Mac que amplia e limpa vídeos com modelos de IA. Segundo o fabricante, ele renderiza na sua própria GPU e também oferece renderização na nuvem por créditos. Esta análise cobre plataformas, preços e o que fica no seu computador ou vai para a internet.",
-    "metaDescription": "Topaz Video: app de melhoria de vídeo para Windows e Mac com renderização em GPU e na nuvem. Assinaturas a partir de US$ 299 por ano, segundo o fabricante.",
-    "twitterDescription": "Análise do Topaz Video: ampliação de vídeo com IA para Windows e Mac com renderização em GPU e nuvem e assinaturas. Fontes conferidas, sem teste prático.",
+    "metaDescription": "O Topaz Video amplia e limpa vídeos na sua GPU, segundo o fabricante. Instalação, requisitos, modelos locais e na nuvem, planos a partir de US$ 299.",
+    "twitterDescription": "Topaz Video Review: upscaling com IA na sua GPU, com renderização local ilimitada segundo o fabricante, nuvem opcional e assinatura.",
     "audience": "Pessoas que ampliam, removem ruído ou restauram vídeo no Windows ou Mac e querem saber quais modelos do Topaz Video renderizam na própria GPU, quais usam créditos de nuvem e quanto custam os planos.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2368,7 +2843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Topaz Video é um app de desktop para Windows e Mac que melhora vídeos já gravados com modelos de IA: ampliação, redução de ruído e interpolação de quadros.** Segundo o fabricante, ele renderiza na sua própria GPU e também oferece renderização na nuvem por créditos, com alguns modelos disponíveis só na nuvem. Esta análise se baseia no site, na documentação, na publicação da versão e nos textos legais do fabricante, não em testes práticos.",
+    "leadAnswerBlock": "**O Topaz Video faz ampliação, redução de ruído e interpolação de quadros com IA na sua própria GPU; segundo o fabricante, a renderização local é ilimitada nos planos de desktop.** É um app por assinatura para Windows e Mac que funciona sozinho ou como plugin. A nuvem por créditos é opcional e alguns modelos são só de nuvem.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Topaz Video renderiza no meu próprio computador?",
@@ -2391,6 +2866,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como começar no Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2403,12 +2882,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Quais modelos rodam no seu computador",
+        "anchor": "local-models"
+      },
+      {
         "label": "Planos e preços",
         "anchor": "plans"
       },
       {
         "label": "GPU, nuvem e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2451,14 +2942,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plataformas: Windows 10 e 11, e Macs com chip da série M, segundo a página de requisitos do sistema.",
           "Última versão consultada: 1.8.0, publicada em 11 de dezembro de 2026; versões anteriores se chamavam Topaz Video AI.",
           "Preços: só assinaturas; Personal US$ 299 por ano, Pro US$ 699 por ano, segundo a página de preços.",
-          "Código-fonte: fechado; o PromptQuorum não encontrou repositório público."
+          "Código-fonte: fechado, sob o contrato de licença do fabricante."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Topaz Video. Esta análise se baseia no site, na documentação, na publicação da versão e nos textos legais do fabricante."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obter o Topaz Video",
         "content": [
-          "**O Topaz Video é um app de desktop por assinatura; a página do produto do fabricante leva ao download e aos planos.** O PromptQuorum não baixou nem executou os instaladores."
+          "**O Topaz Video é um app de desktop por assinatura; a página do produto do fabricante leva ao download e aos planos.**"
         ],
         "columns": [
           "Item",
@@ -2495,6 +2992,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Segundo a publicação da versão, o Windows usa um instalador MSI e o Mac um instalador PKG. Requisitos segundo a documentação do fabricante: macOS 13 ou mais recente em um Mac com chip da série M, ou Windows 10 ou mais recente; memória e GPU estão na seção de requisitos."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como começar no Topaz Video",
+        "content": [
+          "**Os passos seguem o guia rápido do fabricante.**"
+        ],
+        "numberedItems": [
+          "Compare seu computador com os [requisitos do sistema](https://docs.topazlabs.com/topaz-video/system-requirements).",
+          "Baixe o instalador na sua conta Topaz Labs e instale no disco de inicialização, não em um externo.",
+          "Ative com o e-mail usado na compra; instalar, ativar e atualizar exigem internet.",
+          "No Neuroserver Model Manager, escolha os modelos a baixar; os esmaecidos excedem seu hardware ou plano.",
+          "Importe um vídeo arrastando ou com Ctrl+I (Windows) ou Cmd+I (Mac).",
+          "Comece por um preset ou do zero, defina resolução e tipo de vídeo e escolha o modelo; o guia sugere o Proteus primeiro.",
+          "Gere uma prévia (até 30 segundos) e exporte com o codificador e contêiner desejados."
+        ],
+        "note": "Fonte: [guia rápido](https://docs.topazlabs.com/topaz-video/quick-start), lido em 1º de janeiro de 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2566,6 +3080,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Recomendado": "Windows 11, 32 GB+ de RAM, 8 GB+ de VRAM, 60 GB"
           },
           {
+            "Plataforma": "Starlight Mini (Windows)",
+            "Mínimo": "NVIDIA 10 GB ou AMD 20 GB de VRAM, 32 GB de RAM",
+            "Recomendado": "16 GB de VRAM ou mais (NVIDIA)"
+          },
+          {
             "Plataforma": "Starlight Fast 3 (Mac)",
             "Mínimo": "macOS 15, 16 GB",
             "Recomendado": "24 GB"
@@ -2577,6 +3096,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Segundo a publicação da versão, o Starlight Fast 3 renderiza localmente só em Nvidia e Mac (AMD marcado como em breve) e indica um problema conhecido que bloqueia placas Nvidia de 12 GB. A página de requisitos lista Starlight Sharp e HQ só com renderização na nuvem no Mac. Processadores Snapdragon, máquinas virtuais e GPUs externas não são compatíveis."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Quais modelos rodam no seu computador",
+        "items": [
+          "**Renderização local:** segundo o fabricante, os planos de desktop incluem renderização local ilimitada na sua GPU.",
+          "**Só na nuvem:** Astra 2 e Starlight Precise 2.7, segundo a página do produto.",
+          "**Starlight Sharp e HQ:** locais para todos os assinantes desde a 1.8.0, mas ainda não em Macs (o Sharp também não em GPUs AMD), segundo os requisitos.",
+          "**Starlight Fast 3:** local em Nvidia e Mac; AMD aparece como em breve na publicação da versão.",
+          "**Filtros extras:** renderizações Starlight locais não se combinam com outras melhorias ou filtros."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -2622,7 +3152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU, nuvem e limites",
         "content": [
-          "**Segundo o fabricante, renderizar na sua GPU mantém os arquivos no seu computador; a renderização na nuvem os envia.** O PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo o fabricante, renderizar na sua GPU mantém os arquivos no seu computador; a renderização na nuvem os envia.**"
         ],
         "items": [
           "O FAQ diz que o Topaz Video “runs locally on your GPU”, e a página do produto diz sobre a renderização local: “Your files never leave your computer.”",
@@ -2633,6 +3163,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O PDF da política de privacidade do fabricante (datado de 15 de setembro de 2025) diz que a Topaz Labs não usará seu conteúdo de mídia, incluindo imagens e vídeos, para treinar seus modelos de IA sem seu consentimento prévio, e permite usar dados derivados desidentificados, agregados ou sintéticos para melhorar seus algoritmos.",
           "Antes de enviar gravações de outras pessoas ou material de clientes para a renderização na nuvem, confira a política de privacidade do fabricante e suas próprias obrigações; isto não é aconselhamento jurídico."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Vídeos antigos em 4K.** A página do produto cita a ampliação de vídeos de arquivo.",
+          "**Movimento mais fluido ou câmera lenta.** A interpolação adiciona quadros.",
+          "**Dentro do editor.** Funciona como plugin; a página mostra After Effects e DaVinci Resolve.",
+          "**Vídeos longos em notebook fraco.** A documentação sugere a nuvem para vídeos de 30 minutos ou mais; custa créditos e envia o arquivo."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Instalar em disco externo.** O guia diz que o app precisa estar no disco de inicialização.",
+          "**Mover as pastas de modelos ou projetos.** A página de solução de problemas diz que isso causa modelos ausentes e erros de exportação.",
+          "**Empilhar filtros.** O guia recomenda no máximo dois por arquivo para render mais rápido.",
+          "**Ficar sem memória.** Feche outros apps, processe menos arquivos ou filtros ou reduza o uso de memória nas preferências.",
+          "**Download de modelos bloqueado.** Veja se VPN, proxy, firewall ou antivírus bloqueiam o app.",
+          "**Esquecer de baixar da nuvem.** Renderizações na nuvem são removidas após 7 dias."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -2687,7 +3240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Topaz Video é de código aberto?",
-            "a": "O PromptQuorum não encontrou repositório público de código-fonte, e segundo o contrato de licença do fabricante os serviços são fornecidos sob licença, não vendidos."
+            "a": "Não. Segundo o contrato de licença do fabricante, os serviços são fornecidos sob licença, não vendidos; o app tem código fechado."
           },
           {
             "q": "O Topaz Video se chamava Topaz Video AI?",
@@ -2704,7 +3257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Topaz Video serve para quem melhora ou amplia vídeo no Windows ou Mac e quer, segundo o fabricante, renderizar na própria GPU, com renderização na nuvem opcional.",
-          "As ressalvas: preço só por assinatura, modelos só de nuvem que usam créditos e enviam o vídeo, requisitos de hardware mais altos para os modelos Starlight, código fechado, e o PromptQuorum não testou a qualidade da saída nem a velocidade."
+          "As ressalvas: preço só por assinatura, modelos só de nuvem que usam créditos e enviam o vídeo, requisitos de hardware mais altos para os modelos Starlight e código fechado."
         ]
       },
       "sources": {
@@ -2730,7 +3283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2738,11 +3291,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-ar.webp",
-    "title": "مراجعة Topaz Video: تحسين الفيديو بالذكاء الاصطناعي لنظامي Windows وMac",
-    "seoTitle": "مراجعة Topaz Video: رفع دقة الفيديو والسحابة",
+    "title": "مراجعة Topaz Video: ترقية الفيديو بالذكاء على GPU",
+    "seoTitle": "مراجعة Topaz Video: ترقية الفيديو بالذكاء على GPU",
     "intro": "Topaz Video تطبيق مكتبي لنظامي Windows وMac يرفع دقة الفيديو وينظّفه بنماذج الذكاء الاصطناعي. بحسب الشركة المصنّعة، يُجري العرض (Rendering) على وحدة GPU الخاصة بك ويوفّر أيضًا عرضًا سحابيًا بنظام الأرصدة. تغطي هذه المراجعة المنصات والأسعار وما يبقى على حاسوبك وما يذهب إلى الإنترنت.",
-    "metaDescription": "Topaz Video تطبيق لتحسين الفيديو على Windows وMac بعرض عبر GPU والسحابة. اشتراكات من 299 دولارًا سنويًا بحسب الشركة. المصادر موثّقة.",
-    "twitterDescription": "مراجعة Topaz Video: رفع دقة الفيديو بالذكاء الاصطناعي على Windows وMac بعرض GPU وسحابي واشتراكات. المصادر موثّقة دون تجربة عملية.",
+    "metaDescription": "وفق الشركة يرفع Topaz Video دقة الفيديو ويزيل الضجيج على GPU الخاصة بك. خطوات البدء والمتطلبات والنماذج المحلية والسحابية وخطط من 299 دولارًا.",
+    "twitterDescription": "مراجعة Topaz Video: ترقية بالذكاء الاصطناعي على GPU الخاصة بك بعرض محلي غير محدود وفق الشركة، وسحابة اختيارية.",
     "audience": "من يرفعون دقة الفيديو أو يزيلون ضجيجه أو يرمّمونه على Windows أو Mac ويريدون معرفة أي نماذج Topaz Video تعمل على GPU الخاصة بهم وأيها يستخدم أرصدة السحابة وكم تكلّف الخطط.",
     "readTime": "قراءة 6 دقائق",
     "educationalLevel": "Intermediate",
@@ -2757,7 +3310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video تطبيق مكتبي لنظامي Windows وMac يحسّن الفيديو الموجود بنماذج الذكاء الاصطناعي: رفع الدقة وإزالة الضجيج وإضافة إطارات.** بحسب الشركة المصنّعة، يُجري العرض على وحدة GPU الخاصة بك ويوفّر أيضًا عرضًا سحابيًا بنظام الأرصدة، مع نماذج متاحة في السحابة فقط. تستند المراجعة إلى موقع الشركة ووثائقها ومنشور الإصدار ونصوصها القانونية، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يرفع Topaz Video دقة الفيديو ويزيل الضجيج ويضيف إطارات على GPU الخاصة بك، ووفق الشركة يكون العرض المحلي غير محدود في خطط سطح المكتب.** وهو تطبيق بالاشتراك لنظامي Windows وMac يعمل مستقلًا أو كإضافة. العرض السحابي بالأرصدة اختياري، وبعض النماذج سحابية فقط.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يُجري Topaz Video العرض على حاسوبي الخاص؟",
@@ -2780,6 +3333,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "خطوات البدء مع Topaz Video",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2792,12 +3349,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "أي النماذج تعمل على جهازك",
+        "anchor": "local-models"
+      },
+      {
         "label": "الخطط والأسعار",
         "anchor": "plans"
       },
       {
         "label": "GPU والسحابة والحدود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2840,14 +3409,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "المنصات: Windows 10 و11 وأجهزة Mac بمعالج من سلسلة M، بحسب صفحة متطلبات النظام.",
           "آخر إصدار اطّلعنا عليه: 1.8.0 نُشر في 11 ديسمبر 2026؛ وكانت الإصدارات السابقة تحمل اسم Topaz Video AI.",
           "الأسعار: اشتراكات فقط؛ Personal ‏299 دولارًا سنويًا وPro ‏699 دولارًا سنويًا، بحسب صفحة الأسعار.",
-          "الشيفرة المصدرية: مغلقة؛ لم تجد PromptQuorum مستودعًا عامًا."
+          "الشيفرة المصدرية: مغلقة، وتُرخَّص وفق اتفاقية الترخيص لدى الشركة."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق Topaz Video عمليًا. تستند هذه المراجعة إلى موقع الشركة ووثائقها ومنشور الإصدار ونصوصها القانونية."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على Topaz Video",
         "content": [
-          "**Topaz Video تطبيق مكتبي بالاشتراك؛ وتربط صفحة المنتج لدى الشركة بالتنزيل والخطط.** لم تنزّل PromptQuorum مثبّتات التطبيق ولم تشغّلها."
+          "**Topaz Video تطبيق مكتبي بالاشتراك؛ وتربط صفحة المنتج لدى الشركة بالتنزيل والخطط.**"
         ],
         "columns": [
           "البند",
@@ -2884,6 +3459,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "بحسب منشور الإصدار، يستخدم Windows مثبّت MSI ويستخدم Mac مثبّت PKG. المتطلبات بحسب وثائق الشركة: macOS 13 أو أحدث على Mac بمعالج من سلسلة M، أو Windows 10 أو أحدث؛ وأرقام الذاكرة وGPU في قسم المتطلبات."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات البدء مع Topaz Video",
+        "content": [
+          "**تتبع الخطوات دليل البدء السريع للشركة.**"
+        ],
+        "numberedItems": [
+          "قارن حاسوبك مع [متطلبات النظام](https://docs.topazlabs.com/topaz-video/system-requirements).",
+          "نزّل المثبّت من حساب Topaz Labs وثبّته على قرص الإقلاع لا على قرص خارجي.",
+          "فعّل التطبيق ببريد الشراء؛ فالتثبيت والتفعيل والتحديث تحتاج إلى إنترنت.",
+          "في Neuroserver Model Manager اختر النماذج المراد تنزيلها؛ المعطّلة تتجاوز عتادك أو خطتك.",
+          "استورد فيديو بالسحب والإفلات أو بـ Ctrl+I في Windows أو Cmd+I في Mac.",
+          "ابدأ بإعداد جاهز أو من الصفر، وحدد دقة الإخراج ونوع الفيديو ثم النموذج؛ يقترح الدليل البدء بـ Proteus.",
+          "اعرض معاينة (حتى 30 ثانية) ثم صدّر بالمرمّز والحاوية المختارين."
+        ],
+        "note": "المصدر: [دليل البدء السريع](https://docs.topazlabs.com/topaz-video/quick-start)، قُرئ في 1 يناير 2027."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2955,6 +3547,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الموصى به": "Windows 11، ذاكرة 32 GB+، VRAM ‏8 GB+، 60 GB"
           },
           {
+            "المنصة": "Starlight Mini (Windows)",
+            "الحد الأدنى": "NVIDIA 10 GB أو AMD 20 GB من VRAM، وذاكرة 32 GB",
+            "الموصى به": "16 GB من VRAM أو أكثر (NVIDIA)"
+          },
+          {
             "المنصة": "Starlight Fast 3 (Mac)",
             "الحد الأدنى": "macOS 15، 16 GB",
             "الموصى به": "24 GB"
@@ -2966,6 +3563,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "بحسب منشور الإصدار، يعمل Starlight Fast 3 محليًا على Nvidia وMac فقط (AMD «قريبًا») مع مشكلة معروفة تمنع تشغيله على بطاقات Nvidia بسعة 12 GB. وتذكر صفحة المتطلبات أن Starlight Sharp وHQ على Mac بالعرض السحابي فقط. معالجات Snapdragon والآلات الافتراضية ووحدات GPU الخارجية غير مدعومة."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "أي النماذج تعمل على جهازك",
+        "items": [
+          "**العرض المحلي:** وفق الشركة تتضمن خطط سطح المكتب عرضًا محليًا غير محدود على GPU الخاصة بك.",
+          "**سحابية فقط:** Astra 2 وStarlight Precise 2.7 بحسب صفحة المنتج.",
+          "**Starlight Sharp وHQ:** محليًا لكل المشتركين منذ 1.8.0، لكن ليس بعد على Mac (ولا يدعم Sharp بطاقات AMD بعد) بحسب متطلبات النظام.",
+          "**Starlight Fast 3:** محليًا على Nvidia وMac؛ ويذكر منشور الإصدار أن دعم AMD قادم قريبًا.",
+          "**المرشحات الإضافية:** لا يمكن دمج العرض المحلي لنماذج Starlight مع تحسينات أو مرشحات أخرى."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -3011,7 +3619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU والسحابة والحدود",
         "content": [
-          "**بحسب الشركة، العرض على GPU الخاصة بك يُبقي الملفات على حاسوبك، بينما يرفعها العرض السحابي.** لم تفحص PromptQuorum حركة الشبكة."
+          "**بحسب الشركة، العرض على GPU الخاصة بك يُبقي الملفات على حاسوبك، بينما يرفعها العرض السحابي.**"
         ],
         "items": [
           "تقول الأسئلة الشائعة إن Topaz Video «runs locally on your GPU»، وتقول صفحة المنتج عن العرض المحلي: «Your files never leave your computer.»",
@@ -3022,6 +3630,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بحسب ملف PDF لسياسة الخصوصية لدى الشركة (بتاريخ 15 سبتمبر 2025)، لن تستخدم Topaz Labs محتواك الإعلامي، بما فيه الصور والفيديو، لتدريب نماذجها دون موافقتك المسبقة، وتتيح استخدام بيانات مشتقة منزوعة الهوية أو مجمّعة أو اصطناعية لتحسين خوارزمياتها.",
           "قبل إرسال لقطات لأشخاص آخرين أو مواد عملاء إلى العرض السحابي، راجع سياسة الخصوصية لدى الشركة والتزاماتك الخاصة؛ وهذا ليس استشارة قانونية."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**مقاطع قديمة بدقة 4K.** تذكر صفحة المنتج رفع دقة فيديو الأرشيف.",
+          "**حركة أنعم أو بطيئة.** يضيف استيفاء الإطارات إطارات جديدة.",
+          "**داخل برنامج المونتاج.** يعمل كإضافة؛ وتعرض الصفحة After Effects وDaVinci Resolve.",
+          "**مقاطع طويلة على حاسوب محمول ضعيف.** تقترح الوثائق العرض السحابي للمقاطع من 30 دقيقة فأكثر؛ وهو يستهلك أرصدة ويرفع الملف."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**التثبيت على قرص خارجي.** يقول الدليل إن التطبيق يجب أن يكون على قرص الإقلاع.",
+          "**نقل مجلدات النماذج أو المشاريع.** تذكر صفحة استكشاف الأخطاء أن ذلك يسبب نماذج مفقودة وأخطاء تصدير.",
+          "**تكديس المرشحات.** يوصي الدليل بمرشحين كحد أقصى لكل ملف لأداء أسرع.",
+          "**نفاد الذاكرة.** أغلق التطبيقات الأخرى أو قلّل الملفات أو المرشحات أو خفّض استخدام الذاكرة في التفضيلات.",
+          "**حجب تنزيل النماذج.** تحقق من أن VPN أو الوكيل أو الجدار الناري أو مضاد الفيروسات لا يحجب التطبيق.",
+          "**نسيان تنزيل نتائج السحابة.** تُحذف بعد 7 أيام."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -3076,7 +3707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل Topaz Video مفتوح المصدر؟",
-            "a": "لم تجد PromptQuorum مستودعًا عامًا للشيفرة المصدرية، وبحسب اتفاقية الترخيص لدى الشركة تُقدَّم خدماتها بموجب ترخيص ولا تُباع."
+            "a": "لا. تنص اتفاقية الترخيص لدى الشركة على أن خدماتها تُقدَّم بموجب ترخيص ولا تُباع، والتطبيق مغلق المصدر."
           },
           {
             "q": "هل كان Topaz Video يسمى Topaz Video AI؟",
@@ -3093,7 +3724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Topaz Video من يحسّنون الفيديو أو يرفعون دقته على Windows أو Mac ويريدون، بحسب الشركة، العرض على GPU الخاصة بهم مع عرض سحابي اختياري.",
-          "التحفظات: أسعار بالاشتراك فقط، ونماذج سحابية فقط تستهلك أرصدة وترفع الفيديو، وحد أدنى أعلى للعتاد مع نماذج Starlight، وشيفرة مغلقة، ولم تختبر PromptQuorum جودة المخرجات أو السرعة."
+          "التحفظات: أسعار بالاشتراك فقط، ونماذج سحابية فقط تستهلك أرصدة وترفع الفيديو، وحد أدنى أعلى للعتاد مع نماذج Starlight، وشيفرة مغلقة."
         ]
       },
       "sources": {
@@ -3119,7 +3750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -3127,11 +3758,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/topaz-video-review-hero-ko.webp",
-    "title": "Topaz Video 리뷰: Windows·Mac용 AI 영상 화질 개선 앱",
-    "seoTitle": "Topaz Video 리뷰: AI 영상 업스케일과 클라우드",
+    "title": "Topaz Video 리뷰: 내 GPU에서 하는 AI 업스케일",
+    "seoTitle": "Topaz Video 리뷰: 내 GPU에서 하는 AI 업스케일",
     "intro": "Topaz Video는 AI 모델로 영상을 업스케일하고 화질을 다듬는 Windows·Mac용 데스크톱 앱입니다. 제조사에 따르면 사용자의 GPU에서 렌더링할 수 있고, 크레딧 방식의 클라우드 렌더링도 제공합니다. 이 리뷰는 지원 환경, 가격, 내 컴퓨터에 남는 것과 온라인으로 전송되는 것을 다룹니다.",
-    "metaDescription": "Topaz Video는 GPU와 클라우드로 렌더링하는 Windows·Mac용 영상 화질 개선 앱. 제조사에 따르면 구독 연 $299부터. 출처 확인 완료.",
-    "twitterDescription": "Topaz Video 리뷰: Windows·Mac의 AI 영상 업스케일, GPU·클라우드 렌더링, 구독제. 출처 확인, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "Topaz Video는 제조사에 따르면 내 GPU에서 영상을 업스케일하고 노이즈를 제거합니다. 시작 방법, 필요 사양, 로컬·클라우드 모델, 연 299달러부터인 요금을 정리했습니다.",
+    "twitterDescription": "Topaz Video 리뷰: 제조사에 따르면 내 GPU에서 AI 업스케일, 로컬 렌더링 무제한. 클라우드는 선택, 구독제.",
     "audience": "Windows나 Mac에서 영상을 업스케일하거나 노이즈를 제거하거나 복원하면서, 어떤 Topaz Video 모델이 내 GPU에서 렌더링되고 어떤 모델이 클라우드 크레딧을 쓰는지, 요금제가 얼마인지 알고 싶은 분.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -3146,7 +3777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Topaz Video는 AI 모델로 기존 영상을 개선하는 Windows·Mac용 데스크톱 앱으로, 업스케일, 노이즈 제거, 프레임 보간을 지원합니다.** 제조사에 따르면 사용자의 GPU에서 렌더링할 수 있고 크레딧 방식의 클라우드 렌더링도 제공하며, 일부 모델은 클라우드 전용입니다. 이 리뷰는 제조사의 웹사이트, 문서, 릴리스 게시글, 법적 문서에 근거하며 직접 테스트한 결과가 아닙니다.",
+    "leadAnswerBlock": "**Topaz Video는 AI 업스케일, 노이즈 제거, 프레임 보간을 내 GPU에서 실행하며, 제조사에 따르면 데스크톱 요금제의 로컬 렌더링은 무제한입니다.** Windows·Mac용 구독 앱으로 단독 실행이나 플러그인으로 씁니다. 크레딧 방식 클라우드 렌더링은 선택 사항이며 일부 모델은 클라우드 전용입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Topaz Video는 내 컴퓨터에서 렌더링하나요?",
@@ -3169,6 +3800,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Topaz Video 시작하기",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -3181,12 +3816,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "내 컴퓨터에서 실행되는 모델",
+        "anchor": "local-models"
+      },
+      {
         "label": "요금제와 가격",
         "anchor": "plans"
       },
       {
         "label": "GPU·클라우드와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -3229,14 +3876,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "플랫폼: 시스템 요구 사항 페이지에 따르면 Windows 10·11, M 시리즈 칩이 탑재된 Mac.",
           "확인한 최신 버전: 1.8.0, 2026년 12월 11일 게시. 이전 릴리스의 이름은 Topaz Video AI였습니다.",
           "가격: 구독만 제공. 가격 페이지에 따르면 Personal 연 $299, Pro 연 $699.",
-          "소스 코드: 비공개. PromptQuorum은 공개 저장소를 찾지 못했습니다."
+          "소스 코드: 비공개이며 제조사의 라이선스 계약에 따라 제공됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Topaz Video를 직접 테스트하지 않았습니다. 이 리뷰는 제조사의 웹사이트, 문서, 릴리스 게시글, 법적 문서에 근거합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Topaz Video 받기",
         "content": [
-          "**Topaz Video는 구독형 데스크톱 앱이며, 제조사의 제품 페이지에서 다운로드와 요금제로 이동할 수 있습니다.** PromptQuorum은 설치 파일을 다운로드하거나 실행하지 않았습니다."
+          "**Topaz Video는 구독형 데스크톱 앱이며, 제조사의 제품 페이지에서 다운로드와 요금제로 이동할 수 있습니다.**"
         ],
         "columns": [
           "항목",
@@ -3273,6 +3926,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "릴리스 게시글에 따르면 Windows는 MSI 설치 파일, Mac은 PKG 설치 파일을 사용합니다. 제조사 문서의 요구 사항은 M 시리즈 Mac의 macOS 13 이상 또는 Windows 10 이상이며, 메모리와 GPU 수치는 요구 사항 절에 있습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Topaz Video 시작하기",
+        "content": [
+          "**제조사의 빠른 시작 가이드를 따른 순서입니다.**"
+        ],
+        "numberedItems": [
+          "[시스템 요구 사항](https://docs.topazlabs.com/topaz-video/system-requirements)과 내 컴퓨터를 비교합니다.",
+          "Topaz Labs 계정에서 설치 파일을 받아 외장 드라이브가 아닌 시동 디스크에 설치합니다.",
+          "구매에 쓴 이메일 계정으로 활성화합니다. 설치, 활성화, 업데이트에는 인터넷이 필요합니다.",
+          "Neuroserver Model Manager에서 내려받을 모델을 고릅니다. 회색 항목은 하드웨어나 요금제 조건을 넘습니다.",
+          "드래그 앤 드롭 또는 Ctrl+I(Windows), Cmd+I(Mac)로 영상을 불러옵니다.",
+          "프리셋이나 빈 상태에서 시작해 출력 해상도와 영상 유형을 정하고 모델을 고릅니다. 가이드는 Proteus부터 권합니다.",
+          "미리보기(최대 30초)를 확인한 뒤 원하는 인코더와 컨테이너로 내보냅니다."
+        ],
+        "note": "출처: [빠른 시작](https://docs.topazlabs.com/topaz-video/quick-start), 2027년 1월 1일 확인."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3344,6 +4014,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "권장": "Windows 11, RAM 32GB 이상, VRAM 8GB 이상, 60GB"
           },
           {
+            "플랫폼": "Starlight Mini (Windows)",
+            "최소": "NVIDIA 10GB 또는 AMD 20GB VRAM, RAM 32GB",
+            "권장": "VRAM 16GB 이상(NVIDIA)"
+          },
+          {
             "플랫폼": "Starlight Fast 3(Mac)",
             "최소": "macOS 15, 16GB",
             "권장": "24GB"
@@ -3355,6 +4030,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "릴리스 게시글에 따르면 Starlight Fast 3의 로컬 렌더링은 Nvidia와 Mac에서만 되고(AMD는 곧 지원 예정), 12GB Nvidia 카드에서 실행되지 않는 알려진 문제가 있습니다. 요구 사항 페이지는 Mac의 Starlight Sharp와 HQ를 클라우드 렌더링 전용으로 나열합니다. Snapdragon 프로세서, 가상 머신, 외장 GPU는 지원되지 않습니다."
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "내 컴퓨터에서 실행되는 모델",
+        "items": [
+          "**로컬 렌더링:** 제조사에 따르면 데스크톱 요금제에는 내 GPU에서의 무제한 로컬 렌더링이 포함됩니다.",
+          "**클라우드 전용:** 제품 페이지에 따르면 Astra 2와 Starlight Precise 2.7입니다.",
+          "**Starlight Sharp와 HQ:** 1.8.0부터 모든 구독자가 로컬로 쓸 수 있으나, 시스템 요구 사항상 Mac은 아직 지원되지 않습니다(Sharp는 AMD GPU도 미지원).",
+          "**Starlight Fast 3:** Nvidia와 Mac에서 로컬 실행되며, 릴리스 게시글은 AMD를 곧 지원한다고 표시합니다.",
+          "**추가 필터:** 로컬 Starlight 렌더링은 다른 향상 기능이나 필터와 함께 쓸 수 없습니다."
+        ]
       },
       "pricing": {
         "id": "plans",
@@ -3400,7 +4086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "GPU·클라우드와 한계",
         "content": [
-          "**제조사에 따르면 내 GPU에서 렌더링하면 파일이 내 컴퓨터에 남고, 클라우드 렌더링은 파일을 업로드합니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**제조사에 따르면 내 GPU에서 렌더링하면 파일이 내 컴퓨터에 남고, 클라우드 렌더링은 파일을 업로드합니다.**"
         ],
         "items": [
           "FAQ는 Topaz Video가 “runs locally on your GPU”라고 하며, 제품 페이지는 로컬 렌더링에 대해 “Your files never leave your computer.”라고 말합니다.",
@@ -3411,6 +4097,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "제조사의 개인정보 처리방침 PDF(2025년 9월 15일자)에 따르면 Topaz Labs는 이미지와 영상을 포함한 사용자의 미디어 콘텐츠를 사전 동의 없이 AI 모델 학습에 쓰지 않으며, 그로부터 파생된 비식별·집계·합성 데이터는 알고리즘 개선에 쓸 수 있습니다.",
           "다른 사람이 나온 영상이나 고객 자료를 클라우드 렌더링으로 보내기 전에 제조사의 개인정보 처리방침과 본인의 의무를 확인하세요. 법률 자문이 아닙니다."
         ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**오래된 영상을 4K로.** 제품 페이지는 아카이브 영상 업스케일을 예로 듭니다.",
+          "**더 부드러운 움직임이나 슬로모션.** 프레임 보간으로 중간 프레임을 추가합니다.",
+          "**편집 프로그램 안에서.** 플러그인으로 쓸 수 있으며 제품 페이지는 After Effects와 DaVinci Resolve를 보여 줍니다.",
+          "**약한 노트북의 긴 영상.** 문서는 30분 이상 영상에 클라우드 렌더링을 권합니다. 크레딧이 들고 파일이 업로드됩니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**외장 드라이브에 설치하기.** 가이드는 시동 디스크에 설치해야 한다고 안내합니다.",
+          "**모델·프로젝트 폴더 옮기기.** 문제 해결 페이지에 따르면 모델 누락과 내보내기 오류가 생길 수 있습니다.",
+          "**필터를 너무 많이 겹치기.** 속도를 위해 파일당 두 개까지가 권장됩니다.",
+          "**메모리 부족.** 다른 앱을 닫고 파일이나 필터를 줄이거나 환경설정에서 메모리 사용량을 낮춥니다.",
+          "**모델 다운로드 차단.** VPN, 프록시, 방화벽, 백신이 앱을 막는지 확인합니다.",
+          "**클라우드 결과를 받지 않기.** 완료된 클라우드 렌더는 7일 뒤 삭제됩니다."
+        ],
+        "note": "[Docs](https://docs.topazlabs.com/topaz-video/troubleshooting)"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -3465,7 +4174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Topaz Video는 오픈소스인가요?",
-            "a": "PromptQuorum은 공개 소스 저장소를 찾지 못했으며, 제조사의 라이선스 계약에 따르면 서비스는 라이선스로 제공되고 판매되지 않습니다."
+            "a": "아닙니다. 제조사의 라이선스 계약에 따르면 서비스는 라이선스로 제공되고 판매되지 않으며, 앱은 비공개 소스입니다."
           },
           {
             "q": "Topaz Video의 예전 이름이 Topaz Video AI였나요?",
@@ -3482,7 +4191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Topaz Video는 Windows나 Mac에서 영상을 개선하거나 업스케일하면서, 제조사에 따르면 자신의 GPU에서 렌더링하고 필요하면 클라우드 렌더링도 쓰고 싶은 분에게 맞습니다.",
-          "유의할 점: 구독으로만 판매되는 가격, 크레딧을 쓰고 영상을 업로드하는 클라우드 전용 모델, Starlight 모델의 더 높은 하드웨어 요구 사항, 비공개 소스, 그리고 PromptQuorum이 출력 품질과 속도를 검증하지 않았다는 점입니다."
+          "유의할 점: 구독으로만 판매되는 가격, 크레딧을 쓰고 영상을 업로드하는 클라우드 전용 모델, Starlight 모델의 더 높은 하드웨어 요구 사항, 비공개 소스입니다."
         ]
       },
       "sources": {
@@ -3507,5 +4216,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

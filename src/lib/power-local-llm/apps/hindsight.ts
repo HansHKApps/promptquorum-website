@@ -4,7 +4,7 @@
 // (README, docs developer/installation, models, configuration, multilingual), release v1.4.1 (published 2026-12-22).
 // The repository moved from vectorize-io/hindsight (GitHub redirects); README states Vectorize is now Hindsight AI.
 // HQ: US = terms give Vectorize AI, Inc. (doing business as Hindsight AI), registered in Delaware with a Dover, DE address.
-// Last upstream update: 2026-12-23 = commits on main -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 = commits on main (checked 2027-01-01) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -51,6 +51,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, memory: true, mcp: true },
   verdict: 'Best for developers who want long-term memory for agents on their own server and can run a capable model next to it; limited by having no authentication by default, an external LLM requirement, an English-only default embedding model and roughly 8 GB of memory for the full image with knowledge banks. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // latest commit on main, read 2026-12-25 (release v1.4.1: 2026-12-22)
+  lastUpstreamUpdate: '2026-12-31', // latest commit on main, read 2027-01-01 (release v1.4.1: 2026-12-22)
   lastUpstreamUpdateSource: 'https://github.com/hindsightai/hindsight/commits/main',
 }

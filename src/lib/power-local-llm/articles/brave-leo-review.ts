@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-en.webp",
-    "title": "Brave Leo Review: Browser AI Assistant with Local Models",
-    "seoTitle": "Brave Leo Review: Local AI via Ollama in the Browser",
+    "title": "Brave Leo Review: Ask Pages With Your Own Local Model",
+    "seoTitle": "Brave Leo Review: Your Own Local Model in the Browser",
     "intro": "Brave Leo is the AI assistant built into the Brave browser. It summarizes pages, translates and answers questions, and on desktop it can connect to a local model you run yourself, for example with Ollama. This review covers how to get it, the local setup, what goes to Brave and what to compare.",
-    "metaDescription": "Brave Leo is the AI assistant in the Brave browser. Free tier, paid Premium, local models via Ollama on desktop, data handling and alternatives.",
-    "twitterDescription": "Brave Leo review: a browser AI assistant with a local-model option. Sources checked, not hands-on tested.",
+    "metaDescription": "Brave Leo review: the Brave browser’s AI assistant, free to use, with your own local Ollama model on desktop. Setup, data handling and alternatives.",
+    "twitterDescription": "Brave Leo review: a browser AI assistant that can run on your own local Ollama model on desktop.",
     "audience": "People who use or want to try the Brave browser and want a built-in AI assistant, optionally with a model on their own computer.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo is the AI assistant inside the Brave browser, free to use, with an option to connect your own local model on desktop.** Leo’s built-in models are served by Brave, so use the local route if page content must stay on your computer. This review is based on Brave’s own pages, not on hands-on testing.",
+    "leadAnswerBlock": "**Brave Leo lets you chat with the page you are on using a model on your own computer: with Bring Your Own Model on desktop and a local model, Brave says conversations and webpages never leave your device.** Leo is free to use inside the Brave browser, and its built-in models are served by Brave.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Brave Leo use a local model?",
@@ -69,6 +69,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Local Model Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Set Up Brave Leo With Ollama",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -116,6 +132,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Model works with local servers such as Ollama and with remote APIs.",
           "Chat history is stored locally on your device and can be turned off.",
           "The current stable Brave release is 1.101.68, published on 22 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Brave Leo or inspected its traffic. The facts here come from Brave’s pages, policy and releases."
+          }
         ]
       },
       "getIt": {
@@ -240,11 +262,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up Brave Leo With Ollama",
+        "content": [
+          "**Install Brave, start a model in Ollama and add it to Leo.**"
+        ],
+        "numberedItems": [
+          "Download [Brave](https://brave.com/download/) (version 1.69 or newer for your own model).",
+          "Install Ollama and pull a model, for example ollama pull llama3; keep Ollama running.",
+          "In Brave open Settings > Leo > Bring your own model > Add new model.",
+          "Enter a label, the model name llama3 and the endpoint http://localhost:11434/v1/chat/completions, then save.",
+          "Open the Leo panel and pick your model in the model menu."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "items": [
+          "Brave’s launch post suggests Llama 3 for laptops with at least 8 GB of RAM.",
+          "No general hardware minimum for Leo itself was found; a local model’s needs depend on its size.",
+          "With Leo’s built-in models, the model runs at Brave, not on your computer."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Summarize a page:** open Leo on a long article and ask for the key points.",
+          "**Read a PDF:** ask questions about a PDF, Google Doc or Google Sheet.",
+          "**Translate or draft:** translate selected text or draft a reply."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Assuming every Leo chat is local:** only your own local model keeps prompts on the device; built-in models go to Brave.",
+          "**Wrong endpoint:** Ollama needs the full path ending in /v1/chat/completions.",
+          "**Ollama not running:** start it before chatting.",
+          "**Expecting your own model on a phone:** Brave documents it for desktop."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**With a local model, prompts go to your own server; with Leo’s built-in models they go to Brave.** PromptQuorum did not inspect the traffic."
+          "**With a local model, prompts go to your own server; with Leo’s built-in models they go to Brave.**"
         ],
         "items": [
           "Brave’s launch post says requests with Bring Your Own Model go from your device straight to the model endpoint, and that with a local model conversations and webpages never leave the device.",
@@ -316,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Brave Leo suits people who already use Brave and want an assistant in the browser, with a documented way to point it at a local model on desktop.",
-          "The reservations: the built-in models are served by Brave, local models are documented for desktop only, the Premium price is not listed on the Leo page and PromptQuorum did not test the feature hands-on."
+          "The points to weigh: the built-in models are served by Brave, local models are documented for desktop only, and the Premium price is not listed on the Leo page."
         ]
       },
       "sources": {
@@ -339,9 +403,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://brave.com/blog/byom-nightly/",
+    "nugget": {
+      "angle": "your own local model in the browser assistant",
+      "fact": "Brave says requests with Bring Your Own Model go straight to the model endpoint and with a local model conversations and webpages never leave the device (desktop).",
+      "sourceUrl": "https://brave.com/blog/byom-nightly/",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -349,11 +420,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-de.webp",
-    "title": "Brave Leo Test: Browser-KI mit lokalen Modellen",
-    "seoTitle": "Brave Leo Test: Browser-KI lokal mit Ollama nutzen",
-    "intro": "Brave Leo ist der KI-Assistent im Brave-Browser. Er fasst Seiten zusammen, übersetzt und beantwortet Fragen; auf dem Desktop lässt er sich mit einem lokalen Modell verbinden, das Sie selbst betreiben, etwa mit Ollama. Dieser Test zeigt Bezug, lokale Einrichtung, Datenfluss und Alternativen.",
-    "metaDescription": "Brave Leo ist der KI-Assistent im Brave-Browser. Kostenlos, optional Premium, lokale Modelle mit Ollama auf dem Desktop, Datenverkehr und Alternativen.",
-    "twitterDescription": "Brave Leo im Test: Browser-KI mit Option auf ein lokales Modell. Quellen geprüft, nicht selbst getestet.",
+    "title": "Brave Leo Rezension: Seiten mit eigenem Modell befragen",
+    "seoTitle": "Brave Leo Rezension: eigenes lokales Modell im Browser",
+    "intro": "Brave Leo ist der KI-Assistent im Brave-Browser. Er fasst Seiten zusammen, übersetzt und beantwortet Fragen; auf dem Desktop lässt er sich mit einem lokalen Modell verbinden, das Sie selbst betreiben, etwa mit Ollama. Diese Rezension zeigt Bezug, lokale Einrichtung, Datenfluss und Alternativen.",
+    "metaDescription": "Brave Leo Rezension: der KI-Assistent im Brave-Browser, kostenlos, auf dem Desktop mit eigenem lokalen Ollama-Modell. Einrichtung, Daten, Alternativen.",
+    "twitterDescription": "Brave Leo Rezension: ein Browser-KI-Assistent, der auf dem Desktop mit eigenem Ollama-Modell laufen kann.",
     "audience": "Menschen, die den Brave-Browser nutzen oder ausprobieren wollen und einen eingebauten KI-Assistenten suchen, optional mit einem Modell auf dem eigenen Rechner.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -370,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo ist der KI-Assistent im Brave-Browser, kostenlos nutzbar, mit der Möglichkeit, auf dem Desktop ein eigenes lokales Modell anzubinden.** Die eingebauten Modelle von Leo laufen bei Brave; nutzen Sie den lokalen Weg, wenn Seiteninhalte auf Ihrem Rechner bleiben müssen. Dieser Test stützt sich auf Braves eigene Seiten, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Mit Brave Leo befragen Sie die aktuelle Seite mit einem Modell auf Ihrem eigenen Rechner: Bei „Bring your own model“ auf dem Desktop mit lokalem Modell verlassen Gespräche und Webseiten laut Brave Ihr Gerät nicht.** Leo ist im Brave-Browser kostenlos; die eingebauten Modelle stellt Brave bereit.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Brave Leo ein lokales Modell nutzen?",
@@ -403,6 +474,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Lokales Modell einrichten",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Brave Leo mit Ollama einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -450,6 +537,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Model funktioniert mit lokalen Servern wie Ollama und mit Remote-APIs.",
           "Der Chatverlauf liegt lokal auf Ihrem Gerät und lässt sich abschalten.",
           "Die aktuelle stabile Brave-Version ist 1.101.68, veröffentlicht am 22. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Brave Leo nicht selbst getestet und den Datenverkehr nicht geprüft. Die Angaben stammen aus Seiten, Richtlinie und Releases von Brave."
+          }
         ]
       },
       "getIt": {
@@ -574,11 +667,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Brave Leo mit Ollama einrichten",
+        "content": [
+          "**Brave installieren, ein Modell in Ollama starten und in Leo hinzufügen.**"
+        ],
+        "numberedItems": [
+          "[Brave](https://brave.com/download/) laden (für eigene Modelle Version 1.69 oder neuer).",
+          "Ollama installieren und ein Modell laden, etwa ollama pull llama3; Ollama laufen lassen.",
+          "In Brave Settings > Leo > Bring your own model > Add new model öffnen.",
+          "Bezeichnung, Modellname llama3 und Endpunkt http://localhost:11434/v1/chat/completions eintragen und speichern.",
+          "Leo-Panel öffnen und das eigene Modell im Modellmenü wählen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "Braves Ankündigung empfiehlt Llama 3 für Laptops mit mindestens 8 GB RAM.",
+          "Eine allgemeine Mindestausstattung für Leo fand sich nicht; lokale Modelle brauchen je nach Größe mehr oder weniger.",
+          "Bei den eingebauten Modellen läuft das Modell bei Brave, nicht auf Ihrem Rechner."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Seite zusammenfassen:** Leo bei einem langen Artikel öffnen und die Kernpunkte erfragen.",
+          "**PDF lesen:** Fragen zu PDF, Google Docs oder Google Sheets stellen.",
+          "**Übersetzen oder formulieren:** markierten Text übersetzen oder eine Antwort entwerfen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Jeden Leo-Chat für lokal halten:** nur ein eigenes lokales Modell hält Eingaben auf dem Gerät; eingebaute Modelle gehen an Brave.",
+          "**Falscher Endpunkt:** Ollama braucht den vollen Pfad mit /v1/chat/completions.",
+          "**Ollama läuft nicht:** vor dem Chat starten.",
+          "**Eigenes Modell am Handy erwarten:** Brave dokumentiert es für den Desktop."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Mit einem lokalen Modell gehen Eingaben an Ihren eigenen Server, mit den eingebauten Modellen von Leo an Brave.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Mit einem lokalen Modell gehen Eingaben an Ihren eigenen Server, mit den eingebauten Modellen von Leo an Brave.**"
         ],
         "items": [
           "Laut Braves Ankündigung gehen Anfragen mit Bring Your Own Model direkt vom Gerät zum Modell-Endpunkt, und mit einem lokalen Modell verlassen Gespräche und Webseiten das Gerät nicht.",
@@ -650,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Brave Leo passt zu Menschen, die ohnehin Brave nutzen und einen Assistenten im Browser möchten, mit einem dokumentierten Weg zu einem lokalen Modell auf dem Desktop.",
-          "Die Vorbehalte: Die eingebauten Modelle laufen bei Brave, lokale Modelle sind nur für den Desktop dokumentiert, der Premium-Preis steht nicht auf der Leo-Seite und PromptQuorum hat die Funktion nicht selbst getestet."
+          "Abzuwägen: Die eingebauten Modelle laufen bei Brave, eigene Modelle sind nur für den Desktop dokumentiert, und der Premium-Preis steht nicht auf der Leo-Seite."
         ]
       },
       "sources": {
@@ -668,14 +803,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Ollama Test](/de/power-local-llm/ollama-review) — die Laufzeit der lokalen Einrichtung.",
-          "[BrowserOS Test](/de/power-local-llm/browseros-review) — ein quelloffener KI-Browser.",
+          "[Ollama Review](/de/power-local-llm/ollama-review) — die Laufzeit der lokalen Einrichtung.",
+          "[BrowserOS Review](/de/power-local-llm/browseros-review) — ein quelloffener KI-Browser.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -683,11 +818,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-es.webp",
-    "title": "Reseña de Brave Leo: IA del navegador con modelos locales",
-    "seoTitle": "Reseña de Brave Leo: IA local con Ollama en el navegador",
+    "title": "Brave Leo: reseña, pregunta a las páginas con tu modelo",
+    "seoTitle": "Brave Leo: reseña, tu modelo local en el navegador",
     "intro": "Brave Leo es el asistente de IA integrado en el navegador Brave. Resume páginas, traduce y responde preguntas, y en el escritorio puede conectarse a un modelo local que ejecutas tú mismo, por ejemplo con Ollama. Esta reseña cubre cómo obtenerlo, la configuración local, qué se envía a Brave y con qué compararlo.",
-    "metaDescription": "Brave Leo es el asistente de IA del navegador Brave. Gratis, con Premium de pago, modelos locales con Ollama en escritorio, datos y alternativas.",
-    "twitterDescription": "Reseña de Brave Leo: asistente de IA del navegador con opción de modelo local. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Reseña de Brave Leo: el asistente de IA del navegador Brave, gratis, con tu modelo local de Ollama en el escritorio. Instalación, datos y alternativas.",
+    "twitterDescription": "Reseña de Brave Leo: un asistente de IA del navegador que puede usar tu modelo local de Ollama en el escritorio.",
     "audience": "Personas que usan o quieren probar el navegador Brave y buscan un asistente de IA integrado, opcionalmente con un modelo en su propio equipo.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -704,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo es el asistente de IA dentro del navegador Brave, gratuito, con la opción de conectar tu propio modelo local en el escritorio.** Los modelos integrados de Leo los sirve Brave, así que usa la vía local si el contenido de las páginas debe quedarse en tu equipo. Esta reseña se basa en las páginas de Brave, no en pruebas propias.",
+    "leadAnswerBlock": "**Con Brave Leo puedes preguntar sobre la página abierta usando un modelo en tu propio ordenador: con «Bring your own model» y un modelo local, Brave afirma que las conversaciones y páginas nunca salen de tu dispositivo.** Leo es gratis dentro del navegador Brave y sus modelos integrados los ofrece Brave.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Brave Leo usar un modelo local?",
@@ -737,6 +872,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configurar Brave Leo con Ollama",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -784,6 +935,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Model funciona con servidores locales como Ollama y con API remotas.",
           "El historial de chat se guarda en tu dispositivo y se puede desactivar.",
           "La versión estable actual de Brave es la 1.101.68, publicada el 22 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Brave Leo en la práctica ni ha revisado su tráfico. Los datos salen de las páginas, la política y las versiones de Brave."
+          }
         ]
       },
       "getIt": {
@@ -908,11 +1065,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar Brave Leo con Ollama",
+        "content": [
+          "**Instala Brave, arranca un modelo en Ollama y añádelo a Leo.**"
+        ],
+        "numberedItems": [
+          "Descarga [Brave](https://brave.com/download/) (versión 1.69 o posterior para modelo propio).",
+          "Instala Ollama y descarga un modelo, por ejemplo ollama pull llama3; deja Ollama en marcha.",
+          "En Brave abre Settings > Leo > Bring your own model > Add new model.",
+          "Escribe una etiqueta, el nombre llama3 y el endpoint http://localhost:11434/v1/chat/completions y guarda.",
+          "Abre el panel de Leo y elige tu modelo en el menú."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "items": [
+          "La entrada de lanzamiento de Brave sugiere Llama 3 para portátiles con al menos 8 GB de RAM.",
+          "No se encontró un mínimo general para Leo; un modelo local pide según su tamaño.",
+          "Con los modelos integrados, el cálculo ocurre en Brave, no en tu ordenador."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Resumir una página:** abre Leo en un artículo largo y pide lo esencial.",
+          "**Leer un PDF:** pregunta sobre un PDF, Google Docs o Google Sheets.",
+          "**Traducir o redactar:** traduce texto seleccionado o prepara una respuesta."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Creer que todo chat es local:** solo tu modelo local deja las consultas en el equipo; los integrados van a Brave.",
+          "**Endpoint equivocado:** Ollama necesita la ruta completa que acaba en /v1/chat/completions.",
+          "**Ollama apagado:** arráncalo antes de chatear.",
+          "**Esperar tu modelo en el móvil:** Brave lo documenta para escritorio."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Con un modelo local, las consultas van a tu propio servidor; con los modelos integrados de Leo, van a Brave.** PromptQuorum no inspeccionó el tráfico."
+          "**Con un modelo local, las consultas van a tu propio servidor; con los modelos integrados de Leo, van a Brave.**"
         ],
         "items": [
           "El anuncio de Brave dice que con Bring Your Own Model las solicitudes van del dispositivo directamente al endpoint del modelo y que, con un modelo local, las conversaciones y las páginas no salen del dispositivo.",
@@ -984,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Brave Leo encaja con quien ya usa Brave y quiere un asistente en el navegador, con una vía documentada para apuntarlo a un modelo local en el escritorio.",
-          "Las reservas: los modelos integrados los sirve Brave, los modelos locales solo están documentados para escritorio, el precio de Premium no figura en la página de Leo y PromptQuorum no probó la función en la práctica."
+          "Puntos a valorar: los modelos integrados se ejecutan en Brave, los modelos propios solo están documentados en escritorio y el precio Premium no figura en la página de Leo."
         ]
       },
       "sources": {
@@ -1009,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1017,11 +1216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-fr.webp",
-    "title": "Test de Brave Leo : l’IA du navigateur avec modèles locaux",
-    "seoTitle": "Brave Leo : IA locale avec Ollama dans le navigateur",
-    "intro": "Brave Leo est l’assistant d’IA intégré au navigateur Brave. Il résume des pages, traduit et répond aux questions ; sur ordinateur, il peut se connecter à un modèle local que vous exécutez vous-même, par exemple avec Ollama. Ce test couvre l’obtention, la configuration locale, ce qui part chez Brave et les alternatives.",
-    "metaDescription": "Brave Leo est l’assistant d’IA du navigateur Brave. Gratuit, Premium payant, modèles locaux avec Ollama sur ordinateur, données et alternatives.",
-    "twitterDescription": "Brave Leo en test : assistant d’IA du navigateur avec option de modèle local. Sources vérifiées, pas de test pratique.",
+    "title": "Brave Leo : avis, interroger les pages avec votre modèle",
+    "seoTitle": "Brave Leo : avis, votre modèle local dans le navigateur",
+    "intro": "Brave Leo est l’assistant d’IA intégré au navigateur Brave. Il résume des pages, traduit et répond aux questions ; sur ordinateur, il peut se connecter à un modèle local que vous exécutez vous-même, par exemple avec Ollama. Cet article couvre l’obtention, la configuration locale, ce qui part chez Brave et les alternatives.",
+    "metaDescription": "Avis Brave Leo : l’assistant IA du navigateur Brave, gratuit, avec votre modèle Ollama local sur ordinateur. Installation, données et alternatives.",
+    "twitterDescription": "Avis Brave Leo : un assistant IA de navigateur qui peut utiliser votre modèle Ollama local sur ordinateur.",
     "audience": "Personnes qui utilisent ou veulent essayer le navigateur Brave et cherchent un assistant d’IA intégré, si besoin avec un modèle sur leur propre ordinateur.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1038,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo est l’assistant d’IA du navigateur Brave, gratuit, avec la possibilité de connecter votre propre modèle local sur ordinateur.** Les modèles intégrés de Leo sont servis par Brave ; choisissez la voie locale si le contenu des pages doit rester sur votre machine. Ce test s’appuie sur les pages de Brave, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Avec Brave Leo, vous interrogez la page ouverte à l’aide d’un modèle sur votre ordinateur : avec « Bring your own model » et un modèle local, Brave indique que conversations et pages ne quittent jamais votre appareil.** Leo est gratuit dans le navigateur Brave ; ses modèles intégrés sont fournis par Brave.",
     "quickAnswerTop": {
       "fr": {
         "question": "Brave Leo peut-il utiliser un modèle local ?",
@@ -1071,6 +1270,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèle local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configurer Brave Leo avec Ollama",
+        "anchor": "setup"
+      },
+      {
+        "label": "Matériel requis",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1118,6 +1333,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Model fonctionne avec des serveurs locaux comme Ollama et avec des API distantes.",
           "L’historique des conversations est stocké localement sur votre appareil et peut être désactivé.",
           "La version stable actuelle de Brave est la 1.101.68, publiée le 22 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Brave Leo en pratique ni inspecté son trafic. Les informations viennent des pages, de la politique et des versions de Brave."
+          }
         ]
       },
       "getIt": {
@@ -1242,11 +1463,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurer Brave Leo avec Ollama",
+        "content": [
+          "**Installez Brave, lancez un modèle dans Ollama et ajoutez-le à Leo.**"
+        ],
+        "numberedItems": [
+          "Téléchargez [Brave](https://brave.com/download/) (version 1.69 ou plus pour votre modèle).",
+          "Installez Ollama et récupérez un modèle, par exemple ollama pull llama3 ; laissez Ollama actif.",
+          "Dans Brave, ouvrez Settings > Leo > Bring your own model > Add new model.",
+          "Saisissez un libellé, le nom llama3 et l’adresse http://localhost:11434/v1/chat/completions, puis enregistrez.",
+          "Ouvrez le panneau Leo et choisissez votre modèle dans le menu."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Matériel requis",
+        "items": [
+          "Le billet de lancement de Brave suggère Llama 3 pour les portables avec au moins 8 Go de RAM.",
+          "Aucun minimum général pour Leo n’a été trouvé ; les besoins d’un modèle local dépendent de sa taille.",
+          "Avec les modèles intégrés, le calcul a lieu chez Brave, pas sur votre ordinateur."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Résumer une page :** ouvrez Leo sur un long article et demandez l’essentiel.",
+          "**Lire un PDF :** posez des questions sur un PDF, Google Docs ou Google Sheets.",
+          "**Traduire ou rédiger :** traduisez un texte sélectionné ou préparez une réponse."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Croire tous les échanges locaux :** seul votre modèle local garde les demandes sur l’appareil ; les modèles intégrés passent par Brave.",
+          "**Mauvaise adresse :** Ollama exige le chemin complet se terminant par /v1/chat/completions.",
+          "**Ollama arrêté :** lancez-le avant de discuter.",
+          "**Attendre son modèle sur téléphone :** Brave le documente pour ordinateur."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Avec un modèle local, les requêtes vont à votre propre serveur ; avec les modèles intégrés de Leo, elles vont à Brave.** PromptQuorum n’a pas inspecté le trafic."
+          "**Avec un modèle local, les requêtes vont à votre propre serveur ; avec les modèles intégrés de Leo, elles vont à Brave.**"
         ],
         "items": [
           "L’annonce de Brave indique qu’avec Bring Your Own Model, les requêtes partent de l’appareil directement vers le point d’accès du modèle et qu’avec un modèle local, conversations et pages web ne quittent pas l’appareil.",
@@ -1318,7 +1581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Brave Leo convient à ceux qui utilisent déjà Brave et veulent un assistant dans le navigateur, avec une voie documentée vers un modèle local sur ordinateur.",
-          "Les réserves : les modèles intégrés sont servis par Brave, les modèles locaux ne sont documentés que sur ordinateur, le prix de Premium n’est pas indiqué sur la page Leo et PromptQuorum n’a pas testé la fonction en pratique."
+          "À mettre en balance : les modèles intégrés tournent chez Brave, le modèle local n’est documenté que sur ordinateur et le prix Premium n’est pas indiqué sur la page de Leo."
         ]
       },
       "sources": {
@@ -1336,14 +1599,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — l’environnement d’exécution de la configuration locale.",
-          "[Test de BrowserOS](/fr/power-local-llm/browseros-review) — un navigateur d’IA open source.",
+          "[Ollama Review](/fr/power-local-llm/ollama-review) — l’environnement d’exécution de la configuration locale.",
+          "[BrowserOS Review](/fr/power-local-llm/browseros-review) — un navigateur d’IA open source.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1351,11 +1614,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-ja.webp",
-    "title": "Brave Leoレビュー：ローカルモデルも使えるブラウザAI",
-    "seoTitle": "Brave Leoレビュー：OllamaでローカルAIを使う方法",
+    "title": "Brave Leoレビュー：自分のモデルでページに質問",
+    "seoTitle": "Brave Leoレビュー：ブラウザで自分のローカルモデル",
     "intro": "Brave Leoは、Braveブラウザに組み込まれたAIアシスタントです。ページの要約、翻訳、質問への回答ができ、デスクトップ版ではOllamaなどで自分が動かすローカルモデルにも接続できます。このレビューでは入手方法、ローカル設定、Braveに送られる内容、代替候補を扱います。",
-    "metaDescription": "Brave LeoはBraveブラウザのAIアシスタントです。無料枠と有料Premium、デスクトップでOllamaのローカルモデル、データの扱い、代替候補を解説します。",
-    "twitterDescription": "Brave Leoレビュー：ローカルモデルも使えるブラウザAI。資料を確認した内容で、実機テストはしていません。",
+    "metaDescription": "Brave Leoレビュー：Braveブラウザ内蔵の無料AIアシスタント。デスクトップでは自分のローカルOllamaモデルを使えます。設定とデータの扱いを解説。",
+    "twitterDescription": "Brave Leoレビュー：デスクトップで自分のOllamaモデルを使えるブラウザAIアシスタントです。",
     "audience": "Braveブラウザを使っている、または試したく、組み込みのAIアシスタントがほしい人向けです。必要なら自分のPC上のモデルも使えます。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1372,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave LeoはBraveブラウザに組み込まれた無料のAIアシスタントで、デスクトップ版では自分のローカルモデルをつなげられます。** Leo標準のモデルはBrave側で提供されるため、ページの内容をPCから出したくない場合はローカル経路を選んでください。このレビューはBraveの公開ページに基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**Brave Leoは、開いているページについて自分のPC上のモデルに質問できます。デスクトップの「Bring your own model」でローカルモデルを使うと、会話やページは端末の外に出ないとBraveは説明しています。** LeoはBraveブラウザ内で無料で使え、内蔵モデルはBraveが提供します。",
     "quickAnswerTop": {
       "ja": {
         "question": "Brave Leoはローカルモデルを使えますか？",
@@ -1405,6 +1668,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "ローカルモデル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Brave LeoをOllamaで設定する",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1452,6 +1731,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Modelは、OllamaなどのローカルサーバーやリモートのAPIに対応します。",
           "チャット履歴は端末内に保存され、オフにできます。",
           "現在の安定版Braveは1.101.68で、2026年12月22日に公開されました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはBrave Leoを実機で検証しておらず、通信も調べていません。情報はBraveのページ、ポリシー、リリースによります。"
+          }
         ]
       },
       "getIt": {
@@ -1576,11 +1861,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Brave LeoをOllamaで設定する",
+        "content": [
+          "**Braveを入れ、Ollamaでモデルを起動してLeoに追加します。**"
+        ],
+        "numberedItems": [
+          "[Brave](https://brave.com/download/)を入手します（自分のモデルには1.69以降が必要です）。",
+          "Ollamaを入れ、ollama pull llama3などでモデルを取得し、起動したままにします。",
+          "BraveでSettings > Leo > Bring your own model > Add new modelを開きます。",
+          "ラベル、モデル名llama3、エンドポイント http://localhost:11434/v1/chat/completions を入力して保存します。",
+          "Leoパネルを開き、モデルメニューで自分のモデルを選びます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "items": [
+          "Braveの発表記事は、RAM 8GB以上のノートPCにはLlama 3を勧めています。",
+          "Leo自体の一般的な最低要件は見つかりませんでした。ローカルモデルはサイズ次第です。",
+          "内蔵モデルを使う場合、処理は手元ではなくBrave側で行われます。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**ページの要約：** 長い記事でLeoを開き、要点を聞きます。",
+          "**PDFの読解：** PDFやGoogleドキュメント、スプレッドシートについて質問します。",
+          "**翻訳や下書き：** 選択した文章を訳したり、返信の下書きを作ります。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**すべてのLeoの会話がローカルだと思う：** 端末内に残るのは自分のローカルモデルだけで、内蔵モデルはBraveに送られます。",
+          "**エンドポイントの間違い：** Ollamaは/v1/chat/completionsまで必要です。",
+          "**Ollamaが起動していない：** 会話の前に起動します。",
+          "**スマホで自分のモデルを期待する：** Braveはデスクトップ向けに案内しています。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ローカルモデルならプロンプトは自分のサーバーに、Leo標準のモデルならBraveに送られます。** PromptQuorumは通信内容を調べていません。"
+          "**ローカルモデルならプロンプトは自分のサーバーに、Leo標準のモデルならBraveに送られます。**"
         ],
         "items": [
           "Braveの発表記事によると、Bring Your Own Modelのリクエストは端末からモデルのエンドポイントへ直接送られ、ローカルモデルなら会話もWebページも端末から出ません。",
@@ -1652,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Brave Leoは、すでにBraveを使っていて、ブラウザ内のアシスタントがほしい人に向いています。デスクトップ版ならローカルモデルへの接続方法も文書化されています。",
-          "留意点：標準モデルはBrave側で提供されること、ローカルモデルはデスクトップ向けとしてのみ文書化されていること、Premiumの価格がLeoのページに載っていないこと、そしてPromptQuorumが実機テストをしていないことです。"
+          "検討する点：内蔵モデルはBrave側で動き、自分のモデルはデスクトップのみが案内され、Premiumの価格はLeoのページに載っていません。"
         ]
       },
       "sources": {
@@ -1677,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1685,11 +2012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-zh.webp",
-    "title": "Brave Leo 评测：支持本地模型的浏览器 AI 助手",
-    "seoTitle": "Brave Leo 评测：浏览器里的本地 AI 与 Ollama 配置",
+    "title": "Brave Leo评测：用自己的模型问网页",
+    "seoTitle": "Brave Leo评测：浏览器里的本地模型",
     "intro": "Brave Leo 是内置在 Brave 浏览器中的 AI 助手，可以总结网页、翻译并回答问题；在桌面版中，它还能连接你自己运行的本地模型，例如通过 Ollama。本文介绍获取方式、本地配置、哪些数据会发给 Brave，以及可对比的替代方案。",
-    "metaDescription": "Brave Leo 是 Brave 浏览器内置的 AI 助手。提供免费版和付费 Premium，桌面版可通过 Ollama 使用本地模型。介绍数据处理与替代方案。",
-    "twitterDescription": "Brave Leo 评测：可选本地模型的浏览器 AI 助手。已核对来源，未做实测。",
+    "metaDescription": "Brave Leo评测：Brave浏览器内置的免费AI助手，桌面版可接入自己的本地Ollama模型。含设置步骤、数据处理方式与替代方案。",
+    "twitterDescription": "Brave Leo评测：桌面版可用自己的本地Ollama模型的浏览器AI助手。",
     "audience": "正在使用或想试用 Brave 浏览器、需要内置 AI 助手的用户，也可选择使用自己电脑上的模型。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1706,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo 是 Brave 浏览器内置的 AI 助手，可免费使用，桌面版还可接入你自己的本地模型。** Leo 内置模型由 Brave 提供服务，如果网页内容必须留在本机，请走本地模型路线。本文基于 Brave 自己的页面，未做实际测试。",
+    "leadAnswerBlock": "**Brave Leo 可以用你自己电脑上的模型向当前网页提问：在桌面端通过 Bring your own model 使用本地模型时，Brave 称对话和网页内容不会离开你的设备。** Leo 在 Brave 浏览器中免费使用，内置模型由 Brave 提供。",
     "quickAnswerTop": {
       "zh": {
         "question": "Brave Leo 能使用本地模型吗？",
@@ -1739,6 +2066,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "本地模型配置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "用 Ollama 设置 Brave Leo",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1786,6 +2129,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Model 支持 Ollama 等本地服务器，也支持远程 API。",
           "聊天记录保存在你的设备上，并且可以关闭。",
           "当前稳定版 Brave 为 1.101.68，发布于 2026年12月22日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Brave Leo 做实机测试，也未检查其流量。信息来自 Brave 的页面、隐私政策和版本发布。"
+          }
         ]
       },
       "getIt": {
@@ -1910,11 +2259,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "用 Ollama 设置 Brave Leo",
+        "content": [
+          "**安装 Brave，在 Ollama 中启动模型，再添加到 Leo。**"
+        ],
+        "numberedItems": [
+          "下载 [Brave](https://brave.com/download/)（自带模型需 1.69 或更高版本）。",
+          "安装 Ollama 并拉取模型，例如 ollama pull llama3，保持 Ollama 运行。",
+          "在 Brave 打开 Settings > Leo > Bring your own model > Add new model。",
+          "填写名称、模型名 llama3 和接口地址 http://localhost:11434/v1/chat/completions 并保存。",
+          "打开 Leo 面板，在模型菜单中选择你的模型。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "items": [
+          "Brave 发布文章建议内存至少 8GB 的笔记本使用 Llama 3。",
+          "未找到 Leo 本身的通用最低配置；本地模型需求取决于大小。",
+          "使用内置模型时，运算在 Brave 一侧，而非你的电脑。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**总结网页：** 在长文章上打开 Leo 询问要点。",
+          "**阅读 PDF：** 针对 PDF、Google 文档或表格提问。",
+          "**翻译或起草：** 翻译选中文字或起草回复。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**以为所有 Leo 对话都在本地：** 只有自己的本地模型让内容留在设备上，内置模型会发给 Brave。",
+          "**接口地址错误：** Ollama 需要以 /v1/chat/completions 结尾的完整路径。",
+          "**Ollama 未运行：** 聊天前先启动。",
+          "**指望手机上用自带模型：** Brave 仅说明桌面端。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**使用本地模型时，提示内容发往你自己的服务器；使用 Leo 内置模型时，则发往 Brave。** PromptQuorum 没有检查网络流量。"
+          "**使用本地模型时，提示内容发往你自己的服务器；使用 Leo 内置模型时，则发往 Brave。**"
         ],
         "items": [
           "Brave 的发布文章称，使用 Bring Your Own Model 时，请求从设备直接发往模型端点；使用本地模型时，对话和网页内容不会离开设备。",
@@ -1986,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Brave Leo 适合已经在用 Brave、想在浏览器里使用助手的人；桌面版还有文档说明如何接入本地模型。",
-          "保留意见：内置模型由 Brave 提供，本地模型只在桌面版有文档，Premium 价格未在 Leo 页面列出，且 PromptQuorum 未做实际测试。"
+          "需要权衡：内置模型运行在 Brave 一侧；自带模型仅有桌面端说明；Leo 页面未列出 Premium 价格。"
         ]
       },
       "sources": {
@@ -2011,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2019,11 +2410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-pt.webp",
-    "title": "Brave Leo: avaliação da IA do navegador com modelos locais",
-    "seoTitle": "Avaliação do Brave Leo: IA local com Ollama no navegador",
+    "title": "Brave Leo: análise, pergunte às páginas com seu modelo",
+    "seoTitle": "Brave Leo: análise, seu modelo local no navegador",
     "intro": "O Brave Leo é o assistente de IA integrado ao navegador Brave. Ele resume páginas, traduz e responde perguntas; no desktop, pode se conectar a um modelo local que você mesmo executa, por exemplo com o Ollama. Esta avaliação cobre como obter, a configuração local, o que vai para a Brave e com o que comparar.",
-    "metaDescription": "O Brave Leo é o assistente de IA do navegador Brave. Grátis, com Premium pago, modelos locais com Ollama no desktop, tratamento de dados e alternativas.",
-    "twitterDescription": "Avaliação do Brave Leo: assistente de IA do navegador com opção de modelo local. Fontes verificadas, sem testes próprios.",
+    "metaDescription": "Análise do Brave Leo: o assistente de IA do navegador Brave, grátis, com seu modelo local do Ollama no desktop. Instalação, dados e alternativas.",
+    "twitterDescription": "Análise do Brave Leo: um assistente de IA no navegador que pode usar seu modelo local do Ollama no desktop.",
     "audience": "Pessoas que usam ou querem experimentar o navegador Brave e procuram um assistente de IA integrado, opcionalmente com um modelo no próprio computador.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2040,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Brave Leo é o assistente de IA dentro do navegador Brave, gratuito, com a opção de conectar seu próprio modelo local no desktop.** Os modelos integrados do Leo são servidos pela Brave; use o caminho local se o conteúdo das páginas precisar ficar no seu computador. Esta avaliação se baseia nas páginas da Brave, não em testes próprios.",
+    "leadAnswerBlock": "**Com o Brave Leo você pergunta sobre a página aberta usando um modelo no seu próprio computador: com «Bring your own model» e um modelo local, a Brave afirma que conversas e páginas nunca saem do aparelho.** O Leo é gratuito no navegador Brave, e os modelos embutidos são servidos pela Brave.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Brave Leo pode usar um modelo local?",
@@ -2073,6 +2464,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configurar o Brave Leo com Ollama",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2120,6 +2527,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O Bring Your Own Model funciona com servidores locais como o Ollama e com APIs remotas.",
           "O histórico de chat fica no seu dispositivo e pode ser desativado.",
           "A versão estável atual do Brave é a 1.101.68, publicada em 22 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Brave Leo na prática nem inspecionou o tráfego. As informações vêm das páginas, da política e das versões da Brave."
+          }
         ]
       },
       "getIt": {
@@ -2244,11 +2657,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o Brave Leo com Ollama",
+        "content": [
+          "**Instale o Brave, inicie um modelo no Ollama e adicione-o ao Leo.**"
+        ],
+        "numberedItems": [
+          "Baixe o [Brave](https://brave.com/download/) (versão 1.69 ou mais recente para modelo próprio).",
+          "Instale o Ollama e baixe um modelo, por exemplo ollama pull llama3; deixe o Ollama rodando.",
+          "No Brave, abra Settings > Leo > Bring your own model > Add new model.",
+          "Informe um rótulo, o nome llama3 e o endpoint http://localhost:11434/v1/chat/completions e salve.",
+          "Abra o painel do Leo e escolha seu modelo no menu."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "items": [
+          "O post de lançamento da Brave sugere Llama 3 para notebooks com pelo menos 8 GB de RAM.",
+          "Não se encontrou um mínimo geral para o Leo; um modelo local exige conforme o tamanho.",
+          "Com os modelos embutidos, o processamento acontece na Brave, não no seu computador."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Resumir uma página:** abra o Leo num artigo longo e peça os pontos principais.",
+          "**Ler um PDF:** faça perguntas sobre um PDF, Google Docs ou Google Sheets.",
+          "**Traduzir ou redigir:** traduza um texto selecionado ou rascunhe uma resposta."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Achar que todo chat é local:** só o seu modelo local mantém as perguntas no aparelho; os embutidos vão para a Brave.",
+          "**Endpoint errado:** o Ollama precisa do caminho completo terminado em /v1/chat/completions.",
+          "**Ollama desligado:** inicie antes de conversar.",
+          "**Esperar o modelo próprio no celular:** a Brave o documenta para desktop."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Com um modelo local, os prompts vão para o seu próprio servidor; com os modelos integrados do Leo, vão para a Brave.** A PromptQuorum não inspecionou o tráfego."
+          "**Com um modelo local, os prompts vão para o seu próprio servidor; com os modelos integrados do Leo, vão para a Brave.**"
         ],
         "items": [
           "O anúncio da Brave diz que, com o Bring Your Own Model, as solicitações vão do dispositivo direto para o endpoint do modelo e que, com um modelo local, conversas e páginas não saem do dispositivo.",
@@ -2320,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Brave Leo serve a quem já usa o Brave e quer um assistente no navegador, com um caminho documentado para um modelo local no desktop.",
-          "As ressalvas: os modelos integrados são servidos pela Brave, os modelos locais só estão documentados para desktop, o preço do Premium não consta na página do Leo e a PromptQuorum não testou o recurso na prática."
+          "Pontos a pesar: os modelos embutidos rodam na Brave, o modelo próprio só está documentado no desktop e o preço Premium não aparece na página do Leo."
         ]
       },
       "sources": {
@@ -2345,7 +2800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2353,11 +2808,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-ar.webp",
-    "title": "مراجعة Brave Leo: مساعد ذكاء اصطناعي في المتصفح مع نماذج محلية",
-    "seoTitle": "مراجعة Brave Leo: ذكاء محلي عبر Ollama في المتصفح",
+    "title": "مراجعة Brave Leo: اسأل الصفحات بنموذجك المحلي",
+    "seoTitle": "مراجعة Brave Leo: نموذجك المحلي داخل المتصفح",
     "intro": "Brave Leo هو مساعد الذكاء الاصطناعي المدمج في متصفح Brave. يلخّص الصفحات ويترجم ويجيب عن الأسئلة، ويمكنه على سطح المكتب الاتصال بنموذج محلي تشغّله بنفسك، مثل Ollama. تغطي هذه المراجعة طريقة الحصول عليه والإعداد المحلي وما يُرسل إلى Brave وما يمكن مقارنته به.",
-    "metaDescription": "Brave Leo مساعد ذكاء اصطناعي في متصفح Brave. مجاني مع باقة Premium مدفوعة، ونماذج محلية عبر Ollama على سطح المكتب، مع معالجة البيانات والبدائل.",
-    "twitterDescription": "مراجعة Brave Leo: مساعد ذكاء اصطناعي في المتصفح مع خيار نموذج محلي. المصادر مفحوصة دون اختبار عملي.",
+    "metaDescription": "مراجعة Brave Leo: مساعد الذكاء الاصطناعي المجاني في متصفح Brave، مع نموذج Ollama محلي على سطح المكتب. الإعداد ومعالجة البيانات والبدائل.",
+    "twitterDescription": "مراجعة Brave Leo: مساعد ذكاء اصطناعي في المتصفح يمكنه استخدام نموذج Ollama المحلي على سطح المكتب.",
     "audience": "من يستخدم متصفح Brave أو يريد تجربته ويبحث عن مساعد ذكاء اصطناعي مدمج، مع إمكانية استخدام نموذج على جهازه.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2374,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo هو مساعد الذكاء الاصطناعي داخل متصفح Brave، مجاني الاستخدام، مع إمكانية ربط نموذجك المحلي على سطح المكتب.** نماذج Leo المدمجة تقدّمها Brave، فاختر المسار المحلي إذا كان يجب أن يبقى محتوى الصفحات على جهازك. تعتمد هذه المراجعة على صفحات Brave نفسها، لا على اختبار عملي.",
+    "leadAnswerBlock": "**يتيح لك Brave Leo سؤال الصفحة المفتوحة بنموذج على حاسوبك: مع «Bring your own model» على سطح المكتب ونموذج محلي، تقول Brave إن المحادثات والصفحات لا تغادر جهازك.** استخدام Leo مجاني داخل متصفح Brave، ونماذجه المدمجة تقدمها Brave.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع Brave Leo استخدام نموذج محلي؟",
@@ -2407,6 +2862,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "إعداد النموذج المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "إعداد Brave Leo مع Ollama",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2454,6 +2925,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تعمل ميزة Bring Your Own Model مع خوادم محلية مثل Ollama ومع واجهات برمجية بعيدة.",
           "يُحفظ سجل الدردشة محلياً على جهازك ويمكن إيقافه.",
           "أحدث إصدار مستقر من Brave هو 1.101.68، نُشر في 22 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum أداة Brave Leo عمليًا ولم تفحص حركة البيانات. المعلومات من صفحات Brave وسياستها وإصداراتها."
+          }
         ]
       },
       "getIt": {
@@ -2578,11 +3055,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Brave Leo مع Ollama",
+        "content": [
+          "**ثبّت Brave وشغّل نموذجًا في Ollama وأضفه إلى Leo.**"
+        ],
+        "numberedItems": [
+          "نزّل [Brave](https://brave.com/download/) ‏(الإصدار 1.69 أو أحدث للنموذج الخاص).",
+          "ثبّت Ollama ونزّل نموذجًا مثل ollama pull llama3 وأبقِ Ollama يعمل.",
+          "في Brave افتح Settings > Leo > Bring your own model > Add new model.",
+          "أدخل تسمية واسم النموذج llama3 ونقطة النهاية http://localhost:11434/v1/chat/completions ثم احفظ.",
+          "افتح لوحة Leo واختر نموذجك من قائمة النماذج."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "items": [
+          "يقترح إعلان Brave نموذج Llama 3 للحواسيب المحمولة بذاكرة 8 GB على الأقل.",
+          "لم يُعثر على حد أدنى عام لـ Leo؛ تعتمد حاجة النموذج المحلي على حجمه.",
+          "مع النماذج المدمجة تجري المعالجة لدى Brave لا على حاسوبك."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تلخيص صفحة:** افتح Leo على مقال طويل واطلب النقاط الأساسية.",
+          "**قراءة PDF:** اسأل عن ملف PDF أو مستند أو جدول Google.",
+          "**الترجمة والصياغة:** ترجم نصًا محددًا أو صغ ردًا."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**الظن أن كل محادثة محلية:** وحده نموذجك المحلي يبقي المدخلات على الجهاز، أما المدمجة فتذهب إلى Brave.",
+          "**نقطة نهاية خاطئة:** يحتاج Ollama إلى المسار الكامل المنتهي بـ ‎/v1/chat/completions.",
+          "**Ollama لا يعمل:** شغّله قبل المحادثة.",
+          "**توقع نموذجك على الهاتف:** توثقه Brave لسطح المكتب."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**مع نموذج محلي تذهب المدخلات إلى خادمك أنت؛ ومع نماذج Leo المدمجة تذهب إلى Brave.** لم تفحص PromptQuorum حركة البيانات."
+          "**مع نموذج محلي تذهب المدخلات إلى خادمك أنت؛ ومع نماذج Leo المدمجة تذهب إلى Brave.**"
         ],
         "items": [
           "يقول إعلان Brave إن الطلبات مع Bring Your Own Model تنتقل من الجهاز مباشرة إلى نقطة اتصال النموذج، وإنه مع نموذج محلي لا تغادر المحادثات وصفحات الويب الجهاز.",
@@ -2654,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Brave Leo من يستخدم Brave أصلاً ويريد مساعداً في المتصفح، مع طريقة موثّقة لربطه بنموذج محلي على سطح المكتب.",
-          "التحفظات: النماذج المدمجة تقدّمها Brave، والنماذج المحلية موثّقة لسطح المكتب فقط، وسعر Premium غير مذكور في صفحة Leo، ولم تختبر PromptQuorum الميزة عملياً."
+          "ما يجب موازنته: النماذج المدمجة تعمل لدى Brave، ونموذجك الخاص موثّق لسطح المكتب فقط، وسعر Premium غير مذكور في صفحة Leo."
         ]
       },
       "sources": {
@@ -2679,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2687,11 +3206,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/brave-leo-review-hero-ko.webp",
-    "title": "Brave Leo 리뷰: 로컬 모델을 쓸 수 있는 브라우저 AI",
-    "seoTitle": "Brave Leo 리뷰: 브라우저 속 로컬 AI와 Ollama 설정",
+    "title": "Brave Leo 리뷰: 내 모델로 웹페이지에 질문",
+    "seoTitle": "Brave Leo 리뷰: 브라우저에서 내 로컬 모델",
     "intro": "Brave Leo는 Brave 브라우저에 내장된 AI 어시스턴트입니다. 페이지를 요약하고 번역하며 질문에 답하고, 데스크톱에서는 Ollama 등으로 직접 실행하는 로컬 모델에도 연결할 수 있습니다. 이 리뷰는 입수 방법, 로컬 설정, Brave로 전송되는 데이터, 비교 대상을 다룹니다.",
-    "metaDescription": "Brave Leo는 Brave 브라우저의 AI 어시스턴트입니다. 무료와 유료 Premium, 데스크톱의 Ollama 로컬 모델, 데이터 처리와 대안을 정리했습니다.",
-    "twitterDescription": "Brave Leo 리뷰: 로컬 모델 옵션이 있는 브라우저 AI 어시스턴트. 자료를 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "Brave Leo 리뷰: Brave 브라우저의 무료 AI 어시스턴트로 데스크톱에서 내 로컬 Ollama 모델을 연결합니다. 설정, 데이터 처리, 대안 안내.",
+    "twitterDescription": "Brave Leo 리뷰: 데스크톱에서 내 Ollama 모델을 쓸 수 있는 브라우저 AI 어시스턴트.",
     "audience": "Brave 브라우저를 쓰고 있거나 써 보려는 사람 중 내장 AI 어시스턴트를 원하고, 필요하면 자기 컴퓨터의 모델을 쓰고 싶은 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2708,7 +3227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "llama3"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Brave Leo는 Brave 브라우저 안에서 무료로 쓰는 AI 어시스턴트이며, 데스크톱에서는 직접 운영하는 로컬 모델을 연결할 수 있습니다.** Leo의 내장 모델은 Brave가 제공하므로, 페이지 내용이 내 컴퓨터에 머물러야 한다면 로컬 경로를 쓰십시오. 이 리뷰는 Brave 공식 페이지를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**Brave Leo는 지금 보는 페이지를 내 컴퓨터의 모델로 질문할 수 있게 합니다. 데스크톱의 Bring your own model에서 로컬 모델을 쓰면 대화와 웹페이지가 기기를 벗어나지 않는다고 Brave는 밝힙니다.** Leo는 Brave 브라우저에서 무료이며 내장 모델은 Brave가 제공합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Brave Leo는 로컬 모델을 쓸 수 있습니까?",
@@ -2741,6 +3260,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "로컬 모델 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ollama로 Brave Leo 설정하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2788,6 +3323,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bring Your Own Model은 Ollama 같은 로컬 서버와 원격 API에서 작동합니다.",
           "채팅 기록은 기기에 저장되며 끌 수 있습니다.",
           "현재 안정 버전 Brave는 1.101.68이며 2026년 12월 22일에 공개되었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Brave Leo를 직접 테스트하거나 트래픽을 점검하지 않았습니다. 내용은 Brave의 페이지, 정책, 릴리스를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2912,11 +3453,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Ollama로 Brave Leo 설정하기",
+        "content": [
+          "**Brave를 설치하고 Ollama에서 모델을 실행해 Leo에 추가합니다.**"
+        ],
+        "numberedItems": [
+          "[Brave](https://brave.com/download/)를 받습니다(내 모델은 1.69 이상).",
+          "Ollama를 설치하고 ollama pull llama3처럼 모델을 받은 뒤 실행해 둡니다.",
+          "Brave에서 Settings > Leo > Bring your own model > Add new model을 엽니다.",
+          "이름, 모델명 llama3, 엔드포인트 http://localhost:11434/v1/chat/completions를 입력하고 저장합니다.",
+          "Leo 패널을 열고 모델 메뉴에서 내 모델을 고릅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "Brave 출시 글은 RAM 8GB 이상 노트북에 Llama 3를 권합니다.",
+          "Leo 자체의 일반 최소 사양은 찾지 못했으며, 로컬 모델은 크기에 따라 다릅니다.",
+          "내장 모델을 쓰면 연산은 내 PC가 아니라 Brave에서 이뤄집니다."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "items": [
+          "**페이지 요약:** 긴 글에서 Leo를 열고 핵심을 묻습니다.",
+          "**PDF 읽기:** PDF, Google 문서, 스프레드시트에 대해 질문합니다.",
+          "**번역과 초안:** 선택한 글을 번역하거나 답장 초안을 만듭니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**모든 Leo 대화가 로컬이라고 생각:** 내 로컬 모델만 입력이 기기에 남고 내장 모델은 Brave로 갑니다.",
+          "**엔드포인트 오류:** Ollama는 /v1/chat/completions까지 필요합니다.",
+          "**Ollama 미실행:** 대화 전에 실행하세요.",
+          "**휴대폰에서 내 모델 기대:** Brave는 데스크톱용으로 안내합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**로컬 모델에서는 프롬프트가 내 서버로, Leo 내장 모델에서는 Brave로 전송됩니다.** PromptQuorum은 트래픽을 검사하지 않았습니다."
+          "**로컬 모델에서는 프롬프트가 내 서버로, Leo 내장 모델에서는 Brave로 전송됩니다.**"
         ],
         "items": [
           "Brave 발표 글에 따르면 Bring Your Own Model의 요청은 기기에서 모델 엔드포인트로 바로 전송되며, 로컬 모델이라면 대화와 웹페이지가 기기를 벗어나지 않습니다.",
@@ -2988,7 +3571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Brave Leo는 이미 Brave를 쓰고 있고 브라우저 안의 어시스턴트를 원하는 사람에게 맞으며, 데스크톱에서는 로컬 모델에 연결하는 방법도 문서화되어 있습니다.",
-          "유의할 점: 내장 모델은 Brave가 제공하고, 로컬 모델은 데스크톱 기준으로만 문서화되어 있으며, Premium 가격이 Leo 페이지에 없고, PromptQuorum이 기능을 직접 테스트하지 않았다는 것입니다."
+          "따져볼 점: 내장 모델은 Brave 쪽에서 실행되고, 내 모델은 데스크톱만 안내되며, Premium 가격은 Leo 페이지에 없습니다."
         ]
       },
       "sources": {
@@ -3012,5 +3595,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
