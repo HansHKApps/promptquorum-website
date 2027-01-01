@@ -603,6 +603,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'heynixi': 'heynixi',
   'ghosty-notes': 'ghosty-notes',
   'prokoll': 'prokoll',
+  'akatheon': 'akatheon',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',

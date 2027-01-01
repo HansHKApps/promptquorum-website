@@ -3334,6 +3334,11 @@
     "urlSlug": "prokoll-review",
     "url": "/power-local-llm/prokoll-review"
   },
+  "akatheon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "akatheon-review",
+    "url": "/power-local-llm/akatheon-review"
+  },
   "martinloop": {
     "cluster": "power-local-llm",
     "urlSlug": "martinloop-review",

@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 917,
+    "totalCount": 918,
     "capped": true
   },
   "llama.cpp": {
@@ -182,6 +182,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
         "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
@@ -242,14 +250,6 @@
         "slug": "best-local-rag-frameworks-for-windows",
         "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
-        "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 440,
+    "totalCount": 441,
     "capped": true
   },
   "Atomic Chat": {
@@ -3407,6 +3407,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
         "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
@@ -3436,17 +3444,9 @@
         "url": "/power-local-llm/codanna-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "code-review-graph-review",
-        "title": "Code Review Graph: 63x Is Measured Against Reading It All",
-        "url": "/power-local-llm/code-review-graph-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 25,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -4178,7 +4178,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10204,7 +10204,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 109,
+    "totalCount": 110,
     "capped": true
   },
   "MaxKB": {
@@ -10395,6 +10395,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
         "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
@@ -10424,17 +10432,9 @@
         "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "blackbox-ai-cli-review",
-        "title": "Blackbox AI CLI Review: A Multi-Agent Terminal Tool, Fact-Checked",
-        "url": "/power-local-llm/blackbox-ai-cli-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Atomic Bot": {
@@ -13334,7 +13334,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15033,17 +15033,17 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
-        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -16946,7 +16946,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -17014,7 +17014,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20057,6 +20057,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -20118,17 +20126,9 @@
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 607,
+    "totalCount": 608,
     "capped": true
   },
   "Qdrant": {
@@ -20270,7 +20270,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -23592,7 +23592,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24340,7 +24340,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24394,7 +24394,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26804,7 +26804,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27320,7 +27320,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30208,7 +30208,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30216,7 +30216,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30322,7 +30322,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30940,19 +30940,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "lucinate-review",
         "title": "lucinate Review: Terminal Chat Client for Ollama Servers",
         "url": "/power-local-llm/lucinate-review",
         "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
-        "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
@@ -33481,6 +33481,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "basic-memory-review",
         "title": "Basic Memory Auto-Installs Patch Updates by Default",
         "url": "/power-local-llm/basic-memory-review",
@@ -33512,7 +33520,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "TrendRadar": {
@@ -34449,6 +34457,44 @@
     "totalCount": 4,
     "capped": false
   },
+  "Akatheon": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-personal-assistants-for-mac",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
+        "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-personal-assistants",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
+        "url": "/power-local-llm/best-local-ai-personal-assistants",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
   "MartinLoop": {
     "articles": [
       {
@@ -35060,7 +35106,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -35106,7 +35152,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39363,6 +39409,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-mcp-servers-compared",
         "title": "Local MCP Servers Compared: Kinds, Clients, Gateways and Licences",
         "url": "/power-local-llm/local-mcp-servers-compared",
@@ -39392,17 +39446,9 @@
         "url": "/power-local-llm/mcp-memory-service-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openviking-review",
-        "title": "OpenViking Review: Memory and Files for AI Agents",
-        "url": "/power-local-llm/openviking-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "ZoneMinder": {
@@ -43991,6 +44037,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "everos-review",
         "title": "EverOS Review: One LLM Key Gets Keyword Search Only",
         "url": "/power-local-llm/everos-review",
@@ -44030,7 +44084,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "MemOS": {
@@ -46137,6 +46191,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cedesk-review",
         "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
         "url": "/power-local-llm/cedesk-review",
@@ -46182,17 +46244,9 @@
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
-        "url": "/power-local-llm/best-local-ai-agents-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 343,
+    "totalCount": 344,
     "capped": true
   },
   "AutoRAG": {
@@ -50827,6 +50881,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -50888,17 +50950,9 @@
         "url": "/power-local-llm/greencube-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
-        "url": "/power-local-llm/refto-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1073,
+    "totalCount": 1074,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -52336,7 +52390,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53514,7 +53568,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"

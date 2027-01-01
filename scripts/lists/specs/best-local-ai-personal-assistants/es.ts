@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores asistentes personales de IA local: 8 opciones para correo, notas y tareas diarias',
+  title: 'Mejores asistentes personales de IA local: 9 opciones para correo, notas y tareas diarias',
   seoTitle: 'Mejores asistentes de IA local para correo, notas y tareas',
-  metaDescription: 'Ocho asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.',
-  twitterDescription: '¿Qué asistente personal de IA local elegir? Ocho apps para correo, notas, tareas, móvil y hogar, con precio, plataformas y licencia tomados de los registros de las apps.',
-  intro: 'Ocho apps cubren casi todas las formas de tener un asistente personal que funcione en tu propio ordenador, móvil o servidor: {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny} y {app:tater}. Esta lista te dice cuál elegir para tu correo, tus notas, tus archivos o tu casa. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como asistentes personales.',
+  metaDescription: 'Nueve asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.',
+  twitterDescription: '¿Qué asistente personal de IA local elegir? Nueve apps para correo, notas, tareas, móvil y hogar, con precio, plataformas y licencia tomados de los registros de las apps.',
+  intro: 'Nueve apps cubren casi todas las formas de tener un asistente personal que funcione en tu propio ordenador, móvil o servidor: {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater} y {app:akatheon}. Esta lista te dice cuál elegir para tu correo, tus notas, tus archivos o tu casa. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como asistentes personales.',
   audience: 'Personas que quieren un asistente para su correo, calendario, notas, archivos o tareas diarias que funcione en su propio ordenador, móvil o servidor',
   readTime: '8 min de lectura',
   primaryTerm: 'asistentes personales de IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho asistentes personales de IA local elegidos por la tarea y el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
+    one: 'Nueve asistentes personales de IA local elegidos por la tarea y el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
     plain: 'Un asistente personal lee tu correo, tus notas, tus archivos o tu calendario y hace tareas por ti, algo que una simple ventana de chat no hace. «Local» significa que la app funciona en tu propio ordenador, móvil o servidor y puede usar un modelo que tú alojas. Muchas ofrecen también modelos alojados, así que revisa la columna «Ejecución».',
     items: [
       'Correo y reuniones en el ordenador: {app:rowboat} (Mac, Windows, Linux). Notas y documentos: {app:khoj}.',
@@ -42,6 +42,7 @@ export const copy: ListCopy = {
       '**Una lista de tareas del correo, el chat y los tickets:** {app:taskuary}.',
       '**Un asistente al que llegas desde tus apps de chat:** {app:qwenpaw}. **Desde un iPhone, hacia un ordenador en casa:** {app:nekoni}.',
       '**Un móvil Android:** {app:jenny}. **Ayuda por voz y para el hogar desde tu propio servidor:** {app:tater}.',
+      '**Una memoria para varios agentes de código, con tareas y revisiones programadas:** {app:akatheon}.',
       '**Solo charlar con un modelo, sin tareas:** usa una app de chat, mira [Apps de chat y asistentes locales, comparados](/power-local-llm/local-llm-chat-assistants-compared). Los agentes que trabajan solos durante horas o escriben código son otro trabajo.',
       '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac) y [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows).',
     ],
@@ -103,9 +104,16 @@ export const copy: ListCopy = {
       why: '**Tater es un asistente gratuito para tu hogar con licencia AGPL-3.0 que funciona en tu propio ordenador o servidor con un modelo de lenguaje que alojas tú.** Chateas con él en un navegador, en una app de Mac o en una app complementaria para el móvil, y los satélites de voz te permiten hablarle desde otras habitaciones. También se conecta a Home Assistant, HomeKit, Discord y Telegram.',
       skip: 'Descártalo si quieres un instalador para Windows, porque el [README](https://github.com/TaterTotterson/tater) no menciona ninguno. Según la [guía de cuentas](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) del fabricante, el inicio de sesión va por HTTP sin cifrar en tu red local; recomienda HTTPS o una VPN segura fuera de casa. La app de Mac necesita un Mac con Apple silicon, y los archivos de modelos tienen sus propias licencias.',
     },
+    {
+      slug: 'akatheon',
+      role: 'Memoria común para tus agentes de IA',
+      bestFor: 'Una memoria para agentes de IA',
+      why: '**Akatheon da a Claude Code, Codex, Cursor y otros agentes una memoria común en archivos de tu equipo, y su app para Mac añade notas, tareas y agentes programados.** El chat de la app puede usar un modelo local con Ollama o LM Studio, o tu propia clave de OpenRouter. Es de pago: 1 $ la primera semana y después un plan Pro.',
+      skip: 'Descártalo si quieres una app gratuita o de código abierto. El programa es cerrado y exige cuenta, los agentes conectados siguen enviando las preguntas a sus proveedores de IA y, según las [condiciones de cliente](https://www.akatheon.com/legal/customer-terms), en un equipo individual se envían cifras de uso al fabricante por defecto; se pueden desactivar.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
@@ -115,7 +123,7 @@ export const copy: ListCopy = {
       '**Decide dónde debe funcionar el asistente.** Una app de escritorio solo requiere instalarla; un servidor o un asistente del hogar te exige protegerlo y mantenerlo al día.',
       '**Comprueba dónde funciona el modelo.** La columna «Ejecución» muestra Local o Híbrido; una app híbrida puede enviar tu texto a un modelo alojado.',
       '**Mira a qué puede acceder.** Un asistente que actúa sobre correo, calendario o archivos tiene acceso a tus cuentas; lee sus ajustes de permisos y aprobaciones antes de conectar cuentas reales.',
-      '**Revisa la fecha de actualización y la licencia.** Una app sin actualizaciones desde hace más de tres meses lleva un aviso en su ficha del directorio y, en las opciones, en esta página; las licencias van de MIT a AGPL-3.0, y los modelos tienen las suyas.',
+      '**Revisa la fecha de actualización y la licencia.** Una app sin actualizaciones desde hace más de tres meses lleva un aviso en su ficha del directorio y, en las opciones, en esta página; la mayoría de las opciones son de código abierto, de MIT a AGPL-3.0, pero Akatheon es de código cerrado; los modelos tienen las suyas.',
     ],
   },
   all: {
