@@ -2179,6 +2179,7 @@ const HUB_THEMES: Array<{
       'heynixi-review',
       'ghosty-notes-review',
       'prokoll-review',
+      'akatheon-review',
       'weesper-transcribe-review',
       'whispy-review',
       'sablate-review',
