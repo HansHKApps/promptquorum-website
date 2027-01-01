@@ -29,7 +29,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/modelscope/FunASR',
   },
   installEffort: 'terminal-setup',
-  installEvidence: 'README: install PyTorch + torchaudio, then pip install funasr; prebuilt llama.cpp archives on GitHub releases need a model download script; no desktop installer; checked 2026-12-25',
+  installEvidence: 'README: install PyTorch + torchaudio, then pip install funasr; prebuilt llama.cpp archives on GitHub releases need a model download script; no desktop installer (a portable Windows ZIP with FunASR.exe creates subtitles, release windows-subtitles-v1.0.0); checked 2027-01-01',
   tagline: {
     en: 'Open-source speech recognition toolkit for file and live transcription with speaker labels; model weights carry their own licences',
     de: 'Open-Source-Toolkit für Datei- und Live-Spracherkennung mit Sprecherlabels; die Modellgewichte haben eigene Lizenzen',
@@ -42,12 +42,12 @@ export const app: ToolRecord = {
     ko: '파일·실시간 전사와 화자 라벨을 지원하는 오픈소스 음성 인식 툴킷, 모델 가중치는 별도 라이선스',
   },
   reviewSlug: 'funasr-review',
-  pqReview: { date: '2026-12-25', version: '1.4.30', versionSourceUrl: 'https://github.com/modelscope/FunASR/releases' },
+  pqReview: { date: '2027-01-01', version: '1.5.0', versionSourceUrl: 'https://github.com/modelscope/FunASR/releases' },
   // Comparison attributes (speech-to-text segment) from README/model cards, 2026-12-25. languages = the 31-language MLT-Nano checkpoint;
   // realtime = streaming Paraformer (zh/en); speakerLabels = anonymous indices via CAM++.
   compare: { languages: 31, realtime: true, speakerLabels: true, cpuUsable: true, apiServer: true },
   verdict: 'Best for developers who want local speech recognition with a choice of models and runtimes; limited by per-model weight licences, a bundled server without authentication and a terminal-only setup; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // last substantive commit on main (release 1.4.30: 2026-12-21)
+  lastUpstreamUpdate: '2027-01-01', // newest commit on main (release v1.5.0: 2026-12-27)
   lastUpstreamUpdateSource: 'https://github.com/modelscope/FunASR/commits/main',
 }

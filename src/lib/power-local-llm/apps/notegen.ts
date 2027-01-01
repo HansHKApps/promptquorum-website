@@ -9,7 +9,7 @@
 // - README lists sponsor and paid-partnership providers; the business page says in-app placements are limited to model-settings presets.
 // - HQ: the docs privacy page names no company or country; no separate privacy policy or terms page found (404 on /en/privacy and /en/terms).
 //   hqCountry left UNSET, ask the owner.
-// Last upstream update: 2026-12-21 (last commit on dev; release v0.41.0 on 2026-12-14) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-27 (last commit on dev; release v0.43.0, checked 2027-01-01) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'GitHub Releases note-gen-v0.41.0 (2026-12-14) has .dmg (Apple Silicon and Intel), .msi and .exe, .AppImage, .deb, .rpm and an Android arm64 .apk; the README points iOS users to TestFlight. Checked 2026-12-22.',
   compare: { noteApp: 'NoteGen (own Markdown workspace)', localLlm: true, semanticSearch: true, chatNotes: true }, // docs: Ollama/LM Studio templates; RAG vector search; chat with notes and knowledge base
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-27',
   lastUpstreamUpdateSource: 'https://github.com/codexu/note-gen/commits/dev',
   pqReview: { date: '2026-12-22', version: 'v0.41.0', versionSourceUrl: 'https://github.com/codexu/note-gen/releases/tag/note-gen-v0.41.0' },
   tagline: {

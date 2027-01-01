@@ -29,7 +29,7 @@ export const app: ToolRecord = {
   license: 'MIT (source up to v6.4.9); later source not public', // NOTICE + README "Product Direction", 2026-12-25
   price: 'free', // no price listed anywhere; see header note
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs state no RAM/VRAM figures
-  stars: 3642, // GitHub API 2026-12-25
+  stars: 3653, // GitHub API 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['code', 'agent', 'serve'],
@@ -54,12 +54,12 @@ export const app: ToolRecord = {
   compare: { openaiApi: true, desktopApp: true, fallback: true, localModels: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'echobird-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '6.5.8',
     versionSourceUrl: 'https://github.com/edison7009/EchoBird/releases/tag/v6.5.8',
   },
   verdict: 'Best for developers who want one desktop app to install and switch AI coding agents and can accept a desktop build without full public source: the NOTICE file says v6.4.9 was the last version with complete public desktop source, no license statement for v6.5.x or price was found, the docs do not describe what leaves the computer, no HQ country or privacy policy was found, and PromptQuorum has not tested it.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-15', // GitHub API 2026-12-25: latest release v6.5.8 published 2026-12-15T02:18Z
-  lastUpstreamUpdateSource: 'https://github.com/edison7009/EchoBird (latest release v6.5.8, 2026-12-15)',
+  lastUpstreamUpdate: '2027-01-01', // last push (GitHub), newer than release v6.5.8 of 2026-12-15; read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/edison7009/EchoBird',
 }

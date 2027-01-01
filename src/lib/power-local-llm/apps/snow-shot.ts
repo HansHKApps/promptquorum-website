@@ -41,6 +41,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.9.6', versionSourceUrl: 'https://github.com/mg-chao/snow-shot/releases/tag/v1.9.6_snow-shot' },
   verdict: 'Best for Windows and Mac users who want one free tool for screenshots, recording and offline text extraction; table and formula recognition, official translation and AI conversion send content online, and PromptQuorum did not test accuracy or network traffic.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // newer of release v1.9.6 (2026-12-24) and last commit (2026-12-25)
+  lastUpstreamUpdate: '2027-01-01', // newer of release v1.10.2 (2026-12-31) and last repository change (2027-01-01)
   lastUpstreamUpdateSource: 'https://github.com/mg-chao/snow-shot/commits/main',
 }

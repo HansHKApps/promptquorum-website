@@ -71,3 +71,12 @@ Do not run git commands and do not edit shared files other than your own pages' 
 - fr/es/pt titles use the local word for review (Avis, Reseña, Análise); stay inside the meta budgets.
 - Read docs/geo-translation.md completely before writing non-English text.
 - Use your own scratchpad subfolder for helper scripts. Never run risk-scan.mjs without --file.
+
+## Faults the batch 3 reviews found
+- Quick answers must answer in the first sentence; put the strength sentence after, never before.
+- Do not add "Free" to a title unless the whole product is free.
+- Titles in ja/zh/ko/ar must not contain English phrases ("for Mac"): the build fails on them. es/fr/pt/ja/zh/ar/ko titles carry the local word for review.
+- Reread sentences that start with a version number or date: several were cut off ("23, dated...").
+- No "Test"/"ce test" for our article in DE/FR, including related links.
+- Check requirement lines (OS versions, CLI platforms, CPU/GPU) against the latest release notes.
+- TOC labels follow the new headings.

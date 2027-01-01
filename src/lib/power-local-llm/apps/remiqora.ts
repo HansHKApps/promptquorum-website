@@ -2,7 +2,7 @@
 // Added 2026-12-25 (not hands-on tested). Review: remiqora-review. No maker outreach; no founder-review badge.
 // Sources read 2026-12-25: remiqora.com, github.com/inikolax/remiqora (README, release v0.9.0), YuE MODEL_LICENSE.
 // No privacy policy, terms or impressum found -> no HQ flag. All releases are pre-releases.
-// Last upstream update: 2026-12-15 (release v0.9.0) -> NOT stale.
+// Last upstream update: 2026-12-29 (release v0.10.0, read 2027-01-01) -> NOT stale.
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -25,12 +25,12 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://remiqora.com', github: 'https://github.com/inikolax/remiqora' },
   installEffort: 'installer',
   installOn: ['mac', 'win'],
-  installEvidence: 'GitHub release v0.9.0 (2026-12-15, pre-release) assets: Remiqora-Setup-0.9.0.exe, Remiqora-0.9.0-arm64.dmg; Linux runs from setup scripts. Unsigned. Checked 2026-12-25.',
+  installEvidence: 'GitHub release v0.10.0 (2026-12-29, pre-release): README links a Windows and a macOS installer; Linux runs from setup scripts. Unsigned. Checked 2027-01-01.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { desktopApp: true, musicGeneration: true, midi: true },
-  lastUpstreamUpdate: '2026-12-15',
-  lastUpstreamUpdateSource: 'https://github.com/inikolax/remiqora/releases/tag/v0.9.0',
-  pqReview: { date: '2026-12-25', version: '0.9.0', versionSourceUrl: 'https://github.com/inikolax/remiqora/releases/tag/v0.9.0' },
+  lastUpstreamUpdate: '2026-12-29',
+  lastUpstreamUpdateSource: 'https://github.com/inikolax/remiqora/releases/tag/v0.10.0',
+  pqReview: { date: '2027-01-01', version: '0.10.0', versionSourceUrl: 'https://github.com/inikolax/remiqora/releases/tag/v0.10.0' },
   tagline: {
     en: 'Free MIT music studio that runs open song models on your computer, with stems and a multitrack editor',
     de: 'Kostenloses MIT-Musikstudio, das offene Songmodelle auf dem eigenen Rechner ausführt, mit Stems und Mehrspur-Editor',
@@ -44,5 +44,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'remiqora-review',
   verdict: 'Best for creators with an NVIDIA card or Apple Silicon Mac who want local song generation with stems and editing; limited by unsigned pre-release installers, large downloads and commercial rules that differ by engine.',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

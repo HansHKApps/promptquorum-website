@@ -3,3198 +3,3154 @@
 // Sources (all read 2026-12-25, no hands-on testing): heygaia.io (pricing, privacy effective 2026-12-25, terms), docs.heygaia.io
 // (walkthrough, ai-models-and-tools, composio-integrations, desktop-app, overview), README, licence, posthog.py, release api-v0.28.0
 // (2026-12-08); commits on master 2026-12-25. Vendor-billed USD price only (fallback note in de/fr/es/ja/pt/ko). No founder badge.
+// Re-read 2027-01-01: README, releases (api 0.28.0, desktop 0.10.0, cli 0.9.0), maintenance docs, pricing, privacy, terms; last commit 2026-12-31.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    originalSource: 'https://heygaia.io',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    originalSource: "https://heygaia.io",
     nugget: {
-      angle: 'self-hosted Gmail needs a Composio account',
-      fact: 'On a self-hosted instance, Gmail, Calendar, Slack and other apps connect through your own Composio project.',
-      sourceUrl: 'https://docs.heygaia.io/self-hosting/composio-integrations',
-      readDate: '2026-12-25',
+      angle: "morning inbox triage with saved drafts on a self-hostable assistant",
+      fact: "Per the maker, connecting Gmail starts a job that triages new mail every morning and saves reply drafts without sending them.",
+      sourceUrl: "https://github.com/theexperiencecompany/gaia",
+      readDate: "2027-01-01"
     },
-    title: 'GAIA Review: Self-Hosted Gmail Needs a Composio Account',
-    seoTitle: 'GAIA Review: Self-Hosted Gmail Needs a Composio Account',
-    intro: 'GAIA from [The Experience Company](https://heygaia.io) is a personal assistant that triages mail, prepares meetings and runs workflows, hosted by the maker or on your own server. This review is based on the official site, docs and repository, read on 25 December 2026; PromptQuorum has not installed or tested GAIA.',
-    metaDescription: 'GAIA review: on a self-hosted server, Gmail and Calendar connect through your own Composio project, and the licence allows noncommercial use only.',
-    twitterDescription: 'GAIA review: self-hosted assistant, but app connections go through Composio and the licence is noncommercial.',
-    audience: 'People who want a self-hosted assistant for mail and calendar and need to know which outside services, licence terms and hardware are involved.',
-    readTime: '7 min read',
-    educationalLevel: 'Intermediate',
+    title: "GAIA Review: A Self-Hostable Assistant for Your Inbox",
+    seoTitle: "GAIA Review: A Self-Hostable Assistant for Your Inbox",
+    intro: "GAIA from [The Experience Company](https://heygaia.io) is a personal assistant that triages mail, prepares meetings and runs workflows, hosted by the maker or on your own server. This review covers setup, requirements, local models, usage, common mistakes, data flow, licence and alternatives, based on the official site, docs and repository.",
+    metaDescription: "GAIA review: an assistant that triages mail each morning, drafts replies and briefs you before meetings, on its cloud or your own server. Setup and terms.",
+    twitterDescription: "GAIA review: an assistant that triages mail each morning, drafts replies and briefs you before meetings, on its cloud or your own server. Setup and terms.",
+    audience: "People who want a self-hosted assistant for mail and calendar and need to know which outside services, licence terms and hardware are involved.",
+    readTime: "7 min read",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia review',
+    primaryTerm: "gaia review",
     targetKeywords: [
-      'gaia review',
-      'heygaia',
-      'gaia ai assistant',
-      'gaia self-hosted',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia vs chatgpt',
+      "gaia review",
+      "heygaia",
+      "gaia ai assistant",
+      "gaia self-hosted",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia vs chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA is a proactive assistant from The Experience Company that you can use as a paid service or self-host for noncommercial purposes.** **A self-hosted install can use a local Ollama model, but connecting Gmail or Calendar goes through a Composio project of your own.**',
+    leadAnswerBlock: "**GAIA is a personal assistant that, according to its maker, triages your inbox every morning, saves reply drafts and briefs you before meetings, on the maker’s cloud or on your own server.** Self-hosting is free for noncommercial use and can run on a local Ollama model. Gmail and Calendar connect through your own Composio project.",
     quickAnswerTop: {
       en: {
-        question: 'Can GAIA run fully on your own machine?',
-        answer: 'Partly. The server, database and files run on your hardware and the model can be a local Ollama, but app connections such as Gmail use Composio, an outside service.',
+        question: "Can GAIA run on my own server?",
+        answer: "Yes: GAIA can be self-hosted on a Linux server or Mac with about 8 GB of RAM and can use a local Ollama model.",
         bullets: [
-          'Self-hosting needs about 8 GB of RAM on a Linux server or Mac.',
-          'Self-hosting is free for noncommercial use only.',
-          'The hosted Pro plan is listed at $30 per month.',
-          'Local code execution is off by default.',
+          "App connections such as Gmail go through your own Composio project, an outside service.",
+          "Self-hosting is free for noncommercial use only; businesses need an enterprise licence.",
+          "The hosted Pro plan is listed at $30 per month.",
+          "Local code execution is off until you switch it on."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'Quick Answer',
-        anchor: 'quick-answer',
+        label: "Quick Answer",
+        anchor: "quick-answer"
       },
       {
-        label: 'Before You Install GAIA',
-        anchor: 'before-you-install',
+        label: "Get It",
+        anchor: "get-it"
       },
       {
-        label: 'What Is GAIA?',
-        anchor: 'what-is-gaia',
+        label: "What Is GAIA?",
+        anchor: "what-is-gaia"
       },
       {
-        label: 'Get It',
-        anchor: 'get-it',
+        label: "Install and Set Up GAIA",
+        anchor: "setup"
       },
       {
-        label: 'Requirements',
-        anchor: 'requirements',
+        label: "Requirements",
+        anchor: "requirements"
       },
       {
-        label: 'Features Confirmed by the Sources',
-        anchor: 'key-features',
+        label: "Local Model Support",
+        anchor: "local-models"
       },
       {
-        label: 'Data Flow and Privacy',
-        anchor: 'privacy',
+        label: "Usage Examples",
+        anchor: "usage"
       },
       {
-        label: 'What We Could Not Verify',
-        anchor: 'who-should-not-use',
+        label: "Common Mistakes",
+        anchor: "common-mistakes"
       },
       {
-        label: 'Competitors and Alternatives',
-        anchor: 'vs-alternatives',
+        label: "Data Flow and Privacy",
+        anchor: "privacy"
       },
       {
-        label: 'Frequently Asked Questions',
-        anchor: 'faq',
+        label: "Competitors and Alternatives",
+        anchor: "vs-alternatives"
       },
       {
-        label: 'Verdict',
-        anchor: 'verdict',
+        label: "Frequently Asked Questions",
+        anchor: "faq"
       },
       {
-        label: 'Sources',
-        anchor: 'sources',
+        label: "Verdict",
+        anchor: "verdict"
       },
       {
-        label: 'Related Reading',
-        anchor: 'related-reading',
+        label: "Sources",
+        anchor: "sources"
       },
+      {
+        label: "Related Reading",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: 'TL;DR',
+        id: "tldr",
+        title: "TL;DR",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA is an assistant that works inside your email, calendar, tasks and other apps and can act on a schedule or on events.',
+            type: "one-sentence",
+            text: "GAIA is an assistant that works inside your email, calendar, tasks and other apps and can act on a schedule or on events."
           },
           {
-            type: 'plain-terms',
-            text: 'You connect your accounts, and it prepares briefings and drafts, either on the maker’s cloud or on a server you run.',
-          },
+            type: "plain-terms",
+            text: "You connect your accounts, and it prepares briefings and drafts, either on the maker’s cloud or on a server you run."
+          }
         ],
         items: [
-          'Maintenance: the latest API release is 0.28.0 of 8 December 2026 and the repository had new commits on 25 December 2026, so no stale-project warning applies.',
-          'Name: this is not AMD’s [GAIA](/power-local-llm/amd-gaia-review), which is a different project.',
-          'Licence: PolyForm Noncommercial 1.0.0; use inside a business needs an enterprise licence.',
-          'Maker: The Experience Company, Inc., a Delaware corporation in the United States.',
+          "Standout: connect Gmail and GAIA triages new mail each morning and saves reply drafts without sending them, per the maker.",
+          "Also: meeting briefings, workflows from plain English, memory you can edit, MCP tools and chat apps.",
+          "Releases: API 0.28.0 and desktop 0.10.0 of 8 December 2026; the repository was updated on 31 December 2026.",
+          "Licence: PolyForm Noncommercial 1.0.0.",
+          "Maker: The Experience Company, Inc., a Delaware corporation.",
+          "This is not AMD’s [GAIA](/power-local-llm/amd-gaia-review), a different project."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'This review rests on the maker’s pages, the docs, the licence and the repository, read on 25 December 2026. PromptQuorum has not run GAIA, so the quality of its drafts and automations is not assessed.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'Before You Install GAIA',
-        content: '**Know which outside services you need and what the licence allows before you install.**',
-        items: [
-          'Not up front: per the [integration docs](https://docs.heygaia.io/self-hosting/composio-integrations), Gmail, Calendar, Slack and other apps need your own Composio project and key.',
-          'Known limit: the [desktop guide](https://docs.heygaia.io/self-hosting/desktop-app) says connecting the app to your own server was missing from the release it names; check the current app, or use the browser.',
-          'Be careful: the optional [local code sandbox](https://docs.heygaia.io/self-hosting/ai-models-and-tools) needs the Docker socket, which the docs describe as root access to the server.',
-          'Alternatives: [CowAgent](/power-local-llm/cowagent-review) for an MIT-licensed agent with chat channels, or [Agentic Inbox](/power-local-llm/agentic-inbox-review) for mail on your own Cloudflare account.',
-          'What this page adds: the outside services, licence limit and data flow in one place.',
-        ],
-        note: 'Read on 25 December 2026.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'What Is GAIA?',
-        content: [
-          '**GAIA is an assistant that connects to your tools and works on its own: it sorts mail, drafts replies, briefs you before meetings and runs workflows.** It keeps a memory you can edit, export or delete.',
-          'Besides the web app the maker lists desktop and mobile apps and chat access through WhatsApp, Telegram, Slack and Discord. MCP servers can be added as tools. The code is at [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia).',
-        ],
+            type: "note",
+            text: "Not hands-on tested: PromptQuorum has not installed or run GAIA. Feature and privacy statements are the maker’s."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: 'Get It',
+        id: "get-it",
+        title: "Get It",
         content: [
-          '**Use the hosted service, or install a server with one command.**',
+          "**Use the hosted service, or install your own server with one command.**"
         ],
         columns: [
-          'Option',
-          'How to get it',
+          "Option",
+          "How to get it"
         ],
         rows: [
           {
-            Option: 'Self-host',
-            'How to get it': 'curl -fsSL https://heygaia.io/install.sh | sh ([walkthrough](https://docs.heygaia.io/self-hosting/walkthrough))',
+            Option: "Self-host",
+            "How to get it": "curl -fsSL https://heygaia.io/install.sh | sh ([walkthrough](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            Option: 'Desktop app',
-            'How to get it': '[heygaia.io/download](https://heygaia.io/download) for macOS, Windows and Linux (beta per the repository)',
+            Option: "Desktop app",
+            "How to get it": "[heygaia.io/download](https://heygaia.io/download) for macOS, Windows and Linux (beta per the repository)"
           },
           {
-            Option: 'Hosted Pro',
-            'How to get it': '$30 per month ([pricing](https://heygaia.io/pricing)); yearly billing gives two months free',
+            Option: "Hosted Pro",
+            "How to get it": "$30 per month ([pricing](https://heygaia.io/pricing)); yearly billing gives two months free"
           },
           {
-            Option: 'Website',
-            'How to get it': '[heygaia.io](https://heygaia.io)',
+            Option: "Website",
+            "How to get it": "[heygaia.io](https://heygaia.io)"
           },
           {
-            Option: 'Privacy policy',
-            'How to get it': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            Option: "Privacy policy",
+            "How to get it": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            Option: 'Licence',
-            'How to get it': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            Option: "Licence",
+            "How to get it": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            Option: 'Source code',
-            'How to get it': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            Option: "Source code",
+            "How to get it": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: 'The install script installs the GAIA command-line tool and, if you agree, Docker and the server. PromptQuorum did not run it.',
+        note: "The script installs Node.js and the GAIA command-line tool, then asks whether to set GAIA up; Docker is installed if missing."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "What Is GAIA?",
+        content: [
+          "**GAIA connects to your tools and starts jobs on its own: it sorts mail, drafts replies, briefs you before meetings and runs workflows.** It keeps a memory you can edit, export or delete.",
+          "Besides the web app the maker lists desktop and mobile apps and chat access through iMessage, WhatsApp, Telegram, Slack and Discord. The code is at [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "Install and Set Up GAIA",
+        content: "**One command installs the CLI and starts the server.**",
+        numberedItems: [
+          "Take a Linux server or Mac with about 8 GB of RAM and run `curl -fsSL https://heygaia.io/install.sh | sh` ([walkthrough](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "Answer yes when it asks to set GAIA up, or run `gaia up` yourself; Docker is installed if missing.",
+          "Open the printed setup link (on the server, http://localhost:3000) and create the admin account.",
+          "Add one AI provider: an OpenRouter, OpenAI or Gemini key, a custom OpenAI-compatible server, or a local Ollama.",
+          "To connect Gmail or Calendar, create a [Composio](https://composio.dev) project and paste its key under Settings, Integrations setup ([guide](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: 'Requirements',
-        content: [
-          '**About 8 GB of RAM and one AI provider are enough to start.**',
-        ],
-        columns: [
-          'Item',
-          'What the sources say',
-        ],
-        rows: [
-          {
-            Item: 'Hardware',
-            'What the sources say': 'A Linux server or Mac with about 8 GB of RAM, per the README',
-          },
-          {
-            Item: 'Software',
-            'What the sources say': 'Docker, installed by the setup command if missing',
-          },
-          {
-            Item: 'AI provider',
-            'What the sources say': 'OpenAI, OpenRouter, Gemini, a local Ollama or an OpenAI-compatible server',
-          },
-          {
-            Item: 'Ollama on Linux',
-            'What the sources say': 'Must listen beyond localhost so the container can reach it; limit access with a firewall',
-          },
-          {
-            Item: 'App connections',
-            'What the sources say': 'A Composio project of your own',
-          },
-          {
-            Item: 'Code execution',
-            'What the sources say': 'Off by default; a local sandbox or the E2B cloud service',
-          },
-        ],
-        note: 'The 8 GB figure covers GAIA itself; a local model needs additional memory.',
-      },
-      features: {
-        id: 'key-features',
-        title: 'Features Confirmed by the Sources',
-        content: [
-          '**The items below come from the README and docs; none has been tested.**',
-        ],
+        id: "requirements",
+        title: "Requirements",
+        content: "**About 8 GB of RAM and one AI provider are enough to start.**",
         items: [
-          '**Proactive jobs.** Inbox triage, meeting briefings and reminders start once the matching tool is connected.',
-          '**Workflows.** Automations from plain English, on a schedule or on an event.',
-          '**Tools without keys.** Web search works through DuckDuckGo and pages are read by a browser on your server ([docs](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**Voice.** Calls and an on-device wake word are listed; availability in a self-hosted setup was not verified.',
-          '**Team use.** One admin can invite members who share the AI keys.',
-        ],
+          "**Computer:** a Linux server or Mac with about 8 GB of RAM.",
+          "**Memory use:** the embedding model alone loads about 1.8 GB, per the [maintenance page](https://docs.heygaia.io/self-hosting/maintenance).",
+          "**Software:** Docker, installed by the setup command if missing.",
+          "**Local model:** needs memory on top of the 8 GB for GAIA itself.",
+          "**App connections:** your own Composio project."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Local Model Support",
+        content: "**GAIA accepts a local Ollama model without any API key ([AI models](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**Start with Ollama:** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**Container address:** the setup page fills in `http://host.docker.internal:11434`.",
+          "**Linux:** start Ollama with `OLLAMA_HOST=0.0.0.0 ollama serve` so the container can reach it, and limit access with a firewall.",
+          "**Images:** only OpenRouter, Gemini, OpenAI and Cloudflare can describe images, per the docs.",
+          "**Other servers:** any OpenAI-style API can be added as a custom provider."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Usage Examples",
+        items: [
+          "**Inbox:** “Summarise my unread emails and draft replies for the ones that need one.”",
+          "**Meetings:** a briefing before each meeting and a reminder ten minutes ahead once the calendar is connected.",
+          "**Schedules:** describe a workflow in plain English and run it every weekday at 9am or on a new email.",
+          "**Search and reading:** web search through DuckDuckGo and page reading on your server work without keys ([tools](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**Your laptop:** `gaia bridge` shares a folder or local tools with your server over one outgoing connection."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Common Mistakes",
+        items: [
+          "**Skipping Composio:** without your own project, Gmail and Calendar stay unconnected on a self-hosted server ([guide](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**Deleting Docker volumes:** `docker system prune --volumes` or `docker compose down -v` removes users, chats and saved keys ([maintenance](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**Leaving backups unprotected:** a backup contains the key that protects your saved AI keys.",
+          "**Turning on the local code sandbox casually:** it needs the Docker socket, which the [docs](https://docs.heygaia.io/self-hosting/ai-models-and-tools) say is the same as root on your server.",
+          "**Skipping an upgrade step:** installs that have not run CLI 0.8.0 must pass through it first ([CLI 0.9.0 notes](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**Expecting the desktop app to reach your server:** the [desktop guide](https://docs.heygaia.io/self-hosting/desktop-app) says the option was not in the release it names (0.7.1); the [0.10.0 notes](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0) do not mention it, so the browser is the sure way."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'Data Flow and Privacy',
+        id: "privacy",
+        title: "Data Flow and Privacy",
         content: [
-          '**Self-hosting keeps the database and files on your server, but not every request stays there.** With a hosted model, prompts go to that provider; with Composio, app connections and tool calls go through Composio; optional search and sandbox keys add further services.',
-          'For the hosted service, the [privacy policy](https://heygaia.io/privacy) says submitted content and connected data are shared with AI model providers, and that content you submit may be used to improve the service, excluding content from connected accounts.',
-          'In the source, the [PostHog analytics client](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) starts only when a project token and host are configured.',
+          "**Self-hosting keeps the database and files on your server, while hosted models and app connections still receive data.**"
+        ],
+        items: [
+          "With a hosted model, prompts go to that provider; with Composio, app connections and tool calls go through Composio. Optional search and sandbox keys, such as Tavily or E2B, add further services.",
+          "The maker says email bodies, calendar events and documents are fetched when needed and not copied into GAIA’s database, and integration tokens are encrypted.",
+          "For the hosted service, the [privacy policy](https://heygaia.io/privacy) says content is shared with AI model providers; the [terms](https://heygaia.io/terms) say content from connected accounts is not used to improve the service. Content you submit directly may be used to improve the service, per both documents.",
+          "In the source, the [PostHog analytics client](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) starts only when a project token and host are configured."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorum did not capture network traffic from a self-hosted install. The terms say self-hosted use of the code is governed by the PolyForm licence.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: 'What We Could Not Verify',
-        items: [
-          '**Offline use.** Whether a self-hosted instance with Ollama works without internet was not tested.',
-          '**Other telemetry.** Only the analytics client’s start condition was read, not every component.',
-          '**Quality.** Drafting, triage and browser actions are untested here.',
-        ],
+            type: "note",
+            text: "Your mail and calendar contain other people’s data: check what you may connect, especially for work. This is not legal advice."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: 'Competitors and Alternatives',
+        title: "Competitors and Alternatives",
         columns: [
-          'App',
-          'Platforms',
-          'Price / license',
-          'Key difference',
+          "App",
+          "Platforms",
+          "Price / license",
+          "Key difference"
         ],
         rows: [
           {
-            App: '[CowAgent](/power-local-llm/cowagent-review)',
-            Platforms: 'macOS, Windows, Linux, Android, iOS',
-            'Price / license': 'Free app, paid cloud / MIT',
-            'Key difference': 'Agent with chat-app channels and a desktop app',
+            App: "[CowAgent](/power-local-llm/cowagent-review)",
+            Platforms: "macOS, Windows, Linux, Android, iOS",
+            "Price / license": "Free app, paid cloud / MIT",
+            "Key difference": "Agent with chat-app channels and a desktop app"
           },
           {
-            App: '[Agentic Inbox](/power-local-llm/agentic-inbox-review)',
-            Platforms: 'Web, on your Cloudflare account',
-            'Price / license': 'Free / Apache-2.0',
-            'Key difference': 'Email client with an agent that reads and drafts',
-          },
+            App: "[Agentic Inbox](/power-local-llm/agentic-inbox-review)",
+            Platforms: "Web, on your Cloudflare account",
+            "Price / license": "Free / Apache-2.0",
+            "Key difference": "Email client with an agent that reads and drafts"
+          }
         ],
-        note: 'Check each project’s own page for current terms; none was tested against GAIA.',
+        note: "Check each project’s own page for current terms."
       },
       faq: {
-        id: 'faq',
-        title: 'Frequently Asked Questions',
+        id: "faq",
+        title: "Frequently Asked Questions",
         faqs: [
           {
-            q: 'Is GAIA open source?',
-            a: 'The maker calls it open source. The licence is PolyForm Noncommercial, which limits use to noncommercial purposes and so is not an OSI-approved open-source licence.',
+            q: "Is GAIA open source?",
+            a: "The maker calls it open source. The licence is PolyForm Noncommercial, which limits use to noncommercial purposes and so is not an OSI-approved open-source licence."
           },
           {
-            q: 'Is self-hosting really free?',
-            a: 'The code is free for noncommercial use; you still pay for model API usage, paid integrations and hosting.',
+            q: "Is self-hosting free?",
+            a: "The code is free for noncommercial use; you still pay for model API use, paid integrations and hosting."
           },
           {
-            q: 'Is there a cloud version?',
-            a: 'Yes, a paid Pro plan and an enterprise offer with custom pricing.',
+            q: "Is there a cloud version?",
+            a: "Yes, a Pro plan listed at $30 per month, with two months free on yearly billing, and an enterprise offer."
           },
           {
-            q: 'Which version does this page describe?',
-            a: 'API release 0.28.0 of 8 December 2026; the repository changes daily, so newer code may differ.',
-          },
-        ],
+            q: "Which version does this page describe?",
+            a: "API release 0.28.0 of 8 December 2026; the repository changes daily, so newer code may differ."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: 'Verdict',
-        content: 'GAIA is a broad assistant for people who want mail, calendar and chat apps handled in one place and accept a paid cloud or a server they maintain. It is a poor fit for business self-hosting without an enterprise licence, or for anyone who wants no outside services between the assistant and their accounts.',
+        id: "verdict",
+        title: "Verdict",
+        content: "GAIA is worth setting up if you want mail, calendar and chat apps handled by one assistant that starts jobs on its own. The morning inbox desk and self-hosting with Ollama are its strongest points. Plan for a Composio account, and for business use get an enterprise licence."
       },
       sources: {
-        id: 'sources',
-        title: 'Sources',
+        id: "sources",
+        title: "Sources",
         items: [
-          '[GAIA repository and README](https://github.com/theexperiencecompany/gaia), read 25 December 2026.',
-          '[Release api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0), 8 December 2026.',
-          '[Self-hosting walkthrough](https://docs.heygaia.io/self-hosting/walkthrough), [AI models and tools](https://docs.heygaia.io/self-hosting/ai-models-and-tools) and [integrations](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[Pricing](https://heygaia.io/pricing), [privacy policy](https://heygaia.io/privacy) and [terms](https://heygaia.io/terms).',
-          '[PostHog client source](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) and [licence](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[GAIA repository and README](https://github.com/theexperiencecompany/gaia) — features, requirements and FAQ.",
+          "[Releases](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0, CLI 0.9.0 and desktop 0.10.0.",
+          "[Walkthrough](https://docs.heygaia.io/self-hosting/walkthrough), [AI models](https://docs.heygaia.io/self-hosting/ai-models-and-tools) and [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — setup.",
+          "[Maintenance](https://docs.heygaia.io/self-hosting/maintenance) and [desktop](https://docs.heygaia.io/self-hosting/desktop-app) docs — backups and limits.",
+          "[Pricing](https://heygaia.io/pricing), [privacy policy](https://heygaia.io/privacy) and [terms](https://heygaia.io/terms).",
+          "[PostHog client source](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) and [licence](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: 'Related Reading',
+        id: "related-reading",
+        title: "Related Reading",
         items: [
-          '[CowAgent](/power-local-llm/cowagent-review) — a personal agent with memory and chat channels.',
-          '[Agentic Inbox](/power-local-llm/agentic-inbox-review) — a self-hosted mail client with an AI agent.',
-          '[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.',
-        ],
-      },
+          "[CowAgent](/power-local-llm/cowagent-review) — a personal agent with memory and chat channels.",
+          "[Agentic Inbox](/power-local-llm/agentic-inbox-review) — a self-hosted mail client with an AI agent.",
+          "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools."
+        ]
+      }
     },
     schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
       author: authorRef(),
-      headline: 'GAIA Review: Self-Hosted Gmail Needs a Composio Account',
-      description: 'GAIA review: on a self-hosted server, Gmail and Calendar connect through your own Composio project, and the licence allows noncommercial use only.',
-      url: 'https://www.promptquorum.com/power-local-llm/gaia-review',
-      inLanguage: 'en',
-      datePublished: '2026-12-25',
-      dateModified: '2026-12-25',
+      headline: "GAIA Review: A Self-Hostable Assistant for Your Inbox",
+      description: "GAIA review: an assistant that triages mail each morning, drafts replies and briefs you before meetings, on its cloud or your own server. Setup and terms.",
+      url: "https://www.promptquorum.com/power-local-llm/gaia-review",
+      inLanguage: "en",
+      datePublished: "2026-12-25",
+      dateModified: "2026-12-25",
       publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
+        "@type": "Organization",
+        name: "PromptQuorum",
+        url: "https://www.promptquorum.com"
       },
-      educationalLevel: 'Intermediate',
-      proficiencyLevel: 'Intermediate',
+      educationalLevel: "Intermediate",
+      proficiencyLevel: "Intermediate",
       audience: {
-        '@type': 'Audience',
-        audienceType: 'People evaluating a self-hosted personal AI assistant',
+        "@type": "Audience",
+        audienceType: "People evaluating a self-hosted personal AI assistant"
       },
       about: [
         {
-          '@type': 'Thing',
-          name: 'GAIA',
+          "@type": "Thing",
+          name: "GAIA"
         },
         {
-          '@type': 'Thing',
-          name: 'The Experience Company',
+          "@type": "Thing",
+          name: "The Experience Company"
         },
         {
-          '@type': 'Thing',
-          name: 'Personal AI assistant',
+          "@type": "Thing",
+          name: "Personal AI assistant"
         },
         {
-          '@type': 'Thing',
-          name: 'Self-hosting',
-        },
+          "@type": "Thing",
+          name: "Self-hosting"
+        }
       ],
       mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/power-local-llm/gaia-review',
-      },
+        "@type": "WebPage",
+        "@id": "https://www.promptquorum.com/power-local-llm/gaia-review"
+      }
     },
     breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
       itemListElement: [
         {
-          '@type': 'ListItem',
+          "@type": "ListItem",
           position: 1,
-          name: 'Home',
-          item: 'https://www.promptquorum.com',
+          name: "Home",
+          item: "https://www.promptquorum.com"
         },
         {
-          '@type': 'ListItem',
+          "@type": "ListItem",
           position: 2,
-          name: 'Power Local LLM',
-          item: 'https://www.promptquorum.com/power-local-llm',
+          name: "Power Local LLM",
+          item: "https://www.promptquorum.com/power-local-llm"
         },
         {
-          '@type': 'ListItem',
+          "@type": "ListItem",
           position: 3,
-          name: 'GAIA Review',
-          item: 'https://www.promptquorum.com/power-local-llm/gaia-review',
-        },
-      ],
-    },
+          name: "GAIA Review",
+          item: "https://www.promptquorum.com/power-local-llm/gaia-review"
+        }
+      ]
+    }
   },
   de: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'GAIA Review: Gmail beim Self-Hosting nur mit Composio',
-    seoTitle: 'GAIA Review: Gmail beim Self-Hosting nur mit Composio',
-    intro: 'GAIA von [The Experience Company](https://heygaia.io) ist ein persönlicher Assistent, der E-Mails sortiert, Meetings vorbereitet und Workflows ausführt, beim Hersteller gehostet oder auf eigenem Server. Diese Rezension stützt sich auf die offizielle Website, die Dokumentation und das Repository, gelesen am 25. Dezember 2026; PromptQuorum hat GAIA weder installiert noch getestet.',
-    metaDescription: 'GAIA Review: Auf eigenem Server laufen Gmail und Kalender über ein eigenes Composio-Projekt, und die Lizenz erlaubt nur nichtkommerzielle Nutzung.',
-    twitterDescription: 'GAIA Review: selbst gehosteter Assistent, App-Verbindungen laufen über Composio, Lizenz nur nichtkommerziell.',
-    audience: 'Menschen, die einen selbst gehosteten Assistenten für E-Mail und Kalender wollen und wissen müssen, welche externen Dienste, Lizenzbedingungen und Hardware dazugehören.',
-    readTime: '7 Min. Lesezeit',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "GAIA-Rezension: Mail-Assistent auf dem eigenen Server",
+    seoTitle: "GAIA-Rezension: Mail-Assistent für den eigenen Server",
+    intro: "GAIA von [The Experience Company](https://heygaia.io) ist ein persönlicher Assistent, der E-Mails vorsortiert, Besprechungen vorbereitet und Abläufe ausführt, beim Hersteller oder auf Ihrem eigenen Server. Diese Rezension behandelt Einrichtung, Anforderungen, lokale Modelle, Nutzung, häufige Fehler, Datenfluss, Lizenz und Alternativen anhand von Website, Doku und Repository.",
+    metaDescription: "GAIA-Rezension: Der Assistent sortiert morgens die Mail, entwirft Antworten und bereitet Termine vor, in der Cloud oder selbst gehostet. Einrichtung.",
+    twitterDescription: "GAIA-Rezension: Der Assistent sortiert morgens die Mail, entwirft Antworten und bereitet Termine vor, in der Cloud oder selbst gehostet. Einrichtung.",
+    audience: "Menschen, die einen selbst gehosteten Assistenten für E-Mail und Kalender wollen und wissen müssen, welche externen Dienste, Lizenzbedingungen und Hardware dazugehören.",
+    readTime: "7 Min. Lesezeit",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia review',
+    primaryTerm: "gaia review",
     targetKeywords: [
-      'gaia review',
-      'heygaia',
-      'gaia ki assistent',
-      'gaia self-hosting',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia vs chatgpt',
+      "gaia review",
+      "heygaia",
+      "gaia ki assistent",
+      "gaia self-hosting",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia vs chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA ist ein proaktiver Assistent von The Experience Company, als Bezahldienst oder für nichtkommerzielle Zwecke selbst gehostet nutzbar.** **Ein eigener Server kann ein lokales Ollama-Modell nutzen, Gmail oder Kalender werden jedoch über ein eigenes Composio-Projekt verbunden.**',
+    leadAnswerBlock: "**GAIA ist ein persönlicher Assistent, der laut Hersteller jeden Morgen Ihr Postfach vorsortiert, Antwortentwürfe speichert und Sie vor Terminen brieft, in der Cloud des Herstellers oder auf Ihrem Server.** Selbst zu hosten ist für nichtkommerzielle Nutzung kostenlos und geht mit einem lokalen Ollama-Modell. Gmail und Kalender verbinden Sie über Ihr eigenes Composio-Projekt.",
     quickAnswerTop: {
       de: {
-        question: 'Läuft GAIA vollständig auf dem eigenen Rechner?',
-        answer: 'Teilweise. Server, Datenbank und Dateien laufen auf Ihrer Hardware und das Modell kann ein lokales Ollama sein, App-Verbindungen wie Gmail nutzen aber den externen Dienst Composio.',
+        question: "Läuft GAIA auf meinem eigenen Server?",
+        answer: "Ja: GAIA lässt sich auf einem Linux-Server oder Mac mit etwa 8 GB RAM selbst hosten und kann ein lokales Ollama-Modell nutzen.",
         bullets: [
-          'Self-Hosting braucht etwa 8 GB RAM auf Linux-Server oder Mac.',
-          'Kostenlos nur für nichtkommerzielle Nutzung.',
-          'Der gehostete Pro-Tarif wird mit 30 $ pro Monat angegeben.',
-          'Die lokale Codeausführung ist standardmäßig aus.',
+          "App-Verbindungen wie Gmail laufen über Ihr eigenes Composio-Projekt, einen externen Dienst.",
+          "Selbsthosting ist nur für nichtkommerzielle Nutzung kostenlos; Firmen brauchen eine Enterprise-Lizenz.",
+          "Der gehostete Pro-Tarif wird mit 30 US-Dollar im Monat angegeben.",
+          "Lokale Codeausführung ist aus, bis Sie sie einschalten."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'Kurzantwort',
-        anchor: 'quick-answer',
+        label: "Kurzantwort",
+        anchor: "quick-answer"
       },
       {
-        label: 'Vor der Installation von GAIA',
-        anchor: 'before-you-install',
+        label: "Bezugsquelle",
+        anchor: "get-it"
       },
       {
-        label: 'Was ist GAIA?',
-        anchor: 'what-is-gaia',
+        label: "Was ist GAIA?",
+        anchor: "what-is-gaia"
       },
       {
-        label: 'Bezugsquelle',
-        anchor: 'get-it',
+        label: "GAIA installieren und einrichten",
+        anchor: "setup"
       },
       {
-        label: 'Anforderungen',
-        anchor: 'requirements',
+        label: "Anforderungen",
+        anchor: "requirements"
       },
       {
-        label: 'Von den Quellen belegte Funktionen',
-        anchor: 'key-features',
+        label: "Unterstützung lokaler Modelle",
+        anchor: "local-models"
       },
       {
-        label: 'Datenfluss und Datenschutz',
-        anchor: 'privacy',
+        label: "Anwendungsbeispiele",
+        anchor: "usage"
       },
       {
-        label: 'Was wir nicht überprüfen konnten',
-        anchor: 'who-should-not-use',
+        label: "Häufige Fehler",
+        anchor: "common-mistakes"
       },
       {
-        label: 'Wettbewerber und Alternativen',
-        anchor: 'vs-alternatives',
+        label: "Datenfluss und Datenschutz",
+        anchor: "privacy"
       },
       {
-        label: 'Häufig gestellte Fragen',
-        anchor: 'faq',
+        label: "Wettbewerber und Alternativen",
+        anchor: "vs-alternatives"
       },
       {
-        label: 'Fazit',
-        anchor: 'verdict',
+        label: "Häufig gestellte Fragen",
+        anchor: "faq"
       },
       {
-        label: 'Quellen',
-        anchor: 'sources',
+        label: "Fazit",
+        anchor: "verdict"
       },
       {
-        label: 'Weiterführende Artikel',
-        anchor: 'related-reading',
+        label: "Quellen",
+        anchor: "sources"
       },
+      {
+        label: "Weiterführende Artikel",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: 'Zusammenfassung',
+        id: "tldr",
+        title: "Zusammenfassung",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA ist ein Assistent, der in E-Mail, Kalender, Aufgaben und weiteren Apps arbeitet und nach Zeitplan oder bei Ereignissen handeln kann.',
+            type: "one-sentence",
+            text: "GAIA ist ein Assistent, der in E-Mail, Kalender, Aufgaben und weiteren Apps arbeitet und nach Zeitplan oder bei Ereignissen handeln kann."
           },
           {
-            type: 'plain-terms',
-            text: 'Sie verbinden Ihre Konten, und er bereitet Übersichten und Entwürfe vor, in der Cloud des Herstellers oder auf Ihrem Server.',
-          },
+            type: "plain-terms",
+            text: "Sie verbinden Ihre Konten, und er bereitet Übersichten und Entwürfe vor, in der Cloud des Herstellers oder auf Ihrem Server."
+          }
         ],
         items: [
-          'Pflege: Die neueste API-Version ist 0.28.0 vom 8. Dezember 2026, und das Repository hatte am 25. Dezember 2026 neue Commits; kein Warnhinweis für veraltete Projekte.',
-          'Name: Nicht zu verwechseln mit AMDs [GAIA](/de/power-local-llm/amd-gaia-review), einem anderen Projekt.',
-          'Lizenz: PolyForm Noncommercial 1.0.0; der Einsatz im Unternehmen braucht eine Enterprise-Lizenz.',
-          'Hersteller: The Experience Company, Inc., eine Gesellschaft aus Delaware, USA.',
+          "Besonderheit: Nach dem Verbinden von Gmail sortiert GAIA laut Hersteller jeden Morgen neue Mails und speichert Antwortentwürfe, ohne sie zu senden.",
+          "Außerdem: Termin-Briefings, Abläufe aus Klartext, bearbeitbares Gedächtnis, MCP-Werkzeuge und Chat-Apps.",
+          "Versionen: API 0.28.0 und Desktop 0.10.0 vom 8. Dezember 2026; das Repository wurde am 31. Dezember 2026 aktualisiert.",
+          "Lizenz: PolyForm Noncommercial 1.0.0.",
+          "Hersteller: The Experience Company, Inc., eine Gesellschaft aus Delaware.",
+          "Dies ist nicht [GAIA von AMD](/de/power-local-llm/amd-gaia-review), ein anderes Projekt."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'Grundlage sind Herstellerseiten, Doku, Lizenz und Repository, gelesen am 25. Dezember 2026. PromptQuorum hat GAIA nicht ausgeführt; die Qualität von Entwürfen und Automationen wird nicht bewertet. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'Vor der Installation von GAIA',
-        content: '**Klären Sie vor der Installation, welche externen Dienste nötig sind und was die Lizenz erlaubt.**',
-        items: [
-          'Nicht sofort sichtbar: Laut [Integrationsdoku](https://docs.heygaia.io/self-hosting/composio-integrations) brauchen Gmail, Kalender, Slack und weitere Apps ein eigenes Composio-Projekt samt Schlüssel.',
-          'Bekannte Grenze: Laut [Desktop-Anleitung](https://docs.heygaia.io/self-hosting/desktop-app) fehlte die Verbindung zum eigenen Server in der dort genannten Version; prüfen Sie die aktuelle App oder nutzen Sie den Browser.',
-          'Vorsicht: Die optionale [lokale Code-Sandbox](https://docs.heygaia.io/self-hosting/ai-models-and-tools) braucht den Docker-Socket, laut Doku gleichbedeutend mit Root-Zugriff auf den Server.',
-          'Alternativen: [CowAgent](/de/power-local-llm/cowagent-review) als MIT-lizenzierter Agent mit Chat-Kanälen oder [Agentic Inbox](/de/power-local-llm/agentic-inbox-review) für E-Mail im eigenen Cloudflare-Konto.',
-          'Was diese Seite ergänzt: externe Dienste, Lizenzgrenze und Datenfluss an einer Stelle.',
-        ],
-        note: 'Gelesen am 25. Dezember 2026.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'Was ist GAIA?',
-        content: [
-          '**GAIA ist ein Assistent, der sich mit Ihren Werkzeugen verbindet und selbstständig arbeitet: E-Mails sortieren, Antworten entwerfen, vor Meetings informieren und Workflows ausführen.** Er führt ein Gedächtnis, das Sie bearbeiten, exportieren oder löschen können.',
-          'Neben der Web-App nennt der Hersteller Desktop- und Mobil-Apps sowie Chat über WhatsApp, Telegram, Slack und Discord. MCP-Server lassen sich als Werkzeuge ergänzen. Der Code liegt unter [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia).',
-        ],
+            type: "note",
+            text: "Nicht selbst getestet: PromptQuorum hat GAIA weder installiert noch ausgeführt. Angaben zu Funktionen und Datenschutz stammen vom Hersteller."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: 'Bezugsquelle',
+        id: "get-it",
+        title: "Bezugsquelle",
         content: [
-          '**Sie nutzen den gehosteten Dienst oder installieren mit einem Befehl einen Server.**',
+          "**Nutzen Sie den gehosteten Dienst oder installieren Sie einen eigenen Server mit einem Befehl.**"
         ],
         columns: [
-          'Option',
-          'Bezug',
+          "Option",
+          "Bezug"
         ],
         rows: [
           {
-            Option: 'Self-Hosting',
-            Bezug: 'curl -fsSL https://heygaia.io/install.sh | sh ([Anleitung](https://docs.heygaia.io/self-hosting/walkthrough))',
+            Option: "Self-Hosting",
+            Bezug: "curl -fsSL https://heygaia.io/install.sh | sh ([Anleitung](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            Option: 'Desktop-App',
-            Bezug: '[heygaia.io/download](https://heygaia.io/download) für macOS, Windows und Linux (laut Repository Beta)',
+            Option: "Desktop-App",
+            Bezug: "[heygaia.io/download](https://heygaia.io/download) für macOS, Windows und Linux (laut Repository Beta)"
           },
           {
-            Option: 'Gehostet Pro',
-            Bezug: '30 $ pro Monat ([Preise](https://heygaia.io/pricing)); bei Jahreszahlung zwei Monate frei',
+            Option: "Gehostet Pro",
+            Bezug: "30 $ pro Monat ([Preise](https://heygaia.io/pricing)); bei Jahreszahlung zwei Monate frei"
           },
           {
-            Option: 'Website',
-            Bezug: '[heygaia.io](https://heygaia.io)',
+            Option: "Website",
+            Bezug: "[heygaia.io](https://heygaia.io)"
           },
           {
-            Option: 'Datenschutzerklärung',
-            Bezug: '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            Option: "Datenschutzerklärung",
+            Bezug: "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            Option: 'Lizenz',
-            Bezug: '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            Option: "Lizenz",
+            Bezug: "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            Option: 'Quellcode',
-            Bezug: '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            Option: "Quellcode",
+            Bezug: "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: 'Das Installationsskript richtet das GAIA-Kommandozeilenwerkzeug ein und nach Zustimmung auch Docker und den Server. PromptQuorum hat es nicht ausgeführt.',
+        note: "Das Skript installiert Node.js und das GAIA-Kommandozeilenwerkzeug und fragt dann, ob GAIA eingerichtet werden soll; Docker wird bei Bedarf installiert. Preise in US-Dollar; die Preise in Deutschland können abweichen."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "Was ist GAIA?",
+        content: [
+          "**GAIA verbindet sich mit Ihren Werkzeugen und startet Aufgaben selbst: Es sortiert Mail, entwirft Antworten, brieft Sie vor Terminen und führt Abläufe aus.** Es führt ein Gedächtnis, das Sie bearbeiten, exportieren oder löschen können.",
+          "Neben der Web-App nennt der Hersteller Desktop- und Mobil-Apps sowie Chat über iMessage, WhatsApp, Telegram, Slack und Discord. Der Code liegt unter [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "GAIA installieren und einrichten",
+        content: "**Ein Befehl installiert die CLI und startet den Server.**",
+        numberedItems: [
+          "Auf einem Linux-Server oder Mac mit etwa 8 GB RAM `curl -fsSL https://heygaia.io/install.sh | sh` ausführen ([Anleitung](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "Die Frage nach der Einrichtung mit Ja beantworten oder selbst `gaia up` starten; Docker wird bei Bedarf installiert.",
+          "Den angezeigten Einrichtungslink öffnen (auf dem Server http://localhost:3000) und das Admin-Konto anlegen.",
+          "Einen KI-Anbieter hinzufügen: Schlüssel von OpenRouter, OpenAI oder Gemini, einen OpenAI-kompatiblen Server oder ein lokales Ollama.",
+          "Für Gmail oder Kalender ein [Composio](https://composio.dev)-Projekt anlegen und den Schlüssel unter Settings, Integrations setup eintragen ([Anleitung](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: 'Anforderungen',
-        content: [
-          '**Etwa 8 GB RAM und ein KI-Anbieter reichen für den Start.**',
-        ],
-        columns: [
-          'Punkt',
-          'Angaben der Quellen',
-        ],
-        rows: [
-          {
-            Punkt: 'Hardware',
-            'Angaben der Quellen': 'Linux-Server oder Mac mit etwa 8 GB RAM, laut README',
-          },
-          {
-            Punkt: 'Software',
-            'Angaben der Quellen': 'Docker, wird bei Bedarf vom Einrichtungsbefehl installiert',
-          },
-          {
-            Punkt: 'KI-Anbieter',
-            'Angaben der Quellen': 'OpenAI, OpenRouter, Gemini, lokales Ollama oder ein OpenAI-kompatibler Server',
-          },
-          {
-            Punkt: 'Ollama unter Linux',
-            'Angaben der Quellen': 'Muss über localhost hinaus lauschen, damit der Container zugreift; Zugriff per Firewall begrenzen',
-          },
-          {
-            Punkt: 'App-Verbindungen',
-            'Angaben der Quellen': 'Ein eigenes Composio-Projekt',
-          },
-          {
-            Punkt: 'Codeausführung',
-            'Angaben der Quellen': 'Standardmäßig aus; lokale Sandbox oder der Cloud-Dienst E2B',
-          },
-        ],
-        note: 'Die 8 GB gelten für GAIA selbst; ein lokales Modell braucht zusätzlichen Speicher.',
-      },
-      features: {
-        id: 'key-features',
-        title: 'Von den Quellen belegte Funktionen',
-        content: [
-          '**Die folgenden Punkte stammen aus README und Doku; keiner wurde getestet.**',
-        ],
+        id: "requirements",
+        title: "Anforderungen",
+        content: "**Etwa 8 GB RAM und ein KI-Anbieter reichen zum Start.**",
         items: [
-          '**Proaktive Aufgaben.** E-Mail-Sortierung, Meeting-Briefings und Erinnerungen starten, sobald das passende Werkzeug verbunden ist.',
-          '**Workflows.** Automationen aus normaler Sprache, nach Zeitplan oder Ereignis.',
-          '**Werkzeuge ohne Schlüssel.** Die Websuche läuft über DuckDuckGo, Seiten liest ein Browser auf Ihrem Server ([Doku](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**Sprache.** Anrufe und ein Aktivierungswort auf dem Gerät werden genannt; ihre Verfügbarkeit beim Self-Hosting ist ungeprüft.',
-          '**Team.** Ein Administrator kann Mitglieder einladen, die die KI-Schlüssel mitnutzen.',
-        ],
+          "**Rechner:** Linux-Server oder Mac mit etwa 8 GB RAM.",
+          "**Speicherbedarf:** Allein das Embedding-Modell lädt laut [Wartungsseite](https://docs.heygaia.io/self-hosting/maintenance) rund 1,8 GB.",
+          "**Software:** Docker, das der Einrichtungsbefehl bei Bedarf installiert.",
+          "**Lokales Modell:** braucht Speicher zusätzlich zu den 8 GB für GAIA.",
+          "**App-Verbindungen:** eigenes Composio-Projekt."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Unterstützung lokaler Modelle",
+        content: "**GAIA nimmt ein lokales Ollama-Modell ohne API-Schlüssel an ([KI-Modelle](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**Start mit Ollama:** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**Container-Adresse:** Die Einrichtungsseite trägt `http://host.docker.internal:11434` ein.",
+          "**Linux:** Ollama mit `OLLAMA_HOST=0.0.0.0 ollama serve` starten, damit der Container es erreicht, und den Zugriff per Firewall begrenzen.",
+          "**Bilder:** Laut Doku können nur OpenRouter, Gemini, OpenAI und Cloudflare Bilder beschreiben.",
+          "**Andere Server:** Jede API im OpenAI-Stil lässt sich als eigener Anbieter hinzufügen."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Anwendungsbeispiele",
+        items: [
+          "**Postfach:** „Fasse meine ungelesenen Mails zusammen und entwirf Antworten, wo nötig.“",
+          "**Termine:** Bei verbundenem Kalender ein Briefing vor jedem Termin und eine Erinnerung zehn Minuten vorher.",
+          "**Zeitpläne:** Einen Ablauf in Klartext beschreiben und werktags um 9 Uhr oder bei neuer Mail ausführen.",
+          "**Suche und Lesen:** Websuche über DuckDuckGo und Seitenlesen auf Ihrem Server gehen ohne Schlüssel ([Werkzeuge](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**Eigener Laptop:** `gaia bridge` teilt einen Ordner oder lokale Werkzeuge über eine ausgehende Verbindung mit dem Server."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Häufige Fehler",
+        items: [
+          "**Composio auslassen:** Ohne eigenes Projekt bleiben Gmail und Kalender auf dem eigenen Server unverbunden ([Anleitung](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**Docker-Volumes löschen:** `docker system prune --volumes` oder `docker compose down -v` entfernen Nutzer, Chats und gespeicherte Schlüssel ([Wartung](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**Backups ungeschützt lassen:** Ein Backup enthält den Schlüssel, der Ihre gespeicherten KI-Schlüssel schützt.",
+          "**Code-Sandbox leichtfertig einschalten:** Sie braucht den Docker-Socket, laut [Doku](https://docs.heygaia.io/self-hosting/ai-models-and-tools) gleichbedeutend mit Root auf dem Server.",
+          "**Upgrade-Schritt überspringen:** Installationen ohne CLI 0.8.0 müssen zuerst darüber ([Hinweise zu CLI 0.9.0](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**Erwarten, dass die Desktop-App den eigenen Server erreicht:** Laut [Desktop-Anleitung](https://docs.heygaia.io/self-hosting/desktop-app) fehlte die Option in der dort genannten Version (0.7.1); die [Hinweise zu 0.10.0](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0) erwähnen sie nicht, sicher ist der Browser."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'Datenfluss und Datenschutz',
+        id: "privacy",
+        title: "Datenfluss und Datenschutz",
         content: [
-          '**Beim Self-Hosting bleiben Datenbank und Dateien auf Ihrem Server, aber nicht jede Anfrage bleibt dort.** Mit gehostetem Modell gehen Prompts an diesen Anbieter; mit Composio laufen App-Verbindungen und Werkzeugaufrufe über Composio; optionale Such- und Sandbox-Schlüssel binden weitere Dienste ein.',
-          'Für den gehosteten Dienst heißt es in der [Datenschutzerklärung](https://heygaia.io/privacy), dass eingereichte Inhalte und verbundene Daten an KI-Modellanbieter weitergegeben werden und eingereichte Inhalte zur Verbesserung des Dienstes genutzt werden können, Inhalte aus verbundenen Konten ausgenommen.',
-          'Im Quellcode startet der [PostHog-Analyseclient](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) nur, wenn Projekt-Token und Host konfiguriert sind.',
+          "**Selbsthosting hält Datenbank und Dateien auf Ihrem Server, doch gehostete Modelle und App-Verbindungen erhalten weiterhin Daten.**"
+        ],
+        items: [
+          "Bei gehostetem Modell gehen Prompts an den Anbieter; App-Verbindungen und Werkzeugaufrufe laufen über Composio. Optionale Schlüssel für Suche und Sandbox, etwa Tavily oder E2B, beziehen weitere Dienste ein.",
+          "Laut Hersteller werden Mailtexte, Termine und Dokumente bei Bedarf geholt und nicht in die GAIA-Datenbank kopiert; Zugangstoken sind verschlüsselt.",
+          "Für den gehosteten Dienst nennt die [Datenschutzerklärung](https://heygaia.io/privacy) die Weitergabe an KI-Anbieter; laut [Bedingungen](https://heygaia.io/terms) werden Inhalte verbundener Konten nicht zur Verbesserung genutzt. Direkt eingegebene Inhalte dürfen laut beiden Dokumenten zur Verbesserung des Dienstes genutzt werden.",
+          "Im Quellcode startet der [PostHog-Client](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) nur, wenn Token und Host gesetzt sind."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorum hat keinen Netzwerkverkehr einer selbst gehosteten Installation aufgezeichnet. Laut Nutzungsbedingungen regelt die PolyForm-Lizenz die selbst gehostete Nutzung des Codes.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: 'Was wir nicht überprüfen konnten',
-        items: [
-          '**Offline-Betrieb.** Ob eine eigene Instanz mit Ollama ohne Internet arbeitet, wurde nicht getestet.',
-          '**Weitere Telemetrie.** Gelesen wurde nur die Startbedingung des Analyseclients, nicht jede Komponente.',
-          '**Qualität.** Entwürfe, Sortierung und Browser-Aktionen sind hier ungeprüft.',
-        ],
+            type: "note",
+            text: "Mails und Kalender enthalten Daten anderer Personen: Prüfen Sie, was Sie verbinden dürfen, besonders beruflich. Dies ist keine Rechtsberatung."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: 'Wettbewerber und Alternativen',
+        title: "Wettbewerber und Alternativen",
         columns: [
-          'App',
-          'Plattformen',
-          'Preis / Lizenz',
-          'Hauptunterschied',
+          "App",
+          "Plattformen",
+          "Preis / Lizenz",
+          "Hauptunterschied"
         ],
         rows: [
           {
-            App: '[CowAgent](/de/power-local-llm/cowagent-review)',
-            Plattformen: 'macOS, Windows, Linux, Android, iOS',
-            'Preis / Lizenz': 'App kostenlos, Cloud kostenpflichtig / MIT',
-            Hauptunterschied: 'Agent mit Chat-Kanälen und Desktop-App',
+            App: "[CowAgent](/de/power-local-llm/cowagent-review)",
+            Plattformen: "macOS, Windows, Linux, Android, iOS",
+            "Preis / Lizenz": "App kostenlos, Cloud kostenpflichtig / MIT",
+            Hauptunterschied: "Agent mit Chat-Kanälen und Desktop-App"
           },
           {
-            App: '[Agentic Inbox](/de/power-local-llm/agentic-inbox-review)',
-            Plattformen: 'Web, im eigenen Cloudflare-Konto',
-            'Preis / Lizenz': 'Kostenlos / Apache-2.0',
-            Hauptunterschied: 'E-Mail-Client mit Agent zum Lesen und Entwerfen',
-          },
+            App: "[Agentic Inbox](/de/power-local-llm/agentic-inbox-review)",
+            Plattformen: "Web, im eigenen Cloudflare-Konto",
+            "Preis / Lizenz": "Kostenlos / Apache-2.0",
+            Hauptunterschied: "E-Mail-Client mit Agent zum Lesen und Entwerfen"
+          }
         ],
-        note: 'Aktuelle Bedingungen auf den Projektseiten prüfen; keines wurde gegen GAIA getestet.',
+        note: "Aktuelle Bedingungen stehen auf den Seiten der jeweiligen Projekte."
       },
       faq: {
-        id: 'faq',
-        title: 'Häufig gestellte Fragen',
+        id: "faq",
+        title: "Häufig gestellte Fragen",
         faqs: [
           {
-            q: 'Ist GAIA Open Source?',
-            a: 'Der Hersteller nennt es Open Source. Die Lizenz ist PolyForm Noncommercial und erlaubt nur nichtkommerzielle Zwecke; sie ist damit keine von der OSI anerkannte Open-Source-Lizenz.',
+            q: "Ist GAIA Open Source?",
+            a: "Der Hersteller nennt es so. Die Lizenz PolyForm Noncommercial erlaubt nur nichtkommerzielle Nutzung und ist daher keine OSI-anerkannte Open-Source-Lizenz."
           },
           {
-            q: 'Ist Self-Hosting wirklich kostenlos?',
-            a: 'Der Code ist für nichtkommerzielle Nutzung kostenlos; Modell-API, kostenpflichtige Integrationen und Hosting zahlen Sie selbst.',
+            q: "Ist Selbsthosting kostenlos?",
+            a: "Der Code ist für nichtkommerzielle Nutzung kostenlos; Modell-API, kostenpflichtige Integrationen und Hosting zahlen Sie selbst."
           },
           {
-            q: 'Gibt es eine Cloud-Version?',
-            a: 'Ja, einen kostenpflichtigen Pro-Tarif und ein Unternehmensangebot mit individuellem Preis.',
+            q: "Gibt es eine Cloud-Version?",
+            a: "Ja, einen Pro-Tarif für 30 US-Dollar im Monat, bei Jahreszahlung zwei Monate gratis, und ein Enterprise-Angebot."
           },
           {
-            q: 'Welche Version beschreibt diese Seite?',
-            a: 'API-Version 0.28.0 vom 8. Dezember 2026; das Repository ändert sich täglich, neuerer Code kann abweichen.',
-          },
-        ],
+            q: "Welche Version beschreibt diese Seite?",
+            a: "API-Version 0.28.0 vom 8. Dezember 2026; das Repository ändert sich täglich."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: 'Fazit',
-        content: 'GAIA ist ein breit angelegter Assistent für alle, die E-Mail, Kalender und Chat-Apps an einer Stelle bedienen lassen wollen und eine bezahlte Cloud oder einen selbst gepflegten Server akzeptieren. Weniger passend ist er für Firmen ohne Enterprise-Lizenz oder für alle, die keine externen Dienste zwischen Assistent und Konten wollen.',
+        id: "verdict",
+        title: "Fazit",
+        content: "GAIA lohnt sich, wenn ein Assistent Mail, Kalender und Chat-Apps übernehmen und Aufgaben selbst anstoßen soll. Der morgendliche Posteingangsdienst und das Selbsthosting mit Ollama sind die Stärken. Planen Sie ein Composio-Konto ein und holen Sie für Firmennutzung eine Enterprise-Lizenz."
       },
       sources: {
-        id: 'sources',
-        title: 'Quellen',
+        id: "sources",
+        title: "Quellen",
         items: [
-          '[GAIA-Repository und README](https://github.com/theexperiencecompany/gaia), gelesen am 25. Dezember 2026.',
-          '[Release api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0), 8. Dezember 2026.',
-          '[Self-Hosting-Anleitung](https://docs.heygaia.io/self-hosting/walkthrough), [KI-Modelle und Werkzeuge](https://docs.heygaia.io/self-hosting/ai-models-and-tools) und [Integrationen](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[Preise](https://heygaia.io/pricing), [Datenschutz](https://heygaia.io/privacy) und [Bedingungen](https://heygaia.io/terms).',
-          '[Quellcode des PostHog-Clients](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) und [Lizenz](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[Repository und README](https://github.com/theexperiencecompany/gaia) — Funktionen, Anforderungen, FAQ.",
+          "[Releases](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0, CLI 0.9.0, Desktop 0.10.0.",
+          "[Anleitung](https://docs.heygaia.io/self-hosting/walkthrough), [KI-Modelle](https://docs.heygaia.io/self-hosting/ai-models-and-tools) und [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — Einrichtung.",
+          "Doku zu [Wartung](https://docs.heygaia.io/self-hosting/maintenance) und [Desktop](https://docs.heygaia.io/self-hosting/desktop-app) — Backups und Grenzen.",
+          "[Preise](https://heygaia.io/pricing), [Datenschutz](https://heygaia.io/privacy) und [Bedingungen](https://heygaia.io/terms).",
+          "[PostHog-Quellcode](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) und [Lizenz](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: 'Weiterführende Artikel',
+        id: "related-reading",
+        title: "Weiterführende Artikel",
         items: [
-          '[CowAgent](/de/power-local-llm/cowagent-review) — ein persönlicher Agent mit Gedächtnis und Chat-Kanälen.',
-          '[Agentic Inbox](/de/power-local-llm/agentic-inbox-review) — ein selbst gehosteter E-Mail-Client mit KI-Agent.',
-          '[Verzeichnis lokaler LLM-Software](/de/directory) — der Katalog lokaler KI-Werkzeuge.',
-        ],
-      },
-    },
+          "[CowAgent](/de/power-local-llm/cowagent-review) — ein persönlicher Agent mit Gedächtnis und Chat-Kanälen.",
+          "[Agentic Inbox](/de/power-local-llm/agentic-inbox-review) — ein selbst gehosteter E-Mail-Client mit KI-Agent.",
+          "[Verzeichnis lokaler LLM-Software](/de/directory) — der Katalog lokaler KI-Werkzeuge."
+        ]
+      }
+    }
   },
   fr: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'Avis GAIA : Gmail auto-hébergé passe par Composio',
-    seoTitle: 'Avis GAIA : Gmail auto-hébergé passe par Composio',
-    intro: 'GAIA, de [The Experience Company](https://heygaia.io), est un assistant personnel qui trie le courrier, prépare les réunions et exécute des workflows, hébergé par l’éditeur ou sur votre serveur. Cet avis s’appuie sur le site officiel, la documentation et le dépôt, lus le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé GAIA.',
-    metaDescription: 'Avis GAIA : en auto-hébergement, Gmail et l’agenda passent par votre propre projet Composio, et la licence est réservée à l’usage non commercial.',
-    twitterDescription: 'Avis GAIA : assistant auto-hébergeable, connexions via Composio et licence non commerciale.',
-    audience: 'Celles et ceux qui veulent un assistant auto-hébergé pour le courrier et l’agenda et doivent connaître les services externes, la licence et le matériel nécessaires.',
-    readTime: '7 min de lecture',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "Avis GAIA : un assistant e-mail sur votre propre serveur",
+    seoTitle: "Avis GAIA : assistant e-mail à héberger chez soi",
+    intro: "GAIA, de [The Experience Company](https://heygaia.io), est un assistant personnel qui trie le courrier, prépare les réunions et exécute des automatisations, hébergé par l’éditeur ou chez vous. Cet avis couvre l’installation, la configuration requise, les modèles locaux, l’usage, les erreurs courantes, les flux de données, la licence et les alternatives, d’après le site, la documentation et le dépôt.",
+    metaDescription: "Avis GAIA : un assistant qui trie vos e-mails le matin, prépare des réponses et vos réunions, dans son cloud ou sur votre serveur. Installation.",
+    twitterDescription: "Avis GAIA : un assistant qui trie vos e-mails le matin, prépare des réponses et vos réunions, dans son cloud ou sur votre serveur. Installation.",
+    audience: "Celles et ceux qui veulent un assistant auto-hébergé pour le courrier et l’agenda et doivent connaître les services externes, la licence et le matériel nécessaires.",
+    readTime: "7 min de lecture",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia avis',
+    primaryTerm: "gaia avis",
     targetKeywords: [
-      'gaia avis',
-      'heygaia',
-      'assistant ia gaia',
-      'gaia auto-hébergé',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia vs chatgpt',
+      "gaia avis",
+      "heygaia",
+      "assistant ia gaia",
+      "gaia auto-hébergé",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia vs chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA est un assistant proactif de The Experience Company, utilisable en service payant ou auto-hébergé à des fins non commerciales.** **Un serveur personnel peut utiliser un modèle Ollama local, mais la connexion à Gmail ou à l’agenda passe par votre propre projet Composio.**',
+    leadAnswerBlock: "**GAIA est un assistant personnel qui, selon son éditeur, trie votre boîte chaque matin, enregistre des brouillons de réponse et vous prépare avant les réunions, dans le cloud de l’éditeur ou sur votre serveur.** L’auto-hébergement est gratuit pour un usage non commercial et peut utiliser un modèle Ollama local. Gmail et l’agenda se connectent via votre propre projet Composio.",
     quickAnswerTop: {
       fr: {
-        question: 'GAIA tourne-t-il entièrement sur votre machine ?',
-        answer: 'En partie. Serveur, base de données et fichiers tournent chez vous et le modèle peut être un Ollama local, mais les connexions comme Gmail utilisent Composio, un service externe.',
+        question: "GAIA peut-il tourner sur mon propre serveur ?",
+        answer: "Oui : GAIA s’auto-héberge sur un serveur Linux ou un Mac avec environ 8 Go de RAM et peut utiliser un modèle Ollama local.",
         bullets: [
-          'L’auto-hébergement demande environ 8 Go de RAM sur serveur Linux ou Mac.',
-          'Gratuit uniquement pour un usage non commercial.',
-          'L’offre Pro hébergée est affichée à 30 $ par mois.',
-          'L’exécution de code locale est désactivée par défaut.',
+          "Les connexions d’apps comme Gmail passent par votre projet Composio, un service externe.",
+          "L’auto-hébergement n’est gratuit que pour un usage non commercial ; les entreprises ont besoin d’une licence.",
+          "L’offre Pro hébergée est affichée à 30 dollars par mois.",
+          "L’exécution locale de code est désactivée tant que vous ne l’activez pas."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'Réponse rapide',
-        anchor: 'quick-answer',
+        label: "Réponse rapide",
+        anchor: "quick-answer"
       },
       {
-        label: 'Avant d’installer GAIA',
-        anchor: 'before-you-install',
+        label: "Où l’obtenir",
+        anchor: "get-it"
       },
       {
-        label: 'Qu’est-ce que GAIA ?',
-        anchor: 'what-is-gaia',
+        label: "Qu’est-ce que GAIA ?",
+        anchor: "what-is-gaia"
       },
       {
-        label: 'Où l’obtenir',
-        anchor: 'get-it',
+        label: "Installer et configurer GAIA",
+        anchor: "setup"
       },
       {
-        label: 'Prérequis',
-        anchor: 'requirements',
+        label: "Configuration requise",
+        anchor: "requirements"
       },
       {
-        label: 'Fonctions confirmées par les sources',
-        anchor: 'key-features',
+        label: "Prise en charge des modèles locaux",
+        anchor: "local-models"
       },
       {
-        label: 'Flux de données et confidentialité',
-        anchor: 'privacy',
+        label: "Exemples d’utilisation",
+        anchor: "usage"
       },
       {
-        label: 'Ce que nous n’avons pas pu vérifier',
-        anchor: 'who-should-not-use',
+        label: "Erreurs courantes",
+        anchor: "common-mistakes"
       },
       {
-        label: 'Concurrents et alternatives',
-        anchor: 'vs-alternatives',
+        label: "Flux de données et confidentialité",
+        anchor: "privacy"
       },
       {
-        label: 'Questions fréquentes',
-        anchor: 'faq',
+        label: "Concurrents et alternatives",
+        anchor: "vs-alternatives"
       },
       {
-        label: 'Verdict',
-        anchor: 'verdict',
+        label: "Questions fréquentes",
+        anchor: "faq"
       },
       {
-        label: 'Sources',
-        anchor: 'sources',
+        label: "Verdict",
+        anchor: "verdict"
       },
       {
-        label: 'À lire aussi',
-        anchor: 'related-reading',
+        label: "Sources",
+        anchor: "sources"
       },
+      {
+        label: "À lire aussi",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: 'Points clés',
+        id: "tldr",
+        title: "Points clés",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA est un assistant qui travaille dans votre courrier, agenda, tâches et autres applications, sur horaire ou sur événement.',
+            type: "one-sentence",
+            text: "GAIA est un assistant qui travaille dans votre courrier, agenda, tâches et autres applications, sur horaire ou sur événement."
           },
           {
-            type: 'plain-terms',
-            text: 'Vous reliez vos comptes et il prépare des points de situation et des brouillons, dans le cloud de l’éditeur ou sur votre serveur.',
-          },
+            type: "plain-terms",
+            text: "Vous reliez vos comptes et il prépare des points de situation et des brouillons, dans le cloud de l’éditeur ou sur votre serveur."
+          }
         ],
         items: [
-          'Maintenance : la dernière version de l’API est la 0.28.0 du 8 décembre 2026 et le dépôt a reçu des commits le 25 décembre 2026 ; aucun avertissement de projet abandonné.',
-          'Nom : à ne pas confondre avec le [GAIA d’AMD](/fr/power-local-llm/amd-gaia-review), un autre projet.',
-          'Licence : PolyForm Noncommercial 1.0.0 ; l’usage en entreprise demande une licence entreprise.',
-          'Éditeur : The Experience Company, Inc., société du Delaware, États-Unis.',
+          "Point fort : une fois Gmail connecté, GAIA trie chaque matin les nouveaux messages et enregistre des brouillons sans les envoyer, selon l’éditeur.",
+          "Aussi : briefings de réunion, automatisations en langage courant, mémoire modifiable, outils MCP et messageries.",
+          "Versions : API 0.28.0 et desktop 0.10.0 du 8 décembre 2026 ; dépôt mis à jour le 31 décembre 2026.",
+          "Licence : PolyForm Noncommercial 1.0.0.",
+          "Éditeur : The Experience Company, Inc., société du Delaware.",
+          "Ce n’est pas [GAIA d’AMD](/fr/power-local-llm/amd-gaia-review), un autre projet."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'Cet avis repose sur les pages de l’éditeur, la documentation, la licence et le dépôt, lus le 25 décembre 2026. PromptQuorum n’a pas exécuté GAIA : la qualité des brouillons et des automatisations n’est pas évaluée. Prix en dollars US ; les prix en France peuvent varier.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'Avant d’installer GAIA',
-        content: '**Avant d’installer, identifiez les services externes nécessaires et ce que permet la licence.**',
-        items: [
-          'Pas visible d’emblée : selon la [documentation des intégrations](https://docs.heygaia.io/self-hosting/composio-integrations), Gmail, l’agenda, Slack et d’autres exigent votre propre projet et clé Composio.',
-          'Limite connue : le [guide de l’app de bureau](https://docs.heygaia.io/self-hosting/desktop-app) indique que la connexion à votre serveur manquait dans la version citée ; vérifiez l’app actuelle ou passez par le navigateur.',
-          'Prudence : le [bac à sable local](https://docs.heygaia.io/self-hosting/ai-models-and-tools) facultatif exige la socket Docker, assimilée par la documentation à un accès root au serveur.',
-          'Alternatives : [CowAgent](/fr/power-local-llm/cowagent-review), agent sous licence MIT avec canaux de chat, ou [Agentic Inbox](/fr/power-local-llm/agentic-inbox-review) pour le courrier sur votre compte Cloudflare.',
-          'Ce que cette page ajoute : services externes, limite de licence et flux de données réunis.',
-        ],
-        note: 'Lu le 25 décembre 2026.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'Qu’est-ce que GAIA ?',
-        content: [
-          '**GAIA est un assistant qui se connecte à vos outils et agit seul : tri du courrier, brouillons de réponses, préparation de réunions et workflows.** Il conserve une mémoire que vous pouvez modifier, exporter ou effacer.',
-          'Outre l’app web, l’éditeur cite des apps de bureau et mobiles et un accès via WhatsApp, Telegram, Slack et Discord. Des serveurs MCP peuvent servir d’outils. Le code est sur [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia).',
-        ],
+            type: "note",
+            text: "Non testé par nous : PromptQuorum n’a ni installé ni exécuté GAIA. Les affirmations sur les fonctions et la confidentialité sont celles de l’éditeur."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: 'Où l’obtenir',
+        id: "get-it",
+        title: "Où l’obtenir",
         content: [
-          '**Utilisez le service hébergé ou installez un serveur avec une commande.**',
+          "**Utilisez le service hébergé ou installez votre serveur en une commande.**"
         ],
         columns: [
-          'Option',
-          'Comment l’obtenir',
+          "Option",
+          "Comment l’obtenir"
         ],
         rows: [
           {
-            Option: 'Auto-hébergement',
-            'Comment l’obtenir': 'curl -fsSL https://heygaia.io/install.sh | sh ([guide](https://docs.heygaia.io/self-hosting/walkthrough))',
+            Option: "Auto-hébergement",
+            "Comment l’obtenir": "curl -fsSL https://heygaia.io/install.sh | sh ([guide](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            Option: 'App de bureau',
-            'Comment l’obtenir': '[heygaia.io/download](https://heygaia.io/download) pour macOS, Windows et Linux (bêta selon le dépôt)',
+            Option: "App de bureau",
+            "Comment l’obtenir": "[heygaia.io/download](https://heygaia.io/download) pour macOS, Windows et Linux (bêta selon le dépôt)"
           },
           {
-            Option: 'Pro hébergé',
-            'Comment l’obtenir': '30 $ par mois ([tarifs](https://heygaia.io/pricing)) ; deux mois offerts en paiement annuel',
+            Option: "Pro hébergé",
+            "Comment l’obtenir": "30 $ par mois ([tarifs](https://heygaia.io/pricing)) ; deux mois offerts en paiement annuel"
           },
           {
-            Option: 'Site web',
-            'Comment l’obtenir': '[heygaia.io](https://heygaia.io)',
+            Option: "Site web",
+            "Comment l’obtenir": "[heygaia.io](https://heygaia.io)"
           },
           {
-            Option: 'Confidentialité',
-            'Comment l’obtenir': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            Option: "Confidentialité",
+            "Comment l’obtenir": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            Option: 'Licence',
-            'Comment l’obtenir': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            Option: "Licence",
+            "Comment l’obtenir": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            Option: 'Code source',
-            'Comment l’obtenir': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            Option: "Code source",
+            "Comment l’obtenir": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: 'Le script installe l’outil en ligne de commande GAIA puis, avec votre accord, Docker et le serveur. PromptQuorum ne l’a pas exécuté.',
+        note: "Le script installe Node.js et l’outil en ligne de commande GAIA, puis propose la configuration ; Docker est installé au besoin. Prix en dollars US ; les prix en France peuvent varier."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "Qu’est-ce que GAIA ?",
+        content: [
+          "**GAIA se connecte à vos outils et lance des tâches seul : tri du courrier, brouillons, briefings de réunion et automatisations.** Il tient une mémoire que vous pouvez modifier, exporter ou effacer.",
+          "Outre l’application web, l’éditeur cite des apps desktop et mobiles et l’accès par iMessage, WhatsApp, Telegram, Slack et Discord. Le code est sur [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "Installer et configurer GAIA",
+        content: "**Une commande installe la CLI et démarre le serveur.**",
+        numberedItems: [
+          "Sur un serveur Linux ou un Mac avec environ 8 Go de RAM, lancez `curl -fsSL https://heygaia.io/install.sh | sh` ([guide](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "Répondez oui à la configuration proposée, ou lancez `gaia up` ; Docker est installé au besoin.",
+          "Ouvrez le lien affiché (sur le serveur, http://localhost:3000) et créez le compte administrateur.",
+          "Ajoutez un fournisseur d’IA : clé OpenRouter, OpenAI ou Gemini, serveur compatible OpenAI ou Ollama local.",
+          "Pour Gmail ou l’agenda, créez un projet [Composio](https://composio.dev) et collez sa clé dans Settings, Integrations setup ([guide](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: 'Prérequis',
-        content: [
-          '**Environ 8 Go de RAM et un fournisseur d’IA suffisent pour commencer.**',
-        ],
-        columns: [
-          'Élément',
-          'Ce qu’indiquent les sources',
-        ],
-        rows: [
-          {
-            'Élément': 'Matériel',
-            'Ce qu’indiquent les sources': 'Serveur Linux ou Mac avec environ 8 Go de RAM, selon le README',
-          },
-          {
-            'Élément': 'Logiciel',
-            'Ce qu’indiquent les sources': 'Docker, installé par la commande s’il manque',
-          },
-          {
-            'Élément': 'Fournisseur d’IA',
-            'Ce qu’indiquent les sources': 'OpenAI, OpenRouter, Gemini, Ollama local ou serveur compatible OpenAI',
-          },
-          {
-            'Élément': 'Ollama sous Linux',
-            'Ce qu’indiquent les sources': 'Doit écouter au-delà de localhost pour le conteneur ; limitez l’accès par pare-feu',
-          },
-          {
-            'Élément': 'Connexions aux apps',
-            'Ce qu’indiquent les sources': 'Votre propre projet Composio',
-          },
-          {
-            'Élément': 'Exécution de code',
-            'Ce qu’indiquent les sources': 'Désactivée par défaut ; bac à sable local ou service cloud E2B',
-          },
-        ],
-        note: 'Les 8 Go concernent GAIA seul ; un modèle local demande de la mémoire en plus.',
-      },
-      features: {
-        id: 'key-features',
-        title: 'Fonctions confirmées par les sources',
-        content: [
-          '**Les points suivants viennent du README et de la documentation ; aucun n’a été testé.**',
-        ],
+        id: "requirements",
+        title: "Configuration requise",
+        content: "**Environ 8 Go de RAM et un fournisseur d’IA suffisent pour commencer.**",
         items: [
-          '**Tâches proactives.** Tri du courrier, briefs de réunion et rappels démarrent dès que l’outil concerné est relié.',
-          '**Workflows.** Automatisations décrites en langage courant, sur horaire ou événement.',
-          '**Outils sans clé.** La recherche web passe par DuckDuckGo et un navigateur sur votre serveur lit les pages ([doc](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**Voix.** Appels et mot d’activation sur l’appareil sont annoncés ; leur disponibilité en auto-hébergement n’a pas été vérifiée.',
-          '**Équipe.** Un administrateur peut inviter des membres qui partagent les clés d’IA.',
-        ],
+          "**Ordinateur :** serveur Linux ou Mac avec environ 8 Go de RAM.",
+          "**Mémoire :** le modèle d’embedding charge à lui seul environ 1,8 Go selon la [page de maintenance](https://docs.heygaia.io/self-hosting/maintenance).",
+          "**Logiciel :** Docker, installé par la commande au besoin.",
+          "**Modèle local :** demande de la mémoire en plus des 8 Go de GAIA.",
+          "**Connexions d’apps :** votre propre projet Composio."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Prise en charge des modèles locaux",
+        content: "**GAIA accepte un modèle Ollama local sans clé API ([modèles](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**Démarrer avec Ollama :** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**Adresse du conteneur :** la page de configuration renseigne `http://host.docker.internal:11434`.",
+          "**Linux :** lancez Ollama avec `OLLAMA_HOST=0.0.0.0 ollama serve` pour que le conteneur l’atteigne, et limitez l’accès par un pare-feu.",
+          "**Images :** seuls OpenRouter, Gemini, OpenAI et Cloudflare décrivent des images, selon la documentation.",
+          "**Autres serveurs :** toute API de style OpenAI s’ajoute comme fournisseur personnalisé."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Exemples d’utilisation",
+        items: [
+          "**Boîte mail :** « Résume mes e-mails non lus et prépare les réponses nécessaires. »",
+          "**Réunions :** avec l’agenda connecté, un briefing avant chaque réunion et un rappel dix minutes avant.",
+          "**Planification :** décrivez une automatisation en clair et lancez-la à 9 h en semaine ou à chaque nouveau message.",
+          "**Recherche et lecture :** DuckDuckGo et la lecture de pages sur votre serveur fonctionnent sans clé ([outils](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**Votre portable :** `gaia bridge` partage un dossier ou des outils locaux via une connexion sortante."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Erreurs courantes",
+        items: [
+          "**Oublier Composio :** sans votre projet, Gmail et l’agenda restent déconnectés en auto-hébergement ([guide](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**Supprimer les volumes Docker :** `docker system prune --volumes` ou `docker compose down -v` effacent utilisateurs, discussions et clés ([maintenance](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**Laisser les sauvegardes sans protection :** elles contiennent la clé qui protège vos clés d’IA.",
+          "**Activer le bac à sable de code à la légère :** il exige le socket Docker, qui équivaut au root selon la [documentation](https://docs.heygaia.io/self-hosting/ai-models-and-tools).",
+          "**Sauter une étape de mise à jour :** sans CLI 0.8.0, il faut passer par elle d’abord ([notes CLI 0.9.0](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**Compter sur l’app desktop pour joindre votre serveur :** le [guide desktop](https://docs.heygaia.io/self-hosting/desktop-app) dit que l’option manquait à la version citée (0.7.1) ; les [notes 0.10.0](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0) n’en parlent pas, le navigateur reste la voie sûre."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'Flux de données et confidentialité',
+        id: "privacy",
+        title: "Flux de données et confidentialité",
         content: [
-          '**En auto-hébergement, base et fichiers restent sur votre serveur, mais toutes les requêtes n’y restent pas.** Avec un modèle hébergé, les prompts partent chez ce fournisseur ; avec Composio, connexions et appels d’outils passent par Composio ; les clés de recherche et de bac à sable ajoutent d’autres services.',
-          'Pour le service hébergé, la [politique de confidentialité](https://heygaia.io/privacy) indique que les contenus soumis et données connectées sont partagés avec des fournisseurs de modèles, et que les contenus soumis peuvent servir à améliorer le service, hors contenus des comptes connectés.',
-          'Dans le code, le [client d’analyse PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) ne démarre que si un jeton de projet et un hôte sont configurés.',
+          "**L’auto-hébergement garde base et fichiers chez vous, mais les modèles hébergés et les connexions d’apps reçoivent toujours des données.**"
+        ],
+        items: [
+          "Avec un modèle hébergé, les prompts vont au fournisseur ; les connexions et appels d’outils passent par Composio. Des clés facultatives de recherche et de bac à sable, comme Tavily ou E2B, ajoutent d’autres services.",
+          "Selon l’éditeur, le contenu des e-mails, événements et documents est récupéré au besoin sans être copié dans la base, et les jetons sont chiffrés.",
+          "Pour le service hébergé, la [politique de confidentialité](https://heygaia.io/privacy) indique un partage avec des fournisseurs d’IA ; les [conditions](https://heygaia.io/terms) disent que le contenu des comptes connectés ne sert pas à améliorer le service. Selon ces deux documents, le contenu que vous saisissez directement peut servir à améliorer le service.",
+          "Dans le code, le [client PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) ne démarre que si jeton et hôte sont configurés."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorum n’a pas capturé le trafic d’une installation auto-hébergée. Selon les conditions, l’usage auto-hébergé du code relève de la licence PolyForm.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: 'Ce que nous n’avons pas pu vérifier',
-        items: [
-          '**Hors ligne.** Nous n’avons pas testé si une instance avec Ollama fonctionne sans internet.',
-          '**Autre télémétrie.** Seule la condition de démarrage du client d’analyse a été lue.',
-          '**Qualité.** Brouillons, tri et actions dans le navigateur ne sont pas vérifiés.',
-        ],
+            type: "note",
+            text: "Vos e-mails et agendas contiennent des données de tiers : vérifiez ce que vous pouvez connecter, surtout au travail. Ceci n’est pas un conseil juridique."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: 'Concurrents et alternatives',
+        title: "Concurrents et alternatives",
         columns: [
-          'Application',
-          'Plateformes',
-          'Prix / licence',
-          'Différence principale',
+          "Application",
+          "Plateformes",
+          "Prix / licence",
+          "Différence principale"
         ],
         rows: [
           {
-            Application: '[CowAgent](/fr/power-local-llm/cowagent-review)',
-            Plateformes: 'macOS, Windows, Linux, Android, iOS',
-            'Prix / licence': 'App gratuite, cloud payant / MIT',
-            'Différence principale': 'Agent avec canaux de chat et app de bureau',
+            Application: "[CowAgent](/fr/power-local-llm/cowagent-review)",
+            Plateformes: "macOS, Windows, Linux, Android, iOS",
+            "Prix / licence": "App gratuite, cloud payant / MIT",
+            "Différence principale": "Agent avec canaux de chat et app de bureau"
           },
           {
-            Application: '[Agentic Inbox](/fr/power-local-llm/agentic-inbox-review)',
-            Plateformes: 'Web, sur votre compte Cloudflare',
-            'Prix / licence': 'Gratuit / Apache-2.0',
-            'Différence principale': 'Client mail avec agent qui lit et rédige',
-          },
+            Application: "[Agentic Inbox](/fr/power-local-llm/agentic-inbox-review)",
+            Plateformes: "Web, sur votre compte Cloudflare",
+            "Prix / licence": "Gratuit / Apache-2.0",
+            "Différence principale": "Client mail avec agent qui lit et rédige"
+          }
         ],
-        note: 'Vérifiez les conditions à jour sur chaque projet ; aucun n’a été testé face à GAIA.',
+        note: "Les conditions actuelles figurent sur la page de chaque projet."
       },
       faq: {
-        id: 'faq',
-        title: 'Questions fréquentes',
+        id: "faq",
+        title: "Questions fréquentes",
         faqs: [
           {
-            q: 'GAIA est-il open source ?',
-            a: 'L’éditeur le présente ainsi. La licence PolyForm Noncommercial limite l’usage au non commercial : ce n’est donc pas une licence open source approuvée par l’OSI.',
+            q: "GAIA est-il open source ?",
+            a: "L’éditeur le dit. La licence PolyForm Noncommercial limite l’usage au non commercial : ce n’est donc pas une licence approuvée par l’OSI."
           },
           {
-            q: 'L’auto-hébergement est-il vraiment gratuit ?',
-            a: 'Le code est gratuit pour un usage non commercial ; vous payez l’API du modèle, les intégrations payantes et l’hébergement.',
+            q: "L’auto-hébergement est-il gratuit ?",
+            a: "Le code est gratuit pour un usage non commercial ; API de modèles, intégrations payantes et hébergement restent à votre charge."
           },
           {
-            q: 'Existe-t-il une version cloud ?',
-            a: 'Oui, une offre Pro payante et une offre entreprise sur devis.',
+            q: "Existe-t-il une version cloud ?",
+            a: "Oui, une offre Pro à 30 dollars par mois, deux mois offerts en annuel, et une offre entreprise."
           },
           {
-            q: 'Quelle version cette page décrit-elle ?',
-            a: 'La version 0.28.0 de l’API du 8 décembre 2026 ; le dépôt change chaque jour.',
-          },
-        ],
+            q: "Quelle version décrit cette page ?",
+            a: "La version API 0.28.0 du 8 décembre 2026 ; le dépôt change chaque jour."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: 'Verdict',
-        content: 'GAIA est un assistant large pour qui veut gérer courrier, agenda et messageries au même endroit et accepte un cloud payant ou un serveur à entretenir. Il convient mal à une entreprise sans licence dédiée, ou à qui ne veut aucun service externe entre l’assistant et ses comptes.',
+        id: "verdict",
+        title: "Verdict",
+        content: "GAIA vaut l’installation si vous voulez qu’un assistant gère courrier, agenda et messageries et lance des tâches seul. Le tri matinal et l’auto-hébergement avec Ollama sont ses points forts. Prévoyez un compte Composio et, en entreprise, une licence adaptée."
       },
       sources: {
-        id: 'sources',
-        title: 'Sources',
+        id: "sources",
+        title: "Sources",
         items: [
-          '[Dépôt et README de GAIA](https://github.com/theexperiencecompany/gaia), lus le 25 décembre 2026.',
-          '[Version api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0), 8 décembre 2026.',
-          '[Guide d’auto-hébergement](https://docs.heygaia.io/self-hosting/walkthrough), [modèles et outils](https://docs.heygaia.io/self-hosting/ai-models-and-tools) et [intégrations](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[Tarifs](https://heygaia.io/pricing), [confidentialité](https://heygaia.io/privacy) et [conditions](https://heygaia.io/terms).',
-          '[Code du client PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) et [licence](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[Dépôt et README](https://github.com/theexperiencecompany/gaia) — fonctions, prérequis, FAQ.",
+          "[Versions](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0, CLI 0.9.0, desktop 0.10.0.",
+          "[Guide](https://docs.heygaia.io/self-hosting/walkthrough), [modèles](https://docs.heygaia.io/self-hosting/ai-models-and-tools) et [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — installation.",
+          "Docs [maintenance](https://docs.heygaia.io/self-hosting/maintenance) et [desktop](https://docs.heygaia.io/self-hosting/desktop-app) — sauvegardes et limites.",
+          "[Tarifs](https://heygaia.io/pricing), [confidentialité](https://heygaia.io/privacy) et [conditions](https://heygaia.io/terms).",
+          "[Code PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) et [licence](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: 'À lire aussi',
+        id: "related-reading",
+        title: "À lire aussi",
         items: [
-          '[CowAgent](/fr/power-local-llm/cowagent-review) — un agent personnel avec mémoire et canaux de chat.',
-          '[Agentic Inbox](/fr/power-local-llm/agentic-inbox-review) — un client mail auto-hébergé avec agent d’IA.',
-          '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue des outils d’IA locale.',
-        ],
-      },
-    },
+          "[CowAgent](/fr/power-local-llm/cowagent-review) — un agent personnel avec mémoire et canaux de chat.",
+          "[Agentic Inbox](/fr/power-local-llm/agentic-inbox-review) — un client mail auto-hébergé avec agent d’IA.",
+          "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue des outils d’IA locale."
+        ]
+      }
+    }
   },
   es: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'Reseña de GAIA: Gmail autoalojado pasa por Composio',
-    seoTitle: 'Reseña de GAIA: Gmail autoalojado pasa por Composio',
-    intro: 'GAIA, de [The Experience Company](https://heygaia.io), es un asistente personal que clasifica el correo, prepara reuniones y ejecuta flujos de trabajo, alojado por el fabricante o en tu servidor. Esta reseña se basa en el sitio oficial, la documentación y el repositorio, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado GAIA.',
-    metaDescription: 'Reseña de GAIA: en tu propio servidor, Gmail y Calendar se conectan con tu proyecto de Composio y la licencia solo permite uso no comercial.',
-    twitterDescription: 'Reseña de GAIA: asistente autoalojable, conexiones vía Composio y licencia no comercial.',
-    audience: 'Quienes quieren un asistente autoalojado para correo y calendario y necesitan saber qué servicios externos, licencia y hardware intervienen.',
-    readTime: '7 min de lectura',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "Reseña de GAIA: asistente de correo en tu propio servidor",
+    seoTitle: "Reseña de GAIA: asistente de correo autoalojable",
+    intro: "GAIA, de [The Experience Company](https://heygaia.io), es un asistente personal que clasifica el correo, prepara reuniones y ejecuta flujos, alojado por el desarrollador o en tu servidor. Esta reseña cubre instalación, requisitos, modelos locales, uso, errores comunes, flujo de datos, licencia y alternativas, según el sitio, la documentación y el repositorio.",
+    metaDescription: "Reseña de GAIA: un asistente que ordena el correo cada mañana, redacta respuestas y prepara reuniones, en su nube o en tu servidor. Instalación.",
+    twitterDescription: "Reseña de GAIA: un asistente que ordena el correo cada mañana, redacta respuestas y prepara reuniones, en su nube o en tu servidor. Instalación.",
+    audience: "Quienes quieren un asistente autoalojado para correo y calendario y necesitan saber qué servicios externos, licencia y hardware intervienen.",
+    readTime: "7 min de lectura",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia reseña',
+    primaryTerm: "gaia reseña",
     targetKeywords: [
-      'gaia reseña',
-      'heygaia',
-      'asistente ia gaia',
-      'gaia autoalojado',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia vs chatgpt',
+      "gaia reseña",
+      "heygaia",
+      "asistente ia gaia",
+      "gaia autoalojado",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia vs chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA es un asistente proactivo de The Experience Company que se usa como servicio de pago o autoalojado con fines no comerciales.** **Un servidor propio puede usar un modelo local de Ollama, pero conectar Gmail o Calendar pasa por tu propio proyecto de Composio.**',
+    leadAnswerBlock: "**GAIA es un asistente personal que, según su desarrollador, clasifica tu bandeja cada mañana, guarda borradores de respuesta y te pone al día antes de las reuniones, en la nube del desarrollador o en tu servidor.** El autoalojamiento es gratis para uso no comercial y puede usar un modelo local de Ollama. Gmail y Calendar se conectan con tu propio proyecto de Composio.",
     quickAnswerTop: {
       es: {
-        question: '¿Puede GAIA ejecutarse por completo en tu equipo?',
-        answer: 'En parte. El servidor, la base de datos y los archivos corren en tu hardware y el modelo puede ser un Ollama local, pero conexiones como Gmail usan Composio, un servicio externo.',
+        question: "¿Puede GAIA funcionar en mi propio servidor?",
+        answer: "Sí: GAIA se autoaloja en un servidor Linux o un Mac con unos 8 GB de RAM y puede usar un modelo local de Ollama.",
         bullets: [
-          'El autoalojamiento pide unos 8 GB de RAM en servidor Linux o Mac.',
-          'Gratis solo para uso no comercial.',
-          'El plan Pro alojado figura a 30 $ al mes.',
-          'La ejecución local de código está desactivada por defecto.',
+          "Las conexiones como Gmail pasan por tu proyecto de Composio, un servicio externo.",
+          "El autoalojamiento solo es gratis para uso no comercial; las empresas necesitan licencia.",
+          "El plan Pro alojado figura a 30 dólares al mes.",
+          "La ejecución local de código está apagada hasta que la actives."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'Respuesta rápida',
-        anchor: 'quick-answer',
+        label: "Respuesta rápida",
+        anchor: "quick-answer"
       },
       {
-        label: 'Antes de instalar GAIA',
-        anchor: 'before-you-install',
+        label: "Dónde conseguirlo",
+        anchor: "get-it"
       },
       {
-        label: '¿Qué es GAIA?',
-        anchor: 'what-is-gaia',
+        label: "¿Qué es GAIA?",
+        anchor: "what-is-gaia"
       },
       {
-        label: 'Dónde conseguirlo',
-        anchor: 'get-it',
+        label: "Instalar y configurar GAIA",
+        anchor: "setup"
       },
       {
-        label: 'Requisitos',
-        anchor: 'requirements',
+        label: "Requisitos",
+        anchor: "requirements"
       },
       {
-        label: 'Funciones confirmadas por las fuentes',
-        anchor: 'key-features',
+        label: "Soporte de modelos locales",
+        anchor: "local-models"
       },
       {
-        label: 'Flujo de datos y privacidad',
-        anchor: 'privacy',
+        label: "Ejemplos de uso",
+        anchor: "usage"
       },
       {
-        label: 'Lo que no pudimos verificar',
-        anchor: 'who-should-not-use',
+        label: "Errores comunes",
+        anchor: "common-mistakes"
       },
       {
-        label: 'Competidores y alternativas',
-        anchor: 'vs-alternatives',
+        label: "Flujo de datos y privacidad",
+        anchor: "privacy"
       },
       {
-        label: 'Preguntas frecuentes',
-        anchor: 'faq',
+        label: "Competidores y alternativas",
+        anchor: "vs-alternatives"
       },
       {
-        label: 'Veredicto',
-        anchor: 'verdict',
+        label: "Preguntas frecuentes",
+        anchor: "faq"
       },
       {
-        label: 'Fuentes',
-        anchor: 'sources',
+        label: "Veredicto",
+        anchor: "verdict"
       },
       {
-        label: 'Lecturas relacionadas',
-        anchor: 'related-reading',
+        label: "Fuentes",
+        anchor: "sources"
       },
+      {
+        label: "Lecturas relacionadas",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: 'Puntos clave',
+        id: "tldr",
+        title: "Puntos clave",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA es un asistente que trabaja dentro de tu correo, calendario, tareas y otras apps y puede actuar por horario o por eventos.',
+            type: "one-sentence",
+            text: "GAIA es un asistente que trabaja dentro de tu correo, calendario, tareas y otras apps y puede actuar por horario o por eventos."
           },
           {
-            type: 'plain-terms',
-            text: 'Conectas tus cuentas y prepara resúmenes y borradores, en la nube del fabricante o en tu servidor.',
-          },
+            type: "plain-terms",
+            text: "Conectas tus cuentas y prepara resúmenes y borradores, en la nube del fabricante o en tu servidor."
+          }
         ],
         items: [
-          'Mantenimiento: la última versión de la API es la 0.28.0, del 8 de diciembre de 2026, y el repositorio tuvo commits el 25 de diciembre de 2026; no aplica aviso de proyecto abandonado.',
-          'Nombre: no es el [GAIA de AMD](/es/power-local-llm/amd-gaia-review), que es otro proyecto.',
-          'Licencia: PolyForm Noncommercial 1.0.0; usarlo en una empresa requiere licencia enterprise.',
-          'Fabricante: The Experience Company, Inc., sociedad de Delaware, Estados Unidos.',
+          "Lo destacado: al conectar Gmail, GAIA clasifica cada mañana el correo nuevo y guarda borradores sin enviarlos, según el desarrollador.",
+          "Además: informes antes de reuniones, flujos en lenguaje corriente, memoria editable, herramientas MCP y apps de chat.",
+          "Versiones: API 0.28.0 y escritorio 0.10.0 del 8 de diciembre de 2026; el repositorio se actualizó el 31 de diciembre de 2026.",
+          "Licencia: PolyForm Noncommercial 1.0.0.",
+          "Desarrollador: The Experience Company, Inc., sociedad de Delaware.",
+          "No es [GAIA de AMD](/es/power-local-llm/amd-gaia-review), que es otro proyecto."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'Esta reseña se apoya en las páginas del fabricante, la documentación, la licencia y el repositorio, leídos el 25 de diciembre de 2026. PromptQuorum no ha ejecutado GAIA, así que no evalúa la calidad de borradores ni automatizaciones. Los precios en tu país pueden variar según impuestos locales.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'Antes de instalar GAIA',
-        content: '**Antes de instalar, identifica los servicios externos necesarios y lo que permite la licencia.**',
-        items: [
-          'No se ve de entrada: según la [documentación de integraciones](https://docs.heygaia.io/self-hosting/composio-integrations), Gmail, Calendar, Slack y otras apps necesitan tu propio proyecto y clave de Composio.',
-          'Límite conocido: la [guía de escritorio](https://docs.heygaia.io/self-hosting/desktop-app) dice que conectar la app a tu servidor faltaba en la versión que cita; comprueba la actual o usa el navegador.',
-          'Cuidado: el [entorno local de código](https://docs.heygaia.io/self-hosting/ai-models-and-tools), opcional, necesita el socket de Docker, que la documentación equipara a acceso root al servidor.',
-          'Alternativas: [CowAgent](/es/power-local-llm/cowagent-review), agente con licencia MIT y canales de chat, o [Agentic Inbox](/es/power-local-llm/agentic-inbox-review) para correo en tu cuenta de Cloudflare.',
-          'Lo que aporta esta página: servicios externos, límite de licencia y flujo de datos en un solo sitio.',
-        ],
-        note: 'Leído el 25 de diciembre de 2026.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: '¿Qué es GAIA?',
-        content: [
-          '**GAIA es un asistente que se conecta a tus herramientas y actúa solo: clasifica correo, redacta respuestas, prepara reuniones y ejecuta flujos.** Mantiene una memoria que puedes editar, exportar o borrar.',
-          'Además de la web, el fabricante cita apps de escritorio y móvil y acceso por WhatsApp, Telegram, Slack y Discord. Se pueden añadir servidores MCP. El código está en [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia).',
-        ],
+            type: "note",
+            text: "Sin prueba propia: PromptQuorum no ha instalado ni ejecutado GAIA. Lo dicho sobre funciones y privacidad es afirmación del desarrollador."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: 'Dónde conseguirlo',
+        id: "get-it",
+        title: "Dónde conseguirlo",
         content: [
-          '**Usa el servicio alojado o instala un servidor con un comando.**',
+          "**Usa el servicio alojado o instala tu propio servidor con un comando.**"
         ],
         columns: [
-          'Opción',
-          'Cómo conseguirlo',
+          "Opción",
+          "Cómo conseguirlo"
         ],
         rows: [
           {
-            'Opción': 'Autoalojado',
-            'Cómo conseguirlo': 'curl -fsSL https://heygaia.io/install.sh | sh ([guía](https://docs.heygaia.io/self-hosting/walkthrough))',
+            "Opción": "Autoalojado",
+            "Cómo conseguirlo": "curl -fsSL https://heygaia.io/install.sh | sh ([guía](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            'Opción': 'App de escritorio',
-            'Cómo conseguirlo': '[heygaia.io/download](https://heygaia.io/download) para macOS, Windows y Linux (beta según el repositorio)',
+            "Opción": "App de escritorio",
+            "Cómo conseguirlo": "[heygaia.io/download](https://heygaia.io/download) para macOS, Windows y Linux (beta según el repositorio)"
           },
           {
-            'Opción': 'Pro alojado',
-            'Cómo conseguirlo': '30 $ al mes ([precios](https://heygaia.io/pricing)); dos meses gratis al pagar por año',
+            "Opción": "Pro alojado",
+            "Cómo conseguirlo": "30 $ al mes ([precios](https://heygaia.io/pricing)); dos meses gratis al pagar por año"
           },
           {
-            'Opción': 'Sitio web',
-            'Cómo conseguirlo': '[heygaia.io](https://heygaia.io)',
+            "Opción": "Sitio web",
+            "Cómo conseguirlo": "[heygaia.io](https://heygaia.io)"
           },
           {
-            'Opción': 'Política de privacidad',
-            'Cómo conseguirlo': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            "Opción": "Política de privacidad",
+            "Cómo conseguirlo": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            'Opción': 'Licencia',
-            'Cómo conseguirlo': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            "Opción": "Licencia",
+            "Cómo conseguirlo": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            'Opción': 'Código fuente',
-            'Cómo conseguirlo': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            "Opción": "Código fuente",
+            "Cómo conseguirlo": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: 'El script instala la herramienta de línea de comandos de GAIA y, si aceptas, Docker y el servidor. PromptQuorum no lo ha ejecutado.',
+        note: "El script instala Node.js y la herramienta de línea de comandos de GAIA y pregunta si configurarla; instala Docker si falta. Los precios en tu país pueden variar según impuestos locales."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "¿Qué es GAIA?",
+        content: [
+          "**GAIA se conecta a tus herramientas e inicia tareas por sí solo: ordena el correo, redacta respuestas, prepara reuniones y ejecuta flujos.** Mantiene una memoria que puedes editar, exportar o borrar.",
+          "Además de la web, el desarrollador cita apps de escritorio y móvil y chat por iMessage, WhatsApp, Telegram, Slack y Discord. El código está en [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "Instalar y configurar GAIA",
+        content: "**Un comando instala la CLI y arranca el servidor.**",
+        numberedItems: [
+          "En un servidor Linux o un Mac con unos 8 GB de RAM, ejecuta `curl -fsSL https://heygaia.io/install.sh | sh` ([guía](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "Responde que sí a la configuración o ejecuta `gaia up`; Docker se instala si falta.",
+          "Abre el enlace que aparece (en el servidor, http://localhost:3000) y crea la cuenta de administrador.",
+          "Añade un proveedor de IA: clave de OpenRouter, OpenAI o Gemini, un servidor compatible con OpenAI o un Ollama local.",
+          "Para Gmail o Calendar, crea un proyecto en [Composio](https://composio.dev) y pega su clave en Settings, Integrations setup ([guía](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: 'Requisitos',
-        content: [
-          '**Bastan unos 8 GB de RAM y un proveedor de IA para empezar.**',
-        ],
-        columns: [
-          'Aspecto',
-          'Lo que dicen las fuentes',
-        ],
-        rows: [
-          {
-            Aspecto: 'Hardware',
-            'Lo que dicen las fuentes': 'Servidor Linux o Mac con unos 8 GB de RAM, según el README',
-          },
-          {
-            Aspecto: 'Software',
-            'Lo que dicen las fuentes': 'Docker, que instala el comando si falta',
-          },
-          {
-            Aspecto: 'Proveedor de IA',
-            'Lo que dicen las fuentes': 'OpenAI, OpenRouter, Gemini, Ollama local o un servidor compatible con OpenAI',
-          },
-          {
-            Aspecto: 'Ollama en Linux',
-            'Lo que dicen las fuentes': 'Debe escuchar más allá de localhost para el contenedor; limita el acceso con un cortafuegos',
-          },
-          {
-            Aspecto: 'Conexiones con apps',
-            'Lo que dicen las fuentes': 'Tu propio proyecto de Composio',
-          },
-          {
-            Aspecto: 'Ejecución de código',
-            'Lo que dicen las fuentes': 'Desactivada por defecto; entorno local o el servicio en la nube E2B',
-          },
-        ],
-        note: 'Los 8 GB son para GAIA; un modelo local necesita memoria adicional.',
-      },
-      features: {
-        id: 'key-features',
-        title: 'Funciones confirmadas por las fuentes',
-        content: [
-          '**Los siguientes puntos salen del README y la documentación; no se ha probado ninguno.**',
-        ],
+        id: "requirements",
+        title: "Requisitos",
+        content: "**Bastan unos 8 GB de RAM y un proveedor de IA para empezar.**",
         items: [
-          '**Tareas proactivas.** La clasificación del correo, los resúmenes y recordatorios empiezan al conectar la herramienta.',
-          '**Flujos de trabajo.** Automatizaciones en lenguaje natural, por horario o por evento.',
-          '**Herramientas sin clave.** La búsqueda usa DuckDuckGo y un navegador en tu servidor lee las páginas ([documentación](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**Voz.** Se anuncian llamadas y palabra de activación en el dispositivo; no se verificó su disponibilidad autoalojada.',
-          '**Equipo.** Un administrador puede invitar miembros que comparten las claves de IA.',
-        ],
+          "**Equipo:** servidor Linux o Mac con unos 8 GB de RAM.",
+          "**Memoria:** solo el modelo de embeddings carga unos 1,8 GB según la [página de mantenimiento](https://docs.heygaia.io/self-hosting/maintenance).",
+          "**Software:** Docker, que instala el comando si falta.",
+          "**Modelo local:** necesita memoria aparte de los 8 GB de GAIA.",
+          "**Conexiones:** tu propio proyecto de Composio."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Soporte de modelos locales",
+        content: "**GAIA admite un modelo local de Ollama sin clave API ([modelos](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**Arrancar con Ollama:** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**Dirección del contenedor:** la página de configuración rellena `http://host.docker.internal:11434`.",
+          "**Linux:** inicia Ollama con `OLLAMA_HOST=0.0.0.0 ollama serve` para que el contenedor lo alcance y limita el acceso con un cortafuegos.",
+          "**Imágenes:** según la documentación, solo OpenRouter, Gemini, OpenAI y Cloudflare describen imágenes.",
+          "**Otros servidores:** cualquier API tipo OpenAI se añade como proveedor propio."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Ejemplos de uso",
+        items: [
+          "**Correo:** «Resume mis correos sin leer y redacta las respuestas necesarias».",
+          "**Reuniones:** con el calendario conectado, un resumen antes de cada una y un aviso diez minutos antes.",
+          "**Horarios:** describe un flujo en lenguaje normal y ejecútalo a las 9 los días laborables o al llegar un correo.",
+          "**Búsqueda y lectura:** DuckDuckGo y la lectura de páginas en tu servidor funcionan sin claves ([herramientas](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**Tu portátil:** `gaia bridge` comparte una carpeta o herramientas locales por una conexión saliente."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Errores comunes",
+        items: [
+          "**Omitir Composio:** sin tu proyecto, Gmail y Calendar quedan sin conectar en tu servidor ([guía](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**Borrar volúmenes de Docker:** `docker system prune --volumes` o `docker compose down -v` eliminan usuarios, chats y claves ([mantenimiento](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**Dejar copias sin proteger:** una copia contiene la clave que protege tus claves de IA.",
+          "**Activar la sandbox de código a la ligera:** necesita el socket de Docker, equivalente a root según la [documentación](https://docs.heygaia.io/self-hosting/ai-models-and-tools).",
+          "**Saltarse un paso al actualizar:** sin CLI 0.8.0 hay que pasar primero por ella ([notas de CLI 0.9.0](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**Esperar que la app de escritorio llegue a tu servidor:** la [guía de escritorio](https://docs.heygaia.io/self-hosting/desktop-app) dice que la opción no estaba en la versión citada (0.7.1); las [notas 0.10.0](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0) no la mencionan, así que el navegador es lo seguro."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'Flujo de datos y privacidad',
+        id: "privacy",
+        title: "Flujo de datos y privacidad",
         content: [
-          '**Al autoalojar, la base de datos y los archivos quedan en tu servidor, pero no todas las peticiones.** Con un modelo alojado, los prompts van a ese proveedor; con Composio, las conexiones y llamadas pasan por Composio; las claves de búsqueda y entorno añaden más servicios.',
-          'Para el servicio alojado, la [política de privacidad](https://heygaia.io/privacy) dice que el contenido enviado y los datos conectados se comparten con proveedores de modelos, y que el contenido que envías puede usarse para mejorar el servicio, salvo el de cuentas conectadas.',
-          'En el código, el [cliente de analítica PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) solo arranca si se configuran un token de proyecto y un host.',
+          "**Autoalojar deja base de datos y archivos en tu servidor, pero los modelos alojados y las conexiones de apps siguen recibiendo datos.**"
+        ],
+        items: [
+          "Con un modelo alojado, los prompts van a ese proveedor; las conexiones y llamadas a herramientas pasan por Composio. Las claves opcionales de búsqueda y sandbox, como Tavily o E2B, añaden más servicios.",
+          "Según el desarrollador, correos, eventos y documentos se consultan cuando hacen falta y no se copian en la base; los tokens van cifrados.",
+          "Para el servicio alojado, la [política de privacidad](https://heygaia.io/privacy) indica que se comparten contenidos con proveedores de IA; los [términos](https://heygaia.io/terms) dicen que lo de cuentas conectadas no se usa para mejorar el servicio. Según ambos documentos, el contenido que envías directamente puede usarse para mejorar el servicio.",
+          "En el código, el [cliente PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) solo arranca si hay token y host configurados."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorum no capturó el tráfico de una instalación propia. Según los términos, el uso autoalojado del código se rige por la licencia PolyForm.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: 'Lo que no pudimos verificar',
-        items: [
-          '**Sin conexión.** No se probó si una instancia con Ollama funciona sin internet.',
-          '**Otra telemetría.** Solo se leyó la condición de arranque del cliente de analítica.',
-          '**Calidad.** Borradores, clasificación y acciones en navegador no se han verificado.',
-        ],
+            type: "note",
+            text: "Tu correo y calendario contienen datos de otras personas: revisa qué puedes conectar, sobre todo en el trabajo. Esto no es asesoramiento legal."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: 'Competidores y alternativas',
+        title: "Competidores y alternativas",
         columns: [
-          'Aplicación',
-          'Plataformas',
-          'Precio / licencia',
-          'Diferencia clave',
+          "Aplicación",
+          "Plataformas",
+          "Precio / licencia",
+          "Diferencia clave"
         ],
         rows: [
           {
-            'Aplicación': '[CowAgent](/es/power-local-llm/cowagent-review)',
-            Plataformas: 'macOS, Windows, Linux, Android, iOS',
-            'Precio / licencia': 'App gratis, nube de pago / MIT',
-            'Diferencia clave': 'Agente con canales de chat y app de escritorio',
+            "Aplicación": "[CowAgent](/es/power-local-llm/cowagent-review)",
+            Plataformas: "macOS, Windows, Linux, Android, iOS",
+            "Precio / licencia": "App gratis, nube de pago / MIT",
+            "Diferencia clave": "Agente con canales de chat y app de escritorio"
           },
           {
-            'Aplicación': '[Agentic Inbox](/es/power-local-llm/agentic-inbox-review)',
-            Plataformas: 'Web, en tu cuenta de Cloudflare',
-            'Precio / licencia': 'Gratis / Apache-2.0',
-            'Diferencia clave': 'Cliente de correo con agente que lee y redacta',
-          },
+            "Aplicación": "[Agentic Inbox](/es/power-local-llm/agentic-inbox-review)",
+            Plataformas: "Web, en tu cuenta de Cloudflare",
+            "Precio / licencia": "Gratis / Apache-2.0",
+            "Diferencia clave": "Cliente de correo con agente que lee y redacta"
+          }
         ],
-        note: 'Comprueba las condiciones actuales en cada proyecto; ninguno se ha probado frente a GAIA.',
+        note: "Consulta las condiciones actuales en la página de cada proyecto."
       },
       faq: {
-        id: 'faq',
-        title: 'Preguntas frecuentes',
+        id: "faq",
+        title: "Preguntas frecuentes",
         faqs: [
           {
-            q: '¿Es GAIA de código abierto?',
-            a: 'El fabricante lo llama así. La licencia PolyForm Noncommercial limita el uso a fines no comerciales, por lo que no es una licencia de código abierto aprobada por la OSI.',
+            q: "¿GAIA es de código abierto?",
+            a: "El desarrollador lo llama así. La licencia PolyForm Noncommercial limita el uso a fines no comerciales, así que no es una licencia aprobada por la OSI."
           },
           {
-            q: '¿De verdad es gratis autoalojarlo?',
-            a: 'El código es gratis para uso no comercial; pagas la API del modelo, las integraciones de pago y el alojamiento.',
+            q: "¿Es gratis autoalojarlo?",
+            a: "El código es gratis para uso no comercial; la API de modelos, las integraciones de pago y el alojamiento corren de tu cuenta."
           },
           {
-            q: '¿Hay versión en la nube?',
-            a: 'Sí, un plan Pro de pago y una oferta para empresas con precio a medida.',
+            q: "¿Hay versión en la nube?",
+            a: "Sí, un plan Pro a 30 dólares al mes, con dos meses gratis al pagar anual, y una oferta para empresas."
           },
           {
-            q: '¿Qué versión describe esta página?',
-            a: 'La versión 0.28.0 de la API, del 8 de diciembre de 2026; el repositorio cambia a diario.',
-          },
-        ],
+            q: "¿Qué versión describe esta página?",
+            a: "La versión API 0.28.0 del 8 de diciembre de 2026; el repositorio cambia a diario."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: 'Veredicto',
-        content: 'GAIA es un asistente amplio para quien quiere gestionar correo, calendario y chats en un solo lugar y acepta una nube de pago o un servidor que mantener. Encaja mal en empresas sin licencia enterprise o en quien no quiera servicios externos entre el asistente y sus cuentas.',
+        id: "verdict",
+        title: "Veredicto",
+        content: "GAIA merece la instalación si quieres que un asistente lleve correo, calendario y apps de chat e inicie tareas solo. El resumen matinal del correo y el autoalojamiento con Ollama son sus puntos fuertes. Cuenta con una cuenta de Composio y, para empresa, una licencia adecuada."
       },
       sources: {
-        id: 'sources',
-        title: 'Fuentes',
+        id: "sources",
+        title: "Fuentes",
         items: [
-          '[Repositorio y README de GAIA](https://github.com/theexperiencecompany/gaia), leídos el 25 de diciembre de 2026.',
-          '[Versión api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0), 8 de diciembre de 2026.',
-          '[Guía de autoalojamiento](https://docs.heygaia.io/self-hosting/walkthrough), [modelos y herramientas](https://docs.heygaia.io/self-hosting/ai-models-and-tools) e [integraciones](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[Precios](https://heygaia.io/pricing), [privacidad](https://heygaia.io/privacy) y [términos](https://heygaia.io/terms).',
-          '[Código del cliente PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) y [licencia](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[Repositorio y README](https://github.com/theexperiencecompany/gaia) — funciones, requisitos y preguntas.",
+          "[Versiones](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0, CLI 0.9.0 y escritorio 0.10.0.",
+          "[Guía](https://docs.heygaia.io/self-hosting/walkthrough), [modelos](https://docs.heygaia.io/self-hosting/ai-models-and-tools) y [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — instalación.",
+          "Documentación de [mantenimiento](https://docs.heygaia.io/self-hosting/maintenance) y [escritorio](https://docs.heygaia.io/self-hosting/desktop-app) — copias y límites.",
+          "[Precios](https://heygaia.io/pricing), [privacidad](https://heygaia.io/privacy) y [términos](https://heygaia.io/terms).",
+          "[Código PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) y [licencia](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: 'Lecturas relacionadas',
+        id: "related-reading",
+        title: "Lecturas relacionadas",
         items: [
-          '[CowAgent](/es/power-local-llm/cowagent-review) — un agente personal con memoria y canales de chat.',
-          '[Agentic Inbox](/es/power-local-llm/agentic-inbox-review) — un cliente de correo autoalojado con agente de IA.',
-          '[Directorio de software LLM local](/es/directory) — el catálogo de herramientas de IA local.',
-        ],
-      },
-    },
+          "[CowAgent](/es/power-local-llm/cowagent-review) — un agente personal con memoria y canales de chat.",
+          "[Agentic Inbox](/es/power-local-llm/agentic-inbox-review) — un cliente de correo autoalojado con agente de IA.",
+          "[Directorio de software LLM local](/es/directory) — el catálogo de herramientas de IA local."
+        ]
+      }
+    }
   },
   pt: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'Análise do GAIA: Gmail auto-hospedado passa pela Composio',
-    seoTitle: 'Análise do GAIA: Gmail próprio passa pela Composio',
-    intro: 'O GAIA, da [The Experience Company](https://heygaia.io), é um assistente pessoal que faz a triagem de e-mails, prepara reuniões e executa fluxos, hospedado pelo fabricante ou no seu servidor. Esta análise se baseia no site oficial, na documentação e no repositório, lidos em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o GAIA.',
-    metaDescription: 'Análise do GAIA: no servidor próprio, Gmail e Agenda se conectam por um projeto seu na Composio, e a licença permite somente uso não comercial.',
-    twitterDescription: 'Análise do GAIA: assistente auto-hospedável, conexões via Composio e licença não comercial.',
-    audience: 'Quem quer um assistente auto-hospedado para e-mail e agenda e precisa saber quais serviços externos, licença e hardware estão envolvidos.',
-    readTime: '7 min de leitura',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "Análise do GAIA: assistente de e-mail no seu servidor",
+    seoTitle: "Análise do GAIA: assistente de e-mail auto-hospedado",
+    intro: "O GAIA, da [The Experience Company](https://heygaia.io), é um assistente pessoal que faz a triagem do e-mail, prepara reuniões e executa fluxos, hospedado pelo fabricante ou no seu servidor. Esta análise cobre instalação, requisitos, modelos locais, uso, erros comuns, fluxo de dados, licença e alternativas, com base no site, na documentação e no repositório.",
+    metaDescription: "Análise do GAIA: um assistente que organiza o e-mail de manhã, redige respostas e prepara reuniões, na nuvem dele ou no seu servidor. Instalação.",
+    twitterDescription: "Análise do GAIA: um assistente que organiza o e-mail de manhã, redige respostas e prepara reuniões, na nuvem dele ou no seu servidor. Instalação.",
+    audience: "Quem quer um assistente auto-hospedado para e-mail e agenda e precisa saber quais serviços externos, licença e hardware estão envolvidos.",
+    readTime: "7 min de leitura",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia análise',
+    primaryTerm: "gaia análise",
     targetKeywords: [
-      'gaia análise',
-      'heygaia',
-      'assistente ia gaia',
-      'gaia auto-hospedado',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia vs chatgpt',
+      "gaia análise",
+      "heygaia",
+      "assistente ia gaia",
+      "gaia auto-hospedado",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia vs chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**O GAIA é um assistente proativo da The Experience Company, usado como serviço pago ou auto-hospedado para fins não comerciais.** **Um servidor próprio pode usar um modelo local no Ollama, mas conectar Gmail ou Agenda passa por um projeto seu na Composio.**',
+    leadAnswerBlock: "**O GAIA é um assistente pessoal que, segundo o fabricante, faz a triagem da sua caixa toda manhã, salva rascunhos de resposta e prepara você antes das reuniões, na nuvem do fabricante ou no seu servidor.** Auto-hospedar é grátis para uso não comercial e pode usar um modelo Ollama local. Gmail e Agenda se conectam pelo seu próprio projeto Composio.",
     quickAnswerTop: {
       pt: {
-        question: 'O GAIA roda totalmente na sua máquina?',
-        answer: 'Em parte. Servidor, banco de dados e arquivos rodam no seu hardware e o modelo pode ser um Ollama local, mas conexões como o Gmail usam a Composio, um serviço externo.',
+        question: "O GAIA roda no meu próprio servidor?",
+        answer: "Sim: o GAIA pode ser auto-hospedado num servidor Linux ou Mac com cerca de 8 GB de RAM e usar um modelo Ollama local.",
         bullets: [
-          'Auto-hospedar pede cerca de 8 GB de RAM em servidor Linux ou Mac.',
-          'Grátis apenas para uso não comercial.',
-          'O plano Pro hospedado aparece por US$ 30 ao mês.',
-          'A execução local de código vem desativada.',
+          "Conexões como o Gmail passam pelo seu projeto Composio, um serviço externo.",
+          "Auto-hospedar só é grátis para uso não comercial; empresas precisam de licença.",
+          "O plano Pro hospedado aparece a US$ 30 por mês.",
+          "A execução local de código fica desligada até você ligar."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'Resposta rápida',
-        anchor: 'quick-answer',
+        label: "Resposta rápida",
+        anchor: "quick-answer"
       },
       {
-        label: 'Antes de instalar o GAIA',
-        anchor: 'before-you-install',
+        label: "Onde obter",
+        anchor: "get-it"
       },
       {
-        label: 'O que é o GAIA?',
-        anchor: 'what-is-gaia',
+        label: "O que é o GAIA?",
+        anchor: "what-is-gaia"
       },
       {
-        label: 'Onde obter',
-        anchor: 'get-it',
+        label: "Instalar e configurar o GAIA",
+        anchor: "setup"
       },
       {
-        label: 'Requisitos',
-        anchor: 'requirements',
+        label: "Requisitos",
+        anchor: "requirements"
       },
       {
-        label: 'Recursos confirmados pelas fontes',
-        anchor: 'key-features',
+        label: "Suporte a modelos locais",
+        anchor: "local-models"
       },
       {
-        label: 'Fluxo de dados e privacidade',
-        anchor: 'privacy',
+        label: "Exemplos de uso",
+        anchor: "usage"
       },
       {
-        label: 'O que não conseguimos verificar',
-        anchor: 'who-should-not-use',
+        label: "Erros comuns",
+        anchor: "common-mistakes"
       },
       {
-        label: 'Concorrentes e alternativas',
-        anchor: 'vs-alternatives',
+        label: "Fluxo de dados e privacidade",
+        anchor: "privacy"
       },
       {
-        label: 'Perguntas frequentes',
-        anchor: 'faq',
+        label: "Concorrentes e alternativas",
+        anchor: "vs-alternatives"
       },
       {
-        label: 'Veredito',
-        anchor: 'verdict',
+        label: "Perguntas frequentes",
+        anchor: "faq"
       },
       {
-        label: 'Fontes',
-        anchor: 'sources',
+        label: "Veredito",
+        anchor: "verdict"
       },
       {
-        label: 'Leitura relacionada',
-        anchor: 'related-reading',
+        label: "Fontes",
+        anchor: "sources"
       },
+      {
+        label: "Leitura relacionada",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: 'Pontos principais',
+        id: "tldr",
+        title: "Pontos principais",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'O GAIA é um assistente que trabalha no seu e-mail, agenda, tarefas e outros apps e age por horário ou por evento.',
+            type: "one-sentence",
+            text: "O GAIA é um assistente que trabalha no seu e-mail, agenda, tarefas e outros apps e age por horário ou por evento."
           },
           {
-            type: 'plain-terms',
-            text: 'Você conecta suas contas e ele prepara resumos e rascunhos, na nuvem do fabricante ou no seu servidor.',
-          },
+            type: "plain-terms",
+            text: "Você conecta suas contas e ele prepara resumos e rascunhos, na nuvem do fabricante ou no seu servidor."
+          }
         ],
         items: [
-          'Manutenção: a versão mais recente da API é a 0.28.0, de 8 de dezembro de 2026, e o repositório teve commits em 25 de dezembro de 2026; sem aviso de projeto parado.',
-          'Nome: não é o [GAIA da AMD](/pt/power-local-llm/amd-gaia-review), que é outro projeto.',
-          'Licença: PolyForm Noncommercial 1.0.0; uso em empresa exige licença enterprise.',
-          'Fabricante: The Experience Company, Inc., empresa de Delaware, Estados Unidos.',
+          "Destaque: com o Gmail conectado, o GAIA faz a triagem do e-mail novo toda manhã e salva rascunhos sem enviar, segundo o fabricante.",
+          "Também: resumos antes de reuniões, fluxos em linguagem comum, memória editável, ferramentas MCP e apps de chat.",
+          "Versões: API 0.28.0 e desktop 0.10.0 de 8 de dezembro de 2026; o repositório foi atualizado em 31 de dezembro de 2026.",
+          "Licença: PolyForm Noncommercial 1.0.0.",
+          "Fabricante: The Experience Company, Inc., empresa de Delaware.",
+          "Não é o [GAIA da AMD](/pt/power-local-llm/amd-gaia-review), que é outro projeto."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'Esta análise se apoia nas páginas do fabricante, na documentação, na licença e no repositório, lidos em 25 de dezembro de 2026. O PromptQuorum não executou o GAIA, portanto não avalia a qualidade dos rascunhos e automações. Os preços no Brasil podem variar bastante devido a impostos de importação.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'Antes de instalar o GAIA',
-        content: '**Antes de instalar, veja quais serviços externos são necessários e o que a licença permite.**',
-        items: [
-          'Não aparece de cara: segundo a [documentação de integrações](https://docs.heygaia.io/self-hosting/composio-integrations), Gmail, Agenda, Slack e outros exigem um projeto e uma chave seus na Composio.',
-          'Limite conhecido: o [guia do app de desktop](https://docs.heygaia.io/self-hosting/desktop-app) diz que a conexão com servidor próprio faltava na versão citada; confira a atual ou use o navegador.',
-          'Cuidado: o [ambiente local de código](https://docs.heygaia.io/self-hosting/ai-models-and-tools), opcional, precisa do socket do Docker, que a documentação equipara a acesso root ao servidor.',
-          'Alternativas: [CowAgent](/pt/power-local-llm/cowagent-review), agente com licença MIT e canais de chat, ou [Agentic Inbox](/pt/power-local-llm/agentic-inbox-review) para e-mail na sua conta Cloudflare.',
-          'O que esta página acrescenta: serviços externos, limite de licença e fluxo de dados em um só lugar.',
-        ],
-        note: 'Lido em 25 de dezembro de 2026.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'O que é o GAIA?',
-        content: [
-          '**O GAIA é um assistente que se conecta às suas ferramentas e trabalha sozinho: organiza e-mails, rascunha respostas, prepara reuniões e roda fluxos.** Mantém uma memória que você pode editar, exportar ou apagar.',
-          'Além da web, o fabricante cita apps de desktop e celular e acesso por WhatsApp, Telegram, Slack e Discord. Servidores MCP podem virar ferramentas. O código está em [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia).',
-        ],
+            type: "note",
+            text: "Sem teste próprio: a PromptQuorum não instalou nem executou o GAIA. As informações sobre recursos e privacidade são do fabricante."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: 'Onde obter',
+        id: "get-it",
+        title: "Onde obter",
         content: [
-          '**Use o serviço hospedado ou instale um servidor com um comando.**',
+          "**Use o serviço hospedado ou instale seu servidor com um comando.**"
         ],
         columns: [
-          'Opção',
-          'Como obter',
+          "Opção",
+          "Como obter"
         ],
         rows: [
           {
-            'Opção': 'Auto-hospedagem',
-            'Como obter': 'curl -fsSL https://heygaia.io/install.sh | sh ([guia](https://docs.heygaia.io/self-hosting/walkthrough))',
+            "Opção": "Auto-hospedagem",
+            "Como obter": "curl -fsSL https://heygaia.io/install.sh | sh ([guia](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            'Opção': 'App de desktop',
-            'Como obter': '[heygaia.io/download](https://heygaia.io/download) para macOS, Windows e Linux (beta segundo o repositório)',
+            "Opção": "App de desktop",
+            "Como obter": "[heygaia.io/download](https://heygaia.io/download) para macOS, Windows e Linux (beta segundo o repositório)"
           },
           {
-            'Opção': 'Pro hospedado',
-            'Como obter': 'US$ 30 por mês ([preços](https://heygaia.io/pricing)); dois meses grátis no plano anual',
+            "Opção": "Pro hospedado",
+            "Como obter": "US$ 30 por mês ([preços](https://heygaia.io/pricing)); dois meses grátis no plano anual"
           },
           {
-            'Opção': 'Site',
-            'Como obter': '[heygaia.io](https://heygaia.io)',
+            "Opção": "Site",
+            "Como obter": "[heygaia.io](https://heygaia.io)"
           },
           {
-            'Opção': 'Política de privacidade',
-            'Como obter': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            "Opção": "Política de privacidade",
+            "Como obter": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            'Opção': 'Licença',
-            'Como obter': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            "Opção": "Licença",
+            "Como obter": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            'Opção': 'Código-fonte',
-            'Como obter': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            "Opção": "Código-fonte",
+            "Como obter": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: 'O script instala a ferramenta de linha de comando do GAIA e, com sua concordância, o Docker e o servidor. O PromptQuorum não o executou.',
+        note: "O script instala o Node.js e a ferramenta de linha de comando do GAIA e pergunta se deve configurá-lo; instala o Docker se faltar. Os preços no Brasil podem variar bastante devido a impostos de importação."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "O que é o GAIA?",
+        content: [
+          "**O GAIA se conecta às suas ferramentas e inicia tarefas sozinho: organiza e-mail, redige respostas, prepara reuniões e executa fluxos.** Mantém uma memória que você pode editar, exportar ou apagar.",
+          "Além do app web, o fabricante cita apps para desktop e celular e chat por iMessage, WhatsApp, Telegram, Slack e Discord. O código está em [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "Instalar e configurar o GAIA",
+        content: "**Um comando instala a CLI e inicia o servidor.**",
+        numberedItems: [
+          "Num servidor Linux ou Mac com cerca de 8 GB de RAM, execute `curl -fsSL https://heygaia.io/install.sh | sh` ([guia](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "Responda sim à configuração ou rode `gaia up`; o Docker é instalado se faltar.",
+          "Abra o link exibido (no servidor, http://localhost:3000) e crie a conta de administrador.",
+          "Adicione um provedor de IA: chave da OpenRouter, OpenAI ou Gemini, um servidor compatível com OpenAI ou um Ollama local.",
+          "Para Gmail ou Agenda, crie um projeto no [Composio](https://composio.dev) e cole a chave em Settings, Integrations setup ([guia](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: 'Requisitos',
-        content: [
-          '**Cerca de 8 GB de RAM e um provedor de IA bastam para começar.**',
-        ],
-        columns: [
-          'Item',
-          'O que dizem as fontes',
-        ],
-        rows: [
-          {
-            Item: 'Hardware',
-            'O que dizem as fontes': 'Servidor Linux ou Mac com cerca de 8 GB de RAM, segundo o README',
-          },
-          {
-            Item: 'Software',
-            'O que dizem as fontes': 'Docker, instalado pelo comando se faltar',
-          },
-          {
-            Item: 'Provedor de IA',
-            'O que dizem as fontes': 'OpenAI, OpenRouter, Gemini, Ollama local ou servidor compatível com OpenAI',
-          },
-          {
-            Item: 'Ollama no Linux',
-            'O que dizem as fontes': 'Precisa escutar além do localhost para o contêiner; limite o acesso com firewall',
-          },
-          {
-            Item: 'Conexões com apps',
-            'O que dizem as fontes': 'Um projeto seu na Composio',
-          },
-          {
-            Item: 'Execução de código',
-            'O que dizem as fontes': 'Desativada por padrão; ambiente local ou o serviço em nuvem E2B',
-          },
-        ],
-        note: 'Os 8 GB valem para o GAIA; um modelo local precisa de memória extra.',
-      },
-      features: {
-        id: 'key-features',
-        title: 'Recursos confirmados pelas fontes',
-        content: [
-          '**Os itens abaixo vêm do README e da documentação; nenhum foi testado.**',
-        ],
+        id: "requirements",
+        title: "Requisitos",
+        content: "**Cerca de 8 GB de RAM e um provedor de IA bastam para começar.**",
         items: [
-          '**Tarefas proativas.** Triagem de e-mail, resumos de reunião e lembretes começam ao conectar a ferramenta.',
-          '**Fluxos de trabalho.** Automações descritas em linguagem comum, por horário ou evento.',
-          '**Ferramentas sem chave.** A busca usa DuckDuckGo e um navegador no seu servidor lê as páginas ([documentação](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**Voz.** Chamadas e palavra de ativação no dispositivo são citadas; a disponibilidade auto-hospedada não foi verificada.',
-          '**Equipe.** Um administrador pode convidar membros que compartilham as chaves de IA.',
-        ],
+          "**Computador:** servidor Linux ou Mac com cerca de 8 GB de RAM.",
+          "**Memória:** só o modelo de embeddings carrega cerca de 1,8 GB, segundo a [página de manutenção](https://docs.heygaia.io/self-hosting/maintenance).",
+          "**Software:** Docker, instalado pelo comando se faltar.",
+          "**Modelo local:** precisa de memória além dos 8 GB do GAIA.",
+          "**Conexões:** seu próprio projeto Composio."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Suporte a modelos locais",
+        content: "**O GAIA aceita um modelo Ollama local sem chave de API ([modelos](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**Começar com Ollama:** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**Endereço do contêiner:** a página de configuração preenche `http://host.docker.internal:11434`.",
+          "**Linux:** inicie o Ollama com `OLLAMA_HOST=0.0.0.0 ollama serve` para o contêiner alcançá-lo e limite o acesso com firewall.",
+          "**Imagens:** segundo a documentação, só OpenRouter, Gemini, OpenAI e Cloudflare descrevem imagens.",
+          "**Outros servidores:** qualquer API no estilo OpenAI entra como provedor próprio."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Exemplos de uso",
+        items: [
+          "**E-mail:** “Resuma meus e-mails não lidos e redija as respostas necessárias.”",
+          "**Reuniões:** com a agenda conectada, um resumo antes de cada uma e um lembrete dez minutos antes.",
+          "**Agendamentos:** descreva um fluxo em texto comum e rode às 9h nos dias úteis ou a cada novo e-mail.",
+          "**Busca e leitura:** DuckDuckGo e a leitura de páginas no seu servidor funcionam sem chaves ([ferramentas](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**Seu notebook:** o `gaia bridge` compartilha uma pasta ou ferramentas locais por uma conexão de saída."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Erros comuns",
+        items: [
+          "**Pular o Composio:** sem seu projeto, Gmail e Agenda ficam sem conexão no seu servidor ([guia](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**Apagar volumes do Docker:** `docker system prune --volumes` ou `docker compose down -v` removem usuários, chats e chaves ([manutenção](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**Deixar backups sem proteção:** um backup contém a chave que protege suas chaves de IA.",
+          "**Ligar a sandbox de código sem cuidado:** ela exige o socket do Docker, o mesmo que root segundo a [documentação](https://docs.heygaia.io/self-hosting/ai-models-and-tools).",
+          "**Pular etapa de atualização:** sem a CLI 0.8.0 é preciso passar por ela primeiro ([notas da CLI 0.9.0](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**Esperar que o app de desktop alcance seu servidor:** o [guia de desktop](https://docs.heygaia.io/self-hosting/desktop-app) diz que a opção não estava na versão citada (0.7.1); as [notas 0.10.0](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0) não a mencionam, então o navegador é o caminho seguro."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'Fluxo de dados e privacidade',
+        id: "privacy",
+        title: "Fluxo de dados e privacidade",
         content: [
-          '**Ao auto-hospedar, banco e arquivos ficam no seu servidor, mas nem toda requisição fica.** Com modelo hospedado, os prompts vão para esse provedor; com a Composio, conexões e chamadas passam por ela; chaves de busca e ambiente adicionam outros serviços.',
-          'No serviço hospedado, a [política de privacidade](https://heygaia.io/privacy) diz que o conteúdo enviado e os dados conectados são compartilhados com provedores de modelos, e que o conteúdo que você envia pode ser usado para melhorar o serviço, exceto o de contas conectadas.',
-          'No código, o [cliente de análise PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) só inicia quando há um token de projeto e um host configurados.',
+          "**Auto-hospedar mantém banco e arquivos no seu servidor, mas modelos hospedados e conexões de apps continuam recebendo dados.**"
+        ],
+        items: [
+          "Com modelo hospedado, os prompts vão ao provedor; conexões e chamadas de ferramentas passam pelo Composio. Chaves opcionais de busca e sandbox, como Tavily ou E2B, acrescentam outros serviços.",
+          "Segundo o fabricante, e-mails, eventos e documentos são buscados quando preciso e não são copiados para o banco; os tokens são criptografados.",
+          "No serviço hospedado, a [política de privacidade](https://heygaia.io/privacy) informa compartilhamento com provedores de IA; os [termos](https://heygaia.io/terms) dizem que o conteúdo de contas conectadas não é usado para melhorar o serviço. Segundo os dois documentos, o conteúdo que você envia diretamente pode ser usado para melhorar o serviço.",
+          "No código, o [cliente PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) só inicia com token e host configurados."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'O PromptQuorum não capturou o tráfego de uma instalação própria. Segundo os termos, o uso auto-hospedado do código segue a licença PolyForm.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: 'O que não conseguimos verificar',
-        items: [
-          '**Sem internet.** Não foi testado se uma instância com Ollama funciona offline.',
-          '**Outra telemetria.** Só foi lida a condição de início do cliente de análise.',
-          '**Qualidade.** Rascunhos, triagem e ações no navegador não foram verificados.',
-        ],
+            type: "note",
+            text: "Seu e-mail e sua agenda têm dados de terceiros: verifique o que pode conectar, principalmente no trabalho. Isto não é aconselhamento jurídico."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: 'Concorrentes e alternativas',
+        title: "Concorrentes e alternativas",
         columns: [
-          'Aplicativo',
-          'Plataformas',
-          'Preço / licença',
-          'Principal diferença',
+          "Aplicativo",
+          "Plataformas",
+          "Preço / licença",
+          "Principal diferença"
         ],
         rows: [
           {
-            Aplicativo: '[CowAgent](/pt/power-local-llm/cowagent-review)',
-            Plataformas: 'macOS, Windows, Linux, Android, iOS',
-            'Preço / licença': 'App grátis, nuvem paga / MIT',
-            'Principal diferença': 'Agente com canais de chat e app de desktop',
+            Aplicativo: "[CowAgent](/pt/power-local-llm/cowagent-review)",
+            Plataformas: "macOS, Windows, Linux, Android, iOS",
+            "Preço / licença": "App grátis, nuvem paga / MIT",
+            "Principal diferença": "Agente com canais de chat e app de desktop"
           },
           {
-            Aplicativo: '[Agentic Inbox](/pt/power-local-llm/agentic-inbox-review)',
-            Plataformas: 'Web, na sua conta Cloudflare',
-            'Preço / licença': 'Grátis / Apache-2.0',
-            'Principal diferença': 'Cliente de e-mail com agente que lê e rascunha',
-          },
+            Aplicativo: "[Agentic Inbox](/pt/power-local-llm/agentic-inbox-review)",
+            Plataformas: "Web, na sua conta Cloudflare",
+            "Preço / licença": "Grátis / Apache-2.0",
+            "Principal diferença": "Cliente de e-mail com agente que lê e rascunha"
+          }
         ],
-        note: 'Confira os termos atuais em cada projeto; nenhum foi testado contra o GAIA.',
+        note: "Confira os termos atuais na página de cada projeto."
       },
       faq: {
-        id: 'faq',
-        title: 'Perguntas frequentes',
+        id: "faq",
+        title: "Perguntas frequentes",
         faqs: [
           {
-            q: 'O GAIA é código aberto?',
-            a: 'O fabricante o chama assim. A licença PolyForm Noncommercial limita o uso a fins não comerciais, portanto não é uma licença de código aberto aprovada pela OSI.',
+            q: "O GAIA é open source?",
+            a: "O fabricante o chama assim. A licença PolyForm Noncommercial limita o uso a fins não comerciais, então não é uma licença aprovada pela OSI."
           },
           {
-            q: 'Auto-hospedar é mesmo de graça?',
-            a: 'O código é grátis para uso não comercial; você paga a API do modelo, integrações pagas e hospedagem.',
+            q: "Auto-hospedar é grátis?",
+            a: "O código é grátis para uso não comercial; API de modelos, integrações pagas e hospedagem são por sua conta."
           },
           {
-            q: 'Existe versão em nuvem?',
-            a: 'Sim, um plano Pro pago e uma oferta para empresas com preço sob consulta.',
+            q: "Há versão na nuvem?",
+            a: "Sim, um plano Pro a US$ 30 por mês, com dois meses grátis no anual, e uma oferta para empresas."
           },
           {
-            q: 'Que versão esta página descreve?',
-            a: 'A versão 0.28.0 da API, de 8 de dezembro de 2026; o repositório muda diariamente.',
-          },
-        ],
+            q: "Qual versão esta página descreve?",
+            a: "A versão de API 0.28.0 de 8 de dezembro de 2026; o repositório muda todo dia."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: 'Veredito',
-        content: 'O GAIA é um assistente abrangente para quem quer cuidar de e-mail, agenda e chats em um só lugar e aceita uma nuvem paga ou um servidor para manter. Serve mal a empresas sem licença enterprise ou a quem não quer serviços externos entre o assistente e suas contas.',
+        id: "verdict",
+        title: "Veredito",
+        content: "Vale instalar o GAIA se você quer um assistente cuidando de e-mail, agenda e apps de chat e iniciando tarefas sozinho. A triagem matinal e a auto-hospedagem com Ollama são os pontos fortes. Conte com uma conta Composio e, em empresa, uma licença adequada."
       },
       sources: {
-        id: 'sources',
-        title: 'Fontes',
+        id: "sources",
+        title: "Fontes",
         items: [
-          '[Repositório e README do GAIA](https://github.com/theexperiencecompany/gaia), lidos em 25 de dezembro de 2026.',
-          '[Versão api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0), 8 de dezembro de 2026.',
-          '[Guia de auto-hospedagem](https://docs.heygaia.io/self-hosting/walkthrough), [modelos e ferramentas](https://docs.heygaia.io/self-hosting/ai-models-and-tools) e [integrações](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[Preços](https://heygaia.io/pricing), [privacidade](https://heygaia.io/privacy) e [termos](https://heygaia.io/terms).',
-          '[Código do cliente PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) e [licença](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[Repositório e README](https://github.com/theexperiencecompany/gaia) — recursos, requisitos e perguntas.",
+          "[Versões](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0, CLI 0.9.0 e desktop 0.10.0.",
+          "[Guia](https://docs.heygaia.io/self-hosting/walkthrough), [modelos](https://docs.heygaia.io/self-hosting/ai-models-and-tools) e [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — instalação.",
+          "Documentação de [manutenção](https://docs.heygaia.io/self-hosting/maintenance) e [desktop](https://docs.heygaia.io/self-hosting/desktop-app) — backups e limites.",
+          "[Preços](https://heygaia.io/pricing), [privacidade](https://heygaia.io/privacy) e [termos](https://heygaia.io/terms).",
+          "[Código PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) e [licença](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: 'Leitura relacionada',
+        id: "related-reading",
+        title: "Leitura relacionada",
         items: [
-          '[CowAgent](/pt/power-local-llm/cowagent-review) — um agente pessoal com memória e canais de chat.',
-          '[Agentic Inbox](/pt/power-local-llm/agentic-inbox-review) — um cliente de e-mail auto-hospedado com agente de IA.',
-          '[Diretório de software LLM local](/pt/directory) — o catálogo de ferramentas de IA local.',
-        ],
-      },
-    },
+          "[CowAgent](/pt/power-local-llm/cowagent-review) — um agente pessoal com memória e canais de chat.",
+          "[Agentic Inbox](/pt/power-local-llm/agentic-inbox-review) — um cliente de e-mail auto-hospedado com agente de IA.",
+          "[Diretório de software LLM local](/pt/directory) — o catálogo de ferramentas de IA local."
+        ]
+      }
+    }
   },
   ja: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'GAIAレビュー：自前運用のGmail接続はComposio経由',
-    seoTitle: 'GAIAレビュー：自前運用のGmail接続はComposio経由',
-    intro: '[The Experience Company](https://heygaia.io)のGAIAは、メールの仕分け、会議の準備、ワークフロー実行を行う個人向けアシスタントで、開発元のホスト版と自前サーバー版があります。本レビューは2026年12月25日に確認した公式サイト、文書、リポジトリに基づきます。PromptQuorumはGAIAを導入も検証もしていません。',
-    metaDescription: 'GAIAレビュー。自前サーバーではGmailやカレンダーの接続に自分のComposioプロジェクトが必要で、ライセンスは非商用利用に限られます。要件と注意点を整理。',
-    twitterDescription: 'GAIAレビュー：自前運用できるアシスタント。接続はComposio経由、ライセンスは非商用です。',
-    audience: 'メールと予定を扱う自前運用アシスタントを検討し、必要な外部サービス、ライセンス、機材を知りたい方。',
-    readTime: '7分で読める',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "GAIAレビュー：自分のサーバーで動くメール秘書",
+    seoTitle: "GAIAレビュー：自分のサーバーで動くメール秘書",
+    intro: "[The Experience Company](https://heygaia.io)のGAIAは、メールの仕分け、会議の準備、ワークフローの実行を行う個人向けアシスタントで、提供元のクラウドか自分のサーバーで使います。このレビューでは公式サイト、ドキュメント、リポジトリをもとに、導入、必要環境、ローカルモデル、使い方、よくある失敗、データの流れ、ライセンス、代替を扱います。",
+    metaDescription: "GAIAレビュー。毎朝メールを整理し、返信の下書きと会議の準備をするアシスタント。提供元のクラウドでも自前のサーバーでも使えます。導入手順と条件を解説します。",
+    twitterDescription: "GAIAレビュー。毎朝メールを整理し、返信の下書きと会議の準備をするアシスタント。提供元のクラウドでも自前のサーバーでも使えます。導入手順と条件を解説します。",
+    audience: "メールと予定を扱う自前運用アシスタントを検討し、必要な外部サービス、ライセンス、機材を知りたい方。",
+    readTime: "7分で読める",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia レビュー',
+    primaryTerm: "gaia レビュー",
     targetKeywords: [
-      'gaia レビュー',
-      'heygaia',
-      'gaia aiアシスタント',
-      'gaia セルフホスト',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia chatgpt 比較',
+      "gaia レビュー",
+      "heygaia",
+      "gaia aiアシスタント",
+      "gaia セルフホスト",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia chatgpt 比較"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIAはThe Experience Companyの先回り型アシスタントで、有料サービスか、非商用の自前運用で使えます。** **自前サーバーではローカルのOllamaモデルを使えますが、GmailやカレンダーはあなたのComposioプロジェクト経由で接続します。**',
+    leadAnswerBlock: "**提供元によると、GAIAは毎朝メールを仕分け、返信の下書きを保存し、会議の前に要点をまとめる個人向けアシスタントで、提供元のクラウドでも自分のサーバーでも動きます。** 非商用のセルフホストは無料で、ローカルのOllamaモデルも使えます。Gmailやカレンダーはご自身のComposioプロジェクト経由で接続します。",
     quickAnswerTop: {
       ja: {
-        question: 'GAIAは手元の機材だけで動きますか？',
-        answer: '一部は動きます。サーバー、データベース、ファイルは手元にあり、モデルもローカルのOllamaにできますが、Gmailなどの接続には外部サービスのComposioを使います。',
+        question: "GAIAは自分のサーバーで動きますか？",
+        answer: "はい。約8GBのRAMを持つLinuxサーバーかMacでセルフホストでき、ローカルのOllamaモデルも使えます。",
         bullets: [
-          '自前運用はLinuxサーバーかMacで約8GBのRAMが目安です。',
-          '無料なのは非商用利用のみです。',
-          'ホスト版Proは月30ドルと掲載されています。',
-          'ローカルのコード実行は初期状態で無効です。',
+          "Gmailなどの接続は外部サービスであるComposioの自分のプロジェクトを経由します。",
+          "セルフホストが無料なのは非商用だけで、企業には別のライセンスが必要です。",
+          "クラウドのProプランは月30ドルと掲載されています。",
+          "ローカルのコード実行は有効にするまでオフです。"
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'クイックアンサー',
-        anchor: 'quick-answer',
+        label: "クイックアンサー",
+        anchor: "quick-answer"
       },
       {
-        label: 'GAIAを入れる前に',
-        anchor: 'before-you-install',
+        label: "入手方法",
+        anchor: "get-it"
       },
       {
-        label: 'GAIAとは',
-        anchor: 'what-is-gaia',
+        label: "GAIAとは",
+        anchor: "what-is-gaia"
       },
       {
-        label: '入手方法',
-        anchor: 'get-it',
+        label: "GAIAの導入と設定",
+        anchor: "setup"
       },
       {
-        label: '動作要件',
-        anchor: 'requirements',
+        label: "必要な環境",
+        anchor: "requirements"
       },
       {
-        label: '出典で確認できる機能',
-        anchor: 'key-features',
+        label: "ローカルモデルへの対応",
+        anchor: "local-models"
       },
       {
-        label: 'データの流れとプライバシー',
-        anchor: 'privacy',
+        label: "使い方の例",
+        anchor: "usage"
       },
       {
-        label: '確認できなかったこと',
-        anchor: 'who-should-not-use',
+        label: "よくある失敗",
+        anchor: "common-mistakes"
       },
       {
-        label: '競合と代替',
-        anchor: 'vs-alternatives',
+        label: "データの流れとプライバシー",
+        anchor: "privacy"
       },
       {
-        label: 'よくある質問',
-        anchor: 'faq',
+        label: "競合と代替",
+        anchor: "vs-alternatives"
       },
       {
-        label: '結論',
-        anchor: 'verdict',
+        label: "よくある質問",
+        anchor: "faq"
       },
       {
-        label: '出典',
-        anchor: 'sources',
+        label: "結論",
+        anchor: "verdict"
       },
       {
-        label: '関連記事',
-        anchor: 'related-reading',
+        label: "出典",
+        anchor: "sources"
       },
+      {
+        label: "関連記事",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: '重要ポイント',
+        id: "tldr",
+        title: "重要ポイント",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIAはメール、予定、タスクなどの中で働き、時刻やイベントをきっかけに動くアシスタントです。',
+            type: "one-sentence",
+            text: "GAIAはメール、予定、タスクなどの中で働き、時刻やイベントをきっかけに動くアシスタントです。"
           },
           {
-            type: 'plain-terms',
-            text: 'アカウントを接続すると、開発元のクラウドか自分のサーバーで要約や下書きを用意します。',
-          },
+            type: "plain-terms",
+            text: "アカウントを接続すると、開発元のクラウドか自分のサーバーで要約や下書きを用意します。"
+          }
         ],
         items: [
-          '保守状況：最新のAPI版は2026年12月8日の0.28.0で、2026年12月25日にもコミットがあり、更新停止の警告は対象外です。',
-          '名称：AMDの[GAIA](/ja/power-local-llm/amd-gaia-review)とは別のプロジェクトです。',
-          'ライセンス：PolyForm Noncommercial 1.0.0。企業内の利用にはエンタープライズ契約が必要です。',
-          '開発元：The Experience Company, Inc.（米国デラウェア州の法人）。',
+          "特長：提供元によると、Gmailを接続すると毎朝新着を仕分け、返信の下書きを送信せずに保存します。",
+          "ほかに会議ブリーフ、自然文のワークフロー、編集できるメモリ、MCPツール、チャットアプリ連携があります。",
+          "バージョン：API 0.28.0とデスクトップ0.10.0は2026年12月8日、リポジトリは2026年12月31日に更新されました。",
+          "ライセンス：PolyForm Noncommercial 1.0.0。",
+          "提供元：The Experience Company, Inc.（デラウェア州の法人）。",
+          "[AMDのGAIA](/ja/power-local-llm/amd-gaia-review)とは別のプロジェクトです。"
         ],
         callouts: [
           {
-            type: 'note',
-            text: '本レビューは2026年12月25日に確認した開発元のページ、文書、ライセンス、リポジトリに基づきます。PromptQuorumはGAIAを実行していないため、下書きや自動化の品質は評価していません。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'GAIAを入れる前に',
-        content: '**導入前に、必要な外部サービスとライセンスの範囲を確認してください。**',
-        items: [
-          '見落としやすい点：[連携の文書](https://docs.heygaia.io/self-hosting/composio-integrations)によると、Gmail、カレンダー、Slackなどには自分のComposioプロジェクトとキーが必要です。',
-          '既知の制限：[デスクトップ版の案内](https://docs.heygaia.io/self-hosting/desktop-app)は、記載の版には自前サーバー接続がなかったとしています。現行版を確認するか、ブラウザを使ってください。',
-          '注意：任意の[ローカルコード実行環境](https://docs.heygaia.io/self-hosting/ai-models-and-tools)はDockerソケットを必要とし、文書はサーバーのroot権限と同等だと説明しています。',
-          '代替候補：チャット連携を持つMITライセンスの[CowAgent](/ja/power-local-llm/cowagent-review)や、自分のCloudflareで動くメール向けの[Agentic Inbox](/ja/power-local-llm/agentic-inbox-review)があります。',
-          'このページの追加点：外部サービス、ライセンス制限、データの流れをまとめています。',
-        ],
-        note: '2026年12月25日に確認しました。',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'GAIAとは',
-        content: [
-          '**GAIAはツールに接続して自分で動くアシスタントで、メール仕分け、返信の下書き、会議前の要約、ワークフローを担います。** 記憶は編集、書き出し、削除ができます。',
-          'Web版のほか、デスクトップ版とモバイル版、WhatsApp、Telegram、Slack、Discordからの利用が案内されています。MCPサーバーを道具として追加できます。コードは[theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)にあります。',
-        ],
+            type: "note",
+            text: "実機テストは行っていません。PromptQuorumはGAIAをインストールも実行もしていません。機能とプライバシーの説明は提供元の主張です。"
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: '入手方法',
+        id: "get-it",
+        title: "入手方法",
         content: [
-          '**ホスト版を使うか、コマンド1つでサーバーを導入します。**',
+          "**クラウド版を使うか、1つのコマンドで自分のサーバーを立てます。**"
         ],
         columns: [
-          '項目',
-          '入手先',
+          "項目",
+          "入手先"
         ],
         rows: [
           {
-            '項目': '自前運用',
-            '入手先': 'curl -fsSL https://heygaia.io/install.sh | sh（[手順](https://docs.heygaia.io/self-hosting/walkthrough)）',
+            "項目": "自前運用",
+            "入手先": "curl -fsSL https://heygaia.io/install.sh | sh（[手順](https://docs.heygaia.io/self-hosting/walkthrough)）"
           },
           {
-            '項目': 'デスクトップ版',
-            '入手先': '[heygaia.io/download](https://heygaia.io/download)。macOS、Windows、Linux向け（リポジトリではベータ）',
+            "項目": "デスクトップ版",
+            "入手先": "[heygaia.io/download](https://heygaia.io/download)。macOS、Windows、Linux向け（リポジトリではベータ）"
           },
           {
-            '項目': 'ホスト版Pro',
-            '入手先': '月30ドル（[料金](https://heygaia.io/pricing)）。年払いは2か月分無料',
+            "項目": "ホスト版Pro",
+            "入手先": "月30ドル（[料金](https://heygaia.io/pricing)）。年払いは2か月分無料"
           },
           {
-            '項目': '公式サイト',
-            '入手先': '[heygaia.io](https://heygaia.io)',
+            "項目": "公式サイト",
+            "入手先": "[heygaia.io](https://heygaia.io)"
           },
           {
-            '項目': 'プライバシーポリシー',
-            '入手先': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            "項目": "プライバシーポリシー",
+            "入手先": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            '項目': 'ライセンス',
-            '入手先': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            "項目": "ライセンス",
+            "入手先": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            '項目': 'ソースコード',
-            '入手先': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            "項目": "ソースコード",
+            "入手先": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: '導入スクリプトはGAIAのコマンドラインツールを入れ、同意するとDockerとサーバーも導入します。PromptQuorumは実行していません。',
+        note: "スクリプトはNode.jsとGAIAのコマンドラインツールを入れ、設定するかを尋ねます。Dockerがなければ導入します。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "GAIAとは",
+        content: [
+          "**GAIAは各種ツールに接続して自分でタスクを始めます。メールの整理、返信の下書き、会議の要点まとめ、ワークフローの実行です。** 編集・書き出し・削除ができるメモリを持ちます。",
+          "Webのほか、デスクトップ版とモバイル版、iMessage、WhatsApp、Telegram、Slack、Discordからのチャットがあります。コードは[theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)にあります。"
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "GAIAの導入と設定",
+        content: "**1つのコマンドでCLIを入れてサーバーを起動します。**",
+        numberedItems: [
+          "約8GBのRAMを持つLinuxサーバーかMacで `curl -fsSL https://heygaia.io/install.sh | sh` を実行します（[手順](https://docs.heygaia.io/self-hosting/walkthrough)）。",
+          "設定するかの質問にはいと答えるか、`gaia up` を実行します。Dockerがなければ導入されます。",
+          "表示された設定リンク（サーバー上では http://localhost:3000）を開き、管理者アカウントを作ります。",
+          "AIプロバイダーを1つ追加します。OpenRouter、OpenAI、Geminiのキー、OpenAI互換サーバー、またはローカルのOllamaです。",
+          "GmailやCalendarは[Composio](https://composio.dev)のプロジェクトを作り、SettingsのIntegrations setupにキーを貼ります（[手順](https://docs.heygaia.io/self-hosting/composio-integrations)）。"
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: '動作要件',
-        content: [
-          '**約8GBのRAMとAIプロバイダー1つで始められます。**',
-        ],
-        columns: [
-          '項目',
-          '出典の記載',
-        ],
-        rows: [
-          {
-            '項目': 'ハードウェア',
-            '出典の記載': '約8GBのRAMを持つLinuxサーバーかMac（README記載）',
-          },
-          {
-            '項目': 'ソフトウェア',
-            '出典の記載': 'Docker。なければ導入コマンドが入れます',
-          },
-          {
-            '項目': 'AIプロバイダー',
-            '出典の記載': 'OpenAI、OpenRouter、Gemini、ローカルOllama、OpenAI互換サーバー',
-          },
-          {
-            '項目': 'LinuxのOllama',
-            '出典の記載': 'コンテナから届くようlocalhost以外でも待ち受ける必要があります。ファイアウォールで制限してください',
-          },
-          {
-            '項目': 'アプリ接続',
-            '出典の記載': '自分のComposioプロジェクト',
-          },
-          {
-            '項目': 'コード実行',
-            '出典の記載': '初期状態は無効。ローカル環境かクラウドのE2B',
-          },
-        ],
-        note: '8GBはGAIA本体の目安で、ローカルモデルには追加のメモリが要ります。',
-      },
-      features: {
-        id: 'key-features',
-        title: '出典で確認できる機能',
-        content: [
-          '**以下はREADMEと文書に基づく内容で、いずれも未検証です。**',
-        ],
+        id: "requirements",
+        title: "必要な環境",
+        content: "**約8GBのRAMとAIプロバイダー1つで始められます。**",
         items: [
-          '**先回りの処理。** 対応ツールを接続すると、メール仕分け、会議の要約、通知が始まります。',
-          '**ワークフロー。** 普通の文章で指定し、時刻やイベントで実行します。',
-          '**キー不要の道具。** Web検索はDuckDuckGoを使い、ページはサーバー上のブラウザが読みます（[文書](https://docs.heygaia.io/self-hosting/ai-models-and-tools)）。',
-          '**音声。** 通話と端末内の起動語が案内されていますが、自前運用で使えるかは未確認です。',
-          '**チーム利用。** 管理者はAIキーを共有するメンバーを招待できます。',
-        ],
+          "**コンピューター：** 約8GBのRAMを持つLinuxサーバーかMac。",
+          "**メモリ：** [保守ページ](https://docs.heygaia.io/self-hosting/maintenance)によると、埋め込みモデルだけで約1.8GBを使います。",
+          "**ソフトウェア：** Docker（なければ設定コマンドが導入）。",
+          "**ローカルモデル：** GAIA本体の8GBとは別にメモリが必要です。",
+          "**アプリ接続：** 自分のComposioプロジェクト。"
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "ローカルモデルへの対応",
+        content: "**APIキーなしでローカルのOllamaモデルを使えます（[AIモデル](https://docs.heygaia.io/self-hosting/ai-models-and-tools)）。**",
+        items: [
+          "**Ollamaで起動：** `gaia up --llm-provider ollama --llm-model qwen3`。",
+          "**コンテナからのアドレス：** 設定画面は `http://host.docker.internal:11434` を入力します。",
+          "**Linux：** コンテナから届くよう `OLLAMA_HOST=0.0.0.0 ollama serve` で起動し、ファイアウォールで制限します。",
+          "**画像：** 画像を説明できるのはOpenRouter、Gemini、OpenAI、Cloudflareだけです。",
+          "**他のサーバー：** OpenAI形式のAPIはカスタムプロバイダーとして追加できます。"
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "使い方の例",
+        items: [
+          "**メール：** 「未読メールを要約し、必要な返信を下書きして」と頼みます。",
+          "**会議：** カレンダー接続後は、会議前のブリーフと10分前の通知が届きます。",
+          "**定期実行：** 自然文でワークフローを書き、平日9時や新着メールで動かします。",
+          "**検索と閲覧：** DuckDuckGo検索とサーバー上のページ読み取りはキーなしで使えます（[ツール](https://docs.heygaia.io/self-hosting/ai-models-and-tools)）。",
+          "**手元のPC：** `gaia bridge` はフォルダーやローカルツールを外向き接続でサーバーと共有します。"
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "よくある失敗",
+        items: [
+          "**Composioを省く：** 自分のプロジェクトがないと、自前サーバーではGmailやカレンダーを接続できません（[手順](https://docs.heygaia.io/self-hosting/composio-integrations)）。",
+          "**Dockerボリュームを消す：** `docker system prune --volumes` や `docker compose down -v` はユーザー、チャット、保存キーを消します（[保守](https://docs.heygaia.io/self-hosting/maintenance)）。",
+          "**バックアップを無防備に置く：** 保存したAIキーを守る鍵が含まれます。",
+          "**コードサンドボックスを安易に有効化：** Dockerソケットが必要で、[ドキュメント](https://docs.heygaia.io/self-hosting/ai-models-and-tools)によるとroot権限と同じです。",
+          "**更新の手順を飛ばす：** CLI 0.8.0を経ていない環境は先にそれを通ります（[CLI 0.9.0の注記](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)）。",
+          "**デスクトップ版で自分のサーバーに接続できると思う：** [デスクトップ手順](https://docs.heygaia.io/self-hosting/desktop-app)は記載版（0.7.1）に未対応とし、[0.10.0の注記](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0)にも記述がないため、ブラウザが確実です。"
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'データの流れとプライバシー',
+        id: "privacy",
+        title: "データの流れとプライバシー",
         content: [
-          '**自前運用ではデータベースとファイルは手元に残りますが、すべての通信が内部で完結するわけではありません。** ホスト型モデルならプロンプトはその提供元へ、Composioを使えば接続と操作はComposio経由になり、検索や実行環境のキーを足すと外部サービスが増えます。',
-          'ホスト版について[プライバシーポリシー](https://heygaia.io/privacy)は、送信内容と接続データをAIモデル提供元と共有し、送信内容はサービス改善に使う場合があると述べています（接続アカウントの内容は除く）。',
-          'ソース上、[PostHogの分析クライアント](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)はプロジェクトトークンとホストを設定した場合にのみ起動します。',
+          "**セルフホストならデータベースとファイルは手元に残りますが、外部モデルとアプリ接続にはデータが送られます。**"
+        ],
+        items: [
+          "外部モデルを使うとプロンプトはその提供者へ、接続とツール呼び出しはComposioを経由します。任意の検索やサンドボックスのキー（TavilyやE2Bなど）を設定すると、利用するサービスが増えます。",
+          "提供元によると、メール本文、予定、文書は必要時に取得され、データベースに複製されません。連携トークンは暗号化されます。",
+          "クラウド版の[プライバシーポリシー](https://heygaia.io/privacy)はAI提供者との共有を記し、[利用規約](https://heygaia.io/terms)は接続アカウントの内容を改善に使わないとしています。一方、直接入力した内容は、両文書によるとサービス改善に使われることがあります。",
+          "ソース上、[PostHogクライアント](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)はトークンとホストを設定した場合だけ起動します。"
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorumは自前運用環境の通信を記録していません。利用規約では、自前運用でのコード利用はPolyFormライセンスに従います。',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: '確認できなかったこと',
-        items: [
-          '**オフライン利用。** Ollama構成がインターネットなしで動くかは試していません。',
-          '**その他の計測。** 分析クライアントの起動条件のみ確認しました。',
-          '**品質。** 下書き、仕分け、ブラウザ操作は未検証です。',
-        ],
+            type: "note",
+            text: "メールや予定には他人の情報が含まれます。特に業務では接続してよい範囲を確認してください。これは法的助言ではありません。"
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: '競合と代替',
+        title: "競合と代替",
         columns: [
-          'アプリ',
-          '対応環境',
-          '価格／ライセンス',
-          '主な違い',
+          "アプリ",
+          "対応環境",
+          "価格／ライセンス",
+          "主な違い"
         ],
         rows: [
           {
-            'アプリ': '[CowAgent](/ja/power-local-llm/cowagent-review)',
-            '対応環境': 'macOS、Windows、Linux、Android、iOS',
-            '価格／ライセンス': 'アプリ無料、クラウドは有料／MIT',
-            '主な違い': 'チャット連携とデスクトップ版を持つエージェント',
+            "アプリ": "[CowAgent](/ja/power-local-llm/cowagent-review)",
+            "対応環境": "macOS、Windows、Linux、Android、iOS",
+            "価格／ライセンス": "アプリ無料、クラウドは有料／MIT",
+            "主な違い": "チャット連携とデスクトップ版を持つエージェント"
           },
           {
-            'アプリ': '[Agentic Inbox](/ja/power-local-llm/agentic-inbox-review)',
-            '対応環境': 'Web（自分のCloudflare）',
-            '価格／ライセンス': '無料／Apache-2.0',
-            '主な違い': 'メールを読んで下書きするクライアント',
-          },
+            "アプリ": "[Agentic Inbox](/ja/power-local-llm/agentic-inbox-review)",
+            "対応環境": "Web（自分のCloudflare）",
+            "価格／ライセンス": "無料／Apache-2.0",
+            "主な違い": "メールを読んで下書きするクライアント"
+          }
         ],
-        note: '最新の条件は各プロジェクトで確認してください。GAIAとの比較検証はしていません。',
+        note: "最新の条件は各プロジェクトのページで確認してください。"
       },
       faq: {
-        id: 'faq',
-        title: 'よくある質問',
+        id: "faq",
+        title: "よくある質問",
         faqs: [
           {
-            q: 'GAIAはオープンソースですか？',
-            a: '開発元はそう呼んでいます。ただしPolyForm Noncommercialは非商用に限るため、OSI承認のオープンソースライセンスではありません。',
+            q: "GAIAはオープンソースですか？",
+            a: "提供元はそう呼びます。PolyForm Noncommercialは非商用に限るため、OSI承認のオープンソースライセンスではありません。"
           },
           {
-            q: '自前運用は本当に無料ですか？',
-            a: '非商用ならコードは無料ですが、モデルAPI、有料連携、サーバー代は自己負担です。',
+            q: "セルフホストは無料ですか？",
+            a: "非商用ならコードは無料で、モデルのAPI、有料連携、ホスティング費用は自己負担です。"
           },
           {
-            q: 'クラウド版はありますか？',
-            a: 'はい。有料のProプランと、個別見積もりの法人向けがあります。',
+            q: "クラウド版はありますか？",
+            a: "はい。月30ドルのProプラン（年払いは2か月分無料）と企業向けがあります。"
           },
           {
-            q: 'このページはどの版が対象ですか？',
-            a: '2026年12月8日のAPI版0.28.0です。リポジトリは毎日更新されます。',
-          },
-        ],
+            q: "このページはどの版の説明ですか？",
+            a: "2026年12月8日のAPI 0.28.0です。リポジトリは毎日変わります。"
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: '結論',
-        content: 'GAIAは、メール、予定、チャットをまとめて任せたい人向けの多機能アシスタントです。有料クラウドか自分で保守するサーバーが前提になります。法人契約のない企業や、アシスタントとアカウントの間に外部サービスを挟みたくない人には向きません。',
+        id: "verdict",
+        title: "結論",
+        content: "メール、カレンダー、チャットアプリを1つのアシスタントに任せ、自分から動いてほしい人に向いています。朝の受信箱整理とOllamaでのセルフホストが強みです。Composioのアカウントを用意し、業務利用では企業向けライセンスを取ってください。"
       },
       sources: {
-        id: 'sources',
-        title: '出典',
+        id: "sources",
+        title: "出典",
         items: [
-          '[GAIAのリポジトリとREADME](https://github.com/theexperiencecompany/gaia)、2026年12月25日確認。',
-          '[リリースapi-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0)、2026年12月8日。',
-          '[自前運用の手順](https://docs.heygaia.io/self-hosting/walkthrough)、[モデルと道具](https://docs.heygaia.io/self-hosting/ai-models-and-tools)、[連携](https://docs.heygaia.io/self-hosting/composio-integrations)。',
-          '[料金](https://heygaia.io/pricing)、[プライバシー](https://heygaia.io/privacy)、[利用規約](https://heygaia.io/terms)。',
-          '[PostHogクライアントのソース](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)と[ライセンス](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)。',
-        ],
+          "[リポジトリとREADME](https://github.com/theexperiencecompany/gaia) — 機能、必要環境、FAQ。",
+          "[リリース](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0、CLI 0.9.0、デスクトップ0.10.0。",
+          "[手順](https://docs.heygaia.io/self-hosting/walkthrough)、[AIモデル](https://docs.heygaia.io/self-hosting/ai-models-and-tools)、[Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — 導入。",
+          "[保守](https://docs.heygaia.io/self-hosting/maintenance)と[デスクトップ](https://docs.heygaia.io/self-hosting/desktop-app) — バックアップと制限。",
+          "[料金](https://heygaia.io/pricing)、[プライバシー](https://heygaia.io/privacy)、[利用規約](https://heygaia.io/terms)。",
+          "[PostHogのコード](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)と[ライセンス](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)。"
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: '関連記事',
+        id: "related-reading",
+        title: "関連記事",
         items: [
-          '[CowAgent](/ja/power-local-llm/cowagent-review) — 記憶とチャット連携を持つ個人向けエージェント。',
-          '[Agentic Inbox](/ja/power-local-llm/agentic-inbox-review) — AIエージェント付きの自前運用メールクライアント。',
-          '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの総合カタログ。',
-        ],
-      },
-    },
+          "[CowAgent](/ja/power-local-llm/cowagent-review) — 記憶とチャット連携を持つ個人向けエージェント。",
+          "[Agentic Inbox](/ja/power-local-llm/agentic-inbox-review) — AIエージェント付きの自前運用メールクライアント。",
+          "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの総合カタログ。"
+        ]
+      }
+    }
   },
   zh: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'GAIA 评测：自托管连接 Gmail 需经 Composio',
-    seoTitle: 'GAIA 评测：自托管连接 Gmail 需经 Composio',
-    intro: '[The Experience Company](https://heygaia.io) 的 GAIA 是个人助理，可分拣邮件、准备会议并运行工作流，既有厂商托管版，也可部署在自己的服务器上。本评测依据 2026年12月25日读取的官网、文档和代码仓库；PromptQuorum 没有安装或测试 GAIA。',
-    metaDescription: 'GAIA 评测：自托管时 Gmail 和日历要通过你自己的 Composio 项目连接，许可证仅限非商业使用。整理硬件要求、费用、数据流向与安装前须知。',
-    twitterDescription: 'GAIA 评测：可自托管的助理，但应用连接经由 Composio，许可证仅限非商业。',
-    audience: '想要处理邮件和日历的自托管助理、并需了解外部服务、许可证和硬件要求的用户。',
-    readTime: '阅读约7分钟',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "GAIA 评测：可自托管的邮件与日程 AI 助手",
+    seoTitle: "GAIA 评测：可自托管的邮件与日程 AI 助手",
+    intro: "[The Experience Company](https://heygaia.io) 的 GAIA 是个人助手，用于分拣邮件、准备会议和运行工作流，可使用官方云服务或部署在自己的服务器上。本评测依据官网、文档和代码仓库，介绍安装、要求、本地模型、用法、常见错误、数据流向、许可和替代方案。",
+    metaDescription: "GAIA 评测：每天早上整理邮件、起草回复并准备会议的助手，可用官方云服务，也可部署在自己的服务器上。本文介绍安装、硬件要求和许可。",
+    twitterDescription: "GAIA 评测：每天早上整理邮件、起草回复并准备会议的助手，可用官方云服务，也可部署在自己的服务器上。本文介绍安装、硬件要求和许可。",
+    audience: "想要处理邮件和日历的自托管助理、并需了解外部服务、许可证和硬件要求的用户。",
+    readTime: "阅读约7分钟",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia 评测',
+    primaryTerm: "gaia 评测",
     targetKeywords: [
-      'gaia 评测',
-      'heygaia',
-      'gaia ai 助理',
-      'gaia 自托管',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia 对比 chatgpt',
+      "gaia 评测",
+      "heygaia",
+      "gaia ai 助理",
+      "gaia 自托管",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia 对比 chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA 是 The Experience Company 的主动式助理，可付费使用，或出于非商业目的自托管。** **自建服务器可使用本地 Ollama 模型，但连接 Gmail 或日历要经过你自己的 Composio 项目。**',
+    leadAnswerBlock: "**据开发者介绍，GAIA 是一款每天早上分拣收件箱、保存回复草稿、并在会议前为你准备要点的个人助手，可用官方云服务或部署在自己的服务器上。** 非商业用途自托管免费，可以使用本地 Ollama 模型。Gmail 和日历通过你自己的 Composio 项目连接。",
     quickAnswerTop: {
       zh: {
-        question: 'GAIA 能完全在自己的机器上运行吗？',
-        answer: '只能部分实现。服务器、数据库和文件在你的硬件上，模型可用本地 Ollama，但 Gmail 等应用连接依赖外部服务 Composio。',
+        question: "GAIA 能在我自己的服务器上运行吗？",
+        answer: "能。GAIA 可在约 8 GB 内存的 Linux 服务器或 Mac 上自托管，并可使用本地 Ollama 模型。",
         bullets: [
-          '自托管需约 8GB 内存的 Linux 服务器或 Mac。',
-          '仅非商业用途免费。',
-          '托管版 Pro 标价每月 30 美元。',
-          '本地代码执行默认关闭。',
+          "Gmail 等应用连接经由你自己的 Composio 项目，这是一项外部服务。",
+          "仅非商业用途的自托管免费，企业需要单独授权。",
+          "云端 Pro 方案标价每月 30 美元。",
+          "本地代码执行默认关闭。"
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: '快速回答',
-        anchor: 'quick-answer',
+        label: "快速回答",
+        anchor: "quick-answer"
       },
       {
-        label: '安装 GAIA 之前',
-        anchor: 'before-you-install',
+        label: "获取方式",
+        anchor: "get-it"
       },
       {
-        label: 'GAIA 是什么？',
-        anchor: 'what-is-gaia',
+        label: "GAIA 是什么？",
+        anchor: "what-is-gaia"
       },
       {
-        label: '获取方式',
-        anchor: 'get-it',
+        label: "安装并设置 GAIA",
+        anchor: "setup"
       },
       {
-        label: '系统要求',
-        anchor: 'requirements',
+        label: "系统要求",
+        anchor: "requirements"
       },
       {
-        label: '来源可证实的功能',
-        anchor: 'key-features',
+        label: "本地模型支持",
+        anchor: "local-models"
       },
       {
-        label: '数据流向与隐私',
-        anchor: 'privacy',
+        label: "使用示例",
+        anchor: "usage"
       },
       {
-        label: '未能核实的内容',
-        anchor: 'who-should-not-use',
+        label: "常见错误",
+        anchor: "common-mistakes"
       },
       {
-        label: '竞品与替代方案',
-        anchor: 'vs-alternatives',
+        label: "数据流向与隐私",
+        anchor: "privacy"
       },
       {
-        label: '常见问题',
-        anchor: 'faq',
+        label: "竞品与替代方案",
+        anchor: "vs-alternatives"
       },
       {
-        label: '结论',
-        anchor: 'verdict',
+        label: "常见问题",
+        anchor: "faq"
       },
       {
-        label: '来源',
-        anchor: 'sources',
+        label: "结论",
+        anchor: "verdict"
       },
       {
-        label: '相关阅读',
-        anchor: 'related-reading',
+        label: "来源",
+        anchor: "sources"
       },
+      {
+        label: "相关阅读",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: '核心要点',
+        id: "tldr",
+        title: "核心要点",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA 是在邮件、日历、任务等应用中工作、可按时间或事件自动行动的助理。',
+            type: "one-sentence",
+            text: "GAIA 是在邮件、日历、任务等应用中工作、可按时间或事件自动行动的助理。"
           },
           {
-            type: 'plain-terms',
-            text: '连接账号后，它在厂商云端或你的服务器上准备简报和草稿。',
-          },
+            type: "plain-terms",
+            text: "连接账号后，它在厂商云端或你的服务器上准备简报和草稿。"
+          }
         ],
         items: [
-          '维护情况：最新 API 版本为 2026年12月8日的 0.28.0，仓库在 2026年12月25日仍有提交，不适用停更警告。',
-          '名称：与 AMD 的 [GAIA](/zh/power-local-llm/amd-gaia-review) 是不同项目。',
-          '许可：PolyForm Noncommercial 1.0.0，企业内部使用需企业许可。',
-          '厂商：The Experience Company, Inc.，美国特拉华州公司。',
+          "亮点：开发者称，连接 Gmail 后每天早上分拣新邮件并保存回复草稿，但不会自动发送。",
+          "另有会议简报、自然语言工作流、可编辑记忆、MCP 工具和聊天应用接入。",
+          "版本：API 0.28.0 和桌面版 0.10.0 发布于 2026 年 12 月 8 日；仓库于 2026 年 12 月 31 日更新。",
+          "许可：PolyForm Noncommercial 1.0.0。",
+          "开发者：The Experience Company, Inc.，特拉华州公司。",
+          "它不是 [AMD 的 GAIA](/zh/power-local-llm/amd-gaia-review)，两者是不同项目。"
         ],
         callouts: [
           {
-            type: 'note',
-            text: '本评测基于 2026年12月25日读取的厂商页面、文档、许可证和代码仓库。PromptQuorum 未运行 GAIA，因此不评价草稿和自动化质量。',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: '安装 GAIA 之前',
-        content: '**安装前请弄清需要哪些外部服务，以及许可证允许什么。**',
-        items: [
-          '容易忽略：[集成文档](https://docs.heygaia.io/self-hosting/composio-integrations)说明，Gmail、日历、Slack 等应用需要你自己的 Composio 项目和密钥。',
-          '已知限制：[桌面应用指南](https://docs.heygaia.io/self-hosting/desktop-app)称其提到的版本尚不能连接自建服务器；请核对当前版本或改用浏览器。',
-          '注意：可选的[本地代码沙箱](https://docs.heygaia.io/self-hosting/ai-models-and-tools)需要 Docker 套接字，文档称其等同于服务器 root 权限。',
-          '替代方案：带聊天渠道的 MIT 许可智能体 [CowAgent](/zh/power-local-llm/cowagent-review)，或在自己 Cloudflare 账户上处理邮件的 [Agentic Inbox](/zh/power-local-llm/agentic-inbox-review)。',
-          '本页补充：把外部服务、许可限制和数据流向放在一处。',
-        ],
-        note: '读取日期：2026年12月25日。',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'GAIA 是什么？',
-        content: [
-          '**GAIA 是连接你的工具后自行工作的助理：分拣邮件、起草回复、会前简报和运行工作流。** 它保存可编辑、导出或删除的记忆。',
-          '除网页版外，厂商还列出桌面和移动应用，以及通过 WhatsApp、Telegram、Slack、Discord 使用。可添加 MCP 服务器作为工具。代码位于 [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)。',
-        ],
+            type: "note",
+            text: "未经实测：PromptQuorum 没有安装或运行过 GAIA。关于功能和隐私的说法来自开发者。"
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: '获取方式',
+        id: "get-it",
+        title: "获取方式",
         content: [
-          '**可使用托管服务，或用一条命令安装服务器。**',
+          "**可使用云服务，也可用一条命令部署自己的服务器。**"
         ],
         columns: [
-          '项目',
-          '获取途径',
+          "项目",
+          "获取途径"
         ],
         rows: [
           {
-            '项目': '自托管',
-            '获取途径': 'curl -fsSL https://heygaia.io/install.sh | sh（[指南](https://docs.heygaia.io/self-hosting/walkthrough)）',
+            "项目": "自托管",
+            "获取途径": "curl -fsSL https://heygaia.io/install.sh | sh（[指南](https://docs.heygaia.io/self-hosting/walkthrough)）"
           },
           {
-            '项目': '桌面应用',
-            '获取途径': '[heygaia.io/download](https://heygaia.io/download)，支持 macOS、Windows、Linux（仓库标注为测试版）',
+            "项目": "桌面应用",
+            "获取途径": "[heygaia.io/download](https://heygaia.io/download)，支持 macOS、Windows、Linux（仓库标注为测试版）"
           },
           {
-            '项目': '托管版 Pro',
-            '获取途径': '每月 30 美元（[价格](https://heygaia.io/pricing)），年付免两个月',
+            "项目": "托管版 Pro",
+            "获取途径": "每月 30 美元（[价格](https://heygaia.io/pricing)），年付免两个月"
           },
           {
-            '项目': '官网',
-            '获取途径': '[heygaia.io](https://heygaia.io)',
+            "项目": "官网",
+            "获取途径": "[heygaia.io](https://heygaia.io)"
           },
           {
-            '项目': '隐私政策',
-            '获取途径': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            "项目": "隐私政策",
+            "获取途径": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            '项目': '许可证',
-            '获取途径': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            "项目": "许可证",
+            "获取途径": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            '项目': '源代码',
-            '获取途径': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            "项目": "源代码",
+            "获取途径": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: '安装脚本会安装 GAIA 命令行工具，经你同意后安装 Docker 和服务器。PromptQuorum 未运行该脚本。',
+        note: "脚本会安装 Node.js 和 GAIA 命令行工具，并询问是否进行配置；缺少 Docker 时会自动安装。"
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "GAIA 是什么？",
+        content: [
+          "**GAIA 连接你的工具后会自行开始任务：整理邮件、起草回复、会前简报和运行工作流。** 它维护一份可编辑、导出和删除的记忆。",
+          "除网页版外，开发者还提供桌面端和移动端，并支持通过 iMessage、WhatsApp、Telegram、Slack 和 Discord 聊天。代码位于 [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)。"
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "安装并设置 GAIA",
+        content: "**一条命令安装 CLI 并启动服务器。**",
+        numberedItems: [
+          "在约 8 GB 内存的 Linux 服务器或 Mac 上运行 `curl -fsSL https://heygaia.io/install.sh | sh`（[指南](https://docs.heygaia.io/self-hosting/walkthrough)）。",
+          "询问是否配置时选是，或自行运行 `gaia up`；缺少 Docker 会自动安装。",
+          "打开给出的设置链接（在服务器上为 http://localhost:3000），创建管理员账户。",
+          "添加一个 AI 服务商：OpenRouter、OpenAI 或 Gemini 密钥、兼容 OpenAI 的服务器，或本地 Ollama。",
+          "连接 Gmail 或日历需创建 [Composio](https://composio.dev) 项目，并把密钥填入 Settings 的 Integrations setup（[指南](https://docs.heygaia.io/self-hosting/composio-integrations)）。"
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: '系统要求',
-        content: [
-          '**约 8GB 内存和一个 AI 服务商即可开始。**',
-        ],
-        columns: [
-          '项目',
-          '来源说明',
-        ],
-        rows: [
-          {
-            '项目': '硬件',
-            '来源说明': '约 8GB 内存的 Linux 服务器或 Mac（README 所述）',
-          },
-          {
-            '项目': '软件',
-            '来源说明': 'Docker，缺少时由安装命令装好',
-          },
-          {
-            '项目': 'AI 服务商',
-            '来源说明': 'OpenAI、OpenRouter、Gemini、本地 Ollama 或 OpenAI 兼容服务器',
-          },
-          {
-            '项目': 'Linux 上的 Ollama',
-            '来源说明': '须监听 localhost 以外地址供容器访问，请用防火墙限制',
-          },
-          {
-            '项目': '应用连接',
-            '来源说明': '你自己的 Composio 项目',
-          },
-          {
-            '项目': '代码执行',
-            '来源说明': '默认关闭；本地沙箱或云服务 E2B',
-          },
-        ],
-        note: '8GB 指 GAIA 本身，本地模型需另外占用内存。',
-      },
-      features: {
-        id: 'key-features',
-        title: '来源可证实的功能',
-        content: [
-          '**以下内容来自 README 和文档，均未经测试。**',
-        ],
+        id: "requirements",
+        title: "系统要求",
+        content: "**约 8 GB 内存和一个 AI 服务商即可开始。**",
         items: [
-          '**主动任务。** 连接相应工具后，邮件分拣、会议简报和提醒自动开始。',
-          '**工作流。** 用日常语言描述，按时间或事件触发。',
-          '**无需密钥的工具。** 网页搜索走 DuckDuckGo，页面由服务器上的浏览器读取（[文档](https://docs.heygaia.io/self-hosting/ai-models-and-tools)）。',
-          '**语音。** 列有通话和设备端唤醒词，自托管下是否可用未核实。',
-          '**团队使用。** 管理员可邀请共享 AI 密钥的成员。',
-        ],
+          "**电脑：** 约 8 GB 内存的 Linux 服务器或 Mac。",
+          "**内存占用：** 据[维护页面](https://docs.heygaia.io/self-hosting/maintenance)，仅嵌入模型就约占 1.8 GB。",
+          "**软件：** Docker，缺少时由安装命令安装。",
+          "**本地模型：** 需要在 GAIA 的 8 GB 之外另备内存。",
+          "**应用连接：** 自己的 Composio 项目。"
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "本地模型支持",
+        content: "**无需 API 密钥即可使用本地 Ollama 模型（[AI 模型](https://docs.heygaia.io/self-hosting/ai-models-and-tools)）。**",
+        items: [
+          "**用 Ollama 启动：** `gaia up --llm-provider ollama --llm-model qwen3`。",
+          "**容器访问地址：** 设置页会填入 `http://host.docker.internal:11434`。",
+          "**Linux：** 用 `OLLAMA_HOST=0.0.0.0 ollama serve` 启动以便容器访问，并用防火墙限制访问。",
+          "**图片：** 文档称只有 OpenRouter、Gemini、OpenAI 和 Cloudflare 能描述图片。",
+          "**其他服务器：** 任何 OpenAI 风格接口都可作为自定义服务商添加。"
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "使用示例",
+        items: [
+          "**邮件：** “总结我的未读邮件，为需要回复的起草回信。”",
+          "**会议：** 连接日历后，会前收到简报，提前十分钟提醒。",
+          "**定时任务：** 用自然语言描述工作流，工作日 9 点或收到新邮件时运行。",
+          "**搜索与阅读：** DuckDuckGo 搜索和服务器端网页读取无需密钥（[工具](https://docs.heygaia.io/self-hosting/ai-models-and-tools)）。",
+          "**自己的笔记本：** `gaia bridge` 通过一条出站连接把文件夹或本地工具共享给服务器。"
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "常见错误",
+        items: [
+          "**忽略 Composio：** 没有自己的项目，自托管时无法连接 Gmail 和日历（[指南](https://docs.heygaia.io/self-hosting/composio-integrations)）。",
+          "**删除 Docker 卷：** `docker system prune --volumes` 或 `docker compose down -v` 会删掉用户、聊天和密钥（[维护](https://docs.heygaia.io/self-hosting/maintenance)）。",
+          "**备份不加保护：** 备份包含保护已存 AI 密钥的密钥。",
+          "**随意开启代码沙箱：** 它需要 Docker socket，[文档](https://docs.heygaia.io/self-hosting/ai-models-and-tools)称等同于服务器 root 权限。",
+          "**跳过升级步骤：** 未经过 CLI 0.8.0 的安装需先升级到它（[CLI 0.9.0 说明](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)）。",
+          "**以为桌面版能连自己的服务器：** [桌面指南](https://docs.heygaia.io/self-hosting/desktop-app)称所列版本（0.7.1）尚无此功能，[0.10.0 说明](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0)也未提及，用浏览器最稳妥。"
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: '数据流向与隐私',
+        id: "privacy",
+        title: "数据流向与隐私",
         content: [
-          '**自托管时数据库和文件留在你的服务器，但并非所有请求都留在本地。** 使用托管模型时提示词发给该服务商；使用 Composio 时连接和工具调用经由 Composio；添加搜索或沙箱密钥会引入更多服务。',
-          '对于托管服务，[隐私政策](https://heygaia.io/privacy)称提交内容和已连接数据会与 AI 模型服务商共享，你提交的内容可能用于改进服务，但不包括已连接账户中的内容。',
-          '源代码显示，[PostHog 分析客户端](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)仅在配置了项目令牌和主机时启动。',
+          "**自托管把数据库和文件留在你的服务器上，但云端模型和应用连接仍会接收数据。**"
+        ],
+        items: [
+          "使用云端模型时提示词发给该服务商；应用连接和工具调用经由 Composio。可选的搜索和沙箱密钥（如 Tavily 或 E2B）会引入更多服务。",
+          "开发者称邮件正文、日程和文档仅在需要时读取，不复制进数据库，连接令牌经过加密。",
+          "云服务的[隐私政策](https://heygaia.io/privacy)称内容会与 AI 模型服务商共享；[条款](https://heygaia.io/terms)称已连接账户的内容不用于改进服务。但两份文件称，你直接提交的内容可能用于改进服务。",
+          "源码中 [PostHog 客户端](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)仅在配置了令牌和主机时启动。"
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorum 未抓取自托管安装的网络流量。服务条款称，自托管使用代码受 PolyForm 许可证约束。',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: '未能核实的内容',
-        items: [
-          '**离线使用。** 未测试搭配 Ollama 的实例能否断网运行。',
-          '**其他遥测。** 仅阅读了分析客户端的启动条件。',
-          '**质量。** 草稿、分拣和浏览器操作未经核实。',
-        ],
+            type: "note",
+            text: "邮件和日历含有他人信息，尤其在工作中请确认可以连接哪些内容。本文不构成法律建议。"
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: '竞品与替代方案',
+        title: "竞品与替代方案",
         columns: [
-          '应用',
-          '平台',
-          '价格 / 许可',
-          '主要区别',
+          "应用",
+          "平台",
+          "价格 / 许可",
+          "主要区别"
         ],
         rows: [
           {
-            '应用': '[CowAgent](/zh/power-local-llm/cowagent-review)',
-            '平台': 'macOS、Windows、Linux、Android、iOS',
-            '价格 / 许可': '应用免费、云服务付费 / MIT',
-            '主要区别': '带聊天渠道和桌面应用的智能体',
+            "应用": "[CowAgent](/zh/power-local-llm/cowagent-review)",
+            "平台": "macOS、Windows、Linux、Android、iOS",
+            "价格 / 许可": "应用免费、云服务付费 / MIT",
+            "主要区别": "带聊天渠道和桌面应用的智能体"
           },
           {
-            '应用': '[Agentic Inbox](/zh/power-local-llm/agentic-inbox-review)',
-            '平台': '网页（自己的 Cloudflare 账户）',
-            '价格 / 许可': '免费 / Apache-2.0',
-            '主要区别': '带读信与起草智能体的邮件客户端',
-          },
+            "应用": "[Agentic Inbox](/zh/power-local-llm/agentic-inbox-review)",
+            "平台": "网页（自己的 Cloudflare 账户）",
+            "价格 / 许可": "免费 / Apache-2.0",
+            "主要区别": "带读信与起草智能体的邮件客户端"
+          }
         ],
-        note: '请以各项目页面的现行条款为准；未与 GAIA 做过对比测试。',
+        note: "最新条款请查看各项目页面。"
       },
       faq: {
-        id: 'faq',
-        title: '常见问题',
+        id: "faq",
+        title: "常见问题",
         faqs: [
           {
-            q: 'GAIA 是开源软件吗？',
-            a: '厂商称其开源。但 PolyForm Noncommercial 仅限非商业用途，因此并非 OSI 认可的开源许可证。',
+            q: "GAIA 开源吗？",
+            a: "开发者称其开源。PolyForm Noncommercial 仅限非商业用途，因此不是 OSI 认可的开源许可。"
           },
           {
-            q: '自托管真的免费吗？',
-            a: '非商业用途下代码免费，模型 API、付费集成和服务器费用自付。',
+            q: "自托管免费吗？",
+            a: "非商业用途代码免费，模型接口、付费集成和主机费用自理。"
           },
           {
-            q: '有云版本吗？',
-            a: '有，付费 Pro 套餐以及按需报价的企业方案。',
+            q: "有云端版本吗？",
+            a: "有，Pro 方案每月 30 美元，按年付费赠两个月，另有企业方案。"
           },
           {
-            q: '本页描述哪个版本？',
-            a: '2026年12月8日的 API 版本 0.28.0；仓库每天都在变化。',
-          },
-        ],
+            q: "本页描述哪个版本？",
+            a: "2026 年 12 月 8 日发布的 API 0.28.0；仓库每天都在变化。"
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: '结论',
-        content: 'GAIA 适合想在一处处理邮件、日历和聊天应用、并接受付费云服务或自行维护服务器的人。没有企业许可的公司，或不希望在助理与账户之间有外部服务的人，不太适合。',
+        id: "verdict",
+        title: "结论",
+        content: "如果想让一个助手统一处理邮件、日历和聊天应用并主动执行任务，GAIA 值得部署。每天早上的收件箱整理和配合 Ollama 自托管是它的强项。请准备 Composio 账户，企业使用需取得企业授权。"
       },
       sources: {
-        id: 'sources',
-        title: '来源',
+        id: "sources",
+        title: "来源",
         items: [
-          '[GAIA 代码仓库与 README](https://github.com/theexperiencecompany/gaia)，2026年12月25日读取。',
-          '[版本 api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0)，2026年12月8日。',
-          '[自托管指南](https://docs.heygaia.io/self-hosting/walkthrough)、[模型与工具](https://docs.heygaia.io/self-hosting/ai-models-and-tools)和[集成](https://docs.heygaia.io/self-hosting/composio-integrations)。',
-          '[价格](https://heygaia.io/pricing)、[隐私政策](https://heygaia.io/privacy)和[条款](https://heygaia.io/terms)。',
-          '[PostHog 客户端源码](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)和[许可证](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)。',
-        ],
+          "[仓库与 README](https://github.com/theexperiencecompany/gaia) — 功能、要求和常见问题。",
+          "[发布版本](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0、CLI 0.9.0、桌面版 0.10.0。",
+          "[指南](https://docs.heygaia.io/self-hosting/walkthrough)、[AI 模型](https://docs.heygaia.io/self-hosting/ai-models-and-tools)与 [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — 安装。",
+          "[维护](https://docs.heygaia.io/self-hosting/maintenance)与[桌面版](https://docs.heygaia.io/self-hosting/desktop-app)文档 — 备份与限制。",
+          "[价格](https://heygaia.io/pricing)、[隐私政策](https://heygaia.io/privacy)与[条款](https://heygaia.io/terms)。",
+          "[PostHog 源码](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)与[许可证](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)。"
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: '相关阅读',
+        id: "related-reading",
+        title: "相关阅读",
         items: [
-          '[CowAgent](/zh/power-local-llm/cowagent-review) — 带记忆和聊天渠道的个人智能体。',
-          '[Agentic Inbox](/zh/power-local-llm/agentic-inbox-review) — 带 AI 智能体的自托管邮件客户端。',
-          '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
-        ],
-      },
-    },
+          "[CowAgent](/zh/power-local-llm/cowagent-review) — 带记忆和聊天渠道的个人智能体。",
+          "[Agentic Inbox](/zh/power-local-llm/agentic-inbox-review) — 带 AI 智能体的自托管邮件客户端。",
+          "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。"
+        ]
+      }
+    }
   },
   ar: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'مراجعة GAIA: ربط Gmail في خادمك يمر عبر Composio',
-    seoTitle: 'مراجعة GAIA: ربط Gmail في خادمك يمر عبر Composio',
-    intro: 'GAIA من [The Experience Company](https://heygaia.io) مساعد شخصي يفرز البريد ويحضّر الاجتماعات ويشغّل سير العمل، مستضافا لدى الشركة أو على خادمك. تستند هذه المراجعة إلى الموقع الرسمي والتوثيق والمستودع كما قُرئت في 25 ديسمبر 2026، ولم يثبّت PromptQuorum أداة GAIA ولم يختبرها.',
-    metaDescription: 'مراجعة GAIA: على خادمك يُربط Gmail والتقويم عبر مشروع Composio خاص بك، والرخصة تقتصر على الاستخدام غير التجاري. المتطلبات والتنبيهات.',
-    twitterDescription: 'مراجعة GAIA: مساعد باستضافة ذاتية، والربط عبر Composio، والرخصة غير تجارية.',
-    audience: 'من يريد مساعدا باستضافة ذاتية للبريد والتقويم ويحتاج إلى معرفة الخدمات الخارجية والرخصة والعتاد.',
-    readTime: '7 دقائق للقراءة',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "مراجعة GAIA: مساعد بريد على خادمك الخاص",
+    seoTitle: "مراجعة GAIA: مساعد بريد يمكنك استضافته بنفسك",
+    intro: "GAIA من [The Experience Company](https://heygaia.io) مساعد شخصي يفرز البريد ويحضّر للاجتماعات ويشغّل سير العمل، مستضافًا لدى المطوّر أو على خادمك. تتناول المراجعة التثبيت والمتطلبات والنماذج المحلية والاستخدام والأخطاء الشائعة وتدفق البيانات والترخيص والبدائل، اعتمادًا على الموقع والوثائق والمستودع.",
+    metaDescription: "مراجعة GAIA: مساعد يفرز بريدك كل صباح ويُعدّ مسودات الردود ويجهّزك للاجتماعات، في سحابة المطوّر أو على خادمك. خطوات التثبيت والمتطلبات والترخيص.",
+    twitterDescription: "مراجعة GAIA: مساعد يفرز بريدك كل صباح ويُعدّ مسودات الردود ويجهّزك للاجتماعات، في سحابة المطوّر أو على خادمك. خطوات التثبيت والمتطلبات والترخيص.",
+    audience: "من يريد مساعدا باستضافة ذاتية للبريد والتقويم ويحتاج إلى معرفة الخدمات الخارجية والرخصة والعتاد.",
+    readTime: "7 دقائق للقراءة",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'مراجعة gaia',
+    primaryTerm: "مراجعة gaia",
     targetKeywords: [
-      'مراجعة gaia',
-      'heygaia',
-      'مساعد gaia بالذكاء الاصطناعي',
-      'gaia استضافة ذاتية',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia مقابل chatgpt',
+      "مراجعة gaia",
+      "heygaia",
+      "مساعد gaia بالذكاء الاصطناعي",
+      "gaia استضافة ذاتية",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia مقابل chatgpt"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA مساعد استباقي من The Experience Company يُستخدم كخدمة مدفوعة أو باستضافة ذاتية لأغراض غير تجارية.** **يمكن للخادم الخاص استخدام نموذج Ollama محلي، لكن ربط Gmail أو التقويم يمر عبر مشروع Composio خاص بك.**',
+    leadAnswerBlock: "**GAIA مساعد شخصي يفرز، بحسب مطوّره، بريدك كل صباح ويحفظ مسودات الردود ويُطلعك على المطلوب قبل الاجتماعات، في سحابة المطوّر أو على خادمك.** الاستضافة الذاتية مجانية للاستخدام غير التجاري ويمكنها استخدام نموذج Ollama محلي. يتصل Gmail والتقويم عبر مشروع Composio خاص بك.",
     quickAnswerTop: {
       ar: {
-        question: 'هل يعمل GAIA بالكامل على جهازك؟',
-        answer: 'جزئيا. الخادم وقاعدة البيانات والملفات على عتادك ويمكن أن يكون النموذج Ollama محليا، لكن روابط مثل Gmail تستخدم Composio وهي خدمة خارجية.',
+        question: "هل يعمل GAIA على خادمي الخاص؟",
+        answer: "نعم، يمكن استضافته على خادم Linux أو Mac بذاكرة نحو 8 GB واستخدام نموذج Ollama محلي.",
         bullets: [
-          'تحتاج الاستضافة الذاتية إلى نحو 8 جيجابايت من الذاكرة على خادم Linux أو Mac.',
-          'مجانية للاستخدام غير التجاري فقط.',
-          'خطة Pro المستضافة معلنة بسعر 30 دولارا شهريا.',
-          'تنفيذ الشيفرة محليا معطل افتراضيا.',
+          "اتصالات التطبيقات مثل Gmail تمر عبر مشروع Composio خاص بك، وهو خدمة خارجية.",
+          "الاستضافة الذاتية مجانية للاستخدام غير التجاري فقط، وتحتاج الشركات إلى ترخيص.",
+          "خطة Pro السحابية مدرجة بسعر 30 دولارًا شهريًا.",
+          "تنفيذ الشيفرة محليًا متوقف حتى تفعّله."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: 'إجابة سريعة',
-        anchor: 'quick-answer',
+        label: "إجابة سريعة",
+        anchor: "quick-answer"
       },
       {
-        label: 'قبل تثبيت GAIA',
-        anchor: 'before-you-install',
+        label: "طرق الحصول عليه",
+        anchor: "get-it"
       },
       {
-        label: 'ما هو GAIA؟',
-        anchor: 'what-is-gaia',
+        label: "ما هو GAIA؟",
+        anchor: "what-is-gaia"
       },
       {
-        label: 'طرق الحصول عليه',
-        anchor: 'get-it',
+        label: "تثبيت GAIA وإعداده",
+        anchor: "setup"
       },
       {
-        label: 'المتطلبات',
-        anchor: 'requirements',
+        label: "المتطلبات",
+        anchor: "requirements"
       },
       {
-        label: 'ميزات تؤكدها المصادر',
-        anchor: 'key-features',
+        label: "دعم النماذج المحلية",
+        anchor: "local-models"
       },
       {
-        label: 'تدفق البيانات والخصوصية',
-        anchor: 'privacy',
+        label: "أمثلة على الاستخدام",
+        anchor: "usage"
       },
       {
-        label: 'ما لم نتمكن من التحقق منه',
-        anchor: 'who-should-not-use',
+        label: "أخطاء شائعة",
+        anchor: "common-mistakes"
       },
       {
-        label: 'المنافسون والبدائل',
-        anchor: 'vs-alternatives',
+        label: "تدفق البيانات والخصوصية",
+        anchor: "privacy"
       },
       {
-        label: 'الأسئلة الشائعة',
-        anchor: 'faq',
+        label: "المنافسون والبدائل",
+        anchor: "vs-alternatives"
       },
       {
-        label: 'الخلاصة',
-        anchor: 'verdict',
+        label: "الأسئلة الشائعة",
+        anchor: "faq"
       },
       {
-        label: 'المصادر',
-        anchor: 'sources',
+        label: "الخلاصة",
+        anchor: "verdict"
       },
       {
-        label: 'قراءات ذات صلة',
-        anchor: 'related-reading',
+        label: "المصادر",
+        anchor: "sources"
       },
+      {
+        label: "قراءات ذات صلة",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: 'النقاط الرئيسية',
+        id: "tldr",
+        title: "النقاط الرئيسية",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA مساعد يعمل داخل بريدك وتقويمك ومهامك وتطبيقات أخرى ويتصرف وفق جدول أو عند وقوع أحداث.',
+            type: "one-sentence",
+            text: "GAIA مساعد يعمل داخل بريدك وتقويمك ومهامك وتطبيقات أخرى ويتصرف وفق جدول أو عند وقوع أحداث."
           },
           {
-            type: 'plain-terms',
-            text: 'تربط حساباتك فيعدّ ملخصات ومسودات، في سحابة الشركة أو على خادمك.',
-          },
+            type: "plain-terms",
+            text: "تربط حساباتك فيعدّ ملخصات ومسودات، في سحابة الشركة أو على خادمك."
+          }
         ],
         items: [
-          'الصيانة: أحدث إصدار للواجهة هو 0.28.0 بتاريخ 8 ديسمبر 2026، وفي المستودع تغييرات بتاريخ 25 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
-          'الاسم: ليس هو [GAIA من AMD](/ar/power-local-llm/amd-gaia-review)، فذاك مشروع آخر.',
-          'الرخصة: PolyForm Noncommercial 1.0.0، واستخدامه داخل شركة يتطلب رخصة مؤسسات.',
-          'الشركة: The Experience Company, Inc.، شركة مسجلة في ولاية ديلاوير الأمريكية.',
+          "أبرز ما فيه: بحسب المطوّر، بعد ربط Gmail يفرز البريد الجديد كل صباح ويحفظ مسودات الردود دون إرسالها.",
+          "وأيضًا: إحاطات قبل الاجتماعات وسير عمل بلغة عادية وذاكرة قابلة للتعديل وأدوات MCP وتطبيقات الدردشة.",
+          "الإصدارات: API 0.28.0 وسطح المكتب 0.10.0 بتاريخ 8 ديسمبر 2026؛ وحُدّث المستودع في 31 ديسمبر 2026.",
+          "الترخيص: PolyForm Noncommercial 1.0.0.",
+          "المطوّر: The Experience Company, Inc.، شركة مسجلة في ديلاوير.",
+          "ليس هذا [GAIA من AMD](/ar/power-local-llm/amd-gaia-review) فهو مشروع مختلف."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'تعتمد هذه المراجعة على صفحات الشركة والتوثيق والرخصة والمستودع كما قُرئت في 25 ديسمبر 2026. لم يشغّل PromptQuorum أداة GAIA، لذا لا يقيّم جودة المسودات أو الأتمتة.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'قبل تثبيت GAIA',
-        content: '**اعرف قبل التثبيت الخدمات الخارجية المطلوبة وما تسمح به الرخصة.**',
-        items: [
-          'ما لا يظهر أولا: وفق [توثيق التكاملات](https://docs.heygaia.io/self-hosting/composio-integrations) يحتاج Gmail والتقويم وSlack وغيرها إلى مشروع ومفتاح Composio خاصين بك.',
-          'قيد معروف: يذكر [دليل تطبيق سطح المكتب](https://docs.heygaia.io/self-hosting/desktop-app) أن الاتصال بخادمك لم يكن متاحا في الإصدار الذي يشير إليه، فتحقق من الإصدار الحالي أو استخدم المتصفح.',
-          'تنبيه: [بيئة تنفيذ الشيفرة المحلية](https://docs.heygaia.io/self-hosting/ai-models-and-tools) الاختيارية تحتاج إلى مقبس Docker، ويعدّه التوثيق مساويا لصلاحية root على الخادم.',
-          'البدائل: [CowAgent](/ar/power-local-llm/cowagent-review) وكيل برخصة MIT مع قنوات دردشة، أو [Agentic Inbox](/ar/power-local-llm/agentic-inbox-review) للبريد على حساب Cloudflare الخاص بك.',
-          'ما تضيفه هذه الصفحة: الخدمات الخارجية وقيد الرخصة وتدفق البيانات في مكان واحد.',
-        ],
-        note: 'قُرئت المصادر في 25 ديسمبر 2026.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'ما هو GAIA؟',
-        content: [
-          '**GAIA مساعد يتصل بأدواتك ويعمل بنفسه: يفرز البريد ويصوغ الردود ويلخص قبل الاجتماعات ويشغّل سير العمل.** ويحتفظ بذاكرة يمكنك تعديلها أو تصديرها أو حذفها.',
-          'إلى جانب تطبيق الويب تذكر الشركة تطبيقات لسطح المكتب والهاتف والوصول عبر WhatsApp وTelegram وSlack وDiscord. ويمكن إضافة خوادم MCP كأدوات. الشيفرة في [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia).',
-        ],
+            type: "note",
+            text: "لم نختبره عمليًا: لم تثبّت PromptQuorum تطبيق GAIA ولم تشغّله. ما يرد عن الميزات والخصوصية هو كلام المطوّر."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: 'طرق الحصول عليه',
+        id: "get-it",
+        title: "طرق الحصول عليه",
         content: [
-          '**استخدم الخدمة المستضافة أو ثبّت خادما بأمر واحد.**',
+          "**استخدم الخدمة المستضافة أو ثبّت خادمك الخاص بأمر واحد.**"
         ],
         columns: [
-          'الخيار',
-          'طريقة الحصول',
+          "الخيار",
+          "طريقة الحصول"
         ],
         rows: [
           {
-            'الخيار': 'استضافة ذاتية',
-            'طريقة الحصول': 'curl -fsSL https://heygaia.io/install.sh | sh ([الدليل](https://docs.heygaia.io/self-hosting/walkthrough))',
+            "الخيار": "استضافة ذاتية",
+            "طريقة الحصول": "curl -fsSL https://heygaia.io/install.sh | sh ([الدليل](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            'الخيار': 'تطبيق سطح المكتب',
-            'طريقة الحصول': '[heygaia.io/download](https://heygaia.io/download) لأنظمة macOS وWindows وLinux (تجريبي حسب المستودع)',
+            "الخيار": "تطبيق سطح المكتب",
+            "طريقة الحصول": "[heygaia.io/download](https://heygaia.io/download) لأنظمة macOS وWindows وLinux (تجريبي حسب المستودع)"
           },
           {
-            'الخيار': 'Pro المستضافة',
-            'طريقة الحصول': '30 دولارا شهريا ([الأسعار](https://heygaia.io/pricing))، وشهران مجانا عند الدفع سنويا',
+            "الخيار": "Pro المستضافة",
+            "طريقة الحصول": "30 دولارا شهريا ([الأسعار](https://heygaia.io/pricing))، وشهران مجانا عند الدفع سنويا"
           },
           {
-            'الخيار': 'الموقع',
-            'طريقة الحصول': '[heygaia.io](https://heygaia.io)',
+            "الخيار": "الموقع",
+            "طريقة الحصول": "[heygaia.io](https://heygaia.io)"
           },
           {
-            'الخيار': 'سياسة الخصوصية',
-            'طريقة الحصول': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            "الخيار": "سياسة الخصوصية",
+            "طريقة الحصول": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            'الخيار': 'الرخصة',
-            'طريقة الحصول': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            "الخيار": "الرخصة",
+            "طريقة الحصول": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            'الخيار': 'الشيفرة المصدرية',
-            'طريقة الحصول': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            "الخيار": "الشيفرة المصدرية",
+            "طريقة الحصول": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: 'يثبّت السكربت أداة سطر الأوامر الخاصة بـ GAIA ثم، بموافقتك، Docker والخادم. لم يشغّله PromptQuorum.',
+        note: "يثبّت السكربت Node.js وأداة سطر أوامر GAIA ثم يسأل إن كنت تريد الإعداد، ويثبّت Docker إن لم يوجد."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "ما هو GAIA؟",
+        content: [
+          "**يتصل GAIA بأدواتك ويبدأ المهام من تلقاء نفسه: يفرز البريد ويصوغ الردود ويُعدّك للاجتماعات ويشغّل سير العمل.** ويحتفظ بذاكرة يمكنك تعديلها أو تصديرها أو حذفها.",
+          "إلى جانب تطبيق الويب يذكر المطوّر تطبيقات لسطح المكتب والهاتف والدردشة عبر iMessage وWhatsApp وTelegram وSlack وDiscord. الشيفرة في [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "تثبيت GAIA وإعداده",
+        content: "**أمر واحد يثبّت الأداة ويشغّل الخادم.**",
+        numberedItems: [
+          "على خادم Linux أو Mac بذاكرة نحو 8 GB نفّذ `curl -fsSL https://heygaia.io/install.sh | sh` ([الدليل](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "أجب بنعم عند سؤال الإعداد أو شغّل `gaia up`؛ ويُثبّت Docker إن لم يوجد.",
+          "افتح رابط الإعداد الظاهر (على الخادم http://localhost:3000) وأنشئ حساب المدير.",
+          "أضف مزوّد ذكاء اصطناعي: مفتاح OpenRouter أو OpenAI أو Gemini أو خادمًا متوافقًا مع OpenAI أو Ollama محليًا.",
+          "لربط Gmail أو التقويم أنشئ مشروعًا في [Composio](https://composio.dev) والصق مفتاحه في Settings ثم Integrations setup ([الدليل](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: 'المتطلبات',
-        content: [
-          '**يكفي نحو 8 جيجابايت من الذاكرة ومزوّد ذكاء اصطناعي واحد للبدء.**',
-        ],
-        columns: [
-          'البند',
-          'ما تذكره المصادر',
-        ],
-        rows: [
-          {
-            'البند': 'العتاد',
-            'ما تذكره المصادر': 'خادم Linux أو Mac بنحو 8 جيجابايت من الذاكرة حسب README',
-          },
-          {
-            'البند': 'البرمجيات',
-            'ما تذكره المصادر': 'Docker، ويثبته أمر الإعداد إن لم يوجد',
-          },
-          {
-            'البند': 'مزوّد الذكاء الاصطناعي',
-            'ما تذكره المصادر': 'OpenAI أو OpenRouter أو Gemini أو Ollama محلي أو خادم متوافق مع OpenAI',
-          },
-          {
-            'البند': 'Ollama على Linux',
-            'ما تذكره المصادر': 'يجب أن يستمع خارج localhost ليصل إليه الحاوية، فقيّد الوصول بجدار ناري',
-          },
-          {
-            'البند': 'ربط التطبيقات',
-            'ما تذكره المصادر': 'مشروع Composio خاص بك',
-          },
-          {
-            'البند': 'تنفيذ الشيفرة',
-            'ما تذكره المصادر': 'معطل افتراضيا؛ بيئة محلية أو خدمة E2B السحابية',
-          },
-        ],
-        note: 'رقم 8 جيجابايت يخص GAIA نفسه، ويحتاج النموذج المحلي إلى ذاكرة إضافية.',
-      },
-      features: {
-        id: 'key-features',
-        title: 'ميزات تؤكدها المصادر',
-        content: [
-          '**البنود التالية من README والتوثيق، ولم يُختبر أي منها.**',
-        ],
+        id: "requirements",
+        title: "المتطلبات",
+        content: "**يكفي للبدء نحو 8 GB من الذاكرة ومزوّد ذكاء اصطناعي واحد.**",
         items: [
-          '**مهام استباقية.** يبدأ فرز البريد وملخصات الاجتماعات والتذكيرات بعد ربط الأداة المناسبة.',
-          '**سير العمل.** أتمتة تُوصف بلغة عادية وتعمل وفق جدول أو حدث.',
-          '**أدوات دون مفاتيح.** يعمل البحث عبر DuckDuckGo ويقرأ متصفح على خادمك الصفحات ([التوثيق](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**الصوت.** تُذكر المكالمات وكلمة تنبيه على الجهاز، ولم يُتحقق من توفرها في الاستضافة الذاتية.',
-          '**الفرق.** يستطيع المسؤول دعوة أعضاء يتشاركون مفاتيح الذكاء الاصطناعي.',
-        ],
+          "**الجهاز:** خادم Linux أو Mac بذاكرة نحو 8 GB.",
+          "**الذاكرة:** يحمّل نموذج التضمين وحده نحو 1.8 GB بحسب [صفحة الصيانة](https://docs.heygaia.io/self-hosting/maintenance).",
+          "**البرمجيات:** Docker ويثبّته أمر الإعداد إن لم يوجد.",
+          "**النموذج المحلي:** يحتاج ذاكرة إضافة إلى الـ 8 GB الخاصة بـ GAIA.",
+          "**اتصال التطبيقات:** مشروع Composio خاص بك."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "دعم النماذج المحلية",
+        content: "**يقبل GAIA نموذج Ollama محليًا دون مفتاح API ([النماذج](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**البدء مع Ollama:** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**عنوان الحاوية:** تملأ صفحة الإعداد `http://host.docker.internal:11434`.",
+          "**Linux:** شغّل Ollama بالأمر `OLLAMA_HOST=0.0.0.0 ollama serve` لتصل إليه الحاوية، وقيّد الوصول بجدار ناري.",
+          "**الصور:** بحسب الوثائق لا يصف الصور إلا OpenRouter وGemini وOpenAI وCloudflare.",
+          "**خوادم أخرى:** يمكن إضافة أي واجهة بنمط OpenAI مزوّدًا مخصّصًا."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "أمثلة على الاستخدام",
+        items: [
+          "**البريد:** «لخّص رسائلي غير المقروءة واكتب مسودات ردود لما يحتاج».",
+          "**الاجتماعات:** بعد ربط التقويم تصلك إحاطة قبل كل اجتماع وتذكير قبل عشر دقائق.",
+          "**الجدولة:** صف سير العمل بلغة عادية وشغّله في التاسعة أيام العمل أو عند وصول رسالة.",
+          "**البحث والقراءة:** يعمل بحث DuckDuckGo وقراءة الصفحات على خادمك دون مفاتيح ([الأدوات](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**حاسوبك المحمول:** يشارك `gaia bridge` مجلدًا أو أدوات محلية مع الخادم عبر اتصال صادر."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "أخطاء شائعة",
+        items: [
+          "**تجاهل Composio:** دون مشروعك الخاص لا يتصل Gmail والتقويم على خادمك ([الدليل](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**حذف وحدات تخزين Docker:** يمحو `docker system prune --volumes` أو `docker compose down -v` المستخدمين والمحادثات والمفاتيح ([الصيانة](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**ترك النسخ الاحتياطية دون حماية:** تحتوي النسخة على المفتاح الذي يحمي مفاتيح الذكاء الاصطناعي المحفوظة.",
+          "**تفعيل بيئة تشغيل الشيفرة باستخفاف:** تحتاج مقبس Docker وهو بحسب [الوثائق](https://docs.heygaia.io/self-hosting/ai-models-and-tools) بمثابة صلاحية root.",
+          "**تخطي خطوة ترقية:** من لم يشغّل CLI 0.8.0 عليه المرور به أولًا ([ملاحظات CLI 0.9.0](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**توقّع أن يصل تطبيق سطح المكتب إلى خادمك:** يقول [دليل سطح المكتب](https://docs.heygaia.io/self-hosting/desktop-app) إن الخيار لم يكن في النسخة التي يذكرها (0.7.1)، ولا تذكره [ملاحظات 0.10.0](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0)، فالمتصفح هو الطريق المضمون."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: 'تدفق البيانات والخصوصية',
+        id: "privacy",
+        title: "تدفق البيانات والخصوصية",
         content: [
-          '**في الاستضافة الذاتية تبقى قاعدة البيانات والملفات على خادمك، لكن ليست كل الطلبات.** مع نموذج مستضاف تذهب المطالبات إلى مزوّده، ومع Composio تمر الروابط والاستدعاءات عبرها، وتضيف مفاتيح البحث والبيئة خدمات أخرى.',
-          'بشأن الخدمة المستضافة تقول [سياسة الخصوصية](https://heygaia.io/privacy) إن المحتوى المرسل والبيانات المربوطة تُشارك مع مزوّدي النماذج، وإن ما ترسله قد يُستخدم لتحسين الخدمة باستثناء محتوى الحسابات المربوطة.',
-          'في الشيفرة لا يبدأ [عميل تحليلات PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) إلا عند ضبط رمز المشروع والمضيف.',
+          "**تُبقي الاستضافة الذاتية قاعدة البيانات والملفات على خادمك، لكن النماذج السحابية واتصالات التطبيقات تتلقى بيانات.**"
+        ],
+        items: [
+          "مع نموذج سحابي تذهب المطالبات إلى مزوّده، وتمر الاتصالات واستدعاءات الأدوات عبر Composio. وتضيف مفاتيح البحث وبيئة العزل الاختيارية، مثل Tavily أو E2B، خدمات أخرى.",
+          "بحسب المطوّر تُجلب نصوص البريد والمواعيد والمستندات عند الحاجة ولا تُنسخ إلى قاعدة البيانات، ورموز الوصول مشفّرة.",
+          "تذكر [سياسة الخصوصية](https://heygaia.io/privacy) للخدمة المستضافة مشاركة المحتوى مع مزوّدي النماذج، وتقول [الشروط](https://heygaia.io/terms) إن محتوى الحسابات المتصلة لا يُستخدم لتحسين الخدمة. أما المحتوى الذي ترسله مباشرة فقد يُستخدم لتحسين الخدمة بحسب الوثيقتين.",
+          "في الشيفرة لا يبدأ [عميل PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) إلا عند ضبط الرمز والمضيف."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'لم يرصد PromptQuorum حركة شبكة لتثبيت ذاتي. وتنص الشروط على أن استخدام الشيفرة ذاتيا تحكمه رخصة PolyForm.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: 'ما لم نتمكن من التحقق منه',
-        items: [
-          '**العمل دون إنترنت.** لم يُختبر عمل نسخة تعتمد Ollama دون اتصال.',
-          '**قياسات أخرى.** قُرئ شرط تشغيل عميل التحليلات فقط.',
-          '**الجودة.** المسودات والفرز وإجراءات المتصفح غير متحقق منها.',
-        ],
+            type: "note",
+            text: "يحتوي بريدك وتقويمك على بيانات آخرين، فتحقق مما يجوز لك ربطه ولا سيما في العمل. هذا ليس استشارة قانونية."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: 'المنافسون والبدائل',
+        title: "المنافسون والبدائل",
         columns: [
-          'التطبيق',
-          'المنصات',
-          'السعر / الترخيص',
-          'الفرق الرئيسي',
+          "التطبيق",
+          "المنصات",
+          "السعر / الترخيص",
+          "الفرق الرئيسي"
         ],
         rows: [
           {
-            'التطبيق': '[CowAgent](/ar/power-local-llm/cowagent-review)',
-            'المنصات': 'macOS وWindows وLinux وAndroid وiOS',
-            'السعر / الترخيص': 'التطبيق مجاني والسحابة مدفوعة / MIT',
-            'الفرق الرئيسي': 'وكيل مع قنوات دردشة وتطبيق سطح مكتب',
+            "التطبيق": "[CowAgent](/ar/power-local-llm/cowagent-review)",
+            "المنصات": "macOS وWindows وLinux وAndroid وiOS",
+            "السعر / الترخيص": "التطبيق مجاني والسحابة مدفوعة / MIT",
+            "الفرق الرئيسي": "وكيل مع قنوات دردشة وتطبيق سطح مكتب"
           },
           {
-            'التطبيق': '[Agentic Inbox](/ar/power-local-llm/agentic-inbox-review)',
-            'المنصات': 'الويب على حساب Cloudflare الخاص بك',
-            'السعر / الترخيص': 'مجاني / Apache-2.0',
-            'الفرق الرئيسي': 'عميل بريد مع وكيل يقرأ ويصوغ',
-          },
+            "التطبيق": "[Agentic Inbox](/ar/power-local-llm/agentic-inbox-review)",
+            "المنصات": "الويب على حساب Cloudflare الخاص بك",
+            "السعر / الترخيص": "مجاني / Apache-2.0",
+            "الفرق الرئيسي": "عميل بريد مع وكيل يقرأ ويصوغ"
+          }
         ],
-        note: 'تحقق من الشروط الحالية لكل مشروع، ولم يُقارن أي منها بـ GAIA بالاختبار.',
+        note: "راجع الشروط الحالية في صفحة كل مشروع."
       },
       faq: {
-        id: 'faq',
-        title: 'الأسئلة الشائعة',
+        id: "faq",
+        title: "الأسئلة الشائعة",
         faqs: [
           {
-            q: 'هل GAIA مفتوح المصدر؟',
-            a: 'تصفه الشركة بذلك، لكن رخصة PolyForm Noncommercial تقصر الاستخدام على غير التجاري، فليست رخصة مفتوحة المصدر معتمدة من OSI.',
+            q: "هل GAIA مفتوح المصدر؟",
+            a: "يسمّيه المطوّر كذلك. رخصة PolyForm Noncommercial تقصر الاستخدام على غير التجاري، فهي ليست رخصة معتمدة من OSI."
           },
           {
-            q: 'هل الاستضافة الذاتية مجانية فعلا؟',
-            a: 'الشيفرة مجانية للاستخدام غير التجاري، وتدفع أنت واجهة النموذج والتكاملات المدفوعة والخادم.',
+            q: "هل الاستضافة الذاتية مجانية؟",
+            a: "الشيفرة مجانية للاستخدام غير التجاري، وتدفع أنت واجهات النماذج والتكاملات المدفوعة والاستضافة."
           },
           {
-            q: 'هل توجد نسخة سحابية؟',
-            a: 'نعم، خطة Pro مدفوعة وعرض للمؤسسات بسعر حسب الطلب.',
+            q: "هل توجد نسخة سحابية؟",
+            a: "نعم، خطة Pro بسعر 30 دولارًا شهريًا مع شهرين مجانًا عند الدفع السنوي، وعرض للمؤسسات."
           },
           {
-            q: 'أي إصدار تصف هذه الصفحة؟',
-            a: 'إصدار الواجهة 0.28.0 بتاريخ 8 ديسمبر 2026، والمستودع يتغير يوميا.',
-          },
-        ],
+            q: "أي إصدار تصفه هذه الصفحة؟",
+            a: "إصدار API 0.28.0 بتاريخ 8 ديسمبر 2026؛ والمستودع يتغير يوميًا."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: 'الخلاصة',
-        content: 'GAIA مساعد واسع الوظائف لمن يريد إدارة البريد والتقويم وتطبيقات الدردشة في مكان واحد ويقبل بسحابة مدفوعة أو خادم يصونه. ولا يناسب الشركات دون رخصة مؤسسات، أو من لا يريد خدمات خارجية بين المساعد وحساباته.',
+        id: "verdict",
+        title: "الخلاصة",
+        content: "يستحق GAIA التثبيت إن أردت مساعدًا واحدًا يتولى البريد والتقويم وتطبيقات الدردشة ويبدأ المهام بنفسه. فرز البريد الصباحي والاستضافة الذاتية مع Ollama هما أقوى ما فيه. خطّط لحساب Composio، واحصل على ترخيص للمؤسسات عند الاستخدام التجاري."
       },
       sources: {
-        id: 'sources',
-        title: 'المصادر',
+        id: "sources",
+        title: "المصادر",
         items: [
-          '[مستودع GAIA وملف README](https://github.com/theexperiencecompany/gaia)، قُرئ في 25 ديسمبر 2026.',
-          '[الإصدار api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0) بتاريخ 8 ديسمبر 2026.',
-          '[دليل الاستضافة الذاتية](https://docs.heygaia.io/self-hosting/walkthrough) و[النماذج والأدوات](https://docs.heygaia.io/self-hosting/ai-models-and-tools) و[التكاملات](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[الأسعار](https://heygaia.io/pricing) و[الخصوصية](https://heygaia.io/privacy) و[الشروط](https://heygaia.io/terms).',
-          '[شيفرة عميل PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) و[الرخصة](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[المستودع وملف README](https://github.com/theexperiencecompany/gaia) — الميزات والمتطلبات والأسئلة.",
+          "[الإصدارات](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0 وCLI 0.9.0 وسطح المكتب 0.10.0.",
+          "[الدليل](https://docs.heygaia.io/self-hosting/walkthrough) و[النماذج](https://docs.heygaia.io/self-hosting/ai-models-and-tools) و[Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — التثبيت.",
+          "وثائق [الصيانة](https://docs.heygaia.io/self-hosting/maintenance) و[سطح المكتب](https://docs.heygaia.io/self-hosting/desktop-app) — النسخ والقيود.",
+          "[الأسعار](https://heygaia.io/pricing) و[الخصوصية](https://heygaia.io/privacy) و[الشروط](https://heygaia.io/terms).",
+          "[شيفرة PostHog](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py) و[الترخيص](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: 'قراءات ذات صلة',
+        id: "related-reading",
+        title: "قراءات ذات صلة",
         items: [
-          '[CowAgent](/ar/power-local-llm/cowagent-review) — وكيل شخصي بذاكرة وقنوات دردشة.',
-          '[Agentic Inbox](/ar/power-local-llm/agentic-inbox-review) — عميل بريد باستضافة ذاتية مع وكيل ذكاء اصطناعي.',
-          '[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي.',
-        ],
-      },
-    },
+          "[CowAgent](/ar/power-local-llm/cowagent-review) — وكيل شخصي بذاكرة وقنوات دردشة.",
+          "[Agentic Inbox](/ar/power-local-llm/agentic-inbox-review) — عميل بريد باستضافة ذاتية مع وكيل ذكاء اصطناعي.",
+          "[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي."
+        ]
+      }
+    }
   },
   ko: {
-    designSkin: 'hub',
-    freshness_tier: 'semi_annual',
-    publishDate: '2026-12-25',
-    dateModified: '2026-12-25',
-    next_refresh_due: '2027-06-25',
-    theme: 'Local AI Agents & Tool Use',
-    title: 'GAIA 리뷰: 자체 호스팅 Gmail은 Composio를 거칩니다',
-    seoTitle: 'GAIA 리뷰: 자체 호스팅 Gmail은 Composio 경유',
-    intro: '[The Experience Company](https://heygaia.io)의 GAIA는 메일을 분류하고 회의를 준비하며 워크플로를 실행하는 개인 비서로, 개발사 호스팅 또는 자체 서버에서 사용합니다. 이 리뷰는 2026년 12월 25일에 확인한 공식 사이트, 문서, 저장소를 바탕으로 합니다. PromptQuorum은 GAIA를 설치하거나 시험하지 않았습니다.',
-    metaDescription: 'GAIA 리뷰: 자체 서버에서는 Gmail과 캘린더를 본인의 Composio 프로젝트로 연결해야 하며, 라이선스는 비상업적 이용만 허용합니다.',
-    twitterDescription: 'GAIA 리뷰: 자체 호스팅 비서이며 앱 연결은 Composio를 거치고 라이선스는 비상업용입니다.',
-    audience: '메일과 일정을 맡길 자체 호스팅 비서를 원하며 외부 서비스, 라이선스, 하드웨어를 알아야 하는 분.',
-    readTime: '7분 읽기',
-    educationalLevel: 'Intermediate',
+    designSkin: "hub",
+    freshness_tier: "semi_annual",
+    publishDate: "2026-12-25",
+    dateModified: "2026-12-25",
+    next_refresh_due: "2027-06-25",
+    theme: "Local AI Agents & Tool Use",
+    title: "GAIA 리뷰: 내 서버에서 돌리는 이메일·일정 비서",
+    seoTitle: "GAIA 리뷰: 내 서버에서 돌리는 이메일 비서",
+    intro: "[The Experience Company](https://heygaia.io)의 GAIA는 메일 분류, 회의 준비, 워크플로 실행을 맡는 개인 비서로, 개발사 클라우드나 내 서버에서 씁니다. 이 리뷰는 공식 사이트, 문서, 저장소를 바탕으로 설치, 요구 사항, 로컬 모델, 사용법, 흔한 실수, 데이터 흐름, 라이선스, 대안을 다룹니다.",
+    metaDescription: "GAIA 리뷰: 아침마다 메일을 분류하고 답장 초안과 회의 준비를 해 주는 비서입니다. 개발사 클라우드나 내 서버에서 씁니다. 설치, 요구 사항, 라이선스를 정리했습니다.",
+    twitterDescription: "GAIA 리뷰: 아침마다 메일을 분류하고 답장 초안과 회의 준비를 해 주는 비서입니다. 개발사 클라우드나 내 서버에서 씁니다. 설치, 요구 사항, 라이선스를 정리했습니다.",
+    audience: "메일과 일정을 맡길 자체 호스팅 비서를 원하며 외부 서비스, 라이선스, 하드웨어를 알아야 하는 분.",
+    readTime: "7분 읽기",
+    educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: 'gaia 리뷰',
+    primaryTerm: "gaia 리뷰",
     targetKeywords: [
-      'gaia 리뷰',
-      'heygaia',
-      'gaia ai 비서',
-      'gaia 자체 호스팅',
-      'heygaia ollama',
-      'gaia composio',
-      'gaia chatgpt 비교',
+      "gaia 리뷰",
+      "heygaia",
+      "gaia ai 비서",
+      "gaia 자체 호스팅",
+      "heygaia ollama",
+      "gaia composio",
+      "gaia chatgpt 비교"
     ],
     current_models_mentioned: [
-      'Qwen',
-      'DeepSeek',
-      'Gemini',
+      "Qwen",
+      "DeepSeek",
+      "Gemini"
     ],
     current_hardware_mentioned: [
-      'Linux server',
-      'Mac',
+      "Linux server",
+      "Mac"
     ],
-    leadAnswerBlock: '**GAIA는 The Experience Company의 선제형 비서로, 유료 서비스 또는 비상업 목적의 자체 호스팅으로 사용합니다.** **자체 서버는 로컬 Ollama 모델을 쓸 수 있지만 Gmail이나 캘린더 연결은 본인의 Composio 프로젝트를 거칩니다.**',
+    leadAnswerBlock: "**개발사에 따르면 GAIA는 아침마다 받은편지함을 분류하고 답장 초안을 저장하며 회의 전에 핵심을 알려 주는 개인 비서로, 개발사 클라우드나 내 서버에서 작동합니다.** 비상업적 용도의 자체 호스팅은 무료이며 로컬 Ollama 모델을 쓸 수 있습니다. Gmail과 캘린더는 내 Composio 프로젝트로 연결합니다.",
     quickAnswerTop: {
       ko: {
-        question: 'GAIA는 내 기기에서만 완전히 동작합니까?',
-        answer: '일부만 그렇습니다. 서버, 데이터베이스, 파일은 본인 하드웨어에 있고 모델도 로컬 Ollama가 가능하지만, Gmail 같은 연결은 외부 서비스 Composio를 사용합니다.',
+        question: "GAIA를 내 서버에서 실행할 수 있나요?",
+        answer: "네. 약 8GB RAM의 Linux 서버나 Mac에 자체 호스팅할 수 있고 로컬 Ollama 모델도 쓸 수 있습니다.",
         bullets: [
-          '자체 호스팅에는 약 8GB RAM의 Linux 서버나 Mac이 필요합니다.',
-          '비상업적 이용만 무료입니다.',
-          '호스팅 Pro 요금은 월 30달러로 안내됩니다.',
-          '로컬 코드 실행은 기본으로 꺼져 있습니다.',
+          "Gmail 같은 앱 연결은 외부 서비스인 Composio의 내 프로젝트를 거칩니다.",
+          "자체 호스팅은 비상업적 용도만 무료이며 기업은 라이선스가 필요합니다.",
+          "클라우드 Pro 요금제는 월 30달러로 표시돼 있습니다.",
+          "로컬 코드 실행은 켜기 전까지 꺼져 있습니다."
         ],
-        updatedDate: '2026-12',
-      },
+        updatedDate: "2026-12"
+      }
     },
     toc: [
       {
-        label: '빠른 답변',
-        anchor: 'quick-answer',
+        label: "빠른 답변",
+        anchor: "quick-answer"
       },
       {
-        label: 'GAIA 설치 전에',
-        anchor: 'before-you-install',
+        label: "받는 방법",
+        anchor: "get-it"
       },
       {
-        label: 'GAIA란 무엇입니까?',
-        anchor: 'what-is-gaia',
+        label: "GAIA란 무엇입니까?",
+        anchor: "what-is-gaia"
       },
       {
-        label: '받는 방법',
-        anchor: 'get-it',
+        label: "GAIA 설치와 설정",
+        anchor: "setup"
       },
       {
-        label: '요구 사항',
-        anchor: 'requirements',
+        label: "요구 사항",
+        anchor: "requirements"
       },
       {
-        label: '출처로 확인되는 기능',
-        anchor: 'key-features',
+        label: "로컬 모델 지원",
+        anchor: "local-models"
       },
       {
-        label: '데이터 흐름과 개인정보',
-        anchor: 'privacy',
+        label: "사용 예시",
+        anchor: "usage"
       },
       {
-        label: '확인하지 못한 사항',
-        anchor: 'who-should-not-use',
+        label: "흔한 실수",
+        anchor: "common-mistakes"
       },
       {
-        label: '경쟁 제품과 대안',
-        anchor: 'vs-alternatives',
+        label: "데이터 흐름과 개인정보",
+        anchor: "privacy"
       },
       {
-        label: '자주 묻는 질문',
-        anchor: 'faq',
+        label: "경쟁 제품과 대안",
+        anchor: "vs-alternatives"
       },
       {
-        label: '결론',
-        anchor: 'verdict',
+        label: "자주 묻는 질문",
+        anchor: "faq"
       },
       {
-        label: '출처',
-        anchor: 'sources',
+        label: "결론",
+        anchor: "verdict"
       },
       {
-        label: '관련 글',
-        anchor: 'related-reading',
+        label: "출처",
+        anchor: "sources"
       },
+      {
+        label: "관련 글",
+        anchor: "related-reading"
+      }
     ],
     sections: {
       tldr: {
-        id: 'tldr',
-        title: '핵심 내용',
+        id: "tldr",
+        title: "핵심 내용",
         isTldr: true,
         snippetBlocks: [
           {
-            type: 'one-sentence',
-            text: 'GAIA는 메일, 일정, 할 일 등 앱 안에서 일하며 시간이나 이벤트에 따라 움직이는 비서입니다.',
+            type: "one-sentence",
+            text: "GAIA는 메일, 일정, 할 일 등 앱 안에서 일하며 시간이나 이벤트에 따라 움직이는 비서입니다."
           },
           {
-            type: 'plain-terms',
-            text: '계정을 연결하면 개발사 클라우드나 내 서버에서 브리핑과 초안을 준비합니다.',
-          },
+            type: "plain-terms",
+            text: "계정을 연결하면 개발사 클라우드나 내 서버에서 브리핑과 초안을 준비합니다."
+          }
         ],
         items: [
-          '유지보수: 최신 API 버전은 2026년 12월 8일의 0.28.0이고 2026년 12월 25일에도 커밋이 있어 중단 프로젝트 경고는 해당하지 않습니다.',
-          '이름: AMD의 [GAIA](/ko/power-local-llm/amd-gaia-review)와는 다른 프로젝트입니다.',
-          '라이선스: PolyForm Noncommercial 1.0.0이며 기업 내 사용에는 엔터프라이즈 라이선스가 필요합니다.',
-          '개발사: The Experience Company, Inc., 미국 델라웨어 법인.',
+          "특징: 개발자에 따르면 Gmail을 연결하면 아침마다 새 메일을 분류하고 답장 초안을 보내지 않고 저장합니다.",
+          "그 밖에 회의 브리핑, 일상 언어 워크플로, 편집 가능한 메모리, MCP 도구, 채팅 앱 연동이 있습니다.",
+          "버전: API 0.28.0과 데스크톱 0.10.0은 2026년 12월 8일 출시, 저장소는 2026년 12월 31일에 갱신됐습니다.",
+          "라이선스: PolyForm Noncommercial 1.0.0.",
+          "개발사: 델라웨어 법인 The Experience Company, Inc.",
+          "[AMD의 GAIA](/ko/power-local-llm/amd-gaia-review)와는 다른 프로젝트입니다."
         ],
         callouts: [
           {
-            type: 'note',
-            text: '이 리뷰는 2026년 12월 25일에 확인한 개발사 페이지, 문서, 라이선스, 저장소에 근거합니다. PromptQuorum은 GAIA를 실행하지 않았으므로 초안과 자동화 품질은 평가하지 않습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
-          },
-        ],
-      },
-      beforeYouInstall: {
-        id: 'before-you-install',
-        title: 'GAIA 설치 전에',
-        content: '**설치 전에 필요한 외부 서비스와 라이선스 허용 범위를 확인하십시오.**',
-        items: [
-          '처음에 드러나지 않는 점: [연동 문서](https://docs.heygaia.io/self-hosting/composio-integrations)에 따르면 Gmail, 캘린더, Slack 등에는 본인의 Composio 프로젝트와 키가 필요합니다.',
-          '알려진 제한: [데스크톱 안내](https://docs.heygaia.io/self-hosting/desktop-app)는 언급한 버전에 자체 서버 연결 기능이 없었다고 합니다. 현재 버전을 확인하거나 브라우저를 사용하십시오.',
-          '주의: 선택 사항인 [로컬 코드 샌드박스](https://docs.heygaia.io/self-hosting/ai-models-and-tools)는 Docker 소켓이 필요하며, 문서는 이를 서버 root 권한과 같다고 설명합니다.',
-          '대안: 채팅 채널을 갖춘 MIT 라이선스 [CowAgent](/ko/power-local-llm/cowagent-review), 본인 Cloudflare 계정에서 메일을 다루는 [Agentic Inbox](/ko/power-local-llm/agentic-inbox-review)가 있습니다.',
-          '이 페이지가 더하는 것: 외부 서비스, 라이선스 제한, 데이터 흐름을 한곳에 정리했습니다.',
-        ],
-        note: '2026년 12월 25일에 확인했습니다.',
-      },
-      overview: {
-        id: 'what-is-gaia',
-        title: 'GAIA란 무엇입니까?',
-        content: [
-          '**GAIA는 도구에 연결해 스스로 일하는 비서로, 메일 분류, 답장 초안, 회의 전 브리핑, 워크플로를 담당합니다.** 편집, 내보내기, 삭제가 가능한 기억을 유지합니다.',
-          '웹 앱 외에 데스크톱·모바일 앱과 WhatsApp, Telegram, Slack, Discord 이용이 안내되어 있습니다. MCP 서버를 도구로 추가할 수 있습니다. 코드는 [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)에 있습니다.',
-        ],
+            type: "note",
+            text: "직접 테스트하지 않았습니다. PromptQuorum은 GAIA를 설치하거나 실행하지 않았습니다. 기능과 개인정보 설명은 개발자의 주장입니다."
+          }
+        ]
       },
       getIt: {
-        id: 'get-it',
-        title: '받는 방법',
+        id: "get-it",
+        title: "받는 방법",
         content: [
-          '**호스팅 서비스를 쓰거나 명령 한 줄로 서버를 설치합니다.**',
+          "**클라우드 서비스를 쓰거나 명령 한 줄로 내 서버를 설치합니다.**"
         ],
         columns: [
-          '항목',
-          '받는 곳',
+          "항목",
+          "받는 곳"
         ],
         rows: [
           {
-            '항목': '자체 호스팅',
-            '받는 곳': 'curl -fsSL https://heygaia.io/install.sh | sh ([안내](https://docs.heygaia.io/self-hosting/walkthrough))',
+            "항목": "자체 호스팅",
+            "받는 곳": "curl -fsSL https://heygaia.io/install.sh | sh ([안내](https://docs.heygaia.io/self-hosting/walkthrough))"
           },
           {
-            '항목': '데스크톱 앱',
-            '받는 곳': '[heygaia.io/download](https://heygaia.io/download), macOS·Windows·Linux(저장소 기준 베타)',
+            "항목": "데스크톱 앱",
+            "받는 곳": "[heygaia.io/download](https://heygaia.io/download), macOS·Windows·Linux(저장소 기준 베타)"
           },
           {
-            '항목': '호스팅 Pro',
-            '받는 곳': '월 30달러([요금](https://heygaia.io/pricing)), 연간 결제 시 2개월 무료',
+            "항목": "호스팅 Pro",
+            "받는 곳": "월 30달러([요금](https://heygaia.io/pricing)), 연간 결제 시 2개월 무료"
           },
           {
-            '항목': '웹사이트',
-            '받는 곳': '[heygaia.io](https://heygaia.io)',
+            "항목": "웹사이트",
+            "받는 곳": "[heygaia.io](https://heygaia.io)"
           },
           {
-            '항목': '개인정보처리방침',
-            '받는 곳': '[heygaia.io/privacy](https://heygaia.io/privacy)',
+            "항목": "개인정보처리방침",
+            "받는 곳": "[heygaia.io/privacy](https://heygaia.io/privacy)"
           },
           {
-            '항목': '라이선스',
-            '받는 곳': '[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)',
+            "항목": "라이선스",
+            "받는 곳": "[PolyForm Noncommercial](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)"
           },
           {
-            '항목': '소스 코드',
-            '받는 곳': '[GitHub](https://github.com/theexperiencecompany/gaia)',
-          },
+            "항목": "소스 코드",
+            "받는 곳": "[GitHub](https://github.com/theexperiencecompany/gaia)"
+          }
         ],
-        note: '설치 스크립트는 GAIA 명령줄 도구를 설치하고 동의하면 Docker와 서버도 설치합니다. PromptQuorum은 실행하지 않았습니다.',
+        note: "스크립트는 Node.js와 GAIA 명령줄 도구를 설치한 뒤 설정할지 묻고, Docker가 없으면 설치합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+      },
+      overview: {
+        id: "what-is-gaia",
+        title: "GAIA란 무엇입니까?",
+        content: [
+          "**GAIA는 도구에 연결되면 스스로 작업을 시작합니다. 메일 정리, 답장 초안, 회의 브리핑, 워크플로 실행입니다.** 편집·내보내기·삭제가 가능한 메모리를 관리합니다.",
+          "웹 앱 외에 데스크톱·모바일 앱과 iMessage, WhatsApp, Telegram, Slack, Discord 채팅을 안내합니다. 코드는 [theexperiencecompany/gaia](https://github.com/theexperiencecompany/gaia)에 있습니다."
+        ]
+      },
+      setup: {
+        id: "setup",
+        title: "GAIA 설치와 설정",
+        content: "**명령 한 줄로 CLI를 설치하고 서버를 시작합니다.**",
+        numberedItems: [
+          "약 8GB RAM의 Linux 서버나 Mac에서 `curl -fsSL https://heygaia.io/install.sh | sh`를 실행합니다([안내](https://docs.heygaia.io/self-hosting/walkthrough)).",
+          "설정 여부를 물으면 예를 선택하거나 `gaia up`을 실행합니다. Docker가 없으면 설치됩니다.",
+          "표시된 설정 링크(서버에서는 http://localhost:3000)를 열고 관리자 계정을 만듭니다.",
+          "AI 제공업체 하나를 추가합니다. OpenRouter, OpenAI, Gemini 키, OpenAI 호환 서버, 로컬 Ollama 중에서 고릅니다.",
+          "Gmail이나 캘린더는 [Composio](https://composio.dev) 프로젝트를 만들어 Settings의 Integrations setup에 키를 입력합니다([안내](https://docs.heygaia.io/self-hosting/composio-integrations))."
+        ]
       },
       requirements: {
-        id: 'requirements',
-        itemHeadings: true,
-        title: '요구 사항',
-        content: [
-          '**약 8GB RAM과 AI 제공업체 하나면 시작할 수 있습니다.**',
-        ],
-        columns: [
-          '항목',
-          '출처의 설명',
-        ],
-        rows: [
-          {
-            '항목': '하드웨어',
-            '출처의 설명': 'README 기준 약 8GB RAM의 Linux 서버 또는 Mac',
-          },
-          {
-            '항목': '소프트웨어',
-            '출처의 설명': 'Docker, 없으면 설치 명령이 설치합니다',
-          },
-          {
-            '항목': 'AI 제공업체',
-            '출처의 설명': 'OpenAI, OpenRouter, Gemini, 로컬 Ollama 또는 OpenAI 호환 서버',
-          },
-          {
-            '항목': 'Linux의 Ollama',
-            '출처의 설명': '컨테이너가 접근하도록 localhost 밖에서도 수신해야 하며 방화벽으로 제한하십시오',
-          },
-          {
-            '항목': '앱 연결',
-            '출처의 설명': '본인의 Composio 프로젝트',
-          },
-          {
-            '항목': '코드 실행',
-            '출처의 설명': '기본 꺼짐, 로컬 샌드박스 또는 E2B 클라우드',
-          },
-        ],
-        note: '8GB는 GAIA 자체 기준이며 로컬 모델에는 추가 메모리가 필요합니다.',
-      },
-      features: {
-        id: 'key-features',
-        title: '출처로 확인되는 기능',
-        content: [
-          '**아래 항목은 README와 문서에서 가져왔으며 시험하지 않았습니다.**',
-        ],
+        id: "requirements",
+        title: "요구 사항",
+        content: "**약 8GB RAM과 AI 제공업체 하나면 시작할 수 있습니다.**",
         items: [
-          '**선제 작업.** 해당 도구를 연결하면 메일 분류, 회의 브리핑, 알림이 시작됩니다.',
-          '**워크플로.** 평범한 문장으로 설명하고 일정이나 이벤트로 실행합니다.',
-          '**키 없는 도구.** 웹 검색은 DuckDuckGo를 사용하고 서버의 브라우저가 페이지를 읽습니다([문서](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).',
-          '**음성.** 통화와 기기 내 호출어가 소개되지만 자체 호스팅에서의 지원은 확인하지 못했습니다.',
-          '**팀 사용.** 관리자가 AI 키를 공유할 구성원을 초대할 수 있습니다.',
-        ],
+          "**컴퓨터:** 약 8GB RAM의 Linux 서버나 Mac.",
+          "**메모리:** [유지 관리 문서](https://docs.heygaia.io/self-hosting/maintenance)에 따르면 임베딩 모델만 약 1.8GB를 사용합니다.",
+          "**소프트웨어:** Docker(없으면 설치 명령이 설치).",
+          "**로컬 모델:** GAIA의 8GB 외에 추가 메모리가 필요합니다.",
+          "**앱 연결:** 내 Composio 프로젝트."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "로컬 모델 지원",
+        content: "**API 키 없이 로컬 Ollama 모델을 쓸 수 있습니다([AI 모델](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).**",
+        items: [
+          "**Ollama로 시작:** `gaia up --llm-provider ollama --llm-model qwen3`.",
+          "**컨테이너 주소:** 설정 화면에 `http://host.docker.internal:11434`가 채워집니다.",
+          "**Linux:** 컨테이너가 접근하도록 `OLLAMA_HOST=0.0.0.0 ollama serve`로 실행하고 방화벽으로 접근을 제한하십시오.",
+          "**이미지:** 문서에 따르면 OpenRouter, Gemini, OpenAI, Cloudflare만 이미지를 설명합니다.",
+          "**다른 서버:** OpenAI 방식 API는 맞춤 제공자로 추가할 수 있습니다."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "사용 예시",
+        items: [
+          "**메일:** “읽지 않은 메일을 요약하고 필요한 답장 초안을 써 줘.”",
+          "**회의:** 캘린더를 연결하면 회의 전 브리핑과 10분 전 알림을 받습니다.",
+          "**예약:** 일상 언어로 워크플로를 설명하고 평일 9시나 새 메일이 올 때 실행합니다.",
+          "**검색과 읽기:** DuckDuckGo 검색과 서버의 페이지 읽기는 키 없이 작동합니다([도구](https://docs.heygaia.io/self-hosting/ai-models-and-tools)).",
+          "**내 노트북:** `gaia bridge`는 나가는 연결 하나로 폴더나 로컬 도구를 서버와 공유합니다."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "흔한 실수",
+        items: [
+          "**Composio 생략:** 내 프로젝트가 없으면 자체 서버에서 Gmail과 캘린더가 연결되지 않습니다([안내](https://docs.heygaia.io/self-hosting/composio-integrations)).",
+          "**Docker 볼륨 삭제:** `docker system prune --volumes`나 `docker compose down -v`는 사용자, 대화, 저장된 키를 지웁니다([유지 관리](https://docs.heygaia.io/self-hosting/maintenance)).",
+          "**백업 방치:** 백업에는 저장된 AI 키를 보호하는 키가 들어 있습니다.",
+          "**코드 샌드박스를 가볍게 켜기:** Docker 소켓이 필요하며 [문서](https://docs.heygaia.io/self-hosting/ai-models-and-tools)에 따르면 root 권한과 같습니다.",
+          "**업그레이드 단계 건너뛰기:** CLI 0.8.0을 거치지 않은 설치는 먼저 거쳐야 합니다([CLI 0.9.0 안내](https://github.com/theexperiencecompany/gaia/releases/tag/cli-v0.9.0)).",
+          "**데스크톱 앱이 내 서버에 연결된다고 기대:** [데스크톱 안내](https://docs.heygaia.io/self-hosting/desktop-app)는 명시된 버전(0.7.1)에 없다고 하며 [0.10.0 노트](https://github.com/theexperiencecompany/gaia/releases/tag/desktop-v0.10.0)에도 언급이 없어 브라우저가 확실합니다."
+        ]
       },
       privacy: {
-        id: 'privacy',
-        title: '데이터 흐름과 개인정보',
+        id: "privacy",
+        title: "데이터 흐름과 개인정보",
         content: [
-          '**자체 호스팅해도 데이터베이스와 파일은 서버에 남지만 모든 요청이 그런 것은 아닙니다.** 호스팅 모델을 쓰면 프롬프트가 해당 업체로, Composio를 쓰면 연결과 도구 호출이 Composio를 거치며, 검색·샌드박스 키를 더하면 서비스가 늘어납니다.',
-          '호스팅 서비스에 대해 [개인정보처리방침](https://heygaia.io/privacy)은 제출한 콘텐츠와 연결된 데이터를 AI 모델 업체와 공유하며, 제출한 콘텐츠는 서비스 개선에 쓰일 수 있다고 밝힙니다(연결 계정의 콘텐츠 제외).',
-          '소스상 [PostHog 분석 클라이언트](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)는 프로젝트 토큰과 호스트가 설정된 경우에만 시작합니다.',
+          "**자체 호스팅은 데이터베이스와 파일을 내 서버에 두지만, 클라우드 모델과 앱 연결에는 데이터가 전달됩니다.**"
+        ],
+        items: [
+          "클라우드 모델을 쓰면 프롬프트가 해당 업체로 가고, 앱 연결과 도구 호출은 Composio를 거칩니다. Tavily나 E2B 같은 선택형 검색·샌드박스 키를 넣으면 서비스가 더 늘어납니다.",
+          "개발자에 따르면 메일 본문, 일정, 문서는 필요할 때만 가져오며 데이터베이스에 복사하지 않고, 연동 토큰은 암호화됩니다.",
+          "클라우드 서비스의 [개인정보처리방침](https://heygaia.io/privacy)은 AI 모델 업체와의 공유를 명시하고, [약관](https://heygaia.io/terms)은 연결 계정의 콘텐츠를 개선에 쓰지 않는다고 밝힙니다. 다만 두 문서에 따르면 직접 입력한 콘텐츠는 서비스 개선에 쓰일 수 있습니다.",
+          "소스상 [PostHog 클라이언트](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)는 토큰과 호스트가 설정된 경우에만 시작됩니다."
         ],
         callouts: [
           {
-            type: 'note',
-            text: 'PromptQuorum은 자체 호스팅 설치의 네트워크 트래픽을 수집하지 않았습니다. 약관에 따르면 코드의 자체 호스팅 사용은 PolyForm 라이선스를 따릅니다.',
-          },
-        ],
-      },
-      whoShouldNotUse: {
-        id: 'who-should-not-use',
-        title: '확인하지 못한 사항',
-        items: [
-          '**오프라인 사용.** Ollama 구성이 인터넷 없이 동작하는지는 시험하지 않았습니다.',
-          '**기타 원격 측정.** 분석 클라이언트의 시작 조건만 확인했습니다.',
-          '**품질.** 초안, 분류, 브라우저 작업은 확인하지 않았습니다.',
-        ],
+            type: "note",
+            text: "메일과 일정에는 타인의 정보가 담깁니다. 특히 업무에서는 연결해도 되는 범위를 확인하십시오. 법률 자문이 아닙니다."
+          }
+        ]
       },
       vsAlternatives: {
-        id: 'vs-alternatives',
+        id: "vs-alternatives",
         itemHeadings: true,
-        title: '경쟁 제품과 대안',
+        title: "경쟁 제품과 대안",
         columns: [
-          '앱',
-          '플랫폼',
-          '가격 / 라이선스',
-          '주요 차이',
+          "앱",
+          "플랫폼",
+          "가격 / 라이선스",
+          "주요 차이"
         ],
         rows: [
           {
-            '앱': '[CowAgent](/ko/power-local-llm/cowagent-review)',
-            '플랫폼': 'macOS, Windows, Linux, Android, iOS',
-            '가격 / 라이선스': '앱 무료, 클라우드 유료 / MIT',
-            '주요 차이': '채팅 채널과 데스크톱 앱을 갖춘 에이전트',
+            "앱": "[CowAgent](/ko/power-local-llm/cowagent-review)",
+            "플랫폼": "macOS, Windows, Linux, Android, iOS",
+            "가격 / 라이선스": "앱 무료, 클라우드 유료 / MIT",
+            "주요 차이": "채팅 채널과 데스크톱 앱을 갖춘 에이전트"
           },
           {
-            '앱': '[Agentic Inbox](/ko/power-local-llm/agentic-inbox-review)',
-            '플랫폼': '웹(본인 Cloudflare 계정)',
-            '가격 / 라이선스': '무료 / Apache-2.0',
-            '주요 차이': '읽고 초안을 쓰는 에이전트가 있는 메일 클라이언트',
-          },
+            "앱": "[Agentic Inbox](/ko/power-local-llm/agentic-inbox-review)",
+            "플랫폼": "웹(본인 Cloudflare 계정)",
+            "가격 / 라이선스": "무료 / Apache-2.0",
+            "주요 차이": "읽고 초안을 쓰는 에이전트가 있는 메일 클라이언트"
+          }
         ],
-        note: '각 프로젝트의 현재 조건을 확인하십시오. GAIA와 비교 시험하지 않았습니다.',
+        note: "최신 조건은 각 프로젝트 페이지에서 확인하십시오."
       },
       faq: {
-        id: 'faq',
-        title: '자주 묻는 질문',
+        id: "faq",
+        title: "자주 묻는 질문",
         faqs: [
           {
-            q: 'GAIA는 오픈소스입니까?',
-            a: '개발사는 그렇게 부릅니다. 다만 PolyForm Noncommercial은 비상업 목적에 한정되므로 OSI 승인 오픈소스 라이선스가 아닙니다.',
+            q: "GAIA는 오픈소스인가요?",
+            a: "개발자는 그렇게 부릅니다. PolyForm Noncommercial은 비상업적 용도로 제한되므로 OSI 승인 라이선스가 아닙니다."
           },
           {
-            q: '자체 호스팅은 정말 무료입니까?',
-            a: '비상업 용도라면 코드는 무료이며 모델 API, 유료 연동, 서버 비용은 본인 부담입니다.',
+            q: "자체 호스팅은 무료인가요?",
+            a: "비상업적 용도에서 코드는 무료이며 모델 API, 유료 연동, 호스팅 비용은 사용자 부담입니다."
           },
           {
-            q: '클라우드 버전이 있습니까?',
-            a: '네, 유료 Pro 요금제와 별도 견적의 기업용 상품이 있습니다.',
+            q: "클라우드 버전이 있나요?",
+            a: "네. 월 30달러 Pro 요금제(연간 결제 시 두 달 무료)와 기업용이 있습니다."
           },
           {
-            q: '이 페이지는 어느 버전을 설명합니까?',
-            a: '2026년 12월 8일의 API 0.28.0입니다. 저장소는 매일 바뀝니다.',
-          },
-        ],
+            q: "이 페이지는 어떤 버전을 설명하나요?",
+            a: "2026년 12월 8일의 API 0.28.0입니다. 저장소는 매일 바뀝니다."
+          }
+        ]
       },
       verdict: {
-        id: 'verdict',
-        title: '결론',
-        content: 'GAIA는 메일, 일정, 채팅 앱을 한곳에서 맡기고 싶고 유료 클라우드나 직접 관리하는 서버를 받아들일 수 있는 분에게 맞는 폭넓은 비서입니다. 엔터프라이즈 라이선스가 없는 기업이나, 비서와 계정 사이에 외부 서비스를 원하지 않는 분에게는 맞지 않습니다.',
+        id: "verdict",
+        title: "결론",
+        content: "메일, 캘린더, 채팅 앱을 비서 하나에 맡기고 스스로 작업하길 원한다면 설치할 만합니다. 아침 메일 정리와 Ollama 자체 호스팅이 강점입니다. Composio 계정을 준비하고 기업 용도는 라이선스를 받으십시오."
       },
       sources: {
-        id: 'sources',
-        title: '출처',
+        id: "sources",
+        title: "출처",
         items: [
-          '[GAIA 저장소와 README](https://github.com/theexperiencecompany/gaia), 2026년 12월 25일 확인.',
-          '[릴리스 api-v0.28.0](https://github.com/theexperiencecompany/gaia/releases/tag/api-v0.28.0), 2026년 12월 8일.',
-          '[자체 호스팅 안내](https://docs.heygaia.io/self-hosting/walkthrough), [모델과 도구](https://docs.heygaia.io/self-hosting/ai-models-and-tools), [연동](https://docs.heygaia.io/self-hosting/composio-integrations).',
-          '[요금](https://heygaia.io/pricing), [개인정보](https://heygaia.io/privacy), [약관](https://heygaia.io/terms).',
-          '[PostHog 클라이언트 소스](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)와 [라이선스](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md).',
-        ],
+          "[저장소와 README](https://github.com/theexperiencecompany/gaia) — 기능, 요구 사항, FAQ.",
+          "[릴리스](https://github.com/theexperiencecompany/gaia/releases) — API 0.28.0, CLI 0.9.0, 데스크톱 0.10.0.",
+          "[안내](https://docs.heygaia.io/self-hosting/walkthrough), [AI 모델](https://docs.heygaia.io/self-hosting/ai-models-and-tools), [Composio](https://docs.heygaia.io/self-hosting/composio-integrations) — 설치.",
+          "[유지 관리](https://docs.heygaia.io/self-hosting/maintenance)와 [데스크톱](https://docs.heygaia.io/self-hosting/desktop-app) 문서 — 백업과 제한.",
+          "[요금](https://heygaia.io/pricing), [개인정보처리방침](https://heygaia.io/privacy), [약관](https://heygaia.io/terms).",
+          "[PostHog 코드](https://github.com/theexperiencecompany/gaia/blob/master/apps/api/app/config/posthog.py)와 [라이선스](https://github.com/theexperiencecompany/gaia/blob/master/LICENSE.md)."
+        ]
       },
       relatedReading: {
-        id: 'related-reading',
-        title: '관련 글',
+        id: "related-reading",
+        title: "관련 글",
         items: [
-          '[CowAgent](/ko/power-local-llm/cowagent-review) — 기억과 채팅 채널을 갖춘 개인 에이전트.',
-          '[Agentic Inbox](/ko/power-local-llm/agentic-inbox-review) — AI 에이전트가 있는 자체 호스팅 메일 클라이언트.',
-          '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 목록입니다.',
-        ],
-      },
-    },
-  },
+          "[CowAgent](/ko/power-local-llm/cowagent-review) — 기억과 채팅 채널을 갖춘 개인 에이전트.",
+          "[Agentic Inbox](/ko/power-local-llm/agentic-inbox-review) — AI 에이전트가 있는 자체 호스팅 메일 클라이언트.",
+          "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 목록입니다."
+        ]
+      }
+    }
+  }
 }

@@ -35,9 +35,9 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'Installers on the GitHub release 2.1.0 (.msi, setup.exe, .dmg for Apple Silicon and Intel, .deb, .AppImage, .rpm, Arch package), `winget install Kieirra.Murmure`, install script for Debian-based Linux. Checked 2026-12-22.',
   compare: { languages: 25, speakerLabels: false, cpuUsable: true, apiServer: true }, // README/docs 2026-12-22: 25 European languages; no diarization; runs on CPU; optional local HTTP API
-  lastUpstreamUpdate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/Kieirra/murmure/commits/main',
-  pqReview: { date: '2026-12-22', version: '2.1.0', versionSourceUrl: 'https://github.com/Kieirra/murmure/releases' },
+  pqReview: { date: '2027-01-01', version: '2.1.0', versionSourceUrl: 'https://github.com/Kieirra/murmure/releases' },
   tagline: {
     en: 'Free AGPL-3.0 dictation app for Windows, macOS and Linux with an on-device Parakeet model on the CPU; 25 European languages, no telemetry',
     de: 'Kostenlose AGPL-3.0-Diktier-App für Windows, macOS und Linux mit lokalem Parakeet-Modell auf der CPU; 25 europäische Sprachen, keine Telemetrie',
@@ -50,5 +50,5 @@ export const app: ToolRecord = {
     ko: 'CPU에서 기기 내 Parakeet 모델을 쓰는 Windows·macOS·Linux용 무료 AGPL-3.0 받아쓰기 앱. 유럽 25개 언어, 원격 측정 없음',
   },
   reviewSlug: 'murmure-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

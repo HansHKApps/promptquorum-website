@@ -3,7 +3,7 @@
 // Sources read 2026-12-25: baocut.com (home, FAQ), github.com/jimliu/baocut (README, LICENSE, release v3.24.3 build 116, commits).
 // Locality 'hybrid': speech, voice and image models can run locally; agent features need an external agent engine that sends what it reads to its provider.
 // HQ: no privacy policy or impressum found -> hqCountry unset.
-// Last upstream update: 2026-12-21 (commits); latest release 2026-12-20 -> not stale. Stars: GitHub API 2026-12-25.
+// Last upstream update: 2027-01-01 (commits); latest release 2026-12-31 -> not stale. Stars: GitHub API 2026-12-25.
 
 import type { ToolRecord } from './types'
 
@@ -31,8 +31,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'baocut.com and GitHub release v3.24.3 build 116: macOS Apple silicon DMG/ZIP (signed, notarised); Windows x64 setup.exe/ZIP in CPU, CUDA and Vulkan builds (unsigned). Checked 2026-12-25 (not downloaded).',
   compare: { speakerLabels: true, cpuUsable: true, voiceCloning: true, timeline: true, captions: true, voiceover: true, mcp: true },
-  lastUpstreamUpdate: '2026-12-26', // GitHub API read 2026-12-26: release baocut-v3.24.4-build.117 published 2026-12-26T08:01Z; last commit on main 2026-12-26T08:22Z; baocut.com shows v3.24.4 build 117
-  lastUpstreamUpdateSource: 'https://github.com/jimliu/baocut/releases/tag/baocut-v3.24.4-build.117',
+  lastUpstreamUpdate: '2027-01-01', // GitHub API read 2027-01-01: release baocut-v3.28.0-build.121 published 2026-12-31; last commit on main 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/jimliu/baocut/commits/main',
   pqReview: { date: '2026-12-25', version: '3.24.3', versionSourceUrl: 'https://github.com/jimliu/baocut/releases/tag/baocut-v3.24.3-build.116' },
   tagline: {
     en: 'Video editor that AI agents operate, with local transcription and voices; the agent itself is external',

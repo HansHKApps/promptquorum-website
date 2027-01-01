@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   installOn: ['win', 'mac'],
   installEvidence: 'GitHub release 1.0.2.3 (2026-09-18, flagged pre-release) ships ts1023_win64.exe (Windows installer), ts1023_windows.zip, ts1023_macOS.zip and ts1023_linux_gtk.zip; handbook: Windows installer or portable zip, macOS app to move into Applications, Linux archive to extract and run, with a first-run wizard that downloads the optional helper programs. Checked 2026-12-24.',
   compare: { cpuUsable: true, speakerLabels: true }, // handbook 2026-12-24: Whisper.cpp "Runs on the processor"; "Identify the speakers" needs the Faster-Whisper engine
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/URUWorks/TeroSubtitler/commits/main',
   pqReview: { date: '2026-12-24', version: '1.0.2.3', versionSourceUrl: 'https://github.com/URUWorks/TeroSubtitler/releases' },
   tagline: {
@@ -57,5 +57,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'tero-subtitler-review',
   verdict: 'Best for subtitlers who want an open-source editor, free according to its website, with timeline, waveform and quality checks plus optional Whisper audio-to-text on their own computer, as the handbook describes; limited by separate engine and model downloads, auto-translate and text to speech that the handbook says are online, releases that GitHub flags as pre-release, no privacy policy and no named company or country that PromptQuorum could find, and transcription quality that PromptQuorum could not check.',
-  lastVerifiedDate: '2026-12-24',
+  lastVerifiedDate: '2027-01-01',
 }

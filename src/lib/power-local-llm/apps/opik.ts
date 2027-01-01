@@ -2,7 +2,7 @@
 // Added 2026-12-25 at the operator's request. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against comet.com/docs/opik (overview, self-hosting, local deployment, Ollama), comet.com pricing and
 // privacy pages and the comet-ml/opik repository (README, usage-statistics doc, docker-compose.yaml, advisories, release 2.5.16).
-// Last upstream update: release 2.5.16 published 2026-12-24 -> NOT stale.
+// Last upstream update: release 2.5.27 published 2026-12-31 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'freemium', // open source free; free cloud tier and paid plans (comet.com pricing)
   hardware: null, // no requirement stated
-  stars: 23719, // GitHub API 2026-12-25
+  stars: 23748, // GitHub API 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['build'],
@@ -43,11 +43,11 @@ export const app: ToolRecord = {
     ko: "Comet의 오픈소스 LLM 추적·평가 플랫폼. Docker로 직접 운영하며 사용자 관리는 없습니다",
   },
   reviewSlug: 'opik-review',
-  pqReview: { date: '2026-12-25', version: '2.5.16', versionSourceUrl: 'https://github.com/comet-ml/opik/releases/tag/2.5.16' },
+  pqReview: { date: '2027-01-01', version: '2.5.27', versionSourceUrl: 'https://github.com/comet-ml/opik/releases/tag/2.5.27' },
   // Comparison attributes from the Opik docs and README on 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, dockerDeploy: true, tracing: true, evaluations: true, promptManagement: true, openTelemetry: true },
   verdict: 'Best for developers who want open-source tracing and evals on their own hardware; the self-hosted edition has no user management, so limit access yourself.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/comet-ml/opik/releases/tag/2.5.16',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/comet-ml/opik/releases/tag/2.5.27',
 }

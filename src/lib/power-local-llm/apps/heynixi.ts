@@ -1,4 +1,4 @@
-// Local AI App Directory — HeyNixi by Blackwood Research Inc. (layer: free voice assistant and dictation, Windows and Mac beta)
+// Local AI App Directory — HeyNixi by Blackwood Research Inc. (layer: free voice assistant and dictation, Windows, Mac and Linux beta)
 // Added 2026-12-28 after a maker email (Abrar Habib, Blackwood Research, Toronto) asking to be listed.
 // 2026-12-30: maker replied to the review: facts match except two corrections (applied): heynixi.app DOES offer the Mac download (button 'Download for Mac' on a Mac; on Windows Download, then
 // 'Need it for a Mac?'; the plain-text home page only mentioned Windows), and a licence agreement exists at heynixi.app/eula (app stays closed source). Maker also confirmed: daily check-in cannot be
@@ -6,7 +6,7 @@
 // Facts read 2026-12-28 from heynixi.app (home, privacy updated 2026-11-26, blog posts) and the GitHub releases of xbrxr03/heynixi-releases
 // (v0.6.4 notes, assets). Not hands-on tested. Closed source per the maker's email; the repo only hosts release files.
 // The Mac beta (.dmg, Apple silicon) is also in the v0.6.4 release assets and notes.
-// Last upstream update: 2026-12-17 (GitHub release v0.6.4, 02:06 UTC; the maker says 16 December local time) -> NOT stale.
+// Last upstream update: 2026-12-31 (GitHub release v0.7.0, adds Linux; read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -16,7 +16,7 @@ export const app: ToolRecord = {
   categories: ['dictation', 'speech-to-text', 'voice-assistants'],
   interfaces: ['desktop'],
   locality: 'hybrid', // speech recognition and the built-in AI run on the PC; the agent can optionally use an online brain the user picks
-  platforms: ['win', 'mac'],
+  platforms: ['win', 'mac', 'linux'],
   worksWith: ['LM Studio', 'Ollama', 'ChatGPT', 'Claude'],
   engine: 'both',
   license: 'Proprietary (closed source)', // maker's email 2026-12-28; end-user licence agreement at https://heynixi.app/eula (read 2026-12-30)
@@ -32,22 +32,22 @@ export const app: ToolRecord = {
     github: 'https://github.com/xbrxr03/heynixi-releases',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub release v0.6.4 assets heynixi-windows-setup.exe and heynixi-mac.dmg (both unsigned beta builds); heynixi.app "Get the Windows beta"; checked 2026-12-28',
+  installEvidence: 'GitHub release v0.7.0 assets heynixi-windows-setup.exe, heynixi-mac.dmg and heynixi-linux.deb (beta builds, Windows installer not code-signed); checked 2027-01-01',
   tagline: {
-    en: 'Free voice assistant and dictation for Windows and Mac beta; speech recognition runs on the computer, installer not code-signed',
-    de: 'Kostenloser Sprachassistent mit Diktierfunktion für Windows und Mac (Beta); Spracherkennung läuft auf dem Rechner, Installer nicht signiert',
-    fr: 'Assistant vocal et dictée gratuits pour Windows et Mac (bêta) ; la reconnaissance vocale tourne sur l’ordinateur, installeur non signé',
-    es: 'Asistente de voz y dictado gratuito para Windows y Mac (beta); el reconocimiento de voz se ejecuta en el equipo, instalador sin firmar',
-    pt: 'Assistente de voz e ditado gratuito para Windows e Mac (beta); o reconhecimento de voz roda no computador, instalador sem assinatura',
-    ja: 'Windows・Mac向け無料の音声アシスタント兼音声入力（ベータ）。音声認識はPC上で動作、インストーラーは未署名',
-    zh: '适用于 Windows 和 Mac（测试版）的免费语音助手与听写；语音识别在电脑上运行，安装程序未签名',
-    ar: 'مساعد صوتي وإملاء مجاني لنظامي Windows وMac (نسخة تجريبية)؛ يعمل التعرف على الكلام على الجهاز، والمثبّت غير موقّع',
-    ko: 'Windows·Mac용 무료 음성 비서 및 받아쓰기(베타). 음성 인식은 컴퓨터에서 실행, 설치 파일은 서명되지 않음',
+    en: 'Free voice assistant and dictation for Windows, Mac and Linux (beta); speech recognition runs on the computer, installer not code-signed',
+    de: 'Kostenloser Sprachassistent mit Diktierfunktion für Windows, Mac und Linux (Beta); Spracherkennung läuft auf dem Rechner, Installer nicht signiert',
+    fr: 'Assistant vocal et dictée gratuits pour Windows, Mac et Linux (bêta) ; la reconnaissance vocale tourne sur l’ordinateur, installeur non signé',
+    es: 'Asistente de voz y dictado gratuito para Windows, Mac y Linux (beta); el reconocimiento de voz se ejecuta en el equipo, instalador sin firmar',
+    pt: 'Assistente de voz e ditado gratuito para Windows, Mac e Linux (beta); o reconhecimento de voz roda no computador, instalador sem assinatura',
+    ja: 'Windows・Mac・Linux向け無料の音声アシスタント兼音声入力（ベータ）。音声認識はPC上で動作、インストーラーは未署名',
+    zh: '适用于 Windows、Mac 和 Linux（测试版）的免费语音助手与听写；语音识别在电脑上运行，安装程序未签名',
+    ar: 'مساعد صوتي وإملاء مجاني لأنظمة Windows وMac وLinux (نسخة تجريبية)؛ يعمل التعرف على الكلام على الجهاز، والمثبّت غير موقّع',
+    ko: 'Windows·Mac·Linux용 무료 음성 비서 및 받아쓰기(베타). 음성 인식은 컴퓨터에서 실행, 설치 파일은 서명되지 않음',
   },
   hqCountry: 'CA', // maker's own statement (email 2026-12-28: Blackwood Research, Scarborough, Ontario); the EULA names Ontario, Canada as governing law (read 2026-12-30)
   hqCountrySource: 'https://heynixi.app/eula', // governing law and courts: Ontario, Canada
   reviewSlug: 'heynixi-review',
-  pqReview: { date: '2026-12-28', version: '0.6.4', versionSourceUrl: 'https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4' },
+  pqReview: { date: '2027-01-01', version: '0.7.0', versionSourceUrl: 'https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0' },
   founder: {
     who: {
       en: "Abrar Habib, maker of HeyNixi",
@@ -124,9 +124,9 @@ export const app: ToolRecord = {
   },
   // Comparison attributes from heynixi.app and the release notes on 2026-12-28; a missing key = not stated there, never false.
   compare: { cpuUsable: true }, // home page: "a graphics card is optional"
-  verdict: 'Best for people who want a free hold-to-talk dictation and voice-command tool with local speech recognition on Windows or Mac; limited by beta status, unsigned installers and closed source.',
+  verdict: 'Best for people who want a free hold-to-talk dictation and voice-command tool with local speech recognition on Windows, Mac or Linux; limited by beta status, unsigned installers and closed source.',
   founderReviewedDate: '2026-12-30', // maker (Abrar Habib, Blackwood Research) replied to the review 2026-12-30: two corrections applied, rest matches; maker notes added
-  lastVerifiedDate: '2026-12-30',
-  lastUpstreamUpdate: '2026-12-17',
-  lastUpstreamUpdateSource: 'https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0',
 }

@@ -4,10 +4,10 @@
 // xintaofei/codeg URL redirects to it), docs.codeg.app (installation, privacy, authentication, computer use, voice input, deployment),
 // spacering.net privacy + terms, issue #1070 and the Apple lookup API for "Codeg Client" (id6785199071, 2.1.1, free).
 // locality 'hybrid': app, sessions and data stay on the user's computer or server; agents call the model provider the user configures. The source
-// lists Ollama / LM Studio as provider options for the Cline agent (not described in the user docs, not tested).
+// 0.61.0 release notes (read 2027-01-01) list Ollama and LM Studio on your own computer as selectable providers (not tested).
 // HQ: unset. No imprint or company address found; spacering.net privacy/terms name no country of the operator (the privacy policy only says data is
 // stored outside mainland China, which is not an HQ statement).
-// Last upstream update: 2026-12-25 (release v0.60.0) -> NOT stale (3-month rule).
+// Last upstream update: 2027-01-01 (release v0.62.1 and commits, read 2027-01-01) -> NOT stale (3-month rule).
 // compare (coding-assistants segment): agentMode (core purpose), mcp (README lists MCP). Other attributes not stated on README/docs, left unset.
 
 import type { ToolRecord } from './types'
@@ -24,7 +24,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // GitHub LICENSE + README, checked 2026-12-25
   price: 'free', // open source; no paid tier found for Codeg; agent/model access is separate; checked 2026-12-25
   hardware: null, // no model of its own; no RAM requirement stated
-  stars: 5069, // GitHub API stargazers_count, read 2026-12-25
+  stars: 5121, // GitHub API stargazers_count, read 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -35,11 +35,11 @@ export const app: ToolRecord = {
     appStore: 'https://apps.apple.com/app/codeg-client/id6785199071',
   },
   installEffort: 'installer',
-  installEvidence: 'github.com/spacering-net/codeg/releases/tag/v0.60.0, checked 2026-12-25: codeg_0.60.0_aarch64.dmg and _x64.dmg (macOS), codeg_0.60.0_x64-setup.exe and arm64-setup.exe (Windows), AppImage (x64), .deb and .rpm (Linux). iOS: "Codeg Client" on the App Store; Android: APK from the mobile releases. Server: install script or Docker. Agent CLIs are needed in addition.',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/spacering-net/codeg/releases/tag/v0.60.0',
+  installEvidence: 'github.com/spacering-net/codeg/releases and docs.codeg.app/getting-started/installation, checked 2027-01-01: release v0.62.1; .dmg for Apple Silicon and Intel (macOS), x64 and Arm64 setup .exe (Windows), AppImage (x64), .deb and .rpm (Linux). iOS: "Codeg Client" on the App Store; Android: APK from the mobile releases. Server: install script or Docker. Agent CLIs are needed in addition.',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/spacering-net/codeg/releases/tag/v0.62.1',
   mcpSupport: true, // README "Skills & MCP"; not tested
-  pqReview: { date: '2026-12-25', version: '0.60.0', versionSourceUrl: 'https://github.com/spacering-net/codeg/releases/tag/v0.60.0' },
+  pqReview: { date: '2027-01-01', version: '0.62.1', versionSourceUrl: 'https://github.com/spacering-net/codeg/releases/tag/v0.62.1' },
   compare: { agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true, worktrees: true },
   tagline: {
     en: 'Free, open-source (Apache-2.0) workspace that runs coding agents such as Claude Code, Codex and OpenCode together on desktop, your own server or Docker; no model of its own',
@@ -54,5 +54,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'codeg-review',
   verdict: 'Best for developers who already use one or more coding-agent CLIs and want them in one free workspace with server and phone access; not a way to get a model, and the Windows installer is unsigned.',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

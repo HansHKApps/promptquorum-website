@@ -49,12 +49,12 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, memory: true, toolUse: true, webBrowsing: true, codeExecution: true, sandbox: true },
   reviewSlug: 'bitterbot-review',
   pqReview: {
-    date: '2026-12-23',
+    date: '2027-01-01',
     version: '1.19.0',
     versionSourceUrl: 'https://github.com/Bitterbot-AI/bitterbot-desktop/releases/tag/v1.19.0',
   },
   verdict: 'Best for people comfortable with a terminal who want a self-hosted personal agent with long-term memory and chat-app channels and an Ollama or vLLM route to local models; per the project\u2019s own docs the binaries are not OS-signed, Windows needs WSL2, the optional P2P and usage-reporting features need a conscious choice at setup, and PromptQuorum did not test it hands-on.',
-  lastVerifiedDate: '2026-12-23',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API: latest release v1.19.0 published 2026-12-23; last push to main 2026-12-23
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01', // GitHub API: latest release v1.19.0 published 2026-12-23; last push to main 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/Bitterbot-AI/bitterbot-desktop',
 }

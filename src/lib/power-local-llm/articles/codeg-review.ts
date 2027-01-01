@@ -12,7 +12,7 @@ import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
@@ -20,17 +20,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Local AI Agents & Tool Use",
     originalSource: "https://docs.codeg.app",
     nugget: {
-      angle: "bring your own coding agents",
-      fact: "Codeg has no model of its own: you need at least one coding-agent CLI installed, and it calls the model provider you configure with your prompt and code context.",
-      sourceUrl: "https://docs.codeg.app/reference/privacy",
-      readDate: "2026-12-25"
+      angle: "run coding agents side by side and switch mid-conversation",
+      fact: "According to the project, Codeg runs 21 built-in coding agents plus any Agent Client Protocol agent in one workspace, and since 0.61.0 you can switch to another agent in the middle of a conversation.",
+      sourceUrl: "https://github.com/spacering-net/codeg/releases/tag/v0.61.0",
+      readDate: "2027-01-01"
     },
-    heroImage: "/images/codeg-review-hero-en.webp",
-    title: "Codeg Review: Bring Your Own Coding Agents",
-    seoTitle: "Codeg Review: Bring Your Own Coding Agents and Models",
-    intro: "Codeg is a free, open-source (Apache-2.0) workspace that runs coding agents such as Claude Code, Codex and OpenCode side by side on a desktop, your own server or Docker, with apps for phones. It contains no model, so the agents and their model access are yours to supply. This review is based on the project's README, documentation, source code and issue tracker; PromptQuorum has not installed or tested Codeg.",
-    metaDescription: "Codeg is a free Apache-2.0 workspace for coding agents with no model of its own. What you must install, what leaves your computer and known limits.",
-    twitterDescription: "Codeg review: one free workspace for many coding agents. It ships no model, so check what you need to bring and what your agents send out.",
+    title: "Codeg Review: Run Your Coding Agents in One Workspace",
+    seoTitle: "Codeg Review: Run Your Coding Agents in One Workspace",
+    intro: "[Codeg](https://docs.codeg.app) is an Apache-2.0 workspace for coding agents on a desktop, your own server or Docker, with apps for phones. The latest release is 0.62.1 of 1 January 2027.",
+    metaDescription: "Codeg review: run Claude Code, Codex and other coding agents side by side, switch mid-conversation, and set up local models, remote access and safety.",
+    twitterDescription: "Codeg review: run Claude Code, Codex and other coding agents side by side, switch mid-conversation, and set up local models, remote access and safety.",
     audience: "Developers who use coding agents and want to know what Codeg needs, what stays on their computer and what the sources leave unconfirmed.",
     readTime: "7 min read",
     educationalLevel: "Intermediate",
@@ -47,13 +46,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg is a free workspace for running several coding agents together, not an AI model.** **Before it can do anything you need at least one agent command-line tool and a way to pay for or host its model.**",
+    leadAnswerBlock: "**Codeg is a free, open-source workspace that runs coding agents such as Claude Code, Codex and OpenCode side by side, and since version 0.61.0 you can switch to another agent in the middle of a conversation.** **You bring the agent sign-ins or API keys: Codeg ships no model of its own.**",
     quickAnswerTop: {
       en: {
         question: "Is Codeg a local AI app?",
-        answer: "Partly. According to the project, the workspace, your sessions and your project data stay on your computer or server, but each agent sends prompts and code context to whichever model provider you set up for it.",
+        answer: "Partly: the workspace and your data stay on your computer or server, while each agent sends prompts and code to the model provider you set up. Since 0.61.0 that provider can be Ollama or LM Studio on your own computer for supported agents.",
         bullets: [
-          "Ships no model of its own.",
+          "Runs many coding agents in one workspace.",
           "Free and Apache-2.0 licensed.",
           "Desktop, server, Docker, iOS and Android."
         ],
@@ -78,12 +77,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "What You Need",
+        label: "Hardware Requirements",
         anchor: "requirements"
       },
       {
-        label: "Features in the Sources",
+        label: "Setup Steps",
+        anchor: "setup"
+      },
+      {
+        label: "Local Model Support",
+        anchor: "local-models"
+      },
+      {
+        label: "Key Features",
         anchor: "key-features"
+      },
+      {
+        label: "Usage Examples",
+        anchor: "usage"
+      },
+      {
+        label: "Common Mistakes",
+        anchor: "common-mistakes"
       },
       {
         label: "Data Flow and Privacy",
@@ -92,10 +107,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Who Should Use It",
         anchor: "who-should-use"
-      },
-      {
-        label: "What We Could Not Verify",
-        anchor: "who-should-not-use"
       },
       {
         label: "Competitors and Alternatives",
@@ -134,15 +145,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Maintenance: version 0.60.0 was released on 25 December 2026, so no stale-project warning applies.",
-          "Agents: the README lists twenty built in, and any agent that speaks the Agent Client Protocol can be added.",
+          "Latest release: 0.62.1 of 1 January 2027, with commits the same day.",
+          "Agents: the README lists 21 built in, and any agent that speaks the Agent Client Protocol can be added.",
+          "Local models: Ollama and LM Studio on your own computer are listed as providers since 0.61.0.",
           "Windows: the installer has no Authenticode certificate, so SmartScreen may warn you.",
           "Telemetry: the project says the app has no analytics or tracking."
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum has not installed, run or benchmarked Codeg. Statements about behaviour come from the project's own documents and source code."
+            text: "Based on the README, documentation, releases and issue tracker, read on 1 January 2027. PromptQuorum has not installed or tested Codeg."
           }
         ]
       },
@@ -152,10 +164,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Plan for the agents first: Codeg manages them, but it does not give you model access.**",
         items: [
           "Not a model: the [installation guide](https://docs.codeg.app/getting-started/installation) says you need at least one agent command-line tool; the npx-based ones also need Node.js.",
-          "Local models: the [source code](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) lists Ollama and LM Studio as providers for the Cline agent, but we found no setup guide for this in the pages we read, and we did not test it.",
+          "Local models: the [0.61.0 release notes](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) list Ollama and LM Studio on your own computer as providers. Your own provider now also works with Kimi Code, Cline, Grok, GitHub Copilot and ZCode.",
           "Unsigned on Windows: the [installation guide](https://docs.codeg.app/getting-started/installation) says macOS builds are signed and notarized, while the Windows installer may show an \"unknown publisher\" notice.",
-          "Antivirus reports: users report detections of the Windows app since 0.41.2 in [an open issue](https://github.com/spacering-net/codeg/issues/1070). The maintainer checked 0.41.2, reported no sign of tampering and could not reproduce it; further reports followed.",
-          "What this page adds: requirements, data flow, installer warnings and alternatives in one place."
+          "Antivirus reports: users report detections of the Windows app since 0.41.2 in [an open issue](https://github.com/spacering-net/codeg/issues/1070). The maintainer checked 0.41.2, reported no sign of tampering and could not reproduce it; further reports followed."
         ],
         note: "A user report is not a confirmed finding. Scan the download yourself and compare it with the release page."
       },
@@ -171,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Get It",
         content: [
-          "**Codeg is a free download from GitHub Releases; no paid tier was found on the pages we read.**"
+          "**Codeg is a free, open-source download from GitHub Releases.**"
         ],
         itemHeadings: true,
         columns: [
@@ -201,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: "Android",
-            "How to get it": "[APK from the mobile releases](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "How to get it": "[APK from the mobile releases](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             Option: "Website",
@@ -216,12 +227,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[GitHub](https://github.com/spacering-net/codeg), Apache-2.0"
           }
         ],
-        note: "Version reviewed: 0.60.0, published on 25 December 2026 on the [release page](https://github.com/spacering-net/codeg/releases/tag/v0.60.0), which is also the latest upstream update at the time of checking. The App Store listed version 2.1.1 of the phone app."
+        note: "Version reviewed: 0.62.1, published on 1 January 2027 on the [release page](https://github.com/spacering-net/codeg/releases/tag/v0.62.1), which is the latest upstream update. The App Store listed version 2.4.0 of the phone app, released 30 December 2026."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "What You Need to Run It",
+        title: "Hardware Requirements",
         content: [
           "**You need a 64-bit desktop or a server, plus at least one agent with its own sign-in or API key.**"
         ],
@@ -247,25 +258,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "What the sources say": "[Subscription, API key or custom endpoint](https://docs.codeg.app/guide/authentication)"
           },
           {
-            Item: "Memory and disk",
-            "What the sources say": "No minimum found in the pages we read"
+            Item: "Linux libraries",
+            "What the sources say": "libwebkit2gtk-4.1"
           }
         ],
         note: "The phone app does not run agents itself: files, agent tools and conversations stay on the computer running Codeg. Android push notifications need Google Play services."
       },
+      setup: {
+        id: "setup",
+        title: "Setup Steps",
+        content: "**From download to your first prompt takes five steps.**",
+        numberedItems: [
+          "Download the installer for your system from the [latest release](https://github.com/spacering-net/codeg/releases/latest) and open it.",
+          "Set up an agent on the welcome page or in Settings → Agents: press Install and Sign in, or add an API key with Add connection.",
+          "Optionally import the history of agents you already used in a terminal.",
+          "Open your project folder and send a prompt.",
+          "For phone access, open Settings → Remote access and connect with Codeg Client."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Local Model Support",
+        content: "**Codeg ships no model, but several agents can use one on your own computer.**",
+        items: [
+          "Since 0.61.0, Ollama and LM Studio on your own computer are among the selectable services.",
+          "Your own model provider works with more agents, including Kimi Code, Cline, Grok, GitHub Copilot and ZCode.",
+          "Voice input can run on your machine with a downloaded model of 253 to 850 MB.",
+          "A local model changes where prompts go; the other network traffic under Data Flow and Privacy still applies."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "Features in the Sources",
+        title: "Key Features",
         content: [
-          "**Every item below comes from the README or documentation; none has been tested.**"
+          "**One workspace covers delegation, scheduled tasks, code review and remote control.**"
         ],
         items: [
           "**Delegation.** Type @ to hand a subtask to another agent and watch several run side by side.",
           "**Unattended to-dos.** Scheduled tasks run in separate Git worktrees, and you review the changes.",
           "**Built-in tools.** Code editor, diffs, merge editor, terminals and a panel for GitHub, GitLab, Gitea and Forgejo.",
           "**Remote control.** Telegram, Lark or WeChat bots can start tasks and approve permission requests.",
+          "**Switch agents mid-conversation.** New in 0.61.0: pick another agent and it takes over with your next message.",
+          "**Search what was said.** Since 0.61.0, Cmd+K or Ctrl+K also finds messages; the index stays on your computer.",
           "**Voice input.** New in 0.60.0: recognition on your machine with a downloaded model of 253 to 850 MB, or through a cloud provider you choose. See [Voice Input](https://docs.codeg.app/reference/settings/voice).",
           "**Computer use.** A preview that lets an agent see and operate windows you share; it is [off by default](https://docs.codeg.app/guide/computer-use)."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Usage Examples",
+        content: "**Typical ways to work with it.**",
+        items: [
+          "Type @ to hand a subtask to another agent.",
+          "Queue a to-do that runs in its own Git worktree, then review the diff.",
+          "Run an agent from a terminal: `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "On a headless machine, run the server with Docker: `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`, then open port 3080 and enter the access token."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Common Mistakes",
+        content: "**Points from the documentation and release notes.**",
+        items: [
+          "Starting on Linux without `libwebkit2gtk-4.1` installed.",
+          "Using agents that run through npx without Node.js.",
+          "Updating without copying the data directory first: 0.62.1 changes the database and 0.62.0 cannot open it afterwards.",
+          "Treating delete as erase: deleted conversations stay in the database.",
+          "Opening direct access on a network you do not trust: it is plain HTTP."
         ]
       },
       privacy: {
@@ -273,15 +332,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Data Flow and Privacy",
         content: [
           "**The [privacy page](https://docs.codeg.app/reference/privacy) says conversations, settings and project data live on your machine, with no analytics or telemetry.** It also lists what does go out: agent calls to model providers, Git and repository services, update checks about every two hours while the app is open, and downloads you trigger.",
-          "Read two points before you store keys. Model provider keys and agent environment variables are kept unencrypted in a local database, and deleting a conversation hides it instead of erasing it.",
+          "Read two points before you store keys. Model provider keys and agent environment variables are kept unencrypted in a local database, and deleting a conversation hides it instead of erasing it. If you set up configuration sync, the uploaded snapshot includes those keys and is encrypted only if you switch encryption on.",
           "Direct access for phones or browsers is off until you turn it on. It then listens on all network interfaces by default and uses plain HTTP, so the project advises a relay, HTTPS or a VPN outside a trusted network. If you enable the browser tools for an agent, the default sharing level lets it read and act on pages in Codeg's built-in browser."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "These are the project's own statements. PromptQuorum has not inspected network traffic or audited the code."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -290,16 +344,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Developers who switch between several coding agents** and want one history and one set of diffs.",
           "**People who run agents on a server** and want to follow and approve work from a phone.",
           "**Teams that already pay for agent subscriptions or API keys** and only lack a shared front end."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "What We Could Not Verify",
-        items: [
-          "**Stability.** Releases arrive very often and PromptQuorum ran none of them.",
-          "**Antivirus reports.** We could not determine whether the detections reported by users are false positives.",
-          "**Local-only use.** We did not test Codeg with a model running on the same machine.",
-          "**Company behind it.** No company address or imprint was found, so no headquarters flag is shown."
         ]
       },
       vsAlternatives: {
@@ -338,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Assign, track and review agent tasks"
           }
         ],
-        note: "Choose by the workflow you need; check each project's current license and platforms. None was tested against Codeg."
+        note: "Choose by the workflow you need, and check each project’s current license and platforms."
       },
       faq: {
         id: "faq",
@@ -354,7 +398,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is it safe to upgrade an old installation?",
-            a: "The installation page says upgrading from 0.56.0 or earlier migrates the database, so copy the data directory first if you might go back."
+            a: "The installation page says upgrading from 0.56.0 or earlier migrates the database, so copy the data directory first if you might go back. The 0.62.1 update also changes the database, and 0.62.0 cannot open it afterwards."
+          },
+          {
+            q: "Can Codeg use a local model?",
+            a: "Yes, for some agents. Since 0.61.0 the release notes list Ollama and LM Studio on your own computer as providers; you still need an agent that supports your own provider."
           },
           {
             q: "Does Codeg work outside coding?",
@@ -365,14 +413,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "Codeg is an actively developed, free way to put many coding agents behind one interface, with broad platform reach. It adds no model of its own, the Windows installer is unsigned, and users have reported antivirus alerts. It fits developers who already have agent access and will read the privacy page before storing keys; if you want a self-contained offline assistant, this is not it."
+        content: "Codeg is an actively developed, free way to run many coding agents behind one interface, with broad platform reach and agent switching inside a conversation. Bring your own agent access, read the privacy page before storing keys, and expect a SmartScreen notice on Windows, where the installer has no Authenticode certificate; users have also reported antivirus alerts."
       },
       sources: {
         id: "sources",
         title: "Sources",
         items: [
           "[README and repository](https://github.com/spacering-net/codeg) - features, supported agents and license.",
-          "[Release v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - version, date and installer files.",
+          "[Release v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - version, date and installer files.",
+          "[Release 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - agent switching and local providers.",
           "[Installation guide](https://docs.codeg.app/getting-started/installation) - requirements and signing notes.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - data storage and network use.",
           "[Authentication guide](https://docs.codeg.app/guide/authentication) and [agent settings source](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - model access options.",
@@ -394,8 +443,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      headline: "Codeg Review: Bring Your Own Coding Agents",
-      description: "Codeg is a free Apache-2.0 workspace for coding agents with no model of its own. What you must install, what leaves your computer and known limits.",
+      headline: "Codeg Review: Run Your Coding Agents in One Workspace",
+      description: "Codeg review: run Claude Code, Codex and other coding agents side by side, switch mid-conversation, and set up local models, remote access and safety.",
       url: "https://www.promptquorum.com/power-local-llm/codeg-review",
       inLanguage: "en",
       datePublished: "2026-12-25",
@@ -457,18 +506,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   de: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-de.webp",
-    title: "Codeg-Rezension: Die Coding-Agenten bringen Sie selbst mit",
-    seoTitle: "Codeg-Rezension: Coding-Agenten und Modelle selbst stellen",
-    intro: "Codeg ist ein kostenloser Open-Source-Arbeitsbereich (Apache-2.0), der Coding-Agenten wie Claude Code, Codex und OpenCode nebeneinander auf dem Desktop, einem eigenen Server oder per Docker ausführt, mit Apps fürs Telefon. Ein Modell ist nicht enthalten: Die Agenten und ihren Modellzugang stellen Sie selbst. Grundlage sind README, Dokumentation, Quellcode und Issue-Tracker des Projekts; PromptQuorum hat Codeg weder installiert noch getestet.",
-    metaDescription: "Codeg ist ein kostenloser Arbeitsbereich (Apache-2.0) für Coding-Agenten ohne eigenes Modell. Was Sie installieren, was den Rechner verlässt, Grenzen.",
-    twitterDescription: "Codeg im Überblick: ein kostenloser Arbeitsbereich für viele Coding-Agenten, ohne eigenes Modell. Was Sie mitbringen müssen und was Agenten senden.",
+    title: "Codeg Rezension: Coding-Agenten in einem Arbeitsbereich",
+    seoTitle: "Codeg Rezension: Coding-Agenten in einem Arbeitsbereich",
+    intro: "[Codeg](https://docs.codeg.app) ist ein Arbeitsbereich unter Apache-2.0 für Coding-Agenten auf dem Desktop, eigenem Server oder per Docker, mit Apps fürs Telefon. Neueste Version ist 0.62.1 vom 1. Januar 2027.",
+    metaDescription: "Codeg Rezension: Claude Code, Codex und weitere Coding-Agenten nebeneinander, Wechsel mitten im Gespräch, lokale Modelle, Fernzugriff und Sicherheit.",
+    twitterDescription: "Codeg Rezension: Claude Code, Codex und weitere Coding-Agenten nebeneinander, Wechsel mitten im Gespräch, lokale Modelle, Fernzugriff und Sicherheit.",
     audience: "Entwickler, die Coding-Agenten nutzen und wissen wollen, was Codeg braucht, was auf dem Rechner bleibt und was die Quellen offenlassen.",
     readTime: "7 Min. Lesezeit",
     educationalLevel: "Intermediate",
@@ -485,14 +533,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg ist ein kostenloser Arbeitsbereich, in dem mehrere Coding-Agenten zusammenlaufen, und kein KI-Modell.** **Bevor etwas passiert, brauchen Sie mindestens ein Agenten-Kommandozeilenwerkzeug und eine Möglichkeit, dessen Modell zu bezahlen oder selbst zu betreiben.**",
+    leadAnswerBlock: "**Codeg ist ein kostenloser Open-Source-Arbeitsbereich, in dem Coding-Agenten wie Claude Code, Codex und OpenCode nebeneinander laufen, und seit Version 0.61.0 können Sie mitten im Gespräch den Agenten wechseln.** **Anmeldungen oder API-Schlüssel bringen Sie selbst mit: Codeg enthält kein eigenes Modell.**",
     quickAnswerTop: {
       de: {
         question: "Ist Codeg eine App für lokale KI?",
-        answer: "Teilweise. Laut Projekt bleiben Arbeitsbereich, Sitzungen und Projektdaten auf Ihrem Rechner oder Server, doch jeder Agent sendet Prompts und Code-Kontext an den Modellanbieter, den Sie für ihn eingerichtet haben.",
+        answer: "Teilweise: Arbeitsbereich und Daten bleiben auf Ihrem Rechner oder Server, während jeder Agent Eingaben und Code an den eingerichteten Anbieter sendet. Seit 0.61.0 kann das bei unterstützten Agenten Ollama oder LM Studio auf dem eigenen Rechner sein.",
         bullets: [
-          "Bringt kein eigenes Modell mit.",
-          "Kostenlos, Lizenz Apache-2.0.",
+          "Viele Coding-Agenten in einem Arbeitsbereich.",
+          "Kostenlos unter Apache-2.0.",
           "Desktop, Server, Docker, iOS und Android."
         ],
         updatedDate: "2026-12"
@@ -516,12 +564,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "Voraussetzungen",
+        label: "Hardwareanforderungen",
         anchor: "requirements"
       },
       {
-        label: "Funktionen laut Quellen",
+        label: "Einrichtung in Schritten",
+        anchor: "setup"
+      },
+      {
+        label: "Unterstützung lokaler Modelle",
+        anchor: "local-models"
+      },
+      {
+        label: "Wichtige Funktionen",
         anchor: "key-features"
+      },
+      {
+        label: "Anwendungsbeispiele",
+        anchor: "usage"
+      },
+      {
+        label: "Häufige Fehler",
+        anchor: "common-mistakes"
       },
       {
         label: "Datenfluss und Datenschutz",
@@ -530,10 +594,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Für wen geeignet",
         anchor: "who-should-use"
-      },
-      {
-        label: "Was wir nicht prüfen konnten",
-        anchor: "who-should-not-use"
       },
       {
         label: "Konkurrenten und Alternativen",
@@ -572,15 +632,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Pflege: Version 0.60.0 erschien am 25. Dezember 2026; eine Warnung wegen eines ruhenden Projekts entfällt.",
-          "Agenten: Das README nennt zwanzig eingebaute, weitere mit Unterstützung für das Agent Client Protocol lassen sich ergänzen.",
-          "Windows: Der Installer hat kein Authenticode-Zertifikat, SmartScreen kann daher warnen.",
-          "Telemetrie: Laut Projekt enthält die App weder Analyse noch Tracking."
+          "Neueste Version: 0.62.1 vom 1. Januar 2027, mit Commits am selben Tag.",
+          "Agenten: Das README nennt 21 eingebaute; jeder Agent mit Agent Client Protocol lässt sich ergänzen.",
+          "Lokale Modelle: Seit 0.61.0 sind Ollama und LM Studio auf dem eigenen Rechner als Anbieter gelistet.",
+          "Windows: Der Installer hat kein Authenticode-Zertifikat, daher kann SmartScreen warnen.",
+          "Telemetrie: Laut Projekt gibt es keine Analyse oder Nachverfolgung."
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum hat Codeg nicht installiert, ausgeführt oder gemessen. Angaben zum Verhalten stammen aus Dokumenten und Quellcode des Projekts."
+            text: "Grundlage sind README, Dokumentation, Releases und Issue-Tracker, gelesen am 1. Januar 2027. PromptQuorum hat Codeg weder installiert noch getestet."
           }
         ]
       },
@@ -590,10 +651,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Planen Sie zuerst die Agenten ein: Codeg verwaltet sie, liefert Ihnen aber keinen Modellzugang.**",
         items: [
           "Kein Modell: Laut [Installationsanleitung](https://docs.codeg.app/getting-started/installation) ist mindestens ein Agenten-Kommandozeilenwerkzeug nötig; die npx-basierten benötigen zusätzlich Node.js.",
-          "Lokale Modelle: Der [Quellcode](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) führt Ollama und LM Studio als Anbieter für den Agenten Cline auf; eine Anleitung dazu haben wir auf den gelesenen Seiten nicht gefunden und es nicht getestet.",
+          "Lokale Modelle: Die [Release Notes zu 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) nennen Ollama und LM Studio auf dem eigenen Rechner als Anbieter. Eigene Anbieter funktionieren nun auch mit Kimi Code, Cline, Grok, GitHub Copilot und ZCode.",
           "Unsigniert unter Windows: Laut [Installationsanleitung](https://docs.codeg.app/getting-started/installation) sind die macOS-Builds signiert und notarisiert, beim Windows-Installer kann die Meldung „unbekannter Herausgeber“ erscheinen.",
-          "Virenmeldungen: Nutzer berichten in [einem offenen Issue](https://github.com/spacering-net/codeg/issues/1070) von Funden in der Windows-App seit 0.41.2. Der Maintainer prüfte 0.41.2, fand keine Hinweise auf Manipulation und konnte es nicht nachstellen; weitere Berichte folgten.",
-          "Was diese Seite ergänzt: Voraussetzungen, Datenfluss, Installer-Warnungen und Alternativen an einem Ort."
+          "Virenmeldungen: Nutzer berichten in [einem offenen Issue](https://github.com/spacering-net/codeg/issues/1070) von Funden in der Windows-App seit 0.41.2. Der Maintainer prüfte 0.41.2, fand keine Hinweise auf Manipulation und konnte es nicht nachstellen; weitere Berichte folgten."
         ],
         note: "Ein Nutzerbericht ist kein bestätigter Befund. Scannen Sie den Download selbst und vergleichen Sie ihn mit der Release-Seite."
       },
@@ -609,7 +669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Download",
         content: [
-          "**Codeg ist ein kostenloser Download über GitHub Releases; einen kostenpflichtigen Tarif haben wir auf den gelesenen Seiten nicht gefunden.**"
+          "**Codeg ist ein kostenloser Open-Source-Download über GitHub Releases.**"
         ],
         itemHeadings: true,
         columns: [
@@ -639,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: "Android",
-            "So erhalten Sie es": "[APK aus den Mobile-Releases](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "So erhalten Sie es": "[APK aus den Mobile-Releases](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             Option: "Website",
@@ -654,12 +714,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie es": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.de.md), Apache-2.0"
           }
         ],
-        note: "Geprüfte Version: 0.60.0, veröffentlicht am 25. Dezember 2026 auf der [Release-Seite](https://github.com/spacering-net/codeg/releases/tag/v0.60.0); das ist zugleich das neueste Update zum Prüfzeitpunkt. Der App Store führte die Telefon-App in Version 2.1.1."
+        note: "Geprüfte Version: 0.62.1, veröffentlicht am 1. Januar 2027 auf der [Release-Seite](https://github.com/spacering-net/codeg/releases/tag/v0.62.1); das ist das neueste Update. Der App Store führte die Telefon-App in Version 2.4.0 vom 30. Dezember 2026."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "Was Sie zum Betrieb brauchen",
+        title: "Hardwareanforderungen",
         content: [
           "**Sie brauchen einen 64-Bit-Rechner oder einen Server und mindestens einen Agenten mit eigener Anmeldung oder eigenem API-Schlüssel.**"
         ],
@@ -685,25 +745,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Angabe der Quellen": "[Abo, API-Schlüssel oder eigener Endpunkt](https://docs.codeg.app/guide/authentication)"
           },
           {
-            Punkt: "RAM und Speicher",
-            "Angabe der Quellen": "Kein Minimum auf den gelesenen Seiten gefunden"
+            Punkt: "Linux-Bibliotheken",
+            "Angabe der Quellen": "libwebkit2gtk-4.1"
           }
         ],
         note: "Die Telefon-App führt selbst keine Agenten aus: Dateien, Agenten-Werkzeuge und Unterhaltungen bleiben auf dem Rechner mit Codeg. Für Android-Benachrichtigungen sind die Google-Play-Dienste nötig."
       },
+      setup: {
+        id: "setup",
+        title: "Einrichtung in Schritten",
+        content: "**Vom Download zur ersten Eingabe sind es fünf Schritte.**",
+        numberedItems: [
+          "Installer für Ihr System aus der [neuesten Version](https://github.com/spacering-net/codeg/releases/latest) laden und öffnen.",
+          "Einen Agenten auf der Willkommensseite oder unter Settings → Agents einrichten: Install und Sign in, oder per Add connection einen API-Schlüssel hinterlegen.",
+          "Optional den Verlauf von Agenten importieren, die Sie schon im Terminal genutzt haben.",
+          "Projektordner öffnen und eine Eingabe senden.",
+          "Für das Telefon Settings → Remote access öffnen und mit Codeg Client verbinden."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Unterstützung lokaler Modelle",
+        content: "**Codeg enthält kein Modell, aber mehrere Agenten können eines auf Ihrem Rechner nutzen.**",
+        items: [
+          "Seit 0.61.0 stehen Ollama und LM Studio auf dem eigenen Rechner zur Auswahl.",
+          "Eigene Anbieter funktionieren mit mehr Agenten, darunter Kimi Code, Cline, Grok, GitHub Copilot und ZCode.",
+          "Die Spracheingabe kann mit einem geladenen Modell (253 bis 850 MB) auf dem Rechner laufen.",
+          "Ein lokales Modell ändert, wohin Eingaben gehen; der übrige Netzverkehr unter Datenfluss und Datenschutz bleibt."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "Funktionen laut Quellen",
+        title: "Wichtige Funktionen",
         content: [
-          "**Alle Punkte stammen aus README oder Dokumentation; keiner wurde getestet.**"
+          "**Ein Arbeitsbereich für Delegation, geplante Aufgaben, Code-Review und Fernsteuerung.**"
         ],
         items: [
           "**Delegieren.** Mit @ übergeben Sie eine Teilaufgabe an einen anderen Agenten und sehen mehrere parallel arbeiten.",
           "**Unbeaufsichtigte Aufgaben.** Geplante Aufgaben laufen in getrennten Git-Worktrees; die Änderungen prüfen Sie selbst.",
           "**Eingebaute Werkzeuge.** Editor, Diffs, Merge-Editor, Terminals und ein Bereich für GitHub, GitLab, Gitea und Forgejo.",
           "**Fernsteuerung.** Bots für Telegram, Lark oder WeChat starten Aufgaben und bestätigen Rechteanfragen.",
+          "**Agentenwechsel im Gespräch.** Neu in 0.61.0: Ein anderer Agent übernimmt ab der nächsten Nachricht.",
+          "**Gesagtes durchsuchen.** Seit 0.61.0 findet Cmd+K oder Ctrl+K auch Nachrichten; der Index bleibt auf Ihrem Rechner.",
           "**Spracheingabe.** Neu in 0.60.0: Erkennung auf dem eigenen Rechner mit heruntergeladenem Modell (253 bis 850 MB) oder über einen Cloud-Anbieter Ihrer Wahl. Siehe [Voice Input](https://docs.codeg.app/reference/settings/voice).",
           "**Computer Use.** Eine Vorschaufunktion, mit der ein Agent freigegebene Fenster sieht und bedient; sie ist [standardmäßig ausgeschaltet](https://docs.codeg.app/guide/computer-use)."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Anwendungsbeispiele",
+        content: "**Typische Arbeitsweisen.**",
+        items: [
+          "Mit @ eine Teilaufgabe an einen anderen Agenten geben.",
+          "Eine Aufgabe einreihen, die in eigenem Git-Worktree läuft, und danach das Diff prüfen.",
+          "Einen Agenten im Terminal starten: `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "Ohne Desktop den Server per Docker starten: `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`, dann Port 3080 öffnen und das Zugriffstoken eingeben."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Häufige Fehler",
+        content: "**Hinweise aus Dokumentation und Release Notes.**",
+        items: [
+          "Unter Linux ohne `libwebkit2gtk-4.1` starten.",
+          "Agenten über npx ohne Node.js nutzen.",
+          "Aktualisieren, ohne das Datenverzeichnis zu kopieren: 0.62.1 ändert die Datenbank, und 0.62.0 kann sie danach nicht öffnen.",
+          "Löschen für Entfernen halten: Gelöschte Gespräche bleiben in der Datenbank.",
+          "Direktzugriff in einem nicht vertrauenswürdigen Netz öffnen: Er läuft über unverschlüsseltes HTTP."
         ]
       },
       privacy: {
@@ -711,15 +819,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Datenfluss und Datenschutz",
         content: [
           "**Laut [Datenschutzseite](https://docs.codeg.app/reference/privacy) liegen Unterhaltungen, Einstellungen und Projektdaten auf Ihrem Rechner, ohne Analyse oder Telemetrie.** Sie nennt auch, was hinausgeht: Aufrufe der Agenten an Modellanbieter, Git- und Repository-Dienste, Update-Prüfungen etwa alle zwei Stunden bei geöffneter App und von Ihnen ausgelöste Downloads.",
-          "Lesen Sie zwei Punkte, bevor Sie Schlüssel speichern. Schlüssel der Modellanbieter und Umgebungsvariablen der Agenten liegen unverschlüsselt in einer lokalen Datenbank, und das Löschen einer Unterhaltung blendet sie nur aus, statt sie zu entfernen.",
+          "Lesen Sie zwei Punkte, bevor Sie Schlüssel speichern. Schlüssel der Modellanbieter und Umgebungsvariablen der Agenten liegen unverschlüsselt in einer lokalen Datenbank, und das Löschen einer Unterhaltung blendet sie nur aus, statt sie zu entfernen. Bei eingerichteter Konfigurationssynchronisation enthält der hochgeladene Stand diese Schlüssel und ist nur verschlüsselt, wenn Sie die Verschlüsselung einschalten.",
           "Der Direktzugriff für Telefone oder Browser ist aus, bis Sie ihn einschalten. Dann lauscht er standardmäßig auf allen Netzwerkschnittstellen und nutzt reines HTTP; das Projekt rät außerhalb vertrauenswürdiger Netze zu Relay, HTTPS oder VPN. Aktivieren Sie die Browser-Werkzeuge für einen Agenten, darf er in der Standardstufe Seiten im eingebauten Browser lesen und bedienen."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "Das sind Aussagen des Projekts. PromptQuorum hat weder den Netzwerkverkehr untersucht noch den Code auditiert."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -728,16 +831,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Entwickler, die zwischen mehreren Coding-Agenten wechseln** und einen Verlauf und eine Diff-Ansicht wollen.",
           "**Wer Agenten auf einem Server laufen lässt** und die Arbeit vom Telefon aus verfolgen und freigeben will.",
           "**Teams, die bereits Agenten-Abos oder API-Schlüssel bezahlen** und nur eine gemeinsame Oberfläche brauchen."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "Was wir nicht prüfen konnten",
-        items: [
-          "**Stabilität.** Releases erscheinen sehr häufig, PromptQuorum hat keines ausgeführt.",
-          "**Virenmeldungen.** Ob die von Nutzern gemeldeten Funde Fehlalarme sind, konnten wir nicht klären.",
-          "**Rein lokaler Betrieb.** Codeg mit einem Modell auf demselben Rechner haben wir nicht getestet.",
-          "**Firma dahinter.** Weder Firmenanschrift noch Impressum gefunden, daher ohne Länderflagge."
         ]
       },
       vsAlternatives: {
@@ -776,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Hauptunterschied: "Agenten-Aufgaben zuweisen und prüfen"
           }
         ],
-        note: "Wählen Sie nach Ihrem Arbeitsablauf und prüfen Sie Lizenz und Plattformen beim jeweiligen Projekt. Keines wurde gegen Codeg getestet."
+        note: "Wählen Sie nach Ihrem Arbeitsablauf und prüfen Sie Lizenz und Plattformen beim jeweiligen Projekt."
       },
       faq: {
         id: "faq",
@@ -792,7 +885,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Kann ich eine alte Installation gefahrlos aktualisieren?",
-            a: "Laut Installationsseite migriert ein Update von 0.56.0 oder älter die Datenbank. Kopieren Sie vorher das Datenverzeichnis, falls Sie zurückwechseln wollen."
+            a: "Laut Installationsseite migriert ein Update von 0.56.0 oder älter die Datenbank. Kopieren Sie vorher das Datenverzeichnis, falls Sie zurückwechseln wollen. Auch das Update auf 0.62.1 ändert die Datenbank, und 0.62.0 kann sie danach nicht öffnen."
+          },
+          {
+            q: "Kann Codeg ein lokales Modell nutzen?",
+            a: "Ja, mit bestimmten Agenten. Seit 0.61.0 nennen die Release Notes Ollama und LM Studio auf dem eigenen Rechner als Anbieter; nötig ist ein Agent, der eigene Anbieter unterstützt."
           },
           {
             q: "Kann Codeg auch anderes als Programmieren?",
@@ -803,14 +900,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Fazit",
-        content: "Codeg ist ein aktiv entwickelter, kostenloser Weg, viele Coding-Agenten hinter einer Oberfläche zu bündeln, mit breiter Plattformabdeckung. Ein eigenes Modell bringt es nicht mit, der Windows-Installer ist unsigniert, und Nutzer haben Virenwarnungen gemeldet. Es passt für Entwickler, die bereits Agentenzugang haben und vor dem Speichern von Schlüsseln die Datenschutzseite lesen; wer einen in sich geschlossenen Offline-Assistenten sucht, liegt hier falsch."
+        content: "Codeg ist ein aktiv entwickelter, kostenloser Weg, viele Coding-Agenten hinter einer Oberfläche zu nutzen, auf vielen Plattformen und mit Agentenwechsel im Gespräch. Den Modellzugang bringen Sie mit; lesen Sie die Datenschutzseite, bevor Sie Schlüssel speichern, und rechnen Sie unter Windows mit einem SmartScreen-Hinweis, da der Installer kein Authenticode-Zertifikat hat. Nutzer haben zudem Virenmeldungen berichtet."
       },
       sources: {
         id: "sources",
         title: "Quellen",
         items: [
           "[README und Repository](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.de.md) - Funktionen, unterstützte Agenten und Lizenz.",
-          "[Release v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - Version, Datum und Installationsdateien.",
+          "[Release v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - Version, Datum und Installationsdateien.",
+          "[Release 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - Agentenwechsel und lokale Anbieter.",
           "[Installationsanleitung](https://docs.codeg.app/getting-started/installation) - Voraussetzungen und Signierung.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - Datenspeicherung und Netzwerknutzung.",
           "[Authentifizierung](https://docs.codeg.app/guide/authentication) und [Quellcode der Agenten-Einstellungen](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - Wege zum Modellzugang.",
@@ -831,18 +929,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   fr: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-fr.webp",
-    title: "Codeg en revue : vous apportez vos propres agents de code",
-    seoTitle: "Codeg : un espace pour agents de code, sans modèle fourni",
-    intro: "Codeg est un espace de travail gratuit et open source (Apache-2.0) qui exécute côte à côte des agents de code comme Claude Code, Codex et OpenCode, sur ordinateur, sur votre serveur ou avec Docker, avec des applications mobiles. Il ne contient aucun modèle : les agents et leur accès aux modèles restent à votre charge. Cette revue s’appuie sur le README, la documentation, le code source et les tickets du projet ; PromptQuorum n’a ni installé ni testé Codeg.",
-    metaDescription: "Codeg est un espace gratuit (Apache-2.0) pour agents de code, sans modèle propre. Ce qu’il faut installer, ce qui quitte votre ordinateur et ses limites.",
-    twitterDescription: "Codeg : un espace gratuit pour plusieurs agents de code, sans modèle fourni. Vérifiez ce que vous devez apporter et ce que les agents envoient.",
+    title: "Codeg Avis : vos agents de code dans un seul atelier",
+    seoTitle: "Codeg Avis : vos agents de code dans un seul atelier",
+    intro: "[Codeg](https://docs.codeg.app) est un espace sous licence Apache-2.0 pour agents de code, sur ordinateur, serveur personnel ou Docker, avec des applications mobiles. La dernière version est la 0.62.1 du 1 janvier 2027.",
+    metaDescription: "Avis Codeg : Claude Code, Codex et d’autres agents de code côte à côte, changement en cours de conversation, modèles locaux, accès distant et sécurité.",
+    twitterDescription: "Avis Codeg : Claude Code, Codex et d’autres agents de code côte à côte, changement en cours de conversation, modèles locaux, accès distant et sécurité.",
     audience: "Les développeurs qui utilisent des agents de code et veulent savoir ce que Codeg exige, ce qui reste sur leur machine et ce que les sources ne confirment pas.",
     readTime: "7 min de lecture",
     educationalLevel: "Intermediate",
@@ -859,13 +956,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg est un espace de travail gratuit pour faire travailler plusieurs agents de code ensemble, pas un modèle d’IA.** **Avant toute chose, il vous faut au moins un outil d’agent en ligne de commande et un moyen de payer ou d’héberger son modèle.**",
+    leadAnswerBlock: "**Codeg est un espace de travail gratuit et open source qui fait tourner côte à côte des agents de code comme Claude Code, Codex et OpenCode, et depuis la version 0.61.0 vous pouvez changer d’agent au milieu d’une conversation.** **Vous apportez les connexions ou clés API : Codeg ne contient aucun modèle.**",
     quickAnswerTop: {
       fr: {
         question: "Codeg est-il une application d’IA locale ?",
-        answer: "En partie. Selon le projet, l’espace de travail, vos sessions et les données de vos projets restent sur votre ordinateur ou serveur, mais chaque agent envoie prompts et contexte de code au fournisseur de modèle que vous avez configuré.",
+        answer: "En partie : l’espace de travail et vos données restent sur votre ordinateur ou serveur, tandis que chaque agent envoie requêtes et code au fournisseur configuré. Depuis la 0.61.0, ce peut être Ollama ou LM Studio sur votre machine pour les agents compatibles.",
         bullets: [
-          "Aucun modèle inclus.",
+          "Plusieurs agents de code dans un seul espace.",
           "Gratuit, licence Apache-2.0.",
           "Ordinateur, serveur, Docker, iOS et Android."
         ],
@@ -890,12 +987,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "Ce qu’il faut",
+        label: "Configuration matérielle",
         anchor: "requirements"
       },
       {
-        label: "Fonctions citées",
+        label: "Installation pas à pas",
+        anchor: "setup"
+      },
+      {
+        label: "Modèles locaux",
+        anchor: "local-models"
+      },
+      {
+        label: "Fonctions principales",
         anchor: "key-features"
+      },
+      {
+        label: "Exemples d’utilisation",
+        anchor: "usage"
+      },
+      {
+        label: "Erreurs fréquentes",
+        anchor: "common-mistakes"
       },
       {
         label: "Flux de données et confidentialité",
@@ -904,10 +1017,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Pour qui ?",
         anchor: "who-should-use"
-      },
-      {
-        label: "Ce que nous n’avons pas vérifié",
-        anchor: "who-should-not-use"
       },
       {
         label: "Concurrents et alternatives",
@@ -946,15 +1055,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Suivi : la version 0.60.0 est sortie le 25 décembre 2026, aucune alerte de projet inactif ne s’applique.",
-          "Agents : le README en annonce vingt intégrés, et tout agent compatible Agent Client Protocol peut être ajouté.",
+          "Dernière version : 0.62.1 du 1 janvier 2027, avec des commits le même jour.",
+          "Agents : le README en liste 21 intégrés, et tout agent compatible Agent Client Protocol peut être ajouté.",
+          "Modèles locaux : depuis la 0.61.0, Ollama et LM Studio sur votre machine figurent parmi les fournisseurs.",
           "Windows : l’installateur n’a pas de certificat Authenticode, SmartScreen peut donc avertir.",
-          "Télémétrie : le projet indique que l’application ne contient ni mesure d’audience ni pistage."
+          "Télémétrie : le projet indique qu’il n’y a ni mesure d’audience ni pistage."
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum n’a ni installé, ni exécuté, ni mesuré Codeg. Les comportements décrits viennent des documents et du code du projet."
+            text: "D’après le README, la documentation, les versions et les tickets lus le 1 janvier 2027. PromptQuorum n’a ni installé ni testé Codeg."
           }
         ]
       },
@@ -964,10 +1074,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Prévoyez d’abord les agents : Codeg les pilote, mais ne vous donne aucun accès à un modèle.**",
         items: [
           "Pas un modèle : selon le [guide d’installation](https://docs.codeg.app/getting-started/installation), il faut au moins un outil d’agent en ligne de commande ; ceux qui passent par npx exigent aussi Node.js.",
-          "Modèles locaux : le [code source](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) propose Ollama et LM Studio comme fournisseurs pour l’agent Cline ; nous n’avons trouvé aucun guide à ce sujet dans les pages lues et ne l’avons pas testé.",
+          "Modèles locaux : les [notes de la 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) citent Ollama et LM Studio sur votre machine comme fournisseurs. Votre propre fournisseur fonctionne désormais aussi avec Kimi Code, Cline, Grok, GitHub Copilot et ZCode.",
           "Non signé sous Windows : selon le [guide d’installation](https://docs.codeg.app/getting-started/installation), les versions macOS sont signées et notarisées, tandis que l’installateur Windows peut afficher « éditeur inconnu ».",
-          "Alertes antivirus : des utilisateurs signalent des détections sur l’application Windows depuis la 0.41.2 dans [un ticket ouvert](https://github.com/spacering-net/codeg/issues/1070). Le mainteneur a vérifié la 0.41.2, n’a vu aucun signe d’altération et n’a pas reproduit le cas ; d’autres signalements ont suivi.",
-          "Ce que cette page ajoute : prérequis, flux de données, avertissements d’installation et alternatives au même endroit."
+          "Alertes antivirus : des utilisateurs signalent des détections sur l’application Windows depuis la 0.41.2 dans [un ticket ouvert](https://github.com/spacering-net/codeg/issues/1070). Le mainteneur a vérifié la 0.41.2, n’a vu aucun signe d’altération et n’a pas reproduit le cas ; d’autres signalements ont suivi."
         ],
         note: "Un signalement d’utilisateur n’est pas un constat établi. Analysez vous-même le téléchargement et comparez-le à la page de la version."
       },
@@ -983,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Obtenir Codeg",
         content: [
-          "**Codeg se télécharge gratuitement depuis GitHub Releases ; aucune offre payante n’apparaît dans les pages lues.**"
+          "**Codeg se télécharge gratuitement, en open source, depuis GitHub Releases.**"
         ],
         itemHeadings: true,
         columns: [
@@ -1013,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: "Android",
-            "Comment l’obtenir": "[APK des versions mobiles](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "Comment l’obtenir": "[APK des versions mobiles](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             Option: "Site web",
@@ -1028,12 +1137,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.fr.md), Apache-2.0"
           }
         ],
-        note: "Version examinée : 0.60.0, publiée le 25 décembre 2026 sur la [page de la version](https://github.com/spacering-net/codeg/releases/tag/v0.60.0), soit la dernière mise à jour au moment de la vérification. L’App Store affichait la version 2.1.1 de l’application mobile."
+        note: "Version examinée : 0.62.1, publiée le 1 janvier 2027 sur la [page de version](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) ; c’est la mise à jour la plus récente. L’App Store indiquait la version 2.4.0 de l’application mobile, du 30 décembre 2026."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "Ce qu’il faut pour l’utiliser",
+        title: "Configuration matérielle",
         content: [
           "**Il faut un ordinateur 64 bits ou un serveur, et au moins un agent avec sa propre connexion ou clé API.**"
         ],
@@ -1059,25 +1168,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ce que disent les sources": "[Abonnement, clé API ou point d’accès](https://docs.codeg.app/guide/authentication)"
           },
           {
-            "Élément": "Mémoire et disque",
-            "Ce que disent les sources": "Aucun minimum trouvé dans les pages lues"
+            "Élément": "Bibliothèques Linux",
+            "Ce que disent les sources": "libwebkit2gtk-4.1"
           }
         ],
         note: "L’application mobile n’exécute pas d’agents : fichiers, outils et conversations restent sur la machine qui fait tourner Codeg. Les notifications Android nécessitent les services Google Play."
       },
+      setup: {
+        id: "setup",
+        title: "Installation pas à pas",
+        content: "**Du téléchargement à la première requête, cinq étapes.**",
+        numberedItems: [
+          "Téléchargez l’installateur de votre système depuis la [dernière version](https://github.com/spacering-net/codeg/releases/latest) et ouvrez-le.",
+          "Configurez un agent sur la page d’accueil ou dans Settings → Agents : Install puis Sign in, ou ajoutez une clé API avec Add connection.",
+          "Importez au besoin l’historique des agents déjà utilisés en terminal.",
+          "Ouvrez le dossier du projet et envoyez une requête.",
+          "Pour le téléphone, ouvrez Settings → Remote access et connectez-vous avec Codeg Client."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Modèles locaux",
+        content: "**Codeg n’inclut aucun modèle, mais plusieurs agents peuvent en utiliser un sur votre machine.**",
+        items: [
+          "Depuis la 0.61.0, Ollama et LM Studio sur votre machine font partie des services proposés.",
+          "Votre propre fournisseur fonctionne avec davantage d’agents, dont Kimi Code, Cline, Grok, GitHub Copilot et ZCode.",
+          "La saisie vocale peut tourner sur votre machine avec un modèle téléchargé de 253 à 850 Mo.",
+          "Un modèle local change la destination des requêtes ; les autres échanges réseau décrits dans Flux de données et confidentialité demeurent."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "Fonctions citées par les sources",
+        title: "Fonctions principales",
         content: [
-          "**Chaque point provient du README ou de la documentation ; aucun n’a été testé.**"
+          "**Un seul espace pour la délégation, les tâches planifiées, la revue de code et le contrôle à distance.**"
         ],
         items: [
           "**Délégation.** Tapez @ pour confier une sous-tâche à un autre agent et suivre plusieurs agents en parallèle.",
           "**Tâches sans surveillance.** Les tâches planifiées tournent dans des worktrees Git séparés, et vous relisez les changements.",
           "**Outils intégrés.** Éditeur, diffs, éditeur de fusion, terminaux et panneau GitHub, GitLab, Gitea et Forgejo.",
           "**Contrôle à distance.** Des bots Telegram, Lark ou WeChat lancent des tâches et approuvent les demandes d’autorisation.",
+          "**Changer d’agent en cours de conversation.** Nouveau dans la 0.61.0 : un autre agent prend le relais dès le message suivant.",
+          "**Chercher dans les échanges.** Depuis la 0.61.0, Cmd+K ou Ctrl+K trouve aussi les messages ; l’index reste sur votre machine.",
           "**Saisie vocale.** Nouveau en 0.60.0 : reconnaissance sur votre machine avec un modèle téléchargé de 253 à 850 Mo, ou via un fournisseur cloud au choix. Voir [Voice Input](https://docs.codeg.app/reference/settings/voice).",
           "**Computer use.** Une fonction en préversion qui permet à un agent de voir et piloter les fenêtres partagées ; elle est [désactivée par défaut](https://docs.codeg.app/guide/computer-use)."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Exemples d’utilisation",
+        content: "**Façons courantes de l’utiliser.**",
+        items: [
+          "Tapez @ pour confier une sous-tâche à un autre agent.",
+          "Mettez en file une tâche exécutée dans son propre worktree Git, puis relisez le diff.",
+          "Lancez un agent en terminal : `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "Sur une machine sans écran, lancez le serveur avec Docker : `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`, puis ouvrez le port 3080 et saisissez le jeton d’accès."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Erreurs fréquentes",
+        content: "**Points tirés de la documentation et des notes de version.**",
+        items: [
+          "Démarrer sous Linux sans `libwebkit2gtk-4.1`.",
+          "Utiliser des agents lancés par npx sans Node.js.",
+          "Mettre à jour sans copier le dossier de données : la 0.62.1 modifie la base et la 0.62.0 ne peut plus l’ouvrir ensuite.",
+          "Confondre supprimer et effacer : les conversations supprimées restent dans la base.",
+          "Ouvrir l’accès direct sur un réseau non fiable : il s’agit de HTTP non chiffré."
         ]
       },
       privacy: {
@@ -1085,15 +1242,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Flux de données et confidentialité",
         content: [
           "**La [page confidentialité](https://docs.codeg.app/reference/privacy) indique que conversations, réglages et données de projet restent sur votre machine, sans mesure ni télémétrie.** Elle liste aussi ce qui sort : appels des agents aux fournisseurs de modèles, services Git et de dépôts, vérification des mises à jour toutes les deux heures environ quand l’application est ouverte, et les téléchargements que vous déclenchez.",
-          "Deux points à lire avant d’enregistrer des clés. Les clés des fournisseurs et les variables d’environnement des agents sont stockées non chiffrées dans une base locale, et supprimer une conversation la masque au lieu de l’effacer.",
+          "Deux points à lire avant d’enregistrer des clés. Les clés des fournisseurs et les variables d’environnement des agents sont stockées non chiffrées dans une base locale, et supprimer une conversation la masque au lieu de l’effacer. Si la synchronisation de configuration est activée, la copie envoyée contient ces clés et n’est chiffrée que si vous activez le chiffrement.",
           "L’accès direct pour téléphone ou navigateur reste désactivé tant que vous ne l’activez pas. Il écoute alors par défaut sur toutes les interfaces en HTTP simple ; le projet conseille un relais, HTTPS ou un VPN hors d’un réseau de confiance. Si vous activez les outils navigateur d’un agent, le niveau par défaut lui permet de lire et d’agir sur les pages du navigateur intégré."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "Ce sont les déclarations du projet. PromptQuorum n’a ni inspecté le trafic réseau ni audité le code."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -1102,16 +1254,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Les développeurs qui jonglent entre plusieurs agents de code** et veulent un historique et des diffs uniques.",
           "**Ceux qui font tourner des agents sur un serveur** et veulent suivre et valider le travail depuis un téléphone.",
           "**Les équipes qui paient déjà des abonnements ou des clés API** et cherchent seulement une interface commune."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "Ce que nous n’avons pas pu vérifier",
-        items: [
-          "**Stabilité.** Les versions se succèdent très vite et PromptQuorum n’en a exécuté aucune.",
-          "**Alertes antivirus.** Nous n’avons pas pu établir si les détections signalées sont des faux positifs.",
-          "**Usage entièrement local.** Nous n’avons pas testé Codeg avec un modèle sur la même machine.",
-          "**Société éditrice.** Ni adresse ni mentions légales trouvées, d’où l’absence de drapeau."
         ]
       },
       vsAlternatives: {
@@ -1150,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence clé": "Attribuer et relire les tâches des agents"
           }
         ],
-        note: "Choisissez selon votre méthode de travail et vérifiez licence et plateformes auprès de chaque projet. Aucun n’a été comparé à Codeg en test."
+        note: "Choisissez selon votre façon de travailler et vérifiez la licence et les plateformes de chaque projet."
       },
       faq: {
         id: "faq",
@@ -1166,7 +1308,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Peut-on mettre à jour une ancienne installation sans risque ?",
-            a: "La page d’installation précise qu’une mise à jour depuis la 0.56.0 ou antérieure migre la base : copiez le dossier de données si vous risquez de revenir en arrière."
+            a: "La page d’installation précise qu’une mise à jour depuis la 0.56.0 ou antérieure migre la base : copiez le dossier de données si vous risquez de revenir en arrière. La mise à jour 0.62.1 modifie aussi la base, que la 0.62.0 ne peut plus ouvrir ensuite."
+          },
+          {
+            q: "Codeg peut-il utiliser un modèle local ?",
+            a: "Oui, avec certains agents. Depuis la 0.61.0, les notes de version citent Ollama et LM Studio sur votre machine ; il faut un agent acceptant votre propre fournisseur."
           },
           {
             q: "Codeg sert-il à autre chose qu’au code ?",
@@ -1177,14 +1323,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "Codeg est un moyen gratuit et activement développé de réunir de nombreux agents de code derrière une seule interface, avec une large couverture de plateformes. Il n’apporte aucun modèle propre, l’installateur Windows n’est pas signé et des utilisateurs ont signalé des alertes antivirus. Il convient à qui dispose déjà d’accès aux agents et lira la page confidentialité avant d’enregistrer des clés ; si vous voulez un assistant autonome hors ligne, ce n’est pas celui-ci."
+        content: "Codeg est un moyen gratuit et activement développé de réunir de nombreux agents de code dans une interface, sur de nombreuses plateformes et avec changement d’agent en cours de conversation. Apportez votre accès aux modèles, lisez la page de confidentialité avant d’enregistrer des clés et attendez-vous à un avis SmartScreen sous Windows, l’installateur n’ayant pas de certificat Authenticode ; des utilisateurs ont aussi signalé des alertes antivirus."
       },
       sources: {
         id: "sources",
         title: "Sources",
         items: [
           "[README et dépôt](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.fr.md) - fonctions, agents pris en charge et licence.",
-          "[Version v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - version, date et fichiers d’installation.",
+          "[Version v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - version, date et fichiers d’installation.",
+          "[Version 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - changement d’agent et fournisseurs locaux.",
           "[Guide d’installation](https://docs.codeg.app/getting-started/installation) - prérequis et signature.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - stockage des données et réseau.",
           "[Guide d’authentification](https://docs.codeg.app/guide/authentication) et [code des réglages d’agents](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - accès aux modèles.",
@@ -1205,18 +1352,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   es: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-es.webp",
-    title: "Codeg a fondo: los agentes de programación los pones tú",
-    seoTitle: "Codeg: reúne tus agentes de código, pero sin modelo propio",
-    intro: "Codeg es un espacio de trabajo gratuito y de código abierto (Apache-2.0) que ejecuta agentes de programación como Claude Code, Codex y OpenCode en paralelo, en el escritorio, en tu propio servidor o con Docker, con apps para el móvil. No incluye ningún modelo: los agentes y su acceso a modelos corren por tu cuenta. Esta reseña se basa en el README, la documentación, el código fuente y las incidencias del proyecto; PromptQuorum no ha instalado ni probado Codeg.",
-    metaDescription: "Codeg es un espacio gratuito (Apache-2.0) para agentes de código sin modelo propio. Qué debes instalar, qué sale de tu equipo y cuáles son sus límites.",
-    twitterDescription: "Codeg: un espacio gratuito para muchos agentes de código, sin modelo incluido. Revisa qué tienes que aportar y qué envían tus agentes.",
+    title: "Codeg Reseña: tus agentes de código en un solo espacio",
+    seoTitle: "Codeg Reseña: tus agentes de código en un solo espacio",
+    intro: "[Codeg](https://docs.codeg.app) es un espacio con licencia Apache-2.0 para agentes de código en el escritorio, tu propio servidor o Docker, con apps para el móvil. La versión más reciente es la 0.62.1, del 1 de enero de 2027.",
+    metaDescription: "Reseña de Codeg: Claude Code, Codex y otros agentes de código en paralelo, cambio a mitad de conversación, modelos locales, acceso remoto y seguridad.",
+    twitterDescription: "Reseña de Codeg: Claude Code, Codex y otros agentes de código en paralelo, cambio a mitad de conversación, modelos locales, acceso remoto y seguridad.",
     audience: "Desarrolladores que usan agentes de código y quieren saber qué necesita Codeg, qué se queda en su equipo y qué dejan sin confirmar las fuentes.",
     readTime: "7 min de lectura",
     educationalLevel: "Intermediate",
@@ -1233,14 +1379,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg es un espacio de trabajo gratuito para usar varios agentes de programación juntos, no un modelo de IA.** **Antes de que haga nada necesitas al menos una herramienta de agente de línea de comandos y una forma de pagar o alojar su modelo.**",
+    leadAnswerBlock: "**Codeg es un espacio de trabajo gratuito y de código abierto que ejecuta en paralelo agentes de programación como Claude Code, Codex y OpenCode, y desde la versión 0.61.0 puedes cambiar de agente a mitad de una conversación.** **Tú aportas las cuentas o claves API: Codeg no incluye ningún modelo.**",
     quickAnswerTop: {
       es: {
         question: "¿Codeg es una app de IA local?",
-        answer: "En parte. Según el proyecto, el espacio de trabajo, tus sesiones y los datos del proyecto se quedan en tu equipo o servidor, pero cada agente envía prompts y contexto de código al proveedor de modelos que le hayas configurado.",
+        answer: "En parte: el espacio de trabajo y tus datos permanecen en tu equipo o servidor, mientras cada agente envía indicaciones y código al proveedor que configures. Desde la 0.61.0, puede ser Ollama o LM Studio en tu equipo para los agentes compatibles.",
         bullets: [
-          "No trae modelo propio.",
-          "Gratis, con licencia Apache-2.0.",
+          "Muchos agentes de código en un solo espacio.",
+          "Gratuito, licencia Apache-2.0.",
           "Escritorio, servidor, Docker, iOS y Android."
         ],
         updatedDate: "2026-12"
@@ -1264,12 +1410,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "Qué necesitas",
+        label: "Requisitos de hardware",
         anchor: "requirements"
       },
       {
-        label: "Funciones según las fuentes",
+        label: "Instalación paso a paso",
+        anchor: "setup"
+      },
+      {
+        label: "Modelos locales",
+        anchor: "local-models"
+      },
+      {
+        label: "Funciones principales",
         anchor: "key-features"
+      },
+      {
+        label: "Ejemplos de uso",
+        anchor: "usage"
+      },
+      {
+        label: "Errores frecuentes",
+        anchor: "common-mistakes"
       },
       {
         label: "Datos y privacidad",
@@ -1278,10 +1440,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Para quién es",
         anchor: "who-should-use"
-      },
-      {
-        label: "Lo que no pudimos verificar",
-        anchor: "who-should-not-use"
       },
       {
         label: "Competidores y alternativas",
@@ -1320,15 +1478,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Mantenimiento: la versión 0.60.0 se publicó el 25 de diciembre de 2026, así que no procede ningún aviso de proyecto parado.",
-          "Agentes: el README cita veinte integrados y permite añadir cualquiera compatible con Agent Client Protocol.",
-          "Windows: el instalador no tiene certificado Authenticode, por lo que SmartScreen puede avisarte.",
-          "Telemetría: el proyecto afirma que la app no tiene analítica ni rastreo."
+          "Última versión: 0.62.1, del 1 de enero de 2027, con commits el mismo día.",
+          "Agentes: el README enumera 21 integrados y se puede añadir cualquiera compatible con Agent Client Protocol.",
+          "Modelos locales: desde la 0.61.0, Ollama y LM Studio en tu equipo figuran entre los proveedores.",
+          "Windows: el instalador no tiene certificado Authenticode, así que SmartScreen puede avisar.",
+          "Telemetría: el proyecto afirma que no hay analítica ni rastreo."
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum no ha instalado, ejecutado ni medido Codeg. Lo que se dice sobre su comportamiento procede de documentos y código del proyecto."
+            text: "Basado en el README, la documentación, las versiones y las incidencias leídas el 1 de enero de 2027. PromptQuorum no ha instalado ni probado Codeg."
           }
         ]
       },
@@ -1338,10 +1497,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Cuenta primero con los agentes: Codeg los gestiona, pero no te da acceso a ningún modelo.**",
         items: [
           "No es un modelo: según la [guía de instalación](https://docs.codeg.app/getting-started/installation) necesitas al menos una herramienta de agente de línea de comandos; las basadas en npx requieren además Node.js.",
-          "Modelos locales: el [código fuente](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) incluye Ollama y LM Studio como proveedores del agente Cline; no hallamos guía sobre ello en las páginas leídas ni lo hemos probado.",
+          "Modelos locales: las [notas de la 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) citan Ollama y LM Studio en tu equipo como proveedores. Tu propio proveedor funciona ahora también con Kimi Code, Cline, Grok, GitHub Copilot y ZCode.",
           "Sin firma en Windows: según la [guía de instalación](https://docs.codeg.app/getting-started/installation) las versiones de macOS están firmadas y notarizadas, mientras que el instalador de Windows puede mostrar «editor desconocido».",
-          "Avisos de antivirus: en [una incidencia abierta](https://github.com/spacering-net/codeg/issues/1070) hay usuarios que informan de detecciones en la app de Windows desde la 0.41.2. El responsable revisó la 0.41.2, no vio señales de manipulación y no pudo reproducirlo; después llegaron más informes.",
-          "Lo que aporta esta página: requisitos, flujo de datos, avisos del instalador y alternativas en un solo sitio."
+          "Avisos de antivirus: en [una incidencia abierta](https://github.com/spacering-net/codeg/issues/1070) hay usuarios que informan de detecciones en la app de Windows desde la 0.41.2. El responsable revisó la 0.41.2, no vio señales de manipulación y no pudo reproducirlo; después llegaron más informes."
         ],
         note: "Un informe de usuario no es un hallazgo confirmado. Analiza tú la descarga y compárala con la página de la versión."
       },
@@ -1357,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Descarga",
         content: [
-          "**Codeg se descarga gratis desde GitHub Releases; no encontramos ningún plan de pago en las páginas leídas.**"
+          "**Codeg se descarga gratis, con código abierto, desde GitHub Releases.**"
         ],
         itemHeadings: true,
         columns: [
@@ -1366,48 +1524,48 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Opción: "macOS",
+            "Opción": "macOS",
             "Cómo conseguirlo": "[Última versión](https://github.com/spacering-net/codeg/releases/latest): .dmg para Apple Silicon o Intel"
           },
           {
-            Opción: "Windows",
+            "Opción": "Windows",
             "Cómo conseguirlo": "[Última versión](https://github.com/spacering-net/codeg/releases/latest): instalador .exe x64 o Arm64"
           },
           {
-            Opción: "Linux",
+            "Opción": "Linux",
             "Cómo conseguirlo": "[Última versión](https://github.com/spacering-net/codeg/releases/latest): .deb, .rpm o AppImage (x64)"
           },
           {
-            Opción: "Servidor o Docker",
+            "Opción": "Servidor o Docker",
             "Cómo conseguirlo": "[Guía de despliegue](https://docs.codeg.app/getting-started/deployment): script o contenedor"
           },
           {
-            Opción: "iPhone y iPad",
+            "Opción": "iPhone y iPad",
             "Cómo conseguirlo": "[Codeg Client en la App Store](https://apps.apple.com/es/app/codeg-client/id6785199071), gratis"
           },
           {
-            Opción: "Android",
-            "Cómo conseguirlo": "[APK de las versiones móviles](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "Opción": "Android",
+            "Cómo conseguirlo": "[APK de las versiones móviles](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
-            Opción: "Sitio web",
+            "Opción": "Sitio web",
             "Cómo conseguirlo": "[docs.codeg.app](https://docs.codeg.app)"
           },
           {
-            Opción: "Privacidad",
+            "Opción": "Privacidad",
             "Cómo conseguirlo": "[Privacy and security](https://docs.codeg.app/reference/privacy) y [política de la app móvil](https://github.com/spacering-net/codeg/blob/main/docs/CLIENT-PRIVACY.md)"
           },
           {
-            Opción: "Código fuente",
+            "Opción": "Código fuente",
             "Cómo conseguirlo": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.es.md), Apache-2.0"
           }
         ],
-        note: "Versión revisada: 0.60.0, publicada el 25 de diciembre de 2026 en la [página de la versión](https://github.com/spacering-net/codeg/releases/tag/v0.60.0); es también la última actualización en el momento de la comprobación. La App Store mostraba la versión 2.1.1 de la app móvil."
+        note: "Versión revisada: 0.62.1, publicada el 1 de enero de 2027 en la [página de versiones](https://github.com/spacering-net/codeg/releases/tag/v0.62.1); es la actualización más reciente. La App Store indicaba la versión 2.4.0 de la app móvil, del 30 de diciembre de 2026."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "Qué necesitas para usarlo",
+        title: "Requisitos de hardware",
         content: [
           "**Necesitas un equipo de 64 bits o un servidor y al menos un agente con su propio inicio de sesión o clave de API.**"
         ],
@@ -1433,25 +1591,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lo que dicen las fuentes": "[Suscripción, clave de API o endpoint](https://docs.codeg.app/guide/authentication)"
           },
           {
-            Elemento: "Memoria y disco",
-            "Lo que dicen las fuentes": "Sin mínimo en las páginas leídas"
+            Elemento: "Bibliotecas en Linux",
+            "Lo que dicen las fuentes": "libwebkit2gtk-4.1"
           }
         ],
         note: "La app móvil no ejecuta agentes: archivos, herramientas y conversaciones permanecen en el equipo con Codeg. Las notificaciones en Android requieren los servicios de Google Play."
       },
+      setup: {
+        id: "setup",
+        title: "Instalación paso a paso",
+        content: "**De la descarga a la primera indicación hay cinco pasos.**",
+        numberedItems: [
+          "Descarga el instalador de tu sistema desde la [última versión](https://github.com/spacering-net/codeg/releases/latest) y ábrelo.",
+          "Configura un agente en la página de bienvenida o en Settings → Agents: Install y Sign in, o añade una clave API con Add connection.",
+          "Si quieres, importa el historial de los agentes que ya usabas en la terminal.",
+          "Abre la carpeta del proyecto y envía una indicación.",
+          "Para el móvil, abre Settings → Remote access y conéctate con Codeg Client."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Modelos locales",
+        content: "**Codeg no trae modelo, pero varios agentes pueden usar uno en tu equipo.**",
+        items: [
+          "Desde la 0.61.0, Ollama y LM Studio en tu equipo están entre los servicios disponibles.",
+          "Tu propio proveedor funciona con más agentes, como Kimi Code, Cline, Grok, GitHub Copilot y ZCode.",
+          "La entrada por voz puede ejecutarse en tu equipo con un modelo descargado de 253 a 850 MB.",
+          "Un modelo local cambia adónde van las indicaciones; el resto del tráfico de red de Flujo de datos y privacidad se mantiene."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "Funciones según las fuentes",
+        title: "Funciones principales",
         content: [
-          "**Cada punto procede del README o de la documentación; ninguno se ha probado.**"
+          "**Un solo espacio para delegar, programar tareas, revisar código y controlar a distancia.**"
         ],
         items: [
           "**Delegación.** Escribe @ para pasar una subtarea a otro agente y ver varios trabajando en paralelo.",
           "**Tareas sin supervisión.** Las tareas programadas corren en worktrees de Git separados y tú revisas los cambios.",
           "**Herramientas incluidas.** Editor, diffs, editor de fusiones, terminales y panel para GitHub, GitLab, Gitea y Forgejo.",
           "**Control remoto.** Bots de Telegram, Lark o WeChat inician tareas y aprueban permisos.",
+          "**Cambiar de agente en la conversación.** Nuevo en la 0.61.0: otro agente toma el relevo desde tu siguiente mensaje.",
+          "**Buscar en lo dicho.** Desde la 0.61.0, Cmd+K o Ctrl+K también encuentra mensajes; el índice queda en tu equipo.",
           "**Entrada por voz.** Nuevo en la 0.60.0: reconocimiento en tu equipo con un modelo descargado de 253 a 850 MB, o mediante el proveedor en la nube que elijas. Consulta [Voice Input](https://docs.codeg.app/reference/settings/voice).",
           "**Computer use.** Una función en vista previa para que un agente vea y maneje las ventanas que compartas; está [desactivada por defecto](https://docs.codeg.app/guide/computer-use)."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Ejemplos de uso",
+        content: "**Formas habituales de trabajar.**",
+        items: [
+          "Escribe @ para pasar una subtarea a otro agente.",
+          "Deja en cola una tarea que se ejecute en su propio worktree de Git y revisa el diff.",
+          "Lanza un agente desde la terminal: `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "En una máquina sin pantalla, ejecuta el servidor con Docker: `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`, abre el puerto 3080 e introduce el token de acceso."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Errores frecuentes",
+        content: "**Puntos de la documentación y las notas de versión.**",
+        items: [
+          "Arrancar en Linux sin `libwebkit2gtk-4.1`.",
+          "Usar agentes que se ejecutan con npx sin Node.js.",
+          "Actualizar sin copiar antes la carpeta de datos: la 0.62.1 cambia la base de datos y la 0.62.0 ya no puede abrirla.",
+          "Confundir borrar con eliminar: las conversaciones borradas siguen en la base de datos.",
+          "Abrir el acceso directo en una red poco fiable: es HTTP sin cifrar."
         ]
       },
       privacy: {
@@ -1459,15 +1665,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Flujo de datos y privacidad",
         content: [
           "**La [página de privacidad](https://docs.codeg.app/reference/privacy) dice que conversaciones, ajustes y datos de proyecto residen en tu equipo, sin analítica ni telemetría.** También enumera lo que sale: llamadas de los agentes a proveedores de modelos, servicios de Git y repositorios, comprobación de actualizaciones cada dos horas aproximadamente con la app abierta, y las descargas que tú inicies.",
-          "Lee dos puntos antes de guardar claves. Las claves de proveedores y las variables de entorno de los agentes se almacenan sin cifrar en una base de datos local, y borrar una conversación la oculta en lugar de eliminarla.",
+          "Lee dos puntos antes de guardar claves. Las claves de proveedores y las variables de entorno de los agentes se almacenan sin cifrar en una base de datos local, y borrar una conversación la oculta en lugar de eliminarla. Si activas la sincronización de configuración, la copia subida incluye esas claves y solo va cifrada si activas el cifrado.",
           "El acceso directo para móvil o navegador está apagado hasta que lo actives. Entonces escucha por defecto en todas las interfaces de red con HTTP sin cifrar; el proyecto aconseja un relé, HTTPS o VPN fuera de una red de confianza. Si activas las herramientas de navegador de un agente, el nivel por defecto le permite leer y actuar en las páginas del navegador integrado."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "Son declaraciones del propio proyecto. PromptQuorum no ha inspeccionado el tráfico de red ni auditado el código."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -1476,16 +1677,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Desarrolladores que alternan entre varios agentes** y quieren un único historial y unos mismos diffs.",
           "**Quienes ejecutan agentes en un servidor** y quieren seguir y aprobar el trabajo desde el móvil.",
           "**Equipos que ya pagan suscripciones o claves de API** y solo necesitan una interfaz común."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "Lo que no pudimos verificar",
-        items: [
-          "**Estabilidad.** Las versiones se suceden muy deprisa y PromptQuorum no ejecutó ninguna.",
-          "**Avisos de antivirus.** No pudimos determinar si las detecciones comunicadas son falsos positivos.",
-          "**Uso solo local.** No probamos Codeg con un modelo en el mismo equipo.",
-          "**Empresa detrás.** No hallamos dirección ni aviso legal, por eso no mostramos bandera de país."
         ]
       },
       vsAlternatives: {
@@ -1524,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia clave": "Asignar y revisar tareas de agentes"
           }
         ],
-        note: "Elige según tu forma de trabajar y comprueba licencia y plataformas en cada proyecto. Ninguno se probó frente a Codeg."
+        note: "Elige según tu forma de trabajar y comprueba la licencia y las plataformas de cada proyecto."
       },
       faq: {
         id: "faq",
@@ -1540,7 +1731,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Es seguro actualizar una instalación antigua?",
-            a: "La página de instalación indica que actualizar desde la 0.56.0 o anterior migra la base de datos; copia antes la carpeta de datos si quizá vuelvas atrás."
+            a: "La página de instalación indica que actualizar desde la 0.56.0 o anterior migra la base de datos; copia antes la carpeta de datos si quizá vuelvas atrás. La actualización 0.62.1 también cambia la base de datos, y la 0.62.0 ya no puede abrirla."
+          },
+          {
+            q: "¿Puede Codeg usar un modelo local?",
+            a: "Sí, con algunos agentes. Desde la 0.61.0, las notas de versión citan Ollama y LM Studio en tu equipo; necesitas un agente que admita tu propio proveedor."
           },
           {
             q: "¿Codeg sirve para algo más que programar?",
@@ -1551,14 +1746,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredicto",
-        content: "Codeg es una vía gratuita y en desarrollo activo para reunir muchos agentes de código en una sola interfaz, con una amplia cobertura de plataformas. No aporta un modelo propio, el instalador de Windows no está firmado y hay usuarios que han informado de avisos de antivirus. Encaja si ya tienes acceso a agentes y lees la página de privacidad antes de guardar claves; si buscas un asistente autónomo sin conexión, no es este."
+        content: "Codeg es una forma gratuita y en desarrollo activo de reunir muchos agentes de código en una interfaz, en muchas plataformas y con cambio de agente dentro de la conversación. Aporta tu acceso a modelos, lee la página de privacidad antes de guardar claves y cuenta con un aviso de SmartScreen en Windows, cuyo instalador no tiene certificado Authenticode; algunos usuarios también han informado de alertas de antivirus."
       },
       sources: {
         id: "sources",
         title: "Fuentes",
         items: [
           "[README y repositorio](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.es.md) - funciones, agentes compatibles y licencia.",
-          "[Versión v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - versión, fecha e instaladores.",
+          "[Versión v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - versión, fecha e instaladores.",
+          "[Versión 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - cambio de agente y proveedores locales.",
           "[Guía de instalación](https://docs.codeg.app/getting-started/installation) - requisitos y firma.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - almacenamiento y uso de red.",
           "[Guía de autenticación](https://docs.codeg.app/guide/authentication) y [código de ajustes de agentes](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - acceso a modelos.",
@@ -1579,18 +1775,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   pt: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-pt.webp",
-    title: "Codeg em análise: os agentes de programação são seus",
-    seoTitle: "Codeg: vários agentes de código, mas sem modelo próprio",
-    intro: "Codeg é um espaço de trabalho gratuito e de código aberto (Apache-2.0) que roda agentes de programação como Claude Code, Codex e OpenCode lado a lado, no desktop, no seu servidor ou em Docker, com apps para celular. Ele não traz modelo nenhum: os agentes e o acesso deles a modelos ficam por sua conta. Esta análise se baseia no README, na documentação, no código-fonte e nas issues do projeto; a PromptQuorum não instalou nem testou o Codeg.",
-    metaDescription: "Codeg é um espaço gratuito (Apache-2.0) para agentes de código, sem modelo próprio. Veja o que instalar, o que sai do seu computador e quais os limites.",
-    twitterDescription: "Codeg: um espaço gratuito para vários agentes de código, sem modelo incluído. Veja o que você precisa trazer e o que os agentes enviam.",
+    title: "Codeg Análise: seus agentes de código em um só espaço",
+    seoTitle: "Codeg Análise: seus agentes de código em um só espaço",
+    intro: "[Codeg](https://docs.codeg.app) é um espaço sob licença Apache-2.0 para agentes de código no desktop, no seu servidor ou em Docker, com apps para celular. A versão mais recente é a 0.62.1, de 1 de janeiro de 2027.",
+    metaDescription: "Análise do Codeg: Claude Code, Codex e outros agentes de código lado a lado, troca no meio da conversa, modelos locais, acesso remoto e segurança.",
+    twitterDescription: "Análise do Codeg: Claude Code, Codex e outros agentes de código lado a lado, troca no meio da conversa, modelos locais, acesso remoto e segurança.",
     audience: "Desenvolvedores que usam agentes de código e querem saber o que o Codeg exige, o que fica no computador e o que as fontes não confirmam.",
     readTime: "7 min de leitura",
     educationalLevel: "Intermediate",
@@ -1607,13 +1802,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg é um espaço de trabalho gratuito para usar vários agentes de programação juntos, e não um modelo de IA.** **Antes de fazer qualquer coisa, você precisa de pelo menos uma ferramenta de agente em linha de comando e de um jeito de pagar ou hospedar o modelo dela.**",
+    leadAnswerBlock: "**O Codeg é um espaço de trabalho gratuito e de código aberto que roda lado a lado agentes de programação como Claude Code, Codex e OpenCode, e desde a versão 0.61.0 você pode trocar de agente no meio de uma conversa.** **Você traz as contas ou chaves de API: o Codeg não traz modelo nenhum.**",
     quickAnswerTop: {
       pt: {
         question: "O Codeg é um app de IA local?",
-        answer: "Em parte. Segundo o projeto, o espaço de trabalho, suas sessões e os dados dos projetos ficam no seu computador ou servidor, mas cada agente envia prompts e contexto de código ao provedor de modelos que você configurou.",
+        answer: "Em parte: o espaço de trabalho e seus dados ficam no seu computador ou servidor, enquanto cada agente envia prompts e código ao provedor que você configurar. Desde a 0.61.0, pode ser o Ollama ou o LM Studio no seu computador, nos agentes compatíveis.",
         bullets: [
-          "Não traz modelo próprio.",
+          "Vários agentes de código em um só espaço.",
           "Gratuito, licença Apache-2.0.",
           "Desktop, servidor, Docker, iOS e Android."
         ],
@@ -1638,12 +1833,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "O que é necessário",
+        label: "Requisitos de hardware",
         anchor: "requirements"
       },
       {
-        label: "Recursos nas fontes",
+        label: "Configuração passo a passo",
+        anchor: "setup"
+      },
+      {
+        label: "Modelos locais",
+        anchor: "local-models"
+      },
+      {
+        label: "Principais recursos",
         anchor: "key-features"
+      },
+      {
+        label: "Exemplos de uso",
+        anchor: "usage"
+      },
+      {
+        label: "Erros comuns",
+        anchor: "common-mistakes"
       },
       {
         label: "Dados e privacidade",
@@ -1652,10 +1863,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Para quem serve",
         anchor: "who-should-use"
-      },
-      {
-        label: "O que não conseguimos verificar",
-        anchor: "who-should-not-use"
       },
       {
         label: "Concorrentes e alternativas",
@@ -1694,15 +1901,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Manutenção: a versão 0.60.0 saiu em 25 de dezembro de 2026, então não se aplica aviso de projeto parado.",
-          "Agentes: o README cita vinte integrados, e qualquer agente compatível com o Agent Client Protocol pode ser adicionado.",
-          "Windows: o instalador não tem certificado Authenticode, por isso o SmartScreen pode alertar.",
-          "Telemetria: o projeto afirma que o app não tem analytics nem rastreamento."
+          "Versão mais recente: 0.62.1, de 1 de janeiro de 2027, com commits no mesmo dia.",
+          "Agentes: o README lista 21 integrados, e qualquer um compatível com Agent Client Protocol pode ser adicionado.",
+          "Modelos locais: desde a 0.61.0, Ollama e LM Studio no seu computador estão entre os provedores.",
+          "Windows: o instalador não tem certificado Authenticode, então o SmartScreen pode avisar.",
+          "Telemetria: o projeto afirma que não há analytics nem rastreamento."
         ],
         callouts: [
           {
             type: "note",
-            text: "A PromptQuorum não instalou, executou nem mediu o Codeg. O que se diz sobre o comportamento vem de documentos e do código do projeto."
+            text: "Com base no README, na documentação, nas versões e nas issues, lidos em 1 de janeiro de 2027. A PromptQuorum não instalou nem testou o Codeg."
           }
         ]
       },
@@ -1712,10 +1920,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Planeje primeiro os agentes: o Codeg os gerencia, mas não dá acesso a nenhum modelo.**",
         items: [
           "Não é um modelo: segundo o [guia de instalação](https://docs.codeg.app/getting-started/installation), é preciso pelo menos uma ferramenta de agente em linha de comando; as baseadas em npx também exigem Node.js.",
-          "Modelos locais: o [código-fonte](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) lista Ollama e LM Studio como provedores do agente Cline; não achamos guia sobre isso nas páginas lidas e não testamos.",
+          "Modelos locais: as [notas da 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) citam Ollama e LM Studio no seu computador como provedores. Seu próprio provedor agora também funciona com Kimi Code, Cline, Grok, GitHub Copilot e ZCode.",
           "Sem assinatura no Windows: segundo o [guia de instalação](https://docs.codeg.app/getting-started/installation), as versões para macOS são assinadas e notarizadas, enquanto o instalador do Windows pode mostrar \"editor desconhecido\".",
-          "Alertas de antivírus: em [uma issue aberta](https://github.com/spacering-net/codeg/issues/1070), usuários relatam detecções no app para Windows desde a 0.41.2. O mantenedor verificou a 0.41.2, não viu sinal de adulteração e não reproduziu o caso; depois vieram outros relatos.",
-          "O que esta página acrescenta: requisitos, fluxo de dados, avisos do instalador e alternativas em um só lugar."
+          "Alertas de antivírus: em [uma issue aberta](https://github.com/spacering-net/codeg/issues/1070), usuários relatam detecções no app para Windows desde a 0.41.2. O mantenedor verificou a 0.41.2, não viu sinal de adulteração e não reproduziu o caso; depois vieram outros relatos."
         ],
         note: "Relato de usuário não é constatação confirmada. Verifique o download você mesmo e compare com a página da versão."
       },
@@ -1731,7 +1938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Como baixar",
         content: [
-          "**O Codeg é um download gratuito pelo GitHub Releases; não encontramos plano pago nas páginas lidas.**"
+          "**O Codeg é baixado de graça, com código aberto, pelo GitHub Releases.**"
         ],
         itemHeadings: true,
         columns: [
@@ -1740,48 +1947,48 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Opção: "macOS",
+            "Opção": "macOS",
             "Como obter": "[Versão mais recente](https://github.com/spacering-net/codeg/releases/latest): .dmg para Apple Silicon ou Intel"
           },
           {
-            Opção: "Windows",
+            "Opção": "Windows",
             "Como obter": "[Versão mais recente](https://github.com/spacering-net/codeg/releases/latest): instalador .exe x64 ou Arm64"
           },
           {
-            Opção: "Linux",
+            "Opção": "Linux",
             "Como obter": "[Versão mais recente](https://github.com/spacering-net/codeg/releases/latest): .deb, .rpm ou AppImage (x64)"
           },
           {
-            Opção: "Servidor ou Docker",
+            "Opção": "Servidor ou Docker",
             "Como obter": "[Guia de implantação](https://docs.codeg.app/getting-started/deployment): script ou contêiner"
           },
           {
-            Opção: "iPhone e iPad",
+            "Opção": "iPhone e iPad",
             "Como obter": "[Codeg Client na App Store](https://apps.apple.com/br/app/codeg-client/id6785199071), grátis"
           },
           {
-            Opção: "Android",
-            "Como obter": "[APK das versões móveis](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "Opção": "Android",
+            "Como obter": "[APK das versões móveis](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
-            Opção: "Site",
+            "Opção": "Site",
             "Como obter": "[docs.codeg.app](https://docs.codeg.app)"
           },
           {
-            Opção: "Privacidade",
+            "Opção": "Privacidade",
             "Como obter": "[Privacy and security](https://docs.codeg.app/reference/privacy) e [política do app móvel](https://github.com/spacering-net/codeg/blob/main/docs/CLIENT-PRIVACY.md)"
           },
           {
-            Opção: "Código-fonte",
+            "Opção": "Código-fonte",
             "Como obter": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.pt.md), Apache-2.0"
           }
         ],
-        note: "Versão analisada: 0.60.0, publicada em 25 de dezembro de 2026 na [página da versão](https://github.com/spacering-net/codeg/releases/tag/v0.60.0); é também a atualização mais recente no momento da checagem. A App Store exibia a versão 2.1.1 do app de celular."
+        note: "Versão analisada: 0.62.1, publicada em 1 de janeiro de 2027 na [página da versão](https://github.com/spacering-net/codeg/releases/tag/v0.62.1); é a atualização mais recente. A App Store listava a versão 2.4.0 do app de celular, de 30 de dezembro de 2026."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "O que é preciso para rodar",
+        title: "Requisitos de hardware",
         content: [
           "**Você precisa de um computador de 64 bits ou um servidor e de pelo menos um agente com login ou chave de API própria.**"
         ],
@@ -1807,25 +2014,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "O que dizem as fontes": "[Assinatura, chave de API ou endpoint](https://docs.codeg.app/guide/authentication)"
           },
           {
-            Item: "Memória e disco",
-            "O que dizem as fontes": "Nenhum mínimo nas páginas lidas"
+            Item: "Bibliotecas no Linux",
+            "O que dizem as fontes": "libwebkit2gtk-4.1"
           }
         ],
         note: "O app de celular não executa agentes: arquivos, ferramentas e conversas ficam no computador que roda o Codeg. Notificações no Android exigem os serviços do Google Play."
       },
+      setup: {
+        id: "setup",
+        title: "Configuração passo a passo",
+        content: "**Do download ao primeiro prompt são cinco passos.**",
+        numberedItems: [
+          "Baixe o instalador do seu sistema na [versão mais recente](https://github.com/spacering-net/codeg/releases/latest) e abra-o.",
+          "Configure um agente na página de boas-vindas ou em Settings → Agents: Install e Sign in, ou adicione uma chave de API em Add connection.",
+          "Se quiser, importe o histórico dos agentes que você já usava no terminal.",
+          "Abra a pasta do projeto e envie um prompt.",
+          "Para o celular, abra Settings → Remote access e conecte com o Codeg Client."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "Modelos locais",
+        content: "**O Codeg não traz modelo, mas vários agentes podem usar um no seu computador.**",
+        items: [
+          "Desde a 0.61.0, Ollama e LM Studio no seu computador estão entre os serviços disponíveis.",
+          "Seu próprio provedor funciona com mais agentes, como Kimi Code, Cline, Grok, GitHub Copilot e ZCode.",
+          "A entrada por voz pode rodar no seu computador com um modelo baixado de 253 a 850 MB.",
+          "Um modelo local muda o destino dos prompts; o restante do tráfego descrito em Fluxo de dados e privacidade continua."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "Recursos descritos nas fontes",
+        title: "Principais recursos",
         content: [
-          "**Todos os itens vêm do README ou da documentação; nenhum foi testado.**"
+          "**Um só espaço para delegar, agendar tarefas, revisar código e controlar à distância.**"
         ],
         items: [
           "**Delegação.** Digite @ para passar uma subtarefa a outro agente e acompanhar vários em paralelo.",
           "**Tarefas sem supervisão.** Tarefas agendadas rodam em worktrees do Git separados, e você revisa as mudanças.",
           "**Ferramentas incluídas.** Editor, diffs, editor de merge, terminais e painel para GitHub, GitLab, Gitea e Forgejo.",
           "**Controle remoto.** Bots no Telegram, Lark ou WeChat iniciam tarefas e aprovam pedidos de permissão.",
+          "**Trocar de agente na conversa.** Novo na 0.61.0: outro agente assume a partir da próxima mensagem.",
+          "**Pesquisar o que foi dito.** Desde a 0.61.0, Cmd+K ou Ctrl+K também encontra mensagens; o índice fica no seu computador.",
           "**Entrada por voz.** Novidade da 0.60.0: reconhecimento no seu computador com um modelo baixado de 253 a 850 MB, ou por um provedor em nuvem à sua escolha. Veja [Voice Input](https://docs.codeg.app/reference/settings/voice).",
           "**Computer use.** Recurso em prévia que permite ao agente ver e operar janelas compartilhadas; vem [desativado por padrão](https://docs.codeg.app/guide/computer-use)."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "Exemplos de uso",
+        content: "**Formas comuns de trabalhar.**",
+        items: [
+          "Digite @ para passar uma subtarefa a outro agente.",
+          "Coloque na fila uma tarefa que roda no próprio worktree do Git e revise o diff.",
+          "Rode um agente pelo terminal: `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "Em uma máquina sem tela, rode o servidor com Docker: `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`, abra a porta 3080 e informe o token de acesso."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "Erros comuns",
+        content: "**Pontos da documentação e das notas de versão.**",
+        items: [
+          "Iniciar no Linux sem `libwebkit2gtk-4.1`.",
+          "Usar agentes executados por npx sem Node.js.",
+          "Atualizar sem copiar antes a pasta de dados: a 0.62.1 muda o banco de dados e a 0.62.0 não consegue mais abri-lo.",
+          "Confundir excluir com apagar: conversas excluídas continuam no banco de dados.",
+          "Abrir o acesso direto em uma rede não confiável: é HTTP sem criptografia."
         ]
       },
       privacy: {
@@ -1833,15 +2088,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fluxo de dados e privacidade",
         content: [
           "**A [página de privacidade](https://docs.codeg.app/reference/privacy) diz que conversas, configurações e dados de projeto ficam no seu computador, sem analytics nem telemetria.** Ela também lista o que sai: chamadas dos agentes a provedores de modelos, serviços Git e de repositórios, verificação de atualização a cada duas horas aproximadamente com o app aberto e os downloads que você iniciar.",
-          "Leia dois pontos antes de salvar chaves. Chaves de provedores e variáveis de ambiente dos agentes ficam sem criptografia em um banco de dados local, e excluir uma conversa apenas a oculta.",
+          "Leia dois pontos antes de salvar chaves. Chaves de provedores e variáveis de ambiente dos agentes ficam sem criptografia em um banco de dados local, e excluir uma conversa apenas a oculta. Se você configurar a sincronização, a cópia enviada inclui essas chaves e só é criptografada se você ativar a criptografia.",
           "O acesso direto por celular ou navegador fica desligado até você ativar. Então ele escuta por padrão em todas as interfaces de rede, em HTTP simples; o projeto recomenda relay, HTTPS ou VPN fora de uma rede confiável. Se você ativar as ferramentas de navegador de um agente, o nível padrão permite ler e agir nas páginas do navegador embutido."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "São declarações do próprio projeto. A PromptQuorum não inspecionou o tráfego de rede nem auditou o código."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -1850,16 +2100,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Desenvolvedores que alternam entre vários agentes** e querem um só histórico e os mesmos diffs.",
           "**Quem roda agentes em um servidor** e quer acompanhar e aprovar o trabalho pelo celular.",
           "**Equipes que já pagam assinaturas ou chaves de API** e só precisam de uma interface comum."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "O que não conseguimos verificar",
-        items: [
-          "**Estabilidade.** As versões saem com muita frequência e a PromptQuorum não executou nenhuma.",
-          "**Alertas de antivírus.** Não conseguimos determinar se as detecções relatadas são falsos positivos.",
-          "**Uso só local.** Não testamos o Codeg com um modelo no mesmo computador.",
-          "**Empresa responsável.** Não achamos endereço nem aviso legal, por isso não há bandeira de país."
         ]
       },
       vsAlternatives: {
@@ -1898,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Atribuir e revisar tarefas de agentes"
           }
         ],
-        note: "Escolha pelo seu fluxo de trabalho e confira licença e plataformas em cada projeto. Nenhum foi testado contra o Codeg."
+        note: "Escolha conforme seu fluxo de trabalho e confira a licença e as plataformas de cada projeto."
       },
       faq: {
         id: "faq",
@@ -1914,7 +2154,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "É seguro atualizar uma instalação antiga?",
-            a: "A página de instalação informa que atualizar a partir da 0.56.0 ou anterior migra o banco de dados; copie a pasta de dados antes, caso queira voltar."
+            a: "A página de instalação informa que atualizar a partir da 0.56.0 ou anterior migra o banco de dados; copie a pasta de dados antes, caso queira voltar. A atualização 0.62.1 também muda o banco de dados, e a 0.62.0 não consegue mais abri-lo."
+          },
+          {
+            q: "O Codeg pode usar um modelo local?",
+            a: "Sim, com alguns agentes. Desde a 0.61.0, as notas de versão citam Ollama e LM Studio no seu computador; é preciso um agente que aceite seu próprio provedor."
           },
           {
             q: "O Codeg serve para algo além de programar?",
@@ -1925,14 +2169,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredito",
-        content: "O Codeg é uma forma gratuita e em desenvolvimento ativo de reunir muitos agentes de código em uma só interface, com um amplo alcance de plataformas. Ele não traz modelo próprio, o instalador do Windows não é assinado e usuários relataram alertas de antivírus. Serve para quem já tem acesso a agentes e vai ler a página de privacidade antes de salvar chaves; se você quer um assistente autônomo offline, não é este."
+        content: "O Codeg é uma forma gratuita e em desenvolvimento ativo de reunir muitos agentes de código em uma interface, em várias plataformas e com troca de agente dentro da conversa. Traga seu acesso a modelos, leia a página de privacidade antes de guardar chaves e espere um aviso do SmartScreen no Windows, cujo instalador não tem certificado Authenticode; usuários também relataram alertas de antivírus."
       },
       sources: {
         id: "sources",
         title: "Fontes",
         items: [
           "[README e repositório](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.pt.md) - recursos, agentes compatíveis e licença.",
-          "[Versão v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - versão, data e instaladores.",
+          "[Versão v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - versão, data e instaladores.",
+          "[Versão 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - troca de agente e provedores locais.",
           "[Guia de instalação](https://docs.codeg.app/getting-started/installation) - requisitos e assinatura.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - armazenamento e uso de rede.",
           "[Guia de autenticação](https://docs.codeg.app/guide/authentication) e [código das configurações de agentes](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - acesso a modelos.",
@@ -1953,18 +2198,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   ja: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-ja.webp",
-    title: "Codegレビュー：コーディングエージェントは自分で用意する",
-    seoTitle: "Codegレビュー：エージェントとモデルは自分で用意する",
-    intro: "Codegは、Claude Code、Codex、OpenCodeなどのコーディングエージェントを並べて動かす、無料のオープンソース（Apache-2.0）ワークスペースです。デスクトップ、自前サーバー、Dockerで使え、スマートフォン用アプリもあります。モデルは含まれないため、エージェントとモデルの利用環境は利用者側で用意します。本記事はREADME、ドキュメント、ソースコード、Issueを基にしており、PromptQuorumはCodegをインストールも検証もしていません。",
-    metaDescription: "Codegは独自モデルを持たない無料（Apache-2.0）のコーディングエージェント用ワークスペースです。必要な準備、外部に送られる情報、注意点を整理しました。",
-    twitterDescription: "Codegレビュー：多数のコーディングエージェントをまとめる無料ツール。モデルは付属しないため、必要な準備と送信される内容を確認してください。",
+    title: "Codegレビュー：複数のコーディングAIを一画面で",
+    seoTitle: "Codegレビュー：複数のコーディングAIを一画面で",
+    intro: "[Codeg](https://docs.codeg.app)はApache-2.0ライセンスのコーディングエージェント用ワークスペースで、デスクトップ、自前サーバー、Dockerで使え、スマホアプリもあります。最新版は2027年1月1日公開の0.62.1です。",
+    metaDescription: "Codegレビュー。Claude CodeやCodexなどを並行実行し、会話の途中でエージェントを切り替え。ローカルモデル、リモート接続、安全面も解説。",
+    twitterDescription: "Codegレビュー。Claude CodeやCodexなどを並行実行し、会話の途中でエージェントを切り替え。ローカルモデル、リモート接続、安全面も解説。",
     audience: "コーディングエージェントを使い、Codegに必要なもの、手元に残るもの、情報源で確認できない点を知りたい開発者。",
     readTime: "7分で読める",
     educationalLevel: "Intermediate",
@@ -1981,15 +2225,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codegは複数のコーディングエージェントをまとめて使う無料のワークスペースで、AIモデルではありません。** **使い始めるには、少なくとも1つのエージェントのコマンドラインツールと、そのモデルを契約するか自分で動かす手段が必要です。**",
+    leadAnswerBlock: "**CodegはClaude Code、Codex、OpenCodeなどのコーディングエージェントを並べて動かせる無料のオープンソースのワークスペースで、0.61.0からは会話の途中で別のエージェントに切り替えられます。** **ログインやAPIキーは自分で用意します。Codeg自体にモデルはありません。**",
     quickAnswerTop: {
       ja: {
         question: "CodegはローカルAIアプリですか？",
-        answer: "一部はそうです。プロジェクトによると、ワークスペース、セッション、プロジェクトのデータは手元のPCやサーバーに残りますが、各エージェントは設定したモデル提供元にプロンプトとコードの文脈を送ります。",
+        answer: "一部はローカルです。ワークスペースとデータは自分のPCやサーバーに残り、各エージェントは設定した提供元にプロンプトとコードを送ります。0.61.0以降、対応エージェントでは提供元をPC上のOllamaやLM Studioにできます。",
         bullets: [
-          "独自モデルは付属しません。",
-          "無料、Apache-2.0ライセンス。",
-          "デスクトップ、サーバー、Docker、iOS、Android。"
+          "複数のコーディングエージェントを1か所で実行。",
+          "Apache-2.0の無料ソフト。",
+          "デスクトップ、サーバー、Docker、iOS、Android対応。"
         ],
         updatedDate: "2026-12"
       }
@@ -2012,12 +2256,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "必要な環境",
+        label: "ハードウェア要件",
         anchor: "requirements"
       },
       {
-        label: "情報源にある機能",
+        label: "セットアップ手順",
+        anchor: "setup"
+      },
+      {
+        label: "ローカルモデル対応",
+        anchor: "local-models"
+      },
+      {
+        label: "主な機能",
         anchor: "key-features"
+      },
+      {
+        label: "使い方の例",
+        anchor: "usage"
+      },
+      {
+        label: "よくあるつまずき",
+        anchor: "common-mistakes"
       },
       {
         label: "データの流れと安全",
@@ -2026,10 +2286,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "こんな人向け",
         anchor: "who-should-use"
-      },
-      {
-        label: "確認できなかった点",
-        anchor: "who-should-not-use"
       },
       {
         label: "競合と代替",
@@ -2068,15 +2324,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "メンテナンス：バージョン0.60.0は2026年12月25日公開のため、更新停止の警告は該当しません。",
-          "エージェント：READMEによると20種類が内蔵され、Agent Client Protocol対応のものは追加できます。",
-          "Windows：インストーラーにAuthenticode証明書がなく、SmartScreenが警告する場合があります。",
-          "テレメトリ：プロジェクトは、アプリに解析や追跡はないとしています。"
+          "最新版：0.62.1（2027年1月1日公開、同日にもコミットあり）。",
+          "対応エージェント：READMEには内蔵21種。Agent Client Protocol対応のエージェントも追加できます。",
+          "ローカルモデル：0.61.0からPC上のOllamaとLM Studioを提供元に選べます。",
+          "Windows：インストーラーにAuthenticode証明書がなく、SmartScreenの警告が出ることがあります。",
+          "テレメトリ：プロジェクトは解析も追跡もないとしています。"
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorumはCodegをインストール、実行、計測していません。動作の説明はプロジェクトの文書とソースコードに基づきます。"
+            text: "README、ドキュメント、リリース、Issueを2027年1月1日に確認して作成しました。PromptQuorumはCodegをインストールも検証もしていません。"
           }
         ]
       },
@@ -2086,10 +2343,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**まずエージェントの用意を考えてください。Codegは管理役であり、モデルの利用権は付きません。**",
         items: [
           "モデルではない：[インストールガイド](https://docs.codeg.app/getting-started/installation)によると、エージェントのコマンドラインツールが少なくとも1つ必要で、npx型にはNode.jsも要ります。",
-          "ローカルモデル：[ソースコード](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx)にはCline用の提供元としてOllamaとLM Studioがあります。読んだページに手順は見当たらず、検証もしていません。",
+          "ローカルモデル：[0.61.0のリリースノート](https://github.com/spacering-net/codeg/releases/tag/v0.61.0)はPC上のOllamaとLM Studioを提供元に挙げています。独自の提供元はKimi Code、Cline、Grok、GitHub Copilot、ZCodeでも使えるようになりました。",
           "Windowsは未署名：[インストールガイド](https://docs.codeg.app/getting-started/installation)によると、macOS版は署名と公証済みですが、Windows版は「不明な発行元」と表示される場合があります。",
-          "ウイルス検知：[未解決のIssue](https://github.com/spacering-net/codeg/issues/1070)に、0.41.2以降のWindows版が検知されたという利用者の報告があります。メンテナーは0.41.2を調べて改ざんの形跡はないとし、再現できなかったと回答しました。その後も報告があります。",
-          "本ページの役割：必要環境、データの流れ、インストール時の警告、代替案を1か所にまとめます。"
+          "ウイルス検知：[未解決のIssue](https://github.com/spacering-net/codeg/issues/1070)に、0.41.2以降のWindows版が検知されたという利用者の報告があります。メンテナーは0.41.2を調べて改ざんの形跡はないとし、再現できなかったと回答しました。その後も報告があります。"
         ],
         note: "利用者の報告は確認された事実ではありません。ダウンロードしたファイルは自分でスキャンし、リリースページと照合してください。"
       },
@@ -2105,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "入手方法",
         content: [
-          "**CodegはGitHub Releasesから無料でダウンロードできます。読んだページに有料プランは見当たりませんでした。**"
+          "**CodegはGitHub Releasesから無料で入手できるオープンソースソフトです。**"
         ],
         itemHeadings: true,
         columns: [
@@ -2135,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "方法": "Android",
-            "入手先": "[モバイル版リリースのAPK](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "入手先": "[モバイル版リリースのAPK](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             "方法": "公式サイト",
@@ -2150,12 +2406,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手先": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.ja.md)、Apache-2.0。READMEは日本語版あり"
           }
         ],
-        note: "確認したバージョンは0.60.0（2026年12月25日公開、[リリースページ](https://github.com/spacering-net/codeg/releases/tag/v0.60.0)）で、確認時点の最新更新でもあります。App Storeのスマートフォン版は2.1.1でした。"
+        note: "確認したバージョンは0.62.1（2027年1月1日公開、[リリースページ](https://github.com/spacering-net/codeg/releases/tag/v0.62.1)）で、これが最新の更新です。App Storeのスマホアプリは2026年12月30日公開の2.4.0でした。"
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "動かすのに必要なもの",
+        title: "ハードウェア要件",
         content: [
           "**64ビットのPCかサーバーと、独自のログインかAPIキーを持つエージェントが1つ以上必要です。**"
         ],
@@ -2181,25 +2437,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "情報源の記載": "[サブスク、APIキー、独自エンドポイント](https://docs.codeg.app/guide/authentication)"
           },
           {
-            "項目": "メモリと容量",
-            "情報源の記載": "読んだページに最低要件の記載なし"
+            "項目": "Linuxのライブラリ",
+            "情報源の記載": "libwebkit2gtk-4.1"
           }
         ],
         note: "スマートフォンアプリはエージェントを実行しません。ファイル、ツール、会話はCodegが動くPCに残ります。Androidの通知にはGoogle Play開発者サービスが必要です。"
       },
+      setup: {
+        id: "setup",
+        title: "セットアップ手順",
+        content: "**ダウンロードから最初の指示までは5ステップです。**",
+        numberedItems: [
+          "[最新版](https://github.com/spacering-net/codeg/releases/latest)からOSに合うインストーラーを入手して開きます。",
+          "ようこそ画面かSettings → AgentsでInstallとSign inを行うか、Add connectionでAPIキーを追加します。",
+          "必要なら、ターミナルで使っていたエージェントの履歴を取り込みます。",
+          "プロジェクトのフォルダーを開いて指示を送ります。",
+          "スマホから使う場合はSettings → Remote accessを開き、Codeg Clientで接続します。"
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "ローカルモデル対応",
+        content: "**Codegにモデルはありませんが、いくつかのエージェントはPC上のモデルを使えます。**",
+        items: [
+          "0.61.0からPC上のOllamaとLM Studioを選べます。",
+          "独自の提供元はKimi Code、Cline、Grok、GitHub Copilot、ZCodeなど、より多くのエージェントで使えます。",
+          "音声入力は253〜850MBのモデルをダウンロードしてPC上で実行できます。",
+          "ローカルモデルで変わるのはプロンプトの送り先です。データの流れとプライバシーに挙げた他の通信は残ります。"
+        ]
+      },
       features: {
         id: "key-features",
-        title: "情報源で確認できる機能",
+        title: "主な機能",
         content: [
-          "**以下はすべてREADMEかドキュメントの記載で、検証はしていません。**"
+          "**作業の委任、予約タスク、コードレビュー、遠隔操作を1か所で扱えます。**"
         ],
         items: [
           "**委任。** @を入力して小タスクを別のエージェントに任せ、複数を並行して見守れます。",
           "**自動実行タスク。** 予約したタスクは別々のGit worktreeで動き、変更は自分で確認します。",
           "**内蔵ツール。** エディター、差分、マージエディター、ターミナル、GitHubやGitLab、Gitea、Forgejo用パネル。",
           "**遠隔操作。** Telegram、Lark、WeChatのボットからタスクを開始し、許可の確認に応答できます。",
+          "**会話中のエージェント切り替え。** 0.61.0の新機能で、次のメッセージから別のエージェントが引き継ぎます。",
+          "**過去の発言を検索。** 0.61.0以降、Cmd+KやCtrl+Kでメッセージも検索でき、索引はPC内に残ります。",
           "**音声入力。** 0.60.0で追加。253〜850 MBのモデルを取得して手元で認識するか、選んだクラウド提供元を使います。いちばん軽いSenseVoice Smallは中国語、英語、日本語向けです。[Voice Input](https://docs.codeg.app/reference/settings/voice)を参照。",
           "**コンピュータ操作。** 共有したウィンドウをエージェントが見て操作するプレビュー機能で、[初期状態はオフ](https://docs.codeg.app/guide/computer-use)です。"
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "使い方の例",
+        content: "**よくある使い方。**",
+        items: [
+          "@を入力して、サブタスクを別のエージェントに任せます。",
+          "専用のGit worktreeで動くタスクを登録し、後で差分を確認します。",
+          "ターミナルから実行：`codeg-cli -a codex -p \"Review the latest commit\"`。",
+          "画面のないマシンではDockerでサーバーを起動します：`docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`。ポート3080を開き、アクセストークンを入力します。"
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "よくあるつまずき",
+        content: "**ドキュメントとリリースノートから分かる注意点。**",
+        items: [
+          "Linuxで`libwebkit2gtk-4.1`を入れずに起動する。",
+          "npxで動くエージェントをNode.jsなしで使う。",
+          "データフォルダーをコピーせずに更新する。0.62.1はデータベースを変更し、その後は0.62.0で開けません。",
+          "削除を消去と考える。削除した会話はデータベースに残ります。",
+          "信頼できないネットワークで直接アクセスを開く。暗号化されないHTTPです。"
         ]
       },
       privacy: {
@@ -2207,15 +2511,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "データの流れとプライバシー",
         content: [
           "**[プライバシーページ](https://docs.codeg.app/reference/privacy)は、会話、設定、プロジェクトのデータは手元にあり、解析やテレメトリはないと説明しています。** 外へ出るものも列挙しています。モデル提供元へのエージェントの呼び出し、Gitとリポジトリサービス、起動中の約2時間ごとの更新確認、利用者が始めたダウンロードです。",
-          "キーを保存する前に2点確認してください。モデル提供元のキーとエージェントの環境変数はローカルのデータベースに暗号化せず保存され、会話の削除は消去ではなく非表示です。",
+          "キーを保存する前に2点確認してください。モデル提供元のキーとエージェントの環境変数はローカルのデータベースに暗号化せず保存され、会話の削除は消去ではなく非表示です。設定の同期を使うと、アップロードされるスナップショットにこれらのキーが含まれ、暗号化を有効にした場合のみ暗号化されます。",
           "スマホやブラウザからの直接接続は、有効にするまでオフです。有効にすると初期設定では全ネットワークインターフェースで平文のHTTPを待ち受けるため、信頼できないネットワークではリレー、HTTPS、VPNが推奨されています。エージェントのブラウザツールを有効にすると、初期の共有レベルでは内蔵ブラウザのページを読み、操作できます。"
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "これはプロジェクト自身の説明です。PromptQuorumは通信を調べておらず、コードの監査もしていません。"
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -2224,16 +2523,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**複数のコーディングエージェントを使い分ける開発者**で、履歴と差分を一元化したい人。",
           "**サーバーでエージェントを動かし**、スマートフォンから進捗確認と承認をしたい人。",
           "**すでにサブスクやAPIキーを支払っていて**、共通の画面だけが欲しいチーム。"
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "確認できなかったこと",
-        items: [
-          "**安定性。** リリースが非常に頻繁で、PromptQuorumはどれも実行していません。",
-          "**ウイルス検知。** 利用者の報告が誤検知かどうかは判断できませんでした。",
-          "**完全ローカル運用。** 同じPC上のモデルとCodegの組み合わせは未検証です。",
-          "**運営会社。** 所在地や特商法表記などは見つからず、国旗は表示していません。"
         ]
       },
       vsAlternatives: {
@@ -2272,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "エージェントへの割り当てとレビュー"
           }
         ],
-        note: "作業の進め方に合わせて選び、ライセンスと対応OSは各プロジェクトで確認してください。Codegとの比較検証はしていません。"
+        note: "作業の進め方に合わせて選び、ライセンスと対応OSは各プロジェクトで確認してください。"
       },
       faq: {
         id: "faq",
@@ -2288,7 +2577,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "古いバージョンから更新しても大丈夫ですか？",
-            a: "インストールページによると、0.56.0以前からの更新ではデータベースが移行されます。戻す可能性があればデータフォルダを先にコピーしてください。"
+            a: "インストールページによると、0.56.0以前からの更新ではデータベースが移行されます。戻す可能性があればデータフォルダを先にコピーしてください。0.62.1への更新でもデータベースが変更され、その後は0.62.0で開けません。"
+          },
+          {
+            q: "Codegはローカルモデルを使えますか？",
+            a: "一部のエージェントで使えます。0.61.0以降のリリースノートはPC上のOllamaとLM Studioを挙げています。独自の提供元に対応したエージェントが必要です。"
           },
           {
             q: "コーディング以外にも使えますか？",
@@ -2299,14 +2592,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "結論",
-        content: "Codegは活発に開発されている無料の選択肢で、多くのコーディングエージェントを1つの画面にまとめ、対応環境が広いのが特徴です。一方で独自のモデルはなく、Windowsインストーラーは未署名で、ウイルス検知の報告もあります。すでにエージェントを使える環境があり、キー保存前にプライバシーページを読む開発者向きです。単体で完結するオフラインの支援ツールを求める人には向きません。"
+        content: "Codegは、多くのコーディングエージェントを1つの画面にまとめられる、開発が活発な無料の選択肢です。対応環境が広く、会話中にエージェントを切り替えられます。モデルの利用環境は自分で用意し、キーを保存する前にプライバシーのページを読んでください。WindowsのインストーラーにはAuthenticode証明書がなく、SmartScreenの表示があり得ます。ウイルス対策ソフトの警告を報告した利用者もいます。"
       },
       sources: {
         id: "sources",
         title: "情報源",
         items: [
           "[READMEとリポジトリ](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.ja.md) - 機能、対応エージェント、ライセンス。",
-          "[リリースv0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - バージョン、日付、インストーラー。",
+          "[リリースv0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - バージョン、日付、インストーラー。",
+          "[リリース0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - エージェント切り替えとローカル提供元.",
           "[インストールガイド](https://docs.codeg.app/getting-started/installation) - 必要環境と署名。",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - データ保存と通信。",
           "[認証ガイド](https://docs.codeg.app/guide/authentication)と[エージェント設定のソース](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - モデル利用の方法。",
@@ -2327,18 +2621,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   zh: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-zh.webp",
-    title: "Codeg 评测：编程智能体需要你自己带来",
-    seoTitle: "Codeg 评测：编程智能体与模型访问权限都要自己准备",
-    intro: "Codeg 是一个免费开源（Apache-2.0）的工作台，可在桌面、自有服务器或 Docker 上并行运行 Claude Code、Codex、OpenCode 等编程智能体，并提供手机应用。它不含任何模型，智能体及其模型访问权限需要你自己准备。本文依据项目的 README、文档、源代码和问题追踪整理；PromptQuorum 没有安装或测试过 Codeg。",
-    metaDescription: "Codeg 是免费的 Apache-2.0 编程智能体工作台，自身不带模型。本文整理需要安装什么、哪些数据会离开电脑、Windows 安装包提醒以及可替代的工具。",
-    twitterDescription: "Codeg 评测：一个免费工作台管理多个编程智能体，不附带模型。先看清你需要准备什么，以及智能体会发送哪些内容。",
+    title: "Codeg 评测：多个编程智能体，一个工作台搞定",
+    seoTitle: "Codeg 评测：多个编程智能体，一个工作台搞定",
+    intro: "[Codeg](https://docs.codeg.app) 是采用 Apache-2.0 许可的编程智能体工作台，可用于桌面、自有服务器或 Docker，并提供手机应用。最新版本是 2027年1月1日发布的 0.62.1。",
+    metaDescription: "Codeg 评测：在一个工作台里并行运行 Claude Code、Codex 等编程智能体，对话中途可切换；并介绍本地模型、远程访问与安全要点。",
+    twitterDescription: "Codeg 评测：在一个工作台里并行运行 Claude Code、Codex 等编程智能体，对话中途可切换；并介绍本地模型、远程访问与安全要点。",
     audience: "使用编程智能体、想了解 Codeg 需要什么、哪些数据留在本机以及资料中哪些内容未能确认的开发者。",
     readTime: "阅读约7分钟",
     educationalLevel: "Intermediate",
@@ -2355,15 +2648,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg 是让多个编程智能体协同工作的免费工作台，而不是 AI 模型。** **开始使用前，你至少需要一个命令行智能体工具，并能为其模型付费或自行托管模型。**",
+    leadAnswerBlock: "**Codeg 是免费的开源工作台，可以并行运行 Claude Code、Codex、OpenCode 等编程智能体，并且从 0.61.0 起能在对话中途换用另一个智能体。** **账号或 API 密钥需要你自己提供：Codeg 本身不带模型。**",
     quickAnswerTop: {
       zh: {
         question: "Codeg 是本地 AI 应用吗？",
-        answer: "部分是。据项目说明，工作台、会话和项目数据保存在你的电脑或服务器上，但每个智能体会把提示词和代码上下文发送给你为它配置的模型服务商。",
+        answer: "部分是本地的：工作台和你的数据留在自己的电脑或服务器上，各智能体把提示词和代码发给你配置的服务商。从 0.61.0 起，支持的智能体可以使用本机的 Ollama 或 LM Studio。",
         bullets: [
-          "不附带任何模型。",
+          "一个工作台运行多个编程智能体。",
           "免费，Apache-2.0 许可。",
-          "桌面、服务器、Docker、iOS 和 Android。"
+          "支持桌面、服务器、Docker、iOS 和 Android。"
         ],
         updatedDate: "2026-12"
       }
@@ -2386,12 +2679,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "运行要求",
+        label: "硬件要求",
         anchor: "requirements"
       },
       {
-        label: "资料中的功能",
+        label: "安装步骤",
+        anchor: "setup"
+      },
+      {
+        label: "本地模型支持",
+        anchor: "local-models"
+      },
+      {
+        label: "主要功能",
         anchor: "key-features"
+      },
+      {
+        label: "使用示例",
+        anchor: "usage"
+      },
+      {
+        label: "常见错误",
+        anchor: "common-mistakes"
       },
       {
         label: "数据流向与隐私",
@@ -2400,10 +2709,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "适合谁",
         anchor: "who-should-use"
-      },
-      {
-        label: "我们无法核实的内容",
-        anchor: "who-should-not-use"
       },
       {
         label: "竞品与替代方案",
@@ -2442,15 +2747,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "维护情况：0.60.0 版发布于 2026年12月25日，因此不适用停更提醒。",
-          "智能体：README 称内置二十个，支持 Agent Client Protocol 的智能体都可以添加。",
-          "Windows：安装程序没有 Authenticode 证书，SmartScreen 可能会提示风险。",
+          "最新版本：0.62.1（2027年1月1日发布），当天仍有提交。",
+          "智能体：README 列出 21 个内置智能体，支持 Agent Client Protocol 的智能体也可添加。",
+          "本地模型：从 0.61.0 起可选本机的 Ollama 和 LM Studio 作为服务商。",
+          "Windows：安装包没有 Authenticode 证书，SmartScreen 可能提示。",
           "遥测：项目称应用没有任何分析或跟踪功能。"
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum 没有安装、运行或实测 Codeg，关于其行为的描述来自项目自身的文档和源代码。"
+            text: "依据 2027年1月1日读取的 README、文档、版本说明和问题追踪整理。PromptQuorum 没有安装或测试过 Codeg。"
           }
         ]
       },
@@ -2460,10 +2766,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**先想好智能体：Codeg 负责管理它们，但不提供任何模型访问权限。**",
         items: [
           "它不是模型：[安装指南](https://docs.codeg.app/zh/getting-started/installation)说明至少需要一个命令行智能体工具，基于 npx 的工具还需要 Node.js。",
-          "本地模型：[源代码](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx)中为 Cline 智能体列出了 Ollama 和 LM Studio 两种服务商；我们在读过的页面里没找到配置说明，也没有测试。",
+          "本地模型：[0.61.0 版本说明](https://github.com/spacering-net/codeg/releases/tag/v0.61.0)列出本机的 Ollama 和 LM Studio 作为服务商。自有服务商现在也可用于 Kimi Code、Cline、Grok、GitHub Copilot 和 ZCode。",
           "Windows 未签名：[安装指南](https://docs.codeg.app/zh/getting-started/installation)称 macOS 版本已签名并公证，而 Windows 安装程序可能显示“未知发布者”。",
-          "杀毒软件报警：[一个尚未关闭的问题](https://github.com/spacering-net/codeg/issues/1070)中有用户反映，自 0.41.2 起 Windows 应用被报毒。维护者检查了 0.41.2，称未发现被篡改的迹象，也未能复现；之后仍有新的反馈。",
-          "本页的补充价值：把运行要求、数据流向、安装提醒和替代方案放在一处。"
+          "杀毒软件报警：[一个尚未关闭的问题](https://github.com/spacering-net/codeg/issues/1070)中有用户反映，自 0.41.2 起 Windows 应用被报毒。维护者检查了 0.41.2，称未发现被篡改的迹象，也未能复现；之后仍有新的反馈。"
         ],
         note: "用户反馈并不等于已确认的结论。请自行扫描下载文件，并与发布页面核对。"
       },
@@ -2479,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "获取方式",
         content: [
-          "**Codeg 可从 GitHub Releases 免费下载；我们读过的页面里没有发现付费方案。**"
+          "**Codeg 可从 GitHub Releases 免费下载，并且开源。**"
         ],
         itemHeadings: true,
         columns: [
@@ -2509,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "方式": "Android",
-            "如何获取": "[移动版发布页的 APK](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "如何获取": "[移动版发布页的 APK](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             "方式": "官网",
@@ -2524,12 +2829,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "如何获取": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.zh-CN.md)，Apache-2.0，有中文 README"
           }
         ],
-        note: "评测版本：0.60.0，于 2026年12月25日发布在[发布页面](https://github.com/spacering-net/codeg/releases/tag/v0.60.0)，也是核查时最新的一次更新。App Store 上的手机应用版本为 2.1.1。"
+        note: "本次查看的版本为 0.62.1（2027年1月1日发布于[发布页](https://github.com/spacering-net/codeg/releases/tag/v0.62.1)），即最新更新。App Store 上的手机应用为 2026年12月30日发布的 2.4.0。"
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "运行它需要什么",
+        title: "硬件要求",
         content: [
           "**需要一台 64 位电脑或服务器，以及至少一个有独立登录或 API 密钥的智能体。**"
         ],
@@ -2555,25 +2860,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "资料说明": "[订阅、API 密钥或自定义端点](https://docs.codeg.app/zh/guide/authentication)"
           },
           {
-            "项目": "内存与磁盘",
-            "资料说明": "读过的页面未给出最低要求"
+            "项目": "Linux 依赖库",
+            "资料说明": "libwebkit2gtk-4.1"
           }
         ],
         note: "手机应用本身不运行智能体：文件、智能体工具和对话都留在运行 Codeg 的电脑上。Android 推送通知需要 Google Play 服务。"
       },
+      setup: {
+        id: "setup",
+        title: "安装步骤",
+        content: "**从下载到发出第一条指令共五步。**",
+        numberedItems: [
+          "从[最新版本](https://github.com/spacering-net/codeg/releases/latest)下载适合你系统的安装包并打开。",
+          "在欢迎页或 Settings → Agents 中设置智能体：点击 Install 和 Sign in，或用 Add connection 添加 API 密钥。",
+          "如有需要，导入以前在终端里使用的智能体历史。",
+          "打开项目文件夹并发送指令。",
+          "要用手机访问，打开 Settings → Remote access，用 Codeg Client 连接。"
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "本地模型支持",
+        content: "**Codeg 不带模型，但多个智能体可以使用本机上的模型。**",
+        items: [
+          "从 0.61.0 起，可选择本机的 Ollama 和 LM Studio。",
+          "自有服务商适用于更多智能体，包括 Kimi Code、Cline、Grok、GitHub Copilot 和 ZCode。",
+          "语音输入可下载 253 至 850 MB 的模型在本机运行。",
+          "本地模型只改变提示词的去向；“数据流向与隐私”中列出的其他网络通信仍然存在。"
+        ]
+      },
       features: {
         id: "key-features",
-        title: "资料中确认的功能",
+        title: "主要功能",
         content: [
-          "**以下内容均来自 README 或文档，均未经测试。**"
+          "**任务委派、定时任务、代码审查和远程控制集中在一个工作台。**"
         ],
         items: [
           "**任务委派。** 输入 @ 即可把子任务交给另一个智能体，并同时观察多个智能体运行。",
           "**无人值守待办。** 定时任务在独立的 Git worktree 中运行，改动由你审查。",
           "**内置工具。** 代码编辑器、差异对比、合并编辑器、终端，以及 GitHub、GitLab、Gitea 和 Forgejo 面板。",
           "**远程控制。** 通过 Telegram、飞书或微信机器人发起任务并批准权限请求。",
+          "**对话中途切换智能体。** 0.61.0 新增：从下一条消息起由另一个智能体接手。",
+          "**搜索历史内容。** 从 0.61.0 起，Cmd+K 或 Ctrl+K 也能搜到消息，索引保存在本机。",
           "**语音输入。** 0.60.0 新增：下载 253 至 850 MB 的模型在本机识别，或使用你选择的云服务商。详见 [Voice Input](https://docs.codeg.app/zh/reference/settings/voice)。",
           "**电脑操控。** 预览功能，让智能体查看并操作你共享的窗口，[默认关闭](https://docs.codeg.app/zh/guide/computer-use)。"
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "使用示例",
+        content: "**常见用法。**",
+        items: [
+          "输入 @ 把子任务交给另一个智能体。",
+          "排入在独立 Git worktree 中运行的待办任务，完成后检查差异。",
+          "在终端运行智能体：`codeg-cli -a codex -p \"Review the latest commit\"`。",
+          "无界面的机器可用 Docker 运行服务端：`docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`，然后打开 3080 端口并输入访问令牌。"
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "常见错误",
+        content: "**来自文档和版本说明的注意事项。**",
+        items: [
+          "在 Linux 上未安装 `libwebkit2gtk-4.1` 就启动。",
+          "没有 Node.js 却使用通过 npx 运行的智能体。",
+          "更新前不复制数据目录：0.62.1 会改动数据库，之后 0.62.0 无法打开。",
+          "以为删除就是清除：删除的对话仍保留在数据库中。",
+          "在不受信任的网络上开启直接访问：它是未加密的 HTTP。"
         ]
       },
       privacy: {
@@ -2581,15 +2934,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "数据流向与隐私",
         content: [
           "**[隐私页面](https://docs.codeg.app/zh/reference/privacy)称对话、设置和项目数据都保存在你的机器上，没有分析或遥测。** 页面也列出了会外发的内容：智能体对模型服务商的调用、Git 与代码托管服务、应用打开时大约每两小时一次的更新检查，以及你主动触发的下载。",
-          "保存密钥前请注意两点：模型服务商密钥和智能体环境变量以未加密形式存放在本地数据库中；删除对话只是隐藏，并非擦除。",
+          "保存密钥前请注意两点：模型服务商密钥和智能体环境变量以未加密形式存放在本地数据库中；删除对话只是隐藏，并非擦除。如果设置了配置同步，上传的快照包含这些密钥，只有开启加密时才会加密。",
           "手机或浏览器的直连功能在开启前处于关闭状态。开启后默认监听所有网络接口，且使用明文 HTTP，项目建议在不可信网络中使用中继、HTTPS 或 VPN。若为智能体启用浏览器工具，默认共享级别允许它读取并操作内置浏览器中的页面。"
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "以上是项目自身的说明。PromptQuorum 没有检查网络流量，也没有审计代码。"
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -2598,16 +2946,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**在多个编程智能体之间切换的开发者**，希望统一历史记录和差异视图。",
           "**在服务器上运行智能体的人**，想用手机跟进和审批工作。",
           "**已经为订阅或 API 密钥付费的团队**，只缺一个共同界面。"
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "我们无法核实的内容",
-        items: [
-          "**稳定性。** 版本发布非常频繁，PromptQuorum 一个也没有运行过。",
-          "**杀毒报警。** 我们无法判断用户反映的检测是否为误报。",
-          "**纯本地使用。** 我们没有测试 Codeg 配合同一台机器上的模型。",
-          "**背后公司。** 未找到公司地址或法律声明，因此不显示国旗。"
         ]
       },
       vsAlternatives: {
@@ -2646,7 +2984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "分配、跟踪和审查智能体任务"
           }
         ],
-        note: "请按自己的工作方式选择，并向各项目确认当前许可和平台。上述工具均未与 Codeg 做过对比测试。"
+        note: "请按工作流程选择，并到各项目查看当前许可与支持的平台。"
       },
       faq: {
         id: "faq",
@@ -2662,7 +3000,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "旧版本直接升级安全吗？",
-            a: "安装页面说明，从 0.56.0 或更早版本升级会迁移数据库；如果可能回退，请先复制数据目录。"
+            a: "安装页面说明，从 0.56.0 或更早版本升级会迁移数据库；如果可能回退，请先复制数据目录。更新到 0.62.1 同样会改动数据库，之后 0.62.0 无法打开。"
+          },
+          {
+            q: "Codeg 能使用本地模型吗？",
+            a: "部分智能体可以。从 0.61.0 起，版本说明列出本机的 Ollama 和 LM Studio；你需要支持自有服务商的智能体。"
           },
           {
             q: "除了写代码还能做什么？",
@@ -2673,14 +3015,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "结论",
-        content: "Codeg 更新活跃且免费，把众多编程智能体放进同一个界面，平台覆盖面广。它不提供自有模型，Windows 安装包未签名，还有用户反映杀毒软件报警。适合已经有智能体访问权限、并愿意在保存密钥前阅读隐私页面的开发者；如果你想要开箱即用的离线助手，它并不合适。"
+        content: "Codeg 开发活跃且免费，能把众多编程智能体放进同一个界面，支持平台多，还能在对话中途切换智能体。模型访问权限需自备，保存密钥前请先阅读隐私页面；Windows 安装包没有 Authenticode 证书，可能出现 SmartScreen 提示，也有用户报告过杀毒软件告警。"
       },
       sources: {
         id: "sources",
         title: "资料来源",
         items: [
           "[README 与代码仓库](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.zh-CN.md) - 功能、支持的智能体和许可。",
-          "[v0.60.0 发布页](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - 版本、日期和安装包。",
+          "[v0.62.1 发布页](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - 版本、日期和安装包。",
+          "[0.61.0 版本](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - 智能体切换与本地服务商.",
           "[安装指南](https://docs.codeg.app/zh/getting-started/installation) - 运行要求与签名说明。",
           "[隐私与安全](https://docs.codeg.app/zh/reference/privacy) - 数据存储与网络使用。",
           "[认证指南](https://docs.codeg.app/zh/guide/authentication)和[智能体设置源代码](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - 模型访问方式。",
@@ -2701,18 +3044,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   ar: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-ar.webp",
-    title: "مراجعة Codeg: وكلاء البرمجة تحضرهم أنت",
-    seoTitle: "مراجعة Codeg: عليك إحضار وكلاء البرمجة والنماذج بنفسك",
-    intro: "Codeg مساحة عمل مجانية ومفتوحة المصدر (Apache-2.0) تشغّل وكلاء برمجة مثل Claude Code وCodex وOpenCode جنبًا إلى جنب على الحاسوب أو على خادمك الخاص أو عبر Docker، مع تطبيقات للهاتف. لا تتضمن أي نموذج، فالوكلاء ووصولهم إلى النماذج مسؤوليتك. تعتمد هذه المراجعة على ملف README والتوثيق والشيفرة المصدرية وسجل المشكلات؛ ولم تثبّت PromptQuorum تطبيق Codeg ولم تختبره.",
-    metaDescription: "Codeg مساحة عمل مجانية (Apache-2.0) لوكلاء البرمجة دون نموذج خاص. ما الذي يجب تثبيته، وما الذي يغادر جهازك، وحدوده المعروفة والبدائل.",
-    twitterDescription: "مراجعة Codeg: مساحة عمل مجانية لعدة وكلاء برمجة دون نموذج مدمج. تحقق مما يجب أن توفره وما يرسله الوكلاء.",
+    title: "مراجعة Codeg: وكلاء البرمجة لديك في مساحة عمل واحدة",
+    seoTitle: "مراجعة Codeg: وكلاء البرمجة لديك في مساحة عمل واحدة",
+    intro: "[Codeg](https://docs.codeg.app) مساحة عمل بترخيص Apache-2.0 لوكلاء البرمجة على الحاسوب أو خادمك الخاص أو Docker، مع تطبيقات للهاتف. أحدث إصدار هو 0.62.1 بتاريخ 1 يناير 2027.",
+    metaDescription: "مراجعة Codeg: شغّل Claude Code وCodex ووكلاء برمجة آخرين جنبًا إلى جنب وبدّل بينهم أثناء المحادثة، مع النماذج المحلية والوصول عن بعد ونقاط الأمان.",
+    twitterDescription: "مراجعة Codeg: شغّل Claude Code وCodex ووكلاء برمجة آخرين جنبًا إلى جنب وبدّل بينهم أثناء المحادثة، مع النماذج المحلية والوصول عن بعد ونقاط الأمان.",
     audience: "المطورون الذين يستخدمون وكلاء البرمجة ويريدون معرفة متطلبات Codeg وما يبقى على أجهزتهم وما لم تؤكده المصادر.",
     readTime: "7 دقائق للقراءة",
     educationalLevel: "Intermediate",
@@ -2729,15 +3071,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg مساحة عمل مجانية لتشغيل عدة وكلاء برمجة معًا، وليس نموذج ذكاء اصطناعي.** **قبل أن يفعل أي شيء تحتاج إلى أداة وكيل واحدة على الأقل تعمل من سطر الأوامر، وإلى طريقة لدفع ثمن نموذجها أو استضافته.**",
+    leadAnswerBlock: "**Codeg مساحة عمل مجانية ومفتوحة المصدر تشغّل وكلاء برمجة مثل Claude Code وCodex وOpenCode جنبًا إلى جنب، ومنذ الإصدار 0.61.0 يمكنك التبديل إلى وكيل آخر في منتصف المحادثة.** **أنت توفّر تسجيل الدخول أو مفاتيح API، فلا يتضمن Codeg أي نموذج.**",
     quickAnswerTop: {
       ar: {
         question: "هل Codeg تطبيق ذكاء اصطناعي محلي؟",
-        answer: "جزئيًا. بحسب المشروع، تبقى مساحة العمل وجلساتك وبيانات مشاريعك على جهازك أو خادمك، لكن كل وكيل يرسل الأوامر النصية وسياق الشيفرة إلى مزود النموذج الذي أعددته له.",
+        answer: "جزئيًا: تبقى مساحة العمل وبياناتك على حاسوبك أو خادمك، بينما يرسل كل وكيل الأوامر والشيفرة إلى المزوّد الذي تضبطه. ومنذ 0.61.0 يمكن أن يكون Ollama أو LM Studio على حاسوبك مع الوكلاء المدعومين.",
         bullets: [
-          "لا يأتي بنموذج خاص.",
+          "عدة وكلاء برمجة في مساحة عمل واحدة.",
           "مجاني بترخيص Apache-2.0.",
-          "للحاسوب والخادم وDocker وiOS وAndroid."
+          "الحاسوب والخادم وDocker وiOS وAndroid."
         ],
         updatedDate: "2026-12"
       }
@@ -2760,12 +3102,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "المتطلبات",
+        label: "متطلبات العتاد",
         anchor: "requirements"
       },
       {
-        label: "الميزات في المصادر",
+        label: "خطوات الإعداد",
+        anchor: "setup"
+      },
+      {
+        label: "دعم النماذج المحلية",
+        anchor: "local-models"
+      },
+      {
+        label: "أهم الميزات",
         anchor: "key-features"
+      },
+      {
+        label: "أمثلة على الاستخدام",
+        anchor: "usage"
+      },
+      {
+        label: "أخطاء شائعة",
+        anchor: "common-mistakes"
       },
       {
         label: "تدفق البيانات والخصوصية",
@@ -2774,10 +3132,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "لمن يناسب",
         anchor: "who-should-use"
-      },
-      {
-        label: "ما لم نتمكن من التحقق منه",
-        anchor: "who-should-not-use"
       },
       {
         label: "المنافسون والبدائل",
@@ -2816,15 +3170,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "الصيانة: صدر الإصدار 0.60.0 في 25 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
-          "الوكلاء: يذكر ملف README عشرين وكيلًا مدمجًا، ويمكن إضافة أي وكيل يدعم Agent Client Protocol.",
-          "Windows: لا يحمل المثبّت شهادة Authenticode، لذا قد يحذّرك SmartScreen.",
-          "القياس عن بعد: يقول المشروع إن التطبيق خالٍ من التحليلات والتتبع."
+          "أحدث إصدار: 0.62.1 بتاريخ 1 يناير 2027، مع تعديلات في اليوم نفسه.",
+          "الوكلاء: يذكر ملف README ‏21 وكيلًا مدمجًا، ويمكن إضافة أي وكيل يدعم Agent Client Protocol.",
+          "النماذج المحلية: منذ 0.61.0 يُدرج Ollama وLM Studio على حاسوبك ضمن المزوّدين.",
+          "Windows: لا يحمل المثبّت شهادة Authenticode، فقد يحذّرك SmartScreen.",
+          "القياس عن بعد: يقول المشروع إن التطبيق بلا تحليلات أو تتبع."
         ],
         callouts: [
           {
             type: "note",
-            text: "لم تثبّت PromptQuorum تطبيق Codeg ولم تشغّله ولم تقسه. ما يرد عن سلوكه مصدره وثائق المشروع وشيفرته."
+            text: "استنادًا إلى ملف README والتوثيق والإصدارات وسجل المشكلات كما قُرئت في 1 يناير 2027. لم تثبّت PromptQuorum تطبيق Codeg ولم تختبره."
           }
         ]
       },
@@ -2834,10 +3189,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**خطط للوكلاء أولًا: Codeg يديرهم، لكنه لا يمنحك وصولًا إلى أي نموذج.**",
         items: [
           "ليس نموذجًا: يقول [دليل التثبيت](https://docs.codeg.app/getting-started/installation) إنك تحتاج إلى أداة وكيل واحدة على الأقل من سطر الأوامر، وتحتاج الأدوات العاملة عبر npx إلى Node.js أيضًا.",
-          "النماذج المحلية: تدرج [الشيفرة المصدرية](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) Ollama وLM Studio مزوّدين للوكيل Cline، ولم نجد دليلًا لذلك في الصفحات التي قرأناها ولم نختبره.",
+          "النماذج المحلية: تذكر [ملاحظات الإصدار 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) Ollama وLM Studio على حاسوبك ضمن المزوّدين. كما صار مزوّدك الخاص يعمل مع Kimi Code وCline وGrok وGitHub Copilot وZCode.",
           "غير موقّع على Windows: يقول [دليل التثبيت](https://docs.codeg.app/getting-started/installation) إن إصدارات macOS موقّعة وموثّقة لدى Apple، بينما قد يُظهر مثبّت Windows عبارة «ناشر غير معروف».",
-          "تحذيرات مضادات الفيروسات: يبلّغ مستخدمون في [مشكلة ما تزال مفتوحة](https://github.com/spacering-net/codeg/issues/1070) عن رصد تطبيق Windows منذ 0.41.2. فحص المشرف الإصدار 0.41.2 وقال إنه لم يجد علامة على العبث ولم يتمكن من إعادة الحالة، ثم توالت بلاغات أخرى.",
-          "ما تضيفه هذه الصفحة: المتطلبات وتدفق البيانات وتحذيرات التثبيت والبدائل في مكان واحد."
+          "تحذيرات مضادات الفيروسات: يبلّغ مستخدمون في [مشكلة ما تزال مفتوحة](https://github.com/spacering-net/codeg/issues/1070) عن رصد تطبيق Windows منذ 0.41.2. فحص المشرف الإصدار 0.41.2 وقال إنه لم يجد علامة على العبث ولم يتمكن من إعادة الحالة، ثم توالت بلاغات أخرى."
         ],
         note: "بلاغ المستخدم ليس نتيجة مؤكدة. افحص الملف الذي تنزّله بنفسك وقارنه بصفحة الإصدار."
       },
@@ -2853,7 +3207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "كيف تحصل عليه",
         content: [
-          "**تنزيل Codeg مجاني من GitHub Releases، ولم نجد خطة مدفوعة في الصفحات التي قرأناها.**"
+          "**يُنزَّل Codeg مجانًا من GitHub Releases وهو مفتوح المصدر.**"
         ],
         itemHeadings: true,
         columns: [
@@ -2883,7 +3237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Android",
-            "كيف تحصل عليه": "[ملف APK من إصدارات الهاتف](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "كيف تحصل عليه": "[ملف APK من إصدارات الهاتف](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             "الخيار": "الموقع الرسمي",
@@ -2898,12 +3252,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.ar.md)، ترخيص Apache-2.0"
           }
         ],
-        note: "الإصدار المراجَع: 0.60.0، نُشر في 25 ديسمبر 2026 على [صفحة الإصدار](https://github.com/spacering-net/codeg/releases/tag/v0.60.0)، وهو أيضًا أحدث تحديث وقت التحقق. وعرض App Store الإصدار 2.1.1 من تطبيق الهاتف."
+        note: "الإصدار المراجَع: 0.62.1، نُشر في 1 يناير 2027 على [صفحة الإصدار](https://github.com/spacering-net/codeg/releases/tag/v0.62.1)، وهو أحدث تحديث. وعرض App Store الإصدار 2.4.0 من تطبيق الهاتف بتاريخ 30 ديسمبر 2026."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "ما الذي تحتاجه لتشغيله",
+        title: "متطلبات العتاد",
         content: [
           "**تحتاج إلى حاسوب 64 بت أو خادم، ووكيل واحد على الأقل بتسجيل دخول أو مفتاح API خاص به.**"
         ],
@@ -2929,25 +3283,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ما تقوله المصادر": "[اشتراك أو مفتاح API أو نقطة وصول خاصة](https://docs.codeg.app/guide/authentication)"
           },
           {
-            "البند": "الذاكرة والمساحة",
-            "ما تقوله المصادر": "لا حد أدنى في الصفحات المقروءة"
+            "البند": "مكتبات Linux",
+            "ما تقوله المصادر": "libwebkit2gtk-4.1"
           }
         ],
         note: "تطبيق الهاتف لا يشغّل الوكلاء: تبقى الملفات والأدوات والمحادثات على الجهاز الذي يعمل عليه Codeg. وتتطلب إشعارات Android خدمات Google Play."
       },
+      setup: {
+        id: "setup",
+        title: "خطوات الإعداد",
+        content: "**خمس خطوات من التنزيل إلى أول أمر.**",
+        numberedItems: [
+          "نزّل المثبّت المناسب لنظامك من [أحدث إصدار](https://github.com/spacering-net/codeg/releases/latest) وافتحه.",
+          "أعدّ وكيلًا من صفحة الترحيب أو من Settings → Agents: اضغط Install ثم Sign in، أو أضف مفتاح API عبر Add connection.",
+          "إن شئت، استورد سجل الوكلاء الذين استخدمتهم في الطرفية.",
+          "افتح مجلد مشروعك وأرسل أمرًا.",
+          "للوصول من الهاتف افتح Settings → Remote access واتصل بتطبيق Codeg Client."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "دعم النماذج المحلية",
+        content: "**لا يتضمن Codeg نموذجًا، لكن عدة وكلاء يستطيعون استخدام نموذج على حاسوبك.**",
+        items: [
+          "منذ 0.61.0 يمكن اختيار Ollama وLM Studio على حاسوبك.",
+          "يعمل مزوّدك الخاص مع وكلاء أكثر، منها Kimi Code وCline وGrok وGitHub Copilot وZCode.",
+          "يمكن تشغيل الإدخال الصوتي على حاسوبك بنموذج منزَّل حجمه من 253 إلى 850 ميغابايت.",
+          "يغيّر النموذج المحلي وجهة الأوامر، أما بقية اتصالات الشبكة المذكورة في تدفق البيانات والخصوصية فتبقى."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "ميزات تؤكدها المصادر",
+        title: "أهم الميزات",
         content: [
-          "**كل البنود التالية من ملف README أو التوثيق، ولم يُختبر أي منها.**"
+          "**مساحة عمل واحدة للتفويض والمهام المجدولة ومراجعة الشيفرة والتحكم عن بعد.**"
         ],
         items: [
           "**التفويض.** اكتب @ لإسناد مهمة فرعية إلى وكيل آخر ومتابعة عدة وكلاء بالتوازي.",
           "**مهام دون إشراف.** تعمل المهام المجدولة في أشجار عمل Git منفصلة، وتراجع التغييرات بنفسك.",
           "**أدوات مدمجة.** محرر شيفرة وعرض الفروقات ومحرر دمج وطرفيات ولوحة لمنصات GitHub وGitLab وGitea وForgejo.",
           "**التحكم عن بعد.** تبدأ روبوتات Telegram أو Lark أو WeChat المهام وتوافق على طلبات الأذونات.",
+          "**التبديل بين الوكلاء أثناء المحادثة.** جديد في 0.61.0: يتولى وكيل آخر الأمر من رسالتك التالية.",
+          "**البحث فيما قيل.** منذ 0.61.0 يعثر Cmd+K أو Ctrl+K على الرسائل أيضًا، ويبقى الفهرس على حاسوبك.",
           "**الإدخال الصوتي.** جديد في 0.60.0: تعرّف على جهازك بنموذج تنزّله بحجم 253 إلى 850 MB، أو عبر مزود سحابي تختاره. انظر [Voice Input](https://docs.codeg.app/reference/settings/voice).",
           "**التحكم بالحاسوب.** ميزة تجريبية تتيح للوكيل رؤية النوافذ التي تشاركها وتشغيلها، وهي [متوقفة افتراضيًا](https://docs.codeg.app/guide/computer-use)."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "أمثلة على الاستخدام",
+        content: "**طرق شائعة للعمل.**",
+        items: [
+          "اكتب @ لتسليم مهمة فرعية إلى وكيل آخر.",
+          "أضف مهمة تعمل في شجرة عمل Git خاصة بها ثم راجع الفروق.",
+          "شغّل وكيلًا من الطرفية: `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "على جهاز بلا شاشة شغّل الخادم عبر Docker: `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest` ثم افتح المنفذ 3080 وأدخل رمز الوصول."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "أخطاء شائعة",
+        content: "**نقاط من التوثيق وملاحظات الإصدارات.**",
+        items: [
+          "التشغيل على Linux دون تثبيت `libwebkit2gtk-4.1`.",
+          "استخدام وكلاء تعمل عبر npx دون Node.js.",
+          "التحديث دون نسخ مجلد البيانات أولًا: يغيّر 0.62.1 قاعدة البيانات ولا يستطيع 0.62.0 فتحها بعد ذلك.",
+          "اعتبار الحذف محوًا: المحادثات المحذوفة تبقى في قاعدة البيانات.",
+          "فتح الوصول المباشر على شبكة لا تثق بها: فهو HTTP غير مشفّر."
         ]
       },
       privacy: {
@@ -2955,15 +3357,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "تدفق البيانات والخصوصية",
         content: [
           "**تقول [صفحة الخصوصية](https://docs.codeg.app/reference/privacy) إن المحادثات والإعدادات وبيانات المشاريع تبقى على جهازك دون تحليلات أو قياس عن بعد.** وتسرد أيضًا ما يخرج منه: استدعاءات الوكلاء لمزودي النماذج، وخدمات Git والمستودعات، وفحص التحديثات نحو كل ساعتين أثناء فتح التطبيق، والتنزيلات التي تبدأها.",
-          "اقرأ نقطتين قبل حفظ المفاتيح. تُحفظ مفاتيح مزودي النماذج ومتغيرات بيئة الوكلاء غير مشفرة في قاعدة بيانات محلية، وحذف المحادثة يخفيها ولا يمحوها.",
+          "اقرأ نقطتين قبل حفظ المفاتيح. تُحفظ مفاتيح مزودي النماذج ومتغيرات بيئة الوكلاء غير مشفرة في قاعدة بيانات محلية، وحذف المحادثة يخفيها ولا يمحوها. وإذا فعّلت مزامنة الإعدادات فإن النسخة المرفوعة تتضمن هذه المفاتيح ولا تُشفَّر إلا إذا فعّلت التشفير.",
           "الوصول المباشر من الهاتف أو المتصفح متوقف حتى تشغّله. وعندها يستمع افتراضيًا على جميع واجهات الشبكة عبر HTTP غير مشفر، وينصح المشروع باستخدام مرحّل أو HTTPS أو VPN خارج الشبكة الموثوقة. وإذا فعّلت أدوات المتصفح لوكيل، يتيح له مستوى المشاركة الافتراضي قراءة صفحات المتصفح المدمج والتصرف فيها."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "هذه تصريحات المشروع نفسه. لم تفحص PromptQuorum حركة الشبكة ولم تدقق الشيفرة."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -2972,16 +3369,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**المطورون الذين ينتقلون بين عدة وكلاء برمجة** ويريدون سجلًا واحدًا وعرضًا موحدًا للفروقات.",
           "**من يشغّل الوكلاء على خادم** ويريد متابعة العمل والموافقة عليه من الهاتف.",
           "**الفرق التي تدفع أصلًا اشتراكات أو مفاتيح API** وتنقصها واجهة مشتركة فقط."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "ما لم نتمكن من التحقق منه",
-        items: [
-          "**الاستقرار.** تتوالى الإصدارات بسرعة ولم تشغّل PromptQuorum أيًا منها.",
-          "**تحذيرات الفيروسات.** لم نستطع تحديد ما إذا كانت البلاغات إنذارات كاذبة.",
-          "**الاستخدام المحلي الكامل.** لم نختبر Codeg مع نموذج على الجهاز نفسه.",
-          "**الشركة المشغّلة.** لم نجد عنوانًا أو بيانات قانونية، لذا لا نعرض علم دولة."
         ]
       },
       vsAlternatives: {
@@ -3020,7 +3407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "إسناد مهام الوكلاء ومراجعتها"
           }
         ],
-        note: "اختر بحسب طريقة عملك وتحقق من الترخيص والمنصات لدى كل مشروع. لم يُختبر أي منها مقابل Codeg."
+        note: "اختر بحسب طريقة عملك وتحقق من الترخيص والمنصات لدى كل مشروع."
       },
       faq: {
         id: "faq",
@@ -3036,7 +3423,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل ترقية تثبيت قديم آمنة؟",
-            a: "تذكر صفحة التثبيت أن الترقية من 0.56.0 أو أقدم تنقل قاعدة البيانات، فانسخ مجلد البيانات أولًا إن كنت قد تعود إلى الخلف."
+            a: "تذكر صفحة التثبيت أن الترقية من 0.56.0 أو أقدم تنقل قاعدة البيانات، فانسخ مجلد البيانات أولًا إن كنت قد تعود إلى الخلف. كما يغيّر التحديث إلى 0.62.1 قاعدة البيانات ولا يستطيع 0.62.0 فتحها بعد ذلك."
+          },
+          {
+            q: "هل يستطيع Codeg استخدام نموذج محلي؟",
+            a: "نعم مع بعض الوكلاء. منذ 0.61.0 تذكر ملاحظات الإصدار Ollama وLM Studio على حاسوبك، وتحتاج إلى وكيل يدعم مزوّدك الخاص."
           },
           {
             q: "هل يفيد Codeg خارج البرمجة؟",
@@ -3047,14 +3438,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "الخلاصة",
-        content: "Codeg وسيلة مجانية ونشطة التطوير لجمع وكلاء برمجة كثيرين خلف واجهة واحدة، مع تغطية واسعة للمنصات. لا يضيف نموذجًا خاصًا به، ومثبّت Windows غير موقّع، وقد أبلغ مستخدمون عن تحذيرات من مضادات الفيروسات. يناسب من لديه وصول إلى الوكلاء ويقرأ صفحة الخصوصية قبل حفظ المفاتيح؛ أما من يريد مساعدًا مكتفيًا يعمل دون اتصال فليس هذا ما يبحث عنه."
+        content: "Codeg طريقة مجانية وقيد التطوير النشط لتشغيل وكلاء برمجة كثيرين خلف واجهة واحدة، على منصات واسعة مع إمكانية تبديل الوكيل داخل المحادثة. وفّر وصولك إلى النماذج، واقرأ صفحة الخصوصية قبل حفظ المفاتيح، وتوقّع تنبيه SmartScreen على Windows لأن المثبّت بلا شهادة Authenticode، كما أبلغ مستخدمون عن تنبيهات من مضادات الفيروسات."
       },
       sources: {
         id: "sources",
         title: "المصادر",
         items: [
           "[ملف README والمستودع](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.ar.md) - الميزات والوكلاء المدعومون والترخيص.",
-          "[الإصدار v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - رقم الإصدار والتاريخ والمثبّتات.",
+          "[الإصدار v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - رقم الإصدار والتاريخ والمثبّتات.",
+          "[الإصدار 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - تبديل الوكلاء والمزوّدون المحليون.",
           "[دليل التثبيت](https://docs.codeg.app/getting-started/installation) - المتطلبات والتوقيع.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - تخزين البيانات واستخدام الشبكة.",
           "[دليل المصادقة](https://docs.codeg.app/guide/authentication) و[شيفرة إعدادات الوكلاء](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - خيارات الوصول إلى النماذج.",
@@ -3075,18 +3467,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     }
   },
   ko: {
-    designSkin: 'hub',
+    designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    heroImage: "/images/codeg-review-hero-ko.webp",
-    title: "Codeg 리뷰: 코딩 에이전트는 직접 준비해야 합니다",
-    seoTitle: "Codeg 리뷰: 에이전트와 모델은 직접 준비해야 합니다",
-    intro: "Codeg는 Claude Code, Codex, OpenCode 같은 코딩 에이전트를 데스크톱, 자체 서버, Docker에서 나란히 실행하는 무료 오픈소스(Apache-2.0) 작업 공간이며 휴대전화 앱도 있습니다. 모델은 포함되어 있지 않으므로 에이전트와 모델 이용 수단은 사용자가 마련해야 합니다. 이 리뷰는 프로젝트의 README, 문서, 소스 코드, 이슈를 바탕으로 했으며 PromptQuorum은 Codeg를 설치하거나 시험하지 않았습니다.",
-    metaDescription: "Codeg는 자체 모델이 없는 무료(Apache-2.0) 코딩 에이전트 작업 공간입니다. 설치할 것, 컴퓨터 밖으로 나가는 정보, 알려진 한계와 대안을 정리했습니다.",
-    twitterDescription: "Codeg 리뷰: 여러 코딩 에이전트를 묶는 무료 작업 공간이며 모델은 없습니다. 직접 준비할 것과 에이전트가 보내는 내용을 확인하세요.",
+    title: "Codeg 리뷰: 여러 코딩 에이전트를 한 작업 공간에서",
+    seoTitle: "Codeg 리뷰: 여러 코딩 에이전트를 한 작업 공간에서",
+    intro: "[Codeg](https://docs.codeg.app)는 Apache-2.0 라이선스의 코딩 에이전트 작업 공간으로, 데스크톱, 자체 서버, Docker에서 쓸 수 있고 휴대전화 앱도 있습니다. 최신 버전은 2027년 1월 1일에 나온 0.62.1입니다.",
+    metaDescription: "Codeg 리뷰. Claude Code, Codex 등 코딩 에이전트를 나란히 실행하고 대화 중에 전환합니다. 로컬 모델, 원격 접속, 보안 주의점도 정리했습니다.",
+    twitterDescription: "Codeg 리뷰. Claude Code, Codex 등 코딩 에이전트를 나란히 실행하고 대화 중에 전환합니다. 로컬 모델, 원격 접속, 보안 주의점도 정리했습니다.",
     audience: "코딩 에이전트를 사용하며 Codeg에 필요한 것, 컴퓨터에 남는 것, 자료로 확인되지 않는 점을 알고 싶은 개발자.",
     readTime: "7분 읽기",
     educationalLevel: "Intermediate",
@@ -3103,15 +3494,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Codeg는 여러 코딩 에이전트를 함께 쓰는 무료 작업 공간이며 AI 모델이 아닙니다.** **사용하려면 최소 하나의 명령줄 에이전트 도구와 그 모델의 요금을 내거나 직접 구동할 수단이 필요합니다.**",
+    leadAnswerBlock: "**Codeg는 Claude Code, Codex, OpenCode 같은 코딩 에이전트를 나란히 실행하는 무료 오픈소스 작업 공간이며, 0.61.0부터는 대화 도중에 다른 에이전트로 바꿀 수 있습니다.** **로그인이나 API 키는 직접 준비합니다. Codeg에는 자체 모델이 없습니다.**",
     quickAnswerTop: {
       ko: {
         question: "Codeg는 로컬 AI 앱입니까?",
-        answer: "일부만 그렇습니다. 프로젝트에 따르면 작업 공간, 세션, 프로젝트 데이터는 사용자의 컴퓨터나 서버에 남지만 각 에이전트는 설정한 모델 제공업체로 프롬프트와 코드 맥락을 보냅니다.",
+        answer: "부분적으로 그렇습니다. 작업 공간과 데이터는 내 컴퓨터나 서버에 남고, 각 에이전트는 설정한 제공업체로 프롬프트와 코드를 보냅니다. 0.61.0부터 지원 에이전트는 내 컴퓨터의 Ollama나 LM Studio를 쓸 수 있습니다.",
         bullets: [
-          "자체 모델이 없습니다.",
-          "무료이며 Apache-2.0 라이선스입니다.",
-          "데스크톱, 서버, Docker, iOS, Android를 지원합니다."
+          "여러 코딩 에이전트를 한곳에서 실행.",
+          "Apache-2.0 라이선스의 무료 소프트웨어.",
+          "데스크톱, 서버, Docker, iOS, Android 지원."
         ],
         updatedDate: "2026-12"
       }
@@ -3134,12 +3525,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "필요한 환경",
+        label: "하드웨어 요구 사항",
         anchor: "requirements"
       },
       {
-        label: "자료로 확인한 기능",
+        label: "설정 단계",
+        anchor: "setup"
+      },
+      {
+        label: "로컬 모델 지원",
+        anchor: "local-models"
+      },
+      {
+        label: "주요 기능",
         anchor: "key-features"
+      },
+      {
+        label: "사용 예",
+        anchor: "usage"
+      },
+      {
+        label: "자주 하는 실수",
+        anchor: "common-mistakes"
       },
       {
         label: "데이터 흐름과 개인정보",
@@ -3148,10 +3555,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "추천 대상",
         anchor: "who-should-use"
-      },
-      {
-        label: "확인하지 못한 점",
-        anchor: "who-should-not-use"
       },
       {
         label: "경쟁 도구와 대안",
@@ -3190,15 +3593,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "유지 관리: 0.60.0 버전이 2026년 12월 25일에 공개되어 방치 프로젝트 경고는 해당하지 않습니다.",
-          "에이전트: README는 20개가 내장되어 있다고 하며 Agent Client Protocol을 지원하는 에이전트를 추가할 수 있습니다.",
-          "Windows: 설치 프로그램에 Authenticode 인증서가 없어 SmartScreen이 경고할 수 있습니다.",
-          "원격 측정: 프로젝트는 앱에 분석이나 추적 기능이 없다고 밝힙니다."
+          "최신 버전: 0.62.1(2027년 1월 1일 공개), 같은 날에도 커밋이 있었습니다.",
+          "에이전트: README에 내장 21종이 있고 Agent Client Protocol을 지원하는 에이전트를 추가할 수 있습니다.",
+          "로컬 모델: 0.61.0부터 내 컴퓨터의 Ollama와 LM Studio를 제공업체로 고를 수 있습니다.",
+          "Windows: 설치 파일에 Authenticode 인증서가 없어 SmartScreen 경고가 뜰 수 있습니다.",
+          "원격 측정: 프로젝트는 분석이나 추적 기능이 없다고 밝힙니다."
         ],
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum은 Codeg를 설치, 실행, 측정하지 않았습니다. 동작에 관한 설명은 프로젝트 문서와 소스 코드에 근거합니다."
+            text: "2027년 1월 1일에 읽은 README, 문서, 릴리스, 이슈를 바탕으로 했습니다. PromptQuorum은 Codeg를 설치하거나 시험하지 않았습니다."
           }
         ]
       },
@@ -3208,10 +3612,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**에이전트부터 계획하십시오. Codeg는 에이전트를 관리할 뿐 모델 이용 권한을 주지 않습니다.**",
         items: [
           "모델이 아닙니다: [설치 안내](https://docs.codeg.app/getting-started/installation)에 따르면 명령줄 에이전트 도구가 최소 하나 필요하며 npx 방식 도구에는 Node.js도 필요합니다.",
-          "로컬 모델: [소스 코드](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx)에는 Cline 에이전트의 제공업체로 Ollama와 LM Studio가 있습니다. 읽은 페이지에서 설정 안내는 찾지 못했고 시험하지도 않았습니다.",
+          "로컬 모델: [0.61.0 릴리스 노트](https://github.com/spacering-net/codeg/releases/tag/v0.61.0)는 내 컴퓨터의 Ollama와 LM Studio를 제공업체로 소개합니다. 자체 제공업체는 이제 Kimi Code, Cline, Grok, GitHub Copilot, ZCode에서도 쓸 수 있습니다.",
           "Windows 미서명: [설치 안내](https://docs.codeg.app/getting-started/installation)에 따르면 macOS 빌드는 서명과 공증을 마쳤지만 Windows 설치 프로그램에는 \"알 수 없는 게시자\" 알림이 뜰 수 있습니다.",
-          "백신 경고: [아직 열려 있는 이슈](https://github.com/spacering-net/codeg/issues/1070)에 0.41.2부터 Windows 앱이 탐지된다는 사용자 보고가 있습니다. 유지 관리자는 0.41.2를 점검해 변조 흔적이 없다고 밝혔고 재현하지 못했습니다. 이후에도 보고가 이어졌습니다.",
-          "이 페이지의 역할: 요구 사항, 데이터 흐름, 설치 경고, 대안을 한곳에 모았습니다."
+          "백신 경고: [아직 열려 있는 이슈](https://github.com/spacering-net/codeg/issues/1070)에 0.41.2부터 Windows 앱이 탐지된다는 사용자 보고가 있습니다. 유지 관리자는 0.41.2를 점검해 변조 흔적이 없다고 밝혔고 재현하지 못했습니다. 이후에도 보고가 이어졌습니다."
         ],
         note: "사용자 보고는 확인된 사실이 아닙니다. 내려받은 파일은 직접 검사하고 릴리스 페이지와 비교하십시오."
       },
@@ -3227,7 +3630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "받는 방법",
         content: [
-          "**Codeg는 GitHub Releases에서 무료로 내려받습니다. 읽은 페이지에서 유료 요금제는 찾지 못했습니다.**"
+          "**Codeg는 GitHub Releases에서 무료로 받는 오픈소스입니다.**"
         ],
         itemHeadings: true,
         columns: [
@@ -3257,7 +3660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "방법": "Android",
-            "받는 곳": "[모바일 릴리스의 APK](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.3.0)"
+            "받는 곳": "[모바일 릴리스의 APK](https://github.com/spacering-net/codeg/releases/tag/mobile-v2.4.0)"
           },
           {
             "방법": "웹사이트",
@@ -3272,12 +3675,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "받는 곳": "[GitHub](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.ko.md), Apache-2.0, 한국어 README 있음"
           }
         ],
-        note: "검토한 버전은 0.60.0으로 2026년 12월 25일 [릴리스 페이지](https://github.com/spacering-net/codeg/releases/tag/v0.60.0)에 공개되었으며 확인 시점의 최신 업데이트입니다. App Store의 휴대전화 앱 버전은 2.1.1이었습니다."
+        note: "확인한 버전은 0.62.1(2027년 1월 1일 [릴리스 페이지](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) 공개)이며 가장 최근 업데이트입니다. App Store의 휴대전화 앱은 2026년 12월 30일에 나온 2.4.0이었습니다."
       },
       requirements: {
         id: "requirements",
         itemHeadings: true,
-        title: "실행에 필요한 것",
+        title: "하드웨어 요구 사항",
         content: [
           "**64비트 컴퓨터나 서버, 그리고 자체 로그인이나 API 키가 있는 에이전트가 하나 이상 필요합니다.**"
         ],
@@ -3303,25 +3706,73 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "자료의 설명": "[구독, API 키, 맞춤 엔드포인트](https://docs.codeg.app/guide/authentication)"
           },
           {
-            "항목": "메모리와 저장 공간",
-            "자료의 설명": "읽은 페이지에 최소 사양 없음"
+            "항목": "Linux 라이브러리",
+            "자료의 설명": "libwebkit2gtk-4.1"
           }
         ],
         note: "휴대전화 앱은 에이전트를 실행하지 않습니다. 파일, 도구, 대화는 Codeg가 실행 중인 컴퓨터에 남습니다. Android 알림에는 Google Play 서비스가 필요합니다."
       },
+      setup: {
+        id: "setup",
+        title: "설정 단계",
+        content: "**다운로드부터 첫 프롬프트까지 다섯 단계입니다.**",
+        numberedItems: [
+          "[최신 버전](https://github.com/spacering-net/codeg/releases/latest)에서 내 시스템용 설치 파일을 받아 엽니다.",
+          "시작 화면이나 Settings → Agents에서 Install과 Sign in을 누르거나 Add connection으로 API 키를 추가합니다.",
+          "원하면 터미널에서 쓰던 에이전트의 기록을 가져옵니다.",
+          "프로젝트 폴더를 열고 프롬프트를 보냅니다.",
+          "휴대전화에서 쓰려면 Settings → Remote access를 열고 Codeg Client로 연결합니다."
+        ]
+      },
+      localModels: {
+        id: "local-models",
+        title: "로컬 모델 지원",
+        content: "**Codeg에는 모델이 없지만 여러 에이전트가 내 컴퓨터의 모델을 쓸 수 있습니다.**",
+        items: [
+          "0.61.0부터 내 컴퓨터의 Ollama와 LM Studio를 선택할 수 있습니다.",
+          "자체 제공업체는 Kimi Code, Cline, Grok, GitHub Copilot, ZCode 등 더 많은 에이전트에서 작동합니다.",
+          "음성 입력은 253~850MB 모델을 내려받아 내 컴퓨터에서 실행할 수 있습니다.",
+          "로컬 모델은 프롬프트의 목적지를 바꿀 뿐이며, 데이터 흐름과 개인정보 항목의 다른 네트워크 통신은 그대로입니다."
+        ]
+      },
       features: {
         id: "key-features",
-        title: "자료로 확인한 기능",
+        title: "주요 기능",
         content: [
-          "**아래 항목은 모두 README나 문서에서 가져온 것이며 시험하지 않았습니다.**"
+          "**작업 위임, 예약 작업, 코드 리뷰, 원격 제어를 한곳에서 처리합니다.**"
         ],
         items: [
           "**위임.** @를 입력해 하위 작업을 다른 에이전트에 맡기고 여러 에이전트를 동시에 지켜봅니다.",
           "**자동 실행 작업.** 예약 작업은 별도의 Git worktree에서 실행되고 변경 사항은 직접 검토합니다.",
           "**내장 도구.** 코드 편집기, diff, 병합 편집기, 터미널, GitHub·GitLab·Gitea·Forgejo 패널이 있습니다.",
           "**원격 제어.** Telegram, Lark, WeChat 봇으로 작업을 시작하고 권한 요청을 승인합니다.",
+          "**대화 중 에이전트 전환.** 0.61.0 새 기능으로, 다음 메시지부터 다른 에이전트가 이어받습니다.",
+          "**지난 대화 검색.** 0.61.0부터 Cmd+K나 Ctrl+K로 메시지도 찾으며 색인은 내 컴퓨터에 남습니다.",
           "**음성 입력.** 0.60.0에서 추가되었습니다. 253~850 MB 모델을 받아 컴퓨터에서 인식하거나 원하는 클라우드 제공업체를 사용합니다. 소스 코드에 따르면 Cohere Transcribe 2 Nano와 Qwen3-ASR 모델이 한국어를 지원합니다. [Voice Input](https://docs.codeg.app/reference/settings/voice)을 참고하십시오.",
           "**컴퓨터 제어.** 공유한 창을 에이전트가 보고 조작하는 미리보기 기능이며 [기본값은 꺼짐](https://docs.codeg.app/guide/computer-use)입니다."
+        ]
+      },
+      usage: {
+        id: "usage",
+        title: "사용 예",
+        content: "**자주 쓰는 방법.**",
+        items: [
+          "@를 입력해 하위 작업을 다른 에이전트에게 맡깁니다.",
+          "별도의 Git worktree에서 실행되는 할 일을 등록하고 나중에 diff를 확인합니다.",
+          "터미널에서 실행: `codeg-cli -a codex -p \"Review the latest commit\"`.",
+          "화면 없는 컴퓨터에서는 Docker로 서버를 실행합니다: `docker run -d -p 3080:3080 -v codeg-data:/data -v codeg-home:/root ghcr.io/spacering-net/codeg:latest`. 3080 포트를 열고 접근 토큰을 입력합니다."
+        ]
+      },
+      commonMistakes: {
+        id: "common-mistakes",
+        title: "자주 하는 실수",
+        content: "**문서와 릴리스 노트에서 나온 주의점.**",
+        items: [
+          "Linux에서 `libwebkit2gtk-4.1` 없이 실행하기.",
+          "npx로 실행되는 에이전트를 Node.js 없이 쓰기.",
+          "데이터 폴더를 복사하지 않고 업데이트하기: 0.62.1은 데이터베이스를 바꾸며 이후 0.62.0은 열 수 없습니다.",
+          "삭제를 완전 삭제로 여기기: 삭제한 대화는 데이터베이스에 남습니다.",
+          "신뢰할 수 없는 네트워크에서 직접 접속 열기: 암호화되지 않은 HTTP입니다."
         ]
       },
       privacy: {
@@ -3329,15 +3780,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "데이터 흐름과 개인정보",
         content: [
           "**[개인정보 페이지](https://docs.codeg.app/reference/privacy)는 대화, 설정, 프로젝트 데이터가 사용자의 컴퓨터에 있고 분석이나 원격 측정이 없다고 설명합니다.** 밖으로 나가는 항목도 밝힙니다. 모델 제공업체를 향한 에이전트 호출, Git 및 저장소 서비스, 앱 실행 중 약 2시간마다의 업데이트 확인, 사용자가 시작한 다운로드입니다.",
-          "키를 저장하기 전에 두 가지를 확인하십시오. 모델 제공업체 키와 에이전트 환경 변수는 로컬 데이터베이스에 암호화되지 않은 채 저장되며, 대화를 삭제하면 지워지지 않고 숨겨집니다.",
+          "키를 저장하기 전에 두 가지를 확인하십시오. 모델 제공업체 키와 에이전트 환경 변수는 로컬 데이터베이스에 암호화되지 않은 채 저장되며, 대화를 삭제하면 지워지지 않고 숨겨집니다. 설정 동기화를 켜면 업로드되는 스냅샷에 이 키가 포함되며, 암호화를 켠 경우에만 암호화됩니다.",
           "휴대전화나 브라우저의 직접 접속은 켜기 전까지 꺼져 있습니다. 켜면 기본적으로 모든 네트워크 인터페이스에서 평문 HTTP로 대기하므로, 신뢰할 수 없는 망에서는 릴레이, HTTPS, VPN을 권장합니다. 에이전트의 브라우저 도구를 켜면 기본 공유 수준에서 내장 브라우저의 페이지를 읽고 조작할 수 있습니다."
         ],
-        callouts: [
-          {
-            type: "note",
-            text: "이는 프로젝트 측의 설명입니다. PromptQuorum은 네트워크 트래픽을 조사하거나 코드를 감사하지 않았습니다."
-          }
-        ]
+        callouts: []
       },
       whoShouldUse: {
         id: "who-should-use",
@@ -3346,16 +3792,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**여러 코딩 에이전트를 오가는 개발자**로서 기록과 diff를 하나로 모으려는 분.",
           "**서버에서 에이전트를 돌리며** 휴대전화로 진행 상황을 보고 승인하려는 분.",
           "**이미 구독이나 API 키 비용을 내고** 공용 화면만 필요한 팀."
-        ]
-      },
-      whoShouldNotUse: {
-        id: "who-should-not-use",
-        title: "확인하지 못한 점",
-        items: [
-          "**안정성.** 릴리스가 매우 잦으며 PromptQuorum은 어느 것도 실행하지 않았습니다.",
-          "**백신 경고.** 사용자가 보고한 탐지가 오탐인지 판단할 수 없었습니다.",
-          "**완전 로컬 사용.** 같은 컴퓨터의 모델과 함께 쓰는 구성은 시험하지 않았습니다.",
-          "**운영 회사.** 회사 주소나 법적 고지를 찾지 못해 국가 국기를 표시하지 않습니다."
         ]
       },
       vsAlternatives: {
@@ -3394,7 +3830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "에이전트 작업 배정과 검토"
           }
         ],
-        note: "작업 방식에 맞춰 선택하고 라이선스와 플랫폼은 각 프로젝트에서 확인하십시오. Codeg와 비교 시험한 도구는 없습니다."
+        note: "작업 방식에 맞춰 고르고 라이선스와 지원 플랫폼은 각 프로젝트에서 확인하십시오."
       },
       faq: {
         id: "faq",
@@ -3410,7 +3846,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "이전 설치본을 업그레이드해도 안전합니까?",
-            a: "설치 페이지에 따르면 0.56.0 이하에서 올리면 데이터베이스가 이전됩니다. 되돌릴 가능성이 있으면 데이터 폴더를 먼저 복사하십시오."
+            a: "설치 페이지에 따르면 0.56.0 이하에서 올리면 데이터베이스가 이전됩니다. 되돌릴 가능성이 있으면 데이터 폴더를 먼저 복사하십시오. 0.62.1 업데이트도 데이터베이스를 바꾸며 이후 0.62.0은 열 수 없습니다."
+          },
+          {
+            q: "Codeg에서 로컬 모델을 쓸 수 있습니까?",
+            a: "일부 에이전트에서 가능합니다. 0.61.0부터 릴리스 노트에 내 컴퓨터의 Ollama와 LM Studio가 있으며, 자체 제공업체를 지원하는 에이전트가 필요합니다."
           },
           {
             q: "코딩 외의 용도로도 쓸 수 있습니까?",
@@ -3421,14 +3861,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "결론",
-        content: "Codeg는 활발히 개발되는 무료 도구로, 여러 코딩 에이전트를 하나의 화면에 모으며 지원 플랫폼이 넓습니다. 자체 모델은 제공하지 않고 Windows 설치 프로그램은 서명되지 않았으며 백신 경고를 보고한 사용자도 있습니다. 이미 에이전트를 이용할 수 있고 키를 저장하기 전에 개인정보 페이지를 읽을 개발자에게 맞습니다. 그 자체로 완결된 오프라인 비서를 원한다면 적합하지 않습니다."
+        content: "Codeg는 여러 코딩 에이전트를 하나의 화면에 모아 주는, 활발히 개발되는 무료 도구입니다. 지원 플랫폼이 넓고 대화 중에 에이전트를 바꿀 수 있습니다. 모델 이용 수단은 직접 준비하고, 키를 저장하기 전에 개인정보 페이지를 읽으십시오. Windows 설치 파일에는 Authenticode 인증서가 없어 SmartScreen 안내가 뜰 수 있으며 백신 경고를 보고한 사용자도 있습니다."
       },
       sources: {
         id: "sources",
         title: "출처",
         items: [
           "[README와 저장소](https://github.com/spacering-net/codeg/blob/main/docs/readme/README.ko.md) - 기능, 지원 에이전트, 라이선스.",
-          "[릴리스 v0.60.0](https://github.com/spacering-net/codeg/releases/tag/v0.60.0) - 버전, 날짜, 설치 파일.",
+          "[릴리스 v0.62.1](https://github.com/spacering-net/codeg/releases/tag/v0.62.1) - 버전, 날짜, 설치 파일.",
+          "[릴리스 0.61.0](https://github.com/spacering-net/codeg/releases/tag/v0.61.0) - 에이전트 전환과 로컬 제공업체.",
           "[설치 안내](https://docs.codeg.app/getting-started/installation) - 요구 사항과 서명.",
           "[Privacy and security](https://docs.codeg.app/reference/privacy) - 데이터 저장과 네트워크 사용.",
           "[인증 안내](https://docs.codeg.app/guide/authentication)와 [에이전트 설정 소스](https://github.com/spacering-net/codeg/blob/main/src/components/settings/acp-agent-settings.tsx) - 모델 이용 방법.",
@@ -3447,5 +3888,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

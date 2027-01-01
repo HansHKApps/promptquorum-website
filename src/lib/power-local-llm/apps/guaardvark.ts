@@ -16,7 +16,8 @@
 // - Hardware (maker): README requirements table "CUDA GPU 8 GB+ VRAM, 16 GB recommended for video generation"; no GPU or no NVIDIA card runs chat and RAG, voice, the coding Swarm, the video editor and the MCP server
 //   only; 16 GB card runs the whole studio except the two larger MiniMax H3 builds. Python 3.12, PostgreSQL, Redis, Node and Ollama are installed by ./start.sh.
 // - HQ: no page read names a country (home, pricing, privacy, download; no imprint/terms page found; repo files name a person and a company without an address or governing law). hqCountry UNSET on purpose.
-// Last upstream update: 2026-12-23 (last push to main, commit d97392b, 2026-12-23T22:52Z); latest release v3.11.0 published 2026-12-22 -> NOT stale (3-month rule). Stale warning OFF.
+// Re-read 2027-01-01: release v3.12.3 (2027-01-01), last commit 2027-01-01.
+// Earlier: last upstream update 2026-12-23 (last push to main, commit d97392b, 2026-12-23T22:52Z); latest release v3.11.0 published 2026-12-22 -> NOT stale (3-month rule). Stale warning OFF.
 
 import type { ToolRecord } from './types'
 
@@ -31,7 +32,7 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'ComfyUI', 'Wan 2.2', 'FLUX', 'LTX', 'Claude Code', 'Cursor', 'MCP clients'],
   engine: 'both', // runs chat models through Ollama and ships its own GPU services plus a ComfyUI integration for media generation
   license: 'MIT', // LICENSE file, GitHub API and site footer, 2026-12-24
-  price: 'free', // pricing page: $0, every feature in the one release; future commercial services (hosting, support, custom work) are separate, per the maker
+  price: 'free', // pricing page read 2027-01-01: the MIT studio costs $0; packs and a later packaged Windows Studio are paid extras
   hardware: { ramGb: null, vramGb: 8, cpuOnly: false, variesByModel: true }, // maker: CUDA GPU 8 GB+ VRAM, 16 GB recommended for video; with no NVIDIA GPU only chat/RAG, voice, Swarm, video editor and MCP run
   stars: 429, // GitHub API, 2026-12-24
   addedDate: '2026-12-24',
@@ -51,9 +52,9 @@ export const app: ToolRecord = {
   // no node/graph editor of its own is stated (it hands off to ComfyUI). Document-chat segment: works with local Ollama models, PDF/DOCX/PPTX parsing, citations with page numbers, Docker documented, REST/MCP API;
   // no desktop app stated, so desktopApp is omitted (never false).
   compare: { inpainting: true, videoGeneration: true, extensions: true, lowVram: true, apiServer: true, localLlm: true, multiFormat: true, citations: true, dockerDeploy: true },
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/guaardvark/guaardvark/commits/main',
-  pqReview: { date: '2026-12-24', version: '3.11.0', versionSourceUrl: 'https://github.com/guaardvark/guaardvark/releases/tag/v3.11.0' },
+  pqReview: { date: '2027-01-01', version: '3.12.3', versionSourceUrl: 'https://github.com/guaardvark/guaardvark/releases/tag/v3.12.3' },
   tagline: {
     en: 'Free, MIT-licensed self-hosted AI studio that, according to the maker, runs chat with your files, screen and coding agents and local video, image, music and voice generation on your own GPU, with an MCP server',
     de: 'Kostenloses, selbst gehostetes KI-Studio unter MIT-Lizenz, das laut Entwickler Chat mit eigenen Dateien, Bildschirm- und Coding-Agenten sowie lokale Video-, Bild-, Musik- und Sprachgenerierung auf Ihrer eigenen GPU bietet, mit MCP-Server',

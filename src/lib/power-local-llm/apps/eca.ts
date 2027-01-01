@@ -1,5 +1,5 @@
 // Local AI App Directory — ECA, Editor Code Assistant. Added 2026-12-25 (batch intake). Independent entry, no maker outreach, not tested.
-// Sources: eca.dev (install, models, features), GitHub editor-code-assistant/eca and eca-desktop, read 2026-12-25. Community project, no company or country stated -> no flag.
+// Sources: eca.dev (install, models, features), GitHub editor-code-assistant/eca and eca-desktop, read 2026-12-25, re-read 2027-01-01. Community project, no company or country stated -> no flag.
 // autocomplete not set in compare: inline completion is labeled alpha.
 
 import type { ToolRecord } from './types'
@@ -21,7 +21,7 @@ export const app: ToolRecord = {
     cpuOnly: null,
     variesByModel: true,
   },
-  stars: 1086,
+  stars: 1087,
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -31,7 +31,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/editor-code-assistant/eca',
   },
   installEffort: 'installer',
-  installEvidence: 'ECA Desktop v0.21.1 (2026-12-21) ships macOS DMG, Windows portable EXE, Linux AppImage/DEB/flatpak (macOS not notarized, Windows unsigned per its README); editor plugins download the server automatically; server release 0.184.2; checked 2026-12-25 (not downloaded)',
+  installEvidence: 'ECA Desktop v0.21.1 (2026-12-21) ships macOS DMG, Windows portable EXE, Linux AppImage/DEB/flatpak (macOS not notarized, Windows unsigned per its README); editor plugins download the server automatically; server release 0.184.2; checked 2027-01-01 (not downloaded)',
   tagline: {
     en: 'Free editor-agnostic AI coding server for Emacs, VS Code, Neovim and IntelliJ with Ollama, LM Studio and llama.cpp support',
     de: 'Kostenloser editorunabhängiger KI-Coding-Server für Emacs, VS Code, Neovim und IntelliJ mit Ollama, LM Studio und llama.cpp',
@@ -46,13 +46,13 @@ export const app: ToolRecord = {
   mcpSupport: true,
   reviewSlug: 'eca-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '0.184.2',
     versionSourceUrl: 'https://github.com/editor-code-assistant/eca/releases/tag/0.184.2',
   },
   compare: { localLlm: true, ollama: true, vscode: true, jetbrains: true, agentMode: true, mcp: true, },
-  verdict: 'Best for developers who switch editors and want one local or cloud model setup; plan a models.dev mirror for offline use and keep approval prompts on.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  verdict: 'Best for developers who switch editors and want one local or cloud model setup; in air-gapped networks set a models.dev mirror and keep approval prompts on.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/editor-code-assistant/eca/commits/master',
 }

@@ -49,6 +49,6 @@ export const app: ToolRecord = {
   compare: { objectDetection: true, recording: true, homeAssistant: true },
   verdict: 'For people who want a lean recorder on modest Linux hardware and will set up object detection themselves.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/opensensor/lightNVR/releases/tag/v0.52.0',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/opensensor/lightNVR/commits/main',
 }

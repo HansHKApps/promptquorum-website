@@ -5,6 +5,8 @@
 // HQ: no privacy policy or impressum on docs.inference-gateway.com (404). The GitHub organisation profile says "Germany";
 // left unset for the owner to decide.
 
+// Re-read 2027-01-01: release v0.73.0 (2027-01-01).
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -43,11 +45,11 @@ export const app: ToolRecord = {
     ko: '클라우드 API와 로컬 Ollama·llama.cpp 서버를 하나의 OpenAI 호환 주소로 묶는 오픈 소스 게이트웨이. 문서상 인증은 기본 꺼짐',
   },
   reviewSlug: 'inference-gateway-review',
-  pqReview: { date: '2026-12-25', version: '0.71.3', versionSourceUrl: 'https://github.com/inference-gateway/inference-gateway/releases/tag/v0.71.3' },
+  pqReview: { date: '2027-01-01', version: '0.73.0', versionSourceUrl: 'https://github.com/inference-gateway/inference-gateway/releases/tag/v0.73.0' },
   // fallback: true = round-robin load balancing across model pools (opt-in); automatic failover is documented as a later phase.
   compare: { openaiApi: true, localModels: true, fallback: true },
   verdict: 'Best for developers who want one API over cloud and local models and will set up login and network limits first; its configuration reference shows authentication off by default, and its routing docs list failover as later work. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-07',
-  lastUpstreamUpdateSource: 'https://github.com/inference-gateway/inference-gateway/releases/tag/v0.71.3',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/inference-gateway/inference-gateway/releases/tag/v0.73.0',
 }

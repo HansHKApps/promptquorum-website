@@ -3,7 +3,7 @@
 // Facts read 2026-12-25 from mastra.ai (docs, pricing, terms, privacy, about) and the GitHub repository mastra-ai/mastra
 // (README, LICENSE.md, ee/LICENSE, release @mastra/core@1.91.0, security advisories). No hands-on test.
 // HQ: the terms name Kepler Software Inc., a Delaware corporation; the about page says they are based in San Francisco.
-// Last upstream update: 2026-12-25 (commits; release @mastra/core@1.91.0 of 2026-12-18) -> NOT stale.
+// Last upstream update: 2027-01-01 (commits feed read 2027-01-01; release @mastra/core@1.91.0 of 2026-12-18) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -50,6 +50,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, mcp: true, toolCalling: true },
   verdict: 'For TypeScript developers who want agents, workflows and memory in one framework; add authentication before exposing it, telemetry is on by default and some production features need an enterprise license.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/mastra-ai/mastra/commits/main',
 }

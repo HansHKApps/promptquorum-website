@@ -55,6 +55,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for terminal-comfortable users who want a local agent daemon with schedules, memory, a sandbox and an MCP server for Claude Code or Codex, using Ollama or LM Studio or cloud models; its README says small local models call tools unreliably, it publishes its own benchmark that PromptQuorum did not reproduce, and PromptQuorum did not test it hands-on.',
   lastVerifiedDate: '2026-12-23',
-  lastUpstreamUpdate: '2026-12-22', // GitHub API: release v1.6.17 published 2026-12-22 and last push 2026-12-22; 1 day before 2026-12-23, so no stale warning
-  lastUpstreamUpdateSource: 'https://github.com/pardnchiu/Agenvoy/releases/tag/v1.6.17',
+  lastUpstreamUpdate: '2026-12-31', // GitHub API read 2027-01-01: release v1.7.5 published 2026-12-31
+  lastUpstreamUpdateSource: 'https://github.com/pardnchiu/Agenvoy/releases/tag/v1.7.5',
 }

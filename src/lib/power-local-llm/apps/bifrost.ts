@@ -4,6 +4,7 @@
 // docs.getbifrost.ai (setup guide, observability, Ollama provider, provider overview) and github.com/maximhq/bifrost
 // (README, LICENSE Apache-2.0, releases, commits). Nothing installed or tested.
 // Last upstream update: 2026-12-24 (code commits); latest gateway release transports/v2.9.2 on 2026-12-18 -> NOT stale.
+// Re-read 2027-01-01: setup guide, observability, Ollama/vLLM pages; gateway 2.10.0 (2026-12-28), repository pushed 2026-12-31.
 
 import type { ToolRecord } from './types'
 
@@ -44,10 +45,10 @@ export const app: ToolRecord = {
     ko: '클라우드 제공자와 Ollama·vLLM 같은 로컬 서버를 하나의 OpenAI 호환 API로 묶는 자체 호스팅 AI 게이트웨이',
   },
   reviewSlug: 'bifrost-review',
-  pqReview: { date: '2026-12-25', version: '2.9.2', versionSourceUrl: 'https://github.com/maximhq/bifrost/releases' },
+  pqReview: { date: '2027-01-01', version: '2.10.0', versionSourceUrl: 'https://github.com/maximhq/bifrost/releases' },
   compare: { openaiApi: true, localModels: true, fallback: true },
   verdict: 'Best for developers who want one gateway with a web interface for local and cloud models; limited by a fresh install without a password, request content logged by default and some capabilities reserved for the paid Enterprise edition. Not tested by PromptQuorum.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/maximhq/bifrost/commits/dev',
 }

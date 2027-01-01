@@ -41,9 +41,9 @@ export const app: ToolRecord = {
   mcpSupport: true, // README: "Kiln has a built-in MCP server" for Claude Code, Codex, OpenCode
   // Comparison attributes read 2026-12-22 from the README and docs.kiln.app (evals with LLM/code judges, prompt generators, Ollama and OpenAI-compatible local servers). Missing key = not stated, never false.
   compare: { evaluations: true, promptManagement: true, localLlm: true },
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/Kiln-AI/Kiln/commits/main',
-  pqReview: { date: '2026-12-22', version: '1.3.1', versionSourceUrl: 'https://github.com/Kiln-AI/Kiln/releases/tag/v1.3.1' },
+  pqReview: { date: '2027-01-01', version: '1.3.1', versionSourceUrl: 'https://github.com/Kiln-AI/Kiln/releases/tag/v1.3.1' },
   tagline: {
     en: 'Free desktop app and MIT Python library for AI evals, synthetic data and fine-tuning; runs offline with Ollama, while guided tuning and Kiln Pro use cloud services',
     de: 'Kostenlose Desktop-App und MIT-Python-Bibliothek für KI-Evals, synthetische Daten und Fine-Tuning; läuft mit Ollama offline, geführtes Tuning und Kiln Pro nutzen Cloud-Dienste',
@@ -56,5 +56,5 @@ export const app: ToolRecord = {
     ko: 'AI 평가, 합성 데이터, 파인튜닝용 무료 데스크톱 앱과 MIT Python 라이브러리. Ollama로 오프라인 사용이 가능하며, 안내형 튜닝과 Kiln Pro는 클라우드 서비스를 씁니다',
   },
   reviewSlug: 'kiln-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

@@ -45,13 +45,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'alzeo-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.73.2',
-    versionSourceUrl: 'https://github.com/hasso5703/alzeo/releases/tag/v1.73.2',
+    date: '2027-01-01',
+    version: '1.79.0',
+    versionSourceUrl: 'https://github.com/hasso5703/alzeo/releases/tag/v1.79.0',
   },
   compare: { openaiApi: true, nvidiaGpu: true, modelLibrary: true, headless: true },
   verdict: 'Best for NVIDIA DGX Spark and GB10 owners who read the install script, tighten agent permissions and check the model licence list; limited by its narrow hardware target, a curl-to-bash install with sudo steps, agent defaults that run shell commands unasked, mixed model licences and speed figures that are all the maker\'s own.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/hasso5703/alzeo/releases/tag/v1.73.2 (release 2026-12-25; last commit 2026-12-25)',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/hasso5703/alzeo/releases/tag/v1.79.0 (release 2027-01-01, read 2027-01-01)',
 }

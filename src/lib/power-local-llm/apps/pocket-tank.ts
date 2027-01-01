@@ -30,7 +30,7 @@ export const app: ToolRecord = {
   installEvidence: 'Checked 2026-12-25: pocketank.com/install flashes a supported Waveshare ESP32-S3 board from Chrome or Edge on a computer over USB; no toolchain needed.',
   lastUpstreamUpdate: '2026-12-17',
   lastUpstreamUpdateSource: 'https://github.com/mediacutlet/pocket-tank/releases/tag/v0.4.5',
-  pqReview: { date: '2026-12-25', version: '0.4.5', versionSourceUrl: 'https://github.com/mediacutlet/pocket-tank/releases/tag/v0.4.5' },
+  pqReview: { date: '2027-01-01', version: '0.4.5', versionSourceUrl: 'https://github.com/mediacutlet/pocket-tank/releases/tag/v0.4.5' },
   verdict: 'Best for makers who want a finished example of a small model on a microcontroller; limited to supported Waveshare boards and noncommercial use, and it cannot chat.',
   tagline: {
     en: 'Virtual fish tank on an ESP32-S3 board, steered by a 14M-parameter language model',
@@ -44,5 +44,5 @@ export const app: ToolRecord = {
     ko: 'ESP32-S3 보드의 가상 어항. 1,400만 파라미터 언어 모델이 물고기를 움직임',
   },
   reviewSlug: 'pocket-tank-review',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

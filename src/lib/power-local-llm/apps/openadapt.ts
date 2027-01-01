@@ -6,6 +6,8 @@
 // Notes: locality 'hybrid': engine and replay run locally, hosted cloud and remote model endpoints are optional. Desktop 0.35.6 installers are
 // candidates: Windows without publisher signature, macOS ad hoc signed and not notarized. Last upstream update: 2026-12-22 commit → NOT stale.
 
+// Re-read 2027-01-01: desktop app v0.45.1 (2026-12-31), pricing page adds Desktop Pro ($149/month).
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -18,7 +20,7 @@ export const app: ToolRecord = {
   worksWith: ['Claude Code', 'Codex', 'Cursor', 'Playwright', 'Browser Use', 'MCP'],
   engine: 'external',
   license: 'MIT',
-  price: 'freemium', // local engine free (MIT); hosted cloud from $0.05 per run, paid plans (pricing page 2026-12-25)
+  price: 'freemium', // local engine free (MIT); Desktop Pro $149/month, hosted cloud from $0.05 per run (pricing page 2027-01-01)
   hardware: null, // the optional Veto-4B verifier states 3.15 GB GPU memory; replay itself needs no model
   stars: 1954, // GitHub API 2026-12-25
   addedDate: '2026-12-25',
@@ -53,8 +55,8 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for teams that repeat the same data entry in web or desktop apps and can test on a staging copy first; verify downloads by checksum because the Windows and macOS installers are not publisher-signed or notarized, and pick another tool if you want a ready-made chat agent.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22',
-  lastUpstreamUpdateSource: 'https://github.com/OpenAdaptAI/OpenAdapt/commit/3613c1581',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/OpenAdaptAI/OpenAdapt/releases/tag/openadapt-desktop-v0.45.1',
   hqCountry: 'CA',
   hqCountrySource: 'https://openadapt.ai/privacy-policy',
 }

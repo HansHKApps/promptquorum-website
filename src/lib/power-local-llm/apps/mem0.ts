@@ -45,6 +45,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, memory: true }, // verified 2026-12-25
   verdict: 'Best for developers building their own agent who will configure models and storage; limited by OpenAI and telemetry defaults and by a self-hosted server without a bundled Ollama provider.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-16', // last substantive commit on main; newer than release v2.2.1 (2026-09-25)
+  lastUpstreamUpdate: '2027-01-01', // newest commit on main; newer than release v2.2.1 (2026-09-25)
   lastUpstreamUpdateSource: 'https://github.com/mem0ai/mem0/commits/main',
 }

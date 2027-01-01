@@ -53,6 +53,6 @@ export const app: ToolRecord = {
   compare: { dockerDeploy: true, multiUser: true, ollama: true, customEndpoint: true, fileChat: true, mcp: true, voice: true },
   verdict: 'Best for households and small teams that already run models and want one chat on every device; limited by needing your own Docker server and by an unsigned Windows installer.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/yoloyash/overtchat/commits/main',
+  lastUpstreamUpdate: '2026-12-26',
+  lastUpstreamUpdateSource: 'https://github.com/yoloyash/overtchat/releases',
 }
