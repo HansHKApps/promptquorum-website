@@ -375,3 +375,128 @@
 - 약 $680입니다. eBay 미국 체결 27건의 중앙값(배송비 포함, 2026년 12월 23일 확인, Can I Run Local)으로 $500 예산을 넘습니다. 표본이 작으니 판매 중 매물이 아닌 체결 내역을 확인하고 16GB 모델인지 살펴보세요.
 - 편집부 추천 — 12GB VRAM, CUDA, 중고 중앙값 약 $357
 - $500 이하 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. Arc B580과 RX 7800 XT도 각 가격의 근거와 함께 정리했습니다.
+
+## 2027-01-01 (vs HEAD)
+- GPU VRAM determines which AI models you can run. A 16 GB GPU runs 14B models at Q4 with more room for longer context. A 24 GB GPU (like a used RTX 3090) runs 30B-class models at Q4. With 8 GB, plan on 7B–8B models at Q4.
+- The table shows VRAM, price and model capacity; PromptQuorum has not benchmarked these cards. Used RTX 3060 and Arc B580 prices are sold medians from [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); the RX 7800 XT figur
+- VRAM requirements: 7B model needs ~4–5 GB (Q4) or ~7–8 GB (Q8); 14B model needs ~9–10 GB (Q4) or ~16 GB (Q8); 30B model needs ~18–20 GB (Q4); 70B model needs ~43 GB (Q4).
+- Think of VRAM like RAM for AI models. The model must fit entirely in VRAM for fast inference. If it spills to CPU RAM (called "offloading"), speed typically drops sharply, often by a large factor, depending on how much spills over. Q4 quantization cuts the size by roughly 40–50% vs Q8 at a small qua
+- 13B model at Q4: [about 7.4 GB in Ollama](https://ollama.com/library/llama2:13b) — fits all GPUs on this list
+- 30B model at Q4: ~19 GB VRAM — needs a 24 GB card, such as a used RTX 3090, for comfortable use
+- 70B model at Q4: [about 43 GB in Ollama](https://ollama.com/library/llama3.3:70b) — requires two GPUs or CPU offloading
+- GPU power draw determines what PSU and case you need. Check the card maker\'s recommended PSU wattage and connectors for your exact model.
+- RTX 3060 12GB: 170 W; [NVIDIA lists](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) a 550 W system power requirement and one 8-pin connector; partner cards can differ
+- RX 7800 XT 16GB: 263 W; [AMD lists](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) a 700 W minimum PSU and two 8-pin connectors; partner cards can differ
+- 8 GB is enough for 7B and 8B models at Q4, but not for a 14B model held fully in VRAM. A 14B model at Q4 is about 9.3 GB in Ollama, so part of it runs on the CPU, and speed typically drops sharply, depending on how much spills over. For local LLM use, we suggest 12 GB as the practical minimum and 16
+- Not at full speed. Even the RTX 3090 (24 GB) cannot hold 70B Q4 (about 43 GB) entirely in VRAM. You can use CPU offloading with llama.cpp to split the model between GPU VRAM and system RAM, but generation then runs far below the speed of a model that fits in VRAM, which makes interactive use impract
+- 8 GB is enough for 7B and 8B models at Q4, but not for a 14B model held fully in VRAM. A 14B model at Q4 is about 9.3 GB in Ollama, so part of it runs on the CPU, and speed typically drops sharply, depending on how much spills over. For local LLM use, we suggest 12 GB as the practical minimum and 16
+- Not at full speed. Even the RTX 3090 (24 GB) cannot hold 70B Q4 (about 43 GB) entirely in VRAM. You can use CPU offloading with llama.cpp to split the model between GPU VRAM and system RAM, but generation then runs far below the speed of a model that fits in VRAM, which makes interactive use impract
+- El VRAM de la GPU determina qué modelos de IA puedes ejecutar. Una GPU de 16 GB ejecuta modelos 14B en Q4 con más margen para contextos largos. Una GPU de 24 GB (como una RTX 3090 de segunda mano) ejecuta modelos de clase 30B en Q4. Con 8 GB, cuenta con modelos 7B–8B en Q4.
+- La tabla muestra VRAM, precio y capacidad de modelo; PromptQuorum no ha medido estas tarjetas. Los precios usados de la RTX 3060 y la Arc B580 son medianas de venta de [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); el
+- Requisitos de VRAM: el modelo 7B necesita ~4–5 GB (Q4) o ~7–8 GB (Q8); el modelo 14B necesita ~9–10 GB (Q4) o ~16 GB (Q8); el modelo 30B necesita ~18–20 GB (Q4); el modelo 70B necesita ~43 GB (Q4).
+- Piensa en el VRAM como la RAM para los modelos de IA. El modelo debe caber completamente en VRAM para una inferencia rápida. Si se desborda a la RAM del sistema (llamado "offloading"), la velocidad suele caer de forma brusca, a menudo por un factor grande, según cuánto se desborde. La cuantización Q
+- Modelo 13B en Q4: [unos 7.4 GB en Ollama](https://ollama.com/library/llama2:13b) — cabe en todas las GPU de esta lista
+- Modelo 30B en Q4: ~19 GB VRAM — requiere 24 GB (RTX 3090 usada)
+- Modelo 70B en Q4: [unos 43 GB en Ollama](https://ollama.com/library/llama3.3:70b) — requiere dos GPU o descarga a CPU
+- El consumo de la GPU determina qué fuente de alimentación y chasis necesitas. Comprueba la potencia de fuente y los conectores que recomienda el fabricante para tu modelo exacto.
+- RTX 3060 12GB: 170 W; [NVIDIA indica](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) una fuente de sistema de 550 W y un conector de 8 pines; las tarjetas de otros ensambladores pueden variar
+- RX 7800 XT 16GB: 263 W; [AMD indica](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) una fuente de al menos 700 W y dos conectores de 8 pines; las tarjetas de otros ensambladores pueden variar
+- 8 GB bastan para modelos 7B y 8B en Q4, pero no para alojar un modelo 14B entero en la VRAM. Un 14B en Q4 ocupa unos 9.3 GB en Ollama, así que una parte se ejecuta en la CPU y la velocidad suele caer de forma brusca, según cuánto se desborde. Para usar LLM en local, proponemos 12 GB como mínimo prác
+- No a plena velocidad. Incluso la RTX 3090 (24 GB) no puede almacenar 70B Q4 (unos 43 GB) completamente en VRAM. Puedes usar descarga a CPU con llama.cpp para dividir el modelo entre VRAM y RAM del sistema, pero entonces la generación va muy por debajo de la velocidad de un modelo que cabe en la VRAM
+- 8 GB bastan para modelos 7B y 8B en Q4, pero no para alojar un modelo 14B entero en la VRAM. Un 14B en Q4 ocupa unos 9.3 GB en Ollama, así que una parte se ejecuta en la CPU y la velocidad suele caer de forma brusca, según cuánto se desborde. Para usar LLM en local, proponemos 12 GB como mínimo prác
+- No a plena velocidad. Incluso la RTX 3090 (24 GB) no puede almacenar 70B Q4 (unos 43 GB) completamente en VRAM. Puedes usar descarga a CPU con llama.cpp para dividir el modelo entre VRAM y RAM del sistema, pero entonces la generación va muy por debajo de la velocidad de un modelo que cabe en la VRAM
+- تحدد VRAM في GPU أي نماذج ذكاء اصطناعي يمكنك تشغيلها. بطاقة بسعة 16 GB تشغّل نماذج 14B بتكميم Q4 مع متسع أكبر لسياق أطول. بطاقة بسعة 24 GB (مثل RTX 3090 مستعملة) تشغّل نماذج فئة 30B بتكميم Q4. مع 8 GB خطط لنماذج 7B–8B بتكميم Q4.
+- يعرض الجدول VRAM والسعر وسعة النموذج؛ ولم تختبر PromptQuorum أداء هذه البطاقات. أسعار RTX 3060 وArc B580 المستعملة هي وسيط المبيعات من [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)، أما رقم RX 7800 XT فوسيط من pcprice
+- متطلبات VRAM: نموذج 7B يحتاج ~4–5 GB (Q4) أو ~7–8 GB (Q8)؛ نموذج 14B يحتاج ~9–10 GB (Q4) أو ~16 GB (Q8)؛ نموذج 30B يحتاج ~18–20 GB (Q4)؛ نموذج 70B يحتاج ~43 GB (Q4).
+- فكّر في VRAM كذاكرة RAM لنماذج الذكاء الاصطناعي. يجب أن يناسب النموذج بالكامل في VRAM لاستدلال سريع. إذا فاض إلى RAM النظام (يُسمى "offloading")، تنخفض السرعة عادةً بشكل حاد، وغالباً بعامل كبير، بحسب مقدار ما يفيض. تكميم Q4 يقلّص الحجم بنحو 40–50% مقارنة بـ Q8 بتكلفة صغيرة في الجودة.
+- نموذج 13B بتكميم Q4: [نحو 7.4 GB في Ollama](https://ollama.com/library/llama2:13b) — يناسب كل بطاقات GPU في هذه القائمة
+- نموذج 30B بتكميم Q4: ~19 GB VRAM — يتطلب 24 GB (RTX 3090 مستعملة)
+- نموذج 70B بتكميم Q4: [نحو 43 GB في Ollama](https://ollama.com/library/llama3.3:70b) — يتطلب بطاقتي GPU أو تفريغاً إلى CPU
+- يحدد استهلاك GPU أي مزود طاقة وصندوق تحتاج. تحقق من قدرة مزود الطاقة والموصلات التي توصي بها الشركة المصنّعة لطرازك بالتحديد.
+- RTX 3060 12GB: 170 W؛ [تذكر NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) قدرة نظام 550 W وموصلاً واحداً بثمانية سنون، وقد تختلف بطاقات الشركات الشريكة
+- RX 7800 XT 16GB: 263 W؛ [تذكر AMD](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) مزود طاقة بحد أدنى 700 W وموصلين بثمانية سنون، وقد تختلف بطاقات الشركات الشريكة
+- تكفي 8 GB لنماذج 7B و8B بتكميم Q4، لكنها لا تكفي لاستيعاب نموذج 14B بالكامل في VRAM. يبلغ حجم نموذج 14B بتكميم Q4 نحو 9.3 GB في Ollama، لذا يعمل جزء منه على CPU وتنخفض السرعة عادةً بشكل حاد، بحسب مقدار ما يفيض. للاستخدام المحلي لنماذج LLM نقترح 12 GB حداً أدنى عملياً و16 GB لمتسع أكبر.
+- ليس بكامل السرعة. حتى RTX 3090 (24 GB) لا تستطيع تخزين 70B Q4 (نحو 43 GB) بالكامل في VRAM. يمكنك استخدام التفريغ إلى CPU مع llama.cpp لتقسيم النموذج بين VRAM وRAM النظام، لكن التوليد حينها يجري بسرعة أقل بكثير من نموذج يتسع في VRAM، ما يجعل الاستخدام التفاعلي غير عملي. لتشغيل نماذج 70B على GPU، تحتا
+- تكفي 8 GB لنماذج 7B و8B بتكميم Q4، لكنها لا تكفي لاستيعاب نموذج 14B بالكامل في VRAM. يبلغ حجم نموذج 14B بتكميم Q4 نحو 9.3 GB في Ollama، لذا يعمل جزء منه على CPU وتنخفض السرعة عادةً بشكل حاد، بحسب مقدار ما يفيض. للاستخدام المحلي لنماذج LLM نقترح 12 GB حداً أدنى عملياً و16 GB لمتسع أكبر.
+- ليس بكامل السرعة. حتى RTX 3090 (24 GB) لا تستطيع تخزين 70B Q4 (نحو 43 GB) بالكامل في VRAM. يمكنك استخدام التفريغ إلى CPU مع llama.cpp لتقسيم النموذج بين VRAM وRAM النظام، لكن التوليد حينها يجري بسرعة أقل بكثير من نموذج يتسع في VRAM، ما يجعل الاستخدام التفاعلي غير عملي. لتشغيل نماذج 70B على GPU، تحتا
+- A VRAM da GPU determina quais modelos de IA você consegue rodar. Uma GPU de 16 GB roda modelos 14B em Q4 com mais folga para contextos longos. Uma GPU de 24 GB (como uma RTX 3090 de segunda mão) roda modelos da classe 30B em Q4. Com 8 GB, conte com modelos 7B–8B em Q4.
+- A tabela mostra VRAM, preço e capacidade de modelo; a PromptQuorum não fez benchmark destas placas. Os preços usados da RTX 3060 e da Arc B580 são medianas de venda do [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); o 
+- Requisitos de VRAM: o modelo 7B precisa de ~4–5 GB (Q4) ou ~7–8 GB (Q8); o modelo 14B precisa de ~9–10 GB (Q4) ou ~16 GB (Q8); o modelo 30B precisa de ~18–20 GB (Q4); o modelo 70B precisa de ~43 GB (Q4).
+- Modelo 13B em Q4: [cerca de 7,4 GB no Ollama](https://ollama.com/library/llama2:13b) — cabe em todas as GPUs desta lista
+- Modelo 30B em Q4: ~19 GB de VRAM — requer 24 GB (RTX 3090 de segunda mão)
+- Modelo 70B em Q4: [cerca de 43 GB no Ollama](https://ollama.com/library/llama3.3:70b) — exige duas GPUs ou offload para CPU
+- O consumo da GPU determina qual fonte de alimentação e gabinete você precisa. Confira a potência de fonte e os conectores recomendados pelo fabricante para o seu modelo exato.
+- RTX 3060 12GB: 170 W; a [NVIDIA indica](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) fonte de sistema de 550 W e um conector de 8 pinos; placas de parceiras podem variar
+- RX 7800 XT 16GB: 263 W; a [AMD indica](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) fonte de pelo menos 700 W e dois conectores de 8 pinos; placas de parceiras podem variar
+- 8 GB bastam para modelos 7B e 8B em Q4, mas não para manter um modelo 14B inteiro na VRAM. Um 14B em Q4 ocupa cerca de 9,3 GB no Ollama, então parte dele roda na CPU e a velocidade normalmente cai de forma acentuada, dependendo de quanto transborda. Para usar LLMs localmente, sugerimos 12 GB como mí
+- Não em velocidade plena. Mesmo a RTX 3090 (24 GB) não consegue armazenar 70B Q4 (cerca de 43 GB) inteiramente na VRAM. Você pode usar offload para CPU com o llama.cpp para dividir o modelo entre VRAM e RAM do sistema, mas a geração fica muito abaixo da velocidade de um modelo que cabe na VRAM, o que
+- 8 GB bastam para modelos 7B e 8B em Q4, mas não para manter um modelo 14B inteiro na VRAM. Um 14B em Q4 ocupa cerca de 9,3 GB no Ollama, então parte dele roda na CPU e a velocidade normalmente cai de forma acentuada, dependendo de quanto transborda. Para usar LLMs localmente, sugerimos 12 GB como mí
+- Não em velocidade plena. Mesmo a RTX 3090 (24 GB) não consegue armazenar 70B Q4 (cerca de 43 GB) inteiramente na VRAM. Você pode usar offload para CPU com o llama.cpp para dividir o modelo entre VRAM e RAM do sistema, mas a geração fica muito abaixo da velocidade de um modelo que cabe na VRAM, o que
+- VRAM bestimmt, welche KI-Modelle du lokal ausführen kannst. 16 GB reichen für 14B-Modelle in Q4 mit mehr Platz für längeren Kontext. 24 GB (gebrauchte RTX 3090) ermöglichen 30B-Modelle. Mit 8 GB solltest du mit 7B- bis 8B-Modellen in Q4 planen.
+- Die Tabelle zeigt VRAM, Preis und Modellkapazität; PromptQuorum hat diese Karten nicht gebenchmarkt. Die Gebrauchtpreise zu RTX 3060 und Arc B580 sind Verkaufsmediane von [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a);
+- VRAM-Anforderungen: 7B-Modell benötigt ~4–5 GB (Q4) oder ~7–8 GB (Q8); 14B-Modell benötigt ~9–10 GB (Q4) oder ~16 GB (Q8); 30B-Modell benötigt ~18–20 GB (Q4); 70B-Modell benötigt ~43 GB (Q4).
+- 13B-Modell mit Q4: [rund 7,4 GB bei Ollama](https://ollama.com/library/llama2:13b) — passt auf alle GPUs dieser Liste
+- 30B-Modell mit Q4: ~19 GB VRAM — braucht für komfortables Arbeiten eine 24-GB-Karte, etwa eine gebrauchte RTX 3090
+- 70B-Modell mit Q4: [rund 43 GB bei Ollama](https://ollama.com/library/llama3.3:70b) — erfordert zwei GPUs oder CPU-Offloading
+- Der Stromverbrauch der GPU bestimmt, welches Netzteil und Gehäuse nötig sind. Empfohlene Netzteilleistung und Anschlüsse laut Hersteller für das genaue Modell prüfen.
+- RTX 3060 12GB: 170 W; [NVIDIA nennt](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) 550 W Systemleistung und einen 8-Pin-Anschluss; Partnerkarten können abweichen
+- RX 7800 XT 16GB: 263 W; [AMD nennt](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) mindestens ein 700-W-Netzteil und zwei 8-Pin-Anschlüsse; Partnerkarten können abweichen
+- 8 GB reichen für 7B- und 8B-Modelle in Q4, aber nicht, um ein 14B-Modell vollständig im VRAM zu halten. Ein 14B-Modell in Q4 belegt bei Ollama rund 9,3 GB, ein Teil läuft also auf der CPU, und die Geschwindigkeit sinkt typischerweise stark, je nachdem, wie viel überläuft. Für lokale LLMs empfehlen w
+- Nicht mit voller Geschwindigkeit. Selbst die RTX 3090 (24 GB) kann 70B Q4 (rund 43 GB) nicht vollständig im VRAM unterbringen. Mit CPU-Offloading über llama.cpp lässt sich das Modell zwischen GPU-VRAM und System-RAM aufteilen, aber die Erzeugung läuft dann weit unter der Geschwindigkeit eines Modell
+- 8 GB reichen für 7B- und 8B-Modelle in Q4, aber nicht, um ein 14B-Modell vollständig im VRAM zu halten. Ein 14B-Modell in Q4 belegt bei Ollama rund 9,3 GB, ein Teil läuft also auf der CPU, und die Geschwindigkeit sinkt typischerweise stark, je nachdem, wie viel überläuft. Für lokale LLMs empfehlen w
+- Nicht mit voller Geschwindigkeit. Selbst die RTX 3090 (24 GB) kann 70B Q4 (rund 43 GB) nicht vollständig im VRAM unterbringen. Mit CPU-Offloading über llama.cpp lässt sich das Modell zwischen GPU-VRAM und System-RAM aufteilen, aber die Erzeugung läuft dann weit unter der Geschwindigkeit eines Modell
+- Le VRAM de la GPU détermine quels modèles d\'IA vous pouvez faire tourner. 16 Go suffisent pour les modèles 14B en Q4 avec plus de marge pour un long contexte. 24 Go (RTX 3090 occasion) permettent les modèles 30B. Avec 8 Go, prévoyez des modèles 7B à 8B en Q4.
+- Le tableau indique la VRAM, le prix et la capacité de modèle ; PromptQuorum n’a pas testé ces cartes. Les prix d’occasion de la RTX 3060 et de l’Arc B580 sont des médianes de vente de [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-s
+- Besoins en VRAM : un modèle 7B nécessite ~4–5 Go (Q4) ou ~7–8 Go (Q8) ; un modèle 14B nécessite ~9–10 Go (Q4) ou ~16 Go (Q8) ; un modèle 30B nécessite ~18–20 Go (Q4) ; un modèle 70B nécessite ~43 Go (Q4).
+- Modèle 13B en Q4 : [environ 7,4 Go dans Ollama](https://ollama.com/library/llama2:13b) — convient à toutes les GPU de cette liste
+- Modèle 30B en Q4 : ~19 Go de VRAM — une carte de 24 Go, comme une RTX 3090 d\'occasion, est nécessaire pour être à l\'aise
+- Modèle 70B en Q4 : [environ 43 Go dans Ollama](https://ollama.com/library/llama3.3:70b) — nécessite deux GPU ou un offloading CPU
+- La consommation de la GPU détermine l\'alimentation et le boîtier nécessaires. Vérifiez la puissance d\'alimentation et les connecteurs recommandés par le fabricant pour votre modèle exact.
+- RTX 3060 12 Go : 170 W ; [NVIDIA indique](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) une puissance système de 550 W et un connecteur 8 broches ; les cartes partenaires peuvent différer
+- RX 7800 XT 16 Go : 263 W ; [AMD indique](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) une alimentation d’au moins 700 W et deux connecteurs 8 broches ; les cartes partenaires peuvent différer
+- 8 Go suffisent pour les modèles 7B et 8B en Q4, mais pas pour garder un modèle 14B entièrement en VRAM. Un 14B en Q4 occupe environ 9,3 Go dans Ollama : une partie tourne donc sur le CPU et la vitesse chute généralement fortement, selon la part qui déborde. Pour utiliser des LLM en local, nous conse
+- Pas à pleine vitesse. Même la RTX 3090 (24 Go) ne peut pas contenir 70B Q4 (environ 43 Go) entièrement en VRAM. Vous pouvez utiliser l\'offloading CPU avec llama.cpp pour répartir le modèle entre la VRAM et la RAM système, mais la génération tourne alors bien en dessous de la vitesse d\'un modèle qu
+- 8 Go suffisent pour les modèles 7B et 8B en Q4, mais pas pour garder un modèle 14B entièrement en VRAM. Un 14B en Q4 occupe environ 9,3 Go dans Ollama : une partie tourne donc sur le CPU et la vitesse chute généralement fortement, selon la part qui déborde. Pour utiliser des LLM en local, nous conse
+- Pas à pleine vitesse. Même la RTX 3090 (24 Go) ne peut pas contenir 70B Q4 (environ 43 Go) entièrement en VRAM. Vous pouvez utiliser l\'offloading CPU avec llama.cpp pour répartir le modèle entre la VRAM et la RAM système, mais la génération tourne alors bien en dessous de la vitesse d\'un modèle qu
+- GPU VRAMはどのAIモデルをローカルで実行できるかを決定します。16GBならQ4の14Bモデルを長めのコンテキストにも余裕を持って使えます。24GB（中古RTX 3090）で30Bモデル対応。8GBなら、Q4の7B〜8Bモデルが目安です。
+- 表はVRAM、価格、モデル容量を示します。PromptQuorumはこれらのカードをベンチマークしていません。RTX 3060とArc B580の中古価格は[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)の成約中央値、RX 7800 XTは[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)が
+- VRAM要件：7Bモデルは約4〜5GB（Q4）または約7〜8GB（Q8）；14Bモデルは約9〜10GB（Q4）または約16GB（Q8）；30Bモデルは約18〜20GB（Q4）；70Bモデルは約43GB（Q4）が必要です。
+- VRAMはAIモデル用のRAMのようなものと考えてください。高速な推論には、モデル全体がVRAMに収まる必要があります。CPU RAMに溢れる場合（「オフロード」と呼ばれます）、速度は大幅に低下します（溢れる量によって異なります）。Q4量子化はQ8と比べてサイズを約40〜50%削減し、品質への影響はわずかです。
+- 13BモデルのQ4：[Ollamaで約7.4GB](https://ollama.com/library/llama2:13b)——このリストのすべてのGPUに収まります
+- 30BモデルのQ4：約19GB VRAM——余裕を持って使うには中古RTX 3090などの24GBカードが必要
+- 70BモデルのQ4：[Ollamaで約43GB](https://ollama.com/library/llama3.3:70b)——GPU2枚またはCPUオフロードが必要
+- GPUの消費電力によって必要な電源とケースが決まります。必要な電源容量とコネクタは、お使いのモデルについてメーカーの推奨を確認してください。
+- RTX 3060 12GB：170W；[NVIDIAの仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)ではシステム電源550W、8ピンコネクタ1本；他社製カードは異なる場合があります
+- RX 7800 XT 16GB：263W；[AMDの仕様](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)では700W以上の電源と8ピンコネクタ2本；他社製カードは異なる場合があります
+- 8GBあればQ4の7B・8Bモデルには十分ですが、14BモデルをすべてVRAMに収めることはできません。Q4の14BはOllamaで約9.3GBあるため、一部がCPUで処理され、溢れる量に応じて速度は大幅に低下するのが一般的です。ローカルLLM利用では、実用上の最低ラインとして12GB、余裕を持つなら16GBをおすすめします。
+- フル速度では不可能です。RTX 3090（24GB）でさえ、70B Q4（約43GB）を完全にVRAMに収めることはできません。llama.cppのCPUオフロードを使えばGPU VRAMとシステムRAMにモデルを分割できますが、その場合の生成速度はVRAMに収まるモデルを大きく下回り、対話的な用途には実用的ではありません。70Bモデルは、24GBカード2枚（RTX 3090×2枚で計48GB）またはクラウド推論で動かすのが現実的です。
+- 8GBあればQ4の7B・8Bモデルには十分ですが、14BモデルをすべてVRAMに収めることはできません。Q4の14BはOllamaで約9.3GBあるため、一部がCPUで処理され、溢れる量に応じて速度は大幅に低下するのが一般的です。ローカルLLM利用では、実用上の最低ラインとして12GB、余裕を持つなら16GBをおすすめします。
+- フル速度では不可能です。RTX 3090（24GB）でさえ、70B Q4（約43GB）を完全にVRAMに収めることはできません。llama.cppのCPUオフロードを使えばGPU VRAMとシステムRAMにモデルを分割できますが、その場合の生成速度はVRAMに収まるモデルを大きく下回り、対話的な用途には実用的ではありません。70Bモデルは、24GBカード2枚（RTX 3090×2枚で計48GB）またはクラウド推論で動かすのが現実的です。
+- GPU显存决定了你能在本地运行哪些AI模型。16GB显存可运行Q4的14B模型，并为更长上下文留出余量。24GB（二手RTX 3090）支持30B模型。8GB显存建议以Q4的7B–8B模型为主。
+- 下表列出显存、价格和模型容量；PromptQuorum未对这些显卡做基准测试。RTX 3060和Arc B580的二手价为[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)的成交中位数；RX 7800 XT为[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)引用的pcprice.watch不含
+- 显存需求：7B模型需要约4–5GB（Q4）或约7–8GB（Q8）；14B模型需要约9–10GB（Q4）或约16GB（Q8）；30B模型需要约18–20GB（Q4）；70B模型需要约43GB（Q4）。
+- 可以把显存理解为AI模型专用的内存。模型必须完全放入显存才能快速推理。如果溢出到CPU内存（称为"卸载"），速度通常会大幅下降，降幅往往很大，具体取决于溢出多少。Q4量化相比Q8体积约缩小40–50%，质量损失很小。
+- 13B模型Q4：[Ollama中约7.4GB](https://ollama.com/library/llama2:13b)——本榜单所有GPU均可运行
+- 30B模型Q4：约19GB显存——要轻松运行需要24GB显卡，如二手RTX 3090
+- 70B模型Q4：[Ollama中约43GB](https://ollama.com/library/llama3.3:70b)——需要双GPU或CPU卸载
+- GPU功耗决定了你需要的电源和机箱。具体电源功率和接口请以厂商对你所购型号的推荐为准。
+- RTX 3060 12GB：170W；[NVIDIA规格](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)要求系统电源550W、一个8针接口；第三方显卡可能不同
+- RX 7800 XT 16GB：263W；[AMD规格](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)建议至少700W电源、两个8针接口；第三方显卡可能不同
+- 8GB显存足够运行Q4的7B和8B模型，但无法把14B模型完全装入显存。Q4的14B模型在Ollama中约9.3GB，因此会有一部分在CPU上运行，速度通常大幅下降，具体取决于溢出多少。本地运行大模型，本站建议以12GB为实用最低配置，16GB则更从容。
+- 无法流畅运行。即使是RTX 3090（24GB）也无法将70B Q4（约43GB）完全装入显存。用llama.cpp进行CPU卸载可以分割模型，但此时生成速度远低于完全放进显存的模型，交互使用并不实用。在GPU上运行70B模型需要两张24GB显卡（如2×RTX 3090共48GB）或云推理服务。
+- 8GB显存足够运行Q4的7B和8B模型，但无法把14B模型完全装入显存。Q4的14B模型在Ollama中约9.3GB，因此会有一部分在CPU上运行，速度通常大幅下降，具体取决于溢出多少。本地运行大模型，本站建议以12GB为实用最低配置，16GB则更从容。
+- 无法流畅运行。即使是RTX 3090（24GB）也无法将70B Q4（约43GB）完全装入显存。用llama.cpp进行CPU卸载可以分割模型，但此时生成速度远低于完全放进显存的模型，交互使用并不实用。在GPU上运行70B模型需要两张24GB显卡（如2×RTX 3090共48GB）或云推理服务。
+- GPU VRAM은 어떤 AI 모델을 실행할 수 있는지 결정합니다. 16GB GPU는 14B 모델을 Q4로 실행하면서 긴 컨텍스트에 쓸 여유가 더 있습니다. 24GB GPU(중고 RTX 3090 등)는 30B급 모델을 Q4로 실행합니다. 8GB라면 Q4 기준 7B–8B 모델을 염두에 두세요.
+- 표는 VRAM, 가격, 모델 용량을 보여 줍니다. PromptQuorum은 이 카드들을 벤치마크하지 않았습니다. RTX 3060과 Arc B580의 중고 가격은 [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)의 체결 중앙값이고, RX 7800 XT는 [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying
+- VRAM 요구량: 7B 모델은 약 4~5GB(Q4) 또는 약 7~8GB(Q8); 14B 모델은 약 9~10GB(Q4) 또는 약 16GB(Q8); 30B 모델은 약 18~20GB(Q4); 70B 모델은 약 43GB(Q4)가 필요합니다.
+- VRAM을 AI 모델용 RAM으로 생각하십시오. 빠른 추론을 위해 모델 전체가 VRAM에 들어가야 합니다. 시스템 RAM으로 넘치면(이를 "오프로딩"이라 함) 속도가 보통 크게 떨어지며, 그 폭은 넘치는 양에 따라 달라집니다. Q4 양자화는 약간의 품질 손실로 Q8 대비 크기를 약 40~50% 줄입니다.
+- 13B 모델 Q4: [Ollama 기준 약 7.4GB](https://ollama.com/library/llama2:13b) — 이 목록의 모든 GPU에 맞음
+- 30B 모델 Q4: 약 19GB VRAM — 24GB 필요 (중고 RTX 3090)
+- 70B 모델 Q4: [Ollama 기준 약 43GB](https://ollama.com/library/llama3.3:70b) — GPU 2개 또는 CPU 오프로딩 필요
+- GPU 소비 전력은 필요한 파워서플라이와 케이스를 결정합니다. 필요한 파워서플라이 용량과 커넥터는 사용하시는 모델에 대한 제조사 권장 사항을 확인하십시오.
+- RTX 3060 12GB: 170W; [NVIDIA 사양](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)은 시스템 전원 550W와 8핀 커넥터 1개; 파트너사 카드는 다를 수 있음
+- RX 7800 XT 16GB: 263W; [AMD 사양](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)은 최소 700W 파워서플라이와 8핀 커넥터 2개; 파트너사 카드는 다를 수 있음
+- 8GB는 Q4 기준 7B·8B 모델에는 충분하지만, 14B 모델을 VRAM에 전부 올리기에는 부족합니다. Q4 14B 모델은 Ollama에서 약 9.3GB이므로 일부가 CPU에서 처리되며, 넘치는 양에 따라 속도가 보통 크게 떨어집니다. 로컬 LLM 용도로는 실용적인 최소 사양으로 12GB, 여유를 원하면 16GB를 권합니다.
+- 전체 속도로는 불가능합니다. RTX 3090(24GB)조차 70B Q4(약 43GB)를 VRAM에 완전히 담을 수 없습니다. llama.cpp의 CPU 오프로드로 모델을 GPU VRAM과 시스템 RAM에 나눌 수 있지만, 이 경우 생성 속도가 VRAM에 완전히 올린 모델보다 크게 낮아 대화형 사용에는 실용적이지 않습니다. GPU에서 70B 모델을 실행하려면 24GB 카드 2장(RTX 3090 ×2, 48GB 합산) 또는 클라우드 추론이 필요합니다.
+- 8GB는 Q4 기준 7B·8B 모델에는 충분하지만, 14B 모델을 VRAM에 전부 올리기에는 부족합니다. Q4 14B 모델은 Ollama에서 약 9.3GB이므로 일부가 CPU에서 처리되며, 넘치는 양에 따라 속도가 보통 크게 떨어집니다. 로컬 LLM 용도로는 실용적인 최소 사양으로 12GB, 여유를 원하면 16GB를 권합니다.
+- 전체 속도로는 불가능합니다. RTX 3090(24GB)조차 70B Q4(약 43GB)를 VRAM에 완전히 담을 수 없습니다. llama.cpp의 CPU 오프로드로 모델을 GPU VRAM과 시스템 RAM에 나눌 수 있지만, 이 경우 생성 속도가 VRAM에 완전히 올린 모델보다 크게 낮아 대화형 사용에는 실용적이지 않습니다. GPU에서 70B 모델을 실행하려면 24GB 카드 2장(RTX 3090 ×2, 48GB 합산) 또는 클라우드 추론이 필요합니다.
