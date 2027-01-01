@@ -53,6 +53,7 @@ export interface AboutCopy {
   beliefs: [LeadRest, LeadRest, LeadRest, LeadRest, LeadRest]
   believeClosing: string
   believeItalic: string
+  believeScope: string // what else the site covers besides local AI
 
   // Ecosystem
   ecosystemH2: string
@@ -88,6 +89,9 @@ export interface AboutCopy {
   partAcademyOneLiner: string
   partAcademyBody: string
   partAcademyConnects: string
+  sharedH3: string
+  sharedLead: string
+  sharedList: [string, string, string, string, string]
   ctaOpenDirectory: string
   ctaReadGuides: string
   ctaAboutApp: string
@@ -112,6 +116,13 @@ export interface AboutCopy {
   neutralH2: string
   neutralLead: string
   neutral: [LeadRest, LeadRest, LeadRest, LeadRest, LeadRest, LeadRest, LeadRest]
+  factsH3: string
+  factsLabels: [string, string, string, string, string] // apps, articles, languages, maker entries, hands-on tests
+
+  // For app makers
+  makersH2: string
+  makersLead: string
+  makersList: [LeadRest, LeadRest, LeadRest]
 
   // Languages
   languagesH2: string
@@ -121,11 +132,10 @@ export interface AboutCopy {
 
   // MCP
   mcpH2: string
-  mcpLead: string
+  mcpIntro: string
   mcpFirstClaim: string
   mcpBenefit: string
   mcpExample: string // one concrete worked example of an assistant querying PromptQuorum to recommend an app
-  mcpBullets: [string, string, string, string]
   mcpEndpointLabel: string
   mcpEndpointNote: string
   mcpManifestLabel: string
@@ -151,7 +161,7 @@ export interface AboutCopy {
   // Roadmap
   roadmapH2: string
   roadmapLead: string
-  roadmap: [LeadRest, LeadRest, LeadRest, LeadRest]
+  roadmap: [LeadRest, LeadRest, LeadRest, LeadRest, LeadRest, LeadRest]
   roadmapClosing: string
 
   // Get involved
@@ -164,12 +174,6 @@ export interface AboutCopy {
   // Academy
   academyH2: string
   academyLead: string
-  academyIdeaH3: string
-  academyIdea: string
-  academyHowH3: string
-  academySteps: [LeadRest, LeadRest, LeadRest, LeadRest, LeadRest, LeadRest]
-  academyPrinciplesH3: string
-  academyPrinciples: [LeadRest, LeadRest, LeadRest, LeadRest]
   academyHonest: string
   ctaAcademy: string
 
