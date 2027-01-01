@@ -1230,7 +1230,6 @@ const HUB_THEMES: Array<{
       'twinny-review',
       'windsurf-review',
       'bodega-one-code-review',
-      'atlarix-review',
       't3-code-review',
       'local-llm-code-development-compared',
       'best-local-ai-workflow-builders-open-source',

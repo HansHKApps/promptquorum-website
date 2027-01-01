@@ -147842,6 +147842,30 @@
     }
   },
   {
+    "id": "15cf2449-fa0a-4e12-b07d-31e1d23e7e09",
+    "slug": "/power-local-llm/atlarix-review",
+    "date": "2027-01-01T11:24:46.958Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atlarix Review: A Free Local AI Coding Agent for Devs",
+        "new": "Atlarix Review: A Cloud AI Agent with Local Roots"
+      }
+    ],
+    "reason": "Atlarix went cloud-only (v16.0.0); title and meta corrected",
+    "queries": [
+      "atlarix"
+    ],
+    "baseline": {
+      "position": 6.65,
+      "impressions": 282,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "506ac65c-f82a-496f-875e-8562c1a6c1dc",
     "slug": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "date": "2027-01-01T11:18:09.465Z",
