@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIでMacを操作するエージェントおすすめ8選：Macアプリの画面を見てクリック・入力',
-  seoTitle: 'ローカルAIでMacを操作するエージェントおすすめ8選',
-  metaDescription: 'ローカルAIでMacの画面を見てクリック・入力するエージェント8選。Peekaboo、localdive、CoWork OS、Vegaflowなど。macOSバージョン、チップ、権限、ライセンスを比較。',
-  twitterDescription: 'Macを操作できるローカルAIエージェントはどれか。Macアプリの画面を見てクリック・入力する8つを、macOSバージョン、チップ、権限別に紹介します。情報はアプリの記録と各開発元の公式ドキュメントに基づきます。',
-  intro: 'ローカルAIエージェントにMacの画面を見せてクリックさせる主な方法は、{app:peekaboo}、{app:localdive}、{app:cowork-os}、{app:openskydive}、{app:vegaflow}、{app:lobsterai}、{app:cua}、{app:deskdive}の8つのアプリでカバーできます。このリストは、画面・ポインタ・キーボードを使ってMacを人と同じように操作するエージェントが対象です。全OS向けは[PC・ブラウザ操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)、複数ステップの作業を任せる一般的なエージェントは[Mac向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-mac)をご覧ください。プラットフォーム、ライセンス、価格、最終更新は各アプリのディレクトリ記録に基づき、末尾の表にはPC・ブラウザ操作エージェントに分類されたMac対応アプリ{N}件をすべて載せています。',
+  title: 'ローカルAIでMacを操作するエージェントおすすめ9選：Macアプリの画面を見てクリック・入力',
+  seoTitle: 'ローカルAIでMacを操作するエージェントおすすめ9選',
+  metaDescription: 'ローカルAIでMacの画面を見てクリック・入力するエージェント9選。Peekaboo、localdive、CoWork OS、Vegaflowなど。macOSバージョン、チップ、権限、ライセンスを比較。',
+  twitterDescription: 'Macを操作できるローカルAIエージェントはどれか。Macアプリの画面を見てクリック・入力する9つを、macOSバージョン、チップ、権限別に紹介します。情報はアプリの記録と各開発元の公式ドキュメントに基づきます。',
+  intro: 'ローカルAIエージェントにMacの画面を見せてクリックさせる主な方法は、{app:voik}、{app:peekaboo}、{app:localdive}、{app:cowork-os}、{app:openskydive}、{app:vegaflow}、{app:lobsterai}、{app:cua}、{app:deskdive}の9つのアプリでカバーできます。このリストは、画面・ポインタ・キーボードを使ってMacを人と同じように操作するエージェントが対象です。全OS向けは[PC・ブラウザ操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)、複数ステップの作業を任せる一般的なエージェントは[Mac向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-mac)をご覧ください。プラットフォーム、ライセンス、価格、最終更新は各アプリのディレクトリ記録に基づき、末尾の表にはPC・ブラウザ操作エージェントに分類されたMac対応アプリ{N}件をすべて載せています。',
   audience: 'ローカルAIエージェントにMacの画面を見せ、他のアプリでクリックや入力をさせたい方で、各アプリのmacOSバージョン、チップ、権限、承認設定を知りたい方',
   readTime: '9分で読める',
   primaryTerm: 'ローカルAIでMacを操作するエージェント',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '自分のエージェントを持ち込むかアプリを使うか、macOSバージョン・チップ・権限、実行前の確認の取り方で選んだ8つのMac向けエージェントです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: '自分のエージェントを持ち込むかアプリを使うか、macOSバージョン・チップ・権限、実行前の確認の取り方で選んだ9つのMac向けエージェントです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'コンピューター操作エージェントは、画面やウィンドウのアクセシビリティ情報を見て何をするか判断し、ポインタを動かして入力を代行します。Macでは画面収録やアクセシビリティなどの権限が必要で、システム設定で許可します。ここでの「ローカル」は、エージェントのソフトがお使いのMac上で動くという意味で、問い合わせ先のモデルはMac上でもホスト型サービスでもあり得ます。「動作環境」列を確認してください。',
     items: [
       'すでに使っているコーディングエージェント向け：{app:peekaboo}（Mac専用）または{app:cua}（バックグラウンド操作、開発者向け）。{app:deskdive}はAppleシリコンとIntelのビルドがあります。',
       'できあいのアシスタント：{app:localdive}（音声とテキスト、ローカルOllamaモデル）、{app:cowork-os}（承認プロファイル）、{app:openskydive}（アルファ版）、{app:lobsterai}。',
       'Appleシリコン上のmacOS 26でデバイス上のモデルを内蔵：{app:vegaflow}。',
       '権限：開発元が最もよく挙げるのは画面収録とアクセシビリティです。開発元のページから入れたアプリにだけ許可し、まずテスト用アカウントで試してください。',
+      '自分のOllamaモデルやクラウドキーで、音声でアプリを操作：{app:voik}（クローズドソース、7日後は有料）。',
       'ブラウザ専用エージェント、一般的なタスクエージェント、MCPサーバーは別リストです：[PC・ブラウザ操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)、[Mac向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-mac)、[Mac向けMCPサーバーのリスト](/power-local-llm/best-local-mcp-servers-for-mac)をご覧ください。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**承認プロファイルとMacアプリのバックグラウンド操作があるデスクトップアプリ：**{app:cowork-os}。**話すか入力して任せるアルファ版で、クリックごとに確認する設定がある：**{app:openskydive}。',
       '**Appleシリコン上のmacOS 26で、デバイス上のモデルを内蔵：**{app:vegaflow}。',
       '**ブラウザだけ：**[PC・ブラウザ操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)にブラウザ向けの候補があり、Chrome・Edge向けの無料の選択肢は{app:nanobrowser}です。',
+      '**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**{app:voik}。',
       '**別の作業や別のOS：**[PC・ブラウザ操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)は全OSを扱い、[ターミナルのコーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)と[Mac向けパーソナルアシスタント](/power-local-llm/best-local-ai-personal-assistants-for-mac)のリストもあります。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**DeskDiveはMITまたはApache-2.0のオープンソースのRust製ツールで、モデルやコーディングエージェントが画面を見て、macOS、Windows、Linuxでマウスとキーボードを操作できます。** [README](https://github.com/lymvista/DeskDive)にはAppleシリコンとIntelのアーカイブ、インストールスクリプト、画面収録とアクセシビリティの権限が挙げられ、バックエンドとしてOllamaが記載されています。標準モードでは、危険な手順はローカルの確認プロンプトでのクリックを待ち、MCPツールはこれを承認できません。',
       skip: '署名済みのアプリが欲しい場合は向きません。READMEによるとmacOSビルドは未署名でまだ公証されておらず、チェックサムの確認と隔離属性の解除を自分で行うよう求めています。モデルは付属しないため自分で接続する必要があり、READMEによるとマウスを動かすかキーを押すと自動操作が一時停止します。',
     },
+    {
+      slug: 'voik',
+      role: '自分のOllamaモデルやクラウドキーで使える音声エージェント',
+      bestFor: '音声操作、自分のモデルやキー',
+      why: '**Voikは、Apple siliconのmacOS 14以降向けのクローズドソース音声エージェントで、頼むとアプリを開き、クリックと入力を行います。**[公式サイト](https://voik.app/)によると、Voikのプラン、自分のクラウドキー、またはOllamaなどの互換プログラムのローカルモデルを使え、送信・削除・公開の前に確認する設計です。',
+      skip: '無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を読むとアプリ単位で、列を読むと項目単位で比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録に基づきます。',
   },
   how: {
@@ -146,11 +155,11 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'Macを操作するローカルAIエージェントのおすすめは？', a: '誰がクリックするかと、お使いのMacで変わります。Peekabooはすでに使っているコーディングエージェント向け、localdiveはローカルOllamaモデルを軸にした音声・テキストアシスタント、CoWork OSとopenSkydiveはデスクトップアプリ、Vegaflowはモデル内蔵でmacOS 26向けの音声エージェントで、DeskDiveとLobsterAIはIntel向けビルドを挙げています。それぞれの理由は上の候補をご覧ください。' },
-      { q: 'これらのエージェントにはどのmacOS権限が必要ですか？', a: 'Peekaboo、localdive、Cua Driver、DeskDive、openSkydiveは画面収録（Peekabooのガイドは、macOS 15以降では「画面とシステムオーディオの収録」と表記しています）とアクセシビリティを挙げています。localdiveは音声用にマイクも挙げ、Peekabooはバックグラウンドのキーボード入力用にオプションの「Event Synthesizing」権限を挙げています。VegaflowのサイトとCoWork OSのREADMEは権限を挙げていないため、初回起動時の確認画面を読み、開発元のページから入れたアプリにだけ許可してください。' },
+      { q: 'これらのエージェントにはどのmacOS権限が必要ですか？', a: 'Peekaboo、localdive、Cua Driver、DeskDive、openSkydiveは画面収録（Peekabooのガイドは、macOS 15以降では「画面とシステムオーディオの収録」と表記しています）とアクセシビリティを挙げています。localdiveは音声用にマイクも挙げ、Peekabooはバックグラウンドのキーボード入力用にオプションの「Event Synthesizing」権限を挙げています。VegaflowのサイトとCoWork OSのREADMEは権限を挙げていないため、初回起動時の確認画面を読み、開発元のページから入れたアプリにだけ許可してください。Voikの公式サイトはマイク、音声認識、アクセシビリティを挙げています。' },
       { q: 'AIエージェントにMacを操作させても安全ですか？', a: 'アプリ、付与する権限、設定によって変わり、どのアプリもリスクをなくせません。エージェントは見えるアカウントやアプリの中で動くことができ、画面上のテキストが誘導を試みることもあります。テスト用アカウントや別ユーザーを使い、タスクに必要な権限だけを付与し、承認ステップをオンのままにして、代えのきかないものはバックアップしてください。これは開発元のドキュメントに基づく一般的な注意点でありセキュリティ上の助言ではなく、PromptQuorumは各候補の挙動をテストしていません。' },
-      { q: 'Intel搭載Macでも動きますか？', a: '一部は動きます。DeskDiveはAppleシリコンとIntelのアーカイブを挙げ、LobsterAIのREADMEはAppleシリコンとIntelのmacOS 13以降を挙げています。CoWork OSはMac用インストーラーはAppleシリコン向けで、Node.js 24のnpmインストールならIntel搭載Macも対象になると述べています。openSkydiveとVegaflowはAppleシリコンを挙げており、このリストのために読んだPeekabooとCua Driverのページはチップを挙げていないため、インストール前に確認してください。' },
+      { q: 'Intel搭載Macでも動きますか？', a: '一部は動きます。DeskDiveはAppleシリコンとIntelのアーカイブを挙げ、LobsterAIのREADMEはAppleシリコンとIntelのmacOS 13以降を挙げています。CoWork OSはMac用インストーラーはAppleシリコン向けで、Node.js 24のnpmインストールならIntel搭載Macも対象になると述べています。openSkydiveとVegaflowはAppleシリコンを挙げており、このリストのために読んだPeekabooとCua Driverのページはチップを挙げていないため、インストール前に確認してください。Voikの公式サイトが対応としているのはApple siliconのみです。' },
       { q: 'Macを使い続けている間に、エージェントはバックグラウンドで動けますか？', a: '3つの開発元が説明しています。Peekabooは対象アプリを特定できるときにバックグラウンド入力を使うと述べ、Cua Driverはアプリとシステムが対応する場合、バックグラウンド配信でポインタを動かさずフォーカスも奪わずに作業できると述べ、CoWork OSはmacOSで、そのアプリを使っている間は一時停止するバックグラウンド操作を説明しています。Cuaのドキュメントによれば前面にあるときだけ動くアプリもあり、このリストのために読んだほかのページにはバックグラウンドモードの説明がありません。' },
-      { q: 'どれが自分のMac上のモデルで動きますか？', a: 'localdiveの標準プロファイルはOllama経由、openSkydiveとCoWork OSはOllamaとLM Studio、DeskDiveはバックエンドとしてOllama、PeekabooのプロバイダーのドキュメントはOllamaとLM Studio、CuaにはOllamaまたはllama.cppのガイドがあり、Vegaflowはデバイス上のモデルを内蔵しています。LobsterAIのREADMEは、ローカルのOllamaやLM Studioのモデルを持ち込めると述べています。ローカルモデルには十分なメモリが必要で、openSkydiveのREADMEはメモリに余裕があれば64kのコンテキストを、Cuaのガイドは64K以上を勧めており、ホスト型モデルにはエージェントが見たものが届きます。' },
+      { q: 'どれが自分のMac上のモデルで動きますか？', a: 'localdiveの標準プロファイルはOllama経由、openSkydiveとCoWork OSはOllamaとLM Studio、DeskDiveはバックエンドとしてOllama、PeekabooのプロバイダーのドキュメントはOllamaとLM Studio、CuaにはOllamaまたはllama.cppのガイドがあり、Vegaflowはデバイス上のモデルを内蔵しています。LobsterAIのREADMEは、ローカルのOllamaやLM Studioのモデルを持ち込めると述べています。ローカルモデルには十分なメモリが必要で、openSkydiveのREADMEはメモリに余裕があれば64kのコンテキストを、Cuaのガイドは64K以上を勧めており、ホスト型モデルにはエージェントが見たものが届きます。Voikは公式サイトによると、Ollamaなどの互換プログラムでローカルモデルを利用できます。' },
       { q: 'コンピューター操作エージェントとブラウザエージェントの違いは？', a: 'ブラウザエージェントはWebページの中で動き、コンピューター操作エージェントは画面・ポインタ・キーボードであらゆるアプリを扱い、[Mac向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-mac)にあるような一般的なエージェントはファイル、シェル、連携したアカウントを使います。多くのアプリは複数をこなし、LobsterAIにはエージェントが操作できる内蔵ブラウザがあり、Cua Driverはネイティブアプリとブラウザの両方に対応します。ブラウザ専用のエージェントは[PC・ブラウザ操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)をご覧ください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。' },
     ],

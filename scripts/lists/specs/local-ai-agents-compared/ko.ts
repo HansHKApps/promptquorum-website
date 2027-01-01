@@ -120,9 +120,9 @@ export const copy: GuideCopy = {
   related: {
     title: '관련 글',
     items: [
-      '[로컬 AI 에이전트 추천 8선](/power-local-llm/best-local-ai-agents): 이유와 함께 여덟 가지를 추천하는 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
-      '[Mac용 로컬 AI 에이전트 추천 8선](/power-local-llm/best-local-ai-agents-for-mac): 시스템별로 자체 추천을 담은 별도 목록입니다.',
-      '[Windows용 로컬 AI 에이전트 추천 8선](/power-local-llm/best-local-ai-agents-for-windows): 시스템별로 자체 추천을 담은 별도 목록입니다.',
+      '[로컬 AI 에이전트 추천 9선](/power-local-llm/best-local-ai-agents): 이유와 함께 여덟 가지를 추천하는 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
+      '[Mac용 로컬 AI 에이전트 추천 9선](/power-local-llm/best-local-ai-agents-for-mac): 시스템별로 자체 추천을 담은 별도 목록입니다.',
+      '[Windows용 로컬 AI 에이전트 추천 9선](/power-local-llm/best-local-ai-agents-for-windows): 시스템별로 자체 추천을 담은 별도 목록입니다.',
       '[오픈소스 로컬 AI 에이전트 추천 8선](/power-local-llm/best-local-ai-agents-open-source): 자체 추천과 각 라이선스의 의미를 담은 별도 목록입니다.',
       '[로컬 AI 개인 비서 비교](/power-local-llm/local-ai-personal-assistants-compared): 메일, 일정, 메모, 채팅 채널을 다루는 비서에 대한 같은 형식의 비교입니다.',
       '[로컬 AI 컴퓨터 사용 에이전트 비교](/power-local-llm/local-ai-computer-use-agents-compared): 브라우저, 화면, 스마트폰을 조작하는 에이전트에 대한 같은 형식의 비교입니다.',

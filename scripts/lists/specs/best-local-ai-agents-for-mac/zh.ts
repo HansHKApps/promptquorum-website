@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 智能体推荐：8 款可在 Mac 上完成多步骤任务的应用',
-  seoTitle: 'Mac 本地 AI 智能体推荐：8 款可选应用与选择方法',
-  metaDescription: '8 款能在 Mac 上完成多步骤任务的本地 AI 智能体：Abu、Grux AI、Local、Coil、Cogitae 等。按芯片、安装方式、价格和许可证逐款说明。',
-  twitterDescription: 'Mac 上该选哪款本地 AI 智能体？按芯片、安装方式、价格、许可证以及开发者公开的审批与沙盒机制，对比 8 款应用。',
-  intro: '8 款应用覆盖了在 Mac 上让本地 AI 智能体完成多步骤任务的主要方式：{app:abu}、{app:grux-ai}、{app:local-by-base-compute}、{app:coil}、{app:cogitae}、{app:eigent}、{app:agenvoy} 和 {app:zeraix}。本榜单只收录在你的 Mac 上执行任务的智能体；覆盖所有设备的榜单见[本地 AI 智能体榜单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末表格列出了带“自主智能体”标签的全部 {N} 款 Mac 应用。',
+  title: 'Mac 本地 AI 智能体推荐：9 款可在 Mac 上完成多步骤任务的应用',
+  seoTitle: 'Mac 本地 AI 智能体推荐：9 款可选应用与选择方法',
+  metaDescription: '9 款能在 Mac 上完成多步骤任务的本地 AI 智能体：Abu、Grux AI、Local、Coil、Cogitae 等。按芯片、安装方式、价格和许可证逐款说明。',
+  twitterDescription: 'Mac 上该选哪款本地 AI 智能体？按芯片、安装方式、价格、许可证以及开发者公开的审批与沙盒机制，对比 9 款应用。',
+  intro: '9 款应用覆盖了在 Mac 上让本地 AI 智能体完成多步骤任务的主要方式：{app:voik}、{app:abu}、{app:grux-ai}、{app:local-by-base-compute}、{app:coil}、{app:cogitae}、{app:eigent}、{app:agenvoy} 和 {app:zeraix}。本榜单只收录在你的 Mac 上执行任务的智能体；覆盖所有设备的榜单见[本地 AI 智能体榜单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末表格列出了带“自主智能体”标签的全部 {N} 款 Mac 应用。',
   audience: '想在自己的 Mac 上运行能完成多步骤任务的智能体，并想了解每款应用的芯片要求、安装方式和权限的 Mac 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Mac 本地 AI 智能体',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 Mac 本地 AI 智能体按芯片、安装方式、价格和可自主行动的范围挑选，平台、价格和许可证读取自各应用的目录记录。',
+    one: '9 款 Mac 本地 AI 智能体按芯片、安装方式、价格和可自主行动的范围挑选，平台、价格和许可证读取自各应用的目录记录。',
     plain: '本地 AI 智能体接收一个目标，规划步骤，使用文件、shell 或浏览器等工具，并持续工作直到任务完成，这是聊天窗口做不到的。“本地”指应用在你自己的 Mac 上运行，并且可以使用你自己托管的模型。许多应用也提供云端托管模型，请查看“运行方式”一列。',
     items: [
       '带 macOS 沙盒的开源应用：{app:abu}。可撤销 shell 命令的免费 MIT 应用：{app:grux-ai}。',
       '在自己的 Mac 上运行开放模型：{app:local-by-base-compute}。Mac App Store 应用：{app:coil}。',
       '定时任务：{app:cogitae}。Apple 芯片和 Intel 都能用的智能体团队：{app:eigent}。',
       '带 macOS 沙盒的终端智能体：{app:agenvoy}。在 Apple 芯片上运行 GGUF 模型的工作区：{app:zeraix}。',
+      '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '连接真实文件或账号之前，请先阅读每款应用的审批和沙盒设置；编程智能体、浏览器智能体和手机助手是另外的用途，各有独立榜单。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**无需账号、在自己的 Mac 上运行开放模型，并把 Mac 的邮件、日历、备忘录和提醒事项作为连接器：**{app:local-by-base-compute}。',
       '**Mac App Store 和一次付费：**{app:coil}。**免费版、试用和付费许可证，用于定时运行的智能体：**{app:cogitae}。',
       '**能处理你的文件、浏览器和终端的智能体团队：**{app:eigent}。**在 Apple 芯片上下载并运行 GGUF 模型、带子智能体的免费开源工作区：**{app:zeraix}。',
+      '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
       '**其他用途或其他设备：**[Windows](/power-local-llm/best-local-ai-agents-for-windows) 和[开源](/power-local-llm/best-local-ai-agents-open-source)榜单、[电脑操作智能体](/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)以及[个人助手](/power-local-llm/best-local-ai-personal-assistants)。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Zeraix 是 Apache-2.0 许可的免费桌面工作区，可下载并在本地运行 GGUF 模型，并提供文件工具、终端命令、浏览器和子智能体。**其 [README](https://github.com/zeraix/zeraix) 列出 Apple 芯片上的 macOS 13 及更高版本，把 DMG 拖进“应用程序”即可安装，说本地核心不需要 Zeraix 账号，并提供四种审批模式：Default、Full trust、Manual approval 和 Plan mode。',
       skip: '如果你用的是 Intel Mac，就不要选它，README 没有提到 Intel。它建议 16 GB 或更多内存，并说审批模式只管理授权，不能替代沙盒隔离；云端模型、网页搜索和远程工具会把某项操作所需的数据发送给这些服务。',
     },
+    {
+      slug: 'voik',
+      role: '可用自己的 Ollama 模型或云端密钥的语音智能体',
+      bestFor: '语音控制，自带模型或密钥',
+      why: '**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。',
+      skip: '如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向读一行可比较单个应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -146,10 +155,10 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: 'Mac 上最好的本地 AI 智能体是哪款？', a: '取决于你的 Mac 芯片，以及你愿意让智能体自行做多少事。Abu 是带 macOS 沙盒并有 Intel 版本的开源之选，Grux AI 是面向 Apple 芯片、可撤销 shell 命令的免费应用，Coil 是一次付费的 Mac App Store 应用，Local 则是开发者称无需账号即可在你的 Mac 上运行开放模型的应用。上面的推荐给出了各自的理由。' },
-      { q: '这些本地 AI 智能体里，哪些能在 Intel Mac 上使用？', a: '据 README 和下载页面，Abu 和 Eigent 单独提供 Intel 版本；Cogitae 列出了 Intel Mac，但其更新日志把 MLX 模型标注为 Apple 芯片。Grux AI、Coil、Local 和 Zeraix 标注 Apple 芯片，Agenvoy 的 README 没有说明芯片，请到开发者页面确认你的 Mac 是否适用。' },
+      { q: '这些本地 AI 智能体里，哪些能在 Intel Mac 上使用？', a: '据 README 和下载页面，Abu 和 Eigent 单独提供 Intel 版本；Cogitae 列出了 Intel Mac，但其更新日志把 MLX 模型标注为 Apple 芯片。Grux AI、Coil、Local 和 Zeraix 标注 Apple 芯片，Agenvoy 的 README 没有说明芯片，请到开发者页面确认你的 Mac 是否适用。Voik 官网仅列出 Apple 芯片。' },
       { q: 'macOS 沙盒能防止本地 AI 智能体损坏我的文件吗？', a: '它可以限制损失，但没有哪款应用能消除风险。据开发者说明，Abu 用 Seatbelt 把 shell 命令的文件访问限制在工作区内，Agenvoy 在 sandbox-exec 下运行命令，除非你批准，否则网络关闭；PromptQuorum 没有检查过这些保护机制。Grux AI 描述的是撤销和日志；无论哪种情况都请备份。' },
-      { q: '这些 Mac 智能体里，哪些在 Mac 本机运行模型？', a: '有好几款可以。据开发者说明，Coil 在 Apple 芯片上运行开放权重模型，Local 在你的电脑上运行开放模型，Cogitae 在 Apple 芯片上运行 MLX 模型，Grux AI 通过 Ollama 运行本地模型，Zeraix 下载并运行 GGUF 模型，Abu、Agenvoy 和 Eigent 可以使用 Ollama。“运行方式”一列显示本地或混合，混合型智能体也可以使用托管模型。' },
-      { q: '这些 Mac 智能体里，哪些是免费且开源的？', a: 'Grux AI（MIT）、Abu（Apache-2.0）、Eigent（Apache-2.0）、Zeraix（Apache-2.0）和 Agenvoy（AGPL-3.0）公布了许可证，而 Local、Coil 和 Cogitae 是闭源的。Abu 和 Eigent 因有企业版和付费方案而被标为免费增值，据其页面，Coil 是一次付费的收费应用。限制和可选的付费部分请看各自的评测。' },
+      { q: '这些 Mac 智能体里，哪些在 Mac 本机运行模型？', a: '有好几款可以。据开发者说明，Coil 在 Apple 芯片上运行开放权重模型，Local 在你的电脑上运行开放模型，Cogitae 在 Apple 芯片上运行 MLX 模型，Grux AI 通过 Ollama 运行本地模型，Zeraix 下载并运行 GGUF 模型，Abu、Agenvoy 和 Eigent 可以使用 Ollama。“运行方式”一列显示本地或混合，混合型智能体也可以使用托管模型。Voik 官网称可通过 Ollama 或兼容程序使用本地模型。' },
+      { q: '这些 Mac 智能体里，哪些是免费且开源的？', a: 'Grux AI（MIT）、Abu（Apache-2.0）、Eigent（Apache-2.0）、Zeraix（Apache-2.0）和 Agenvoy（AGPL-3.0）公布了许可证，而 Local、Coil 和 Cogitae 是闭源的。Abu 和 Eigent 因有企业版和付费方案而被标为免费增值，据其页面，Coil 是一次付费的收费应用。限制和可选的付费部分请看各自的评测。Voik 为闭源软件，自带 AI 时免费 7 天后收费。' },
       { q: '这些本地 AI 智能体能在 Mac App Store 里下载吗？', a: 'Coil 的开发者页面把 Mac App Store 作为获取方式。为本榜单阅读的其他页面描述的是直接下载、DMG、Homebrew 或一行安装命令，Cogitae 的页面没有说明如何分发。商店页面会变化，请打开各推荐中链接的开发者页面查看当前的安装方式。' },
       { q: '写代码、浏览网页或充当个人助手的智能体在哪里？', a: '它们各有独立榜单。在终端里写代码的智能体见[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)，控制屏幕或浏览器的智能体见[电脑操作智能体榜单](/power-local-llm/best-local-computer-use-agents)，处理邮件和笔记的智能体见[个人助手榜单](/power-local-llm/best-local-ai-personal-assistants)。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的链接也不会带来佣金。' },
