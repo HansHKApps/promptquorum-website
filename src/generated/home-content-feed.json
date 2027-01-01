@@ -20413,6 +20413,168 @@
   },
   {
     "lang": "en",
+    "title": "Local Embedding Models for RAG (2026): 7 Models Compared",
+    "excerpt": "Local embedding models for RAG compared by dimensions, input length, languages, license and Ollama download size, with editorial picks for each use case.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale Einbettungsmodelle für RAG (2026): 7 Modelle im Vergleich",
+    "excerpt": "Lokale Einbettungsmodelle für RAG im Vergleich: Dimensionen, Eingabelänge, Sprachen, Lizenz und Ollama-Größe, mit redaktionellen Empfehlungen je Zweck.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/de/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Modèles d’embedding locaux pour le RAG (2026) : 7 modèles comparés",
+    "excerpt": "Modèles d’embedding locaux pour le RAG comparés : dimensions, longueur d’entrée, langues, licence et taille Ollama, avec des choix éditoriaux par usage.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/fr/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルRAG向け埋め込みモデル（2026年）：7モデル比較",
+    "excerpt": "ローカルRAG向け埋め込みモデルを次元、入力長、言語、ライセンス、Ollamaサイズで比較し、用途別の編集部の選定を紹介します。",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/ja/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 RAG 嵌入模型（2026）：7 款模型对比",
+    "excerpt": "按维度、输入长度、语言、许可证和 Ollama 大小对比本地 RAG 嵌入模型，并给出按用途划分的编辑推荐。",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/zh/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Modelos de embeddings locales para RAG (2026): 7 comparados",
+    "excerpt": "Modelos de embeddings locales para RAG comparados por dimensiones, longitud de entrada, idiomas, licencia y tamaño en Ollama, con elecciones editoriales.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/es/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Modelos de embeddings locais para RAG (2026): 7 comparados",
+    "excerpt": "Modelos de embeddings locais para RAG comparados por dimensões, entrada máxima, idiomas, licença e tamanho no Ollama, com escolhas editoriais por uso.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/pt/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "نماذج التضمين المحلية لـ RAG (2026): مقارنة 7 نماذج",
+    "excerpt": "مقارنة نماذج التضمين المحلية لـ RAG حسب الأبعاد وطول الإدخال واللغات والترخيص وحجم Ollama، مع اختيارات تحريرية لكل استخدام.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/ar/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 RAG용 임베딩 모델 (2026): 7개 모델 비교",
+    "excerpt": "로컬 RAG용 임베딩 모델을 차원, 입력 길이, 언어, 라이선스, Ollama 크기로 비교하고 용도별 편집부 추천을 제시합니다.",
+    "publishDate": "2026-05-07",
+    "dateModified": "2026-12-13",
+    "url": "/ko/power-local-llm/best-embedding-models-local-rag",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Graphics Card for Local LLMs: GPU Buying Guide 2026",
+    "excerpt": "Which graphics card for local LLMs? Ten GPUs compared on VRAM, speed, power and 2026 US asking prices, from the cheapest pick to the RTX 5090.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Grafikkarte für lokale LLMs: GPU-Kaufberatung 2026",
+    "excerpt": "Welche Grafikkarte für lokale LLMs? Zehn GPUs im Vergleich: VRAM, Tempo, Leistung, US-Angebotspreise 2026 – günstig bis RTX 5090, GPU-Bedarf je Modell.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleure carte graphique pour LLM locaux : guide GPU 2026",
+    "excerpt": "Quelle carte graphique pour LLM locaux ? Dix GPU comparés : VRAM, vitesse, conso et prix 2026, du moins cher au RTX 5090, avec les besoins GPU par modèle.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLM向けグラフィックカードの選び方：GPU購入ガイド2026",
+    "excerpt": "ローカルLLM向けGPUのおすすめは？10枚をVRAM・速度・消費電力・2026年の米国掲示価格で比較。最安の1枚からRTX 5090まで、モデルサイズ別の要件も解説。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地大模型显卡推荐：显卡选购指南 2026",
+    "excerpt": "本地大模型用什么显卡？十款显卡按显存、速度、功耗和 2026 年美国挂牌价格对比：从入门款到 RTX 5090，并列出各模型规模的显卡要求。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejor tarjeta gráfica para LLMs locales: guía de GPUs 2026",
+    "excerpt": "¿Qué tarjeta gráfica elegir para LLMs locales? Diez GPUs comparadas: VRAM, velocidad, consumo y precios 2026, más requisitos de GPU por modelo.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhor placa de vídeo para LLMs locais: guia de GPUs 2026",
+    "excerpt": "Qual placa de vídeo para LLMs locais? Dez GPUs comparadas por VRAM, velocidade, consumo e preços de 2026, da barata à RTX 5090 e requisitos por modelo.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل بطاقة رسومات لتشغيل النماذج اللغوية المحلية: دليل شراء GPU 2026",
+    "excerpt": "أي بطاقة رسومات لنماذج LLM المحلية؟ مقارنة عشر بطاقات GPU من حيث VRAM والسرعة والطاقة وأسعار 2026، من الأرخص إلى RTX 5090، مع متطلبات GPU لكل نموذج.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM용 최고의 그래픽카드: 2026년 GPU 구매 가이드",
+    "excerpt": "로컬 LLM용 그래픽카드 추천: GPU 10종을 VRAM, 속도, 전력, 2026년 미국 호가로 비교. 최저가 모델부터 RTX 5090까지, 모델 크기별 GPU 요구 사양 포함.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/best-gpu-buying-guide-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Mac for Local AI 2026: Mac Mini vs Mac Studio vs MacBook Pro",
     "excerpt": "Mac Mini M6 32GB ~$1,300, M5 Pro 64GB ~$2,700. Mac Studio M5 Max 128GB ~$5,100, M5 Ultra from $5,499. Unified memory, bandwidth and real prices compared.",
     "publishDate": "2026-05-22",
@@ -20818,6 +20980,87 @@
   },
   {
     "lang": "en",
+    "title": "Best VPN for AI Privacy: Protect Your Local LLM Setup 2026",
+    "excerpt": "ProtonVPN, NordVPN, Mullvad and Surfshark compared for protecting a local LLM setup: no-logs policy, jurisdiction, WireGuard, and August 2026 pricing.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Bestes VPN für KI-Datenschutz: Schützen Sie Ihr lokales LLM-Setup 2026",
+    "excerpt": "ProtonVPN, NordVPN, Mullvad und Surfshark im Vergleich für lokale LLM-Setups: No-Logs, Rechtsprechung, WireGuard und Preise.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/de/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleur VPN pour la confidentialité de l'IA : protégez votre LLM local 2026",
+    "excerpt": "ProtonVPN, NordVPN, Mullvad et Surfshark comparés pour protéger un LLM local : politique sans journaux, juridiction, WireGuard et tarifs de août 2026.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/fr/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "AIプライバシーに最適なVPN：ローカルLLM環境を守る 2026",
+    "excerpt": "ProtonVPN、NordVPN、Mullvad、SurfsharkをローカルLLM環境の保護という観点で比較：ノーログポリシー、管轄地、WireGuard、価格。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/ja/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "AI 隐私最佳 VPN：保护你的本地 LLM 环境 2026",
+    "excerpt": "对比 ProtonVPN、NordVPN、Mullvad 和 Surfshark 对本地 LLM 环境的保护：无日志政策、司法管辖区、WireGuard 以及价格。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/zh/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejor VPN para la privacidad con IA: protege tu entorno de LLM local 2026",
+    "excerpt": "ProtonVPN, NordVPN, Mullvad y Surfshark comparados para proteger un entorno LLM local: política sin registros, jurisdicción, WireGuard y precios de 2026.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/es/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhor VPN para privacidade com IA: proteja sua configuração de LLM local 2026",
+    "excerpt": "ProtonVPN, NordVPN, Mullvad e Surfshark comparados para proteger uma configuração de LLM local: política sem registros, jurisdição, WireGuard e preços de agosto de 2026.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/pt/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل شبكة ⁨VPN⁩ لخصوصية الذكاء الاصطناعي: احمِ بيئة نموذج اللغة المحلي ⁨2026⁩",
+    "excerpt": "ProtonVPN وNordVPN وMullvad وSurfshark مقارنةً لحماية نماذج LLM المحلية — تقييم سياسة عدم السجلات والاختصاص القضائي ودعم WireGuard وأسعار 2026.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/ar/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "2026년 AI 프라이버시를 위한 최고의 VPN: 로컬 LLM 환경 보호",
+    "excerpt": "ProtonVPN, NordVPN, Mullvad, Surfshark를 로컬 LLM 환경 보호 기준으로 비교: 무로그 정책, 관할권, WireGuard, 2026년 가격.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-13",
+    "url": "/ko/power-local-llm/best-vpn-ai-privacy-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "NAS and Storage for Local AI Models 2026: Buying Guide",
     "excerpt": "NAS for AI 2026: Synology and QNAP NAS units plus Samsung and SanDisk NVMe SSDs compared for local AI models — RAID 6 redundancy, fast model loading, and estimated prices (confirm before buying).",
     "publishDate": "2026-05-22",
@@ -20895,6 +21138,87 @@
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best AI Coding Tools Compared 2026: Cline, Cursor, Copilot",
+    "excerpt": "Continue.dev is discontinued. Compare Cline, Cursor (Grok Build), GitHub Copilot, Sourcegraph Cody on local LLM support, price and IDEs, plus Ollama tips.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste KI-Coding-Tools im Vergleich 2026: Cline, Cursor, Copilot",
+    "excerpt": "Continue.dev ist eingestellt. Vergleich von Cline, Cursor (Grok Build), GitHub Copilot und Sourcegraph Cody: lokale LLMs, Preis, IDEs, mit Ollama-Tipps.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/de/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs outils de codage IA comparés 2026 : Cline, Cursor, Copilot",
+    "excerpt": "Continue.dev est arrêté. Comparez Cline, Cursor (Grok Build), GitHub Copilot et Sourcegraph Cody : LLM locaux, prix, IDE, avec des conseils Ollama.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/fr/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "AIコーディングツール徹底比較2026：Cline・Cursor・Copilot",
+    "excerpt": "Continue.devは提供終了。Cline、Cursor（Grok Build）、GitHub Copilot、Sourcegraph CodyをローカルLLM対応・価格・IDEで比較。Ollamaのヒントも紹介。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/ja/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "2026 年 AI 编程工具对比：Cline、Cursor、Copilot",
+    "excerpt": "Continue.dev 已停止。对比 Cline、Cursor（Grok Build）、GitHub Copilot 和 Sourcegraph Cody 的本地 LLM 支持、价格与 IDE，附 Ollama 提示。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/zh/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores herramientas de programación con IA 2026: Cline, Cursor, Copilot",
+    "excerpt": "Continue.dev está descontinuado. Compara Cline, Cursor (Grok Build), GitHub Copilot y Sourcegraph Cody: LLM local, precio e IDE, con consejos de Ollama.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/es/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores ferramentas de programação com IA 2026: Cline, Cursor, Copilot",
+    "excerpt": "O Continue.dev foi descontinuado. Compare Cline, Cursor (Grok Build), GitHub Copilot e Sourcegraph Cody em LLM local, preço e IDEs, com dicas de Ollama.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/pt/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات البرمجة بالذكاء الاصطناعي 2026: Cline وCursor وCopilot",
+    "excerpt": "توقّف Continue.dev. قارن Cline وCursor (Grok Build) وGitHub Copilot وSourcegraph Cody في دعم LLM المحلي والسعر وبيئات التطوير، مع نصائح Ollama.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/ar/power-local-llm/best-ai-coding-tools-comparison",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "AI 코딩 도구 비교 2026: Cline, Cursor, Copilot",
+    "excerpt": "Continue.dev는 개발 중단. Cline, Cursor, GitHub Copilot, Sourcegraph Cody를 로컬 LLM 지원, 가격, IDE로 비교합니다.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-15",
+    "url": "/ko/power-local-llm/best-ai-coding-tools-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -21057,6 +21381,87 @@
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-18",
     "url": "/ko/power-local-llm/best-laptop-for-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best AI Courses and Certifications: 2026 Buying Guide",
+    "excerpt": "Free, paid and exam-based AI courses and certifications compared for 2026: AWS, Microsoft AI-901, Google Gen AI Leader and prompt courses. Pick by goal.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Die besten KI-Kurse und Zertifizierungen: Kaufratgeber 2026",
+    "excerpt": "KI-Lernwege 2026 im Vergleich: kostenlos, bezahlt und prüfungsbasiert, mit Microsoft AI-901, AWS AI Practitioner und Google Gen AI Leader. Wahl nach Ziel.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/de/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs cours et certifications en IA : guide d'achat 2026",
+    "excerpt": "Parcours IA 2026 comparés : gratuits, payants et par examen, avec Microsoft AI-901, AWS AI Practitioner et Google Gen AI Leader. Selon l'objectif.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/fr/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "最良のAIコースと資格認定：2026年購入ガイド",
+    "excerpt": "2026年のAI学習経路を比較：無料、有料、試験型。Microsoft AI-901、AWS AI Practitioner、Google Gen AI Leaderも解説し、目標別に選べます。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/ja/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳 AI 课程与认证：2026 选购指南",
+    "excerpt": "对比 2026 年 AI 学习路径:免费、付费与考试认证,涵盖 Microsoft AI-901、AWS AI Practitioner 和 Google Gen AI Leader,按目标选择。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/zh/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores cursos y certificaciones de IA: guía de compra 2026",
+    "excerpt": "Rutas de IA 2026 comparadas: gratis, de pago y por examen, con Microsoft AI-901, AWS AI Practitioner y Google Gen AI Leader. Elige según tu objetivo.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/es/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores cursos e certificações de IA: guia de compra 2026",
+    "excerpt": "Trilhas de IA 2026 comparadas: grátis, pagas e por exame, com Microsoft AI-901, AWS AI Practitioner e Google Gen AI Leader. Escolha conforme o objetivo.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/pt/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل دورات وشهادات الذكاء الاصطناعي: دليل الشراء ⁨2026⁩",
+    "excerpt": "مسارات الذكاء الاصطناعي 2026: مجانية ومدفوعة وبالامتحان، مع Microsoft AI-901 وAWS AI Practitioner وGoogle Gen AI Leader. اختر بحسب هدفك.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/ar/power-local-llm/best-ai-courses-certifications",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "최고의 AI 강좌 및 자격증: 2026 구매 가이드",
+    "excerpt": "2026년 AI 학습 경로 비교: 무료, 유료, 시험형. Microsoft AI-901, AWS AI Practitioner, Google Gen AI Leader 포함, 목적별 추천.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-20",
+    "url": "/ko/power-local-llm/best-ai-courses-certifications",
     "cluster": "power-local-llm"
   },
   {
@@ -21304,6 +21709,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+    "excerpt": "Run a private local LLM on Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat and Ollama via Termux, six apps compared from their documentation.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale LLM-Apps für Android: 6 private Apps im Vergleich",
+    "excerpt": "Lokales LLM privat auf Android nutzen: PocketPal AI, Maid, Layla, Private AI, MLC Chat und Ollama via Termux, sechs Apps laut Dokumentation verglichen.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleures applications LLM locales pour Android : 6 applications privées comparées",
+    "excerpt": "IA locale privée sur Android : 6 applications dont PocketPal AI, Maid, Layla, MLC Chat et Ollama via Termux, comparées d’après leur documentation.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "AndroidのローカルLLMアプリおすすめ：プライベートな6アプリを比較",
+    "excerpt": "AndroidでローカルLLMを動かすアプリ6本を各アプリの資料から比較。PocketPal AI、Maid、Layla、Private AI、MLC Chat、Termux上のOllamaを解説。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "安卓最佳本地LLM应用：6款私密应用对比",
+    "excerpt": "在安卓手机上离线运行私密本地 LLM：PocketPal AI、Maid、Layla、Private AI、MLC Chat、Termux 上的 Ollama，依据各应用文档对比。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Las mejores apps de LLM local para Android: 6 apps privadas comparadas",
+    "excerpt": "Ejecuta un LLM local y privado en Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat y Ollama con Termux, comparados según su documentación.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Os melhores apps de LLM local para Android: 6 apps privados comparados",
+    "excerpt": "Rode um LLM local e privado no Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat e Ollama via Termux, comparados pela documentação de cada app.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩: مقارنة ⁨6⁩ تطبيقات خاصة",
+    "excerpt": "شغّل نموذجاً لغوياً محلياً وخاصاً على Android: PocketPal AI وMaid وLayla وPrivate AI وMLC Chat وOllama عبر Termux، مقارنة بحسب وثائق كل تطبيق.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Android용 최고의 로컬 LLM 앱: 6가지 앱 비교",
+    "excerpt": "Android 스마트폰용 로컬 LLM 앱 6개를 각 앱의 스토어 정보와 문서를 바탕으로 비교합니다. PocketPal AI, Maid, Layla, MLC Chat 등.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-llm-apps-android",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
     "excerpt": "Local AI on Android in 2026: what runs offline, what does not, RAM and chip limits, and the apps we cover by chat, voice, vision, documents and more.",
     "publishDate": "2026-11-13",
@@ -21381,6 +21867,87 @@
     "publishDate": "2026-11-13",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/local-ai-on-android-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+    "excerpt": "Run local AI on iPhone and iOS with no WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery and more, compared by cost, privacy and RAM.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI auf dem iPhone: Die besten Apps für Local LLMs 2026 (ohne WLAN)",
+    "excerpt": "Lokale KI auf dem iPhone ohne WLAN: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery und Apple Intelligence im Vergleich. Kosten und RAM.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/de/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale sur iPhone : les meilleures applications de LLM sans WiFi (2026)",
+    "excerpt": "IA locale sur iPhone sans WiFi : PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery et Apple Intelligence comparés. Coût, vie privée et RAM.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/fr/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "iPhoneローカルLLMアプリのおすすめ比較：ローカルAIをWiFiなしで動かす（2026年）",
+    "excerpt": "iPhoneでローカルLLM・ローカルAIをWiFiなしで動かすアプリを比較。PocketPal AI、Private LLM、Locally AI、Google AI Edge Galleryほか。費用・RAM別。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/ja/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "iPhone本地AI应用推荐：离线运行本地LLM的最佳应用（2026年）",
+    "excerpt": "在iPhone上无需WiFi运行本地AI和本地LLM：对比PocketPal AI、Private LLM、Locally AI、Google AI Edge Gallery的费用与内存需求。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/zh/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local en iPhone: las mejores apps para ejecutar LLM sin conexión (2026)",
+    "excerpt": "IA local en iPhone sin WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery y Apple Intelligence comparados. Coste, privacidad y RAM.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/es/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local no iPhone: os melhores apps para rodar LLMs sem WiFi (2026)",
+    "excerpt": "IA local no iPhone sem WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery e Apple Intelligence comparados. Custo, privacidade e RAM.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/pt/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "الذكاء الاصطناعي المحلي على iPhone: أفضل التطبيقات لتشغيل النماذج اللغوية بدون واي فاي (2026)",
+    "excerpt": "شغّل الذكاء الاصطناعي المحلي على iPhone دون واي فاي: مقارنة PocketPal AI وPrivate LLM وLocally AI وGoogle AI Edge Gallery من حيث التكلفة والذاكرة.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/ar/power-local-llm/best-local-llm-apps-iphone",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "아이폰 로컬 AI·로컬 LLM 앱 추천: WiFi 없이 오프라인으로 실행 (2026)",
+    "excerpt": "아이폰에서 WiFi 없이 로컬 LLM·로컬 AI를 실행하는 앱 비교: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery 등 비용·RAM.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-26",
+    "url": "/ko/power-local-llm/best-local-llm-apps-iphone",
     "cluster": "power-local-llm"
   },
   {
@@ -22762,6 +23329,87 @@
   },
   {
     "lang": "en",
+    "title": "Obsidian + Ollama: 5 Local LLM Plugins for Your Vault (2026)",
+    "excerpt": "Best local LLM for Obsidian in 2026: Llama 3.2 3B and Phi-4 Mini via Ollama, paired with Smart Connections, Copilot, and Text Generator — compared.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Obsidian + Ollama: 5 Plugins für lokale LLMs in Ihrem Vault (2026)",
+    "excerpt": "Beste Obsidian-Plugins für lokales LLM mit Ollama 2026: Smart Connections, Copilot, Text Generator, Local GPT und BMO Chatbot im Test und Vergleich.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/de/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Obsidian + Ollama : 5 Plugins LLM Local pour Votre Vault (2026)",
+    "excerpt": "Meilleurs plugins Obsidian pour LLM local avec Ollama en 2026 : Smart Connections, Copilot, Text Generator, Local GPT et BMO Chatbot comparés.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/fr/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Obsidian + Ollama: ローカルLLMプラグイン5選 (2026)",
+    "excerpt": "Obsidian向けOllamaローカルLLMプラグイン比較2026:Smart Connections、Copilot、Text Generator、Local GPT、BMO Chatbotを比較。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/ja/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Obsidian + Ollama:5 个本地大模型插件（2026）",
+    "excerpt": "Obsidian搭配Ollama本地大模型插件推荐2026：Smart Connections、Copilot、Text Generator、Local GPT、BMO Chatbot对比。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/zh/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Obsidian + Ollama: 5 Plugins de LLM Local para tu Vault (2026)",
+    "excerpt": "Mejores plugins de Obsidian para LLM local con Ollama en 2026: Smart Connections, Copilot, Text Generator, Local GPT y BMO Chatbot comparados.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/es/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Obsidian + Ollama: 5 Plugins de LLM Local para seu Vault (2026)",
+    "excerpt": "Melhores plugins do Obsidian para LLM local com Ollama em 2026: Smart Connections, Copilot, Text Generator, Local GPT e BMO Chatbot comparados.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/pt/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "⁨Obsidian + Ollama⁩: ⁨5⁩ ملحقات ⁨LLM⁩ محلي لمخزنك (⁨2026⁩)",
+    "excerpt": "أفضل ملحقات ⁨Obsidian⁩ لـ ⁨LLM⁩ محلي مع ⁨Ollama⁩ في ⁨2026⁩: ⁨Smart Connections⁩ وCopilot وText Generator وLocal GPT وBMO Chatbot — مُختبرة ومقارنة.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/ar/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Obsidian + Ollama: 로컬 LLM 플러그인 5가지 (2026)",
+    "excerpt": "Obsidian×Ollama 로컬 LLM 플러그인 추천 2026: Smart Connections, Copilot, Text Generator, Local GPT, BMO Chatbot 비교.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/ko/power-local-llm/local-llm-with-obsidian",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Logseq and Joplin With Local LLMs: Smart Notes Without Cloud Sync (2026)",
     "excerpt": "Logseq vs Joplin for local AI: Joplin's built-in AI chat, the Jarvis plugin, Logseq plugin limits, Ollama setup and sync without a vendor cloud.",
     "publishDate": "2026-05-08",
@@ -22920,6 +23568,87 @@
     "publishDate": "2026-09-05",
     "dateModified": "2026-12-18",
     "url": "/ko/power-local-llm/obsidian-logseq-ai-plugins",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Build a Personal Knowledge Base With Local AI: 2026 Stack Guide",
+    "excerpt": "Local AI personal knowledge base 2026: 3 architectures compared (Obsidian, AnythingLLM, Python + ChromaDB). Scales to 100K+ items. Capture, RAG, sync, backup.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Persönliche Wissensdatenbank mit lokaler KI aufbauen: Stack-Guide 2026",
+    "excerpt": "Lokale KI-Wissensdatenbank 2026: 3 Architekturen (Obsidian, AnythingLLM, Python + ChromaDB). Skaliert bis 100.000+ Elemente. Capture, RAG, Sync, Backup.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/de/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Construire une base de connaissances avec une IA locale : guide stack 2026",
+    "excerpt": "Base de connaissances personnelle avec LLM local 2026 : interrogez vos notes sans cloud. Obsidian, Logseq et RAG local pour une mémoire numérique privée.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/fr/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIで個人ナレッジベースを構築する: 2026年スタックガイド",
+    "excerpt": "ローカルAI個人ナレッジベース 2026: 3つのアーキテクチャ (Obsidian、AnythingLLM、Python + ChromaDB) を比較。100,000以上のアイテムまで拡張。Capture、RAG、同期、バックアップ。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/ja/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "使用本地 AI 构建个人知识库:2026 技术栈指南",
+    "excerpt": "2026 本地 AI 个人知识库:对比 3 种架构 (Obsidian、AnythingLLM、Python + ChromaDB)。可扩展至 100,000+ 条目。捕获、RAG、同步、备份。",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/zh/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Construye una base de conocimiento personal con IA local: guía de stack 2026",
+    "excerpt": "Base de conocimiento personal con IA local 2026: Obsidian, AnythingLLM y Python + ChromaDB comparados. Escala a 100.000+ elementos. Captura, RAG y backup.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/es/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Construa uma base de conhecimento pessoal com IA local: guia de stack 2026",
+    "excerpt": "Base de conhecimento pessoal com IA local 2026: Obsidian, AnythingLLM e Python + ChromaDB comparados. Escala para 100.000+ elementos. Captura, RAG e backup.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/pt/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "بناء قاعدة معرفة شخصية بالذكاء الاصطناعي المحلي: دليل الحزمة ⁨2026⁩",
+    "excerpt": "Obsidian وAnythingLLM وPython + ChromaDB: ثلاث بنى من 50,000 حتى مليون عنصر. RAG والتقاط عبر الجوال والمزامنة والنسخ الاحتياطي.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/ar/power-local-llm/local-llm-personal-knowledge-base",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI로 개인 지식 베이스 구축하기: 2026 스택 가이드",
+    "excerpt": "로컬 AI 개인 지식 베이스 2026: Obsidian, AnythingLLM, Python + ChromaDB 비교. 100,000개 이상 항목으로 확장. 캡처, RAG, 백업.",
+    "publishDate": "2026-05-08",
+    "dateModified": "2026-12-13",
+    "url": "/ko/power-local-llm/local-llm-personal-knowledge-base",
     "cluster": "power-local-llm"
   },
   {
@@ -24544,6 +25273,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
+    "excerpt": "Best local vision models (VLMs) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM per model, Mac and 16–24 GB picks, OCR picks and Ollama setup.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Vision-Modelle 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal-Setup",
+    "excerpt": "Beste lokale Vision-Modelle (VLMs) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM je Modell, Mac- und 16–24-GB-Tipps, OCR und Ollama-Setup.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/de/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs modèles de vision locaux 2026 : Gemma 4, Qwen3-VL, LLaVA & configuration Ollama",
+    "excerpt": "Meilleurs modèles de vision locaux (VLM) 2026 : Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM par modèle, choix Mac et 16–24 Go, OCR, config Ollama.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/fr/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ベストローカルビジョンモデル2026：Gemma 4・Qwen3-VL・LLaVA & Ollamaマルチモーダルセットアップ",
+    "excerpt": "2026年のローカルVLM比較：Gemma 4、Qwen3-VL、Qwen3.8、MiniCPM-V。モデル別VRAM、Mac向けの選び方、OCRおすすめ、Ollamaセットアップ手順。",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/ja/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "2026年最佳本地视觉模型：Gemma 4、Qwen3-VL、LLaVA与Ollama多模态配置",
+    "excerpt": "2026年本地视觉模型（VLM）对比：Gemma 4、Qwen3-VL、Qwen3.8、MiniCPM-V。各模型VRAM需求、Mac选型、OCR推荐与Ollama配置步骤。",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/zh/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores modelos de visión locales 2026: Gemma 4, Qwen3-VL, LLaVA y Ollama multimodal",
+    "excerpt": "Mejores modelos de visión locales (VLM) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM por modelo, opciones para Mac y 16–24 GB, OCR y Ollama.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/es/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores modelos de visão locais 2026: Gemma 4, Qwen3-VL, LLaVA e Ollama multimodal",
+    "excerpt": "Melhores modelos de visão locais (VLM) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM por modelo, opções para Mac e 16–24 GB, OCR e Ollama.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/pt/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل نماذج الرؤية المحلية 2026: Gemma 4 وQwen3-VL وLLaVA وإعداد Ollama متعدد الوسائط",
+    "excerpt": "أفضل نماذج الرؤية المحلية (VLM) 2026: Gemma 4 وQwen3-VL وQwen3.8 وMiniCPM-V. VRAM لكل نموذج وخيارات Mac وOCR وإعداد Ollama.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/ar/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "최고의 로컬 비전 모델 2026: Gemma 4, Qwen3-VL, LLaVA 및 Ollama 멀티모달 설정 가이드",
+    "excerpt": "2026년 로컬 VLM 순위: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. 모델별 VRAM, Mac 추천, OCR, Ollama 설정 방법을 정리했습니다.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-12",
+    "url": "/ko/power-local-llm/local-vision-models-llava-ollama",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Official CPML license text for XTTS v2 (non-commercial), linked from Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Full license table, VRAM comparison.",
     "publishDate": "2026-05-14",
@@ -24621,6 +25431,87 @@
     "publishDate": "2026-05-14",
     "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
+    "excerpt": "whisper.cpp for STT, Ollama + Llama 3.1 8B for reasoning, Piper TTS for speech. 1–2 sec GPU latency. Python orchestrator + wake word setup. 2026.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Vollständig offline Sprachassistenten bauen 2026: Whisper + LLM + Piper (Schritt für Schritt)",
+    "excerpt": "Offline-Sprachassistent bauen 2026: whisper.cpp (STT), Ollama + Llama 3.1 8B und Piper TTS. Anleitung mit Hardware, Python-Code und Wake-Word-Setup.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/de/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Construire un assistant vocal entièrement hors ligne en 2026 : Whisper + LLM + Piper (guide étape par étape)",
+    "excerpt": "Construire un assistant vocal hors ligne en 2026 avec whisper.cpp pour la STT, Ollama + Llama 3.1 8B pour le raisonnement et Piper TTS pour la synthèse vocale. Guide étape par étape avec exigences matérielles, code Python, mot de déclenchement et optimisation de la latence.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/fr/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "完全オフライン音声アシスタントを2026年に構築：Whisper + LLM + Piper（ステップバイステップ）",
+    "excerpt": "2026年版ローカル音声アシスタントの構築：Whisper、LLM、Piper TTSを組み合わせて完全オフラインの音声AIを作成。プライバシー保護と低遅延を実現する方法を解説。",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/ja/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "2026年构建完全离线语音助手：Whisper + LLM + Piper（逐步指南）",
+    "excerpt": "2026年构建完全离线语音助手：使用whisper.cpp实现STT，Ollama + Llama 3.1 8B实现推理，Piper TTS实现语音合成。包含硬件要求、Python代码、唤醒词配置和延迟优化的逐步指南。",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/zh/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Crea un asistente de voz completamente offline en 2026: Whisper + LLM + Piper (paso a paso)",
+    "excerpt": "whisper.cpp (STT), Ollama + Llama 3.1 8B (razonamiento) y Piper TTS (audio). Latencia 1–2 s en GPU. Orquestador Python y palabra de activación. 2026.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/es/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Crie um assistente de voz totalmente offline em 2026: Whisper + LLM + Piper (passo a passo)",
+    "excerpt": "whisper.cpp (STT), Ollama + Llama 3.1 8B (raciocínio) e Piper TTS (áudio). Latência 1–2 s em GPU. Orquestrador Python e palavra de ativação. 2026.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/pt/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "بناء مساعد صوتي يعمل بالكامل دون اتصال ⁨2026⁩: ⁨Whisper⁩ + نموذج لغة + ⁨Piper⁩ (خطوة بخطوة)",
+    "excerpt": "whisper.cpp + Ollama + Piper TTS بدون سحابة. زمن استجابة 1–2 ثانية على RTX 3060، وأقل من 1.5 ثانية على Mac mini M6. كود Python وكلمة التنبيه.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/ar/power-local-llm/build-local-voice-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "2026년 완전 오프라인 음성 어시스턴트 만들기: Whisper + LLM + Piper (단계별 가이드)",
+    "excerpt": "whisper.cpp (STT), Ollama + Llama 3.1 8B (추론), Piper TTS (오디오). GPU에서 지연시간 1–2초. Python 오케스트레이터와 웨이크 워드. 2026.",
+    "publishDate": "2026-05-14",
+    "dateModified": "2026-12-13",
+    "url": "/ko/power-local-llm/build-local-voice-assistant",
     "cluster": "power-local-llm"
   },
   {
@@ -24787,6 +25678,168 @@
   },
   {
     "lang": "en",
+    "title": "Best Affiliate Tools for AI Developers: Earn While You Build (2026)",
+    "excerpt": "Affiliate programs for AI developers, terms read on 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon. Rates, windows, limits.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Affiliate-Programme für KI-Entwickler: Nebeneinkommen beim Entwickeln (2026)",
+    "excerpt": "Affiliate-Programme für KI-Entwickler, Konditionen gelesen am 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs programmes d'affiliation pour développeurs IA : gagnez en codant (2026)",
+    "excerpt": "Programmes d'affiliation pour développeurs IA, conditions lues le 2026-12-23 : NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "AIデベロッパー向けアフィリエイトプログラム完全ガイド：開発しながら稼ぐ（2026年）",
+    "excerpt": "AIデベロッパー向けアフィリエイト、2026-12-23読み取りの条件：NordVPN、Coursera、DataCamp、Runpod、DigitalOcean、Vast.ai、Amazon。料率と条件。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "AI开发者最佳联盟计划：边开发边赚钱（2026）",
+    "excerpt": "AI开发者联盟计划，条款读取于2026-12-23：NordVPN、Coursera、DataCamp、Runpod、DigitalOcean、Vast.ai、亚马逊。佣金比例、窗口期与限制。",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores programas de afiliados para desarrolladores de IA: gana mientras construyes (2026)",
+    "excerpt": "Programas de afiliados para devs de IA, condiciones leídas el 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai y Amazon.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores programas de afiliados para desenvolvedores de IA: ganhe enquanto constrói (2026)",
+    "excerpt": "Programas de afiliados para devs de IA, condições lidas em 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon. Taxas.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل برامج الشراكة لمطوّري الذكاء الاصطناعي: اكسب وأنت تبني (⁨2026⁩)",
+    "excerpt": "برامج شراكة لمطوّري الذكاء الاصطناعي، شروط قُرئت في 2026-12-23: NordVPN وCoursera وDataCamp وRunpod وDigitalOcean وVast.ai وAmazon.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "AI 개발자를 위한 최고의 제휴 프로그램: 개발하면서 수익 창출하기 (2026)",
+    "excerpt": "AI 개발자용 제휴 프로그램, 2026-12-23에 읽은 조건: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon.",
+    "publishDate": "2026-05-22",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/best-affiliate-tools-ai-developers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Apple MLX vs NVIDIA CUDA for Local LLMs: Which System Should You Choose in 2026?",
+    "excerpt": "M5 Ultra vs RTX 5090: 179 vs 290 tok/s in llama.cpp's 7B Q4_0 test (developer-reported). The 43GB Llama 3.3 70B fits a 96GB Mac, not a 32GB card. Cost, power.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Apple MLX vs NVIDIA CUDA für lokale LLMs: Welches System wählen in 2026?",
+    "excerpt": "M5 Ultra vs. RTX 5090: 179 vs. 290 Tok/s im 7B-Test von llama.cpp (Entwicklerangaben). Das 43-GB-Modell Llama 3.3 70B passt in 96 GB, nicht auf 32 GB.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Apple MLX vs NVIDIA CUDA pour LLMs locaux : Quel système choisir en 2026 ?",
+    "excerpt": "M5 Ultra vs RTX 5090 : 179 contre 290 tok/s au test 7B de llama.cpp (chiffres de développeurs). Llama 3.3 70B (43 Go) tient en 96 Go, pas en 32 Go.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Apple MLX vs NVIDIA CUDA ローカルLLM比較：2026年のおすすめはどちら？",
+    "excerpt": "M5 UltraとRTX 5090を比較：llama.cppの7Bテストは179対290 tok/s（開発者報告値）。43GBのLlama 3.3 70Bは96GBのMacに収まり、32GBには収まりません。",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/ja/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Apple MLX vs NVIDIA CUDA 本地LLM对比：2026年该选哪个系统？",
+    "excerpt": "M5 Ultra对比RTX 5090：llama.cpp 7B测试为179对290 tok/s（开发者上报）。43GB的Llama 3.3 70B装得进96GB Mac，装不进32GB显卡。含成本与功耗对比。",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/zh/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Apple MLX vs NVIDIA CUDA para LLMs locales: ¿Qué sistema elegir en 2026?",
+    "excerpt": "M5 Ultra vs RTX 5090: 179 vs 290 tok/s en la prueba 7B de llama.cpp (datos de desarrolladores). Llama 3.3 70B (43GB) cabe en 96GB, no en 32GB.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Apple MLX vs NVIDIA CUDA para LLMs locais: qual sistema escolher em 2026?",
+    "excerpt": "M5 Ultra vs RTX 5090: 179 vs 290 tok/s no teste 7B do llama.cpp (dados de desenvolvedores). O Llama 3.3 70B (43GB) cabe em 96GB, não em 32GB.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "⁨Apple MLX⁩ مقابل ⁨NVIDIA CUDA⁩ لنماذج اللغة الكبيرة المحلية: أيهما تختار في ⁨2026⁩؟",
+    "excerpt": "M5 Ultra مقابل RTX 5090: ‏179 مقابل 290 رمز/ثانية في اختبار 7B في llama.cpp (أرقام المطورين). ملف Llama 3.3 70B (43GB) يتسع في 96GB لا في 32GB.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Apple MLX vs NVIDIA CUDA 로컬 LLM 비교: 2026년 어떤 시스템을 추천할까요?",
+    "excerpt": "M5 Ultra vs RTX 5090: llama.cpp 7B 테스트 179 대 290 tok/s(개발자 보고). 43GB Llama 3.3 70B는 96GB Mac에는 들어가지만 32GB에는 들어가지 않습니다.",
+    "publishDate": "2026-05-24",
+    "dateModified": "2026-11-27",
+    "url": "/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
     "excerpt": "Cursor (Grok Build) vs Windsurf (Devin Desktop) vs GitHub Copilot vs Cline: agent mode, pricing and model access, checked on each vendor's own site.",
     "publishDate": "2026-08-27",
@@ -24949,6 +26002,87 @@
   },
   {
     "lang": "en",
+    "title": "Qwen3 Local Deployment: Complete Production Guide (2026)",
+    "excerpt": "Self-host Qwen3 locally: 8B, 14B and 32B via Ollama/vLLM, hardware requirements, Docker API, and multi-GPU setup. Qwen3 has no 7B — use the 8B (qwen3:8b).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Qwen3 Lokales Deployment: Vollständiger Produktionsleitfaden (2026)",
+    "excerpt": "Qwen3 lokal betreiben: 8B, 14B und 32B via Ollama/vLLM mit Docker-API-Server, Hardware-Empfehlungen und Multi-GPU. Hinweis — Qwen3 hat kein 7B; nutze das 8B (qwen3:8b). Leitfaden 2026.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Déploiement Local de Qwen3 : Guide Complet de Production (2026)",
+    "excerpt": "Déployez Qwen3 en local : 8B, 14B et 32B via Ollama/vLLM avec un serveur API Docker, choix matériel et multi-GPU. Note — Qwen3 n'a pas de 7B ; utilisez le 8B (qwen3:8b). Guide 2026.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Qwen3ローカルデプロイ完全ガイド（2026）：本番運用",
+    "excerpt": "Qwen3をローカルにデプロイ：8B・14B・32BをOllama/vLLMとDocker APIサーバーで、ハードウェア選定とマルチGPUも解説。注記 — Qwen3に7Bはありません。8B（qwen3:8b）を使用。2026年版ガイド。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Qwen3本地部署完整指南（2026）：生产环境",
+    "excerpt": "Qwen3本地部署：通过Ollama/vLLM运行8B、14B和32B，搭配Docker API服务器、硬件选型与多GPU方案。注意——Qwen3没有7B，请使用8B（qwen3:8b）。2026年指南。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Despliegue Local de Qwen3: Guía Completa de Producción (2026)",
+    "excerpt": "Despliega Qwen3 en local: 8B, 14B y 32B con Ollama/vLLM y un servidor API Docker, elección de hardware y multi-GPU. Nota — Qwen3 no tiene 7B; usa el 8B (qwen3:8b). Guía 2026.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Implantação Local do Qwen3: Guia Completo de Produção (2026)",
+    "excerpt": "Implante o Qwen3 localmente: 8B, 14B e 32B via Ollama/vLLM com servidor API Docker, escolha de hardware e multi-GPU. Nota — o Qwen3 não tem 7B; use o 8B (qwen3:8b). Guia 2026.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "نشر ⁨Qwen3⁩ محليًا: الدليل الكامل للإنتاج ⁨2026⁩",
+    "excerpt": "انشر Qwen3 محليًا: نماذج 8B و14B و32B عبر Ollama/vLLM مع خادم Docker API، واختيار الأجهزة، وتعدد GPU. ملاحظة — لا يوجد Qwen3 بحجم 7B؛ استخدم 8B (qwen3:8b). دليل 2026.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Qwen3 로컬 배포 완전 가이드 (2026): 프로덕션",
+    "excerpt": "Qwen3 로컬 배포: 8B, 14B, 32B를 Ollama/vLLM과 Docker API 서버로 실행, 하드웨어 선택과 Multi-GPU 포함. 참고 — Qwen3에는 7B가 없으니 8B(qwen3:8b)를 사용하세요. 2026년 가이드.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/qwen-local-deployment-complete-guide",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
     "excerpt": "DeepSeek V4.x vs Qwen3.8 for local coding in 2026: vendor-published benchmarks, weights sizes, Ollama tags and which models fit one 24 GB GPU.",
     "publishDate": "2026-05-26",
@@ -25026,6 +26160,87 @@
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Workstation Build for Local AI (2026): Three Budget Tiers",
+    "excerpt": "RTX 4090 is our pick. Three local AI workstation tiers with real GPU prices: budget (RTX 3090 used), recommended (RTX 4090), professional (dual RTX 3090).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Workstation für lokale KI 2026: Drei Budgetstufen",
+    "excerpt": "RTX 4090 ist unser Favorit. Drei Stufen mit echten GPU-Preisen: Budget (gebrauchte RTX 3090), Empfohlen (RTX 4090), Profi (Dual RTX 3090).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleure configuration workstation IA locale 2026 : 3 budgets",
+    "excerpt": "La RTX 4090 est notre choix. Trois niveaux d'IA locale avec prix GPU réels : budget (RTX 3090 d'occasion), recommandé (RTX 4090), pro (dual RTX 3090).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI最高ワークステーション構成2026年版：3つの予算別ビルド",
+    "excerpt": "RTX 4090がほとんどのユーザーに最適です。3段階の構成と実際のGPU価格：バジェット（中古RTX 3090）、推奨（RTX 4090）、プロ（デュアルRTX 3090）。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "2026年本地AI最佳工作站配置：三档预算方案",
+    "excerpt": "RTX 4090是大多数用户的首选。三档本地AI工作站方案，附真实GPU价格：入门（二手RTX 3090）、推荐（RTX 4090）、专业（双RTX 3090）。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejor workstation para IA local 2026: tres niveles de presupuesto",
+    "excerpt": "RTX 4090 es nuestra elección. Tres niveles con precios GPU reales: económica (RTX 3090), recomendada (RTX 4090), profesional (dual RTX 3090).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhor workstation para IA local 2026: três níveis de orçamento",
+    "excerpt": "RTX 4090 é nossa escolha. Três níveis de IA local com preços GPU reais: econômica (RTX 3090), recomendada (RTX 4090), profissional (dual RTX 3090).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل محطة عمل للذكاء الاصطناعي المحلي ⁨2026⁩: ثلاثة مستويات ميزانية",
+    "excerpt": "RTX 4090 هو اختيارنا لمعظم المستخدمين. ثلاثة مستويات بأسعار GPU حقيقية: اقتصادي (RTX 3090 مستعمل)، موصى به (RTX 4090)، احترافي (RTX 3090 مزدوج).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/best-workstation-build-local-ai",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "2026년 로컬 AI를 위한 최고의 워크스테이션: 3가지 예산 수준",
+    "excerpt": "RTX 4090이 대부분의 사용자에게 최적입니다. 3단계 구성과 실제 GPU 가격: 경제형(중고 RTX 3090), 추천형(RTX 4090), 전문가형(듀얼 RTX 3090).",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/best-workstation-build-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -25273,6 +26488,87 @@
   },
   {
     "lang": "en",
+    "title": "WeChat Bot with Local LLM: Build a Private AI Personal Assistant (2026)",
+    "excerpt": "Run a WeChat assistant on a local LLM: Tencent's official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "WeChat-Bot mit lokalem LLM: Ein privater KI-Assistent (2026)",
+    "excerpt": "WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/de/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Bot WeChat avec LLM local : un assistant IA privé (2026)",
+    "excerpt": "Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/fr/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLMでWeChatボットを構築：プライベートAIパーソナルアシスタント（2026）",
+    "excerpt": "ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/ja/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "用本地LLM打造微信机器人：2026年私人AI助手构建指南",
+    "excerpt": "用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/zh/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Bot de WeChat con LLM local: crea un asistente de IA privado (2026)",
+    "excerpt": "Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/es/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Bot do WeChat com LLM local: crie um assistente de IA privado (2026)",
+    "excerpt": "Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/pt/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "بوت WeChat بنموذج LLM محلي: بناء مساعد ذكاء اصطناعي شخصي خاص (2026)",
+    "excerpt": "مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/ar/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM으로 위챗 봇 만들기: 프라이빗 AI 개인 비서 구축 (2026)",
+    "excerpt": "로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-20",
+    "url": "/ko/power-local-llm/wechat-bot-local-llm-personal-assistant",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "DeepSeek vs Qwen: Local LLM Comparison 2026",
     "excerpt": "DeepSeek-R1 distilled vs Qwen3 local LLMs: VRAM, vendor-reported MMLU-Redux and MATH-500 scores, and a pick for each hardware tier.",
     "publishDate": "2026-05-26",
@@ -25350,6 +26646,249 @@
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Behind a Firewall: Offline Setup Guide 2026",
+    "excerpt": "Air-gapped local LLM setup with Ollama and llama.cpp: what to download, how to block outbound calls, NAS storage sizes and data-law notes for teams.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI hinter der Firewall: Offline-Guide 2026",
+    "excerpt": "Lokales LLM offline betreiben: Ollama und llama.cpp ohne Internet einrichten, ausgehende Verbindungen sperren, NAS planen und DSGVO-Pflichten prüfen.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/de/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale derrière un pare-feu : guide hors ligne 2026",
+    "excerpt": "LLM local hors ligne avec Ollama et llama.cpp : fichiers à télécharger, blocage des connexions sortantes, stockage NAS et points RGPD à vérifier.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/fr/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ファイアウォール内のローカルAI構築ガイド 2026",
+    "excerpt": "閉域網・エアギャップ環境でOllamaとllama.cppを使う手順。事前ダウンロード、外部通信の遮断と確認、NAS容量、データ管理の注意点を解説します。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/ja/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "防火墙后的本地AI离线部署与内网配置指南 2026",
+    "excerpt": "在内网或隔离环境离线部署本地LLM：用Ollama和llama.cpp提前下载文件、阻断并核查对外连接、规划NAS容量，并了解《数据安全法》与生成式AI办法的适用要点。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/zh/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local tras un cortafuegos: guía sin conexión 2026",
+    "excerpt": "LLM local sin conexión con Ollama y llama.cpp: qué descargar, cómo bloquear conexiones salientes, cuánto NAS reservar y qué revisar sobre datos.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/es/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local atrás de um firewall: guia offline 2026",
+    "excerpt": "LLM local offline com Ollama e llama.cpp: o que baixar, como bloquear conexões de saída, quanto NAS reservar e o que revisar quanto à LGPD na empresa.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/pt/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "الذكاء الاصطناعي المحلي خلف جدار الحماية: دليل ⁨2026⁩",
+    "excerpt": "إعداد نموذج محلي دون إنترنت باستخدام Ollama وllama.cpp: ما يجب تنزيله مسبقًا، وكيفية حجب الاتصالات الصادرة، وحجم NAS، ونقاط حماية البيانات.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/ar/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "방화벽 뒤 로컬 AI: 2026 오프라인 배포 가이드",
+    "excerpt": "폐쇄망·에어갭 환경에서 Ollama와 llama.cpp로 로컬 LLM을 구축하는 방법: 사전 다운로드, 외부 통신 차단과 확인, NAS 용량, 데이터 규정 점검.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-19",
+    "url": "/ko/power-local-llm/local-ai-behind-firewall-offline",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "WeChat + Local LLM 2026: Official ClawBot Setup Guide",
+    "excerpt": "Connect WeChat to a local LLM through Tencent's ClawBot plugin with OpenClaw or CowAgent and Ollama. WeChatFerry was archived in July 2026. Setup, limits.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "WeChat + lokales LLM 2026: Anleitung mit ClawBot",
+    "excerpt": "WeChat mit einem lokalen LLM verbinden: über Tencents ClawBot-Plugin mit OpenClaw oder CowAgent und Ollama. WeChatFerry ist seit Juli 2026 archiviert.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/de/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "WeChat + LLM local 2026 : guide ClawBot officiel",
+    "excerpt": "Reliez WeChat à un LLM local via le plugin ClawBot de Tencent, avec OpenClaw ou CowAgent et Ollama. WeChatFerry est archivé depuis juillet 2026. Limites.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/fr/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "WeChatとローカルLLM接続ガイド2026年版",
+    "excerpt": "Tencent公式のClawBotプラグインとOpenClawまたはCowAgent、OllamaでWeChatをローカルLLMに接続する方法。WeChatFerryは2026年7月にアーカイブ済みです。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/ja/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "微信接入本地大模型指南2026：ClawBot官方插件",
+    "excerpt": "用腾讯官方ClawBot插件配合OpenClaw或CowAgent和Ollama，把微信接到本地大模型。常见的微信 hook 项目WeChatFerry（wcferry）已于2026年7月归档。含步骤与限制。",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/zh/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "WeChat + LLM local 2026: guía oficial con ClawBot",
+    "excerpt": "Conecta WeChat a un LLM local con el plugin ClawBot de Tencent, OpenClaw o CowAgent y Ollama. WeChatFerry está archivado desde julio de 2026. Límites.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/es/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "WeChat + LLM local 2026: guia oficial com ClawBot",
+    "excerpt": "Conecte o WeChat a um LLM local com o plugin ClawBot da Tencent, OpenClaw ou CowAgent e Ollama. O WeChatFerry está arquivado desde julho de 2026. Limites.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/pt/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "ربط WeChat بنموذج LLM محلي 2026: دليل ClawBot",
+    "excerpt": "اربط WeChat بنموذج LLM محلي عبر إضافة ClawBot من Tencent مع OpenClaw أو CowAgent وOllama. مشروع WeChatFerry مؤرشف منذ يوليو 2026. الإعداد والقيود.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/ar/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "위챗과 로컬 LLM 연결 가이드 2026: ClawBot",
+    "excerpt": "텐센트의 ClawBot 플러그인과 OpenClaw 또는 CowAgent, Ollama로 위챗을 로컬 LLM에 연결합니다. WeChatFerry는 2026년 7월 보관 처리되었습니다. 설치와 제한.",
+    "publishDate": "2026-05-26",
+    "dateModified": "2026-12-14",
+    "url": "/ko/power-local-llm/wechat-local-llm-integration",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "DeepSeek-R1 vs Distills 2026: What You Actually Lose",
+    "excerpt": "You can't run the real 671B DeepSeek-R1 at home — you run a distill. Here's what distillation keeps, what it loses, and whether the gap matters.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "DeepSeek-R1 vs. Distills 2026: Was Sie wirklich verlieren",
+    "excerpt": "Das echte 671B-DeepSeek-R1 läuft nicht zu Hause, ein Distill schon. Was die Distillation behält, was sie verliert und ob die Lücke für Sie wirklich zählt.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/de/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "DeepSeek-R1 vs distills 2026 : ce que vous perdez vraiment",
+    "excerpt": "Le vrai DeepSeek-R1 671B ne tourne pas chez vous, un distill oui. Ce que la distillation conserve, ce qu’elle perd et si cet écart compte pour vous.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/fr/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "DeepSeek-R1 vs 蒸留版 2026：実際に失うもの",
+    "excerpt": "本物の671BのDeepSeek-R1は自宅で動かせず、動かすのは蒸留版です。蒸留が何を保持し、何を失い、そのギャップがあなたにとって問題かを正確に解説します。",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/ja/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "DeepSeek-R1 与蒸馏版对比 2026：你实际会失去什么",
+    "excerpt": "你无法在家运行真正的 671B DeepSeek-R1，能运行的是蒸馏版。本文准确说明蒸馏保留了什么、失去了什么，对比公开基准分数，并判断这一差距对你的使用场景是否重要。",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/zh/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "DeepSeek-R1 vs distills 2026: qué pierdes realmente",
+    "excerpt": "El DeepSeek-R1 671B real no corre en casa, pero un distill sí. Qué conserva la destilación, qué pierde y si esa brecha importa para tu caso de uso.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/es/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "DeepSeek-R1 vs distills 2026: o que você realmente perde",
+    "excerpt": "O DeepSeek-R1 671B real não roda em casa, mas um distill sim. Veja o que a destilação mantém, o que perde e se a diferença importa no seu caso.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/pt/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "⁨DeepSeek-R1⁩ مقابل النسخ المقطّرة ⁨2026⁩: ما الذي تخسره فعليًا",
+    "excerpt": "لا يمكنك تشغيل ⁨DeepSeek-R1⁩ الحقيقي بحجم ⁨671B⁩ في المنزل — أنت تشغّل نسخة مقطّرة. إليك بالضبط ما يحتفظ به التقطير، وما يخسره، وهل تهمّك الفجوة.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/ar/power-local-llm/deepseek-r1-vs-distills-explained",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "DeepSeek-R1 대 디스틸 2026: 실제로 무엇을 잃는가",
+    "excerpt": "진짜 671B DeepSeek-R1은 집에서 실행할 수 없고, 디스틸을 실행합니다. 증류가 무엇을 유지하고, 무엇을 잃으며, 그 격차가 중요한지를 정확히 설명합니다.",
+    "publishDate": "2026-06-19",
+    "dateModified": "2026-12-18",
+    "url": "/ko/power-local-llm/deepseek-r1-vs-distills-explained",
     "cluster": "power-local-llm"
   },
   {
@@ -141998,7 +143537,7 @@
     "excerpt": "What China's VPN rules say in 2026, which AI services exclude China, which domestic mirrors work without a VPN, and how three VPNs differ on features.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142007,7 +143546,7 @@
     "excerpt": "Was Chinas VPN-Regeln 2026 besagen, welche KI-Dienste China ausschließen, welche Spiegelserver ohne VPN gehen und worin sich drei VPNs unterscheiden.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/de/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/de/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142016,7 +143555,7 @@
     "excerpt": "Règles chinoises sur les VPN en 2026 : services d'IA qui excluent la Chine, miroirs utilisables sans VPN et fonctions publiées de trois VPN comparées.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/fr/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/fr/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142025,7 +143564,7 @@
     "excerpt": "2026年の中国のVPN規制の内容、中国を対象外とするAIサービス、VPNなしで使える国内ミラー、3社のVPNの公開機能の違いを整理します。利用を勧めるものではなく、法的助言でもない一般的な情報です。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ja/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/ja/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142034,7 +143573,7 @@
     "excerpt": "2026年中国对VPN的规定是什么：在中国大陆使用未经批准的VPN违反规定并可能被罚款。本文说明相关法规、不支持中国的AI服务、无需VPN的国内镜像，以及三款VPN公开功能的差异。内容仅供参考，不构成法律建议。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/zh/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/zh/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142043,7 +143582,7 @@
     "excerpt": "Qué dicen las normas chinas sobre las VPN en 2026, qué servicios de IA excluyen a China, qué espejos funcionan sin VPN y en qué se diferencian tres VPN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/es/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/es/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142052,7 +143591,7 @@
     "excerpt": "O que dizem as regras chinesas sobre VPN em 2026, quais serviços de IA excluem a China, quais espelhos funcionam sem VPN e como três VPNs se diferenciam.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/pt/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/pt/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142061,7 +143600,7 @@
     "excerpt": "ماذا تقول قواعد VPN في الصين عام 2026، وأي خدمات الذكاء الاصطناعي تستثني الصين، وأي المرايا المحلية تعمل دون VPN، وكيف تختلف ثلاث خدمات في ميزاتها.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ar/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/ar/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -142070,7 +143609,7 @@
     "excerpt": "2026년 중국의 VPN 규정, 중국을 지원하지 않는 AI 서비스, VPN 없이 쓰는 현지 미러, 세 가지 VPN의 공개 기능 차이를 정리했습니다. 이용 권유나 법률 자문이 아닌 일반 정보입니다.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ko/prompt-bites/best-vpn-for-ai-development-china-2026",
+    "url": "/ko/prompt-bites/best-vpn-for-ai-development-china",
     "cluster": "prompt-bites"
   },
   {
@@ -147182,7 +148721,7 @@
     "excerpt": "NPUs are now standard in new Windows laptop chips, but PC shipments fell 20% in Q3 2026 on memory prices and AI PC targets slipped. Ollama lists no NPU.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147191,7 +148730,7 @@
     "excerpt": "NPUs sind in neuen Windows-Laptop-Chips Standard, doch die PC-Auslieferungen sanken im 3. Quartal 2026 um 20 % (Speicherpreise). Ollama listet keine NPU.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-19",
-    "url": "/de/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/de/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147200,7 +148739,7 @@
     "excerpt": "Les NPU sont la norme dans les nouvelles puces de portables Windows, mais les livraisons de PC ont chuté de 20 % au T3 2026. Ollama ne liste aucun NPU.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/fr/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/fr/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147209,7 +148748,7 @@
     "excerpt": "新しいWindowsノートPC向けチップではNPUが標準になったが、メモリ高騰で2026年第3四半期のPC出荷は20%減。OllamaはNPU非対応のまま。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-19",
-    "url": "/ja/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/ja/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147218,7 +148757,7 @@
     "excerpt": "新款Windows笔记本芯片已普遍配备NPU,但内存涨价使2026年第三季度PC出货量同比下降20%,Ollama的硬件文档至今仍未列出任何NPU支持。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/zh/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/zh/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147227,7 +148766,7 @@
     "excerpt": "Las NPU ya son estándar en portátiles con Windows, pero los envíos de PC cayeron un 20 % en el 3T 2026 por la memoria cara. Ollama no lista NPU.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/es/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/es/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147236,7 +148775,7 @@
     "excerpt": "NPUs já são padrão nos chips de notebooks Windows, mas os embarques de PCs caíram 20% no 3º tri de 2026 com a memória cara. O Ollama não lista NPU.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/pt/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/pt/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147245,7 +148784,7 @@
     "excerpt": "أصبحت NPU معيارًا في رقائق لابتوبات Windows الجديدة، لكن شحنات الحواسيب تراجعت 20% في الربع الثالث 2026 بسبب أسعار الذاكرة. Ollama لا تدرج NPU.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/ar/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/ar/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147254,7 +148793,7 @@
     "excerpt": "새 Windows 노트북 칩은 NPU가 기본이지만 메모리 가격 탓에 2026년 3분기 PC 출하는 20% 감소했다. Ollama는 NPU를 지원 목록에 올리지 않았다.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-19",
-    "url": "/ko/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
+    "url": "/ko/prompt-bites/local-ai-trend-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
   {
@@ -147344,7 +148883,7 @@
     "excerpt": "Private RAG is on track to be standard company AI by 2027 (a forecast): data growth, compliance, on-premises vs private cloud, and 2026 evidence.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147353,7 +148892,7 @@
     "excerpt": "Private RAG on-prem oder Private Cloud? Warum es bis 2027 voraussichtlich Standard-KI-Infrastruktur wird (Prognose), mit Belegen aus dem Jahr 2026.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/de/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/de/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147362,7 +148901,7 @@
     "excerpt": "RAG privé on premise, cloud privé ou service géré : pourquoi il devrait devenir une infrastructure d'IA standard d'ici 2027 (prévision), faits de 2026.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/fr/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/fr/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147371,7 +148910,7 @@
     "excerpt": "プライベートRAGが2027年までに企業の標準AIインフラになる見通し（予測）。オンプレミスとプライベートクラウドの違い、2026年の根拠を解説します。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/ja/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/ja/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147380,7 +148919,7 @@
     "excerpt": "私有RAG到2027年有望成为企业标准AI基础设施(预测):本文说明数据增长与合规压力的推动,比较本地部署与私有云的差别,并核对2026年的调查与行业证据。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/zh/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/zh/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147389,7 +148928,7 @@
     "excerpt": "RAG privado para empresa: on-premise o nube privada, y por qué apunta a infraestructura de IA estándar en 2027 (previsión), con datos de 2026.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/es/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/es/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147398,7 +148937,7 @@
     "excerpt": "RAG privado on-premise ou em nuvem privada: por que deve virar infraestrutura de IA padrão nas empresas até 2027 (previsão), com dados de 2026.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/pt/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/pt/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147407,7 +148946,7 @@
     "excerpt": "لماذا يُتوقع أن يصبح RAG الخاص بنية تحتية معيارية للشركات بحلول 2027 (توقع)؟ مقارنة النشر المحلي والسحابة الخاصة، مع أدلة 2026.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/ar/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/ar/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147416,7 +148955,7 @@
     "excerpt": "프라이빗 RAG가 2027년까지 기업 표준 AI 인프라가 될 전망(예측)인 이유, 온프레미스와 프라이빗 클라우드의 차이, 2026년 근거를 설명합니다.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/ko/prompt-bites/local-ai-trend-2027-private-rag",
+    "url": "/ko/prompt-bites/local-ai-trend-private-rag",
     "cluster": "prompt-bites"
   },
   {
@@ -147587,7 +149126,7 @@
     "excerpt": "NAS 2027 and local AI: what UGREEN, Synology, QNAP and Asustor sell, test in beta or have announced, what stays on the device, and memory prices.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147596,7 +149135,7 @@
     "excerpt": "NAS 2027 und lokale KI: was Synology, QNAP, UGREEN und Asustor verkaufen, als Beta testen oder angekündigt haben, samt Datenschutz und Speicherpreisen.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-19",
-    "url": "/de/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/de/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147605,7 +149144,7 @@
     "excerpt": "NAS 2027 et IA locale : ce que Synology, QNAP, UGREEN et Asustor vendent, testent en bêta ou ont annoncé, vos données et les prix de la mémoire.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/fr/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147614,7 +149153,7 @@
     "excerpt": "ローカルAI向けNASの2027年に向けた現状。UGREEN、Synology、QNAP、Asustorの販売中・ベータ・発表済みの機能と、端末に残るデータ、メモリ価格の影響を整理。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-19",
-    "url": "/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/ja/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147623,7 +149162,7 @@
     "excerpt": "面向2027年的本地AI NAS现状：UGREEN、Synology、QNAP和Asustor已发售、测试中和已宣布的功能，哪些数据留在设备上，以及内存价格上涨对硬件的影响。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/zh/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147632,7 +149171,7 @@
     "excerpt": "NAS e IA local de cara a 2027: qué venden, prueban en beta o han anunciado Synology, QNAP, UGREEN y Asustor, tus datos y el precio de la memoria.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/es/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/es/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147641,7 +149180,7 @@
     "excerpt": "NAS e IA local rumo a 2027: o que Synology, QNAP, UGREEN e Asustor vendem, testam em beta ou anunciaram, seus dados e também os preços da memória.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/pt/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147650,7 +149189,7 @@
     "excerpt": "أين تقف أجهزة NAS للذكاء الاصطناعي المحلي قبيل 2027: ما تبيعه أو تختبره أو أعلنته UGREEN وSynology وQNAP وAsustor، ومصير بياناتك وأسعار الذاكرة.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-18",
-    "url": "/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/ar/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147659,7 +149198,7 @@
     "excerpt": "2027년을 앞둔 로컬 AI NAS 현황: UGREEN, Synology, QNAP, Asustor의 판매·베타·발표 기능과 기기에 남는 데이터, 메모리 가격의 영향을 정리합니다.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-19",
-    "url": "/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
+    "url": "/ko/prompt-bites/local-ai-trend-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
   {
@@ -147749,7 +149288,7 @@
     "excerpt": "Part 9 of 10: per the European Commission, EU AI Act high-risk rules apply from 2 December 2027 and 2 August 2028; plus Data Act, Japan and Korea.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147758,7 +149297,7 @@
     "excerpt": "Teil 9 von 10: Laut EU-Kommission gelten die Hochrisiko-Regeln des EU AI Act ab 2. Dezember 2027 und 2. August 2028; plus Data Act, Japan und Korea.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/de/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147767,7 +149306,7 @@
     "excerpt": "Partie 9/10 : selon la Commission européenne, l'AI Act applique ses règles à haut risque dès le 2 décembre 2027 et le 2 août 2028 ; Data Act, Japon, Corée.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/fr/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147776,7 +149315,7 @@
     "excerpt": "全10回の第9回:欧州委員会によると、EU AI Actの高リスク規則は2027年12月2日と2028年8月2日から適用。データ法の乗り換え規則、日本・韓国のAI法も整理。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/ja/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147785,7 +149324,7 @@
     "excerpt": "第9篇(共10篇):据欧盟委员会,欧盟AI法案的高风险规则自2027年12月2日和2028年8月2日起适用;另含数据法转换规则及日本、韩国AI法。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/zh/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147794,7 +149333,7 @@
     "excerpt": "Parte 9/10: según la Comisión Europea, la Ley de IA de la UE aplica sus normas de alto riesgo desde el 2 de diciembre de 2027 y el 2 de agosto de 2028.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/es/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147803,7 +149342,7 @@
     "excerpt": "Parte 9 de 10: segundo a Comissão Europeia, as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 e 2 de agosto de 2028.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/pt/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147812,7 +149351,7 @@
     "excerpt": "الجزء 9 من 10: بحسب المفوضية الأوروبية، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 و2 أغسطس 2028.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/ar/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147821,7 +149360,7 @@
     "excerpt": "10편 중 9편: 유럽연합 집행위원회에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일과 2028년 8월 2일부터 적용되며, 데이터법과 한일 AI법도 다룹니다.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-23",
-    "url": "/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "url": "/ko/prompt-bites/local-ai-trend-data-sovereignty-compliance",
     "cluster": "prompt-bites"
   },
   {
@@ -147830,7 +149369,7 @@
     "excerpt": "Part 10 of 10: no-code fine-tuning has arrived in early form (Unsloth Studio, LLaMA Board). What the workflow looks like and what it still cannot fix.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147839,7 +149378,7 @@
     "excerpt": "Teil 10 von 10: No-Code-Fine-Tuning gibt es in früher Form bereits (Unsloth Studio, LLaMA Board). Wie der Workflow aussieht und was er noch nicht löst.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/de/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/de/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147848,7 +149387,7 @@
     "excerpt": "Partie 10 sur 10 : le fine-tuning no-code existe déjà sous forme précoce (Unsloth Studio, LLaMA Board). Le workflow et ce qu'il ne règle toujours pas.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/fr/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/fr/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147857,7 +149396,7 @@
     "excerpt": "第10回（全10回）：ノーコードのファインチューニングは初期の形で既に登場（Unsloth Studio、LLaMA Board）。ワークフローの姿と、それでも解決できないこと。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/ja/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/ja/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147866,7 +149405,7 @@
     "excerpt": "第10篇(共10篇):无代码微调已以早期形态出现(Unsloth Studio、LLaMA Board)。工作流是什么样,以及它仍无法解决什么。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/zh/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/zh/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147875,7 +149414,7 @@
     "excerpt": "Parte 10 de 10: el fine-tuning sin código ya existe en forma temprana (Unsloth Studio, LLaMA Board). Cómo es el flujo de trabajo y qué sigue sin resolver.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/es/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/es/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147884,7 +149423,7 @@
     "excerpt": "Parte 10 de 10: o fine-tuning sem código já existe em forma inicial (Unsloth Studio, LLaMA Board). Como é o fluxo de trabalho e o que ainda não resolve.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/pt/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/pt/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147893,7 +149432,7 @@
     "excerpt": "الجزء 10 من 10: ظهر الضبط الدقيق بلا كود بشكل مبكر (Unsloth Studio وLLaMA Board). كيف يبدو سير العمل وما الذي لا يزال عاجزًا عن حله.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/ar/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/ar/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -147902,7 +149441,7 @@
     "excerpt": "10부 중 10부: 노코드 파인튜닝이 초기 형태로 이미 등장했습니다(Unsloth Studio, LLaMA Board). 워크플로의 모습과 여전히 해결하지 못하는 것.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
-    "url": "/ko/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "url": "/ko/prompt-bites/local-ai-trend-no-code-fine-tuning",
     "cluster": "prompt-bites"
   },
   {
@@ -153010,6 +154549,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Smart Home Devices 2026: The Local-First Buying Guide",
+    "excerpt": "Best smart home devices and systems 2026: Home Assistant Green hub, Zigbee and Thread adapters, sensors, locks and cameras, with local control compared.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Smart-Home-Geräte 2026: Der Local-First-Kaufratgeber",
+    "excerpt": "Welche Smart-Home-Geräte und Systeme 2026 empfehlenswert sind: Hub, Zigbee, Thread, Sensoren, Schlösser und Kameras mit lokaler Steuerung im Vergleich.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/de/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs Appareils de Maison Connectée 2026 : Le Guide d'Achat Local-First",
+    "excerpt": "Meilleurs objets connectés et systèmes pour la maison en 2026 : hub, Zigbee, Thread, capteurs, serrures et caméras, comparés selon le contrôle local.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/fr/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ja",
+    "title": "2026年 最適なスマートホーム機器：ローカルファースト購入ガイド",
+    "excerpt": "2026年のスマートホーム機器とシステムのおすすめを紹介。ハブ、Zigbee・Thread、センサー、スマートロック、カメラを、ローカル制御の観点で比較し、構成例と価格もまとめます。",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/ja/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "zh",
+    "title": "2026 年最佳智能家居设备：本地优先购买指南",
+    "excerpt": "2026年智能家居设备与系统怎么选：中枢、Zigbee与Thread适配器、传感器、智能门锁和摄像头的推荐，从本地控制角度对比各大平台所需的中枢设备，并附入门套件与价格。",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/zh/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores Dispositivos Smart Home 2026: La Guía de Compra Local-First",
+    "excerpt": "Mejores dispositivos y sistemas smart home 2026: hub Home Assistant Green, Zigbee y Thread, sensores, cerraduras y cámaras, comparados por control local.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/es/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores Dispositivos de Casa Inteligente 2026: Guia Local-First",
+    "excerpt": "Melhores aparelhos e sistemas de casa inteligente em 2026: hub, Zigbee, Thread, sensores, fechaduras e câmeras, comparados pelo controle local.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/pt/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أجهزة المنزل الذكي 2026: دليل الشراء المحلي أولًا",
+    "excerpt": "أفضل أجهزة وأنظمة المنزل الذكي 2026: المركز ومحوّلات Zigbee وThread والمستشعرات والأقفال والكاميرات، مع مقارنة الأنظمة من حيث التحكم المحلي.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/ar/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ko",
+    "title": "2026년 최고의 스마트 홈 기기: 로컬 퍼스트 구매 가이드",
+    "excerpt": "2026년 스마트 홈 기기와 시스템 추천: 허브, Zigbee·Thread 어댑터, 센서, 도어록, 카메라를 로컬 제어 관점에서 비교하고, 플랫폼별로 필요한 허브와 입문 키트 가격을 정리했습니다.",
+    "publishDate": "2026-06-04",
+    "dateModified": "2026-12-18",
+    "url": "/ko/smart-home/best-smart-home-devices",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "en",
     "title": "Smart Home for Beginners: Where to Start in 2026",
     "excerpt": "New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.",
     "publishDate": "2026-06-04",
@@ -155602,6 +157222,87 @@
   },
   {
     "lang": "en",
+    "title": "The EU Data Act and Your Smart Home (2026)",
+    "excerpt": "EU Data Act for smart home owners: get your device data, share it with a third party, what is excluded, how to ask and what it means for Home Assistant.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "de",
+    "title": "Der EU Data Act und dein Smart Home (2026)",
+    "excerpt": "EU Data Act und Datenschutz im Smart Home: Gerätedaten auch von Küchengeräten abrufen und an Dritte weitergeben, Ausnahmen, Antrag und Beschwerde.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/de/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "fr",
+    "title": "Le règlement européen sur les données (Data Act) et votre maison connectée (2026)",
+    "excerpt": "Data Act et maison connectée : accéder aux données de vos appareils, les partage avec un tiers, limites, demande et réclamation auprès de l'autorité.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/fr/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ja",
+    "title": "EUデータ法とあなたのスマートホーム（2026年）",
+    "excerpt": "EUデータ法でスマート家電のデータを取得し第三者へ渡せます。対象外となる範囲、依頼の手順、苦情の申し立て先、日本のメーカーへの影響も解説します。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/ja/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "zh",
+    "title": "欧盟《数据法案》与你的智能家居（2026年）",
+    "excerpt": "欧盟《数据法案》让智能家居用户获取设备数据并交给第三方。本文说明哪些数据不在范围内、如何提出请求、向哪里投诉，以及它对本地优先智能家居方案的实际影响。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/zh/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "es",
+    "title": "La Ley de Datos de la UE y tu hogar inteligente (2026)",
+    "excerpt": "Ley de Datos de la UE en tu hogar inteligente: accede a los datos de tus aparatos, compártelos con un tercero, límites, cómo pedirlos y cómo reclamar.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/es/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "pt",
+    "title": "A Lei de Dados da UE e sua casa inteligente (2026)",
+    "excerpt": "Lei de Dados da UE na casa inteligente: acesse os dados dos aparelhos, envie a um terceiro, veja os limites, como pedir e onde reclamar na União Europeia.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/pt/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ar",
+    "title": "قانون البيانات الأوروبي ومنزلك الذكي (⁨2026⁩)",
+    "excerpt": "قانون البيانات الأوروبي يتيح لمستخدم المنزل الذكي الوصول إلى بيانات أجهزته ومشاركتها مع طرف ثالث. تعرف على الاستثناءات وطريقة الطلب وأين تقدّم الشكوى.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/ar/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ko",
+    "title": "EU 데이터법과 당신의 스마트홈 (2026년)",
+    "excerpt": "EU 데이터법으로 스마트홈 기기 데이터를 받아 제3자에게 전달할 수 있습니다. 제외 범위, 요청 방법, 신고 창구와 국내 제조사에 미치는 영향을 설명합니다.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-19",
+    "url": "/ko/smart-home/eu-data-act-smart-home",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "en",
     "title": "IKEA's Matter Ecosystem: Complete Guide (2026)",
     "excerpt": "IKEA's 2026 Matter-over-Thread range: the DIRIGERA hub ($139.99), which sensors need a Thread border router, and what IKEA doesn't sell (cameras, thermostats).",
     "publishDate": "2026-07-16",
@@ -156169,6 +157870,168 @@
   },
   {
     "lang": "en",
+    "title": "Best Smart Locks 2026: Local Control & Home Assistant",
+    "excerpt": "Best smart locks 2026 for local control: Aqara, Yale, Schlage, Nuki and SwitchBot compared by protocol and door type, with Home Assistant security tips.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "de",
+    "title": "Bestes Smart Lock 2026: lokal ohne Cloud steuern",
+    "excerpt": "Bestes Smart Lock 2026 ohne Cloud: Nuki, Aqara, Yale, Schlage und SwitchBot nach Protokoll und Türtyp verglichen, mit Sicherheitstipps zu Home Assistant.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/de/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleure serrure connectée 2026 : contrôle local",
+    "excerpt": "Meilleure serrure connectée 2026 sans cloud : Nuki, Aqara, Yale, Schlage et SwitchBot comparées par protocole et porte, avec des conseils de sécurité.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/fr/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ja",
+    "title": "スマートロックおすすめ2026：ローカル制御対応",
+    "excerpt": "クラウドなしで使えるスマートロックを比較。Aqara、Yale、Schlage、Nuki、SwitchBotを通信規格とドアの種類で整理し、Home Assistantの安全対策も解説します。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ja/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "zh",
+    "title": "2026智能门锁推荐：本地控制与Home Assistant",
+    "excerpt": "无需厂商云端的智能门锁怎么选：按通信协议和门锁类型对比Aqara、Yale、Schlage、Nuki与SwitchBot，并说明Home Assistant的安全更新与防护要点。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/zh/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "es",
+    "title": "Mejor cerradura inteligente 2026 con control local",
+    "excerpt": "Mejor cerradura inteligente 2026 sin nube: Nuki, Aqara, Yale, Schlage y SwitchBot comparadas por protocolo y tipo de puerta, con consejos de seguridad.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/es/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhor fechadura inteligente 2026 com controle local",
+    "excerpt": "Melhor fechadura inteligente 2026 sem nuvem: Nuki, Aqara, Yale, Schlage e SwitchBot comparadas por protocolo e tipo de porta, com dicas de segurança.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/pt/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل قفل ذكي 2026 بتحكم محلي مع Home Assistant",
+    "excerpt": "أفضل الأقفال الذكية دون سحابة الشركة المصنّعة: مقارنة Aqara وYale وSchlage وNuki وSwitchBot حسب البروتوكول ونوع الباب، مع نصائح الأمان.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ar/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ko",
+    "title": "2026 스마트 도어락 추천: 로컬 제어와 Home Assistant",
+    "excerpt": "제조사 클라우드 없이 쓰는 스마트 도어락 비교: Aqara, Yale, Schlage, Nuki, SwitchBot을 규격과 문 형태별로 정리하고 보안 수칙을 안내합니다.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ko/smart-home/best-smart-locks-local-control",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "en",
+    "title": "Best Smart Thermostats for Home Assistant and Local AI (2026)",
+    "excerpt": "Smart thermostats with local Zigbee, Z-Wave or Matter control for Home Assistant and local AI, with prices, plus what ecobee, Nest and tado need.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "de",
+    "title": "Beste smarte Thermostate für Home Assistant und lokale KI (2026)",
+    "excerpt": "Smarte Thermostate mit lokaler Steuerung per Zigbee, Z-Wave oder Matter für Home Assistant und lokale KI, mit Preisen und Hinweisen zu tado und ecobee.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/de/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs thermostats connectés pour Home Assistant et l’IA locale (2026)",
+    "excerpt": "Thermostats connectés pilotables en local par Zigbee, Z-Wave ou Matter avec Home Assistant et une IA locale, avec les prix et les limites du cloud.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/fr/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ja",
+    "title": "Home AssistantとローカルAI向けスマートサーモスタット(2026年)",
+    "excerpt": "Zigbee・Z-Wave・MatterでHome Assistantからローカル制御できるスマートサーモスタットを暖房方式別に紹介。価格、ecobeeやNestがクラウドに依存する点も解説します。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ja/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "zh",
+    "title": "适配Home Assistant与本地AI的智能恒温器推荐(2026年)",
+    "excerpt": "按供暖方式推荐可通过Zigbee、Z-Wave或Matter在Home Assistant中本地控制的智能恒温器,附价格,并说明ecobee、Nest等哪些功能依赖云端。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/zh/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores termostatos Zigbee y Matter para Home Assistant (2026)",
+    "excerpt": "Termostatos Zigbee, Z-Wave y Matter para Home Assistant con control local, también para IA local: opciones por tipo de calefacción, precios y avisos.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/es/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores termostatos inteligentes para Home Assistant e IA local (2026)",
+    "excerpt": "Termostatos com controle local por Zigbee, Z-Wave ou Matter para Home Assistant e IA local: opções por tipo de aquecimento, preços e o que usa nuvem.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/pt/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل منظمات الحرارة الذكية لـ Home Assistant والذكاء الاصطناعي المحلي (2026)",
+    "excerpt": "منظمات حرارة ذكية تعمل محلياً عبر Zigbee أو Z-Wave أو Matter مع Home Assistant والذكاء الاصطناعي المحلي، مع الأسعار وما يعتمد على السحابة.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ar/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ko",
+    "title": "Home Assistant와 로컬 AI를 위한 스마트 온도조절기 추천(2026)",
+    "excerpt": "Zigbee, Z-Wave, Matter로 Home Assistant에서 로컬 제어할 수 있는 스마트 온도조절기를 난방 방식별로 정리했습니다. 가격과 클라우드에 의존하는 부분도 설명합니다.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ko/smart-home/best-smart-thermostats-local-ai",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "en",
     "title": "Best Zigbee & Thread USB Dongles for Home Assistant (2026)",
     "excerpt": "Best Zigbee and Thread USB dongles for Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE coordinators, current prices, and which one to buy.",
     "publishDate": "2026-07-16",
@@ -156489,6 +158352,87 @@
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
     "url": "/ko/smart-home/nvidia-jetson-orin-nano-smart-home-review",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "en",
+    "title": "Best Smart Plugs With Energy Monitoring (2026), Compared",
+    "excerpt": "Smart plugs with energy monitoring for Home Assistant in 2026: Aqara, Zooz, Shelly and Sonoff compared by protocol, max load, local data and price.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "de",
+    "title": "Smart Plug mit Energiemonitoring für Home Assistant (2026)",
+    "excerpt": "Welche Steckdose für Home Assistant misst den Stromverbrauch lokal? Zigbee Smart Plug von Aqara, Shelly und US-Modelle nach Nennlast und Preis verglichen.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/de/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "fr",
+    "title": "Prise connectée avec suivi de consommation : le choix 2026",
+    "excerpt": "Prises connectées avec suivi de consommation pour Home Assistant : Aqara, Shelly, Zooz et Sonoff comparées par protocole, charge maximale et prix.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/fr/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ja",
+    "title": "Home Assistant向け電力量モニタリング対応スマートプラグのおすすめ（2026年版）",
+    "excerpt": "2026年版、Home Assistant向け電力量モニタリング対応スマートプラグのおすすめ、現行価格付き：ローカルでエネルギーデータを報告するプラグをプロトコル別・購入前確認事項別に比較。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ja/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "zh",
+    "title": "Home Assistant最佳能耗监测智能插座推荐（2026年）",
+    "excerpt": "2026年Home Assistant最佳能耗监测智能插座推荐，含最新价格：按协议和购买前核实要点对比能本地上报能耗数据的插座。",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/zh/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores enchufes inteligentes con medidor de consumo 2026",
+    "excerpt": "Enchufes inteligentes Zigbee y WiFi con medidor de consumo para Home Assistant: Aqara, Shelly, Zooz y Sonoff comparados por carga máxima y precio.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/es/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "pt",
+    "title": "Tomada inteligente com medidor de consumo: guia 2026",
+    "excerpt": "Tomadas inteligentes com medidor de consumo para Home Assistant: Aqara, Shelly, Zooz e Sonoff comparadas por protocolo, carga máxima e preço em 2026.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/pt/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل المقابس الذكية لمراقبة استهلاك الطاقة (2026)",
+    "excerpt": "مقابس ذكية لمراقبة استهلاك الطاقة مع Home Assistant: مقارنة بين Aqara وZooz وShelly وSonoff حسب البروتوكول والحمل الأقصى والبيانات المحلية والسعر.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ar/smart-home/best-energy-monitoring-smart-plugs",
+    "cluster": "smart-home"
+  },
+  {
+    "lang": "ko",
+    "title": "스마트 플러그 추천 (2026): 전력 측정 4종 비교",
+    "excerpt": "전력 사용량을 재는 스마트 플러그 추천: Aqara, Zooz, Shelly, Sonoff를 Home Assistant 연동 방식, 최대 부하, 가격으로 비교하고 220V 주의점을 정리했습니다.",
+    "publishDate": "2026-07-16",
+    "dateModified": "2026-12-11",
+    "url": "/ko/smart-home/best-energy-monitoring-smart-plugs",
     "cluster": "smart-home"
   },
   {

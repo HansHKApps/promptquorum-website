@@ -18,7 +18,7 @@ const DIRECTORY_LINK_PAGES = new Set([
   'local-llms:best-cpu-only-llm',
   'local-llms:small-local-llm-models',
   'local-llms:fastest-local-llms-low-end-pcs',
-  'power-local-llm:best-local-llm-apps-android-2026',
+  'power-local-llm:best-local-llm-apps-android',
   'power-local-llm:uncensored-local-llm-creative-writing-ethics',
 ])
 

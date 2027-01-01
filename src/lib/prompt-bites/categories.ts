@@ -370,7 +370,7 @@ export const PROMPT_BITES_CATEGORIES: PromptBiteCategory[] = [
       'best-vpn-downloading-ai-models',
       'best-local-llm-legal-medical-privacy',
       'best-pii-redaction-tool-local-llm',
-      'best-vpn-for-ai-development-china-2026',
+      'best-vpn-for-ai-development-china',
       'are-uncensored-models-safe-to-download',
     ],
   },

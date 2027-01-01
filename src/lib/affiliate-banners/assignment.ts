@@ -54,7 +54,7 @@ export const AFF_BANNER_GROUPS_PHASE1: Readonly<Record<string, AssignmentEntry>>
   '/prompt-bites/best-budget-ai-laptop-under-1000': { cell: 'B1', tier: 'high' },
   '/prompt-bites/best-intel-arc-gpu-local-llm': { cell: 'B1', tier: 'high' },
   '/prompt-bites/best-local-llm-obsidian-integration': { cell: 'B1', tier: 'medium' },
-  '/prompt-bites/best-vpn-for-ai-development-china-2026': { cell: 'B1', tier: 'medium' },
+  '/prompt-bites/best-vpn-for-ai-development-china': { cell: 'B1', tier: 'medium' },
   '/prompt-bites/mac-mini-m4-local-llm': { cell: 'B1', tier: 'high' },
   '/smart-home/best-mini-pc-home-assistant-local-ai': { cell: 'B1', tier: 'high' },
   '/smart-home/gmktec-g3-plus-local-ai-review': { cell: 'B1', tier: 'high' },

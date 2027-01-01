@@ -52,7 +52,7 @@ export const BANNER_IMAGE_TEST_ARMS: Readonly<Record<string, string>> = {
   '/prompt-bites/best-npu-copilot-pc-local-llm': 'current',
   '/prompt-bites/best-rtx-4090-setup-70b-models': 'v2',
   '/prompt-bites/best-vpn-downloading-ai-models': 'current',
-  '/prompt-bites/best-vpn-for-ai-development-china-2026': 'v2',
+  '/prompt-bites/best-vpn-for-ai-development-china': 'v2',
   '/prompt-bites/best-windows-laptop-local-llm-under-1500': 'current',
   '/prompt-bites/cheapest-way-to-run-70b-model-locally': 'v2',
   '/prompt-bites/cloud-gpu-cost-per-hour': 'current',

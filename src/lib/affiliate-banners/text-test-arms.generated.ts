@@ -106,7 +106,7 @@ export const BANNER_TEXT_TEST_ARMS: Readonly<Record<string, string>> = {
   '/prompt-bites/best-pii-redaction-tool-local-llm': 'T1',
   '/prompt-bites/best-rtx-4090-setup-70b-models': 'T1',
   '/prompt-bites/best-vpn-downloading-ai-models': 'T2',
-  '/prompt-bites/best-vpn-for-ai-development-china-2026': 'T2',
+  '/prompt-bites/best-vpn-for-ai-development-china': 'T2',
   '/prompt-bites/best-windows-laptop-local-llm-under-1500': 'P1',
   '/prompt-bites/cheapest-way-to-run-70b-model-locally': 'T1',
   '/prompt-bites/cloud-gpu-cost-per-hour': 'C',

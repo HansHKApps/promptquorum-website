@@ -334,7 +334,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       title: 'ここから始める',
       intro: 'よくある4つの目的です。当てはまるものを選んでください。',
       badge: 'ここから始める',
-      rulesSlug: 'balcony-solar-japan-status-2027',
+      rulesSlug: 'balcony-solar-japan-status',
       goals: { kits: '最適なキットを探す', rules: '日本の現状を確認する', noCloud: 'メーカーのクラウドなしで監視する', payback: '元が取れるか確認する' },
     },
     explore: {

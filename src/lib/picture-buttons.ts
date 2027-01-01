@@ -57,14 +57,14 @@ export const PICTURE_BUTTON_PAGES: ReadonlySet<string> = new Set([
   'm4-max-vs-m4-pro-local-llm',
   'mac-mini-m4-local-llm',
   'novita-ai-review',
-  'qwen-local-deployment-complete-guide-2026',
+  'qwen-local-deployment-complete-guide',
   'rtx-3090-local-llm-buy-or-rent',
   'rtx-4060-vs-rtx-3060-12gb',
   'runpod-review',
   'runpod-vs-vastai-pricing',
   'vast-ai-review',
   'vultr-digitalocean-upcloud-gpu-cloud',
-  'wechat-bot-local-llm-personal-assistant-2026',
+  'wechat-bot-local-llm-personal-assistant',
 ])
 
 /**

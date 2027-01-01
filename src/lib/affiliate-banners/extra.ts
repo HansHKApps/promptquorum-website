@@ -145,7 +145,7 @@ export const AFF_SIDE_PANEL_PAGES: Readonly<Record<string, 'left' | 'right'>> = 
   '/prompt-bites/best-gpu-under-600-local-llm': 'right',
   '/prompt-bites/best-npu-copilot-pc-local-llm': 'right',
   '/prompt-bites/best-vpn-downloading-ai-models': 'left',
-  '/prompt-bites/best-vpn-for-ai-development-china-2026': 'left',
+  '/prompt-bites/best-vpn-for-ai-development-china': 'left',
   '/prompt-bites/cheapest-way-to-run-70b-model-locally': 'right',
   '/prompt-bites/deepseek-r1-distill-vram-cheatsheet': 'left',
   '/prompt-bites/mac-mini-m4-local-llm': 'right',

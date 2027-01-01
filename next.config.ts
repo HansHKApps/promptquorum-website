@@ -44,6 +44,12 @@ const KEY_TO_SLUG_REDIRECTS: Array<[string, string, string]> = [
 ]
 
 const YEAR_SLUG_REDIRECTS: Array<[string, string]> = [
+      ['/prompt-bites/best-vpn-for-ai-development-china-2026', '/prompt-bites/best-vpn-for-ai-development-china'],
+      ['/prompt-bites/local-ai-trend-2027-ai-nas-home-server', '/prompt-bites/local-ai-trend-ai-nas-home-server'],
+      ['/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization', '/prompt-bites/local-ai-trend-ai-pc-npu-normalization'],
+      ['/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance', '/prompt-bites/local-ai-trend-data-sovereignty-compliance'],
+      ['/prompt-bites/local-ai-trend-2027-no-code-fine-tuning', '/prompt-bites/local-ai-trend-no-code-fine-tuning'],
+      ['/prompt-bites/local-ai-trend-2027-private-rag', '/prompt-bites/local-ai-trend-private-rag'],
       ['/local-llms/best-local-llms-2026', '/local-llms/best-local-llms'],
       ['/local-llms/local-llm-model-updates-2026', '/local-llms/local-llm-model-updates'],
       ['/local-llms/glm-5-2-open-weights-frontier-2026', '/local-llms/glm-5-2-open-weights-frontier'],

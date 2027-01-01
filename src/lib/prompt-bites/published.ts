@@ -69,7 +69,7 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'chinese-prompting-vs-english-prompting',
   'sillytavern-chinese-roleplay-setup',
   // Commercial Sprint 2026-05-26
-  'best-vpn-for-ai-development-china-2026',
+  'best-vpn-for-ai-development-china',
   'best-mini-pc-for-ollama-server-always-on',
   'best-egpu-setup-for-macbook-local-llm-2026',
   'best-cloud-gpu-for-fine-tuning-under-1-per-hour',
@@ -150,15 +150,15 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
 
   // Local AI Trends 2027 — 10-part series (all 9 languages)
   'local-ai-trend-cloud-subsidy-collapse',
-  'local-ai-trend-2027-ai-pc-npu-normalization',
+  'local-ai-trend-ai-pc-npu-normalization',
   'local-ai-trend-small-language-models',
-  'local-ai-trend-2027-private-rag',
+  'local-ai-trend-private-rag',
   'local-ai-trend-frontier-desktop-ai',
   'local-ai-trend-hybrid-local-cloud-routing',
-  'local-ai-trend-2027-ai-nas-home-server',
+  'local-ai-trend-ai-nas-home-server',
   'local-ai-trend-local-agentic-ai',
-  'local-ai-trend-2027-data-sovereignty-compliance',
-  'local-ai-trend-2027-no-code-fine-tuning',
+  'local-ai-trend-data-sovereignty-compliance',
+  'local-ai-trend-no-code-fine-tuning',
   'are-uncensored-models-safe-to-download',
 ])
 

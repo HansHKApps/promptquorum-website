@@ -124,7 +124,7 @@
       "placement": "methodology"
     }
   },
-  "best-gpu-buying-guide-local-llm-2026": {
+  "best-gpu-buying-guide-local-llm": {
     "embedShort": {"id": "-X0gfkyeve8", "title": "GPU prices jumped in 2026: RTX 5090 at 2.5x launch price", "durationSeconds": 29},
     "twoMin": {
       "id": "Jt2aMfLeeaM",
@@ -420,7 +420,7 @@
       {"id": "37GsEggku_M", "durationSeconds": 45, "title": "StableSwarmUI: a local front end for AI image generation #Shorts"}
     ]
   },
-  "apple-mlx-vs-nvidia-cuda-local-llm-2026": {
+  "apple-mlx-vs-nvidia-cuda-local-llm": {
     "twoMin": {"id": "VBIdHT8TYR8", "title": "Apple MLX vs NVIDIA CUDA for local LLMs in two minutes", "description": "A two-minute comparison of Apple MLX and NVIDIA CUDA for local LLMs.", "uploadDate": "2026-12-13", "durationSeconds": 94},
     "full": {"id": "FoCeJe0KCt0", "title": "Apple MLX vs NVIDIA CUDA for local LLMs: the complete comparison", "description": "A complete comparison of Apple MLX and NVIDIA CUDA for local LLMs.", "uploadDate": "2026-12-13", "durationSeconds": 186, "placement": "verdict"},
     "shorts": [
