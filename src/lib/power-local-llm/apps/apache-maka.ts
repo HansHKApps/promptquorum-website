@@ -5,9 +5,9 @@
 // (published 2026-12-13; DMG + setup.exe checksums matched SHA256SUMS.txt) and privacy.apache.org.
 // Signature check on the 0.3.0 convenience builds: macOS app is ad-hoc signed (no Developer ID), no stapled ticket, Gatekeeper
 // (spctl) rejects it; the Windows setup.exe has an empty Authenticode certificate table. Files were inspected, the app was never run.
-// The Baka assistant and the channel plugins (Feishu, DingTalk, WeChat, Slack, Discord, Telegram) shown on the website are not in the
-// 0.3.0 source tree (they are on main). iOS exists only as an unofficial nightly .ipa, so 'ios' is not listed as a platform.
-// Last upstream update: 2026-12-25 = latest commits on main (release 0.3.0: 2026-12-13) -> NOT stale.
+// 0.4.0 (published 2026-12-31) includes the Baka assistant and the channel plugins (Feishu, DingTalk, WeChat, Slack, Discord, Telegram).
+// Signature check repeated on the 0.4.0 builds 2027-01-01: same result. The downloads page still listed 0.3.0 as the official release. iOS exists only as an unofficial nightly .ipa, so 'ios' is not listed as a platform.
+// Last upstream update: 2027-01-01 = latest commit on main (desktop builds 0.4.0: 2026-12-31) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   categories: ['autonomous-agents', 'computer-browser-agents'],
   interfaces: ['desktop', 'cli'],
   locality: 'hybrid', // runtime and state on the machine; inference goes to the provider the user picks (cloud) or a local server (Ollama, LM Studio, LocalAI)
-  platforms: ['mac', 'win', 'linux'], // 0.3.0 assets: macOS arm64, Windows x64, Linux x64/arm64
+  platforms: ['mac', 'win', 'linux'], // 0.4.0 assets: macOS arm64, Windows x64, Linux x64/arm64
   worksWith: ['Ollama', 'LM Studio', 'LocalAI', 'OpenAI', 'Anthropic', 'Google', 'OpenRouter', 'Claude Code', 'Codex'],
   mcpSupport: true,
   engine: 'external',
@@ -34,7 +34,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/apache/maka',
   },
   installEffort: 'installer',
-  installEvidence: 'v0.3.0-incubating release assets: Maka-0.3.0-macos-arm64.dmg, Maka-0.3.0-windows-x64-setup.exe, Linux x64/arm64 .tar.gz with install.sh (convenience builds, not official ASF releases; macOS and Windows files carry no developer signature); checked 2026-12-25',
+  installEvidence: 'v0.4.0-incubating release assets: Maka-0.4.0-macos-arm64.dmg, Maka-0.4.0-windows-x64-setup.exe, Linux x64/arm64 .tar.gz with install.sh (convenience builds, not official ASF releases; macOS and Windows files carry no developer signature); checked 2027-01-01',
   hqCountry: 'US',
   hqCountrySource: 'https://privacy.apache.org/policies/privacy-policy-public.html', // controller: The Apache Software Foundation, Wilmington, DE, U.S.A.
   tagline: {
@@ -49,11 +49,11 @@ export const app: ToolRecord = {
     ko: 'Apache 인큐베이터의 에이전트 작업 공간. 데스크톱과 터미널을 지원하며 내 PC에서 로컬 또는 클라우드 모델과 함께 작동',
   },
   reviewSlug: 'apache-maka-review',
-  pqReview: { date: '2026-12-25', version: '0.3.0', versionSourceUrl: 'https://github.com/apache/maka/releases/tag/v0.3.0-incubating' },
+  pqReview: { date: '2027-01-01', version: '0.4.0', versionSourceUrl: 'https://github.com/apache/maka/releases/tag/v0.4.0-incubating' },
   // Comparison attributes from the README, platform/sandbox and the 0.3.0 source tree, 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true, sandbox: true },
-  verdict: 'Best for developers who want an open-source agent workspace with OS sandboxing that can use Ollama or LM Studio; limited by incubator status, desktop builds without a developer signature and website features (Baka, messaging bridges) that are not in the 0.3.0 source.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // latest commits on main (GitHub, read 2026-12-25); latest release v0.3.0-incubating 2026-12-13
+  verdict: 'Best for developers who want an open-source agent workspace with OS sandboxing that can use Ollama or LM Studio; limited by incubator status, desktop builds without a developer signature.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01', // latest commit on main (GitHub, read 2027-01-01); latest release v0.4.0-incubating 2026-12-31
   lastUpstreamUpdateSource: 'https://github.com/apache/maka/commits/main',
 }
