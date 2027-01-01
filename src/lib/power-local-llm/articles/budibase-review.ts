@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A hosted provider you add (Anthropic, Google, Mistral, OpenAI, OpenRouter or Groq) receives the prompts and data sent to it.",
           "The self-hosted AI docs say Budibase AI needs outbound HTTPS from the installation to Budibase Cloud and `budibase.app`; they do not say which data is sent.",
           "The vendor says agents can only use the tools and data they are granted permission for, and that a self-hostable platform lets you keep control over data residency when you choose the model.",
-          "The repository’s Docker Compose file sets `ENABLE_ANALYTICS` to `\"true\"`, and the sources read here do not say what is sent. Check that setting before production use.",
+          "The repository’s Docker Compose file sets `ENABLE_ANALYTICS` to `\"true\"`, and the file does not say what is sent. Check that setting before production use.",
           "The pricing page lists Community with one workspace, one day of automation log retention and without the public API."
         ]
       },
@@ -669,7 +669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ein hinzugefügter gehosteter Anbieter (Anthropic, Google, Mistral, OpenAI, OpenRouter oder Groq) erhält die Prompts und mitgesendeten Daten.",
           "Laut Doku zu selbst gehosteten KI-Funktionen braucht Budibase AI ausgehendes HTTPS von der Installation zu Budibase Cloud und `budibase.app`; welche Daten gesendet werden, steht dort nicht.",
           "Der Anbieter sagt, Agenten dürften nur Werkzeuge und Daten nutzen, für die sie Berechtigungen haben, und eine selbst hostbare Plattform lasse Ihnen die Kontrolle über den Datenstandort, wenn Sie das Modell wählen.",
-          "Die Docker-Compose-Datei im Repository setzt `ENABLE_ANALYTICS` auf `\"true\"`, und die hier gelesenen Quellen sagen nicht, was gesendet wird. Prüfen Sie diese Einstellung vor dem Produktivbetrieb.",
+          "Die Docker-Compose-Datei im Repository setzt `ENABLE_ANALYTICS` auf `\"true\"`, und die Datei sagt nicht, was gesendet wird. Prüfen Sie diese Einstellung vor dem Produktivbetrieb.",
           "Die Preisseite führt Community mit einem Workspace, einem Tag Aufbewahrung der Automatisierungsprotokolle und ohne öffentliche API."
         ]
       },
@@ -755,8 +755,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[Baserow Test](/de/power-local-llm/baserow-review) — selbst gehostete No-Code-Datenbank mit KI-Feld.",
-          "[n8n Test](/de/power-local-llm/n8n-review) — Workflow-Automatisierung mit Knoten für lokale Modelle.",
+          "[Baserow Rezension](/de/power-local-llm/baserow-review) — selbst gehostete No-Code-Datenbank mit KI-Feld.",
+          "[n8n Rezension](/de/power-local-llm/n8n-review) — Workflow-Automatisierung mit Knoten für lokale Modelle.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Un proveedor alojado que añadas (Anthropic, Google, Mistral, OpenAI, OpenRouter o Groq) recibe los prompts y los datos enviados.",
           "La documentación de funciones de IA autoalojadas dice que Budibase AI necesita HTTPS saliente desde la instalación hacia Budibase Cloud y `budibase.app`; no indica qué datos se envían.",
           "El proveedor dice que los agentes solo pueden usar las herramientas y los datos para los que tienen permiso, y que una plataforma autoalojable te deja el control de la residencia de los datos cuando eliges el modelo.",
-          "El archivo Docker Compose del repositorio fija `ENABLE_ANALYTICS` en `\"true\"`, y las fuentes leídas no dicen qué se envía. Revisa ese ajuste antes de usarlo en producción.",
+          "El archivo Docker Compose del repositorio fija `ENABLE_ANALYTICS` en `\"true\"`, y el archivo no dice qué se envía. Revisa ese ajuste antes de usarlo en producción.",
           "La página de precios lista Community con un solo workspace, un día de retención de registros de automatización y sin la API pública."
         ]
       },
@@ -1419,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Un fournisseur hébergé que vous ajoutez (Anthropic, Google, Mistral, OpenAI, OpenRouter ou Groq) reçoit les prompts et les données envoyés.",
           "La documentation des fonctions d’IA en auto-hébergement dit que Budibase AI exige du HTTPS sortant depuis l’installation vers Budibase Cloud et `budibase.app` ; elle n’indique pas quelles données sont envoyées.",
           "L’éditeur affirme que les agents ne peuvent utiliser que les outils et les données pour lesquels ils ont une autorisation, et qu’une plateforme auto-hébergeable vous laisse le contrôle de la localisation des données lorsque vous choisissez le modèle.",
-          "Le fichier Docker Compose du dépôt met `ENABLE_ANALYTICS` à `\"true\"`, et les sources lues ici ne disent pas ce qui est envoyé. Vérifiez ce réglage avant la mise en production.",
+          "Le fichier Docker Compose du dépôt met `ENABLE_ANALYTICS` à `\"true\"`, et le fichier ne dit pas ce qui est envoyé. Vérifiez ce réglage avant la mise en production.",
           "La page des tarifs présente Community avec un seul espace de travail, un jour de conservation des journaux d’automatisation et sans l’API publique."
         ]
       },
@@ -1505,8 +1505,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "À lire aussi",
         items: [
-          "[Test de Baserow](/fr/power-local-llm/baserow-review) — base de données no-code auto-hébergée avec champ IA.",
-          "[Test de n8n](/fr/power-local-llm/n8n-review) — automatisation de workflows avec nœuds de modèles locaux.",
+          "[Avis sur Baserow](/fr/power-local-llm/baserow-review) — base de données no-code auto-hébergée avec champ IA.",
+          "[Avis sur n8n](/fr/power-local-llm/n8n-review) — automatisation de workflows avec nœuds de modèles locaux.",
           "[Annuaire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1794,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "追加したホスト型プロバイダー（Anthropic、Google、Mistral、OpenAI、OpenRouter、Groq）には、送信したプロンプトとデータが渡ります。",
           "セルフホスト向けAI機能のドキュメントによれば、Budibase AIにはインストール環境からBudibase Cloudと`budibase.app`への外向きHTTPSが必要です。どのデータが送られるかは書かれていません。",
           "ベンダーは、エージェントは許可されたツールとデータしか使えず、セルフホスト可能な基盤ならモデルを選ぶ際にデータの所在を自分で管理できると述べています。",
-          "リポジトリのDocker Composeファイルは`ENABLE_ANALYTICS`を`\"true\"`に設定しており、今回読んだ資料には送信内容の記載がありません。本番利用の前にこの設定を確認してください。",
+          "リポジトリのDocker Composeファイルは`ENABLE_ANALYTICS`を`\"true\"`に設定しており、ファイルには送信内容の記載がありません。本番利用の前にこの設定を確認してください。",
           "料金ページでは、Communityはワークスペース1つ、自動化ログの保持1日で、公開APIは利用できないと記載されています。"
         ]
       },
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "你添加的托管提供方（Anthropic、Google、Mistral、OpenAI、OpenRouter 或 Groq）会收到发送给它的提示词和数据。",
           "自托管 AI 功能文档称，Budibase AI 需要安装环境向 Budibase Cloud 和 `budibase.app` 发起出站 HTTPS；未说明发送哪些数据。",
           "厂商称智能体只能使用被授权的工具和数据，并称在选择模型时，可自托管的平台让你掌控数据所在位置。",
-          "仓库中的 Docker Compose 文件将 `ENABLE_ANALYTICS` 设为 `\"true\"`，而本文所读资料未说明发送哪些内容。正式使用前请检查此设置。",
+          "仓库中的 Docker Compose 文件将 `ENABLE_ANALYTICS` 设为 `\"true\"`，而该文件未说明发送哪些内容。正式使用前请检查此设置。",
           "定价页列出的 Community 限制为一个工作区、自动化日志保留一天，且没有公开 API。"
         ]
       },
@@ -2544,7 +2544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Um provedor hospedado que você adicionar (Anthropic, Google, Mistral, OpenAI, OpenRouter ou Groq) recebe os prompts e os dados enviados.",
           "A documentação dos recursos de IA auto-hospedados diz que o Budibase AI exige HTTPS de saída da instalação para o Budibase Cloud e `budibase.app`; ela não diz quais dados são enviados.",
           "O fornecedor diz que os agentes só podem usar as ferramentas e os dados para os quais têm permissão e que uma plataforma auto-hospedável deixa você no controle de onde os dados ficam quando escolhe o modelo.",
-          "O arquivo Docker Compose do repositório define `ENABLE_ANALYTICS` como `\"true\"`, e as fontes lidas não dizem o que é enviado. Confira essa opção antes do uso em produção.",
+          "O arquivo Docker Compose do repositório define `ENABLE_ANALYTICS` como `\"true\"`, e o arquivo não diz o que é enviado. Confira essa opção antes do uso em produção.",
           "A página de preços lista o Community com um workspace, um dia de retenção de logs de automação e sem a API pública."
         ]
       },
@@ -2919,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أي مزوّد مستضاف تضيفه (Anthropic أو Google أو Mistral أو OpenAI أو OpenRouter أو Groq) يتلقى المطالبات والبيانات المرسلة إليه.",
           "يقول توثيق ميزات الذكاء الاصطناعي في الاستضافة الذاتية إن Budibase AI يحتاج إلى HTTPS صادر من التثبيت نحو Budibase Cloud و`budibase.app`؛ ولا يذكر ما البيانات المرسلة.",
           "تقول الجهة المطوّرة إن الوكلاء لا يستخدمون سوى الأدوات والبيانات المأذون بها، وإن المنصة القابلة للاستضافة الذاتية تتيح لك التحكم في مكان البيانات عند اختيار النموذج.",
-          "يضبط ملف Docker Compose في المستودع المتغير `ENABLE_ANALYTICS` على `\"true\"`، ولا تذكر المصادر المقروءة ما الذي يُرسل. راجع هذا الإعداد قبل الاستخدام الإنتاجي.",
+          "يضبط ملف Docker Compose في المستودع المتغير `ENABLE_ANALYTICS` على `\"true\"`، ولا يذكر الملف ما الذي يُرسل. راجع هذا الإعداد قبل الاستخدام الإنتاجي.",
           "تدرج صفحة الأسعار خطة Community بمساحة عمل واحدة وبالاحتفاظ بسجلات الأتمتة يومًا واحدًا ودون واجهة برمجية عامة."
         ]
       },
@@ -3294,7 +3294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "추가한 호스팅 제공자(Anthropic, Google, Mistral, OpenAI, OpenRouter, Groq)는 전송된 프롬프트와 데이터를 받습니다.",
           "셀프 호스팅 AI 기능 문서에 따르면 Budibase AI는 설치 환경에서 Budibase Cloud와 `budibase.app`으로 나가는 HTTPS가 필요합니다. 어떤 데이터가 전송되는지는 적혀 있지 않습니다.",
           "개발사는 에이전트가 권한이 부여된 도구와 데이터만 사용할 수 있고, 셀프 호스팅 가능한 플랫폼에서는 모델을 선택할 때 데이터 위치를 직접 통제할 수 있다고 말합니다.",
-          "저장소의 Docker Compose 파일은 `ENABLE_ANALYTICS`를 `\"true\"`로 설정하며, 확인한 자료에는 무엇이 전송되는지 나와 있지 않습니다. 운영 전에 이 설정을 확인하세요.",
+          "저장소의 Docker Compose 파일은 `ENABLE_ANALYTICS`를 `\"true\"`로 설정하며, 이 파일에는 무엇이 전송되는지 나와 있지 않습니다. 운영 전에 이 설정을 확인하세요.",
           "요금 페이지에는 Community가 워크스페이스 1개, 자동화 로그 보관 1일이며 공개 API가 없는 것으로 나와 있습니다."
         ]
       },

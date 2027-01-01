@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does Voconly keep everything on my computer?",
-        answer: "The speech recognition does, per the maker: the FAQ says it currently supports only local speech models. The optional AI polish step is separate: you can point it at local Ollama or at cloud providers such as OpenAI or Claude, and then the transcribed text goes to that provider.",
+        answer: "The speech recognition does, per the maker: the FAQ says it currently supports only local speech models. The optional AI polish step is separate: you can point it at local Ollama or at cloud providers such as OpenAI or Claude, and then the transcribed text goes to that provider. Another FAQ answer lists Groq, DeepSeek and Gemini among speech models, so check which model is selected.",
         bullets: [
           "Each writing mode (polish, translation, meeting summary) can have its own hotkey.",
           "Installers exist for Windows (x64) and macOS on Apple Silicon only; Linux is listed as not planned.",
@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Bleibt bei Voconly alles auf meinem Rechner?",
-        answer: "Die Spracherkennung laut Hersteller schon: Die FAQ sagt, derzeit würden nur lokale Sprachmodelle unterstützt. Der optionale KI-Glättungsschritt ist davon getrennt: Sie können ihn auf lokales Ollama oder auf Cloud-Anbieter wie OpenAI oder Claude richten, und dann geht der transkribierte Text an diesen Anbieter.",
+        answer: "Die Spracherkennung laut Hersteller schon: Die FAQ sagt, derzeit würden nur lokale Sprachmodelle unterstützt. Der optionale KI-Glättungsschritt ist davon getrennt: Sie können ihn auf lokales Ollama oder auf Cloud-Anbieter wie OpenAI oder Claude richten, und dann geht der transkribierte Text an diesen Anbieter. Eine andere FAQ-Antwort nennt Groq, DeepSeek und Gemini als Sprachmodelle; prüfen Sie daher, welches Modell gewählt ist.",
         bullets: [
           "Jeder Schreibmodus (Glätten, Übersetzen, Besprechungsnotiz) kann einen eigenen Hotkey bekommen.",
           "Installer gibt es nur für Windows (x64) und macOS mit Apple Silicon; Linux ist als nicht geplant aufgeführt.",
@@ -920,7 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Voconly mantiene todo en mi equipo?",
-        answer: "El reconocimiento de voz sí, según el creador: las preguntas frecuentes dicen que por ahora solo admite modelos de voz locales. El paso opcional de pulido con IA es aparte: puedes dirigirlo a Ollama local o a proveedores en la nube como OpenAI o Claude, y entonces el texto transcrito va a ese proveedor.",
+        answer: "El reconocimiento de voz sí, según el creador: las preguntas frecuentes dicen que por ahora solo admite modelos de voz locales. El paso opcional de pulido con IA es aparte: puedes dirigirlo a Ollama local o a proveedores en la nube como OpenAI o Claude, y entonces el texto transcrito va a ese proveedor. Otra respuesta de la FAQ cita Groq, DeepSeek y Gemini entre los modelos de voz, así que comprueba qué modelo está seleccionado.",
         bullets: [
           "Cada modo de escritura (pulido, traducción, resumen de reunión) puede tener su propio atajo.",
           "Hay instaladores solo para Windows (x64) y macOS con Apple Silicon; Linux figura como no previsto.",
@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Voconly garde-t-il tout sur mon ordinateur ?",
-        answer: "La reconnaissance vocale, oui, selon l’auteur : la FAQ dit que seuls des modèles vocaux locaux sont pris en charge pour l’instant. L’étape facultative de peaufinage par IA est distincte : vous pouvez la diriger vers Ollama en local ou vers des fournisseurs cloud comme OpenAI ou Claude, et le texte transcrit part alors chez ce fournisseur.",
+        answer: "La reconnaissance vocale, oui, selon l’auteur : la FAQ dit que seuls des modèles vocaux locaux sont pris en charge pour l’instant. L’étape facultative de peaufinage par IA est distincte : vous pouvez la diriger vers Ollama en local ou vers des fournisseurs cloud comme OpenAI ou Claude, et le texte transcrit part alors chez ce fournisseur. Une autre réponse de la FAQ cite Groq, DeepSeek et Gemini parmi les modèles vocaux ; vérifiez donc le modèle sélectionné.",
         bullets: [
           "Chaque mode d’écriture (mise au propre, traduction, compte rendu) peut avoir son propre raccourci.",
           "Des installeurs existent seulement pour Windows (x64) et macOS sur Apple Silicon ; Linux est indiqué comme non prévu.",
@@ -1720,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Voconlyはすべてを自分のパソコン内で処理しますか？",
-        answer: "開発者によると音声認識はそうです。FAQでは現在はローカルの音声モデルのみ対応としています。任意のAI整文は別で、ローカルのOllamaにもOpenAIやClaudeなどのクラウドにも向けられ、クラウドを選ぶと文字起こし後のテキストがその事業者に送られます。",
+        answer: "開発者によると音声認識はそうです。FAQでは現在はローカルの音声モデルのみ対応としています。任意のAI整文は別で、ローカルのOllamaにもOpenAIやClaudeなどのクラウドにも向けられ、クラウドを選ぶと文字起こし後のテキストがその事業者に送られます。ただしFAQの別の回答は音声モデルとしてGroq、DeepSeek、Geminiを挙げているため、選択中のモデルを確認してください。",
         bullets: [
           "文章の整形、翻訳、会議要約などのモードごとに専用のホットキーを割り当てられます。",
           "インストーラーはWindows（x64）とApple SiliconのmacOS向けのみで、Linuxは対応予定なしとされています。",
@@ -2120,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Voconly mantém tudo no meu computador?",
-        answer: "O reconhecimento de voz sim, segundo o criador: o FAQ diz que por ora só há suporte a modelos de voz locais. A etapa opcional de refinamento com IA é separada: você pode apontá-la para o Ollama local ou para provedores na nuvem como OpenAI ou Claude, e então o texto transcrito vai para esse provedor.",
+        answer: "O reconhecimento de voz sim, segundo o criador: o FAQ diz que por ora só há suporte a modelos de voz locais. A etapa opcional de refinamento com IA é separada: você pode apontá-la para o Ollama local ou para provedores na nuvem como OpenAI ou Claude, e então o texto transcrito vai para esse provedor. Outra resposta da FAQ cita Groq, DeepSeek e Gemini entre os modelos de voz; confira qual modelo está selecionado.",
         bullets: [
           "Cada modo de escrita (revisão, tradução, resumo de reunião) pode ter seu próprio atalho.",
           "Há instaladores só para Windows (x64) e macOS com Apple Silicon; o Linux consta como não planejado.",
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يُبقي Voconly كل شيء على حاسوبي؟",
-        answer: "التعرف على الكلام كذلك بحسب المطوّر: تقول الأسئلة الشائعة إنه يدعم حاليًا نماذج الكلام المحلية فقط. أما خطوة التنقيح الاختيارية بالذكاء الاصطناعي فمنفصلة: يمكنك توجيهها إلى Ollama المحلي أو إلى مزوّدين سحابيين مثل OpenAI أو Claude، وعندها يُرسَل النص المنسوخ إلى ذلك المزوّد.",
+        answer: "التعرف على الكلام كذلك بحسب المطوّر: تقول الأسئلة الشائعة إنه يدعم حاليًا نماذج الكلام المحلية فقط. أما خطوة التنقيح الاختيارية بالذكاء الاصطناعي فمنفصلة: يمكنك توجيهها إلى Ollama المحلي أو إلى مزوّدين سحابيين مثل OpenAI أو Claude، وعندها يُرسَل النص المنسوخ إلى ذلك المزوّد. وتذكر إجابة أخرى في الأسئلة الشائعة Groq وDeepSeek وGemini ضمن نماذج الكلام، فتحقق من النموذج المحدد.",
         bullets: [
           "يمكن أن يكون لكل وضع كتابة (التنقيح، الترجمة، ملخص الاجتماع) اختصار خاص به.",
           "المثبّتات متوفرة لنظام Windows (x64) وmacOS على Apple Silicon فقط؛ ويُدرج Linux على أنه غير مخطط له.",
@@ -2920,7 +2920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Voconly 的一切都留在我的电脑上吗？",
-        answer: "据开发者介绍，语音识别是这样：FAQ 说目前只支持本地语音模型。可选的 AI 润色步骤是另一回事：你可以把它指向本地 Ollama，也可以指向 OpenAI 或 Claude 等云端服务商，这时转写出的文字会发送给该服务商。",
+        answer: "据开发者介绍，语音识别是这样：FAQ 说目前只支持本地语音模型。可选的 AI 润色步骤是另一回事：你可以把它指向本地 Ollama，也可以指向 OpenAI 或 Claude 等云端服务商，这时转写出的文字会发送给该服务商。但 FAQ 的另一条回答把 Groq、DeepSeek 和 Gemini 列为语音模型，请确认当前选择的模型。",
         bullets: [
           "润色、翻译、会议纪要等每种写作模式都可以设置独立快捷键。",
           "安装包只有 Windows（x64）和 Apple 芯片的 macOS 版本；Linux 被列为暂无计划。",
@@ -3320,7 +3320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Voconly는 모든 것을 내 컴퓨터 안에서 처리하나요?",
-        answer: "제작자에 따르면 음성 인식은 그렇습니다. FAQ는 현재 로컬 음성 모델만 지원한다고 말합니다. 선택 사항인 AI 다듬기 단계는 별개로, 로컬 Ollama나 OpenAI·Claude 같은 클라우드 제공업체로 연결할 수 있으며, 클라우드를 고르면 받아쓴 텍스트가 그 업체로 전송됩니다.",
+        answer: "제작자에 따르면 음성 인식은 그렇습니다. FAQ는 현재 로컬 음성 모델만 지원한다고 말합니다. 선택 사항인 AI 다듬기 단계는 별개로, 로컬 Ollama나 OpenAI·Claude 같은 클라우드 제공업체로 연결할 수 있으며, 클라우드를 고르면 받아쓴 텍스트가 그 업체로 전송됩니다. 다만 FAQ의 다른 답변은 Groq, DeepSeek, Gemini를 음성 모델로 나열하므로 선택된 모델을 확인하세요.",
         bullets: [
           "다듬기, 번역, 회의 요약 등 글쓰기 모드마다 전용 단축키를 지정할 수 있습니다.",
           "설치 파일은 Windows(x64)와 Apple Silicon macOS용뿐이며 Linux는 계획 없음으로 표시되어 있습니다.",

@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Docker edition: AGPL-3.0, free, self-hosted; the README says it is in active development and not yet production-ready.",
-          "Mac app: free for the first 8 hours, then $199 once until 11 January 2027 (regular $249), with future updates included and up to 3 devices.",
+          "Mac app: free for the first 8 hours, then $199 once until 11 January 2027 (regular $249), with future updates included and up to 3 devices. The free hours cover one Mac, require an email address, and do not include sending clips to an editor or MCP access.",
           "A headless Linux server version (beta) and an invite-only iPhone app pair with the Mac app.",
           "According to the project, Mac indexing, search and the agent’s language model run on the device after the models are downloaded.",
           "Latest versions: Mac app 0.5.2 (30 December 2026), Docker release 0.40.1 (25 October 2026)."
@@ -234,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studio turns a folder of videos into a searchable knowledge base.** According to the README, it transcribes speech, recognises faces, objects and on-screen text, analyses scenes and stores multi-model embeddings in a ChromaDB vector database.",
           "You search by spoken words, people, objects, colour or sound, and the results land on the matching scene rather than the file. The website lists transcripts with speakers, face labeling, visual and audio match, and an AI video agent.",
-          "The Mac app sends clips to Adobe Premiere Pro and DaVinci Resolve, and you can drag them into Final Cut Pro. Its MCP server page lists 49 tools that let clients such as Claude, Claude Code, Cursor, Codex and OpenCode query the indexed library."
+          "The Mac app sends clips to Adobe Premiere Pro and DaVinci Resolve, and you can drag them into Final Cut Pro. Its MCP server page lists 49 tools that let clients such as Claude, Claude Code, Cursor, Codex and OpenCode query the indexed library. Both need the paid licence; the free plan has neither."
         ]
       },
       usage: {
@@ -307,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "The policy says indexing, transcription, face detection, embeddings and search run locally, and that no network is needed after the models are downloaded.",
-          "The policy lists licence checks, a daily update check, model downloads and feedback you send; crash reports go to Sentry and are on by default (turn them off in Settings, Privacy). Place names, music identification, maps and Strava are off until you enable them.",
+          "The policy lists licence checks, a daily update check, model downloads and feedback you send; crash reports go to Sentry and are on by default (turn them off in Settings, Privacy). Place names, music identification, maps and Strava are off until you enable them. On the free plan the licence check carries the email you signed up with; activating a licence also sends your Mac’s name, chip, memory, macOS version and serial number.",
           "An outside assistant connected through MCP can access thumbnails, transcripts, names of people and places and file locations, and the video files if it can open files on your Mac.",
           "The website uses Google Analytics 4 and X and Reddit advertising pixels with consent in the EU, UK and Switzerland; elsewhere the policy treats a visit as permission.",
           "Face detection and clustering process biometric data; if your footage shows other people, data protection rules may apply to you.",
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is Orcah Studio free?",
-            a: "The self-hosted Docker edition is free under AGPL-3.0. The Mac app indexes the first 8 hours of footage free; the licence costs $199 once until 11 January 2027 (regular $249), covers up to 3 devices and includes future updates, according to the pricing page."
+            a: "The self-hosted Docker edition is free under AGPL-3.0. The Mac app indexes the first 8 hours of footage free; the licence costs $199 once until 11 January 2027 (regular $249), covers up to 3 devices and includes future updates, according to the pricing page. The free hours cover one Mac, require an email address, and do not include sending clips to an editor or MCP access."
           },
           {
             q: "Can I use Orcah Studio with local models only?",
@@ -385,7 +385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README and licence.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — release 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — Mac app price.",
+          "[Pricing](https://orcah.app/pricing) — Mac app price. [Orcah Studio Free](https://orcah.app/free) — Free plan limits.",
           "[Privacy](https://orcah.app/privacy) — policy dated 30 December 2026.",
           "[Terms](https://orcah.app/terms-and-conditions) — governing law and contact.",
           "[Changelog](https://orcah.app/changelog) — Mac app releases.",
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Docker-Edition: AGPL-3.0, kostenlos, selbst gehostet; laut README in aktiver Entwicklung und noch nicht produktionsreif.",
-          "Mac-App: erste 8 Stunden kostenlos, danach bis 11. Januar 2027 einmalig 199 US-Dollar (regulär 249), künftige Updates inklusive, bis zu 3 Geräte.",
+          "Mac-App: erste 8 Stunden kostenlos, danach bis 11. Januar 2027 einmalig 199 US-Dollar (regulär 249), künftige Updates inklusive, bis zu 3 Geräte. Die Gratis-Stunden gelten für einen Mac, erfordern eine E-Mail-Adresse und enthalten weder das Senden von Clips an ein Schnittprogramm noch den MCP-Zugriff.",
           "Eine Linux-Server-Version ohne Oberfläche (Beta) und eine iPhone-App nur auf Einladung koppeln sich mit der Mac-App.",
           "Laut Projekt laufen Indexierung, Suche und das Sprachmodell des Agenten auf dem Mac, nachdem die Modelle geladen sind.",
           "Neueste Versionen: Mac-App 0.5.2 (30. Dezember 2026), Docker-Release 0.40.1 (25. Oktober 2026)."
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studio macht aus einem Ordner voller Videos eine durchsuchbare Wissensdatenbank.** Laut README transkribiert es Sprache, erkennt Gesichter, Objekte und Text im Bild, analysiert Szenen und speichert Multi-Modell-Embeddings in der Vektordatenbank ChromaDB.",
           "Sie suchen nach gesprochenen Worten, Personen, Objekten, Farbe oder Klang, und die Treffer führen zur passenden Szene statt nur zur Datei. Die Website nennt Transkripte mit Sprechern, Gesichtsmarkierung, visuellen und akustischen Abgleich sowie einen KI-Videoagenten.",
-          "Die Mac-App sendet Clips an Adobe Premiere Pro und DaVinci Resolve, in Final Cut Pro ziehen Sie sie hinein. Die Seite zum MCP-Server listet 49 Werkzeuge, mit denen Clients wie Claude, Claude Code, Cursor, Codex und OpenCode die indexierte Bibliothek abfragen."
+          "Die Mac-App sendet Clips an Adobe Premiere Pro und DaVinci Resolve, in Final Cut Pro ziehen Sie sie hinein. Die Seite zum MCP-Server listet 49 Werkzeuge, mit denen Clients wie Claude, Claude Code, Cursor, Codex und OpenCode die indexierte Bibliothek abfragen. Beides setzt die kostenpflichtige Lizenz voraus; im Gratis-Tarif fehlt es."
         ]
       },
       usage: {
@@ -708,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Laut Erklärung laufen Indexierung, Transkription, Gesichtserkennung, Embeddings und Suche lokal, und nach dem Laden der Modelle ist kein Netz nötig.",
-          "Die Erklärung nennt Lizenzprüfungen, einen täglichen Update-Check, Modell-Downloads und von Ihnen gesendetes Feedback; Absturzberichte gehen an Sentry und sind standardmäßig an (abschaltbar unter Settings, Privacy). Ortsnamen, Musikerkennung, Karten und Strava sind bis zur Aktivierung aus.",
+          "Die Erklärung nennt Lizenzprüfungen, einen täglichen Update-Check, Modell-Downloads und von Ihnen gesendetes Feedback; Absturzberichte gehen an Sentry und sind standardmäßig an (abschaltbar unter Settings, Privacy). Ortsnamen, Musikerkennung, Karten und Strava sind bis zur Aktivierung aus. Im Gratis-Tarif wird bei der Lizenzprüfung Ihre Anmelde-E-Mail übermittelt; beim Aktivieren einer Lizenz gehen auch Name, Chip, Arbeitsspeicher, macOS-Version und Seriennummer Ihres Mac mit.",
           "Ein per MCP verbundener externer Assistent kann auf Vorschaubilder, Transkripte, Namen von Personen und Orten und Dateipfade zugreifen, auf die Videodateien selbst, wenn er Dateien auf Ihrem Mac öffnen kann.",
           "Die Website nutzt Google Analytics 4 sowie Werbepixel von X und Reddit, in EU, Großbritannien und Schweiz nur mit Einwilligung; anderswo wertet die Erklärung den Besuch als Zustimmung.",
           "Gesichtserkennung und -gruppierung verarbeiten biometrische Daten; zeigt Ihr Material andere Personen, können für Sie Datenschutzregeln gelten.",
@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Ist Orcah Studio kostenlos?",
-            a: "Die selbst gehostete Docker-Edition ist unter AGPL-3.0 kostenlos. Die Mac-App indexiert die ersten 8 Stunden Material gratis; die Lizenz kostet laut Preisseite bis 11. Januar 2027 einmalig 199 US-Dollar (regulär 249), gilt für bis zu 3 Geräte und enthält künftige Updates. Preise in US-Dollar; die Preise in Deutschland können abweichen."
+            a: "Die selbst gehostete Docker-Edition ist unter AGPL-3.0 kostenlos. Die Mac-App indexiert die ersten 8 Stunden Material gratis; die Lizenz kostet laut Preisseite bis 11. Januar 2027 einmalig 199 US-Dollar (regulär 249), gilt für bis zu 3 Geräte und enthält künftige Updates. Preise in US-Dollar; die Preise in Deutschland können abweichen. Die Gratis-Stunden gelten für einen Mac, erfordern eine E-Mail-Adresse und enthalten weder das Senden von Clips an ein Schnittprogramm noch den MCP-Zugriff."
           },
           {
             q: "Kann ich Orcah Studio nur mit lokalen Modellen nutzen?",
@@ -786,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README und Lizenz.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — Release 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — Preis der Mac-App.",
+          "[Pricing](https://orcah.app/pricing) — Preis der Mac-App. [Orcah Studio Free](https://orcah.app/free) — Grenzen des Gratis-Tarifs.",
           "[Datenschutz](https://orcah.app/privacy) — Fassung vom 30. Dezember 2026.",
           "[Terms](https://orcah.app/terms-and-conditions) — anwendbares Recht und Kontakt.",
           "[Changelog](https://orcah.app/changelog) — Releases der Mac-App.",
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Edición Docker: AGPL-3.0, gratuita y autoalojada; el README dice que está en desarrollo activo y aún no está lista para producción.",
-          "App de Mac: primeras 8 horas gratis, luego $199 en un pago hasta el 11 de enero de 2027 (precio normal $249), con actualizaciones futuras incluidas y hasta 3 dispositivos.",
+          "App de Mac: primeras 8 horas gratis, luego $199 en un pago hasta el 11 de enero de 2027 (precio normal $249), con actualizaciones futuras incluidas y hasta 3 dispositivos. Las horas gratis valen para un solo Mac, requieren una dirección de correo y no incluyen el envío de clips a un editor ni el acceso MCP.",
           "Una versión de servidor Linux sin interfaz (beta) y una app de iPhone solo con invitación se emparejan con la app de Mac.",
           "Según el proyecto, la indexación, la búsqueda y el modelo de lenguaje del agente funcionan en el Mac una vez descargados los modelos.",
           "Últimas versiones: app de Mac 0.5.2 (30 de diciembre de 2026), Docker 0.40.1 (25 de octubre de 2026)."
@@ -1029,7 +1029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studio convierte una carpeta de vídeos en una base de conocimiento en la que se puede buscar.** Según el README, transcribe el habla, reconoce caras, objetos y texto en pantalla, analiza escenas y guarda embeddings multimodelo en la base de datos vectorial ChromaDB.",
           "Buscas por palabras habladas, personas, objetos, color o sonido, y los resultados llevan a la escena concreta y no solo al archivo. El sitio web menciona transcripciones con hablantes, etiquetado de caras, coincidencia visual y de audio, y un agente de vídeo con IA.",
-          "La app de Mac envía clips a Adobe Premiere Pro y DaVinci Resolve, y puedes arrastrarlos a Final Cut Pro. La página del servidor MCP enumera 49 herramientas para que clientes como Claude, Claude Code, Cursor, Codex y OpenCode consulten la biblioteca indexada."
+          "La app de Mac envía clips a Adobe Premiere Pro y DaVinci Resolve, y puedes arrastrarlos a Final Cut Pro. La página del servidor MCP enumera 49 herramientas para que clientes como Claude, Claude Code, Cursor, Codex y OpenCode consulten la biblioteca indexada. Ambas funciones requieren la licencia de pago; el plan gratuito no las incluye."
         ]
       },
       usage: {
@@ -1102,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Según la política, la indexación, la transcripción, la detección de caras, los embeddings y la búsqueda se ejecutan en local, y no hace falta red tras descargar los modelos.",
-          "La política enumera la comprobación de licencia, una búsqueda diaria de actualizaciones, descargas de modelos y los comentarios que envíes; los informes de fallos van a Sentry y vienen activados (se desactivan en Settings, Privacy). Nombres de lugares, identificación de música, mapas y Strava están apagados hasta que los actives.",
+          "La política enumera la comprobación de licencia, una búsqueda diaria de actualizaciones, descargas de modelos y los comentarios que envíes; los informes de fallos van a Sentry y vienen activados (se desactivan en Settings, Privacy). Nombres de lugares, identificación de música, mapas y Strava están apagados hasta que los actives. En el plan gratuito, la comprobación envía el correo con el que te registraste; al activar una licencia se envían además el nombre, el chip, la memoria, la versión de macOS y el número de serie de tu Mac.",
           "Un asistente externo conectado por MCP puede acceder a miniaturas, transcripciones, nombres de personas y lugares y ubicaciones de archivos, y a los vídeos si puede abrir archivos en tu Mac.",
           "La web usa Google Analytics 4 y píxeles publicitarios de X y Reddit, con consentimiento en la UE, Reino Unido y Suiza; en otros lugares la política considera la visita como permiso.",
           "La detección y agrupación de caras trata datos biométricos; si tu material muestra a otras personas, pueden aplicarte normas de protección de datos.",
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Orcah Studio es gratis?",
-            a: "La edición Docker autoalojada es gratuita bajo AGPL-3.0. La app de Mac indexa gratis las primeras 8 horas; según la página de precios, la licencia cuesta $199 en un pago hasta el 11 de enero de 2027 (normal $249), cubre hasta 3 dispositivos e incluye futuras actualizaciones. Los precios en tu país pueden variar según impuestos locales."
+            a: "La edición Docker autoalojada es gratuita bajo AGPL-3.0. La app de Mac indexa gratis las primeras 8 horas; según la página de precios, la licencia cuesta $199 en un pago hasta el 11 de enero de 2027 (normal $249), cubre hasta 3 dispositivos e incluye futuras actualizaciones. Los precios en tu país pueden variar según impuestos locales. Las horas gratis valen para un solo Mac, requieren una dirección de correo y no incluyen el envío de clips a un editor ni el acceso MCP."
           },
           {
             q: "¿Puedo usar Orcah Studio solo con modelos locales?",
@@ -1180,7 +1180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README y licencia.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — versión 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — precio de la app para Mac.",
+          "[Pricing](https://orcah.app/pricing) — precio de la app para Mac. [Orcah Studio Free](https://orcah.app/free) — límites del plan gratuito.",
           "[Privacidad](https://orcah.app/privacy) — política del 30 de diciembre de 2026.",
           "[Terms](https://orcah.app/terms-and-conditions) — ley aplicable y contacto.",
           "[Changelog](https://orcah.app/changelog) — versiones de la app para Mac.",
@@ -1316,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Édition Docker : AGPL-3.0, gratuite, auto-hébergée ; le README la dit en développement actif et pas encore prête pour la production.",
-          "App Mac : 8 premières heures gratuites, puis 199 $ en une fois jusqu’au 11 janvier 2027 (249 $ au tarif normal), mises à jour futures incluses, jusqu’à 3 appareils.",
+          "App Mac : 8 premières heures gratuites, puis 199 $ en une fois jusqu’au 11 janvier 2027 (249 $ au tarif normal), mises à jour futures incluses, jusqu’à 3 appareils. Les heures gratuites valent pour un seul Mac, demandent une adresse e-mail et n’incluent ni l’envoi de clips vers un logiciel de montage ni l’accès MCP.",
           "Une version serveur Linux sans interface (bêta) et une app iPhone sur invitation s’associent à l’app Mac.",
           "Selon le projet, l’indexation, la recherche et le modèle de langage de l’agent tournent sur le Mac une fois les modèles téléchargés.",
           "Dernières versions : app Mac 0.5.2 (30 décembre 2026), version Docker 0.40.1 (25 octobre 2026)."
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studio transforme un dossier de vidéos en base de connaissances interrogeable.** Selon le README, il transcrit la parole, reconnaît les visages, les objets et le texte à l’écran, analyse les scènes et stocke des embeddings multimodèles dans la base vectorielle ChromaDB.",
           "Vous cherchez par paroles, personnes, objets, couleur ou son, et les résultats mènent à la scène voulue et non seulement au fichier. Le site cite des transcriptions avec locuteurs, l’étiquetage des visages, la recherche par similarité visuelle et sonore, et un agent vidéo IA.",
-          "L’app Mac envoie les clips vers Adobe Premiere Pro et DaVinci Resolve, et vous les glissez dans Final Cut Pro. La page du serveur MCP liste 49 outils permettant à des clients comme Claude, Claude Code, Cursor, Codex et OpenCode d’interroger la bibliothèque indexée."
+          "L’app Mac envoie les clips vers Adobe Premiere Pro et DaVinci Resolve, et vous les glissez dans Final Cut Pro. La page du serveur MCP liste 49 outils permettant à des clients comme Claude, Claude Code, Cursor, Codex et OpenCode d’interroger la bibliothèque indexée. Ces deux fonctions exigent la licence payante ; l’offre gratuite ne les comprend pas."
         ]
       },
       usage: {
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Selon la politique, indexation, transcription, détection de visages, embeddings et recherche s’exécutent en local, et aucun réseau n’est nécessaire une fois les modèles téléchargés.",
-          "La politique cite la vérification de licence, un contrôle quotidien des mises à jour, le téléchargement des modèles et les retours que vous envoyez ; les rapports de plantage vont à Sentry et sont activés par défaut (à désactiver dans Settings, Privacy). Noms de lieux, identification musicale, cartes et Strava restent coupés tant que vous ne les activez pas.",
+          "La politique cite la vérification de licence, un contrôle quotidien des mises à jour, le téléchargement des modèles et les retours que vous envoyez ; les rapports de plantage vont à Sentry et sont activés par défaut (à désactiver dans Settings, Privacy). Noms de lieux, identification musicale, cartes et Strava restent coupés tant que vous ne les activez pas. Avec l’offre gratuite, la vérification transmet l’e-mail d’inscription ; l’activation d’une licence envoie aussi le nom, la puce, la mémoire, la version de macOS et le numéro de série de votre Mac.",
           "Un assistant externe connecté via MCP peut accéder aux vignettes, transcriptions, noms de personnes et de lieux et emplacements des fichiers, et aux vidéos s’il peut ouvrir des fichiers sur votre Mac.",
           "Le site utilise Google Analytics 4 et des pixels publicitaires X et Reddit, avec consentement dans l’UE, au Royaume-Uni et en Suisse ; ailleurs, la politique considère la visite comme un accord.",
           "La détection et le regroupement de visages traitent des données biométriques ; si vos rushes montrent d’autres personnes, des règles de protection des données peuvent s’appliquer à vous.",
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Orcah Studio est-il gratuit ?",
-            a: "L’édition Docker auto-hébergée est gratuite sous AGPL-3.0. L’app Mac indexe gratuitement les 8 premières heures ; selon la page tarifaire, la licence coûte 199 $ en une fois jusqu’au 11 janvier 2027 (249 $ au tarif normal), couvre jusqu’à 3 appareils et inclut les mises à jour futures. Prix en dollars US ; les prix en France peuvent varier."
+            a: "L’édition Docker auto-hébergée est gratuite sous AGPL-3.0. L’app Mac indexe gratuitement les 8 premières heures ; selon la page tarifaire, la licence coûte 199 $ en une fois jusqu’au 11 janvier 2027 (249 $ au tarif normal), couvre jusqu’à 3 appareils et inclut les mises à jour futures. Prix en dollars US ; les prix en France peuvent varier. Les heures gratuites valent pour un seul Mac, demandent une adresse e-mail et n’incluent ni l’envoi de clips vers un logiciel de montage ni l’accès MCP."
           },
           {
             q: "Puis-je utiliser Orcah Studio uniquement avec des modèles locaux ?",
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README et licence.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — version 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — prix de l’app Mac.",
+          "[Pricing](https://orcah.app/pricing) — prix de l’app Mac. [Orcah Studio Free](https://orcah.app/free) — limites de l’offre gratuite.",
           "[Confidentialité](https://orcah.app/privacy) — politique du 30 décembre 2026.",
           "[Terms](https://orcah.app/terms-and-conditions) — droit applicable et contact.",
           "[Changelog](https://orcah.app/changelog) — versions de l’app Mac.",
@@ -1710,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Docker版：AGPL-3.0、無料、セルフホスト。READMEは開発中で本番利用にはまだ適さないとしています。",
-          "Macアプリ：最初の8時間は無料、以降は2027年1月11日まで買い切り199米ドル（通常249米ドル）。今後の更新込み、3台まで。",
+          "Macアプリ：最初の8時間は無料、以降は2027年1月11日まで買い切り199米ドル（通常249米ドル）。今後の更新込み、3台まで。無料枠はMac 1台が対象で、メールアドレスの登録が必要です。編集ソフトへのクリップ送信とMCPアクセスは含まれません。",
           "画面なしのLinuxサーバー版（ベータ）と招待制のiPhoneアプリがMacアプリと連携します。",
           "プロジェクトによると、モデルのダウンロード後、インデックス化、検索、エージェントの言語モデルはMac上で動作します。",
           "最新版：Macアプリ0.5.2（2026年12月30日）、Dockerリリース0.40.1（2026年10月25日）。"
@@ -1817,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studioは、動画フォルダを検索可能なナレッジベースに変えます。** READMEによると、音声の文字起こし、顔・物体・画面上の文字の認識、シーン解析を行い、マルチモデルの埋め込みをベクターDBのChromaDBに保存します。",
           "話された言葉、人物、物体、色、音で検索すると、ファイルではなく該当シーンに移動します。公式サイトには、話者付き文字起こし、顔ラベル付け、映像・音声によるマッチ、AI動画エージェントが挙げられています。",
-          "MacアプリはAdobe Premiere ProとDaVinci Resolveへクリップを送れ、Final Cut Proへはドラッグできます。MCPサーバーのページには49のツールが掲載され、Claude、Claude Code、Cursor、Codex、OpenCodeなどからインデックス済みライブラリを検索できます。"
+          "MacアプリはAdobe Premiere ProとDaVinci Resolveへクリップを送れ、Final Cut Proへはドラッグできます。MCPサーバーのページには49のツールが掲載され、Claude、Claude Code、Cursor、Codex、OpenCodeなどからインデックス済みライブラリを検索できます。どちらも有料ライセンスが必要で、無料プランでは使えません。"
         ]
       },
       usage: {
@@ -1890,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "ポリシーによると、インデックス化、文字起こし、顔検出、埋め込み、検索はローカルで実行され、モデル取得後はネットワーク不要です。",
-          "ポリシーはライセンス確認、毎日の更新確認、モデルのダウンロード、送信したフィードバックを挙げています。クラッシュ報告はSentryへ送られ、初期状態で有効です（Settings の Privacy で無効化）。地名取得、音楽識別、地図、Stravaは有効にするまでオフです。",
+          "ポリシーはライセンス確認、毎日の更新確認、モデルのダウンロード、送信したフィードバックを挙げています。クラッシュ報告はSentryへ送られ、初期状態で有効です（Settings の Privacy で無効化）。地名取得、音楽識別、地図、Stravaは有効にするまでオフです。無料プランではライセンス確認の際に登録メールアドレスが送られます。ライセンスの有効化では、Macの名前、チップ、メモリ、macOSのバージョン、シリアル番号も送信されます。",
           "MCPで接続した外部アシスタントは、サムネイル、文字起こし、人名や地名、ファイルの場所にアクセスでき、Mac上のファイルを開ける場合は動画自体も開けます。",
           "公式サイトはGoogle Analytics 4とX・Redditの広告ピクセルを使用し、EU、英国、スイスでは同意制、それ以外の地域では訪問を許可とみなします。",
           "顔検出とグループ化は生体データを扱います。映像に他人が映る場合、データ保護のルールが適用される可能性があります。",
@@ -1942,7 +1942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Orcah Studioは無料ですか？",
-            a: "セルフホストのDocker版はAGPL-3.0で無料です。Macアプリは最初の8時間を無料でインデックス化します。料金ページによると、ライセンスは2027年1月11日まで買い切り199米ドル（通常249米ドル）で、3台まで利用でき、今後の更新も含まれます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+            a: "セルフホストのDocker版はAGPL-3.0で無料です。Macアプリは最初の8時間を無料でインデックス化します。料金ページによると、ライセンスは2027年1月11日まで買い切り199米ドル（通常249米ドル）で、3台まで利用でき、今後の更新も含まれます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。無料枠はMac 1台が対象で、メールアドレスの登録が必要です。編集ソフトへのクリップ送信とMCPアクセスは含まれません。"
           },
           {
             q: "Orcah Studioをローカルモデルだけで使えますか？",
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — READMEとライセンス。",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — リリース0.40.1。",
-          "[Pricing](https://orcah.app/pricing) — Macアプリの価格。",
+          "[Pricing](https://orcah.app/pricing) — Macアプリの価格。[Orcah Studio Free](https://orcah.app/free) — 無料プランの制限。",
           "[プライバシー](https://orcah.app/privacy) — 2026年12月30日版。",
           "[Terms](https://orcah.app/terms-and-conditions) — 準拠法と連絡先。",
           "[Changelog](https://orcah.app/changelog) — Macアプリのリリース。",
@@ -2104,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Docker 版：AGPL-3.0，免费，自托管；README 称其正在积极开发，尚不适合生产环境。",
-          "Mac 应用：前 8 小时免费，之后至 2027 年 1 月 11 日一次性 199 美元（原价 249 美元），包含后续更新，最多 3 台设备。",
+          "Mac 应用：前 8 小时免费，之后至 2027 年 1 月 11 日一次性 199 美元（原价 249 美元），包含后续更新，最多 3 台设备。免费额度仅限一台 Mac，需要提供电子邮箱，且不含向剪辑软件发送片段和 MCP 访问。",
           "无界面的 Linux 服务器版（测试版）和仅限邀请的 iPhone 应用可与 Mac 应用配对。",
           "项目称模型下载后，索引、搜索和智能体的语言模型都在 Mac 上运行。",
           "最新版本：Mac 应用 0.5.2（2026 年 12 月 30 日），Docker 版本 0.40.1（2026 年 10 月 25 日）。"
@@ -2211,7 +2211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studio 把一个视频文件夹变成可搜索的知识库。** 据 README，它会转写语音，识别人脸、物体和画面文字，分析场景，并把多模型嵌入存入向量数据库 ChromaDB。",
           "你可以按说话内容、人物、物体、颜色或声音搜索，结果直接定位到相应场景，而不只是文件。官网列出了带说话人的转写、人脸标注、画面与音频匹配以及 AI 视频智能体。",
-          "Mac 应用可将片段发送到 Adobe Premiere Pro 和 DaVinci Resolve，也可拖入 Final Cut Pro。其 MCP 服务器页面列出 49 个工具，供 Claude、Claude Code、Cursor、Codex 和 OpenCode 等客户端查询已索引的库。"
+          "Mac 应用可将片段发送到 Adobe Premiere Pro 和 DaVinci Resolve，也可拖入 Final Cut Pro。其 MCP 服务器页面列出 49 个工具，供 Claude、Claude Code、Cursor、Codex 和 OpenCode 等客户端查询已索引的库。这两项功能都需要付费授权，免费版不包含。"
         ]
       },
       usage: {
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "政策称索引、转写、人脸检测、向量嵌入和搜索均在本地运行，下载模型后无需联网。",
-          "政策列出授权校验、每日更新检查、模型下载和你主动发送的反馈；崩溃报告发送给 Sentry，默认开启（可在 Settings 的 Privacy 中关闭）。地名查询、音乐识别、地图和 Strava 在启用前均关闭。",
+          "政策列出授权校验、每日更新检查、模型下载和你主动发送的反馈；崩溃报告发送给 Sentry，默认开启（可在 Settings 的 Privacy 中关闭）。地名查询、音乐识别、地图和 Strava 在启用前均关闭。免费版在授权校验时会发送注册邮箱；激活授权时还会发送 Mac 的名称、芯片、内存、macOS 版本和序列号。",
           "通过 MCP 连接的外部助手可访问缩略图、转写文本、人名和地名以及文件位置；如果它能打开你 Mac 上的文件，也能打开视频本身。",
           "官网使用 Google Analytics 4 以及 X 和 Reddit 广告像素，在欧盟、英国和瑞士需经同意；其他地区政策将访问视为许可。",
           "人脸检测和聚类会处理生物特征数据；如果素材中有他人，数据保护规定可能对你适用。",
@@ -2336,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Orcah Studio 免费吗？",
-            a: "自托管 Docker 版按 AGPL-3.0 免费。Mac 应用免费索引前 8 小时素材；定价页显示授权至 2027 年 1 月 11 日一次性 199 美元（原价 249 美元），最多 3 台设备，包含后续更新。"
+            a: "自托管 Docker 版按 AGPL-3.0 免费。Mac 应用免费索引前 8 小时素材；定价页显示授权至 2027 年 1 月 11 日一次性 199 美元（原价 249 美元），最多 3 台设备，包含后续更新。免费额度仅限一台 Mac，需要提供电子邮箱，且不含向剪辑软件发送片段和 MCP 访问。"
           },
           {
             q: "可以只用本地模型使用 Orcah Studio 吗？",
@@ -2362,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README 与许可证。",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — 版本 0.40.1。",
-          "[Pricing](https://orcah.app/pricing) — Mac 应用价格。",
+          "[Pricing](https://orcah.app/pricing) — Mac 应用价格。[Orcah Studio Free](https://orcah.app/free) — 免费版限制。",
           "[隐私政策](https://orcah.app/privacy) — 2026 年 12 月 30 日版本。",
           "[Terms](https://orcah.app/terms-and-conditions) — 适用法律与联系方式。",
           "[Changelog](https://orcah.app/changelog) — Mac 应用的发布记录。",
@@ -2498,7 +2498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Edição Docker: AGPL-3.0, gratuita e auto-hospedada; o README diz que está em desenvolvimento ativo e ainda não está pronta para produção.",
-          "App de Mac: primeiras 8 horas grátis, depois $199 uma vez até 11 de janeiro de 2027 (preço normal $249), com atualizações futuras incluídas e até 3 dispositivos.",
+          "App de Mac: primeiras 8 horas grátis, depois $199 uma vez até 11 de janeiro de 2027 (preço normal $249), com atualizações futuras incluídas e até 3 dispositivos. As horas grátis valem para um único Mac, exigem um endereço de e-mail e não incluem o envio de clipes para um editor nem o acesso MCP.",
           "Uma versão de servidor Linux sem interface (beta) e um app de iPhone só por convite se pareiam com o app de Mac.",
           "Segundo o projeto, indexação, busca e o modelo de linguagem do agente rodam no Mac depois que os modelos são baixados.",
           "Versões mais recentes: app de Mac 0.5.2 (30 de dezembro de 2026), Docker 0.40.1 (25 de outubro de 2026)."
@@ -2605,7 +2605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**O Orcah Studio transforma uma pasta de vídeos em uma base de conhecimento pesquisável.** Segundo o README, ele transcreve a fala, reconhece rostos, objetos e texto na tela, analisa cenas e guarda embeddings multimodelo no banco vetorial ChromaDB.",
           "Você busca por palavras faladas, pessoas, objetos, cor ou som, e os resultados levam à cena certa, não apenas ao arquivo. O site cita transcrições com falantes, marcação de rostos, correspondência visual e de áudio e um agente de vídeo com IA.",
-          "O app de Mac envia clipes ao Adobe Premiere Pro e ao DaVinci Resolve, e você pode arrastá-los para o Final Cut Pro. A página do servidor MCP lista 49 ferramentas para que clientes como Claude, Claude Code, Cursor, Codex e OpenCode consultem a biblioteca indexada."
+          "O app de Mac envia clipes ao Adobe Premiere Pro e ao DaVinci Resolve, e você pode arrastá-los para o Final Cut Pro. A página do servidor MCP lista 49 ferramentas para que clientes como Claude, Claude Code, Cursor, Codex e OpenCode consultem a biblioteca indexada. As duas funções exigem a licença paga; o plano gratuito não as inclui."
         ]
       },
       usage: {
@@ -2678,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Segundo a política, indexação, transcrição, detecção de rostos, embeddings e busca rodam localmente, e não é preciso rede depois de baixar os modelos.",
-          "A política lista verificação de licença, checagem diária de atualizações, download de modelos e o feedback que você enviar; relatórios de falha vão para o Sentry e vêm ativados (desative em Settings, Privacy). Nomes de lugares, identificação de música, mapas e Strava ficam desligados até você ativar.",
+          "A política lista verificação de licença, checagem diária de atualizações, download de modelos e o feedback que você enviar; relatórios de falha vão para o Sentry e vêm ativados (desative em Settings, Privacy). Nomes de lugares, identificação de música, mapas e Strava ficam desligados até você ativar. No plano gratuito, a verificação envia o e-mail do cadastro; ao ativar uma licença, também são enviados o nome, o chip, a memória, a versão do macOS e o número de série do seu Mac.",
           "Um assistente externo conectado por MCP pode acessar miniaturas, transcrições, nomes de pessoas e lugares e o local dos arquivos, e os vídeos, se puder abrir arquivos no seu Mac.",
           "O site usa Google Analytics 4 e pixels de publicidade do X e do Reddit, com consentimento na UE, no Reino Unido e na Suíça; em outros lugares a política trata a visita como permissão.",
           "A detecção e o agrupamento de rostos processam dados biométricos; se o material mostrar outras pessoas, regras de proteção de dados podem valer para você.",
@@ -2730,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "O Orcah Studio é grátis?",
-            a: "A edição Docker auto-hospedada é gratuita sob AGPL-3.0. O app de Mac indexa de graça as primeiras 8 horas; segundo a página de preços, a licença custa $199 uma única vez até 11 de janeiro de 2027 (normal $249), vale para até 3 dispositivos e inclui atualizações futuras. Os preços no Brasil podem variar bastante devido a impostos de importação."
+            a: "A edição Docker auto-hospedada é gratuita sob AGPL-3.0. O app de Mac indexa de graça as primeiras 8 horas; segundo a página de preços, a licença custa $199 uma única vez até 11 de janeiro de 2027 (normal $249), vale para até 3 dispositivos e inclui atualizações futuras. Os preços no Brasil podem variar bastante devido a impostos de importação. As horas grátis valem para um único Mac, exigem um endereço de e-mail e não incluem o envio de clipes para um editor nem o acesso MCP."
           },
           {
             q: "Posso usar o Orcah Studio só com modelos locais?",
@@ -2756,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README e licença.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — versão 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — preço do app para Mac.",
+          "[Pricing](https://orcah.app/pricing) — preço do app para Mac. [Orcah Studio Free](https://orcah.app/free) — limites do plano gratuito.",
           "[Privacidade](https://orcah.app/privacy) — política de 30 de dezembro de 2026.",
           "[Terms](https://orcah.app/terms-and-conditions) — lei aplicável e contato.",
           "[Changelog](https://orcah.app/changelog) — versões do app para Mac.",
@@ -2892,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "نسخة Docker: AGPL-3.0، مجانية ومستضافة ذاتيًا؛ ويقول README إنها قيد التطوير النشط وليست جاهزة للإنتاج بعد.",
-          "تطبيق Mac: أول 8 ساعات مجانًا ثم $199 مرة واحدة حتى 11 يناير 2027 (السعر العادي $249)، مع التحديثات المستقبلية وحتى 3 أجهزة.",
+          "تطبيق Mac: أول 8 ساعات مجانًا ثم $199 مرة واحدة حتى 11 يناير 2027 (السعر العادي $249)، مع التحديثات المستقبلية وحتى 3 أجهزة. تقتصر الساعات المجانية على جهاز Mac واحد وتتطلب عنوان بريد إلكتروني، ولا تشمل إرسال المقاطع إلى برنامج المونتاج ولا الوصول عبر MCP.",
           "نسخة خادم Linux بلا واجهة (تجريبية) وتطبيق iPhone بدعوة فقط يقترنان بتطبيق Mac.",
           "وفق المشروع، تعمل الفهرسة والبحث ونموذج اللغة للوكيل على جهاز Mac بعد تنزيل النماذج.",
           "أحدث الإصدارات: تطبيق Mac 0.5.2 (30 ديسمبر 2026)، وإصدار Docker 0.40.1 (25 أكتوبر 2026)."
@@ -2999,7 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**يحوّل Orcah Studio مجلد فيديوهات إلى قاعدة معرفة قابلة للبحث.** بحسب README، يفرّغ الكلام نصيًا ويتعرف على الوجوه والأشياء والنصوص على الشاشة ويحلل المشاهد ويخزن تمثيلات متعددة النماذج في قاعدة البيانات المتجهية ChromaDB.",
           "تبحث بالكلام المنطوق أو الأشخاص أو الأشياء أو اللون أو الصوت، فتقودك النتائج إلى المشهد المطلوب لا إلى الملف فقط. يذكر الموقع تفريغًا نصيًا مع تمييز المتحدثين ووسم الوجوه ومطابقة بصرية وصوتية ووكيل فيديو بالذكاء الاصطناعي.",
-          "يرسل تطبيق Mac المقاطع إلى Adobe Premiere Pro وDaVinci Resolve، ويمكنك سحبها إلى Final Cut Pro. وتسرد صفحة خادم MCP 49 أداة تتيح لعملاء مثل Claude وClaude Code وCursor وCodex وOpenCode الاستعلام عن المكتبة المفهرسة."
+          "يرسل تطبيق Mac المقاطع إلى Adobe Premiere Pro وDaVinci Resolve، ويمكنك سحبها إلى Final Cut Pro. وتسرد صفحة خادم MCP 49 أداة تتيح لعملاء مثل Claude وClaude Code وCursor وCodex وOpenCode الاستعلام عن المكتبة المفهرسة. وتتطلب الميزتان الرخصة المدفوعة، ولا تتوفران في الخطة المجانية."
         ]
       },
       usage: {
@@ -3072,7 +3072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "وفق السياسة تعمل الفهرسة والتفريغ واكتشاف الوجوه والتضمينات والبحث محليًا، ولا حاجة إلى شبكة بعد تنزيل النماذج.",
-          "تذكر السياسة فحص الرخصة وفحصًا يوميًا للتحديثات وتنزيل النماذج والملاحظات التي ترسلها؛ تقارير الأعطال تذهب إلى Sentry وتكون مفعّلة افتراضيًا (أوقفها من Settings ثم Privacy). أسماء الأماكن والتعرف على الموسيقى والخرائط وStrava متوقفة حتى تفعّلها.",
+          "تذكر السياسة فحص الرخصة وفحصًا يوميًا للتحديثات وتنزيل النماذج والملاحظات التي ترسلها؛ تقارير الأعطال تذهب إلى Sentry وتكون مفعّلة افتراضيًا (أوقفها من Settings ثم Privacy). أسماء الأماكن والتعرف على الموسيقى والخرائط وStrava متوقفة حتى تفعّلها. في الخطة المجانية يُرسل فحص الرخصة بريدك الإلكتروني المسجَّل، وعند تفعيل رخصة يُرسل أيضًا اسم جهاز Mac وشريحته وذاكرته وإصدار macOS ورقمه التسلسلي.",
           "يمكن لمساعد خارجي مربوط عبر MCP الوصول إلى الصور المصغّرة والنصوص المفرغة وأسماء الأشخاص والأماكن ومواقع الملفات، وإلى ملفات الفيديو إن استطاع فتح الملفات على جهازك.",
           "يستخدم الموقع Google Analytics 4 وبكسلات إعلانية من X وReddit بموافقة في الاتحاد الأوروبي والمملكة المتحدة وسويسرا؛ وفي غيرها تعدّ السياسة الزيارة إذنًا.",
           "يعالج اكتشاف الوجوه وتجميعها بيانات حيوية؛ فإذا ظهر أشخاص آخرون في لقطاتك فقد تنطبق عليك قواعد حماية البيانات.",
@@ -3124,7 +3124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل Orcah Studio مجاني؟",
-            a: "نسخة Docker المستضافة ذاتيًا مجانية بترخيص AGPL-3.0. يفهرس تطبيق Mac أول 8 ساعات مجانًا؛ ووفق صفحة الأسعار تكلّف الرخصة $199 مرة واحدة حتى 11 يناير 2027 (السعر العادي $249)، وتشمل حتى 3 أجهزة والتحديثات المستقبلية."
+            a: "نسخة Docker المستضافة ذاتيًا مجانية بترخيص AGPL-3.0. يفهرس تطبيق Mac أول 8 ساعات مجانًا؛ ووفق صفحة الأسعار تكلّف الرخصة $199 مرة واحدة حتى 11 يناير 2027 (السعر العادي $249)، وتشمل حتى 3 أجهزة والتحديثات المستقبلية. تقتصر الساعات المجانية على جهاز Mac واحد وتتطلب عنوان بريد إلكتروني، ولا تشمل إرسال المقاطع إلى برنامج المونتاج ولا الوصول عبر MCP."
           },
           {
             q: "هل أستطيع استخدام Orcah Studio مع النماذج المحلية فقط؟",
@@ -3150,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README والترخيص.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — الإصدار 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — سعر تطبيق ماك.",
+          "[Pricing](https://orcah.app/pricing) — سعر تطبيق ماك. [Orcah Studio Free](https://orcah.app/free) — حدود الخطة المجانية.",
           "[الخصوصية](https://orcah.app/privacy) — السياسة المؤرخة 30 ديسمبر 2026.",
           "[Terms](https://orcah.app/terms-and-conditions) — القانون الواجب التطبيق وجهة الاتصال.",
           "[Changelog](https://orcah.app/changelog) — إصدارات تطبيق ماك.",
@@ -3286,7 +3286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Docker 에디션: AGPL-3.0, 무료, 셀프 호스팅. README는 활발히 개발 중이며 아직 운영용이 아니라고 합니다.",
-          "Mac 앱: 처음 8시간 무료, 이후 2027년 1월 11일까지 1회 $199(정가 $249), 향후 업데이트 포함, 최대 3대.",
+          "Mac 앱: 처음 8시간 무료, 이후 2027년 1월 11일까지 1회 $199(정가 $249), 향후 업데이트 포함, 최대 3대. 무료 시간은 Mac 1대에만 적용되고 이메일 주소가 필요하며, 편집 프로그램으로 클립 보내기와 MCP 접근은 포함되지 않습니다.",
           "화면 없는 Linux 서버판(베타)과 초대제 iPhone 앱이 Mac 앱과 연결됩니다.",
           "프로젝트에 따르면 모델을 내려받은 뒤 색인, 검색, 에이전트 언어 모델은 Mac에서 동작합니다.",
           "최신 버전: Mac 앱 0.5.2(2026년 12월 30일), Docker 릴리스 0.40.1(2026년 10월 25일)."
@@ -3393,7 +3393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Orcah Studio는 영상 폴더를 검색 가능한 지식 베이스로 바꿉니다.** README에 따르면 음성을 전사하고, 얼굴·사물·화면 속 글자를 인식하고, 장면을 분석하며, 멀티 모델 임베딩을 벡터 DB인 ChromaDB에 저장합니다.",
           "말한 내용, 인물, 사물, 색, 소리로 검색하면 파일이 아니라 해당 장면으로 이동합니다. 웹사이트는 화자별 전사, 얼굴 라벨링, 영상·오디오 매치, AI 영상 에이전트를 소개합니다.",
-          "Mac 앱은 Adobe Premiere Pro와 DaVinci Resolve로 클립을 보내고, Final Cut Pro에는 끌어다 놓을 수 있습니다. MCP 서버 페이지에는 49개 도구가 나와 있으며 Claude, Claude Code, Cursor, Codex, OpenCode 같은 클라이언트가 색인된 라이브러리를 조회합니다."
+          "Mac 앱은 Adobe Premiere Pro와 DaVinci Resolve로 클립을 보내고, Final Cut Pro에는 끌어다 놓을 수 있습니다. MCP 서버 페이지에는 49개 도구가 나와 있으며 Claude, Claude Code, Cursor, Codex, OpenCode 같은 클라이언트가 색인된 라이브러리를 조회합니다. 두 기능 모두 유료 라이선스가 필요하며 무료 요금제에는 없습니다."
         ]
       },
       usage: {
@@ -3466,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "방침에 따르면 색인, 전사, 얼굴 감지, 임베딩, 검색은 로컬에서 실행되며 모델을 받은 뒤에는 네트워크가 필요 없습니다.",
-          "방침은 라이선스 확인, 매일 업데이트 확인, 모델 다운로드, 직접 보낸 피드백을 나열합니다. 오류 보고는 Sentry로 전송되며 기본으로 켜져 있습니다(Settings의 Privacy에서 끌 수 있음). 지명 조회, 음악 식별, 지도, Strava는 켜기 전까지 꺼져 있습니다.",
+          "방침은 라이선스 확인, 매일 업데이트 확인, 모델 다운로드, 직접 보낸 피드백을 나열합니다. 오류 보고는 Sentry로 전송되며 기본으로 켜져 있습니다(Settings의 Privacy에서 끌 수 있음). 지명 조회, 음악 식별, 지도, Strava는 켜기 전까지 꺼져 있습니다. 무료 요금제에서는 라이선스 확인 시 가입 이메일이 전송되며, 라이선스를 활성화하면 Mac의 이름, 칩, 메모리, macOS 버전, 일련번호도 전송됩니다.",
           "MCP로 연결한 외부 어시스턴트는 썸네일, 전사, 인물·장소 이름, 파일 위치에 접근할 수 있고, Mac의 파일을 열 수 있으면 영상 파일도 열 수 있습니다.",
           "웹사이트는 Google Analytics 4와 X·Reddit 광고 픽셀을 쓰며 EU, 영국, 스위스에서는 동의를 받고, 그 외 지역에서는 방문을 허락으로 간주합니다.",
           "얼굴 감지와 묶기는 생체 정보를 처리합니다. 영상에 다른 사람이 나오면 개인정보 보호 규정이 적용될 수 있습니다.",
@@ -3518,7 +3518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Orcah Studio는 무료인가요?",
-            a: "셀프 호스팅 Docker 에디션은 AGPL-3.0으로 무료입니다. Mac 앱은 처음 8시간을 무료로 색인합니다. 요금 페이지에 따르면 라이선스는 2027년 1월 11일까지 1회 $199(정가 $249)이며 최대 3대, 향후 업데이트를 포함합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+            a: "셀프 호스팅 Docker 에디션은 AGPL-3.0으로 무료입니다. Mac 앱은 처음 8시간을 무료로 색인합니다. 요금 페이지에 따르면 라이선스는 2027년 1월 11일까지 1회 $199(정가 $249)이며 최대 3대, 향후 업데이트를 포함합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 무료 시간은 Mac 1대에만 적용되고 이메일 주소가 필요하며, 편집 프로그램으로 클립 보내기와 MCP 접근은 포함되지 않습니다."
           },
           {
             q: "로컬 모델만으로 Orcah Studio를 쓸 수 있나요?",
@@ -3544,7 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[GitHub](https://github.com/IliasHad/orcah-studio) — README와 라이선스.",
           "[Releases](https://github.com/IliasHad/orcah-studio/releases) — 릴리스 0.40.1.",
-          "[Pricing](https://orcah.app/pricing) — Mac 앱 가격.",
+          "[Pricing](https://orcah.app/pricing) — Mac 앱 가격. [Orcah Studio Free](https://orcah.app/free) — 무료 요금제의 제한.",
           "[개인정보처리방침](https://orcah.app/privacy) — 2026년 12월 30일자.",
           "[Terms](https://orcah.app/terms-and-conditions) — 준거법과 연락처.",
           "[Changelog](https://orcah.app/changelog) — Mac 앱 릴리스.",

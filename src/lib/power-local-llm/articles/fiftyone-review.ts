@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "License and price: the open-source FiftyOne is Apache-2.0 and free.",
-          "Maintenance: version 1.22.1 was released on 29 September 2026, and the repository had a commit on 31 December 2026.",
+          "Maintenance: version 1.22.1 was released on 29 September 2026, and the repository had a commit on 16 December 2026.",
           "Data: the app runs on your computer and by default listens on localhost.",
           "Maker: Voxel51, Inc., Ann Arbor, Michigan, United States."
         ],
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is FiftyOne still maintained?",
-            a: "Yes. The latest release is 1.22.1 of 29 September 2026, and the repository had a commit on 31 December 2026."
+            a: "Yes. The latest release is 1.22.1 of 29 September 2026, and the repository had a commit on 16 December 2026."
           }
         ]
       },
@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Lizenz und Preis: Das quelloffene FiftyOne steht unter Apache-2.0 und ist gratis.",
-          "Wartung: Version 1.22.1 erschien am 29. September 2026, und das Repository hatte am 31. Dezember 2026 einen Commit.",
+          "Wartung: Version 1.22.1 erschien am 29. September 2026, und das Repository hatte am 16. Dezember 2026 einen Commit.",
           "Daten: Die App läuft auf Ihrem Rechner und lauscht standardmäßig nur auf localhost.",
           "Hersteller: Voxel51, Inc., Ann Arbor, Michigan, USA."
         ],
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Wird FiftyOne noch gepflegt?",
-            a: "Ja. Die neueste Version ist 1.22.1 vom 29. September 2026, und das Repository hatte am 31. Dezember 2026 einen Commit."
+            a: "Ja. Die neueste Version ist 1.22.1 vom 29. September 2026, und das Repository hatte am 16. Dezember 2026 einen Commit."
           }
         ]
       },
@@ -885,9 +885,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[CVAT-Test](/de/power-local-llm/cvat-review): selbst gehostetes Labeling mit Rollen und Review.",
-          "[Label-Studio-Test](/de/power-local-llm/label-studio-review): Labeling für gemischte Daten.",
-          "[Labelme-Test](/de/power-local-llm/labelme-review): Bildannotation am Desktop.",
+          "[CVAT-Rezension](/de/power-local-llm/cvat-review): selbst gehostetes Labeling mit Rollen und Review.",
+          "[Label-Studio-Rezension](/de/power-local-llm/label-studio-review): Labeling für gemischte Daten.",
+          "[Labelme-Rezension](/de/power-local-llm/labelme-review): Bildannotation am Desktop.",
           "[Verzeichnis lokaler KI-Software](/de/directory): der vollständige Katalog lokaler KI-Werkzeuge."
         ]
       }
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Licence et prix : FiftyOne open source est sous Apache-2.0 et gratuit.",
-          "Maintenance : la version 1.22.1 date du 29 septembre 2026 et le dépôt a reçu un commit le 31 décembre 2026.",
+          "Maintenance : la version 1.22.1 date du 29 septembre 2026 et le dépôt a reçu un commit le 16 décembre 2026.",
           "Données : l’application tourne sur votre machine et écoute par défaut sur localhost.",
           "Éditeur : Voxel51, Inc., Ann Arbor, Michigan, États-Unis."
         ],
@@ -1264,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "FiftyOne est-il encore maintenu ?",
-            a: "Oui. La dernière version est la 1.22.1 du 29 septembre 2026 et le dépôt a reçu un commit le 31 décembre 2026."
+            a: "Oui. La dernière version est la 1.22.1 du 29 septembre 2026 et le dépôt a reçu un commit le 16 décembre 2026."
           }
         ]
       },
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Licencia y precio: FiftyOne de código abierto es Apache-2.0 y gratuito.",
-          "Mantenimiento: la versión 1.22.1 se publicó el 29 de septiembre de 2026 y el repositorio tuvo un commit el 31 de diciembre de 2026.",
+          "Mantenimiento: la versión 1.22.1 se publicó el 29 de septiembre de 2026 y el repositorio tuvo un commit el 16 de diciembre de 2026.",
           "Datos: la app se ejecuta en tu equipo y por defecto escucha en localhost.",
           "Fabricante: Voxel51, Inc., Ann Arbor, Michigan, Estados Unidos."
         ],
@@ -1669,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Sigue manteniéndose FiftyOne?",
-            a: "Sí. La última versión es la 1.22.1 del 29 de septiembre de 2026 y el repositorio tuvo un commit el 31 de diciembre de 2026."
+            a: "Sí. La última versión es la 1.22.1 del 29 de septiembre de 2026 y el repositorio tuvo un commit el 16 de diciembre de 2026."
           }
         ]
       },
@@ -1833,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Licença e preço: o FiftyOne de código aberto é Apache-2.0 e gratuito.",
-          "Manutenção: a versão 1.22.1 saiu em 29 de setembro de 2026 e o repositório teve um commit em 31 de dezembro de 2026.",
+          "Manutenção: a versão 1.22.1 saiu em 29 de setembro de 2026 e o repositório teve um commit em 16 de dezembro de 2026.",
           "Dados: o app roda no seu computador e, por padrão, escuta em localhost.",
           "Fabricante: Voxel51, Inc., Ann Arbor, Michigan, Estados Unidos."
         ],
@@ -2074,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "O FiftyOne ainda é mantido?",
-            a: "Sim. A versão mais recente é a 1.22.1, de 29 de setembro de 2026, e o repositório teve um commit em 31 de dezembro de 2026."
+            a: "Sim. A versão mais recente é a 1.22.1, de 29 de setembro de 2026, e o repositório teve um commit em 16 de dezembro de 2026."
           }
         ]
       },
@@ -2238,7 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "ライセンスと価格：オープンソース版はApache-2.0で無料です。",
-          "保守状況：バージョン1.22.1は2026年9月29日公開で、リポジトリには2026年12月31日のコミットがあります。",
+          "保守状況：バージョン1.22.1は2026年9月29日公開で、リポジトリには2026年12月16日のコミットがあります。",
           "データ：アプリは自分のパソコンで動き、初期設定ではlocalhostのみで待ち受けます。",
           "開発元：Voxel51, Inc.（米国ミシガン州アナーバー）。"
         ],
@@ -2479,7 +2479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "FiftyOneは今も保守されていますか？",
-            a: "はい。最新版は2026年9月29日の1.22.1で、2026年12月31日にもコミットがあります。"
+            a: "はい。最新版は2026年9月29日の1.22.1で、2026年12月16日にもコミットがあります。"
           }
         ]
       },
@@ -2643,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "许可与价格：开源版 FiftyOne 采用 Apache-2.0 许可证且免费。",
-          "维护情况：1.22.1 版于 2026 年 9 月 29 日发布，仓库在 2026 年 12 月 31 日有提交。",
+          "维护情况：1.22.1 版于 2026 年 9 月 29 日发布，仓库在 2026 年 12 月 16 日有提交。",
           "数据：应用在您自己的电脑上运行，默认只监听 localhost。",
           "开发商：Voxel51, Inc.，位于美国密歇根州安娜堡。"
         ],
@@ -2884,7 +2884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "FiftyOne 还在维护吗？",
-            a: "在。最新版本是 2026 年 9 月 29 日的 1.22.1，仓库在 2026 年 12 月 31 日仍有提交。"
+            a: "在。最新版本是 2026 年 9 月 29 日的 1.22.1，仓库在 2026 年 12 月 16 日仍有提交。"
           }
         ]
       },
@@ -3048,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "الترخيص والسعر: النسخة المفتوحة من FiftyOne بترخيص Apache-2.0 ومجانية.",
-          "الصيانة: صدر الإصدار 1.22.1 في 29 سبتمبر 2026، وشهد المستودع تعديلًا في 31 ديسمبر 2026.",
+          "الصيانة: صدر الإصدار 1.22.1 في 29 سبتمبر 2026، وشهد المستودع تعديلًا في 16 ديسمبر 2026.",
           "البيانات: يعمل التطبيق على جهازك ويستمع افتراضيًا على localhost.",
           "الجهة المطورة: Voxel51, Inc.، آن آربر، ميشيغان، الولايات المتحدة."
         ],
@@ -3289,7 +3289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل لا تزال FiftyOne مدعومة؟",
-            a: "نعم. أحدث إصدار هو 1.22.1 بتاريخ 29 سبتمبر 2026، وشهد المستودع تعديلًا في 31 ديسمبر 2026."
+            a: "نعم. أحدث إصدار هو 1.22.1 بتاريخ 29 سبتمبر 2026، وشهد المستودع تعديلًا في 16 ديسمبر 2026."
           }
         ]
       },
@@ -3453,7 +3453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "라이선스와 가격: 오픈소스 FiftyOne은 Apache-2.0이며 무료입니다.",
-          "유지 보수: 버전 1.22.1은 2026년 9월 29일 출시되었고, 저장소에는 2026년 12월 31일 커밋이 있습니다.",
+          "유지 보수: 버전 1.22.1은 2026년 9월 29일 출시되었고, 저장소에는 2026년 12월 16일 커밋이 있습니다.",
           "데이터: 앱은 내 컴퓨터에서 실행되며 기본적으로 localhost에서만 대기합니다.",
           "개발사: Voxel51, Inc., 미국 미시간주 앤아버."
         ],
@@ -3694,7 +3694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "FiftyOne은 지금도 유지 보수되나요?",
-            a: "네. 최신 버전은 2026년 9월 29일의 1.22.1이며 2026년 12월 31일에도 커밋이 있습니다."
+            a: "네. 최신 버전은 2026년 9월 29일의 1.22.1이며 2026년 12월 16일에도 커밋이 있습니다."
           }
         ]
       },

@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA RTX GPU",
       "Linux"
     ],
-    leadAnswerBlock: "**OpenJet sets up a local coding model and serves it to Claude Code, Codex, OpenCode and OpenClaw from one free, AGPL-3.0 server.** **The maker’s “2× faster than llama.cpp” figure is one own measurement on an RTX 3090 with the Linux engine; other hardware runs on llama.cpp.**",
+    leadAnswerBlock: "**OpenJet sets up a local coding model and serves it to Claude Code, Codex, OpenCode and OpenClaw from one free, AGPL-3.0 server.** **The maker’s “2× faster than llama.cpp” figure is a single measurement by the maker on an RTX 3090 with the Linux engine; other hardware runs on llama.cpp.**",
     quickAnswerTop: {
       en: {
         question: "Can OpenJet serve a local model to Claude Code?",
@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Data Flow and Cloud Mode",
         content: [
           "**Local inference and the terminal agent work offline once the model and runtime are installed, per the site; setup itself downloads the engine and model.** Slipstream or any other cloud model sends content to the provider you pick, and the site says cloud-routed content leaves your machine.",
-          "The [install guide](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md) says `openjet setup` downloads a prebuilt engine bundle from the project’s GitHub releases. The pages read describe no telemetry, and no privacy policy page was found."
+          "The [install guide](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md) says `openjet setup` downloads a prebuilt engine bundle from the project’s GitHub releases. OpenJet also has anonymous telemetry that is opt-in: per the [telemetry document](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md) it is off by default, the app asks on first run, and with consent it sends install and session ids, hardware, model and performance data and tool names to the project’s collector, not prompt text or file paths. `/telemetry off` turns it off again. No privacy policy page was found on the site."
         ],
         callouts: [
           {
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Datenfluss und Cloud-Modus",
         content: [
           "**Lokale Inferenz und der Terminal-Agent laufen laut Website offline, sobald Modell und Laufzeit installiert sind; das Setup selbst lädt Engine und Modell herunter.** Slipstream oder ein anderes Cloud-Modell sendet Inhalte an den von Ihnen gewählten Anbieter, und laut Website verlassen über die Cloud geleitete Inhalte Ihren Rechner.",
-          "Laut [Installationsanleitung](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md) lädt `openjet setup` ein vorgebautes Engine-Paket aus den GitHub-Releases des Projekts. Die gelesenen Seiten beschreiben keine Telemetrie, und eine Datenschutzerklärung wurde nicht gefunden."
+          "Laut [Installationsanleitung](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md) lädt `openjet setup` ein vorgebautes Engine-Paket aus den GitHub-Releases des Projekts. OpenJet hat außerdem eine anonyme Telemetrie zum Zustimmen: Laut [Telemetrie-Dokument](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md) ist sie standardmäßig aus, die App fragt beim ersten Start, und mit Zustimmung sendet sie Installations- und Sitzungskennung, Hardware-, Modell- und Leistungsdaten sowie Werkzeugnamen an den Sammelserver des Projekts, keinen Prompt-Text und keine Dateipfade. `/telemetry off` schaltet sie wieder aus. Eine Datenschutzerklärung wurde auf der Website nicht gefunden."
         ],
         callouts: [
           {
@@ -1147,7 +1147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Flux de données et mode cloud",
         content: [
           "**L'inférence locale et l'agent de terminal fonctionnent hors ligne une fois le modèle et l'environnement installés, selon le site ; l'installation elle-même télécharge le moteur et le modèle.** Slipstream ou tout autre modèle cloud envoie du contenu au fournisseur que vous choisissez, et le site indique que le contenu routé vers le cloud quitte votre machine.",
-          "Selon le [guide d’installation](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md), `openjet setup` télécharge un paquet moteur précompilé depuis les releases GitHub du projet. Les pages lues ne décrivent aucune télémétrie, et aucune politique de confidentialité n’a été trouvée."
+          "Selon le [guide d’installation](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md), `openjet setup` télécharge un paquet moteur précompilé depuis les releases GitHub du projet. OpenJet propose aussi une télémétrie anonyme sur consentement : selon le [document sur la télémétrie](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md), elle est désactivée par défaut, l’application pose la question au premier lancement et, si vous acceptez, envoie des identifiants d’installation et de session, des données sur le matériel, le modèle et les performances et les noms des outils au collecteur du projet, sans texte des prompts ni chemins de fichiers. `/telemetry off` la désactive. Aucune politique de confidentialité n’a été trouvée sur le site."
         ],
         callouts: [
           {
@@ -1532,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Flujo de datos y modo nube",
         content: [
           "**La inferencia local y el agente de terminal funcionan sin conexión una vez instalados el modelo y el entorno, según el sitio; la propia configuración descarga el motor y el modelo.** Slipstream u otro modelo en la nube envía contenido al proveedor que elijas, y el sitio dice que el contenido enviado a la nube sale de tu equipo.",
-          "Según la [guía de instalación](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md), `openjet setup` descarga un paquete del motor ya compilado desde las releases de GitHub del proyecto. Las páginas leídas no describen telemetría y no se encontró política de privacidad."
+          "Según la [guía de instalación](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md), `openjet setup` descarga un paquete del motor ya compilado desde las releases de GitHub del proyecto. OpenJet tiene además una telemetría anónima opcional: según el [documento de telemetría](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md), está desactivada por defecto, la aplicación pregunta en el primer arranque y, si aceptas, envía identificadores de instalación y sesión, datos de hardware, modelo y rendimiento y nombres de herramientas al recolector del proyecto, sin texto de los prompts ni rutas de archivos. `/telemetry off` la desactiva. No se encontró política de privacidad en el sitio."
         ],
         callouts: [
           {
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fluxo de dados e modo nuvem",
         content: [
           "**A inferência local e o agente de terminal funcionam offline depois que o modelo e o ambiente estão instalados, segundo o site; a própria configuração baixa o motor e o modelo.** O Slipstream ou outro modelo na nuvem envia conteúdo ao provedor que você escolher, e o site diz que o conteúdo enviado à nuvem sai da sua máquina.",
-          "Segundo o [guia de instalação](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md), o `openjet setup` baixa um pacote de motor pré-compilado das releases do GitHub do projeto. As páginas lidas não descrevem telemetria, e não foi encontrada política de privacidade."
+          "Segundo o [guia de instalação](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md), o `openjet setup` baixa um pacote de motor pré-compilado das releases do GitHub do projeto. O OpenJet também tem uma telemetria anônima opcional: segundo o [documento de telemetria](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md), ela vem desativada, o app pergunta na primeira execução e, se você aceitar, envia identificadores de instalação e sessão, dados de hardware, modelo e desempenho e nomes de ferramentas ao coletor do projeto, sem texto dos prompts nem caminhos de arquivos. `/telemetry off` desativa. Não foi encontrada política de privacidade no site."
         ],
         callouts: [
           {
@@ -2302,7 +2302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "データの流れとクラウドモード",
         content: [
           "**サイトによると、モデルと実行環境を導入した後は、ローカル推論とターミナルエージェントはオフラインで動きます。セットアップ自体はエンジンとモデルをダウンロードします。** Slipstreamやその他のクラウドモデルは、選んだプロバイダーに内容を送り、サイトはクラウド経由の内容がマシンの外に出ると述べています。",
-          "[インストールガイド](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md)によると、`openjet setup`はプロジェクトのGitHubリリースからビルド済みエンジンを取得します。確認したページにテレメトリーの記述はなく、プライバシーポリシーは見つかりませんでした。"
+          "[インストールガイド](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md)によると、`openjet setup`はプロジェクトのGitHubリリースからビルド済みエンジンを取得します。OpenJetには同意制の匿名テレメトリーもあります。[テレメトリーの文書](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md)によると初期状態はオフで、初回起動時に確認があり、同意するとインストールとセッションのID、ハードウェア・モデル・性能のデータ、ツール名がプロジェクトの収集サーバーに送られます。プロンプト本文とファイルパスは送られません。`/telemetry off`で停止できます。サイトにプライバシーポリシーは見つかりませんでした。"
         ],
         callouts: [
           {
@@ -2687,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "数据流与云模式",
         content: [
           "**据官网，模型和运行环境装好后，本地推理和终端智能体可以离线运行；安装过程本身会下载引擎和模型。** Slipstream 或其他云端模型会把内容发给你选择的服务商，官网称经云端转发的内容会离开你的机器。",
-          "据[安装指南](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md)，`openjet setup` 从该项目的 GitHub 发布页下载预编译引擎包。所查页面未提及遥测，也未找到隐私政策页面。"
+          "据[安装指南](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md)，`openjet setup` 从该项目的 GitHub 发布页下载预编译引擎包。OpenJet 还有需用户同意的匿名遥测：据[遥测说明](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md)，它默认关闭，应用在首次运行时询问；同意后会向项目的收集服务器发送安装与会话 ID、硬件、模型和性能数据以及工具名称，不发送提示词内容或文件路径。`/telemetry off` 可再次关闭。网站上未找到隐私政策页面。"
         ],
         callouts: [
           {
@@ -3072,7 +3072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "تدفق البيانات والوضع السحابي",
         content: [
           "**بحسب الموقع يعمل الاستدلال المحلي ووكيل الطرفية دون اتصال متى ثُبّت النموذج وبيئة التشغيل؛ أما الإعداد نفسه فينزّل المحرك والنموذج.** يرسل Slipstream أو أي نموذج سحابي آخر المحتوى إلى المزوّد الذي تختاره، ويقول الموقع إن المحتوى الموجّه إلى السحابة يغادر جهازك.",
-          "بحسب [دليل التثبيت](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md) ينزّل `openjet setup` حزمة محرك مبنية مسبقًا من إصدارات المشروع على GitHub. ولا تصف الصفحات المقروءة أي قياس عن بعد، ولم نعثر على سياسة خصوصية."
+          "بحسب [دليل التثبيت](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md) ينزّل `openjet setup` حزمة محرك مبنية مسبقًا من إصدارات المشروع على GitHub. ولدى OpenJet أيضًا قياس عن بعد مجهول الهوية بالموافقة: بحسب [وثيقة القياس عن بعد](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md) فهو متوقف افتراضيًا، ويسأل التطبيق عند أول تشغيل، وعند الموافقة يرسل معرّفات التثبيت والجلسة وبيانات العتاد والنموذج والأداء وأسماء الأدوات إلى خادم التجميع التابع للمشروع، دون نصوص الأوامر أو مسارات الملفات. ويوقفه الأمر `/telemetry off`. ولم نعثر على سياسة خصوصية في الموقع."
         ],
         callouts: [
           {
@@ -3457,7 +3457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "데이터 흐름과 클라우드 모드",
         content: [
           "**사이트에 따르면 모델과 런타임을 설치한 뒤에는 로컬 추론과 터미널 에이전트가 오프라인으로 동작하며, 설정 과정 자체는 엔진과 모델을 내려받습니다.** Slipstream이나 다른 클라우드 모델은 선택한 제공업체로 내용을 보내며, 사이트는 클라우드로 보내진 내용이 기기를 떠난다고 밝힙니다.",
-          "[설치 안내서](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md)에 따르면 `openjet setup`은 프로젝트의 GitHub 릴리스에서 미리 빌드한 엔진 묶음을 내려받습니다. 확인한 페이지에는 텔레메트리 설명이 없고, 개인정보 처리방침은 찾지 못했습니다."
+          "[설치 안내서](https://github.com/L-Forster/open-jet/blob/master/docs/installation.md)에 따르면 `openjet setup`은 프로젝트의 GitHub 릴리스에서 미리 빌드한 엔진 묶음을 내려받습니다. OpenJet에는 동의해야 켜지는 익명 텔레메트리도 있습니다. [텔레메트리 문서](https://github.com/L-Forster/open-jet/blob/master/docs/telemetry.md)에 따르면 기본은 꺼짐이고 첫 실행 때 앱이 묻습니다. 동의하면 설치·세션 ID, 하드웨어·모델·성능 데이터, 도구 이름이 프로젝트 수집 서버로 전송되며 프롬프트 내용과 파일 경로는 보내지 않습니다. `/telemetry off`로 다시 끕니다. 사이트에서 개인정보 처리방침은 찾지 못했습니다."
         ],
         callouts: [
           {

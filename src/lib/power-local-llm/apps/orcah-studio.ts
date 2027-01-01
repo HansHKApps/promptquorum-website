@@ -9,6 +9,7 @@
 // - HQ: the privacy policy names no country; the terms (orcah.app/terms-and-conditions, section 11) say "governed by the laws of Morocco ... courts of Rabat - Morocco" -> hqCountry MA.
 // Last upstream update: 2026-12-30 (Mac app 0.5.2, orcah.app/changelog; Docker release 0.40.1 on 2026-10-25) -> NOT stale (3-month rule).
 // Re-read 2027-01-01: Mac app free for 8 hours of footage, then $199 once until 2027-01-11 (regular $249), 3 devices, future updates included; Linux/Windows pre-order no longer listed.
+// Free plan (orcah.app/free, 2027-01-01): one Mac, email required, no editor transfer and no MCP.
 
 import type { ToolRecord } from './types'
 

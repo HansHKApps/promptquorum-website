@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "What Is Aurora SRE?",
         content: [
-          "**Aurora is an agent for site reliability work: it takes an alert, gathers evidence from cloud, Kubernetes and monitoring tools, and drafts a root cause analysis.** The README also lists knowledge base search, Terraform analysis and an MCP server for editors and assistants. The maker publishes a [benchmark](https://www.aurorasre.ai/benchmark) of 19 injected Kubernetes faults, including runs it got wrong.",
+          "**Aurora is an agent for site reliability work: it takes an alert, gathers evidence from cloud, Kubernetes and monitoring tools, and drafts a root cause analysis.** The README also lists knowledge base search, Terraform analysis and an MCP server for editors and assistants. The maker publishes a [benchmark](https://www.aurorasre.ai/benchmark) of 19 injected Kubernetes faults, with each run’s result; Arvo wrote the scenarios and the grading criteria.",
           "The current release is [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42) from 31 December 2026. The README says there is no per-seat or per-incident pricing and no telemetry to Arvo AI for self-hosted installs."
         ]
       },
@@ -566,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "Was ist Aurora SRE?",
         content: [
-          "**Aurora ist ein Agent für Site Reliability: Er nimmt einen Alarm an, sammelt Belege aus Cloud-, Kubernetes- und Monitoring-Werkzeugen und entwirft eine Ursachenanalyse.** Das README nennt auch Wissensdatenbank-Suche, Terraform-Analyse und einen MCP-Server für Editoren und Assistenten. Der Hersteller veröffentlicht einen [Benchmark](https://www.aurorasre.ai/benchmark) mit 19 gezielt erzeugten Kubernetes-Fehlern, einschließlich falscher Läufe.",
+          "**Aurora ist ein Agent für Site Reliability: Er nimmt einen Alarm an, sammelt Belege aus Cloud-, Kubernetes- und Monitoring-Werkzeugen und entwirft eine Ursachenanalyse.** Das README nennt auch Wissensdatenbank-Suche, Terraform-Analyse und einen MCP-Server für Editoren und Assistenten. Der Hersteller veröffentlicht einen [Benchmark](https://www.aurorasre.ai/benchmark) mit 19 gezielt erzeugten Kubernetes-Fehlern, mit dem Ergebnis jedes Laufs; Arvo hat Szenarien und Bewertungskriterien selbst geschrieben.",
           "Aktuell ist [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42) vom 31. Dezember 2026. Laut README gibt es keine Preise pro Platz oder Störung und bei selbst gehosteten Installationen keine Telemetrie an Arvo AI."
         ]
       },
@@ -737,8 +737,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterführende Artikel",
         items: [
-          "[goose-Test](/de/power-local-llm/goose-review) — allgemeiner Agent auf dem eigenen Rechner.",
-          "[Agent Zero-Test](/de/power-local-llm/agent-zero-review) — Agent mit eigener Linux-Umgebung.",
+          "[goose-Rezension](/de/power-local-llm/goose-review) — allgemeiner Agent auf dem eigenen Rechner.",
+          "[Agent-Zero-Rezension](/de/power-local-llm/agent-zero-review) — Agent mit eigener Linux-Umgebung.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der gesamte Katalog lokaler KI-Werkzeuge."
         ]
       }
@@ -968,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "Qu’est-ce qu’Aurora SRE ?",
         content: [
-          "**Aurora est un agent de fiabilité : il reçoit une alerte, rassemble des preuves depuis le cloud, Kubernetes et la supervision, puis rédige une analyse de cause racine.** Le README cite aussi la recherche dans une base de connaissances, l’analyse Terraform et un serveur MCP pour éditeurs et assistants. L’éditeur publie un [benchmark](https://www.aurorasre.ai/benchmark) de 19 pannes Kubernetes provoquées, y compris les échecs.",
+          "**Aurora est un agent de fiabilité : il reçoit une alerte, rassemble des preuves depuis le cloud, Kubernetes et la supervision, puis rédige une analyse de cause racine.** Le README cite aussi la recherche dans une base de connaissances, l’analyse Terraform et un serveur MCP pour éditeurs et assistants. L’éditeur publie un [benchmark](https://www.aurorasre.ai/benchmark) de 19 pannes Kubernetes provoquées, avec le résultat de chaque essai ; Arvo a rédigé les scénarios et les critères de notation.",
           "La version actuelle est [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42) du 31 décembre 2026. Selon le README, pas de tarif par utilisateur ni par incident et aucune télémétrie vers Arvo AI pour les installations auto-hébergées."
         ]
       },
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "¿Qué es Aurora SRE?",
         content: [
-          "**Aurora es un agente de fiabilidad: recibe una alerta, reúne pruebas de la nube, Kubernetes y la monitorización, y redacta un análisis de causa raíz.** El README cita además búsqueda en una base de conocimiento, análisis de Terraform y un servidor MCP para editores y asistentes. El fabricante publica un [benchmark](https://www.aurorasre.ai/benchmark) con 19 fallos de Kubernetes provocados, incluidos los errores.",
+          "**Aurora es un agente de fiabilidad: recibe una alerta, reúne pruebas de la nube, Kubernetes y la monitorización, y redacta un análisis de causa raíz.** El README cita además búsqueda en una base de conocimiento, análisis de Terraform y un servidor MCP para editores y asistentes. El fabricante publica un [benchmark](https://www.aurorasre.ai/benchmark) con 19 fallos de Kubernetes provocados, con el resultado de cada ejecución; Arvo escribió los escenarios y los criterios de puntuación.",
           "La versión actual es [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42) del 31 de diciembre de 2026. Según el README no hay precio por usuario ni por incidente, y las instalaciones autoalojadas no envían telemetría a Arvo AI."
         ]
       },
@@ -1772,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "O que é o Aurora SRE?",
         content: [
-          "**O Aurora é um agente de confiabilidade: recebe um alerta, reúne evidências de nuvem, Kubernetes e monitoramento e redige uma análise de causa raiz.** O README cita ainda busca em base de conhecimento, análise de Terraform e um servidor MCP para editores e assistentes. O fabricante publica um [benchmark](https://www.aurorasre.ai/benchmark) com 19 falhas de Kubernetes provocadas, incluindo os erros.",
+          "**O Aurora é um agente de confiabilidade: recebe um alerta, reúne evidências de nuvem, Kubernetes e monitoramento e redige uma análise de causa raiz.** O README cita ainda busca em base de conhecimento, análise de Terraform e um servidor MCP para editores e assistentes. O fabricante publica um [benchmark](https://www.aurorasre.ai/benchmark) com 19 falhas de Kubernetes provocadas, com o resultado de cada execução; a Arvo escreveu os cenários e os critérios de avaliação.",
           "A versão atual é [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42), de 31 de dezembro de 2026. Segundo o README, não há preço por usuário nem por incidente, e instalações auto-hospedadas não enviam telemetria à Arvo AI."
         ]
       },
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "Aurora SREとは",
         content: [
-          "**AuroraはSRE向けエージェントで、アラートを受け、クラウド、Kubernetes、監視ツールから証拠を集め、原因分析を下書きします。**READMEはナレッジベース検索、Terraform解析、エディター向けMCPサーバーも挙げています。開発元は、意図的に起こした19件のKubernetes障害の[ベンチマーク](https://www.aurorasre.ai/benchmark)を、失敗した実行も含めて公開しています。",
+          "**AuroraはSRE向けエージェントで、アラートを受け、クラウド、Kubernetes、監視ツールから証拠を集め、原因分析を下書きします。**READMEはナレッジベース検索、Terraform解析、エディター向けMCPサーバーも挙げています。開発元は、意図的に起こした19件のKubernetes障害の[ベンチマーク](https://www.aurorasre.ai/benchmark)を実行ごとの結果付きで公開しています。シナリオと採点基準を作成したのはArvo自身です。",
           "現行版は2026年12月31日の[v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42)です。READMEによると、席数や障害件数ごとの課金はなく、自己ホスト環境からArvo AIへのテレメトリーもありません。"
         ]
       },
@@ -2576,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "Aurora SRE 是什么？",
         content: [
-          "**Aurora 是面向站点可靠性工作的代理：接收告警，从云、Kubernetes 和监控工具收集证据，并起草根因分析。**README 还列出知识库搜索、Terraform 分析和面向编辑器与助手的 MCP 服务器。厂商公开了 19 个人为注入 Kubernetes 故障的[基准测试](https://www.aurorasre.ai/benchmark)，包括它判断错误的运行。",
+          "**Aurora 是面向站点可靠性工作的代理：接收告警，从云、Kubernetes 和监控工具收集证据，并起草根因分析。**README 还列出知识库搜索、Terraform 分析和面向编辑器与助手的 MCP 服务器。厂商公开了 19 个人为注入 Kubernetes 故障的[基准测试](https://www.aurorasre.ai/benchmark)，附每次运行的结果；场景和评分标准由 Arvo 自己编写。",
           "当前版本是 2026 年 12 月 31 日的 [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42)。README 称不按席位或事件收费，自托管安装也不向 Arvo AI 发送遥测。"
         ]
       },
@@ -2978,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "ما هو Aurora SRE؟",
         content: [
-          "**Aurora وكيل لموثوقية الأنظمة: يستقبل التنبيه ويجمع الأدلة من السحابة وKubernetes وأدوات المراقبة ويصوغ تحليل السبب الجذري.** ويذكر README أيضًا البحث في قاعدة المعرفة وتحليل Terraform وخادم MCP للمحررات والمساعدين. وينشر المطور [اختبارًا مرجعيًا](https://www.aurorasre.ai/benchmark) لـ19 عطلًا مُحدثًا عمدًا في Kubernetes، بما فيها ما أخطأ فيه.",
+          "**Aurora وكيل لموثوقية الأنظمة: يستقبل التنبيه ويجمع الأدلة من السحابة وKubernetes وأدوات المراقبة ويصوغ تحليل السبب الجذري.** ويذكر README أيضًا البحث في قاعدة المعرفة وتحليل Terraform وخادم MCP للمحررات والمساعدين. وينشر المطور [اختبارًا مرجعيًا](https://www.aurorasre.ai/benchmark) لـ19 عطلًا مُحدثًا عمدًا في Kubernetes، مع نتيجة كل تشغيل؛ وقد كتبت Arvo السيناريوهات ومعايير التقييم بنفسها.",
           "الإصدار الحالي [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42) بتاريخ 31 ديسمبر 2026. ويقول README إنه لا تسعير لكل مقعد أو حادثة، ولا قياس عن بعد إلى Arvo AI في التثبيتات المستضافة ذاتيًا."
         ]
       },
@@ -3380,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is",
         title: "Aurora SRE란?",
         content: [
-          "**Aurora는 사이트 신뢰성 업무용 에이전트로, 알림을 받아 클라우드, Kubernetes, 모니터링 도구에서 근거를 모아 근본 원인 분석 초안을 만듭니다.** README는 지식 베이스 검색, Terraform 분석, 편집기와 어시스턴트용 MCP 서버도 소개합니다. 개발사는 일부러 만든 Kubernetes 장애 19건의 [벤치마크](https://www.aurorasre.ai/benchmark)를 틀린 실행까지 공개합니다.",
+          "**Aurora는 사이트 신뢰성 업무용 에이전트로, 알림을 받아 클라우드, Kubernetes, 모니터링 도구에서 근거를 모아 근본 원인 분석 초안을 만듭니다.** README는 지식 베이스 검색, Terraform 분석, 편집기와 어시스턴트용 MCP 서버도 소개합니다. 개발사는 일부러 만든 Kubernetes 장애 19건의 [벤치마크](https://www.aurorasre.ai/benchmark)를 실행별 결과와 함께 공개합니다. 시나리오와 채점 기준은 Arvo가 직접 작성했습니다.",
           "현재 버전은 2026년 12월 31일의 [v1.5.42](https://github.com/Arvo-AI/aurora/releases/tag/v1.5.42)입니다. README에 따르면 좌석당·장애당 과금이 없고, 셀프 호스팅 설치는 Arvo AI로 텔레메트리를 보내지 않습니다."
         ]
       },

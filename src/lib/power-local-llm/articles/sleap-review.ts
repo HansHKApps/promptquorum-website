@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Maintenance: the latest release is [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) of 20 October 2026 and the latest commit read is from 29 December 2026.",
+          "Maintenance: the latest release is [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) of 20 October 2026 and the latest commit on GitHub is from 29 December 2026.",
           "Workflow: labeling, training, tracking and proofreading in one graphical interface.",
           "Backends: sleap-nn (PyTorch) for training and sleap-io for data files.",
           "Older projects: version 1.4.1 and earlier have separate legacy documentation."
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Based on the SLEAP website, documentation and source code, read on 25 December 2026. PromptQuorum has not installed, run or benchmarked SLEAP."
+            text: "Based on the SLEAP website, documentation and source code. PromptQuorum has not installed, run or benchmarked SLEAP."
           }
         ]
       },
@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Four things the project homepage does not put first.**",
         items: [
           "Usage data: it is on by default in the [source code](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py); details are in the privacy section below.",
-          "Known problem, as a user report: [issue 2920](https://github.com/talmolab/sleap/issues/2920) says the PyAV video backend could return a later frame than requested in long H.264 AVI files, without a warning. It was closed on 28 December 2026 after a [fix in sleap-io](https://github.com/talmolab/sleap-io/pull/661); SLEAP 1.6.6 is older than that fix, so check frame alignment if your recordings look like that.",
+          "Known problem, as a user report: [issue 2920](https://github.com/talmolab/sleap/issues/2920) says the PyAV video backend could return a later frame than requested in long H.264 AVI files, without a warning. It was closed on 28 December 2026 after a [fix in sleap-io](https://github.com/talmolab/sleap-io/pull/661); no sleap-io release contained the fix on 1 January 2027, so check frame alignment if your recordings look like that.",
           "Be careful: the [Clear BSD licence](https://github.com/talmolab/sleap/blob/develop/LICENSE) says it grants no express or implied patent licence. Ask your technology-transfer or legal office before commercial use.",
           "Alternatives: [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) for another open-source pose-estimation toolbox, [Labelme](/power-local-llm/labelme-review) when you only need to draw annotations on images."
         ],
@@ -423,7 +423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel",
       "Apple Mac"
     ],
-    leadAnswerBlock: "**SLEAP ist eine kostenlose Open-Source-Software, die Posen eines oder mehrerer Tiere im Video verfolgt, mit Oberfläche zum Beschriften und Trainieren für Windows, macOS und Linux.** Laut Quellcode teilt die Oberfläche standardmäßig Nutzungsdaten; starten Sie mit `--no-usage-data` oder entfernen Sie im Help-Menü den Haken bei „Share usage data“.",
+    leadAnswerBlock: "**SLEAP ist eine kostenlose Open-Source-Software, die Posen eines oder mehrerer Tiere im Video verfolgt, mit Oberfläche zum Beschriften und Trainieren für Windows, macOS und Linux.** Laut Quellcode teilt die Oberfläche standardmäßig Nutzungsdaten; zum Abschalten starten Sie mit `--no-usage-data` oder entfernen Sie im Help-Menü den Haken bei „Share usage data“.",
     quickAnswerTop: {
       de: {
         question: "Was sollte ich vor der Installation von SLEAP prüfen?",
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Wartung: Das neueste Release ist [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) vom 20. Oktober 2026, der neueste gelesene Commit stammt vom 29. Dezember 2026.",
+          "Wartung: Das neueste Release ist [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) vom 20. Oktober 2026, der neueste Commit auf GitHub stammt vom 29. Dezember 2026.",
           "Ablauf: Beschriften, Training, Tracking und Nachprüfen in einer Oberfläche.",
           "Unterbau: sleap-nn (PyTorch) für das Training und sleap-io für die Datendateien.",
           "Ältere Projekte: Für Version 1.4.1 und früher gibt es eine eigene Alt-Dokumentation."
@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Grundlage sind Website, Dokumentation und Quellcode von SLEAP, gelesen am 25. Dezember 2026. PromptQuorum hat SLEAP weder installiert noch ausgeführt oder gemessen."
+            text: "Grundlage sind Website, Dokumentation und Quellcode von SLEAP. PromptQuorum hat SLEAP weder installiert noch ausgeführt oder gemessen."
           }
         ]
       },
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Vier Punkte, die auf der Startseite des Projekts nicht vorne stehen.**",
         items: [
           "Nutzungsdaten: Im [Quellcode](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py) sind sie ab Werk aktiviert; Einzelheiten stehen unten im Abschnitt zum Datenschutz.",
-          "Bekanntes Problem, laut Nutzerbericht: Laut [Issue 2920](https://github.com/talmolab/sleap/issues/2920) konnte das PyAV-Videobackend bei langen H.264-AVI-Dateien ohne Warnung ein späteres Bild als angefordert liefern. Es wurde am 28. Dezember 2026 nach einem [Fix in sleap-io](https://github.com/talmolab/sleap-io/pull/661) geschlossen; SLEAP 1.6.6 ist älter, prüfen Sie bei solchen Aufnahmen die Bildzuordnung.",
+          "Bekanntes Problem, laut Nutzerbericht: Laut [Issue 2920](https://github.com/talmolab/sleap/issues/2920) konnte das PyAV-Videobackend bei langen H.264-AVI-Dateien ohne Warnung ein späteres Bild als angefordert liefern. Es wurde am 28. Dezember 2026 nach einem [Fix in sleap-io](https://github.com/talmolab/sleap-io/pull/661) geschlossen; am 1. Januar 2027 enthielt noch kein sleap-io-Release den Fix, prüfen Sie bei solchen Aufnahmen die Bildzuordnung.",
           "Vorsicht: Die [Clear-BSD-Lizenz](https://github.com/talmolab/sleap/blob/develop/LICENSE) erklärt, dass sie weder ausdrücklich noch stillschweigend Patentrechte gewährt. Klären Sie eine kommerzielle Nutzung vorher mit Ihrer Rechts- oder Technologietransferstelle.",
           "Alternativen: [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) als weiterer Open-Source-Werkzeugkasten für Posenschätzung, [Labelme](/de/power-local-llm/labelme-review), wenn Sie nur Bilder annotieren."
         ],
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Mantenimiento: la última versión es [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) del 20 de octubre de 2026 y el último commit consultado es del 29 de diciembre de 2026.",
+          "Mantenimiento: la última versión es [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) del 20 de octubre de 2026 y el último commit en GitHub es del 29 de diciembre de 2026.",
           "Flujo de trabajo: etiquetado, entrenamiento, seguimiento y revisión en una sola interfaz.",
           "Motores: sleap-nn (PyTorch) para entrenar y sleap-io para los archivos de datos.",
           "Proyectos antiguos: la versión 1.4.1 y anteriores tienen documentación aparte."
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Basado en la web, la documentación y el código fuente de SLEAP, consultados el 25 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido SLEAP."
+            text: "Basado en la web, la documentación y el código fuente de SLEAP. PromptQuorum no ha instalado, ejecutado ni medido SLEAP."
           }
         ]
       },
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Cuatro cosas que la portada del proyecto no pone en primer plano.**",
         items: [
           "Datos de uso: en el [código fuente](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py) están activados por defecto; los detalles aparecen más abajo, en privacidad.",
-          "Problema conocido, según un informe de usuario: la [incidencia 2920](https://github.com/talmolab/sleap/issues/2920) indica que el backend de vídeo PyAV podía devolver un fotograma posterior al pedido en archivos AVI H.264 largos, sin aviso. Se cerró el 28 de diciembre de 2026 tras una [corrección en sleap-io](https://github.com/talmolab/sleap-io/pull/661); SLEAP 1.6.6 es anterior, así que comprueba la alineación de fotogramas en grabaciones así.",
+          "Problema conocido, según un informe de usuario: la [incidencia 2920](https://github.com/talmolab/sleap/issues/2920) indica que el backend de vídeo PyAV podía devolver un fotograma posterior al pedido en archivos AVI H.264 largos, sin aviso. Se cerró el 28 de diciembre de 2026 tras una [corrección en sleap-io](https://github.com/talmolab/sleap-io/pull/661); el 1 de enero de 2027 ninguna versión publicada de sleap-io la incluía, así que comprueba la alineación de fotogramas en grabaciones así.",
           "Precaución: la [licencia Clear BSD](https://github.com/talmolab/sleap/blob/develop/LICENSE) indica que no concede ninguna licencia de patentes, ni expresa ni implícita. Consulta a tu oficina jurídica o de transferencia antes de un uso comercial.",
           "Alternativas: [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) como otra caja de herramientas libre de estimación de pose, y [Labelme](/es/power-local-llm/labelme-review) si solo necesitas anotar imágenes."
         ],
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel",
       "Apple Mac"
     ],
-    leadAnswerBlock: "**SLEAP est un logiciel gratuit et open source qui suit la posture d’un ou plusieurs animaux en vidéo, avec une interface d’annotation et d’entraînement pour Windows, macOS et Linux.** Selon son code source, l’interface partage des données d’usage par défaut ; lancez-le avec `--no-usage-data` ou décochez « Share usage data » dans le menu Help.",
+    leadAnswerBlock: "**SLEAP est un logiciel gratuit et open source qui suit la posture d’un ou plusieurs animaux en vidéo, avec une interface d’annotation et d’entraînement pour Windows, macOS et Linux.** Selon son code source, l’interface partage des données d’usage par défaut ; lancez-le avec `--no-usage-data` ou décochez « Share usage data » dans le menu Help pour l’empêcher.",
     quickAnswerTop: {
       fr: {
         question: "Que vérifier avant d’installer SLEAP ?",
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Maintenance : la dernière version est [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) du 20 octobre 2026 et le dernier commit consulté date du 29 décembre 2026.",
+          "Maintenance : la dernière version est [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) du 20 octobre 2026 et le dernier commit sur GitHub date du 29 décembre 2026.",
           "Déroulé : annotation, entraînement, suivi et relecture dans une seule interface.",
           "Moteurs : sleap-nn (PyTorch) pour l’entraînement et sleap-io pour les fichiers de données.",
           "Anciens projets : la version 1.4.1 et les précédentes ont une documentation séparée."
@@ -1274,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Fondé sur le site, la documentation et le code source de SLEAP, consultés le 25 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré SLEAP."
+            text: "Fondé sur le site, la documentation et le code source de SLEAP. PromptQuorum n’a ni installé, ni exécuté, ni mesuré SLEAP."
           }
         ]
       },
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Quatre points que la page d’accueil du projet ne met pas en avant.**",
         items: [
           "Données d’usage : dans le [code source](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py), elles sont activées par défaut ; le détail figure plus bas, à la section confidentialité.",
-          "Problème connu, signalé par un utilisateur : selon le [ticket 2920](https://github.com/talmolab/sleap/issues/2920), le backend vidéo PyAV pouvait renvoyer une image plus tardive que demandée dans de longs fichiers AVI H.264, sans avertissement. Il a été fermé le 28 décembre 2026 après un [correctif dans sleap-io](https://github.com/talmolab/sleap-io/pull/661) ; SLEAP 1.6.6 lui est antérieur, vérifiez l’alignement des images pour ce type d’enregistrement.",
+          "Problème connu, signalé par un utilisateur : selon le [ticket 2920](https://github.com/talmolab/sleap/issues/2920), le backend vidéo PyAV pouvait renvoyer une image plus tardive que demandée dans de longs fichiers AVI H.264, sans avertissement. Il a été fermé le 28 décembre 2026 après un [correctif dans sleap-io](https://github.com/talmolab/sleap-io/pull/661) ; au 1er janvier 2027, aucune version publiée de sleap-io ne le contenait ; vérifiez l’alignement des images pour ce type d’enregistrement.",
           "Prudence : la [licence Clear BSD](https://github.com/talmolab/sleap/blob/develop/LICENSE) précise qu’elle n’accorde aucune licence de brevet, expresse ou implicite. Consultez votre service juridique ou de valorisation avant un usage commercial.",
           "Alternatives : [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut), autre boîte à outils open source d’estimation de pose, et [Labelme](/fr/power-local-llm/labelme-review) si vous n’annotez que des images."
         ],
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "メンテナンス：最新リリースは2026年10月20日の[v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6)、確認した最新コミットは2026年12月29日です。",
+          "メンテナンス：最新リリースは2026年10月20日の[v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6)、GitHubの最新コミットは2026年12月29日です。",
           "作業の流れ：ラベル付け、学習、追跡、確認を1つのGUIで行います。",
           "基盤：学習はsleap-nn（PyTorch）、データファイルはsleap-ioが担います。",
           "旧プロジェクト：1.4.1以前には別の旧版ドキュメントがあります。"
@@ -1649,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "SLEAPの公式サイト、ドキュメント、ソースコード（2026年12月25日確認）に基づきます。PromptQuorumはSLEAPをインストール・実行・計測していません。"
+            text: "SLEAPの公式サイト、ドキュメント、ソースコードに基づきます。PromptQuorumはSLEAPをインストール・実行・計測していません。"
           }
         ]
       },
@@ -1659,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**公式サイトの冒頭では目立たない4つの点です。**",
         items: [
           "利用データ：[ソースコード](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py)では初期値がオンです。詳細は下のプライバシーの節をご覧ください。",
-          "既知の問題（利用者の報告）：[issue 2920](https://github.com/talmolab/sleap/issues/2920)は、長いH.264 AVIでPyAVバックエンドが指定より後のフレームを警告なしに返すことがあるとしています。[sleap-ioの修正](https://github.com/talmolab/sleap-io/pull/661)を受けて2026年12月28日に閉じられましたが、SLEAP 1.6.6は修正より前なので、該当する録画はフレームの対応を確認してください。",
+          "既知の問題（利用者の報告）：[issue 2920](https://github.com/talmolab/sleap/issues/2920)は、長いH.264 AVIでPyAVバックエンドが指定より後のフレームを警告なしに返すことがあるとしています。[sleap-ioの修正](https://github.com/talmolab/sleap-io/pull/661)を受けて2026年12月28日に閉じられましたが、2027年1月1日時点でこの修正を含むsleap-ioのリリースはないため、該当する録画はフレームの対応を確認してください。",
           "注意：[Clear BSDライセンス](https://github.com/talmolab/sleap/blob/develop/LICENSE)は、明示・黙示を問わず特許ライセンスを付与しないと定めています。商用利用の前に法務や技術移転部門に確認してください。",
           "代替候補：別のオープンソース姿勢推定ツールキット[DeepLabCut](https://github.com/DeepLabCut/DeepLabCut)、画像の注釈だけなら[Labelme](/ja/power-local-llm/labelme-review)。"
         ],
@@ -2016,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Manutenção: o release mais recente é o [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) de 20 de outubro de 2026, e o último commit lido é de 29 de dezembro de 2026.",
+          "Manutenção: o release mais recente é o [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) de 20 de outubro de 2026, e o último commit no GitHub é de 29 de dezembro de 2026.",
           "Fluxo: rotulagem, treinamento, rastreamento e revisão em uma única interface.",
           "Motores: sleap-nn (PyTorch) para treinar e sleap-io para os arquivos de dados.",
           "Projetos antigos: a versão 1.4.1 e anteriores têm documentação separada."
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Com base no site, na documentação e no código-fonte do SLEAP, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o SLEAP."
+            text: "Com base no site, na documentação e no código-fonte do SLEAP. A PromptQuorum não instalou, executou nem mediu o SLEAP."
           }
         ]
       },
@@ -2034,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Quatro pontos que a página inicial do projeto não coloca em destaque.**",
         items: [
           "Dados de uso: no [código-fonte](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py), ficam ativados por padrão; os detalhes estão abaixo, em privacidade.",
-          "Problema conhecido, relatado por usuário: a [issue 2920](https://github.com/talmolab/sleap/issues/2920) diz que o backend de vídeo PyAV podia devolver um quadro posterior ao pedido em arquivos AVI H.264 longos, sem aviso. Ela foi fechada em 28 de dezembro de 2026 após uma [correção no sleap-io](https://github.com/talmolab/sleap-io/pull/661); o SLEAP 1.6.6 é anterior, então confira o alinhamento dos quadros nesse tipo de gravação.",
+          "Problema conhecido, relatado por usuário: a [issue 2920](https://github.com/talmolab/sleap/issues/2920) diz que o backend de vídeo PyAV podia devolver um quadro posterior ao pedido em arquivos AVI H.264 longos, sem aviso. Ela foi fechada em 28 de dezembro de 2026 após uma [correção no sleap-io](https://github.com/talmolab/sleap-io/pull/661); em 1º de janeiro de 2027 nenhum release do sleap-io a incluía, então confira o alinhamento dos quadros nesse tipo de gravação.",
           "Atenção: a [licença Clear BSD](https://github.com/talmolab/sleap/blob/develop/LICENSE) informa que não concede licença de patente, expressa ou implícita. Consulte o setor jurídico ou de transferência de tecnologia antes de uso comercial.",
           "Alternativas: [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut), outro conjunto de ferramentas aberto de estimativa de pose, e [Labelme](/pt/power-local-llm/labelme-review) quando você só precisa anotar imagens."
         ],
@@ -2391,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "الصيانة: أحدث إصدار هو [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) بتاريخ 20 أكتوبر 2026، وأحدث commit مقروء بتاريخ 29 ديسمبر 2026.",
+          "الصيانة: أحدث إصدار هو [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6) بتاريخ 20 أكتوبر 2026، وأحدث commit على GitHub بتاريخ 29 ديسمبر 2026.",
           "سير العمل: وضع العلامات والتدريب والتتبّع والمراجعة في واجهة واحدة.",
           "المحركات: sleap-nn (على PyTorch) للتدريب وsleap-io لملفات البيانات.",
           "المشاريع القديمة: للإصدار 1.4.1 وما قبله توثيق منفصل."
@@ -2399,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "استناداً إلى موقع SLEAP وتوثيقه وشيفرته التي اطّلعنا عليها في 25 ديسمبر 2026. لم تقم PromptQuorum بتثبيت SLEAP أو تشغيله أو قياس أدائه."
+            text: "استناداً إلى موقع SLEAP وتوثيقه وشيفرته. لم تقم PromptQuorum بتثبيت SLEAP أو تشغيله أو قياس أدائه."
           }
         ]
       },
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**أربعة أمور لا تتصدّر صفحة المشروع الرئيسية.**",
         items: [
           "بيانات الاستخدام: مفعّلة افتراضياً في [الشيفرة المصدرية](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py)؛ التفاصيل في قسم الخصوصية أدناه.",
-          "مشكلة معروفة بحسب بلاغ مستخدم: تذكر [المشكلة 2920](https://github.com/talmolab/sleap/issues/2920) أن خلفية الفيديو PyAV كانت قد تعيد إطارًا متأخرًا عن المطلوب في ملفات AVI الطويلة بترميز H.264 دون تحذير. أُغلقت في 28 ديسمبر 2026 بعد [إصلاح في sleap-io](https://github.com/talmolab/sleap-io/pull/661)؛ وSLEAP 1.6.6 أقدم من الإصلاح، فتحقق من تطابق الإطارات في مثل هذه التسجيلات.",
+          "مشكلة معروفة بحسب بلاغ مستخدم: تذكر [المشكلة 2920](https://github.com/talmolab/sleap/issues/2920) أن خلفية الفيديو PyAV كانت قد تعيد إطارًا متأخرًا عن المطلوب في ملفات AVI الطويلة بترميز H.264 دون تحذير. أُغلقت في 28 ديسمبر 2026 بعد [إصلاح في sleap-io](https://github.com/talmolab/sleap-io/pull/661)؛ ولم يكن أي إصدار من sleap-io يتضمن الإصلاح في 1 يناير 2027، فتحقق من تطابق الإطارات في مثل هذه التسجيلات.",
           "احذر: تنص [رخصة Clear BSD](https://github.com/talmolab/sleap/blob/develop/LICENSE) على أنها لا تمنح أي ترخيص براءات صريح أو ضمني. استشر الجهة القانونية أو مكتب نقل التقنية قبل الاستخدام التجاري.",
           "البدائل: [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) وهي مجموعة أدوات مفتوحة أخرى لتقدير الوضعيات، و[Labelme](/ar/power-local-llm/labelme-review) إن كنت تحتاج فقط إلى تعليم الصور."
         ],
@@ -2766,7 +2766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "维护情况：最新版本是 2026 年 10 月 20 日的 [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6)，读到的最新提交为 2026 年 12 月 29 日。",
+          "维护情况：最新版本是 2026 年 10 月 20 日的 [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6)，GitHub 上的最新提交为 2026 年 12 月 29 日。",
           "工作流程：在一个界面内完成标注、训练、追踪和校对。",
           "后端：sleap-nn（PyTorch）负责训练，sleap-io 处理数据文件。",
           "旧项目：1.4.1 及更早版本有单独的旧版文档。"
@@ -2774,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "依据 SLEAP 网站、文档和源代码（查阅日期：2026年12月25日）。PromptQuorum 未安装、运行或实测 SLEAP。"
+            text: "依据 SLEAP 网站、文档和源代码。PromptQuorum 未安装、运行或实测 SLEAP。"
           }
         ]
       },
@@ -2784,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**项目首页没有放在前面的四件事。**",
         items: [
           "使用数据：[源代码](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py)中默认开启，详见下文隐私部分。",
-          "已知问题（用户报告）：[issue 2920](https://github.com/talmolab/sleap/issues/2920) 称 PyAV 视频后端在较长的 H.264 AVI 文件中可能在无提示的情况下返回比请求更靠后的帧。该问题在 [sleap-io 修复](https://github.com/talmolab/sleap-io/pull/661) 后于 2026 年 12 月 28 日关闭；SLEAP 1.6.6 早于该修复，此类录像请检查帧对齐。",
+          "已知问题（用户报告）：[issue 2920](https://github.com/talmolab/sleap/issues/2920) 称 PyAV 视频后端在较长的 H.264 AVI 文件中可能在无提示的情况下返回比请求更靠后的帧。该问题在 [sleap-io 修复](https://github.com/talmolab/sleap-io/pull/661) 后于 2026 年 12 月 28 日关闭；截至 2027 年 1 月 1 日，尚无包含该修复的 sleap-io 版本发布，此类录像请检查帧对齐。",
           "注意：[Clear BSD 许可证](https://github.com/talmolab/sleap/blob/develop/LICENSE)写明不授予任何明示或默示的专利许可。商业使用前请咨询法务或技术转移部门。",
           "替代方案：另一个开源姿态估计工具箱 [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut)；如果只需标注图片，可用 [Labelme](/zh/power-local-llm/labelme-review)。"
         ],
@@ -3141,7 +3141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "유지 관리: 최신 릴리스는 2026년 10월 20일의 [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6)이고, 확인한 최신 커밋은 2026년 12월 29일입니다.",
+          "유지 관리: 최신 릴리스는 2026년 10월 20일의 [v1.6.6](https://github.com/talmolab/sleap/releases/tag/v1.6.6)이고, GitHub의 최신 커밋은 2026년 12월 29일입니다.",
           "작업 흐름: 라벨링, 학습, 추적, 검수를 하나의 인터페이스에서 처리합니다.",
           "백엔드: 학습은 sleap-nn(PyTorch), 데이터 파일은 sleap-io가 담당합니다.",
           "이전 프로젝트: 1.4.1 이하 버전에는 별도의 구버전 문서가 있습니다."
@@ -3149,7 +3149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "SLEAP 웹사이트, 문서, 소스 코드(2026년 12월 25일 확인)를 바탕으로 했습니다. PromptQuorum은 SLEAP을 설치, 실행, 측정하지 않았습니다."
+            text: "SLEAP 웹사이트, 문서, 소스 코드를 바탕으로 했습니다. PromptQuorum은 SLEAP을 설치, 실행, 측정하지 않았습니다."
           }
         ]
       },
@@ -3159,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**프로젝트 첫 화면이 앞세우지 않는 네 가지입니다.**",
         items: [
           "사용 데이터: [소스 코드](https://github.com/talmolab/sleap/blob/develop/sleap/prefs.py)에서는 기본값이 켜짐입니다. 자세한 내용은 아래 개인정보 항목을 보십시오.",
-          "알려진 문제(사용자 보고): [이슈 2920](https://github.com/talmolab/sleap/issues/2920)는 긴 H.264 AVI 파일에서 PyAV 비디오 백엔드가 경고 없이 요청보다 뒤의 프레임을 반환할 수 있다고 했습니다. [sleap-io 수정](https://github.com/talmolab/sleap-io/pull/661) 후 2026년 12월 28일에 닫혔으나 SLEAP 1.6.6은 그 수정보다 이전이므로, 해당하는 녹화는 프레임 정렬을 확인하세요.",
+          "알려진 문제(사용자 보고): [이슈 2920](https://github.com/talmolab/sleap/issues/2920)는 긴 H.264 AVI 파일에서 PyAV 비디오 백엔드가 경고 없이 요청보다 뒤의 프레임을 반환할 수 있다고 했습니다. [sleap-io 수정](https://github.com/talmolab/sleap-io/pull/661) 후 2026년 12월 28일에 닫혔으나 2027년 1월 1일 현재 이 수정이 포함된 sleap-io 릴리스는 없으므로, 해당하는 녹화는 프레임 정렬을 확인하세요.",
           "주의: [Clear BSD 라이선스](https://github.com/talmolab/sleap/blob/develop/LICENSE)는 명시적이든 묵시적이든 특허 라이선스를 부여하지 않는다고 규정합니다. 상업적 이용 전에 법무 또는 기술이전 부서에 확인하십시오.",
           "대안: 또 다른 오픈소스 자세 추정 도구인 [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut), 이미지 주석만 필요하면 [Labelme](/ko/power-local-llm/labelme-review)."
         ],
