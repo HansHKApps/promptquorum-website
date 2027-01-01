@@ -3339,6 +3339,11 @@
     "urlSlug": "prokoll-review",
     "url": "/power-local-llm/prokoll-review"
   },
+  "akatheon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "akatheon-review",
+    "url": "/power-local-llm/akatheon-review"
+  },
   "transcribeit": {
     "cluster": "power-local-llm",
     "urlSlug": "transcribeit-review",
@@ -6149,10 +6154,17 @@
     "urlSlug": "timesheetme-review",
     "url": "/power-local-llm/timesheetme-review"
   },
+<<<<<<< HEAD
   "caretaky": {
     "cluster": "power-local-llm",
     "urlSlug": "caretaky-review",
     "url": "/power-local-llm/caretaky-review"
+=======
+  "dognugget": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dognugget-review",
+    "url": "/power-local-llm/dognugget-review"
+>>>>>>> origin/main
   },
   "cedesk": {
     "cluster": "power-local-llm",

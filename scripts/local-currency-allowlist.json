@@ -329,8 +329,13 @@
       "reason": "All dollar amounts are vendor-billed USD plan prices from GrowthX Group, LLC (Ghosty Notes free plan $0, Pro $5 a month or $54 a year, stated in US dollars on the maker's pricing page); no hardware or retail prices.",
       "date": "2026-12-29"
     },
+<<<<<<< HEAD
     "src/lib/power-local-llm/articles/caretaky-review.ts": {
       "reason": "All amounts are vendor-billed Caretaky plan prices from the maker's own pages: USD $4.99, $29.99 and $69.99, with the maker's published euro prices shown in de, fr and es; no hardware or retail prices."
+=======
+    "src/lib/power-local-llm/articles/dognugget-review.ts": {
+      "reason": "The only price is the DogNugget office pack, billed by the vendor in US dollars ($199 once)."
+>>>>>>> origin/main
     },
     "src/lib/power-local-llm/articles/timesheetme-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices stated in US dollars on the makers' own pricing pages: TimesheetMe Free $0 and Pro $9.95 a month, plus the alternatives table's Dayflow Pro $20 a month and ReMynd paid plans from $12 a month; no hardware or retail prices.",
@@ -339,6 +344,10 @@
     "src/lib/power-local-llm/articles/separatevocals-review.ts": {
       "reason": "All US-dollar prices (Weekly $4.90, Monthly $14.99, Pay As You Go $4.90/$9.90/$19.90, regular prices $5.90/$19.90) are SeparateVocals subscription and minute-pack prices billed by the vendor in USD only (via Waffo), not shop or retail prices.",
       "date": "2026-12-29"
+    },
+    "src/lib/power-local-llm/articles/akatheon-review.ts": {
+      "reason": "All US-dollar prices ($1 first week, Pro $14.99/$24.99 monthly, $119.88/$239.88 yearly) are Akatheon subscription prices published by the vendor in USD, not shop or retail prices.",
+      "date": "2027-01-01"
     },
     "src/lib/power-local-llm/articles/transcribeit-review.ts": {
       "reason": "All dollar amounts are TranscribeIt licence prices set and billed by SoftOrbits in US dollars (from 6.99 a month on the product page, 49.99 on the order page); no hardware or shop prices.",

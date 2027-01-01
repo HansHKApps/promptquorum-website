@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 문서 채팅 앱 추천 8선: PC에서 내 파일에 질문하기',
-  seoTitle: 'Windows용 로컬 문서 채팅 앱 8선: 내 파일에 질문하기',
-  metaDescription: 'PDF와 내 파일에 대해 Windows PC에서 질문하는 앱 8개: Vow Ask Your Files, AnythingLLM, Erudi 등. 파일 형식, 필요 메모리, 가격을 비교합니다.',
-  twitterDescription: '내 PDF와 파일과 채팅하려면 어떤 Windows 앱이 좋을까요? 파일 형식, 필요 메모리, 가격으로 비교한 앱 8개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.',
-  intro: 'Windows PC에서 내 파일에 질문하는 주요 방법을 앱 8개로 정리했습니다: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube}, {app:hilbertraum}. 이 목록은 Windows PC용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag)과 [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [안드로이드](/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Windows 앱 {N}개가 모두 있습니다.',
+  title: 'Windows용 로컬 문서 채팅 앱 추천 9선: PC에서 내 파일에 질문하기',
+  seoTitle: 'Windows용 로컬 문서 채팅 앱 9선: 내 파일에 질문하기',
+  metaDescription: 'PDF와 내 파일에 대해 Windows PC에서 질문하는 앱 9개: Vow Ask Your Files, AnythingLLM, Erudi 등. 파일 형식, 필요 메모리, 가격을 비교합니다.',
+  twitterDescription: '내 PDF와 파일과 채팅하려면 어떤 Windows 앱이 좋을까요? 파일 형식, 필요 메모리, 가격으로 비교한 앱 9개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.',
+  intro: 'Windows PC에서 내 파일에 질문하는 주요 방법을 앱 9개로 정리했습니다: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube}, {app:hilbertraum}. 이 목록은 Windows PC용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag)과 [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [안드로이드](/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Windows 앱 {N}개가 모두 있습니다. 아홉 번째는 답변의 근거 페이지를 확인하려는 소규모 사무실용 {app:dognugget}입니다.',
   audience: '내 PDF와 파일에 대해 질문하고 싶고 PC에서 직접 실행되는 모델을 선호하는 Windows 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Windows 문서 채팅 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows 앱 8개를 파일 형식, 필요 메모리, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Windows 앱 9개를 파일 형식, 필요 메모리, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '문서와 채팅한다는 것은 PDF나 다른 파일을 추가하고, 앱이 그 텍스트를 바탕으로 답하는 질문을 하는 것입니다. “로컬”은 파일을 웹 서비스로 보내는 대신 내려받은 모델로 내 PC에서 그 작업을 처리한다는 뜻입니다. 일부 앱은 원격 모델 제공업체에도 연결하므로 실행 방식 열을 확인하십시오.',
     items: [
       '추가 모델 내려받기 없이 폴더를 검색하고 일치하는 문장을 파일과 페이지와 함께 표시: {app:vow-ask-your-files}. 무료 올인원 워크스페이스 앱: {app:anythingllm}.',
@@ -103,9 +103,16 @@ export const copy: ListCopy = {
       why: '**HilbertRaum은 PDF, Word, 텍스트 파일을 가져와 인용이 달린 답변으로 질문할 수 있는 무료 GPL 라이선스 포터블 앱입니다.** [README](https://github.com/HilbertraumAI/HilbertRaum)는 포터블 Windows .exe, 스캔한 PDF와 사진용 OCR, 최소 8 GB RAM을 표기하며, 설정 후 오프라인으로 실행할 수 있고 텔레메트리가 없다고 밝힙니다.',
       skip: '서명되지 않은 소프트웨어를 원하지 않는다면 건너뛰십시오. README는 빌드가 서명되지 않아 첫 실행 때 Windows SmartScreen이 경고할 수 있다고 밝히며, Microsoft Visual C++ 2015–2022 x64 런타임을 필수 요건으로 표기합니다. 내려받는 각 모델에도 고유한 라이선스가 있습니다.',
     },
+    {
+      slug: 'dognugget',
+      role: '답변의 근거 페이지를 여는 사무용 앱',
+      bestFor: '소규모 사무실 서류',
+      why: '**DogNugget은 부동산 관리, 시공, 회계 사무실용 비공개 소스 앱으로, 파일을 바탕으로 답하고 근거 페이지를 엽니다.** [개발사 사이트](https://dognugget.app/)는 Windows 10/11과 메모리 8 GB을 표기하고, AI가 내 컴퓨터에서 실행된다고 밝히며, 사무실 팩은 최대 10대에 199달러 일회 결제입니다.',
+      skip: '무료 또는 오픈소스 앱이나 체험판을 원하면 건너뛰십시오. [설치 문서](https://dognugget.app/docs)에 따르면 첫 실행 때와 이후 가끔 라이선스 코드를 온라인으로 확인합니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

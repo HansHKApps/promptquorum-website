@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAIドキュメントチャットアプリおすすめ8選：Macで自分のPDFやファイルに質問',
-  seoTitle: 'MacでPDFとチャット：ローカルAIアプリおすすめ8選',
-  metaDescription: 'Mac上で自分のPDFやファイルに質問できるアプリ8本：AnythingLLM、Erudi、Mortiseなど。IntelかApple silicon、対応ファイル形式を比較します。',
-  twitterDescription: '自分のPDFやファイルとチャットするMacアプリはどれがよいでしょうか。IntelかApple silicon、ファイル形式、価格で比べた8本を、開発元のページとアプリ記録の情報でまとめました。',
-  intro: 'Macで自分のファイルに質問する主な方法を、8本のアプリでカバーします：{app:anythingllm}、{app:erudi}、{app:mortise}、{app:compunity}、{app:qube}、{app:knovum}、{app:hilbertraum}、{app:lyonesse}。このリストはMac向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)と、[Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows)・[Android](/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたMacアプリ全{N}本を載せています。',
+  title: 'Mac向けローカルAIドキュメントチャットアプリおすすめ9選：Macで自分のPDFやファイルに質問',
+  seoTitle: 'MacでPDFとチャット：ローカルAIアプリおすすめ9選',
+  metaDescription: 'Mac上で自分のPDFやファイルに質問できるアプリ9本：AnythingLLM、Erudi、Mortiseなど。IntelかApple silicon、対応ファイル形式を比較します。',
+  twitterDescription: '自分のPDFやファイルとチャットするMacアプリはどれがよいでしょうか。IntelかApple silicon、ファイル形式、価格で比べた9本を、開発元のページとアプリ記録の情報でまとめました。',
+  intro: 'Macで自分のファイルに質問する主な方法を、9本のアプリでカバーします：{app:anythingllm}、{app:erudi}、{app:mortise}、{app:compunity}、{app:qube}、{app:knovum}、{app:hilbertraum}、{app:lyonesse}。このリストはMac向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)と、[Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows)・[Android](/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたMacアプリ全{N}本を載せています。9本目は、回答の根拠ページを確認したい小規模事務所向けの{app:dognugget}です。',
   audience: '自分のPDFやファイルに質問したく、パソコン上で動くモデルを好むMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けドキュメントチャットアプリ',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: 'ドキュメントとローカルでチャットするのに最適なMacアプリは何ですか。',
     answer: 'お使いのチップ、ファイル形式、支払い方法によって変わります。AnythingLLMはIntelとApple siliconの両方で使える無料のオールインワン、Erudiはフォルダ全体を読み込み、Mortiseは買い切り、KnovumとHilbertRaumはスキャンしたファイル向けのOCRを挙げています。',
     bullets: [
-      'IntelまたはApple siliconのMac：AnythingLLM、Qube、Knovum。Apple siliconのみ：Erudi、Mortise、Compunity、HilbertRaum、Lyonesse。',
+      'IntelまたはApple siliconのMac：AnythingLLM、Qube、Knovum、DogNugget。Apple siliconのみ：Erudi、Mortise、Compunity、HilbertRaum、Lyonesse。',
       '無料でオープンソース：AnythingLLM、Erudi、Knovum、HilbertRaum。サブスクではなく一度だけ支払う：Mortise。',
       '引用付きでフォルダ全体：Erudi。確認できる番号付きの回答：Qube。',
       'スキャンしたPDFや写真：KnovumとHilbertRaumがOCRを挙げています。macOS 26で文字起こしとPDFを一緒に：Lyonesse。',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Macアプリ8本を、対応チップ、ファイル形式、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Macアプリ9本を、対応チップ、ファイル形式、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'ドキュメントとチャットするとは、PDFなどのファイルを追加し、その本文からアプリが答える質問をすることです。「ローカル」とは、ファイルをWebサービスに送る代わりに、ダウンロードしたモデルで自分のMac上でその処理を行うという意味です。クラウドプロバイダーにも接続できるアプリがあるため、動作環境の列を確認してください。',
     items: [
       'IntelとApple siliconの両方のMacで使える無料のオールインワン：{app:anythingllm}。Intel Macは{app:qube}と{app:knovum}も挙げています。',
@@ -103,15 +103,22 @@ export const copy: ListCopy = {
       why: '**Lyonesseは、iPhone、iPad、Mac向けのオフライン文字起こし・メモアプリで、PDF、Word、Excel、PowerPointのファイルや画像についての質問にも答えます。**[App Storeのページ](https://apps.apple.com/us/app/id6754086711)には、メモ、文字起こし、PDF、画像を引用付きで検索できることと、Mac版はmacOS 26.0以降が必要なことが載っています。',
       skip: 'macOSが26より古い方や、既定でオンになっているとページに書かれたiCloud同期を望まない方には向きません。ページによれば、無料プランのほか、サブスクリプションまたは買い切りがあります。',
     },
+    {
+      slug: 'dognugget',
+      role: '回答の根拠ページを開く事務所向けアプリ',
+      bestFor: '小規模事務所の書類確認',
+      why: '**DogNuggetは不動産管理・工事・会計事務所向けのクローズドソースのアプリで、ファイルから回答し、根拠ページを開きます。**[開発元のサイト](https://dognugget.app/)はmacOS 14以降（AppleチップまたはIntel）を挙げ、AIは自分のコンピューターで動くとし、価格は事務所パックが199ドルの買い切りで最大10台です。',
+      skip: '無料やオープンソースのアプリ、試用版を求める場合は避けてください。[設定ドキュメント](https://dognugget.app/docs)によると初回起動時とその後ときどきライセンスコードをオンラインで確認し、Intel Macは低速です。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を読めばアプリ1本を評価でき、列を読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。',
   },
   how: {
     title: 'チップ、ファイル形式、価格、動作場所で選ぶ',
     items: [
-      '**まずチップを確認してください。**開発元が自ら条件を示しています。AnythingLLM、Qube、KnovumはIntel Macを挙げ、Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみ、LyonesseはmacOS 26が必要です。',
+      '**まずチップを確認してください。**開発元が自ら条件を示しています。AnythingLLM、Qube、Knovum、DogNuggetはIntel Macを挙げ、Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみ、LyonesseはmacOS 26が必要です。',
       '**アプリをファイル形式に合わせてください。**Erudiは.pdf、.docx、.xlsx、.csv、.txt、.md、MortiseはPDF、Word、PowerPoint、Excel、CSV、QubeはPDF、EPUB、テキストを挙げています。',
       '**支払い方法を決めてください。**価格の列には無料、フリーミアム、有料が表示されます。MortiseはApp Storeのページによれば買い切りです。',
       '**処理がどこで行われるかを確認してください。**動作環境の列にはローカルまたはハイブリッドが表示されます。AnythingLLMとKnovumはクラウドプロバイダーにも接続できるため、頼る前に選んだモデルを確認してください。',
@@ -147,9 +154,9 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ドキュメントとローカルでチャットするのに最適なMacアプリは何ですか。', a: 'お使いのチップ、ファイル形式、支払い方法によって変わります。AnythingLLMはIntelとApple siliconの両方で使える無料のオールインワン、Erudiはフォルダ全体を読み込み、Mortiseは買い切り、KnovumとHilbertRaumはOCRを挙げています。上の推奨に各アプリの理由があります。' },
       { q: 'これらのアプリはインターネットなしで動きますか。', a: 'Erudi、Compunity、HilbertRaumの開発元は、モデルをダウンロードした後はオフラインで動作すると説明しています。モデルのダウンロード、更新確認、任意のクラウドプロバイダーには接続が必要で、動作環境の列にはローカルまたはハイブリッドが表示されます。ご自身の環境を確認するには、ダウンロード後にネットワークを切って質問を1つしてみてください。' },
-      { q: 'これらのMacアプリのうち無料はどれですか。', a: 'AnythingLLM、Erudi、Knovum、HilbertRaumは無料として記録されています。Compunity、Qube、Lyonesseはフリーミアム、Mortiseは有料の買い切りです。制限や任意の有料部分は各レビューで確認してください。' },
+      { q: 'これらのMacアプリのうち無料はどれですか。', a: 'AnythingLLM、Erudi、Knovum、HilbertRaumは無料として記録されています。Compunity、Qube、Lyonesseはフリーミアム、Mortiseは有料の買い切りです。制限や任意の有料部分は各レビューで確認してください。DogNuggetは事務所パックごとの買い切りです。' },
       { q: 'どのファイル形式について質問できますか。', a: 'アプリによって異なります。Erudiは.pdf、.docx、.xlsx、.csv、.txt、.md、MortiseはPDF、Word、PowerPoint、Excel、CSV、QubeはPDF、EPUB、テキスト、LyonesseはPDF、Word、Excel、PowerPoint、画像を挙げています。ご自身のファイルについては、各推奨項目にリンクした開発元のページで確認してください。' },
-      { q: 'Intel Macで動くのはどれですか。', a: 'AnythingLLM、Qube、KnovumはIntel Macを挙げています。Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみで、LyonesseはmacOS 26以降が必要です。対応状況は変わることがあるため、ダウンロード前に開発元のページをもう一度確認してください。' },
+      { q: 'Intel Macで動くのはどれですか。', a: 'AnythingLLM、Qube、Knovum、DogNuggetはIntel Macを挙げています。Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみで、LyonesseはmacOS 26以降が必要です。対応状況は変わることがあるため、ダウンロード前に開発元のページをもう一度確認してください。' },
       { q: 'どのくらいのメモリが必要ですか。', a: 'アプリとモデルによって異なります。Erudiは16 GBのユニファイドメモリを推奨し、Qubeは最小16 GB、HilbertRaumは8 GBを挙げています。数値は各推奨項目にリンクした開発元のページに載っています。' },
       { q: '親ページのデスクトップアプリとは何が違いますか。', a: '親ページの[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)は、デスクトップ全般でAnythingLLM、LM Studio、Janを比べています。このページはmacOS版が示されているアプリを載せており、両方に登場するのはAnythingLLMだけです。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクから手数料は発生しません。' },

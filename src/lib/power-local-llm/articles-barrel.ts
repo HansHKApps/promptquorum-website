@@ -922,8 +922,13 @@ import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review'
 import { article as a_voik_review } from './articles/voik-review'
 import { article as a_prokoll_review } from './articles/prokoll-review'
+import { article as a_akatheon_review } from './articles/akatheon-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
+<<<<<<< HEAD
 import { article as a_caretaky_review } from './articles/caretaky-review'
+=======
+import { article as a_dognugget_review } from './articles/dognugget-review'
+>>>>>>> origin/main
 import { article as a_cedesk_review } from './articles/cedesk-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
 import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
@@ -2446,8 +2451,13 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'ghosty-notes-review': a_ghosty_notes_review,
   'voik-review': a_voik_review,
   'prokoll-review': a_prokoll_review,
+  'akatheon-review': a_akatheon_review,
   'timesheetme-review': a_timesheetme_review,
+<<<<<<< HEAD
   'caretaky-review': a_caretaky_review,
+=======
+  'dognugget-review': a_dognugget_review,
+>>>>>>> origin/main
   'cedesk-review': a_cedesk_review,
   'martinloop-review': a_martinloop_review,
   'vigil-soc-review': a_vigil_soc_review,

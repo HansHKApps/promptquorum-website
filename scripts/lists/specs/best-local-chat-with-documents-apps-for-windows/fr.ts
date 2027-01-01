@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applis locales pour discuter avec ses documents sur Windows : 8 choix pour interroger ses fichiers sur un PC',
-  seoTitle: 'Discuter avec ses PDF sur Windows : 8 applis locales',
-  metaDescription: 'Huit applis Windows qui répondent à vos questions sur vos PDF et fichiers : Vow Ask Your Files, AnythingLLM, Erudi et plus. Formats et mémoire.',
-  twitterDescription: 'Quelle appli Windows choisir pour discuter avec vos PDF et fichiers ? Huit applis comparées selon les formats, la mémoire requise et le prix, avec des informations tirées des pages des éditeurs et des fiches d’applications.',
-  intro: 'Huit applis couvrent les principales façons d’interroger ses propres fichiers sur un PC Windows : {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} et {app:hilbertraum}. Cette liste concerne les PC Windows ; pour la même idée sur d’autres appareils, voir les [applis d’IA locale avec RAG intégré](/power-local-llm/local-ai-app-with-built-in-rag) et les listes [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) et [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les {N} applis Windows étiquetées discussion avec les documents.',
+  title: 'Meilleures applis locales pour discuter avec ses documents sur Windows : 9 choix pour interroger ses fichiers sur un PC',
+  seoTitle: 'Discuter avec ses PDF sur Windows : 9 applis locales',
+  metaDescription: 'Neuf applis Windows qui répondent à vos questions sur vos PDF et fichiers : Vow Ask Your Files, AnythingLLM, Erudi et plus. Formats et mémoire.',
+  twitterDescription: 'Quelle appli Windows choisir pour discuter avec vos PDF et fichiers ? Neuf applis comparées selon les formats, la mémoire requise et le prix, avec des informations tirées des pages des éditeurs et des fiches d’applications.',
+  intro: 'Neuf applis couvrent les principales façons d’interroger ses propres fichiers sur un PC Windows : {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} et {app:hilbertraum}. Cette liste concerne les PC Windows ; pour la même idée sur d’autres appareils, voir les [applis d’IA locale avec RAG intégré](/power-local-llm/local-ai-app-with-built-in-rag) et les listes [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) et [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les {N} applis Windows étiquetées discussion avec les documents. {app:dognugget} est la neuvième, pour les petits bureaux qui veulent voir la page de la réponse.',
   audience: 'Utilisateurs de Windows qui veulent interroger leurs propres PDF et fichiers et préfèrent un modèle qui tourne sur le PC',
   readTime: '8 min de lecture',
   primaryTerm: 'applis pour discuter avec ses documents sur Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applis Windows sont choisies selon les types de fichiers, la mémoire requise, le prix et le lieu d’exécution ; plateformes, prix et licence sont lus dans la fiche de chaque application.',
+    one: 'Neuf applis Windows sont choisies selon les types de fichiers, la mémoire requise, le prix et le lieu d’exécution ; plateformes, prix et licence sont lus dans la fiche de chaque application.',
     plain: 'Discuter avec ses documents, c’est ajouter un PDF ou un autre fichier et poser des questions auxquelles l’appli répond à partir du texte. « Local » signifie que l’appli fait ce travail sur votre propre PC avec un modèle téléchargé, au lieu d’envoyer vos fichiers à un service web. Certaines applis se connectent aussi à des fournisseurs de modèles distants : consultez donc la colonne Exécution.',
     items: [
       'Parcourir un dossier et voir la phrase pertinente avec fichier et page, sans téléchargement de modèle supplémentaire : {app:vow-ask-your-files}. Une appli gratuite tout-en-un à espaces de travail : {app:anythingllm}.',
@@ -103,9 +103,16 @@ export const copy: ListCopy = {
       why: '**HilbertRaum est une appli portable gratuite sous licence GPL où vous importez des PDF, des fichiers Word et du texte et posez des questions avec des réponses citées.** Son [README](https://github.com/HilbertraumAI/HilbertRaum) indique un .exe Windows portable, l’OCR pour les PDF numérisés et les photos, au moins 8 Go de RAM, et dit que l’appli peut fonctionner hors ligne après l’installation et n’a pas de télémétrie.',
       skip: 'Passez votre tour si vous ne voulez pas de logiciel non signé : le README dit que les versions ne sont pas signées, si bien que Windows SmartScreen peut avertir au premier lancement, et il indique le runtime Microsoft Visual C++ 2015–2022 x64 comme prérequis. Chaque modèle téléchargé a aussi sa propre licence.',
     },
+    {
+      slug: 'dognugget',
+      role: 'Application de bureau qui ouvre la page de la réponse',
+      bestFor: 'Dossiers de petit bureau',
+      why: '**DogNugget est une application propriétaire pour la gestion immobilière, les travaux et la comptabilité, qui répond depuis vos fichiers et ouvre la page de la réponse.** [Le site de l’éditeur](https://dognugget.app/) indique Windows 10 ou 11 et 8 Go de mémoire, dit que l’IA tourne sur votre ordinateur et affiche 199 $ une fois par pack bureau pour 10 ordinateurs au plus.',
+      skip: 'Passez votre chemin si vous voulez une application gratuite ou ouverte, ou une version d’essai. Selon la [notice](https://dognugget.app/docs), l’application vérifie son code de licence en ligne au premier lancement puis de temps à autre.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une appli, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

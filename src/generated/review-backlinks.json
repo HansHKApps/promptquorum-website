@@ -271,6 +271,7 @@
     "deeptutor",
     "doc-haus",
     "docsgpt",
+    "dognugget",
     "eidon-ai",
     "erudi",
     "gno",
@@ -529,6 +530,7 @@
   ],
   "basic-memory": [
     "agentmemory",
+    "akatheon",
     "engram",
     "everos",
     "hippo-memory",
@@ -747,6 +749,7 @@
     "codeburn"
   ],
   "claude-mem": [
+    "akatheon",
     "basic-memory",
     "captain-memo",
     "engram",
@@ -895,7 +898,8 @@
     "stableswarmui"
   ],
   "compunity": [
-    "digup"
+    "digup",
+    "dognugget"
   ],
   "conduit": [
     "kelivo"
@@ -2923,6 +2927,7 @@
     "wafflenote"
   ],
   "mem0": [
+    "akatheon",
     "everos",
     "memmachine",
     "reme",
@@ -5132,6 +5137,7 @@
   "vow-ask-your-files": [
     "compunity",
     "digup",
+    "dognugget",
     "starcat"
   ],
   "voxa": [

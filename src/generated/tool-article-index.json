@@ -1278,7 +1278,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1286,7 +1286,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1300,7 +1300,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 72,
+    "totalCount": 73,
     "capped": true
   },
   "Msty": {
@@ -2084,7 +2084,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -2092,7 +2092,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -3399,6 +3399,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
         "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
@@ -3428,17 +3436,9 @@
         "url": "/power-local-llm/codanna-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "code-review-graph-review",
-        "title": "Code Review Graph: 63x Is Measured Against Reading It All",
-        "url": "/power-local-llm/code-review-graph-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 23,
+    "totalCount": 24,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -4170,7 +4170,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10188,7 +10188,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 109,
+    "totalCount": 110,
     "capped": true
   },
   "MaxKB": {
@@ -10379,6 +10379,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
         "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
@@ -10408,17 +10416,9 @@
         "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "blackbox-ai-cli-review",
-        "title": "Blackbox AI CLI Review: A Multi-Agent Terminal Tool, Fact-Checked",
-        "url": "/power-local-llm/blackbox-ai-cli-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Atomic Bot": {
@@ -12338,7 +12338,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13318,7 +13318,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15908,7 +15908,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16938,7 +16938,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -17006,7 +17006,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20049,6 +20049,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "atlarix-review",
         "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
         "url": "/power-local-llm/atlarix-review",
@@ -20110,17 +20118,9 @@
         "url": "/power-local-llm/basil-review",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-free-open-source-local-ai-apps",
-        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
-        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 609,
+    "totalCount": 610,
     "capped": true
   },
   "Qdrant": {
@@ -20262,7 +20262,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -23584,7 +23584,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24332,7 +24332,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24386,7 +24386,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26796,7 +26796,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27312,7 +27312,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29642,7 +29642,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -30200,7 +30200,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30208,7 +30208,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30314,7 +30314,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30736,7 +30736,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30748,6 +30748,14 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -30774,7 +30782,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Indie Ingenuity Compass": {
@@ -33465,6 +33473,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "basic-memory-review",
         "title": "Basic Memory Auto-Installs Patch Updates by Default",
         "url": "/power-local-llm/basic-memory-review",
@@ -33496,7 +33512,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "TrendRadar": {
@@ -34248,7 +34264,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34256,7 +34272,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34271,6 +34287,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
         "title": "Best Local AI Search Apps for Windows: 8 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
@@ -34278,7 +34302,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "DictaFlow": {
@@ -34497,6 +34521,44 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
+  "Akatheon": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-personal-assistants-for-mac",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
+        "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-personal-assistants",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
+        "url": "/power-local-llm/best-local-ai-personal-assistants",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -35152,7 +35214,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -35198,7 +35260,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36168,7 +36230,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36176,7 +36238,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39455,6 +39517,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-mcp-servers-compared",
         "title": "Local MCP Servers Compared: Kinds, Clients, Gateways and Licences",
         "url": "/power-local-llm/local-mcp-servers-compared",
@@ -39484,17 +39554,9 @@
         "url": "/power-local-llm/mcp-memory-service-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openviking-review",
-        "title": "OpenViking Review: Memory and Files for AI Agents",
-        "url": "/power-local-llm/openviking-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "ZoneMinder": {
@@ -40274,7 +40336,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40282,7 +40344,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44083,6 +44145,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "everos-review",
         "title": "EverOS Review: One LLM Key Gets Keyword Search Only",
         "url": "/power-local-llm/everos-review",
@@ -44122,7 +44192,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "MemOS": {
@@ -46229,6 +46299,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "transcribeit-review",
         "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
         "url": "/power-local-llm/transcribeit-review",
@@ -46274,17 +46352,9 @@
         "url": "/local-llms/best-local-rag-tools",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 345,
+    "totalCount": 346,
     "capped": true
   },
   "AutoRAG": {
@@ -49286,7 +49356,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50384,7 +50454,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50919,9 +50989,23 @@
       },
       {
         "cluster": "power-local-llm",
+<<<<<<< HEAD
         "slug": "caretaky-review",
         "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
         "url": "/power-local-llm/caretaky-review",
+=======
+        "slug": "akatheon-review",
+        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
+        "url": "/power-local-llm/akatheon-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+>>>>>>> origin/main
         "dateModified": "2027-01-01",
         "tier": "about"
       },
@@ -50980,6 +51064,7 @@
         "url": "/power-local-llm/crisp-video-review",
         "dateModified": "2026-12-29",
         "tier": "about"
+<<<<<<< HEAD
       },
       {
         "cluster": "power-local-llm",
@@ -50991,6 +51076,11 @@
       }
     ],
     "totalCount": 1073,
+=======
+      }
+    ],
+    "totalCount": 1074,
+>>>>>>> origin/main
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -52428,7 +52518,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants",
-        "title": "Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks",
+        "title": "Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks",
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53614,7 +53704,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-mac",
-        "title": "Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps",
+        "title": "Best Local AI Personal Assistants for Mac: 9 Picks for Apple Silicon and Apple Apps",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54448,7 +54538,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55099,6 +55189,7 @@
     "totalCount": 2,
     "capped": false
   },
+<<<<<<< HEAD
   "Caretaky": {
     "articles": [
       {
@@ -55106,31 +55197,59 @@
         "slug": "caretaky-review",
         "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
         "url": "/power-local-llm/caretaky-review",
+=======
+  "DogNugget": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+>>>>>>> origin/main
         "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
+<<<<<<< HEAD
         "slug": "best-local-mcp-servers-for-mac",
         "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
+=======
+        "slug": "best-local-chat-with-documents-apps-for-mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
+>>>>>>> origin/main
         "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
+<<<<<<< HEAD
         "slug": "best-local-mcp-servers-for-windows",
         "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
+=======
+        "slug": "best-local-chat-with-documents-apps-for-windows",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
+>>>>>>> origin/main
         "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
+<<<<<<< HEAD
         "slug": "best-local-mcp-servers",
         "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
+=======
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+>>>>>>> origin/main
         "tier": "about"
       }
     ],

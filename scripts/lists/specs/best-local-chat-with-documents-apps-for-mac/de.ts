@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 8 Empfehlungen, um eigene Dateien auf dem Mac zu befragen',
-  seoTitle: 'Mit PDFs chatten auf dem Mac: 8 lokale Apps im Vergleich',
-  metaDescription: 'Acht Mac-Apps, die Fragen zu Ihren PDFs und Dateien auf dem Mac beantworten: AnythingLLM, Erudi, Mortise u. a. Intel oder Apple Silicon, Dateitypen.',
-  twitterDescription: 'Welche Mac-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Acht Apps im Vergleich nach Intel oder Apple Silicon, Dateitypen und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf dem Mac Fragen zu eigenen Dateien zu stellen: {app:anythingllm}, {app:erudi}, {app:mortise}, {app:compunity}, {app:qube}, {app:knovum}, {app:hilbertraum} und {app:lyonesse}. Diese Liste gilt für den Mac; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) und [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle {N} Mac-Apps mit dem Tag Dokumenten-Chat.',
+  title: 'Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 9 Empfehlungen, um eigene Dateien auf dem Mac zu befragen',
+  seoTitle: 'Mit PDFs chatten auf dem Mac: 9 lokale Apps im Vergleich',
+  metaDescription: 'Neun Mac-Apps, die Fragen zu Ihren PDFs und Dateien auf dem Mac beantworten: AnythingLLM, Erudi, Mortise u. a. Intel oder Apple Silicon, Dateitypen.',
+  twitterDescription: 'Welche Mac-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Neun Apps im Vergleich nach Intel oder Apple Silicon, Dateitypen und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, auf dem Mac Fragen zu eigenen Dateien zu stellen: {app:anythingllm}, {app:erudi}, {app:mortise}, {app:compunity}, {app:qube}, {app:knovum}, {app:hilbertraum} und {app:lyonesse}. Diese Liste gilt für den Mac; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) und [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle {N} Mac-Apps mit dem Tag Dokumenten-Chat. Als neunte kommt {app:dognugget} hinzu, für kleine Büros, die die Seite zur Antwort sehen wollen.',
   audience: 'Mac-Nutzer, die Fragen zu eigenen PDFs und Dateien stellen möchten und ein Modell bevorzugen, das auf dem Rechner läuft',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'Apps zum Chatten mit Dokumenten für den Mac',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: 'Welche Mac-App eignet sich am besten, um lokal mit Dokumenten zu chatten?',
     answer: 'Das hängt von Ihrem Chip, Ihren Dateitypen und der gewünschten Zahlungsart ab. AnythingLLM ist die kostenlose Komplettlösung für Intel- und Apple-Silicon-Macs, Erudi liest ganze Ordner, Mortise ist ein Einmalkauf, und Knovum und HilbertRaum nennen OCR für gescannte Dateien.',
     bullets: [
-      'Intel- oder Apple-Silicon-Mac: AnythingLLM, Qube oder Knovum. Nur Apple Silicon: Erudi, Mortise, Compunity, HilbertRaum und Lyonesse.',
+      'Intel- oder Apple-Silicon-Mac: AnythingLLM, Qube, Knovum oder DogNugget. Nur Apple Silicon: Erudi, Mortise, Compunity, HilbertRaum und Lyonesse.',
       'Kostenlos und quelloffen: AnythingLLM, Erudi, Knovum und HilbertRaum. Einmal zahlen statt abonnieren: Mortise.',
       'Ein ganzer Ordner mit zitierten Textstellen: Erudi. Nummerierte Antworten zum Nachprüfen: Qube.',
       'Gescannte PDFs und Fotos: Knovum und HilbertRaum nennen OCR. Mitschriften und PDFs zusammen unter macOS 26: Lyonesse.',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Mac-Apps sind nach Chip-Unterstützung, Dateitypen, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Mac-Apps sind nach Chip-Unterstützung, Dateitypen, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Mit Dokumenten chatten heißt: Sie fügen ein PDF oder eine andere Datei hinzu und stellen Fragen, die die App aus dem Text beantwortet. „Lokal“ bedeutet, dass die App diese Arbeit mit einem heruntergeladenen Modell auf Ihrem eigenen Mac erledigt, statt Ihre Dateien an einen Webdienst zu senden. Manche Apps binden zusätzlich Cloud-Anbieter an, prüfen Sie also die Spalte „Ausführung“.',
     items: [
       'Eine kostenlose Komplettlösung für Intel- und Apple-Silicon-Macs: {app:anythingllm}. Intel-Macs nennen auch {app:qube} und {app:knovum}.',
@@ -103,15 +103,22 @@ export const copy: ListCopy = {
       why: '**Lyonesse ist eine Offline-Transkriptions- und Notiz-App für iPhone, iPad und Mac, die auch Fragen zu PDF-, Word-, Excel- und PowerPoint-Dateien und Bildern beantwortet.** Die [App-Store-Seite](https://apps.apple.com/us/app/id6754086711) nennt die Suche in Notizen, Mitschriften, PDFs und Bildern mit Quellenangaben sowie macOS 26.0 oder neuer für die Mac-App.',
       skip: 'Überspringen Sie sie, wenn Ihr Mac ein älteres macOS als 26 nutzt oder wenn Sie keine iCloud-Synchronisierung wünschen, die laut Seite standardmäßig aktiv ist. Laut Seite gibt es eine kostenlose Stufe sowie ein Abo oder einen Einmalkauf.',
     },
+    {
+      slug: 'dognugget',
+      role: 'Büro-App, die die Seite zur Antwort öffnet',
+      bestFor: 'Büroakten mit Seitenprüfung',
+      why: '**DogNugget ist eine Closed-Source-App für Hausverwaltung, Bau und Buchhaltung, die aus Ihren Dateien antwortet und die Seite zur Antwort öffnet.** [Die Herstellerseite](https://dognugget.app/) nennt macOS 14 oder neuer mit Apple-Chip oder Intel, sagt, dass die KI auf Ihrem Computer läuft, und nennt 199 $ einmalig pro Büropaket für bis zu 10 Computer.',
+      skip: 'Überspringen Sie sie, wenn Sie eine kostenlose oder quelloffene App oder eine Testversion suchen. Laut [Anleitung](https://dognugget.app/docs) prüft die App ihren Lizenzcode beim ersten Start und gelegentlich online, und ein Intel-Mac ist langsamer.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'Nach Chip, Dateityp, Preis und Ausführungsort wählen',
     items: [
-      '**Prüfen Sie zuerst Ihren Chip.** Die Hersteller nennen ihre Grenzen selbst: AnythingLLM, Qube und Knovum nennen Intel-Macs, Erudi, Compunity, Mortise und HilbertRaum nur Apple Silicon, und Lyonesse braucht macOS 26.',
+      '**Prüfen Sie zuerst Ihren Chip.** Die Hersteller nennen ihre Grenzen selbst: AnythingLLM, Qube, Knovum und DogNugget nennen Intel-Macs, Erudi, Compunity, Mortise und HilbertRaum nur Apple Silicon, und Lyonesse braucht macOS 26.',
       '**Passen Sie die App an Ihre Dateitypen an.** Erudi nennt .pdf-, .docx-, .xlsx-, .csv-, .txt- und .md-Dateien, Mortise nennt PDF, Word, PowerPoint, Excel und CSV, und Qube nennt PDFs, EPUBs und Text.',
       '**Entscheiden Sie, wie Sie zahlen möchten.** Die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig; Mortise ist laut App-Store-Seite ein Einmalkauf.',
       '**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; AnythingLLM und Knovum können auch Cloud-Anbieter anbinden, achten Sie also auf das gewählte Modell, bevor Sie sich darauf verlassen.',
@@ -147,9 +154,9 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Welche Mac-App eignet sich am besten, um lokal mit Dokumenten zu chatten?', a: 'Das hängt von Ihrem Chip, Ihren Dateitypen und der gewünschten Zahlungsart ab. AnythingLLM ist die kostenlose Komplettlösung für Intel- und Apple-Silicon-Macs, Erudi liest ganze Ordner, Mortise ist ein Einmalkauf, und Knovum und HilbertRaum nennen OCR. Die Empfehlungen oben nennen jeweils den Grund.' },
       { q: 'Funktionieren diese Apps ohne Internet?', a: 'Die Hersteller von Erudi, Compunity und HilbertRaum sagen, dass die App offline funktioniert, sobald die Modelle heruntergeladen sind. Ein Modell-Download, eine Update-Prüfung oder ein optionaler Cloud-Anbieter braucht eine Verbindung, und die Spalte „Ausführung“ zeigt Lokal oder Hybrid. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und stellen Sie eine Frage.' },
-      { q: 'Welche dieser Mac-Apps sind kostenlos?', a: 'AnythingLLM, Erudi, Knovum und HilbertRaum sind als kostenlos geführt. Compunity, Qube und Lyonesse sind als Freemium geführt, und Mortise ist ein kostenpflichtiger Einmalkauf. Grenzen und optionale kostenpflichtige Teile stehen in der jeweiligen Rezension.' },
+      { q: 'Welche dieser Mac-Apps sind kostenlos?', a: 'AnythingLLM, Erudi, Knovum und HilbertRaum sind als kostenlos geführt. Compunity, Qube und Lyonesse sind als Freemium geführt, und Mortise ist ein kostenpflichtiger Einmalkauf. Grenzen und optionale kostenpflichtige Teile stehen in der jeweiligen Rezension. DogNugget wird einmalig pro Büropaket bezahlt.' },
       { q: 'Zu welchen Dateitypen kann ich Fragen stellen?', a: 'Das hängt von der App ab. Erudi nennt .pdf, .docx, .xlsx, .csv, .txt und .md, Mortise nennt PDF, Word, PowerPoint, Excel und CSV, Qube nennt PDFs, EPUBs und Text, und Lyonesse nennt PDF, Word, Excel, PowerPoint und Bilder. Prüfen Sie für Ihre eigenen Dateien die Herstellerseite, die in jeder Empfehlung verlinkt ist.' },
-      { q: 'Welche davon laufen auf einem Intel-Mac?', a: 'AnythingLLM, Qube und Knovum nennen Intel-Macs. Erudi, Compunity, Mortise und HilbertRaum nennen nur Apple Silicon, und Lyonesse braucht macOS 26 oder neuer. Prüfen Sie die Herstellerseite vor dem Download erneut, denn die Unterstützung kann sich ändern.' },
+      { q: 'Welche davon laufen auf einem Intel-Mac?', a: 'AnythingLLM, Qube, Knovum und DogNugget nennen Intel-Macs. Erudi, Compunity, Mortise und HilbertRaum nennen nur Apple Silicon, und Lyonesse braucht macOS 26 oder neuer. Prüfen Sie die Herstellerseite vor dem Download erneut, denn die Unterstützung kann sich ändern.' },
       { q: 'Wie viel Arbeitsspeicher brauche ich?', a: 'Das hängt von der App und dem Modell ab. Erudi empfiehlt 16 GB Unified Memory, Qube nennt 16 GB als Minimum und HilbertRaum 8 GB. Die Zahlen stehen auf den Herstellerseiten, die in jeder Empfehlung verlinkt sind.' },
       { q: 'Wie unterscheidet sich das von den Desktop-Apps auf der übergeordneten Seite?', a: 'Die übergeordnete Seite, [lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag), vergleicht AnythingLLM, LM Studio und Jan auf Desktops allgemein. Diese Seite listet Apps, die einen macOS-Build nennen, und AnythingLLM ist die eine App auf beiden Seiten.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Erstellung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },
