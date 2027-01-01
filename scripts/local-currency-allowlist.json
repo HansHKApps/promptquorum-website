@@ -1,6 +1,10 @@
 {
   "_comment": "Articles exempt from scripts/validate-local-currency.mjs. Key = article file path, value = { reason, date }. Allowed ONLY when every US-dollar price in the EN block is billed by the vendor in USD only (SaaS plans, API prices) so R1 keeps it in USD. The reason (25+ characters) names the prices and who bills them. Never use it for hardware, shop or retail prices, and never for pages where a local price exists. Each entry is reported as 'currency: n/a (allowlisted)' in the run report.",
   "entries": {
+    "src/lib/power-local-llm/articles/docsgpt-review.ts": {
+      "reason": "The only dollar amounts are DocsGPT's own per-seat cloud plan prices, billed by Arc53 in US dollars; no hardware, shop or retail prices.",
+      "date": "2027-01-01"
+    },
     "src/lib/power-local-llm/articles/atlarix-review.ts": {
       "reason": "All dollar amounts are Atlarix plan and credit prices (Pro $20, credit from $10, former Pro $19), billed by Norah Labs in US dollars only",
       "date": "2027-01-01"

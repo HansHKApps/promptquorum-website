@@ -1,13 +1,13 @@
 // QwenPaw Review: personal AI agent with memory and a local runtime
 // Slug: qwenpaw-review
 // Facts read 2026-12-22 from the agentscope-ai/QwenPaw README, releases and SECURITY.md (GitHub API) and qwenpaw.agentscope.io. Not hands-on tested, no network capture.
-// Stale-project warning is OFF (latest commit 2026-12-22, release 2.3.1 on 2026-12-15).
+// Stale-project warning is OFF (latest commit 2026-12-30, release 2.3.1.post1 on 2026-12-25).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-en.webp",
-    "title": "QwenPaw Review: Personal AI Agent with a Local Runtime",
-    "seoTitle": "QwenPaw Review: Local AI Agent with Memory and Skills",
-    "intro": "QwenPaw is an open-source personal AI assistant from the AgentScope team. It keeps memory across conversations, connects to chat apps such as Discord, Telegram and DingTalk, and can run models locally through a built-in runtime, Ollama or LM Studio. This review covers installation, local models, data handling and alternatives.",
-    "metaDescription": "QwenPaw is an Apache-2.0 personal AI assistant with memory, skills and chat channels. Local models via Ollama or LM Studio, install options, privacy.",
-    "twitterDescription": "QwenPaw review: a personal AI agent with memory and a local runtime. Sources checked, not hands-on tested.",
+    "title": "QwenPaw Review: A Personal Agent With Its Own Local Models",
+    "seoTitle": "QwenPaw Review: Personal Agent With Its Own Local Models",
+    "intro": "QwenPaw is an open-source personal AI assistant from the AgentScope team. It keeps memory across conversations, connects to chat apps such as Discord, Telegram and DingTalk, and can run models locally through the QwenPaw Local plugin, Ollama or LM Studio. This review covers installation, local models, data handling and alternatives.",
+    "metaDescription": "QwenPaw offers its own agent-tuned Flash models for local use, plus memory, skills and chat channels. Setup, hardware, local backends and alternatives.",
+    "twitterDescription": "QwenPaw offers its own agent-tuned Flash models for local use, plus memory, skills and chat channels. Setup, hardware, local backends and alternatives.",
     "audience": "People who want a self-hosted personal assistant with memory and chat-app access and are comfortable with a terminal or a beta desktop app.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -36,12 +36,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw is an Apache-2.0 personal assistant that runs on your own machine, remembers across sessions and works with local or cloud models.** The built-in local runtime, Ollama and LM Studio need no API key; cloud providers do. This review is based on the repository and website, not on hands-on testing.",
+    "leadAnswerBlock": "**QwenPaw has its own QwenPaw-Flash models, which the project says are trained for agent tasks and can run on your own computer with no API key.** It is an Apache-2.0 personal assistant that remembers across sessions. Local backends are the optional QwenPaw Local plugin, Ollama and LM Studio; cloud providers need a key.",
     "quickAnswerTop": {
       "en": {
         "question": "Does QwenPaw run fully locally?",
         "answer": "It can. Choose QwenPaw Local, Ollama or LM Studio as the model backend and no API key or cloud model is needed; the project says data stays on your machine when you deploy it locally.",
         "bullets": [
+          "The QwenPaw team publishes its own QwenPaw-Flash models for local agent work.",
           "Apache-2.0 licence; install with pip, a script, Docker or a beta desktop app.",
           "Connects to channels such as DingTalk, Lark, WeChat, Discord and Telegram.",
           "The interactive `qwenpaw init` asks about anonymous usage data; `--defaults` accepts it automatically."
@@ -67,8 +68,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Setup Step by Step",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Local Model Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,10 +129,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Three-layer memory: live working context, full history and a personal knowledge base in Markdown, powered by ReMe.",
-          "QwenPaw-Flash models (2B, 4B, 9B, 35B-A3B, 27B) are trained for agent tasks and run on the built-in QwenPaw Local runtime.",
+          "QwenPaw-Flash models (2B, 4B, 9B, 35B-A3B, 27B) are trained for agent tasks; run them with the optional QwenPaw Local plugin, Ollama or LM Studio.",
           "Skills, plugins and MCP extend it; a sandbox, tool guard and file guard check risky actions.",
-          "Version 2.3.1 was released on 15 December 2026.",
-          "The desktop app is labelled Beta and the macOS build is not notarized."
+          "Version 2.3.1.post1 was released on 25 December 2026.",
+          "The desktop app is labelled Beta."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum did not test QwenPaw hands-on; statements come from the project's repository, website and documentation."
+          }
         ]
       },
       "getIt": {
@@ -150,7 +173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[QwenPaw documentation](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "The pip route needs Python 3.11 to 3.13. The desktop app needs Windows 10 or newer or macOS 14 or newer (Apple Silicon recommended); macOS asks you to confirm opening it because it is not notarized. The 2.3.1 release also ships a Linux `.deb`. A fixed hardware minimum was not found; the model you run decides."
+        "note": "The pip route needs Python 3.11 to 3.13. The desktop app needs Windows 10 or newer or macOS 14 or newer (Apple Silicon); the macOS build is not signed or notarized, so you confirm it on first launch. Releases also ship a Linux `.deb`."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -162,11 +185,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (25 December 2026)"
           },
           {
             "Attribute": "Last updated",
-            "QwenPaw": "22 December 2026"
+            "QwenPaw": "30 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -178,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Local models",
-            "QwenPaw": "QwenPaw Local (llama.cpp), Ollama, LM Studio"
+            "QwenPaw": "QwenPaw Local (llama.cpp plugin), Ollama, LM Studio"
           },
           {
             "Attribute": "Price",
@@ -196,7 +219,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw (Qwen Personal Agent Workstation) is one personal assistant with memory, skills and many ways to reach it.** You can use it in a web console, a terminal UI, a desktop app or chat apps such as DingTalk, Lark, WeChat, Discord, Telegram and iMessage.",
           "It can schedule recurring tasks, process PDF, Word, Excel and PowerPoint files, search the web, run several agents with their own memory and skills, and call MCP tools.",
-          "Models come from the built-in QwenPaw Local runtime, Ollama, LM Studio or more than 14 cloud providers; cloud providers need an API key."
+          "Models come from the optional QwenPaw Local plugin, Ollama, LM Studio or more than 14 cloud providers; cloud providers need an API key."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Setup Step by Step",
+        "content": [
+          "**The shortest route is pip, then a model.**"
+        ],
+        "numberedItems": [
+          "Install Python 3.11 to 3.13, then run `pip install qwenpaw`.",
+          "Run `qwenpaw init` and answer the questions, including the one on anonymous usage data.",
+          "Run `qwenpaw app` and open `http://127.0.0.1:8088/`.",
+          "Open `Settings > Models` and pick a local backend or a cloud provider.",
+          "For a local model, set the context length to at least 32k and send a test message."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The model you choose sets the memory need.**"
+        ],
+        "items": [
+          "**Windows desktop app:** Windows 10 or later, x64.",
+          "**macOS desktop app:** macOS 14 or later on Apple Silicon; Intel Macs use the Python install.",
+          "**Linux desktop app:** Ubuntu 24.04 or Debian 13 or newer, about 3.5 GB of disk after installation.",
+          "**Models:** QwenPaw-Flash 2B, 4B and 9B come as original, 4-bit and 8-bit versions for different VRAM budgets; longer context needs more memory.",
+          "**Acceleration:** QwenPaw Local uses Metal on Apple Silicon, CUDA if the installed runtime includes it, and the CPU otherwise."
         ]
       },
       "details": {
@@ -212,7 +263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Backend": "QwenPaw Local (llama.cpp)",
-            "How to set it up": "Built in; click Download in the web UI; supports QwenPaw-Flash with hardware-aware recommendations"
+            "How to set it up": "Official plugin: install it under `Settings > Extension`, then install llama.cpp and a model; the docs say it is still in testing"
           },
           {
             "Backend": "Ollama",
@@ -224,17 +275,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Recurring task.** Create a scheduled job under `Control > Cron Jobs`, for example a daily summary.",
+          "**Chat app.** Connect Telegram, Discord or DingTalk and message the assistant from your phone.",
+          "**Office files.** Give it a PDF, Word or Excel file and ask questions about it."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Context too short.** The [FAQ](https://qwenpaw.agentscope.io/docs/faq) says Ollama and LM Studio models need at least 32k, or multi-step tasks and memory of earlier instructions suffer.",
+          "**Docker and localhost.** Inside the container, `localhost` is the container; use `http://host.docker.internal:11434` for Ollama on the host.",
+          "**Port 8088 blocked on Windows.** Hyper-V or WSL2 can reserve it; start with `qwenpaw app --port 8090`.",
+          "**Looking for QwenPaw Local on a fresh install.** It appears after you install the official plugin."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Deployed locally, QwenPaw keeps its data on your machine; cloud providers and channels receive what you send through them.** PromptQuorum did not inspect the traffic."
+          "**Deployed locally, QwenPaw keeps its data on your machine; cloud providers and channels receive what you send through them.**"
         ],
         "items": [
           "The README says a local deployment keeps data on your machine, with no third-party hosting and no data upload.",
           "During `qwenpaw init` it sends anonymous usage data once per version: QwenPaw version, install method, OS and version, Python version, CPU architecture and GPU availability. The interactive prompt asks you to opt in; `--defaults` accepts it automatically.",
           "Cloud model providers you configure and channels such as Discord or Telegram receive the content you send through them.",
-          "The project lists a sandbox, tool guard, file guard, skill scanner and access policy; PromptQuorum did not test them.",
+          "The project lists a sandbox, tool guard, file guard, skill scanner and access policy.",
           "Plugins and skills can come from a marketplace, so check what you install."
         ]
       },
@@ -300,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "QwenPaw suits people who want a self-hosted personal assistant with memory and many chat-app channels and who are comfortable with a terminal or a beta desktop app.",
-          "The reservations: the desktop app is Beta, `--defaults` accepts anonymous usage data automatically, hardware needs depend on the model and PromptQuorum did not test it."
+          "The reservations: the desktop app is Beta, the QwenPaw Local plugin is still in testing, `--defaults` accepts anonymous usage data automatically, and hardware needs depend on the model."
         ]
       },
       "sources": {
@@ -308,9 +378,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — features, install options, local models, telemetry.",
-          "[Releases](https://github.com/agentscope-ai/QwenPaw/releases) — version 2.3.1 and desktop files.",
+          "[Releases](https://github.com/agentscope-ai/QwenPaw/releases) — version 2.3.1.post1 and desktop files.",
           "[Website](https://qwenpaw.agentscope.io/) — channels and install options.",
-          "[Licence](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[Licence](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[Local model docs](https://qwenpaw.agentscope.io/docs/models) — QwenPaw Local plugin, Ollama, LM Studio.",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq) and [desktop guide](https://qwenpaw.agentscope.io/docs/desktop) — troubleshooting and system requirements."
         ]
       },
       "relatedReading": {
@@ -322,9 +394,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "own agent-tuned local models",
+      "fact": "The README says the project offers QwenPaw-Flash models (2B to 35B-A3B) trained for agent tasks that run locally with no API key.",
+      "sourceUrl": "https://github.com/agentscope-ai/QwenPaw#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -332,11 +410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-de.webp",
-    "title": "QwenPaw Test: Persönlicher KI-Agent mit lokaler Laufzeit",
-    "seoTitle": "QwenPaw Test: Persönlicher KI-Agent mit Gedächtnis",
-    "intro": "QwenPaw ist ein quelloffener persönlicher KI-Assistent des AgentScope-Teams. Er behält Gespräche im Gedächtnis, verbindet sich mit Chat-Apps wie Discord, Telegram und DingTalk und kann Modelle lokal betreiben, über eine eingebaute Laufzeit, Ollama oder LM Studio. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
-    "metaDescription": "QwenPaw: persönlicher KI-Assistent (Apache-2.0) mit Gedächtnis, Skills, Chat-Kanälen. Lokale Modelle via Ollama oder LM Studio, Installation, Datenschutz.",
-    "twitterDescription": "QwenPaw im Test: persönlicher KI-Agent mit Gedächtnis und lokaler Laufzeit. Quellen geprüft, nicht selbst getestet.",
+    "title": "QwenPaw Rezension: persönlicher Agent mit eigenen lokalen Modellen",
+    "seoTitle": "QwenPaw Rezension: Agent mit eigenen lokalen Modellen",
+    "intro": "QwenPaw ist ein quelloffener persönlicher KI-Assistent des AgentScope-Teams. Er behält Gedächtnis über Gespräche hinweg, verbindet sich mit Chat-Apps wie Discord, Telegram und DingTalk und kann Modelle lokal über das Plugin QwenPaw Local, Ollama oder LM Studio ausführen. Diese Rezension behandelt Installation, lokale Modelle, Datenumgang und Alternativen.",
+    "metaDescription": "QwenPaw bietet eigene, auf Agentenaufgaben trainierte Flash-Modelle für den lokalen Betrieb. Einrichtung, Hardware, Backends und Alternativen.",
+    "twitterDescription": "QwenPaw bietet eigene, auf Agentenaufgaben trainierte Flash-Modelle für den lokalen Betrieb. Einrichtung, Hardware, Backends und Alternativen.",
     "audience": "Menschen, die einen selbst gehosteten persönlichen Assistenten mit Gedächtnis und Zugriff über Chat-Apps wollen und mit Terminal oder einer Beta-Desktop-App zurechtkommen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -353,12 +431,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw ist ein persönlicher Assistent unter Apache-2.0, der auf Ihrem eigenen Rechner läuft, sich über Sitzungen hinweg erinnert und mit lokalen oder Cloud-Modellen arbeitet.** Die eingebaute lokale Laufzeit, Ollama und LM Studio brauchen keinen API-Schlüssel, Cloud-Anbieter schon. Dieser Test stützt sich auf Repository und Website, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**QwenPaw bringt eigene QwenPaw-Flash-Modelle mit, die laut Projekt auf Agentenaufgaben trainiert sind und ohne API-Schlüssel auf Ihrem Rechner laufen.** Es ist ein persönlicher Assistent unter Apache-2.0, der sich über Sitzungen hinweg erinnert. Lokale Backends sind das optionale Plugin QwenPaw Local, Ollama und LM Studio; Cloud-Anbieter brauchen einen Schlüssel.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft QwenPaw vollständig lokal?",
         "answer": "Das ist möglich. Wählen Sie QwenPaw Local, Ollama oder LM Studio als Modell-Backend, dann sind weder API-Schlüssel noch Cloud-Modell nötig; laut Projekt bleiben die Daten bei lokaler Bereitstellung auf Ihrem Rechner.",
         "bullets": [
+          "Das QwenPaw-Team veröffentlicht eigene QwenPaw-Flash-Modelle für lokale Agentenaufgaben.",
           "Apache-2.0-Lizenz; Installation per pip, Skript, Docker oder Beta-Desktop-App.",
           "Verbindet sich mit Kanälen wie DingTalk, Lark, WeChat, Discord und Telegram.",
           "Das interaktive `qwenpaw init` fragt nach anonymen Nutzungsdaten; `--defaults` stimmt automatisch zu."
@@ -384,8 +463,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Einrichtung Schritt für Schritt",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Lokales Modell einrichten",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -429,10 +524,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Dreischichtiges Gedächtnis: laufender Arbeitskontext, vollständiger Verlauf und eine persönliche Wissensbasis in Markdown, betrieben von ReMe.",
-          "QwenPaw-Flash-Modelle (2B, 4B, 9B, 35B-A3B, 27B) sind für Agentenaufgaben trainiert und laufen auf der eingebauten Laufzeit QwenPaw Local.",
+          "QwenPaw-Flash-Modelle (2B, 4B, 9B, 35B-A3B, 27B) sind für Agentenaufgaben trainiert; sie laufen mit dem optionalen Plugin QwenPaw Local, Ollama oder LM Studio.",
           "Skills, Plugins und MCP erweitern ihn; Sandbox, Tool Guard und File Guard prüfen riskante Aktionen.",
-          "Version 2.3.1 erschien am 15. Dezember 2026.",
-          "Die Desktop-App ist als Beta gekennzeichnet, der macOS-Build ist nicht notarisiert."
+          "Version 2.3.1.post1 erschien am 25. Dezember 2026.",
+          "Die Desktop-App ist als Beta gekennzeichnet."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat QwenPaw nicht selbst getestet; die Angaben stammen aus Repository, Website und Dokumentation des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -467,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[QwenPaw-Dokumentation](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "Der pip-Weg braucht Python 3.11 bis 3.13. Die Desktop-App braucht Windows 10 oder neuer oder macOS 14 oder neuer (Apple Silicon empfohlen); macOS verlangt eine Bestätigung beim Öffnen, weil der Build nicht notarisiert ist. Das Release 2.3.1 enthält außerdem ein Linux-`.deb`. Eine feste Hardware-Mindestanforderung war nicht zu finden; das gewählte Modell entscheidet."
+        "note": "Der pip-Weg braucht Python 3.11 bis 3.13. Die Desktop-App braucht Windows 10 oder neuer oder macOS 14 oder neuer (Apple Silicon); die macOS-Version ist nicht signiert oder notarisiert, Sie bestätigen sie beim ersten Start. Die Releases enthalten auch ein Linux-`.deb`."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -479,11 +580,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (25. Dezember 2026)"
           },
           {
             "Merkmal": "Letztes Update",
-            "QwenPaw": "22. Dezember 2026"
+            "QwenPaw": "30. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -495,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Lokale Modelle",
-            "QwenPaw": "QwenPaw Local (llama.cpp), Ollama, LM Studio"
+            "QwenPaw": "QwenPaw Local (llama.cpp-Plugin), Ollama, LM Studio"
           },
           {
             "Merkmal": "Preis",
@@ -513,7 +614,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw (Qwen Personal Agent Workstation) ist ein persönlicher Assistent mit Gedächtnis, Skills und vielen Zugangswegen.** Sie nutzen ihn in einer Web-Konsole, einer Terminal-Oberfläche, einer Desktop-App oder Chat-Apps wie DingTalk, Lark, WeChat, Discord, Telegram und iMessage.",
           "Er kann wiederkehrende Aufgaben planen, PDF-, Word-, Excel- und PowerPoint-Dateien verarbeiten, im Web suchen, mehrere Agenten mit eigenem Gedächtnis und eigenen Skills betreiben und MCP-Werkzeuge aufrufen.",
-          "Modelle stammen von der eingebauten Laufzeit QwenPaw Local, von Ollama, LM Studio oder mehr als 14 Cloud-Anbietern; Cloud-Anbieter brauchen einen API-Schlüssel."
+          "Modelle kommen aus dem optionalen Plugin QwenPaw Local, aus Ollama, LM Studio oder von mehr als 14 Cloud-Anbietern; Cloud-Anbieter brauchen einen API-Schlüssel."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Einrichtung Schritt für Schritt",
+        "content": [
+          "**Der kürzeste Weg ist pip und dann ein Modell.**"
+        ],
+        "numberedItems": [
+          "Python 3.11 bis 3.13 installieren und `pip install qwenpaw` ausführen.",
+          "`qwenpaw init` ausführen und die Fragen beantworten, auch die zu anonymen Nutzungsdaten.",
+          "`qwenpaw app` starten und `http://127.0.0.1:8088/` öffnen.",
+          "`Settings > Models` öffnen und ein lokales Backend oder einen Cloud-Anbieter wählen.",
+          "Bei lokalen Modellen die Kontextlänge auf mindestens 32k setzen und eine Testnachricht senden."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Das gewählte Modell bestimmt den Speicherbedarf.**"
+        ],
+        "items": [
+          "**Windows-App:** Windows 10 oder neuer, x64.",
+          "**macOS-App:** macOS 14 oder neuer auf Apple Silicon; Intel-Macs nutzen die Python-Installation.",
+          "**Linux-App:** Ubuntu 24.04 oder Debian 13 oder neuer, nach der Installation etwa 3,5 GB Speicherplatz.",
+          "**Modelle:** QwenPaw-Flash 2B, 4B und 9B gibt es als Original-, 4-Bit- und 8-Bit-Versionen für verschiedene VRAM-Budgets; längerer Kontext braucht mehr Speicher.",
+          "**Beschleunigung:** QwenPaw Local nutzt Metal auf Apple Silicon, CUDA, falls die installierte Laufzeit es enthält, sonst die CPU."
         ]
       },
       "details": {
@@ -529,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Backend": "QwenPaw Local (llama.cpp)",
-            "So richten Sie es ein": "Eingebaut; in der Web-Oberfläche auf Download klicken; unterstützt QwenPaw-Flash mit hardwarebezogenen Empfehlungen"
+            "So richten Sie es ein": "Offizielles Plugin: unter `Settings > Extension` installieren, dann llama.cpp und ein Modell; laut Doku noch in der Testphase"
           },
           {
             "Backend": "Ollama",
@@ -541,17 +670,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Wiederkehrende Aufgabe.** Unter `Control > Cron Jobs` einen Zeitplan anlegen, etwa eine tägliche Zusammenfassung.",
+          "**Chat-App.** Telegram, Discord oder DingTalk verbinden und den Assistenten vom Telefon aus anschreiben.",
+          "**Office-Dateien.** Eine PDF-, Word- oder Excel-Datei übergeben und Fragen dazu stellen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Kontext zu kurz.** Laut [FAQ](https://qwenpaw.agentscope.io/docs/faq) brauchen Modelle in Ollama und LM Studio mindestens 32k, sonst leiden mehrstufige Aufgaben und das Erinnern früherer Anweisungen.",
+          "**Docker und localhost.** Im Container meint `localhost` den Container selbst; für Ollama auf dem Host `http://host.docker.internal:11434` verwenden.",
+          "**Port 8088 unter Windows belegt.** Hyper-V oder WSL2 können ihn reservieren; mit `qwenpaw app --port 8090` starten.",
+          "**QwenPaw Local nach der Neuinstallation gesucht.** Es erscheint erst nach Installation des offiziellen Plugins."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Lokal betrieben behält QwenPaw seine Daten auf Ihrem Rechner; Cloud-Anbieter und Kanäle erhalten, was Sie darüber senden.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Lokal betrieben behält QwenPaw seine Daten auf Ihrem Rechner; Cloud-Anbieter und Kanäle erhalten, was Sie darüber senden.**"
         ],
         "items": [
           "Laut README bleiben die Daten bei lokaler Bereitstellung auf Ihrem Rechner, ohne Hosting durch Dritte und ohne Datenupload.",
           "Bei `qwenpaw init` sendet es einmal pro Version anonyme Nutzungsdaten: QwenPaw-Version, Installationsart, Betriebssystem samt Version, Python-Version, CPU-Architektur und GPU-Verfügbarkeit. Die interaktive Abfrage fragt nach Ihrer Zustimmung; `--defaults` stimmt automatisch zu.",
           "Cloud-Modellanbieter, die Sie einrichten, und Kanäle wie Discord oder Telegram erhalten die Inhalte, die Sie darüber senden.",
-          "Das Projekt nennt Sandbox, Tool Guard, File Guard, Skill Scanner und Zugriffsrichtlinie; PromptQuorum hat sie nicht getestet.",
+          "Das Projekt nennt Sandbox, Tool Guard, File Guard, Skill Scanner und Zugriffsrichtlinie.",
           "Plugins und Skills können aus einem Marktplatz stammen; prüfen Sie, was Sie installieren."
         ]
       },
@@ -617,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "QwenPaw passt zu Menschen, die einen selbst gehosteten persönlichen Assistenten mit Gedächtnis und vielen Chat-Kanälen wollen und mit Terminal oder einer Beta-Desktop-App zurechtkommen.",
-          "Die Vorbehalte: Die Desktop-App ist Beta, `--defaults` stimmt anonymen Nutzungsdaten automatisch zu, der Hardwarebedarf hängt vom Modell ab und PromptQuorum hat ihn nicht getestet."
+          "Die Vorbehalte: Die Desktop-App ist Beta, das Plugin QwenPaw Local ist noch in der Testphase, `--defaults` stimmt anonymen Nutzungsdaten automatisch zu, und der Hardwarebedarf hängt vom Modell ab."
         ]
       },
       "sources": {
@@ -625,9 +773,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — Funktionen, Installationswege, lokale Modelle, Telemetrie.",
-          "[Releases](https://github.com/agentscope-ai/QwenPaw/releases) — Version 2.3.1 und Desktop-Dateien.",
+          "[Releases](https://github.com/agentscope-ai/QwenPaw/releases) — Version 2.3.1.post1 und Desktop-Dateien.",
           "[Website](https://qwenpaw.agentscope.io/) — Kanäle und Installationswege.",
-          "[Lizenz](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[Lizenz](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[Doku zu lokalen Modellen](https://qwenpaw.agentscope.io/docs/models) — Plugin QwenPaw Local, Ollama, LM Studio.",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq) und [Desktop-Anleitung](https://qwenpaw.agentscope.io/docs/desktop) — Fehlerbehebung und Systemanforderungen."
         ]
       },
       "relatedReading": {
@@ -641,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -649,11 +799,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-es.webp",
-    "title": "Reseña de QwenPaw: agente de IA personal con runtime local",
-    "seoTitle": "Reseña de QwenPaw: agente de IA local con memoria y skills",
-    "intro": "QwenPaw es un asistente de IA personal de código abierto del equipo AgentScope. Conserva memoria entre conversaciones, se conecta a apps de chat como Discord, Telegram y DingTalk y puede ejecutar modelos en local con un runtime integrado, Ollama o LM Studio. Esta reseña cubre instalación, modelos locales, tratamiento de datos y alternativas.",
-    "metaDescription": "QwenPaw es un asistente de IA personal Apache-2.0 con memoria, skills y canales de chat. Modelos locales con Ollama o LM Studio, instalación y privacidad.",
-    "twitterDescription": "Reseña de QwenPaw: agente de IA personal con memoria y runtime local. Fuentes revisadas, sin pruebas propias.",
+    "title": "QwenPaw: reseña de un agente personal con sus modelos locales",
+    "seoTitle": "Reseña de QwenPaw: agente con sus propios modelos locales",
+    "intro": "QwenPaw es un asistente de IA personal de código abierto del equipo AgentScope. Guarda memoria entre conversaciones, se conecta a apps como Discord, Telegram y DingTalk y puede ejecutar modelos en local con el plugin QwenPaw Local, Ollama o LM Studio. Esta reseña cubre instalación, modelos locales, datos y alternativas.",
+    "metaDescription": "QwenPaw ofrece sus propios modelos Flash entrenados para tareas de agente en local. Instalación, hardware, backends y alternativas.",
+    "twitterDescription": "QwenPaw ofrece sus propios modelos Flash entrenados para tareas de agente en local. Instalación, hardware, backends y alternativas.",
     "audience": "Personas que quieren un asistente personal autoalojado con memoria y acceso desde apps de chat, y que se manejan con la terminal o una app de escritorio en beta.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -670,12 +820,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw es un asistente personal con licencia Apache-2.0 que se ejecuta en tu propio equipo, recuerda entre sesiones y funciona con modelos locales o en la nube.** El runtime local integrado, Ollama y LM Studio no necesitan clave de API; los proveedores en la nube sí. Esta reseña se basa en el repositorio y el sitio web, no en pruebas propias.",
+    "leadAnswerBlock": "**QwenPaw tiene sus propios modelos QwenPaw-Flash, que según el proyecto están entrenados para tareas de agente y funcionan en tu equipo sin clave de API.** Es un asistente personal con licencia Apache-2.0 que recuerda entre sesiones. Los backends locales son el plugin opcional QwenPaw Local, Ollama y LM Studio; los proveedores en la nube necesitan clave.",
     "quickAnswerTop": {
       "es": {
         "question": "¿QwenPaw funciona totalmente en local?",
         "answer": "Puede. Elige QwenPaw Local, Ollama o LM Studio como backend de modelos y no hacen falta clave de API ni modelo en la nube; según el proyecto, los datos se quedan en tu equipo si lo despliegas en local.",
         "bullets": [
+          "El equipo de QwenPaw publica sus propios modelos QwenPaw-Flash para tareas de agente en local.",
           "Licencia Apache-2.0; se instala con pip, un script, Docker o una app de escritorio en beta.",
           "Se conecta a canales como DingTalk, Lark, WeChat, Discord y Telegram.",
           "El comando interactivo `qwenpaw init` pregunta por datos de uso anónimos; `--defaults` los acepta automáticamente."
@@ -701,8 +852,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Instalación paso a paso",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -746,10 +913,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Memoria en tres capas: contexto de trabajo activo, historial completo y una base de conocimiento personal en Markdown, con ReMe.",
-          "Los modelos QwenPaw-Flash (2B, 4B, 9B, 35B-A3B, 27B) están entrenados para tareas de agente y funcionan con el runtime QwenPaw Local integrado.",
+          "Los modelos QwenPaw-Flash (2B, 4B, 9B, 35B-A3B, 27B) están entrenados para tareas de agente; funcionan con el plugin opcional QwenPaw Local, Ollama o LM Studio.",
           "Skills, plugins y MCP lo amplían; un sandbox, un tool guard y un file guard revisan las acciones de riesgo.",
-          "La versión 2.3.1 se publicó el 15 de diciembre de 2026.",
-          "La app de escritorio está marcada como Beta y la versión de macOS no está notarizada."
+          "La versión 2.3.1.post1 se publicó el 25 de diciembre de 2026.",
+          "La app de escritorio está marcada como Beta."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado QwenPaw en la práctica; los datos proceden del repositorio, el sitio web y la documentación del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -784,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Documentación de QwenPaw](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "La vía pip requiere Python 3.11 a 3.13. La app de escritorio requiere Windows 10 o posterior o macOS 14 o posterior (se recomienda Apple Silicon); macOS pide confirmar la apertura porque no está notarizada. La versión 2.3.1 también incluye un `.deb` para Linux. No encontramos un requisito mínimo fijo de hardware; lo decide el modelo que ejecutes."
+        "note": "La vía pip requiere Python 3.11 a 3.13. La app de escritorio requiere Windows 10 o posterior o macOS 14 o posterior (Apple Silicon); la versión de macOS no está firmada ni notarizada, así que hay que confirmarla al primer arranque. Las versiones incluyen también un `.deb` para Linux."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -796,11 +969,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (25 de diciembre de 2026)"
           },
           {
             "Atributo": "Última actualización",
-            "QwenPaw": "22 de diciembre de 2026"
+            "QwenPaw": "30 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -812,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Modelos locales",
-            "QwenPaw": "QwenPaw Local (llama.cpp), Ollama, LM Studio"
+            "QwenPaw": "QwenPaw Local (plugin llama.cpp), Ollama, LM Studio"
           },
           {
             "Atributo": "Precio",
@@ -830,7 +1003,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw (Qwen Personal Agent Workstation) es un asistente personal con memoria, skills y muchas formas de acceder a él.** Lo usas en una consola web, una interfaz de terminal, una app de escritorio o apps de chat como DingTalk, Lark, WeChat, Discord, Telegram e iMessage.",
           "Puede programar tareas recurrentes, procesar archivos PDF, Word, Excel y PowerPoint, buscar en la web, ejecutar varios agentes con su propia memoria y skills, y llamar a herramientas MCP.",
-          "Los modelos vienen del runtime integrado QwenPaw Local, de Ollama, de LM Studio o de más de 14 proveedores en la nube; estos últimos necesitan una clave de API."
+          "Los modelos vienen del plugin opcional QwenPaw Local, de Ollama, LM Studio o de más de 14 proveedores en la nube; estos necesitan clave de API."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Instalación paso a paso",
+        "content": [
+          "**La vía más corta es pip y después un modelo.**"
+        ],
+        "numberedItems": [
+          "Instala Python 3.11 a 3.13 y ejecuta `pip install qwenpaw`.",
+          "Ejecuta `qwenpaw init` y responde las preguntas, incluida la de los datos de uso anónimos.",
+          "Ejecuta `qwenpaw app` y abre `http://127.0.0.1:8088/`.",
+          "Abre `Settings > Models` y elige un backend local o un proveedor en la nube.",
+          "Con un modelo local, fija la longitud de contexto en 32k como mínimo y envía un mensaje de prueba."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**El modelo que elijas determina la memoria necesaria.**"
+        ],
+        "items": [
+          "**App de Windows:** Windows 10 o posterior, x64.",
+          "**App de macOS:** macOS 14 o posterior en Apple Silicon; los Mac Intel usan la instalación con Python.",
+          "**App de Linux:** Ubuntu 24.04 o Debian 13 o posterior, unos 3,5 GB de disco tras instalar.",
+          "**Modelos:** QwenPaw-Flash 2B, 4B y 9B existen en versiones original, de 4 bits y de 8 bits según la VRAM; un contexto más largo pide más memoria.",
+          "**Aceleración:** QwenPaw Local usa Metal en Apple Silicon, CUDA si el motor instalado lo incluye y, si no, la CPU."
         ]
       },
       "details": {
@@ -846,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Backend": "QwenPaw Local (llama.cpp)",
-            "Cómo configurarlo": "Integrado; pulsa Download en la interfaz web; admite QwenPaw-Flash con recomendaciones según el hardware"
+            "Cómo configurarlo": "Plugin oficial: se instala en `Settings > Extension`, luego llama.cpp y un modelo; la documentación dice que sigue en pruebas"
           },
           {
             "Backend": "Ollama",
@@ -858,17 +1059,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Tarea recurrente.** Crea un trabajo programado en `Control > Cron Jobs`, por ejemplo un resumen diario.",
+          "**App de chat.** Conecta Telegram, Discord o DingTalk y escribe al asistente desde el móvil.",
+          "**Archivos de oficina.** Dale un PDF, Word o Excel y pregúntale sobre él."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Contexto demasiado corto.** Según la [FAQ](https://qwenpaw.agentscope.io/docs/faq), los modelos de Ollama y LM Studio necesitan al menos 32k; si no, fallan las tareas de varios pasos y el recuerdo de instrucciones.",
+          "**Docker y localhost.** Dentro del contenedor, `localhost` es el propio contenedor; para Ollama en el host usa `http://host.docker.internal:11434`.",
+          "**Puerto 8088 ocupado en Windows.** Hyper-V o WSL2 pueden reservarlo; arranca con `qwenpaw app --port 8090`.",
+          "**Buscar QwenPaw Local en una instalación nueva.** Aparece al instalar el plugin oficial."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Desplegado en local, QwenPaw guarda sus datos en tu equipo; los proveedores en la nube y los canales reciben lo que envías por ellos.** PromptQuorum no inspeccionó el tráfico."
+          "**Desplegado en local, QwenPaw guarda sus datos en tu equipo; los proveedores en la nube y los canales reciben lo que envías por ellos.**"
         ],
         "items": [
           "El README dice que un despliegue local mantiene los datos en tu equipo, sin alojamiento de terceros ni subida de datos.",
           "Durante `qwenpaw init` envía datos de uso anónimos una vez por versión: versión de QwenPaw, método de instalación, sistema operativo y versión, versión de Python, arquitectura de CPU y disponibilidad de GPU. El aviso interactivo pide tu consentimiento; `--defaults` lo acepta automáticamente.",
           "Los proveedores de modelos en la nube que configures y canales como Discord o Telegram reciben el contenido que envías por ellos.",
-          "El proyecto menciona un sandbox, tool guard, file guard, skill scanner y política de acceso; PromptQuorum no los probó.",
+          "El proyecto menciona un sandbox, tool guard, file guard, skill scanner y política de acceso.",
           "Los plugins y skills pueden venir de un marketplace, así que revisa lo que instalas."
         ]
       },
@@ -934,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "QwenPaw encaja con quien quiere un asistente personal autoalojado con memoria y muchos canales de chat y se maneja con la terminal o una app de escritorio en beta.",
-          "Las reservas: la app de escritorio es Beta, `--defaults` acepta automáticamente los datos de uso anónimos, el hardware necesario depende del modelo y PromptQuorum no lo probó."
+          "Las reservas: la app de escritorio es Beta, el plugin QwenPaw Local sigue en pruebas, `--defaults` acepta automáticamente los datos de uso anónimos y el hardware necesario depende del modelo."
         ]
       },
       "sources": {
@@ -942,9 +1162,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — funciones, instalación, modelos locales, telemetría.",
-          "[Versiones](https://github.com/agentscope-ai/QwenPaw/releases) — versión 2.3.1 y archivos de escritorio.",
+          "[Versiones](https://github.com/agentscope-ai/QwenPaw/releases) — versión 2.3.1.post1 y archivos de escritorio.",
           "[Sitio web](https://qwenpaw.agentscope.io/) — canales y opciones de instalación.",
-          "[Licencia](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[Licencia](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[Documentación de modelos locales](https://qwenpaw.agentscope.io/docs/models) — plugin QwenPaw Local, Ollama, LM Studio.",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq) y [guía de escritorio](https://qwenpaw.agentscope.io/docs/desktop) — solución de problemas y requisitos."
         ]
       },
       "relatedReading": {
@@ -958,7 +1180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -966,11 +1188,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-fr.webp",
-    "title": "Test de QwenPaw : agent d’IA personnel avec runtime local",
-    "seoTitle": "Test de QwenPaw : agent d’IA local avec mémoire et skills",
-    "intro": "QwenPaw est un assistant d’IA personnel open source de l’équipe AgentScope. Il garde une mémoire entre les conversations, se connecte à des applis de messagerie comme Discord, Telegram et DingTalk et peut exécuter des modèles en local via un runtime intégré, Ollama ou LM Studio. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
-    "metaDescription": "QwenPaw, assistant d’IA personnel Apache-2.0 avec mémoire, skills et canaux de chat. Modèles locaux via Ollama ou LM Studio, installation, vie privée.",
-    "twitterDescription": "QwenPaw en test : agent d’IA personnel avec mémoire et runtime local. Sources vérifiées, pas de test pratique.",
+    "title": "QwenPaw : avis sur un agent personnel avec ses modèles locaux",
+    "seoTitle": "Avis QwenPaw : un agent avec ses propres modèles locaux",
+    "intro": "QwenPaw est un assistant d’IA personnel open source de l’équipe AgentScope. Il garde la mémoire d’une conversation à l’autre, se connecte à des applis comme Discord, Telegram et DingTalk, et peut exécuter des modèles en local via le plugin QwenPaw Local, Ollama ou LM Studio. Cet avis couvre l’installation, les modèles locaux, les données et les alternatives.",
+    "metaDescription": "QwenPaw propose ses propres modèles Flash entraînés pour les tâches d’agent, en local. Installation, matériel, backends et alternatives.",
+    "twitterDescription": "QwenPaw propose ses propres modèles Flash entraînés pour les tâches d’agent, en local. Installation, matériel, backends et alternatives.",
     "audience": "Personnes qui veulent un assistant personnel auto-hébergé avec mémoire et accès par applis de messagerie, à l’aise avec le terminal ou une appli de bureau en bêta.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -987,12 +1209,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw est un assistant personnel sous Apache-2.0 qui tourne sur votre machine, se souvient d’une session à l’autre et fonctionne avec des modèles locaux ou cloud.** Le runtime local intégré, Ollama et LM Studio n’exigent pas de clé d’API ; les fournisseurs cloud, si. Ce test s’appuie sur le dépôt et le site, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**QwenPaw dispose de ses propres modèles QwenPaw-Flash, entraînés selon le projet pour les tâches d’agent et exécutables sur votre machine sans clé d’API.** C’est un assistant personnel sous Apache-2.0 qui se souvient d’une session à l’autre. Les backends locaux sont le plugin optionnel QwenPaw Local, Ollama et LM Studio ; les fournisseurs cloud exigent une clé.",
     "quickAnswerTop": {
       "fr": {
         "question": "QwenPaw fonctionne-t-il entièrement en local ?",
         "answer": "C’est possible. Choisissez QwenPaw Local, Ollama ou LM Studio comme backend de modèles : ni clé d’API ni modèle cloud ne sont nécessaires ; selon le projet, les données restent sur votre machine en déploiement local.",
         "bullets": [
+          "L’équipe QwenPaw publie ses propres modèles QwenPaw-Flash pour les tâches d’agent en local.",
           "Licence Apache-2.0 ; installation par pip, script, Docker ou appli de bureau en bêta.",
           "Se connecte à des canaux comme DingTalk, Lark, WeChat, Discord et Telegram.",
           "La commande interactive `qwenpaw init` interroge sur les données d’usage anonymes ; `--defaults` les accepte automatiquement."
@@ -1018,8 +1241,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Installation pas à pas",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modèle local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1063,10 +1302,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Mémoire à trois couches : contexte de travail actif, historique complet et base de connaissances personnelle en Markdown, propulsée par ReMe.",
-          "Les modèles QwenPaw-Flash (2B, 4B, 9B, 35B-A3B, 27B) sont entraînés pour les tâches d’agent et tournent sur le runtime QwenPaw Local intégré.",
+          "Les modèles QwenPaw-Flash (2B, 4B, 9B, 35B-A3B, 27B) sont entraînés pour les tâches d’agent ; ils tournent avec le plugin optionnel QwenPaw Local, Ollama ou LM Studio.",
           "Skills, plugins et MCP l’étendent ; un sandbox, un tool guard et un file guard contrôlent les actions risquées.",
-          "La version 2.3.1 est sortie le 15 décembre 2026.",
-          "L’appli de bureau est marquée Bêta et la version macOS n’est pas notarisée."
+          "La version 2.3.1.post1 est sortie le 25 décembre 2026.",
+          "L’appli de bureau est marquée Bêta."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé QwenPaw en pratique ; les informations viennent du dépôt, du site et de la documentation du projet."
+          }
         ]
       },
       "getIt": {
@@ -1101,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Documentation de QwenPaw](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "La voie pip exige Python 3.11 à 3.13. L’appli de bureau exige Windows 10 ou plus récent ou macOS 14 ou plus récent (Apple Silicon recommandé) ; macOS demande une confirmation à l’ouverture car elle n’est pas notarisée. La version 2.3.1 fournit aussi un `.deb` pour Linux. Nous n’avons pas trouvé de configuration matérielle minimale fixe ; le modèle exécuté en décide."
+        "note": "La voie pip exige Python 3.11 à 3.13. L’appli de bureau exige Windows 10 ou plus récent ou macOS 14 ou plus récent (Apple Silicon) ; la version macOS n’est ni signée ni notarisée, il faut la confirmer au premier lancement. Les versions fournissent aussi un `.deb` pour Linux."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1113,11 +1358,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (25 décembre 2026)"
           },
           {
             "Critère": "Dernière mise à jour",
-            "QwenPaw": "22 décembre 2026"
+            "QwenPaw": "30 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1129,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Modèles locaux",
-            "QwenPaw": "QwenPaw Local (llama.cpp), Ollama, LM Studio"
+            "QwenPaw": "QwenPaw Local (plugin llama.cpp), Ollama, LM Studio"
           },
           {
             "Critère": "Prix",
@@ -1147,7 +1392,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw (Qwen Personal Agent Workstation) est un assistant personnel avec mémoire, skills et de nombreux moyens d’y accéder.** Vous l’utilisez dans une console web, une interface terminal, une appli de bureau ou des applis de messagerie comme DingTalk, Lark, WeChat, Discord, Telegram et iMessage.",
           "Il peut planifier des tâches récurrentes, traiter des fichiers PDF, Word, Excel et PowerPoint, chercher sur le web, faire tourner plusieurs agents avec leur propre mémoire et leurs skills, et appeler des outils MCP.",
-          "Les modèles viennent du runtime intégré QwenPaw Local, d’Ollama, de LM Studio ou de plus de 14 fournisseurs cloud ; ces derniers exigent une clé d’API."
+          "Les modèles viennent du plugin optionnel QwenPaw Local, d’Ollama, de LM Studio ou de plus de 14 fournisseurs cloud ; ces derniers exigent une clé d’API."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installation pas à pas",
+        "content": [
+          "**Le plus court : pip, puis un modèle.**"
+        ],
+        "numberedItems": [
+          "Installer Python 3.11 à 3.13, puis exécuter `pip install qwenpaw`.",
+          "Lancer `qwenpaw init` et répondre aux questions, dont celle sur les données d’usage anonymes.",
+          "Lancer `qwenpaw app` et ouvrir `http://127.0.0.1:8088/`.",
+          "Ouvrir `Settings > Models` et choisir un backend local ou un fournisseur cloud.",
+          "Pour un modèle local, régler la longueur de contexte à 32k au minimum et envoyer un message de test."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Le modèle choisi détermine la mémoire nécessaire.**"
+        ],
+        "items": [
+          "**Appli Windows :** Windows 10 ou plus récent, x64.",
+          "**Appli macOS :** macOS 14 ou plus récent sur Apple Silicon ; les Mac Intel utilisent l’installation Python.",
+          "**Appli Linux :** Ubuntu 24.04 ou Debian 13 ou plus récent, environ 3,5 Go de disque après installation.",
+          "**Modèles :** QwenPaw-Flash 2B, 4B et 9B existent en versions d’origine, 4 bits et 8 bits selon le budget de VRAM ; un contexte plus long demande plus de mémoire.",
+          "**Accélération :** QwenPaw Local utilise Metal sur Apple Silicon, CUDA si le moteur installé l’inclut, sinon le CPU."
         ]
       },
       "details": {
@@ -1163,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Backend": "QwenPaw Local (llama.cpp)",
-            "Mise en place": "Intégré ; cliquez sur Download dans l’interface web ; prend en charge QwenPaw-Flash avec des recommandations selon le matériel"
+            "Mise en place": "Plugin officiel : à installer dans `Settings > Extension`, puis llama.cpp et un modèle ; la doc le dit encore en phase de test"
           },
           {
             "Backend": "Ollama",
@@ -1175,17 +1448,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Tâche récurrente.** Créer une tâche planifiée dans `Control > Cron Jobs`, par exemple un résumé quotidien.",
+          "**Appli de chat.** Connecter Telegram, Discord ou DingTalk et écrire à l’assistant depuis son téléphone.",
+          "**Fichiers bureautiques.** Lui donner un PDF, un Word ou un Excel et poser des questions."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Contexte trop court.** Selon la [FAQ](https://qwenpaw.agentscope.io/docs/faq), les modèles Ollama et LM Studio ont besoin d’au moins 32k, sinon les tâches en plusieurs étapes et le rappel des consignes en pâtissent.",
+          "**Docker et localhost.** Dans le conteneur, `localhost` désigne le conteneur ; pour Ollama sur l’hôte, utiliser `http://host.docker.internal:11434`.",
+          "**Port 8088 bloqué sous Windows.** Hyper-V ou WSL2 peuvent le réserver ; lancer `qwenpaw app --port 8090`.",
+          "**Chercher QwenPaw Local sur une installation neuve.** Il apparaît après l’installation du plugin officiel."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Déployé en local, QwenPaw garde ses données sur votre machine ; les fournisseurs cloud et les canaux reçoivent ce que vous leur envoyez.** PromptQuorum n’a pas inspecté le trafic."
+          "**Déployé en local, QwenPaw garde ses données sur votre machine ; les fournisseurs cloud et les canaux reçoivent ce que vous leur envoyez.**"
         ],
         "items": [
           "Le README indique qu’un déploiement local garde les données sur votre machine, sans hébergement tiers ni envoi de données.",
           "Pendant `qwenpaw init`, il envoie des données d’usage anonymes une fois par version : version de QwenPaw, mode d’installation, système et version, version de Python, architecture du processeur et disponibilité d’un GPU. L’invite interactive demande votre accord ; `--defaults` l’accepte automatiquement.",
           "Les fournisseurs de modèles cloud que vous configurez et des canaux comme Discord ou Telegram reçoivent le contenu que vous y envoyez.",
-          "Le projet cite un sandbox, un tool guard, un file guard, un skill scanner et une politique d’accès ; PromptQuorum ne les a pas testés.",
+          "Le projet cite un sandbox, un tool guard, un file guard, un skill scanner et une politique d’accès.",
           "Les plugins et skills peuvent venir d’une place de marché : vérifiez ce que vous installez."
         ]
       },
@@ -1251,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "QwenPaw convient à ceux qui veulent un assistant personnel auto-hébergé avec mémoire et de nombreux canaux de messagerie, et qui sont à l’aise avec le terminal ou une appli de bureau en bêta.",
-          "Les réserves : l’appli de bureau est en Bêta, `--defaults` accepte automatiquement les données d’usage anonymes, le matériel nécessaire dépend du modèle et PromptQuorum ne l’a pas testé."
+          "Les réserves : l’appli de bureau est en Bêta, le plugin QwenPaw Local est encore en test, `--defaults` accepte automatiquement les données d’usage anonymes, et le matériel nécessaire dépend du modèle."
         ]
       },
       "sources": {
@@ -1259,9 +1551,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — fonctions, installation, modèles locaux, télémétrie.",
-          "[Versions](https://github.com/agentscope-ai/QwenPaw/releases) — version 2.3.1 et fichiers de bureau.",
+          "[Versions](https://github.com/agentscope-ai/QwenPaw/releases) — version 2.3.1.post1 et fichiers de bureau.",
           "[Site web](https://qwenpaw.agentscope.io/) — canaux et options d’installation.",
-          "[Licence](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[Licence](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[Doc des modèles locaux](https://qwenpaw.agentscope.io/docs/models) — plugin QwenPaw Local, Ollama, LM Studio.",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq) et [guide de l’appli de bureau](https://qwenpaw.agentscope.io/docs/desktop) — dépannage et configuration requise."
         ]
       },
       "relatedReading": {
@@ -1275,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1283,11 +1577,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-ja.webp",
-    "title": "QwenPawレビュー：ローカル実行もできる個人AIエージェント",
-    "seoTitle": "QwenPawレビュー：記憶付きのローカルAIエージェント",
-    "intro": "QwenPawは、AgentScopeチームによるオープンソースの個人向けAIアシスタントです。会話をまたいで記憶を保ち、Discord、Telegram、DingTalkなどのチャットアプリとつながり、内蔵ランタイム、Ollama、LM Studioでモデルをローカル実行できます。このレビューでは導入、ローカルモデル、データの扱い、代替候補を扱います。",
-    "metaDescription": "QwenPawは記憶、スキル、チャット連携を備えたApache-2.0の個人向けAIアシスタントです。OllamaやLM Studioのローカルモデル、導入方法、プライバシーを解説します。",
-    "twitterDescription": "QwenPawレビュー：記憶とローカルランタイムを備えた個人向けAIエージェント。資料を確認した内容で、実機テストはしていません。",
+    "title": "QwenPawレビュー：独自のローカルモデルを持つ個人エージェント",
+    "seoTitle": "QwenPawレビュー：独自のローカルモデルを持つ個人エージェント",
+    "intro": "QwenPawはAgentScopeチームによるオープンソースの個人向けAIアシスタントです。会話をまたいで記憶し、Discord、Telegram、DingTalkなどのチャットアプリにつながり、QwenPaw Localプラグイン、Ollama、LM Studioでモデルをローカル実行できます。このレビューでは導入、ローカルモデル、データの扱い、代替を取り上げます。",
+    "metaDescription": "QwenPawはエージェント作業向けに学習した独自のFlashモデルをローカルで使えます。導入手順、ハードウェア、バックエンド、代替を紹介します。",
+    "twitterDescription": "QwenPawはエージェント作業向けに学習した独自のFlashモデルをローカルで使えます。導入手順、ハードウェア、バックエンド、代替を紹介します。",
     "audience": "記憶を持ちチャットアプリからも使える、自分で運用する個人アシスタントがほしく、ターミナルやベータ版のデスクトップアプリを使える人向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1304,12 +1598,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPawは自分のPCで動くApache-2.0の個人アシスタントで、セッションをまたいで記憶し、ローカルモデルにもクラウドモデルにも対応します。** 内蔵のローカルランタイム、Ollama、LM StudioにAPIキーは不要ですが、クラウドのプロバイダーには必要です。このレビューはリポジトリとWebサイトに基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**QwenPawには独自のQwenPaw-Flashモデルがあり、プロジェクトによるとエージェント作業向けに学習され、APIキーなしで自分のPC上で動きます。** セッションをまたいで記憶するApache-2.0の個人アシスタントです。ローカルのバックエンドは任意のQwenPaw Localプラグイン、Ollama、LM Studioで、クラウドのプロバイダーにはキーが必要です。",
     "quickAnswerTop": {
       "ja": {
         "question": "QwenPawは完全にローカルで動きますか？",
         "answer": "動かせます。モデルのバックエンドにQwenPaw Local、Ollama、LM Studioのいずれかを選べばAPIキーもクラウドモデルも不要で、プロジェクトによればローカル展開ならデータは自分のPCに残ります。",
         "bullets": [
+          "QwenPawチームは、ローカルのエージェント作業向けに独自のQwenPaw-Flashモデルを公開しています。",
           "ライセンスはApache-2.0で、pip、スクリプト、Docker、ベータ版デスクトップアプリで導入できます。",
           "DingTalk、Lark、WeChat、Discord、Telegramなどのチャネルとつながります。",
           "対話式の `qwenpaw init` は匿名の利用データについて尋ね、`--defaults` は自動で承諾します。"
@@ -1335,8 +1630,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "セットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ローカルモデル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1380,10 +1691,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "3層の記憶：作業中の文脈、完全な履歴、ReMeによるMarkdown形式の個人ナレッジベースです。",
-          "QwenPaw-Flashモデル（2B、4B、9B、35B-A3B、27B）はエージェント向けに訓練され、内蔵のQwenPaw Localランタイムで動きます。",
+          "QwenPaw-Flashモデル（2B、4B、9B、35B-A3B、27B）はエージェント作業向けに学習され、任意のQwenPaw Localプラグイン、Ollama、LM Studioで動かせます。",
           "スキル、プラグイン、MCPで拡張でき、サンドボックス、ツールガード、ファイルガードが危険な操作を確認します。",
-          "バージョン2.3.1は2026年12月15日に公開されました。",
-          "デスクトップアプリはベータ版と表示され、macOS版は公証されていません。"
+          "バージョン2.3.1.post1は2026年12月25日に公開されました。",
+          "デスクトップアプリはベータ版と表示されています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはQwenPawを実機テストしていません。内容はプロジェクトのリポジトリ、Webサイト、ドキュメントに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1418,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[QwenPawのドキュメント](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "pipで導入するにはPython 3.11〜3.13が必要です。デスクトップアプリはWindows 10以降またはmacOS 14以降（Apple Silicon推奨）が必要で、macOS版は公証されていないため開く際に確認を求められます。2.3.1のリリースにはLinux用の `.deb` もあります。固定の最低ハードウェア要件は見当たらず、動かすモデルで決まります。"
+        "note": "pipで導入するにはPython 3.11〜3.13が必要です。デスクトップアプリはWindows 10以降またはmacOS 14以降（Apple Silicon）が必要で、macOS版は署名・公証されていないため初回起動時に許可の操作をします。リリースにはLinux用の `.deb` もあります。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1430,11 +1747,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1（2026年12月25日）"
           },
           {
             "項目": "最終更新",
-            "QwenPaw": "2026年12月22日"
+            "QwenPaw": "2026年12月30日"
           },
           {
             "項目": "ライセンス",
@@ -1446,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ローカルモデル",
-            "QwenPaw": "QwenPaw Local（llama.cpp）、Ollama、LM Studio"
+            "QwenPaw": "QwenPaw Local（llama.cppプラグイン）、Ollama、LM Studio"
           },
           {
             "項目": "料金",
@@ -1464,7 +1781,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw（Qwen Personal Agent Workstation）は、記憶とスキルを備え、さまざまな方法で呼び出せる個人アシスタントです。** Webコンソール、ターミナルUI、デスクトップアプリのほか、DingTalk、Lark、WeChat、Discord、Telegram、iMessageなどのチャットアプリから使えます。",
           "定期タスクの予約、PDF・Word・Excel・PowerPointの処理、Web検索、記憶とスキルを別々に持つ複数エージェントの運用、MCPツールの呼び出しができます。",
-          "モデルは、内蔵のQwenPaw Localランタイム、Ollama、LM Studio、または14以上のクラウドプロバイダーから選びます。クラウドにはAPIキーが必要です。"
+          "モデルは任意のQwenPaw Localプラグイン、Ollama、LM Studio、または14以上のクラウドプロバイダーから利用します。クラウドにはAPIキーが必要です。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "セットアップ手順",
+        "content": [
+          "**最短の方法はpipで導入してからモデルを選ぶことです。**"
+        ],
+        "numberedItems": [
+          "Python 3.11〜3.13を用意し、`pip install qwenpaw`を実行します。",
+          "`qwenpaw init` を実行し、匿名の利用データに関する質問を含めて答えます。",
+          "`qwenpaw app` を起動し、`http://127.0.0.1:8088/` を開きます。",
+          "`Settings > Models` でローカルのバックエンドかクラウドプロバイダーを選びます。",
+          "ローカルモデルではコンテキスト長を32k以上にし、テストメッセージを送ります。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "content": [
+          "**必要なメモリは選ぶモデルで決まります。**"
+        ],
+        "items": [
+          "**Windowsアプリ：**Windows 10以降、x64。",
+          "**macOSアプリ：**Apple SiliconのmacOS 14以降。Intel MacはPython版を使います。",
+          "**Linuxアプリ：**Ubuntu 24.04またはDebian 13以降、導入後のディスクは約3.5 GB。",
+          "**モデル：**QwenPaw-Flashの2B、4B、9Bには通常版、4bit版、8bit版があり、VRAMに合わせて選べます。長いコンテキストほどメモリが必要です。",
+          "**高速化：**QwenPaw LocalはApple SiliconではMetal、導入したランタイムに含まれる場合はCUDA、それ以外はCPUで動きます。"
         ]
       },
       "details": {
@@ -1480,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "バックエンド": "QwenPaw Local（llama.cpp）",
-            "設定方法": "内蔵。WebのUIでDownloadをクリック。QwenPaw-Flashに対応し、ハードウェアに応じた推奨を表示"
+            "設定方法": "公式プラグイン：`Settings > Extension` で導入し、llama.cppとモデルを追加。ドキュメントによるとまだテスト段階"
           },
           {
             "バックエンド": "Ollama",
@@ -1492,17 +1837,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**定期タスク。**`Control > Cron Jobs` で毎日の要約などを登録します。",
+          "**チャットアプリ。**Telegram、Discord、DingTalkを接続し、スマートフォンから話しかけます。",
+          "**オフィス文書。**PDF、Word、Excelファイルを渡して内容を質問します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**コンテキストが短すぎる。**[FAQ](https://qwenpaw.agentscope.io/docs/faq)によると、OllamaやLM Studioのモデルは32k以上が必要で、足りないと複数段階の作業や以前の指示の記憶に影響します。",
+          "**Dockerとlocalhost。**コンテナ内の `localhost` はコンテナ自身です。ホストのOllamaには `http://host.docker.internal:11434` を使います。",
+          "**Windowsで8088番ポートが使えない。**Hyper-VやWSL2が予約することがあります。`qwenpaw app --port 8090` で起動します。",
+          "**新規導入直後にQwenPaw Localが見当たらない。**公式プラグインを入れると表示されます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ローカルで展開すればQwenPawのデータは自分のPCに残りますが、クラウドのプロバイダーやチャネルには送った内容が渡ります。** PromptQuorumは通信内容を調べていません。"
+          "**ローカルで展開すればQwenPawのデータは自分のPCに残りますが、クラウドのプロバイダーやチャネルには送った内容が渡ります。**"
         ],
         "items": [
           "READMEは、ローカル展開ならデータは自分のマシンに残り、第三者のホスティングもデータのアップロードもないと説明しています。",
           "`qwenpaw init` の際に、バージョンごとに一度、匿名の利用データを送信します。内容はQwenPawのバージョン、導入方法、OSとバージョン、Pythonのバージョン、CPUアーキテクチャ、GPUの有無です。対話式では同意を尋ねられ、`--defaults` は自動で承諾します。",
           "設定したクラウドのモデルプロバイダーや、DiscordやTelegramなどのチャネルには、それらを通じて送った内容が渡ります。",
-          "プロジェクトはサンドボックス、ツールガード、ファイルガード、スキルスキャナー、アクセスポリシーを挙げていますが、PromptQuorumは検証していません。",
+          "プロジェクトはサンドボックス、ツールガード、ファイルガード、スキルスキャナー、アクセスポリシーを挙げています。",
           "プラグインやスキルはマーケットプレイスから入手できるため、入れるものは確認してください。"
         ]
       },
@@ -1568,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "QwenPawは、記憶と多数のチャット連携を備えた自己ホスト型の個人アシスタントがほしく、ターミナルやベータ版のデスクトップアプリを使える人に向いています。",
-          "留意点：デスクトップアプリがベータ版であること、`--defaults` が匿名の利用データを自動で承諾すること、必要なハードウェアがモデル次第であること、そしてPromptQuorumが実機テストをしていないことです。"
+          "留意点：デスクトップアプリがベータ版であること、QwenPaw Localプラグインがテスト段階であること、`--defaults` が匿名の利用データを自動で承諾すること、必要なハードウェアがモデル次第であることです。"
         ]
       },
       "sources": {
@@ -1576,9 +1940,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — 機能、導入方法、ローカルモデル、テレメトリー（日本語版 [README_ja](https://github.com/agentscope-ai/QwenPaw/blob/main/README_ja.md) もあります）。",
-          "[リリース](https://github.com/agentscope-ai/QwenPaw/releases) — バージョン2.3.1とデスクトップ版ファイル。",
+          "[リリース](https://github.com/agentscope-ai/QwenPaw/releases)：バージョン2.3.1.post1とデスクトップ用ファイル。",
           "[Webサイト](https://qwenpaw.agentscope.io/) — チャネルと導入方法。",
-          "[ライセンス](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0。"
+          "[ライセンス](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0。",
+          "[ローカルモデルの解説](https://qwenpaw.agentscope.io/docs/models)：QwenPaw Localプラグイン、Ollama、LM Studio。",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq)と[デスクトップガイド](https://qwenpaw.agentscope.io/docs/desktop)：トラブル対応とシステム要件。"
         ]
       },
       "relatedReading": {
@@ -1592,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1600,11 +1966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-zh.webp",
-    "title": "QwenPaw 评测：带本地运行时的个人 AI 智能体",
-    "seoTitle": "QwenPaw 评测：带记忆和技能的开源本地 AI 智能体",
-    "intro": "QwenPaw 是 AgentScope 团队推出的开源个人 AI 助手。它能跨对话保留记忆，连接 Discord、Telegram、钉钉等聊天应用，并可通过内置运行时、Ollama 或 LM Studio 在本地运行模型。本文介绍安装方式、本地模型、数据处理和同类工具。",
-    "metaDescription": "QwenPaw 是采用 Apache-2.0 许可的个人 AI 助手，具备记忆、技能和聊天应用渠道。可通过 Ollama 或 LM Studio 使用本地模型，介绍安装与隐私。",
-    "twitterDescription": "QwenPaw 评测：带记忆和本地运行时的个人 AI 智能体。已核对来源，未做实测。",
+    "title": "QwenPaw 评测：自带本地模型的个人智能体",
+    "seoTitle": "QwenPaw 评测：自带本地模型的个人智能体",
+    "intro": "QwenPaw 是 AgentScope 团队推出的开源个人 AI 助手。它能跨对话记忆，可连接 Discord、Telegram、DingTalk 等聊天应用，并通过 QwenPaw Local 插件、Ollama 或 LM Studio 在本地运行模型。本评测介绍安装、本地模型、数据处理和替代方案。",
+    "metaDescription": "QwenPaw 提供为智能体任务训练的自有 Flash 模型，可在本地运行。本文介绍安装步骤、硬件要求、本地后端和替代方案。",
+    "twitterDescription": "QwenPaw 提供为智能体任务训练的自有 Flash 模型，可在本地运行。本文介绍安装步骤、硬件要求、本地后端和替代方案。",
     "audience": "想要带记忆、可从聊天应用访问的自托管个人助手，并能使用终端或测试版桌面应用的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1621,12 +1987,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw 是采用 Apache-2.0 许可的个人助手，在你自己的电脑上运行，能跨会话记忆，支持本地或云端模型。** 内置本地运行时、Ollama 和 LM Studio 不需要 API 密钥，云端提供商则需要。本文基于代码仓库和官网，未做实际测试。",
+    "leadAnswerBlock": "**QwenPaw 有自己的 QwenPaw-Flash 模型，项目称其为智能体任务而训练，无需 API 密钥即可在你自己的电脑上运行。** 它是采用 Apache-2.0 许可、能跨会话记忆的个人助手。本地后端包括可选的 QwenPaw Local 插件、Ollama 和 LM Studio；云端提供商需要密钥。",
     "quickAnswerTop": {
       "zh": {
         "question": "QwenPaw 能完全在本地运行吗？",
         "answer": "可以。把模型后端选为 QwenPaw Local、Ollama 或 LM Studio，就不需要 API 密钥或云端模型；据项目称，本地部署时数据留在你的电脑上。",
         "bullets": [
+          "QwenPaw 团队发布了自有的 QwenPaw-Flash 模型，用于本地智能体任务。",
           "Apache-2.0 许可；可用 pip、脚本、Docker 或测试版桌面应用安装。",
           "可连接钉钉、飞书（Lark）、微信、Discord 和 Telegram 等渠道。",
           "交互式的 `qwenpaw init` 会询问是否同意匿名使用数据；`--defaults` 会自动同意。"
@@ -1652,8 +2019,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "安装步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "本地模型配置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1697,10 +2080,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "三层记忆：实时工作上下文、完整历史，以及由 ReMe 驱动的 Markdown 个人知识库。",
-          "QwenPaw-Flash 模型（2B、4B、9B、35B-A3B、27B）专为智能体任务训练，可在内置的 QwenPaw Local 运行时上运行。",
+          "QwenPaw-Flash 模型（2B、4B、9B、35B-A3B、27B）为智能体任务训练，可用可选的 QwenPaw Local 插件、Ollama 或 LM Studio 运行。",
           "可用技能、插件和 MCP 扩展；沙箱、工具守卫和文件守卫会检查有风险的操作。",
-          "2.3.1 版发布于 2026年12月15日。",
-          "桌面应用标注为 Beta，macOS 版本未经公证。"
+          "版本 2.3.1.post1 于 2026 年 12 月 25 日发布。",
+          "桌面应用标注为 Beta。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 QwenPaw 做实际测试；内容来自项目的代码仓库、官网和文档。"
+          }
         ]
       },
       "getIt": {
@@ -1735,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[QwenPaw 文档](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "pip 方式需要 Python 3.11 至 3.13。桌面应用需要 Windows 10 或更高版本，或 macOS 14 或更高版本（推荐 Apple Silicon）；macOS 版本未经公证，打开时系统会要求确认。2.3.1 版还提供 Linux 的 `.deb` 包。未找到固定的最低硬件要求，取决于所运行的模型。"
+        "note": "pip 方式需要 Python 3.11 至 3.13。桌面应用需要 Windows 10 或更高版本，或 macOS 14 或更高版本（Apple Silicon）；macOS 版本未签名也未公证，首次启动时需手动确认。发布版本还提供 Linux 的 `.deb` 包。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1747,11 +2136,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1（2026年12月25日）"
           },
           {
             "项目": "最后更新",
-            "QwenPaw": "2026年12月22日"
+            "QwenPaw": "2026年12月30日"
           },
           {
             "项目": "许可证",
@@ -1763,7 +2152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "本地模型",
-            "QwenPaw": "QwenPaw Local（llama.cpp）、Ollama、LM Studio"
+            "QwenPaw": "QwenPaw Local（llama.cpp 插件）、Ollama、LM Studio"
           },
           {
             "项目": "价格",
@@ -1781,7 +2170,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw（Qwen Personal Agent Workstation）是一个带记忆、技能，并有多种访问方式的个人助手。** 你可以在网页控制台、终端界面、桌面应用或钉钉、飞书、微信、Discord、Telegram、iMessage 等聊天应用中使用它。",
           "它可以安排定时任务，处理 PDF、Word、Excel 和 PowerPoint 文件，搜索网页，运行多个各有记忆和技能的智能体，并调用 MCP 工具。",
-          "模型来自内置的 QwenPaw Local 运行时、Ollama、LM Studio，或 14 家以上的云端提供商；云端提供商需要 API 密钥。"
+          "模型来自可选的 QwenPaw Local 插件、Ollama、LM Studio 或 14 家以上云端提供商；云端提供商需要 API 密钥。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "安装步骤",
+        "content": [
+          "**最快的方式是先用 pip 安装，再选模型。**"
+        ],
+        "numberedItems": [
+          "安装 Python 3.11 至 3.13，然后运行 `pip install qwenpaw`。",
+          "运行 `qwenpaw init` 并回答问题，其中包括匿名使用数据的选项。",
+          "运行 `qwenpaw app` 并打开 `http://127.0.0.1:8088/`。",
+          "打开 `Settings > Models`，选择本地后端或云端提供商。",
+          "使用本地模型时，将上下文长度设为至少 32k，并发送一条测试消息。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**所需内存取决于你选择的模型。**"
+        ],
+        "items": [
+          "**Windows 应用：**Windows 10 或更高版本，x64。",
+          "**macOS 应用：**Apple Silicon 上的 macOS 14 或更高版本；Intel Mac 使用 Python 安装。",
+          "**Linux 应用：**Ubuntu 24.04 或 Debian 13 及更新版本，安装后占用约 3.5 GB 磁盘。",
+          "**模型：**QwenPaw-Flash 2B、4B、9B 有原始版、4 位和 8 位版本，适配不同显存；上下文越长，内存需求越大。",
+          "**加速：**QwenPaw Local 在 Apple Silicon 上使用 Metal，若所装运行时含 CUDA 则使用 CUDA，否则用 CPU。"
         ]
       },
       "details": {
@@ -1797,7 +2214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "后端": "QwenPaw Local（llama.cpp）",
-            "配置方法": "内置；在网页界面点击 Download；支持 QwenPaw-Flash，并按硬件给出推荐"
+            "配置方法": "官方插件：在 `Settings > Extension` 中安装，再装 llama.cpp 和模型；文档称仍处于测试阶段"
           },
           {
             "后端": "Ollama",
@@ -1809,17 +2226,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**定时任务。**在 `Control > Cron Jobs` 中创建计划任务，例如每日摘要。",
+          "**聊天应用。**连接 Telegram、Discord 或 DingTalk，用手机给助手发消息。",
+          "**办公文件。**把 PDF、Word 或 Excel 文件交给它并提问。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**上下文过短。**[常见问题](https://qwenpaw.agentscope.io/docs/faq)指出，Ollama 和 LM Studio 中的模型至少需要 32k，否则多步任务和对先前指令的记忆会受影响。",
+          "**Docker 与 localhost。**容器内的 `localhost` 指容器本身；访问宿主机上的 Ollama 请用 `http://host.docker.internal:11434`。",
+          "**Windows 上 8088 端口被占用。**Hyper-V 或 WSL2 可能保留该端口；用 `qwenpaw app --port 8090` 启动。",
+          "**全新安装后找不到 QwenPaw Local。**安装官方插件后才会出现。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**本地部署时，QwenPaw 的数据留在你的电脑上；云端提供商和聊天渠道会收到你通过它们发送的内容。** PromptQuorum 没有检查网络流量。"
+          "**本地部署时，QwenPaw 的数据留在你的电脑上；云端提供商和聊天渠道会收到你通过它们发送的内容。**"
         ],
         "items": [
           "README 称，本地部署时数据留在你的机器上，没有第三方托管，也不上传数据。",
           "运行 `qwenpaw init` 时，每个版本会发送一次匿名使用数据：QwenPaw 版本、安装方式、操作系统及版本、Python 版本、CPU 架构和是否有 GPU。交互式提示会询问是否同意；`--defaults` 会自动同意。",
           "你配置的云端模型提供商，以及 Discord、Telegram 等渠道，会收到你通过它们发送的内容。",
-          "项目列出了沙箱、工具守卫、文件守卫、技能扫描器和访问策略；PromptQuorum 没有测试它们。",
+          "项目列出了沙箱、工具守卫、文件守卫、技能扫描器和访问策略。",
           "插件和技能可能来自市场，安装前请自行核查。"
         ]
       },
@@ -1885,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "QwenPaw 适合想要带记忆和多种聊天渠道的自托管个人助手，并能使用终端或测试版桌面应用的用户。",
-          "保留意见：桌面应用为 Beta，`--defaults` 会自动同意匿名使用数据，硬件需求取决于模型，且 PromptQuorum 未做实际测试。"
+          "保留意见：桌面应用为 Beta，QwenPaw Local 插件仍在测试阶段，`--defaults` 会自动同意匿名使用数据，硬件需求取决于模型。"
         ]
       },
       "sources": {
@@ -1893,9 +2329,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — 功能、安装方式、本地模型、遥测。",
-          "[发布页](https://github.com/agentscope-ai/QwenPaw/releases) — 2.3.1 版与桌面版文件。",
+          "[发布页](https://github.com/agentscope-ai/QwenPaw/releases)：版本 2.3.1.post1 及桌面安装文件。",
           "[官网](https://qwenpaw.agentscope.io/) — 渠道与安装方式。",
-          "[许可证](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0。"
+          "[许可证](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0。",
+          "[本地模型文档](https://qwenpaw.agentscope.io/docs/models)：QwenPaw Local 插件、Ollama、LM Studio。",
+          "[常见问题](https://qwenpaw.agentscope.io/docs/faq)和[桌面版指南](https://qwenpaw.agentscope.io/docs/desktop)：故障排除与系统要求。"
         ]
       },
       "relatedReading": {
@@ -1909,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1917,11 +2355,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-pt.webp",
-    "title": "QwenPaw: avaliação do agente de IA pessoal com runtime local",
-    "seoTitle": "QwenPaw: avaliação de agente de IA local com memória",
-    "intro": "O QwenPaw é um assistente de IA pessoal de código aberto da equipe AgentScope. Ele guarda memória entre conversas, conecta-se a apps de chat como Discord, Telegram e DingTalk e pode executar modelos localmente com um runtime integrado, o Ollama ou o LM Studio. Esta avaliação cobre instalação, modelos locais, tratamento de dados e alternativas.",
-    "metaDescription": "O QwenPaw é um assistente de IA pessoal Apache-2.0 com memória, skills e canais de chat. Modelos locais com Ollama ou LM Studio, instalação e privacidade.",
-    "twitterDescription": "Avaliação do QwenPaw: agente de IA pessoal com memória e runtime local. Fontes verificadas, sem testes próprios.",
+    "title": "QwenPaw: avaliação de um agente pessoal com modelos locais próprios",
+    "seoTitle": "Avaliação do QwenPaw: agente com modelos locais próprios",
+    "intro": "O QwenPaw é um assistente de IA pessoal de código aberto da equipe AgentScope. Ele mantém memória entre conversas, conecta-se a apps como Discord, Telegram e DingTalk e pode rodar modelos localmente com o plugin QwenPaw Local, o Ollama ou o LM Studio. Esta avaliação aborda instalação, modelos locais, dados e alternativas.",
+    "metaDescription": "O QwenPaw oferece modelos Flash próprios, treinados para tarefas de agente, para uso local. Instalação, hardware, backends e alternativas.",
+    "twitterDescription": "O QwenPaw oferece modelos Flash próprios, treinados para tarefas de agente, para uso local. Instalação, hardware, backends e alternativas.",
     "audience": "Pessoas que querem um assistente pessoal auto-hospedado com memória e acesso por apps de chat e que se viram com o terminal ou um app de desktop em beta.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1938,12 +2376,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O QwenPaw é um assistente pessoal Apache-2.0 que roda no seu próprio computador, lembra entre sessões e funciona com modelos locais ou na nuvem.** O runtime local integrado, o Ollama e o LM Studio dispensam chave de API; provedores na nuvem exigem. Esta avaliação se baseia no repositório e no site, não em testes próprios.",
+    "leadAnswerBlock": "**O QwenPaw tem modelos QwenPaw-Flash próprios, que segundo o projeto são treinados para tarefas de agente e rodam no seu computador sem chave de API.** É um assistente pessoal Apache-2.0 que lembra entre sessões. Os backends locais são o plugin opcional QwenPaw Local, o Ollama e o LM Studio; provedores na nuvem exigem chave.",
     "quickAnswerTop": {
       "pt": {
         "question": "O QwenPaw roda totalmente em local?",
         "answer": "Pode. Escolha QwenPaw Local, Ollama ou LM Studio como backend de modelos e não são necessários chave de API nem modelo na nuvem; segundo o projeto, os dados ficam no seu computador na implantação local.",
         "bullets": [
+          "A equipe do QwenPaw publica modelos QwenPaw-Flash próprios para tarefas de agente locais.",
           "Licença Apache-2.0; instala-se com pip, um script, Docker ou um app de desktop em beta.",
           "Conecta-se a canais como DingTalk, Lark, WeChat, Discord e Telegram.",
           "O `qwenpaw init` interativo pergunta sobre dados de uso anônimos; `--defaults` os aceita automaticamente."
@@ -1969,8 +2408,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Instalação passo a passo",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2014,10 +2469,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Memória em três camadas: contexto de trabalho ao vivo, histórico completo e uma base de conhecimento pessoal em Markdown, com o ReMe.",
-          "Os modelos QwenPaw-Flash (2B, 4B, 9B, 35B-A3B, 27B) são treinados para tarefas de agente e rodam no runtime QwenPaw Local integrado.",
+          "Os modelos QwenPaw-Flash (2B, 4B, 9B, 35B-A3B, 27B) são treinados para tarefas de agente; rodam com o plugin opcional QwenPaw Local, o Ollama ou o LM Studio.",
           "Skills, plugins e MCP o ampliam; sandbox, tool guard e file guard verificam ações arriscadas.",
-          "A versão 2.3.1 foi lançada em 15 de dezembro de 2026.",
-          "O app de desktop está marcado como Beta e a versão para macOS não é notarizada."
+          "A versão 2.3.1.post1 saiu em 25 de dezembro de 2026.",
+          "O app de desktop é marcado como Beta."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o QwenPaw na prática; as informações vêm do repositório, do site e da documentação do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2052,7 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Documentação do QwenPaw](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "O caminho pip exige Python 3.11 a 3.13. O app de desktop exige Windows 10 ou mais novo ou macOS 14 ou mais novo (Apple Silicon recomendado); o macOS pede confirmação para abrir porque o app não é notarizado. A versão 2.3.1 também traz um `.deb` para Linux. Não encontramos um requisito mínimo fixo de hardware; o modelo executado decide."
+        "note": "O caminho pip exige Python 3.11 a 3.13. O app de desktop exige Windows 10 ou mais novo ou macOS 14 ou mais novo (Apple Silicon); a versão para macOS não é assinada nem notarizada, então é preciso confirmá-la na primeira abertura. As versões também trazem um `.deb` para Linux."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2064,11 +2525,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (25 de dezembro de 2026)"
           },
           {
             "Atributo": "Última atualização",
-            "QwenPaw": "22 de dezembro de 2026"
+            "QwenPaw": "30 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2080,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Modelos locais",
-            "QwenPaw": "QwenPaw Local (llama.cpp), Ollama, LM Studio"
+            "QwenPaw": "QwenPaw Local (plugin llama.cpp), Ollama, LM Studio"
           },
           {
             "Atributo": "Preço",
@@ -2098,7 +2559,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**O QwenPaw (Qwen Personal Agent Workstation) é um assistente pessoal com memória, skills e várias formas de acesso.** Você o usa em um console web, uma interface de terminal, um app de desktop ou apps de chat como DingTalk, Lark, WeChat, Discord, Telegram e iMessage.",
           "Ele pode agendar tarefas recorrentes, processar arquivos PDF, Word, Excel e PowerPoint, pesquisar na web, rodar vários agentes com memória e skills próprias e chamar ferramentas MCP.",
-          "Os modelos vêm do runtime integrado QwenPaw Local, do Ollama, do LM Studio ou de mais de 14 provedores na nuvem; estes exigem uma chave de API."
+          "Os modelos vêm do plugin opcional QwenPaw Local, do Ollama, do LM Studio ou de mais de 14 provedores na nuvem; estes exigem chave de API."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Instalação passo a passo",
+        "content": [
+          "**O caminho mais curto é o pip e depois um modelo.**"
+        ],
+        "numberedItems": [
+          "Instale o Python 3.11 a 3.13 e execute `pip install qwenpaw`.",
+          "Execute `qwenpaw init` e responda às perguntas, inclusive a dos dados de uso anônimos.",
+          "Execute `qwenpaw app` e abra `http://127.0.0.1:8088/`.",
+          "Abra `Settings > Models` e escolha um backend local ou um provedor na nuvem.",
+          "Com um modelo local, defina o tamanho de contexto em pelo menos 32k e envie uma mensagem de teste."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O modelo escolhido determina a memória necessária.**"
+        ],
+        "items": [
+          "**App para Windows:** Windows 10 ou mais novo, x64.",
+          "**App para macOS:** macOS 14 ou mais novo em Apple Silicon; Macs Intel usam a instalação em Python.",
+          "**App para Linux:** Ubuntu 24.04 ou Debian 13 ou mais novo, cerca de 3,5 GB de disco após instalar.",
+          "**Modelos:** QwenPaw-Flash 2B, 4B e 9B têm versões originais, de 4 bits e de 8 bits conforme a VRAM; contexto maior pede mais memória.",
+          "**Aceleração:** o QwenPaw Local usa Metal no Apple Silicon, CUDA se o runtime instalado o incluir e, caso contrário, a CPU."
         ]
       },
       "details": {
@@ -2114,7 +2603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Backend": "QwenPaw Local (llama.cpp)",
-            "Como configurar": "Integrado; clique em Download na interface web; suporta QwenPaw-Flash com recomendações conforme o hardware"
+            "Como configurar": "Plugin oficial: instale em `Settings > Extension`, depois llama.cpp e um modelo; a documentação diz que ainda está em testes"
           },
           {
             "Backend": "Ollama",
@@ -2126,17 +2615,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Tarefa recorrente.** Crie um agendamento em `Control > Cron Jobs`, por exemplo um resumo diário.",
+          "**App de chat.** Conecte Telegram, Discord ou DingTalk e fale com o assistente pelo celular.",
+          "**Arquivos de escritório.** Entregue um PDF, Word ou Excel e faça perguntas sobre ele."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Contexto curto demais.** Segundo a [FAQ](https://qwenpaw.agentscope.io/docs/faq), modelos no Ollama e no LM Studio precisam de pelo menos 32k, senão tarefas de várias etapas e a memória de instruções sofrem.",
+          "**Docker e localhost.** Dentro do contêiner, `localhost` é o próprio contêiner; para o Ollama no host use `http://host.docker.internal:11434`.",
+          "**Porta 8088 ocupada no Windows.** O Hyper-V ou o WSL2 podem reservá-la; inicie com `qwenpaw app --port 8090`.",
+          "**Procurar o QwenPaw Local numa instalação nova.** Ele aparece após instalar o plugin oficial."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Implantado em local, o QwenPaw mantém seus dados no seu computador; provedores na nuvem e canais recebem o que você envia por eles.** A PromptQuorum não inspecionou o tráfego."
+          "**Implantado em local, o QwenPaw mantém seus dados no seu computador; provedores na nuvem e canais recebem o que você envia por eles.**"
         ],
         "items": [
           "O README diz que uma implantação local mantém os dados no seu computador, sem hospedagem de terceiros nem envio de dados.",
           "Durante o `qwenpaw init`, ele envia dados de uso anônimos uma vez por versão: versão do QwenPaw, método de instalação, sistema operacional e versão, versão do Python, arquitetura da CPU e disponibilidade de GPU. O aviso interativo pede seu consentimento; `--defaults` o aceita automaticamente.",
           "Os provedores de modelos na nuvem que você configurar e canais como Discord ou Telegram recebem o conteúdo que você envia por eles.",
-          "O projeto cita sandbox, tool guard, file guard, skill scanner e política de acesso; a PromptQuorum não os testou.",
+          "O projeto cita sandbox, tool guard, file guard, skill scanner e política de acesso.",
           "Plugins e skills podem vir de um marketplace, então verifique o que instala."
         ]
       },
@@ -2202,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O QwenPaw serve a quem quer um assistente pessoal auto-hospedado com memória e muitos canais de chat e se vira com o terminal ou um app de desktop em beta.",
-          "As ressalvas: o app de desktop é Beta, `--defaults` aceita automaticamente os dados de uso anônimos, o hardware necessário depende do modelo e a PromptQuorum não o testou."
+          "As ressalvas: o app de desktop é Beta, o plugin QwenPaw Local ainda está em testes, `--defaults` aceita automaticamente os dados de uso anônimos e o hardware necessário depende do modelo."
         ]
       },
       "sources": {
@@ -2210,9 +2718,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — recursos, instalação, modelos locais, telemetria.",
-          "[Versões](https://github.com/agentscope-ai/QwenPaw/releases) — versão 2.3.1 e arquivos de desktop.",
+          "[Versões](https://github.com/agentscope-ai/QwenPaw/releases) — versão 2.3.1.post1 e arquivos de desktop.",
           "[Site](https://qwenpaw.agentscope.io/) — canais e opções de instalação.",
-          "[Licença](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[Licença](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[Documentação de modelos locais](https://qwenpaw.agentscope.io/docs/models) — plugin QwenPaw Local, Ollama, LM Studio.",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq) e [guia do desktop](https://qwenpaw.agentscope.io/docs/desktop) — solução de problemas e requisitos."
         ]
       },
       "relatedReading": {
@@ -2226,7 +2736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2234,11 +2744,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-ar.webp",
-    "title": "مراجعة QwenPaw: وكيل ذكاء اصطناعي شخصي مع تشغيل محلي",
-    "seoTitle": "مراجعة QwenPaw: وكيل ذكاء اصطناعي محلي بذاكرة ومهارات",
-    "intro": "QwenPaw مساعد ذكاء اصطناعي شخصي مفتوح المصدر من فريق AgentScope. يحتفظ بالذاكرة بين المحادثات، ويتصل بتطبيقات الدردشة مثل Discord وTelegram وDingTalk، ويمكنه تشغيل النماذج محلياً عبر بيئة تشغيل مدمجة أو Ollama أو LM Studio. تغطي هذه المراجعة التثبيت والنماذج المحلية ومعالجة البيانات والبدائل.",
-    "metaDescription": "QwenPaw مساعد ذكاء اصطناعي شخصي برخصة Apache-2.0 بذاكرة ومهارات وقنوات دردشة. نماذج محلية عبر Ollama أو LM Studio مع التثبيت والخصوصية وخيارات التشغيل.",
-    "twitterDescription": "مراجعة QwenPaw: وكيل ذكاء اصطناعي شخصي بذاكرة وتشغيل محلي. المصادر مفحوصة دون اختبار عملي.",
+    "title": "مراجعة QwenPaw: وكيل شخصي بنماذجه المحلية الخاصة",
+    "seoTitle": "مراجعة QwenPaw: وكيل شخصي بنماذجه المحلية الخاصة",
+    "intro": "QwenPaw مساعد ذكاء اصطناعي شخصي مفتوح المصدر من فريق AgentScope. يحتفظ بالذاكرة بين المحادثات ويتصل بتطبيقات مثل Discord وTelegram وDingTalk، ويمكنه تشغيل النماذج محلياً عبر إضافة QwenPaw Local أو Ollama أو LM Studio. تغطي هذه المراجعة التثبيت والنماذج المحلية والتعامل مع البيانات والبدائل.",
+    "metaDescription": "يوفّر QwenPaw نماذج Flash خاصة به مدرّبة على مهام الوكلاء للتشغيل المحلي. التثبيت والعتاد والخلفيات المحلية والبدائل.",
+    "twitterDescription": "يوفّر QwenPaw نماذج Flash خاصة به مدرّبة على مهام الوكلاء للتشغيل المحلي. التثبيت والعتاد والخلفيات المحلية والبدائل.",
     "audience": "من يريد مساعداً شخصياً مستضافاً ذاتياً بذاكرة ووصول عبر تطبيقات الدردشة، ولا يمانع استخدام الطرفية أو تطبيق سطح مكتب تجريبي.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2255,12 +2765,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw مساعد شخصي برخصة Apache-2.0 يعمل على جهازك ويتذكر بين الجلسات ويعمل مع نماذج محلية أو سحابية.** بيئة التشغيل المحلية المدمجة وOllama وLM Studio لا تحتاج مفتاح API، أما مزودو السحابة فيحتاجون. تعتمد هذه المراجعة على المستودع والموقع، لا على اختبار عملي.",
+    "leadAnswerBlock": "**لدى QwenPaw نماذجه الخاصة QwenPaw-Flash، ويقول المشروع إنها مدرّبة على مهام الوكلاء وتعمل على جهازك دون مفتاح API.** وهو مساعد شخصي برخصة Apache-2.0 يتذكر بين الجلسات. الخلفيات المحلية هي إضافة QwenPaw Local الاختيارية وOllama وLM Studio؛ أما مزودو السحابة فيحتاجون مفتاحاً.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل QwenPaw محلياً بالكامل؟",
         "answer": "يمكن ذلك. اختر QwenPaw Local أو Ollama أو LM Studio كخلفية للنماذج فلا تحتاج مفتاح API ولا نموذجاً سحابياً؛ ويقول المشروع إن البيانات تبقى على جهازك عند النشر محلياً.",
         "bullets": [
+          "ينشر فريق QwenPaw نماذج QwenPaw-Flash خاصة به لمهام الوكلاء المحلية.",
           "رخصة Apache-2.0؛ يُثبَّت عبر pip أو سكربت أو Docker أو تطبيق سطح مكتب تجريبي.",
           "يتصل بقنوات مثل DingTalk وLark وWeChat وDiscord وTelegram.",
           "الأمر التفاعلي `qwenpaw init` يسأل عن بيانات الاستخدام المجهولة؛ و`--defaults` يوافق عليها تلقائياً."
@@ -2286,8 +2797,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "الإعداد خطوة بخطوة",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "إعداد النموذج المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2331,10 +2858,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ذاكرة من ثلاث طبقات: سياق العمل الحالي والسجل الكامل وقاعدة معرفة شخصية بصيغة Markdown تعمل بـ ReMe.",
-          "نماذج QwenPaw-Flash (2B و4B و9B و35B-A3B و27B) مدرَّبة على مهام الوكلاء وتعمل على بيئة QwenPaw Local المدمجة.",
+          "نماذج QwenPaw-Flash ‏(2B و4B و9B و35B-A3B و27B) مدرّبة على مهام الوكلاء، وتعمل عبر إضافة QwenPaw Local الاختيارية أو Ollama أو LM Studio.",
           "تتوسع عبر المهارات والإضافات وMCP؛ وتفحص صندوق الحماية وحارس الأدوات وحارس الملفات الإجراءات الخطرة.",
-          "صدر الإصدار 2.3.1 في 15 ديسمبر 2026.",
-          "تطبيق سطح المكتب موسوم بأنه تجريبي، ونسخة macOS غير موثّقة (notarized)."
+          "صدر الإصدار 2.3.1.post1 في 25 ديسمبر 2026.",
+          "تطبيق سطح المكتب موسوم بأنه تجريبي (Beta)."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق QwenPaw عملياً؛ المعلومات مأخوذة من مستودع المشروع وموقعه ووثائقه."
+          }
         ]
       },
       "getIt": {
@@ -2369,7 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[توثيق QwenPaw](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "يتطلب مسار pip إصدار Python من 3.11 إلى 3.13. ويتطلب تطبيق سطح المكتب Windows 10 أو أحدث أو macOS 14 أو أحدث (يُنصح بـ Apple Silicon)؛ ويطلب macOS تأكيد الفتح لأن النسخة غير موثّقة. ويضم الإصدار 2.3.1 أيضاً حزمة `.deb` للينكس. لم نجد حداً أدنى ثابتاً للعتاد؛ فالنموذج الذي تشغّله هو الذي يحدد ذلك."
+        "note": "يتطلب مسار pip إصدار Python من 3.11 إلى 3.13. ويتطلب تطبيق سطح المكتب Windows 10 أو أحدث أو macOS 14 أو أحدث (Apple Silicon)؛ نسخة macOS غير موقّعة وغير موثّقة، لذا تؤكدها عند أول تشغيل. وتضم الإصدارات أيضاً حزمة `.deb` للينكس."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2381,11 +2914,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (25 ديسمبر 2026)"
           },
           {
             "البند": "آخر تحديث",
-            "QwenPaw": "22 ديسمبر 2026"
+            "QwenPaw": "30 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2397,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "النماذج المحلية",
-            "QwenPaw": "QwenPaw Local (llama.cpp) وOllama وLM Studio"
+            "QwenPaw": "QwenPaw Local (إضافة llama.cpp)، Ollama، LM Studio"
           },
           {
             "البند": "السعر",
@@ -2415,7 +2948,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw (Qwen Personal Agent Workstation) مساعد شخصي بذاكرة ومهارات وطرق وصول كثيرة.** تستخدمه في وحدة تحكم ويب أو واجهة طرفية أو تطبيق سطح مكتب أو تطبيقات دردشة مثل DingTalk وLark وWeChat وDiscord وTelegram وiMessage.",
           "يستطيع جدولة مهام متكررة ومعالجة ملفات PDF وWord وExcel وPowerPoint والبحث في الويب وتشغيل عدة وكلاء لكل منهم ذاكرته ومهاراته واستدعاء أدوات MCP.",
-          "تأتي النماذج من بيئة QwenPaw Local المدمجة أو Ollama أو LM Studio أو أكثر من 14 مزوداً سحابياً؛ والمزودون السحابيون يحتاجون مفتاح API."
+          "تأتي النماذج من إضافة QwenPaw Local الاختيارية أو Ollama أو LM Studio أو أكثر من 14 مزوداً سحابياً؛ ويحتاج المزودون السحابيون إلى مفتاح API."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "الإعداد خطوة بخطوة",
+        "content": [
+          "**أقصر طريق هو pip ثم اختيار نموذج.**"
+        ],
+        "numberedItems": [
+          "ثبّت Python من 3.11 إلى 3.13 ثم نفّذ `pip install qwenpaw`.",
+          "نفّذ `qwenpaw init` وأجب عن الأسئلة، ومنها سؤال بيانات الاستخدام المجهولة.",
+          "شغّل `qwenpaw app` وافتح `http://127.0.0.1:8088/`.",
+          "افتح `Settings > Models` واختر خلفية محلية أو مزوداً سحابياً.",
+          "مع النموذج المحلي اضبط طول السياق على 32k على الأقل وأرسل رسالة تجريبية."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**النموذج الذي تختاره يحدد الذاكرة المطلوبة.**"
+        ],
+        "items": [
+          "**تطبيق Windows:** ‏Windows 10 أو أحدث، x64.",
+          "**تطبيق macOS:** ‏macOS 14 أو أحدث على Apple Silicon؛ وأجهزة Mac بمعالج Intel تستخدم تثبيت Python.",
+          "**تطبيق Linux:** ‏Ubuntu 24.04 أو Debian 13 أو أحدث، ونحو 3.5 GB من القرص بعد التثبيت.",
+          "**النماذج:** تتوفر QwenPaw-Flash ‏2B و4B و9B بنسخ أصلية و4 بت و8 بت بحسب ذاكرة VRAM؛ والسياق الأطول يحتاج ذاكرة أكبر.",
+          "**التسريع:** يستخدم QwenPaw Local ‏Metal على Apple Silicon وCUDA إذا تضمنته بيئة التشغيل المثبتة، وإلا فالمعالج."
         ]
       },
       "details": {
@@ -2431,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخلفية": "QwenPaw Local (llama.cpp)",
-            "طريقة الإعداد": "مدمجة؛ اضغط Download في واجهة الويب؛ تدعم QwenPaw-Flash مع توصيات بحسب العتاد"
+            "طريقة الإعداد": "إضافة رسمية: ثبّتها من `Settings > Extension` ثم llama.cpp ونموذجاً؛ وتقول الوثائق إنها ما زالت قيد الاختبار"
           },
           {
             "الخلفية": "Ollama",
@@ -2443,17 +3004,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**مهمة متكررة.** أنشئ مهمة مجدولة في `Control > Cron Jobs`، مثل ملخص يومي.",
+          "**تطبيق دردشة.** اربط Telegram أو Discord أو DingTalk وراسل المساعد من هاتفك.",
+          "**ملفات المكتب.** أعطه ملف PDF أو Word أو Excel واسأل عنه."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**سياق قصير جداً.** تقول [الأسئلة الشائعة](https://qwenpaw.agentscope.io/docs/faq) إن نماذج Ollama وLM Studio تحتاج 32k على الأقل، وإلا تأثرت المهام متعددة الخطوات وتذكّر التعليمات السابقة.",
+          "**Docker وlocalhost.** داخل الحاوية يشير `localhost` إلى الحاوية نفسها؛ للوصول إلى Ollama على المضيف استخدم `http://host.docker.internal:11434`.",
+          "**المنفذ 8088 محجوز في Windows.** قد يحجزه Hyper-V أو WSL2؛ شغّل `qwenpaw app --port 8090`.",
+          "**البحث عن QwenPaw Local في تثبيت جديد.** يظهر بعد تثبيت الإضافة الرسمية."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**عند النشر محلياً يُبقي QwenPaw بياناته على جهازك؛ أما مزودو السحابة والقنوات فيتلقون ما ترسله عبرهم.** لم تفحص PromptQuorum حركة البيانات."
+          "**عند النشر محلياً يُبقي QwenPaw بياناته على جهازك؛ أما مزودو السحابة والقنوات فيتلقون ما ترسله عبرهم.**"
         ],
         "items": [
           "يقول README إن النشر المحلي يُبقي البيانات على جهازك، دون استضافة من طرف ثالث ودون رفع بيانات.",
           "أثناء `qwenpaw init` يرسل بيانات استخدام مجهولة مرة لكل إصدار: إصدار QwenPaw وطريقة التثبيت ونظام التشغيل وإصداره وإصدار Python ومعمارية المعالج وتوفر GPU. ويطلب السؤال التفاعلي موافقتك؛ و`--defaults` يوافق تلقائياً.",
           "مزودو النماذج السحابية الذين تضبطهم وقنوات مثل Discord وTelegram يتلقون المحتوى الذي ترسله عبرهم.",
-          "يذكر المشروع صندوق حماية وحارس أدوات وحارس ملفات وماسح مهارات وسياسة وصول؛ ولم تختبرها PromptQuorum.",
+          "يذكر المشروع صندوق حماية وحارس أدوات وحارس ملفات وماسح مهارات وسياسة وصول.",
           "قد تأتي الإضافات والمهارات من سوق، فتحقق مما تثبّته."
         ]
       },
@@ -2519,7 +3099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب QwenPaw من يريد مساعداً شخصياً مستضافاً ذاتياً بذاكرة وقنوات دردشة كثيرة ولا يمانع استخدام الطرفية أو تطبيق سطح مكتب تجريبي.",
-          "التحفظات: تطبيق سطح المكتب تجريبي، و`--defaults` يوافق تلقائياً على بيانات الاستخدام المجهولة، ومتطلبات العتاد تتبع النموذج، ولم تختبره PromptQuorum."
+          "التحفظات: تطبيق سطح المكتب تجريبي، وإضافة QwenPaw Local ما زالت قيد الاختبار، و`--defaults` يوافق تلقائياً على بيانات الاستخدام المجهولة، ومتطلبات العتاد تتبع النموذج."
         ]
       },
       "sources": {
@@ -2527,9 +3107,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — الميزات وخيارات التثبيت والنماذج المحلية والقياس عن بُعد.",
-          "[الإصدارات](https://github.com/agentscope-ai/QwenPaw/releases) — الإصدار 2.3.1 وملفات سطح المكتب.",
+          "[الإصدارات](https://github.com/agentscope-ai/QwenPaw/releases): الإصدار 2.3.1.post1 وملفات سطح المكتب.",
           "[الموقع](https://qwenpaw.agentscope.io/) — القنوات وخيارات التثبيت.",
-          "[الرخصة](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[الرخصة](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[وثائق النماذج المحلية](https://qwenpaw.agentscope.io/docs/models): إضافة QwenPaw Local وOllama وLM Studio.",
+          "[الأسئلة الشائعة](https://qwenpaw.agentscope.io/docs/faq) و[دليل سطح المكتب](https://qwenpaw.agentscope.io/docs/desktop): حل المشكلات ومتطلبات النظام."
         ]
       },
       "relatedReading": {
@@ -2543,7 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2551,11 +3133,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/qwenpaw-review-hero-ko.webp",
-    "title": "QwenPaw 리뷰: 로컬 런타임을 갖춘 개인 AI 에이전트",
-    "seoTitle": "QwenPaw 리뷰: 기억과 스킬을 갖춘 로컬 AI 에이전트",
-    "intro": "QwenPaw는 AgentScope 팀이 만든 오픈소스 개인 AI 어시스턴트입니다. 대화를 넘나들며 기억을 유지하고, Discord, Telegram, DingTalk 같은 채팅 앱과 연결되며, 내장 런타임, Ollama, LM Studio로 모델을 로컬에서 실행할 수 있습니다. 이 리뷰는 설치, 로컬 모델, 데이터 처리, 대안을 다룹니다.",
-    "metaDescription": "QwenPaw는 기억, 스킬, 채팅 앱 채널을 갖춘 Apache-2.0 개인 AI 어시스턴트입니다. Ollama와 LM Studio 로컬 모델, 설치 방법, 개인정보를 정리했습니다.",
-    "twitterDescription": "QwenPaw 리뷰: 기억과 로컬 런타임을 갖춘 개인 AI 에이전트. 자료를 확인했으며 직접 테스트하지는 않았습니다.",
+    "title": "QwenPaw 리뷰: 자체 로컬 모델을 갖춘 개인 에이전트",
+    "seoTitle": "QwenPaw 리뷰: 자체 로컬 모델을 갖춘 개인 에이전트",
+    "intro": "QwenPaw는 AgentScope 팀의 오픈소스 개인 AI 어시스턴트입니다. 대화를 넘어 기억하고 Discord, Telegram, DingTalk 같은 채팅 앱에 연결되며, QwenPaw Local 플러그인, Ollama, LM Studio로 모델을 로컬에서 실행할 수 있습니다. 이 리뷰는 설치, 로컬 모델, 데이터 처리, 대안을 다룹니다.",
+    "metaDescription": "QwenPaw는 에이전트 작업용으로 학습한 자체 Flash 모델을 로컬에서 쓸 수 있습니다. 설치, 하드웨어, 로컬 백엔드, 대안을 정리했습니다.",
+    "twitterDescription": "QwenPaw는 에이전트 작업용으로 학습한 자체 Flash 모델을 로컬에서 쓸 수 있습니다. 설치, 하드웨어, 로컬 백엔드, 대안을 정리했습니다.",
     "audience": "기억을 가지고 채팅 앱에서도 쓸 수 있는 자체 호스팅 개인 어시스턴트를 원하며, 터미널이나 베타 데스크톱 앱을 다룰 수 있는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2572,12 +3154,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "QwenPaw-Flash"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**QwenPaw는 내 컴퓨터에서 실행되는 Apache-2.0 개인 어시스턴트로, 세션을 넘나들며 기억하고 로컬 모델과 클라우드 모델을 모두 쓸 수 있습니다.** 내장 로컬 런타임, Ollama, LM Studio에는 API 키가 필요 없지만 클라우드 제공업체에는 필요합니다. 이 리뷰는 저장소와 웹사이트를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**QwenPaw에는 자체 QwenPaw-Flash 모델이 있으며, 프로젝트에 따르면 에이전트 작업용으로 학습되어 API 키 없이 내 컴퓨터에서 실행됩니다.** 세션을 넘어 기억하는 Apache-2.0 개인 어시스턴트입니다. 로컬 백엔드는 선택형 QwenPaw Local 플러그인, Ollama, LM Studio이며 클라우드 제공업체에는 키가 필요합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "QwenPaw는 완전히 로컬로 실행됩니까?",
         "answer": "가능합니다. 모델 백엔드로 QwenPaw Local, Ollama, LM Studio 중 하나를 고르면 API 키도 클라우드 모델도 필요 없으며, 프로젝트에 따르면 로컬로 배포할 때 데이터는 내 컴퓨터에 남습니다.",
         "bullets": [
+          "QwenPaw 팀은 로컬 에이전트 작업용 자체 QwenPaw-Flash 모델을 공개합니다.",
           "라이선스는 Apache-2.0이며 pip, 스크립트, Docker, 베타 데스크톱 앱으로 설치합니다.",
           "DingTalk, Lark, WeChat, Discord, Telegram 등의 채널과 연결됩니다.",
           "대화형 `qwenpaw init`은 익명 사용 데이터에 대해 묻고, `--defaults`는 자동으로 동의합니다."
@@ -2603,8 +3186,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "단계별 설정",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "로컬 모델 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2648,10 +3247,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "3계층 기억: 작업 중 맥락, 전체 기록, ReMe 기반의 Markdown 개인 지식 베이스입니다.",
-          "QwenPaw-Flash 모델(2B, 4B, 9B, 35B-A3B, 27B)은 에이전트 작업용으로 학습되었고 내장 QwenPaw Local 런타임에서 실행됩니다.",
+          "QwenPaw-Flash 모델(2B, 4B, 9B, 35B-A3B, 27B)은 에이전트 작업용으로 학습되었으며, 선택형 QwenPaw Local 플러그인, Ollama, LM Studio로 실행합니다.",
           "스킬, 플러그인, MCP로 확장하며, 샌드박스·도구 가드·파일 가드가 위험한 동작을 점검합니다.",
-          "버전 2.3.1은 2026년 12월 15일에 공개되었습니다.",
-          "데스크톱 앱은 베타로 표시되어 있고 macOS 빌드는 공증되지 않았습니다."
+          "버전 2.3.1.post1은 2026년 12월 25일에 출시되었습니다.",
+          "데스크톱 앱은 베타로 표시되어 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 QwenPaw를 직접 테스트하지 않았으며, 내용은 프로젝트의 저장소, 웹사이트, 문서에 근거합니다."
+          }
         ]
       },
       "getIt": {
@@ -2686,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[QwenPaw 문서](https://qwenpaw.agentscope.io/docs)"
           }
         ],
-        "note": "pip 방식에는 Python 3.11~3.13이 필요합니다. 데스크톱 앱은 Windows 10 이상 또는 macOS 14 이상(Apple Silicon 권장)이 필요하며, macOS 빌드는 공증되지 않아 열 때 확인을 요구합니다. 2.3.1 릴리스에는 Linux용 `.deb`도 있습니다. 고정된 최소 하드웨어 사양은 찾지 못했으며 실행하는 모델에 따라 달라집니다."
+        "note": "pip 방식에는 Python 3.11~3.13이 필요합니다. 데스크톱 앱은 Windows 10 이상 또는 macOS 14 이상(Apple Silicon)이 필요하며, macOS 빌드는 서명·공증되지 않아 첫 실행 때 직접 허용해야 합니다. 릴리스에는 Linux용 `.deb`도 있습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2698,11 +3303,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "QwenPaw": "2.3.1"
+            "QwenPaw": "2.3.1.post1 (2026년 12월 25일)"
           },
           {
             "항목": "최근 업데이트",
-            "QwenPaw": "2026년 12월 22일"
+            "QwenPaw": "2026년 12월 30일"
           },
           {
             "항목": "라이선스",
@@ -2714,7 +3319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "로컬 모델",
-            "QwenPaw": "QwenPaw Local(llama.cpp), Ollama, LM Studio"
+            "QwenPaw": "QwenPaw Local(llama.cpp 플러그인), Ollama, LM Studio"
           },
           {
             "항목": "가격",
@@ -2732,7 +3337,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**QwenPaw(Qwen Personal Agent Workstation)는 기억과 스킬을 갖추고 다양한 경로로 접근할 수 있는 개인 어시스턴트입니다.** 웹 콘솔, 터미널 UI, 데스크톱 앱, DingTalk·Lark·WeChat·Discord·Telegram·iMessage 같은 채팅 앱에서 쓸 수 있습니다.",
           "반복 작업 예약, PDF·Word·Excel·PowerPoint 파일 처리, 웹 검색, 기억과 스킬이 각각 따로인 여러 에이전트 운영, MCP 도구 호출을 할 수 있습니다.",
-          "모델은 내장 QwenPaw Local 런타임, Ollama, LM Studio 또는 14곳 이상의 클라우드 제공업체에서 가져옵니다. 클라우드에는 API 키가 필요합니다."
+          "모델은 선택형 QwenPaw Local 플러그인, Ollama, LM Studio 또는 14곳이 넘는 클라우드 제공업체에서 가져오며, 클라우드에는 API 키가 필요합니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "단계별 설정",
+        "content": [
+          "**가장 빠른 방법은 pip로 설치한 뒤 모델을 고르는 것입니다.**"
+        ],
+        "numberedItems": [
+          "Python 3.11~3.13을 설치하고 `pip install qwenpaw`를 실행합니다.",
+          "`qwenpaw init`을 실행해 익명 사용 데이터 항목을 포함한 질문에 답합니다.",
+          "`qwenpaw app`을 실행하고 `http://127.0.0.1:8088/`을 엽니다.",
+          "`Settings > Models`에서 로컬 백엔드나 클라우드 제공업체를 고릅니다.",
+          "로컬 모델은 컨텍스트 길이를 32k 이상으로 설정하고 테스트 메시지를 보냅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**필요한 메모리는 선택한 모델이 결정합니다.**"
+        ],
+        "items": [
+          "**Windows 앱:** Windows 10 이상, x64.",
+          "**macOS 앱:** Apple Silicon의 macOS 14 이상. Intel Mac은 Python 설치를 사용합니다.",
+          "**Linux 앱:** Ubuntu 24.04 또는 Debian 13 이상, 설치 후 디스크 약 3.5 GB.",
+          "**모델:** QwenPaw-Flash 2B, 4B, 9B는 원본, 4비트, 8비트 버전이 있어 VRAM에 맞춰 고를 수 있습니다. 컨텍스트가 길수록 메모리가 더 필요합니다.",
+          "**가속:** QwenPaw Local은 Apple Silicon에서는 Metal, 설치한 런타임에 포함된 경우 CUDA, 그 외에는 CPU를 사용합니다."
         ]
       },
       "details": {
@@ -2748,7 +3381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "백엔드": "QwenPaw Local(llama.cpp)",
-            "설정 방법": "내장. 웹 UI에서 Download 클릭. QwenPaw-Flash를 지원하며 하드웨어에 맞춘 추천 제공"
+            "설정 방법": "공식 플러그인: `Settings > Extension`에서 설치한 뒤 llama.cpp와 모델 추가. 문서상 아직 테스트 단계"
           },
           {
             "백엔드": "Ollama",
@@ -2760,17 +3393,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**반복 작업.** `Control > Cron Jobs`에서 매일 요약 같은 예약 작업을 만듭니다.",
+          "**채팅 앱.** Telegram, Discord, DingTalk를 연결해 휴대전화에서 어시스턴트에게 메시지를 보냅니다.",
+          "**오피스 파일.** PDF, Word, Excel 파일을 주고 내용을 묻습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**컨텍스트가 너무 짧음.** [FAQ](https://qwenpaw.agentscope.io/docs/faq)에 따르면 Ollama와 LM Studio 모델은 32k 이상이 필요하며, 부족하면 여러 단계 작업과 이전 지시 기억이 나빠집니다.",
+          "**Docker와 localhost.** 컨테이너 안의 `localhost`는 컨테이너 자신입니다. 호스트의 Ollama에는 `http://host.docker.internal:11434`를 사용합니다.",
+          "**Windows에서 8088 포트가 막힘.** Hyper-V나 WSL2가 예약할 수 있습니다. `qwenpaw app --port 8090`으로 시작합니다.",
+          "**새로 설치한 뒤 QwenPaw Local이 안 보임.** 공식 플러그인을 설치하면 나타납니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**로컬로 배포하면 QwenPaw의 데이터는 내 컴퓨터에 남지만, 클라우드 제공업체와 채널은 그곳으로 보낸 내용을 받습니다.** PromptQuorum은 트래픽을 검사하지 않았습니다."
+          "**로컬로 배포하면 QwenPaw의 데이터는 내 컴퓨터에 남지만, 클라우드 제공업체와 채널은 그곳으로 보낸 내용을 받습니다.**"
         ],
         "items": [
           "README는 로컬 배포 시 데이터가 내 기기에 남고 제3자 호스팅도 데이터 업로드도 없다고 설명합니다.",
           "`qwenpaw init` 중 버전마다 한 번 익명 사용 데이터를 전송합니다. QwenPaw 버전, 설치 방법, OS와 버전, Python 버전, CPU 아키텍처, GPU 유무입니다. 대화형 프롬프트에서는 동의 여부를 묻고, `--defaults`는 자동으로 동의합니다.",
           "설정한 클라우드 모델 제공업체와 Discord, Telegram 같은 채널은 그곳으로 보낸 내용을 받습니다.",
-          "프로젝트는 샌드박스, 도구 가드, 파일 가드, 스킬 스캐너, 접근 정책을 내세우지만 PromptQuorum은 이를 테스트하지 않았습니다.",
+          "프로젝트는 샌드박스, 도구 가드, 파일 가드, 스킬 스캐너, 접근 정책을 내세웁니다.",
           "플러그인과 스킬은 마켓플레이스에서 올 수 있으므로 설치하는 내용을 확인하십시오."
         ]
       },
@@ -2836,7 +3488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "QwenPaw는 기억과 다양한 채팅 채널을 갖춘 자체 호스팅 개인 어시스턴트를 원하며 터미널이나 베타 데스크톱 앱을 다룰 수 있는 사람에게 맞습니다.",
-          "유의할 점: 데스크톱 앱이 베타이고, `--defaults`가 익명 사용 데이터에 자동으로 동의하며, 필요한 하드웨어는 모델에 달렸고, PromptQuorum이 직접 테스트하지 않았다는 것입니다."
+          "유의할 점: 데스크톱 앱이 베타이고, QwenPaw Local 플러그인이 아직 테스트 단계이며, `--defaults`가 익명 사용 데이터에 자동으로 동의하고, 필요한 하드웨어는 모델에 달렸습니다."
         ]
       },
       "sources": {
@@ -2844,9 +3496,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[README](https://github.com/agentscope-ai/QwenPaw#readme) — 기능, 설치 방법, 로컬 모델, 텔레메트리.",
-          "[릴리스](https://github.com/agentscope-ai/QwenPaw/releases) — 버전 2.3.1과 데스크톱 파일.",
+          "[릴리스](https://github.com/agentscope-ai/QwenPaw/releases): 버전 2.3.1.post1과 데스크톱 파일.",
           "[웹사이트](https://qwenpaw.agentscope.io/) — 채널과 설치 방법.",
-          "[라이선스](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0."
+          "[라이선스](https://github.com/agentscope-ai/QwenPaw/blob/main/LICENSE) — Apache-2.0.",
+          "[로컬 모델 문서](https://qwenpaw.agentscope.io/docs/models): QwenPaw Local 플러그인, Ollama, LM Studio.",
+          "[FAQ](https://qwenpaw.agentscope.io/docs/faq)와 [데스크톱 가이드](https://qwenpaw.agentscope.io/docs/desktop): 문제 해결과 시스템 요구 사항."
         ]
       },
       "relatedReading": {
@@ -2859,5 +3513,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-en.webp",
-    "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
-    "seoTitle": "DocsGPT Review: Self-Hosted Document AI with Ollama",
+    "title": "DocsGPT Review: Free Document AI With SSO and Team Quotas",
+    "seoTitle": "DocsGPT Review: MIT Document AI With SSO and Teams",
     "intro": "DocsGPT is an open-source platform that answers questions about your documents with citations and runs AI agents. You can host it yourself and point it at a local model. This review covers installation, the local setup, what goes online and what to compare.",
-    "metaDescription": "DocsGPT is an MIT-licensed, self-hosted platform for document answers with citations and agents. Local setup with Ollama, data flow and prices.",
-    "twitterDescription": "DocsGPT review: self-hosted document AI with an optional local model. Sources checked, not hands-on tested.",
+    "metaDescription": "DocsGPT review: the MIT-licensed self-host includes SSO, teams and quotas, per the project. Answers with citations, local setup with Ollama, prices.",
+    "twitterDescription": "DocsGPT review: the MIT-licensed self-host includes SSO, teams and quotas, per the project. Answers with citations, local setup with Ollama, prices.",
     "audience": "Self-hosters and teams who want answers from their own documents and can run Docker or a terminal installer.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -37,12 +37,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT is a self-hostable platform that answers questions about your documents with citations and runs agents, with local or cloud models.** The installer default is a hosted model, so change it if documents must stay local. This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**DocsGPT gives you document answers with citations, agents and, per the project, SSO, teams and quotas, all in the MIT-licensed code you host yourself.** It runs with local or cloud models; the installer's default is a hosted model, so change it if documents must stay local.",
     "quickAnswerTop": {
       "en": {
         "question": "Does DocsGPT run fully locally?",
         "answer": "It can. Choose a local engine such as Ollama or vLLM instead of the default, which is the hosted DocsGPT public API.",
         "bullets": [
+          "What stands out: the project says SSO, teams and quotas are part of the MIT-licensed code.",
           "MIT licence, free to self-host; DocsGPT Cloud costs $20 per seat a month.",
           "Installers for macOS, Linux and Windows, plus Docker Compose.",
           "A version check runs by default and can be switched off."
@@ -56,10 +57,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Get DocsGPT",
-        "anchor": "get-it"
-      },
-      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -68,8 +65,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "Get DocsGPT",
+        "anchor": "get-it"
+      },
+      {
+        "label": "How to Set Up DocsGPT",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Local Model Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -117,6 +138,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Includes agents, a visual workflow builder, MCP support and an OpenAI-compatible API.",
           "Version 1.3.0 was released on 17 December 2026.",
           "An air-gapped setup is documented."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "This review is based on the DocsGPT repository, documentation, pricing and privacy pages; PromptQuorum has not tested DocsGPT hands-on."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "At a Glance",
+        "columns": [
+          "Attribute",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "Attribute": "Version",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "Attribute": "Latest release",
+            "DocsGPT": "1.3.0, 17 December 2026"
+          },
+          {
+            "Attribute": "Licence",
+            "DocsGPT": "MIT"
+          },
+          {
+            "Attribute": "Platform",
+            "DocsGPT": "macOS, Linux, Windows; Docker"
+          },
+          {
+            "Attribute": "Local models",
+            "DocsGPT": "Ollama, vLLM, llama.cpp and other OpenAI-compatible servers"
+          },
+          {
+            "Attribute": "Price",
+            "DocsGPT": "Self-host free; Cloud $20 per seat a month"
+          },
+          {
+            "Attribute": "Company",
+            "DocsGPT": "ARC53 LTD, Scotland"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "What DocsGPT Does",
+        "content": [
+          "**DocsGPT indexes your files and sources, then answers from them and shows citations.** Agents can also call tools, run schedules and work through workflows.",
+          "The default vector store is FAISS; pgvector, Qdrant, Elasticsearch, Milvus and MongoDB Atlas are also listed.",
+          "After installation the app is reachable at `http://localhost:7091`."
         ]
       },
       "getIt": {
@@ -151,53 +225,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Pricing page](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "The Docker route needs Docker Compose 2.24 or newer. A general minimum hardware specification was not found on the pages."
+        "note": "The Docker route needs Docker Compose 2.24 or newer. The project's pages listed under Sources state no general minimum hardware."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "At a Glance",
-        "columns": [
-          "Attribute",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up DocsGPT",
+        "content": [
+          "**The order follows the project's quickstart.**"
         ],
-        "rows": [
-          {
-            "Attribute": "Version",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "Attribute": "Last updated",
-            "DocsGPT": "18 December 2026"
-          },
-          {
-            "Attribute": "Licence",
-            "DocsGPT": "MIT"
-          },
-          {
-            "Attribute": "Platform",
-            "DocsGPT": "macOS, Linux, Windows; Docker"
-          },
-          {
-            "Attribute": "Local models",
-            "DocsGPT": "Ollama, vLLM, llama.cpp and other OpenAI-compatible servers"
-          },
-          {
-            "Attribute": "Price",
-            "DocsGPT": "Self-host free; Cloud $20 per seat a month"
-          },
-          {
-            "Attribute": "Company",
-            "DocsGPT": "ARC53 LTD, Scotland"
-          }
+        "numberedItems": [
+          "Install Docker with Compose 2.24 or newer (Docker Desktop or OrbStack on macOS); on Linux the installer offers to install it.",
+          "Read the install script first if you want to: download it from docs.ac/install, then run it.",
+          "Run `curl -fsSL https://docs.ac/install | bash` (macOS, Linux) or `irm https://docs.ac/install.ps1 | iex` (Windows PowerShell).",
+          "Answer the two questions from `docsgpt up`: who can reach it (this computer, your network, or a domain with HTTPS) and which model provider.",
+          "For local use choose an OpenAI-compatible server such as Ollama or vLLM instead of the hosted default.",
+          "Open `http://localhost:7091`, add your documents and ask a question."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "What DocsGPT Does",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
         "content": [
-          "**DocsGPT indexes your files and sources, then answers from them and shows citations.** Agents can also call tools, run schedules and work through workflows.",
-          "The default vector store is FAISS; pgvector, Qdrant, Elasticsearch, Milvus and MongoDB Atlas are also listed.",
-          "After installation the app is reachable at `http://localhost:7091`."
+          "**Hardware needs depend mostly on the model you run.**"
+        ],
+        "items": [
+          "**DocsGPT itself:** runs in Docker with Compose 2.24 or newer.",
+          "**Model server:** your own engine (for example Ollama) decides how much RAM or video memory you need.",
+          "**Minimum specification:** the quickstart and local inference pages state none."
         ]
       },
       "details": {
@@ -233,14 +287,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Engine",
+          "Default base URL"
+        ],
+        "rows": [
+          {
+            "Engine": "Ollama",
+            "Default base URL": "`http://localhost:11434/v1`"
+          },
+          {
+            "Engine": "llama.cpp server",
+            "Default base URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "Engine": "vLLM",
+            "Default base URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "Engine": "SGLang",
+            "Default base URL": "`http://localhost:30000/v1`"
+          },
+          {
+            "Engine": "TGI",
+            "Default base URL": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "Set `LLM_PROVIDER=openai`; with Docker, replace `localhost` with `host.docker.internal`, per the [local inference docs](https://docs.docsgpt.cloud/Models/local-inference)."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Answers from a manual.** Upload PDFs and ask questions; the answers cite their source documents.",
+          "**A support widget.** Publish an agent on your site with the chat widget.",
+          "**Use it from code.** Point an OpenAI SDK at the `/v1` endpoint, or let an MCP client such as Claude or Cursor search your agent's knowledge."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Keeping the default model for private files.** The installer default is the hosted DocsGPT public API.",
+          "**Leaving `LLM_NAME` empty.** With your own server, DocsGPT registers only the models named there, per the docs.",
+          "**No background worker.** The [troubleshooting page](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx) says most \"nothing happens\" problems, such as stuck uploads, start there.",
+          "**Skipping the built-in check.** Run `docsgpt doctor` first when something misbehaves."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Self-hosting keeps data on your side only if the model is local too.** PromptQuorum did not inspect the traffic."
+          "**Self-hosting keeps data on your side only if the model is local too.**"
         ],
         "items": [
-          "The installer offers the hosted DocsGPT public API as the default model provider; the pages read do not say what that endpoint stores.",
+          "The installer offers the hosted DocsGPT public API as the default model provider; the project pages listed under Sources do not say what that endpoint stores.",
           "According to the docs, the version check sends the version, a random instance id, the Python version and the platform to an Arc53 server, at worker start and every 7 hours.",
           "Cloud model providers, if you configure them, receive your questions and the passages sent with them.",
           "Arc53 states in its privacy policy that it processes no data when you run DocsGPT on your own infrastructure.",
@@ -334,9 +438,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://www.docsgpt.cloud",
+    "nugget": {
+      "angle": "SSO, teams and quotas in the MIT-licensed self-host",
+      "fact": "The README says everything, including SSO, teams and quotas, is MIT licensed.",
+      "sourceUrl": "https://github.com/arc53/DocsGPT",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -344,11 +455,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-de.webp",
-    "title": "DocsGPT Test: Selbst gehostete Dokumenten-KI",
-    "seoTitle": "DocsGPT Test: Dokumenten-KI selbst hosten mit Ollama",
+    "title": "DocsGPT Rezension: Dokumenten-KI mit SSO und Team-Kontingenten",
+    "seoTitle": "DocsGPT Rezension: MIT-Dokumenten-KI mit SSO und Teams",
     "intro": "DocsGPT ist eine Open-Source-Plattform, die Fragen zu Ihren Dokumenten mit Quellenangaben beantwortet und KI-Agenten ausführt. Sie können sie selbst hosten und mit einem lokalen Modell verbinden. Dieser Test zeigt Installation, lokale Einrichtung, Datenverkehr und Alternativen.",
-    "metaDescription": "DocsGPT ist eine selbst hostbare MIT-Plattform für Dokumentenantworten mit Quellen und Agenten. Lokales Setup mit Ollama, Datenfluss und Preise.",
-    "twitterDescription": "DocsGPT im Test: selbst gehostete Dokumenten-KI mit optional lokalem Modell. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "DocsGPT Rezension: Das MIT-lizenzierte Selbsthosting enthält laut Projekt SSO, Teams und Kontingente. Antworten mit Quellen, Ollama-Setup, Preise.",
+    "twitterDescription": "DocsGPT Rezension: Das MIT-lizenzierte Selbsthosting enthält laut Projekt SSO, Teams und Kontingente. Antworten mit Quellen, Ollama-Setup, Preise.",
     "audience": "Selbsthoster und Teams, die Antworten aus eigenen Dokumenten wollen und Docker oder einen Terminal-Installer nutzen können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -366,12 +477,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT ist eine selbst hostbare Plattform, die Fragen zu Ihren Dokumenten mit Quellenangaben beantwortet und Agenten ausführt, mit lokalen oder Cloud-Modellen.** Voreingestellt ist im Installer ein gehostetes Modell; ändern Sie das, wenn Dokumente lokal bleiben müssen. Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**DocsGPT liefert Antworten zu Ihren Dokumenten mit Quellenangaben, Agenten und laut Projekt auch SSO, Teams und Kontingente, alles im MIT-lizenzierten Code, den Sie selbst hosten.** Es läuft mit lokalen oder Cloud-Modellen; voreingestellt ist im Installer ein gehostetes Modell, ändern Sie das, wenn Dokumente lokal bleiben müssen.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft DocsGPT vollständig lokal?",
         "answer": "Das ist möglich. Wählen Sie eine lokale Engine wie Ollama oder vLLM statt der Voreinstellung, der gehosteten DocsGPT Public API.",
         "bullets": [
+          "Besonderheit: Laut Projekt gehören SSO, Teams und Kontingente zum MIT-lizenzierten Code.",
           "MIT-Lizenz, Selbsthosting kostenlos; DocsGPT Cloud kostet 20 USD pro Nutzer und Monat.",
           "Installer für macOS, Linux und Windows, außerdem Docker Compose.",
           "Eine Versionsprüfung ist standardmäßig aktiv und lässt sich abschalten."
@@ -385,10 +497,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "DocsGPT holen",
-        "anchor": "get-it"
-      },
-      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -397,8 +505,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "DocsGPT holen",
+        "anchor": "get-it"
+      },
+      {
+        "label": "DocsGPT einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Lokales Modell einrichten",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -446,6 +578,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bietet Agenten, einen visuellen Workflow-Editor, MCP und eine OpenAI-kompatible API.",
           "Version 1.3.0 erschien am 17. Dezember 2026.",
           "Ein Betrieb ohne Internet ist dokumentiert."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Diese Rezension stützt sich auf Repository, Dokumentation, Preis- und Datenschutzseiten von DocsGPT; PromptQuorum hat DocsGPT nicht selbst getestet."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "Auf einen Blick",
+        "columns": [
+          "Merkmal",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "Merkmal": "Version",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "Merkmal": "Neuestes Release",
+            "DocsGPT": "1.3.0, 17. Dezember 2026"
+          },
+          {
+            "Merkmal": "Lizenz",
+            "DocsGPT": "MIT"
+          },
+          {
+            "Merkmal": "Plattform",
+            "DocsGPT": "macOS, Linux, Windows; Docker"
+          },
+          {
+            "Merkmal": "Lokale Modelle",
+            "DocsGPT": "Ollama, vLLM, llama.cpp und weitere OpenAI-kompatible Server"
+          },
+          {
+            "Merkmal": "Preis",
+            "DocsGPT": "Selbsthosting kostenlos; Cloud 20 USD pro Nutzer und Monat"
+          },
+          {
+            "Merkmal": "Firma",
+            "DocsGPT": "ARC53 LTD, Schottland"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "Was DocsGPT macht",
+        "content": [
+          "**DocsGPT indexiert Ihre Dateien und Quellen, antwortet daraus und zeigt Belege.** Agenten können außerdem Werkzeuge aufrufen, nach Zeitplan laufen und Workflows abarbeiten.",
+          "Standard-Vektorspeicher ist FAISS; genannt werden auch pgvector, Qdrant, Elasticsearch, Milvus und MongoDB Atlas.",
+          "Nach der Installation ist die App unter `http://localhost:7091` erreichbar."
         ]
       },
       "getIt": {
@@ -480,53 +665,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Preisseite](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "Der Docker-Weg braucht Docker Compose 2.24 oder neuer. Eine allgemeine Mindestanforderung an die Hardware war auf den am 18. Dezember 2026 gelesenen Seiten nicht zu finden."
+        "note": "Der Docker-Weg braucht Docker Compose 2.24 oder neuer. Die unter Quellen genannten Seiten nennen keine allgemeine Mindestanforderung an die Hardware."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "Auf einen Blick",
-        "columns": [
-          "Merkmal",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "DocsGPT einrichten",
+        "content": [
+          "**Die Reihenfolge folgt dem Quickstart des Projekts.**"
         ],
-        "rows": [
-          {
-            "Merkmal": "Version",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "Merkmal": "Letztes Update",
-            "DocsGPT": "18. Dezember 2026"
-          },
-          {
-            "Merkmal": "Lizenz",
-            "DocsGPT": "MIT"
-          },
-          {
-            "Merkmal": "Plattform",
-            "DocsGPT": "macOS, Linux, Windows; Docker"
-          },
-          {
-            "Merkmal": "Lokale Modelle",
-            "DocsGPT": "Ollama, vLLM, llama.cpp und weitere OpenAI-kompatible Server"
-          },
-          {
-            "Merkmal": "Preis",
-            "DocsGPT": "Selbsthosting kostenlos; Cloud 20 USD pro Nutzer und Monat"
-          },
-          {
-            "Merkmal": "Firma",
-            "DocsGPT": "ARC53 LTD, Schottland"
-          }
+        "numberedItems": [
+          "Docker mit Compose 2.24 oder neuer installieren (unter macOS Docker Desktop oder OrbStack); unter Linux bietet der Installer die Installation an.",
+          "Wer das Skript vorher lesen will: von docs.ac/install herunterladen und dann ausführen.",
+          "`curl -fsSL https://docs.ac/install | bash` (macOS, Linux) oder `irm https://docs.ac/install.ps1 | iex` (Windows PowerShell) ausführen.",
+          "Die zwei Fragen von `docsgpt up` beantworten: wer zugreifen darf (dieser Rechner, Netzwerk oder Domain mit HTTPS) und welcher Modellanbieter.",
+          "Für lokalen Betrieb statt des gehosteten Standards einen OpenAI-kompatiblen Server wie Ollama oder vLLM wählen.",
+          "`http://localhost:7091` öffnen, Dokumente hinzufügen und eine Frage stellen."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "Was DocsGPT macht",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
         "content": [
-          "**DocsGPT indexiert Ihre Dateien und Quellen, antwortet daraus und zeigt Belege.** Agenten können außerdem Werkzeuge aufrufen, nach Zeitplan laufen und Workflows abarbeiten.",
-          "Standard-Vektorspeicher ist FAISS; genannt werden auch pgvector, Qdrant, Elasticsearch, Milvus und MongoDB Atlas.",
-          "Nach der Installation ist die App unter `http://localhost:7091` erreichbar."
+          "**Der Bedarf hängt vor allem vom Modell ab, das Sie ausführen.**"
+        ],
+        "items": [
+          "**DocsGPT selbst:** läuft in Docker mit Compose 2.24 oder neuer.",
+          "**Modellserver:** Ihre eigene Engine (etwa Ollama) bestimmt den Bedarf an RAM oder Grafikspeicher.",
+          "**Mindestausstattung:** Quickstart und Seite zur lokalen Inferenz nennen keine."
         ]
       },
       "details": {
@@ -562,14 +727,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "Engine",
+          "Standard-Basis-URL"
+        ],
+        "rows": [
+          {
+            "Engine": "Ollama",
+            "Standard-Basis-URL": "`http://localhost:11434/v1`"
+          },
+          {
+            "Engine": "llama.cpp-Server",
+            "Standard-Basis-URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "Engine": "vLLM",
+            "Standard-Basis-URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "Engine": "SGLang",
+            "Standard-Basis-URL": "`http://localhost:30000/v1`"
+          },
+          {
+            "Engine": "TGI",
+            "Standard-Basis-URL": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "`LLM_PROVIDER=openai` setzen; mit Docker `localhost` durch `host.docker.internal` ersetzen, laut [Doku zur lokalen Inferenz](https://docs.docsgpt.cloud/Models/local-inference)."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Antworten aus einem Handbuch.** PDFs hochladen und fragen; die Antworten nennen ihre Quelldokumente.",
+          "**Ein Support-Widget.** Einen Agenten mit dem Chat-Widget auf der eigenen Website einbinden.",
+          "**Aus Code nutzen.** Ein OpenAI-SDK auf den Endpunkt `/v1` richten oder einen MCP-Client wie Claude oder Cursor das Wissen des Agenten durchsuchen lassen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Das Standardmodell für private Dateien behalten.** Voreingestellt ist die gehostete DocsGPT Public API.",
+          "**`LLM_NAME` leer lassen.** Beim eigenen Server registriert DocsGPT laut Doku nur die dort genannten Modelle.",
+          "**Kein Hintergrund-Worker.** Laut [Fehlerbehebung](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx) beginnen die meisten „Es passiert nichts“-Probleme wie hängende Uploads dort.",
+          "**Die eingebaute Prüfung auslassen.** Bei Störungen zuerst `docsgpt doctor` ausführen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Selbsthosting hält Daten nur dann bei Ihnen, wenn auch das Modell lokal läuft.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Selbsthosting hält Daten nur dann bei Ihnen, wenn auch das Modell lokal läuft.**"
         ],
         "items": [
-          "Der Installer schlägt die gehostete DocsGPT Public API als Modellanbieter vor; die gelesenen Seiten sagen nicht, was dieser Dienst speichert.",
+          "Der Installer schlägt die gehostete DocsGPT Public API als Modellanbieter vor; die unter Quellen genannten Seiten sagen nicht, was dieser Dienst speichert.",
           "Laut Doku sendet die Versionsprüfung Version, zufällige Instanz-ID, Python-Version und Plattform an einen Server von Arc53, beim Start des Workers und alle 7 Stunden.",
           "Konfigurierte Cloud-Modellanbieter erhalten Ihre Fragen und die mitgesendeten Textstellen.",
           "Laut Datenschutzerklärung verarbeitet Arc53 keine Daten, wenn Sie DocsGPT auf eigener Infrastruktur betreiben.",
@@ -665,7 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -673,11 +888,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-es.webp",
-    "title": "DocsGPT: IA de documentos autoalojada, análisis",
-    "seoTitle": "DocsGPT: IA para documentos autoalojada con Ollama",
+    "title": "Reseña de DocsGPT: IA documental con SSO y cuotas por equipo",
+    "seoTitle": "DocsGPT reseña: IA documental MIT con SSO y equipos",
     "intro": "DocsGPT es una plataforma de código abierto que responde preguntas sobre tus documentos con citas y ejecuta agentes de IA. Puedes alojarla tú mismo y conectarla a un modelo local. Este análisis cubre la instalación, la configuración local, lo que sale a internet y las alternativas.",
-    "metaDescription": "DocsGPT es una plataforma MIT autoalojada para responder sobre documentos con citas y usar agentes. Configuración con Ollama, datos y precios.",
-    "twitterDescription": "DocsGPT: IA de documentos autoalojada con modelo local opcional. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Reseña de DocsGPT: el autoalojamiento con licencia MIT incluye, según el proyecto, SSO, equipos y cuotas. Citas, configuración con Ollama y precios.",
+    "twitterDescription": "Reseña de DocsGPT: el autoalojamiento con licencia MIT incluye, según el proyecto, SSO, equipos y cuotas. Citas, configuración con Ollama y precios.",
     "audience": "Usuarios que autoalojan y equipos que quieren respuestas de sus propios documentos y saben usar Docker o un instalador de terminal.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -695,12 +910,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT es una plataforma autoalojable que responde sobre tus documentos con citas y ejecuta agentes, con modelos locales o en la nube.** El instalador propone por defecto un modelo alojado; cámbialo si los documentos deben quedarse en local. Este análisis se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**DocsGPT responde sobre tus documentos con citas, ofrece agentes y, según el proyecto, SSO, equipos y cuotas, todo en el código con licencia MIT que alojas tú.** Funciona con modelos locales o en la nube; el instalador propone por defecto un modelo alojado, cámbialo si los documentos deben quedarse en local.",
     "quickAnswerTop": {
       "es": {
         "question": "¿DocsGPT funciona totalmente en local?",
         "answer": "Puede hacerlo. Elige un motor local como Ollama o vLLM en lugar de la opción por defecto, la API pública alojada de DocsGPT.",
         "bullets": [
+          "Lo que destaca: según el proyecto, SSO, equipos y cuotas forman parte del código con licencia MIT.",
           "Licencia MIT, gratis si lo alojas; DocsGPT Cloud cuesta 20 USD por usuario al mes.",
           "Instaladores para macOS, Linux y Windows, además de Docker Compose.",
           "Hay una comprobación de versión activa por defecto que se puede desactivar."
@@ -714,10 +930,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Obtener DocsGPT",
-        "anchor": "get-it"
-      },
-      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -726,8 +938,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "Obtener DocsGPT",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Cómo configurar DocsGPT",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -775,6 +1011,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Incluye agentes, editor visual de flujos, MCP y una API compatible con OpenAI.",
           "La versión 1.3.0 salió el 17 de diciembre de 2026.",
           "Está documentado el uso sin conexión a internet."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Esta reseña se basa en el repositorio, la documentación y las páginas de precios y privacidad de DocsGPT; PromptQuorum no ha probado DocsGPT de forma práctica."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "De un vistazo",
+        "columns": [
+          "Atributo",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "Atributo": "Versión",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "Atributo": "Última versión",
+            "DocsGPT": "1.3.0, 17 de diciembre de 2026"
+          },
+          {
+            "Atributo": "Licencia",
+            "DocsGPT": "MIT"
+          },
+          {
+            "Atributo": "Plataforma",
+            "DocsGPT": "macOS, Linux, Windows; Docker"
+          },
+          {
+            "Atributo": "Modelos locales",
+            "DocsGPT": "Ollama, vLLM, llama.cpp y otros servidores compatibles con OpenAI"
+          },
+          {
+            "Atributo": "Precio",
+            "DocsGPT": "Autoalojado gratis; Cloud 20 USD por usuario al mes"
+          },
+          {
+            "Atributo": "Empresa",
+            "DocsGPT": "ARC53 LTD, Escocia"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "Qué hace DocsGPT",
+        "content": [
+          "**DocsGPT indexa tus archivos y fuentes, responde a partir de ellos y muestra las citas.** Los agentes también pueden usar herramientas, ejecutarse según un horario y seguir flujos de trabajo.",
+          "El almacén vectorial por defecto es FAISS; también figuran pgvector, Qdrant, Elasticsearch, Milvus y MongoDB Atlas.",
+          "Tras instalarlo, la aplicación está en `http://localhost:7091`."
         ]
       },
       "getIt": {
@@ -809,53 +1098,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Página de precios](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "La vía Docker requiere Docker Compose 2.24 o posterior. No encontramos requisitos mínimos generales de hardware en las páginas leídas el 18 de diciembre de 2026."
+        "note": "La vía Docker requiere Docker Compose 2.24 o posterior. Las páginas de las fuentes no indican requisitos mínimos generales de hardware."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "De un vistazo",
-        "columns": [
-          "Atributo",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar DocsGPT",
+        "content": [
+          "**El orden sigue la guía de inicio rápido del proyecto.**"
         ],
-        "rows": [
-          {
-            "Atributo": "Versión",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "Atributo": "Última actualización",
-            "DocsGPT": "18 de diciembre de 2026"
-          },
-          {
-            "Atributo": "Licencia",
-            "DocsGPT": "MIT"
-          },
-          {
-            "Atributo": "Plataforma",
-            "DocsGPT": "macOS, Linux, Windows; Docker"
-          },
-          {
-            "Atributo": "Modelos locales",
-            "DocsGPT": "Ollama, vLLM, llama.cpp y otros servidores compatibles con OpenAI"
-          },
-          {
-            "Atributo": "Precio",
-            "DocsGPT": "Autoalojado gratis; Cloud 20 USD por usuario al mes"
-          },
-          {
-            "Atributo": "Empresa",
-            "DocsGPT": "ARC53 LTD, Escocia"
-          }
+        "numberedItems": [
+          "Instala Docker con Compose 2.24 o posterior (Docker Desktop u OrbStack en macOS); en Linux el instalador ofrece hacerlo.",
+          "Si quieres leer antes el script, descárgalo de docs.ac/install y luego ejecútalo.",
+          "Ejecuta `curl -fsSL https://docs.ac/install | bash` (macOS, Linux) o `irm https://docs.ac/install.ps1 | iex` (PowerShell en Windows).",
+          "Responde a las dos preguntas de `docsgpt up`: quién puede acceder (este equipo, la red o un dominio con HTTPS) y qué proveedor de modelo.",
+          "Para uso local elige un servidor compatible con OpenAI como Ollama o vLLM en lugar de la opción alojada.",
+          "Abre `http://localhost:7091`, añade tus documentos y haz una pregunta."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "Qué hace DocsGPT",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
         "content": [
-          "**DocsGPT indexa tus archivos y fuentes, responde a partir de ellos y muestra las citas.** Los agentes también pueden usar herramientas, ejecutarse según un horario y seguir flujos de trabajo.",
-          "El almacén vectorial por defecto es FAISS; también figuran pgvector, Qdrant, Elasticsearch, Milvus y MongoDB Atlas.",
-          "Tras instalarlo, la aplicación está en `http://localhost:7091`."
+          "**Las necesidades dependen sobre todo del modelo que ejecutes.**"
+        ],
+        "items": [
+          "**DocsGPT:** se ejecuta en Docker con Compose 2.24 o posterior.",
+          "**Servidor del modelo:** tu motor (por ejemplo Ollama) determina la RAM o memoria de vídeo necesaria.",
+          "**Requisito mínimo:** la guía rápida y la página de inferencia local no indican ninguno."
         ]
       },
       "details": {
@@ -891,14 +1160,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "columns": [
+          "Motor",
+          "URL base por defecto"
+        ],
+        "rows": [
+          {
+            "Motor": "Ollama",
+            "URL base por defecto": "`http://localhost:11434/v1`"
+          },
+          {
+            "Motor": "Servidor llama.cpp",
+            "URL base por defecto": "`http://localhost:8000/v1`"
+          },
+          {
+            "Motor": "vLLM",
+            "URL base por defecto": "`http://localhost:8000/v1`"
+          },
+          {
+            "Motor": "SGLang",
+            "URL base por defecto": "`http://localhost:30000/v1`"
+          },
+          {
+            "Motor": "TGI",
+            "URL base por defecto": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "Usa `LLM_PROVIDER=openai`; con Docker sustituye `localhost` por `host.docker.internal`, según la [documentación de inferencia local](https://docs.docsgpt.cloud/Models/local-inference)."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Respuestas desde un manual.** Sube PDF y pregunta; las respuestas citan los documentos de origen.",
+          "**Un widget de soporte.** Publica un agente en tu web con el widget de chat.",
+          "**Desde código.** Apunta un SDK de OpenAI a `/v1`, o deja que un cliente MCP como Claude o Cursor busque en el conocimiento del agente."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Mantener el modelo por defecto con archivos privados.** Es la API pública alojada de DocsGPT.",
+          "**Dejar `LLM_NAME` vacío.** Con tu propio servidor, DocsGPT solo registra los modelos ahí indicados, según la documentación.",
+          "**Sin worker en segundo plano.** La [página de solución de problemas](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx) dice que la mayoría de casos en que «no pasa nada», como subidas atascadas, empiezan ahí.",
+          "**Saltarse la comprobación integrada.** Ante fallos, ejecuta primero `docsgpt doctor`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Autoalojar solo mantiene los datos contigo si el modelo también es local.** PromptQuorum no inspeccionó el tráfico."
+          "**Autoalojar solo mantiene los datos contigo si el modelo también es local.**"
         ],
         "items": [
-          "El instalador propone la API pública alojada de DocsGPT como proveedor; las páginas leídas no dicen qué guarda ese servicio.",
+          "El instalador propone la API pública alojada de DocsGPT como proveedor; las páginas de las fuentes no dicen qué guarda ese servicio.",
           "Según la documentación, la comprobación de versión envía la versión, un identificador aleatorio de instancia, la versión de Python y la plataforma a un servidor de Arc53, al arrancar el worker y cada 7 horas.",
           "Los proveedores de modelos en la nube que configures reciben tus preguntas y los fragmentos enviados con ellas.",
           "La política de privacidad de Arc53 indica que no trata datos cuando ejecutas DocsGPT en tu propia infraestructura.",
@@ -994,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1002,11 +1321,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-fr.webp",
-    "title": "DocsGPT : IA documentaire auto-hébergée, avis",
-    "seoTitle": "DocsGPT : IA documentaire auto-hébergée avec Ollama",
+    "title": "Avis DocsGPT : IA documentaire avec SSO et quotas d'équipe",
+    "seoTitle": "DocsGPT avis : IA documentaire MIT avec SSO et équipes",
     "intro": "DocsGPT est une plateforme open source qui répond aux questions sur vos documents avec des citations et exécute des agents IA. Vous pouvez l’héberger vous-même et la relier à un modèle local. Cet avis couvre l’installation, la configuration locale, les flux réseau et les alternatives.",
-    "metaDescription": "DocsGPT, plateforme MIT auto-hébergée : réponses sur vos documents avec citations et agents. Configuration Ollama, flux de données et tarifs.",
-    "twitterDescription": "DocsGPT : IA documentaire auto-hébergée avec modèle local en option. Sources vérifiées, sans test pratique.",
+    "metaDescription": "Avis DocsGPT : l'auto-hébergement sous licence MIT inclut, selon le projet, SSO, équipes et quotas. Réponses citées, configuration Ollama, prix.",
+    "twitterDescription": "Avis DocsGPT : l'auto-hébergement sous licence MIT inclut, selon le projet, SSO, équipes et quotas. Réponses citées, configuration Ollama, prix.",
     "audience": "Auto-hébergeurs et équipes qui veulent des réponses tirées de leurs documents et savent utiliser Docker ou un installateur en terminal.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1024,12 +1343,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT est une plateforme auto-hébergeable qui répond sur vos documents avec des citations et exécute des agents, avec des modèles locaux ou cloud.** L’installateur propose par défaut un modèle hébergé ; changez-le si les documents doivent rester sur place. Cet avis repose sur le dépôt et la documentation, sans test pratique.",
+    "leadAnswerBlock": "**DocsGPT répond sur vos documents avec des citations, propose des agents et, selon le projet, le SSO, les équipes et les quotas, le tout dans le code sous licence MIT que vous hébergez.** Il fonctionne avec des modèles locaux ou cloud ; l'installateur propose par défaut un modèle hébergé, changez-le si les documents doivent rester sur place.",
     "quickAnswerTop": {
       "fr": {
         "question": "DocsGPT fonctionne-t-il entièrement en local ?",
         "answer": "C’est possible. Choisissez un moteur local comme Ollama ou vLLM au lieu de l’option par défaut, l’API publique hébergée de DocsGPT.",
         "bullets": [
+          "Point fort : selon le projet, SSO, équipes et quotas font partie du code sous licence MIT.",
           "Licence MIT, gratuit en auto-hébergement ; DocsGPT Cloud coûte 20 USD par utilisateur et par mois.",
           "Installateurs pour macOS, Linux et Windows, ainsi que Docker Compose.",
           "Une vérification de version est active par défaut et peut être désactivée."
@@ -1043,10 +1363,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Obtenir DocsGPT",
-        "anchor": "get-it"
-      },
-      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1055,8 +1371,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "Obtenir DocsGPT",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Installer et configurer DocsGPT",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modèle local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d'utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1104,6 +1444,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Propose des agents, un éditeur visuel de flux, MCP et une API compatible OpenAI.",
           "La version 1.3.0 est sortie le 17 décembre 2026.",
           "Un fonctionnement hors ligne est documenté."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Cet avis repose sur le dépôt, la documentation et les pages de tarifs et de confidentialité de DocsGPT ; PromptQuorum n'a pas testé DocsGPT en pratique."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "En bref",
+        "columns": [
+          "Critère",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "Critère": "Version",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "Critère": "Dernière version",
+            "DocsGPT": "1.3.0, 17 décembre 2026"
+          },
+          {
+            "Critère": "Licence",
+            "DocsGPT": "MIT"
+          },
+          {
+            "Critère": "Plateforme",
+            "DocsGPT": "macOS, Linux, Windows ; Docker"
+          },
+          {
+            "Critère": "Modèles locaux",
+            "DocsGPT": "Ollama, vLLM, llama.cpp et autres serveurs compatibles OpenAI"
+          },
+          {
+            "Critère": "Prix",
+            "DocsGPT": "Auto-hébergement gratuit ; Cloud 20 USD par utilisateur et par mois"
+          },
+          {
+            "Critère": "Société",
+            "DocsGPT": "ARC53 LTD, Écosse"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "Ce que fait DocsGPT",
+        "content": [
+          "**DocsGPT indexe vos fichiers et sources, répond à partir d’eux et affiche les citations.** Les agents peuvent aussi appeler des outils, suivre un planning et enchaîner des flux.",
+          "La base vectorielle par défaut est FAISS ; pgvector, Qdrant, Elasticsearch, Milvus et MongoDB Atlas sont aussi cités.",
+          "Après installation, l’application est accessible sur `http://localhost:7091`."
         ]
       },
       "getIt": {
@@ -1138,53 +1531,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Page des tarifs](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "La voie Docker exige Docker Compose 2.24 ou plus récent. Nous n’avons pas trouvé de configuration matérielle minimale générale sur les pages lues le 18 décembre 2026."
+        "note": "La voie Docker exige Docker Compose 2.24 ou plus récent. Les pages citées dans les sources n'indiquent aucune configuration matérielle minimale générale."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "En bref",
-        "columns": [
-          "Critère",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer DocsGPT",
+        "content": [
+          "**L'ordre suit le guide de démarrage du projet.**"
         ],
-        "rows": [
-          {
-            "Critère": "Version",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "Critère": "Dernière mise à jour",
-            "DocsGPT": "18 décembre 2026"
-          },
-          {
-            "Critère": "Licence",
-            "DocsGPT": "MIT"
-          },
-          {
-            "Critère": "Plateforme",
-            "DocsGPT": "macOS, Linux, Windows ; Docker"
-          },
-          {
-            "Critère": "Modèles locaux",
-            "DocsGPT": "Ollama, vLLM, llama.cpp et autres serveurs compatibles OpenAI"
-          },
-          {
-            "Critère": "Prix",
-            "DocsGPT": "Auto-hébergement gratuit ; Cloud 20 USD par utilisateur et par mois"
-          },
-          {
-            "Critère": "Société",
-            "DocsGPT": "ARC53 LTD, Écosse"
-          }
+        "numberedItems": [
+          "Installez Docker avec Compose 2.24 ou plus récent (Docker Desktop ou OrbStack sur macOS) ; sous Linux l'installateur propose de le faire.",
+          "Pour lire le script avant : téléchargez-le depuis docs.ac/install, puis exécutez-le.",
+          "Lancez `curl -fsSL https://docs.ac/install | bash` (macOS, Linux) ou `irm https://docs.ac/install.ps1 | iex` (PowerShell sous Windows).",
+          "Répondez aux deux questions de `docsgpt up` : qui peut y accéder (cet ordinateur, le réseau ou un domaine en HTTPS) et quel fournisseur de modèle.",
+          "Pour un usage local, choisissez un serveur compatible OpenAI comme Ollama ou vLLM au lieu de l'option hébergée.",
+          "Ouvrez `http://localhost:7091`, ajoutez vos documents et posez une question."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "Ce que fait DocsGPT",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
         "content": [
-          "**DocsGPT indexe vos fichiers et sources, répond à partir d’eux et affiche les citations.** Les agents peuvent aussi appeler des outils, suivre un planning et enchaîner des flux.",
-          "La base vectorielle par défaut est FAISS ; pgvector, Qdrant, Elasticsearch, Milvus et MongoDB Atlas sont aussi cités.",
-          "Après installation, l’application est accessible sur `http://localhost:7091`."
+          "**Les besoins dépendent surtout du modèle exécuté.**"
+        ],
+        "items": [
+          "**DocsGPT lui-même :** tourne dans Docker avec Compose 2.24 ou plus récent.",
+          "**Serveur de modèle :** votre moteur (par exemple Ollama) détermine la mémoire vive ou vidéo nécessaire.",
+          "**Configuration minimale :** le guide de démarrage et la page d'inférence locale n'en indiquent aucune."
         ]
       },
       "details": {
@@ -1220,14 +1593,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "columns": [
+          "Moteur",
+          "URL de base par défaut"
+        ],
+        "rows": [
+          {
+            "Moteur": "Ollama",
+            "URL de base par défaut": "`http://localhost:11434/v1`"
+          },
+          {
+            "Moteur": "Serveur llama.cpp",
+            "URL de base par défaut": "`http://localhost:8000/v1`"
+          },
+          {
+            "Moteur": "vLLM",
+            "URL de base par défaut": "`http://localhost:8000/v1`"
+          },
+          {
+            "Moteur": "SGLang",
+            "URL de base par défaut": "`http://localhost:30000/v1`"
+          },
+          {
+            "Moteur": "TGI",
+            "URL de base par défaut": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "Réglez `LLM_PROVIDER=openai` ; avec Docker, remplacez `localhost` par `host.docker.internal`, selon la [documentation d'inférence locale](https://docs.docsgpt.cloud/Models/local-inference)."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d'utilisation",
+        "items": [
+          "**Interroger un manuel.** Importez des PDF et posez des questions ; les réponses citent leurs documents.",
+          "**Un widget d'assistance.** Publiez un agent sur votre site avec le widget de discussion.",
+          "**Depuis du code.** Pointez un SDK OpenAI vers `/v1`, ou laissez un client MCP comme Claude ou Cursor interroger la base de votre agent."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Garder le modèle par défaut pour des fichiers privés.** C'est l'API publique hébergée de DocsGPT.",
+          "**Laisser `LLM_NAME` vide.** Avec votre propre serveur, DocsGPT n'enregistre que les modèles nommés, selon la documentation.",
+          "**Aucun worker en arrière-plan.** La [page de dépannage](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx) indique que la plupart des cas où « rien ne se passe », comme des imports bloqués, viennent de là.",
+          "**Oublier la vérification intégrée.** En cas de problème, lancez d'abord `docsgpt doctor`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**L’auto-hébergement ne garde les données chez vous que si le modèle est lui aussi local.** PromptQuorum n’a pas inspecté le trafic."
+          "**L’auto-hébergement ne garde les données chez vous que si le modèle est lui aussi local.**"
         ],
         "items": [
-          "L’installateur propose l’API publique hébergée de DocsGPT comme fournisseur ; les pages lues ne disent pas ce que ce service conserve.",
+          "L’installateur propose l’API publique hébergée de DocsGPT comme fournisseur ; les pages citées dans les sources ne disent pas ce que ce service conserve.",
           "Selon la documentation, la vérification de version envoie la version, un identifiant d’instance aléatoire, la version de Python et la plateforme à un serveur d’Arc53, au démarrage du worker puis toutes les 7 heures.",
           "Les fournisseurs de modèles cloud configurés reçoivent vos questions et les extraits transmis avec elles.",
           "La politique de confidentialité d’Arc53 indique qu’elle ne traite aucune donnée quand vous exécutez DocsGPT sur votre infrastructure.",
@@ -1323,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1331,11 +1754,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-ja.webp",
-    "title": "DocsGPTレビュー：自分で運用する文書AI",
-    "seoTitle": "DocsGPTレビュー：Ollamaで自前の文書AI",
+    "title": "DocsGPTレビュー：SSOとチーム割当を備えた文書AI",
+    "seoTitle": "DocsGPTレビュー：SSO対応のMIT文書AI",
     "intro": "DocsGPTは、手元の文書に関する質問へ出典付きで答え、AIエージェントも動かせるオープンソースのプラットフォームです。自分でホストしてローカルモデルに接続できます。このレビューでは導入、ローカル設定、外部通信、代替候補を扱います。",
-    "metaDescription": "DocsGPTは出典付きの文書回答とエージェントを備えた、MITライセンスの自己ホスト型プラットフォームです。Ollama設定、通信内容、料金を解説します。",
-    "twitterDescription": "DocsGPTレビュー：ローカルモデルも使える自己ホスト型の文書AI。資料を確認した内容で、実機テストはしていません。",
+    "metaDescription": "DocsGPTレビュー：プロジェクトによればMITライセンスの自己ホスト版にSSO・チーム・利用枠が含まれます。出典付き回答、Ollama設定、料金を解説。",
+    "twitterDescription": "DocsGPTレビュー：プロジェクトによればMITライセンスの自己ホスト版にSSO・チーム・利用枠が含まれます。出典付き回答、Ollama設定、料金を解説。",
     "audience": "自分の文書から回答を得たく、Dockerやターミナルのインストーラーを使える個人やチーム向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1353,12 +1776,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPTは、文書への質問に出典付きで答え、エージェントも実行できる自己ホスト可能なプラットフォームで、ローカルとクラウドのモデルに対応します。** インストーラーの既定はホスト型モデルなので、文書を手元に留めるなら変更してください。本レビューはリポジトリとドキュメントに基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**DocsGPTは出典付きの文書回答とエージェントに加え、プロジェクトによればSSO・チーム・利用枠までを、自分でホストするMITライセンスのコードに含みます。** ローカルとクラウドのモデルに対応します。インストーラーの既定はホスト型モデルなので、文書を手元に留めるなら変更してください。",
     "quickAnswerTop": {
       "ja": {
         "question": "DocsGPTは完全にローカルで動きますか？",
         "answer": "可能です。既定のDocsGPT公開API（ホスト型）の代わりに、OllamaやvLLMなどのローカルエンジンを選んでください。",
         "bullets": [
+          "注目点：プロジェクトによれば、SSO・チーム・利用枠はMITライセンスのコードに含まれます。",
           "MITライセンスで自己ホストは無料。DocsGPT Cloudは1ユーザー月20米ドルです。",
           "macOS、Linux、Windows向けインストーラーとDocker Composeがあります。",
           "バージョン確認の通信は既定で有効で、無効化できます。"
@@ -1372,10 +1796,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "DocsGPTの入手",
-        "anchor": "get-it"
-      },
-      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1384,8 +1804,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "DocsGPTの入手",
+        "anchor": "get-it"
+      },
+      {
+        "label": "DocsGPTの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ローカルモデル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1433,6 +1877,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "エージェント、視覚的なワークフロー編集、MCP、OpenAI互換APIを備えます。",
           "バージョン1.3.0は2026年12月17日に公開されました。",
           "インターネットから切り離した構成も文書化されています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "本レビューはDocsGPTのリポジトリ、ドキュメント、料金・プライバシーの各ページに基づきます。PromptQuorumはDocsGPTを実機テストしていません。"
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "概要表",
+        "columns": [
+          "項目",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "項目": "バージョン",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "項目": "最新リリース",
+            "DocsGPT": "1.3.0（2026年12月17日）"
+          },
+          {
+            "項目": "ライセンス",
+            "DocsGPT": "MIT"
+          },
+          {
+            "項目": "対応環境",
+            "DocsGPT": "macOS、Linux、Windows、Docker"
+          },
+          {
+            "項目": "ローカルモデル",
+            "DocsGPT": "Ollama、vLLM、llama.cppなどOpenAI互換サーバー"
+          },
+          {
+            "項目": "料金",
+            "DocsGPT": "自己ホスト無料、Cloudは1ユーザー月20米ドル"
+          },
+          {
+            "項目": "運営会社",
+            "DocsGPT": "ARC53 LTD（スコットランド）"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "DocsGPTができること",
+        "content": [
+          "**ファイルやデータ元を索引化し、そこから回答して出典を示します。** エージェントはツール呼び出し、定期実行、ワークフロー処理も行えます。",
+          "標準のベクトルストアはFAISSで、pgvector、Qdrant、Elasticsearch、Milvus、MongoDB Atlasも挙げられています。",
+          "導入後は `http://localhost:7091` で利用します。"
         ]
       },
       "getIt": {
@@ -1467,53 +1964,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[料金ページ](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "Docker利用にはDocker Compose 2.24以降が必要です。確認したページには、一般的な最低ハードウェア要件は見当たりませんでした。"
+        "note": "Docker利用にはDocker Compose 2.24以降が必要です。出典のページには一般的な最低ハードウェア要件の記載がありません。"
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "概要表",
-        "columns": [
-          "項目",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "DocsGPTの設定手順",
+        "content": [
+          "**手順はプロジェクトのクイックスタートに沿っています。**"
         ],
-        "rows": [
-          {
-            "項目": "バージョン",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "項目": "最終更新",
-            "DocsGPT": "2026年12月18日"
-          },
-          {
-            "項目": "ライセンス",
-            "DocsGPT": "MIT"
-          },
-          {
-            "項目": "対応環境",
-            "DocsGPT": "macOS、Linux、Windows、Docker"
-          },
-          {
-            "項目": "ローカルモデル",
-            "DocsGPT": "Ollama、vLLM、llama.cppなどOpenAI互換サーバー"
-          },
-          {
-            "項目": "料金",
-            "DocsGPT": "自己ホスト無料、Cloudは1ユーザー月20米ドル"
-          },
-          {
-            "項目": "運営会社",
-            "DocsGPT": "ARC53 LTD（スコットランド）"
-          }
+        "numberedItems": [
+          "Compose 2.24以降を含むDockerを入れます（macOSはDocker DesktopかOrbStack）。Linuxではインストーラーが導入を提案します。",
+          "事前にスクリプトを読みたい場合は、docs.ac/installからダウンロードして確認後に実行します。",
+          "`curl -fsSL https://docs.ac/install | bash`（macOS・Linux）または `irm https://docs.ac/install.ps1 | iex`（WindowsのPowerShell）を実行します。",
+          "`docsgpt up` の2つの質問に答えます。誰がアクセスするか（このPC、ネットワーク、HTTPSのドメイン）と、どのモデル提供元を使うかです。",
+          "ローカルで使うなら、ホスト型の既定ではなくOllamaやvLLMなどのOpenAI互換サーバーを選びます。",
+          "`http://localhost:7091` を開き、文書を追加して質問します。"
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "DocsGPTができること",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
         "content": [
-          "**ファイルやデータ元を索引化し、そこから回答して出典を示します。** エージェントはツール呼び出し、定期実行、ワークフロー処理も行えます。",
-          "標準のベクトルストアはFAISSで、pgvector、Qdrant、Elasticsearch、Milvus、MongoDB Atlasも挙げられています。",
-          "導入後は `http://localhost:7091` で利用します。"
+          "**必要な性能は主に実行するモデルで決まります。**"
+        ],
+        "items": [
+          "**DocsGPT本体：** Compose 2.24以降のDockerで動作します。",
+          "**モデルサーバー：** 使うエンジン（Ollamaなど）に応じて必要なRAMやビデオメモリが決まります。",
+          "**最低仕様：** クイックスタートとローカル推論のページには記載がありません。"
         ]
       },
       "details": {
@@ -1549,14 +2026,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "columns": [
+          "エンジン",
+          "既定のベースURL"
+        ],
+        "rows": [
+          {
+            "エンジン": "Ollama",
+            "既定のベースURL": "`http://localhost:11434/v1`"
+          },
+          {
+            "エンジン": "llama.cppサーバー",
+            "既定のベースURL": "`http://localhost:8000/v1`"
+          },
+          {
+            "エンジン": "vLLM",
+            "既定のベースURL": "`http://localhost:8000/v1`"
+          },
+          {
+            "エンジン": "SGLang",
+            "既定のベースURL": "`http://localhost:30000/v1`"
+          },
+          {
+            "エンジン": "TGI",
+            "既定のベースURL": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "`LLM_PROVIDER=openai` を設定します。Dockerでは `localhost` を `host.docker.internal` に置き換えます（[ローカル推論のドキュメント](https://docs.docsgpt.cloud/Models/local-inference)）。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**マニュアルから回答。** PDFをアップロードして質問すると、回答に出典文書が示されます。",
+          "**サポート用ウィジェット。** チャットウィジェットで自社サイトにエージェントを公開します。",
+          "**コードから利用。** OpenAI SDKの接続先を `/v1` にするか、ClaudeやCursorなどのMCPクライアントにエージェントの知識を検索させます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**非公開ファイルで既定モデルのまま使う。** 既定はホスト型のDocsGPT公開APIです。",
+          "**`LLM_NAME` を空にする。** ドキュメントによれば、自前サーバーではそこに指定したモデルだけが登録されます。",
+          "**バックグラウンドワーカーがない。** [トラブルシューティング](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx)は、アップロードが進まないなど「何も起きない」問題の多くがここから始まるとしています。",
+          "**内蔵チェックを飛ばす。** 不調時はまず `docsgpt doctor` を実行します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**自己ホストでも、モデルがローカルでなければデータは手元に留まりません。** PromptQuorumは通信内容を調査していません。"
+          "**自己ホストでも、モデルがローカルでなければデータは手元に留まりません。**"
         ],
         "items": [
-          "インストーラーはホスト型のDocsGPT公開APIを既定の提供元として示します。確認したページには、そのサービスが何を保存するかの記載がありません。",
+          "インストーラーはホスト型のDocsGPT公開APIを既定の提供元として示します。出典のページには、そのサービスが何を保存するかの記載がありません。",
           "ドキュメントによると、バージョン確認はバージョン、ランダムなインスタンスID、Pythonのバージョン、プラットフォームをArc53のサーバーへ、ワーカー起動時と7時間ごとに送ります。",
           "クラウドのモデル提供元を設定すると、質問と一緒に送る文章の抜粋がそこに渡ります。",
           "Arc53のプライバシーポリシーでは、自社の環境で運用する場合、同社はデータを処理しないとしています。",
@@ -1652,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1660,11 +2187,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-zh.webp",
-    "title": "DocsGPT 评测：可自行托管的文档 AI",
-    "seoTitle": "DocsGPT评测：用Ollama自建本地文档AI",
+    "title": "DocsGPT 评测：带 SSO 与团队配额的文档 AI",
+    "seoTitle": "DocsGPT 评测：支持 SSO 的 MIT 文档 AI",
     "intro": "DocsGPT 是一个开源平台，可以带引用地回答关于你文档的问题，还能运行 AI 智能体。你可以自行托管并连接本地模型。本文介绍安装方法、本地配置、联网内容以及同类工具。",
-    "metaDescription": "DocsGPT是采用MIT许可证的自托管平台，可带引用回答文档问题并运行智能体。本文介绍用Ollama进行本地配置的步骤、数据流向、价格与限制。",
-    "twitterDescription": "DocsGPT 评测：可接本地模型的自托管文档 AI。基于资料核查，未做实机测试。",
+    "metaDescription": "DocsGPT 评测：据项目介绍，MIT 许可的自托管版包含 SSO、团队和配额。带引用的文档问答、Ollama 本地配置和价格一文看懂。",
+    "twitterDescription": "DocsGPT 评测：据项目介绍，MIT 许可的自托管版包含 SSO、团队和配额。带引用的文档问答、Ollama 本地配置和价格一文看懂。",
     "audience": "适合希望从自己的文档中获得答案，并会使用 Docker 或终端安装程序的个人和团队。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1682,12 +2209,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT 是可自行托管的平台，能带引用回答文档问题并运行智能体，支持本地或云端模型。** 安装程序默认使用托管模型，如果文档必须留在本地，请改掉这一项。本评测基于代码仓库和文档，未做实机测试。",
+    "leadAnswerBlock": "**DocsGPT 能带引用回答文档问题并运行智能体，据项目介绍，SSO、团队和配额也都包含在你自行托管的 MIT 许可代码中。** 它支持本地或云端模型；安装程序默认使用托管模型，如果文档必须留在本地，请改掉这一项。",
     "quickAnswerTop": {
       "zh": {
         "question": "DocsGPT 能完全在本地运行吗？",
         "answer": "可以。请选择 Ollama 或 vLLM 等本地引擎，而不是默认的托管版 DocsGPT 公共 API。",
         "bullets": [
+          "亮点：据项目介绍，SSO、团队和配额都属于 MIT 许可代码。",
           "MIT 许可证，自行托管免费；DocsGPT Cloud 为每个用户每月 20 美元。",
           "提供 macOS、Linux、Windows 安装程序，也支持 Docker Compose。",
           "版本检查默认开启，可以关闭。"
@@ -1701,10 +2229,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "获取 DocsGPT",
-        "anchor": "get-it"
-      },
-      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1713,8 +2237,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "获取 DocsGPT",
+        "anchor": "get-it"
+      },
+      {
+        "label": "DocsGPT 设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "本地模型配置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1762,6 +2310,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "提供智能体、可视化工作流编辑器、MCP 支持和兼容 OpenAI 的 API。",
           "1.3.0 版本于 2026年12月17日发布。",
           "文档中说明了完全断网的部署方式。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "本评测基于 DocsGPT 的代码仓库、文档、价格页和隐私页；PromptQuorum 未对 DocsGPT 做实机测试。"
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "概览",
+        "columns": [
+          "项目",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "项目": "版本",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "项目": "最新版本",
+            "DocsGPT": "1.3.0，2026年12月17日"
+          },
+          {
+            "项目": "许可证",
+            "DocsGPT": "MIT"
+          },
+          {
+            "项目": "平台",
+            "DocsGPT": "macOS、Linux、Windows、Docker"
+          },
+          {
+            "项目": "本地模型",
+            "DocsGPT": "Ollama、vLLM、llama.cpp 等兼容 OpenAI 的服务器"
+          },
+          {
+            "项目": "价格",
+            "DocsGPT": "自托管免费；Cloud 每用户每月 20 美元"
+          },
+          {
+            "项目": "公司",
+            "DocsGPT": "ARC53 LTD（苏格兰）"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "DocsGPT 能做什么",
+        "content": [
+          "**DocsGPT 为你的文件和数据源建立索引，据此作答并给出引用。** 智能体还能调用工具、按计划运行和执行工作流。",
+          "默认向量库是 FAISS，同时列出 pgvector、Qdrant、Elasticsearch、Milvus 和 MongoDB Atlas。",
+          "安装后通过 `http://localhost:7091` 访问。"
         ]
       },
       "getIt": {
@@ -1796,53 +2397,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[价格页面](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "Docker 方式需要 Docker Compose 2.24 或更高版本。在 2026年12月18日查阅的页面中，未找到通用的最低硬件要求。"
+        "note": "Docker 方式需要 Docker Compose 2.24 或更高版本。来源中的页面未给出通用的最低硬件要求。"
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "概览",
-        "columns": [
-          "项目",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "DocsGPT 设置步骤",
+        "content": [
+          "**步骤依据项目的快速入门。**"
         ],
-        "rows": [
-          {
-            "项目": "版本",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "项目": "最后更新",
-            "DocsGPT": "2026年12月18日"
-          },
-          {
-            "项目": "许可证",
-            "DocsGPT": "MIT"
-          },
-          {
-            "项目": "平台",
-            "DocsGPT": "macOS、Linux、Windows、Docker"
-          },
-          {
-            "项目": "本地模型",
-            "DocsGPT": "Ollama、vLLM、llama.cpp 等兼容 OpenAI 的服务器"
-          },
-          {
-            "项目": "价格",
-            "DocsGPT": "自托管免费；Cloud 每用户每月 20 美元"
-          },
-          {
-            "项目": "公司",
-            "DocsGPT": "ARC53 LTD（苏格兰）"
-          }
+        "numberedItems": [
+          "安装带 Compose 2.24 或更高版本的 Docker（macOS 用 Docker Desktop 或 OrbStack）；Linux 上安装程序会提议代为安装。",
+          "如想先阅读脚本，可从 docs.ac/install 下载查看后再运行。",
+          "运行 `curl -fsSL https://docs.ac/install | bash`（macOS、Linux）或 `irm https://docs.ac/install.ps1 | iex`（Windows PowerShell）。",
+          "回答 `docsgpt up` 的两个问题：谁可以访问（本机、局域网或带 HTTPS 的域名），以及使用哪个模型提供方。",
+          "本地使用时，选择 Ollama 或 vLLM 等兼容 OpenAI 的服务，而不是默认的托管选项。",
+          "打开 `http://localhost:7091`，添加文档并提问。"
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "DocsGPT 能做什么",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
         "content": [
-          "**DocsGPT 为你的文件和数据源建立索引，据此作答并给出引用。** 智能体还能调用工具、按计划运行和执行工作流。",
-          "默认向量库是 FAISS，同时列出 pgvector、Qdrant、Elasticsearch、Milvus 和 MongoDB Atlas。",
-          "安装后通过 `http://localhost:7091` 访问。"
+          "**硬件需求主要取决于你运行的模型。**"
+        ],
+        "items": [
+          "**DocsGPT 本身：** 在带 Compose 2.24 或更高版本的 Docker 中运行。",
+          "**模型服务器：** 所用引擎（如 Ollama）决定需要多少内存或显存。",
+          "**最低配置：** 快速入门和本地推理页面未给出。"
         ]
       },
       "details": {
@@ -1878,14 +2459,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "引擎",
+          "默认基础 URL"
+        ],
+        "rows": [
+          {
+            "引擎": "Ollama",
+            "默认基础 URL": "`http://localhost:11434/v1`"
+          },
+          {
+            "引擎": "llama.cpp 服务器",
+            "默认基础 URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "引擎": "vLLM",
+            "默认基础 URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "引擎": "SGLang",
+            "默认基础 URL": "`http://localhost:30000/v1`"
+          },
+          {
+            "引擎": "TGI",
+            "默认基础 URL": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "设置 `LLM_PROVIDER=openai`；使用 Docker 时把 `localhost` 换成 `host.docker.internal`，见[本地推理文档](https://docs.docsgpt.cloud/Models/local-inference)。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**查手册。** 上传 PDF 后提问，回答会标明出处文档。",
+          "**客服组件。** 用聊天组件把智能体放到你的网站上。",
+          "**在代码中调用。** 把 OpenAI SDK 指向 `/v1`，或让 Claude、Cursor 等 MCP 客户端检索智能体的知识库。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**处理私密文件时沿用默认模型。** 默认是托管版 DocsGPT 公共 API。",
+          "**`LLM_NAME` 留空。** 文档说明，使用自有服务器时只注册这里列出的模型。",
+          "**没有后台 worker。** [故障排除页面](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx)指出，上传卡住等“什么都没发生”的问题大多由此而起。",
+          "**跳过内置检查。** 出问题时先运行 `docsgpt doctor`。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**只有模型也在本地时，自托管才能让数据留在你手里。** PromptQuorum 未检查网络流量。"
+          "**只有模型也在本地时，自托管才能让数据留在你手里。**"
         ],
         "items": [
-          "安装程序把托管版 DocsGPT 公共 API 作为默认模型提供方；所查页面未说明该服务保存什么内容。",
+          "安装程序把托管版 DocsGPT 公共 API 作为默认模型提供方；来源中的页面未说明该服务保存什么内容。",
           "据文档，版本检查会在 worker 启动时及之后每 7 小时，向 Arc53 的服务器发送版本号、随机实例 ID、Python 版本和平台信息。",
           "如果配置了云端模型提供方，你的问题和随附的文本片段会发送给对方。",
           "Arc53 的隐私政策称，当你在自己的基础设施上运行 DocsGPT 时，它不处理任何数据。",
@@ -1981,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1989,11 +2620,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-pt.webp",
-    "title": "DocsGPT: IA de documentos auto-hospedada",
-    "seoTitle": "DocsGPT: IA para documentos auto-hospedada e Ollama",
+    "title": "Análise do DocsGPT: IA de documentos com SSO e cotas por equipe",
+    "seoTitle": "DocsGPT análise: IA de documentos MIT com SSO e equipes",
     "intro": "DocsGPT é uma plataforma de código aberto que responde perguntas sobre seus documentos com citações e executa agentes de IA. Você pode hospedá-la e conectá-la a um modelo local. Esta análise cobre instalação, configuração local, o que sai para a internet e alternativas.",
-    "metaDescription": "DocsGPT é uma plataforma MIT auto-hospedada que responde sobre documentos com citações e roda agentes. Configuração com Ollama, dados e preços.",
-    "twitterDescription": "DocsGPT: IA de documentos auto-hospedada com modelo local opcional. Fontes verificadas, sem teste prático.",
+    "metaDescription": "Análise do DocsGPT: a auto-hospedagem sob licença MIT inclui, segundo o projeto, SSO, equipes e cotas. Citações, configuração com Ollama e preços.",
+    "twitterDescription": "Análise do DocsGPT: a auto-hospedagem sob licença MIT inclui, segundo o projeto, SSO, equipes e cotas. Citações, configuração com Ollama e preços.",
     "audience": "Quem hospeda os próprios serviços e equipes que querem respostas dos próprios documentos e usam Docker ou instalador de terminal.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2011,12 +2642,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT é uma plataforma auto-hospedável que responde sobre seus documentos com citações e executa agentes, com modelos locais ou na nuvem.** O instalador usa por padrão um modelo hospedado; troque-o se os documentos precisam ficar no local. Esta análise se baseia no repositório e na documentação, sem teste prático.",
+    "leadAnswerBlock": "**O DocsGPT responde sobre seus documentos com citações, oferece agentes e, segundo o projeto, SSO, equipes e cotas, tudo no código sob licença MIT que você mesmo hospeda.** Funciona com modelos locais ou na nuvem; o instalador usa por padrão um modelo hospedado, troque-o se os documentos precisam ficar no local.",
     "quickAnswerTop": {
       "pt": {
         "question": "O DocsGPT roda totalmente local?",
         "answer": "Pode. Escolha um motor local como Ollama ou vLLM em vez da opção padrão, a API pública hospedada do DocsGPT.",
         "bullets": [
+          "O destaque: segundo o projeto, SSO, equipes e cotas fazem parte do código sob licença MIT.",
           "Licença MIT, grátis para hospedar; o DocsGPT Cloud custa US$ 20 por usuário ao mês.",
           "Instaladores para macOS, Linux e Windows, além de Docker Compose.",
           "Uma verificação de versão vem ativa e pode ser desligada."
@@ -2030,10 +2662,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Obter o DocsGPT",
-        "anchor": "get-it"
-      },
-      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2042,8 +2670,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "Obter o DocsGPT",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Como configurar o DocsGPT",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2091,6 +2743,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Traz agentes, editor visual de fluxos, MCP e uma API compatível com OpenAI.",
           "A versão 1.3.0 saiu em 17 de dezembro de 2026.",
           "O uso sem internet está documentado."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Esta análise se baseia no repositório, na documentação e nas páginas de preços e privacidade do DocsGPT; a PromptQuorum não testou o DocsGPT na prática."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "Visão geral",
+        "columns": [
+          "Atributo",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "Atributo": "Versão",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "Atributo": "Versão mais recente",
+            "DocsGPT": "1.3.0, 17 de dezembro de 2026"
+          },
+          {
+            "Atributo": "Licença",
+            "DocsGPT": "MIT"
+          },
+          {
+            "Atributo": "Plataforma",
+            "DocsGPT": "macOS, Linux, Windows; Docker"
+          },
+          {
+            "Atributo": "Modelos locais",
+            "DocsGPT": "Ollama, vLLM, llama.cpp e outros servidores compatíveis com OpenAI"
+          },
+          {
+            "Atributo": "Preço",
+            "DocsGPT": "Auto-hospedagem grátis; Cloud US$ 20 por usuário ao mês"
+          },
+          {
+            "Atributo": "Empresa",
+            "DocsGPT": "ARC53 LTD, Escócia"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "O que o DocsGPT faz",
+        "content": [
+          "**O DocsGPT indexa seus arquivos e fontes, responde a partir deles e mostra as citações.** Os agentes também usam ferramentas, rodam em horários definidos e seguem fluxos.",
+          "O armazenamento vetorial padrão é o FAISS; também constam pgvector, Qdrant, Elasticsearch, Milvus e MongoDB Atlas.",
+          "Depois de instalado, o app fica em `http://localhost:7091`."
         ]
       },
       "getIt": {
@@ -2125,53 +2830,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Página de preços](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "O caminho com Docker exige Docker Compose 2.24 ou mais novo. Não encontramos requisitos mínimos gerais de hardware nas páginas lidas em 18 de dezembro de 2026."
+        "note": "O caminho com Docker exige Docker Compose 2.24 ou mais novo. As páginas citadas nas fontes não informam requisitos mínimos gerais de hardware."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "Visão geral",
-        "columns": [
-          "Atributo",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o DocsGPT",
+        "content": [
+          "**A ordem segue o guia de início rápido do projeto.**"
         ],
-        "rows": [
-          {
-            "Atributo": "Versão",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "Atributo": "Última atualização",
-            "DocsGPT": "18 de dezembro de 2026"
-          },
-          {
-            "Atributo": "Licença",
-            "DocsGPT": "MIT"
-          },
-          {
-            "Atributo": "Plataforma",
-            "DocsGPT": "macOS, Linux, Windows; Docker"
-          },
-          {
-            "Atributo": "Modelos locais",
-            "DocsGPT": "Ollama, vLLM, llama.cpp e outros servidores compatíveis com OpenAI"
-          },
-          {
-            "Atributo": "Preço",
-            "DocsGPT": "Auto-hospedagem grátis; Cloud US$ 20 por usuário ao mês"
-          },
-          {
-            "Atributo": "Empresa",
-            "DocsGPT": "ARC53 LTD, Escócia"
-          }
+        "numberedItems": [
+          "Instale o Docker com Compose 2.24 ou mais novo (Docker Desktop ou OrbStack no macOS); no Linux o instalador se oferece para instalar.",
+          "Se quiser ler o script antes, baixe-o de docs.ac/install e depois execute.",
+          "Execute `curl -fsSL https://docs.ac/install | bash` (macOS, Linux) ou `irm https://docs.ac/install.ps1 | iex` (PowerShell no Windows).",
+          "Responda às duas perguntas do `docsgpt up`: quem pode acessar (este computador, a rede ou um domínio com HTTPS) e qual provedor de modelo.",
+          "Para uso local, escolha um servidor compatível com OpenAI, como Ollama ou vLLM, em vez da opção hospedada.",
+          "Abra `http://localhost:7091`, adicione seus documentos e faça uma pergunta."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "O que o DocsGPT faz",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
         "content": [
-          "**O DocsGPT indexa seus arquivos e fontes, responde a partir deles e mostra as citações.** Os agentes também usam ferramentas, rodam em horários definidos e seguem fluxos.",
-          "O armazenamento vetorial padrão é o FAISS; também constam pgvector, Qdrant, Elasticsearch, Milvus e MongoDB Atlas.",
-          "Depois de instalado, o app fica em `http://localhost:7091`."
+          "**As necessidades dependem principalmente do modelo executado.**"
+        ],
+        "items": [
+          "**O DocsGPT:** roda no Docker com Compose 2.24 ou mais novo.",
+          "**Servidor do modelo:** seu motor (por exemplo Ollama) determina a RAM ou memória de vídeo necessária.",
+          "**Requisito mínimo:** o guia rápido e a página de inferência local não informam nenhum."
         ]
       },
       "details": {
@@ -2207,14 +2892,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "columns": [
+          "Motor",
+          "URL base padrão"
+        ],
+        "rows": [
+          {
+            "Motor": "Ollama",
+            "URL base padrão": "`http://localhost:11434/v1`"
+          },
+          {
+            "Motor": "Servidor llama.cpp",
+            "URL base padrão": "`http://localhost:8000/v1`"
+          },
+          {
+            "Motor": "vLLM",
+            "URL base padrão": "`http://localhost:8000/v1`"
+          },
+          {
+            "Motor": "SGLang",
+            "URL base padrão": "`http://localhost:30000/v1`"
+          },
+          {
+            "Motor": "TGI",
+            "URL base padrão": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "Use `LLM_PROVIDER=openai`; com Docker, troque `localhost` por `host.docker.internal`, segundo a [documentação de inferência local](https://docs.docsgpt.cloud/Models/local-inference)."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Respostas de um manual.** Envie PDFs e pergunte; as respostas citam os documentos de origem.",
+          "**Um widget de suporte.** Publique um agente no seu site com o widget de chat.",
+          "**A partir de código.** Aponte um SDK da OpenAI para `/v1`, ou deixe um cliente MCP como Claude ou Cursor pesquisar a base do agente."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Manter o modelo padrão com arquivos privados.** É a API pública hospedada do DocsGPT.",
+          "**Deixar `LLM_NAME` vazio.** Com seu próprio servidor, o DocsGPT registra apenas os modelos ali indicados, segundo a documentação.",
+          "**Sem worker em segundo plano.** A [página de solução de problemas](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx) diz que a maioria dos casos em que \"nada acontece\", como envios travados, começa aí.",
+          "**Pular a verificação embutida.** Diante de falhas, rode primeiro `docsgpt doctor`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Hospedar você mesmo só mantém os dados com você se o modelo também for local.** A PromptQuorum não inspecionou o tráfego."
+          "**Hospedar você mesmo só mantém os dados com você se o modelo também for local.**"
         ],
         "items": [
-          "O instalador sugere a API pública hospedada do DocsGPT como provedor; as páginas lidas não dizem o que esse serviço guarda.",
+          "O instalador sugere a API pública hospedada do DocsGPT como provedor; as páginas citadas nas fontes não dizem o que esse serviço guarda.",
           "Segundo a documentação, a verificação de versão envia a versão, um ID aleatório da instância, a versão do Python e a plataforma a um servidor da Arc53, na partida do worker e a cada 7 horas.",
           "Provedores de modelos na nuvem que você configurar recebem suas perguntas e os trechos enviados com elas.",
           "A política de privacidade da Arc53 diz que ela não trata dados quando você roda o DocsGPT na própria infraestrutura.",
@@ -2310,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2318,11 +3053,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-ar.webp",
-    "title": "مراجعة DocsGPT: ذكاء للمستندات على خادمك",
-    "seoTitle": "مراجعة DocsGPT: ذكاء للمستندات مع Ollama",
+    "title": "مراجعة DocsGPT: ذكاء للمستندات مع SSO وحصص للفرق",
+    "seoTitle": "مراجعة DocsGPT: ذكاء مستندات برخصة MIT مع SSO",
     "intro": "‏DocsGPT منصة مفتوحة المصدر تجيب عن أسئلة حول مستنداتك مع ذكر المصادر وتشغّل وكلاء ذكاء اصطناعي. يمكنك استضافتها بنفسك وربطها بنموذج محلي. تغطي هذه المراجعة التثبيت والإعداد المحلي وما يخرج إلى الإنترنت والبدائل.",
-    "metaDescription": "‏DocsGPT منصة برخصة MIT تستضيفها بنفسك للإجابة من مستنداتك مع المصادر وتشغيل الوكلاء. الإعداد المحلي مع Ollama وتدفق البيانات والأسعار.",
-    "twitterDescription": "مراجعة DocsGPT: ذكاء للمستندات تستضيفه بنفسك مع نموذج محلي اختياري. مصادر مدققة دون اختبار عملي.",
+    "metaDescription": "مراجعة DocsGPT: الاستضافة الذاتية برخصة MIT تتضمن بحسب المشروع SSO وفرقًا وحصصًا. إجابات مع المصادر وإعداد Ollama والأسعار.",
+    "twitterDescription": "مراجعة DocsGPT: الاستضافة الذاتية برخصة MIT تتضمن بحسب المشروع SSO وفرقًا وحصصًا. إجابات مع المصادر وإعداد Ollama والأسعار.",
     "audience": "لمن يستضيف خدماته بنفسه وللفرق التي تريد إجابات من مستنداتها وتجيد Docker أو المثبّت الطرفي.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2340,12 +3075,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**‏DocsGPT منصة قابلة للاستضافة الذاتية تجيب من مستنداتك مع المصادر وتشغّل الوكلاء، بنماذج محلية أو سحابية.** يقترح المثبّت افتراضياً نموذجاً مستضافاً، فغيّره إن وجب بقاء المستندات محلياً. تستند هذه المراجعة إلى المستودع والوثائق لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يجيب DocsGPT من مستنداتك مع المصادر ويشغّل الوكلاء، وبحسب المشروع يتضمن أيضًا SSO والفرق والحصص، كل ذلك في شيفرة برخصة MIT تستضيفها بنفسك.** يعمل بنماذج محلية أو سحابية؛ ويقترح المثبّت افتراضيًا نموذجًا مستضافًا، فغيّره إن وجب بقاء المستندات محليًا.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل DocsGPT محلياً بالكامل؟",
         "answer": "يمكنه ذلك. اختر محركاً محلياً مثل Ollama أو vLLM بدلاً من الخيار الافتراضي، وهو واجهة DocsGPT العامة المستضافة.",
         "bullets": [
+          "ما يميّزه: بحسب المشروع فإن SSO والفرق والحصص جزء من الشيفرة المرخّصة بـ MIT.",
           "رخصة MIT والاستضافة الذاتية مجانية؛ DocsGPT Cloud بسعر 20 دولاراً للمستخدم شهرياً.",
           "مثبّتات لـ macOS وLinux وWindows إضافة إلى Docker Compose.",
           "فحص الإصدار مفعّل افتراضياً ويمكن إيقافه."
@@ -2359,10 +3095,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "الحصول على DocsGPT",
-        "anchor": "get-it"
-      },
-      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2371,8 +3103,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "الحصول على DocsGPT",
+        "anchor": "get-it"
+      },
+      {
+        "label": "كيفية إعداد DocsGPT",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "إعداد النموذج المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2420,6 +3176,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يتضمن وكلاء ومحرر سير عمل مرئياً ودعم MCP وواجهة متوافقة مع OpenAI.",
           "صدر الإصدار 1.3.0 في 17 ديسمبر 2026.",
           "التشغيل دون إنترنت موثّق."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "تستند هذه المراجعة إلى مستودع DocsGPT ووثائقه وصفحتي الأسعار والخصوصية؛ ولم تختبر PromptQuorum تطبيق DocsGPT عمليًا."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "نظرة سريعة",
+        "columns": [
+          "البند",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "البند": "الإصدار",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "البند": "أحدث إصدار",
+            "DocsGPT": "1.3.0، 17 ديسمبر 2026"
+          },
+          {
+            "البند": "الرخصة",
+            "DocsGPT": "MIT"
+          },
+          {
+            "البند": "المنصة",
+            "DocsGPT": "macOS وLinux وWindows وDocker"
+          },
+          {
+            "البند": "النماذج المحلية",
+            "DocsGPT": "Ollama وvLLM وllama.cpp وخوادم أخرى متوافقة مع OpenAI"
+          },
+          {
+            "البند": "السعر",
+            "DocsGPT": "الاستضافة الذاتية مجانية؛ Cloud بـ 20 دولاراً للمستخدم شهرياً"
+          },
+          {
+            "البند": "الشركة",
+            "DocsGPT": "ARC53 LTD، اسكتلندا"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "ماذا يفعل DocsGPT",
+        "content": [
+          "**يفهرس DocsGPT ملفاتك ومصادرك ويجيب منها مع الاستشهادات.** كما يستطيع الوكلاء استدعاء الأدوات والعمل وفق جدول وتنفيذ سير العمل.",
+          "مخزن المتجهات الافتراضي هو FAISS، وتُذكر أيضاً pgvector وQdrant وElasticsearch وMilvus وMongoDB Atlas.",
+          "بعد التثبيت يصبح التطبيق متاحاً على `http://localhost:7091`."
         ]
       },
       "getIt": {
@@ -2454,53 +3263,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[صفحة الأسعار](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "يتطلب مسار Docker إصدار Docker Compose 2.24 أو أحدث. لم نجد متطلبات عتاد دنيا عامة في الصفحات التي قرأناها في 18 ديسمبر 2026."
+        "note": "يتطلب مسار Docker إصدار Docker Compose 2.24 أو أحدث. ولا تذكر الصفحات الواردة في المصادر حدًّا أدنى عامًّا للعتاد."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "نظرة سريعة",
-        "columns": [
-          "البند",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد DocsGPT",
+        "content": [
+          "**يتبع الترتيب دليل البدء السريع للمشروع.**"
         ],
-        "rows": [
-          {
-            "البند": "الإصدار",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "البند": "آخر تحديث",
-            "DocsGPT": "18 ديسمبر 2026"
-          },
-          {
-            "البند": "الرخصة",
-            "DocsGPT": "MIT"
-          },
-          {
-            "البند": "المنصة",
-            "DocsGPT": "macOS وLinux وWindows وDocker"
-          },
-          {
-            "البند": "النماذج المحلية",
-            "DocsGPT": "Ollama وvLLM وllama.cpp وخوادم أخرى متوافقة مع OpenAI"
-          },
-          {
-            "البند": "السعر",
-            "DocsGPT": "الاستضافة الذاتية مجانية؛ Cloud بـ 20 دولاراً للمستخدم شهرياً"
-          },
-          {
-            "البند": "الشركة",
-            "DocsGPT": "ARC53 LTD، اسكتلندا"
-          }
+        "numberedItems": [
+          "ثبّت Docker مع Compose 2.24 أو أحدث (Docker Desktop أو OrbStack على macOS)؛ وعلى Linux يعرض المثبّت تثبيته.",
+          "إن أردت قراءة السكربت أولًا فنزّله من docs.ac/install ثم شغّله.",
+          "شغّل `curl -fsSL https://docs.ac/install | bash` (على macOS وLinux) أو `irm https://docs.ac/install.ps1 | iex` (على Windows PowerShell).",
+          "أجب عن سؤالي `docsgpt up`: من يمكنه الوصول (هذا الحاسوب أو الشبكة أو نطاق مع HTTPS) وأي مزوّد نماذج.",
+          "للاستخدام المحلي اختر خادمًا متوافقًا مع OpenAI مثل Ollama أو vLLM بدل الخيار المستضاف.",
+          "افتح `http://localhost:7091` وأضف مستنداتك واطرح سؤالًا."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "ماذا يفعل DocsGPT",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
         "content": [
-          "**يفهرس DocsGPT ملفاتك ومصادرك ويجيب منها مع الاستشهادات.** كما يستطيع الوكلاء استدعاء الأدوات والعمل وفق جدول وتنفيذ سير العمل.",
-          "مخزن المتجهات الافتراضي هو FAISS، وتُذكر أيضاً pgvector وQdrant وElasticsearch وMilvus وMongoDB Atlas.",
-          "بعد التثبيت يصبح التطبيق متاحاً على `http://localhost:7091`."
+          "**تعتمد المتطلبات أساسًا على النموذج الذي تشغّله.**"
+        ],
+        "items": [
+          "**DocsGPT نفسه:** يعمل داخل Docker مع Compose 2.24 أو أحدث.",
+          "**خادم النموذج:** محركك (مثل Ollama) يحدد الذاكرة أو ذاكرة الفيديو المطلوبة.",
+          "**الحد الأدنى:** لا يذكره دليل البدء ولا صفحة الاستدلال المحلي."
         ]
       },
       "details": {
@@ -2536,14 +3325,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "المحرك",
+          "عنوان URL الافتراضي"
+        ],
+        "rows": [
+          {
+            "المحرك": "Ollama",
+            "عنوان URL الافتراضي": "`http://localhost:11434/v1`"
+          },
+          {
+            "المحرك": "خادم llama.cpp",
+            "عنوان URL الافتراضي": "`http://localhost:8000/v1`"
+          },
+          {
+            "المحرك": "vLLM",
+            "عنوان URL الافتراضي": "`http://localhost:8000/v1`"
+          },
+          {
+            "المحرك": "SGLang",
+            "عنوان URL الافتراضي": "`http://localhost:30000/v1`"
+          },
+          {
+            "المحرك": "TGI",
+            "عنوان URL الافتراضي": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "اضبط `LLM_PROVIDER=openai`، ومع Docker استبدل `localhost` بـ `host.docker.internal` بحسب [وثائق الاستدلال المحلي](https://docs.docsgpt.cloud/Models/local-inference)."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**إجابات من دليل.** ارفع ملفات PDF واسأل؛ وتذكر الإجابات مستنداتها المصدر.",
+          "**أداة دعم.** انشر وكيلًا على موقعك عبر أداة الدردشة.",
+          "**من الشيفرة.** وجّه حزمة OpenAI إلى `/v1`، أو دع عميل MCP مثل Claude أو Cursor يبحث في معرفة الوكيل."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**إبقاء النموذج الافتراضي مع ملفات خاصة.** وهو واجهة DocsGPT العامة المستضافة.",
+          "**ترك `LLM_NAME` فارغًا.** تقول الوثائق إن DocsGPT يسجّل مع خادمك النماذج المذكورة هناك فقط.",
+          "**غياب العامل الخلفي.** تقول [صفحة استكشاف الأخطاء](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx) إن معظم حالات «لا يحدث شيء» مثل تعليق الرفع تبدأ من هنا.",
+          "**تخطي الفحص المدمج.** عند الخلل شغّل `docsgpt doctor` أولًا."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**لا تبقى البيانات لديك مع الاستضافة الذاتية إلا إذا كان النموذج محلياً أيضاً.** لم تفحص PromptQuorum حركة البيانات."
+          "**لا تبقى البيانات لديك مع الاستضافة الذاتية إلا إذا كان النموذج محلياً أيضاً.**"
         ],
         "items": [
-          "يقترح المثبّت واجهة DocsGPT العامة المستضافة مزوّداً افتراضياً، ولا تذكر الصفحات المقروءة ما تخزنه هذه الخدمة.",
+          "يقترح المثبّت واجهة DocsGPT العامة المستضافة مزوّداً افتراضياً، ولا تذكر الصفحات الواردة في المصادر ما تخزنه هذه الخدمة.",
           "وفق الوثائق يرسل فحص الإصدار رقم الإصدار ومعرّف نسخة عشوائياً وإصدار Python والمنصة إلى خادم تابع لـ Arc53 عند بدء العامل وكل 7 ساعات.",
           "مزوّدو النماذج السحابية الذين تضبطهم يتلقون أسئلتك والمقاطع المرسلة معها.",
           "تذكر سياسة خصوصية Arc53 أنها لا تعالج أي بيانات عندما تشغّل DocsGPT على بنيتك الخاصة.",
@@ -2639,7 +3478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2647,11 +3486,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/docsgpt-review-hero-ko.webp",
-    "title": "DocsGPT 리뷰: 직접 호스팅하는 문서 AI",
-    "seoTitle": "DocsGPT 리뷰: Ollama로 직접 구축하는 문서 AI",
+    "title": "DocsGPT 리뷰: SSO와 팀 할당량을 갖춘 문서 AI",
+    "seoTitle": "DocsGPT 리뷰: SSO를 지원하는 MIT 문서 AI",
     "intro": "DocsGPT는 내 문서에 관한 질문에 출처를 붙여 답하고 AI 에이전트를 실행하는 오픈소스 플랫폼입니다. 직접 호스팅하고 로컬 모델에 연결할 수 있습니다. 이 리뷰는 설치, 로컬 설정, 외부 통신, 대안을 다룹니다.",
-    "metaDescription": "DocsGPT는 출처가 달린 문서 답변과 에이전트를 제공하는 MIT 라이선스의 자체 호스팅 플랫폼입니다. Ollama 로컬 설정, 데이터 흐름, 가격을 정리합니다.",
-    "twitterDescription": "DocsGPT 리뷰: 로컬 모델을 쓸 수 있는 자체 호스팅 문서 AI. 자료를 확인했으며 직접 사용 테스트는 하지 않았습니다.",
+    "metaDescription": "DocsGPT 리뷰: 프로젝트에 따르면 MIT 라이선스 자체 호스팅에 SSO, 팀, 할당량이 포함됩니다. 출처가 달린 답변, Ollama 설정, 가격을 정리했습니다.",
+    "twitterDescription": "DocsGPT 리뷰: 프로젝트에 따르면 MIT 라이선스 자체 호스팅에 SSO, 팀, 할당량이 포함됩니다. 출처가 달린 답변, Ollama 설정, 가격을 정리했습니다.",
     "audience": "자신의 문서에서 답을 얻고 싶고 Docker나 터미널 설치 프로그램을 쓸 수 있는 개인과 팀을 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2669,12 +3508,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "granite-embedding-311m"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DocsGPT는 문서 질문에 출처를 붙여 답하고 에이전트를 실행하는 자체 호스팅 플랫폼으로, 로컬 또는 클라우드 모델을 씁니다.** 설치 프로그램의 기본값은 호스팅 모델이므로 문서를 로컬에 두려면 바꾸세요. 이 리뷰는 저장소와 문서를 바탕으로 하며 직접 사용 테스트는 하지 않았습니다.",
+    "leadAnswerBlock": "**DocsGPT는 문서 질문에 출처를 붙여 답하고 에이전트를 실행하며, 프로젝트에 따르면 SSO·팀·할당량까지 직접 호스팅하는 MIT 라이선스 코드에 포함합니다.** 로컬 또는 클라우드 모델을 씁니다. 설치 프로그램의 기본값은 호스팅 모델이므로 문서를 로컬에 두려면 바꾸십시오.",
     "quickAnswerTop": {
       "ko": {
         "question": "DocsGPT는 완전히 로컬에서 실행되나요?",
         "answer": "가능합니다. 기본값인 호스팅형 DocsGPT 공개 API 대신 Ollama나 vLLM 같은 로컬 엔진을 선택하세요.",
         "bullets": [
+          "눈에 띄는 점: 프로젝트에 따르면 SSO·팀·할당량은 MIT 라이선스 코드에 포함됩니다.",
           "MIT 라이선스로 자체 호스팅은 무료이며 DocsGPT Cloud는 사용자당 월 20달러입니다.",
           "macOS, Linux, Windows 설치 프로그램과 Docker Compose를 제공합니다.",
           "버전 확인 기능은 기본으로 켜져 있고 끌 수 있습니다."
@@ -2688,10 +3528,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "DocsGPT 받기",
-        "anchor": "get-it"
-      },
-      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2700,8 +3536,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-docsgpt"
       },
       {
+        "label": "DocsGPT 받기",
+        "anchor": "get-it"
+      },
+      {
+        "label": "DocsGPT 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "로컬 모델 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2749,6 +3609,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "에이전트, 시각적 워크플로 편집기, MCP, OpenAI 호환 API를 제공합니다.",
           "1.3.0 버전은 2026년 12월 17일에 출시되었습니다.",
           "인터넷과 분리한 구성도 문서화되어 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "이 리뷰는 DocsGPT의 저장소, 문서, 가격 및 개인정보 페이지에 근거합니다. PromptQuorum은 DocsGPT를 직접 사용해 테스트하지 않았습니다."
+          }
+        ]
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "한눈에 보기",
+        "columns": [
+          "항목",
+          "DocsGPT"
+        ],
+        "rows": [
+          {
+            "항목": "버전",
+            "DocsGPT": "1.3.0"
+          },
+          {
+            "항목": "최신 릴리스",
+            "DocsGPT": "1.3.0, 2026년 12월 17일"
+          },
+          {
+            "항목": "라이선스",
+            "DocsGPT": "MIT"
+          },
+          {
+            "항목": "플랫폼",
+            "DocsGPT": "macOS, Linux, Windows, Docker"
+          },
+          {
+            "항목": "로컬 모델",
+            "DocsGPT": "Ollama, vLLM, llama.cpp 등 OpenAI 호환 서버"
+          },
+          {
+            "항목": "가격",
+            "DocsGPT": "자체 호스팅 무료, Cloud는 사용자당 월 20달러"
+          },
+          {
+            "항목": "회사",
+            "DocsGPT": "ARC53 LTD (스코틀랜드)"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-docsgpt",
+        "title": "DocsGPT가 하는 일",
+        "content": [
+          "**DocsGPT는 파일과 소스를 색인하고 이를 바탕으로 인용과 함께 답합니다.** 에이전트는 도구 호출, 예약 실행, 워크플로 처리도 할 수 있습니다.",
+          "기본 벡터 저장소는 FAISS이며 pgvector, Qdrant, Elasticsearch, Milvus, MongoDB Atlas도 안내되어 있습니다.",
+          "설치 후에는 `http://localhost:7091` 에서 접속합니다."
         ]
       },
       "getIt": {
@@ -2783,53 +3696,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[가격 페이지](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "Docker 방식은 Docker Compose 2.24 이상이 필요합니다. 확인한 페이지에서는 일반적인 최소 하드웨어 사양을 찾지 못했습니다."
+        "note": "Docker 방식은 Docker Compose 2.24 이상이 필요합니다. 출처에 있는 페이지에는 일반적인 최소 하드웨어 사양이 나와 있지 않습니다."
       },
-      "atAGlance": {
-        "id": "at-a-glance",
-        "title": "한눈에 보기",
-        "columns": [
-          "항목",
-          "DocsGPT"
+      "setup": {
+        "id": "setup",
+        "title": "DocsGPT 설정 방법",
+        "content": [
+          "**순서는 프로젝트의 빠른 시작 문서를 따릅니다.**"
         ],
-        "rows": [
-          {
-            "항목": "버전",
-            "DocsGPT": "1.3.0"
-          },
-          {
-            "항목": "최근 업데이트",
-            "DocsGPT": "2026년 12월 18일"
-          },
-          {
-            "항목": "라이선스",
-            "DocsGPT": "MIT"
-          },
-          {
-            "항목": "플랫폼",
-            "DocsGPT": "macOS, Linux, Windows, Docker"
-          },
-          {
-            "항목": "로컬 모델",
-            "DocsGPT": "Ollama, vLLM, llama.cpp 등 OpenAI 호환 서버"
-          },
-          {
-            "항목": "가격",
-            "DocsGPT": "자체 호스팅 무료, Cloud는 사용자당 월 20달러"
-          },
-          {
-            "항목": "회사",
-            "DocsGPT": "ARC53 LTD (스코틀랜드)"
-          }
+        "numberedItems": [
+          "Compose 2.24 이상이 포함된 Docker를 설치합니다(macOS는 Docker Desktop 또는 OrbStack). Linux에서는 설치 프로그램이 설치를 제안합니다.",
+          "스크립트를 먼저 읽고 싶다면 docs.ac/install에서 내려받아 확인한 뒤 실행합니다.",
+          "`curl -fsSL https://docs.ac/install | bash`(macOS, Linux) 또는 `irm https://docs.ac/install.ps1 | iex`(Windows PowerShell)를 실행합니다.",
+          "`docsgpt up`의 두 질문에 답합니다. 누가 접속할지(이 컴퓨터, 네트워크, HTTPS 도메인)와 어떤 모델 제공자를 쓸지입니다.",
+          "로컬로 쓰려면 호스팅 기본값 대신 Ollama나 vLLM 같은 OpenAI 호환 서버를 고릅니다.",
+          "`http://localhost:7091`을 열고 문서를 추가한 뒤 질문합니다."
         ]
       },
-      "whatIs": {
-        "id": "what-is-docsgpt",
-        "title": "DocsGPT가 하는 일",
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
         "content": [
-          "**DocsGPT는 파일과 소스를 색인하고 이를 바탕으로 인용과 함께 답합니다.** 에이전트는 도구 호출, 예약 실행, 워크플로 처리도 할 수 있습니다.",
-          "기본 벡터 저장소는 FAISS이며 pgvector, Qdrant, Elasticsearch, Milvus, MongoDB Atlas도 안내되어 있습니다.",
-          "설치 후에는 `http://localhost:7091` 에서 접속합니다."
+          "**필요 사양은 주로 실행하는 모델에 달려 있습니다.**"
+        ],
+        "items": [
+          "**DocsGPT 자체:** Compose 2.24 이상의 Docker에서 실행됩니다.",
+          "**모델 서버:** 사용하는 엔진(예: Ollama)에 따라 필요한 RAM이나 비디오 메모리가 정해집니다.",
+          "**최소 사양:** 빠른 시작과 로컬 추론 문서에는 나와 있지 않습니다."
         ]
       },
       "details": {
@@ -2865,14 +3758,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "엔진",
+          "기본 URL"
+        ],
+        "rows": [
+          {
+            "엔진": "Ollama",
+            "기본 URL": "`http://localhost:11434/v1`"
+          },
+          {
+            "엔진": "llama.cpp 서버",
+            "기본 URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "엔진": "vLLM",
+            "기본 URL": "`http://localhost:8000/v1`"
+          },
+          {
+            "엔진": "SGLang",
+            "기본 URL": "`http://localhost:30000/v1`"
+          },
+          {
+            "엔진": "TGI",
+            "기본 URL": "`http://localhost:8080/v1`"
+          }
+        ],
+        "note": "`LLM_PROVIDER=openai`로 설정하고, Docker에서는 `localhost`를 `host.docker.internal`로 바꿉니다([로컬 추론 문서](https://docs.docsgpt.cloud/Models/local-inference))."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**매뉴얼에서 답 찾기.** PDF를 올리고 질문하면 답에 출처 문서가 표시됩니다.",
+          "**지원 위젯.** 채팅 위젯으로 내 사이트에 에이전트를 게시합니다.",
+          "**코드에서 사용.** OpenAI SDK를 `/v1`에 연결하거나 Claude, Cursor 같은 MCP 클라이언트가 에이전트 지식을 검색하게 합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**비공개 파일에 기본 모델을 그대로 사용.** 기본값은 호스팅형 DocsGPT 공개 API입니다.",
+          "**`LLM_NAME`을 비워 둠.** 문서에 따르면 자체 서버에서는 여기에 적은 모델만 등록됩니다.",
+          "**백그라운드 워커 없음.** [문제 해결 페이지](https://github.com/arc53/DocsGPT/blob/main/docs/content/Deploying/Troubleshooting/index.mdx)에 따르면 업로드가 멈추는 등 ‘아무 일도 안 일어나는’ 문제는 대부분 여기서 시작됩니다.",
+          "**내장 점검 생략.** 이상이 있으면 먼저 `docsgpt doctor`를 실행합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**모델까지 로컬이어야 자체 호스팅으로 데이터가 내 쪽에 남습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**모델까지 로컬이어야 자체 호스팅으로 데이터가 내 쪽에 남습니다.**"
         ],
         "items": [
-          "설치 프로그램은 호스팅형 DocsGPT 공개 API를 기본 모델 제공자로 제안합니다. 확인한 페이지에는 이 서비스가 무엇을 저장하는지 나와 있지 않습니다.",
+          "설치 프로그램은 호스팅형 DocsGPT 공개 API를 기본 모델 제공자로 제안합니다. 출처의 페이지에는 이 서비스가 무엇을 저장하는지 나와 있지 않습니다.",
           "문서에 따르면 버전 확인은 워커 시작 시와 7시간마다 버전, 임의의 인스턴스 ID, Python 버전, 플랫폼 정보를 Arc53 서버로 보냅니다.",
           "클라우드 모델 제공자를 설정하면 질문과 함께 보낸 본문 일부가 해당 업체에 전달됩니다.",
           "Arc53 개인정보 처리방침은 자체 인프라에서 DocsGPT를 실행하면 어떤 데이터도 처리하지 않는다고 밝힙니다.",
@@ -2967,5 +3910,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

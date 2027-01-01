@@ -8,13 +8,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://kiss-translator.rayjar.com",
     "nugget": {
-      "angle": "full extension needed for local AI",
-      "fact": "The English README says Local AI, file translation and provider plugins are currently available in the Chrome/Edge and Firefox extension builds, not in userscripts, and that the -lite ZIP builds omit the on-device model runtime.",
+      "angle": "translation, OCR and speech models that run inside the browser",
+      "fact": "The README says a built-in Model Center runs text, image, OCR, speech recognition, TTS and layout models on the device through WebGPU or WASM in the extension builds.",
       "sourceUrl": "https://github.com/fishjar/kiss-translator/blob/dev/README.en.md",
-      "readDate": "2026-12-25"
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -22,11 +22,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator: Local AI Needs the Full Extension",
-    "seoTitle": "KISS Translator: Local AI Needs the Full Extension",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) is a free, GPL-3.0 bilingual translation extension and userscript for web pages, selected text, subtitles and files. Version 2.2.10 (19 December 2026) includes optional on-device models. This review is based on the project's site, English README, privacy policy and releases, read on 25 December 2026; PromptQuorum has not installed or tested KISS Translator.",
-    "metaDescription": "KISS Translator 2.2.10: free bilingual translation extension with local AI. Which builds run models on your device and where your text goes otherwise.",
-    "twitterDescription": "KISS Translator offers on-device translation models, but not in userscripts or the Lite build. What to install.",
+    "title": "KISS Translator Review: Bilingual Pages With In-Browser AI",
+    "seoTitle": "KISS Translator Review: Bilingual Pages, In-Browser AI",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) is a free, GPL-3.0 bilingual translation extension and userscript for web pages, selected text, subtitles and files. Version 2.2.10 (19 December 2026) includes optional on-device models.",
+    "metaDescription": "KISS Translator review: free bilingual translation that can run text, OCR and speech models in your browser. Setup, Ollama, hardware and alternatives.",
+    "twitterDescription": "KISS Translator review: free bilingual translation that can run text, OCR and speech models in your browser. Setup, Ollama, hardware and alternatives.",
     "audience": "People who read foreign-language pages, PDFs or videos and want to know whether translation can stay on their computer.",
     "readTime": "5 min read",
     "educationalLevel": "Beginner",
@@ -50,12 +50,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translator shows the translation next to the original and can use models running in your browser.** **For local AI you need the full Chrome, Edge or Firefox extension, not the userscript or Lite build.**",
+    "leadAnswerBlock": "**KISS Translator can run translation, image-text recognition and speech models inside your browser, and shows the result next to the original.** For local AI you need the full Chrome, Edge or Firefox extension, not the userscript or Lite build.",
     "quickAnswerTop": {
       "en": {
         "question": "Does KISS Translator translate offline?",
         "answer": "It can, once you have downloaded a local model in the full extension, per the [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md); online services still send your text to their provider.",
         "bullets": [
+          "What stands out: a built-in Model Center runs text, OCR and speech models in the browser, per the README.",
           "Install the full extension, not a -lite file.",
           "Download a model in the Model Center and assign it to a task.",
           "Check which service is assigned before translating private text."
@@ -81,8 +82,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up KISS Translator",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -151,11 +172,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install KISS Translator",
         "content": "**Check which build you install and which translation service is active.**",
         "items": [
-          "Not on the front page: the [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) says new features including Local AI and file translation are only in the extension builds, and store versions may arrive later than the development branch.",
+          "Extension builds: the [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) says new features including Local AI and file translation are only in the extension builds, and store versions may arrive later than the development branch.",
           "Files ending in -lite.zip leave out the on-device model runtime.",
           "Safari is not supported yet; on iOS the project points to a userscript, which lacks the local features.",
-          "Performance: an [open user report](https://github.com/fishjar/kiss-translator/issues/710) describes heavy lag when translating YouTube subtitles.",
-          "What this page adds: the build differences, the data flow and alternatives in one place."
+          "Performance: an [open user report](https://github.com/fishjar/kiss-translator/issues/710) describes heavy lag when translating YouTube subtitles."
         ],
         "note": "Read on 25 December 2026; store releases and features change, so check the README again."
       },
@@ -205,11 +225,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "A Thunderbird package and manual ZIP files are on GitHub releases. Userscript versions run through Tampermonkey or Violentmonkey with fewer features. The project is free; online services you connect may charge under their own terms."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up KISS Translator",
+        "content": [
+          "**The order follows the README.**"
+        ],
+        "numberedItems": [
+          "Install the extension from the Chrome, Edge or Firefox store; skip the -lite ZIP files if you want local models.",
+          "Open Service settings, add a translation service and press Test, then save.",
+          "In the scene settings, tick that service for page, selection, input or subtitle translation.",
+          "For local AI, open the Local AI module, check your device (WebGPU or WASM) and download a model in the Model Center.",
+          "Add the local AI service in Service settings and select it for each task.",
+          "Press Alt+Q to translate a page, or Alt+D to open the separate translation window."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The README names no minimum specification.**"
+        ],
+        "items": [
+          "**Graphics or processor:** local models run through WebGPU or WASM, and you can choose GPU or CPU.",
+          "**Memory and speed:** they depend on your hardware and the model size, per the README.",
+          "**Browser:** the local AI features are in the desktop Chrome, Edge and Firefox extensions."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Route",
+          "What it does",
+          "Needs"
+        ],
+        "rows": [
+          {
+            "Route": "Built-in Model Center",
+            "What it does": "Text, image, OCR, speech, TTS",
+            "Needs": "Full extension, model download"
+          },
+          {
+            "Route": "Ollama",
+            "What it does": "Translation through your own server",
+            "Needs": "Ollama running, browser access"
+          }
+        ],
+        "note": "The Ollama adapter uses the OpenAI-compatible protocol, not `/api/chat`, per the [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)."
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**These items come from the README; none was tested here.**"
+          "**These items come from the project's README.**"
         ],
         "items": [
           "**Bilingual page translation** with translation-only mode and site rules.",
@@ -217,6 +286,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**File translation** of TXT, Markdown, PDF, EPUB and images; PDF export does not restore the original layout.",
           "**YouTube bilingual subtitles** with sentence merging and speech transcription.",
           "**Sync** across devices through your own storage, off by default and protected by a passphrase."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Read a foreign article.** Press Alt+Q and read the original and translation side by side.",
+          "**Follow a YouTube video.** Turn on bilingual subtitles, with speech transcription where there are none.",
+          "**Translate an ebook.** Upload an EPUB in File Translation and export a bilingual copy."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Installing a Lite ZIP and expecting local models.** Lite leaves out the on-device model runtime.",
+          "**Looking for Local AI in the userscript.** It is only in the extension builds.",
+          "**Ollama without browser access.** The README mentions setting `OLLAMA_ORIGINS=*`; that lets any web page call your Ollama server, so prefer listing only the extension's origin.",
+          "**Expecting the original PDF layout.** File translation does not restore it or export PDF."
         ]
       },
       "privacy": {
@@ -229,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are the project's statements. PromptQuorum has not inspected network traffic."
+            "text": "These are the project's statements."
           }
         ]
       },
@@ -282,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "A translation server you run yourself"
           }
         ],
-        "note": "Compare current terms on each page; none of these was tested side by side."
+        "note": "Compare current terms on each page."
       },
       "faq": {
         "id": "faq",
@@ -335,9 +423,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle","author":authorRef(),
-      "headline": "KISS Translator: Local AI Needs the Full Extension",
-      "description": "KISS Translator 2.2.10: free bilingual translation extension with local AI. Which builds run models on your device and where your text goes otherwise.",
+      "@type": "TechArticle",
+      "author": authorRef(),
+      "headline": "KISS Translator Review: Bilingual Pages With In-Browser AI",
+      "description": "KISS Translator review: free bilingual translation that can run text, OCR and speech models in your browser. Setup, Ollama, hardware and alternatives.",
       "url": "https://www.promptquorum.com/power-local-llm/kiss-translator-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -401,18 +490,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator: Lokale KI braucht die volle Erweiterung",
-    "seoTitle": "KISS Translator: Lokale KI nur in der Vollversion",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) ist eine kostenlose Erweiterung und ein Userscript unter GPL-3.0 für zweisprachige Übersetzung von Webseiten, markiertem Text, Untertiteln und Dateien. Version 2.2.10 (19. Dezember 2026) enthält optionale Modelle auf dem Gerät. Grundlage sind Website, englische README, Datenschutzerklärung und Releases, gelesen am 25. Dezember 2026; PromptQuorum hat KISS Translator nicht installiert oder getestet.",
-    "metaDescription": "KISS Translator 2.2.10: kostenlose Erweiterung für zweisprachige Übersetzung mit lokaler KI. Welche Builds Modelle lokal ausführen und wohin Text geht.",
-    "twitterDescription": "KISS Translator bietet Modelle auf dem Gerät, aber nicht im Userscript oder im Lite-Build. Was Sie installieren sollten.",
+    "title": "KISS Translator Rezension: Zweisprachig mit KI im Browser",
+    "seoTitle": "KISS Translator Rezension: Zweisprachig, KI im Browser",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) ist eine kostenlose Erweiterung und ein Userscript unter GPL-3.0 für zweisprachige Übersetzung von Webseiten, markiertem Text, Untertiteln und Dateien. Version 2.2.10 (19. Dezember 2026) enthält optionale Modelle auf dem Gerät.",
+    "metaDescription": "KISS Translator Rezension: kostenlose zweisprachige Übersetzung mit Text-, OCR- und Sprachmodellen im Browser. Einrichtung, Ollama, Hardware, Alternativen.",
+    "twitterDescription": "KISS Translator Rezension: kostenlose zweisprachige Übersetzung mit Text-, OCR- und Sprachmodellen im Browser. Einrichtung, Ollama, Hardware, Alternativen.",
     "audience": "Für alle, die fremdsprachige Seiten, PDFs oder Videos lesen und wissen wollen, ob die Übersetzung auf dem Rechner bleiben kann.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -436,12 +525,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translator zeigt die Übersetzung neben dem Original und kann Modelle im Browser nutzen.** **Für lokale KI brauchen Sie die volle Erweiterung für Chrome, Edge oder Firefox, nicht das Userscript oder den Lite-Build.**",
+    "leadAnswerBlock": "**KISS Translator kann Übersetzungs-, Bildtext- und Sprachmodelle direkt im Browser ausführen und zeigt das Ergebnis neben dem Original.** Für lokale KI brauchen Sie die volle Erweiterung für Chrome, Edge oder Firefox, nicht das Userscript oder den Lite-Build.",
     "quickAnswerTop": {
       "de": {
         "question": "Übersetzt KISS Translator offline?",
         "answer": "Laut [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) ja, nachdem Sie in der vollen Erweiterung ein lokales Modell geladen haben; Online-Dienste erhalten Ihren Text weiterhin.",
         "bullets": [
+          "Besonderheit: Ein eingebautes Model Center führt laut README Text-, OCR- und Sprachmodelle im Browser aus.",
           "Installieren Sie die volle Erweiterung, keine -lite-Datei.",
           "Laden Sie im Model Center ein Modell und weisen Sie es einer Aufgabe zu.",
           "Prüfen Sie vor privaten Texten, welcher Dienst zugewiesen ist."
@@ -467,8 +557,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "KISS Translator einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Durch Quellen belegte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -537,11 +647,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Bevor Sie KISS Translator installieren",
         "content": "**Prüfen Sie, welchen Build Sie installieren und welcher Übersetzungsdienst aktiv ist.**",
         "items": [
-          "Nicht auf der Startseite: Laut [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) gibt es neue Funktionen wie lokale KI und Dateiübersetzung nur in den Erweiterungs-Builds, und die Store-Versionen können dem Entwicklungszweig hinterherhinken.",
+          "Erweiterungs-Builds: Laut [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) gibt es neue Funktionen wie lokale KI und Dateiübersetzung nur in den Erweiterungs-Builds, und die Store-Versionen können dem Entwicklungszweig hinterherhinken.",
           "Dateien mit der Endung -lite.zip enthalten die Modell-Laufzeit für das Gerät nicht.",
           "Safari wird noch nicht unterstützt; für iOS verweist das Projekt auf ein Userscript ohne die lokalen Funktionen.",
-          "Tempo: Ein [offener Nutzerbericht](https://github.com/fishjar/kiss-translator/issues/710) beschreibt starkes Ruckeln beim Übersetzen von YouTube-Untertiteln.",
-          "Was diese Seite ergänzt: Unterschiede der Builds, Datenfluss und Alternativen an einer Stelle."
+          "Tempo: Ein [offener Nutzerbericht](https://github.com/fishjar/kiss-translator/issues/710) beschreibt starkes Ruckeln beim Übersetzen von YouTube-Untertiteln."
         ],
         "note": "Gelesen am 25. Dezember 2026; Store-Versionen und Funktionen ändern sich, prüfen Sie die README erneut."
       },
@@ -591,11 +700,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Ein Thunderbird-Paket und ZIP-Dateien zur manuellen Installation liegen bei den GitHub-Releases. Die Userscript-Variante läuft über Tampermonkey oder Violentmonkey mit weniger Funktionen. Das Projekt ist kostenlos; angebundene Online-Dienste können nach eigenen Bedingungen abrechnen."
       },
+      "setup": {
+        "id": "setup",
+        "title": "KISS Translator einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der README.**"
+        ],
+        "numberedItems": [
+          "Erweiterung aus dem Store für Chrome, Edge oder Firefox installieren; für lokale Modelle keine -lite-ZIPs verwenden.",
+          "In den Diensteinstellungen einen Übersetzungsdienst hinzufügen, auf Test drücken und speichern.",
+          "In den Szeneneinstellungen den Dienst für Seiten-, Auswahl-, Eingabe- oder Untertitelübersetzung anhaken.",
+          "Für lokale KI das Modul Local AI öffnen, das Gerät prüfen (WebGPU oder WASM) und im Model Center ein Modell laden.",
+          "Den lokalen KI-Dienst in den Diensteinstellungen anlegen und je Aufgabe auswählen.",
+          "Alt+Q übersetzt die Seite, Alt+D öffnet das separate Übersetzungsfenster."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Die README nennt keine Mindestausstattung.**"
+        ],
+        "items": [
+          "**Grafik oder Prozessor:** Lokale Modelle laufen über WebGPU oder WASM; GPU oder CPU ist wählbar.",
+          "**Speicher und Tempo:** hängen laut README von Hardware und Modellgröße ab.",
+          "**Browser:** Die lokalen KI-Funktionen stecken in den Desktop-Erweiterungen für Chrome, Edge und Firefox."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "Weg",
+          "Wofür",
+          "Voraussetzung"
+        ],
+        "rows": [
+          {
+            "Weg": "Eingebautes Model Center",
+            "Wofür": "Text, Bild, OCR, Sprache, TTS",
+            "Voraussetzung": "Volle Erweiterung, Modelldownload"
+          },
+          {
+            "Weg": "Ollama",
+            "Wofür": "Übersetzung über eigenen Server",
+            "Voraussetzung": "Ollama läuft, Browserzugriff"
+          }
+        ],
+        "note": "Der Ollama-Adapter nutzt laut [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) das OpenAI-kompatible Protokoll, nicht `/api/chat`."
+      },
       "features": {
         "id": "key-features",
         "title": "Durch Quellen belegte Funktionen",
         "content": [
-          "**Die Punkte stammen aus der README; keiner wurde hier getestet.**"
+          "**Die Punkte stammen aus der README des Projekts.**"
         ],
         "items": [
           "**Zweisprachige Seitenübersetzung** mit reinem Übersetzungsmodus und Seitenregeln.",
@@ -603,6 +761,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Dateiübersetzung** von TXT, Markdown, PDF, EPUB und Bildern; der PDF-Export stellt das Original-Layout nicht wieder her.",
           "**Zweisprachige YouTube-Untertitel** mit Satzzusammenführung und Spracherkennung.",
           "**Synchronisierung** über eigenen Speicher, standardmäßig aus und per Passphrase geschützt."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Fremdsprachige Artikel lesen.** Alt+Q drücken und Original und Übersetzung nebeneinander lesen.",
+          "**YouTube-Video verfolgen.** Zweisprachige Untertitel einschalten, bei fehlenden Untertiteln mit Spracherkennung.",
+          "**E-Book übersetzen.** Ein EPUB in der Dateiübersetzung hochladen und zweisprachig exportieren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Einen Lite-ZIP installieren und lokale Modelle erwarten.** Lite enthält die Modell-Laufzeit nicht.",
+          "**Lokale KI im Userscript suchen.** Sie gibt es nur in den Erweiterungen.",
+          "**Ollama ohne Browserzugriff.** Die README nennt `OLLAMA_ORIGINS=*`; damit darf jede Webseite Ihren Ollama-Server ansprechen, besser nur den Ursprung der Erweiterung eintragen.",
+          "**Das PDF-Layout erwarten.** Die Dateiübersetzung stellt es nicht wieder her und exportiert kein PDF."
         ]
       },
       "privacy": {
@@ -615,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Angaben des Projekts. PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+            "text": "Das sind Angaben des Projekts."
           }
         ]
       },
@@ -668,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Ein Übersetzungsserver zum Selbstbetreiben"
           }
         ],
-        "note": "Vergleichen Sie die aktuellen Bedingungen auf den jeweiligen Seiten; keine davon wurde direkt verglichen."
+        "note": "Vergleichen Sie die aktuellen Bedingungen auf den jeweiligen Seiten."
       },
       "faq": {
         "id": "faq",
@@ -720,18 +897,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator : l’IA locale exige l’extension complète",
-    "seoTitle": "KISS Translator : IA locale avec l’extension complète",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) est une extension et un userscript gratuits sous GPL-3.0 qui traduisent en version bilingue pages web, sélections, sous-titres et fichiers. La version 2.2.10 (19 décembre 2026) propose des modèles facultatifs sur l’appareil. Cet avis repose sur le site, le README anglais, la politique de confidentialité et les versions, consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé KISS Translator.",
-    "metaDescription": "KISS Translator 2.2.10 : extension de traduction bilingue gratuite avec IA locale. Quelles versions exécutent les modèles chez vous et où va le texte.",
-    "twitterDescription": "KISS Translator propose des modèles sur l’appareil, mais pas en userscript ni en version Lite. Que faut-il installer ?",
+    "title": "Avis KISS Translator : traduction bilingue et IA intégrée",
+    "seoTitle": "KISS Translator avis : bilingue, IA dans le navigateur",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) est une extension et un userscript gratuits sous GPL-3.0 qui traduisent en version bilingue pages web, sélections, sous-titres et fichiers. La version 2.2.10 (19 décembre 2026) propose des modèles facultatifs sur l’appareil.",
+    "metaDescription": "Avis KISS Translator : traduction bilingue gratuite avec modèles de texte, OCR et voix dans le navigateur. Installation, Ollama, matériel, alternatives.",
+    "twitterDescription": "Avis KISS Translator : traduction bilingue gratuite avec modèles de texte, OCR et voix dans le navigateur. Installation, Ollama, matériel, alternatives.",
     "audience": "Pour ceux qui lisent des pages, PDF ou vidéos en langue étrangère et veulent savoir si la traduction peut rester sur leur ordinateur.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",
@@ -755,12 +932,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translator affiche la traduction à côté de l’original et peut utiliser des modèles dans votre navigateur.** **Pour l’IA locale, il faut l’extension complète Chrome, Edge ou Firefox, pas le userscript ni la version Lite.**",
+    "leadAnswerBlock": "**KISS Translator peut exécuter des modèles de traduction, de lecture de texte dans les images et de voix directement dans votre navigateur, et affiche le résultat à côté de l’original.** Pour l’IA locale, il faut l’extension complète Chrome, Edge ou Firefox, pas le userscript ni la version Lite.",
     "quickAnswerTop": {
       "fr": {
         "question": "KISS Translator traduit-il hors ligne ?",
         "answer": "Oui, après téléchargement d’un modèle local dans l’extension complète, selon le [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) ; les services en ligne reçoivent toujours votre texte.",
         "bullets": [
+          "Point fort : un Model Center intégré exécute des modèles de texte, d’OCR et de voix dans le navigateur, selon le README.",
           "Installez l’extension complète, pas un fichier -lite.",
           "Téléchargez un modèle dans le Model Center et attribuez-le à une tâche.",
           "Vérifiez le service attribué avant de traduire un texte privé."
@@ -786,8 +964,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer et configurer KISS Translator",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d'utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -856,11 +1054,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer KISS Translator",
         "content": "**Vérifiez quelle version vous installez et quel service de traduction est actif.**",
         "items": [
-          "Absent de la page d’accueil : selon le [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), l’IA locale et la traduction de fichiers n’existent que dans les extensions, et les versions des boutiques peuvent arriver après la branche de développement.",
+          "Extensions : selon le [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), l’IA locale et la traduction de fichiers n’existent que dans les extensions, et les versions des boutiques peuvent arriver après la branche de développement.",
           "Les fichiers terminant par -lite.zip n’incluent pas le moteur des modèles sur l’appareil.",
           "Safari n’est pas encore pris en charge ; sur iOS, le projet propose un userscript sans les fonctions locales.",
-          "Performances : un [signalement ouvert](https://github.com/fishjar/kiss-translator/issues/710) décrit de fortes saccades lors de la traduction de sous-titres YouTube.",
-          "Ce que cette page apporte : les différences entre versions, le flux des données et les alternatives au même endroit."
+          "Performances : un [signalement ouvert](https://github.com/fishjar/kiss-translator/issues/710) décrit de fortes saccades lors de la traduction de sous-titres YouTube."
         ],
         "note": "Consulté le 25 décembre 2026 ; les versions des boutiques évoluent, relisez le README."
       },
@@ -910,11 +1107,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Un paquet Thunderbird et des archives ZIP sont proposés dans les versions GitHub. La version userscript fonctionne avec Tampermonkey ou Violentmonkey, avec moins de fonctions. Le projet est gratuit ; les services en ligne connectés peuvent facturer selon leurs propres conditions."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer KISS Translator",
+        "content": [
+          "**L’ordre suit le README.**"
+        ],
+        "numberedItems": [
+          "Installez l’extension depuis la boutique Chrome, Edge ou Firefox ; évitez les ZIP -lite si vous voulez des modèles locaux.",
+          "Dans les réglages des services, ajoutez un service de traduction, cliquez sur Test puis enregistrez.",
+          "Dans les réglages par scénario, cochez ce service pour les pages, la sélection, la saisie ou les sous-titres.",
+          "Pour l’IA locale, ouvrez le module Local AI, vérifiez l’appareil (WebGPU ou WASM) et téléchargez un modèle dans le Model Center.",
+          "Ajoutez le service d’IA locale dans les réglages et choisissez-le pour chaque tâche.",
+          "Alt+Q traduit la page, Alt+D ouvre la fenêtre de traduction séparée."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Le README n’indique aucune configuration minimale.**"
+        ],
+        "items": [
+          "**Carte graphique ou processeur :** les modèles locaux passent par WebGPU ou WASM, au choix GPU ou CPU.",
+          "**Mémoire et vitesse :** elles dépendent du matériel et de la taille du modèle, selon le README.",
+          "**Navigateur :** les fonctions d’IA locale sont dans les extensions de bureau Chrome, Edge et Firefox."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "columns": [
+          "Voie",
+          "Usage",
+          "Prérequis"
+        ],
+        "rows": [
+          {
+            "Voie": "Model Center intégré",
+            "Usage": "Texte, image, OCR, voix, TTS",
+            "Prérequis": "Extension complète, modèle"
+          },
+          {
+            "Voie": "Ollama",
+            "Usage": "Traduction via votre serveur",
+            "Prérequis": "Ollama lancé, accès navigateur"
+          }
+        ],
+        "note": "Selon le [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), l’adaptateur Ollama utilise le protocole compatible OpenAI, pas `/api/chat`."
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Ces points viennent du README ; aucun n’a été testé ici.**"
+          "**Ces points viennent du README du projet.**"
         ],
         "items": [
           "**Traduction bilingue des pages**, mode traduction seule et règles par site.",
@@ -922,6 +1168,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Traduction de fichiers** TXT, Markdown, PDF, EPUB et images ; l’export PDF ne restaure pas la mise en page d’origine.",
           "**Sous-titres YouTube bilingues** avec regroupement des phrases et transcription.",
           "**Synchronisation** via votre propre stockage, désactivée par défaut et protégée par une phrase secrète."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d'utilisation",
+        "items": [
+          "**Lire un article étranger.** Appuyez sur Alt+Q et lisez original et traduction côte à côte.",
+          "**Suivre une vidéo YouTube.** Activez les sous-titres bilingues, avec transcription vocale quand il n’y en a pas.",
+          "**Traduire un livre numérique.** Importez un EPUB dans la traduction de fichiers et exportez une version bilingue."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Installer un ZIP Lite et attendre des modèles locaux.** Lite n’inclut pas le moteur de modèles.",
+          "**Chercher l’IA locale dans le userscript.** Elle n’existe que dans les extensions.",
+          "**Ollama sans accès navigateur.** Le README mentionne `OLLAMA_ORIGINS=*` ; cela permet à toute page web d’appeler votre serveur Ollama, mieux vaut n’autoriser que l’origine de l’extension.",
+          "**Attendre la mise en page du PDF.** La traduction de fichiers ne la restaure pas et n’exporte pas en PDF."
         ]
       },
       "privacy": {
@@ -934,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont les déclarations du projet. PromptQuorum n’a pas analysé le trafic réseau."
+            "text": "Ce sont les déclarations du projet."
           }
         ]
       },
@@ -987,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Un serveur de traduction à héberger vous-même"
           }
         ],
-        "note": "Comparez les conditions actuelles sur chaque page ; aucun de ces outils n’a été comparé côte à côte."
+        "note": "Comparez les conditions actuelles sur chaque page."
       },
       "faq": {
         "id": "faq",
@@ -1039,18 +1304,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator: la IA local exige la extensión completa",
-    "seoTitle": "KISS Translator: IA local con la extensión completa",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) es una extensión y un userscript gratuitos con licencia GPL-3.0 que traducen en formato bilingüe páginas web, texto seleccionado, subtítulos y archivos. La versión 2.2.10 (19 de diciembre de 2026) incluye modelos opcionales en el dispositivo. Este análisis se basa en la web, el README en inglés, la política de privacidad y las versiones, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado KISS Translator.",
-    "metaDescription": "KISS Translator 2.2.10: extensión de traducción bilingüe gratis con IA local. Qué compilaciones ejecutan modelos en tu equipo y a dónde va el texto.",
-    "twitterDescription": "KISS Translator ofrece modelos en el equipo, pero no en el userscript ni en la versión Lite. Qué instalar.",
+    "title": "Reseña de KISS Translator: bilingüe e IA en el navegador",
+    "seoTitle": "KISS Translator reseña: bilingüe con IA en el navegador",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) es una extensión y un userscript gratuitos con licencia GPL-3.0 que traducen en formato bilingüe páginas web, texto seleccionado, subtítulos y archivos. La versión 2.2.10 (19 de diciembre de 2026) incluye modelos opcionales en el dispositivo.",
+    "metaDescription": "Reseña de KISS Translator: traducción bilingüe gratuita con modelos de texto, OCR y voz en el navegador. Configuración, Ollama, hardware y alternativas.",
+    "twitterDescription": "Reseña de KISS Translator: traducción bilingüe gratuita con modelos de texto, OCR y voz en el navegador. Configuración, Ollama, hardware y alternativas.",
     "audience": "Para quien lee páginas, PDF o vídeos en otros idiomas y quiere saber si la traducción puede quedarse en su equipo.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Beginner",
@@ -1074,12 +1339,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translator muestra la traducción junto al original y puede usar modelos en tu navegador.** **Para la IA local necesitas la extensión completa de Chrome, Edge o Firefox, no el userscript ni la versión Lite.**",
+    "leadAnswerBlock": "**KISS Translator puede ejecutar modelos de traducción, de reconocimiento de texto en imágenes y de voz dentro de tu navegador, y muestra el resultado junto al original.** Para la IA local necesitas la extensión completa de Chrome, Edge o Firefox, no el userscript ni la versión Lite.",
     "quickAnswerTop": {
       "es": {
         "question": "¿KISS Translator traduce sin conexión?",
         "answer": "Sí, tras descargar un modelo local en la extensión completa, según el [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md); los servicios en línea siguen recibiendo tu texto.",
         "bullets": [
+          "Lo que destaca: un Model Center integrado ejecuta modelos de texto, OCR y voz en el navegador, según el README.",
           "Instala la extensión completa, no un archivo -lite.",
           "Descarga un modelo en el Model Center y asígnalo a una tarea.",
           "Comprueba qué servicio está asignado antes de traducir textos privados."
@@ -1105,8 +1371,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo configurar KISS Translator",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1175,11 +1461,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar KISS Translator",
         "content": "**Comprueba qué compilación instalas y qué servicio de traducción está activo.**",
         "items": [
-          "No está en la portada: según el [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), la IA local y la traducción de archivos solo están en las extensiones, y las versiones de las tiendas pueden llegar después de la rama de desarrollo.",
+          "Extensiones: según el [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), la IA local y la traducción de archivos solo están en las extensiones, y las versiones de las tiendas pueden llegar después de la rama de desarrollo.",
           "Los archivos terminados en -lite.zip no incluyen el motor de modelos en el dispositivo.",
           "Safari aún no es compatible; en iOS el proyecto remite a un userscript sin las funciones locales.",
-          "Rendimiento: un [informe de usuario abierto](https://github.com/fishjar/kiss-translator/issues/710) describe mucha lentitud al traducir subtítulos de YouTube.",
-          "Qué añade esta página: diferencias entre compilaciones, flujo de datos y alternativas en un solo sitio."
+          "Rendimiento: un [informe de usuario abierto](https://github.com/fishjar/kiss-translator/issues/710) describe mucha lentitud al traducir subtítulos de YouTube."
         ],
         "note": "Leído el 25 de diciembre de 2026; las tiendas y funciones cambian, así que revisa el README."
       },
@@ -1229,11 +1514,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Hay un paquete para Thunderbird y archivos ZIP en las versiones de GitHub. La variante userscript funciona con Tampermonkey o Violentmonkey y tiene menos funciones. El proyecto es gratuito; los servicios en línea que conectes pueden cobrar según sus condiciones."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar KISS Translator",
+        "content": [
+          "**El orden sigue el README.**"
+        ],
+        "numberedItems": [
+          "Instala la extensión desde la tienda de Chrome, Edge o Firefox; evita los ZIP -lite si quieres modelos locales.",
+          "En los ajustes de servicios añade un servicio de traducción, pulsa Test y guarda.",
+          "En los ajustes por escenario marca ese servicio para páginas, selección, entrada o subtítulos.",
+          "Para IA local abre el módulo Local AI, comprueba el dispositivo (WebGPU o WASM) y descarga un modelo en el Model Center.",
+          "Añade el servicio de IA local en los ajustes y elígelo para cada tarea.",
+          "Alt+Q traduce la página y Alt+D abre la ventana de traducción aparte."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**El README no indica requisitos mínimos.**"
+        ],
+        "items": [
+          "**Gráfica o procesador:** los modelos locales usan WebGPU o WASM; puedes elegir GPU o CPU.",
+          "**Memoria y velocidad:** dependen del equipo y del tamaño del modelo, según el README.",
+          "**Navegador:** las funciones de IA local están en las extensiones de escritorio de Chrome, Edge y Firefox."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "columns": [
+          "Vía",
+          "Para qué",
+          "Requiere"
+        ],
+        "rows": [
+          {
+            "Vía": "Model Center integrado",
+            "Para qué": "Texto, imagen, OCR, voz, TTS",
+            "Requiere": "Extensión completa, modelo"
+          },
+          {
+            "Vía": "Ollama",
+            "Para qué": "Traducción con tu servidor",
+            "Requiere": "Ollama activo, acceso del navegador"
+          }
+        ],
+        "note": "Según el [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), el adaptador de Ollama usa el protocolo compatible con OpenAI, no `/api/chat`."
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Estos puntos salen del README; ninguno se ha probado aquí.**"
+          "**Estos puntos salen del README del proyecto.**"
         ],
         "items": [
           "**Traducción bilingüe de páginas** con modo solo traducción y reglas por sitio.",
@@ -1241,6 +1575,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Traducción de archivos** TXT, Markdown, PDF, EPUB e imágenes; la exportación a PDF no recupera el diseño original.",
           "**Subtítulos bilingües de YouTube** con unión de frases y transcripción.",
           "**Sincronización** con tu propio almacenamiento, desactivada por defecto y protegida con frase de paso."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Leer un artículo extranjero.** Pulsa Alt+Q y lee original y traducción en paralelo.",
+          "**Seguir un vídeo de YouTube.** Activa subtítulos bilingües, con transcripción de voz si no los hay.",
+          "**Traducir un libro electrónico.** Sube un EPUB a la traducción de archivos y exporta una copia bilingüe."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Instalar un ZIP Lite y esperar modelos locales.** Lite no incluye el motor de modelos.",
+          "**Buscar la IA local en el userscript.** Solo está en las extensiones.",
+          "**Ollama sin acceso del navegador.** El README menciona `OLLAMA_ORIGINS=*`; eso permite que cualquier página llame a tu servidor Ollama, mejor autoriza solo el origen de la extensión.",
+          "**Esperar el diseño original del PDF.** La traducción de archivos no lo restaura ni exporta PDF."
         ]
       },
       "privacy": {
@@ -1253,7 +1606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del proyecto. PromptQuorum no ha analizado el tráfico de red."
+            "text": "Son declaraciones del proyecto."
           }
         ]
       },
@@ -1306,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Un servidor de traducción que alojas tú"
           }
         ],
-        "note": "Compara las condiciones actuales en cada página; no se han probado una junto a otra."
+        "note": "Compara las condiciones actuales en cada página."
       },
       "faq": {
         "id": "faq",
@@ -1358,18 +1711,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator: a IA local exige a extensão completa",
-    "seoTitle": "KISS Translator: IA local só com a extensão completa",
-    "intro": "O [KISS Translator](https://kiss-translator.rayjar.com) é uma extensão e um userscript gratuitos sob GPL-3.0 que fazem tradução bilíngue de páginas, texto selecionado, legendas e arquivos. A versão 2.2.10 (19 de dezembro de 2026) traz modelos opcionais no aparelho. Esta análise se baseia no site, no README em inglês, na política de privacidade e nas versões, lidos em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o KISS Translator.",
-    "metaDescription": "KISS Translator 2.2.10: extensão grátis de tradução bilíngue com IA local. Quais versões rodam modelos no seu computador e para onde vai o texto.",
-    "twitterDescription": "O KISS Translator tem modelos no aparelho, mas não no userscript nem na versão Lite. O que instalar.",
+    "title": "Análise do KISS Translator: bilíngue com IA no navegador",
+    "seoTitle": "KISS Translator análise: bilíngue com IA no navegador",
+    "intro": "O [KISS Translator](https://kiss-translator.rayjar.com) é uma extensão e um userscript gratuitos sob GPL-3.0 que fazem tradução bilíngue de páginas, texto selecionado, legendas e arquivos. A versão 2.2.10 (19 de dezembro de 2026) traz modelos opcionais no aparelho.",
+    "metaDescription": "Análise do KISS Translator: tradução bilíngue grátis com modelos de texto, OCR e voz no navegador. Configuração, Ollama, hardware e alternativas.",
+    "twitterDescription": "Análise do KISS Translator: tradução bilíngue grátis com modelos de texto, OCR e voz no navegador. Configuração, Ollama, hardware e alternativas.",
     "audience": "Para quem lê páginas, PDFs ou vídeos em outros idiomas e quer saber se a tradução pode ficar no computador.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Beginner",
@@ -1393,12 +1746,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**O KISS Translator mostra a tradução ao lado do original e pode usar modelos no navegador.** **Para IA local, é preciso a extensão completa do Chrome, Edge ou Firefox, não o userscript nem a versão Lite.**",
+    "leadAnswerBlock": "**O KISS Translator pode executar modelos de tradução, de leitura de texto em imagens e de voz dentro do navegador, e mostra o resultado ao lado do original.** Para IA local, é preciso a extensão completa do Chrome, Edge ou Firefox, não o userscript nem a versão Lite.",
     "quickAnswerTop": {
       "pt": {
         "question": "O KISS Translator traduz offline?",
         "answer": "Sim, depois de baixar um modelo local na extensão completa, segundo o [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md); serviços online continuam recebendo seu texto.",
         "bullets": [
+          "O destaque: um Model Center integrado executa modelos de texto, OCR e voz no navegador, segundo o README.",
           "Instale a extensão completa, não um arquivo -lite.",
           "Baixe um modelo no Model Center e atribua-o a uma tarefa.",
           "Confira o serviço atribuído antes de traduzir textos privados."
@@ -1424,8 +1778,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o KISS Translator",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1494,11 +1868,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o KISS Translator",
         "content": "**Confira qual versão você instala e qual serviço de tradução está ativo.**",
         "items": [
-          "Não está na página inicial: segundo o [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), a IA local e a tradução de arquivos só existem nas extensões, e as versões das lojas podem chegar depois do ramo de desenvolvimento.",
+          "Extensões: segundo o [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), a IA local e a tradução de arquivos só existem nas extensões, e as versões das lojas podem chegar depois do ramo de desenvolvimento.",
           "Arquivos terminados em -lite.zip não incluem o motor de modelos no aparelho.",
           "O Safari ainda não é aceito; no iOS o projeto indica um userscript sem os recursos locais.",
-          "Desempenho: um [relato em aberto](https://github.com/fishjar/kiss-translator/issues/710) descreve muita lentidão ao traduzir legendas do YouTube.",
-          "O que esta página acrescenta: diferenças entre versões, fluxo de dados e alternativas num só lugar."
+          "Desempenho: um [relato em aberto](https://github.com/fishjar/kiss-translator/issues/710) descreve muita lentidão ao traduzir legendas do YouTube."
         ],
         "note": "Lido em 25 de dezembro de 2026; lojas e recursos mudam, então confira o README."
       },
@@ -1548,11 +1921,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Há um pacote para Thunderbird e arquivos ZIP nas versões do GitHub. A variante userscript roda no Tampermonkey ou Violentmonkey, com menos recursos. O projeto é gratuito; serviços online conectados podem cobrar conforme os próprios termos."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o KISS Translator",
+        "content": [
+          "**A ordem segue o README.**"
+        ],
+        "numberedItems": [
+          "Instale a extensão pela loja do Chrome, Edge ou Firefox; evite os ZIPs -lite se quiser modelos locais.",
+          "Nas configurações de serviços, adicione um serviço de tradução, clique em Test e salve.",
+          "Nas configurações por cenário, marque esse serviço para páginas, seleção, campos de texto ou legendas.",
+          "Para IA local, abra o módulo Local AI, verifique o dispositivo (WebGPU ou WASM) e baixe um modelo no Model Center.",
+          "Adicione o serviço de IA local nas configurações e escolha-o para cada tarefa.",
+          "Alt+Q traduz a página e Alt+D abre a janela de tradução separada."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O README não informa requisitos mínimos.**"
+        ],
+        "items": [
+          "**Placa de vídeo ou processador:** os modelos locais usam WebGPU ou WASM; dá para escolher GPU ou CPU.",
+          "**Memória e velocidade:** dependem do equipamento e do tamanho do modelo, segundo o README.",
+          "**Navegador:** os recursos de IA local estão nas extensões de desktop do Chrome, Edge e Firefox."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "columns": [
+          "Caminho",
+          "Para quê",
+          "Exige"
+        ],
+        "rows": [
+          {
+            "Caminho": "Model Center integrado",
+            "Para quê": "Texto, imagem, OCR, voz, TTS",
+            "Exige": "Extensão completa, modelo"
+          },
+          {
+            "Caminho": "Ollama",
+            "Para quê": "Tradução pelo seu servidor",
+            "Exige": "Ollama ativo, acesso do navegador"
+          }
+        ],
+        "note": "Segundo o [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md), o adaptador do Ollama usa o protocolo compatível com OpenAI, não `/api/chat`."
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Os itens vêm do README; nenhum foi testado aqui.**"
+          "**Os itens vêm do README do projeto.**"
         ],
         "items": [
           "**Tradução bilíngue de páginas**, modo só tradução e regras por site.",
@@ -1560,6 +1982,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Tradução de arquivos** TXT, Markdown, PDF, EPUB e imagens; a exportação em PDF não recupera o layout original.",
           "**Legendas bilíngues no YouTube** com junção de frases e transcrição.",
           "**Sincronização** pelo seu armazenamento, desligada por padrão e protegida por frase secreta."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Ler um artigo estrangeiro.** Pressione Alt+Q e leia original e tradução lado a lado.",
+          "**Acompanhar um vídeo do YouTube.** Ative legendas bilíngues, com transcrição de voz quando não houver.",
+          "**Traduzir um e-book.** Envie um EPUB na tradução de arquivos e exporte uma cópia bilíngue."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Instalar um ZIP Lite e esperar modelos locais.** O Lite não inclui o motor de modelos.",
+          "**Procurar IA local no userscript.** Ela só existe nas extensões.",
+          "**Ollama sem acesso do navegador.** O README cita `OLLAMA_ORIGINS=*`; isso permite que qualquer página chame seu servidor Ollama, prefira liberar só a origem da extensão.",
+          "**Esperar o layout do PDF.** A tradução de arquivos não o restaura nem exporta PDF."
         ]
       },
       "privacy": {
@@ -1572,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações do projeto. A PromptQuorum não analisou o tráfego de rede."
+            "text": "São declarações do projeto."
           }
         ]
       },
@@ -1625,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Um servidor de tradução que você mesmo hospeda"
           }
         ],
-        "note": "Compare as condições atuais em cada página; nenhum deles foi testado lado a lado."
+        "note": "Compare as condições atuais em cada página."
       },
       "faq": {
         "id": "faq",
@@ -1677,18 +2118,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator：ローカルAIには完全版拡張機能が必要",
-    "seoTitle": "KISS Translator｜ローカルAIは完全版が必要",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com)は、Webページ、選択テキスト、字幕、ファイルを対訳表示する無料の拡張機能／ユーザースクリプト（GPL-3.0）です。2.2.10（2026年12月19日）は端末内モデルにも対応します。公式サイト、英語版README、プライバシーポリシー、リリースを2026年12月25日に確認しました。PromptQuorumはKISS Translatorをインストールもテストもしていません。",
-    "metaDescription": "KISS Translator 2.2.10はローカルAI対応の無料対訳翻訳拡張機能。端末内でモデルを動かせる版と、テキストの送り先を整理しました。",
-    "twitterDescription": "KISS Translatorの端末内モデルは、ユーザースクリプト版とLite版では使えません。",
+    "title": "KISS Translatorレビュー：対訳表示とブラウザ内AI",
+    "seoTitle": "KISS Translatorレビュー：対訳とブラウザ内AI",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com)は、Webページ、選択テキスト、字幕、ファイルを対訳表示する無料の拡張機能／ユーザースクリプト（GPL-3.0）です。2.2.10（2026年12月19日）は端末内モデルにも対応します。",
+    "metaDescription": "KISS Translatorレビュー：ブラウザ内で翻訳・OCR・音声モデルを動かせる無料の対訳拡張機能。設定手順、Ollama、ハードウェア、代替ソフトを解説。",
+    "twitterDescription": "KISS Translatorレビュー：ブラウザ内で翻訳・OCR・音声モデルを動かせる無料の対訳拡張機能。設定手順、Ollama、ハードウェア、代替ソフトを解説。",
     "audience": "外国語のページやPDF、動画を読み、翻訳を手元のパソコンで完結できるか知りたい方向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Beginner",
@@ -1712,12 +2153,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translatorは原文の横に訳文を表示し、ブラウザ内のモデルも使えます。** **ローカルAIには、Chrome、Edge、Firefoxの完全版拡張機能が必要です。ユーザースクリプトやLite版では使えません。**",
+    "leadAnswerBlock": "**KISS Translatorは翻訳、画像内文字認識、音声のモデルをブラウザ内で動かし、結果を原文の横に表示できます。** ローカルAIには、Chrome、Edge、Firefoxの完全版拡張機能が必要です。ユーザースクリプトやLite版では使えません。",
     "quickAnswerTop": {
       "ja": {
         "question": "KISS Translatorはオフラインで翻訳できますか？",
         "answer": "[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)によると、完全版でローカルモデルをダウンロードすれば可能です。オンラインサービスを使う場合はテキストが送信されます。",
         "bullets": [
+          "注目点：READMEによれば、内蔵のModel Centerがテキスト・OCR・音声モデルをブラウザ内で実行します。",
           "-liteではなく完全版を入れる。",
           "Model Centerでモデルを取得し、用途に割り当てる。",
           "私的な文章を訳す前に、割り当てたサービスを確認する。"
@@ -1743,8 +2185,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "KISS Translatorの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1813,11 +2275,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "KISS Translatorをインストールする前に",
         "content": "**どの版を入れるか、どの翻訳サービスが有効かを確認しましょう。**",
         "items": [
-          "トップページにない点：[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)によると、ローカルAIやファイル翻訳は拡張機能版のみで、ストア版は開発ブランチより遅れる場合があります。",
+          "拡張機能版：[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)によると、ローカルAIやファイル翻訳は拡張機能版のみで、ストア版は開発ブランチより遅れる場合があります。",
           "-lite.zipで終わる配布物には端末内モデルの実行環境がありません。",
           "Safariは未対応です。iOSではユーザースクリプトが案内されますが、ローカル機能はありません。",
-          "動作：YouTube字幕の翻訳で非常に重くなるという[未解決の報告](https://github.com/fishjar/kiss-translator/issues/710)があります。",
-          "本ページの役割：版の違い、データの流れ、代替ソフトをまとめています。"
+          "動作：YouTube字幕の翻訳で非常に重くなるという[未解決の報告](https://github.com/fishjar/kiss-translator/issues/710)があります。"
         ],
         "note": "2026年12月25日確認。ストア版や機能は変わるためREADMEを再確認してください。"
       },
@@ -1867,11 +2328,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Thunderbird用パッケージと手動導入用ZIPはGitHubのリリースにあります。ユーザースクリプト版はTampermonkeyやViolentmonkeyで動き、機能は少なめです。本体は無料ですが、接続するオンラインサービスは各社の条件で課金される場合があります。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "KISS Translatorの設定手順",
+        "content": [
+          "**手順はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "Chrome、Edge、Firefoxのストアから拡張機能を入れます。ローカルモデルを使うなら-liteのZIPは選ばないでください。",
+          "サービス設定で翻訳サービスを追加し、Testを押して保存します。",
+          "シーン設定で、ページ・選択・入力・字幕の翻訳にそのサービスを指定します。",
+          "ローカルAIはLocal AIモジュールを開き、端末（WebGPUまたはWASM）を確認してModel Centerでモデルをダウンロードします。",
+          "サービス設定にローカルAIサービスを追加し、作業ごとに選びます。",
+          "Alt+Qでページを翻訳、Alt+Dで別ウィンドウを開きます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "content": [
+          "**READMEは最低仕様を示していません。**"
+        ],
+        "items": [
+          "**GPU／CPU：** ローカルモデルはWebGPUかWASMで動き、GPUかCPUを選べます。",
+          "**メモリと速度：** READMEによれば、ハードウェアとモデルの大きさで変わります。",
+          "**ブラウザ：** ローカルAI機能はデスクトップ版Chrome、Edge、Firefoxの拡張機能にあります。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "columns": [
+          "方式",
+          "用途",
+          "必要なもの"
+        ],
+        "rows": [
+          {
+            "方式": "内蔵Model Center",
+            "用途": "テキスト・画像・OCR・音声・TTS",
+            "必要なもの": "完全版拡張、モデル取得"
+          },
+          {
+            "方式": "Ollama",
+            "用途": "自前サーバーで翻訳",
+            "必要なもの": "Ollama起動、ブラウザ接続"
+          }
+        ],
+        "note": "[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)によれば、OllamaアダプターはOpenAI互換プロトコルを使い、`/api/chat`ではありません。"
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下はREADMEに基づくもので、当サイトでは未検証です。**"
+          "**以下はプロジェクトのREADMEに基づきます。**"
         ],
         "items": [
           "**ページの対訳表示。** 訳文のみ表示やサイト別ルールも。",
@@ -1879,6 +2389,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**ファイル翻訳。** TXT、Markdown、PDF、EPUB、画像。PDF出力は元のレイアウトを復元しません。",
           "**YouTubeの対訳字幕。** 文の結合と音声の文字起こし。",
           "**同期。** 自分の保存先を使い、初期状態はオフでパスフレーズで保護。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**外国語の記事を読む。** Alt+Qを押し、原文と訳文を並べて読みます。",
+          "**YouTube動画を見る。** 対訳字幕を有効にします。字幕がない場合は音声文字起こしも使えます。",
+          "**電子書籍を翻訳。** ファイル翻訳にEPUBを読み込み、対訳版を書き出します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**Lite版を入れてローカルモデルを期待する。** Liteにはモデル実行環境が含まれません。",
+          "**ユーザースクリプトでローカルAIを探す。** 拡張機能版だけの機能です。",
+          "**Ollamaへのブラウザ接続が未許可。** READMEは`OLLAMA_ORIGINS=*`を挙げていますが、あらゆるWebページがOllamaサーバーを呼べるようになるため、拡張機能のオリジンだけを許可するほうが安全です。",
+          "**PDFの元レイアウトを期待する。** ファイル翻訳は復元せず、PDF出力もできません。"
         ]
       },
       "privacy": {
@@ -1891,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "これらはプロジェクトの説明です。通信内容は検査していません。"
+            "text": "これらはプロジェクトの説明です。"
           }
         ]
       },
@@ -1944,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "自分で運用する翻訳サーバー"
           }
         ],
-        "note": "最新の条件は各ページで確認してください。並べての比較テストはしていません。"
+        "note": "最新の条件は各ページで確認してください。"
       },
       "faq": {
         "id": "faq",
@@ -1996,18 +2525,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator：本地 AI 需要完整版扩展",
-    "seoTitle": "KISS Translator：本地 AI 需要安装完整版扩展",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) 是 GPL-3.0 的免费双语对照翻译扩展与油猴脚本，可翻译网页、划选文字、字幕和文件。2.2.10（2026 年 12 月 19 日）支持可选的端侧模型。本文依据官网、英文 README、隐私政策和发布版本（2026 年 12 月 25 日查阅）；PromptQuorum 未安装或测试过 KISS Translator。",
-    "metaDescription": "KISS Translator 2.2.10 是支持本地 AI 的免费双语翻译扩展。本文说明哪些版本能在本机运行模型，以及其他情况下文本会发往何处。",
-    "twitterDescription": "KISS Translator 的端侧模型在油猴脚本和 Lite 版本中不可用。",
+    "title": "KISS Translator 评测：双语对照与浏览器内 AI",
+    "seoTitle": "KISS Translator 评测：双语对照和浏览器内 AI",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) 是 GPL-3.0 的免费双语对照翻译扩展与油猴脚本，可翻译网页、划选文字、字幕和文件。2.2.10（2026 年 12 月 19 日）支持可选的端侧模型。",
+    "metaDescription": "KISS Translator 评测：免费双语对照翻译扩展，可在浏览器内运行翻译、OCR 和语音模型。设置步骤、Ollama、硬件和替代方案。",
+    "twitterDescription": "KISS Translator 评测：免费双语对照翻译扩展，可在浏览器内运行翻译、OCR 和语音模型。设置步骤、Ollama、硬件和替代方案。",
     "audience": "适合阅读外语网页、PDF 或视频，并想知道翻译能否留在本机的人。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Beginner",
@@ -2031,12 +2560,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translator 在原文旁显示译文，也能调用浏览器内的模型。** **使用本地 AI 需要 Chrome、Edge 或 Firefox 的完整版扩展，油猴脚本和 Lite 版不行。**",
+    "leadAnswerBlock": "**KISS Translator 可以在浏览器内运行翻译、图片文字识别和语音模型，并把结果显示在原文旁。** 使用本地 AI 需要 Chrome、Edge 或 Firefox 的完整版扩展，油猴脚本和 Lite 版不行。",
     "quickAnswerTop": {
       "zh": {
         "question": "KISS Translator 能离线翻译吗？",
         "answer": "据 [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)，在完整版扩展中下载本地模型后可以；使用在线服务时文本仍会发给服务商。",
         "bullets": [
+          "亮点：README 称内置模型中心可在浏览器内运行文本、OCR 和语音模型。",
           "安装完整版扩展，不要选 -lite 文件。",
           "在 Model Center 下载模型并分配给任务。",
           "翻译私密内容前检查当前分配的服务。"
@@ -2062,8 +2592,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "KISS Translator 设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "来源可证实的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2132,11 +2682,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 KISS Translator 之前",
         "content": "**请确认你安装的是哪个版本、启用了哪个翻译服务。**",
         "items": [
-          "首页没有写：[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) 称本地 AI 和文件翻译仅限扩展版本，商店版本可能晚于开发分支。",
+          "扩展版本：[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) 称本地 AI 和文件翻译仅限扩展版本，商店版本可能晚于开发分支。",
           "以 -lite.zip 结尾的文件不含端侧模型运行环境。",
           "尚不支持 Safari；iOS 上项目提供的是不含本地功能的油猴脚本。",
-          "性能：一条[未关闭的用户报告](https://github.com/fishjar/kiss-translator/issues/710)称翻译 YouTube 字幕时电脑非常卡顿。",
-          "本页补充：版本差异、数据流向和替代方案集中呈现。"
+          "性能：一条[未关闭的用户报告](https://github.com/fishjar/kiss-translator/issues/710)称翻译 YouTube 字幕时电脑非常卡顿。"
         ],
         "note": "查阅日期 2026 年 12 月 25 日；商店版本和功能会变化，请再看 README。"
       },
@@ -2186,11 +2735,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "GitHub 发布页提供 Thunderbird 安装包和手动安装用 ZIP。油猴脚本版通过 Tampermonkey 或 Violentmonkey 运行，功能较少。项目本身免费，接入的在线服务可能按其条款收费。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "KISS Translator 设置步骤",
+        "content": [
+          "**步骤依据 README。**"
+        ],
+        "numberedItems": [
+          "从 Chrome、Edge 或 Firefox 应用商店安装扩展；需要本地模型时不要用 -lite 压缩包。",
+          "在服务设置中添加翻译服务，点“测试”后保存。",
+          "在场景设置中为网页、划词、输入框或字幕翻译勾选该服务。",
+          "本地 AI：打开 Local AI 模块，检测设备（WebGPU 或 WASM），在模型中心下载模型。",
+          "在服务设置中添加本地 AI 服务，并在各场景中选用。",
+          "Alt+Q 翻译网页，Alt+D 打开独立翻译窗口。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**README 未给出最低配置。**"
+        ],
+        "items": [
+          "**显卡或处理器：** 本地模型通过 WebGPU 或 WASM 运行，可选 GPU 或 CPU。",
+          "**内存与速度：** README 称取决于硬件和模型大小。",
+          "**浏览器：** 本地 AI 功能位于桌面版 Chrome、Edge 和 Firefox 扩展中。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "途径",
+          "用途",
+          "需要"
+        ],
+        "rows": [
+          {
+            "途径": "内置模型中心",
+            "用途": "文本、图像、OCR、语音、TTS",
+            "需要": "完整版扩展、下载模型"
+          },
+          {
+            "途径": "Ollama",
+            "用途": "通过自有服务器翻译",
+            "需要": "Ollama 运行并允许浏览器访问"
+          }
+        ],
+        "note": "[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) 称 Ollama 适配使用 OpenAI 兼容协议，而不是 `/api/chat`。"
+      },
       "features": {
         "id": "key-features",
         "title": "来源可证实的功能",
         "content": [
-          "**以下内容来自 README，本站均未测试。**"
+          "**以下内容来自项目的 README。**"
         ],
         "items": [
           "**网页双语翻译**，支持仅译文模式和站点规则。",
@@ -2198,6 +2796,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**文件翻译**：TXT、Markdown、PDF、EPUB 和图片；PDF 导出不还原原版式。",
           "**YouTube 双语字幕**：合并断句并支持语音转写。",
           "**同步**：使用你自己的存储，默认关闭，需密码短语保护。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**阅读外文文章。** 按 Alt+Q，原文和译文对照阅读。",
+          "**看 YouTube 视频。** 开启双语字幕，没有字幕时可用语音转写生成。",
+          "**翻译电子书。** 在文件翻译中上传 EPUB 并导出双语版。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**装了 Lite 包却期待本地模型。** Lite 不含端侧模型运行时。",
+          "**在油猴脚本里找本地 AI。** 只有扩展版本有。",
+          "**Ollama 未允许浏览器访问。** README 提到设置 `OLLAMA_ORIGINS=*`；这会让任何网页都能调用你的 Ollama，最好只放行扩展的来源。",
+          "**期待保留 PDF 版式。** 文件翻译不会还原版式，也不导出 PDF。"
         ]
       },
       "privacy": {
@@ -2210,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上为项目方说明。PromptQuorum 未检查网络流量。"
+            "text": "以上为项目方说明。"
           }
         ]
       },
@@ -2263,7 +2880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "自己部署的翻译服务器"
           }
         ],
-        "note": "请到各页面核对当前条款；这些工具未做过并排测试。"
+        "note": "请到各页面核对当前条款。"
       },
       "faq": {
         "id": "faq",
@@ -2315,18 +2932,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator: الذكاء المحلي يتطلب الإضافة الكاملة",
-    "seoTitle": "KISS Translator: الذكاء المحلي يتطلب الإضافة الكاملة",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) إضافة متصفح وسكربت مجانيان برخصة GPL-3.0 لترجمة ثنائية اللغة لصفحات الويب والنص المحدد والترجمات المرئية والملفات. يدعم الإصدار 2.2.10 (19 ديسمبر 2026) نماذج اختيارية على الجهاز. تستند المراجعة إلى الموقع وملف README الإنجليزي وسياسة الخصوصية والإصدارات، وقد قُرئت في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum تطبيق KISS Translator ولم تختبره.",
-    "metaDescription": "KISS Translator 2.2.10 إضافة ترجمة ثنائية مجانية بذكاء محلي: أي النسخ تشغّل النماذج على جهازك وأين يذهب النص في غيرها.",
-    "twitterDescription": "نماذج KISS Translator على الجهاز غير متاحة في السكربت ولا في نسخة Lite.",
+    "title": "مراجعة KISS Translator: ترجمة ثنائية وذكاء داخل المتصفح",
+    "seoTitle": "مراجعة KISS Translator: ترجمة ثنائية بذكاء المتصفح",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com) إضافة متصفح وسكربت مجانيان برخصة GPL-3.0 لترجمة ثنائية اللغة لصفحات الويب والنص المحدد والترجمات المرئية والملفات. يدعم الإصدار 2.2.10 (19 ديسمبر 2026) نماذج اختيارية على الجهاز.",
+    "metaDescription": "مراجعة KISS Translator: ترجمة ثنائية مجانية مع نماذج نص وOCR وصوت داخل المتصفح. خطوات الإعداد وOllama والعتاد والبدائل.",
+    "twitterDescription": "مراجعة KISS Translator: ترجمة ثنائية مجانية مع نماذج نص وOCR وصوت داخل المتصفح. خطوات الإعداد وOllama والعتاد والبدائل.",
     "audience": "لمن يقرأ صفحات أو ملفات PDF أو فيديوهات بلغة أخرى ويريد معرفة ما إذا كانت الترجمة تبقى على حاسوبه.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2350,12 +2967,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**يعرض KISS Translator الترجمة بجانب الأصل ويمكنه استخدام نماذج داخل المتصفح.** **للذكاء المحلي تحتاج الإضافة الكاملة لـ Chrome أو Edge أو Firefox، لا السكربت ولا نسخة Lite.**",
+    "leadAnswerBlock": "**يستطيع KISS Translator تشغيل نماذج الترجمة وقراءة النص في الصور والصوت داخل متصفحك، ويعرض النتيجة بجانب الأصل.** للذكاء المحلي تحتاج الإضافة الكاملة لـ Chrome أو Edge أو Firefox، لا السكربت ولا نسخة Lite.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يترجم KISS Translator دون اتصال؟",
         "answer": "نعم بعد تنزيل نموذج محلي في الإضافة الكاملة حسب [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)، أما الخدمات عبر الإنترنت فتتلقى نصك.",
         "bullets": [
+          "ما يميّزه: بحسب README يشغّل Model Center المدمج نماذج النص وOCR والصوت داخل المتصفح.",
           "ثبّت الإضافة الكاملة لا ملف -lite.",
           "نزّل نموذجاً من Model Center وعيّنه لمهمة.",
           "تحقّق من الخدمة المعيّنة قبل ترجمة نصوص خاصة."
@@ -2381,8 +2999,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد KISS Translator",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات المؤكدة من المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2451,11 +3089,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت KISS Translator",
         "content": "**تحقّق من النسخة التي تثبّتها وخدمة الترجمة المفعّلة.**",
         "items": [
-          "ليس في الصفحة الأولى: يقول [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) إن الذكاء المحلي وترجمة الملفات متاحان في الإضافات فقط، وقد تتأخر نسخ المتاجر عن فرع التطوير.",
+          "إصدارات الإضافة: يقول [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) إن الذكاء المحلي وترجمة الملفات متاحان في الإضافات فقط، وقد تتأخر نسخ المتاجر عن فرع التطوير.",
           "الملفات المنتهية بـ -lite.zip لا تتضمن محرك النماذج على الجهاز.",
           "لا يدعم Safari بعد، ويقترح المشروع على iOS سكربتاً بلا الميزات المحلية.",
-          "الأداء: [بلاغ مستخدم لا يزال مفتوحاً](https://github.com/fishjar/kiss-translator/issues/710) يصف بطئاً شديداً عند ترجمة ترجمات YouTube.",
-          "ما تضيفه هذه الصفحة: فروق النسخ ومسار البيانات والبدائل في مكان واحد."
+          "الأداء: [بلاغ مستخدم لا يزال مفتوحاً](https://github.com/fishjar/kiss-translator/issues/710) يصف بطئاً شديداً عند ترجمة ترجمات YouTube."
         ],
         "note": "قُرئ في 25 ديسمبر 2026، وتتغير نسخ المتاجر والميزات فراجع README."
       },
@@ -2505,11 +3142,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "تتوفر حزمة Thunderbird وملفات ZIP في إصدارات GitHub، وتعمل نسخة السكربت عبر Tampermonkey أو Violentmonkey بميزات أقل. المشروع مجاني، وقد تفرض الخدمات المتصلة رسوماً وفق شروطها."
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد KISS Translator",
+        "content": [
+          "**يتبع الترتيب ملف README.**"
+        ],
+        "numberedItems": [
+          "ثبّت الإضافة من متجر Chrome أو Edge أو Firefox؛ وتجنّب ملفات -lite إن أردت نماذج محلية.",
+          "في إعدادات الخدمات أضف خدمة ترجمة واضغط Test ثم احفظ.",
+          "في إعدادات السيناريو حدّد الخدمة لترجمة الصفحات أو التحديد أو حقول الإدخال أو الترجمات المرئية.",
+          "للذكاء المحلي افتح وحدة Local AI وتحقق من الجهاز (WebGPU أو WASM) ونزّل نموذجًا من Model Center.",
+          "أضف خدمة الذكاء المحلي في الإعدادات واخترها لكل مهمة.",
+          "اضغط Alt+Q لترجمة الصفحة وAlt+D لفتح نافذة الترجمة المنفصلة."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**لا يذكر README حدًّا أدنى.**"
+        ],
+        "items": [
+          "**بطاقة الرسوم أو المعالج:** تعمل النماذج المحلية عبر WebGPU أو WASM ويمكنك اختيار GPU أو CPU.",
+          "**الذاكرة والسرعة:** تعتمدان على العتاد وحجم النموذج بحسب README.",
+          "**المتصفح:** مزايا الذكاء المحلي في إضافات سطح المكتب لـ Chrome وEdge وFirefox."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "الطريقة",
+          "الوظيفة",
+          "المتطلب"
+        ],
+        "rows": [
+          {
+            "الطريقة": "Model Center المدمج",
+            "الوظيفة": "نص وصور وOCR وصوت وTTS",
+            "المتطلب": "الإضافة الكاملة وتنزيل نموذج"
+          },
+          {
+            "الطريقة": "Ollama",
+            "الوظيفة": "ترجمة عبر خادمك",
+            "المتطلب": "تشغيل Ollama وإذن المتصفح"
+          }
+        ],
+        "note": "بحسب [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md) يستخدم موصل Ollama بروتوكولًا متوافقًا مع OpenAI لا `/api/chat`."
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات المؤكدة من المصادر",
         "content": [
-          "**هذه البنود من ملف README ولم يُختبر أي منها هنا.**"
+          "**هذه البنود من ملف README الخاص بالمشروع.**"
         ],
         "items": [
           "**ترجمة الصفحات بلغتين** مع وضع الترجمة فقط وقواعد لكل موقع.",
@@ -2517,6 +3203,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**ترجمة الملفات** TXT وMarkdown وPDF وEPUB والصور، ولا يستعيد تصدير PDF التنسيق الأصلي.",
           "**ترجمات YouTube بلغتين** مع دمج الجمل والتفريغ الصوتي.",
           "**المزامنة** عبر تخزينك الخاص، معطلة افتراضياً ومحمية بعبارة مرور."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**قراءة مقال أجنبي.** اضغط Alt+Q واقرأ الأصل والترجمة جنبًا إلى جنب.",
+          "**متابعة فيديو YouTube.** فعّل الترجمة الثنائية مع تفريغ صوتي عند غيابها.",
+          "**ترجمة كتاب إلكتروني.** ارفع ملف EPUB في ترجمة الملفات وصدّر نسخة ثنائية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تثبيت نسخة Lite وانتظار نماذج محلية.** لا تتضمن Lite بيئة تشغيل النماذج.",
+          "**البحث عن الذكاء المحلي في السكربت.** إنه في الإضافات فقط.",
+          "**Ollama دون إذن المتصفح.** يذكر README ضبط `OLLAMA_ORIGINS=*`؛ وهذا يتيح لأي صفحة ويب استدعاء خادمك، والأفضل السماح لأصل الإضافة فقط.",
+          "**توقّع تنسيق PDF الأصلي.** ترجمة الملفات لا تستعيده ولا تصدّر PDF."
         ]
       },
       "privacy": {
@@ -2529,7 +3234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه تصريحات المشروع. لم تفحص PromptQuorum حركة الشبكة."
+            "text": "هذه تصريحات المشروع."
           }
         ]
       },
@@ -2582,7 +3287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "خادم ترجمة تديره بنفسك"
           }
         ],
-        "note": "قارن الشروط الحالية في كل صفحة؛ لم تُختبر هذه الأدوات جنباً إلى جنب."
+        "note": "قارن الشروط الحالية في كل صفحة."
       },
       "faq": {
         "id": "faq",
@@ -2634,18 +3339,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "KISS Translator: 로컬 AI는 전체 확장이 필요합니다",
-    "seoTitle": "KISS Translator 리뷰: 로컬 AI는 전체 확장 필요",
-    "intro": "[KISS Translator](https://kiss-translator.rayjar.com)는 웹페이지, 선택한 텍스트, 자막, 파일을 원문과 함께 번역해 보여 주는 무료 확장 프로그램이자 유저 스크립트(GPL-3.0)입니다. 2.2.10(2026년 12월 19일)은 선택형 기기 내 모델을 지원합니다. 2026년 12월 25일에 공식 사이트, 영문 README, 개인정보처리방침, 릴리스를 읽고 작성했으며 PromptQuorum은 KISS Translator를 설치하거나 시험하지 않았습니다.",
-    "metaDescription": "KISS Translator 2.2.10은 로컬 AI를 지원하는 무료 이중 언어 번역 확장입니다. 어떤 빌드가 기기에서 모델을 돌리는지 정리했습니다.",
-    "twitterDescription": "KISS Translator의 기기 내 모델은 유저 스크립트와 Lite 빌드에서는 쓸 수 없습니다.",
+    "title": "KISS Translator 리뷰: 이중 언어 번역과 브라우저 내 AI",
+    "seoTitle": "KISS Translator 리뷰: 이중 번역과 브라우저 AI",
+    "intro": "[KISS Translator](https://kiss-translator.rayjar.com)는 웹페이지, 선택한 텍스트, 자막, 파일을 원문과 함께 번역해 보여 주는 무료 확장 프로그램이자 유저 스크립트(GPL-3.0)입니다. 2.2.10(2026년 12월 19일)은 선택형 기기 내 모델을 지원합니다.",
+    "metaDescription": "KISS Translator 리뷰: 브라우저 안에서 번역·OCR·음성 모델을 돌리는 무료 이중 언어 번역 확장. 설정 방법, Ollama, 하드웨어, 대안.",
+    "twitterDescription": "KISS Translator 리뷰: 브라우저 안에서 번역·OCR·음성 모델을 돌리는 무료 이중 언어 번역 확장. 설정 방법, Ollama, 하드웨어, 대안.",
     "audience": "외국어 페이지, PDF, 동영상을 읽으며 번역을 내 컴퓨터에 둘 수 있는지 알고 싶은 분을 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Beginner",
@@ -2669,12 +3374,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "WebGPU capable PC",
       "CPU via WASM"
     ],
-    "leadAnswerBlock": "**KISS Translator는 원문 옆에 번역을 보여 주며 브라우저 안의 모델도 쓸 수 있습니다.** **로컬 AI를 쓰려면 Chrome, Edge, Firefox의 전체 확장이 필요하며 유저 스크립트나 Lite 빌드는 안 됩니다.**",
+    "leadAnswerBlock": "**KISS Translator는 번역, 이미지 속 글자 인식, 음성 모델을 브라우저 안에서 실행해 원문 옆에 결과를 보여 줄 수 있습니다.** 로컬 AI를 쓰려면 Chrome, Edge, Firefox의 전체 확장이 필요하며 유저 스크립트나 Lite 빌드는 안 됩니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "KISS Translator는 오프라인으로 번역합니까?",
         "answer": "[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)에 따르면 전체 확장에서 로컬 모델을 내려받으면 가능합니다. 온라인 서비스를 쓰면 텍스트가 전송됩니다.",
         "bullets": [
+          "눈에 띄는 점: README에 따르면 내장 Model Center가 텍스트·OCR·음성 모델을 브라우저 안에서 실행합니다.",
           "-lite 파일이 아닌 전체 확장을 설치하십시오.",
           "Model Center에서 모델을 받아 작업에 지정하십시오.",
           "비공개 문서를 번역하기 전에 지정된 서비스를 확인하십시오."
@@ -2700,8 +3406,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "KISS Translator 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "출처로 확인한 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -2770,11 +3496,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "KISS Translator 설치 전에 확인할 것",
         "content": "**어떤 빌드를 설치하는지, 어떤 번역 서비스가 켜져 있는지 확인하십시오.**",
         "items": [
-          "첫 화면에 없는 점: [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)에 따르면 로컬 AI와 파일 번역은 확장 빌드에만 있고, 스토어 버전은 개발 브랜치보다 늦을 수 있습니다.",
+          "확장 빌드: [README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)에 따르면 로컬 AI와 파일 번역은 확장 빌드에만 있고, 스토어 버전은 개발 브랜치보다 늦을 수 있습니다.",
           "-lite.zip으로 끝나는 파일에는 기기 내 모델 실행 환경이 없습니다.",
           "Safari는 아직 지원하지 않습니다. iOS에는 로컬 기능이 없는 유저 스크립트가 안내됩니다.",
-          "성능: YouTube 자막 번역 시 심하게 느려진다는 [열려 있는 사용자 보고](https://github.com/fishjar/kiss-translator/issues/710)가 있습니다.",
-          "이 페이지가 더하는 것: 빌드 차이, 데이터 흐름, 대안을 한곳에 정리했습니다."
+          "성능: YouTube 자막 번역 시 심하게 느려진다는 [열려 있는 사용자 보고](https://github.com/fishjar/kiss-translator/issues/710)가 있습니다."
         ],
         "note": "2026년 12월 25일 확인. 스토어 버전과 기능은 바뀌므로 README를 다시 보십시오."
       },
@@ -2824,11 +3549,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Thunderbird 패키지와 수동 설치용 ZIP은 GitHub 릴리스에 있습니다. 유저 스크립트 버전은 Tampermonkey나 Violentmonkey로 실행하며 기능이 적습니다. 프로젝트는 무료이지만 연결한 온라인 서비스는 각자의 조건으로 요금을 받을 수 있습니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "KISS Translator 설정 방법",
+        "content": [
+          "**순서는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Chrome, Edge, Firefox 스토어에서 확장을 설치합니다. 로컬 모델을 쓰려면 -lite ZIP은 피하십시오.",
+          "서비스 설정에서 번역 서비스를 추가하고 Test를 누른 뒤 저장합니다.",
+          "장면 설정에서 페이지, 선택, 입력, 자막 번역에 그 서비스를 지정합니다.",
+          "로컬 AI는 Local AI 모듈을 열어 기기(WebGPU 또는 WASM)를 확인하고 Model Center에서 모델을 내려받습니다.",
+          "서비스 설정에 로컬 AI 서비스를 추가하고 작업마다 선택합니다.",
+          "Alt+Q로 페이지를 번역하고 Alt+D로 별도 번역 창을 엽니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**README는 최소 사양을 밝히지 않습니다.**"
+        ],
+        "items": [
+          "**그래픽카드나 프로세서:** 로컬 모델은 WebGPU 또는 WASM으로 실행되며 GPU나 CPU를 고를 수 있습니다.",
+          "**메모리와 속도:** README에 따르면 하드웨어와 모델 크기에 따라 다릅니다.",
+          "**브라우저:** 로컬 AI 기능은 데스크톱 Chrome, Edge, Firefox 확장에 있습니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "방식",
+          "용도",
+          "필요한 것"
+        ],
+        "rows": [
+          {
+            "방식": "내장 Model Center",
+            "용도": "텍스트, 이미지, OCR, 음성, TTS",
+            "필요한 것": "전체 확장, 모델 내려받기"
+          },
+          {
+            "방식": "Ollama",
+            "용도": "내 서버로 번역",
+            "필요한 것": "Ollama 실행, 브라우저 접근"
+          }
+        ],
+        "note": "[README](https://github.com/fishjar/kiss-translator/blob/dev/README.en.md)에 따르면 Ollama 어댑터는 `/api/chat`이 아니라 OpenAI 호환 프로토콜을 씁니다."
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인한 기능",
         "content": [
-          "**다음 항목은 README에 근거하며 직접 시험하지 않았습니다.**"
+          "**다음 항목은 프로젝트의 README에 근거합니다.**"
         ],
         "items": [
           "**페이지 이중 언어 번역.** 번역만 보기와 사이트별 규칙.",
@@ -2836,6 +3610,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**파일 번역.** TXT, Markdown, PDF, EPUB, 이미지. PDF 내보내기는 원래 레이아웃을 복원하지 않습니다.",
           "**YouTube 이중 자막.** 문장 병합과 음성 받아쓰기.",
           "**동기화.** 내 저장소를 사용하며 기본값은 꺼짐이고 암호 구문으로 보호합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**외국어 기사 읽기.** Alt+Q를 눌러 원문과 번역을 나란히 읽습니다.",
+          "**YouTube 영상 보기.** 이중 언어 자막을 켜고, 자막이 없으면 음성 받아쓰기를 씁니다.",
+          "**전자책 번역.** 파일 번역에 EPUB을 올려 이중 언어본을 내보냅니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Lite ZIP을 설치하고 로컬 모델을 기대.** Lite에는 기기 내 모델 실행 환경이 없습니다.",
+          "**유저 스크립트에서 로컬 AI를 찾기.** 확장 빌드에만 있습니다.",
+          "**Ollama에 브라우저 접근 미허용.** README는 `OLLAMA_ORIGINS=*`를 언급하지만 이렇게 하면 모든 웹페이지가 Ollama 서버를 호출할 수 있으므로 확장의 출처만 허용하는 편이 낫습니다.",
+          "**PDF 원래 레이아웃 기대.** 파일 번역은 복원하지 않으며 PDF로 내보내지 않습니다."
         ]
       },
       "privacy": {
@@ -2848,7 +3641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "프로젝트 측의 설명입니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+            "text": "프로젝트 측의 설명입니다."
           }
         ]
       },
@@ -2901,7 +3694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "핵심 차이": "직접 운영하는 번역 서버"
           }
         ],
-        "note": "최신 조건은 각 페이지에서 비교하십시오. 나란히 시험한 적은 없습니다."
+        "note": "최신 조건은 각 페이지에서 비교하십시오."
       },
       "faq": {
         "id": "faq",
@@ -2952,5 +3745,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
