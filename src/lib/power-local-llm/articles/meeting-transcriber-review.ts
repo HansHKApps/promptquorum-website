@@ -1,7 +1,7 @@
 // Meeting Transcriber Review: macOS menu bar app for on-device meeting transcription (pasrom/meeting-transcriber)
 // Slug: meeting-transcriber-review
 // Companion to: meetily-review, openoats-review, muesli-review
-// Sources (all read 2026-12-25, no hands-on testing): meetingtranscriber.app (home, privacy, terms, imprint, compare),
+// Sources (read 2026-12-25; re-read 2026-12-30 for release 0.12.0, which sets no summary provider on a new install, no hands-on testing): meetingtranscriber.app (home, privacy, terms, imprint, compare),
 // the pasrom/meeting-transcriber repository (README, release 0.11.0). See docs/name-search-facts/meeting-transcriber.md.
 // Free app, no prices, so no currency localisation. No founder badge.
 
@@ -13,22 +13,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     "originalSource": "https://meetingtranscriber.app",
     "nugget": {
-      "angle": "summaries go to Claude by default",
-      "fact": "The privacy page says the Homebrew version writes summaries with the Claude Code CLI by default, so the transcript text goes to Anthropic or wherever the CLI sends it unless a local model or no summary is chosen.",
+      "angle": "no summary until you choose a provider",
+      "fact": "The privacy page says a new install has the summary set to None until you choose, so the transcript is saved and no text is sent; updates from before 0.12 that never chose keep the earlier default.",
       "sourceUrl": "https://meetingtranscriber.app/privacy.html",
-      "readDate": "2026-12-25"
+      "readDate": "2026-12-30"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber Review: Summaries Use Claude by Default",
-    "seoTitle": "Meeting Transcriber: Summaries Use Claude by Default",
-    "intro": "Meeting Transcriber is a free, MIT-licensed menu bar app for Apple Silicon Macs that records Teams, Zoom and Webex calls, transcribes them on the Mac and writes Markdown meeting notes. This review is based on the [official site](https://meetingtranscriber.app) and the [repository](https://github.com/pasrom/meeting-transcriber), read on 25 December 2026; PromptQuorum has not installed or tested the app.",
-    "metaDescription": "Meeting Transcriber keeps audio on your Mac, but summaries use the Claude CLI by default. What leaves the machine, requirements and alternatives.",
-    "twitterDescription": "Meeting Transcriber: audio stays on the Mac, yet summaries use the Claude CLI by default. What to change before the first call.",
+    "title": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
+    "seoTitle": "Meeting Transcriber: Mac Transcripts, You Pick the AI",
+    "intro": "Meeting Transcriber is a free, MIT-licensed menu bar app for Apple Silicon Macs that records Teams, Zoom and Webex calls, transcribes them on the Mac and writes Markdown meeting notes. This review is based on the [official site](https://meetingtranscriber.app) and the [repository](https://github.com/pasrom/meeting-transcriber), read on 30 December 2026; PromptQuorum has not installed or tested the app.",
+    "metaDescription": "Meeting Transcriber records and transcribes calls on your Mac and writes no summary until you choose a model. Requirements, data flow, alternatives.",
+    "twitterDescription": "Meeting Transcriber keeps audio on your Mac and writes summaries only with the model you choose. What to check before the first call.",
     "audience": "Mac users who record work calls and need to know what stays on the machine, what the summary step sends and which permissions the app wants.",
     "readTime": "6 min read",
     "educationalLevel": "Beginner",
@@ -52,13 +52,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting Transcriber transcribes calls on your Mac, but its default summary step hands the transcript to the Claude Code CLI.** **Switch to a local model or to transcript only if no text may leave the machine.**",
+    "leadAnswerBlock": "**Meeting Transcriber records your calls and transcribes them on your Mac, and a new install writes no summary until you choose a provider.** **Pick a local model if the transcript should never leave the machine.**",
     "quickAnswerTop": {
       "en": {
         "question": "Is Meeting Transcriber fully local?",
-        "answer": "Audio and transcription are: the maker says audio is never uploaded. The summary is a separate step, and with the default provider the transcript text goes to Anthropic, or wherever your Claude CLI is set up to send it. A local model or the transcript-only setting avoids that.",
+        "answer": "On a new install, yes: the maker says audio is never uploaded and the summary is set to None, so no text is sent. If you choose the Claude CLI or another cloud provider, the transcript goes to it. An update from before 0.12 that never chose keeps the earlier default, which in the Homebrew version is the Claude CLI.",
         "bullets": [
-          "Version 0.11.0, released on 18 December 2026.",
+          "Version 0.12.0, released on 29 December 2026.",
           "Apple Silicon Mac with macOS 14.2 or later.",
           "Free, MIT-licensed, no account."
         ],
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.11.0 came out on 18 December 2026.",
+          "Maintenance: version 0.12.0 came out on 29 December 2026.",
           "Speech engines: WhisperKit, Parakeet and, in beta, Cohere Transcribe, all on the device.",
           "Speakers: separated on the device, with voice profiles saved for later meetings.",
           "Output: a Markdown file with summary, decisions, tasks and transcript.",
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Based on the official site, privacy page, terms, imprint and repository, read on 25 December 2026. Nothing was installed or benchmarked, so transcription and speaker accuracy are not assessed."
+            "text": "Based on the official site, privacy page, terms, imprint and repository, read on 30 December 2026. Nothing was installed or benchmarked, so transcription and speaker accuracy are not assessed."
           }
         ]
       },
@@ -149,13 +149,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install Meeting Transcriber",
         "content": "**Set the summary provider before your first real meeting.**",
         "items": [
-          "What the headline does not say: the site leads with notes that stay on your Mac, while the [privacy page](https://meetingtranscriber.app/privacy.html) states that the default Claude Code CLI sends the transcript, including speaker names, to Anthropic or your CLI's endpoint.",
+          "What the headline does not say: the summary is a separate choice. A new install writes none; an update from before 0.12 that never chose keeps the earlier default, the Claude CLI in the Homebrew version, which sends the transcript with speaker names to Anthropic or your CLI's endpoint, per the [privacy page](https://meetingtranscriber.app/privacy.html).",
           "Known limit: it needs Apple Silicon and macOS 14.2 or later, so Intel Macs are out; the maker also calls speaker separation on noisy, crowded calls hit and miss.",
           "Be careful: it stores a numeric voice profile for each speaker you name, and the [terms](https://meetingtranscriber.app/terms.html) leave consent for recording other people to you.",
           "Alternatives: [Meetily](/power-local-llm/meetily-review), [OpenOats](/power-local-llm/openoats-review) or [Muesli](/power-local-llm/muesli-review).",
           "What this page adds: the data flow of each summary setting and the limits in one place."
         ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested Meeting Transcriber."
+        "note": "Read on 30 December 2026; PromptQuorum has not installed or tested Meeting Transcriber."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -182,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Homebrew",
-            "How to get it": "`brew tap pasrom/meeting-transcriber`, then `brew install --cask meeting-transcriber`"
+            "How to get it": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "Option": "Requirements",
@@ -194,14 +194,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Privacy policy",
-            "How to get it": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), last updated 11 November 2026"
+            "How to get it": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), last updated 29 December 2026"
           },
           {
             "Option": "Source code",
             "How to get it": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber), MIT"
           }
         ],
-        "note": "Version 0.11.0, released on 18 December 2026 per GitHub. Speech models download on first use: about 1 GB for Whisper and about 480 MB for Parakeet. Microphone and app-audio recording permissions are required; Screen Recording and Accessibility are optional."
+        "note": "Version 0.12.0, released on 29 December 2026 per GitHub. The default speech model, about 1.6 GB, downloads on first use. Microphone and app-audio recording permissions are required; Screen Recording and Accessibility are optional."
       },
       "features": {
         "id": "key-features",
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Three engines.** WhisperKit with 99 or more languages, Parakeet with 25 EU languages and Cohere Transcribe 2.0 with 14 languages as an opt-in beta.",
           "**Speaker separation and recognition.** Runs on the device without a Hugging Face token and matches known voices across meetings.",
-          "**Meeting notes.** Written through the Claude CLI or any OpenAI-compatible endpoint such as Ollama or LM Studio, with editable templates, or switched off.",
+          "**Meeting notes.** Written only once you choose a provider: the Claude CLI or any OpenAI-compatible endpoint such as Ollama or LM Studio, with editable templates. A new install writes none.",
           "**Live captions.** Can show captions during recordings or for a chosen app, and can write them to a file.",
           "**Automation and export.** The Homebrew build has a localhost API, off by default, and finished notes can be exported to Notion if you turn that on."
         ]
@@ -286,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which calls start recording without asking?",
-            "a": "Native Teams, Zoom and Webex calls are recorded once watching is on. Browser meetings ask first. Opt-in microphone-based detection for apps such as WeChat or Discord starts without a prompt."
+            "a": "Native Teams, Zoom and Webex calls are recorded once watching is on, and so are other apps you set to record automatically. Apps set to ask first, and browser meetings, ask before recording."
           },
           {
             "q": "Who makes Meeting Transcriber?",
@@ -297,16 +297,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Meeting Transcriber is an actively released, open-source choice for Mac users who want on-device transcription with speaker names and plain Markdown output. Its main trap is the default summary route, which is not local. It suits people willing to set a local model once; it is not for other platforms, and speaker accuracy remains unverified."
+        "content": "Meeting Transcriber is an actively released, open-source choice for Mac users who want on-device transcription with speaker names and plain Markdown output. A new install keeps the transcript on the Mac until you choose a summary provider; check that setting if you updated, because an earlier default can carry over. It is not for other platforms, and speaker accuracy remains unverified."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Meeting Transcriber website](https://meetingtranscriber.app), read 25 December 2026.",
-          "[Privacy policy](https://meetingtranscriber.app/privacy.html), [terms](https://meetingtranscriber.app/terms.html) and [imprint](https://meetingtranscriber.app/impressum.html), read 25 December 2026.",
-          "[Repository and README](https://github.com/pasrom/meeting-transcriber), read 25 December 2026.",
-          "[Release 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0), 18 December 2026."
+          "[Meeting Transcriber website](https://meetingtranscriber.app), read 30 December 2026.",
+          "[Privacy policy](https://meetingtranscriber.app/privacy.html), [terms](https://meetingtranscriber.app/terms.html) and [imprint](https://meetingtranscriber.app/impressum.html), read 30 December 2026.",
+          "[Repository and README](https://github.com/pasrom/meeting-transcriber), read 30 December 2026.",
+          "[Release 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0), 29 December 2026."
         ]
       },
       "relatedReading": {
@@ -323,12 +323,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Meeting Transcriber Review: Summaries Use Claude by Default",
-      "description": "Meeting Transcriber keeps audio on your Mac, but summaries use the Claude CLI by default. What leaves the machine, requirements and alternatives.",
+      "headline": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
+      "description": "Meeting Transcriber records and transcribes calls on your Mac and writes no summary until you choose a model. Requirements, data flow, alternatives.",
       "url": "https://www.promptquorum.com/power-local-llm/meeting-transcriber-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-30",
       "author": authorPerson(),
       "publisher": {
         "@type": "Organization",
@@ -389,14 +389,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber: Zusammenfassungen laufen standardmäßig über Claude",
-    "seoTitle": "Meeting Transcriber: Zusammenfassung läuft über Claude",
-    "intro": "Meeting Transcriber ist eine kostenlose Menüleisten-App unter MIT-Lizenz für Macs mit Apple Silicon. Sie zeichnet Teams-, Zoom- und Webex-Gespräche auf, transkribiert sie auf dem Mac und schreibt Protokolle in Markdown. Grundlage dieser Übersicht sind die [offizielle Website](https://meetingtranscriber.app) und das [Repository](https://github.com/pasrom/meeting-transcriber), gelesen am 25. Dezember 2026; PromptQuorum hat die App weder installiert noch getestet.",
-    "metaDescription": "Meeting Transcriber hält das Audio auf dem Mac, doch Zusammenfassungen laufen standardmäßig über die Claude CLI. Datenfluss, Anforderungen, Alternativen.",
-    "twitterDescription": "Meeting Transcriber: Das Audio bleibt auf dem Mac, die Zusammenfassung läuft standardmäßig über die Claude CLI. Was Sie vorher umstellen.",
+    "title": "Meeting Transcriber im Test-Überblick: Mac-Transkripte, KI nach Wahl",
+    "seoTitle": "Meeting Transcriber: Mac-Transkripte, KI nach Wahl",
+    "intro": "Meeting Transcriber ist eine kostenlose Menüleisten-App unter MIT-Lizenz für Macs mit Apple Silicon. Sie zeichnet Teams-, Zoom- und Webex-Gespräche auf, transkribiert sie auf dem Mac und schreibt Protokolle in Markdown. Grundlage dieser Übersicht sind die [offizielle Website](https://meetingtranscriber.app) und das [Repository](https://github.com/pasrom/meeting-transcriber), gelesen am 30. Dezember 2026; PromptQuorum hat die App weder installiert noch getestet.",
+    "metaDescription": "Meeting Transcriber nimmt Calls auf, transkribiert sie auf dem Mac und fasst erst zusammen, wenn Sie ein Modell wählen. Datenfluss und Alternativen.",
+    "twitterDescription": "Meeting Transcriber lässt den Ton auf dem Mac und fasst nur mit dem Modell zusammen, das Sie wählen. Was vor dem ersten Call zu prüfen ist.",
     "audience": "Mac-Nutzer, die berufliche Gespräche aufzeichnen und wissen müssen, was auf dem Rechner bleibt, was die Zusammenfassung sendet und welche Rechte die App verlangt.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -420,13 +420,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting Transcriber transkribiert Gespräche auf Ihrem Mac, übergibt das Transkript für die Zusammenfassung aber standardmäßig an die Claude Code CLI.** **Wechseln Sie auf ein lokales Modell oder auf „nur Transkript“, wenn kein Text den Rechner verlassen darf.**",
+    "leadAnswerBlock": "**Meeting Transcriber nimmt Ihre Calls auf und transkribiert sie auf dem Mac; eine Neuinstallation schreibt keine Zusammenfassung, bis Sie einen Anbieter wählen.** **Nehmen Sie ein lokales Modell, wenn das Transkript den Rechner nie verlassen soll.**",
     "quickAnswerTop": {
       "de": {
         "question": "Arbeitet Meeting Transcriber vollständig lokal?",
-        "answer": "Audio und Transkription ja: Laut Entwickler wird Audio nie hochgeladen. Die Zusammenfassung ist ein eigener Schritt, und mit dem voreingestellten Anbieter geht der Transkripttext an Anthropic oder dorthin, wohin Ihre Claude CLI sendet. Ein lokales Modell oder die Einstellung nur Transkript vermeidet das.",
+        "answer": "Bei einer Neuinstallation ja: Laut Entwickler wird der Ton nie hochgeladen, und die Zusammenfassung steht auf „None“, sodass kein Text gesendet wird. Wählen Sie die Claude CLI oder einen anderen Cloud-Anbieter, geht das Transkript dorthin. Wer von einer Version vor 0.12 aktualisiert und nie gewählt hat, behält den früheren Standard, in der Homebrew-Version die Claude CLI.",
         "bullets": [
-          "Version 0.11.0, veröffentlicht am 18. Dezember 2026.",
+          "Version 0.12.0, erschienen am 29. Dezember 2026.",
           "Mac mit Apple Silicon und macOS 14.2 oder neuer.",
           "Kostenlos, MIT-Lizenz, ohne Konto."
         ],
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.11.0 erschien am 18. Dezember 2026.",
+          "Pflege: Version 0.12.0 erschien am 29. Dezember 2026.",
           "Spracherkennung: WhisperKit, Parakeet und als Beta Cohere Transcribe, alle auf dem Gerät.",
           "Sprecher: Trennung auf dem Gerät, Stimmprofile für spätere Besprechungen.",
           "Ergebnis: eine Markdown-Datei mit Zusammenfassung, Entscheidungen, Aufgaben und Transkript.",
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage sind Website, Datenschutzseite, Nutzungsbedingungen, Impressum und Repository, gelesen am 25. Dezember 2026. Nichts wurde installiert oder gemessen; Transkriptions- und Sprechergenauigkeit werden nicht bewertet."
+            "text": "Grundlage sind Website, Datenschutzseite, Nutzungsbedingungen, Impressum und Repository, gelesen am 30. Dezember 2026. Nichts wurde installiert oder gemessen; Transkriptions- und Sprechergenauigkeit werden nicht bewertet."
           }
         ]
       },
@@ -517,13 +517,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vor der Installation von Meeting Transcriber",
         "content": "**Legen Sie den Anbieter für Zusammenfassungen vor der ersten echten Besprechung fest.**",
         "items": [
-          "Was die Überschrift nicht sagt: Die Website wirbt mit Notizen, die auf Ihrem Mac bleiben, die [Datenschutzseite](https://meetingtranscriber.app/privacy.html) erklärt aber, dass die voreingestellte Claude Code CLI das Transkript samt Sprechernamen an Anthropic oder den Endpunkt Ihrer CLI sendet.",
+          "Was die Überschrift nicht sagt: Die Zusammenfassung ist eine eigene Entscheidung. Eine Neuinstallation schreibt keine; wer von einer Version vor 0.12 aktualisiert und nie gewählt hat, behält den früheren Standard, in der Homebrew-Version die Claude CLI. Diese sendet das Transkript samt Sprechernamen an Anthropic oder den Endpunkt Ihrer CLI, so die [Datenschutzseite](https://meetingtranscriber.app/privacy.html).",
           "Bekannte Grenze: Nötig sind Apple Silicon und macOS 14.2 oder neuer, Intel-Macs fallen weg; der Entwickler nennt die Sprechertrennung bei lauten, vollen Runden selbst wechselhaft.",
           "Vorsicht: Für jede benannte Person wird ein numerisches Stimmprofil gespeichert, und die [Bedingungen](https://meetingtranscriber.app/terms.html) überlassen Ihnen die Einwilligung zur Aufnahme anderer.",
           "Alternativen: [Meetily](/de/power-local-llm/meetily-review), [OpenOats](/de/power-local-llm/openoats-review) oder [Muesli](/de/power-local-llm/muesli-review).",
           "Was diese Seite ergänzt: den Datenfluss jeder Zusammenfassungs-Einstellung und die Grenzen an einem Ort."
         ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat Meeting Transcriber weder installiert noch getestet."
+        "note": "Gelesen am 30. Dezember 2026; PromptQuorum hat Meeting Transcriber weder installiert noch getestet."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -550,7 +550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Homebrew",
-            "Bezugsweg": "`brew tap pasrom/meeting-transcriber`, dann `brew install --cask meeting-transcriber`"
+            "Bezugsweg": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "Option": "Voraussetzungen",
@@ -562,14 +562,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Datenschutz",
-            "Bezugsweg": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), Stand 11. November 2026"
+            "Bezugsweg": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), zuletzt aktualisiert am 29. Dezember 2026"
           },
           {
             "Option": "Quellcode",
             "Bezugsweg": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber), MIT"
           }
         ],
-        "note": "Version 0.11.0, laut GitHub am 18. Dezember 2026 veröffentlicht. Die Sprachmodelle werden beim ersten Gebrauch geladen: etwa 1 GB für Whisper, etwa 480 MB für Parakeet. Mikrofon- und App-Audio-Rechte sind nötig; Bildschirmaufnahme und Bedienungshilfen sind optional."
+        "note": "Version 0.12.0, laut GitHub am 29. Dezember 2026 erschienen. Das Standard-Sprachmodell mit etwa 1,6 GB wird beim ersten Start geladen. Berechtigungen für Mikrofon und App-Audio sind erforderlich; Bildschirmaufnahme und Bedienungshilfen sind optional."
       },
       "features": {
         "id": "key-features",
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Drei Engines.** WhisperKit mit 99 oder mehr Sprachen, Parakeet mit 25 EU-Sprachen und Cohere Transcribe 2.0 mit 14 Sprachen als zuschaltbare Beta.",
           "**Sprechertrennung und Wiedererkennung.** Läuft auf dem Gerät ohne Hugging-Face-Token und ordnet bekannte Stimmen über Besprechungen hinweg zu.",
-          "**Protokolle.** Über die Claude CLI oder einen OpenAI-kompatiblen Endpunkt wie Ollama oder LM Studio, mit bearbeitbaren Vorlagen, oder ganz abgeschaltet.",
+          "**Meeting-Notizen.** Entstehen erst, wenn Sie einen Anbieter wählen: die Claude CLI oder ein OpenAI-kompatibler Endpunkt wie Ollama oder LM Studio, mit anpassbaren Vorlagen. Eine Neuinstallation schreibt keine.",
           "**Live-Untertitel.** Während der Aufnahme oder für eine gewählte App, auf Wunsch auch als Datei.",
           "**Automatisierung und Export.** Die Homebrew-Version bietet eine Localhost-API (standardmäßig aus); fertige Notizen lassen sich nach Notion exportieren, wenn Sie das aktivieren."
         ]
@@ -654,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Anrufe werden ohne Nachfrage aufgenommen?",
-            "a": "Native Teams-, Zoom- und Webex-Anrufe, sobald die Überwachung läuft. Browser-Meetings fragen vorher. Die zuschaltbare Erkennung über das Mikrofon, etwa für WeChat oder Discord, startet ohne Rückfrage."
+            "a": "Teams-, Zoom- und Webex-Calls der Desktop-Apps werden aufgenommen, sobald die Überwachung läuft, ebenso andere Apps, die Sie auf automatische Aufnahme stellen. Apps mit „erst fragen“ und Meetings im Browser fragen vor der Aufnahme."
           },
           {
             "q": "Wer entwickelt Meeting Transcriber?",
@@ -665,16 +665,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Meeting Transcriber ist eine aktiv veröffentlichte, quelloffene Wahl für Mac-Nutzer, die auf dem Gerät transkribieren und Sprechernamen samt Markdown-Ausgabe wollen. Die wichtigste Falle ist die voreingestellte Zusammenfassung, die nicht lokal läuft. Geeignet für alle, die einmal ein lokales Modell einrichten; andere Plattformen fehlen, und die Sprechergenauigkeit ist ungeprüft."
+        "content": "Meeting Transcriber ist eine aktiv gepflegte Open-Source-Wahl für Mac-Nutzer, die auf dem Gerät transkribieren wollen, mit Sprechernamen und einfacher Markdown-Ausgabe. Bei einer Neuinstallation bleibt das Transkript auf dem Mac, bis Sie einen Anbieter für Zusammenfassungen wählen; prüfen Sie die Einstellung nach einem Update, weil ein früherer Standard erhalten bleiben kann. Für andere Plattformen ist die App nicht gedacht, und die Sprechergenauigkeit ist nicht belegt."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Website von Meeting Transcriber](https://meetingtranscriber.app), gelesen am 25. Dezember 2026.",
-          "[Datenschutzerklärung](https://meetingtranscriber.app/privacy.html), [Bedingungen](https://meetingtranscriber.app/terms.html) und [Impressum](https://meetingtranscriber.app/impressum.html), gelesen am 25. Dezember 2026.",
-          "[Repository und README](https://github.com/pasrom/meeting-transcriber), gelesen am 25. Dezember 2026.",
-          "[Release 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0) vom 18. Dezember 2026."
+          "[Website von Meeting Transcriber](https://meetingtranscriber.app), gelesen am 30. Dezember 2026.",
+          "[Datenschutzerklärung](https://meetingtranscriber.app/privacy.html), [Bedingungen](https://meetingtranscriber.app/terms.html) und [Impressum](https://meetingtranscriber.app/impressum.html), gelesen am 30. Dezember 2026.",
+          "[Repository und README](https://github.com/pasrom/meeting-transcriber), gelesen am 30. Dezember 2026.",
+          "[Version 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0), 29. Dezember 2026."
         ]
       },
       "relatedReading": {
@@ -693,14 +693,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber : les résumés passent par Claude par défaut",
-    "seoTitle": "Meeting Transcriber : résumés via Claude par défaut",
-    "intro": "Meeting Transcriber est une application gratuite sous licence MIT, logée dans la barre des menus des Mac Apple Silicon. Elle enregistre les appels Teams, Zoom et Webex, les transcrit sur le Mac et rédige des comptes rendus en Markdown. Cette fiche s'appuie sur le [site officiel](https://meetingtranscriber.app) et le [dépôt](https://github.com/pasrom/meeting-transcriber), lus le 25 décembre 2026 ; PromptQuorum n'a ni installé ni testé l'application.",
-    "metaDescription": "Meeting Transcriber garde l'audio sur votre Mac, mais les résumés passent par la CLI Claude par défaut. Flux de données, prérequis et alternatives.",
-    "twitterDescription": "Meeting Transcriber : l'audio reste sur le Mac, mais les résumés utilisent la CLI Claude par défaut. Ce qu'il faut régler avant le premier appel.",
+    "title": "Meeting Transcriber : transcription sur Mac, résumé par l’IA de votre choix",
+    "seoTitle": "Meeting Transcriber : sur Mac, l’IA de votre choix",
+    "intro": "Meeting Transcriber est une application gratuite sous licence MIT, logée dans la barre des menus des Mac Apple Silicon. Elle enregistre les appels Teams, Zoom et Webex, les transcrit sur le Mac et rédige des comptes rendus en Markdown. Cette fiche s'appuie sur le [site officiel](https://meetingtranscriber.app) et le [dépôt](https://github.com/pasrom/meeting-transcriber), lus le 30 décembre 2026 ; PromptQuorum n'a ni installé ni testé l'application.",
+    "metaDescription": "Meeting Transcriber transcrit vos appels sur le Mac et ne rédige aucun résumé avant que vous choisissiez un modèle. Données et alternatives.",
+    "twitterDescription": "Meeting Transcriber garde l’audio sur le Mac et résume uniquement avec le modèle que vous choisissez. À vérifier avant le premier appel.",
     "audience": "Les utilisateurs de Mac qui enregistrent des appels professionnels et veulent savoir ce qui reste sur la machine, ce que le résumé envoie et quelles autorisations sont demandées.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Beginner",
@@ -724,13 +724,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting Transcriber transcrit les appels sur votre Mac, mais son résumé par défaut confie la transcription à la CLI Claude Code.** **Passez à un modèle local ou à la transcription seule si aucun texte ne doit quitter la machine.**",
+    "leadAnswerBlock": "**Meeting Transcriber enregistre vos appels et les transcrit sur votre Mac ; une nouvelle installation ne rédige aucun résumé tant que vous n’avez pas choisi un fournisseur.** **Prenez un modèle local si la transcription ne doit jamais quitter la machine.**",
     "quickAnswerTop": {
       "fr": {
         "question": "Meeting Transcriber est-il entièrement local ?",
-        "answer": "L'audio et la transcription, oui : selon le développeur, l'audio n'est jamais envoyé. Le résumé est une étape distincte, et avec le fournisseur par défaut le texte transcrit part chez Anthropic ou là où votre CLI Claude l'envoie. Un modèle local ou le mode transcription seule l'évite.",
+        "answer": "Pour une nouvelle installation, oui : l’éditeur indique que l’audio n’est jamais envoyé et que le résumé est réglé sur « None », aucun texte n’est donc transmis. Si vous choisissez la Claude CLI ou un autre fournisseur cloud, la transcription lui est envoyée. Une mise à jour depuis une version antérieure à 0.12, sans choix de votre part, garde l’ancien réglage par défaut, la Claude CLI dans la version Homebrew.",
         "bullets": [
-          "Version 0.11.0, publiée le 18 décembre 2026.",
+          "Version 0.12.0, publiée le 29 décembre 2026.",
           "Mac Apple Silicon avec macOS 14.2 ou plus récent.",
           "Gratuit, licence MIT, sans compte."
         ],
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Suivi : la version 0.11.0 est parue le 18 décembre 2026.",
+          "Suivi : la version 0.12.0 est sortie le 29 décembre 2026.",
           "Moteurs vocaux : WhisperKit, Parakeet et, en bêta, Cohere Transcribe, tous sur l'appareil.",
           "Intervenants : séparation sur l'appareil, avec profils vocaux conservés.",
           "Sortie : un fichier Markdown avec résumé, décisions, tâches et transcription.",
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Fondé sur le site, la page de confidentialité, les conditions, les mentions légales et le dépôt, lus le 25 décembre 2026. Rien n'a été installé ni mesuré : la précision n'est pas évaluée."
+            "text": "Fondé sur le site, la page de confidentialité, les conditions, les mentions légales et le dépôt, lus le 30 décembre 2026. Rien n'a été installé ni mesuré : la précision n'est pas évaluée."
           }
         ]
       },
@@ -821,13 +821,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer Meeting Transcriber",
         "content": "**Choisissez le fournisseur de résumé avant votre première vraie réunion.**",
         "items": [
-          "Ce que le titre ne dit pas : le site met en avant des notes qui restent sur votre Mac, mais la [page de confidentialité](https://meetingtranscriber.app/privacy.html) indique que la CLI Claude Code par défaut envoie la transcription, noms compris, à Anthropic ou au point d'accès de votre CLI.",
+          "Ce que le titre ne dit pas : le résumé est un choix à part. Une nouvelle installation n’en rédige aucun ; une mise à jour depuis une version antérieure à 0.12, sans choix de votre part, garde l’ancien réglage, la Claude CLI dans la version Homebrew, qui envoie la transcription avec les noms des intervenants à Anthropic ou au point d’accès de votre CLI, selon la [page de confidentialité](https://meetingtranscriber.app/privacy.html).",
           "Limite connue : il faut un Mac Apple Silicon sous macOS 14.2 ou plus récent ; le développeur juge lui-même aléatoire la séparation des voix dans les appels bruyants et nombreux.",
           "Prudence : un profil vocal numérique est enregistré pour chaque personne nommée, et les [conditions](https://meetingtranscriber.app/terms.html) vous laissent le soin du consentement à l'enregistrement.",
           "Alternatives : [Meetily](/fr/power-local-llm/meetily-review), [OpenOats](/fr/power-local-llm/openoats-review) ou [Muesli](/fr/power-local-llm/muesli-review).",
           "Ce que cette page ajoute : le flux de données de chaque réglage de résumé et les limites, réunis."
         ],
-        "note": "Lu le 25 décembre 2026 ; PromptQuorum n'a ni installé ni testé Meeting Transcriber."
+        "note": "Lu le 30 décembre 2026 ; PromptQuorum n'a ni installé ni testé Meeting Transcriber."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -854,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Homebrew",
-            "Comment l’obtenir": "`brew tap pasrom/meeting-transcriber`, puis `brew install --cask meeting-transcriber`"
+            "Comment l’obtenir": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "Option": "Prérequis",
@@ -866,14 +866,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Confidentialité",
-            "Comment l’obtenir": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), mise à jour le 11 novembre 2026"
+            "Comment l’obtenir": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), mise à jour le 29 décembre 2026"
           },
           {
             "Option": "Code source",
             "Comment l’obtenir": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber), MIT"
           }
         ],
-        "note": "Version 0.11.0, publiée le 18 décembre 2026 selon GitHub. Les modèles se téléchargent au premier usage : environ 1 Go pour Whisper et 480 Mo pour Parakeet. Les autorisations micro et audio des applications sont requises ; l'enregistrement d'écran et l'accessibilité sont facultatifs."
+        "note": "Version 0.12.0, publiée le 29 décembre 2026 selon GitHub. Le modèle vocal par défaut, environ 1,6 Go, se télécharge à la première utilisation. Les autorisations micro et enregistrement de l’audio des apps sont requises ; l’enregistrement d’écran et l’accessibilité sont facultatifs."
       },
       "features": {
         "id": "key-features",
@@ -884,7 +884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Trois moteurs.** WhisperKit avec au moins 99 langues, Parakeet avec 25 langues de l’UE et Cohere Transcribe 2.0 avec 14 langues en bêta à activer.",
           "**Séparation et reconnaissance des voix.** Sur l’appareil, sans jeton Hugging Face, avec reconnaissance des voix connues d’une réunion à l’autre.",
-          "**Comptes rendus.** Via la CLI Claude ou un point d’accès compatible OpenAI comme Ollama ou LM Studio, avec modèles modifiables, ou désactivés.",
+          "**Notes de réunion.** Rédigées seulement après le choix d’un fournisseur : la Claude CLI ou tout point d’accès compatible OpenAI comme Ollama ou LM Studio, avec des modèles modifiables. Une nouvelle installation n’en rédige aucune.",
           "**Sous-titres en direct.** Pendant l’enregistrement ou pour une application choisie, avec écriture dans un fichier.",
           "**Automatisation et export.** La version Homebrew propose une API locale, désactivée par défaut ; les notes peuvent être exportées vers Notion si vous l’activez."
         ]
@@ -958,7 +958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quels appels sont enregistrés sans demander ?",
-            "a": "Les appels natifs Teams, Zoom et Webex, dès que la surveillance est active. Les réunions dans le navigateur demandent d’abord. La détection par le micro, à activer pour WeChat ou Discord par exemple, démarre sans question."
+            "a": "Les appels Teams, Zoom et Webex des applications natives sont enregistrés dès que la surveillance est active, tout comme les autres applications réglées sur l’enregistrement automatique. Les applications réglées sur « demander d’abord » et les réunions dans le navigateur demandent avant d’enregistrer."
           },
           {
             "q": "Qui développe Meeting Transcriber ?",
@@ -969,16 +969,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Meeting Transcriber est un choix open source, régulièrement mis à jour, pour les utilisateurs de Mac qui veulent une transcription sur l'appareil avec noms d'intervenants et sortie Markdown. Son principal piège est le résumé par défaut, qui n'est pas local. Il convient à qui veut bien régler un modèle local une fois ; les autres plateformes sont absentes et la précision reste non vérifiée."
+        "content": "Meeting Transcriber est un choix open source activement publié pour les utilisateurs de Mac qui veulent une transcription sur l’appareil, avec noms des intervenants et sortie Markdown simple. Une nouvelle installation garde la transcription sur le Mac tant que vous n’avez pas choisi de fournisseur de résumés ; vérifiez ce réglage après une mise à jour, car un ancien réglage par défaut peut être conservé. L’app ne vise pas d’autres plateformes, et la précision de la distinction des voix reste non vérifiée."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site de Meeting Transcriber](https://meetingtranscriber.app), lu le 25 décembre 2026.",
-          "[Confidentialité](https://meetingtranscriber.app/privacy.html), [conditions](https://meetingtranscriber.app/terms.html) et [mentions légales](https://meetingtranscriber.app/impressum.html), lus le 25 décembre 2026.",
-          "[Dépôt et README](https://github.com/pasrom/meeting-transcriber), lus le 25 décembre 2026.",
-          "[Version 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0) du 18 décembre 2026."
+          "[Site de Meeting Transcriber](https://meetingtranscriber.app), lu le 30 décembre 2026.",
+          "[Confidentialité](https://meetingtranscriber.app/privacy.html), [conditions](https://meetingtranscriber.app/terms.html) et [mentions légales](https://meetingtranscriber.app/impressum.html), lus le 30 décembre 2026.",
+          "[Dépôt et README](https://github.com/pasrom/meeting-transcriber), lus le 30 décembre 2026.",
+          "[Version 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0), 29 décembre 2026."
         ]
       },
       "relatedReading": {
@@ -997,14 +997,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber: los resúmenes usan Claude por defecto",
-    "seoTitle": "Meeting Transcriber: resúmenes con Claude por defecto",
-    "intro": "Meeting Transcriber es una app gratuita con licencia MIT que vive en la barra de menús de los Mac con Apple Silicon. Graba llamadas de Teams, Zoom y Webex, las transcribe en el Mac y escribe actas en Markdown. Este análisis se basa en el [sitio oficial](https://meetingtranscriber.app) y el [repositorio](https://github.com/pasrom/meeting-transcriber), leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado la app.",
-    "metaDescription": "Meeting Transcriber deja el audio en tu Mac, pero los resúmenes usan por defecto la CLI de Claude. Qué sale del equipo, requisitos y alternativas.",
-    "twitterDescription": "Meeting Transcriber: el audio se queda en el Mac, pero los resúmenes usan la CLI de Claude por defecto. Qué cambiar antes de la primera llamada.",
+    "title": "Meeting Transcriber: transcripción en el Mac y resumen con la IA que elijas",
+    "seoTitle": "Meeting Transcriber: en tu Mac, con la IA que elijas",
+    "intro": "Meeting Transcriber es una app gratuita con licencia MIT que vive en la barra de menús de los Mac con Apple Silicon. Graba llamadas de Teams, Zoom y Webex, las transcribe en el Mac y escribe actas en Markdown. Este análisis se basa en el [sitio oficial](https://meetingtranscriber.app) y el [repositorio](https://github.com/pasrom/meeting-transcriber), leídos el 30 de diciembre de 2026; PromptQuorum no ha instalado ni probado la app.",
+    "metaDescription": "Meeting Transcriber transcribe tus llamadas en el Mac y no escribe resúmenes hasta que eliges un modelo. Requisitos, datos y alternativas.",
+    "twitterDescription": "Meeting Transcriber deja el audio en el Mac y resume solo con el modelo que elijas. Qué revisar antes de la primera llamada.",
     "audience": "Usuarios de Mac que graban llamadas de trabajo y necesitan saber qué queda en el equipo, qué envía el resumen y qué permisos pide la app.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Beginner",
@@ -1028,13 +1028,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting Transcriber transcribe las llamadas en tu Mac, pero el resumen por defecto entrega la transcripción a la CLI de Claude Code.** **Cambia a un modelo local o a solo transcripción si ningún texto puede salir del equipo.**",
+    "leadAnswerBlock": "**Meeting Transcriber graba tus llamadas y las transcribe en tu Mac; una instalación nueva no escribe resúmenes hasta que eliges un proveedor.** **Usa un modelo local si la transcripción no debe salir nunca del equipo.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿Meeting Transcriber es totalmente local?",
-        "answer": "El audio y la transcripción sí: según el desarrollador, el audio nunca se sube. El resumen es un paso aparte y, con el proveedor por defecto, el texto transcrito va a Anthropic o adonde lo envíe tu CLI de Claude. Un modelo local o la opción de solo transcripción lo evita.",
+        "answer": "En una instalación nueva, sí: el desarrollador dice que el audio nunca se sube y que el resumen está en «None», así que no se envía texto. Si eliges la Claude CLI u otro proveedor en la nube, la transcripción va a ese servicio. Una actualización desde una versión anterior a la 0.12 en la que nunca elegiste conserva el valor anterior, que en la versión de Homebrew es la Claude CLI.",
         "bullets": [
-          "Versión 0.11.0, publicada el 18 de diciembre de 2026.",
+          "Versión 0.12.0, publicada el 29 de diciembre de 2026.",
           "Mac con Apple Silicon y macOS 14.2 o posterior.",
           "Gratis, licencia MIT, sin cuenta."
         ],
@@ -1107,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.11.0 salió el 18 de diciembre de 2026.",
+          "Mantenimiento: la versión 0.12.0 salió el 29 de diciembre de 2026.",
           "Motores de voz: WhisperKit, Parakeet y, en beta, Cohere Transcribe, todos en el dispositivo.",
           "Participantes: separación en el dispositivo y perfiles de voz guardados.",
           "Resultado: un archivo Markdown con resumen, decisiones, tareas y transcripción.",
@@ -1116,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Basado en el sitio, la página de privacidad, las condiciones, el aviso legal y el repositorio, leídos el 25 de diciembre de 2026. No se instaló ni se midió nada, así que no se valora la precisión."
+            "text": "Basado en el sitio, la página de privacidad, las condiciones, el aviso legal y el repositorio, leídos el 30 de diciembre de 2026. No se instaló ni se midió nada, así que no se valora la precisión."
           }
         ]
       },
@@ -1125,13 +1125,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar Meeting Transcriber",
         "content": "**Elige el proveedor de resúmenes antes de tu primera reunión real.**",
         "items": [
-          "Lo que no dice el titular: el sitio destaca notas que se quedan en tu Mac, pero la [página de privacidad](https://meetingtranscriber.app/privacy.html) indica que la CLI de Claude Code por defecto envía la transcripción, con los nombres, a Anthropic o al destino de tu CLI.",
+          "Lo que el titular no dice: el resumen es una elección aparte. Una instalación nueva no escribe ninguno; una actualización desde antes de la 0.12 sin elección previa conserva el valor anterior, la Claude CLI en la versión de Homebrew, que envía la transcripción con los nombres de los hablantes a Anthropic o al destino de tu CLI, según la [página de privacidad](https://meetingtranscriber.app/privacy.html).",
           "Límite conocido: requiere Apple Silicon y macOS 14.2 o posterior; el propio desarrollador reconoce que separar voces en llamadas ruidosas y concurridas es irregular.",
           "Precaución: guarda un perfil de voz numérico por cada persona que nombres, y las [condiciones](https://meetingtranscriber.app/terms.html) dejan en tus manos el consentimiento para grabar a otros.",
           "Alternativas: [Meetily](/es/power-local-llm/meetily-review), [OpenOats](/es/power-local-llm/openoats-review) o [Muesli](/es/power-local-llm/muesli-review).",
           "Lo que aporta esta página: el flujo de datos de cada ajuste de resumen y los límites en un solo sitio."
         ],
-        "note": "Leído el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Meeting Transcriber."
+        "note": "Leído el 30 de diciembre de 2026; PromptQuorum no ha instalado ni probado Meeting Transcriber."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -1158,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Homebrew",
-            "Cómo obtenerlo": "`brew tap pasrom/meeting-transcriber` y después `brew install --cask meeting-transcriber`"
+            "Cómo obtenerlo": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "Opción": "Requisitos",
@@ -1170,14 +1170,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Privacidad",
-            "Cómo obtenerlo": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), actualizada el 11 de noviembre de 2026"
+            "Cómo obtenerlo": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), actualizada el 29 de diciembre de 2026"
           },
           {
             "Opción": "Código fuente",
             "Cómo obtenerlo": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber), MIT"
           }
         ],
-        "note": "Versión 0.11.0, publicada el 18 de diciembre de 2026 según GitHub. Los modelos se descargan al usarlos por primera vez: cerca de 1 GB para Whisper y 480 MB para Parakeet. Se requieren permisos de micrófono y de audio de apps; grabación de pantalla y accesibilidad son opcionales."
+        "note": "Versión 0.12.0, publicada el 29 de diciembre de 2026 según GitHub. El modelo de voz predeterminado, de unos 1,6 GB, se descarga en el primer uso. Se necesitan permisos de micrófono y de grabación del audio de las apps; la grabación de pantalla y la accesibilidad son opcionales."
       },
       "features": {
         "id": "key-features",
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Tres motores.** WhisperKit con 99 idiomas o más, Parakeet con 25 idiomas de la UE y Cohere Transcribe 2.0 con 14 idiomas como beta opcional.",
           "**Separación y reconocimiento de voces.** En el dispositivo, sin token de Hugging Face, y reconoce voces conocidas entre reuniones.",
-          "**Actas.** Con la CLI de Claude o un endpoint compatible con OpenAI como Ollama o LM Studio, con plantillas editables, o desactivadas.",
+          "**Notas de la reunión.** Se escriben solo cuando eliges un proveedor: la Claude CLI o cualquier destino compatible con OpenAI, como Ollama o LM Studio, con plantillas editables. Una instalación nueva no escribe ninguna.",
           "**Subtítulos en directo.** Durante la grabación o para una app elegida, con opción de guardarlos en un archivo.",
           "**Automatización y exportación.** La versión de Homebrew tiene una API local, desactivada por defecto; las notas se pueden exportar a Notion si lo activas."
         ]
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué llamadas se graban sin preguntar?",
-            "a": "Las llamadas nativas de Teams, Zoom y Webex cuando la vigilancia está activa. Las reuniones en el navegador preguntan antes. La detección por micrófono, opcional para WeChat o Discord entre otras, empieza sin aviso."
+            "a": "Las llamadas de las apps nativas de Teams, Zoom y Webex se graban cuando la detección está activada, igual que otras apps que configures para grabar automáticamente. Las apps configuradas para preguntar antes y las reuniones en el navegador preguntan antes de grabar."
           },
           {
             "q": "¿Quién desarrolla Meeting Transcriber?",
@@ -1273,16 +1273,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Meeting Transcriber es una opción de código abierto y con versiones recientes para usuarios de Mac que quieren transcripción en el dispositivo, nombres de participantes y salida en Markdown. Su principal trampa es el resumen por defecto, que no es local. Encaja con quien configure una vez un modelo local; faltan otras plataformas y la precisión sigue sin verificar."
+        "content": "Meeting Transcriber es una opción de código abierto con publicaciones activas para usuarios de Mac que quieren transcripción en el equipo, con nombres de hablantes y salida en Markdown. Una instalación nueva deja la transcripción en el Mac hasta que eliges un proveedor de resúmenes; revisa ese ajuste si has actualizado, porque puede conservarse un valor anterior. No es para otras plataformas, y la precisión al distinguir hablantes sigue sin verificar."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio de Meeting Transcriber](https://meetingtranscriber.app), leído el 25 de diciembre de 2026.",
-          "[Privacidad](https://meetingtranscriber.app/privacy.html), [condiciones](https://meetingtranscriber.app/terms.html) y [aviso legal](https://meetingtranscriber.app/impressum.html), leídos el 25 de diciembre de 2026.",
-          "[Repositorio y README](https://github.com/pasrom/meeting-transcriber), leídos el 25 de diciembre de 2026.",
-          "[Versión 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0) del 18 de diciembre de 2026."
+          "[Sitio de Meeting Transcriber](https://meetingtranscriber.app), leído el 30 de diciembre de 2026.",
+          "[Privacidad](https://meetingtranscriber.app/privacy.html), [condiciones](https://meetingtranscriber.app/terms.html) y [aviso legal](https://meetingtranscriber.app/impressum.html), leídos el 30 de diciembre de 2026.",
+          "[Repositorio y README](https://github.com/pasrom/meeting-transcriber), leídos el 30 de diciembre de 2026.",
+          "[Versión 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0), 29 de diciembre de 2026."
         ]
       },
       "relatedReading": {
@@ -1301,14 +1301,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber: os resumos usam Claude por padrão",
-    "seoTitle": "Meeting Transcriber: resumos usam o Claude por padrão",
-    "intro": "O Meeting Transcriber é um app gratuito com licença MIT que fica na barra de menus de Macs com Apple Silicon. Ele grava chamadas do Teams, Zoom e Webex, transcreve no próprio Mac e gera atas em Markdown. Esta análise se baseia no [site oficial](https://meetingtranscriber.app) e no [repositório](https://github.com/pasrom/meeting-transcriber), lidos em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o app.",
-    "metaDescription": "O Meeting Transcriber mantém o áudio no Mac, mas os resumos usam a CLI do Claude por padrão. O que sai do computador, requisitos e alternativas.",
-    "twitterDescription": "Meeting Transcriber: o áudio fica no Mac, mas os resumos usam a CLI do Claude por padrão. O que mudar antes da primeira chamada.",
+    "title": "Meeting Transcriber: transcrição no Mac e resumo com a IA que você escolher",
+    "seoTitle": "Meeting Transcriber: no Mac, com a IA que escolher",
+    "intro": "O Meeting Transcriber é um app gratuito com licença MIT que fica na barra de menus de Macs com Apple Silicon. Ele grava chamadas do Teams, Zoom e Webex, transcreve no próprio Mac e gera atas em Markdown. Esta análise se baseia no [site oficial](https://meetingtranscriber.app) e no [repositório](https://github.com/pasrom/meeting-transcriber), lidos em 30 de dezembro de 2026; o PromptQuorum não instalou nem testou o app.",
+    "metaDescription": "O Meeting Transcriber transcreve chamadas no Mac e só escreve resumos depois que você escolhe um modelo. Requisitos, dados e alternativas.",
+    "twitterDescription": "O Meeting Transcriber mantém o áudio no Mac e resume só com o modelo que você escolher. O que conferir antes da primeira chamada.",
     "audience": "Usuários de Mac que gravam chamadas de trabalho e precisam saber o que fica no computador, o que o resumo envia e quais permissões o app pede.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Beginner",
@@ -1332,13 +1332,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**O Meeting Transcriber transcreve chamadas no seu Mac, mas o resumo padrão entrega a transcrição à CLI do Claude Code.** **Troque para um modelo local ou apenas transcrição se nenhum texto puder sair do computador.**",
+    "leadAnswerBlock": "**O Meeting Transcriber grava suas chamadas e as transcreve no Mac; uma instalação nova não escreve resumos até você escolher um provedor.** **Use um modelo local se a transcrição nunca puder sair do computador.**",
     "quickAnswerTop": {
       "pt": {
         "question": "O Meeting Transcriber é totalmente local?",
-        "answer": "Áudio e transcrição, sim: segundo o desenvolvedor, o áudio nunca é enviado. O resumo é uma etapa separada e, com o provedor padrão, o texto transcrito vai para a Anthropic ou para onde a sua CLI do Claude enviar. Um modelo local ou a opção só transcrição evita isso.",
+        "answer": "Em uma instalação nova, sim: o desenvolvedor diz que o áudio nunca é enviado e que o resumo vem em “None”, portanto nenhum texto é transmitido. Se você escolher o Claude CLI ou outro provedor na nuvem, a transcrição vai para ele. Uma atualização de uma versão anterior à 0.12 em que você nunca escolheu mantém o padrão antigo, que na versão Homebrew é o Claude CLI.",
         "bullets": [
-          "Versão 0.11.0, lançada em 18 de dezembro de 2026.",
+          "Versão 0.12.0, lançada em 29 de dezembro de 2026.",
           "Mac com Apple Silicon e macOS 14.2 ou posterior.",
           "Grátis, licença MIT, sem conta."
         ],
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.11.0 saiu em 18 de dezembro de 2026.",
+          "Manutenção: a versão 0.12.0 saiu em 29 de dezembro de 2026.",
           "Motores de voz: WhisperKit, Parakeet e, em beta, Cohere Transcribe, todos no dispositivo.",
           "Participantes: separação no dispositivo e perfis de voz salvos.",
           "Saída: um arquivo Markdown com resumo, decisões, tarefas e transcrição.",
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Baseado no site, na página de privacidade, nos termos, no aviso legal e no repositório, lidos em 25 de dezembro de 2026. Nada foi instalado ou medido, portanto a precisão não é avaliada."
+            "text": "Baseado no site, na página de privacidade, nos termos, no aviso legal e no repositório, lidos em 30 de dezembro de 2026. Nada foi instalado ou medido, portanto a precisão não é avaliada."
           }
         ]
       },
@@ -1429,13 +1429,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o Meeting Transcriber",
         "content": "**Escolha o provedor de resumos antes da primeira reunião de verdade.**",
         "items": [
-          "O que o título do site não diz: ele destaca notas que ficam no seu Mac, mas a [página de privacidade](https://meetingtranscriber.app/privacy.html) informa que a CLI do Claude Code, padrão, envia a transcrição com os nomes para a Anthropic ou para o destino da sua CLI.",
+          "O que o título não diz: o resumo é uma escolha à parte. Uma instalação nova não escreve nenhum; uma atualização de antes da 0.12 sem escolha anterior mantém o padrão antigo, o Claude CLI na versão Homebrew, que envia a transcrição com os nomes dos participantes à Anthropic ou ao destino da sua CLI, segundo a [página de privacidade](https://meetingtranscriber.app/privacy.html).",
           "Limite conhecido: exige Apple Silicon e macOS 14.2 ou posterior; o próprio desenvolvedor diz que separar vozes em chamadas barulhentas e cheias funciona de forma irregular.",
           "Cuidado: um perfil numérico de voz é salvo para cada pessoa que você nomear, e os [termos](https://meetingtranscriber.app/terms.html) deixam com você o consentimento para gravar outras pessoas.",
           "Alternativas: [Meetily](/pt/power-local-llm/meetily-review), [OpenOats](/pt/power-local-llm/openoats-review) ou [Muesli](/pt/power-local-llm/muesli-review).",
           "O que esta página acrescenta: o fluxo de dados de cada ajuste de resumo e os limites num só lugar."
         ],
-        "note": "Lido em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o Meeting Transcriber."
+        "note": "Lido em 30 de dezembro de 2026; o PromptQuorum não instalou nem testou o Meeting Transcriber."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -1462,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Homebrew",
-            "Como obter": "`brew tap pasrom/meeting-transcriber` e depois `brew install --cask meeting-transcriber`"
+            "Como obter": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "Opção": "Requisitos",
@@ -1474,14 +1474,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Privacidade",
-            "Como obter": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), atualizada em 11 de novembro de 2026"
+            "Como obter": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), atualizada em 29 de dezembro de 2026"
           },
           {
             "Opção": "Código-fonte",
             "Como obter": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber), MIT"
           }
         ],
-        "note": "Versão 0.11.0, lançada em 18 de dezembro de 2026 segundo o GitHub. Os modelos são baixados no primeiro uso: cerca de 1 GB para o Whisper e 480 MB para o Parakeet. São necessárias permissões de microfone e de áudio de apps; gravação de tela e acessibilidade são opcionais."
+        "note": "Versão 0.12.0, lançada em 29 de dezembro de 2026 segundo o GitHub. O modelo de fala padrão, com cerca de 1,6 GB, é baixado no primeiro uso. São necessárias permissões de microfone e de gravação do áudio dos apps; gravação de tela e acessibilidade são opcionais."
       },
       "features": {
         "id": "key-features",
@@ -1492,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Três motores.** WhisperKit com 99 idiomas ou mais, Parakeet com 25 idiomas da UE e Cohere Transcribe 2.0 com 14 idiomas em beta opcional.",
           "**Separação e reconhecimento de vozes.** No dispositivo, sem token do Hugging Face, reconhecendo vozes conhecidas entre reuniões.",
-          "**Atas.** Pela CLI do Claude ou por um endpoint compatível com OpenAI, como Ollama ou LM Studio, com modelos editáveis, ou desligadas.",
+          "**Notas de reunião.** Só são escritas depois que você escolhe um provedor: o Claude CLI ou qualquer destino compatível com OpenAI, como Ollama ou LM Studio, com modelos editáveis. Uma instalação nova não escreve nenhuma.",
           "**Legendas ao vivo.** Durante a gravação ou para um app escolhido, com opção de salvar em arquivo.",
           "**Automação e exportação.** A versão do Homebrew tem uma API local, desligada por padrão; as notas podem ir para o Notion se você ativar."
         ]
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais chamadas são gravadas sem perguntar?",
-            "a": "Chamadas nativas do Teams, Zoom e Webex quando o monitoramento está ligado. Reuniões no navegador perguntam antes. A detecção por microfone, opcional para WeChat ou Discord, por exemplo, começa sem aviso."
+            "a": "Chamadas dos apps nativos do Teams, Zoom e Webex são gravadas com a detecção ativada, assim como outros apps que você configurar para gravar automaticamente. Apps configurados para perguntar antes e reuniões no navegador pedem confirmação antes de gravar."
           },
           {
             "q": "Quem desenvolve o Meeting Transcriber?",
@@ -1577,16 +1577,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Meeting Transcriber é uma opção de código aberto e com versões recentes para quem usa Mac e quer transcrição no dispositivo, nomes dos participantes e saída em Markdown. A principal armadilha é o resumo padrão, que não é local. Serve a quem configurar um modelo local uma vez; faltam outras plataformas e a precisão não foi verificada."
+        "content": "O Meeting Transcriber é uma opção de código aberto com lançamentos ativos para usuários de Mac que querem transcrição no aparelho, com nomes dos participantes e saída em Markdown. Uma instalação nova mantém a transcrição no Mac até você escolher um provedor de resumos; confira essa configuração se você atualizou, porque um padrão anterior pode continuar. Ele não é para outras plataformas, e a precisão na separação de vozes segue sem verificação."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Meeting Transcriber](https://meetingtranscriber.app), lido em 25 de dezembro de 2026.",
-          "[Privacidade](https://meetingtranscriber.app/privacy.html), [termos](https://meetingtranscriber.app/terms.html) e [aviso legal](https://meetingtranscriber.app/impressum.html), lidos em 25 de dezembro de 2026.",
-          "[Repositório e README](https://github.com/pasrom/meeting-transcriber), lidos em 25 de dezembro de 2026.",
-          "[Versão 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0), de 18 de dezembro de 2026."
+          "[Site do Meeting Transcriber](https://meetingtranscriber.app), lido em 30 de dezembro de 2026.",
+          "[Privacidade](https://meetingtranscriber.app/privacy.html), [termos](https://meetingtranscriber.app/terms.html) e [aviso legal](https://meetingtranscriber.app/impressum.html), lidos em 30 de dezembro de 2026.",
+          "[Repositório e README](https://github.com/pasrom/meeting-transcriber), lidos em 30 de dezembro de 2026.",
+          "[Versão 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0), 29 de dezembro de 2026."
         ]
       },
       "relatedReading": {
@@ -1605,14 +1605,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriberレビュー:要約は初期設定でClaude経由",
-    "seoTitle": "Meeting Transcriber:要約は初期設定でClaude経由",
-    "intro": "Meeting TranscriberはApple Silicon搭載Macのメニューバーで動く、MITライセンスの無料アプリです。Teams、Zoom、Webexの通話を録音し、Mac上で文字起こしをして、Markdownの議事録を作ります。本記事は[公式サイト](https://meetingtranscriber.app)と[リポジトリ](https://github.com/pasrom/meeting-transcriber)を2026年12月25日に確認してまとめました。PromptQuorumはインストールも動作確認もしていません。",
-    "metaDescription": "Meeting Transcriberは音声をMac内に保持しますが、要約は初期設定でClaude CLIに渡ります。外に出る情報、動作条件、代替アプリを整理しました。",
-    "twitterDescription": "音声はMacに残っても、要約は初期設定でClaude CLIを使います。最初の会議の前に確認したい点を解説。",
+    "title": "Meeting Transcriberレビュー：Macで文字起こし、要約AIは自分で選ぶ",
+    "seoTitle": "Meeting Transcriber：Macで文字起こし、AIは選択式",
+    "intro": "Meeting TranscriberはApple Silicon搭載Macのメニューバーで動く、MITライセンスの無料アプリです。Teams、Zoom、Webexの通話を録音し、Mac上で文字起こしをして、Markdownの議事録を作ります。本記事は[公式サイト](https://meetingtranscriber.app)と[リポジトリ](https://github.com/pasrom/meeting-transcriber)を2026年12月30日に確認してまとめました。PromptQuorumはインストールも動作確認もしていません。",
+    "metaDescription": "Meeting Transcriberは通話をMac上で文字起こしし、モデルを選ぶまで要約を作りません。動作要件、データの流れ、代替アプリをまとめます。",
+    "twitterDescription": "Meeting Transcriberは音声をMacに残し、要約は選んだモデルでのみ作成します。最初の通話の前に確認したいこと。",
     "audience": "仕事の通話を録音するMacユーザーで、何が端末に残り、要約で何が送信され、どの権限が必要かを知りたい方向けです。",
     "readTime": "6分で読める",
     "educationalLevel": "Beginner",
@@ -1636,13 +1636,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting TranscriberはMac上で文字起こしをしますが、初期設定の要約は文字起こし文をClaude Code CLIに渡します。** **テキストを外に出せない場合は、ローカルモデルか文字起こしのみに切り替えてください。**",
+    "leadAnswerBlock": "**Meeting Transcriberは通話を録音してMac上で文字起こしします。新規インストールでは、提供元を選ぶまで要約は作られません。** **文字起こしを端末の外に出したくない場合はローカルモデルを選んでください。**",
     "quickAnswerTop": {
       "ja": {
         "question": "Meeting Transcriberは完全にローカルですか?",
-        "answer": "音声と文字起こしはローカルです。開発者は音声をアップロードしないと説明しています。要約は別の工程で、初期設定の場合は文字起こし文がAnthropic、またはClaude CLIの送信先に渡ります。ローカルモデルか文字起こしのみの設定で避けられます。",
+        "answer": "新規インストールであれば、はい。開発者によれば音声はアップロードされず、要約の設定は「None」のため、テキストは送信されません。Claude CLIなどのクラウドを選ぶと文字起こしはそこへ送られます。0.12より前から更新し、一度も選んでいない場合は以前の既定が残り、Homebrew版ではClaude CLIです。",
         "bullets": [
-          "バージョン0.11.0、2026年12月18日公開。",
+          "バージョン0.12.0、2026年12月29日公開。",
           "Apple Silicon搭載Mac、macOS 14.2以降。",
           "無料、MITライセンス、アカウント不要。"
         ],
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "更新状況:バージョン0.11.0は2026年12月18日に公開されました。",
+          "メンテナンス：バージョン0.12.0が2026年12月29日に公開されました。",
           "音声エンジン:WhisperKit、Parakeet、ベータのCohere Transcribe。いずれも端末上で動きます。",
           "話者:端末上で分離し、声の特徴を保存して次回に活かします。",
           "出力:要約、決定事項、タスク、文字起こしを含むMarkdownファイル。",
@@ -1724,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "公式サイト、プライバシーページ、利用規約、運営者表記、リポジトリを2026年12月25日に確認した内容です。インストールや計測はしていないため、精度は評価していません。"
+            "text": "公式サイト、プライバシーページ、利用規約、運営者表記、リポジトリを2026年12月30日に確認した内容です。インストールや計測はしていないため、精度は評価していません。"
           }
         ]
       },
@@ -1733,13 +1733,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Meeting Transcriberをインストールする前に",
         "content": "**最初の本番の会議の前に、要約の送り先を決めてください。**",
         "items": [
-          "見出しに書かれていない点:サイトはメモがMacに残ると打ち出していますが、[プライバシーページ](https://meetingtranscriber.app/privacy.html)によると、初期設定のClaude Code CLIは話者名を含む文字起こしをAnthropicまたはCLIの接続先へ送ります。",
+          "見出しだけではわからない点：要約は別の選択です。新規インストールでは作成されません。0.12より前から更新して一度も選んでいない場合は以前の既定が残り、Homebrew版ではClaude CLIが話者名付きの文字起こしをAnthropicまたはCLIの接続先へ送ります（[プライバシーページ](https://meetingtranscriber.app/privacy.html)による）。",
           "既知の制限:Apple SiliconとmacOS 14.2以降が必要で、Intel Macは非対応です。騒がしく人数の多い通話の話者分離は、開発者自身も安定しないとしています。",
           "注意:名前を付けた話者ごとに声の数値プロファイルが保存されます。相手を録音する同意は[利用規約](https://meetingtranscriber.app/terms.html)上、利用者の責任です。",
           "代替:[Meetily](/ja/power-local-llm/meetily-review)、[OpenOats](/ja/power-local-llm/openoats-review)、[Muesli](/ja/power-local-llm/muesli-review)。",
           "本ページの追加点:要約設定ごとのデータの流れと制限をまとめています。"
         ],
-        "note": "2026年12月25日に確認。PromptQuorumはMeeting Transcriberをインストールもテストもしていません。"
+        "note": "2026年12月30日に確認。PromptQuorumはMeeting Transcriberをインストールもテストもしていません。"
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -1766,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Homebrew",
-            "入手方法": "`brew tap pasrom/meeting-transcriber` の後に `brew install --cask meeting-transcriber`"
+            "入手方法": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "項目": "動作条件",
@@ -1778,14 +1778,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "プライバシーポリシー",
-            "入手方法": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html)、2026年11月11日更新"
+            "入手方法": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html)、最終更新2026年12月29日"
           },
           {
             "項目": "ソースコード",
             "入手方法": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber)、MIT"
           }
         ],
-        "note": "バージョン0.11.0は、GitHubによると2026年12月18日公開です。モデルは初回利用時にダウンロードされ、Whisperが約1 GB、Parakeetが約480 MBです。マイクとアプリ音声の権限は必須で、画面収録とアクセシビリティは任意です。"
+        "note": "バージョン0.12.0、GitHubによると2026年12月29日公開。既定の音声モデル（約1.6 GB）は初回使用時にダウンロードされます。マイクとアプリ音声の録音権限が必要で、画面収録とアクセシビリティは任意です。"
       },
       "features": {
         "id": "key-features",
@@ -1796,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**3つのエンジン。**99以上の言語のWhisperKit、EU25言語のParakeet、任意で使える14言語のベータ版Cohere Transcribe 2.0。日本語の会議ではEU言語向けのParakeetは使えないため、WhisperKitが基本の選択になります。",
           "**話者分離と認識。**Hugging Faceのトークンなしで端末上で動き、会議をまたいで既知の声を照合します。",
-          "**議事録。**Claude CLI、またはOllamaやLM StudioなどのOpenAI互換エンドポイントで作成し、テンプレートは編集可能。作成しない設定もできます。",
+          "**会議ノート。** 提供元を選んで初めて作成されます。Claude CLI、またはOllamaやLM StudioなどのOpenAI互換エンドポイントで、テンプレートは編集できます。新規インストールでは作成されません。",
           "**ライブ字幕。**録音中や指定アプリの字幕を表示し、ファイルにも保存できます。",
           "**自動化と書き出し。**Homebrew版には初期状態でオフのローカルAPIがあり、有効にすればNotionへ書き出せます。"
         ]
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "確認なしで録音される通話はありますか?",
-            "a": "監視中はTeams、Zoom、Webexの通話が録音されます。ブラウザ会議は事前に確認します。WeChatやDiscordなど向けの任意のマイク検出は確認なしで始まります。"
+            "a": "監視を有効にすると、TeamsやZoom、Webexのネイティブアプリの通話は録音されます。自動録音に設定したほかのアプリも同様です。「先に確認」に設定したアプリとブラウザ会議は、録音前に確認します。"
           },
           {
             "q": "開発者は誰ですか?",
@@ -1881,16 +1881,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "評価",
-        "content": "Meeting Transcriberは、端末上の文字起こし、話者名、Markdown出力を求めるMacユーザーに向く、更新が続くオープンソースの選択肢です。最大の落とし穴は、初期設定の要約がローカルではないことです。一度ローカルモデルを設定できる人に向きますが、他のOSには対応せず、精度は未検証です。"
+        "content": "Meeting Transcriberは、端末上の文字起こし、話者名、シンプルなMarkdown出力を求めるMacユーザー向けの、更新が続くオープンソースの選択肢です。新規インストールでは、要約の提供元を選ぶまで文字起こしはMacに残ります。更新した場合は以前の既定が引き継がれることがあるので設定を確認してください。他のプラットフォーム向けではなく、話者分離の精度は未検証です。"
       },
       "sources": {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[Meeting Transcriber公式サイト](https://meetingtranscriber.app)、2026年12月25日確認。",
-          "[プライバシー](https://meetingtranscriber.app/privacy.html)、[利用規約](https://meetingtranscriber.app/terms.html)、[運営者表記](https://meetingtranscriber.app/impressum.html)、2026年12月25日確認。",
-          "[リポジトリとREADME](https://github.com/pasrom/meeting-transcriber)、2026年12月25日確認。",
-          "[リリース0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0)、2026年12月18日。"
+          "[Meeting Transcriber公式サイト](https://meetingtranscriber.app)、2026年12月30日確認。",
+          "[プライバシー](https://meetingtranscriber.app/privacy.html)、[利用規約](https://meetingtranscriber.app/terms.html)、[運営者表記](https://meetingtranscriber.app/impressum.html)、2026年12月30日確認。",
+          "[リポジトリとREADME](https://github.com/pasrom/meeting-transcriber)、2026年12月30日確認。",
+          "[リリース0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0)、2026年12月29日。"
         ]
       },
       "relatedReading": {
@@ -1909,14 +1909,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber 点评:摘要默认走 Claude",
-    "seoTitle": "Meeting Transcriber:摘要默认走 Claude",
-    "intro": "Meeting Transcriber 是一款免费、采用 MIT 许可证的菜单栏应用,运行在 Apple Silicon Mac 上,可录制 Teams、Zoom 和 Webex 通话,在本机转写并生成 Markdown 会议纪要。本文依据[官方网站](https://meetingtranscriber.app)和[代码仓库](https://github.com/pasrom/meeting-transcriber),于 2026年12月25日查阅;PromptQuorum 没有安装或测试过该应用。",
-    "metaDescription": "Meeting Transcriber 的音频留在 Mac 上,但摘要默认交给 Claude CLI。本文梳理哪些内容会离开电脑、系统要求和替代应用,并附版本信息。",
-    "twitterDescription": "Meeting Transcriber:音频留在 Mac,摘要默认走 Claude CLI。首次开会前该改哪些设置。",
+    "title": "Meeting Transcriber 评测：在 Mac 上转写，摘要 AI 由你选择",
+    "seoTitle": "Meeting Transcriber：Mac 本机转写，摘要模型自选",
+    "intro": "Meeting Transcriber 是一款免费、采用 MIT 许可证的菜单栏应用,运行在 Apple Silicon Mac 上,可录制 Teams、Zoom 和 Webex 通话,在本机转写并生成 Markdown 会议纪要。本文依据[官方网站](https://meetingtranscriber.app)和[代码仓库](https://github.com/pasrom/meeting-transcriber),于 2026年12月30日查阅;PromptQuorum 没有安装或测试过该应用。",
+    "metaDescription": "Meeting Transcriber 在 Mac 上录制并转写通话，选择模型之前不会生成摘要。本文整理系统要求、数据流向和替代应用。",
+    "twitterDescription": "Meeting Transcriber 让音频留在 Mac 上，只用你选择的模型生成摘要。首次通话前应检查什么。",
     "audience": "适合在 Mac 上录制工作通话,并想弄清哪些内容留在本机、摘要会发送什么、应用需要哪些权限的用户。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Beginner",
@@ -1940,13 +1940,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting Transcriber 在你的 Mac 上转写通话,但默认的摘要步骤会把转写文本交给 Claude Code CLI。** **如果任何文字都不能离开电脑,请改用本地模型或仅保存转写。**",
+    "leadAnswerBlock": "**Meeting Transcriber 录制通话并在 Mac 上转写；全新安装在你选择服务之前不会生成摘要。** **如果转写文本绝不能离开电脑，请选择本地模型。**",
     "quickAnswerTop": {
       "zh": {
         "question": "Meeting Transcriber 是完全本地的吗?",
-        "answer": "音频和转写是本地的:开发者称音频从不上传。摘要是单独的步骤,使用默认服务时,转写文本会发送给 Anthropic,或你的 Claude CLI 配置的目的地。改用本地模型或仅转写即可避免。",
+        "answer": "全新安装的情况下是：开发者表示音频从不上传，摘要默认为“None”，因此不发送任何文本。若选择 Claude CLI 或其他云服务，转写文本会发给它。从 0.12 之前版本更新且从未选择过的安装会保留原默认项，Homebrew 版为 Claude CLI。",
         "bullets": [
-          "版本 0.11.0,于 2026年12月18日发布。",
+          "版本 0.12.0，发布于2026年12月29日。",
           "需 Apple Silicon Mac,macOS 14.2 及以上。",
           "免费,MIT 许可证,无需账号。"
         ],
@@ -2019,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况:0.11.0 版本于 2026年12月18日发布。",
+          "维护情况：版本 0.12.0 发布于2026年12月29日。",
           "语音引擎:WhisperKit、Parakeet 以及测试中的 Cohere Transcribe,均在本机运行。",
           "发言人:在本机区分,并保存声纹供以后识别。",
           "输出:包含摘要、决议、任务和转写全文的 Markdown 文件。",
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "依据官方网站、隐私页面、使用条款、法律声明和代码仓库,查阅于 2026年12月25日。未安装也未做测量,因此不评价准确率。"
+            "text": "依据官方网站、隐私页面、使用条款、法律声明和代码仓库,查阅于 2026年12月30日。未安装也未做测量,因此不评价准确率。"
           }
         ]
       },
@@ -2037,13 +2037,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 Meeting Transcriber 之前",
         "content": "**请在第一次正式会议之前选好摘要服务。**",
         "items": [
-          "标题没有说出的事:官网强调笔记留在 Mac 上,但[隐私页面](https://meetingtranscriber.app/privacy.html)写明,默认的 Claude Code CLI 会把含发言人姓名的转写发送给 Anthropic 或 CLI 配置的端点。",
+          "标题没有说的是：摘要是单独的选择。全新安装不生成摘要；从 0.12 之前版本更新且从未选择的安装保留原默认项，Homebrew 版为 Claude CLI，会把带发言人姓名的转写文本发送给 Anthropic 或你的 CLI 端点（据[隐私页面](https://meetingtranscriber.app/privacy.html)）。",
           "已知限制:需要 Apple Silicon 和 macOS 14.2 及以上,不支持 Intel Mac;开发者自己也称嘈杂多人通话的发言人区分时好时坏。",
           "需要留意:每位被命名的发言人都会保存一个数字声纹;按[使用条款](https://meetingtranscriber.app/terms.html),录制他人的同意由你负责。",
           "替代方案:[Meetily](/zh/power-local-llm/meetily-review)、[OpenOats](/zh/power-local-llm/openoats-review) 或 [Muesli](/zh/power-local-llm/muesli-review)。",
           "本页补充的内容:把各摘要设置的数据流向和限制放在一处。"
         ],
-        "note": "查阅于 2026年12月25日;PromptQuorum 没有安装或测试过 Meeting Transcriber。"
+        "note": "查阅于 2026年12月30日;PromptQuorum 没有安装或测试过 Meeting Transcriber。"
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -2070,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Homebrew",
-            "获取方式": "`brew tap pasrom/meeting-transcriber`,再运行 `brew install --cask meeting-transcriber`"
+            "获取方式": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "项目": "系统要求",
@@ -2082,14 +2082,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "隐私政策",
-            "获取方式": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html),更新于 2026年11月11日"
+            "获取方式": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html)，最后更新：2026年12月29日"
           },
           {
             "项目": "源代码",
             "获取方式": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber),MIT"
           }
         ],
-        "note": "版本 0.11.0,据 GitHub 于 2026年12月18日发布。模型在首次使用时下载:Whisper 约 1 GB,Parakeet 约 480 MB。麦克风和应用音频权限必须授予;屏幕录制和辅助功能为可选。"
+        "note": "版本 0.12.0，据 GitHub 发布于2026年12月29日。默认语音模型约 1.6 GB，首次使用时下载。需要麦克风和应用音频录制权限；屏幕录制和辅助功能为可选。"
       },
       "features": {
         "id": "key-features",
@@ -2100,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**三种引擎。**支持 99 种以上语言的 WhisperKit、支持 25 种欧盟语言的 Parakeet,以及可选的 14 语言测试版 Cohere Transcribe 2.0。中文会议不在 Parakeet 的欧盟语言范围内。",
           "**发言人区分与识别。**在本机运行,无需 Hugging Face 令牌,可跨会议匹配已知声音。",
-          "**会议纪要。**通过 Claude CLI 或 Ollama、LM Studio 等 OpenAI 兼容端点生成,模板可编辑,也可关闭。",
+          "**会议笔记。** 仅在你选择服务后生成：Claude CLI，或 Ollama、LM Studio 等兼容 OpenAI 的端点，模板可编辑。全新安装不生成。",
           "**实时字幕。**录音时或针对指定应用显示字幕,并可写入文件。",
           "**自动化与导出。**Homebrew 版提供默认关闭的本机 API;开启后可把纪要导出到 Notion。"
         ]
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "哪些通话会不经询问就录音?",
-            "a": "监听开启后,Teams、Zoom、Webex 原生通话会被录制。浏览器会议会先询问。针对 WeChat、Discord 等应用的麦克风检测为可选项,开启后不再提示。"
+            "a": "开启监听后，Teams、Zoom 和 Webex 原生应用的通话会被录制，设为自动录制的其他应用也一样。设为“先询问”的应用和浏览器会议会在录制前询问。"
           },
           {
             "q": "谁开发了 Meeting Transcriber?",
@@ -2185,16 +2185,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Meeting Transcriber 是一款持续发版的开源选择,适合需要本机转写、发言人姓名和 Markdown 输出的 Mac 用户。主要陷阱是默认摘要并不在本地。愿意一次性配置本地模型的人适合使用;它不支持其他系统,准确率也未经验证。"
+        "content": "Meeting Transcriber 是持续发布更新的开源选择，适合想在本机转写、带发言人姓名并输出 Markdown 的 Mac 用户。全新安装在你选择摘要服务之前，转写文本留在 Mac 上；如果是更新安装，请检查该设置，因为原默认项可能保留。它不面向其他平台，发言人区分的准确度尚未验证。"
       },
       "sources": {
         "id": "sources",
         "title": "参考来源",
         "items": [
-          "[Meeting Transcriber 官网](https://meetingtranscriber.app),查阅于 2026年12月25日。",
-          "[隐私政策](https://meetingtranscriber.app/privacy.html)、[使用条款](https://meetingtranscriber.app/terms.html)与[法律声明](https://meetingtranscriber.app/impressum.html),查阅于 2026年12月25日。",
-          "[代码仓库与 README](https://github.com/pasrom/meeting-transcriber),查阅于 2026年12月25日。",
-          "[0.11.0 版本](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0),2026年12月18日。"
+          "[Meeting Transcriber 官网](https://meetingtranscriber.app),查阅于 2026年12月30日。",
+          "[隐私政策](https://meetingtranscriber.app/privacy.html)、[使用条款](https://meetingtranscriber.app/terms.html)与[法律声明](https://meetingtranscriber.app/impressum.html),查阅于 2026年12月30日。",
+          "[代码仓库与 README](https://github.com/pasrom/meeting-transcriber),查阅于 2026年12月30日。",
+          "[版本 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0)，2026年12月29日。"
         ]
       },
       "relatedReading": {
@@ -2213,14 +2213,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "مراجعة Meeting Transcriber: الملخصات عبر Claude افتراضيًا",
-    "seoTitle": "Meeting Transcriber: الملخصات عبر Claude افتراضيًا",
-    "intro": "Meeting Transcriber تطبيق مجاني برخصة MIT يعمل من شريط القوائم على أجهزة Mac بمعالج Apple Silicon. يسجّل مكالمات Teams وZoom وWebex ويفرّغها على الجهاز ويكتب محاضر بصيغة Markdown. تعتمد هذه المراجعة على [الموقع الرسمي](https://meetingtranscriber.app) و[المستودع](https://github.com/pasrom/meeting-transcriber)، وقد قُرئا في 25 ديسمبر 2026؛ لم يثبّت PromptQuorum التطبيق ولم يختبره.",
-    "metaDescription": "يُبقي Meeting Transcriber الصوت على جهازك، لكن الملخصات تمر افتراضيًا عبر Claude CLI. ما الذي يغادر الجهاز، والمتطلبات، والبدائل.",
-    "twitterDescription": "Meeting Transcriber: الصوت يبقى على Mac لكن الملخصات تستخدم Claude CLI افتراضيًا. ما ينبغي تغييره قبل أول مكالمة.",
+    "title": "مراجعة Meeting Transcriber: تفريغ على Mac وملخّص بالذكاء الاصطناعي الذي تختاره",
+    "seoTitle": "Meeting Transcriber: تفريغ على Mac ونموذج من اختيارك",
+    "intro": "Meeting Transcriber تطبيق مجاني برخصة MIT يعمل من شريط القوائم على أجهزة Mac بمعالج Apple Silicon. يسجّل مكالمات Teams وZoom وWebex ويفرّغها على الجهاز ويكتب محاضر بصيغة Markdown. تعتمد هذه المراجعة على [الموقع الرسمي](https://meetingtranscriber.app) و[المستودع](https://github.com/pasrom/meeting-transcriber)، وقد قُرئا في 30 ديسمبر 2026؛ لم يثبّت PromptQuorum التطبيق ولم يختبره.",
+    "metaDescription": "يسجّل Meeting Transcriber المكالمات ويفرّغها على Mac ولا يكتب ملخّصًا حتى تختار نموذجًا. المتطلبات وتدفق البيانات والبدائل.",
+    "twitterDescription": "يُبقي Meeting Transcriber الصوت على Mac ولا يلخّص إلا بالنموذج الذي تختاره. ما ينبغي التحقق منه قبل أول مكالمة.",
     "audience": "لمستخدمي Mac الذين يسجلون مكالمات العمل ويريدون معرفة ما يبقى على الجهاز وما يرسله التلخيص والأذونات المطلوبة.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2244,13 +2244,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**يفرّغ Meeting Transcriber المكالمات على جهازك، لكن خطوة التلخيص الافتراضية تسلّم النص إلى Claude Code CLI.** **انتقل إلى نموذج محلي أو إلى التفريغ فقط إذا كان لا يجوز أن يغادر أي نص الجهاز.**",
+    "leadAnswerBlock": "**يسجّل Meeting Transcriber مكالماتك ويفرّغها على جهاز Mac، ولا يكتب التثبيت الجديد أي ملخّص حتى تختار مزوّدًا.** **اختر نموذجًا محليًا إذا كان يجب ألا يغادر التفريغ الجهاز.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل Meeting Transcriber محلي بالكامل؟",
-        "answer": "الصوت والتفريغ محليان: يقول المطوّر إن الصوت لا يُرفع أبدًا. أما التلخيص فخطوة منفصلة، ومع المزوّد الافتراضي يذهب نص التفريغ إلى Anthropic أو إلى الوجهة التي أعددتها في Claude CLI. النموذج المحلي أو خيار التفريغ فقط يتجنبان ذلك.",
+        "answer": "في التثبيت الجديد نعم: يقول المطوّر إن الصوت لا يُرفع أبدًا وإن الملخّص مضبوط على «None»، فلا يُرسل أي نص. وإن اخترت Claude CLI أو مزوّدًا سحابيًا آخر أُرسل التفريغ إليه. أما التحديث من إصدار أقدم من 0.12 دون اختيار سابق فيُبقي الإعداد القديم، وهو Claude CLI في إصدار Homebrew.",
         "bullets": [
-          "الإصدار 0.11.0 الصادر في 18 ديسمبر 2026.",
+          "الإصدار 0.12.0، صدر في 29 ديسمبر 2026.",
           "جهاز Mac بمعالج Apple Silicon ونظام macOS 14.2 أو أحدث.",
           "مجاني برخصة MIT ودون حساب."
         ],
@@ -2323,7 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.11.0 في 18 ديسمبر 2026.",
+          "الصيانة: صدر الإصدار 0.12.0 في 29 ديسمبر 2026.",
           "محركات الصوت: WhisperKit وParakeet وCohere Transcribe التجريبي، وكلها على الجهاز.",
           "المتحدثون: يُفصلون على الجهاز مع حفظ بصمات صوتية للاجتماعات اللاحقة.",
           "المخرجات: ملف Markdown يضم الملخص والقرارات والمهام والنص.",
@@ -2332,7 +2332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "استنادًا إلى الموقع وصفحة الخصوصية والشروط وبيان النشر والمستودع، وقد قُرئت في 25 ديسمبر 2026. لم يُثبَّت شيء ولم يُقَس، لذا لا تقييم للدقة."
+            "text": "استنادًا إلى الموقع وصفحة الخصوصية والشروط وبيان النشر والمستودع، وقد قُرئت في 30 ديسمبر 2026. لم يُثبَّت شيء ولم يُقَس، لذا لا تقييم للدقة."
           }
         ]
       },
@@ -2341,13 +2341,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت Meeting Transcriber",
         "content": "**حدد مزوّد الملخصات قبل أول اجتماع فعلي.**",
         "items": [
-          "ما لا يقوله العنوان: يبرز الموقع ملاحظات تبقى على جهازك، لكن [صفحة الخصوصية](https://meetingtranscriber.app/privacy.html) تذكر أن Claude Code CLI الافتراضي يرسل النص مع أسماء المتحدثين إلى Anthropic أو إلى وجهة أداتك.",
+          "ما لا يقوله العنوان: الملخّص خيار مستقل. التثبيت الجديد لا يكتب ملخّصًا؛ أما التحديث من إصدار أقدم من 0.12 دون اختيار سابق فيُبقي الإعداد القديم، وهو Claude CLI في إصدار Homebrew، الذي يرسل التفريغ مع أسماء المتحدثين إلى Anthropic أو إلى نقطة اتصال أداتك، بحسب [صفحة الخصوصية](https://meetingtranscriber.app/privacy.html).",
           "قيد معروف: يتطلب Apple Silicon وmacOS 14.2 أو أحدث، ولا يعمل على Intel؛ ويقر المطوّر بأن فصل المتحدثين في المكالمات الصاخبة المزدحمة غير مستقر.",
           "انتبه: تُحفظ بصمة صوتية رقمية لكل شخص تسميه، و[الشروط](https://meetingtranscriber.app/terms.html) تجعل موافقة الآخرين على التسجيل مسؤوليتك.",
           "بدائل: [Meetily](/ar/power-local-llm/meetily-review) أو [OpenOats](/ar/power-local-llm/openoats-review) أو [Muesli](/ar/power-local-llm/muesli-review).",
           "ما تضيفه هذه الصفحة: مسار البيانات لكل إعداد تلخيص والقيود في مكان واحد."
         ],
-        "note": "قُرئ في 25 ديسمبر 2026؛ لم يثبّت PromptQuorum تطبيق Meeting Transcriber ولم يختبره."
+        "note": "قُرئ في 30 ديسمبر 2026؛ لم يثبّت PromptQuorum تطبيق Meeting Transcriber ولم يختبره."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -2374,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Homebrew",
-            "طريقة الحصول": "`brew tap pasrom/meeting-transcriber` ثم `brew install --cask meeting-transcriber`"
+            "طريقة الحصول": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "الخيار": "المتطلبات",
@@ -2386,14 +2386,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "سياسة الخصوصية",
-            "طريقة الحصول": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html)، حُدّثت في 11 نوفمبر 2026"
+            "طريقة الحصول": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html)، آخر تحديث 29 ديسمبر 2026"
           },
           {
             "الخيار": "الشيفرة المصدرية",
             "طريقة الحصول": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber)، MIT"
           }
         ],
-        "note": "الإصدار 0.11.0 صدر في 18 ديسمبر 2026 وفق GitHub. تُنزَّل النماذج عند أول استخدام: نحو 1 GB لـ Whisper و480 MB لـ Parakeet. إذنا الميكروفون وصوت التطبيقات لازمان، أما تسجيل الشاشة وتسهيلات الاستخدام فاختياريان."
+        "note": "الإصدار 0.12.0، صدر في 29 ديسمبر 2026 بحسب GitHub. يُنزَّل نموذج الكلام الافتراضي، بحجم نحو 1.6 GB، عند أول استخدام. أذونات الميكروفون وتسجيل صوت التطبيقات مطلوبة؛ وتسجيل الشاشة وإمكانية الوصول اختياريان."
       },
       "features": {
         "id": "key-features",
@@ -2404,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**ثلاثة محركات.** WhisperKit بـ 99 لغة أو أكثر، وParakeet بـ 25 لغة من لغات الاتحاد الأوروبي، وCohere Transcribe 2.0 بـ 14 لغة كنسخة تجريبية اختيارية.",
           "**فصل المتحدثين والتعرف عليهم.** على الجهاز دون رمز Hugging Face، مع مطابقة الأصوات المعروفة بين الاجتماعات.",
-          "**المحاضر.** عبر Claude CLI أو نقطة نهاية متوافقة مع OpenAI مثل Ollama أو LM Studio، بقوالب قابلة للتعديل، أو دون تلخيص.",
+          "**ملاحظات الاجتماع.** لا تُكتب إلا بعد اختيار مزوّد: Claude CLI أو أي نقطة اتصال متوافقة مع OpenAI مثل Ollama أو LM Studio، بقوالب قابلة للتعديل. التثبيت الجديد لا يكتب أي ملاحظات.",
           "**ترجمة فورية على الشاشة.** أثناء التسجيل أو لتطبيق محدد، مع إمكانية الحفظ في ملف.",
           "**الأتمتة والتصدير.** يوفر إصدار Homebrew واجهة API محلية معطلة افتراضيًا، ويمكن تصدير الملاحظات إلى Notion إذا فعّلت ذلك."
         ]
@@ -2478,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "أي المكالمات تُسجَّل دون سؤال؟",
-            "a": "مكالمات Teams وZoom وWebex الأصلية عند تفعيل المراقبة. اجتماعات المتصفح تسأل أولًا. أما الاكتشاف عبر الميكروفون، وهو اختياري لتطبيقات مثل WeChat أو Discord، فيبدأ دون تنبيه."
+            "a": "تُسجَّل مكالمات تطبيقات Teams وZoom وWebex الأصلية بمجرد تشغيل المراقبة، وكذلك التطبيقات الأخرى التي تضبطها على التسجيل التلقائي. أما التطبيقات المضبوطة على السؤال أولًا واجتماعات المتصفح فتسأل قبل التسجيل."
           },
           {
             "q": "من يطوّر Meeting Transcriber؟",
@@ -2489,16 +2489,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الحكم",
-        "content": "Meeting Transcriber خيار مفتوح المصدر يصدر له تحديثات حديثة لمستخدمي Mac الراغبين في تفريغ على الجهاز مع أسماء المتحدثين ومخرجات Markdown. فخه الأساسي أن التلخيص الافتراضي ليس محليًا. يناسب من يضبط نموذجًا محليًا مرة واحدة، ولا يدعم أنظمة أخرى، ودقته غير متحقق منها."
+        "content": "يُعد Meeting Transcriber خيارًا مفتوح المصدر يصدر بانتظام لمستخدمي Mac الذين يريدون تفريغًا على الجهاز مع أسماء المتحدثين ومخرجات Markdown بسيطة. يُبقي التثبيت الجديد التفريغ على Mac حتى تختار مزوّدًا للملخّصات؛ فتحقق من هذا الإعداد إذا كنت قد حدّثت، لأن إعدادًا سابقًا قد يبقى. وهو غير موجّه لمنصات أخرى، ودقة تمييز المتحدثين لم يُتحقق منها."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Meeting Transcriber](https://meetingtranscriber.app)، قُرئ في 25 ديسمبر 2026.",
-          "[الخصوصية](https://meetingtranscriber.app/privacy.html) و[الشروط](https://meetingtranscriber.app/terms.html) و[بيان النشر](https://meetingtranscriber.app/impressum.html)، قُرئت في 25 ديسمبر 2026.",
-          "[المستودع وملف README](https://github.com/pasrom/meeting-transcriber)، قُرئا في 25 ديسمبر 2026.",
-          "[الإصدار 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0) بتاريخ 18 ديسمبر 2026."
+          "[موقع Meeting Transcriber](https://meetingtranscriber.app)، قُرئ في 30 ديسمبر 2026.",
+          "[الخصوصية](https://meetingtranscriber.app/privacy.html) و[الشروط](https://meetingtranscriber.app/terms.html) و[بيان النشر](https://meetingtranscriber.app/impressum.html)، قُرئت في 30 ديسمبر 2026.",
+          "[المستودع وملف README](https://github.com/pasrom/meeting-transcriber)، قُرئا في 30 ديسمبر 2026.",
+          "[الإصدار 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0)، 29 ديسمبر 2026."
         ]
       },
       "relatedReading": {
@@ -2517,14 +2517,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
-    "dateModified": "2026-12-25",
+    "dateModified": "2026-12-30",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Meeting Transcriber 리뷰: 요약은 기본값이 Claude",
-    "seoTitle": "Meeting Transcriber: 요약은 기본값이 Claude",
-    "intro": "Meeting Transcriber는 Apple Silicon Mac의 메뉴 막대에서 동작하는 MIT 라이선스 무료 앱입니다. Teams, Zoom, Webex 통화를 녹음하고 Mac에서 받아쓴 뒤 Markdown 회의록을 만듭니다. 이 글은 [공식 사이트](https://meetingtranscriber.app)와 [저장소](https://github.com/pasrom/meeting-transcriber)를 2026년 12월 25일에 확인해 작성했으며, PromptQuorum은 앱을 설치하거나 시험하지 않았습니다.",
-    "metaDescription": "Meeting Transcriber는 음성을 Mac에 두지만 요약은 기본값으로 Claude CLI를 거칩니다. 컴퓨터 밖으로 나가는 정보, 시스템 요건, 대안을 정리했습니다.",
-    "twitterDescription": "음성은 Mac에 남지만 요약은 기본값이 Claude CLI입니다. 첫 회의 전에 바꿔야 할 설정.",
+    "title": "Meeting Transcriber 리뷰: Mac에서 받아쓰고 요약 AI는 직접 선택",
+    "seoTitle": "Meeting Transcriber: Mac 받아쓰기, 요약 AI는 선택",
+    "intro": "Meeting Transcriber는 Apple Silicon Mac의 메뉴 막대에서 동작하는 MIT 라이선스 무료 앱입니다. Teams, Zoom, Webex 통화를 녹음하고 Mac에서 받아쓴 뒤 Markdown 회의록을 만듭니다. 이 글은 [공식 사이트](https://meetingtranscriber.app)와 [저장소](https://github.com/pasrom/meeting-transcriber)를 2026년 12월 30일에 확인해 작성했으며, PromptQuorum은 앱을 설치하거나 시험하지 않았습니다.",
+    "metaDescription": "Meeting Transcriber는 통화를 Mac에서 받아쓰며 모델을 고르기 전에는 요약을 만들지 않습니다. 요구 사항, 데이터 흐름, 대안을 정리합니다.",
+    "twitterDescription": "Meeting Transcriber는 음성을 Mac에 두고, 선택한 모델로만 요약합니다. 첫 통화 전에 확인할 점.",
     "audience": "업무 통화를 녹음하는 Mac 사용자 중 무엇이 컴퓨터에 남고 요약이 무엇을 보내며 어떤 권한이 필요한지 알고 싶은 분을 위한 글입니다.",
     "readTime": "6분 읽기",
     "educationalLevel": "Beginner",
@@ -2548,13 +2548,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**Meeting Transcriber는 통화를 Mac에서 받아쓰지만, 기본 요약 단계는 받아쓴 글을 Claude Code CLI에 넘깁니다.** **글이 컴퓨터 밖으로 나가면 안 된다면 로컬 모델이나 받아쓰기 전용으로 바꾸십시오.**",
+    "leadAnswerBlock": "**Meeting Transcriber는 통화를 녹음해 Mac에서 받아쓰며, 새로 설치하면 제공자를 고르기 전까지 요약을 만들지 않습니다.** **받아쓰기 내용이 기기를 벗어나면 안 된다면 로컬 모델을 고르십시오.**",
     "quickAnswerTop": {
       "ko": {
         "question": "Meeting Transcriber는 완전히 로컬입니까?",
-        "answer": "음성과 받아쓰기는 로컬입니다. 개발자는 음성을 업로드하지 않는다고 밝힙니다. 요약은 별도 단계이며, 기본 설정에서는 받아쓴 글이 Anthropic 또는 Claude CLI에 설정한 곳으로 전송됩니다. 로컬 모델이나 받아쓰기 전용 설정이면 피할 수 있습니다.",
+        "answer": "새로 설치한 경우에는 그렇습니다. 개발자에 따르면 음성은 업로드되지 않고 요약 설정이 “None”이어서 텍스트가 전송되지 않습니다. Claude CLI 등 클라우드 제공자를 고르면 받아쓰기 내용이 그곳으로 갑니다. 0.12 이전 버전에서 업데이트하고 한 번도 고르지 않았다면 이전 기본값이 유지되며, Homebrew 버전에서는 Claude CLI입니다.",
         "bullets": [
-          "버전 0.11.0, 2026년 12월 18일 출시.",
+          "버전 0.12.0, 2026년 12월 29일 출시.",
           "Apple Silicon Mac, macOS 14.2 이상.",
           "무료, MIT 라이선스, 계정 없음."
         ],
@@ -2627,7 +2627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 0.11.0이 2026년 12월 18일에 나왔습니다.",
+          "유지 관리: 버전 0.12.0이 2026년 12월 29일에 출시되었습니다.",
           "음성 엔진: WhisperKit, Parakeet, 베타인 Cohere Transcribe가 모두 기기에서 동작합니다.",
           "화자: 기기에서 구분하고 다음 회의를 위해 음성 프로필을 저장합니다.",
           "출력: 요약, 결정 사항, 할 일, 녹취록이 담긴 Markdown 파일.",
@@ -2636,7 +2636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "공식 사이트, 개인정보 페이지, 약관, 법적 고지, 저장소를 2026년 12월 25일에 확인한 내용입니다. 설치나 측정은 하지 않아 정확도는 평가하지 않습니다."
+            "text": "공식 사이트, 개인정보 페이지, 약관, 법적 고지, 저장소를 2026년 12월 30일에 확인한 내용입니다. 설치나 측정은 하지 않아 정확도는 평가하지 않습니다."
           }
         ]
       },
@@ -2645,13 +2645,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Meeting Transcriber 설치 전 확인",
         "content": "**첫 실제 회의 전에 요약 제공자부터 정하십시오.**",
         "items": [
-          "제목이 말하지 않는 점: 사이트는 메모가 Mac에 남는다고 내세우지만, [개인정보 페이지](https://meetingtranscriber.app/privacy.html)에 따르면 기본값인 Claude Code CLI는 화자 이름을 포함한 녹취록을 Anthropic 또는 CLI의 연결처로 보냅니다.",
+          "제목이 말하지 않는 점: 요약은 따로 고르는 항목입니다. 새로 설치하면 요약이 만들어지지 않습니다. 0.12 이전에서 업데이트하고 고른 적이 없으면 이전 기본값이 유지되며, Homebrew 버전의 Claude CLI는 화자 이름이 포함된 받아쓰기 내용을 Anthropic 또는 CLI의 연결 대상으로 보냅니다([개인정보 페이지](https://meetingtranscriber.app/privacy.html) 기준).",
           "알려진 제약: Apple Silicon과 macOS 14.2 이상이 필요해 Intel Mac은 지원하지 않습니다. 개발자도 시끄럽고 사람이 많은 통화의 화자 구분은 들쑥날쑥하다고 말합니다.",
           "주의: 이름을 붙인 사람마다 숫자 음성 프로필이 저장되며, [약관](https://meetingtranscriber.app/terms.html)상 상대방 녹음 동의는 사용자의 책임입니다.",
           "대안: [Meetily](/ko/power-local-llm/meetily-review), [OpenOats](/ko/power-local-llm/openoats-review), [Muesli](/ko/power-local-llm/muesli-review).",
           "이 페이지가 더하는 것: 요약 설정별 데이터 흐름과 제약을 한곳에 모았습니다."
         ],
-        "note": "2026년 12월 25일에 확인했으며, PromptQuorum은 Meeting Transcriber를 설치하거나 시험하지 않았습니다."
+        "note": "2026년 12월 30일에 확인했으며, PromptQuorum은 Meeting Transcriber를 설치하거나 시험하지 않았습니다."
       },
       "overview": {
         "id": "what-is-meeting-transcriber",
@@ -2678,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Homebrew",
-            "받는 방법": "`brew tap pasrom/meeting-transcriber` 후 `brew install --cask meeting-transcriber`"
+            "받는 방법": "`brew install --cask pasrom/meeting-transcriber/meeting-transcriber`"
           },
           {
             "항목": "요구 사항",
@@ -2690,14 +2690,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "개인정보 처리방침",
-            "받는 방법": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), 2026년 11월 11일 갱신"
+            "받는 방법": "[meetingtranscriber.app/privacy.html](https://meetingtranscriber.app/privacy.html), 최종 업데이트 2026년 12월 29일"
           },
           {
             "항목": "소스 코드",
             "받는 방법": "[pasrom/meeting-transcriber](https://github.com/pasrom/meeting-transcriber), MIT"
           }
         ],
-        "note": "버전 0.11.0은 GitHub 기준 2026년 12월 18일에 출시됐습니다. 모델은 처음 사용할 때 내려받으며 Whisper 약 1 GB, Parakeet 약 480 MB입니다. 마이크와 앱 오디오 권한은 필수이고 화면 기록과 손쉬운 사용은 선택입니다."
+        "note": "버전 0.12.0, GitHub 기준 2026년 12월 29일 출시. 약 1.6 GB의 기본 음성 모델은 처음 사용할 때 내려받습니다. 마이크와 앱 오디오 녹음 권한이 필요하며 화면 기록과 손쉬운 사용은 선택 사항입니다."
       },
       "features": {
         "id": "key-features",
@@ -2708,7 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**세 가지 엔진.** 99개 이상 언어의 WhisperKit, EU 25개 언어의 Parakeet, 선택형 베타인 14개 언어의 Cohere Transcribe 2.0입니다. 한국어 회의에는 EU 언어용인 Parakeet을 쓸 수 없어 WhisperKit이 기본 선택입니다.",
           "**화자 구분과 인식.** Hugging Face 토큰 없이 기기에서 동작하며 회의 간에 아는 목소리를 맞춰 줍니다.",
-          "**회의록.** Claude CLI나 Ollama, LM Studio 같은 OpenAI 호환 엔드포인트로 작성하며 템플릿을 고칠 수 있고, 끌 수도 있습니다.",
+          "**회의 노트.** 제공자를 고른 뒤에만 작성됩니다. Claude CLI 또는 Ollama, LM Studio 같은 OpenAI 호환 엔드포인트를 쓰며 템플릿을 수정할 수 있습니다. 새로 설치하면 작성되지 않습니다.",
           "**실시간 자막.** 녹음 중 또는 선택한 앱의 자막을 보여 주고 파일로 저장할 수 있습니다.",
           "**자동화와 내보내기.** Homebrew 버전에는 기본값이 꺼짐인 로컬 API가 있고, 켜면 Notion으로 내보낼 수 있습니다."
         ]
@@ -2782,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "묻지 않고 녹음되는 통화가 있습니까?",
-            "a": "감시가 켜져 있으면 Teams, Zoom, Webex 기본 통화가 녹음됩니다. 브라우저 회의는 먼저 묻습니다. WeChat이나 Discord 등을 위한 선택형 마이크 감지는 알림 없이 시작합니다."
+            "a": "감시를 켜면 Teams, Zoom, Webex 기본 앱의 통화가 녹음되며, 자동 녹음으로 설정한 다른 앱도 마찬가지입니다. “먼저 묻기”로 설정한 앱과 브라우저 회의는 녹음 전에 확인합니다."
           },
           {
             "q": "누가 개발합니까?",
@@ -2793,16 +2793,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "Meeting Transcriber는 기기 내 받아쓰기, 화자 이름, Markdown 출력을 원하는 Mac 사용자에게 맞는, 최근까지 릴리스되는 오픈소스 선택지입니다. 가장 큰 함정은 기본 요약이 로컬이 아니라는 점입니다. 로컬 모델을 한 번 설정할 사람에게 적합하며, 다른 플랫폼은 지원하지 않고 정확도는 검증되지 않았습니다."
+        "content": "Meeting Transcriber는 기기 안에서 받아쓰고 화자 이름과 단순한 Markdown 출력을 원하는 Mac 사용자를 위한, 꾸준히 출시되는 오픈소스 선택지입니다. 새로 설치하면 요약 제공자를 고르기 전까지 받아쓰기 내용이 Mac에 남습니다. 업데이트했다면 이전 기본값이 유지될 수 있으니 설정을 확인하십시오. 다른 플랫폼용이 아니며 화자 구분 정확도는 검증되지 않았습니다."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Meeting Transcriber 웹사이트](https://meetingtranscriber.app), 2026년 12월 25일 확인.",
-          "[개인정보 처리방침](https://meetingtranscriber.app/privacy.html), [약관](https://meetingtranscriber.app/terms.html), [법적 고지](https://meetingtranscriber.app/impressum.html), 2026년 12월 25일 확인.",
-          "[저장소와 README](https://github.com/pasrom/meeting-transcriber), 2026년 12월 25일 확인.",
-          "[릴리스 0.11.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.11.0), 2026년 12월 18일."
+          "[Meeting Transcriber 웹사이트](https://meetingtranscriber.app), 2026년 12월 30일 확인.",
+          "[개인정보 처리방침](https://meetingtranscriber.app/privacy.html), [약관](https://meetingtranscriber.app/terms.html), [법적 고지](https://meetingtranscriber.app/impressum.html), 2026년 12월 30일 확인.",
+          "[저장소와 README](https://github.com/pasrom/meeting-transcriber), 2026년 12월 30일 확인.",
+          "[릴리스 0.12.0](https://github.com/pasrom/meeting-transcriber/releases/tag/v0.12.0), 2026년 12월 29일."
         ]
       },
       "relatedReading": {
