@@ -1827,6 +1827,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'why-local-llm-refuses-harmless-requests',
   'ai-go-review',
   'fully-local-transcribe-review',
+  'kea-voice-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

@@ -15723,6 +15723,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kea-voice-review",
+        "title": "Kea Voice Review: Click a Minute to Hear the Moment",
+        "url": "/power-local-llm/kea-voice-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "separatevocals-review",
         "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
         "url": "/power-local-llm/separatevocals-review",
@@ -15784,17 +15792,9 @@
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-voice-cloning-apps",
-        "title": "Best Local Voice Cloning Apps: 8 Picks for Cloning a Voice on Your Own Computer",
-        "url": "/power-local-llm/best-local-voice-cloning-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 206,
+    "totalCount": 207,
     "capped": true
   },
   "DoodleNote": {
@@ -51205,22 +51205,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
-        "url": "/power-local-llm/refto-review",
+        "slug": "kea-voice-review",
+        "title": "Kea Voice Review: Click a Minute to Hear the Moment",
+        "url": "/power-local-llm/kea-voice-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tabroost-review",
-        "title": "Tabroost Review: Claude Code Can Ask Your Browser for RAM",
-        "url": "/power-local-llm/tabroost-review",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
+        "url": "/power-local-llm/refto-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 1078,
+    "totalCount": 1079,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55510,6 +55510,28 @@
         "slug": "fully-local-transcribe-review",
         "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
         "url": "/power-local-llm/fully-local-transcribe-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Kea Voice": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kea-voice-review",
+        "title": "Kea Voice Review: Click a Minute to Hear the Moment",
+        "url": "/power-local-llm/kea-voice-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       },
