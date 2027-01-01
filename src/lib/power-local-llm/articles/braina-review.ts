@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Hablas al ordenador y él escribe, busca, abre cosas o responde."
+            "text": "Hablas al equipo y él escribe, busca, abre cosas o responde."
           }
         ],
         "items": [
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Detalles": "Incluida en las [condiciones de uso](https://www.brainasoft.com/braina/terms.html)"
           }
         ],
-        "note": "El fabricante indica al menos 1,1 GB de disco y recomienda 2,5 GHz y 8 hilos para modelos locales."
+        "note": "El fabricante indica al menos 1.1 GB de disco y recomienda 2.5 GHz y 8 hilos para modelos locales."
       },
       "privacy": {
         "id": "privacy",
@@ -858,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Órdenes de voz** para abrir archivos, crear recordatorios, buscar y automatizar pulsaciones.",
           "**Dictado** en otros programas en unos 90 idiomas según la tabla de planes (de pago).",
-          "**Transcripción de archivos** con CPU o GPU; el fabricante indica de 270 MB a 3,7 GB de RAM según el modelo.",
+          "**Transcripción de archivos** con CPU o GPU; el fabricante indica de 270 MB a 3.7 GB de RAM según el modelo.",
           "**LocalLibrary** para conversar con tus documentos."
         ]
       },
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Détails": "Incluse dans les [conditions d’utilisation](https://www.brainasoft.com/braina/terms.html)"
           }
         ],
-        "note": "L’éditeur indique au moins 1,1 Go d’espace disque et conseille 2,5 GHz avec 8 threads pour les modèles locaux."
+        "note": "L’éditeur indique au moins 1.1 Go d’espace disque et conseille 2.5 GHz avec 8 threads pour les modèles locaux."
       },
       "privacy": {
         "id": "privacy",
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Commandes vocales** pour ouvrir des fichiers, créer des rappels, chercher et automatiser des frappes.",
           "**Dictée** dans d’autres logiciels en environ 90 langues selon le tableau des offres (payant).",
-          "**Transcription de fichiers** sur CPU ou GPU ; l’éditeur indique de 270 Mo à 3,7 Go de RAM selon le modèle.",
+          "**Transcription de fichiers** sur CPU ou GPU ; l’éditeur indique de 270 Mo à 3.7 Go de RAM selon le modèle.",
           "**LocalLibrary** pour discuter avec vos documents."
         ]
       },
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Detalhes": "Incluída nos [termos de uso](https://www.brainasoft.com/braina/terms.html)"
           }
         ],
-        "note": "O fabricante pede ao menos 1,1 GB de disco e recomenda 2,5 GHz com 8 threads para modelos locais."
+        "note": "O fabricante pede ao menos 1.1 GB de disco e recomenda 2.5 GHz com 8 threads para modelos locais."
       },
       "privacy": {
         "id": "privacy",
@@ -1743,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Comandos de voz** para abrir arquivos, criar lembretes, pesquisar e automatizar teclas.",
           "**Ditado** em outros programas em cerca de 90 idiomas segundo a tabela de planos (pago).",
-          "**Transcrição de arquivos** em CPU ou GPU; o fabricante cita de 270 MB a 3,7 GB de RAM conforme o modelo.",
+          "**Transcrição de arquivos** em CPU ou GPU; o fabricante cita de 270 MB a 3.7 GB de RAM conforme o modelo.",
           "**LocalLibrary** para conversar com seus documentos."
         ]
       },

@@ -798,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-oats",
         "title": "¿Qué es OATS?",
         "content": [
-          "**OATS vive en la barra de menús: grabas y obtienes la transcripción con hablantes, un resumen en Markdown y tareas, guardados en una biblioteca.** Escucha el audio del ordenador, así que ningún bot se une a la llamada.",
+          "**OATS vive en la barra de menús: grabas y obtienes la transcripción con hablantes, un resumen en Markdown y tareas, guardados en una biblioteca.** Escucha el audio del equipo, así que ningún bot se une a la llamada.",
           "Ariso también vende un producto de gestión con IA; OATS es su app de notas de código abierto."
         ]
       },
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Entra un bot en la reunión?",
-            "a": "No. La app graba el audio que oye tu ordenador."
+            "a": "No. La app graba el audio que oye tu equipo."
           },
           {
             "q": "¿Sirve para una llamada confidencial?",

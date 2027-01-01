@@ -852,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Funciones según el fabricante",
         "content": "**Estas funciones proceden de las páginas y el repositorio del fabricante; ninguna se ha probado aquí.**",
         "items": [
-          "**Uso del navegador y del ordenador** por los agentes.",
+          "**Uso del navegador y del equipo** por los agentes.",
           "**Apps a partir de una frase**, que un agente construye y versiona.",
           "**Proveedores:** catálogo integrado y endpoints propios con protocolo OpenAI.",
           "**Modelos locales:** la guía de Ollama nombra Qwen3.5 0.8B como opción pequeña ([skill](https://github.com/Prism-Shadow/penguin-harness/blob/main/plugins/model-development/skills/ollama/SKILL.md))."
