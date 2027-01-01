@@ -165,6 +165,7 @@ export const copy: ListCopy = {
   related: {
     title: '관련 글',
     items: [
+      '[로컬 RAG 프레임워크 추천](/power-local-llm/best-local-rag-frameworks): 모든 컴퓨터용 라이브러리와 서버 전체 목록.',
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.',
       '[로컬 지식·검색 도구 비교](/power-local-llm/local-llm-knowledge-retrieval-compared): RAG 도구, 문서 채팅, 벡터 데이터베이스, 노트, 검색을 나란히 비교하는 가이드입니다.',
       '[로컬 RAG 도구 추천](/local-llms/best-local-rag-tools): 채팅 앱, 프레임워크, 벡터 데이터베이스를 모든 컴퓨터 기준으로 다루는 상위 가이드입니다.',

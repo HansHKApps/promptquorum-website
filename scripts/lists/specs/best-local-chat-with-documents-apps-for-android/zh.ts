@@ -165,6 +165,7 @@ export const copy: ListCopy = {
   related: {
     title: '相关阅读',
     items: [
+      '[本地文档对话应用推荐](/power-local-llm/best-local-chat-with-documents-apps)：涵盖电脑和手机的总清单。',
       '[本地 AI 应用目录](/directory)：浏览所有本地 AI 应用并按类别筛选。',
       '[本地知识与检索工具对比](/power-local-llm/local-llm-knowledge-retrieval-compared)：并排对比 RAG 工具、文档对话应用和向量数据库的指南。',
       '[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)：上级页面，对比三款用于与自己文件对话的桌面应用。',

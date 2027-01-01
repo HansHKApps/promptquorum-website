@@ -152,4 +152,6 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-voice-cloning-apps-for-windows': { cats: ['voice-cloning'], plat: 'win', exclude: ['xtts-v2'] },
   'best-local-voice-cloning-apps-open-source': { cats: ['voice-cloning'], openSource: true, include: ['vocello', 'voicestudio', 'mirli', 'localtext2voice'] },
   'local-ai-subtitles-dubbing-compared': { cats: ['subtitles-dubbing'], columns: ['interfaces'] },
+  'best-local-chat-with-documents-apps': { cats: ['document-pdf-chat'], include: ['off-grid-ai', 'kernelai'], exclude: ['presenton', 'genoffice', 'guaardvark', 'stratosort', 'rag-assistant-for-zotero', 'synthadoc', 'stella', 'return-editor', 'solomd', 'synaplan', 'morphik-core', 'openrag', 'quivr'] },
+  'best-local-rag-frameworks': { cats: ['rag-frameworks'], include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane', 'surfsense'] },
 }

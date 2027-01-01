@@ -670,6 +670,9 @@
   "captain-memo": [
     "engram"
   ],
+  "caretaky": [
+    "tabroost"
+  ],
   "castmates": [
     "asiden"
   ],
@@ -688,6 +691,7 @@
     "alh-pro",
     "localsr",
     "nextgenup",
+    "rembg",
     "the-anime-scripter",
     "topaz-photo",
     "unbagrnd",
@@ -1044,6 +1048,10 @@
   "deeptutor": [
     "learnharness",
     "openmaic"
+  ],
+  "deskdive": [
+    "caretaky",
+    "tabroost"
   ],
   "devoxxgenie": [
     "codecompanion-nvim"
@@ -1918,8 +1926,7 @@
   ],
   "izotope-ozone": [
     "izotope-neoverb",
-    "izotope-rx",
-    "neural-amp-modeler"
+    "izotope-rx"
   ],
   "izotope-rx": [
     "audioghost-ai",
@@ -2690,6 +2697,7 @@
   ],
   "localmcp": [
     "bankmcp",
+    "caretaky",
     "keeploop",
     "mcphub",
     "toolhive"
@@ -4550,7 +4558,6 @@
     "sonible-smarteq"
   ],
   "sonible-smarteq": [
-    "neural-amp-modeler",
     "sonible-smartchain"
   ],
   "sourcegraph-cody": [
@@ -4701,6 +4708,7 @@
     "cloud-cli",
     "emdash",
     "opcode",
+    "openbot",
     "penecho"
   ],
   "tabby": [
@@ -4787,7 +4795,8 @@
   ],
   "toolhive": [
     "mcphub",
-    "skillspector"
+    "skillspector",
+    "tabroost"
   ],
   "tooljet": [
     "budibase",
@@ -4904,7 +4913,6 @@
     "izotope-nectar",
     "izotope-rx",
     "minuspod",
-    "neural-amp-modeler",
     "neuralnote",
     "openutau",
     "separatevocals",

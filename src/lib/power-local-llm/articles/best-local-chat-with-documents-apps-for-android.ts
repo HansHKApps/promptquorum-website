@@ -691,6 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Related Reading`,
         items: [
+          `[Best Local Chat With Documents Apps](/power-local-llm/best-local-chat-with-documents-apps): the main list for computer and phone.`,
           `[Local AI app directory](/directory): browse all local AI apps and filter by category.`,
           `[Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares RAG tools, document chat apps and vector databases side by side.`,
           `[Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag): the parent page, a comparison of three desktop apps for chatting with your files.`,
@@ -966,6 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Weiterführende Artikel`,
         items: [
+          `[Beste lokale Dokumenten-Chat-Apps](/de/power-local-llm/best-local-chat-with-documents-apps): die Hauptliste für Computer und Smartphone.`,
           `[Verzeichnis lokaler KI-Apps](/de/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           `[Lokale Wissens- und Retrieval-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der RAG-Werkzeuge, Dokumenten-Chat-Apps und Vektordatenbanken nebeneinanderstellt.`,
           `[Lokale KI-Apps mit integriertem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag): die übergeordnete Seite, ein Vergleich von drei Desktop-Apps zum Chatten mit Ihren Dateien.`,
@@ -1241,6 +1243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `À lire aussi`,
         items: [
+          `[Meilleures apps locales de chat avec documents](/fr/power-local-llm/best-local-chat-with-documents-apps) : la liste principale pour ordinateur et téléphone.`,
           `[Répertoire des applis d’IA locale](/fr/directory) : parcourir toutes les applis d’IA locale et filtrer par catégorie.`,
           `[Outils locaux de connaissance et de recherche comparés](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) : le guide qui compare côte à côte les outils RAG, les applis de discussion avec les documents et les bases vectorielles.`,
           `[Applis d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag) : la page parente, une comparaison de trois applis de bureau pour discuter avec ses fichiers.`,
@@ -1516,6 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `関連記事`,
         items: [
+          `[文書チャットアプリのおすすめ](/ja/power-local-llm/best-local-chat-with-documents-apps)：パソコンとスマートフォン向けの総合リスト。`,
           `[ローカルAIアプリディレクトリ](/ja/directory)：すべてのローカルAIアプリを閲覧し、カテゴリで絞り込めます。`,
           `[ローカルの知識検索ツール比較](/ja/power-local-llm/local-llm-knowledge-retrieval-compared)：RAGツール、ドキュメントチャットアプリ、ベクトルデータベースを並べて比較するガイドです。`,
           `[RAG内蔵のローカルAIアプリ](/ja/power-local-llm/local-ai-app-with-built-in-rag)：親ページで、自分のファイルとチャットするデスクトップアプリ3本の比較です。`,
@@ -1791,6 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `相关阅读`,
         items: [
+          `[本地文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps)：涵盖电脑和手机的总清单。`,
           `[本地 AI 应用目录](/zh/directory)：浏览所有本地 AI 应用并按类别筛选。`,
           `[本地知识与检索工具对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared)：并排对比 RAG 工具、文档对话应用和向量数据库的指南。`,
           `[内置 RAG 的本地 AI 应用](/zh/power-local-llm/local-ai-app-with-built-in-rag)：上级页面，对比三款用于与自己文件对话的桌面应用。`,
@@ -2066,6 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Lecturas relacionadas`,
         items: [
+          `[Mejores apps locales para chatear con documentos](/es/power-local-llm/best-local-chat-with-documents-apps): la lista principal para ordenador y móvil.`,
           `[Directorio de apps de IA local](/es/directory): explora todas las apps de IA local y filtra por categoría.`,
           `[Herramientas locales de conocimiento y recuperación comparadas](/es/power-local-llm/local-llm-knowledge-retrieval-compared): la guía que compara herramientas RAG, apps de chat con documentos y bases de datos vectoriales.`,
           `[Apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag): la página principal, una comparación de tres apps de escritorio para chatear con tus archivos.`,
@@ -2341,6 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Leitura relacionada`,
         items: [
+          `[Melhores apps locais para conversar com documentos](/pt/power-local-llm/best-local-chat-with-documents-apps): a lista principal para computador e celular.`,
           `[Diretório de apps de IA local](/pt/directory): veja todos os apps de IA local e filtre por categoria.`,
           `[Ferramentas locais de conhecimento e recuperação comparadas](/pt/power-local-llm/local-llm-knowledge-retrieval-compared): o guia que compara ferramentas RAG, apps de conversa com documentos e bancos de dados vetoriais.`,
           `[Apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag): a página principal, uma comparação de três apps de computador para conversar com seus arquivos.`,
@@ -2616,6 +2623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `قراءات ذات صلة`,
         items: [
+          `[أفضل تطبيقات الدردشة مع المستندات محليًا](/ar/power-local-llm/best-local-chat-with-documents-apps): القائمة الرئيسية للحاسوب والهاتف.`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory): تصفح كل تطبيقات الذكاء الاصطناعي المحلي وصفِّها بحسب الفئة.`,
           `[أدوات المعرفة والاسترجاع المحلية مقارنة](/ar/power-local-llm/local-llm-knowledge-retrieval-compared): الدليل الذي يقارن أدوات RAG وتطبيقات الدردشة مع المستندات وقواعد البيانات المتجهية.`,
           `[تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag): الصفحة الأم، وهي مقارنة بين ثلاثة تطبيقات لسطح المكتب للدردشة مع ملفاتك.`,
@@ -2891,6 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `관련 글`,
         items: [
+          `[로컬 문서 대화 앱 추천](/ko/power-local-llm/best-local-chat-with-documents-apps): 컴퓨터와 휴대전화용 전체 목록.`,
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 필터링할 수 있습니다.`,
           `[로컬 지식·검색 도구 비교](/ko/power-local-llm/local-llm-knowledge-retrieval-compared): RAG 도구, 문서 채팅 앱, 벡터 데이터베이스를 나란히 비교하는 가이드입니다.`,
           `[내장 RAG가 있는 로컬 AI 앱](/ko/power-local-llm/local-ai-app-with-built-in-rag): 상위 페이지로, 내 파일과 채팅하는 데스크톱 앱 세 개를 비교합니다.`,

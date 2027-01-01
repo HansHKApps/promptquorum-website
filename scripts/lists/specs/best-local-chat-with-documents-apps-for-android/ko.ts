@@ -165,6 +165,7 @@ export const copy: ListCopy = {
   related: {
     title: '관련 글',
     items: [
+      '[로컬 문서 대화 앱 추천](/power-local-llm/best-local-chat-with-documents-apps): 컴퓨터와 휴대전화용 전체 목록.',
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 필터링할 수 있습니다.',
       '[로컬 지식·검색 도구 비교](/power-local-llm/local-llm-knowledge-retrieval-compared): RAG 도구, 문서 채팅 앱, 벡터 데이터베이스를 나란히 비교하는 가이드입니다.',
       '[내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag): 상위 페이지로, 내 파일과 채팅하는 데스크톱 앱 세 개를 비교합니다.',

@@ -184,6 +184,7 @@ export const en: ListCopy = {
   related: {
     title: 'Related Reading',
     items: [
+      '[Best Local Chat With Documents Apps](/power-local-llm/best-local-chat-with-documents-apps): the main list for computer and phone.',
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares RAG tools, document chat apps and vector databases side by side.',
       '[Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag): the parent page, a comparison of three desktop apps for chatting with your files.',
