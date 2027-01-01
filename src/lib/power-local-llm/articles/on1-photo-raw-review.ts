@@ -1314,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "ON1 Photo RAW encaja con fotógrafos que editan archivos RAW en Mac o Windows y quieren reducción de ruido, cambio de tamaño y enmascarado con IA en un solo editor que, según el fabricante, ejecuta sus motores de IA en el ordenador.",
-          "Las reservas: código cerrado, internet necesario para la instalación y la activación según sus requisitos, un Restore AI solo en la nube y renderizado en la nube opcional en la edición MAX, detalles de subida sin especificar para esas funciones,."
+          "Las reservas: código cerrado, internet necesario para la instalación y la activación según sus requisitos, un Restore AI solo en la nube y renderizado en la nube opcional en la edición MAX, detalles de subida sin especificar para esas funciones."
         ]
       },
       "sources": {

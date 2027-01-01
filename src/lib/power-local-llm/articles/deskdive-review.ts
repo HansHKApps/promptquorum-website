@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Is DeskDive?",
         "content": [
           "**DeskDive is a single Rust binary (the maker sets a 25 MiB ceiling) that runs a local daemon and a command-line interface so a model can observe the screen and operate the desktop.** Per the README, you can use it standalone through a terminal console with voice and on-screen annotations, or connect it to coding agents over stdio MCP with `deskdive connect`.",
-          "The project is published on GitHub as [lymvista/DeskDive](https://github.com/lymvista/DeskDive) and on [deskdive.dev](https://deskdive.dev/), whose pages are in English with translated READMEs. The README describes it as an alternative to OpenAI’s Skydive; The site names no company or person as operator, and its about and privacy addresses return a not-found page."
+          "The project is published on GitHub as [lymvista/DeskDive](https://github.com/lymvista/DeskDive) and on [deskdive.dev](https://deskdive.dev/), whose pages are in English with translated READMEs. The README describes it as an alternative to OpenAI’s Skydive. The site names no company or person as operator, and its about and privacy addresses return a not-found page."
         ]
       },
       "getIt": {
@@ -708,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist DeskDive?",
         "content": [
           "**DeskDive ist eine einzelne Rust-Binärdatei (der Hersteller nennt eine Obergrenze von 25 MiB), die einen lokalen Daemon und eine Kommandozeilenschnittstelle startet, damit ein Modell den Bildschirm beobachten und den Desktop bedienen kann.** Laut README nutzen Sie es eigenständig über eine Terminalkonsole mit Sprache und Bildschirmmarkierungen oder verbinden es mit `deskdive connect` per stdio-MCP mit Coding-Agenten.",
-          "Das Projekt liegt bei GitHub als [lymvista/DeskDive](https://github.com/lymvista/DeskDive) und auf [deskdive.dev](https://deskdive.dev/), deren Seiten englisch sind, mit übersetzten READMEs. Die README beschreibt es als Alternative zu OpenAIs Skydive; Die Website nennt weder Firma noch Person als Betreiber, und ihre Adressen für „Über uns“ und Datenschutz liefern eine Fehlerseite."
+          "Das Projekt liegt bei GitHub als [lymvista/DeskDive](https://github.com/lymvista/DeskDive) und auf [deskdive.dev](https://deskdive.dev/), deren Seiten englisch sind, mit übersetzten READMEs. Die README beschreibt es als Alternative zu OpenAIs Skydive. Die Website nennt weder Firma noch Person als Betreiber, und ihre Adressen für „Über uns“ und Datenschutz liefern eine Fehlerseite."
         ]
       },
       "getIt": {
@@ -1168,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Qué es DeskDive?",
         "content": [
           "**DeskDive es un único binario en Rust (el creador fija un límite de 25 MiB) que ejecuta un demonio local y una interfaz de línea de comandos para que un modelo observe la pantalla y maneje el escritorio.** Según el README, puedes usarlo por su cuenta con una consola de terminal con voz y anotaciones en pantalla, o conectarlo a agentes de programación por MCP stdio con `deskdive connect`.",
-          "El proyecto está en GitHub como [lymvista/DeskDive](https://github.com/lymvista/DeskDive) y en [deskdive.dev](https://deskdive.dev/), cuyas páginas están en inglés con READMEs traducidos. El README lo presenta como alternativa a Skydive de OpenAI; El sitio no nombra ninguna empresa ni persona como responsable, y sus direcciones de «acerca de» y privacidad devuelven una página de error."
+          "El proyecto está en GitHub como [lymvista/DeskDive](https://github.com/lymvista/DeskDive) y en [deskdive.dev](https://deskdive.dev/), cuyas páginas están en inglés con READMEs traducidos. El README lo presenta como alternativa a Skydive de OpenAI. El sitio no nombra ninguna empresa ni persona como responsable, y sus direcciones de «acerca de» y privacidad devuelven una página de error."
         ]
       },
       "getIt": {
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce que DeskDive ?",
         "content": [
           "**DeskDive est un unique binaire Rust (l’éditeur fixe un plafond de 25 MiB) qui lance un démon local et une interface en ligne de commande pour qu’un modèle puisse observer l’écran et manipuler le bureau.** Selon le README, vous l’utilisez seul via une console de terminal avec voix et annotations à l’écran, ou vous le reliez à des agents de programmation par MCP stdio avec `deskdive connect`.",
-          "Le projet est publié sur GitHub sous [lymvista/DeskDive](https://github.com/lymvista/DeskDive) et sur [deskdive.dev](https://deskdive.dev/), dont les pages sont en anglais avec des README traduits. Le README le présente comme une alternative à Skydive d’OpenAI ; Le site ne nomme ni entreprise ni personne comme exploitant, et ses adresses « à propos » et confidentialité renvoient une page d’erreur."
+          "Le projet est publié sur GitHub sous [lymvista/DeskDive](https://github.com/lymvista/DeskDive) et sur [deskdive.dev](https://deskdive.dev/), dont les pages sont en anglais avec des README traduits. Le README le présente comme une alternative à Skydive d’OpenAI. Le site ne nomme ni entreprise ni personne comme exploitant, et ses adresses « à propos » et confidentialité renvoient une page d’erreur."
         ]
       },
       "getIt": {
@@ -2088,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "DeskDiveとは",
         "content": [
           "**DeskDiveは、ローカルのデーモンとコマンドラインインターフェースを動かし、モデルが画面を観察してデスクトップを操作できるようにする単一のRustバイナリです（開発元は25 MiBを上限としています）。** READMEによると、音声と画面上の注釈を備えたターミナルコンソールとして単独で使うか、`deskdive connect`でstdio MCP経由のコーディングエージェントに接続できます。",
-          "プロジェクトはGitHubの[lymvista/DeskDive](https://github.com/lymvista/DeskDive)と[deskdive.dev](https://deskdive.dev/)で公開されています。サイトは英語で、READMEには翻訳版があります。READMEは自らをOpenAIのSkydiveの代替と説明しており。サイトは運営者として会社も個人も挙げておらず、会社概要とプライバシーのアドレスはエラーページを返します。"
+          "プロジェクトはGitHubの[lymvista/DeskDive](https://github.com/lymvista/DeskDive)と[deskdive.dev](https://deskdive.dev/)で公開されています。サイトは英語で、READMEには翻訳版があります。READMEは自らをOpenAIのSkydiveの代替と説明しています。サイトは運営者として会社も個人も挙げておらず、会社概要とプライバシーのアドレスはエラーページを返します。"
         ]
       },
       "getIt": {
@@ -2548,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que é o DeskDive?",
         "content": [
           "**O DeskDive é um único binário em Rust (o criador define um teto de 25 MiB) que executa um daemon local e uma interface de linha de comando para que um modelo observe a tela e opere o desktop.** Segundo o README, você pode usá-lo sozinho, por um console de terminal com voz e anotações na tela, ou conectá-lo a agentes de programação por MCP stdio com `deskdive connect`.",
-          "O projeto está no GitHub como [lymvista/DeskDive](https://github.com/lymvista/DeskDive) e em [deskdive.dev](https://deskdive.dev/), cujas páginas são em inglês, com READMEs traduzidos. O README o descreve como alternativa ao Skydive da OpenAI; O site não nomeia empresa nem pessoa como responsável, e seus endereços de «sobre» e de privacidade retornam uma página de erro."
+          "O projeto está no GitHub como [lymvista/DeskDive](https://github.com/lymvista/DeskDive) e em [deskdive.dev](https://deskdive.dev/), cujas páginas são em inglês, com READMEs traduzidos. O README o descreve como alternativa ao Skydive da OpenAI. O site não nomeia empresa nem pessoa como responsável, e seus endereços de «sobre» e de privacidade retornam uma página de erro."
         ]
       },
       "getIt": {
@@ -3928,7 +3928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "DeskDive란?",
         "content": [
           "**DeskDive는 로컬 데몬과 명령줄 인터페이스를 실행해 모델이 화면을 관찰하고 데스크톱을 조작하게 하는 단일 Rust 실행 파일입니다(개발 측은 25 MiB 상한을 둡니다).** README에 따르면 음성과 화면 주석을 갖춘 터미널 콘솔로 단독 사용하거나, `deskdive connect`로 stdio MCP를 통해 코딩 에이전트에 연결할 수 있습니다.",
-          "프로젝트는 GitHub의 [lymvista/DeskDive](https://github.com/lymvista/DeskDive)와 [deskdive.dev](https://deskdive.dev/)에 공개되어 있습니다. 사이트는 영어이며 README에는 번역본이 있습니다. README는 스스로를 OpenAI Skydive의 대안으로 설명하며. 사이트는 운영 주체로 회사나 개인을 밝히지 않고, 소개 및 개인정보 주소는 오류 페이지를 반환합니다."
+          "프로젝트는 GitHub의 [lymvista/DeskDive](https://github.com/lymvista/DeskDive)와 [deskdive.dev](https://deskdive.dev/)에 공개되어 있습니다. 사이트는 영어이며 README에는 번역본이 있습니다. README는 스스로를 OpenAI Skydive의 대안으로 설명합니다. 사이트는 운영 주체로 회사나 개인을 밝히지 않고, 소개 및 개인정보 주소는 오류 페이지를 반환합니다."
         ]
       },
       "getIt": {

@@ -2137,7 +2137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Coût selon les pages du développeur": "Sans clé d’API ; votre propre matériel"
           }
         ],
-        "note": "Le guide Ollama du développeur indique qu’une configuration locale n’a pas d’autres coûts que votre matériel. Les pages du développeur n’indiquent aucun prix pour le module lui-même, et la fiche Modules Thunderbird n’est pas marquée comme payante ."
+        "note": "Le guide Ollama du développeur indique qu’une configuration locale n’a pas d’autres coûts que votre matériel. Les pages du développeur n’indiquent aucun prix pour le module lui-même, et la fiche Modules Thunderbird n’est pas marquée comme payante."
       },
       "whoShouldUse": {
         "id": "who-should-use",
