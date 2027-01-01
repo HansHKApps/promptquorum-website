@@ -112,7 +112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Competitors and Alternatives",
+        label: "Whispering vs Handy and VoiceTypr",
         anchor: "vs-alternatives"
       },
       {
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Alternativen im Vergleich",
+        label: "Whispering im Vergleich mit Handy und VoiceTypr",
         anchor: "vs-alternatives"
       },
       {
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Alternatives",
+        label: "Whispering face à Handy et VoiceTypr",
         anchor: "vs-alternatives"
       },
       {
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Alternativas",
+        label: "Whispering frente a Handy y VoiceTypr",
         anchor: "vs-alternatives"
       },
       {
@@ -1820,7 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Alternativas",
+        label: "Whispering comparado a Handy e VoiceTypr",
         anchor: "vs-alternatives"
       },
       {
@@ -2231,7 +2231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "代替アプリ",
+        label: "WhisperingとHandy、VoiceTyprの比較",
         anchor: "vs-alternatives"
       },
       {
@@ -2642,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "替代方案",
+        label: "Whispering 与 Handy、VoiceTypr 对比",
         anchor: "vs-alternatives"
       },
       {
@@ -3053,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "البدائل",
+        label: "Whispering مقارنةً بـ Handy وVoiceTypr",
         anchor: "vs-alternatives"
       },
       {
@@ -3464,7 +3464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "대안",
+        label: "Whispering과 Handy, VoiceTypr 비교",
         anchor: "vs-alternatives"
       },
       {

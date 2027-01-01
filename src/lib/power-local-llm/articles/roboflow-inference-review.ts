@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limits and Open Points",
+        label: "Who Should Look Elsewhere",
         anchor: "who-should-not-use"
       },
       {
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Grenzen und offene Punkte",
+        label: "Für wen es weniger passt",
         anchor: "who-should-not-use"
       },
       {
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limites et points ouverts",
+        label: "Pour qui ce n’est pas adapté",
         anchor: "who-should-not-use"
       },
       {
@@ -1460,7 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Límites y puntos abiertos",
+        label: "Quién debería buscar otra opción",
         anchor: "who-should-not-use"
       },
       {
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limites e pontos em aberto",
+        label: "Quem deve procurar outra opção",
         anchor: "who-should-not-use"
       },
       {
@@ -2310,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "制限と未確認の点",
+        label: "他の選択肢が向く人",
         anchor: "who-should-not-use"
       },
       {
@@ -2735,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "局限与未确认事项",
+        label: "哪些人更适合其他工具",
         anchor: "who-should-not-use"
       },
       {
@@ -3160,7 +3160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "الحدود والنقاط المفتوحة",
+        label: "من الأنسب له خيار آخر",
         anchor: "who-should-not-use"
       },
       {
@@ -3585,7 +3585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "한계와 미확인 사항",
+        label: "다른 도구가 더 나은 경우",
         anchor: "who-should-not-use"
       },
       {

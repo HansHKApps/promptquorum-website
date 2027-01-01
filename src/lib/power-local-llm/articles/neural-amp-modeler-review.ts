@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Competitors and Alternatives",
+        label: "Neural Amp Modeler vs AIDA-X and Guitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Wettbewerber und Alternativen",
+        label: "Neural Amp Modeler vs. AIDA-X und Guitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -912,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Concurrents et alternatives",
+        label: "Neural Amp Modeler face à AIDA-X et Guitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -1291,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Competidores y alternativas",
+        label: "Neural Amp Modeler frente a AIDA-X y Guitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Concorrentes e alternativas",
+        label: "Neural Amp Modeler vs AIDA-X e Guitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "競合と代替手段",
+        label: "Neural Amp ModelerとAIDA-X・Guitarixの比較",
         anchor: "vs-alternatives"
       },
       {
@@ -2428,7 +2428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "同类产品与替代方案",
+        label: "Neural Amp Modeler 对比 AIDA-X 与 Guitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -2807,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "المنافسون والبدائل",
+        label: "Neural Amp Modeler مقابل AIDA-X وGuitarix",
         anchor: "vs-alternatives"
       },
       {
@@ -3186,7 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "경쟁 도구와 대안",
+        label: "Neural Amp Modeler와 AIDA-X, Guitarix 비교",
         anchor: "vs-alternatives"
       },
       {
