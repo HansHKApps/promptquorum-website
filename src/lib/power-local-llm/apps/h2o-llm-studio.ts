@@ -50,8 +50,8 @@ export const app: ToolRecord = {
   // Comparison attributes from the README, FAQ and docs on 2026-12-25; a missing key = not stated there, never false.
   // exportGguf is left out: the documentation describes Hugging Face push and model/adapter download, no GGUF export.
   compare: { loraQlora: true, webUi: true, multiGpu: true, lowVram: true }, // README: LoRA, 8-bit training, DDP on several GPUs; FAQ: 4-bit/8-bit backbone dtype
-  verdict: 'Best for teams with a large NVIDIA machine who want form-based fine-tuning and experiment comparison under Apache-2.0; limited by a documented 128 GB RAM minimum, no macOS instructions, a Docker latest image that lags the releases and a validation metric that defaults to an OpenAI-compatible API.',
+  verdict: 'Best for teams with a large NVIDIA machine who want form-based fine-tuning and experiment comparison under Apache-2.0; limited by a documented 128 GB RAM minimum, no macOS instructions, a Docker latest image that lags the releases and a default GPT validation metric that uses an OpenAI-compatible API when a key is set.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22', // last commit on main (release v1.15.7 was 2026-12-21)
+  lastUpstreamUpdate: '2026-12-25', // last commit on main (release v1.15.7 was 2026-12-21)
   lastUpstreamUpdateSource: 'https://github.com/h2oai/h2o-llmstudio/commits/main',
 }
