@@ -1,13 +1,13 @@
 // Row-Bot Review: local-first open-source desktop AI assistant (formerly Thoth)
 // Slug: row-bot-review
-// Facts read 2026-12-22 from the siddsachar/row-bot repository (README, LICENSE, GitHub API, releases v5.5.1), row-bot.ai (home, docs, privacy and safety page, contact). Not hands-on tested, no network capture.
-// Stale-project warning is OFF (last commit 2026-12-22, release v5.5.1 2026-12-16).
+// Facts read 2026-12-22 from the siddsachar/row-bot repository (README, LICENSE, GitHub API, releases v5.5.2), row-bot.ai (home, docs, privacy and safety page, contact). Not hands-on tested, no network capture.
+// Stale-project warning is OFF (last commit 2026-12-22, release v5.5.2 2026-12-16).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-en.webp",
-    "title": "Row-Bot Review: Local-First AI Assistant",
-    "seoTitle": "Row-Bot Review: Local-First Desktop AI Assistant (Thoth)",
+    "title": "Row-Bot Review: A Desktop AI With a Local Memory Graph",
+    "seoTitle": "Row-Bot Review: AI Assistant With Local Memory (Thoth)",
     "intro": "Row-Bot, formerly Thoth, is a free, open-source desktop AI assistant that keeps conversations, memory and workflows on your computer and can think with local or hosted models. This review covers downloads, models, privacy and alternatives.",
-    "metaDescription": "Row-Bot is an open-source local-first AI assistant for Windows, macOS and Linux that works with Ollama, LM Studio or cloud keys. Downloads, privacy.",
-    "twitterDescription": "Row-Bot review: open-source local-first AI assistant, formerly Thoth, with local or cloud models. Sources checked, not hands-on tested.",
+    "metaDescription": "Row-Bot, formerly Thoth, keeps a knowledge graph on your computer, asks before risky actions and runs with Ollama, LM Studio or cloud keys.",
+    "twitterDescription": "Row-Bot, formerly Thoth: an open-source AI assistant with a local memory graph, approvals for risky actions and local or cloud models.",
     "audience": "People who want an open-source AI assistant with memory, workflows and approvals on their own computer, and who may pair it with a local model server such as Ollama.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot is a free, open-source desktop AI assistant that keeps conversations, memory and workflows on your computer.** It can think with a local model server such as Ollama or with a hosted model through your own plan or key. This review is based on the repository, documentation and website, not on hands-on testing.",
+    "leadAnswerBlock": "**Row-Bot remembers what matters in a knowledge graph on your own computer and, its README says, asks before anything risky.** The desktop assistant is free and open source, and it works with a local model server such as Ollama or with a hosted model through your own plan or key.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Row-Bot run AI models locally?",
@@ -57,8 +57,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Row-Bot",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "What It Does",
@@ -69,8 +77,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -114,6 +130,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The README lists workflows, designs, code folders, voice, channels such as Telegram and Slack, and connectors for apps.",
           "According to the README, risky actions wait for approval and an activity log lists every action.",
           "The maker is an individual developer; the project was called Thoth before Row-Bot."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review is based on the repository, documentation and website."
+          }
         ]
       },
       "getIt": {
@@ -158,6 +180,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 64-bit (installer, about 420 MB); macOS 14 or newer on Apple silicon (DMG, about 640 MB); Linux x86_64 (tarball, about 810 MB). A local model server is optional."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Row-Bot",
+        "content": [
+          "**The order follows the [README quick start](https://github.com/siddsachar/row-bot#quick-start).**"
+        ],
+        "numberedItems": [
+          "Install: run the Windows installer, drag the macOS app to Applications, or on Linux run `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`.",
+          "Open Row-Bot and answer \"How should Row-Bot think?\" with a local model, a subscription, an API key or free OpenRouter models.",
+          "Wait for the short model test; your pick becomes the default model.",
+          "Start a conversation and ask for a task.",
+          "Use Setup Center to add knowledge, workflows, apps and voice."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -168,7 +204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Row-Bot": "5.5.1 (released 16 December 2026)"
+            "Row-Bot": "5.5.2 (released 16 December 2026)"
           },
           {
             "Attribute": "Last updated",
@@ -196,6 +232,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Windows:** 10 or 11, 64-bit; installer about 420 MB.",
+          "**macOS:** 14 (Sonoma) or newer on Apple silicon; DMG about 640 MB.",
+          "**Linux:** x86_64 with glibc; about 810 MB.",
+          "**Local models:** optional. Row-Bot can download one sized for your graphics card; the installation guide gives no RAM or VRAM minimum."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "What Row-Bot Does",
@@ -211,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Models and Providers: Local or Hosted",
         "content": [
           "**On first launch Row-Bot asks how it should think: with a model on this computer, with a subscription, with an API key or with free OpenRouter models.** The choice becomes the default model.",
-          "The README names Ollama, LM Studio, vLLM and llama.cpp as local servers, and a model Row-Bot downloads to fit your graphics card. PromptQuorum did not test any of them."
+          "The README names Ollama, LM Studio, vLLM and llama.cpp as local servers, and a model Row-Bot downloads to fit your graphics card."
         ],
         "columns": [
           "Setting",
@@ -244,11 +290,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Make a deck.** \"Create a six-slide pitch deck for my startup.\"",
+          "**Review code.** \"Review this repo and suggest the highest-risk issues.\"",
+          "**Remember a fact.** \"Remember that my mom’s birthday is March 15.\"",
+          "**Watch a page.** `/watch` reports when a page, command or question changes."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Row-Bot is described as local-first, which the docs say does not mean every feature is offline.** PromptQuorum did not inspect network traffic."
+          "**Row-Bot is described as local-first, which the docs say does not mean every feature is offline.**"
         ],
         "items": [
           "The README says conversations, memory and settings stay on your machine and provider calls go only to the provider or endpoint you choose.",
@@ -256,6 +312,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The privacy page says hosted models, web search, browser actions, account tools, channels, MCP servers, plugins and cloud speech can send data out when you use them.",
           "The app checks GitHub about once a day for updates and downloads changed files unless you turn that off.",
           "No company address or privacy policy naming a country was found, so no headquarters country is shown."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**A model without tool support.** The [troubleshooting page](https://row-bot.ai/docs/troubleshooting) says to use a tool-capable model for workflows, designs and code folders.",
+          "**Context too small.** Local and custom endpoints need room for Row-Bot’s instructions and tool schemas.",
+          "**Model marked \"Unavailable\".** Reconnecting its provider usually fixes it.",
+          "**Command seems stuck on macOS.** The first access to Documents waits for your permission dialog."
         ]
       },
       "vsAlternatives": {
@@ -315,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Row-Bot suits people who want an open-source assistant that keeps memory and workflows on their own computer and can use Ollama or another local server.",
-          "The reservations: it is a large, fast-moving project from one maintainer, install statistics are on by default and PromptQuorum did not test it."
+          "The reservations: it is a large, fast-moving project from one maintainer, and install statistics are on by default."
         ]
       },
       "sources": {
@@ -323,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README and licence.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — version 5.5.1 and installers.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — version 5.5.2 and installers.",
           "[row-bot.ai](https://row-bot.ai) — product site.",
           "[Privacy and safety](https://row-bot.ai/docs/privacy-safety/) — external calls.",
           "[Documentation](https://row-bot.ai/docs/) — setup and models."
@@ -337,9 +403,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "local knowledge graph memory with approvals",
+      "fact": "The README says Row-Bot remembers what matters in a local knowledge graph and asks before anything risky, and can download a model sized to your graphics card.",
+      "sourceUrl": "https://github.com/siddsachar/row-bot",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/siddsachar/row-bot"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -347,11 +420,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-de.webp",
-    "title": "Row-Bot im Test: Lokaler KI-Assistent",
-    "seoTitle": "Row-Bot im Test: Lokaler Desktop-KI-Assistent (Thoth)",
-    "intro": "Row-Bot, früher Thoth, ist ein kostenloser, quelloffener Desktop-KI-Assistent, der Gespräche, Gedächtnis und Workflows auf Ihrem Computer hält und mit lokalen oder gehosteten Modellen arbeiten kann. Der Test behandelt Downloads, Modelle, Datenschutz und Alternativen.",
-    "metaDescription": "Row-Bot ist ein quelloffener lokaler KI-Assistent für Windows, macOS und Linux mit Ollama, LM Studio oder Cloud-Schlüsseln. Downloads, Datenschutz.",
-    "twitterDescription": "Row-Bot im Test: quelloffener lokaler KI-Assistent, früher Thoth, mit lokalen oder Cloud-Modellen. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Row-Bot Review: KI-Assistent mit lokalem Gedächtnis",
+    "seoTitle": "Row-Bot Review: KI-Assistent mit lokalem Wissensgraph",
+    "intro": "Row-Bot, früher Thoth, ist ein kostenloser, quelloffener Desktop-KI-Assistent, der Gespräche, Gedächtnis und Workflows auf Ihrem Computer hält und mit lokalen oder gehosteten Modellen arbeiten kann. Diese Rezension behandelt Downloads, Modelle, Datenschutz und Alternativen.",
+    "metaDescription": "Row-Bot, früher Thoth, führt einen Wissensgraphen auf Ihrem Rechner, fragt vor riskanten Aktionen und läuft mit Ollama, LM Studio oder Cloud-Keys.",
+    "twitterDescription": "Row-Bot, früher Thoth: quelloffener KI-Assistent mit lokalem Wissensgraphen, Freigaben vor riskanten Aktionen und lokalen oder Cloud-Modellen.",
     "audience": "Menschen, die einen quelloffenen KI-Assistenten mit Gedächtnis, Workflows und Freigaben auf dem eigenen Computer möchten und ihn mit einem lokalen Modellserver wie Ollama kombinieren können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -366,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot ist ein kostenloser, quelloffener Desktop-KI-Assistent, der Gespräche, Gedächtnis und Workflows auf Ihrem Computer hält.** Er kann mit einem lokalen Modellserver wie Ollama oder mit einem gehosteten Modell über Ihr eigenes Abo oder Ihren Schlüssel arbeiten. Der Test beruht auf Repository, Dokumentation und Website, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**Row-Bot merkt sich Wichtiges in einem Wissensgraphen auf Ihrem eigenen Rechner und fragt laut README vor riskanten Aktionen nach.** Der Desktop-Assistent ist kostenlos und quelloffen und arbeitet mit einem lokalen Modellserver wie Ollama oder mit gehosteten Modellen über Ihr eigenes Abo oder Ihren Schlüssel.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt Row-Bot KI-Modelle lokal aus?",
@@ -389,8 +462,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Row-Bot einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Funktionen",
@@ -401,8 +482,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -446,6 +535,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Das README nennt Workflows, Designs, Code-Ordner, Sprache, Kanäle wie Telegram und Slack sowie Anbindungen an Apps.",
           "Laut README warten riskante Aktionen auf Freigabe, und ein Aktivitätsprotokoll listet jede Aktion.",
           "Der Entwickler ist eine Einzelperson; das Projekt hieß vor Row-Bot Thoth."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst ausprobiert: Diese Rezension stützt sich auf Repository, Dokumentation und Website."
+          }
         ]
       },
       "getIt": {
@@ -490,6 +585,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 64 Bit (Installer, rund 420 MB); macOS 14 oder neuer auf Apple Silicon (DMG, rund 640 MB); Linux x86_64 (Tarball, rund 810 MB). Ein lokaler Modellserver ist optional."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Row-Bot einrichten",
+        "content": [
+          "**Die Reihenfolge folgt dem [Schnellstart im README](https://github.com/siddsachar/row-bot#quick-start).**"
+        ],
+        "numberedItems": [
+          "Installieren: Windows-Installer ausführen, unter macOS die App nach „Programme“ ziehen, unter Linux `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash` ausführen.",
+          "Row-Bot öffnen und bei „How should Row-Bot think?“ lokales Modell, Abo, API-Schlüssel oder kostenlose OpenRouter-Modelle wählen.",
+          "Den kurzen Modelltest abwarten; Ihre Wahl wird Standardmodell.",
+          "Ein Gespräch beginnen und eine Aufgabe stellen.",
+          "Im Setup Center Wissen, Workflows, Apps und Sprache ergänzen."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -500,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Row-Bot": "5.5.1 (veröffentlicht am 16. Dezember 2026)"
+            "Row-Bot": "5.5.2 (veröffentlicht am 16. Dezember 2026)"
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
@@ -528,6 +637,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "items": [
+          "**Windows:** 10 oder 11, 64 Bit; Installer etwa 420 MB.",
+          "**macOS:** 14 (Sonoma) oder neuer mit Apple Silicon; DMG etwa 640 MB.",
+          "**Linux:** x86_64 mit glibc; etwa 810 MB.",
+          "**Lokale Modelle:** optional. Row-Bot kann eines passend zur Grafikkarte laden; die Installationsanleitung nennt kein RAM- oder VRAM-Minimum."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "Was Row-Bot leistet",
@@ -543,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelle und Anbieter: lokal oder gehostet",
         "content": [
           "**Beim ersten Start fragt Row-Bot, womit es denken soll: mit einem Modell auf diesem Computer, mit einem Abo, mit einem API-Schlüssel oder mit kostenlosen OpenRouter-Modellen.** Die Wahl wird zum Standardmodell.",
-          "Das README nennt Ollama, LM Studio, vLLM und llama.cpp als lokale Server sowie ein Modell, das Row-Bot passend zur Grafikkarte herunterlädt. PromptQuorum hat keines davon getestet."
+          "Das README nennt Ollama, LM Studio, vLLM und llama.cpp als lokale Server sowie ein Modell, das Row-Bot passend zur Grafikkarte herunterlädt."
         ],
         "columns": [
           "Einstellung",
@@ -576,11 +695,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Folien erstellen.** „Create a six-slide pitch deck for my startup.“",
+          "**Code prüfen.** „Review this repo and suggest the highest-risk issues.“",
+          "**Fakten merken.** „Remember that my mom’s birthday is March 15.“",
+          "**Seite beobachten.** `/watch` meldet Änderungen an Seite, Befehl oder Frage."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Row-Bot wird als Local-First beschrieben, was laut Doku nicht heißt, dass jede Funktion offline läuft.** PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**Row-Bot wird als Local-First beschrieben, was laut Doku nicht heißt, dass jede Funktion offline läuft.**"
         ],
         "items": [
           "Laut README bleiben Unterhaltungen, Gedächtnis und Einstellungen auf Ihrem Rechner, und Anfragen gehen nur an den Anbieter oder Endpunkt, den Sie wählen.",
@@ -588,6 +717,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Datenschutzseite sagt, dass gehostete Modelle, Websuche, Browser-Aktionen, Konto-Werkzeuge, Kanäle, MCP-Server, Plugins und Cloud-Sprache bei Nutzung Daten nach außen senden können.",
           "Die App fragt etwa einmal täglich bei GitHub nach Updates und lädt geänderte Dateien herunter, sofern Sie das nicht abschalten.",
           "Es wurde keine Firmenadresse und keine Datenschutzerklärung mit Länderangabe gefunden, daher wird kein Sitzland angezeigt."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Modell ohne Werkzeugnutzung.** Die [Fehlerbehebung](https://row-bot.ai/docs/troubleshooting) rät für Workflows, Designs und Code-Ordner zu einem tool-fähigen Modell.",
+          "**Zu kleiner Kontext.** Lokale und eigene Endpunkte brauchen Platz für Anweisungen und Tool-Schemas.",
+          "**Modell als „Unavailable“ markiert.** Den Anbieter neu verbinden hilft meist.",
+          "**Befehl hängt unter macOS.** Beim ersten Zugriff auf „Dokumente“ wartet die Berechtigungsabfrage."
         ]
       },
       "vsAlternatives": {
@@ -634,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann ich es im Browser nutzen?",
-            "a": "Ja. Das README beschreibt ein Row-Bot auf Railway, das Railway direkt abrechnet, meist 5 bis 10 US-Dollar im Monat, oder jeden Host, der das Container-Image ausführt."
+            "a": "Ja. Das README beschreibt ein Row-Bot auf Railway, das Railway direkt abrechnet, meist 5 bis 10 US-Dollar im Monat, oder jeden Host, der das Container-Image ausführt. Preise in Deutschland können abweichen."
           },
           {
             "q": "Aktualisiert es sich selbst?",
@@ -647,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Row-Bot eignet sich für Menschen, die einen quelloffenen Assistenten mit Gedächtnis und Workflows auf dem eigenen Computer möchten und Ollama oder einen anderen lokalen Server nutzen können.",
-          "Die Vorbehalte: Es ist ein großes, schnell wachsendes Projekt eines einzelnen Entwicklers, die Installationsstatistik ist standardmäßig aktiv, und PromptQuorum hat es nicht getestet."
+          "Die Vorbehalte: Es ist ein großes, schnell wachsendes Projekt eines einzelnen Entwicklers, und die Installationsstatistik ist standardmäßig aktiv."
         ]
       },
       "sources": {
@@ -655,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README und Lizenz.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — Version 5.5.1 und Installer.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — Version 5.5.2 und Installer.",
           "[row-bot.ai](https://row-bot.ai) — Produktwebsite.",
           "[Datenschutz und Sicherheit](https://row-bot.ai/docs/privacy-safety/) — externe Aufrufe.",
           "[Dokumentation](https://row-bot.ai/docs/) — Einrichtung und Modelle."
@@ -665,13 +804,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Rowboat im Test](/de/power-local-llm/rowboat-review) — ein weiterer quelloffener KI-Kollege.",
+          "[Rowboat Review](/de/power-local-llm/rowboat-review) — ein weiterer quelloffener KI-Kollege.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — mehr lokale KI-Tools."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -679,11 +818,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-es.webp",
-    "title": "Row-Bot: asistente de IA local primero",
-    "seoTitle": "Row-Bot: asistente de IA de escritorio con enfoque local",
+    "title": "Reseña de Row-Bot: asistente con memoria local",
+    "seoTitle": "Reseña Row-Bot: asistente de IA con memoria local",
     "intro": "Row-Bot, antes Thoth, es un asistente de IA de escritorio gratuito y de código abierto que guarda conversaciones, memoria y flujos de trabajo en tu ordenador y puede usar modelos locales o alojados. Esta reseña cubre descargas, modelos, privacidad y alternativas.",
-    "metaDescription": "Row-Bot es un asistente de IA de código abierto y local para Windows, macOS y Linux con Ollama, LM Studio o claves en la nube. Descargas y privacidad.",
-    "twitterDescription": "Reseña de Row-Bot: asistente de IA de código abierto con enfoque local, antes Thoth, con modelos locales o en la nube. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "Row-Bot, antes Thoth, guarda un grafo de conocimiento en tu equipo, pide permiso antes de acciones de riesgo y funciona con Ollama o claves en la nube.",
+    "twitterDescription": "Row-Bot, antes Thoth: asistente de IA de código abierto con grafo de memoria local, aprobación de acciones de riesgo y modelos locales o en la nube.",
     "audience": "Personas que quieren un asistente de IA de código abierto con memoria, flujos de trabajo y aprobaciones en su propio ordenador, y que pueden combinarlo con un servidor de modelos local como Ollama.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -698,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot es un asistente de IA de escritorio gratuito y de código abierto que guarda conversaciones, memoria y flujos de trabajo en tu ordenador.** Puede pensar con un servidor de modelos local como Ollama o con un modelo alojado mediante tu propio plan o clave. Esta reseña se basa en el repositorio, la documentación y el sitio web, no en una prueba práctica.",
+    "leadAnswerBlock": "**Row-Bot recuerda lo importante en un grafo de conocimiento en tu propio equipo y, según su README, pregunta antes de cualquier acción de riesgo.** El asistente de escritorio es gratuito y de código abierto, y funciona con un servidor de modelos local como Ollama o con un modelo alojado mediante tu plan o tu clave.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Row-Bot ejecuta modelos de IA en local?",
@@ -721,8 +860,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo configurar Row-Bot",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Qué hace",
@@ -733,8 +880,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -778,6 +933,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El README enumera flujos de trabajo, diseños, carpetas de código, voz, canales como Telegram y Slack, y conectores a aplicaciones.",
           "Según el README, las acciones arriesgadas esperan aprobación y un registro de actividad lista cada acción.",
           "El autor es un desarrollador individual; el proyecto se llamaba Thoth antes de Row-Bot."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sin prueba práctica: esta reseña se basa en el repositorio, la documentación y la web."
+          }
         ]
       },
       "getIt": {
@@ -822,6 +983,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 de 64 bits (instalador, unos 420 MB); macOS 14 o posterior con Apple silicon (DMG, unos 640 MB); Linux x86_64 (tarball, unos 810 MB). Un servidor de modelos local es opcional."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Row-Bot",
+        "content": [
+          "**El orden sigue el [inicio rápido del README](https://github.com/siddsachar/row-bot#quick-start).**"
+        ],
+        "numberedItems": [
+          "Instala: ejecuta el instalador de Windows, arrastra la app de macOS a Aplicaciones o, en Linux, ejecuta `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`.",
+          "Abre Row-Bot y responde a «How should Row-Bot think?»: modelo local, suscripción, clave de API o modelos gratuitos de OpenRouter.",
+          "Espera la breve prueba del modelo; tu elección queda como predeterminada.",
+          "Inicia una conversación y pide una tarea.",
+          "Con Setup Center añade conocimiento, flujos, apps y voz."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -832,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Row-Bot": "5.5.1 (publicada el 16 de diciembre de 2026)"
+            "Row-Bot": "5.5.2 (publicada el 16 de diciembre de 2026)"
           },
           {
             "Atributo": "Última actualización",
@@ -860,6 +1035,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Windows:** 10 u 11 de 64 bits; instalador de unos 420 MB.",
+          "**macOS:** 14 (Sonoma) o posterior en Apple silicon; DMG de unos 640 MB.",
+          "**Linux:** x86_64 con glibc; unos 810 MB.",
+          "**Modelos locales:** opcionales. Row-Bot puede descargar uno adaptado a tu tarjeta gráfica; la guía de instalación no fija un mínimo de RAM o VRAM."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "Qué hace Row-Bot",
@@ -875,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos y proveedores: locales o alojados",
         "content": [
           "**En el primer arranque Row-Bot pregunta cómo debe pensar: con un modelo en este ordenador, con una suscripción, con una clave de API o con modelos gratuitos de OpenRouter.** La elección se convierte en el modelo predeterminado.",
-          "El README nombra Ollama, LM Studio, vLLM y llama.cpp como servidores locales, y un modelo que Row-Bot descarga según tu tarjeta gráfica. PromptQuorum no probó ninguno."
+          "El README nombra Ollama, LM Studio, vLLM y llama.cpp como servidores locales, y un modelo que Row-Bot descarga según tu tarjeta gráfica."
         ],
         "columns": [
           "Ajuste",
@@ -908,11 +1093,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Crear diapositivas.** «Create a six-slide pitch deck for my startup.»",
+          "**Revisar código.** «Review this repo and suggest the highest-risk issues.»",
+          "**Recordar un dato.** «Remember that my mom’s birthday is March 15.»",
+          "**Vigilar una página.** `/watch` avisa cuando cambia una página, un comando o una pregunta."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Row-Bot se describe como local primero, algo que según la documentación no significa que cada función funcione sin conexión.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Row-Bot se describe como local primero, algo que según la documentación no significa que cada función funcione sin conexión.**"
         ],
         "items": [
           "El README dice que las conversaciones, la memoria y los ajustes permanecen en tu máquina y que las llamadas solo van al proveedor o endpoint que elijas.",
@@ -920,6 +1115,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La página de privacidad dice que los modelos alojados, la búsqueda web, las acciones del navegador, las herramientas de cuentas, los canales, los servidores MCP, los plugins y la voz en la nube pueden enviar datos al exterior cuando los usas.",
           "La aplicación consulta GitHub aproximadamente una vez al día para buscar actualizaciones y descarga los archivos modificados, salvo que lo desactives.",
           "No se encontró una dirección de empresa ni una política de privacidad que nombre un país, por lo que no se muestra país de sede."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Modelo sin herramientas.** La [guía de solución de problemas](https://row-bot.ai/docs/troubleshooting) recomienda un modelo compatible con herramientas para flujos, diseños y carpetas de código.",
+          "**Contexto demasiado pequeño.** Los endpoints locales o propios deben alojar instrucciones y esquemas de herramientas.",
+          "**Modelo «Unavailable».** Volver a conectar su proveedor suele resolverlo.",
+          "**Comando detenido en macOS.** El primer acceso a Documentos espera tu permiso."
         ]
       },
       "vsAlternatives": {
@@ -966,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo usarlo en el navegador?",
-            "a": "Sí. El README describe un Row-Bot en Railway, que Railway factura directamente, normalmente entre 5 y 10 USD al mes, o cualquier host que ejecute la imagen de contenedor."
+            "a": "Sí. El README describe un Row-Bot en Railway, que Railway factura directamente, normalmente entre 5 y 10 USD al mes, o cualquier host que ejecute la imagen de contenedor. Los precios en tu país pueden variar."
           },
           {
             "q": "¿Se actualiza solo?",
@@ -979,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Row-Bot encaja con quienes quieren un asistente de código abierto que guarde memoria y flujos de trabajo en su propio ordenador y pueda usar Ollama u otro servidor local.",
-          "Las reservas: es un proyecto grande y de cambios rápidos de un solo desarrollador, las estadísticas de instalación están activadas por defecto y PromptQuorum no lo probó."
+          "Las reservas: es un proyecto grande y de cambios rápidos de un solo desarrollador, y las estadísticas de instalación están activadas por defecto."
         ]
       },
       "sources": {
@@ -987,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README y licencia.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — versión 5.5.1 e instaladores.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — versión 5.5.2 e instaladores.",
           "[row-bot.ai](https://row-bot.ai) — sitio del producto.",
           "[Privacidad y seguridad](https://row-bot.ai/docs/privacy-safety/) — llamadas externas.",
           "[Documentación](https://row-bot.ai/docs/) — configuración y modelos."
@@ -1003,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1011,11 +1216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-fr.webp",
-    "title": "Row-Bot : assistant IA local d’abord",
-    "seoTitle": "Row-Bot : assistant IA de bureau open source et local",
-    "intro": "Row-Bot, anciennement Thoth, est un assistant IA de bureau gratuit et open source qui garde conversations, mémoire et workflows sur votre ordinateur et peut utiliser des modèles locaux ou hébergés. Ce test couvre téléchargements, modèles, confidentialité et alternatives.",
-    "metaDescription": "Row-Bot est un assistant IA open source local pour Windows, macOS et Linux, avec Ollama, LM Studio ou clés cloud. Téléchargements, confidentialité.",
-    "twitterDescription": "Test de Row-Bot : assistant IA open source local d’abord, anciennement Thoth, avec modèles locaux ou cloud. Sources vérifiées, sans test pratique.",
+    "title": "Avis Row-Bot : un assistant IA à mémoire locale",
+    "seoTitle": "Avis Row-Bot : assistant IA à graphe de mémoire local",
+    "intro": "Row-Bot, anciennement Thoth, est un assistant IA de bureau gratuit et open source qui garde conversations, mémoire et workflows sur votre ordinateur et peut utiliser des modèles locaux ou hébergés. Cet avis couvre téléchargements, modèles, confidentialité et alternatives.",
+    "metaDescription": "Row-Bot, ex-Thoth, tient un graphe de connaissances sur votre ordinateur, demande avant toute action risquée et marche avec Ollama ou des clés cloud.",
+    "twitterDescription": "Row-Bot, ex-Thoth : assistant IA open source avec graphe de mémoire local, validation des actions risquées et modèles locaux ou cloud.",
     "audience": "Personnes qui veulent un assistant IA open source avec mémoire, workflows et validations sur leur propre ordinateur, et qui peuvent l’associer à un serveur de modèles local comme Ollama.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1030,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot est un assistant IA de bureau gratuit et open source qui garde conversations, mémoire et workflows sur votre ordinateur.** Il peut raisonner avec un serveur de modèles local comme Ollama ou avec un modèle hébergé via votre propre abonnement ou clé. Ce test repose sur le dépôt, la documentation et le site, pas sur un test pratique.",
+    "leadAnswerBlock": "**Row-Bot retient l’essentiel dans un graphe de connaissances sur votre propre ordinateur et, selon son README, demande avant toute action risquée.** Cet assistant de bureau gratuit et open source fonctionne avec un serveur de modèles local comme Ollama ou avec un modèle hébergé via votre abonnement ou votre clé.",
     "quickAnswerTop": {
       "fr": {
         "question": "Row-Bot exécute-t-il des modèles d’IA en local ?",
@@ -1053,8 +1258,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Row-Bot",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Fonctions",
@@ -1065,8 +1278,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1110,6 +1331,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le README cite workflows, designs, dossiers de code, voix, canaux comme Telegram et Slack, et connecteurs d’applications.",
           "Selon le README, les actions risquées attendent une validation et un journal d’activité liste chaque action.",
           "L’auteur est un développeur indépendant ; le projet s’appelait Thoth avant Row-Bot."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sans essai pratique : cet avis s’appuie sur le dépôt, la documentation et le site."
+          }
         ]
       },
       "getIt": {
@@ -1154,6 +1381,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 64 bits (installateur, environ 420 Mo) ; macOS 14 ou plus récent sur Apple silicon (DMG, environ 640 Mo) ; Linux x86_64 (archive, environ 810 Mo). Un serveur de modèles local est facultatif."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Row-Bot",
+        "content": [
+          "**L’ordre suit le [démarrage rapide du README](https://github.com/siddsachar/row-bot#quick-start).**"
+        ],
+        "numberedItems": [
+          "Installez : lancez l’installeur Windows, glissez l’app macOS dans Applications, ou sous Linux exécutez `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`.",
+          "Ouvrez Row-Bot et répondez à « How should Row-Bot think? » : modèle local, abonnement, clé API ou modèles gratuits OpenRouter.",
+          "Attendez le court test du modèle ; votre choix devient le modèle par défaut.",
+          "Démarrez une conversation et confiez une tâche.",
+          "Avec Setup Center, ajoutez connaissances, workflows, apps et voix."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En bref",
@@ -1164,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Row-Bot": "5.5.1 (publiée le 16 décembre 2026)"
+            "Row-Bot": "5.5.2 (publiée le 16 décembre 2026)"
           },
           {
             "Critère": "Dernière mise à jour",
@@ -1192,6 +1433,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Windows :** 10 ou 11, 64 bits ; installeur d’environ 420 Mo.",
+          "**macOS :** 14 (Sonoma) ou plus récent sur Apple silicon ; DMG d’environ 640 Mo.",
+          "**Linux :** x86_64 avec glibc ; environ 810 Mo.",
+          "**Modèles locaux :** facultatifs. Row-Bot peut en télécharger un adapté à votre carte graphique ; le guide d’installation ne donne aucun minimum de RAM ou de VRAM."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "Ce que fait Row-Bot",
@@ -1207,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modèles et fournisseurs : local ou hébergé",
         "content": [
           "**Au premier lancement, Row-Bot demande comment il doit raisonner : avec un modèle sur cet ordinateur, avec un abonnement, avec une clé d’API ou avec les modèles gratuits d’OpenRouter.** Le choix devient le modèle par défaut.",
-          "Le README nomme Ollama, LM Studio, vLLM et llama.cpp comme serveurs locaux, ainsi qu’un modèle que Row-Bot télécharge selon votre carte graphique. PromptQuorum n’en a testé aucun."
+          "Le README nomme Ollama, LM Studio, vLLM et llama.cpp comme serveurs locaux, ainsi qu’un modèle que Row-Bot télécharge selon votre carte graphique."
         ],
         "columns": [
           "Réglage",
@@ -1240,11 +1491,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Créer une présentation.** « Create a six-slide pitch deck for my startup. »",
+          "**Relire du code.** « Review this repo and suggest the highest-risk issues. »",
+          "**Mémoriser un fait.** « Remember that my mom’s birthday is March 15. »",
+          "**Surveiller une page.** `/watch` signale les changements d’une page, d’une commande ou d’une question."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Row-Bot est décrit comme local d’abord, ce qui ne veut pas dire, selon la doc, que chaque fonction marche hors ligne.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Row-Bot est décrit comme local d’abord, ce qui ne veut pas dire, selon la doc, que chaque fonction marche hors ligne.**"
         ],
         "items": [
           "Le README indique que conversations, mémoire et réglages restent sur votre machine et que les appels ne vont qu’au fournisseur ou point d’accès que vous choisissez.",
@@ -1252,6 +1513,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La page de confidentialité indique que modèles hébergés, recherche web, actions du navigateur, outils de comptes, canaux, serveurs MCP, plugins et voix cloud peuvent envoyer des données à l’extérieur quand vous les utilisez.",
           "L’application interroge GitHub environ une fois par jour pour les mises à jour et télécharge les fichiers modifiés, sauf si vous le désactivez.",
           "Aucune adresse d’entreprise ni politique de confidentialité nommant un pays n’a été trouvée ; aucun pays de siège n’est donc affiché."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Modèle sans outils.** Le [guide de dépannage](https://row-bot.ai/docs/troubleshooting) conseille un modèle compatible avec les outils pour workflows, maquettes et dossiers de code.",
+          "**Contexte trop petit.** Les points d’accès locaux ou personnels doivent contenir instructions et schémas d’outils.",
+          "**Modèle « Unavailable ».** Reconnecter son fournisseur suffit généralement.",
+          "**Commande bloquée sous macOS.** Le premier accès à Documents attend votre autorisation."
         ]
       },
       "vsAlternatives": {
@@ -1298,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je l’utiliser dans un navigateur ?",
-            "a": "Oui. Le README décrit un Row-Bot sur Railway, que Railway facture directement, en général 5 à 10 USD par mois, ou tout hébergeur qui exécute l’image de conteneur."
+            "a": "Oui. Le README décrit un Row-Bot sur Railway, que Railway facture directement, en général 5 à 10 USD par mois, ou tout hébergeur qui exécute l’image de conteneur. Les prix en France peuvent varier."
           },
           {
             "q": "Se met-il à jour seul ?",
@@ -1311,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Row-Bot convient à ceux qui veulent un assistant open source gardant mémoire et workflows sur leur ordinateur et pouvant utiliser Ollama ou un autre serveur local.",
-          "Les réserves : projet vaste et en évolution rapide porté par un seul développeur, statistiques d’installation activées par défaut, et PromptQuorum ne l’a pas testé."
+          "Les réserves : projet vaste et en évolution rapide porté par un seul développeur, et statistiques d’installation activées par défaut."
         ]
       },
       "sources": {
@@ -1319,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README et licence.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — version 5.5.1 et installateurs.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — version 5.5.2 et installateurs.",
           "[row-bot.ai](https://row-bot.ai) — site du produit.",
           "[Confidentialité et sécurité](https://row-bot.ai/docs/privacy-safety/) — appels externes.",
           "[Documentation](https://row-bot.ai/docs/) — installation et modèles."
@@ -1329,13 +1600,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Rowboat](/fr/power-local-llm/rowboat-review) — un autre collègue IA open source.",
+          "[Avis Rowboat](/fr/power-local-llm/rowboat-review) — un autre collègue IA open source.",
           "[Annuaire des apps d’IA locale](/fr/directory) — plus d’outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1343,11 +1614,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-ja.webp",
-    "title": "Row-Botレビュー：ローカルファーストのAIアシスタント",
-    "seoTitle": "Row-Botレビュー：ローカル重視のデスクトップAIアシスタント",
+    "title": "Row-Botレビュー：ローカル記憶を持つAI助手",
+    "seoTitle": "Row-Botレビュー：手元に記憶を持つAI助手",
     "intro": "Row-Bot（旧Thoth）は、会話・記憶・ワークフローを自分のコンピュータに保存し、ローカルまたはホスト型のモデルで動かせる無料のオープンソースのデスクトップAIアシスタントです。このレビューではダウンロード、モデル、プライバシー、代替ツールを扱います。",
-    "metaDescription": "Row-BotはWindows・macOS・Linux向けのオープンソースAIアシスタント。OllamaやLM Studio、クラウドキーに対応。ダウンロード、プライバシー、モデルを解説。",
-    "twitterDescription": "Row-Botレビュー：旧ThothのオープンソースのローカルファーストなAIアシスタント。ローカルまたはクラウドのモデルに対応。情報源を確認、実機テストなし。",
+    "metaDescription": "旧ThothのRow-Botは知識グラフを手元に保持し、危険な操作の前に確認します。Ollama、LM Studio、クラウドの鍵に対応します。",
+    "twitterDescription": "旧Thoth。手元の知識グラフ、危険な操作の承認、ローカルまたはクラウドのモデルに対応するオープンソースAIアシスタント。",
     "audience": "自分のコンピュータで記憶・ワークフロー・承認を備えたオープンソースのAIアシスタントを使いたく、Ollamaなどのローカルモデルサーバーと組み合わせられる方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1362,7 +1633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Botは、会話・記憶・ワークフローを自分のコンピュータに保存する、無料のオープンソースのデスクトップAIアシスタントです。** Ollamaなどのローカルモデルサーバー、または自分のプランやキーによるホスト型モデルで動かせます。このレビューはリポジトリ、ドキュメント、公式サイトに基づいており、実機テストは行っていません。",
+    "leadAnswerBlock": "**Row-Botは大事な内容を手元の知識グラフに記憶し、READMEによると危険な操作の前には確認します。** 無料のオープンソースのデスクトップアシスタントで、Ollamaなどのローカルサーバーや、自分の契約やAPIキーのホスト型モデルで動きます。",
     "quickAnswerTop": {
       "ja": {
         "question": "Row-BotはAIモデルをローカルで実行しますか？",
@@ -1385,8 +1656,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Row-Botの設定手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "主な機能",
@@ -1397,8 +1676,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1442,6 +1729,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "READMEにはワークフロー、デザイン、コードフォルダ、音声、TelegramやSlackなどのチャンネル、アプリ連携が挙げられています。",
           "READMEによると、リスクのある操作は承認を待ち、アクティビティログにすべての操作が記録されます。",
           "作者は個人開発者で、Row-Botになる前の名称はThothでした。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機では試していません。本記事はリポジトリ、ドキュメント、公式サイトに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1486,6 +1779,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 64ビット（インストーラー、約420 MB）、Apple silicon搭載のmacOS 14以降（DMG、約640 MB）、Linux x86_64（tarball、約810 MB）。ローカルモデルサーバーは任意です。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Row-Botの設定手順",
+        "content": [
+          "**順序は[READMEのクイックスタート](https://github.com/siddsachar/row-bot#quick-start)に沿っています。**"
+        ],
+        "numberedItems": [
+          "インストール：Windowsはインストーラー、macOSはアプリをアプリケーションへ移動、Linuxは`curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`を実行します。",
+          "起動し「How should Row-Bot think?」でローカルモデル、契約、APIキー、無料のOpenRouterモデルから選びます。",
+          "短いモデルテストを待ちます。選んだものが既定になります。",
+          "会話を始めて作業を依頼します。",
+          "Setup Centerで知識、ワークフロー、アプリ、音声を追加します。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要表",
@@ -1496,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Row-Bot": "5.5.1（2026年12月16日公開）"
+            "Row-Bot": "5.5.2（2026年12月16日公開）"
           },
           {
             "項目": "最終更新",
@@ -1524,6 +1831,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**Windows：**10または11の64ビット。インストーラーは約420MB。",
+          "**macOS：**14（Sonoma）以降のAppleシリコン。DMGは約640MB。",
+          "**Linux：**glibcのx86_64。約810MB。",
+          "**ローカルモデル：**任意です。グラフィックスカードに合うものをRow-Botがダウンロードできます。インストールガイドにRAMやVRAMの下限はありません。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "Row-Botの機能",
@@ -1539,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "モデルとプロバイダー：ローカルまたはホスト型",
         "content": [
           "**初回起動時に、このコンピュータ上のモデル、サブスクリプション、APIキー、OpenRouterの無料モデルのどれで動かすかを尋ねられます。** 選んだものが既定のモデルになります。",
-          "READMEにはローカルサーバーとしてOllama、LM Studio、vLLM、llama.cpp、さらにグラフィックスカードに合わせてRow-Botがダウンロードするモデルが挙げられています。PromptQuorumはいずれも試していません。"
+          "READMEにはローカルサーバーとしてOllama、LM Studio、vLLM、llama.cpp、さらにグラフィックスカードに合わせてRow-Botがダウンロードするモデルが挙げられています。"
         ],
         "columns": [
           "設定",
@@ -1572,11 +1889,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**資料作成。**「Create a six-slide pitch deck for my startup」と依頼します。",
+          "**コード確認。**「Review this repo and suggest the highest-risk issues」と依頼します。",
+          "**事実を覚えさせる。**「Remember that my mom’s birthday is March 15」と伝えます。",
+          "**ページ監視。**`/watch`はページ、コマンド、質問の変化を知らせます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**Row-Botはローカルファーストと説明されていますが、ドキュメントによれば、すべての機能がオフラインで動くわけではありません。** PromptQuorumはネットワーク通信を検査していません。"
+          "**Row-Botはローカルファーストと説明されていますが、ドキュメントによれば、すべての機能がオフラインで動くわけではありません。**"
         ],
         "items": [
           "READMEによると、会話・記憶・設定はお使いのマシンに残り、呼び出しは選んだプロバイダーまたはエンドポイントにのみ送られます。",
@@ -1584,6 +1911,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "プライバシーのページによると、ホスト型モデル、Web検索、ブラウザ操作、アカウントツール、チャンネル、MCPサーバー、プラグイン、クラウド音声は、使用時にデータを外部へ送る場合があります。",
           "アプリは1日に約1回GitHubで更新を確認し、無効にしない限り変更ファイルをダウンロードします。",
           "会社の住所や国名を示すプライバシーポリシーは見つからなかったため、本社所在国は表示していません。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**ツール非対応のモデル。**[トラブルシューティング](https://row-bot.ai/docs/troubleshooting)は、ワークフローやコードフォルダーにはツール対応モデルを勧めています。",
+          "**コンテキスト不足。**ローカルや独自の接続先には指示とツール定義が入る余裕が必要です。",
+          "**「Unavailable」のモデル。**提供元を再接続すると直ることが多いです。",
+          "**macOSで処理が止まる。**Documentsへの初回アクセスは許可ダイアログを待ちます。"
         ]
       },
       "vsAlternatives": {
@@ -1630,7 +1967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ブラウザで使えますか？",
-            "a": "はい。READMEにはRailway上のRow-Botが説明されており、費用はRailwayが直接請求し、通常は月5〜10ドルです。コンテナイメージを実行できるホストでも使えます。"
+            "a": "はい。READMEにはRailway上のRow-Botが説明されており、費用はRailwayが直接請求し、通常は月5〜10ドルです。コンテナイメージを実行できるホストでも使えます。日本での価格は異なる場合があります。"
           },
           {
             "q": "自動で更新されますか？",
@@ -1643,7 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Row-Botは、記憶とワークフローを自分のコンピュータに置き、Ollamaなどのローカルサーバーを使えるオープンソースのアシスタントを求める方に向いています。",
-          "留意点：1人の開発者による大規模で変化の速いプロジェクトであること、インストール統計が初期設定でオンであること、PromptQuorumが実機テストをしていないことです。"
+          "留意点：1人の開発者による大規模で変化の速いプロジェクトであること、インストール統計が初期設定でオンであることです。"
         ]
       },
       "sources": {
@@ -1651,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — READMEとライセンス。",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — バージョン5.5.1とインストーラー。",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — バージョン5.5.2とインストーラー。",
           "[row-bot.ai](https://row-bot.ai) — 製品サイト。",
           "[プライバシーと安全性](https://row-bot.ai/docs/privacy-safety/) — 外部通信。",
           "[ドキュメント](https://row-bot.ai/docs/) — セットアップとモデル。"
@@ -1667,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1675,11 +2012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-zh.webp",
-    "title": "Row-Bot 评测：本地优先的 AI 助手",
-    "seoTitle": "Row-Bot 评测：本地优先的开源桌面 AI 助手（原 Thoth）",
+    "title": "Row-Bot 评测：带本地记忆图谱的桌面 AI",
+    "seoTitle": "Row-Bot 评测：记忆存本地的 AI 助手（原 Thoth）",
     "intro": "Row-Bot（前身为 Thoth）是一款免费开源的桌面 AI 助手，把对话、记忆和工作流保存在你的电脑上，可使用本地或托管模型。本文评测涵盖下载、模型、隐私和替代方案。",
-    "metaDescription": "Row-Bot 是适用于 Windows、macOS 和 Linux 的开源本地优先 AI 助手，支持 Ollama、LM Studio 或云端密钥。下载、隐私与模型一览。",
-    "twitterDescription": "Row-Bot 评测：前身为 Thoth 的开源本地优先 AI 助手，可用本地或云端模型。已核对来源，未做实际测试。",
+    "metaDescription": "Row-Bot（原 Thoth）把知识图谱存在你的电脑上，危险操作前先询问，支持 Ollama、LM Studio 或云端密钥。",
+    "twitterDescription": "原 Thoth 的开源 AI 助手：本地记忆图谱、危险操作需批准，可用本地或云端模型。",
     "audience": "希望在自己电脑上使用带记忆、工作流和审批的开源 AI 助手，并可搭配 Ollama 等本地模型服务器的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1694,7 +2031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot 是一款免费开源的桌面 AI 助手，把对话、记忆和工作流保存在你的电脑上。** 它可以使用 Ollama 等本地模型服务器，也可以通过你自己的订阅或密钥使用托管模型。本文基于代码仓库、文档和官网，并非实际测试。",
+    "leadAnswerBlock": "**Row-Bot 把重要信息记在你电脑上的知识图谱里，README 称它在任何有风险的操作前都会先询问。** 这款桌面助手免费开源，可配合 Ollama 等本地模型服务器，也可用你自己的订阅或密钥调用托管模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "Row-Bot 会在本地运行 AI 模型吗？",
@@ -1717,8 +2054,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Row-Bot 设置步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "功能",
@@ -1729,8 +2074,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "隐私与局限",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1774,6 +2127,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README 列出了工作流、设计、代码文件夹、语音、Telegram 和 Slack 等渠道，以及应用连接器。",
           "据 README，高风险操作需等待批准，活动日志会列出每一项操作。",
           "作者是个人开发者；项目在更名为 Row-Bot 之前叫 Thoth。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未做实机测试：本文依据代码仓库、文档和官网。"
+          }
         ]
       },
       "getIt": {
@@ -1818,6 +2177,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 64 位（安装程序，约 420 MB）；Apple silicon 上的 macOS 14 或更高版本（DMG，约 640 MB）；Linux x86_64（压缩包，约 810 MB）。本地模型服务器为可选。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Row-Bot 设置步骤",
+        "content": [
+          "**步骤顺序依据 [README 快速开始](https://github.com/siddsachar/row-bot#quick-start)。**"
+        ],
+        "numberedItems": [
+          "安装：Windows 运行安装程序；macOS 把应用拖入“应用程序”；Linux 执行 `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`。",
+          "打开 Row-Bot，在“How should Row-Bot think?”中选择本地模型、订阅、API 密钥或 OpenRouter 免费模型。",
+          "等待简短的模型测试，所选项成为默认模型。",
+          "开始对话并交代任务。",
+          "在 Setup Center 中添加知识、工作流、应用和语音。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1828,7 +2201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Row-Bot": "5.5.1（2026年12月16日发布）"
+            "Row-Bot": "5.5.2（2026年12月16日发布）"
           },
           {
             "项目": "最近更新",
@@ -1856,6 +2229,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**Windows：**10 或 11（64 位）；安装包约 420 MB。",
+          "**macOS：**14（Sonoma）及以上的 Apple 芯片；DMG 约 640 MB。",
+          "**Linux：**x86_64（glibc）；约 810 MB。",
+          "**本地模型：**可选。Row-Bot 可按显卡下载合适的模型；安装指南未给出内存或显存下限。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "Row-Bot 的功能",
@@ -1871,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "模型与服务商：本地或托管",
         "content": [
           "**首次启动时，Row-Bot 会询问用什么来思考：本机模型、订阅、API 密钥，还是 OpenRouter 免费模型。** 你的选择会成为默认模型。",
-          "README 将 Ollama、LM Studio、vLLM 和 llama.cpp 列为本地服务器，并提到 Row-Bot 会按你的显卡下载合适的模型。PromptQuorum 未测试其中任何一种。"
+          "README 将 Ollama、LM Studio、vLLM 和 llama.cpp 列为本地服务器，并提到 Row-Bot 会按你的显卡下载合适的模型。"
         ],
         "columns": [
           "设置",
@@ -1904,11 +2287,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**制作演示。**“Create a six-slide pitch deck for my startup”。",
+          "**审查代码。**“Review this repo and suggest the highest-risk issues”。",
+          "**记住事实。**“Remember that my mom’s birthday is March 15”。",
+          "**监视网页。**`/watch` 在页面、命令或问题有变化时提醒。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与局限",
         "content": [
-          "**Row-Bot 被描述为本地优先，但文档指出这并不意味着每项功能都能离线使用。** PromptQuorum 未检查其网络流量。"
+          "**Row-Bot 被描述为本地优先，但文档指出这并不意味着每项功能都能离线使用。**"
         ],
         "items": [
           "README 称对话、记忆和设置保留在你的电脑上，调用只发往你选择的服务商或端点。",
@@ -1916,6 +2309,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "隐私页面指出，托管模型、网络搜索、浏览器操作、账户工具、渠道、MCP 服务器、插件和云端语音在使用时可能向外发送数据。",
           "应用约每天向 GitHub 检查一次更新，并下载变更的文件，除非你将其关闭。",
           "未找到公司地址或指明国家的隐私政策，因此不显示总部所在国家。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**模型不支持工具。**[故障排查页](https://row-bot.ai/docs/troubleshooting)建议工作流、设计和代码目录使用支持工具调用的模型。",
+          "**上下文过小。**本地或自定义端点需容纳指令和工具定义。",
+          "**模型显示“Unavailable”。**重新连接其提供方通常可解决。",
+          "**macOS 上命令停住。**首次访问“文稿”需要你在权限弹窗中确认。"
         ]
       },
       "vsAlternatives": {
@@ -1975,7 +2378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Row-Bot 适合想把记忆和工作流放在自己电脑上、并可使用 Ollama 或其他本地服务器的开源助手用户。",
-          "需要留意：这是由一位开发者维护的大型快速迭代项目，安装统计默认开启，且 PromptQuorum 未对其做过测试。"
+          "需要留意：这是由一位开发者维护的大型快速迭代项目，且安装统计默认开启。"
         ]
       },
       "sources": {
@@ -1983,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README 与许可证。",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — 5.5.1 版本与安装包。",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — 5.5.2 版本与安装包。",
           "[row-bot.ai](https://row-bot.ai) — 产品官网。",
           "[隐私与安全](https://row-bot.ai/docs/privacy-safety/) — 外部调用。",
           "[文档](https://row-bot.ai/docs/) — 设置与模型。"
@@ -1999,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2007,11 +2410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-pt.webp",
-    "title": "Row-Bot: assistente de IA local primeiro",
-    "seoTitle": "Row-Bot: assistente de IA de desktop com foco local",
+    "title": "Análise do Row-Bot: assistente com memória local",
+    "seoTitle": "Análise Row-Bot: assistente de IA com memória local",
     "intro": "Row-Bot, antes Thoth, é um assistente de IA de desktop gratuito e de código aberto que guarda conversas, memória e fluxos de trabalho no seu computador e pode usar modelos locais ou hospedados. Esta análise cobre downloads, modelos, privacidade e alternativas.",
-    "metaDescription": "Row-Bot é um assistente de IA de código aberto e local para Windows, macOS e Linux, com Ollama, LM Studio ou chaves na nuvem. Downloads e privacidade.",
-    "twitterDescription": "Análise do Row-Bot: assistente de IA de código aberto com foco local, antes Thoth, com modelos locais ou na nuvem. Fontes verificadas, sem teste prático.",
+    "metaDescription": "O Row-Bot, antes Thoth, mantém um grafo de conhecimento no seu computador, pede aprovação para ações de risco e usa Ollama ou chaves na nuvem.",
+    "twitterDescription": "Row-Bot, antes Thoth: assistente de IA de código aberto com grafo de memória local, aprovação de ações de risco e modelos locais ou na nuvem.",
     "audience": "Pessoas que querem um assistente de IA de código aberto com memória, fluxos de trabalho e aprovações no próprio computador e que podem combiná-lo com um servidor de modelos local como o Ollama.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2026,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Row-Bot é um assistente de IA de desktop gratuito e de código aberto que guarda conversas, memória e fluxos de trabalho no seu computador.** Ele pode pensar com um servidor de modelos local, como o Ollama, ou com um modelo hospedado por meio do seu próprio plano ou chave. Esta análise se baseia no repositório, na documentação e no site, não em um teste prático.",
+    "leadAnswerBlock": "**O Row-Bot guarda o que importa em um grafo de conhecimento no seu próprio computador e, segundo o README, pergunta antes de qualquer ação arriscada.** O assistente de desktop é gratuito e de código aberto e funciona com um servidor de modelos local como o Ollama ou com um modelo hospedado pelo seu plano ou chave.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Row-Bot executa modelos de IA localmente?",
@@ -2049,8 +2452,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o Row-Bot",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "O que faz",
@@ -2061,8 +2472,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2106,6 +2525,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O README lista fluxos de trabalho, designs, pastas de código, voz, canais como Telegram e Slack e conectores de aplicativos.",
           "Segundo o README, ações arriscadas aguardam aprovação e um registro de atividades lista cada ação.",
           "O autor é um desenvolvedor individual; o projeto se chamava Thoth antes de Row-Bot."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste prático: esta análise se baseia no repositório, na documentação e no site."
+          }
         ]
       },
       "getIt": {
@@ -2150,6 +2575,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 de 64 bits (instalador, cerca de 420 MB); macOS 14 ou superior em Apple silicon (DMG, cerca de 640 MB); Linux x86_64 (tarball, cerca de 810 MB). Um servidor de modelos local é opcional."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Row-Bot",
+        "content": [
+          "**A ordem segue o [início rápido do README](https://github.com/siddsachar/row-bot#quick-start).**"
+        ],
+        "numberedItems": [
+          "Instale: rode o instalador do Windows, arraste o app do macOS para Aplicativos ou, no Linux, execute `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`.",
+          "Abra o Row-Bot e responda a \"How should Row-Bot think?\": modelo local, assinatura, chave de API ou modelos gratuitos do OpenRouter.",
+          "Aguarde o teste rápido do modelo; sua escolha vira o padrão.",
+          "Inicie uma conversa e peça uma tarefa.",
+          "No Setup Center, adicione conhecimento, fluxos, apps e voz."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2160,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Row-Bot": "5.5.1 (lançada em 16 de dezembro de 2026)"
+            "Row-Bot": "5.5.2 (lançada em 16 de dezembro de 2026)"
           },
           {
             "Atributo": "Última atualização",
@@ -2188,6 +2627,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Windows:** 10 ou 11 de 64 bits; instalador com cerca de 420 MB.",
+          "**macOS:** 14 (Sonoma) ou mais novo em Apple silicon; DMG com cerca de 640 MB.",
+          "**Linux:** x86_64 com glibc; cerca de 810 MB.",
+          "**Modelos locais:** opcionais. O Row-Bot pode baixar um ajustado à sua placa de vídeo; o guia de instalação não informa mínimo de RAM ou VRAM."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "O que o Row-Bot faz",
@@ -2203,7 +2652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos e provedores: locais ou hospedados",
         "content": [
           "**Na primeira execução o Row-Bot pergunta como deve pensar: com um modelo neste computador, com uma assinatura, com uma chave de API ou com modelos gratuitos do OpenRouter.** A escolha vira o modelo padrão.",
-          "O README cita Ollama, LM Studio, vLLM e llama.cpp como servidores locais, além de um modelo que o Row-Bot baixa conforme sua placa de vídeo. O PromptQuorum não testou nenhum deles."
+          "O README cita Ollama, LM Studio, vLLM e llama.cpp como servidores locais, além de um modelo que o Row-Bot baixa conforme sua placa de vídeo."
         ],
         "columns": [
           "Configuração",
@@ -2236,11 +2685,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Criar slides.** \"Create a six-slide pitch deck for my startup.\"",
+          "**Revisar código.** \"Review this repo and suggest the highest-risk issues.\"",
+          "**Guardar um fato.** \"Remember that my mom’s birthday is March 15.\"",
+          "**Vigiar uma página.** `/watch` avisa quando uma página, comando ou pergunta muda."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O Row-Bot é descrito como local primeiro, o que, segundo a documentação, não significa que todo recurso funcione offline.** O PromptQuorum não inspecionou o tráfego de rede."
+          "**O Row-Bot é descrito como local primeiro, o que, segundo a documentação, não significa que todo recurso funcione offline.**"
         ],
         "items": [
           "O README diz que conversas, memória e configurações ficam na sua máquina e que as chamadas vão apenas ao provedor ou endpoint que você escolher.",
@@ -2248,6 +2707,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A página de privacidade diz que modelos hospedados, busca na web, ações do navegador, ferramentas de contas, canais, servidores MCP, plugins e voz na nuvem podem enviar dados para fora quando usados.",
           "O aplicativo consulta o GitHub cerca de uma vez por dia em busca de atualizações e baixa os arquivos alterados, a menos que você desative.",
           "Não foi encontrado endereço de empresa nem política de privacidade que cite um país, por isso nenhum país de sede é exibido."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Modelo sem ferramentas.** A [página de solução de problemas](https://row-bot.ai/docs/troubleshooting) indica um modelo com suporte a ferramentas para fluxos, designs e pastas de código.",
+          "**Contexto pequeno demais.** Endpoints locais ou próprios precisam acomodar instruções e esquemas de ferramentas.",
+          "**Modelo \"Unavailable\".** Reconectar o provedor costuma resolver.",
+          "**Comando parado no macOS.** O primeiro acesso a Documentos espera sua permissão."
         ]
       },
       "vsAlternatives": {
@@ -2294,7 +2763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso usá-lo no navegador?",
-            "a": "Sim. O README descreve um Row-Bot no Railway, que o Railway cobra diretamente, em geral de 5 a 10 dólares por mês, ou qualquer host que execute a imagem de contêiner."
+            "a": "Sim. O README descreve um Row-Bot no Railway, que o Railway cobra diretamente, em geral de 5 a 10 dólares por mês, ou qualquer host que execute a imagem de contêiner. Os preços no Brasil podem variar."
           },
           {
             "q": "Ele se atualiza sozinho?",
@@ -2307,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Row-Bot serve para quem quer um assistente de código aberto que guarde memória e fluxos de trabalho no próprio computador e possa usar o Ollama ou outro servidor local.",
-          "As ressalvas: é um projeto grande e de mudanças rápidas de um único desenvolvedor, as estatísticas de instalação vêm ativadas e o PromptQuorum não o testou."
+          "As ressalvas: é um projeto grande e de mudanças rápidas de um único desenvolvedor, e as estatísticas de instalação vêm ativadas."
         ]
       },
       "sources": {
@@ -2315,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README e licença.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — versão 5.5.1 e instaladores.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — versão 5.5.2 e instaladores.",
           "[row-bot.ai](https://row-bot.ai) — site do produto.",
           "[Privacidade e segurança](https://row-bot.ai/docs/privacy-safety/) — chamadas externas.",
           "[Documentação](https://row-bot.ai/docs/) — configuração e modelos."
@@ -2331,7 +2800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2339,11 +2808,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-ar.webp",
-    "title": "مراجعة Row-Bot: مساعد ذكاء اصطناعي محلي أولًا",
-    "seoTitle": "مراجعة Row-Bot: مساعد ذكاء اصطناعي مكتبي محلي",
+    "title": "مراجعة Row-Bot: مساعد مكتبي بذاكرة محلية",
+    "seoTitle": "مراجعة Row-Bot: مساعد ذكاء اصطناعي بذاكرة محلية",
     "intro": "Row-Bot، المعروف سابقًا باسم Thoth، مساعد ذكاء اصطناعي مكتبي مجاني ومفتوح المصدر يحفظ المحادثات والذاكرة وسير العمل على حاسوبك ويمكنه استخدام نماذج محلية أو مستضافة. تغطي المراجعة التنزيل والنماذج والخصوصية والبدائل.",
-    "metaDescription": "Row-Bot مساعد ذكاء اصطناعي مفتوح المصدر محلي أولًا لأنظمة Windows وmacOS وLinux يعمل مع Ollama أو LM Studio أو مفاتيح سحابية. التنزيل والخصوصية والنماذج.",
-    "twitterDescription": "مراجعة Row-Bot: مساعد ذكاء اصطناعي مفتوح المصدر محلي أولًا، سابقًا Thoth، بنماذج محلية أو سحابية. المصادر مراجعة ودون اختبار عملي.",
+    "metaDescription": "يحتفظ Row-Bot (سابقاً Thoth) برسم معرفي على جهازك، ويسأل قبل الإجراءات الخطرة، ويعمل مع Ollama أو LM Studio أو مفاتيح سحابية.",
+    "twitterDescription": "Row-Bot، سابقاً Thoth: مساعد مفتوح المصدر برسم ذاكرة محلي وموافقة على الإجراءات الخطرة ونماذج محلية أو سحابية.",
     "audience": "من يريدون مساعد ذكاء اصطناعي مفتوح المصدر بذاكرة وسير عمل وموافقات على حاسوبهم، ويمكنهم ربطه بخادم نماذج محلي مثل Ollama.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2358,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot مساعد ذكاء اصطناعي مكتبي مجاني ومفتوح المصدر يحفظ المحادثات والذاكرة وسير العمل على حاسوبك.** يمكنه التفكير بخادم نماذج محلي مثل Ollama أو بنموذج مستضاف عبر اشتراكك أو مفتاحك الخاص. تستند المراجعة إلى المستودع والتوثيق والموقع، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يحفظ Row-Bot المهم في رسم معرفي على جهازك، ويقول ملف README إنه يسأل قبل أي إجراء خطر.** المساعد المكتبي مجاني ومفتوح المصدر، ويعمل مع خادم نماذج محلي مثل Ollama أو مع نموذج مستضاف عبر اشتراكك أو مفتاحك.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Row-Bot نماذج الذكاء الاصطناعي محليًا؟",
@@ -2381,8 +2850,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد Row-Bot",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "ماذا يفعل",
@@ -2393,8 +2870,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2438,6 +2923,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يذكر ملف README سير العمل والتصاميم ومجلدات الشيفرة والصوت وقنوات مثل Telegram وSlack وموصّلات التطبيقات.",
           "بحسب README، تنتظر الإجراءات الخطرة الموافقة، ويسرد سجل النشاط كل إجراء.",
           "المطوّر فرد؛ وكان المشروع يسمى Thoth قبل Row-Bot."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نجرّبه عملياً: تستند هذه المراجعة إلى المستودع والوثائق والموقع."
+          }
         ]
       },
       "getIt": {
@@ -2482,6 +2973,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 بنظام 64 بت (مثبّت، نحو 420 MB)؛ macOS 14 أو أحدث على Apple silicon (DMG، نحو 640 MB)؛ Linux x86_64 (أرشيف tarball، نحو 810 MB). خادم النماذج المحلي اختياري."
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Row-Bot",
+        "content": [
+          "**الترتيب حسب [البدء السريع في README](https://github.com/siddsachar/row-bot#quick-start).**"
+        ],
+        "numberedItems": [
+          "التثبيت: شغّل مثبّت Windows، أو اسحب تطبيق macOS إلى Applications، أو نفّذ على Linux الأمر `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash`.",
+          "افتح Row-Bot وأجب عن \"How should Row-Bot think?\" باختيار نموذج محلي أو اشتراك أو مفتاح API أو نماذج OpenRouter المجانية.",
+          "انتظر اختبار النموذج القصير، ويصبح اختيارك هو الافتراضي.",
+          "ابدأ محادثة واطلب مهمة.",
+          "أضف عبر Setup Center المعرفة وسير العمل والتطبيقات والصوت."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "نظرة سريعة",
@@ -2492,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Row-Bot": "5.5.1 (صدر في 16 ديسمبر 2026)"
+            "Row-Bot": "5.5.2 (صدر في 16 ديسمبر 2026)"
           },
           {
             "البند": "آخر تحديث",
@@ -2520,6 +3025,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**Windows:** ‏10 أو 11 بنظام 64 بت، والمثبّت نحو 420 ميغابايت.",
+          "**macOS:** الإصدار 14 (Sonoma) أو أحدث على معالجات Apple، وملف DMG نحو 640 ميغابايت.",
+          "**Linux:** معمارية x86_64 مع glibc، ونحو 810 ميغابايت.",
+          "**النماذج المحلية:** اختيارية. يستطيع Row-Bot تنزيل نموذج يناسب بطاقة الرسوميات، ولا يذكر دليل التثبيت حداً أدنى للذاكرة."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "ماذا يفعل Row-Bot",
@@ -2535,7 +3050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "النماذج والمزوّدون: محلية أو مستضافة",
         "content": [
           "**عند أول تشغيل يسأل Row-Bot بماذا يفكر: بنموذج على هذا الحاسوب أو باشتراك أو بمفتاح API أو بنماذج OpenRouter المجانية.** ويصبح اختيارك النموذج الافتراضي.",
-          "يذكر README كلًّا من Ollama وLM Studio وvLLM وllama.cpp كخوادم محلية، ونموذجًا ينزّله Row-Bot ليناسب بطاقة الرسوميات. لم تختبر PromptQuorum أيًّا منها."
+          "يذكر README كلًّا من Ollama وLM Studio وvLLM وllama.cpp كخوادم محلية، ونموذجًا ينزّله Row-Bot ليناسب بطاقة الرسوميات."
         ],
         "columns": [
           "الإعداد",
@@ -2568,11 +3083,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**إعداد عرض.** \"Create a six-slide pitch deck for my startup\".",
+          "**مراجعة الشيفرة.** \"Review this repo and suggest the highest-risk issues\".",
+          "**حفظ معلومة.** \"Remember that my mom’s birthday is March 15\".",
+          "**مراقبة صفحة.** ينبهك `/watch` عند تغيّر صفحة أو أمر أو سؤال."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يوصف Row-Bot بأنه محلي أولًا، ولا يعني ذلك بحسب الوثائق أن كل ميزة تعمل دون اتصال.** لم تفحص PromptQuorum حركة الشبكة."
+          "**يوصف Row-Bot بأنه محلي أولًا، ولا يعني ذلك بحسب الوثائق أن كل ميزة تعمل دون اتصال.**"
         ],
         "items": [
           "يقول README إن المحادثات والذاكرة والإعدادات تبقى على جهازك وإن الطلبات تذهب فقط إلى المزوّد أو نقطة النهاية التي تختارها.",
@@ -2580,6 +3105,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تقول صفحة الخصوصية إن النماذج المستضافة والبحث في الويب وإجراءات المتصفح وأدوات الحسابات والقنوات وخوادم MCP والإضافات والصوت السحابي قد ترسل بيانات إلى الخارج عند استخدامها.",
           "يتحقق التطبيق من GitHub نحو مرة يوميًا بحثًا عن تحديثات وينزّل الملفات المتغيّرة ما لم توقف ذلك.",
           "لم يُعثر على عنوان شركة ولا سياسة خصوصية تذكر دولة، لذلك لا تُعرض دولة المقر."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**نموذج لا يدعم الأدوات.** توصي [صفحة استكشاف الأخطاء](https://row-bot.ai/docs/troubleshooting) بنموذج يدعم الأدوات لسير العمل والتصاميم ومجلدات الشيفرة.",
+          "**سياق صغير.** تحتاج نقاط الاتصال المحلية إلى مساحة للتعليمات ومخططات الأدوات.",
+          "**نموذج بحالة \"Unavailable\".** إعادة ربط مزوّده تحل المشكلة غالباً.",
+          "**توقف أمر على macOS.** أول وصول إلى Documents ينتظر إذنك."
         ]
       },
       "vsAlternatives": {
@@ -2639,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Row-Bot من يريد مساعدًا مفتوح المصدر يحتفظ بالذاكرة وسير العمل على حاسوبه ويمكنه استخدام Ollama أو خادم محلي آخر.",
-          "التحفظات: مشروع كبير سريع التغيّر يطوّره مطوّر واحد، وإحصاءات التثبيت مفعّلة افتراضيًا، ولم تختبره PromptQuorum."
+          "التحفظات: مشروع كبير سريع التغيّر يطوّره مطوّر واحد، وإحصاءات التثبيت مفعّلة افتراضيًا."
         ]
       },
       "sources": {
@@ -2647,7 +3182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README والترخيص.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — الإصدار 5.5.1 والمثبّتات.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — الإصدار 5.5.2 والمثبّتات.",
           "[row-bot.ai](https://row-bot.ai) — موقع المنتج.",
           "[الخصوصية والأمان](https://row-bot.ai/docs/privacy-safety/) — الاتصالات الخارجية.",
           "[التوثيق](https://row-bot.ai/docs/) — الإعداد والنماذج."
@@ -2663,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2671,11 +3206,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/row-bot-review-hero-ko.webp",
-    "title": "Row-Bot 리뷰: 로컬 우선 AI 어시스턴트",
-    "seoTitle": "Row-Bot 리뷰: 로컬 우선 데스크톱 AI 어시스턴트",
+    "title": "Row-Bot 리뷰: 로컬 기억 그래프를 갖춘 AI",
+    "seoTitle": "Row-Bot 리뷰: 기억을 로컬에 두는 AI 도우미",
     "intro": "Row-Bot(구 Thoth)은 대화, 기억, 워크플로를 내 컴퓨터에 보관하고 로컬 또는 호스팅 모델로 쓸 수 있는 무료 오픈소스 데스크톱 AI 어시스턴트입니다. 이 리뷰는 다운로드, 모델, 개인정보 보호, 대안을 다룹니다.",
-    "metaDescription": "Row-Bot은 Windows·macOS·Linux용 오픈소스 로컬 우선 AI 어시스턴트로 Ollama, LM Studio, 클라우드 키와 함께 씁니다. 다운로드, 개인정보, 모델을 정리했습니다.",
-    "twitterDescription": "Row-Bot 리뷰: 구 Thoth인 오픈소스 로컬 우선 AI 어시스턴트. 로컬 또는 클라우드 모델 사용. 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "구 Thoth인 Row-Bot은 지식 그래프를 내 컴퓨터에 두고 위험한 작업 전에 묻습니다. Ollama, LM Studio, 클라우드 키를 지원합니다.",
+    "twitterDescription": "구 Thoth: 로컬 기억 그래프, 위험 작업 승인, 로컬 또는 클라우드 모델을 지원하는 오픈소스 AI 도우미.",
     "audience": "내 컴퓨터에서 기억, 워크플로, 승인 기능을 갖춘 오픈소스 AI 어시스턴트를 쓰고 싶고, Ollama 같은 로컬 모델 서버와 함께 쓸 수 있는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2690,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Row-Bot은 대화, 기억, 워크플로를 내 컴퓨터에 보관하는 무료 오픈소스 데스크톱 AI 어시스턴트입니다.** Ollama 같은 로컬 모델 서버 또는 내 구독이나 키로 쓰는 호스팅 모델로 동작할 수 있습니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Row-Bot은 중요한 내용을 내 컴퓨터의 지식 그래프에 기억하고, README에 따르면 위험한 작업 전에는 먼저 묻습니다.** 무료 오픈소스 데스크톱 도우미로, Ollama 같은 로컬 모델 서버나 내 구독·키의 호스팅 모델로 동작합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Row-Bot은 AI 모델을 로컬에서 실행하나요?",
@@ -2713,8 +3248,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Row-Bot 설정 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "주요 기능",
@@ -2725,8 +3268,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "models-and-providers"
       },
       {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2770,6 +3321,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README에는 워크플로, 디자인, 코드 폴더, 음성, Telegram·Slack 같은 채널, 앱 커넥터가 나옵니다.",
           "README에 따르면 위험한 작업은 승인을 기다리며 활동 로그에 모든 작업이 기록됩니다.",
           "개발자는 개인이며, 프로젝트는 Row-Bot 이전에 Thoth라는 이름이었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2814,6 +3371,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Windows 10/11 64비트(설치 파일, 약 420 MB), Apple silicon의 macOS 14 이상(DMG, 약 640 MB), Linux x86_64(tarball, 약 810 MB). 로컬 모델 서버는 선택 사항입니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Row-Bot 설정 방법",
+        "content": [
+          "**순서는 [README 빠른 시작](https://github.com/siddsachar/row-bot#quick-start)을 따릅니다.**"
+        ],
+        "numberedItems": [
+          "설치: Windows는 설치 파일 실행, macOS는 앱을 응용 프로그램으로 이동, Linux는 `curl -fsSL https://raw.githubusercontent.com/siddsachar/row-bot/main/installer/install-linux.sh | bash` 실행.",
+          "Row-Bot을 열고 \"How should Row-Bot think?\"에서 로컬 모델, 구독, API 키, OpenRouter 무료 모델 중 고릅니다.",
+          "짧은 모델 테스트를 기다리면 선택한 것이 기본값이 됩니다.",
+          "대화를 시작해 작업을 요청합니다.",
+          "Setup Center에서 지식, 워크플로, 앱, 음성을 추가합니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -2824,7 +3395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Row-Bot": "5.5.1(2026년 12월 16일 출시)"
+            "Row-Bot": "5.5.2(2026년 12월 16일 출시)"
           },
           {
             "항목": "최근 업데이트",
@@ -2852,6 +3423,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**Windows:** 10 또는 11 64비트, 설치 파일 약 420MB.",
+          "**macOS:** 14(Sonoma) 이상의 Apple 실리콘, DMG 약 640MB.",
+          "**Linux:** glibc 기반 x86_64, 약 810MB.",
+          "**로컬 모델:** 선택 사항입니다. 그래픽카드에 맞는 모델을 내려받을 수 있으며, 설치 안내에는 RAM·VRAM 최소치가 없습니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-row-bot",
         "title": "Row-Bot이 하는 일",
@@ -2867,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "모델과 제공업체: 로컬 또는 호스팅",
         "content": [
           "**처음 실행하면 이 컴퓨터의 모델, 구독, API 키, OpenRouter 무료 모델 중 무엇으로 동작할지 묻습니다.** 선택한 것이 기본 모델이 됩니다.",
-          "README는 로컬 서버로 Ollama, LM Studio, vLLM, llama.cpp를, 그리고 그래픽카드에 맞춰 Row-Bot이 내려받는 모델을 언급합니다. PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다."
+          "README는 로컬 서버로 Ollama, LM Studio, vLLM, llama.cpp를, 그리고 그래픽카드에 맞춰 Row-Bot이 내려받는 모델을 언급합니다."
         ],
         "columns": [
           "설정",
@@ -2900,11 +3481,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**발표 자료 만들기.** \"Create a six-slide pitch deck for my startup\".",
+          "**코드 검토.** \"Review this repo and suggest the highest-risk issues\".",
+          "**사실 기억시키기.** \"Remember that my mom’s birthday is March 15\".",
+          "**페이지 감시.** `/watch`는 페이지, 명령, 질문의 변화를 알립니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**Row-Bot은 로컬 우선으로 설명되지만, 문서에 따르면 모든 기능이 오프라인으로 동작한다는 뜻은 아닙니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**Row-Bot은 로컬 우선으로 설명되지만, 문서에 따르면 모든 기능이 오프라인으로 동작한다는 뜻은 아닙니다.**"
         ],
         "items": [
           "README에 따르면 대화, 기억, 설정은 내 기기에 남고 호출은 내가 고른 제공업체나 엔드포인트로만 전송됩니다.",
@@ -2912,6 +3503,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개인정보 페이지에 따르면 호스팅 모델, 웹 검색, 브라우저 동작, 계정 도구, 채널, MCP 서버, 플러그인, 클라우드 음성은 사용할 때 데이터를 외부로 보낼 수 있습니다.",
           "앱은 하루 한 번쯤 GitHub에서 업데이트를 확인하고, 끄지 않는 한 변경된 파일을 내려받습니다.",
           "회사 주소나 국가를 명시한 개인정보 처리방침을 찾지 못해 본사 국가는 표시하지 않습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**도구를 지원하지 않는 모델.** [문제 해결 문서](https://row-bot.ai/docs/troubleshooting)는 워크플로·디자인·코드 폴더에 도구 지원 모델을 권합니다.",
+          "**너무 작은 컨텍스트.** 로컬·사용자 엔드포인트에는 지시문과 도구 스키마가 들어갈 공간이 필요합니다.",
+          "**\"Unavailable\" 모델.** 제공자를 다시 연결하면 대개 해결됩니다.",
+          "**macOS에서 명령이 멈춤.** 문서 폴더 첫 접근은 권한 확인을 기다립니다."
         ]
       },
       "vsAlternatives": {
@@ -2958,7 +3559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "브라우저에서 쓸 수 있나요?",
-            "a": "네. README는 Railway에서 돌리는 Row-Bot을 설명하며, 비용은 Railway가 직접 청구하고 보통 월 5~10달러입니다. 컨테이너 이미지를 실행하는 호스트면 어디든 가능합니다."
+            "a": "네. README는 Railway에서 돌리는 Row-Bot을 설명하며, 비용은 Railway가 직접 청구하고 보통 월 5~10달러입니다. 컨테이너 이미지를 실행하는 호스트면 어디든 가능합니다. 한국에서는 가격이 다를 수 있습니다."
           },
           {
             "q": "스스로 업데이트되나요?",
@@ -2971,7 +3572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Row-Bot은 기억과 워크플로를 내 컴퓨터에 두고 Ollama 같은 로컬 서버를 쓸 수 있는 오픈소스 어시스턴트를 원하는 분께 맞습니다.",
-          "유의할 점: 한 명의 개발자가 빠르게 키우는 큰 프로젝트이고, 설치 통계가 기본으로 켜져 있으며, PromptQuorum이 직접 테스트하지 않았습니다."
+          "유의할 점: 한 명의 개발자가 빠르게 키우는 큰 프로젝트이고, 설치 통계가 기본으로 켜져 있습니다."
         ]
       },
       "sources": {
@@ -2979,7 +3580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[GitHub](https://github.com/siddsachar/row-bot) — README와 라이선스.",
-          "[Releases](https://github.com/siddsachar/row-bot/releases) — 5.5.1 버전과 설치 파일.",
+          "[Releases](https://github.com/siddsachar/row-bot/releases) — 5.5.2 버전과 설치 파일.",
           "[row-bot.ai](https://row-bot.ai) — 제품 사이트.",
           "[개인정보 및 안전](https://row-bot.ai/docs/privacy-safety/) — 외부 호출.",
           "[문서](https://row-bot.ai/docs/) — 설정과 모델."
@@ -2994,5 +3595,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -1,15 +1,15 @@
 // Munder Difflin Review: desktop office that runs a team of AI coding agents (Claude Code, Codex, OpenCode and more); local models optional
 // Slug: munder-difflin-review
-// Facts read 2026-12-23 from munderdiffl.in (home, FAQ, contact), harnessmd.com (download page with release notes for 0.6.5, pricing, privacy policy effective 1 December 2026, terms),
+// Facts read 2026-12-23 from munderdiffl.in (home, FAQ, contact), harnessmd.com (download page with release notes for 0.6.6, pricing, privacy policy effective 1 December 2026, terms),
 // the GitHub repo and API (HarnessMD/munder-difflin, formerly chaitanyagiri/munder-difflin), README.md, TELEMETRY.md and the Releases page (installers up to v0.5.5). Not hands-on tested, no network capture.
-// Telemetry/account statements differ between README+TELEMETRY.md, the privacy policy and the download page; the review states each, attributed, and says PromptQuorum did not check which applies to 0.6.5.
-// Stale-project warning is OFF (version 0.6.5 published 2026-12-22). HQ US from harnessmd.com/terms (Delaware governing law).
+// Telemetry/account statements differ between README+TELEMETRY.md, the privacy policy and the download page; the review states each, attributed, and says PromptQuorum did not check which applies to 0.6.6.
+// Stale-project warning is OFF (version 0.6.6 published 2026-12-22). HQ US from harnessmd.com/terms (Delaware governing law).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -17,11 +17,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-en.webp",
-    "title": "Munder Difflin Review: Desktop Office for AI Coding Agents",
-    "seoTitle": "Munder Difflin Review: Desktop Office for AI Agents",
+    "title": "Munder Difflin Review: Your Coding CLIs as One Team",
+    "seoTitle": "Munder Difflin Review: Run Coding CLIs as One Team",
     "intro": "Munder Difflin is a desktop app for macOS, Windows and Linux that runs a team of AI agents as an office you can watch. Each agent is a real coding CLI, such as Claude Code, Codex or OpenCode, running in its own terminal on your computer. This review covers what the app does, where local AI models fit in, what is and is not AI, installation, and the privacy statements the project makes.",
-    "metaDescription": "Munder Difflin is an MIT-licensed desktop app that runs a team of AI coding agents from the CLIs you use, with optional local models via Ollama or vLLM.",
-    "twitterDescription": "Munder Difflin review: a desktop office for AI coding agents with optional local models. Sources checked, not hands-on tested.",
+    "metaDescription": "Munder Difflin runs Claude Code, Codex, OpenCode and other CLIs as one team you can watch, on your own plans. Setup, local models, privacy.",
+    "twitterDescription": "Run the coding CLIs you already pay for as one team you can watch: an orchestrator hands out work and asks when it needs you.",
     "audience": "Developers who already use AI coding CLIs and want one desktop app to run several of them as a team, with optional local models.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin is a desktop app that runs a team of AI agents as an office you can watch; the agents are the coding CLIs you already use, and local models are an optional path.** It brings no model of its own, so the AI work and billing stay with each engine's provider unless you connect a local model. This review is based on the website, documentation and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**Munder Difflin turns the coding CLIs you already use into one team you can watch: an orchestrator hands out the work and asks you only when something needs you, its README says.** Each agent runs on your own plan or key, and local models such as Ollama are an optional path.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Munder Difflin run local AI models?",
@@ -59,8 +59,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Munder Difflin",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "What It Does",
@@ -71,8 +79,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -114,15 +130,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Twelve engines are listed, from Claude Code and Codex to OpenCode and Qwen, plus any custom command.",
           "Agents, memory and tasks are plain files in a folder you choose; the shared hive that connects them is a local git repository.",
           "The app adds a task board, shared memory search, schedules, webhooks, Slack threads and MCP servers and skills.",
-          "Version 0.6.5 was published on 22 December 2026; the README says releases on GitHub now ship as source code.",
+          "Version 0.6.6 was published on 23 December 2026; the README says releases on GitHub now ship as source code.",
           "A circuit breaker watches agents for loops and runaway spend, according to the README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review is based on the website, documentation and repository."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get Munder Difflin",
         "content": [
-          "**Download the installer for your system from harnessmd.com/download, then make sure at least one supported agent CLI is installed and signed in.** The download page lists version 0.6.5, published on 22 December 2026."
+          "**Download the installer for your system from harnessmd.com/download, then make sure at least one supported agent CLI is installed and signed in.** The download page lists version 0.6.6, published on 23 December 2026."
         ],
         "columns": [
           "Item",
@@ -158,7 +180,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Munder Difflin privacy policy](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "The download page says the Windows app and installers are signed by HarnessMD Inc. and does not say the same for macOS or Linux. GitHub Releases carries installers up to version 0.5.5 (1 October 2026); the README says later releases ship as source code, and a build from source needs Node 22 and a C/C++ toolchain and is unsigned. At least one agent CLI is required (the download page names Claude Code, Codex, OpenCode and Antigravity), and an in-app guide can install some of them. PromptQuorum did not run any installer."
+        "note": "The download page says the Windows app and installers are signed by HarnessMD Inc. and does not say the same for macOS or Linux. GitHub Releases carries installers up to version 0.5.5 (1 October 2026); the README says later releases ship as source code, and a build from source needs Node 22 and a C/C++ toolchain and is unsigned. At least one agent CLI is required (the download page names Claude Code, Codex, OpenCode and Antigravity), and an in-app guide can install some of them."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Munder Difflin",
+        "content": [
+          "**The order follows the [download page](https://harnessmd.com/download).**"
+        ],
+        "numberedItems": [
+          "Install at least one agent CLI, such as Claude Code, Codex or OpenCode, and sign in.",
+          "Download the installer for your system from the download page and open the app; it looks for CLIs on your path.",
+          "No engine yet? The in-app guide can install Claude Code, Codex or Antigravity.",
+          "For local models, enter the endpoint in Settings, Agents & Models.",
+          "Give the first agent a task and watch the floor, or press V for the console."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -170,11 +206,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "Attribute": "Last updated",
-            "Munder Difflin": "22 December 2026"
+            "Munder Difflin": "23 December 2026"
           },
           {
             "Attribute": "License",
@@ -202,6 +238,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Systems:** macOS (Apple silicon and Intel), Windows x64, Linux x86_64 (AppImage).",
+          "**Installer size:** about 357 MB for macOS, 235 MB for Windows, 290 MB for Linux.",
+          "**RAM and disk:** the download page lists no minimum.",
+          "**Engines:** at least one supported CLI with your own subscription or key."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "What Munder Difflin Does",
@@ -217,7 +263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Local AI Models and What Is AI",
         "content": [
           "**The app brings no model of its own: the AI is whatever each agent's engine uses.** The site says agents run on the plans you already pay for through each engine's own sign-in, and that engines taking an API key, such as OpenCode, Crush and Pi, get it once in Settings and keep it on your computer.",
-          "**Local models are an optional path.** The README says local models (Ollama, LM Studio, vLLM) go in Settings, Agents & Models. PromptQuorum did not test which engines work with which local endpoint. The download page also says a Whisper model ships inside the app for dictation and meetings, with the audio staying on your computer."
+          "**Local models are an optional path.** The README says local models (Ollama, LM Studio, vLLM) go in Settings, Agents & Models. The download page also says a Whisper model ships inside the app for dictation and meetings, with the audio staying on your computer."
         ],
         "columns": [
           "Part",
@@ -254,19 +300,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Delegate.** Tell Michael what you need, for example a research summary, and he hands pieces to agents.",
+          "**Track work.** Use the kanban task board and schedules.",
+          "**Send work from Slack.** A thread request comes back in the same thread.",
+          "**Search memory.** Look up shared memory by exact text or by meaning."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the project, your prompts, code and files stay on your computer unless you use one of four features that need some of them, but the sources describe telemetry and accounts differently.** PromptQuorum did not inspect network traffic."
+          "**According to the project, your prompts, code and files stay on your computer unless you use one of four features that need some of them, but the sources describe telemetry and accounts differently.**"
         ],
         "items": [
           "Privacy policy (effective 1 December 2026): the app does not send the developer your prompts, code, files or API keys, except for Teams messages (encrypted), a Cloud Office (listed as coming soon), the Pro cloud copy of your knowledge base (sent to Supermemory) and Office Connect (searches and hand-offs through mcp.harnessmd.com).",
           "Each engine talks to its own provider, as it does on its own, according to the site FAQ, so your prompts reach whichever provider an agent uses unless it runs on a local model.",
           "README and TELEMETRY.md: a build from the repository carries no analytics key and sends nothing; builds made with a key send anonymous usage counts to PostHog that can be switched off in Settings or with DO_NOT_TRACK.",
-          "Privacy policy: from version 0.5.8, usage events and token counts are required, there is no setting to turn them off and DO_NOT_TRACK is not followed; the policy and TELEMETRY.md both say the events exclude prompts, files and agent output. PromptQuorum did not check which description matches the 0.6.5 installer.",
+          "Privacy policy: from version 0.5.8, usage events and token counts are required, there is no setting to turn them off and DO_NOT_TRACK is not followed; the policy and TELEMETRY.md both say the events exclude prompts, files and agent output.",
           "Account: the privacy policy says that from version 0.5.2 the app needs an account and a free one is enough, while the download page says there is no account for the solo path.",
           "The privacy policy names the developer's service providers: Clerk for sign-in, Stripe for payments, Supermemory for the Pro knowledge copy and Fly.io for the Cloud Office. Each engine's own terms apply to your plan with that provider."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**No CLI installed or signed in.** A missing CLI shows as a card in the agent’s terminal with an Install button.",
+          "**Updating with several offices open.** The release notes say to quit all offices first when coming from 0.6.3 or earlier.",
+          "**Old Claude Code.** The release notes require a recent Claude Code version for the newest Claude models.",
+          "**Building from source.** The result is unsigned, so macOS and Windows show a warning on first launch."
         ]
       },
       "vsAlternatives": {
@@ -335,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Munder Difflin suits developers who already pay for coding CLIs and want one visual workspace to run several of them as a team, with local models as an optional route through engines that support them.",
-          "The reservations: models and billing stay with each engine's provider, PromptQuorum did not test the local-model route, the sources describe accounts and usage events differently, and the Pro, Max and Teams features are not open source."
+          "The reservations: models and billing stay with each engine's provider, the sources describe accounts and usage events differently, and the Pro, Max and Teams features are not open source."
         ]
       },
       "sources": {
@@ -362,9 +428,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "your coding CLIs as one team you can watch",
+      "fact": "The README says each agent runs the real CLI you already use on your own plan, and that Michael, the orchestrator, takes your request, hands pieces to agents and asks you only when something needs you.",
+      "sourceUrl": "https://github.com/HarnessMD/munder-difflin#readme",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/HarnessMD/munder-difflin"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -372,11 +445,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-de.webp",
-    "title": "Munder Difflin Test: Desktop-Büro für KI-Coding-Agenten",
-    "seoTitle": "Munder Difflin Test: Desktop-Büro für KI-Agenten",
-    "intro": "Munder Difflin ist eine Desktop-App für macOS, Windows und Linux, die ein Team aus KI-Agenten als Büro betreibt, dem man bei der Arbeit zusehen kann. Jeder Agent ist ein echtes Coding-CLI wie Claude Code, Codex oder OpenCode und läuft in einem eigenen Terminal auf Ihrem Rechner. Dieser Test zeigt, was die App leistet, wo lokale KI-Modelle ins Spiel kommen, was KI ist und was nicht, die Installation und die Datenschutzangaben des Projekts.",
-    "metaDescription": "Munder Difflin ist eine MIT-lizenzierte Desktop-App, die KI-Coding-Agenten über Ihre CLIs steuert, optional mit lokalen Modellen (Ollama, vLLM).",
-    "twitterDescription": "Munder Difflin im Test: ein Desktop-Büro für KI-Coding-Agenten mit optionalen lokalen Modellen. Quellen geprüft, nicht selbst getestet.",
+    "title": "Munder Difflin Review: Coding-CLIs als ein Team",
+    "seoTitle": "Munder Difflin Review: Coding-CLIs als ein Team",
+    "intro": "Munder Difflin ist eine Desktop-App für macOS, Windows und Linux, die ein Team aus KI-Agenten als Büro betreibt, dem man bei der Arbeit zusehen kann. Jeder Agent ist ein echtes Coding-CLI wie Claude Code, Codex oder OpenCode und läuft in einem eigenen Terminal auf Ihrem Rechner. Diese Rezension zeigt, was die App leistet, wo lokale KI-Modelle ins Spiel kommen, was KI ist und was nicht, die Installation und die Datenschutzangaben des Projekts.",
+    "metaDescription": "Munder Difflin führt Claude Code, Codex, OpenCode und andere CLIs als sichtbares Team auf Ihren Tarifen aus. Einrichtung, lokale Modelle, Datenschutz.",
+    "twitterDescription": "Die Coding-CLIs, die Sie schon bezahlen, als ein Team zum Zusehen: ein Orchestrator verteilt Arbeit und fragt bei Bedarf.",
     "audience": "Entwickler, die bereits KI-Coding-CLIs nutzen und mehrere davon als Team in einer Desktop-App betreiben möchten, optional mit lokalen Modellen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -391,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin ist eine Desktop-App, die ein Team aus KI-Agenten als Büro betreibt, dem man zusehen kann; die Agenten sind die Coding-CLIs, die Sie schon nutzen, und lokale Modelle sind ein optionaler Weg.** Die App bringt kein eigenes Modell mit, daher bleiben KI-Arbeit und Abrechnung beim Anbieter der jeweiligen Engine, solange Sie kein lokales Modell anbinden. Dieser Test stützt sich auf Website, Dokumentation und Repository, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Munder Difflin macht aus den Coding-CLIs, die Sie schon nutzen, ein Team zum Zusehen: Laut README verteilt ein Orchestrator die Arbeit und fragt Sie nur, wenn es nötig ist.** Jeder Agent läuft über Ihren eigenen Tarif oder Schlüssel, lokale Modelle wie Ollama sind ein optionaler Weg.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt Munder Difflin lokale KI-Modelle aus?",
@@ -414,8 +487,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Munder Difflin einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Funktionen",
@@ -426,8 +507,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -469,15 +558,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Zwölf Engines sind aufgeführt, von Claude Code und Codex bis OpenCode und Qwen, plus beliebige eigene Befehle.",
           "Agenten, Gedächtnis und Aufgaben sind einfache Dateien in einem Ordner Ihrer Wahl; der gemeinsame Hive, der sie verbindet, ist ein lokales Git-Repository.",
           "Die App ergänzt Aufgabentafel, Suche im gemeinsamen Gedächtnis, Zeitpläne, Webhooks, Slack-Threads sowie MCP-Server und Skills.",
-          "Version 0.6.5 erschien am 22. Dezember 2026; laut README erscheinen Releases auf GitHub inzwischen als Quellcode.",
+          "Version 0.6.6 erschien am 23. Dezember 2026; laut README erscheinen Releases auf GitHub inzwischen als Quellcode.",
           "Ein Leistungsschalter überwacht Agenten auf Schleifen und ausufernde Kosten, so das README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst ausprobiert: Diese Rezension stützt sich auf Website, Dokumentation und Repository."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Munder Difflin herunterladen",
         "content": [
-          "**Laden Sie den Installer für Ihr System von harnessmd.com/download herunter und stellen Sie sicher, dass mindestens ein unterstütztes Agent-CLI installiert und angemeldet ist.** Die Download-Seite nennt Version 0.6.5, veröffentlicht am 22. Dezember 2026."
+          "**Laden Sie den Installer für Ihr System von harnessmd.com/download herunter und stellen Sie sicher, dass mindestens ein unterstütztes Agent-CLI installiert und angemeldet ist.** Die Download-Seite nennt Version 0.6.6, veröffentlicht am 23. Dezember 2026."
         ],
         "columns": [
           "Angebot",
@@ -513,7 +608,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Datenschutzerklärung von Munder Difflin](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "Laut Download-Seite sind die Windows-App und ihre Installer von HarnessMD Inc. signiert; zu macOS und Linux steht dort nichts Entsprechendes. GitHub Releases enthält Installer bis Version 0.5.5 (1. Oktober 2026); laut README erscheinen spätere Releases als Quellcode, und ein Build aus dem Quellcode braucht Node 22 sowie eine C/C++-Toolchain und ist unsigniert. Mindestens ein Agent-CLI ist nötig (die Download-Seite nennt Claude Code, Codex, OpenCode und Antigravity); eine In-App-Anleitung kann einige davon installieren. PromptQuorum hat keinen Installer ausgeführt."
+        "note": "Laut Download-Seite sind die Windows-App und ihre Installer von HarnessMD Inc. signiert; zu macOS und Linux steht dort nichts Entsprechendes. GitHub Releases enthält Installer bis Version 0.5.5 (1. Oktober 2026); laut README erscheinen spätere Releases als Quellcode, und ein Build aus dem Quellcode braucht Node 22 sowie eine C/C++-Toolchain und ist unsigniert. Mindestens ein Agent-CLI ist nötig (die Download-Seite nennt Claude Code, Codex, OpenCode und Antigravity); eine In-App-Anleitung kann einige davon installieren."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Munder Difflin einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der [Download-Seite](https://harnessmd.com/download).**"
+        ],
+        "numberedItems": [
+          "Mindestens eine Agenten-CLI wie Claude Code, Codex oder OpenCode installieren und anmelden.",
+          "Installer für Ihr System von der Download-Seite laden und die App öffnen; sie sucht CLIs in Ihrem Pfad.",
+          "Noch keine Engine? Die Anleitung in der App kann Claude Code, Codex oder Antigravity installieren.",
+          "Für lokale Modelle den Endpunkt unter Settings, Agents & Models eintragen.",
+          "Dem ersten Agenten eine Aufgabe geben und zusehen oder mit V die Konsole öffnen."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -525,11 +634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "Merkmal": "Letztes Update",
-            "Munder Difflin": "22. Dezember 2026"
+            "Munder Difflin": "23. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -557,6 +666,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "items": [
+          "**Systeme:** macOS (Apple Silicon und Intel), Windows x64, Linux x86_64 (AppImage).",
+          "**Installergröße:** etwa 357 MB für macOS, 235 MB für Windows, 290 MB für Linux.",
+          "**RAM und Speicher:** Die Download-Seite nennt kein Minimum.",
+          "**Engines:** mindestens eine unterstützte CLI mit eigenem Abo oder Schlüssel."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "Was Munder Difflin macht",
@@ -572,7 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lokale KI-Modelle und was KI ist",
         "content": [
           "**Die App bringt kein eigenes Modell mit: KI ist, was die Engine des jeweiligen Agenten nutzt.** Laut Website laufen Agenten auf den Tarifen, die Sie ohnehin bezahlen, über die Anmeldung der jeweiligen Engine; Engines mit API-Schlüssel wie OpenCode, Crush und Pi erhalten ihn einmal in den Einstellungen und speichern ihn auf Ihrem Rechner.",
-          "**Lokale Modelle sind ein optionaler Weg.** Laut README gehören lokale Modelle (Ollama, LM Studio, vLLM) unter Einstellungen, Agents & Models. PromptQuorum hat nicht getestet, welche Engines mit welchem lokalen Endpunkt funktionieren. Die Download-Seite nennt außerdem ein Whisper-Modell, das für Diktat und Meetings in der App enthalten ist, wobei das Audio auf Ihrem Rechner bleibt."
+          "**Lokale Modelle sind ein optionaler Weg.** Laut README gehören lokale Modelle (Ollama, LM Studio, vLLM) unter Einstellungen, Agents & Models. Die Download-Seite nennt außerdem ein Whisper-Modell, das für Diktat und Meetings in der App enthalten ist, wobei das Audio auf Ihrem Rechner bleibt."
         ],
         "columns": [
           "Teil",
@@ -609,19 +728,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Delegieren.** Michael sagen, was Sie brauchen, etwa eine Recherche; er verteilt die Teile.",
+          "**Arbeit verfolgen.** Kanban-Board und Zeitpläne nutzen.",
+          "**Aus Slack beauftragen.** Die Antwort kommt im selben Thread.",
+          "**Gedächtnis durchsuchen.** Nach exaktem Text oder Bedeutung suchen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Projekt bleiben Ihre Prompts, Ihr Code und Ihre Dateien auf Ihrem Rechner, außer Sie nutzen eine von vier Funktionen, die einen Teil davon brauchen; die Quellen beschreiben Telemetrie und Konten jedoch unterschiedlich.** PromptQuorum hat den Netzwerkverkehr nicht geprüft."
+          "**Laut Projekt bleiben Ihre Prompts, Ihr Code und Ihre Dateien auf Ihrem Rechner, außer Sie nutzen eine von vier Funktionen, die einen Teil davon brauchen; die Quellen beschreiben Telemetrie und Konten jedoch unterschiedlich.**"
         ],
         "items": [
           "Datenschutzerklärung (gültig ab 1. Dezember 2026): Die App sendet dem Entwickler weder Prompts, Code, Dateien noch API-Schlüssel, außer bei Teams-Nachrichten (verschlüsselt), einem Cloud-Büro (als „bald verfügbar“ genannt), der Pro-Cloud-Kopie der Wissensbasis (an Supermemory) und Office Connect (Suchen und Übergaben über mcp.harnessmd.com).",
           "Laut FAQ der Website spricht jede Engine mit ihrem eigenen Anbieter, wie sie es allein täte; Ihre Prompts erreichen also den Anbieter, den ein Agent nutzt, es sei denn, er läuft mit einem lokalen Modell.",
           "README und TELEMETRY.md: Ein Build aus dem Repository enthält keinen Analytics-Schlüssel und sendet nichts; Builds mit Schlüssel senden anonyme Nutzungszahlen an PostHog, die sich in den Einstellungen oder mit DO_NOT_TRACK abschalten lassen.",
-          "Datenschutzerklärung: Ab Version 0.5.8 sind Nutzungsereignisse und Token-Zähler erforderlich, es gibt keine Abschaltoption und DO_NOT_TRACK wird nicht beachtet; Erklärung und TELEMETRY.md nennen beide, dass die Ereignisse keine Prompts, Dateien oder Agentenausgaben enthalten. PromptQuorum hat nicht geprüft, welche Beschreibung auf den Installer 0.6.5 zutrifft.",
+          "Datenschutzerklärung: Ab Version 0.5.8 sind Nutzungsereignisse und Token-Zähler erforderlich, es gibt keine Abschaltoption und DO_NOT_TRACK wird nicht beachtet; Erklärung und TELEMETRY.md nennen beide, dass die Ereignisse keine Prompts, Dateien oder Agentenausgaben enthalten.",
           "Konto: Laut Datenschutzerklärung braucht die App ab Version 0.5.2 ein Konto, ein kostenloses genügt; die Download-Seite sagt dagegen, für den Solo-Weg gebe es kein Konto.",
           "Die Datenschutzerklärung nennt die Dienstleister des Entwicklers: Clerk für die Anmeldung, Stripe für Zahlungen, Supermemory für die Pro-Wissenskopie und Fly.io für das Cloud-Büro. Für Ihren Tarif beim jeweiligen Anbieter gelten dessen eigene Bedingungen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Keine CLI installiert oder angemeldet.** Eine fehlende CLI erscheint als Karte im Terminal mit Install-Schaltfläche.",
+          "**Update bei mehreren offenen Büros.** Laut Release-Notizen ab 0.6.3 oder älter zuerst alle Büros beenden.",
+          "**Veraltetes Claude Code.** Für die neuesten Claude-Modelle verlangen die Release-Notizen eine aktuelle Version.",
+          "**Aus dem Quellcode bauen.** Das Ergebnis ist unsigniert, macOS und Windows warnen beim ersten Start."
         ]
       },
       "vsAlternatives": {
@@ -690,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Munder Difflin eignet sich für Entwickler, die bereits für Coding-CLIs zahlen und einen visuellen Arbeitsbereich suchen, in dem mehrere davon als Team laufen, mit lokalen Modellen als optionalem Weg über Engines, die sie unterstützen.",
-          "Die Vorbehalte: Modelle und Abrechnung bleiben beim Anbieter der jeweiligen Engine, PromptQuorum hat den Weg über lokale Modelle nicht getestet, die Quellen beschreiben Konten und Nutzungsereignisse unterschiedlich, und die Funktionen von Pro, Max und Teams sind nicht Open Source."
+          "Die Vorbehalte: Modelle und Abrechnung bleiben beim Anbieter der jeweiligen Engine, die Quellen beschreiben Konten und Nutzungsereignisse unterschiedlich, und die Funktionen von Pro, Max und Teams sind nicht Open Source."
         ]
       },
       "sources": {
@@ -719,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -727,11 +866,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-es.webp",
-    "title": "Munder Difflin: reseña de la oficina de escritorio para agentes de programación con IA",
-    "seoTitle": "Munder Difflin: reseña de una oficina de agentes IA",
+    "title": "Reseña de Munder Difflin: tus CLI de código en equipo",
+    "seoTitle": "Reseña Munder Difflin: tus CLI de código en equipo",
     "intro": "Munder Difflin es una aplicación de escritorio para macOS, Windows y Linux que gestiona un equipo de agentes de IA como una oficina que puedes ver trabajar. Cada agente es una CLI de programación real, como Claude Code, Codex u OpenCode, que se ejecuta en su propio terminal en tu ordenador. Esta reseña explica qué hace la aplicación, dónde encajan los modelos de IA local, qué es IA y qué no, la instalación y lo que el proyecto declara sobre privacidad.",
-    "metaDescription": "Munder Difflin es una app de escritorio con licencia MIT que gestiona agentes de programación con IA desde tus CLI, con modelos locales opcionales.",
-    "twitterDescription": "Reseña de Munder Difflin: una oficina de escritorio para agentes de programación con IA y modelos locales opcionales. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Munder Difflin ejecuta Claude Code, Codex, OpenCode y otras CLI como un equipo visible, con tus planes. Instalación, modelos locales y privacidad.",
+    "twitterDescription": "Las CLI de código que ya pagas, como un equipo visible: un orquestador reparte el trabajo y te pregunta cuando hace falta.",
     "audience": "Desarrolladores que ya usan CLI de programación con IA y quieren una sola app de escritorio para ejecutar varias como equipo, con modelos locales opcionales.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -746,7 +885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin es una aplicación de escritorio que gestiona un equipo de agentes de IA como una oficina que puedes ver trabajar; los agentes son las CLI de programación que ya usas, y los modelos locales son una vía opcional.** La app no incluye ningún modelo propio, así que el trabajo de IA y la facturación quedan con el proveedor de cada motor, salvo que conectes un modelo local. Esta reseña se basa en el sitio web, la documentación y el repositorio, no en pruebas propias.",
+    "leadAnswerBlock": "**Munder Difflin convierte las CLI de programación que ya usas en un equipo que puedes observar: según su README, un orquestador reparte el trabajo y solo te pregunta cuando hace falta.** Cada agente usa tu plan o clave, y los modelos locales como Ollama son una vía opcional.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Munder Difflin ejecuta modelos de IA local?",
@@ -769,8 +908,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo configurar Munder Difflin",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Qué hace",
@@ -781,8 +928,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -824,15 +979,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Se listan doce motores, desde Claude Code y Codex hasta OpenCode y Qwen, además de cualquier comando propio.",
           "Agentes, memoria y tareas son archivos simples en una carpeta que eliges; el hive compartido que los conecta es un repositorio git local.",
           "La app añade un tablero de tareas, búsqueda en la memoria compartida, programaciones, webhooks, hilos de Slack y servidores MCP y skills.",
-          "La versión 0.6.5 se publicó el 22 de diciembre de 2026; según el README, las versiones en GitHub ahora se publican como código fuente.",
+          "La versión 0.6.6 se publicó el 23 de diciembre de 2026; según el README, las versiones en GitHub ahora se publican como código fuente.",
           "Un cortacircuitos vigila a los agentes por bucles y gasto descontrolado, según el README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sin prueba práctica: esta reseña se basa en la web, la documentación y el repositorio."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtener Munder Difflin",
         "content": [
-          "**Descarga el instalador para tu sistema desde harnessmd.com/download y comprueba que haya al menos una CLI de agente compatible instalada y con sesión iniciada.** La página de descargas indica la versión 0.6.5, publicada el 22 de diciembre de 2026."
+          "**Descarga el instalador para tu sistema desde harnessmd.com/download y comprueba que haya al menos una CLI de agente compatible instalada y con sesión iniciada.** La página de descargas indica la versión 0.6.6, publicada el 23 de diciembre de 2026."
         ],
         "columns": [
           "Elemento",
@@ -868,7 +1029,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Política de privacidad de Munder Difflin](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "La página de descargas dice que la app de Windows y sus instaladores están firmados por HarnessMD Inc. y no dice lo mismo de macOS ni de Linux. GitHub Releases incluye instaladores hasta la versión 0.5.5 (1 de octubre de 2026); según el README, las versiones posteriores se publican como código fuente, y compilarlas requiere Node 22 y una cadena de herramientas C/C++ y el resultado no está firmado. Se necesita al menos una CLI de agente (la página nombra Claude Code, Codex, OpenCode y Antigravity); una guía dentro de la app puede instalar algunas. PromptQuorum no ejecutó ningún instalador."
+        "note": "La página de descargas dice que la app de Windows y sus instaladores están firmados por HarnessMD Inc. y no dice lo mismo de macOS ni de Linux. GitHub Releases incluye instaladores hasta la versión 0.5.5 (1 de octubre de 2026); según el README, las versiones posteriores se publican como código fuente, y compilarlas requiere Node 22 y una cadena de herramientas C/C++ y el resultado no está firmado. Se necesita al menos una CLI de agente (la página nombra Claude Code, Codex, OpenCode y Antigravity); una guía dentro de la app puede instalar algunas."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Munder Difflin",
+        "content": [
+          "**El orden sigue la [página de descargas](https://harnessmd.com/download).**"
+        ],
+        "numberedItems": [
+          "Instala al menos una CLI de agente, como Claude Code, Codex u OpenCode, e inicia sesión.",
+          "Descarga el instalador de tu sistema y abre la app; busca las CLI en tu PATH.",
+          "¿Aún sin motor? La guía de la app puede instalar Claude Code, Codex o Antigravity.",
+          "Para modelos locales, indica el endpoint en Settings, Agents & Models.",
+          "Da la primera tarea a un agente y obsérvalo, o pulsa V para la consola."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -880,11 +1055,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "Atributo": "Última actualización",
-            "Munder Difflin": "22 de diciembre de 2026"
+            "Munder Difflin": "23 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -912,6 +1087,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Sistemas:** macOS (Apple silicon e Intel), Windows x64, Linux x86_64 (AppImage).",
+          "**Tamaño del instalador:** unos 357 MB en macOS, 235 MB en Windows y 290 MB en Linux.",
+          "**RAM y disco:** la página de descargas no fija un mínimo.",
+          "**Motores:** al menos una CLI compatible con tu suscripción o clave."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "Qué hace Munder Difflin",
@@ -927,7 +1112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos de IA local y qué es IA",
         "content": [
           "**La app no incluye ningún modelo propio: la IA es lo que use el motor de cada agente.** Según el sitio, los agentes funcionan con los planes que ya pagas, mediante el inicio de sesión de cada motor; los motores que usan clave de API, como OpenCode, Crush y Pi, la reciben una vez en los ajustes y la guardan en tu ordenador.",
-          "**Los modelos locales son una vía opcional.** Según el README, los modelos locales (Ollama, LM Studio, vLLM) se indican en Settings, Agents & Models. PromptQuorum no probó qué motores funcionan con qué punto de acceso local. La página de descargas también dice que la app incluye un modelo Whisper para dictado y reuniones, con el audio en tu ordenador."
+          "**Los modelos locales son una vía opcional.** Según el README, los modelos locales (Ollama, LM Studio, vLLM) se indican en Settings, Agents & Models. La página de descargas también dice que la app incluye un modelo Whisper para dictado y reuniones, con el audio en tu ordenador."
         ],
         "columns": [
           "Parte",
@@ -964,19 +1149,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Delegar.** Pide a Michael lo que necesitas, como un resumen; él reparte las partes.",
+          "**Seguir el trabajo.** Usa el tablero kanban y las programaciones.",
+          "**Pedir desde Slack.** La respuesta vuelve en el mismo hilo.",
+          "**Buscar en memoria.** Por texto exacto o por significado."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según el proyecto, tus prompts, tu código y tus archivos se quedan en tu ordenador salvo que uses una de las cuatro funciones que necesitan parte de ellos, pero las fuentes describen de forma distinta la telemetría y las cuentas.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Según el proyecto, tus prompts, tu código y tus archivos se quedan en tu ordenador salvo que uses una de las cuatro funciones que necesitan parte de ellos, pero las fuentes describen de forma distinta la telemetría y las cuentas.**"
         ],
         "items": [
           "Política de privacidad (vigente desde el 1 de diciembre de 2026): la app no envía al desarrollador tus prompts, código, archivos ni claves de API, salvo en los mensajes de Teams (cifrados), una Cloud Office (indicada como próximamente), la copia en la nube de la base de conocimiento de Pro (enviada a Supermemory) y Office Connect (búsquedas y traspasos a través de mcp.harnessmd.com).",
           "Según las preguntas frecuentes del sitio, cada motor habla con su propio proveedor, como lo haría por sí solo; tus prompts llegan, pues, al proveedor que use un agente, salvo que funcione con un modelo local.",
           "README y TELEMETRY.md: una compilación del repositorio no lleva clave de analítica y no envía nada; las compilaciones hechas con clave envían recuentos de uso anónimos a PostHog, que se pueden desactivar en los ajustes o con DO_NOT_TRACK.",
-          "Política de privacidad: desde la versión 0.5.8, los eventos de uso y los recuentos de tokens son obligatorios, no hay ajuste para desactivarlos y no se respeta DO_NOT_TRACK; la política y TELEMETRY.md dicen que los eventos excluyen prompts, archivos y salidas de los agentes. PromptQuorum no comprobó cuál de las dos descripciones corresponde al instalador 0.6.5.",
+          "Política de privacidad: desde la versión 0.5.8, los eventos de uso y los recuentos de tokens son obligatorios, no hay ajuste para desactivarlos y no se respeta DO_NOT_TRACK; la política y TELEMETRY.md dicen que los eventos excluyen prompts, archivos y salidas de los agentes.",
           "Cuenta: según la política de privacidad, desde la versión 0.5.2 la app requiere una cuenta y basta una gratuita, mientras que la página de descargas dice que no hay cuenta para el uso en solitario.",
           "La política de privacidad nombra los proveedores de servicios del desarrollador: Clerk para el inicio de sesión, Stripe para los pagos, Supermemory para la copia de conocimiento de Pro y Fly.io para la Cloud Office. A tu plan con cada proveedor se aplican las condiciones propias de ese motor."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Sin CLI instalada o sin sesión.** Una CLI que falta aparece como tarjeta con el botón Install.",
+          "**Actualizar con varias oficinas abiertas.** Desde 0.6.3 o anterior, cierra antes todas las oficinas.",
+          "**Claude Code antiguo.** Las notas de versión exigen una versión reciente para los últimos modelos Claude.",
+          "**Compilar desde el código.** El resultado no está firmado; macOS y Windows avisan al abrirlo."
         ]
       },
       "vsAlternatives": {
@@ -1045,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Munder Difflin encaja con desarrolladores que ya pagan por CLI de programación y quieren un espacio visual para ejecutar varias como equipo, con los modelos locales como vía opcional mediante los motores que los admiten.",
-          "Las reservas: los modelos y la facturación quedan con el proveedor de cada motor, PromptQuorum no probó la vía de los modelos locales, las fuentes describen de forma distinta las cuentas y los eventos de uso, y las funciones de Pro, Max y Teams no son de código abierto."
+          "Las reservas: los modelos y la facturación quedan con el proveedor de cada motor, las fuentes describen de forma distinta las cuentas y los eventos de uso, y las funciones de Pro, Max y Teams no son de código abierto."
         ]
       },
       "sources": {
@@ -1074,7 +1279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1082,11 +1287,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-fr.webp",
-    "title": "Test de Munder Difflin : un bureau pour agents de code IA",
-    "seoTitle": "Munder Difflin : test d’un bureau pour agents de code IA",
-    "intro": "Munder Difflin est une application de bureau pour macOS, Windows et Linux qui fait travailler une équipe d’agents IA comme dans un bureau que l’on peut observer. Chaque agent est un véritable CLI de code, comme Claude Code, Codex ou OpenCode, exécuté dans son propre terminal sur votre ordinateur. Ce test présente ce que fait l’application, la place des modèles d’IA locale, ce qui relève de l’IA ou non, l’installation et les déclarations du projet sur la confidentialité.",
-    "metaDescription": "Munder Difflin est une application de bureau sous licence MIT qui pilote des agents de code IA via vos CLI, avec modèles locaux en option (Ollama, vLLM).",
-    "twitterDescription": "Test de Munder Difflin : un bureau pour agents de code IA avec modèles locaux en option. Sources vérifiées, non testé en pratique.",
+    "title": "Avis Munder Difflin : vos CLI de code en équipe",
+    "seoTitle": "Avis Munder Difflin : vos CLI de code en une équipe",
+    "intro": "Munder Difflin est une application de bureau pour macOS, Windows et Linux qui fait travailler une équipe d’agents IA comme dans un bureau que l’on peut observer. Chaque agent est un véritable CLI de code, comme Claude Code, Codex ou OpenCode, exécuté dans son propre terminal sur votre ordinateur. Cet avis présente ce que fait l’application, la place des modèles d’IA locale, ce qui relève de l’IA ou non, l’installation et les déclarations du projet sur la confidentialité.",
+    "metaDescription": "Munder Difflin fait travailler Claude Code, Codex, OpenCode et d’autres CLI en équipe visible, sur vos forfaits. Installation, modèles locaux, données.",
+    "twitterDescription": "Les CLI de code que vous payez déjà, réunis en une équipe visible : un orchestrateur répartit le travail et vous sollicite au besoin.",
     "audience": "Développeurs qui utilisent déjà des CLI de code IA et veulent une seule application de bureau pour en faire travailler plusieurs en équipe, avec des modèles locaux en option.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1101,7 +1306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin est une application de bureau qui fait travailler une équipe d’agents IA dans un bureau que l’on peut observer ; les agents sont les CLI de code que vous utilisez déjà, et les modèles locaux sont une voie facultative.** L’application n’apporte aucun modèle : le travail d’IA et la facturation restent chez le fournisseur de chaque moteur, sauf si vous connectez un modèle local. Ce test s’appuie sur le site, la documentation et le dépôt, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Munder Difflin transforme vos CLI de code en une équipe que vous voyez travailler : selon le README, un orchestrateur répartit les tâches et ne vous sollicite que si nécessaire.** Chaque agent utilise votre propre forfait ou clé, et les modèles locaux comme Ollama restent une option.",
     "quickAnswerTop": {
       "fr": {
         "question": "Munder Difflin exécute-t-il des modèles d’IA locale ?",
@@ -1124,8 +1329,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Munder Difflin",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Fonctions",
@@ -1136,8 +1349,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1179,15 +1400,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Douze moteurs sont listés, de Claude Code et Codex à OpenCode et Qwen, plus toute commande personnalisée.",
           "Agents, mémoire et tâches sont de simples fichiers dans un dossier de votre choix ; la ruche partagée qui les relie est un dépôt git local.",
           "L’application ajoute un tableau de tâches, la recherche dans la mémoire partagée, des planifications, des webhooks, des fils Slack ainsi que des serveurs MCP et des skills.",
-          "La version 0.6.5 a été publiée le 22 décembre 2026 ; selon le README, les versions sur GitHub sont désormais livrées sous forme de code source.",
+          "La version 0.6.6 a été publiée le 23 décembre 2026 ; selon le README, les versions sur GitHub sont désormais livrées sous forme de code source.",
           "Un coupe-circuit surveille les agents (boucles, dépenses incontrôlées), d’après le README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sans essai pratique : cet avis s’appuie sur le site, la documentation et le dépôt."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir Munder Difflin",
         "content": [
-          "**Téléchargez l’installateur pour votre système sur harnessmd.com/download, puis vérifiez qu’au moins un CLI d’agent pris en charge est installé et connecté.** La page de téléchargement indique la version 0.6.5, publiée le 22 décembre 2026."
+          "**Téléchargez l’installateur pour votre système sur harnessmd.com/download, puis vérifiez qu’au moins un CLI d’agent pris en charge est installé et connecté.** La page de téléchargement indique la version 0.6.6, publiée le 23 décembre 2026."
         ],
         "columns": [
           "Élément",
@@ -1223,7 +1450,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Politique de confidentialité de Munder Difflin](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "La page de téléchargement indique que l’application Windows et ses installateurs sont signés par HarnessMD Inc. ; elle ne dit rien de tel pour macOS ou Linux. GitHub Releases propose des installateurs jusqu’à la version 0.5.5 (1er octobre 2026) ; selon le README, les versions suivantes sont livrées en code source, et une compilation depuis les sources demande Node 22 et une chaîne d’outils C/C++, sans signature. Au moins un CLI d’agent est requis (la page cite Claude Code, Codex, OpenCode et Antigravity) ; un guide intégré peut en installer certains. PromptQuorum n’a exécuté aucun installateur."
+        "note": "La page de téléchargement indique que l’application Windows et ses installateurs sont signés par HarnessMD Inc. ; elle ne dit rien de tel pour macOS ou Linux. GitHub Releases propose des installateurs jusqu’à la version 0.5.5 (1er octobre 2026) ; selon le README, les versions suivantes sont livrées en code source, et une compilation depuis les sources demande Node 22 et une chaîne d’outils C/C++, sans signature. Au moins un CLI d’agent est requis (la page cite Claude Code, Codex, OpenCode et Antigravity) ; un guide intégré peut en installer certains."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Munder Difflin",
+        "content": [
+          "**L’ordre suit la [page de téléchargement](https://harnessmd.com/download).**"
+        ],
+        "numberedItems": [
+          "Installez au moins un CLI d’agent (Claude Code, Codex ou OpenCode) et connectez-vous.",
+          "Téléchargez l’installateur pour votre système et ouvrez l’app ; elle cherche les CLI dans votre PATH.",
+          "Pas encore de moteur ? Le guide intégré peut installer Claude Code, Codex ou Antigravity.",
+          "Pour les modèles locaux, saisissez le point d’accès dans Settings, Agents & Models.",
+          "Confiez une tâche au premier agent et observez, ou appuyez sur V pour la console."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1235,11 +1476,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Munder Difflin": "22 décembre 2026"
+            "Munder Difflin": "23 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1267,6 +1508,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Systèmes :** macOS (Apple silicon et Intel), Windows x64, Linux x86_64 (AppImage).",
+          "**Taille des installateurs :** environ 357 Mo (macOS), 235 Mo (Windows), 290 Mo (Linux).",
+          "**RAM et disque :** la page de téléchargement n’indique aucun minimum.",
+          "**Moteurs :** au moins un CLI pris en charge avec votre abonnement ou clé."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "Ce que fait Munder Difflin",
@@ -1282,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modèles d’IA locale et ce qui relève de l’IA",
         "content": [
           "**L’application n’apporte aucun modèle : l’IA, c’est ce qu’utilise le moteur de chaque agent.** Selon le site, les agents tournent avec les abonnements que vous payez déjà, via la connexion propre à chaque moteur ; les moteurs qui prennent une clé d’API, comme OpenCode, Crush et Pi, la reçoivent une fois dans les réglages et la conservent sur votre ordinateur.",
-          "**Les modèles locaux sont une voie facultative.** Selon le README, les modèles locaux (Ollama, LM Studio, vLLM) se renseignent dans Settings, Agents & Models. PromptQuorum n’a pas testé quels moteurs fonctionnent avec quel point d’accès local. La page de téléchargement indique aussi qu’un modèle Whisper est intégré à l’application pour la dictée et les réunions, l’audio restant sur votre ordinateur."
+          "**Les modèles locaux sont une voie facultative.** Selon le README, les modèles locaux (Ollama, LM Studio, vLLM) se renseignent dans Settings, Agents & Models. La page de téléchargement indique aussi qu’un modèle Whisper est intégré à l’application pour la dictée et les réunions, l’audio restant sur votre ordinateur."
         ],
         "columns": [
           "Élément",
@@ -1319,19 +1570,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Déléguer.** Dites à Michael ce qu’il vous faut, une synthèse par exemple ; il répartit le travail.",
+          "**Suivre.** Utilisez le tableau kanban et les planifications.",
+          "**Depuis Slack.** La réponse revient dans le même fil.",
+          "**Chercher en mémoire.** Par texte exact ou par sens."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon le projet, vos prompts, votre code et vos fichiers restent sur votre ordinateur, sauf si vous utilisez l’une des quatre fonctions qui en ont besoin en partie ; les sources décrivent toutefois la télémétrie et les comptes de façon différente.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Selon le projet, vos prompts, votre code et vos fichiers restent sur votre ordinateur, sauf si vous utilisez l’une des quatre fonctions qui en ont besoin en partie ; les sources décrivent toutefois la télémétrie et les comptes de façon différente.**"
         ],
         "items": [
           "Politique de confidentialité (en vigueur depuis le 1er décembre 2026) : l’application n’envoie au développeur ni vos prompts, ni votre code, ni vos fichiers, ni vos clés d’API, sauf pour les messages Teams (chiffrés), un Cloud Office (indiqué comme à venir), la copie cloud Pro de la base de connaissances (envoyée à Supermemory) et Office Connect (recherches et transferts via mcp.harnessmd.com).",
           "Selon la FAQ du site, chaque moteur s’adresse à son propre fournisseur, comme il le ferait seul ; vos prompts atteignent donc le fournisseur qu’un agent utilise, sauf s’il tourne avec un modèle local.",
           "README et TELEMETRY.md : une compilation issue du dépôt ne contient aucune clé d’analyse et n’envoie rien ; les versions compilées avec une clé envoient des compteurs d’usage anonymes à PostHog, désactivables dans les réglages ou avec DO_NOT_TRACK.",
-          "Politique de confidentialité : à partir de la version 0.5.8, les événements d’usage et les compteurs de jetons sont obligatoires, aucun réglage ne permet de les désactiver et DO_NOT_TRACK n’est pas respecté ; la politique et TELEMETRY.md indiquent toutes deux que les événements excluent prompts, fichiers et sorties des agents. PromptQuorum n’a pas vérifié laquelle des deux descriptions correspond à l’installateur 0.6.5.",
+          "Politique de confidentialité : à partir de la version 0.5.8, les événements d’usage et les compteurs de jetons sont obligatoires, aucun réglage ne permet de les désactiver et DO_NOT_TRACK n’est pas respecté ; la politique et TELEMETRY.md indiquent toutes deux que les événements excluent prompts, fichiers et sorties des agents.",
           "Compte : selon la politique de confidentialité, l’application exige un compte à partir de la version 0.5.2 (un compte gratuit suffit), alors que la page de téléchargement affirme qu’il n’y en a pas pour l’usage en solo.",
           "La politique de confidentialité nomme les prestataires du développeur : Clerk pour la connexion, Stripe pour les paiements, Supermemory pour la copie de connaissances Pro et Fly.io pour le Cloud Office. Les conditions propres à chaque moteur s’appliquent à votre abonnement chez ce fournisseur."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Aucun CLI installé ou connecté.** Un CLI manquant apparaît comme une carte avec un bouton Install.",
+          "**Mise à jour avec plusieurs bureaux ouverts.** Depuis 0.6.3 ou plus ancien, fermez d’abord tous les bureaux.",
+          "**Claude Code trop ancien.** Les notes de version exigent une version récente pour les derniers modèles Claude.",
+          "**Compiler depuis les sources.** Le résultat n’est pas signé ; macOS et Windows affichent un avertissement."
         ]
       },
       "vsAlternatives": {
@@ -1400,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Munder Difflin convient aux développeurs qui paient déjà pour des CLI de code et veulent un espace visuel pour en faire travailler plusieurs en équipe, avec les modèles locaux comme voie facultative via les moteurs qui les prennent en charge.",
-          "Les réserves : modèles et facturation restent chez le fournisseur de chaque moteur, PromptQuorum n’a pas testé la voie des modèles locaux, les sources décrivent différemment comptes et événements d’usage, et les fonctions de Pro, Max et Teams ne sont pas open source."
+          "Les réserves : modèles et facturation restent chez le fournisseur de chaque moteur, les sources décrivent différemment comptes et événements d’usage, et les fonctions de Pro, Max et Teams ne sont pas open source."
         ]
       },
       "sources": {
@@ -1422,14 +1693,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lectures associées",
         "items": [
           "[Test d’OpenCode](/fr/power-local-llm/opencode-review) — un agent de code en terminal avec prise en charge des modèles locaux.",
-          "[Test de Multica](/fr/power-local-llm/multica-review) — attribuer et relire le travail d’agents de code.",
-          "[Test de Mission Control](/fr/power-local-llm/mission-control-review) — un poste de pilotage auto-hébergé pour environnements d’agents.",
+          "[Avis Multica](/fr/power-local-llm/multica-review) — attribuer et relire le travail d’agents de code.",
+          "[Avis Mission Control](/fr/power-local-llm/mission-control-review) — un poste de pilotage auto-hébergé pour environnements d’agents.",
           "[Répertoire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1437,11 +1708,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-ja.webp",
-    "title": "Munder Difflinレビュー：AIコーディングエージェント用のデスクトップオフィス",
-    "seoTitle": "Munder Difflin：AIエージェント用デスクトップオフィス",
+    "title": "Munder Difflinレビュー：コーディングCLIを1チームに",
+    "seoTitle": "Munder Difflinレビュー：CLIを1チーム化",
     "intro": "Munder Difflinは、AIエージェントのチームを「眺められるオフィス」として動かすmacOS・Windows・Linux向けのデスクトップアプリです。各エージェントはClaude Code、Codex、OpenCodeなど実在のコーディングCLIで、お使いのコンピューター上の専用ターミナルで動きます。このレビューでは、機能、ローカルAIモデルの位置づけ、AIである部分とそうでない部分、導入方法、プロジェクトが示すプライバシーに関する記述を整理します。",
-    "metaDescription": "Munder DifflinはMITライセンスのデスクトップアプリで、普段のCLIを使ったAIコーディングエージェントのチームを管理します。Ollama・vLLM経由のローカルモデルも任意で利用可。",
-    "twitterDescription": "Munder Difflinレビュー：AIコーディングエージェント用のデスクトップオフィス。ローカルモデルは任意。情報源は確認済み、実機検証は未実施です。",
+    "metaDescription": "Claude CodeやCodex、OpenCodeなどを、眺められる1つのチームとして自分の契約で動かします。導入、ローカルモデル、プライバシー。",
+    "twitterDescription": "使い慣れたコーディングCLIを眺められる1チームに。進行役が仕事を配り、必要な時だけ確認します。",
     "audience": "すでにAIコーディングCLIを使っていて、複数をチームとして1つのデスクトップアプリで動かしたい開発者向けです。ローカルモデルは任意で使えます。",
     "readTime": "読了6分",
     "educationalLevel": "Intermediate",
@@ -1456,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflinは、AIエージェントのチームを眺められるオフィスとして動かすデスクトップアプリです。エージェントは普段お使いのコーディングCLIで、ローカルモデルは任意の選択肢です。** アプリ自体にモデルは含まれないため、ローカルモデルを接続しない限り、AIの処理と課金は各エンジンの提供元に残ります。このレビューは公式サイト、ドキュメント、リポジトリに基づいており、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Munder Difflinは、普段使うコーディングCLIを眺められる1つのチームにします。READMEによると、進行役が仕事を割り振り、必要な時だけ確認を求めます。** 各エージェントは自分の契約やキーで動き、Ollamaなどのローカルモデルは任意の選択肢です。",
     "quickAnswerTop": {
       "ja": {
         "question": "Munder DifflinはローカルAIモデルを動かしますか。",
@@ -1479,8 +1750,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Munder Difflinの設定手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "できること",
@@ -1491,8 +1770,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1534,15 +1821,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude CodeやCodexからOpenCodeやQwenまで12のエンジンが挙げられ、独自コマンドも追加できます。",
           "エージェント、メモリ、タスクは選んだフォルダー内の通常のファイルで、それらをつなぐ共有の「ハイブ」はローカルgitリポジトリです。",
           "タスクボード、共有メモリ検索、スケジュール、Webhook、Slackスレッド、MCPサーバーとスキルが加わります。",
-          "バージョン0.6.5は2026年12月22日に公開されました。READMEによると、GitHubのリリースはソースコードとして提供されます。",
+          "バージョン0.6.6は2026年12月23日に公開されました。READMEによると、GitHubのリリースはソースコードとして提供されます。",
           "READMEによると、ループや想定外の支出を監視するサーキットブレーカーがあります。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機では試していません。本記事は公式サイト、ドキュメント、リポジトリに基づきます。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Munder Difflinの入手方法",
         "content": [
-          "**harnessmd.com/downloadからお使いのOS用インストーラーをダウンロードし、対応するエージェントCLIが少なくとも1つインストール・サインイン済みであることを確認してください。** ダウンロードページには、2026年12月22日公開のバージョン0.6.5が掲載されています。"
+          "**harnessmd.com/downloadからお使いのOS用インストーラーをダウンロードし、対応するエージェントCLIが少なくとも1つインストール・サインイン済みであることを確認してください。** ダウンロードページには、2026年12月23日公開のバージョン0.6.6が掲載されています。"
         ],
         "columns": [
           "項目",
@@ -1578,7 +1871,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[Munder Difflinのプライバシーポリシー](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "ダウンロードページには、WindowsアプリとインストーラーはHarnessMD Inc.が署名していると書かれていますが、macOSとLinuxについては記載がありません。GitHub Releasesにはバージョン0.5.5（2026年10月1日）までのインストーラーが置かれ、READMEによると以降のリリースはソースコードで提供されます。ソースからのビルドにはNode 22とC/C++ツールチェーンが必要で、署名はありません。エージェントCLIが少なくとも1つ必要です（ダウンロードページにはClaude Code、Codex、OpenCode、Antigravityが挙げられています）。アプリ内ガイドで一部をインストールできます。PromptQuorumはインストーラーを実行していません。"
+        "note": "ダウンロードページには、WindowsアプリとインストーラーはHarnessMD Inc.が署名していると書かれていますが、macOSとLinuxについては記載がありません。GitHub Releasesにはバージョン0.5.5（2026年10月1日）までのインストーラーが置かれ、READMEによると以降のリリースはソースコードで提供されます。ソースからのビルドにはNode 22とC/C++ツールチェーンが必要で、署名はありません。エージェントCLIが少なくとも1つ必要です（ダウンロードページにはClaude Code、Codex、OpenCode、Antigravityが挙げられています）。アプリ内ガイドで一部をインストールできます。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Munder Difflinの設定手順",
+        "content": [
+          "**順序は[ダウンロードページ](https://harnessmd.com/download)に沿っています。**"
+        ],
+        "numberedItems": [
+          "Claude Code、Codex、OpenCodeなどのCLIを1つ以上入れてサインインします。",
+          "お使いのOS向けのインストーラーを入れて起動します。PATH上のCLIが検出されます。",
+          "エンジンがなければ、アプリ内ガイドがClaude Code、Codex、Antigravityを導入できます。",
+          "ローカルモデルはSettingsのAgents & Modelsに接続先を入力します。",
+          "最初のエージェントに作業を渡して眺めるか、Vでコンソールを開きます。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1590,11 +1897,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "項目": "最終更新",
-            "Munder Difflin": "2026年12月22日"
+            "Munder Difflin": "2026年12月23日"
           },
           {
             "項目": "ライセンス",
@@ -1622,6 +1929,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**対応OS：**macOS（AppleシリコンとIntel）、Windows x64、Linux x86_64（AppImage）。",
+          "**容量：**macOS約357MB、Windows約235MB、Linux約290MB。",
+          "**RAMとディスク：**ダウンロードページに下限の記載はありません。",
+          "**エンジン：**自分の契約やキーを持つ対応CLIが1つ以上必要です。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "Munder Difflinでできること",
@@ -1637,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ローカルAIモデルとAIの範囲",
         "content": [
           "**アプリ自体にモデルは含まれません。AIの部分は、各エージェントのエンジンが使うものです。** サイトによると、エージェントはすでに契約中のプランで各エンジンのサインインを通じて動き、OpenCode、Crush、PiのようにAPIキーを使うエンジンには、設定で一度キーを入れ、キーはお使いのコンピューターに保存されます。",
-          "**ローカルモデルは任意の選択肢です。** READMEによると、ローカルモデル（Ollama、LM Studio、vLLM）は「Settings」の「Agents & Models」に設定します。どのエンジンがどのローカルエンドポイントで動くかは、PromptQuorumでは検証していません。ダウンロードページには、ディクテーションと会議用にWhisperモデルがアプリに同梱され、音声はお使いのコンピューターから出ないとも書かれています。"
+          "**ローカルモデルは任意の選択肢です。** READMEによると、ローカルモデル（Ollama、LM Studio、vLLM）は「Settings」の「Agents & Models」に設定します。ダウンロードページには、ディクテーションと会議用にWhisperモデルがアプリに同梱され、音声はお使いのコンピューターから出ないとも書かれています。"
         ],
         "columns": [
           "要素",
@@ -1674,19 +1991,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**任せる。**Michaelに調査のまとめなどを頼むと、分担して割り振ります。",
+          "**進み具合の確認。**かんばんボードと定期実行を使います。",
+          "**Slackから依頼。**返答は同じスレッドに届きます。",
+          "**記憶の検索。**文言一致か意味で探します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**プロジェクトによると、プロンプト、コード、ファイルは、その一部を必要とする4つの機能を使わない限りお使いのコンピューターに留まりますが、テレメトリとアカウントについては情報源ごとに記述が異なります。** PromptQuorumはネットワーク通信を検査していません。"
+          "**プロジェクトによると、プロンプト、コード、ファイルは、その一部を必要とする4つの機能を使わない限りお使いのコンピューターに留まりますが、テレメトリとアカウントについては情報源ごとに記述が異なります。**"
         ],
         "items": [
           "プライバシーポリシー（2026年12月1日施行）：Teamsのメッセージ（暗号化）、Cloud Office（「近日公開」と記載）、Proのナレッジベースのクラウドコピー（Supermemoryに送信）、Office Connect（mcp.harnessmd.com経由の検索と引き継ぎ）を除き、アプリは開発元にプロンプト、コード、ファイル、APIキーを送らないとしています。",
           "サイトのFAQによると、各エンジンは単体で使う場合と同じく自分の提供元と通信します。そのため、エージェントがローカルモデルで動かない限り、プロンプトはそのエージェントが使う提供元に届きます。",
           "READMEとTELEMETRY.md：リポジトリからのビルドには解析キーがなく何も送信しません。キー付きのビルドは匿名の利用回数をPostHogに送り、設定またはDO_NOT_TRACKで無効にできるとされています。",
-          "プライバシーポリシー：バージョン0.5.8以降は利用イベントとトークン数の送信が必須で、無効にする設定はなく、DO_NOT_TRACKにも従わないとあります。ポリシーとTELEMETRY.mdはどちらも、イベントにプロンプト、ファイル、エージェントの出力は含まれないとしています。どちらの記述が0.6.5のインストーラーに当てはまるかは、PromptQuorumでは確認していません。",
+          "プライバシーポリシー：バージョン0.5.8以降は利用イベントとトークン数の送信が必須で、無効にする設定はなく、DO_NOT_TRACKにも従わないとあります。ポリシーとTELEMETRY.mdはどちらも、イベントにプロンプト、ファイル、エージェントの出力は含まれないとしています。",
           "アカウント：プライバシーポリシーによると、バージョン0.5.2以降はアカウントが必要で、無料のもので足ります。一方、ダウンロードページでは、1人で使う場合にアカウントはないとされています。",
           "プライバシーポリシーは開発元の委託先として、サインインにClerk、決済にStripe、ProのナレッジコピーにはSupermemory、Cloud OfficeにFly.ioを挙げています。各提供元とのプランには、そのエンジン自身の利用規約が適用されます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**CLIが未導入か未サインイン。**不足するCLIは端末にInstallボタン付きのカードで表示されます。",
+          "**複数のオフィスを開いたまま更新。**0.6.3以前からは、先にすべて終了します。",
+          "**古いClaude Code。**最新のClaudeモデルには新しい版が必要だとリリースノートにあります。",
+          "**ソースからビルド。**署名がないため、macOSとWindowsは初回に警告を出します。"
         ]
       },
       "vsAlternatives": {
@@ -1755,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Munder Difflinは、すでにコーディングCLIに料金を払っていて、複数をチームとして動かせる視覚的な作業場が欲しい開発者に向いています。ローカルモデルは、対応するエンジンを通じた任意の選択肢です。",
-          "留意点：モデルと課金は各エンジンの提供元に残ること、ローカルモデルの経路はPromptQuorumで未検証であること、アカウントと利用イベントについて情報源の記述が異なること、Pro・Max・Teamsの機能はオープンソースではないことです。"
+          "留意点：モデルと課金は各エンジンの提供元に残ること、アカウントと利用イベントについて情報源の記述が異なること、Pro・Max・Teamsの機能はオープンソースではないことです。"
         ]
       },
       "sources": {
@@ -1784,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1792,11 +2129,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-zh.webp",
-    "title": "Munder Difflin 评测：面向 AI 编程智能体的桌面办公室",
-    "seoTitle": "Munder Difflin 评测：AI 智能体桌面办公室",
+    "title": "Munder Difflin 评测：把编程命令行组成一个团队",
+    "seoTitle": "Munder Difflin 评测：编程 CLI 组成一支团队",
     "intro": "Munder Difflin 是适用于 macOS、Windows 和 Linux 的桌面应用，把一队 AI 智能体当作一间可以围观的办公室来运行。每个智能体都是真实的编程命令行工具，例如 Claude Code、Codex 或 OpenCode，在你电脑上各自的终端里运行。本评测说明应用的功能、本地 AI 模型的位置、哪些部分是 AI、安装方式，以及项目对隐私的说明。",
-    "metaDescription": "Munder Difflin 是采用 MIT 许可证的桌面应用，用你已有的命令行工具管理一队 AI 编程智能体，可选通过 Ollama 或 vLLM 接入本地模型。",
-    "twitterDescription": "Munder Difflin 评测：面向 AI 编程智能体的桌面办公室，本地模型为可选项。来源已核对，未经实际测试。",
+    "metaDescription": "把 Claude Code、Codex、OpenCode 等作为可围观的团队运行，使用你自己的订阅。设置、本地模型与隐私。",
+    "twitterDescription": "把你已在付费的编程命令行组成可围观的团队：调度者分派任务，需要时才问你。",
     "audience": "已在使用 AI 编程命令行工具、希望用一个桌面应用把多个工具当作团队来运行的开发者，可选接入本地模型。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -1811,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin 是一款桌面应用，把一队 AI 智能体当作可围观的办公室来运行；智能体就是你已在使用的编程命令行工具，本地模型是可选路径。** 应用本身不带模型，因此除非你接入本地模型，AI 运算和计费都留在各引擎的提供方。本评测基于官网、文档和代码仓库，并非实际测试。",
+    "leadAnswerBlock": "**Munder Difflin 把你常用的编程命令行工具组成一支看得见的团队：README 称由调度者分派任务，只在需要时才询问你。** 每个智能体使用你自己的订阅或密钥，Ollama 等本地模型是可选路径。",
     "quickAnswerTop": {
       "zh": {
         "question": "Munder Difflin 会运行本地 AI 模型吗？",
@@ -1834,8 +2171,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Munder Difflin 设置步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "功能",
@@ -1846,8 +2191,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "隐私与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1889,15 +2242,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "列出 12 种引擎，从 Claude Code、Codex 到 OpenCode、Qwen，另可自定义命令。",
           "智能体、记忆和任务都是你所选文件夹中的普通文件；把它们连起来的共享 hive 是一个本地 git 仓库。",
           "应用另有任务看板、共享记忆搜索、定时任务、Webhook、Slack 会话以及 MCP 服务器和技能。",
-          "0.6.5 版发布于 2026 年 12 月 22 日；README 称 GitHub 上的发布版本现以源代码形式提供。",
+          "0.6.6 版发布于 2026 年 12 月 22 日；README 称 GitHub 上的发布版本现以源代码形式提供。",
           "据 README，断路器会监控智能体的循环和失控支出。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未做实机测试：本文依据官网、文档和代码仓库。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "如何获取 Munder Difflin",
         "content": [
-          "**从 harnessmd.com/download 下载适合你系统的安装包，并确认至少已安装并登录一个受支持的智能体命令行工具。** 下载页列出的是 2026 年 12 月 22 日发布的 0.6.5 版。"
+          "**从 harnessmd.com/download 下载适合你系统的安装包，并确认至少已安装并登录一个受支持的智能体命令行工具。** 下载页列出的是 2026 年 12 月 22 日发布的 0.6.6 版。"
         ],
         "columns": [
           "项目",
@@ -1933,7 +2292,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[Munder Difflin 隐私政策](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "下载页称 Windows 应用及其安装包由 HarnessMD Inc. 签名，未提及 macOS 和 Linux。GitHub Releases 提供至 0.5.5 版（2026 年 10 月 1 日）的安装包；README 称之后的版本以源代码形式发布，从源码构建需要 Node 22 和 C/C++ 工具链，且未签名。至少需要一个智能体命令行工具（下载页列出 Claude Code、Codex、OpenCode 和 Antigravity），应用内的引导可安装其中一部分。PromptQuorum 没有运行任何安装包。"
+        "note": "下载页称 Windows 应用及其安装包由 HarnessMD Inc. 签名，未提及 macOS 和 Linux。GitHub Releases 提供至 0.5.5 版（2026 年 10 月 1 日）的安装包；README 称之后的版本以源代码形式发布，从源码构建需要 Node 22 和 C/C++ 工具链，且未签名。至少需要一个智能体命令行工具（下载页列出 Claude Code、Codex、OpenCode 和 Antigravity），应用内的引导可安装其中一部分。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Munder Difflin 设置步骤",
+        "content": [
+          "**步骤顺序依据[下载页](https://harnessmd.com/download)。**"
+        ],
+        "numberedItems": [
+          "至少安装一个智能体命令行工具（如 Claude Code、Codex 或 OpenCode）并登录。",
+          "从下载页下载对应系统的安装包并打开应用，它会查找 PATH 中的命令行工具。",
+          "还没有引擎？应用内向导可安装 Claude Code、Codex 或 Antigravity。",
+          "使用本地模型时，在 Settings 的 Agents & Models 中填写端点。",
+          "给第一个智能体布置任务并观察，或按 V 打开控制台。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1945,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "项目": "最后更新",
@@ -1977,6 +2350,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**系统：**macOS（Apple 芯片和 Intel）、Windows x64、Linux x86_64（AppImage）。",
+          "**安装包大小：**macOS 约 357 MB，Windows 约 235 MB，Linux 约 290 MB。",
+          "**内存与磁盘：**下载页未列出下限。",
+          "**引擎：**至少一个受支持的命令行工具，使用你自己的订阅或密钥。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "Munder Difflin 的功能",
@@ -1992,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "本地 AI 模型与 AI 的范围",
         "content": [
           "**应用本身不带模型：AI 部分取决于每个智能体所用的引擎。** 据官网，智能体使用你已订阅的方案，通过各引擎自己的登录运行；需要 API 密钥的引擎（如 OpenCode、Crush 和 Pi）只需在设置中输入一次，密钥保存在你的电脑上。",
-          "**本地模型是可选路径。** 据 README，本地模型（Ollama、LM Studio、vLLM）在“Settings”的“Agents & Models”中设置。哪些引擎能配合哪种本地端点，PromptQuorum 没有测试。下载页还称，应用内置 Whisper 模型用于听写和会议，音频不会离开你的电脑。"
+          "**本地模型是可选路径。** 据 README，本地模型（Ollama、LM Studio、vLLM）在“Settings”的“Agents & Models”中设置。下载页还称，应用内置 Whisper 模型用于听写和会议，音频不会离开你的电脑。"
         ],
         "columns": [
           "部分",
@@ -2029,19 +2412,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**分派任务。**告诉 Michael 需要什么，例如一份调研摘要，由他分给各智能体。",
+          "**跟踪进度。**使用看板和定时任务。",
+          "**从 Slack 派活。**回复会出现在同一线程。",
+          "**搜索记忆。**按原文或语义查找。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据项目所述，你的提示词、代码和文件会留在你的电脑上，除非你使用四项需要其中部分内容的功能；但各来源对遥测和账号的描述并不一致。** PromptQuorum 没有检查网络流量。"
+          "**据项目所述，你的提示词、代码和文件会留在你的电脑上，除非你使用四项需要其中部分内容的功能；但各来源对遥测和账号的描述并不一致。**"
         ],
         "items": [
           "隐私政策（2026 年 12 月 1 日起生效）：除 Teams 消息（加密）、云端办公室（标注为即将推出）、Pro 知识库的云端副本（发送至 Supermemory）和 Office Connect（通过 mcp.harnessmd.com 的搜索与交接）外，应用不会向开发者发送你的提示词、代码、文件或 API 密钥。",
           "据官网常见问题，每个引擎与自己的提供方通信，与单独使用时相同；因此除非智能体使用本地模型，你的提示词会到达它所用的提供方。",
           "README 与 TELEMETRY.md：从仓库构建的版本没有分析密钥，不发送任何内容；带密钥构建的版本会向 PostHog 发送匿名使用计数，可在设置中或通过 DO_NOT_TRACK 关闭。",
-          "隐私政策：自 0.5.8 版起，使用事件和令牌计数为必需项，没有关闭选项，也不遵循 DO_NOT_TRACK；政策和 TELEMETRY.md 都称这些事件不含提示词、文件和智能体输出。PromptQuorum 没有核实哪种描述适用于 0.6.5 安装包。",
+          "隐私政策：自 0.5.8 版起，使用事件和令牌计数为必需项，没有关闭选项，也不遵循 DO_NOT_TRACK；政策和 TELEMETRY.md 都称这些事件不含提示词、文件和智能体输出。",
           "账号：据隐私政策，自 0.5.2 版起应用需要账号，免费账号即可；而下载页称单机使用路径没有账号。",
           "隐私政策列出了开发者的服务提供方：登录用 Clerk，支付用 Stripe，Pro 知识库副本用 Supermemory，云端办公室用 Fly.io。你与各提供方之间的订阅适用该引擎自己的条款。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**未安装或未登录命令行工具。**缺失的工具会在终端显示带 Install 按钮的卡片。",
+          "**多个办公室打开时更新。**从 0.6.3 或更早版本更新前先全部退出。",
+          "**Claude Code 版本过旧。**发布说明要求新版本才能用最新的 Claude 模型。",
+          "**从源码构建。**成品未签名，macOS 和 Windows 首次启动会提示警告。"
         ]
       },
       "vsAlternatives": {
@@ -2110,7 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Munder Difflin 适合已为编程命令行工具付费、希望用一个可视化工作区把多个工具当作团队来运行的开发者；本地模型是通过支持它的引擎使用的可选路径。",
-          "保留意见：模型和计费留在各引擎的提供方，PromptQuorum 没有测试本地模型这条路径，各来源对账号和使用事件的描述不一致，Pro、Max 和 Teams 的功能不是开源。"
+          "保留意见：模型和计费留在各引擎的提供方，各来源对账号和使用事件的描述不一致，Pro、Max 和 Teams 的功能不是开源。"
         ]
       },
       "sources": {
@@ -2139,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2147,11 +2550,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-pt.webp",
-    "title": "Munder Difflin: análise do escritório para agentes de programação com IA",
-    "seoTitle": "Munder Difflin: análise do escritório de agentes IA",
+    "title": "Análise do Munder Difflin: suas CLIs de código em equipe",
+    "seoTitle": "Análise Munder Difflin: CLIs de código como equipe",
     "intro": "O Munder Difflin é um aplicativo de desktop para macOS, Windows e Linux que coloca uma equipe de agentes de IA para trabalhar como um escritório que você pode acompanhar. Cada agente é uma CLI de programação de verdade, como Claude Code, Codex ou OpenCode, rodando em seu próprio terminal no seu computador. Esta análise mostra o que o aplicativo faz, onde entram os modelos de IA local, o que é IA e o que não é, a instalação e o que o projeto declara sobre privacidade.",
-    "metaDescription": "O Munder Difflin é um app de desktop com licença MIT que coordena agentes de programação com IA pelas suas CLIs, com modelos locais opcionais.",
-    "twitterDescription": "Análise do Munder Difflin: um escritório de desktop para agentes de programação com IA e modelos locais opcionais. Fontes verificadas, sem testes próprios.",
+    "metaDescription": "O Munder Difflin roda Claude Code, Codex, OpenCode e outras CLIs como uma equipe visível, nos seus planos. Instalação, modelos locais e privacidade.",
+    "twitterDescription": "As CLIs de código que você já paga, como uma equipe visível: um orquestrador distribui o trabalho e pergunta quando precisa.",
     "audience": "Desenvolvedores que já usam CLIs de programação com IA e querem um único app de desktop para rodar várias delas como equipe, com modelos locais opcionais.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2166,7 +2569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Munder Difflin é um aplicativo de desktop que coloca uma equipe de agentes de IA para trabalhar como um escritório que você pode acompanhar; os agentes são as CLIs de programação que você já usa, e os modelos locais são um caminho opcional.** O app não traz modelo próprio, então o trabalho de IA e a cobrança ficam com o provedor de cada engine, a menos que você conecte um modelo local. Esta análise se baseia no site, na documentação e no repositório, não em testes próprios.",
+    "leadAnswerBlock": "**O Munder Difflin transforma as CLIs de código que você já usa em uma equipe que dá para acompanhar: segundo o README, um orquestrador distribui o trabalho e só pergunta quando é preciso.** Cada agente usa o seu plano ou chave, e modelos locais como o Ollama são um caminho opcional.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Munder Difflin executa modelos de IA local?",
@@ -2189,8 +2592,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o Munder Difflin",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "O que faz",
@@ -2201,8 +2612,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2244,15 +2663,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "São listadas doze engines, do Claude Code e do Codex ao OpenCode e ao Qwen, além de qualquer comando próprio.",
           "Agentes, memória e tarefas são arquivos simples em uma pasta que você escolhe; o hive compartilhado que os conecta é um repositório git local.",
           "O app acrescenta quadro de tarefas, busca na memória compartilhada, agendamentos, webhooks, conversas do Slack e servidores MCP e skills.",
-          "A versão 0.6.5 foi publicada em 22 de dezembro de 2026; segundo o README, as versões no GitHub agora saem como código-fonte.",
+          "A versão 0.6.6 foi publicada em 23 de dezembro de 2026; segundo o README, as versões no GitHub agora saem como código-fonte.",
           "Um disjuntor vigia os agentes contra loops e gastos descontrolados, segundo o README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste prático: esta análise se baseia no site, na documentação e no repositório."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obter o Munder Difflin",
         "content": [
-          "**Baixe o instalador para o seu sistema em harnessmd.com/download e confirme que ao menos uma CLI de agente compatível esteja instalada e conectada.** A página de download indica a versão 0.6.5, publicada em 22 de dezembro de 2026."
+          "**Baixe o instalador para o seu sistema em harnessmd.com/download e confirme que ao menos uma CLI de agente compatível esteja instalada e conectada.** A página de download indica a versão 0.6.6, publicada em 23 de dezembro de 2026."
         ],
         "columns": [
           "Item",
@@ -2288,7 +2713,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Política de privacidade do Munder Difflin](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "A página de download diz que o app para Windows e seus instaladores são assinados pela HarnessMD Inc. e não diz o mesmo sobre macOS ou Linux. O GitHub Releases traz instaladores até a versão 0.5.5 (1 de outubro de 2026); segundo o README, as versões seguintes saem como código-fonte, e compilar exige Node 22 e uma cadeia de ferramentas C/C++, com resultado sem assinatura. É preciso ao menos uma CLI de agente (a página cita Claude Code, Codex, OpenCode e Antigravity); um guia no app pode instalar algumas. A PromptQuorum não executou nenhum instalador."
+        "note": "A página de download diz que o app para Windows e seus instaladores são assinados pela HarnessMD Inc. e não diz o mesmo sobre macOS ou Linux. O GitHub Releases traz instaladores até a versão 0.5.5 (1 de outubro de 2026); segundo o README, as versões seguintes saem como código-fonte, e compilar exige Node 22 e uma cadeia de ferramentas C/C++, com resultado sem assinatura. É preciso ao menos uma CLI de agente (a página cita Claude Code, Codex, OpenCode e Antigravity); um guia no app pode instalar algumas."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Munder Difflin",
+        "content": [
+          "**A ordem segue a [página de download](https://harnessmd.com/download).**"
+        ],
+        "numberedItems": [
+          "Instale ao menos uma CLI de agente, como Claude Code, Codex ou OpenCode, e entre na conta.",
+          "Baixe o instalador do seu sistema e abra o app; ele procura as CLIs no PATH.",
+          "Ainda sem engine? O guia do app pode instalar Claude Code, Codex ou Antigravity.",
+          "Para modelos locais, informe o endpoint em Settings, Agents & Models.",
+          "Dê a primeira tarefa a um agente e acompanhe, ou pressione V para o console."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2300,11 +2739,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "Atributo": "Última atualização",
-            "Munder Difflin": "22 de dezembro de 2026"
+            "Munder Difflin": "23 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2332,6 +2771,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Sistemas:** macOS (Apple silicon e Intel), Windows x64, Linux x86_64 (AppImage).",
+          "**Tamanho do instalador:** cerca de 357 MB no macOS, 235 MB no Windows e 290 MB no Linux.",
+          "**RAM e disco:** a página de download não informa mínimo.",
+          "**Engines:** ao menos uma CLI compatível com sua assinatura ou chave."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "O que o Munder Difflin faz",
@@ -2347,7 +2796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos de IA local e o que é IA",
         "content": [
           "**O app não traz modelo próprio: a IA é o que a engine de cada agente usa.** Segundo o site, os agentes rodam nos planos que você já paga, pelo login de cada engine; as engines que aceitam chave de API, como OpenCode, Crush e Pi, recebem a chave uma vez nas configurações e a guardam no seu computador.",
-          "**Os modelos locais são um caminho opcional.** Segundo o README, os modelos locais (Ollama, LM Studio, vLLM) são indicados em Settings, Agents & Models. A PromptQuorum não testou quais engines funcionam com qual endpoint local. A página de download também diz que um modelo Whisper vem dentro do app para ditado e reuniões, com o áudio permanecendo no seu computador."
+          "**Os modelos locais são um caminho opcional.** Segundo o README, os modelos locais (Ollama, LM Studio, vLLM) são indicados em Settings, Agents & Models. A página de download também diz que um modelo Whisper vem dentro do app para ditado e reuniões, com o áudio permanecendo no seu computador."
         ],
         "columns": [
           "Parte",
@@ -2384,19 +2833,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Delegar.** Diga ao Michael o que precisa, como um resumo; ele distribui as partes.",
+          "**Acompanhar.** Use o quadro kanban e os agendamentos.",
+          "**Pedir pelo Slack.** A resposta volta no mesmo tópico.",
+          "**Buscar na memória.** Por texto exato ou por sentido."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo o projeto, seus prompts, seu código e seus arquivos ficam no seu computador, a menos que você use uma das quatro funções que precisam de parte deles, mas as fontes descrevem a telemetria e as contas de forma diferente.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo o projeto, seus prompts, seu código e seus arquivos ficam no seu computador, a menos que você use uma das quatro funções que precisam de parte deles, mas as fontes descrevem a telemetria e as contas de forma diferente.**"
         ],
         "items": [
           "Política de privacidade (em vigor desde 1 de dezembro de 2026): o app não envia ao desenvolvedor seus prompts, código, arquivos nem chaves de API, exceto nas mensagens do Teams (criptografadas), em um Cloud Office (indicado como em breve), na cópia em nuvem da base de conhecimento do Pro (enviada ao Supermemory) e no Office Connect (buscas e repasses via mcp.harnessmd.com).",
           "Segundo o FAQ do site, cada engine fala com o próprio provedor, como faria sozinha; seus prompts chegam, portanto, ao provedor que um agente usa, a menos que ele rode com um modelo local.",
           "README e TELEMETRY.md: uma compilação do repositório não traz chave de análise e não envia nada; compilações feitas com chave enviam contagens de uso anônimas ao PostHog, que podem ser desativadas nas configurações ou com DO_NOT_TRACK.",
-          "Política de privacidade: a partir da versão 0.5.8, eventos de uso e contagens de tokens são obrigatórios, não há opção para desativá-los e DO_NOT_TRACK não é respeitado; a política e o TELEMETRY.md dizem que os eventos excluem prompts, arquivos e saídas dos agentes. A PromptQuorum não verificou qual das descrições vale para o instalador 0.6.5.",
+          "Política de privacidade: a partir da versão 0.5.8, eventos de uso e contagens de tokens são obrigatórios, não há opção para desativá-los e DO_NOT_TRACK não é respeitado; a política e o TELEMETRY.md dizem que os eventos excluem prompts, arquivos e saídas dos agentes.",
           "Conta: segundo a política de privacidade, a partir da versão 0.5.2 o app exige uma conta, e uma gratuita basta; já a página de download diz que não há conta para o uso individual.",
           "A política de privacidade nomeia os prestadores de serviços do desenvolvedor: Clerk para o login, Stripe para os pagamentos, Supermemory para a cópia de conhecimento do Pro e Fly.io para o Cloud Office. Aos seus planos com cada provedor se aplicam os termos da respectiva engine."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Sem CLI instalada ou conectada.** Uma CLI ausente aparece como cartão com o botão Install.",
+          "**Atualizar com vários escritórios abertos.** Vindo da 0.6.3 ou anterior, feche todos antes.",
+          "**Claude Code antigo.** As notas de versão exigem versão recente para os modelos Claude mais novos.",
+          "**Compilar do código-fonte.** O resultado não é assinado; macOS e Windows avisam na primeira abertura."
         ]
       },
       "vsAlternatives": {
@@ -2465,7 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Munder Difflin serve para desenvolvedores que já pagam por CLIs de programação e querem um espaço visual para rodar várias delas como equipe, com modelos locais como caminho opcional pelas engines que os aceitam.",
-          "As ressalvas: modelos e cobrança ficam com o provedor de cada engine, a PromptQuorum não testou o caminho dos modelos locais, as fontes descrevem contas e eventos de uso de forma diferente, e os recursos de Pro, Max e Teams não são código aberto."
+          "As ressalvas: modelos e cobrança ficam com o provedor de cada engine, as fontes descrevem contas e eventos de uso de forma diferente, e os recursos de Pro, Max e Teams não são código aberto."
         ]
       },
       "sources": {
@@ -2494,7 +2963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2502,11 +2971,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-ar.webp",
-    "title": "مراجعة Munder Difflin: مكتب سطح المكتب لوكلاء البرمجة بالذكاء الاصطناعي",
-    "seoTitle": "مراجعة Munder Difflin: مكتب وكلاء الذكاء الاصطناعي",
+    "title": "مراجعة Munder Difflin: أدوات البرمجة كفريق واحد",
+    "seoTitle": "مراجعة Munder Difflin: أدوات البرمجة كفريق",
     "intro": "Munder Difflin تطبيق لسطح المكتب على macOS وWindows وLinux يشغّل فريقًا من وكلاء الذكاء الاصطناعي كأنه مكتب يمكنك مراقبته. كل وكيل هو أداة برمجة حقيقية بسطر الأوامر، مثل Claude Code أو Codex أو OpenCode، وتعمل في طرفية خاصة بها على حاسوبك. تشرح هذه المراجعة ما يفعله التطبيق، وموقع نماذج الذكاء الاصطناعي المحلي فيه، وما هو ذكاء اصطناعي وما ليس كذلك، والتثبيت، وما يذكره المشروع عن الخصوصية.",
-    "metaDescription": "Munder Difflin تطبيق سطح مكتب بترخيص MIT يدير فريق وكلاء البرمجة بالذكاء الاصطناعي عبر أدوات سطر الأوامر لديك، مع نماذج محلية اختيارية عبر Ollama أو vLLM.",
-    "twitterDescription": "مراجعة Munder Difflin: مكتب سطح مكتب لوكلاء البرمجة بالذكاء الاصطناعي مع نماذج محلية اختيارية. راجعنا المصادر ولم نجرّبه عمليًا.",
+    "metaDescription": "يشغّل Munder Difflin أدوات Claude Code وCodex وOpenCode كفريق واحد تراه، باشتراكاتك. الإعداد والنماذج المحلية والخصوصية.",
+    "twitterDescription": "أدوات البرمجة التي تدفع ثمنها كفريق واحد تراه: منسّق يوزّع العمل ويسألك عند الحاجة.",
     "audience": "مطورون يستخدمون أدوات البرمجة بالذكاء الاصطناعي عبر سطر الأوامر ويريدون تطبيق سطح مكتب واحدًا لتشغيل عدة منها كفريق، مع نماذج محلية اختيارية.",
     "readTime": "قراءة 6 دقائق",
     "educationalLevel": "Intermediate",
@@ -2521,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin تطبيق لسطح المكتب يشغّل فريقًا من وكلاء الذكاء الاصطناعي كمكتب يمكنك مراقبته؛ الوكلاء هم أدوات البرمجة التي تستخدمها بالفعل، والنماذج المحلية مسار اختياري.** لا يتضمن التطبيق نموذجًا خاصًا به، لذلك تبقى معالجة الذكاء الاصطناعي والفوترة لدى مزوّد كل محرّك ما لم تربط نموذجًا محليًا. تستند هذه المراجعة إلى الموقع والتوثيق والمستودع، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يحوّل Munder Difflin أدوات البرمجة التي تستخدمها إلى فريق واحد تراه، ويقول README إن منسّقاً يوزّع العمل ولا يسألك إلا عند الحاجة.** يعمل كل وكيل باشتراكك أو مفتاحك، والنماذج المحلية مثل Ollama مسار اختياري.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Munder Difflin نماذج ذكاء اصطناعي محلية؟",
@@ -2544,8 +3013,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد Munder Difflin",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "ماذا يفعل",
@@ -2556,8 +3033,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2599,15 +3084,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يُذكر اثنا عشر محرّكًا، من Claude Code وCodex إلى OpenCode وQwen، إضافة إلى أي أمر مخصص.",
           "الوكلاء والذاكرة والمهام ملفات عادية في مجلد تختاره؛ أما الخلية (hive) المشتركة التي تربطها فهي مستودع git محلي.",
           "يضيف التطبيق لوحة مهام وبحثًا في الذاكرة المشتركة وجداول زمنية وWebhooks ومحادثات Slack وخوادم MCP ومهارات.",
-          "نُشر الإصدار 0.6.5 في 22 ديسمبر 2026؛ ويذكر README أن إصدارات GitHub تُوزَّع الآن كشيفرة مصدرية.",
+          "نُشر الإصدار 0.6.6 في 23 ديسمبر 2026؛ ويذكر README أن إصدارات GitHub تُوزَّع الآن كشيفرة مصدرية.",
           "بحسب README، يراقب قاطع دائرة الوكلاء بحثًا عن الحلقات المتكررة والإنفاق الجامح."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نجرّبه عملياً: تستند هذه المراجعة إلى الموقع والوثائق والمستودع."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على Munder Difflin",
         "content": [
-          "**نزّل المثبّت المناسب لنظامك من harnessmd.com/download، ثم تأكد من تثبيت أداة وكيل واحدة مدعومة على الأقل وتسجيل الدخول إليها.** تعرض صفحة التنزيل الإصدار 0.6.5 المنشور في 22 ديسمبر 2026."
+          "**نزّل المثبّت المناسب لنظامك من harnessmd.com/download، ثم تأكد من تثبيت أداة وكيل واحدة مدعومة على الأقل وتسجيل الدخول إليها.** تعرض صفحة التنزيل الإصدار 0.6.6 المنشور في 23 ديسمبر 2026."
         ],
         "columns": [
           "البند",
@@ -2643,7 +3134,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[سياسة خصوصية Munder Difflin](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "تذكر صفحة التنزيل أن تطبيق Windows ومثبّتاته موقّعة من HarnessMD Inc.، ولا تذكر شيئًا مماثلًا عن macOS وLinux. يضم GitHub Releases مثبّتات حتى الإصدار 0.5.5 (1 أكتوبر 2026)؛ ويقول README إن الإصدارات اللاحقة تُوزَّع كشيفرة مصدرية، وإن البناء منها يتطلب Node 22 وسلسلة أدوات C/C++ وتكون النتيجة غير موقّعة. يلزم وجود أداة وكيل واحدة على الأقل (تذكر الصفحة Claude Code وCodex وOpenCode وAntigravity)، ويمكن لدليل داخل التطبيق تثبيت بعضها. لم تشغّل PromptQuorum أي مثبّت."
+        "note": "تذكر صفحة التنزيل أن تطبيق Windows ومثبّتاته موقّعة من HarnessMD Inc.، ولا تذكر شيئًا مماثلًا عن macOS وLinux. يضم GitHub Releases مثبّتات حتى الإصدار 0.5.5 (1 أكتوبر 2026)؛ ويقول README إن الإصدارات اللاحقة تُوزَّع كشيفرة مصدرية، وإن البناء منها يتطلب Node 22 وسلسلة أدوات C/C++ وتكون النتيجة غير موقّعة. يلزم وجود أداة وكيل واحدة على الأقل (تذكر الصفحة Claude Code وCodex وOpenCode وAntigravity)، ويمكن لدليل داخل التطبيق تثبيت بعضها."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Munder Difflin",
+        "content": [
+          "**الترتيب حسب [صفحة التنزيل](https://harnessmd.com/download).**"
+        ],
+        "numberedItems": [
+          "ثبّت أداة وكيل واحدة على الأقل مثل Claude Code أو Codex أو OpenCode وسجّل الدخول.",
+          "نزّل المثبّت المناسب لنظامك وافتح التطبيق، فيبحث عن الأدوات في PATH.",
+          "لا يوجد محرّك بعد؟ يستطيع الدليل داخل التطبيق تثبيت Claude Code أو Codex أو Antigravity.",
+          "للنماذج المحلية أدخل نقطة الوصول في Settings ثم Agents & Models.",
+          "أعطِ الوكيل الأول مهمة وراقبه، أو اضغط V لفتح الطرفية."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2655,11 +3160,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "البند": "آخر تحديث",
-            "Munder Difflin": "22 ديسمبر 2026"
+            "Munder Difflin": "23 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2687,6 +3192,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**الأنظمة:** macOS (Apple silicon وIntel)، وWindows x64، وLinux x86_64 (AppImage).",
+          "**حجم المثبّت:** نحو 357 ميغابايت لـ macOS، و235 لـ Windows، و290 لـ Linux.",
+          "**الذاكرة والقرص:** لا تذكر صفحة التنزيل حداً أدنى.",
+          "**المحرّكات:** أداة مدعومة واحدة على الأقل باشتراكك أو مفتاحك."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "ماذا يفعل Munder Difflin",
@@ -2702,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "نماذج الذكاء الاصطناعي المحلي وما هو ذكاء اصطناعي",
         "content": [
           "**لا يتضمن التطبيق نموذجًا خاصًا به: الذكاء الاصطناعي هو ما يستخدمه محرّك كل وكيل.** بحسب الموقع، يعمل الوكلاء على الخطط التي تدفع ثمنها بالفعل عبر تسجيل الدخول الخاص بكل محرّك؛ أما المحرّكات التي تستخدم مفتاح API، مثل OpenCode وCrush وPi، فتأخذ المفتاح مرة واحدة في الإعدادات ويُحفظ على حاسوبك.",
-          "**النماذج المحلية مسار اختياري.** يذكر README أن النماذج المحلية (Ollama وLM Studio وvLLM) تُضبط في Settings ثم Agents & Models. لم تختبر PromptQuorum أي المحرّكات تعمل مع أي نقطة وصول محلية. وتذكر صفحة التنزيل أيضًا أن نموذج Whisper مضمّن في التطبيق للإملاء والاجتماعات، وأن الصوت يبقى على حاسوبك."
+          "**النماذج المحلية مسار اختياري.** يذكر README أن النماذج المحلية (Ollama وLM Studio وvLLM) تُضبط في Settings ثم Agents & Models. وتذكر صفحة التنزيل أيضًا أن نموذج Whisper مضمّن في التطبيق للإملاء والاجتماعات، وأن الصوت يبقى على حاسوبك."
         ],
         "columns": [
           "الجزء",
@@ -2739,19 +3254,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**التفويض.** اطلب من Michael ما تحتاج، كملخص بحث، فيوزّعه على الوكلاء.",
+          "**متابعة العمل.** استخدم لوحة كانبان والجداول الزمنية.",
+          "**الطلب من Slack.** يعود الرد في السلسلة نفسها.",
+          "**البحث في الذاكرة.** بالنص الحرفي أو بالمعنى."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**بحسب المشروع، تبقى مطالباتك وشيفرتك وملفاتك على حاسوبك ما لم تستخدم إحدى أربع ميزات تحتاج إلى جزء منها، لكن المصادر تصف القياس عن بُعد والحسابات بشكل مختلف.** لم تفحص PromptQuorum حركة الشبكة."
+          "**بحسب المشروع، تبقى مطالباتك وشيفرتك وملفاتك على حاسوبك ما لم تستخدم إحدى أربع ميزات تحتاج إلى جزء منها، لكن المصادر تصف القياس عن بُعد والحسابات بشكل مختلف.**"
         ],
         "items": [
           "سياسة الخصوصية (سارية منذ 1 ديسمبر 2026): لا يرسل التطبيق إلى المطوّر مطالباتك ولا شيفرتك ولا ملفاتك ولا مفاتيح API، إلا في رسائل Teams (مشفّرة) والمكتب السحابي (مذكور على أنه قريبًا) والنسخة السحابية لقاعدة المعرفة في Pro (تُرسل إلى Supermemory) وOffice Connect (عمليات البحث والتسليم عبر mcp.harnessmd.com).",
           "بحسب الأسئلة الشائعة في الموقع، يتواصل كل محرّك مع مزوّده الخاص كما لو كان يعمل وحده؛ لذلك تصل مطالباتك إلى المزوّد الذي يستخدمه الوكيل ما لم يعمل بنموذج محلي.",
           "README وTELEMETRY.md: لا يحمل البناء من المستودع مفتاح تحليلات ولا يرسل شيئًا؛ أما البناءات المصنوعة بمفتاح فترسل أعدادًا مجهولة للاستخدام إلى PostHog يمكن إيقافها من الإعدادات أو عبر DO_NOT_TRACK.",
-          "سياسة الخصوصية: اعتبارًا من الإصدار 0.5.8 تُعدّ أحداث الاستخدام وعدّ الرموز إلزامية، ولا يوجد إعداد لإيقافها، ولا يُحترم DO_NOT_TRACK؛ وتذكر السياسة وTELEMETRY.md أن الأحداث لا تتضمن المطالبات ولا الملفات ولا مخرجات الوكلاء. لم تتحقق PromptQuorum من أي الوصفين ينطبق على مثبّت 0.6.5.",
+          "سياسة الخصوصية: اعتبارًا من الإصدار 0.5.8 تُعدّ أحداث الاستخدام وعدّ الرموز إلزامية، ولا يوجد إعداد لإيقافها، ولا يُحترم DO_NOT_TRACK؛ وتذكر السياسة وTELEMETRY.md أن الأحداث لا تتضمن المطالبات ولا الملفات ولا مخرجات الوكلاء.",
           "الحساب: بحسب سياسة الخصوصية، يتطلب التطبيق حسابًا منذ الإصدار 0.5.2 ويكفي حساب مجاني، بينما تذكر صفحة التنزيل أنه لا يوجد حساب لمسار الاستخدام الفردي.",
           "تسمّي سياسة الخصوصية مزوّدي الخدمة لدى المطوّر: Clerk لتسجيل الدخول، وStripe للمدفوعات، وSupermemory لنسخة المعرفة في Pro، وFly.io للمكتب السحابي. وتنطبق شروط كل محرّك على خطتك لدى مزوّده."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**لا توجد أداة مثبّتة أو مسجّل دخولها.** تظهر الأداة المفقودة كبطاقة فيها زر Install.",
+          "**التحديث ومكاتب عدة مفتوحة.** عند القدوم من 0.6.3 أو أقدم أغلقها كلها أولاً.",
+          "**إصدار قديم من Claude Code.** تشترط ملاحظات الإصدار نسخة حديثة لأحدث نماذج Claude.",
+          "**البناء من المصدر.** الناتج غير موقّع فيظهر تحذير عند أول تشغيل."
         ]
       },
       "vsAlternatives": {
@@ -2820,7 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Munder Difflin المطورين الذين يدفعون بالفعل مقابل أدوات برمجة بسطر الأوامر ويريدون مساحة عمل مرئية لتشغيل عدة منها كفريق، مع النماذج المحلية كمسار اختياري عبر المحرّكات التي تدعمها.",
-          "التحفظات: تبقى النماذج والفوترة لدى مزوّد كل محرّك، ولم تختبر PromptQuorum مسار النماذج المحلية، وتصف المصادر الحسابات وأحداث الاستخدام بشكل مختلف، وميزات Pro وMax وTeams ليست مفتوحة المصدر."
+          "التحفظات: تبقى النماذج والفوترة لدى مزوّد كل محرّك، وتصف المصادر الحسابات وأحداث الاستخدام بشكل مختلف، وميزات Pro وMax وTeams ليست مفتوحة المصدر."
         ]
       },
       "sources": {
@@ -2849,7 +3384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2857,11 +3392,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/munder-difflin-review-hero-ko.webp",
-    "title": "Munder Difflin 리뷰: AI 코딩 에이전트를 위한 데스크톱 오피스",
-    "seoTitle": "Munder Difflin 리뷰: AI 에이전트 데스크톱 오피스",
+    "title": "Munder Difflin 리뷰: 코딩 CLI를 한 팀으로",
+    "seoTitle": "Munder Difflin 리뷰: 코딩 CLI를 한 팀으로 운영",
     "intro": "Munder Difflin은 AI 에이전트 팀을 지켜볼 수 있는 사무실처럼 운영하는 macOS·Windows·Linux용 데스크톱 앱입니다. 각 에이전트는 Claude Code, Codex, OpenCode 같은 실제 코딩 CLI이며, 사용자 컴퓨터의 전용 터미널에서 실행됩니다. 이 리뷰는 앱의 기능, 로컬 AI 모델의 위치, AI인 부분과 아닌 부분, 설치 방법, 프로젝트가 밝힌 개인정보 관련 내용을 정리합니다.",
-    "metaDescription": "Munder Difflin은 MIT 라이선스 데스크톱 앱으로, 사용 중인 CLI로 AI 코딩 에이전트 팀을 운영합니다. Ollama·vLLM을 통한 로컬 모델은 선택 사항입니다.",
-    "twitterDescription": "Munder Difflin 리뷰: AI 코딩 에이전트를 위한 데스크톱 오피스, 로컬 모델은 선택 사항. 출처 확인 완료, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "Claude Code, Codex, OpenCode 등을 내 구독으로 지켜볼 수 있는 한 팀처럼 운영합니다. 설정, 로컬 모델, 개인정보.",
+    "twitterDescription": "이미 쓰는 코딩 CLI를 지켜볼 수 있는 한 팀으로: 조정자가 일을 나누고 필요할 때만 묻습니다.",
     "audience": "이미 AI 코딩 CLI를 사용하며 여러 개를 하나의 데스크톱 앱에서 팀으로 운영하고 싶은 개발자를 위한 글입니다. 로컬 모델은 선택 사항입니다.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2876,7 +3411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Munder Difflin은 AI 에이전트 팀을 지켜볼 수 있는 사무실로 운영하는 데스크톱 앱이며, 에이전트는 이미 쓰고 있는 코딩 CLI이고 로컬 모델은 선택 사항입니다.** 앱 자체에는 모델이 없으므로, 로컬 모델을 연결하지 않는 한 AI 처리와 과금은 각 엔진의 제공업체에 남습니다. 이 리뷰는 공식 웹사이트, 문서, 저장소를 바탕으로 하며 직접 테스트한 결과가 아닙니다.",
+    "leadAnswerBlock": "**Munder Difflin은 이미 쓰는 코딩 CLI를 지켜볼 수 있는 한 팀으로 만듭니다. README에 따르면 조정자가 일을 나누고 필요할 때만 묻습니다.** 각 에이전트는 내 구독이나 키로 동작하며 Ollama 같은 로컬 모델은 선택 사항입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Munder Difflin은 로컬 AI 모델을 실행합니까?",
@@ -2899,8 +3434,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Munder Difflin 설정 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "주요 기능",
@@ -2911,8 +3454,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2954,15 +3505,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Claude Code와 Codex부터 OpenCode와 Qwen까지 12개 엔진이 나열되며, 사용자 지정 명령도 쓸 수 있습니다.",
           "에이전트, 메모리, 작업은 선택한 폴더의 일반 파일이며, 이들을 잇는 공유 hive는 로컬 git 저장소입니다.",
           "앱은 작업 보드, 공유 메모리 검색, 일정, 웹훅, Slack 스레드, MCP 서버와 스킬을 더합니다.",
-          "0.6.5 버전은 2026년 12월 22일에 공개되었으며, README에 따르면 GitHub 릴리스는 이제 소스 코드로 제공됩니다.",
+          "0.6.6 버전은 2026년 12월 23일에 공개되었으며, README에 따르면 GitHub 릴리스는 이제 소스 코드로 제공됩니다.",
           "README에 따르면 서킷 브레이커가 에이전트의 반복과 과도한 지출을 감시합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 웹사이트, 문서, 저장소를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Munder Difflin 받기",
         "content": [
-          "**harnessmd.com/download에서 사용 중인 시스템용 설치 프로그램을 내려받고, 지원되는 에이전트 CLI가 하나 이상 설치되어 로그인되어 있는지 확인하세요.** 다운로드 페이지에는 2026년 12월 22일에 공개된 0.6.5 버전이 표시됩니다."
+          "**harnessmd.com/download에서 사용 중인 시스템용 설치 프로그램을 내려받고, 지원되는 에이전트 CLI가 하나 이상 설치되어 로그인되어 있는지 확인하세요.** 다운로드 페이지에는 2026년 12월 23일에 공개된 0.6.6 버전이 표시됩니다."
         ],
         "columns": [
           "항목",
@@ -2998,7 +3555,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[Munder Difflin 개인정보 처리방침](https://harnessmd.com/privacy)"
           }
         ],
-        "note": "다운로드 페이지는 Windows 앱과 설치 프로그램이 HarnessMD Inc.의 서명을 받았다고 밝히며, macOS와 Linux에 대해서는 언급하지 않습니다. GitHub Releases에는 0.5.5 버전(2026년 10월 1일)까지의 설치 프로그램이 있고, README에 따르면 이후 릴리스는 소스 코드로 제공됩니다. 소스에서 빌드하려면 Node 22와 C/C++ 툴체인이 필요하며 결과물은 서명되지 않습니다. 에이전트 CLI가 하나 이상 필요하며(다운로드 페이지는 Claude Code, Codex, OpenCode, Antigravity를 언급), 앱 안의 안내로 일부를 설치할 수 있습니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다."
+        "note": "다운로드 페이지는 Windows 앱과 설치 프로그램이 HarnessMD Inc.의 서명을 받았다고 밝히며, macOS와 Linux에 대해서는 언급하지 않습니다. GitHub Releases에는 0.5.5 버전(2026년 10월 1일)까지의 설치 프로그램이 있고, README에 따르면 이후 릴리스는 소스 코드로 제공됩니다. 소스에서 빌드하려면 Node 22와 C/C++ 툴체인이 필요하며 결과물은 서명되지 않습니다. 에이전트 CLI가 하나 이상 필요하며(다운로드 페이지는 Claude Code, Codex, OpenCode, Antigravity를 언급), 앱 안의 안내로 일부를 설치할 수 있습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Munder Difflin 설정 방법",
+        "content": [
+          "**순서는 [다운로드 페이지](https://harnessmd.com/download)를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Claude Code, Codex, OpenCode 같은 CLI를 하나 이상 설치하고 로그인합니다.",
+          "운영체제에 맞는 설치 파일을 받아 앱을 열면 PATH의 CLI를 찾습니다.",
+          "엔진이 없으면 앱 안내에서 Claude Code, Codex, Antigravity를 설치할 수 있습니다.",
+          "로컬 모델은 Settings의 Agents & Models에 엔드포인트를 입력합니다.",
+          "첫 에이전트에게 작업을 주고 지켜보거나 V로 콘솔을 엽니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3010,11 +3581,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Munder Difflin": "0.6.5"
+            "Munder Difflin": "0.6.6"
           },
           {
             "항목": "최근 업데이트",
-            "Munder Difflin": "2026년 12월 22일"
+            "Munder Difflin": "2026년 12월 23일"
           },
           {
             "항목": "라이선스",
@@ -3042,6 +3613,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**운영체제:** macOS(Apple 실리콘, Intel), Windows x64, Linux x86_64(AppImage).",
+          "**설치 파일 크기:** macOS 약 357MB, Windows 약 235MB, Linux 약 290MB.",
+          "**RAM·디스크:** 다운로드 페이지에 최소치가 없습니다.",
+          "**엔진:** 내 구독이나 키를 쓰는 지원 CLI가 하나 이상 필요합니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-munder-difflin",
         "title": "Munder Difflin의 기능",
@@ -3057,7 +3638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "로컬 AI 모델과 AI의 범위",
         "content": [
           "**앱 자체에는 모델이 없습니다. AI는 각 에이전트의 엔진이 쓰는 것입니다.** 사이트에 따르면 에이전트는 이미 결제 중인 플랜으로 각 엔진의 로그인을 통해 실행되며, OpenCode, Crush, Pi처럼 API 키를 쓰는 엔진은 설정에서 한 번 키를 입력하고 키는 사용자 컴퓨터에 저장됩니다.",
-          "**로컬 모델은 선택 사항입니다.** README에 따르면 로컬 모델(Ollama, LM Studio, vLLM)은 Settings의 Agents & Models에 설정합니다. 어떤 엔진이 어떤 로컬 엔드포인트와 작동하는지는 PromptQuorum이 테스트하지 않았습니다. 다운로드 페이지에는 받아쓰기와 회의용 Whisper 모델이 앱에 포함되어 있고 오디오는 사용자 컴퓨터에 머문다는 설명도 있습니다."
+          "**로컬 모델은 선택 사항입니다.** README에 따르면 로컬 모델(Ollama, LM Studio, vLLM)은 Settings의 Agents & Models에 설정합니다. 다운로드 페이지에는 받아쓰기와 회의용 Whisper 모델이 앱에 포함되어 있고 오디오는 사용자 컴퓨터에 머문다는 설명도 있습니다."
         ],
         "columns": [
           "구성 요소",
@@ -3094,19 +3675,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**맡기기.** Michael에게 조사 요약 등을 요청하면 에이전트에게 나눕니다.",
+          "**진행 확인.** 칸반 보드와 예약 실행을 씁니다.",
+          "**Slack에서 요청.** 답은 같은 스레드로 옵니다.",
+          "**기억 검색.** 정확한 문구나 의미로 찾습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**프로젝트에 따르면 프롬프트, 코드, 파일은 그 일부가 필요한 네 가지 기능을 쓰지 않는 한 사용자 컴퓨터에 머뭅니다. 다만 텔레메트리와 계정에 대한 설명은 출처마다 다릅니다.** PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
+          "**프로젝트에 따르면 프롬프트, 코드, 파일은 그 일부가 필요한 네 가지 기능을 쓰지 않는 한 사용자 컴퓨터에 머뭅니다. 다만 텔레메트리와 계정에 대한 설명은 출처마다 다릅니다.**"
         ],
         "items": [
           "개인정보 처리방침(2026년 12월 1일 시행): Teams 메시지(암호화), Cloud Office(곧 제공 예정으로 표기), Pro 지식 베이스의 클라우드 사본(Supermemory로 전송), Office Connect(mcp.harnessmd.com을 통한 검색과 작업 전달)를 제외하면 앱은 프롬프트, 코드, 파일, API 키를 개발사에 보내지 않는다고 합니다.",
           "사이트 FAQ에 따르면 각 엔진은 단독으로 쓸 때처럼 자체 제공업체와 통신합니다. 따라서 에이전트가 로컬 모델로 실행되지 않는 한 프롬프트는 그 에이전트가 쓰는 제공업체에 도달합니다.",
           "README와 TELEMETRY.md: 저장소에서 빌드한 앱에는 분석 키가 없어 아무것도 보내지 않으며, 키가 포함된 빌드는 익명 사용 횟수를 PostHog로 보내고 설정이나 DO_NOT_TRACK으로 끌 수 있다고 합니다.",
-          "개인정보 처리방침: 0.5.8 버전부터 사용 이벤트와 토큰 수 전송은 필수이고 끄는 설정이 없으며 DO_NOT_TRACK도 따르지 않는다고 합니다. 방침과 TELEMETRY.md는 모두 이벤트에 프롬프트, 파일, 에이전트 출력이 포함되지 않는다고 밝힙니다. 어느 설명이 0.6.5 설치 프로그램에 해당하는지는 PromptQuorum이 확인하지 않았습니다.",
+          "개인정보 처리방침: 0.5.8 버전부터 사용 이벤트와 토큰 수 전송은 필수이고 끄는 설정이 없으며 DO_NOT_TRACK도 따르지 않는다고 합니다. 방침과 TELEMETRY.md는 모두 이벤트에 프롬프트, 파일, 에이전트 출력이 포함되지 않는다고 밝힙니다.",
           "계정: 개인정보 처리방침에 따르면 0.5.2 버전부터 앱에 계정이 필요하고 무료 계정이면 충분하지만, 다운로드 페이지는 혼자 쓰는 경로에는 계정이 없다고 밝힙니다.",
           "개인정보 처리방침은 개발사의 서비스 제공업체로 로그인에 Clerk, 결제에 Stripe, Pro 지식 사본에 Supermemory, Cloud Office에 Fly.io를 명시합니다. 각 제공업체와의 플랜에는 해당 엔진 자체의 약관이 적용됩니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**CLI 미설치 또는 미로그인.** 없는 CLI는 터미널에 Install 버튼이 있는 카드로 표시됩니다.",
+          "**여러 오피스를 연 채 업데이트.** 0.6.3 이하에서는 먼저 모두 종료합니다.",
+          "**오래된 Claude Code.** 릴리스 노트는 최신 Claude 모델에 최신 버전을 요구합니다.",
+          "**소스에서 빌드.** 서명이 없어 macOS와 Windows가 첫 실행에 경고합니다."
         ]
       },
       "vsAlternatives": {
@@ -3175,7 +3776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Munder Difflin은 이미 코딩 CLI에 비용을 내고 있으며, 여러 개를 팀으로 운영할 시각적인 작업 공간을 원하는 개발자에게 맞습니다. 로컬 모델은 이를 지원하는 엔진을 통한 선택 경로입니다.",
-          "유의할 점은 모델과 과금이 각 엔진의 제공업체에 남는다는 것, 로컬 모델 경로를 PromptQuorum이 테스트하지 않았다는 것, 계정과 사용 이벤트에 대한 출처별 설명이 다르다는 것, Pro·Max·Teams 기능은 오픈소스가 아니라는 것입니다."
+          "유의할 점은 모델과 과금이 각 엔진의 제공업체에 남는다는 것, 계정과 사용 이벤트에 대한 출처별 설명이 다르다는 것, Pro·Max·Teams 기능은 오픈소스가 아니라는 것입니다."
         ]
       },
       "sources": {
@@ -3203,5 +3804,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

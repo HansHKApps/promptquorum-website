@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-en.webp",
-    "title": "Witsy Review: Desktop AI Assistant and MCP Client",
-    "seoTitle": "Witsy Review: Desktop AI Assistant With Local Model Use",
+    "title": "Witsy Review: MCP Tools With Ollama and Almost Any LLM",
+    "seoTitle": "Witsy Review: MCP Tools With Ollama and Cloud Models",
     "intro": "⚠️ **No update since April 23, 2026: Witsy has had no push to its repository for more than six months, and its latest release (3.5.2) is from March 4, 2026. It may be unmaintained. Check the project before relying on it.** This review covers what the app does, which parts can run on your computer and how it compares.",
-    "metaDescription": "Witsy is an AGPL-3.0 desktop AI assistant with Ollama, LM Studio and MCP support. No update since April 2026. Setup, data flow and alternatives.",
-    "twitterDescription": "Witsy review: open-source desktop AI assistant and MCP client, with no update since April 2026. Sources checked, not hands-on tested.",
+    "metaDescription": "Witsy is a free desktop assistant that, per its README, runs MCP servers with almost any LLM, including local Ollama models. Setup and alternatives.",
+    "twitterDescription": "Witsy runs MCP servers with almost any LLM, its README says, including local Ollama models, and works inside other apps by shortcut.",
     "audience": "Desktop users who want one app for local and cloud models plus MCP tools, and who accept the risk of a project that has gone quiet.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy is an open-source desktop assistant that connects to model providers you set up, including Ollama and LM Studio on your own computer, and acts as an MCP client.** It is a hybrid: whether a request stays local depends on the provider and tools you pick. This review is based on the repository and its source files, not on hands-on testing.",
+    "leadAnswerBlock": "**Witsy lets you use MCP tools with almost any language model, its README says, including free local models through Ollama.** It is an open-source desktop assistant for Windows, macOS and Linux that also works inside other applications by keyboard shortcut. ⚠️ **No update since April 23, 2026: the latest release (3.5.2) is from March 4, 2026, so Witsy may be unmaintained. Check the project before relying on it.**",
     "quickAnswerTop": {
       "en": {
         "question": "Can Witsy run with local models only?",
@@ -58,8 +58,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Witsy",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "What It Does",
@@ -70,8 +78,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Maintenance",
         "anchor": "maintenance"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -115,6 +131,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "You can chat with your own documents.",
           "Voice features include dictation and read-aloud.",
           "The code now lives in the Kochava-Studios organisation on GitHub."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review is based on the repository and its source files."
+          }
         ]
       },
       "getIt": {
@@ -158,6 +180,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com redirects to the GitHub repository, so there is no separate product website, and no privacy policy was found. The Homebrew cask requires macOS 12 or newer."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Witsy",
+        "content": [
+          "**The order follows the [README](https://github.com/Kochava-Studios/witsy#readme).**"
+        ],
+        "numberedItems": [
+          "Download the installer from the [3.5.2 release](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2), or on macOS run `brew install --cask witsy`.",
+          "For local chat, install Ollama or LM Studio and download a model there.",
+          "For cloud models, enter your own API key for each provider in Witsy.",
+          "Try Prompt Anywhere in a text field with `Shift+Control+Space`.",
+          "Select text in any app and press `Alt+Control+Space` for AI commands."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -213,6 +249,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Platforms:** Release 3.5.2 ships builds for macOS (Apple Silicon and Intel), Windows (x64, ARM64) and Linux (x64).",
+          "**Download size:** about 300 MB to 570 MB, depending on the package.",
+          "**Local models:** the README gives no RAM or GPU minimum; it depends on the model you run in Ollama or LM Studio.",
+          "**Local Whisper:** needs a download of large model files."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "What Witsy Does",
@@ -225,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "What Runs Locally and What Does Not",
         "content": [
-          "**Local use is possible for chat, document embeddings and dictation, but it is a choice you make in the settings.** PromptQuorum did not inspect the app's network traffic."
+          "**Local use is possible for chat, document embeddings and dictation, but it is a choice you make in the settings.**"
         ],
         "columns": [
           "Function",
@@ -263,6 +309,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The HTTP API listens on localhost by default."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Write in place.** `Shift+Control+Space` opens a prompt and inserts the answer into the app you are in.",
+          "**Rework selected text.** `Alt+Control+Space` runs an AI command on your selection.",
+          "**Ask your files.** Create a document repository, add documents and attach it to a chat.",
+          "**Script it.** The local HTTP API listens on port 8090 by default."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "Maintenance Status",
@@ -270,6 +326,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**The latest commit on the main branch is from April 9, 2026, and nothing has been released since 3.5.2.** The changelog shows a 3.6.0 marked as work in progress.",
           "The repository moved: a commit of April 8, 2026 titled \"relocation\" switched the project's links to Kochava-Studios, whose GitHub profile describes it as the research and development arm of Kochava, Inc. The repository is not archived.",
           "The old address, nbonamy/witsy, now shows a banner for a different product, Korus, described there as from the creator of Witsy. PromptQuorum found no statement there or in the current README about Witsy's future."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**No key, no cloud model.** Cloud providers need your own API key.",
+          "**Documents without an embedding model.** OpenAI embeddings need a key; Ollama needs an embedding model.",
+          "**Wrong API port.** If 8090 is busy, Witsy takes the next free one; the tray menu shows it.",
+          "**Exposing the API.** The HTTP server is local by default; add authentication before any external access."
         ]
       },
       "vsAlternatives": {
@@ -339,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Witsy covers a wide range in one desktop app: local and cloud providers, MCP, document chat and system-wide shortcuts.",
-          "The main reservation is maintenance: with no update since April 2026, fixes and support for newer models or APIs may not arrive. For a new setup, look at an actively updated alternative first. PromptQuorum has not tested the app."
+          "The main reservation is maintenance: with no update since April 2026, fixes and support for newer models or APIs may not arrive. For a new setup, look at an actively updated alternative first."
         ]
       },
       "sources": {
@@ -365,9 +431,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "MCP tools with almost any LLM, including local Ollama models",
+      "fact": "The README says Witsy lets you run MCP servers with virtually any LLM and that Ollama can run models locally for free.",
+      "sourceUrl": "https://github.com/Kochava-Studios/witsy#what-is-witsy",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/Kochava-Studios/witsy"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -375,11 +448,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-de.webp",
-    "title": "Witsy Test: Desktop-KI-Assistent und MCP-Client",
-    "seoTitle": "Witsy Test: Desktop-KI-Assistent für lokale Modelle",
-    "intro": "⚠️ **Kein Update seit dem 23. April 2026: Im Repository von Witsy gab es seit mehr als sechs Monaten keinen Push, die neueste Version (3.5.2) stammt vom 4. März 2026. Möglicherweise wird das Projekt nicht mehr gepflegt. Prüfen Sie es, bevor Sie sich darauf verlassen.** Dieser Test zeigt, was die App kann, welche Teile auf Ihrem Rechner laufen können und wie sie im Vergleich dasteht.",
-    "metaDescription": "Witsy ist ein Desktop-KI-Assistent (AGPL-3.0) mit Ollama, LM Studio und MCP. Seit April 2026 kein Update. Einrichtung, Datenfluss und Alternativen.",
-    "twitterDescription": "Witsy im Test: quelloffener Desktop-KI-Assistent und MCP-Client, seit April 2026 ohne Update. Quellen geprüft, nicht selbst getestet.",
+    "title": "Witsy Review: MCP-Werkzeuge mit Ollama und fast jedem LLM",
+    "seoTitle": "Witsy Review: MCP-Tools mit Ollama und Cloud-Modellen",
+    "intro": "⚠️ **Kein Update seit dem 23. April 2026: Im Repository von Witsy gab es seit mehr als sechs Monaten keinen Push, die neueste Version (3.5.2) stammt vom 4. März 2026. Möglicherweise wird das Projekt nicht mehr gepflegt. Prüfen Sie es, bevor Sie sich darauf verlassen.** Diese Rezension zeigt, was die App kann, welche Teile auf Ihrem Rechner laufen können und wie sie im Vergleich dasteht.",
+    "metaDescription": "Witsy ist ein kostenloser Desktop-Assistent, der laut README MCP-Server mit fast jedem LLM nutzt, auch mit lokalen Ollama-Modellen.",
+    "twitterDescription": "Witsy nutzt laut README MCP-Server mit fast jedem LLM, auch mit lokalen Ollama-Modellen, und arbeitet per Tastenkürzel in anderen Apps.",
     "audience": "Desktop-Nutzer, die eine App für lokale und Cloud-Modelle samt MCP-Werkzeugen wollen und das Risiko eines ruhenden Projekts akzeptieren.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -394,7 +467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy ist ein quelloffener Desktop-Assistent, der sich mit von Ihnen eingerichteten Modellanbietern verbindet, darunter Ollama und LM Studio auf dem eigenen Rechner, und als MCP-Client arbeitet.** Es ist ein Hybrid: Ob eine Anfrage lokal bleibt, hängt von Anbieter und Werkzeugen ab. Dieser Test beruht auf dem Repository und seinen Quelldateien, nicht auf eigenen Praxistests.",
+    "leadAnswerBlock": "**Mit Witsy nutzen Sie laut README MCP-Werkzeuge mit fast jedem Sprachmodell, auch mit kostenlosen lokalen Modellen über Ollama.** Der quelloffene Desktop-Assistent für Windows, macOS und Linux arbeitet per Tastenkürzel auch in anderen Programmen. ⚠️ **Seit dem 23. April 2026 kein Update: Das neueste Release (3.5.2) stammt vom 4. März 2026, Witsy wird womöglich nicht mehr gepflegt. Prüfen Sie das Projekt, bevor Sie sich darauf verlassen.**",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Witsy nur mit lokalen Modellen arbeiten?",
@@ -417,8 +490,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Witsy einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Funktionen",
@@ -429,8 +510,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Pflegestand",
         "anchor": "maintenance"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -474,6 +563,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sie können mit eigenen Dokumenten chatten.",
           "Zu den Sprachfunktionen gehören Diktat und Vorlesen.",
           "Der Code liegt jetzt in der GitHub-Organisation Kochava-Studios."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst ausprobiert: Diese Rezension stützt sich auf das Repository und seine Quelldateien."
+          }
         ]
       },
       "getIt": {
@@ -517,6 +612,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com leitet auf das GitHub-Repository weiter, eine eigene Produktwebsite gibt es also nicht, und eine Datenschutzerklärung wurde nicht gefunden. Das Homebrew-Paket verlangt macOS 12 oder neuer."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Witsy einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der [README](https://github.com/Kochava-Studios/witsy#readme).**"
+        ],
+        "numberedItems": [
+          "Installer aus dem [Release 3.5.2](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2) laden oder unter macOS `brew install --cask witsy` ausführen.",
+          "Für lokalen Chat Ollama oder LM Studio installieren und dort ein Modell laden.",
+          "Für Cloud-Modelle in Witsy je Anbieter den eigenen API-Schlüssel eintragen.",
+          "Prompt Anywhere in einem Textfeld mit `Shift+Control+Space` ausprobieren.",
+          "Text in einer App markieren und für KI-Befehle `Alt+Control+Space` drücken."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -572,6 +681,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "items": [
+          "**Plattformen:** Release 3.5.2 liefert Builds für macOS (Apple Silicon und Intel), Windows (x64, ARM64) und Linux (x64).",
+          "**Downloadgröße:** je nach Paket etwa 300 bis 570 MB.",
+          "**Lokale Modelle:** Die README nennt kein RAM- oder GPU-Minimum; es hängt vom Modell in Ollama oder LM Studio ab.",
+          "**Lokales Whisper:** erfordert den Download großer Modelldateien."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "Was Witsy kann",
@@ -584,7 +703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "Was lokal läuft und was nicht",
         "content": [
-          "**Chat, Dokument-Embeddings und Diktat lassen sich lokal betreiben, das müssen Sie aber in den Einstellungen so wählen.** PromptQuorum hat den Netzwerkverkehr der App nicht untersucht."
+          "**Chat, Dokument-Embeddings und Diktat lassen sich lokal betreiben, das müssen Sie aber in den Einstellungen so wählen.**"
         ],
         "columns": [
           "Funktion",
@@ -622,6 +741,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die HTTP-API lauscht standardmäßig nur auf localhost."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Direkt schreiben.** `Shift+Control+Space` öffnet ein Eingabefenster und fügt die Antwort in Ihre App ein.",
+          "**Markierten Text bearbeiten.** `Alt+Control+Space` startet einen KI-Befehl auf der Auswahl.",
+          "**Eigene Dateien befragen.** Dokumentensammlung anlegen, Dateien hinzufügen und mit dem Chat verbinden.",
+          "**Per Skript nutzen.** Die lokale HTTP-API lauscht standardmäßig auf Port 8090."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "Pflegestand",
@@ -629,6 +758,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Der neueste Commit im Hauptzweig stammt vom 9. April 2026, und seit 3.5.2 ist keine Version erschienen.** Das Changelog führt eine 3.6.0 als in Arbeit.",
           "Das Repository ist umgezogen: Ein Commit vom 8. April 2026 mit dem Titel „relocation“ stellte die Projektlinks auf Kochava-Studios um, laut eigenem GitHub-Profil die Forschungs- und Entwicklungsabteilung von Kochava, Inc. Das Repository ist nicht archiviert.",
           "Die alte Adresse nbonamy/witsy zeigt heute ein Banner für ein anderes Produkt, Korus, dort beschrieben als vom Schöpfer von Witsy. PromptQuorum fand weder dort noch in der aktuellen README eine Aussage zur Zukunft von Witsy."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Ohne Schlüssel kein Cloud-Modell.** Cloud-Anbieter brauchen Ihren API-Schlüssel.",
+          "**Dokumente ohne Embedding-Modell.** OpenAI-Embeddings brauchen einen Schlüssel, Ollama ein Embedding-Modell.",
+          "**Falscher API-Port.** Ist 8090 belegt, nimmt Witsy den nächsten freien; das Tray-Menü zeigt ihn.",
+          "**API freigeben.** Der HTTP-Server ist standardmäßig lokal; vor externem Zugriff Authentifizierung ergänzen."
         ]
       },
       "vsAlternatives": {
@@ -698,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Witsy deckt in einer Desktop-App viel ab: lokale und Cloud-Anbieter, MCP, Dokumentenchat und systemweite Kürzel.",
-          "Der wichtigste Vorbehalt ist die Pflege: Ohne Update seit April 2026 kommen Korrekturen und Unterstützung für neuere Modelle oder APIs möglicherweise nicht mehr. Für eine neue Einrichtung sehen Sie sich zuerst eine aktiv gepflegte Alternative an. PromptQuorum hat die App nicht getestet."
+          "Der wichtigste Vorbehalt ist die Pflege: Ohne Update seit April 2026 kommen Korrekturen und Unterstützung für neuere Modelle oder APIs möglicherweise nicht mehr. Für eine neue Einrichtung sehen Sie sich zuerst eine aktiv gepflegte Alternative an."
         ]
       },
       "sources": {
@@ -726,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -734,11 +873,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-es.webp",
-    "title": "Análisis de Witsy: asistente de IA de escritorio y cliente MCP",
-    "seoTitle": "Witsy: análisis del asistente de IA con modelos locales",
+    "title": "Reseña de Witsy: herramientas MCP con Ollama y casi cualquier LLM",
+    "seoTitle": "Reseña Witsy: herramientas MCP con Ollama y la nube",
     "intro": "⚠️ **Sin actualizaciones desde el 23 de abril de 2026: el repositorio de Witsy no ha recibido ningún envío en más de seis meses y su última versión (3.5.2) es del 4 de marzo de 2026. Puede que el proyecto ya no se mantenga. Revísalo antes de depender de él.** Este análisis explica qué hace la app, qué partes pueden ejecutarse en tu equipo y cómo se compara.",
-    "metaDescription": "Witsy es un asistente de IA de escritorio (AGPL-3.0) con Ollama, LM Studio y MCP. Sin actualizaciones desde abril de 2026. Instalación y alternativas.",
-    "twitterDescription": "Análisis de Witsy: asistente de IA de escritorio y cliente MCP de código abierto, sin actualizaciones desde abril de 2026. Sin prueba práctica.",
+    "metaDescription": "Witsy es un asistente de escritorio gratuito que, según su README, usa servidores MCP con casi cualquier LLM, también modelos locales de Ollama.",
+    "twitterDescription": "Según su README, Witsy usa servidores MCP con casi cualquier LLM, incluidos modelos locales de Ollama, y actúa dentro de otras apps.",
     "audience": "Usuarios de escritorio que quieren una sola app para modelos locales y en la nube con herramientas MCP y aceptan el riesgo de un proyecto parado.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -753,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy es un asistente de escritorio de código abierto que se conecta a los proveedores de modelos que configures, incluidos Ollama y LM Studio en tu propio equipo, y actúa como cliente MCP.** Es un híbrido: que una petición se quede en local depende del proveedor y las herramientas elegidas. Este análisis se basa en el repositorio y su código fuente, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Según su README, Witsy permite usar herramientas MCP con casi cualquier modelo de lenguaje, incluidos modelos locales gratuitos con Ollama.** Es un asistente de escritorio de código abierto para Windows, macOS y Linux que también actúa en otras aplicaciones con atajos de teclado. ⚠️ **Sin actualizaciones desde el 23 de abril de 2026: la última versión (3.5.2) es del 4 de marzo de 2026, así que Witsy puede estar sin mantenimiento. Revisa el proyecto antes de depender de él.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Witsy funcionar solo con modelos locales?",
@@ -776,8 +915,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo configurar Witsy",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Qué hace",
@@ -788,8 +935,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Mantenimiento",
         "anchor": "maintenance"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -833,6 +988,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Puedes chatear con tus propios documentos.",
           "Las funciones de voz incluyen dictado y lectura en voz alta.",
           "El código está ahora en la organización Kochava-Studios de GitHub."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sin prueba práctica: esta reseña se basa en el repositorio y su código fuente."
+          }
         ]
       },
       "getIt": {
@@ -876,6 +1037,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com redirige al repositorio de GitHub, así que no hay una web de producto aparte, y no se encontró política de privacidad. El paquete de Homebrew requiere macOS 12 o posterior."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Witsy",
+        "content": [
+          "**El orden sigue el [README](https://github.com/Kochava-Studios/witsy#readme).**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de la [versión 3.5.2](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2) o, en macOS, ejecuta `brew install --cask witsy`.",
+          "Para chat local, instala Ollama o LM Studio y descarga allí un modelo.",
+          "Para modelos en la nube, introduce tu clave de API de cada proveedor en Witsy.",
+          "Prueba Prompt Anywhere en un campo de texto con `Shift+Control+Space`.",
+          "Selecciona texto en cualquier app y pulsa `Alt+Control+Space` para los comandos de IA."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -931,6 +1106,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Plataformas:** la versión 3.5.2 incluye compilaciones para macOS (Apple Silicon e Intel), Windows (x64, ARM64) y Linux (x64).",
+          "**Tamaño de descarga:** entre unos 300 y 570 MB según el paquete.",
+          "**Modelos locales:** el README no fija RAM ni GPU mínimas; depende del modelo que ejecutes en Ollama o LM Studio.",
+          "**Whisper local:** requiere descargar archivos de modelo grandes."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "Qué hace Witsy",
@@ -943,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "Qué se ejecuta en local y qué no",
         "content": [
-          "**El chat, los embeddings de documentos y el dictado pueden funcionar en local, pero hay que elegirlo en los ajustes.** PromptQuorum no inspeccionó el tráfico de red de la app."
+          "**El chat, los embeddings de documentos y el dictado pueden funcionar en local, pero hay que elegirlo en los ajustes.**"
         ],
         "columns": [
           "Función",
@@ -981,6 +1166,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La API HTTP escucha en localhost por defecto."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Escribir donde estás.** `Shift+Control+Space` abre un cuadro e inserta la respuesta en tu app.",
+          "**Reescribir una selección.** `Alt+Control+Space` ejecuta un comando de IA sobre el texto.",
+          "**Preguntar a tus archivos.** Crea un repositorio de documentos, añádelos y conéctalo al chat.",
+          "**Automatizar.** La API HTTP local escucha en el puerto 8090 por defecto."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "Estado de mantenimiento",
@@ -988,6 +1183,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**El último commit de la rama principal es del 9 de abril de 2026 y no se ha publicado nada desde la 3.5.2.** El registro de cambios muestra una 3.6.0 marcada como en desarrollo.",
           "El repositorio se trasladó: un commit del 8 de abril de 2026 titulado «relocation» cambió los enlaces del proyecto a Kochava-Studios, que su perfil de GitHub describe como la división de investigación y desarrollo de Kochava, Inc. El repositorio no está archivado.",
           "La dirección antigua, nbonamy/witsy, muestra ahora un banner de otro producto, Korus, descrito allí como del creador de Witsy. PromptQuorum no encontró ni allí ni en el README actual ninguna declaración sobre el futuro de Witsy."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Sin clave no hay modelo en la nube.** Los proveedores exigen tu clave de API.",
+          "**Documentos sin modelo de embeddings.** Los de OpenAI piden clave; Ollama necesita un modelo de embeddings.",
+          "**Puerto equivocado.** Si 8090 está ocupado, Witsy usa el siguiente; el menú de la bandeja lo muestra.",
+          "**Exponer la API.** El servidor HTTP es local por defecto; añade autenticación antes de abrirlo."
         ]
       },
       "vsAlternatives": {
@@ -1057,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Witsy abarca mucho en una sola app de escritorio: proveedores locales y en la nube, MCP, chat con documentos y atajos globales.",
-          "La principal reserva es el mantenimiento: sin actualizaciones desde abril de 2026, puede que no lleguen correcciones ni compatibilidad con modelos o API más nuevos. Para una instalación nueva, mira primero una alternativa que se actualice. PromptQuorum no ha probado la app."
+          "La principal reserva es el mantenimiento: sin actualizaciones desde abril de 2026, puede que no lleguen correcciones ni compatibilidad con modelos o API más nuevos. Para una instalación nueva, mira primero una alternativa que se actualice."
         ]
       },
       "sources": {
@@ -1085,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1093,11 +1298,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-fr.webp",
-    "title": "Test de Witsy : assistant IA de bureau et client MCP",
-    "seoTitle": "Witsy : test de l'assistant IA de bureau et modèles locaux",
-    "intro": "⚠️ **Aucune mise à jour depuis le 23 avril 2026 : le dépôt de Witsy n'a reçu aucun envoi depuis plus de six mois et la dernière version (3.5.2) date du 4 mars 2026. Le projet n'est peut-être plus maintenu. Vérifiez-le avant de vous y fier.** Ce test présente les fonctions, ce qui peut tourner sur votre ordinateur et la comparaison avec d'autres apps.",
-    "metaDescription": "Witsy est un assistant IA de bureau (AGPL-3.0) avec Ollama, LM Studio et MCP. Aucune mise à jour depuis avril 2026. Installation et alternatives.",
-    "twitterDescription": "Test de Witsy : assistant IA de bureau et client MCP open source, sans mise à jour depuis avril 2026. Sources vérifiées, non testé en pratique.",
+    "title": "Avis Witsy : outils MCP avec Ollama et presque tout LLM",
+    "seoTitle": "Avis Witsy : outils MCP avec Ollama et modèles cloud",
+    "intro": "⚠️ **Aucune mise à jour depuis le 23 avril 2026 : le dépôt de Witsy n'a reçu aucun envoi depuis plus de six mois et la dernière version (3.5.2) date du 4 mars 2026. Le projet n'est peut-être plus maintenu. Vérifiez-le avant de vous y fier.** Cet avis présente les fonctions, ce qui peut tourner sur votre ordinateur et la comparaison avec d'autres apps.",
+    "metaDescription": "Witsy est un assistant de bureau gratuit qui, selon son README, utilise des serveurs MCP avec presque tout LLM, y compris des modèles Ollama locaux.",
+    "twitterDescription": "Selon son README, Witsy utilise des serveurs MCP avec presque tout LLM, dont des modèles Ollama locaux, et agit dans d’autres apps.",
     "audience": "Utilisateurs de bureau qui veulent une seule application pour modèles locaux et cloud avec outils MCP et acceptent le risque d'un projet à l'arrêt.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1112,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy est un assistant de bureau open source qui se connecte aux fournisseurs de modèles que vous configurez, dont Ollama et LM Studio sur votre ordinateur, et sert de client MCP.** C'est un hybride : une requête reste locale ou non selon le fournisseur et les outils choisis. Ce test s'appuie sur le dépôt et son code source, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Selon son README, Witsy permet d’utiliser des outils MCP avec presque n’importe quel modèle, y compris des modèles locaux gratuits via Ollama.** Cet assistant de bureau open source pour Windows, macOS et Linux agit aussi dans d’autres applications par raccourci clavier. ⚠️ **Aucune mise à jour depuis le 23 avril 2026 : la dernière version (3.5.2) date du 4 mars 2026, Witsy n’est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.**",
     "quickAnswerTop": {
       "fr": {
         "question": "Witsy peut-il fonctionner avec des modèles locaux seulement ?",
@@ -1135,8 +1340,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Witsy",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Fonctions",
@@ -1147,8 +1360,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Maintenance",
         "anchor": "maintenance"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1192,6 +1413,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vous pouvez discuter avec vos propres documents.",
           "Les fonctions vocales comprennent la dictée et la lecture à voix haute.",
           "Le code se trouve désormais dans l'organisation GitHub Kochava-Studios."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sans essai pratique : cet avis s’appuie sur le dépôt et ses fichiers sources."
+          }
         ]
       },
       "getIt": {
@@ -1235,6 +1462,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com redirige vers le dépôt GitHub : il n'y a donc pas de site produit distinct, et aucune politique de confidentialité n'a été trouvée. Le paquet Homebrew exige macOS 12 ou plus récent."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Witsy",
+        "content": [
+          "**L’ordre suit le [README](https://github.com/Kochava-Studios/witsy#readme).**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installeur de la [version 3.5.2](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2), ou sous macOS lancez `brew install --cask witsy`.",
+          "Pour le chat local, installez Ollama ou LM Studio et téléchargez-y un modèle.",
+          "Pour les modèles cloud, saisissez votre clé API par fournisseur dans Witsy.",
+          "Essayez Prompt Anywhere dans un champ de texte avec `Shift+Control+Space`.",
+          "Sélectionnez du texte et appuyez sur `Alt+Control+Space` pour les commandes IA."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1290,6 +1531,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Plateformes :** la version 3.5.2 propose des builds macOS (Apple Silicon et Intel), Windows (x64, ARM64) et Linux (x64).",
+          "**Taille du téléchargement :** environ 300 à 570 Mo selon le paquet.",
+          "**Modèles locaux :** le README ne fixe aucun minimum de RAM ou de GPU ; tout dépend du modèle lancé dans Ollama ou LM Studio.",
+          "**Whisper local :** demande le téléchargement de gros fichiers de modèle."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "Ce que fait Witsy",
@@ -1302,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "Ce qui reste local et ce qui ne l'est pas",
         "content": [
-          "**Le chat, les embeddings de documents et la dictée peuvent fonctionner en local, à condition de le choisir dans les réglages.** PromptQuorum n'a pas inspecté le trafic réseau de l'application."
+          "**Le chat, les embeddings de documents et la dictée peuvent fonctionner en local, à condition de le choisir dans les réglages.**"
         ],
         "columns": [
           "Fonction",
@@ -1340,6 +1591,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "L'API HTTP écoute sur localhost par défaut."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Écrire sur place.** `Shift+Control+Space` ouvre une invite et insère la réponse dans l’application en cours.",
+          "**Retravailler une sélection.** `Alt+Control+Space` lance une commande IA sur le texte choisi.",
+          "**Interroger vos fichiers.** Créez un dépôt de documents, ajoutez-les et reliez-le à une discussion.",
+          "**Automatiser.** L’API HTTP locale écoute par défaut sur le port 8090."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "État de la maintenance",
@@ -1347,6 +1608,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Le dernier commit de la branche principale date du 9 avril 2026 et rien n'a été publié depuis la 3.5.2.** Le journal des modifications mentionne une 3.6.0 en cours.",
           "Le dépôt a déménagé : un commit du 8 avril 2026 intitulé « relocation » a redirigé les liens du projet vers Kochava-Studios, que son profil GitHub décrit comme la branche recherche et développement de Kochava, Inc. Le dépôt n'est pas archivé.",
           "L'ancienne adresse, nbonamy/witsy, affiche aujourd'hui une bannière pour un autre produit, Korus, présenté comme venant du créateur de Witsy. PromptQuorum n'a trouvé, ni là ni dans le README actuel, de déclaration sur l'avenir de Witsy."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Pas de clé, pas de modèle cloud.** Les fournisseurs cloud exigent votre clé API.",
+          "**Documents sans modèle d’embedding.** Les embeddings OpenAI demandent une clé, Ollama un modèle d’embedding.",
+          "**Mauvais port API.** Si 8090 est occupé, Witsy prend le suivant ; le menu de la barre l’affiche.",
+          "**Exposer l’API.** Le serveur HTTP est local par défaut ; ajoutez une authentification avant tout accès externe."
         ]
       },
       "vsAlternatives": {
@@ -1416,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Witsy couvre beaucoup dans une seule application de bureau : fournisseurs locaux et cloud, MCP, chat documentaire et raccourcis globaux.",
-          "La principale réserve est la maintenance : sans mise à jour depuis avril 2026, correctifs et prise en charge de modèles ou d'API récents risquent de ne pas venir. Pour une nouvelle installation, regardez d'abord une alternative mise à jour. PromptQuorum n'a pas testé l'application."
+          "La principale réserve est la maintenance : sans mise à jour depuis avril 2026, correctifs et prise en charge de modèles ou d'API récents risquent de ne pas venir. Pour une nouvelle installation, regardez d'abord une alternative mise à jour."
         ]
       },
       "sources": {
@@ -1444,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1452,11 +1723,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-ja.webp",
-    "title": "Witsyレビュー：デスクトップAIアシスタント兼MCPクライアント",
-    "seoTitle": "Witsyレビュー：ローカルモデル対応のAIアシスタント",
+    "title": "Witsyレビュー：Ollamaでも使えるMCPツール",
+    "seoTitle": "Witsyレビュー：OllamaでもMCPを利用",
     "intro": "⚠️ **2026年4月23日以降、更新がありません。Witsyのリポジトリは6か月以上プッシュがなく、最新版（3.5.2）は2026年3月4日の公開です。メンテナンスされていない可能性があります。利用する前にプロジェクトの状況を確認してください。** このレビューでは、機能、手元のパソコンで動かせる部分、他アプリとの違いをまとめます。",
-    "metaDescription": "WitsyはOllama、LM Studio、MCPに対応するAGPL-3.0のデスクトップAIアシスタントです。2026年4月以降は更新なし。導入方法、データの流れ、代替アプリを解説します。",
-    "twitterDescription": "Witsyレビュー：オープンソースのデスクトップAIアシスタント兼MCPクライアント。2026年4月以降は更新なし。資料確認のみで実機テストはしていません。",
+    "metaDescription": "Witsyは無料のデスクトップ助手です。READMEによると、ローカルのOllamaモデルを含むほぼすべてのLLMでMCPサーバーを使えます。",
+    "twitterDescription": "READMEによると、WitsyはOllamaを含むほぼすべてのLLMでMCPを使え、ショートカットで他のアプリ内でも動きます。",
     "audience": "ローカルとクラウドのモデルやMCPツールを一つのアプリで使いたく、更新が止まっているリスクを受け入れられるデスクトップ利用者。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1471,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsyは、自分で設定したモデル提供元（手元のパソコン上のOllamaやLM Studioを含む）に接続し、MCPクライアントとしても使えるオープンソースのデスクトップアシスタントです。** ハイブリッド型で、処理が手元にとどまるかは選ぶ提供元とツール次第です。このレビューはリポジトリとソースコードに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**READMEによると、WitsyはOllamaの無料ローカルモデルを含むほぼすべての言語モデルでMCPツールを使えます。** Windows、macOS、Linux向けのオープンソースのデスクトップアシスタントで、ショートカットで他のアプリ内でも利用できます。 ⚠️ **2026年4月23日以降更新がありません。最新リリース3.5.2は2026年3月4日のもので、保守が止まっている可能性があります。利用前にプロジェクトを確認してください。**",
     "quickAnswerTop": {
       "ja": {
         "question": "Witsyはローカルモデルだけで使えますか？",
@@ -1494,8 +1765,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Witsyの設定手順",
+        "anchor": "setup"
+      },
+      {
         "label": "早見表",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "主な機能",
@@ -1506,8 +1785,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "メンテナンス状況",
         "anchor": "maintenance"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替アプリ",
@@ -1551,6 +1838,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "自分の文書を対象にチャットできます。",
           "音声機能には文字起こし入力と読み上げがあります。",
           "コードは現在、GitHubのKochava-Studios組織にあります。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機では試していません。本記事はリポジトリとソースコードに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1594,6 +1887,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.comはGitHubリポジトリに転送されるため、独立した製品サイトはありません。プライバシーポリシーも見つかりませんでした。HomebrewのパッケージはmacOS 12以降が必要です。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Witsyの設定手順",
+        "content": [
+          "**順序は[README](https://github.com/Kochava-Studios/witsy#readme)に沿っています。**"
+        ],
+        "numberedItems": [
+          "[リリース3.5.2](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2)のインストーラーを入手します。macOSは`brew install --cask witsy`も使えます。",
+          "ローカルで使うにはOllamaかLM Studioを入れ、そこでモデルを取得します。",
+          "クラウドモデルは、提供元ごとに自分のAPIキーを入力します。",
+          "テキスト欄で`Shift+Control+Space`を押してPrompt Anywhereを試します。",
+          "アプリで文章を選び、`Alt+Control+Space`でAIコマンドを使います。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1649,6 +1956,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**対応環境：**3.5.2はmacOS（AppleシリコンとIntel）、Windows（x64、ARM64）、Linux（x64）向けがあります。",
+          "**ダウンロード容量：**パッケージにより約300〜570MB。",
+          "**ローカルモデル：**READMEにRAMやGPUの下限はなく、OllamaやLM Studioで動かすモデル次第です。",
+          "**ローカルWhisper：**大きなモデルファイルの取得が必要です。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "Witsyでできること",
@@ -1661,7 +1978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "ローカルで動くものと動かないもの",
         "content": [
-          "**チャット、文書の埋め込み、文字起こし入力はローカルで実行できますが、設定でそう選ぶ必要があります。** PromptQuorumはアプリの通信内容を調べていません。"
+          "**チャット、文書の埋め込み、文字起こし入力はローカルで実行できますが、設定でそう選ぶ必要があります。**"
         ],
         "columns": [
           "機能",
@@ -1699,6 +2016,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "HTTP APIは初期設定ではlocalhostで待ち受けます。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**その場で書く。**`Shift+Control+Space`で入力欄が開き、回答が使用中のアプリに入ります。",
+          "**選択文を書き直す。**`Alt+Control+Space`で選択箇所にAIコマンドを実行します。",
+          "**自分のファイルに質問。**文書リポジトリを作り、追加して会話に接続します。",
+          "**自動化。**ローカルのHTTP APIは既定でポート8090を使います。"
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "メンテナンス状況",
@@ -1706,6 +2033,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**メインブランチの最新コミットは2026年4月9日で、3.5.2以降のリリースはありません。** 変更履歴には作業中とされた3.6.0が記載されています。",
           "リポジトリは移転しました。2026年4月8日の「relocation」というコミットで、プロジェクトのリンクがKochava-Studiosに切り替わりました。この組織のGitHubプロフィールには、Kochava, Inc.の研究開発部門と記載されています。リポジトリはアーカイブされていません。",
           "旧アドレスのnbonamy/witsyには現在、別の製品Korusのバナーが表示され、Witsyの作者によるものと紹介されています。そこにも現行のREADMEにも、Witsyの今後についての説明は見つかりませんでした。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**キーなしではクラウドモデルは使えません。**各社のAPIキーが必要です。",
+          "**埋め込みモデルがない。**OpenAIはキー、Ollamaは埋め込みモデルが必要です。",
+          "**ポートの取り違え。**8090が使用中なら次の番号になり、トレイメニューに表示されます。",
+          "**APIの公開。**HTTPサーバーは既定で手元のみです。外部公開には認証を追加します。"
         ]
       },
       "vsAlternatives": {
@@ -1775,7 +2112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Witsyは、ローカルとクラウドの提供元、MCP、文書チャット、システム全体のショートカットを一つのデスクトップアプリにまとめています。",
-          "最大の懸念はメンテナンスです。2026年4月以降更新がないため、修正や新しいモデル・APIへの対応は期待できないかもしれません。新しく導入するなら、更新が続く代替アプリを先に検討してください。PromptQuorumはこのアプリをテストしていません。"
+          "最大の懸念はメンテナンスです。2026年4月以降更新がないため、修正や新しいモデル・APIへの対応は期待できないかもしれません。新しく導入するなら、更新が続く代替アプリを先に検討してください。"
         ]
       },
       "sources": {
@@ -1803,7 +2140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -1811,11 +2148,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-pt.webp",
-    "title": "Análise do Witsy: assistente de IA para desktop e cliente MCP",
-    "seoTitle": "Witsy: análise do assistente de IA com modelos locais",
+    "title": "Análise do Witsy: ferramentas MCP com Ollama e quase qualquer LLM",
+    "seoTitle": "Análise Witsy: ferramentas MCP com Ollama e nuvem",
     "intro": "⚠️ **Sem atualizações desde 23 de abril de 2026: o repositório do Witsy não recebe nenhum envio há mais de seis meses e a versão mais recente (3.5.2) é de 4 de março de 2026. O projeto pode não ter mais manutenção. Confira antes de depender dele.** Esta análise mostra o que o app faz, o que pode rodar no seu computador e como ele se compara.",
-    "metaDescription": "Witsy é um assistente de IA para desktop (AGPL-3.0) com Ollama, LM Studio e MCP. Sem atualizações desde abril de 2026. Instalação e alternativas.",
-    "twitterDescription": "Análise do Witsy: assistente de IA para desktop e cliente MCP de código aberto, sem atualizações desde abril de 2026. Sem teste prático.",
+    "metaDescription": "O Witsy é um assistente de desktop gratuito que, segundo o README, usa servidores MCP com quase qualquer LLM, inclusive modelos locais do Ollama.",
+    "twitterDescription": "Segundo o README, o Witsy usa servidores MCP com quase qualquer LLM, inclusive modelos locais do Ollama, e atua dentro de outros apps.",
     "audience": "Usuários de desktop que querem um só app para modelos locais e na nuvem com ferramentas MCP e aceitam o risco de um projeto parado.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1830,7 +2167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Witsy é um assistente de desktop de código aberto que se conecta aos provedores de modelos que você configurar, incluindo Ollama e LM Studio no seu computador, e funciona como cliente MCP.** É um híbrido: se um pedido fica local depende do provedor e das ferramentas escolhidas. Esta análise se baseia no repositório e no código-fonte, não em teste prático.",
+    "leadAnswerBlock": "**Segundo o README, o Witsy permite usar ferramentas MCP com quase qualquer modelo de linguagem, inclusive modelos locais gratuitos com o Ollama.** É um assistente de desktop de código aberto para Windows, macOS e Linux que também atua em outros programas por atalho de teclado. ⚠️ **Sem atualizações desde 23 de abril de 2026: a versão mais recente (3.5.2) é de 4 de março de 2026, e o Witsy pode estar sem manutenção. Verifique o projeto antes de depender dele.**",
     "quickAnswerTop": {
       "pt": {
         "question": "O Witsy funciona só com modelos locais?",
@@ -1853,8 +2190,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o Witsy",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "O que faz",
@@ -1865,8 +2210,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Manutenção",
         "anchor": "maintenance"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -1910,6 +2263,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "É possível conversar com seus próprios documentos.",
           "Os recursos de voz incluem ditado e leitura em voz alta.",
           "O código agora fica na organização Kochava-Studios no GitHub."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste prático: esta análise se baseia no repositório e no código-fonte."
+          }
         ]
       },
       "getIt": {
@@ -1953,6 +2312,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com redireciona para o repositório no GitHub, então não há um site de produto separado, e nenhuma política de privacidade foi encontrada. O pacote do Homebrew exige macOS 12 ou mais recente."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Witsy",
+        "content": [
+          "**A ordem segue o [README](https://github.com/Kochava-Studios/witsy#readme).**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador da [versão 3.5.2](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2) ou, no macOS, execute `brew install --cask witsy`.",
+          "Para chat local, instale o Ollama ou o LM Studio e baixe um modelo neles.",
+          "Para modelos na nuvem, informe sua chave de API de cada provedor no Witsy.",
+          "Teste o Prompt Anywhere em um campo de texto com `Shift+Control+Space`.",
+          "Selecione texto em qualquer app e pressione `Alt+Control+Space` para os comandos de IA."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2008,6 +2381,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Plataformas:** a versão 3.5.2 traz builds para macOS (Apple Silicon e Intel), Windows (x64, ARM64) e Linux (x64).",
+          "**Tamanho do download:** de cerca de 300 a 570 MB, conforme o pacote.",
+          "**Modelos locais:** o README não define RAM ou GPU mínimas; depende do modelo que você roda no Ollama ou LM Studio.",
+          "**Whisper local:** exige baixar arquivos de modelo grandes."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "O que o Witsy faz",
@@ -2020,7 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "O que roda localmente e o que não",
         "content": [
-          "**Chat, embeddings de documentos e ditado podem rodar localmente, mas é preciso escolher isso nas configurações.** A PromptQuorum não inspecionou o tráfego de rede do app."
+          "**Chat, embeddings de documentos e ditado podem rodar localmente, mas é preciso escolher isso nas configurações.**"
         ],
         "columns": [
           "Função",
@@ -2058,6 +2441,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A API HTTP escuta em localhost por padrão."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Escrever no lugar.** `Shift+Control+Space` abre um campo e insere a resposta no app atual.",
+          "**Reescrever uma seleção.** `Alt+Control+Space` executa um comando de IA no texto.",
+          "**Perguntar aos seus arquivos.** Crie um repositório de documentos, adicione-os e ligue-o ao chat.",
+          "**Automatizar.** A API HTTP local escuta na porta 8090 por padrão."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "Situação da manutenção",
@@ -2065,6 +2458,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O commit mais recente do branch principal é de 9 de abril de 2026, e nada foi lançado desde a 3.5.2.** O changelog mostra uma 3.6.0 marcada como em andamento.",
           "O repositório mudou de lugar: um commit de 8 de abril de 2026 com o título \"relocation\" trocou os links do projeto para Kochava-Studios, que o perfil no GitHub descreve como o braço de pesquisa e desenvolvimento da Kochava, Inc. O repositório não está arquivado.",
           "O endereço antigo, nbonamy/witsy, agora mostra um banner de outro produto, o Korus, descrito ali como do criador do Witsy. A PromptQuorum não encontrou, nem ali nem no README atual, declaração sobre o futuro do Witsy."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Sem chave não há modelo na nuvem.** Os provedores exigem sua chave de API.",
+          "**Documentos sem modelo de embeddings.** Os da OpenAI pedem chave; o Ollama precisa de um modelo de embeddings.",
+          "**Porta errada.** Se a 8090 estiver ocupada, o Witsy usa a próxima; o menu da bandeja mostra qual.",
+          "**Expor a API.** O servidor HTTP é local por padrão; adicione autenticação antes de abri-lo."
         ]
       },
       "vsAlternatives": {
@@ -2134,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Witsy reúne muita coisa em um app de desktop: provedores locais e na nuvem, MCP, chat com documentos e atalhos globais.",
-          "A principal ressalva é a manutenção: sem atualizações desde abril de 2026, correções e suporte a modelos ou APIs mais novos podem não chegar. Para uma instalação nova, veja primeiro uma alternativa atualizada. A PromptQuorum não testou o app."
+          "A principal ressalva é a manutenção: sem atualizações desde abril de 2026, correções e suporte a modelos ou APIs mais novos podem não chegar. Para uma instalação nova, veja primeiro uma alternativa atualizada."
         ]
       },
       "sources": {
@@ -2162,7 +2565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2170,11 +2573,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-ar.webp",
-    "title": "مراجعة Witsy: مساعد ذكاء اصطناعي لسطح المكتب وعميل MCP",
-    "seoTitle": "مراجعة Witsy: مساعد سطح المكتب مع دعم النماذج المحلية",
+    "title": "مراجعة Witsy: أدوات MCP مع Ollama ومعظم النماذج",
+    "seoTitle": "مراجعة Witsy: أدوات MCP مع Ollama والنماذج السحابية",
     "intro": "⚠️ **لا تحديث منذ 23 أبريل 2026: لم يستقبل مستودع Witsy أي دفعة منذ أكثر من ستة أشهر، وأحدث إصدار (3.5.2) بتاريخ 4 مارس 2026. قد يكون المشروع بلا صيانة، فتحقق منه قبل الاعتماد عليه.** تعرض هذه المراجعة وظائف التطبيق وما يمكن تشغيله منه على جهازك ومقارنته بغيره.",
-    "metaDescription": "Witsy مساعد ذكاء اصطناعي لسطح المكتب برخصة AGPL-3.0 يدعم Ollama وLM Studio وMCP. لا تحديث منذ أبريل 2026. الإعداد وتدفق البيانات والبدائل.",
-    "twitterDescription": "مراجعة Witsy: مساعد مفتوح المصدر لسطح المكتب وعميل MCP، بلا تحديث منذ أبريل 2026. راجعنا المصادر ولم نختبره عمليًا.",
+    "metaDescription": "Witsy مساعد مكتبي مجاني، ويقول README إنه يشغّل خوادم MCP مع أي نموذج تقريباً، ومنها نماذج Ollama المحلية.",
+    "twitterDescription": "يقول README إن Witsy يستخدم MCP مع أي نموذج تقريباً، ومنها نماذج Ollama المحلية، ويعمل داخل التطبيقات الأخرى.",
     "audience": "مستخدمو سطح المكتب الذين يريدون تطبيقًا واحدًا للنماذج المحلية والسحابية مع أدوات MCP ويقبلون مخاطرة مشروع متوقف.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2189,7 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy مساعد مفتوح المصدر لسطح المكتب يتصل بمزوّدي النماذج الذين تضبطهم، ومنهم Ollama وLM Studio على جهازك، ويعمل كعميل MCP.** وهو هجين: بقاء الطلب محليًا يتوقف على المزوّد والأدوات التي تختارها. تستند هذه المراجعة إلى المستودع وملفاته المصدرية، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**وفق README، يتيح Witsy استخدام أدوات MCP مع أي نموذج لغوي تقريباً، ومنها النماذج المحلية المجانية عبر Ollama.** وهو مساعد مكتبي مفتوح المصدر لأنظمة Windows وmacOS وLinux يعمل أيضاً داخل التطبيقات الأخرى باختصارات لوحة المفاتيح. ⚠️ **لا تحديث منذ 23 أبريل 2026: أحدث إصدار (3.5.2) بتاريخ 4 مارس 2026، وقد يكون Witsy بلا صيانة. تحقق من المشروع قبل الاعتماد عليه.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Witsy بالنماذج المحلية فقط؟",
@@ -2212,8 +2615,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد Witsy",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "الوظائف",
@@ -2224,8 +2635,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "حالة الصيانة",
         "anchor": "maintenance"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2269,6 +2688,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يمكنك الدردشة مع مستنداتك.",
           "تشمل الميزات الصوتية الإملاء والقراءة بصوت عالٍ.",
           "الشيفرة موجودة الآن ضمن منظمة Kochava-Studios على GitHub."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نجرّبه عملياً: تستند هذه المراجعة إلى المستودع وملفاته المصدرية."
+          }
         ]
       },
       "getIt": {
@@ -2312,6 +2737,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "يعيد witsyai.com التوجيه إلى مستودع GitHub، فلا يوجد موقع منفصل للمنتج، ولم نعثر على سياسة خصوصية. تتطلب حزمة Homebrew نظام macOS 12 أو أحدث."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Witsy",
+        "content": [
+          "**الترتيب حسب ملف [README](https://github.com/Kochava-Studios/witsy#readme).**"
+        ],
+        "numberedItems": [
+          "نزّل المثبّت من [الإصدار 3.5.2](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2)، أو نفّذ على macOS الأمر `brew install --cask witsy`.",
+          "للدردشة المحلية ثبّت Ollama أو LM Studio ونزّل نموذجاً.",
+          "للنماذج السحابية أدخل مفتاح API الخاص بك لكل مزوّد.",
+          "جرّب Prompt Anywhere في حقل نصي بالضغط على `Shift+Control+Space`.",
+          "حدّد نصاً في أي تطبيق واضغط `Alt+Control+Space` لأوامر الذكاء الاصطناعي."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2367,6 +2806,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**المنصات:** يوفر الإصدار 3.5.2 نسخاً لـ macOS (Apple Silicon وIntel) وWindows (x64 وARM64) وLinux (x64).",
+          "**حجم التنزيل:** نحو 300 إلى 570 ميغابايت حسب الحزمة.",
+          "**النماذج المحلية:** لا يحدد README حداً أدنى للذاكرة أو المعالج الرسومي، فالأمر يعتمد على النموذج.",
+          "**Whisper المحلي:** يتطلب تنزيل ملفات نموذج كبيرة."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "ماذا يفعل Witsy",
@@ -2379,7 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "ما يعمل محليًا وما لا يعمل",
         "content": [
-          "**يمكن تشغيل الدردشة وتضمين المستندات والإملاء محليًا، لكن عليك اختيار ذلك في الإعدادات.** لم تفحص PromptQuorum حركة الشبكة للتطبيق."
+          "**يمكن تشغيل الدردشة وتضمين المستندات والإملاء محليًا، لكن عليك اختيار ذلك في الإعدادات.**"
         ],
         "columns": [
           "الوظيفة",
@@ -2417,6 +2866,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تستمع واجهة HTTP على localhost افتراضيًا."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**الكتابة في مكانك.** يفتح `Shift+Control+Space` مربع إدخال ويدرج الإجابة في تطبيقك.",
+          "**إعادة صياغة التحديد.** ينفّذ `Alt+Control+Space` أمراً على النص المحدد.",
+          "**اسأل ملفاتك.** أنشئ مستودع مستندات وأضفها واربطه بالمحادثة.",
+          "**الأتمتة.** تستمع واجهة HTTP المحلية على المنفذ 8090 افتراضياً."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "حالة الصيانة",
@@ -2424,6 +2883,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**أحدث التزام في الفرع الرئيسي بتاريخ 9 أبريل 2026، ولم يصدر شيء بعد 3.5.2.** ويورد سجل التغييرات إصدار 3.6.0 موسومًا بأنه قيد العمل.",
           "انتقل المستودع: التزام بتاريخ 8 أبريل 2026 بعنوان \"relocation\" حوّل روابط المشروع إلى Kochava-Studios، التي يصفها ملفها على GitHub بأنها ذراع البحث والتطوير لشركة Kochava, Inc. والمستودع غير مؤرشف.",
           "يعرض العنوان القديم nbonamy/witsy الآن لافتة لمنتج آخر هو Korus، موصوفًا هناك بأنه من صانع Witsy. ولم تعثر PromptQuorum هناك أو في README الحالي على أي تصريح بشأن مستقبل Witsy."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**لا نموذج سحابي بلا مفتاح.** المزوّدون يتطلبون مفتاح API خاصاً بك.",
+          "**مستندات بلا نموذج تضمين.** تضمين OpenAI يتطلب مفتاحاً، وOllama نموذج تضمين.",
+          "**منفذ خاطئ.** إن كان 8090 مشغولاً يأخذ التالي، ويظهر في قائمة شريط النظام.",
+          "**كشف الواجهة.** خادم HTTP محلي افتراضياً، فأضف مصادقة قبل أي وصول خارجي."
         ]
       },
       "vsAlternatives": {
@@ -2493,7 +2962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يغطي Witsy نطاقًا واسعًا في تطبيق واحد لسطح المكتب: مزوّدون محليون وسحابيون، وMCP، ودردشة المستندات، واختصارات على مستوى النظام.",
-          "التحفظ الأساسي هو الصيانة: فمع غياب التحديثات منذ أبريل 2026 قد لا تصل الإصلاحات ولا دعم النماذج أو الواجهات الأحدث. لإعداد جديد، انظر أولًا في بديل يُحدَّث بانتظام. ولم تختبر PromptQuorum التطبيق."
+          "التحفظ الأساسي هو الصيانة: فمع غياب التحديثات منذ أبريل 2026 قد لا تصل الإصلاحات ولا دعم النماذج أو الواجهات الأحدث. لإعداد جديد، انظر أولًا في بديل يُحدَّث بانتظام."
         ]
       },
       "sources": {
@@ -2521,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2529,11 +2998,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-zh.webp",
-    "title": "Witsy评测：桌面AI助手与MCP客户端",
-    "seoTitle": "Witsy评测：支持本地模型的桌面AI助手与MCP客户端",
+    "title": "Witsy评测：搭配Ollama使用MCP工具",
+    "seoTitle": "Witsy评测：本地Ollama模型也能用MCP工具",
     "intro": "⚠️ **自2026年4月23日起没有任何更新：Witsy的代码仓库已超过六个月没有推送，最新版本（3.5.2）发布于2026年3月4日。该项目可能已无人维护，依赖它之前请先确认项目状态。** 本评测介绍它能做什么、哪些部分可在你的电脑上运行，以及与同类应用的区别。",
-    "metaDescription": "Witsy是一款AGPL-3.0开源桌面AI助手，支持Ollama、LM Studio和MCP。自2026年4月起没有更新。本文介绍安装方式、数据流向和替代应用。",
-    "twitterDescription": "Witsy评测：开源桌面AI助手与MCP客户端，自2026年4月起没有更新。仅核对公开资料，未实际测试。",
+    "metaDescription": "Witsy是一款免费桌面助手，README称它能让几乎任何大模型（包括本地Ollama模型）使用MCP服务器。",
+    "twitterDescription": "README称Witsy可让几乎任何大模型使用MCP，包括本地Ollama模型，并可用快捷键在其他应用中调用。",
     "audience": "希望用一个应用同时使用本地与云端模型和MCP工具，并能接受项目停滞风险的桌面用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -2548,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy是一款开源桌面助手，可连接你自行配置的模型服务（包括本机上的Ollama和LM Studio），并可作为MCP客户端使用。** 它属于混合型：请求是否留在本机取决于所选的服务和工具。本评测依据代码仓库及源文件，未做实际测试。",
+    "leadAnswerBlock": "**据README，Witsy能让几乎任何语言模型使用MCP工具，包括通过Ollama运行的免费本地模型。** 这款开源桌面助手支持 Windows、macOS 和 Linux，还能用快捷键在其他应用里使用。 ⚠️ **自2026年4月23日起没有更新：最新版3.5.2发布于2026年3月4日，Witsy可能已停止维护。依赖它之前请先查看项目。**",
     "quickAnswerTop": {
       "zh": {
         "question": "Witsy能只用本地模型吗？",
@@ -2571,8 +3040,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Witsy设置步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "一览",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "功能",
@@ -2583,8 +3060,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "维护状况",
         "anchor": "maintenance"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "替代应用",
@@ -2628,6 +3113,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "可以与自己的文档对话。",
           "语音功能包括听写和朗读。",
           "代码现位于GitHub的Kochava-Studios组织下。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未做实机测试：本文依据代码仓库及源文件。"
+          }
         ]
       },
       "getIt": {
@@ -2671,6 +3162,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com会跳转到GitHub仓库，因此没有独立的产品网站，也未找到隐私政策。Homebrew软件包要求macOS 12或更高版本。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Witsy设置步骤",
+        "content": [
+          "**步骤顺序依据 [README](https://github.com/Kochava-Studios/witsy#readme)。**"
+        ],
+        "numberedItems": [
+          "从 [3.5.2 版本页](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2)下载安装包，macOS 也可运行 `brew install --cask witsy`。",
+          "本地聊天需先安装 Ollama 或 LM Studio 并在其中下载模型。",
+          "云端模型需在 Witsy 中为各服务商填入自己的 API 密钥。",
+          "在文本框中按 `Shift+Control+Space` 试用 Prompt Anywhere。",
+          "在任意应用中选中文字，按 `Alt+Control+Space` 调用 AI 命令。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2726,6 +3231,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**平台：**3.5.2 提供 macOS（Apple 芯片和 Intel）、Windows（x64、ARM64）和 Linux（x64）版本。",
+          "**下载大小：**视安装包约 300 至 570 MB。",
+          "**本地模型：**README 未给出内存或显卡下限，取决于在 Ollama 或 LM Studio 中运行的模型。",
+          "**本地 Whisper：**需要下载较大的模型文件。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "Witsy能做什么",
@@ -2738,7 +3253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "哪些在本地运行，哪些不在",
         "content": [
-          "**聊天、文档嵌入和听写可以在本地完成，但需要在设置中主动选择。** PromptQuorum未检查该应用的网络流量。"
+          "**聊天、文档嵌入和听写可以在本地完成，但需要在设置中主动选择。**"
         ],
         "columns": [
           "功能",
@@ -2776,6 +3291,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "HTTP API默认在localhost上监听。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**就地写作。**`Shift+Control+Space` 打开输入框，把回答插入当前应用。",
+          "**改写选中文字。**`Alt+Control+Space` 对选区执行 AI 命令。",
+          "**询问自己的文件。**建立文档库、添加文件并接入对话。",
+          "**脚本调用。**本地 HTTP API 默认监听 8090 端口。"
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "维护状况",
@@ -2783,6 +3308,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**主分支最近一次提交是2026年4月9日，3.5.2之后没有发布新版本。** 更新日志中有一个标注为开发中的3.6.0。",
           "仓库已迁移：2026年4月8日一次名为“relocation”的提交把项目链接改到了Kochava-Studios，该组织的GitHub主页称其为Kochava, Inc.的研发部门。仓库未被归档。",
           "旧地址nbonamy/witsy现在展示另一款产品Korus的横幅，称其来自Witsy的创作者。PromptQuorum在那里和当前README中都没有找到关于Witsy未来的说明。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**没有密钥就没有云端模型。**云服务商需要你的 API 密钥。",
+          "**缺少嵌入模型。**OpenAI 嵌入需要密钥，Ollama 需要嵌入模型。",
+          "**端口搞错。**若 8090 被占用，会改用下一个，托盘菜单可查看。",
+          "**对外暴露 API。**HTTP 服务默认仅限本机，对外开放前请加认证。"
         ]
       },
       "vsAlternatives": {
@@ -2852,7 +3387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Witsy在一个桌面应用中涵盖很广：本地和云端服务、MCP、文档对话以及系统级快捷键。",
-          "主要顾虑在于维护：自2026年4月起没有更新，修复以及对新模型或API的支持可能不会到来。新装的话，建议先考虑仍在更新的替代应用。PromptQuorum未测试过该应用。"
+          "主要顾虑在于维护：自2026年4月起没有更新，修复以及对新模型或API的支持可能不会到来。新装的话，建议先考虑仍在更新的替代应用。"
         ]
       },
       "sources": {
@@ -2880,7 +3415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
@@ -2888,11 +3423,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-21",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/witsy-review-hero-ko.webp",
-    "title": "Witsy 리뷰: 데스크톱 AI 어시스턴트 겸 MCP 클라이언트",
-    "seoTitle": "Witsy 리뷰: 로컬 모델을 쓰는 데스크톱 AI 어시스턴트",
+    "title": "Witsy 리뷰: Ollama로도 쓰는 MCP 도구",
+    "seoTitle": "Witsy 리뷰: Ollama 로컬 모델에서도 MCP 도구",
     "intro": "⚠️ **2026년 4월 23일 이후 업데이트가 없습니다. Witsy 저장소에는 6개월 넘게 푸시가 없었고, 최신 버전(3.5.2)은 2026년 3월 4일에 나왔습니다. 유지 관리가 중단되었을 수 있으니 사용하기 전에 프로젝트 상태를 확인하십시오.** 이 리뷰는 앱의 기능, 내 컴퓨터에서 실행할 수 있는 부분, 다른 앱과의 차이를 다룹니다.",
-    "metaDescription": "Witsy는 Ollama, LM Studio, MCP를 지원하는 AGPL-3.0 데스크톱 AI 어시스턴트입니다. 2026년 4월 이후 업데이트가 없습니다. 설치, 데이터 흐름, 대안을 정리합니다.",
-    "twitterDescription": "Witsy 리뷰: 오픈소스 데스크톱 AI 어시스턴트 겸 MCP 클라이언트로, 2026년 4월 이후 업데이트가 없습니다. 자료만 확인했으며 직접 테스트하지 않았습니다.",
+    "metaDescription": "Witsy는 무료 데스크톱 도우미로, README에 따르면 Ollama 로컬 모델을 포함한 거의 모든 LLM에서 MCP 서버를 씁니다.",
+    "twitterDescription": "README에 따르면 Witsy는 Ollama를 포함한 거의 모든 LLM에서 MCP를 쓰고 단축키로 다른 앱에서도 작동합니다.",
     "audience": "로컬·클라우드 모델과 MCP 도구를 한 앱에서 쓰고 싶고, 멈춘 프로젝트의 위험을 감수할 수 있는 데스크톱 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2907,7 +3442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Witsy는 내 컴퓨터의 Ollama와 LM Studio를 포함해 직접 설정한 모델 제공처에 연결하고 MCP 클라이언트로도 쓰는 오픈소스 데스크톱 어시스턴트입니다.** 하이브리드 방식이어서 요청이 로컬에 머무는지는 선택한 제공처와 도구에 달려 있습니다. 이 리뷰는 저장소와 소스 파일을 근거로 하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**README에 따르면 Witsy는 Ollama의 무료 로컬 모델을 포함해 거의 모든 언어 모델에서 MCP 도구를 쓰게 해 줍니다.** Windows, macOS, Linux용 오픈소스 데스크톱 도우미로, 단축키로 다른 프로그램 안에서도 쓸 수 있습니다. ⚠️ **2026년 4월 23일 이후 업데이트가 없습니다. 최신 릴리스 3.5.2는 2026년 3월 4일 자이며 유지 관리가 중단되었을 수 있습니다. 의존하기 전에 프로젝트를 확인하십시오.**",
     "quickAnswerTop": {
       "ko": {
         "question": "Witsy를 로컬 모델만으로 쓸 수 있습니까?",
@@ -2930,8 +3465,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Witsy 설정 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "주요 기능",
@@ -2942,8 +3485,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-setup"
       },
       {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "유지 관리 상태",
         "anchor": "maintenance"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2987,6 +3538,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "내 문서를 대상으로 대화할 수 있습니다.",
           "음성 기능에는 받아쓰기와 읽어 주기가 있습니다.",
           "코드는 현재 GitHub의 Kochava-Studios 조직에 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 저장소와 소스 파일을 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -3030,6 +3587,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "witsyai.com은 GitHub 저장소로 연결되므로 별도의 제품 사이트가 없으며, 개인정보 처리방침은 찾지 못했습니다. Homebrew 패키지는 macOS 12 이상이 필요합니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Witsy 설정 방법",
+        "content": [
+          "**순서는 [README](https://github.com/Kochava-Studios/witsy#readme)를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "[3.5.2 릴리스](https://github.com/Kochava-Studios/witsy/releases/tag/v3.5.2)에서 설치 파일을 받거나 macOS에서 `brew install --cask witsy`를 실행합니다.",
+          "로컬 채팅은 Ollama 또는 LM Studio를 설치하고 모델을 받습니다.",
+          "클라우드 모델은 제공처별 API 키를 Witsy에 입력합니다.",
+          "텍스트 입력란에서 `Shift+Control+Space`로 Prompt Anywhere를 써 봅니다.",
+          "아무 앱에서 글을 선택하고 `Alt+Control+Space`로 AI 명령을 실행합니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3085,6 +3656,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**플랫폼:** 3.5.2는 macOS(Apple 실리콘, Intel), Windows(x64, ARM64), Linux(x64)용을 제공합니다.",
+          "**다운로드 크기:** 패키지에 따라 약 300~570MB.",
+          "**로컬 모델:** README에는 RAM·GPU 최소치가 없으며, Ollama나 LM Studio에서 돌리는 모델에 달려 있습니다.",
+          "**로컬 Whisper:** 큰 모델 파일을 내려받아야 합니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-witsy",
         "title": "Witsy가 하는 일",
@@ -3097,7 +3678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-setup",
         "title": "로컬에서 실행되는 것과 아닌 것",
         "content": [
-          "**채팅, 문서 임베딩, 받아쓰기는 로컬에서 실행할 수 있지만 설정에서 직접 선택해야 합니다.** PromptQuorum은 앱의 네트워크 트래픽을 조사하지 않았습니다."
+          "**채팅, 문서 임베딩, 받아쓰기는 로컬에서 실행할 수 있지만 설정에서 직접 선택해야 합니다.**"
         ],
         "columns": [
           "기능",
@@ -3135,6 +3716,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "HTTP API는 기본적으로 localhost에서 수신합니다."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**바로 쓰기.** `Shift+Control+Space`로 입력창을 열면 답이 사용 중인 앱에 삽입됩니다.",
+          "**선택 글 다듬기.** `Alt+Control+Space`로 선택한 글에 AI 명령을 실행합니다.",
+          "**내 파일에 질문.** 문서 저장소를 만들고 파일을 넣어 대화에 연결합니다.",
+          "**자동화.** 로컬 HTTP API는 기본 8090 포트를 씁니다."
+        ]
+      },
       "maintenance": {
         "id": "maintenance",
         "title": "유지 관리 상태",
@@ -3142,6 +3733,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**메인 브랜치의 마지막 커밋은 2026년 4월 9일이며, 3.5.2 이후 새 버전은 없습니다.** 변경 기록에는 작업 중으로 표시된 3.6.0이 있습니다.",
           "저장소는 이전되었습니다. 2026년 4월 8일 \"relocation\"이라는 커밋에서 프로젝트 링크가 Kochava-Studios로 바뀌었고, 이 조직의 GitHub 프로필은 스스로를 Kochava, Inc.의 연구개발 부문으로 설명합니다. 저장소는 보관 처리되지 않았습니다.",
           "이전 주소인 nbonamy/witsy에는 지금 다른 제품 Korus의 배너가 있으며, Witsy를 만든 사람의 제품이라고 소개합니다. 그곳과 현재 README 어디에서도 Witsy의 향후 계획에 대한 설명은 찾지 못했습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**키 없이는 클라우드 모델을 못 씁니다.** 제공처 API 키가 필요합니다.",
+          "**임베딩 모델 누락.** OpenAI 임베딩은 키, Ollama는 임베딩 모델이 필요합니다.",
+          "**포트 착각.** 8090이 사용 중이면 다음 포트를 쓰며 트레이 메뉴에 표시됩니다.",
+          "**API 노출.** HTTP 서버는 기본적으로 로컬 전용이므로 외부 접근 전에 인증을 추가합니다."
         ]
       },
       "vsAlternatives": {
@@ -3211,7 +3812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Witsy는 로컬·클라우드 제공처, MCP, 문서 채팅, 시스템 전역 단축키를 하나의 데스크톱 앱에 담았습니다.",
-          "가장 큰 우려는 유지 관리입니다. 2026년 4월 이후 업데이트가 없어 오류 수정이나 새 모델·API 지원이 이루어지지 않을 수 있습니다. 새로 설치한다면 업데이트가 이어지는 대안을 먼저 살펴보십시오. PromptQuorum은 이 앱을 테스트하지 않았습니다."
+          "가장 큰 우려는 유지 관리입니다. 2026년 4월 이후 업데이트가 없어 오류 수정이나 새 모델·API 지원이 이루어지지 않을 수 있습니다. 새로 설치한다면 업데이트가 이어지는 대안을 먼저 살펴보십시오."
         ]
       },
       "sources": {
@@ -3238,5 +3839,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -19,8 +19,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Media Search Review: Offline AI Search for Photos, Videos and Documents on Android",
     "seoTitle": "Media Search Review: Offline AI Search for Android",
     "intro": "Media Search is a free, Apache-2.0-licensed Android app that searches your photos, videos, audio and documents by meaning instead of file name. An embedding model, EmbeddingGemma 2, runs on the phone; you search with text, a voice clip, similar files or the live camera. According to the project, the app never uses the network after the one-time model download. This review covers the model, permissions and limits.",
-    "metaDescription": "Media Search is a free Apache-2.0 Android app for offline semantic search of photos, videos, audio and documents with an on-device model. Permissions and limits checked.",
-    "twitterDescription": "Media Search review: free Apache-2.0 Android app that finds photos, videos, audio and documents by meaning with an on-device model, offline after setup per the project. Not hands-on tested.",
+    "metaDescription": "Media Search finds your photos, videos, audio and documents by meaning on Android, with an on-device model. Free, Apache-2.0. Setup and limits.",
+    "twitterDescription": "Media Search review: free Apache-2.0 Android app that finds photos, videos, audio and documents by meaning with an on-device model, offline after setup per the project.",
     "audience": "Android users with a recent 64-bit ARM phone who want to search their own photos, videos, audio and documents by meaning without a cloud service, and who need the model, permission and sideloading facts.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search is a free, Apache-2.0-licensed Android app that indexes your photos, videos, audio and documents with an on-device EmbeddingGemma 2 model and lets you search them by meaning; according to the project, the app never uses the network after the one-time model download.** The model is a separate download of about 462 MiB, the app needs the All files access permission, and it is distributed as an APK from GitHub, not through an app store. This review rests on the repository, not on hands-on testing.",
+    "leadAnswerBlock": "**Media Search is a free, Apache-2.0-licensed Android app that indexes your photos, videos, audio and documents with an on-device EmbeddingGemma 2 model and lets you search them by meaning; according to the project, the app never uses the network after the one-time model download.** The model is a separate download of about 462 MiB, the app needs the All files access permission, and it is distributed as an APK from GitHub, not through an app store.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Media Search run its AI model on the phone?",
@@ -58,8 +58,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Media Search",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "What It Does",
@@ -70,8 +78,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacy, Permissions and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -114,6 +130,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "It searches photos, videos (sampled keyframes), audio files and documents such as PDF, DOCX, XLSX, TXT, Markdown and JSON.",
           "The EmbeddingGemma 2 model is a separate download of about 462 MiB; according to the project, searching and indexing then run offline.",
           "The app needs All files access to read local folders, and the README says release builds are signed with the debug keystore by default."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review is based on the repository, README, releases and issue tracker, last read on 1 January 2027."
+          }
         ]
       },
       "getIt": {
@@ -154,6 +176,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The README says the app is Apache-2.0 licensed and does not mention a paid plan. It says the code was originally extracted and adapted from the Smart Album feature of Google AI Edge Gallery."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Media Search",
+        "content": [
+          "**The order follows the [first launch steps in the README](https://github.com/sohamw03/media-search#first-launch).**"
+        ],
+        "numberedItems": [
+          "Download the APK from the releases page and install it.",
+          "Grant **All files access** so the app can browse local folders.",
+          "Download the EmbeddingGemma 2 model (about 462 MiB, resumable and SHA-256 checked).",
+          "Open **Media sources**, switch on the folders to index and tap **Apply**; new folders start off.",
+          "Search as soon as items start indexing."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -192,6 +228,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "Android 12 or newer on a 64-bit ARM (arm64-v8a) phone.",
+          "About 500 MiB of free storage for the model, plus a few MB per 1,000 indexed items.",
+          "The GPU is used by default on supported devices; older Exynos and Mali GPUs fall back to the CPU.",
+          "Audio encoding runs on the CPU."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "What Media Search Does",
@@ -205,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Model and Indexing",
         "content": [
           "**The model is EmbeddingGemma 2, a file of about 462 MiB that the app downloads once and verifies by SHA-256.** According to the README, embeddings are 768-dimensional vectors stored in a local SQLite database on the phone, and the app runs on the GPU by default and switches to the CPU on older Exynos and Mali GPUs or if the GPU delegate fails.",
-          "PromptQuorum did not install the app or run the model. The README lists the pinned Hugging Face revision and file name for the model."
+          "The README lists the pinned Hugging Face revision and file name for the model."
         ],
         "columns": [
           "Part",
@@ -238,6 +284,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Describe it.** Type what is in the picture or document you are looking for.",
+          "**Say it.** Record a voice clip and search with it.",
+          "**Find similar.** Pick up to 10 photos or documents as examples.",
+          "**Point the camera.** Use live camera search to find matching files.",
+          "**Move an index.** Export or import `.db` index files, or keep several and switch between them."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy, Permissions and Limits",
@@ -248,8 +305,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The model download comes from Hugging Face when you start it; the AndroidManifest in the repository also declares the internet permission, which that download needs.",
           "The app needs All files access to browse and index local folders; the manifest also declares camera, microphone and notification permissions for live camera search, voice search and indexing progress.",
           "The README says release builds are signed with the debug keystore by default, and the app is distributed as an APK from GitHub and through Obtainium; check what you install and who published it.",
-          "Limits named in the README: PDFs index only their first 10 pages, scanned pages are indexed as images, video audio tracks are ignored, and password-protected PDFs are skipped.",
-          "PromptQuorum did not inspect network traffic or verify these statements."
+          "Limits named in the README: PDFs index only their first 10 pages, scanned pages are indexed as images, video audio tracks are ignored, and password-protected PDFs are skipped."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**No folder switched on.** New folders start off, so nothing is indexed until you enable them and tap **Apply**.",
+          "**Expecting speech-to-text.** The maker’s [issue tracker](https://github.com/sohamw03/media-search/issues/30) notes that voice clips are compared as audio, not transcribed.",
+          "**Searching a photo by file name.** An [open issue](https://github.com/sohamw03/media-search/issues/23) says photo, video and audio file names are not searched.",
+          "**Text in PDFs on Android 12 to 14.** Pages are indexed as images; text extraction needs Android 15.",
+          "**Downloading on mobile data.** An [open issue](https://github.com/sohamw03/media-search/issues/27) notes there is no metered-network check."
         ]
       },
       "vsAlternatives": {
@@ -310,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Media Search suits Android users on a recent 64-bit ARM phone who want to search their own photos, videos, audio and documents by meaning, are comfortable installing an APK from GitHub, and accept granting All files access.",
-          "The reservations: it is an early 0.1.x release from a single maker, it is distributed as an APK rather than through a store, the README says release builds use the debug keystore by default, it needs a 462 MiB model download and broad file access, it is Android-only, and it was not hands-on tested by PromptQuorum."
+          "The reservations: it is an early 0.1.x release from a single maker, it is distributed as an APK rather than through a store, the README says release builds use the debug keystore by default, it needs a 462 MiB model download and broad file access, it is Android-only."
         ]
       },
       "sources": {
@@ -334,9 +401,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "find your own photos, videos, audio and documents by meaning on the phone, by text, voice, similar files or camera",
+      "fact": "The README describes offline semantic search over local photos, videos, audio and documents using text, voice, similar files or live camera; after a one-time model download the app never uses the network.",
+      "sourceUrl": "https://github.com/sohamw03/media-search#readme",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/sohamw03/media-search"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -344,11 +418,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/media-search-review-hero-de.webp",
-    "title": "Media Search im Test: Offline-KI-Suche für Fotos, Videos und Dokumente auf Android",
-    "seoTitle": "Media Search im Test: Offline-KI-Suche für Android",
-    "intro": "Media Search ist eine kostenlose, Apache-2.0-lizenzierte Android-App, die Ihre Fotos, Videos, Audiodateien und Dokumente nach Bedeutung statt nach Dateiname durchsucht. Ein Embedding-Modell, EmbeddingGemma 2, läuft auf dem Smartphone; gesucht wird per Text, Sprachaufnahme, ähnlichen Dateien oder Live-Kamera. Laut Projekt nutzt die App nach dem einmaligen Modell-Download das Netzwerk nie. Der Test behandelt Modell, Berechtigungen und Grenzen.",
-    "metaDescription": "Media Search ist eine kostenlose Apache-2.0-Android-App für die Offline-Bedeutungssuche in Fotos, Videos, Audio und Dokumenten mit lokalem Modell. Berechtigungen und Grenzen geprüft.",
-    "twitterDescription": "Media Search im Test: kostenlose Apache-2.0-Android-App, die Fotos, Videos, Audio und Dokumente mit lokalem Modell nach Bedeutung findet, laut Projekt offline nach der Einrichtung. Nicht praktisch getestet.",
+    "title": "Media Search Review: Offline-KI-Suche für Fotos, Videos und Dokumente auf Android",
+    "seoTitle": "Media Search Review: Offline-KI-Suche für Android",
+    "intro": "Media Search ist eine kostenlose, Apache-2.0-lizenzierte Android-App, die Ihre Fotos, Videos, Audiodateien und Dokumente nach Bedeutung statt nach Dateiname durchsucht. Ein Embedding-Modell, EmbeddingGemma 2, läuft auf dem Smartphone; gesucht wird per Text, Sprachaufnahme, ähnlichen Dateien oder Live-Kamera. Laut Projekt nutzt die App nach dem einmaligen Modell-Download das Netzwerk nie. Diese Rezension behandelt Modell, Berechtigungen und Grenzen.",
+    "metaDescription": "Media Search findet Fotos, Videos, Audio und Dokumente auf Android nach Bedeutung, mit lokalem Modell. Kostenlos, Apache-2.0. Einrichtung und Grenzen.",
+    "twitterDescription": "Media Search Review: kostenlose Apache-2.0-Android-App, die Fotos, Videos, Audio und Dokumente mit lokalem Modell nach Bedeutung findet, laut Projekt offline nach der Einrichtung.",
     "audience": "Android-Nutzer mit aktuellem 64-Bit-ARM-Smartphone, die eigene Fotos, Videos, Audiodateien und Dokumente ohne Cloud-Dienst nach Bedeutung durchsuchen wollen und Fakten zu Modell, Berechtigung und Sideloading brauchen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -363,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search ist eine kostenlose, Apache-2.0-lizenzierte Android-App, die Ihre Fotos, Videos, Audiodateien und Dokumente mit einem lokalen EmbeddingGemma-2-Modell indiziert und nach Bedeutung durchsuchbar macht; laut Projekt nutzt die App nach dem einmaligen Modell-Download das Netzwerk nie.** Das Modell ist ein separater Download von etwa 462 MiB, die App braucht die Berechtigung „Zugriff auf alle Dateien“, und sie wird als APK von GitHub verteilt, nicht über einen App-Store. Der Test beruht auf dem Repository, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**Media Search ist eine kostenlose, Apache-2.0-lizenzierte Android-App, die Ihre Fotos, Videos, Audiodateien und Dokumente mit einem lokalen EmbeddingGemma-2-Modell indiziert und nach Bedeutung durchsuchbar macht; laut Projekt nutzt die App nach dem einmaligen Modell-Download das Netzwerk nie.** Das Modell ist ein separater Download von etwa 462 MiB, die App braucht die Berechtigung „Zugriff auf alle Dateien“, und sie wird als APK von GitHub verteilt, nicht über einen App-Store.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft das KI-Modell von Media Search auf dem Smartphone?",
@@ -386,8 +460,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Media Search einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Was die App kann",
@@ -398,8 +480,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Datenschutz, Berechtigungen und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -442,6 +532,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sie durchsucht Fotos, Videos (abgetastete Keyframes), Audiodateien und Dokumente wie PDF, DOCX, XLSX, TXT, Markdown und JSON.",
           "Das Modell EmbeddingGemma 2 ist ein separater Download von etwa 462 MiB; laut Projekt laufen Suche und Indexierung danach offline.",
           "Die App braucht „Zugriff auf alle Dateien“, um lokale Ordner zu lesen, und laut README werden Release-Builds standardmäßig mit dem Debug-Keystore signiert."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst getestet: Diese Rezension stützt sich auf Repository, README, Releases und Issue-Tracker, zuletzt gelesen am 1. Januar 2027."
+          }
         ]
       },
       "getIt": {
@@ -482,6 +578,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Laut README steht die App unter der Apache-2.0-Lizenz; ein kostenpflichtiger Tarif wird nicht erwähnt. Der Code wurde laut README ursprünglich aus der Smart-Album-Funktion von Google AI Edge Gallery extrahiert und angepasst."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Media Search einrichten",
+        "content": [
+          "**Die Reihenfolge folgt den [ersten Schritten im README](https://github.com/sohamw03/media-search#first-launch).**"
+        ],
+        "numberedItems": [
+          "APK von der Release-Seite laden und installieren.",
+          "**Zugriff auf alle Dateien** erlauben, damit die App lokale Ordner durchsuchen kann.",
+          "Das Modell EmbeddingGemma 2 laden (rund 462 MiB, fortsetzbar, SHA-256-geprüft).",
+          "**Media sources** öffnen, Ordner zum Indexieren einschalten und **Apply** antippen; neue Ordner sind zunächst aus.",
+          "Suchen, sobald die ersten Dateien indexiert sind."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -520,6 +630,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "items": [
+          "Android 12 oder neuer auf einem 64-Bit-ARM-Telefon (arm64-v8a).",
+          "Rund 500 MiB freier Speicher für das Modell, dazu einige MB je 1.000 indexierte Dateien.",
+          "Auf unterstützten Geräten rechnet standardmäßig die GPU; ältere Exynos- und Mali-GPUs weichen auf die CPU aus.",
+          "Die Audioverarbeitung läuft auf der CPU."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "Was Media Search kann",
@@ -533,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modell und Indexierung",
         "content": [
           "**Das Modell ist EmbeddingGemma 2, eine Datei von etwa 462 MiB, die die App einmal lädt und per SHA-256 prüft.** Laut README sind die Embeddings 768-dimensionale Vektoren in einer lokalen SQLite-Datenbank auf dem Smartphone, und die App läuft standardmäßig auf der GPU und wechselt auf älteren Exynos- und Mali-GPUs oder bei einem Fehler des GPU-Delegates auf die CPU.",
-          "PromptQuorum hat die App nicht installiert und das Modell nicht ausgeführt. Die README nennt die festgelegte Hugging-Face-Revision und den Dateinamen des Modells."
+          "Die README nennt die festgelegte Hugging-Face-Revision und den Dateinamen des Modells."
         ],
         "columns": [
           "Teil",
@@ -566,6 +686,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Beschreiben.** Eintippen, was auf dem gesuchten Bild oder im Dokument ist.",
+          "**Einsprechen.** Eine Sprachaufnahme machen und damit suchen.",
+          "**Ähnliches finden.** Bis zu 10 Fotos oder Dokumente als Beispiel wählen.",
+          "**Kamera nutzen.** Die Live-Kamerasuche findet passende Dateien.",
+          "**Index mitnehmen.** `.db`-Indexdateien exportieren oder importieren oder mehrere anlegen und wechseln."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz, Berechtigungen und Grenzen",
@@ -576,8 +707,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Der Modell-Download kommt von Hugging Face, wenn Sie ihn starten; das AndroidManifest im Repository deklariert außerdem die Internet-Berechtigung, die dieser Download braucht.",
           "Die App braucht „Zugriff auf alle Dateien“, um lokale Ordner zu durchsuchen und zu indizieren; das Manifest deklariert außerdem Kamera-, Mikrofon- und Benachrichtigungsberechtigungen für die Live-Kamera-Suche, die Sprachsuche und den Indexierungsfortschritt.",
           "Laut README werden Release-Builds standardmäßig mit dem Debug-Keystore signiert, und die App wird als APK von GitHub und über Obtainium verteilt; prüfen Sie, was Sie installieren und wer es veröffentlicht hat.",
-          "In der README genannte Grenzen: PDFs werden nur mit den ersten 10 Seiten indiziert, gescannte Seiten als Bilder, Tonspuren von Videos werden ignoriert, passwortgeschützte PDFs übersprungen.",
-          "PromptQuorum hat den Netzwerkverkehr nicht untersucht und diese Aussagen nicht überprüft."
+          "In der README genannte Grenzen: PDFs werden nur mit den ersten 10 Seiten indiziert, gescannte Seiten als Bilder, Tonspuren von Videos werden ignoriert, passwortgeschützte PDFs übersprungen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Kein Ordner eingeschaltet.** Neue Ordner sind aus; indexiert wird erst nach dem Aktivieren und **Apply**.",
+          "**Spracherkennung erwarten.** Laut [Issue-Tracker](https://github.com/sohamw03/media-search/issues/30) des Entwicklers werden Aufnahmen als Audio verglichen, nicht transkribiert.",
+          "**Fotos über den Dateinamen suchen.** Laut einem [offenen Issue](https://github.com/sohamw03/media-search/issues/23) werden Dateinamen von Fotos, Videos und Audio nicht durchsucht.",
+          "**PDF-Text auf Android 12 bis 14.** Seiten werden als Bilder indexiert; Textextraktion braucht Android 15.",
+          "**Download über Mobilfunk.** Laut einem [offenen Issue](https://github.com/sohamw03/media-search/issues/27) gibt es keine Prüfung auf getaktete Verbindungen."
         ]
       },
       "vsAlternatives": {
@@ -638,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Media Search eignet sich für Android-Nutzer mit aktuellem 64-Bit-ARM-Smartphone, die eigene Fotos, Videos, Audiodateien und Dokumente nach Bedeutung durchsuchen wollen, eine APK von GitHub installieren mögen und „Zugriff auf alle Dateien“ gewähren.",
-          "Die Vorbehalte: Es ist ein frühes 0.1.x-Release eines einzelnen Entwicklers, es wird als APK statt über einen Store verteilt, laut README nutzen Release-Builds standardmäßig den Debug-Keystore, es braucht einen Modell-Download von 462 MiB und weitreichenden Dateizugriff, es gibt es nur für Android, und PromptQuorum hat es nicht praktisch getestet."
+          "Die Vorbehalte: Es ist ein frühes 0.1.x-Release eines einzelnen Entwicklers, es wird als APK statt über einen Store verteilt, laut README nutzen Release-Builds standardmäßig den Debug-Keystore, es braucht einen Modell-Download von 462 MiB und weitreichenden Dateizugriff, es gibt es nur für Android."
         ]
       },
       "sources": {
@@ -657,14 +798,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Immich im Test](/de/power-local-llm/immich-review) — eine selbst gehostete Fotobibliothek mit smarter Suche.",
-          "[Ente Photos im Test](/de/power-local-llm/ente-photos-review) — eine verschlüsselte Foto-Sicherung mit lokaler Suche.",
+          "[Immich Review](/de/power-local-llm/immich-review) — eine selbst gehostete Fotobibliothek mit smarter Suche.",
+          "[Ente Photos Review](/de/power-local-llm/ente-photos-review) — eine verschlüsselte Foto-Sicherung mit lokaler Suche.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -675,8 +816,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Reseña de Media Search: búsqueda con IA sin conexión de fotos, vídeos y documentos en Android",
     "seoTitle": "Reseña de Media Search: búsqueda con IA sin conexión",
     "intro": "Media Search es una app de Android gratuita con licencia Apache-2.0 que busca en tus fotos, vídeos, audios y documentos por significado en lugar de por nombre de archivo. Un modelo de embeddings, EmbeddingGemma 2, se ejecuta en el teléfono; buscas con texto, un clip de voz, archivos similares o la cámara en vivo. Según el proyecto, la app nunca usa la red después de la descarga única del modelo. Esta reseña cubre el modelo, los permisos y los límites.",
-    "metaDescription": "Media Search es una app Android gratuita Apache-2.0 para buscar por significado fotos, vídeos, audios y documentos sin conexión con un modelo local. Permisos y límites revisados.",
-    "twitterDescription": "Reseña de Media Search: app Android gratuita Apache-2.0 que encuentra fotos, vídeos, audios y documentos por significado con un modelo local, sin conexión tras la configuración según el proyecto. Sin pruebas prácticas.",
+    "metaDescription": "Media Search encuentra fotos, vídeos, audios y documentos por significado en Android con un modelo local. Gratis, Apache-2.0. Instalación y límites.",
+    "twitterDescription": "Reseña de Media Search: app Android gratuita Apache-2.0 que encuentra fotos, vídeos, audios y documentos por significado con un modelo local, sin conexión tras la configuración según el proyecto.",
     "audience": "Usuarios de Android con un teléfono ARM de 64 bits reciente que quieren buscar por significado en sus propias fotos, vídeos, audios y documentos sin un servicio en la nube, y necesitan los datos sobre modelo, permisos e instalación manual.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -691,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search es una app de Android gratuita con licencia Apache-2.0 que indexa tus fotos, vídeos, audios y documentos con un modelo EmbeddingGemma 2 en el dispositivo y permite buscarlos por significado; según el proyecto, la app nunca usa la red después de la descarga única del modelo.** El modelo es una descarga aparte de unos 462 MiB, la app necesita el permiso de acceso a todos los archivos y se distribuye como APK desde GitHub, no a través de una tienda. Esta reseña se basa en el repositorio, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Media Search es una app de Android gratuita con licencia Apache-2.0 que indexa tus fotos, vídeos, audios y documentos con un modelo EmbeddingGemma 2 en el dispositivo y permite buscarlos por significado; según el proyecto, la app nunca usa la red después de la descarga única del modelo.** El modelo es una descarga aparte de unos 462 MiB, la app necesita el permiso de acceso a todos los archivos y se distribuye como APK desde GitHub, no a través de una tienda.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Media Search ejecuta su modelo de IA en el teléfono?",
@@ -714,8 +855,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Media Search",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Qué hace",
@@ -726,8 +875,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidad, permisos y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -770,6 +927,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Busca en fotos, vídeos (fotogramas clave muestreados), audios y documentos como PDF, DOCX, XLSX, TXT, Markdown y JSON.",
           "El modelo EmbeddingGemma 2 es una descarga aparte de unos 462 MiB; según el proyecto, la búsqueda y la indexación funcionan después sin conexión.",
           "La app necesita acceso a todos los archivos para leer las carpetas locales, y según el README las compilaciones de versión se firman por defecto con la clave de depuración."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sin prueba propia: esta reseña se basa en el repositorio, el README, las versiones y las incidencias, leídos por última vez el 1 de enero de 2027."
+          }
         ]
       },
       "getIt": {
@@ -810,6 +973,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Según el README, la app tiene licencia Apache-2.0 y no menciona un plan de pago. Dice que el código se extrajo y adaptó originalmente de la función Smart Album de Google AI Edge Gallery."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Media Search",
+        "content": [
+          "**El orden sigue los [primeros pasos del README](https://github.com/sohamw03/media-search#first-launch).**"
+        ],
+        "numberedItems": [
+          "Descarga el APK de la página de versiones e instálalo.",
+          "Concede **acceso a todos los archivos** para que la app explore las carpetas.",
+          "Descarga el modelo EmbeddingGemma 2 (unos 462 MiB, reanudable y verificado con SHA-256).",
+          "Abre **Media sources**, activa las carpetas a indexar y toca **Apply**; las nuevas vienen desactivadas.",
+          "Busca en cuanto empiece la indexación."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -848,6 +1025,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Android 12 o superior en un teléfono ARM de 64 bits (arm64-v8a).",
+          "Unos 500 MiB libres para el modelo, más unos MB por cada 1.000 elementos indexados.",
+          "En dispositivos compatibles usa la GPU por defecto; las GPU Exynos y Mali antiguas pasan a la CPU.",
+          "La codificación de audio se hace en la CPU."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "Qué hace Media Search",
@@ -861,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelo e indexación",
         "content": [
           "**El modelo es EmbeddingGemma 2, un archivo de unos 462 MiB que la app descarga una vez y verifica con SHA-256.** Según el README, los embeddings son vectores de 768 dimensiones guardados en una base de datos SQLite local en el teléfono, y la app se ejecuta por defecto en la GPU y cambia a la CPU en GPU Exynos y Mali antiguas o si falla el delegado de GPU.",
-          "PromptQuorum no instaló la app ni ejecutó el modelo. El README indica la revisión fija de Hugging Face y el nombre de archivo del modelo."
+          "El README indica la revisión fija de Hugging Face y el nombre de archivo del modelo."
         ],
         "columns": [
           "Parte",
@@ -894,6 +1081,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Descríbelo.** Escribe lo que hay en la foto o el documento que buscas.",
+          "**Dilo.** Graba un clip de voz y busca con él.",
+          "**Buscar parecidos.** Elige hasta 10 fotos o documentos de ejemplo.",
+          "**Apunta con la cámara.** La búsqueda en vivo encuentra archivos parecidos.",
+          "**Mover un índice.** Exporta o importa índices `.db`, o mantén varios y cambia entre ellos."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad, permisos y límites",
@@ -904,8 +1102,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La descarga del modelo viene de Hugging Face cuando la inicias; el AndroidManifest del repositorio también declara el permiso de internet, que esa descarga necesita.",
           "La app necesita acceso a todos los archivos para explorar e indexar carpetas locales; el manifiesto también declara permisos de cámara, micrófono y notificaciones para la búsqueda con cámara en vivo, la búsqueda por voz y el progreso de la indexación.",
           "Según el README, las compilaciones de versión se firman por defecto con la clave de depuración, y la app se distribuye como APK desde GitHub y mediante Obtainium; comprueba qué instalas y quién lo publicó.",
-          "Límites que cita el README: los PDF solo indexan sus primeras 10 páginas, las páginas escaneadas se indexan como imágenes, se ignoran las pistas de audio de los vídeos y se omiten los PDF protegidos con contraseña.",
-          "PromptQuorum no inspeccionó el tráfico de red ni verificó estas afirmaciones."
+          "Límites que cita el README: los PDF solo indexan sus primeras 10 páginas, las páginas escaneadas se indexan como imágenes, se ignoran las pistas de audio de los vídeos y se omiten los PDF protegidos con contraseña."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Ninguna carpeta activada.** Las nuevas vienen desactivadas: nada se indexa hasta activarlas y tocar **Apply**.",
+          "**Esperar transcripción.** El [registro de incidencias](https://github.com/sohamw03/media-search/issues/30) del autor indica que la voz se compara como audio, sin transcribir.",
+          "**Buscar una foto por su nombre de archivo.** Una [incidencia abierta](https://github.com/sohamw03/media-search/issues/23) indica que no se buscan los nombres de fotos, vídeos ni audios.",
+          "**Texto de PDF en Android 12 a 14.** Las páginas se indexan como imágenes; la extracción requiere Android 15.",
+          "**Descargar con datos móviles.** Una [incidencia abierta](https://github.com/sohamw03/media-search/issues/27) señala que no se comprueban las redes medidas."
         ]
       },
       "vsAlternatives": {
@@ -966,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Media Search encaja con usuarios de Android con un teléfono ARM de 64 bits reciente que quieren buscar por significado en sus propias fotos, vídeos, audios y documentos, que se sienten cómodos instalando un APK de GitHub y que aceptan conceder acceso a todos los archivos.",
-          "Las reservas: es una versión temprana 0.1.x de un único creador, se distribuye como APK y no a través de una tienda, según el README las compilaciones de versión usan por defecto la clave de depuración, necesita una descarga de modelo de 462 MiB y un acceso amplio a los archivos, es solo para Android y PromptQuorum no la probó en la práctica."
+          "Las reservas: es una versión temprana 0.1.x de un único creador, se distribuye como APK y no a través de una tienda, según el README las compilaciones de versión usan por defecto la clave de depuración, necesita una descarga de modelo de 462 MiB y un acceso amplio a los archivos, es solo para Android."
         ]
       },
       "sources": {
@@ -992,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1000,11 +1208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/media-search-review-hero-fr.webp",
-    "title": "Test de Media Search : recherche IA hors ligne de photos, vidéos et documents sur Android",
-    "seoTitle": "Test de Media Search : recherche IA hors ligne",
-    "intro": "Media Search est une appli Android gratuite sous licence Apache-2.0 qui cherche dans vos photos, vidéos, fichiers audio et documents par le sens plutôt que par le nom de fichier. Un modèle d’embeddings, EmbeddingGemma 2, tourne sur le téléphone ; vous cherchez par texte, extrait vocal, fichiers similaires ou caméra en direct. Selon le projet, l’appli n’utilise jamais le réseau après le téléchargement unique du modèle. Ce test couvre le modèle, les autorisations et les limites.",
-    "metaDescription": "Media Search est une appli Android gratuite Apache-2.0 pour chercher par le sens photos, vidéos, audio et documents hors ligne avec un modèle local. Autorisations et limites vérifiées.",
-    "twitterDescription": "Test de Media Search : appli Android gratuite Apache-2.0 qui retrouve photos, vidéos, audio et documents par le sens avec un modèle local, hors ligne après configuration selon le projet. Non testée en pratique.",
+    "title": "Avis Media Search : recherche IA hors ligne de photos, vidéos et documents sur Android",
+    "seoTitle": "Avis Media Search : recherche IA hors ligne",
+    "intro": "Media Search est une appli Android gratuite sous licence Apache-2.0 qui cherche dans vos photos, vidéos, fichiers audio et documents par le sens plutôt que par le nom de fichier. Un modèle d’embeddings, EmbeddingGemma 2, tourne sur le téléphone ; vous cherchez par texte, extrait vocal, fichiers similaires ou caméra en direct. Selon le projet, l’appli n’utilise jamais le réseau après le téléchargement unique du modèle. Cet avis couvre le modèle, les autorisations et les limites.",
+    "metaDescription": "Media Search retrouve photos, vidéos, audio et documents par le sens sur Android, avec un modèle local. Gratuit, Apache-2.0. Installation et limites.",
+    "twitterDescription": "Avis Media Search : appli Android gratuite Apache-2.0 qui retrouve photos, vidéos, audio et documents par le sens avec un modèle local, hors ligne après configuration selon le projet.",
     "audience": "Utilisateurs Android avec un téléphone ARM 64 bits récent qui veulent chercher par le sens dans leurs propres photos, vidéos, fichiers audio et documents sans service cloud, et qui ont besoin des faits sur le modèle, les autorisations et l’installation manuelle.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1019,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search est une appli Android gratuite sous licence Apache-2.0 qui indexe vos photos, vidéos, fichiers audio et documents avec un modèle EmbeddingGemma 2 sur l’appareil et permet de les chercher par le sens ; selon le projet, l’appli n’utilise jamais le réseau après le téléchargement unique du modèle.** Le modèle est un téléchargement séparé d’environ 462 Mio, l’appli exige l’autorisation d’accès à tous les fichiers et elle est distribuée en APK depuis GitHub, pas via une boutique. Ce test s’appuie sur le dépôt, pas sur un test pratique.",
+    "leadAnswerBlock": "**Media Search est une appli Android gratuite sous licence Apache-2.0 qui indexe vos photos, vidéos, fichiers audio et documents avec un modèle EmbeddingGemma 2 sur l’appareil et permet de les chercher par le sens ; selon le projet, l’appli n’utilise jamais le réseau après le téléchargement unique du modèle.** Le modèle est un téléchargement séparé d’environ 462 Mio, l’appli exige l’autorisation d’accès à tous les fichiers et elle est distribuée en APK depuis GitHub, pas via une boutique.",
     "quickAnswerTop": {
       "fr": {
         "question": "Media Search exécute-t-elle son modèle d’IA sur le téléphone ?",
@@ -1042,8 +1250,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Media Search",
+        "anchor": "setup"
+      },
+      {
         "label": "En un coup d’œil",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "Ce qu’elle fait",
@@ -1054,8 +1270,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Confidentialité, autorisations et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1098,6 +1322,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Elle cherche dans les photos, vidéos (images clés échantillonnées), fichiers audio et documents comme PDF, DOCX, XLSX, TXT, Markdown et JSON.",
           "Le modèle EmbeddingGemma 2 est un téléchargement séparé d’environ 462 Mio ; selon le projet, la recherche et l’indexation fonctionnent ensuite hors ligne.",
           "L’appli exige l’accès à tous les fichiers pour lire les dossiers locaux, et selon le README les builds de version sont signés par défaut avec la clé de débogage."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non testée par nous : cet avis s’appuie sur le dépôt, le README, les versions et le suivi des tickets, lus pour la dernière fois le 1er janvier 2027."
+          }
         ]
       },
       "getIt": {
@@ -1138,6 +1368,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Selon le README, l’appli est sous licence Apache-2.0 et aucun forfait payant n’est mentionné. Il indique que le code a d’abord été extrait puis adapté de la fonction Smart Album de Google AI Edge Gallery."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Media Search",
+        "content": [
+          "**L’ordre suit les [premiers pas du README](https://github.com/sohamw03/media-search#first-launch).**"
+        ],
+        "numberedItems": [
+          "Télécharger l’APK depuis la page des versions et l’installer.",
+          "Autoriser **l’accès à tous les fichiers** pour parcourir les dossiers locaux.",
+          "Télécharger le modèle EmbeddingGemma 2 (environ 462 Mio, reprise possible, vérifié SHA-256).",
+          "Ouvrir **Media sources**, activer les dossiers à indexer et toucher **Apply** ; les nouveaux dossiers sont désactivés.",
+          "Chercher dès que l’indexation commence."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En un coup d’œil",
@@ -1176,6 +1420,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "Android 12 ou plus sur un téléphone ARM 64 bits (arm64-v8a).",
+          "Environ 500 Mio libres pour le modèle, plus quelques Mo pour 1 000 éléments indexés.",
+          "Le GPU est utilisé par défaut sur les appareils compatibles ; les anciens GPU Exynos et Mali basculent sur le CPU.",
+          "L’encodage audio se fait sur le CPU."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "Ce que fait Media Search",
@@ -1189,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modèle et indexation",
         "content": [
           "**Le modèle est EmbeddingGemma 2, un fichier d’environ 462 Mio que l’appli télécharge une fois et vérifie par SHA-256.** Selon le README, les embeddings sont des vecteurs à 768 dimensions stockés dans une base SQLite locale sur le téléphone, et l’appli utilise le GPU par défaut et bascule sur le CPU sur les anciens GPU Exynos et Mali ou si le délégué GPU échoue.",
-          "PromptQuorum n’a pas installé l’appli ni exécuté le modèle. Le README indique la révision Hugging Face figée et le nom de fichier du modèle."
+          "Le README indique la révision Hugging Face figée et le nom de fichier du modèle."
         ],
         "columns": [
           "Élément",
@@ -1222,6 +1476,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Décrire.** Saisissez ce que contient l’image ou le document recherché.",
+          "**Dicter.** Enregistrez un extrait vocal et cherchez avec lui.",
+          "**Trouver du similaire.** Choisissez jusqu’à 10 photos ou documents en exemple.",
+          "**Viser avec la caméra.** La recherche en direct trouve les fichiers correspondants.",
+          "**Déplacer un index.** Exportez ou importez des index `.db`, ou gardez-en plusieurs."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité, autorisations et limites",
@@ -1232,8 +1497,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le modèle est téléchargé depuis Hugging Face quand vous le lancez ; le AndroidManifest du dépôt déclare aussi l’autorisation internet, dont ce téléchargement a besoin.",
           "L’appli exige l’accès à tous les fichiers pour parcourir et indexer les dossiers locaux ; le manifeste déclare aussi les autorisations caméra, micro et notifications pour la recherche par caméra en direct, la recherche vocale et la progression de l’indexation.",
           "Selon le README, les builds de version sont signés par défaut avec la clé de débogage, et l’appli est distribuée en APK depuis GitHub et via Obtainium ; vérifiez ce que vous installez et qui l’a publié.",
-          "Limites citées par le README : les PDF n’indexent que leurs 10 premières pages, les pages numérisées sont indexées comme images, les pistes audio des vidéos sont ignorées et les PDF protégés par mot de passe sont ignorés.",
-          "PromptQuorum n’a pas inspecté le trafic réseau ni vérifié ces déclarations."
+          "Limites citées par le README : les PDF n’indexent que leurs 10 premières pages, les pages numérisées sont indexées comme images, les pistes audio des vidéos sont ignorées et les PDF protégés par mot de passe sont ignorés."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Aucun dossier activé.** Les nouveaux dossiers sont désactivés : rien n’est indexé avant activation et **Apply**.",
+          "**Attendre une transcription.** Le [suivi des tickets](https://github.com/sohamw03/media-search/issues/30) du développeur précise que la voix est comparée comme son, sans transcription.",
+          "**Chercher une photo par son nom de fichier.** Un [ticket ouvert](https://github.com/sohamw03/media-search/issues/23) indique que les noms des fichiers photo, vidéo et audio ne sont pas pris en compte.",
+          "**Texte des PDF sur Android 12 à 14.** Les pages sont indexées comme images ; l’extraction exige Android 15.",
+          "**Télécharger en données mobiles.** Un [ticket ouvert](https://github.com/sohamw03/media-search/issues/27) signale l’absence de contrôle des connexions limitées."
         ]
       },
       "vsAlternatives": {
@@ -1294,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Media Search convient aux utilisateurs Android avec un téléphone ARM 64 bits récent qui veulent chercher par le sens dans leurs propres photos, vidéos, fichiers audio et documents, qui sont à l’aise pour installer un APK depuis GitHub et qui acceptent d’accorder l’accès à tous les fichiers.",
-          "Les réserves : c’est une version précoce 0.1.x d’un seul auteur, distribuée en APK et non via une boutique, selon le README les builds de version utilisent par défaut la clé de débogage, elle exige un modèle de 462 Mio et un large accès aux fichiers, elle n’existe que pour Android, et PromptQuorum ne l’a pas testée en pratique."
+          "Les réserves : c’est une version précoce 0.1.x d’un seul auteur, distribuée en APK et non via une boutique, selon le README les builds de version utilisent par défaut la clé de débogage, elle exige un modèle de 462 Mio et un large accès aux fichiers, elle n’existe que pour Android."
         ]
       },
       "sources": {
@@ -1320,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1329,10 +1604,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/media-search-review-hero-ja.webp",
     "title": "Media Searchレビュー：Androidで写真・動画・文書を探すオフラインAI検索",
-    "seoTitle": "Media Searchレビュー：AndroidのオフラインAI検索",
+    "seoTitle": "Media Searchレビュー：AndroidのAI検索",
     "intro": "Media Searchは、写真、動画、音声、文書をファイル名ではなく意味で検索する、無料のApache-2.0ライセンスのAndroidアプリです。埋め込みモデルのEmbeddingGemma 2がスマートフォン上で動作し、テキスト、音声クリップ、類似ファイル、ライブカメラで検索できます。プロジェクトによると、アプリは1回限りのモデルダウンロード後はネットワークを使いません。本レビューではモデル、権限、制限を扱います。",
     "metaDescription": "Media Searchは写真・動画・音声・文書を端末内モデルでオフライン意味検索する無料Apache-2.0のAndroidアプリ。権限と制限を確認済み。",
-    "twitterDescription": "Media Searchレビュー：端末内モデルで写真・動画・音声・文書を意味検索する無料Apache-2.0のAndroidアプリ。プロジェクトによると設定後はオフライン。実機検証なし。",
+    "twitterDescription": "Media Searchレビュー：端末内モデルで写真・動画・音声・文書を意味検索する無料Apache-2.0のAndroidアプリ。プロジェクトによると設定後はオフライン。",
     "audience": "最近の64ビットARMスマートフォンで、クラウドサービスなしに自分の写真、動画、音声、文書を意味で検索したいAndroidユーザーで、モデル、権限、サイドロードの事実を知りたい方。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1347,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Searchは、端末内のEmbeddingGemma 2モデルで写真、動画、音声、文書をインデックス化し、意味で検索できる無料のApache-2.0ライセンスのAndroidアプリです。プロジェクトによると、アプリは1回限りのモデルダウンロード後はネットワークを使いません。** モデルは約462 MiBの別ダウンロードで、アプリには「すべてのファイルへのアクセス」権限が必要で、ストアではなくGitHubのAPKとして配布されています。本レビューはリポジトリに基づき、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Media Searchは、端末内のEmbeddingGemma 2モデルで写真、動画、音声、文書をインデックス化し、意味で検索できる無料のApache-2.0ライセンスのAndroidアプリです。プロジェクトによると、アプリは1回限りのモデルダウンロード後はネットワークを使いません。** モデルは約462 MiBの別ダウンロードで、アプリには「すべてのファイルへのアクセス」権限が必要で、ストアではなくGitHubのAPKとして配布されています。",
     "quickAnswerTop": {
       "ja": {
         "question": "Media SearchのAIモデルはスマートフォン上で動きますか？",
@@ -1370,8 +1645,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Media Searchのセットアップ",
+        "anchor": "setup"
+      },
+      {
         "label": "概要",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "できること",
@@ -1382,8 +1665,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "プライバシー、権限、制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替アプリ",
@@ -1426,6 +1717,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "写真、動画（サンプリングしたキーフレーム）、音声ファイル、PDF、DOCX、XLSX、TXT、Markdown、JSONなどの文書を検索します。",
           "EmbeddingGemma 2モデルは約462 MiBの別ダウンロードで、プロジェクトによるとその後の検索とインデックス作成はオフラインで動作します。",
           "ローカルフォルダの読み取りに「すべてのファイルへのアクセス」が必要で、READMEによるとリリースビルドは既定でデバッグキーストアで署名されます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機での検証はしていません。リポジトリ、README、リリース、Issueを2027年1月1日に最終確認した内容です。"
+          }
         ]
       },
       "getIt": {
@@ -1466,6 +1763,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "READMEによるとアプリはApache-2.0ライセンスで、有料プランへの言及はありません。コードはもともとGoogle AI Edge GalleryのSmart Album機能から抽出して改変したものだと記載されています。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Media Searchのセットアップ",
+        "content": [
+          "**手順は[READMEの初回起動の手順](https://github.com/sohamw03/media-search#first-launch)に沿っています。**"
+        ],
+        "numberedItems": [
+          "リリースページからAPKをダウンロードしてインストールします。",
+          "**すべてのファイルへのアクセス**を許可します。",
+          "EmbeddingGemma 2モデル（約462 MiB、再開可、SHA-256検証）をダウンロードします。",
+          "**Media sources**を開き、索引化するフォルダーをオンにして**Apply**を押します。新しいフォルダーは初期状態でオフです。",
+          "索引化が始まれば検索できます。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要",
@@ -1504,6 +1815,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "Android 12以降の64ビットARM（arm64-v8a）端末。",
+          "モデル用に約500 MiB、索引1,000件ごとに数MBの空きが必要です。",
+          "対応端末は既定でGPUを使い、古いExynosやMali GPUではCPUに切り替わります。",
+          "音声のエンコードはCPUで行います。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "Media Searchでできること",
@@ -1517,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "モデルとインデックス",
         "content": [
           "**モデルはEmbeddingGemma 2で、約462 MiBのファイルをアプリが1回ダウンロードし、SHA-256で検証します。** READMEによると、埋め込みは768次元のベクトルで、スマートフォン上のローカルSQLiteデータベースに保存されます。アプリは既定でGPUで動作し、古いExynosやMali GPUの場合やGPUデリゲートが失敗した場合はCPUに切り替わります。",
-          "PromptQuorumはアプリをインストールしておらず、モデルも実行していません。READMEにはモデルの固定されたHugging Faceのリビジョンとファイル名が記載されています。"
+          "READMEにはモデルの固定されたHugging Faceのリビジョンとファイル名が記載されています。"
         ],
         "columns": [
           "項目",
@@ -1550,6 +1871,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**言葉で探す。** 探している写真や文書の内容を入力します。",
+          "**声で探す。** 音声クリップを録って検索します。",
+          "**似たものを探す。** 写真や文書を最大10件、例として選びます。",
+          "**カメラを向ける。** ライブカメラ検索で合うファイルを探します。",
+          "**索引を移す。** `.db`の索引を書き出し、読み込み、切り替えて使えます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシー、権限、制限",
@@ -1560,8 +1892,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "モデルのダウンロードは開始時にHugging Faceから行われます。リポジトリのAndroidManifestには、そのダウンロードに必要なインターネット権限も宣言されています。",
           "ローカルフォルダの閲覧とインデックス化には「すべてのファイルへのアクセス」が必要です。マニフェストには、ライブカメラ検索、音声検索、インデックス進捗のためのカメラ、マイク、通知の権限も宣言されています。",
           "READMEによるとリリースビルドは既定でデバッグキーストアで署名され、アプリはGitHubのAPKとObtainium経由で配布されます。何をインストールするか、誰が公開したかを確認してください。",
-          "READMEに記載の制限：PDFは最初の10ページのみ、スキャンしたページは画像としてインデックス化、動画の音声トラックは無視、パスワード保護されたPDFはスキップされます。",
-          "PromptQuorumはネットワーク通信を調べておらず、これらの記述も検証していません。"
+          "READMEに記載の制限：PDFは最初の10ページのみ、スキャンしたページは画像としてインデックス化、動画の音声トラックは無視、パスワード保護されたPDFはスキップされます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**フォルダーをオンにしていない。** 新しいフォルダーはオフなので、有効にして**Apply**を押すまで索引化されません。",
+          "**文字起こしを期待する。** 開発者の[Issue](https://github.com/sohamw03/media-search/issues/30)によると、音声は書き起こさず音として比較されます。",
+          "**写真をファイル名で探す。** [未解決のIssue](https://github.com/sohamw03/media-search/issues/23)によると、写真、動画、音声のファイル名は検索対象外です。",
+          "**Android 12〜14のPDF本文。** ページは画像として索引化され、本文の抽出にはAndroid 15が必要です。",
+          "**モバイル回線でダウンロード。** [未解決のIssue](https://github.com/sohamw03/media-search/issues/27)は従量制回線の確認がないと指摘しています。"
         ]
       },
       "vsAlternatives": {
@@ -1622,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Media Searchは、最近の64ビットARMスマートフォンで自分の写真、動画、音声、文書を意味で検索したく、GitHubからAPKをインストールすることに抵抗がなく、「すべてのファイルへのアクセス」を許可できるAndroidユーザーに向いています。",
-          "留意点：1人の開発者による初期の0.1.xリリースで、ストアではなくAPKで配布され、READMEによるとリリースビルドは既定でデバッグキーストアを使い、462 MiBのモデルのダウンロードと広いファイルアクセスが必要で、Android専用です。PromptQuorumは実機検証をしていません。"
+          "留意点：1人の開発者による初期の0.1.xリリースで、ストアではなくAPKで配布され、READMEによるとリリースビルドは既定でデバッグキーストアを使い、462 MiBのモデルのダウンロードと広いファイルアクセスが必要で、Android専用です。"
         ]
       },
       "sources": {
@@ -1648,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1660,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Media Search 评测：Android 离线 AI 搜索",
     "intro": "Media Search 是一款免费的 Apache-2.0 许可 Android 应用，按含义而不是文件名搜索你的照片、视频、音频和文档。嵌入模型 EmbeddingGemma 2 在手机上运行；你可以用文字、语音片段、相似文件或实时相机搜索。据项目介绍，应用在一次性下载模型后不再使用网络。本评测介绍模型、权限与限制。",
     "metaDescription": "Media Search 是免费的 Apache-2.0 Android 应用，用本地模型离线按含义搜索照片、视频、音频和文档。已核对权限与限制。",
-    "twitterDescription": "Media Search 评测：免费 Apache-2.0 Android 应用，用本地模型按含义查找照片、视频、音频和文档，据项目介绍设置后可离线使用。未做实机测试。",
+    "twitterDescription": "Media Search 评测：免费 Apache-2.0 Android 应用，用本地模型按含义查找照片、视频、音频和文档，据项目介绍设置后可离线使用。",
     "audience": "使用较新 64 位 ARM 手机、想在不依赖云服务的情况下按含义搜索自己的照片、视频、音频和文档的 Android 用户，需要了解模型、权限和侧载方面的事实。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1675,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search 是一款免费的 Apache-2.0 许可 Android 应用，用设备上的 EmbeddingGemma 2 模型为你的照片、视频、音频和文档建立索引，并按含义搜索；据项目介绍，应用在一次性下载模型后不再使用网络。** 模型需要另外下载，约 462 MiB；应用需要“所有文件访问”权限，并以 APK 形式从 GitHub 分发，而不是通过应用商店。本评测基于代码仓库，未做实机测试。",
+    "leadAnswerBlock": "**Media Search 是一款免费的 Apache-2.0 许可 Android 应用，用设备上的 EmbeddingGemma 2 模型为你的照片、视频、音频和文档建立索引，并按含义搜索；据项目介绍，应用在一次性下载模型后不再使用网络。** 模型需要另外下载，约 462 MiB；应用需要“所有文件访问”权限，并以 APK 形式从 GitHub 分发，而不是通过应用商店。",
     "quickAnswerTop": {
       "zh": {
         "question": "Media Search 的 AI 模型在手机上运行吗？",
@@ -1698,8 +2040,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Media Search",
+        "anchor": "setup"
+      },
+      {
         "label": "一览",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "功能",
@@ -1710,8 +2060,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "隐私、权限与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "替代方案",
@@ -1754,6 +2112,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "可搜索照片、视频（抽取关键帧）、音频文件，以及 PDF、DOCX、XLSX、TXT、Markdown 和 JSON 等文档。",
           "EmbeddingGemma 2 模型需另外下载，约 462 MiB；据项目介绍，之后的搜索和索引均可离线运行。",
           "应用需要“所有文件访问”权限来读取本地文件夹，README 称发布版构建默认使用调试密钥库签名。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未实机测试：本评测依据代码仓库、README、版本发布和问题列表，最后读取于 2027 年 1 月 1 日。"
+          }
         ]
       },
       "getIt": {
@@ -1794,6 +2158,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "据 README，应用采用 Apache-2.0 许可，未提及付费方案。README 称代码最初提取并改编自 Google AI Edge Gallery 的 Smart Album 功能。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Media Search",
+        "content": [
+          "**步骤依照 [README 首次启动说明](https://github.com/sohamw03/media-search#first-launch)。**"
+        ],
+        "numberedItems": [
+          "从版本发布页下载 APK 并安装。",
+          "授予**所有文件访问**权限，让应用能浏览本地文件夹。",
+          "下载 EmbeddingGemma 2 模型（约 462 MiB，可续传，经 SHA-256 校验）。",
+          "打开 **Media sources**，开启要索引的文件夹并点 **Apply**；新文件夹默认关闭。",
+          "索引开始后即可搜索。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "一览",
@@ -1832,6 +2210,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "Android 12 及以上的 64 位 ARM（arm64-v8a）手机。",
+          "模型约需 500 MiB 空间，每 1,000 个索引项另需几 MB。",
+          "支持的设备默认用 GPU；较旧的 Exynos 和 Mali GPU 改用 CPU。",
+          "音频编码在 CPU 上运行。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "Media Search 的功能",
@@ -1845,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "模型与索引",
         "content": [
           "**模型是 EmbeddingGemma 2，一个约 462 MiB 的文件，应用只下载一次并用 SHA-256 校验。** 据 README，嵌入向量为 768 维，存储在手机本地的 SQLite 数据库中；应用默认在 GPU 上运行，在较旧的 Exynos 和 Mali GPU 上或 GPU 代理失败时切换到 CPU。",
-          "PromptQuorum 没有安装该应用，也没有运行模型。README 列出了模型固定的 Hugging Face 版本和文件名。"
+          "README 列出了模型固定的 Hugging Face 版本和文件名。"
         ],
         "columns": [
           "部分",
@@ -1878,6 +2266,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**用文字描述。** 输入要找的照片或文档里有什么。",
+          "**用语音。** 录一段语音来搜索。",
+          "**查找相似。** 最多选 10 张照片或文档作为示例。",
+          "**用相机。** 实时相机搜索可找出匹配的文件。",
+          "**迁移索引。** 可导出、导入 `.db` 索引，也可保存多个并切换。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私、权限与限制",
@@ -1888,8 +2287,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "模型在你启动下载时从 Hugging Face 获取；仓库中的 AndroidManifest 还声明了该下载所需的互联网权限。",
           "应用需要“所有文件访问”权限来浏览和索引本地文件夹；清单还声明了相机、麦克风和通知权限，用于实时相机搜索、语音搜索和索引进度。",
           "据 README，发布版构建默认使用调试密钥库签名，应用以 GitHub 上的 APK 和 Obtainium 分发；请确认你安装的是什么以及发布者是谁。",
-          "README 列出的限制：PDF 只索引前 10 页，扫描页按图像索引，视频音轨被忽略，受密码保护的 PDF 会被跳过。",
-          "PromptQuorum 没有检查网络流量，也没有验证这些说法。"
+          "README 列出的限制：PDF 只索引前 10 页，扫描页按图像索引，视频音轨被忽略，受密码保护的 PDF 会被跳过。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**没有开启文件夹。** 新文件夹默认关闭，开启并点 **Apply** 后才会索引。",
+          "**以为会转写语音。** 开发者的[问题记录](https://github.com/sohamw03/media-search/issues/30)说明，语音按声音比较，不做转写。",
+          "**按文件名找照片。** 一条[未解决问题](https://github.com/sohamw03/media-search/issues/23)指出，照片、视频和音频的文件名不参与搜索。",
+          "**Android 12 至 14 上的 PDF 文字。** 页面按图片索引，提取文字需要 Android 15。",
+          "**用移动网络下载。** 一条[未解决问题](https://github.com/sohamw03/media-search/issues/27)指出没有按流量计费网络的检查。"
         ]
       },
       "vsAlternatives": {
@@ -1950,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Media Search 适合使用较新 64 位 ARM 手机、想按含义搜索自己的照片、视频、音频和文档、愿意从 GitHub 安装 APK 并能授予“所有文件访问”权限的 Android 用户。",
-          "需要注意：这是单个开发者的早期 0.1.x 版本，以 APK 而非应用商店分发，据 README 发布版构建默认使用调试密钥库，需要下载 462 MiB 的模型并获得广泛的文件访问权限，仅支持 Android，PromptQuorum 未做实机测试。"
+          "需要注意：这是单个开发者的早期 0.1.x 版本，以 APK 而非应用商店分发，据 README 发布版构建默认使用调试密钥库，需要下载 462 MiB 的模型并获得广泛的文件访问权限，仅支持 Android，"
         ]
       },
       "sources": {
@@ -1976,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1987,8 +2396,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do Media Search: busca com IA offline de fotos, vídeos e documentos no Android",
     "seoTitle": "Análise do Media Search: busca com IA offline",
     "intro": "O Media Search é um app Android gratuito com licença Apache-2.0 que busca em suas fotos, vídeos, áudios e documentos pelo significado, e não pelo nome do arquivo. Um modelo de embeddings, o EmbeddingGemma 2, roda no celular; você busca por texto, clipe de voz, arquivos semelhantes ou câmera ao vivo. Segundo o projeto, o app nunca usa a rede depois do download único do modelo. Esta análise cobre o modelo, as permissões e os limites.",
-    "metaDescription": "O Media Search é um app Android gratuito Apache-2.0 para buscar por significado fotos, vídeos, áudios e documentos offline com um modelo local. Permissões e limites verificados.",
-    "twitterDescription": "Análise do Media Search: app Android gratuito Apache-2.0 que encontra fotos, vídeos, áudios e documentos por significado com um modelo local, offline após a configuração segundo o projeto. Sem teste prático.",
+    "metaDescription": "O Media Search acha fotos, vídeos, áudios e documentos pelo significado no Android, com modelo local. Grátis, Apache-2.0. Instalação e limites.",
+    "twitterDescription": "Análise do Media Search: app Android gratuito Apache-2.0 que encontra fotos, vídeos, áudios e documentos por significado com um modelo local, offline após a configuração segundo o projeto.",
     "audience": "Usuários de Android com um celular ARM de 64 bits recente que querem buscar por significado em suas próprias fotos, vídeos, áudios e documentos sem um serviço em nuvem, e precisam dos fatos sobre modelo, permissões e instalação manual.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2003,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Media Search é um app Android gratuito com licença Apache-2.0 que indexa suas fotos, vídeos, áudios e documentos com um modelo EmbeddingGemma 2 no dispositivo e permite buscá-los pelo significado; segundo o projeto, o app nunca usa a rede depois do download único do modelo.** O modelo é um download separado de cerca de 462 MiB, o app precisa da permissão de acesso a todos os arquivos e é distribuído como APK pelo GitHub, não por uma loja de apps. Esta análise se baseia no repositório, não em teste prático.",
+    "leadAnswerBlock": "**O Media Search é um app Android gratuito com licença Apache-2.0 que indexa suas fotos, vídeos, áudios e documentos com um modelo EmbeddingGemma 2 no dispositivo e permite buscá-los pelo significado; segundo o projeto, o app nunca usa a rede depois do download único do modelo.** O modelo é um download separado de cerca de 462 MiB, o app precisa da permissão de acesso a todos os arquivos e é distribuído como APK pelo GitHub, não por uma loja de apps.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Media Search roda o modelo de IA no celular?",
@@ -2026,8 +2435,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Media Search",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "O que ele faz",
@@ -2038,8 +2455,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidade, permissões e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2082,6 +2507,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ele busca em fotos, vídeos (quadros-chave amostrados), áudios e documentos como PDF, DOCX, XLSX, TXT, Markdown e JSON.",
           "O modelo EmbeddingGemma 2 é um download separado de cerca de 462 MiB; segundo o projeto, a busca e a indexação funcionam depois offline.",
           "O app precisa de acesso a todos os arquivos para ler as pastas locais, e segundo o README as compilações de versão são assinadas por padrão com a chave de depuração."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste próprio: esta análise se baseia no repositório, no README, nas versões e nas issues, lidos pela última vez em 1º de janeiro de 2027."
+          }
         ]
       },
       "getIt": {
@@ -2122,6 +2553,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Segundo o README, o app tem licença Apache-2.0 e não menciona plano pago. Ele diz que o código foi originalmente extraído e adaptado do recurso Smart Album do Google AI Edge Gallery."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Media Search",
+        "content": [
+          "**A ordem segue os [primeiros passos do README](https://github.com/sohamw03/media-search#first-launch).**"
+        ],
+        "numberedItems": [
+          "Baixe o APK na página de versões e instale.",
+          "Conceda **acesso a todos os arquivos** para o app navegar pelas pastas.",
+          "Baixe o modelo EmbeddingGemma 2 (cerca de 462 MiB, retomável e verificado por SHA-256).",
+          "Abra **Media sources**, ative as pastas a indexar e toque em **Apply**; pastas novas vêm desligadas.",
+          "Pesquise assim que a indexação começar."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2160,6 +2605,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Android 12 ou mais novo em um celular ARM de 64 bits (arm64-v8a).",
+          "Cerca de 500 MiB livres para o modelo, mais alguns MB a cada 1.000 itens indexados.",
+          "Em aparelhos compatíveis a GPU é usada por padrão; GPUs Exynos e Mali antigas passam para a CPU.",
+          "A codificação de áudio roda na CPU."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "O que o Media Search faz",
@@ -2173,7 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelo e indexação",
         "content": [
           "**O modelo é o EmbeddingGemma 2, um arquivo de cerca de 462 MiB que o app baixa uma vez e verifica com SHA-256.** Segundo o README, os embeddings são vetores de 768 dimensões guardados em um banco SQLite local no celular, e o app roda na GPU por padrão e muda para a CPU em GPUs Exynos e Mali mais antigas ou se o delegate de GPU falhar.",
-          "A PromptQuorum não instalou o app nem executou o modelo. O README informa a revisão fixa do Hugging Face e o nome do arquivo do modelo."
+          "O README informa a revisão fixa do Hugging Face e o nome do arquivo do modelo."
         ],
         "columns": [
           "Parte",
@@ -2206,6 +2661,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Descreva.** Digite o que aparece na foto ou no documento procurado.",
+          "**Fale.** Grave um clipe de voz e pesquise com ele.",
+          "**Achar parecidos.** Escolha até 10 fotos ou documentos como exemplo.",
+          "**Aponte a câmera.** A busca ao vivo encontra arquivos parecidos.",
+          "**Levar um índice.** Exporte ou importe índices `.db`, ou mantenha vários e alterne."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade, permissões e limites",
@@ -2216,8 +2682,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O download do modelo vem do Hugging Face quando você o inicia; o AndroidManifest do repositório também declara a permissão de internet, de que esse download precisa.",
           "O app precisa de acesso a todos os arquivos para navegar e indexar pastas locais; o manifesto também declara permissões de câmera, microfone e notificações para a busca com câmera ao vivo, a busca por voz e o progresso da indexação.",
           "Segundo o README, as compilações de versão são assinadas por padrão com a chave de depuração, e o app é distribuído como APK pelo GitHub e pelo Obtainium; confira o que você instala e quem publicou.",
-          "Limites citados no README: os PDFs indexam só as 10 primeiras páginas, páginas digitalizadas são indexadas como imagens, trilhas de áudio de vídeos são ignoradas e PDFs protegidos por senha são pulados.",
-          "A PromptQuorum não inspecionou o tráfego de rede nem verificou essas afirmações."
+          "Limites citados no README: os PDFs indexam só as 10 primeiras páginas, páginas digitalizadas são indexadas como imagens, trilhas de áudio de vídeos são ignoradas e PDFs protegidos por senha são pulados."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Nenhuma pasta ativada.** Pastas novas vêm desligadas: nada é indexado antes de ativar e tocar em **Apply**.",
+          "**Esperar transcrição.** O [registro de issues](https://github.com/sohamw03/media-search/issues/30) do autor informa que a voz é comparada como áudio, sem transcrição.",
+          "**Buscar uma foto pelo nome do arquivo.** Uma [issue aberta](https://github.com/sohamw03/media-search/issues/23) diz que nomes de fotos, vídeos e áudios não são pesquisados.",
+          "**Texto de PDF no Android 12 a 14.** As páginas são indexadas como imagens; a extração exige Android 15.",
+          "**Baixar em dados móveis.** Uma [issue aberta](https://github.com/sohamw03/media-search/issues/27) aponta que não há verificação de rede tarifada."
         ]
       },
       "vsAlternatives": {
@@ -2278,7 +2754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Media Search serve para usuários de Android com um celular ARM de 64 bits recente que querem buscar por significado em suas próprias fotos, vídeos, áudios e documentos, que se sentem à vontade para instalar um APK do GitHub e que aceitam conceder acesso a todos os arquivos.",
-          "As ressalvas: é uma versão inicial 0.1.x de um único criador, distribuída como APK e não por uma loja, segundo o README as compilações de versão usam por padrão a chave de depuração, exige o download de um modelo de 462 MiB e amplo acesso a arquivos, é só para Android e a PromptQuorum não o testou na prática."
+          "As ressalvas: é uma versão inicial 0.1.x de um único criador, distribuída como APK e não por uma loja, segundo o README as compilações de versão usam por padrão a chave de depuração, exige o download de um modelo de 462 MiB e amplo acesso a arquivos, é só para Android."
         ]
       },
       "sources": {
@@ -2304,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2316,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "مراجعة Media Search: بحث ذكي دون اتصال لـ Android",
     "intro": "Media Search تطبيق Android مجاني برخصة Apache-2.0 يبحث في صورك ومقاطع الفيديو والملفات الصوتية والمستندات بحسب المعنى لا باسم الملف. يعمل نموذج تضمين هو EmbeddingGemma 2 على الهاتف؛ وتبحث بالنص أو بمقطع صوتي أو بملفات مشابهة أو بالكاميرا المباشرة. بحسب المشروع، لا يستخدم التطبيق الشبكة بعد التنزيل لمرة واحدة للنموذج. تتناول هذه المراجعة النموذج والأذونات والحدود.",
     "metaDescription": "Media Search تطبيق Android مجاني برخصة Apache-2.0 للبحث بالمعنى في الصور والفيديو والصوت والمستندات دون اتصال بنموذج محلي. الأذونات والحدود مراجَعة.",
-    "twitterDescription": "مراجعة Media Search: تطبيق Android مجاني برخصة Apache-2.0 يجد الصور والفيديو والصوت والمستندات بالمعنى بنموذج محلي، ودون اتصال بعد الإعداد بحسب المشروع. دون اختبار عملي.",
+    "twitterDescription": "مراجعة Media Search: تطبيق Android مجاني برخصة Apache-2.0 يجد الصور والفيديو والصوت والمستندات بالمعنى بنموذج محلي، ودون اتصال بعد الإعداد بحسب المشروع.",
     "audience": "مستخدمو Android بهواتف ARM حديثة بمعالج 64 بت الذين يريدون البحث بالمعنى في صورهم ومقاطعهم وملفاتهم الصوتية ومستنداتهم دون خدمة سحابية، ويحتاجون إلى حقائق النموذج والأذونات والتثبيت اليدوي.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2331,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search تطبيق Android مجاني برخصة Apache-2.0 يفهرس صورك ومقاطع الفيديو والملفات الصوتية والمستندات بنموذج EmbeddingGemma 2 على الجهاز ويتيح البحث فيها بالمعنى؛ بحسب المشروع، لا يستخدم التطبيق الشبكة بعد التنزيل لمرة واحدة للنموذج.** النموذج تنزيل منفصل بحجم نحو 462 MiB، ويحتاج التطبيق إلى إذن الوصول إلى جميع الملفات، ويُوزَّع بصيغة APK من GitHub لا عبر متجر تطبيقات. تعتمد هذه المراجعة على المستودع لا على اختبار عملي.",
+    "leadAnswerBlock": "**Media Search تطبيق Android مجاني برخصة Apache-2.0 يفهرس صورك ومقاطع الفيديو والملفات الصوتية والمستندات بنموذج EmbeddingGemma 2 على الجهاز ويتيح البحث فيها بالمعنى؛ بحسب المشروع، لا يستخدم التطبيق الشبكة بعد التنزيل لمرة واحدة للنموذج.** النموذج تنزيل منفصل بحجم نحو 462 MiB، ويحتاج التطبيق إلى إذن الوصول إلى جميع الملفات، ويُوزَّع بصيغة APK من GitHub لا عبر متجر تطبيقات.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Media Search نموذج الذكاء الاصطناعي على الهاتف؟",
@@ -2354,8 +2830,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد Media Search",
+        "anchor": "setup"
+      },
+      {
         "label": "لمحة سريعة",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "ما الذي يفعله",
@@ -2366,8 +2850,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الخصوصية والأذونات والحدود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2410,6 +2902,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يبحث في الصور والفيديو (إطارات رئيسية مأخوذة بعينات) والملفات الصوتية والمستندات مثل PDF وDOCX وXLSX وTXT وMarkdown وJSON.",
           "نموذج EmbeddingGemma 2 تنزيل منفصل بحجم نحو 462 MiB؛ وبحسب المشروع يعمل البحث والفهرسة بعده دون اتصال.",
           "يحتاج التطبيق إلى إذن الوصول إلى جميع الملفات لقراءة المجلدات المحلية، ويقول README إن إصدارات النشر تُوقَّع افتراضيًا بمخزن مفاتيح التنقيح."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نختبره بأنفسنا: تستند المراجعة إلى المستودع وREADME والإصدارات وسجل المشكلات، وقُرئت آخر مرة في 1 يناير 2027."
+          }
         ]
       },
       "getIt": {
@@ -2450,6 +2948,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "بحسب README، التطبيق برخصة Apache-2.0 ولا يذكر خطة مدفوعة. ويقول إن الشيفرة استُخرجت أصلًا وعُدّلت من ميزة Smart Album في Google AI Edge Gallery."
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد Media Search",
+        "content": [
+          "**الترتيب يتبع [خطوات التشغيل الأول في README](https://github.com/sohamw03/media-search#first-launch).**"
+        ],
+        "numberedItems": [
+          "نزّل ملف APK من صفحة الإصدارات وثبّته.",
+          "امنح **الوصول إلى جميع الملفات** ليتصفح التطبيق المجلدات.",
+          "نزّل نموذج EmbeddingGemma 2 (نحو 462 MiB، قابل للاستئناف ومتحقق بـ SHA-256).",
+          "افتح **Media sources** وفعّل المجلدات المراد فهرستها واضغط **Apply**؛ المجلدات الجديدة معطلة.",
+          "ابحث بمجرد بدء الفهرسة."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "لمحة سريعة",
@@ -2488,6 +3000,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "Android 12 أو أحدث على هاتف ARM بمعمارية 64 بت (arm64-v8a).",
+          "نحو 500 MiB للنموذج، مع بضعة ميغابايت لكل 1000 عنصر مفهرس.",
+          "يُستخدم GPU افتراضيًا على الأجهزة المدعومة، وتنتقل معالجات Exynos وMali الأقدم إلى CPU.",
+          "ترميز الصوت يعمل على CPU."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "ما الذي يفعله Media Search",
@@ -2501,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "النموذج والفهرسة",
         "content": [
           "**النموذج هو EmbeddingGemma 2، ملف بحجم نحو 462 MiB ينزّله التطبيق مرة واحدة ويتحقق منه بـ SHA-256.** بحسب README، التضمينات متجهات من 768 بُعدًا مخزنة في قاعدة بيانات SQLite محلية على الهاتف، ويعمل التطبيق على GPU افتراضيًا ويتحول إلى CPU على وحدات Exynos وMali الأقدم أو عند فشل مفوّض GPU.",
-          "لم تثبّت PromptQuorum التطبيق ولم تشغّل النموذج. ويذكر README مراجعة Hugging Face الثابتة واسم ملف النموذج."
+          "ويذكر README مراجعة Hugging Face الثابتة واسم ملف النموذج."
         ],
         "columns": [
           "الجزء",
@@ -2534,6 +3056,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**صِف.** اكتب ما في الصورة أو المستند الذي تبحث عنه.",
+          "**تحدّث.** سجّل مقطعًا صوتيًا وابحث به.",
+          "**ابحث عن المشابه.** اختر حتى 10 صور أو مستندات مثالًا.",
+          "**وجّه الكاميرا.** يجد البحث المباشر الملفات المطابقة.",
+          "**انقل الفهرس.** صدّر أو استورد ملفات `.db` أو احتفظ بعدة فهارس."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والأذونات والحدود",
@@ -2544,8 +3077,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يأتي تنزيل النموذج من Hugging Face عند بدئه؛ ويعلن AndroidManifest في المستودع أيضًا إذن الإنترنت الذي يحتاجه ذلك التنزيل.",
           "يحتاج التطبيق إلى إذن الوصول إلى جميع الملفات لتصفح المجلدات المحلية وفهرستها؛ ويعلن البيان أيضًا أذونات الكاميرا والميكروفون والإشعارات للبحث بالكاميرا المباشرة والبحث الصوتي وتقدم الفهرسة.",
           "بحسب README، تُوقَّع إصدارات النشر افتراضيًا بمخزن مفاتيح التنقيح، ويُوزَّع التطبيق بصيغة APK من GitHub وعبر Obtainium؛ تحقق مما تثبّته ومن ناشره.",
-          "الحدود المذكورة في README: تُفهرس ملفات PDF أول 10 صفحات فقط، وتُفهرس الصفحات الممسوحة ضوئيًا كصور، وتُتجاهل المسارات الصوتية في الفيديو، وتُتخطى ملفات PDF المحمية بكلمة مرور.",
-          "لم تفحص PromptQuorum حركة الشبكة ولم تتحقق من هذه الأقوال."
+          "الحدود المذكورة في README: تُفهرس ملفات PDF أول 10 صفحات فقط، وتُفهرس الصفحات الممسوحة ضوئيًا كصور، وتُتجاهل المسارات الصوتية في الفيديو، وتُتخطى ملفات PDF المحمية بكلمة مرور."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**عدم تفعيل أي مجلد.** المجلدات الجديدة معطلة، ولا يُفهرس شيء قبل تفعيلها والضغط على **Apply**.",
+          "**توقع تحويل الكلام إلى نص.** يذكر [سجل المشكلات](https://github.com/sohamw03/media-search/issues/30) لدى المطوّر أن الصوت يُقارن كصوت دون تفريغ.",
+          "**البحث عن صورة باسم ملفها.** تفيد [مشكلة مفتوحة](https://github.com/sohamw03/media-search/issues/23) بأن أسماء ملفات الصور والفيديو والصوت لا يشملها البحث.",
+          "**نص PDF على Android 12 إلى 14.** تُفهرس الصفحات كصور، واستخراج النص يتطلب Android 15.",
+          "**التنزيل عبر بيانات الهاتف.** تشير [مشكلة مفتوحة](https://github.com/sohamw03/media-search/issues/27) إلى غياب فحص الشبكات المحدودة."
         ]
       },
       "vsAlternatives": {
@@ -2606,7 +3149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Media Search مستخدمي Android بهاتف ARM حديث بمعالج 64 بت الذين يريدون البحث بالمعنى في صورهم ومقاطعهم وملفاتهم الصوتية ومستنداتهم، ولا يمانعون تثبيت ملف APK من GitHub، ويقبلون منح إذن الوصول إلى جميع الملفات.",
-          "التحفظات: إصدار مبكر 0.1.x من مطوّر واحد، يُوزَّع بصيغة APK لا عبر متجر، وبحسب README تستخدم إصدارات النشر افتراضيًا مخزن مفاتيح التنقيح، ويحتاج إلى تنزيل نموذج بحجم 462 MiB وإلى وصول واسع إلى الملفات، ويعمل على Android فقط، ولم تختبره PromptQuorum عمليًا."
+          "التحفظات: إصدار مبكر 0.1.x من مطوّر واحد، يُوزَّع بصيغة APK لا عبر متجر، وبحسب README تستخدم إصدارات النشر افتراضيًا مخزن مفاتيح التنقيح، ويحتاج إلى تنزيل نموذج بحجم 462 MiB وإلى وصول واسع إلى الملفات، ويعمل على Android فقط."
         ]
       },
       "sources": {
@@ -2632,7 +3175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2644,7 +3187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Media Search 리뷰: Android 오프라인 AI 검색",
     "intro": "Media Search는 사진, 영상, 오디오, 문서를 파일 이름이 아니라 의미로 검색하는 무료 Apache-2.0 라이선스 Android 앱입니다. 임베딩 모델 EmbeddingGemma 2가 휴대폰에서 실행되며, 텍스트, 음성 클립, 비슷한 파일, 실시간 카메라로 검색할 수 있습니다. 프로젝트에 따르면 앱은 1회성 모델 다운로드 이후 네트워크를 사용하지 않습니다. 이 리뷰는 모델, 권한, 한계를 다룹니다.",
     "metaDescription": "Media Search는 온디바이스 모델로 사진, 영상, 오디오, 문서를 오프라인에서 의미 검색하는 무료 Apache-2.0 Android 앱입니다. 권한과 한계를 확인했습니다.",
-    "twitterDescription": "Media Search 리뷰: 온디바이스 모델로 사진, 영상, 오디오, 문서를 의미로 찾는 무료 Apache-2.0 Android 앱. 프로젝트에 따르면 설정 후 오프라인. 직접 테스트하지 않음.",
+    "twitterDescription": "Media Search 리뷰: 온디바이스 모델로 사진, 영상, 오디오, 문서를 의미로 찾는 무료 Apache-2.0 Android 앱. 프로젝트에 따르면 설정 후 오프라인.",
     "audience": "최신 64비트 ARM 휴대폰에서 클라우드 서비스 없이 자신의 사진, 영상, 오디오, 문서를 의미로 검색하려는 Android 사용자로, 모델, 권한, 사이드로딩에 관한 사실이 필요한 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2659,7 +3202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Media Search는 기기 내 EmbeddingGemma 2 모델로 사진, 영상, 오디오, 문서를 색인하고 의미로 검색하게 해 주는 무료 Apache-2.0 라이선스 Android 앱입니다. 프로젝트에 따르면 앱은 1회성 모델 다운로드 이후 네트워크를 사용하지 않습니다.** 모델은 약 462 MiB의 별도 다운로드이고, 앱에는 모든 파일 액세스 권한이 필요하며, 앱 스토어가 아니라 GitHub의 APK로 배포됩니다. 이 리뷰는 저장소를 바탕으로 하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Media Search는 기기 내 EmbeddingGemma 2 모델로 사진, 영상, 오디오, 문서를 색인하고 의미로 검색하게 해 주는 무료 Apache-2.0 라이선스 Android 앱입니다. 프로젝트에 따르면 앱은 1회성 모델 다운로드 이후 네트워크를 사용하지 않습니다.** 모델은 약 462 MiB의 별도 다운로드이고, 앱에는 모든 파일 액세스 권한이 필요하며, 앱 스토어가 아니라 GitHub의 APK로 배포됩니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Media Search의 AI 모델은 휴대폰에서 실행됩니까?",
@@ -2682,8 +3225,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Media Search 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
       },
       {
         "label": "주요 기능",
@@ -2694,8 +3245,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "model-and-indexing"
       },
       {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "개인정보, 권한, 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2738,6 +3297,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "사진, 영상(샘플링한 키프레임), 오디오 파일, PDF, DOCX, XLSX, TXT, Markdown, JSON 같은 문서를 검색합니다.",
           "EmbeddingGemma 2 모델은 약 462 MiB의 별도 다운로드이며, 프로젝트에 따르면 이후 검색과 색인은 오프라인으로 실행됩니다.",
           "로컬 폴더를 읽으려면 모든 파일 액세스가 필요하고, README에 따르면 릴리스 빌드는 기본적으로 디버그 키스토어로 서명됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 시험하지 않았습니다. 저장소, README, 릴리스, 이슈 목록을 2027년 1월 1일에 마지막으로 확인한 내용입니다."
+          }
         ]
       },
       "getIt": {
@@ -2778,6 +3343,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "README에 따르면 앱은 Apache-2.0 라이선스이며 유료 요금제는 언급되지 않습니다. 코드는 원래 Google AI Edge Gallery의 Smart Album 기능에서 추출해 수정한 것이라고 밝힙니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Media Search 설치 방법",
+        "content": [
+          "**순서는 [README의 첫 실행 안내](https://github.com/sohamw03/media-search#first-launch)를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "릴리스 페이지에서 APK를 내려받아 설치합니다.",
+          "로컬 폴더를 탐색하도록 **모든 파일 액세스**를 허용합니다.",
+          "EmbeddingGemma 2 모델(약 462 MiB, 이어받기 가능, SHA-256 검증)을 내려받습니다.",
+          "**Media sources**를 열어 색인할 폴더를 켜고 **Apply**를 누릅니다. 새 폴더는 꺼져 있습니다.",
+          "색인이 시작되면 검색할 수 있습니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -2816,6 +3395,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "Android 12 이상, 64비트 ARM(arm64-v8a) 휴대폰.",
+          "모델용 약 500 MiB와 색인 1,000건당 몇 MB의 여유 공간.",
+          "지원 기기는 기본으로 GPU를 쓰고, 구형 Exynos와 Mali GPU는 CPU로 전환합니다.",
+          "오디오 인코딩은 CPU에서 실행됩니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-media-search",
         "title": "Media Search의 기능",
@@ -2829,7 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "모델과 색인",
         "content": [
           "**모델은 EmbeddingGemma 2로, 앱이 한 번 내려받아 SHA-256으로 검증하는 약 462 MiB의 파일입니다.** README에 따르면 임베딩은 768차원 벡터로 휴대폰의 로컬 SQLite 데이터베이스에 저장되며, 앱은 기본적으로 GPU에서 실행되고 오래된 Exynos와 Mali GPU이거나 GPU 델리게이트가 실패하면 CPU로 전환됩니다.",
-          "PromptQuorum은 앱을 설치하지 않았고 모델을 실행하지도 않았습니다. README에는 모델의 고정된 Hugging Face 리비전과 파일 이름이 나와 있습니다."
+          "README에는 모델의 고정된 Hugging Face 리비전과 파일 이름이 나와 있습니다."
         ],
         "columns": [
           "부분",
@@ -2862,6 +3451,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**설명하기.** 찾는 사진이나 문서의 내용을 입력합니다.",
+          "**말하기.** 음성 클립을 녹음해 검색합니다.",
+          "**비슷한 것 찾기.** 사진이나 문서를 최대 10개까지 예시로 고릅니다.",
+          "**카메라 비추기.** 실시간 카메라 검색으로 일치하는 파일을 찾습니다.",
+          "**색인 옮기기.** `.db` 색인을 내보내고 가져오거나 여러 개를 두고 전환합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보, 권한, 한계",
@@ -2872,8 +3472,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "모델 다운로드는 시작할 때 Hugging Face에서 이루어지며, 저장소의 AndroidManifest에는 그 다운로드에 필요한 인터넷 권한도 선언되어 있습니다.",
           "로컬 폴더를 탐색하고 색인하려면 모든 파일 액세스가 필요합니다. 매니페스트에는 실시간 카메라 검색, 음성 검색, 색인 진행 표시를 위한 카메라, 마이크, 알림 권한도 선언되어 있습니다.",
           "README에 따르면 릴리스 빌드는 기본적으로 디버그 키스토어로 서명되고, 앱은 GitHub의 APK와 Obtainium을 통해 배포됩니다. 무엇을 설치하는지, 누가 게시했는지 확인하십시오.",
-          "README에 명시된 한계: PDF는 처음 10쪽만 색인하고, 스캔한 쪽은 이미지로 색인하며, 영상의 오디오 트랙은 무시하고, 비밀번호로 보호된 PDF는 건너뜁니다.",
-          "PromptQuorum은 네트워크 트래픽을 검사하지 않았고 이러한 설명을 검증하지 않았습니다."
+          "README에 명시된 한계: PDF는 처음 10쪽만 색인하고, 스캔한 쪽은 이미지로 색인하며, 영상의 오디오 트랙은 무시하고, 비밀번호로 보호된 PDF는 건너뜁니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**폴더를 켜지 않음.** 새 폴더는 꺼져 있어 켜고 **Apply**를 눌러야 색인됩니다.",
+          "**음성 받아쓰기를 기대함.** 개발자의 [이슈 목록](https://github.com/sohamw03/media-search/issues/30)에 따르면 음성은 받아쓰지 않고 소리로 비교합니다.",
+          "**파일 이름으로 사진 찾기.** [열린 이슈](https://github.com/sohamw03/media-search/issues/23)에 따르면 사진, 영상, 오디오의 파일 이름은 검색되지 않습니다.",
+          "**Android 12~14의 PDF 본문.** 페이지는 이미지로 색인되며 텍스트 추출에는 Android 15가 필요합니다.",
+          "**모바일 데이터로 내려받기.** [열린 이슈](https://github.com/sohamw03/media-search/issues/27)는 종량제 네트워크 확인이 없다고 지적합니다."
         ]
       },
       "vsAlternatives": {
@@ -2934,7 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Media Search는 최신 64비트 ARM 휴대폰에서 자신의 사진, 영상, 오디오, 문서를 의미로 검색하고 싶고, GitHub에서 APK를 설치하는 데 거부감이 없으며, 모든 파일 액세스를 허용할 수 있는 Android 사용자에게 맞습니다.",
-          "유의할 점: 한 명의 개발자가 만든 초기 0.1.x 릴리스이고, 스토어가 아니라 APK로 배포되며, README에 따르면 릴리스 빌드는 기본적으로 디버그 키스토어를 사용하고, 462 MiB 모델 다운로드와 넓은 파일 접근이 필요하며, Android 전용이고, PromptQuorum은 직접 테스트하지 않았습니다."
+          "유의할 점: 한 명의 개발자가 만든 초기 0.1.x 릴리스이고, 스토어가 아니라 APK로 배포되며, README에 따르면 릴리스 빌드는 기본적으로 디버그 키스토어를 사용하고, 462 MiB 모델 다운로드와 넓은 파일 접근이 필요하며, Android 전용이고."
         ]
       },
       "sources": {
@@ -2959,5 +3569,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
