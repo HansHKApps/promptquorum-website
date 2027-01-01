@@ -46,11 +46,11 @@ export const app: ToolRecord = {
     ko: '클라우드 API와 로컬 모델 서버를 한 주소로 묶는 자체 호스팅 AGPL 게이트웨이. 키, 할당량, 사용 로그 제공',
   },
   reviewSlug: 'new-api-review',
-  pqReview: { date: '2026-12-25', version: 'v1.0.0-rc.53', versionSourceUrl: 'https://github.com/QuantumNous/new-api/releases/tag/v1.0.0-rc.53' },
+  pqReview: { date: '2027-01-01', version: 'v1.0.0', versionSourceUrl: 'https://github.com/QuantumNous/new-api/releases/tag/v1.0.0' },
   // Comparison attributes from the README on 2026-12-25; a missing key = not stated there, never false.
   compare: { openaiApi: true, localModels: true, fallback: true }, // README: OpenAI-compatible endpoints, retries and channel weights; Ollama channel in the source
-  verdict: 'Best for people or teams who want one gateway with users, keys, quotas and usage logs in front of cloud and local models; limited by sample passwords in the Compose file, security advisories published during 2026 (fixes released), AGPL duties with extra attribution terms and release-candidate version numbers. Not tested by PromptQuorum.',
+  verdict: 'Best for people or teams who want one gateway with users, keys, quotas and usage logs in front of cloud and local models; limited by sample passwords in the Compose file, security advisories published during 2026 (fixes released), AGPL duties with extra attribution terms and a first formal release the project itself does not yet call bug-free. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // latest commit on main, read 2026-12-25 (release v1.0.0-rc.53: 2026-12-17)
-  lastUpstreamUpdateSource: 'https://github.com/QuantumNous/new-api/commits/main',
+  lastUpstreamUpdate: '2026-12-31', // release v1.0.0 (GitHub API, read 2027-01-01)
+  lastUpstreamUpdateSource: 'https://github.com/QuantumNous/new-api/releases/tag/v1.0.0',
 }

@@ -36,8 +36,8 @@ export const app: ToolRecord = {
   installOn: ['android'],
   installEvidence: 'Checked 2026-12-26: Google Play and F-Droid listings are linked from the official Android page (Android 13+), and the GitHub release android/v0.2.12 (2026-12-25) lists a signed vocaphone.apk; iPhone is only a public TestFlight beta or a source build.',
   compare: { languages: 54 }, // vocaphone.vocahq.com and README 2026-12-26: 54 transcription languages plus Automatic
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/VocaHQ/vocaphone/releases/tag/android/v0.2.12',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/VocaHQ/vocaphone/commits/main',
   pqReview: { date: '2026-12-26', version: '0.2.12', versionSourceUrl: 'https://github.com/VocaHQ/vocaphone/releases/tag/android/v0.2.12' },
   tagline: {
     en: 'Free AGPL-3.0 voice keyboard for Android and iPhone that, according to the maker, runs speech models on the phone; iPhone is a TestFlight beta',
