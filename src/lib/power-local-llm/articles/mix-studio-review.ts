@@ -12,13 +12,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://blackmixture.com/ai-tools",
     "nugget": {
-      "angle": "it needs a working ComfyUI before it generates anything",
-      "fact": "Mix Studio builds and submits ComfyUI API graphs; its guided VRAM tiers start at 4 GB for an offloaded Flux 2 Klein 4B edit route, with 16 GB recommended for images and 24 GB for larger video.",
-      "sourceUrl": "https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md",
-      "readDate": "2026-12-25"
+      "angle": "run your ComfyUI image and video workflows from desktop or phone without node graphs",
+      "fact": "Per the README, Mix Studio offers the same touch-friendly workspace on the generation computer, a phone on the same Wi-Fi or through Tailscale, and assembles the ComfyUI graph for each job.",
+      "sourceUrl": "https://github.com/BlackMixture/Mix-Studio",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -26,11 +26,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studio Review: Local Web Interface for ComfyUI Image and Video",
-    "seoTitle": "Before You Install Mix Studio: It Needs ComfyUI First",
+    "title": "Mix Studio Review: Use ComfyUI From Desktop or Phone",
+    "seoTitle": "Mix Studio Review: Use ComfyUI From Desktop or Phone",
     "intro": "Mix Studio is a GPL-3.0 local web interface that builds and submits ComfyUI graphs for image generation, editing, video and upscaling. This review reflects its README, installation guide, changelog and the v1.3.1 release, as checked on 25 December 2026.",
-    "metaDescription": "Mix Studio is a local web interface for ComfyUI that needs Git, Node.js 22 and a working ComfyUI, with guided VRAM tiers from 4 GB. Limits and options.",
-    "twitterDescription": "Mix Studio is a local web interface for ComfyUI that needs Git, Node.js 22 and a working ComfyUI, with guided VRAM tiers from 4 GB. Limits and options.",
+    "metaDescription": "Use your own ComfyUI from desktop or phone: Mix Studio gives focused image, edit and video controls instead of node graphs. Free, GPL-3.0.",
+    "twitterDescription": "Use your own ComfyUI from desktop or phone: Mix Studio gives focused image, edit and video controls instead of node graphs. Free, GPL-3.0.",
     "audience": "People with a GPU who want a simpler front end for ComfyUI and need to know what it requires, what leaves the computer, which hardware it supports and which claims the sources leave unconfirmed.",
     "readTime": "7 min read",
     "educationalLevel": "Intermediate",
@@ -45,11 +45,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio vs ComfyUI"
     ],
-    "leadAnswerBlock": "**Mix Studio (version 1.3.1, released 25 December 2026) is a free, GPL-3.0 local web interface that builds ComfyUI graphs for image, edit, video and upscale jobs.** **It does not generate anything alone: it needs a working ComfyUI, plus Git and Node.js 22 or newer.** PromptQuorum has not installed or tested it.",
+    "leadAnswerBlock": "**Mix Studio lets you make and edit images and video on your own ComfyUI from a desktop or a phone, through focused controls instead of node graphs.** **It is free under GPL-3.0 (version 1.3.1, released 25 December 2026) and needs a working ComfyUI, Git and Node.js 22 or newer.**",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Mix Studio run without ComfyUI?",
-        "answer": "No. Mix Studio assembles ComfyUI API graphs and submits them to a ComfyUI installation; its setup detects an existing one or, on Windows, offers the signed ComfyUI Desktop installer. The paid Standalone beta for Windows, which has a built-in engine, is a separate edition that was not reviewed.",
+        "question": "Can I use ComfyUI from my phone with Mix Studio?",
+        "answer": "Yes. Per the README, the same touch-friendly workspace runs on the generation computer, on a phone on the same Wi-Fi or privately through Tailscale, while your own ComfyUI does the generation.",
         "bullets": [
           "Windows with NVIDIA supports the full curated workflow set; Apple Silicon gets a Metal-compatible subset, per the README.",
           "Every platform installs as a Git checkout, not a packaged executable; GitHub’s Download ZIP breaks in-app updates.",
@@ -85,8 +85,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Network Use",
@@ -95,10 +107,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Who Should Use It",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Competitors and Alternatives",
@@ -140,13 +148,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Maintenance: version 1.3.1 was released on 25 December 2026 and the repository dates from 4 July 2026, so it is very active but about six months old; no stale-project warning applies.",
           "License: GPL-3.0 for Mix Studio itself; ComfyUI, custom nodes and model weights keep their own terms, and Qwen Image 2.1 weights are research-only.",
           "Data flow, per the README: the gallery stays local; a remote prompt provider, or smart voice input, can send prompts, images or audio to OpenAI or Gemini.",
-          "Installers: a Windows .bat, a macOS .command script and a Linux Git clone; none is a packaged app.",
-          "Basis: the README, installation guide, changelog and release page, read on 25 December 2026, with no hands-on testing."
+          "Installers: a Windows .bat, a macOS .command script and a Linux Git clone; none is a packaged app."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not installed, tested or benchmarked Mix Studio. Statements about quality, speed and hardware below are the project’s own."
+            "text": "Not hands-on tested: statements on quality, speed and hardware below are the project’s own, from its documentation and releases."
           }
         ]
       },
@@ -160,8 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Be careful: Qwen Image 2.1 weights use a research-only license, some Hugging Face files need license acceptance, and the guide lists memory crashes on Windows with pinned memory (issue 79) with a workaround for ComfyUI launch flags.",
           "Alternatives: [ComfyUI](/power-local-llm/comfyui-review), [InvokeAI](/power-local-llm/invokeai-review) or [Stability Matrix](/power-local-llm/stability-matrix-review).",
           "What this page adds: the ComfyUI dependency, the VRAM tiers, the data flow and the platform limits in one place."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested Mix Studio."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -252,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "How to Get Started",
         "content": [
-          "**The steps follow the project’s README and installation guide; PromptQuorum has not run them.**"
+          "**The steps follow the project’s README and installation guide.**"
         ],
         "numberedItems": [
           {
@@ -277,11 +283,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Workflow",
+          "Lowest guided VRAM",
+          "Recommended"
+        ],
+        "rows": [
+          {
+            "Workflow": "Flux 2 Klein 4B edit",
+            "Lowest guided VRAM": "4 GB",
+            "Recommended": "16 GB"
+          },
+          {
+            "Workflow": "Krea 2 image and edit",
+            "Lowest guided VRAM": "8 GB",
+            "Recommended": "16 GB"
+          },
+          {
+            "Workflow": "LTX 2.3, LTX Edit, 10Eros",
+            "Lowest guided VRAM": "8 GB",
+            "Recommended": "24 GB"
+          },
+          {
+            "Workflow": "Wan 2.2 14B, SCAIL 2",
+            "Lowest guided VRAM": "8 GB",
+            "Recommended": "24 GB"
+          },
+          {
+            "Workflow": "MiniMax H3",
+            "Lowest guided VRAM": "12 GB",
+            "Recommended": "24 GB"
+          },
+          {
+            "Workflow": "Klein 9B, Qwen Edit",
+            "Lowest guided VRAM": "16 GB",
+            "Recommended": "24 GB"
+          }
+        ],
+        "note": "Figures from the [installation guide](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), not guarantees. Prompt help can run locally on ComfyUI, Ollama, LM Studio or an OpenAI-compatible server."
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**Every item below comes from the README or the guides; none has been tested.**"
+          "**The features below come from the README and guides.**"
         ],
         "items": [
           "**Create and Edit.** Krea 2, Qwen Image 2.1, Flux 2 Klein and Qwen Image Edit workflows with LoRAs, reference images, masks, inpainting and outpainting.",
@@ -290,6 +338,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Upscale and Library.** SeedVR2 and Ultimate SD Upscale, plus a searchable library with folders, metadata and recoverable trash.",
           "**Profiles and phone access.** Separate local profiles with optional PIN, usable from a phone on the same Wi-Fi or through Tailscale.",
           "**3D (experimental).** A photo-to-3D workflow that the README says may produce inconsistent geometry or floaters."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Generate from the sofa.** Open `http://<computer-IP>:3300` on a phone on the same Wi-Fi; add a PIN to the Owner profile first ([guide](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Several subjects in one picture.** In Region, draw boxes and give each its own prompt, LoRA stack and reference image.",
+          "**Combine references.** In Edit, add up to three inputs and type `@` to name a specific image in the prompt."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Using GitHub’s Download ZIP.** In-app updates need a real Git checkout ([guide](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Typing 127.0.0.1 on the phone.** There it means the phone; use the computer’s address, and allow Node through the firewall.",
+          "**Running short of system RAM on Windows.** The guide suggests starting ComfyUI with `--disable-pinned-memory --disable-async-offload`.",
+          "**Running ComfyUI in a separate container.** An [open user report](https://github.com/BlackMixture/Mix-Studio/issues/74) says MiniMax H3 renders are then refused."
         ]
       },
       "privacy": {
@@ -302,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are the maker’s statements. PromptQuorum has not inspected the code or the network traffic, and no separate privacy-policy page was found."
+            "text": "These are the maker’s statements; no separate privacy-policy page was found."
           }
         ]
       },
@@ -313,17 +380,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**People with a capable NVIDIA GPU on Windows** who already use or will set up ComfyUI and want focused controls instead of node graphs.",
           "**ComfyUI users who want a phone-friendly front end** that reuses their models, custom nodes and queue.",
           "**Hobbyists who accept a Git-based install** and read model licenses before using outputs."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Hands-on quality and speed.** PromptQuorum ran no jobs, so how well the curated workflows perform is the project’s statement.",
-          "**VRAM tiers.** The 4 GB, 8 GB, 12 GB and 16 GB figures are the maker’s guided tiers and were not measured.",
-          "**Apple silicon and AMD.** The Metal subset and the experimental ROCm path were not tried.",
-          "**Network behavior.** Which requests go to PostHog, GitHub and prompt providers comes from the guide, not from traffic inspection.",
-          "**Standalone edition.** The unsigned Windows Standalone beta for paid Patreon members was not reviewed."
         ]
       },
       "vsAlternatives": {
@@ -356,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Package manager that installs and launches several image UIs, including ComfyUI"
           }
         ],
-        "note": "Compare current price, license and platforms on each app’s own page before choosing; none of these was tested against Mix Studio."
+        "note": "Pick ComfyUI for full node control, InvokeAI for a canvas with its own engine, Stability Matrix to manage several interfaces."
       },
       "faq": {
         "id": "faq",
@@ -372,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does Mix Studio send my prompts online?",
-            "a": "Per the maker’s documentation, prompts leave the computer when you choose a remote prompt provider such as OpenAI or Gemini or use smart voice input, which uses OpenAI. The gallery stays local, and anonymous PostHog analytics can be switched off in Settings. PromptQuorum did not check other network use such as update checks."
+            "a": "Per the maker’s documentation, prompts leave the computer when you choose a remote prompt provider such as OpenAI or Gemini or use smart voice input, which uses OpenAI. The gallery stays local, and anonymous PostHog analytics can be switched off in Settings."
           },
           {
             "q": "What is the latest version of Mix Studio?",
@@ -411,8 +467,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Mix Studio Review: Local Web Interface for ComfyUI Image and Video",
-      "description": "Mix Studio review: a free GPL-3.0 local web interface that builds ComfyUI graphs for image, edit, video and upscale jobs. ComfyUI dependency, VRAM tiers, platform support, data handling and what the sources leave unconfirmed.",
+      "headline": "Mix Studio Review: Use ComfyUI From Desktop or Phone",
+      "description": "Use your own ComfyUI from desktop or phone: Mix Studio gives focused image, edit and video controls instead of node graphs. Free, GPL-3.0.",
       "url": "https://www.promptquorum.com/power-local-llm/mix-studio-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -477,18 +533,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix-Studio-Rezension: Lokale Weboberfläche für ComfyUI-Bild und -Video",
-    "seoTitle": "Vor der Mix-Studio-Installation: Es braucht zuerst ComfyUI",
+    "title": "Mix Studio Review: ComfyUI am Rechner oder Handy nutzen",
+    "seoTitle": "Mix Studio Review: ComfyUI am Rechner oder Handy nutzen",
     "intro": "Mix Studio ist eine lokale Weboberfläche unter GPL-3.0, die ComfyUI-Graphen für Bilderzeugung, Bearbeitung, Video und Hochskalierung aufbaut und abschickt. Diese Rezension gibt README, Installationsanleitung, Changelog und das Release v1.3.1 wieder, Stand 25. Dezember 2026.",
-    "metaDescription": "Mix Studio ist eine lokale Weboberfläche für ComfyUI, braucht Git, Node.js 22 und ein laufendes ComfyUI; geführte VRAM-Stufen ab 4 GB. Grenzen, Optionen.",
-    "twitterDescription": "Mix Studio ist eine lokale Weboberfläche für ComfyUI, braucht Git, Node.js 22 und ein laufendes ComfyUI; geführte VRAM-Stufen ab 4 GB. Grenzen, Optionen.",
+    "metaDescription": "Nutzen Sie Ihr ComfyUI am Rechner oder Handy: Mix Studio bietet klare Steuerung für Bild, Bearbeitung und Video statt Knotengraphen. Kostenlos.",
+    "twitterDescription": "Nutzen Sie Ihr ComfyUI am Rechner oder Handy: Mix Studio bietet klare Steuerung für Bild, Bearbeitung und Video statt Knotengraphen. Kostenlos.",
     "audience": "Menschen mit GPU, die eine einfachere Oberfläche für ComfyUI suchen und wissen müssen, was sie voraussetzt, was den Rechner verlässt, welche Hardware unterstützt wird und welche Angaben die Quellen unbestätigt lassen.",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -503,11 +559,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio vs ComfyUI"
     ],
-    "leadAnswerBlock": "**Mix Studio (Version 1.3.1, veröffentlicht am 25. Dezember 2026) ist eine kostenlose lokale Weboberfläche unter GPL-3.0, die ComfyUI-Graphen für Bild-, Bearbeitungs-, Video- und Upscale-Aufträge aufbaut.** **Allein erzeugt sie nichts: Sie braucht ein laufendes ComfyUI sowie Git und Node.js 22 oder neuer.** PromptQuorum hat sie weder installiert noch getestet.",
+    "leadAnswerBlock": "**Mit Mix Studio erstellen und bearbeiten Sie Bilder und Videos auf Ihrem eigenen ComfyUI, vom Rechner oder Handy aus, mit gezielten Reglern statt Knotengraphen.** **Es ist unter GPL-3.0 kostenlos (Version 1.3.1 vom 25. Dezember 2026) und braucht ein laufendes ComfyUI, Git und Node.js 22 oder neuer.**",
     "quickAnswerTop": {
       "de": {
-        "question": "Läuft Mix Studio ohne ComfyUI?",
-        "answer": "Nein. Mix Studio baut ComfyUI-API-Graphen und schickt sie an eine ComfyUI-Installation; die Einrichtung erkennt eine vorhandene oder bietet unter Windows den signierten ComfyUI-Desktop-Installer an. Die kostenpflichtige Standalone-Beta für Windows mit eigener Engine ist eine separate Edition, die nicht geprüft wurde.",
+        "question": "Kann ich ComfyUI mit Mix Studio vom Handy aus nutzen?",
+        "answer": "Ja. Laut README läuft dieselbe touchfreundliche Oberfläche auf dem Rechner, auf einem Handy im selben WLAN oder privat über Tailscale; die Generierung übernimmt Ihr eigenes ComfyUI.",
         "bullets": [
           "Windows mit NVIDIA unterstützt laut README den vollen kuratierten Workflow-Satz; Apple Silicon erhält eine Metal-kompatible Teilmenge.",
           "Jede Plattform installiert sich als Git-Checkout, nicht als gepackte Anwendung; „Download ZIP“ von GitHub verhindert In-App-Updates.",
@@ -543,8 +599,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Von den Quellen bestätigte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Netzwerknutzung",
@@ -553,10 +621,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Für wen sich die App eignet",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Was wir nicht überprüfen konnten",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Wettbewerber und Alternativen",
@@ -598,13 +662,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Pflege: Version 1.3.1 erschien am 25. Dezember 2026, das Repository stammt vom 4. Juli 2026; das Projekt ist also sehr aktiv, aber etwa sechs Monate alt. Eine Warnung vor veralteten Projekten entfällt.",
           "Lizenz: GPL-3.0 für Mix Studio selbst; ComfyUI, Custom Nodes und Modellgewichte behalten eigene Bedingungen, und die Gewichte von Qwen Image 2.1 sind nur für Forschung lizenziert.",
           "Datenfluss laut README: Die Galerie bleibt lokal; ein entfernter Prompt-Anbieter oder die intelligente Spracheingabe kann Prompts, Bilder oder Audio an OpenAI oder Gemini senden.",
-          "Installer: eine Windows-.bat, ein macOS-.command-Skript und ein Linux-Git-Clone; keines ist eine gepackte App.",
-          "Grundlage: README, Installationsanleitung, Changelog und Release-Seite, gelesen am 25. Dezember 2026, ohne eigenen Praxistest."
+          "Installer: eine Windows-.bat, ein macOS-.command-Skript und ein Linux-Git-Clone; keines ist eine gepackte App."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Mix Studio weder installiert noch getestet oder gemessen. Aussagen zu Qualität, Geschwindigkeit und Hardware unten stammen vom Projekt selbst."
+            "text": "Nicht selbst getestet: Angaben zu Qualität, Tempo und Hardware stammen aus Dokumentation und Releases des Projekts."
           }
         ]
       },
@@ -618,8 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vorsicht: Die Gewichte von Qwen Image 2.1 haben eine Nur-Forschung-Lizenz, manche Hugging-Face-Dateien erfordern eine Lizenzbestätigung, und die Anleitung nennt Speicherabstürze unter Windows mit fixiertem Speicher (Issue 79) samt Workaround über ComfyUI-Startparameter.",
           "Alternativen: [ComfyUI](/de/power-local-llm/comfyui-review), [InvokeAI](/de/power-local-llm/invokeai-review) oder [Stability Matrix](/de/power-local-llm/stability-matrix-review).",
           "Was diese Seite ergänzt: die ComfyUI-Abhängigkeit, die VRAM-Stufen, den Datenfluss und die Plattformgrenzen an einer Stelle."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat Mix Studio nicht installiert oder getestet."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -710,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "So gelingt der Einstieg",
         "content": [
-          "**Die Schritte folgen README und Installationsanleitung des Projekts; PromptQuorum hat sie nicht ausgeführt.**"
+          "**Die Schritte folgen dem README und der Installationsanleitung des Projekts.**"
         ],
         "numberedItems": [
           {
@@ -735,11 +797,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "Workflow",
+          "Niedrigste Stufe (VRAM)",
+          "Empfohlen"
+        ],
+        "rows": [
+          {
+            "Workflow": "Flux 2 Klein 4B Bearbeitung",
+            "Niedrigste Stufe (VRAM)": "4 GB",
+            "Empfohlen": "16 GB"
+          },
+          {
+            "Workflow": "Krea 2 Bild und Bearbeitung",
+            "Niedrigste Stufe (VRAM)": "8 GB",
+            "Empfohlen": "16 GB"
+          },
+          {
+            "Workflow": "LTX 2.3, LTX Edit, 10Eros",
+            "Niedrigste Stufe (VRAM)": "8 GB",
+            "Empfohlen": "24 GB"
+          },
+          {
+            "Workflow": "Wan 2.2 14B, SCAIL 2",
+            "Niedrigste Stufe (VRAM)": "8 GB",
+            "Empfohlen": "24 GB"
+          },
+          {
+            "Workflow": "MiniMax H3",
+            "Niedrigste Stufe (VRAM)": "12 GB",
+            "Empfohlen": "24 GB"
+          },
+          {
+            "Workflow": "Klein 9B, Qwen Edit",
+            "Niedrigste Stufe (VRAM)": "16 GB",
+            "Empfohlen": "24 GB"
+          }
+        ],
+        "note": "Werte aus der [Installationsanleitung](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), keine Garantien. Die Prompt-Hilfe kann lokal über ComfyUI, Ollama, LM Studio oder einen OpenAI-kompatiblen Server laufen."
+      },
       "features": {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
         "content": [
-          "**Alle Punkte unten stammen aus README oder Anleitungen; keiner wurde getestet.**"
+          "**Die folgenden Funktionen stammen aus dem README und den Anleitungen.**"
         ],
         "items": [
           "**Create und Edit.** Workflows mit Krea 2, Qwen Image 2.1, Flux 2 Klein und Qwen Image Edit mit LoRAs, Referenzbildern, Masken, Inpainting und Outpainting.",
@@ -748,6 +852,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Upscale und Bibliothek.** SeedVR2 und Ultimate SD Upscale sowie eine durchsuchbare Bibliothek mit Ordnern, Metadaten und wiederherstellbarem Papierkorb.",
           "**Profile und Smartphone-Zugriff.** Getrennte lokale Profile mit optionaler PIN, nutzbar vom Smartphone im selben WLAN oder über Tailscale.",
           "**3D (experimentell).** Ein Foto-zu-3D-Workflow, der laut README inkonsistente Geometrie oder Schwebeartefakte erzeugen kann."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Vom Sofa aus erzeugen.** `http://<IP des Rechners>:3300` auf einem Handy im selben WLAN öffnen; vorher dem Owner-Profil eine PIN geben ([Anleitung](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Mehrere Motive in einem Bild.** In Region Rahmen ziehen und jedem eigenen Prompt, LoRA-Stapel und Referenzbild geben.",
+          "**Referenzen kombinieren.** In Edit bis zu drei Eingaben anlegen und mit `@` ein Bild im Prompt ansprechen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**GitHubs „Download ZIP“ verwenden.** Updates aus der App brauchen einen echten Git-Checkout ([Anleitung](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**127.0.0.1 auf dem Handy eintippen.** Dort ist das Handy gemeint; nutzen Sie die Adresse des Rechners und lassen Sie Node durch die Firewall.",
+          "**Zu wenig Arbeitsspeicher unter Windows.** Die Anleitung rät, ComfyUI mit `--disable-pinned-memory --disable-async-offload` zu starten.",
+          "**ComfyUI in einem getrennten Container betreiben.** Ein [offener Nutzerbericht](https://github.com/BlackMixture/Mix-Studio/issues/74) meldet, dass MiniMax-H3-Renderings dann abgelehnt werden."
         ]
       },
       "privacy": {
@@ -760,7 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Aussagen des Herstellers. PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft, und eine eigene Datenschutzerklärung wurde nicht gefunden."
+            "text": "Dies sind Angaben des Herstellers; eine eigene Datenschutzerklärung wurde nicht gefunden."
           }
         ]
       },
@@ -771,17 +894,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Menschen mit leistungsfähiger NVIDIA-GPU unter Windows**, die ComfyUI bereits nutzen oder einrichten wollen und gezielte Regler statt Node-Graphen möchten.",
           "**ComfyUI-Nutzer, die eine smartphonetaugliche Oberfläche wollen**, die ihre Modelle, Custom Nodes und Warteschlange weiterverwendet.",
           "**Bastler, die eine Git-basierte Installation akzeptieren** und Modelllizenzen lesen, bevor sie Ergebnisse nutzen."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht überprüfen konnten",
-        "items": [
-          "**Qualität und Geschwindigkeit in der Praxis.** PromptQuorum hat keine Aufträge ausgeführt; wie gut die kuratierten Workflows laufen, ist die Aussage des Projekts.",
-          "**VRAM-Stufen.** Die Angaben von 4, 8, 12 und 16 GB sind die geführten Stufen des Herstellers und wurden nicht gemessen.",
-          "**Apple Silicon und AMD.** Die Metal-Teilmenge und der experimentelle ROCm-Pfad wurden nicht ausprobiert.",
-          "**Netzwerkverhalten.** Welche Anfragen an PostHog, GitHub und Prompt-Anbieter gehen, stammt aus der Anleitung, nicht aus einer Prüfung des Datenverkehrs.",
-          "**Standalone-Edition.** Die unsignierte Windows-Standalone-Beta für zahlende Patreon-Mitglieder wurde nicht geprüft."
         ]
       },
       "vsAlternatives": {
@@ -814,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Hauptunterschied": "Paketmanager, der mehrere Bild-Oberflächen installiert und startet, darunter ComfyUI"
           }
         ],
-        "note": "Vergleichen Sie vor der Wahl aktuellen Preis, Lizenz und Plattformen auf der Seite der jeweiligen App; keine davon wurde gegen Mix Studio getestet."
+        "note": "ComfyUI für volle Knotenkontrolle, InvokeAI für eine Leinwand mit eigener Engine, Stability Matrix zum Verwalten mehrerer Oberflächen."
       },
       "faq": {
         "id": "faq",
@@ -830,7 +942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Sendet Mix Studio meine Prompts ins Netz?",
-            "a": "Laut Dokumentation des Herstellers verlassen Prompts den Rechner, wenn Sie einen entfernten Prompt-Anbieter wie OpenAI oder Gemini wählen oder die intelligente Spracheingabe nutzen, die OpenAI verwendet. Die Galerie bleibt lokal, und anonyme PostHog-Analytik lässt sich in den Einstellungen abschalten. Andere Netzwerknutzung wie Update-Prüfungen hat PromptQuorum nicht geprüft."
+            "a": "Laut Dokumentation des Herstellers verlassen Prompts den Rechner, wenn Sie einen entfernten Prompt-Anbieter wie OpenAI oder Gemini wählen oder die intelligente Spracheingabe nutzen, die OpenAI verwendet. Die Galerie bleibt lokal, und anonyme PostHog-Analytik lässt sich in den Einstellungen abschalten."
           },
           {
             "q": "Was ist die aktuelle Version von Mix Studio?",
@@ -867,18 +979,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Reseña de Mix Studio: interfaz web local para imagen y vídeo con ComfyUI",
-    "seoTitle": "Antes de instalar Mix Studio: necesita ComfyUI primero",
+    "title": "Mix Studio Review: ComfyUI en el ordenador o el móvil",
+    "seoTitle": "Mix Studio Review: ComfyUI en el ordenador o el móvil",
     "intro": "Mix Studio es una interfaz web local con licencia GPL-3.0 que construye y envía grafos de ComfyUI para generar imágenes, editar, crear vídeo y ampliar. Esta reseña refleja su README, la guía de instalación, el registro de cambios y la versión v1.3.1, según lo comprobado el 25 de diciembre de 2026.",
-    "metaDescription": "Mix Studio es una interfaz web local para ComfyUI que necesita Git, Node.js 22 y un ComfyUI en marcha, con niveles de VRAM desde 4 GB. Límites y opciones.",
-    "twitterDescription": "Mix Studio es una interfaz web local para ComfyUI que necesita Git, Node.js 22 y un ComfyUI en marcha, con niveles de VRAM desde 4 GB. Límites y opciones.",
+    "metaDescription": "Usa tu ComfyUI desde el ordenador o el móvil: Mix Studio ofrece controles claros para imagen, edición y vídeo en vez de grafos. Gratis, GPL-3.0.",
+    "twitterDescription": "Usa tu ComfyUI desde el ordenador o el móvil: Mix Studio ofrece controles claros para imagen, edición y vídeo en vez de grafos. Gratis, GPL-3.0.",
     "audience": "Personas con GPU que quieren una interfaz más sencilla para ComfyUI y necesitan saber qué exige, qué sale del equipo, qué hardware admite y qué afirmaciones dejan sin confirmar las fuentes.",
     "readTime": "7 min de lectura",
     "educationalLevel": "Intermediate",
@@ -893,11 +1005,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio vs ComfyUI"
     ],
-    "leadAnswerBlock": "**Mix Studio (versión 1.3.1, publicada el 25 de diciembre de 2026) es una interfaz web local, gratuita y con licencia GPL-3.0, que construye grafos de ComfyUI para tareas de imagen, edición, vídeo y ampliación.** **No genera nada por sí sola: necesita un ComfyUI en funcionamiento, además de Git y Node.js 22 o posterior.** PromptQuorum no la ha instalado ni probado.",
+    "leadAnswerBlock": "**Con Mix Studio creas y editas imágenes y vídeo en tu propio ComfyUI desde el ordenador o el móvil, con controles directos en lugar de grafos de nodos.** **Es gratuito bajo GPL-3.0 (versión 1.3.1 del 25 de diciembre de 2026) y necesita un ComfyUI en marcha, Git y Node.js 22 o posterior.**",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Funciona Mix Studio sin ComfyUI?",
-        "answer": "No. Mix Studio construye grafos de la API de ComfyUI y los envía a una instalación de ComfyUI; su configuración detecta una existente o, en Windows, ofrece el instalador firmado de ComfyUI Desktop. La beta Standalone de pago para Windows, con motor propio, es una edición aparte que no se revisó.",
+        "question": "¿Puedo usar ComfyUI desde el móvil con Mix Studio?",
+        "answer": "Sí. Según el README, el mismo espacio táctil funciona en el ordenador que genera, en un móvil de la misma Wi-Fi o en privado por Tailscale; tu propio ComfyUI hace la generación.",
         "bullets": [
           "Según el README, Windows con NVIDIA admite el conjunto completo de flujos de trabajo; Apple silicon recibe un subconjunto compatible con Metal.",
           "Todas las plataformas se instalan como un checkout de Git, no como un ejecutable empaquetado; «Download ZIP» de GitHub impide las actualizaciones desde la app.",
@@ -933,8 +1045,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y uso de la red",
@@ -943,10 +1067,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Para quién es",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Competidores y alternativas",
@@ -988,13 +1108,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mantenimiento: la versión 1.3.1 se publicó el 25 de diciembre de 2026 y el repositorio data del 4 de julio de 2026, así que es muy activo pero tiene unos seis meses; no se aplica ninguna advertencia de proyecto abandonado.",
           "Licencia: GPL-3.0 para Mix Studio; ComfyUI, los nodos personalizados y los pesos de modelos conservan sus propios términos, y los pesos de Qwen Image 2.1 son solo para investigación.",
           "Flujo de datos según el README: la galería queda en local; un proveedor remoto de prompts o la entrada de voz inteligente pueden enviar prompts, imágenes o audio a OpenAI o Gemini.",
-          "Instaladores: un .bat de Windows, un script .command de macOS y un clon de Git en Linux; ninguno es una aplicación empaquetada.",
-          "Base: el README, la guía de instalación, el registro de cambios y la página de la versión, leídos el 25 de diciembre de 2026, sin pruebas prácticas."
+          "Instaladores: un .bat de Windows, un script .command de macOS y un clon de Git en Linux; ninguno es una aplicación empaquetada."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha instalado, probado ni evaluado Mix Studio. Las afirmaciones sobre calidad, velocidad y hardware que siguen son del propio proyecto."
+            "text": "No probado en la práctica: lo que se dice sobre calidad, velocidad y hardware procede de la documentación y las versiones del proyecto."
           }
         ]
       },
@@ -1008,8 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ten cuidado: los pesos de Qwen Image 2.1 tienen licencia solo para investigación, algunos archivos de Hugging Face exigen aceptar una licencia y la guía menciona bloqueos de memoria en Windows con memoria fijada (incidencia 79), con una solución mediante parámetros de arranque de ComfyUI.",
           "Alternativas: [ComfyUI](/es/power-local-llm/comfyui-review), [InvokeAI](/es/power-local-llm/invokeai-review) o [Stability Matrix](/es/power-local-llm/stability-matrix-review).",
           "Lo que añade esta página: la dependencia de ComfyUI, los niveles de VRAM, el flujo de datos y los límites de plataforma en un solo lugar."
-        ],
-        "note": "Leído el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Mix Studio."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -1100,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "Cómo empezar",
         "content": [
-          "**Los pasos siguen el README y la guía de instalación del proyecto; PromptQuorum no los ha ejecutado.**"
+          "**Los pasos siguen el README y la guía de instalación del proyecto.**"
         ],
         "numberedItems": [
           {
@@ -1125,11 +1243,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "columns": [
+          "Flujo de trabajo",
+          "VRAM guiada mínima",
+          "Recomendada"
+        ],
+        "rows": [
+          {
+            "Flujo de trabajo": "Edición Flux 2 Klein 4B",
+            "VRAM guiada mínima": "4 GB",
+            "Recomendada": "16 GB"
+          },
+          {
+            "Flujo de trabajo": "Imagen y edición Krea 2",
+            "VRAM guiada mínima": "8 GB",
+            "Recomendada": "16 GB"
+          },
+          {
+            "Flujo de trabajo": "LTX 2.3, LTX Edit, 10Eros",
+            "VRAM guiada mínima": "8 GB",
+            "Recomendada": "24 GB"
+          },
+          {
+            "Flujo de trabajo": "Wan 2.2 14B, SCAIL 2",
+            "VRAM guiada mínima": "8 GB",
+            "Recomendada": "24 GB"
+          },
+          {
+            "Flujo de trabajo": "MiniMax H3",
+            "VRAM guiada mínima": "12 GB",
+            "Recomendada": "24 GB"
+          },
+          {
+            "Flujo de trabajo": "Klein 9B, Qwen Edit",
+            "VRAM guiada mínima": "16 GB",
+            "Recomendada": "24 GB"
+          }
+        ],
+        "note": "Cifras de la [guía de instalación](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), sin garantía. La ayuda con prompts puede ejecutarse en local con ComfyUI, Ollama, LM Studio o un servidor compatible con OpenAI."
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Todo lo que sigue procede del README o de las guías; nada se ha probado.**"
+          "**Las funciones siguientes proceden del README y las guías.**"
         ],
         "items": [
           "**Create y Edit.** Flujos con Krea 2, Qwen Image 2.1, Flux 2 Klein y Qwen Image Edit, con LoRA, imágenes de referencia, máscaras, inpainting y outpainting.",
@@ -1138,6 +1298,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Ampliación y biblioteca.** SeedVR2 y Ultimate SD Upscale, además de una biblioteca con búsqueda, carpetas, metadatos y papelera recuperable.",
           "**Perfiles y acceso desde el móvil.** Perfiles locales separados con PIN opcional, utilizables desde un móvil en la misma wifi o mediante Tailscale.",
           "**3D (experimental).** Un flujo de foto a 3D que, según el README, puede producir geometría incoherente o artefactos flotantes."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Generar desde el sofá.** Abre `http://<IP del ordenador>:3300` en un móvil de la misma Wi-Fi; pon antes un PIN al perfil Owner ([guía](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Varios sujetos en una imagen.** En Region, dibuja cajas y da a cada una su prompt, su pila de LoRA y su referencia.",
+          "**Combinar referencias.** En Edit, añade hasta tres entradas y escribe `@` para nombrar una imagen en el prompt."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Usar «Download ZIP» de GitHub.** Las actualizaciones desde la app requieren un checkout real de Git ([guía](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Escribir 127.0.0.1 en el móvil.** Ahí es el propio móvil; usa la dirección del ordenador y permite Node en el cortafuegos.",
+          "**Quedarse sin memoria RAM en Windows.** La guía aconseja iniciar ComfyUI con `--disable-pinned-memory --disable-async-offload`.",
+          "**Ejecutar ComfyUI en un contenedor aparte.** Un [informe de usuario abierto](https://github.com/BlackMixture/Mix-Studio/issues/74) indica que entonces se rechazan los renderizados MiniMax H3."
         ]
       },
       "privacy": {
@@ -1150,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son afirmaciones del fabricante. PromptQuorum no ha inspeccionado el código ni el tráfico de red, y no se encontró una política de privacidad aparte."
+            "text": "Son afirmaciones del fabricante; no se encontró una página de privacidad aparte."
           }
         ]
       },
@@ -1161,17 +1340,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Personas con una GPU NVIDIA potente en Windows** que ya usan o van a configurar ComfyUI y quieren controles directos en lugar de grafos de nodos.",
           "**Usuarios de ComfyUI que quieren una interfaz apta para el móvil** que reutilice sus modelos, nodos personalizados y cola.",
           "**Aficionados que aceptan una instalación basada en Git** y leen las licencias de los modelos antes de usar los resultados."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Calidad y velocidad en la práctica.** PromptQuorum no ejecutó trabajos, así que el rendimiento de los flujos seleccionados es lo que afirma el proyecto.",
-          "**Niveles de VRAM.** Las cifras de 4, 8, 12 y 16 GB son los niveles guiados del autor y no se midieron.",
-          "**Apple silicon y AMD.** El subconjunto de Metal y la vía experimental de ROCm no se probaron.",
-          "**Comportamiento de red.** Qué peticiones van a PostHog, GitHub y los proveedores de prompts procede de la guía, no de una inspección del tráfico.",
-          "**Edición Standalone.** La beta Standalone sin firmar para Windows, para miembros de pago de Patreon, no se revisó."
         ]
       },
       "vsAlternatives": {
@@ -1204,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia clave": "Gestor de paquetes que instala y lanza varias interfaces de imagen, incluida ComfyUI"
           }
         ],
-        "note": "Compara el precio, la licencia y las plataformas actuales en la página de cada aplicación antes de elegir; ninguna se probó frente a Mix Studio."
+        "note": "ComfyUI para control total de nodos, InvokeAI para un lienzo con motor propio, Stability Matrix para gestionar varias interfaces."
       },
       "faq": {
         "id": "faq",
@@ -1220,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Envía Mix Studio mis prompts a internet?",
-            "a": "Según la documentación del fabricante, los prompts salen del equipo si eliges un proveedor remoto como OpenAI o Gemini o usas la entrada de voz inteligente, que usa OpenAI. La galería queda en local y el análisis anónimo de PostHog se puede desactivar en Ajustes. PromptQuorum no comprobó otro uso de red, como la búsqueda de actualizaciones."
+            "a": "Según la documentación del fabricante, los prompts salen del equipo si eliges un proveedor remoto como OpenAI o Gemini o usas la entrada de voz inteligente, que usa OpenAI. La galería queda en local y el análisis anónimo de PostHog se puede desactivar en Ajustes."
           },
           {
             "q": "¿Cuál es la última versión de Mix Studio?",
@@ -1257,18 +1425,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Avis sur Mix Studio : interface web locale pour ComfyUI, image et vidéo",
-    "seoTitle": "Avant d’installer Mix Studio : ComfyUI est requis d’abord",
+    "title": "Mix Studio Review : ComfyUI sur ordinateur ou téléphone",
+    "seoTitle": "Mix Studio Review : ComfyUI sur ordinateur ou téléphone",
     "intro": "Mix Studio est une interface web locale sous licence GPL-3.0 qui construit et envoie des graphes ComfyUI pour la génération d’images, l’édition, la vidéo et l’agrandissement. Cet avis reflète son README, son guide d’installation, son journal des modifications et la version v1.3.1, vérifiés le 25 décembre 2026.",
-    "metaDescription": "Mix Studio est une interface web locale pour ComfyUI qui exige Git, Node.js 22 et un ComfyUI fonctionnel, avec des paliers de VRAM dès 4 Go.",
-    "twitterDescription": "Mix Studio est une interface web locale pour ComfyUI qui exige Git, Node.js 22 et un ComfyUI fonctionnel, avec des paliers de VRAM dès 4 Go.",
+    "metaDescription": "Utilisez votre ComfyUI sur ordinateur ou téléphone : Mix Studio offre des commandes ciblées pour image, retouche et vidéo, sans graphes. Gratuit.",
+    "twitterDescription": "Utilisez votre ComfyUI sur ordinateur ou téléphone : Mix Studio offre des commandes ciblées pour image, retouche et vidéo, sans graphes. Gratuit.",
     "audience": "Les personnes équipées d’un GPU qui veulent une interface plus simple pour ComfyUI et doivent savoir ce qu’elle exige, ce qui quitte l’ordinateur, quel matériel elle prend en charge et quelles affirmations les sources laissent non confirmées.",
     "readTime": "7 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1283,11 +1451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio vs ComfyUI"
     ],
-    "leadAnswerBlock": "**Mix Studio (version 1.3.1, publiée le 25 décembre 2026) est une interface web locale gratuite, sous licence GPL-3.0, qui construit des graphes ComfyUI pour des tâches d’image, d’édition, de vidéo et d’agrandissement.** **Elle ne génère rien seule : il lui faut un ComfyUI fonctionnel, ainsi que Git et Node.js 22 ou plus récent.** PromptQuorum ne l’a ni installée ni testée.",
+    "leadAnswerBlock": "**Avec Mix Studio, vous créez et retouchez images et vidéos sur votre propre ComfyUI, depuis l’ordinateur ou le téléphone, avec des commandes ciblées au lieu de graphes de nœuds.** **Il est gratuit sous GPL-3.0 (version 1.3.1 du 25 décembre 2026) et demande un ComfyUI fonctionnel, Git et Node.js 22 ou plus.**",
     "quickAnswerTop": {
       "fr": {
-        "question": "Mix Studio fonctionne-t-il sans ComfyUI ?",
-        "answer": "Non. Mix Studio construit des graphes d’API ComfyUI et les envoie à une installation de ComfyUI ; sa configuration en détecte une existante ou, sous Windows, propose l’installeur signé de ComfyUI Desktop. La bêta Standalone payante pour Windows, dotée de son propre moteur, est une édition distincte qui n’a pas été examinée.",
+        "question": "Puis-je utiliser ComfyUI depuis mon téléphone avec Mix Studio ?",
+        "answer": "Oui. Selon le README, le même espace tactile fonctionne sur l’ordinateur de génération, sur un téléphone du même Wi-Fi ou en privé via Tailscale ; votre propre ComfyUI effectue la génération.",
         "bullets": [
           "D’après le README, Windows avec NVIDIA prend en charge l’ensemble des workflows sélectionnés ; Apple silicon reçoit un sous-ensemble compatible Metal.",
           "Chaque plateforme s’installe comme un dépôt Git cloné, pas comme un exécutable empaqueté ; le « Download ZIP » de GitHub empêche les mises à jour depuis l’application.",
@@ -1323,8 +1491,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et usage du réseau",
@@ -1333,10 +1513,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "À qui il s’adresse",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Concurrents et alternatives",
@@ -1378,13 +1554,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Maintenance : la version 1.3.1 est sortie le 25 décembre 2026 et le dépôt date du 4 juillet 2026, donc très actif mais vieux d’environ six mois ; aucun avertissement de projet abandonné ne s’applique.",
           "Licence : GPL-3.0 pour Mix Studio ; ComfyUI, les nœuds personnalisés et les poids de modèles gardent leurs propres conditions, et les poids de Qwen Image 2.1 sont réservés à la recherche.",
           "Flux de données selon le README : la galerie reste locale ; un fournisseur distant de prompts ou la saisie vocale intelligente peut envoyer prompts, images ou audio à OpenAI ou Gemini.",
-          "Installeurs : un .bat Windows, un script .command macOS et un clone Git sous Linux ; aucun n’est une application empaquetée.",
-          "Base : le README, le guide d’installation, le journal des modifications et la page de la version, lus le 25 décembre 2026, sans test pratique."
+          "Installeurs : un .bat Windows, un script .command macOS et un clone Git sous Linux ; aucun n’est une application empaquetée."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a ni installé, ni testé, ni évalué Mix Studio. Les affirmations sur la qualité, la vitesse et le matériel ci-dessous viennent du projet lui-même."
+            "text": "Non testé en conditions réelles : les indications de qualité, de vitesse et de matériel viennent de la documentation et des versions du projet."
           }
         ]
       },
@@ -1398,8 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Soyez prudent : les poids de Qwen Image 2.1 sont sous licence réservée à la recherche, certains fichiers Hugging Face exigent l’acceptation d’une licence, et le guide signale des plantages mémoire sous Windows avec la mémoire épinglée (ticket 79), avec une parade via des paramètres de lancement de ComfyUI.",
           "Alternatives : [ComfyUI](/fr/power-local-llm/comfyui-review), [InvokeAI](/fr/power-local-llm/invokeai-review) ou [Stability Matrix](/fr/power-local-llm/stability-matrix-review).",
           "Ce que cette page ajoute : la dépendance à ComfyUI, les paliers de VRAM, le flux de données et les limites de plateforme au même endroit."
-        ],
-        "note": "Lu le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Mix Studio."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -1490,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "Premiers pas",
         "content": [
-          "**Les étapes suivent le README et le guide d’installation du projet ; PromptQuorum ne les a pas exécutées.**"
+          "**Les étapes suivent le README et le guide d’installation du projet.**"
         ],
         "numberedItems": [
           {
@@ -1515,11 +1689,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "columns": [
+          "Workflow",
+          "VRAM guidée minimale",
+          "Recommandée"
+        ],
+        "rows": [
+          {
+            "Workflow": "Retouche Flux 2 Klein 4B",
+            "VRAM guidée minimale": "4 Go",
+            "Recommandée": "16 Go"
+          },
+          {
+            "Workflow": "Image et retouche Krea 2",
+            "VRAM guidée minimale": "8 Go",
+            "Recommandée": "16 Go"
+          },
+          {
+            "Workflow": "LTX 2.3, LTX Edit, 10Eros",
+            "VRAM guidée minimale": "8 Go",
+            "Recommandée": "24 Go"
+          },
+          {
+            "Workflow": "Wan 2.2 14B, SCAIL 2",
+            "VRAM guidée minimale": "8 Go",
+            "Recommandée": "24 Go"
+          },
+          {
+            "Workflow": "MiniMax H3",
+            "VRAM guidée minimale": "12 Go",
+            "Recommandée": "24 Go"
+          },
+          {
+            "Workflow": "Klein 9B, Qwen Edit",
+            "VRAM guidée minimale": "16 Go",
+            "Recommandée": "24 Go"
+          }
+        ],
+        "note": "Chiffres du [guide d’installation](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), sans garantie. L’aide aux prompts peut tourner en local avec ComfyUI, Ollama, LM Studio ou un serveur compatible OpenAI."
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Tout ce qui suit provient du README ou des guides ; rien n’a été testé.**"
+          "**Les fonctions ci-dessous viennent du README et des guides.**"
         ],
         "items": [
           "**Create et Edit.** Workflows Krea 2, Qwen Image 2.1, Flux 2 Klein et Qwen Image Edit avec LoRA, images de référence, masques, inpainting et outpainting.",
@@ -1528,6 +1744,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Agrandissement et bibliothèque.** SeedVR2 et Ultimate SD Upscale, ainsi qu’une bibliothèque avec recherche, dossiers, métadonnées et corbeille récupérable.",
           "**Profils et accès depuis le téléphone.** Profils locaux séparés avec code PIN facultatif, utilisables depuis un téléphone sur le même Wi-Fi ou via Tailscale.",
           "**3D (expérimental).** Un workflow photo vers 3D qui, d’après le README, peut produire une géométrie incohérente ou des artefacts flottants."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Générer depuis le canapé.** Ouvrez `http://<IP de l’ordinateur>:3300` sur un téléphone du même Wi-Fi ; ajoutez d’abord un PIN au profil Owner ([guide](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Plusieurs sujets dans une image.** Dans Region, dessinez des cadres avec leur prompt, leur pile LoRA et leur image de référence.",
+          "**Combiner des références.** Dans Edit, ajoutez jusqu’à trois entrées et tapez `@` pour désigner une image dans le prompt."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Utiliser le « Download ZIP » de GitHub.** Les mises à jour intégrées exigent un vrai checkout Git ([guide](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Saisir 127.0.0.1 sur le téléphone.** Cela désigne le téléphone ; utilisez l’adresse de l’ordinateur et autorisez Node dans le pare-feu.",
+          "**Manquer de mémoire vive sous Windows.** Le guide conseille de lancer ComfyUI avec `--disable-pinned-memory --disable-async-offload`.",
+          "**Faire tourner ComfyUI dans un conteneur séparé.** Un [signalement d’utilisateur ouvert](https://github.com/BlackMixture/Mix-Studio/issues/74) indique que les rendus MiniMax H3 sont alors refusés."
         ]
       },
       "privacy": {
@@ -1540,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont des déclarations de l’éditeur. PromptQuorum n’a inspecté ni le code ni le trafic réseau, et aucune politique de confidentialité distincte n’a été trouvée."
+            "text": "Ce sont les déclarations de l’éditeur ; aucune page de politique de confidentialité distincte n’a été trouvée."
           }
         ]
       },
@@ -1551,17 +1786,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Les personnes dotées d’un GPU NVIDIA puissant sous Windows** qui utilisent déjà ComfyUI ou vont l’installer et préfèrent des commandes ciblées aux graphes de nœuds.",
           "**Les utilisateurs de ComfyUI qui veulent une interface adaptée au téléphone** réutilisant leurs modèles, nœuds personnalisés et file d’attente.",
           "**Les amateurs qui acceptent une installation basée sur Git** et lisent les licences des modèles avant d’utiliser les résultats."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Qualité et vitesse en pratique.** PromptQuorum n’a lancé aucune tâche : les performances des workflows sélectionnés sont la déclaration du projet.",
-          "**Paliers de VRAM.** Les chiffres de 4, 8, 12 et 16 Go sont les paliers guidés de l’éditeur et n’ont pas été mesurés.",
-          "**Apple silicon et AMD.** Le sous-ensemble Metal et la voie ROCm expérimentale n’ont pas été essayés.",
-          "**Comportement réseau.** Les requêtes envoyées à PostHog, GitHub et aux fournisseurs de prompts viennent du guide, pas d’une inspection du trafic.",
-          "**Édition Standalone.** La bêta Standalone non signée pour Windows, réservée aux membres payants de Patreon, n’a pas été examinée."
         ]
       },
       "vsAlternatives": {
@@ -1594,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence clé": "Gestionnaire de paquets qui installe et lance plusieurs interfaces d’image, dont ComfyUI"
           }
         ],
-        "note": "Comparez le prix, la licence et les plateformes actuels sur la page de chaque application avant de choisir ; aucune n’a été testée face à Mix Studio."
+        "note": "ComfyUI pour la maîtrise totale des nœuds, InvokeAI pour un canevas avec son propre moteur, Stability Matrix pour gérer plusieurs interfaces."
       },
       "faq": {
         "id": "faq",
@@ -1610,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Mix Studio envoie-t-il mes prompts en ligne ?",
-            "a": "Selon la documentation de l’éditeur, les prompts quittent l’ordinateur si vous choisissez un fournisseur distant comme OpenAI ou Gemini ou utilisez la saisie vocale intelligente, qui passe par OpenAI. La galerie reste locale et l’analyse anonyme PostHog se désactive dans les réglages. PromptQuorum n’a pas vérifié d’autres usages du réseau, comme la recherche de mises à jour."
+            "a": "Selon la documentation de l’éditeur, les prompts quittent l’ordinateur si vous choisissez un fournisseur distant comme OpenAI ou Gemini ou utilisez la saisie vocale intelligente, qui passe par OpenAI. La galerie reste locale et l’analyse anonyme PostHog se désactive dans les réglages."
           },
           {
             "q": "Quelle est la dernière version de Mix Studio ?",
@@ -1647,18 +1871,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studioレビュー：ComfyUI向けローカルWebインターフェース",
-    "seoTitle": "Mix Studio導入前に：まずComfyUIが必要です",
+    "title": "Mix Studioレビュー：ComfyUIをスマホでも",
+    "seoTitle": "Mix Studioレビュー：ComfyUIをスマホでも",
     "intro": "Mix Studioは、画像生成、編集、動画、アップスケール向けのComfyUIグラフを組み立てて送信する、GPL-3.0のローカルWebインターフェースです。本レビューは、2026年12月25日に確認したREADME、インストールガイド、変更履歴、v1.3.1リリースの内容を反映しています。",
-    "metaDescription": "Mix StudioはComfyUI向けのローカルWebインターフェースで、Git、Node.js 22、動作するComfyUIが必要です。VRAMの目安は4GBから。制限と選択肢。",
-    "twitterDescription": "Mix StudioはComfyUI向けのローカルWebインターフェースで、Git、Node.js 22、動作するComfyUIが必要です。VRAMの目安は4GBから。制限と選択肢。",
+    "metaDescription": "自分のComfyUIをPCでもスマホでも。Mix Studioはノードグラフの代わりに、画像・編集・動画のわかりやすい操作画面を提供します。GPL-3.0で無料。",
+    "twitterDescription": "自分のComfyUIをPCでもスマホでも。Mix Studioはノードグラフの代わりに、画像・編集・動画のわかりやすい操作画面を提供します。GPL-3.0で無料。",
     "audience": "GPUを持ち、ComfyUIをより簡単に使いたい方で、必要条件、外部へ出るデータ、対応ハードウェア、出典が未確認とする主張を知りたい方。",
     "readTime": "7分で読める",
     "educationalLevel": "Intermediate",
@@ -1673,11 +1897,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio ComfyUI 比較"
     ],
-    "leadAnswerBlock": "**Mix Studio（バージョン1.3.1、2026年12月25日公開）は、画像、編集、動画、アップスケールの作業用にComfyUIグラフを組み立てる、無料のGPL-3.0ローカルWebインターフェースです。** **単独では何も生成せず、動作するComfyUIに加えて、GitとNode.js 22以降が必要です。** PromptQuorumはインストールもテストもしていません。",
+    "leadAnswerBlock": "**Mix Studioを使うと、自分のComfyUIでの画像・動画の生成と編集を、ノードグラフではなく絞り込まれた操作画面で、PCからもスマホからも行えます。** **GPL-3.0で無料（バージョン1.3.1、2026年12月25日公開）で、動作するComfyUI、Git、Node.js 22以降が必要です。**",
     "quickAnswerTop": {
       "ja": {
-        "question": "Mix StudioはComfyUIなしで動きますか？",
-        "answer": "いいえ。Mix StudioはComfyUIのAPIグラフを組み立ててComfyUIに送ります。セットアップは既存のComfyUIを検出するか、Windowsでは署名済みのComfyUI Desktopインストーラーを案内します。内蔵エンジンを持つWindows向けの有料Standalone版ベータは別エディションで、レビューしていません。",
+        "question": "Mix StudioでComfyUIをスマホから使えますか？",
+        "answer": "はい。READMEによれば、同じタッチ向け画面が生成用PC、同じWi-Fi上のスマホ、またはTailscale経由で使え、生成は自分のComfyUIが行います。",
         "bullets": [
           "READMEによると、NVIDIA搭載のWindowsが選定済みワークフロー一式に対応し、Apple siliconにはMetal互換の一部が提供されます。",
           "どのプラットフォームもGitチェックアウトとしてインストールされ、パッケージ化された実行ファイルではありません。GitHubの「Download ZIP」ではアプリ内更新が使えません。",
@@ -1713,8 +1937,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "対応するローカルモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーとネットワーク利用",
@@ -1723,10 +1959,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "向いている人",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "確認できなかった点",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "競合と代替ツール",
@@ -1768,13 +2000,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "メンテナンス：バージョン1.3.1は2026年12月25日に公開され、リポジトリは2026年7月4日の作成です。非常に活発ですが約6か月のプロジェクトで、放置プロジェクトの警告は該当しません。",
           "ライセンス：Mix Studio自体はGPL-3.0です。ComfyUI、カスタムノード、モデルの重みはそれぞれ別の条件で、Qwen Image 2.1の重みは研究用途のみです。",
           "データの流れ（READMEによる）：ギャラリーはローカルに残ります。リモートのプロンプトプロバイダーやスマート音声入力は、プロンプト、画像、音声をOpenAIやGeminiへ送ることがあります。",
-          "インストーラー：Windowsは.bat、macOSは.commandスクリプト、LinuxはGitクローンで、パッケージ化されたアプリはありません。",
-          "根拠：2026年12月25日に読んだREADME、インストールガイド、変更履歴、リリースページで、実機での検証は行っていません。"
+          "インストーラー：Windowsは.bat、macOSは.commandスクリプト、LinuxはGitクローンで、パッケージ化されたアプリはありません。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumはMix Studioをインストールも、テストも、ベンチマークもしていません。以下の品質、速度、ハードウェアに関する記述はプロジェクト自身の主張です。"
+            "text": "実機では試していません。品質・速度・ハードウェアの記述はプロジェクトのドキュメントとリリースに基づきます。"
           }
         ]
       },
@@ -1788,8 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "注意：Qwen Image 2.1の重みは研究用途限定のライセンスで、一部のHugging Faceファイルはライセンスへの同意が必要です。ガイドにはピン留めメモリを使うWindowsでのメモリクラッシュ（issue 79）と、ComfyUI起動オプションによる回避策も記載されています。",
           "代替案：[ComfyUI](/ja/power-local-llm/comfyui-review)、[InvokeAI](/ja/power-local-llm/invokeai-review)、[Stability Matrix](/ja/power-local-llm/stability-matrix-review)。",
           "このページが加えること：ComfyUIへの依存、VRAMの目安、データの流れ、プラットフォームの制限を一か所にまとめています。"
-        ],
-        "note": "2026年12月25日に確認しました。PromptQuorumはMix Studioをインストールもテストもしていません。"
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -1880,7 +2110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "始め方",
         "content": [
-          "**手順はプロジェクトのREADMEとインストールガイドに沿っています。PromptQuorumは実行していません。**"
+          "**手順はプロジェクトのREADMEとインストールガイドに沿っています。**"
         ],
         "numberedItems": [
           {
@@ -1905,11 +2135,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応するローカルモデル",
+        "columns": [
+          "ワークフロー",
+          "最低の目安VRAM",
+          "推奨"
+        ],
+        "rows": [
+          {
+            "ワークフロー": "Flux 2 Klein 4B編集",
+            "最低の目安VRAM": "4 GB",
+            "推奨": "16 GB"
+          },
+          {
+            "ワークフロー": "Krea 2の画像と編集",
+            "最低の目安VRAM": "8 GB",
+            "推奨": "16 GB"
+          },
+          {
+            "ワークフロー": "LTX 2.3、LTX Edit、10Eros",
+            "最低の目安VRAM": "8 GB",
+            "推奨": "24 GB"
+          },
+          {
+            "ワークフロー": "Wan 2.2 14B、SCAIL 2",
+            "最低の目安VRAM": "8 GB",
+            "推奨": "24 GB"
+          },
+          {
+            "ワークフロー": "MiniMax H3",
+            "最低の目安VRAM": "12 GB",
+            "推奨": "24 GB"
+          },
+          {
+            "ワークフロー": "Klein 9B、Qwen Edit",
+            "最低の目安VRAM": "16 GB",
+            "推奨": "24 GB"
+          }
+        ],
+        "note": "[インストールガイド](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)の目安で、保証ではありません。プロンプト補助はComfyUI、Ollama、LM Studio、OpenAI互換サーバーでローカル実行できます。"
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下はすべてREADMEまたはガイドに基づく内容で、検証はしていません。**"
+          "**以下の機能はREADMEと各ガイドに基づきます。**"
         ],
         "items": [
           "**CreateとEdit。** Krea 2、Qwen Image 2.1、Flux 2 Klein、Qwen Image Editのワークフローで、LoRA、参照画像、マスク、インペイント、アウトペイントに対応します。",
@@ -1918,6 +2190,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**アップスケールとライブラリ。** SeedVR2とUltimate SD Upscale、フォルダー、メタデータ、復元可能なごみ箱を備えた検索可能なライブラリ。",
           "**プロファイルとスマートフォンからの利用。** 任意のPIN付きの分離されたローカルプロファイルで、同じWi-FiまたはTailscale経由のスマートフォンから使えます。",
           "**3D（実験的）。** READMEによると、写真から3Dを作るワークフローは、形状が不整合になったり浮遊物が出たりすることがあります。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**ソファから生成。** 同じWi-Fiのスマホで `http://<PCのIP>:3300` を開きます。先にOwnerプロフィールにPINを設定してください（[ガイド](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)）。",
+          "**1枚に複数の主題。** Regionで枠を描き、それぞれにプロンプト、LoRA、参照画像を指定します。",
+          "**参照画像の組み合わせ。** Editで最大3枚を追加し、`@`でプロンプト内の画像を指定します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**GitHubの「Download ZIP」を使う。** アプリ内更新には本物のGitチェックアウトが必要です（[ガイド](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)）。",
+          "**スマホに127.0.0.1を入力する。** スマホ自身を指します。PCのアドレスを使い、ファイアウォールでNodeを許可します。",
+          "**WindowsでRAMが不足する。** ガイドはComfyUIを `--disable-pinned-memory --disable-async-offload` で起動する方法を勧めています。",
+          "**ComfyUIを別コンテナで動かす。** [未解決のユーザー報告](https://github.com/BlackMixture/Mix-Studio/issues/74)では、MiniMax H3の生成が拒否されます。"
         ]
       },
       "privacy": {
@@ -1930,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "これらは提供元の説明です。PromptQuorumはコードやネットワーク通信を確認しておらず、独立したプライバシーポリシーのページも見つかりませんでした。"
+            "text": "これらは開発元の説明です。独立したプライバシーポリシーのページは見つかりませんでした。"
           }
         ]
       },
@@ -1941,17 +2232,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**WindowsでNVIDIAの高性能GPUを持つ方**で、すでにComfyUIを使っているか導入する予定があり、ノードグラフより絞られた操作を望む方。",
           "**スマートフォンでも使えるフロントエンドを求めるComfyUIユーザー**で、モデル、カスタムノード、キューをそのまま使いたい方。",
           "**Gitベースのインストールを許容できる愛好家**で、生成物を使う前にモデルのライセンスを読む方。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかった点",
-        "items": [
-          "**実際の品質と速度。** PromptQuorumはジョブを実行していないため、選定済みワークフローの性能はプロジェクト自身の説明です。",
-          "**VRAMの目安。** 4GB、8GB、12GB、16GBという数値は作者によるガイド付きの目安で、計測していません。",
-          "**Apple siliconとAMD。** Metal互換の一部と実験的なROCm経路は試していません。",
-          "**ネットワークの挙動。** PostHog、GitHub、プロンプトプロバイダーへ送られるリクエストはガイドに基づくもので、通信の検査ではありません。",
-          "**Standalone版。** Patreon有料会員向けの署名なしWindows Standaloneベータはレビューしていません。"
         ]
       },
       "vsAlternatives": {
@@ -1984,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "ComfyUIを含む複数の画像UIをインストール・起動するパッケージマネージャー"
           }
         ],
-        "note": "選ぶ前に、各アプリのページで現在の価格、ライセンス、対応プラットフォームを比較してください。いずれもMix Studioとの比較テストはしていません。"
+        "note": "ノードを自由に組むならComfyUI、独自エンジンのキャンバスならInvokeAI、複数UIの管理ならStability Matrixです。"
       },
       "faq": {
         "id": "faq",
@@ -2000,7 +2280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Mix Studioはプロンプトをオンラインに送りますか？",
-            "a": "開発元のドキュメントによると、OpenAIやGeminiなどのリモートプロンプトプロバイダーを選ぶか、OpenAIを使うスマート音声入力を使うと、プロンプトがパソコンの外へ出ます。ギャラリーはローカルに残り、匿名のPostHog分析は設定で無効にできます。更新確認などその他の通信はPromptQuorumでは確認していません。"
+            "a": "開発元のドキュメントによると、OpenAIやGeminiなどのリモートプロンプトプロバイダーを選ぶか、OpenAIを使うスマート音声入力を使うと、プロンプトがパソコンの外へ出ます。ギャラリーはローカルに残り、匿名のPostHog分析は設定で無効にできます。"
           },
           {
             "q": "Mix Studioの最新バージョンは何ですか？",
@@ -2037,18 +2317,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Análise do Mix Studio: interface web local para ComfyUI, imagem e vídeo",
-    "seoTitle": "Antes de instalar o Mix Studio: ele precisa do ComfyUI",
+    "title": "Mix Studio Review: ComfyUI no computador ou no celular",
+    "seoTitle": "Mix Studio Review: ComfyUI no computador ou no celular",
     "intro": "O Mix Studio é uma interface web local sob licença GPL-3.0 que monta e envia grafos do ComfyUI para geração de imagens, edição, vídeo e ampliação. Esta análise reflete o README, o guia de instalação, o changelog e a versão v1.3.1, conforme verificado em 25 de dezembro de 2026.",
-    "metaDescription": "O Mix Studio é uma interface web local para ComfyUI que exige Git, Node.js 22 e um ComfyUI funcionando, com faixas de VRAM desde 4 GB. Limites.",
-    "twitterDescription": "O Mix Studio é uma interface web local para ComfyUI que exige Git, Node.js 22 e um ComfyUI funcionando, com faixas de VRAM desde 4 GB. Limites.",
+    "metaDescription": "Use seu ComfyUI no computador ou no celular: o Mix Studio traz controles diretos para imagem, edição e vídeo em vez de grafos. Grátis, GPL-3.0.",
+    "twitterDescription": "Use seu ComfyUI no computador ou no celular: o Mix Studio traz controles diretos para imagem, edição e vídeo em vez de grafos. Grátis, GPL-3.0.",
     "audience": "Pessoas com GPU que querem uma interface mais simples para o ComfyUI e precisam saber o que ela exige, o que sai do computador, que hardware aceita e quais afirmações as fontes deixam sem confirmação.",
     "readTime": "7 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2063,11 +2343,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio vs ComfyUI"
     ],
-    "leadAnswerBlock": "**O Mix Studio (versão 1.3.1, publicada em 25 de dezembro de 2026) é uma interface web local gratuita, sob licença GPL-3.0, que monta grafos do ComfyUI para tarefas de imagem, edição, vídeo e ampliação.** **Ele não gera nada sozinho: precisa de um ComfyUI funcionando, além de Git e Node.js 22 ou mais recente.** A PromptQuorum não o instalou nem testou.",
+    "leadAnswerBlock": "**Com o Mix Studio você cria e edita imagens e vídeos no seu próprio ComfyUI, pelo computador ou celular, com controles diretos em vez de grafos de nós.** **É gratuito sob GPL-3.0 (versão 1.3.1, de 25 de dezembro de 2026) e exige um ComfyUI funcionando, Git e Node.js 22 ou mais novo.**",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Mix Studio funciona sem o ComfyUI?",
-        "answer": "Não. O Mix Studio monta grafos da API do ComfyUI e os envia a uma instalação do ComfyUI; a configuração detecta uma existente ou, no Windows, oferece o instalador assinado do ComfyUI Desktop. A versão beta Standalone paga para Windows, com motor próprio, é uma edição separada que não foi analisada.",
+        "question": "Posso usar o ComfyUI pelo celular com o Mix Studio?",
+        "answer": "Sim. Segundo o README, o mesmo espaço otimizado para toque funciona no computador que gera, em um celular na mesma Wi-Fi ou em privado pelo Tailscale; o seu ComfyUI faz a geração.",
         "bullets": [
           "Segundo o README, o Windows com NVIDIA aceita o conjunto completo de fluxos selecionados; o Apple silicon recebe um subconjunto compatível com Metal.",
           "Toda plataforma é instalada como um checkout do Git, não como um executável empacotado; o «Download ZIP» do GitHub impede as atualizações dentro do app.",
@@ -2103,8 +2383,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "Modelos locais suportados",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e uso da rede",
@@ -2113,10 +2405,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Para quem serve",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -2158,13 +2446,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Manutenção: a versão 1.3.1 saiu em 25 de dezembro de 2026 e o repositório é de 4 de julho de 2026, ou seja, muito ativo, mas com cerca de seis meses; nenhum aviso de projeto abandonado se aplica.",
           "Licença: GPL-3.0 para o Mix Studio; o ComfyUI, os nós personalizados e os pesos de modelos mantêm seus próprios termos, e os pesos do Qwen Image 2.1 são apenas para pesquisa.",
           "Fluxo de dados segundo o README: a galeria fica local; um provedor remoto de prompts ou a entrada de voz inteligente pode enviar prompts, imagens ou áudio à OpenAI ou ao Gemini.",
-          "Instaladores: um .bat do Windows, um script .command do macOS e um clone do Git no Linux; nenhum é um aplicativo empacotado.",
-          "Base: o README, o guia de instalação, o changelog e a página da versão, lidos em 25 de dezembro de 2026, sem teste prático."
+          "Instaladores: um .bat do Windows, um script .command do macOS e um clone do Git no Linux; nenhum é um aplicativo empacotado."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "A PromptQuorum não instalou, testou nem mediu o Mix Studio. As afirmações sobre qualidade, velocidade e hardware abaixo são do próprio projeto."
+            "text": "Não testado na prática: o que se diz sobre qualidade, velocidade e hardware vem da documentação e das versões do projeto."
           }
         ]
       },
@@ -2178,8 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Cuidado: os pesos do Qwen Image 2.1 têm licença só para pesquisa, alguns arquivos do Hugging Face exigem aceitar uma licença e o guia cita travamentos de memória no Windows com memória fixada (issue 79), com uma solução por parâmetros de inicialização do ComfyUI.",
           "Alternativas: [ComfyUI](/pt/power-local-llm/comfyui-review), [InvokeAI](/pt/power-local-llm/invokeai-review) ou [Stability Matrix](/pt/power-local-llm/stability-matrix-review).",
           "O que esta página acrescenta: a dependência do ComfyUI, as faixas de VRAM, o fluxo de dados e os limites de plataforma em um só lugar."
-        ],
-        "note": "Lido em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Mix Studio."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -2270,7 +2556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "Como começar",
         "content": [
-          "**Os passos seguem o README e o guia de instalação do projeto; a PromptQuorum não os executou.**"
+          "**Os passos seguem o README e o guia de instalação do projeto.**"
         ],
         "numberedItems": [
           {
@@ -2295,11 +2581,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais suportados",
+        "columns": [
+          "Fluxo de trabalho",
+          "VRAM guiada mínima",
+          "Recomendada"
+        ],
+        "rows": [
+          {
+            "Fluxo de trabalho": "Edição Flux 2 Klein 4B",
+            "VRAM guiada mínima": "4 GB",
+            "Recomendada": "16 GB"
+          },
+          {
+            "Fluxo de trabalho": "Imagem e edição Krea 2",
+            "VRAM guiada mínima": "8 GB",
+            "Recomendada": "16 GB"
+          },
+          {
+            "Fluxo de trabalho": "LTX 2.3, LTX Edit, 10Eros",
+            "VRAM guiada mínima": "8 GB",
+            "Recomendada": "24 GB"
+          },
+          {
+            "Fluxo de trabalho": "Wan 2.2 14B, SCAIL 2",
+            "VRAM guiada mínima": "8 GB",
+            "Recomendada": "24 GB"
+          },
+          {
+            "Fluxo de trabalho": "MiniMax H3",
+            "VRAM guiada mínima": "12 GB",
+            "Recomendada": "24 GB"
+          },
+          {
+            "Fluxo de trabalho": "Klein 9B, Qwen Edit",
+            "VRAM guiada mínima": "16 GB",
+            "Recomendada": "24 GB"
+          }
+        ],
+        "note": "Valores do [guia de instalação](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md), sem garantia. A ajuda com prompts pode rodar localmente com ComfyUI, Ollama, LM Studio ou um servidor compatível com OpenAI."
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Tudo abaixo vem do README ou dos guias; nada foi testado.**"
+          "**Os recursos abaixo vêm do README e dos guias.**"
         ],
         "items": [
           "**Create e Edit.** Fluxos com Krea 2, Qwen Image 2.1, Flux 2 Klein e Qwen Image Edit, com LoRAs, imagens de referência, máscaras, inpainting e outpainting.",
@@ -2308,6 +2636,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Ampliação e biblioteca.** SeedVR2 e Ultimate SD Upscale, além de uma biblioteca pesquisável com pastas, metadados e lixeira recuperável.",
           "**Perfis e acesso pelo celular.** Perfis locais separados com PIN opcional, usáveis num celular na mesma rede Wi-Fi ou via Tailscale.",
           "**3D (experimental).** Um fluxo de foto para 3D que, segundo o README, pode produzir geometria inconsistente ou artefatos flutuantes."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Gerar do sofá.** Abra `http://<IP do computador>:3300` em um celular na mesma Wi-Fi; antes, ponha um PIN no perfil Owner ([guia](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Vários assuntos em uma imagem.** Em Region, desenhe caixas e dê a cada uma prompt, pilha de LoRA e referência próprios.",
+          "**Combinar referências.** Em Edit, adicione até três entradas e digite `@` para citar uma imagem no prompt."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Usar o “Download ZIP” do GitHub.** Atualizar pelo app exige um checkout Git de verdade ([guia](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**Digitar 127.0.0.1 no celular.** Ali é o próprio celular; use o endereço do computador e libere o Node no firewall.",
+          "**Faltar memória RAM no Windows.** O guia sugere iniciar o ComfyUI com `--disable-pinned-memory --disable-async-offload`.",
+          "**Rodar o ComfyUI em um contêiner separado.** Um [relato de usuário em aberto](https://github.com/BlackMixture/Mix-Studio/issues/74) diz que os renders MiniMax H3 são então recusados."
         ]
       },
       "privacy": {
@@ -2320,7 +2667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Estas são declarações do fabricante. A PromptQuorum não inspecionou o código nem o tráfego de rede, e não encontrou uma política de privacidade separada."
+            "text": "São declarações do desenvolvedor; nenhuma página de privacidade separada foi encontrada."
           }
         ]
       },
@@ -2331,17 +2678,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pessoas com uma GPU NVIDIA potente no Windows** que já usam ou vão configurar o ComfyUI e querem controles diretos em vez de grafos de nós.",
           "**Usuários do ComfyUI que querem uma interface amigável ao celular** que reaproveite seus modelos, nós personalizados e fila.",
           "**Entusiastas que aceitam uma instalação baseada em Git** e leem as licenças dos modelos antes de usar os resultados."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Qualidade e velocidade na prática.** A PromptQuorum não executou trabalhos, então o desempenho dos fluxos selecionados é o que o projeto afirma.",
-          "**Faixas de VRAM.** Os valores de 4, 8, 12 e 16 GB são as faixas guiadas do autor e não foram medidos.",
-          "**Apple silicon e AMD.** O subconjunto Metal e a rota experimental ROCm não foram testados.",
-          "**Comportamento de rede.** Quais requisições vão para o PostHog, o GitHub e os provedores de prompts vem do guia, não de inspeção do tráfego.",
-          "**Edição Standalone.** O beta Standalone sem assinatura para Windows, para membros pagos do Patreon, não foi analisado."
         ]
       },
       "vsAlternatives": {
@@ -2374,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferença principal": "Gerenciador de pacotes que instala e inicia várias interfaces de imagem, incluindo o ComfyUI"
           }
         ],
-        "note": "Compare preço, licença e plataformas atuais na página de cada aplicativo antes de escolher; nenhum foi testado contra o Mix Studio."
+        "note": "ComfyUI para controle total dos nós, InvokeAI para uma tela com motor próprio, Stability Matrix para gerenciar várias interfaces."
       },
       "faq": {
         "id": "faq",
@@ -2390,7 +2726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Mix Studio envia meus prompts para a internet?",
-            "a": "Segundo a documentação do desenvolvedor, os prompts saem do computador se você escolher um provedor remoto como OpenAI ou Gemini ou usar a entrada de voz inteligente, que usa a OpenAI. A galeria fica local e a análise anônima do PostHog pode ser desativada nas configurações. A PromptQuorum não verificou outro uso de rede, como a busca por atualizações."
+            "a": "Segundo a documentação do desenvolvedor, os prompts saem do computador se você escolher um provedor remoto como OpenAI ou Gemini ou usar a entrada de voz inteligente, que usa a OpenAI. A galeria fica local e a análise anônima do PostHog pode ser desativada nas configurações."
           },
           {
             "q": "Qual é a versão mais recente do Mix Studio?",
@@ -2427,18 +2763,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "مراجعة Mix Studio: واجهة ويب محلية لـ ComfyUI للصور والفيديو",
-    "seoTitle": "قبل تثبيت Mix Studio: يحتاج إلى تثبيت ComfyUI عامل أولًا",
+    "title": "مراجعة Mix Studio: ‏ComfyUI من الحاسوب أو الهاتف",
+    "seoTitle": "مراجعة Mix Studio: ‏ComfyUI من الحاسوب أو الهاتف",
     "intro": "Mix Studio واجهة ويب محلية مرخّصة بموجب GPL-3.0 تبني رسومًا بيانية لـ ComfyUI وترسلها لتوليد الصور وتحريرها وإنشاء الفيديو والتكبير. تعكس هذه المراجعة ملف README ودليل التثبيت وسجل التغييرات والإصدار v1.3.1 كما جرى التحقق منها في 25 ديسمبر 2026.",
-    "metaDescription": "Mix Studio واجهة ويب محلية لـ ComfyUI تحتاج إلى Git وNode.js 22 وComfyUI يعمل، مع مستويات VRAM موجّهة تبدأ من 4 غيغابايت. الحدود والخيارات.",
-    "twitterDescription": "Mix Studio واجهة ويب محلية لـ ComfyUI تحتاج إلى Git وNode.js 22 وComfyUI يعمل، مع مستويات VRAM موجّهة تبدأ من 4 غيغابايت. الحدود والخيارات.",
+    "metaDescription": "استخدم ComfyUI الخاص بك من الحاسوب أو الهاتف: يقدم Mix Studio عناصر تحكم واضحة للصور والتحرير والفيديو بدل مخططات العقد. مجاني.",
+    "twitterDescription": "استخدم ComfyUI الخاص بك من الحاسوب أو الهاتف: يقدم Mix Studio عناصر تحكم واضحة للصور والتحرير والفيديو بدل مخططات العقد. مجاني.",
     "audience": "أصحاب بطاقات الرسوميات الذين يريدون واجهة أبسط لـ ComfyUI ويحتاجون إلى معرفة متطلباتها وما يغادر الحاسوب والعتاد المدعوم والادعاءات التي تتركها المصادر دون تأكيد.",
     "readTime": "7 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2453,11 +2789,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio مقابل ComfyUI"
     ],
-    "leadAnswerBlock": "**Mix Studio (الإصدار 1.3.1، الصادر في 25 ديسمبر 2026) واجهة ويب محلية مجانية مرخّصة بموجب GPL-3.0 تبني رسومًا بيانية لـ ComfyUI لمهام الصور والتحرير والفيديو والتكبير.** **لا تولّد شيئًا بمفردها: تحتاج إلى ComfyUI يعمل إضافةً إلى Git وNode.js 22 أو أحدث.** لم تثبّتها PromptQuorum ولم تختبرها.",
+    "leadAnswerBlock": "**‏يتيح لك Mix Studio إنشاء الصور والفيديو وتحريرها على ComfyUI الخاص بك من الحاسوب أو الهاتف، بعناصر تحكم مركّزة بدل مخططات العقد.** **وهو مجاني بترخيص GPL-3.0 (الإصدار 1.3.1 بتاريخ 25 ديسمبر 2026) ويحتاج إلى ComfyUI يعمل وGit وNode.js 22 أو أحدث.**",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل Mix Studio دون ComfyUI؟",
-        "answer": "لا. يبني Mix Studio رسومًا بيانية لواجهة ComfyUI API ويرسلها إلى تثبيت ComfyUI؛ ويكتشف الإعداد تثبيتًا موجودًا أو يقترح على Windows مثبّت ComfyUI Desktop الموقّع. أما نسخة Standalone التجريبية المدفوعة لـ Windows ذات المحرك المدمج فهي إصدار منفصل لم يُراجَع.",
+        "question": "هل يمكنني استخدام ComfyUI من هاتفي عبر Mix Studio؟",
+        "answer": "نعم. بحسب ملف README تعمل الواجهة نفسها الملائمة للمس على حاسوب التوليد أو هاتف على شبكة Wi-Fi نفسها أو بشكل خاص عبر Tailscale، ويتولى ComfyUI الخاص بك التوليد.",
         "bullets": [
           "بحسب README، يدعم Windows مع NVIDIA مجموعة سير العمل المنتقاة كاملة، ويحصل Apple silicon على مجموعة فرعية متوافقة مع Metal.",
           "تُثبَّت كل منصة بصورة Git checkout لا كملف تنفيذي مجمّع؛ و«Download ZIP» من GitHub يعطّل التحديثات من داخل التطبيق.",
@@ -2493,8 +2829,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات التي أكدتها المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية واستخدام الشبكة",
@@ -2503,10 +2851,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "لمن يناسب",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2548,13 +2892,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الصيانة: صدر الإصدار 1.3.1 في 25 ديسمبر 2026 ويعود المستودع إلى 4 يوليو 2026، فهو نشط جدًا لكن عمره نحو ستة أشهر؛ ولا ينطبق تحذير المشروع المهجور.",
           "الرخصة: GPL-3.0 لـ Mix Studio نفسه؛ أما ComfyUI والعقد المخصصة وأوزان النماذج فلها شروطها، وأوزان Qwen Image 2.1 للأبحاث فقط.",
           "مسار البيانات بحسب README: يبقى المعرض محليًا؛ وقد يرسل مزوّد المطالبات البعيد أو الإدخال الصوتي الذكي مطالبات أو صورًا أو صوتًا إلى OpenAI أو Gemini.",
-          "المثبّتات: ملف .bat لـ Windows، وسكربت .command لـ macOS، ونسخ Git على Linux؛ ولا يوجد تطبيق مجمّع.",
-          "الأساس: README ودليل التثبيت وسجل التغييرات وصفحة الإصدار، قُرئت في 25 ديسمبر 2026، دون اختبار عملي."
+          "المثبّتات: ملف .bat لـ Windows، وسكربت .command لـ macOS، ونسخ Git على Linux؛ ولا يوجد تطبيق مجمّع."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "لم تثبّت PromptQuorum أداة Mix Studio ولم تختبرها ولم تقِس أداءها. ما يرد أدناه عن الجودة والسرعة والعتاد هو من المشروع نفسه."
+            "text": "لم نختبره عمليًا: ما يرد عن الجودة والسرعة والعتاد مأخوذ من توثيق المشروع وإصداراته."
           }
         ]
       },
@@ -2568,8 +2911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "احذر: أوزان Qwen Image 2.1 برخصة للأبحاث فقط، وبعض ملفات Hugging Face تتطلب قبول رخصة، ويذكر الدليل أعطال ذاكرة على Windows مع الذاكرة المثبّتة (المشكلة 79) مع حل عبر معاملات تشغيل ComfyUI.",
           "البدائل: [ComfyUI](/ar/power-local-llm/comfyui-review) أو [InvokeAI](/ar/power-local-llm/invokeai-review) أو [Stability Matrix](/ar/power-local-llm/stability-matrix-review).",
           "ما تضيفه هذه الصفحة: الاعتماد على ComfyUI ومستويات VRAM ومسار البيانات وحدود المنصات في مكان واحد."
-        ],
-        "note": "اطّلعنا عليها في 25 ديسمبر 2026؛ ولم تقم PromptQuorum بتثبيت Mix Studio أو اختباره."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -2660,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "كيف تبدأ",
         "content": [
-          "**تتبع الخطوات README ودليل التثبيت الخاصين بالمشروع؛ ولم تنفّذها PromptQuorum.**"
+          "**تتبع الخطوات ملف README ودليل التثبيت في المشروع.**"
         ],
         "numberedItems": [
           {
@@ -2685,11 +3027,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "سير العمل",
+          "أدنى VRAM موجّه",
+          "الموصى به"
+        ],
+        "rows": [
+          {
+            "سير العمل": "تحرير Flux 2 Klein 4B",
+            "أدنى VRAM موجّه": "4 غيغابايت",
+            "الموصى به": "16 غيغابايت"
+          },
+          {
+            "سير العمل": "صور وتحرير Krea 2",
+            "أدنى VRAM موجّه": "8 غيغابايت",
+            "الموصى به": "16 غيغابايت"
+          },
+          {
+            "سير العمل": "LTX 2.3 وLTX Edit و10Eros",
+            "أدنى VRAM موجّه": "8 غيغابايت",
+            "الموصى به": "24 غيغابايت"
+          },
+          {
+            "سير العمل": "Wan 2.2 14B وSCAIL 2",
+            "أدنى VRAM موجّه": "8 غيغابايت",
+            "الموصى به": "24 غيغابايت"
+          },
+          {
+            "سير العمل": "MiniMax H3",
+            "أدنى VRAM موجّه": "12 غيغابايت",
+            "الموصى به": "24 غيغابايت"
+          },
+          {
+            "سير العمل": "Klein 9B وQwen Edit",
+            "أدنى VRAM موجّه": "16 غيغابايت",
+            "الموصى به": "24 غيغابايت"
+          }
+        ],
+        "note": "أرقام من [دليل التثبيت](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md) وليست ضمانًا. يمكن تشغيل مساعدة المطالبات محليًا عبر ComfyUI أو Ollama أو LM Studio أو خادم متوافق مع OpenAI."
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات التي أكدتها المصادر",
         "content": [
-          "**كل ما يلي من README أو الأدلة؛ ولم يُختبر شيء منه.**"
+          "**المزايا التالية مأخوذة من README والأدلة.**"
         ],
         "items": [
           "**Create وEdit.** سير عمل Krea 2 وQwen Image 2.1 وFlux 2 Klein وQwen Image Edit مع LoRA وصور مرجعية وأقنعة وinpainting وoutpainting.",
@@ -2698,6 +3082,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**التكبير والمكتبة.** SeedVR2 وUltimate SD Upscale، مع مكتبة قابلة للبحث ومجلدات وبيانات وصفية وسلة محذوفات قابلة للاستعادة.",
           "**الملفات الشخصية والوصول من الهاتف.** ملفات محلية منفصلة برقم PIN اختياري، يمكن استخدامها من هاتف على الشبكة اللاسلكية نفسها أو عبر Tailscale.",
           "**ثلاثي الأبعاد (تجريبي).** سير عمل من صورة إلى 3D يقول README إنه قد ينتج هندسة غير متسقة أو عناصر عائمة."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**التوليد من الأريكة.** افتح `http://<عنوان الحاسوب>:3300` على هاتف في الشبكة نفسها، وأضف رمز PIN لملف Owner أولًا ([الدليل](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**عدة عناصر في صورة واحدة.** في Region ارسم مربعات ولكل منها مطالبته ونماذج LoRA وصورته المرجعية.",
+          "**دمج المراجع.** في Edit أضف حتى ثلاثة مدخلات واكتب `@` لتسمية صورة بعينها في المطالبة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**استخدام Download ZIP من GitHub.** التحديث من داخل التطبيق يتطلب نسخة Git حقيقية ([الدليل](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**كتابة 127.0.0.1 على الهاتف.** هناك يعني الهاتف نفسه؛ استخدم عنوان الحاسوب واسمح لـ Node في جدار الحماية.",
+          "**نفاد ذاكرة النظام على ويندوز.** يقترح الدليل تشغيل ComfyUI بالخيارين `--disable-pinned-memory --disable-async-offload`.",
+          "**تشغيل ComfyUI في حاوية منفصلة.** يفيد [بلاغ مستخدم مفتوح](https://github.com/BlackMixture/Mix-Studio/issues/74) أن توليد MiniMax H3 يُرفض حينها."
         ]
       },
       "privacy": {
@@ -2710,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه تصريحات الجهة المطوّرة. لم تفحص PromptQuorum الشيفرة ولا حركة الشبكة، ولم نعثر على سياسة خصوصية منفصلة."
+            "text": "هذه تصريحات المطوّر؛ ولم نجد صفحة مستقلة لسياسة الخصوصية."
           }
         ]
       },
@@ -2721,17 +3124,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**أصحاب بطاقة NVIDIA قوية على Windows** ممن يستخدمون ComfyUI أو سيضبطونه ويريدون عناصر تحكم مركّزة بدل رسوم العقد.",
           "**مستخدمو ComfyUI الذين يريدون واجهة ملائمة للهاتف** تعيد استخدام نماذجهم وعقدهم المخصصة وقائمة الانتظار.",
           "**الهواة الذين يقبلون تثبيتًا قائمًا على Git** ويقرؤون رخص النماذج قبل استخدام النتائج."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**الجودة والسرعة عمليًا.** لم تنفّذ PromptQuorum أي مهام، فأداء سير العمل المنتقى هو ما يقوله المشروع.",
-          "**مستويات VRAM.** أرقام 4 و8 و12 و16 غيغابايت هي مستويات موجّهة من المطوّر ولم تُقَس.",
-          "**Apple silicon وAMD.** لم تُجرَّب المجموعة الفرعية لـ Metal ولا مسار ROCm التجريبي.",
-          "**سلوك الشبكة.** ما يُرسَل إلى PostHog وGitHub ومزوّدي المطالبات مصدره الدليل لا فحص حركة الشبكة.",
-          "**إصدار Standalone.** لم يُراجَع إصدار Standalone التجريبي غير الموقّع لـ Windows المخصص لأعضاء Patreon المدفوعين."
         ]
       },
       "vsAlternatives": {
@@ -2764,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأبرز": "مدير حزم يثبّت ويشغّل عدة واجهات صور، منها ComfyUI"
           }
         ],
-        "note": "قارن السعر والرخصة والمنصات الحالية في صفحة كل تطبيق قبل الاختيار؛ ولم يُختبر أي منها مقابل Mix Studio."
+        "note": "اختر ComfyUI للتحكم الكامل بالعقد، وInvokeAI للوحة بمحرك خاص، وStability Matrix لإدارة عدة واجهات."
       },
       "faq": {
         "id": "faq",
@@ -2780,7 +3172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يرسل Mix Studio مطالباتي عبر الإنترنت؟",
-            "a": "بحسب توثيق المطوّر، تغادر المطالبات الحاسوب إذا اخترت مزوّد مطالبات بعيدًا مثل OpenAI أو Gemini أو استخدمت الإدخال الصوتي الذكي الذي يعتمد على OpenAI. يبقى المعرض محليًا ويمكن إيقاف تحليلات PostHog المجهولة من الإعدادات. لم تفحص PromptQuorum استخدام الشبكة الآخر مثل فحص التحديثات."
+            "a": "بحسب توثيق المطوّر، تغادر المطالبات الحاسوب إذا اخترت مزوّد مطالبات بعيدًا مثل OpenAI أو Gemini أو استخدمت الإدخال الصوتي الذكي الذي يعتمد على OpenAI. يبقى المعرض محليًا ويمكن إيقاف تحليلات PostHog المجهولة من الإعدادات."
           },
           {
             "q": "ما أحدث إصدار من Mix Studio؟",
@@ -2817,18 +3209,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studio 点评：面向 ComfyUI 的本地图像视频界面",
-    "seoTitle": "安装 Mix Studio 前须知：需要先有 ComfyUI",
+    "title": "Mix Studio 评测：手机上也能用 ComfyUI",
+    "seoTitle": "Mix Studio 评测：手机上也能用 ComfyUI",
     "intro": "Mix Studio 是采用 GPL-3.0 许可证的本地网页界面，可构建并提交 ComfyUI 图用于图像生成、编辑、视频和放大。本文依据其 README、安装指南、更新日志和 v1.3.1 版本，核查日期为 2026年12月25日。",
-    "metaDescription": "Mix Studio 是面向 ComfyUI 的本地网页界面，需要 Git、Node.js 22 和可用的 ComfyUI，显存引导档位从 4 GB 起。了解限制与可选方案。",
-    "twitterDescription": "Mix Studio 是面向 ComfyUI 的本地网页界面，需要 Git、Node.js 22 和可用的 ComfyUI，显存引导档位从 4 GB 起。了解限制与可选方案。",
+    "metaDescription": "在电脑或手机上使用你自己的 ComfyUI：Mix Studio 用清晰的图像、编辑和视频控件代替节点图，按 GPL-3.0 免费提供。",
+    "twitterDescription": "在电脑或手机上使用你自己的 ComfyUI：Mix Studio 用清晰的图像、编辑和视频控件代替节点图，按 GPL-3.0 免费提供。",
     "audience": "拥有 GPU、想用更简单的界面操作 ComfyUI，并需要了解其要求、哪些数据会离开电脑、支持哪些硬件以及哪些说法来源未能证实的用户。",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Intermediate",
@@ -2843,11 +3235,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio 对比 ComfyUI"
     ],
-    "leadAnswerBlock": "**Mix Studio（版本 1.3.1，2026年12月25日发布）是一款免费的 GPL-3.0 本地网页界面，可为图像、编辑、视频和放大任务构建 ComfyUI 图。** **它自己不生成任何内容：需要可用的 ComfyUI，以及 Git 和 Node.js 22 或更高版本。** PromptQuorum 没有安装或测试过它。",
+    "leadAnswerBlock": "**借助 Mix Studio，你可以在电脑或手机上用清晰的控件代替节点图，在自己的 ComfyUI 上生成和编辑图像与视频。** **它按 GPL-3.0 免费提供（1.3.1 版，2026 年 12 月 25 日发布），需要可用的 ComfyUI、Git 和 Node.js 22 或更高版本。**",
     "quickAnswerTop": {
       "zh": {
-        "question": "没有 ComfyUI，Mix Studio 能运行吗？",
-        "answer": "不能。Mix Studio 构建 ComfyUI API 图并提交给 ComfyUI 安装；其设置会检测现有安装，在 Windows 上也会提供已签名的 ComfyUI Desktop 安装程序。带内置引擎的 Windows 付费 Standalone 测试版是另一个版本，未在本文评估之列。",
+        "question": "能用 Mix Studio 在手机上操作 ComfyUI 吗？",
+        "answer": "可以。据 README，同一套适合触控的界面可在生成电脑、同一 Wi-Fi 的手机或通过 Tailscale 私密访问，生成由你自己的 ComfyUI 完成。",
         "bullets": [
           "据 README，Windows 搭配 NVIDIA 支持完整的精选工作流，Apple silicon 获得兼容 Metal 的子集。",
           "各平台都以 Git 检出方式安装，而非打包的可执行文件；使用 GitHub 的 Download ZIP 会导致无法应用内更新。",
@@ -2883,8 +3275,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "来源已证实的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与网络使用",
@@ -2893,10 +3297,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "适合哪些人",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "我们未能核实的内容",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "竞品与替代方案",
@@ -2938,13 +3338,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "维护情况：版本 1.3.1 于 2026年12月25日发布，仓库创建于 2026年7月4日，因此更新非常活跃，但仅有约六个月历史；不适用“项目已停更”警告。",
           "许可证：Mix Studio 本身为 GPL-3.0；ComfyUI、自定义节点和模型权重各有各的条款，Qwen Image 2.1 的权重仅限研究用途。",
           "数据流向（据 README）：图库保留在本地；远程提示词服务商或智能语音输入可能把提示词、图像或音频发送给 OpenAI 或 Gemini。",
-          "安装包：Windows 为 .bat，macOS 为 .command 脚本，Linux 为 Git 克隆；都不是打包好的应用。",
-          "依据：2026年12月25日阅读的 README、安装指南、更新日志和发布页面，未进行实际测试。"
+          "安装包：Windows 为 .bat，macOS 为 .command 脚本，Linux 为 Git 克隆；都不是打包好的应用。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum 没有安装、测试或评测 Mix Studio。下文关于质量、速度和硬件的说法均来自项目方。"
+            "text": "未经实测：以下关于质量、速度和硬件的说法来自项目文档和发布说明。"
           }
         ]
       },
@@ -2958,8 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "注意：Qwen Image 2.1 的权重采用仅限研究的许可证，部分 Hugging Face 文件需要先同意许可证，指南还列出了 Windows 上使用固定内存时的内存崩溃（issue 79）及通过 ComfyUI 启动参数的解决办法。",
           "替代方案：[ComfyUI](/zh/power-local-llm/comfyui-review)、[InvokeAI](/zh/power-local-llm/invokeai-review) 或 [Stability Matrix](/zh/power-local-llm/stability-matrix-review)。",
           "本页的补充：把对 ComfyUI 的依赖、显存档位、数据流向和平台限制汇总在一处。"
-        ],
-        "note": "查阅日期：2026年12月25日；PromptQuorum 未安装或测试 Mix Studio。"
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -3050,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "上手步骤",
         "content": [
-          "**以下步骤依据项目的 README 和安装指南；PromptQuorum 没有执行过。**"
+          "**以下步骤依照项目的 README 和安装指南。**"
         ],
         "numberedItems": [
           {
@@ -3075,11 +3473,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "工作流",
+          "引导最低显存",
+          "推荐"
+        ],
+        "rows": [
+          {
+            "工作流": "Flux 2 Klein 4B 编辑",
+            "引导最低显存": "4 GB",
+            "推荐": "16 GB"
+          },
+          {
+            "工作流": "Krea 2 图像与编辑",
+            "引导最低显存": "8 GB",
+            "推荐": "16 GB"
+          },
+          {
+            "工作流": "LTX 2.3、LTX Edit、10Eros",
+            "引导最低显存": "8 GB",
+            "推荐": "24 GB"
+          },
+          {
+            "工作流": "Wan 2.2 14B、SCAIL 2",
+            "引导最低显存": "8 GB",
+            "推荐": "24 GB"
+          },
+          {
+            "工作流": "MiniMax H3",
+            "引导最低显存": "12 GB",
+            "推荐": "24 GB"
+          },
+          {
+            "工作流": "Klein 9B、Qwen Edit",
+            "引导最低显存": "16 GB",
+            "推荐": "24 GB"
+          }
+        ],
+        "note": "数值来自[安装指南](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)，并非保证。提示词辅助可用 ComfyUI、Ollama、LM Studio 或 OpenAI 兼容服务器在本地运行。"
+      },
       "features": {
         "id": "key-features",
         "title": "来源已证实的功能",
         "content": [
-          "**以下内容均来自 README 或指南，均未经测试。**"
+          "**以下功能来自 README 和各指南。**"
         ],
         "items": [
           "**Create 与 Edit。** 基于 Krea 2、Qwen Image 2.1、Flux 2 Klein 和 Qwen Image Edit 的工作流，支持 LoRA、参考图、蒙版、局部重绘和扩图。",
@@ -3088,6 +3528,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**放大与图库。** SeedVR2 和 Ultimate SD Upscale，以及带文件夹、元数据和可恢复回收站的可搜索图库。",
           "**配置文件与手机访问。** 带可选 PIN 的独立本地配置文件，可在同一 Wi-Fi 下的手机或通过 Tailscale 使用。",
           "**3D（实验性）。** 照片转 3D 工作流，README 称可能出现几何不一致或漂浮物。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**躺在沙发上生成。** 在同一 Wi-Fi 的手机上打开 `http://<电脑IP>:3300`；先给 Owner 账户设置 PIN（[指南](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)）。",
+          "**一张图多个主体。** 在 Region 中画框，为每个框指定提示词、LoRA 和参考图。",
+          "**组合参考图。** 在 Edit 中添加最多三张输入，用 `@` 在提示词里指定某张图。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**使用 GitHub 的“Download ZIP”。** 应用内更新需要真正的 Git 检出（[指南](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)）。",
+          "**在手机上输入 127.0.0.1。** 那指的是手机本身；请用电脑地址，并在防火墙中放行 Node。",
+          "**Windows 内存不足。** 指南建议用 `--disable-pinned-memory --disable-async-offload` 启动 ComfyUI。",
+          "**把 ComfyUI 放在单独容器里。** 一条[未关闭的用户报告](https://github.com/BlackMixture/Mix-Studio/issues/74)称此时 MiniMax H3 渲染会被拒绝。"
         ]
       },
       "privacy": {
@@ -3100,7 +3559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上是开发方的说明。PromptQuorum 没有检查代码或网络流量，也没有找到独立的隐私政策页面。"
+            "text": "以上为开发方说明；未找到单独的隐私政策页面。"
           }
         ]
       },
@@ -3111,17 +3570,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**在 Windows 上拥有高性能 NVIDIA GPU 的用户**，已在用或将设置 ComfyUI，并希望用聚焦的控件取代节点图。",
           "**想要适合手机使用的前端的 ComfyUI 用户**，希望沿用自己的模型、自定义节点和队列。",
           "**能接受基于 Git 的安装方式的爱好者**，并会在使用成果前阅读模型许可证。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们未能核实的内容",
-        "items": [
-          "**实际质量和速度。** PromptQuorum 没有运行任何任务，因此精选工作流的表现只是项目方的说法。",
-          "**显存档位。** 4 GB、8 GB、12 GB 和 16 GB 这些数值是作者给出的引导档位，没有实测。",
-          "**Apple silicon 与 AMD。** 兼容 Metal 的子集和实验性的 ROCm 路线都没有尝试。",
-          "**网络行为。** 哪些请求发往 PostHog、GitHub 和提示词服务商来自指南，而非流量检查。",
-          "**Standalone 版。** 面向 Patreon 付费会员的未签名 Windows Standalone 测试版未经评估。"
         ]
       },
       "vsAlternatives": {
@@ -3154,7 +3602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "安装并启动多个图像界面（含 ComfyUI）的包管理器"
           }
         ],
-        "note": "选择前请在各应用自己的页面核对当前价格、许可证和平台；以上均未与 Mix Studio 做过对比测试。"
+        "note": "要完全掌控节点选 ComfyUI，要自带引擎的画布选 InvokeAI，要管理多个界面选 Stability Matrix。"
       },
       "faq": {
         "id": "faq",
@@ -3170,7 +3618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Mix Studio 会把我的提示词发到网上吗？",
-            "a": "据开发方文档，选择 OpenAI 或 Gemini 等远程提示词服务商，或使用会调用 OpenAI 的智能语音输入时，提示词会离开电脑。图库保留在本地，匿名的 PostHog 分析可在设置中关闭。PromptQuorum 没有检查更新检查等其他网络使用。"
+            "a": "据开发方文档，选择 OpenAI 或 Gemini 等远程提示词服务商，或使用会调用 OpenAI 的智能语音输入时，提示词会离开电脑。图库保留在本地，匿名的 PostHog 分析可在设置中关闭。"
           },
           {
             "q": "Mix Studio 的最新版本是什么？",
@@ -3207,18 +3655,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Mix Studio 리뷰: ComfyUI용 로컬 웹 인터페이스",
-    "seoTitle": "Mix Studio 설치 전 확인: ComfyUI가 먼저 필요합니다",
+    "title": "Mix Studio 리뷰: 휴대폰에서도 ComfyUI",
+    "seoTitle": "Mix Studio 리뷰: 휴대폰에서도 ComfyUI",
     "intro": "Mix Studio는 이미지 생성, 편집, 비디오, 업스케일을 위한 ComfyUI 그래프를 만들어 제출하는 GPL-3.0 로컬 웹 인터페이스입니다. 이 글은 2026년 12월 25일에 확인한 README, 설치 가이드, 변경 내역, v1.3.1 릴리스를 반영합니다.",
-    "metaDescription": "Mix Studio는 ComfyUI용 로컬 웹 인터페이스로 Git, Node.js 22, 작동하는 ComfyUI가 필요하며 VRAM 안내 구간은 4GB부터입니다. 제한과 대안.",
-    "twitterDescription": "Mix Studio는 ComfyUI용 로컬 웹 인터페이스로 Git, Node.js 22, 작동하는 ComfyUI가 필요하며 VRAM 안내 구간은 4GB부터입니다. 제한과 대안.",
+    "metaDescription": "PC나 휴대폰에서 내 ComfyUI를 사용하세요. Mix Studio는 노드 그래프 대신 이미지·편집·영상용 간결한 조작 화면을 제공합니다. GPL-3.0 무료.",
+    "twitterDescription": "PC나 휴대폰에서 내 ComfyUI를 사용하세요. Mix Studio는 노드 그래프 대신 이미지·편집·영상용 간결한 조작 화면을 제공합니다. GPL-3.0 무료.",
     "audience": "GPU가 있고 ComfyUI를 더 쉽게 쓰고 싶으며, 요구 사항, 외부로 나가는 데이터, 지원 하드웨어, 출처가 확인하지 못한 주장을 알고 싶은 사용자.",
     "readTime": "7분 읽기",
     "educationalLevel": "Intermediate",
@@ -3233,11 +3681,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mix Studio Wan 2.2",
       "Mix Studio ComfyUI 비교"
     ],
-    "leadAnswerBlock": "**Mix Studio(버전 1.3.1, 2026년 12월 25일 공개)는 이미지, 편집, 비디오, 업스케일 작업을 위한 ComfyUI 그래프를 만드는 무료 GPL-3.0 로컬 웹 인터페이스입니다.** **단독으로는 아무것도 생성하지 못하며, 작동하는 ComfyUI와 Git, Node.js 22 이상이 필요합니다.** PromptQuorum은 설치하거나 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Mix Studio를 쓰면 노드 그래프 대신 간결한 조작 화면으로, PC나 휴대폰에서 내 ComfyUI의 이미지·영상 생성과 편집을 할 수 있습니다.** **GPL-3.0 무료이며(버전 1.3.1, 2026년 12월 25일 출시) 작동하는 ComfyUI, Git, Node.js 22 이상이 필요합니다.**",
     "quickAnswerTop": {
       "ko": {
-        "question": "Mix Studio는 ComfyUI 없이 작동합니까?",
-        "answer": "아닙니다. Mix Studio는 ComfyUI API 그래프를 만들어 ComfyUI 설치에 제출합니다. 설정은 기존 ComfyUI를 감지하거나 Windows에서는 서명된 ComfyUI Desktop 설치 프로그램을 안내합니다. 자체 엔진이 있는 Windows용 유료 Standalone 베타는 별도 에디션이며 검토하지 않았습니다.",
+        "question": "Mix Studio로 휴대폰에서 ComfyUI를 쓸 수 있나요?",
+        "answer": "네. README에 따르면 같은 터치용 화면을 생성용 PC, 같은 Wi-Fi의 휴대폰, 또는 Tailscale을 통해 비공개로 쓸 수 있고 생성은 내 ComfyUI가 처리합니다.",
         "bullets": [
           "README에 따르면 NVIDIA를 쓰는 Windows가 엄선된 워크플로 전체를 지원하고, Apple silicon은 Metal 호환 일부만 지원합니다.",
           "모든 플랫폼이 패키지된 실행 파일이 아니라 Git 체크아웃으로 설치됩니다. GitHub의 Download ZIP을 쓰면 앱 내 업데이트가 되지 않습니다.",
@@ -3273,8 +3721,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "getting-started"
       },
       {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "출처로 확인된 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보 보호와 네트워크 사용",
@@ -3283,10 +3743,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "이런 분께 적합합니다",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "확인하지 못한 사항",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "경쟁 제품과 대안",
@@ -3328,13 +3784,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "유지보수: 버전 1.3.1은 2026년 12월 25일에 공개됐고 저장소는 2026년 7월 4일에 만들어졌습니다. 매우 활발하지만 약 6개월 된 프로젝트이며 방치 프로젝트 경고는 해당되지 않습니다.",
           "라이선스: Mix Studio 자체는 GPL-3.0입니다. ComfyUI, 커스텀 노드, 모델 가중치는 각자의 조건을 따르며 Qwen Image 2.1 가중치는 연구용으로만 쓸 수 있습니다.",
           "README에 따른 데이터 흐름: 갤러리는 로컬에 남습니다. 원격 프롬프트 제공업체나 스마트 음성 입력은 프롬프트, 이미지, 오디오를 OpenAI나 Gemini로 보낼 수 있습니다.",
-          "설치 파일: Windows는 .bat, macOS는 .command 스크립트, Linux는 Git 클론이며 패키지된 앱은 없습니다.",
-          "근거: 2026년 12월 25일에 읽은 README, 설치 가이드, 변경 내역, 릴리스 페이지이며 직접 테스트는 하지 않았습니다."
+          "설치 파일: Windows는 .bat, macOS는 .command 스크립트, Linux는 Git 클론이며 패키지된 앱은 없습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 Mix Studio를 설치하거나 테스트하거나 벤치마크하지 않았습니다. 아래의 품질, 속도, 하드웨어 관련 설명은 프로젝트 자체의 주장입니다."
+            "text": "직접 테스트하지 않았습니다. 품질·속도·하드웨어에 관한 내용은 프로젝트 문서와 릴리스 기준입니다."
           }
         ]
       },
@@ -3348,8 +3803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "주의: Qwen Image 2.1 가중치는 연구용 한정 라이선스이고, 일부 Hugging Face 파일은 라이선스 동의가 필요합니다. 가이드에는 고정 메모리를 쓰는 Windows의 메모리 충돌(issue 79)과 ComfyUI 실행 옵션을 이용한 우회 방법도 나와 있습니다.",
           "대안: [ComfyUI](/ko/power-local-llm/comfyui-review), [InvokeAI](/ko/power-local-llm/invokeai-review), [Stability Matrix](/ko/power-local-llm/stability-matrix-review).",
           "이 페이지가 더하는 것: ComfyUI 의존성, VRAM 구간, 데이터 흐름, 플랫폼 제한을 한곳에 모았습니다."
-        ],
-        "note": "2026년 12월 25일에 확인했습니다. PromptQuorum은 Mix Studio를 설치하거나 테스트하지 않았습니다."
+        ]
       },
       "overview": {
         "id": "what-is-mix-studio",
@@ -3440,7 +3894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "getting-started",
         "title": "시작하는 방법",
         "content": [
-          "**아래 단계는 프로젝트의 README와 설치 가이드를 따랐으며, PromptQuorum이 직접 실행하지는 않았습니다.**"
+          "**단계는 프로젝트의 README와 설치 가이드를 따릅니다.**"
         ],
         "numberedItems": [
           {
@@ -3465,11 +3919,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "워크플로",
+          "안내 최소 VRAM",
+          "권장"
+        ],
+        "rows": [
+          {
+            "워크플로": "Flux 2 Klein 4B 편집",
+            "안내 최소 VRAM": "4 GB",
+            "권장": "16 GB"
+          },
+          {
+            "워크플로": "Krea 2 이미지·편집",
+            "안내 최소 VRAM": "8 GB",
+            "권장": "16 GB"
+          },
+          {
+            "워크플로": "LTX 2.3, LTX Edit, 10Eros",
+            "안내 최소 VRAM": "8 GB",
+            "권장": "24 GB"
+          },
+          {
+            "워크플로": "Wan 2.2 14B, SCAIL 2",
+            "안내 최소 VRAM": "8 GB",
+            "권장": "24 GB"
+          },
+          {
+            "워크플로": "MiniMax H3",
+            "안내 최소 VRAM": "12 GB",
+            "권장": "24 GB"
+          },
+          {
+            "워크플로": "Klein 9B, Qwen Edit",
+            "안내 최소 VRAM": "16 GB",
+            "권장": "24 GB"
+          }
+        ],
+        "note": "[설치 가이드](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)의 수치이며 보장은 아닙니다. 프롬프트 보조는 ComfyUI, Ollama, LM Studio, OpenAI 호환 서버로 로컬 실행할 수 있습니다."
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인된 기능",
         "content": [
-          "**아래 내용은 모두 README 또는 가이드에서 가져왔으며 테스트하지 않았습니다.**"
+          "**아래 기능은 README와 가이드에서 가져왔습니다.**"
         ],
         "items": [
           "**Create와 Edit.** Krea 2, Qwen Image 2.1, Flux 2 Klein, Qwen Image Edit 워크플로로 LoRA, 참조 이미지, 마스크, 인페인팅, 아웃페인팅을 지원합니다.",
@@ -3478,6 +3974,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**업스케일과 라이브러리.** SeedVR2와 Ultimate SD Upscale, 그리고 폴더, 메타데이터, 복구 가능한 휴지통을 갖춘 검색 가능한 라이브러리.",
           "**프로필과 휴대폰 접속.** 선택형 PIN이 있는 분리된 로컬 프로필로, 같은 Wi-Fi의 휴대폰이나 Tailscale을 통해 쓸 수 있습니다.",
           "**3D(실험적).** README에 따르면 사진에서 3D를 만드는 워크플로는 형상이 일관되지 않거나 떠다니는 조각이 생길 수 있습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**소파에서 생성.** 같은 Wi-Fi의 휴대폰에서 `http://<PC IP>:3300`을 엽니다. 먼저 Owner 프로필에 PIN을 설정하십시오([가이드](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**한 장에 여러 대상.** Region에서 상자를 그리고 각각 프롬프트, LoRA, 참조 이미지를 지정합니다.",
+          "**참조 이미지 결합.** Edit에서 최대 세 장을 추가하고 `@`로 프롬프트에서 이미지를 지정합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**GitHub의 Download ZIP 사용.** 앱 내 업데이트에는 실제 Git 체크아웃이 필요합니다([가이드](https://github.com/BlackMixture/Mix-Studio/blob/main/docs/installation-and-operations.md)).",
+          "**휴대폰에 127.0.0.1 입력.** 휴대폰 자신을 뜻합니다. PC 주소를 쓰고 방화벽에서 Node를 허용하십시오.",
+          "**Windows에서 시스템 RAM 부족.** 가이드는 ComfyUI를 `--disable-pinned-memory --disable-async-offload`로 시작하라고 안내합니다.",
+          "**ComfyUI를 별도 컨테이너에서 실행.** [미해결 사용자 보고](https://github.com/BlackMixture/Mix-Studio/issues/74)에 따르면 MiniMax H3 렌더링이 거부됩니다."
         ]
       },
       "privacy": {
@@ -3490,7 +4005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이는 개발 측의 설명입니다. PromptQuorum은 코드나 네트워크 트래픽을 검사하지 않았고, 별도의 개인정보 처리방침 페이지도 찾지 못했습니다."
+            "text": "개발자의 설명이며, 별도의 개인정보처리방침 페이지는 찾지 못했습니다."
           }
         ]
       },
@@ -3501,17 +4016,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Windows에서 고성능 NVIDIA GPU를 쓰는 사용자**로, 이미 ComfyUI를 쓰고 있거나 설정할 예정이며 노드 그래프보다 간결한 조작을 원하는 경우.",
           "**휴대폰 친화적인 프런트엔드를 원하는 ComfyUI 사용자**로, 기존 모델, 커스텀 노드, 큐를 그대로 쓰고 싶은 경우.",
           "**Git 기반 설치를 받아들일 수 있는 애호가**로, 결과물을 쓰기 전에 모델 라이선스를 읽는 경우."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 사항",
-        "items": [
-          "**실제 품질과 속도.** PromptQuorum은 작업을 실행하지 않았으므로 엄선된 워크플로의 성능은 프로젝트의 설명입니다.",
-          "**VRAM 구간.** 4GB, 8GB, 12GB, 16GB라는 수치는 제작자가 안내하는 구간이며 측정하지 않았습니다.",
-          "**Apple silicon과 AMD.** Metal 호환 일부와 실험적인 ROCm 경로는 시험하지 않았습니다.",
-          "**네트워크 동작.** PostHog, GitHub, 프롬프트 제공업체로 가는 요청은 가이드에서 가져온 것이며 트래픽 검사로 확인하지 않았습니다.",
-          "**Standalone 에디션.** Patreon 유료 회원용 서명되지 않은 Windows Standalone 베타는 검토하지 않았습니다."
         ]
       },
       "vsAlternatives": {
@@ -3544,7 +4048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "핵심 차이": "ComfyUI를 포함한 여러 이미지 UI를 설치하고 실행하는 패키지 관리자"
           }
         ],
-        "note": "선택하기 전에 각 앱 자체 페이지에서 현재 가격, 라이선스, 플랫폼을 비교하십시오. 어느 것도 Mix Studio와 비교 테스트하지 않았습니다."
+        "note": "노드를 완전히 제어하려면 ComfyUI, 자체 엔진 캔버스는 InvokeAI, 여러 UI 관리는 Stability Matrix가 맞습니다."
       },
       "faq": {
         "id": "faq",
@@ -3560,7 +4064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Mix Studio는 내 프롬프트를 온라인으로 보냅니까?",
-            "a": "개발 측 문서에 따르면 OpenAI나 Gemini 같은 원격 프롬프트 제공업체를 고르거나 OpenAI를 쓰는 스마트 음성 입력을 사용하면 프롬프트가 컴퓨터 밖으로 나갑니다. 갤러리는 로컬에 남고 익명 PostHog 분석은 설정에서 끌 수 있습니다. 업데이트 확인 같은 그 밖의 네트워크 사용은 PromptQuorum이 확인하지 않았습니다."
+            "a": "개발 측 문서에 따르면 OpenAI나 Gemini 같은 원격 프롬프트 제공업체를 고르거나 OpenAI를 쓰는 스마트 음성 입력을 사용하면 프롬프트가 컴퓨터 밖으로 나갑니다. 갤러리는 로컬에 남고 익명 PostHog 분석은 설정에서 끌 수 있습니다."
           },
           {
             "q": "Mix Studio의 최신 버전은 무엇입니까?",
@@ -3596,5 +4100,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -49,6 +49,6 @@ export const app: ToolRecord = {
   compare: { languages: 99, realtime: true, speakerLabels: true, cpuUsable: true },
   verdict: 'Best for people who want free meeting notes processed on their own computer; watch the optional AI-app access, which has no per-app password, and note that transcription quality was not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01', // last push 2027-01-01T04:42Z (latest release v0.3.128, 2026-12-29), GitHub API read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/FrigadeHQ/yogurt/releases',
 }

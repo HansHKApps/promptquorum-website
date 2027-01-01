@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-en.webp",
-    "title": "Superwhisper Review: Dictation With Local and Cloud Models",
-    "seoTitle": "Superwhisper Review: Dictation, Local and Cloud Models",
+    "title": "Superwhisper Review: Local Dictation on Five Platforms",
+    "seoTitle": "Superwhisper Review: Local Dictation on Five Platforms",
     "intro": "Superwhisper is a dictation app for Mac, Windows, Linux, iPhone and Android that types your speech into the app you are using. According to the maker, it can run speech models on the device and also offers cloud models. This review covers platforms, prices, and what stays local or goes online.",
-    "metaDescription": "Superwhisper is a dictation app for Mac, Windows, Linux, iOS and Android with local and cloud models. Free plan, Pro from $8.49 a month. Sources checked.",
-    "twitterDescription": "Superwhisper review: dictation on five platforms with local or cloud models, a free plan and Pro tiers. Sources checked, not hands-on tested.",
+    "metaDescription": "Superwhisper dictates into your apps on Mac, Windows, Linux, iPhone and Android, with speech models that can run on your device. Free plan available.",
+    "twitterDescription": "Superwhisper: one dictation app on five platforms, with local or cloud models and a free plan.",
     "audience": "People who dictate on Mac, Windows, Linux or a phone and want to know which Superwhisper options run on the device, which go online and what the plans cost.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper is a dictation app for Mac, Windows, Linux, iPhone and Android that turns speech into text in the app you are using.** According to the maker, it can run speech and language models on your device and also offers cloud models; per the maker's privacy policy, the model you pick decides what leaves your device. This review is based on the maker's website, policies, changelog and store listing, not on hands-on testing.",
+    "leadAnswerBlock": "**Superwhisper puts one dictation app on Mac, Windows, Linux, iPhone and Android, and per the maker its local voice models keep your audio on the device.** Cloud models are also offered; per the maker’s privacy policy, the model you pick decides what leaves your device.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Superwhisper send my audio to the cloud?",
-        "answer": "That depends on the model you pick. The privacy policy says that with a local model audio and transcripts never leave the device, while cloud models send audio, transcript and any prompt for processing.",
+        "answer": "The one app covers five platforms, and what leaves your device depends on the model you pick. The privacy policy says that with a local model audio and transcripts never leave the device, while cloud models send audio, transcript and any prompt for processing.",
         "bullets": [
           "Free plan: unlimited use of Whisper models, according to the pricing section; Pro adds cloud models, meetings and file transcription.",
           "Pro costs $8.49 per month, $84.99 per year or $249.99 once, per the maker's price markup.",
@@ -57,6 +57,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Superwhisper",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -69,8 +73,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local Voice Models",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Plans and Prices",
         "anchor": "plans"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Local, Cloud and Limits",
@@ -118,6 +138,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Latest Mac version read: 3.9.1, released on 19 December 2026.",
           "Prices: Free; Pro $8.49 per month, $84.99 per year or $249.99 once; Enterprise on request.",
           "Source code: PromptQuorum found no public source repository for the main apps."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review rests on the maker’s website, documentation, policies and changelog."
+          }
         ]
       },
       "getIt": {
@@ -161,6 +187,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Requirements on the download page: macOS 14 or later, Windows 10 or later, Linux with Wayland and systemd, Android 13 or later; check the App Store listing for the iOS minimum. The maker says offline models run well only on Apple silicon Macs and Intel Macs work best with cloud models."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Superwhisper",
+        "content": [
+          "**Steps for Mac, from the [quickstart](https://superwhisper.com/docs/get-started/quickstart); Windows is similar.**"
+        ],
+        "numberedItems": [
+          "Download the app for Apple silicon or Intel from superwhisper.com and drag it into Applications.",
+          "Allow Microphone and Accessibility access; system audio is only needed for meetings.",
+          "Say a few words to check the microphone and pick a push-to-talk key (Right ⌘ is the default).",
+          "The first mode uses cloud models: to stay local, pick a local voice model in the mode.",
+          "Hold the key, speak, let go: the text is pasted at your cursor."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -229,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Platform": "Windows",
             "Requirement": "Windows 10+; x64 and ARM64",
-            "Version read": "1.8.2"
+            "Version read": "1.8.3"
           },
           {
             "Platform": "Linux",
@@ -244,8 +284,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Platform": "Android",
             "Requirement": "Android 13+",
-            "Version read": "0.7.0"
+            "Version read": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Mac:** macOS 14 or later; the maker says offline models run really well only on Apple silicon.",
+          "**Windows:** 10 or 11, x64 or ARM64; no GPU required, but without Vulkan some local models fall back to the much slower CPU ([docs](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM:** Parakeet Multilanguage is the local option.",
+          "**Phones and Linux:** iOS 18 or later per the download page, Android 13 or later, Linux with Wayland and systemd."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Voice Models",
+        "columns": [
+          "Model",
+          "Size",
+          "Plan"
+        ],
+        "rows": [
+          {
+            "Model": "Whisper Small",
+            "Size": "500 MB",
+            "Plan": "Free"
+          },
+          {
+            "Model": "Whisper Large v3 Turbo",
+            "Size": "1.6 GB",
+            "Plan": "Free"
+          },
+          {
+            "Model": "Parakeet (English)",
+            "Size": "476 MB",
+            "Plan": "Pro"
+          },
+          {
+            "Model": "Parakeet Multilanguage (24)",
+            "Size": "494 MB",
+            "Plan": "Pro"
+          },
+          {
+            "Model": "Cohere Transcribe (14)",
+            "Size": "1.3 GB",
+            "Plan": "Pro"
+          }
+        ],
+        "note": "Sizes and plans from the [voice model docs](https://superwhisper.com/docs/models/voice). Whisper models cover 100+ languages in their multilingual versions."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Reply in Slack or Gmail.** Hold the key and speak; a mode sets tone and format.",
+          "**Transcribe a recording (Pro).** Choose Transcribe File in the menu; the active mode is applied ([docs](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**Talk to a coding agent.** The maker names Cursor, Claude Code and Codex."
         ]
       },
       "pricing": {
@@ -288,11 +384,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "According to the maker, students get 40% off Pro, refunds are available within 14 days of the latest charge, and the Pro trial covers 3,000 words. App Store and Google Play purchases are refunded through those stores, per the refund policy."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Assuming the first mode is offline.** The quickstart says setup creates a Message mode with cloud models.",
+          "**Leaving the language on Automatic.** The [docs](https://superwhisper.com/docs/common-issues/language-detection) say non-English speech can then come out in English; set a fixed language.",
+          "**Long vocabulary lists.** They can cause invented words; keep them short and leave silence removal on ([docs](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**Switching windows before the paste.** The text field must be active when dictation ends ([docs](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Local, Cloud and Limits",
         "content": [
-          "**Local models keep audio on the device; cloud models send data for processing, according to the maker's privacy policy.** PromptQuorum did not inspect network traffic."
+          "**Local models keep audio on the device; cloud models send data for processing, according to the maker's privacy policy.**"
         ],
         "items": [
           "The policy says that with a local model, audio and transcripts never leave the device.",
@@ -369,7 +475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Superwhisper suits people who want one dictation app across Mac, Windows, Linux and phones, with a free plan and, according to the maker, the option to keep speech on the device.",
-          "The reservations: PromptQuorum found no public source repository, cloud models and many AI steps need the internet, the apps have separate version numbers and features, and PromptQuorum did not test speed or accuracy."
+          "The reservations: PromptQuorum found no public source repository, cloud models and many AI steps need the internet, and the apps have separate version numbers and features."
         ]
       },
       "sources": {
@@ -395,9 +501,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "one dictation app on five platforms that can keep speech on the device",
+      "fact": "Superwhisper offers Mac, Windows, Linux, iOS and Android apps, and according to the maker local voice models keep audio on the device.",
+      "sourceUrl": "https://superwhisper.com/docs/get-started/introduction",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -405,11 +517,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-de.webp",
-    "title": "Superwhisper Test: Diktat mit lokalen und Cloud-Modellen",
-    "seoTitle": "Superwhisper Test: Diktat, lokale und Cloud-Modelle",
-    "intro": "Superwhisper ist eine Diktier-App für Mac, Windows, Linux, iPhone und Android, die Ihre Sprache in die gerade genutzte App tippt. Laut Hersteller kann sie Sprachmodelle auf dem Gerät ausführen und bietet zusätzlich Cloud-Modelle. Der Test behandelt Plattformen, Preise und was lokal bleibt oder online geht.",
-    "metaDescription": "Superwhisper: Diktier-App für Mac, Windows, Linux, iOS und Android mit lokalen und Cloud-Modellen. Gratis-Tarif, Pro ab 8,49 $/Monat. Quellen geprüft.",
-    "twitterDescription": "Superwhisper im Test: Diktat auf fünf Plattformen mit lokalen oder Cloud-Modellen, Gratis-Tarif und Pro. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Superwhisper Review: Lokales Diktat auf fünf Plattformen",
+    "seoTitle": "Superwhisper Review: Lokales Diktat auf fünf Plattformen",
+    "intro": "Superwhisper ist eine Diktier-App für Mac, Windows, Linux, iPhone und Android, die Ihre Sprache in die gerade genutzte App tippt. Laut Hersteller kann sie Sprachmodelle auf dem Gerät ausführen und bietet zusätzlich Cloud-Modelle. Diese Rezension behandelt Plattformen, Preise und was lokal bleibt oder online geht.",
+    "metaDescription": "Superwhisper diktiert in Ihre Apps auf Mac, Windows, Linux, iPhone und Android, mit Sprachmodellen, die auf dem Gerät laufen können. Gratisplan.",
+    "twitterDescription": "Superwhisper: eine Diktier-App für fünf Plattformen, mit lokalen oder Cloud-Modellen und Gratisplan.",
     "audience": "Menschen, die auf Mac, Windows, Linux oder dem Handy diktieren und wissen wollen, welche Superwhisper-Optionen auf dem Gerät laufen, welche online gehen und was die Tarife kosten.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -424,11 +536,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper ist eine Diktier-App für Mac, Windows, Linux, iPhone und Android, die Sprache in Text in der gerade genutzten App umwandelt.** Laut Hersteller kann sie Spracherkennungs- und Sprachmodelle auf Ihrem Gerät ausführen und bietet außerdem Cloud-Modelle; laut Datenschutzerklärung des Herstellers entscheidet das gewählte Modell, was Ihr Gerät verlässt. Der Test beruht auf Website, Richtlinien, Changelog und Store-Eintrag des Herstellers, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**Superwhisper bringt eine Diktier-App auf Mac, Windows, Linux, iPhone und Android, und laut Hersteller halten die lokalen Sprachmodelle Ihr Audio auf dem Gerät.** Daneben gibt es Cloud-Modelle; laut Datenschutzerklärung entscheidet das gewählte Modell, was das Gerät verlässt.",
     "quickAnswerTop": {
       "de": {
         "question": "Sendet Superwhisper mein Audio in die Cloud?",
-        "answer": "Das hängt vom gewählten Modell ab. Laut Datenschutzerklärung verlassen Audio und Transkripte bei einem lokalen Modell das Gerät nie, während Cloud-Modelle Audio, Transkript und jeden Prompt zur Verarbeitung senden.",
+        "answer": "Eine App deckt fünf Plattformen ab, und was das Gerät verlässt, hängt vom gewählten Modell ab. Laut Datenschutzerklärung verlassen Audio und Transkripte bei einem lokalen Modell das Gerät nie; Cloud-Modelle senden Audio, Transkript und Prompt zur Verarbeitung.",
         "bullets": [
           "Gratis-Tarif: unbegrenzte Nutzung von Whisper-Modellen laut Preisabschnitt; Pro ergänzt Cloud-Modelle, Meetings und Dateitranskription.",
           "Pro kostet 8,49 $ pro Monat, 84,99 $ pro Jahr oder einmalig 249,99 $, laut Preis-Markup des Herstellers.",
@@ -447,6 +559,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Superwhisper einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -459,8 +575,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Lokale Sprachmodelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Tarife und Preise",
         "anchor": "plans"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Lokal, Cloud und Grenzen",
@@ -508,6 +640,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Gelesene aktuelle Mac-Version: 3.9.1, veröffentlicht am 19. Dezember 2026.",
           "Preise: Gratis; Pro 8,49 $ pro Monat, 84,99 $ pro Jahr oder einmalig 249,99 $; Enterprise auf Anfrage.",
           "Quellcode: PromptQuorum fand kein öffentliches Quellcode-Repository für die Haupt-Apps."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst getestet: Diese Rezension stützt sich auf Website, Dokumentation, Richtlinien und Changelog des Herstellers."
+          }
         ]
       },
       "getIt": {
@@ -551,6 +689,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Anforderungen laut Download-Seite: macOS 14 oder neuer, Windows 10 oder neuer, Linux mit Wayland und systemd, Android 13 oder neuer; das iOS-Minimum steht im App-Store-Eintrag. Laut Hersteller laufen Offline-Modelle nur auf Apple-Silicon-Macs gut, Intel-Macs funktionieren am besten mit Cloud-Modellen."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Superwhisper einrichten",
+        "content": [
+          "**Schritte für den Mac laut [Schnellstart](https://superwhisper.com/docs/get-started/quickstart); unter Windows ähnlich.**"
+        ],
+        "numberedItems": [
+          "App für Apple Silicon oder Intel von superwhisper.com laden und in Programme ziehen.",
+          "Mikrofon und Bedienungshilfen erlauben; Systemaudio ist nur für Meetings nötig.",
+          "Mit ein paar Wörtern das Mikrofon prüfen und eine Taste zum Halten wählen (Standard: rechte ⌘).",
+          "Der erste Modus nutzt Cloud-Modelle: Für lokalen Betrieb im Modus ein lokales Sprachmodell wählen.",
+          "Taste halten, sprechen, loslassen: Der Text wird an der Cursorposition eingefügt."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -619,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plattform": "Windows",
             "Voraussetzung": "Windows 10+; x64 und ARM64",
-            "Gelesene Version": "1.8.2"
+            "Gelesene Version": "1.8.3"
           },
           {
             "Plattform": "Linux",
@@ -634,8 +786,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plattform": "Android",
             "Voraussetzung": "Android 13+",
-            "Gelesene Version": "0.7.0"
+            "Gelesene Version": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Mac:** macOS 14 oder neuer; laut Hersteller laufen Offline-Modelle nur auf Apple Silicon richtig gut.",
+          "**Windows:** 10 oder 11, x64 oder ARM64; keine GPU nötig, ohne Vulkan weichen manche lokalen Modelle auf die deutlich langsamere CPU aus ([Doku](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM:** Lokal steht Parakeet Multilanguage zur Verfügung.",
+          "**Handy und Linux:** iOS 18 oder neuer laut Download-Seite, Android 13 oder neuer, Linux mit Wayland und systemd."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale Sprachmodelle",
+        "columns": [
+          "Modell",
+          "Größe",
+          "Tarif"
+        ],
+        "rows": [
+          {
+            "Modell": "Whisper Small",
+            "Größe": "500 MB",
+            "Tarif": "Kostenlos"
+          },
+          {
+            "Modell": "Whisper Large v3 Turbo",
+            "Größe": "1,6 GB",
+            "Tarif": "Kostenlos"
+          },
+          {
+            "Modell": "Parakeet (Englisch)",
+            "Größe": "476 MB",
+            "Tarif": "Pro"
+          },
+          {
+            "Modell": "Parakeet Multilanguage (24)",
+            "Größe": "494 MB",
+            "Tarif": "Pro"
+          },
+          {
+            "Modell": "Cohere Transcribe (14)",
+            "Größe": "1,3 GB",
+            "Tarif": "Pro"
+          }
+        ],
+        "note": "Größen und Tarife aus der [Modell-Doku](https://superwhisper.com/docs/models/voice). Die mehrsprachigen Whisper-Modelle decken über 100 Sprachen ab."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**In Slack oder Gmail antworten.** Taste halten und sprechen; ein Modus legt Ton und Format fest.",
+          "**Aufnahme transkribieren (Pro).** Im Menü „Transcribe File“ wählen; der aktive Modus wird angewendet ([Doku](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**Mit einem Coding-Agenten sprechen.** Der Hersteller nennt Cursor, Claude Code und Codex."
         ]
       },
       "pricing": {
@@ -678,11 +886,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Laut Hersteller erhalten Studierende 40 % Rabatt auf Pro, Rückerstattungen sind binnen 14 Tagen nach der letzten Abbuchung möglich, und die Pro-Testphase umfasst 3.000 Wörter. Käufe über App Store und Google Play werden laut Rückerstattungsrichtlinie über diese Stores erstattet."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Den ersten Modus für offline halten.** Laut Schnellstart legt die Einrichtung einen Message-Modus mit Cloud-Modellen an.",
+          "**Sprache auf „Automatic“ lassen.** Laut [Doku](https://superwhisper.com/docs/common-issues/language-detection) kann nicht-englische Sprache dann auf Englisch erscheinen; feste Sprache wählen.",
+          "**Lange Wortlisten im Vokabular.** Sie können erfundene Wörter auslösen; kurz halten und Stilleentfernung eingeschaltet lassen ([Doku](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**Vor dem Einfügen das Fenster wechseln.** Das Textfeld muss am Ende des Diktats aktiv sein ([Doku](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Lokal, Cloud und Grenzen",
         "content": [
-          "**Lokale Modelle halten das Audio auf dem Gerät; Cloud-Modelle senden Daten zur Verarbeitung, laut Datenschutzerklärung des Herstellers.** PromptQuorum hat den Netzwerkverkehr nicht geprüft."
+          "**Lokale Modelle halten das Audio auf dem Gerät; Cloud-Modelle senden Daten zur Verarbeitung, laut Datenschutzerklärung des Herstellers.**"
         ],
         "items": [
           "Laut Erklärung verlassen Audio und Transkripte bei einem lokalen Modell das Gerät nie.",
@@ -759,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Superwhisper eignet sich für Menschen, die eine Diktier-App für Mac, Windows, Linux und Handy wollen, mit Gratis-Tarif und, laut Hersteller, der Option, Sprache auf dem Gerät zu halten.",
-          "Die Vorbehalte: PromptQuorum fand kein öffentliches Quellcode-Repository, Cloud-Modelle und viele KI-Schritte brauchen Internet, die Apps haben eigene Versionsnummern und Funktionen, und PromptQuorum hat weder Tempo noch Genauigkeit getestet."
+          "Die Vorbehalte: PromptQuorum fand kein öffentliches Quellcode-Repository, Cloud-Modelle und viele KI-Schritte brauchen Internet, die Apps haben eigene Versionsnummern und Funktionen."
         ]
       },
       "sources": {
@@ -787,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -795,11 +1013,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-es.webp",
-    "title": "Reseña de Superwhisper: dictado con modelos locales y en la nube",
-    "seoTitle": "Reseña de Superwhisper: dictado, modelos locales y nube",
+    "title": "Superwhisper Review: dictado local en cinco plataformas",
+    "seoTitle": "Superwhisper Review: dictado local en cinco plataformas",
     "intro": "Superwhisper es una app de dictado para Mac, Windows, Linux, iPhone y Android que escribe tu voz en la app que estás usando. Según el desarrollador, puede ejecutar modelos de voz en el dispositivo y también ofrece modelos en la nube. Esta reseña cubre plataformas, precios y qué se queda en local o sale a internet.",
-    "metaDescription": "Superwhisper: app de dictado para Mac, Windows, Linux, iOS y Android con modelos locales y en la nube. Plan gratis, Pro desde 8,49 $/mes. Fuentes revisadas.",
-    "twitterDescription": "Reseña de Superwhisper: dictado en cinco plataformas con modelos locales o en la nube, plan gratis y Pro. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Superwhisper dicta en tus apps en Mac, Windows, Linux, iPhone y Android, con modelos de voz que pueden ejecutarse en tu equipo. Plan gratuito.",
+    "twitterDescription": "Superwhisper: una app de dictado en cinco plataformas, con modelos locales o en la nube y plan gratuito.",
     "audience": "Personas que dictan en Mac, Windows, Linux o el móvil y quieren saber qué opciones de Superwhisper se ejecutan en el dispositivo, cuáles salen a internet y cuánto cuestan los planes.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -814,11 +1032,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper es una app de dictado para Mac, Windows, Linux, iPhone y Android que convierte la voz en texto en la app que estás usando.** Según el desarrollador, puede ejecutar modelos de voz y de lenguaje en tu dispositivo y también ofrece modelos en la nube; según la política de privacidad del desarrollador, el modelo que elijas decide qué sale de tu dispositivo. Esta reseña se basa en el sitio web, las políticas, el registro de cambios y la ficha de la tienda del desarrollador, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Superwhisper lleva una misma app de dictado a Mac, Windows, Linux, iPhone y Android, y según el desarrollador sus modelos de voz locales mantienen tu audio en el dispositivo.** También ofrece modelos en la nube; según la política de privacidad, el modelo elegido decide qué sale del dispositivo.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Superwhisper envía mi audio a la nube?",
-        "answer": "Depende del modelo que elijas. Según la política de privacidad, con un modelo local el audio y las transcripciones nunca salen del dispositivo, mientras que los modelos en la nube envían audio, transcripción y cualquier prompt para procesarlos.",
+        "answer": "Una app cubre cinco plataformas, y lo que sale del dispositivo depende del modelo que elijas. La política de privacidad dice que con un modelo local el audio y las transcripciones nunca salen del dispositivo; los modelos en la nube envían audio, transcripción y prompt para procesarlos.",
         "bullets": [
           "Plan gratis: uso ilimitado de modelos Whisper, según la sección de precios; Pro añade modelos en la nube, reuniones y transcripción de archivos.",
           "Pro cuesta 8,49 $ al mes, 84,99 $ al año o 249,99 $ una vez, según el marcado de precios del desarrollador.",
@@ -837,6 +1055,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Superwhisper",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -849,8 +1071,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modelos de voz locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Planes y precios",
         "anchor": "plans"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Local, nube y límites",
@@ -898,6 +1136,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Última versión de Mac consultada: 3.9.1, publicada el 19 de diciembre de 2026.",
           "Precios: gratis; Pro 8,49 $ al mes, 84,99 $ al año o 249,99 $ una vez; Enterprise bajo consulta.",
           "Código fuente: PromptQuorum no encontró un repositorio público con el código de las apps principales."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "No probado en la práctica: esta reseña se basa en la web, la documentación, las políticas y el registro de cambios del desarrollador."
+          }
         ]
       },
       "getIt": {
@@ -941,6 +1185,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Requisitos de la página de descarga: macOS 14 o posterior, Windows 10 o posterior, Linux con Wayland y systemd, Android 13 o posterior; el mínimo de iOS figura en la ficha del App Store. El desarrollador dice que los modelos sin conexión solo rinden bien en Mac con Apple Silicon y que los Mac Intel funcionan mejor con modelos en la nube."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Superwhisper",
+        "content": [
+          "**Pasos para Mac según la [guía de inicio](https://superwhisper.com/docs/get-started/quickstart); en Windows es parecido.**"
+        ],
+        "numberedItems": [
+          "Descarga de superwhisper.com la versión para Apple silicon o Intel y arrástrala a Aplicaciones.",
+          "Permite micrófono y accesibilidad; el audio del sistema solo hace falta para reuniones.",
+          "Prueba el micrófono y elige una tecla para mantener pulsada (⌘ derecha por defecto).",
+          "El primer modo usa modelos en la nube: para quedarte en local, elige un modelo de voz local.",
+          "Mantén la tecla, habla y suelta: el texto se pega en el cursor."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1009,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plataforma": "Windows",
             "Requisito": "Windows 10+; x64 y ARM64",
-            "Versión consultada": "1.8.2"
+            "Versión consultada": "1.8.3"
           },
           {
             "Plataforma": "Linux",
@@ -1024,8 +1282,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plataforma": "Android",
             "Requisito": "Android 13+",
-            "Versión consultada": "0.7.0"
+            "Versión consultada": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Mac:** macOS 14 o posterior; según el desarrollador, los modelos sin conexión solo rinden bien en Apple silicon.",
+          "**Windows:** 10 u 11, x64 o ARM64; no exige GPU, pero sin Vulkan algunos modelos locales pasan a la CPU, mucho más lenta ([docs](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM:** la opción local es Parakeet Multilanguage.",
+          "**Móviles y Linux:** iOS 18 o posterior según la página de descarga, Android 13 o posterior, Linux con Wayland y systemd."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos de voz locales",
+        "columns": [
+          "Modelo",
+          "Tamaño",
+          "Plan"
+        ],
+        "rows": [
+          {
+            "Modelo": "Whisper Small",
+            "Tamaño": "500 MB",
+            "Plan": "Gratis"
+          },
+          {
+            "Modelo": "Whisper Large v3 Turbo",
+            "Tamaño": "1,6 GB",
+            "Plan": "Gratis"
+          },
+          {
+            "Modelo": "Parakeet (inglés)",
+            "Tamaño": "476 MB",
+            "Plan": "Pro"
+          },
+          {
+            "Modelo": "Parakeet Multilanguage (24)",
+            "Tamaño": "494 MB",
+            "Plan": "Pro"
+          },
+          {
+            "Modelo": "Cohere Transcribe (14)",
+            "Tamaño": "1,3 GB",
+            "Plan": "Pro"
+          }
+        ],
+        "note": "Tamaños y planes según la [documentación de modelos](https://superwhisper.com/docs/models/voice). Los Whisper multilingües cubren más de 100 idiomas."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Responder en Slack o Gmail.** Mantén la tecla y habla; un modo fija el tono y el formato.",
+          "**Transcribir una grabación (Pro).** Elige Transcribe File en el menú; se aplica el modo activo ([docs](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**Hablar con un agente de programación.** El desarrollador cita Cursor, Claude Code y Codex."
         ]
       },
       "pricing": {
@@ -1068,11 +1382,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Según el desarrollador, los estudiantes tienen un 40 % de descuento en Pro, hay reembolsos dentro de los 14 días posteriores al último cargo y la prueba Pro cubre 3000 palabras. Las compras en App Store y Google Play se reembolsan a través de esas tiendas, según la política de reembolsos. Los precios en tu país pueden variar según impuestos locales."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Dar por hecho que el primer modo es sin conexión.** La guía dice que la instalación crea un modo Message con modelos en la nube.",
+          "**Dejar el idioma en Automatic.** Según la [documentación](https://superwhisper.com/docs/common-issues/language-detection), el habla no inglesa puede salir en inglés; fija el idioma.",
+          "**Vocabulario demasiado largo.** Puede provocar palabras inventadas; mantenlo corto y deja activa la eliminación de silencios ([docs](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**Cambiar de ventana antes de pegar.** El campo de texto debe estar activo al terminar el dictado ([docs](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Local, nube y límites",
         "content": [
-          "**Los modelos locales mantienen el audio en el dispositivo; los modelos en la nube envían datos para procesarlos, según la política de privacidad del desarrollador.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Los modelos locales mantienen el audio en el dispositivo; los modelos en la nube envían datos para procesarlos, según la política de privacidad del desarrollador.**"
         ],
         "items": [
           "La política dice que, con un modelo local, el audio y las transcripciones nunca salen del dispositivo.",
@@ -1149,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Superwhisper encaja con quien quiere una sola app de dictado para Mac, Windows, Linux y móvil, con plan gratis y, según el desarrollador, la opción de mantener la voz en el dispositivo.",
-          "Las reservas: PromptQuorum no encontró un repositorio público del código, los modelos en la nube y muchos pasos con IA necesitan internet, las apps tienen números de versión y funciones distintos, y PromptQuorum no probó la velocidad ni la precisión."
+          "Las reservas: PromptQuorum no encontró un repositorio público del código, los modelos en la nube y muchos pasos con IA necesitan internet, las apps tienen números de versión y funciones distintos."
         ]
       },
       "sources": {
@@ -1177,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1185,11 +1509,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-fr.webp",
-    "title": "Test de Superwhisper : dictée avec modèles locaux et cloud",
-    "seoTitle": "Test de Superwhisper : dictée, modèles locaux et cloud",
-    "intro": "Superwhisper est une appli de dictée pour Mac, Windows, Linux, iPhone et Android qui saisit votre voix dans l’appli que vous utilisez. Selon l’éditeur, elle peut exécuter des modèles vocaux sur l’appareil et propose aussi des modèles cloud. Ce test couvre les plateformes, les prix et ce qui reste en local ou passe en ligne.",
-    "metaDescription": "Superwhisper : appli de dictée pour Mac, Windows, Linux, iOS et Android, modèles locaux et cloud. Offre gratuite, Pro dès 8,49 $/mois. Sources vérifiées.",
-    "twitterDescription": "Test de Superwhisper : dictée sur cinq plateformes avec modèles locaux ou cloud, offre gratuite et Pro. Sources vérifiées, non testé en pratique.",
+    "title": "Superwhisper Review : dictée locale, aussi en français",
+    "seoTitle": "Superwhisper Review : dictée locale, aussi en français",
+    "intro": "Superwhisper est une appli de dictée pour Mac, Windows, Linux, iPhone et Android qui saisit votre voix dans l’appli que vous utilisez. Selon l’éditeur, elle peut exécuter des modèles vocaux sur l’appareil et propose aussi des modèles cloud. Cet avis couvre les plateformes, les prix et ce qui reste en local ou passe en ligne.",
+    "metaDescription": "Superwhisper dicte dans vos applis sur Mac, Windows, Linux, iPhone et Android, en français aussi, avec des modèles vocaux locaux. Offre gratuite.",
+    "twitterDescription": "Superwhisper : une appli de dictée sur cinq plateformes, modèles locaux ou cloud et offre gratuite.",
     "audience": "Les personnes qui dictent sur Mac, Windows, Linux ou mobile et veulent savoir quelles options de Superwhisper tournent sur l’appareil, lesquelles passent en ligne et ce que coûtent les offres.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1204,11 +1528,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper est une appli de dictée pour Mac, Windows, Linux, iPhone et Android qui transforme la voix en texte dans l’appli que vous utilisez.** Selon l’éditeur, elle peut exécuter des modèles vocaux et de langage sur votre appareil et propose aussi des modèles cloud ; selon la politique de confidentialité de l’éditeur, le modèle choisi détermine ce qui quitte votre appareil. Ce test repose sur le site, les politiques, le journal des modifications et la fiche de store de l’éditeur, pas sur un test pratique.",
+    "leadAnswerBlock": "**Superwhisper réunit une même appli de dictée sur Mac, Windows, Linux, iPhone et Android, et selon l’éditeur ses modèles vocaux locaux gardent votre audio sur l’appareil, y compris en français.** Des modèles cloud sont aussi proposés ; selon la politique de confidentialité, le modèle choisi détermine ce qui quitte l’appareil.",
     "quickAnswerTop": {
       "fr": {
         "question": "Superwhisper envoie-t-il mon audio dans le cloud ?",
-        "answer": "Cela dépend du modèle choisi. Selon la politique de confidentialité, avec un modèle local l’audio et les transcriptions ne quittent jamais l’appareil, tandis que les modèles cloud envoient audio, transcription et tout prompt pour traitement.",
+        "answer": "Une appli couvre cinq plateformes, et ce qui quitte l’appareil dépend du modèle choisi. Selon la politique de confidentialité, avec un modèle local l’audio et les transcriptions ne quittent jamais l’appareil ; les modèles cloud envoient audio, transcription et consigne pour traitement.",
         "bullets": [
           "Offre gratuite : usage illimité des modèles Whisper, selon la section tarifs ; Pro ajoute modèles cloud, réunions et transcription de fichiers.",
           "Pro coûte 8,49 $ par mois, 84,99 $ par an ou 249,99 $ en une fois, d’après le balisage de prix de l’éditeur.",
@@ -1227,6 +1551,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Superwhisper",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1239,8 +1567,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modèles vocaux locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Offres et prix",
         "anchor": "plans"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Local, cloud et limites",
@@ -1288,6 +1632,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Dernière version Mac consultée : 3.9.1, publiée le 19 décembre 2026.",
           "Prix : gratuit ; Pro 8,49 $ par mois, 84,99 $ par an ou 249,99 $ en une fois ; Enterprise sur demande.",
           "Code source : PromptQuorum n’a trouvé aucun dépôt public du code des applis principales."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non testé en conditions réelles : cet avis s’appuie sur le site, la documentation, les politiques et le journal des versions de l’éditeur."
+          }
         ]
       },
       "getIt": {
@@ -1331,6 +1681,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Prérequis de la page de téléchargement : macOS 14 ou plus récent, Windows 10 ou plus récent, Linux avec Wayland et systemd, Android 13 ou plus récent ; le minimum iOS figure sur la fiche App Store. L’éditeur indique que les modèles hors ligne ne tournent bien que sur les Mac Apple Silicon et que les Mac Intel fonctionnent mieux avec les modèles cloud."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Superwhisper",
+        "content": [
+          "**Étapes pour Mac selon le [guide de démarrage](https://superwhisper.com/docs/get-started/quickstart) ; Windows est similaire.**"
+        ],
+        "numberedItems": [
+          "Téléchargez la version Apple silicon ou Intel sur superwhisper.com et glissez-la dans Applications.",
+          "Autorisez le micro et l’accessibilité ; l’audio système ne sert qu’aux réunions.",
+          "Testez le micro et choisissez une touche à maintenir (⌘ droite par défaut).",
+          "Le premier mode utilise des modèles cloud : pour rester en local, choisissez un modèle vocal local, réglé sur le français.",
+          "Maintenez la touche, parlez, relâchez : le texte est collé au curseur."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1399,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plateforme": "Windows",
             "Prérequis": "Windows 10+ ; x64 et ARM64",
-            "Version consultée": "1.8.2"
+            "Version consultée": "1.8.3"
           },
           {
             "Plateforme": "Linux",
@@ -1414,8 +1778,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plateforme": "Android",
             "Prérequis": "Android 13+",
-            "Version consultée": "0.7.0"
+            "Version consultée": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Mac :** macOS 14 ou plus ; selon l’éditeur, les modèles hors ligne ne tournent vraiment bien que sur Apple silicon.",
+          "**Windows :** 10 ou 11, x64 ou ARM64 ; GPU facultatif, mais sans Vulkan certains modèles locaux passent sur le processeur, bien plus lent ([docs](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM :** Parakeet Multilanguage est l’option locale.",
+          "**Téléphones et Linux :** iOS 18 ou plus selon la page de téléchargement, Android 13 ou plus, Linux avec Wayland et systemd."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles vocaux locaux",
+        "columns": [
+          "Modèle",
+          "Taille",
+          "Offre"
+        ],
+        "rows": [
+          {
+            "Modèle": "Whisper Small",
+            "Taille": "500 Mo",
+            "Offre": "Gratuit"
+          },
+          {
+            "Modèle": "Whisper Large v3 Turbo",
+            "Taille": "1,6 Go",
+            "Offre": "Gratuit"
+          },
+          {
+            "Modèle": "Parakeet (anglais)",
+            "Taille": "476 Mo",
+            "Offre": "Pro"
+          },
+          {
+            "Modèle": "Parakeet Multilanguage (24)",
+            "Taille": "494 Mo",
+            "Offre": "Pro"
+          },
+          {
+            "Modèle": "Cohere Transcribe (14)",
+            "Taille": "1,3 Go",
+            "Offre": "Pro"
+          }
+        ],
+        "note": "Tailles et offres d’après la [documentation des modèles](https://superwhisper.com/docs/models/voice). Les Whisper multilingues couvrent plus de 100 langues, dont le français."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Répondre dans Slack ou Gmail.** Maintenez la touche et parlez ; un mode règle le ton et la mise en forme.",
+          "**Transcrire un enregistrement (Pro).** Choisissez Transcribe File dans le menu ; le mode actif s’applique ([docs](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**Parler à un agent de code.** L’éditeur cite Cursor, Claude Code et Codex."
         ]
       },
       "pricing": {
@@ -1458,11 +1878,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Selon l’éditeur, les étudiants bénéficient de 40 % de remise sur Pro, les remboursements sont possibles dans les 14 jours suivant le dernier prélèvement et l’essai Pro couvre 3 000 mots. Les achats via l’App Store et Google Play sont remboursés par ces stores, selon la politique de remboursement. Prix en dollars US ; les prix en France peuvent varier."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Croire que le premier mode est hors ligne.** Le guide indique que l’installation crée un mode Message avec des modèles cloud.",
+          "**Laisser la langue sur Automatic.** Selon la [documentation](https://superwhisper.com/docs/common-issues/language-detection), du français peut alors sortir en anglais ; fixez la langue.",
+          "**Un vocabulaire trop long.** Il peut provoquer des mots inventés ; gardez-le court et laissez la suppression des silences activée ([docs](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**Changer de fenêtre avant le collage.** Le champ de texte doit être actif à la fin de la dictée ([docs](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Local, cloud et limites",
         "content": [
-          "**Les modèles locaux gardent l’audio sur l’appareil ; les modèles cloud envoient des données pour traitement, selon la politique de confidentialité de l’éditeur.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Les modèles locaux gardent l’audio sur l’appareil ; les modèles cloud envoient des données pour traitement, selon la politique de confidentialité de l’éditeur.**"
         ],
         "items": [
           "La politique indique qu’avec un modèle local, l’audio et les transcriptions ne quittent jamais l’appareil.",
@@ -1539,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Superwhisper convient à ceux qui veulent une seule appli de dictée pour Mac, Windows, Linux et mobile, avec une offre gratuite et, selon l’éditeur, la possibilité de garder la voix sur l’appareil.",
-          "Les réserves : PromptQuorum n’a trouvé aucun dépôt public du code, les modèles cloud et de nombreuses étapes d’IA exigent Internet, les applis ont des numéros de version et des fonctions distincts, et PromptQuorum n’a testé ni la vitesse ni la précision."
+          "Les réserves : PromptQuorum n’a trouvé aucun dépôt public du code, les modèles cloud et de nombreuses étapes d’IA exigent Internet, les applis ont des numéros de version et des fonctions distincts."
         ]
       },
       "sources": {
@@ -1567,7 +1997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1575,11 +2005,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-ja.webp",
-    "title": "Superwhisperレビュー：ローカルとクラウドのモデルで音声入力",
-    "seoTitle": "Superwhisperレビュー：ローカル／クラウド音声入力",
+    "title": "Superwhisperレビュー：日本語対応の音声入力",
+    "seoTitle": "Superwhisperレビュー：日本語対応の音声入力",
     "intro": "Superwhisperは、Mac、Windows、Linux、iPhone、Android向けの音声入力アプリで、話した内容を使用中のアプリに入力します。開発元によると、デバイス上で音声モデルを実行でき、クラウドモデルも提供しています。このレビューでは、対応環境、価格、ローカルに残るものとオンラインに送られるものを整理します。",
-    "metaDescription": "Superwhisperは、Mac・Windows・Linux・iOS・Android向けの音声入力アプリ。ローカルとクラウドのモデルに対応。無料プランあり、Proは月8.49ドルから。出典確認済み。",
-    "twitterDescription": "Superwhisperレビュー：5つの環境で使える音声入力。ローカル／クラウドのモデル、無料プラン、Proプラン。出典確認済み、実機テストなし。",
+    "metaDescription": "SuperwhisperはMac、Windows、Linux、iPhone、Androidで使える音声入力アプリ。端末内で動く音声モデルと日本語に対応し、無料プランもあります。",
+    "twitterDescription": "Superwhisper：5つの環境で使える音声入力。ローカルとクラウドのモデル、無料プランあり。",
     "audience": "Mac、Windows、Linux、スマートフォンで音声入力を使い、Superwhisperのどの機能がデバイス上で動き、どれがオンラインに送られ、各プランがいくらかを知りたい方向けです。",
     "readTime": "読了6分",
     "educationalLevel": "Intermediate",
@@ -1594,11 +2024,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisperは、Mac、Windows、Linux、iPhone、Android向けの音声入力アプリで、話した内容を使用中のアプリ上でテキストにします。** 開発元によると、音声モデルと言語モデルをデバイス上で実行でき、クラウドモデルも提供しています。プライバシーポリシーによると、どのモデルを選ぶかで、デバイスの外に出るデータが決まります。このレビューは開発元のサイト、ポリシー、変更履歴、ストア掲載情報に基づくもので、実機テストは行っていません。",
+    "leadAnswerBlock": "**Superwhisperは1つの音声入力アプリをMac、Windows、Linux、iPhone、Androidで使え、開発元によればローカル音声モデルなら音声は端末内に残り、日本語にも対応します。** クラウドモデルもあり、プライバシーポリシーによれば、端末の外に出るものは選ぶモデルで決まります。",
     "quickAnswerTop": {
       "ja": {
         "question": "Superwhisperは音声をクラウドに送りますか。",
-        "answer": "選ぶモデルによります。プライバシーポリシーによると、ローカルモデルでは音声と文字起こしがデバイスの外に出ることはなく、クラウドモデルでは音声、文字起こし、プロンプトが処理のために送信されます。",
+        "answer": "5つの環境に対応し、端末の外に出る内容は選ぶモデル次第です。プライバシーポリシーによれば、ローカルモデルでは音声と文字起こしは端末から出ず、クラウドモデルでは音声・文字起こし・プロンプトが処理のために送信されます。",
         "bullets": [
           "無料プラン：料金セクションによるとWhisperモデルを無制限に利用可能。Proでクラウドモデル、ミーティング、ファイル文字起こしが加わります。",
           "Proは月額8.49ドル、年額84.99ドル、買い切り249.99ドル（開発元の価格マークアップによる）。",
@@ -1617,6 +2047,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Superwhisperの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1629,8 +2063,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "必要な環境",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカル音声モデル",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "プランと価格",
         "anchor": "plans"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "ローカル・クラウドと限界",
@@ -1678,6 +2128,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "確認したMac版の最新バージョン：3.9.1（2026年12月19日公開）。",
           "価格：無料、Proは月額8.49ドル・年額84.99ドル・買い切り249.99ドル、Enterpriseは要問い合わせ。",
           "ソースコード：PromptQuorumは主要アプリの公開ソースリポジトリを確認できませんでした。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機では試していません。本レビューは開発元の公式サイト、ドキュメント、ポリシー、更新履歴に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1721,6 +2177,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "ダウンロードページ記載の要件：macOS 14以降、Windows 10以降、WaylandとsystemdのLinux、Android 13以降。iOSの最低バージョンはApp Storeの掲載情報を確認してください。開発元によると、オフラインモデルが快適に動くのはApple SiliconのMacのみで、IntelのMacではクラウドモデルが適しています。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Superwhisperの導入手順",
+        "content": [
+          "**[クイックスタート](https://superwhisper.com/docs/get-started/quickstart)に基づくMacの手順です。Windowsもほぼ同じです。**"
+        ],
+        "numberedItems": [
+          "superwhisper.comからAppleシリコン版またはIntel版を入れ、アプリケーションにドラッグします。",
+          "マイクとアクセシビリティを許可します。システム音声は会議機能にだけ必要です。",
+          "マイクを確認し、押し続けるキーを選びます（初期設定は右⌘）。",
+          "最初のモードはクラウドモデルです。端末内で使うにはローカル音声モデルを選び、言語を日本語にします。",
+          "キーを押しながら話して離すと、カーソル位置に貼り付けられます。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1789,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "環境": "Windows",
             "要件": "Windows 10以降。x64／ARM64",
-            "確認した版": "1.8.2"
+            "確認した版": "1.8.3"
           },
           {
             "環境": "Linux",
@@ -1804,8 +2274,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "環境": "Android",
             "要件": "Android 13以降",
-            "確認した版": "0.7.0"
+            "確認した版": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要な環境",
+        "items": [
+          "**Mac：**macOS 14以降。開発元はオフラインモデルが快適に動くのはAppleシリコンだとしています。",
+          "**Windows：**10または11（x64／ARM64）。GPUは必須ではありませんが、Vulkanがないと一部のローカルモデルは遅いCPU処理になります（[ドキュメント](https://superwhisper.com/docs/get-started/windows)）。",
+          "**Windows ARM：**ローカルではParakeet Multilanguageを使います。",
+          "**スマホとLinux：**ダウンロードページによればiOS 18以降、Android 13以降、LinuxはWaylandとsystemdが必要です。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカル音声モデル",
+        "columns": [
+          "モデル",
+          "サイズ",
+          "プラン"
+        ],
+        "rows": [
+          {
+            "モデル": "Whisper Small",
+            "サイズ": "500 MB",
+            "プラン": "無料"
+          },
+          {
+            "モデル": "Whisper Large v3 Turbo",
+            "サイズ": "1.6 GB",
+            "プラン": "無料"
+          },
+          {
+            "モデル": "Parakeet（英語）",
+            "サイズ": "476 MB",
+            "プラン": "Pro"
+          },
+          {
+            "モデル": "Parakeet Multilanguage（24言語）",
+            "サイズ": "494 MB",
+            "プラン": "Pro"
+          },
+          {
+            "モデル": "Cohere Transcribe（14言語）",
+            "サイズ": "1.3 GB",
+            "プラン": "Pro"
+          }
+        ],
+        "note": "サイズとプランは[モデルのドキュメント](https://superwhisper.com/docs/models/voice)に基づきます。多言語版Whisperは日本語を含む100以上の言語に対応します。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**SlackやGmailに返信。** キーを押して話すだけで、モードが文体と書式を整えます。",
+          "**録音の文字起こし（Pro）。** メニューのTranscribe Fileを選ぶと、現在のモードが適用されます（[ドキュメント](https://superwhisper.com/docs/get-started/transcribe-files)）。",
+          "**コーディングエージェントへの指示。** 開発元はCursor、Claude Code、Codexを挙げています。"
         ]
       },
       "pricing": {
@@ -1848,11 +2374,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "開発元によると、学生はProが40％オフ、直近の請求から14日以内なら返金でき、Proのお試しは3,000語分です。App StoreとGoogle Playでの購入は、返金ポリシーによるとそれぞれのストア経由で返金されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**最初のモードがオフラインだと思う。** クイックスタートによれば、初期設定で作られるのはクラウドモデルのMessageモードです。",
+          "**言語をAutomaticのままにする。** [ドキュメント](https://superwhisper.com/docs/common-issues/language-detection)によれば、日本語が英語で出力されることがあります。言語を固定してください。",
+          "**語彙リストを長くしすぎる。** 架空の語が出る原因になります。短くし、無音除去を有効にします（[ドキュメント](https://superwhisper.com/docs/common-issues/hallucinations)）。",
+          "**貼り付け前に画面を切り替える。** 終了時に入力欄が有効である必要があります（[ドキュメント](https://superwhisper.com/docs/common-issues/pasting-issues)）。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "ローカル・クラウドと限界",
         "content": [
-          "**開発元のプライバシーポリシーによると、ローカルモデルでは音声がデバイス上に残り、クラウドモデルでは処理のためにデータが送信されます。** PromptQuorumはネットワーク通信を検証していません。"
+          "**開発元のプライバシーポリシーによると、ローカルモデルでは音声がデバイス上に残り、クラウドモデルでは処理のためにデータが送信されます。**"
         ],
         "items": [
           "ポリシーによると、ローカルモデルでは音声と文字起こしがデバイスの外に出ることはありません。",
@@ -1929,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Superwhisperは、Mac、Windows、Linux、スマホで共通の音声入力アプリを使いたく、無料プランと、開発元によると音声をデバイス上に残せる選択肢を重視する方に向いています。",
-          "留保点：PromptQuorumの調べでは公開ソースリポジトリが見つからないこと、クラウドモデルや多くのAI処理にインターネットが必要なこと、アプリごとにバージョンと機能が異なること、そしてPromptQuorumが速度や精度をテストしていないことです。"
+          "留保点：PromptQuorumの調べでは公開ソースリポジトリが見つからないこと、クラウドモデルや多くのAI処理にインターネットが必要なこと、アプリごとにバージョンと機能が異なることです。"
         ]
       },
       "sources": {
@@ -1957,7 +2493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1965,11 +2501,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-zh.webp",
-    "title": "Superwhisper 评测：使用本地与云端模型的语音输入",
-    "seoTitle": "Superwhisper 评测：本地与云端模型语音输入",
+    "title": "Superwhisper 评测：可离线的五平台听写",
+    "seoTitle": "Superwhisper 评测：可离线的五平台听写",
     "intro": "Superwhisper 是一款适用于 Mac、Windows、Linux、iPhone 和 Android 的语音输入应用，会把你说的话输入到当前使用的应用中。据开发者称，它可以在设备上运行语音模型，也提供云端模型。本评测介绍平台、价格，以及哪些内容留在本地、哪些会上传到网上。",
-    "metaDescription": "Superwhisper 是适用于 Mac、Windows、Linux、iOS 和 Android 的语音输入应用，支持本地与云端模型。有免费方案，Pro 每月 $8.49 起。已核对来源。",
-    "twitterDescription": "Superwhisper 评测：五个平台的语音输入，支持本地或云端模型，有免费方案和 Pro 方案。已核对来源，未做实际测试。",
+    "metaDescription": "Superwhisper 支持在 Mac、Windows、Linux、iPhone 和 Android 上向各类应用听写，语音模型可在本机运行，也提供免费方案。",
+    "twitterDescription": "Superwhisper：一款覆盖五个平台的听写应用，本地或云端模型，含免费方案。",
     "audience": "在 Mac、Windows、Linux 或手机上使用语音输入，并想了解 Superwhisper 哪些选项在设备上运行、哪些会联网、各方案价格多少的用户。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -1984,11 +2520,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper 是一款适用于 Mac、Windows、Linux、iPhone 和 Android 的语音输入应用，把语音转成文字并输入到当前使用的应用中。** 据开发者称，它可以在你的设备上运行语音和语言模型，也提供云端模型；据隐私政策，选择哪种模型，决定哪些数据会离开设备。本评测基于开发者的网站、政策、更新日志和商店页面，并非实际测试。",
+    "leadAnswerBlock": "**Superwhisper 让一款听写应用覆盖 Mac、Windows、Linux、iPhone 和 Android，据开发者介绍，使用本地语音模型时音频留在设备上。** 它也提供云端模型；据隐私政策，哪些数据离开设备由所选模型决定。",
     "quickAnswerTop": {
       "zh": {
         "question": "Superwhisper 会把我的音频发送到云端吗？",
-        "answer": "取决于你选择的模型。据隐私政策，使用本地模型时音频和转写内容不会离开设备，而云端模型会发送音频、转写内容和提示词以进行处理。",
+        "answer": "一款应用覆盖五个平台，哪些数据离开设备取决于所选模型。隐私政策称，使用本地模型时音频和文字记录绝不离开设备；云端模型会发送音频、文字记录和提示词进行处理。",
         "bullets": [
           "免费方案：据定价部分，可不限量使用 Whisper 模型；Pro 增加云端模型、会议和文件转写。",
           "Pro 每月 $8.49、每年 $84.99 或一次性 $249.99（据开发者的价格标记）。",
@@ -2007,6 +2543,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Superwhisper",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -2019,8 +2559,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地语音模型",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "方案与价格",
         "anchor": "plans"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "本地、云端与限制",
@@ -2068,6 +2624,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "已查阅的 Mac 最新版本：3.9.1，发布于 2026年12月19日。",
           "价格：免费；Pro 每月 $8.49、每年 $84.99 或一次性 $249.99；Enterprise 需咨询。",
           "源代码：PromptQuorum 未找到主要应用的公开源代码仓库。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未经实测：本评测依据开发者的官网、文档、政策和更新日志。"
+          }
         ]
       },
       "getIt": {
@@ -2111,6 +2673,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "下载页面列出的要求：macOS 14 或更高、Windows 10 或更高、带 Wayland 和 systemd 的 Linux、Android 13 或更高；iOS 的最低版本请查看 App Store 页面。开发者称，离线模型只在 Apple Silicon Mac 上运行良好，Intel Mac 更适合使用云端模型。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Superwhisper",
+        "content": [
+          "**以下为依据[快速入门](https://superwhisper.com/docs/get-started/quickstart)的 Mac 步骤；Windows 类似。**"
+        ],
+        "numberedItems": [
+          "从 superwhisper.com 下载 Apple 芯片版或 Intel 版，拖入“应用程序”。",
+          "授予麦克风和辅助功能权限；系统音频仅会议功能需要。",
+          "说几句话检查麦克风，并选择按住说话的按键（默认右 ⌘）。",
+          "首个模式使用云端模型：要保持本地运行，请选择本地语音模型。",
+          "按住按键说话，松开后文字粘贴到光标处。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2179,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "平台": "Windows",
             "要求": "Windows 10+；x64 和 ARM64",
-            "已查阅版本": "1.8.2"
+            "已查阅版本": "1.8.3"
           },
           {
             "平台": "Linux",
@@ -2194,8 +2770,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "平台": "Android",
             "要求": "Android 13+",
-            "已查阅版本": "0.7.0"
+            "已查阅版本": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**Mac：**macOS 14 或更高；开发者称离线模型只有在 Apple 芯片上运行得很好。",
+          "**Windows：**10 或 11，x64 或 ARM64；不要求显卡，但没有 Vulkan 时部分本地模型会改用慢得多的 CPU（[文档](https://superwhisper.com/docs/get-started/windows)）。",
+          "**Windows ARM：**本地可用 Parakeet Multilanguage。",
+          "**手机与 Linux：**下载页列明 iOS 18 或更高、Android 13 或更高、带 Wayland 和 systemd 的 Linux。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地语音模型",
+        "columns": [
+          "模型",
+          "大小",
+          "方案"
+        ],
+        "rows": [
+          {
+            "模型": "Whisper Small",
+            "大小": "500 MB",
+            "方案": "免费"
+          },
+          {
+            "模型": "Whisper Large v3 Turbo",
+            "大小": "1.6 GB",
+            "方案": "免费"
+          },
+          {
+            "模型": "Parakeet（英语）",
+            "大小": "476 MB",
+            "方案": "Pro"
+          },
+          {
+            "模型": "Parakeet Multilanguage（24 种语言）",
+            "大小": "494 MB",
+            "方案": "Pro"
+          },
+          {
+            "模型": "Cohere Transcribe（14 种语言）",
+            "大小": "1.3 GB",
+            "方案": "Pro"
+          }
+        ],
+        "note": "大小与方案来自[模型文档](https://superwhisper.com/docs/models/voice)。多语言版 Whisper 覆盖 100 多种语言。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**回复 Slack 或 Gmail。** 按住按键说话，模式决定语气和格式。",
+          "**转写录音（Pro）。** 在菜单中选择 Transcribe File，按当前模式处理（[文档](https://superwhisper.com/docs/get-started/transcribe-files)）。",
+          "**对编程代理口述。** 开发者提到 Cursor、Claude Code 和 Codex。"
         ]
       },
       "pricing": {
@@ -2238,11 +2870,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "据开发者称，学生购买 Pro 可享 6 折，最近一次扣款后 14 天内可退款，Pro 试用额度为 3,000 词。据退款政策，通过 App Store 和 Google Play 购买的订单由对应商店退款。"
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**以为首个模式是离线的。** 快速入门称安装后创建的是使用云端模型的 Message 模式。",
+          "**语言保持 Automatic。** [文档](https://superwhisper.com/docs/common-issues/language-detection)称非英语语音可能被输出为英语；请固定语言。",
+          "**词汇表过长。** 可能导致凭空出现的词；请精简并保持静音去除开启（[文档](https://superwhisper.com/docs/common-issues/hallucinations)）。",
+          "**粘贴前切换窗口。** 听写结束时文本框必须处于激活状态（[文档](https://superwhisper.com/docs/common-issues/pasting-issues)）。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "本地、云端与限制",
         "content": [
-          "**据开发者的隐私政策，本地模型让音频留在设备上，云端模型会发送数据进行处理。** PromptQuorum 未检查网络流量。"
+          "**据开发者的隐私政策，本地模型让音频留在设备上，云端模型会发送数据进行处理。**"
         ],
         "items": [
           "政策称，使用本地模型时，音频和转写内容不会离开设备。",
@@ -2319,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Superwhisper 适合想用一款应用覆盖 Mac、Windows、Linux 和手机，并看重免费方案以及（据开发者称）让语音留在设备上这一选项的用户。",
-          "保留意见：PromptQuorum 未找到公开源代码仓库，云端模型和许多 AI 步骤需要联网，各应用的版本号和功能不同，而且 PromptQuorum 没有测试速度或准确率。"
+          "保留意见：PromptQuorum 未找到公开源代码仓库，云端模型和许多 AI 步骤需要联网，各应用的版本号和功能不同。"
         ]
       },
       "sources": {
@@ -2347,7 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2355,11 +2997,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-pt.webp",
-    "title": "Análise do Superwhisper: ditado com modelos locais e na nuvem",
-    "seoTitle": "Análise do Superwhisper: ditado, modelos locais e nuvem",
+    "title": "Superwhisper Review: ditado local em cinco plataformas",
+    "seoTitle": "Superwhisper Review: ditado local em cinco plataformas",
     "intro": "O Superwhisper é um app de ditado para Mac, Windows, Linux, iPhone e Android que digita sua voz no app que você está usando. Segundo o desenvolvedor, ele pode executar modelos de voz no dispositivo e também oferece modelos na nuvem. Esta análise cobre plataformas, preços e o que fica local ou vai para a internet.",
-    "metaDescription": "Superwhisper: app de ditado para Mac, Windows, Linux, iOS e Android com modelos locais e na nuvem. Plano grátis, Pro de US$ 8,49/mês. Fontes verificadas.",
-    "twitterDescription": "Análise do Superwhisper: ditado em cinco plataformas com modelos locais ou na nuvem, plano grátis e Pro. Fontes verificadas, sem teste prático.",
+    "metaDescription": "O Superwhisper dita nos seus apps no Mac, Windows, Linux, iPhone e Android, com modelos de voz que podem rodar no aparelho. Há plano grátis.",
+    "twitterDescription": "Superwhisper: um app de ditado em cinco plataformas, com modelos locais ou na nuvem e plano grátis.",
     "audience": "Pessoas que ditam no Mac, Windows, Linux ou no celular e querem saber quais opções do Superwhisper rodam no dispositivo, quais vão para a internet e quanto custam os planos.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2374,11 +3016,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Superwhisper é um app de ditado para Mac, Windows, Linux, iPhone e Android que transforma fala em texto no app que você está usando.** Segundo o desenvolvedor, ele pode executar modelos de voz e de linguagem no seu dispositivo e também oferece modelos na nuvem; segundo a política de privacidade do desenvolvedor, o modelo escolhido define o que sai do seu dispositivo. Esta análise se baseia no site, nas políticas, no registro de alterações e na página da loja do desenvolvedor, não em testes práticos.",
+    "leadAnswerBlock": "**O Superwhisper leva um mesmo app de ditado ao Mac, Windows, Linux, iPhone e Android, e segundo o desenvolvedor os modelos de voz locais mantêm seu áudio no aparelho.** Há também modelos na nuvem; segundo a política de privacidade, o modelo escolhido decide o que sai do aparelho.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Superwhisper envia meu áudio para a nuvem?",
-        "answer": "Depende do modelo escolhido. Segundo a política de privacidade, com um modelo local o áudio e as transcrições nunca saem do dispositivo, enquanto os modelos na nuvem enviam áudio, transcrição e qualquer prompt para processamento.",
+        "answer": "Um app cobre cinco plataformas, e o que sai do aparelho depende do modelo escolhido. A política de privacidade diz que com um modelo local o áudio e as transcrições nunca saem do aparelho; os modelos na nuvem enviam áudio, transcrição e prompt para processamento.",
         "bullets": [
           "Plano grátis: uso ilimitado de modelos Whisper, segundo a seção de preços; o Pro adiciona modelos na nuvem, reuniões e transcrição de arquivos.",
           "O Pro custa US$ 8,49 por mês, US$ 84,99 por ano ou US$ 249,99 uma vez, conforme a marcação de preços do desenvolvedor.",
@@ -2397,6 +3039,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Superwhisper",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2409,8 +3055,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Modelos de voz locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Planos e preços",
         "anchor": "plans"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Local, nuvem e limites",
@@ -2458,6 +3120,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Última versão do Mac consultada: 3.9.1, publicada em 19 de dezembro de 2026.",
           "Preços: grátis; Pro US$ 8,49 por mês, US$ 84,99 por ano ou US$ 249,99 uma vez; Enterprise sob consulta.",
           "Código-fonte: a PromptQuorum não encontrou repositório público do código dos apps principais."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Não testado na prática: esta análise se baseia no site, na documentação, nas políticas e no registro de versões do desenvolvedor."
+          }
         ]
       },
       "getIt": {
@@ -2501,6 +3169,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Requisitos da página de download: macOS 14 ou posterior, Windows 10 ou posterior, Linux com Wayland e systemd, Android 13 ou posterior; o mínimo do iOS está na página da App Store. O desenvolvedor diz que os modelos offline só rodam bem em Macs com Apple Silicon e que Macs Intel funcionam melhor com modelos na nuvem."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Superwhisper",
+        "content": [
+          "**Passos para Mac segundo o [guia de início](https://superwhisper.com/docs/get-started/quickstart); no Windows é parecido.**"
+        ],
+        "numberedItems": [
+          "Baixe em superwhisper.com a versão para Apple silicon ou Intel e arraste para Aplicativos.",
+          "Permita microfone e acessibilidade; o áudio do sistema só é necessário para reuniões.",
+          "Teste o microfone e escolha uma tecla para segurar (⌘ direita por padrão).",
+          "O primeiro modo usa modelos na nuvem: para ficar local, escolha um modelo de voz local.",
+          "Segure a tecla, fale e solte: o texto é colado no cursor."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2569,7 +3251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plataforma": "Windows",
             "Requisito": "Windows 10+; x64 e ARM64",
-            "Versão consultada": "1.8.2"
+            "Versão consultada": "1.8.3"
           },
           {
             "Plataforma": "Linux",
@@ -2584,8 +3266,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Plataforma": "Android",
             "Requisito": "Android 13+",
-            "Versão consultada": "0.7.0"
+            "Versão consultada": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Mac:** macOS 14 ou mais novo; segundo o desenvolvedor, os modelos offline só rodam bem de verdade em Apple silicon.",
+          "**Windows:** 10 ou 11, x64 ou ARM64; GPU não é obrigatória, mas sem Vulkan alguns modelos locais vão para a CPU, bem mais lenta ([docs](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM:** a opção local é o Parakeet Multilanguage.",
+          "**Celulares e Linux:** iOS 18 ou mais novo segundo a página de download, Android 13 ou mais novo, Linux com Wayland e systemd."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos de voz locais",
+        "columns": [
+          "Modelo",
+          "Tamanho",
+          "Plano"
+        ],
+        "rows": [
+          {
+            "Modelo": "Whisper Small",
+            "Tamanho": "500 MB",
+            "Plano": "Grátis"
+          },
+          {
+            "Modelo": "Whisper Large v3 Turbo",
+            "Tamanho": "1,6 GB",
+            "Plano": "Grátis"
+          },
+          {
+            "Modelo": "Parakeet (inglês)",
+            "Tamanho": "476 MB",
+            "Plano": "Pro"
+          },
+          {
+            "Modelo": "Parakeet Multilanguage (24)",
+            "Tamanho": "494 MB",
+            "Plano": "Pro"
+          },
+          {
+            "Modelo": "Cohere Transcribe (14)",
+            "Tamanho": "1,3 GB",
+            "Plano": "Pro"
+          }
+        ],
+        "note": "Tamanhos e planos segundo a [documentação dos modelos](https://superwhisper.com/docs/models/voice). Os Whisper multilíngues cobrem mais de 100 idiomas."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Responder no Slack ou Gmail.** Segure a tecla e fale; um modo define tom e formato.",
+          "**Transcrever uma gravação (Pro).** Escolha Transcribe File no menu; o modo ativo é aplicado ([docs](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**Conversar com um agente de código.** O desenvolvedor cita Cursor, Claude Code e Codex."
         ]
       },
       "pricing": {
@@ -2628,11 +3366,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Segundo o desenvolvedor, estudantes têm 40% de desconto no Pro, há reembolso em até 14 dias após a última cobrança e o teste Pro cobre 3.000 palavras. Compras na App Store e no Google Play são reembolsadas por essas lojas, segundo a política de reembolso. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Achar que o primeiro modo é offline.** O guia diz que a instalação cria um modo Message com modelos na nuvem.",
+          "**Deixar o idioma em Automatic.** Segundo a [documentação](https://superwhisper.com/docs/common-issues/language-detection), fala em outro idioma pode sair em inglês; fixe o idioma.",
+          "**Vocabulário longo demais.** Pode gerar palavras inventadas; mantenha-o curto e deixe a remoção de silêncio ligada ([docs](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**Trocar de janela antes de colar.** O campo de texto precisa estar ativo no fim do ditado ([docs](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Local, nuvem e limites",
         "content": [
-          "**Os modelos locais mantêm o áudio no dispositivo; os modelos na nuvem enviam dados para processamento, segundo a política de privacidade do desenvolvedor.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**Os modelos locais mantêm o áudio no dispositivo; os modelos na nuvem enviam dados para processamento, segundo a política de privacidade do desenvolvedor.**"
         ],
         "items": [
           "A política diz que, com um modelo local, o áudio e as transcrições nunca saem do dispositivo.",
@@ -2709,7 +3457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Superwhisper serve para quem quer um só app de ditado para Mac, Windows, Linux e celular, com plano grátis e, segundo o desenvolvedor, a opção de manter a voz no dispositivo.",
-          "As ressalvas: a PromptQuorum não encontrou repositório público do código, os modelos na nuvem e muitas etapas de IA exigem internet, os apps têm números de versão e recursos diferentes, e a PromptQuorum não testou velocidade nem precisão."
+          "As ressalvas: a PromptQuorum não encontrou repositório público do código, os modelos na nuvem e muitas etapas de IA exigem internet, os apps têm números de versão e recursos diferentes."
         ]
       },
       "sources": {
@@ -2737,7 +3485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2745,11 +3493,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-ar.webp",
-    "title": "مراجعة Superwhisper: إملاء بنماذج محلية وسحابية",
-    "seoTitle": "مراجعة Superwhisper: إملاء بنماذج محلية وسحابية",
+    "title": "مراجعة Superwhisper: إملاء محلي على خمس منصات",
+    "seoTitle": "مراجعة Superwhisper: إملاء محلي على خمس منصات",
     "intro": "Superwhisper تطبيق إملاء لأنظمة Mac وWindows وLinux وiPhone وAndroid يكتب كلامك داخل التطبيق الذي تستخدمه. بحسب المطوّر، يمكنه تشغيل نماذج صوتية على الجهاز، ويقدّم كذلك نماذج سحابية. تغطي هذه المراجعة المنصات والأسعار وما يبقى محليًا وما يُرسل عبر الإنترنت.",
-    "metaDescription": "Superwhisper تطبيق إملاء لأنظمة Mac وWindows وLinux وiOS وAndroid بنماذج محلية وسحابية. خطة مجانية وخطة Pro بدءًا من 8.49 دولارًا شهريًا. المصادر مراجَعة.",
-    "twitterDescription": "مراجعة Superwhisper: إملاء على خمس منصات بنماذج محلية أو سحابية، مع خطة مجانية وخطط Pro. المصادر مراجَعة، دون اختبار عملي.",
+    "metaDescription": "يكتب Superwhisper بالإملاء في تطبيقاتك على Mac وWindows وLinux وiPhone وAndroid، بنماذج صوتية يمكن تشغيلها على جهازك، مع خطة مجانية.",
+    "twitterDescription": "Superwhisper: تطبيق إملاء واحد على خمس منصات، بنماذج محلية أو سحابية وخطة مجانية.",
     "audience": "من يُملي على Mac أو Windows أو Linux أو الهاتف ويريد معرفة أي خيارات Superwhisper تعمل على الجهاز وأيها يتصل بالإنترنت وكم تكلّف الخطط.",
     "readTime": "قراءة 6 دقائق",
     "educationalLevel": "Intermediate",
@@ -2764,11 +3512,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper تطبيق إملاء لأنظمة Mac وWindows وLinux وiPhone وAndroid يحوّل الكلام إلى نص داخل التطبيق الذي تستخدمه.** بحسب المطوّر، يمكنه تشغيل نماذج الصوت واللغة على جهازك ويقدّم أيضًا نماذج سحابية؛ وبحسب سياسة الخصوصية لدى المطوّر، النموذج الذي تختاره هو ما يحدد ما يغادر جهازك. تستند هذه المراجعة إلى موقع المطوّر وسياساته وسجل التغييرات وصفحة المتجر، وليس إلى اختبار عملي.",
+    "leadAnswerBlock": "**‏يوفر Superwhisper تطبيق إملاء واحدًا على Mac وWindows وLinux وiPhone وAndroid، وبحسب المطوّر تُبقي نماذجه الصوتية المحلية صوتك على الجهاز.** وتتوفر نماذج سحابية أيضًا؛ وبحسب سياسة الخصوصية يحدد النموذج المختار ما يغادر جهازك.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرسل Superwhisper صوتي إلى السحابة؟",
-        "answer": "يعتمد ذلك على النموذج الذي تختاره. بحسب سياسة الخصوصية، لا يغادر الصوت والنصوص المفرّغة الجهاز عند استخدام نموذج محلي، بينما ترسل النماذج السحابية الصوت والنص وأي موجّه للمعالجة.",
+        "answer": "يغطي تطبيق واحد خمس منصات، وما يغادر الجهاز يتوقف على النموذج الذي تختاره. تقول سياسة الخصوصية إن الصوت والنصوص لا تغادر الجهاز أبدًا مع النموذج المحلي، أما النماذج السحابية فترسل الصوت والنص والمطالبة للمعالجة.",
         "bullets": [
           "الخطة المجانية: استخدام غير محدود لنماذج Whisper بحسب قسم الأسعار؛ وتضيف Pro النماذج السحابية والاجتماعات وتفريغ الملفات.",
           "تكلّف Pro ‏8.49 دولارًا شهريًا أو 84.99 دولارًا سنويًا أو 249.99 دولارًا مرة واحدة، بحسب وسم الأسعار لدى المطوّر.",
@@ -2787,6 +3535,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "خطوات إعداد Superwhisper",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2799,8 +3551,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "النماذج الصوتية المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الخطط والأسعار",
         "anchor": "plans"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "المحلي والسحابي والحدود",
@@ -2848,6 +3616,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أحدث إصدار لـ Mac تمت قراءته: 3.9.1، صدر في 19 ديسمبر 2026.",
           "الأسعار: مجاني؛ Pro ‏8.49 دولارًا شهريًا أو 84.99 دولارًا سنويًا أو 249.99 دولارًا مرة واحدة؛ وEnterprise عند الطلب.",
           "الشيفرة المصدرية: لم تجد PromptQuorum مستودعًا عامًا لشيفرة التطبيقات الرئيسية."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نختبره عمليًا: تستند هذه المراجعة إلى موقع المطوّر وتوثيقه وسياساته وسجل التغييرات."
+          }
         ]
       },
       "getIt": {
@@ -2891,6 +3665,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "المتطلبات في صفحة التنزيل: macOS 14 أو أحدث، وWindows 10 أو أحدث، وLinux مع Wayland وsystemd، وAndroid 13 أو أحدث؛ وتجد الحد الأدنى لـ iOS في صفحة App Store. يقول المطوّر إن النماذج دون اتصال تعمل جيدًا على أجهزة Mac بمعالج Apple Silicon فقط، وإن أجهزة Mac بمعالج Intel تعمل أفضل مع النماذج السحابية."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد Superwhisper",
+        "content": [
+          "**خطوات Mac بحسب [دليل البدء السريع](https://superwhisper.com/docs/get-started/quickstart)؛ والأمر مشابه على Windows.**"
+        ],
+        "numberedItems": [
+          "نزّل من superwhisper.com نسخة Apple silicon أو Intel واسحبها إلى مجلد التطبيقات.",
+          "اسمح بالميكروفون وتسهيلات الاستخدام؛ صوت النظام لازم للاجتماعات فقط.",
+          "تحقق من الميكروفون واختر مفتاحًا تضغطه أثناء الكلام (الافتراضي ⌘ الأيمن).",
+          "يستخدم الوضع الأول نماذج سحابية: للبقاء محليًا اختر نموذجًا صوتيًا محليًا.",
+          "اضغط المفتاح وتحدث ثم أفلته، فيُلصق النص عند المؤشر."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2959,7 +3747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "المنصة": "Windows",
             "المتطلبات": "Windows 10+؛ x64 وARM64",
-            "الإصدار المقروء": "1.8.2"
+            "الإصدار المقروء": "1.8.3"
           },
           {
             "المنصة": "Linux",
@@ -2974,8 +3762,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "المنصة": "Android",
             "المتطلبات": "Android 13+",
-            "الإصدار المقروء": "0.7.0"
+            "الإصدار المقروء": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**Mac:** ‏macOS 14 أو أحدث؛ ويقول المطوّر إن النماذج دون اتصال تعمل جيدًا فعلًا على Apple silicon فقط.",
+          "**Windows:** الإصدار 10 أو 11 على x64 أو ARM64؛ لا تلزم بطاقة رسوميات، لكن دون Vulkan تنتقل بعض النماذج المحلية إلى المعالج الأبطأ بكثير ([التوثيق](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM:** الخيار المحلي هو Parakeet Multilanguage.",
+          "**الهواتف وLinux:** ‏iOS 18 أو أحدث بحسب صفحة التنزيل، وAndroid 13 أو أحدث، وLinux مع Wayland وsystemd."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج الصوتية المحلية",
+        "columns": [
+          "النموذج",
+          "الحجم",
+          "الخطة"
+        ],
+        "rows": [
+          {
+            "النموذج": "Whisper Small",
+            "الحجم": "500 ميغابايت",
+            "الخطة": "مجانية"
+          },
+          {
+            "النموذج": "Whisper Large v3 Turbo",
+            "الحجم": "1.6 غيغابايت",
+            "الخطة": "مجانية"
+          },
+          {
+            "النموذج": "Parakeet (الإنجليزية)",
+            "الحجم": "476 ميغابايت",
+            "الخطة": "Pro"
+          },
+          {
+            "النموذج": "Parakeet Multilanguage (24)",
+            "الحجم": "494 ميغابايت",
+            "الخطة": "Pro"
+          },
+          {
+            "النموذج": "Cohere Transcribe (14)",
+            "الحجم": "1.3 غيغابايت",
+            "الخطة": "Pro"
+          }
+        ],
+        "note": "الأحجام والخطط من [توثيق النماذج](https://superwhisper.com/docs/models/voice). وتغطي نسخ Whisper متعددة اللغات أكثر من 100 لغة منها العربية."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**الرد في Slack أو Gmail.** اضغط المفتاح وتحدث؛ ويحدد الوضع الأسلوب والتنسيق.",
+          "**تفريغ تسجيل (Pro).** اختر Transcribe File من القائمة فيُطبَّق الوضع النشط ([التوثيق](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**التحدث إلى وكيل برمجة.** يذكر المطوّر Cursor وClaude Code وCodex."
         ]
       },
       "pricing": {
@@ -3018,11 +3862,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "بحسب المطوّر، يحصل الطلاب على خصم 40% على Pro، ويمكن استرداد المبلغ خلال 14 يومًا من آخر عملية خصم، وتغطي تجربة Pro ‏3,000 كلمة. وتُسترد مشتريات App Store وGoogle Play عبر هذين المتجرين، بحسب سياسة الاسترداد. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية بحسب السوق والرسوم."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**افتراض أن الوضع الأول يعمل دون اتصال.** يذكر دليل البدء أن الإعداد ينشئ وضع Message بنماذج سحابية.",
+          "**ترك اللغة على Automatic.** بحسب [التوثيق](https://superwhisper.com/docs/common-issues/language-detection) قد يخرج الكلام غير الإنجليزي بالإنجليزية؛ ثبّت اللغة.",
+          "**قائمة مفردات طويلة.** قد تسبب كلمات مختلقة؛ اجعلها قصيرة وأبقِ إزالة الصمت مفعّلة ([التوثيق](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**تبديل النافذة قبل اللصق.** يجب أن يكون حقل النص نشطًا عند انتهاء الإملاء ([التوثيق](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "المحلي والسحابي والحدود",
         "content": [
-          "**تُبقي النماذج المحلية الصوت على الجهاز؛ وترسل النماذج السحابية البيانات للمعالجة، بحسب سياسة الخصوصية لدى المطوّر.** لم تفحص PromptQuorum حركة الشبكة."
+          "**تُبقي النماذج المحلية الصوت على الجهاز؛ وترسل النماذج السحابية البيانات للمعالجة، بحسب سياسة الخصوصية لدى المطوّر.**"
         ],
         "items": [
           "تقول السياسة إن الصوت والنصوص المفرّغة لا تغادر الجهاز أبدًا عند استخدام نموذج محلي.",
@@ -3099,7 +3953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Superwhisper من يريد تطبيق إملاء واحدًا لأنظمة Mac وWindows وLinux والهاتف، مع خطة مجانية، وخيار إبقاء الصوت على الجهاز بحسب المطوّر.",
-          "التحفظات: لم تجد PromptQuorum مستودعًا عامًا للشيفرة، والنماذج السحابية وكثير من خطوات الذكاء الاصطناعي تحتاج إلى الإنترنت، وللتطبيقات أرقام إصدار ومزايا مختلفة، ولم تختبر PromptQuorum السرعة ولا الدقة."
+          "التحفظات: لم تجد PromptQuorum مستودعًا عامًا للشيفرة، والنماذج السحابية وكثير من خطوات الذكاء الاصطناعي تحتاج إلى الإنترنت، وللتطبيقات أرقام إصدار ومزايا مختلفة."
         ]
       },
       "sources": {
@@ -3127,7 +3981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -3135,11 +3989,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/superwhisper-review-hero-ko.webp",
-    "title": "Superwhisper 리뷰: 로컬·클라우드 모델을 쓰는 받아쓰기",
-    "seoTitle": "Superwhisper 리뷰: 로컬·클라우드 받아쓰기",
+    "title": "Superwhisper 리뷰: 5개 플랫폼 로컬 받아쓰기",
+    "seoTitle": "Superwhisper 리뷰: 5개 플랫폼 로컬 받아쓰기",
     "intro": "Superwhisper는 Mac, Windows, Linux, iPhone, Android에서 쓸 수 있는 받아쓰기 앱으로, 말한 내용을 사용 중인 앱에 입력합니다. 개발사에 따르면 기기에서 음성 모델을 실행할 수 있고 클라우드 모델도 제공합니다. 이 리뷰는 지원 환경, 가격, 로컬에 남는 것과 온라인으로 전송되는 것을 다룹니다.",
-    "metaDescription": "Superwhisper는 Mac, Windows, Linux, iOS, Android용 받아쓰기 앱. 로컬·클라우드 모델, 무료 요금제, Pro 월 8.49달러부터. 출처 확인 완료.",
-    "twitterDescription": "Superwhisper 리뷰: 5개 환경의 받아쓰기, 로컬·클라우드 모델, 무료 요금제와 Pro. 출처 확인, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "Superwhisper는 Mac, Windows, Linux, iPhone, Android에서 받아쓰는 앱으로, 음성 모델을 기기에서 실행할 수 있고 무료 요금제도 있습니다.",
+    "twitterDescription": "Superwhisper: 5개 플랫폼 받아쓰기 앱, 로컬·클라우드 모델과 무료 요금제.",
     "audience": "Mac, Windows, Linux, 휴대폰에서 받아쓰기를 쓰면서 Superwhisper의 어떤 옵션이 기기에서 실행되고 어떤 옵션이 온라인을 쓰는지, 요금제가 얼마인지 알고 싶은 분.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -3154,11 +4008,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Superwhisper는 Mac, Windows, Linux, iPhone, Android용 받아쓰기 앱으로, 음성을 사용 중인 앱에서 텍스트로 바꿉니다.** 개발사에 따르면 기기에서 음성·언어 모델을 실행할 수 있고 클라우드 모델도 제공하며, 개인정보 처리방침에 따르면 선택한 모델에 따라 기기 밖으로 나가는 데이터가 달라집니다. 이 리뷰는 개발사의 웹사이트, 정책, 변경 내역, 스토어 정보를 바탕으로 했으며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**Superwhisper는 하나의 받아쓰기 앱을 Mac, Windows, Linux, iPhone, Android에서 쓸 수 있고, 개발사에 따르면 로컬 음성 모델을 쓰면 음성이 기기에 남습니다.** 클라우드 모델도 제공되며, 개인정보 처리방침에 따르면 어떤 모델을 고르느냐에 따라 기기 밖으로 나가는 데이터가 정해집니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Superwhisper는 내 음성을 클라우드로 보내나요?",
-        "answer": "선택한 모델에 따라 다릅니다. 개인정보 처리방침에 따르면 로컬 모델에서는 음성과 전사 텍스트가 기기를 떠나지 않으며, 클라우드 모델은 처리를 위해 음성, 전사 텍스트, 프롬프트를 전송합니다.",
+        "answer": "앱 하나가 5개 플랫폼을 지원하며, 기기 밖으로 나가는 내용은 선택한 모델에 달려 있습니다. 개인정보 처리방침에 따르면 로컬 모델에서는 음성과 전사문이 기기를 벗어나지 않고, 클라우드 모델은 음성·전사문·프롬프트를 처리용으로 전송합니다.",
         "bullets": [
           "무료 요금제: 요금 섹션에 따르면 Whisper 모델을 무제한 사용할 수 있고, Pro에서 클라우드 모델, 회의, 파일 전사가 추가됩니다.",
           "Pro는 월 8.49달러, 연 84.99달러, 1회 249.99달러입니다(개발사의 가격 마크업 기준).",
@@ -3177,6 +4031,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Superwhisper 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -3189,8 +4047,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "platforms"
       },
       {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 음성 모델",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "요금제와 가격",
         "anchor": "plans"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "로컬·클라우드와 한계",
@@ -3238,6 +4112,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "확인한 Mac 최신 버전: 3.9.1, 2026년 12월 19일 공개.",
           "가격: 무료, Pro는 월 8.49달러·연 84.99달러·1회 249.99달러, Enterprise는 문의.",
           "소스 코드: PromptQuorum은 주요 앱의 공개 소스 저장소를 찾지 못했습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 개발사의 웹사이트, 문서, 정책, 변경 기록을 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -3281,6 +4161,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "다운로드 페이지의 요구 사항: macOS 14 이상, Windows 10 이상, Wayland와 systemd를 쓰는 Linux, Android 13 이상. iOS 최소 버전은 App Store 페이지에서 확인하세요. 개발사는 오프라인 모델이 Apple Silicon Mac에서만 잘 실행되며 Intel Mac에서는 클라우드 모델이 더 낫다고 밝힙니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Superwhisper 설치 방법",
+        "content": [
+          "**[빠른 시작](https://superwhisper.com/docs/get-started/quickstart) 기준 Mac 단계이며 Windows도 비슷합니다.**"
+        ],
+        "numberedItems": [
+          "superwhisper.com에서 Apple 실리콘 또는 Intel 버전을 받아 응용 프로그램으로 옮깁니다.",
+          "마이크와 손쉬운 사용 권한을 허용합니다. 시스템 오디오는 회의 기능에만 필요합니다.",
+          "마이크를 확인하고 누르고 말할 키를 고릅니다(기본값은 오른쪽 ⌘).",
+          "첫 모드는 클라우드 모델을 씁니다. 로컬로 쓰려면 로컬 음성 모델을 선택합니다.",
+          "키를 누른 채 말하고 떼면 커서 위치에 붙여 넣어집니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3349,7 +4243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "플랫폼": "Windows",
             "요구 사항": "Windows 10 이상, x64·ARM64",
-            "확인한 버전": "1.8.2"
+            "확인한 버전": "1.8.3"
           },
           {
             "플랫폼": "Linux",
@@ -3364,8 +4258,64 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "플랫폼": "Android",
             "요구 사항": "Android 13 이상",
-            "확인한 버전": "0.7.0"
+            "확인한 버전": "0.8.1"
           }
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**Mac:** macOS 14 이상. 개발사는 오프라인 모델이 Apple 실리콘에서만 제대로 잘 동작한다고 설명합니다.",
+          "**Windows:** 10 또는 11, x64·ARM64. GPU는 필수가 아니지만 Vulkan이 없으면 일부 로컬 모델이 훨씬 느린 CPU로 실행됩니다([문서](https://superwhisper.com/docs/get-started/windows)).",
+          "**Windows ARM:** 로컬 선택지는 Parakeet Multilanguage입니다.",
+          "**휴대폰과 Linux:** 다운로드 페이지 기준 iOS 18 이상, Android 13 이상, Wayland와 systemd를 갖춘 Linux."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 음성 모델",
+        "columns": [
+          "모델",
+          "크기",
+          "요금제"
+        ],
+        "rows": [
+          {
+            "모델": "Whisper Small",
+            "크기": "500 MB",
+            "요금제": "무료"
+          },
+          {
+            "모델": "Whisper Large v3 Turbo",
+            "크기": "1.6 GB",
+            "요금제": "무료"
+          },
+          {
+            "모델": "Parakeet(영어)",
+            "크기": "476 MB",
+            "요금제": "Pro"
+          },
+          {
+            "모델": "Parakeet Multilanguage(24개 언어)",
+            "크기": "494 MB",
+            "요금제": "Pro"
+          },
+          {
+            "모델": "Cohere Transcribe(14개 언어)",
+            "크기": "1.3 GB",
+            "요금제": "Pro"
+          }
+        ],
+        "note": "크기와 요금제는 [모델 문서](https://superwhisper.com/docs/models/voice) 기준입니다. 다국어 Whisper는 한국어를 포함해 100개 이상의 언어를 지원합니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**Slack이나 Gmail 답장.** 키를 누르고 말하면 모드가 말투와 형식을 정합니다.",
+          "**녹음 전사(Pro).** 메뉴에서 Transcribe File을 고르면 현재 모드가 적용됩니다([문서](https://superwhisper.com/docs/get-started/transcribe-files)).",
+          "**코딩 에이전트에 말하기.** 개발사는 Cursor, Claude Code, Codex를 예로 듭니다."
         ]
       },
       "pricing": {
@@ -3408,11 +4358,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "개발사에 따르면 학생은 Pro를 40% 할인받고, 마지막 결제 후 14일 이내에 환불받을 수 있으며, Pro 체험은 3,000단어 분량입니다. 환불 정책에 따르면 App Store와 Google Play 구매는 해당 스토어를 통해 환불됩니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**첫 모드가 오프라인이라고 생각하기.** 빠른 시작에 따르면 설치 시 클라우드 모델을 쓰는 Message 모드가 만들어집니다.",
+          "**언어를 Automatic으로 두기.** [문서](https://superwhisper.com/docs/common-issues/language-detection)에 따르면 영어가 아닌 말이 영어로 출력될 수 있으니 언어를 고정하십시오.",
+          "**긴 어휘 목록.** 없는 단어가 생길 수 있으니 짧게 유지하고 무음 제거를 켜 두십시오([문서](https://superwhisper.com/docs/common-issues/hallucinations)).",
+          "**붙여넣기 전에 창 바꾸기.** 받아쓰기가 끝날 때 입력란이 활성 상태여야 합니다([문서](https://superwhisper.com/docs/common-issues/pasting-issues))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "로컬·클라우드와 한계",
         "content": [
-          "**개발사의 개인정보 처리방침에 따르면 로컬 모델은 음성을 기기에 두고, 클라우드 모델은 처리를 위해 데이터를 전송합니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**개발사의 개인정보 처리방침에 따르면 로컬 모델은 음성을 기기에 두고, 클라우드 모델은 처리를 위해 데이터를 전송합니다.**"
         ],
         "items": [
           "방침에 따르면 로컬 모델을 쓸 때 음성과 전사 텍스트는 기기를 떠나지 않습니다.",
@@ -3489,7 +4449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Superwhisper는 Mac, Windows, Linux, 휴대폰에서 쓸 받아쓰기 앱 하나를 원하고, 무료 요금제와, 개발사에 따르면 가능한 음성 기기 내 처리 선택지를 중시하는 분에게 맞습니다.",
-          "유보할 점: PromptQuorum이 공개 소스 저장소를 찾지 못했고, 클라우드 모델과 많은 AI 단계에는 인터넷이 필요하며, 앱마다 버전 번호와 기능이 다르고, PromptQuorum이 속도와 정확도를 테스트하지 않았다는 점입니다."
+          "유보할 점: PromptQuorum이 공개 소스 저장소를 찾지 못했고, 클라우드 모델과 많은 AI 단계에는 인터넷이 필요하며, 앱마다 버전 번호와 기능이 다르다는 점입니다."
         ]
       },
       "sources": {
@@ -3516,5 +4476,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

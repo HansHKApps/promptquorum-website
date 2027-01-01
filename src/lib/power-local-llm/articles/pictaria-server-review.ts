@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-en.webp",
-    "title": "Pictaria Server Review: Self-Hosted Photo Tools for Immich with Optional Local AI",
+    "title": "Pictaria Server Review: Local AI Photo Tools for Immich",
     "seoTitle": "Pictaria Server Review: Local AI Photo Tools for Immich",
     "intro": "Pictaria Server is an open-source add-on for the Immich photo library that the maker offers free of charge. According to the maker, it runs as one container on your own hardware and offers library statistics, optional AI captions and tags, a review workflow for your best shots and self-updating albums. This review covers what it does, which AI providers it can use, what leaves your network and what to compare it with.",
-    "metaDescription": "Pictaria Server is an AGPL-3.0 self-hosted Immich add-on: insights, AI tags, best-shot review, Smart Albums. AI local or cloud. Privacy and FAQ.",
-    "twitterDescription": "Pictaria Server review: self-hosted Immich add-on where you choose a local or cloud AI model. Sources checked, not hands-on tested.",
+    "metaDescription": "Add local AI tags, best-shot review and Best-of albums to Immich. Pictaria Server is free, AGPL-3.0, and works with Ollama, LM Studio or llama.cpp.",
+    "twitterDescription": "Pictaria Server: local AI tags, best-shot review and Best-of albums for your Immich library.",
     "audience": "Immich users who run their own server and want library statistics, AI tagging, best-shot review and rule-based albums, with the choice of a local or a cloud AI model.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,14 +35,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server is a self-hosted add-on for the Immich photo library that adds insights, optional AI enrichment, a best-shot review workflow and rule-based Smart Albums.** According to the maker, it runs as one container on your own hardware, and AI enrichment can use a local model through Ollama, LM Studio or llama.cpp, or a cloud provider you configure. This review is based on the repository, documentation and the maker’s website, not on hands-on testing.",
+    "leadAnswerBlock": "**Pictaria Server adds AI tags and captions to your Immich library with a local model in Ollama, LM Studio or llama.cpp, and builds Best-of albums ranked by your own picks.** According to the maker, it runs as one container on your own hardware; enrichment is optional, and a cloud provider can be chosen instead.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Pictaria Server run its AI locally?",
         "answer": "It can, according to the maker. The maker says Pictaria Server itself runs on your own hardware and is not a cloud service. For AI enrichment you pick the model: according to the maker, Ollama, LM Studio or a llama.cpp server keep photos on infrastructure you operate, while OpenAI, OpenRouter, Venice, Ollama Cloud or Claude receive the images through your own account. The maker says enrichment is off by default.",
         "bullets": [
           "Open source under AGPL-3.0-only and free, according to the maker; one container image for linux/amd64 and linux/arm64, or bare Node.js.",
-          "Needs an existing Immich server (2.0 or newer, per the maker) and an Immich API key.",
+          "Needs an existing Immich server and API key; releases since 1.3 are tested on Immich 4 and newer.",
           "Built for a trusted home network: one shared password, plain HTTP, and the maker advises against port-forwarding it."
         ],
         "updatedDate": "2026-12-24"
@@ -58,6 +58,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Pictaria Server",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -68,6 +72,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI Providers",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,8 +129,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights, Enrich, Curate, Smart Albums and a hub for the separate Pictaria Frame app, all in one web dashboard.",
           "AI is optional: the maker says enrichment is off by default and you choose a local or a cloud model.",
           "AGPL-3.0-only licence; the maker says there are no licence keys, feature gates or telemetry.",
-          "Version 1.2.6 was released on 19 December 2026.",
+          "Version 1.4.0 was released on 31 December 2026.",
           "Access is one shared password; the maker built it as a LAN tool, not for direct internet exposure."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review rests on the repository, documentation and the maker’s website."
+          }
         ]
       },
       "getIt": {
@@ -163,6 +185,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Needs a running Immich server and an Immich API key; the docs list 15 permissions to tick for a least-privilege key. Releases ship a container image, not installer files. The terms name AEDR Advisors LLC and a Wyoming governing-law clause. Pictaria Frame, the separate Android photo-frame app, is not covered here."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Pictaria Server",
+        "content": [
+          "**Docker steps from the [quick start](https://github.com/pictaria-ai/pictaria-server#quick-start-docker) and [first-run checklist](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md).**"
+        ],
+        "numberedItems": [
+          "Create a folder and download docker-compose.yml and .env.example (save it as .env) from the release tag you want.",
+          "In .env set IMMICH_BASE_URL, IMMICH_API_KEY and a non-empty APP_PASSWORD.",
+          "Run `docker compose pull` and `docker compose up -d`.",
+          "Open `http://your-host:4080` and sign in.",
+          "In Immich, enable Tags for the account that owns the key.",
+          "Optional: choose an AI provider under Settings → AI Providers and start Enrich."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -173,11 +210,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "Attribute": "Last updated",
-            "Pictaria Server": "19 December 2026"
+            "Pictaria Server": "31 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -256,11 +293,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The maker’s model list names cloud models (Venice, OpenAI) as the starting point on its reference installation and lists LM Studio and Ollama models as local alternatives, without hardware benchmarks."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "columns": [
+          "Model",
+          "Download",
+          "Note"
+        ],
+        "rows": [
+          {
+            "Model": "qwen3-vl:8b",
+            "Download": "~6 GB",
+            "Note": "Tested by the maker"
+          },
+          {
+            "Model": "gemma3:4b",
+            "Download": "~3 GB",
+            "Note": "Lightest; simpler text"
+          },
+          {
+            "Model": "qwen3-vl:30b",
+            "Download": "~19 GB",
+            "Note": "48 GB+ unified memory"
+          }
+        ],
+        "note": "The docs state no minimum for the server itself; these are the [Ollama examples](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero) for the AI model."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Tag the library overnight.** Run Enrich with a local model; AI tags can sync back to Immich.",
+          "**Pick the best burst shot.** Curate groups near-duplicates and suggests a keeper that you confirm.",
+          "**A \"Top 50\" album.** A free-text Smart Album in Best of mode ranks hits by your Curate decisions and photo scores ([albums](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Using 127.0.0.1 for Ollama from Docker.** That is the container itself; the docs give `http://host.docker.internal:11434`.",
+          "**Forgetting the Tags switch in Immich.** Key permissions alone are not enough ([checklist](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**Port-forwarding the server.** It speaks plain HTTP with one password; use a VPN or reverse proxy.",
+          "**Upgrading without reading the notes.** Releases move the database schema; check [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the maker, Pictaria Server has no telemetry, analytics or Pictaria-operated cloud service, and it contacts only the services you configure.** PromptQuorum did not inspect the network traffic."
+          "**According to the maker, Pictaria Server has no telemetry, analytics or Pictaria-operated cloud service, and it contacts only the services you configure.**"
         ],
         "items": [
           "Your Immich server supplies the photos and, according to the maker, receives only the tags, albums, descriptions or locations you switch on.",
@@ -317,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Do I need Immich?",
-            "a": "Yes. It is built as a companion for one Immich library and requires Immich 2.0 or newer, according to the README."
+            "a": "Yes. It is a companion for one Immich library. The docs say releases since 1.3 are built and tested for Immich 4 and newer; Immich 2 and 3 still connect but are no longer tested."
           },
           {
             "q": "Does the AI run locally?",
@@ -342,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Pictaria Server suits Immich users who run their own server and want statistics, best-shot review and rule-based albums, with the freedom to keep AI on a local model or use a cloud one.",
-          "The reservations: it needs an existing Immich server, it is a LAN tool with one shared password, local AI has to be set up by you while the maker’s own model list names cloud models as its starting point, the repository was created in August 2026, and PromptQuorum did not test it hands-on."
+          "The reservations: it needs an existing Immich server, it is a LAN tool with one shared password, local AI has to be set up by you while the maker’s own model list names cloud models as its starting point, and the repository was created in August 2026."
         ]
       },
       "sources": {
@@ -355,7 +438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pictaria terms](https://pictaria.ai/terms) — licence pointer, governing law and the supporter programme.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — providers, local and cloud.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — threat model and supported versions.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — version 1.2.6 and the container note."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — version 1.4.0 and the container note."
         ]
       },
       "relatedReading": {
@@ -366,9 +449,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Image and Video Tools Compared](/power-local-llm/local-llm-images-video-compared) — the category comparison for image and video tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "local-model AI tags and Best-of albums on top of an Immich library",
+      "fact": "Pictaria Server can enrich Immich photos with a local model (Ollama, LM Studio, llama.cpp) and rank Best-of Smart Albums by the user’s Curate decisions and photo scores.",
+      "sourceUrl": "https://github.com/pictaria-ai/pictaria-server",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -376,11 +465,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-de.webp",
-    "title": "Pictaria Server Test: Selbst gehostete Foto-Werkzeuge für Immich mit optionaler lokaler KI",
-    "seoTitle": "Pictaria Server Test: Lokale KI-Fototools für Immich",
-    "intro": "Pictaria Server ist eine Open-Source-Erweiterung für die Fotobibliothek Immich, die der Hersteller kostenlos anbietet. Laut Hersteller läuft sie als ein Container auf Ihrer eigenen Hardware und bietet Bibliotheksstatistiken, optionale KI-Bildbeschreibungen und -Tags, einen Prüfablauf für Ihre besten Aufnahmen und sich selbst aktualisierende Alben. Dieser Test zeigt, was es kann, welche KI-Anbieter möglich sind, was Ihr Netzwerk verlässt und womit Sie es vergleichen sollten.",
-    "metaDescription": "Pictaria Server ist ein selbst gehostetes AGPL-3.0-Add-on für Immich: Insights, KI-Tags, Bestbild-Auswahl, Smart Albums. KI lokal oder Cloud.",
-    "twitterDescription": "Pictaria Server im Überblick: selbst gehostetes Immich-Add-on, bei dem Sie ein lokales oder Cloud-KI-Modell wählen. Quellen geprüft, nicht selbst getestet.",
+    "title": "Pictaria Server Review: Lokale KI-Fototools für Immich",
+    "seoTitle": "Pictaria Server Review: Lokale KI-Fototools für Immich",
+    "intro": "Pictaria Server ist eine Open-Source-Erweiterung für die Fotobibliothek Immich, die der Hersteller kostenlos anbietet. Laut Hersteller läuft sie als ein Container auf Ihrer eigenen Hardware und bietet Bibliotheksstatistiken, optionale KI-Bildbeschreibungen und -Tags, einen Prüfablauf für Ihre besten Aufnahmen und sich selbst aktualisierende Alben. Diese Rezension zeigt, was es kann, welche KI-Anbieter möglich sind, was Ihr Netzwerk verlässt und womit Sie es vergleichen sollten.",
+    "metaDescription": "Lokale KI-Tags, Bestfoto-Auswahl und Best-of-Alben für Immich. Pictaria Server ist kostenlos (AGPL-3.0), mit Ollama, LM Studio oder llama.cpp.",
+    "twitterDescription": "Pictaria Server: lokale KI-Tags, Bestfoto-Auswahl und Best-of-Alben für Ihre Immich-Bibliothek.",
     "audience": "Immich-Nutzer mit eigenem Server, die Bibliotheksstatistiken, KI-Tagging, Bestbild-Auswahl und regelbasierte Alben wollen und ein lokales oder ein Cloud-KI-Modell wählen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -395,14 +484,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server ist eine selbst gehostete Erweiterung für die Fotobibliothek Immich, die Statistiken, optionale KI-Anreicherung, einen Bestbild-Prüfablauf und regelbasierte Smart Albums ergänzt.** Laut Hersteller läuft es als ein Container auf Ihrer eigenen Hardware, und die KI-Anreicherung kann ein lokales Modell über Ollama, LM Studio oder llama.cpp nutzen oder einen von Ihnen eingerichteten Cloud-Anbieter. Dieser Test stützt sich auf Repository, Dokumentation und die Website des Herstellers, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Pictaria Server ergänzt Ihre Immich-Bibliothek mit einem lokalen Modell in Ollama, LM Studio oder llama.cpp um KI-Tags und Bildbeschreibungen und baut Best-of-Alben nach Ihrer eigenen Auswahl.** Laut Hersteller läuft er als ein Container auf eigener Hardware; die KI-Anreicherung ist optional, ein Cloud-Anbieter ist ebenfalls wählbar.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft die KI von Pictaria Server lokal?",
         "answer": "Das kann sie, laut Hersteller. Laut Hersteller läuft Pictaria Server selbst auf Ihrer eigenen Hardware und ist kein Cloud-Dienst. Das Modell für die KI-Anreicherung wählen Sie selbst: Ollama, LM Studio oder ein llama.cpp-Server halten laut Hersteller die Fotos in einer Infrastruktur, die Sie betreiben, während OpenAI, OpenRouter, Venice, Ollama Cloud oder Claude die Bilder über Ihr eigenes Konto erhalten. Laut Hersteller ist die Anreicherung standardmäßig ausgeschaltet.",
         "bullets": [
           "Quelloffen unter AGPL-3.0-only und laut Hersteller kostenlos; ein Container-Image für linux/amd64 und linux/arm64 oder Node.js direkt.",
-          "Braucht einen vorhandenen Immich-Server (laut Hersteller ab 2.0) und einen Immich-API-Schlüssel.",
+          "Braucht einen vorhandenen Immich-Server und API-Schlüssel; Versionen ab 1.3 sind mit Immich 4 und neuer getestet.",
           "Für ein vertrauenswürdiges Heimnetz gebaut: ein gemeinsames Passwort, einfaches HTTP, und der Hersteller rät von Portweiterleitung ab."
         ],
         "updatedDate": "2026-12-24"
@@ -418,6 +507,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Pictaria Server einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -428,6 +521,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI-Anbieter",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -473,8 +578,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights, Enrich, Curate, Smart Albums und eine Zentrale für die separate App Pictaria Frame in einem Web-Dashboard.",
           "KI ist optional: Laut Hersteller ist die Anreicherung standardmäßig aus, und Sie wählen ein lokales oder ein Cloud-Modell.",
           "Lizenz AGPL-3.0-only; laut Hersteller gibt es keine Lizenzschlüssel, Funktionssperren oder Telemetrie.",
-          "Version 1.2.6 erschien am 19. Dezember 2026.",
+          "Version 1.4.0 erschien am 31. Dezember 2026.",
           "Der Zugang läuft über ein gemeinsames Passwort; der Hersteller hat es als LAN-Werkzeug gebaut, nicht für direkten Internetzugriff."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst getestet: Diese Rezension stützt sich auf Repository, Dokumentation und Website des Herstellers."
+          }
         ]
       },
       "getIt": {
@@ -523,6 +634,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Braucht einen laufenden Immich-Server und einen Immich-API-Schlüssel; die Doku nennt 15 Berechtigungen für einen Schlüssel mit minimalen Rechten. Die Releases enthalten ein Container-Image, keine Installer-Dateien. Die Bedingungen nennen AEDR Advisors LLC und eine Gerichtsstandklausel nach dem Recht von Wyoming. Pictaria Frame, die separate Android-App für digitale Bilderrahmen, wird hier nicht behandelt."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Pictaria Server einrichten",
+        "content": [
+          "**Docker-Schritte aus [Schnellstart](https://github.com/pictaria-ai/pictaria-server#quick-start-docker) und [Erststart-Checkliste](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md).**"
+        ],
+        "numberedItems": [
+          "Ordner anlegen und docker-compose.yml sowie .env.example (als .env speichern) vom gewünschten Release-Tag laden.",
+          "In .env IMMICH_BASE_URL, IMMICH_API_KEY und ein nicht leeres APP_PASSWORD setzen.",
+          "`docker compose pull` und `docker compose up -d` ausführen.",
+          "`http://ihr-host:4080` öffnen und anmelden.",
+          "In Immich die Tags-Funktion für das Konto des Schlüssels aktivieren.",
+          "Optional: unter Settings → AI Providers einen KI-Anbieter wählen und Enrich starten."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -533,11 +659,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "Pictaria Server": "19. Dezember 2026"
+            "Pictaria Server": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -616,11 +742,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Die Modellliste des Herstellers nennt Cloud-Modelle (Venice, OpenAI) als Ausgangspunkt seiner Referenzinstallation und führt Modelle für LM Studio und Ollama als lokale Alternativen auf, ohne Hardware-Benchmarks."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "columns": [
+          "Modell",
+          "Download",
+          "Hinweis"
+        ],
+        "rows": [
+          {
+            "Modell": "qwen3-vl:8b",
+            "Download": "~6 GB",
+            "Hinweis": "Vom Hersteller getestet"
+          },
+          {
+            "Modell": "gemma3:4b",
+            "Download": "~3 GB",
+            "Hinweis": "Am leichtesten; einfachere Texte"
+          },
+          {
+            "Modell": "qwen3-vl:30b",
+            "Download": "~19 GB",
+            "Hinweis": "Ab 48 GB Unified Memory"
+          }
+        ],
+        "note": "Für den Server selbst nennt die Doku kein Minimum; dies sind die [Ollama-Beispiele](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero) für das KI-Modell."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Bibliothek über Nacht taggen.** Enrich mit lokalem Modell starten; KI-Tags lassen sich nach Immich synchronisieren.",
+          "**Bestes Serienfoto wählen.** Curate gruppiert Beinahe-Duplikate und schlägt ein Foto vor, das Sie bestätigen.",
+          "**Ein „Top 50“-Album.** Ein Freitext-Smart-Album im Best-of-Modus ordnet Treffer nach Ihren Curate-Entscheidungen und Fotobewertungen ([Alben](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Aus Docker 127.0.0.1 für Ollama eintragen.** Das ist der Container selbst; die Doku nennt `http://host.docker.internal:11434`.",
+          "**Den Tags-Schalter in Immich vergessen.** Schlüsselrechte allein reichen nicht ([Checkliste](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**Den Server per Portfreigabe ins Netz stellen.** Er spricht unverschlüsseltes HTTP mit einem Passwort; nutzen Sie VPN oder Reverse Proxy.",
+          "**Ohne Blick in die Hinweise aktualisieren.** Releases ändern das Datenbankschema; siehe [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Hersteller hat Pictaria Server weder Telemetrie noch Analysefunktionen noch einen von Pictaria betriebenen Cloud-Dienst und kontaktiert nur die Dienste, die Sie einrichten.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Hersteller hat Pictaria Server weder Telemetrie noch Analysefunktionen noch einen von Pictaria betriebenen Cloud-Dienst und kontaktiert nur die Dienste, die Sie einrichten.**"
         ],
         "items": [
           "Ihr Immich-Server liefert die Fotos und erhält laut Hersteller nur die Tags, Alben, Beschreibungen oder Orte, die Sie aktivieren.",
@@ -677,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Brauche ich Immich?",
-            "a": "Ja. Es ist als Begleiter für eine Immich-Bibliothek gebaut und verlangt laut README Immich 2.0 oder neuer."
+            "a": "Ja. Er ist ein Begleiter für eine Immich-Bibliothek. Laut Dokumentation sind Versionen ab 1.3 für Immich 4 und neuer gebaut und getestet; Immich 2 und 3 verbinden noch, werden aber nicht mehr getestet."
           },
           {
             "q": "Läuft die KI lokal?",
@@ -693,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist die Android-App enthalten?",
-            "a": "Nein. Pictaria Frame ist eine separate App für Bilderrahmen bei Google Play, die der Hersteller als einmalige Freischaltung ohne Abo beschreibt. Dieser Test behandelt nur den Server."
+            "a": "Nein. Pictaria Frame ist eine separate App für Bilderrahmen bei Google Play, die der Hersteller als einmalige Freischaltung ohne Abo beschreibt. Diese Rezension behandelt nur den Server."
           }
         ]
       },
@@ -702,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Pictaria Server eignet sich für Immich-Nutzer mit eigenem Server, die Statistiken, Bestbild-Auswahl und regelbasierte Alben wollen und die KI auf einem lokalen Modell halten oder ein Cloud-Modell nutzen können.",
-          "Die Vorbehalte: Es braucht einen vorhandenen Immich-Server, es ist ein LAN-Werkzeug mit einem gemeinsamen Passwort, lokale KI müssen Sie selbst einrichten, während die Modellliste des Herstellers Cloud-Modelle als Ausgangspunkt nennt, das Repository wurde im August 2026 angelegt, und PromptQuorum hat es nicht selbst getestet."
+          "Die Vorbehalte: Es braucht einen vorhandenen Immich-Server, es ist ein LAN-Werkzeug mit einem gemeinsamen Passwort, lokale KI müssen Sie selbst einrichten, während die Modellliste des Herstellers Cloud-Modelle als Ausgangspunkt nennt, das Repository wurde im August 2026 angelegt."
         ]
       },
       "sources": {
@@ -715,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Bedingungen von Pictaria](https://pictaria.ai/terms) — Lizenzhinweis, anwendbares Recht und Unterstützerprogramm.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — Anbieter, lokal und Cloud.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — Bedrohungsmodell und unterstützte Versionen.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — Version 1.2.6 und Hinweis zum Container."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — Version 1.4.0 und Hinweis zum Container."
         ]
       },
       "relatedReading": {
@@ -728,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -736,11 +908,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-es.webp",
-    "title": "Pictaria Server: análisis de las herramientas de fotos autoalojadas para Immich con IA local opcional",
-    "seoTitle": "Pictaria Server: análisis de fotos con IA local en Immich",
+    "title": "Pictaria Server Review: fotos con IA local en Immich",
+    "seoTitle": "Pictaria Server Review: fotos con IA local en Immich",
     "intro": "Pictaria Server es un complemento de código abierto para la fototeca Immich que el responsable ofrece gratis. Según el responsable, se ejecuta como un contenedor en tu propio hardware y ofrece estadísticas de la biblioteca, descripciones y etiquetas con IA opcionales, un flujo de revisión para tus mejores fotos y álbumes que se actualizan solos. Este análisis explica qué hace, qué proveedores de IA admite, qué sale de tu red y con qué compararlo.",
-    "metaDescription": "Pictaria Server es un complemento autoalojado AGPL-3.0 para Immich: estadísticas, etiquetas con IA, mejores fotos y Smart Albums. IA local o en la nube.",
-    "twitterDescription": "Análisis de Pictaria Server: complemento autoalojado de Immich donde eliges un modelo de IA local o en la nube. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Etiquetas con IA local, mejor foto y álbumes Best-of para Immich. Pictaria Server es gratis (AGPL-3.0) y usa Ollama, LM Studio o llama.cpp.",
+    "twitterDescription": "Pictaria Server: etiquetas con IA local, revisión de mejores fotos y álbumes Best-of para Immich.",
     "audience": "Usuarios de Immich con servidor propio que quieren estadísticas de la biblioteca, etiquetado con IA, revisión de las mejores fotos y álbumes basados en reglas, con la opción de un modelo de IA local o en la nube.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -755,14 +927,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server es un complemento autoalojado para la fototeca Immich que añade estadísticas, enriquecimiento con IA opcional, un flujo de revisión de las mejores fotos y Smart Albums basados en reglas.** Según el responsable, se ejecuta como un contenedor en tu propio hardware, y el enriquecimiento con IA puede usar un modelo local mediante Ollama, LM Studio o llama.cpp, o un proveedor en la nube que configures. Este análisis se basa en el repositorio, la documentación y el sitio del responsable, no en pruebas propias.",
+    "leadAnswerBlock": "**Pictaria Server añade a tu biblioteca Immich etiquetas y descripciones con un modelo local en Ollama, LM Studio o llama.cpp, y crea álbumes Best-of ordenados según tus elecciones.** Según el responsable, funciona en un solo contenedor en tu propio hardware; el enriquecimiento es opcional y también puede elegirse un proveedor en la nube.",
     "quickAnswerTop": {
       "es": {
         "question": "¿La IA de Pictaria Server se ejecuta en local?",
         "answer": "Puede hacerlo, según el responsable. El responsable indica que Pictaria Server en sí se ejecuta en tu propio hardware y no es un servicio en la nube. Para el enriquecimiento con IA eliges el modelo: según el responsable, Ollama, LM Studio o un servidor llama.cpp mantienen las fotos en una infraestructura que gestionas tú, mientras que OpenAI, OpenRouter, Venice, Ollama Cloud o Claude reciben las imágenes a través de tu propia cuenta. El responsable indica que el enriquecimiento viene desactivado por defecto.",
         "bullets": [
           "Código abierto con AGPL-3.0-only y gratis, según el responsable; una imagen de contenedor para linux/amd64 y linux/arm64, o Node.js directamente.",
-          "Necesita un servidor Immich existente (2.0 o posterior, según el responsable) y una clave de API de Immich.",
+          "Necesita un servidor Immich y una clave de API; las versiones desde la 1.3 se prueban con Immich 4 o posterior.",
           "Pensado para una red doméstica de confianza: una contraseña compartida, HTTP sin cifrar, y el responsable desaconseja abrir puertos a internet."
         ],
         "updatedDate": "2026-12-24"
@@ -778,6 +950,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Pictaria Server",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -788,6 +964,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Proveedores de IA",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -833,8 +1021,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights, Enrich, Curate, Smart Albums y un centro para la app independiente Pictaria Frame, todo en un panel web.",
           "La IA es opcional: según el responsable, el enriquecimiento viene desactivado por defecto y tú eliges un modelo local o en la nube.",
           "Licencia AGPL-3.0-only; el responsable indica que no hay claves de licencia, funciones bloqueadas ni telemetría.",
-          "La versión 1.2.6 se publicó el 19 de diciembre de 2026.",
+          "La versión 1.4.0 se publicó el 31 de diciembre de 2026.",
           "El acceso es una contraseña compartida; el responsable lo diseñó como herramienta de red local, no para exponerlo directamente a internet."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "No probado en la práctica: esta reseña se basa en el repositorio, la documentación y la web del responsable."
+          }
         ]
       },
       "getIt": {
@@ -883,6 +1077,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Necesita un servidor Immich en marcha y una clave de API de Immich; la documentación enumera 15 permisos para una clave con privilegios mínimos. Las versiones incluyen una imagen de contenedor, no instaladores. Los términos nombran a AEDR Advisors LLC y una cláusula de ley aplicable de Wyoming. Pictaria Frame, la app de marco de fotos para Android, es independiente y no se cubre aquí."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Pictaria Server",
+        "content": [
+          "**Pasos con Docker según el [inicio rápido](https://github.com/pictaria-ai/pictaria-server#quick-start-docker) y la [lista de primer arranque](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md).**"
+        ],
+        "numberedItems": [
+          "Crea una carpeta y descarga docker-compose.yml y .env.example (guárdalo como .env) de la etiqueta de versión elegida.",
+          "En .env define IMMICH_BASE_URL, IMMICH_API_KEY y un APP_PASSWORD no vacío.",
+          "Ejecuta `docker compose pull` y `docker compose up -d`.",
+          "Abre `http://tu-host:4080` e inicia sesión.",
+          "En Immich, activa las etiquetas en la cuenta dueña de la clave.",
+          "Opcional: elige un proveedor de IA en Settings → AI Providers e inicia Enrich."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -893,11 +1102,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versión",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "Característica": "Última actualización",
-            "Pictaria Server": "19 de diciembre de 2026"
+            "Pictaria Server": "31 de diciembre de 2026"
           },
           {
             "Característica": "Licencia",
@@ -976,11 +1185,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "La lista de modelos del responsable nombra modelos en la nube (Venice, OpenAI) como punto de partida de su instalación de referencia y enumera modelos de LM Studio y Ollama como alternativas locales, sin pruebas de rendimiento de hardware."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "columns": [
+          "Modelo",
+          "Descarga",
+          "Nota"
+        ],
+        "rows": [
+          {
+            "Modelo": "qwen3-vl:8b",
+            "Descarga": "~6 GB",
+            "Nota": "Probado por el responsable"
+          },
+          {
+            "Modelo": "gemma3:4b",
+            "Descarga": "~3 GB",
+            "Nota": "El más ligero; textos simples"
+          },
+          {
+            "Modelo": "qwen3-vl:30b",
+            "Descarga": "~19 GB",
+            "Nota": "48 GB o más de memoria unificada"
+          }
+        ],
+        "note": "La documentación no fija un mínimo para el servidor; estos son los [ejemplos con Ollama](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero) para el modelo de IA."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Etiquetar la biblioteca de noche.** Ejecuta Enrich con un modelo local; las etiquetas pueden volver a Immich.",
+          "**Elegir la mejor de una ráfaga.** Curate agrupa casi duplicados y propone una foto que tú confirmas.",
+          "**Un álbum «Top 50».** Un Smart Album de texto libre en modo Best of ordena los resultados según tus decisiones de Curate y las puntuaciones ([álbumes](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Poner 127.0.0.1 para Ollama desde Docker.** Es el propio contenedor; la documentación indica `http://host.docker.internal:11434`.",
+          "**Olvidar activar Tags en Immich.** Los permisos de la clave no bastan ([lista](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**Abrir un puerto al servidor.** Usa HTTP sin cifrar con una contraseña; usa una VPN o un proxy inverso.",
+          "**Actualizar sin leer las notas.** Las versiones cambian el esquema de la base; mira [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según el responsable, Pictaria Server no tiene telemetría, analíticas ni un servicio en la nube operado por Pictaria, y solo contacta con los servicios que configuras.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Según el responsable, Pictaria Server no tiene telemetría, analíticas ni un servicio en la nube operado por Pictaria, y solo contacta con los servicios que configuras.**"
         ],
         "items": [
           "Tu servidor Immich aporta las fotos y, según el responsable, solo recibe las etiquetas, los álbumes, las descripciones o las ubicaciones que activas.",
@@ -1037,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Necesito Immich?",
-            "a": "Sí. Está pensado como complemento de una biblioteca Immich y, según el README, requiere Immich 2.0 o posterior."
+            "a": "Sí. Es un complemento de una biblioteca Immich. Según la documentación, las versiones desde la 1.3 se crean y prueban para Immich 4 o posterior; Immich 2 y 3 aún conectan, pero ya no se prueban."
           },
           {
             "q": "¿La IA se ejecuta en local?",
@@ -1062,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Pictaria Server encaja con usuarios de Immich con servidor propio que quieren estadísticas, revisión de mejores fotos y álbumes basados en reglas, con libertad para mantener la IA en un modelo local o usar uno en la nube.",
-          "Las reservas: necesita un servidor Immich existente, es una herramienta de red local con una contraseña compartida, la IA local la configuras tú mientras la lista de modelos del propio responsable cita modelos en la nube como punto de partida, el repositorio se creó en agosto de 2026 y PromptQuorum no lo probó personalmente."
+          "Las reservas: necesita un servidor Immich existente, es una herramienta de red local con una contraseña compartida, la IA local la configuras tú mientras la lista de modelos del propio responsable cita modelos en la nube como punto de partida, el repositorio se creó en agosto de 2026."
         ]
       },
       "sources": {
@@ -1075,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Términos de Pictaria](https://pictaria.ai/terms) — referencia a la licencia, ley aplicable y programa de colaboradores.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — proveedores, locales y en la nube.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — modelo de amenazas y versiones compatibles.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — versión 1.2.6 y nota sobre el contenedor."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — versión 1.4.0 y nota sobre el contenedor."
         ]
       },
       "relatedReading": {
@@ -1088,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1096,11 +1351,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-fr.webp",
-    "title": "Test de Pictaria Server : outils photo auto-hébergés pour Immich avec IA locale en option",
-    "seoTitle": "Pictaria Server : outils photo avec IA locale pour Immich",
-    "intro": "Pictaria Server est un module complémentaire open source pour la photothèque Immich que l’éditeur propose gratuitement. Selon l’éditeur, il tourne dans un conteneur sur votre propre matériel et propose des statistiques de bibliothèque, des légendes et étiquettes d’IA en option, un parcours de tri de vos meilleures photos et des albums qui se mettent à jour seuls. Ce test explique ce qu’il fait, quels fournisseurs d’IA il accepte, ce qui quitte votre réseau et avec quoi le comparer.",
-    "metaDescription": "Pictaria Server est un module auto-hébergé AGPL-3.0 pour Immich : statistiques, étiquettes IA, meilleures photos, Smart Albums. IA locale ou cloud.",
-    "twitterDescription": "Pictaria Server : module auto-hébergé pour Immich où vous choisissez un modèle d’IA local ou cloud. Sources vérifiées, non testé en pratique.",
+    "title": "Pictaria Server Review : IA locale pour les photos Immich",
+    "seoTitle": "Pictaria Server Review : IA locale pour les photos Immich",
+    "intro": "Pictaria Server est un module complémentaire open source pour la photothèque Immich que l’éditeur propose gratuitement. Selon l’éditeur, il tourne dans un conteneur sur votre propre matériel et propose des statistiques de bibliothèque, des légendes et étiquettes d’IA en option, un parcours de tri de vos meilleures photos et des albums qui se mettent à jour seuls. Cet avis explique ce qu’il fait, quels fournisseurs d’IA il accepte, ce qui quitte votre réseau et avec quoi le comparer.",
+    "metaDescription": "Tags IA en local, tri des meilleures photos et albums Best-of pour Immich. Pictaria Server est gratuit (AGPL-3.0) avec Ollama ou LM Studio.",
+    "twitterDescription": "Pictaria Server : tags IA en local, tri des meilleures photos et albums Best-of pour votre bibliothèque Immich.",
     "audience": "Utilisateurs d’Immich avec serveur personnel qui veulent des statistiques de bibliothèque, l’étiquetage par IA, le tri des meilleures photos et des albums à règles, avec le choix d’un modèle d’IA local ou cloud.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1115,14 +1370,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server est un module auto-hébergé pour la photothèque Immich qui ajoute des statistiques, un enrichissement par IA facultatif, un parcours de tri des meilleures photos et des Smart Albums à règles.** Selon l’éditeur, il tourne dans un conteneur sur votre propre matériel, et l’enrichissement par IA peut utiliser un modèle local via Ollama, LM Studio ou llama.cpp, ou un fournisseur cloud que vous configurez. Ce test s’appuie sur le dépôt, la documentation et le site de l’éditeur, pas sur des essais en conditions réelles.",
+    "leadAnswerBlock": "**Pictaria Server ajoute à votre bibliothèque Immich des tags et des légendes générés par un modèle local dans Ollama, LM Studio ou llama.cpp, et compose des albums Best-of classés selon vos choix.** Selon l’éditeur, il tourne dans un seul conteneur sur votre matériel ; l’enrichissement est facultatif et un fournisseur cloud peut être choisi.",
     "quickAnswerTop": {
       "fr": {
         "question": "L’IA de Pictaria Server tourne-t-elle en local ?",
         "answer": "Elle le peut, selon l’éditeur. L’éditeur indique que Pictaria Server lui-même tourne sur votre matériel et n’est pas un service cloud. Pour l’enrichissement par IA, vous choisissez le modèle : selon l’éditeur, Ollama, LM Studio ou un serveur llama.cpp gardent les photos sur une infrastructure que vous exploitez, tandis qu’OpenAI, OpenRouter, Venice, Ollama Cloud ou Claude reçoivent les images via votre propre compte. L’éditeur indique que l’enrichissement est désactivé par défaut.",
         "bullets": [
           "Open source sous AGPL-3.0-only et gratuit selon l’éditeur ; une image de conteneur pour linux/amd64 et linux/arm64, ou Node.js directement.",
-          "Nécessite un serveur Immich existant (2.0 ou plus récent, selon l’éditeur) et une clé d’API Immich.",
+          "Nécessite un serveur Immich existant et une clé d’API ; les versions depuis la 1.3 sont testées avec Immich 4 et plus.",
           "Conçu pour un réseau domestique de confiance : un mot de passe partagé, HTTP non chiffré, et l’éditeur déconseille la redirection de port."
         ],
         "updatedDate": "2026-12-24"
@@ -1138,6 +1393,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Pictaria Server",
+        "anchor": "setup"
+      },
+      {
         "label": "En un coup d’œil",
         "anchor": "at-a-glance"
       },
@@ -1148,6 +1407,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Fournisseurs d’IA",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1193,8 +1464,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights, Enrich, Curate, Smart Albums et un centre pour l’application distincte Pictaria Frame, dans un seul tableau de bord web.",
           "L’IA est facultative : selon l’éditeur, l’enrichissement est désactivé par défaut et vous choisissez un modèle local ou cloud.",
           "Licence AGPL-3.0-only ; l’éditeur indique qu’il n’y a ni clé de licence, ni fonctions verrouillées, ni télémétrie.",
-          "La version 1.2.6 est sortie le 19 décembre 2026.",
+          "La version 1.4.0 est sortie le 31 décembre 2026.",
           "L’accès repose sur un mot de passe partagé ; l’éditeur l’a conçu comme outil de réseau local, pas pour une exposition directe sur Internet."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non testé en conditions réelles : cet avis s’appuie sur le dépôt, la documentation et le site de l’éditeur."
+          }
         ]
       },
       "getIt": {
@@ -1243,6 +1520,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Nécessite un serveur Immich en service et une clé d’API Immich ; la documentation liste 15 autorisations à cocher pour une clé à privilèges minimaux. Les versions fournissent une image de conteneur, pas de fichiers d’installation. Les conditions nomment AEDR Advisors LLC et une clause de droit applicable du Wyoming. Pictaria Frame, l’application Android de cadre photo, est distincte et n’est pas couverte ici."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Pictaria Server",
+        "content": [
+          "**Étapes Docker tirées du [démarrage rapide](https://github.com/pictaria-ai/pictaria-server#quick-start-docker) et de la [liste de premier lancement](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md).**"
+        ],
+        "numberedItems": [
+          "Créez un dossier et téléchargez docker-compose.yml et .env.example (à enregistrer en .env) depuis le tag de version voulu.",
+          "Dans .env, renseignez IMMICH_BASE_URL, IMMICH_API_KEY et un APP_PASSWORD non vide.",
+          "Lancez `docker compose pull` puis `docker compose up -d`.",
+          "Ouvrez `http://votre-hote:4080` et connectez-vous.",
+          "Dans Immich, activez les tags pour le compte propriétaire de la clé.",
+          "Facultatif : choisissez un fournisseur d’IA dans Settings → AI Providers et lancez Enrich."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En un coup d’œil",
@@ -1253,11 +1545,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Caractéristique": "Version",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "Caractéristique": "Dernière mise à jour",
-            "Pictaria Server": "19 décembre 2026"
+            "Pictaria Server": "31 décembre 2026"
           },
           {
             "Caractéristique": "Licence",
@@ -1336,11 +1628,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "La liste de modèles de l’éditeur cite des modèles cloud (Venice, OpenAI) comme point de départ de son installation de référence et des modèles LM Studio et Ollama comme alternatives locales, sans benchmarks matériels."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "columns": [
+          "Modèle",
+          "Téléchargement",
+          "Remarque"
+        ],
+        "rows": [
+          {
+            "Modèle": "qwen3-vl:8b",
+            "Téléchargement": "~6 Go",
+            "Remarque": "Testé par l’éditeur"
+          },
+          {
+            "Modèle": "gemma3:4b",
+            "Téléchargement": "~3 Go",
+            "Remarque": "Le plus léger ; textes simples"
+          },
+          {
+            "Modèle": "qwen3-vl:30b",
+            "Téléchargement": "~19 Go",
+            "Remarque": "48 Go et plus de mémoire unifiée"
+          }
+        ],
+        "note": "La documentation ne fixe aucun minimum pour le serveur ; voici les [exemples Ollama](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero) pour le modèle d’IA."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Étiqueter la bibliothèque la nuit.** Lancez Enrich avec un modèle local ; les tags peuvent être renvoyés vers Immich.",
+          "**Choisir la meilleure photo d’une rafale.** Curate regroupe les quasi-doublons et propose une photo à confirmer.",
+          "**Un album « Top 50 ».** Un Smart Album en texte libre, mode Best of, classe les résultats selon vos décisions Curate et les notes des photos ([albums](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Saisir 127.0.0.1 pour Ollama depuis Docker.** C’est le conteneur lui-même ; la documentation indique `http://host.docker.internal:11434`.",
+          "**Oublier l’option Tags dans Immich.** Les permissions de la clé ne suffisent pas ([liste](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**Ouvrir un port vers le serveur.** Il parle en HTTP non chiffré avec un mot de passe ; utilisez un VPN ou un reverse proxy.",
+          "**Mettre à jour sans lire les notes.** Les versions modifient le schéma de base ; voir [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon l’éditeur, Pictaria Server n’a ni télémétrie, ni outil d’analyse, ni service cloud exploité par Pictaria, et il ne contacte que les services que vous configurez.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Selon l’éditeur, Pictaria Server n’a ni télémétrie, ni outil d’analyse, ni service cloud exploité par Pictaria, et il ne contacte que les services que vous configurez.**"
         ],
         "items": [
           "Votre serveur Immich fournit les photos et, selon l’éditeur, ne reçoit que les étiquettes, albums, descriptions ou lieux que vous activez.",
@@ -1397,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Faut-il Immich ?",
-            "a": "Oui. Il est conçu comme compagnon d’une bibliothèque Immich et exige Immich 2.0 ou plus récent, d’après le README."
+            "a": "Oui. C’est un compagnon d’une bibliothèque Immich. Selon la documentation, les versions depuis la 1.3 sont conçues et testées pour Immich 4 et plus ; Immich 2 et 3 se connectent encore mais ne sont plus testés."
           },
           {
             "q": "L’IA tourne-t-elle en local ?",
@@ -1413,7 +1751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "L’application Android est-elle incluse ?",
-            "a": "Non. Pictaria Frame est une application de cadre photo distincte sur Google Play, que l’éditeur décrit comme un déverrouillage unique sans abonnement. Ce test ne couvre que le serveur."
+            "a": "Non. Pictaria Frame est une application de cadre photo distincte sur Google Play, que l’éditeur décrit comme un déverrouillage unique sans abonnement. Cet avis ne couvre que le serveur."
           }
         ]
       },
@@ -1422,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Pictaria Server convient aux utilisateurs d’Immich avec serveur personnel qui veulent des statistiques, le tri des meilleures photos et des albums à règles, avec la liberté de garder l’IA sur un modèle local ou d’en utiliser un dans le cloud.",
-          "Les réserves : il faut un serveur Immich existant, c’est un outil de réseau local à mot de passe partagé, l’IA locale reste à configurer vous-même alors que la liste de modèles de l’éditeur cite des modèles cloud comme point de départ, le dépôt a été créé en août 2026 et PromptQuorum ne l’a pas testé en pratique."
+          "Les réserves : il faut un serveur Immich existant, c’est un outil de réseau local à mot de passe partagé, l’IA locale reste à configurer vous-même alors que la liste de modèles de l’éditeur cite des modèles cloud comme point de départ, le dépôt a été créé en août 2026."
         ]
       },
       "sources": {
@@ -1435,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Conditions de Pictaria](https://pictaria.ai/terms) — renvoi à la licence, droit applicable et programme de soutien.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — fournisseurs, locaux et cloud.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — modèle de menaces et versions prises en charge.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — version 1.2.6 et note sur le conteneur."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — version 1.4.0 et note sur le conteneur."
         ]
       },
       "relatedReading": {
@@ -1448,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1456,11 +1794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-ja.webp",
-    "title": "Pictaria Serverレビュー：Immich向けセルフホスト写真ツールとオプションのローカルAI",
-    "seoTitle": "Pictaria Server：Immich用ローカルAI写真",
+    "title": "Pictaria Serverレビュー：Immich向けAI",
+    "seoTitle": "Pictaria Serverレビュー：Immich向けAI",
     "intro": "Pictaria Serverは、写真ライブラリImmich向けのオープンソース拡張で、開発元は無料で提供しています。開発元によると、自分のハードウェア上で1つのコンテナとして動作し、ライブラリの統計、AIによるキャプションとタグ（任意）、ベストショットの選別、自動で更新されるアルバムを提供します。このレビューでは、できること、使えるAIプロバイダー、ネットワークの外に出るデータ、比較対象を整理します。",
-    "metaDescription": "Pictaria ServerはAGPL-3.0のセルフホスト型Immich拡張。統計、AIタグ、ベストショット選別、スマートアルバムを提供。AIはローカルもクラウドも可。FAQ付き。",
-    "twitterDescription": "Pictaria Serverレビュー：ローカルまたはクラウドのAIモデルを選べるセルフホスト型Immich拡張。資料を確認、実機検証は未実施。",
+    "metaDescription": "ImmichにローカルAIのタグ付け、ベストショット選び、Best-ofアルバムを追加。Pictaria ServerはAGPL-3.0で無料、OllamaやLM Studioに対応。",
+    "twitterDescription": "Pictaria Server：ImmichライブラリにローカルAIタグとBest-ofアルバムを追加。",
     "audience": "自前のサーバーでImmichを運用し、ライブラリ統計、AIタグ付け、ベストショット選別、ルールベースのアルバムを使いたい方向けです。AIモデルはローカルかクラウドかを選べます。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1475,14 +1813,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Serverは、統計、AIによる拡充（任意）、ベストショットの選別、ルールベースのスマートアルバムをImmichに追加するセルフホスト型の拡張です。** 開発元によると、自分のハードウェア上で1つのコンテナとして動作し、AI拡充はOllama、LM Studio、llama.cppによるローカルモデル、または自分で設定したクラウドプロバイダーを使えます。このレビューはリポジトリ、ドキュメント、開発元のサイトに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Pictaria Serverは、Ollama、LM Studio、llama.cppのローカルモデルでImmichの写真にAIタグと説明文を付け、自分の選択を基にしたBest-ofアルバムを作ります。** 開発元によると自分のハードウェア上の1つのコンテナで動き、AI処理は任意で、クラウドの提供元も選べます。",
     "quickAnswerTop": {
       "ja": {
         "question": "Pictaria ServerのAIはローカルで動きますか？",
         "answer": "開発元によると、動かせます。開発元は、Pictaria Server自体は自分のハードウェア上で動作し、クラウドサービスではないと説明しています。AI拡充のモデルは自分で選びます。開発元によると、Ollama、LM Studio、llama.cppサーバーなら写真は自分で運用する環境にとどまり、OpenAI、OpenRouter、Venice、Ollama Cloud、Claudeでは自分のアカウント経由で画像がプロバイダーに送られます。開発元は、拡充は初期状態でオフだと説明しています。",
         "bullets": [
           "AGPL-3.0-onlyのオープンソースで、開発元によると無料です。linux/amd64とlinux/arm64向けコンテナイメージ、またはNode.jsで直接実行します。",
-          "既存のImmichサーバー（開発元によると2.0以降）とImmichのAPIキーが必要です。",
+          "既存のImmichサーバーとAPIキーが必要です。1.3以降はImmich 4以上でテストされています。",
           "信頼できる家庭内ネットワーク向けの設計です。共有パスワード1つ、通信は平文HTTPで、開発元はポート開放を勧めていません。"
         ],
         "updatedDate": "2026-12-24"
@@ -1498,6 +1836,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Pictaria Serverの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要",
         "anchor": "at-a-glance"
       },
@@ -1508,6 +1850,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AIプロバイダー",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "必要な環境",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1553,8 +1907,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights、Enrich、Curate、Smart Albums、別アプリPictaria Frame用のハブを1つのWebダッシュボードにまとめています。",
           "AIは任意です。開発元によると拡充は初期状態でオフで、ローカルかクラウドのモデルを選びます。",
           "ライセンスはAGPL-3.0-only。開発元によると、ライセンスキー、機能制限、テレメトリーはありません。",
-          "バージョン1.2.6は2026年12月19日にリリースされました。",
+          "バージョン1.4.0は2026年12月31日にリリースされました。",
           "アクセスは共有パスワード1つです。開発元はLAN向けツールとして作っており、インターネットへの直接公開は想定していません。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機では試していません。本レビューはリポジトリ、ドキュメント、開発元のサイトに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1603,6 +1963,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "稼働中のImmichサーバーとImmichのAPIキーが必要です。ドキュメントには最小権限のキーに付ける15の権限が載っています。リリースにはコンテナイメージがあり、インストーラーファイルはありません。利用規約にはAEDR Advisors LLCと、ワイオミング州法を準拠法とする条項が記載されています。別アプリのPictaria Frame（Android用フォトフレームアプリ）はここでは扱いません。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Pictaria Serverの導入手順",
+        "content": [
+          "**[クイックスタート](https://github.com/pictaria-ai/pictaria-server#quick-start-docker)と[初回チェックリスト](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)に基づくDockerの手順です。**"
+        ],
+        "numberedItems": [
+          "フォルダーを作り、使うリリースタグからdocker-compose.ymlと.env.example（.envとして保存）を取得します。",
+          ".envにIMMICH_BASE_URL、IMMICH_API_KEY、空でないAPP_PASSWORDを設定します。",
+          "`docker compose pull`と`docker compose up -d`を実行します。",
+          "`http://ホスト名:4080`を開いてログインします。",
+          "Immichで、キーを持つアカウントのタグ機能を有効にします。",
+          "任意：Settings → AI ProvidersでAIを選び、Enrichを開始します。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要",
@@ -1613,11 +1988,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "項目": "最終更新",
-            "Pictaria Server": "2026年12月19日"
+            "Pictaria Server": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1696,11 +2071,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "開発元のモデル一覧では、リファレンス環境の出発点としてクラウドモデル（Venice、OpenAI）が挙がり、LM StudioとOllamaのモデルはローカルの代替として紹介されています。ハードウェアのベンチマークはありません。"
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要な環境",
+        "columns": [
+          "モデル",
+          "ダウンロード",
+          "備考"
+        ],
+        "rows": [
+          {
+            "モデル": "qwen3-vl:8b",
+            "ダウンロード": "約6 GB",
+            "備考": "開発元がテスト済み"
+          },
+          {
+            "モデル": "gemma3:4b",
+            "ダウンロード": "約3 GB",
+            "備考": "最軽量。説明は簡潔"
+          },
+          {
+            "モデル": "qwen3-vl:30b",
+            "ダウンロード": "約19 GB",
+            "備考": "48 GB以上の統合メモリ"
+          }
+        ],
+        "note": "サーバー本体の最低要件はドキュメントにありません。表はAIモデルの[Ollamaの例](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero)です。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**夜のうちにタグ付け。** ローカルモデルでEnrichを実行し、タグをImmichへ同期できます。",
+          "**連写の一枚を選ぶ。** Curateが似た写真をまとめて候補を示し、自分で確定します。",
+          "**「Top 50」アルバム。** Best ofモードの自由テキストSmart Albumは、Curateの判断と写真スコアで順位付けします（[アルバム](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md)）。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**DockerからOllamaに127.0.0.1を指定する。** それはコンテナ自身です。ドキュメントは`http://host.docker.internal:11434`を示しています。",
+          "**ImmichのTagsを有効にし忘れる。** キーの権限だけでは足りません（[チェックリスト](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)）。",
+          "**ポート開放する。** パスワード1つの平文HTTPです。VPNかリバースプロキシを使ってください。",
+          "**注意書きを読まずに更新する。** リリースでDBスキーマが変わります。[Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)を確認してください。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**開発元によると、Pictaria Serverにはテレメトリー、分析機能、Pictariaが運営するクラウドサービスがなく、自分で設定したサービスにだけ接続します。** PromptQuorumは通信内容を調べていません。"
+          "**開発元によると、Pictaria Serverにはテレメトリー、分析機能、Pictariaが運営するクラウドサービスがなく、自分で設定したサービスにだけ接続します。**"
         ],
         "items": [
           "Immichサーバーが写真を提供し、開発元によると、自分が有効にしたタグ、アルバム、説明、位置情報だけを受け取ります。",
@@ -1757,7 +2178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Immichは必要ですか？",
-            "a": "はい。1つのImmichライブラリ向けの拡張として作られており、READMEによるとImmich 2.0以降が必要です。"
+            "a": "はい。1つのImmichライブラリ向けの拡張です。ドキュメントによると1.3以降はImmich 4以上向けに作られ検証されています。Immich 2と3も接続できますが、検証対象外です。"
           },
           {
             "q": "AIはローカルで動きますか？",
@@ -1782,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Pictaria Serverは、自前のサーバーでImmichを運用し、統計、ベストショット選別、ルールベースのアルバムを使いたい方に向いています。AIはローカルモデルにとどめることも、クラウドモデルを使うことも選べます。",
-          "注意点は次のとおりです。既存のImmichサーバーが必要で、共有パスワード1つのLAN向けツールです。ローカルAIは自分で設定する必要があり、開発元のモデル一覧は出発点としてクラウドモデルを挙げています。リポジトリは2026年8月に作成され、PromptQuorumは実機では検証していません。"
+          "注意点は次のとおりです。既存のImmichサーバーが必要で、共有パスワード1つのLAN向けツールです。ローカルAIは自分で設定する必要があり、開発元のモデル一覧は出発点としてクラウドモデルを挙げています。リポジトリは2026年8月に作成されました。"
         ]
       },
       "sources": {
@@ -1795,7 +2216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pictariaの利用規約](https://pictaria.ai/terms) — ライセンスへの案内、準拠法、サポータープログラム。",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — ローカルとクラウドのプロバイダー。",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — 脅威モデルとサポート対象バージョン。",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — バージョン1.2.6とコンテナに関する記載。"
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — バージョン1.4.0とコンテナに関する記載。"
         ]
       },
       "relatedReading": {
@@ -1808,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1816,11 +2237,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-zh.webp",
-    "title": "Pictaria Server 评测：面向 Immich 的自托管照片工具，可选本地 AI",
-    "seoTitle": "Pictaria Server：Immich本地AI照片工具",
+    "title": "Pictaria Server 评测：Immich 本地 AI",
+    "seoTitle": "Pictaria Server 评测：Immich 本地 AI",
     "intro": "Pictaria Server 是照片库 Immich 的开源扩展，开发者免费提供。据开发者介绍，它作为一个容器运行在你自己的硬件上，提供照片库统计、可选的 AI 说明与标签、最佳照片筛选流程，以及自动更新的相册。本文说明它的功能、可用的 AI 提供方、哪些数据会离开你的网络，以及可以拿什么来对比。",
-    "metaDescription": "Pictaria Server 是 AGPL-3.0 自托管的 Immich 扩展：统计、AI 标签、最佳照片筛选、智能相册。AI 可本地或云端。含隐私说明与常见问题。",
-    "twitterDescription": "Pictaria Server 评测：自托管 Immich 扩展，可选本地或云端 AI 模型。已核对资料，未做实际测试。",
+    "metaDescription": "为 Immich 添加本地 AI 标签、最佳照片挑选和 Best-of 相册。Pictaria Server 采用 AGPL-3.0 免费提供，支持 Ollama 和 LM Studio。",
+    "twitterDescription": "Pictaria Server：为 Immich 照片库添加本地 AI 标签和 Best-of 相册。",
     "audience": "自己运行 Immich 服务器、想要照片库统计、AI 打标签、最佳照片筛选和规则相册的用户，并可选择本地或云端 AI 模型。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1835,14 +2256,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server 是 Immich 照片库的自托管扩展，增加统计、可选的 AI 增强、最佳照片筛选流程和基于规则的智能相册。** 据开发者介绍，它作为一个容器运行在你自己的硬件上，AI 增强可以通过 Ollama、LM Studio 或 llama.cpp 使用本地模型，也可以使用你自行配置的云端提供方。本文基于代码仓库、文档和开发者网站，未做实际测试。",
+    "leadAnswerBlock": "**Pictaria Server 通过 Ollama、LM Studio 或 llama.cpp 中的本地模型为你的 Immich 照片添加 AI 标签和说明，并按你自己的挑选生成 Best-of 相册。** 据开发者介绍，它以单个容器运行在你自己的硬件上；AI 处理是可选的，也可改用云端服务。",
     "quickAnswerTop": {
       "zh": {
         "question": "Pictaria Server 的 AI 是在本地运行的吗？",
         "answer": "据开发者介绍，可以。开发者表示 Pictaria Server 本身运行在你自己的硬件上，不是云服务。AI 增强使用的模型由你选择：据开发者介绍，Ollama、LM Studio 或 llama.cpp 服务器会让照片留在你自己运营的环境中，而 OpenAI、OpenRouter、Venice、Ollama Cloud 或 Claude 则通过你自己的账户接收图像。开发者表示，增强功能默认关闭。",
         "bullets": [
           "开源，许可为 AGPL-3.0-only，据开发者介绍免费；提供 linux/amd64 和 linux/arm64 容器镜像，也可直接用 Node.js 运行。",
-          "需要已有的 Immich 服务器（据开发者介绍为 2.0 或更高版本）和 Immich API 密钥。",
+          "需要已有的 Immich 服务器和 API 密钥；1.3 起的版本在 Immich 4 及以上测试。",
           "为可信的家庭网络设计：一个共享密码、明文 HTTP，开发者不建议做端口转发。"
         ],
         "updatedDate": "2026-12-24"
@@ -1858,6 +2279,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Pictaria Server",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1868,6 +2293,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 提供方",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1913,8 +2350,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights、Enrich、Curate、Smart Albums 以及独立应用 Pictaria Frame 的管理中心，都在一个网页面板里。",
           "AI 是可选的：据开发者介绍，增强功能默认关闭，你可选择本地或云端模型。",
           "许可为 AGPL-3.0-only；据开发者介绍，没有许可密钥、功能限制或遥测。",
-          "1.2.6 版于 2026年12月19日发布。",
+          "1.4.0 版于 2026年12月31日发布。",
           "访问只靠一个共享密码；开发者把它设计为局域网工具，而非直接暴露到互联网。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未经实测：本评测依据代码仓库、文档和开发者网站。"
+          }
         ]
       },
       "getIt": {
@@ -1963,6 +2406,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "需要一台运行中的 Immich 服务器和 Immich API 密钥；文档列出了最小权限密钥需要勾选的 15 项权限。发布版本提供的是容器镜像，没有安装文件。条款中写明 AEDR Advisors LLC 以及适用怀俄明州法律的条款。独立的 Android 相框应用 Pictaria Frame 不在本文范围内。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Pictaria Server",
+        "content": [
+          "**依据[快速开始](https://github.com/pictaria-ai/pictaria-server#quick-start-docker)和[首次运行清单](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)的 Docker 步骤。**"
+        ],
+        "numberedItems": [
+          "新建文件夹，从所需版本标签下载 docker-compose.yml 和 .env.example（另存为 .env）。",
+          "在 .env 中设置 IMMICH_BASE_URL、IMMICH_API_KEY 和非空的 APP_PASSWORD。",
+          "运行 `docker compose pull` 和 `docker compose up -d`。",
+          "打开 `http://你的主机:4080` 并登录。",
+          "在 Immich 中为密钥所属账户启用标签功能。",
+          "可选：在 Settings → AI Providers 选择 AI 服务并开始 Enrich。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1973,11 +2431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "属性": "版本",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "属性": "最近更新",
-            "Pictaria Server": "2026年12月19日"
+            "Pictaria Server": "2026年12月31日"
           },
           {
             "属性": "许可",
@@ -2056,11 +2514,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "开发者的模型列表把云端模型（Venice、OpenAI）作为其参考安装的起点，并把 LM Studio 和 Ollama 模型列为本地备选，没有提供硬件基准测试。"
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "columns": [
+          "模型",
+          "下载大小",
+          "说明"
+        ],
+        "rows": [
+          {
+            "模型": "qwen3-vl:8b",
+            "下载大小": "约 6 GB",
+            "说明": "开发者已测试"
+          },
+          {
+            "模型": "gemma3:4b",
+            "下载大小": "约 3 GB",
+            "说明": "最轻量，描述较简单"
+          },
+          {
+            "模型": "qwen3-vl:30b",
+            "下载大小": "约 19 GB",
+            "说明": "需 48 GB 以上统一内存"
+          }
+        ],
+        "note": "文档未给出服务器本身的最低要求；上表是 AI 模型的 [Ollama 示例](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero)。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**夜间批量打标签。** 用本地模型运行 Enrich，标签可同步回 Immich。",
+          "**从连拍中选最好的一张。** Curate 把相似照片分组并给出建议，由你确认。",
+          "**“Top 50”相册。** Best of 模式的自由文本 Smart Album 按你的 Curate 决定和照片评分排序（[相册说明](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md)）。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**在 Docker 中用 127.0.0.1 连接 Ollama。** 那是容器本身；文档给出 `http://host.docker.internal:11434`。",
+          "**忘记在 Immich 中开启 Tags。** 仅有密钥权限不够（[清单](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)）。",
+          "**给服务器做端口转发。** 它使用单一密码的明文 HTTP；请用 VPN 或反向代理。",
+          "**不看说明就升级。** 新版本会更改数据库结构；请查看 [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据开发者介绍，Pictaria Server 没有遥测、分析功能，也没有由 Pictaria 运营的云服务，只会联系你自己配置的服务。** PromptQuorum 没有检查其网络流量。"
+          "**据开发者介绍，Pictaria Server 没有遥测、分析功能，也没有由 Pictaria 运营的云服务，只会联系你自己配置的服务。**"
         ],
         "items": [
           "Immich 服务器提供照片，据开发者介绍，只接收你启用的标签、相册、描述或位置信息。",
@@ -2117,7 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "必须有 Immich 吗？",
-            "a": "是的。它是为一个 Immich 照片库设计的配套工具，据 README，需要 Immich 2.0 或更高版本。"
+            "a": "是的。它是一个 Immich 照片库的配套工具。据文档，1.3 起的版本面向 Immich 4 及以上开发和测试；Immich 2 和 3 仍可连接，但不再测试。"
           },
           {
             "q": "AI 是在本地运行吗？",
@@ -2142,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Pictaria Server 适合自己运行 Immich 服务器、想要统计、最佳照片筛选和规则相册的用户，AI 可以留在本地模型上，也可以使用云端模型。",
-          "需要注意：它需要已有的 Immich 服务器，是只有一个共享密码的局域网工具；本地 AI 需要你自己配置，而开发者自己的模型列表把云端模型作为起点；代码仓库创建于 2026年8月；PromptQuorum 没有实际测试过。"
+          "需要注意：它需要已有的 Immich 服务器，是只有一个共享密码的局域网工具；本地 AI 需要你自己配置，而开发者自己的模型列表把云端模型作为起点；代码仓库创建于 2026年8月。"
         ]
       },
       "sources": {
@@ -2155,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pictaria 使用条款](https://pictaria.ai/terms) — 许可说明、适用法律和支持者计划。",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — 本地与云端提供方。",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — 威胁模型和受支持的版本。",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — 1.2.6 版和容器说明。"
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — 1.4.0 版和容器说明。"
         ]
       },
       "relatedReading": {
@@ -2168,7 +2672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2176,11 +2680,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-pt.webp",
-    "title": "Pictaria Server: análise das ferramentas de fotos auto-hospedadas para o Immich com IA local opcional",
-    "seoTitle": "Pictaria Server: análise de fotos com IA local no Immich",
+    "title": "Pictaria Server Review: fotos com IA local no Immich",
+    "seoTitle": "Pictaria Server Review: fotos com IA local no Immich",
     "intro": "O Pictaria Server é um complemento de código aberto para a biblioteca de fotos Immich que o desenvolvedor oferece gratuitamente. Segundo o desenvolvedor, ele roda como um contêiner no seu próprio hardware e oferece estatísticas da biblioteca, legendas e tags de IA opcionais, um fluxo de revisão das suas melhores fotos e álbuns que se atualizam sozinhos. Esta análise mostra o que ele faz, quais provedores de IA aceita, o que sai da sua rede e com o que compará-lo.",
-    "metaDescription": "O Pictaria Server é um complemento auto-hospedado AGPL-3.0 para o Immich: estatísticas, tags de IA, melhores fotos e Smart Albums. IA local ou na nuvem.",
-    "twitterDescription": "Análise do Pictaria Server: complemento auto-hospedado do Immich em que você escolhe um modelo de IA local ou na nuvem. Fontes conferidas, sem teste próprio.",
+    "metaDescription": "Tags com IA local, melhor foto e álbuns Best-of para o Immich. O Pictaria Server é grátis (AGPL-3.0) e usa Ollama, LM Studio ou llama.cpp.",
+    "twitterDescription": "Pictaria Server: tags com IA local, revisão das melhores fotos e álbuns Best-of para o Immich.",
     "audience": "Usuários do Immich com servidor próprio que querem estatísticas da biblioteca, marcação por IA, revisão das melhores fotos e álbuns baseados em regras, com a escolha de um modelo de IA local ou na nuvem.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2195,14 +2699,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Pictaria Server é um complemento auto-hospedado para a biblioteca de fotos Immich que acrescenta estatísticas, enriquecimento por IA opcional, um fluxo de revisão das melhores fotos e Smart Albums baseados em regras.** Segundo o desenvolvedor, ele roda como um contêiner no seu próprio hardware, e o enriquecimento por IA pode usar um modelo local via Ollama, LM Studio ou llama.cpp, ou um provedor na nuvem que você configurar. Esta análise se baseia no repositório, na documentação e no site do desenvolvedor, não em testes próprios.",
+    "leadAnswerBlock": "**O Pictaria Server adiciona à sua biblioteca Immich tags e legendas com um modelo local no Ollama, LM Studio ou llama.cpp, e monta álbuns Best-of ordenados pelas suas escolhas.** Segundo o desenvolvedor, ele roda em um único contêiner no seu hardware; o enriquecimento é opcional e um provedor na nuvem também pode ser escolhido.",
     "quickAnswerTop": {
       "pt": {
         "question": "A IA do Pictaria Server roda localmente?",
         "answer": "Pode rodar, segundo o desenvolvedor. O desenvolvedor afirma que o Pictaria Server em si roda no seu próprio hardware e não é um serviço na nuvem. Para o enriquecimento por IA, você escolhe o modelo: segundo o desenvolvedor, Ollama, LM Studio ou um servidor llama.cpp mantêm as fotos em uma infraestrutura que você opera, enquanto OpenAI, OpenRouter, Venice, Ollama Cloud ou Claude recebem as imagens pela sua própria conta. O desenvolvedor afirma que o enriquecimento vem desativado por padrão.",
         "bullets": [
           "Código aberto sob AGPL-3.0-only e gratuito, segundo o desenvolvedor; uma imagem de contêiner para linux/amd64 e linux/arm64, ou Node.js direto.",
-          "Exige um servidor Immich existente (2.0 ou mais recente, segundo o desenvolvedor) e uma chave de API do Immich.",
+          "Exige um servidor Immich e uma chave de API; versões a partir da 1.3 são testadas com Immich 4 ou mais novo.",
           "Feito para uma rede doméstica confiável: uma senha compartilhada, HTTP sem criptografia, e o desenvolvedor desaconselha redirecionar portas."
         ],
         "updatedDate": "2026-12-24"
@@ -2218,6 +2722,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Pictaria Server",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2228,6 +2736,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Provedores de IA",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2273,8 +2793,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights, Enrich, Curate, Smart Albums e um centro para o app separado Pictaria Frame, tudo em um painel web.",
           "A IA é opcional: segundo o desenvolvedor, o enriquecimento vem desativado por padrão e você escolhe um modelo local ou na nuvem.",
           "Licença AGPL-3.0-only; o desenvolvedor afirma que não há chaves de licença, recursos bloqueados nem telemetria.",
-          "A versão 1.2.6 foi lançada em 19 de dezembro de 2026.",
+          "A versão 1.4.0 foi lançada em 31 de dezembro de 2026.",
           "O acesso é uma senha compartilhada; o desenvolvedor o criou como ferramenta de rede local, não para exposição direta à internet."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Não testado na prática: esta análise se baseia no repositório, na documentação e no site do desenvolvedor."
+          }
         ]
       },
       "getIt": {
@@ -2323,6 +2849,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Exige um servidor Immich em funcionamento e uma chave de API do Immich; a documentação lista 15 permissões para uma chave com privilégios mínimos. As versões trazem uma imagem de contêiner, não arquivos de instalação. Os termos citam a AEDR Advisors LLC e uma cláusula de lei aplicável do estado de Wyoming. O Pictaria Frame, app Android de porta-retratos, é separado e não é coberto aqui."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Pictaria Server",
+        "content": [
+          "**Passos com Docker segundo o [início rápido](https://github.com/pictaria-ai/pictaria-server#quick-start-docker) e a [lista da primeira execução](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md).**"
+        ],
+        "numberedItems": [
+          "Crie uma pasta e baixe docker-compose.yml e .env.example (salve como .env) da tag de versão escolhida.",
+          "No .env, defina IMMICH_BASE_URL, IMMICH_API_KEY e um APP_PASSWORD não vazio.",
+          "Rode `docker compose pull` e `docker compose up -d`.",
+          "Abra `http://seu-host:4080` e entre.",
+          "No Immich, ative as tags na conta dona da chave.",
+          "Opcional: escolha um provedor de IA em Settings → AI Providers e inicie o Enrich."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2333,11 +2874,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versão",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "Característica": "Última atualização",
-            "Pictaria Server": "19 de dezembro de 2026"
+            "Pictaria Server": "31 de dezembro de 2026"
           },
           {
             "Característica": "Licença",
@@ -2416,11 +2957,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "A lista de modelos do desenvolvedor cita modelos na nuvem (Venice, OpenAI) como ponto de partida da instalação de referência e lista modelos do LM Studio e do Ollama como alternativas locais, sem benchmarks de hardware."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "columns": [
+          "Modelo",
+          "Download",
+          "Observação"
+        ],
+        "rows": [
+          {
+            "Modelo": "qwen3-vl:8b",
+            "Download": "~6 GB",
+            "Observação": "Testado pelo desenvolvedor"
+          },
+          {
+            "Modelo": "gemma3:4b",
+            "Download": "~3 GB",
+            "Observação": "O mais leve; textos simples"
+          },
+          {
+            "Modelo": "qwen3-vl:30b",
+            "Download": "~19 GB",
+            "Observação": "48 GB+ de memória unificada"
+          }
+        ],
+        "note": "A documentação não define mínimo para o servidor; estes são os [exemplos com Ollama](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero) para o modelo de IA."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Marcar a biblioteca durante a noite.** Rode o Enrich com um modelo local; as tags podem voltar para o Immich.",
+          "**Escolher a melhor foto de uma sequência.** O Curate agrupa quase duplicatas e sugere uma para você confirmar.",
+          "**Um álbum “Top 50”.** Um Smart Album de texto livre no modo Best of ordena os resultados pelas suas decisões no Curate e pelas notas ([álbuns](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Usar 127.0.0.1 para o Ollama a partir do Docker.** É o próprio contêiner; a documentação indica `http://host.docker.internal:11434`.",
+          "**Esquecer de ativar Tags no Immich.** As permissões da chave não bastam ([lista](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**Abrir uma porta para o servidor.** Ele usa HTTP sem criptografia com uma senha; use VPN ou proxy reverso.",
+          "**Atualizar sem ler as notas.** As versões mudam o esquema do banco; veja [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo o desenvolvedor, o Pictaria Server não tem telemetria, análises nem serviço na nuvem operado pelo Pictaria, e só contata os serviços que você configurar.** O PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo o desenvolvedor, o Pictaria Server não tem telemetria, análises nem serviço na nuvem operado pelo Pictaria, e só contata os serviços que você configurar.**"
         ],
         "items": [
           "Seu servidor Immich fornece as fotos e, segundo o desenvolvedor, recebe apenas as tags, os álbuns, as descrições ou os locais que você ativar.",
@@ -2477,7 +3064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Preciso do Immich?",
-            "a": "Sim. Ele foi feito como complemento de uma biblioteca Immich e exige Immich 2.0 ou mais recente, segundo o README."
+            "a": "Sim. É um complemento de uma biblioteca Immich. Segundo a documentação, as versões a partir da 1.3 são feitas e testadas para Immich 4 ou mais novo; Immich 2 e 3 ainda conectam, mas não são mais testados."
           },
           {
             "q": "A IA roda localmente?",
@@ -2502,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Pictaria Server serve para usuários do Immich com servidor próprio que querem estatísticas, revisão das melhores fotos e álbuns baseados em regras, com a liberdade de manter a IA em um modelo local ou usar um na nuvem.",
-          "As ressalvas: exige um servidor Immich existente, é uma ferramenta de rede local com uma senha compartilhada, a IA local precisa ser configurada por você enquanto a lista de modelos do próprio desenvolvedor cita modelos na nuvem como ponto de partida, o repositório foi criado em agosto de 2026 e o PromptQuorum não o testou na prática."
+          "As ressalvas: exige um servidor Immich existente, é uma ferramenta de rede local com uma senha compartilhada, a IA local precisa ser configurada por você enquanto a lista de modelos do próprio desenvolvedor cita modelos na nuvem como ponto de partida, o repositório foi criado em agosto de 2026."
         ]
       },
       "sources": {
@@ -2515,7 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Termos do Pictaria](https://pictaria.ai/terms) — referência à licença, lei aplicável e programa de apoiadores.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — provedores, locais e na nuvem.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — modelo de ameaças e versões com suporte.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — versão 1.2.6 e nota sobre o contêiner."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — versão 1.4.0 e nota sobre o contêiner."
         ]
       },
       "relatedReading": {
@@ -2528,7 +3115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2536,11 +3123,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-ar.webp",
-    "title": "مراجعة Pictaria Server: أدوات صور مستضافة ذاتيًا لـ Immich مع ذكاء اصطناعي محلي اختياري",
-    "seoTitle": "Pictaria Server: أدوات صور بذكاء اصطناعي محلي لـ Immich",
+    "title": "مراجعة Pictaria Server: صور بذكاء محلي لـ Immich",
+    "seoTitle": "مراجعة Pictaria Server: صور بذكاء محلي لـ Immich",
     "intro": "Pictaria Server إضافة مفتوحة المصدر لمكتبة الصور Immich تقدّمها الجهة المطوّرة مجانًا. وبحسب الجهة المطوّرة، يعمل كحاوية واحدة على جهازك الخاص ويقدّم إحصاءات للمكتبة، ووصفًا ووسومًا بالذكاء الاصطناعي بشكل اختياري، وسير عمل لمراجعة أفضل لقطاتك، وألبومات تُحدَّث تلقائيًا. تشرح هذه المراجعة ما يفعله، ومزوّدي الذكاء الاصطناعي المدعومين، وما يغادر شبكتك، وما يمكن مقارنته به.",
-    "metaDescription": "Pictaria Server إضافة مستضافة ذاتيًا بترخيص AGPL-3.0 لـ Immich: إحصاءات ووسوم بالذكاء الاصطناعي وألبومات ذكية. الذكاء الاصطناعي محلي أو سحابي.",
-    "twitterDescription": "مراجعة Pictaria Server: إضافة مستضافة ذاتيًا لـ Immich تختار فيها نموذجًا محليًا أو سحابيًا. المصادر مراجَعة دون اختبار عملي.",
+    "metaDescription": "وسوم بذكاء اصطناعي محلي واختيار أفضل اللقطات وألبومات Best-of لـ Immich. يأتي Pictaria Server مجانيًا برخصة AGPL-3.0 مع Ollama.",
+    "twitterDescription": "Pictaria Server: وسوم بذكاء محلي وألبومات Best-of لمكتبة Immich.",
     "audience": "مستخدمو Immich الذين يشغّلون خادمهم الخاص ويريدون إحصاءات المكتبة والوسم بالذكاء الاصطناعي ومراجعة أفضل الصور وألبومات قائمة على القواعد، مع حرية اختيار نموذج محلي أو سحابي.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2555,14 +3142,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server إضافة مستضافة ذاتيًا لمكتبة الصور Immich تضيف إحصاءات وإثراءً اختياريًا بالذكاء الاصطناعي وسير عمل لمراجعة أفضل الصور وألبومات ذكية قائمة على القواعد.** بحسب الجهة المطوّرة، يعمل كحاوية واحدة على جهازك الخاص، ويمكن للإثراء بالذكاء الاصطناعي استخدام نموذج محلي عبر Ollama أو LM Studio أو llama.cpp، أو مزوّد سحابي تضبطه بنفسك. تستند هذه المراجعة إلى المستودع والوثائق وموقع الجهة المطوّرة، وليس إلى اختبار عملي.",
+    "leadAnswerBlock": "**‏يضيف Pictaria Server إلى مكتبة Immich وسومًا ووصفًا بنموذج محلي عبر Ollama أو LM Studio أو llama.cpp، وينشئ ألبومات Best-of مرتبة بحسب اختياراتك.** وبحسب الجهة المطوّرة يعمل في حاوية واحدة على عتادك؛ والإثراء اختياري ويمكن اختيار مزوّد سحابي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل الذكاء الاصطناعي في Pictaria Server محليًا؟",
         "answer": "يمكنه ذلك بحسب الجهة المطوّرة. وتذكر الجهة المطوّرة أن Pictaria Server نفسه يعمل على جهازك الخاص وليس خدمة سحابية. وتختار أنت نموذج الإثراء: بحسب الجهة المطوّرة، يُبقي Ollama أو LM Studio أو خادم llama.cpp الصور في بنية تشغّلها أنت، بينما تتلقى OpenAI وOpenRouter وVenice وOllama Cloud وClaude الصور عبر حسابك الخاص. وتذكر الجهة المطوّرة أن الإثراء متوقف افتراضيًا.",
         "bullets": [
           "مفتوح المصدر بترخيص AGPL-3.0-only ومجاني بحسب الجهة المطوّرة؛ صورة حاوية لـ linux/amd64 وlinux/arm64، أو Node.js مباشرة.",
-          "يتطلب خادم Immich قائمًا (الإصدار 2.0 أو أحدث بحسب الجهة المطوّرة) ومفتاح API من Immich.",
+          "يتطلب خادم Immich ومفتاح API؛ الإصدارات منذ 1.3 مُختبرة على Immich 4 فأحدث.",
           "مصمم لشبكة منزلية موثوقة: كلمة مرور مشتركة واحدة وHTTP غير مشفّر، وتنصح الجهة المطوّرة بعدم فتح المنافذ على الإنترنت."
         ],
         "updatedDate": "2026-12-24"
@@ -2578,6 +3165,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "خطوات إعداد Pictaria Server",
+        "anchor": "setup"
+      },
+      {
         "label": "لمحة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2588,6 +3179,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "مزوّدو الذكاء الاصطناعي",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2633,8 +3236,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights وEnrich وCurate وSmart Albums ومركز لتطبيق Pictaria Frame المستقل، كلها في لوحة ويب واحدة.",
           "الذكاء الاصطناعي اختياري: بحسب الجهة المطوّرة، الإثراء متوقف افتراضيًا وتختار نموذجًا محليًا أو سحابيًا.",
           "ترخيص AGPL-3.0-only؛ وتذكر الجهة المطوّرة أنه لا توجد مفاتيح ترخيص ولا ميزات مقفلة ولا قياس عن بُعد.",
-          "صدر الإصدار 1.2.6 في 19 ديسمبر 2026.",
+          "صدر الإصدار 1.4.0 في 31 ديسمبر 2026.",
           "الوصول بكلمة مرور مشتركة واحدة؛ وقد صممته الجهة المطوّرة كأداة للشبكة المحلية لا للتعرّض المباشر للإنترنت."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نختبره عمليًا: تستند هذه المراجعة إلى المستودع والتوثيق وموقع المطوّر."
+          }
         ]
       },
       "getIt": {
@@ -2683,6 +3292,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "يتطلب خادم Immich قيد التشغيل ومفتاح API من Immich؛ وتسرد الوثائق 15 صلاحية لمفتاح بأقل الامتيازات. تتضمن الإصدارات صورة حاوية وليس ملفات تثبيت. تذكر الشروط شركة AEDR Advisors LLC وبند القانون الواجب التطبيق لولاية وايومنغ. أما Pictaria Frame، تطبيق إطار الصور المستقل لنظام Android، فلا تغطيه هذه المراجعة."
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد Pictaria Server",
+        "content": [
+          "**خطوات Docker من [البدء السريع](https://github.com/pictaria-ai/pictaria-server#quick-start-docker) و[قائمة التشغيل الأول](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md).**"
+        ],
+        "numberedItems": [
+          "أنشئ مجلدًا ونزّل docker-compose.yml و‎.env.example (احفظه باسم ‎.env) من وسم الإصدار المطلوب.",
+          "اضبط في ‎.env القيم IMMICH_BASE_URL وIMMICH_API_KEY وAPP_PASSWORD غير فارغة.",
+          "شغّل `docker compose pull` ثم `docker compose up -d`.",
+          "افتح `http://your-host:4080` وسجّل الدخول.",
+          "فعّل الوسوم في Immich للحساب المالك للمفتاح.",
+          "اختياري: اختر مزوّد الذكاء الاصطناعي من Settings → AI Providers وابدأ Enrich."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "لمحة سريعة",
@@ -2693,11 +3317,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخاصية": "الإصدار",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "الخاصية": "آخر تحديث",
-            "Pictaria Server": "19 ديسمبر 2026"
+            "Pictaria Server": "31 ديسمبر 2026"
           },
           {
             "الخاصية": "الرخصة",
@@ -2776,11 +3400,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "تذكر قائمة النماذج لدى الجهة المطوّرة نماذج سحابية (Venice وOpenAI) كنقطة بداية في تثبيتها المرجعي، وتسرد نماذج LM Studio وOllama كبدائل محلية، دون اختبارات أداء للعتاد."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "columns": [
+          "النموذج",
+          "التنزيل",
+          "ملاحظة"
+        ],
+        "rows": [
+          {
+            "النموذج": "qwen3-vl:8b",
+            "التنزيل": "نحو 6 غيغابايت",
+            "ملاحظة": "اختبره المطوّر"
+          },
+          {
+            "النموذج": "gemma3:4b",
+            "التنزيل": "نحو 3 غيغابايت",
+            "ملاحظة": "الأخف؛ وصف أبسط"
+          },
+          {
+            "النموذج": "qwen3-vl:30b",
+            "التنزيل": "نحو 19 غيغابايت",
+            "ملاحظة": "ذاكرة موحدة 48 غيغابايت فأكثر"
+          }
+        ],
+        "note": "لا يحدد التوثيق حدًا أدنى للخادم نفسه؛ وهذه [أمثلة Ollama](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero) لنموذج الذكاء الاصطناعي."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**وسم المكتبة ليلًا.** شغّل Enrich بنموذج محلي؛ ويمكن مزامنة الوسوم إلى Immich.",
+          "**اختيار أفضل لقطة متتالية.** يجمع Curate الصور المتشابهة ويقترح واحدة تؤكدها أنت.",
+          "**ألبوم «أفضل 50».** ألبوم ذكي بنص حر في وضع Best of يرتب النتائج حسب قراراتك في Curate وتقييمات الصور ([الألبومات](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**استخدام 127.0.0.1 لـ Ollama من داخل Docker.** هذا هو الحاوية نفسها؛ يذكر التوثيق `http://host.docker.internal:11434`.",
+          "**نسيان تفعيل Tags في Immich.** صلاحيات المفتاح وحدها لا تكفي ([القائمة](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**فتح منفذ للخادم.** يستخدم HTTP غير مشفّر بكلمة مرور واحدة؛ استخدم VPN أو وكيلًا عكسيًا.",
+          "**الترقية دون قراءة الملاحظات.** تغيّر الإصدارات بنية قاعدة البيانات؛ راجع [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**بحسب الجهة المطوّرة، لا يتضمن Pictaria Server قياسًا عن بُعد ولا تحليلات ولا خدمة سحابية تديرها Pictaria، ولا يتصل إلا بالخدمات التي تضبطها أنت.** لم تفحص PromptQuorum حركة الشبكة."
+          "**بحسب الجهة المطوّرة، لا يتضمن Pictaria Server قياسًا عن بُعد ولا تحليلات ولا خدمة سحابية تديرها Pictaria، ولا يتصل إلا بالخدمات التي تضبطها أنت.**"
         ],
         "items": [
           "يوفّر خادم Immich الصور، وبحسب الجهة المطوّرة لا يتلقى إلا الوسوم والألبومات والأوصاف أو المواقع التي تفعّلها.",
@@ -2837,7 +3507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل أحتاج إلى Immich؟",
-            "a": "نعم. صُمم كمرافق لمكتبة Immich واحدة ويتطلب Immich 2.0 أو أحدث بحسب README."
+            "a": "نعم. هو مرافق لمكتبة Immich واحدة. وبحسب التوثيق بُنيت الإصدارات منذ 1.3 واختُبرت لإصدار Immich 4 فأحدث؛ ولا يزال Immich 2 و3 يتصلان لكنهما لم يعودا يُختبران."
           },
           {
             "q": "هل يعمل الذكاء الاصطناعي محليًا؟",
@@ -2862,7 +3532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Pictaria Server مستخدمي Immich الذين يشغّلون خادمهم الخاص ويريدون إحصاءات ومراجعة أفضل الصور وألبومات قائمة على القواعد، مع حرية إبقاء الذكاء الاصطناعي على نموذج محلي أو استخدام نموذج سحابي.",
-          "التحفظات: يحتاج إلى خادم Immich قائم، وهو أداة للشبكة المحلية بكلمة مرور مشتركة واحدة، والذكاء الاصطناعي المحلي عليك إعداده بينما تذكر قائمة النماذج لدى الجهة المطوّرة نماذج سحابية كنقطة بداية، وأُنشئ المستودع في أغسطس 2026، ولم تختبره PromptQuorum عمليًا."
+          "التحفظات: يحتاج إلى خادم Immich قائم، وهو أداة للشبكة المحلية بكلمة مرور مشتركة واحدة، والذكاء الاصطناعي المحلي عليك إعداده بينما تذكر قائمة النماذج لدى الجهة المطوّرة نماذج سحابية كنقطة بداية، وأُنشئ المستودع في أغسطس 2026."
         ]
       },
       "sources": {
@@ -2875,7 +3545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[شروط Pictaria](https://pictaria.ai/terms) — الإشارة إلى الترخيص والقانون الواجب التطبيق وبرنامج الداعمين.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — المزوّدون المحليون والسحابيون.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — نموذج التهديدات والإصدارات المدعومة.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — الإصدار 1.2.6 وملاحظة الحاوية."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — الإصدار 1.4.0 وملاحظة الحاوية."
         ]
       },
       "relatedReading": {
@@ -2888,7 +3558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2896,11 +3566,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/pictaria-server-review-hero-ko.webp",
-    "title": "Pictaria Server 리뷰: Immich용 셀프 호스팅 사진 도구와 선택형 로컬 AI",
-    "seoTitle": "Pictaria Server: Immich용 로컬 AI 사진 도구",
+    "title": "Pictaria Server 리뷰: Immich 로컬 AI 사진",
+    "seoTitle": "Pictaria Server 리뷰: Immich 로컬 AI 사진",
     "intro": "Pictaria Server는 사진 라이브러리 Immich를 위한 오픈 소스 확장으로, 개발사가 무료로 제공합니다. 개발사에 따르면 내 하드웨어에서 컨테이너 하나로 실행되며, 라이브러리 통계, 선택형 AI 캡션과 태그, 베스트 샷 선별 과정, 자동으로 갱신되는 앨범을 제공합니다. 이 리뷰에서는 기능, 사용할 수 있는 AI 제공자, 네트워크 밖으로 나가는 데이터, 비교 대상을 다룹니다.",
-    "metaDescription": "Pictaria Server는 AGPL-3.0 셀프 호스팅 Immich 확장으로 통계, AI 태그, 베스트 샷 선별, 스마트 앨범을 제공합니다. AI는 로컬 또는 클라우드. 개인정보, FAQ.",
-    "twitterDescription": "Pictaria Server 리뷰: 로컬 또는 클라우드 AI 모델을 고를 수 있는 셀프 호스팅 Immich 확장. 자료 확인, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "Immich에 로컬 AI 태그, 베스트 컷 선택, Best-of 앨범을 더하세요. Pictaria Server는 AGPL-3.0 무료이며 Ollama와 LM Studio를 지원합니다.",
+    "twitterDescription": "Pictaria Server: Immich 라이브러리에 로컬 AI 태그와 Best-of 앨범을 더합니다.",
     "audience": "자체 서버에서 Immich를 운영하며 라이브러리 통계, AI 태깅, 베스트 샷 선별, 규칙 기반 앨범을 원하는 분을 위한 글입니다. AI 모델은 로컬과 클라우드 중에서 고를 수 있습니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2915,14 +3585,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Pictaria Server는 통계, 선택형 AI 보강, 베스트 샷 선별 과정, 규칙 기반 스마트 앨범을 Immich에 더해 주는 셀프 호스팅 확장입니다.** 개발사에 따르면 내 하드웨어에서 컨테이너 하나로 실행되며, AI 보강은 Ollama, LM Studio, llama.cpp를 통한 로컬 모델이나 직접 설정한 클라우드 제공자를 쓸 수 있습니다. 이 리뷰는 저장소, 문서, 개발사 웹사이트를 바탕으로 하며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**Pictaria Server는 Ollama, LM Studio, llama.cpp의 로컬 모델로 Immich 사진에 AI 태그와 설명을 붙이고, 내가 고른 결과를 반영한 Best-of 앨범을 만듭니다.** 개발사에 따르면 내 하드웨어의 컨테이너 하나로 실행되며, AI 처리는 선택 사항이고 클라우드 제공업체를 고를 수도 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Pictaria Server의 AI는 로컬에서 실행되나요?",
         "answer": "개발사에 따르면 그렇게 할 수 있습니다. 개발사는 Pictaria Server 자체가 내 하드웨어에서 실행되며 클라우드 서비스가 아니라고 밝힙니다. AI 보강에 쓸 모델은 직접 고릅니다. 개발사에 따르면 Ollama, LM Studio, llama.cpp 서버를 쓰면 사진이 내가 운영하는 환경에 머물고, OpenAI, OpenRouter, Venice, Ollama Cloud, Claude를 쓰면 내 계정을 통해 이미지가 제공자에게 전달됩니다. 개발사는 AI 보강이 기본값으로 꺼져 있다고 밝힙니다.",
         "bullets": [
           "AGPL-3.0-only 라이선스의 오픈 소스이며 개발사에 따르면 무료입니다. linux/amd64와 linux/arm64용 컨테이너 이미지 또는 Node.js 직접 실행을 지원합니다.",
-          "기존 Immich 서버(개발사에 따르면 2.0 이상)와 Immich API 키가 필요합니다.",
+          "기존 Immich 서버와 API 키가 필요하며, 1.3 이후 버전은 Immich 4 이상에서 테스트됩니다.",
           "신뢰할 수 있는 가정 내 네트워크용으로 설계되었습니다. 공유 비밀번호 하나, 암호화되지 않은 HTTP를 쓰며 개발사는 포트 포워딩을 권하지 않습니다."
         ],
         "updatedDate": "2026-12-24"
@@ -2938,6 +3608,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Pictaria Server 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2948,6 +3622,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 제공자",
         "anchor": "ai-providers"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2993,8 +3679,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Insights, Enrich, Curate, Smart Albums와 별도 앱 Pictaria Frame용 허브를 웹 대시보드 하나에 담았습니다.",
           "AI는 선택 사항입니다. 개발사에 따르면 AI 보강은 기본값으로 꺼져 있으며 로컬 또는 클라우드 모델을 고릅니다.",
           "AGPL-3.0-only 라이선스이며 개발사에 따르면 라이선스 키, 기능 제한, 원격 측정이 없습니다.",
-          "버전 1.2.6은 2026년 12월 19일에 릴리스되었습니다.",
+          "버전 1.4.0은 2026년 12월 31일에 릴리스되었습니다.",
           "접근은 공유 비밀번호 하나로 이루어집니다. 개발사는 인터넷에 직접 노출하는 용도가 아니라 LAN용 도구로 만들었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 저장소, 문서, 개발사 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -3043,6 +3735,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "실행 중인 Immich 서버와 Immich API 키가 필요하며, 문서에는 최소 권한 키에 체크할 권한 15개가 나와 있습니다. 릴리스는 컨테이너 이미지를 제공하고 설치 파일은 없습니다. 이용 약관에는 AEDR Advisors LLC와 와이오밍주법을 준거법으로 하는 조항이 나옵니다. 별도의 Android 포토 프레임 앱인 Pictaria Frame은 여기서 다루지 않습니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Pictaria Server 설치 방법",
+        "content": [
+          "**[빠른 시작](https://github.com/pictaria-ai/pictaria-server#quick-start-docker)과 [첫 실행 체크리스트](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md) 기준 Docker 단계입니다.**"
+        ],
+        "numberedItems": [
+          "폴더를 만들고 원하는 릴리스 태그에서 docker-compose.yml과 .env.example(.env로 저장)을 받습니다.",
+          ".env에 IMMICH_BASE_URL, IMMICH_API_KEY, 비어 있지 않은 APP_PASSWORD를 설정합니다.",
+          "`docker compose pull`과 `docker compose up -d`를 실행합니다.",
+          "`http://호스트:4080`을 열고 로그인합니다.",
+          "Immich에서 키 소유 계정의 태그 기능을 켭니다.",
+          "선택: Settings → AI Providers에서 AI를 고르고 Enrich를 시작합니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -3053,11 +3760,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Pictaria Server": "1.2.6"
+            "Pictaria Server": "1.4.0"
           },
           {
             "항목": "최종 업데이트",
-            "Pictaria Server": "2026년 12월 19일"
+            "Pictaria Server": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -3136,11 +3843,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "개발사의 모델 목록은 참조 설치의 출발점으로 클라우드 모델(Venice, OpenAI)을 들고, LM Studio와 Ollama 모델은 로컬 대안으로 소개하며 하드웨어 벤치마크는 없습니다."
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "columns": [
+          "모델",
+          "다운로드",
+          "비고"
+        ],
+        "rows": [
+          {
+            "모델": "qwen3-vl:8b",
+            "다운로드": "약 6 GB",
+            "비고": "개발사 테스트"
+          },
+          {
+            "모델": "gemma3:4b",
+            "다운로드": "약 3 GB",
+            "비고": "가장 가벼움, 설명은 단순"
+          },
+          {
+            "모델": "qwen3-vl:30b",
+            "다운로드": "약 19 GB",
+            "비고": "통합 메모리 48 GB 이상"
+          }
+        ],
+        "note": "문서는 서버 자체의 최소 사양을 정하지 않습니다. 위 표는 AI 모델용 [Ollama 예시](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md#local-ollama-from-zero)입니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**밤사이 태그 달기.** 로컬 모델로 Enrich를 실행하면 태그를 Immich에 동기화할 수 있습니다.",
+          "**연속 촬영에서 한 장 고르기.** Curate가 비슷한 사진을 묶어 추천하면 직접 확정합니다.",
+          "**\"Top 50\" 앨범.** Best of 모드의 자유 텍스트 Smart Album은 Curate 결정과 사진 점수로 순위를 매깁니다([앨범](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ALBUMS.md))."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Docker에서 Ollama에 127.0.0.1 사용.** 컨테이너 자신을 뜻합니다. 문서는 `http://host.docker.internal:11434`를 안내합니다.",
+          "**Immich의 Tags 켜기를 잊음.** 키 권한만으로는 부족합니다([체크리스트](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/GETTING-STARTED.md)).",
+          "**서버 포트 포워딩.** 비밀번호 하나와 평문 HTTP이므로 VPN이나 리버스 프록시를 쓰십시오.",
+          "**안내를 읽지 않고 업데이트.** 릴리스가 DB 스키마를 바꿉니다. [Upgrading](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/UPGRADING.md)을 확인하십시오."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개발사에 따르면 Pictaria Server에는 원격 측정, 분석 기능, Pictaria가 운영하는 클라우드 서비스가 없으며 사용자가 설정한 서비스에만 연결합니다.** PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
+          "**개발사에 따르면 Pictaria Server에는 원격 측정, 분석 기능, Pictaria가 운영하는 클라우드 서비스가 없으며 사용자가 설정한 서비스에만 연결합니다.**"
         ],
         "items": [
           "Immich 서버가 사진을 제공하며, 개발사에 따르면 사용자가 켠 태그, 앨범, 설명, 위치만 받습니다.",
@@ -3197,7 +3950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Immich가 필요한가요?",
-            "a": "네. Immich 라이브러리 하나를 위한 보조 도구로 만들어졌으며 README에 따르면 Immich 2.0 이상이 필요합니다."
+            "a": "네. Immich 라이브러리 하나를 위한 보조 도구입니다. 문서에 따르면 1.3 이후 버전은 Immich 4 이상용으로 만들어 테스트하며, Immich 2와 3도 연결되지만 더 이상 테스트하지 않습니다."
           },
           {
             "q": "AI가 로컬에서 실행되나요?",
@@ -3222,7 +3975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Pictaria Server는 자체 서버에서 Immich를 운영하며 통계, 베스트 샷 선별, 규칙 기반 앨범을 원하는 분에게 맞고, AI를 로컬 모델에 두거나 클라우드 모델을 쓰는 것을 자유롭게 고를 수 있습니다.",
-          "유의할 점은 다음과 같습니다. 기존 Immich 서버가 필요하고 공유 비밀번호 하나로 쓰는 LAN용 도구이며, 로컬 AI는 직접 설정해야 하는데 개발사의 모델 목록은 출발점으로 클라우드 모델을 듭니다. 저장소는 2026년 8월에 만들어졌고 PromptQuorum은 직접 테스트하지 않았습니다."
+          "유의할 점은 다음과 같습니다. 기존 Immich 서버가 필요하고 공유 비밀번호 하나로 쓰는 LAN용 도구이며, 로컬 AI는 직접 설정해야 하는데 개발사의 모델 목록은 출발점으로 클라우드 모델을 듭니다. 저장소는 2026년 8월에 만들어졌습니다."
         ]
       },
       "sources": {
@@ -3235,7 +3988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pictaria 이용 약관](https://pictaria.ai/terms) — 라이선스 안내, 준거법, 후원자 프로그램.",
           "[docs/ENRICH.md](https://github.com/pictaria-ai/pictaria-server/blob/main/docs/ENRICH.md) — 로컬 및 클라우드 제공자.",
           "[SECURITY.md](https://github.com/pictaria-ai/pictaria-server/blob/main/SECURITY.md) — 위협 모델과 지원 버전.",
-          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — 버전 1.2.6과 컨테이너 안내."
+          "[GitHub Releases](https://github.com/pictaria-ai/pictaria-server/releases) — 버전 1.4.0과 컨테이너 안내."
         ]
       },
       "relatedReading": {
@@ -3247,5 +4000,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
