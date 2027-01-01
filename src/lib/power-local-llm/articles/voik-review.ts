@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Get Voik",
         "content": [
-          "**Download the Mac app from the maker’s website.** The file comes from the project’s GitHub release page. The Windows beta is unsigned, so Windows shows a warning."
+          "**Download the Mac app from the maker’s website.** The file comes from the project’s GitHub release page. The Windows beta is unsigned, so Windows shows a warning. The founder describes Voik as a voice agent for the Mac."
         ],
         "columns": [
           "Item",
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Voik herunterladen",
         "content": [
-          "**Laden Sie die Mac-App von der Website des Anbieters.** Die Datei stammt von der GitHub-Release-Seite des Projekts. Die Windows-Beta ist nicht signiert, Windows zeigt daher eine Warnung."
+          "**Laden Sie die Mac-App von der Website des Anbieters.** Die Datei stammt von der GitHub-Release-Seite des Projekts. Die Windows-Beta ist nicht signiert, Windows zeigt daher eine Warnung. Der Gründer beschreibt Voik als Sprachagenten für den Mac."
         ],
         "columns": [
           "Punkt",
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Descargar Voik",
         "content": [
-          "**Descarga la app para Mac desde la web del fabricante.** El archivo procede de la página de versiones del proyecto en GitHub. La beta para Windows no está firmada y Windows muestra un aviso."
+          "**Descarga la app para Mac desde la web del fabricante.** El archivo procede de la página de versiones del proyecto en GitHub. La beta para Windows no está firmada y Windows muestra un aviso. El fundador describe Voik como un agente de voz para Mac."
         ],
         "columns": [
           "Elemento",
@@ -1268,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Télécharger Voik",
         "content": [
-          "**Téléchargez l’application Mac depuis le site de l’éditeur.** Le fichier provient de la page des versions du projet sur GitHub. La bêta Windows n’est pas signée et Windows affiche un avertissement."
+          "**Téléchargez l’application Mac depuis le site de l’éditeur.** Le fichier provient de la page des versions du projet sur GitHub. La bêta Windows n’est pas signée et Windows affiche un avertissement. Le fondateur présente Voik comme un agent vocal pour Mac."
         ],
         "columns": [
           "Élément",
@@ -1644,7 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Voikをダウンロード",
         "content": [
-          "**Mac版は開発元のサイトからダウンロードします。**ファイルはプロジェクトのGitHubリリースページから配布されます。Windowsベータ版は未署名のため、警告が表示されます。"
+          "**Mac版は開発元のサイトからダウンロードします。**ファイルはプロジェクトのGitHubリリースページから配布されます。Windowsベータ版は未署名のため、警告が表示されます。創業者はVoikをMac向けの音声エージェントと説明しています。"
         ],
         "columns": [
           "項目",
@@ -2020,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Baixar o Voik",
         "content": [
-          "**Baixe o app para Mac no site do fabricante.** O arquivo vem da página de versões do projeto no GitHub. A beta para Windows não é assinada e o Windows exibe um aviso."
+          "**Baixe o app para Mac no site do fabricante.** O arquivo vem da página de versões do projeto no GitHub. A beta para Windows não é assinada e o Windows exibe um aviso. O fundador descreve o Voik como um agente de voz para Mac."
         ],
         "columns": [
           "Item",
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "تنزيل Voik",
         "content": [
-          "**نزّل تطبيق Mac من موقع المطوّر.** يأتي الملف من صفحة إصدارات المشروع على GitHub. النسخة التجريبية لنظام Windows غير موقّعة لذا يظهر تحذير."
+          "**نزّل تطبيق Mac من موقع المطوّر.** يأتي الملف من صفحة إصدارات المشروع على GitHub. النسخة التجريبية لنظام Windows غير موقّعة لذا يظهر تحذير. ويصف المؤسس Voik بأنه وكيل صوتي لنظام Mac."
         ],
         "columns": [
           "البند",
@@ -2772,7 +2772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "下载 Voik",
         "content": [
-          "**请从开发者官网下载 Mac 版。**文件来自项目的 GitHub 发布页。Windows 测试版未签名，系统会弹出警告。"
+          "**请从开发者官网下载 Mac 版。**文件来自项目的 GitHub 发布页。Windows 测试版未签名，系统会弹出警告。创始人将 Voik 描述为面向 Mac 的语音智能体。"
         ],
         "columns": [
           "项目",
@@ -3148,7 +3148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Voik 다운로드",
         "content": [
-          "**제작사 웹사이트에서 Mac 앱을 내려받으십시오.** 파일은 프로젝트의 GitHub 릴리스 페이지에서 제공됩니다. Windows 베타는 서명되지 않아 경고가 표시됩니다."
+          "**제작사 웹사이트에서 Mac 앱을 내려받으십시오.** 파일은 프로젝트의 GitHub 릴리스 페이지에서 제공됩니다. Windows 베타는 서명되지 않아 경고가 표시됩니다. 창업자는 Voik를 Mac용 음성 에이전트라고 설명합니다."
         ],
         "columns": [
           "항목",

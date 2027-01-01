@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik is a closed-source voice agent for macOS 14 or later on Apple silicon that opens apps, clicks and types when you ask.** Its [website](https://voik.app/) says you can use a Voik plan, your own cloud key or a local model through Ollama or a compatible program, and that it is built to ask before it sends, deletes or publishes.`,
           `${factsLine('voik', 'en', LABELS.en)}`,
-          `Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia. On Windows it is a beta: according to the maker it is not signed, and the microphone, live AI services and ordinary Windows 10 and 11 PCs are not tested yet.`,
+          `Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia. On Windows it is a beta: according to the maker it is not signed, and the microphone, live AI services and ordinary Windows 10 and 11 PCs are not tested yet. The founder describes Voik as a voice agent for the Mac.`,
         ],
       },
       picksTable: {
@@ -952,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik ist ein proprietärer Sprachagent für macOS 14 oder neuer auf Apple Silicon, der auf Zuruf Apps öffnet, klickt und tippt.** Laut [Website](https://voik.app/) nutzen Sie einen Voik-Tarif, einen eigenen Cloud-Schlüssel oder ein lokales Modell über Ollama oder ein kompatibles Programm, und er soll vor dem Senden, Löschen oder Veröffentlichen nachfragen.`,
           `${factsLine('voik', 'de', LABELS.de)}`,
-          `Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten. Unter Windows ist es eine Beta: Laut Anbieter ist sie nicht signiert, und Mikrofon, echte KI-Dienste und normale PCs mit Windows 10 und 11 sind noch nicht getestet.`,
+          `Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten. Unter Windows ist es eine Beta: Laut Anbieter ist sie nicht signiert, und Mikrofon, echte KI-Dienste und normale PCs mit Windows 10 und 11 sind noch nicht getestet. Der Gründer beschreibt Voik als Sprachagenten für den Mac.`,
         ],
       },
       picksTable: {
@@ -1240,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik est un agent vocal propriétaire pour macOS 14 ou plus récent sur Apple silicon qui ouvre des applications, clique et tape à la demande.** Son [site](https://voik.app/) indique que vous pouvez utiliser un forfait Voik, votre clé cloud ou un modèle local via Ollama ou un programme compatible, et qu’il est conçu pour demander avant d’envoyer, supprimer ou publier.`,
           `${factsLine('voik', 'fr', LABELS.fr)}`,
-          `À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie. Sous Windows, c’est une bêta : selon l’éditeur, elle n’est pas signée, et le micro, les services d’IA réels et les PC Windows 10 et 11 ordinaires ne sont pas encore testés.`,
+          `À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie. Sous Windows, c’est une bêta : selon l’éditeur, elle n’est pas signée, et le micro, les services d’IA réels et les PC Windows 10 et 11 ordinaires ne sont pas encore testés. Le fondateur présente Voik comme un agent vocal pour Mac.`,
         ],
       },
       picksTable: {
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voikは、Apple siliconのmacOS 14以降向けのクローズドソース音声エージェントで、頼むとアプリを開き、クリックと入力を行います。**[公式サイト](https://voik.app/)によると、Voikのプラン、自分のクラウドキー、またはOllamaなどの互換プログラムのローカルモデルを使え、送信・削除・公開の前に確認する設計です。`,
           `${factsLine('voik', 'ja', LABELS.ja)}`,
-          `無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。Windows版はベータです。開発元によると未署名で、マイク、実際のAIサービス、一般的なWindows 10・11のPCでは未テストです。`,
+          `無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。Windows版はベータです。開発元によると未署名で、マイク、実際のAIサービス、一般的なWindows 10・11のPCでは未テストです。創業者はVoikをMac向けの音声エージェントと説明しています。`,
         ],
       },
       picksTable: {
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。`,
           `${factsLine('voik', 'zh', LABELS.zh)}`,
-          `如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。Windows 版为测试版：开发者称未签名，麦克风、实际 AI 服务和普通的 Windows 10、11 电脑尚未测试。`,
+          `如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。Windows 版为测试版：开发者称未签名，麦克风、实际 AI 服务和普通的 Windows 10、11 电脑尚未测试。创始人将 Voik 描述为面向 Mac 的语音智能体。`,
         ],
       },
       picksTable: {
@@ -2104,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik es un agente de voz de código cerrado para macOS 14 o posterior en Apple silicon que abre apps, hace clic y escribe cuando se lo pides.** Su [web](https://voik.app/) dice que puedes usar un plan de Voik, tu clave en la nube o un modelo local con Ollama o un programa compatible, y que está diseñado para preguntar antes de enviar, borrar o publicar.`,
           `${factsLine('voik', 'es', LABELS.es)}`,
-          `Descártalo si quieres software gratis o de código abierto: con tu IA es de pago tras 7 días gratis. El fabricante dice que es una versión temprana que puede equivocarse y pasar por alto un botón arriesgado, y no se ofrece en algunos países, entre ellos China y Rusia. En Windows es una beta: según el fabricante no está firmada, y aún no se han probado el micrófono, los servicios de IA reales ni los PC normales con Windows 10 y 11.`,
+          `Descártalo si quieres software gratis o de código abierto: con tu IA es de pago tras 7 días gratis. El fabricante dice que es una versión temprana que puede equivocarse y pasar por alto un botón arriesgado, y no se ofrece en algunos países, entre ellos China y Rusia. En Windows es una beta: según el fabricante no está firmada, y aún no se han probado el micrófono, los servicios de IA reales ni los PC normales con Windows 10 y 11. El fundador describe Voik como un agente de voz para Mac.`,
         ],
       },
       picksTable: {
@@ -2392,7 +2392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Voik é um agente de voz de código fechado para macOS 14 ou superior em Apple silicon que abre apps, clica e digita quando você pede.** O [site](https://voik.app/) diz que você pode usar um plano do Voik, sua chave na nuvem ou um modelo local pelo Ollama ou programa compatível, e que ele foi feito para perguntar antes de enviar, apagar ou publicar.`,
           `${factsLine('voik', 'pt', LABELS.pt)}`,
-          `Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia. No Windows é uma beta: segundo o fabricante, não é assinada, e o microfone, os serviços de IA reais e PCs comuns com Windows 10 e 11 ainda não foram testados.`,
+          `Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia. No Windows é uma beta: segundo o fabricante, não é assinada, e o microfone, os serviços de IA reais e PCs comuns com Windows 10 e 11 ainda não foram testados. O fundador descreve o Voik como um agente de voz para Mac.`,
         ],
       },
       picksTable: {
@@ -2680,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik وكيل صوتي مغلق المصدر لنظام macOS 14 أو أحدث على Apple silicon، يفتح التطبيقات وينقر ويكتب عند الطلب.** يقول [موقعه](https://voik.app/) إنه يمكنك استخدام خطة Voik أو مفتاحك السحابي أو نموذج محلي عبر Ollama أو برنامج متوافق، وإنه مصمم ليسأل قبل الإرسال أو الحذف أو النشر.`,
           `${factsLine('voik', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت برنامجاً مجانياً أو مفتوح المصدر: مع ذكائك الخاص يصبح مدفوعاً بعد 7 أيام مجانية. يقول المطوّر إنه إصدار مبكر قد يخطئ ويفوته زر خطِر، ولا يُقدَّم في بعض الدول منها الصين وروسيا. وعلى Windows هو نسخة تجريبية: يقول المطوّر إنها غير موقّعة، ولم يُختبر بعد الميكروفون وخدمات الذكاء الاصطناعي الفعلية وحواسيب Windows 10 و11 العادية.`,
+          `تجاوزه إذا أردت برنامجاً مجانياً أو مفتوح المصدر: مع ذكائك الخاص يصبح مدفوعاً بعد 7 أيام مجانية. يقول المطوّر إنه إصدار مبكر قد يخطئ ويفوته زر خطِر، ولا يُقدَّم في بعض الدول منها الصين وروسيا. وعلى Windows هو نسخة تجريبية: يقول المطوّر إنها غير موقّعة، ولم يُختبر بعد الميكروفون وخدمات الذكاء الاصطناعي الفعلية وحواسيب Windows 10 و11 العادية. ويصف المؤسس Voik بأنه وكيل صوتي لنظام Mac.`,
         ],
       },
       picksTable: {
@@ -2968,7 +2968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Voik는 Apple silicon의 macOS 14 이상용 비공개 소스 음성 에이전트로, 요청하면 앱을 열고 클릭하고 입력합니다.** [웹사이트](https://voik.app/)에 따르면 Voik 요금제, 본인의 클라우드 키, 또는 Ollama 같은 호환 프로그램의 로컬 모델을 사용할 수 있고, 전송·삭제·게시 전에 묻도록 설계되었습니다.`,
           `${factsLine('voik', 'ko', LABELS.ko)}`,
-          `무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다. Windows 버전은 베타입니다. 제작사에 따르면 서명되지 않았고, 마이크, 실제 AI 서비스, 일반 Windows 10·11 PC에서는 아직 테스트되지 않았습니다.`,
+          `무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다. Windows 버전은 베타입니다. 제작사에 따르면 서명되지 않았고, 마이크, 실제 AI 서비스, 일반 Windows 10·11 PC에서는 아직 테스트되지 않았습니다. 창업자는 Voik를 Mac용 음성 에이전트라고 설명합니다.`,
         ],
       },
       picksTable: {
