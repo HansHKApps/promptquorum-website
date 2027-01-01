@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Features Confirmed by the Sources",
+        label: "Key Features",
         anchor: "key-features"
       },
       {
@@ -249,32 +249,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "What the sources say"
+          "Details"
         ],
         rows: [
           {
             Item: "System",
-            "What the sources say": "64-bit Windows, macOS (with Xcode Command Line Tools) or glibc-based Linux"
+            "Details": "64-bit Windows, macOS (with Xcode Command Line Tools) or glibc-based Linux"
           },
           {
             Item: "Runtime",
-            "What the sources say": "Python 3.11 to 3.14 and Git; the installer fetches a missing Python and offers to install Git"
+            "Details": "Python 3.11 to 3.14 and Git; the installer fetches a missing Python and offers to install Git"
           },
           {
             Item: "Models",
-            "What the sources say": "An API key, a plan you sign in to, or local Ollama or an OpenAI-compatible local server"
+            "Details": "An API key, a plan you sign in to, or local Ollama or an OpenAI-compatible local server"
           },
           {
             Item: "Coding agents",
-            "What the sources say": "At least one agent CLI you sign in to yourself, such as Claude Code or Codex"
+            "Details": "At least one agent CLI you sign in to yourself, such as Claude Code or Codex"
           },
           {
             Item: "Voice",
-            "What the sources say": "Live calls need a realtime voice provider; the wake word and dictation can run locally"
+            "Details": "Live calls need a realtime voice provider; the wake word and dictation can run locally"
           },
           {
             Item: "Internet",
-            "What the sources say": "For providers, plugins and update checks; Ollama with local speech needs no cloud AI traffic"
+            "Details": "For providers, plugins and update checks; Ollama with local speech needs no cloud AI traffic"
           }
         ],
         note: "Hardware needs depend on the local model you choose; the sources state no minimum for Dodaios itself."
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Von den Quellen bestätigte Funktionen",
+        label: "Wichtige Funktionen",
         anchor: "key-features"
       },
       {
@@ -738,32 +738,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Punkt",
-          "Laut Quellen"
+          "Angabe"
         ],
         rows: [
           {
             Punkt: "System",
-            "Laut Quellen": "64-Bit-Windows, macOS (mit Xcode Command Line Tools) oder glibc-basiertes Linux"
+            "Angabe": "64-Bit-Windows, macOS (mit Xcode Command Line Tools) oder glibc-basiertes Linux"
           },
           {
             Punkt: "Laufzeit",
-            "Laut Quellen": "Python 3.11 bis 3.14 und Git; der Installer holt fehlendes Python und bietet Git an"
+            "Angabe": "Python 3.11 bis 3.14 und Git; der Installer holt fehlendes Python und bietet Git an"
           },
           {
             Punkt: "Modelle",
-            "Laut Quellen": "Ein API-Schlüssel, ein Tarif mit Anmeldung oder lokales Ollama bzw. ein lokaler OpenAI-kompatibler Server"
+            "Angabe": "Ein API-Schlüssel, ein Tarif mit Anmeldung oder lokales Ollama bzw. ein lokaler OpenAI-kompatibler Server"
           },
           {
             Punkt: "Coding-Agenten",
-            "Laut Quellen": "Mindestens ein Agenten-CLI, bei dem Sie sich selbst anmelden, etwa Claude Code oder Codex"
+            "Angabe": "Mindestens ein Agenten-CLI, bei dem Sie sich selbst anmelden, etwa Claude Code oder Codex"
           },
           {
             Punkt: "Sprache",
-            "Laut Quellen": "Live-Anrufe brauchen einen Echtzeit-Sprachanbieter; Weckwort und Diktat können lokal laufen"
+            "Angabe": "Live-Anrufe brauchen einen Echtzeit-Sprachanbieter; Weckwort und Diktat können lokal laufen"
           },
           {
             Punkt: "Internet",
-            "Laut Quellen": "Für Anbieter, Plugins und Update-Prüfung; Ollama mit lokaler Sprache braucht keinen Cloud-KI-Verkehr"
+            "Angabe": "Für Anbieter, Plugins und Update-Prüfung; Ollama mit lokaler Sprache braucht keinen Cloud-KI-Verkehr"
           }
         ],
         note: "Die Hardware-Anforderungen hängen vom gewählten lokalen Modell ab; die Quellen nennen für Dodaios selbst keine Mindestwerte."
@@ -1005,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Funciones confirmadas por las fuentes",
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -1160,32 +1160,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Elemento",
-          "Según las fuentes"
+          "Detalle"
         ],
         rows: [
           {
             Elemento: "Sistema",
-            "Según las fuentes": "Windows de 64 bits, macOS (con Xcode Command Line Tools) o Linux con glibc"
+            "Detalle": "Windows de 64 bits, macOS (con Xcode Command Line Tools) o Linux con glibc"
           },
           {
             Elemento: "Entorno",
-            "Según las fuentes": "Python 3.11 a 3.14 y Git; el instalador obtiene Python si falta y ofrece instalar Git"
+            "Detalle": "Python 3.11 a 3.14 y Git; el instalador obtiene Python si falta y ofrece instalar Git"
           },
           {
             Elemento: "Modelos",
-            "Según las fuentes": "Una clave de API, un plan en el que inicias sesión, u Ollama local o un servidor local compatible con OpenAI"
+            "Detalle": "Una clave de API, un plan en el que inicias sesión, u Ollama local o un servidor local compatible con OpenAI"
           },
           {
             Elemento: "Agentes",
-            "Según las fuentes": "Al menos una CLI de agente en la que inicies sesión tú, como Claude Code o Codex"
+            "Detalle": "Al menos una CLI de agente en la que inicies sesión tú, como Claude Code o Codex"
           },
           {
             Elemento: "Voz",
-            "Según las fuentes": "Las llamadas en vivo necesitan un proveedor de voz en tiempo real; la palabra de activación y el dictado pueden ser locales"
+            "Detalle": "Las llamadas en vivo necesitan un proveedor de voz en tiempo real; la palabra de activación y el dictado pueden ser locales"
           },
           {
             Elemento: "Internet",
-            "Según las fuentes": "Para proveedores, plugins y comprobación de actualizaciones; Ollama con voz local no necesita tráfico de IA en la nube"
+            "Detalle": "Para proveedores, plugins y comprobación de actualizaciones; Ollama con voz local no necesita tráfico de IA en la nube"
           }
         ],
         note: "Los requisitos de hardware dependen del modelo local que elijas; las fuentes no indican un mínimo para Dodaios en sí."
@@ -1427,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Fonctions confirmées par les sources",
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -1582,32 +1582,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Élément",
-          "Selon les sources"
+          "Détail"
         ],
         rows: [
           {
             "Élément": "Système",
-            "Selon les sources": "Windows 64 bits, macOS (avec Xcode Command Line Tools) ou Linux glibc"
+            "Détail": "Windows 64 bits, macOS (avec Xcode Command Line Tools) ou Linux glibc"
           },
           {
             "Élément": "Exécution",
-            "Selon les sources": "Python 3.11 à 3.14 et Git ; l'installateur récupère Python s'il manque et propose d'installer Git"
+            "Détail": "Python 3.11 à 3.14 et Git ; l'installateur récupère Python s'il manque et propose d'installer Git"
           },
           {
             "Élément": "Modèles",
-            "Selon les sources": "Une clé d'API, un forfait où vous vous connectez, ou Ollama local ou un serveur local compatible OpenAI"
+            "Détail": "Une clé d'API, un forfait où vous vous connectez, ou Ollama local ou un serveur local compatible OpenAI"
           },
           {
             "Élément": "Agents de code",
-            "Selon les sources": "Au moins une CLI d'agent où vous vous connectez vous-même, comme Claude Code ou Codex"
+            "Détail": "Au moins une CLI d'agent où vous vous connectez vous-même, comme Claude Code ou Codex"
           },
           {
             "Élément": "Voix",
-            "Selon les sources": "Les appels en direct exigent un fournisseur de voix en temps réel ; mot d'activation et dictée peuvent tourner en local"
+            "Détail": "Les appels en direct exigent un fournisseur de voix en temps réel ; mot d'activation et dictée peuvent tourner en local"
           },
           {
             "Élément": "Internet",
-            "Selon les sources": "Pour les fournisseurs, plugins et vérifications de mise à jour ; Ollama avec voix locale n'a pas de trafic d'IA dans le cloud"
+            "Détail": "Pour les fournisseurs, plugins et vérifications de mise à jour ; Ollama avec voix locale n'a pas de trafic d'IA dans le cloud"
           }
         ],
         note: "La configuration matérielle dépend du modèle local choisi ; les sources n'indiquent aucun minimum pour Dodaios lui-même."
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "出典で確認できた機能",
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -2004,32 +2004,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "項目",
-          "出典の記載"
+          "内容"
         ],
         rows: [
           {
             "項目": "システム",
-            "出典の記載": "64ビットのWindows、macOS（Xcode Command Line Toolsあり）、またはglibc系Linux"
+            "内容": "64ビットのWindows、macOS（Xcode Command Line Toolsあり）、またはglibc系Linux"
           },
           {
             "項目": "実行環境",
-            "出典の記載": "Python 3.11〜3.14とGit。Pythonが無ければインストーラーが取得し、Gitは導入を案内します"
+            "内容": "Python 3.11〜3.14とGit。Pythonが無ければインストーラーが取得し、Gitは導入を案内します"
           },
           {
             "項目": "モデル",
-            "出典の記載": "APIキー、ログインするプラン、ローカルのOllama、またはOpenAI互換のローカルサーバー"
+            "内容": "APIキー、ログインするプラン、ローカルのOllama、またはOpenAI互換のローカルサーバー"
           },
           {
             "項目": "エージェント",
-            "出典の記載": "Claude CodeやCodexなど、自分でログインするエージェントのCLIを1つ以上"
+            "内容": "Claude CodeやCodexなど、自分でログインするエージェントのCLIを1つ以上"
           },
           {
             "項目": "音声",
-            "出典の記載": "ライブ通話にはリアルタイム音声のプロバイダーが必要。ウェイクワードと音声入力はローカルで動作可能"
+            "内容": "ライブ通話にはリアルタイム音声のプロバイダーが必要。ウェイクワードと音声入力はローカルで動作可能"
           },
           {
             "項目": "インターネット",
-            "出典の記載": "プロバイダー、プラグイン、更新確認に使用。ローカルの音声とOllamaならクラウドAI通信はなし"
+            "内容": "プロバイダー、プラグイン、更新確認に使用。ローカルの音声とOllamaならクラウドAI通信はなし"
           }
         ],
         note: "ハードウェア要件は選ぶローカルモデルによります。Dodaios自体の最小要件は出典に記載がありません。"
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Recursos confirmados pelas fontes",
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -2426,32 +2426,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "Segundo as fontes"
+          "Detalhe"
         ],
         rows: [
           {
             Item: "Sistema",
-            "Segundo as fontes": "Windows de 64 bits, macOS (com Xcode Command Line Tools) ou Linux com glibc"
+            "Detalhe": "Windows de 64 bits, macOS (com Xcode Command Line Tools) ou Linux com glibc"
           },
           {
             Item: "Ambiente",
-            "Segundo as fontes": "Python 3.11 a 3.14 e Git; o instalador busca o Python se faltar e oferece instalar o Git"
+            "Detalhe": "Python 3.11 a 3.14 e Git; o instalador busca o Python se faltar e oferece instalar o Git"
           },
           {
             Item: "Modelos",
-            "Segundo as fontes": "Uma chave de API, um plano com login, ou Ollama local ou servidor local compatível com OpenAI"
+            "Detalhe": "Uma chave de API, um plano com login, ou Ollama local ou servidor local compatível com OpenAI"
           },
           {
             Item: "Agentes de código",
-            "Segundo as fontes": "Pelo menos uma CLI de agente em que você mesmo faz login, como Claude Code ou Codex"
+            "Detalhe": "Pelo menos uma CLI de agente em que você mesmo faz login, como Claude Code ou Codex"
           },
           {
             Item: "Voz",
-            "Segundo as fontes": "Chamadas ao vivo exigem um provedor de voz em tempo real; palavra de ativação e ditado podem rodar localmente"
+            "Detalhe": "Chamadas ao vivo exigem um provedor de voz em tempo real; palavra de ativação e ditado podem rodar localmente"
           },
           {
             Item: "Internet",
-            "Segundo as fontes": "Para provedores, plugins e verificação de atualizações; Ollama com voz local não gera tráfego de IA na nuvem"
+            "Detalhe": "Para provedores, plugins e verificação de atualizações; Ollama com voz local não gera tráfego de IA na nuvem"
           }
         ],
         note: "Os requisitos de hardware dependem do modelo local escolhido; as fontes não indicam mínimo para o Dodaios em si."
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "الميزات المؤكدة من المصادر",
+        label: "أبرز الميزات",
         anchor: "key-features"
       },
       {
@@ -2848,32 +2848,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "البند",
-          "ما تقوله المصادر"
+          "التفاصيل"
         ],
         rows: [
           {
             "البند": "النظام",
-            "ما تقوله المصادر": "Windows بـ 64 بت أو macOS (مع Xcode Command Line Tools) أو Linux قائم على glibc"
+            "التفاصيل": "Windows بـ 64 بت أو macOS (مع Xcode Command Line Tools) أو Linux قائم على glibc"
           },
           {
             "البند": "بيئة التشغيل",
-            "ما تقوله المصادر": "Python من 3.11 إلى 3.14 وGit؛ ويجلب المثبّت Python إن غاب ويعرض تثبيت Git"
+            "التفاصيل": "Python من 3.11 إلى 3.14 وGit؛ ويجلب المثبّت Python إن غاب ويعرض تثبيت Git"
           },
           {
             "البند": "النماذج",
-            "ما تقوله المصادر": "شفرة API أو خطة تسجّل الدخول إليها أو Ollama محلي أو خادم محلي متوافق مع OpenAI"
+            "التفاصيل": "شفرة API أو خطة تسجّل الدخول إليها أو Ollama محلي أو خادم محلي متوافق مع OpenAI"
           },
           {
             "البند": "وكلاء البرمجة",
-            "ما تقوله المصادر": "واجهة سطر أوامر لوكيل واحد على الأقل تسجّل الدخول إليه بنفسك مثل Claude Code أو Codex"
+            "التفاصيل": "واجهة سطر أوامر لوكيل واحد على الأقل تسجّل الدخول إليه بنفسك مثل Claude Code أو Codex"
           },
           {
             "البند": "الصوت",
-            "ما تقوله المصادر": "المكالمات الحية تحتاج إلى مزوّد صوت فوري؛ وكلمة التنبيه والإملاء قد يعملان محليًا"
+            "التفاصيل": "المكالمات الحية تحتاج إلى مزوّد صوت فوري؛ وكلمة التنبيه والإملاء قد يعملان محليًا"
           },
           {
             "البند": "الإنترنت",
-            "ما تقوله المصادر": "للمزوّدين والإضافات وفحص التحديثات؛ ومع Ollama والصوت المحلي لا توجد حركة ذكاء اصطناعي سحابية"
+            "التفاصيل": "للمزوّدين والإضافات وفحص التحديثات؛ ومع Ollama والصوت المحلي لا توجد حركة ذكاء اصطناعي سحابية"
           }
         ],
         note: "تتوقف متطلبات العتاد على النموذج المحلي الذي تختاره؛ ولا تذكر المصادر حدًا أدنى لـ Dodaios نفسه."
@@ -3115,7 +3115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "来源确认的功能",
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -3270,32 +3270,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "项目",
-          "来源说明"
+          "说明"
         ],
         rows: [
           {
             "项目": "系统",
-            "来源说明": "64位 Windows、macOS（需 Xcode Command Line Tools）或基于 glibc 的 Linux"
+            "说明": "64位 Windows、macOS（需 Xcode Command Line Tools）或基于 glibc 的 Linux"
           },
           {
             "项目": "运行环境",
-            "来源说明": "Python 3.11 至 3.14 和 Git；缺少 Python 时安装程序会获取，并提示安装 Git"
+            "说明": "Python 3.11 至 3.14 和 Git；缺少 Python 时安装程序会获取，并提示安装 Git"
           },
           {
             "项目": "模型",
-            "来源说明": "API 密钥、需登录的套餐，或本地 Ollama、兼容 OpenAI 的本地服务器"
+            "说明": "API 密钥、需登录的套餐，或本地 Ollama、兼容 OpenAI 的本地服务器"
           },
           {
             "项目": "编程智能体",
-            "来源说明": "至少一个由你自己登录的智能体命令行，如 Claude Code 或 Codex"
+            "说明": "至少一个由你自己登录的智能体命令行，如 Claude Code 或 Codex"
           },
           {
             "项目": "语音",
-            "来源说明": "实时通话需要实时语音提供商；唤醒词和听写可在本地运行"
+            "说明": "实时通话需要实时语音提供商；唤醒词和听写可在本地运行"
           },
           {
             "项目": "互联网",
-            "来源说明": "用于提供商、插件和更新检查；使用 Ollama 加本地语音时没有云端AI流量"
+            "说明": "用于提供商、插件和更新检查；使用 Ollama 加本地语音时没有云端AI流量"
           }
         ],
         note: "硬件要求取决于你选择的本地模型；来源未给出 Dodaios 本身的最低配置。"
@@ -3537,7 +3537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "출처로 확인된 기능",
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
@@ -3692,32 +3692,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "항목",
-          "출처 내용"
+          "내용"
         ],
         rows: [
           {
             "항목": "시스템",
-            "출처 내용": "64비트 Windows, macOS(Xcode Command Line Tools 필요), glibc 기반 Linux"
+            "내용": "64비트 Windows, macOS(Xcode Command Line Tools 필요), glibc 기반 Linux"
           },
           {
             "항목": "실행 환경",
-            "출처 내용": "Python 3.11~3.14와 Git, Python이 없으면 설치 프로그램이 받고 Git 설치를 안내"
+            "내용": "Python 3.11~3.14와 Git, Python이 없으면 설치 프로그램이 받고 Git 설치를 안내"
           },
           {
             "항목": "모델",
-            "출처 내용": "API 키, 로그인하는 요금제, 로컬 Ollama 또는 OpenAI 호환 로컬 서버"
+            "내용": "API 키, 로그인하는 요금제, 로컬 Ollama 또는 OpenAI 호환 로컬 서버"
           },
           {
             "항목": "에이전트",
-            "출처 내용": "Claude Code, Codex처럼 직접 로그인하는 에이전트 CLI 하나 이상"
+            "내용": "Claude Code, Codex처럼 직접 로그인하는 에이전트 CLI 하나 이상"
           },
           {
             "항목": "음성",
-            "출처 내용": "라이브 통화에는 실시간 음성 제공업체 필요, 호출어와 받아쓰기는 로컬 실행 가능"
+            "내용": "라이브 통화에는 실시간 음성 제공업체 필요, 호출어와 받아쓰기는 로컬 실행 가능"
           },
           {
             "항목": "인터넷",
-            "출처 내용": "제공업체, 플러그인, 업데이트 확인용. 로컬 음성과 Ollama를 쓰면 클라우드 AI 통신 없음"
+            "내용": "제공업체, 플러그인, 업데이트 확인용. 로컬 음성과 Ollama를 쓰면 클라우드 AI 통신 없음"
           }
         ],
         note: "하드웨어 요구 사항은 고르는 로컬 모델에 따라 다르며, Dodaios 자체의 최소 사양은 출처에 없습니다."

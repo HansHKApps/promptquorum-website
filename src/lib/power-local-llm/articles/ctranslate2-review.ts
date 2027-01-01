@@ -237,28 +237,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "What the sources say"
+          "Details"
         ],
         rows: [
           {
             Item: "Python",
-            "What the sources say": "3.9 or newer"
+            "Details": "3.9 or newer"
           },
           {
             Item: "Processor",
-            "What the sources say": "x86-64 with SSE 4.1, or ARM64"
+            "Details": "x86-64 with SSE 4.1, or ARM64"
           },
           {
             Item: "NVIDIA GPU",
-            "What the sources say": "Compute capability 3.5+, CUDA 12.x"
+            "Details": "Compute capability 3.5+, CUDA 12.x"
           },
           {
             Item: "AMD GPU",
-            "What the sources say": "RDNA 2 or RDNA 3 (RX 6000 / 7000)"
+            "Details": "RDNA 2 or RDNA 3 (RX 6000 / 7000)"
           },
           {
             Item: "Apple GPU",
-            "What the sources say": "Apple Silicon, macOS 11+, experimental"
+            "Details": "Apple Silicon, macOS 11+, experimental"
           }
         ],
         note: "This applies to the prebuilt packages; see the [hardware support page](https://opennmt.net/CTranslate2/hardware_support.html). Memory needs depend on the model."
@@ -743,28 +743,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Punkt",
-          "Laut Quellen"
+          "Angabe"
         ],
         rows: [
           {
             Punkt: "Python",
-            "Laut Quellen": "3.9 oder neuer"
+            "Angabe": "3.9 oder neuer"
           },
           {
             Punkt: "Prozessor",
-            "Laut Quellen": "x86-64 mit SSE 4.1 oder ARM64"
+            "Angabe": "x86-64 mit SSE 4.1 oder ARM64"
           },
           {
             Punkt: "NVIDIA-GPU",
-            "Laut Quellen": "Compute Capability ab 3.5, CUDA 12.x"
+            "Angabe": "Compute Capability ab 3.5, CUDA 12.x"
           },
           {
             Punkt: "AMD-GPU",
-            "Laut Quellen": "RDNA 2 oder RDNA 3 (RX 6000 / 7000)"
+            "Angabe": "RDNA 2 oder RDNA 3 (RX 6000 / 7000)"
           },
           {
             Punkt: "Apple-GPU",
-            "Laut Quellen": "Apple Silicon, ab macOS 11, experimentell"
+            "Angabe": "Apple Silicon, ab macOS 11, experimentell"
           }
         ],
         note: "Das gilt für die fertigen Pakete; siehe [Hardwareseite](https://opennmt.net/CTranslate2/hardware_support.html). Der Speicherbedarf hängt vom Modell ab."
@@ -1181,28 +1181,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Élément",
-          "Selon les sources"
+          "Détail"
         ],
         rows: [
           {
             "Élément": "Python",
-            "Selon les sources": "3.9 ou plus récent"
+            "Détail": "3.9 ou plus récent"
           },
           {
             "Élément": "Processeur",
-            "Selon les sources": "x86-64 avec SSE 4.1, ou ARM64"
+            "Détail": "x86-64 avec SSE 4.1, ou ARM64"
           },
           {
             "Élément": "GPU NVIDIA",
-            "Selon les sources": "Compute capability 3.5+, CUDA 12.x"
+            "Détail": "Compute capability 3.5+, CUDA 12.x"
           },
           {
             "Élément": "GPU AMD",
-            "Selon les sources": "RDNA 2 ou RDNA 3 (RX 6000 / 7000)"
+            "Détail": "RDNA 2 ou RDNA 3 (RX 6000 / 7000)"
           },
           {
             "Élément": "GPU Apple",
-            "Selon les sources": "Apple Silicon, macOS 11+, expérimental"
+            "Détail": "Apple Silicon, macOS 11+, expérimental"
           }
         ],
         note: "Cela vaut pour les paquets précompilés ; voir la [page matériel](https://opennmt.net/CTranslate2/hardware_support.html). La mémoire requise dépend du modèle."
@@ -1619,28 +1619,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Aspecto",
-          "Según las fuentes"
+          "Detalle"
         ],
         rows: [
           {
             Aspecto: "Python",
-            "Según las fuentes": "3.9 o superior"
+            "Detalle": "3.9 o superior"
           },
           {
             Aspecto: "Procesador",
-            "Según las fuentes": "x86-64 con SSE 4.1, o ARM64"
+            "Detalle": "x86-64 con SSE 4.1, o ARM64"
           },
           {
             Aspecto: "GPU NVIDIA",
-            "Según las fuentes": "Compute capability 3.5+, CUDA 12.x"
+            "Detalle": "Compute capability 3.5+, CUDA 12.x"
           },
           {
             Aspecto: "GPU AMD",
-            "Según las fuentes": "RDNA 2 o RDNA 3 (RX 6000 / 7000)"
+            "Detalle": "RDNA 2 o RDNA 3 (RX 6000 / 7000)"
           },
           {
             Aspecto: "GPU Apple",
-            "Según las fuentes": "Apple Silicon, macOS 11+, experimental"
+            "Detalle": "Apple Silicon, macOS 11+, experimental"
           }
         ],
         note: "Vale para los paquetes precompilados; consulta la [página de hardware](https://opennmt.net/CTranslate2/hardware_support.html). La memoria depende del modelo."
@@ -2057,28 +2057,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "O que dizem as fontes"
+          "Detalhe"
         ],
         rows: [
           {
             Item: "Python",
-            "O que dizem as fontes": "3.9 ou mais recente"
+            "Detalhe": "3.9 ou mais recente"
           },
           {
             Item: "Processador",
-            "O que dizem as fontes": "x86-64 com SSE 4.1, ou ARM64"
+            "Detalhe": "x86-64 com SSE 4.1, ou ARM64"
           },
           {
             Item: "GPU NVIDIA",
-            "O que dizem as fontes": "Compute capability 3.5+, CUDA 12.x"
+            "Detalhe": "Compute capability 3.5+, CUDA 12.x"
           },
           {
             Item: "GPU AMD",
-            "O que dizem as fontes": "RDNA 2 ou RDNA 3 (RX 6000 / 7000)"
+            "Detalhe": "RDNA 2 ou RDNA 3 (RX 6000 / 7000)"
           },
           {
             Item: "GPU Apple",
-            "O que dizem as fontes": "Apple Silicon, macOS 11+, experimental"
+            "Detalhe": "Apple Silicon, macOS 11+, experimental"
           }
         ],
         note: "Vale para os pacotes prontos; veja a [página de hardware](https://opennmt.net/CTranslate2/hardware_support.html). A memória depende do modelo."
@@ -2495,28 +2495,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "要件",
-          "出典の記載"
+          "内容"
         ],
         rows: [
           {
             "要件": "Python",
-            "出典の記載": "3.9以降"
+            "内容": "3.9以降"
           },
           {
             "要件": "プロセッサ",
-            "出典の記載": "SSE 4.1対応のx86-64、またはARM64"
+            "内容": "SSE 4.1対応のx86-64、またはARM64"
           },
           {
             "要件": "NVIDIA GPU",
-            "出典の記載": "Compute Capability 3.5以上、CUDA 12.x"
+            "内容": "Compute Capability 3.5以上、CUDA 12.x"
           },
           {
             "要件": "AMD GPU",
-            "出典の記載": "RDNA 2またはRDNA 3(RX 6000 / 7000)"
+            "内容": "RDNA 2またはRDNA 3(RX 6000 / 7000)"
           },
           {
             "要件": "Apple GPU",
-            "出典の記載": "Apple Silicon、macOS 11以降、実験的"
+            "内容": "Apple Silicon、macOS 11以降、実験的"
           }
         ],
         note: "ビルド済みパッケージの条件です。[ハードウェア対応ページ](https://opennmt.net/CTranslate2/hardware_support.html)を参照してください。必要メモリはモデル次第です。"
@@ -2933,28 +2933,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "条件",
-          "来源说明"
+          "说明"
         ],
         rows: [
           {
             "条件": "Python",
-            "来源说明": "3.9或更高"
+            "说明": "3.9或更高"
           },
           {
             "条件": "处理器",
-            "来源说明": "支持SSE 4.1的x86-64,或ARM64"
+            "说明": "支持SSE 4.1的x86-64,或ARM64"
           },
           {
             "条件": "NVIDIA GPU",
-            "来源说明": "Compute Capability 3.5以上,CUDA 12.x"
+            "说明": "Compute Capability 3.5以上,CUDA 12.x"
           },
           {
             "条件": "AMD GPU",
-            "来源说明": "RDNA 2或RDNA 3(RX 6000 / 7000)"
+            "说明": "RDNA 2或RDNA 3(RX 6000 / 7000)"
           },
           {
             "条件": "Apple GPU",
-            "来源说明": "Apple Silicon,macOS 11以上,实验性"
+            "说明": "Apple Silicon,macOS 11以上,实验性"
           }
         ],
         note: "以上针对预编译安装包,详见[硬件支持页面](https://opennmt.net/CTranslate2/hardware_support.html)。内存需求取决于模型。"
@@ -3371,28 +3371,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "البند",
-          "ما تقوله المصادر"
+          "التفاصيل"
         ],
         rows: [
           {
             "البند": "Python",
-            "ما تقوله المصادر": "3.9 أو أحدث"
+            "التفاصيل": "3.9 أو أحدث"
           },
           {
             "البند": "المعالج",
-            "ما تقوله المصادر": "x86-64 مع SSE 4.1 أو ARM64"
+            "التفاصيل": "x86-64 مع SSE 4.1 أو ARM64"
           },
           {
             "البند": "بطاقة NVIDIA",
-            "ما تقوله المصادر": "Compute Capability 3.5 فأعلى وCUDA 12.x"
+            "التفاصيل": "Compute Capability 3.5 فأعلى وCUDA 12.x"
           },
           {
             "البند": "بطاقة AMD",
-            "ما تقوله المصادر": "RDNA 2 أو RDNA 3 (RX 6000 / 7000)"
+            "التفاصيل": "RDNA 2 أو RDNA 3 (RX 6000 / 7000)"
           },
           {
             "البند": "GPU من Apple",
-            "ما تقوله المصادر": "Apple Silicon وmacOS 11 فأحدث، تجريبي"
+            "التفاصيل": "Apple Silicon وmacOS 11 فأحدث، تجريبي"
           }
         ],
         note: "ينطبق ذلك على الحزم الجاهزة؛ راجع [صفحة دعم العتاد](https://opennmt.net/CTranslate2/hardware_support.html). وتعتمد الذاكرة المطلوبة على النموذج."
@@ -3809,28 +3809,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "구분",
-          "출처 내용"
+          "내용"
         ],
         rows: [
           {
             "구분": "Python",
-            "출처 내용": "3.9 이상"
+            "내용": "3.9 이상"
           },
           {
             "구분": "프로세서",
-            "출처 내용": "SSE 4.1 지원 x86-64 또는 ARM64"
+            "내용": "SSE 4.1 지원 x86-64 또는 ARM64"
           },
           {
             "구분": "NVIDIA GPU",
-            "출처 내용": "Compute Capability 3.5 이상, CUDA 12.x"
+            "내용": "Compute Capability 3.5 이상, CUDA 12.x"
           },
           {
             "구분": "AMD GPU",
-            "출처 내용": "RDNA 2 또는 RDNA 3 (RX 6000 / 7000)"
+            "내용": "RDNA 2 또는 RDNA 3 (RX 6000 / 7000)"
           },
           {
             "구분": "Apple GPU",
-            "출처 내용": "Apple Silicon, macOS 11 이상, 실험 기능"
+            "내용": "Apple Silicon, macOS 11 이상, 실험 기능"
           }
         ],
         note: "미리 빌드된 패키지 기준입니다. [하드웨어 지원 페이지](https://opennmt.net/CTranslate2/hardware_support.html)를 참고하십시오. 필요한 메모리는 모델에 따라 다릅니다."

@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Features in the Sources",
+        label: "Key Features",
         anchor: "key-features"
       },
       {
@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Features in the Sources",
+        title: "Key Features",
         content: [
           "**The features below are described in the project docs.**"
         ],
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Funktionen laut Quellen",
+        label: "Wichtige Funktionen",
         anchor: "key-features"
       },
       {
@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Peekaboo ist ein Automatisierungswerkzeug für macOS, das Bildschirmelemente nummeriert, damit Skript oder Agent sie anklicken und beschriften können."
+            text: "Peekaboo ist ein Automatisierungswerkzeug für macOS, das Bildschirmelemente nummeriert, damit Skript oder Agent sie anklicken und Text eingeben können."
           },
           {
             type: "plain-terms",
@@ -685,7 +685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funktionen laut Quellen",
+        title: "Wichtige Funktionen",
         content: [
           "**Die folgenden Funktionen stammen aus der Projektdokumentation.**"
         ],
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Fonctions décrites par les sources",
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Fonctions décrites par les sources",
+        title: "Fonctions principales",
         content: [
           "**Les fonctions ci-dessous viennent de la documentation du projet.**"
         ],
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Funciones según las fuentes",
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funciones según las fuentes",
+        title: "Funciones principales",
         content: [
           "**Las funciones siguientes aparecen en la documentación del proyecto.**"
         ],
@@ -1625,7 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "Recursos segundo as fontes",
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Recursos segundo as fontes",
+        title: "Principais recursos",
         content: [
           "**Os recursos abaixo estão na documentação do projeto.**"
         ],
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "公式資料にある機能",
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -2161,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "公式資料にある機能",
+        title: "主な機能",
         content: [
           "**以下はプロジェクト文書の記載です。**"
         ],
@@ -2363,7 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "资料中列出的功能",
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -2530,7 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "资料中列出的功能",
+        title: "主要功能",
         content: [
           "**以下功能来自项目文档。**"
         ],
@@ -2732,7 +2732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "الميزات الواردة في المصادر",
+        label: "أبرز الميزات",
         anchor: "key-features"
       },
       {
@@ -2899,7 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "الميزات الواردة في المصادر",
+        title: "أبرز الميزات",
         content: [
           "**الميزات التالية واردة في توثيق المشروع.**"
         ],
@@ -3101,7 +3101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-model-support"
       },
       {
-        label: "공식 자료에 나온 기능",
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
@@ -3268,7 +3268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "공식 자료에 나온 기능",
+        title: "주요 기능",
         content: [
           "**아래 기능은 프로젝트 문서의 설명입니다.**"
         ],

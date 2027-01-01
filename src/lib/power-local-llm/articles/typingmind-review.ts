@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "One-time license from $39 (Standard) to $99 (Premium), according to the maker's buy page; the AI providers bill API usage separately.",
           "Web app, with a macOS app and a Setapp version described in the documentation; no model of its own.",
-          "Last update read: changelog entry of 31 December 2026."
+          "Latest update: changelog entry of 31 December 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -134,7 +134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Models: provider APIs with your own keys, or an OpenAI-compatible endpoint; the documentation covers Ollama, LM Studio and LocalAI.",
           "Storage: per the privacy policy, chats and keys stay in the browser by default; cloud sync and the proxy are opt-in.",
           "macOS and Setapp versions: according to the documentation, plain http requests are blocked, so an HTTPS proxy is needed for a model server.",
-          "Last update read: 31 December 2026 (changelog)."
+          "Latest update: 31 December 2026 (changelog)."
         ],
         callouts: [
           {
@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Einmal-Lizenz von 39 $ (Standard) bis 99 $ (Premium) laut Kaufseite des Herstellers; die KI-Anbieter berechnen die API-Nutzung gesondert.",
           "Web-App, laut Dokumentation mit macOS-App und Setapp-Version; kein eigenes Modell.",
-          "Gelesenes letztes Update: Changelog-Eintrag vom 31. Dezember 2026."
+          "Letztes Update: Changelog-Eintrag vom 31. Dezember 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -582,7 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelle: Anbieter-APIs mit eigenen Schlüsseln oder ein OpenAI-kompatibler Endpunkt; die Dokumentation behandelt Ollama, LM Studio und LocalAI.",
           "Speicherung: laut Datenschutzerklärung bleiben Chats und Schlüssel standardmäßig im Browser; Cloud-Sync und Proxy sind optional.",
           "macOS- und Setapp-Version: laut Dokumentation werden reine http-Anfragen blockiert, daher braucht ein Modellserver einen HTTPS-Proxy.",
-          "Gelesenes letztes Update: 31. Dezember 2026 (Changelog)."
+          "Letztes Update: 31. Dezember 2026 (Changelog)."
         ],
         callouts: [
           {
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Licencia única de 39 $ (Standard) a 99 $ (Premium) según la página de compra del fabricante; los proveedores de IA cobran la API aparte.",
           "Aplicación web, con una app para macOS y una versión de Setapp descritas en la documentación; sin modelo propio.",
-          "Última actualización leída: entrada del registro de cambios del 31 de diciembre de 2026."
+          "Última actualización: entrada del registro de cambios del 31 de diciembre de 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos: API de proveedores con tus claves, o un endpoint compatible con OpenAI; la documentación cubre Ollama, LM Studio y LocalAI.",
           "Almacenamiento: según la política de privacidad, los chats y las claves quedan en el navegador por defecto; la sincronización en la nube y el proxy son opcionales.",
           "Versiones de macOS y Setapp: según la documentación, se bloquean las solicitudes http simples, así que un servidor de modelos necesita un proxy HTTPS.",
-          "Última actualización leída: 31 de diciembre de 2026 (registro de cambios)."
+          "Última actualización: 31 de diciembre de 2026 (registro de cambios)."
         ],
         callouts: [
           {
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Licence unique de 39 $ (Standard) à 99 $ (Premium) selon la page d’achat de l’éditeur ; les fournisseurs facturent l’usage de l’API séparément.",
           "Application web, avec une application macOS et une version Setapp décrites dans la documentation ; pas de modèle propre.",
-          "Dernière mise à jour lue : entrée du journal des modifications du 31 décembre 2026."
+          "Dernière mise à jour : entrée du journal des modifications du 31 décembre 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -1464,7 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modèles : API de fournisseurs avec vos clés, ou point d’accès compatible OpenAI ; la documentation traite Ollama, LM Studio et LocalAI.",
           "Stockage : selon la politique de confidentialité, conversations et clés restent dans le navigateur par défaut ; synchronisation cloud et proxy sont facultatifs.",
           "Versions macOS et Setapp : selon la documentation, les requêtes http simples sont bloquées, un proxy HTTPS est donc nécessaire pour un serveur de modèles.",
-          "Dernière mise à jour lue : 31 décembre 2026 (journal des modifications) ."
+          "Dernière mise à jour : 31 décembre 2026 (journal des modifications)."
         ],
         callouts: [
           {
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Licença única de US$ 39 (Standard) a US$ 99 (Premium), segundo a página de compra do fabricante; os provedores de IA cobram a API à parte.",
           "Aplicativo web, com app para macOS e versão Setapp descritos na documentação; sem modelo próprio.",
-          "Última atualização lida: entrada do registro de alterações de 31 de dezembro de 2026."
+          "Última atualização: entrada do registro de alterações de 31 de dezembro de 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -1905,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos: APIs de provedores com suas chaves, ou um endpoint compatível com a OpenAI; a documentação cobre Ollama, LM Studio e LocalAI.",
           "Armazenamento: segundo a política de privacidade, chats e chaves ficam no navegador por padrão; sincronização na nuvem e proxy são opcionais.",
           "Versões para macOS e Setapp: segundo a documentação, solicitações http simples são bloqueadas, então um servidor de modelos precisa de um proxy HTTPS.",
-          "Última atualização lida: 31 de dezembro de 2026 (registro de alterações)."
+          "Última atualização: 31 de dezembro de 2026 (registro de alterações)."
         ],
         callouts: [
           {
@@ -2255,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "買い切りライセンスはStandardの39ドルからPremiumの99ドルまで（開発元の購入ページによる）。API利用料はAIプロバイダーが別途請求します。",
           "Webアプリ。ドキュメントにはmacOSアプリとSetapp版の記載あり。独自のモデルは持ちません。",
-          "確認した最終更新：2026年12月31日の変更履歴。"
+          "最終更新：2026年12月31日の変更履歴。"
         ],
         updatedDate: "2026-12-24"
       }
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "モデル：自分のキーによるプロバイダーAPI、またはOpenAI互換エンドポイント。ドキュメントはOllama、LM Studio、LocalAIを扱っています。",
           "保存：プライバシーポリシーによれば、チャットとキーは初期設定ではブラウザに残ります。クラウド同期とプロキシは任意です。",
           "macOS版とSetapp版：ドキュメントによれば通常のhttpリクエストはブロックされるため、モデルサーバーにはHTTPSプロキシが必要です。",
-          "確認した最終更新：2026年12月31日（変更履歴）。"
+          "最終更新：2026年12月31日（変更履歴）。"
         ],
         callouts: [
           {
@@ -2696,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "据开发者购买页，一次性许可从 Standard 的 $39 到 Premium 的 $99；API 用量由 AI 服务商另行计费。",
           "网页应用；文档中还描述了 macOS 应用和 Setapp 版本；自身不带模型。",
-          "已读的最近更新：2026年12月31日的更新日志条目。"
+          "最近更新：2026年12月31日的更新日志条目。"
         ],
         updatedDate: "2026-12-24"
       }
@@ -2787,7 +2787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "模型：使用自有密钥的服务商 API，或 OpenAI 兼容端点；文档涵盖 Ollama、LM Studio 和 LocalAI。",
           "存储：据隐私政策，聊天和密钥默认留在浏览器；云同步和代理为可选。",
           "macOS 版和 Setapp 版：据文档，普通 http 请求会被拦截，因此模型服务器需要 HTTPS 代理。",
-          "已读的最近更新：2026年12月31日（更新日志）。"
+          "最近更新：2026年12月31日（更新日志）。"
         ],
         callouts: [
           {
@@ -3137,7 +3137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "ترخيص لمرة واحدة من 39 دولارًا (Standard) إلى 99 دولارًا (Premium) بحسب صفحة الشراء لدى الشركة؛ ويحاسب مزوّدو الذكاء الاصطناعي استخدام API بشكل منفصل.",
           "تطبيق ويب، مع تطبيق macOS ونسخة Setapp موصوفين في الوثائق؛ بلا نموذج خاص به.",
-          "آخر تحديث تمت قراءته: مدخل سجل التغييرات بتاريخ 31 ديسمبر 2026."
+          "آخر تحديث: مدخل سجل التغييرات بتاريخ 31 ديسمبر 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -3228,7 +3228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "النماذج: واجهات API لمزوّدين بمفاتيحك، أو نقطة نهاية متوافقة مع OpenAI؛ وتغطي الوثائق Ollama وLM Studio وLocalAI.",
           "التخزين: بحسب سياسة الخصوصية، تبقى المحادثات والمفاتيح في المتصفح افتراضيًا؛ والمزامنة السحابية والوسيط اختياريان.",
           "نسختا macOS وSetapp: بحسب الوثائق تُحظر طلبات http البسيطة، لذا يحتاج خادم النماذج إلى وسيط HTTPS.",
-          "آخر تحديث تمت قراءته: 31 ديسمبر 2026 (سجل التغييرات)."
+          "آخر تحديث: 31 ديسمبر 2026 (سجل التغييرات)."
         ],
         callouts: [
           {
@@ -3578,7 +3578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "일회성 라이선스는 제작사 구매 페이지 기준 Standard 39달러부터 Premium 99달러까지이며, API 사용료는 AI 제공업체가 따로 청구합니다.",
           "웹 앱이며, 문서에는 macOS 앱과 Setapp 버전이 설명되어 있습니다. 자체 모델은 없습니다.",
-          "확인한 최근 업데이트: 2026년 12월 31일 변경 내역 항목."
+          "최근 업데이트: 2026년 12월 31일 변경 내역 항목."
         ],
         updatedDate: "2026-12-24"
       }
@@ -3669,7 +3669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "모델: 내 키로 쓰는 제공업체 API 또는 OpenAI 호환 엔드포인트. 문서는 Ollama, LM Studio, LocalAI를 다룹니다.",
           "저장: 개인정보 처리방침에 따르면 채팅과 키는 기본적으로 브라우저에 남고, 클라우드 동기화와 프록시는 선택 사항입니다.",
           "macOS·Setapp 버전: 문서에 따르면 일반 http 요청이 차단되므로 모델 서버에는 HTTPS 프록시가 필요합니다.",
-          "확인한 최근 업데이트: 2026년 12월 31일(변경 내역)."
+          "최근 업데이트: 2026년 12월 31일(변경 내역)."
         ],
         callouts: [
           {

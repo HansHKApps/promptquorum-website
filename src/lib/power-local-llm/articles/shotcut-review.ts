@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "What the Sources Confirm",
+        label: "Local AI Features",
         anchor: "features"
       },
       {
@@ -102,7 +102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "Local AI Features and Privacy",
+        label: "Privacy and Downloads",
         anchor: "data-and-licences"
       },
       {
@@ -242,28 +242,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "What the sources say"
+          "Details"
         ],
         rows: [
           {
             Item: "System",
-            "What the sources say": "64-bit Windows 10 (1809) or 11, macOS 12-27, Linux with glibc 2.35+"
+            "Details": "64-bit Windows 10 (1809) or 11, macOS 12-27, Linux with glibc 2.35+"
           },
           {
             Item: "RAM",
-            "What the sources say": "4 GB for SD, 8 GB for HD, 16 GB for 4K"
+            "Details": "4 GB for SD, 8 GB for HD, 16 GB for 4K"
           },
           {
             Item: "CPU",
-            "What the sources say": "x86-64 or 64-bit ARM; 4 cores for HD, 8 for 4K"
+            "Details": "x86-64 or 64-bit ARM; 4 cores for HD, 8 for 4K"
           },
           {
             Item: "Voice-over",
-            "What the sources say": "Docker plus a 13.2 GB image"
+            "Details": "Docker plus a 13.2 GB image"
           },
           {
             Item: "Linux note",
-            "What the sources say": "Use real Docker, not Podman"
+            "Details": "Use real Docker, not Podman"
           }
         ]
       },
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Was die Quellen bestätigen",
+        label: "Lokale KI-Funktionen",
         anchor: "features"
       },
       {
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "Lokale KI-Funktionen und Datenschutz",
+        label: "Datenschutz und Downloads",
         anchor: "data-and-licences"
       },
       {
@@ -719,28 +719,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Punkt",
-          "Angabe der Quellen"
+          "Angabe"
         ],
         rows: [
           {
             Punkt: "System",
-            "Angabe der Quellen": "64-Bit Windows 10 (1809) oder 11, macOS 12-27, Linux mit glibc 2.35+"
+            "Angabe": "64-Bit Windows 10 (1809) oder 11, macOS 12-27, Linux mit glibc 2.35+"
           },
           {
             Punkt: "RAM",
-            "Angabe der Quellen": "4 GB für SD, 8 GB für HD, 16 GB für 4K"
+            "Angabe": "4 GB für SD, 8 GB für HD, 16 GB für 4K"
           },
           {
             Punkt: "CPU",
-            "Angabe der Quellen": "x86-64 oder 64-Bit-ARM; 4 Kerne für HD, 8 für 4K"
+            "Angabe": "x86-64 oder 64-Bit-ARM; 4 Kerne für HD, 8 für 4K"
           },
           {
             Punkt: "Vertonung",
-            "Angabe der Quellen": "Docker plus 13,2-GB-Image"
+            "Angabe": "Docker plus 13,2-GB-Image"
           },
           {
             Punkt: "Linux-Hinweis",
-            "Angabe der Quellen": "Echtes Docker nutzen, nicht Podman"
+            "Angabe": "Echtes Docker nutzen, nicht Podman"
           }
         ]
       },
@@ -970,7 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Ce que les sources confirment",
+        label: "Fonctions d’IA locale",
         anchor: "features"
       },
       {
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "Fonctions d’IA locale et confidentialité",
+        label: "Confidentialité et téléchargements",
         anchor: "data-and-licences"
       },
       {
@@ -1122,28 +1122,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Élément",
-          "Ce que disent les sources"
+          "Détail"
         ],
         rows: [
           {
             "Élément": "Système",
-            "Ce que disent les sources": "Windows 10 (1809) ou 11 64 bits, macOS 12-27, Linux glibc 2.35+"
+            "Détail": "Windows 10 (1809) ou 11 64 bits, macOS 12-27, Linux glibc 2.35+"
           },
           {
             "Élément": "RAM",
-            "Ce que disent les sources": "4 Go en SD, 8 Go en HD, 16 Go en 4K"
+            "Détail": "4 Go en SD, 8 Go en HD, 16 Go en 4K"
           },
           {
             "Élément": "CPU",
-            "Ce que disent les sources": "x86-64 ou ARM 64 bits ; 4 cœurs HD, 8 en 4K"
+            "Détail": "x86-64 ou ARM 64 bits ; 4 cœurs HD, 8 en 4K"
           },
           {
             "Élément": "Voix off",
-            "Ce que disent les sources": "Docker plus une image de 13,2 Go"
+            "Détail": "Docker plus une image de 13,2 Go"
           },
           {
             "Élément": "Sous Linux",
-            "Ce que disent les sources": "Utiliser le vrai Docker, pas Podman"
+            "Détail": "Utiliser le vrai Docker, pas Podman"
           }
         ]
       },
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Lo que confirman las fuentes",
+        label: "Funciones de IA local",
         anchor: "features"
       },
       {
@@ -1385,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "Funciones de IA local y privacidad",
+        label: "Privacidad y descargas",
         anchor: "data-and-licences"
       },
       {
@@ -1525,28 +1525,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Elemento",
-          "Qué dicen las fuentes"
+          "Detalle"
         ],
         rows: [
           {
             Elemento: "Sistema",
-            "Qué dicen las fuentes": "Windows 10 (1809) u 11 de 64 bits, macOS 12-27, Linux glibc 2.35+"
+            "Detalle": "Windows 10 (1809) u 11 de 64 bits, macOS 12-27, Linux glibc 2.35+"
           },
           {
             Elemento: "RAM",
-            "Qué dicen las fuentes": "4 GB en SD, 8 GB en HD, 16 GB en 4K"
+            "Detalle": "4 GB en SD, 8 GB en HD, 16 GB en 4K"
           },
           {
             Elemento: "CPU",
-            "Qué dicen las fuentes": "x86-64 o ARM de 64 bits; 4 núcleos HD, 8 en 4K"
+            "Detalle": "x86-64 o ARM de 64 bits; 4 núcleos HD, 8 en 4K"
           },
           {
             Elemento: "Locución",
-            "Qué dicen las fuentes": "Docker y una imagen de 13,2 GB"
+            "Detalle": "Docker y una imagen de 13,2 GB"
           },
           {
             Elemento: "En Linux",
-            "Qué dicen las fuentes": "Usar Docker real, no Podman"
+            "Detalle": "Usar Docker real, no Podman"
           }
         ]
       },
@@ -1776,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "O que as fontes confirmam",
+        label: "Recursos de IA local",
         anchor: "features"
       },
       {
@@ -1788,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "Recursos de IA local e privacidade",
+        label: "Privacidade e downloads",
         anchor: "data-and-licences"
       },
       {
@@ -1928,28 +1928,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "O que dizem as fontes"
+          "Detalhe"
         ],
         rows: [
           {
             Item: "Sistema",
-            "O que dizem as fontes": "Windows 10 (1809) ou 11 64 bits, macOS 12-27, Linux glibc 2.35+"
+            "Detalhe": "Windows 10 (1809) ou 11 64 bits, macOS 12-27, Linux glibc 2.35+"
           },
           {
             Item: "RAM",
-            "O que dizem as fontes": "4 GB em SD, 8 GB em HD, 16 GB em 4K"
+            "Detalhe": "4 GB em SD, 8 GB em HD, 16 GB em 4K"
           },
           {
             Item: "CPU",
-            "O que dizem as fontes": "x86-64 ou ARM 64 bits; 4 núcleos em HD, 8 em 4K"
+            "Detalhe": "x86-64 ou ARM 64 bits; 4 núcleos em HD, 8 em 4K"
           },
           {
             Item: "Narração",
-            "O que dizem as fontes": "Docker e uma imagem de 13,2 GB"
+            "Detalhe": "Docker e uma imagem de 13,2 GB"
           },
           {
             Item: "No Linux",
-            "O que dizem as fontes": "Use o Docker de verdade, não o Podman"
+            "Detalhe": "Use o Docker de verdade, não o Podman"
           }
         ]
       },
@@ -2179,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "情報源で確認できること",
+        label: "ローカルAI機能",
         anchor: "features"
       },
       {
@@ -2191,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "ローカルAI機能とプライバシー",
+        label: "プライバシーとダウンロード",
         anchor: "data-and-licences"
       },
       {
@@ -2331,28 +2331,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "項目",
-          "情報源の記載"
+          "内容"
         ],
         rows: [
           {
             "項目": "OS",
-            "情報源の記載": "64ビットWindows 10(1809)/11、macOS 12〜27、glibc 2.35以降のLinux"
+            "内容": "64ビットWindows 10(1809)/11、macOS 12〜27、glibc 2.35以降のLinux"
           },
           {
             "項目": "メモリ",
-            "情報源の記載": "SDは4GB、HDは8GB、4Kは16GB"
+            "内容": "SDは4GB、HDは8GB、4Kは16GB"
           },
           {
             "項目": "CPU",
-            "情報源の記載": "x86-64または64ビットARM。HDは4コア、4Kは8コア"
+            "内容": "x86-64または64ビットARM。HDは4コア、4Kは8コア"
           },
           {
             "項目": "ナレーション",
-            "情報源の記載": "Dockerと13.2GBのイメージ"
+            "内容": "Dockerと13.2GBのイメージ"
           },
           {
             "項目": "Linuxの注意",
-            "情報源の記載": "PodmanではなくDockerを使用"
+            "内容": "PodmanではなくDockerを使用"
           }
         ]
       },
@@ -2582,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "来源可确认的功能",
+        label: "本地 AI 功能",
         anchor: "features"
       },
       {
@@ -2594,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "本地 AI 功能与隐私",
+        label: "隐私与下载",
         anchor: "data-and-licences"
       },
       {
@@ -2734,28 +2734,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "项目",
-          "来源说明"
+          "说明"
         ],
         rows: [
           {
             "项目": "系统",
-            "来源说明": "64位 Windows 10(1809)/11、macOS 12-27、glibc 2.35 以上 Linux"
+            "说明": "64位 Windows 10(1809)/11、macOS 12-27、glibc 2.35 以上 Linux"
           },
           {
             "项目": "内存",
-            "来源说明": "标清 4 GB、高清 8 GB、4K 16 GB"
+            "说明": "标清 4 GB、高清 8 GB、4K 16 GB"
           },
           {
             "项目": "处理器",
-            "来源说明": "x86-64 或 64位 ARM；高清 4 核，4K 8 核"
+            "说明": "x86-64 或 64位 ARM；高清 4 核，4K 8 核"
           },
           {
             "项目": "配音",
-            "来源说明": "Docker 加 13.2 GB 镜像"
+            "说明": "Docker 加 13.2 GB 镜像"
           },
           {
             "项目": "Linux 提示",
-            "来源说明": "使用真正的 Docker，而非 Podman"
+            "说明": "使用真正的 Docker，而非 Podman"
           }
         ]
       },
@@ -2985,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "ما تؤكده المصادر",
+        label: "ميزات الذكاء الاصطناعي المحلي",
         anchor: "features"
       },
       {
@@ -2997,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "ميزات الذكاء الاصطناعي المحلي والخصوصية",
+        label: "الخصوصية والتنزيلات",
         anchor: "data-and-licences"
       },
       {
@@ -3137,28 +3137,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "البند",
-          "ما تقوله المصادر"
+          "التفاصيل"
         ],
         rows: [
           {
             "البند": "النظام",
-            "ما تقوله المصادر": "Windows 10 (1809) أو 11 بـ64 بت، macOS 12-27، Linux بـ glibc 2.35+"
+            "التفاصيل": "Windows 10 (1809) أو 11 بـ64 بت، macOS 12-27، Linux بـ glibc 2.35+"
           },
           {
             "البند": "الذاكرة",
-            "ما تقوله المصادر": "4 GB للدقة SD و8 GB للدقة HD و16 GB للدقة 4K"
+            "التفاصيل": "4 GB للدقة SD و8 GB للدقة HD و16 GB للدقة 4K"
           },
           {
             "البند": "المعالج",
-            "ما تقوله المصادر": "x86-64 أو ARM بـ64 بت؛ 4 أنوية لـHD و8 لـ4K"
+            "التفاصيل": "x86-64 أو ARM بـ64 بت؛ 4 أنوية لـHD و8 لـ4K"
           },
           {
             "البند": "التعليق الصوتي",
-            "ما تقوله المصادر": "Docker مع صورة 13.2 GB"
+            "التفاصيل": "Docker مع صورة 13.2 GB"
           },
           {
             "البند": "على Linux",
-            "ما تقوله المصادر": "استخدم Docker الحقيقي لا Podman"
+            "التفاصيل": "استخدم Docker الحقيقي لا Podman"
           }
         ]
       },
@@ -3388,7 +3388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "자료로 확인되는 기능",
+        label: "로컬 AI 기능",
         anchor: "features"
       },
       {
@@ -3400,7 +3400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "usage-examples"
       },
       {
-        label: "로컬 AI 기능과 개인정보",
+        label: "개인정보와 다운로드",
         anchor: "data-and-licences"
       },
       {
@@ -3540,28 +3540,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "항목",
-          "자료의 설명"
+          "내용"
         ],
         rows: [
           {
             "항목": "운영체제",
-            "자료의 설명": "64비트 Windows 10(1809)/11, macOS 12~27, glibc 2.35 이상 Linux"
+            "내용": "64비트 Windows 10(1809)/11, macOS 12~27, glibc 2.35 이상 Linux"
           },
           {
             "항목": "메모리",
-            "자료의 설명": "SD 4GB, HD 8GB, 4K 16GB"
+            "내용": "SD 4GB, HD 8GB, 4K 16GB"
           },
           {
             "항목": "CPU",
-            "자료의 설명": "x86-64 또는 64비트 ARM, HD 4코어·4K 8코어"
+            "내용": "x86-64 또는 64비트 ARM, HD 4코어·4K 8코어"
           },
           {
             "항목": "더빙",
-            "자료의 설명": "Docker와 13.2GB 이미지"
+            "내용": "Docker와 13.2GB 이미지"
           },
           {
             "항목": "Linux 참고",
-            "자료의 설명": "Podman이 아닌 Docker 사용"
+            "내용": "Podman이 아닌 Docker 사용"
           }
         ]
       },
