@@ -127,7 +127,7 @@ export const copy: GuideCopy = {
       '[本地AI个人助手对比](/power-local-llm/local-ai-personal-assistants-compared)：把记忆作为众多功能之一的助手。',
       '[本地编程助手、智能体与工作流工具对比](/power-local-llm/local-llm-code-development-compared)：对比编程助手、智能体框架和工作流工具的总览指南。',
       '[面向本地AI的MCP服务器与技能推荐](/power-local-llm/best-local-mcp-servers)：附八项推荐及理由的MCP服务器列表，其中包括记忆服务器；本指南没有推荐。',
-      '[本地AI智能体列表](/power-local-llm/best-local-ai-agents)：附八项推荐及理由的智能体列表。',
+      '[本地AI智能体列表](/power-local-llm/best-local-ai-agents)：附九项推荐及理由的智能体列表。',
       '[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)：本地文档检索一侧的列表。',
       '[Ollama MCP配置：把本地模型连接到文件、数据库和API](/power-local-llm/local-ai-agents-with-mcp)：针对一个本地模型和MCP工具的分步配置。',
       '[本地AI应用目录](/directory)：浏览全部本地AI应用，并按类别筛选。',

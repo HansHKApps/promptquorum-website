@@ -142,7 +142,7 @@ export const en: GuideCopy = {
       '[Local AI Personal Assistants Compared](/power-local-llm/local-ai-personal-assistants-compared): the assistants that keep memory as one feature among others.',
       '[Local Coding Assistants, Agents & Workflow Tools Compared](/power-local-llm/local-llm-code-development-compared): the umbrella guide that compares coding assistants, agent frameworks and workflow tools.',
       '[Best MCP Servers and Skills for Local AI](/power-local-llm/best-local-mcp-servers): the list with eight picks and reasons for MCP servers, which include memory servers; this guide has no picks.',
-      '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list with eight picks and reasons for agents.',
+      '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list with nine picks and reasons for agents.',
       '[Best Local RAG Tools](/local-llms/best-local-rag-tools): the list for the document-search side of local retrieval.',
       '[Ollama MCP Setup: Connect Local Models to Files, Databases and APIs](/power-local-llm/local-ai-agents-with-mcp): a step-by-step setup for one local model and MCP tools.',
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',

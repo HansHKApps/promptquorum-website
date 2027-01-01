@@ -335,6 +335,10 @@
     },
     "src/lib/power-local-llm/articles/transcribeit-review.ts": {
       "reason": "All dollar amounts are TranscribeIt licence prices set and billed by SoftOrbits in US dollars (from 6.99 a month on the product page, 49.99 on the order page); no hardware or shop prices.",
+        "date": "2027-01-01"
+      },
+    "src/lib/power-local-llm/articles/voik-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices of Voik ($9, $29, $49, $99 a month, stated in US dollars on voik.app); no hardware or retail prices.",
       "date": "2027-01-01"
     }
   }

@@ -682,6 +682,7 @@ import { app as app_compunity } from './apps/compunity'
 import { app as app_dictaflow } from './apps/dictaflow'
 import { app as app_heynixi } from './apps/heynixi'
 import { app as app_ghosty_notes } from './apps/ghosty-notes'
+import { app as app_voik } from './apps/voik'
 import { app as app_prokoll } from './apps/prokoll'
 import { app as app_transcribeit } from './apps/transcribeit'
 import { app as app_martinloop } from './apps/martinloop'
@@ -1916,6 +1917,7 @@ export const localAiApps: ToolRecord[] = [
   app_dictaflow,
   app_heynixi,
   app_ghosty_notes,
+  app_voik,
   app_prokoll,
   app_transcribeit,
   app_martinloop,
