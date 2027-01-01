@@ -150,29 +150,16 @@ All Prompt Engineering articles automatically generate language-specific Open Gr
 
 Writers do not need to create or manage og:images; they are handled automatically by the system.
 
-## No New Pictures (owner rule 2026-12-25, HARD)
+## Pictures: keep them, make them small (owner rule 2027-01-01, HARD)
 
-**Never create a new picture.** No hero images, posters, diagrams, screenshots-as-art or any other new image file for new or updated pages, apps, comparisons or roundups, in any cluster or language. This covers `/api/hero-image`, the `scripts/gen-*heroes*` scripts and paid image tools. Only an explicit order from the owner, naming the pictures, lifts it for that order.
+Replaces "No New Pictures" (2026-12-25), its key-page exception (2026-12-26) and the top-200 remove/shrink rule.
 
-- **New page:** leave `heroImage` out of every language block. The share preview (`og:image`) then comes from `/api/og/<slug>` automatically; nothing to make or commit.
-- **Existing page:** never regenerate its pictures; they are only removed or shrunk during a refresh (below). If a picture shows something false, remove the `heroImage` field (all affected languages).
-- Never point one language block at another language's picture.
-
-This rule replaces every older instruction to generate or localize images.
-
-**Exception for key pages (owner 2026-12-26):** pictures, diagrams and decision flowcharts ARE allowed on key pages: guides, overview and summary pages and hubs (the best-of and category guides, the platform roundups). Before making any, follow the picture-style check (look at existing images first, 1-2 tests before a batch). The ban above stays in force for app tiles, app reviews, comparison pages and all other standard pages, where the number of pictures is reduced slowly (only as a step of a refresh the owner started, see below).
-
-## Pictures on refresh (owner rule 2026-12-25)
-
-Cuts the site size bit by bit. **Only as a step of a refresh the owner started. Never as its own run, never for other pages.**
-
-1. **Rank the page:** clicks of the last 90 days (gsc tool, `dimensions: ["page"]`), **all 9 language URLs of a page added together**, compared with all other article pages. Never judge by English alone.
-2. **In the top 200:** keep the title pictures and shrink them: `node scripts/shrink-page-pictures.mjs <slug>`.
-3. **Not in the top 200:** remove the title pictures in all 9 languages: delete the `heroImage` fields (and any `schema.image`/`ogImage` naming the same file) and the files. Before deleting a file, grep `src/` for its name; a file still used elsewhere stays.
-4. **Leave alone:** protected or held-out pages (SEO holdout, title test). If GSC gives no data, shrink only, remove nothing.
-5. Report per page: rank, kept+shrunk or removed, size before and after.
-
-Discover traffic does not count in this decision (under 0.2% of clicks, owner 2026-12-25).
+- **Never remove a picture** because of traffic or rank. A picture that shows something false is replaced by a corrected small one; remove it only if it cannot be redrawn.
+- **Shrink only during an update.** Whenever a page is updated or refreshed, shrink its title pictures in all 9 languages: `node scripts/shrink-page-pictures.mjs <slug>`. Never as its own run, never for other pages.
+- **New pages get hero images again, small:** 1200x675 WebP saved with `{ quality: 80, effort: 5 }`, **never `lossless: true`**, about 60 KB at most (typical 35-40 KB). Older `scripts/gen-*heroes*` scripts save lossless: change that line before running one.
+- **No backfill:** do not add or restore pictures on existing pages that have none.
+- Never point one language block at another language's picture. Before a batch of a new picture style, make 1-2 tests first.
+- Report per page: size before and after.
 
 ## Image Attribution (SVG Branding)
 
@@ -343,7 +330,7 @@ Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySou
 
 **Freshness gate first (owner rule 2026-12-24, HARD):** never add an app with no dated update in the last 3 months. Check before any other work; if it fails, stop and report the date and source. Details: `docs/NEW_APP_INTAKE.md` step 0.
 
-When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review (no new pictures), category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, **every existing "best ... apps" list that fits (step 4c, owner rule 2026-12-29: hand-written pick in all 9 locales, counts moved N to N+1, list pages regenerated)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
+When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review (small hero images, see "Pictures"), category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, **every existing "best ... apps" list that fits (step 4c, owner rule 2026-12-29: hand-written pick in all 9 locales, counts moved N to N+1, list pages regenerated)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
 
 ## Task control protocol (owner rule 2026-12-05, HARD)
 

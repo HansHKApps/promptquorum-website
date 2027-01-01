@@ -235,7 +235,7 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 
 ### Step 0.2: Top-200 check (MANDATORY before every refresh; owner rule 2026-12-26)
 
-Look the page up in `docs/seo-tracking/top-200.csv`: the top 200 by GSC clicks, last 28 days, all languages merged, with the date of the pull. Regenerate it from GSC if it is older than 7 days. (Step 4.95 keeps its own 90-day ranking for pictures.)
+Look the page up in `docs/seo-tracking/top-200.csv`: the top 200 by GSC clicks, last 28 days, all languages merged, with the date of the pull. Regenerate it from GSC if it is older than 7 days. 
 
 A top-200 page is checked four times before `dateModified` moves; report each check:
 1. **Facts:** every product, model, version, price and date against a dated source (Step 0.6).
@@ -844,7 +844,7 @@ Run this against the **live or locally built HTML** of every locale URL of the p
 - [ ] Meta description promises nothing the body does not deliver (a "comparison" or "table" named in the description must exist as a section)
 - [ ] `rel=canonical` = the page's own www URL; hreflang set complete (9 locales + x-default); `robots` = index,follow
 - [ ] `<html lang>`/`dir` and `og:locale` match the locale (the raw server HTML now carries the right `lang`/`dir` per locale via `SiteRootLayout`; keep running `scripts/check-lang-dir-all-locales.mjs` as a regression check — a mismatch is a bug to fix, not a known gap)
-- [ ] `og:image`/`twitter:image` is the article's existing localized hero or `/api/og/<slug>`, never `/og-image.png`; no new picture is ever made (repo `CLAUDE.md` "No New Pictures"); `article:published_time` and `article:modified_time` present
+- [ ] `og:image`/`twitter:image` is the article's existing localized hero or `/api/og/<slug>`, never `/og-image.png`; no picture is backfilled on a page that has none (repo `CLAUDE.md` "Pictures"); `article:published_time` and `article:modified_time` present
 
 **B. Structured data (JSON-LD)**
 - [ ] Parses without error; `Article`/`TechArticle`.`headline` = `<title>` or H1; `url`/`mainEntityOfPage`/breadcrumb `item` use `https://www.promptquorum.com/…` (never non-www) and equal the canonical
@@ -884,7 +884,7 @@ Rules 1–8 (full text, one block for every guide): see `docs/GEO_WRITING_GUIDEL
 
 ### Step 4.95: Pictures (every page-updater run)
 
-Apply repo `CLAUDE.md` "Pictures on refresh" to the refreshed page only: top 200 by 90-day clicks (all languages together) = keep and shrink (`node scripts/shrink-page-pictures.mjs <slug>`), otherwise remove in all 9 languages. Never create a new picture. Report rank, action and size.
+Apply repo `CLAUDE.md` "Pictures": shrink the updated page's title pictures in all 9 languages (`node scripts/shrink-page-pictures.mjs <slug>`). Remove none, whatever the traffic; add none to an existing page that has none. Report size before and after.
 
 ### Step 4.9: Hub Skin (design only — mandatory for every new and updated article)
 
