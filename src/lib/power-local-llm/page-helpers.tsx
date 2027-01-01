@@ -1872,6 +1872,7 @@ const HUB_THEMES: Array<{
       'screenpipe-review',
       'remynd-review',
       'timesheetme-review',
+      'dognugget-review',
       'reactive-resume-review',
       'labelme-review',
       'next-ai-draw-io-review',

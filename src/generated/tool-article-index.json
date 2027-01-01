@@ -1278,7 +1278,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1286,7 +1286,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1300,7 +1300,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 72,
+    "totalCount": 73,
     "capped": true
   },
   "Msty": {
@@ -2084,7 +2084,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -2092,7 +2092,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12338,7 +12338,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15900,7 +15900,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29634,7 +29634,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -30728,7 +30728,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30740,6 +30740,14 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -30766,7 +30774,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Indie Ingenuity Compass": {
@@ -34248,7 +34256,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34256,7 +34264,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34271,6 +34279,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
         "title": "Best Local AI Search Apps for Windows: 8 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
@@ -34278,7 +34294,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "DictaFlow": {
@@ -36206,7 +36222,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36214,7 +36230,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40312,7 +40328,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40320,7 +40336,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49332,7 +49348,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50430,7 +50446,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50973,6 +50989,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "transcribeit-review",
         "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
         "url": "/power-local-llm/transcribeit-review",
@@ -51026,17 +51050,9 @@
         "url": "/power-local-llm/crisp-video-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dicta-actnow-review",
-        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
-        "url": "/power-local-llm/dicta-actnow-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1073,
+    "totalCount": 1074,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -54486,7 +54502,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55135,6 +55151,44 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "DogNugget": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dognugget-review",
+        "title": "DogNugget Review: Office Document Answers With the Page Behind Them",
+        "url": "/power-local-llm/dognugget-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-chat-with-documents-apps-for-mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-chat-with-documents-apps-for-windows",
+        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
     "capped": false
   },
   "CeDesk": {
