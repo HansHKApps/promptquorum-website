@@ -1604,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-ja.webp",
     "title": "Open Notebookレビュー：自分で運用するリサーチノート",
-    "seoTitle": "Open Notebook：自分で運用するNotebookLM代替",
+    "seoTitle": "Open Notebook：自前運用のNotebookLM代替",
     "intro": "Open Notebookは、追加した情報源について出典付きで答え、ノートをポッドキャストにできるオープンソースのリサーチノートです。Dockerで自分で運用し、ローカルモデルかクラウドを選べます。このレビューでは導入、ローカルモデル、外部に出るデータ、比較対象を扱います。",
     "metaDescription": "Open Notebookレビュー：無料のMITライセンス版NotebookLM風アプリ。出典付き回答と最大4人のポッドキャスト生成、Ollamaでのローカル導入手順。",
     "twitterDescription": "Open Notebookレビュー：自分で運用でき、出典付き回答と最大4人のポッドキャストを生成。ローカルかクラウドのモデルを選べます。",
