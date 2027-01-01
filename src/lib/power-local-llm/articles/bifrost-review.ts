@@ -803,9 +803,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterführende Artikel",
         items: [
-          "[LiteLLM](/de/power-local-llm/litellm-review)-Test: ein Gateway für viele Anbieter.",
-          "[Olla](/de/power-local-llm/olla-review)-Test: Failover über Modellserver.",
-          "[Aiursoft Ollama Gateway](/de/power-local-llm/aiursoft-ollama-gateway-review)-Test: Schlüssel vor Ollama.",
+          "[LiteLLM](/de/power-local-llm/litellm-review)-Rezension: ein Gateway für viele Anbieter.",
+          "[Olla](/de/power-local-llm/olla-review)-Rezension: Failover über Modellserver.",
+          "[Aiursoft Ollama Gateway](/de/power-local-llm/aiursoft-ollama-gateway-review)-Rezension: Schlüssel vor Ollama.",
           "[Verzeichnis für lokale KI-Software](/de/directory): weitere Werkzeuge für lokale KI."
         ]
       }
@@ -1167,9 +1167,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "À lire aussi",
         items: [
-          "Test de [LiteLLM](/fr/power-local-llm/litellm-review) : passerelle multi-fournisseurs.",
-          "Test de [Olla](/fr/power-local-llm/olla-review) : bascule entre serveurs de modèles.",
-          "Test de [Aiursoft Ollama Gateway](/fr/power-local-llm/aiursoft-ollama-gateway-review) : clés devant Ollama.",
+          "Avis [LiteLLM](/fr/power-local-llm/litellm-review) : passerelle multi-fournisseurs.",
+          "Avis [Olla](/fr/power-local-llm/olla-review) : bascule entre serveurs de modèles.",
+          "Avis [Aiursoft Ollama Gateway](/fr/power-local-llm/aiursoft-ollama-gateway-review) : clés devant Ollama.",
           "[Annuaire des logiciels d’IA locale](/fr/directory) : d’autres outils d’IA locale."
         ]
       }

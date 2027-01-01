@@ -1465,9 +1465,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "À lire aussi",
         items: [
-          "[faster-whisper Test et analyse](/fr/power-local-llm/faster-whisper-review) — Inférence Whisper avec CTranslate2",
-          "[WhisperX Test et analyse](/fr/power-local-llm/whisperx-review) — Horodatage des mots et locuteurs pour Whisper",
-          "[SpeechBrain Test et analyse](/fr/power-local-llm/speechbrain-review) — Boîte à outils PyTorch pour la voix et l’entraînement",
+          "[Avis faster-whisper](/fr/power-local-llm/faster-whisper-review) — Inférence Whisper avec CTranslate2",
+          "[Avis WhisperX](/fr/power-local-llm/whisperx-review) — Horodatage des mots et locuteurs pour Whisper",
+          "[Avis SpeechBrain](/fr/power-local-llm/speechbrain-review) — Boîte à outils PyTorch pour la voix et l’entraînement",
           "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }

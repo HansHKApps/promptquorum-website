@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "This page is based on published material only, read on 25 December 2026. PromptQuorum has not installed or run Mem0, so quality and speed are not assessed."
+            text: "This page is based on published material only, read on 25 December 2026 (commit dates on 1 January 2027). PromptQuorum has not installed or run Mem0, so quality and speed are not assessed."
           }
         ]
       },
@@ -546,7 +546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Diese Seite beruht nur auf veröffentlichtem Material, gelesen am 25. Dezember 2026. PromptQuorum hat Mem0 weder installiert noch ausgeführt; Qualität und Tempo sind daher nicht bewertet."
+            text: "Diese Seite beruht nur auf veröffentlichtem Material, gelesen am 25. Dezember 2026 (Commit-Daten am 1. Januar 2027). PromptQuorum hat Mem0 weder installiert noch ausgeführt; Qualität und Tempo sind daher nicht bewertet."
           }
         ]
       },
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Dernière version : 2.2.1, le 25 septembre 2026 ; dernier commit du dépôt : le 1 janvier 2027.",
+          "Dernière version : 2.2.1, le 25 septembre 2026 ; dernier commit du dépôt : le 1er janvier 2027.",
           "Local seulement après réglage du modèle, des embeddings et de la base vectorielle.",
           "La télémétrie part vers PostHog tant qu’elle n’est pas désactivée.",
           "Le serveur auto-hébergé n’inclut pas de fournisseur Ollama."
@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Cette page repose uniquement sur des documents publiés, lus le 25 décembre 2026. PromptQuorum n’a ni installé ni exécuté Mem0 ; la qualité et la vitesse ne sont donc pas évaluées."
+            text: "Cette page repose uniquement sur des documents publiés, lus le 25 décembre 2026 (dates des commits le 1er janvier 2027). PromptQuorum n’a ni installé ni exécuté Mem0 ; la qualité et la vitesse ne sont donc pas évaluées."
           }
         ]
       },
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Esta página se basa solo en material publicado, leído el 25 de diciembre de 2026. PromptQuorum no ha instalado ni ejecutado Mem0, así que no valora su calidad ni su velocidad."
+            text: "Esta página se basa solo en material publicado, leído el 25 de diciembre de 2026 (fechas de commits el 1 de enero de 2027). PromptQuorum no ha instalado ni ejecutado Mem0, así que no valora su calidad ni su velocidad."
           }
         ]
       },
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Esta página se baseia apenas em material publicado, lido em 25 de dezembro de 2026. O PromptQuorum não instalou nem executou o Mem0; por isso, qualidade e velocidade não são avaliadas."
+            text: "Esta página se baseia apenas em material publicado, lido em 25 de dezembro de 2026 (datas dos commits em 1º de janeiro de 2027). O PromptQuorum não instalou nem executou o Mem0; por isso, qualidade e velocidade não são avaliadas."
           }
         ]
       },
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "このページは2026年12月25日に閲覧した公開資料のみに基づきます。PromptQuorumはMem0を導入も実行もしていないため、品質と速度は評価していません。"
+            text: "このページは2026年12月25日（コミット日は2027年1月1日）に閲覧した公開資料のみに基づきます。PromptQuorumはMem0を導入も実行もしていないため、品質と速度は評価していません。"
           }
         ]
       },
@@ -2181,7 +2181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "本页仅依据 2026 年 12 月 25 日读取的公开资料。PromptQuorum 未安装或运行 Mem0，因此不评价其质量和速度。"
+            text: "本页仅依据 2026 年 12 月 25 日（提交日期于 2027 年 1 月 1 日核对）读取的公开资料。PromptQuorum 未安装或运行 Mem0，因此不评价其质量和速度。"
           }
         ]
       },
@@ -2508,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "تعتمد هذه الصفحة على مواد منشورة فقط، قُرئت في 25 ديسمبر 2026. لم يثبّت PromptQuorum أداة Mem0 ولم يشغّلها، ولذلك لا يقيّم جودتها أو سرعتها."
+            text: "تعتمد هذه الصفحة على مواد منشورة فقط، قُرئت في 25 ديسمبر 2026 (تواريخ الإيداعات في 1 يناير 2027). لم يثبّت PromptQuorum أداة Mem0 ولم يشغّلها، ولذلك لا يقيّم جودتها أو سرعتها."
           }
         ]
       },
@@ -2835,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "이 페이지는 2026년 12월 25일에 읽은 공개 자료만을 근거로 합니다. PromptQuorum은 Mem0를 설치하거나 실행하지 않았으므로 품질과 속도는 평가하지 않습니다."
+            text: "이 페이지는 2026년 12월 25일(커밋 날짜는 2027년 1월 1일)에 읽은 공개 자료만을 근거로 합니다. PromptQuorum은 Mem0를 설치하거나 실행하지 않았으므로 품질과 속도는 평가하지 않습니다."
           }
         ]
       },

@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Bevor Sie Promptfoo installieren",
         content: "**Prüfen Sie diese vier Punkte, wenn Ihre Prompts sensibel sind.**",
         items: [
-          "Red Teaming: Laut [Dokumentation](https://www.promptfoo.dev/docs/red-team/configuration/) hängt die Erzeugung von Zugangsdaten, Anmeldung, Einstellungen und Plugin ab. Ohne lokale OpenAI-Zugangsdaten kann der von Promptfoo gehostete Dienst genutzt werden; `PROMPTFOO_DISABLE_REDTEAM_REMOTE_GENERATION=true` unterbindet diese Aufrufe, manche Plugins erzeugen dann keine Tests.",
+          "Red Teaming: Laut [Dokumentation](https://www.promptfoo.dev/docs/red-team/configuration/) hängt es von Zugangsdaten, Anmeldung, Einstellungen und Plugin ab, wo die Angriffe erzeugt werden. Ohne lokale OpenAI-Zugangsdaten kann der von Promptfoo gehostete Dienst genutzt werden; `PROMPTFOO_DISABLE_REDTEAM_REMOTE_GENERATION=true` unterbindet diese Aufrufe, manche Plugins erzeugen dann keine Tests.",
           "Telemetrie: [standardmäßig aktiv](https://www.promptfoo.dev/docs/configuration/telemetry/); mit Kontodaten in der lokalen Konfiguration enthält sie E-Mail und Nutzer-ID, aber keine Prompts oder Ausgaben. `PROMPTFOO_DISABLE_TELEMETRY=1` schaltet sie ab.",
           "Teilen: Der [share-Befehl](https://www.promptfoo.dev/docs/usage/sharing/) lädt Prompts, Variablen und Ausgaben hoch; `PROMPTFOO_DISABLE_SHARING=true` sperrt ihn.",
           "Konfigurationen sind Code: Laut [Sicherheitsrichtlinie](https://github.com/promptfoo/promptfoo/blob/main/SECURITY.md) laufen eigene Skripte ohne Sandbox; führen Sie keine ungelesene Konfiguration aus."
@@ -843,8 +843,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[ChainForge Test](/de/power-local-llm/chainforge-review) — visueller Prompt-Vergleich.",
-          "[Langfuse Test](/de/power-local-llm/langfuse-review) — LLM-Observability zum Selbsthosten.",
+          "[ChainForge Rezension](/de/power-local-llm/chainforge-review) — visueller Prompt-Vergleich.",
+          "[Langfuse Rezension](/de/power-local-llm/langfuse-review) — LLM-Observability zum Selbsthosten.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — alle Werkzeuge für lokale KI."
         ]
       }

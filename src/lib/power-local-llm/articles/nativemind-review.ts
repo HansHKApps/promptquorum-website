@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**NativeMind lets you chat with the page, PDF or image in front of you using a model on your own computer, and a small in-browser model lets you try it before installing Ollama, per its maker.** Note: there has been no update since 23 March 2026 (version 1.12.4), so it may be unmaintained; check that it works with your browser and Ollama before relying on it.",
+    leadAnswerBlock: "**NativeMind lets you chat with the page, PDF or image in front of you using a model on your own computer, and a small in-browser model lets you try it before installing Ollama, per its maker.** **Warning:** there has been no update since 23 March 2026 (version 1.12.4), so it may be unmaintained; check that it works with your browser and Ollama before relying on it.",
     quickAnswerTop: {
       en: {
         question: "Is NativeMind a local AI app?",
@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Use Ollama, or try the small in-browser model first.",
           "Chrome and Firefox store listings exist; the README lists Edge as coming soon.",
           "Free according to the website, with no sign-up.",
-          "The last release is dated 23 March 2026."
+          "The last release is dated 23 March 2026, so it may be unmaintained."
         ],
         updatedDate: "2026-12-22"
       }
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is NativeMind still maintained?",
-            a: "The last release and push date from 23 March 2026, and the Chrome and Firefox listings show 1.12.3. Nothing says the project has ended, but check that it works with your browser and Ollama before relying on it."
+            a: "The last release and push date from 23 March 2026, and the Chrome and Firefox listings show 1.12.3. Nothing says the project has ended, but it may be unmaintained, so check that it works with your browser and Ollama before relying on it."
           },
           {
             q: "Which models does the maker suggest?",
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "NativeMind is a clear choice for trying page and PDF chat with your own Ollama models in Chrome or Firefox, and the in-browser model makes the first look easy. It has had no update since 23 March 2026, so test it on a harmless page first; the maker says nothing leaves your device, while web search goes through Google. For recently updated options, compare [Page Assist](/local-llms/page-assist-review) or [Nanobrowser](/power-local-llm/nanobrowser-review)."
+        content: "NativeMind is worth a look for trying page and PDF chat with your own Ollama models in Chrome or Firefox, and the in-browser model makes the first look easy. It has had no update since 23 March 2026, so it may be unmaintained: test it on a harmless page first; the maker says nothing leaves your device, while web search goes through Google. For recently updated options, compare [Page Assist](/local-llms/page-assist-review) or [Nanobrowser](/power-local-llm/nanobrowser-review)."
       },
       sources: {
         id: "sources",
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     },
-    originalSource: 'https://nativemind.app',
+    originalSource: "https://nativemind.app",
     nugget: {
       angle: "in-browser trial before installing Ollama",
       fact: "Per the README, a small in-browser model (Qwen3-0.6B) lets you try NativeMind before setting up Ollama, which is the recommended route.",
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**Mit NativeMind chatten Sie über die aktuelle Seite, ein PDF oder ein Bild mit einem Modell auf Ihrem Rechner, und laut Anbieter können Sie es mit einem kleinen Modell im Browser ausprobieren, bevor Sie Ollama installieren.** Hinweis: Seit dem 23. März 2026 (Version 1.12.4) gab es kein Update, das Projekt wird womöglich nicht mehr gepflegt; prüfen Sie vorab, ob es mit Ihrem Browser und Ollama funktioniert.",
+    leadAnswerBlock: "**Mit NativeMind chatten Sie über die aktuelle Seite, ein PDF oder ein Bild mit einem Modell auf Ihrem Rechner, und laut Anbieter können Sie es mit einem kleinen Modell im Browser ausprobieren, bevor Sie Ollama installieren.** **Warnung:** Seit dem 23. März 2026 (Version 1.12.4) gab es kein Update, das Projekt wird womöglich nicht mehr gepflegt; prüfen Sie vorab, ob es mit Ihrem Browser und Ollama funktioniert.",
     quickAnswerTop: {
       de: {
         question: "Ist NativeMind eine lokale KI-App?",
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Nutzen Sie Ollama oder probieren Sie zuerst das kleine Modell im Browser.",
           "Store-Einträge gibt es für Chrome und Firefox; Edge nennt die README als in Vorbereitung.",
           "Laut Website kostenlos und ohne Anmeldung.",
-          "Das letzte Release stammt vom 23. März 2026."
+          "Das letzte Release stammt vom 23. März 2026; das Projekt wird womöglich nicht mehr gepflegt."
         ],
         updatedDate: "2026-12-22"
       }
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Wird NativeMind noch gepflegt?",
-            a: "Letztes Release und letzter Push stammen vom 23. März 2026, die Stores zeigen 1.12.3. Ein Projektende wird nicht genannt; prüfen Sie vor der Nutzung, ob es mit Ihrem Browser und Ollama funktioniert."
+            a: "Letztes Release und letzter Push stammen vom 23. März 2026, die Stores zeigen 1.12.3. Ein Projektende wird nicht genannt, aber das Projekt wird womöglich nicht mehr gepflegt: Prüfen Sie vor der Nutzung, ob es mit Ihrem Browser und Ollama funktioniert."
           },
           {
             q: "Welche Modelle empfiehlt der Anbieter?",
@@ -850,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Fazit",
-        content: "NativeMind eignet sich gut, um Seiten- und PDF-Chat mit eigenen Ollama-Modellen in Chrome oder Firefox auszuprobieren, und das Browsermodell erleichtert den Einstieg. Seit dem 23. März 2026 gab es kein Update, testen Sie es daher zuerst auf einer unkritischen Seite; laut Anbieter verlässt nichts Ihr Gerät, die Websuche läuft jedoch über Google. Für kürzlich aktualisierte Alternativen vergleichen Sie [Page Assist](/de/local-llms/page-assist-review) oder [Nanobrowser](/de/power-local-llm/nanobrowser-review)."
+        content: "NativeMind lohnt einen Blick, um Seiten- und PDF-Chat mit eigenen Ollama-Modellen in Chrome oder Firefox auszuprobieren, und das Browsermodell erleichtert den Einstieg. Seit dem 23. März 2026 gab es kein Update, das Projekt wird womöglich nicht mehr gepflegt: Testen Sie es daher zuerst auf einer unkritischen Seite; laut Anbieter verlässt nichts Ihr Gerät, die Websuche läuft jedoch über Google. Für kürzlich aktualisierte Alternativen vergleichen Sie [Page Assist](/de/local-llms/page-assist-review) oder [Nanobrowser](/de/power-local-llm/nanobrowser-review)."
       },
       sources: {
         id: "sources",
@@ -872,9 +872,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[Page Assist im Test](/de/local-llms/page-assist-review) — eine Browser-Seitenleiste für lokale Modelle.",
+          "[Page Assist Rezension](/de/local-llms/page-assist-review) — eine Browser-Seitenleiste für lokale Modelle.",
           "[Nanobrowser Rezension](/de/power-local-llm/nanobrowser-review) — eine quelloffene Browser-Agent-Erweiterung.",
-          "[WebBrain im Test](/de/power-local-llm/webbrain-review) — ein Browser-Agent mit gehostetem Standard und lokaler Option.",
+          "[WebBrain Rezension](/de/power-local-llm/webbrain-review) — ein Browser-Agent mit gehostetem Standard und lokaler Option.",
           "[Das komplette Verzeichnis für lokale LLM-Software](/de/directory) — weitere lokale KI-Tools."
         ]
       }
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**Con NativeMind conversas sobre la página, el PDF o la imagen que tienes delante usando un modelo en tu equipo, y según el desarrollador un pequeño modelo en el navegador permite probarlo antes de instalar Ollama.** Ojo: no hay actualizaciones desde el 23 de marzo de 2026 (versión 1.12.4), así que puede estar sin mantenimiento; comprueba que funciona con tu navegador y Ollama antes de depender de él.",
+    leadAnswerBlock: "**Con NativeMind conversas sobre la página, el PDF o la imagen que tienes delante usando un modelo en tu equipo, y según el desarrollador un pequeño modelo en el navegador permite probarlo antes de instalar Ollama.** **Aviso:** no hay actualizaciones desde el 23 de marzo de 2026 (versión 1.12.4), así que puede estar sin mantenimiento; comprueba que funciona con tu navegador y Ollama antes de depender de él.",
     quickAnswerTop: {
       es: {
         question: "¿Es NativeMind una app de IA local?",
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Usa Ollama o prueba antes el modelo pequeño del navegador.",
           "Hay fichas en Chrome y Firefox; el README indica Edge como próximo.",
           "Gratis según la web, sin registro.",
-          "La última versión es del 23 de marzo de 2026."
+          "La última versión es del 23 de marzo de 2026, así que puede estar sin mantenimiento."
         ],
         updatedDate: "2026-12-22"
       }
@@ -1263,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Sigue manteniéndose NativeMind?",
-            a: "La última versión y el último envío son del 23 de marzo de 2026 y las tiendas muestran la 1.12.3. Nada dice que el proyecto haya terminado, pero comprueba que funciona con tu navegador y Ollama antes de depender de él."
+            a: "La última versión y el último envío son del 23 de marzo de 2026 y las tiendas muestran la 1.12.3. Nada dice que el proyecto haya terminado, pero puede estar sin mantenimiento: comprueba que funciona con tu navegador y Ollama antes de depender de él."
           },
           {
             q: "¿Qué modelos sugiere el desarrollador?",
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredicto",
-        content: "NativeMind es una buena forma de probar el chat con páginas y PDF con tus modelos de Ollama en Chrome o Firefox, y el modelo del navegador facilita la primera prueba. No se actualiza desde el 23 de marzo de 2026, así que pruébalo antes en una página sin importancia; según el desarrollador nada sale de tu equipo, pero la búsqueda web pasa por Google. Para opciones actualizadas recientemente, compara [Page Assist](/es/local-llms/page-assist-review) o [Nanobrowser](/es/power-local-llm/nanobrowser-review)."
+        content: "NativeMind merece un vistazo para usar el chat con páginas y PDF con tus modelos de Ollama en Chrome o Firefox, y el modelo del navegador facilita la primera prueba. No se actualiza desde el 23 de marzo de 2026, así que puede estar sin mantenimiento: pruébalo antes en una página sin importancia; según el desarrollador nada sale de tu equipo, pero la búsqueda web pasa por Google. Para opciones actualizadas recientemente, compara [Page Assist](/es/local-llms/page-assist-review) o [Nanobrowser](/es/power-local-llm/nanobrowser-review)."
       },
       sources: {
         id: "sources",
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**NativeMind permet de discuter avec la page, le PDF ou l'image à l'écran grâce à un modèle sur votre machine, et selon l'éditeur un petit modèle dans le navigateur permet de l'essayer avant d'installer Ollama.** À noter : aucune mise à jour depuis le 23 mars 2026 (version 1.12.4), le projet n'est peut-être plus maintenu ; vérifiez qu'il fonctionne avec votre navigateur et Ollama avant de vous y fier.",
+    leadAnswerBlock: "**NativeMind permet de discuter avec la page, le PDF ou l'image à l'écran grâce à un modèle sur votre machine, et selon l'éditeur un petit modèle dans le navigateur permet de l'essayer avant d'installer Ollama.** **Avertissement :** aucune mise à jour depuis le 23 mars 2026 (version 1.12.4), le projet n'est peut-être plus maintenu ; vérifiez qu'il fonctionne avec votre navigateur et Ollama avant de vous y fier.",
     quickAnswerTop: {
       fr: {
         question: "NativeMind est-il une application d'IA locale ?",
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Utilisez Ollama ou essayez d'abord le petit modèle dans le navigateur.",
           "Les boutiques Chrome et Firefox le proposent ; le README indique Edge « bientôt ».",
           "Gratuit selon le site, sans inscription.",
-          "La dernière version date du 23 mars 2026."
+          "La dernière version date du 23 mars 2026 : le projet n’est peut-être plus maintenu."
         ],
         updatedDate: "2026-12-22"
       }
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "NativeMind est-il encore maintenu ?",
-            a: "La dernière version et le dernier envoi datent du 23 mars 2026 et les boutiques affichent 1.12.3. Rien n'annonce la fin du projet, mais vérifiez son fonctionnement avec votre navigateur et Ollama avant de vous y fier."
+            a: "La dernière version et le dernier envoi datent du 23 mars 2026 et les boutiques affichent 1.12.3. Rien n'annonce la fin du projet, mais il n'est peut-être plus maintenu : vérifiez son fonctionnement avec votre navigateur et Ollama avant de vous y fier."
           },
           {
             q: "Quels modèles l'éditeur conseille-t-il ?",
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "NativeMind est un bon moyen d'essayer la discussion avec pages et PDF avec vos modèles Ollama dans Chrome ou Firefox, et le modèle dans le navigateur facilite le premier essai. Sans mise à jour depuis le 23 mars 2026, testez-le d'abord sur une page sans enjeu ; selon l'éditeur rien ne quitte votre appareil, mais la recherche web passe par Google. Pour des options mises à jour récemment, comparez [Page Assist](/fr/local-llms/page-assist-review) ou [Nanobrowser](/fr/power-local-llm/nanobrowser-review)."
+        content: "NativeMind mérite un coup d’œil pour tester la discussion avec pages et PDF avec vos modèles Ollama dans Chrome ou Firefox, et le modèle dans le navigateur facilite le premier essai. Sans mise à jour depuis le 23 mars 2026, le projet n'est peut-être plus maintenu : testez-le d'abord sur une page sans enjeu ; selon l'éditeur rien ne quitte votre appareil, mais la recherche web passe par Google. Pour des options mises à jour récemment, comparez [Page Assist](/fr/local-llms/page-assist-review) ou [Nanobrowser](/fr/power-local-llm/nanobrowser-review)."
       },
       sources: {
         id: "sources",
@@ -1773,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**NativeMindは、表示中のページ、PDF、画像について自分のPC上のモデルと会話できる拡張機能です。開発元によると、ブラウザ内の小型モデルを使えば、Ollamaを入れる前に試せます。** なお、2026年3月23日（バージョン1.12.4）以降は更新がなく、メンテナンスされていない可能性があります。利用前にお使いのブラウザとOllamaで動くか確認してください。",
+    leadAnswerBlock: "**NativeMindは、表示中のページ、PDF、画像について自分のPC上のモデルと会話できる拡張機能です。開発元によると、ブラウザ内の小型モデルを使えば、Ollamaを入れる前に試せます。** **警告：**2026年3月23日（バージョン1.12.4）以降は更新がなく、メンテナンスされていない可能性があります。利用前にお使いのブラウザとOllamaで動くか確認してください。",
     quickAnswerTop: {
       ja: {
         question: "NativeMindはローカルAIアプリですか？",
@@ -1782,7 +1782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollamaを使うか、まずブラウザ内の小型モデルで試せます。",
           "ChromeとFirefoxのストアで配布されています。READMEはEdgeを近日対応としています。",
           "公式サイトによると登録不要で無料です。",
-          "最新リリースは2026年3月23日付です。"
+          "最新リリースは2026年3月23日付で、メンテナンスされていない可能性があります。"
         ],
         updatedDate: "2026-12-22"
       }
@@ -2127,7 +2127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "今もメンテナンスされていますか？",
-            a: "最後のリリースとプッシュは2026年3月23日で、ストアの版は1.12.3です。終了の告知はありませんが、利用前にブラウザとOllamaで動作を確認してください。"
+            a: "最後のリリースとプッシュは2026年3月23日で、ストアの版は1.12.3です。終了の告知はありませんが、メンテナンスされていない可能性があるため、利用前にブラウザとOllamaで動作を確認してください。"
           },
           {
             q: "開発元のおすすめモデルは？",
@@ -2146,7 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "総評",
-        content: "自分のOllamaモデルでページやPDFとの会話を試すには手軽で、ブラウザ内モデルのおかげで最初の確認も簡単です。2026年3月23日以降更新がないため、まず影響のないページで試してください。開発元は端末から何も出ないとしていますが、ウェブ検索はGoogleを経由します。最近更新された選択肢は[Page Assist](/ja/local-llms/page-assist-review)や[Nanobrowser](/ja/power-local-llm/nanobrowser-review)と比較してください。"
+        content: "自分のOllamaモデルでページやPDFとの会話を試すには手軽で、ブラウザ内モデルのおかげで最初の確認も簡単です。2026年3月23日以降更新がなく、メンテナンスされていない可能性があるため、まず影響のないページで試してください。開発元は端末から何も出ないとしていますが、ウェブ検索はGoogleを経由します。最近更新された選択肢は[Page Assist](/ja/local-llms/page-assist-review)や[Nanobrowser](/ja/power-local-llm/nanobrowser-review)と比較してください。"
       },
       sources: {
         id: "sources",
@@ -2205,7 +2205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**NativeMind 让你用自己电脑上的模型，就当前网页、PDF 或图片进行对话；据开发者介绍，浏览器内置的小模型可让你在安装 Ollama 之前先试用。** 注意：自 2026 年 3 月 23 日（1.12.4 版）以来没有更新，项目可能已停止维护；依赖它之前请确认能与你的浏览器和 Ollama 配合使用。",
+    leadAnswerBlock: "**NativeMind 让你用自己电脑上的模型，就当前网页、PDF 或图片进行对话；据开发者介绍，浏览器内置的小模型可让你在安装 Ollama 之前先试用。** **警告：**自 2026 年 3 月 23 日（1.12.4 版）以来没有更新，项目可能已停止维护；依赖它之前请确认能与你的浏览器和 Ollama 配合使用。",
     quickAnswerTop: {
       zh: {
         question: "NativeMind 是本地 AI 应用吗？",
@@ -2214,7 +2214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "可用 Ollama，也可先试用浏览器内的小模型。",
           "Chrome 和 Firefox 应用商店均有上架；README 称 Edge 即将支持。",
           "据官网免费，无需注册。",
-          "最新版本日期为 2026 年 3 月 23 日。"
+          "最新版本日期为 2026 年 3 月 23 日，项目可能已停止维护。"
         ],
         updatedDate: "2026-12-22"
       }
@@ -2559,7 +2559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "NativeMind 还在维护吗？",
-            a: "最后一次发布和推送均为 2026 年 3 月 23 日，应用商店版本为 1.12.3。没有项目终止的公告，但使用前请确认与你的浏览器和 Ollama 兼容。"
+            a: "最后一次发布和推送均为 2026 年 3 月 23 日，应用商店版本为 1.12.3。没有项目终止的公告，但可能已停止维护，使用前请确认与你的浏览器和 Ollama 兼容。"
           },
           {
             q: "开发者推荐哪些模型？",
@@ -2578,7 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "结论",
-        content: "想在 Chrome 或 Firefox 里用自己的 Ollama 模型试试网页和 PDF 对话，NativeMind 很合适，浏览器内模型也让上手更容易。它自 2026 年 3 月 23 日以来未更新，请先在无关紧要的页面上测试；开发者称数据不离开设备，但网页搜索会经过 Google。近期仍在更新的替代项可比较 [Page Assist](/zh/local-llms/page-assist-review) 或 [Nanobrowser](/zh/power-local-llm/nanobrowser-review)。"
+        content: "想在 Chrome 或 Firefox 里用自己的 Ollama 模型试试网页和 PDF 对话，NativeMind 很合适，浏览器内模型也让上手更容易。它自 2026 年 3 月 23 日以来未更新，可能已停止维护，请先在无关紧要的页面上测试；开发者称数据不离开设备，但网页搜索会经过 Google。近期仍在更新的替代项可比较 [Page Assist](/zh/local-llms/page-assist-review) 或 [Nanobrowser](/zh/power-local-llm/nanobrowser-review)。"
       },
       sources: {
         id: "sources",
@@ -2637,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**Com o NativeMind você conversa sobre a página, o PDF ou a imagem à sua frente usando um modelo no seu computador, e segundo o desenvolvedor um pequeno modelo no navegador permite testar antes de instalar o Ollama.** Atenção: não há atualização desde 23 de março de 2026 (versão 1.12.4), então pode estar sem manutenção; confirme que funciona com seu navegador e Ollama antes de depender dele.",
+    leadAnswerBlock: "**Com o NativeMind você conversa sobre a página, o PDF ou a imagem à sua frente usando um modelo no seu computador, e segundo o desenvolvedor um pequeno modelo no navegador permite testar antes de instalar o Ollama.** **Aviso:** não há atualização desde 23 de março de 2026 (versão 1.12.4), então pode estar sem manutenção; confirme que funciona com seu navegador e Ollama antes de depender dele.",
     quickAnswerTop: {
       pt: {
         question: "O NativeMind é um app de IA local?",
@@ -2646,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Use o Ollama ou teste antes o modelo pequeno no navegador.",
           "Há páginas nas lojas do Chrome e do Firefox; o README cita o Edge como em breve.",
           "Grátis segundo o site, sem cadastro.",
-          "A última versão é de 23 de março de 2026."
+          "A última versão é de 23 de março de 2026, então pode estar sem manutenção."
         ],
         updatedDate: "2026-12-22"
       }
@@ -2991,7 +2991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "O NativeMind ainda é mantido?",
-            a: "A última versão e o último push são de 23 de março de 2026 e as lojas mostram a 1.12.3. Nada indica que o projeto acabou, mas confirme que funciona com seu navegador e Ollama antes de depender dele."
+            a: "A última versão e o último push são de 23 de março de 2026 e as lojas mostram a 1.12.3. Nada indica que o projeto acabou, mas pode estar sem manutenção: confirme que funciona com seu navegador e Ollama antes de depender dele."
           },
           {
             q: "Quais modelos o desenvolvedor sugere?",
@@ -3010,7 +3010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredito",
-        content: "O NativeMind é um bom jeito de experimentar o chat com páginas e PDF com seus modelos do Ollama no Chrome ou Firefox, e o modelo no navegador facilita o primeiro teste. Não há atualização desde 23 de março de 2026, então teste antes numa página sem risco; segundo o desenvolvedor nada sai do dispositivo, mas a busca na web passa pelo Google. Para opções atualizadas recentemente, compare [Page Assist](/pt/local-llms/page-assist-review) ou [Nanobrowser](/pt/power-local-llm/nanobrowser-review)."
+        content: "O NativeMind vale uma olhada para experimentar o chat com páginas e PDF com seus modelos do Ollama no Chrome ou Firefox, e o modelo no navegador facilita o primeiro teste. Não há atualização desde 23 de março de 2026, então pode estar sem manutenção: teste antes numa página sem risco; segundo o desenvolvedor nada sai do dispositivo, mas a busca na web passa pelo Google. Para opções atualizadas recentemente, compare [Page Assist](/pt/local-llms/page-assist-review) ou [Nanobrowser](/pt/power-local-llm/nanobrowser-review)."
       },
       sources: {
         id: "sources",
@@ -3069,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**يتيح لك NativeMind محادثة الصفحة أو ملف PDF أو الصورة أمامك بنموذج على جهازك، ووفق المطوّر يتيح نموذج صغير داخل المتصفح تجربته قبل تثبيت Ollama.** تنبيه: لا تحديث منذ 23 مارس 2026 (الإصدار 1.12.4)، فقد يكون غير مُصان؛ تأكد من عمله مع متصفحك وOllama قبل الاعتماد عليه.",
+    leadAnswerBlock: "**يتيح لك NativeMind محادثة الصفحة أو ملف PDF أو الصورة أمامك بنموذج على جهازك، ووفق المطوّر يتيح نموذج صغير داخل المتصفح تجربته قبل تثبيت Ollama.** **تحذير:** لا تحديث منذ 23 مارس 2026 (الإصدار 1.12.4)، فقد يكون غير مُصان؛ تأكد من عمله مع متصفحك وOllama قبل الاعتماد عليه.",
     quickAnswerTop: {
       ar: {
         question: "هل NativeMind تطبيق ذكاء اصطناعي محلي؟",
@@ -3078,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "استخدم Ollama أو جرّب أولًا النموذج الصغير داخل المتصفح.",
           "متاح في متجري Chrome وFirefox، ويذكر README أن دعم Edge قريب.",
           "مجاني وفق الموقع دون تسجيل.",
-          "آخر إصدار بتاريخ 23 مارس 2026."
+          "آخر إصدار بتاريخ 23 مارس 2026، فقد يكون المشروع بلا صيانة."
         ],
         updatedDate: "2026-12-22"
       }
@@ -3423,7 +3423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل ما زال NativeMind يُصان؟",
-            a: "آخر إصدار وآخر دفع بتاريخ 23 مارس 2026، وتعرض المتاجر 1.12.3. لا يوجد إعلان بانتهاء المشروع، لكن تأكد من عمله مع متصفحك وOllama قبل الاعتماد عليه."
+            a: "آخر إصدار وآخر دفع بتاريخ 23 مارس 2026، وتعرض المتاجر 1.12.3. لا يوجد إعلان بانتهاء المشروع، لكنه قد يكون غير مُصان، فتأكد من عمله مع متصفحك وOllama قبل الاعتماد عليه."
           },
           {
             q: "ما النماذج التي يقترحها المطوّر؟",
@@ -3442,7 +3442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "الخلاصة",
-        content: "NativeMind طريقة مناسبة لتجربة محادثة الصفحات وملفات PDF بنماذج Ollama لديك في Chrome أو Firefox، ويسهّل النموذج داخل المتصفح أول تجربة. لم يتلقَّ تحديثًا منذ 23 مارس 2026، فجرّبه أولًا على صفحة غير حساسة؛ ويقول المطوّر إن شيئًا لا يغادر جهازك، بينما يمر بحث الويب عبر Google. وللمشاريع المحدَّثة مؤخرًا قارن [Page Assist](/ar/local-llms/page-assist-review) أو [Nanobrowser](/ar/power-local-llm/nanobrowser-review)."
+        content: "NativeMind طريقة مناسبة لتجربة محادثة الصفحات وملفات PDF بنماذج Ollama لديك في Chrome أو Firefox، ويسهّل النموذج داخل المتصفح أول تجربة. لم يتلقَّ تحديثًا منذ 23 مارس 2026، وقد يكون غير مُصان، فجرّبه أولًا على صفحة غير حساسة؛ ويقول المطوّر إن شيئًا لا يغادر جهازك، بينما يمر بحث الويب عبر Google. وللمشاريع المحدَّثة مؤخرًا قارن [Page Assist](/ar/local-llms/page-assist-review) أو [Nanobrowser](/ar/power-local-llm/nanobrowser-review)."
       },
       sources: {
         id: "sources",
@@ -3501,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       "Mac"
     ],
-    leadAnswerBlock: "**NativeMind는 보고 있는 페이지, PDF, 이미지에 대해 내 컴퓨터의 모델과 대화하는 확장 프로그램이며, 개발사에 따르면 브라우저 내장 소형 모델로 Ollama 설치 전에 먼저 써 볼 수 있습니다.** 참고: 2026년 3월 23일(1.12.4 버전) 이후 업데이트가 없어 유지 관리되지 않을 수 있으므로, 사용 전에 브라우저와 Ollama에서 동작하는지 확인하십시오.",
+    leadAnswerBlock: "**NativeMind는 보고 있는 페이지, PDF, 이미지에 대해 내 컴퓨터의 모델과 대화하는 확장 프로그램이며, 개발사에 따르면 브라우저 내장 소형 모델로 Ollama 설치 전에 먼저 써 볼 수 있습니다.** **경고:** 2026년 3월 23일(1.12.4 버전) 이후 업데이트가 없어 유지 관리되지 않을 수 있으므로, 사용 전에 브라우저와 Ollama에서 동작하는지 확인하십시오.",
     quickAnswerTop: {
       ko: {
         question: "NativeMind는 로컬 AI 앱입니까?",
@@ -3510,7 +3510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama를 쓰거나 브라우저 내 소형 모델을 먼저 써 봅니다.",
           "Chrome과 Firefox 스토어에 있으며 README는 Edge를 준비 중이라고 표시합니다.",
           "웹사이트에 따르면 가입 없이 무료입니다.",
-          "마지막 릴리스는 2026년 3월 23일입니다."
+          "마지막 릴리스는 2026년 3월 23일이며, 유지 관리되지 않을 수 있습니다."
         ],
         updatedDate: "2026-12-22"
       }
@@ -3855,7 +3855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "NativeMind는 계속 유지 관리됩니까?",
-            a: "마지막 릴리스와 푸시가 2026년 3월 23일이며 스토어 버전은 1.12.3입니다. 종료 공지는 없지만 사용 전에 브라우저와 Ollama에서 동작하는지 확인하십시오."
+            a: "마지막 릴리스와 푸시가 2026년 3월 23일이며 스토어 버전은 1.12.3입니다. 종료 공지는 없지만 유지 관리되지 않을 수 있으므로 사용 전에 브라우저와 Ollama에서 동작하는지 확인하십시오."
           },
           {
             q: "개발사가 추천하는 모델은 무엇입니까?",
@@ -3874,7 +3874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "총평",
-        content: "본인 Ollama 모델로 웹페이지와 PDF 대화를 Chrome이나 Firefox에서 시험해 보기에 좋으며, 브라우저 내 모델로 첫 사용이 쉽습니다. 2026년 3월 23일 이후 업데이트가 없으므로 먼저 중요하지 않은 페이지에서 시험하십시오. 개발사는 아무것도 기기를 벗어나지 않는다고 하지만 웹 검색은 Google을 거칩니다. 최근 업데이트되는 대안은 [Page Assist](/ko/local-llms/page-assist-review)나 [Nanobrowser](/ko/power-local-llm/nanobrowser-review)와 비교하십시오."
+        content: "본인 Ollama 모델로 웹페이지와 PDF 대화를 Chrome이나 Firefox에서 시험해 보기에 좋으며, 브라우저 내 모델로 첫 사용이 쉽습니다. 2026년 3월 23일 이후 업데이트가 없어 유지 관리되지 않을 수 있으므로 먼저 중요하지 않은 페이지에서 시험하십시오. 개발사는 아무것도 기기를 벗어나지 않는다고 하지만 웹 검색은 Google을 거칩니다. 최근 업데이트되는 대안은 [Page Assist](/ko/local-llms/page-assist-review)나 [Nanobrowser](/ko/power-local-llm/nanobrowser-review)와 비교하십시오."
       },
       sources: {
         id: "sources",

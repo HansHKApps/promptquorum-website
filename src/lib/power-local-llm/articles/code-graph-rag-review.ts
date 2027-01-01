@@ -276,7 +276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Data Flow and Care Points",
         content: [
           "**Indexing and graph queries are local.** The default store is a file on your disk. An optional OpenAI-compatible embedding endpoint would receive code snippets.",
-          "An MCP client that runs a cloud model receives what the tools return."
+          "An MCP client that runs a cloud model receives what the tools return.",
+          "If you pin 0.7.294, its chat assistant can use Ollama (the default), OpenAI or Google; a cloud model receives your questions and code context."
         ]
       },
       whoShouldUse: {
@@ -700,7 +701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Datenfluss und Vorsichtspunkte",
         content: [
           "**Indexierung und Graph-Abfragen sind lokal.** Standardspeicher ist eine Datei auf Ihrer Festplatte. Ein optionaler OpenAI-kompatibler Embedding-Endpunkt bekäme Codeausschnitte.",
-          "Ein MCP-Client mit Cloud-Modell erhält, was die Werkzeuge zurückgeben."
+          "Ein MCP-Client mit Cloud-Modell erhält, was die Werkzeuge zurückgeben.",
+          "Wenn Sie 0.7.294 festlegen, kann der Chat-Assistent Ollama (Voreinstellung), OpenAI oder Google nutzen; ein Cloud-Modell erhält Ihre Fragen und Codekontext."
         ]
       },
       whoShouldUse: {
@@ -1051,7 +1053,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Flujo de datos y precauciones",
         content: [
           "**La indexación y las consultas son locales.** El almacén por defecto es un archivo en tu disco. Un servicio opcional de embeddings compatible con OpenAI recibiría fragmentos de código.",
-          "Un cliente MCP con un modelo en la nube recibe lo que devuelven las herramientas."
+          "Un cliente MCP con un modelo en la nube recibe lo que devuelven las herramientas.",
+          "Si fijas la versión 0.7.294, su asistente de chat puede usar Ollama (por defecto), OpenAI o Google; un modelo en la nube recibe tus preguntas y el contexto de código."
         ]
       },
       whoShouldUse: {
@@ -1402,7 +1405,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Flux de données et points de vigilance",
         content: [
           "**L’indexation et les requêtes sont locales.** Le stockage par défaut est un fichier sur votre disque. Un service d’embeddings compatible OpenAI, facultatif, recevrait des extraits de code.",
-          "Un client MCP utilisant un modèle cloud reçoit ce que renvoient les outils."
+          "Un client MCP utilisant un modèle cloud reçoit ce que renvoient les outils.",
+          "Si vous figez la version 0.7.294, son assistant de discussion peut utiliser Ollama (par défaut), OpenAI ou Google ; un modèle cloud reçoit vos questions et le contexte de code."
         ]
       },
       whoShouldUse: {
@@ -1483,9 +1487,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Pour aller plus loin",
         items: [
-          "[Test de Graphify](/fr/power-local-llm/graphify-review): Graphe de connaissances pour assistants de code ; les documents demandent un modèle parfois en ligne",
-          "[Test de code-review-graph](/fr/power-local-llm/code-review-graph-review): Graphe de code local indiquant les fichiers touchés par un changement",
-          "[Test de Repomix](/fr/power-local-llm/repomix-review): Regroupe un dépôt en un fichier lisible par une IA",
+          "[Avis Graphify](/fr/power-local-llm/graphify-review): Graphe de connaissances pour assistants de code ; les documents demandent un modèle parfois en ligne",
+          "[Avis code-review-graph](/fr/power-local-llm/code-review-graph-review): Graphe de code local indiquant les fichiers touchés par un changement",
+          "[Avis Repomix](/fr/power-local-llm/repomix-review): Regroupe un dépôt en un fichier lisible par une IA",
           "[Annuaire des applications d’IA locale](/fr/directory) : le catalogue complet des outils d’IA locale."
         ]
       }
@@ -1753,7 +1757,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "データの流れと注意点",
         content: [
           "**索引作成とグラフ検索はローカルです。** 既定の保存先はディスク上のファイルです。任意のOpenAI互換埋め込みエンドポイントを使うと、コード断片が送られます。",
-          "クラウドモデルを使うMCPクライアントには、ツールの結果が渡ります。"
+          "クラウドモデルを使うMCPクライアントには、ツールの結果が渡ります。",
+          "0.7.294に固定する場合、そのチャットアシスタントはOllama（既定）、OpenAI、Googleを利用できます。クラウドモデルには質問とコードの文脈が送られます。"
         ]
       },
       whoShouldUse: {
@@ -2104,7 +2109,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fluxo de dados e cuidados",
         content: [
           "**A indexação e as consultas são locais.** O armazenamento padrão é um arquivo no seu disco. Um serviço opcional de embeddings compatível com OpenAI receberia trechos de código.",
-          "Um cliente MCP com modelo na nuvem recebe o que as ferramentas retornam."
+          "Um cliente MCP com modelo na nuvem recebe o que as ferramentas retornam.",
+          "Se você fixar a versão 0.7.294, o assistente de chat pode usar Ollama (padrão), OpenAI ou Google; um modelo na nuvem recebe suas perguntas e o contexto de código."
         ]
       },
       whoShouldUse: {
@@ -2455,7 +2461,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "تدفق البيانات ونقاط الحذر",
         content: [
           "**الفهرسة واستعلامات الرسم محلية.** التخزين الافتراضي ملف على قرصك. وخدمة تضمين اختيارية متوافقة مع OpenAI ستتلقى مقاطع من الشيفرة.",
-          "عميل MCP الذي يشغّل نموذجًا سحابيًا يتلقى ما تعيده الأدوات."
+          "عميل MCP الذي يشغّل نموذجًا سحابيًا يتلقى ما تعيده الأدوات.",
+          "إذا ثبّتَّ الإصدار 0.7.294 فيمكن لمساعد المحادثة فيه استخدام Ollama (الافتراضي) أو OpenAI أو Google؛ ويتلقى النموذج السحابي أسئلتك وسياق الشيفرة."
         ]
       },
       whoShouldUse: {
@@ -2806,7 +2813,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "数据流向与注意事项",
         content: [
           "**索引和图谱查询在本地完成。** 默认存储是磁盘上的一个文件。可选的 OpenAI 兼容嵌入接口会收到代码片段。",
-          "使用云端模型的 MCP 客户端会收到工具返回的内容。"
+          "使用云端模型的 MCP 客户端会收到工具返回的内容。",
+          "如果固定使用 0.7.294，其聊天助手可使用 Ollama（默认）、OpenAI 或 Google；云端模型会收到你的问题和代码上下文。"
         ]
       },
       whoShouldUse: {
@@ -3157,7 +3165,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "데이터 흐름과 주의점",
         content: [
           "**색인 작성과 그래프 질의는 로컬에서 이뤄집니다.** 기본 저장소는 디스크의 파일입니다. 선택 사항인 OpenAI 호환 임베딩 엔드포인트를 쓰면 코드 조각이 전송됩니다.",
-          "클라우드 모델을 쓰는 MCP 클라이언트는 도구가 돌려주는 내용을 받습니다."
+          "클라우드 모델을 쓰는 MCP 클라이언트는 도구가 돌려주는 내용을 받습니다.",
+          "0.7.294를 고정해 쓰면 채팅 도우미가 Ollama(기본값), OpenAI, Google을 사용할 수 있으며, 클라우드 모델은 질문과 코드 맥락을 받습니다."
         ]
       },
       whoShouldUse: {

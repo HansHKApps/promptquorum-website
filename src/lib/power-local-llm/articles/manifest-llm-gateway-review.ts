@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Set log retention.** The [privacy policy](https://manifest.build/privacy/) and the [environment variable page](https://manifest.build/docs/reference/environment-variables) give 365 days, but the [code](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts) keeps recordings of a self-hosted install forever unless `REQUEST_RECORDING_RETENTION_DAYS` is set. Set it yourself.",
           "**Decide about logging per key.** The [request log docs](https://manifest.build/docs/request-logs) say new keys have it on, and recordings hold your prompts and completions.",
           "**Switch off outbound calls you do not want.** The [Docker guide](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md) lists `MODEL_CATALOG_DISABLED`, `MODEL_DEPRECATIONS_DISABLED` and `MANIFEST_TELEMETRY_DISABLED`; the usage report holds aggregates only.",
-          "**Know Autofix.** It sends failed requests, including message content, to Manifest. It is off by default when self-hosted.",
+          "**Know Autofix.** It sends failed requests, including message content, to Manifest. It is off by default when self-hosted. In the cloud, which existing accounts still use, it is on by default, according to the [privacy policy](https://manifest.build/privacy/).",
           "**Check provider terms before connecting a subscription.** Manifest's [own blog post](https://manifest.build/blog/banned-from-chatgpt-subscriptions/) says subscriptions are personal, sharing one breaks OpenAI's terms and Anthropic has narrowed its subscriptions to first-party apps."
         ]
       },
@@ -558,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Aufbewahrung festlegen.** [Datenschutzerklärung](https://manifest.build/privacy/) und [Seite zu Umgebungsvariablen](https://manifest.build/docs/reference/environment-variables) nennen 365 Tage, der [Code](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts) behält Aufzeichnungen einer selbst gehosteten Installation jedoch dauerhaft, wenn `REQUEST_RECORDING_RETENTION_DAYS` nicht gesetzt ist. Setzen Sie den Wert selbst.",
           "**Protokollierung je Schlüssel entscheiden.** Laut [Dokumentation](https://manifest.build/docs/request-logs) ist sie für neue Schlüssel aktiv, und die Aufzeichnungen enthalten Eingaben und Antworten.",
           "**Unerwünschte ausgehende Aufrufe abschalten.** Die [Docker-Anleitung](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md) nennt `MODEL_CATALOG_DISABLED`, `MODEL_DEPRECATIONS_DISABLED` und `MANIFEST_TELEMETRY_DISABLED`; der Nutzungsbericht enthält nur Summen.",
-          "**Autofix kennen.** Es sendet fehlgeschlagene Anfragen samt Nachrichteninhalt an Manifest. Beim Selbsthosting ist es standardmäßig aus.",
+          "**Autofix kennen.** Es sendet fehlgeschlagene Anfragen samt Nachrichteninhalt an Manifest. Beim Selbsthosting ist es standardmäßig aus. In der Cloud, die Bestandskonten weiterhin nutzen, ist es laut [Datenschutzerklärung](https://manifest.build/privacy/) standardmäßig aktiv.",
           "**Vor dem Verbinden eines Abos die Anbieterbedingungen prüfen.** Der [eigene Blogbeitrag von Manifest](https://manifest.build/blog/banned-from-chatgpt-subscriptions/) sagt, Abos seien persönlich, das Teilen verstoße gegen die Bedingungen von OpenAI und Anthropic habe seine Abos auf eigene Apps eingeschränkt."
         ]
       },
@@ -753,9 +753,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[LiteLLM im Test](/de/power-local-llm/litellm-review) — verbreiteter Proxy für viele Anbieter",
-          "[New API im Test](/de/power-local-llm/new-api-review) — Gateway mit Nutzer- und Kontingentverwaltung",
-          "[Olla im Test](/de/power-local-llm/olla-review) — Proxy für eigene Inferenzserver",
+          "[LiteLLM Rezension](/de/power-local-llm/litellm-review) — verbreiteter Proxy für viele Anbieter",
+          "[New API Rezension](/de/power-local-llm/new-api-review) — Gateway mit Nutzer- und Kontingentverwaltung",
+          "[Olla Rezension](/de/power-local-llm/olla-review) — Proxy für eigene Inferenzserver",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Werkzeuge für lokale KI"
         ]
       }
@@ -898,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Fixez la conservation.** La [politique de confidentialité](https://manifest.build/privacy/) et la [page des variables](https://manifest.build/docs/reference/environment-variables) indiquent 365 jours, mais le [code](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts) garde indéfiniment les enregistrements d’une installation auto-hébergée si `REQUEST_RECORDING_RETENTION_DAYS` n’est pas défini. Définissez-le vous-même.",
           "**Choisissez la journalisation par clé.** Selon la [documentation](https://manifest.build/docs/request-logs), elle est active pour les nouvelles clés, et les enregistrements contiennent vos requêtes et les réponses.",
           "**Coupez les appels sortants non souhaités.** Le [guide Docker](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md) cite `MODEL_CATALOG_DISABLED`, `MODEL_DEPRECATIONS_DISABLED` et `MANIFEST_TELEMETRY_DISABLED` ; le rapport d’usage ne contient que des agrégats.",
-          "**Connaissez Autofix.** Il envoie à Manifest les requêtes en échec, contenu des messages compris. Il est désactivé par défaut en auto-hébergement.",
+          "**Connaissez Autofix.** Il envoie à Manifest les requêtes en échec, contenu des messages compris. Il est désactivé par défaut en auto-hébergement. Dans le cloud, que les comptes existants utilisent toujours, il est activé par défaut, selon la [politique de confidentialité](https://manifest.build/privacy/).",
           "**Vérifiez les conditions du fournisseur avant de relier un abonnement.** Le [billet de Manifest](https://manifest.build/blog/banned-from-chatgpt-subscriptions/) indique que les abonnements sont personnels, que les partager enfreint les conditions d’OpenAI et qu’Anthropic a restreint les siens à ses propres applications."
         ]
       },
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Fija la conservación.** La [política de privacidad](https://manifest.build/privacy/) y la [página de variables](https://manifest.build/docs/reference/environment-variables) indican 365 días, pero el [código](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts) conserva indefinidamente las grabaciones de una instalación propia si no se define `REQUEST_RECORDING_RETENTION_DAYS`. Defínela tú.",
           "**Decide el registro por clave.** Según la [documentación](https://manifest.build/docs/request-logs), está activo en las claves nuevas y las grabaciones contienen tus peticiones y las respuestas.",
           "**Apaga las llamadas salientes que no quieras.** La [guía de Docker](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md) cita `MODEL_CATALOG_DISABLED`, `MODEL_DEPRECATIONS_DISABLED` y `MANIFEST_TELEMETRY_DISABLED`; el informe de uso solo lleva cifras agregadas.",
-          "**Conoce Autofix.** Envía a Manifest las peticiones fallidas, con el contenido de los mensajes. En autoalojamiento está desactivado por defecto.",
+          "**Conoce Autofix.** Envía a Manifest las peticiones fallidas, con el contenido de los mensajes. En autoalojamiento está desactivado por defecto. En la nube, que las cuentas existentes siguen usando, está activado por defecto, según la [política de privacidad](https://manifest.build/privacy/).",
           "**Revisa las condiciones del proveedor antes de conectar una suscripción.** El [blog de Manifest](https://manifest.build/blog/banned-from-chatgpt-subscriptions/) dice que las suscripciones son personales, que compartirlas incumple las condiciones de OpenAI y que Anthropic ha limitado las suyas a sus propias apps."
         ]
       },
@@ -1578,7 +1578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Defina a retenção.** A [política de privacidade](https://manifest.build/privacy/) e a [página de variáveis](https://manifest.build/docs/reference/environment-variables) informam 365 dias, mas o [código](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts) mantém para sempre as gravações de uma instalação própria se `REQUEST_RECORDING_RETENTION_DAYS` não for definida. Defina você mesmo.",
           "**Decida o registro por chave.** Segundo a [documentação](https://manifest.build/docs/request-logs), ele vem ativo em chaves novas, e as gravações guardam seus prompts e as respostas.",
           "**Desligue as chamadas de saída que não quiser.** O [guia Docker](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md) cita `MODEL_CATALOG_DISABLED`, `MODEL_DEPRECATIONS_DISABLED` e `MANIFEST_TELEMETRY_DISABLED`; o relatório de uso traz apenas totais.",
-          "**Conheça o Autofix.** Ele envia à Manifest requisições que falharam, com o conteúdo das mensagens. Na instalação própria vem desligado.",
+          "**Conheça o Autofix.** Ele envia à Manifest requisições que falharam, com o conteúdo das mensagens. Na instalação própria vem desligado. Na nuvem, ainda usada pelas contas existentes, ele vem ativado por padrão, segundo a [política de privacidade](https://manifest.build/privacy/).",
           "**Confira os termos do provedor antes de conectar uma assinatura.** O [blog da própria Manifest](https://manifest.build/blog/banned-from-chatgpt-subscriptions/) diz que assinaturas são pessoais, que compartilhá-las viola os termos da OpenAI e que a Anthropic restringiu as dela aos próprios apps."
         ]
       },
@@ -1918,7 +1918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**保存期間を決める。** [プライバシーポリシー](https://manifest.build/privacy/)と[環境変数のページ](https://manifest.build/docs/reference/environment-variables)は365日としていますが、[コード](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts)上、自己ホストでは`REQUEST_RECORDING_RETENTION_DAYS`を設定しないと記録が無期限に残ります。自分で設定してください。",
           "**キーごとにログを決める。** [ログの説明](https://manifest.build/docs/request-logs)によると新しいキーでは有効で、記録にはプロンプトと応答が含まれます。",
           "**不要な外部通信を止める。** [Docker手順](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md)は`MODEL_CATALOG_DISABLED`、`MODEL_DEPRECATIONS_DISABLED`、`MANIFEST_TELEMETRY_DISABLED`を挙げています。利用報告は集計値のみです。",
-          "**Autofixを知る。** 失敗したリクエストを本文ごとManifestへ送ります。自己ホストでは初期状態でオフです。",
+          "**Autofixを知る。** 失敗したリクエストを本文ごとManifestへ送ります。自己ホストでは初期状態でオフです。既存アカウントが引き続き使うクラウド版では、[プライバシーポリシー](https://manifest.build/privacy/)によると初期状態でオンです。",
           "**サブスクを接続する前に提供元の規約を確認する。** Manifestの[公式ブログ](https://manifest.build/blog/banned-from-chatgpt-subscriptions/)は、サブスクは個人向けで、共有はOpenAIの規約違反、Anthropicは自社アプリに限定したと説明しています。"
         ]
       },
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**设置日志保存期限。** [隐私政策](https://manifest.build/privacy/)和[环境变量页面](https://manifest.build/docs/reference/environment-variables)写的是 365 天，但按[代码](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts)，自托管安装若未设置 `REQUEST_RECORDING_RETENTION_DAYS`，记录会永久保留。请自行设置。",
           "**按密钥决定是否记录。** [请求日志文档](https://manifest.build/docs/request-logs)称新密钥默认开启，记录中包含你的提示词和回复。",
           "**关闭不需要的对外调用。** [Docker 指南](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md)列出 `MODEL_CATALOG_DISABLED`、`MODEL_DEPRECATIONS_DISABLED` 和 `MANIFEST_TELEMETRY_DISABLED`；使用报告只含汇总数据。",
-          "**了解 Autofix。** 它会把失败的请求连同消息内容发给 Manifest。自托管时默认关闭。",
+          "**了解 Autofix。** 它会把失败的请求连同消息内容发给 Manifest。自托管时默认关闭。在现有账户仍在使用的云端版本中，据[隐私政策](https://manifest.build/privacy/)，它默认开启。",
           "**连接订阅前查看服务商条款。** Manifest 的[官方博客](https://manifest.build/blog/banned-from-chatgpt-subscriptions/)称订阅仅限个人使用，共享会违反 OpenAI 条款，Anthropic 已把订阅限定在自家应用。"
         ]
       },
@@ -2598,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**حدّد مدة الاحتفاظ.** تذكر [سياسة الخصوصية](https://manifest.build/privacy/) و[صفحة متغيرات البيئة](https://manifest.build/docs/reference/environment-variables) 365 يومًا، لكن [الشيفرة](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts) تحتفظ بتسجيلات التثبيت الذاتي إلى الأبد ما لم يُضبط `REQUEST_RECORDING_RETENTION_DAYS`. اضبطه بنفسك.",
           "**قرّر التسجيل لكل مفتاح.** بحسب [توثيق السجلات](https://manifest.build/docs/request-logs) هو مفعّل للمفاتيح الجديدة، وتتضمن التسجيلات أوامرك والردود.",
           "**أوقف الاتصالات الصادرة التي لا تريدها.** يذكر [دليل Docker](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md) المتغيرات `MODEL_CATALOG_DISABLED` و`MODEL_DEPRECATIONS_DISABLED` و`MANIFEST_TELEMETRY_DISABLED`، ولا يحوي تقرير الاستخدام سوى أرقام مجمّعة.",
-          "**اعرف Autofix.** يرسل الطلبات الفاشلة مع محتوى الرسائل إلى Manifest، وهو متوقف افتراضيًا في الاستضافة الذاتية.",
+          "**اعرف Autofix.** يرسل الطلبات الفاشلة مع محتوى الرسائل إلى Manifest، وهو متوقف افتراضيًا في الاستضافة الذاتية. أما في السحابة، التي لا تزال الحسابات الحالية تستخدمها، فهو مفعّل افتراضيًا وفق [سياسة الخصوصية](https://manifest.build/privacy/).",
           "**راجع شروط المزوّد قبل ربط اشتراك.** تقول [مدونة Manifest](https://manifest.build/blog/banned-from-chatgpt-subscriptions/) إن الاشتراكات شخصية وإن مشاركتها تخالف شروط OpenAI وإن Anthropic حصرت اشتراكاتها في تطبيقاتها."
         ]
       },
@@ -2938,7 +2938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**로그 보관 기간을 정하십시오.** [개인정보 처리방침](https://manifest.build/privacy/)과 [환경 변수 페이지](https://manifest.build/docs/reference/environment-variables)는 365일이라고 하지만, [코드](https://github.com/mnfst/manifest/blob/main/packages/backend/src/database/request-recording-retention.service.ts)상 자체 호스팅 설치는 `REQUEST_RECORDING_RETENTION_DAYS`를 설정하지 않으면 기록을 계속 보관합니다. 직접 설정하십시오.",
           "**키별로 기록 여부를 정하십시오.** [요청 로그 문서](https://manifest.build/docs/request-logs)에 따르면 새 키는 켜져 있으며, 기록에는 프롬프트와 응답이 담깁니다.",
           "**원치 않는 외부 통신을 끄십시오.** [Docker 안내](https://github.com/mnfst/manifest/blob/main/docker/DOCKER_README.md)에 `MODEL_CATALOG_DISABLED`, `MODEL_DEPRECATIONS_DISABLED`, `MANIFEST_TELEMETRY_DISABLED`가 있으며, 사용 보고에는 합계만 담깁니다.",
-          "**Autofix를 알아 두십시오.** 실패한 요청을 메시지 내용까지 Manifest로 보냅니다. 자체 호스팅에서는 기본적으로 꺼져 있습니다.",
+          "**Autofix를 알아 두십시오.** 실패한 요청을 메시지 내용까지 Manifest로 보냅니다. 자체 호스팅에서는 기본적으로 꺼져 있습니다. 기존 계정이 계속 사용하는 클라우드에서는 [개인정보 처리방침](https://manifest.build/privacy/)에 따르면 기본적으로 켜져 있습니다.",
           "**구독을 연결하기 전에 제공업체 약관을 확인하십시오.** Manifest의 [공식 블로그](https://manifest.build/blog/banned-from-chatgpt-subscriptions/)는 구독이 개인용이며, 공유하면 OpenAI 약관에 어긋나고 Anthropic은 구독을 자사 앱으로 제한했다고 설명합니다."
         ]
       },

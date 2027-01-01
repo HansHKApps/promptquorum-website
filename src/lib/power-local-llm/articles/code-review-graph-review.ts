@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "How much does Code Review Graph really save?",
-        answer: "It depends on the baseline. The maintainer reports a median of about 63x against reading the whole code base and 6.65x against an agent that searches and reads the top three files. For tiny edits the graph answer can cost more than reading the file.",
+        answer: "A median of 6.65x fewer tokens against an agent that searches and reads the top three files, and about 63x against reading the whole code base, both reported by the maintainer. For tiny edits the graph answer can cost more than reading the file.",
         bullets: [
           "Version 2.4.0.1, released 15 December 2026.",
           "Needs Python 3.10 or newer and a terminal.",
@@ -146,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "This review is based on the website, repository and documentation, read on 25 December 2026. PromptQuorum has not installed or tested Code Review Graph, and all figures are the maintainer’s."
+            text: "This review is based on the website, repository and documentation, read on 25 December 2026 (commit dates on 1 January 2027). PromptQuorum has not installed or tested Code Review Graph, and all figures are the maintainer’s."
           }
         ]
       },
@@ -447,7 +447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Coding Assistants",
     title: "Code Review Graph Review: Lokale Codekarte für KI-Prüfung",
     seoTitle: "Code Review Graph Review: Lokale Codekarte für KI-Prüfung",
-    intro: "Code Review Graph ist ein kostenloses Kommandozeilenwerkzeug und MCP-Server von Tirth Kanani unter MIT-Lizenz. Es baut auf Ihrem Rechner einen Graphen Ihrer Codebasis, damit ein KI-Coding-Tool beim Prüfen einer Änderung weniger Dateien liest.",
+    intro: "Code Review Graph ist ein kostenloses Kommandozeilenwerkzeug und ein MCP-Server von Tirth Kanani unter MIT-Lizenz. Es baut auf Ihrem Rechner einen Graphen Ihrer Codebasis, damit ein KI-Coding-Tool beim Prüfen einer Änderung weniger Dateien liest.",
     metaDescription: "Code Review Graph Review: ein kostenloser lokaler Codegraph, der Ihrem KI-Tool Aufrufer, Abhängige und Tests einer Änderung zeigt. Einrichtung, Zahlen.",
     twitterDescription: "Code Review Graph Review: ein kostenloser lokaler Codegraph, der Ihrem KI-Tool Aufrufer, Abhängige und Tests einer Änderung zeigt. Einrichtung, Zahlen.",
     audience: "Entwickler mit KI-Coding-Tools in größeren Repositories, die wissen wollen, womit die Token-Ersparnis verglichen wird.",
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Wie viel spart Code Review Graph wirklich?",
-        answer: "Das hängt vom Vergleich ab. Der Maintainer meldet im Median rund 63x gegenüber dem Lesen der ganzen Codebasis und 6,65x gegenüber einem Agenten, der sucht und die drei besten Dateien liest. Bei winzigen Änderungen kann die Graph-Antwort teurer sein als die Datei selbst.",
+        answer: "Laut Maintainer im Median 6,65x weniger Tokens gegenüber einem Agenten, der sucht und die drei besten Dateien liest, und rund 63x gegenüber dem Lesen der ganzen Codebasis. Bei winzigen Änderungen kann die Graph-Antwort teurer sein als die Datei selbst.",
         bullets: [
           "Version 2.4.0.1, veröffentlicht am 15. Dezember 2026.",
           "Benötigt Python 3.10 oder neuer und ein Terminal.",
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Diese Rezension beruht auf Website, Repository und Dokumentation, gelesen am 25. Dezember 2026. PromptQuorum hat Code Review Graph weder installiert noch getestet; alle Zahlen stammen vom Maintainer."
+            text: "Diese Rezension beruht auf Website, Repository und Dokumentation, gelesen am 25. Dezember 2026 (Commit-Daten am 1. Januar 2027). PromptQuorum hat Code Review Graph weder installiert noch getestet; alle Zahlen stammen vom Maintainer."
           }
         ]
       },
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Combien Code Review Graph économise-t-il vraiment ?",
-        answer: "Cela dépend de la référence. Le mainteneur annonce une médiane d’environ 63x face à la lecture de tout le code et 6,65x face à un agent qui cherche puis lit les trois meilleurs fichiers. Pour de très petites modifications, la réponse du graphe peut coûter plus que le fichier.",
+        answer: "Selon le mainteneur, une médiane de 6,65x moins de tokens face à un agent qui cherche puis lit les trois meilleurs fichiers, et environ 63x face à la lecture de tout le code. Pour de très petites modifications, la réponse du graphe peut coûter plus que le fichier.",
         bullets: [
           "Version 2.4.0.1, publiée le 15 décembre 2026.",
           "Exige Python 3.10 ou plus récent et un terminal.",
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Cet avis repose sur le site, le dépôt et la documentation lus le 25 décembre 2026. PromptQuorum n’a ni installé ni testé Code Review Graph ; tous les chiffres viennent du mainteneur."
+            text: "Cet avis repose sur le site, le dépôt et la documentation lus le 25 décembre 2026 (dates des commits le 1er janvier 2027). PromptQuorum n’a ni installé ni testé Code Review Graph ; tous les chiffres viennent du mainteneur."
           }
         ]
       },
@@ -1156,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Cuánto ahorra de verdad Code Review Graph?",
-        answer: "Depende de la referencia. El mantenedor indica una mediana de unas 63x frente a leer todo el código y 6,65x frente a un agente que busca y lee los tres archivos principales. En cambios diminutos la respuesta del grafo puede costar más que leer el archivo.",
+        answer: "Según el mantenedor, una mediana de 6,65x menos tokens frente a un agente que busca y lee los tres archivos principales, y unas 63x frente a leer todo el código. En cambios diminutos la respuesta del grafo puede costar más que leer el archivo.",
         bullets: [
           "Versión 2.4.0.1, publicada el 15 de diciembre de 2026.",
           "Necesita Python 3.10 o posterior y una terminal.",
@@ -1251,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Este análisis se basa en la web, el repositorio y la documentación, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado Code Review Graph; todas las cifras son del mantenedor."
+            text: "Este análisis se basa en la web, el repositorio y la documentación, leídos el 25 de diciembre de 2026 (fechas de commits el 1 de enero de 2027). PromptQuorum no ha instalado ni probado Code Review Graph; todas las cifras son del mantenedor."
           }
         ]
       },
@@ -1497,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "Quanto o Code Review Graph economiza de verdade?",
-        answer: "Depende da referência. O mantenedor informa mediana de cerca de 63x contra ler o código inteiro e 6,65x contra um agente que busca e lê os três principais arquivos. Em mudanças muito pequenas, a resposta do grafo pode custar mais que o próprio arquivo.",
+        answer: "Segundo o mantenedor, uma mediana de 6,65x menos tokens contra um agente que busca e lê os três principais arquivos, e cerca de 63x contra ler o código inteiro. Em mudanças muito pequenas, a resposta do grafo pode custar mais que o próprio arquivo.",
         bullets: [
           "Versão 2.4.0.1, lançada em 15 de dezembro de 2026.",
           "Exige Python 3.10 ou mais novo e um terminal.",
@@ -1592,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Esta análise se baseia no site, no repositório e na documentação, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou nem testou o Code Review Graph; todos os números são do mantenedor."
+            text: "Esta análise se baseia no site, no repositório e na documentação, lidos em 25 de dezembro de 2026 (datas dos commits em 1º de janeiro de 2027). A PromptQuorum não instalou nem testou o Code Review Graph; todos os números são do mantenedor."
           }
         ]
       },
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Code Review Graphは実際どれだけ節約できますか？",
-        answer: "比較対象によります。開発者は、全コードを読む場合と比べて中央値約63倍、検索して上位3ファイルを読むエージェントと比べて6.65倍としています。ごく小さな変更では、グラフの応答がファイルを読むより高くつくこともあります。",
+        answer: "開発者によると、検索して上位3ファイルを読むエージェントと比べてトークン数は中央値で6.65倍少なく、全コードを読む場合と比べると約63倍少なくなります。ごく小さな変更では、グラフの応答がファイルを読むより高くつくこともあります。",
         bullets: [
           "バージョン2.4.0.1、2026年12月15日公開。",
           "Python 3.10以降とターミナルが必要。",
@@ -1933,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "このレビューは2026年12月25日に読んだ公式サイト、リポジトリ、ドキュメントに基づきます。PromptQuorumはCode Review Graphをインストールも検証もしておらず、数値はすべて開発者のものです。"
+            text: "このレビューは2026年12月25日（コミット日は2027年1月1日）に読んだ公式サイト、リポジトリ、ドキュメントに基づきます。PromptQuorumはCode Review Graphをインストールも検証もしておらず、数値はすべて開発者のものです。"
           }
         ]
       },
@@ -2179,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Code Review Graph 实际能节省多少？",
-        answer: "取决于对比基线。维护者称相对读完整个代码库的中位数约 63 倍，相对检索后读前三个文件的代理为 6.65 倍。对极小的改动，图谱返回的内容可能比直接读文件更费。",
+        answer: "据维护者称，相对检索后读前三个文件的代理，token 用量中位数少 6.65 倍；相对读完整个代码库约少 63 倍。对极小的改动，图谱返回的内容可能比直接读文件更费。",
         bullets: [
           "版本 2.4.0.1，发布于 2026 年 12 月 15 日。",
           "需要 Python 3.10 或更高版本和终端。",
@@ -2274,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "本评测依据 2026 年 12 月 25 日读取的官网、代码仓库和文档。PromptQuorum 没有安装或测试过 Code Review Graph，所有数字均来自维护者。"
+            text: "本评测依据 2026 年 12 月 25 日（提交日期于 2027 年 1 月 1 日核对）读取的官网、代码仓库和文档。PromptQuorum 没有安装或测试过 Code Review Graph，所有数字均来自维护者。"
           }
         ]
       },
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "كم يوفّر Code Review Graph فعلًا؟",
-        answer: "يعتمد على ما تقارن به. يذكر القائم على المشروع وسيطًا بنحو 63 ضعفًا مقارنة بقراءة الشيفرة كلها، و6.65 أضعاف مقارنة بوكيل يبحث ثم يقرأ أهم ثلاثة ملفات. وفي التعديلات الصغيرة جدًا قد يكلف رد الرسم البياني أكثر من قراءة الملف.",
+        answer: "وفق القائم على المشروع: رموز أقل بوسيط 6.65 أضعاف مقارنة بوكيل يبحث ثم يقرأ أهم ثلاثة ملفات، وبنحو 63 ضعفًا مقارنة بقراءة الشيفرة كلها. وفي التعديلات الصغيرة جدًا قد يكلف رد الرسم البياني أكثر من قراءة الملف.",
         bullets: [
           "الإصدار 2.4.0.1، صدر في 15 ديسمبر 2026.",
           "يتطلب Python 3.10 أو أحدث وطرفية.",
@@ -2615,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "تستند هذه المراجعة إلى الموقع والمستودع والتوثيق التي قرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum الأداة ولم تختبرها، وكل الأرقام من القائم على المشروع."
+            text: "تستند هذه المراجعة إلى الموقع والمستودع والتوثيق التي قرئت في 25 ديسمبر 2026 (تواريخ الإيداعات في 1 يناير 2027). لم تثبّت PromptQuorum الأداة ولم تختبرها، وكل الأرقام من القائم على المشروع."
           }
         ]
       },
@@ -2861,7 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Code Review Graph는 실제로 얼마나 절약합니까?",
-        answer: "비교 기준에 따라 다릅니다. 관리자는 전체 코드를 읽는 것 대비 중앙값 약 63배, 검색해 상위 세 파일을 읽는 에이전트 대비 6.65배라고 밝힙니다. 아주 작은 수정에서는 그래프 응답이 파일을 읽는 것보다 비쌀 수 있습니다.",
+        answer: "관리자에 따르면 검색해 상위 세 파일을 읽는 에이전트보다 토큰이 중앙값 6.65배 적고, 전체 코드를 읽는 것보다는 약 63배 적습니다. 아주 작은 수정에서는 그래프 응답이 파일을 읽는 것보다 비쌀 수 있습니다.",
         bullets: [
           "버전 2.4.0.1, 2026년 12월 15일 공개.",
           "Python 3.10 이상과 터미널이 필요합니다.",
@@ -2956,7 +2956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "이 리뷰는 2026년 12월 25일에 읽은 웹사이트, 저장소, 문서를 바탕으로 합니다. PromptQuorum은 Code Review Graph를 설치하거나 시험하지 않았으며 모든 수치는 관리자의 것입니다."
+            text: "이 리뷰는 2026년 12월 25일(커밋 날짜는 2027년 1월 1일)에 읽은 웹사이트, 저장소, 문서를 바탕으로 합니다. PromptQuorum은 Code Review Graph를 설치하거나 시험하지 않았으며 모든 수치는 관리자의 것입니다."
           }
         ]
       },

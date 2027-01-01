@@ -328,7 +328,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The docs' LibreTranslate example uses the public address `https://libretranslate.com`; point the URL at your own server for a fully local setup.",
           "Telemetry is opt-in and off by default. When enabled, Lingarr submits a report at most every seven days with a random installation identifier, according to the docs.",
           "Authentication is an optional setting (`AUTH_ENABLED`); enable it before making the interface reachable from outside your network.",
-          "Subtitle extraction downloads ffmpeg from the internet; without internet access, copy `ffmpeg` and `ffprobe` into the configured folder yourself."
+          "Subtitle extraction downloads ffmpeg from the internet; without internet access, copy `ffmpeg` and `ffprobe` into the configured folder yourself.",
+          "We found no privacy policy or imprint on the project website."
         ]
       },
       vsAlternatives: {
@@ -416,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     },
-    originalSource: 'https://lingarr.com',
+    originalSource: "https://lingarr.com",
     nugget: {
       angle: "automatic subtitle translation for Radarr and Sonarr with a local model option",
       fact: "Lingarr translates subtitle files of a movie and TV library and can use Ollama (LocalAI service) or a self-hosted LibreTranslate, with Radarr and Sonarr integration.",
@@ -744,7 +745,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Das LibreTranslate-Beispiel der Doku nutzt die öffentliche Adresse `https://libretranslate.com`; richten Sie die URL für einen rein lokalen Betrieb auf Ihren eigenen Server.",
           "Telemetrie ist Opt-in und standardmäßig aus. Wenn aktiviert, sendet Lingarr laut Doku höchstens alle sieben Tage einen Bericht mit einer zufälligen Installationskennung.",
           "Die Authentifizierung ist eine optionale Einstellung (`AUTH_ENABLED`); aktivieren Sie sie, bevor die Oberfläche von außerhalb Ihres Netzwerks erreichbar ist.",
-          "Die Untertitel-Extraktion lädt ffmpeg aus dem Internet; ohne Internetzugang kopieren Sie `ffmpeg` und `ffprobe` selbst in den konfigurierten Ordner."
+          "Die Untertitel-Extraktion lädt ffmpeg aus dem Internet; ohne Internetzugang kopieren Sie `ffmpeg` und `ffprobe` selbst in den konfigurierten Ordner.",
+          "Auf der Projektwebsite fanden wir weder eine Datenschutzerklärung noch ein Impressum."
         ]
       },
       vsAlternatives: {
@@ -1153,7 +1155,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El ejemplo de LibreTranslate de la documentación usa la dirección pública `https://libretranslate.com`; apunta la URL a tu propio servidor para una configuración totalmente local.",
           "La telemetría es opcional y está desactivada por defecto. Si se activa, Lingarr envía un informe como máximo cada siete días con un identificador de instalación aleatorio, según la documentación.",
           "La autenticación es un ajuste opcional (`AUTH_ENABLED`); actívala antes de hacer accesible la interfaz desde fuera de tu red.",
-          "La extracción de subtítulos descarga ffmpeg de internet; sin acceso a internet, copia `ffmpeg` y `ffprobe` tú mismo en la carpeta configurada."
+          "La extracción de subtítulos descarga ffmpeg de internet; sin acceso a internet, copia `ffmpeg` y `ffprobe` tú mismo en la carpeta configurada.",
+          "No encontramos política de privacidad ni aviso legal en el sitio web del proyecto."
         ]
       },
       vsAlternatives: {
@@ -1562,7 +1565,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "L’exemple LibreTranslate de la documentation utilise l’adresse publique `https://libretranslate.com` ; pointez l’URL vers votre propre serveur pour une configuration entièrement locale.",
           "La télémétrie est facultative et désactivée par défaut. Une fois activée, Lingarr envoie un rapport au plus tous les sept jours avec un identifiant d’installation aléatoire, selon la documentation.",
           "L’authentification est un réglage facultatif (`AUTH_ENABLED`) ; activez-la avant de rendre l’interface accessible depuis l’extérieur de votre réseau.",
-          "L’extraction de sous-titres télécharge ffmpeg depuis Internet ; sans accès à Internet, copiez vous-même `ffmpeg` et `ffprobe` dans le dossier configuré."
+          "L’extraction de sous-titres télécharge ffmpeg depuis Internet ; sans accès à Internet, copiez vous-même `ffmpeg` et `ffprobe` dans le dossier configuré.",
+          "Nous n’avons trouvé ni politique de confidentialité ni mentions légales sur le site du projet."
         ]
       },
       vsAlternatives: {
@@ -1971,7 +1975,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ドキュメントのLibreTranslateの例は公開アドレス `https://libretranslate.com` を使っています。完全にローカルで動かすには、URLを自分のサーバーに向けてください。",
           "テレメトリーはオプトインで、初期状態では無効です。有効にすると、ドキュメントによれば、ランダムなインストールIDを付けたレポートを最大7日に1回送信します。",
           "認証は任意の設定（`AUTH_ENABLED`）です。ネットワークの外から画面に到達できるようにする前に有効にしてください。",
-          "字幕の取り出しではffmpegをインターネットからダウンロードします。インターネットに接続できない場合は、`ffmpeg` と `ffprobe` を設定したフォルダに自分でコピーしてください。"
+          "字幕の取り出しではffmpegをインターネットからダウンロードします。インターネットに接続できない場合は、`ffmpeg` と `ffprobe` を設定したフォルダに自分でコピーしてください。",
+          "プロジェクトのウェブサイトには、プライバシーポリシーも運営者情報の表示も見当たりませんでした。"
         ]
       },
       vsAlternatives: {
@@ -2380,7 +2385,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "文档中的 LibreTranslate 示例使用公共地址 `https://libretranslate.com`；若要完全本地运行，请把 URL 指向你自己的服务器。",
           "遥测是可选加入的，默认关闭。据文档，启用后 Lingarr 最多每七天提交一次报告，并附带一个随机生成的安装标识。",
           "认证是一个可选设置（`AUTH_ENABLED`）；在让界面可从你的网络之外访问之前，请先启用。",
-          "字幕提取会从互联网下载 ffmpeg；没有互联网时，请自行把 `ffmpeg` 和 `ffprobe` 复制到配置的文件夹。"
+          "字幕提取会从互联网下载 ffmpeg；没有互联网时，请自行把 `ffmpeg` 和 `ffprobe` 复制到配置的文件夹。",
+          "我们在项目网站上没有找到隐私政策或运营者信息声明。"
         ]
       },
       vsAlternatives: {
@@ -2789,7 +2795,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O exemplo do LibreTranslate na documentação usa o endereço público `https://libretranslate.com`; aponte a URL para o seu próprio servidor para uma configuração totalmente local.",
           "A telemetria é opcional e vem desligada por padrão. Quando ativada, o Lingarr envia um relatório no máximo a cada sete dias com um identificador de instalação aleatório, segundo a documentação.",
           "A autenticação é uma configuração opcional (`AUTH_ENABLED`); ative-a antes de tornar a interface acessível de fora da sua rede.",
-          "A extração de legendas baixa o ffmpeg da internet; sem acesso à internet, copie você mesmo `ffmpeg` e `ffprobe` para a pasta configurada."
+          "A extração de legendas baixa o ffmpeg da internet; sem acesso à internet, copie você mesmo `ffmpeg` e `ffprobe` para a pasta configurada.",
+          "Não encontramos política de privacidade nem identificação legal no site do projeto."
         ]
       },
       vsAlternatives: {
@@ -3198,7 +3205,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يستخدم مثال LibreTranslate في التوثيق العنوان العام `https://libretranslate.com`؛ وجّه العنوان إلى خادمك الخاص لإعداد محلي بالكامل.",
           "القياس عن بُعد اختياري ومعطَّل افتراضيًا. وعند تفعيله يرسل Lingarr تقريرًا مرة كل سبعة أيام كحد أقصى مع معرّف تثبيت عشوائي بحسب التوثيق.",
           "المصادقة إعداد اختياري (`AUTH_ENABLED`)؛ فعّلها قبل جعل الواجهة متاحة من خارج شبكتك.",
-          "يحمّل استخراج الترجمات ffmpeg من الإنترنت؛ ودون اتصال بالإنترنت انسخ `ffmpeg` و`ffprobe` بنفسك إلى المجلد المُعدّ."
+          "يحمّل استخراج الترجمات ffmpeg من الإنترنت؛ ودون اتصال بالإنترنت انسخ `ffmpeg` و`ffprobe` بنفسك إلى المجلد المُعدّ.",
+          "لم نجد في موقع المشروع سياسة خصوصية ولا بيانات قانونية عن المشغّل."
         ]
       },
       vsAlternatives: {
@@ -3607,7 +3615,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "문서의 LibreTranslate 예시는 공개 주소 `https://libretranslate.com`을 씁니다. 완전히 로컬로 쓰려면 URL을 내 서버로 지정하십시오.",
           "텔레메트리는 옵트인이며 기본적으로 꺼져 있습니다. 문서에 따르면 켜면 무작위 설치 식별자와 함께 보고서를 최대 7일에 한 번 전송합니다.",
           "인증은 선택 설정(`AUTH_ENABLED`)입니다. 네트워크 밖에서 인터페이스에 접근할 수 있게 하기 전에 켜십시오.",
-          "자막 추출은 인터넷에서 ffmpeg를 내려받습니다. 인터넷에 접속할 수 없으면 `ffmpeg`와 `ffprobe`를 설정한 폴더에 직접 복사하십시오."
+          "자막 추출은 인터넷에서 ffmpeg를 내려받습니다. 인터넷에 접속할 수 없으면 `ffmpeg`와 `ffprobe`를 설정한 폴더에 직접 복사하십시오.",
+          "프로젝트 웹사이트에서 개인정보 처리방침이나 운영자 정보 고지를 찾지 못했습니다."
         ]
       },
       vsAlternatives: {
