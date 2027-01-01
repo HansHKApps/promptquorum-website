@@ -1,5 +1,6 @@
 // Run: npx tsx scripts/check-alternatives.ts (tsx is not a repo dependency; alternatively compile with tsc --ignoreConfig and run the output with node).
 import { localAiApps } from '../src/lib/power-local-llm/apps-barrel'
+import { isRecommendable } from '../src/lib/power-local-llm/alternatives/eligibility'
 import { ALL_CLOUD_APPS, isLoggableQuery, matchCloudApp } from '../src/lib/power-local-llm/alternatives/match'
 
 let failures = 0
@@ -18,6 +19,11 @@ for (const app of ALL_CLOUD_APPS) {
     if (m.tier === 'closest' && m.confidence === 'assumption') fail(`${app.id}: ${m.slug} is 'closest' on an assumption`)
   }
 }
+
+// 1b. stale, archived, planned and cloud-only apps are never offered
+const sample = localAiApps[0]
+if (isRecommendable({ ...sample, lastUpstreamUpdate: '2000-01-01', upstreamStatus: undefined, staleWarningSnoozeUntil: undefined })) fail('stale app offered')
+if (isRecommendable({ ...sample, upstreamStatus: { state: 'archived' } })) fail('archived app offered')
 
 // 2. matcher behaviour
 const cases: Array<[string, string]> = [

@@ -31,7 +31,7 @@ export const IMAGE_CLOUD_APPS: CloudApp[] = [
     localMatches: [
       { slug: 'comfyui', tier: 'similar', basis: 'Node-based runner for open-weight models; FLUX.2 is open-weight with editing and multi-reference input (Turing Post).', confidence: 'assumption' },
       { slug: 'invoke-ai', tier: 'similar', basis: 'Canvas-style editing with inpainting stated in the directory data.', confidence: 'sourced' },
-      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI, but the directory entry shows no release since 2024.', confidence: 'sourced' },
+      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI with node workflows.', confidence: 'sourced' },
       { slug: 'automatic1111-webui', tier: 'partial', basis: 'Inpainting stated; Stable Diffusion family, no chat-driven editing.', confidence: 'sourced' },
     ],
     gapNote: 'No local app reproduces the chat-driven editing workflow. The closest route is an editing-capable open-weight model in a node or canvas UI.',
@@ -48,7 +48,7 @@ export const IMAGE_CLOUD_APPS: CloudApp[] = [
     localMatches: [
       { slug: 'comfyui', tier: 'similar', basis: 'Flexible pipeline for open-weight editing models; no 4K search-grounded equivalent.', confidence: 'assumption' },
       { slug: 'invoke-ai', tier: 'similar', basis: 'Inpainting and node workflows stated in the directory data.', confidence: 'sourced' },
-      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI with node workflow stated; directory shows no release since 2024.', confidence: 'sourced' },
+      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI with node workflow stated.', confidence: 'sourced' },
       { slug: 'draw-things', tier: 'partial', basis: 'On-device image generation for macOS and iOS, closed source.', confidence: 'sourced' },
     ],
     gapNote: 'Search-grounded generation (Turing Post) has no local counterpart in the directory.',
@@ -102,7 +102,7 @@ export const IMAGE_CLOUD_APPS: CloudApp[] = [
       { slug: 'invoke-ai', tier: 'closest', basis: 'Canvas editing plus node workflows, both stated in the directory data.', confidence: 'sourced' },
       { slug: 'automatic1111-webui', tier: 'similar', basis: 'Inpainting, extensions and API server stated; directory shows no release since 2025.', confidence: 'sourced' },
       { slug: 'comfyui', tier: 'similar', basis: 'Visual builder and API server stated in the directory data.', confidence: 'sourced' },
-      { slug: 'stableswarmui', tier: 'similar', basis: 'Node workflow and extensions stated; directory shows no release since 2024.', confidence: 'sourced' },
+      { slug: 'stableswarmui', tier: 'similar', basis: 'Node workflow and extensions stated.', confidence: 'sourced' },
       { slug: 'locally-uncensored', tier: 'partial', basis: 'LoRA training stated; image and video in one installer. Not a canvas editor.', confidence: 'sourced' },
     ],
     gapNote: 'Hosted token billing and one-click fine-tuning have no direct local equivalent; local fine-tuning means LoRA tooling.',
@@ -119,7 +119,7 @@ export const IMAGE_CLOUD_APPS: CloudApp[] = [
     localMatches: [
       { slug: 'comfyui', tier: 'similar', basis: 'The Decoder lists ComfyUI among the platforms offering Ideogram 4.0 (released June 3, 2026); check the ComfyUI docs for current support.', confidence: 'sourced' },
       { slug: 'invoke-ai', tier: 'partial', basis: 'General image UI; text rendering depends on the model loaded.', confidence: 'assumption' },
-      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI; directory shows no release since 2024.', confidence: 'sourced' },
+      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI.', confidence: 'sourced' },
     ],
     gapNote: 'Per The Decoder (June 3, 2026), Ideogram 4.0 weights and code are on GitHub and commercial use requires a paid license. Older sources list Ideogram as cloud-only.',
     verifiedAt: VERIFIED,
@@ -147,7 +147,7 @@ export const IMAGE_CLOUD_APPS: CloudApp[] = [
     localMatches: [
       { slug: 'comfyui', tier: 'similar', basis: 'Flexible pipeline for open-weight editing models.', confidence: 'assumption' },
       { slug: 'invoke-ai', tier: 'similar', basis: 'Inpainting and node workflows stated in the directory data.', confidence: 'sourced' },
-      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI; directory shows no release since 2024.', confidence: 'sourced' },
+      { slug: 'stableswarmui', tier: 'partial', basis: 'Multi-model UI.', confidence: 'sourced' },
     ],
     gapNote: 'Typography and instruction following depend on the open-weight model you load, not on the app.',
     verifiedAt: VERIFIED,
