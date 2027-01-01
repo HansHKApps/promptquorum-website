@@ -50,3 +50,29 @@ export async function getLatest(limit: number): Promise<PublishedEntry[]> {
   if (!dbUrl()) return []
   return unstable_cache(() => query('', [], limit), ['app-feedback-latest', String(limit)], { tags: [ALL_TAG], revalidate: false })()
 }
+
+// Best-of lists quote an app only with 3 published entries from different senders, and count "runs" answers from 5.
+const MIN_ENTRIES = 3
+const MIN_RUNS = 5
+
+export interface AppReport { app: string; runs: { yes: number; total: number } | null; quote: PublishedEntry | null }
+
+export async function getReports(list: string, apps: string[]): Promise<AppReport[]> {
+  if (!dbUrl() || apps.length === 0) return []
+  return unstable_cache(async () => {
+    const db = await feedbackDb()
+    const quoted = await db.query(
+      `SELECT app FROM feedback WHERE status = 'published' AND kind = 'feedback' AND app = ANY($1)
+       GROUP BY app HAVING count(DISTINCT coalesce(ip_hash, id::text)) >= ${MIN_ENTRIES}`, [apps])
+    const runs = await db.query(
+      `SELECT app, count(*) FILTER (WHERE kind = 'runs_yes')::int AS yes, count(*)::int AS total FROM feedback_signals
+       WHERE kind IN ('runs_yes','runs_no') AND app = ANY($1) GROUP BY app HAVING count(*) >= ${MIN_RUNS}`, [apps])
+    const reports: AppReport[] = []
+    for (const app of apps) {
+      const count = runs.rows.find((r) => r.app === app)
+      const quote = quoted.rows.some((r) => r.app === app) ? (await query("AND app = $1 AND kind = 'feedback'", [app], 1))[0] : null
+      if (count || quote) reports.push({ app, runs: count ? { yes: count.yes, total: count.total } : null, quote: quote ?? null })
+    }
+    return reports
+  }, ['app-feedback-list', list], { tags: [ALL_TAG], revalidate: false })()
+}

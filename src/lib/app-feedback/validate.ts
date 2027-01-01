@@ -21,7 +21,9 @@ export const submitSchema = z.object({
   elapsedMs: z.number().int().nonnegative(),
   /** honeypot: hidden in the form, people leave it empty */
   website: z.string().max(200).optional(),
-}).refine((v) => v.kind !== 'feedback' || v.works !== undefined, { path: ['works'], message: 'required' })
+  makerCode: z.string().max(40).optional(),
+  replyTo: z.uuid().optional(),
+}).refine((v) => v.kind !== 'feedback' || v.works !== undefined || !!v.makerCode, { path: ['works'], message: 'required' })
 
 export type Submission = z.infer<typeof submitSchema>
 

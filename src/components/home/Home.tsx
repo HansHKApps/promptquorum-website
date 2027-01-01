@@ -12,7 +12,7 @@ import { TrendingBlock } from './TrendingBlock'
 import { RecentlyUpdatedBlock } from './RecentlyUpdatedBlock'
 import { ByTheNumbersBlock } from './ByTheNumbersBlock'
 import { RecentMentionsBlock } from './RecentMentionsBlock'
-import { FeedbackBlock } from './FeedbackBlock'
+import { LatestFeedbackBlock } from './LatestFeedbackBlock'
 import { QuickTipBlock } from './QuickTipBlock'
 import { PqAppBannerBlock } from './PqAppBannerBlock'
 import { ToolBarsBlock } from './ToolBarsBlock'
@@ -76,7 +76,7 @@ export function Home({ lang }: { lang: Language }) {
         {/* Tier 3 — small/compact */}
         <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <RecentMentionsBlock lang={lang} />
-          <FeedbackBlock lang={lang} />
+          <LatestFeedbackBlock lang={lang} />
           <QuickTipBlock lang={lang} />
         </section>
       </div>

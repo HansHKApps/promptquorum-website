@@ -13,6 +13,8 @@ export interface Deps {
   ipHash: string
   check: ((answers: Record<string, string>, text: string) => Promise<CheckResult>) | null
   dailyCap?: number
+  /** true when the request carried a valid maker link for this app */
+  makerVerified?: boolean
 }
 
 export type Outcome =
@@ -52,12 +54,12 @@ export async function submitFeedback(input: Submission, deps: Deps): Promise<Out
   const { rows } = await deps.db.query(
     `INSERT INTO feedback (app, kind, lang, text_original, name, works, answers, set_key, claims_maker, status,
        ai_pass, ai_reason, ai_explanation, ai_flags, ai_model, input_tokens, output_tokens, detected_lang, text_en,
-       delete_token_hash, ip_hash, dup_hash)
-     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20,$21,$22) RETURNING id`,
-    [input.app, input.kind, input.lang, input.text, input.name || null, input.works ?? null, answers, deps.app.set,
+       delete_token_hash, ip_hash, dup_hash, maker_verified, reply_to)
+     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20,$21,$22,$23,$24) RETURNING id`,
+    [input.app, deps.makerVerified && input.replyTo ? 'maker_reply' : input.kind, input.lang, input.text, input.name || null, input.works ?? null, answers, deps.app.set,
       input.claimsMaker, status, v?.pass ?? null, v?.reason ?? null, v?.explanation ?? null, v?.flags ?? [],
       check?.model ?? null, check?.inputTokens ?? null, check?.outputTokens ?? null, v?.detected_lang ?? null, v?.text_en ?? null,
-      sha256(deleteToken), deps.ipHash, dup])
+      sha256(deleteToken), deps.ipHash, dup, !!deps.makerVerified, deps.makerVerified ? input.replyTo ?? null : null])
   const id = rows[0].id as string
 
   if (v && !v.pass) return { result: 'fail', id, deleteToken, reason: v.reason, explanation: v.explanation }

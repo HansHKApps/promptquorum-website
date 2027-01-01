@@ -72,7 +72,9 @@ export async function handleReport(db: Pool, id: number): Promise<void> {
 
 /** Retention promised in the privacy policy: unpublished entries 90 days, IP hashes 30 days. */
 export async function cleanUp(db: Pool): Promise<void> {
-  await db.query("DELETE FROM feedback WHERE status IN ('failed','rejected') AND created_at < now() - interval '90 days'")
+  await db.query("DELETE FROM feedback WHERE status <> 'published' AND created_at < now() - interval '90 days'")
   await db.query("UPDATE feedback SET ip_hash = NULL WHERE ip_hash IS NOT NULL AND created_at < now() - interval '30 days'")
   await db.query("DELETE FROM feedback_form_events WHERE created_at < now() - interval '90 days'")
+  await db.query('DELETE FROM feedback_ratings r WHERE NOT EXISTS (SELECT 1 FROM feedback f WHERE f.id = r.feedback_id)')
+  await db.query('DELETE FROM feedback_reports r WHERE NOT EXISTS (SELECT 1 FROM feedback f WHERE f.id = r.feedback_id)')
 }

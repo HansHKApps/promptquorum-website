@@ -128,6 +128,8 @@ interface Props {
    * section whose `component` is 'CategoryCompareTable'.
    */
   compareData?: CategoryCompareData
+  /** App pages: published user feedback and the feedback box (server-rendered, see app-feedback/FeedbackSection). */
+  feedbackSlot?: React.ReactNode
   /**
    * Set only on a tool's dedicated review: the category guide it belongs to plus a few
    * same-segment sibling reviews (page-helpers.tsx, via getCategoryLinksForReview).
@@ -1457,7 +1459,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
   )
 }
 
-function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, inboundLinks, directoryFunnel, directoryLink }: Props) {
+function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, inboundLinks, directoryFunnel, directoryLink, feedbackSlot }: Props) {
   const devicePathname = usePathname() ?? ''
   const devicePlan = useMemo(() => {
     const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
@@ -1974,6 +1976,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           )}
           <MoreLinks lang={lang} />
         </article>
+
+        {feedbackSlot}
 
         {/* Internal next-step cards: keeps readers on-site after the last
             section. Data is per-locale in the article's `nextSteps` field

@@ -2,6 +2,8 @@
 // Both the EN and locale-prefixed app routes (/de/, /fr/, /ja/, /zh/) call into here so
 // the metadata + JSON-LD + page JSX logic lives in exactly one place.
 
+import { FeedbackSection } from '@/components/app-feedback/FeedbackSection'
+import { ListReports } from '@/components/app-feedback/ListReports'
 import { getInboundLinks } from './inbound-links'
 import { TopLinksProvider } from '@/components/TopLinks'
 import { getTopLinks } from '@/lib/top-links'
@@ -456,6 +458,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
 
   // Entity rule (docs/PAGE_UPDATER.md Step 4.8-B): a review's subject is a SoftwareApplication built from its
   // ToolRecord, referenced from the article via about {@id}. No Review/reviewRating here: source-only reviews are untested.
+  const listRows = buildListRoundupData(slug, lang)?.segments[0]?.rows
   const appSchema = reviewedApp ? buildReviewedAppSchema(reviewedApp, canonicalUrl, lang) : null
   if (appSchema) {
     const prevAbout = (articleSchema as any).about
@@ -496,7 +499,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {buildVideoObjects(slug).map((v) => (
         <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
-      <TopLinksProvider items={getTopLinks('power-local-llm', slug, lang)}><PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} inboundLinks={getInboundLinks(slug, lang)} {...reviewProps} /></TopLinksProvider>
+      <TopLinksProvider items={getTopLinks('power-local-llm', slug, lang)}><PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} inboundLinks={getInboundLinks(slug, lang)} feedbackSlot={reviewedApp && process.env.APP_FEEDBACK_ENABLED === 'true' ? <FeedbackSection slug={reviewedApp.slug} name={reviewedApp.name} category={reviewedApp.categories[0]} lang={lang} /> : process.env.APP_FEEDBACK_ENABLED === 'true' && listRows ? <ListReports list={slug} apps={listRows.map((r) => r.slug)} lang={lang} /> : undefined} {...reviewProps} /></TopLinksProvider>
     </>
   )
 }

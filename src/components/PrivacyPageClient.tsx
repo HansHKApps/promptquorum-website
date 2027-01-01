@@ -5,6 +5,7 @@ import { useLang } from '@/hooks/useLang'
 import { translations, type Language } from '@/translations'
 import { LangLinksBar } from '@/components/LangLinksBar'
 import { BackLink } from '@/components/BackLink'
+import { LEGAL } from '@/lib/app-feedback/legal'
 
 const EFFECTIVE_DATE = '1 January 2027'
 const CONTROLLER = 'PromptQuorum'
@@ -346,6 +347,12 @@ export function PrivacyPageClient({ initialLang }: PrivacyPageClientProps) {
                 {i === 0 && <a href={`mailto:${CONTROLLER_EMAIL}`} className="text-primary hover:underline">{CONTROLLER_EMAIL}</a>}
               </span>
             ))}</P>
+          </section>
+
+          {/* Section 9: app feedback */}
+          <section id="app-feedback" className="scroll-mt-28">
+            <H2 n="9">{LEGAL[lang].privacyTitle}</H2>
+            {LEGAL[lang].privacy.map((p) => <P key={p}>{p}</P>)}
           </section>
 
           {/* Section 9 */}

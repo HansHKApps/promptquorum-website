@@ -1,7 +1,9 @@
 // POST: one piece of app feedback. Off unless APP_FEEDBACK_ENABLED is "true".
 import { NextRequest, NextResponse } from 'next/server'
+import { cleanUp } from '@/lib/app-feedback/admin'
 import { checkFeedback } from '@/lib/app-feedback/check'
 import { feedbackDb } from '@/lib/app-feedback/db'
+import { ipSalt } from '@/lib/app-feedback/salt'
 import { SUB_SET } from '@/lib/app-feedback/forms'
 import { sha256, submitFeedback } from '@/lib/app-feedback/submit'
 import { submitSchema } from '@/lib/app-feedback/validate'
@@ -29,13 +31,18 @@ export async function POST(req: NextRequest) {
 
   const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? '127.0.0.1'
   // The stored hash changes every day, so it cannot follow a visitor across days.
-  const ipHash = sha256(`${process.env.IP_HASH_SALT ?? ''}|${new Date().toISOString().slice(0, 10)}|${ip}`).slice(0, 32)
+  const ipHash = sha256(`${ipSalt()}|${new Date().toISOString().slice(0, 10)}|${ip}`).slice(0, 32)
   if (!(await hourly.limit(ipHash)).success || !(await daily.limit(ipHash)).success) return fail('rate', 429)
 
   const app = { name: tool.name, tagline: tool.tagline.en ?? '', categories: [...tool.categories], set: SUB_SET[category] }
   try {
+    const db = await feedbackDb()
+    // Keeps the deletion periods of the privacy policy even when nobody opens the review screen.
+    await cleanUp(db).catch((err) => console.error('[app-feedback] cleanup', err instanceof Error ? err.message : err))
+    const makerVerified = !!input.makerCode && (await db.query('SELECT 1 FROM feedback_maker_codes WHERE code_hash = $1 AND app = $2 AND active', [sha256(input.makerCode), input.app])).rowCount === 1
     const out = await submitFeedback(input, {
-      db: await feedbackDb(),
+      db,
+      makerVerified,
       app,
       ipHash,
       check: (answers, text) => checkFeedback(app, input.kind, answers, text),

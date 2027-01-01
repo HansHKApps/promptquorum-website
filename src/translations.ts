@@ -139,7 +139,7 @@ export const translations = {
     privacyS2Row2_2: "Cookieless analytics (Umami); session analytics (Microsoft Clarity, only after you allow “Analytics” or “Session recordings”)",
     privacyS2Row2_3: "Understand which pages are visited; improve the site",
     privacyS2Row2_4: "Umami: legitimate interest (Art. 6(1)(f) GDPR); Clarity: consent (Art. 6(1)(a) GDPR, § 25 TDDDG) — see §3 and §7",
-    privacyS2Closure: "We do not collect names, phone numbers, payment information or any special-category data under Art. 9 GDPR. IP addresses are processed only as described in this section.",
+    privacyS2Closure: "We do not collect phone numbers, payment information or any special-category data under Art. 9 GDPR. We collect a name only if you choose to add one to app feedback. IP addresses are processed only as described in this section.",
 
     // Section 3
     privacyS3Title: "Lawful basis for processing",
@@ -472,7 +472,7 @@ export const translations = {
     privacyS2Row2_2: "Cookielose Analyse (Umami); Sitzungsanalyse (Microsoft Clarity, erst nachdem Sie „Analyse“ oder „Sitzungsaufzeichnungen“ erlauben)",
     privacyS2Row2_3: "Verstehen, welche Seiten besucht werden; Website verbessern",
     privacyS2Row2_4: "Umami: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO); Clarity: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG) – siehe §3 und §7",
-    privacyS2Closure: "Wir erheben keine Namen, Telefonnummern, Zahlungsinformationen oder besonderen Kategorien von Daten gemäß Art. 9 DSGVO. IP-Adressen werden nur so verarbeitet, wie in diesem Abschnitt beschrieben.",
+    privacyS2Closure: "Wir erheben keine Telefonnummern, Zahlungsinformationen oder besonderen Kategorien von Daten gemäß Art. 9 DSGVO. Einen Namen erheben wir nur, wenn Sie ihn beim App-Feedback selbst angeben. IP-Adressen werden nur so verarbeitet, wie in diesem Abschnitt beschrieben.",
 
     // Section 3
     privacyS3Title: "Rechtliche Grundlage für die Verarbeitung",
@@ -813,7 +813,7 @@ export const translations = {
     privacyS2Row2_2: "Analyse sans cookies (Umami) ; analyse de session (Microsoft Clarity, uniquement après que vous avez autorisé « Analyses » ou « Enregistrements de session »)",
     privacyS2Row2_3: "Comprendre quelles pages sont visitées; améliorer le site",
     privacyS2Row2_4: "Umami : intérêt légitime (art. 6(1)(f) du RGPD) ; Clarity : consentement (art. 6(1)(a) du RGPD, § 25 TDDDG) — voir §3 et §7",
-    privacyS2Closure: "Nous ne collectons pas de noms, de numéros de téléphone, d'informations de paiement ni de catégories particulières de données au sens de l'art. 9 RGPD. Les adresses IP sont traitées uniquement comme décrit dans cette section.",
+    privacyS2Closure: "Nous ne collectons pas de numéros de téléphone, d'informations de paiement ni de catégories particulières de données au sens de l'art. 9 RGPD. Nous ne collectons un nom que si vous l'ajoutez à un avis sur une application. Les adresses IP sont traitées uniquement comme décrit dans cette section.",
 
     // Section 3
     privacyS3Title: "Fondement juridique du traitement",
@@ -1146,7 +1146,7 @@ export const translations = {
     privacyS2Row2_2: "クッキーレス分析（Umami）、セッション分析（Microsoft Clarity。「分析」または「セッション記録」を許可した場合のみ）",
     privacyS2Row2_3: "訪問されたページを理解する; サイトを改善する",
     privacyS2Row2_4: "Umami：正当な利益（GDPR第6条(1)(f)）、Clarity：同意（GDPR第6条(1)(a)、TDDDG第25条）— §3および§7を参照",
-    privacyS2Closure: "私たちは、氏名、電話番号、支払い情報、またはGDPR第9条に定める特別カテゴリーのデータを収集しません。IPアドレスは、このセクションに記載する範囲でのみ処理します。",
+    privacyS2Closure: "私たちは、電話番号、支払い情報、またはGDPR第9条に定める特別カテゴリーのデータを収集しません。氏名は、アプリへのフィードバックにご自身で記入した場合にのみ収集します。IPアドレスは、このセクションに記載する範囲でのみ処理します。",
 
     // Section 3
     privacyS3Title: "処理の法的根拠",
@@ -1479,7 +1479,7 @@ export const translations = {
     privacyS2Row2_2: "无Cookie分析（Umami）；会话分析（Microsoft Clarity，仅在您允许“分析”或“会话录制”后）",
     privacyS2Row2_3: "了解访问的页面; 改进网站",
     privacyS2Row2_4: "Umami：合法利益（GDPR第6(1)(f)条）；Clarity：同意（GDPR第6(1)(a)条、TDDDG第25条）— 参见第3节和第7节",
-    privacyS2Closure: "我们不收集姓名、电话号码、付款信息或 GDPR 第 9 条下的任何特殊类别数据。IP 地址仅按本节所述方式处理。",
+    privacyS2Closure: "我们不收集电话号码、付款信息或 GDPR 第 9 条下的任何特殊类别数据。仅当你在应用反馈中主动填写时，我们才会收集姓名。IP 地址仅按本节所述方式处理。",
 
     // Section 3
     privacyS3Title: "处理的法律依据",
@@ -1812,7 +1812,7 @@ export const translations = {
     privacyS2Row2_2: "Analítica sin cookies (Umami); análisis de sesiones (Microsoft Clarity, solo después de que permitas «Analítica» o «Grabaciones de sesión»)",
     privacyS2Row2_3: "Entender qué páginas se visitan; mejorar el sitio",
     privacyS2Row2_4: "Umami: interés legítimo (art. 6(1)(f) del RGPD); Clarity: consentimiento (art. 6(1)(a) del RGPD, § 25 TDDDG) — véase §3 y §7",
-    privacyS2Closure: "No recopilamos nombres, números de teléfono, información de pago ni datos de categorías especiales según el Art. 9 del RGPD. Las direcciones IP se tratan únicamente como se describe en esta sección.",
+    privacyS2Closure: "No recopilamos números de teléfono, información de pago ni datos de categorías especiales según el Art. 9 del RGPD. Solo recogemos un nombre si decides añadirlo a una opinión sobre una app. Las direcciones IP se tratan únicamente como se describe en esta sección.",
 
     // Section 3
     privacyS3Title: "Base jurídica del tratamiento",
@@ -2145,7 +2145,7 @@ export const translations = {
     privacyS2Row2_2: "Análise sem cookies (Umami); análise de sessões (Microsoft Clarity, somente depois que você permitir «Análise» ou «Gravações de sessão»)",
     privacyS2Row2_3: "Entender quais páginas são visitadas; melhorar o site",
     privacyS2Row2_4: "Umami: interesse legítimo (art. 6(1)(f) do GDPR); Clarity: consentimento (art. 6(1)(a) do GDPR, § 25 TDDDG) — veja §3 e §7",
-    privacyS2Closure: "Não coletamos nomes, números de telefone, informações de pagamento nem dados de categorias especiais nos termos do Art. 9 do GDPR / Art. 11 da LGPD. Endereços IP são tratados apenas conforme descrito nesta seção.",
+    privacyS2Closure: "Não coletamos números de telefone, informações de pagamento nem dados de categorias especiais nos termos do Art. 9 do GDPR / Art. 11 da LGPD. Só coletamos um nome se você decidir incluí-lo em uma opinião sobre um app. Endereços IP são tratados apenas conforme descrito nesta seção.",
 
     // Section 3
     privacyS3Title: "Base jurídica para o tratamento",
@@ -2478,7 +2478,7 @@ export const translations = {
     privacyS2Row2_2: "تحليلات بدون ملفات تعريف الارتباط (Umami)؛ تحليل الجلسات (Microsoft Clarity، فقط بعد أن تسمح بـ«التحليلات» أو «تسجيلات الجلسات»)",
     privacyS2Row2_3: "فهم الصفحات التي يُزارها؛ تحسين الموقع",
     privacyS2Row2_4: "Umami: المصلحة المشروعة (المادة 6(1)(و) من RGPD)؛ Clarity: الموافقة (المادة 6(1)(أ) من RGPD، § 25 TDDDG) — انظر §3 و§7",
-    privacyS2Closure: "لا نجمع أسماء أو أرقام هاتف أو معلومات دفع أو أي بيانات من الفئات الخاصة بموجب المادة 9 من GDPR. تُعالَج عناوين IP فقط على النحو الموصوف في هذا القسم.",
+    privacyS2Closure: "لا نجمع أرقام هاتف أو معلومات دفع أو أي بيانات من الفئات الخاصة بموجب المادة 9 من GDPR. ولا نجمع اسمًا إلا إذا اخترت إضافته إلى رأيك حول تطبيق. تُعالَج عناوين IP فقط على النحو الموصوف في هذا القسم.",
 
     // Section 3
     privacyS3Title: "الأساس القانوني للمعالجة",
@@ -2811,7 +2811,7 @@ export const translations = {
     privacyS2Row2_2: "쿠키 없는 분석(Umami), 세션 분석(Microsoft Clarity, «분석» 또는 «세션 녹화»를 허용한 후에만)",
     privacyS2Row2_3: "방문 페이지 파악, 사이트 개선",
     privacyS2Row2_4: "Umami: 정당한 이익(GDPR 제6조 제1항 (f)호), Clarity: 동의(GDPR 제6조 제1항 (a)호, TDDDG 제25조) — §3 및 §7 참조",
-    privacyS2Closure: "당사는 이름, 전화번호, 결제 정보 또는 GDPR 제9조에 따른 특수 카테고리 데이터를 수집하지 않습니다. IP 주소는 이 섹션에 설명된 범위에서만 처리합니다.",
+    privacyS2Closure: "당사는 전화번호, 결제 정보 또는 GDPR 제9조에 따른 특수 카테고리 데이터를 수집하지 않습니다. 이름은 앱 피드백에 직접 입력한 경우에만 수집합니다. IP 주소는 이 섹션에 설명된 범위에서만 처리합니다.",
 
     // Section 3
     privacyS3Title: "처리의 법적 근거",
