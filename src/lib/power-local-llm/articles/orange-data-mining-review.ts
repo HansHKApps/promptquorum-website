@@ -725,9 +725,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[ilastik-Test](/de/power-local-llm/ilastik-review) — interaktive Bildanalyse.",
-          "[FiftyOne-Test](/de/power-local-llm/fiftyone-review) — Datensatzpflege für Computer Vision.",
-          "[dux-Test](/de/power-local-llm/dux-review) — Antworten lokaler KI zu Datendateien.",
+          "[ilastik Review](/de/power-local-llm/ilastik-review) — interaktive Bildanalyse.",
+          "[FiftyOne Review](/de/power-local-llm/fiftyone-review) — Datensatzpflege für Computer Vision.",
+          "[dux Review](/de/power-local-llm/dux-review) — Antworten lokaler KI zu Datendateien.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der gesamte Katalog lokaler KI-Werkzeuge."
         ]
       }

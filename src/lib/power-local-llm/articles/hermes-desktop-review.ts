@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist Hermes One?",
         "content": [
           "**Hermes One ist eine grafische Oberfläche für Hermes Agent, einen Agenten mit Gedächtnis, wiederverwendbaren Skills und geplanten Aufgaben.** Beim ersten Start wählen Sie eine lokale Installation in `~/.hermes` oder einen entfernten Hermes-API-Server.",
-          "Die App führt selbst keine Modelle aus. Antworten kommen von einem Cloud-Anbieter oder einem lokalen Server, den Sie betreiben. Das Verhalten des Agenten stammt aus dem Ursprungsprojekt, siehe unseren Test zu [Hermes Agent](/de/power-local-llm/hermes-agent-review)."
+          "Die App führt selbst keine Modelle aus. Antworten kommen von einem Cloud-Anbieter oder einem lokalen Server, den Sie betreiben. Das Verhalten des Agenten stammt aus dem Ursprungsprojekt, siehe unser Review zu [Hermes Agent](/de/power-local-llm/hermes-agent-review)."
         ]
       },
       "getIt": {
@@ -936,9 +936,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Hermes Agent im Test](/de/power-local-llm/hermes-agent-review)",
-          "[OpenWork im Test](/de/power-local-llm/openwork-review)",
-          "[OpenClaw im Test](/de/power-local-llm/openclaw-review)",
+          "[Hermes Agent Review](/de/power-local-llm/hermes-agent-review)",
+          "[OpenWork Review](/de/power-local-llm/openwork-review)",
+          "[OpenClaw Review](/de/power-local-llm/openclaw-review)",
           "[Verzeichnis lokaler KI-Apps](/de/directory)"
         ]
       }

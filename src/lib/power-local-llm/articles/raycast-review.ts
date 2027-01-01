@@ -1812,16 +1812,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Local AI Agents & Tool Use",
     "heroImage": "/images/raycast-review-hero-fr.webp",
-    "title": "Test de Raycast : des modèles Ollama hors ligne dans un lanceur Mac et Windows",
-    "seoTitle": "Test de Raycast : Ollama hors ligne sur Mac et Windows",
-    "intro": "Raycast est un lanceur pour Mac et Windows dont les fonctions IA peuvent, selon l’éditeur, utiliser des modèles Ollama sur votre machine sans connexion Internet. Ce test présente l’installation, le matériel, les usages courants et ce qui part encore dans le cloud, d’après les pages de l’éditeur.",
-    "metaDescription": "Test de Raycast : selon l’éditeur, l’offre Pro lance des modèles Ollama hors ligne dans Quick AI et AI Chat. Installation, prix, données.",
-    "twitterDescription": "Test de Raycast : selon l’éditeur, des modèles Ollama tournent hors ligne depuis le lanceur (Pro), sans crédits IA. Installation, prix et limites.",
+    "title": "Avis sur Raycast : des modèles Ollama hors ligne dans un lanceur Mac et Windows",
+    "seoTitle": "Avis sur Raycast : Ollama hors ligne sur Mac et Windows",
+    "intro": "Raycast est un lanceur pour Mac et Windows dont les fonctions IA peuvent, selon l’éditeur, utiliser des modèles Ollama sur votre machine sans connexion Internet. Cet avis présente l’installation, le matériel, les usages courants et ce qui part encore dans le cloud, d’après les pages de l’éditeur.",
+    "metaDescription": "Avis sur Raycast : selon l’éditeur, l’offre Pro lance des modèles Ollama hors ligne dans Quick AI et AI Chat. Installation, prix, données.",
+    "twitterDescription": "Avis sur Raycast : selon l’éditeur, des modèles Ollama tournent hors ligne depuis le lanceur (Pro), sans crédits IA. Installation, prix et limites.",
     "audience": "Utilisateurs de Mac qui travaillent déjà avec Raycast ou y songent et veulent savoir, avant de payer, quelles fonctions d’IA peuvent utiliser des modèles Ollama sur leur propre machine, ce qui part encore dans le cloud et ce que coûtent les offres.",
     "readTime": "9 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "test de Raycast",
+    "primaryTerm": "avis Raycast",
     "targetKeywords": [
       "test raycast",
       "raycast ai modèles locaux",
@@ -2048,7 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que fait Raycast",
         "content": [
           "**Selon son éditeur, Raycast est un lanceur qui regroupe des outils de productivité et des extensions, et ses fonctions d’IA comprennent Quick AI, AI Chat, AI Commands, AI Extensions, Dictation et Screen Awareness.** Le manuel de l’éditeur les liste parmi 18 fonctions d’IA et marque la section IA comme réservée à Pro.",
-          "Ce test couvre les fonctions d’IA et celles qui peuvent utiliser des modèles de votre propre machine. Les fonctions classiques du lanceur, comme l’historique du presse-papiers, les snippets et la gestion des fenêtres, sont hors périmètre.",
+          "Cet avis couvre les fonctions d’IA et celles qui peuvent utiliser des modèles de votre propre machine. Les fonctions classiques du lanceur, comme l’historique du presse-papiers, les snippets et la gestion des fenêtres, sont hors périmètre.",
           "Outre les modèles de Raycast AI, le manuel de l’éditeur décrit trois autres façons de connecter des modèles : votre propre clé d’API Anthropic, Google, OpenAI ou OpenRouter, un fournisseur compatible OpenAI que vous configurez, et votre abonnement Claude ou ChatGPT. Selon le manuel, chacune est une fonction Pro ou une connexion à un fournisseur externe."
         ]
       },
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Autres outils.** L’éditeur documente Custom Providers (points d’accès compatibles OpenAI, requêtes envoyées de votre appareil vers le point d’accès) et un client MCP avec des serveurs Stdio exécutés localement ; ce sont deux fonctions Pro.",
           "**LM Studio et autres serveurs.** Selon l’éditeur, tout serveur local avec une API compatible OpenAI peut être ajouté via Custom Providers, les modèles étant décrits dans un fichier de configuration ; les images envoyées aux Custom Providers restent, selon lui, téléversées sur les serveurs de Raycast."
         ],
-        "note": "La question de savoir si Ollama est lui-même de l’IA locale est distincte et traitée dans le [test d’Ollama](/fr/power-local-llm/ollama-review)."
+        "note": "La question de savoir si Ollama est lui-même de l’IA locale est distincte et traitée dans l’[avis sur Ollama](/fr/power-local-llm/ollama-review)."
       },
       "usage": {
         "id": "usage",
@@ -2360,9 +2360,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — l’environnement que Raycast utilise pour les modèles locaux.",
-          "[Test d’Everywhere](/fr/power-local-llm/everywhere-review) — un assistant de bureau open source avec prise en charge d’Ollama.",
-          "[Test de BoltAI](/fr/power-local-llm/boltai-review) — un client IA natif pour Mac.",
+          "[Avis sur Ollama](/fr/power-local-llm/ollama-review) — l’environnement que Raycast utilise pour les modèles locaux.",
+          "[Avis sur Everywhere](/fr/power-local-llm/everywhere-review) — un assistant de bureau open source avec prise en charge d’Ollama.",
+          "[Avis sur BoltAI](/fr/power-local-llm/boltai-review) — un client IA natif pour Mac.",
           "[Agents d’IA locaux avec MCP](/fr/power-local-llm/local-ai-agents-with-mcp)",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]

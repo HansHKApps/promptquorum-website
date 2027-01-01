@@ -430,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/nocodb-review-hero-de.webp",
     "title": "NocoDB Review: Selbst gehostete Tabellen für Ihre Datenbank",
     "seoTitle": "NocoDB Review: Tabellenansicht für Ihre Datenbank",
-    "intro": "NocoDB ist eine No-Code-Plattform, die Tabellen, interne Apps, Workflows und einen KI-Assistenten auf Ihre eigene Datenbank setzt. Es ist keine App für lokale KI: Die KI-Funktionen rufen ein Modell auf, das Sie anbinden und das auch ein selbst betriebener Endpunkt sein kann. Dieser Test zeigt die KI-Seite, was Selbsthosting ändert und was sich zum Vergleichen lohnt.",
+    "intro": "NocoDB ist eine No-Code-Plattform, die Tabellen, interne Apps, Workflows und einen KI-Assistenten auf Ihre eigene Datenbank setzt. Es ist keine App für lokale KI: Die KI-Funktionen rufen ein Modell auf, das Sie anbinden und das auch ein selbst betriebener Endpunkt sein kann. Dieses Review zeigt die KI-Seite, was Selbsthosting ändert und was sich zum Vergleichen lohnt.",
     "metaDescription": "NocoDB lohnt sich bei PostgreSQL oder MySQL: Tabellenansichten auf Ihren Live-Daten ohne Import, mit kostenloser Community-Edition zum Selbsthosten.",
     "twitterDescription": "NocoDB lohnt sich bei PostgreSQL oder MySQL: Tabellenansichten auf Ihren Live-Daten ohne Import, mit kostenloser Community-Edition zum Selbsthosten.",
     "audience": "Teams und Selbsthoster mit internen Datenwerkzeugen, die wissen wollen, ob die KI-Funktionen von NocoDB ein selbst betriebenes Modell nutzen können.",
@@ -819,8 +819,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Baserow Test](/de/power-local-llm/baserow-review) — eine No-Code-Datenbank mit KI-Feld für lokale Modelle.",
-          "[Grist Test](/de/power-local-llm/grist-review) — eine relationale Tabellenkalkulation mit KI-Assistent.",
+          "[Baserow Review](/de/power-local-llm/baserow-review) — eine No-Code-Datenbank mit KI-Feld für lokale Modelle.",
+          "[Grist Review](/de/power-local-llm/grist-review) — eine relationale Tabellenkalkulation mit KI-Assistent.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/nocodb-review-hero-fr.webp",
     "title": "NocoDB Review : un tableur auto-hébergé pour votre base",
     "seoTitle": "NocoDB Review : un tableur sur votre base de données",
-    "intro": "NocoDB est une plateforme sans code qui ajoute tables, applications internes, workflows et un assistant d’IA au-dessus de votre propre base de données. Ce n’est pas une application d’IA locale : ses fonctions d’IA appellent un modèle que vous connectez, qui peut être un point d’accès que vous hébergez vous-même. Ce test couvre l’aspect IA, ce que change l’auto-hébergement et ce qu’il faut comparer.",
+    "intro": "NocoDB est une plateforme sans code qui ajoute tables, applications internes, workflows et un assistant d’IA au-dessus de votre propre base de données. Ce n’est pas une application d’IA locale : ses fonctions d’IA appellent un modèle que vous connectez, qui peut être un point d’accès que vous hébergez vous-même. Cet avis couvre l’aspect IA, ce que change l’auto-hébergement et ce qu’il faut comparer.",
     "metaDescription": "NocoDB vaut le coup avec PostgreSQL ou MySQL : des vues tableur sur vos données en direct, sans import, et une édition Community gratuite à héberger.",
     "twitterDescription": "NocoDB vaut le coup avec PostgreSQL ou MySQL : des vues tableur sur vos données en direct, sans import, et une édition Community gratuite à héberger.",
     "audience": "Équipes et auto-hébergeurs qui exploitent des outils de données internes et veulent savoir si l’IA de NocoDB peut utiliser un modèle qu’ils hébergent eux-mêmes.",
@@ -1631,8 +1631,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Baserow](/fr/power-local-llm/baserow-review) — une base sans code avec un champ d’IA pour modèles locaux.",
-          "[Test de Grist](/fr/power-local-llm/grist-review) — un tableur relationnel avec assistant d’IA.",
+          "[Avis sur Baserow](/fr/power-local-llm/baserow-review) — une base sans code avec un champ d’IA pour modèles locaux.",
+          "[Avis sur Grist](/fr/power-local-llm/grist-review) — un tableur relationnel avec assistant d’IA.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

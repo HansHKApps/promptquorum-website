@@ -802,9 +802,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[bolt.diy im Check](/de/power-local-llm/bolt-diy-review) — ein quelloffener Prompt-zu-App-Builder.",
-          "[Dyad im Check](/de/power-local-llm/dyad-review) — ein Desktop-App-Builder für lokale oder Cloud-Modelle.",
-          "[Presenton im Check](/de/power-local-llm/presenton-review) — ein selbst hostbarer Präsentationsgenerator.",
+          "[bolt.diy Review](/de/power-local-llm/bolt-diy-review) — ein quelloffener Prompt-zu-App-Builder.",
+          "[Dyad Review](/de/power-local-llm/dyad-review) — ein Desktop-App-Builder für lokale oder Cloud-Modelle.",
+          "[Presenton Review](/de/power-local-llm/presenton-review) — ein selbst hostbarer Präsentationsgenerator.",
           "[Verzeichnis für lokale KI-Software](/de/directory) — der komplette Katalog lokaler KI-Werkzeuge."
         ]
       }

@@ -819,9 +819,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[iZotope Ozone im Test](/de/power-local-llm/izotope-ozone-review) — Mastering mit maschinellem Lernen",
-          "[sonible smart:EQ im Test](/de/power-local-llm/sonible-smarteq-review) — adaptives EQ-Plugin",
-          "[Ultimate Vocal Remover im Test](/de/power-local-llm/ultimate-vocal-remover-review) — kostenlose lokale Stem-Trennung",
+          "[iZotope Ozone Review](/de/power-local-llm/izotope-ozone-review) — Mastering mit maschinellem Lernen",
+          "[sonible smart:EQ Review](/de/power-local-llm/sonible-smarteq-review) — adaptives EQ-Plugin",
+          "[Ultimate Vocal Remover Review](/de/power-local-llm/ultimate-vocal-remover-review) — kostenlose lokale Stem-Trennung",
           "[Verzeichnis lokaler KI-Software](/de/directory) — alle lokalen KI-Werkzeuge im Überblick"
         ]
       }
@@ -1198,9 +1198,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test d’iZotope Ozone](/fr/power-local-llm/izotope-ozone-review) — mastering avec apprentissage automatique",
-          "[Test de sonible smart:EQ](/fr/power-local-llm/sonible-smarteq-review) — égaliseur adaptatif",
-          "[Test d’Ultimate Vocal Remover](/fr/power-local-llm/ultimate-vocal-remover-review) — séparation de pistes locale et gratuite",
+          "[Avis sur iZotope Ozone](/fr/power-local-llm/izotope-ozone-review) — mastering avec apprentissage automatique",
+          "[Avis sur sonible smart:EQ](/fr/power-local-llm/sonible-smarteq-review) — égaliseur adaptatif",
+          "[Avis sur Ultimate Vocal Remover](/fr/power-local-llm/ultimate-vocal-remover-review) — séparation de pistes locale et gratuite",
           "[Annuaire des logiciels d’IA locale](/fr/directory) — tout le catalogue des outils d’IA locale"
         ]
       }

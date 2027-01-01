@@ -651,7 +651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-whisperx",
         "title": "Was ist WhisperX?",
         "content": [
-          "**WhisperX baut auf Whisper von OpenAI auf, mit faster-whisper als Backend, Spracherkennung von Pausen (VAD) und erzwungenem Alignment.** Das Alignment mit wav2vec2-Modellen gibt jedem Wort eine eigene Zeit.",
+          "**WhisperX baut auf Whisper von OpenAI auf, mit faster-whisper als Backend, Sprachaktivitätserkennung (VAD) und erzwungenem Alignment.** Das Alignment mit wav2vec2-Modellen gibt jedem Wort eine eigene Zeit.",
           "Autor ist Max Bain. Die README enthält einen Sponsorhinweis für Recall.ai und verlinkt Cloud-Demos auf Replicate, die von der lokalen Installation getrennt sind."
         ]
       },
@@ -1286,10 +1286,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de faster-whisper](/fr/power-local-llm/faster-whisper-review) — le moteur sous-jacent.",
-          "[Test de whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — une alternative légère en C/C++.",
-          "[Test de TranscriptionSuite](/fr/power-local-llm/transcriptionsuite-review) — une application avec locuteurs.",
-          "[Test de Vibe](/fr/power-local-llm/vibe-transcribe-review) — une application de transcription.",
+          "[Avis sur faster-whisper](/fr/power-local-llm/faster-whisper-review) — le moteur sous-jacent.",
+          "[Avis sur whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — une alternative légère en C/C++.",
+          "[Avis sur TranscriptionSuite](/fr/power-local-llm/transcriptionsuite-review) — une application avec locuteurs.",
+          "[Avis sur Vibe](/fr/power-local-llm/vibe-transcribe-review) — une application de transcription.",
           "[Reconnaissance vocale Whisper locale comparée](/fr/power-local-llm/local-whisper-stt-comparison) — comparaison des moteurs de reconnaissance locaux.",
           "[Annuaire des applications d’IA locale](/fr/directory) — tous les outils d’IA locale."
         ]
