@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps locales para chatear con documentos en Windows: 8 opciones para consultar tus archivos en el PC',
-  seoTitle: 'Chatear con PDF en Windows: 8 apps locales para probar',
-  metaDescription: 'Ocho apps de Windows que responden preguntas sobre tus PDF y archivos en tu PC: Vow Ask Your Files, AnythingLLM, Erudi y más. Formatos y memoria necesaria.',
-  twitterDescription: '¿Qué app de Windows elegir para chatear con tus PDF y archivos? Ocho apps comparadas por formatos, memoria necesaria y precio, con datos de las páginas de los desarrolladores y de los registros de las apps.',
-  intro: 'Ocho apps cubren las principales formas de hacer preguntas sobre tus propios archivos en un PC con Windows: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} y {app:hilbertraum}. Esta lista trata de PC con Windows; para la misma idea en otros dispositivos, mira las [apps de IA local con RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag) y las listas de [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) y [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las {N} apps de Windows con la etiqueta de chat con documentos.',
+  title: 'Mejores apps locales para chatear con documentos en Windows: 9 opciones para consultar tus archivos en el PC',
+  seoTitle: 'Chatear con PDF en Windows: 9 apps locales para probar',
+  metaDescription: 'Nueve apps de Windows que responden preguntas sobre tus PDF y archivos en tu PC: Vow Ask Your Files, AnythingLLM, Erudi y más. Formatos y memoria.',
+  twitterDescription: '¿Qué app de Windows elegir para chatear con tus PDF y archivos? Nueve apps comparadas por formatos, memoria necesaria y precio, con datos de las páginas de los desarrolladores y de los registros de las apps.',
+  intro: 'Nueve apps cubren las principales formas de hacer preguntas sobre tus propios archivos en un PC con Windows: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} y {app:hilbertraum}. Esta lista trata de PC con Windows; para la misma idea en otros dispositivos, mira las [apps de IA local con RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag) y las listas de [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) y [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las {N} apps de Windows con la etiqueta de chat con documentos. La novena es {app:dognugget}, para oficinas pequeñas que quieren ver la página de la respuesta.',
   audience: 'Usuarios de Windows que quieren hacer preguntas sobre sus propios PDF y archivos y prefieren un modelo que se ejecute en el PC',
   readTime: '8 min de lectura',
   primaryTerm: 'apps para chatear con documentos en Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de Windows elegidas por tipos de archivo, memoria necesaria, precio y dónde se ejecuta el trabajo, con plataformas, precio y licencia leídos del registro de cada app.',
+    one: 'Nueve apps de Windows elegidas por tipos de archivo, memoria necesaria, precio y dónde se ejecuta el trabajo, con plataformas, precio y licencia leídos del registro de cada app.',
     plain: 'Chatear con documentos significa que añades un PDF u otro archivo y haces preguntas que la app responde a partir de su texto. «Local» significa que la app hace ese trabajo en tu propio PC con un modelo descargado, en lugar de enviar tus archivos a un servicio web. Algunas apps también conectan con proveedores de modelos remotos, así que revisa la columna Ejecución.',
     items: [
       'Buscar en una carpeta y ver la frase coincidente con archivo y página, sin descargar un modelo adicional: {app:vow-ask-your-files}. Una app gratuita todo en uno con espacios de trabajo: {app:anythingllm}.',
@@ -103,9 +103,16 @@ export const copy: ListCopy = {
       why: '**HilbertRaum es una app portátil gratuita con licencia GPL en la que importas PDF, archivos de Word y texto y haces preguntas con respuestas citadas.** Su [README](https://github.com/HilbertraumAI/HilbertRaum) indica un .exe portátil de Windows, OCR para PDF escaneados y fotos, un mínimo de 8 GB de RAM, y dice que la app puede funcionar sin conexión tras la configuración y no tiene telemetría.',
       skip: 'Descártala si no quieres software sin firmar: el README dice que las compilaciones no están firmadas, así que Windows SmartScreen puede avisar en el primer arranque, y menciona el runtime de Microsoft Visual C++ 2015–2022 x64 como requisito. Cada modelo que descargas también tiene su propia licencia.',
     },
+    {
+      slug: 'dognugget',
+      role: 'App de oficina que abre la página de la respuesta',
+      bestFor: 'Archivos de oficinas pequeñas',
+      why: '**DogNugget es una app de código cerrado para fincas, contratistas y contabilidad que responde desde tus archivos y abre la página de la respuesta.** [El sitio del desarrollador](https://dognugget.app/) indica Windows 10 u 11 y 8 GB de memoria, dice que la IA se ejecuta en tu equipo y fija 199 $ una vez por paquete de oficina para hasta 10 equipos.',
+      skip: 'Descártala si quieres una app gratuita, de código abierto o una versión de prueba. La [guía](https://dognugget.app/docs) dice que comprueba su código de licencia en línea al primer arranque y de vez en cuando.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para valorar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.',
   },
   how: {

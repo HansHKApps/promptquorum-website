@@ -271,6 +271,7 @@
     "deeptutor",
     "doc-haus",
     "docsgpt",
+    "dognugget",
     "eidon-ai",
     "erudi",
     "gno",
@@ -895,7 +896,8 @@
     "stableswarmui"
   ],
   "compunity": [
-    "digup"
+    "digup",
+    "dognugget"
   ],
   "conduit": [
     "kelivo"
@@ -5132,6 +5134,7 @@
   "vow-ask-your-files": [
     "compunity",
     "digup",
+    "dognugget",
     "starcat"
   ],
   "voxa": [

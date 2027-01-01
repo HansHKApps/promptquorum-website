@@ -923,6 +923,7 @@ import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review
 import { article as a_voik_review } from './articles/voik-review'
 import { article as a_prokoll_review } from './articles/prokoll-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
+import { article as a_dognugget_review } from './articles/dognugget-review'
 import { article as a_cedesk_review } from './articles/cedesk-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
 import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
@@ -2446,6 +2447,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voik-review': a_voik_review,
   'prokoll-review': a_prokoll_review,
   'timesheetme-review': a_timesheetme_review,
+  'dognugget-review': a_dognugget_review,
   'cedesk-review': a_cedesk_review,
   'martinloop-review': a_martinloop_review,
   'vigil-soc-review': a_vigil_soc_review,

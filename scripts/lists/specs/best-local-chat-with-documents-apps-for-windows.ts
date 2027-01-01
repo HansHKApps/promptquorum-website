@@ -13,11 +13,11 @@ import { copy as ko } from './best-local-chat-with-documents-apps-for-windows/ko
 // Picks checked on the maker's own page, README or store listing on 2026-12-26. AI Notebook (last update 2026-10-14) is table-only: it crosses the 90-day line on 2027-01-12.
 // Knovum (Mac and Windows) is table-only here so that this list has its own picks, not a filtered copy of the Mac list.
 export const en: ListCopy = {
-  title: 'Best Local Chat With Documents Apps for Windows: 8 Picks for Asking Your Files on a PC',
-  seoTitle: 'Best Local Chat With Documents Apps for Windows: 8 Picks',
-  metaDescription: 'Eight Windows apps that answer questions about your PDFs and files on your PC: Vow Ask Your Files, AnythingLLM, Erudi and more. File types and memory.',
-  twitterDescription: 'Which Windows app should you pick to chat with your own PDFs and files? Eight apps compared by file types, memory needs and price, with facts from the maker pages and app records.',
-  intro: 'Eight apps cover the main ways to ask questions about your own files on a Windows PC: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} and {app:hilbertraum}. This list is about Windows PCs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged document chat.',
+  title: 'Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC',
+  seoTitle: 'Best Local Chat With Documents Apps for Windows: 9 Picks',
+  metaDescription: 'Nine Windows apps that answer questions about your PDFs and files on your PC: Vow Ask Your Files, AnythingLLM, Erudi and more. File types and memory.',
+  twitterDescription: 'Which Windows app should you pick to chat with your own PDFs and files? Nine apps compared by file types, memory needs and price, with facts from the maker pages and app records.',
+  intro: 'Nine apps cover the main ways to ask questions about your own files on a Windows PC: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} and {app:hilbertraum}. This list is about Windows PCs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged document chat. {app:dognugget} is the ninth, for small offices that want the page behind each answer.',
   audience: 'Windows users who want to ask questions about their own PDFs and files and prefer a model that runs on the PC',
   readTime: '8 min read',
   primaryTerm: 'chat with documents apps for Windows',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight Windows apps are picked by file types, memory needs, price and where the work runs, with platforms, price and licence read from each app’s directory record.',
+    one: 'Nine Windows apps are picked by file types, memory needs, price and where the work runs, with platforms, price and licence read from each app’s directory record.',
     plain: 'Chatting with documents means you add a PDF or another file and ask questions that the app answers from its text. “Local” means the app does that work on your own PC with a downloaded model instead of sending your files to a web service. Some apps also connect to remote model providers, so check the Runs column.',
     items: [
       'Search a folder and see the matching sentence with file and page, no extra model download: {app:vow-ask-your-files}. A free all-in-one workspace app: {app:anythingllm}.',
@@ -115,9 +115,16 @@ export const en: ListCopy = {
       why: '**HilbertRaum is a free, GPL-licensed portable app where you import PDFs, Word and text files and ask questions with cited answers.** Its [README](https://github.com/HilbertraumAI/HilbertRaum) lists a portable Windows .exe, OCR for scanned PDFs and photos, a minimum of 8 GB of RAM, and says the app can run offline after setup and has no telemetry.',
       skip: 'Skip it if you do not want unsigned software: the README says the builds are not signed, so Windows SmartScreen may warn on first launch, and it lists the Microsoft Visual C++ 2015–2022 x64 runtime as a requirement. Each model you download also carries its own licence.',
     },
+    {
+      slug: 'dognugget',
+      role: 'Office App That Opens the Page Behind an Answer',
+      bestFor: 'Small office files, page check',
+      why: '**DogNugget is a closed-source app for property management, contractor and accounting offices that answers from your files and opens the page behind an answer.** [The maker’s site](https://dognugget.app/) lists Windows 10 or 11 and 8 GB of memory, says the AI runs on your computer and prices an office pack at $199 once for up to 10 computers.',
+      skip: 'Skip it if you want a free or open-source app or a trial copy. [The setup docs](https://dognugget.app/docs) say the app checks its licence code online at first start and now and then.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

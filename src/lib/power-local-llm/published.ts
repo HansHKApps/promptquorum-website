@@ -1255,6 +1255,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voik-review',
   'prokoll-review',
   'timesheetme-review',
+  'dognugget-review',
   'cedesk-review',
   'martinloop-review',
   'vigil-soc-review',
