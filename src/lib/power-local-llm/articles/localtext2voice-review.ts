@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Free and MIT-licensed, according to the repository.",
           "Windows installer; Linux from source; no macOS support, per the README.",
-          "Latest release read: 3.0.3, published on 25 December 2026."
+          "Latest release: 3.0.3, published on 25 December 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -134,7 +134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Optional cloud APIs: OpenAI TTS, ElevenLabs, Google Gemini TTS and Azure Speech, which may be paid, according to the README.",
           "Export: M4B, MP3, M4A, Opus, FLAC or OGG, with subtitles and an audio mix with background music.",
           "Platform: Windows 10 and 11 installer; Linux runs from source; macOS is not supported, according to the README.",
-          "Latest release read: 3.0.3, published on 25 December 2026."
+          "Latest release: 3.0.3, published on 25 December 2026."
         ],
         callouts: [
           {
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Laut Repository kostenlos und unter MIT-Lizenz.",
           "Windows-Installer; Linux aus dem Quellcode; laut README kein macOS-Support.",
-          "Zuletzt geprüfte Version: 3.0.3, veröffentlicht am 25. Dezember 2026."
+          "Neueste Version: 3.0.3, veröffentlicht am 25. Dezember 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -568,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Optionale Cloud-APIs: OpenAI TTS, ElevenLabs, Google Gemini TTS und Azure Speech, die laut README kostenpflichtig sein können.",
           "Export: M4B, MP3, M4A, Opus, FLAC oder OGG, mit Untertiteln und einem Audio-Mix mit Hintergrundmusik.",
           "Plattform: Installer für Windows 10 und 11; Linux läuft aus dem Quellcode; macOS wird laut README nicht unterstützt.",
-          "Zuletzt geprüfte Version: 3.0.3, veröffentlicht am 25. Dezember 2026."
+          "Neueste Version: 3.0.3, veröffentlicht am 25. Dezember 2026."
         ],
         callouts: [
           {
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuita y con licencia MIT, según el repositorio.",
           "Instalador para Windows; Linux desde el código fuente; sin soporte para macOS, según el README.",
-          "Última versión revisada: 3.0.3, publicada el 25 de diciembre de 2026."
+          "Última versión: 3.0.3, publicada el 25 de diciembre de 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "API en la nube opcionales: OpenAI TTS, ElevenLabs, Google Gemini TTS y Azure Speech, que pueden ser de pago, según el README.",
           "Exportación: M4B, MP3, M4A, Opus, FLAC u OGG, con subtítulos y una mezcla de audio con música de fondo.",
           "Plataforma: instalador para Windows 10 y 11; Linux funciona desde el código fuente; macOS no es compatible, según el README.",
-          "Última versión revisada: 3.0.3, publicada el 25 de diciembre de 2026."
+          "Última versión: 3.0.3, publicada el 25 de diciembre de 2026."
         ],
         callouts: [
           {
@@ -1331,7 +1331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuite et sous licence MIT, selon le dépôt.",
           "Installeur Windows ; Linux depuis les sources ; pas de prise en charge de macOS, d’après le README.",
-          "Dernière version consultée : 3.0.3, publiée le 25 décembre 2026."
+          "Dernière version : 3.0.3, publiée le 25 décembre 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "API cloud en option : OpenAI TTS, ElevenLabs, Google Gemini TTS et Azure Speech, qui peuvent être payantes, d’après le README.",
           "Export : M4B, MP3, M4A, Opus, FLAC ou OGG, avec sous-titres et un mixage audio avec musique de fond.",
           "Plateforme : installeur pour Windows 10 et 11 ; Linux fonctionne depuis les sources ; macOS n’est pas pris en charge, d’après le README.",
-          "Dernière version consultée : 3.0.3, publiée le 25 décembre 2026."
+          "Dernière version : 3.0.3, publiée le 25 décembre 2026."
         ],
         callouts: [
           {
@@ -1732,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Overview & Reference",
     heroImage: "/images/localtext2voice-review-hero-ja.webp",
     title: "LocalText2Voiceレビュー：オーディオブック向けの無料音声合成アプリ",
-    seoTitle: "LocalText2Voice：無料の音声合成アプリ、MIT",
+    seoTitle: "LocalText2Voiceレビュー：無料音声合成、MIT",
     intro: "開発者によれば、LocalText2Voiceは、Piper、Kokoro、Chatterboxなどの音声合成エンジンで長い文章をオーディオブックやポッドキャスト用音声に変える、無料のオープンソースWindowsアプリです。このレビューでは、機能、プライバシー上の限界、代替ツールを扱います。",
     metaDescription: "開発者によれば、LocalText2Voiceはオーディオブックやポッドキャストをつくる無料のWindowsアプリ（MIT）で、音声エンジンはオフラインで動作可能。機能と限界、出典。",
     twitterDescription: "LocalText2Voiceレビュー：開発者によれば、オーディオブックやポッドキャスト向けの無料オープンソースWindowsアプリ。ローカルエンジン、セグメント確認、任意のクラウドAPIに対応。",
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "リポジトリによれば、無料でMITライセンスです。",
           "Windows用インストーラー。Linuxはソースから。READMEによればmacOSは非対応です。",
-          "確認した最新版は3.0.3で、2026年12月25日に公開されました。"
+          "最新版は3.0.3で、2026年12月25日に公開されました。"
         ],
         updatedDate: "2026-12-24"
       }
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "任意のクラウドAPI：OpenAI TTS、ElevenLabs、Google Gemini TTS、Azure Speech。READMEによれば有料の場合があります。",
           "書き出し：M4B、MP3、M4A、Opus、FLAC、OGGに対応し、字幕とBGM付きのオーディオミックスも使えます。",
           "対応環境：Windows 10・11用インストーラー。Linuxはソースから実行。READMEによればmacOSは非対応です。",
-          "確認した最新版は3.0.3で、2026年12月25日に公開されました。"
+          "最新版は3.0.3で、2026年12月25日に公開されました。"
         ],
         callouts: [
           {
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "据代码仓库，免费且采用 MIT 许可。",
           "提供 Windows 安装程序；Linux 需从源码运行；据 README，不支持 macOS。",
-          "已核对的最新版本：3.0.3，发布于 2026 年 12 月 25 日。"
+          "最新版本：3.0.3，发布于 2026 年 12 月 25 日。"
         ],
         updatedDate: "2026-12-24"
       }
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "可选云端 API：OpenAI TTS、ElevenLabs、Google Gemini TTS 和 Azure Speech；据 README，这些可能收费。",
           "导出：M4B、MP3、M4A、Opus、FLAC 或 OGG，支持字幕和带背景音乐的混音。",
           "平台：Windows 10 和 11 安装程序；Linux 从源码运行；据 README，不支持 macOS。",
-          "已核对的最新版本：3.0.3，发布于 2026 年 12 月 25 日。"
+          "最新版本：3.0.3，发布于 2026 年 12 月 25 日。"
         ],
         callouts: [
           {
@@ -2612,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuito e com licença MIT, segundo o repositório.",
           "Instalador para Windows; Linux a partir do código-fonte; sem suporte a macOS, segundo o README.",
-          "Última versão conferida: 3.0.3, publicada em 25 de dezembro de 2026."
+          "Última versão: 3.0.3, publicada em 25 de dezembro de 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -2703,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "APIs na nuvem opcionais: OpenAI TTS, ElevenLabs, Google Gemini TTS e Azure Speech, que podem ser pagas, segundo o README.",
           "Exportação: M4B, MP3, M4A, Opus, FLAC ou OGG, com legendas e uma mixagem de áudio com música de fundo.",
           "Plataforma: instalador para Windows 10 e 11; o Linux roda a partir do código-fonte; o macOS não é suportado, segundo o README.",
-          "Última versão conferida: 3.0.3, publicada em 25 de dezembro de 2026."
+          "Última versão: 3.0.3, publicada em 25 de dezembro de 2026."
         ],
         callouts: [
           {
@@ -3039,7 +3039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "مجاني وبترخيص MIT بحسب المستودع.",
           "مثبّت لويندوز؛ ولينكس من الشيفرة المصدرية؛ ولا دعم لـ macOS بحسب README.",
-          "آخر إصدار راجعناه: 3.0.3، نُشر في 25 ديسمبر 2026."
+          "أحدث إصدار: 3.0.3، نُشر في 25 ديسمبر 2026."
         ],
         updatedDate: "2026-12-24"
       }
@@ -3130,7 +3130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "واجهات API سحابية اختيارية: OpenAI TTS وElevenLabs وGoogle Gemini TTS وAzure Speech، وقد تكون مدفوعة بحسب README.",
           "التصدير: M4B وMP3 وM4A وOpus وFLAC وOGG، مع ترجمات نصية ومزج صوتي بموسيقى خلفية.",
           "المنصة: مثبّت لويندوز 10 و11؛ ولينكس يعمل من الشيفرة المصدرية؛ وmacOS غير مدعوم بحسب README.",
-          "آخر إصدار راجعناه: 3.0.3، نُشر في 25 ديسمبر 2026."
+          "أحدث إصدار: 3.0.3، نُشر في 25 ديسمبر 2026."
         ],
         callouts: [
           {
@@ -3466,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "저장소에 따르면 무료이며 MIT 라이선스입니다.",
           "Windows 설치 프로그램 제공, Linux는 소스에서 실행, README에 따르면 macOS는 지원하지 않습니다.",
-          "확인한 최신 버전은 3.0.3이며 2026년 12월 25일에 공개되었습니다."
+          "최신 버전은 3.0.3이며 2026년 12월 25일에 공개되었습니다."
         ],
         updatedDate: "2026-12-24"
       }
@@ -3557,7 +3557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "선택형 클라우드 API: OpenAI TTS, ElevenLabs, Google Gemini TTS, Azure Speech. README에 따르면 유료일 수 있습니다.",
           "내보내기: M4B, MP3, M4A, Opus, FLAC, OGG를 지원하며 자막과 배경 음악 오디오 믹스도 쓸 수 있습니다.",
           "플랫폼: Windows 10·11 설치 프로그램, Linux는 소스에서 실행, README에 따르면 macOS는 지원하지 않습니다.",
-          "확인한 최신 버전은 3.0.3이며 2026년 12월 25일에 공개되었습니다."
+          "최신 버전은 3.0.3이며 2026년 12월 25일에 공개되었습니다."
         ],
         callouts: [
           {

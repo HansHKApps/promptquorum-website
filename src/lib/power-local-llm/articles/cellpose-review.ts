@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "Cellpose Test",
+    primaryTerm: "Cellpose Review",
     targetKeywords: [
       "cellpose test",
       "cellpose lizenz",

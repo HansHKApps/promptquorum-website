@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Docker host",
       "Apple Silicon (ARM64)"
     ],
-    leadAnswerBlock: "**Tale bringt neun Agenten-Laufzeiten, darunter Claude Code und Codex, auf ein Aufgabenboard, auf dem Ihr Team die gelieferten Berichte und Dateien prüft.** **Er lässt sich auf einen lokalen Modellserver richten, doch laut Dokumentation gilt das nur für den Chat; prüfen Sie daher jeden Datenweg, bevor Sie ein Setup als privat bezeichnen.**",
+    leadAnswerBlock: "**Tale bringt neun Agenten-Laufzeiten, darunter Claude Code und Codex, auf ein Aufgabenboard, auf dem Ihr Team die gelieferten Berichte und Dateien prüft.** **Tale lässt sich auf einen lokalen Modellserver richten, doch laut Dokumentation gilt das nur für den Chat; prüfen Sie daher jeden Datenweg, bevor Sie ein Setup als privat bezeichnen.**",
     quickAnswerTop: {
       de: {
         question: "Kann Tale vollständig mit lokalen Modellen laufen?",
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dify-Rezension](/de/power-local-llm/dify-ai-workflow-builder-review) — ein KI-Workflow-Builder mit Retrieval und Agenten.",
           "[OpenClaw-Rezension](/de/power-local-llm/openclaw-review) — ein Orchestrierungs-Framework für Agenten-Workflows.",
           "[Agent-Zero-Rezension](/de/power-local-llm/agent-zero-review) — ein minimaler autonomer Agent.",
-          "[Verzeichnis lokaler KI-Software](/directory) — der vollständige Katalog lokaler KI-Werkzeuge."
+          "[Verzeichnis lokaler KI-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge."
         ]
       }
     }
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reseña de Dify](/es/power-local-llm/dify-ai-workflow-builder-review) — un constructor de flujos de IA con recuperación y agentes.",
           "[Reseña de OpenClaw](/es/power-local-llm/openclaw-review) — un framework de orquestación para flujos de agentes.",
           "[Reseña de Agent Zero](/es/power-local-llm/agent-zero-review) — un agente autónomo mínimo.",
-          "[Directorio de software de IA local](/directory) — el catálogo completo de herramientas de IA local."
+          "[Directorio de software de IA local](/es/directory) — el catálogo completo de herramientas de IA local."
         ]
       }
     }
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) — un constructeur de workflows IA avec recherche documentaire et agents.",
           "[Test d’OpenClaw](/fr/power-local-llm/openclaw-review) — un framework d’orchestration pour workflows d’agents.",
           "[Test d’Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent autonome minimal.",
-          "[Annuaire des logiciels d’IA locale](/directory) — le catalogue complet des outils d’IA locale."
+          "[Annuaire des logiciels d’IA locale](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }
     }
@@ -2181,7 +2181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review) — 検索とエージェントに対応したAIワークフロービルダー。",
           "[OpenClawレビュー](/ja/power-local-llm/openclaw-review) — エージェントワークフロー向けのオーケストレーションフレームワーク。",
           "[Agent Zeroレビュー](/ja/power-local-llm/agent-zero-review) — 最小構成の自律エージェント。",
-          "[ローカルLLMソフトウェアディレクトリ](/directory) — ローカルAIツールの総合カタログ。"
+          "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの総合カタログ。"
         ]
       }
     }
@@ -2601,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Dify](/pt/power-local-llm/dify-ai-workflow-builder-review) — um construtor de fluxos de IA com recuperação e agentes.",
           "[Análise do OpenClaw](/pt/power-local-llm/openclaw-review) — um framework de orquestração para fluxos de agentes.",
           "[Análise do Agent Zero](/pt/power-local-llm/agent-zero-review) — um agente autônomo mínimo.",
-          "[Diretório de software de IA local](/directory) — o catálogo completo de ferramentas de IA local."
+          "[Diretório de software de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local."
         ]
       }
     }
@@ -3021,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مراجعة Dify](/ar/power-local-llm/dify-ai-workflow-builder-review) — منشئ سير عمل بالذكاء الاصطناعي مع الاسترجاع والوكلاء.",
           "[مراجعة OpenClaw](/ar/power-local-llm/openclaw-review) — إطار تنسيق لسير عمل الوكلاء.",
           "[مراجعة Agent Zero](/ar/power-local-llm/agent-zero-review) — وكيل مستقل بسيط.",
-          "[دليل برمجيات الذكاء الاصطناعي المحلي](/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي."
+          "[دليل برمجيات الذكاء الاصطناعي المحلي](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي."
         ]
       }
     }
@@ -3441,7 +3441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dify 评测](/zh/power-local-llm/dify-ai-workflow-builder-review) — 支持检索和智能体的 AI 工作流构建器。",
           "[OpenClaw 评测](/zh/power-local-llm/openclaw-review) — 面向智能体工作流的编排框架。",
           "[Agent Zero 评测](/zh/power-local-llm/agent-zero-review) — 极简自主智能体。",
-          "[本地大模型软件目录](/directory) — 本地 AI 工具的完整目录。"
+          "[本地大模型软件目录](/zh/directory) — 本地 AI 工具的完整目录。"
         ]
       }
     }
@@ -3861,7 +3861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review) — 검색과 에이전트를 지원하는 AI 워크플로 빌더.",
           "[OpenClaw 리뷰](/ko/power-local-llm/openclaw-review) — 에이전트 워크플로용 오케스트레이션 프레임워크.",
           "[Agent Zero 리뷰](/ko/power-local-llm/agent-zero-review) — 최소 구성의 자율 에이전트.",
-          "[로컬 LLM 소프트웨어 디렉터리](/directory) — 로컬 AI 도구의 전체 카탈로그."
+          "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 카탈로그."
         ]
       }
     }

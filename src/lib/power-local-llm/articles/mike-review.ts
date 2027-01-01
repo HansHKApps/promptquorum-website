@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mike is a self-hostable workspace for legal documents that points its answers back to the page and passage and can run its models through Ollama on your own hardware.** **If you host it, use version 2.4.0, and keep client material out of the public demo.**",
+    leadAnswerBlock: "**Mike is a self-hostable workspace for legal documents that, according to the maker, points its answers back to the page and passage, and that can run its models through Ollama on your own hardware.** **If you host it, use version 2.4.0, and keep client material out of the public demo.**",
     quickAnswerTop: {
       en: {
         question: "Can Mike run without sending documents to a cloud model?",
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mike ist ein selbst hostbarer Arbeitsplatz für juristische Dokumente, der in seinen Antworten auf Seite und Passage verweist und Modelle über Ollama auf eigener Hardware betreiben kann.** **Wer selbst hostet, sollte Version 2.4.0 nutzen und Mandantenunterlagen nicht in die öffentliche Demo laden.**",
+    leadAnswerBlock: "**Mike ist ein selbst hostbarer Arbeitsplatz für juristische Dokumente, der laut Hersteller in seinen Antworten auf Seite und Passage verweist und Modelle über Ollama auf eigener Hardware betreiben kann.** **Wer selbst hostet, sollte Version 2.4.0 nutzen und Mandantenunterlagen nicht in die öffentliche Demo laden.**",
     quickAnswerTop: {
       de: {
         question: "Kann Mike arbeiten, ohne Dokumente an ein Cloud-Modell zu senden?",
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mike est un espace auto-hébergeable pour les documents juridiques, qui renvoie ses réponses à la page et au passage et peut exécuter ses modèles via Ollama sur votre matériel.** **Si vous l’hébergez, utilisez la version 2.4.0 et n’envoyez aucune pièce client dans la démo publique.**",
+    leadAnswerBlock: "**Mike est un espace auto-hébergeable pour les documents juridiques, qui, selon l’éditeur, renvoie ses réponses à la page et au passage, et qui peut exécuter ses modèles via Ollama sur votre matériel.** **Si vous l’hébergez, utilisez la version 2.4.0 et n’envoyez aucune pièce client dans la démo publique.**",
     quickAnswerTop: {
       fr: {
         question: "Mike peut-il fonctionner sans envoyer les documents à un modèle cloud ?",
@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mike es un espacio autoalojable para documentos legales que remite sus respuestas a la página y el pasaje y puede ejecutar sus modelos con Ollama en tu propio equipo.** **Si lo alojas, usa la versión 2.4.0 y no subas material de clientes a la demo pública.**",
+    leadAnswerBlock: "**Mike es un espacio autoalojable para documentos legales que, según el fabricante, remite sus respuestas a la página y el pasaje, y que puede ejecutar sus modelos con Ollama en tu propio equipo.** **Si lo alojas, usa la versión 2.4.0 y no subas material de clientes a la demo pública.**",
     quickAnswerTop: {
       es: {
         question: "¿Puede Mike funcionar sin enviar documentos a un modelo en la nube?",
@@ -1719,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**O Mike é um espaço auto-hospedável para documentos jurídicos que aponta a página e o trecho de suas respostas e pode rodar seus modelos pelo Ollama no seu próprio equipamento.** **Se você hospedar, use a versão 2.4.0 e não envie material de clientes para a demo pública.**",
+    leadAnswerBlock: "**O Mike é um espaço auto-hospedável para documentos jurídicos que, segundo o fabricante, aponta a página e o trecho de suas respostas e que pode rodar seus modelos pelo Ollama no seu próprio equipamento.** **Se você hospedar, use a versão 2.4.0 e não envie material de clientes para a demo pública.**",
     quickAnswerTop: {
       pt: {
         question: "O Mike funciona sem enviar documentos a um modelo na nuvem?",
@@ -2116,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mikeは法務文書向けの自社運用できるワークスペースで、回答がページと該当箇所を示し、Ollamaを通じて手元のハードウェアでモデルを動かせます。** **自社で運用するなら2.4.0を使い、公開デモには依頼者の資料を入れないでください。**",
+    leadAnswerBlock: "**Mikeは法務文書向けの自社運用できるワークスペースで、開発元によれば回答がページと該当箇所を示し、Ollamaを通じて手元のハードウェアでモデルを動かせます。** **自社で運用するなら2.4.0を使い、公開デモには依頼者の資料を入れないでください。**",
     quickAnswerTop: {
       ja: {
         question: "クラウドモデルに文書を送らずにMikeを使えますか。",
@@ -2513,7 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mike 是可自托管的法律文件工作区，回答会指向具体页码和段落，并能通过 Ollama 在自己的硬件上运行模型。** **如果自行托管，请使用 2.4.0 版本，并且不要把客户资料放进公开演示服务。**",
+    leadAnswerBlock: "**Mike 是可自托管的法律文件工作区，开发方称其回答会指向具体页码和段落，并能通过 Ollama 在自己的硬件上运行模型。** **如果自行托管，请使用 2.4.0 版本，并且不要把客户资料放进公开演示服务。**",
     quickAnswerTop: {
       zh: {
         question: "Mike 能在不把文件发给云端模型的情况下使用吗？",
@@ -2910,7 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**‏Mike مساحة عمل للمستندات القانونية يمكن استضافتها ذاتياً، تشير إجاباتها إلى الصفحة والفقرة، وتستطيع تشغيل نماذجها عبر Ollama على أجهزتك.** **إذا استضفتها فاستخدم الإصدار 2.4.0، ولا ترفع ملفات العملاء إلى النسخة التجريبية العامة.**",
+    leadAnswerBlock: "**‏Mike مساحة عمل للمستندات القانونية يمكن استضافتها ذاتياً، تشير إجاباتها إلى الصفحة والفقرة بحسب المطوّر، وتستطيع تشغيل نماذجها عبر Ollama على أجهزتك.** **إذا استضفتها فاستخدم الإصدار 2.4.0، ولا ترفع ملفات العملاء إلى النسخة التجريبية العامة.**",
     quickAnswerTop: {
       ar: {
         question: "هل يعمل Mike دون إرسال المستندات إلى نموذج سحابي؟",
@@ -3307,7 +3307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mike는 직접 호스팅할 수 있는 법률 문서 작업 공간으로, 답변이 해당 페이지와 구절을 가리키며 Ollama를 통해 자신의 하드웨어에서 모델을 실행할 수 있습니다.** **직접 운영한다면 2.4.0을 사용하고, 의뢰인 자료는 공개 데모에 올리지 마십시오.**",
+    leadAnswerBlock: "**Mike는 직접 호스팅할 수 있는 법률 문서 작업 공간으로, 개발사에 따르면 답변이 해당 페이지와 구절을 가리키며 Ollama를 통해 자신의 하드웨어에서 모델을 실행할 수 있습니다.** **직접 운영한다면 2.4.0을 사용하고, 의뢰인 자료는 공개 데모에 올리지 마십시오.**",
     quickAnswerTop: {
       ko: {
         question: "문서를 클라우드 모델에 보내지 않고 Mike를 쓸 수 있습니까?",

@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does AutoSubs work without sending anything out?",
-        answer: "AutoSubs feeds captions straight into Resolve, Premiere Pro or After Effects. Transcription stays on your machine per the project. Translation depends: only Whisper into English and Canary between its supported languages translate on the device; other choices use Google Translate.",
+        answer: "For transcription, yes, per the project: it stays on your machine, and captions go straight into Resolve, Premiere Pro or After Effects. Translation depends: only Whisper into English and Canary between its supported languages translate on the device; other choices use Google Translate.",
         bullets: [
           "Free and MIT-licensed, for macOS, Windows and Linux.",
           "Release 3.11.0, dated 29 September 2026.",
@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Arbeitet AutoSubs, ohne etwas zu versenden?",
-        answer: "AutoSubs liefert Untertitel direkt an Resolve, Premiere Pro oder After Effects. Das Transkribieren bleibt laut Projekt auf Ihrem Rechner. Beim Übersetzen kommt es darauf an: Nur Whisper nach Englisch und Canary zwischen unterstützten Sprachen übersetzen auf dem Gerät; sonst wird Google Translate genutzt.",
+        answer: "Beim Transkribieren ja, laut Projekt: Es bleibt auf Ihrem Rechner, und die Untertitel gehen direkt an Resolve, Premiere Pro oder After Effects. Beim Übersetzen kommt es darauf an: Nur Whisper nach Englisch und Canary zwischen unterstützten Sprachen übersetzen auf dem Gerät; sonst wird Google Translate genutzt.",
         bullets: [
           "Kostenlos, MIT-Lizenz, für macOS, Windows und Linux.",
           "Release 3.11.0 vom 29. September 2026.",
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "AutoSubs fonctionne-t-il sans rien envoyer ?",
-        answer: "AutoSubs alimente directement Resolve, Premiere Pro ou After Effects. La transcription reste sur votre machine selon le projet. Pour la traduction, cela dépend : seuls Whisper vers l’anglais et Canary entre langues prises en charge traduisent sur l’appareil ; sinon Google Translate est utilisé.",
+        answer: "Pour la transcription, oui, selon le projet : elle reste sur votre machine, et les sous-titres vont directement dans Resolve, Premiere Pro ou After Effects. Pour la traduction, cela dépend : seuls Whisper vers l’anglais et Canary entre langues prises en charge traduisent sur l’appareil ; sinon Google Translate est utilisé.",
         bullets: [
           "Gratuit, licence MIT, pour macOS, Windows et Linux.",
           "Version 3.11.0 du 29 septembre 2026.",
@@ -1274,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿AutoSubs funciona sin enviar nada fuera?",
-        answer: "AutoSubs alimenta directamente Resolve, Premiere Pro o After Effects. La transcripción se queda en tu equipo según el proyecto. Para traducir depende: solo Whisper al inglés y Canary entre los idiomas que admite traducen en el equipo; el resto usa Google Translate.",
+        answer: "Para transcribir, sí, según el proyecto: se queda en tu equipo, y los subtítulos van directamente a Resolve, Premiere Pro o After Effects. Para traducir depende: solo Whisper al inglés y Canary entre los idiomas que admite traducen en el equipo; el resto usa Google Translate.",
         bullets: [
           "Gratis, licencia MIT, para macOS, Windows y Linux.",
           "Versión 3.11.0, del 29 de septiembre de 2026.",
@@ -1649,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O AutoSubs funciona sem enviar nada para fora?",
-        answer: "O AutoSubs alimenta o Resolve, Premiere Pro ou After Effects diretamente. A transcrição fica no seu computador, segundo o projeto. Para traduzir depende: só o Whisper para inglês e o Canary entre os idiomas suportados traduzem no aparelho; o restante usa o Google Translate.",
+        answer: "Para transcrever, sim, segundo o projeto: fica no seu computador, e as legendas vão direto para o Resolve, Premiere Pro ou After Effects. Para traduzir depende: só o Whisper para inglês e o Canary entre os idiomas suportados traduzem no aparelho; o restante usa o Google Translate.",
         bullets: [
           "Gratuito, licença MIT, para macOS, Windows e Linux.",
           "Versão 3.11.0, de 29 de setembro de 2026.",
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "AutoSubsは何も送信せずに使えますか。",
-        answer: "AutoSubsは字幕をResolve、Premiere Pro、After Effectsへ直接渡せます。文字起こしはプロジェクトによると端末内で完結します。翻訳は条件次第で、端末内で訳せるのはWhisperの英語への翻訳とCanaryの対応言語間だけで、ほかはGoogle Translateを使います。",
+        answer: "文字起こしは、プロジェクトによれば送信なしで行えます。端末内で完結し、字幕はResolve、Premiere Pro、After Effectsへ直接渡せます。翻訳は条件次第で、端末内で訳せるのはWhisperの英語への翻訳とCanaryの対応言語間だけで、ほかはGoogle Translateを使います。",
         bullets: [
           "無料、MITライセンス、macOS・Windows・Linux対応。",
           "3.11.0は2026年9月29日公開。",
@@ -2400,7 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "AutoSubs 能否完全不外发数据？",
-        answer: "AutoSubs 可把字幕直接送入 Resolve、Premiere Pro 或 After Effects。按项目说明，转写在本机完成。翻译则视情况而定：只有 Whisper 译成英语、Canary 在其支持语言之间互译是在本机完成，其余使用 Google Translate。",
+        answer: "就转写而言，按项目说明可以：转写在本机完成，字幕直接送入 Resolve、Premiere Pro 或 After Effects。翻译则视情况而定：只有 Whisper 译成英语、Canary 在其支持语言之间互译是在本机完成，其余使用 Google Translate。",
         bullets: [
           "免费、MIT 许可证，支持 macOS、Windows 和 Linux。",
           "3.11.0 发布于 2026 年 9 月 29 日。",
@@ -2775,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يعمل AutoSubs دون إرسال أي شيء؟",
-        answer: "يرسل AutoSubs الترجمة المصاحبة مباشرة إلى Resolve أو Premiere Pro أو After Effects. والتفريغ يبقى على جهازك بحسب المشروع. أما الترجمة فتتوقف على الحالة: لا يترجم على الجهاز إلا Whisper إلى الإنجليزية وCanary بين لغاته المدعومة، وما عدا ذلك يستخدم Google Translate.",
+        answer: "بالنسبة إلى التفريغ، نعم بحسب المشروع: يبقى على جهازك، وتذهب الترجمة المصاحبة مباشرة إلى Resolve أو Premiere Pro أو After Effects. أما الترجمة فتتوقف على الحالة: لا يترجم على الجهاز إلا Whisper إلى الإنجليزية وCanary بين لغاته المدعومة، وما عدا ذلك يستخدم Google Translate.",
         bullets: [
           "مجاني برخصة MIT لأنظمة macOS وWindows وLinux.",
           "الإصدار 3.11.0 بتاريخ 29 سبتمبر 2026.",
@@ -3150,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "AutoSubs는 아무것도 보내지 않고 쓸 수 있습니까?",
-        answer: "AutoSubs는 자막을 Resolve, Premiere Pro, After Effects로 바로 보냅니다. 받아쓰기는 프로젝트 설명상 기기에서 처리됩니다. 번역은 경우에 따라 다릅니다. Whisper의 영어 번역과 Canary의 지원 언어 간 번역만 기기에서 처리되고 나머지는 Google Translate를 씁니다.",
+        answer: "받아쓰기는 프로젝트 설명상 그렇습니다. 기기에서 처리되며 자막은 Resolve, Premiere Pro, After Effects로 바로 보냅니다. 번역은 경우에 따라 다릅니다. Whisper의 영어 번역과 Canary의 지원 언어 간 번역만 기기에서 처리되고 나머지는 Google Translate를 씁니다.",
         bullets: [
           "무료, MIT 라이선스, macOS·Windows·Linux 지원.",
           "3.11.0, 2026년 9월 29일 출시.",
