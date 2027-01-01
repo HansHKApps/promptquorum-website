@@ -3214,7 +3214,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 35,
+    "totalCount": 34,
     "capped": true
   },
   "Cline": {
@@ -3300,7 +3300,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 77,
+    "totalCount": 76,
     "capped": true
   },
   "Atlarix": {
@@ -3308,21 +3308,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "PearAI": {
@@ -3446,7 +3438,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3918,7 +3910,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 60,
     "capped": true
   },
   "ShellGPT": {
@@ -9834,7 +9826,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Lemonade": {
@@ -10108,17 +10100,9 @@
         "url": "/power-local-llm/inferpal-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
+    "totalCount": 9,
     "capped": false
   },
   "OpenCode": {
@@ -20057,6 +20041,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voik-review",
         "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
         "url": "/power-local-llm/voik-review",
@@ -20116,14 +20108,6 @@
         "slug": "best-free-open-source-local-ai-apps",
         "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
