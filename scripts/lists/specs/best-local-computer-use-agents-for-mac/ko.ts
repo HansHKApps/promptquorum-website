@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI로 Mac을 조작하는 컴퓨터 사용 에이전트 추천 8선: Mac 앱 화면을 보고 클릭·입력',
-  seoTitle: '로컬 AI로 Mac 화면을 조작하는 에이전트 추천 8선',
-  metaDescription: 'Mac 앱의 화면을 보고 클릭·입력하는 로컬 AI 에이전트 8가지. Peekaboo, localdive, CoWork OS, Vegaflow 등을 macOS 버전·칩·권한·라이선스로 비교합니다.',
-  twitterDescription: 'Mac을 조작할 수 있는 로컬 AI 에이전트는 무엇일까요? Mac 앱의 화면을 보고 클릭·입력하는 8가지를 macOS 버전, 칩, 권한별로 소개하며, 정보는 앱 기록과 개발사 문서를 따릅니다.',
-  intro: '로컬 AI 에이전트가 Mac 화면을 보고 클릭하게 하는 주요 방법은 {app:peekaboo}, {app:localdive}, {app:cowork-os}, {app:openskydive}, {app:vegaflow}, {app:lobsterai}, {app:cua}, {app:deskdive}, 8개 앱으로 정리됩니다. 이 목록은 화면, 포인터, 키보드로 사람처럼 Mac을 사용하는 에이전트를 다루며, 모든 OS는 [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을, 여러 단계의 작업을 처리하는 일반 에이전트는 [Mac용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-mac)을 참고하십시오. 플랫폼, 라이선스, 가격, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 컴퓨터·브라우저 에이전트로 분류된 Mac 앱 {N}개를 모두 실었습니다.',
+  title: '로컬 AI로 Mac을 조작하는 컴퓨터 사용 에이전트 추천 9선: Mac 앱 화면을 보고 클릭·입력',
+  seoTitle: '로컬 AI로 Mac 화면을 조작하는 에이전트 추천 9선',
+  metaDescription: 'Mac 앱의 화면을 보고 클릭·입력하는 로컬 AI 에이전트 9가지. Peekaboo, localdive, CoWork OS, Vegaflow 등을 macOS 버전·칩·권한·라이선스로 비교합니다.',
+  twitterDescription: 'Mac을 조작할 수 있는 로컬 AI 에이전트는 무엇일까요? Mac 앱의 화면을 보고 클릭·입력하는 9가지를 macOS 버전, 칩, 권한별로 소개하며, 정보는 앱 기록과 개발사 문서를 따릅니다.',
+  intro: '로컬 AI 에이전트가 Mac 화면을 보고 클릭하게 하는 주요 방법은 {app:voik}, {app:peekaboo}, {app:localdive}, {app:cowork-os}, {app:openskydive}, {app:vegaflow}, {app:lobsterai}, {app:cua}, {app:deskdive}, 9개 앱으로 정리됩니다. 이 목록은 화면, 포인터, 키보드로 사람처럼 Mac을 사용하는 에이전트를 다루며, 모든 OS는 [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을, 여러 단계의 작업을 처리하는 일반 에이전트는 [Mac용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-mac)을 참고하십시오. 플랫폼, 라이선스, 가격, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 컴퓨터·브라우저 에이전트로 분류된 Mac 앱 {N}개를 모두 실었습니다.',
   audience: '로컬 AI 에이전트가 화면을 보고 다른 앱에서 클릭·입력하기를 원하며, 각 앱의 macOS 버전, 칩, 권한, 승인 설정을 알고 싶은 Mac 사용자',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI로 Mac을 조작하는 에이전트',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 요약',
-    one: '자체 에이전트를 가져오는지 앱을 쓰는지, macOS 버전·칩·권한, 행동 전에 묻는 방식으로 고른 Mac 에이전트 8가지이며, 플랫폼·가격·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '자체 에이전트를 가져오는지 앱을 쓰는지, macOS 버전·칩·권한, 행동 전에 묻는 방식으로 고른 Mac 에이전트 9가지이며, 플랫폼·가격·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '컴퓨터 사용 에이전트는 화면이나 창의 손쉬운 사용 정보를 보고 무엇을 할지 정한 뒤 포인터를 움직이고 대신 입력합니다. Mac에서는 화면 녹화와 손쉬운 사용 같은 권한이 필요하며 시스템 설정에서 허용합니다. 여기서 “로컬”은 에이전트 소프트웨어가 내 Mac에서 실행된다는 뜻이고, 에이전트가 묻는 모델은 내 Mac에서 돌 수도, 호스팅 서비스일 수도 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '이미 쓰는 코딩 에이전트용: {app:peekaboo}(Mac 전용) 또는 {app:cua}(백그라운드 조작, 개발자용). {app:deskdive}는 Apple 실리콘과 Intel 빌드가 있습니다.',
       '완성된 어시스턴트: {app:localdive}(음성·텍스트, 로컬 Ollama 모델), {app:cowork-os}(승인 프로필), {app:openskydive}(알파), {app:lobsterai}.',
       'Apple 실리콘의 macOS 26에서 기기 내 모델 내장: {app:vegaflow}.',
       '권한: 개발사가 가장 많이 언급하는 것은 화면 녹화와 손쉬운 사용입니다. 개발사 페이지에서 설치한 앱에만 허용하고, 먼저 여분 계정에서 시험하십시오.',
+      '내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: {app:voik}(비공개 소스, 7일 후 유료).',
       '브라우저 전용 에이전트, 일반 작업 에이전트, MCP 서버는 별도 목록이 있습니다. [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents), [Mac용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-mac), [Mac용 MCP 서버 목록](/power-local-llm/best-local-mcp-servers-for-mac)을 참고하십시오.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**승인 프로필과 Mac 앱의 백그라운드 조작이 있는 데스크톱 앱:** {app:cowork-os}. **말하거나 입력해 맡기는 알파 앱이며 클릭마다 묻는 설정이 있는 것:** {app:openskydive}.',
       '**Apple 실리콘의 macOS 26에서 기기 내 모델 내장:** {app:vegaflow}.',
       '**브라우저만:** [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)에 브라우저용 후보가 있으며, Chrome과 Edge용 무료 후보는 {app:nanobrowser}입니다.',
+      '**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** {app:voik}.',
       '**다른 작업이나 OS:** [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)이 모든 OS를 다루며, [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents)와 [Mac용 개인 비서](/power-local-llm/best-local-ai-personal-assistants-for-mac) 목록도 있습니다.',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**DeskDive는 MIT 또는 Apache-2.0 라이선스의 오픈소스 Rust 도구로, 모델이나 코딩 에이전트가 화면을 보고 macOS, Windows, Linux에서 마우스와 키보드를 쓰게 합니다.** [README](https://github.com/lymvista/DeskDive)는 Apple 실리콘과 Intel 압축 파일, 설치 스크립트, 화면 녹화와 손쉬운 사용 권한을 들고 Ollama를 백엔드로 적었습니다. 표준 모드에서는 위험한 단계가 로컬 확인 창에서 클릭할 때까지 기다리며, MCP 도구는 이를 승인할 수 없습니다.',
       skip: '서명된 앱을 원한다면 맞지 않습니다. README는 macOS 빌드가 아직 서명도 공증도 되지 않았다고 밝히며 체크섬을 확인하고 격리 속성을 직접 해제하라고 안내합니다. 모델이 포함되어 있지 않아 직접 연결해야 하고, README에 따르면 마우스를 움직이거나 키를 누르면 자동화가 일시 중지됩니다.',
     },
+    {
+      slug: 'voik',
+      role: '내 Ollama 모델이나 클라우드 키로 쓰는 음성 에이전트',
+      bestFor: '음성 제어, 내 모델이나 키',
+      why: '**Voik는 Apple silicon의 macOS 14 이상용 비공개 소스 음성 에이전트로, 요청하면 앱을 열고 클릭하고 입력합니다.** [웹사이트](https://voik.app/)에 따르면 Voik 요금제, 본인의 클라우드 키, 또는 Ollama 같은 호환 프로그램의 로컬 모델을 사용할 수 있고, 전송·삭제·게시 전에 묻도록 설계되었습니다.',
+      skip: '무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다.',
+    },
   ],
   table: {
-    title: '8가지 후보 비교',
+    title: '9가지 후보 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -146,11 +155,11 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Mac을 조작하는 로컬 AI 에이전트로 무엇이 좋습니까?', a: '누가 클릭하는지와 사용하는 Mac에 따라 다릅니다. Peekaboo는 이미 쓰는 코딩 에이전트에, localdive는 로컬 Ollama 모델 중심의 음성·텍스트 어시스턴트에, CoWork OS와 openSkydive는 데스크톱 앱에, Vegaflow는 모델을 내장한 macOS 26용 음성 에이전트에 맞고, DeskDive와 LobsterAI는 Intel 빌드를 제시합니다. 각각의 이유는 위의 후보에 적었습니다.' },
-      { q: '이 에이전트들에는 어떤 macOS 권한이 필요합니까?', a: 'Peekaboo, localdive, Cua Driver, DeskDive, openSkydive는 화면 녹화(Peekaboo의 가이드는 macOS 15 이상에서 화면 및 시스템 오디오 녹화라고 표기)와 손쉬운 사용을 듭니다. localdive는 음성용으로 마이크도 들고, Peekaboo는 백그라운드 키보드 입력용 선택 권한인 Event Synthesizing을 듭니다. Vegaflow 사이트와 CoWork OS의 README는 권한을 적지 않았으므로 첫 실행 안내를 읽고, 개발사 페이지에서 설치한 앱에만 각 권한을 허용하십시오.' },
+      { q: '이 에이전트들에는 어떤 macOS 권한이 필요합니까?', a: 'Peekaboo, localdive, Cua Driver, DeskDive, openSkydive는 화면 녹화(Peekaboo의 가이드는 macOS 15 이상에서 화면 및 시스템 오디오 녹화라고 표기)와 손쉬운 사용을 듭니다. localdive는 음성용으로 마이크도 들고, Peekaboo는 백그라운드 키보드 입력용 선택 권한인 Event Synthesizing을 듭니다. Vegaflow 사이트와 CoWork OS의 README는 권한을 적지 않았으므로 첫 실행 안내를 읽고, 개발사 페이지에서 설치한 앱에만 각 권한을 허용하십시오. Voik 웹사이트는 마이크, 음성 인식, 손쉬운 사용 권한을 명시합니다.' },
       { q: 'AI 에이전트가 내 Mac을 조작하게 두어도 안전합니까?', a: '앱, 부여한 권한, 설정에 따라 다르며 어떤 앱도 위험을 없애지 못합니다. 에이전트는 볼 수 있는 계정과 앱 안에서 행동할 수 있고 화면의 텍스트가 에이전트를 유도하려 할 수도 있습니다. 테스트 계정이나 별도 사용자를 쓰고, 작업에 필요한 권한만 부여하고, 승인 단계를 켜 두고, 대체할 수 없는 것은 백업하십시오. 이는 개발사 자체 문서에서 가져온 일반적인 주의 사항이며 보안 조언이 아니고, PromptQuorum은 어떤 후보의 동작도 테스트하지 않았습니다.' },
-      { q: '이 에이전트들은 Intel Mac에서 동작합니까?', a: '일부는 동작합니다. DeskDive는 Apple 실리콘과 Intel 압축 파일을 제시하고, LobsterAI의 README는 Apple 실리콘과 Intel의 macOS 13 이상을 제시하며, CoWork OS는 Mac 설치 프로그램이 Apple 실리콘용이고 Node.js 24에서 npm으로 설치하면 Intel Mac도 해당된다고 밝힙니다. openSkydive와 Vegaflow는 Apple 실리콘을 제시하고, 이 목록을 위해 읽은 Peekaboo와 Cua Driver 페이지는 칩을 적지 않았으므로 설치 전에 확인하십시오.' },
+      { q: '이 에이전트들은 Intel Mac에서 동작합니까?', a: '일부는 동작합니다. DeskDive는 Apple 실리콘과 Intel 압축 파일을 제시하고, LobsterAI의 README는 Apple 실리콘과 Intel의 macOS 13 이상을 제시하며, CoWork OS는 Mac 설치 프로그램이 Apple 실리콘용이고 Node.js 24에서 npm으로 설치하면 Intel Mac도 해당된다고 밝힙니다. openSkydive와 Vegaflow는 Apple 실리콘을 제시하고, 이 목록을 위해 읽은 Peekaboo와 Cua Driver 페이지는 칩을 적지 않았으므로 설치 전에 확인하십시오. Voik 웹사이트는 Apple silicon만 명시합니다.' },
       { q: 'Mac을 계속 쓰는 동안 에이전트가 백그라운드에서 작업할 수 있습니까?', a: '세 개발사가 설명합니다. Peekaboo는 대상 앱을 특정할 수 있을 때 백그라운드 입력을 쓴다고 하고, Cua Driver는 앱과 시스템이 지원하는 경우 백그라운드 전달로 포인터를 움직이거나 포커스를 가져가지 않고 작업한다고 하며, CoWork OS는 해당 앱을 쓰는 동안 일시 중지되는 macOS 백그라운드 앱 조작을 설명합니다. Cua의 문서에 따르면 일부 앱은 앞에 있을 때만 동작하며, 이 목록을 위해 읽은 다른 페이지는 백그라운드 모드를 설명하지 않습니다.' },
-      { q: '어느 것이 내 Mac의 모델로 실행됩니까?', a: 'localdive의 기본 프로필은 Ollama로 실행되고, openSkydive와 CoWork OS는 Ollama와 LM Studio를 지원하며, DeskDive는 Ollama를 백엔드로 적고, Peekaboo의 제공자 문서는 Ollama와 LM Studio를 들고, Cua에는 Ollama나 llama.cpp 가이드가 있으며, Vegaflow는 기기 내 모델을 내장합니다. LobsterAI의 README는 로컬 Ollama나 LM Studio 모델을 쓸 수 있다고 밝힙니다. 로컬 모델에는 충분한 메모리가 필요합니다. openSkydive의 README는 메모리가 허용하면 64k 컨텍스트 창을, Cua의 가이드는 최소 64K를 권하며, 호스팅 모델은 에이전트가 본 내용을 받습니다.' },
+      { q: '어느 것이 내 Mac의 모델로 실행됩니까?', a: 'localdive의 기본 프로필은 Ollama로 실행되고, openSkydive와 CoWork OS는 Ollama와 LM Studio를 지원하며, DeskDive는 Ollama를 백엔드로 적고, Peekaboo의 제공자 문서는 Ollama와 LM Studio를 들고, Cua에는 Ollama나 llama.cpp 가이드가 있으며, Vegaflow는 기기 내 모델을 내장합니다. LobsterAI의 README는 로컬 Ollama나 LM Studio 모델을 쓸 수 있다고 밝힙니다. 로컬 모델에는 충분한 메모리가 필요합니다. openSkydive의 README는 메모리가 허용하면 64k 컨텍스트 창을, Cua의 가이드는 최소 64K를 권하며, 호스팅 모델은 에이전트가 본 내용을 받습니다. Voik 웹사이트에 따르면 Ollama 또는 호환 프로그램을 통해 로컬 모델을 사용할 수 있습니다.' },
       { q: '컴퓨터 사용 에이전트와 브라우저 에이전트는 무엇이 다릅니까?', a: '브라우저 에이전트는 웹 페이지 안에서 동작하고, 컴퓨터 사용 에이전트는 어떤 앱에서든 화면, 포인터, 키보드를 쓰며, [Mac용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-mac)의 일반 에이전트는 파일, 셸, 연결된 계정을 통해 동작합니다. 많은 앱이 둘 이상을 합니다. LobsterAI에는 에이전트가 조작할 수 있는 내장 브라우저가 있고, Cua Driver는 네이티브 앱과 브라우저를 모두 다룹니다. 브라우저 전용 에이전트는 [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을 참고하십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기의 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],

@@ -127,7 +127,7 @@ export const copy: GuideCopy = {
       '[Lokale persönliche KI-Assistenten im Vergleich](/power-local-llm/local-ai-personal-assistants-compared): die Assistenten, die ein Gedächtnis als eine Funktion unter anderen führen.',
       '[Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich](/power-local-llm/local-llm-code-development-compared): der übergeordnete Vergleich von Coding-Assistenten, Agenten-Frameworks und Workflow-Werkzeugen.',
       '[Beste MCP-Server und Skills für lokale KI](/power-local-llm/best-local-mcp-servers): die Liste mit acht Empfehlungen samt Begründung für MCP-Server, darunter Gedächtnis-Server; dieser Vergleich hat keine Empfehlungen.',
-      '[Liste der lokalen KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste mit acht Empfehlungen samt Begründung für Agenten.',
+      '[Liste der lokalen KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste mit neun Empfehlungen samt Begründung für Agenten.',
       '[Beste lokale RAG-Werkzeuge](/local-llms/best-local-rag-tools): die Liste für die Dokumentensuche im lokalen Umfeld.',
       '[Ollama-MCP-Setup: Lokale Modelle mit Dateien, Datenbanken und APIs verbinden](/power-local-llm/local-ai-agents-with-mcp): eine Schritt-für-Schritt-Einrichtung für ein lokales Modell und MCP-Werkzeuge.',
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',

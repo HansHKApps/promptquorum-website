@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "timesheetme-review",
         "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
         "url": "/power-local-llm/timesheetme-review",
@@ -44,7 +52,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52,7 +60,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -68,21 +76,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-app-low-end-pc",
-        "title": "Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)",
-        "url": "/power-local-llm/best-local-ai-app-low-end-pc",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
     ],
-    "totalCount": 918,
+    "totalCount": 919,
     "capped": true
   },
   "llama.cpp": {
@@ -106,7 +106,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -192,7 +192,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -934,7 +934,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -950,7 +950,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1706,7 +1706,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -5596,7 +5596,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5824,7 +5824,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5832,7 +5832,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6275,6 +6275,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -6336,17 +6344,9 @@
         "url": "/power-local-llm/aigoodbye-review",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "basil-review",
-        "title": "Basil Needs iOS 26 and Caps Free Use at 60 Minutes a Month",
-        "url": "/power-local-llm/basil-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 574,
+    "totalCount": 579,
     "capped": true
   },
   "Piper TTS": {
@@ -9972,7 +9972,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12610,7 +12610,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12678,7 +12678,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12686,7 +12686,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14638,7 +14638,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14724,7 +14724,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14772,7 +14772,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -16884,7 +16884,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16892,7 +16892,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18494,7 +18494,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20065,6 +20065,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -20118,17 +20126,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 608,
+    "totalCount": 611,
     "capped": true
   },
   "Qdrant": {
@@ -23662,7 +23662,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26353,6 +26353,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-iphone",
         "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
@@ -26406,17 +26414,9 @@
         "url": "/power-local-llm/cursor-local-mode-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "izwi-review",
-        "title": "Izwi Review: Local Voice AI for TTS, STT, and Cloning",
-        "url": "/power-local-llm/izwi-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 18,
+    "totalCount": 19,
     "capped": true
   },
   "NoteGen": {
@@ -26780,7 +26780,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26788,7 +26788,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26796,7 +26796,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27128,7 +27128,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27166,7 +27166,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32238,7 +32238,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32254,7 +32254,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33910,7 +33910,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34417,6 +34417,76 @@
       }
     ],
     "totalCount": 5,
+    "capped": false
+  },
+  "Voik": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-windows",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
+        "url": "/power-local-llm/best-local-ai-agents-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
+        "url": "/power-local-llm/best-local-ai-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-computer-use-agents-for-mac",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
+        "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-computer-use-agents",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
+        "url": "/power-local-llm/best-local-computer-use-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-computer-use-agents-compared",
+        "title": "Local AI Computer-Use Agents Compared: Kinds, Platforms and Approvals",
+        "url": "/power-local-llm/local-ai-computer-use-agents-compared",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 8,
     "capped": false
   },
   "Prokoll": {
@@ -35476,7 +35546,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37414,7 +37484,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -37474,7 +37544,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38280,7 +38350,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38288,7 +38358,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41822,7 +41892,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41830,7 +41900,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42306,7 +42376,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42438,7 +42508,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43516,7 +43586,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43524,7 +43594,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44830,7 +44900,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -46240,7 +46310,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47926,7 +47996,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47934,7 +48004,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47950,7 +48020,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48108,7 +48178,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48116,7 +48186,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49428,7 +49498,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50102,7 +50172,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50110,7 +50180,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50452,7 +50522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -50889,6 +50959,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -50942,17 +51020,9 @@
         "url": "/power-local-llm/ghosty-notes-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "greencube-review",
-        "title": "GreenCube Review: Free Offline AI for Windows and Linux",
-        "url": "/power-local-llm/greencube-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1074,
+    "totalCount": 1075,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -53392,7 +53462,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53424,7 +53494,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -53446,7 +53516,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53560,7 +53630,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53660,7 +53730,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"

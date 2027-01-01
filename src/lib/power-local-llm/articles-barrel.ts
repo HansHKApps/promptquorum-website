@@ -920,6 +920,7 @@ import { article as a_compunity_review } from './articles/compunity-review'
 import { article as a_dictaflow_review } from './articles/dictaflow-review'
 import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review'
+import { article as a_voik_review } from './articles/voik-review'
 import { article as a_prokoll_review } from './articles/prokoll-review'
 import { article as a_akatheon_review } from './articles/akatheon-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
@@ -2442,6 +2443,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'dictaflow-review': a_dictaflow_review,
   'heynixi-review': a_heynixi_review,
   'ghosty-notes-review': a_ghosty_notes_review,
+  'voik-review': a_voik_review,
   'prokoll-review': a_prokoll_review,
   'akatheon-review': a_akatheon_review,
   'timesheetme-review': a_timesheetme_review,

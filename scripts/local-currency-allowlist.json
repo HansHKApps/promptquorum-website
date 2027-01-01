@@ -336,6 +336,10 @@
     "src/lib/power-local-llm/articles/akatheon-review.ts": {
       "reason": "All US-dollar prices ($1 first week, Pro $14.99/$24.99 monthly, $119.88/$239.88 yearly) are Akatheon subscription prices published by the vendor in USD, not shop or retail prices.",
       "date": "2027-01-01"
+    },
+    "src/lib/power-local-llm/articles/voik-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices of Voik ($9, $29, $49, $99 a month, stated in US dollars on voik.app); no hardware or retail prices.",
+      "date": "2027-01-01"
     }
   }
 }

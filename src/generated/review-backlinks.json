@@ -2633,7 +2633,8 @@
   "localdive": [
     "peekaboo",
     "usecomputer",
-    "vegaflow"
+    "vegaflow",
+    "voik"
   ],
   "localghost": [
     "nekoni",
@@ -4978,6 +4979,9 @@
   ],
   "vapourkit": [
     "crisp-video"
+  ],
+  "vegaflow": [
+    "voik"
   ],
   "vibe-research": [
     "daily-stock-analysis",
