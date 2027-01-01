@@ -28,6 +28,8 @@ const blocked = new Set()
 for (const p of JSON.parse(fs.readFileSync('docs/tests/protected-pages.json', 'utf8')).pages) blocked.add(p.path)
 for (const p of JSON.parse(fs.readFileSync('src/data/seo-holdout.json', 'utf8')).pairs) blocked.add(p.hold)
 for (const m of fs.readFileSync('docs/tests/name-search-titles.md', 'utf8').matchAll(/\/?(?:power-local-llm\/)?([a-z0-9-]+-review)\b/g)) blocked.add(`/power-local-llm/${m[1]}`)
+// Redirected paths never render, so links placed on them would be invisible.
+for (const m of fs.readFileSync('next.config.ts', 'utf8').matchAll(/(?:\[\s*|source:\s*)['"](\/power-local-llm\/[a-z0-9-]+)['"]/g)) blocked.add(m[1])
 const targetSet = new Set(targets.map((t) => t.slug))
 const sources = []
 for (const f of fs.readdirSync(`${L}/articles`)) {

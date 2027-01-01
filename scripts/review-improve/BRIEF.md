@@ -24,14 +24,14 @@ D. Disclaimers: say "not hands-on tested" once per page per locale (one callout/
    notes, bullets, verdict, FAQ. Keep factual warnings (security, privacy, licence, maintenance) with their source.
 E. Pictures: if the page has heroImage or other images that are outdated or show something false, remove them (all 9 locales).
    Never create a picture.
-F. Page date: title/meta/disclaimer/wording changes do not move dateModified. If you add new content sections, that is a real
-   update: run `npm run check:claims -- init <file>`, verify every listed line, fill the claim file, then set dateModified
-   '2027-01-01' (and schema dateModified). If you cannot finish the claim check, keep the old date and say so.
+F. Page date: do NOT change dateModified or schema dateModified, and do not create claim files. Verify every statement you add at
+   a source read now; correct any existing statement you find false (all 9 locales).
 G. App facts also shown on the directory tile (src/lib/power-local-llm/apps/<slug>.ts): if you find one false, fix it there too.
 
 Gates per page (answer one line each in the report; "not run" + reason is allowed, never claim an unrun step):
 1 read whole EN block  2 originalSource + nugget  3 facts read at source  4 9 locales, geo-translation applied
-5 `npm run check:page-updater` output line for your files  6 `node scripts/validate-local-currency.mjs <file> --strict`
+5 `node scripts/status-sweep.mjs <file>` shows 0 fail (the site-wide command has unrelated open items; do not fix other files)
+6 `node scripts/validate-local-currency.mjs <file> --strict` and `npm run validate-meta-budgets:changed` (your files only)
 7 risk-checker skill executed on the file (Skill tool), paste its gate line  8 H1 reader test
 Step 0.5 competitor gap: only where the page has queries at position 4-15 with 50+ impressions; otherwise 'not_run'.
 
@@ -45,3 +45,12 @@ section or answer that serves a top query.
 
 ## Working pace
 Finish one page completely (edit, checks, risk-checker) before opening the next. Write your report block after each page.
+
+## How to edit (saves tokens: never retype what does not change)
+Use scripts/review-improve/apply.ts (usage at the top of that file):
+  npx -y tsx@4.21.0 scripts/review-improve/apply.ts <slug> --dump en        # read one locale
+  npx -y tsx@4.21.0 scripts/review-improve/apply.ts <slug> <patch-dir>      # apply <patch-dir>/<lang>.json
+Write patch dirs under /private/tmp/claude-501/s/338733481640/scratchpad/patch/<slug>/. Dump the other locales only as far as you
+need them. The pilot page (whispering-review) shows the target shape: sections setup, hardware, localModels, usage,
+commonMistakes, vsAlternatives; one "not hands-on tested" note in tldr.callouts. Do not copy its wording.
+Do not run git commands and do not edit shared files other than your own pages' tiles.
