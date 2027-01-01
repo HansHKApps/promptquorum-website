@@ -1,12 +1,13 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect, useMemo, useState, type FormEvent } from 'react'
+import { Fragment, useEffect, useMemo, useState, type FormEvent } from 'react'
 import type { Language } from '@/lib/blog/blogContent'
-import type { ToolRecord } from '@/lib/power-local-llm/apps/types'
+import type { ToolRecord, UseCaseKey } from '@/lib/power-local-llm/apps/types'
+import { resolveMatches } from '@/lib/power-local-llm/alternatives/resolve'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import { matchCloudApp, SUPPORTED_APPS, type MatchResult } from '@/lib/power-local-llm/alternatives/match'
-import type { CloudAppCategory, LocalMatch, MatchTier } from '@/lib/power-local-llm/alternatives/types'
+import type { CloudAppCategory, MatchTier } from '@/lib/power-local-llm/alternatives/types'
 import { t, type DirUi } from './directory-ui-client'
 import { featureReviewUrl } from './reviewLinks'
 
@@ -16,25 +17,23 @@ interface Props {
   ui: DirUi
   /** Opens the existing ToolDrawer for a slug (pass setOpenSlug). */
   onOpenTool: (slug: string) => void
-  /** Applies the existing want-filter for a category ('image' or 'audio'). */
-  onBrowseApps: (want: 'image' | 'audio') => void
+  /** Applies the existing want-filter for a category. */
+  onBrowseApps: (want: UseCaseKey) => void
 }
 
 const STORAGE_KEY = 'pq_alt_lookup_open'
-const WANT_FOR: Record<CloudAppCategory, 'image' | 'audio'> = { image: 'image', voice: 'audio' }
-
-const TIER_ORDER: readonly MatchTier[] = ['closest', 'similar', 'partial']
-const COLLAPSED_COUNT = 8
-
-const TIER_RANK: Record<MatchTier, number> = { closest: 0, similar: 1, partial: 2 }
-
-/** Matches ordered closest → similar → partial, keeping the data's own order within a tier. */
-function rankedMatches(matches: readonly LocalMatch[]): LocalMatch[] {
-  return matches
-    .map((m, i) => ({ m, i }))
-    .sort((a, b) => TIER_RANK[a.m.tier] - TIER_RANK[b.m.tier] || a.i - b.i)
-    .map(({ m }) => m)
+const WANT_FOR: Record<CloudAppCategory, UseCaseKey> = {
+  chat: 'chat', voice: 'audio', image: 'image', media: 'image', code: 'code', research: 'docs', writing: 'docs', automation: 'agent',
 }
+
+const GROUP_ORDER: readonly CloudAppCategory[] = ['chat', 'voice', 'image', 'media', 'code', 'research', 'writing', 'automation']
+const GROUP_LABEL = {
+  chat: 'altSectionChat', voice: 'altSectionVoice', image: 'altSectionImage', media: 'altSectionMedia',
+  code: 'altSectionCode', research: 'altSectionResearch', writing: 'altSectionWriting', automation: 'altSectionAutomation',
+} as const
+const SIDEBAR_APPS = GROUP_ORDER.flatMap((g) => SUPPORTED_APPS.filter((a) => a.category === g))
+
+const COLLAPSED_COUNT = 8
 
 function hardwareText(tool: ToolRecord, variesLabel: string): string | null {
   const h = tool.hardware
@@ -51,11 +50,11 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
   const [query, setQuery] = useState('')
   const [submitted, setSubmitted] = useState('')
   const [miss, setMiss] = useState(false)
-  const [selectedId, setSelectedId] = useState<string>(SUPPORTED_APPS[0]?.id ?? '')
+  const [selectedId, setSelectedId] = useState<string>(SIDEBAR_APPS[0]?.id ?? '')
   const [expanded, setExpanded] = useState(false)
   const [open, setOpen] = useState(true)
-  const bySlug = useMemo(() => new Map(apps.map((a) => [a.slug, a])), [apps])
-  const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SUPPORTED_APPS[0]
+  const lists = useMemo(() => new Map(SUPPORTED_APPS.map((c) => [c.id, resolveMatches(c, apps)])), [apps])
+  const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SIDEBAR_APPS[0]
 
   // Per-viewer convenience only: remember a collapsed panel. Storage may be unavailable, so it never gates rendering.
   useEffect(() => {
@@ -122,7 +121,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
     partial: t('altTierPartial', ui),
   }
 
-  const ranked = selected ? rankedMatches(selected.localMatches).filter((m) => bySlug.has(m.slug)) : []
+  const ranked = (selected && lists.get(selected.id)) || []
   const visible = expanded ? ranked : ranked.slice(0, COLLAPSED_COUNT)
 
   return (
@@ -200,11 +199,16 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
               aria-label={t('altReplaceTitle', ui)}
               className="flex gap-1 overflow-x-auto border-b border-slate-200 bg-slate-50 p-2 md:w-64 md:shrink-0 md:flex-col md:overflow-y-auto md:border-b-0 md:border-e md:max-h-[34rem]"
             >
-              {SUPPORTED_APPS.map((app) => {
+              {SIDEBAR_APPS.map((app, index) => {
                 const active = app.id === selected.id
                 return (
+                  <Fragment key={app.id}>
+                  {app.category !== SIDEBAR_APPS[index - 1]?.category && (
+                    <p role="presentation" className="hidden px-3 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wide text-slate-500 md:block">
+                      {t(GROUP_LABEL[app.category], ui)}
+                    </p>
+                  )}
                   <button
-                    key={app.id}
                     type="button"
                     role="tab"
                     id={`alt-tab-${app.id}`}
@@ -218,7 +222,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                     <span
                       aria-hidden="true"
                       className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] text-sm font-bold ${
-                        app.category === 'image' ? 'bg-hub-orchid-tint text-hub-orchid-ink' : 'bg-hub-rose-tint text-hub-rose-ink'
+                        app.category === 'image' || app.category === 'media' ? 'bg-hub-orchid-tint text-hub-orchid-ink' : 'bg-hub-rose-tint text-hub-rose-ink'
                       }`}
                     >
                       {app.name.charAt(0).toUpperCase()}
@@ -226,17 +230,18 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                     <span className="min-w-0">
                       <span className="block truncate text-sm font-semibold text-slate-900">{app.name}</span>
                       <span className="block whitespace-nowrap text-xs text-slate-500">
-                        {t('altCountAlternatives', ui, { count: app.localMatches.length })}
+                        {t('altCountAlternatives', ui, { count: lists.get(app.id)?.length ?? 0 })}
                       </span>
                     </span>
                   </button>
+                  </Fragment>
                 )
               })}
             </div>
 
             <div role="tabpanel" id="alt-panel" aria-labelledby={`alt-tab-${selected.id}`} className="min-w-0 flex-1 p-4 sm:p-6">
               <h3 className="text-lg font-bold text-slate-900">{t('altAppAlternatives', ui, { name: selected.name })}</h3>
-              <p className="mt-1 text-sm text-slate-600">{selected.summary}</p>
+              <p className="mt-1 text-sm text-slate-600">{selected.summary[lang] ?? selected.summary.en}</p>
 
               {ranked.length === 0 && (
                 <p className="mt-4 text-sm font-medium text-slate-800">{t('altNoLocal', ui)}</p>
@@ -245,12 +250,11 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
               {ranked.length > 0 && (
                 <ol className="mt-4 grid grid-cols-1 gap-x-8 md:grid-cols-2">
                   {visible.map((m, idx) => {
-                    const tool = bySlug.get(m.slug)
-                    if (!tool) return null
+                    const tool = m.tool
                     const hw = hardwareText(tool, t('altHwVaries', ui))
                     const review = featureReviewUrl(tool.slug, lang)
                     return (
-                      <li key={m.slug} className="flex gap-3 border-b border-slate-200 py-3">
+                      <li key={tool.slug} className="flex gap-3 border-b border-slate-200 py-3">
                         <span
                           aria-hidden="true"
                           className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-hub-violet-tint text-sm font-bold text-hub-violet-ink"
@@ -270,10 +274,13 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                           </div>
                           <p className="mt-0.5 line-clamp-2 text-xs text-slate-600">{tool.tagline[lang] ?? tool.tagline.en}</p>
                           <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
-                            <span className="rounded-full border border-slate-200 px-1.5 py-0.5 font-semibold">{tierLabel[m.tier]}</span>
+                            {m.tier && <span className="rounded-full border border-slate-200 px-1.5 py-0.5 font-semibold">{tierLabel[m.tier]}</span>}
+                            {tool.locality === 'hybrid' && (
+                              <span className="rounded-full border border-slate-200 px-1.5 py-0.5 font-semibold">{t('localityHybridShort', ui)}</span>
+                            )}
                             <span>{tool.license}{tool.price !== 'TODO' ? ` · ${tool.price}` : ''}</span>
                             {hw && <span>{t('altHw', ui)}: {hw}</span>}
-                            {m.confidence === 'assumption' && (
+                            {m.uncertain && (
                               <span className="rounded-full border border-slate-300 px-1.5 py-0.5 font-semibold uppercase">
                                 {t('altAssumption', ui)}
                               </span>
@@ -284,7 +291,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                               </Link>
                             )}
                           </div>
-                          <p className="mt-1 text-[11px] text-slate-500">{m.basis}</p>
+                          {m.note && <p className="mt-1 text-[11px] text-slate-500">{m.note[lang] ?? m.note.en}</p>}
                         </div>
                       </li>
                     )
@@ -305,7 +312,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                 </button>
               )}
 
-              {selected.gapNote && <p className="mt-4 rounded-[10px] bg-slate-50 p-3 text-sm text-slate-700">{selected.gapNote}</p>}
+              {selected.gapNote && <p className="mt-4 rounded-[10px] bg-slate-50 p-3 text-sm text-slate-700">{selected.gapNote[lang] ?? selected.gapNote.en}</p>}
 
               <p className="mt-4 text-xs text-slate-500">
                 {t('altVerifiedOn', ui, { date: formatDisplayDate(selected.verifiedAt, lang) })} · {t('altSources', ui)}:{' '}
@@ -320,9 +327,10 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                   </span>
                 ))}
               </p>
+              <p className="mt-1 text-xs text-slate-500">{t('altAutoNote', ui)}</p>
               <p className="mt-1 text-xs text-slate-500">{t('altDisclaimer', ui)}</p>
               <button type="button" onClick={() => onBrowseApps(WANT_FOR[selected.category])} className="mt-3 text-sm font-semibold text-hub-violet-ink underline">
-                {t(selected.category === 'image' ? 'altBrowseImage' : 'altBrowseAudio', ui)}
+                {t('altBrowseArea', ui)}
               </button>
             </div>
           </div>

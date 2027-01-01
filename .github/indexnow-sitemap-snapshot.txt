@@ -1545,6 +1545,7 @@ https://www.promptquorum.com/power-local-llm/synthadoc-review
 https://www.promptquorum.com/power-local-llm/t3-code-review
 https://www.promptquorum.com/power-local-llm/tabby-review
 https://www.promptquorum.com/power-local-llm/tabpilot-review
+https://www.promptquorum.com/power-local-llm/tabroost-review
 https://www.promptquorum.com/power-local-llm/talat-review
 https://www.promptquorum.com/power-local-llm/tale-review
 https://www.promptquorum.com/power-local-llm/talk-dat-review
@@ -1613,6 +1614,7 @@ https://www.promptquorum.com/power-local-llm/typingmind-review
 https://www.promptquorum.com/power-local-llm/ultimate-vocal-remover-review
 https://www.promptquorum.com/power-local-llm/ultrajournal-review
 https://www.promptquorum.com/power-local-llm/unbagrnd-review
+https://www.promptquorum.com/power-local-llm/uncensored-ai-writing-cloud
 https://www.promptquorum.com/power-local-llm/uncensored-llm-models
 https://www.promptquorum.com/power-local-llm/uncensored-local-llm-creative-writing-ethics
 https://www.promptquorum.com/power-local-llm/uniquechat-review

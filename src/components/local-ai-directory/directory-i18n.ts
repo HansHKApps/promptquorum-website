@@ -794,15 +794,7 @@ const DIR_UI = {
     es: 'Función de prueba', pt: 'Recurso de teste', ar: 'ميزة تجريبية', ko: '테스트 기능',
   },
   altScopeNotice: {
-    en: "Test feature, image generation and voice/audio only. This lookup currently covers {count} online apps; any other app returns no result. Search terms are saved anonymously (text only, no IP address) so we can decide what to map next.",
-    de: "Testfunktion, nur Bildgenerierung und Sprache/Audio. Die Suche deckt derzeit {count} Online-Apps ab; jede andere App liefert kein Ergebnis. Suchbegriffe werden anonym gespeichert (nur Text, keine IP-Adresse), damit wir entscheiden können, was wir als Nächstes erfassen.",
-    fr: "Fonction de test, génération d’images et voix/audio uniquement. Cette recherche couvre actuellement {count} applications en ligne ; toute autre application ne renvoie aucun résultat. Les termes recherchés sont enregistrés de façon anonyme (texte uniquement, sans adresse IP) pour décider de la suite à couvrir.",
-    ja: "テスト機能（画像生成と音声・オーディオのみ）。現在この検索が対象とするオンラインアプリは{count}件で、それ以外のアプリでは結果が表示されません。次に対応するアプリを決めるため、検索語は匿名で保存されます（テキストのみ、IPアドレスなし）。",
-    zh: "测试功能，仅限图像生成和语音/音频。目前此查询涵盖 {count} 个在线应用，其他应用不会返回结果。搜索词会匿名保存（仅文本，不含 IP 地址），用于决定下一步收录哪些应用。",
-    es: "Función de prueba, solo generación de imágenes y voz/audio. Esta búsqueda cubre actualmente {count} aplicaciones en línea; cualquier otra aplicación no devuelve resultados. Los términos de búsqueda se guardan de forma anónima (solo texto, sin dirección IP) para decidir qué añadir después.",
-    pt: "Recurso de teste, somente geração de imagens e voz/áudio. Esta busca cobre atualmente {count} apps online; qualquer outro app não retorna resultado. Os termos pesquisados são salvos de forma anônima (somente texto, sem endereço IP) para decidirmos o que mapear a seguir.",
-    ar: "ميزة تجريبية، لتوليد الصور والصوت فقط. يغطي هذا البحث حاليًا {count} من التطبيقات عبر الإنترنت، وأي تطبيق آخر لا يعرض نتيجة. تُحفظ مصطلحات البحث دون كشف الهوية (نص فقط، بدون عنوان IP) لنقرر ما سنضيفه لاحقًا.",
-    ko: "테스트 기능으로, 이미지 생성과 음성/오디오만 지원합니다. 현재 온라인 앱 {count}개를 다루며, 그 외의 앱은 결과가 나오지 않습니다. 다음에 추가할 대상을 정하기 위해 검색어는 익명으로 저장됩니다(텍스트만, IP 주소 없음).",
+    en: 'Test feature. This lookup currently covers {count} online apps; any other app returns no result. Search terms are saved anonymously (text only, no IP address) so we can decide what to map next.', de: 'Testfunktion. Die Suche deckt derzeit {count} Online-Apps ab; jede andere App liefert kein Ergebnis. Suchbegriffe werden anonym gespeichert (nur Text, keine IP-Adresse), damit wir entscheiden können, was wir als Nächstes erfassen.', fr: 'Fonction de test. Cette recherche couvre actuellement {count} applications en ligne ; toute autre application ne renvoie aucun résultat. Les termes recherchés sont enregistrés de façon anonyme (texte uniquement, sans adresse IP) pour décider de la suite à couvrir.', ja: 'テスト機能です。現在この検索が対象とするオンラインアプリは{count}件で、それ以外のアプリでは結果が表示されません。次に対応するアプリを決めるため、検索語は匿名で保存されます（テキストのみ、IPアドレスなし）。', zh: '测试功能。目前此查询涵盖 {count} 个在线应用，其他应用不会返回结果。搜索词会匿名保存（仅文本，不含 IP 地址），用于决定下一步收录哪些应用。', es: 'Función de prueba. Esta búsqueda cubre actualmente {count} aplicaciones en línea; cualquier otra no devuelve resultados. Los términos de búsqueda se guardan de forma anónima (solo texto, sin dirección IP) para decidir qué añadir después.', pt: 'Recurso de teste. Esta busca cobre atualmente {count} apps online; qualquer outro app não retorna resultado. Os termos pesquisados são salvos de forma anônima (somente texto, sem endereço IP) para decidirmos o que mapear a seguir.', ar: 'ميزة تجريبية. يغطي هذا البحث حاليًا {count} من التطبيقات عبر الإنترنت، وأي تطبيق آخر لا يعرض نتيجة. تُحفظ مصطلحات البحث دون كشف الهوية (نص فقط، بدون عنوان IP) لنقرر ما سنضيفه لاحقًا.', ko: '테스트 기능입니다. 현재 온라인 앱 {count}개를 다루며, 그 외의 앱은 결과가 나오지 않습니다. 다음에 추가할 대상을 정하기 위해 검색어는 익명으로 저장됩니다(텍스트만, IP 주소 없음).',
   },
   altInputLabel: {
     en: 'Online app name', de: 'Name der Online-App', fr: 'Nom de l’application en ligne', ja: 'オンラインアプリ名', zh: '在线应用名称',
@@ -860,15 +852,7 @@ const DIR_UI = {
     pt: 'Ainda não há mapeamento para "{query}"', ar: 'لا يوجد ربط لـ "{query}" بعد', ko: '"{query}"에 대한 매핑이 아직 없습니다',
   },
   altMissBody: {
-    en: "This test covers image generation and voice/audio only. Your search was saved anonymously so we can prioritise what to add next.",
-    de: "Dieser Test deckt nur Bildgenerierung und Sprache/Audio ab. Deine Suche wurde anonym gespeichert, damit wir priorisieren können, was als Nächstes hinzukommt.",
-    fr: "Ce test ne couvre que la génération d’images et la voix/audio. Votre recherche a été enregistrée de façon anonyme pour prioriser les prochains ajouts.",
-    ja: "このテストは画像生成と音声・オーディオのみが対象です。次に追加する内容の優先順位付けのため、検索内容は匿名で保存されました。",
-    zh: "此测试仅涵盖图像生成和语音/音频。您的搜索已匿名保存，以便我们确定下一步优先添加的内容。",
-    es: "Esta prueba solo cubre la generación de imágenes y voz/audio. Tu búsqueda se guardó de forma anónima para priorizar lo que añadiremos después.",
-    pt: "Este teste cobre apenas geração de imagens e voz/áudio. Sua busca foi salva de forma anônima para priorizarmos o que adicionar a seguir.",
-    ar: "يقتصر هذا الاختبار على توليد الصور والصوت. حُفظ بحثك دون كشف الهوية لنحدد أولويات ما سنضيفه لاحقًا.",
-    ko: "이 테스트는 이미지 생성과 음성/오디오만 다룹니다. 다음에 추가할 항목의 우선순위를 정하기 위해 검색어가 익명으로 저장되었습니다.",
+    en: 'This app is not covered yet. Your search was saved anonymously so we can prioritise what to add next.', de: 'Diese App ist noch nicht erfasst. Deine Suche wurde anonym gespeichert, damit wir priorisieren können, was als Nächstes hinzukommt.', fr: 'Cette application n’est pas encore couverte. Votre recherche a été enregistrée de façon anonyme pour prioriser les prochains ajouts.', ja: 'このアプリはまだ対象外です。次に追加する内容の優先順位付けのため、検索内容は匿名で保存されました。', zh: '尚未收录该应用。您的搜索已匿名保存，以便我们确定下一步优先添加的内容。', es: 'Esta app aún no está cubierta. Tu búsqueda se guardó de forma anónima para priorizar lo que añadiremos después.', pt: 'Este app ainda não está coberto. Sua busca foi salva de forma anônima para priorizarmos o que adicionar a seguir.', ar: 'هذا التطبيق غير مشمول بعد. حُفظ بحثك دون كشف الهوية لنحدد أولويات ما سنضيفه لاحقًا.', ko: '아직 다루지 않는 앱입니다. 다음에 추가할 항목의 우선순위를 정하기 위해 검색어가 익명으로 저장되었습니다.',
   },
   altBrowseImage: {
     en: 'Browse all image generation apps', de: 'Alle Apps zur Bildgenerierung ansehen', fr: 'Parcourir toutes les applications de génération d’images',
@@ -888,16 +872,54 @@ const DIR_UI = {
   altSources: {
     en: 'Sources', de: 'Quellen', fr: 'Sources', ja: '出典', zh: '来源', es: 'Fuentes', pt: 'Fontes', ar: 'المصادر', ko: '출처',
   },
+  altAutoNote: {
+    en: 'Apps with a closeness label were assigned by an editor. The others are included automatically from their directory category and features. Neither means we tested them.',
+    de: 'Apps mit Nähe-Kennzeichnung wurden redaktionell zugeordnet. Die übrigen werden automatisch anhand ihrer Kategorie und Funktionen im Verzeichnis aufgenommen. Beides bedeutet nicht, dass wir sie getestet haben.',
+    fr: 'Les applications portant une indication de proximité ont été classées par la rédaction. Les autres sont ajoutées automatiquement selon leur catégorie et leurs fonctions. Dans les deux cas, cela ne signifie pas que nous les avons testées.',
+    ja: '近さのラベルは編集部が付けたものです。その他はディレクトリのカテゴリーと機能に基づいて自動的に掲載しています。いずれも当サイトで動作検証したことを意味しません。',
+    zh: '带接近程度标签的应用由编辑归类，其余应用根据目录类别和功能自动收录。两者都不代表我们测试过这些应用。',
+    es: 'Las apps con etiqueta de cercanía las clasificó la redacción. Las demás se incluyen automáticamente según su categoría y funciones. En ningún caso significa que las hayamos probado.',
+    pt: 'Os apps com indicação de proximidade foram classificados pela redação. Os demais entram automaticamente pela categoria e pelos recursos. Em nenhum caso significa que os testamos.',
+    ar: 'صنّف المحررون التطبيقات التي تحمل وسم القرب، وتُدرج الباقية تلقائيًا حسب فئتها وميزاتها. ولا يعني أيٌّ من ذلك أننا اختبرناها.',
+    ko: '근접도 표시는 편집자가 지정한 것이며, 나머지는 디렉터리의 카테고리와 기능에 따라 자동으로 포함됩니다. 어느 쪽도 직접 테스트했다는 뜻은 아닙니다.',
+  },
+  altSectionChat: {
+    en: 'Chat', de: 'Chat', fr: 'Chat', ja: 'チャット', zh: '聊天', es: 'Chat', pt: 'Chat', ar: 'الدردشة', ko: '채팅',
+  },
+  altSectionVoice: {
+    en: 'Voice and audio', de: 'Sprache und Audio', fr: 'Voix et audio', ja: '音声', zh: '语音与音频', es: 'Voz y audio', pt: 'Voz e áudio', ar: 'الصوت', ko: '음성·오디오',
+  },
+  altSectionImage: {
+    en: 'Images', de: 'Bilder', fr: 'Images', ja: '画像', zh: '图像', es: 'Imágenes', pt: 'Imagens', ar: 'الصور', ko: '이미지',
+  },
+  altSectionMedia: {
+    en: 'Photos, video and music', de: 'Fotos, Video und Musik', fr: 'Photos, vidéo et musique', ja: '写真・動画・音楽', zh: '照片、视频和音乐', es: 'Fotos, vídeo y música', pt: 'Fotos, vídeo e música', ar: 'الصور والفيديو والموسيقى', ko: '사진·영상·음악',
+  },
+  altSectionCode: {
+    en: 'Coding', de: 'Programmieren', fr: 'Code', ja: 'コーディング', zh: '编程', es: 'Programación', pt: 'Programação', ar: 'البرمجة', ko: '코딩',
+  },
+  altSectionResearch: {
+    en: 'Search and research', de: 'Suche und Recherche', fr: 'Recherche', ja: '検索・調査', zh: '搜索与研究', es: 'Búsqueda e investigación', pt: 'Busca e pesquisa', ar: 'البحث', ko: '검색·리서치',
+  },
+  altSectionWriting: {
+    en: 'Writing and work', de: 'Schreiben und Arbeiten', fr: 'Rédaction et travail', ja: '文章・業務', zh: '写作与办公', es: 'Escritura y trabajo', pt: 'Escrita e trabalho', ar: 'الكتابة والعمل', ko: '글쓰기·업무',
+  },
+  altSectionAutomation: {
+    en: 'Automation and cameras', de: 'Automatisierung und Kameras', fr: 'Automatisation et caméras', ja: '自動化・カメラ', zh: '自动化与摄像头', es: 'Automatización y cámaras', pt: 'Automação e câmeras', ar: 'الأتمتة والكاميرات', ko: '자동화·카메라',
+  },
+  altBrowseArea: {
+    en: 'Browse more apps in this area', de: 'Weitere Apps aus diesem Bereich ansehen', fr: 'Parcourir d’autres applications de ce domaine', ja: 'この分野のアプリをもっと見る', zh: '浏览该领域的更多应用', es: 'Ver más apps de esta área', pt: 'Ver mais apps desta área', ar: 'تصفّح المزيد من تطبيقات هذا المجال', ko: '이 분야의 앱 더 보기',
+  },
   altDisclaimer: {
-    en: "Closeness reflects tool type and workflow, not output quality. Image or audio results depend on the model you load and your hardware. Data may be outdated; report corrections.",
-    de: "Die Nähe beschreibt Werkzeugtyp und Workflow, nicht die Ergebnisqualität. Bild- oder Audioergebnisse hängen vom geladenen Modell und deiner Hardware ab. Daten können veraltet sein; Korrekturen bitte melden.",
-    fr: "La proximité reflète le type d’outil et le flux de travail, pas la qualité du résultat. Les résultats image ou audio dépendent du modèle chargé et de votre matériel. Les données peuvent être obsolètes ; signalez les corrections.",
-    ja: "近さはツールの種類とワークフローを示すもので、出力品質を示すものではありません。画像や音声の結果は読み込むモデルとお使いのハードウェアに依存します。情報が古い場合があります。修正があればお知らせください。",
-    zh: "接近程度反映的是工具类型和工作流程，而非输出质量。图像或音频结果取决于您加载的模型和硬件。数据可能已过时，欢迎反馈更正。",
-    es: "La cercanía refleja el tipo de herramienta y el flujo de trabajo, no la calidad del resultado. Los resultados de imagen o audio dependen del modelo que cargues y de tu hardware. Los datos pueden estar desactualizados; comunica las correcciones.",
-    pt: "A proximidade reflete o tipo de ferramenta e o fluxo de trabalho, não a qualidade do resultado. Resultados de imagem ou áudio dependem do modelo que você carrega e do seu hardware. Os dados podem estar desatualizados; informe correções.",
-    ar: "يعكس القرب نوع الأداة وسير العمل، لا جودة المخرجات. تعتمد نتائج الصور أو الصوت على النموذج الذي تحمّله وعلى جهازك. قد تكون البيانات قديمة؛ يُرجى الإبلاغ عن التصحيحات.",
-    ko: "근접도는 도구 유형과 워크플로를 나타내며 출력 품질을 뜻하지 않습니다. 이미지·오디오 결과물은 불러오는 모델과 하드웨어에 따라 달라집니다. 데이터가 오래되었을 수 있으니 수정 사항을 알려 주세요.",
+    en: "Closeness reflects tool type and workflow, not output quality. Results depend on the model you load and your hardware. Data may be outdated; report corrections.",
+    de: "Die Nähe beschreibt Werkzeugtyp und Workflow, nicht die Ergebnisqualität. Die Ergebnisse hängen vom geladenen Modell und deiner Hardware ab. Daten können veraltet sein; Korrekturen bitte melden.",
+    fr: "La proximité reflète le type d’outil et le flux de travail, pas la qualité du résultat. Les résultats dépendent du modèle chargé et de votre matériel. Les données peuvent être obsolètes ; signalez les corrections.",
+    ja: "近さはツールの種類とワークフローを示すもので、出力品質を示すものではありません。結果は読み込むモデルとお使いのハードウェアに依存します。情報が古い場合があります。修正があればお知らせください。",
+    zh: "接近程度反映的是工具类型和工作流程，而非输出质量。结果取决于您加载的模型和硬件。数据可能已过时，欢迎反馈更正。",
+    es: "La cercanía refleja el tipo de herramienta y el flujo de trabajo, no la calidad del resultado. Los resultados dependen del modelo que cargues y de tu hardware. Los datos pueden estar desactualizados; comunica las correcciones.",
+    pt: "A proximidade reflete o tipo de ferramenta e o fluxo de trabalho, não a qualidade do resultado. Os resultados dependem do modelo que você carrega e do seu hardware. Os dados podem estar desatualizados; informe correções.",
+    ar: "يعكس القرب نوع الأداة وسير العمل، لا جودة المخرجات. تعتمد النتائج على النموذج الذي تحمّله وعلى جهازك. قد تكون البيانات قديمة؛ يُرجى الإبلاغ عن التصحيحات.",
+    ko: "근접도는 도구 유형과 워크플로를 나타내며 출력 품질을 뜻하지 않습니다. 결과물은 불러오는 모델과 하드웨어에 따라 달라집니다. 데이터가 오래되었을 수 있으니 수정 사항을 알려 주세요.",
   },
   altHw: {
     en: 'Hardware', de: 'Hardware', fr: 'Matériel', ja: 'ハードウェア', zh: '硬件', es: 'Hardware', pt: 'Hardware', ar: 'العتاد', ko: '하드웨어',

@@ -465,7 +465,7 @@ const handler = createMcpHandler(
       {
         title: 'Find a local alternative to a cloud AI tool',
         description:
-          'Given a cloud AI product (e.g. "Midjourney", "ElevenLabs", "DALL-E"), return curated local alternatives ranked closest/similar/partial, with the honest gap note. Covers image-generation and voice/audio cloud tools; for other cloud tools the response says so and falls back to a directory text search. Example: {"cloudApp":"ElevenLabs"}.',
+          'Given a cloud product (e.g. "ChatGPT", "Midjourney", "ElevenLabs", "Perplexity"), return local alternatives: hand-compared ones first (closest/similar/partial), then apps listed by directory category and features, with the gap note. If the product is not covered, the response says so.',
         inputSchema: z.object({
           cloudApp: z.string().min(2).describe('Name of the cloud product, e.g. "Midjourney"'),
         }),
