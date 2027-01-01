@@ -68,6 +68,7 @@ import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
 import { DirectoryHero } from '@/components/local-ai-directory/DirectoryHero'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
+import { ReaderPromptLoader } from '@/components/reader-prompt/ReaderPromptLoader'
 import type { DirectoryFunnelData } from '@/lib/power-local-llm/directory-funnel'
 import { t as directoryT, type DirUi } from '@/components/local-ai-directory/directory-ui-client'
 
@@ -1757,6 +1758,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           </p>
         )}
         {directoryFunnel && <DirectoryPopupLoader popup={directoryFunnel.popup} dir={directoryFunnel.dir} />}
+        {directoryFunnel?.appSlug && <ReaderPromptLoader app={directoryFunnel.appSlug} lang={lang} dir={directoryFunnel.dir} />}
 
         {/* Quick Answer Block — AI-crawler-optimized featured snippet */}
         {article.quickAnswer && (
