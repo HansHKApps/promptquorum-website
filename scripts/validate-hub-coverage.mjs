@@ -42,6 +42,9 @@ function checkCluster({ name, publishedSlugs, hubFile, hubField }) {
 {
   const published = read('src/lib/power-local-llm/published.ts')
   const publishedSlugs = new Set([...published.matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]))
+  // History-only pages: indexed and linked from the directory, deliberately not on the hub
+  // (owner 2027-01-01: Atlarix went cloud-only and leaves the overviews).
+  publishedSlugs.delete('atlarix-review')
   checkCluster({
     name: 'power-local-llm',
     publishedSlugs,

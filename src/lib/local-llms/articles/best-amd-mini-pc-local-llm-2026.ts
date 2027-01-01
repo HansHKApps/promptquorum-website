@@ -297,6 +297,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2 Local AI Workstation](/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU vs CPU vs Apple Silicon](/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[How Much VRAM Do You Need?](/local-llms/how-much-vram-local-llm)',
+          "[All ten local AI workstations compared: AMD Strix Halo, NVIDIA DGX Spark and more](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "Price and specs per machine: [NVIDIA DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -608,6 +610,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2, estación de trabajo de IA local](/es/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU vs CPU vs Apple Silicon](/es/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[¿Cuánta VRAM necesitas?](/es/local-llms/how-much-vram-local-llm)',
+          "[Las diez estaciones de IA local comparadas: AMD Strix Halo, NVIDIA DGX Spark y más](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "Precio y especificaciones de cada equipo: [NVIDIA DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/es/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/es/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/es/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/es/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/es/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/es/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -919,6 +923,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2 محطة عمل للذكاء الاصطناعي المحلي](/ar/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU مقابل CPU مقابل Apple Silicon](/ar/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[كم ذاكرة VRAM تحتاج؟](/ar/local-llms/how-much-vram-local-llm)',
+          "[مقارنة محطات الذكاء الاصطناعي المحلي العشر: AMD Strix Halo وNVIDIA DGX Spark وغيرها](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "السعر والمواصفات لكل جهاز: [NVIDIA DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation)، [Apple Mac Studio](/ar/local-llms/apple-mac-studio-local-ai-workstation)، [ASUS Ascent GX10](/ar/local-llms/asus-ascent-gx10-local-ai-workstation)، [AMD Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation)، [Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation)، [GMKtec EVO-X2](/ar/local-llms/gmktec-evo-x2-local-ai-workstation)، [GMKtec EVO-X5 Pro](/ar/local-llms/gmktec-evo-x5-pro-local-ai-workstation)، [Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation)، [Beelink GTR9 Pro](/ar/local-llms/beelink-gtr9-pro-local-ai-workstation)، [HP Z2 Mini G1a](/ar/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -1230,6 +1236,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2, estação de trabalho de IA local](/pt/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU vs CPU vs Apple Silicon](/pt/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Quanta VRAM você precisa?](/pt/local-llms/how-much-vram-local-llm)',
+          "[As dez workstations de IA local comparadas: AMD Strix Halo, NVIDIA DGX Spark e outras](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "Preço e especificações de cada máquina: [NVIDIA DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/pt/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/pt/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/pt/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/pt/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/pt/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/pt/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -1541,6 +1549,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2 als lokale KI-Workstation](/de/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU vs. CPU vs. Apple Silicon](/de/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[Wie viel VRAM brauchen Sie?](/de/local-llms/how-much-vram-local-llm)',
+          "[Alle zehn Workstations für lokale KI im Vergleich: AMD Strix Halo, NVIDIA DGX Spark und mehr](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "Preis und technische Daten je Rechner: [NVIDIA DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/de/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/de/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/de/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/de/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/de/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/de/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -1852,6 +1862,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2, station de travail IA locale](/fr/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU, CPU ou Apple Silicon](/fr/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[De combien de VRAM avez-vous besoin ?](/fr/local-llms/how-much-vram-local-llm)',
+          "[Les dix stations d’IA locale comparées : AMD Strix Halo, NVIDIA DGX Spark et d’autres](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "Prix et caractéristiques par machine : [NVIDIA DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/fr/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/fr/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/fr/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/fr/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/fr/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/fr/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -2163,6 +2175,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2：ローカルAIワークステーション](/ja/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU・CPU・Apple Siliconの比較](/ja/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[必要なVRAMはどれくらいか](/ja/local-llms/how-much-vram-local-llm)',
+          "[ローカルAI向けワークステーション10機種比較：AMD Strix Halo、NVIDIA DGX Sparkほか](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "機種別の価格と仕様： [NVIDIA DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)、[Apple Mac Studio](/ja/local-llms/apple-mac-studio-local-ai-workstation)、[ASUS Ascent GX10](/ja/local-llms/asus-ascent-gx10-local-ai-workstation)、[AMD Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation)、[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation)、[GMKtec EVO-X2](/ja/local-llms/gmktec-evo-x2-local-ai-workstation)、[GMKtec EVO-X5 Pro](/ja/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation)、[Beelink GTR9 Pro](/ja/local-llms/beelink-gtr9-pro-local-ai-workstation)、[HP Z2 Mini G1a](/ja/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -2474,6 +2488,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2本地AI工作站](/zh/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU、CPU与Apple Silicon对比](/zh/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[你需要多少显存？](/zh/local-llms/how-much-vram-local-llm)',
+          "[十款本地 AI 工作站对比：AMD Strix Halo、NVIDIA DGX Spark 等](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "各机型价格与规格： [NVIDIA DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)、[Apple Mac Studio](/zh/local-llms/apple-mac-studio-local-ai-workstation)、[ASUS Ascent GX10](/zh/local-llms/asus-ascent-gx10-local-ai-workstation)、[AMD Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)、[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)、[GMKtec EVO-X2](/zh/local-llms/gmktec-evo-x2-local-ai-workstation)、[GMKtec EVO-X5 Pro](/zh/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)、[Beelink GTR9 Pro](/zh/local-llms/beelink-gtr9-pro-local-ai-workstation)、[HP Z2 Mini G1a](/zh/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {
@@ -2785,6 +2801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GMKtec EVO-X2 로컬 AI 워크스테이션](/ko/local-llms/gmktec-evo-x2-local-ai-workstation)',
           '[GPU, CPU, Apple Silicon 비교](/ko/local-llms/gpu-vs-cpu-vs-apple-silicon)',
           '[VRAM은 얼마나 필요합니까?](/ko/local-llms/how-much-vram-local-llm)',
+          "[로컬 AI 워크스테이션 10종 비교: AMD Strix Halo, NVIDIA DGX Spark 등](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+          "기기별 가격과 사양: [NVIDIA DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/ko/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/ko/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/ko/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/ko/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/ko/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/ko/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
         ],
       },
       sources: {

@@ -605,6 +605,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'voik': 'voik',
   'prokoll': 'prokoll',
   'akatheon': 'akatheon',
+  'transcribeit': 'transcribeit',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',

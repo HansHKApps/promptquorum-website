@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳离线语音转文字应用：8款音频与视频转写工具推荐',
-  seoTitle: '最佳离线语音转文字应用：8款音频与视频转写工具推荐',
-  metaDescription: '8款可在本机转写音频和视频的语音转文字应用：Vibe、Buzz、OpenASR、Aiko、WhisperX 等，按价格、支持平台和许可证对比。',
-  twitterDescription: '该选哪款语音转文字应用？8款在本机运行的转写应用，按平台和需求分类，价格与许可证来自应用记录。',
-  intro: '把录音在自己的设备上转成文字，大多数方式都能由这8款应用覆盖：{app:vibe-transcribe}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx} 和 {app:whisper-cpp}。本列表告诉你，电脑、手机或自己的代码分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带语音转文字标签的 {N} 款应用。',
+  title: '最佳离线语音转文字应用：9款音频与视频转写工具推荐',
+  seoTitle: '最佳离线语音转文字应用：9款音频与视频转写工具推荐',
+  metaDescription: '9款可在本机转写音频和视频的语音转文字应用：Vibe、Buzz、OpenASR、Aiko、WhisperX 等，按价格、支持平台和许可证对比。',
+  twitterDescription: '该选哪款语音转文字应用？9款在本机运行的转写应用，按平台和需求分类，价格与许可证来自应用记录。',
+  intro: '把录音在自己的设备上转成文字，大多数方式都能由这9款应用覆盖：{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx} 和 {app:whisper-cpp}。本列表告诉你，电脑、手机或自己的代码分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带语音转文字标签的 {N} 款应用。',
   audience: '想把采访、讲座、通话和视频转成文字，又不想把音频上传到转写服务的人',
   readTime: '阅读约7分钟',
   primaryTerm: '离线语音转文字应用',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑选的8款语音转文字应用，价格、支持平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑选的9款语音转文字应用，价格、支持平台和许可证均读取自各应用的目录记录。',
     plain: '语音转文字是把说出的话转成书面文字。“本地”指应用在你自己的电脑或手机上完成处理，而不是把音频发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。',
     items: [
       '适合大多数人的免费桌面应用：{app:vibe-transcribe}（Windows、macOS、Linux）。',
       'iPhone 和 iPad：{app:aiko}（付费）或 {app:private-transcriber}（免费）。',
       '字幕文件：{app:buzz-captions}。带说话人标签和转写编辑器的 Linux 应用：{app:transcribe-offline}。',
       '用于自己的代码：{app:whisperx} 或 {app:whisper-cpp}。',
+      '整个文件夹批量转写并生成 SRT，每天免费 3 个文件：{app:transcribeit}。',
       '听写（用语音打字）和会议记录是不同的任务，各有单独的列表。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone 或 iPad，一次性买断：**{app:aiko}。**免费：**{app:private-transcriber}。',
       '**Linux，带说话人标签和转写编辑器：**{app:transcribe-offline}。',
       '**自己的脚本和流水线：**要逐词时间戳和说话人标签选 {app:whisperx}，要带服务器选项的本地引擎选 {app:whisper-cpp}。',
+      '**想用图形界面把一文件夹访谈或课程录音转成文字和 SRT：**{app:transcribeit}，每天免费 3 个文件。',
       '**只看某一种设备：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) 和 [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Whisper.cpp 是一款免费的 MIT 许可证本地语音识别引擎，针对 CPU 和 GPU 做了优化。** 其 [README](https://github.com/ggml-org/whisper.cpp) 介绍了通过麦克风实时转写的示例，以及可供其他工具调用的 HTTP 转写服务器示例；[Buzz 的 README](https://github.com/chidiwilliams/buzz) 也把 Whisper.cpp 列为受支持的后端。',
       skip: '如果你不习惯使用终端，可以跳过；想用同样的模型又要窗口界面，请选 Vibe 或 Buzz。',
     },
+    {
+      slug: 'transcribeit',
+      role: '在 Windows 上批量转写并输出 SRT',
+      bestFor: '整个文件夹的录音、SRT 文件',
+      why: '**TranscribeIt 在 Windows 电脑上把排队的音频、视频文件或整个文件夹转成文字。** 据 [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/)，它用本地模型离线运行，不需要 GPU，可导出 .txt 和带时间码的 .srt 文件；开发方的 [winget 说明](https://github.com/microsoft/winget-pkgs/pull/517048)写明使用 Parakeet V3 模型（约 400 MB，只需下载一次），开发方的[软件盘点文章](https://www.softorbits.net/how-to/best-audio-transcription-software.html)介绍了说话人标注和 25 种语言。',
+      skip: '如果需要实时听写、开源或无限免费使用，请选别的：它只转写已录好的文件，代码闭源，开发方称免费模式每天最多 3 个文件。请先确认你的语言：产品页把日语列在 25 种语言之内，但盘点文章列出的 25 种语言里没有日语。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -145,7 +154,7 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '最好的离线语音转文字应用是哪一款？', a: '对大多数在电脑上使用的人来说是 Vibe：免费、采用 MIT 许可证，支持 Windows、macOS 和 Linux。在 iPhone 上则是 Aiko（付费，一次性买断）或 Private Transcriber Offline（免费）。最合适的选择取决于你的设备，以及你是否需要字幕、说话人标签或代码调用。' },
-      { q: '这些应用中哪些是免费的？', a: 'Vibe、Buzz（开源版本）、OpenASR、Private Transcriber Offline、Transcribe Offline、WhisperX 和 Whisper.cpp 被记录为免费。Aiko 是一次性买断的付费应用。限制和可选的付费部分请查看各应用的评测。' },
+      { q: '这些应用中哪些是免费的？', a: 'Vibe、Buzz（开源版本）、OpenASR、Private Transcriber Offline、Transcribe Offline、WhisperX 和 Whisper.cpp 被记录为免费。Aiko 是一次性买断的付费应用。限制和可选的付费部分请查看各应用的评测。TranscribeIt 标记为免费增值：每天可免费处理 3 个文件，付费授权取消此上限。' },
       { q: '哪些应用可以在 iPhone 上使用？', a: 'Aiko 和 Private Transcriber Offline 是本页的两款 iPhone 推荐。文末表格列出了在“平台”下显示 iOS 的所有带标签应用。' },
       { q: '哪些应用能区分不同的说话人？', a: 'Vibe、Buzz、OpenASR、Transcribe Offline 和 WhisperX 的 README 都介绍了说话人标签（说话人区分、说话人识别或说话人分离）。Aiko 的开发者表示暂不支持说话人识别。对于 Private Transcriber Offline 和 Whisper.cpp，请先查看开发者页面再决定是否依赖。' },
       { q: '语音转文字和听写有什么区别？', a: '语音转文字把已有的录音或实时音频流转成文字稿；听写则把你说的话直接输入到你正在使用的应用里。很多应用两者都能做，但每款主要是为其中一种设计的。' },

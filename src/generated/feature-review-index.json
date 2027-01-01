@@ -3344,6 +3344,11 @@
     "urlSlug": "akatheon-review",
     "url": "/power-local-llm/akatheon-review"
   },
+  "transcribeit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "transcribeit-review",
+    "url": "/power-local-llm/transcribeit-review"
+  },
   "martinloop": {
     "cluster": "power-local-llm",
     "urlSlug": "martinloop-review",
