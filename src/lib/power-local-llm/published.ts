@@ -1825,6 +1825,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'vocatim-review',
   'ygor-review',
   'why-local-llm-refuses-harmless-requests',
+  'voiceflow-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

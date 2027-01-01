@@ -6173,5 +6173,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
+  },
+  "voiceflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voiceflow-review",
+    "url": "/power-local-llm/voiceflow-review"
   }
 }

@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 944,
+    "totalCount": 945,
     "capped": true
   },
   "llama.cpp": {
@@ -6299,6 +6299,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voiceflow-review",
+        "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
+        "url": "/power-local-llm/voiceflow-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voik-review",
         "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
         "url": "/power-local-llm/voik-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/voxtmini-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "waveprompt-review",
-        "title": "WavePrompt Review: Hum a Tune and Get a Song on Your PC",
-        "url": "/power-local-llm/waveprompt-review",
-        "dateModified": "2026-12-27",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 595,
+    "totalCount": 596,
     "capped": true
   },
   "Piper TTS": {
@@ -15794,7 +15794,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 206,
+    "totalCount": 207,
     "capped": true
   },
   "DoodleNote": {
@@ -51205,14 +51205,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "voik-review",
-        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
-        "url": "/power-local-llm/voik-review",
+        "slug": "voiceflow-review",
+        "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
+        "url": "/power-local-llm/voiceflow-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 1076,
+    "totalCount": 1077,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55463,6 +55463,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "VoiceFlow": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voiceflow-review",
+        "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
+        "url": "/power-local-llm/voiceflow-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }
