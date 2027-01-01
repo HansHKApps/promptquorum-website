@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "DeepChat Review: Local AI Desktop Chat Client with MCP",
     "intro": "DeepChat is an open-source desktop app for chatting with local and cloud AI models and for running agents. It connects to Ollama, LM Studio and many cloud providers, and adds MCP tools, Skills and remote control from messaging apps. This review covers installation, local models, what leaves your computer and what to compare.",
     "metaDescription": "DeepChat is a free Apache 2.0 desktop client for local AI through Ollama and LM Studio, plus cloud models, MCP and agents. Installers, privacy, limits.",
-    "twitterDescription": "DeepChat review: a free desktop client for local and cloud AI models with MCP and agents. Sources checked, not hands-on tested.",
+    "twitterDescription": "DeepChat review: a free desktop client for local and cloud AI models with MCP and agents.",
     "audience": "Desktop users who want one chat app for local models, cloud APIs and MCP tools.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat is a free, open-source desktop chat and agent client that connects local models (Ollama, LM Studio) and cloud providers in one app.** Whether your chats stay on your computer depends on the model you pick. This review is based on the repository and the website, not on hands-on testing.",
+    "leadAnswerBlock": "**DeepChat lets you download and run Ollama models from inside the same app that also chats with cloud providers, per its README.** It is free and open source, and also lists LM Studio, MCP tools and Skills. Whether your chats stay on your computer depends on the model you pick.",
     "quickAnswerTop": {
       "en": {
         "question": "Does DeepChat run local AI models?",
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apache 2.0 licence; no paid plan was found.",
           "Installers for Windows, macOS and Linux, no terminal needed.",
-          "No privacy policy or imprint was found on the website."
+          "The README says chat and configuration data are stored locally."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -67,6 +67,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Local Models",
         "anchor": "local-models"
+      },
+      {
+        "label": "How to Set Up DeepChat",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,8 +128,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Connects to Ollama, LM Studio and cloud providers such as OpenAI, Anthropic, Gemini and DeepSeek.",
           "Supports MCP servers, installable Skills and ACP agents.",
           "Sessions can be controlled remotely from Telegram, Discord, Feishu/Lark, QQBot and WeChat iLink.",
-          "The latest stable version is 1.2.0; pre-release builds appear every few days.",
-          "A desktop app only; no phone app is listed."
+          "The latest stable version is 1.2.1; pre-release builds appear every few days.",
+          "A desktop app for Windows, macOS and Linux."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested DeepChat. This review rests on the project’s own published pages."
+          }
         ]
       },
       "getIt": {
@@ -133,15 +155,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Windows",
-            "Link": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "Link": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "Item": "macOS",
-            "Link": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "Link": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "Item": "Linux",
-            "Link": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "Link": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "Item": "Homebrew (macOS)",
@@ -160,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "The README asks for macOS 14 or newer; on Linux the bundled OCR needs glibc 2.38. The table links the stable 1.2.0 build; a newer pre-release, 1.2.1-beta.1, is on the releases page. No minimum hardware is stated."
+        "note": "The README asks for macOS 14 or newer; on Linux the bundled OCR needs glibc 2.38. The table links the stable 1.2.1 build; a newer pre-release, 1.2.2-beta.1, is on the releases page. No minimum hardware is stated."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -172,11 +194,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "DeepChat": "1.2.0 (stable)"
+            "DeepChat": "1.2.1 (stable)"
           },
           {
             "Attribute": "Last updated",
-            "DeepChat": "20 December 2026"
+            "DeepChat": "1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -237,11 +259,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up DeepChat",
+        "numberedItems": [
+          "Download the installer from GitHub Releases, or run `brew install --cask deepchat` on macOS.",
+          "Open DeepChat and click the settings icon.",
+          "Open the Model Providers tab and configure local Ollama, or add an API key.",
+          "Start a new conversation with the + button and pick a model."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "macOS 14 or newer; Windows and Linux builds for x64 and Arm64.",
+          "On Linux, the bundled OCR and S3 backup need glibc 2.38 on the listed builds.",
+          "No minimum RAM or GPU is stated; the local model you run decides."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Download a model through the built-in Ollama management and chat with it.",
+          "Add an MCP server so the model can call a tool, such as web search.",
+          "Send messages to a running session from Telegram or Discord."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "Installing a beta build by accident: pre-releases appear often, so take the file marked as the latest release.",
+          "An older Linux distribution: check the glibc version before relying on the bundled OCR.",
+          "Expecting new providers to be active: those added in 1.2.1 are disabled by default.",
+          "Enabling MCP presets without reading them: the release notes say some consume prepaid credit."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Whether data stays on your computer depends on the model and tools you choose.** PromptQuorum did not inspect the app’s network traffic."
+          "**Whether data stays on your computer depends on the model and tools you choose.**"
         ],
         "items": [
           "The README says chat and configuration data are stored locally and that network proxies are supported.",
@@ -335,9 +395,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://deepchat.thinkinai.xyz",
+    "nugget": {
+      "angle": "manage Ollama models inside the chat app",
+      "fact": "The README says DeepChat controls and manages Ollama model downloads, deployments and runs without command-line operations.",
+      "sourceUrl": "https://github.com/ThinkInAIXYZ/deepchat#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -345,11 +412,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/deepchat-review-hero-de.webp",
-    "title": "DeepChat Test: Desktop-Client für lokale und Cloud-KI",
-    "seoTitle": "DeepChat Test: Chat-Client für lokale KI mit MCP",
-    "intro": "DeepChat ist eine Open-Source-Desktop-App zum Chatten mit lokalen und Cloud-KI-Modellen und zum Ausführen von Agenten. Sie verbindet Ollama, LM Studio und viele Cloud-Anbieter und ergänzt MCP-Werkzeuge, Skills und Fernsteuerung über Messenger. Dieser Test zeigt Installation, lokale Modelle, was Ihren Rechner verlässt und Alternativen.",
+    "title": "DeepChat Rezension: Desktop-Client für lokale und Cloud-KI",
+    "seoTitle": "DeepChat Rezension: Chat-Client für lokale KI mit MCP",
+    "intro": "DeepChat ist eine Open-Source-Desktop-App zum Chatten mit lokalen und Cloud-KI-Modellen und zum Ausführen von Agenten. Sie verbindet Ollama, LM Studio und viele Cloud-Anbieter und ergänzt MCP-Werkzeuge, Skills und Fernsteuerung über Messenger. Diese Rezension zeigt Installation, lokale Modelle, was Ihren Rechner verlässt und Alternativen.",
     "metaDescription": "DeepChat ist ein kostenloser Apache-2.0-Desktop-Client für lokale KI mit Ollama und LM Studio, plus Cloud-Modelle, MCP, Agenten. Installer, Datenschutz.",
-    "twitterDescription": "DeepChat im Test: kostenloser Desktop-Client für lokale und Cloud-KI-Modelle mit MCP und Agenten. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "DeepChat Rezension: kostenloser Desktop-Client für lokale und Cloud-KI-Modelle mit MCP und Agenten.",
     "audience": "Desktop-Nutzer, die eine Chat-App für lokale Modelle, Cloud-APIs und MCP-Werkzeuge wollen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -364,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat ist ein kostenloser, quelloffener Desktop-Client für Chat und Agenten, der lokale Modelle (Ollama, LM Studio) und Cloud-Anbieter in einer App verbindet.** Ob Ihre Chats auf dem Rechner bleiben, hängt vom gewählten Modell ab. Dieser Test stützt sich auf Repository und Website, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Mit DeepChat laden und starten Sie laut README Ollama-Modelle direkt in der App, die auch mit Cloud-Anbietern chattet.** Sie ist kostenlos und quelloffen und nennt außerdem LM Studio, MCP-Werkzeuge und Skills. Ob Ihre Chats auf dem Rechner bleiben, hängt vom gewählten Modell ab.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt DeepChat lokale KI-Modelle aus?",
@@ -372,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apache-2.0-Lizenz; ein kostenpflichtiger Tarif wurde nicht gefunden.",
           "Installer für Windows, macOS und Linux, kein Terminal nötig.",
-          "Auf der Website wurde keine Datenschutzerklärung und kein Impressum gefunden."
+          "Laut README werden Chat- und Konfigurationsdaten lokal gespeichert."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -397,6 +464,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Lokale Modelle",
         "anchor": "local-models"
+      },
+      {
+        "label": "DeepChat einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -442,8 +525,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Verbindet Ollama, LM Studio und Cloud-Anbieter wie OpenAI, Anthropic, Gemini und DeepSeek.",
           "Unterstützt MCP-Server, installierbare Skills und ACP-Agenten.",
           "Sitzungen lassen sich per Telegram, Discord, Feishu/Lark, QQBot und WeChat iLink aus der Ferne steuern.",
-          "Die aktuelle stabile Version ist 1.2.0; Vorabversionen erscheinen alle paar Tage.",
-          "Nur eine Desktop-App; eine Handy-App wird nicht aufgeführt."
+          "Die aktuelle stabile Version ist 1.2.1; Vorabversionen erscheinen alle paar Tage.",
+          "Eine Desktop-App für Windows, macOS und Linux."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat DeepChat nicht selbst praktisch getestet. Diese Rezension stützt sich auf die veröffentlichten Seiten des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -463,15 +552,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Angebot": "Windows",
-            "Link": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "Link": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "Angebot": "macOS",
-            "Link": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "Link": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "Angebot": "Linux",
-            "Link": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "Link": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "Angebot": "Homebrew (macOS)",
@@ -490,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "Laut README braucht es macOS 14 oder neuer; unter Linux benötigt die mitgelieferte OCR glibc 2.38. Die Tabelle verlinkt die stabile Version 1.2.0; eine neuere Vorabversion, 1.2.1-beta.1, steht auf der Releases-Seite. Eine Mindest-Hardware wird nicht genannt."
+        "note": "Laut README braucht es macOS 14 oder neuer; unter Linux benötigt die mitgelieferte OCR glibc 2.38. Die Tabelle verlinkt die stabile Version 1.2.1; eine neuere Vorabversion, 1.2.2-beta.1, steht auf der Releases-Seite. Eine Mindest-Hardware wird nicht genannt."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -502,11 +591,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "DeepChat": "1.2.0 (stabil)"
+            "DeepChat": "1.2.1 (stabil)"
           },
           {
             "Merkmal": "Letztes Update",
-            "DeepChat": "20. Dezember 2026"
+            "DeepChat": "1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -567,11 +656,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "DeepChat einrichten",
+        "numberedItems": [
+          "Installer aus den GitHub Releases laden oder unter macOS `brew install --cask deepchat` ausführen.",
+          "DeepChat öffnen und auf das Einstellungssymbol klicken.",
+          "Im Reiter Model Providers lokales Ollama einrichten oder einen API-Schlüssel eintragen.",
+          "Mit der +-Taste eine Unterhaltung starten und ein Modell wählen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "macOS 14 oder neuer; Builds für Windows und Linux in x64 und Arm64.",
+          "Unter Linux brauchen die mitgelieferte OCR und das S3-Backup bei den genannten Builds glibc 2.38.",
+          "Mindestwerte für RAM oder GPU sind nicht genannt; entscheidend ist Ihr lokales Modell."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Ein Modell über die integrierte Ollama-Verwaltung laden und damit chatten.",
+          "Einen MCP-Server hinzufügen, damit das Modell ein Werkzeug aufrufen kann, etwa die Websuche.",
+          "Aus Telegram oder Discord Nachrichten an eine laufende Sitzung schicken."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "Versehentlich eine Beta installieren: Vorabversionen erscheinen oft, nehmen Sie die als neueste Version markierte Datei.",
+          "Ältere Linux-Distribution: Prüfen Sie die glibc-Version, bevor Sie auf die mitgelieferte OCR setzen.",
+          "Neue Anbieter für aktiv halten: Die in 1.2.1 ergänzten sind standardmäßig deaktiviert.",
+          "MCP-Vorlagen ungelesen aktivieren: Laut Release Notes verbrauchen manche Prepaid-Guthaben."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Ob Daten auf Ihrem Rechner bleiben, hängt von Modell und Werkzeugen ab.** PromptQuorum hat den Netzwerkverkehr der App nicht untersucht."
+          "**Ob Daten auf Ihrem Rechner bleiben, hängt von Modell und Werkzeugen ab.**"
         ],
         "items": [
           "Laut README werden Chat- und Konfigurationsdaten lokal gespeichert und Netzwerk-Proxys unterstützt.",
@@ -661,13 +788,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[Chat-Assistenten für lokale KI im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared) — Apps für lokale KI-Chats auf Desktop, Handy und Web im Vergleich.",
-          "[Ollama Test](/de/power-local-llm/ollama-review) — die lokale Engine, mit der sich DeepChat verbindet.",
+          "[Ollama Rezension](/de/power-local-llm/ollama-review) — die lokale Engine, mit der sich DeepChat verbindet.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -679,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Análisis de DeepChat: cliente de IA local con MCP",
     "intro": "DeepChat es una app de escritorio de código abierto para chatear con modelos de IA locales y en la nube y ejecutar agentes. Se conecta a Ollama, LM Studio y muchos proveedores en la nube, y añade herramientas MCP, Skills y control remoto desde apps de mensajería. Este análisis cubre la instalación, los modelos locales, lo que sale de tu equipo y las alternativas.",
     "metaDescription": "DeepChat es un cliente de escritorio gratuito (Apache 2.0) para IA local con Ollama y LM Studio, más modelos en la nube y MCP. Instaladores y privacidad.",
-    "twitterDescription": "Análisis de DeepChat: cliente de escritorio gratuito para modelos de IA locales y en la nube, con MCP y agentes. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Análisis de DeepChat: cliente de escritorio gratuito para modelos de IA locales y en la nube, con MCP y agentes.",
     "audience": "Usuarios de escritorio que quieren una sola app de chat para modelos locales, APIs en la nube y herramientas MCP.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -694,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat es un cliente de escritorio gratuito y de código abierto para chat y agentes que une modelos locales (Ollama, LM Studio) y proveedores en la nube en una sola app.** Que tus chats se queden en tu equipo depende del modelo que elijas. Este análisis se basa en el repositorio y el sitio web, no en pruebas propias.",
+    "leadAnswerBlock": "**Según su README, DeepChat permite descargar y ejecutar modelos de Ollama dentro de la misma app que también chatea con proveedores en la nube.** Es gratuita y de código abierto, y menciona además LM Studio, herramientas MCP y Skills. Que tus chats se queden en tu equipo depende del modelo que elijas.",
     "quickAnswerTop": {
       "es": {
         "question": "¿DeepChat ejecuta modelos de IA locales?",
@@ -702,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Licencia Apache 2.0; no se encontró ningún plan de pago.",
           "Instaladores para Windows, macOS y Linux, sin terminal.",
-          "No se encontró política de privacidad ni aviso legal en el sitio web."
+          "Según el README, los datos de chat y configuración se guardan en local."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -727,6 +854,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos locales",
         "anchor": "local-models"
+      },
+      {
+        "label": "Cómo configurar DeepChat",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -772,8 +915,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Se conecta a Ollama, LM Studio y a proveedores en la nube como OpenAI, Anthropic, Gemini y DeepSeek.",
           "Admite servidores MCP, Skills instalables y agentes ACP.",
           "Las sesiones se pueden controlar a distancia desde Telegram, Discord, Feishu/Lark, QQBot y WeChat iLink.",
-          "La última versión estable es la 1.2.0; las versiones preliminares salen cada pocos días.",
-          "Solo es una app de escritorio; no se lista ninguna app móvil."
+          "La última versión estable es la 1.2.1; las versiones preliminares salen cada pocos días.",
+          "Una app de escritorio para Windows, macOS y Linux."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado DeepChat en la práctica. Este análisis se basa en las páginas publicadas por el proyecto."
+          }
         ]
       },
       "getIt": {
@@ -793,15 +942,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Windows",
-            "Enlace": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "Enlace": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "Elemento": "macOS",
-            "Enlace": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "Enlace": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "Elemento": "Linux",
-            "Enlace": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "Enlace": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "Elemento": "Homebrew (macOS)",
@@ -820,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "El README pide macOS 14 o posterior; en Linux, el OCR incluido necesita glibc 2.38. La tabla enlaza la versión estable 1.2.0; una versión preliminar más reciente, 1.2.1-beta.1, está en la página de versiones. No se indica un hardware mínimo."
+        "note": "El README pide macOS 14 o posterior; en Linux, el OCR incluido necesita glibc 2.38. La tabla enlaza la versión estable 1.2.1; una versión preliminar más reciente, 1.2.2-beta.1, está en la página de versiones. No se indica un hardware mínimo."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -832,11 +981,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "DeepChat": "1.2.0 (estable)"
+            "DeepChat": "1.2.1 (estable)"
           },
           {
             "Atributo": "Última actualización",
-            "DeepChat": "20 de diciembre de 2026"
+            "DeepChat": "1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -897,11 +1046,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar DeepChat",
+        "numberedItems": [
+          "Descarga el instalador desde GitHub Releases, o ejecuta `brew install --cask deepchat` en macOS.",
+          "Abre DeepChat y pulsa el icono de ajustes.",
+          "En la pestaña Model Providers configura Ollama local o añade una clave de API.",
+          "Inicia una conversación con el botón + y elige un modelo."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "macOS 14 o posterior; versiones para Windows y Linux en x64 y Arm64.",
+          "En Linux, el OCR incluido y la copia S3 necesitan glibc 2.38 en las versiones indicadas.",
+          "No se indica RAM ni GPU mínima; decide el modelo local que ejecutes."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Descarga un modelo con la gestión de Ollama integrada y chatea con él.",
+          "Añade un servidor MCP para que el modelo use una herramienta, como la búsqueda web.",
+          "Envía mensajes a una sesión en marcha desde Telegram o Discord."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "Instalar una beta sin querer: salen a menudo, así que descarga la marcada como última versión.",
+          "Distribución Linux antigua: comprueba la versión de glibc antes de contar con el OCR incluido.",
+          "Esperar que los proveedores nuevos estén activos: los añadidos en 1.2.1 vienen desactivados.",
+          "Activar ajustes MCP sin leerlos: según las notas, algunos consumen crédito prepagado."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Que los datos se queden en tu equipo depende del modelo y de las herramientas que elijas.** PromptQuorum no inspeccionó el tráfico de red de la app."
+          "**Que los datos se queden en tu equipo depende del modelo y de las herramientas que elijas.**"
         ],
         "items": [
           "El README dice que los datos de chat y configuración se guardan en local y que se admiten proxies de red.",
@@ -997,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1009,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Avis DeepChat : client de chat IA locale avec MCP",
     "intro": "DeepChat est une application de bureau open source pour discuter avec des modèles d’IA locaux et cloud et pour exécuter des agents. Elle se connecte à Ollama, LM Studio et à de nombreux fournisseurs cloud, et ajoute des outils MCP, des Skills et un contrôle à distance depuis des messageries. Cet avis couvre l’installation, les modèles locaux, ce qui quitte votre ordinateur et les alternatives.",
     "metaDescription": "DeepChat est un client de bureau gratuit (Apache 2.0) pour l’IA locale via Ollama et LM Studio, avec modèles cloud et MCP. Installeurs, confidentialité.",
-    "twitterDescription": "Avis DeepChat : client de bureau gratuit pour modèles d’IA locaux et cloud, avec MCP et agents. Sources vérifiées, non testé en conditions réelles.",
+    "twitterDescription": "Avis DeepChat : client de bureau gratuit pour modèles d’IA locaux et cloud, avec MCP et agents.",
     "audience": "Utilisateurs de bureau qui veulent une seule application de chat pour modèles locaux, API cloud et outils MCP.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1024,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat est un client de bureau gratuit et open source pour le chat et les agents, qui réunit modèles locaux (Ollama, LM Studio) et fournisseurs cloud dans une seule application.** Que vos conversations restent sur votre ordinateur dépend du modèle choisi. Cet avis s’appuie sur le dépôt et le site web, pas sur un test en conditions réelles.",
+    "leadAnswerBlock": "**Selon son README, DeepChat permet de télécharger et de lancer des modèles Ollama dans l’application même qui discute aussi avec des fournisseurs cloud.** Gratuite et open source, elle cite aussi LM Studio, les outils MCP et les Skills. Que vos discussions restent sur votre ordinateur dépend du modèle choisi.",
     "quickAnswerTop": {
       "fr": {
         "question": "DeepChat exécute-t-il des modèles d’IA locaux ?",
@@ -1032,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Licence Apache 2.0 ; aucune offre payante n’a été trouvée.",
           "Installeurs pour Windows, macOS et Linux, sans terminal.",
-          "Aucune politique de confidentialité ni mentions légales n’ont été trouvées sur le site."
+          "Selon le README, les données de discussion et de configuration sont stockées en local."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -1057,6 +1244,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles locaux",
         "anchor": "local-models"
+      },
+      {
+        "label": "Installer et configurer DeepChat",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1102,8 +1305,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Se connecte à Ollama, LM Studio et à des fournisseurs cloud comme OpenAI, Anthropic, Gemini et DeepSeek.",
           "Prend en charge les serveurs MCP, des Skills installables et des agents ACP.",
           "Les sessions peuvent être pilotées à distance depuis Telegram, Discord, Feishu/Lark, QQBot et WeChat iLink.",
-          "La dernière version stable est la 1.2.0 ; des préversions paraissent tous les quelques jours.",
-          "Application de bureau uniquement ; aucune application mobile n’est indiquée."
+          "La dernière version stable est la 1.2.1 ; des préversions paraissent tous les quelques jours.",
+          "Une application de bureau pour Windows, macOS et Linux."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé DeepChat en pratique. Cet article s’appuie sur les pages publiées par le projet."
+          }
         ]
       },
       "getIt": {
@@ -1123,15 +1332,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Windows",
-            "Lien": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "Lien": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "Élément": "macOS",
-            "Lien": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "Lien": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "Élément": "Linux",
-            "Lien": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "Lien": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "Élément": "Homebrew (macOS)",
@@ -1150,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "Le README demande macOS 14 ou plus récent ; sous Linux, l’OCR fourni exige glibc 2.38. Le tableau renvoie à la version stable 1.2.0 ; une préversion plus récente, 1.2.1-beta.1, figure sur la page des versions. Aucune configuration matérielle minimale n’est indiquée."
+        "note": "Le README demande macOS 14 ou plus récent ; sous Linux, l’OCR fourni exige glibc 2.38. Le tableau renvoie à la version stable 1.2.1 ; une préversion plus récente, 1.2.2-beta.1, figure sur la page des versions. Aucune configuration matérielle minimale n’est indiquée."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1162,11 +1371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "DeepChat": "1.2.0 (stable)"
+            "DeepChat": "1.2.1 (stable)"
           },
           {
             "Critère": "Dernière mise à jour",
-            "DeepChat": "20 décembre 2026"
+            "DeepChat": "1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1227,11 +1436,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer DeepChat",
+        "numberedItems": [
+          "Téléchargez l’installateur dans les GitHub Releases, ou lancez `brew install --cask deepchat` sous macOS.",
+          "Ouvrez DeepChat et cliquez sur l’icône des réglages.",
+          "Dans l’onglet Model Providers, configurez Ollama en local ou ajoutez une clé d’API.",
+          "Créez une conversation avec le bouton + et choisissez un modèle."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "macOS 14 ou ultérieur ; versions Windows et Linux en x64 et Arm64.",
+          "Sous Linux, l’OCR fourni et la sauvegarde S3 exigent glibc 2.38 sur les versions indiquées.",
+          "Aucun minimum de RAM ou de GPU n’est indiqué ; c’est le modèle local qui décide."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "Téléchargez un modèle via la gestion Ollama intégrée et discutez avec lui.",
+          "Ajoutez un serveur MCP pour que le modèle appelle un outil, par exemple la recherche web.",
+          "Envoyez des messages à une session en cours depuis Telegram ou Discord."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "Installer une bêta par erreur : les préversions sont fréquentes, prenez le fichier marqué comme dernière version.",
+          "Distribution Linux ancienne : vérifiez la version de glibc avant de compter sur l’OCR fourni.",
+          "Croire les nouveaux fournisseurs actifs : ceux ajoutés en 1.2.1 sont désactivés par défaut.",
+          "Activer des préréglages MCP sans les lire : selon les notes de version, certains consomment du crédit prépayé."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Que les données restent sur votre ordinateur dépend du modèle et des outils choisis.** PromptQuorum n’a pas inspecté le trafic réseau de l’application."
+          "**Que les données restent sur votre ordinateur dépend du modèle et des outils choisis.**"
         ],
         "items": [
           "Le README indique que les données de chat et de configuration sont stockées localement et que les proxys réseau sont pris en charge.",
@@ -1327,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1339,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "DeepChatレビュー：MCP対応のローカルAIチャット",
     "intro": "DeepChatは、ローカルAIとクラウドAIのモデルとチャットし、エージェントも動かせるオープンソースのデスクトップアプリです。OllamaやLM Studio、多数のクラウドサービスに接続し、MCPツール、Skills、メッセージアプリからの遠隔操作も備えます。このレビューでは導入、ローカルモデル、外部に出る情報、代替候補を扱います。",
     "metaDescription": "DeepChatはOllamaとLM StudioでローカルAIを使える無料のApache 2.0デスクトップクライアントです。クラウドモデル、MCP、エージェントにも対応。導入と制限を解説します。",
-    "twitterDescription": "DeepChatレビュー：ローカルAIとクラウドAIに対応する無料のデスクトップクライアント。MCPとエージェントも利用可。資料を確認した内容で、実機テストはしていません。",
+    "twitterDescription": "DeepChatレビュー：ローカルAIとクラウドAIに対応する無料のデスクトップクライアント。MCPとエージェントも利用可。",
     "audience": "ローカルモデル、クラウドAPI、MCPツールを1つのチャットアプリで使いたいデスクトップユーザー向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1354,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChatは、ローカルモデル（Ollama、LM Studio）とクラウドサービスを1つのアプリにまとめた、無料のオープンソースのデスクトップ用チャット／エージェントクライアントです。** チャットが手元に残るかどうかは、選ぶモデル次第です。このレビューはリポジトリと公式サイトに基づいており、実機テストはしていません。",
+    "leadAnswerBlock": "**READMEによれば、DeepChatはクラウドサービスとの会話もできるアプリの中から、Ollamaのモデルをダウンロードして実行できます。** 無料のオープンソースで、LM Studio、MCPツール、Skillsにも対応すると記載されています。会話が手元に残るかは選ぶモデル次第です。",
     "quickAnswerTop": {
       "ja": {
         "question": "DeepChatはローカルAIモデルを動かせますか？",
@@ -1362,7 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "ライセンスはApache 2.0で、有料プランは見つかりませんでした。",
           "Windows、macOS、Linux用のインストーラーがあり、ターミナルは不要です。",
-          "公式サイトにプライバシーポリシーや運営者情報は見つかりませんでした。"
+          "READMEによると、チャットと設定のデータはローカルに保存されます。"
         ],
         "updatedDate": "2026-12-20"
       }
@@ -1387,6 +1634,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "ローカルモデル",
         "anchor": "local-models"
+      },
+      {
+        "label": "DeepChatのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "動作要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1432,8 +1695,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama、LM Studio、OpenAI、Anthropic、Gemini、DeepSeekなどのクラウドサービスに接続できます。",
           "MCPサーバー、追加できるSkills、ACPエージェントに対応しています。",
           "Telegram、Discord、Feishu/Lark、QQBot、WeChat iLinkからセッションを遠隔操作できます。",
-          "最新の安定版は1.2.0で、プレリリース版は数日おきに公開されています。",
-          "デスクトップアプリのみで、スマートフォン用アプリは掲載されていません。"
+          "最新の安定版は1.2.1で、プレリリース版は数日おきに公開されています。",
+          "Windows、macOS、Linux向けのデスクトップアプリです。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはDeepChatを実機で検証していません。本レビューはプロジェクトが公開している情報に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1453,15 +1722,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Windows",
-            "リンク": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "リンク": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "項目": "macOS",
-            "リンク": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "リンク": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "項目": "Linux",
-            "リンク": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "リンク": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "項目": "Homebrew（macOS）",
@@ -1480,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "READMEではmacOS 14以降が必要とされ、Linuxでは同梱のOCRにglibc 2.38が必要です。表のリンクは安定版1.2.0です。より新しいプレリリース版1.2.1-beta.1もリリースページにあります。最小ハードウェア要件は記載されていません。"
+        "note": "READMEではmacOS 14以降が必要とされ、Linuxでは同梱のOCRにglibc 2.38が必要です。表のリンクは安定版1.2.1です。より新しいプレリリース版1.2.2-beta.1もリリースページにあります。最小ハードウェア要件は記載されていません。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1492,11 +1761,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "DeepChat": "1.2.0（安定版）"
+            "DeepChat": "1.2.1（安定版）"
           },
           {
             "項目": "最終更新",
-            "DeepChat": "2026年12月20日"
+            "DeepChat": "2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1557,11 +1826,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "DeepChatのセットアップ手順",
+        "numberedItems": [
+          "GitHub Releasesからインストーラーを入手するか、macOSでは`brew install --cask deepchat`を実行します。",
+          "DeepChatを開き、設定アイコンをクリックします。",
+          "Model Providersタブでローカルの Ollamaを設定するか、APIキーを追加します。",
+          "「+」ボタンで会話を始め、モデルを選びます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "動作要件",
+        "items": [
+          "macOS 14以降。WindowsとLinuxはx64版とArm64版があります。",
+          "Linuxでは、該当ビルドの同梱OCRとS3バックアップにglibc 2.38が必要です。",
+          "RAMやGPUの最低要件は記載されていません。使うローカルモデル次第です。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "内蔵のOllama管理でモデルをダウンロードして会話します。",
+          "MCPサーバーを追加し、Web検索などのツールをモデルから呼び出します。",
+          "TelegramやDiscordから実行中のセッションにメッセージを送ります。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "誤ってベータ版を入れる：プレリリースは頻繁に出るため、最新リリースと表示されたファイルを選びます。",
+          "古いLinuxディストリビューション：同梱OCRを使う前にglibcのバージョンを確認します。",
+          "新しいプロバイダーが有効だと思い込む：1.2.1で追加されたものは初期状態で無効です。",
+          "MCPプリセットを内容確認せず有効にする：リリースノートによると前払いクレジットを消費するものがあります。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**データが手元に残るかどうかは、選ぶモデルとツール次第です。** PromptQuorumはアプリの通信内容を調べていません。"
+          "**データが手元に残るかどうかは、選ぶモデルとツール次第です。**"
         ],
         "items": [
           "READMEでは、チャットと設定のデータはローカルに保存され、ネットワークプロキシに対応するとされています。",
@@ -1657,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1666,10 +1973,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/deepchat-review-hero-zh.webp",
     "title": "DeepChat 评测：支持本地与云端 AI 的桌面客户端",
-    "seoTitle": "DeepChat 评测：支持 MCP 的本地 AI 桌面聊天客户端",
+    "seoTitle": "DeepChat 评测：支持 MCP 的本地 AI 聊天客户端",
     "intro": "DeepChat 是一款开源桌面应用，可与本地和云端 AI 模型聊天并运行智能体。它连接 Ollama、LM Studio 和众多云服务商，并提供 MCP 工具、Skills 以及通过消息应用远程控制。本文介绍安装方式、本地模型、哪些数据会离开你的电脑以及同类工具。",
     "metaDescription": "DeepChat 是免费的 Apache 2.0 桌面客户端，可通过 Ollama 和 LM Studio 使用本地 AI，也支持云端模型、MCP 与智能体。介绍安装包、隐私与限制。",
-    "twitterDescription": "DeepChat 评测：免费的桌面客户端，支持本地与云端 AI 模型、MCP 和智能体。已核对资料，未亲自实测。",
+    "twitterDescription": "DeepChat 评测：免费的桌面客户端，支持本地与云端 AI 模型、MCP 和智能体。",
     "audience": "想用一个聊天应用同时使用本地模型、云端 API 和 MCP 工具的桌面用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1684,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat 是一款免费开源的桌面聊天与智能体客户端，把本地模型（Ollama、LM Studio）和云服务商整合在一个应用里。** 聊天内容是否留在你的电脑上，取决于你选择的模型。本文依据代码仓库和官网，并非亲自实测。",
+    "leadAnswerBlock": "**据 README，DeepChat 可在同一个应用里下载并运行 Ollama 模型，同时也能与云服务商对话。** 它免费开源，还列出支持 LM Studio、MCP 工具和 Skills。聊天内容是否留在本机取决于所选模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "DeepChat 能运行本地 AI 模型吗？",
@@ -1692,7 +1999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apache 2.0 许可证；未发现付费方案。",
           "提供 Windows、macOS 和 Linux 安装包，无需终端。",
-          "官网未发现隐私政策或运营者信息。"
+          "README 称聊天和配置数据保存在本地。"
         ],
         "updatedDate": "2026-12-20"
       }
@@ -1717,6 +2024,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "本地模型",
         "anchor": "local-models"
+      },
+      {
+        "label": "DeepChat 安装与设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1762,8 +2085,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "可连接 Ollama、LM Studio，以及 OpenAI、Anthropic、Gemini、DeepSeek 等云服务商。",
           "支持 MCP 服务器、可安装的 Skills 和 ACP 智能体。",
           "可通过 Telegram、Discord、飞书/Lark、QQBot 和 WeChat iLink 远程控制会话。",
-          "最新稳定版为 1.2.0，预发布版本每隔几天出现一次。",
-          "仅有桌面应用，未列出手机应用。"
+          "最新稳定版为 1.2.1，预发布版本每隔几天出现一次。",
+          "适用于 Windows、macOS 和 Linux 的桌面应用。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 DeepChat 做实机测试。本评测依据项目自己发布的页面。"
+          }
         ]
       },
       "getIt": {
@@ -1783,15 +2112,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Windows",
-            "链接": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "链接": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "项目": "macOS",
-            "链接": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "链接": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "项目": "Linux",
-            "链接": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "链接": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "项目": "Homebrew（macOS）",
@@ -1810,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "README 要求 macOS 14 或更新版本；在 Linux 上，内置 OCR 需要 glibc 2.38。表中链接的是稳定版 1.2.0，更新的预发布版 1.2.1-beta.1 在版本页面。未说明最低硬件要求。"
+        "note": "README 要求 macOS 14 或更新版本；在 Linux 上，内置 OCR 需要 glibc 2.38。表中链接的是稳定版 1.2.1，更新的预发布版 1.2.2-beta.1 在版本页面。未说明最低硬件要求。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1822,11 +2151,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "DeepChat": "1.2.0（稳定版）"
+            "DeepChat": "1.2.1（稳定版）"
           },
           {
             "项目": "最后更新",
-            "DeepChat": "2026年12月20日"
+            "DeepChat": "2027年1月1日"
           },
           {
             "项目": "许可证",
@@ -1887,11 +2216,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "DeepChat 安装与设置步骤",
+        "numberedItems": [
+          "从 GitHub Releases 下载安装包，macOS 也可运行 `brew install --cask deepchat`。",
+          "打开 DeepChat，点击设置图标。",
+          "在 Model Providers 标签页配置本地 Ollama，或添加 API 密钥。",
+          "点击“+”新建对话并选择模型。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "需要 macOS 14 或更高版本；Windows 和 Linux 提供 x64 与 Arm64 版本。",
+          "在 Linux 上，所列版本的内置 OCR 和 S3 备份需要 glibc 2.38。",
+          "未给出最低内存或显卡要求，取决于你运行的本地模型。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "通过内置的 Ollama 管理下载模型并对话。",
+          "添加 MCP 服务器，让模型调用网页搜索等工具。",
+          "从 Telegram 或 Discord 向运行中的会话发消息。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "误装测试版：预发布版本很频繁，请下载标为最新正式版的文件。",
+          "旧版 Linux 发行版：依赖内置 OCR 前先确认 glibc 版本。",
+          "以为新服务商默认可用：1.2.1 新增的服务商默认关闭。",
+          "不看说明就启用 MCP 预设：发布说明称部分预设会消耗预付额度。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**数据是否留在你的电脑上，取决于你选择的模型和工具。** PromptQuorum 没有检查该应用的网络流量。"
+          "**数据是否留在你的电脑上，取决于你选择的模型和工具。**"
         ],
         "items": [
           "README 称聊天和配置数据保存在本地，并支持网络代理。",
@@ -1987,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1999,7 +2366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Análise do DeepChat: cliente desktop de IA local com MCP",
     "intro": "O DeepChat é um app desktop de código aberto para conversar com modelos de IA locais e na nuvem e executar agentes. Ele se conecta ao Ollama, ao LM Studio e a muitos provedores na nuvem, e acrescenta ferramentas MCP, Skills e controle remoto por apps de mensagens. Esta análise cobre a instalação, os modelos locais, o que sai do seu computador e as alternativas.",
     "metaDescription": "O DeepChat é um cliente desktop gratuito (Apache 2.0) para IA local com Ollama e LM Studio, além de modelos na nuvem e MCP. Instaladores e privacidade.",
-    "twitterDescription": "Análise do DeepChat: cliente desktop gratuito para modelos de IA locais e na nuvem, com MCP e agentes. Fontes conferidas, sem teste prático.",
+    "twitterDescription": "Análise do DeepChat: cliente desktop gratuito para modelos de IA locais e na nuvem, com MCP e agentes.",
     "audience": "Usuários de desktop que querem um único app de chat para modelos locais, APIs na nuvem e ferramentas MCP.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2014,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O DeepChat é um cliente desktop gratuito e de código aberto para chat e agentes que reúne modelos locais (Ollama, LM Studio) e provedores na nuvem em um só app.** Se suas conversas ficam no seu computador depende do modelo escolhido. Esta análise se baseia no repositório e no site, não em testes práticos.",
+    "leadAnswerBlock": "**Segundo o README, o DeepChat permite baixar e executar modelos do Ollama no mesmo app que também conversa com provedores na nuvem.** É gratuito e de código aberto, e cita ainda LM Studio, ferramentas MCP e Skills. Se suas conversas ficam no computador depende do modelo escolhido.",
     "quickAnswerTop": {
       "pt": {
         "question": "O DeepChat executa modelos de IA locais?",
@@ -2022,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Licença Apache 2.0; nenhum plano pago foi encontrado.",
           "Instaladores para Windows, macOS e Linux, sem terminal.",
-          "Nenhuma política de privacidade ou aviso legal foi encontrada no site."
+          "Segundo o README, os dados de conversas e configuração ficam armazenados localmente."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -2047,6 +2414,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos locais",
         "anchor": "local-models"
+      },
+      {
+        "label": "Como configurar o DeepChat",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2092,8 +2475,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Conecta-se ao Ollama, ao LM Studio e a provedores na nuvem como OpenAI, Anthropic, Gemini e DeepSeek.",
           "Oferece suporte a servidores MCP, Skills instaláveis e agentes ACP.",
           "As sessões podem ser controladas remotamente pelo Telegram, Discord, Feishu/Lark, QQBot e WeChat iLink.",
-          "A versão estável mais recente é a 1.2.0; versões preliminares saem a cada poucos dias.",
-          "É apenas um app desktop; nenhum app para celular é listado."
+          "A versão estável mais recente é a 1.2.1; versões preliminares saem a cada poucos dias.",
+          "Um app desktop para Windows, macOS e Linux."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o DeepChat na prática. Esta análise se baseia nas páginas publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
@@ -2113,15 +2502,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Windows",
-            "Link": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "Link": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "Item": "macOS",
-            "Link": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "Link": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "Item": "Linux",
-            "Link": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "Link": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "Item": "Homebrew (macOS)",
@@ -2140,7 +2529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "O README pede macOS 14 ou superior; no Linux, o OCR incluído exige glibc 2.38. A tabela leva à versão estável 1.2.0; uma pré-versão mais nova, a 1.2.1-beta.1, está na página de versões. Nenhum hardware mínimo é informado."
+        "note": "O README pede macOS 14 ou superior; no Linux, o OCR incluído exige glibc 2.38. A tabela leva à versão estável 1.2.1; uma pré-versão mais nova, a 1.2.2-beta.1, está na página de versões. Nenhum hardware mínimo é informado."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2152,11 +2541,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "DeepChat": "1.2.0 (estável)"
+            "DeepChat": "1.2.1 (estável)"
           },
           {
             "Atributo": "Última atualização",
-            "DeepChat": "20 de dezembro de 2026"
+            "DeepChat": "1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2217,11 +2606,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o DeepChat",
+        "numberedItems": [
+          "Baixe o instalador nos GitHub Releases, ou rode `brew install --cask deepchat` no macOS.",
+          "Abra o DeepChat e clique no ícone de configurações.",
+          "Na aba Model Providers, configure o Ollama local ou adicione uma chave de API.",
+          "Inicie uma conversa no botão + e escolha um modelo."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "macOS 14 ou mais recente; versões para Windows e Linux em x64 e Arm64.",
+          "No Linux, o OCR incluído e o backup S3 exigem glibc 2.38 nas versões indicadas.",
+          "Não há RAM nem GPU mínima informada; quem decide é o modelo local."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Baixe um modelo pela gestão integrada do Ollama e converse com ele.",
+          "Adicione um servidor MCP para o modelo chamar uma ferramenta, como busca na web.",
+          "Envie mensagens a uma sessão em andamento pelo Telegram ou Discord."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "Instalar uma beta sem querer: elas saem com frequência, então pegue o arquivo marcado como última versão.",
+          "Distribuição Linux antiga: confira a versão da glibc antes de contar com o OCR incluído.",
+          "Esperar que provedores novos estejam ativos: os adicionados na 1.2.1 vêm desativados.",
+          "Ativar predefinições MCP sem ler: segundo as notas, algumas consomem crédito pré-pago."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Se os dados ficam no seu computador depende do modelo e das ferramentas escolhidos.** O PromptQuorum não inspecionou o tráfego de rede do app."
+          "**Se os dados ficam no seu computador depende do modelo e das ferramentas escolhidos.**"
         ],
         "items": [
           "O README diz que os dados de chat e de configuração são armazenados localmente e que proxies de rede são aceitos.",
@@ -2317,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2329,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "مراجعة DeepChat: دردشة سطح مكتب للذكاء المحلي مع MCP",
     "intro": "DeepChat تطبيق سطح مكتب مفتوح المصدر للدردشة مع نماذج ذكاء اصطناعي محلية وسحابية وتشغيل الوكلاء. يتصل بـ Ollama وLM Studio ومزودين سحابيين كثر، ويضيف أدوات MCP وSkills والتحكم عن بُعد من تطبيقات المراسلة. تغطي هذه المراجعة التثبيت والنماذج المحلية وما يغادر حاسوبك والبدائل.",
     "metaDescription": "DeepChat عميل سطح مكتب مجاني برخصة Apache 2.0 للذكاء الاصطناعي المحلي عبر Ollama وLM Studio، مع نماذج سحابية وMCP ووكلاء. المثبّتات والخصوصية والقيود.",
-    "twitterDescription": "مراجعة DeepChat: عميل سطح مكتب مجاني لنماذج الذكاء الاصطناعي المحلية والسحابية مع MCP ووكلاء. المصادر مراجَعة ولم تُجرَّب عملياً.",
+    "twitterDescription": "مراجعة DeepChat: عميل سطح مكتب مجاني لنماذج الذكاء الاصطناعي المحلية والسحابية مع MCP ووكلاء.",
     "audience": "مستخدمو سطح المكتب الذين يريدون تطبيق دردشة واحداً للنماذج المحلية وواجهات السحابة وأدوات MCP.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2344,7 +2771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat عميل سطح مكتب مجاني ومفتوح المصدر للدردشة والوكلاء، يجمع النماذج المحلية (Ollama وLM Studio) والمزودين السحابيين في تطبيق واحد.** وبقاء محادثاتك على حاسوبك يعتمد على النموذج الذي تختاره. تستند هذه المراجعة إلى المستودع والموقع، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**بحسب ملف README يتيح DeepChat تنزيل نماذج Ollama وتشغيلها داخل التطبيق نفسه الذي يحادث المزوّدين السحابيين أيضًا.** وهو مجاني ومفتوح المصدر، ويذكر كذلك LM Studio وأدوات MCP وSkills. بقاء محادثاتك على حاسوبك يعتمد على النموذج الذي تختاره.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل DeepChat نماذج الذكاء الاصطناعي المحلية؟",
@@ -2352,7 +2779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "رخصة Apache 2.0؛ ولم نجد خطة مدفوعة.",
           "مثبّتات لأنظمة Windows وmacOS وLinux دون حاجة إلى طرفية.",
-          "لم نجد سياسة خصوصية ولا بيانات تعريف بالجهة على الموقع."
+          "يذكر ملف README أن بيانات المحادثات والإعدادات تُخزَّن محليًا."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -2377,6 +2804,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج المحلية",
         "anchor": "local-models"
+      },
+      {
+        "label": "خطوات إعداد DeepChat",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2422,8 +2865,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يتصل بـ Ollama وLM Studio وبمزودين سحابيين مثل OpenAI وAnthropic وGemini وDeepSeek.",
           "يدعم خوادم MCP وSkills القابلة للتثبيت ووكلاء ACP.",
           "يمكن التحكم في الجلسات عن بُعد عبر Telegram وDiscord وFeishu/Lark وQQBot وWeChat iLink.",
-          "أحدث إصدار مستقر هو 1.2.0، وتظهر إصدارات تجريبية كل بضعة أيام.",
-          "تطبيق سطح مكتب فقط؛ ولا يُذكر تطبيق للهاتف."
+          "أحدث إصدار مستقر هو 1.2.1، وتظهر إصدارات تجريبية كل بضعة أيام.",
+          "تطبيق سطح مكتب لأنظمة Windows وmacOS وLinux."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum ‏DeepChat اختبارًا عمليًا. تعتمد هذه المراجعة على الصفحات التي ينشرها المشروع."
+          }
         ]
       },
       "getIt": {
@@ -2443,15 +2892,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "Windows",
-            "الرابط": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "الرابط": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "البند": "macOS",
-            "الرابط": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "الرابط": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "البند": "Linux",
-            "الرابط": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "الرابط": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "البند": "Homebrew (macOS)",
@@ -2470,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "يشترط README نظام macOS 14 أو أحدث؛ وعلى Linux يحتاج التعرف الضوئي المضمّن إلى glibc 2.38. يشير الجدول إلى الإصدار المستقر 1.2.0، وإصدار تجريبي أحدث هو 1.2.1-beta.1 موجود في صفحة الإصدارات. لا يُذكر حد أدنى للعتاد."
+        "note": "يشترط README نظام macOS 14 أو أحدث؛ وعلى Linux يحتاج التعرف الضوئي المضمّن إلى glibc 2.38. يشير الجدول إلى الإصدار المستقر 1.2.1، وإصدار تجريبي أحدث هو 1.2.2-beta.1 موجود في صفحة الإصدارات. لا يُذكر حد أدنى للعتاد."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2482,11 +2931,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "DeepChat": "1.2.0 (مستقر)"
+            "DeepChat": "1.2.1 (مستقر)"
           },
           {
             "البند": "آخر تحديث",
-            "DeepChat": "20 ديسمبر 2026"
+            "DeepChat": "1 يناير 2027"
           },
           {
             "البند": "الرخصة",
@@ -2547,11 +2996,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد DeepChat",
+        "numberedItems": [
+          "نزّل المثبّت من GitHub Releases، أو نفّذ `brew install --cask deepchat` على macOS.",
+          "افتح DeepChat واضغط أيقونة الإعدادات.",
+          "في تبويب Model Providers اضبط Ollama المحلي أو أضف مفتاح API.",
+          "ابدأ محادثة بزر + واختر نموذجًا."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "macOS 14 أو أحدث، وإصدارات Windows وLinux لمعماريتي x64 وArm64.",
+          "على Linux يتطلب التعرف الضوئي المضمّن ونسخ S3 الاحتياطي مكتبة glibc 2.38 في الإصدارات المذكورة.",
+          "لا يُذكر حد أدنى للذاكرة أو المعالج الرسومي؛ فالنموذج المحلي هو المحدِّد."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "نزّل نموذجًا عبر إدارة Ollama المدمجة وحادثه.",
+          "أضف خادم MCP ليستدعي النموذج أداة مثل البحث في الويب.",
+          "أرسل رسائل إلى جلسة عاملة من Telegram أو Discord."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "تثبيت نسخة تجريبية دون قصد: تصدر كثيرًا، فاختر الملف المعلَّم بأنه أحدث إصدار.",
+          "توزيعة Linux قديمة: تحقق من إصدار glibc قبل الاعتماد على التعرف الضوئي المضمّن.",
+          "افتراض أن المزوّدين الجدد مفعّلون: ما أضيف في 1.2.1 معطّل افتراضيًا.",
+          "تفعيل إعدادات MCP الجاهزة دون قراءتها: بعضها يستهلك رصيدًا مدفوعًا مسبقًا بحسب ملاحظات الإصدار."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**بقاء البيانات على حاسوبك يعتمد على النموذج والأدوات التي تختارها.** لم تفحص PromptQuorum حركة الشبكة للتطبيق."
+          "**بقاء البيانات على حاسوبك يعتمد على النموذج والأدوات التي تختارها.**"
         ],
         "items": [
           "يذكر README أن بيانات الدردشة والإعدادات تُخزَّن محلياً وأن وكلاء الشبكة (proxy) مدعومون.",
@@ -2647,7 +3134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2659,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "DeepChat 리뷰: MCP 지원 로컬 AI 채팅 클라이언트",
     "intro": "DeepChat은 로컬·클라우드 AI 모델과 채팅하고 에이전트를 실행하는 오픈소스 데스크톱 앱입니다. Ollama, LM Studio, 여러 클라우드 제공업체에 연결하며 MCP 도구, Skills, 메신저를 통한 원격 제어를 더했습니다. 이 리뷰는 설치, 로컬 모델, 컴퓨터 밖으로 나가는 데이터, 대안을 다룹니다.",
     "metaDescription": "DeepChat은 Ollama와 LM Studio로 로컬 AI를 쓰는 무료 Apache 2.0 데스크톱 클라이언트입니다. 클라우드 모델, MCP, 에이전트도 지원합니다. 설치와 한계를 정리했습니다.",
-    "twitterDescription": "DeepChat 리뷰: 로컬·클라우드 AI 모델, MCP, 에이전트를 지원하는 무료 데스크톱 클라이언트. 자료를 확인했으며 직접 테스트하지는 않았습니다.",
+    "twitterDescription": "DeepChat 리뷰: 로컬·클라우드 AI 모델, MCP, 에이전트를 지원하는 무료 데스크톱 클라이언트.",
     "audience": "로컬 모델, 클라우드 API, MCP 도구를 하나의 채팅 앱으로 쓰고 싶은 데스크톱 사용자를 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2674,7 +3161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**DeepChat은 로컬 모델(Ollama, LM Studio)과 클라우드 제공업체를 한 앱에 묶은 무료 오픈소스 데스크톱 채팅·에이전트 클라이언트입니다.** 대화가 내 컴퓨터에 남는지는 선택한 모델에 달려 있습니다. 이 리뷰는 저장소와 웹사이트를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**README에 따르면 DeepChat은 클라우드 제공업체와도 대화하는 같은 앱 안에서 Ollama 모델을 내려받아 실행할 수 있습니다.** 무료 오픈소스이며 LM Studio, MCP 도구, Skills도 지원한다고 안내합니다. 대화가 내 컴퓨터에 남는지는 선택한 모델에 달려 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "DeepChat은 로컬 AI 모델을 실행하나요?",
@@ -2682,7 +3169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "라이선스는 Apache 2.0이며 유료 요금제는 찾지 못했습니다.",
           "Windows, macOS, Linux용 설치 프로그램이 있어 터미널이 필요 없습니다.",
-          "웹사이트에서 개인정보 처리방침이나 운영자 정보를 찾지 못했습니다."
+          "README에 따르면 채팅과 설정 데이터는 로컬에 저장됩니다."
         ],
         "updatedDate": "2026-12-20"
       }
@@ -2707,6 +3194,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "로컬 모델",
         "anchor": "local-models"
+      },
+      {
+        "label": "DeepChat 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2752,8 +3255,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama, LM Studio, 그리고 OpenAI, Anthropic, Gemini, DeepSeek 같은 클라우드 제공업체에 연결합니다.",
           "MCP 서버, 설치 가능한 Skills, ACP 에이전트를 지원합니다.",
           "Telegram, Discord, Feishu/Lark, QQBot, WeChat iLink에서 세션을 원격 제어할 수 있습니다.",
-          "최신 안정 버전은 1.2.0이며 사전 릴리스 빌드는 며칠 간격으로 나옵니다.",
-          "데스크톱 앱만 있으며 휴대폰 앱은 나와 있지 않습니다."
+          "최신 안정 버전은 1.2.1이며 사전 릴리스 빌드는 며칠 간격으로 나옵니다.",
+          "Windows, macOS, Linux용 데스크톱 앱입니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 DeepChat를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트가 공개한 자료를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2773,15 +3282,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Windows",
-            "링크": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-windows-arm64.exe)"
+            "링크": "[.exe x64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-x64.exe) / [.exe Arm64](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-windows-arm64.exe)"
           },
           {
             "항목": "macOS",
-            "링크": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-x64.dmg)"
+            "링크": "[.dmg Apple silicon](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-arm64.dmg) / [.dmg Intel](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-mac-x64.dmg)"
           },
           {
             "항목": "Linux",
-            "링크": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-linux-amd64.deb)"
+            "링크": "[AppImage](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-x86_64.AppImage) / [.deb](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.1/DeepChat-1.2.1-linux-amd64.deb)"
           },
           {
             "항목": "Homebrew(macOS)",
@@ -2800,7 +3309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[deepchatai.cn](https://deepchatai.cn)"
           }
         ],
-        "note": "README는 macOS 14 이상을 요구하며, Linux에서는 내장 OCR에 glibc 2.38이 필요합니다. 표는 안정 버전 1.2.0으로 연결되고, 더 새로운 사전 릴리스 1.2.1-beta.1은 릴리스 페이지에 있습니다. 최소 하드웨어 사양은 밝혀져 있지 않습니다."
+        "note": "README는 macOS 14 이상을 요구하며, Linux에서는 내장 OCR에 glibc 2.38이 필요합니다. 표는 안정 버전 1.2.1으로 연결되고, 더 새로운 사전 릴리스 1.2.2-beta.1은 릴리스 페이지에 있습니다. 최소 하드웨어 사양은 밝혀져 있지 않습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2812,11 +3321,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "DeepChat": "1.2.0(안정)"
+            "DeepChat": "1.2.1(안정)"
           },
           {
             "항목": "최근 업데이트",
-            "DeepChat": "2026년 12월 20일"
+            "DeepChat": "2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2877,11 +3386,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "DeepChat 설정 방법",
+        "numberedItems": [
+          "GitHub Releases에서 설치 파일을 받거나 macOS에서 `brew install --cask deepchat`을 실행합니다.",
+          "DeepChat을 열고 설정 아이콘을 누릅니다.",
+          "Model Providers 탭에서 로컬 Ollama를 설정하거나 API 키를 추가합니다.",
+          "+ 버튼으로 대화를 시작하고 모델을 고릅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "macOS 14 이상. Windows와 Linux는 x64와 Arm64 빌드가 있습니다.",
+          "Linux에서는 해당 빌드의 내장 OCR과 S3 백업에 glibc 2.38이 필요합니다.",
+          "최소 RAM이나 GPU는 명시되어 있지 않으며 실행하는 로컬 모델이 결정합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "내장 Ollama 관리로 모델을 내려받아 대화합니다.",
+          "MCP 서버를 추가해 모델이 웹 검색 같은 도구를 호출하게 합니다.",
+          "Telegram이나 Discord에서 실행 중인 세션에 메시지를 보냅니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "실수로 베타 설치: 사전 릴리스가 자주 나오므로 최신 릴리스로 표시된 파일을 받으세요.",
+          "오래된 Linux 배포판: 내장 OCR을 쓰기 전에 glibc 버전을 확인하세요.",
+          "새 제공업체가 켜져 있다고 생각하기: 1.2.1에서 추가된 항목은 기본적으로 꺼져 있습니다.",
+          "MCP 프리셋을 읽지 않고 켜기: 릴리스 노트에 따르면 일부는 선불 크레딧을 사용합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**데이터가 내 컴퓨터에 남는지는 선택한 모델과 도구에 달려 있습니다.** PromptQuorum은 앱의 네트워크 트래픽을 확인하지 않았습니다."
+          "**데이터가 내 컴퓨터에 남는지는 선택한 모델과 도구에 달려 있습니다.**"
         ],
         "items": [
           "README는 채팅과 설정 데이터가 로컬에 저장되며 네트워크 프록시를 지원한다고 설명합니다.",
@@ -2976,5 +3523,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

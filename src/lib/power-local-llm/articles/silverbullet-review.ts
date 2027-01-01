@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -18,8 +18,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "SilverBullet Review: Markdown Knowledge Base with Optional Local Semantic Search and an MCP Server",
     "seoTitle": "SilverBullet Review: Markdown Notes, Local Search, MCP",
     "intro": "SilverBullet is a knowledge base built on a folder of Markdown files and scripted in Lua. It runs as a desktop app or as a self-hosted server. It has no built-in chat assistant, but it offers an optional semantic search that runs on your own machine and an MCP server for AI assistants you connect. This review covers editions, setup, the AI features, privacy and limits.",
-    "metaDescription": "SilverBullet is a Markdown knowledge base as desktop app or self-hosted server: MIT server, Desktop free for personal use, optional local semantic search and an MCP server for AI assistants. Setup, pricing and privacy checked.",
-    "twitterDescription": "SilverBullet review: Markdown knowledge base with an MIT server, a desktop app free for personal use, optional local semantic search and an MCP server for assistants you connect. Sources checked, not hands-on tested.",
+    "metaDescription": "SilverBullet is a Markdown knowledge base as a desktop app or self-hosted server: MIT server, optional local semantic search and an MCP server for AI.",
+    "twitterDescription": "SilverBullet review: Markdown knowledge base with an MIT server, a desktop app free for personal use, optional local semantic search and an MCP server for assistants you connect.",
     "audience": "People and teams who want plain Markdown files they control, who want to know what is free, what runs locally and what an MCP connection exposes to an AI assistant.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet is a Markdown knowledge base built on a folder of files, available as a desktop app and as a self-hosted server.** Its AI-related features are an optional semantic search that the documentation says runs locally and an MCP server that lets assistants you connect read and edit your pages. There is no built-in chat model. This review rests on the website, documentation and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**SilverBullet can search your Markdown notes by meaning with a model that runs on your own machine, and its MCP server lets an assistant you connect work with the same pages, per its documentation.** It is a knowledge base on a folder of files, as a desktop app or a self-hosted server. Semantic search is off by default and there is no built-in chat model.",
     "quickAnswerTop": {
       "en": {
         "question": "Does SilverBullet run AI on my computer?",
-        "answer": "Only the optional semantic search. According to the documentation it is off by default, runs on your server or in Desktop on your computer, and downloads one embedding model of about 220 MB. SilverBullet has no built-in chat model; its MCP server lets an assistant you connect read and edit your pages, and that content then reaches the assistant and its provider.",
+        "answer": "Yes, for its optional semantic search: according to the documentation it runs on your server or, in Desktop, on your computer, after downloading an embedding model of about 220 MB. There is no built-in chat model; an assistant connected through MCP receives the page content it reads, and so does its provider.",
         "bullets": [
           "SilverBullet Server is MIT-licensed; Desktop is proprietary and free for personal use and education.",
           "MCP is described as experimental in the documentation and is off by default.",
@@ -67,6 +67,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI features",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "How to Set Up SilverBullet",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,8 +128,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Server: MIT-licensed, free for any number of users; Desktop: proprietary, free for personal use and education, Pro at $50 per user per year for work use.",
           "Notes are Markdown files in a folder; the Server runs from Docker or a single binary, Desktop installs on macOS, Windows and Linux.",
           "Semantic search is optional, off by default and, per the documentation, runs locally with a downloaded embedding model of about 220 MB.",
-          "The MCP server is described as experimental and is off by default; page content read through it reaches the assistant and its provider.",
+          "MCP server: experimental and off by default, so you decide whether an assistant can read your pages.",
           "Latest GitHub release read: 3.0.1, published on 26 November 2026; the download page lists Desktop 3.0.2."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested SilverBullet. This review rests on the project’s own published pages."
+          }
         ]
       },
       "getIt": {
@@ -172,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "SilverBullet": "Last commit 22 December 2026"
+            "SilverBullet": "Last commit 1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -205,8 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "AI Features, Editions and Requirements",
         "content": [
-          "**SilverBullet has no built-in chat model; its AI-related parts are the optional local semantic search and the MCP server.** Semantic search is off by default and the documentation marks it beta.",
-          "PromptQuorum did not install SilverBullet or run either feature."
+          "**SilverBullet has no built-in chat model; its AI-related parts are the optional local semantic search and the MCP server.** Semantic search is off by default and the documentation marks it beta."
         ],
         "columns": [
           "Item",
@@ -235,6 +256,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up SilverBullet",
+        "numberedItems": [
+          "Download SilverBullet Desktop from the download page, or run the Server from Docker or the single binary.",
+          "In Desktop, choose New space from a starter kit, or Open space for an existing folder of Markdown files.",
+          "For search by meaning, open Settings, then Search, and check Enable semantic search (on a server this is an administrator setting).",
+          "To connect an assistant, turn on MCP: Settings, Advanced, MCP in Desktop, or Settings, APIs in the server dashboard."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "Desktop: Windows 10 or later (64-bit), Ubuntu 22.04 or newer on Intel or ARM64, and macOS on Apple silicon or Intel, according to the download page.",
+          "Semantic search: a one-time download of 220 MB and about 490 MB of memory. Spaces above 5,000 pages need you to opt in."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Press Ctrl-Shift-F (Cmd-Shift-F on macOS) and pick the Semantic mode to find pages that say the same thing in other words.",
+          "Connect Claude Code to a server space with `claude mcp add --transport http silverbullet https://notes.example.com/.mcp`.",
+          "Check Related Pages below a page for suggested links between notes."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "Results look incomplete right after a start: the search index is still building (documentation).",
+          "Running a browser client reset with `?resetClient=1` before syncing: unsynchronized edits are lost.",
+          "A page breaks after adding a script or style: reload with `?disableSpaceLua=1` to isolate it (troubleshooting page).",
+          "Leaving Desktop MCP on: it has no sign-in, so any program on your computer can use your spaces through it."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
@@ -246,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The Server asks an update server once a day for a newer version and sends its version, operating system, CPU architecture and Docker or binary mode; the policy says you can turn this off with SB_UPDATE_CHECK=0.",
           "A Pro license is checked periodically and sends the license key, an installation ID, the computer name and the app version; the policy also lists website analytics and Cloudflare and Paddle as processors.",
           "The documentation says page content read through MCP reaches the assistant and its provider, that pages in shared spaces can contain text meant to steer the assistant, and that Desktop MCP has no sign-in while it is on.",
-          "The Terms are governed by the laws of Poland and cover Desktop; PromptQuorum did not inspect network traffic."
+          "The Terms are governed by the laws of Poland and cover Desktop."
         ]
       },
       "vsAlternatives": {
@@ -293,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is the semantic search local?",
-            "a": "Yes, according to the documentation: it is off by default, runs on your server or computer and downloads one embedding model of about 220 MB. PromptQuorum did not test it."
+            "a": "Yes, according to the documentation: it is off by default, runs on your server or computer and downloads one embedding model of about 220 MB."
           },
           {
             "q": "How do I install SilverBullet?",
@@ -306,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "SilverBullet suits people and teams who want plain Markdown files, scripting in Lua and the option of a local semantic search, and who treat MCP as a deliberate choice to let an assistant read their pages.",
-          "The reservations: Desktop is proprietary and work use needs a Pro license, there is no built-in chat model, MCP is experimental and exposes page content to the assistant you connect, and it was not hands-on tested."
+          "The reservations: Desktop is proprietary and work use needs a Pro license, there is no built-in chat model, MCP is experimental and exposes page content to the assistant you connect."
         ]
       },
       "sources": {
@@ -319,7 +377,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Privacy policy](https://silverbullet.md/privacy) — update checks and license checks.",
           "[Terms](https://silverbullet.md/terms) — governing law.",
           "[Documentation](https://docs.silverbullet.md) — search, MCP and installation.",
-          "[GitHub repository](https://github.com/silverbulletmd/silverbullet) — README, licence and releases."
+          "[GitHub repository](https://github.com/silverbulletmd/silverbullet) — README, licence and releases.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -330,9 +392,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://silverbullet.md",
+    "nugget": {
+      "angle": "local search by meaning and MCP",
+      "fact": "The documentation describes optional semantic search that runs on your server or computer, plus an MCP server for assistants you connect.",
+      "sourceUrl": "https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -340,11 +409,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/silverbullet-review-hero-de.webp",
-    "title": "SilverBullet im Test: Markdown-Wissensdatenbank mit optionaler lokaler semantischer Suche und MCP-Server",
-    "seoTitle": "SilverBullet im Test: Markdown-Notizen, lokale Suche, MCP",
-    "intro": "SilverBullet ist eine Wissensdatenbank auf einem Ordner mit Markdown-Dateien und lässt sich in Lua skripten. Sie läuft als Desktop-App oder als selbst gehosteter Server. Einen eingebauten Chat-Assistenten gibt es nicht, aber eine optionale semantische Suche, die auf Ihrem eigenen Rechner läuft, und einen MCP-Server für KI-Assistenten, die Sie anbinden. Der Test behandelt Editionen, Einrichtung, die KI-Funktionen, Datenschutz und Grenzen.",
-    "metaDescription": "SilverBullet ist eine Markdown-Wissensdatenbank als Desktop-App oder selbst gehosteter Server: Server unter MIT, Desktop für den privaten Gebrauch gratis, optionale lokale semantische Suche und MCP-Server für KI-Assistenten. Einrichtung, Preise und Datenschutz geprüft.",
-    "twitterDescription": "SilverBullet im Test: Markdown-Wissensdatenbank mit MIT-Server, für den privaten Gebrauch kostenloser Desktop-App, optionaler lokaler semantischer Suche und MCP-Server für angebundene Assistenten. Quellen geprüft, nicht praktisch getestet.",
+    "title": "SilverBullet Rezension: Markdown-Wissensdatenbank mit optionaler lokaler semantischer Suche und MCP-Server",
+    "seoTitle": "SilverBullet Rezension: Markdown, lokale Suche, MCP",
+    "intro": "SilverBullet ist eine Wissensdatenbank auf einem Ordner mit Markdown-Dateien und lässt sich in Lua skripten. Sie läuft als Desktop-App oder als selbst gehosteter Server. Einen eingebauten Chat-Assistenten gibt es nicht, aber eine optionale semantische Suche, die auf Ihrem eigenen Rechner läuft, und einen MCP-Server für KI-Assistenten, die Sie anbinden. Diese Rezension behandelt Editionen, Einrichtung, die KI-Funktionen, Datenschutz und Grenzen.",
+    "metaDescription": "SilverBullet ist eine Markdown-Wissensdatenbank als Desktop-App oder eigener Server: MIT-Server, optionale lokale semantische Suche und MCP für KI.",
+    "twitterDescription": "SilverBullet Rezension: Markdown-Wissensdatenbank mit MIT-Server, für den privaten Gebrauch kostenloser Desktop-App, optionaler lokaler semantischer Suche und MCP-Server für angebundene Assistenten.",
     "audience": "Einzelpersonen und Teams, die Markdown-Dateien unter eigener Kontrolle wollen und wissen müssen, was kostenlos ist, was lokal läuft und was eine MCP-Verbindung einem KI-Assistenten offenlegt.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -359,11 +428,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet ist eine Markdown-Wissensdatenbank auf einem Ordner mit Dateien, als Desktop-App und als selbst gehosteter Server erhältlich.** Die KI-bezogenen Funktionen sind eine optionale semantische Suche, die laut Dokumentation lokal läuft, und ein MCP-Server, über den angebundene Assistenten Ihre Seiten lesen und bearbeiten können. Ein eingebautes Chat-Modell gibt es nicht. Der Test beruht auf Website, Dokumentation und Repository, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**SilverBullet durchsucht Ihre Markdown-Notizen laut Dokumentation nach Bedeutung mit einem Modell, das auf Ihrem eigenen Rechner läuft, und über den MCP-Server arbeitet ein angebundener Assistent mit denselben Seiten.** Es ist eine Wissensdatenbank auf einem Dateiordner, als Desktop-App oder selbst gehosteter Server. Die semantische Suche ist standardmäßig aus, ein Chat-Modell ist nicht eingebaut.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt SilverBullet KI auf meinem Rechner aus?",
-        "answer": "Nur die optionale semantische Suche. Laut Dokumentation ist sie standardmäßig aus, läuft auf Ihrem Server oder in Desktop auf Ihrem Rechner und lädt ein Embedding-Modell von etwa 220 MB herunter. Ein eingebautes Chat-Modell hat SilverBullet nicht; über den MCP-Server kann ein angebundener Assistent Ihre Seiten lesen und bearbeiten, und dieser Inhalt gelangt dann zum Assistenten und seinem Anbieter.",
+        "answer": "Ja, für die optionale semantische Suche: Laut Dokumentation läuft sie auf Ihrem Server oder in Desktop auf Ihrem Rechner, nach dem Download eines Embedding-Modells von etwa 220 MB. Ein Chat-Modell ist nicht eingebaut; ein per MCP angebundener Assistent erhält die gelesenen Seiteninhalte, ebenso sein Anbieter.",
         "bullets": [
           "SilverBullet Server steht unter der MIT-Lizenz; Desktop ist proprietär und für den privaten Gebrauch und die Ausbildung kostenlos.",
           "MCP wird in der Dokumentation als experimentell beschrieben und ist standardmäßig aus.",
@@ -392,6 +461,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI-Funktionen",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "SilverBullet einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -437,8 +522,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Server: MIT-lizenziert, kostenlos für beliebig viele Nutzer; Desktop: proprietär, für den privaten Gebrauch und die Ausbildung kostenlos, Pro für die Arbeit mit 50 $ pro Nutzer und Jahr.",
           "Notizen sind Markdown-Dateien in einem Ordner; der Server läuft mit Docker oder als einzelne Binärdatei, Desktop wird unter macOS, Windows und Linux installiert.",
           "Die semantische Suche ist optional, standardmäßig aus und läuft laut Dokumentation lokal mit einem heruntergeladenen Embedding-Modell von etwa 220 MB.",
-          "Der MCP-Server gilt als experimentell und ist standardmäßig aus; über ihn gelesener Seiteninhalt gelangt zum Assistenten und seinem Anbieter.",
+          "MCP-Server: experimentell und standardmäßig aus; Sie entscheiden also, ob ein Assistent Ihre Seiten lesen darf.",
           "Zuletzt gelesenes GitHub-Release: 3.0.1 vom 26. November 2026; die Download-Seite nennt Desktop 3.0.2."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat SilverBullet nicht selbst praktisch getestet. Diese Rezension stützt sich auf die veröffentlichten Seiten des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -497,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "SilverBullet": "Letzter Commit am 22. Dezember 2026"
+            "SilverBullet": "Letzter Commit am 1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -530,8 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "KI-Funktionen, Editionen und Voraussetzungen",
         "content": [
-          "**SilverBullet hat kein eingebautes Chat-Modell; die KI-bezogenen Teile sind die optionale lokale semantische Suche und der MCP-Server.** Die semantische Suche ist standardmäßig aus und in der Dokumentation als Beta gekennzeichnet.",
-          "PromptQuorum hat SilverBullet nicht installiert und keine der beiden Funktionen ausgeführt."
+          "**SilverBullet hat kein eingebautes Chat-Modell; die KI-bezogenen Teile sind die optionale lokale semantische Suche und der MCP-Server.** Die semantische Suche ist standardmäßig aus und in der Dokumentation als Beta gekennzeichnet."
         ],
         "columns": [
           "Punkt",
@@ -560,6 +650,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "SilverBullet einrichten",
+        "numberedItems": [
+          "SilverBullet Desktop von der Download-Seite laden oder den Server per Docker oder Einzeldatei betreiben.",
+          "In Desktop „New space“ aus einem Starter-Kit wählen oder mit „Open space“ einen vorhandenen Markdown-Ordner öffnen.",
+          "Für die Suche nach Bedeutung unter Settings, Search die Option „Enable semantic search“ aktivieren (auf dem Server eine Administratoreinstellung).",
+          "Für einen Assistenten MCP einschalten: in Desktop unter Settings, Advanced, MCP, auf dem Server im Dashboard unter Settings, APIs."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "Desktop laut Download-Seite: Windows 10 oder neuer (64 Bit), Ubuntu 22.04 oder neuer auf Intel oder ARM64 sowie macOS auf Apple Silicon oder Intel.",
+          "Semantische Suche: einmaliger Download von 220 MB und etwa 490 MB Arbeitsspeicher. Bereiche über 5.000 Seiten müssen ausdrücklich aktiviert werden."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Mit Strg-Umschalt-F (Cmd-Umschalt-F unter macOS) und dem Modus Semantic finden Sie Seiten, die dasselbe anders formulieren.",
+          "Claude Code mit einem Server-Bereich verbinden: `claude mcp add --transport http silverbullet https://notes.example.com/.mcp`.",
+          "Unter „Related Pages“ stehen Verknüpfungsvorschläge zwischen Notizen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "Kurz nach dem Start wirken Treffer unvollständig: Der Suchindex wird noch aufgebaut (Dokumentation).",
+          "Den Browser-Client mit `?resetClient=1` vor dem Synchronisieren zurücksetzen: Nicht synchronisierte Änderungen gehen verloren.",
+          "Eine Seite bricht nach neuem Skript oder Stil: Mit `?disableSpaceLua=1` neu laden und eingrenzen (Fehlerhilfe).",
+          "Desktop-MCP eingeschaltet lassen: Es hat keine Anmeldung, jedes Programm auf dem Rechner kann so Ihre Bereiche nutzen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
@@ -571,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Der Server fragt einmal täglich bei einem Update-Server nach einer neueren Version und sendet dabei seine Version, das Betriebssystem, die CPU-Architektur und den Docker- oder Binärmodus; laut Erklärung lässt sich das mit SB_UPDATE_CHECK=0 abschalten.",
           "Eine Pro-Lizenz wird regelmäßig geprüft und sendet dabei den Lizenzschlüssel, eine Installations-ID, den Computernamen und die App-Version; die Erklärung nennt außerdem Website-Analyse sowie Cloudflare und Paddle als Auftragsverarbeiter.",
           "Die Dokumentation sagt, dass über MCP gelesener Seiteninhalt zum Assistenten und seinem Anbieter gelangt, dass Seiten in gemeinsamen Spaces Text enthalten können, der den Assistenten steuern soll, und dass Desktop-MCP bei eingeschalteter Funktion keine Anmeldung hat.",
-          "Die Bedingungen unterliegen polnischem Recht und gelten für Desktop; PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "Die Bedingungen unterliegen polnischem Recht und gelten für Desktop."
         ]
       },
       "vsAlternatives": {
@@ -618,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist die semantische Suche lokal?",
-            "a": "Ja, laut Dokumentation: Sie ist standardmäßig aus, läuft auf Ihrem Server oder Rechner und lädt ein Embedding-Modell von etwa 220 MB herunter. PromptQuorum hat sie nicht getestet."
+            "a": "Ja, laut Dokumentation: Sie ist standardmäßig aus, läuft auf Ihrem Server oder Rechner und lädt ein Embedding-Modell von etwa 220 MB herunter."
           },
           {
             "q": "Wie installiere ich SilverBullet?",
@@ -631,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "SilverBullet eignet sich für Einzelpersonen und Teams, die einfache Markdown-Dateien, Skripting in Lua und die Möglichkeit einer lokalen semantischen Suche wollen und MCP als bewusste Entscheidung sehen, einem Assistenten das Lesen ihrer Seiten zu erlauben.",
-          "Die Vorbehalte: Desktop ist proprietär, und die Arbeit damit braucht eine Pro-Lizenz, es gibt kein eingebautes Chat-Modell, MCP ist experimentell und macht Seiteninhalt für den angebundenen Assistenten sichtbar, und es wurde nicht praktisch getestet."
+          "Die Vorbehalte: Desktop ist proprietär, und die Arbeit damit braucht eine Pro-Lizenz, es gibt kein eingebautes Chat-Modell, MCP ist experimentell und macht Seiteninhalt für den angebundenen Assistenten sichtbar."
         ]
       },
       "sources": {
@@ -644,7 +771,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Datenschutzerklärung](https://silverbullet.md/privacy) — Update- und Lizenzprüfungen.",
           "[Bedingungen](https://silverbullet.md/terms) — anwendbares Recht.",
           "[Dokumentation](https://docs.silverbullet.md) — Suche, MCP und Installation.",
-          "[GitHub-Repository](https://github.com/silverbulletmd/silverbullet) — README, Lizenz und Releases."
+          "[GitHub-Repository](https://github.com/silverbulletmd/silverbullet) — README, Lizenz und Releases.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -657,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -666,10 +797,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/silverbullet-review-hero-es.webp",
     "title": "Reseña de SilverBullet: base de conocimiento en Markdown con búsqueda semántica local opcional y servidor MCP",
-    "seoTitle": "Reseña de SilverBullet: notas Markdown, búsqueda local, MCP",
+    "seoTitle": "Reseña de SilverBullet: Markdown, búsqueda local, MCP",
     "intro": "SilverBullet es una base de conocimiento sobre una carpeta de archivos Markdown que se programa con Lua. Funciona como app de escritorio o como servidor autoalojado. No tiene asistente de chat integrado, pero ofrece una búsqueda semántica opcional que se ejecuta en tu propio equipo y un servidor MCP para los asistentes de IA que conectes. Esta reseña cubre ediciones, instalación, funciones de IA, privacidad y límites.",
-    "metaDescription": "SilverBullet es una base de conocimiento en Markdown como app de escritorio o servidor autoalojado: servidor MIT, Desktop gratis para uso personal, búsqueda semántica local opcional y servidor MCP para asistentes de IA. Instalación, precios y privacidad revisados.",
-    "twitterDescription": "Reseña de SilverBullet: base de conocimiento en Markdown con servidor MIT, app de escritorio gratis para uso personal, búsqueda semántica local opcional y servidor MCP para asistentes que conectes. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "SilverBullet es una base de conocimiento en Markdown, como app de escritorio o servidor propio: servidor MIT, búsqueda local opcional y MCP para IA.",
+    "twitterDescription": "Reseña de SilverBullet: base de conocimiento en Markdown con servidor MIT, app de escritorio gratis para uso personal, búsqueda semántica local opcional y servidor MCP para asistentes que conectes.",
     "audience": "Personas y equipos que quieren archivos Markdown bajo su control y necesitan saber qué es gratis, qué se ejecuta en local y qué expone una conexión MCP a un asistente de IA.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -684,11 +815,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet es una base de conocimiento en Markdown sobre una carpeta de archivos, disponible como app de escritorio y como servidor autoalojado.** Sus funciones relacionadas con la IA son una búsqueda semántica opcional que, según la documentación, se ejecuta en local y un servidor MCP que permite a los asistentes que conectes leer y editar tus páginas. No hay un modelo de chat integrado. Esta reseña se basa en el sitio web, la documentación y el repositorio, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Según su documentación, SilverBullet busca en tus notas Markdown por significado con un modelo que se ejecuta en tu propio equipo, y su servidor MCP permite que un asistente conectado trabaje con las mismas páginas.** Es una base de conocimiento sobre una carpeta de archivos, como app de escritorio o servidor autoalojado. La búsqueda semántica viene desactivada y no trae modelo de chat.",
     "quickAnswerTop": {
       "es": {
         "question": "¿SilverBullet ejecuta IA en mi equipo?",
-        "answer": "Solo la búsqueda semántica opcional. Según la documentación está desactivada por defecto, se ejecuta en tu servidor o en Desktop en tu equipo y descarga un modelo de embeddings de unos 220 MB. SilverBullet no tiene un modelo de chat integrado; su servidor MCP permite que un asistente conectado lea y edite tus páginas, y ese contenido llega entonces al asistente y a su proveedor.",
+        "answer": "Sí, para la búsqueda semántica opcional: según la documentación se ejecuta en tu servidor o, en Desktop, en tu ordenador, tras descargar un modelo de unos 220 MB. No hay modelo de chat integrado; un asistente conectado por MCP recibe el contenido de las páginas que lee, y también su proveedor.",
         "bullets": [
           "SilverBullet Server tiene licencia MIT; Desktop es propietario y gratuito para uso personal y educativo.",
           "La documentación describe MCP como experimental y viene desactivado por defecto.",
@@ -717,6 +848,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Funciones de IA",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Cómo configurar SilverBullet",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -762,8 +909,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Servidor: licencia MIT, gratis para cualquier número de usuarios; Desktop: propietario, gratis para uso personal y educativo, Pro a 50 USD por usuario al año para uso laboral.",
           "Las notas son archivos Markdown en una carpeta; el servidor se ejecuta con Docker o como un único binario y Desktop se instala en macOS, Windows y Linux.",
           "La búsqueda semántica es opcional, está desactivada por defecto y, según la documentación, se ejecuta en local con un modelo de embeddings descargado de unos 220 MB.",
-          "El servidor MCP se describe como experimental y viene desactivado por defecto; el contenido de páginas leído a través de él llega al asistente y a su proveedor.",
+          "Servidor MCP: experimental y desactivado de serie, así que tú decides si un asistente puede leer tus páginas.",
           "Última versión de GitHub leída: 3.0.1, publicada el 26 de noviembre de 2026; la página de descarga indica Desktop 3.0.2."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado SilverBullet en la práctica. Este análisis se basa en las páginas publicadas por el proyecto."
+          }
         ]
       },
       "getIt": {
@@ -822,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "SilverBullet": "Último commit el 22 de diciembre de 2026"
+            "SilverBullet": "Último commit el 1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -855,8 +1008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "Funciones de IA, ediciones y requisitos",
         "content": [
-          "**SilverBullet no tiene un modelo de chat integrado; sus partes relacionadas con la IA son la búsqueda semántica local opcional y el servidor MCP.** La búsqueda semántica está desactivada por defecto y la documentación la marca como beta.",
-          "PromptQuorum no instaló SilverBullet ni ejecutó ninguna de las dos funciones."
+          "**SilverBullet no tiene un modelo de chat integrado; sus partes relacionadas con la IA son la búsqueda semántica local opcional y el servidor MCP.** La búsqueda semántica está desactivada por defecto y la documentación la marca como beta."
         ],
         "columns": [
           "Elemento",
@@ -885,6 +1037,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar SilverBullet",
+        "numberedItems": [
+          "Descarga SilverBullet Desktop desde la página de descargas, o ejecuta el servidor con Docker o el binario único.",
+          "En Desktop, elige «New space» desde un kit inicial, o «Open space» para una carpeta Markdown existente.",
+          "Para buscar por significado, abre Settings, Search, y marca «Enable semantic search» (en un servidor es un ajuste de administrador).",
+          "Para conectar un asistente, activa MCP: Settings, Advanced, MCP en Desktop, o Settings, APIs en el panel del servidor."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Desktop, según la página de descargas: Windows 10 o posterior (64 bits), Ubuntu 22.04 o posterior en Intel o ARM64, y macOS en Apple silicon o Intel.",
+          "Búsqueda semántica: una descarga única de 220 MB y unos 490 MB de memoria. Por encima de 5.000 páginas hay que activarla expresamente."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Pulsa Ctrl-Mayús-F (Cmd-Mayús-F en macOS) y elige el modo Semantic para hallar páginas que dicen lo mismo con otras palabras.",
+          "Conecta Claude Code a un espacio del servidor con `claude mcp add --transport http silverbullet https://notes.example.com/.mcp`.",
+          "Mira «Related Pages» bajo una página para ver enlaces sugeridos entre notas."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "Resultados incompletos justo al arrancar: el índice de búsqueda aún se está creando (documentación).",
+          "Reiniciar el cliente web con `?resetClient=1` antes de sincronizar: se pierden los cambios sin sincronizar.",
+          "Una página falla tras añadir un script o estilo: recarga con `?disableSpaceLua=1` para aislarlo (solución de problemas).",
+          "Dejar activo el MCP de Desktop: no pide inicio de sesión y cualquier programa del equipo puede usar tus espacios."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
@@ -896,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El servidor consulta una vez al día a un servidor de actualizaciones si hay una versión nueva y envía su versión, el sistema operativo, la arquitectura de CPU y si se ejecuta con Docker o como binario; según la política se puede desactivar con SB_UPDATE_CHECK=0.",
           "Una licencia Pro se comprueba periódicamente y envía la clave de licencia, un ID de instalación, el nombre del equipo y la versión de la app; la política también menciona la analítica del sitio web y a Cloudflare y Paddle como encargados.",
           "La documentación dice que el contenido de páginas leído por MCP llega al asistente y a su proveedor, que las páginas de espacios compartidos pueden contener texto pensado para dirigir al asistente y que el MCP de Desktop no tiene inicio de sesión mientras está activado.",
-          "Las condiciones se rigen por las leyes de Polonia y cubren Desktop; PromptQuorum no inspeccionó el tráfico de red."
+          "Las condiciones se rigen por las leyes de Polonia y cubren Desktop."
         ]
       },
       "vsAlternatives": {
@@ -943,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿La búsqueda semántica es local?",
-            "a": "Sí, según la documentación: está desactivada por defecto, se ejecuta en tu servidor o equipo y descarga un modelo de embeddings de unos 220 MB. PromptQuorum no la probó."
+            "a": "Sí, según la documentación: está desactivada por defecto, se ejecuta en tu servidor o equipo y descarga un modelo de embeddings de unos 220 MB."
           },
           {
             "q": "¿Cómo instalo SilverBullet?",
@@ -969,7 +1158,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Política de privacidad](https://silverbullet.md/privacy) — comprobaciones de actualización y licencia.",
           "[Condiciones](https://silverbullet.md/terms) — ley aplicable.",
           "[Documentación](https://docs.silverbullet.md) — búsqueda, MCP e instalación.",
-          "[Repositorio de GitHub](https://github.com/silverbulletmd/silverbullet) — README, licencia y versiones."
+          "[Repositorio de GitHub](https://github.com/silverbulletmd/silverbullet) — README, licencia y versiones.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -982,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -990,11 +1183,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/silverbullet-review-hero-fr.webp",
-    "title": "Test de SilverBullet : base de connaissances Markdown avec recherche sémantique locale optionnelle et serveur MCP",
-    "seoTitle": "Test de SilverBullet : notes Markdown, recherche locale, MCP",
-    "intro": "SilverBullet est une base de connaissances construite sur un dossier de fichiers Markdown et scriptable en Lua. Elle fonctionne en application de bureau ou en serveur auto-hébergé. Elle n’a pas d’assistant de chat intégré, mais propose une recherche sémantique optionnelle qui s’exécute sur votre propre machine et un serveur MCP pour les assistants d’IA que vous connectez. Ce test couvre les éditions, l’installation, les fonctions d’IA, la confidentialité et les limites.",
-    "metaDescription": "SilverBullet est une base de connaissances Markdown en application de bureau ou serveur auto-hébergé : serveur MIT, Desktop gratuit pour un usage personnel, recherche sémantique locale optionnelle et serveur MCP pour assistants d’IA. Installation, prix et confidentialité vérifiés.",
-    "twitterDescription": "Test de SilverBullet : base de connaissances Markdown avec serveur MIT, application de bureau gratuite pour un usage personnel, recherche sémantique locale optionnelle et serveur MCP pour les assistants connectés. Sources vérifiées, pas de test pratique.",
+    "title": "Avis sur SilverBullet : base de connaissances Markdown avec recherche sémantique locale optionnelle et serveur MCP",
+    "seoTitle": "Avis sur SilverBullet : Markdown, recherche locale, MCP",
+    "intro": "SilverBullet est une base de connaissances construite sur un dossier de fichiers Markdown et scriptable en Lua. Elle fonctionne en application de bureau ou en serveur auto-hébergé. Elle n’a pas d’assistant de chat intégré, mais propose une recherche sémantique optionnelle qui s’exécute sur votre propre machine et un serveur MCP pour les assistants d’IA que vous connectez. Cet article couvre les éditions, l’installation, les fonctions d’IA, la confidentialité et les limites.",
+    "metaDescription": "SilverBullet est une base de connaissances Markdown, en appli de bureau ou serveur auto-hébergé : serveur MIT, recherche locale optionnelle et MCP.",
+    "twitterDescription": "Avis sur SilverBullet : base de connaissances Markdown avec serveur MIT, application de bureau gratuite pour un usage personnel, recherche sémantique locale optionnelle et serveur MCP pour les assistants connectés.",
     "audience": "Particuliers et équipes qui veulent des fichiers Markdown sous leur contrôle et doivent savoir ce qui est gratuit, ce qui tourne en local et ce qu’une connexion MCP expose à un assistant d’IA.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1009,11 +1202,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet est une base de connaissances Markdown construite sur un dossier de fichiers, disponible en application de bureau et en serveur auto-hébergé.** Ses fonctions liées à l’IA sont une recherche sémantique optionnelle qui, selon la documentation, s’exécute en local et un serveur MCP qui permet aux assistants que vous connectez de lire et modifier vos pages. Il n’y a pas de modèle de chat intégré. Ce test s’appuie sur le site web, la documentation et le dépôt, pas sur un test pratique.",
+    "leadAnswerBlock": "**Selon sa documentation, SilverBullet cherche dans vos notes Markdown par le sens avec un modèle qui tourne sur votre propre machine, et son serveur MCP permet à un assistant connecté de travailler sur les mêmes pages.** C’est une base de connaissances sur un dossier de fichiers, en application de bureau ou en serveur auto-hébergé. La recherche sémantique est désactivée par défaut et aucun modèle de chat n’est intégré.",
     "quickAnswerTop": {
       "fr": {
         "question": "SilverBullet exécute-t-il de l’IA sur mon ordinateur ?",
-        "answer": "Seulement la recherche sémantique optionnelle. Selon la documentation, elle est désactivée par défaut, s’exécute sur votre serveur ou dans Desktop sur votre ordinateur et télécharge un modèle d’embeddings d’environ 220 Mo. SilverBullet n’a pas de modèle de chat intégré ; son serveur MCP permet à un assistant connecté de lire et modifier vos pages, et ce contenu parvient alors à l’assistant et à son fournisseur.",
+        "answer": "Oui, pour la recherche sémantique optionnelle : selon la documentation, elle tourne sur votre serveur ou, avec Desktop, sur votre ordinateur, après le téléchargement d’un modèle d’environ 220 Mo. Aucun modèle de chat n’est intégré ; un assistant connecté par MCP reçoit le contenu des pages qu’il lit, tout comme son fournisseur.",
         "bullets": [
           "SilverBullet Server est sous licence MIT ; Desktop est propriétaire et gratuit pour un usage personnel et éducatif.",
           "La documentation décrit MCP comme expérimental ; il est désactivé par défaut.",
@@ -1042,6 +1235,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Fonctions d’IA",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Installer et configurer SilverBullet",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1087,8 +1296,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Serveur : licence MIT, gratuit pour un nombre illimité d’utilisateurs ; Desktop : propriétaire, gratuit pour un usage personnel et éducatif, Pro à 50 $ par utilisateur et par an pour un usage professionnel.",
           "Les notes sont des fichiers Markdown dans un dossier ; le serveur tourne avec Docker ou en binaire unique, Desktop s’installe sur macOS, Windows et Linux.",
           "La recherche sémantique est optionnelle, désactivée par défaut et, selon la documentation, s’exécute en local avec un modèle d’embeddings téléchargé d’environ 220 Mo.",
-          "Le serveur MCP est décrit comme expérimental et désactivé par défaut ; le contenu de pages lu par son intermédiaire parvient à l’assistant et à son fournisseur.",
+          "Serveur MCP : expérimental et désactivé par défaut ; c’est vous qui décidez si un assistant peut lire vos pages.",
           "Dernière version GitHub lue : 3.0.1, publiée le 26 novembre 2026 ; la page de téléchargement indique Desktop 3.0.2."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé SilverBullet en pratique. Cet article s’appuie sur les pages publiées par le projet."
+          }
         ]
       },
       "getIt": {
@@ -1147,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "SilverBullet": "Dernier commit le 22 décembre 2026"
+            "SilverBullet": "Dernier commit le 1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1180,8 +1395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "Fonctions d’IA, éditions et prérequis",
         "content": [
-          "**SilverBullet n’a pas de modèle de chat intégré ; ses éléments liés à l’IA sont la recherche sémantique locale optionnelle et le serveur MCP.** La recherche sémantique est désactivée par défaut et la documentation la signale comme bêta.",
-          "PromptQuorum n’a pas installé SilverBullet ni exécuté l’une ou l’autre de ces fonctions."
+          "**SilverBullet n’a pas de modèle de chat intégré ; ses éléments liés à l’IA sont la recherche sémantique locale optionnelle et le serveur MCP.** La recherche sémantique est désactivée par défaut et la documentation la signale comme bêta."
         ],
         "columns": [
           "Élément",
@@ -1210,6 +1424,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer SilverBullet",
+        "numberedItems": [
+          "Téléchargez SilverBullet Desktop depuis la page de téléchargement, ou lancez le serveur avec Docker ou le binaire unique.",
+          "Dans Desktop, choisissez « New space » à partir d’un kit de démarrage, ou « Open space » pour un dossier Markdown existant.",
+          "Pour chercher par le sens, ouvrez Settings, puis Search, et cochez « Enable semantic search » (réglage administrateur sur un serveur).",
+          "Pour connecter un assistant, activez MCP : Settings, Advanced, MCP dans Desktop, ou Settings, APIs dans le tableau de bord du serveur."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "Desktop, selon la page de téléchargement : Windows 10 ou ultérieur (64 bits), Ubuntu 22.04 ou plus récent (Intel ou ARM64) et macOS sur puce Apple ou Intel.",
+          "Recherche sémantique : un téléchargement unique de 220 Mo et environ 490 Mo de mémoire. Au-delà de 5 000 pages, il faut l’activer explicitement."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "Avec Ctrl-Maj-F (Cmd-Maj-F sous macOS) et le mode Semantic, retrouvez des pages qui disent la même chose autrement.",
+          "Connectez Claude Code à un espace serveur : `claude mcp add --transport http silverbullet https://notes.example.com/.mcp`.",
+          "Consultez « Related Pages » sous une page pour des liens suggérés entre notes."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "Résultats incomplets juste après le démarrage : l’index de recherche est encore en construction (documentation).",
+          "Réinitialiser le client web avec `?resetClient=1` avant la synchronisation : les modifications non synchronisées sont perdues.",
+          "Une page casse après l’ajout d’un script ou d’un style : rechargez avec `?disableSpaceLua=1` pour isoler la cause (dépannage).",
+          "Laisser le MCP de Desktop actif : il n’a pas d’authentification, tout programme de l’ordinateur peut utiliser vos espaces."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
@@ -1221,7 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le serveur interroge une fois par jour un serveur de mises à jour pour savoir si une version plus récente existe et envoie sa version, le système d’exploitation, l’architecture du processeur et le mode Docker ou binaire ; selon la politique, on peut le désactiver avec SB_UPDATE_CHECK=0.",
           "Une licence Pro est vérifiée périodiquement et envoie la clé de licence, un identifiant d’installation, le nom de l’ordinateur et la version de l’application ; la politique cite aussi l’analyse du site web et Cloudflare et Paddle comme sous-traitants.",
           "La documentation indique que le contenu de pages lu via MCP parvient à l’assistant et à son fournisseur, que des pages d’espaces partagés peuvent contenir du texte destiné à piloter l’assistant et que le MCP de Desktop n’a pas d’authentification tant qu’il est activé.",
-          "Les conditions sont régies par le droit polonais et couvrent Desktop ; PromptQuorum n’a pas inspecté le trafic réseau."
+          "Les conditions sont régies par le droit polonais et couvrent Desktop."
         ]
       },
       "vsAlternatives": {
@@ -1268,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "La recherche sémantique est-elle locale ?",
-            "a": "Oui, selon la documentation : elle est désactivée par défaut, s’exécute sur votre serveur ou votre ordinateur et télécharge un modèle d’embeddings d’environ 220 Mo. PromptQuorum ne l’a pas testée."
+            "a": "Oui, selon la documentation : elle est désactivée par défaut, s’exécute sur votre serveur ou votre ordinateur et télécharge un modèle d’embeddings d’environ 220 Mo."
           },
           {
             "q": "Comment installer SilverBullet ?",
@@ -1281,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "SilverBullet convient aux particuliers et aux équipes qui veulent de simples fichiers Markdown, du scripting en Lua et la possibilité d’une recherche sémantique locale, et qui voient MCP comme un choix délibéré de laisser un assistant lire leurs pages.",
-          "Les réserves : Desktop est propriétaire et l’usage professionnel demande une licence Pro, il n’y a pas de modèle de chat intégré, MCP est expérimental et expose le contenu des pages à l’assistant que vous connectez, et l’outil n’a pas été testé en pratique."
+          "Les réserves : Desktop est propriétaire et l’usage professionnel demande une licence Pro, il n’y a pas de modèle de chat intégré, MCP est expérimental et expose le contenu des pages à l’assistant que vous connectez."
         ]
       },
       "sources": {
@@ -1294,7 +1545,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Politique de confidentialité](https://silverbullet.md/privacy) — vérifications de mise à jour et de licence.",
           "[Conditions](https://silverbullet.md/terms) — droit applicable.",
           "[Documentation](https://docs.silverbullet.md) — recherche, MCP et installation.",
-          "[Dépôt GitHub](https://github.com/silverbulletmd/silverbullet) — README, licence et versions."
+          "[Dépôt GitHub](https://github.com/silverbulletmd/silverbullet) — README, licence et versions.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -1307,7 +1562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1316,10 +1571,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/silverbullet-review-hero-ja.webp",
     "title": "SilverBulletレビュー：ローカルのセマンティック検索（任意）とMCPサーバーを備えたMarkdownナレッジベース",
-    "seoTitle": "SilverBulletレビュー：Markdownノート、ローカル検索、MCP",
+    "seoTitle": "SilverBulletレビュー：Markdownと検索、MCP",
     "intro": "SilverBulletは、Markdownファイルのフォルダーを土台にした、Luaでスクリプト化できるナレッジベースです。デスクトップアプリとして、またはセルフホストのサーバーとして動きます。チャットアシスタントは内蔵していませんが、自分のマシンで動く任意のセマンティック検索と、接続したAIアシスタント向けのMCPサーバーがあります。このレビューでは、エディション、セットアップ、AI関連機能、プライバシー、制約を確認します。",
-    "metaDescription": "SilverBulletは、デスクトップアプリまたはセルフホストのサーバーとして使えるMarkdownナレッジベース。サーバーはMIT、Desktopは個人利用なら無料、任意のローカルセマンティック検索とAIアシスタント向けMCPサーバーを備えます。設置、価格、プライバシーを確認。",
-    "twitterDescription": "SilverBulletのレビュー：MITのサーバー、個人利用なら無料のデスクトップアプリ、任意のローカルセマンティック検索、接続したアシスタント向けのMCPサーバーを備えたMarkdownナレッジベース。出典確認済み、実機検証なし。",
+    "metaDescription": "SilverBulletは、デスクトップアプリや自前サーバーで使えるMarkdownナレッジベース。サーバーはMITで、任意のローカル意味検索とAI向けMCPサーバーを備えます。",
+    "twitterDescription": "SilverBulletのレビュー：MITのサーバー、個人利用なら無料のデスクトップアプリ、任意のローカルセマンティック検索、接続したアシスタント向けのMCPサーバーを備えたMarkdownナレッジベース。",
     "audience": "自分で管理できるMarkdownファイルを求める個人やチームで、何が無料か、何がローカルで動くか、MCP接続でAIアシスタントに何が見えるかを知りたい人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1334,11 +1589,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBulletは、ファイルのフォルダーを土台にしたMarkdownナレッジベースで、デスクトップアプリとセルフホストのサーバーの両方があります。** AI関連の機能は、ドキュメントによればローカルで動く任意のセマンティック検索と、接続したアシスタントがページを読んだり編集したりできるMCPサーバーです。チャットモデルは内蔵されていません。このレビューはWebサイト、ドキュメント、リポジトリに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**ドキュメントによれば、SilverBulletは自分のマシンで動くモデルでMarkdownノートを意味から検索でき、MCPサーバーを通じて接続したアシスタントが同じページを扱えます。** ファイルのフォルダーを土台にしたナレッジベースで、デスクトップアプリかセルフホストのサーバーとして使います。セマンティック検索は初期状態でオフで、チャットモデルは内蔵されていません。",
     "quickAnswerTop": {
       "ja": {
         "question": "SilverBulletは自分のコンピューターでAIを動かしますか？",
-        "answer": "動かすのは任意のセマンティック検索だけです。ドキュメントによれば、初期状態ではオフで、サーバーまたはDesktopのコンピューター上で動き、約220 MBの埋め込みモデルを1つダウンロードします。SilverBulletにチャットモデルは内蔵されていません。MCPサーバーを使うと、接続したアシスタントがページを読んだり編集したりでき、その内容はアシスタントとそのプロバイダーに届きます。",
+        "answer": "任意のセマンティック検索については動きます。ドキュメントによれば、約220MBの埋め込みモデルをダウンロードした後、サーバー上、DesktopではPC上で実行されます。チャットモデルは内蔵されておらず、MCPで接続したアシスタントとその提供元には読み取ったページの内容が渡ります。",
         "bullets": [
           "SilverBullet ServerはMIT。Desktopはプロプライエタリで、個人利用と教育利用は無料。",
           "MCPはドキュメントで実験的とされ、初期状態ではオフ。",
@@ -1367,6 +1622,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI関連機能",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "SilverBulletのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "動作要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1412,8 +1683,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "サーバーはMITで利用者数無制限に無料。Desktopはプロプライエタリで、個人利用と教育利用は無料、仕事での利用はProで1ユーザー年額50ドル。",
           "ノートはフォルダー内のMarkdownファイル。サーバーはDockerまたは単一バイナリで動き、DesktopはmacOS、Windows、Linuxにインストールします。",
           "セマンティック検索は任意で、初期状態ではオフ。ドキュメントによれば、約220 MBの埋め込みモデルをダウンロードしてローカルで動きます。",
-          "MCPサーバーは実験的とされ、初期状態ではオフ。経由して読まれたページの内容は、アシスタントとそのプロバイダーに届きます。",
+          "MCPサーバー：実験的機能で初期状態はオフ。アシスタントにページを読ませるかは自分で決められます。",
           "確認したGitHubの最新リリースは2026年11月26日公開の3.0.1で、ダウンロードページにはDesktop 3.0.2が表示されています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはSilverBulletを実機で検証していません。本レビューはプロジェクトが公開している情報に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1472,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "SilverBullet": "最終コミット 2026年12月22日"
+            "SilverBullet": "最終コミット 2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1505,8 +1782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "AI関連機能、エディション、前提条件",
         "content": [
-          "**SilverBulletにチャットモデルは内蔵されておらず、AI関連の機能は任意のローカルセマンティック検索とMCPサーバーです。** セマンティック検索は初期状態ではオフで、ドキュメントではベータとされています。",
-          "PromptQuorumはSilverBulletをインストールしておらず、どちらの機能も実行していません。"
+          "**SilverBulletにチャットモデルは内蔵されておらず、AI関連の機能は任意のローカルセマンティック検索とMCPサーバーです。** セマンティック検索は初期状態ではオフで、ドキュメントではベータとされています。"
         ],
         "columns": [
           "項目",
@@ -1535,6 +1811,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "SilverBulletのセットアップ手順",
+        "numberedItems": [
+          "ダウンロードページからSilverBullet Desktopを入手するか、Dockerまたは単体バイナリでサーバーを起動します。",
+          "Desktopではスターターキットから「New space」を作るか、「Open space」で既存のMarkdownフォルダーを開きます。",
+          "意味検索を使うには、Settings、Searchで「Enable semantic search」にチェックを入れます（サーバーでは管理者の設定です）。",
+          "アシスタントを接続するにはMCPをオンにします。DesktopはSettings、Advanced、MCP、サーバーはダッシュボードのSettings、APIsです。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "動作要件",
+        "items": [
+          "ダウンロードページによると、Desktopは64ビットのWindows 10以降、IntelまたはARM64のUbuntu 22.04以降、Apple siliconまたはIntelのmacOSに対応します。",
+          "セマンティック検索は初回に220MBをダウンロードし、メモリを約490MB使います。5,000ページを超える場合は明示的な有効化が必要です。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "Ctrl-Shift-F（macOSはCmd-Shift-F）でSemanticモードを選ぶと、別の言い回しで同じことを書いたページが見つかります。",
+          "`claude mcp add --transport http silverbullet https://notes.example.com/.mcp`でClaude Codeをサーバーのスペースに接続します。",
+          "ページ下の「Related Pages」で、ノート同士のリンク候補を確認します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "起動直後に結果が不完全：検索インデックスを構築中です（ドキュメント）。",
+          "同期前に`?resetClient=1`でブラウザ側をリセットすると、未同期の編集が失われます。",
+          "スクリプトやスタイル追加後に表示が崩れる：`?disableSpaceLua=1`で再読み込みして切り分けます（トラブルシューティング）。",
+          "DesktopのMCPを有効なままにする：認証がないため、PC上のどのプログラムからもスペースを利用できます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
@@ -1546,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "サーバーは1日1回、更新サーバーに新しいバージョンがあるか問い合わせ、バージョン、OS、CPUアーキテクチャ、Dockerかバイナリかを送ります。ポリシーによれば、SB_UPDATE_CHECK=0でオフにできます。",
           "Proライセンスは定期的に確認され、ライセンスキー、インストールID、コンピューター名、アプリのバージョンが送られます。ポリシーはほかにWebサイトの分析と、処理者としてCloudflareとPaddleを挙げています。",
           "ドキュメントは、MCP経由で読まれたページの内容がアシスタントとそのプロバイダーに届くこと、共有スペースのページにはアシスタントを誘導するためのテキストが含まれうること、DesktopのMCPはオンの間サインインがないことを述べています。",
-          "利用規約はポーランド法に準拠するとされ、Desktopを対象としています。PromptQuorumはネットワーク通信の確認を行っていません。"
+          "利用規約はポーランド法に準拠するとされ、Desktopを対象としています。"
         ]
       },
       "vsAlternatives": {
@@ -1593,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "セマンティック検索はローカルですか？",
-            "a": "ドキュメントによればローカルです。初期状態ではオフで、サーバーまたはコンピューター上で動き、約220 MBの埋め込みモデルを1つダウンロードします。PromptQuorumは試していません。"
+            "a": "ドキュメントによればローカルです。初期状態ではオフで、サーバーまたはコンピューター上で動き、約220 MBの埋め込みモデルを1つダウンロードします。"
           },
           {
             "q": "SilverBulletはどうやってインストールしますか？",
@@ -1606,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "SilverBulletは、普通のMarkdownファイル、Luaでのスクリプト、ローカルのセマンティック検索という選択肢を求め、MCPをアシスタントにページを読ませるための意図的な選択として扱える個人やチームに向いています。",
-          "留保点：Desktopはプロプライエタリで仕事での利用にはProライセンスが必要なこと、チャットモデルが内蔵されていないこと、MCPが実験的で接続したアシスタントにページの内容が渡ること、実機での検証を行っていないこと。"
+          "留保点：Desktopはプロプライエタリで仕事での利用にはProライセンスが必要なこと、チャットモデルが内蔵されていないこと、MCPが実験的で接続したアシスタントにページの内容が渡ること。"
         ]
       },
       "sources": {
@@ -1619,7 +1932,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[プライバシーポリシー](https://silverbullet.md/privacy) — 更新確認とライセンス確認。",
           "[利用規約](https://silverbullet.md/terms) — 準拠法。",
           "[ドキュメント](https://docs.silverbullet.md) — 検索、MCP、インストール。",
-          "[GitHubリポジトリ](https://github.com/silverbulletmd/silverbullet) — README、ライセンス、リリース。"
+          "[GitHubリポジトリ](https://github.com/silverbulletmd/silverbullet) — README、ライセンス、リリース。",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -1632,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1641,10 +1958,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/silverbullet-review-hero-zh.webp",
     "title": "SilverBullet 评测：带可选本地语义搜索和 MCP 服务器的 Markdown 知识库",
-    "seoTitle": "SilverBullet 评测：Markdown 笔记、本地搜索、MCP",
+    "seoTitle": "SilverBullet 评测：Markdown、本地搜索",
     "intro": "SilverBullet 是建立在 Markdown 文件夹之上、可用 Lua 编写脚本的知识库，既可作为桌面应用运行，也可作为自托管服务器运行。它没有内置聊天助手，但提供在你自己机器上运行的可选语义搜索，以及供你所连接的 AI 助手使用的 MCP 服务器。本评测涵盖版本、安装、AI 相关功能、隐私和限制。",
     "metaDescription": "SilverBullet 是 Markdown 知识库，可用桌面应用或自托管服务器：服务器为 MIT，桌面端个人使用免费，提供可选本地语义搜索和面向 AI 助手的 MCP 服务器。已核查安装、价格与隐私。",
-    "twitterDescription": "SilverBullet 评测：Markdown 知识库，MIT 服务器，个人使用免费的桌面应用，可选本地语义搜索，并有供所连接助手使用的 MCP 服务器。已核查来源，未实机测试。",
+    "twitterDescription": "SilverBullet 评测：Markdown 知识库，MIT 服务器，个人使用免费的桌面应用，可选本地语义搜索，并有供所连接助手使用的 MCP 服务器。",
     "audience": "想要自己掌控 Markdown 文件的个人和团队，需要了解哪些免费、哪些在本地运行，以及 MCP 连接会让 AI 助手看到什么。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1659,11 +1976,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet 是建立在文件夹之上的 Markdown 知识库，提供桌面应用和自托管服务器两种形式。** 与 AI 相关的功能是据文档在本地运行的可选语义搜索，以及让你所连接的助手读取和编辑页面的 MCP 服务器。它没有内置聊天模型。本评测依据网站、文档和代码仓库，未做实机测试。",
+    "leadAnswerBlock": "**据文档，SilverBullet 能用在你自己机器上运行的模型按语义搜索 Markdown 笔记，其 MCP 服务器还能让你连接的助手处理同样的页面。** 它是建立在文件夹上的知识库，可作桌面应用或自托管服务器。语义搜索默认关闭，没有内置聊天模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "SilverBullet 会在我的电脑上运行 AI 吗？",
-        "answer": "只有可选的语义搜索。据文档，它默认关闭，在你的服务器或 Desktop 所在的电脑上运行，并下载一个约 220 MB 的嵌入模型。SilverBullet 没有内置聊天模型；其 MCP 服务器让你所连接的助手读取和编辑页面，这些内容随后会到达该助手及其提供商。",
+        "answer": "就可选的语义搜索而言是的：据文档，下载约 220 MB 的嵌入模型后，它在你的服务器上运行，Desktop 则在你的电脑上运行。没有内置聊天模型；通过 MCP 连接的助手及其服务商会收到它读取的页面内容。",
         "bullets": [
           "SilverBullet Server 为 MIT 许可；Desktop 为专有软件，个人和教育使用免费。",
           "文档将 MCP 描述为实验性功能，默认关闭。",
@@ -1692,6 +2009,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 相关功能",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "SilverBullet 安装与设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1737,8 +2070,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "服务器：MIT 许可，用户数不限，免费；Desktop：专有软件，个人和教育使用免费，工作使用的 Pro 为每用户每年 50 美元。",
           "笔记是文件夹里的 Markdown 文件；服务器可用 Docker 或单个二进制文件运行，Desktop 可安装在 macOS、Windows 和 Linux 上。",
           "语义搜索是可选功能，默认关闭，据文档会下载约 220 MB 的嵌入模型并在本地运行。",
-          "MCP 服务器被描述为实验性功能，默认关闭；通过它读取的页面内容会到达助手及其提供商。",
+          "MCP 服务器：实验性功能，默认关闭，是否让助手读取页面由你决定。",
           "已查看的 GitHub 最新发行版为 2026 年 11 月 26 日发布的 3.0.1；下载页列出 Desktop 3.0.2。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 SilverBullet 做实机测试。本评测依据项目自己发布的页面。"
+          }
         ]
       },
       "getIt": {
@@ -1830,8 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "AI 相关功能、版本与要求",
         "content": [
-          "**SilverBullet 没有内置聊天模型；与 AI 相关的部分是可选的本地语义搜索和 MCP 服务器。** 语义搜索默认关闭，文档将其标为 beta。",
-          "PromptQuorum 没有安装 SilverBullet，也没有运行这两项功能。"
+          "**SilverBullet 没有内置聊天模型；与 AI 相关的部分是可选的本地语义搜索和 MCP 服务器。** 语义搜索默认关闭，文档将其标为 beta。"
         ],
         "columns": [
           "项目",
@@ -1860,6 +2198,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "SilverBullet 安装与设置步骤",
+        "numberedItems": [
+          "从下载页获取 SilverBullet Desktop，或用 Docker 或单一二进制文件运行服务器。",
+          "在 Desktop 中用起步套件“New space”，或用“Open space”打开已有的 Markdown 文件夹。",
+          "要按语义搜索，打开 Settings、Search，勾选“Enable semantic search”（服务器上需管理员设置）。",
+          "要连接助手，开启 MCP：Desktop 中为 Settings、Advanced、MCP；服务器在面板的 Settings、APIs。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "下载页称 Desktop 支持 64 位 Windows 10 或更高版本、Intel 或 ARM64 上的 Ubuntu 22.04 或更高版本，以及 Apple silicon 或 Intel 的 macOS。",
+          "语义搜索需一次性下载 220 MB，占用约 490 MB 内存。超过 5,000 页的空间需手动启用。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "按 Ctrl-Shift-F（macOS 为 Cmd-Shift-F）并选择 Semantic 模式，找出用不同说法表达同一内容的页面。",
+          "用 `claude mcp add --transport http silverbullet https://notes.example.com/.mcp` 把 Claude Code 连到服务器空间。",
+          "在页面下方查看“Related Pages”的笔记关联建议。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "刚启动时结果不全：搜索索引仍在构建（文档）。",
+          "同步前用 `?resetClient=1` 重置浏览器端：未同步的编辑会丢失。",
+          "添加脚本或样式后页面异常：用 `?disableSpaceLua=1` 重新加载排查（故障排除页）。",
+          "一直开着 Desktop 的 MCP：它没有登录验证，本机任何程序都能使用你的空间。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
@@ -1871,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "服务器每天向更新服务器查询一次是否有新版本，并发送其版本、操作系统、CPU 架构以及是 Docker 还是二进制文件模式；据政策，可用 SB_UPDATE_CHECK=0 关闭。",
           "Pro 许可证会被定期检查，发送许可证密钥、安装 ID、计算机名称和应用版本；政策还列出了网站分析，以及作为处理方的 Cloudflare 和 Paddle。",
           "文档称，通过 MCP 读取的页面内容会到达助手及其提供商，共享空间中的页面可能含有意图操控助手的文字，且 Desktop 的 MCP 在开启期间没有登录。",
-          "条款受波兰法律管辖，适用于 Desktop；PromptQuorum 未检查网络流量。"
+          "条款受波兰法律管辖，适用于 Desktop。"
         ]
       },
       "vsAlternatives": {
@@ -1918,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "语义搜索是本地的吗？",
-            "a": "据文档是的：它默认关闭，在你的服务器或电脑上运行，并下载一个约 220 MB 的嵌入模型。PromptQuorum 未测试。"
+            "a": "据文档是的：它默认关闭，在你的服务器或电脑上运行，并下载一个约 220 MB 的嵌入模型。"
           },
           {
             "q": "如何安装 SilverBullet？",
@@ -1931,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "SilverBullet 适合想要普通 Markdown 文件、Lua 脚本和本地语义搜索选项，并把 MCP 视为有意让助手读取页面的个人和团队。",
-          "需要保留的地方：Desktop 是专有软件，工作使用需要 Pro 许可证，没有内置聊天模型，MCP 为实验性功能并会向所连接的助手暴露页面内容，也未做实机测试。"
+          "需要保留的地方：Desktop 是专有软件，工作使用需要 Pro 许可证，没有内置聊天模型，MCP 为实验性功能并会向所连接的助手暴露页面内容。"
         ]
       },
       "sources": {
@@ -1944,7 +2319,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[隐私政策](https://silverbullet.md/privacy) — 更新检查与许可证检查。",
           "[条款](https://silverbullet.md/terms) — 适用法律。",
           "[文档](https://docs.silverbullet.md) — 搜索、MCP 与安装。",
-          "[GitHub 仓库](https://github.com/silverbulletmd/silverbullet) — README、许可证和发行版。"
+          "[GitHub 仓库](https://github.com/silverbulletmd/silverbullet) — README、许可证和发行版。",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -1957,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1968,8 +2347,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do SilverBullet: base de conhecimento em Markdown com busca semântica local opcional e servidor MCP",
     "seoTitle": "Análise do SilverBullet: notas Markdown, busca local, MCP",
     "intro": "O SilverBullet é uma base de conhecimento construída sobre uma pasta de arquivos Markdown e programável em Lua. Funciona como app de desktop ou como servidor auto-hospedado. Não tem assistente de chat integrado, mas oferece uma busca semântica opcional que roda no seu próprio computador e um servidor MCP para os assistentes de IA que você conectar. Esta análise cobre edições, instalação, recursos de IA, privacidade e limites.",
-    "metaDescription": "O SilverBullet é uma base de conhecimento em Markdown como app de desktop ou servidor auto-hospedado: servidor MIT, Desktop grátis para uso pessoal, busca semântica local opcional e servidor MCP para assistentes de IA. Instalação, preços e privacidade verificados.",
-    "twitterDescription": "Análise do SilverBullet: base de conhecimento em Markdown com servidor MIT, app de desktop grátis para uso pessoal, busca semântica local opcional e servidor MCP para assistentes conectados. Fontes verificadas, sem testes práticos.",
+    "metaDescription": "O SilverBullet é uma base de conhecimento em Markdown, como app de desktop ou servidor próprio: servidor MIT, busca local opcional e MCP para IA.",
+    "twitterDescription": "Análise do SilverBullet: base de conhecimento em Markdown com servidor MIT, app de desktop grátis para uso pessoal, busca semântica local opcional e servidor MCP para assistentes conectados.",
     "audience": "Pessoas e equipes que querem arquivos Markdown sob seu controle e precisam saber o que é grátis, o que roda localmente e o que uma conexão MCP expõe a um assistente de IA.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1984,11 +2363,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O SilverBullet é uma base de conhecimento em Markdown construída sobre uma pasta de arquivos, disponível como app de desktop e como servidor auto-hospedado.** Seus recursos ligados à IA são uma busca semântica opcional que, segundo a documentação, roda localmente e um servidor MCP que permite aos assistentes que você conectar ler e editar suas páginas. Não há modelo de chat integrado. Esta análise se baseia no site, na documentação e no repositório, não em testes práticos.",
+    "leadAnswerBlock": "**Segundo a documentação, o SilverBullet pesquisa suas notas Markdown por significado com um modelo que roda na sua própria máquina, e o servidor MCP permite que um assistente conectado trabalhe com as mesmas páginas.** É uma base de conhecimento sobre uma pasta de arquivos, como app de desktop ou servidor auto-hospedado. A busca semântica vem desligada e não há modelo de chat embutido.",
     "quickAnswerTop": {
       "pt": {
         "question": "O SilverBullet executa IA no meu computador?",
-        "answer": "Apenas a busca semântica opcional. Segundo a documentação, ela vem desativada, roda no seu servidor ou no Desktop no seu computador e baixa um modelo de embeddings de cerca de 220 MB. O SilverBullet não tem modelo de chat integrado; seu servidor MCP permite que um assistente conectado leia e edite suas páginas, e esse conteúdo chega então ao assistente e ao seu provedor.",
+        "answer": "Sim, para a busca semântica opcional: segundo a documentação ela roda no seu servidor ou, no Desktop, no seu computador, depois de baixar um modelo de cerca de 220 MB. Não há modelo de chat embutido; um assistente conectado por MCP recebe o conteúdo das páginas que lê, assim como o provedor dele.",
         "bullets": [
           "O SilverBullet Server tem licença MIT; o Desktop é proprietário e grátis para uso pessoal e educacional.",
           "A documentação descreve o MCP como experimental, e ele vem desativado.",
@@ -2017,6 +2396,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Recursos de IA",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Como configurar o SilverBullet",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2062,8 +2457,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Servidor: licença MIT, grátis para qualquer número de usuários; Desktop: proprietário, grátis para uso pessoal e educacional, Pro a US$ 50 por usuário por ano para uso profissional.",
           "As notas são arquivos Markdown em uma pasta; o servidor roda com Docker ou como um único binário, e o Desktop instala em macOS, Windows e Linux.",
           "A busca semântica é opcional, vem desativada e, segundo a documentação, roda localmente com um modelo de embeddings baixado de cerca de 220 MB.",
-          "O servidor MCP é descrito como experimental e vem desativado; o conteúdo de páginas lido por ele chega ao assistente e ao seu provedor.",
+          "Servidor MCP: experimental e desativado por padrão, então você decide se um assistente pode ler suas páginas.",
           "Última versão do GitHub lida: 3.0.1, publicada em 26 de novembro de 2026; a página de download lista o Desktop 3.0.2."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o SilverBullet na prática. Esta análise se baseia nas páginas publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
@@ -2122,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "SilverBullet": "Último commit em 22 de dezembro de 2026"
+            "SilverBullet": "Último commit em 1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2155,8 +2556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "Recursos de IA, edições e requisitos",
         "content": [
-          "**O SilverBullet não tem modelo de chat integrado; suas partes ligadas à IA são a busca semântica local opcional e o servidor MCP.** A busca semântica vem desativada e a documentação a marca como beta.",
-          "A PromptQuorum não instalou o SilverBullet nem executou nenhum dos dois recursos."
+          "**O SilverBullet não tem modelo de chat integrado; suas partes ligadas à IA são a busca semântica local opcional e o servidor MCP.** A busca semântica vem desativada e a documentação a marca como beta."
         ],
         "columns": [
           "Item",
@@ -2185,6 +2585,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o SilverBullet",
+        "numberedItems": [
+          "Baixe o SilverBullet Desktop na página de download, ou rode o servidor com Docker ou o binário único.",
+          "No Desktop, escolha “New space” a partir de um kit inicial, ou “Open space” para uma pasta Markdown existente.",
+          "Para buscar por significado, abra Settings, Search, e marque “Enable semantic search” (no servidor é um ajuste de administrador).",
+          "Para conectar um assistente, ative o MCP: Settings, Advanced, MCP no Desktop, ou Settings, APIs no painel do servidor."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Desktop, segundo a página de download: Windows 10 ou mais recente (64 bits), Ubuntu 22.04 ou mais recente em Intel ou ARM64, e macOS em Apple silicon ou Intel.",
+          "Busca semântica: um download único de 220 MB e cerca de 490 MB de memória. Acima de 5.000 páginas é preciso ativar explicitamente."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Pressione Ctrl-Shift-F (Cmd-Shift-F no macOS) e escolha o modo Semantic para achar páginas que dizem o mesmo com outras palavras.",
+          "Conecte o Claude Code a um espaço do servidor com `claude mcp add --transport http silverbullet https://notes.example.com/.mcp`.",
+          "Veja “Related Pages” abaixo de uma página para links sugeridos entre notas."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "Resultados incompletos logo após iniciar: o índice de busca ainda está sendo criado (documentação).",
+          "Redefinir o cliente web com `?resetClient=1` antes de sincronizar: edições não sincronizadas se perdem.",
+          "Uma página quebra após adicionar script ou estilo: recarregue com `?disableSpaceLua=1` para isolar (solução de problemas).",
+          "Deixar o MCP do Desktop ligado: ele não tem login e qualquer programa do computador pode usar seus espaços."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
@@ -2196,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O servidor pergunta uma vez por dia a um servidor de atualizações se existe versão mais nova e envia sua versão, o sistema operacional, a arquitetura da CPU e se roda em Docker ou como binário; segundo a política, dá para desativar com SB_UPDATE_CHECK=0.",
           "Uma licença Pro é verificada periodicamente e envia a chave de licença, um ID de instalação, o nome do computador e a versão do app; a política também lista a análise do site e a Cloudflare e a Paddle como operadoras.",
           "A documentação diz que o conteúdo de páginas lido via MCP chega ao assistente e ao seu provedor, que páginas de espaços compartilhados podem conter texto feito para direcionar o assistente e que o MCP do Desktop não tem login enquanto está ativado.",
-          "Os termos são regidos pelas leis da Polônia e cobrem o Desktop; a PromptQuorum não inspecionou o tráfego de rede."
+          "Os termos são regidos pelas leis da Polônia e cobrem o Desktop."
         ]
       },
       "vsAlternatives": {
@@ -2243,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "A busca semântica é local?",
-            "a": "Sim, segundo a documentação: vem desativada, roda no seu servidor ou computador e baixa um modelo de embeddings de cerca de 220 MB. A PromptQuorum não a testou."
+            "a": "Sim, segundo a documentação: vem desativada, roda no seu servidor ou computador e baixa um modelo de embeddings de cerca de 220 MB."
           },
           {
             "q": "Como instalo o SilverBullet?",
@@ -2256,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O SilverBullet serve a pessoas e equipes que querem arquivos Markdown simples, scripts em Lua e a opção de uma busca semântica local, e que veem o MCP como uma escolha deliberada de deixar um assistente ler suas páginas.",
-          "As ressalvas: o Desktop é proprietário e o uso profissional exige uma licença Pro, não há modelo de chat integrado, o MCP é experimental e expõe o conteúdo das páginas ao assistente que você conectar, e não foi testado na prática."
+          "As ressalvas: o Desktop é proprietário e o uso profissional exige uma licença Pro, não há modelo de chat integrado, o MCP é experimental e expõe o conteúdo das páginas ao assistente que você conectar."
         ]
       },
       "sources": {
@@ -2269,7 +2706,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Política de privacidade](https://silverbullet.md/privacy) — verificações de atualização e de licença.",
           "[Termos](https://silverbullet.md/terms) — lei aplicável.",
           "[Documentação](https://docs.silverbullet.md) — busca, MCP e instalação.",
-          "[Repositório no GitHub](https://github.com/silverbulletmd/silverbullet) — README, licença e versões."
+          "[Repositório no GitHub](https://github.com/silverbulletmd/silverbullet) — README, licença e versões.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -2282,7 +2723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2293,8 +2734,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "مراجعة SilverBullet: قاعدة معرفة بصيغة Markdown ببحث دلالي محلي اختياري وخادم MCP",
     "seoTitle": "مراجعة SilverBullet: ملاحظات Markdown وبحث محلي وMCP",
     "intro": "SilverBullet قاعدة معرفة مبنية على مجلد من ملفات Markdown وقابلة للبرمجة بلغة Lua. تعمل كتطبيق سطح مكتب أو كخادم ذاتي الاستضافة. ليس فيها مساعد دردشة مدمج، لكنها تقدم بحثًا دلاليًا اختياريًا يعمل على جهازك أنت وخادم MCP لمساعدي الذكاء الاصطناعي الذين تربطهم. تغطي المراجعة الإصدارات والإعداد وميزات الذكاء الاصطناعي والخصوصية والحدود.",
-    "metaDescription": "SilverBullet قاعدة معرفة Markdown كتطبيق سطح مكتب أو خادم ذاتي الاستضافة: الخادم برخصة MIT وDesktop مجاني للاستخدام الشخصي، مع بحث دلالي محلي اختياري وخادم MCP لمساعدي الذكاء الاصطناعي. راجعنا الإعداد والأسعار والخصوصية.",
-    "twitterDescription": "مراجعة SilverBullet: قاعدة معرفة Markdown بخادم MIT وتطبيق سطح مكتب مجاني للاستخدام الشخصي وبحث دلالي محلي اختياري وخادم MCP للمساعدين الذين تربطهم. المصادر مراجعة ولم يُجرَّب عمليًا.",
+    "metaDescription": "SilverBullet قاعدة معرفة Markdown كتطبيق سطح مكتب أو خادم ذاتي الاستضافة: خادم برخصة MIT وبحث دلالي محلي اختياري وخادم MCP لمساعدي الذكاء الاصطناعي.",
+    "twitterDescription": "مراجعة SilverBullet: قاعدة معرفة Markdown بخادم MIT وتطبيق سطح مكتب مجاني للاستخدام الشخصي وبحث دلالي محلي اختياري وخادم MCP للمساعدين الذين تربطهم.",
     "audience": "الأفراد والفرق الذين يريدون ملفات Markdown تحت سيطرتهم ويحتاجون إلى معرفة ما هو مجاني وما يعمل محليًا وما الذي يكشفه اتصال MCP لمساعد ذكاء اصطناعي.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2309,11 +2750,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet قاعدة معرفة بصيغة Markdown مبنية على مجلد ملفات، وتتوفر كتطبيق سطح مكتب وكخادم ذاتي الاستضافة.** وميزاتها المتصلة بالذكاء الاصطناعي هي بحث دلالي اختياري يعمل محليًا بحسب الوثائق، وخادم MCP يتيح للمساعدين الذين تربطهم قراءة صفحاتك وتعديلها. لا يوجد نموذج دردشة مدمج. تستند المراجعة إلى الموقع والوثائق والمستودع، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**بحسب وثائقه يبحث SilverBullet في ملاحظات Markdown بالمعنى عبر نموذج يعمل على جهازك، ويتيح خادم MCP لمساعد تربطه العمل على الصفحات نفسها.** وهو قاعدة معرفة مبنية على مجلد ملفات، كتطبيق سطح مكتب أو خادم ذاتي الاستضافة. البحث الدلالي معطّل افتراضيًا ولا يوجد نموذج دردشة مدمج.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل SilverBullet الذكاء الاصطناعي على جهازي؟",
-        "answer": "فقط البحث الدلالي الاختياري. بحسب الوثائق هو معطّل افتراضيًا، ويعمل على خادمك أو على جهازك في Desktop، ويحمّل نموذج تضمين واحدًا بحجم نحو 220 ميغابايت. ليس في SilverBullet نموذج دردشة مدمج؛ ويتيح خادم MCP لمساعد متصل قراءة صفحاتك وتعديلها، ويصل هذا المحتوى حينئذٍ إلى المساعد ومزوّده.",
+        "answer": "نعم فيما يخص البحث الدلالي الاختياري: بحسب الوثائق يعمل على خادمك، وفي Desktop على حاسوبك، بعد تنزيل نموذج تضمين بحجم نحو 220 MB. لا يوجد نموذج دردشة مدمج، والمساعد المربوط عبر MCP ومزوّده يتلقيان محتوى الصفحات التي يقرؤها.",
         "bullets": [
           "SilverBullet Server برخصة MIT؛ أما Desktop فبرنامج مملوك ومجاني للاستخدام الشخصي والتعليمي.",
           "تصف الوثائق MCP بأنه تجريبي وهو معطّل افتراضيًا.",
@@ -2342,6 +2783,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "ميزات الذكاء الاصطناعي",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "خطوات إعداد SilverBullet",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2387,8 +2844,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الخادم: برخصة MIT ومجاني لأي عدد من المستخدمين؛ وDesktop: برنامج مملوك مجاني للاستخدام الشخصي والتعليمي، وPro للعمل بسعر 50 دولارًا للمستخدم سنويًا.",
           "الملاحظات ملفات Markdown في مجلد؛ ويعمل الخادم بواسطة Docker أو كملف تنفيذي واحد، ويُثبَّت Desktop على macOS وWindows وLinux.",
           "البحث الدلالي اختياري ومعطّل افتراضيًا، ويعمل محليًا بحسب الوثائق بنموذج تضمين محمَّل بحجم نحو 220 ميغابايت.",
-          "يوصف خادم MCP بأنه تجريبي وهو معطّل افتراضيًا؛ ويصل محتوى الصفحات المقروء عبره إلى المساعد ومزوّده.",
+          "خادم MCP: تجريبي ومعطَّل افتراضيًا، فأنت من يقرر هل يقرأ المساعد صفحاتك.",
           "آخر إصدار على GitHub قُرئ هو 3.0.1 المنشور في 26 نوفمبر 2026؛ وتذكر صفحة التنزيل Desktop 3.0.2."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum ‏SilverBullet اختبارًا عمليًا. تعتمد هذه المراجعة على الصفحات التي ينشرها المشروع."
+          }
         ]
       },
       "getIt": {
@@ -2447,7 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر تحديث",
-            "SilverBullet": "آخر commit في 22 ديسمبر 2026"
+            "SilverBullet": "آخر commit في 1 يناير 2027"
           },
           {
             "البند": "الترخيص",
@@ -2480,8 +2943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "ميزات الذكاء الاصطناعي والإصدارات والمتطلبات",
         "content": [
-          "**ليس في SilverBullet نموذج دردشة مدمج؛ والأجزاء المتصلة بالذكاء الاصطناعي هي البحث الدلالي المحلي الاختياري وخادم MCP.** البحث الدلالي معطّل افتراضيًا وتصنّفه الوثائق تجريبيًا بيتا.",
-          "لم تثبّت PromptQuorum برنامج SilverBullet ولم تشغّل أيًّا من الميزتين."
+          "**ليس في SilverBullet نموذج دردشة مدمج؛ والأجزاء المتصلة بالذكاء الاصطناعي هي البحث الدلالي المحلي الاختياري وخادم MCP.** البحث الدلالي معطّل افتراضيًا وتصنّفه الوثائق تجريبيًا بيتا."
         ],
         "columns": [
           "البند",
@@ -2510,6 +2972,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد SilverBullet",
+        "numberedItems": [
+          "نزّل SilverBullet Desktop من صفحة التنزيل، أو شغّل الخادم عبر Docker أو الملف التنفيذي الواحد.",
+          "في Desktop اختر «New space» من حزمة بدء، أو «Open space» لمجلد Markdown موجود.",
+          "للبحث بالمعنى افتح Settings ثم Search وفعّل «Enable semantic search» (على الخادم إعداد للمدير).",
+          "لربط مساعد فعّل MCP: في Desktop عبر Settings ثم Advanced ثم MCP، وفي الخادم عبر Settings ثم APIs في لوحة التحكم."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "يدعم Desktop بحسب صفحة التنزيل Windows 10 أو أحدث (64 بت) وUbuntu 22.04 أو أحدث على Intel أو ARM64 وmacOS على Apple silicon أو Intel.",
+          "البحث الدلالي: تنزيل لمرة واحدة بحجم 220 MB ونحو 490 MB من الذاكرة. والمساحات التي تتجاوز 5,000 صفحة تتطلب تفعيلًا صريحًا."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "اضغط Ctrl-Shift-F (أو Cmd-Shift-F على macOS) واختر وضع Semantic للعثور على صفحات تقول المعنى نفسه بألفاظ أخرى.",
+          "اربط Claude Code بمساحة على الخادم: `claude mcp add --transport http silverbullet https://notes.example.com/.mcp`.",
+          "راجع «Related Pages» أسفل الصفحة لاقتراحات الربط بين الملاحظات."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "نتائج ناقصة بعد التشغيل مباشرة: فهرس البحث ما زال قيد البناء (الوثائق).",
+          "إعادة ضبط عميل المتصفح بـ`?resetClient=1` قبل المزامنة: تضيع التعديلات غير المتزامنة.",
+          "تعطّل صفحة بعد إضافة سكربت أو نمط: أعد التحميل بـ`?disableSpaceLua=1` لعزل السبب (صفحة حل المشكلات).",
+          "ترك MCP في Desktop مفعّلًا: لا يتطلب تسجيل دخول، فيستطيع أي برنامج على الحاسوب استخدام مساحاتك."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
@@ -2521,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يسأل الخادم مرة في اليوم خادم التحديثات عن وجود إصدار أحدث ويرسل إصداره ونظام التشغيل ومعمارية المعالج وما إذا كان يعمل بـ Docker أو كملف تنفيذي؛ وبحسب السياسة يمكن إيقاف ذلك بـ SB_UPDATE_CHECK=0.",
           "يُفحص ترخيص Pro دوريًا فيُرسل مفتاح الترخيص ومعرّف التثبيت واسم الحاسوب وإصدار التطبيق؛ وتذكر السياسة أيضًا تحليلات الموقع وCloudflare وPaddle جهتي معالجة.",
           "تقول الوثائق إن محتوى الصفحات المقروء عبر MCP يصل إلى المساعد ومزوّده، وإن صفحات المساحات المشتركة قد تحوي نصًا يهدف إلى توجيه المساعد، وإن MCP في Desktop بلا تسجيل دخول ما دام مفعّلًا.",
-          "تخضع الشروط لقوانين بولندا وتشمل Desktop؛ ولم تفحص PromptQuorum حركة الشبكة."
+          "تخضع الشروط لقوانين بولندا وتشمل Desktop."
         ]
       },
       "vsAlternatives": {
@@ -2568,7 +3067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل البحث الدلالي محلي؟",
-            "a": "نعم بحسب الوثائق: هو معطّل افتراضيًا، ويعمل على خادمك أو حاسوبك، ويحمّل نموذج تضمين واحدًا بحجم نحو 220 ميغابايت. ولم تجرّبه PromptQuorum."
+            "a": "نعم بحسب الوثائق: هو معطّل افتراضيًا، ويعمل على خادمك أو حاسوبك، ويحمّل نموذج تضمين واحدًا بحجم نحو 220 ميغابايت."
           },
           {
             "q": "كيف أثبّت SilverBullet؟",
@@ -2594,7 +3093,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[سياسة الخصوصية](https://silverbullet.md/privacy) — فحوص التحديث والترخيص.",
           "[الشروط](https://silverbullet.md/terms) — القانون المطبق.",
           "[الوثائق](https://docs.silverbullet.md) — البحث وMCP والتثبيت.",
-          "[مستودع GitHub](https://github.com/silverbulletmd/silverbullet) — README والرخصة والإصدارات."
+          "[مستودع GitHub](https://github.com/silverbulletmd/silverbullet) — README والرخصة والإصدارات.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -2607,7 +3110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2616,10 +3119,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/silverbullet-review-hero-ko.webp",
     "title": "SilverBullet 리뷰: 선택형 로컬 시맨틱 검색과 MCP 서버를 갖춘 Markdown 지식 베이스",
-    "seoTitle": "SilverBullet 리뷰: Markdown 노트, 로컬 검색, MCP",
+    "seoTitle": "SilverBullet 리뷰: Markdown, 로컬 검색, MCP",
     "intro": "SilverBullet은 Markdown 파일 폴더를 바탕으로 하며 Lua로 스크립트할 수 있는 지식 베이스입니다. 데스크톱 앱으로도, 자체 호스팅 서버로도 실행됩니다. 내장 채팅 어시스턴트는 없지만, 내 컴퓨터에서 실행되는 선택형 시맨틱 검색과 연결한 AI 어시스턴트를 위한 MCP 서버를 제공합니다. 이 리뷰는 에디션, 설치, AI 관련 기능, 개인정보, 한계를 다룹니다.",
-    "metaDescription": "SilverBullet은 데스크톱 앱 또는 자체 호스팅 서버로 쓰는 Markdown 지식 베이스입니다. 서버는 MIT, Desktop은 개인용 무료이며 선택형 로컬 시맨틱 검색과 AI 어시스턴트용 MCP 서버를 제공합니다. 설치, 가격, 개인정보를 확인했습니다.",
-    "twitterDescription": "SilverBullet 리뷰: MIT 서버, 개인용 무료 데스크톱 앱, 선택형 로컬 시맨틱 검색, 연결한 어시스턴트를 위한 MCP 서버를 갖춘 Markdown 지식 베이스. 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "SilverBullet은 데스크톱 앱이나 자체 서버로 쓰는 Markdown 지식 베이스입니다. MIT 서버, 선택형 로컬 검색, AI용 MCP 서버.",
+    "twitterDescription": "SilverBullet 리뷰: MIT 서버, 개인용 무료 데스크톱 앱, 선택형 로컬 시맨틱 검색, 연결한 어시스턴트를 위한 MCP 서버를 갖춘 Markdown 지식 베이스.",
     "audience": "직접 관리하는 Markdown 파일을 원하는 개인과 팀으로, 무엇이 무료인지, 무엇이 로컬에서 실행되는지, MCP 연결이 AI 어시스턴트에 무엇을 노출하는지 알고 싶은 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2634,11 +3137,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**SilverBullet은 파일 폴더를 바탕으로 한 Markdown 지식 베이스로, 데스크톱 앱과 자체 호스팅 서버로 제공됩니다.** AI 관련 기능은 문서에 따르면 로컬에서 실행되는 선택형 시맨틱 검색과, 연결한 어시스턴트가 페이지를 읽고 편집할 수 있게 하는 MCP 서버입니다. 내장 채팅 모델은 없습니다. 이 리뷰는 웹사이트, 문서, 저장소를 근거로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**문서에 따르면 SilverBullet은 내 컴퓨터에서 실행되는 모델로 Markdown 노트를 의미 기반 검색할 수 있고, MCP 서버를 통해 연결한 어시스턴트가 같은 페이지를 다룰 수 있습니다.** 파일 폴더를 바탕으로 한 지식 베이스로, 데스크톱 앱이나 자체 호스팅 서버로 씁니다. 의미 검색은 기본적으로 꺼져 있고 내장 채팅 모델은 없습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "SilverBullet은 내 컴퓨터에서 AI를 실행합니까?",
-        "answer": "선택형 시맨틱 검색만 해당합니다. 문서에 따르면 기본값은 꺼짐이고, 서버 또는 Desktop이 있는 컴퓨터에서 실행되며, 약 220 MB의 임베딩 모델 하나를 내려받습니다. SilverBullet에는 내장 채팅 모델이 없습니다. MCP 서버를 쓰면 연결한 어시스턴트가 페이지를 읽고 편집할 수 있고, 그 내용은 어시스턴트와 그 제공업체에 전달됩니다.",
+        "answer": "선택형 의미 검색은 그렇습니다. 문서에 따르면 약 220MB의 임베딩 모델을 내려받은 뒤 서버에서, Desktop은 내 컴퓨터에서 실행됩니다. 내장 채팅 모델은 없으며, MCP로 연결한 어시스턴트와 그 제공업체는 읽은 페이지 내용을 받습니다.",
         "bullets": [
           "SilverBullet Server는 MIT 라이선스이고, Desktop은 독점 소프트웨어이며 개인용과 교육용은 무료입니다.",
           "문서는 MCP를 실험적 기능으로 설명하며 기본값은 꺼짐입니다.",
@@ -2667,6 +3170,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 관련 기능",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "SilverBullet 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2712,8 +3231,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "서버는 MIT 라이선스로 사용자 수 제한 없이 무료이고, Desktop은 독점 소프트웨어로 개인용과 교육용은 무료, 업무용 Pro는 사용자당 연 50달러입니다.",
           "노트는 폴더 안의 Markdown 파일이며, 서버는 Docker 또는 단일 바이너리로 실행하고 Desktop은 macOS, Windows, Linux에 설치합니다.",
           "시맨틱 검색은 선택 사항이며 기본값은 꺼짐이고, 문서에 따르면 약 220 MB의 임베딩 모델을 내려받아 로컬에서 실행됩니다.",
-          "MCP 서버는 실험적 기능으로 설명되고 기본값은 꺼짐이며, 이를 통해 읽은 페이지 내용은 어시스턴트와 그 제공업체에 전달됩니다.",
+          "MCP 서버: 실험 기능이며 기본적으로 꺼져 있어, 어시스턴트가 페이지를 읽게 할지 직접 정합니다.",
           "확인한 GitHub 최신 릴리스는 2026년 11월 26일 공개된 3.0.1이며, 다운로드 페이지에는 Desktop 3.0.2가 표시됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 SilverBullet를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트가 공개한 자료를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2772,7 +3297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "SilverBullet": "마지막 커밋 2026년 12월 22일"
+            "SilverBullet": "마지막 커밋 2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2805,8 +3330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "ai-and-limits",
         "title": "AI 관련 기능, 에디션, 요구 사항",
         "content": [
-          "**SilverBullet에는 내장 채팅 모델이 없으며, AI 관련 부분은 선택형 로컬 시맨틱 검색과 MCP 서버입니다.** 시맨틱 검색은 기본값이 꺼짐이고 문서는 이를 베타로 표시합니다.",
-          "PromptQuorum은 SilverBullet을 설치하지 않았고 두 기능 중 어느 것도 실행하지 않았습니다."
+          "**SilverBullet에는 내장 채팅 모델이 없으며, AI 관련 부분은 선택형 로컬 시맨틱 검색과 MCP 서버입니다.** 시맨틱 검색은 기본값이 꺼짐이고 문서는 이를 베타로 표시합니다."
         ],
         "columns": [
           "항목",
@@ -2835,6 +3359,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "SilverBullet 설정 방법",
+        "numberedItems": [
+          "다운로드 페이지에서 SilverBullet Desktop을 받거나 Docker 또는 단일 바이너리로 서버를 실행합니다.",
+          "Desktop에서 스타터 키트로 “New space”를 만들거나 “Open space”로 기존 Markdown 폴더를 엽니다.",
+          "의미 검색을 쓰려면 Settings, Search에서 “Enable semantic search”를 선택합니다(서버에서는 관리자 설정).",
+          "어시스턴트를 연결하려면 MCP를 켭니다. Desktop은 Settings, Advanced, MCP, 서버는 대시보드의 Settings, APIs입니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "다운로드 페이지에 따르면 Desktop은 64비트 Windows 10 이상, Intel 또는 ARM64의 Ubuntu 22.04 이상, Apple silicon 또는 Intel macOS를 지원합니다.",
+          "의미 검색은 한 번 220MB를 내려받고 메모리를 약 490MB 사용합니다. 5,000페이지를 넘으면 직접 켜야 합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "Ctrl-Shift-F(macOS는 Cmd-Shift-F)를 눌러 Semantic 모드를 고르면 다른 표현으로 같은 내용을 쓴 페이지를 찾습니다.",
+          "`claude mcp add --transport http silverbullet https://notes.example.com/.mcp`로 Claude Code를 서버 스페이스에 연결합니다.",
+          "페이지 아래 “Related Pages”에서 노트 간 연결 제안을 확인합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "시작 직후 결과가 불완전함: 검색 색인을 만드는 중입니다(문서).",
+          "동기화 전에 `?resetClient=1`로 브라우저 클라이언트를 초기화하면 동기화되지 않은 편집이 사라집니다.",
+          "스크립트나 스타일 추가 후 페이지가 깨짐: `?disableSpaceLua=1`로 다시 불러와 원인을 좁힙니다(문제 해결 문서).",
+          "Desktop MCP를 켜 둔 채 두기: 로그인이 없어 컴퓨터의 어떤 프로그램이든 스페이스를 사용할 수 있습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
@@ -2846,7 +3407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "서버는 하루에 한 번 업데이트 서버에 새 버전이 있는지 묻고 서버 버전, 운영 체제, CPU 아키텍처, Docker인지 바이너리인지를 보냅니다. 정책에 따르면 SB_UPDATE_CHECK=0으로 끌 수 있습니다.",
           "Pro 라이선스는 주기적으로 확인되며 라이선스 키, 설치 ID, 컴퓨터 이름, 앱 버전이 전송됩니다. 정책은 그 밖에 웹사이트 분석과 처리자로서의 Cloudflare, Paddle을 언급합니다.",
           "문서는 MCP를 통해 읽은 페이지 내용이 어시스턴트와 그 제공업체에 전달되고, 공유 스페이스의 페이지에는 어시스턴트를 유도하려는 텍스트가 있을 수 있으며, Desktop의 MCP는 켜져 있는 동안 로그인이 없다고 설명합니다.",
-          "약관은 폴란드 법을 준거법으로 하며 Desktop에 적용됩니다. PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다."
+          "약관은 폴란드 법을 준거법으로 하며 Desktop에 적용됩니다."
         ]
       },
       "vsAlternatives": {
@@ -2893,7 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "시맨틱 검색은 로컬입니까?",
-            "a": "문서에 따르면 그렇습니다. 기본값은 꺼짐이고, 서버나 컴퓨터에서 실행되며 약 220 MB의 임베딩 모델 하나를 내려받습니다. PromptQuorum은 테스트하지 않았습니다."
+            "a": "문서에 따르면 그렇습니다. 기본값은 꺼짐이고, 서버나 컴퓨터에서 실행되며 약 220 MB의 임베딩 모델 하나를 내려받습니다."
           },
           {
             "q": "SilverBullet은 어떻게 설치합니까?",
@@ -2906,7 +3467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "SilverBullet은 평범한 Markdown 파일, Lua 스크립트, 로컬 시맨틱 검색이라는 선택지를 원하고, MCP를 어시스턴트에 페이지를 읽게 하는 의도적 선택으로 보는 개인과 팀에 맞습니다.",
-          "유의할 점: Desktop은 독점 소프트웨어이며 업무용에는 Pro 라이선스가 필요하고, 내장 채팅 모델이 없으며, MCP는 실험적이고 연결한 어시스턴트에 페이지 내용을 노출하며, 직접 테스트하지 않았습니다."
+          "유의할 점: Desktop은 독점 소프트웨어이며 업무용에는 Pro 라이선스가 필요하고, 내장 채팅 모델이 없으며, MCP는 실험적이고 연결한 어시스턴트에 페이지 내용을 노출합니다."
         ]
       },
       "sources": {
@@ -2919,7 +3480,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[개인정보 처리방침](https://silverbullet.md/privacy) — 업데이트 및 라이선스 확인.",
           "[약관](https://silverbullet.md/terms) — 준거법.",
           "[문서](https://docs.silverbullet.md) — 검색, MCP, 설치.",
-          "[GitHub 저장소](https://github.com/silverbulletmd/silverbullet) — README, 라이선스, 릴리스."
+          "[GitHub 저장소](https://github.com/silverbulletmd/silverbullet) — README, 라이선스, 릴리스.",
+          "[Documentation: MCP](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Integrations/MCP.md)",
+          "[Documentation: Search](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Features/Search.md)",
+          "[Documentation: Troubleshooting](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Troubleshooting.md)",
+          "[Desktop download](https://silverbullet.md/desktop/download)"
         ]
       },
       "relatedReading": {
@@ -2931,5 +3496,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

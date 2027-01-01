@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Docspell Review: Self-Hosted Document Manager with OCR",
     "intro": "Docspell is an open-source document management system that you run on your own server. It runs OCR on scans, makes them searchable and suggests tags, correspondents and dates with models trained on your own documents. This review covers installation, what its “AI” actually is, what stays on your server and what to compare.",
     "metaDescription": "Docspell is a self-hosted AGPL document manager with OCR, full-text search and tag suggestions from a model trained on your own files. Setup and limits.",
-    "twitterDescription": "Docspell review: self-hosted document management with OCR, search and tag suggestions from a model trained on your own files. Sources checked, not hands-on tested.",
+    "twitterDescription": "Docspell review: self-hosted document management with OCR, search and tag suggestions from a model trained on your own files.",
     "audience": "Households, families and small teams who want a searchable paper archive on their own server and can run Docker.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell is a self-hosted document manager that runs OCR on scans and suggests tags, correspondents and dates with models trained on your own documents.** It is not a chat or LLM app: its documentation says the AI features rely on the Stanford NLP library and names no cloud model. This review is based on the website, documentation and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**Docspell is a self-hosted document manager that runs OCR on scans and suggests tags, correspondents and dates with models trained on your own documents.** It is not a chat or LLM app: its documentation says the AI features rely on the Stanford NLP library and names no cloud model.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Docspell send my documents to a cloud AI?",
@@ -67,6 +67,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "How It Runs",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "How to Set Up Docspell",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,7 +129,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Searches full text through Apache Solr or PostgreSQL, with a query language, bookmarks and dashboards.",
           "Has a REST API, a command-line tool called dsc, an upload-only Android app and OpenID Connect sign-in.",
           "Version 0.44.0 was released on 12 December 2026.",
-          "According to its documentation, documents cannot be modified and there is no fine-grained permission management."
+          "According to its documentation, your original files are never modified."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Docspell. This review rests on the project’s own published pages."
+          }
         ]
       },
       "getIt": {
@@ -168,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Docspell": "12 December 2026"
+            "Docspell": "30 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -248,11 +270,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Docspell",
+        "numberedItems": [
+          "Clone `https://github.com/docspell/docker` and change into its `docker-compose` folder.",
+          "Change the secrets in the compose file.",
+          "Start everything with `docker-compose up -d`.",
+          "Open `http://localhost:7880`, sign up and log in; use the same name for collective and user at first.",
+          "Before the server is reachable from outside, restrict who may create accounts."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "The docs advise 4 GB of RAM on a Raspberry Pi class board when the database and Solr run beside processing, and `nlp.mode=basic` with a pool size of 1.",
+          "Their example: a 6-page German scan took 3 minutes 20 seconds on an Intel Atom x5 board with 4 GB.",
+          "Without Docker you need Java 17; the processing component also needs Tesseract, Ghostscript and other tools."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Scan with your phone and send the file through the upload-only Android app.",
+          "Have Docspell read a mailbox over IMAP and import invoices that arrive by e-mail.",
+          "Find a document with full-text search and save the query as a bookmark."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "Leaving sign-up open on a server reachable from the internet; by default everyone can create an account.",
+          "Office files fail to convert because the separate `unoserver` daemon is not running.",
+          "Poor OCR on skewed scans: `unpaper` is optional but the docs recommend it.",
+          "Running too many jobs on a small machine; set the joex pool size to 1."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Docspell runs on your own server, and its documentation names no cloud service for OCR or text analysis.** PromptQuorum did not inspect the traffic."
+          "**Docspell runs on your own server, and its documentation names no cloud service for OCR or text analysis.**"
         ],
         "items": [
           "Optional integrations contact what you configure: IMAP mailboxes, e-mail sending, and notifications through Matrix or Gotify.",
@@ -339,7 +400,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prerequisites](https://docspell.org/docs/install/prereq/) — Java and external tools.",
           "[File processing](https://docspell.org/docs/joex/file-processing/) — OCR and text analysis.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — memory notes and arm images.",
-          "[Releases](https://github.com/eikek/docspell/releases) — version 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — version 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -351,9 +413,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://docspell.org",
+    "nugget": {
+      "angle": "tag suggestions learned from your own documents",
+      "fact": "Docspell suggests tags, correspondents and dates with a classifier trained on your own documents, using Stanford NLP on the server you host.",
+      "sourceUrl": "https://github.com/eikek/docspell#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -361,11 +430,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/docspell-review-hero-de.webp",
-    "title": "Docspell Test: Selbst gehostetes Dokumentenmanagement mit OCR und lokalem Auto-Tagging",
-    "seoTitle": "Docspell Test: Dokumentenmanagement selbst hosten",
-    "intro": "Docspell ist ein Open-Source-Dokumentenmanagementsystem, das Sie auf Ihrem eigenen Server betreiben. Es führt OCR auf Scans aus, macht sie durchsuchbar und schlägt Tags, Korrespondenten und Datumsangaben mit Modellen vor, die auf Ihren eigenen Dokumenten trainiert werden. Dieser Test zeigt Installation, was die „KI“ tatsächlich ist, was auf Ihrem Server bleibt und was sich zum Vergleich anbietet.",
+    "title": "Docspell Rezension: Selbst gehostetes Dokumentenmanagement mit OCR und lokalem Auto-Tagging",
+    "seoTitle": "Docspell Rezension: Dokumentenmanagement selbst hosten",
+    "intro": "Docspell ist ein Open-Source-Dokumentenmanagementsystem, das Sie auf Ihrem eigenen Server betreiben. Es führt OCR auf Scans aus, macht sie durchsuchbar und schlägt Tags, Korrespondenten und Datumsangaben mit Modellen vor, die auf Ihren eigenen Dokumenten trainiert werden. Diese Rezension zeigt Installation, was die „KI“ tatsächlich ist, was auf Ihrem Server bleibt und was sich zum Vergleich anbietet.",
     "metaDescription": "Docspell ist ein selbst gehostetes AGPL-Dokumentenmanagement mit OCR, Volltextsuche und Tag-Vorschlägen aus einem auf Ihren Dateien trainierten Modell.",
-    "twitterDescription": "Docspell im Test: selbst gehostetes Dokumentenmanagement mit OCR, Suche und Tag-Vorschlägen aus einem auf Ihren Dateien trainierten Modell. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "Docspell Rezension: selbst gehostetes Dokumentenmanagement mit OCR, Suche und Tag-Vorschlägen aus einem auf Ihren Dateien trainierten Modell.",
     "audience": "Haushalte, Familien und kleine Teams, die ein durchsuchbares Papierarchiv auf dem eigenen Server wollen und Docker betreiben können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -380,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell ist ein selbst gehosteter Dokumentenmanager, der OCR auf Scans ausführt und Tags, Korrespondenten und Datumsangaben mit Modellen vorschlägt, die auf Ihren eigenen Dokumenten trainiert werden.** Es ist keine Chat- oder LLM-App: Laut Dokumentation stützen sich die KI-Funktionen auf die Stanford-NLP-Bibliothek, ein Cloud-Modell wird nicht genannt. Dieser Test stützt sich auf Website, Dokumentation und Repository, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Docspell ist ein selbst gehosteter Dokumentenmanager, der OCR auf Scans ausführt und Tags, Korrespondenten und Datumsangaben mit Modellen vorschlägt, die auf Ihren eigenen Dokumenten trainiert werden.** Es ist keine Chat- oder LLM-App: Laut Dokumentation stützen sich die KI-Funktionen auf die Stanford-NLP-Bibliothek, ein Cloud-Modell wird nicht genannt.",
     "quickAnswerTop": {
       "de": {
         "question": "Sendet Docspell meine Dokumente an eine Cloud-KI?",
@@ -413,6 +482,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "So läuft es",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Docspell einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -459,7 +544,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Volltextsuche über Apache Solr oder PostgreSQL, mit Abfragesprache, Lesezeichen und Dashboards.",
           "Bietet eine REST-API, das Kommandozeilenwerkzeug dsc, eine reine Upload-App für Android und Anmeldung über OpenID Connect.",
           "Version 0.44.0 erschien am 12. Dezember 2026.",
-          "Laut Dokumentation lassen sich Dokumente nicht ändern, und eine feingranulare Rechteverwaltung gibt es nicht."
+          "Laut Dokumentation bleiben Ihre Originaldateien unverändert."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Docspell nicht selbst praktisch getestet. Diese Rezension stützt sich auf die veröffentlichten Seiten des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -514,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Docspell": "12. Dezember 2026"
+            "Docspell": "30. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -594,11 +685,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Docspell einrichten",
+        "numberedItems": [
+          "`https://github.com/docspell/docker` klonen und in den Ordner `docker-compose` wechseln.",
+          "Die Secrets in der Compose-Datei ändern.",
+          "Alles mit `docker-compose up -d` starten.",
+          "`http://localhost:7880` öffnen, registrieren und anmelden; anfangs denselben Namen für Collective und Benutzer verwenden.",
+          "Bevor der Server von außen erreichbar ist, die Kontoerstellung einschränken."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "Die Dokumentation rät auf Raspberry-Pi-artigen Boards zu 4 GB RAM, wenn Datenbank und Solr mitlaufen, sowie zu `nlp.mode=basic` und Pool-Größe 1.",
+          "Ihr Beispiel: Ein 6-seitiger deutscher Scan dauerte auf einem Intel-Atom-x5-Board mit 4 GB 3 Minuten 20 Sekunden.",
+          "Ohne Docker braucht es Java 17; die Verarbeitung benötigt zudem Tesseract, Ghostscript und weitere Werkzeuge."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Mit dem Handy scannen und die Datei über die reine Upload-App für Android senden.",
+          "Docspell ein Postfach per IMAP lesen und per E-Mail eintreffende Rechnungen importieren lassen.",
+          "Dokumente per Volltextsuche finden und die Abfrage als Lesezeichen speichern."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "Die Registrierung auf einem aus dem Internet erreichbaren Server offen lassen; standardmäßig kann jeder ein Konto anlegen.",
+          "Office-Dateien werden nicht konvertiert, weil der separate Dienst `unoserver` nicht läuft.",
+          "Schlechte OCR bei schiefen Scans: `unpaper` ist optional, die Dokumentation empfiehlt es.",
+          "Zu viele Aufgaben auf schwacher Hardware; die Pool-Größe von joex auf 1 setzen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Docspell läuft auf Ihrem eigenen Server, und die Dokumentation nennt keinen Cloud-Dienst für OCR oder Textanalyse.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Docspell läuft auf Ihrem eigenen Server, und die Dokumentation nennt keinen Cloud-Dienst für OCR oder Textanalyse.**"
         ],
         "items": [
           "Optionale Integrationen kontaktieren, was Sie konfigurieren: IMAP-Postfächer, E-Mail-Versand und Benachrichtigungen über Matrix oder Gotify.",
@@ -685,21 +815,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Voraussetzungen](https://docspell.org/docs/install/prereq/) — Java und externe Werkzeuge.",
           "[Dateiverarbeitung](https://docspell.org/docs/joex/file-processing/) — OCR und Textanalyse.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — Speicherhinweise und arm-Images.",
-          "[Releases](https://github.com/eikek/docspell/releases) — Version 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — Version 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Photonix im Test](/de/power-local-llm/photonix-review) — eine selbst gehostete Fotobibliothek mit Modellen auf dem Server.",
-          "[StratoSort im Test](/de/power-local-llm/stratosort-review) — ein Desktop-Dateiorganizer mit lokalen Modellen.",
+          "[Photonix Rezension](/de/power-local-llm/photonix-review) — eine selbst gehostete Fotobibliothek mit Modellen auf dem Server.",
+          "[StratoSort Rezension](/de/power-local-llm/stratosort-review) — ein Desktop-Dateiorganizer mit lokalen Modellen.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Werkzeuge für lokale KI."
         ]
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -711,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Docspell: gestor de documentos autoalojado con OCR",
     "intro": "Docspell es un sistema de gestión documental de código abierto que ejecutas en tu propio servidor. Aplica OCR a los escaneos, los hace buscables y sugiere etiquetas, corresponsales y fechas con modelos entrenados con tus propios documentos. Esta reseña cubre la instalación, qué es en realidad su «IA», qué permanece en tu servidor y con qué compararlo.",
     "metaDescription": "Docspell es un gestor de documentos autoalojado con licencia AGPL, con OCR, búsqueda de texto completo y sugerencias de etiquetas de un modelo propio.",
-    "twitterDescription": "Reseña de Docspell: gestión documental autoalojada con OCR, búsqueda y sugerencias de etiquetas de un modelo entrenado con tus archivos. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Reseña de Docspell: gestión documental autoalojada con OCR, búsqueda y sugerencias de etiquetas de un modelo entrenado con tus archivos.",
     "audience": "Hogares, familias y equipos pequeños que quieren un archivo de papeles con búsqueda en su propio servidor y pueden usar Docker.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -726,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell es un gestor de documentos autoalojado que aplica OCR a los escaneos y sugiere etiquetas, corresponsales y fechas con modelos entrenados con tus propios documentos.** No es una app de chat ni de LLM: según su documentación, las funciones de IA se apoyan en la biblioteca Stanford NLP y no menciona ningún modelo en la nube. Esta reseña se basa en el sitio web, la documentación y el repositorio, no en pruebas propias.",
+    "leadAnswerBlock": "**Docspell es un gestor de documentos autoalojado que aplica OCR a los escaneos y sugiere etiquetas, corresponsales y fechas con modelos entrenados con tus propios documentos.** No es una app de chat ni de LLM: según su documentación, las funciones de IA se apoyan en la biblioteca Stanford NLP y no menciona ningún modelo en la nube.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Docspell envía mis documentos a una IA en la nube?",
@@ -759,6 +890,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Cómo funciona",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Cómo configurar Docspell",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -805,7 +952,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Busca en texto completo con Apache Solr o PostgreSQL, con lenguaje de consulta, marcadores y paneles.",
           "Incluye una API REST, la herramienta de línea de comandos dsc, una app de Android solo para subir archivos e inicio de sesión con OpenID Connect.",
           "La versión 0.44.0 se publicó el 12 de diciembre de 2026.",
-          "Según su documentación, los documentos no se pueden modificar y no hay gestión de permisos detallada."
+          "Según su documentación, tus archivos originales nunca se modifican."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Docspell en la práctica. Este análisis se basa en las páginas publicadas por el proyecto."
+          }
         ]
       },
       "getIt": {
@@ -860,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Docspell": "12 de diciembre de 2026"
+            "Docspell": "30 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -940,11 +1093,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Docspell",
+        "numberedItems": [
+          "Clona `https://github.com/docspell/docker` y entra en la carpeta `docker-compose`.",
+          "Cambia los secretos del archivo compose.",
+          "Arranca todo con `docker-compose up -d`.",
+          "Abre `http://localhost:7880`, regístrate e inicia sesión; al principio usa el mismo nombre para el colectivo y el usuario.",
+          "Antes de exponer el servidor, limita quién puede crear cuentas."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "La documentación aconseja 4 GB de RAM en una placa tipo Raspberry Pi cuando la base de datos y Solr se ejecutan al lado, con `nlp.mode=basic` y tamaño de pool 1.",
+          "Su ejemplo: un escaneo alemán de 6 páginas tardó 3 minutos 20 segundos en una placa Intel Atom x5 con 4 GB.",
+          "Sin Docker necesitas Java 17; el componente de procesamiento requiere además Tesseract, Ghostscript y otras herramientas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Escanea con el móvil y envía el archivo con la app de Android solo para subir.",
+          "Deja que Docspell lea un buzón por IMAP e importe las facturas que llegan por correo.",
+          "Encuentra un documento con la búsqueda de texto completo y guarda la consulta como marcador."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "Dejar el registro abierto en un servidor accesible desde internet: por defecto cualquiera puede crear una cuenta.",
+          "Los archivos de oficina no se convierten porque el servicio aparte `unoserver` no está en marcha.",
+          "OCR pobre en escaneos torcidos: `unpaper` es opcional, pero la documentación lo recomienda.",
+          "Demasiadas tareas en un equipo modesto; fija el tamaño del pool de joex en 1."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Docspell se ejecuta en tu propio servidor y su documentación no menciona ningún servicio en la nube para el OCR ni el análisis de texto.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Docspell se ejecuta en tu propio servidor y su documentación no menciona ningún servicio en la nube para el OCR ni el análisis de texto.**"
         ],
         "items": [
           "Las integraciones opcionales contactan lo que configures: buzones IMAP, envío de correo y notificaciones por Matrix o Gotify.",
@@ -1031,7 +1223,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Requisitos previos](https://docspell.org/docs/install/prereq/) — Java y herramientas externas.",
           "[Procesamiento de archivos](https://docspell.org/docs/joex/file-processing/) — OCR y análisis de texto.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — notas de memoria e imágenes arm.",
-          "[Releases](https://github.com/eikek/docspell/releases) — versión 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — versión 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -1045,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1053,11 +1246,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/docspell-review-hero-fr.webp",
-    "title": "Test de Docspell : gestion de documents auto-hébergée avec OCR et étiquetage local",
-    "seoTitle": "Test de Docspell : gestion de documents auto-hébergée",
-    "intro": "Docspell est un système de gestion de documents open source que vous exécutez sur votre propre serveur. Il applique l’OCR aux numérisations, les rend consultables et suggère étiquettes, correspondants et dates avec des modèles entraînés sur vos propres documents. Ce test couvre l’installation, ce qu’est réellement son « IA », ce qui reste sur votre serveur et à quoi le comparer.",
+    "title": "Avis sur Docspell : gestion de documents auto-hébergée avec OCR et étiquetage local",
+    "seoTitle": "Avis sur Docspell : gestion de documents auto-hébergée",
+    "intro": "Docspell est un système de gestion de documents open source que vous exécutez sur votre propre serveur. Il applique l’OCR aux numérisations, les rend consultables et suggère étiquettes, correspondants et dates avec des modèles entraînés sur vos propres documents. Cet article couvre l’installation, ce qu’est réellement son « IA », ce qui reste sur votre serveur et à quoi le comparer.",
     "metaDescription": "Docspell est un gestionnaire de documents auto-hébergé sous AGPL, avec OCR, recherche plein texte et suggestions d’étiquettes d’un modèle local.",
-    "twitterDescription": "Test de Docspell : gestion de documents auto-hébergée avec OCR, recherche et suggestions d’étiquettes d’un modèle entraîné sur vos fichiers. Sources vérifiées, non testé par nos soins.",
+    "twitterDescription": "Avis sur Docspell : gestion de documents auto-hébergée avec OCR, recherche et suggestions d’étiquettes d’un modèle entraîné sur vos fichiers.",
     "audience": "Foyers, familles et petites équipes qui veulent des archives papier consultables sur leur propre serveur et savent utiliser Docker.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1072,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell est un gestionnaire de documents auto-hébergé qui applique l’OCR aux numérisations et suggère étiquettes, correspondants et dates avec des modèles entraînés sur vos propres documents.** Ce n’est pas une application de chat ni de LLM : selon sa documentation, les fonctions d’IA reposent sur la bibliothèque Stanford NLP et aucun modèle cloud n’est cité. Ce test s’appuie sur le site, la documentation et le dépôt, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Docspell est un gestionnaire de documents auto-hébergé qui applique l’OCR aux numérisations et suggère étiquettes, correspondants et dates avec des modèles entraînés sur vos propres documents.** Ce n’est pas une application de chat ni de LLM : selon sa documentation, les fonctions d’IA reposent sur la bibliothèque Stanford NLP et aucun modèle cloud n’est cité.",
     "quickAnswerTop": {
       "fr": {
         "question": "Docspell envoie-t-il mes documents à une IA dans le cloud ?",
@@ -1105,6 +1298,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Fonctionnement",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Installer et configurer Docspell",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1151,7 +1360,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Recherche en texte intégral via Apache Solr ou PostgreSQL, avec langage de requête, signets et tableaux de bord.",
           "Propose une API REST, l’outil en ligne de commande dsc, une application Android réservée au téléversement et la connexion OpenID Connect.",
           "La version 0.44.0 est sortie le 12 décembre 2026.",
-          "Selon sa documentation, les documents ne peuvent pas être modifiés et il n’y a pas de gestion fine des droits."
+          "Selon sa documentation, vos fichiers originaux ne sont jamais modifiés."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Docspell en pratique. Cet article s’appuie sur les pages publiées par le projet."
+          }
         ]
       },
       "getIt": {
@@ -1206,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Dernière mise à jour",
-            "Docspell": "12 décembre 2026"
+            "Docspell": "30 décembre 2026"
           },
           {
             "Attribut": "Licence",
@@ -1286,11 +1501,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer Docspell",
+        "numberedItems": [
+          "Clonez `https://github.com/docspell/docker` et entrez dans le dossier `docker-compose`.",
+          "Changez les secrets du fichier compose.",
+          "Démarrez l’ensemble avec `docker-compose up -d`.",
+          "Ouvrez `http://localhost:7880`, inscrivez-vous et connectez-vous ; au début, utilisez le même nom pour le collectif et l’utilisateur.",
+          "Avant d’exposer le serveur, limitez la création de comptes."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "La documentation conseille 4 Go de RAM sur une carte de type Raspberry Pi quand la base et Solr tournent à côté, avec `nlp.mode=basic` et une taille de pool de 1.",
+          "Son exemple : un scan allemand de 6 pages a pris 3 minutes 20 sur une carte Intel Atom x5 avec 4 Go.",
+          "Sans Docker, il faut Java 17 ; le composant de traitement requiert aussi Tesseract, Ghostscript et d’autres outils."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "Scannez avec votre téléphone et envoyez le fichier avec l’application Android dédiée à l’envoi.",
+          "Faites lire une boîte mail en IMAP pour importer les factures reçues par e-mail.",
+          "Retrouvez un document par recherche plein texte et enregistrez la requête comme signet."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "Laisser l’inscription ouverte sur un serveur accessible par internet : par défaut, chacun peut créer un compte.",
+          "Les fichiers bureautiques ne sont pas convertis car le service `unoserver` séparé ne tourne pas.",
+          "OCR médiocre sur des scans de travers : `unpaper` est optionnel mais recommandé par la documentation.",
+          "Trop de tâches sur une petite machine ; réglez la taille du pool joex à 1."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Docspell tourne sur votre propre serveur et sa documentation ne cite aucun service cloud pour l’OCR ni pour l’analyse de texte.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Docspell tourne sur votre propre serveur et sa documentation ne cite aucun service cloud pour l’OCR ni pour l’analyse de texte.**"
         ],
         "items": [
           "Les intégrations facultatives contactent ce que vous configurez : boîtes IMAP, envoi d’e-mails et notifications via Matrix ou Gotify.",
@@ -1377,21 +1631,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Prérequis](https://docspell.org/docs/install/prereq/) — Java et outils externes.",
           "[Traitement des fichiers](https://docspell.org/docs/joex/file-processing/) — OCR et analyse de texte.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — notes sur la mémoire et images arm.",
-          "[Releases](https://github.com/eikek/docspell/releases) — version 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — version 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Photonix](/fr/power-local-llm/photonix-review) — une photothèque auto-hébergée avec des modèles sur le serveur.",
-          "[Test de StratoSort](/fr/power-local-llm/stratosort-review) — un organisateur de fichiers de bureau avec des modèles locaux.",
+          "[Avis sur Photonix](/fr/power-local-llm/photonix-review) — une photothèque auto-hébergée avec des modèles sur le serveur.",
+          "[Avis sur StratoSort](/fr/power-local-llm/stratosort-review) — un organisateur de fichiers de bureau avec des modèles locaux.",
           "[Annuaire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1400,10 +1655,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/docspell-review-hero-ja.webp",
     "title": "Docspellレビュー：OCRとローカル自動タグ付けを備えたセルフホスト文書管理",
-    "seoTitle": "Docspellレビュー：OCR付きセルフホスト文書管理ツールを解説",
+    "seoTitle": "Docspellレビュー：OCR付きセルフホスト文書管理",
     "intro": "Docspellは、自分のサーバーで動かすオープンソースの文書管理システムです。スキャン文書にOCRをかけて検索可能にし、自分の文書で学習したモデルでタグ・取引先・日付を提案します。このレビューでは、導入方法、「AI」の実体、サーバーに残るデータ、比較先を整理します。",
     "metaDescription": "DocspellはAGPLのセルフホスト型文書管理ツール。OCR、全文検索、自分の文書で学習したモデルによるタグ提案を備えます。導入方法と制約を解説します。",
-    "twitterDescription": "Docspellレビュー：OCR・検索・自分の文書で学習したモデルによるタグ提案を備えたセルフホスト文書管理。情報源を確認、実機テストは未実施。",
+    "twitterDescription": "Docspellレビュー：OCR・検索・自分の文書で学習したモデルによるタグ提案を備えたセルフホスト文書管理。",
     "audience": "自分のサーバーに検索できる紙書類のアーカイブを作りたく、Dockerを扱える家庭・家族・小規模チーム向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1418,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspellは、スキャン文書にOCRをかけ、自分の文書で学習したモデルでタグ・取引先・日付を提案するセルフホスト型の文書管理ツールです。**チャットやLLMのアプリではなく、ドキュメントによればAI機能はStanford NLPライブラリに基づき、クラウドモデルは挙げられていません。このレビューはWebサイト、ドキュメント、リポジトリに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**Docspellは、スキャン文書にOCRをかけ、自分の文書で学習したモデルでタグ・取引先・日付を提案するセルフホスト型の文書管理ツールです。**チャットやLLMのアプリではなく、ドキュメントによればAI機能はStanford NLPライブラリに基づき、クラウドモデルは挙げられていません。",
     "quickAnswerTop": {
       "ja": {
         "question": "Docspellは文書をクラウドのAIに送りますか。",
@@ -1451,6 +1706,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "動作の仕組み",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Docspellのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "動作要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1497,7 +1768,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache SolrまたはPostgreSQLで全文検索でき、クエリ言語、ブックマーク、ダッシュボードも使えます。",
           "REST API、コマンドラインツールdsc、アップロード専用のAndroidアプリ、OpenID Connectでのログインがあります。",
           "バージョン0.44.0は2026年12月12日に公開されました。",
-          "ドキュメントによれば、文書は編集できず、細かな権限管理はありません。"
+          "ドキュメントによれば、元のファイルは一切変更されません。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはDocspellを実機で検証していません。本レビューはプロジェクトが公開している情報に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1552,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Docspell": "2026年12月12日"
+            "Docspell": "2026年12月30日"
           },
           {
             "項目": "ライセンス",
@@ -1632,11 +1909,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Docspellのセットアップ手順",
+        "numberedItems": [
+          "`https://github.com/docspell/docker`をクローンし、`docker-compose`フォルダーに移動します。",
+          "composeファイルのシークレットを変更します。",
+          "`docker-compose up -d`で全体を起動します。",
+          "`http://localhost:7880`を開いて登録・ログインします。最初はコレクティブ名とユーザー名を同じにします。",
+          "サーバーを外部公開する前に、アカウント作成を制限します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "動作要件",
+        "items": [
+          "ドキュメントは、Raspberry Pi級のボードでデータベースとSolrも動かす場合に4GBのRAMと、`nlp.mode=basic`、プールサイズ1を勧めています。",
+          "掲載例では、4GBのIntel Atom x5ボードでドイツ語6ページのスキャンに3分20秒かかりました。",
+          "Dockerを使わない場合はJava 17が必要で、処理コンポーネントにはTesseractやGhostscriptなども必要です。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "スマートフォンでスキャンし、アップロード専用のAndroidアプリで送ります。",
+          "IMAPでメールボックスを読み込ませ、メールで届く請求書を取り込みます。",
+          "全文検索で文書を探し、検索条件をブックマークに保存します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "インターネットから到達できるサーバーで登録を開放したままにする：初期設定では誰でもアカウントを作れます。",
+          "別プロセスの`unoserver`が起動していないため、Office文書が変換されない。",
+          "傾いたスキャンでOCR精度が低い：`unpaper`は任意ですが、ドキュメントは推奨しています。",
+          "非力なマシンでジョブを増やしすぎる：joexのプールサイズは1にします。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**Docspellは自分のサーバーで動作し、ドキュメントにはOCRやテキスト解析のためのクラウドサービスは挙げられていません。**PromptQuorumは通信を調べていません。"
+          "**Docspellは自分のサーバーで動作し、ドキュメントにはOCRやテキスト解析のためのクラウドサービスは挙げられていません。**"
         ],
         "items": [
           "任意の連携は、設定した相手に接続します。IMAPメールボックス、メール送信、MatrixやGotifyでの通知などです。",
@@ -1723,7 +2039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[前提条件](https://docspell.org/docs/install/prereq/) — Javaと外部ツール。",
           "[ファイル処理](https://docspell.org/docs/joex/file-processing/) — OCRとテキスト解析。",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — メモリの目安とarmイメージ。",
-          "[Releases](https://github.com/eikek/docspell/releases) — バージョン0.44.0。"
+          "[Releases](https://github.com/eikek/docspell/releases) — バージョン0.44.0。",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -1737,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1749,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Docspell 评测：带 OCR 的自托管文档管理系统详解",
     "intro": "Docspell 是一款开源文档管理系统，运行在你自己的服务器上。它对扫描件做 OCR 并使其可搜索，还用基于你自己文档训练的模型建议标签、往来对象和日期。本评测介绍安装方式、它的“AI”究竟是什么、哪些数据留在你的服务器上，以及可以拿来比较的工具。",
     "metaDescription": "Docspell 是采用 AGPL 许可的自托管文档管理工具，带 OCR、全文搜索和基于你自己文件训练的标签建议模型。介绍安装方式、数据流向与限制。",
-    "twitterDescription": "Docspell 评测：自托管文档管理，带 OCR、搜索和基于你自己文件训练的标签建议。来源已核对，未经实测。",
+    "twitterDescription": "Docspell 评测：自托管文档管理，带 OCR、搜索和基于你自己文件训练的标签建议。",
     "audience": "想在自己服务器上建立可搜索纸质文件档案、并能使用 Docker 的家庭和小型团队。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1764,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell 是一款自托管文档管理工具，对扫描件做 OCR，并用基于你自己文档训练的模型建议标签、往来对象和日期。**它不是聊天或 LLM 应用：文档称其 AI 功能基于 Stanford NLP 库，没有提到任何云端模型。本评测依据网站、文档和代码仓库，未经实际测试。",
+    "leadAnswerBlock": "**Docspell 是一款自托管文档管理工具，对扫描件做 OCR，并用基于你自己文档训练的模型建议标签、往来对象和日期。**它不是聊天或 LLM 应用：文档称其 AI 功能基于 Stanford NLP 库，没有提到任何云端模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "Docspell 会把我的文档发送给云端 AI 吗？",
@@ -1797,6 +2114,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "运行方式",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Docspell 安装与设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1843,7 +2176,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "通过 Apache Solr 或 PostgreSQL 全文搜索，带查询语言、书签和仪表盘。",
           "提供 REST API、命令行工具 dsc、仅用于上传的 Android 应用，以及 OpenID Connect 登录。",
           "0.44.0 版发布于 2026年12月12日。",
-          "据其文档，文档上传后不能修改，也没有细粒度权限管理。"
+          "据其文档，原始文件永远不会被修改。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Docspell 做实机测试。本评测依据项目自己发布的页面。"
+          }
         ]
       },
       "getIt": {
@@ -1898,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最近更新",
-            "Docspell": "2026年12月12日"
+            "Docspell": "2026年12月30日"
           },
           {
             "属性": "许可证",
@@ -1978,11 +2317,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Docspell 安装与设置步骤",
+        "numberedItems": [
+          "克隆 `https://github.com/docspell/docker` 并进入 `docker-compose` 文件夹。",
+          "修改 compose 文件中的密钥。",
+          "用 `docker-compose up -d` 启动全部服务。",
+          "打开 `http://localhost:7880`，注册并登录；起初集体名和用户名用同一个。",
+          "在服务器对外开放前，限制谁可以注册账号。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "文档建议：在树莓派级别的开发板上，若同时运行数据库和 Solr，应有 4 GB 内存，并设 `nlp.mode=basic`、池大小为 1。",
+          "文档示例：一份 6 页德语扫描件在 4 GB 的 Intel Atom x5 开发板上耗时 3 分 20 秒。",
+          "不用 Docker 时需要 Java 17；处理组件还需要 Tesseract、Ghostscript 等工具。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "用手机扫描，通过仅用于上传的 Android 应用发送文件。",
+          "让 Docspell 通过 IMAP 读取邮箱，导入邮件里的发票。",
+          "用全文搜索查找文档，并把查询保存为书签。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "在可从互联网访问的服务器上保持开放注册：默认任何人都能创建账号。",
+          "独立的 `unoserver` 服务未运行，导致 Office 文件无法转换。",
+          "歪斜扫描件 OCR 效果差：`unpaper` 是可选项，但文档推荐安装。",
+          "在低配机器上并发任务过多：把 joex 的池大小设为 1。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**Docspell 运行在你自己的服务器上，其文档没有提到用于 OCR 或文本分析的云服务。**PromptQuorum 未检查网络流量。"
+          "**Docspell 运行在你自己的服务器上，其文档没有提到用于 OCR 或文本分析的云服务。**"
         ],
         "items": [
           "可选集成会连接你配置的服务：IMAP 邮箱、邮件发送，以及通过 Matrix 或 Gotify 的通知。",
@@ -2069,7 +2447,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[前置条件](https://docspell.org/docs/install/prereq/) — Java 与外部工具。",
           "[文件处理](https://docspell.org/docs/joex/file-processing/) — OCR 与文本分析。",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — 内存说明与 arm 镜像。",
-          "[Releases](https://github.com/eikek/docspell/releases) — 0.44.0 版。"
+          "[Releases](https://github.com/eikek/docspell/releases) — 0.44.0 版。",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -2083,7 +2462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2095,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Docspell: gerenciador de documentos auto-hospedado",
     "intro": "O Docspell é um sistema de gerenciamento de documentos de código aberto que você roda no seu próprio servidor. Ele aplica OCR aos digitalizados, torna tudo pesquisável e sugere tags, correspondentes e datas com modelos treinados nos seus próprios documentos. Esta análise cobre a instalação, o que é de fato a sua “IA”, o que fica no seu servidor e com o que compará-lo.",
     "metaDescription": "O Docspell é um gerenciador de documentos auto-hospedado sob AGPL, com OCR, busca em texto completo e sugestões de tags de um modelo treinado localmente.",
-    "twitterDescription": "Análise do Docspell: gerenciamento de documentos auto-hospedado com OCR, busca e sugestões de tags de um modelo treinado nos seus arquivos. Fontes verificadas, sem testes próprios.",
+    "twitterDescription": "Análise do Docspell: gerenciamento de documentos auto-hospedado com OCR, busca e sugestões de tags de um modelo treinado nos seus arquivos.",
     "audience": "Famílias, residências e pequenas equipes que querem um arquivo de papéis pesquisável no próprio servidor e sabem usar Docker.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2110,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Docspell é um gerenciador de documentos auto-hospedado que aplica OCR aos digitalizados e sugere tags, correspondentes e datas com modelos treinados nos seus próprios documentos.** Não é um app de chat nem de LLM: segundo a documentação, os recursos de IA se baseiam na biblioteca Stanford NLP e nenhum modelo em nuvem é citado. Esta análise se baseia no site, na documentação e no repositório, não em testes práticos.",
+    "leadAnswerBlock": "**O Docspell é um gerenciador de documentos auto-hospedado que aplica OCR aos digitalizados e sugere tags, correspondentes e datas com modelos treinados nos seus próprios documentos.** Não é um app de chat nem de LLM: segundo a documentação, os recursos de IA se baseiam na biblioteca Stanford NLP e nenhum modelo em nuvem é citado.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Docspell envia meus documentos para uma IA na nuvem?",
@@ -2143,6 +2522,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Como funciona",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Como configurar o Docspell",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2189,7 +2584,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Busca em texto completo com Apache Solr ou PostgreSQL, com linguagem de consulta, favoritos e painéis.",
           "Tem API REST, a ferramenta de linha de comando dsc, um app Android só para envio e login com OpenID Connect.",
           "A versão 0.44.0 foi lançada em 12 de dezembro de 2026.",
-          "Segundo a documentação, os documentos não podem ser modificados e não há gerenciamento de permissões detalhado."
+          "Segundo a documentação, seus arquivos originais nunca são modificados."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Docspell na prática. Esta análise se baseia nas páginas publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
@@ -2244,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Docspell": "12 de dezembro de 2026"
+            "Docspell": "30 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2324,11 +2725,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Docspell",
+        "numberedItems": [
+          "Clone `https://github.com/docspell/docker` e entre na pasta `docker-compose`.",
+          "Troque os segredos no arquivo compose.",
+          "Suba tudo com `docker-compose up -d`.",
+          "Abra `http://localhost:7880`, cadastre-se e entre; no começo use o mesmo nome para o coletivo e o usuário.",
+          "Antes de expor o servidor, restrinja quem pode criar contas."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "A documentação recomenda 4 GB de RAM em placas do tipo Raspberry Pi quando o banco e o Solr rodam junto, com `nlp.mode=basic` e pool de tamanho 1.",
+          "O exemplo dela: uma digitalização alemã de 6 páginas levou 3 minutos e 20 segundos em uma placa Intel Atom x5 com 4 GB.",
+          "Sem Docker é preciso Java 17; o componente de processamento também exige Tesseract, Ghostscript e outras ferramentas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Digitalize com o celular e envie o arquivo pelo app Android feito só para upload.",
+          "Deixe o Docspell ler uma caixa de e-mail por IMAP e importar as faturas recebidas.",
+          "Encontre um documento pela busca de texto completo e salve a consulta como favorito."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "Deixar o cadastro aberto em um servidor acessível pela internet: por padrão qualquer pessoa pode criar conta.",
+          "Arquivos de escritório não convertem porque o serviço separado `unoserver` não está rodando.",
+          "OCR ruim em digitalizações tortas: `unpaper` é opcional, mas a documentação recomenda.",
+          "Tarefas demais em máquina fraca; defina o tamanho do pool do joex como 1."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O Docspell roda no seu próprio servidor e sua documentação não cita nenhum serviço em nuvem para OCR ou análise de texto.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**O Docspell roda no seu próprio servidor e sua documentação não cita nenhum serviço em nuvem para OCR ou análise de texto.**"
         ],
         "items": [
           "Integrações opcionais contatam o que você configurar: caixas de e-mail IMAP, envio de e-mails e notificações por Matrix ou Gotify.",
@@ -2415,7 +2855,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pré-requisitos](https://docspell.org/docs/install/prereq/) — Java e ferramentas externas.",
           "[Processamento de arquivos](https://docspell.org/docs/joex/file-processing/) — OCR e análise de texto.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — notas de memória e imagens arm.",
-          "[Releases](https://github.com/eikek/docspell/releases) — versão 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — versão 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -2429,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2438,10 +2879,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/docspell-review-hero-ar.webp",
     "title": "مراجعة Docspell: إدارة مستندات مستضافة ذاتيًا مع OCR ووسم محلي",
-    "seoTitle": "مراجعة Docspell: إدارة المستندات المستضافة ذاتيًا مع OCR",
+    "seoTitle": "مراجعة Docspell: إدارة مستندات ذاتية الاستضافة مع OCR",
     "intro": "Docspell نظام مفتوح المصدر لإدارة المستندات تشغّله على خادمك الخاص. يطبّق التعرف الضوئي على الحروف (OCR) على الممسوحات ويجعلها قابلة للبحث، ويقترح الوسوم والمراسلين والتواريخ بنماذج مُدرَّبة على مستنداتك أنت. تتناول هذه المراجعة التثبيت، وما هو «الذكاء الاصطناعي» فيه فعلًا، وما يبقى على خادمك، وما يمكن مقارنته به.",
     "metaDescription": "Docspell أداة لإدارة المستندات مستضافة ذاتيًا بترخيص AGPL، مع OCR وبحث نصي كامل واقتراحات وسوم من نموذج مُدرَّب على ملفاتك. التثبيت والحدود.",
-    "twitterDescription": "مراجعة Docspell: إدارة مستندات مستضافة ذاتيًا مع OCR وبحث واقتراحات وسوم من نموذج مُدرَّب على ملفاتك. المصادر مراجَعة دون تجربة عملية.",
+    "twitterDescription": "مراجعة Docspell: إدارة مستندات مستضافة ذاتيًا مع OCR وبحث واقتراحات وسوم من نموذج مُدرَّب على ملفاتك.",
     "audience": "الأسر والفرق الصغيرة التي تريد أرشيفًا ورقيًا قابلًا للبحث على خادمها الخاص وتستطيع تشغيل Docker.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2456,7 +2897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell أداة لإدارة المستندات مستضافة ذاتيًا تطبّق OCR على الممسوحات وتقترح الوسوم والمراسلين والتواريخ بنماذج مُدرَّبة على مستنداتك أنت.** ليس تطبيق دردشة ولا تطبيق LLM: تقول وثائقه إن ميزات الذكاء الاصطناعي تعتمد على مكتبة Stanford NLP ولا تذكر أي نموذج سحابي. تستند هذه المراجعة إلى الموقع والوثائق والمستودع، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**Docspell أداة لإدارة المستندات مستضافة ذاتيًا تطبّق OCR على الممسوحات وتقترح الوسوم والمراسلين والتواريخ بنماذج مُدرَّبة على مستنداتك أنت.** ليس تطبيق دردشة ولا تطبيق LLM: تقول وثائقه إن ميزات الذكاء الاصطناعي تعتمد على مكتبة Stanford NLP ولا تذكر أي نموذج سحابي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرسل Docspell مستنداتي إلى ذكاء اصطناعي سحابي؟",
@@ -2489,6 +2930,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "طريقة العمل",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "خطوات إعداد Docspell",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2535,7 +2992,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بحث نصي كامل عبر Apache Solr أو PostgreSQL، مع لغة استعلام وإشارات مرجعية ولوحات معلومات.",
           "يوفّر واجهة REST وأداة سطر الأوامر dsc وتطبيق Android للرفع فقط وتسجيل الدخول عبر OpenID Connect.",
           "صدر الإصدار 0.44.0 في 12 ديسمبر 2026.",
-          "بحسب وثائقه، لا يمكن تعديل المستندات ولا توجد إدارة أذونات دقيقة."
+          "بحسب وثائقه، لا تُعدَّل ملفاتك الأصلية أبدًا."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum ‏Docspell اختبارًا عمليًا. تعتمد هذه المراجعة على الصفحات التي ينشرها المشروع."
+          }
         ]
       },
       "getIt": {
@@ -2590,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "آخر تحديث",
-            "Docspell": "12 ديسمبر 2026"
+            "Docspell": "30 ديسمبر 2026"
           },
           {
             "السمة": "الرخصة",
@@ -2670,11 +3133,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد Docspell",
+        "numberedItems": [
+          "استنسخ `https://github.com/docspell/docker` وانتقل إلى مجلد `docker-compose`.",
+          "غيّر المفاتيح السرية في ملف compose.",
+          "شغّل كل شيء بالأمر `docker-compose up -d`.",
+          "افتح `http://localhost:7880` وسجّل ثم ادخل؛ استخدم في البداية الاسم نفسه للمجموعة والمستخدم.",
+          "قبل إتاحة الخادم من الخارج قيّد إنشاء الحسابات."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "تنصح الوثائق بذاكرة 4 GB على لوحة من فئة Raspberry Pi عند تشغيل قاعدة البيانات وSolr بجانبها، مع `nlp.mode=basic` وحجم مجمّع 1.",
+          "مثالها: استغرقت معالجة مسح ألماني من 6 صفحات 3 دقائق و20 ثانية على لوحة Intel Atom x5 بذاكرة 4 GB.",
+          "بدون Docker يلزم Java 17، ويحتاج مكوّن المعالجة أيضًا إلى Tesseract وGhostscript وأدوات أخرى."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "امسح بهاتفك وأرسل الملف عبر تطبيق Android المخصص للرفع فقط.",
+          "دع Docspell يقرأ صندوق بريد عبر IMAP ويستورد الفواتير الواردة بالبريد.",
+          "اعثر على مستند بالبحث في النص الكامل واحفظ الاستعلام كإشارة مرجعية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "ترك التسجيل مفتوحًا على خادم متاح من الإنترنت: يمكن لأي شخص افتراضيًا إنشاء حساب.",
+          "تعذّر تحويل ملفات المكتب لأن خدمة `unoserver` المنفصلة لا تعمل.",
+          "ضعف OCR في المسوحات المائلة: `unpaper` اختياري لكن الوثائق توصي به.",
+          "مهام كثيرة على جهاز ضعيف: اضبط حجم مجمّع joex على 1."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يعمل Docspell على خادمك الخاص، ولا تذكر وثائقه أي خدمة سحابية لـ OCR أو تحليل النص.** لم تفحص PromptQuorum حركة الشبكة."
+          "**يعمل Docspell على خادمك الخاص، ولا تذكر وثائقه أي خدمة سحابية لـ OCR أو تحليل النص.**"
         ],
         "items": [
           "التكاملات الاختيارية تتصل بما تضبطه: صناديق بريد IMAP وإرسال البريد والإشعارات عبر Matrix أو Gotify.",
@@ -2761,7 +3263,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[المتطلبات](https://docspell.org/docs/install/prereq/) — Java والأدوات الخارجية.",
           "[معالجة الملفات](https://docspell.org/docs/joex/file-processing/) — OCR وتحليل النص.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — ملاحظات الذاكرة وصور arm.",
-          "[Releases](https://github.com/eikek/docspell/releases) — الإصدار 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — الإصدار 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -2775,7 +3278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2787,7 +3290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Docspell 리뷰: OCR을 갖춘 셀프 호스팅 문서 관리 도구",
     "intro": "Docspell은 내 서버에서 직접 운영하는 오픈소스 문서 관리 시스템입니다. 스캔 문서에 OCR을 적용해 검색할 수 있게 만들고, 내 문서로 학습한 모델로 태그·거래처·날짜를 제안합니다. 이 리뷰는 설치 방법, \"AI\"의 실체, 서버에 남는 데이터, 비교할 도구를 다룹니다.",
     "metaDescription": "Docspell은 AGPL 라이선스의 셀프 호스팅 문서 관리 도구로 OCR, 전문 검색, 내 문서로 학습한 모델의 태그 제안을 제공합니다. 설치와 제약을 정리했습니다.",
-    "twitterDescription": "Docspell 리뷰: OCR, 검색, 내 문서로 학습한 태그 제안을 갖춘 셀프 호스팅 문서 관리. 출처 확인, 직접 테스트는 하지 않았습니다.",
+    "twitterDescription": "Docspell 리뷰: OCR, 검색, 내 문서로 학습한 태그 제안을 갖춘 셀프 호스팅 문서 관리.",
     "audience": "자기 서버에 검색 가능한 종이 문서 보관함을 만들고 싶고 Docker를 다룰 수 있는 가정과 소규모 팀을 위한 도구입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2802,7 +3305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Docspell은 스캔 문서에 OCR을 적용하고 내 문서로 학습한 모델로 태그·거래처·날짜를 제안하는 셀프 호스팅 문서 관리 도구입니다.** 채팅이나 LLM 앱이 아니며, 문서에 따르면 AI 기능은 Stanford NLP 라이브러리에 기반하고 클라우드 모델은 언급되지 않습니다. 이 리뷰는 웹사이트, 문서, 저장소를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**Docspell은 스캔 문서에 OCR을 적용하고 내 문서로 학습한 모델로 태그·거래처·날짜를 제안하는 셀프 호스팅 문서 관리 도구입니다.** 채팅이나 LLM 앱이 아니며, 문서에 따르면 AI 기능은 Stanford NLP 라이브러리에 기반하고 클라우드 모델은 언급되지 않습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Docspell은 내 문서를 클라우드 AI로 보내나요?",
@@ -2835,6 +3338,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "동작 방식",
         "anchor": "how-it-runs"
+      },
+      {
+        "label": "Docspell 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 제약",
@@ -2881,7 +3400,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache Solr 또는 PostgreSQL로 전문 검색을 하며 쿼리 언어, 북마크, 대시보드를 제공합니다.",
           "REST API, 명령줄 도구 dsc, 업로드 전용 Android 앱, OpenID Connect 로그인을 갖췄습니다.",
           "버전 0.44.0은 2026년 12월 12일에 공개되었습니다.",
-          "문서에 따르면 문서를 수정할 수 없고 세분화된 권한 관리는 없습니다."
+          "문서에 따르면 원본 파일은 절대 수정되지 않습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Docspell를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트가 공개한 자료를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2936,7 +3461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "마지막 업데이트",
-            "Docspell": "2026년 12월 12일"
+            "Docspell": "2026년 12월 30일"
           },
           {
             "항목": "라이선스",
@@ -3016,11 +3541,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Docspell 설정 방법",
+        "numberedItems": [
+          "`https://github.com/docspell/docker`를 클론하고 `docker-compose` 폴더로 이동합니다.",
+          "compose 파일의 비밀 값을 변경합니다.",
+          "`docker-compose up -d`로 전체를 실행합니다.",
+          "`http://localhost:7880`을 열어 가입하고 로그인합니다. 처음에는 컬렉티브와 사용자 이름을 같게 씁니다.",
+          "서버를 외부에 공개하기 전에 계정 생성을 제한합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "문서는 Raspberry Pi급 보드에서 데이터베이스와 Solr를 함께 돌릴 때 RAM 4GB와 `nlp.mode=basic`, 풀 크기 1을 권합니다.",
+          "문서의 예: 4GB Intel Atom x5 보드에서 독일어 6쪽 스캔 처리에 3분 20초가 걸렸습니다.",
+          "Docker 없이 쓰려면 Java 17이 필요하고 처리 구성 요소에는 Tesseract, Ghostscript 등도 필요합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "휴대폰으로 스캔해 업로드 전용 Android 앱으로 파일을 보냅니다.",
+          "IMAP으로 메일함을 읽게 해 메일로 온 청구서를 가져옵니다.",
+          "전문 검색으로 문서를 찾고 검색 조건을 북마크로 저장합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "인터넷에서 접속 가능한 서버의 가입을 열어 두기: 기본값에서는 누구나 계정을 만들 수 있습니다.",
+          "별도의 `unoserver` 데몬이 실행되지 않아 Office 파일이 변환되지 않음.",
+          "기울어진 스캔의 OCR 품질 저하: `unpaper`는 선택 사항이지만 문서가 권장합니다.",
+          "사양이 낮은 기기에 작업을 너무 많이 돌리기: joex 풀 크기를 1로 설정하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 제약",
         "content": [
-          "**Docspell은 내 서버에서 동작하며, 문서에는 OCR이나 텍스트 분석을 위한 클라우드 서비스가 언급되어 있지 않습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**Docspell은 내 서버에서 동작하며, 문서에는 OCR이나 텍스트 분석을 위한 클라우드 서비스가 언급되어 있지 않습니다.**"
         ],
         "items": [
           "선택 연동은 설정한 대상에 접속합니다. IMAP 메일함, 메일 발송, Matrix나 Gotify를 통한 알림 등입니다.",
@@ -3107,7 +3671,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[사전 요구 사항](https://docspell.org/docs/install/prereq/) — Java와 외부 도구.",
           "[파일 처리](https://docspell.org/docs/joex/file-processing/) — OCR과 텍스트 분석.",
           "[Raspberry Pi](https://docspell.org/docs/install/rpi/) — 메모리 안내와 arm 이미지.",
-          "[Releases](https://github.com/eikek/docspell/releases) — 버전 0.44.0."
+          "[Releases](https://github.com/eikek/docspell/releases) — 버전 0.44.0.",
+          "[docspell/docker](https://github.com/docspell/docker)"
         ]
       },
       "relatedReading": {
@@ -3120,5 +3685,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

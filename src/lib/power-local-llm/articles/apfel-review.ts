@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -18,8 +18,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "apfel Review: Apple’s On-Device AI Model as a Command-Line Tool and Local API Server for Mac",
     "seoTitle": "apfel Review: Mac On-Device AI in the Terminal",
     "intro": "apfel is a free, open-source command-line tool for Apple silicon Macs. It exposes the on-device AI model that ships with macOS as a UNIX command, a chat prompt and an OpenAI-compatible local server. This review covers requirements, limits, privacy and licensing.",
-    "metaDescription": "apfel runs the on-device AI model built into macOS from the terminal and as a local OpenAI-compatible server. Free, MIT licence, Apple silicon only. Requirements and limits checked.",
-    "twitterDescription": "apfel review: the on-device AI model in macOS as a command-line tool and OpenAI-compatible local server. Free, MIT licence. Sources checked, not hands-on tested.",
+    "metaDescription": "apfel runs the on-device AI model built into macOS from the terminal and as a local OpenAI-compatible server. Free, MIT licence, Apple silicon only.",
+    "twitterDescription": "apfel review: the on-device AI model in macOS as a command-line tool and OpenAI-compatible local server. Free, MIT licence.",
     "audience": "Mac users and developers who want to script the on-device AI model that comes with macOS, or point OpenAI-style clients at a local server, and who want to know the requirements, the model limits and the privacy claims first.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel is a free, MIT-licensed command-line tool that, according to the project, runs Apple’s on-device AI model from the terminal and as a local OpenAI-compatible server.** It needs a Mac with Apple silicon, macOS 26 or later and Apple Intelligence enabled. This review is based on the project’s documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**apfel is a free, MIT-licensed command-line tool that, according to the project, runs Apple’s on-device AI model from the terminal and as a local OpenAI-compatible server.** It needs a Mac with Apple silicon, macOS 26 or later and Apple Intelligence enabled.",
     "quickAnswerTop": {
       "en": {
         "question": "Does apfel run an AI model on my Mac without the cloud?",
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Free and open source under the MIT licence; install with Homebrew.",
           "One built-in model of about 3 billion parameters with a context window of 4096 tokens on macOS 26.",
-          "Latest release read: 1.20.0 on 24 November 2026; latest repository update on 13 December 2026."
+          "Latest release read: 1.20.0 on 24 November 2026; latest repository update on 28 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -67,6 +67,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI and Limits",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "How to Set Up apfel",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -105,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "You type a prompt in the terminal, or point an OpenAI-style app at a local address, and the answer comes from the model inside macOS. You cannot choose another model, and the model is small."
+            "text": "You type a prompt in the terminal, or point an OpenAI-style app at a local address, and the answer comes from the model inside macOS. According to the project, there is nothing else to download."
           }
         ],
         "items": [
@@ -113,7 +129,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Needs: Apple silicon Mac, macOS 26 (Tahoe) or later and Apple Intelligence enabled.",
           "Model: one built-in model of about 3 billion parameters; context window of 4096 tokens on macOS 26 (input and output together).",
           "Modes: command-line tool, interactive chat, and an OpenAI-compatible server on localhost; MCP tools are supported.",
-          "Latest release read: 1.20.0 on 24 November 2026; latest repository update on 13 December 2026."
+          "Latest release read: 1.20.0 on 24 November 2026; latest repository update on 28 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested apfel. This review rests on the project’s own published pages."
+          }
         ]
       },
       "getIt": {
@@ -231,11 +253,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up apfel",
+        "numberedItems": [
+          "Check that you have an Apple silicon Mac with macOS 26 or later, then turn on Apple Intelligence in System Settings.",
+          "Install with `brew install apfel`.",
+          "Run `apfel --model-info` to see whether the model is available and how large its context window is.",
+          "Send a first prompt: `apfel \"What is the capital of Austria?\"`.",
+          "For other apps, start `apfel --serve` and use `http://localhost:11434/v1` as the base URL with the model name `apple-foundationmodel`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "Apple silicon (M1 or later), macOS 26 or later and Apple Intelligence enabled, according to the README. The Homebrew install guide names macOS 26.4 or newer.",
+          "The larger 8192-token window needs macOS 27, an M3 or newer chip and 12 GB or more; other Macs have 4096 tokens."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Summarize a document: `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "Review a change: `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "Get code only: `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "\"Model unavailable\": Apple Intelligence is off, or device and Siri language do not match (install guide).",
+          "The model may still be downloading after you first enable Apple Intelligence; the install guide gives about 3 to 4 GB.",
+          "Apple Intelligence does not work on devices bought in China mainland, according to the install guide.",
+          "Asking for today’s date: the model does not know it; pass the date in a system prompt."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the project, inference runs entirely on the Mac, and the project site says apfel sends no telemetry and adds no tracking.** PromptQuorum read the README, the install and server-security guides and the project site on 22 December 2026 and did not inspect network traffic."
+          "**According to the project, inference runs entirely on the Mac, and the project site says apfel sends no telemetry and adds no tracking.**"
         ],
         "items": [
           "The README describes inference as on-device with no network use. Remote MCP servers are the exception: if you attach one, the tool calls go over the network to that server.",
@@ -294,7 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does apfel work offline?",
-            "a": "The README says inference is 100% on-device with zero network use. Remote MCP servers and anything else you connect need internet. PromptQuorum did not test offline use."
+            "a": "The README says inference is 100% on-device with zero network use. Remote MCP servers and anything else you connect need internet."
           },
           {
             "q": "How do I install apfel?",
@@ -307,7 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "apfel suits Mac users and developers who want to script the AI model that already ships with macOS, or give OpenAI-style tools a local server without downloading a model, and who accept a small model with a short context window.",
-          "The reservations: it works only on Apple silicon Macs with macOS 26 or later and Apple Intelligence, you cannot choose another model, the context window is short, Apple’s guardrails can block harmless prompts, and PromptQuorum did not test any feature."
+          "The reservations: it works only on Apple silicon Macs with macOS 26 or later and Apple Intelligence, you cannot choose another model, the context window is short, Apple’s guardrails can block harmless prompts."
         ]
       },
       "sources": {
@@ -319,7 +379,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Install guide](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — requirements and installation.",
           "[Server security guide](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost, origin checks and tokens.",
           "[apfel website](https://apfel.franzai.com) — maker and privacy statements.",
-          "[Maker’s company imprint](https://www.fullstackoptimization.com/l/imprint) — company name and address."
+          "[Maker’s company imprint](https://www.fullstackoptimization.com/l/imprint) — company name and address.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -330,9 +391,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://apfel.franzai.com",
+    "nugget": {
+      "angle": "the AI already on your Mac",
+      "fact": "The README says apfel exposes the on-device model that ships with macOS as a UNIX tool and local OpenAI-compatible server, with no API key and no cloud.",
+      "sourceUrl": "https://github.com/Arthur-Ficial/apfel",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -340,11 +408,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/apfel-review-hero-de.webp",
-    "title": "apfel Test: Apples KI-Modell auf dem Gerät als Kommandozeilenwerkzeug und lokaler API-Server für den Mac",
-    "seoTitle": "apfel Test: Mac-KI auf dem Gerät im Terminal",
-    "intro": "apfel ist ein kostenloses, quelloffenes Kommandozeilenwerkzeug für Macs mit Apple Silicon. Es stellt das KI-Modell, das mit macOS auf dem Gerät mitgeliefert wird, als UNIX-Befehl, als Chat-Eingabe und als OpenAI-kompatiblen lokalen Server bereit. Der Test behandelt Voraussetzungen, Grenzen, Datenschutz und Lizenz.",
-    "metaDescription": "apfel führt das in macOS eingebaute KI-Modell im Terminal und als lokalen OpenAI-kompatiblen Server aus. Kostenlos, MIT-Lizenz, nur Apple Silicon. Voraussetzungen und Grenzen geprüft.",
-    "twitterDescription": "apfel im Test: das KI-Modell von macOS als Kommandozeilenwerkzeug und OpenAI-kompatibler lokaler Server. Kostenlos, MIT-Lizenz. Quellen geprüft, nicht praktisch getestet.",
+    "title": "apfel Rezension: Apples KI-Modell auf dem Gerät als Kommandozeilenwerkzeug und lokaler API-Server für den Mac",
+    "seoTitle": "apfel Rezension: Mac-KI auf dem Gerät im Terminal",
+    "intro": "apfel ist ein kostenloses, quelloffenes Kommandozeilenwerkzeug für Macs mit Apple Silicon. Es stellt das KI-Modell, das mit macOS auf dem Gerät mitgeliefert wird, als UNIX-Befehl, als Chat-Eingabe und als OpenAI-kompatiblen lokalen Server bereit. Diese Rezension behandelt Voraussetzungen, Grenzen, Datenschutz und Lizenz.",
+    "metaDescription": "apfel führt das KI-Modell von macOS im Terminal und als lokalen OpenAI-kompatiblen Server aus. Kostenlos, unter MIT-Lizenz, nur für Apple Silicon.",
+    "twitterDescription": "apfel Rezension: das KI-Modell von macOS als Kommandozeilenwerkzeug und OpenAI-kompatibler lokaler Server. Kostenlos, MIT-Lizenz.",
     "audience": "Mac-Nutzer und Entwickler, die das mit macOS gelieferte KI-Modell per Skript nutzen oder OpenAI-artige Clients auf einen lokalen Server richten wollen und vorab Voraussetzungen, Modellgrenzen und Datenschutzangaben kennen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -359,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel ist ein kostenloses Kommandozeilenwerkzeug unter MIT-Lizenz, das laut Projekt Apples KI-Modell auf dem Gerät im Terminal und als lokalen OpenAI-kompatiblen Server ausführt.** Es braucht einen Mac mit Apple Silicon, macOS 26 oder neuer und aktivierte Apple Intelligence. Der Test beruht auf der Projektdokumentation, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**apfel ist ein kostenloses Kommandozeilenwerkzeug unter MIT-Lizenz, das laut Projekt Apples KI-Modell auf dem Gerät im Terminal und als lokalen OpenAI-kompatiblen Server ausführt.** Es braucht einen Mac mit Apple Silicon, macOS 26 oder neuer und aktivierte Apple Intelligence.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt apfel ein KI-Modell auf meinem Mac ohne Cloud aus?",
@@ -367,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Kostenlos und quelloffen unter der MIT-Lizenz; Installation mit Homebrew.",
           "Ein eingebautes Modell mit rund 3 Milliarden Parametern und einem Kontextfenster von 4096 Token unter macOS 26.",
-          "Gelesene aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 13. Dezember 2026."
+          "Gelesene aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 28. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -392,6 +460,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI und Grenzen",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "apfel einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -430,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Sie tippen einen Prompt im Terminal oder richten eine OpenAI-artige App auf eine lokale Adresse, und die Antwort kommt vom Modell in macOS. Ein anderes Modell lässt sich nicht wählen, und das Modell ist klein."
+            "text": "Sie tippen einen Prompt im Terminal oder richten eine OpenAI-artige App auf eine lokale Adresse, und die Antwort kommt vom Modell in macOS. Laut Projekt muss nichts weiter heruntergeladen werden."
           }
         ],
         "items": [
@@ -438,14 +522,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voraussetzung: Mac mit Apple Silicon, macOS 26 (Tahoe) oder neuer und aktivierte Apple Intelligence.",
           "Modell: ein eingebautes Modell mit rund 3 Milliarden Parametern; Kontextfenster von 4096 Token unter macOS 26 (Ein- und Ausgabe zusammen).",
           "Modi: Kommandozeilenwerkzeug, interaktiver Chat und ein OpenAI-kompatibler Server auf localhost; MCP-Werkzeuge werden unterstützt.",
-          "Gelesene aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 13. Dezember 2026."
+          "Gelesene aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 28. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat apfel nicht selbst praktisch getestet. Diese Rezension stützt sich auf die veröffentlichten Seiten des Projekts."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "apfel bekommen",
         "content": [
-          "**Installieren Sie apfel mit Homebrew oder bauen Sie es aus dem Quellcode mit Swift 6.3 und dem macOS-27-SDK.** Die Projektseite, das GitHub-Repository und die Homebrew-Formel sind die Primärquellen dieses Tests."
+          "**Installieren Sie apfel mit Homebrew oder bauen Sie es aus dem Quellcode mit Swift 6.3 und dem macOS-27-SDK.** Die Projektseite, das GitHub-Repository und die Homebrew-Formel sind die Primärquellen dieser Rezension."
         ],
         "columns": [
           "Angebot",
@@ -556,11 +646,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "apfel einrichten",
+        "numberedItems": [
+          "Prüfen Sie: Mac mit Apple Silicon und macOS 26 oder neuer; dann Apple Intelligence in den Systemeinstellungen einschalten.",
+          "Mit `brew install apfel` installieren.",
+          "`apfel --model-info` zeigt, ob das Modell verfügbar ist und wie groß das Kontextfenster ist.",
+          "Erste Anfrage senden: `apfel \"What is the capital of Austria?\"`.",
+          "Für andere Apps `apfel --serve` starten und `http://localhost:11434/v1` als Basis-URL mit dem Modellnamen `apple-foundationmodel` verwenden."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "Laut README: Apple Silicon (M1 oder neuer), macOS 26 oder neuer und aktivierte Apple Intelligence. Die Homebrew-Anleitung nennt macOS 26.4 oder neuer.",
+          "Das größere Fenster mit 8192 Token braucht macOS 27, einen M3 oder neuer und mindestens 12 GB; andere Macs haben 4096 Token."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Dokument zusammenfassen: `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "Änderung prüfen: `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "Nur Code ausgeben: `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "„Model unavailable“: Apple Intelligence ist aus, oder Geräte- und Siri-Sprache stimmen nicht überein (Installationsanleitung).",
+          "Nach dem ersten Aktivieren lädt das Modell möglicherweise noch; die Anleitung nennt etwa 3 bis 4 GB.",
+          "Laut Anleitung funktioniert Apple Intelligence nicht auf in Festlandchina gekauften Geräten.",
+          "Nach dem heutigen Datum fragen: Das Modell kennt es nicht; geben Sie es im System-Prompt mit."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Projekt läuft die Inferenz vollständig auf dem Mac, und die Projektseite sagt, apfel sende keine Telemetrie und füge kein Tracking hinzu.** PromptQuorum hat die README, die Anleitungen zu Installation und Server-Sicherheit sowie die Projektseite am 22. Dezember 2026 gelesen und den Netzwerkverkehr nicht geprüft."
+          "**Laut Projekt läuft die Inferenz vollständig auf dem Mac, und die Projektseite sagt, apfel sende keine Telemetrie und füge kein Tracking hinzu.**"
         ],
         "items": [
           "Die README beschreibt die Inferenz als lokal ohne Netzwerknutzung. Ausnahme sind entfernte MCP-Server: Binden Sie einen an, gehen die Werkzeugaufrufe über das Netzwerk an diesen Server.",
@@ -619,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Funktioniert apfel offline?",
-            "a": "Die README sagt, die Inferenz laufe zu 100 % auf dem Gerät ohne Netzwerknutzung. Entfernte MCP-Server und alles, was Sie sonst anbinden, brauchen Internet. PromptQuorum hat die Offline-Nutzung nicht getestet."
+            "a": "Die README sagt, die Inferenz laufe zu 100 % auf dem Gerät ohne Netzwerknutzung. Entfernte MCP-Server und alles, was Sie sonst anbinden, brauchen Internet."
           },
           {
             "q": "Wie installiere ich apfel?",
@@ -632,7 +760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "apfel passt zu Mac-Nutzern und Entwicklern, die das mit macOS gelieferte KI-Modell per Skript nutzen oder OpenAI-artigen Werkzeugen einen lokalen Server ohne Modell-Download bieten wollen und ein kleines Modell mit kurzem Kontextfenster akzeptieren.",
-          "Die Vorbehalte: Es läuft nur auf Macs mit Apple Silicon unter macOS 26 oder neuer mit Apple Intelligence, ein anderes Modell lässt sich nicht wählen, das Kontextfenster ist kurz, Apples Schutzmechanismen können harmlose Prompts blockieren, und PromptQuorum hat keine Funktion getestet."
+          "Die Vorbehalte: Es läuft nur auf Macs mit Apple Silicon unter macOS 26 oder neuer mit Apple Intelligence, ein anderes Modell lässt sich nicht wählen, das Kontextfenster ist kurz, Apples Schutzmechanismen können harmlose Prompts blockieren."
         ]
       },
       "sources": {
@@ -644,7 +772,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Installationsanleitung](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — Voraussetzungen und Installation.",
           "[Anleitung zur Server-Sicherheit](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost, Herkunftsprüfung und Token.",
           "[apfel-Website](https://apfel.franzai.com) — Hersteller und Datenschutzangaben.",
-          "[Impressum der Firma des Herstellers](https://www.fullstackoptimization.com/l/imprint) — Firmenname und Adresse."
+          "[Impressum der Firma des Herstellers](https://www.fullstackoptimization.com/l/imprint) — Firmenname und Adresse.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -657,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -668,8 +797,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Reseña de apfel: el modelo de IA de Apple en el dispositivo como herramienta de línea de comandos y servidor de API local para Mac",
     "seoTitle": "Reseña de apfel: IA del Mac en la terminal",
     "intro": "apfel es una herramienta de línea de comandos gratuita y de código abierto para Mac con Apple silicon. Ofrece el modelo de IA en el dispositivo que incluye macOS como comando UNIX, como chat interactivo y como servidor local compatible con OpenAI. Esta reseña cubre requisitos, límites, privacidad y licencia.",
-    "metaDescription": "apfel ejecuta el modelo de IA integrado en macOS desde la terminal y como servidor local compatible con OpenAI. Gratis, licencia MIT, solo Apple silicon. Requisitos y límites revisados.",
-    "twitterDescription": "Reseña de apfel: el modelo de IA de macOS como herramienta de línea de comandos y servidor local compatible con OpenAI. Gratis, licencia MIT. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "apfel ejecuta el modelo de IA integrado en macOS desde la terminal y como servidor local compatible con OpenAI. Gratis, licencia MIT, solo Apple silicon.",
+    "twitterDescription": "Reseña de apfel: el modelo de IA de macOS como herramienta de línea de comandos y servidor local compatible con OpenAI. Gratis, licencia MIT.",
     "audience": "Usuarios de Mac y desarrolladores que quieren automatizar con scripts el modelo de IA que trae macOS, o apuntar clientes de estilo OpenAI a un servidor local, y que quieren conocer antes los requisitos, los límites del modelo y las afirmaciones de privacidad.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -684,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel es una herramienta de línea de comandos gratuita con licencia MIT que, según el proyecto, ejecuta el modelo de IA de Apple en el dispositivo desde la terminal y como servidor local compatible con OpenAI.** Necesita un Mac con Apple silicon, macOS 26 o posterior y Apple Intelligence activada. Esta reseña se basa en la documentación del proyecto, no en una prueba práctica.",
+    "leadAnswerBlock": "**apfel es una herramienta de línea de comandos gratuita con licencia MIT que, según el proyecto, ejecuta el modelo de IA de Apple en el dispositivo desde la terminal y como servidor local compatible con OpenAI.** Necesita un Mac con Apple silicon, macOS 26 o posterior y Apple Intelligence activada.",
     "quickAnswerTop": {
       "es": {
         "question": "¿apfel ejecuta un modelo de IA en mi Mac sin la nube?",
@@ -692,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratis y de código abierto con licencia MIT; se instala con Homebrew.",
           "Un modelo integrado de unos 3.000 millones de parámetros con una ventana de contexto de 4096 tokens en macOS 26.",
-          "Última versión leída: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 13 de diciembre de 2026."
+          "Última versión leída: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 28 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -717,6 +846,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA y límites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Cómo configurar apfel",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -755,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Escribes un prompt en la terminal, o apuntas una app de estilo OpenAI a una dirección local, y la respuesta viene del modelo que hay dentro de macOS. No puedes elegir otro modelo, y el modelo es pequeño."
+            "text": "Escribes un prompt en la terminal, o apuntas una app de estilo OpenAI a una dirección local, y la respuesta viene del modelo que hay dentro de macOS. Según el proyecto, no hay que descargar nada más."
           }
         ],
         "items": [
@@ -763,7 +908,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Requisitos: Mac con Apple silicon, macOS 26 (Tahoe) o posterior y Apple Intelligence activada.",
           "Modelo: un modelo integrado de unos 3.000 millones de parámetros; ventana de contexto de 4096 tokens en macOS 26 (entrada y salida juntas).",
           "Modos: herramienta de línea de comandos, chat interactivo y un servidor compatible con OpenAI en localhost; admite herramientas MCP.",
-          "Última versión leída: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 13 de diciembre de 2026."
+          "Última versión leída: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 28 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado apfel en la práctica. Este análisis se basa en las páginas publicadas por el proyecto."
+          }
         ]
       },
       "getIt": {
@@ -881,11 +1032,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar apfel",
+        "numberedItems": [
+          "Comprueba que tienes un Mac con Apple silicon y macOS 26 o posterior, y activa Apple Intelligence en Ajustes del Sistema.",
+          "Instala con `brew install apfel`.",
+          "`apfel --model-info` muestra si el modelo está disponible y el tamaño de su ventana de contexto.",
+          "Envía un primer prompt: `apfel \"What is the capital of Austria?\"`.",
+          "Para otras apps, inicia `apfel --serve` y usa `http://localhost:11434/v1` como URL base con el modelo `apple-foundationmodel`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Según el README: Apple silicon (M1 o posterior), macOS 26 o posterior y Apple Intelligence activada. La guía de Homebrew indica macOS 26.4 o posterior.",
+          "La ventana de 8192 tokens requiere macOS 27, un chip M3 o posterior y 12 GB o más; los demás Mac tienen 4096."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Resumir un documento: `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "Revisar un cambio: `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "Obtener solo código: `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "«Model unavailable»: Apple Intelligence está desactivada o el idioma del equipo y el de Siri no coinciden (guía de instalación).",
+          "Tras activarla por primera vez, el modelo puede seguir descargándose; la guía indica unos 3 a 4 GB.",
+          "Según la guía, Apple Intelligence no funciona en equipos comprados en China continental.",
+          "Preguntar la fecha de hoy: el modelo no la sabe; pásala en el prompt de sistema."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según el proyecto, la inferencia se ejecuta por completo en el Mac, y el sitio del proyecto dice que apfel no envía telemetría ni añade seguimiento.** PromptQuorum leyó el README, las guías de instalación y de seguridad del servidor y el sitio del proyecto el 22 de diciembre de 2026 y no inspeccionó el tráfico de red."
+          "**Según el proyecto, la inferencia se ejecuta por completo en el Mac, y el sitio del proyecto dice que apfel no envía telemetría ni añade seguimiento.**"
         ],
         "items": [
           "El README describe la inferencia como local, sin uso de red. La excepción son los servidores MCP remotos: si conectas uno, las llamadas a herramientas viajan por la red hasta ese servidor.",
@@ -944,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿apfel funciona sin conexión?",
-            "a": "El README dice que la inferencia es 100 % en el dispositivo, sin uso de red. Los servidores MCP remotos y cualquier otra cosa que conectes necesitan internet. PromptQuorum no probó el uso sin conexión."
+            "a": "El README dice que la inferencia es 100 % en el dispositivo, sin uso de red. Los servidores MCP remotos y cualquier otra cosa que conectes necesitan internet."
           },
           {
             "q": "¿Cómo instalo apfel?",
@@ -957,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "apfel encaja con usuarios de Mac y desarrolladores que quieren automatizar con scripts el modelo de IA que ya trae macOS, o dar a herramientas de estilo OpenAI un servidor local sin descargar un modelo, y que aceptan un modelo pequeño con una ventana de contexto corta.",
-          "Las reservas: solo funciona en Mac con Apple silicon, macOS 26 o posterior y Apple Intelligence; no puedes elegir otro modelo; la ventana de contexto es corta; las salvaguardas de Apple pueden bloquear prompts inocuos; y PromptQuorum no probó ninguna función."
+          "Las reservas: solo funciona en Mac con Apple silicon, macOS 26 o posterior y Apple Intelligence; no puedes elegir otro modelo; la ventana de contexto es corta; las salvaguardas de Apple pueden bloquear prompts inocuos."
         ]
       },
       "sources": {
@@ -969,7 +1158,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guía de instalación](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — requisitos e instalación.",
           "[Guía de seguridad del servidor](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost, comprobación de origen y tokens.",
           "[Sitio de apfel](https://apfel.franzai.com) — creador y declaraciones de privacidad.",
-          "[Aviso legal de la empresa del creador](https://www.fullstackoptimization.com/l/imprint) — nombre y dirección de la empresa."
+          "[Aviso legal de la empresa del creador](https://www.fullstackoptimization.com/l/imprint) — nombre y dirección de la empresa.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -982,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -990,11 +1180,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/apfel-review-hero-fr.webp",
-    "title": "Test d’apfel : le modèle d’IA d’Apple sur l’appareil, en outil de ligne de commande et serveur d’API local pour Mac",
-    "seoTitle": "Test d’apfel : l’IA du Mac dans le terminal",
-    "intro": "apfel est un outil de ligne de commande gratuit et open source pour les Mac à puce Apple. Il expose le modèle d’IA sur l’appareil fourni avec macOS sous forme de commande UNIX, d’invite de chat et de serveur local compatible OpenAI. Ce test couvre les prérequis, les limites, la confidentialité et la licence.",
-    "metaDescription": "apfel exécute le modèle d’IA intégré à macOS depuis le terminal et comme serveur local compatible OpenAI. Gratuit, licence MIT, puce Apple uniquement. Prérequis et limites vérifiés.",
-    "twitterDescription": "Test d’apfel : le modèle d’IA de macOS en outil de ligne de commande et serveur local compatible OpenAI. Gratuit, licence MIT. Sources vérifiées, sans test pratique.",
+    "title": "Avis sur apfel : le modèle d’IA d’Apple sur l’appareil, en outil de ligne de commande et serveur d’API local pour Mac",
+    "seoTitle": "Avis sur apfel : l’IA du Mac dans le terminal",
+    "intro": "apfel est un outil de ligne de commande gratuit et open source pour les Mac à puce Apple. Il expose le modèle d’IA sur l’appareil fourni avec macOS sous forme de commande UNIX, d’invite de chat et de serveur local compatible OpenAI. Cet article couvre les prérequis, les limites, la confidentialité et la licence.",
+    "metaDescription": "apfel exécute le modèle d’IA intégré à macOS dans le terminal et comme serveur local compatible OpenAI. Gratuit, licence MIT, puce Apple uniquement.",
+    "twitterDescription": "Avis sur apfel : le modèle d’IA de macOS en outil de ligne de commande et serveur local compatible OpenAI. Gratuit, licence MIT.",
     "audience": "Les utilisateurs de Mac et les développeurs qui veulent scripter le modèle d’IA fourni avec macOS, ou pointer des clients de type OpenAI vers un serveur local, et qui souhaitent connaître d’abord les prérequis, les limites du modèle et les affirmations de confidentialité.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1009,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel est un outil de ligne de commande gratuit sous licence MIT qui, selon le projet, exécute le modèle d’IA d’Apple sur l’appareil depuis le terminal et comme serveur local compatible OpenAI.** Il exige un Mac à puce Apple, macOS 26 ou ultérieur et Apple Intelligence activée. Ce test repose sur la documentation du projet, pas sur un test pratique.",
+    "leadAnswerBlock": "**apfel est un outil de ligne de commande gratuit sous licence MIT qui, selon le projet, exécute le modèle d’IA d’Apple sur l’appareil depuis le terminal et comme serveur local compatible OpenAI.** Il exige un Mac à puce Apple, macOS 26 ou ultérieur et Apple Intelligence activée.",
     "quickAnswerTop": {
       "fr": {
         "question": "apfel exécute-t-il un modèle d’IA sur mon Mac sans le cloud ?",
@@ -1017,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratuit et open source sous licence MIT ; installation avec Homebrew.",
           "Un modèle intégré d’environ 3 milliards de paramètres, avec une fenêtre de contexte de 4096 jetons sous macOS 26.",
-          "Dernière version lue : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 13 décembre 2026."
+          "Dernière version lue : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 28 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1042,6 +1232,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA et limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Installer et configurer apfel",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle requise",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1080,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Vous saisissez une invite dans le terminal, ou vous pointez une application de type OpenAI vers une adresse locale, et la réponse vient du modèle présent dans macOS. Vous ne pouvez pas choisir un autre modèle, et ce modèle est petit."
+            "text": "Vous saisissez une invite dans le terminal, ou vous pointez une application de type OpenAI vers une adresse locale, et la réponse vient du modèle présent dans macOS. Selon le projet, il n’y a rien d’autre à télécharger."
           }
         ],
         "items": [
@@ -1088,14 +1294,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prérequis : Mac à puce Apple, macOS 26 (Tahoe) ou ultérieur et Apple Intelligence activée.",
           "Modèle : un modèle intégré d’environ 3 milliards de paramètres ; fenêtre de contexte de 4096 jetons sous macOS 26 (entrée et sortie ensemble).",
           "Modes : outil de ligne de commande, chat interactif et serveur compatible OpenAI sur localhost ; les outils MCP sont pris en charge.",
-          "Dernière version lue : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 13 décembre 2026."
+          "Dernière version lue : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 28 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé apfel en pratique. Cet article s’appuie sur les pages publiées par le projet."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir apfel",
         "content": [
-          "**Installez apfel avec Homebrew, ou compilez-le depuis les sources avec Swift 6.3 et le SDK macOS 27.** Le site du projet, le dépôt GitHub et la formule Homebrew sont les sources primaires de ce test."
+          "**Installez apfel avec Homebrew, ou compilez-le depuis les sources avec Swift 6.3 et le SDK macOS 27.** Le site du projet, le dépôt GitHub et la formule Homebrew sont les sources primaires de cet article."
         ],
         "columns": [
           "Élément",
@@ -1206,11 +1418,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer apfel",
+        "numberedItems": [
+          "Vérifiez que vous avez un Mac à puce Apple sous macOS 26 ou ultérieur, puis activez Apple Intelligence dans les Réglages Système.",
+          "Installez avec `brew install apfel`.",
+          "`apfel --model-info` indique si le modèle est disponible et la taille de sa fenêtre de contexte.",
+          "Envoyez une première requête : `apfel \"What is the capital of Austria?\"`.",
+          "Pour d’autres applications, lancez `apfel --serve` et utilisez `http://localhost:11434/v1` comme URL de base avec le modèle `apple-foundationmodel`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle requise",
+        "items": [
+          "Selon le README : puce Apple (M1 ou ultérieure), macOS 26 ou ultérieur et Apple Intelligence activée. Le guide Homebrew indique macOS 26.4 ou ultérieur.",
+          "La fenêtre de 8192 jetons exige macOS 27, une puce M3 ou ultérieure et 12 Go ou plus ; les autres Mac disposent de 4096 jetons."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "Résumer un document : `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "Relire une modification : `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "Obtenir uniquement du code : `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "« Model unavailable » : Apple Intelligence est désactivée, ou la langue de l’appareil et celle de Siri diffèrent (guide d’installation).",
+          "Après la première activation, le modèle peut encore se télécharger ; le guide indique environ 3 à 4 Go.",
+          "Selon le guide, Apple Intelligence ne fonctionne pas sur les appareils achetés en Chine continentale.",
+          "Demander la date du jour : le modèle ne la connaît pas ; passez-la dans le prompt système."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon le projet, l’inférence s’exécute entièrement sur le Mac, et le site du projet affirme qu’apfel n’envoie aucune télémétrie et n’ajoute aucun suivi.** PromptQuorum a lu le README, les guides d’installation et de sécurité du serveur et le site du projet le 22 décembre 2026 et n’a pas inspecté le trafic réseau."
+          "**Selon le projet, l’inférence s’exécute entièrement sur le Mac, et le site du projet affirme qu’apfel n’envoie aucune télémétrie et n’ajoute aucun suivi.**"
         ],
         "items": [
           "Le README décrit l’inférence comme locale, sans usage du réseau. L’exception concerne les serveurs MCP distants : si vous en connectez un, les appels d’outils transitent par le réseau jusqu’à ce serveur.",
@@ -1269,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "apfel fonctionne-t-il hors ligne ?",
-            "a": "Le README indique que l’inférence est 100 % sur l’appareil, sans usage du réseau. Les serveurs MCP distants et tout ce que vous connectez d’autre ont besoin d’internet. PromptQuorum n’a pas testé l’usage hors ligne."
+            "a": "Le README indique que l’inférence est 100 % sur l’appareil, sans usage du réseau. Les serveurs MCP distants et tout ce que vous connectez d’autre ont besoin d’internet."
           },
           {
             "q": "Comment installer apfel ?",
@@ -1282,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "apfel convient aux utilisateurs de Mac et aux développeurs qui veulent scripter le modèle d’IA déjà fourni avec macOS, ou offrir à des outils de type OpenAI un serveur local sans télécharger de modèle, et qui acceptent un petit modèle à fenêtre de contexte courte.",
-          "Les réserves : il ne fonctionne que sur les Mac à puce Apple sous macOS 26 ou ultérieur avec Apple Intelligence, on ne peut pas choisir un autre modèle, la fenêtre de contexte est courte, les garde-fous d’Apple peuvent bloquer des invites anodines, et PromptQuorum n’a testé aucune fonction."
+          "Les réserves : il ne fonctionne que sur les Mac à puce Apple sous macOS 26 ou ultérieur avec Apple Intelligence, on ne peut pas choisir un autre modèle, la fenêtre de contexte est courte, les garde-fous d’Apple peuvent bloquer des invites anodines."
         ]
       },
       "sources": {
@@ -1294,7 +1544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guide d’installation](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — prérequis et installation.",
           "[Guide de sécurité du serveur](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost, vérification d’origine et jetons.",
           "[Site d’apfel](https://apfel.franzai.com) — auteur et déclarations de confidentialité.",
-          "[Mentions légales de l’entreprise de l’auteur](https://www.fullstackoptimization.com/l/imprint) — nom et adresse de l’entreprise."
+          "[Mentions légales de l’entreprise de l’auteur](https://www.fullstackoptimization.com/l/imprint) — nom et adresse de l’entreprise.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -1307,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1319,7 +1570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "apfelレビュー：MacのオンデバイスAIをターミナルで",
     "intro": "apfelは、Apple siliconのMac向けの無料のオープンソースのコマンドラインツールです。macOSに組み込まれたオンデバイスのAIモデルを、UNIXコマンド、チャット、OpenAI互換のローカルサーバーとして使えるようにします。本レビューでは、動作要件、制約、プライバシー、ライセンスを扱います。",
     "metaDescription": "apfelはmacOS内蔵のオンデバイスAIモデルをターミナルとOpenAI互換のローカルサーバーで実行します。無料、MITライセンス、Apple siliconのみ。動作要件と制約を確認しました。",
-    "twitterDescription": "apfelレビュー：macOSのオンデバイスAIモデルをコマンドラインツールとOpenAI互換ローカルサーバーで。無料、MITライセンス。情報源は確認済みですが、実機テストはしていません。",
+    "twitterDescription": "apfelレビュー：macOSのオンデバイスAIモデルをコマンドラインツールとOpenAI互換ローカルサーバーで。無料、MITライセンス。",
     "audience": "macOSに付属するオンデバイスのAIモデルをスクリプトから使いたい、またはOpenAI形式のクライアントをローカルサーバーに向けたいMacユーザーと開発者で、動作要件、モデルの制約、プライバシーに関する説明を先に知りたい方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1334,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfelはMITライセンスの無料コマンドラインツールで、プロジェクトによればAppleのオンデバイスAIモデルをターミナルとOpenAI互換のローカルサーバーで実行します。**Apple siliconのMac、macOS 26以降、有効化したApple Intelligenceが必要です。本レビューはプロジェクトのドキュメントに基づいており、実機での検証は行っていません。",
+    "leadAnswerBlock": "**apfelはMITライセンスの無料コマンドラインツールで、プロジェクトによればAppleのオンデバイスAIモデルをターミナルとOpenAI互換のローカルサーバーで実行します。**Apple siliconのMac、macOS 26以降、有効化したApple Intelligenceが必要です。",
     "quickAnswerTop": {
       "ja": {
         "question": "apfelはクラウドなしでMac上のAIモデルを実行しますか？",
@@ -1342,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MITライセンスの無料オープンソース。Homebrewでインストールします。",
           "約30億パラメータの内蔵モデルが1つで、macOS 26ではコンテキストウィンドウは4096トークンです。",
-          "確認した最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月13日です。"
+          "確認した最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月28日です。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1367,6 +1618,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AIと制約",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "apfelのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "動作要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1405,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "ターミナルにプロンプトを入力するか、OpenAI形式のアプリをローカルのアドレスに向けると、macOS内のモデルが回答します。ほかのモデルは選べず、モデルは小型です。"
+            "text": "ターミナルにプロンプトを入力するか、OpenAI形式のアプリをローカルのアドレスに向けると、macOS内のモデルが回答します。プロジェクトによれば、ほかにダウンロードするものはありません。"
           }
         ],
         "items": [
@@ -1413,7 +1680,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "必要なもの：Apple siliconのMac、macOS 26（Tahoe）以降、有効化したApple Intelligence。",
           "モデル：約30億パラメータの内蔵モデルが1つ。macOS 26ではコンテキストウィンドウは4096トークン（入力と出力の合計）です。",
           "モード：コマンドラインツール、対話チャット、localhost上のOpenAI互換サーバー。MCPツールにも対応します。",
-          "確認した最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月13日です。"
+          "確認した最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月28日です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはapfelを実機で検証していません。本レビューはプロジェクトが公開している情報に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1531,11 +1804,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "apfelのセットアップ手順",
+        "numberedItems": [
+          "Apple silicon搭載でmacOS 26以降のMacであることを確認し、システム設定でApple Intelligenceをオンにします。",
+          "`brew install apfel`でインストールします。",
+          "`apfel --model-info`で、モデルが使えるかとコンテキストウィンドウの大きさを確認します。",
+          "最初のプロンプトを送ります：`apfel \"What is the capital of Austria?\"`。",
+          "他のアプリから使う場合は`apfel --serve`を起動し、ベースURLに`http://localhost:11434/v1`、モデル名に`apple-foundationmodel`を指定します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "動作要件",
+        "items": [
+          "READMEによると、Apple silicon（M1以降）、macOS 26以降、Apple Intelligenceの有効化が必要です。Homebrewの手順書ではmacOS 26.4以降とされています。",
+          "8192トークンのウィンドウにはmacOS 27、M3以降のチップ、12GB以上が必要で、それ以外のMacは4096トークンです。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "文書の要約：`apfel -f report.pdf \"Summarize the key findings\"`。",
+          "変更のレビュー：`git diff HEAD~1 | apfel \"Review this diff\"`。",
+          "コードだけを取得：`apfel --code \"a python function that deduplicates a list\"`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "「Model unavailable」：Apple Intelligenceがオフか、デバイスとSiriの言語が一致していません（インストールガイド）。",
+          "初めて有効にした直後はモデルがダウンロード中のことがあります。ガイドでは約3〜4GBです。",
+          "ガイドによると、中国本土で購入した端末ではApple Intelligenceが使えません。",
+          "今日の日付を尋ねる：モデルは日付を知らないため、システムプロンプトで渡します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**プロジェクトによれば、推論はすべてMac上で実行され、プロジェクトのサイトはapfelがテレメトリを送らず、トラッキングも加えないとしています。**PromptQuorumは2026年12月22日にREADME、インストールとサーバーセキュリティのガイド、プロジェクトのサイトを読みましたが、ネットワーク通信は調べていません。"
+          "**プロジェクトによれば、推論はすべてMac上で実行され、プロジェクトのサイトはapfelがテレメトリを送らず、トラッキングも加えないとしています。**"
         ],
         "items": [
           "READMEは、推論をネットワークを使わないオンデバイス処理としています。例外はリモートのMCPサーバーで、接続するとツール呼び出しはネットワーク経由でそのサーバーに送られます。",
@@ -1594,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "apfelはオフラインで使えますか？",
-            "a": "READMEは、推論は100%オンデバイスでネットワークを使わないとしています。リモートのMCPサーバーなど、ほかに接続するものにはインターネットが必要です。PromptQuorumはオフラインでの利用を検証していません。"
+            "a": "READMEは、推論は100%オンデバイスでネットワークを使わないとしています。リモートのMCPサーバーなど、ほかに接続するものにはインターネットが必要です。"
           },
           {
             "q": "apfelはどうやってインストールしますか？",
@@ -1607,7 +1918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "apfelは、macOSにすでに付属するAIモデルをスクリプトから使いたい方や、OpenAI形式のツールにモデルをダウンロードせずにローカルサーバーを用意したい方で、小型でコンテキストウィンドウの短いモデルを受け入れられる方に向いています。",
-          "留意点：Apple silicon・macOS 26以降・Apple Intelligenceのある環境でしか動かないこと、ほかのモデルを選べないこと、コンテキストウィンドウが短いこと、Appleのガードレールが無害なプロンプトを止めることがあること、PromptQuorumがどの機能も検証していないことです。"
+          "留意点：Apple silicon・macOS 26以降・Apple Intelligenceのある環境でしか動かないこと、ほかのモデルを選べないこと、コンテキストウィンドウが短いこと、Appleのガードレールが無害なプロンプトを止めることがあることです。"
         ]
       },
       "sources": {
@@ -1619,7 +1930,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[インストールガイド](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — 動作要件とインストール。",
           "[サーバーセキュリティのガイド](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost、オリジン確認、トークン。",
           "[apfelのサイト](https://apfel.franzai.com) — 作者とプライバシーに関する説明。",
-          "[作者の会社のインプリント](https://www.fullstackoptimization.com/l/imprint) — 会社名と住所。"
+          "[作者の会社のインプリント](https://www.fullstackoptimization.com/l/imprint) — 会社名と住所。",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -1632,7 +1944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1644,7 +1956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "apfel 评测：Mac 设备端 AI 命令行工具",
     "intro": "apfel 是面向 Apple silicon Mac 的免费开源命令行工具。它把 macOS 内置的设备端 AI 模型提供为 UNIX 命令、聊天提示符和兼容 OpenAI 的本地服务器。本评测涵盖系统要求、限制、隐私和许可。",
     "metaDescription": "apfel 在终端和兼容 OpenAI 的本地服务器中运行 macOS 内置的设备端 AI 模型。免费，MIT 许可，仅限 Apple silicon。已核查要求与限制。",
-    "twitterDescription": "apfel 评测：把 macOS 的设备端 AI 模型变成命令行工具和兼容 OpenAI 的本地服务器。免费，MIT 许可。已核查来源，未做实机测试。",
+    "twitterDescription": "apfel 评测：把 macOS 的设备端 AI 模型变成命令行工具和兼容 OpenAI 的本地服务器。免费，MIT 许可。",
     "audience": "想用脚本调用 macOS 自带的设备端 AI 模型，或让 OpenAI 风格客户端连接本地服务器的 Mac 用户和开发者，并希望先了解系统要求、模型限制和隐私说明。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1659,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel 是 MIT 许可的免费命令行工具，据项目称，它在终端和兼容 OpenAI 的本地服务器中运行 Apple 的设备端 AI 模型。**它需要 Apple silicon 的 Mac、macOS 26 或更高版本，并开启 Apple Intelligence。本评测基于项目文档，没有做实机测试。",
+    "leadAnswerBlock": "**apfel 是 MIT 许可的免费命令行工具，据项目称，它在终端和兼容 OpenAI 的本地服务器中运行 Apple 的设备端 AI 模型。**它需要 Apple silicon 的 Mac、macOS 26 或更高版本，并开启 Apple Intelligence。",
     "quickAnswerTop": {
       "zh": {
         "question": "apfel 能在不用云的情况下在我的 Mac 上运行 AI 模型吗？",
@@ -1667,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "免费开源，MIT 许可；用 Homebrew 安装。",
           "内置一个约 30 亿参数的模型，在 macOS 26 上上下文窗口为 4096 个 token。",
-          "已读取的最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月13日。"
+          "已读取的最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月28日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1692,6 +2004,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 与限制",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "apfel 安装与设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1730,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "你在终端输入提示词，或让 OpenAI 风格的应用连接本地地址，回答来自 macOS 内的模型。你无法选择其他模型，而且这个模型较小。"
+            "text": "你在终端输入提示词，或让 OpenAI 风格的应用连接本地地址，回答来自 macOS 内的模型。据项目称，无需另外下载任何东西。"
           }
         ],
         "items": [
@@ -1738,7 +2066,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "要求：Apple silicon 的 Mac、macOS 26（Tahoe）或更高版本，并开启 Apple Intelligence。",
           "模型：内置一个约 30 亿参数的模型；macOS 26 上上下文窗口为 4096 个 token（输入与输出合计）。",
           "模式：命令行工具、交互式聊天，以及 localhost 上兼容 OpenAI 的服务器；支持 MCP 工具。",
-          "已读取的最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月13日。"
+          "已读取的最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月28日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 apfel 做实机测试。本评测依据项目自己发布的页面。"
+          }
         ]
       },
       "getIt": {
@@ -1856,11 +2190,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "apfel 安装与设置步骤",
+        "numberedItems": [
+          "确认是搭载 Apple silicon、运行 macOS 26 或更高版本的 Mac，并在系统设置中开启 Apple Intelligence。",
+          "用 `brew install apfel` 安装。",
+          "用 `apfel --model-info` 查看模型是否可用以及上下文窗口大小。",
+          "发送第一个提示：`apfel \"What is the capital of Austria?\"`。",
+          "供其他应用使用时，运行 `apfel --serve`，把 `http://localhost:11434/v1` 设为基础 URL，模型名用 `apple-foundationmodel`。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "README 要求：Apple silicon（M1 或更新）、macOS 26 或更高版本，并开启 Apple Intelligence。Homebrew 安装说明写的是 macOS 26.4 或更高版本。",
+          "8192 token 的窗口需要 macOS 27、M3 或更新芯片以及 12 GB 以上内存；其他 Mac 为 4096 token。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "总结文档：`apfel -f report.pdf \"Summarize the key findings\"`。",
+          "审查改动：`git diff HEAD~1 | apfel \"Review this diff\"`。",
+          "只输出代码：`apfel --code \"a python function that deduplicates a list\"`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "“Model unavailable”：未开启 Apple Intelligence，或设备语言与 Siri 语言不一致（安装指南）。",
+          "首次开启后模型可能仍在下载，指南给出的大小约 3 到 4 GB。",
+          "安装指南称，在中国大陆购买的设备无法使用 Apple Intelligence。",
+          "询问今天日期：模型并不知道，请在系统提示中传入。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据项目称，推理完全在 Mac 上运行，项目网站称 apfel 不发送遥测数据，也不添加跟踪。**PromptQuorum 于 2026年12月22日 阅读了 README、安装和服务器安全指南以及项目网站，没有检查网络流量。"
+          "**据项目称，推理完全在 Mac 上运行，项目网站称 apfel 不发送遥测数据，也不添加跟踪。**"
         ],
         "items": [
           "README 将推理描述为设备端运行，不使用网络。远程 MCP 服务器是例外：如果你连接了一个，工具调用会经网络发送到该服务器。",
@@ -1919,7 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "apfel 可以离线使用吗？",
-            "a": "README 称推理 100% 在设备端，不使用网络。远程 MCP 服务器以及你连接的其他内容需要联网。PromptQuorum 没有测试离线使用。"
+            "a": "README 称推理 100% 在设备端，不使用网络。远程 MCP 服务器以及你连接的其他内容需要联网。"
           },
           {
             "q": "怎么安装 apfel？",
@@ -1932,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "apfel 适合想用脚本调用 macOS 已自带的 AI 模型、或想不下载模型就给 OpenAI 风格工具提供本地服务器的 Mac 用户和开发者，且能接受模型较小、上下文窗口较短。",
-          "保留意见：只能在 Apple silicon、macOS 26 或更高版本并开启 Apple Intelligence 的 Mac 上使用；无法选择其他模型；上下文窗口较短；Apple 的安全护栏可能拦截无害提示词；PromptQuorum 没有测试任何功能。"
+          "保留意见：只能在 Apple silicon、macOS 26 或更高版本并开启 Apple Intelligence 的 Mac 上使用；无法选择其他模型；上下文窗口较短；Apple 的安全护栏可能拦截无害提示词。"
         ]
       },
       "sources": {
@@ -1944,7 +2316,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[安装指南](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — 系统要求和安装。",
           "[服务器安全指南](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost、来源检查和令牌。",
           "[apfel 网站](https://apfel.franzai.com) — 开发者和隐私说明。",
-          "[开发者公司的法律声明](https://www.fullstackoptimization.com/l/imprint) — 公司名称和地址。"
+          "[开发者公司的法律声明](https://www.fullstackoptimization.com/l/imprint) — 公司名称和地址。",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -1957,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1968,8 +2341,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do apfel: o modelo de IA da Apple no dispositivo como ferramenta de linha de comando e servidor de API local para Mac",
     "seoTitle": "Análise do apfel: IA do Mac no terminal",
     "intro": "O apfel é uma ferramenta de linha de comando gratuita e de código aberto para Macs com Apple silicon. Ele expõe o modelo de IA no dispositivo que acompanha o macOS como comando UNIX, como chat interativo e como servidor local compatível com a OpenAI. Esta análise cobre requisitos, limites, privacidade e licença.",
-    "metaDescription": "O apfel executa o modelo de IA integrado ao macOS no terminal e como servidor local compatível com a OpenAI. Grátis, licença MIT, só Apple silicon. Requisitos e limites verificados.",
-    "twitterDescription": "Análise do apfel: o modelo de IA do macOS como ferramenta de linha de comando e servidor local compatível com a OpenAI. Grátis, licença MIT. Fontes verificadas, sem teste prático.",
+    "metaDescription": "O apfel executa o modelo de IA integrado ao macOS no terminal e como servidor local compatível com a OpenAI. Grátis, licença MIT, só Apple silicon.",
+    "twitterDescription": "Análise do apfel: o modelo de IA do macOS como ferramenta de linha de comando e servidor local compatível com a OpenAI. Grátis, licença MIT.",
     "audience": "Usuários de Mac e desenvolvedores que querem automatizar com scripts o modelo de IA que acompanha o macOS, ou apontar clientes no estilo OpenAI para um servidor local, e que querem conhecer antes os requisitos, os limites do modelo e as afirmações de privacidade.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1984,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O apfel é uma ferramenta de linha de comando gratuita com licença MIT que, segundo o projeto, executa o modelo de IA da Apple no dispositivo no terminal e como servidor local compatível com a OpenAI.** Ele exige um Mac com Apple silicon, macOS 26 ou posterior e Apple Intelligence ativada. Esta análise se baseia na documentação do projeto, não em um teste prático.",
+    "leadAnswerBlock": "**O apfel é uma ferramenta de linha de comando gratuita com licença MIT que, segundo o projeto, executa o modelo de IA da Apple no dispositivo no terminal e como servidor local compatível com a OpenAI.** Ele exige um Mac com Apple silicon, macOS 26 ou posterior e Apple Intelligence ativada.",
     "quickAnswerTop": {
       "pt": {
         "question": "O apfel executa um modelo de IA no meu Mac sem a nuvem?",
@@ -1992,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Grátis e de código aberto com licença MIT; instala-se com o Homebrew.",
           "Um modelo integrado de cerca de 3 bilhões de parâmetros, com janela de contexto de 4096 tokens no macOS 26.",
-          "Última versão lida: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 13 de dezembro de 2026."
+          "Última versão lida: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 28 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2017,6 +2390,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA e limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Como configurar o apfel",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2055,7 +2444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Você digita um prompt no terminal, ou aponta um app no estilo OpenAI para um endereço local, e a resposta vem do modelo que está dentro do macOS. Não dá para escolher outro modelo, e o modelo é pequeno."
+            "text": "Você digita um prompt no terminal, ou aponta um app no estilo OpenAI para um endereço local, e a resposta vem do modelo que está dentro do macOS. Segundo o projeto, não há mais nada para baixar."
           }
         ],
         "items": [
@@ -2063,7 +2452,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Requisitos: Mac com Apple silicon, macOS 26 (Tahoe) ou posterior e Apple Intelligence ativada.",
           "Modelo: um modelo integrado de cerca de 3 bilhões de parâmetros; janela de contexto de 4096 tokens no macOS 26 (entrada e saída juntas).",
           "Modos: ferramenta de linha de comando, chat interativo e servidor compatível com a OpenAI em localhost; ferramentas MCP são compatíveis.",
-          "Última versão lida: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 13 de dezembro de 2026."
+          "Última versão lida: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 28 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o apfel na prática. Esta análise se baseia nas páginas publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
@@ -2181,11 +2576,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o apfel",
+        "numberedItems": [
+          "Confirme que tem um Mac com Apple silicon e macOS 26 ou mais recente e ative o Apple Intelligence nos Ajustes do Sistema.",
+          "Instale com `brew install apfel`.",
+          "`apfel --model-info` mostra se o modelo está disponível e o tamanho da janela de contexto.",
+          "Envie um primeiro prompt: `apfel \"What is the capital of Austria?\"`.",
+          "Para outros apps, inicie `apfel --serve` e use `http://localhost:11434/v1` como URL base com o modelo `apple-foundationmodel`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Segundo o README: Apple silicon (M1 ou posterior), macOS 26 ou mais recente e Apple Intelligence ativado. O guia do Homebrew cita macOS 26.4 ou mais recente.",
+          "A janela de 8192 tokens exige macOS 27, chip M3 ou posterior e 12 GB ou mais; os demais Macs têm 4096."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Resumir um documento: `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "Revisar uma alteração: `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "Obter apenas código: `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "“Model unavailable”: o Apple Intelligence está desativado ou o idioma do aparelho e o da Siri não coincidem (guia de instalação).",
+          "Após a primeira ativação, o modelo pode ainda estar baixando; o guia cita cerca de 3 a 4 GB.",
+          "Segundo o guia, o Apple Intelligence não funciona em aparelhos comprados na China continental.",
+          "Perguntar a data de hoje: o modelo não sabe; informe-a no prompt de sistema."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo o projeto, a inferência roda inteiramente no Mac, e o site do projeto diz que o apfel não envia telemetria nem adiciona rastreamento.** A PromptQuorum leu o README, os guias de instalação e de segurança do servidor e o site do projeto em 22 de dezembro de 2026 e não inspecionou o tráfego de rede."
+          "**Segundo o projeto, a inferência roda inteiramente no Mac, e o site do projeto diz que o apfel não envia telemetria nem adiciona rastreamento.**"
         ],
         "items": [
           "O README descreve a inferência como local, sem uso de rede. A exceção são os servidores MCP remotos: se você conectar um, as chamadas de ferramentas seguem pela rede até esse servidor.",
@@ -2244,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O apfel funciona offline?",
-            "a": "O README diz que a inferência é 100% no dispositivo, sem uso de rede. Servidores MCP remotos e qualquer outra coisa que você conecte precisam de internet. A PromptQuorum não testou o uso offline."
+            "a": "O README diz que a inferência é 100% no dispositivo, sem uso de rede. Servidores MCP remotos e qualquer outra coisa que você conecte precisam de internet."
           },
           {
             "q": "Como instalo o apfel?",
@@ -2257,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O apfel combina com usuários de Mac e desenvolvedores que querem automatizar com scripts o modelo de IA que já acompanha o macOS, ou dar a ferramentas no estilo OpenAI um servidor local sem baixar um modelo, e que aceitam um modelo pequeno com janela de contexto curta.",
-          "As ressalvas: funciona apenas em Macs com Apple silicon, macOS 26 ou posterior e Apple Intelligence; não dá para escolher outro modelo; a janela de contexto é curta; as proteções da Apple podem bloquear prompts inofensivos; e a PromptQuorum não testou nenhum recurso."
+          "As ressalvas: funciona apenas em Macs com Apple silicon, macOS 26 ou posterior e Apple Intelligence; não dá para escolher outro modelo; a janela de contexto é curta; as proteções da Apple podem bloquear prompts inofensivos."
         ]
       },
       "sources": {
@@ -2269,7 +2702,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Guia de instalação](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — requisitos e instalação.",
           "[Guia de segurança do servidor](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost, verificação de origem e tokens.",
           "[Site do apfel](https://apfel.franzai.com) — criador e declarações de privacidade.",
-          "[Aviso legal da empresa do criador](https://www.fullstackoptimization.com/l/imprint) — nome e endereço da empresa."
+          "[Aviso legal da empresa do criador](https://www.fullstackoptimization.com/l/imprint) — nome e endereço da empresa.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -2282,7 +2716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2293,8 +2727,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "مراجعة apfel: نموذج الذكاء الاصطناعي من Apple على الجهاز كأداة سطر أوامر وخادم API محلي لنظام Mac",
     "seoTitle": "مراجعة apfel: ذكاء Mac على الجهاز في الطرفية",
     "intro": "apfel أداة سطر أوامر مجانية ومفتوحة المصدر لأجهزة Mac بمعالجات Apple silicon. تتيح نموذج الذكاء الاصطناعي المضمّن مع macOS كأمر UNIX وكمحث دردشة وكخادم محلي متوافق مع OpenAI. تغطي هذه المراجعة المتطلبات والحدود والخصوصية والترخيص.",
-    "metaDescription": "يشغّل apfel نموذج الذكاء الاصطناعي المضمّن في macOS من الطرفية وكخادم محلي متوافق مع OpenAI. مجاني بترخيص MIT ولـ Apple silicon فقط. تم التحقق من المتطلبات والحدود.",
-    "twitterDescription": "مراجعة apfel: نموذج الذكاء الاصطناعي في macOS كأداة سطر أوامر وخادم محلي متوافق مع OpenAI. مجاني بترخيص MIT. تم التحقق من المصادر دون اختبار عملي.",
+    "metaDescription": "يشغّل apfel نموذج الذكاء الاصطناعي المضمّن في macOS من الطرفية وكخادم محلي متوافق مع OpenAI. مجاني بترخيص MIT ويعمل على Apple silicon فقط.",
+    "twitterDescription": "مراجعة apfel: نموذج الذكاء الاصطناعي في macOS كأداة سطر أوامر وخادم محلي متوافق مع OpenAI. مجاني بترخيص MIT.",
     "audience": "مستخدمو Mac والمطورون الذين يريدون برمجة نموذج الذكاء الاصطناعي المرافق لنظام macOS بالنصوص البرمجية، أو توجيه عملاء بأسلوب OpenAI إلى خادم محلي، ويريدون معرفة المتطلبات وحدود النموذج وادعاءات الخصوصية أولًا.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2309,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel أداة سطر أوامر مجانية بترخيص MIT تشغّل، بحسب المشروع، نموذج الذكاء الاصطناعي من Apple على الجهاز في الطرفية وكخادم محلي متوافق مع OpenAI.** تحتاج إلى Mac بمعالج Apple silicon وmacOS 26 أو أحدث مع تفعيل Apple Intelligence. تستند هذه المراجعة إلى وثائق المشروع، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**apfel أداة سطر أوامر مجانية بترخيص MIT تشغّل، بحسب المشروع، نموذج الذكاء الاصطناعي من Apple على الجهاز في الطرفية وكخادم محلي متوافق مع OpenAI.** تحتاج إلى Mac بمعالج Apple silicon وmacOS 26 أو أحدث مع تفعيل Apple Intelligence.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل apfel نموذج ذكاء اصطناعي على جهاز Mac دون سحابة؟",
@@ -2317,7 +2751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مجاني ومفتوح المصدر بترخيص MIT؛ يُثبَّت عبر Homebrew.",
           "نموذج مضمّن واحد بنحو 3 مليارات معامل ونافذة سياق من 4096 رمزًا على macOS 26.",
-          "آخر إصدار قُرئ: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 13 ديسمبر 2026."
+          "آخر إصدار قُرئ: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 28 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2342,6 +2776,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الذكاء الاصطناعي والحدود",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "خطوات إعداد apfel",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2380,7 +2830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "تكتب موجّهًا في الطرفية، أو توجّه تطبيقًا بأسلوب OpenAI إلى عنوان محلي، فتأتي الإجابة من النموذج الموجود داخل macOS. لا يمكنك اختيار نموذج آخر، والنموذج صغير."
+            "text": "تكتب موجّهًا في الطرفية، أو توجّه تطبيقًا بأسلوب OpenAI إلى عنوان محلي، فتأتي الإجابة من النموذج الموجود داخل macOS. وبحسب المشروع لا حاجة إلى تنزيل أي شيء آخر."
           }
         ],
         "items": [
@@ -2388,7 +2838,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "المتطلبات: Mac بمعالج Apple silicon وmacOS 26 (Tahoe) أو أحدث مع تفعيل Apple Intelligence.",
           "النموذج: نموذج مضمّن واحد بنحو 3 مليارات معامل؛ نافذة سياق من 4096 رمزًا على macOS 26 (للإدخال والإخراج معًا).",
           "الأوضاع: أداة سطر أوامر ودردشة تفاعلية وخادم متوافق مع OpenAI على localhost؛ وأدوات MCP مدعومة.",
-          "آخر إصدار قُرئ: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 13 ديسمبر 2026."
+          "آخر إصدار قُرئ: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 28 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum ‏apfel اختبارًا عمليًا. تعتمد هذه المراجعة على الصفحات التي ينشرها المشروع."
+          }
         ]
       },
       "getIt": {
@@ -2506,11 +2962,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد apfel",
+        "numberedItems": [
+          "تأكد أن لديك Mac بمعالج Apple silicon ونظام macOS 26 أو أحدث، ثم فعّل Apple Intelligence من إعدادات النظام.",
+          "ثبّت بالأمر `brew install apfel`.",
+          "يبيّن `apfel --model-info` هل النموذج متاح وما حجم نافذة السياق.",
+          "أرسل أول موجّه: `apfel \"What is the capital of Austria?\"`.",
+          "للتطبيقات الأخرى شغّل `apfel --serve` واستخدم `http://localhost:11434/v1` عنوانًا أساسيًا مع اسم النموذج `apple-foundationmodel`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "بحسب README: معالج Apple silicon (M1 أو أحدث) وmacOS 26 أو أحدث مع تفعيل Apple Intelligence. ويذكر دليل Homebrew إصدار macOS 26.4 أو أحدث.",
+          "تتطلب نافذة 8192 رمزًا نظام macOS 27 وشريحة M3 أو أحدث و12 GB أو أكثر، وبقية الأجهزة 4096 رمزًا."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "تلخيص مستند: `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "مراجعة تعديل: `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "الحصول على الشيفرة فقط: `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "«Model unavailable»: ‏Apple Intelligence غير مفعّلة، أو لغة الجهاز ولغة Siri غير متطابقتين (دليل التثبيت).",
+          "بعد التفعيل الأول قد يكون النموذج ما زال يُنزَّل؛ ويذكر الدليل نحو 3 إلى 4 GB.",
+          "بحسب الدليل لا تعمل Apple Intelligence على الأجهزة المشتراة من البر الرئيسي للصين.",
+          "السؤال عن تاريخ اليوم: النموذج لا يعرفه، فمرّره في موجّه النظام."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**بحسب المشروع، يعمل الاستدلال بالكامل على جهاز Mac، ويقول موقع المشروع إن apfel لا يرسل قياسات عن بُعد ولا يضيف تتبعًا.** قرأت PromptQuorum ملف README ودليلي التثبيت وأمان الخادم وموقع المشروع في 22 ديسمبر 2026 ولم تفحص حركة الشبكة."
+          "**بحسب المشروع، يعمل الاستدلال بالكامل على جهاز Mac، ويقول موقع المشروع إن apfel لا يرسل قياسات عن بُعد ولا يضيف تتبعًا.**"
         ],
         "items": [
           "يصف ملف README الاستدلال بأنه على الجهاز دون استخدام الشبكة. والاستثناء هو خوادم MCP البعيدة: إذا ربطت واحدًا، تنتقل استدعاءات الأدوات عبر الشبكة إلى ذلك الخادم.",
@@ -2569,7 +3063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل apfel دون اتصال؟",
-            "a": "يقول ملف README إن الاستدلال يتم 100% على الجهاز دون استخدام الشبكة. أما خوادم MCP البعيدة وأي شيء آخر تربطه فيحتاج إلى الإنترنت. لم تختبر PromptQuorum الاستخدام دون اتصال."
+            "a": "يقول ملف README إن الاستدلال يتم 100% على الجهاز دون استخدام الشبكة. أما خوادم MCP البعيدة وأي شيء آخر تربطه فيحتاج إلى الإنترنت."
           },
           {
             "q": "كيف أثبّت apfel؟",
@@ -2582,7 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب apfel مستخدمي Mac والمطورين الذين يريدون برمجة نموذج الذكاء الاصطناعي المرافق أصلًا لنظام macOS، أو منح أدوات بأسلوب OpenAI خادمًا محليًا دون تنزيل نموذج، ويقبلون نموذجًا صغيرًا بنافذة سياق قصيرة.",
-          "التحفظات: يعمل فقط على أجهزة Mac بمعالج Apple silicon وmacOS 26 أو أحدث مع Apple Intelligence، ولا يمكن اختيار نموذج آخر، ونافذة السياق قصيرة، وقد تحجب ضوابط الأمان من Apple موجّهات غير ضارة، ولم تختبر PromptQuorum أي ميزة."
+          "التحفظات: يعمل فقط على أجهزة Mac بمعالج Apple silicon وmacOS 26 أو أحدث مع Apple Intelligence، ولا يمكن اختيار نموذج آخر، ونافذة السياق قصيرة، وقد تحجب ضوابط الأمان من Apple موجّهات غير ضارة."
         ]
       },
       "sources": {
@@ -2594,7 +3088,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[دليل التثبيت](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — المتطلبات والتثبيت.",
           "[دليل أمان الخادم](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost والتحقق من الأصل والرموز.",
           "[موقع apfel](https://apfel.franzai.com) — المطوّر وبيانات الخصوصية.",
-          "[بيان الجهة القانونية لشركة المطوّر](https://www.fullstackoptimization.com/l/imprint) — اسم الشركة وعنوانها."
+          "[بيان الجهة القانونية لشركة المطوّر](https://www.fullstackoptimization.com/l/imprint) — اسم الشركة وعنوانها.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -2607,7 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2619,7 +3114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "apfel 리뷰: Mac 온디바이스 AI를 터미널에서",
     "intro": "apfel은 Apple silicon Mac용 무료 오픈소스 명령줄 도구입니다. macOS에 내장된 온디바이스 AI 모델을 UNIX 명령, 채팅 프롬프트, OpenAI 호환 로컬 서버로 제공합니다. 이 리뷰는 요구 사항, 한계, 개인정보, 라이선스를 다룹니다.",
     "metaDescription": "apfel은 macOS에 내장된 온디바이스 AI 모델을 터미널과 OpenAI 호환 로컬 서버로 실행합니다. 무료, MIT 라이선스, Apple silicon 전용. 요구 사항과 한계를 확인했습니다.",
-    "twitterDescription": "apfel 리뷰: macOS의 온디바이스 AI 모델을 명령줄 도구와 OpenAI 호환 로컬 서버로. 무료, MIT 라이선스. 출처는 확인했지만 직접 테스트하지는 않았습니다.",
+    "twitterDescription": "apfel 리뷰: macOS의 온디바이스 AI 모델을 명령줄 도구와 OpenAI 호환 로컬 서버로. 무료, MIT 라이선스.",
     "audience": "macOS에 포함된 온디바이스 AI 모델을 스크립트로 쓰거나 OpenAI 방식 클라이언트를 로컬 서버로 연결하려는 Mac 사용자와 개발자로, 요구 사항, 모델의 한계, 개인정보 관련 설명을 먼저 알고 싶은 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2634,7 +3129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**apfel은 MIT 라이선스의 무료 명령줄 도구로, 프로젝트에 따르면 Apple의 온디바이스 AI 모델을 터미널과 OpenAI 호환 로컬 서버로 실행합니다.** Apple silicon Mac, macOS 26 이상, 켜 둔 Apple Intelligence가 필요합니다. 이 리뷰는 프로젝트 문서를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**apfel은 MIT 라이선스의 무료 명령줄 도구로, 프로젝트에 따르면 Apple의 온디바이스 AI 모델을 터미널과 OpenAI 호환 로컬 서버로 실행합니다.** Apple silicon Mac, macOS 26 이상, 켜 둔 Apple Intelligence가 필요합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "apfel은 클라우드 없이 내 Mac에서 AI 모델을 실행합니까?",
@@ -2642,7 +3137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MIT 라이선스의 무료 오픈소스이며 Homebrew로 설치합니다.",
           "약 30억 매개변수의 내장 모델 하나가 있고, macOS 26에서 컨텍스트 윈도우는 4096토큰입니다.",
-          "확인한 최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 13일입니다."
+          "확인한 최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 28일입니다."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2667,6 +3162,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI와 한계",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "apfel 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2705,7 +3216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "터미널에 프롬프트를 입력하거나 OpenAI 방식 앱을 로컬 주소로 연결하면 macOS 안의 모델이 답합니다. 다른 모델은 고를 수 없고, 모델은 작습니다."
+            "text": "터미널에 프롬프트를 입력하거나 OpenAI 방식 앱을 로컬 주소로 연결하면 macOS 안의 모델이 답합니다. 프로젝트에 따르면 따로 내려받을 것이 없습니다."
           }
         ],
         "items": [
@@ -2713,7 +3224,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "필요한 것: Apple silicon Mac, macOS 26(Tahoe) 이상, 켜 둔 Apple Intelligence.",
           "모델: 약 30억 매개변수의 내장 모델 하나. macOS 26에서 컨텍스트 윈도우는 4096토큰(입력과 출력 합계)입니다.",
           "모드: 명령줄 도구, 대화형 채팅, localhost의 OpenAI 호환 서버. MCP 도구도 지원합니다.",
-          "확인한 최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 13일입니다."
+          "확인한 최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 28일입니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 apfel를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트가 공개한 자료를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2831,11 +3348,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "apfel 설정 방법",
+        "numberedItems": [
+          "Apple silicon을 탑재하고 macOS 26 이상인 Mac인지 확인한 뒤 시스템 설정에서 Apple Intelligence를 켭니다.",
+          "`brew install apfel`로 설치합니다.",
+          "`apfel --model-info`로 모델 사용 가능 여부와 컨텍스트 윈도우 크기를 확인합니다.",
+          "첫 프롬프트를 보냅니다: `apfel \"What is the capital of Austria?\"`.",
+          "다른 앱에서 쓰려면 `apfel --serve`를 실행하고 기본 URL을 `http://localhost:11434/v1`, 모델 이름을 `apple-foundationmodel`로 설정합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "README 기준으로 Apple silicon(M1 이상), macOS 26 이상, Apple Intelligence 활성화가 필요합니다. Homebrew 설치 문서에는 macOS 26.4 이상으로 적혀 있습니다.",
+          "8192 토큰 윈도우는 macOS 27, M3 이상 칩, 12GB 이상이 필요하고 그 밖의 Mac은 4096 토큰입니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "문서 요약: `apfel -f report.pdf \"Summarize the key findings\"`.",
+          "변경 사항 검토: `git diff HEAD~1 | apfel \"Review this diff\"`.",
+          "코드만 받기: `apfel --code \"a python function that deduplicates a list\"`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "“Model unavailable”: Apple Intelligence가 꺼져 있거나 기기 언어와 Siri 언어가 다릅니다(설치 가이드).",
+          "처음 켠 직후에는 모델이 아직 내려받는 중일 수 있으며 가이드상 약 3~4GB입니다.",
+          "설치 가이드에 따르면 중국 본토에서 구입한 기기에서는 Apple Intelligence가 동작하지 않습니다.",
+          "오늘 날짜 묻기: 모델은 날짜를 모르므로 시스템 프롬프트로 전달하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**프로젝트에 따르면 추론은 전적으로 Mac에서 실행되며, 프로젝트 사이트는 apfel이 텔레메트리를 보내지 않고 추적도 추가하지 않는다고 밝힙니다.** PromptQuorum은 2026년 12월 22일에 README, 설치 및 서버 보안 가이드, 프로젝트 사이트를 읽었으며 네트워크 트래픽은 점검하지 않았습니다."
+          "**프로젝트에 따르면 추론은 전적으로 Mac에서 실행되며, 프로젝트 사이트는 apfel이 텔레메트리를 보내지 않고 추적도 추가하지 않는다고 밝힙니다.**"
         ],
         "items": [
           "README는 추론을 네트워크 사용 없는 온디바이스 처리로 설명합니다. 예외는 원격 MCP 서버로, 연결하면 도구 호출이 네트워크를 통해 해당 서버로 전송됩니다.",
@@ -2894,7 +3449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "apfel은 오프라인에서 작동합니까?",
-            "a": "README는 추론이 100% 온디바이스이며 네트워크를 사용하지 않는다고 밝힙니다. 원격 MCP 서버와 그 밖에 연결하는 것에는 인터넷이 필요합니다. PromptQuorum은 오프라인 사용을 테스트하지 않았습니다."
+            "a": "README는 추론이 100% 온디바이스이며 네트워크를 사용하지 않는다고 밝힙니다. 원격 MCP 서버와 그 밖에 연결하는 것에는 인터넷이 필요합니다."
           },
           {
             "q": "apfel은 어떻게 설치합니까?",
@@ -2907,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "apfel은 macOS에 이미 포함된 AI 모델을 스크립트로 쓰거나, 모델을 내려받지 않고 OpenAI 방식 도구에 로컬 서버를 제공하려는 Mac 사용자와 개발자 중 작은 모델과 짧은 컨텍스트 윈도우를 받아들일 수 있는 분께 맞습니다.",
-          "유의할 점은 Apple silicon, macOS 26 이상, Apple Intelligence가 있는 Mac에서만 작동한다는 것, 다른 모델을 고를 수 없다는 것, 컨텍스트 윈도우가 짧다는 것, Apple의 안전장치가 무해한 프롬프트를 막을 수 있다는 것, PromptQuorum이 어떤 기능도 테스트하지 않았다는 것입니다."
+          "유의할 점은 Apple silicon, macOS 26 이상, Apple Intelligence가 있는 Mac에서만 작동한다는 것, 다른 모델을 고를 수 없다는 것, 컨텍스트 윈도우가 짧다는 것, Apple의 안전장치가 무해한 프롬프트를 막을 수 있다는 것입니다."
         ]
       },
       "sources": {
@@ -2919,7 +3474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[설치 가이드](https://github.com/Arthur-Ficial/apfel/blob/main/docs/install.md) — 요구 사항과 설치.",
           "[서버 보안 가이드](https://github.com/Arthur-Ficial/apfel/blob/main/docs/server-security.md) — localhost, 출처 확인, 토큰.",
           "[apfel 웹사이트](https://apfel.franzai.com) — 제작자와 개인정보 관련 설명.",
-          "[제작자 회사의 임프린트](https://www.fullstackoptimization.com/l/imprint) — 회사 이름과 주소."
+          "[제작자 회사의 임프린트](https://www.fullstackoptimization.com/l/imprint) — 회사 이름과 주소.",
+          "[Homebrew install notes](https://github.com/Arthur-Ficial/apfel/blob/main/docs/brew-install.md)"
         ]
       },
       "relatedReading": {
@@ -2931,5 +3487,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
