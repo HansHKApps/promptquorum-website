@@ -14,12 +14,12 @@ export const app: ToolRecord = {
   categories: ['terminal-coding-agents', 'code-assistants-ide-plugins'],
   interfaces: ['cli', 'library'],
   locality: 'hybrid', // local by default; the optional Slipstream mode routes content to a cloud model
-  platforms: ['linux', 'win', 'mac'], // custom engine: Linux + NVIDIA 24 GB; README routes Apple silicon, Windows and CPU-only to llama.cpp
+  platforms: ['linux', 'win', 'mac'], // custom engines: Linux + NVIDIA (24 GB for Qwen3.8-27B, 6-12 GB for Inkling 2 Mini); README routes Apple silicon, Windows and CPU-only to llama.cpp
   worksWith: ['llama.cpp', 'Ollama', 'LM Studio', 'Claude Code', 'Codex', 'OpenCode', 'OpenClaw'],
   engine: 'both', // ships its own CUDA engine and also runs llama.cpp or an external OpenAI-compatible server
   license: 'AGPL-3.0',
   price: 'free',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // custom engine needs 24 GB NVIDIA on Linux; other hardware gets the best model that fits via llama.cpp
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // Qwen3.8-27B engine needs 24 GB NVIDIA on Linux; other hardware gets the best model that fits via llama.cpp
   stars: 153, // github.com/L-Forster/open-jet, read 2026-12-25
   addedDate: '2026-12-25',
   status: 'listed',
@@ -34,17 +34,17 @@ export const app: ToolRecord = {
   // Comparison attributes read from openjet.dev and the docs on 2026-12-25; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, agentMode: true },
   tagline: {
-    en: 'Terminal coding agent that sets up a local model and serves it to Claude Code and Codex; custom engine needs a 24 GB NVIDIA card on Linux',
-    de: 'Coding-Agent im Terminal, der ein lokales Modell einrichtet und es Claude Code und Codex bereitstellt; die eigene Engine braucht eine 24-GB-NVIDIA-Karte unter Linux',
-    fr: 'Agent de code en terminal qui installe un modèle local et le sert à Claude Code et Codex ; le moteur maison exige une carte NVIDIA de 24 Go sous Linux',
-    ja: 'ローカルモデルを用意してClaude CodeやCodexに提供するターミナル型コーディングエージェント。専用エンジンはLinuxと24GBのNVIDIAカードが必要',
-    zh: '为终端配置本地模型并提供给 Claude Code 和 Codex 的编程智能体；专用引擎需要 Linux 和 24 GB NVIDIA 显卡',
-    es: 'Agente de programación para terminal que configura un modelo local y lo sirve a Claude Code y Codex; su motor propio exige una NVIDIA de 24 GB en Linux',
-    pt: 'Agente de programação para terminal que configura um modelo local e o serve ao Claude Code e ao Codex; o motor próprio exige uma NVIDIA de 24 GB no Linux',
-    ar: 'وكيل برمجة للطرفية يجهّز نموذجًا محليًا ويقدّمه إلى Claude Code وCodex؛ ويتطلب محركه الخاص بطاقة NVIDIA بسعة 24 GB على Linux',
-    ko: '로컬 모델을 설정해 Claude Code와 Codex에 제공하는 터미널 코딩 에이전트. 전용 엔진은 Linux의 24GB NVIDIA 카드가 필요',
+    en: 'Terminal coding agent that sets up a local model and serves it to Claude Code and Codex; its faster custom engines need an NVIDIA card on Linux',
+    de: 'Coding-Agent im Terminal, der ein lokales Modell einrichtet und es Claude Code und Codex bereitstellt; die schnelleren eigenen Engines brauchen eine NVIDIA-Karte unter Linux',
+    fr: 'Agent de code en terminal qui installe un modèle local et le sert à Claude Code et Codex ; les moteurs maison plus rapides exigent une carte NVIDIA sous Linux',
+    ja: 'ローカルモデルを用意してClaude CodeやCodexに提供するターミナル型コーディングエージェント。高速な専用エンジンはLinuxとNVIDIAカードが必要',
+    zh: '为终端配置本地模型并提供给 Claude Code 和 Codex 的编程智能体；更快的专用引擎需要 Linux 和 NVIDIA 显卡',
+    es: 'Agente de programación para terminal que configura un modelo local y lo sirve a Claude Code y Codex; sus motores propios más rápidos exigen una NVIDIA en Linux',
+    pt: 'Agente de programação para terminal que configura um modelo local e o serve ao Claude Code e ao Codex; os motores próprios mais rápidos exigem uma NVIDIA no Linux',
+    ar: 'وكيل برمجة للطرفية يجهّز نموذجًا محليًا ويقدّمه إلى Claude Code وCodex؛ وتتطلب محركاته الخاصة الأسرع بطاقة NVIDIA على Linux',
+    ko: '로컬 모델을 설정해 Claude Code와 Codex에 제공하는 터미널 코딩 에이전트. 더 빠른 전용 엔진은 Linux와 NVIDIA 카드가 필요',
   },
-  verdict: 'Best for developers with a Linux machine and a 24 GB NVIDIA card who want a local coding model, an agent and a server for other coding tools in one package; limited by speed figures that are the maker\'s own single-GPU results, a fallback to llama.cpp on other hardware, an optional cloud mode and no privacy policy found.',
+  verdict: 'Best for developers with a Linux machine and an NVIDIA card (24 GB for Qwen3.8-27B) who want a local coding model, an agent and a server for other coding tools in one package; limited by speed figures that are the maker\'s own single-GPU results, a fallback to llama.cpp on other hardware, an optional cloud mode and no privacy policy found.',
   lastVerifiedDate: '2026-12-25',
   reviewSlug: 'openjet-review',
 }

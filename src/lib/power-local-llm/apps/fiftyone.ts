@@ -54,6 +54,6 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://voxel51.com/privacy-policy',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-10-17', // last app code commit seen on main (GitHub, 2026-12-25); latest release 1.22.1 on 2026-09-29
+  lastUpstreamUpdate: '2026-12-31', // last commit seen on main (GitHub, 2027-01-01); latest release 1.22.1 on 2026-09-29
   lastUpstreamUpdateSource: 'https://github.com/voxel51/fiftyone/commits/main',
 }
