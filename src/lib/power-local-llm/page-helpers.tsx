@@ -1543,7 +1543,7 @@ const HUB_THEMES: Array<{
       'nanobrowser-review',
       'tabpilot-review',
       'pagegrok-review',
-      'localmcp-review', 'caretaky-review',
+      'localmcp-review', 'caretaky-review', 'tabroost-review',
       'keeploop-review',
       'raycast-review',
       'enconvo-review',

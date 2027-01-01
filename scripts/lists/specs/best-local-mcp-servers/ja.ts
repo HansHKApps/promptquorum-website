@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI向けMCPサーバーとスキルおすすめ9選：ファイル・メール・コード・ブラウザをつなぐ',
-  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ9選',
-  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール9つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
-  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの9つを、価格・対応OS・ライセンス付きで紹介します。',
-  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の9つでおおむねカバーできます：{app:caretaky}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI向けMCPサーバーとスキルおすすめ10選：ファイル・メール・コード・ブラウザをつなぐ',
+  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ10選',
+  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール10つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
+  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの10つを、価格・対応OS・ライセンス付きで紹介します。',
+  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の10つでおおむねカバーできます：{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
   audience: 'ローカルAIアプリやコーディングエージェントを使い、ファイル、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与えたい人、読み込むスキルを確かめたい人',
-  readTime: '9分で読める',
+  readTime: '10分で読める',
   primaryTerm: 'ローカルAI向けMCPサーバー',
   targetKeywords: ['mcp サーバー おすすめ', 'mcp サーバー ローカル', 'ローカルAI mcp', 'ollama mcp 設定', 'claude code mcp サーバー', 'エージェント スキル 安全性', 'mcp サーバー 一覧'],
   leadAnswerBlock: '**ローカルAIツールに何へアクセスさせたいかで選びます。メモと文書ならQMD、Macのメールと予定ならLocalMCP、コードならCodanna、セッションをまたぐ記憶ならBasic Memory、ログイン済みのブラウザならBrowser MCPです。外部のサーバーはToolHiveでコンテナに分けて動かし、スキルはSkillSpectorで検査してからインストールします。ただし、スキャンはサンドボックスではありません。**',
@@ -16,6 +16,7 @@ export const copy: ListCopy = {
     answer: '1つだけの最良サーバーはありません。サーバーごとにつながる先が違うためです。AIツールに読ませたい、または操作させたいものに合うサーバーから始め、足りる範囲で最小のアクセスだけを与え、2つ目は必要になってから追加します。ToolHiveとSkillSpectorはデータ源ではなく、サーバーとスキルをより慎重に動かすためのツールです。',
     bullets: [
       'ディスク容量と状態確認：Caretaky（Macアプリは無料、AI接続はPro。Windowsベータは無料）。',
+      'モデル読み込み前のブラウザRAM確保：Tabroost（タブ解放は無料、Windows用ヘルパー）。',
       'メモと文書：QMD（無料、MIT）。Macのメール・予定・メモ：LocalMCP（有料、買い切り）。',
       'コード：Codanna（無料、Apache-2.0）。セッションをまたぐ記憶：Basic Memory（フリーミアム、AGPL-3.0）。',
       'ログイン済みのブラウザ：Browser MCP（無料、Apache-2.0）。',
@@ -24,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール9つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール10つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。スキルは、コーディングエージェントが読み込む指示（場合によってはコードも）をまとめたパッケージです。どちらも与えたアクセス権で動くため、名前よりも何に届くかが重要です。',
     items: [
       'データ：メモと文書は{app:qmd}、Macのメールと予定は{app:localmcp}、セッションをまたぐ記憶は{app:basic-memory}。',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**まずAIツールに何へアクセスさせたいかで選び、次にサーバーを動かす場所で選びます。** 各行は、最初に試すべきツールを示しています。',
     items: [
       '**ディスクがいっぱい、動作が重い：**{app:caretaky}。',
+      '**ブラウザが使うRAMをモデルに回したい（Windows）：** {app:tabroost}。',
       '**メモと文書：**{app:qmd}。**Macのメール、予定、連絡先、メモ：**{app:localmcp}。',
       '**コードベース：**{app:codanna}。**セッションをまたぐ記憶：**{app:basic-memory}。',
       '**ログイン済みのブラウザ：**{app:browser-mcp}。サイトごとの承認と監査ログが必要なら{app:tabpilot}が代わりになります。',
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**CaretakyはMCPサーバーを内蔵したMac・Windows向けクリーナーで、AIクライアントがディスクを何が圧迫しているかを尋ねられます。**[開発元のLM Studioガイド](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)によると、モデルが手元で動けばファイル情報はネットに送られません。ツール呼び出しへの対応と16,384以上のコンテキスト長が必要です。',
       skip: 'Linuxを使う方やオープンソースを求める方には向きません。MacのAI接続はProが必要で、Windows版は未署名の無料ベータです。「Let AI apps clean」をオンにするとAIは削除できます。',
     },
+    {
+      slug: 'tabroost',
+      role: 'モデル読み込み前にRAMを取り戻す',
+      bestFor: 'WindowsでのRAM確保',
+      why: '**Tabroostはタブを解放するツールで、Windows用ヘルパーはMCPサーバーでもあります。AIクライアントはモデルやレンダリングの開始前に空きRAMを要求できます。** [開発元のAIツール向けページ](https://ohteq.com/tabroost/ai-tools/)には5つのツールとClaude Code向けの1行設定が載っています。解放したタブはクリックで戻ります。',
+      skip: 'GPUメモリが足りない人やWindows以外の人には向きません。TabroostはGPUメモリを解放せず、ヘルパーはWindows専用で、読み込み済みタブの圧縮は有料、ソースコードは非公開です。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

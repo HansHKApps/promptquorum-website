@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 MCP 服务器推荐：9 款适合桌面操作、记忆、代码和容器的选择',
-  seoTitle: 'Windows 最佳 MCP 服务器：9 款本地 AI 工具推荐',
-  metaDescription: '为 Windows 精选 9 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。',
-  twitterDescription: 'Windows 上该选哪些 MCP 服务器？9 款分别适合桌面操作、记忆、笔记、代码、会议和容器，按安装方式、签名说明和各开发者列出的客户端挑选。',
-  intro: '下面 9 款工具覆盖了把 Windows 上的 AI 客户端连接到 Windows 应用、记忆、笔记、代码、会议和容器的主要方式：{app:caretaky}、{app:deskdive}、{app:cua}、{app:engram}、{app:basic-memory}、{app:codanna}、{app:repomix}、{app:minutes} 和 {app:toolhive}。本列表只针对 Windows 安装，所以按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Windows 的全部 {N} 款应用。',
+  title: 'Windows 本地 MCP 服务器推荐：10 款适合桌面操作、记忆、代码和容器的选择',
+  seoTitle: 'Windows 最佳 MCP 服务器：10 款本地 AI 工具',
+  metaDescription: '为 Windows 精选 10 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。',
+  twitterDescription: 'Windows 上该选哪些 MCP 服务器？10 款分别适合桌面操作、记忆、笔记、代码、会议和容器，按安装方式、签名说明和各开发者列出的客户端挑选。',
+  intro: '下面 10 款工具覆盖了把 Windows 上的 AI 客户端连接到 Windows 应用、记忆、笔记、代码、会议和容器的主要方式：{app:caretaky}、{app:tabroost}、{app:deskdive}、{app:cua}、{app:engram}、{app:basic-memory}、{app:codanna}、{app:repomix}、{app:minutes} 和 {app:toolhive}。本列表只针对 Windows 安装，所以按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Windows 的全部 {N} 款应用。',
   audience: '在 Windows 上运行本地 AI 应用或编程智能体，并希望让它访问桌面应用、记忆、笔记、代码或会议的用户',
-  readTime: '阅读约9分钟',
+  readTime: '阅读约10分钟',
   primaryTerm: 'Windows MCP 服务器推荐',
   targetKeywords: [
     'windows mcp 服务器',
@@ -25,6 +25,7 @@ export const copy: ListCopy = {
     answer: '取决于你的 AI 客户端需要访问什么，以及你想怎么安装。DeskDive 和 Cua 让智能体操作 Windows 应用，Engram、Basic Memory、Codanna 和 Repomix 分别负责记忆、笔记和代码，Minutes 负责会议，ToolHive 则在容器中运行服务器。',
     bullets: [
       '磁盘空间与系统状况：Caretaky（Mac 应用免费，连接 AI 需 Pro；Windows 测试版免费）。',
+      '模型加载前释放浏览器内存：Tabroost（卸载免费，Windows 辅助程序）。',
       '操作 Windows 应用：DeskDive（免费，MIT 或 Apache-2.0，PowerShell 脚本或 zip），或 Cua Driver（免费增值，MIT）。',
       '编程智能体的记忆：Engram（免费，MIT，zip 或 go install）。Markdown 文件笔记：Basic Memory（免费增值，AGPL-3.0，uv）。',
       '代码：搜索和调用图用 Codanna（免费，Apache-2.0），把代码仓库打包成一个文件用 Repomix（免费，MIT）。',
@@ -34,7 +35,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 9 款 MCP 服务器按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '这 10 款 MCP 服务器按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: 'MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。在 Windows 上，这类服务器可能来自 PowerShell 脚本、安装程序、带 exe 的 zip、uv 或 npm，Windows 可能要求添加防火墙规则，或阻止未签名的启动器。服务器按你给它的权限运行，所以它能访问什么，比名字更重要。',
     items: [
       'Windows 应用：{app:deskdive} 和 {app:cua} 让智能体看见并操作应用；{app:minutes} 记录会议和语音备忘。',
@@ -49,6 +50,7 @@ export const copy: ListCopy = {
     text: '**先确认安装方式和你使用的 AI 客户端，再按客户端需要访问的内容来选。** 本页只讨论 Windows；覆盖更多情况的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)，下面每一行都给出建议先试的工具。',
     items: [
       '**磁盘已满或电脑变慢：**{app:caretaky}。',
+      '**模型需要被浏览器占用的内存（Windows）：** {app:tabroost}。',
       '**让智能体看见并操作 Windows 应用：**{app:deskdive}（遇到有风险的步骤会要求确认），或 {app:cua}（列出 Win32 和 UI Automation）；整体选择见[电脑操作智能体列表](/power-local-llm/best-local-computer-use-agents)。',
       '**连接你自己的浏览器：**{app:browser-mcp} 在[其网站](https://browsermcp.io)上列出 Chrome 或 Edge、Brave 等 Chromium 浏览器，以及 Node.js 20 或更高版本，但没有列出操作系统；{app:tabpilot} 在[其页面](https://buildverse.fun/tabpilot)上说，自动安装在 Windows 上尚未就绪。依赖它们之前请先核实。',
       '**在智能体的多个会话之间保留记忆：**{app:engram}（用 zip 或 go install 安装）。**让智能体以 Markdown 文件读写的笔记：**{app:basic-memory}（用 uv 安装）。',
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**Caretaky 是内置 MCP 服务器的 Mac 与 Windows 清理工具，AI 客户端可以询问磁盘被什么占满。** 据[开发者的 LM Studio 指南](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)，模型在本机运行时不会上传文件信息；模型需支持工具调用，上下文长度不低于 16,384。',
       skip: '如果只安装已签名软件，可以跳过：[Windows 版](https://www.caretaky.com/windows)是没有签名证书的免费测试版，源代码未公开。开启“Let AI apps clean”后 AI 也能删除文件，起初请保持关闭。',
     },
+    {
+      slug: 'tabroost',
+      role: '模型加载前收回浏览器内存',
+      bestFor: '在 Windows 上释放内存',
+      why: '**Tabroost 是标签页休眠工具，其 Windows 辅助程序同时是 MCP 服务器，AI 客户端可在启动模型或渲染前申请可用内存。** [开发者的 AI 工具页面](https://ohteq.com/tabroost/ai-tools/)列出五个工具和一行 Claude Code 配置；卸载的标签页点击即恢复。',
+      skip: '如果缺的是显存或你不用 Windows，可以跳过：Tabroost 不释放显存，辅助程序仅限 Windows，压缩已加载标签页需付费，源代码未公开。',
+    },
   ],
   table: {
-    title: '9 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {

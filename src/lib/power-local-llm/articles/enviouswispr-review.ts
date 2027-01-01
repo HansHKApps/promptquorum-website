@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "What We Could Not Verify",
+        label: "Limits and Cautions",
         anchor: "who-should-not-use"
       },
       {
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Was wir nicht überprüfen konnten",
+        label: "Grenzen und Hinweise",
         anchor: "who-should-not-use"
       },
       {
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Ce que nous n’avons pas pu vérifier",
+        label: "Limites et précautions",
         anchor: "who-should-not-use"
       },
       {
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "Lo que no pudimos verificar",
+        label: "Límites y precauciones",
         anchor: "who-should-not-use"
       },
       {
@@ -1614,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "O que não conseguimos verificar",
+        label: "Limites e cuidados",
         anchor: "who-should-not-use"
       },
       {
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "確認できなかった点",
+        label: "制限と注意点",
         anchor: "who-should-not-use"
       },
       {
@@ -2334,7 +2334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "我们无法核实的内容",
+        label: "限制与注意事项",
         anchor: "who-should-not-use"
       },
       {
@@ -2694,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "ما لم نتمكن من التحقق منه",
+        label: "القيود والتنبيهات",
         anchor: "who-should-not-use"
       },
       {
@@ -3054,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "privacy"
       },
       {
-        label: "확인하지 못한 사항",
+        label: "제한과 주의 사항",
         anchor: "who-should-not-use"
       },
       {

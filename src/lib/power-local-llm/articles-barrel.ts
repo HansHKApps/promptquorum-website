@@ -925,6 +925,7 @@ import { article as a_prokoll_review } from './articles/prokoll-review'
 import { article as a_akatheon_review } from './articles/akatheon-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
 import { article as a_caretaky_review } from './articles/caretaky-review'
+import { article as a_tabroost_review } from './articles/tabroost-review'
 import { article as a_dognugget_review } from './articles/dognugget-review'
 import { article as a_cedesk_review } from './articles/cedesk-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
@@ -2451,6 +2452,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'akatheon-review': a_akatheon_review,
   'timesheetme-review': a_timesheetme_review,
   'caretaky-review': a_caretaky_review,
+  'tabroost-review': a_tabroost_review,
   'dognugget-review': a_dognugget_review,
   'cedesk-review': a_cedesk_review,
   'martinloop-review': a_martinloop_review,
