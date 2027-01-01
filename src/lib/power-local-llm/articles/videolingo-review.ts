@@ -9,7 +9,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -17,11 +17,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-en.webp",
-    "title": "VideoLingo Review: Video Translation with Local Speech Recognition",
-    "seoTitle": "VideoLingo Review: Video Translation, Local Speech",
+    "title": "VideoLingo Review: Bilingual Subtitles and Dubbing in One App",
+    "seoTitle": "VideoLingo Review: Bilingual Subtitles and Dubbing",
     "intro": "VideoLingo is an open-source tool that turns a video into bilingual subtitles and, optionally, a dubbed version. Speech recognition runs on your computer by default; translation and most dubbing voices go through AI services you choose. This review covers setup, which steps stay local, what leaves your machine and what to compare.",
-    "metaDescription": "VideoLingo is an Apache-2.0 video translation tool with bilingual subtitles and optional dubbing. Local speech recognition, data flow, setup.",
-    "twitterDescription": "VideoLingo review: open-source video translation with local speech recognition and your choice of AI services. Sources checked, not hands-on tested.",
+    "metaDescription": "VideoLingo makes bilingual subtitles and AI dubbing from a video, with speech recognition on your computer. Setup, hardware, data flow and alternatives.",
+    "twitterDescription": "VideoLingo review: one open-source pipeline from video to bilingual subtitles and dubbing, with speech recognition on your own computer.",
     "audience": "Video creators and translators who want bilingual subtitles or dubbing, and who can run a script-based setup and connect an AI service.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -39,11 +39,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo is an open-source pipeline from video to bilingual subtitles and optional dubbing, with speech recognition running locally by default.** It is a hybrid: translation needs an OpenAI-compatible model endpoint you provide, and most dubbing voices are online services. This review is based on the repository, documentation and website, not on hands-on testing.",
+    "leadAnswerBlock": "**VideoLingo takes a video to bilingual subtitles, and optionally a dub, in one open-source pipeline with speech recognition on your own computer.** Translation uses an OpenAI-compatible endpoint you choose, and version 3.3.0 can change how much of the original voice stays under the dub without generating speech again.",
     "quickAnswerTop": {
       "en": {
         "question": "Does VideoLingo run fully locally?",
-        "answer": "Not by default. Speech recognition is local, but translation needs an OpenAI-compatible endpoint. The documentation says a local compatible server can be used without naming one, and PromptQuorum did not verify a local setup.",
+        "answer": "Speech recognition does. Translation needs an OpenAI-compatible endpoint: the documentation says a local compatible server can be used, without naming one. Dubbing runs locally with GPT-SoVITS; most other voices are online services.",
         "bullets": [
           "Apache-2.0 licence, free to run; the AI services you connect bill you directly.",
           "Runs on Windows, macOS and Linux; the interface opens in your browser.",
@@ -62,6 +62,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up VideoLingo",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -70,12 +74,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "What Runs Locally",
         "anchor": "local-setup"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -117,8 +133,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The steps are: download or import a video, transcribe, split subtitles, translate, optionally dub.",
           "Speech recognition uses Qwen3-ASR with Qwen3-ForcedAligner on your machine; ElevenLabs and MAI-Transcribe-2 are cloud options.",
           "Dubbing voices: GPT-SoVITS runs locally; OpenAI, Fish Audio, SiliconFlow and Edge TTS are online.",
-          "Version 3.2.0 was released on 13 November 2026.",
+          "Version 3.3.0 was released on 27 December 2026 and adds a remix of the original voice volume.",
           "A local HTTP API lets scripts use the same pipeline."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested VideoLingo. This review rests on the project's repository, documentation, release notes and website."
+          }
         ]
       },
       "getIt": {
@@ -163,6 +185,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "There is no signed installer: GitHub Releases attach no files, and the Windows route is a script inside the source ZIP. macOS and Linux need a terminal. The first run needs internet access and downloads several GB of speech models. The privacy policy link is the website's and covers its hosted service."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up VideoLingo",
+        "content": [
+          "**The order follows the getting-started guide.**"
+        ],
+        "numberedItems": [
+          "With an NVIDIA GPU, install a compatible driver first.",
+          "Windows: download Source code (zip) from the latest release, extract it and double-click `OneKeyStart.bat`.",
+          "macOS and Linux: run `git clone https://github.com/Huanshere/VideoLingo.git`, then `uv run start.py` in that folder.",
+          "In the sidebar, set the API URL, key and model of your translation endpoint.",
+          "Choose the recognition and target languages, and a voice if you want dubbing.",
+          "Download or upload a video, generate subtitles, then the dub if needed."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -173,11 +210,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "Attribute": "Last updated",
-            "VideoLingo": "17 December 2026"
+            "VideoLingo": "31 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -222,12 +259,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The website videolingo.io also offers a hosted version with its own plans. This review covers the open-source program you run yourself."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**An NVIDIA GPU on Windows or Linux, or an Apple Silicon Mac, is the documented fast path.**"
+        ],
+        "items": [
+          "**Apple Silicon:** MLX recognition, macOS 14 or newer.",
+          "**No NVIDIA GPU:** CPU recognition works but is slow; the guide suggests the 0.6B model.",
+          "**Intel Mac:** CPU recognition; by default the dub has no original background sound.",
+          "**Disk:** several GB of speech models for the default 1.7B model. The guide states no RAM or VRAM figure."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "What Runs Locally",
         "content": [
-          "**Speech recognition is the local part; translation and most voices depend on the services you connect.**",
-          "On Windows and Linux an NVIDIA GPU is the documented fast path; Apple Silicon uses MLX on macOS 14 or newer. CPU-only runs work but are slow, and the documentation suggests the smaller 0.6B model. It states no RAM or VRAM figure."
+          "**Speech recognition is the local part; translation and most voices depend on the services you connect.**"
         ],
         "columns": [
           "Step",
@@ -244,7 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Step": "Local translation model",
-            "Where it runs": "Allowed per docs; not verified here"
+            "Where it runs": "A compatible local server is allowed"
           },
           {
             "Step": "Dubbing with GPT-SoVITS",
@@ -260,11 +309,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Subtitles only.** Stop after translation and keep the subtitle files; dubbing is optional.",
+          "**Your own transcript.** Import an SRT file and let VideoLingo translate it.",
+          "**Hear the speaker under the dub.** Set Original voice volume in dubbed video to 15% in Dubbing Settings, then choose Remix and export video (3.3.0).",
+          "**Scripts.** Start the local HTTP API with `uv run start.py --api`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**What leaves your machine depends on the engines you pick.** PromptQuorum did not inspect the traffic."
+          "**What leaves your machine depends on the engines you pick.**"
         ],
         "items": [
           "Local recognition keeps the audio on your computer; the models download from Hugging Face on first use.",
@@ -273,6 +332,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Dubbing sends the translated lines to the voice service; the documentation says Edge TTS needs network access.",
           "The README lists limits: background noise and mixed-language speech can hurt recognition, dubbing timing is not guaranteed and speakers do not get separate voices.",
           "The website's privacy policy covers the hosted service, not the program you run; it says uploads are deleted after 30 days and names Cloudflare and Together AI as providers."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**A translation model that cannot keep the JSON format.** The guide lists this as a cause of key errors; check `output/gpt_log/error.json`.",
+          "**Deleting all output after a failure.** The README advises against it as a first step; saved results are reused.",
+          "**Picking the wrong recognition language.** The guide warns that parts may come out translated; prefer Auto or double-check.",
+          "**CUDA out of memory.** Set `whisper.qwen_model` to `0.6b` in `config.yaml`."
         ]
       },
       "vsAlternatives": {
@@ -324,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can it use Ollama?",
-            "a": "The documentation only says a local OpenAI-compatible server can be used and the key field must not be empty. It names no server and requires structured JSON output, so PromptQuorum cannot confirm that a particular local model works."
+            "a": "A local OpenAI-compatible server can be used, but the documentation does not name one. The key field must not be empty and the model has to return structured JSON."
           },
           {
             "q": "Can I translate without dubbing?",
@@ -341,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "VideoLingo suits people who want bilingual subtitles, and optionally dubbing, with speech recognition on their own computer and who can supply a translation endpoint.",
-          "The reservations: translation and most voices are online unless you set up local servers, the model downloads are large, setup is a script rather than a signed installer, and PromptQuorum has not tested translation or dubbing quality."
+          "The reservations: translation and most voices are online unless you set up local servers, the model downloads are large, and setup runs a script rather than a signed installer."
         ]
       },
       "sources": {
@@ -350,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub README](https://github.com/Huanshere/VideoLingo) — features, install steps, limits and licence.",
           "[Getting started guide](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — endpoint setup, recognition and hardware.",
-          "[Release 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — version and release notes.",
+          "[Release 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — version and release notes.",
           "[Website](https://videolingo.io) — hosted service.",
           "[Privacy policy](https://videolingo.io/en/privacy) — data handling of the hosted service.",
           "[Terms of service](https://videolingo.io/en/terms) — governing law."
@@ -364,9 +433,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "video to bilingual subtitles and dubbing with local speech recognition",
+      "fact": "The README describes one Streamlit pipeline from speech recognition to subtitles and optional dubbing, with Qwen3-ASR running locally by default; release 3.3.0 adds remixing the original voice volume without generating speech again.",
+      "sourceUrl": "https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/Huanshere/VideoLingo"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -374,11 +450,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-de.webp",
-    "title": "VideoLingo Test: Videoübersetzung mit lokaler Spracherkennung",
-    "seoTitle": "VideoLingo Test: Videoübersetzung, lokale Sprache",
+    "title": "VideoLingo Review: zweisprachige Untertitel und Vertonung in einer App",
+    "seoTitle": "VideoLingo Review: zweisprachige Untertitel und Vertonung",
     "intro": "VideoLingo ist ein Open-Source-Werkzeug, das aus einem Video zweisprachige Untertitel und auf Wunsch eine vertonte Fassung macht. Die Spracherkennung läuft standardmäßig auf Ihrem Rechner; Übersetzung und die meisten Sprecherstimmen laufen über KI-Dienste Ihrer Wahl. Dieser Test behandelt Einrichtung, lokale Schritte, abfließende Daten und Alternativen.",
-    "metaDescription": "VideoLingo übersetzt Videos mit zweisprachigen Untertiteln und optionaler Vertonung (Apache-2.0). Lokale Spracherkennung, Datenfluss, Setup, Alternativen.",
-    "twitterDescription": "VideoLingo im Test: quelloffene Videoübersetzung mit lokaler Spracherkennung und KI-Diensten Ihrer Wahl. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "VideoLingo erstellt aus einem Video zweisprachige Untertitel und KI-Vertonung, mit Spracherkennung auf Ihrem Rechner. Einrichtung, Hardware, Datenfluss.",
+    "twitterDescription": "VideoLingo Review: eine quelloffene Kette vom Video zu zweisprachigen Untertiteln und Vertonung, mit Spracherkennung auf dem eigenen Rechner.",
     "audience": "Videoproduzenten und Übersetzer, die zweisprachige Untertitel oder Vertonung wollen und ein skriptbasiertes Setup samt KI-Dienst einrichten können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -396,11 +472,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo ist eine quelloffene Pipeline vom Video zu zweisprachigen Untertiteln und optionaler Vertonung; die Spracherkennung läuft standardmäßig lokal.** Es ist ein Hybrid: Die Übersetzung braucht einen OpenAI-kompatiblen Modell-Endpunkt, den Sie stellen, und die meisten Stimmen sind Online-Dienste. Dieser Test beruht auf Repository, Dokumentation und Website, nicht auf eigenen Praxistests.",
+    "leadAnswerBlock": "**VideoLingo führt in einer quelloffenen Kette vom Video zu zweisprachigen Untertiteln und optionaler Vertonung, mit Spracherkennung auf Ihrem eigenen Rechner.** Die Übersetzung nutzt einen OpenAI-kompatiblen Endpunkt Ihrer Wahl, und Version 3.3.0 kann den Anteil der Originalstimme unter der Vertonung ändern, ohne die Sprache neu zu erzeugen.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft VideoLingo vollständig lokal?",
-        "answer": "Nicht standardmäßig. Die Spracherkennung ist lokal, die Übersetzung braucht aber einen OpenAI-kompatiblen Endpunkt. Laut Dokumentation geht auch ein lokaler kompatibler Server, ohne einen zu nennen; PromptQuorum hat kein lokales Setup überprüft.",
+        "answer": "Die Spracherkennung ja. Die Übersetzung braucht einen OpenAI-kompatiblen Endpunkt: Laut Dokumentation geht auch ein lokaler kompatibler Server, ohne einen zu nennen. Vertonung läuft mit GPT-SoVITS lokal, die meisten anderen Stimmen sind Online-Dienste.",
         "bullets": [
           "Apache-2.0-Lizenz, kostenlos nutzbar; angebundene KI-Dienste rechnen direkt mit Ihnen ab.",
           "Läuft unter Windows, macOS und Linux; die Oberfläche öffnet sich im Browser.",
@@ -419,6 +495,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "VideoLingo einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -427,12 +507,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Was lokal läuft",
         "anchor": "local-setup"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -474,8 +566,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Schritte: Video laden oder importieren, transkribieren, Untertitel teilen, übersetzen, optional vertonen.",
           "Die Spracherkennung nutzt Qwen3-ASR mit Qwen3-ForcedAligner auf Ihrem Rechner; ElevenLabs und MAI-Transcribe-2 sind Cloud-Optionen.",
           "Stimmen für die Vertonung: GPT-SoVITS läuft lokal; OpenAI, Fish Audio, SiliconFlow und Edge TTS sind online.",
-          "Version 3.2.0 erschien am 13. November 2026.",
+          "Version 3.3.0 erschien am 27. Dezember 2026 und ergänzt einen Remix mit einstellbarer Originalstimme.",
           "Eine lokale HTTP-API lässt Skripte dieselbe Pipeline nutzen."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat VideoLingo nicht selbst getestet. Diese Rezension stützt sich auf Repository, Dokumentation, Release Notes und Website des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -520,6 +618,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Es gibt keinen signierten Installer: Die GitHub Releases enthalten keine Dateien, und der Windows-Weg ist ein Skript im Quell-ZIP. Unter macOS und Linux brauchen Sie ein Terminal. Der erste Start braucht Internet und lädt mehrere GB Sprachmodelle herunter. Die verlinkte Datenschutzerklärung gehört zur Website und gilt für deren gehosteten Dienst."
       },
+      "setup": {
+        "id": "setup",
+        "title": "VideoLingo einrichten",
+        "content": [
+          "**Die Reihenfolge folgt der Einstiegsanleitung.**"
+        ],
+        "numberedItems": [
+          "Mit NVIDIA-GPU zuerst einen passenden Treiber installieren.",
+          "Windows: „Source code (zip)“ aus dem neuesten Release laden, entpacken und `OneKeyStart.bat` doppelklicken.",
+          "macOS und Linux: `git clone https://github.com/Huanshere/VideoLingo.git` ausführen, dann im Ordner `uv run start.py`.",
+          "In der Seitenleiste API-URL, Schlüssel und Modell des Übersetzungs-Endpunkts eintragen.",
+          "Erkennungs- und Zielsprache wählen, für die Vertonung auch eine Stimme.",
+          "Video herunterladen oder hochladen, Untertitel erzeugen, bei Bedarf danach die Vertonung."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -530,11 +643,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "Merkmal": "Letztes Update",
-            "VideoLingo": "17. Dezember 2026"
+            "VideoLingo": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -579,12 +692,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Website videolingo.io bietet außerdem eine gehostete Version mit eigenen Tarifen an. Dieser Test behandelt das Open-Source-Programm, das Sie selbst ausführen."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Der dokumentierte schnelle Weg ist eine NVIDIA-GPU unter Windows oder Linux oder ein Mac mit Apple Silicon.**"
+        ],
+        "items": [
+          "**Apple Silicon:** Erkennung über MLX, ab macOS 14.",
+          "**Ohne NVIDIA-GPU:** Die Erkennung auf der CPU funktioniert, ist aber langsam; die Anleitung empfiehlt das 0.6B-Modell.",
+          "**Intel-Mac:** Erkennung auf der CPU; die Vertonung enthält standardmäßig keinen ursprünglichen Hintergrundton.",
+          "**Speicherplatz:** mehrere GB Sprachmodelle beim Standardmodell 1.7B. Angaben zu RAM oder VRAM macht die Anleitung nicht."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Was lokal läuft",
         "content": [
-          "**Die Spracherkennung ist der lokale Teil; Übersetzung und die meisten Stimmen hängen von den angebundenen Diensten ab.**",
-          "Unter Windows und Linux gilt eine NVIDIA-GPU als dokumentierter schneller Weg; Apple Silicon nutzt MLX ab macOS 14. Reiner CPU-Betrieb funktioniert, ist aber langsam, und die Dokumentation empfiehlt das kleinere 0.6B-Modell. Angaben zu RAM oder VRAM macht sie nicht."
+          "**Die Spracherkennung ist der lokale Teil; Übersetzung und die meisten Stimmen hängen von den angebundenen Diensten ab.**"
         ],
         "columns": [
           "Schritt",
@@ -601,7 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Schritt": "Lokales Übersetzungsmodell",
-            "Wo er läuft": "Laut Doku erlaubt; hier nicht geprüft"
+            "Wo er läuft": "Ein kompatibler lokaler Server ist erlaubt"
           },
           {
             "Schritt": "Vertonung mit GPT-SoVITS",
@@ -617,11 +742,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Nur Untertitel.** Nach der Übersetzung aufhören und die Untertiteldateien behalten; Vertonung ist optional.",
+          "**Eigenes Transkript.** Eine SRT-Datei importieren und übersetzen lassen.",
+          "**Originalstimme unter der Vertonung.** In den Dubbing-Einstellungen „Original voice volume in dubbed video“ auf 15 % setzen und „Remix and export video“ wählen (3.3.0).",
+          "**Skripte.** Die lokale HTTP-API mit `uv run start.py --api` starten."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Was Ihren Rechner verlässt, hängt von den gewählten Engines ab.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Was Ihren Rechner verlässt, hängt von den gewählten Engines ab.**"
         ],
         "items": [
           "Die lokale Erkennung belässt das Audio auf Ihrem Rechner; die Modelle werden beim ersten Einsatz von Hugging Face geladen.",
@@ -630,6 +765,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Vertonung sendet die übersetzten Zeilen an den Stimmdienst; laut Dokumentation braucht Edge TTS eine Netzwerkverbindung.",
           "Die README nennt Grenzen: Hintergrundgeräusche und gemischtsprachige Sprache können die Erkennung stören, das Timing der Vertonung ist nicht garantiert, und Sprecher erhalten keine getrennten Stimmen.",
           "Die Datenschutzerklärung der Website betrifft den gehosteten Dienst, nicht das Programm, das Sie ausführen; sie nennt eine Löschung der Uploads nach 30 Tagen sowie Cloudflare und Together AI als Dienstleister."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Ein Übersetzungsmodell, das das JSON-Format nicht einhält.** Laut Anleitung eine Ursache für Schlüsselfehler; `output/gpt_log/error.json` prüfen.",
+          "**Nach einem Fehler die gesamte Ausgabe löschen.** Die README rät davon als erstem Schritt ab; gespeicherte Ergebnisse werden wiederverwendet.",
+          "**Falsche Erkennungssprache.** Laut Anleitung können Teile übersetzt statt mitgeschrieben werden; besser „Auto“ wählen oder nachprüfen.",
+          "**CUDA-Speicher voll.** In `config.yaml` `whisper.qwen_model` auf `0.6b` setzen."
         ]
       },
       "vsAlternatives": {
@@ -681,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Geht es mit Ollama?",
-            "a": "Die Dokumentation sagt nur, dass ein lokaler OpenAI-kompatibler Server möglich ist und das Schlüsselfeld nicht leer sein darf. Sie nennt keinen Server und verlangt strukturierte JSON-Ausgabe; PromptQuorum kann daher nicht bestätigen, dass ein bestimmtes lokales Modell funktioniert."
+            "a": "Ein lokaler OpenAI-kompatibler Server ist möglich, die Dokumentation nennt aber keinen. Das Schlüsselfeld darf nicht leer sein, und das Modell muss strukturiertes JSON liefern."
           },
           {
             "q": "Kann ich ohne Vertonung übersetzen?",
@@ -698,7 +843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "VideoLingo passt zu Menschen, die zweisprachige Untertitel und optional eine Vertonung mit Spracherkennung auf dem eigenen Rechner wollen und einen Übersetzungs-Endpunkt bereitstellen können.",
-          "Die Vorbehalte: Übersetzung und die meisten Stimmen laufen online, solange Sie keine lokalen Server einrichten, die Modell-Downloads sind groß, das Setup ist ein Skript statt eines signierten Installers, und PromptQuorum hat die Qualität von Übersetzung und Vertonung nicht getestet."
+          "Die Vorbehalte: Übersetzung und die meisten Stimmen laufen online, solange Sie keine lokalen Server einrichten, die Modell-Downloads sind groß, und die Einrichtung läuft über ein Skript statt über einen signierten Installer."
         ]
       },
       "sources": {
@@ -707,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub README](https://github.com/Huanshere/VideoLingo) — Funktionen, Installation, Grenzen und Lizenz.",
           "[Einstiegsanleitung](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — Endpunkt-Einrichtung, Erkennung und Hardware.",
-          "[Version 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — Version und Release-Notes.",
+          "[Version 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — Version und Release-Notes.",
           "[Website](https://videolingo.io) — gehosteter Dienst.",
           "[Datenschutzerklärung](https://videolingo.io/en/privacy) — Datenverarbeitung des gehosteten Dienstes.",
           "[Nutzungsbedingungen](https://videolingo.io/en/terms) — anwendbares Recht."
@@ -723,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -731,11 +876,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-es.webp",
-    "title": "Análisis de VideoLingo: traducción de vídeo con reconocimiento de voz local",
-    "seoTitle": "VideoLingo: traducción de vídeo con voz en local, análisis",
+    "title": "VideoLingo Review: subtítulos bilingües y doblaje en una sola app",
+    "seoTitle": "VideoLingo Review: subtítulos bilingües y doblaje",
     "intro": "VideoLingo es una herramienta de código abierto que convierte un vídeo en subtítulos bilingües y, si quieres, en una versión doblada. El reconocimiento de voz se ejecuta por defecto en tu ordenador; la traducción y la mayoría de las voces de doblaje pasan por servicios de IA que eliges tú. Este análisis cubre la instalación, qué pasos son locales, qué sale de tu equipo y qué comparar.",
-    "metaDescription": "VideoLingo traduce vídeos con subtítulos bilingües y doblaje opcional (Apache-2.0). Reconocimiento de voz local, flujo de datos, instalación, alternativas.",
-    "twitterDescription": "Análisis de VideoLingo: traducción de vídeo de código abierto con reconocimiento de voz local y servicios de IA a tu elección. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "VideoLingo crea subtítulos bilingües y doblaje con IA a partir de un vídeo, con reconocimiento de voz en tu ordenador. Instalación, hardware y datos.",
+    "twitterDescription": "VideoLingo Review: una cadena de código abierto del vídeo a subtítulos bilingües y doblaje, con reconocimiento de voz en tu propio ordenador.",
     "audience": "Creadores de vídeo y traductores que quieren subtítulos bilingües o doblaje y pueden hacer una instalación basada en scripts y conectar un servicio de IA.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -753,11 +898,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo es una cadena de código abierto que va del vídeo a subtítulos bilingües y doblaje opcional, con reconocimiento de voz local por defecto.** Es un híbrido: la traducción necesita un punto de acceso compatible con OpenAI que pones tú, y la mayoría de las voces son servicios en línea. Este análisis se basa en el repositorio, la documentación y la web, no en pruebas prácticas.",
+    "leadAnswerBlock": "**VideoLingo lleva un vídeo a subtítulos bilingües, y opcionalmente a un doblaje, en una sola cadena de código abierto con reconocimiento de voz en tu propio ordenador.** La traducción usa un punto de acceso compatible con OpenAI que tú eliges, y la versión 3.3.0 permite cambiar cuánta voz original queda bajo el doblaje sin volver a generar el habla.",
     "quickAnswerTop": {
       "es": {
         "question": "¿VideoLingo funciona del todo en local?",
-        "answer": "No por defecto. El reconocimiento de voz es local, pero la traducción necesita un punto de acceso compatible con OpenAI. La documentación dice que sirve un servidor compatible local, sin nombrar ninguno; PromptQuorum no verificó una configuración local.",
+        "answer": "El reconocimiento de voz sí. La traducción necesita un punto de acceso compatible con OpenAI: la documentación dice que sirve un servidor compatible local, sin nombrar ninguno. El doblaje es local con GPT-SoVITS; la mayoría de las demás voces son servicios en línea.",
         "bullets": [
           "Licencia Apache-2.0, uso gratuito; los servicios de IA que conectes te facturan directamente.",
           "Funciona en Windows, macOS y Linux; la interfaz se abre en el navegador.",
@@ -776,6 +921,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar VideoLingo",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -784,12 +933,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Qué se ejecuta en local",
         "anchor": "local-setup"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -831,8 +992,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Los pasos: descargar o importar un vídeo, transcribir, dividir subtítulos, traducir y, si quieres, doblar.",
           "El reconocimiento de voz usa Qwen3-ASR con Qwen3-ForcedAligner en tu equipo; ElevenLabs y MAI-Transcribe-2 son opciones en la nube.",
           "Voces de doblaje: GPT-SoVITS se ejecuta en local; OpenAI, Fish Audio, SiliconFlow y Edge TTS son en línea.",
-          "La versión 3.2.0 salió el 13 de noviembre de 2026.",
+          "La versión 3.3.0 salió el 27 de diciembre de 2026 y añade una remezcla del volumen de la voz original.",
           "Una API HTTP local permite que los scripts usen la misma cadena."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado VideoLingo en la práctica. Este análisis se basa en el repositorio, la documentación, las notas de versión y la web del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -877,6 +1044,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "No hay instalador firmado: las versiones de GitHub no adjuntan archivos y la vía de Windows es un script dentro del ZIP de código fuente. macOS y Linux requieren una terminal. La primera ejecución necesita internet y descarga varios GB de modelos de voz. El enlace de privacidad es el del sitio y cubre su servicio alojado."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar VideoLingo",
+        "content": [
+          "**El orden sigue la guía de inicio.**"
+        ],
+        "numberedItems": [
+          "Con una GPU NVIDIA, instala antes un controlador compatible.",
+          "Windows: descarga «Source code (zip)» de la última versión, descomprime y haz doble clic en `OneKeyStart.bat`.",
+          "macOS y Linux: ejecuta `git clone https://github.com/Huanshere/VideoLingo.git` y después `uv run start.py` en esa carpeta.",
+          "En la barra lateral, introduce la URL de la API, la clave y el modelo de tu punto de acceso de traducción.",
+          "Elige el idioma de reconocimiento y el de destino, y una voz si quieres doblaje.",
+          "Descarga o sube un vídeo, genera los subtítulos y, si hace falta, el doblaje."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -887,11 +1069,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "Atributo": "Última actualización",
-            "VideoLingo": "17 de diciembre de 2026"
+            "VideoLingo": "31 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -936,12 +1118,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La web videolingo.io también ofrece una versión alojada con sus propios planes. Este análisis trata el programa de código abierto que ejecutas tú mismo."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**La vía rápida documentada es una GPU NVIDIA en Windows o Linux, o un Mac con Apple Silicon.**"
+        ],
+        "items": [
+          "**Apple Silicon:** reconocimiento con MLX, macOS 14 o posterior.",
+          "**Sin GPU NVIDIA:** el reconocimiento en CPU funciona, pero es lento; la guía sugiere el modelo 0.6B.",
+          "**Mac con Intel:** reconocimiento en CPU; por defecto el doblaje no conserva el sonido de fondo original.",
+          "**Disco:** varios GB de modelos de voz con el modelo 1.7B por defecto. La guía no indica RAM ni VRAM."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Qué se ejecuta en local",
         "content": [
-          "**El reconocimiento de voz es la parte local; la traducción y la mayoría de las voces dependen de los servicios que conectes.**",
-          "En Windows y Linux una GPU NVIDIA es la vía rápida documentada; Apple Silicon usa MLX desde macOS 14. Solo con CPU funciona, pero es lento, y la documentación sugiere el modelo 0.6B, más pequeño. No indica cifras de RAM ni de VRAM."
+          "**El reconocimiento de voz es la parte local; la traducción y la mayoría de las voces dependen de los servicios que conectes.**"
         ],
         "columns": [
           "Paso",
@@ -958,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Paso": "Modelo de traducción local",
-            "Dónde se ejecuta": "Permitido según la doc; no verificado aquí"
+            "Dónde se ejecuta": "Se admite un servidor local compatible"
           },
           {
             "Paso": "Doblaje con GPT-SoVITS",
@@ -974,11 +1168,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Solo subtítulos.** Para después de la traducción y guarda los archivos; el doblaje es opcional.",
+          "**Tu propia transcripción.** Importa un archivo SRT y deja que VideoLingo lo traduzca.",
+          "**Oír al hablante bajo el doblaje.** Pon «Original voice volume in dubbed video» al 15 % en los ajustes de doblaje y elige «Remix and export video» (3.3.0).",
+          "**Scripts.** Arranca la API HTTP local con `uv run start.py --api`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Lo que sale de tu equipo depende de los motores que elijas.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Lo que sale de tu equipo depende de los motores que elijas.**"
         ],
         "items": [
           "El reconocimiento local mantiene el audio en tu ordenador; los modelos se descargan de Hugging Face la primera vez.",
@@ -987,6 +1191,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El doblaje envía las líneas traducidas al servicio de voz; según la documentación, Edge TTS necesita acceso a la red.",
           "El README enumera límites: el ruido de fondo y el habla con varios idiomas pueden perjudicar el reconocimiento, la sincronía del doblaje no está garantizada y los hablantes no tienen voces separadas.",
           "La política de privacidad de la web cubre el servicio alojado, no el programa que ejecutas; dice que las subidas se borran a los 30 días y nombra a Cloudflare y Together AI como proveedores."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Un modelo de traducción que no respeta el formato JSON.** La guía lo señala como causa de errores de clave; revisa `output/gpt_log/error.json`.",
+          "**Borrar toda la salida tras un fallo.** El README lo desaconseja como primer paso; los resultados guardados se reutilizan.",
+          "**Elegir mal el idioma de reconocimiento.** La guía avisa de que partes pueden salir traducidas; mejor «Auto» o compruébalo.",
+          "**Sin memoria CUDA.** Pon `whisper.qwen_model` en `0.6b` en `config.yaml`."
         ]
       },
       "vsAlternatives": {
@@ -1038,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puede usar Ollama?",
-            "a": "La documentación solo dice que se puede usar un servidor local compatible con OpenAI y que el campo de clave no puede estar vacío. No nombra ningún servidor y exige salida JSON estructurada; por eso PromptQuorum no puede confirmar que un modelo local concreto funcione."
+            "a": "Se puede usar un servidor local compatible con OpenAI, aunque la documentación no nombra ninguno. El campo de clave no puede estar vacío y el modelo tiene que devolver JSON estructurado."
           },
           {
             "q": "¿Puedo traducir sin doblaje?",
@@ -1055,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "VideoLingo encaja con quien quiere subtítulos bilingües, y opcionalmente doblaje, con reconocimiento de voz en su propio ordenador y puede aportar un punto de acceso de traducción.",
-          "Las reservas: la traducción y la mayoría de las voces son en línea salvo que montes servidores locales, las descargas de modelos son grandes, la instalación es un script y no un instalador firmado, y PromptQuorum no ha probado la calidad de la traducción ni del doblaje."
+          "Las reservas: la traducción y la mayoría de las voces son en línea salvo que montes servidores locales, las descargas de modelos son grandes y la instalación ejecuta un script, no un instalador firmado."
         ]
       },
       "sources": {
@@ -1064,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README de GitHub](https://github.com/Huanshere/VideoLingo) — funciones, instalación, límites y licencia.",
           "[Guía de inicio](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — configuración del punto de acceso, reconocimiento y hardware.",
-          "[Versión 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — versión y notas de la publicación.",
+          "[Versión 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — versión y notas de la publicación.",
           "[Sitio web](https://videolingo.io) — servicio alojado.",
           "[Política de privacidad](https://videolingo.io/en/privacy) — tratamiento de datos del servicio alojado.",
           "[Términos del servicio](https://videolingo.io/en/terms) — ley aplicable."
@@ -1080,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1088,11 +1302,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-fr.webp",
-    "title": "Test de VideoLingo : traduction vidéo avec reconnaissance vocale locale",
-    "seoTitle": "VideoLingo : traduction vidéo, reconnaissance locale",
+    "title": "VideoLingo Review : sous-titres bilingues et doublage dans une seule appli",
+    "seoTitle": "VideoLingo Review : sous-titres bilingues et doublage",
     "intro": "VideoLingo est un outil libre qui transforme une vidéo en sous-titres bilingues et, en option, en version doublée. La reconnaissance vocale tourne par défaut sur votre ordinateur ; la traduction et la plupart des voix de doublage passent par des services d’IA que vous choisissez. Ce test couvre l’installation, les étapes locales, ce qui quitte votre machine et les alternatives.",
-    "metaDescription": "VideoLingo traduit des vidéos avec sous-titres bilingues et doublage optionnel (Apache-2.0). Voix locale, flux de données, installation, alternatives.",
-    "twitterDescription": "Test de VideoLingo : traduction vidéo libre avec reconnaissance vocale locale et services d’IA au choix. Sources vérifiées, non testé en pratique.",
+    "metaDescription": "VideoLingo tire d’une vidéo des sous-titres bilingues et un doublage par IA, avec reconnaissance vocale sur votre ordinateur. Installation et matériel.",
+    "twitterDescription": "VideoLingo Review : une chaîne libre qui va de la vidéo aux sous-titres bilingues et au doublage, avec reconnaissance vocale sur votre ordinateur.",
     "audience": "Créateurs de vidéos et traducteurs qui veulent des sous-titres bilingues ou un doublage et savent mettre en place une installation par script et connecter un service d’IA.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1110,11 +1324,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo est une chaîne libre qui mène d’une vidéo à des sous-titres bilingues et à un doublage optionnel, avec une reconnaissance vocale locale par défaut.** C’est un outil hybride : la traduction demande un point d’accès compatible OpenAI que vous fournissez, et la plupart des voix de doublage sont des services en ligne. Ce test repose sur le dépôt, la documentation et le site, pas sur un essai pratique.",
+    "leadAnswerBlock": "**VideoLingo mène une vidéo jusqu’à des sous-titres bilingues, et en option un doublage, dans une seule chaîne libre avec reconnaissance vocale sur votre propre ordinateur.** La traduction utilise un point d’accès compatible OpenAI de votre choix, et la version 3.3.0 permet de régler la part de la voix d’origine sous le doublage sans régénérer la parole.",
     "quickAnswerTop": {
       "fr": {
         "question": "VideoLingo fonctionne-t-il entièrement en local ?",
-        "answer": "Pas par défaut. La reconnaissance vocale est locale, mais la traduction demande un point d’accès compatible OpenAI. La documentation indique qu’un serveur compatible local peut servir, sans en citer un ; PromptQuorum n’a pas vérifié de configuration locale.",
+        "answer": "La reconnaissance vocale, oui. La traduction demande un point d’accès compatible OpenAI : la documentation indique qu’un serveur compatible local peut servir, sans en citer un. Le doublage est local avec GPT-SoVITS ; la plupart des autres voix sont des services en ligne.",
         "bullets": [
           "Licence Apache-2.0, utilisation gratuite ; les services d’IA connectés vous facturent directement.",
           "Fonctionne sous Windows, macOS et Linux ; l’interface s’ouvre dans le navigateur.",
@@ -1133,6 +1347,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer VideoLingo",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1141,12 +1359,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Ce qui reste local",
         "anchor": "local-setup"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1188,8 +1418,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les étapes : télécharger ou importer une vidéo, transcrire, découper les sous-titres, traduire, doubler en option.",
           "La reconnaissance vocale utilise Qwen3-ASR avec Qwen3-ForcedAligner sur votre machine ; ElevenLabs et MAI-Transcribe-2 sont des options cloud.",
           "Voix de doublage : GPT-SoVITS tourne en local ; OpenAI, Fish Audio, SiliconFlow et Edge TTS sont en ligne.",
-          "La version 3.2.0 est sortie le 13 novembre 2026.",
+          "La version 3.3.0 est sortie le 27 décembre 2026 et ajoute un remixage du volume de la voix d’origine.",
           "Une API HTTP locale permet aux scripts d’utiliser la même chaîne."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé VideoLingo en pratique. Cet article s’appuie sur le dépôt, la documentation, les notes de version et le site du projet."
+          }
         ]
       },
       "getIt": {
@@ -1234,6 +1470,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Il n’y a pas d’installateur signé : les versions GitHub n’ont aucun fichier joint, et la voie Windows est un script dans le ZIP du code source. macOS et Linux demandent un terminal. Le premier lancement exige un accès à Internet et télécharge plusieurs Go de modèles vocaux. Le lien de confidentialité est celui du site et concerne son service hébergé."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer VideoLingo",
+        "content": [
+          "**L’ordre suit le guide de démarrage.**"
+        ],
+        "numberedItems": [
+          "Avec un GPU NVIDIA, installez d’abord un pilote compatible.",
+          "Windows : téléchargez « Source code (zip) » de la dernière version, décompressez et double-cliquez sur `OneKeyStart.bat`.",
+          "macOS et Linux : `git clone https://github.com/Huanshere/VideoLingo.git`, puis `uv run start.py` dans ce dossier.",
+          "Dans la barre latérale, saisissez l’URL d’API, la clé et le modèle de votre point d’accès de traduction.",
+          "Choisissez la langue reconnue et la langue cible, et une voix pour le doublage.",
+          "Téléchargez ou importez une vidéo, générez les sous-titres, puis le doublage au besoin."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En bref",
@@ -1244,11 +1495,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "Critère": "Dernière mise à jour",
-            "VideoLingo": "17 décembre 2026"
+            "VideoLingo": "31 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1293,12 +1544,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le site videolingo.io propose aussi une version hébergée avec ses propres formules. Ce test porte sur le programme libre que vous exécutez vous-même."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**La voie rapide documentée est un GPU NVIDIA sous Windows ou Linux, ou un Mac Apple Silicon.**"
+        ],
+        "items": [
+          "**Apple Silicon :** reconnaissance via MLX, macOS 14 ou plus récent.",
+          "**Sans GPU NVIDIA :** la reconnaissance sur processeur fonctionne mais reste lente ; le guide conseille le modèle 0.6B.",
+          "**Mac Intel :** reconnaissance sur processeur ; par défaut, le doublage ne garde pas le fond sonore d’origine.",
+          "**Disque :** plusieurs Go de modèles vocaux avec le modèle 1.7B par défaut. Le guide n’indique ni RAM ni VRAM."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Ce qui reste local",
         "content": [
-          "**La reconnaissance vocale est la partie locale ; la traduction et la plupart des voix dépendent des services que vous connectez.**",
-          "Sous Windows et Linux, un GPU NVIDIA est la voie rapide documentée ; Apple Silicon utilise MLX à partir de macOS 14. Le mode processeur seul fonctionne mais reste lent, et la documentation suggère le modèle 0.6B plus léger. Elle ne donne aucun chiffre de RAM ou de VRAM."
+          "**La reconnaissance vocale est la partie locale ; la traduction et la plupart des voix dépendent des services que vous connectez.**"
         ],
         "columns": [
           "Étape",
@@ -1315,7 +1578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Étape": "Modèle de traduction local",
-            "Où elle s’exécute": "Permis selon la doc ; non vérifié ici"
+            "Où elle s’exécute": "Un serveur local compatible est admis"
           },
           {
             "Étape": "Doublage avec GPT-SoVITS",
@@ -1331,11 +1594,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Sous-titres seuls.** Arrêtez-vous après la traduction et gardez les fichiers ; le doublage est facultatif.",
+          "**Votre propre transcription.** Importez un fichier SRT et faites-le traduire.",
+          "**Entendre l’orateur sous le doublage.** Réglez « Original voice volume in dubbed video » sur 15 % dans les réglages de doublage, puis « Remix and export video » (3.3.0).",
+          "**Scripts.** Lancez l’API HTTP locale avec `uv run start.py --api`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Ce qui quitte votre machine dépend des moteurs choisis.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Ce qui quitte votre machine dépend des moteurs choisis.**"
         ],
         "items": [
           "La reconnaissance locale garde l’audio sur votre ordinateur ; les modèles se téléchargent depuis Hugging Face à la première utilisation.",
@@ -1344,6 +1617,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le doublage envoie les lignes traduites au service de voix ; selon la documentation, Edge TTS exige un accès réseau.",
           "Le README énumère des limites : bruit de fond et parole multilingue peuvent nuire à la reconnaissance, le calage du doublage n’est pas garanti et les locuteurs n’ont pas de voix séparées.",
           "La politique de confidentialité du site concerne le service hébergé, pas le programme que vous exécutez ; elle indique que les envois sont supprimés après 30 jours et cite Cloudflare et Together AI comme prestataires."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Un modèle de traduction qui ne respecte pas le format JSON.** Le guide y voit une cause d’erreurs de clé ; consultez `output/gpt_log/error.json`.",
+          "**Supprimer toute la sortie après un échec.** Le README le déconseille en premier recours ; les résultats enregistrés sont réutilisés.",
+          "**Se tromper de langue reconnue.** Le guide prévient que des passages peuvent sortir traduits ; préférez « Auto » ou vérifiez.",
+          "**Mémoire CUDA insuffisante.** Mettez `whisper.qwen_model` à `0.6b` dans `config.yaml`."
         ]
       },
       "vsAlternatives": {
@@ -1395,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Peut-il utiliser Ollama ?",
-            "a": "La documentation dit seulement qu’un serveur local compatible OpenAI peut servir et que le champ de clé ne doit pas être vide. Elle ne cite aucun serveur et exige une sortie JSON structurée ; PromptQuorum ne peut donc pas confirmer qu’un modèle local donné fonctionne."
+            "a": "Un serveur local compatible OpenAI peut servir, mais la documentation n’en cite aucun. Le champ de clé ne doit pas être vide et le modèle doit renvoyer du JSON structuré."
           },
           {
             "q": "Peut-on traduire sans doublage ?",
@@ -1412,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "VideoLingo convient à ceux qui veulent des sous-titres bilingues, et en option un doublage, avec une reconnaissance vocale sur leur propre ordinateur et qui peuvent fournir un point d’accès de traduction.",
-          "Les réserves : la traduction et la plupart des voix passent par Internet sauf si vous installez des serveurs locaux, les modèles à télécharger sont volumineux, l’installation passe par un script et non par un installateur signé, et PromptQuorum n’a pas testé la qualité de la traduction ni du doublage."
+          "Les réserves : la traduction et la plupart des voix passent par Internet sauf si vous installez des serveurs locaux, les modèles à télécharger sont volumineux, et l’installation passe par un script et non par un installateur signé."
         ]
       },
       "sources": {
@@ -1421,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README GitHub](https://github.com/Huanshere/VideoLingo) — fonctions, installation, limites et licence.",
           "[Guide de démarrage](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — configuration du point d’accès, reconnaissance et matériel.",
-          "[Version 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — version et notes de publication.",
+          "[Version 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — version et notes de publication.",
           "[Site web](https://videolingo.io) — service hébergé.",
           "[Politique de confidentialité](https://videolingo.io/en/privacy) — traitement des données du service hébergé.",
           "[Conditions d’utilisation](https://videolingo.io/en/terms) — droit applicable."
@@ -1437,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1445,11 +1728,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-ja.webp",
-    "title": "VideoLingoレビュー：ローカル音声認識で動画翻訳",
-    "seoTitle": "VideoLingoレビュー：ローカル音声認識の動画翻訳ツール",
+    "title": "VideoLingoレビュー：二か国語字幕と吹き替えを1つのアプリで",
+    "seoTitle": "VideoLingoレビュー：二か国語字幕と吹き替え",
     "intro": "VideoLingoは、動画から二か国語字幕を作り、希望すれば吹き替え版も作れるオープンソースのツールです。音声認識は標準でお使いのパソコン上で動き、翻訳と多くの吹き替え音声は自分で選ぶAIサービスを通ります。このレビューでは、セットアップ、ローカルで動く工程、外部に出るデータ、比較対象をまとめます。",
-    "metaDescription": "VideoLingoはApache-2.0の動画翻訳ツール。二か国語字幕とオプションの吹き替えに対応します。ローカル音声認識、データの流れ、導入手順、代替ツールを解説。",
-    "twitterDescription": "VideoLingoレビュー：ローカル音声認識と好みのAIサービスで動くオープンソースの動画翻訳。情報源を確認済みで、実機テストは未実施です。",
+    "metaDescription": "VideoLingoは動画から二か国語字幕とAI吹き替えを作り、音声認識は手元のパソコンで実行します。導入手順、必要な機材、データの流れ、代替ツールを紹介。",
+    "twitterDescription": "VideoLingoレビュー：動画から二か国語字幕と吹き替えまで一続きのオープンソース。音声認識は手元のパソコンで動きます。",
     "audience": "二か国語字幕や吹き替えを作りたい動画制作者や翻訳者で、スクリプトによる導入とAIサービスの接続ができる方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1467,11 +1750,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingoは、動画から二か国語字幕とオプションの吹き替えまでを一続きで処理するオープンソースのパイプラインで、音声認識は標準でローカルです。** ハイブリッド型で、翻訳にはご自身で用意するOpenAI互換のエンドポイントが必要で、吹き替え音声の多くはオンラインのサービスです。このレビューはリポジトリ、ドキュメント、公式サイトに基づいており、実機テストは行っていません。",
+    "leadAnswerBlock": "**VideoLingoは、動画から二か国語字幕、必要なら吹き替えまでを一続きで処理するオープンソースのツールで、音声認識は手元のパソコンで実行します。** 翻訳には自分で選ぶOpenAI互換エンドポイントを使い、バージョン3.3.0では音声を生成し直さずに、吹き替えの下に残す原音声の量を調整できます。",
     "quickAnswerTop": {
       "ja": {
         "question": "VideoLingoは完全にローカルで動きますか？",
-        "answer": "標準ではそうではありません。音声認識はローカルですが、翻訳にはOpenAI互換のエンドポイントが必要です。ドキュメントはローカルの互換サーバーも使えると述べるだけで具体名はなく、PromptQuorumはローカル構成を確認していません。",
+        "answer": "音声認識はローカルで動きます。翻訳にはOpenAI互換のエンドポイントが必要で、ドキュメントはローカルの互換サーバーも使えるとしていますが、具体名は挙げていません。吹き替えはGPT-SoVITSならローカル、ほかの多くの音声はオンラインサービスです。",
         "bullets": [
           "ライセンスはApache-2.0で無料。接続するAIサービスの料金は各社から直接請求されます。",
           "Windows、macOS、Linuxで動作し、画面はブラウザで開きます。",
@@ -1490,6 +1773,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "VideoLingoの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1498,12 +1785,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ローカルで動く部分",
         "anchor": "local-setup"
       },
       {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1545,8 +1844,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "工程は、動画の取得または取り込み、書き起こし、字幕分割、翻訳、任意の吹き替えです。",
           "音声認識はお使いのパソコン上でQwen3-ASRとQwen3-ForcedAlignerを使い、ElevenLabsとMAI-Transcribe-2はクラウドの選択肢です。",
           "吹き替え音声は、GPT-SoVITSがローカル、OpenAI、Fish Audio、SiliconFlow、Edge TTSがオンラインです。",
-          "バージョン3.2.0は2026年11月13日に公開されました。",
+          "バージョン3.3.0は2026年12月27日に公開され、原音声の音量を調整するリミックス機能が加わりました。",
           "ローカルHTTP APIにより、スクリプトから同じ処理を使えます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはVideoLingoの実機テストを行っていません。このレビューは、プロジェクトのリポジトリ、ドキュメント、リリースノート、公式サイトに基づいています。"
+          }
         ]
       },
       "getIt": {
@@ -1591,6 +1896,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "署名付きのインストーラーはありません。GitHub Releasesにはファイルが添付されておらず、Windowsの手順はソースZIP内のスクリプトです。macOSとLinuxではターミナルが必要です。初回はインターネット接続が必要で、数GBの音声モデルをダウンロードします。プライバシーポリシーのリンクは公式サイトのもので、ホスト版サービスが対象です。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "VideoLingoの導入手順",
+        "content": [
+          "**順序は公式の導入ガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "NVIDIA GPUを使う場合は、先に対応ドライバーを入れます。",
+          "Windows：最新リリースの「Source code (zip)」を取得して展開し、`OneKeyStart.bat`をダブルクリックします。",
+          "macOSとLinux：`git clone https://github.com/Huanshere/VideoLingo.git`の後、そのフォルダーで`uv run start.py`を実行します。",
+          "サイドバーで翻訳用エンドポイントのAPI URL、キー、モデルを設定します。",
+          "認識言語と翻訳先を選び、吹き替えるなら音声も選びます。",
+          "動画をダウンロードまたはアップロードして字幕を生成し、必要なら吹き替えます。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要表",
@@ -1601,11 +1921,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "項目": "最終更新",
-            "VideoLingo": "2026年12月17日"
+            "VideoLingo": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1650,12 +1970,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "公式サイトvideolingo.ioには、独自プランのホスト版もあります。このレビューは、自分で動かすオープンソース版を対象にしています。"
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**ドキュメント上の高速な構成は、WindowsまたはLinuxのNVIDIA GPUか、Apple Silicon搭載Macです。**"
+        ],
+        "items": [
+          "**Apple Silicon：** MLXで認識、macOS 14以降。",
+          "**NVIDIA GPUなし：** CPU認識は動きますが低速で、ガイドは0.6Bモデルを勧めています。",
+          "**Intel Mac：** CPU認識。標準では吹き替えに元の背景音が残りません。",
+          "**ディスク：** 標準の1.7Bモデルでは数GBの音声モデルが必要です。RAMやVRAMの数値は示されていません。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "ローカルで動く部分",
         "content": [
-          "**ローカルで動くのは音声認識で、翻訳と多くの音声は接続するサービス次第です。**",
-          "WindowsとLinuxではNVIDIA GPUが文書化された高速な方法で、Apple SiliconはmacOS 14以降でMLXを使います。CPUのみでも動きますが遅く、ドキュメントは小さめの0.6Bモデルを勧めています。RAMやVRAMの数値は示されていません。"
+          "**ローカルで動くのは音声認識で、翻訳と多くの音声は接続するサービス次第です。**"
         ],
         "columns": [
           "工程",
@@ -1672,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "工程": "ローカル翻訳モデル",
-            "動く場所": "ドキュメント上は可。ここでは未確認"
+            "動く場所": "ローカルの互換サーバーも利用可"
           },
           {
             "工程": "GPT-SoVITSの吹き替え",
@@ -1688,11 +2020,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**字幕だけ作る。** 翻訳で止めて字幕ファイルを保存します。吹き替えは任意です。",
+          "**日本語の動画。** 日本語はREADMEが挙げる入力言語の1つです。認識言語を指定するか「Auto」を使います。",
+          "**手元の書き起こしを使う。** SRTファイルを取り込んで翻訳できます。",
+          "**吹き替えの下に原音声を残す。** 吹き替え設定で「Original voice volume in dubbed video」を15%にし、「Remix and export video」を選びます（3.3.0）。",
+          "**スクリプト連携。** `uv run start.py --api`でローカルHTTP APIを起動します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**外部に出るデータは、選ぶエンジンによって変わります。** PromptQuorumは通信内容を調べていません。"
+          "**外部に出るデータは、選ぶエンジンによって変わります。**"
         ],
         "items": [
           "ローカル認識では音声はパソコン内にとどまり、モデルは初回にHugging Faceからダウンロードされます。",
@@ -1701,6 +2044,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "吹き替えでは翻訳した文が音声サービスに送られ、ドキュメントによるとEdge TTSはネットワーク接続が必要です。",
           "READMEは制限として、背景ノイズや多言語が混ざる音声が認識に影響すること、吹き替えのタイミングは保証されないこと、話者ごとに別の声は割り当てられないことを挙げています。",
           "公式サイトのプライバシーポリシーはホスト版サービスが対象で、自分で動かすプログラムは対象外です。アップロードは30日後に削除され、事業者としてCloudflareとTogether AIの名が挙げられています。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**JSON形式を守れない翻訳モデルを使う。** ガイドはキーエラーの原因に挙げています。`output/gpt_log/error.json`を確認します。",
+          "**失敗後に出力をすべて削除する。** READMEは最初の対処にしないよう勧めています。保存済みの結果は再利用されます。",
+          "**認識言語の選び間違い。** 一部が翻訳されて出る場合があるとガイドは注意しています。「Auto」を使うか確認してください。",
+          "**CUDAのメモリ不足。** `config.yaml`で`whisper.qwen_model`を`0.6b`にします。"
         ]
       },
       "vsAlternatives": {
@@ -1752,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ollamaは使えますか？",
-            "a": "ドキュメントは、ローカルのOpenAI互換サーバーが使えることと、キー欄を空にできないことだけを述べています。具体的なサーバー名はなく、構造化JSON出力も必要なため、特定のローカルモデルが動くかはPromptQuorumでは確認できません。"
+            "a": "ローカルのOpenAI互換サーバーを使えますが、ドキュメントは具体名を挙げていません。キー欄は空にできず、モデルは構造化JSONを返す必要があります。"
           },
           {
             "q": "吹き替えなしで翻訳できますか？",
@@ -1769,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "VideoLingoは、自分のパソコンで音声認識を行い、二か国語字幕と、必要なら吹き替えを作りたい人で、翻訳用のエンドポイントを用意できる人に向いています。",
-          "留意点は、ローカルサーバーを自分で用意しない限り翻訳と多くの音声がオンラインであること、モデルのダウンロードが大きいこと、導入が署名付きインストーラーではなくスクリプトであること、翻訳と吹き替えの品質をPromptQuorumが試していないことです。"
+          "留意点は、ローカルサーバーを用意しない限り翻訳と多くの音声がオンラインであること、モデルのダウンロードが大きいこと、導入が署名付きインストーラーではなくスクリプトであることです。"
         ]
       },
       "sources": {
@@ -1778,7 +2131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub README](https://github.com/Huanshere/VideoLingo) — 機能、導入手順、制限、ライセンス。",
           "[スタートガイド](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — エンドポイント設定、認識、ハードウェア。",
-          "[リリース3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — バージョンとリリースノート。",
+          "[リリース3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — バージョンとリリースノート。",
           "[公式サイト](https://videolingo.io) — ホスト版サービス。",
           "[プライバシーポリシー](https://videolingo.io/en/privacy) — ホスト版のデータ取り扱い。",
           "[利用規約](https://videolingo.io/en/terms) — 準拠法。"
@@ -1794,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1802,11 +2155,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-zh.webp",
-    "title": "VideoLingo 评测：本地语音识别的视频翻译工具",
-    "seoTitle": "VideoLingo 评测：本地语音识别的开源视频翻译工具",
+    "title": "VideoLingo 评测：双语字幕与配音一站完成",
+    "seoTitle": "VideoLingo 评测：双语字幕与 AI 配音工具",
     "intro": "VideoLingo 是一款开源工具，可把视频做成双语字幕，也可以选择生成配音版本。语音识别默认在你的电脑上运行，翻译和大多数配音声音则通过你自己选择的 AI 服务完成。本文介绍安装方式、哪些步骤在本地、哪些数据会离开你的电脑，以及可比较的同类工具。",
-    "metaDescription": "VideoLingo 是 Apache-2.0 协议的视频翻译工具，支持双语字幕和可选配音。本文介绍本地语音识别、数据流向、安装方式和同类工具对比。",
-    "twitterDescription": "VideoLingo 评测：开源视频翻译，本地语音识别，AI 服务自选。已核对来源，未做实际测试。",
+    "metaDescription": "VideoLingo 可把视频做成双语字幕和 AI 配音，语音识别在你自己的电脑上运行。本文介绍安装步骤、硬件要求、数据流向以及可以对比的替代工具。",
+    "twitterDescription": "VideoLingo 评测：从视频到双语字幕和配音的开源流程，语音识别在自己的电脑上运行。",
     "audience": "想制作双语字幕或配音的视频创作者和译者，并且能够用脚本方式安装、自行接入 AI 服务。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1824,11 +2177,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo 是一条开源流程，从视频一路生成双语字幕和可选配音，语音识别默认在本地运行。** 它属于混合方案：翻译需要你自备兼容 OpenAI 的模型接口，大多数配音声音是在线服务。本文依据代码仓库、文档和官网撰写，没有做实际测试。",
+    "leadAnswerBlock": "**VideoLingo 是一套开源流程，把视频做成双语字幕，并可选配音，语音识别在你自己的电脑上运行。** 翻译使用你选择的兼容 OpenAI 的接口；3.3.0 版本还能在不重新合成语音的情况下，调整配音下保留多少原声。",
     "quickAnswerTop": {
       "zh": {
         "question": "VideoLingo 能完全在本地运行吗？",
-        "answer": "默认不能。语音识别在本地，但翻译需要兼容 OpenAI 的接口。文档称也可以使用本地兼容服务器，但没有指明具体是哪一种；PromptQuorum 未验证本地方案。",
+        "answer": "语音识别在本地运行。翻译需要兼容 OpenAI 的接口：文档称可以使用本地兼容服务器，但没有指明是哪一种。配音用 GPT-SoVITS 时在本地，其他大多数声音是在线服务。",
         "bullets": [
           "Apache-2.0 许可证，可免费使用；接入的 AI 服务由对方直接向你收费。",
           "支持 Windows、macOS 和 Linux，界面在浏览器中打开。",
@@ -1847,6 +2200,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 VideoLingo",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1855,12 +2212,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "本地运行的部分",
         "anchor": "local-setup"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "隐私与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1902,8 +2271,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "流程为：下载或导入视频、转写、拆分字幕、翻译，以及可选的配音。",
           "语音识别在你的电脑上使用 Qwen3-ASR 和 Qwen3-ForcedAligner；ElevenLabs 和 MAI-Transcribe-2 是云端选项。",
           "配音声音：GPT-SoVITS 在本地运行；OpenAI、Fish Audio、SiliconFlow 和 Edge TTS 为在线服务。",
-          "3.2.0 版本发布于 2026年11月13日。",
+          "3.3.0 版本发布于 2026年12月27日，新增调整原声音量的重新混音功能。",
           "本地 HTTP API 可让脚本使用同一套流程。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 没有实测过 VideoLingo。本文依据该项目的代码仓库、文档、发布说明和官网。"
+          }
         ]
       },
       "getIt": {
@@ -1948,6 +2323,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "没有带签名的安装程序：GitHub Releases 没有附带文件，Windows 的方式是源码 ZIP 里的脚本。macOS 和 Linux 需要使用终端。首次运行需要联网，并会下载数 GB 的语音模型。隐私政策链接属于官网，针对的是它的托管服务。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 VideoLingo",
+        "content": [
+          "**顺序依照官方入门指南。**"
+        ],
+        "numberedItems": [
+          "使用 NVIDIA 显卡时，先安装兼容的驱动。",
+          "Windows：从最新发布版下载“Source code (zip)”，解压后双击 `OneKeyStart.bat`。",
+          "macOS 和 Linux：运行 `git clone https://github.com/Huanshere/VideoLingo.git`，然后在该文件夹中运行 `uv run start.py`。",
+          "在侧边栏填写翻译接口的 API 地址、密钥和模型。",
+          "选择识别语言和目标语言；需要配音时再选声音。",
+          "下载或上传视频，生成字幕，需要时再生成配音。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1958,11 +2348,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "项目": "最后更新",
-            "VideoLingo": "2026年12月17日"
+            "VideoLingo": "2026年12月31日"
           },
           {
             "项目": "许可证",
@@ -2007,12 +2397,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "官网 videolingo.io 另外提供有自己套餐的托管版本。本文介绍的是你自己运行的开源程序。"
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**文档给出的快速方案是 Windows 或 Linux 上的 NVIDIA 显卡，或 Apple Silicon Mac。**"
+        ],
+        "items": [
+          "**Apple Silicon：** 用 MLX 识别，需要 macOS 14 或更新版本。",
+          "**没有 NVIDIA 显卡：** CPU 识别可用但较慢，指南建议用 0.6B 模型。",
+          "**Intel Mac：** 使用 CPU 识别；默认情况下配音不保留原背景声。",
+          "**磁盘：** 默认的 1.7B 模型需要几 GB 语音模型。指南没有给出内存或显存数值。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "本地运行的部分",
         "content": [
-          "**语音识别是在本地运行的部分；翻译和大多数声音取决于你接入的服务。**",
-          "在 Windows 和 Linux 上，NVIDIA GPU 是文档中的快速方案；Apple Silicon 在 macOS 14 或更高版本上使用 MLX。仅用 CPU 也能运行但很慢，文档建议改用更小的 0.6B 模型。文档没有给出内存或显存数值。"
+          "**语音识别是在本地运行的部分；翻译和大多数声音取决于你接入的服务。**"
         ],
         "columns": [
           "步骤",
@@ -2029,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "步骤": "本地翻译模型",
-            "运行位置": "文档允许；此处未验证"
+            "运行位置": "允许使用本地兼容服务器"
           },
           {
             "步骤": "GPT-SoVITS 配音",
@@ -2045,11 +2447,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**只做字幕。** 翻译完成后即可停止并保留字幕文件，配音是可选项。",
+          "**使用自己的文稿。** 导入 SRT 文件让 VideoLingo 翻译。",
+          "**配音下保留原声。** 在配音设置中把“Original voice volume in dubbed video”设为 15%，然后选择“Remix and export video”（3.3.0）。",
+          "**脚本调用。** 用 `uv run start.py --api` 启动本地 HTTP API。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**哪些数据会离开你的电脑，取决于你选择的引擎。** PromptQuorum 没有检查网络流量。"
+          "**哪些数据会离开你的电脑，取决于你选择的引擎。**"
         ],
         "items": [
           "本地识别让音频留在你的电脑上；模型会在首次使用时从 Hugging Face 下载。",
@@ -2058,6 +2470,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "配音会把译文发给语音服务；文档称 Edge TTS 需要网络连接。",
           "README 列出的限制包括：背景噪声和多语言混杂的语音会影响识别，配音时间对齐不作保证，不同说话人不会分配不同声音。",
           "官网隐私政策针对的是托管服务，而非你自己运行的程序；其中称上传内容在 30 天后删除，并列出 Cloudflare 和 Together AI 为服务提供商。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**使用无法保持 JSON 格式的翻译模型。** 指南将其列为键错误的原因之一；请查看 `output/gpt_log/error.json`。",
+          "**失败后删除全部输出。** README 建议不要把它当作第一步；已保存的结果会被复用。",
+          "**选错识别语言。** 指南提醒部分内容可能被直接翻译输出；建议用“Auto”或仔细核对。",
+          "**CUDA 显存不足。** 在 `config.yaml` 中把 `whisper.qwen_model` 设为 `0.6b`。"
         ]
       },
       "vsAlternatives": {
@@ -2109,7 +2531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "能用 Ollama 吗？",
-            "a": "文档只说可以使用本地兼容 OpenAI 的服务器，且密钥栏不能为空。它没有点名任何服务器，并要求结构化 JSON 输出，所以 PromptQuorum 无法确认某个本地模型是否可用。"
+            "a": "可以使用本地兼容 OpenAI 的服务器，但文档没有点名任何一种。密钥栏不能为空，模型还必须返回结构化 JSON。"
           },
           {
             "q": "可以只翻译不配音吗？",
@@ -2126,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "VideoLingo 适合想在自己电脑上做语音识别、生成双语字幕并可选配音，同时能提供翻译接口的人。",
-          "需要留意：除非自己搭建本地服务器，翻译和大多数声音都走在线服务；模型下载体积大；安装靠脚本而不是带签名的安装程序；PromptQuorum 没有测试过翻译和配音的质量。"
+          "需要留意：除非自己搭建本地服务器，翻译和大多数声音都走在线服务；模型下载体积大；安装靠脚本而不是带签名的安装程序。"
         ]
       },
       "sources": {
@@ -2135,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub README](https://github.com/Huanshere/VideoLingo) — 功能、安装步骤、限制和许可证。",
           "[入门指南](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — 接口配置、识别和硬件。",
-          "[3.2.0 版本](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — 版本与发布说明。",
+          "[3.3.0 版本](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — 版本与发布说明。",
           "[官网](https://videolingo.io) — 托管服务。",
           "[隐私政策](https://videolingo.io/en/privacy) — 托管服务的数据处理。",
           "[服务条款](https://videolingo.io/en/terms) — 适用法律。"
@@ -2151,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2159,11 +2581,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-pt.webp",
-    "title": "Análise do VideoLingo: tradução de vídeo com reconhecimento de fala local",
-    "seoTitle": "VideoLingo: tradução de vídeo com fala local, análise",
+    "title": "VideoLingo Review: legendas bilíngues e dublagem em um só app",
+    "seoTitle": "VideoLingo Review: legendas bilíngues e dublagem",
     "intro": "O VideoLingo é uma ferramenta de código aberto que transforma um vídeo em legendas bilíngues e, se você quiser, em uma versão dublada. O reconhecimento de fala roda por padrão no seu computador; a tradução e a maioria das vozes de dublagem passam por serviços de IA que você escolhe. Esta análise cobre a instalação, quais etapas são locais, o que sai da sua máquina e o que comparar.",
-    "metaDescription": "O VideoLingo traduz vídeos com legendas bilíngues e dublagem opcional (Apache-2.0). Fala local, fluxo de dados, instalação e alternativas na análise.",
-    "twitterDescription": "Análise do VideoLingo: tradução de vídeo de código aberto com reconhecimento de fala local e serviços de IA à sua escolha. Fontes conferidas, sem teste prático.",
+    "metaDescription": "O VideoLingo cria legendas bilíngues e dublagem por IA a partir de um vídeo, com reconhecimento de fala no seu computador. Instalação, hardware e dados.",
+    "twitterDescription": "VideoLingo Review: um fluxo de código aberto do vídeo a legendas bilíngues e dublagem, com reconhecimento de fala no seu próprio computador.",
     "audience": "Criadores de vídeo e tradutores que querem legendas bilíngues ou dublagem e conseguem fazer uma instalação por script e conectar um serviço de IA.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2181,11 +2603,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O VideoLingo é um fluxo de código aberto que vai do vídeo a legendas bilíngues e dublagem opcional, com reconhecimento de fala local por padrão.** É um híbrido: a tradução precisa de um endpoint compatível com a OpenAI que você fornece, e a maioria das vozes são serviços online. Esta análise se baseia no repositório, na documentação e no site, não em testes práticos.",
+    "leadAnswerBlock": "**O VideoLingo leva um vídeo a legendas bilíngues, e opcionalmente a uma dublagem, em um único fluxo de código aberto com reconhecimento de fala no seu próprio computador.** A tradução usa um endpoint compatível com a OpenAI que você escolhe, e a versão 3.3.0 permite mudar quanto da voz original fica sob a dublagem sem gerar a fala de novo.",
     "quickAnswerTop": {
       "pt": {
         "question": "O VideoLingo roda totalmente local?",
-        "answer": "Não por padrão. O reconhecimento de fala é local, mas a tradução precisa de um endpoint compatível com a OpenAI. A documentação diz que um servidor compatível local também serve, sem citar nenhum; a PromptQuorum não verificou uma configuração local.",
+        "answer": "O reconhecimento de fala, sim. A tradução precisa de um endpoint compatível com a OpenAI: a documentação diz que um servidor compatível local também serve, sem citar nenhum. A dublagem é local com GPT-SoVITS; a maioria das outras vozes são serviços online.",
         "bullets": [
           "Licença Apache-2.0, uso gratuito; os serviços de IA que você conecta cobram direto de você.",
           "Roda no Windows, macOS e Linux; a interface abre no navegador.",
@@ -2204,6 +2626,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o VideoLingo",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2212,12 +2638,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "O que roda localmente",
         "anchor": "local-setup"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2259,8 +2697,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As etapas: baixar ou importar um vídeo, transcrever, dividir legendas, traduzir e, se quiser, dublar.",
           "O reconhecimento de fala usa Qwen3-ASR com Qwen3-ForcedAligner na sua máquina; ElevenLabs e MAI-Transcribe-2 são opções na nuvem.",
           "Vozes de dublagem: o GPT-SoVITS roda localmente; OpenAI, Fish Audio, SiliconFlow e Edge TTS são online.",
-          "A versão 3.2.0 foi lançada em 13 de novembro de 2026.",
+          "A versão 3.3.0 foi lançada em 27 de dezembro de 2026 e acrescenta uma remixagem do volume da voz original.",
           "Uma API HTTP local permite que scripts usem o mesmo fluxo."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o VideoLingo na prática. Esta análise se baseia no repositório, na documentação, nas notas de versão e no site do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2305,6 +2749,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Não há instalador assinado: as versões do GitHub não trazem arquivos anexados, e o caminho do Windows é um script dentro do ZIP do código-fonte. macOS e Linux exigem um terminal. A primeira execução precisa de internet e baixa vários GB de modelos de fala. O link de privacidade é o do site e cobre o serviço hospedado dele."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o VideoLingo",
+        "content": [
+          "**A ordem segue o guia de introdução.**"
+        ],
+        "numberedItems": [
+          "Com uma GPU NVIDIA, instale antes um driver compatível.",
+          "Windows: baixe \"Source code (zip)\" da versão mais recente, extraia e dê dois cliques em `OneKeyStart.bat`.",
+          "macOS e Linux: execute `git clone https://github.com/Huanshere/VideoLingo.git` e depois `uv run start.py` nessa pasta.",
+          "Na barra lateral, informe a URL da API, a chave e o modelo do seu endpoint de tradução.",
+          "Escolha o idioma de reconhecimento e o de destino, e uma voz se quiser dublagem.",
+          "Baixe ou envie um vídeo, gere as legendas e, se precisar, a dublagem."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2315,11 +2774,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "Atributo": "Última atualização",
-            "VideoLingo": "17 de dezembro de 2026"
+            "VideoLingo": "31 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2364,12 +2823,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O site videolingo.io também oferece uma versão hospedada com planos próprios. Esta análise trata do programa de código aberto que você mesmo executa."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O caminho rápido documentado é uma GPU NVIDIA no Windows ou Linux, ou um Mac com Apple Silicon.**"
+        ],
+        "items": [
+          "**Apple Silicon:** reconhecimento com MLX, macOS 14 ou mais recente.",
+          "**Sem GPU NVIDIA:** o reconhecimento na CPU funciona, mas é lento; o guia sugere o modelo 0.6B.",
+          "**Mac com Intel:** reconhecimento na CPU; por padrão a dublagem não mantém o som de fundo original.",
+          "**Disco:** vários GB de modelos de voz com o modelo 1.7B padrão. O guia não informa RAM nem VRAM."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "O que roda localmente",
         "content": [
-          "**O reconhecimento de fala é a parte local; a tradução e a maioria das vozes dependem dos serviços que você conectar.**",
-          "No Windows e no Linux, uma GPU NVIDIA é o caminho rápido documentado; o Apple Silicon usa MLX a partir do macOS 14. Só com CPU funciona, mas é lento, e a documentação sugere o modelo 0.6B, menor. Ela não informa valores de RAM nem de VRAM."
+          "**O reconhecimento de fala é a parte local; a tradução e a maioria das vozes dependem dos serviços que você conectar.**"
         ],
         "columns": [
           "Etapa",
@@ -2386,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Etapa": "Modelo de tradução local",
-            "Onde roda": "Permitido pela doc; não verificado aqui"
+            "Onde roda": "Um servidor local compatível é permitido"
           },
           {
             "Etapa": "Dublagem com GPT-SoVITS",
@@ -2402,11 +2873,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Só legendas.** Pare depois da tradução e guarde os arquivos; a dublagem é opcional.",
+          "**Sua própria transcrição.** Importe um arquivo SRT e deixe o VideoLingo traduzir.",
+          "**Ouvir o falante sob a dublagem.** Defina \"Original voice volume in dubbed video\" em 15% nas configurações de dublagem e escolha \"Remix and export video\" (3.3.0).",
+          "**Scripts.** Inicie a API HTTP local com `uv run start.py --api`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O que sai da sua máquina depende dos mecanismos que você escolher.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**O que sai da sua máquina depende dos mecanismos que você escolher.**"
         ],
         "items": [
           "O reconhecimento local mantém o áudio no seu computador; os modelos são baixados do Hugging Face no primeiro uso.",
@@ -2415,6 +2896,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A dublagem envia as linhas traduzidas ao serviço de voz; segundo a documentação, o Edge TTS precisa de acesso à rede.",
           "O README lista limites: ruído de fundo e fala com vários idiomas podem prejudicar o reconhecimento, o tempo da dublagem não é garantido e os falantes não recebem vozes separadas.",
           "A política de privacidade do site cobre o serviço hospedado, não o programa que você executa; ela diz que os envios são apagados após 30 dias e cita Cloudflare e Together AI como provedores."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Um modelo de tradução que não segue o formato JSON.** O guia aponta isso como causa de erros de chave; confira `output/gpt_log/error.json`.",
+          "**Apagar toda a saída depois de uma falha.** O README desaconselha isso como primeiro passo; resultados salvos são reaproveitados.",
+          "**Escolher o idioma de reconhecimento errado.** O guia avisa que trechos podem sair traduzidos; prefira \"Auto\" ou confira.",
+          "**Falta de memória CUDA.** Defina `whisper.qwen_model` como `0.6b` em `config.yaml`."
         ]
       },
       "vsAlternatives": {
@@ -2466,7 +2957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Funciona com o Ollama?",
-            "a": "A documentação diz apenas que um servidor local compatível com a OpenAI pode ser usado e que o campo da chave não pode ficar vazio. Ela não cita nenhum servidor e exige saída JSON estruturada; por isso a PromptQuorum não consegue confirmar que um modelo local específico funcione."
+            "a": "Um servidor local compatível com a OpenAI pode ser usado, mas a documentação não cita nenhum. O campo da chave não pode ficar vazio e o modelo precisa devolver JSON estruturado."
           },
           {
             "q": "Posso traduzir sem dublagem?",
@@ -2483,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O VideoLingo serve a quem quer legendas bilíngues, e opcionalmente dublagem, com reconhecimento de fala no próprio computador e consegue fornecer um endpoint de tradução.",
-          "As ressalvas: a tradução e a maioria das vozes são online, a menos que você monte servidores locais, os downloads de modelos são grandes, a instalação é um script e não um instalador assinado, e a PromptQuorum não testou a qualidade da tradução nem da dublagem."
+          "As ressalvas: a tradução e a maioria das vozes são online, a menos que você monte servidores locais, os downloads de modelos são grandes e a instalação roda um script, não um instalador assinado."
         ]
       },
       "sources": {
@@ -2492,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README do GitHub](https://github.com/Huanshere/VideoLingo) — recursos, instalação, limites e licença.",
           "[Guia de início](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — configuração do endpoint, reconhecimento e hardware.",
-          "[Versão 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — versão e notas da publicação.",
+          "[Versão 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — versão e notas da publicação.",
           "[Site](https://videolingo.io) — serviço hospedado.",
           "[Política de privacidade](https://videolingo.io/en/privacy) — tratamento de dados do serviço hospedado.",
           "[Termos de serviço](https://videolingo.io/en/terms) — lei aplicável."
@@ -2508,7 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2516,11 +3007,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-ar.webp",
-    "title": "مراجعة VideoLingo: ترجمة الفيديو بتعرّف محلي على الكلام",
-    "seoTitle": "مراجعة VideoLingo: ترجمة فيديو بتعرّف محلي على الكلام",
+    "title": "مراجعة VideoLingo: ترجمات ثنائية اللغة ودبلجة في تطبيق واحد",
+    "seoTitle": "مراجعة VideoLingo: ترجمات ثنائية ودبلجة للفيديو",
     "intro": "VideoLingo أداة مفتوحة المصدر تحوّل الفيديو إلى ترجمات نصية ثنائية اللغة، ويمكنها اختياريًا إنتاج نسخة مدبلجة. يعمل التعرف على الكلام افتراضيًا على جهازك، أما الترجمة ومعظم أصوات الدبلجة فتمرّ عبر خدمات ذكاء اصطناعي تختارها أنت. تتناول هذه المراجعة الإعداد، والخطوات التي تبقى محلية، والبيانات التي تغادر جهازك، وما يمكن مقارنته.",
-    "metaDescription": "VideoLingo أداة ترجمة فيديو بترخيص Apache-2.0 مع ترجمات ثنائية اللغة ودبلجة اختيارية. تعرّف محلي على الكلام، تدفق البيانات، الإعداد، والبدائل.",
-    "twitterDescription": "مراجعة VideoLingo: ترجمة فيديو مفتوحة المصدر بتعرّف محلي على الكلام وخدمات ذكاء اصطناعي من اختيارك. المصادر مراجعة، دون اختبار عملي.",
+    "metaDescription": "ينتج VideoLingo من الفيديو ترجمات ثنائية اللغة ودبلجة بالذكاء الاصطناعي، مع التعرف على الكلام على جهازك. الإعداد والعتاد وتدفق البيانات والبدائل.",
+    "twitterDescription": "مراجعة VideoLingo: مسار مفتوح المصدر من الفيديو إلى ترجمات ثنائية اللغة ودبلجة، مع التعرف على الكلام على جهازك.",
     "audience": "صنّاع الفيديو والمترجمون الذين يريدون ترجمات ثنائية اللغة أو دبلجة، ويستطيعون إعدادًا قائمًا على السكربت وربط خدمة ذكاء اصطناعي.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2538,11 +3029,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo مسار مفتوح المصدر يبدأ من الفيديو وينتهي بترجمات ثنائية اللغة ودبلجة اختيارية، ويعمل التعرف على الكلام فيه محليًا افتراضيًا.** هو حل هجين: تحتاج الترجمة إلى نقطة وصول متوافقة مع OpenAI توفّرها أنت، ومعظم الأصوات خدمات عبر الإنترنت. تستند هذه المراجعة إلى المستودع والوثائق والموقع، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يحوّل VideoLingo الفيديو إلى ترجمات ثنائية اللغة، ودبلجة اختيارية، في مسار واحد مفتوح المصدر يجري فيه التعرف على الكلام على جهازك.** تستخدم الترجمة نقطة وصول متوافقة مع OpenAI تختارها أنت، ويتيح الإصدار 3.3.0 تغيير مقدار الصوت الأصلي الباقي تحت الدبلجة دون توليد الكلام من جديد.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل VideoLingo محليًا بالكامل؟",
-        "answer": "ليس افتراضيًا. التعرف على الكلام محلي، لكن الترجمة تحتاج إلى نقطة وصول متوافقة مع OpenAI. تذكر الوثائق أنه يمكن استخدام خادم محلي متوافق دون تسمية خادم بعينه، ولم تتحقق PromptQuorum من إعداد محلي.",
+        "answer": "التعرف على الكلام يعمل محليًا. تحتاج الترجمة إلى نقطة وصول متوافقة مع OpenAI: تذكر الوثائق أنه يمكن استخدام خادم محلي متوافق دون تسمية خادم بعينه. الدبلجة محلية مع GPT-SoVITS، ومعظم الأصوات الأخرى خدمات عبر الإنترنت.",
         "bullets": [
           "ترخيص Apache-2.0 والاستخدام مجاني؛ تحاسبك خدمات الذكاء الاصطناعي المرتبطة مباشرة.",
           "يعمل على Windows وmacOS وLinux، وتُفتح الواجهة في المتصفح.",
@@ -2561,6 +3052,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد VideoLingo",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2569,12 +3064,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ما يعمل محليًا",
         "anchor": "local-setup"
       },
       {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2616,8 +3123,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الخطوات: تنزيل الفيديو أو استيراده، التفريغ النصي، تقسيم الترجمات، الترجمة، ثم الدبلجة اختياريًا.",
           "يستخدم التعرف على الكلام Qwen3-ASR مع Qwen3-ForcedAligner على جهازك؛ وخياران سحابيان هما ElevenLabs وMAI-Transcribe-2.",
           "أصوات الدبلجة: يعمل GPT-SoVITS محليًا، بينما OpenAI وFish Audio وSiliconFlow وEdge TTS عبر الإنترنت.",
-          "صدر الإصدار 3.2.0 في 13 نوفمبر 2026.",
+          "صدر الإصدار 3.3.0 في 27 ديسمبر 2026 ويضيف إعادة مزج لمستوى الصوت الأصلي.",
           "تتيح واجهة HTTP محلية للسكربتات استخدام المسار نفسه."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum برنامج VideoLingo عمليًا. تستند هذه المراجعة إلى مستودع المشروع ووثائقه وملاحظات إصداراته وموقعه."
+          }
         ]
       },
       "getIt": {
@@ -2662,6 +3175,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "لا يوجد مثبّت موقّع: لا تُرفق إصدارات GitHub أي ملفات، وطريق Windows سكربت داخل أرشيف الشيفرة المصدرية. يحتاج macOS وLinux إلى الطرفية. يتطلب التشغيل الأول اتصالًا بالإنترنت وينزّل عدة جيجابايت من نماذج الكلام. رابط الخصوصية يخص الموقع ويغطي خدمته المستضافة."
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد VideoLingo",
+        "content": [
+          "**يتبع الترتيب دليل البدء.**"
+        ],
+        "numberedItems": [
+          "مع بطاقة NVIDIA، ثبّت أولًا تعريفًا متوافقًا.",
+          "Windows: نزّل «Source code (zip)» من أحدث إصدار وفك الضغط ثم انقر مرتين على `OneKeyStart.bat`.",
+          "macOS وLinux: نفّذ `git clone https://github.com/Huanshere/VideoLingo.git` ثم `uv run start.py` داخل المجلد.",
+          "في الشريط الجانبي أدخل عنوان API والمفتاح والنموذج لنقطة وصول الترجمة.",
+          "اختر لغة التعرف واللغة الهدف، وصوتًا إن أردت الدبلجة.",
+          "نزّل فيديو أو ارفعه، وأنشئ الترجمات، ثم الدبلجة عند الحاجة."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "نظرة سريعة",
@@ -2672,11 +3200,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "البند": "آخر تحديث",
-            "VideoLingo": "17 ديسمبر 2026"
+            "VideoLingo": "31 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2721,12 +3249,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يقدّم الموقع videolingo.io أيضًا نسخة مستضافة بباقات خاصة بها. تتناول هذه المراجعة البرنامج المفتوح المصدر الذي تشغّله بنفسك."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**المسار السريع الموثّق هو بطاقة NVIDIA على Windows أو Linux، أو جهاز Mac بمعالج Apple Silicon.**"
+        ],
+        "items": [
+          "**Apple Silicon:** التعرف عبر MLX، بدءًا من macOS 14.",
+          "**دون بطاقة NVIDIA:** يعمل التعرف على المعالج لكنه بطيء، ويقترح الدليل نموذج 0.6B.",
+          "**Mac بمعالج Intel:** التعرف على المعالج، ولا تحتفظ الدبلجة افتراضيًا بالصوت الخلفي الأصلي.",
+          "**القرص:** عدة غيغابايت من نماذج الكلام مع النموذج الافتراضي 1.7B. لا يذكر الدليل أرقامًا للذاكرة أو ذاكرة البطاقة."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "ما يعمل محليًا",
         "content": [
-          "**التعرف على الكلام هو الجزء المحلي؛ أما الترجمة ومعظم الأصوات فتعتمد على الخدمات التي تربطها.**",
-          "على Windows وLinux تُعد بطاقة NVIDIA الطريق السريع الموثّق؛ ويستخدم Apple Silicon مكتبة MLX على macOS 14 أو أحدث. يعمل المعالج وحده لكن ببطء، وتقترح الوثائق النموذج الأصغر 0.6B. ولا تذكر أرقامًا للذاكرة أو VRAM."
+          "**التعرف على الكلام هو الجزء المحلي؛ أما الترجمة ومعظم الأصوات فتعتمد على الخدمات التي تربطها.**"
         ],
         "columns": [
           "الخطوة",
@@ -2743,7 +3283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخطوة": "نموذج ترجمة محلي",
-            "مكان التشغيل": "مسموح حسب الوثائق؛ لم نتحقق منه"
+            "مكان التشغيل": "يُسمح بخادم محلي متوافق"
           },
           {
             "الخطوة": "دبلجة GPT-SoVITS",
@@ -2759,11 +3299,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**الترجمات فقط.** توقف بعد الترجمة واحتفظ بالملفات، فالدبلجة اختيارية.",
+          "**نصك الخاص.** استورد ملف SRT ليترجمه VideoLingo.",
+          "**سماع المتحدث تحت الدبلجة.** اضبط «Original voice volume in dubbed video» على 15% في إعدادات الدبلجة ثم اختر «Remix and export video» (3.3.0).",
+          "**السكربتات.** شغّل واجهة HTTP المحلية بالأمر `uv run start.py --api`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**ما يغادر جهازك يعتمد على المحركات التي تختارها.** لم تفحص PromptQuorum حركة الشبكة."
+          "**ما يغادر جهازك يعتمد على المحركات التي تختارها.**"
         ],
         "items": [
           "يُبقي التعرف المحلي الصوت على جهازك؛ وتُنزَّل النماذج من Hugging Face عند أول استخدام.",
@@ -2772,6 +3322,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ترسل الدبلجة الأسطر المترجمة إلى خدمة الصوت؛ وتذكر الوثائق أن Edge TTS يحتاج إلى اتصال بالشبكة.",
           "يسرد الملف التمهيدي قيودًا: الضجيج الخلفي والكلام متعدد اللغات قد يضرّان بالتعرف، وتوقيت الدبلجة غير مضمون، ولا يُعطى كل متحدث صوتًا منفصلًا.",
           "تغطي سياسة خصوصية الموقع الخدمة المستضافة لا البرنامج الذي تشغّله؛ وتذكر أن المحتوى المرفوع يُحذف بعد 30 يومًا وتسمّي Cloudflare وTogether AI مزوّدين للخدمة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**نموذج ترجمة لا يلتزم بصيغة JSON.** يذكر الدليل أنه سبب لأخطاء المفاتيح؛ راجع `output/gpt_log/error.json`.",
+          "**حذف كل المخرجات بعد الفشل.** ينصح README بعدم جعله الخطوة الأولى، فالنتائج المحفوظة يعاد استخدامها.",
+          "**اختيار لغة تعرف خاطئة.** يحذر الدليل من أن بعض المقاطع قد تخرج مترجمة؛ استخدم «Auto» أو تحقق.",
+          "**نفاد ذاكرة CUDA.** اضبط `whisper.qwen_model` على `0.6b` في `config.yaml`."
         ]
       },
       "vsAlternatives": {
@@ -2823,7 +3383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل مع Ollama؟",
-            "a": "تقول الوثائق فقط إنه يمكن استخدام خادم محلي متوافق مع OpenAI وإن حقل المفتاح لا يجوز أن يكون فارغًا. لا تسمّي خادمًا بعينه وتشترط مخرجات JSON منظّمة، لذلك لا تستطيع PromptQuorum تأكيد عمل نموذج محلي محدد."
+            "a": "يمكن استخدام خادم محلي متوافق مع OpenAI، لكن الوثائق لا تسمّي خادمًا بعينه. لا يجوز أن يكون حقل المفتاح فارغًا، ويجب أن يعيد النموذج JSON منظّمًا."
           },
           {
             "q": "هل أستطيع الترجمة دون دبلجة؟",
@@ -2840,7 +3400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب VideoLingo من يريد ترجمات ثنائية اللغة، ودبلجة اختيارية، مع تعرّف على الكلام على جهازه، ويستطيع توفير نقطة وصول للترجمة.",
-          "التحفظات: الترجمة ومعظم الأصوات عبر الإنترنت ما لم تُعدّ خوادم محلية، وتنزيلات النماذج كبيرة، والإعداد سكربت لا مثبّتًا موقّعًا، ولم تختبر PromptQuorum جودة الترجمة ولا الدبلجة."
+          "التحفظات: الترجمة ومعظم الأصوات عبر الإنترنت ما لم تُعدّ خوادم محلية، وتنزيلات النماذج كبيرة، والإعداد يشغّل سكربت لا مثبّتًا موقّعًا."
         ]
       },
       "sources": {
@@ -2849,7 +3409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[ملف README على GitHub](https://github.com/Huanshere/VideoLingo) — الميزات وخطوات التثبيت والقيود والترخيص.",
           "[دليل البدء](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — إعداد نقطة الوصول والتعرف والعتاد.",
-          "[الإصدار 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — الإصدار وملاحظاته.",
+          "[الإصدار 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — الإصدار وملاحظاته.",
           "[الموقع](https://videolingo.io) — الخدمة المستضافة.",
           "[سياسة الخصوصية](https://videolingo.io/en/privacy) — معالجة بيانات الخدمة المستضافة.",
           "[شروط الخدمة](https://videolingo.io/en/terms) — القانون المطبّق."
@@ -2865,7 +3425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2873,11 +3433,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/videolingo-review-hero-ko.webp",
-    "title": "VideoLingo 리뷰: 로컬 음성 인식 기반 영상 번역",
-    "seoTitle": "VideoLingo 리뷰: 로컬 음성 인식 영상 번역",
+    "title": "VideoLingo 리뷰: 이중 언어 자막과 더빙을 앱 하나로",
+    "seoTitle": "VideoLingo 리뷰: 이중 언어 자막과 AI 더빙",
     "intro": "VideoLingo는 영상을 이중 언어 자막으로 만들고, 원하면 더빙 버전까지 만들어 주는 오픈소스 도구입니다. 음성 인식은 기본적으로 내 컴퓨터에서 실행되고, 번역과 대부분의 더빙 음성은 직접 고른 AI 서비스를 거칩니다. 이 리뷰는 설치, 로컬로 도는 단계, 외부로 나가는 데이터, 비교 대상을 다룹니다.",
-    "metaDescription": "VideoLingo는 이중 언어 자막과 선택형 더빙을 지원하는 Apache-2.0 영상 번역 도구입니다. 로컬 음성 인식, 데이터 흐름, 설치, 대안을 정리했습니다.",
-    "twitterDescription": "VideoLingo 리뷰: 로컬 음성 인식과 직접 고른 AI 서비스를 쓰는 오픈소스 영상 번역. 출처 확인 완료, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "VideoLingo는 영상에서 이중 언어 자막과 AI 더빙을 만들며, 음성 인식은 내 컴퓨터에서 실행됩니다. 설치 방법, 하드웨어, 데이터 흐름, 대안을 정리했습니다.",
+    "twitterDescription": "VideoLingo 리뷰: 영상에서 이중 언어 자막과 더빙까지 이어지는 오픈소스. 음성 인식은 내 컴퓨터에서 실행됩니다.",
     "audience": "이중 언어 자막이나 더빙을 만들고 싶고, 스크립트 방식 설치와 AI 서비스 연결이 가능한 영상 제작자와 번역가.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2895,11 +3455,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "qwen3-forcedaligner"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**VideoLingo는 영상에서 이중 언어 자막과 선택형 더빙까지 이어지는 오픈소스 파이프라인이며, 음성 인식은 기본적으로 로컬에서 실행됩니다.** 하이브리드 방식으로, 번역에는 직접 준비하는 OpenAI 호환 엔드포인트가 필요하고 대부분의 더빙 음성은 온라인 서비스입니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**VideoLingo는 영상에서 이중 언어 자막과 선택형 더빙까지 하나로 이어지는 오픈소스 파이프라인이며, 음성 인식은 내 컴퓨터에서 실행됩니다.** 번역에는 직접 고른 OpenAI 호환 엔드포인트를 쓰고, 3.3.0 버전에서는 음성을 다시 생성하지 않고 더빙 아래에 남길 원음의 크기를 바꿀 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "VideoLingo는 완전히 로컬에서 실행됩니까?",
-        "answer": "기본 설정에서는 그렇지 않습니다. 음성 인식은 로컬이지만 번역에는 OpenAI 호환 엔드포인트가 필요합니다. 문서는 로컬 호환 서버도 쓸 수 있다고만 하며 구체적인 서버는 밝히지 않았고, PromptQuorum은 로컬 구성을 확인하지 않았습니다.",
+        "answer": "음성 인식은 로컬에서 실행됩니다. 번역에는 OpenAI 호환 엔드포인트가 필요하며, 문서는 로컬 호환 서버도 쓸 수 있다고 하지만 특정 서버는 밝히지 않습니다. 더빙은 GPT-SoVITS를 쓰면 로컬이고, 다른 음성 대부분은 온라인 서비스입니다.",
         "bullets": [
           "Apache-2.0 라이선스로 무료입니다. 연결한 AI 서비스는 해당 업체가 직접 요금을 청구합니다.",
           "Windows, macOS, Linux에서 실행되며 화면은 브라우저에서 열립니다.",
@@ -2918,6 +3478,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "VideoLingo 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2926,12 +3490,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-videolingo"
       },
       {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "로컬로 실행되는 부분",
         "anchor": "local-setup"
       },
       {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2973,8 +3549,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "단계는 영상 다운로드 또는 가져오기, 받아쓰기, 자막 분할, 번역, 선택형 더빙입니다.",
           "음성 인식은 내 컴퓨터에서 Qwen3-ASR과 Qwen3-ForcedAligner를 쓰며, ElevenLabs와 MAI-Transcribe-2는 클라우드 옵션입니다.",
           "더빙 음성은 GPT-SoVITS가 로컬이고, OpenAI, Fish Audio, SiliconFlow, Edge TTS는 온라인입니다.",
-          "버전 3.2.0은 2026년 11월 13일에 공개되었습니다.",
+          "버전 3.3.0은 2026년 12월 27일에 공개되었고 원음 크기를 조절하는 리믹스 기능이 추가되었습니다.",
           "로컬 HTTP API로 스크립트에서 같은 파이프라인을 쓸 수 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 VideoLingo를 직접 테스트하지 않았습니다. 이 리뷰는 프로젝트 저장소, 문서, 릴리스 노트, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -3019,6 +3601,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "서명된 설치 프로그램은 없습니다. GitHub Releases에는 첨부 파일이 없고, Windows 방법은 소스 ZIP 안의 스크립트입니다. macOS와 Linux에서는 터미널이 필요합니다. 첫 실행에는 인터넷 연결이 필요하며 수 GB의 음성 모델을 내려받습니다. 개인정보 처리방침 링크는 웹사이트의 것으로, 호스팅 서비스에 적용됩니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "VideoLingo 설치 방법",
+        "content": [
+          "**순서는 공식 시작 가이드를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "NVIDIA GPU를 쓴다면 먼저 호환 드라이버를 설치합니다.",
+          "Windows: 최신 릴리스에서 \"Source code (zip)\"를 받아 압축을 풀고 `OneKeyStart.bat`을 더블클릭합니다.",
+          "macOS와 Linux: `git clone https://github.com/Huanshere/VideoLingo.git` 후 해당 폴더에서 `uv run start.py`를 실행합니다.",
+          "사이드바에 번역 엔드포인트의 API URL, 키, 모델을 입력합니다.",
+          "인식 언어와 대상 언어를 고르고, 더빙하려면 음성도 고릅니다.",
+          "영상을 내려받거나 올려 자막을 만들고, 필요하면 더빙합니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -3029,11 +3626,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "VideoLingo": "3.2.0"
+            "VideoLingo": "3.3.0"
           },
           {
             "항목": "최근 업데이트",
-            "VideoLingo": "2026년 12월 17일"
+            "VideoLingo": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -3078,12 +3675,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "웹사이트 videolingo.io에는 자체 요금제가 있는 호스팅 버전도 있습니다. 이 리뷰는 직접 실행하는 오픈소스 프로그램을 다룹니다."
         ]
       },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**문서상 빠른 구성은 Windows나 Linux의 NVIDIA GPU, 또는 Apple Silicon Mac입니다.**"
+        ],
+        "items": [
+          "**Apple Silicon:** MLX로 인식하며 macOS 14 이상이 필요합니다.",
+          "**NVIDIA GPU가 없는 경우:** CPU 인식은 되지만 느리며, 가이드는 0.6B 모델을 권합니다.",
+          "**Intel Mac:** CPU로 인식하며, 기본 설정에서는 더빙에 원래 배경음이 남지 않습니다.",
+          "**디스크:** 기본 1.7B 모델은 수 GB의 음성 모델이 필요합니다. RAM이나 VRAM 수치는 제시하지 않습니다."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "로컬로 실행되는 부분",
         "content": [
-          "**로컬로 도는 것은 음성 인식이며, 번역과 대부분의 음성은 연결한 서비스에 달려 있습니다.**",
-          "Windows와 Linux에서는 NVIDIA GPU가 문서화된 빠른 방법이고, Apple Silicon은 macOS 14 이상에서 MLX를 사용합니다. CPU만으로도 실행되지만 느리며, 문서는 더 작은 0.6B 모델을 권합니다. RAM이나 VRAM 수치는 밝히지 않았습니다."
+          "**로컬로 도는 것은 음성 인식이며, 번역과 대부분의 음성은 연결한 서비스에 달려 있습니다.**"
         ],
         "columns": [
           "단계",
@@ -3100,7 +3709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "단계": "로컬 번역 모델",
-            "실행 위치": "문서상 가능, 여기서는 미확인"
+            "실행 위치": "로컬 호환 서버 사용 가능"
           },
           {
             "단계": "GPT-SoVITS 더빙",
@@ -3116,11 +3725,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**자막만 만들기.** 번역에서 멈추고 자막 파일을 보관합니다. 더빙은 선택 사항입니다.",
+          "**내 대본 사용.** SRT 파일을 가져와 번역합니다.",
+          "**더빙 아래 원음 남기기.** 더빙 설정에서 \"Original voice volume in dubbed video\"를 15%로 하고 \"Remix and export video\"를 선택합니다(3.3.0).",
+          "**스크립트.** `uv run start.py --api`로 로컬 HTTP API를 실행합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**내 컴퓨터 밖으로 나가는 데이터는 선택한 엔진에 따라 달라집니다.** PromptQuorum은 네트워크 트래픽을 살펴보지 않았습니다."
+          "**내 컴퓨터 밖으로 나가는 데이터는 선택한 엔진에 따라 달라집니다.**"
         ],
         "items": [
           "로컬 인식은 오디오를 내 컴퓨터에 두며, 모델은 처음 사용할 때 Hugging Face에서 내려받습니다.",
@@ -3129,6 +3748,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "더빙은 번역한 문장을 음성 서비스로 보내며, 문서에 따르면 Edge TTS는 네트워크 연결이 필요합니다.",
           "README가 밝힌 한계는 배경 소음과 여러 언어가 섞인 음성이 인식에 영향을 줄 수 있다는 점, 더빙 타이밍이 보장되지 않는다는 점, 화자마다 다른 목소리가 배정되지 않는다는 점입니다.",
           "웹사이트의 개인정보 처리방침은 호스팅 서비스에 적용되며 직접 실행하는 프로그램에는 적용되지 않습니다. 업로드는 30일 후 삭제되며 Cloudflare와 Together AI를 서비스 제공업체로 든다고 밝힙니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**JSON 형식을 지키지 못하는 번역 모델.** 가이드는 키 오류의 원인으로 꼽습니다. `output/gpt_log/error.json`을 확인하세요.",
+          "**실패 후 출력 전체 삭제.** README는 첫 조치로 삼지 말라고 권합니다. 저장된 결과는 재사용됩니다.",
+          "**인식 언어를 잘못 선택.** 가이드는 일부가 번역된 채 나올 수 있다고 경고합니다. \"Auto\"를 쓰거나 다시 확인하세요.",
+          "**CUDA 메모리 부족.** `config.yaml`에서 `whisper.qwen_model`을 `0.6b`로 설정합니다."
         ]
       },
       "vsAlternatives": {
@@ -3180,7 +3809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ollama를 쓸 수 있습니까?",
-            "a": "문서는 로컬 OpenAI 호환 서버를 쓸 수 있고 키 입력란을 비워 둘 수 없다고만 말합니다. 구체적인 서버를 밝히지 않았고 구조화된 JSON 출력이 필요하므로, 특정 로컬 모델이 동작하는지는 PromptQuorum이 확인할 수 없습니다."
+            "a": "로컬 OpenAI 호환 서버를 쓸 수 있지만 문서는 특정 서버를 밝히지 않습니다. 키 입력란은 비워 둘 수 없고 모델은 구조화된 JSON을 반환해야 합니다."
           },
           {
             "q": "더빙 없이 번역만 할 수 있습니까?",
@@ -3197,7 +3826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "VideoLingo는 내 컴퓨터에서 음성 인식을 하고, 이중 언어 자막과 필요하면 더빙까지 만들고 싶으며, 번역용 엔드포인트를 준비할 수 있는 사람에게 맞습니다.",
-          "유의할 점은 로컬 서버를 직접 구축하지 않으면 번역과 대부분의 음성이 온라인이라는 것, 모델 다운로드 용량이 크다는 것, 설치가 서명된 설치 프로그램이 아닌 스크립트 방식이라는 것, 번역과 더빙 품질을 PromptQuorum이 테스트하지 않았다는 것입니다."
+          "유의할 점은 로컬 서버를 직접 구축하지 않으면 번역과 대부분의 음성이 온라인이라는 것, 모델 다운로드 용량이 크다는 것, 설치가 서명된 설치 프로그램이 아닌 스크립트 방식이라는 것입니다."
         ]
       },
       "sources": {
@@ -3206,7 +3835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub README](https://github.com/Huanshere/VideoLingo) — 기능, 설치 방법, 한계, 라이선스.",
           "[시작 가이드](https://github.com/Huanshere/VideoLingo/blob/main/docs/pages/docs/start.en-US.md) — 엔드포인트 설정, 인식, 하드웨어.",
-          "[릴리스 3.2.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0) — 버전과 릴리스 노트.",
+          "[릴리스 3.3.0](https://github.com/Huanshere/VideoLingo/releases/tag/v3.3.0) — 버전과 릴리스 노트.",
           "[웹사이트](https://videolingo.io) — 호스팅 서비스.",
           "[개인정보 처리방침](https://videolingo.io/en/privacy) — 호스팅 서비스의 데이터 처리.",
           "[이용약관](https://videolingo.io/en/terms) — 준거법."
@@ -3221,5 +3850,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

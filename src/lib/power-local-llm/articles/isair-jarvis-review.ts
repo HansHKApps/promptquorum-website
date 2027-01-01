@@ -8,25 +8,25 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "originalSource": "https://barissencan.com/jarvis/",
+    "originalSource": "https://ilyssa-software.github.io/jarvis/",
     "nugget": {
-      "angle": "no dictation on macOS 26",
-      "fact": "Jarvis dictation is unavailable on macOS 26 and later.",
-      "sourceUrl": "https://github.com/isair/jarvis/issues/172",
-      "readDate": "2026-12-25"
+      "angle": "joins a conversation when named",
+      "fact": "Address Jarvis by name anywhere in a sentence; it joins the conversation using a temporary local transcript of nearby speech.",
+      "sourceUrl": "https://github.com/isair/jarvis#readme",
+      "readDate": "2027-01-01"
     },
-    "title": "Jarvis by isair Review: No Dictation on macOS 26",
-    "seoTitle": "Jarvis by isair Review: No Dictation on macOS 26",
-    "intro": "Jarvis by Baris Sencan (GitHub user isair) is a voice and text assistant for macOS, Windows and Linux that runs speech recognition, a language model and speech output on hardware you control. It is free for non-commercial use. The latest release is 2.10.1 of 20 December 2026. PromptQuorum has read the [official site](https://barissencan.com/jarvis/), repository and licence but has not installed or tested Jarvis. Many unrelated products share the name; this page is about isair/jarvis only.",
-    "metaDescription": "Jarvis by isair reviewed: a local voice assistant for macOS, Windows and Linux. Dictation limits, non-commercial licence, unsigned builds and data.",
-    "twitterDescription": "Jarvis by isair is a local voice assistant. Its dictation feature does not work on macOS 26 or later.",
+    "title": "Jarvis by isair Review: A Local Voice Assistant That Joins In",
+    "seoTitle": "Jarvis by isair Review: Local Voice AI That Joins In",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/) by Baris Sencan (GitHub user isair) is a voice and text assistant for macOS, Windows and Linux that runs speech recognition, a language model and speech output on hardware you control. It is free for non-commercial use. The latest release is 2.10.1 of 20 December 2026. Many unrelated products share the name; this page is about isair/jarvis only.",
+    "metaDescription": "Jarvis by isair is a local voice assistant you can name mid-sentence, with memory on your computer. Setup, models, licence and limits for each system.",
+    "twitterDescription": "Jarvis by isair review: a local voice assistant you can name mid-sentence, with memory stored on your own computer.",
     "audience": "People who want a local voice assistant on a desktop computer and need to know its platform limits and licence first.",
     "readTime": "5 min read",
     "educationalLevel": "Beginner",
@@ -53,11 +53,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Jarvis by isair is a desktop voice assistant that can keep speech, chat model and memory on your own computer.** **Its hold-to-dictate feature is unavailable on macOS 26 and later.**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/) is a local voice assistant that can join a conversation: say its name anywhere in a sentence and it answers using what was just said.** **Speech recognition, chat model and memory can run on your own computer.**",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Jarvis work on the newest macOS?",
-        "answer": "The assistant is offered for macOS, but the project states that dictation into other apps is unavailable on macOS 26 and later.",
+        "question": "What is special about Jarvis by isair?",
+        "answer": "You can address it by name in the middle of a conversation, and it uses a short temporary transcript of nearby speech to answer in context.",
         "bullets": [
           "Free for personal and other non-commercial use; commercial use needs a separate licence.",
           "Downloads for macOS (Apple Silicon and Intel), Windows x64 and Linux x64.",
@@ -85,16 +85,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Jarvis",
+        "anchor": "setup"
+      },
+      {
         "label": "Features the Sources Describe",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
         "label": "Requirements and Limits",
         "anchor": "requirements"
       },
       {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Data Flow and Privacy",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Competitors and Alternatives",
@@ -141,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on the official site, repository and licence, read on 25 December 2026. PromptQuorum has not installed, run or benchmarked Jarvis."
+            "text": "PromptQuorum has not hands-on tested Jarvis. This review rests on the official site, repository and licence."
           }
         ]
       },
@@ -194,20 +210,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Website",
-            "Details": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "Details": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "Item": "Privacy page",
-            "Details": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "Details": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "Release 2.10.1 of 20 December 2026. A setup wizard helps you pick speech and chat models and a model server."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Jarvis",
+        "content": [
+          "**The steps follow the README.**"
+        ],
+        "numberedItems": [
+          "Download the archive for your system from GitHub Releases and extract it.",
+          "macOS: move the app to Applications, then right-click and choose Open. Windows: run Jarvis.exe. Linux: run ./Jarvis/Jarvis.",
+          "In the setup wizard, choose Ollama or an OpenAI-compatible server such as LM Studio, plus a speech recognition model.",
+          "Allow microphone access and wait for the first model downloads.",
+          "When it reports that it is listening, say “Jarvis, help me think through my day.”"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Features the Sources Describe",
         "content": [
-          "**These functions come from the project’s own pages; none has been tested here.**"
+          "**These functions come from the project’s own pages.**"
         ],
         "items": [
           "**Voice and text chat** that share one conversation; text replies are silent.",
@@ -215,6 +245,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Dictation** into other apps with a hotkey, where supported.",
           "**MCP servers** for browser automation, smart-home control and other tools.",
           "**Spoken stop commands** and an optional “shhh” sound to interrupt a reply."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Ask into a discussion.** “Jarvis, what do you think?” draws on the recent talk.",
+          "**Recall.** Ask about past conversations and browse them in the Memory Viewer.",
+          "**Type instead.** Right-click the face and open Chat; text replies are silent.",
+          "**Add tools.** Connect MCP servers, for example for browser automation or smart-home control."
         ]
       },
       "requirements": {
@@ -230,18 +270,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Model downloads need a connection once; web search and weather need it while in use."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "items": [
+          "**Smaller hardware:** `qwen3.5:0.8b`",
+          "**Constrained memory:** `gemma4:e2b`",
+          "**Default:** `gemma4:e4b`",
+          "**Larger local setup:** `qwen3.8:27b`",
+          "**Speech:** Whisper in multilingual mode by default, and Piper voices; the default voice is British English ([configuration guide](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "**The project says speech recognition, models, speech output and memory can all run on your computer, and no cloud AI service is required.** A model endpoint you set elsewhere receives the requests sent to it; see the [privacy page](https://barissencan.com/jarvis/privacy/).",
+          "**The project says speech recognition, models, speech output and memory can all run on your computer, and no cloud AI service is required.** A model endpoint you set elsewhere receives the requests sent to it; see the [privacy page](https://ilyssa-software.github.io/jarvis/privacy/).",
           "The README states that sensitive information is redacted before it reaches model context or the saved diary, and that web tools, MCP integrations, model downloads and update checks can use the network. Its settings for reducing network access are not a firewall."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "These are the project’s declarations. PromptQuorum has not inspected network traffic or tested the redaction."
+            "text": "The redaction and network settings are the project’s own description; check them yourself before relying on them with sensitive material."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Choosing a headset’s playback device.** Select its microphone profile in Settings.",
+          "**Keeping a Whisper model that does not fit.** If memory runs out, close apps or pick a smaller one and restart.",
+          "**Treating “web search off” as a firewall.** Update checks and other tools can still use the network.",
+          "**Using it at work on the free terms.** Commercial use needs a separate licence."
         ]
       },
       "vsAlternatives": {
@@ -280,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Open-source personal assistant framework"
           }
         ],
-        "note": "Check each project’s current licence and requirements; none was tested against Jarvis."
+        "note": "Check each project’s current licence and requirements."
       },
       "faq": {
         "id": "faq",
@@ -301,6 +362,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Can I use my own model server?",
             "a": "Yes. Setup connects Ollama or an OpenAI-compatible server you already run, such as LM Studio, oMLX or llama.cpp."
+          },
+          {
+            "q": "Is Jarvis free?",
+            "a": "Yes for personal, educational, research and other non-commercial use. Commercial use needs a separate licence from the copyright holder."
           }
         ]
       },
@@ -313,10 +378,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Jarvis website](https://barissencan.com/jarvis/), [privacy page](https://barissencan.com/jarvis/privacy/) and [setup page](https://barissencan.com/jarvis/getting-started/), read 25 December 2026.",
-          "[README](https://github.com/isair/jarvis) and [release 2.10.1](https://github.com/isair/jarvis/releases), read 25 December 2026.",
-          "[Licence](https://github.com/isair/jarvis/blob/main/LICENSE), read 25 December 2026.",
-          "Project issues [172](https://github.com/isair/jarvis/issues/172) and [1308](https://github.com/isair/jarvis/issues/1308), read 25 December 2026."
+          "[Jarvis website](https://ilyssa-software.github.io/jarvis/), [privacy page](https://ilyssa-software.github.io/jarvis/privacy/) and [setup page](https://ilyssa-software.github.io/jarvis/getting-started/), read 1 January 2027.",
+          "[README](https://github.com/isair/jarvis) and [release 2.10.1](https://github.com/isair/jarvis/releases), read 1 January 2027.",
+          "[Licence](https://github.com/isair/jarvis/blob/main/LICENSE), read 1 January 2027.",
+          "Project issues [172](https://github.com/isair/jarvis/issues/172) and [1308](https://github.com/isair/jarvis/issues/1308), read 1 January 2027."
         ]
       },
       "relatedReading": {
@@ -333,13 +398,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Jarvis by isair Review: No Dictation on macOS 26",
-      "description": "Jarvis by isair reviewed: a local voice assistant for macOS, Windows and Linux. Dictation limits, non-commercial licence, unsigned builds and data.",
+      "headline": "Jarvis by isair Review: A Local Voice Assistant That Joins In",
+      "description": "Jarvis by isair is a local voice assistant you can name mid-sentence, with memory on your computer. Setup, models, licence and limits for each system.",
       "url": "https://www.promptquorum.com/power-local-llm/isair-jarvis-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -399,18 +486,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis von isair Review: kein Diktat unter macOS 26",
-    "seoTitle": "Jarvis von isair Review: kein Diktat unter macOS 26",
-    "intro": "Jarvis von Baris Sencan (GitHub-Name isair) ist ein Sprach- und Textassistent für macOS, Windows und Linux, der Spracherkennung, Sprachmodell und Sprachausgabe auf Ihrer eigenen Hardware ausführt. Für nicht kommerzielle Nutzung ist er kostenlos. Das neueste Release ist 2.10.1 vom 20. Dezember 2026. PromptQuorum hat [offizielle Website](https://barissencan.com/jarvis/), Repository und Lizenz gelesen, Jarvis aber weder installiert noch getestet. Viele fremde Produkte heißen ebenso; diese Seite behandelt nur isair/jarvis.",
-    "metaDescription": "Jarvis von isair im Überblick: lokaler Sprachassistent für macOS, Windows und Linux. Diktatgrenzen, nicht kommerzielle Lizenz, Builds und Datenfluss.",
-    "twitterDescription": "Jarvis von isair ist ein lokaler Sprachassistent. Die Diktierfunktion läuft unter macOS 26 und neuer nicht.",
+    "title": "Jarvis by isair Review: lokaler Sprachassistent, der mitredet",
+    "seoTitle": "Jarvis by isair Review: lokale Sprach-KI, die mitredet",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/) von Baris Sencan (GitHub-Nutzer isair) ist ein Sprach- und Textassistent für macOS, Windows und Linux, der Spracherkennung, Sprachmodell und Sprachausgabe auf Ihrer Hardware ausführt. Für nicht kommerzielle Nutzung ist er kostenlos. Die neueste Version ist 2.10.1 vom 20. Dezember 2026. Viele unabhängige Produkte tragen denselben Namen; diese Seite behandelt nur isair/jarvis.",
+    "metaDescription": "Jarvis by isair ist ein lokaler Sprachassistent, den Sie mitten im Satz ansprechen, mit Gedächtnis auf Ihrem Rechner. Einrichtung, Modelle, Lizenz.",
+    "twitterDescription": "Jarvis by isair Review: lokaler Sprachassistent, den Sie mitten im Satz ansprechen, mit Gedächtnis auf dem eigenen Rechner.",
     "audience": "Für alle, die einen lokalen Sprachassistenten am Rechner wollen und vorab Plattformgrenzen und Lizenz kennen müssen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -437,11 +524,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Jarvis von isair ist ein Desktop-Sprachassistent, der Sprache, Chatmodell und Gedächtnis auf Ihrem Rechner halten kann.** **Das Diktieren per Tastendruck ist unter macOS 26 und neuer nicht verfügbar.**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/) ist ein lokaler Sprachassistent, der sich ins Gespräch einklinkt: Nennen Sie seinen Namen irgendwo im Satz, und er antwortet mit Bezug auf das eben Gesagte.** **Spracherkennung, Chatmodell und Gedächtnis können auf Ihrem Rechner laufen.**",
     "quickAnswerTop": {
       "de": {
-        "question": "Funktioniert Jarvis auf dem neuesten macOS?",
-        "answer": "Der Assistent wird für macOS angeboten, laut Projekt ist das Diktieren in andere Apps ab macOS 26 jedoch nicht verfügbar.",
+        "question": "Was ist das Besondere an Jarvis by isair?",
+        "answer": "Sie können ihn mitten im Gespräch beim Namen ansprechen; er nutzt eine kurze, temporäre Mitschrift der Umgebung, um passend zu antworten.",
         "bullets": [
           "Kostenlos für private und andere nicht kommerzielle Nutzung; kommerziell ist eine eigene Lizenz nötig.",
           "Downloads für macOS (Apple Silicon und Intel), Windows x64 und Linux x64.",
@@ -469,16 +556,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Jarvis einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Funktionen laut den Quellen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
         "label": "Voraussetzungen und Grenzen",
         "anchor": "requirements"
       },
       {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Datenfluss und Datenschutz",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Konkurrenten und Alternativen",
@@ -525,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage sind offizielle Website, Repository und Lizenz, gelesen am 25. Dezember 2026. PromptQuorum hat Jarvis weder installiert noch ausgeführt oder gemessen."
+            "text": "PromptQuorum hat Jarvis nicht selbst getestet. Diese Rezension stützt sich auf Website, Repository und Lizenz."
           }
         ]
       },
@@ -578,20 +681,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Website",
-            "Details": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "Details": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "Punkt": "Datenschutzseite",
-            "Details": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "Details": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "Release 2.10.1 vom 20. Dezember 2026. Ein Assistent hilft bei der Wahl von Sprach- und Chatmodell und Modellserver."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Jarvis einrichten",
+        "content": [
+          "**Die Schritte folgen der README.**"
+        ],
+        "numberedItems": [
+          "Das Archiv für Ihr System von GitHub Releases laden und entpacken.",
+          "macOS: die App nach „Programme“ verschieben, rechtsklicken und „Öffnen“ wählen. Windows: Jarvis.exe starten. Linux: ./Jarvis/Jarvis starten.",
+          "Im Einrichtungsassistenten Ollama oder einen OpenAI-kompatiblen Server wie LM Studio sowie ein Spracherkennungsmodell wählen.",
+          "Mikrofonzugriff erlauben und die ersten Modell-Downloads abwarten.",
+          "Meldet Jarvis, dass er zuhört, sagen Sie „Jarvis, help me think through my day.“"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Funktionen laut den Quellen",
         "content": [
-          "**Diese Funktionen stammen von den Seiten des Projekts; keine wurde hier getestet.**"
+          "**Diese Funktionen stammen aus den Seiten des Projekts.**"
         ],
         "items": [
           "**Sprach- und Textchat** in einer gemeinsamen Unterhaltung; Textantworten bleiben stumm.",
@@ -599,6 +716,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Diktieren** in andere Apps per Hotkey, soweit unterstützt.",
           "**MCP-Server** für Browsersteuerung, Smart Home und weitere Werkzeuge.",
           "**Gesprochene Stopp-Befehle** und ein optionales „Pst“-Geräusch zum Unterbrechen."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**In eine Runde fragen.** „Jarvis, what do you think?“ bezieht das vorherige Gespräch ein.",
+          "**Erinnern.** Nach früheren Gesprächen fragen und sie im Memory Viewer ansehen.",
+          "**Lieber tippen.** Rechtsklick auf das Gesicht und „Chat“ öffnen; Textantworten sind stumm.",
+          "**Werkzeuge ergänzen.** MCP-Server anbinden, etwa für Browser-Automation oder Smart Home."
         ]
       },
       "requirements": {
@@ -614,18 +741,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelle brauchen einmal eine Verbindung; Websuche und Wetter brauchen sie bei der Nutzung."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "items": [
+          "**Kleinere Hardware:** `qwen3.5:0.8b`",
+          "**Knapper Speicher:** `gemma4:e2b`",
+          "**Standard:** `gemma4:e4b`",
+          "**Größeres lokales System:** `qwen3.8:27b`",
+          "**Sprache:** Whisper läuft standardmäßig mehrsprachig, die Ausgabe nutzt Piper-Stimmen; voreingestellt ist eine britisch-englische Stimme ([Konfiguration](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "**Laut Projekt können Spracherkennung, Modelle, Sprachausgabe und Gedächtnis komplett auf Ihrem Rechner laufen, ein Cloud-KI-Dienst ist nicht nötig.** Ein anderswo eingestellter Modell-Endpunkt erhält die dorthin gesendeten Anfragen; siehe [Datenschutzseite](https://barissencan.com/jarvis/privacy/).",
+          "**Laut Projekt können Spracherkennung, Modelle, Sprachausgabe und Gedächtnis komplett auf Ihrem Rechner laufen, ein Cloud-KI-Dienst ist nicht nötig.** Ein anderswo eingestellter Modell-Endpunkt erhält die dorthin gesendeten Anfragen; siehe [Datenschutzseite](https://ilyssa-software.github.io/jarvis/privacy/).",
           "Laut README werden sensible Angaben vor Modellkontext und Tagebuch geschwärzt, und Webwerkzeuge, MCP-Anbindungen, Modelldownloads und Update-Prüfungen können das Netz nutzen. Die Einstellungen zur Netzbegrenzung sind keine Firewall."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Angaben des Projekts. PromptQuorum hat weder den Netzwerkverkehr untersucht noch die Schwärzung getestet."
+            "text": "Schwärzung und Netzwerkeinstellungen sind Angaben des Projekts; prüfen Sie sie selbst, bevor Sie sensible Inhalte anvertrauen."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Wiedergabegerät des Headsets wählen.** In den Einstellungen dessen Mikrofonprofil auswählen.",
+          "**Zu großes Whisper-Modell behalten.** Bei Speichermangel Programme schließen oder ein kleineres wählen und neu starten.",
+          "**„Websuche aus“ als Firewall verstehen.** Update-Prüfungen und andere Werkzeuge können das Netz weiter nutzen.",
+          "**Im Beruf zu den Gratisbedingungen nutzen.** Kommerzielle Nutzung braucht eine eigene Lizenz."
         ]
       },
       "vsAlternatives": {
@@ -664,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Open-Source-Framework für persönliche Assistenten"
           }
         ],
-        "note": "Prüfen Sie Lizenz und Voraussetzungen jedes Projekts; keines wurde gegen Jarvis getestet."
+        "note": "Aktuelle Lizenz und Anforderungen jedes Projekts prüfen."
       },
       "faq": {
         "id": "faq",
@@ -685,6 +833,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kann ich meinen eigenen Modellserver nutzen?",
             "a": "Ja. Die Einrichtung verbindet Ollama oder einen vorhandenen OpenAI-kompatiblen Server wie LM Studio, oMLX oder llama.cpp."
+          },
+          {
+            "q": "Ist Jarvis kostenlos?",
+            "a": "Ja, für private, Bildungs-, Forschungs- und andere nicht kommerzielle Nutzung. Für kommerzielle Nutzung ist eine eigene Lizenz des Rechteinhabers nötig."
           }
         ]
       },
@@ -697,10 +849,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Jarvis-Website](https://barissencan.com/jarvis/), [Datenschutzseite](https://barissencan.com/jarvis/privacy/) und [Einrichtungsseite](https://barissencan.com/jarvis/getting-started/), gelesen am 25. Dezember 2026.",
-          "[README](https://github.com/isair/jarvis) und [Release 2.10.1](https://github.com/isair/jarvis/releases), gelesen am 25. Dezember 2026.",
-          "[Lizenz](https://github.com/isair/jarvis/blob/main/LICENSE), gelesen am 25. Dezember 2026.",
-          "Projekt-Issues [172](https://github.com/isair/jarvis/issues/172) und [1308](https://github.com/isair/jarvis/issues/1308), gelesen am 25. Dezember 2026."
+          "[Jarvis-Website](https://ilyssa-software.github.io/jarvis/), [Datenschutzseite](https://ilyssa-software.github.io/jarvis/privacy/) und [Einrichtungsseite](https://ilyssa-software.github.io/jarvis/getting-started/), gelesen am 1. Januar 2027.",
+          "[README](https://github.com/isair/jarvis) und [Release 2.10.1](https://github.com/isair/jarvis/releases), gelesen am 1. Januar 2027.",
+          "[Lizenz](https://github.com/isair/jarvis/blob/main/LICENSE), gelesen am 1. Januar 2027.",
+          "Projekt-Issues [172](https://github.com/isair/jarvis/issues/172) und [1308](https://github.com/isair/jarvis/issues/1308), gelesen am 1. Januar 2027."
         ]
       },
       "relatedReading": {
@@ -713,20 +865,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Verzeichnis für lokale LLM-Software](/de/directory) — alle lokalen KI-Werkzeuge im Überblick."
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis d’isair Review : pas de dictée sous macOS 26",
-    "seoTitle": "Jarvis d’isair Review : pas de dictée sous macOS 26",
-    "intro": "Jarvis, de Baris Sencan (compte GitHub isair), est un assistant vocal et textuel pour macOS, Windows et Linux qui exécute la reconnaissance vocale, le modèle de langage et la synthèse sur votre propre matériel. Il est gratuit pour un usage non commercial. La dernière version est la 2.10.1 du 20 décembre 2026. PromptQuorum a lu le [site officiel](https://barissencan.com/jarvis/), le dépôt et la licence, sans installer ni tester Jarvis. De nombreux produits sans lien portent ce nom ; cette page concerne uniquement isair/jarvis.",
-    "metaDescription": "Avis Jarvis d’isair : assistant vocal local pour macOS, Windows et Linux. Limites de la dictée, licence non commerciale, builds et données traitées.",
-    "twitterDescription": "Jarvis d’isair est un assistant vocal local. Sa dictée ne fonctionne pas sous macOS 26 et versions suivantes.",
+    "title": "Jarvis by isair Review : un assistant vocal local qui participe",
+    "seoTitle": "Jarvis by isair : l’IA vocale locale qui participe",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/) de Baris Sencan (utilisateur GitHub isair) est un assistant vocal et textuel pour macOS, Windows et Linux qui exécute reconnaissance vocale, modèle de langage et synthèse vocale sur votre matériel. Il est gratuit en usage non commercial. La dernière version est la 2.10.1 du 20 décembre 2026. De nombreux produits sans lien portent ce nom ; cette page ne traite que d’isair/jarvis.",
+    "metaDescription": "Jarvis by isair est un assistant vocal local qu’on interpelle au milieu d’une phrase, avec mémoire sur votre ordinateur. Installation, modèles, licence.",
+    "twitterDescription": "Jarvis by isair Review : un assistant vocal local à interpeller au milieu d’une phrase, avec mémoire sur votre ordinateur.",
     "audience": "Pour ceux qui veulent un assistant vocal local sur ordinateur et doivent connaître d’abord les limites de plateforme et la licence.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",
@@ -753,11 +906,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Jarvis d’isair est un assistant vocal de bureau capable de garder la voix, le modèle et la mémoire sur votre ordinateur.** **Sa dictée par raccourci n’est pas disponible sous macOS 26 et versions suivantes.**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/) est un assistant vocal local capable de rejoindre une conversation : dites son nom n’importe où dans une phrase et il répond en tenant compte de ce qui vient d’être dit.** **Reconnaissance vocale, modèle de discussion et mémoire peuvent tourner sur votre ordinateur.**",
     "quickAnswerTop": {
       "fr": {
-        "question": "Jarvis fonctionne-t-il sous le dernier macOS ?",
-        "answer": "L’assistant est proposé pour macOS, mais le projet indique que la dictée dans d’autres applications n’est pas disponible à partir de macOS 26.",
+        "question": "Qu’a de particulier Jarvis by isair ?",
+        "answer": "On peut l’appeler par son nom en pleine conversation ; il s’appuie sur une courte transcription temporaire des paroles proches pour répondre en contexte.",
         "bullets": [
           "Gratuit pour un usage personnel et non commercial ; l’usage commercial exige une licence à part.",
           "Téléchargements pour macOS (Apple Silicon et Intel), Windows x64 et Linux x64.",
@@ -785,16 +938,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Jarvis",
+        "anchor": "setup"
+      },
+      {
         "label": "Fonctions décrites par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
       },
       {
         "label": "Configuration requise et limites",
         "anchor": "requirements"
       },
       {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
         "label": "Flux de données et confidentialité",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Concurrents et alternatives",
@@ -841,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Revue fondée sur le site officiel, le dépôt et la licence, lus le 25 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré Jarvis."
+            "text": "PromptQuorum n’a pas testé Jarvis en pratique. Cet article s’appuie sur le site officiel, le dépôt et la licence."
           }
         ]
       },
@@ -894,20 +1063,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Site",
-            "Détails": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "Détails": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "Élément": "Confidentialité",
-            "Détails": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "Détails": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "Version 2.10.1 du 20 décembre 2026. Un assistant de configuration aide à choisir les modèles vocaux, de chat et le serveur."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Jarvis",
+        "content": [
+          "**Les étapes suivent le README.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’archive de votre système sur GitHub Releases et décompressez-la.",
+          "macOS : placez l’application dans Applications, clic droit puis Ouvrir. Windows : lancez Jarvis.exe. Linux : lancez ./Jarvis/Jarvis.",
+          "Dans l’assistant, choisissez Ollama ou un serveur compatible OpenAI tel que LM Studio, puis un modèle de reconnaissance vocale.",
+          "Autorisez le micro et attendez les premiers téléchargements de modèles.",
+          "Quand il signale qu’il écoute, dites « Jarvis, help me think through my day. »"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Fonctions décrites par les sources",
         "content": [
-          "**Ces fonctions viennent des pages du projet ; aucune n’a été testée ici.**"
+          "**Ces fonctions viennent des pages du projet.**"
         ],
         "items": [
           "**Chat vocal et texte** dans une même conversation ; les réponses écrites sont silencieuses.",
@@ -915,6 +1098,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Dictée** dans d’autres applications par raccourci, là où elle est prise en charge.",
           "**Serveurs MCP** pour l’automatisation du navigateur, la maison connectée et d’autres outils.",
           "**Commandes d’arrêt vocales** et un « chut » optionnel pour couper la réponse."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Le solliciter dans une discussion.** « Jarvis, what do you think? » tient compte des échanges récents.",
+          "**Se souvenir.** Interrogez-le sur d’anciennes conversations et consultez-les dans le Memory Viewer.",
+          "**Écrire.** Clic droit sur le visage puis Chat ; les réponses écrites sont muettes.",
+          "**Ajouter des outils.** Branchez des serveurs MCP, par exemple pour le navigateur ou la domotique."
         ]
       },
       "requirements": {
@@ -930,18 +1123,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les modèles demandent une connexion une fois ; recherche web et météo pendant l’usage."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "items": [
+          "**Petit matériel:** `qwen3.5:0.8b`",
+          "**Mémoire limitée:** `gemma4:e2b`",
+          "**Par défaut:** `gemma4:e4b`",
+          "**Grosse configuration locale:** `qwen3.8:27b`",
+          "**Voix :** Whisper est multilingue par défaut et la synthèse utilise des voix Piper ; la voix par défaut est en anglais britannique ([configuration](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "**Selon le projet, reconnaissance vocale, modèles, synthèse et mémoire peuvent tous tourner sur votre ordinateur, sans service d’IA cloud.** Un point d’accès de modèle configuré ailleurs reçoit les requêtes qui lui sont envoyées ; voir la [page de confidentialité](https://barissencan.com/jarvis/privacy/).",
+          "**Selon le projet, reconnaissance vocale, modèles, synthèse et mémoire peuvent tous tourner sur votre ordinateur, sans service d’IA cloud.** Un point d’accès de modèle configuré ailleurs reçoit les requêtes qui lui sont envoyées ; voir la [page de confidentialité](https://ilyssa-software.github.io/jarvis/privacy/).",
           "Le README indique que les informations sensibles sont masquées avant le contexte du modèle et le journal, et que les outils web, intégrations MCP, téléchargements et vérifications de mise à jour peuvent utiliser le réseau. Ses réglages de restriction ne remplacent pas un pare-feu."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont les déclarations du projet. PromptQuorum n’a ni inspecté le trafic ni testé le masquage."
+            "text": "Le masquage et les réglages réseau sont décrits par le projet ; vérifiez-les avant de lui confier des contenus sensibles."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Choisir la sortie audio du casque.** Sélectionnez son profil micro dans les réglages.",
+          "**Garder un modèle Whisper trop lourd.** En cas de manque de mémoire, fermez des applications ou choisissez plus petit, puis relancez.",
+          "**Prendre la coupure web pour un pare-feu.** Les vérifications de mise à jour et d’autres outils peuvent encore utiliser le réseau.",
+          "**L’utiliser au travail avec la licence gratuite.** Un usage commercial exige une licence distincte."
         ]
       },
       "vsAlternatives": {
@@ -980,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Framework open source d’assistant personnel"
           }
         ],
-        "note": "Vérifiez licence et prérequis de chaque projet ; aucun n’a été comparé par test à Jarvis."
+        "note": "Vérifiez la licence et les prérequis actuels de chaque projet."
       },
       "faq": {
         "id": "faq",
@@ -1001,6 +1215,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Puis-je utiliser mon propre serveur de modèles ?",
             "a": "Oui. La configuration relie Ollama ou un serveur compatible OpenAI déjà en service, comme LM Studio, oMLX ou llama.cpp."
+          },
+          {
+            "q": "Jarvis est-il gratuit ?",
+            "a": "Oui pour un usage personnel, éducatif, de recherche ou autre non commercial. Un usage commercial exige une licence distincte du détenteur des droits."
           }
         ]
       },
@@ -1013,10 +1231,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site Jarvis](https://barissencan.com/jarvis/), [page de confidentialité](https://barissencan.com/jarvis/privacy/) et [page d’installation](https://barissencan.com/jarvis/getting-started/), lus le 25 décembre 2026.",
-          "[README](https://github.com/isair/jarvis) et [version 2.10.1](https://github.com/isair/jarvis/releases), lus le 25 décembre 2026.",
-          "[Licence](https://github.com/isair/jarvis/blob/main/LICENSE), lue le 25 décembre 2026.",
-          "Tickets [172](https://github.com/isair/jarvis/issues/172) et [1308](https://github.com/isair/jarvis/issues/1308), lus le 25 décembre 2026."
+          "[Site Jarvis](https://ilyssa-software.github.io/jarvis/), [page de confidentialité](https://ilyssa-software.github.io/jarvis/privacy/) et [page d’installation](https://ilyssa-software.github.io/jarvis/getting-started/), lus le 1er janvier 2027.",
+          "[README](https://github.com/isair/jarvis) et [version 2.10.1](https://github.com/isair/jarvis/releases), lus le 1er janvier 2027.",
+          "[Licence](https://github.com/isair/jarvis/blob/main/LICENSE), lue le 1er janvier 2027.",
+          "Tickets [172](https://github.com/isair/jarvis/issues/172) et [1308](https://github.com/isair/jarvis/issues/1308), lus le 1er janvier 2027."
         ]
       },
       "relatedReading": {
@@ -1029,20 +1247,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Annuaire des logiciels LLM locaux](/fr/directory) — tous les outils d’IA locale."
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis de isair: sin dictado en macOS 26 o posterior",
-    "seoTitle": "Jarvis de isair: sin dictado en macOS 26 o posterior",
-    "intro": "Jarvis, de Baris Sencan (usuario isair en GitHub), es un asistente de voz y texto para macOS, Windows y Linux que ejecuta el reconocimiento de voz, el modelo de lenguaje y la voz sintética en tu propio hardware. Es gratis para uso no comercial. La última versión es la 2.10.1 del 20 de diciembre de 2026. PromptQuorum ha leído la [web oficial](https://barissencan.com/jarvis/), el repositorio y la licencia, pero no ha instalado ni probado Jarvis. Muchos productos ajenos se llaman igual; esta página trata solo de isair/jarvis.",
-    "metaDescription": "Reseña de Jarvis de isair: asistente de voz local para macOS, Windows y Linux. Límites del dictado, licencia no comercial, instaladores y datos.",
-    "twitterDescription": "Jarvis de isair es un asistente de voz local. Su dictado no funciona en macOS 26 ni en versiones posteriores.",
+    "title": "Jarvis by isair Review: asistente de voz local que participa",
+    "seoTitle": "Jarvis by isair: IA de voz local que se une a la charla",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/), de Baris Sencan (usuario isair en GitHub), es un asistente de voz y texto para macOS, Windows y Linux que ejecuta el reconocimiento de voz, el modelo de lenguaje y la salida de voz en tu hardware. Es gratis para uso no comercial. La última versión es la 2.10.1 del 20 de diciembre de 2026. Muchos productos sin relación comparten el nombre; esta página trata solo de isair/jarvis.",
+    "metaDescription": "Jarvis by isair es un asistente de voz local al que puedes nombrar a media frase, con memoria en tu equipo. Instalación, modelos, licencia y límites.",
+    "twitterDescription": "Jarvis by isair Review: un asistente de voz local al que nombras a media frase, con memoria en tu propio equipo.",
     "audience": "Para quienes quieren un asistente de voz local en el ordenador y necesitan conocer antes los límites de plataforma y la licencia.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Beginner",
@@ -1069,11 +1288,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**Jarvis de isair es un asistente de voz de escritorio que puede mantener la voz, el modelo y la memoria en tu equipo.** **Su dictado con atajo no está disponible en macOS 26 ni en versiones posteriores.**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/) es un asistente de voz local que puede unirse a una conversación: di su nombre en cualquier punto de una frase y responde teniendo en cuenta lo que se acaba de decir.** **El reconocimiento de voz, el modelo y la memoria pueden ejecutarse en tu equipo.**",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Funciona Jarvis en el macOS más reciente?",
-        "answer": "El asistente se ofrece para macOS, pero el proyecto indica que el dictado en otras apps no está disponible desde macOS 26.",
+        "question": "¿Qué tiene de especial Jarvis by isair?",
+        "answer": "Puedes llamarlo por su nombre en mitad de una conversación; usa una breve transcripción temporal del habla cercana para contestar en contexto.",
         "bullets": [
           "Gratis para uso personal y no comercial; el uso comercial requiere otra licencia.",
           "Descargas para macOS (Apple Silicon e Intel), Windows x64 y Linux x64.",
@@ -1101,16 +1320,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Jarvis",
+        "anchor": "setup"
+      },
+      {
         "label": "Funciones descritas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Requisitos y límites",
         "anchor": "requirements"
       },
       {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
         "label": "Flujo de datos y privacidad",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Competidores y alternativas",
@@ -1157,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Reseña basada en la web oficial, el repositorio y la licencia, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido Jarvis."
+            "text": "PromptQuorum no ha probado Jarvis en la práctica. Este análisis se basa en el sitio oficial, el repositorio y la licencia."
           }
         ]
       },
@@ -1210,20 +1445,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Web",
-            "Detalles": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "Detalles": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "Elemento": "Privacidad",
-            "Detalles": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "Detalles": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "Versión 2.10.1 del 20 de diciembre de 2026. Un asistente ayuda a elegir los modelos de voz y chat y el servidor."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Jarvis",
+        "content": [
+          "**Los pasos siguen el README.**"
+        ],
+        "numberedItems": [
+          "Descarga el archivo para tu sistema desde GitHub Releases y descomprímelo.",
+          "macOS: mueve la app a Aplicaciones, clic derecho y Abrir. Windows: ejecuta Jarvis.exe. Linux: ejecuta ./Jarvis/Jarvis.",
+          "En el asistente elige Ollama o un servidor compatible con OpenAI, como LM Studio, y un modelo de reconocimiento de voz.",
+          "Permite el micrófono y espera las primeras descargas de modelos.",
+          "Cuando indique que está escuchando, di «Jarvis, help me think through my day»."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Funciones descritas por las fuentes",
         "content": [
-          "**Estas funciones proceden de las páginas del proyecto; ninguna se ha probado aquí.**"
+          "**Estas funciones proceden de las páginas del proyecto.**"
         ],
         "items": [
           "**Chat por voz y texto** en una misma conversación; las respuestas escritas son silenciosas.",
@@ -1231,6 +1480,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Dictado** en otras apps con atajo, donde se admite.",
           "**Servidores MCP** para automatizar el navegador, la domótica y otras herramientas.",
           "**Órdenes habladas de parada** y un «chist» opcional para interrumpir."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Preguntar en un debate.** «Jarvis, what do you think?» tiene en cuenta lo hablado.",
+          "**Recordar.** Pregunta por conversaciones pasadas y revísalas en el Memory Viewer.",
+          "**Escribir.** Clic derecho en la cara y abre Chat; las respuestas de texto son silenciosas.",
+          "**Añadir herramientas.** Conecta servidores MCP, por ejemplo para el navegador o la domótica."
         ]
       },
       "requirements": {
@@ -1246,18 +1505,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Los modelos necesitan conexión una vez; la búsqueda web y el tiempo, mientras se usan."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "items": [
+          "**Equipo modesto:** `qwen3.5:0.8b`",
+          "**Memoria limitada:** `gemma4:e2b`",
+          "**Por defecto:** `gemma4:e4b`",
+          "**Equipo local grande:** `qwen3.8:27b`",
+          "**Voz:** Whisper es multilingüe por defecto y la salida usa voces Piper; la voz predeterminada es inglés británico ([configuración](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "**Según el proyecto, el reconocimiento de voz, los modelos, la síntesis y la memoria pueden ejecutarse en tu equipo sin ningún servicio de IA en la nube.** Un punto de acceso configurado fuera recibe las peticiones que se le envían; consulta la [página de privacidad](https://barissencan.com/jarvis/privacy/).",
+          "**Según el proyecto, el reconocimiento de voz, los modelos, la síntesis y la memoria pueden ejecutarse en tu equipo sin ningún servicio de IA en la nube.** Un punto de acceso configurado fuera recibe las peticiones que se le envían; consulta la [página de privacidad](https://ilyssa-software.github.io/jarvis/privacy/).",
           "El README indica que los datos sensibles se ocultan antes del contexto del modelo y del diario, y que las herramientas web, las integraciones MCP, las descargas y las comprobaciones de actualización pueden usar la red. Sus ajustes para limitarla no son un cortafuegos."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del proyecto. PromptQuorum no ha inspeccionado el tráfico ni probado la ocultación."
+            "text": "La ocultación de datos y los ajustes de red son descripciones del proyecto; compruébalos antes de confiarle material sensible."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Elegir la salida del auricular.** Selecciona su perfil de micrófono en los ajustes.",
+          "**Mantener un modelo Whisper demasiado grande.** Si falta memoria, cierra apps o elige uno menor y reinicia.",
+          "**Tomar «sin búsqueda web» como cortafuegos.** Las comprobaciones de actualizaciones y otras herramientas pueden seguir usando la red.",
+          "**Usarlo en el trabajo con la licencia gratuita.** El uso comercial requiere otra licencia."
         ]
       },
       "vsAlternatives": {
@@ -1296,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Framework de asistente personal de código abierto"
           }
         ],
-        "note": "Comprueba la licencia y los requisitos de cada proyecto; ninguno se ha probado frente a Jarvis."
+        "note": "Comprueba la licencia y los requisitos actuales de cada proyecto."
       },
       "faq": {
         "id": "faq",
@@ -1317,6 +1597,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Puedo usar mi propio servidor de modelos?",
             "a": "Sí. La configuración conecta Ollama o un servidor compatible con OpenAI que ya tengas, como LM Studio, oMLX o llama.cpp."
+          },
+          {
+            "q": "¿Jarvis es gratis?",
+            "a": "Sí para uso personal, educativo, de investigación u otro no comercial. El uso comercial requiere una licencia aparte del titular de los derechos."
           }
         ]
       },
@@ -1329,10 +1613,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Web de Jarvis](https://barissencan.com/jarvis/), [página de privacidad](https://barissencan.com/jarvis/privacy/) y [página de instalación](https://barissencan.com/jarvis/getting-started/), leídas el 25 de diciembre de 2026.",
-          "[README](https://github.com/isair/jarvis) y [versión 2.10.1](https://github.com/isair/jarvis/releases), leídos el 25 de diciembre de 2026.",
-          "[Licencia](https://github.com/isair/jarvis/blob/main/LICENSE), leída el 25 de diciembre de 2026.",
-          "Issues [172](https://github.com/isair/jarvis/issues/172) y [1308](https://github.com/isair/jarvis/issues/1308), leídas el 25 de diciembre de 2026."
+          "[Web de Jarvis](https://ilyssa-software.github.io/jarvis/), [página de privacidad](https://ilyssa-software.github.io/jarvis/privacy/) y [página de instalación](https://ilyssa-software.github.io/jarvis/getting-started/), leídas el 1 de enero de 2027.",
+          "[README](https://github.com/isair/jarvis) y [versión 2.10.1](https://github.com/isair/jarvis/releases), leídos el 1 de enero de 2027.",
+          "[Licencia](https://github.com/isair/jarvis/blob/main/LICENSE), leída el 1 de enero de 2027.",
+          "Issues [172](https://github.com/isair/jarvis/issues/172) y [1308](https://github.com/isair/jarvis/issues/1308), leídas el 1 de enero de 2027."
         ]
       },
       "relatedReading": {
@@ -1345,20 +1629,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Directorio de software de LLM locales](/es/directory) — todas las herramientas de IA local."
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis da isair Review: sem ditado a partir do macOS 26",
-    "seoTitle": "Jarvis da isair Review: sem ditado a partir do macOS 26",
-    "intro": "O Jarvis, de Baris Sencan (usuário isair no GitHub), é um assistente de voz e texto para macOS, Windows e Linux que roda reconhecimento de fala, modelo de linguagem e voz sintética no seu próprio hardware. É grátis para uso não comercial. A versão mais recente é a 2.10.1, de 20 de dezembro de 2026. A PromptQuorum leu o [site oficial](https://barissencan.com/jarvis/), o repositório e a licença, mas não instalou nem testou o Jarvis. Muitos produtos sem relação têm o mesmo nome; esta página trata só de isair/jarvis.",
-    "metaDescription": "Análise do Jarvis da isair: assistente de voz local para macOS, Windows e Linux. Limites do ditado, licença não comercial, instaladores e dados.",
-    "twitterDescription": "O Jarvis da isair é um assistente de voz local. O ditado não funciona no macOS 26 nem em versões mais novas.",
+    "title": "Jarvis by isair Review: assistente de voz local que participa",
+    "seoTitle": "Jarvis by isair: IA de voz local que entra na conversa",
+    "intro": "O [Jarvis](https://ilyssa-software.github.io/jarvis/), de Baris Sencan (usuário isair no GitHub), é um assistente de voz e texto para macOS, Windows e Linux que executa reconhecimento de fala, modelo de linguagem e saída de voz no seu hardware. É grátis para uso não comercial. A versão mais recente é a 2.10.1, de 20 de dezembro de 2026. Muitos produtos sem relação usam o mesmo nome; esta página trata apenas de isair/jarvis.",
+    "metaDescription": "O Jarvis by isair é um assistente de voz local que você chama no meio da frase, com memória no seu computador. Instalação, modelos, licença e limites.",
+    "twitterDescription": "Jarvis by isair Review: um assistente de voz local que você chama no meio da frase, com memória no próprio computador.",
     "audience": "Para quem quer um assistente de voz local no computador e precisa conhecer antes os limites de plataforma e a licença.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Beginner",
@@ -1385,11 +1670,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**O Jarvis da isair é um assistente de voz para desktop que pode manter a fala, o modelo e a memória no seu computador.** **O ditado por atalho não está disponível no macOS 26 nem em versões mais novas.**",
+    "leadAnswerBlock": "**O [Jarvis by isair](https://ilyssa-software.github.io/jarvis/) é um assistente de voz local que pode entrar na conversa: diga o nome em qualquer ponto da frase e ele responde considerando o que acabou de ser dito.** **Reconhecimento de fala, modelo e memória podem rodar no seu computador.**",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Jarvis funciona no macOS mais recente?",
-        "answer": "O assistente é oferecido para macOS, mas o projeto informa que o ditado em outros apps não está disponível a partir do macOS 26.",
+        "question": "O que o Jarvis by isair tem de especial?",
+        "answer": "Você pode chamá-lo pelo nome no meio de uma conversa; ele usa uma transcrição curta e temporária da fala próxima para responder no contexto.",
         "bullets": [
           "Grátis para uso pessoal e não comercial; uso comercial exige outra licença.",
           "Downloads para macOS (Apple Silicon e Intel), Windows x64 e Linux x64.",
@@ -1417,16 +1702,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Jarvis",
+        "anchor": "setup"
+      },
+      {
         "label": "Recursos descritos pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Requisitos e limites",
         "anchor": "requirements"
       },
       {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fluxo de dados e privacidade",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -1473,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Análise baseada no site oficial, no repositório e na licença, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o Jarvis."
+            "text": "A PromptQuorum não testou o Jarvis na prática. Esta análise se baseia no site oficial, no repositório e na licença."
           }
         ]
       },
@@ -1526,20 +1827,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Site",
-            "Detalhes": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "Detalhes": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "Item": "Privacidade",
-            "Detalhes": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "Detalhes": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "Versão 2.10.1, de 20 de dezembro de 2026. Um assistente ajuda a escolher os modelos de voz e chat e o servidor."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Jarvis",
+        "content": [
+          "**Os passos seguem o README.**"
+        ],
+        "numberedItems": [
+          "Baixe o pacote do seu sistema no GitHub Releases e extraia.",
+          "macOS: mova o app para Aplicativos, clique com o botão direito e Abrir. Windows: execute Jarvis.exe. Linux: execute ./Jarvis/Jarvis.",
+          "No assistente, escolha Ollama ou um servidor compatível com a OpenAI, como o LM Studio, e um modelo de reconhecimento de fala.",
+          "Permita o microfone e aguarde os primeiros downloads de modelos.",
+          "Quando ele avisar que está ouvindo, diga \"Jarvis, help me think through my day\"."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Recursos descritos pelas fontes",
         "content": [
-          "**Esses recursos vêm das páginas do projeto; nenhum foi testado aqui.**"
+          "**Estas funções vêm das páginas do projeto.**"
         ],
         "items": [
           "**Chat por voz e texto** na mesma conversa; respostas escritas são silenciosas.",
@@ -1547,6 +1862,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Ditado** em outros apps com atalho, onde houver suporte.",
           "**Servidores MCP** para automação do navegador, casa inteligente e outras ferramentas.",
           "**Comandos de parada falados** e um “psiu” opcional para interromper."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Perguntar numa discussão.** \"Jarvis, what do you think?\" considera a conversa recente.",
+          "**Relembrar.** Pergunte sobre conversas passadas e veja-as no Memory Viewer.",
+          "**Digitar.** Clique com o botão direito no rosto e abra o Chat; respostas em texto são silenciosas.",
+          "**Adicionar ferramentas.** Conecte servidores MCP, por exemplo para navegador ou casa inteligente."
         ]
       },
       "requirements": {
@@ -1562,18 +1887,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Os modelos precisam de conexão uma vez; busca na web e previsão do tempo, durante o uso."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "items": [
+          "**Hardware menor:** `qwen3.5:0.8b`",
+          "**Memória limitada:** `gemma4:e2b`",
+          "**Padrão:** `gemma4:e4b`",
+          "**Máquina local maior:** `qwen3.8:27b`",
+          "**Voz:** o Whisper é multilíngue por padrão e a saída usa vozes Piper; a voz padrão é em inglês britânico ([configuração](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "**Segundo o projeto, reconhecimento de fala, modelos, síntese e memória podem rodar no seu computador sem serviço de IA na nuvem.** Um endpoint de modelo configurado fora recebe as solicitações enviadas a ele; veja a [página de privacidade](https://barissencan.com/jarvis/privacy/).",
+          "**Segundo o projeto, reconhecimento de fala, modelos, síntese e memória podem rodar no seu computador sem serviço de IA na nuvem.** Um endpoint de modelo configurado fora recebe as solicitações enviadas a ele; veja a [página de privacidade](https://ilyssa-software.github.io/jarvis/privacy/).",
           "O README informa que dados sensíveis são ocultados antes do contexto do modelo e do diário, e que ferramentas web, integrações MCP, downloads e verificações de atualização podem usar a rede. Os ajustes para reduzir o acesso não são um firewall."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações do projeto. A PromptQuorum não inspecionou o tráfego nem testou a ocultação."
+            "text": "A ocultação de dados e as configurações de rede são descrições do projeto; confira antes de confiar material sensível."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Escolher a saída do fone.** Selecione o perfil de microfone nas configurações.",
+          "**Manter um modelo Whisper grande demais.** Se faltar memória, feche apps ou escolha um menor e reinicie.",
+          "**Tratar \"sem busca na web\" como firewall.** Checagens de atualização e outras ferramentas ainda podem usar a rede.",
+          "**Usar no trabalho com a licença gratuita.** Uso comercial exige outra licença."
         ]
       },
       "vsAlternatives": {
@@ -1612,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Framework de assistente pessoal de código aberto"
           }
         ],
-        "note": "Confira licença e requisitos de cada projeto; nenhum foi testado contra o Jarvis."
+        "note": "Confira a licença e os requisitos atuais de cada projeto."
       },
       "faq": {
         "id": "faq",
@@ -1633,6 +1979,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Posso usar meu próprio servidor de modelos?",
             "a": "Sim. A configuração conecta o Ollama ou um servidor compatível com OpenAI que você já tenha, como LM Studio, oMLX ou llama.cpp."
+          },
+          {
+            "q": "O Jarvis é grátis?",
+            "a": "Sim para uso pessoal, educacional, de pesquisa ou outro não comercial. Uso comercial exige uma licença separada do titular dos direitos."
           }
         ]
       },
@@ -1645,10 +1995,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Jarvis](https://barissencan.com/jarvis/), [página de privacidade](https://barissencan.com/jarvis/privacy/) e [página de instalação](https://barissencan.com/jarvis/getting-started/), lidos em 25 de dezembro de 2026.",
-          "[README](https://github.com/isair/jarvis) e [versão 2.10.1](https://github.com/isair/jarvis/releases), lidos em 25 de dezembro de 2026.",
-          "[Licença](https://github.com/isair/jarvis/blob/main/LICENSE), lida em 25 de dezembro de 2026.",
-          "Issues [172](https://github.com/isair/jarvis/issues/172) e [1308](https://github.com/isair/jarvis/issues/1308), lidas em 25 de dezembro de 2026."
+          "[Site do Jarvis](https://ilyssa-software.github.io/jarvis/), [página de privacidade](https://ilyssa-software.github.io/jarvis/privacy/) e [página de instalação](https://ilyssa-software.github.io/jarvis/getting-started/), lidos em 1º de janeiro de 2027.",
+          "[README](https://github.com/isair/jarvis) e [versão 2.10.1](https://github.com/isair/jarvis/releases), lidos em 1º de janeiro de 2027.",
+          "[Licença](https://github.com/isair/jarvis/blob/main/LICENSE), lida em 1º de janeiro de 2027.",
+          "Issues [172](https://github.com/isair/jarvis/issues/172) e [1308](https://github.com/isair/jarvis/issues/1308), lidas em 1º de janeiro de 2027."
         ]
       },
       "relatedReading": {
@@ -1661,20 +2011,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Diretório de software de LLM local](/pt/directory) — todas as ferramentas de IA local."
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis（isair）Review：macOS 26は口述不可",
-    "seoTitle": "Jarvis（isair）Review：macOS 26は口述不可",
-    "intro": "Jarvisは、Baris Sencan氏（GitHub名isair）によるmacOS・Windows・Linux向けの音声・テキストアシスタントで、音声認識、言語モデル、音声合成を自分のハードウェアで実行します。非商用利用は無料です。最新版は2026年12月20日の2.10.1です。PromptQuorumは[公式サイト](https://barissencan.com/jarvis/)、リポジトリ、ライセンスを読みましたが、インストールや試用はしていません。同名の無関係な製品が多くありますが、本ページはisair/jarvisだけを扱います。",
-    "metaDescription": "isair版Jarvisのレビュー。macOS・Windows・Linux向けのローカル音声アシスタントです。口述の制限、非商用ライセンス、配布ビルド、データの扱いを解説します。",
-    "twitterDescription": "isair版Jarvisはローカル音声アシスタントです。口述機能はmacOS 26以降では使えません。",
+    "title": "Jarvis by isairレビュー：会話に加わるローカル音声アシスタント",
+    "seoTitle": "Jarvis by isairレビュー：会話に加わる音声AI",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/)はBaris Sencan氏（GitHubユーザー名isair）が作る、macOS・Windows・Linux向けの音声とテキストのアシスタントです。音声認識、言語モデル、音声合成を自分の機器で実行します。非商用は無料です。最新版は2026年12月20日の2.10.1です。同名の無関係な製品が多数ありますが、本ページはisair/jarvisだけを扱います。",
+    "metaDescription": "Jarvis by isairは、文の途中で名前を呼ぶと会話に加わるローカル音声アシスタントです。記憶は手元に保存。導入手順、モデル、ライセンス、制限を紹介。",
+    "twitterDescription": "Jarvis by isairレビュー：文の途中で呼びかけられ、記憶を手元に保存するローカル音声アシスタント。",
     "audience": "パソコンでローカル音声アシスタントを使いたく、対応環境の制限とライセンスを先に知りたい方向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Beginner",
@@ -1701,11 +2052,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**isair版Jarvisは、音声・チャットモデル・記憶を自分のパソコン内に置けるデスクトップ音声アシスタントです。** **ショートカットで行う口述入力は、macOS 26以降では使えません。**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/)は会話に加われるローカル音声アシスタントです。文のどこかで名前を呼ぶと、直前の話を踏まえて答えます。** **音声認識、チャットモデル、記憶は自分のパソコンで動かせます。**",
     "quickAnswerTop": {
       "ja": {
-        "question": "最新のmacOSでJarvisは使えますか。",
-        "answer": "アシスタントはmacOS向けに提供されていますが、他のアプリへの口述入力はmacOS 26以降では利用できないとプロジェクトは述べています。",
+        "question": "Jarvis by isairの特長は何ですか？",
+        "answer": "会話の途中で名前を呼べます。周囲の発話の短い一時的な文字起こしを使い、文脈に沿って答えます。",
         "bullets": [
           "個人など非商用は無料。商用利用には別ライセンスが必要です。",
           "macOS（Apple SiliconとIntel）、Windows x64、Linux x64向けに配布。",
@@ -1733,16 +2084,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Jarvisの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "情報源に記載された機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
       },
       {
         "label": "動作要件と制限",
         "anchor": "requirements"
       },
       {
+        "label": "対応するローカルモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "データの流れとプライバシー",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "競合と代替アプリ",
@@ -1789,7 +2156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本レビューは2026年12月25日に読んだ公式サイト、リポジトリ、ライセンスに基づきます。PromptQuorumはインストール、実行、計測をしていません。"
+            "text": "PromptQuorumはJarvisの実機テストを行っていません。このレビューは公式サイト、リポジトリ、ライセンスに基づいています。"
           }
         ]
       },
@@ -1842,20 +2209,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "公式サイト",
-            "内容": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "内容": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "項目": "プライバシー",
-            "内容": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "内容": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "2026年12月20日のリリース2.10.1。設定ウィザードで音声・チャットモデルとモデルサーバーを選べます。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Jarvisの導入手順",
+        "content": [
+          "**手順はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "GitHub Releasesから使用OS用のアーカイブを取得して展開します。",
+          "macOSはアプリケーションへ移し、右クリックから「開く」。WindowsはJarvis.exe、Linuxは./Jarvis/Jarvisを実行します。",
+          "設定ウィザードでOllama、またはLM StudioなどのOpenAI互換サーバーと、音声認識モデルを選びます。",
+          "マイクの使用を許可し、最初のモデルのダウンロードを待ちます。",
+          "聞き取り開始の表示が出たら「Jarvis, help me think through my day」と話しかけます。"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "情報源に記載された機能",
         "content": [
-          "**以下はプロジェクトの掲載内容で、当サイトでは試していません。**"
+          "**以下の機能はプロジェクトのページによる説明です。**"
         ],
         "items": [
           "**音声とテキストのチャット：**同じ会話を共有し、テキスト返答は無音です。",
@@ -1863,6 +2244,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**口述入力：**対応環境ではホットキーで他のアプリに入力します。",
           "**MCPサーバー：**ブラウザー操作やスマートホームなどと接続します。",
           "**停止の音声命令**と、返答を止める任意の「シーッ」音。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**話し合いの途中で聞く。** 「Jarvis, what do you think?」は直前の会話を踏まえます。",
+          "**振り返る。** 過去の会話を尋ね、Memory Viewerで確認します。",
+          "**文字で使う。** 顔を右クリックしてChatを開きます。文字の返答は無音です。",
+          "**道具を足す。** MCPサーバーを接続し、ブラウザー操作やスマートホームに使います。"
         ]
       },
       "requirements": {
@@ -1878,18 +2269,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "モデル取得時に通信が必要で、Web検索と天気は利用時にも必要です。"
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応するローカルモデル",
+        "items": [
+          "**小型の機器:** `qwen3.5:0.8b`",
+          "**メモリーが少ない場合:** `gemma4:e2b`",
+          "**標準:** `gemma4:e4b`",
+          "**大きめのローカル環境:** `qwen3.8:27b`",
+          "**音声：** Whisperは標準で多言語モード、読み上げはPiperで、初期音声はイギリス英語です（[設定ガイド](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md)）。日本語で使う場合は認識・会話モデルと読み上げ音声の対応を確認してください。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "**プロジェクトによると、音声認識、モデル、音声合成、記憶はすべて端末上で動かせ、クラウドAIは不要です。** 外部に設定したモデル接続先には、そこへ送る内容が届きます（[プライバシーページ](https://barissencan.com/jarvis/privacy/)）。",
+          "**プロジェクトによると、音声認識、モデル、音声合成、記憶はすべて端末上で動かせ、クラウドAIは不要です。** 外部に設定したモデル接続先には、そこへ送る内容が届きます（[プライバシーページ](https://ilyssa-software.github.io/jarvis/privacy/)）。",
           "READMEは、機微な情報はモデルの文脈や日記に入る前に伏せられ、Webツール、MCP連携、モデル取得、更新確認は通信を使う場合があるとしています。通信を減らす設定はファイアウォールではありません。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "これらはプロジェクト側の説明です。PromptQuorumは通信の調査も伏字処理の試験もしていません。"
+            "text": "個人情報の伏せ字化とネットワーク設定はプロジェクトの説明です。機密情報を扱う前にご自身で確認してください。"
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**ヘッドセットの出力側を選ぶ。** 設定でマイク側のプロファイルを選びます。",
+          "**大きすぎるWhisperモデル。** メモリー不足なら他のアプリを閉じるか小さいモデルにして再起動します。",
+          "**Web検索オフを通信遮断と考える。** 更新確認などは通信する場合があります。",
+          "**無料の条件で業務利用する。** 商用利用には別ライセンスが必要です。"
         ]
       },
       "vsAlternatives": {
@@ -1928,7 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "オープンソースの個人アシスタント基盤"
           }
         ],
-        "note": "各プロジェクトのライセンスと要件を確認してください。Jarvisとの比較試験はしていません。"
+        "note": "各プロジェクトの最新のライセンスと要件を確認してください。"
       },
       "faq": {
         "id": "faq",
@@ -1949,6 +2361,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "手元のモデルサーバーは使えますか。",
             "a": "はい。OllamaやLM Studio、oMLX、llama.cppなどのOpenAI互換サーバーを接続できます。"
+          },
+          {
+            "q": "Jarvisは無料ですか？",
+            "a": "個人、教育、研究などの非商用利用は無料です。商用利用には権利者の別ライセンスが必要です。"
           }
         ]
       },
@@ -1961,10 +2377,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[Jarvis公式サイト](https://barissencan.com/jarvis/)、[プライバシー](https://barissencan.com/jarvis/privacy/)、[導入ページ](https://barissencan.com/jarvis/getting-started/)（2026年12月25日確認）。",
-          "[README](https://github.com/isair/jarvis)と[リリース2.10.1](https://github.com/isair/jarvis/releases)（2026年12月25日確認）。",
-          "[ライセンス](https://github.com/isair/jarvis/blob/main/LICENSE)（2026年12月25日確認）。",
-          "Issue [172](https://github.com/isair/jarvis/issues/172)と[1308](https://github.com/isair/jarvis/issues/1308)（2026年12月25日確認）。"
+          "[Jarvis公式サイト](https://ilyssa-software.github.io/jarvis/)、[プライバシー](https://ilyssa-software.github.io/jarvis/privacy/)、[導入ページ](https://ilyssa-software.github.io/jarvis/getting-started/)（2027年1月1日確認）。",
+          "[README](https://github.com/isair/jarvis)と[リリース2.10.1](https://github.com/isair/jarvis/releases)（2027年1月1日確認）。",
+          "[ライセンス](https://github.com/isair/jarvis/blob/main/LICENSE)（2027年1月1日確認）。",
+          "Issue [172](https://github.com/isair/jarvis/issues/172)と[1308](https://github.com/isair/jarvis/issues/1308)（2027年1月1日確認）。"
         ]
       },
       "relatedReading": {
@@ -1977,20 +2393,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ローカルLLMソフト一覧](/ja/directory) — ローカルAIツールの総覧。"
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis（isair）Review：macOS 26 无听写",
-    "seoTitle": "Jarvis（isair）Review：macOS 26 无听写",
-    "intro": "Jarvis 由 Baris Sencan（GitHub 用户名 isair）开发，是面向 macOS、Windows 和 Linux 的语音与文字助手，语音识别、语言模型和语音合成都在你自己的硬件上运行，非商业使用免费。最新版本为 2026年12月20日的 2.10.1。PromptQuorum 阅读了[官网](https://barissencan.com/jarvis/)、代码仓库和许可证，但没有安装或测试 Jarvis。许多无关产品使用同一名称，本页只介绍 isair/jarvis。",
-    "metaDescription": "isair 版 Jarvis 评测：面向 macOS、Windows、Linux 的本地语音助手。梳理听写限制、非商业许可、发布版本以及数据流向，并提示下载前应确认的事项。",
-    "twitterDescription": "isair 版 Jarvis 是本地语音助手，但听写功能在 macOS 26 及更高版本上无法使用。",
+    "title": "Jarvis by isair 评测：能加入对话的本地语音助手",
+    "seoTitle": "Jarvis by isair 评测：能加入对话的语音助手",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/) 由 Baris Sencan（GitHub 用户 isair）开发，是面向 macOS、Windows 和 Linux 的语音与文字助手，语音识别、语言模型和语音合成都运行在你自己的硬件上。非商业用途免费。最新版本是 2026年12月20日发布的 2.10.1。许多无关产品同名，本页只讨论 isair/jarvis。",
+    "metaDescription": "Jarvis by isair 是本地语音助手，在一句话中间叫出名字，它就能接着刚才的话题回答，记忆保存在本机。本文介绍安装步骤、本地模型、许可条款与使用限制。",
+    "twitterDescription": "Jarvis by isair 评测：可在句中随时呼唤、记忆保存在本机的本地语音助手。",
     "audience": "适合想在电脑上使用本地语音助手，并需要先了解平台限制和许可条款的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Beginner",
@@ -2017,11 +2434,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**isair 版 Jarvis 是一款桌面语音助手，可以把语音、对话模型和记忆都留在你的电脑上。** **其按键听写功能在 macOS 26 及更高版本上不可用。**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/) 是能加入对话的本地语音助手：在句子任意位置叫它的名字，它会结合刚才的内容回答。** **语音识别、对话模型和记忆都可以在本机运行。**",
     "quickAnswerTop": {
       "zh": {
-        "question": "Jarvis 能在最新的 macOS 上使用吗？",
-        "answer": "助手提供 macOS 版本，但项目说明向其他应用听写输入的功能在 macOS 26 及以上不可用。",
+        "question": "Jarvis by isair 有什么特别之处？",
+        "answer": "你可以在谈话中途直接叫它的名字，它利用周围语音的简短临时转写，结合上下文作答。",
         "bullets": [
           "个人及其他非商业使用免费，商业使用需要单独授权。",
           "提供 macOS（Apple Silicon 和 Intel）、Windows x64、Linux x64 下载。",
@@ -2049,16 +2466,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Jarvis",
+        "anchor": "setup"
+      },
+      {
         "label": "资料中记载的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
         "label": "运行要求与限制",
         "anchor": "requirements"
       },
       {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "数据流向与隐私",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "竞品与替代方案",
@@ -2105,7 +2538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测依据 2026年12月25日阅读的官网、仓库和许可证。PromptQuorum 没有安装、运行或实测 Jarvis。"
+            "text": "PromptQuorum 没有实测过 Jarvis。本文依据官网、代码仓库和许可文件。"
           }
         ]
       },
@@ -2158,20 +2591,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "官网",
-            "说明": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "说明": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "项目": "隐私页面",
-            "说明": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "说明": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "2.10.1 版本发布于 2026年12月20日。设置向导帮助选择语音与对话模型及模型服务器。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Jarvis",
+        "content": [
+          "**步骤依照 README。**"
+        ],
+        "numberedItems": [
+          "从 GitHub Releases 下载对应系统的压缩包并解压。",
+          "macOS：移入“应用程序”，右键选择“打开”；Windows：运行 Jarvis.exe；Linux：运行 ./Jarvis/Jarvis。",
+          "在设置向导中选择 Ollama 或 LM Studio 等 OpenAI 兼容服务器，并选语音识别模型。",
+          "授予麦克风权限，等待首批模型下载完成。",
+          "提示正在聆听后，说“Jarvis, help me think through my day”。"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "资料中记载的功能",
         "content": [
-          "**以下功能来自项目页面，本站没有测试。**"
+          "**以下功能均来自项目页面的描述。**"
         ],
         "items": [
           "**语音与文字对话：**共享同一会话，文字回复不发声。",
@@ -2179,6 +2626,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**听写：**在支持的系统上用快捷键输入到其他应用。",
           "**MCP 服务器：**连接浏览器自动化、智能家居等工具。",
           "**语音停止指令**以及可选的“嘘”声打断回复。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**讨论中插问。** “Jarvis, what do you think?” 会参考刚才的谈话。",
+          "**回顾。** 询问以前的对话，并在 Memory Viewer 中查看。",
+          "**改用文字。** 右键点击头像打开 Chat，文字回复不发声。",
+          "**扩展工具。** 接入 MCP 服务器，例如浏览器自动化或智能家居控制。"
         ]
       },
       "requirements": {
@@ -2194,18 +2651,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "下载模型时需要联网一次；网页搜索和天气在使用时需要。"
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "items": [
+          "**较低配置:** `qwen3.5:0.8b`",
+          "**内存紧张:** `gemma4:e2b`",
+          "**默认:** `gemma4:e4b`",
+          "**较高的本地配置:** `qwen3.8:27b`",
+          "**语音：** Whisper 默认多语言模式，朗读使用 Piper，默认音色为英式英语（[配置指南](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md)）。用中文时请确认识别模型、对话模型和朗读音色是否支持。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "**项目称语音识别、模型、语音合成和记忆都可以在你的电脑上运行，不需要云端 AI 服务。** 若把模型端点设在别处，发给它的请求会到达那里，见[隐私页面](https://barissencan.com/jarvis/privacy/)。",
+          "**项目称语音识别、模型、语音合成和记忆都可以在你的电脑上运行，不需要云端 AI 服务。** 若把模型端点设在别处，发给它的请求会到达那里，见[隐私页面](https://ilyssa-software.github.io/jarvis/privacy/)。",
           "README 称敏感信息在进入模型上下文或日记前会被遮盖，网页工具、MCP 集成、模型下载和更新检查可能使用网络。其减少联网的设置不能替代防火墙。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "以上为项目方的声明。PromptQuorum 没有分析网络流量，也没有测试遮盖功能。"
+            "text": "脱敏与网络设置是项目自身的说明；处理敏感内容前请自行核实。"
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**选了耳机的播放设备。** 请在设置中选择其麦克风配置。",
+          "**Whisper 模型过大。** 内存不足时关闭其他应用或换小模型后重启。",
+          "**把关闭网页搜索当成防火墙。** 更新检查等仍可能联网。",
+          "**按免费条款用于工作。** 商业用途需要单独许可。"
         ]
       },
       "vsAlternatives": {
@@ -2244,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "开源个人助手框架"
           }
         ],
-        "note": "请核对各项目的许可和要求；它们没有与 Jarvis 做过对比测试。"
+        "note": "请查看各项目当前的许可与要求。"
       },
       "faq": {
         "id": "faq",
@@ -2265,6 +2743,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "能用自己的模型服务器吗？",
             "a": "可以。设置时可连接 Ollama，或 LM Studio、oMLX、llama.cpp 等兼容 OpenAI 的服务器。"
+          },
+          {
+            "q": "Jarvis 免费吗？",
+            "a": "个人、教育、研究等非商业用途免费；商业用途需向版权方另行取得许可。"
           }
         ]
       },
@@ -2277,10 +2759,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
-          "[Jarvis 官网](https://barissencan.com/jarvis/)、[隐私页面](https://barissencan.com/jarvis/privacy/)和[安装页面](https://barissencan.com/jarvis/getting-started/)，2026年12月25日查阅。",
-          "[README](https://github.com/isair/jarvis) 与 [2.10.1 版本](https://github.com/isair/jarvis/releases)，2026年12月25日查阅。",
-          "[许可证](https://github.com/isair/jarvis/blob/main/LICENSE)，2026年12月25日查阅。",
-          "项目 issue [172](https://github.com/isair/jarvis/issues/172) 和 [1308](https://github.com/isair/jarvis/issues/1308)，2026年12月25日查阅。"
+          "[Jarvis 官网](https://ilyssa-software.github.io/jarvis/)、[隐私页面](https://ilyssa-software.github.io/jarvis/privacy/)和[安装页面](https://ilyssa-software.github.io/jarvis/getting-started/)，2027年1月1日查阅。",
+          "[README](https://github.com/isair/jarvis) 与 [2.10.1 版本](https://github.com/isair/jarvis/releases)，2027年1月1日查阅。",
+          "[许可证](https://github.com/isair/jarvis/blob/main/LICENSE)，2027年1月1日查阅。",
+          "项目 issue [172](https://github.com/isair/jarvis/issues/172) 和 [1308](https://github.com/isair/jarvis/issues/1308)，2027年1月1日查阅。"
         ]
       },
       "relatedReading": {
@@ -2293,20 +2775,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具总览。"
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "مراجعة Jarvis من isair: لا إملاء على نظام macOS 26",
-    "seoTitle": "مراجعة Jarvis من isair: لا إملاء على نظام macOS 26",
-    "intro": "‏Jarvis من Baris Sencan (اسم المستخدم isair على GitHub) مساعد صوتي ونصي لأنظمة macOS وWindows وLinux، يشغّل التعرف على الكلام ونموذج اللغة وتوليد الصوت على عتادك أنت، وهو مجاني للاستخدام غير التجاري. أحدث إصدار هو 2.10.1 بتاريخ 20 ديسمبر 2026. قرأت PromptQuorum [الموقع الرسمي](https://barissencan.com/jarvis/) والمستودع والرخصة، لكنها لم تثبّت Jarvis ولم تختبره. تحمل منتجات كثيرة غير مرتبطة الاسم نفسه، وهذه الصفحة تخص isair/jarvis فقط.",
-    "metaDescription": "مراجعة Jarvis من isair: مساعد صوتي محلي لأنظمة macOS وWindows وLinux. حدود الإملاء ورخصة غير تجارية والنسخ المنشورة وكيفية التعامل مع البيانات.",
-    "twitterDescription": "‏Jarvis من isair مساعد صوتي محلي، لكن ميزة الإملاء لا تعمل على macOS 26 وما بعده.",
+    "title": "مراجعة Jarvis by isair: مساعد صوتي محلي يشارك في الحديث",
+    "seoTitle": "مراجعة Jarvis by isair: مساعد صوتي يشارك الحديث",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/) من تطوير Baris Sencan (مستخدم GitHub المسمى isair) مساعد صوتي ونصي لأنظمة macOS وWindows وLinux، يشغّل التعرف على الكلام والنموذج اللغوي والنطق على عتادك. وهو مجاني للاستخدام غير التجاري. أحدث إصدار 2.10.1 بتاريخ 20 ديسمبر 2026. تحمل منتجات كثيرة غير مرتبطة الاسم نفسه، وهذه الصفحة عن isair/jarvis فقط.",
+    "metaDescription": "‏Jarvis by isair مساعد صوتي محلي تناديه في منتصف الجملة فيجيب من سياق الحديث، وذاكرته على حاسوبك. خطوات التثبيت والنماذج والترخيص والقيود.",
+    "twitterDescription": "مراجعة Jarvis by isair: مساعد صوتي محلي تناديه في منتصف الجملة، وذاكرته على حاسوبك.",
     "audience": "لمن يريد مساعداً صوتياً محلياً على حاسوبه ويحتاج إلى معرفة حدود المنصة والرخصة أولاً.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2333,11 +2816,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**‏Jarvis من isair مساعد صوتي مكتبي يمكنه إبقاء الصوت ونموذج المحادثة والذاكرة على حاسوبك.** **ميزة الإملاء باختصار لوحة المفاتيح غير متاحة على macOS 26 وما بعده.**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/) مساعد صوتي محلي يشارك في الحديث: اذكر اسمه في أي موضع من الجملة فيجيب مراعيًا ما قيل قبل لحظات.** **يمكن تشغيل التعرف على الكلام ونموذج المحادثة والذاكرة على حاسوبك.**",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل Jarvis على أحدث إصدار من macOS؟",
-        "answer": "يتوفر المساعد لنظام macOS، لكن المشروع يذكر أن الإملاء داخل التطبيقات الأخرى غير متاح ابتداءً من macOS 26.",
+        "question": "ما الذي يميز Jarvis by isair؟",
+        "answer": "يمكنك مناداته باسمه وسط محادثة، فيستعين بنسخ نصي قصير ومؤقت للكلام القريب ليجيب في السياق.",
         "bullets": [
           "مجاني للاستخدام الشخصي وغير التجاري، والاستخدام التجاري يتطلب رخصة منفصلة.",
           "تنزيلات لنظام macOS (‏Apple Silicon وIntel) وWindows x64 وLinux x64.",
@@ -2365,16 +2848,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية تثبيت Jarvis",
+        "anchor": "setup"
+      },
+      {
         "label": "الميزات كما تصفها المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
       },
       {
         "label": "المتطلبات والقيود",
         "anchor": "requirements"
       },
       {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "تدفق البيانات والخصوصية",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2421,7 +2920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند المراجعة إلى الموقع الرسمي والمستودع والرخصة كما قُرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقسه."
+            "text": "لم تختبر PromptQuorum تطبيق Jarvis عمليًا. تستند هذه المراجعة إلى الموقع الرسمي والمستودع والترخيص."
           }
         ]
       },
@@ -2474,20 +2973,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "الموقع",
-            "التفاصيل": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "التفاصيل": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "البند": "الخصوصية",
-            "التفاصيل": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "التفاصيل": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "الإصدار 2.10.1 بتاريخ 20 ديسمبر 2026. يساعد معالج الإعداد في اختيار نماذج الكلام والمحادثة وخادم النماذج."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت Jarvis",
+        "content": [
+          "**الخطوات تتبع ملف README.**"
+        ],
+        "numberedItems": [
+          "نزّل الأرشيف المناسب لنظامك من GitHub Releases وفك ضغطه.",
+          "في macOS انقل التطبيق إلى التطبيقات ثم انقر بالزر الأيمن واختر «فتح». في Windows شغّل Jarvis.exe، وفي Linux شغّل ‎./Jarvis/Jarvis.",
+          "في معالج الإعداد اختر Ollama أو خادمًا متوافقًا مع OpenAI مثل LM Studio، ونموذجًا للتعرف على الكلام.",
+          "اسمح بالوصول إلى الميكروفون وانتظر تنزيل النماذج الأولى.",
+          "حين يعلن أنه يستمع قل: «Jarvis, help me think through my day»."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "الميزات كما تصفها المصادر",
         "content": [
-          "**هذه الميزات مأخوذة من صفحات المشروع، ولم نختبر أياً منها.**"
+          "**هذه الوظائف مأخوذة من صفحات المشروع.**"
         ],
         "items": [
           "**محادثة صوتية ونصية** في حوار واحد، والردود النصية صامتة.",
@@ -2495,6 +3008,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الإملاء** في تطبيقات أخرى باختصار حيثما كان مدعوماً.",
           "**خوادم MCP** لأتمتة المتصفح والمنزل الذكي وأدوات أخرى.",
           "**أوامر إيقاف صوتية** وصوت «صه» اختياري لمقاطعة الرد."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**اسأله وسط نقاش.** يراعي «Jarvis, what do you think?» الحديث السابق.",
+          "**استرجع.** اسأل عن محادثات سابقة وتصفحها في Memory Viewer.",
+          "**اكتب بدل الكلام.** انقر الوجه بالزر الأيمن وافتح Chat، والردود النصية صامتة.",
+          "**أضف أدوات.** اربط خوادم MCP، مثلًا لأتمتة المتصفح أو المنزل الذكي."
         ]
       },
       "requirements": {
@@ -2510,18 +3033,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تحتاج النماذج إلى اتصال مرة واحدة، والبحث في الويب والطقس أثناء الاستخدام."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "items": [
+          "**عتاد صغير:** `qwen3.5:0.8b`",
+          "**ذاكرة محدودة:** `gemma4:e2b`",
+          "**الافتراضي:** `gemma4:e4b`",
+          "**إعداد محلي أكبر:** `qwen3.8:27b`",
+          "**الصوت:** يعمل Whisper بالوضع متعدد اللغات افتراضيًا وتستخدم القراءة أصوات Piper، والصوت الافتراضي بالإنجليزية البريطانية ([دليل الإعداد](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md)). للعربية تأكد من دعم النماذج وصوت القراءة."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
-          "**بحسب المشروع يمكن أن يعمل التعرف على الكلام والنماذج وتوليد الصوت والذاكرة على حاسوبك دون أي خدمة ذكاء اصطناعي سحابية.** أما نقطة النموذج المضبوطة خارجياً فتتلقى ما يُرسل إليها؛ راجع [صفحة الخصوصية](https://barissencan.com/jarvis/privacy/).",
+          "**بحسب المشروع يمكن أن يعمل التعرف على الكلام والنماذج وتوليد الصوت والذاكرة على حاسوبك دون أي خدمة ذكاء اصطناعي سحابية.** أما نقطة النموذج المضبوطة خارجياً فتتلقى ما يُرسل إليها؛ راجع [صفحة الخصوصية](https://ilyssa-software.github.io/jarvis/privacy/).",
           "يذكر README أن المعلومات الحساسة تُحجب قبل وصولها إلى سياق النموذج أو اليوميات، وأن أدوات الويب وتكاملات MCP وتنزيل النماذج وفحص التحديثات قد تستخدم الشبكة. وإعدادات تقليل الاتصال ليست جداراً نارياً."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "هذه تصريحات المشروع. لم تفحص PromptQuorum حركة الشبكة ولم تختبر الحجب."
+            "text": "حجب البيانات الحساسة وإعدادات الشبكة من وصف المشروع نفسه، فتحقّق منها قبل الاعتماد عليها مع مواد حساسة."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**اختيار جهاز إخراج السماعة.** اختر ملف الميكروفون الخاص بها من الإعدادات.",
+          "**نموذج Whisper أكبر من الذاكرة.** أغلق التطبيقات أو اختر أصغر ثم أعد التشغيل.",
+          "**اعتبار إيقاف البحث جدارًا ناريًا.** قد تستمر فحوص التحديث وأدوات أخرى في استخدام الشبكة.",
+          "**استخدامه في العمل بالشروط المجانية.** الاستخدام التجاري يحتاج ترخيصًا منفصلًا."
         ]
       },
       "vsAlternatives": {
@@ -2560,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأساسي": "إطار مفتوح المصدر لمساعد شخصي"
           }
         ],
-        "note": "تحقق من رخصة كل مشروع ومتطلباته؛ لم نقارن أياً منها اختبارياً مع Jarvis."
+        "note": "تحقّق من الترخيص والمتطلبات الحالية لكل مشروع."
       },
       "faq": {
         "id": "faq",
@@ -2581,6 +3125,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "هل أستطيع استخدام خادم نماذج خاص بي؟",
             "a": "نعم، يربط الإعداد Ollama أو خادماً متوافقاً مع OpenAI مثل LM Studio أو oMLX أو llama.cpp."
+          },
+          {
+            "q": "هل Jarvis مجاني؟",
+            "a": "نعم للاستخدام الشخصي والتعليمي والبحثي وغيره من الاستخدام غير التجاري. أما التجاري فيحتاج ترخيصًا منفصلًا من صاحب الحقوق."
           }
         ]
       },
@@ -2593,10 +3141,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Jarvis](https://barissencan.com/jarvis/) و[صفحة الخصوصية](https://barissencan.com/jarvis/privacy/) و[صفحة الإعداد](https://barissencan.com/jarvis/getting-started/)، قُرئت في 25 ديسمبر 2026.",
-          "[ملف README](https://github.com/isair/jarvis) و[الإصدار 2.10.1](https://github.com/isair/jarvis/releases)، قُرئا في 25 ديسمبر 2026.",
-          "[الرخصة](https://github.com/isair/jarvis/blob/main/LICENSE)، قُرئت في 25 ديسمبر 2026.",
-          "تذكرتا المشروع [172](https://github.com/isair/jarvis/issues/172) و[1308](https://github.com/isair/jarvis/issues/1308)، قُرئتا في 25 ديسمبر 2026."
+          "[موقع Jarvis](https://ilyssa-software.github.io/jarvis/) و[صفحة الخصوصية](https://ilyssa-software.github.io/jarvis/privacy/) و[صفحة الإعداد](https://ilyssa-software.github.io/jarvis/getting-started/)، قُرئت في 1 يناير 2027.",
+          "[ملف README](https://github.com/isair/jarvis) و[الإصدار 2.10.1](https://github.com/isair/jarvis/releases)، قُرئا في 1 يناير 2027.",
+          "[الرخصة](https://github.com/isair/jarvis/blob/main/LICENSE)، قُرئت في 1 يناير 2027.",
+          "تذكرتا المشروع [172](https://github.com/isair/jarvis/issues/172) و[1308](https://github.com/isair/jarvis/issues/1308)، قُرئتا في 1 يناير 2027."
         ]
       },
       "relatedReading": {
@@ -2609,20 +3157,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[دليل برامج النماذج المحلية](/ar/directory) — جميع أدوات الذكاء الاصطناعي المحلي."
         ]
       }
-    }
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Jarvis(isair) Review: macOS 26 받아쓰기 불가",
-    "seoTitle": "Jarvis(isair) Review: macOS 26 받아쓰기 불가",
-    "intro": "Jarvis는 Baris Sencan(GitHub 계정 isair)이 만든 macOS, Windows, Linux용 음성·텍스트 비서로, 음성 인식과 언어 모델, 음성 합성을 사용자의 하드웨어에서 실행합니다. 비상업적 사용은 무료입니다. 최신 버전은 2026년 12월 20일의 2.10.1입니다. PromptQuorum은 [공식 사이트](https://barissencan.com/jarvis/), 저장소, 라이선스를 읽었지만 설치하거나 테스트하지 않았습니다. 같은 이름의 무관한 제품이 많으며 이 페이지는 isair/jarvis만 다룹니다.",
-    "metaDescription": "isair의 Jarvis 리뷰. macOS, Windows, Linux용 로컬 음성 비서입니다. 받아쓰기 제한, 비상업용 라이선스, 배포 빌드, 데이터 흐름을 정리했습니다.",
-    "twitterDescription": "isair의 Jarvis는 로컬 음성 비서입니다. 받아쓰기 기능은 macOS 26 이상에서 작동하지 않습니다.",
+    "title": "Jarvis by isair 리뷰: 대화에 함께하는 로컬 음성 비서",
+    "seoTitle": "Jarvis by isair 리뷰: 대화에 함께하는 로컬 음성 비서",
+    "intro": "[Jarvis](https://ilyssa-software.github.io/jarvis/)는 Baris Sencan(GitHub 사용자 isair)이 만든 macOS·Windows·Linux용 음성·텍스트 비서로, 음성 인식, 언어 모델, 음성 합성을 내 하드웨어에서 실행합니다. 비상업적 사용은 무료입니다. 최신 버전은 2026년 12월 20일의 2.10.1입니다. 이름이 같은 무관한 제품이 많으며, 이 페이지는 isair/jarvis만 다룹니다.",
+    "metaDescription": "Jarvis by isair는 문장 중간에 이름을 불러도 대화 맥락에 맞춰 답하는 로컬 음성 비서입니다. 기억은 내 컴퓨터에 저장됩니다. 설치, 모델, 라이선스, 제한 사항 정리.",
+    "twitterDescription": "Jarvis by isair 리뷰: 문장 중간에 불러도 답하고 기억을 내 컴퓨터에 저장하는 로컬 음성 비서.",
     "audience": "데스크톱에서 로컬 음성 비서를 쓰려 하고 플랫폼 제한과 라이선스를 먼저 확인해야 하는 분을 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Beginner",
@@ -2649,11 +3198,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**isair의 Jarvis는 음성, 대화 모델, 기억을 내 컴퓨터에 둘 수 있는 데스크톱 음성 비서입니다.** **단축키 받아쓰기 기능은 macOS 26 이상에서 사용할 수 없습니다.**",
+    "leadAnswerBlock": "**[Jarvis by isair](https://ilyssa-software.github.io/jarvis/)는 대화에 함께할 수 있는 로컬 음성 비서입니다. 문장 어디에서든 이름을 부르면 방금 나눈 이야기를 반영해 답합니다.** **음성 인식, 대화 모델, 기억은 내 컴퓨터에서 실행할 수 있습니다.**",
     "quickAnswerTop": {
       "ko": {
-        "question": "최신 macOS에서 Jarvis를 쓸 수 있나요?",
-        "answer": "비서는 macOS용으로 제공되지만, 다른 앱에 받아쓰는 기능은 macOS 26부터 사용할 수 없다고 프로젝트가 밝힙니다.",
+        "question": "Jarvis by isair의 특별한 점은 무엇인가요?",
+        "answer": "대화 중간에 이름을 부를 수 있고, 주변 발화의 짧은 임시 기록을 활용해 맥락에 맞게 답합니다.",
         "bullets": [
           "개인 등 비상업적 사용은 무료이며 상업적 사용에는 별도 라이선스가 필요합니다.",
           "macOS(Apple Silicon·Intel), Windows x64, Linux x64용 다운로드를 제공합니다.",
@@ -2681,16 +3230,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Jarvis 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "자료에 기재된 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
       },
       {
         "label": "요구 사항과 제한",
         "anchor": "requirements"
       },
       {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "데이터 흐름과 개인정보",
         "anchor": "privacy"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "경쟁 앱과 대안",
@@ -2737,7 +3302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 25일에 읽은 공식 사이트, 저장소, 라이선스를 바탕으로 합니다. PromptQuorum은 설치, 실행, 측정을 하지 않았습니다."
+            "text": "PromptQuorum은 Jarvis를 직접 테스트하지 않았습니다. 이 리뷰는 공식 사이트, 저장소, 라이선스를 바탕으로 합니다."
           }
         ]
       },
@@ -2790,20 +3355,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "웹사이트",
-            "내용": "[barissencan.com/jarvis](https://barissencan.com/jarvis/)"
+            "내용": "[ilyssa-software.github.io/jarvis](https://ilyssa-software.github.io/jarvis/)"
           },
           {
             "항목": "개인정보",
-            "내용": "[barissencan.com/jarvis/privacy](https://barissencan.com/jarvis/privacy/)"
+            "내용": "[ilyssa-software.github.io/jarvis/privacy](https://ilyssa-software.github.io/jarvis/privacy/)"
           }
         ],
         "note": "2026년 12월 20일 릴리스 2.10.1. 설정 마법사로 음성·대화 모델과 모델 서버를 고릅니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Jarvis 설치 방법",
+        "content": [
+          "**순서는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "GitHub Releases에서 운영체제용 압축 파일을 받아 풉니다.",
+          "macOS는 응용 프로그램으로 옮긴 뒤 오른쪽 클릭 후 \"열기\", Windows는 Jarvis.exe, Linux는 ./Jarvis/Jarvis를 실행합니다.",
+          "설정 마법사에서 Ollama 또는 LM Studio 같은 OpenAI 호환 서버와 음성 인식 모델을 고릅니다.",
+          "마이크 사용을 허용하고 첫 모델 다운로드를 기다립니다.",
+          "듣고 있다는 표시가 나오면 \"Jarvis, help me think through my day\"라고 말합니다."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "자료에 기재된 기능",
         "content": [
-          "**아래 기능은 프로젝트 페이지의 설명이며 여기서는 테스트하지 않았습니다.**"
+          "**아래 기능은 프로젝트 페이지의 설명입니다.**"
         ],
         "items": [
           "**음성·텍스트 채팅:** 하나의 대화를 공유하며 글 답변은 소리가 나지 않습니다.",
@@ -2811,6 +3390,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**받아쓰기:** 지원되는 환경에서 단축키로 다른 앱에 입력합니다.",
           "**MCP 서버:** 브라우저 자동화, 스마트 홈 등 도구를 연결합니다.",
           "**음성 중지 명령**과 답변을 끊는 선택적 “쉿” 소리."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**토론 중에 묻기.** \"Jarvis, what do you think?\"는 앞선 대화를 반영합니다.",
+          "**기억 찾기.** 지난 대화를 묻고 Memory Viewer에서 확인합니다.",
+          "**글로 쓰기.** 얼굴을 오른쪽 클릭해 Chat을 엽니다. 글 답변은 소리가 없습니다.",
+          "**도구 추가.** MCP 서버를 연결해 브라우저 자동화나 스마트홈에 씁니다."
         ]
       },
       "requirements": {
@@ -2826,18 +3415,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "모델을 받을 때 한 번 연결이 필요하고, 웹 검색과 날씨는 사용할 때 필요합니다."
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "items": [
+          "**작은 하드웨어:** `qwen3.5:0.8b`",
+          "**메모리가 부족할 때:** `gemma4:e2b`",
+          "**기본값:** `gemma4:e4b`",
+          "**더 큰 로컬 구성:** `qwen3.8:27b`",
+          "**음성:** Whisper는 기본이 다국어 모드이고 읽기에는 Piper를 쓰며 기본 목소리는 영국 영어입니다([설정 가이드](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md)). 한국어로 쓰려면 인식·대화 모델과 읽기 음성의 지원 여부를 확인하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "**프로젝트는 음성 인식, 모델, 음성 합성, 기억을 모두 내 컴퓨터에서 실행할 수 있고 클라우드 AI 서비스가 필요 없다고 말합니다.** 모델 접속 주소를 외부로 설정하면 그곳으로 보내는 내용이 전달됩니다. [개인정보 페이지](https://barissencan.com/jarvis/privacy/)를 참고하세요.",
+          "**프로젝트는 음성 인식, 모델, 음성 합성, 기억을 모두 내 컴퓨터에서 실행할 수 있고 클라우드 AI 서비스가 필요 없다고 말합니다.** 모델 접속 주소를 외부로 설정하면 그곳으로 보내는 내용이 전달됩니다. [개인정보 페이지](https://ilyssa-software.github.io/jarvis/privacy/)를 참고하세요.",
           "README는 민감한 정보가 모델 문맥이나 일기에 들어가기 전에 가려지며, 웹 도구, MCP 연동, 모델 다운로드, 업데이트 확인은 네트워크를 쓸 수 있다고 설명합니다. 접속을 줄이는 설정은 방화벽이 아닙니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "이는 프로젝트의 설명입니다. PromptQuorum은 네트워크 트래픽을 조사하거나 가림 처리를 테스트하지 않았습니다."
+            "text": "민감 정보 가림과 네트워크 설정은 프로젝트의 설명이므로, 민감한 자료를 맡기기 전에 직접 확인하세요."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**헤드셋의 재생 장치를 선택.** 설정에서 마이크 프로필을 고르세요.",
+          "**너무 큰 Whisper 모델 유지.** 메모리가 부족하면 앱을 닫거나 작은 모델로 바꾸고 다시 시작합니다.",
+          "**웹 검색 끄기를 방화벽으로 착각.** 업데이트 확인 등은 여전히 네트워크를 쓸 수 있습니다.",
+          "**무료 조건으로 업무에 사용.** 상업적 사용에는 별도 라이선스가 필요합니다."
         ]
       },
       "vsAlternatives": {
@@ -2876,7 +3486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "오픈 소스 개인 비서 프레임워크"
           }
         ],
-        "note": "각 프로젝트의 라이선스와 요구 사항을 확인하세요. Jarvis와 비교 테스트하지 않았습니다."
+        "note": "각 프로젝트의 현재 라이선스와 요구 사항을 확인하세요."
       },
       "faq": {
         "id": "faq",
@@ -2897,6 +3507,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "내 모델 서버를 쓸 수 있나요?",
             "a": "네. Ollama 또는 LM Studio, oMLX, llama.cpp 같은 OpenAI 호환 서버를 연결할 수 있습니다."
+          },
+          {
+            "q": "Jarvis는 무료인가요?",
+            "a": "개인, 교육, 연구 등 비상업적 사용은 무료입니다. 상업적 사용에는 저작권자의 별도 라이선스가 필요합니다."
           }
         ]
       },
@@ -2909,10 +3523,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Jarvis 웹사이트](https://barissencan.com/jarvis/), [개인정보 페이지](https://barissencan.com/jarvis/privacy/), [설치 페이지](https://barissencan.com/jarvis/getting-started/) (2026년 12월 25일 확인).",
-          "[README](https://github.com/isair/jarvis)와 [릴리스 2.10.1](https://github.com/isair/jarvis/releases) (2026년 12월 25일 확인).",
-          "[라이선스](https://github.com/isair/jarvis/blob/main/LICENSE) (2026년 12월 25일 확인).",
-          "프로젝트 이슈 [172](https://github.com/isair/jarvis/issues/172), [1308](https://github.com/isair/jarvis/issues/1308) (2026년 12월 25일 확인)."
+          "[Jarvis 웹사이트](https://ilyssa-software.github.io/jarvis/), [개인정보 페이지](https://ilyssa-software.github.io/jarvis/privacy/), [설치 페이지](https://ilyssa-software.github.io/jarvis/getting-started/) (2027년 1월 1일 확인).",
+          "[README](https://github.com/isair/jarvis)와 [릴리스 2.10.1](https://github.com/isair/jarvis/releases) (2027년 1월 1일 확인).",
+          "[라이선스](https://github.com/isair/jarvis/blob/main/LICENSE) (2027년 1월 1일 확인).",
+          "프로젝트 이슈 [172](https://github.com/isair/jarvis/issues/172), [1308](https://github.com/isair/jarvis/issues/1308) (2027년 1월 1일 확인)."
         ]
       },
       "relatedReading": {
@@ -2925,6 +3539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 전체 목록."
         ]
       }
-    }
-  },
+    },
+    "originalSource": "https://ilyssa-software.github.io/jarvis/"
+  }
 }

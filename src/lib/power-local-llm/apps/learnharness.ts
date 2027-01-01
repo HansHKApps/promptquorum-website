@@ -41,6 +41,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.9.3', versionSourceUrl: 'https://github.com/amosblomqvist/learnharness/releases/tag/v0.9.3' },
   verdict: 'Best for learners who want an AI tutor that keeps a knowledge graph and will connect their own model; its file tools are not limited to one folder.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/amosblomqvist/learnharness/commits/main',
 }

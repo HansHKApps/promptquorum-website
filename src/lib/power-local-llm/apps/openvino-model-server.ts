@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   compare: { openaiApi: true, cpuInference: true },
   verdict: 'Best for serving local models on Intel hardware behind an OpenAI-style API; listens on all interfaces without TLS by default and needs a key or proxy before shared use. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/openvinotoolkit/model_server/commits/main',
 }
