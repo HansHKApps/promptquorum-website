@@ -32,7 +32,7 @@ export async function POST(req: NextRequest) {
   const ipHash = sha256(`${process.env.IP_HASH_SALT ?? ''}|${new Date().toISOString().slice(0, 10)}|${ip}`).slice(0, 32)
   if (!(await hourly.limit(ipHash)).success || !(await daily.limit(ipHash)).success) return fail('rate', 429)
 
-  const app = { name: tool.name, tagline: tool.tagline.en, categories: [...tool.categories], set: SUB_SET[category] }
+  const app = { name: tool.name, tagline: tool.tagline.en ?? '', categories: [...tool.categories], set: SUB_SET[category] }
   try {
     const out = await submitFeedback(input, {
       db: feedbackDb(),

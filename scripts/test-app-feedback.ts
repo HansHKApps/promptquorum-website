@@ -3,9 +3,11 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import pg from 'pg'
-import { SUB_SET, fieldsFor } from '../src/lib/app-feedback/forms.ts'
-import { submitFeedback } from '../src/lib/app-feedback/submit.ts'
-import { submitSchema, cleanAnswers, hasLink } from '../src/lib/app-feedback/validate.ts'
+import type { CheckResult } from '../src/lib/app-feedback/check'
+import type { Deps } from '../src/lib/app-feedback/submit'
+import { SUB_SET, fieldsFor } from '../src/lib/app-feedback/forms'
+import { submitFeedback } from '../src/lib/app-feedback/submit'
+import { submitSchema, cleanAnswers, hasLink } from '../src/lib/app-feedback/validate'
 
 async function main() {
 const url = process.env.APP_FEEDBACK_TEST_DB
@@ -28,11 +30,11 @@ assert.ok(!submitSchema.safeParse({ ...base, accepted: false }).success)
 assert.ok(!submitSchema.safeParse({ ...base, text: 'great app' }).success)
 
 let calls = 0
-const verdict = (pass) => async () => { calls++; return { model: 'stub', inputTokens: 1, outputTokens: 1,
+const verdict = (pass: boolean) => async (): Promise<CheckResult> => { calls++; return { model: 'stub', inputTokens: 1, outputTokens: 1,
   verdict: { pass, reason: pass ? 'ok' : 'no_insight', explanation: 'x', detected_lang: 'en', text_en: 'x', flags: [] } } }
-const deps = (check, extra = {}) => ({ db, ipHash: 'h', check, app: { name: 'Ollama', tagline: 't', categories: ['inference-engines'], set: 'runtime' }, ...extra })
-const input = (over) => submitSchema.parse({ ...base, ...over })
-const row = async (id) => (await db.query('SELECT * FROM feedback WHERE id = $1', [id])).rows[0]
+const deps = (check: Deps['check'], extra: Partial<Deps> = {}): Deps => ({ db, ipHash: 'h', check, app: { name: 'Ollama', tagline: 't', categories: ['inference-engines'], set: 'runtime' as const }, ...extra })
+const input = (over: Record<string, unknown>) => submitSchema.parse({ ...base, ...over })
+const row = async (id: string) => (await db.query('SELECT * FROM feedback WHERE id = $1', [id])).rows[0]
 
 assert.equal((await submitFeedback(input({ website: 'spam' }), deps(verdict(true)))).result, 'rejected')
 assert.equal((await submitFeedback(input({ elapsedMs: 100 }), deps(verdict(true)))).result, 'rejected')
