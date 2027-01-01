@@ -10,6 +10,7 @@
 // No `compare` block: no category-comparison segment covers translation / subtitles-dubbing.
 // Last upstream update: 2026-12-05 (last commit on the default branch main, dependency bumps; last substantive code commit 2026-11-29; latest release 1.5.0 on 2026-11-20). GitHub pushed_at 2026-12-16
 //   comes from other branches and is not used. -> NOT stale (3-month rule).
+// Re-read 2027-01-01: release 1.5.0 unchanged; main branch latest commit 2026-12-25 (dependency bumps).
 
 import type { ToolRecord } from './types'
 
@@ -33,9 +34,9 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://lingarr.com', github: 'https://github.com/lingarr-translate/lingarr' },
   installEffort: 'terminal-setup',
   installEvidence: 'lingarr.com/getting-started/installation checked 2026-12-22: Lingarr runs as a Docker container (ghcr.io/lingarr-translate/lingarr:latest or lingarr/lingarr:latest, amd64 and arm64); the documented setup is a Docker Compose file or a Docker CLI sequence with a MySQL/MariaDB database (PostgreSQL and SQLite supported), media volumes and port 9876. No installer or hosted option found.',
-  lastUpstreamUpdate: '2026-12-05',
+  lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/lingarr-translate/lingarr',
-  pqReview: { date: '2026-12-22', version: '1.5.0', versionSourceUrl: 'https://github.com/lingarr-translate/lingarr/releases' },
+  pqReview: { date: '2027-01-01', version: '1.5.0', versionSourceUrl: 'https://github.com/lingarr-translate/lingarr/releases' },
   tagline: {
     en: 'Self-hosted subtitle translation for Radarr and Sonarr libraries that can use a local Ollama model or LibreTranslate instead of cloud APIs, installed with Docker',
     de: 'Selbst gehostete Untertitelübersetzung für Radarr- und Sonarr-Bibliotheken, die statt Cloud-APIs ein lokales Ollama-Modell oder LibreTranslate nutzen kann, Installation per Docker',
@@ -50,5 +51,5 @@ export const app: ToolRecord = {
   reviewSlug: 'lingarr-review',
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { localEngine: true, subtitles: true, ollama: true, apiServer: true },
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }
