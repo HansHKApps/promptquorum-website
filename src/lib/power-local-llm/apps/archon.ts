@@ -47,12 +47,12 @@ export const app: ToolRecord = {
   // workflow-builders segment, verified against docs and README on 2026-12-25; no visual builder stated, so unset.
   compare: { localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true, webUi: true, cliTool: true, approvals: true },
   pqReview: {
-    date: '2026-12-25',
-    version: '0.20.2',
-    versionSourceUrl: 'https://github.com/coleam00/Archon/releases/tag/v0.20.2',
+    date: '2027-01-01',
+    version: '0.21.2',
+    versionSourceUrl: 'https://github.com/coleam00/Archon/releases/tag/v0.21.2',
   },
   verdict: 'Best for developers who want the same plan, build and review steps around a coding agent every time; limited by Claude running without permission prompts, worktrees that are not a sandbox and telemetry that is on by default.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // substantive commits on dev branch, read 2026-12-25 (latest release v0.20.2, 2026-12-19)
+  lastUpstreamUpdate: '2027-01-01', // commits on dev branch, read 2027-01-01 (latest release v0.21.2, 2026-12-29)
   lastUpstreamUpdateSource: 'https://github.com/coleam00/Archon/commits/dev',
 }
