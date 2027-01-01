@@ -1,7 +1,7 @@
 // Voik Review: voice agent for the Mac that works with local Ollama models
 // Slug: voik-review
 // Sources read 2027-01-01: voik.app (home, windows, press, privacy, terms), github.com/tenlyra-ai/voik releases, docs.ollama.com/context-length, maker email.
-// Closed source. Not hands-on tested, no network capture. Fact file: docs/name-search-facts/voik.md. Maker comment added 2027-01-01 (Ilya Ryabov). No founder badge.
+// Closed source. Not hands-on tested, no network capture. Fact file: docs/name-search-facts/voik.md. Maker comment added 2027-01-01 (Ilya Ryabov). Founder-reviewed 2027-01-01.
 import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'

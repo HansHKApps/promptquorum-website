@@ -1,5 +1,5 @@
 // Local AI App Directory — Voik (layer: voice agent that operates apps on a Mac; Windows beta; closed source).
-// Added 2027-01-01 after a maker email (Ilya Ryabov, founder, support@voik.app). Maker comment added 2027-01-01. No founder badge. Not hands-on tested.
+// Added 2027-01-01 after a maker email (Ilya Ryabov, founder, support@voik.app). Maker comment added 2027-01-01. Founder-reviewed 2027-01-01. Not hands-on tested.
 // Facts read 2027-01-01 from voik.app (home, /windows/, /press/, /privacy/, /terms/), github.com/tenlyra-ai/voik (releases) and docs.ollama.com/context-length.
 // - Last upstream update: 0.3.1, published 2027-01-01 (GitHub release) -> NOT stale. First release v0.1.0 dated 2026-12-31 UTC.
 // - Windows: beta 0.3.1, unsigned, installOn stays Mac only.
@@ -50,6 +50,7 @@ export const app: ToolRecord = {
   },
   compare: { localLlm: true, ollama: true, memory: true }, // home page: Ollama; plain-text memory files
   reviewSlug: 'voik-review',
+  founderReviewedDate: '2027-01-01', // maker replied with corrections and a comment, both included (owner rule 2027-01-01)
   founder: {
     who: {
       en: "Ilya Ryabov, founder of Voik",
