@@ -281,7 +281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**The README says CeDesk ships no AI of its own: every AI feature is a call to a connected Cevanos workspace, and with no key set CeDesk never calls Cevanos.** Cevanos is a separate hosted product by the same maker for AI customer-service agents; connecting it brings AI chats that need a person into CeDesk as tickets, AI buttons to summarise, suggest a reply, improve and translate, and an AI report. Its pricing page lists a free plan and paid plans.",
           "AI Triage, which suggests intent, priority, team and tags for each new ticket, can instead run on your own account at OpenAI, Anthropic, Google Gemini or Amazon Bedrock. The docs say CeDesk sends the ticket subject and recent messages, with card numbers and passwords removed first, to the provider you choose.",
-          "No local model server is named anywhere in the pages read; AI features go to Cevanos or to the provider whose key you enter."
+          "The docs name no local model server; AI features go to Cevanos or to the provider whose key you enter."
         ],
         columns: [
           "Feature",
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Feature: "Local model server",
-            "What the docs say": "Not named in the pages read"
+            "What the docs say": "Not named in the docs"
           }
         ]
       },
@@ -703,7 +703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Laut README bringt CeDesk keine eigene KI mit: Jede KI-Funktion ist ein Aufruf an einen verbundenen Cevanos-Workspace, und ohne gesetzten Schlüssel ruft CeDesk Cevanos nie auf.** Cevanos ist ein separates gehostetes Produkt desselben Herstellers für KI-Kundenservice-Agenten; die Verbindung bringt KI-Chats, die einen Menschen brauchen, als Tickets in CeDesk, KI-Schaltflächen zum Zusammenfassen, Antwortvorschlagen, Verbessern und Übersetzen sowie einen KI-Bericht. Die Preisseite nennt einen kostenlosen und mehrere kostenpflichtige Tarife.",
           "AI Triage, das für jedes neue Ticket Anliegen, Priorität, Team und Tags vorschlägt, kann stattdessen mit Ihrem eigenen Konto bei OpenAI, Anthropic, Google Gemini oder Amazon Bedrock laufen. Laut Doku sendet CeDesk Betreff und letzte Nachrichten des Tickets, zuvor von Kartennummern und Passwörtern bereinigt, an den von Ihnen gewählten Anbieter.",
-          "In den gelesenen Seiten wird kein lokaler Modellserver genannt; KI-Funktionen gehen an Cevanos oder an den Anbieter, dessen Schlüssel Sie eintragen."
+          "Die Doku nennt keinen lokalen Modellserver; KI-Funktionen gehen an Cevanos oder an den Anbieter, dessen Schlüssel Sie eintragen."
         ],
         columns: [
           "Funktion",
@@ -724,7 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Funktion: "Lokaler Modellserver",
-            "Was die Doku sagt": "In den gelesenen Seiten nicht genannt"
+            "Was die Doku sagt": "In der Doku nicht genannt"
           }
         ]
       },
@@ -1125,7 +1125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**El README dice que CeDesk no incluye IA propia: cada función de IA es una llamada a un espacio de trabajo de Cevanos conectado, y sin clave configurada CeDesk nunca llama a Cevanos.** Cevanos es un producto alojado aparte, del mismo desarrollador, para agentes de atención al cliente con IA; al conectarlo llegan a CeDesk como tickets los chats de IA que necesitan a una persona, y aparecen botones de IA para resumir, sugerir una respuesta, mejorar y traducir, además de un informe de IA. Su página de precios muestra un plan gratuito y planes de pago.",
           "AI Triage, que sugiere intención, prioridad, equipo y etiquetas para cada ticket nuevo, puede ejecutarse en cambio con tu propia cuenta de OpenAI, Anthropic, Google Gemini o Amazon Bedrock. Según la documentación, CeDesk envía al proveedor que elijas el asunto del ticket y los mensajes recientes, tras quitar números de tarjeta y contraseñas.",
-          "En las páginas leídas no se nombra ningún servidor de modelos local; las funciones de IA van a Cevanos o al proveedor cuya clave introduces."
+          "La documentación no nombra ningún servidor de modelos local; las funciones de IA van a Cevanos o al proveedor cuya clave introduces."
         ],
         columns: [
           "Función",
@@ -1146,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Función": "Servidor de modelos local",
-            "Qué dice la documentación": "No se nombra en las páginas leídas"
+            "Qué dice la documentación": "No se nombra en la documentación"
           }
         ]
       },
@@ -1547,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Le README indique que CeDesk n’embarque aucune IA : chaque fonction d’IA est un appel vers un espace de travail Cevanos connecté, et sans clé renseignée CeDesk n’appelle jamais Cevanos.** Cevanos est un produit hébergé distinct, du même éditeur, pour des agents de service client à IA ; sa connexion fait arriver dans CeDesk, sous forme de tickets, les conversations d’IA qui nécessitent un humain, et ajoute des boutons d’IA pour résumer, suggérer une réponse, améliorer et traduire, ainsi qu’un rapport d’IA. Sa page de tarifs indique une offre gratuite et des offres payantes.",
           "AI Triage, qui suggère l’intention, la priorité, l’équipe et les étiquettes de chaque nouveau ticket, peut à la place fonctionner avec votre propre compte OpenAI, Anthropic, Google Gemini ou Amazon Bedrock. Selon la documentation, CeDesk envoie au fournisseur choisi l’objet du ticket et les derniers messages, après retrait des numéros de carte et des mots de passe.",
-          "Aucun serveur de modèles local n’est cité dans les pages lues ; les fonctions d’IA vont vers Cevanos ou vers le fournisseur dont vous saisissez la clé."
+          "La documentation ne cite aucun serveur de modèles local ; les fonctions d’IA vont vers Cevanos ou vers le fournisseur dont vous saisissez la clé."
         ],
         columns: [
           "Fonction",
@@ -1568,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Fonction: "Serveur de modèles local",
-            "Ce que dit la documentation": "Non cité dans les pages lues"
+            "Ce que dit la documentation": "Non cité dans la documentation"
           }
         ]
       },
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**READMEによるとCeDeskはAIを同梱せず、AI機能はすべて接続したCevanosのワークスペースへの呼び出しです。キーを設定しなければ、CeDeskがCevanosを呼び出すことはありません。** Cevanosは同じ開発元によるAIカスタマーサービスエージェント向けの別のホスト型製品です。接続すると、人の対応が必要なAIチャットがチケットとしてCeDeskに届き、要約、返信案、文章の改善、翻訳のAIボタンとAIレポートが使えます。料金ページには無料プランと有料プランが載っています。",
           "AI Triageは、新しいチケットごとに内容、優先度、担当チーム、タグを提案する機能で、代わりにOpenAI、Anthropic、Google Gemini、Amazon Bedrockの自分のアカウントでも動かせます。ドキュメントによると、CeDeskは、カード番号とパスワードを取り除いたうえで、チケットの件名と直近のメッセージを選んだ提供元に送ります。",
-          "読んだページにローカルのモデルサーバーの記載はありません。AI機能はCevanosか、キーを入力した提供元に送られます。"
+          "ドキュメントにローカルのモデルサーバーの記載はありません。AI機能はCevanosか、キーを入力した提供元に送られます。"
         ],
         columns: [
           "機能",
@@ -1990,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "機能": "ローカルのモデルサーバー",
-            "ドキュメントの記載": "読んだページに記載なし"
+            "ドキュメントの記載": "ドキュメントに記載なし"
           }
         ]
       },
@@ -2391,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**README 称 CeDesk 自身不带 AI：所有 AI 功能都是对已连接 Cevanos 工作区的调用，没有设置密钥时 CeDesk 不会调用 Cevanos。** Cevanos 是同一开发方推出的独立托管产品，用于 AI 客服智能体；连接后，需要人工处理的 AI 对话会作为工单进入 CeDesk，工单上会出现用于总结、建议回复、润色和翻译的 AI 按钮，另有 AI 报表。其价格页列出了免费套餐和付费套餐。",
           "AI Triage 会为每张新工单建议意图、优先级、团队和标签，也可以改用你自己的 OpenAI、Anthropic、Google Gemini 或 Amazon Bedrock 账号运行。据文档，CeDesk 会先去掉银行卡号和密码，再把工单主题和最近的消息发给你选定的服务商。",
-          "所读页面没有提到本地模型服务器；AI 功能会发往 Cevanos，或发往你填入密钥的服务商。"
+          "文档没有提到本地模型服务器；AI 功能会发往 Cevanos，或发往你填入密钥的服务商。"
         ],
         columns: [
           "功能",
@@ -2412,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "功能": "本地模型服务器",
-            "文档说明": "所读页面未提及"
+            "文档说明": "文档未提及"
           }
         ]
       },
@@ -2813,7 +2813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**O README diz que o CeDesk não traz IA própria: cada recurso de IA é uma chamada a um workspace da Cevanos conectado, e sem chave configurada o CeDesk nunca chama a Cevanos.** A Cevanos é um produto hospedado separado, do mesmo desenvolvedor, para agentes de atendimento com IA; ao conectá-la, as conversas de IA que precisam de uma pessoa chegam ao CeDesk como tickets, e surgem botões de IA para resumir, sugerir resposta, melhorar e traduzir, além de um relatório de IA. A página de preços dela lista um plano gratuito e planos pagos.",
           "O AI Triage, que sugere intenção, prioridade, equipe e etiquetas para cada novo ticket, pode em vez disso rodar na sua própria conta da OpenAI, Anthropic, Google Gemini ou Amazon Bedrock. Segundo a documentação, o CeDesk envia ao provedor escolhido o assunto do ticket e as mensagens recentes, depois de remover números de cartão e senhas.",
-          "Nenhum servidor de modelos local é citado nas páginas lidas; os recursos de IA vão para a Cevanos ou para o provedor cuja chave você informa."
+          "A documentação não cita nenhum servidor de modelos local; os recursos de IA vão para a Cevanos ou para o provedor cuja chave você informa."
         ],
         columns: [
           "Recurso",
@@ -2834,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Recurso: "Servidor de modelos local",
-            "O que a documentação diz": "Não citado nas páginas lidas"
+            "O que a documentação diz": "Não citado na documentação"
           }
         ]
       },
@@ -3235,7 +3235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**يقول README إن CeDesk لا يأتي بذكاء اصطناعي مدمج: كل ميزة ذكاء اصطناعي هي استدعاء لمساحة عمل Cevanos متصلة، وبلا مفتاح لا يستدعي CeDesk خدمة Cevanos أبدًا.** وCevanos منتج مستضاف منفصل من الجهة نفسها لوكلاء خدمة العملاء بالذكاء الاصطناعي؛ وعند ربطه تصل إلى CeDesk كتذاكر محادثات الذكاء الاصطناعي التي تحتاج إلى شخص، وتظهر أزرار ذكاء اصطناعي للتلخيص واقتراح الرد والتحسين والترجمة، إضافة إلى تقرير للذكاء الاصطناعي. وتعرض صفحة أسعاره خطة مجانية وخططًا مدفوعة.",
           "يمكن تشغيل AI Triage، الذي يقترح النية والأولوية والفريق والوسوم لكل تذكرة جديدة، بدلًا من ذلك بحسابك الخاص لدى OpenAI أو Anthropic أو Google Gemini أو Amazon Bedrock. ووفق التوثيق يرسل CeDesk موضوع التذكرة وأحدث الرسائل إلى المزوّد الذي تختاره، بعد إزالة أرقام البطاقات وكلمات المرور.",
-          "لا يُذكر خادم نماذج محلي في الصفحات المقروءة؛ وتذهب ميزات الذكاء الاصطناعي إلى Cevanos أو إلى المزوّد الذي تُدخل مفتاحه."
+          "لا يذكر التوثيق أي خادم نماذج محلي؛ وتذهب ميزات الذكاء الاصطناعي إلى Cevanos أو إلى المزوّد الذي تُدخل مفتاحه."
         ],
         columns: [
           "الميزة",
@@ -3256,7 +3256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الميزة": "خادم نماذج محلي",
-            "ما يقوله التوثيق": "غير مذكور في الصفحات المقروءة"
+            "ما يقوله التوثيق": "غير مذكور في التوثيق"
           }
         ]
       },
@@ -3657,7 +3657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**README에 따르면 CeDesk는 자체 AI를 포함하지 않으며, 모든 AI 기능은 연결된 Cevanos 워크스페이스에 대한 호출입니다. 키를 설정하지 않으면 CeDesk는 Cevanos를 호출하지 않습니다.** Cevanos는 같은 개발사가 만든 AI 고객 서비스 에이전트용 독립 호스팅 제품입니다. 연결하면 사람의 대응이 필요한 AI 채팅이 티켓으로 CeDesk에 들어오고, 요약, 답변 제안, 문장 다듬기, 번역 AI 버튼과 AI 리포트가 나타납니다. 가격 페이지에는 무료 플랜과 유료 플랜이 있습니다.",
           "새 티켓의 의도, 우선순위, 담당 팀, 태그를 제안하는 AI Triage는 대신 OpenAI, Anthropic, Google Gemini, Amazon Bedrock의 자체 계정으로 실행할 수도 있습니다. 문서에 따르면 CeDesk는 카드 번호와 비밀번호를 제거한 뒤 티켓 제목과 최근 메시지를 선택한 제공업체로 보냅니다.",
-          "읽은 페이지에는 로컬 모델 서버가 나와 있지 않습니다. AI 기능은 Cevanos나 키를 입력한 제공업체로 갑니다."
+          "문서에는 로컬 모델 서버가 나와 있지 않습니다. AI 기능은 Cevanos나 키를 입력한 제공업체로 갑니다."
         ],
         columns: [
           "기능",
@@ -3678,7 +3678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "기능": "로컬 모델 서버",
-            "문서 설명": "읽은 페이지에 언급 없음"
+            "문서 설명": "문서에 언급 없음"
           }
         ]
       },

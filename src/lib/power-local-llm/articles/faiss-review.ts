@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Features Confirmed by the Sources",
+        label: "Key Features",
         anchor: "key-features"
       },
       {
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limits and What We Could Not Verify",
+        label: "Limits",
         anchor: "limits"
       },
       {
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Von den Quellen belegte Funktionen",
+        label: "Wichtigste Funktionen",
         anchor: "key-features"
       },
       {
@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Grenzen und was wir nicht prüfen konnten",
+        label: "Grenzen",
         anchor: "limits"
       },
       {
@@ -835,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Funciones confirmadas por las fuentes",
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -855,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Límites y lo que no pudimos verificar",
+        label: "Límites",
         anchor: "limits"
       },
       {
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Fonctions confirmées par les sources",
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -1230,7 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limites et points non vérifiés",
+        label: "Limites",
         anchor: "limits"
       },
       {
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "情報源で確認できる機能",
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -1605,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "制限事項と確認できなかった点",
+        label: "制約",
         anchor: "limits"
       },
       {
@@ -1960,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Recursos confirmados pelas fontes",
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -1980,7 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limites e o que não pudemos verificar",
+        label: "Limites",
         anchor: "limits"
       },
       {
@@ -2335,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "الميزات التي تؤكدها المصادر",
+        label: "الميزات الرئيسية",
         anchor: "key-features"
       },
       {
@@ -2355,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "الحدود وما تعذر علينا التحقق منه",
+        label: "القيود",
         anchor: "limits"
       },
       {
@@ -2710,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "来源确认的功能",
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -2730,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "局限与未能核实的内容",
+        label: "使用限制",
         anchor: "limits"
       },
       {
@@ -3085,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "출처로 확인된 기능",
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
@@ -3105,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "한계와 확인하지 못한 사항",
+        label: "제약",
         anchor: "limits"
       },
       {

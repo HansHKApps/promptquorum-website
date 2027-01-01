@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "ebook2audiobook is a strong choice for turning your own DRM-free books into personal audiobooks on your hardware, in many languages. Before you publish or sell audio, pick an engine whose licence allows it. Set `DO_NOT_TRACK=1` if you want no crash reports."
+        content: "ebook2audiobook is a capable option for turning your own DRM-free books into personal audiobooks on your hardware, in many languages. XTTSv2 and the Fairseq MMS voices are non-commercial only, so before you publish or sell audio, pick an engine whose licence allows it. Set `DO_NOT_TRACK=1` if you want no crash reports."
       },
       sources: {
         id: "sources",
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Fazit",
-        content: "ebook2audiobook ist eine starke Wahl, um eigene DRM-freie Bücher auf der eigenen Hardware in vielen Sprachen zu persönlichen Hörbüchern zu machen. Wählen Sie vor Veröffentlichung oder Verkauf eine Engine, deren Lizenz das erlaubt. Mit `DO_NOT_TRACK=1` werden keine Absturzberichte gesendet."
+        content: "ebook2audiobook ist eine brauchbare Wahl, um eigene DRM-freie Bücher auf der eigenen Hardware in vielen Sprachen zu persönlichen Hörbüchern zu machen. XTTSv2- und Fairseq-MMS-Stimmen sind nur nicht kommerziell nutzbar: Wählen Sie vor Veröffentlichung oder Verkauf eine Engine, deren Lizenz das erlaubt. Mit `DO_NOT_TRACK=1` werden keine Absturzberichte gesendet."
       },
       sources: {
         id: "sources",
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "ebook2audiobook est un très bon choix pour transformer vos livres sans DRM en livres audio personnels sur votre matériel, dans de nombreuses langues. Avant de publier ou de vendre l’audio, choisissez un moteur dont la licence le permet. Définissez `DO_NOT_TRACK=1` si vous ne voulez pas de rapports de plantage."
+        content: "ebook2audiobook est une option solide pour transformer vos livres sans DRM en livres audio personnels sur votre matériel, dans de nombreuses langues. Les voix XTTSv2 et Fairseq MMS sont réservées à un usage non commercial : avant de publier ou de vendre l’audio, choisissez un moteur dont la licence le permet. Définissez `DO_NOT_TRACK=1` si vous ne voulez pas de rapports de plantage."
       },
       sources: {
         id: "sources",
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredicto",
-        content: "ebook2audiobook es una muy buena opción para convertir tus libros sin DRM en audiolibros personales en tu hardware, en muchos idiomas. Antes de publicar o vender audio, elige un motor cuya licencia lo permita. Define `DO_NOT_TRACK=1` si no quieres informes de fallos."
+        content: "ebook2audiobook es una opción capaz para convertir tus libros sin DRM en audiolibros personales en tu hardware, en muchos idiomas. Las voces XTTSv2 y Fairseq MMS son solo de uso no comercial: antes de publicar o vender audio, elige un motor cuya licencia lo permita. Define `DO_NOT_TRACK=1` si no quieres informes de fallos."
       },
       sources: {
         id: "sources",
@@ -2068,7 +2068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredito",
-        content: "O ebook2audiobook é uma ótima escolha para transformar seus livros sem DRM em audiolivros pessoais no seu hardware, em muitos idiomas. Antes de publicar ou vender o áudio, escolha um motor cuja licença permita. Defina `DO_NOT_TRACK=1` se não quiser relatórios de falhas."
+        content: "O ebook2audiobook é uma opção capaz para transformar seus livros sem DRM em audiolivros pessoais no seu hardware, em muitos idiomas. As vozes XTTSv2 e Fairseq MMS são só para uso não comercial: antes de publicar ou vender o áudio, escolha um motor cuja licença permita. Defina `DO_NOT_TRACK=1` se não quiser relatórios de falhas."
       },
       sources: {
         id: "sources",
@@ -2469,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "まとめ",
-        content: "ebook2audiobookは、DRMのない自分の本を手元のハードウェアで多くの言語の個人用オーディオブックにするのに有力な選択肢です。公開や販売の前に、それを許すライセンスのエンジンを選んでください。障害報告を送りたくない場合は`DO_NOT_TRACK=1`を設定します。"
+        content: "ebook2audiobookは、DRMのない自分の本を手元のハードウェアで多くの言語の個人用オーディオブックにするのに使える選択肢です。XTTSv2とFairseq MMSの音声は非商用のみのため、公開や販売の前に、それを許すライセンスのエンジンを選んでください。障害報告を送りたくない場合は`DO_NOT_TRACK=1`を設定します。"
       },
       sources: {
         id: "sources",
@@ -2870,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "结论",
-        content: "想在自己的硬件上把无 DRM 的书做成多种语言的个人有声书，ebook2audiobook 是很好的选择。发布或出售音频前，请选用许可允许的引擎。不想发送崩溃报告，请设置 `DO_NOT_TRACK=1`。"
+        content: "想在自己的硬件上把无 DRM 的书做成多种语言的个人有声书，ebook2audiobook 是可用的选择。XTTSv2 和 Fairseq MMS 语音仅限非商业使用，因此发布或出售音频前，请选用许可允许的引擎。不想发送崩溃报告，请设置 `DO_NOT_TRACK=1`。"
       },
       sources: {
         id: "sources",
@@ -3271,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "الخلاصة",
-        content: "يُعد ebook2audiobook خيارًا قويًا لتحويل كتبك الخالية من DRM إلى كتب صوتية شخصية على عتادك وبلغات كثيرة. قبل نشر الصوت أو بيعه اختر محركًا تسمح رخصته بذلك. واضبط `DO_NOT_TRACK=1` إن كنت لا تريد تقارير الأعطال."
+        content: "يُعد ebook2audiobook خيارًا مناسبًا لتحويل كتبك الخالية من DRM إلى كتب صوتية شخصية على عتادك وبلغات كثيرة. أصوات XTTSv2 وFairseq MMS للاستخدام غير التجاري فقط، لذا اختر قبل نشر الصوت أو بيعه محركًا تسمح رخصته بذلك. واضبط `DO_NOT_TRACK=1` إن كنت لا تريد تقارير الأعطال."
       },
       sources: {
         id: "sources",
@@ -3672,7 +3672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "결론",
-        content: "ebook2audiobook은 DRM 없는 내 책을 내 하드웨어에서 여러 언어의 개인용 오디오북으로 만들기에 좋은 선택입니다. 음성을 공개하거나 판매하기 전에 라이선스가 허용하는 엔진을 고르십시오. 충돌 보고를 원치 않으면 `DO_NOT_TRACK=1`을 설정하십시오."
+        content: "ebook2audiobook은 DRM 없는 내 책을 내 하드웨어에서 여러 언어의 개인용 오디오북으로 만들기에 쓸 만한 선택입니다. XTTSv2와 Fairseq MMS 음성은 비상업적 사용만 가능하므로, 음성을 공개하거나 판매하기 전에 라이선스가 허용하는 엔진을 고르십시오. 충돌 보고를 원치 않으면 `DO_NOT_TRACK=1`을 설정하십시오."
       },
       sources: {
         id: "sources",

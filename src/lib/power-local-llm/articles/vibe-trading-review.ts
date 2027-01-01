@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: "[BankMCP](/de/power-local-llm/bankmcp-review)",
-            "Preis / Lizenz": "Siehe Testbericht",
+            "Preis / Lizenz": "Siehe Rezension",
             "Wichtigster Unterschied": "Zugriff auf Bankdaten für KI-Werkzeuge, keine Marktrecherche"
           }
         ],
