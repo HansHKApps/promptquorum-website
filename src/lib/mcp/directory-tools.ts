@@ -23,6 +23,7 @@ import {
 import { CATEGORY_SUB_GROUP } from '@/lib/power-local-llm/apps/categories'
 import type { OSKey, ToolRecord, UseCaseKey } from '@/lib/power-local-llm/apps/types'
 import { STACK_RECIPES } from '@/lib/power-local-llm/stacks'
+import { resolveMatches } from '@/lib/power-local-llm/alternatives/resolve'
 import { ALL_CLOUD_APPS, matchCloudApp, normalizeQuery } from '@/lib/power-local-llm/alternatives/match'
 import { HANDS_ON_TEST_SLUGS, handsOnTestUrl } from '@/lib/hands-on-tests/links'
 import { getHandsOnTest } from '@/lib/hands-on-tests'
@@ -384,27 +385,27 @@ export function recommendStack(args: RecommendStackArgs) {
   }
 }
 
+const MAX_ALTERNATIVES = 20
+
 // --- find_local_alternative -------------------------------------------------
 
 export function findLocalAlternative(args: { cloudApp: string }) {
   const m = matchCloudApp(args.cloudApp)
   if (m.kind === 'hit') {
     const c = m.app
-    const alternatives = c.localMatches
-      .map((lm) => {
-        const app = localAiApps.find((a) => a.slug === lm.slug)
-        if (!app) return null
-        return { tier: lm.tier, basis: lm.basis, confidence: lm.confidence, app: summarize(app, 'unknown') }
-      })
-      .filter((x): x is NonNullable<typeof x> => x !== null)
+    const all = resolveMatches(c, localAiApps)
+    const alternatives = all
+      .slice(0, MAX_ALTERNATIVES)
+      .map((r) => ({ tier: r.tier ?? 'listed', note: r.note?.en ?? null, confidence: r.uncertain ? 'assumption' : 'sourced', app: summarize(r.tool, 'unknown') }))
     return {
       matched: true,
-      cloudApp: { name: c.name, vendor: c.vendor, category: c.category, summary: c.summary },
+      cloudApp: { name: c.name, vendor: c.vendor, category: c.category, summary: c.summary.en },
+      totalMatches: all.length,
       alternatives,
-      gapNote: c.gapNote ?? null,
+      gapNote: c.gapNote?.en ?? null,
       verifiedAt: c.verifiedAt,
       sources: c.sources,
-      tierMeaning: 'Tiers are editorial judgment about tool type and workflow (closest > similar > partial), not output quality. confidence "assumption" = not yet verified.',
+      tierMeaning: 'Tiers are editorial judgment about tool type and workflow (closest > similar > partial), not output quality. confidence "assumption" = not yet verified. "listed" = included by directory category and features, not compared by hand.',
       disclaimer: DIRECTORY_DISCLAIMER,
       instructions: `${ARTICLE_HINT} State the gapNote when present; never claim a local app matches a cloud model's output quality.`,
     }
@@ -415,7 +416,7 @@ export function findLocalAlternative(args: { cloudApp: string }) {
   return {
     matched: false,
     query: args.cloudApp,
-    coverage: 'Curated cloud→local mappings currently cover image generation and voice/audio tools only.',
+    coverage: 'Curated cloud→local mappings currently cover the products in supportedCloudApps only.',
     supportedCloudApps: ALL_CLOUD_APPS.map((c) => ({ name: c.name, category: c.category })),
     directorySearch: fallback && fallback.totalMatches > 0 ? { totalMatches: fallback.totalMatches, results: fallback.results } : null,
     disclaimer: DIRECTORY_DISCLAIMER,
