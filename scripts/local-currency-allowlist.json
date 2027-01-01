@@ -337,6 +337,10 @@
       "reason": "All US-dollar prices (Weekly $4.90, Monthly $14.99, Pay As You Go $4.90/$9.90/$19.90, regular prices $5.90/$19.90) are SeparateVocals subscription and minute-pack prices billed by the vendor in USD only (via Waffo), not shop or retail prices.",
       "date": "2026-12-29"
     },
+    "src/lib/power-local-llm/articles/transcribeit-review.ts": {
+      "reason": "All dollar amounts are TranscribeIt licence prices set and billed by SoftOrbits in US dollars (from 6.99 a month on the product page, 49.99 on the order page); no hardware or shop prices.",
+        "date": "2027-01-01"
+      },
     "src/lib/power-local-llm/articles/voik-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices of Voik ($9, $29, $49, $99 a month, stated in US dollars on voik.app); no hardware or retail prices.",
       "date": "2027-01-01"

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '音声・動画向けオフライン文字起こしアプリおすすめ8選',
-  seoTitle: 'オフライン文字起こしアプリおすすめ8選｜音声・動画対応',
-  metaDescription: '音声や動画を自分の端末で文字起こしできる8つのアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの文字起こしアプリを選ぶべきか。自分の端末で動く8つのアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '録音を自分の端末でテキストに変える方法は、ほとんどが次の8つのアプリでカバーできます。{app:vibe-transcribe}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx}、{app:whisper-cpp}です。このリストは、パソコン、スマートフォン、自作コードのそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声認識タグの付いた{N}個のアプリをすべて載せています。',
+  title: '音声・動画向けオフライン文字起こしアプリおすすめ9選',
+  seoTitle: 'オフライン文字起こしアプリおすすめ9選｜音声・動画対応',
+  metaDescription: '音声や動画を自分の端末で文字起こしできる9つのアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの文字起こしアプリを選ぶべきか。自分の端末で動く9つのアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '録音を自分の端末でテキストに変える方法は、ほとんどが次の9つのアプリでカバーできます。{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx}、{app:whisper-cpp}です。このリストは、パソコン、スマートフォン、自作コードのそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声認識タグの付いた{N}個のアプリをすべて載せています。',
   audience: '音声を文字起こしサービスにアップロードせずに、インタビュー、講義、通話、動画をテキストにしたい人',
   readTime: '7分で読める',
   primaryTerm: 'オフライン文字起こしアプリ',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ8つの音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ9つの音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどの人向けの無料デスクトップアプリ：{app:vibe-transcribe}（Windows、macOS、Linux）。',
       'iPhoneとiPad：{app:aiko}（有料）または{app:private-transcriber}（無料）。',
       '字幕ファイル：{app:buzz-captions}。話者ラベルと文字起こしエディタ付きのLinux向け：{app:transcribe-offline}。',
       '自作コードから使う場合：{app:whisperx}または{app:whisper-cpp}。',
+      '録音フォルダーをSRT付きで処理（1日3ファイルまで無料）：{app:transcribeit}。',
       '音声入力（声で文字を打つ）や会議メモは別の用途で、それぞれ専用のリストがあります。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhoneまたはiPadで買い切り：**{app:aiko}。**無料：**{app:private-transcriber}。',
       '**Linuxで話者ラベルと文字起こしエディタを使う：**{app:transcribe-offline}。',
       '**自作のスクリプトやパイプライン：**単語単位のタイムスタンプと話者ラベルなら{app:whisperx}、サーバー機能付きのローカルエンジンなら{app:whisper-cpp}。',
+      '**インタビューや講義のフォルダーを、画面操作でテキストとSRTにする：**{app:transcribeit}。1日3ファイルまで無料。',
       '**特定の端末だけ：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac)、[Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Whisper.cppは、CPUとGPU向けに最適化された、MITライセンスの無料ローカル音声認識エンジンです。** [README](https://github.com/ggml-org/whisper.cpp)にはマイク入力のリアルタイム文字起こしのサンプルと、他のツールから呼び出せるHTTP文字起こしサーバーのサンプルが説明されており、[BuzzのREADME](https://github.com/chidiwilliams/buzz)もWhisper.cppを対応バックエンドとして挙げています。',
       skip: 'ターミナルに慣れていない場合は見送ってください。同じモデルをウィンドウで使うならVibeかBuzzを選びます。',
     },
+    {
+      slug: 'transcribeit',
+      role: 'SRT出力に対応したWindows向け一括文字起こし',
+      bestFor: '録音フォルダーの処理、SRTファイル',
+      why: '**TranscribeItは、音声・動画ファイルの一覧やフォルダー全体をWindowsパソコン上でテキストにします。** [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/)は、ローカルモデルでオフライン動作し、GPUは不要で、.txtとタイムコード付き.srtを書き出せると説明しています。提供元の[wingetの説明](https://github.com/microsoft/winget-pkgs/pull/517048)はParakeet V3モデル（約400 MB、初回のみダウンロード）を挙げ、提供元の[ソフト紹介記事](https://www.softorbits.net/how-to/best-audio-transcription-software.html)は話者ラベルと25言語に触れています。',
+      skip: 'ライブ音声入力、オープンソース、無制限の無料利用が必要なら見送ってください。録音済みファイル向けで、ソースは非公開、提供元によると無料モードは1日3ファイルまでです。言語は先に確認してください。製品ページは25言語に日本語を含めていますが、紹介記事の25言語の一覧に日本語はありません。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -145,7 +154,7 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'オフラインで使える最良の文字起こしアプリはどれですか。', a: 'パソコンで使うほとんどの人にはVibeです。無料でMITライセンスで、Windows、macOS、Linuxで動きます。iPhoneならAiko（有料・買い切り）かPrivate Transcriber Offline（無料）です。最適な選択は、端末と、字幕・話者ラベル・コードからの利用が必要かどうかによって変わります。' },
-      { q: 'これらのアプリのうち無料なのはどれですか。', a: 'Vibe、Buzz（オープンソース版）、OpenASR、Private Transcriber Offline、Transcribe Offline、WhisperX、Whisper.cppは無料と記録されています。Aikoは買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。' },
+      { q: 'これらのアプリのうち無料なのはどれですか。', a: 'Vibe、Buzz（オープンソース版）、OpenASR、Private Transcriber Offline、Transcribe Offline、WhisperX、Whisper.cppは無料と記録されています。Aikoは買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。TranscribeItはフリーミアムで、1日3ファイルまで無料、有料ライセンスでこの上限がなくなります。' },
       { q: 'iPhoneで使えるのはどれですか。', a: 'このページのiPhone向けの候補はAikoとPrivate Transcriber Offlineの2つです。末尾の表には、「プラットフォーム」にiOSと表示されるタグ付きアプリをすべて載せています。' },
       { q: '話者を区別して表示できるアプリはどれですか。', a: 'Vibe、Buzz、OpenASR、Transcribe Offline、WhisperXのREADMEには、話者ラベル（ダイアライゼーション、話者の識別、話者の分離）が説明されています。Aikoの提供元は、話者の識別にはまだ対応していないとしています。Private Transcriber OfflineとWhisper.cppは、頼る前に提供元のページを確認してください。' },
       { q: '音声認識と音声入力の違いは何ですか。', a: '音声認識は、既存の録音やライブストリームを文字起こしにします。音声入力は、使っているアプリに話した内容をそのまま打ち込みます。両方できるアプリも多いですが、それぞれ主にどちらか一方のために作られています。' },

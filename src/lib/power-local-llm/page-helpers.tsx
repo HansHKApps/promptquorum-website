@@ -2028,6 +2028,7 @@ const HUB_THEMES: Array<{
       'phorminx-review',
       'bloks-review',
       'vibe-transcribe-review',
+      'transcribeit-review',
       'open-wispr-review',
       'localtext2voice-review',
       'dictate-keyboard-review',

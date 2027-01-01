@@ -1430,6 +1430,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'neuralnote-review': 'neuralnote-review',
   'waveprompt-review': 'waveprompt-review',
   'separatevocals-review': 'separatevocals-review',
+  'transcribeit-review': 'transcribeit-review',
   'crisp-video-review': 'crisp-video-review',
   'vieneu-tts-review': 'vieneu-tts-review',
   'nodetool-review': 'nodetool-review',
