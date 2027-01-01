@@ -53,7 +53,7 @@ export const app: ToolRecord = {
   compare: { inpainting: true, videoGeneration: true, lowVram: true },
   lastUpstreamUpdate: '2026-12-19',
   lastUpstreamUpdateSource: 'https://github.com/saddam213/AmuseAI/releases/tag/v4.4.0',
-  pqReview: { date: '2026-12-23', version: '4.4.0', versionSourceUrl: 'https://github.com/saddam213/AmuseAI/releases' },
+  pqReview: { date: '2027-01-01', version: '4.4.0', versionSourceUrl: 'https://github.com/saddam213/AmuseAI/releases' },
   tagline: {
     en: 'Free Windows studio for local AI image, video, music, speech and text generation on NVIDIA, AMD and Intel GPUs or Ryzen AI NPUs, source under Apache 2.0, no account',
     de: 'Kostenloses Windows-Studio für lokale KI-Bild-, Video-, Musik-, Sprach- und Textgenerierung auf NVIDIA-, AMD- und Intel-GPUs oder Ryzen-AI-NPUs, Quellcode unter Apache 2.0, ohne Konto',
@@ -67,5 +67,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'amuse-review',
   verdict: 'Best for Windows PC owners with an NVIDIA, AMD or Intel graphics card (or a Ryzen AI PC) who want a free local studio for images, video, music, speech and chat in one app, as the maker describes; limited to Windows, 8 GB of video memory or more for smaller image models and 16 GB or more recommended for video, NPU image generation that the maker tested on one chip only, a maker with no company named on the site, and speed and privacy claims PromptQuorum could not verify.',
-  lastVerifiedDate: '2026-12-23',
+  lastVerifiedDate: '2027-01-01',
 }

@@ -19,7 +19,9 @@ async function main() {
     const ids = new Set(Object.values<any>(a.sections).map((s) => s.id).concat('quick-answer'))
     const dead = (a.toc || []).filter((t: any) => !ids.has(t.anchor)).map((t: any) => t.anchor)
     if (dead.length) problems.push(`${lang}: toc without section ${dead.join(',')}`)
-    const n = JSON.stringify(a.sections).match(NOT_TESTED)?.length ?? 0
+    const hits = JSON.stringify(a.sections).match(new RegExp(`[^."]{0,80}(?:${NOT_TESTED.source})[^."]{0,40}`, "gi")) ?? []
+    const n = hits.length
+    if (n > 1 && process.env.SHOW) console.log(lang, hits)
     if (n > 1) problems.push(`${lang}: "not tested" ${n}x`)
     for (const s of Object.values<any>(a.sections)) {
       for (const row of s.rows || []) for (const c of s.columns || []) if (!(c in row)) problems.push(`${lang}: ${s.id} row lacks column "${c}"`)
