@@ -147840,5 +147840,161 @@
       "t14": "2027-01-15",
       "t28": "2027-01-29"
     }
+  },
+  {
+    "id": "15cf2449-fa0a-4e12-b07d-31e1d23e7e09",
+    "slug": "/power-local-llm/atlarix-review",
+    "date": "2027-01-01T11:24:46.958Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Atlarix Review: A Free Local AI Coding Agent for Devs",
+        "new": "Atlarix Review: A Cloud AI Agent with Local Roots"
+      }
+    ],
+    "reason": "Atlarix went cloud-only (v16.0.0); title and meta corrected",
+    "queries": [
+      "atlarix"
+    ],
+    "baseline": {
+      "position": 6.65,
+      "impressions": 282,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "506ac65c-f82a-496f-875e-8562c1a6c1dc",
+    "slug": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+    "date": "2027-01-01T11:18:09.465Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AMD Ryzen AI Halo Price and Specs: Reported $3,999+",
+        "new": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux"
+      }
+    ],
+    "reason": "AI computer page update: buy box, comparison table, dated price, new title",
+    "angle": "Windows or Linux",
+    "baseline": {
+      "position": 6.98,
+      "impressions": 20539,
+      "clicks": 185,
+      "ctr": 0.00900725449145528,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "983efb09-6a6d-4c42-a23b-55842fe3fb53",
+    "slug": "/local-llms/framework-desktop-local-ai-workstation",
+    "date": "2027-01-01T11:18:09.749Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Framework Desktop for Local AI: Specs, Price and Verdict",
+        "new": "Framework Desktop Price: 192 GB for Large Local AI"
+      }
+    ],
+    "reason": "AI computer page update: buy box, comparison table, dated price, new title",
+    "angle": "192 GB for large local AI",
+    "baseline": {
+      "position": 7.5,
+      "impressions": 15652,
+      "clicks": 56,
+      "ctr": 0.0035778175313059034,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f7d1d538-10ad-4781-832c-06b3f5a482aa",
+    "slug": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+    "date": "2027-01-01T11:18:09.999Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
+        "new": "GMKtec EVO-X2 Price: 128 GB Local AI, Two M.2 Slots"
+      }
+    ],
+    "reason": "AI computer page update: buy box, comparison table, dated price, new title",
+    "angle": "Two M.2 Slots for model storage",
+    "baseline": {
+      "position": 7.97,
+      "impressions": 8798,
+      "clicks": 32,
+      "ctr": 0.0036371902705160265,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "db2838fb-00eb-41ca-b7d9-56638cb37bae",
+    "slug": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+    "date": "2027-01-01T11:18:10.241Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "GMKtec EVO-X5 Pro vs NVIDIA DGX Spark: Specs and Price",
+        "new": "GMKtec EVO-X5 Pro Price: 192GB Local AI vs DGX Spark"
+      }
+    ],
+    "reason": "AI computer page update: buy box, comparison table, dated price, new title",
+    "angle": "192 GB in one mini PC",
+    "baseline": {
+      "position": 7.28,
+      "impressions": 2606,
+      "clicks": 27,
+      "ctr": 0.010360706062931695,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "64b6703c-b085-4bab-8212-92ba212f7187",
+    "slug": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+    "date": "2027-01-01T11:18:10.523Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Minisforum MS-S1 MAX for Local AI: Specs and Price",
+        "new": "Minisforum MS-S1 MAX Price: 128GB Local AI, Dual 10GbE"
+      }
+    ],
+    "reason": "AI computer page update: buy box, comparison table, dated price, new title",
+    "angle": "Dual 10GbE",
+    "baseline": {
+      "position": 8.26,
+      "impressions": 3215,
+      "clicks": 19,
+      "ctr": 0.005909797822706065,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d767530f-a13f-4ed3-ac8d-5a7aea37720c",
+    "slug": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
+    "date": "2027-01-01T11:18:10.826Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "HP Z2 Mini G1a for Local AI: Specs, Price and Verdict",
+        "new": "HP Z2 Mini G1a Price: 128GB Workstation for Local AI"
+      }
+    ],
+    "reason": "AI computer page update: buy box, comparison table, dated price, new title",
+    "angle": "Two Flex I/O slots",
+    "baseline": {
+      "position": 6.7,
+      "impressions": 3510,
+      "clicks": 21,
+      "ctr": 0.005982905982905983,
+      "period": "90d to 2027-01-01"
+    },
+    "deployedAt": null
   }
 ]

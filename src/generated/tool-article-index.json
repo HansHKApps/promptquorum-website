@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 918,
+    "totalCount": 919,
     "capped": true
   },
   "llama.cpp": {
@@ -183,6 +183,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "nvidia-dgx-spark-local-ai-workstation",
         "title": "NVIDIA DGX Spark Price and Specs for Local AI",
         "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
@@ -244,17 +252,9 @@
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 247,
+    "totalCount": 250,
     "capped": true
   },
   "LocalAI": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 440,
+    "totalCount": 441,
     "capped": true
   },
   "Atomic Chat": {
@@ -3214,7 +3214,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 35,
+    "totalCount": 34,
     "capped": true
   },
   "Cline": {
@@ -3300,7 +3300,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 77,
+    "totalCount": 76,
     "capped": true
   },
   "Atlarix": {
@@ -3308,21 +3308,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "PearAI": {
@@ -3446,7 +3438,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3918,7 +3910,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 60,
     "capped": true
   },
   "ShellGPT": {
@@ -9834,7 +9826,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Lemonade": {
@@ -10108,17 +10100,9 @@
         "url": "/power-local-llm/inferpal-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
+    "totalCount": 9,
     "capped": false
   },
   "OpenCode": {
@@ -15033,18 +15017,58 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
         "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "local-llms",
-        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
-        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "slug": "framework-desktop-local-ai-workstation",
+        "title": "Framework Desktop Price: 192 GB for Large Local AI",
+        "url": "/local-llms/framework-desktop-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x2-local-ai-workstation",
+        "title": "GMKtec EVO-X2 Price: 128 GB Local AI, Two M.2 Slots",
+        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
+        "title": "GMKtec EVO-X5 Pro Price and Specs: 192 GB for Local AI",
+        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "hp-z2-mini-g1a-local-ai-workstation",
+        "title": "HP Z2 Mini G1a Price and Specs for Local AI",
+        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "minisforum-ms-s1-max-local-ai-workstation",
+        "title": "Minisforum MS-S1 MAX Price and Specs for Local AI",
+        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
@@ -15062,49 +15086,9 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "70b-models-consumer-hardware",
-        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
-        "url": "/local-llms/70b-models-consumer-hardware",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "framework-desktop-local-ai-workstation",
-        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/framework-desktop-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
-        "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
-        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "hp-z2-mini-g1a-local-ai-workstation",
-        "title": "HP Z2 Mini G1a for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 25,
     "capped": true
   },
   "YoVoice": {
@@ -15754,7 +15738,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 186,
+    "totalCount": 185,
     "capped": true
   },
   "DoodleNote": {
@@ -20057,6 +20041,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voik-review",
         "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
         "url": "/power-local-llm/voik-review",
@@ -20118,17 +20110,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 610,
+    "totalCount": 609,
     "capped": true
   },
   "Qdrant": {
@@ -30918,9 +30902,9 @@
       {
         "cluster": "local-llms",
         "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
         "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
@@ -30964,14 +30948,6 @@
         "tier": "mentioned"
       },
       {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "microsoft-agent-framework-review",
         "title": "Microsoft Agent Framework Review: Features, Pricing, Alternatives",
@@ -30988,7 +30964,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
+    "totalCount": 9,
     "capped": false
   },
   "bolt.diy": {
@@ -45346,19 +45322,51 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "framework-desktop-local-ai-workstation",
+        "title": "Framework Desktop Price: 192 GB for Large Local AI",
+        "url": "/local-llms/framework-desktop-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x2-local-ai-workstation",
+        "title": "GMKtec EVO-X2 Price: 128 GB Local AI, Two M.2 Slots",
+        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
+        "title": "GMKtec EVO-X5 Pro Price and Specs: 192 GB for Local AI",
+        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "hp-z2-mini-g1a-local-ai-workstation",
+        "title": "HP Z2 Mini G1a Price and Specs for Local AI",
+        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-ai-agents-compared",
         "title": "Local AI Agents Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-agents-compared",
         "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
-        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -45371,38 +45379,6 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "framework-desktop-local-ai-workstation",
-        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/framework-desktop-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
-        "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
-        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "hp-z2-mini-g1a-local-ai-workstation",
-        "title": "HP Z2 Mini G1a for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
         "slug": "local-ai-workstations-strix-halo-vs-dgx-spark",
         "title": "Local AI Workstations: AMD Strix Halo vs. NVIDIA DGX Spark",
         "url": "/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark",
@@ -45410,15 +45386,15 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "minisforum-ms-s1-max-local-ai-workstation",
-        "title": "Minisforum MS-S1 MAX for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+        "cluster": "power-local-llm",
+        "slug": "asus-mini-pc-local-ai-2026",
+        "title": "ASUS Mini PC for Local AI: NUC 16 Pro vs. ExpertCenter PN55 (2026)",
+        "url": "/power-local-llm/asus-mini-pc-local-ai",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 25,
     "capped": true
   },
   "PentAGI": {
@@ -50984,7 +50960,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1075,
+    "totalCount": 1072,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
