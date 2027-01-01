@@ -171,7 +171,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Be careful: some local model weights, including OmniVoice, Fish Audio S2 Pro and Qwen-Image, carry non-commercial licences.",
           "Alternatives: [OpenChatCut](/power-local-llm/openchatcut-review) or [FableCut](/power-local-llm/fablecut-review) for other agent-driven editors."
         ],
-        note: "Read on 25 December 2026."
       },
       overview: {
         id: "what-is",
@@ -606,7 +605,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vorsicht: Manche lokalen Modellgewichte, darunter OmniVoice, Fish Audio S2 Pro und Qwen-Image, sind nur nichtkommerziell lizenziert.",
           "Alternativen: [OpenChatCut](/de/power-local-llm/openchatcut-review) oder [FableCut](/de/power-local-llm/fablecut-review) als weitere agentengesteuerte Editoren."
         ],
-        note: "Gelesen am 25. Dezember 2026."
       },
       overview: {
         id: "what-is",
@@ -973,7 +971,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Precaución: algunos pesos locales, como OmniVoice, Fish Audio S2 Pro y Qwen-Image, tienen licencia no comercial.",
           "Alternativas: [OpenChatCut](/es/power-local-llm/openchatcut-review) o [FableCut](/es/power-local-llm/fablecut-review) como otros editores manejados por agentes."
         ],
-        note: "Leído el 25 de diciembre de 2026."
       },
       overview: {
         id: "what-is",
@@ -1340,7 +1337,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prudence : certains poids locaux, dont OmniVoice, Fish Audio S2 Pro et Qwen-Image, ont une licence non commerciale.",
           "Alternatives : [OpenChatCut](/fr/power-local-llm/openchatcut-review) ou [FableCut](/fr/power-local-llm/fablecut-review), autres éditeurs pilotés par agent."
         ],
-        note: "Lu le 25 décembre 2026."
       },
       overview: {
         id: "what-is",
@@ -1707,7 +1703,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "注意：OmniVoice、Fish Audio S2 Pro、Qwen-Imageなど一部のローカルモデルの重みは非商用ライセンスです。",
           "代替：同じくエージェント操作型の[OpenChatCut](/ja/power-local-llm/openchatcut-review)や[FableCut](/ja/power-local-llm/fablecut-review)。"
         ],
-        note: "2026年12月25日に確認。"
       },
       overview: {
         id: "what-is",
@@ -2074,7 +2069,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Atenção: alguns pesos locais, como OmniVoice, Fish Audio S2 Pro e Qwen-Image, têm licença não comercial.",
           "Alternativas: [OpenChatCut](/pt/power-local-llm/openchatcut-review) ou [FableCut](/pt/power-local-llm/fablecut-review), outros editores conduzidos por agente."
         ],
-        note: "Lido em 25 de dezembro de 2026."
       },
       overview: {
         id: "what-is",
@@ -2441,7 +2435,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تنبيه: بعض أوزان النماذج المحلية مثل OmniVoice وFish Audio S2 Pro وQwen-Image برخص غير تجارية.",
           "البدائل: [OpenChatCut](/ar/power-local-llm/openchatcut-review) أو [FableCut](/ar/power-local-llm/fablecut-review)، محرران آخران يقودهما وكيل."
         ],
-        note: "قُرئ في 25 ديسمبر 2026."
       },
       overview: {
         id: "what-is",
@@ -2808,7 +2801,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "注意：OmniVoice、Fish Audio S2 Pro、Qwen-Image 等部分本地模型权重为非商业许可。",
           "替代选择：同样由智能体驱动的 [OpenChatCut](/zh/power-local-llm/openchatcut-review) 或 [FableCut](/zh/power-local-llm/fablecut-review)。"
         ],
-        note: "于 2026年12月25日阅读。"
       },
       overview: {
         id: "what-is",
@@ -3175,7 +3167,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "주의: OmniVoice, Fish Audio S2 Pro, Qwen-Image 등 일부 로컬 모델 가중치는 비상업 라이선스입니다.",
           "대안: 에이전트가 조작하는 다른 편집기 [OpenChatCut](/ko/power-local-llm/openchatcut-review)이나 [FableCut](/ko/power-local-llm/fablecut-review)."
         ],
-        note: "2026년 12월 25일에 읽음."
       },
       overview: {
         id: "what-is",

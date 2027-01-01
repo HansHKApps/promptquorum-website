@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado, formerly OpenPlaud, moves Plaud recordings onto your own server and can transcribe them for free with Whisper in your browser.** **For the Ollama route, note the [open user report](https://github.com/riffado/riffado/issues/377) about the Ogg audio format.**",
+    leadAnswerBlock: "**Riffado, formerly OpenPlaud, moves Plaud recordings onto your own server and can transcribe them for free with Whisper in your browser.** **For the Ollama route, note the [open user report](https://github.com/riffado/riffado/issues/377) that Ollama rejected the Ogg audio Riffado sent.**",
     quickAnswerTop: {
       en: {
         question: "What is Riffado?",
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado, früher OpenPlaud, holt Plaud-Aufnahmen auf Ihren eigenen Server und kann sie kostenlos mit Whisper im Browser transkribieren.** **Beim Weg über Ollama beachten Sie den [offenen Nutzerbericht](https://github.com/riffado/riffado/issues/377) zum Ogg-Audioformat.**",
+    leadAnswerBlock: "**Riffado, früher OpenPlaud, holt Plaud-Aufnahmen auf Ihren eigenen Server und kann sie kostenlos mit Whisper im Browser transkribieren.** **Beim Weg über Ollama beachten Sie den [offenen Nutzerbericht](https://github.com/riffado/riffado/issues/377) dazu, dass Ollama das von Riffado gesendete Ogg-Audio abgelehnt hat.**",
     quickAnswerTop: {
       de: {
         question: "Was ist Riffado?",
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado, antes OpenPlaud, trae tus grabaciones de Plaud a tu propio servidor y puede transcribirlas gratis con Whisper en el navegador.** **Para la vía de Ollama, ten en cuenta el [informe abierto](https://github.com/riffado/riffado/issues/377) sobre el formato de audio Ogg.**",
+    leadAnswerBlock: "**Riffado, antes OpenPlaud, trae tus grabaciones de Plaud a tu propio servidor y puede transcribirlas gratis con Whisper en el navegador.** **Para la vía de Ollama, ten en cuenta el [informe abierto](https://github.com/riffado/riffado/issues/377) según el cual Ollama rechazó el audio Ogg que envió Riffado.**",
     quickAnswerTop: {
       es: {
         question: "¿Qué es Riffado?",
@@ -1205,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado, ex-OpenPlaud, rapatrie vos enregistrements Plaud sur votre serveur et peut les transcrire gratuitement avec Whisper dans le navigateur.** **Pour la voie Ollama, notez le [signalement ouvert](https://github.com/riffado/riffado/issues/377) sur le format audio Ogg.**",
+    leadAnswerBlock: "**Riffado, ex-OpenPlaud, rapatrie vos enregistrements Plaud sur votre serveur et peut les transcrire gratuitement avec Whisper dans le navigateur.** **Pour la voie Ollama, notez le [signalement ouvert](https://github.com/riffado/riffado/issues/377) selon lequel Ollama a rejeté l’audio Ogg envoyé par Riffado.**",
     quickAnswerTop: {
       fr: {
         question: "Qu’est-ce que Riffado ?",
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado（旧OpenPlaud）は、Plaudの録音を自分のサーバーに取り込み、ブラウザ内のWhisperで無料で文字起こしできます。** **Ollamaを使う場合は、Ogg音声形式に関する[未解決の利用者報告](https://github.com/riffado/riffado/issues/377)をご確認ください。**",
+    leadAnswerBlock: "**Riffado（旧OpenPlaud）は、Plaudの録音を自分のサーバーに取り込み、ブラウザ内のWhisperで無料で文字起こしできます。** **Ollamaを使う場合は、OllamaがRiffadoから送られたOgg音声を拒否したという[未解決の利用者報告](https://github.com/riffado/riffado/issues/377)をご確認ください。**",
     quickAnswerTop: {
       ja: {
         question: "Riffadoとは何ですか。",
@@ -1947,7 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**O Riffado, antigo OpenPlaud, traz suas gravações do Plaud para o seu próprio servidor e pode transcrevê-las de graça com Whisper no navegador.** **Na rota pelo Ollama, observe o [relato em aberto](https://github.com/riffado/riffado/issues/377) sobre o formato de áudio Ogg.**",
+    leadAnswerBlock: "**O Riffado, antigo OpenPlaud, traz suas gravações do Plaud para o seu próprio servidor e pode transcrevê-las de graça com Whisper no navegador.** **Na rota pelo Ollama, observe o [relato em aberto](https://github.com/riffado/riffado/issues/377) de que o Ollama rejeitou o áudio Ogg enviado pelo Riffado.**",
     quickAnswerTop: {
       pt: {
         question: "O que é o Riffado?",
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado، المعروف سابقاً باسم OpenPlaud، ينقل تسجيلات Plaud إلى خادمك ويمكنه تفريغها مجاناً بنموذج Whisper داخل المتصفح.** **وفي مسار Ollama انتبه إلى [بلاغ المستخدم المفتوح](https://github.com/riffado/riffado/issues/377) بشأن صيغة الصوت Ogg.**",
+    leadAnswerBlock: "**Riffado، المعروف سابقاً باسم OpenPlaud، ينقل تسجيلات Plaud إلى خادمك ويمكنه تفريغها مجاناً بنموذج Whisper داخل المتصفح.** **وفي مسار Ollama انتبه إلى [بلاغ المستخدم المفتوح](https://github.com/riffado/riffado/issues/377) الذي يفيد بأن Ollama رفض صوت Ogg الذي أرسله Riffado.**",
     quickAnswerTop: {
       ar: {
         question: "ما هو Riffado؟",
@@ -2689,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado（原名 OpenPlaud）把 Plaud 录音取回到您自己的服务器，并可在浏览器中用 Whisper 免费转写。** **若走 Ollama 路线，请留意关于 Ogg 音频格式的[未解决用户反馈](https://github.com/riffado/riffado/issues/377)。**",
+    leadAnswerBlock: "**Riffado（原名 OpenPlaud）把 Plaud 录音取回到您自己的服务器，并可在浏览器中用 Whisper 免费转写。** **若走 Ollama 路线，请留意称 Ollama 拒绝了 Riffado 发送的 Ogg 音频的[未解决用户反馈](https://github.com/riffado/riffado/issues/377)。**",
     quickAnswerTop: {
       zh: {
         question: "Riffado 是什么？",
@@ -3060,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Whisper"
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Riffado(옛 이름 OpenPlaud)는 Plaud 녹음을 내 서버로 가져오며 브라우저의 Whisper로 무료 전사할 수 있습니다.** **Ollama를 쓴다면 Ogg 오디오 형식에 관한 [미해결 사용자 보고](https://github.com/riffado/riffado/issues/377)를 확인하십시오.**",
+    leadAnswerBlock: "**Riffado(옛 이름 OpenPlaud)는 Plaud 녹음을 내 서버로 가져오며 브라우저의 Whisper로 무료 전사할 수 있습니다.** **Ollama를 쓴다면 Ollama가 Riffado가 보낸 Ogg 오디오를 거부했다는 [미해결 사용자 보고](https://github.com/riffado/riffado/issues/377)를 확인하십시오.**",
     quickAnswerTop: {
       ko: {
         question: "Riffado란 무엇인가요?",

@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "What does OpenHack do?",
-        answer: "It scans your source code with an AI model, challenges each finding and attaches a proof of concept. It can also pentest web apps you are authorized to test, and keeps the dashboard and history on your computer.",
+        answer: "It scans your source code with an AI model, challenges each finding and attaches a proof of concept. It can also pentest web apps you are authorized to test, and keeps the dashboard and history on your computer. The source excerpts it needs go to the AI provider you choose.",
         bullets: [
           "AGPL-3.0 open source.",
           "Runs on macOS, Linux and Windows through WSL 2.",
@@ -453,7 +453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Was macht OpenHack?",
-        answer: "Es scannt Ihren Quellcode mit einem KI-Modell, hinterfragt jeden Befund und liefert einen Proof of Concept. Es kann auch berechtigte Web-App-Pentests ausführen; Dashboard und Verlauf bleiben auf Ihrem Rechner.",
+        answer: "Es scannt Ihren Quellcode mit einem KI-Modell, hinterfragt jeden Befund und liefert einen Proof of Concept. Es kann auch berechtigte Web-App-Pentests ausführen; Dashboard und Verlauf bleiben auf Ihrem Rechner. Die benötigten Code-Auszüge gehen an den KI-Anbieter Ihrer Wahl.",
         bullets: [
           "Open Source unter AGPL-3.0.",
           "Läuft unter macOS, Linux und Windows mit WSL 2.",
@@ -790,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Que fait OpenHack ?",
-        answer: "Il analyse votre code avec un modèle d’IA, remet en cause chaque résultat et joint une preuve de concept. Il peut aussi tester des applications web autorisées ; tableau de bord et historique restent sur votre ordinateur.",
+        answer: "Il analyse votre code avec un modèle d’IA, remet en cause chaque résultat et joint une preuve de concept. Il peut aussi tester des applications web autorisées ; tableau de bord et historique restent sur votre ordinateur. Les extraits de code nécessaires partent chez le fournisseur d’IA que vous choisissez.",
         bullets: [
           "Open source sous AGPL-3.0.",
           "Fonctionne sous macOS, Linux et Windows via WSL 2.",
@@ -1127,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Qué hace OpenHack?",
-        answer: "Analiza tu código con un modelo de IA, cuestiona cada hallazgo y adjunta una prueba de concepto. También puede probar aplicaciones web autorizadas; el panel y el historial se quedan en tu ordenador.",
+        answer: "Analiza tu código con un modelo de IA, cuestiona cada hallazgo y adjunta una prueba de concepto. También puede probar aplicaciones web autorizadas; el panel y el historial se quedan en tu ordenador. Los extractos de código necesarios van al proveedor de IA que elijas.",
         bullets: [
           "Código abierto con AGPL-3.0.",
           "Funciona en macOS, Linux y Windows con WSL 2.",
@@ -1464,7 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O que o OpenHack faz?",
-        answer: "Ele analisa seu código com um modelo de IA, contesta cada achado e anexa uma prova de conceito. Também pode testar aplicações web autorizadas; o painel e o histórico ficam no seu computador.",
+        answer: "Ele analisa seu código com um modelo de IA, contesta cada achado e anexa uma prova de conceito. Também pode testar aplicações web autorizadas; o painel e o histórico ficam no seu computador. Os trechos de código necessários vão para o provedor de IA que você escolher.",
         bullets: [
           "Código aberto com AGPL-3.0.",
           "Roda no macOS, no Linux e no Windows com WSL 2.",
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "OpenHackは何をするツールですか？",
-        answer: "AIモデルでソースコードをスキャンし、各指摘を再検証してPoCを添えます。許可されたWebアプリのペンテストもでき、ダッシュボードと履歴は自分のPCに残ります。",
+        answer: "AIモデルでソースコードをスキャンし、各指摘を再検証してPoCを添えます。許可されたWebアプリのペンテストもでき、ダッシュボードと履歴は自分のPCに残ります。必要なソースの抜粋は、選んだAIプロバイダーに送られます。",
         bullets: [
           "AGPL-3.0のオープンソース。",
           "macOS、Linux、WSL 2を使うWindowsで動きます。",
@@ -2138,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "OpenHack 能做什么？",
-        answer: "它用 AI 模型扫描源代码，复核每条发现并附上概念验证；还能对获授权的 Web 应用做渗透测试，仪表盘和历史记录留在你的电脑上。",
+        answer: "它用 AI 模型扫描源代码，复核每条发现并附上概念验证；还能对获授权的 Web 应用做渗透测试，仪表盘和历史记录留在你的电脑上。所需的代码片段会发送给你选择的 AI 提供商。",
         bullets: [
           "AGPL-3.0 开源。",
           "支持 macOS、Linux，以及通过 WSL 2 的 Windows。",
@@ -2475,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "ماذا يفعل OpenHack؟",
-        answer: "يفحص شيفرتك بنموذج ذكاء اصطناعي ويتحدى كل نتيجة ويرفق إثبات مفهوم. ويمكنه أيضًا اختبار تطبيقات الويب المصرّح بها، وتبقى اللوحة والسجل على حاسوبك.",
+        answer: "يفحص شيفرتك بنموذج ذكاء اصطناعي ويتحدى كل نتيجة ويرفق إثبات مفهوم. ويمكنه أيضًا اختبار تطبيقات الويب المصرّح بها، وتبقى اللوحة والسجل على حاسوبك. أما مقتطفات الشيفرة اللازمة فتُرسل إلى مزوّد الذكاء الاصطناعي الذي تختاره.",
         bullets: [
           "مفتوح المصدر بترخيص AGPL-3.0.",
           "يعمل على macOS وLinux وWindows عبر WSL 2.",
@@ -2812,7 +2812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "OpenHack은 무엇을 하나요?",
-        answer: "AI 모델로 소스 코드를 스캔하고 각 발견을 다시 검증해 개념 증명을 붙입니다. 권한이 있는 웹 앱의 침투 테스트도 할 수 있으며 대시보드와 기록은 내 컴퓨터에 남습니다.",
+        answer: "AI 모델로 소스 코드를 스캔하고 각 발견을 다시 검증해 개념 증명을 붙입니다. 권한이 있는 웹 앱의 침투 테스트도 할 수 있으며 대시보드와 기록은 내 컴퓨터에 남습니다. 필요한 소스 발췌는 선택한 AI 제공업체로 전송됩니다.",
         bullets: [
           "AGPL-3.0 오픈소스입니다.",
           "macOS, Linux, WSL 2를 쓰는 Windows에서 실행됩니다.",

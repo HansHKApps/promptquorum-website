@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "What does llamactl need besides itself?",
-        answer: "A backend it can start: llama-server from llama.cpp, MLX-LM on an Apple Silicon Mac, or vLLM, installed or run through Docker. llamactl itself is one program you download and run. It then runs them all from one web dashboard and one OpenAI-compatible endpoint.",
+        answer: "A backend it can start: llama-server from llama.cpp, MLX-LM on an Apple Silicon Mac, or vLLM, installed or run through Docker. llamactl itself is one program you download and run. llamactl then runs your model instances from one web dashboard and one OpenAI-compatible endpoint.",
         bullets: [
           "A web dashboard on port 8080 creates, starts and stops model instances.",
           "OpenAI-compatible requests are routed to an instance by name.",
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Was braucht llamactl außer sich selbst?",
-        answer: "Ein Backend, das es starten kann: llama-server von llama.cpp, MLX-LM auf einem Mac mit Apple Silicon oder vLLM, installiert oder über Docker betrieben. llamactl selbst ist ein einzelnes Programm zum Herunterladen und Starten. Damit steuern Sie alle über ein Web-Dashboard und einen OpenAI-kompatiblen Endpunkt.",
+        answer: "Ein Backend, das es starten kann: llama-server von llama.cpp, MLX-LM auf einem Mac mit Apple Silicon oder vLLM, installiert oder über Docker betrieben. llamactl selbst ist ein einzelnes Programm zum Herunterladen und Starten. llamactl steuert dann Ihre Modellinstanzen über ein Web-Dashboard und einen OpenAI-kompatiblen Endpunkt.",
         bullets: [
           "Ein Web-Dashboard auf Port 8080 legt Modellinstanzen an, startet und stoppt sie.",
           "OpenAI-kompatible Anfragen werden anhand des Namens an eine Instanz weitergeleitet.",
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "De quoi llamactl a-t-il besoin en plus de lui-même ?",
-        answer: "D’un backend qu’il peut démarrer : llama-server de llama.cpp, MLX-LM sur un Mac Apple Silicon, ou vLLM, installé ou lancé via Docker. llamactl lui-même est un seul programme à télécharger et à lancer. Vous les pilotez ensuite depuis un seul tableau de bord web et un point d’accès compatible OpenAI.",
+        answer: "D’un backend qu’il peut démarrer : llama-server de llama.cpp, MLX-LM sur un Mac Apple Silicon, ou vLLM, installé ou lancé via Docker. llamactl lui-même est un seul programme à télécharger et à lancer. llamactl pilote ensuite vos instances de modèles depuis un seul tableau de bord web et un point d’accès compatible OpenAI.",
         bullets: [
           "Un tableau de bord web sur le port 8080 crée, démarre et arrête des instances de modèles.",
           "Les requêtes compatibles OpenAI sont acheminées vers une instance selon son nom.",
@@ -1240,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Qué necesita llamactl además de sí mismo?",
-        answer: "Un backend que pueda arrancar: llama-server de llama.cpp, MLX-LM en un Mac con Apple Silicon o vLLM, instalado o ejecutado con Docker. llamactl en sí es un solo programa que se descarga y se ejecuta. Después los gestionas todos desde un panel web y un endpoint compatible con OpenAI.",
+        answer: "Un backend que pueda arrancar: llama-server de llama.cpp, MLX-LM en un Mac con Apple Silicon o vLLM, instalado o ejecutado con Docker. llamactl en sí es un solo programa que se descarga y se ejecuta. Después, llamactl gestiona tus instancias de modelos desde un panel web y un endpoint compatible con OpenAI.",
         bullets: [
           "Un panel web en el puerto 8080 crea, arranca y detiene instancias de modelos.",
           "Las peticiones compatibles con OpenAI se enrutan a una instancia por su nombre.",
@@ -1614,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O que o llamactl precisa além dele mesmo?",
-        answer: "Um backend que ele possa iniciar: o llama-server do llama.cpp, o MLX-LM em um Mac com Apple Silicon ou o vLLM, instalado ou executado via Docker. O llamactl em si é um único programa que você baixa e executa. Depois, você controla todos por um painel web e um endpoint compatível com a OpenAI.",
+        answer: "Um backend que ele possa iniciar: o llama-server do llama.cpp, o MLX-LM em um Mac com Apple Silicon ou o vLLM, instalado ou executado via Docker. O llamactl em si é um único programa que você baixa e executa. Depois, o llamactl controla suas instâncias de modelos por um painel web e um endpoint compatível com a OpenAI.",
         bullets: [
           "Um painel web na porta 8080 cria, inicia e para instâncias de modelos.",
           "Requisições compatíveis com a OpenAI são encaminhadas a uma instância pelo nome.",
@@ -1988,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "llamactl本体のほかに何が必要ですか？",
-        answer: "起動できるバックエンドが必要です。llama.cppのllama-server、Apple Silicon搭載MacのMLX-LM、またはvLLMのいずれかを、インストールするかDockerで実行します。llamactl自体はダウンロードして実行する単一のプログラムです。その後は一つのWebダッシュボードとOpenAI互換エンドポイントでまとめて扱えます。",
+        answer: "起動できるバックエンドが必要です。llama.cppのllama-server、Apple Silicon搭載MacのMLX-LM、またはvLLMのいずれかを、インストールするかDockerで実行します。llamactl自体はダウンロードして実行する単一のプログラムです。llamactlは、モデルのインスタンスを一つのWebダッシュボードとOpenAI互換エンドポイントでまとめて扱えます。",
         bullets: [
           "ポート8080のWebダッシュボードでモデルのインスタンスを作成・起動・停止します。",
           "OpenAI互換のリクエストは名前でインスタンスに振り分けられます。",
@@ -2362,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "除了 llamactl 本身，还需要什么？",
-        answer: "需要一个它能启动的后端：llama.cpp 的 llama-server、Apple Silicon Mac 上的 MLX-LM，或 vLLM，可以安装也可以通过 Docker 运行。llamactl 本身是一个下载后即可运行的单一程序。之后即可通过一个网页仪表盘和一个 OpenAI 兼容接口统一管理。",
+        answer: "需要一个它能启动的后端：llama.cpp 的 llama-server、Apple Silicon Mac 上的 MLX-LM，或 vLLM，可以安装也可以通过 Docker 运行。llamactl 本身是一个下载后即可运行的单一程序。之后 llamactl 通过一个网页仪表盘和一个 OpenAI 兼容接口统一管理你的模型实例。",
         bullets: [
           "8080 端口的网页仪表盘可创建、启动和停止模型实例。",
           "兼容 OpenAI 的请求按名称转发到对应实例。",
@@ -2736,7 +2736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "ماذا يحتاج llamactl إلى جانب نفسه؟",
-        answer: "يحتاج إلى واجهة خلفية يستطيع تشغيلها: llama-server من llama.cpp، أو MLX-LM على جهاز Mac بمعالج Apple Silicon، أو vLLM، مثبّتة أو مشغّلة عبر Docker. أما llamactl نفسه فبرنامج واحد تنزّله وتشغّله. ثم تديرها كلها من لوحة ويب واحدة ونقطة وصول متوافقة مع OpenAI.",
+        answer: "يحتاج إلى واجهة خلفية يستطيع تشغيلها: llama-server من llama.cpp، أو MLX-LM على جهاز Mac بمعالج Apple Silicon، أو vLLM، مثبّتة أو مشغّلة عبر Docker. أما llamactl نفسه فبرنامج واحد تنزّله وتشغّله. ثم يدير llamactl نسخ النماذج لديك من لوحة ويب واحدة ونقطة وصول متوافقة مع OpenAI.",
         bullets: [
           "لوحة ويب على المنفذ 8080 تنشئ نسخ النماذج وتشغّلها وتوقفها.",
           "تُوجَّه الطلبات المتوافقة مع OpenAI إلى النسخة المناسبة بحسب اسمها.",
@@ -3110,7 +3110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "llamactl 외에 무엇이 필요합니까?",
-        answer: "시작할 수 있는 백엔드가 필요합니다. llama.cpp의 llama-server, Apple Silicon Mac의 MLX-LM, 또는 vLLM을 설치하거나 Docker로 실행합니다. llamactl 자체는 내려받아 실행하는 단일 프로그램입니다. 그러면 하나의 웹 대시보드와 OpenAI 호환 엔드포인트로 모두 관리합니다.",
+        answer: "시작할 수 있는 백엔드가 필요합니다. llama.cpp의 llama-server, Apple Silicon Mac의 MLX-LM, 또는 vLLM을 설치하거나 Docker로 실행합니다. llamactl 자체는 내려받아 실행하는 단일 프로그램입니다. 그러면 llamactl이 하나의 웹 대시보드와 OpenAI 호환 엔드포인트로 모델 인스턴스를 관리합니다.",
         bullets: [
           "포트 8080의 웹 대시보드에서 모델 인스턴스를 만들고 시작하고 중지합니다.",
           "OpenAI 호환 요청은 이름에 따라 인스턴스로 전달됩니다.",

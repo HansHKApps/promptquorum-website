@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Latest release: 6.5.8, 15 December 2026, one of ten releases since 23 November 2026.",
-          "License: MIT for source up to v6.4.9, AGPL-3.0-or-later for v4.x and earlier, per the NOTICE file; no license statement for later binaries was found.",
+          "License: MIT for source from v5.0.0 through v6.4.9, AGPL-3.0-or-later for v4.x and earlier, per the NOTICE file; no license statement for later binaries was found.",
           "Data flow: requests go to the account or provider you select; the docs do not say what else leaves your computer.",
           "Installers: Windows .exe and .msi, macOS Apple silicon and Intel .dmg, Linux .deb and .rpm, per the release page."
         ],
@@ -366,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "Is EchoBird open source?",
-            a: "Partly. The NOTICE file says source up to v6.4.9 stays under MIT and that v6.4.9 was the last version with complete public desktop source; the README calls the current restriction temporary."
+            a: "Partly. The NOTICE file says source from v5.0.0 through v6.4.9 stays under MIT and that v6.4.9 was the last version with complete public desktop source; the README calls the current restriction temporary."
           },
           {
             q: "Can EchoBird run a model on my own computer?",
@@ -602,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Neuestes Release: 6.5.8 vom 15. Dezember 2026, eines von zehn Releases seit dem 23. November 2026.",
-          "Lizenz: laut NOTICE-Datei MIT für Quellcode bis v6.4.9 und AGPL-3.0-or-later für v4.x und früher; eine Lizenzangabe für spätere Binärdateien wurde nicht gefunden.",
+          "Lizenz: laut NOTICE-Datei MIT für Quellcode von v5.0.0 bis v6.4.9 und AGPL-3.0-or-later für v4.x und früher; eine Lizenzangabe für spätere Binärdateien wurde nicht gefunden.",
           "Datenfluss: Anfragen gehen an das gewählte Konto oder den gewählten Anbieter; was darüber hinaus Ihren Rechner verlässt, sagt die Dokumentation nicht.",
           "Installer: laut Release-Seite Windows .exe und .msi, macOS .dmg für Apple Silicon und Intel, Linux .deb und .rpm."
         ],
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "Ist EchoBird Open Source?",
-            a: "Teilweise. Die NOTICE-Datei sagt, Quellcode bis v6.4.9 bleibe unter MIT und v6.4.9 sei die letzte Version mit vollständigem öffentlichem Desktop-Quellcode; die README nennt die aktuelle Einschränkung vorübergehend."
+            a: "Teilweise. Die NOTICE-Datei sagt, Quellcode von v5.0.0 bis v6.4.9 bleibe unter MIT und v6.4.9 sei die letzte Version mit vollständigem öffentlichem Desktop-Quellcode; die README nennt die aktuelle Einschränkung vorübergehend."
           },
           {
             q: "Kann EchoBird ein Modell auf meinem eigenen Rechner ausführen?",
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Última versión: 6.5.8, del 15 de diciembre de 2026, una de diez versiones desde el 23 de noviembre de 2026.",
-          "Licencia: MIT para el código hasta la v6.4.9 y AGPL-3.0-or-later para la v4.x y anteriores, según el archivo NOTICE; no se encontró declaración de licencia para binarios posteriores.",
+          "Licencia: MIT para el código de la v5.0.0 a la v6.4.9 y AGPL-3.0-or-later para la v4.x y anteriores, según el archivo NOTICE; no se encontró declaración de licencia para binarios posteriores.",
           "Flujo de datos: las peticiones van a la cuenta o proveedor que elijas; la documentación no dice qué más sale de tu equipo.",
           "Instaladores: Windows .exe y .msi, macOS .dmg para Apple silicon e Intel, Linux .deb y .rpm, según la página de la versión."
         ],
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "¿Es EchoBird de código abierto?",
-            a: "En parte. El archivo NOTICE dice que el código hasta la v6.4.9 sigue bajo MIT y que la v6.4.9 fue la última versión con el código de escritorio público completo; el README califica de temporal la restricción actual."
+            a: "En parte. El archivo NOTICE dice que el código de la v5.0.0 a la v6.4.9 sigue bajo MIT y que la v6.4.9 fue la última versión con el código de escritorio público completo; el README califica de temporal la restricción actual."
           },
           {
             q: "¿Puede EchoBird ejecutar un modelo en mi propio equipo?",
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Dernière version : 6.5.8, le 15 décembre 2026, l’une de dix versions depuis le 23 novembre 2026.",
-          "Licence : MIT pour le code jusqu’à la v6.4.9 et AGPL-3.0-or-later pour la v4.x et antérieures, d’après le fichier NOTICE ; aucune déclaration de licence n’a été trouvée pour les binaires suivants.",
+          "Licence : MIT pour le code de la v5.0.0 à la v6.4.9 et AGPL-3.0-or-later pour la v4.x et antérieures, d’après le fichier NOTICE ; aucune déclaration de licence n’a été trouvée pour les binaires suivants.",
           "Flux de données : les requêtes vont au compte ou au fournisseur choisi ; la documentation ne dit pas ce qui quitte d’autre votre ordinateur.",
           "Installeurs : Windows .exe et .msi, macOS .dmg pour Apple silicon et Intel, Linux .deb et .rpm, d’après la page de la version."
         ],
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "EchoBird est-il open source ?",
-            a: "En partie. Le fichier NOTICE indique que le code jusqu’à la v6.4.9 reste sous MIT et que la v6.4.9 était la dernière version avec le code de bureau public complet ; le README qualifie la restriction actuelle de temporaire."
+            a: "En partie. Le fichier NOTICE indique que le code de la v5.0.0 à la v6.4.9 reste sous MIT et que la v6.4.9 était la dernière version avec le code de bureau public complet ; le README qualifie la restriction actuelle de temporaire."
           },
           {
             q: "EchoBird peut-il exécuter un modèle sur mon propre ordinateur ?",
@@ -1778,7 +1778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "最新リリース：6.5.8（2026年12月15日）。2026年11月23日以降の10件のリリースの1つです。",
-          "ライセンス：NOTICEファイルによると、v6.4.9までのソースはMIT、v4.x以前はAGPL-3.0-or-laterです。それ以降のバイナリのライセンス表記は見つかりませんでした。",
+          "ライセンス：NOTICEファイルによると、v5.0.0からv6.4.9までのソースはMIT、v4.x以前はAGPL-3.0-or-laterです。それ以降のバイナリのライセンス表記は見つかりませんでした。",
           "データの流れ：リクエストは選択したアカウントまたはプロバイダーへ送られます。それ以外に何がコンピューターから出るかはドキュメントに記載がありません。",
           "インストーラー：リリースページによると、Windowsは.exeと.msi、macOSはApple siliconとIntel向けの.dmg、Linuxは.debと.rpmです。"
         ],
@@ -2002,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "EchoBirdはオープンソースですか？",
-            a: "一部のみです。NOTICEファイルによると、v6.4.9までのソースはMITのままで、v6.4.9がデスクトップのソース全体が公開されていた最後のバージョンです。READMEは現在の制限を一時的としています。"
+            a: "一部のみです。NOTICEファイルによると、v5.0.0からv6.4.9までのソースはMITのままで、v6.4.9がデスクトップのソース全体が公開されていた最後のバージョンです。READMEは現在の制限を一時的としています。"
           },
           {
             q: "EchoBirdは自分のコンピューターでモデルを動かせますか？",
@@ -2170,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Última versão: 6.5.8, de 15 de dezembro de 2026, uma de dez versões desde 23 de novembro de 2026.",
-          "Licença: MIT para o código até a v6.4.9 e AGPL-3.0-or-later para a v4.x e anteriores, segundo o arquivo NOTICE; não foi encontrada declaração de licença para binários posteriores.",
+          "Licença: MIT para o código da v5.0.0 à v6.4.9 e AGPL-3.0-or-later para a v4.x e anteriores, segundo o arquivo NOTICE; não foi encontrada declaração de licença para binários posteriores.",
           "Fluxo de dados: as requisições vão para a conta ou o provedor escolhido; a documentação não diz o que mais sai do seu computador.",
           "Instaladores: Windows .exe e .msi, macOS .dmg para Apple silicon e Intel, Linux .deb e .rpm, segundo a página da versão."
         ],
@@ -2394,7 +2394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "O EchoBird é de código aberto?",
-            a: "Em parte. O arquivo NOTICE diz que o código até a v6.4.9 continua sob MIT e que a v6.4.9 foi a última versão com o código de desktop público completo; o README chama a restrição atual de temporária."
+            a: "Em parte. O arquivo NOTICE diz que o código da v5.0.0 à v6.4.9 continua sob MIT e que a v6.4.9 foi a última versão com o código de desktop público completo; o README chama a restrição atual de temporária."
           },
           {
             q: "O EchoBird pode executar um modelo no meu próprio computador?",
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "أحدث إصدار: 6.5.8 بتاريخ 15 ديسمبر 2026، وهو أحد عشرة إصدارات منذ 23 نوفمبر 2026.",
-          "الرخصة: MIT للمصدر حتى v6.4.9 وAGPL-3.0-or-later للإصدار v4.x وما قبله، بحسب ملف NOTICE؛ ولم يُعثر على بيان ترخيص للملفات الثنائية اللاحقة.",
+          "الرخصة: MIT للمصدر من v5.0.0 حتى v6.4.9 وAGPL-3.0-or-later للإصدار v4.x وما قبله، بحسب ملف NOTICE؛ ولم يُعثر على بيان ترخيص للملفات الثنائية اللاحقة.",
           "مسار البيانات: تذهب الطلبات إلى الحساب أو المزوّد الذي تختاره؛ ولا تذكر الوثائق ما الذي يغادر حاسوبك سوى ذلك.",
           "المثبّتات: بحسب صفحة الإصدار، ملفات .exe و.msi لنظام Windows، و.dmg لـ macOS على Apple silicon وIntel، و.deb و.rpm لنظام Linux."
         ],
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "هل EchoBird مفتوح المصدر؟",
-            a: "جزئيًا. يقول ملف NOTICE إن المصدر حتى v6.4.9 ما زال بموجب MIT وإن v6.4.9 كان آخر إصدار بمصدر سطح مكتب عام كامل؛ ويصف README القيد الحالي بأنه مؤقت."
+            a: "جزئيًا. يقول ملف NOTICE إن المصدر من v5.0.0 حتى v6.4.9 ما زال بموجب MIT وإن v6.4.9 كان آخر إصدار بمصدر سطح مكتب عام كامل؛ ويصف README القيد الحالي بأنه مؤقت."
           },
           {
             q: "هل يستطيع EchoBird تشغيل نموذج على حاسوبي؟",
@@ -2954,7 +2954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "最新版本：6.5.8（2026年12月15日），是 2026年11月23日以来的十个版本之一。",
-          "许可证：据 NOTICE 文件，v6.4.9 及之前的源码为 MIT，v4.x 及更早为 AGPL-3.0-or-later；未找到之后二进制文件的许可证声明。",
+          "许可证：据 NOTICE 文件，v5.0.0 至 v6.4.9 的源码为 MIT，v4.x 及更早为 AGPL-3.0-or-later；未找到之后二进制文件的许可证声明。",
           "数据流向：请求发往你选择的账号或服务商；文档未说明还有什么数据离开你的电脑。",
           "安装包：据发布页面，Windows 为 .exe 和 .msi，macOS 为 Apple silicon 和 Intel 的 .dmg，Linux 为 .deb 和 .rpm。"
         ],
@@ -3178,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "EchoBird 是开源的吗？",
-            a: "部分是。NOTICE 文件称 v6.4.9 及之前的源码仍为 MIT，v6.4.9 是最后一个公开完整桌面源码的版本；README 称当前的限制是暂时的。"
+            a: "部分是。NOTICE 文件称 v5.0.0 至 v6.4.9 的源码仍为 MIT，v6.4.9 是最后一个公开完整桌面源码的版本；README 称当前的限制是暂时的。"
           },
           {
             q: "EchoBird 能在我自己的电脑上运行模型吗？",
@@ -3346,7 +3346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "최신 릴리스: 6.5.8, 2026년 12월 15일. 2026년 11월 23일 이후 열 번의 릴리스 중 하나입니다.",
-          "라이선스: NOTICE 파일에 따르면 v6.4.9까지의 소스는 MIT, v4.x 이전은 AGPL-3.0-or-later입니다. 이후 바이너리의 라이선스 표기는 찾지 못했습니다.",
+          "라이선스: NOTICE 파일에 따르면 v5.0.0부터 v6.4.9까지의 소스는 MIT, v4.x 이전은 AGPL-3.0-or-later입니다. 이후 바이너리의 라이선스 표기는 찾지 못했습니다.",
           "데이터 흐름: 요청은 선택한 계정이나 제공업체로 갑니다. 그 밖에 컴퓨터에서 무엇이 나가는지는 문서에 나와 있지 않습니다.",
           "설치 파일: 릴리스 페이지에 따르면 Windows는 .exe와 .msi, macOS는 Apple silicon과 Intel용 .dmg, Linux는 .deb와 .rpm입니다."
         ],
@@ -3570,7 +3570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "EchoBird는 오픈소스입니까?",
-            a: "일부만 그렇습니다. NOTICE 파일에 따르면 v6.4.9까지의 소스는 MIT로 유지되며 v6.4.9가 데스크톱 소스 전체가 공개된 마지막 버전입니다. README는 현재의 제한을 일시적이라고 설명합니다."
+            a: "일부만 그렇습니다. NOTICE 파일에 따르면 v5.0.0부터 v6.4.9까지의 소스는 MIT로 유지되며 v6.4.9가 데스크톱 소스 전체가 공개된 마지막 버전입니다. README는 현재의 제한을 일시적이라고 설명합니다."
           },
           {
             q: "EchoBird는 내 컴퓨터에서 모델을 실행할 수 있습니까?",
