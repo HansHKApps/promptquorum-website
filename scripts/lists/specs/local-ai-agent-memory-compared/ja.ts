@@ -127,7 +127,7 @@ export const copy: GuideCopy = {
       '[ローカルAI個人アシスタント比較](/power-local-llm/local-ai-personal-assistants-compared)：メモリを機能の1つとして持つアシスタントの比較。',
       '[ローカルのコーディング支援・エージェント・ワークフローツール比較](/power-local-llm/local-llm-code-development-compared)：コーディング支援、エージェントフレームワーク、ワークフローツールを比べる総合ガイド。',
       '[ローカルAI向けMCPサーバーとスキルのおすすめ](/power-local-llm/best-local-mcp-servers)：メモリサーバーを含むMCPサーバーについて、理由付きの8つのおすすめを載せた一覧。このガイドにおすすめはありません。',
-      '[ローカルAIエージェントの一覧](/power-local-llm/best-local-ai-agents)：理由付きの8つのおすすめを載せたエージェントの一覧。',
+      '[ローカルAIエージェントの一覧](/power-local-llm/best-local-ai-agents)：理由付きの9つのおすすめを載せたエージェントの一覧。',
       '[ローカルRAGツールおすすめ](/local-llms/best-local-rag-tools)：ローカルでの文書検索側の一覧。',
       '[OllamaでMCPを設定する：ローカルモデルをファイル、データベース、APIにつなぐ](/power-local-llm/local-ai-agents-with-mcp)：1つのローカルモデルとMCPツール向けの手順解説。',
       '[ローカルAIアプリのディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込んで探せます。',

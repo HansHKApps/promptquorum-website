@@ -2067,6 +2067,7 @@ const HUB_THEMES: Array<{
       'mercury-cli-review',
       'localbrief-review',
       'vegaflow-review',
+      'voik-review',
       'localdive-review',
       'media-search-review',
       'arden-review',

@@ -1891,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[로컬 AI 에이전트 비교](/ko/power-local-llm/local-ai-agents-compared): 긴 작업을 하고 코드를 쓰는 에이전트에 대한 같은 종류의 비교입니다. 여러 앱이 두 태그를 모두 가지고 있으며, 이 가이드는 비서 쪽을 다룹니다.`,
           `[로컬 AI 노트 앱 비교](/ko/power-local-llm/local-ai-notes-apps-compared)와 [로컬 AI 회의록 앱 비교](/ko/power-local-llm/local-ai-meeting-notes-apps-compared): 마지막 종류에 속하는 단일 용도 앱에 대한 같은 종류의 비교.`,
           `[로컬 MCP 서버 비교](/ko/power-local-llm/local-mcp-servers-compared): AI 앱을 내 데이터에 연결하는 MCP 서버에 대한 같은 종류의 비교로, 커넥터 종류의 바탕이 되는 개념을 다룹니다.`,
-          `[로컬 AI 에이전트 추천 8선](/ko/power-local-llm/best-local-ai-agents), [로컬 AI 채팅 앱 추천 8선](/ko/power-local-llm/best-local-ai-chat-apps), [로컬 AI 노트 앱과 플러그인 추천](/ko/power-local-llm/best-local-ai-notes-apps): 인접한 용도의 추천 목록.`,
+          `[로컬 AI 에이전트 추천 9선](/ko/power-local-llm/best-local-ai-agents), [로컬 AI 채팅 앱 추천 9선](/ko/power-local-llm/best-local-ai-chat-apps), [로컬 AI 노트 앱과 플러그인 추천](/ko/power-local-llm/best-local-ai-notes-apps): 인접한 용도의 추천 목록.`,
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.`,
         ],
       },
