@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "Is HeyNixi free?",
         answer: "Yes, according to the maker: dictation has no word limit and everything in the free version stays free. A future subscription may add features or computing power.",
         bullets: [
-          "Hold Right Alt, speak, and the text is typed into the focused field.",
+          "Hold Right Alt (Right Option on a Mac), speak, and the text is typed into the focused field.",
           "Version 0.7 adds clicking, typing and scrolling by voice.",
           "Closed source, per the maker's email."
         ],
@@ -166,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install HeyNixi",
         content: "**Check the unsigned installers, the daily check-in and the closed-source licence first.**",
         items: [
-          "Download: [heynixi.app](https://heynixi.app/) offers Windows, Mac and Linux builds, and the [v0.7.0 release](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) lists all three files; the website asks for your email before the Windows download.",
+          "Download: [heynixi.app](https://heynixi.app/) offers Windows, Mac and Linux builds, and the [v0.7.0 release](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) lists all three files; the website asks for your email before a download.",
           "The installers are not code-signed, as the release notes say, so Windows and macOS show warnings, and Windows Smart App Control may block the installer completely.",
           "A once-a-day check-in sends the version and system; the [privacy page](https://heynixi.app/privacy) lists no setting to turn it off, and the maker confirmed this by email.",
           "The app is closed source, and the maker publishes a [licence agreement](https://heynixi.app/eula).",
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "What Is HeyNixi?",
         content: [
           "**HeyNixi is a voice layer for your desktop that sits at the top of the screen.** The [maker's site](https://heynixi.app/) describes dictating into any focused text field, a drafting mode, and commands to open apps and websites, set timers and reminders, keep a list, find files and control music and volume.",
-          "The site calls the product Nixi and says it cannot operate every app or understand every request. Version 0.7 can work through a whole job step by step in the window you have open."
+          "The site calls the product Nixi and cautions that some apps and some requests are beyond it. On Windows, version 0.7 can work through a whole job step by step in the window you have open."
         ]
       },
       getIt: {
@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Download the file for your system from [heynixi.app](https://heynixi.app/) or the [v0.7.0 release](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) and compare its SHA-256 checksum.",
           "Windows: run the installer, then More info and Run anyway if warned. Mac: drag heynixi into Applications, then allow it with Open Anyway.",
           "Linux: run `sudo apt install ./heynixi-linux.deb`, log out and choose Ubuntu on Xorg at the login screen.",
-          "Allow the microphone, hold Right Alt and speak into any text field.",
+          "Allow the microphone, hold Right Alt (Right Option on a Mac) and speak into any text field.",
           "For questions and writing, pick a brain model in the settings."
         ]
       },
@@ -280,8 +280,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**From the maker's website and the 0.7 release notes; some features are on Windows first.**"
         ],
         items: [
-          "**Dictation.** Hold Right Alt, speak, and the text is typed into the focused field; the maker says dictation is free with no word limit.",
-          "**Control by voice.** Click, type and scroll in the open app, or hand over a whole job. It asks before pressing a Pay, Buy or Book now button, but sends or deletes when you tell it to.",
+          "**Dictation.** Hold Right Alt (Right Option on a Mac), speak, and the text is typed into the focused field; the maker says dictation is free with no word limit.",
+          "**Control by voice.** Click, type and scroll in the open app, or, on Windows, hand over a whole job. It asks before pressing a Pay, Buy or Book now button, but sends or deletes when you tell it to.",
           "**Voice commands.** Open apps and websites, set timers and reminders, keep a list, find files and control music and volume.",
           "**Explain this.** Ask about what is on your screen.",
           "**Meeting notes and interview help (beta).** Notes are written on your computer; tell everyone before you start.",
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Speech.** Dictation runs on your computer; an optional Whisper download adds languages.",
           "**Brain by graphics memory.** The site suggests Qwen3.5 0.8B up to 4 GB, Qwen3.5 2B for 6 to 10 GB and Bonsai 27B from 11 GB.",
-          "**Mac.** With 16 GB of memory or more the site suggests Bonsai 27B.",
+          "**Mac.** For Macs from 16 GB of memory up, the site names Bonsai 27B as the usual pick.",
           "**Own server.** You can connect your own local model server."
         ]
       },
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "Usage Examples",
         items: [
-          "**Dictate.** Hold Right Alt and speak an email or note into the focused field.",
+          "**Dictate.** Hold Right Alt (Right Option on a Mac) and speak an email or note into the focused field.",
           "**Control an app.** Say \"click File\", \"type hello there\" or \"scroll down\".",
           "**Ask about the screen.** Say \"explain this\".",
           "**Wake it hands-free.** Say \"Hey Nixi\"; you can turn that off in the settings."
@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: "[VoiceInk](/power-local-llm/voiceink-review)",
             "Price model": "Paid, one time",
-            Platforms: "macOS",
+            Platforms: "macOS, iOS",
             "Key difference": "Published source code and local speech models"
           },
           {
@@ -362,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: "[Weesper Neon Flow](/power-local-llm/weesper-neon-flow-review)",
-            "Price model": "Paid after trial",
+            "Price model": "15-day trial, then paid or limited free plan",
             Platforms: "macOS, Windows",
             "Key difference": "The maker says recognition runs on your computer"
           },
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Which AI model does it use?",
-            a: "Dictation and commands need none. For questions and writing you can use a model HeyNixi downloads, your own local server or an online account; with an online brain, your requests go to that service."
+            a: "Dictation and commands need none. For questions and writing you can use a model HeyNixi downloads, your own local server or, for the agent on Windows, an online account; with an online brain, your requests go to that service."
           },
           {
             q: "Which languages does it understand?",
@@ -417,11 +417,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "Sources",
         items: [
-          "[HeyNixi website](https://heynixi.app/), read 1 January 2027, and its [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), read 28 December 2026.",
+          "[HeyNixi website](https://heynixi.app/), read 1 January 2027, and its [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), read 1 January 2027.",
           "[Privacy policy](https://heynixi.app/privacy), updated 28 December 2026.",
           "[GitHub release 0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0), notes and assets, 31 December 2026.",
           "Emails from the maker, 28 and 30 December 2026: closed source, Blackwood Research, Toronto, corrections and maker notes.",
-          "[Licence agreement](https://heynixi.app/eula), read 30 December 2026."
+          "[Licence agreement](https://heynixi.app/eula), read 1 January 2027."
         ]
       },
       relatedReading: {
@@ -443,29 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: "en",
       datePublished: "2026-12-28",
       dateModified: "2026-12-30",
-      author: {
-        "@type": "Person",
-        "@id": "https://www.promptquorum.com/author/hans-kuepper",
-        name: "Hans Kuepper",
-        alternateName: "Hans Küpper",
-        url: "https://www.promptquorum.com/author/hans-kuepper",
-        jobTitle: "Founder & Developer",
-        description: "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
-        image: "https://www.promptquorum.com/images/hans-kuepper.jpg",
-        worksFor: {
-          "@id": "https://www.promptquorum.com/#organization"
-        },
-        homeLocation: {
-          "@type": "Place",
-          name: "Baden-Württemberg, Germany"
-        },
-        sameAs: [
-          "https://www.linkedin.com/in/hanskuepper/",
-          "https://x.com/HansKuepperAPPs",
-          "https://github.com/HansHKApps",
-          "https://substack.com/@promptquorum"
-        ]
-      },
+      author: authorPerson(),
       publisher: {
         "@type": "Organization",
         name: "PromptQuorum",
@@ -558,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "Ist HeyNixi kostenlos?",
         answer: "Ja, laut Hersteller: Diktieren ist ohne Wortlimit, und alles aus der kostenlosen Version bleibt kostenlos. Ein künftiges Abo könnte Funktionen oder Rechenleistung ergänzen.",
         bullets: [
-          "Rechte Alt-Taste halten, sprechen, und der Text erscheint im aktiven Feld.",
+          "Rechte Alt-Taste (Mac: rechte Wahltaste) halten, sprechen, und der Text erscheint im aktiven Feld.",
           "Version 0.7 ergänzt Klicken, Tippen und Scrollen per Sprache.",
           "Nicht quelloffen, laut E-Mail des Herstellers."
         ],
@@ -672,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Vor der Installation von HeyNixi",
         content: "**Klären Sie zuerst die unsignierten Installer, die tägliche Rückmeldung und die Closed-Source-Lizenz.**",
         items: [
-          "Download: [heynixi.app](https://heynixi.app/) bietet Builds für Windows, Mac und Linux, das [Release v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) listet alle drei Dateien; vor dem Windows-Download fragt die Website nach Ihrer E-Mail-Adresse.",
+          "Download: [heynixi.app](https://heynixi.app/) bietet Builds für Windows, Mac und Linux, das [Release v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) listet alle drei Dateien; vor dem Download fragt die Website nach Ihrer E-Mail-Adresse.",
           "Die Installer sind laut Versionshinweisen nicht signiert, daher warnen Windows und macOS; Smart App Control unter Windows kann den Installer ganz blockieren.",
           "Einmal täglich werden Version und System gemeldet; die [Datenschutzerklärung](https://heynixi.app/privacy) nennt keinen Schalter dafür, und der Hersteller hat das per E-Mail bestätigt.",
           "Die App ist Closed Source, und der Hersteller veröffentlicht eine [Lizenzvereinbarung](https://heynixi.app/eula).",
@@ -685,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Was ist HeyNixi?",
         content: [
           "**HeyNixi ist eine Sprachschicht für den Desktop, die am oberen Bildschirmrand sitzt.** Die [Website des Herstellers](https://heynixi.app/) beschreibt das Diktieren in jedes aktive Textfeld, einen Entwurfsmodus und Befehle, um Apps und Websites zu öffnen, Timer und Erinnerungen zu stellen, eine Liste zu führen, Dateien zu finden und Musik und Lautstärke zu steuern.",
-          "Die Website nennt das Produkt Nixi und sagt, es könne nicht jede App bedienen oder jede Anfrage verstehen. Version 0.7 kann eine ganze Aufgabe Schritt für Schritt im geöffneten Fenster abarbeiten."
+          "Die Website nennt das Produkt Nixi und sagt, es könne nicht jede App bedienen oder jede Anfrage verstehen. Unter Windows kann Version 0.7 eine ganze Aufgabe Schritt für Schritt im geöffneten Fenster abarbeiten."
         ]
       },
       getIt: {
@@ -775,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laden Sie die Datei für Ihr System von [heynixi.app](https://heynixi.app/) oder aus dem [Release v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) und vergleichen Sie die SHA-256-Prüfsumme.",
           "Windows: Installer starten, bei Warnung „More info“ und „Run anyway“. Mac: heynixi in „Programme“ ziehen und mit „Trotzdem öffnen“ erlauben.",
           "Linux: `sudo apt install ./heynixi-linux.deb` ausführen, abmelden und am Anmeldebildschirm „Ubuntu on Xorg“ wählen.",
-          "Mikrofon erlauben, rechte Alt-Taste halten und in ein Textfeld sprechen.",
+          "Mikrofon erlauben, rechte Alt-Taste (Mac: rechte Wahltaste) halten und in ein Textfeld sprechen.",
           "Für Fragen und Texte in den Einstellungen ein Modell wählen."
         ]
       },
@@ -786,8 +764,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Aus Website und Versionshinweisen zu 0.7; manche Funktionen gibt es zuerst unter Windows.**"
         ],
         items: [
-          "**Diktieren.** Rechte Alt-Taste halten, sprechen, der Text landet im aktiven Feld; laut Hersteller kostenlos und ohne Wortlimit.",
-          "**Steuern per Sprache.** In der geöffneten App klicken, tippen, scrollen oder eine ganze Aufgabe übergeben. Vor Bezahl-, Kauf- oder Buchungsknöpfen fragt es nach; Senden und Löschen führt es auf Zuruf aus.",
+          "**Diktieren.** Rechte Alt-Taste (Mac: rechte Wahltaste) halten, sprechen, der Text landet im aktiven Feld; laut Hersteller kostenlos und ohne Wortlimit.",
+          "**Steuern per Sprache.** In der geöffneten App klicken, tippen, scrollen oder unter Windows eine ganze Aufgabe übergeben. Vor Bezahl-, Kauf- oder Buchungsknöpfen fragt es nach; Senden und Löschen führt es auf Zuruf aus.",
           "**Sprachbefehle.** Apps und Websites öffnen, Timer und Erinnerungen setzen, Liste führen, Dateien finden, Musik und Lautstärke steuern.",
           "**Explain this.** Fragen zum Bildschirminhalt stellen.",
           "**Besprechungsnotizen und Interviewhilfe (Beta).** Notizen entstehen auf Ihrem Rechner; informieren Sie vorher alle Beteiligten.",
@@ -800,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Sprache.** Das Diktat läuft auf Ihrem Rechner; ein optionaler Whisper-Download ergänzt Sprachen.",
           "**Modell nach Grafikspeicher.** Die Website empfiehlt Qwen3.5 0.8B bis 4 GB, Qwen3.5 2B bei 6 bis 10 GB und Bonsai 27B ab 11 GB.",
-          "**Mac.** Ab 16 GB Speicher empfiehlt die Website Bonsai 27B.",
+          "**Mac.** Ab 16 GB Speicher empfiehlt die Website meist Bonsai 27B.",
           "**Eigener Server.** Sie können Ihren eigenen lokalen Modellserver anbinden."
         ]
       },
@@ -808,7 +786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "Anwendungsbeispiele",
         items: [
-          "**Diktieren.** Rechte Alt-Taste halten und eine E-Mail oder Notiz ins aktive Feld sprechen.",
+          "**Diktieren.** Rechte Alt-Taste (Mac: rechte Wahltaste) halten und eine E-Mail oder Notiz ins aktive Feld sprechen.",
           "**App steuern.** Sagen Sie „click File“, „type hello there“ oder „scroll down“.",
           "**Nach dem Bildschirm fragen.** Sagen Sie „explain this“.",
           "**Freihändig wecken.** Sagen Sie „Hey Nixi“; das lässt sich abschalten."
@@ -857,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: "[VoiceInk](/de/power-local-llm/voiceink-review)",
             Preismodell: "Kostenpflichtig, einmalig",
-            Plattformen: "macOS",
+            Plattformen: "macOS, iOS",
             Unterschied: "Veröffentlichter Quellcode und lokale Sprachmodelle"
           },
           {
@@ -868,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: "[Weesper Neon Flow](/de/power-local-llm/weesper-neon-flow-review)",
-            Preismodell: "Bezahlt nach Test",
+            Preismodell: "15 Tage Test, dann bezahlt oder begrenzter Gratisplan",
             Plattformen: "macOS, Windows",
             Unterschied: "Laut Hersteller Erkennung auf dem Rechner"
           },
@@ -906,7 +884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Welches KI-Modell nutzt es?",
-            a: "Diktat und Befehle brauchen keines. Für Fragen und Texte nutzen Sie ein von HeyNixi geladenes Modell, Ihren eigenen lokalen Server oder ein Online-Konto; bei einem Online-Modell gehen Ihre Anfragen an diesen Dienst."
+            a: "Diktat und Befehle brauchen keines. Für Fragen und Texte nutzen Sie ein von HeyNixi geladenes Modell, Ihren eigenen lokalen Server oder, für den Agenten unter Windows, ein Online-Konto; bei einem Online-Modell gehen Ihre Anfragen an diesen Dienst."
           },
           {
             q: "Welche Sprachen versteht es?",
@@ -923,11 +901,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "Quellen",
         items: [
-          "[HeyNixi-Website](https://heynixi.app/), gelesen am 1. Januar 2027, und der [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), gelesen am 28. Dezember 2026.",
+          "[HeyNixi-Website](https://heynixi.app/), gelesen am 1. Januar 2027, und der [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), gelesen am 1. Januar 2027.",
           "[Datenschutzerklärung](https://heynixi.app/privacy), Stand 28. Dezember 2026.",
           "[GitHub-Release 0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0), Hinweise und Dateien, 31. Dezember 2026.",
           "E-Mails des Herstellers vom 28. und 30. Dezember 2026: Closed Source, Blackwood Research, Toronto, Korrekturen und Herstellernotizen.",
-          "[Lizenzvereinbarung](https://heynixi.app/eula), gelesen am 30. Dezember 2026."
+          "[Lizenzvereinbarung](https://heynixi.app/eula), gelesen am 1. Januar 2027."
         ]
       },
       relatedReading: {
@@ -974,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "HeyNixi est-il gratuit ?",
         answer: "Oui, selon l’éditeur : la dictée est sans limite de mots et tout ce qui figure dans la version gratuite le restera. Un futur abonnement pourrait ajouter des fonctions ou de la puissance de calcul.",
         bullets: [
-          "Maintenez Alt droit, parlez : le texte s’écrit dans le champ actif.",
+          "Maintenez Alt droit (Mac : Option droite), parlez : le texte s’écrit dans le champ actif.",
           "La version 0.7 ajoute le clic, la saisie et le défilement à la voix.",
           "Code fermé, selon le courriel de l’éditeur."
         ],
@@ -1088,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer HeyNixi",
         content: "**Vérifiez d’abord les installeurs non signés, la connexion quotidienne et la licence à code source fermé.**",
         items: [
-          "Téléchargement : [heynixi.app](https://heynixi.app/) propose Windows, Mac et Linux, et la [version v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) contient les trois fichiers ; le site demande votre adresse e-mail avant le téléchargement Windows.",
+          "Téléchargement : [heynixi.app](https://heynixi.app/) propose Windows, Mac et Linux, et la [version v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) contient les trois fichiers ; le site demande votre adresse e-mail avant le téléchargement.",
           "Les installeurs ne sont pas signés, selon les notes de version : Windows et macOS affichent des avertissements, et Smart App Control peut bloquer complètement l’installeur.",
           "Une vérification quotidienne envoie la version et le système ; la [page de confidentialité](https://heynixi.app/privacy) ne propose aucun réglage pour la couper, ce que l’éditeur a confirmé par courriel.",
           "L’application est à code source fermé, et l’éditeur publie un [contrat de licence](https://heynixi.app/eula).",
@@ -1101,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Qu’est-ce que HeyNixi ?",
         content: [
           "**HeyNixi est une couche vocale pour votre bureau, placée en haut de l’écran.** Le [site de l’éditeur](https://heynixi.app/) décrit la dictée dans n’importe quel champ de texte actif, un mode de rédaction, et des commandes pour ouvrir des applications et des sites, régler minuteurs et rappels, tenir une liste, chercher des fichiers et piloter la musique et le volume.",
-          "Le site appelle le produit Nixi et indique qu’il ne peut pas piloter toutes les applications ni comprendre toutes les demandes. La version 0.7 peut mener une tâche entière étape par étape dans la fenêtre ouverte."
+          "Le site appelle le produit Nixi et indique qu’il ne peut pas piloter toutes les applications ni comprendre toutes les demandes. Sous Windows, la version 0.7 peut mener une tâche entière étape par étape dans la fenêtre ouverte."
         ]
       },
       getIt: {
@@ -1191,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Téléchargez le fichier de votre système depuis [heynixi.app](https://heynixi.app/) ou la [version v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) et comparez sa somme SHA-256.",
           "Windows : lancez l’installeur puis, en cas d’avertissement, More info et Run anyway. Mac : glissez heynixi dans Applications et autorisez-le avec Ouvrir quand même.",
           "Linux : lancez `sudo apt install ./heynixi-linux.deb`, déconnectez-vous et choisissez Ubuntu on Xorg à l’écran de connexion.",
-          "Autorisez le micro, maintenez Alt droit et parlez dans un champ de texte.",
+          "Autorisez le micro, maintenez Alt droit (Mac : Option droite) et parlez dans un champ de texte.",
           "Pour les questions et la rédaction, choisissez un modèle dans les réglages."
         ]
       },
@@ -1202,8 +1180,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**D’après le site et les notes 0.7 ; certaines fonctions arrivent d’abord sous Windows.**"
         ],
         items: [
-          "**Dictée.** Maintenez Alt droit, parlez, le texte arrive dans le champ actif ; gratuit et sans limite de mots selon l’éditeur.",
-          "**Contrôle vocal.** Cliquez, saisissez et faites défiler dans l’application ouverte, ou confiez-lui une tâche entière. Il demande avant d’appuyer sur Payer, Acheter ou Réserver, mais envoie ou supprime si vous le dites.",
+          "**Dictée.** Maintenez Alt droit (Mac : Option droite), parlez, le texte arrive dans le champ actif ; gratuit et sans limite de mots selon l’éditeur.",
+          "**Contrôle vocal.** Cliquez, saisissez et faites défiler dans l’application ouverte, ou, sous Windows, confiez-lui une tâche entière. Il demande avant d’appuyer sur Payer, Acheter ou Réserver, mais envoie ou supprime si vous le dites.",
           "**Commandes vocales.** Ouvrir applications et sites, minuteurs et rappels, listes, recherche de fichiers, musique et volume.",
           "**Explain this.** Interrogez-le sur ce qui est à l’écran.",
           "**Notes de réunion et aide aux entretiens (bêta).** Les notes sont écrites sur votre ordinateur ; prévenez tout le monde avant.",
@@ -1216,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Voix.** La dictée tourne sur votre ordinateur ; un téléchargement Whisper facultatif ajoute des langues.",
           "**Modèle selon la mémoire graphique.** Le site conseille Qwen3.5 0.8B jusqu’à 4 Go, Qwen3.5 2B de 6 à 10 Go et Bonsai 27B à partir de 11 Go.",
-          "**Mac.** Avec 16 Go de mémoire ou plus, le site conseille Bonsai 27B.",
+          "**Mac.** Avec 16 Go de mémoire ou plus, le site conseille en général Bonsai 27B.",
           "**Serveur personnel.** Vous pouvez brancher votre propre serveur de modèles local."
         ]
       },
@@ -1224,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "Exemples d’utilisation",
         items: [
-          "**Dicter.** Maintenez Alt droit et dictez un e-mail ou une note dans le champ actif.",
+          "**Dicter.** Maintenez Alt droit (Mac : Option droite) et dictez un e-mail ou une note dans le champ actif.",
           "**Piloter une application.** Dites « click File », « type hello there » ou « scroll down ».",
           "**Interroger l’écran.** Dites « explain this ».",
           "**L’activer mains libres.** Dites « Hey Nixi » ; cela se désactive."
@@ -1273,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Application: "[VoiceInk](/fr/power-local-llm/voiceink-review)",
             Tarif: "Payant, achat unique",
-            Plateformes: "macOS",
+            Plateformes: "macOS, iOS",
             "Différence": "Code source publié et modèles vocaux locaux"
           },
           {
@@ -1284,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Application: "[Weesper Neon Flow](/fr/power-local-llm/weesper-neon-flow-review)",
-            Tarif: "Payant après essai",
+            Tarif: "Essai 15 jours, puis payant ou offre gratuite limitée",
             Plateformes: "macOS, Windows",
             "Différence": "Selon l’éditeur, la reconnaissance s’exécute sur votre ordinateur"
           },
@@ -1322,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Quel modèle d’IA utilise-t-il ?",
-            a: "La dictée et les commandes n’en ont pas besoin. Pour les questions et la rédaction : un modèle téléchargé par HeyNixi, votre serveur local ou un compte en ligne ; avec un modèle en ligne, vos demandes vont à ce service."
+            a: "La dictée et les commandes n’en ont pas besoin. Pour les questions et la rédaction : un modèle téléchargé par HeyNixi, votre serveur local ou, pour l’agent sous Windows, un compte en ligne ; avec un modèle en ligne, vos demandes vont à ce service."
           },
           {
             q: "Quelles langues comprend-il ?",
@@ -1339,11 +1317,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "Sources",
         items: [
-          "[Site HeyNixi](https://heynixi.app/), lu le 1er janvier 2027, et son [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), lu le 28 décembre 2026.",
+          "[Site HeyNixi](https://heynixi.app/), lu le 1er janvier 2027, et son [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), lu le 1er janvier 2027.",
           "[Politique de confidentialité](https://heynixi.app/privacy), mise à jour le 28 décembre 2026.",
           "[Publication GitHub 0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0), notes et fichiers, 31 décembre 2026.",
           "E-mails de l’éditeur, 28 et 30 décembre 2026 : code source fermé, Blackwood Research, Toronto, corrections et notes de l’éditeur.",
-          "[Contrat de licence](https://heynixi.app/eula), consulté le 30 décembre 2026."
+          "[Contrat de licence](https://heynixi.app/eula), consulté le 1er janvier 2027."
         ]
       },
       relatedReading: {
@@ -1390,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "¿HeyNixi es gratis?",
         answer: "Sí, según el fabricante: el dictado no tiene límite de palabras y todo lo de la versión gratuita seguirá siendo gratis. Una futura suscripción podría añadir funciones o potencia de cálculo.",
         bullets: [
-          "Mantén Alt derecho, habla y el texto se escribe en el campo activo.",
+          "Mantén Alt derecho (Mac: Opción derecha), habla y el texto se escribe en el campo activo.",
           "La versión 0.7 añade clic, escritura y desplazamiento por voz.",
           "Código cerrado, según el correo del fabricante."
         ],
@@ -1504,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar HeyNixi",
         content: "**Comprueba primero los instaladores sin firmar, la conexión diaria y la licencia de código cerrado.**",
         items: [
-          "Descarga: [heynixi.app](https://heynixi.app/) ofrece versiones para Windows, Mac y Linux, y la [versión v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) incluye los tres archivos; la web pide tu correo antes de la descarga para Windows.",
+          "Descarga: [heynixi.app](https://heynixi.app/) ofrece versiones para Windows, Mac y Linux, y la [versión v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) incluye los tres archivos; la web pide tu correo antes de la descarga.",
           "Los instaladores no están firmados, según las notas de versión, así que Windows y macOS muestran avisos, y Smart App Control de Windows puede bloquear el instalador por completo.",
           "Una comprobación diaria envía la versión y el sistema; la [página de privacidad](https://heynixi.app/privacy) no ofrece opción para apagarla y el fabricante lo confirmó por correo.",
           "La app es de código cerrado, y el fabricante publica un [acuerdo de licencia](https://heynixi.app/eula).",
@@ -1517,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "¿Qué es HeyNixi?",
         content: [
           "**HeyNixi es una capa de voz para tu escritorio que se sitúa en la parte superior de la pantalla.** La [web del fabricante](https://heynixi.app/) describe dictar en cualquier campo de texto activo, un modo de redacción y comandos para abrir apps y sitios web, poner temporizadores y recordatorios, llevar una lista, buscar archivos y controlar la música y el volumen.",
-          "La web llama al producto Nixi y dice que no puede manejar todas las apps ni entender cualquier petición. La versión 0.7 puede realizar una tarea completa paso a paso en la ventana abierta."
+          "La web llama al producto Nixi y dice que no puede manejar todas las apps ni entender cualquier petición. En Windows, la versión 0.7 puede realizar una tarea completa paso a paso en la ventana abierta."
         ]
       },
       getIt: {
@@ -1607,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Descarga el archivo de tu sistema desde [heynixi.app](https://heynixi.app/) o la [versión v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) y compara su suma SHA-256.",
           "Windows: ejecuta el instalador y, si avisa, More info y Run anyway. Mac: arrastra heynixi a Aplicaciones y permítelo con Abrir igualmente.",
           "Linux: ejecuta `sudo apt install ./heynixi-linux.deb`, cierra sesión y elige Ubuntu on Xorg en la pantalla de inicio.",
-          "Permite el micrófono, mantén Alt derecho y habla en cualquier campo de texto.",
+          "Permite el micrófono, mantén Alt derecho (Mac: Opción derecha) y habla en cualquier campo de texto.",
           "Para preguntas y redacción, elige un modelo en los ajustes."
         ]
       },
@@ -1618,8 +1596,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Según la web y las notas de la 0.7; algunas funciones llegan primero a Windows.**"
         ],
         items: [
-          "**Dictado.** Mantén Alt derecho, habla y el texto va al campo activo; según el fabricante, gratis y sin límite de palabras.",
-          "**Control por voz.** Haz clic, escribe y desplázate en la app abierta, o encarga una tarea entera. Pregunta antes de pulsar Pagar, Comprar o Reservar, pero envía o borra si se lo pides.",
+          "**Dictado.** Mantén Alt derecho (Mac: Opción derecha), habla y el texto va al campo activo; según el fabricante, gratis y sin límite de palabras.",
+          "**Control por voz.** Haz clic, escribe y desplázate en la app abierta, o, en Windows, encarga una tarea entera. Pregunta antes de pulsar Pagar, Comprar o Reservar, pero envía o borra si se lo pides.",
           "**Comandos de voz.** Abrir apps y webs, temporizadores y recordatorios, listas, buscar archivos y controlar música y volumen.",
           "**Explain this.** Pregunta sobre lo que hay en pantalla.",
           "**Notas de reunión y ayuda en entrevistas (beta).** Las notas se escriben en tu equipo; avisa a todos antes de empezar.",
@@ -1632,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Voz.** El dictado se ejecuta en tu equipo; una descarga opcional de Whisper añade idiomas.",
           "**Modelo según memoria gráfica.** La web sugiere Qwen3.5 0.8B hasta 4 GB, Qwen3.5 2B de 6 a 10 GB y Bonsai 27B desde 11 GB.",
-          "**Mac.** Con 16 GB de memoria o más, la web sugiere Bonsai 27B.",
+          "**Mac.** Con 16 GB de memoria o más, la web suele sugerir Bonsai 27B.",
           "**Servidor propio.** Puedes conectar tu propio servidor local de modelos."
         ]
       },
@@ -1640,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "Ejemplos de uso",
         items: [
-          "**Dictar.** Mantén Alt derecho y dicta un correo o una nota en el campo activo.",
+          "**Dictar.** Mantén Alt derecho (Mac: Opción derecha) y dicta un correo o una nota en el campo activo.",
           "**Controlar una app.** Di «click File», «type hello there» o «scroll down».",
           "**Preguntar por la pantalla.** Di «explain this».",
           "**Activarlo sin manos.** Di «Hey Nixi»; se puede desactivar."
@@ -1689,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: "[VoiceInk](/es/power-local-llm/voiceink-review)",
             "Modelo de precio": "De pago, único",
-            Plataformas: "macOS",
+            Plataformas: "macOS, iOS",
             Diferencia: "Código fuente publicado y modelos de voz locales"
           },
           {
@@ -1700,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: "[Weesper Neon Flow](/es/power-local-llm/weesper-neon-flow-review)",
-            "Modelo de precio": "De pago tras la prueba",
+            "Modelo de precio": "Prueba de 15 días; luego pago o plan gratis limitado",
             Plataformas: "macOS, Windows",
             Diferencia: "El fabricante dice que el reconocimiento se ejecuta en tu equipo"
           },
@@ -1738,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Qué modelo de IA usa?",
-            a: "El dictado y los comandos no necesitan ninguno. Para preguntas y redacción puedes usar un modelo que descarga HeyNixi, tu propio servidor local o una cuenta en línea; con un modelo en línea, tus peticiones van a ese servicio."
+            a: "El dictado y los comandos no necesitan ninguno. Para preguntas y redacción puedes usar un modelo que descarga HeyNixi, tu propio servidor local o, para el agente en Windows, una cuenta en línea; con un modelo en línea, tus peticiones van a ese servicio."
           },
           {
             q: "¿Qué idiomas entiende?",
@@ -1755,11 +1733,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "Fuentes",
         items: [
-          "[Web de HeyNixi](https://heynixi.app/), leída el 1 de enero de 2027, y su [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), leído el 28 de diciembre de 2026.",
+          "[Web de HeyNixi](https://heynixi.app/), leída el 1 de enero de 2027, y su [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), leído el 1 de enero de 2027.",
           "[Política de privacidad](https://heynixi.app/privacy), actualizada el 28 de diciembre de 2026.",
           "[Publicación 0.7.0 en GitHub](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0), notas y archivos, 31 de diciembre de 2026.",
           "Correos del fabricante, 28 y 30 de diciembre de 2026: código cerrado, Blackwood Research, Toronto, correcciones y notas del fabricante.",
-          "[Acuerdo de licencia](https://heynixi.app/eula), consultado el 30 de diciembre de 2026."
+          "[Acuerdo de licencia](https://heynixi.app/eula), consultado el 1 de enero de 2027."
         ]
       },
       relatedReading: {
@@ -1806,7 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "O HeyNixi é grátis?",
         answer: "Sim, segundo o fabricante: o ditado não tem limite de palavras e tudo da versão grátis continuará grátis. Uma futura assinatura pode acrescentar recursos ou poder de computação.",
         bullets: [
-          "Segure Alt direito, fale, e o texto é digitado no campo ativo.",
+          "Segure Alt direito (Mac: Option direito), fale, e o texto é digitado no campo ativo.",
           "A versão 0.7 adiciona clicar, digitar e rolar por voz.",
           "Código fechado, segundo o e-mail do fabricante."
         ],
@@ -1920,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o HeyNixi",
         content: "**Confira primeiro os instaladores sem assinatura, a verificação diária e a licença de código fechado.**",
         items: [
-          "Download: [heynixi.app](https://heynixi.app/) oferece versões para Windows, Mac e Linux, e a [versão v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) lista os três arquivos; o site pede seu e-mail antes do download para Windows.",
+          "Download: [heynixi.app](https://heynixi.app/) oferece versões para Windows, Mac e Linux, e a [versão v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) lista os três arquivos; o site pede seu e-mail antes do download.",
           "Os instaladores não são assinados, segundo as notas de versão, então Windows e macOS mostram avisos, e o Smart App Control pode bloquear totalmente o instalador.",
           "Uma verificação diária envia a versão e o sistema; a [página de privacidade](https://heynixi.app/privacy) não traz opção para desligar, o que o fabricante confirmou por e-mail.",
           "O app é de código fechado, e o fabricante publica um [contrato de licença](https://heynixi.app/eula).",
@@ -1933,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "O que é o HeyNixi?",
         content: [
           "**O HeyNixi é uma camada de voz para o seu desktop, que fica no topo da tela.** O [site do fabricante](https://heynixi.app/) descreve ditado em qualquer campo de texto em foco, um modo de rascunho e comandos para abrir apps e sites, definir timers e lembretes, manter uma lista, achar arquivos e controlar música e volume.",
-          "O site chama o produto de Nixi e diz que ele não opera todos os apps nem entende qualquer pedido. A versão 0.7 consegue fazer uma tarefa inteira passo a passo na janela aberta."
+          "O site chama o produto de Nixi e diz que ele não opera todos os apps nem entende qualquer pedido. No Windows, a versão 0.7 consegue fazer uma tarefa inteira passo a passo na janela aberta."
         ]
       },
       getIt: {
@@ -2023,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Baixe o arquivo do seu sistema em [heynixi.app](https://heynixi.app/) ou na [versão v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) e compare o checksum SHA-256.",
           "Windows: rode o instalador e, se houver aviso, More info e Run anyway. Mac: arraste heynixi para Aplicativos e permita com Abrir Mesmo Assim.",
           "Linux: execute `sudo apt install ./heynixi-linux.deb`, saia da sessão e escolha Ubuntu on Xorg na tela de login.",
-          "Permita o microfone, segure Alt direito e fale em um campo de texto.",
+          "Permita o microfone, segure Alt direito (Mac: Option direito) e fale em um campo de texto.",
           "Para perguntas e redação, escolha um modelo nas configurações."
         ]
       },
@@ -2034,8 +2012,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Do site e das notas da 0.7; alguns recursos chegam primeiro ao Windows.**"
         ],
         items: [
-          "**Ditado.** Segure Alt direito, fale, e o texto vai para o campo ativo; segundo o fabricante, grátis e sem limite de palavras.",
-          "**Controle por voz.** Clique, digite e role no app aberto, ou entregue uma tarefa inteira. Ele pergunta antes de apertar Pagar, Comprar ou Reservar, mas envia ou apaga se você mandar.",
+          "**Ditado.** Segure Alt direito (Mac: Option direito), fale, e o texto vai para o campo ativo; segundo o fabricante, grátis e sem limite de palavras.",
+          "**Controle por voz.** Clique, digite e role no app aberto, ou, no Windows, entregue uma tarefa inteira. Ele pergunta antes de apertar Pagar, Comprar ou Reservar, mas envia ou apaga se você mandar.",
           "**Comandos de voz.** Abrir apps e sites, timers e lembretes, listas, buscar arquivos e controlar música e volume.",
           "**Explain this.** Pergunte sobre o que está na tela.",
           "**Notas de reunião e ajuda em entrevistas (beta).** As notas são escritas no seu computador; avise todos antes de começar.",
@@ -2048,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Fala.** O ditado roda no seu computador; um download opcional do Whisper acrescenta idiomas.",
           "**Modelo conforme a memória de vídeo.** O site sugere Qwen3.5 0.8B até 4 GB, Qwen3.5 2B de 6 a 10 GB e Bonsai 27B a partir de 11 GB.",
-          "**Mac.** Com 16 GB de memória ou mais, o site sugere Bonsai 27B.",
+          "**Mac.** Com 16 GB de memória ou mais, o site costuma sugerir Bonsai 27B.",
           "**Servidor próprio.** Você pode conectar seu próprio servidor local de modelos."
         ]
       },
@@ -2056,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "Exemplos de uso",
         items: [
-          "**Ditar.** Segure Alt direito e dite um e-mail ou nota no campo ativo.",
+          "**Ditar.** Segure Alt direito (Mac: Option direito) e dite um e-mail ou nota no campo ativo.",
           "**Controlar um app.** Diga \"click File\", \"type hello there\" ou \"scroll down\".",
           "**Perguntar sobre a tela.** Diga \"explain this\".",
           "**Ativar sem as mãos.** Diga \"Hey Nixi\"; dá para desligar."
@@ -2105,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: "[VoiceInk](/pt/power-local-llm/voiceink-review)",
             "Modelo de preço": "Pago, uma vez",
-            Plataformas: "macOS",
+            Plataformas: "macOS, iOS",
             "Diferença": "Código-fonte publicado e modelos de voz locais"
           },
           {
@@ -2116,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: "[Weesper Neon Flow](/pt/power-local-llm/weesper-neon-flow-review)",
-            "Modelo de preço": "Pago após teste",
+            "Modelo de preço": "Teste de 15 dias; depois pago ou plano grátis limitado",
             Plataformas: "macOS, Windows",
             "Diferença": "O fabricante diz que o reconhecimento roda no seu computador"
           },
@@ -2154,7 +2132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Qual modelo de IA ele usa?",
-            a: "Ditado e comandos não precisam de nenhum. Para perguntas e redação há um modelo baixado pelo HeyNixi, seu próprio servidor local ou uma conta online; com modelo online, seus pedidos vão para esse serviço."
+            a: "Ditado e comandos não precisam de nenhum. Para perguntas e redação há um modelo baixado pelo HeyNixi, seu próprio servidor local ou, para o agente no Windows, uma conta online; com modelo online, seus pedidos vão para esse serviço."
           },
           {
             q: "Quais idiomas ele entende?",
@@ -2171,11 +2149,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "Fontes",
         items: [
-          "[Site do HeyNixi](https://heynixi.app/), lido em 1º de janeiro de 2027, e o [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), lido em 28 de dezembro de 2026.",
+          "[Site do HeyNixi](https://heynixi.app/), lido em 1º de janeiro de 2027, e o [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc), lido em 1º de janeiro de 2027.",
           "[Política de privacidade](https://heynixi.app/privacy), atualizada em 28 de dezembro de 2026.",
           "[Publicação 0.7.0 no GitHub](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0), notas e arquivos, 31 de dezembro de 2026.",
           "E-mails do fabricante, 28 e 30 de dezembro de 2026: código fechado, Blackwood Research, Toronto, correções e notas do fabricante.",
-          "[Contrato de licença](https://heynixi.app/eula), consultado em 30 de dezembro de 2026."
+          "[Contrato de licença](https://heynixi.app/eula), consultado em 1º de janeiro de 2027."
         ]
       },
       relatedReading: {
@@ -2222,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "HeyNixiは無料ですか？",
         answer: "はい。開発元によると音声入力に語数制限はなく、無料版の内容は今後も無料です。将来、機能や計算能力を追加する有料プランが出る可能性があります。",
         bullets: [
-          "右Altキーを押しながら話すと、入力中の欄に文字が入ります。",
+          "右Altキー（Macは右Optionキー）を押しながら話すと、入力中の欄に文字が入ります。",
           "0.7で音声のクリック、入力、スクロールが加わりました。",
           "開発元のメールによるとクローズドソースです。"
         ],
@@ -2336,7 +2314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "HeyNixiを入れる前に",
         content: "**まず未署名のインストーラー、1日1回の通信、クローズドソースのライセンスを確認してください。**",
         items: [
-          "ダウンロード: [heynixi.app](https://heynixi.app/)でWindows・Mac・Linux版が提供され、[v0.7.0リリース](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)に3ファイルがあります。Windows版のダウンロード前にサイトでメールアドレスを求められます。",
+          "ダウンロード: [heynixi.app](https://heynixi.app/)でWindows・Mac・Linux版が提供され、[v0.7.0リリース](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)に3ファイルがあります。ダウンロード前にサイトでメールアドレスを求められます。",
           "リリースノートによるとインストーラーは未署名のため、WindowsとmacOSで警告が出ます。Smart App Controlが完全にブロックする場合もあります。",
           "1日1回、バージョンとOSを送信します。[プライバシーポリシー](https://heynixi.app/privacy)にオフにする設定はなく、開発元もメールで確認しています。",
           "アプリはクローズドソースで、開発元は[ライセンス契約](https://heynixi.app/eula)を公開しています。",
@@ -2349,7 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "HeyNixiとは",
         content: [
           "**HeyNixiは、画面の上部に常駐するデスクトップ用の音声レイヤーです。**[開発元のサイト](https://heynixi.app/)は、フォーカス中の入力欄への音声入力、下書きモード、アプリやWebサイトを開く、タイマーやリマインダーを設定する、リストを管理する、ファイルを探す、音楽や音量を操作するといったコマンドを説明しています。",
-          "公式サイトは製品をNixiと呼び、すべてのアプリを操作できるわけでも、あらゆる依頼を理解できるわけでもないとしています。0.7では開いているウィンドウで一連の作業を段階的に進められます。"
+          "公式サイトは製品をNixiと呼び、すべてのアプリを操作できるわけでも、あらゆる依頼を理解できるわけでもないとしています。Windows版の0.7では開いているウィンドウで一連の作業を段階的に進められます。"
         ]
       },
       getIt: {
@@ -2439,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[heynixi.app](https://heynixi.app/)か[v0.7.0リリース](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)からOS用のファイルをダウンロードし、SHA-256を照合します。",
           "Windows: インストーラーを実行し、警告が出たらMore info、Run anyway。Mac: heynixiを「アプリケーション」に移し、「このまま開く」で許可します。",
           "Linux: `sudo apt install ./heynixi-linux.deb` を実行してログアウトし、ログイン画面でUbuntu on Xorgを選びます。",
-          "マイクを許可し、右Altキーを押して任意の入力欄に話します。",
+          "マイクを許可し、右Altキー（Macは右Optionキー）を押して任意の入力欄に話します。",
           "質問や文章作成には、設定でモデルを選びます。"
         ]
       },
@@ -2450,8 +2428,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**公式サイトと0.7のリリースノートに基づきます。一部の機能はWindowsが先行します。**"
         ],
         items: [
-          "**音声入力。** 右Altキーを押して話すと入力欄に入ります。開発元によると無料で語数制限はありません。",
-          "**音声操作。** 開いているアプリでクリック、入力、スクロール、または作業を丸ごと任せられます。支払い・購入・予約のボタンは押す前に確認しますが、送信や削除は指示どおり実行します。",
+          "**音声入力。** 右Altキー（Macは右Optionキー）を押して話すと入力欄に入ります。開発元によると無料で語数制限はありません。",
+          "**音声操作。** 開いているアプリでクリック、入力、スクロールでき、Windowsでは作業を丸ごと任せることもできます。支払い・購入・予約のボタンは押す前に確認しますが、送信や削除は指示どおり実行します。",
           "**音声コマンド。** アプリやサイトを開く、タイマーやリマインダー、リスト、ファイル検索、音楽と音量の操作。",
           "**Explain this。** 画面の内容について質問できます。",
           "**会議メモと面接サポート（ベータ）。** メモは手元のコンピューターで作成されます。始める前に参加者全員に伝えてください。",
@@ -2464,7 +2442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**音声。** 音声入力は手元で動き、任意のWhisperで言語が増えます。",
           "**GPUメモリ別のモデル。** 公式サイトは4 GBまでQwen3.5 0.8B、6〜10 GBでQwen3.5 2B、11 GB以上でBonsai 27Bを勧めています。",
-          "**Mac。** メモリ16 GB以上ならBonsai 27Bが推奨です。",
+          "**Mac。** メモリ16 GB以上なら通常はBonsai 27Bが推奨されます。",
           "**自分のサーバー。** 自分のローカルモデルサーバーを接続できます。"
         ]
       },
@@ -2472,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "使用例",
         items: [
-          "**音声入力。** 右Altキーを押して、メールやメモを入力欄に話します。",
+          "**音声入力。** 右Altキー（Macは右Optionキー）を押して、メールやメモを入力欄に話します。",
           "**アプリ操作。** 「click File」「type hello there」「scroll down」と言います。",
           "**画面について質問。** 「explain this」と言います。",
           "**ハンズフリー起動。** 「Hey Nixi」と呼びかけます。設定でオフにできます。"
@@ -2521,7 +2499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "アプリ": "[VoiceInk](/ja/power-local-llm/voiceink-review)",
             "料金形態": "有料（買い切り）",
-            "対応OS": "macOS",
+            "対応OS": "macOS, iOS",
             "主な違い": "ソース公開と端末内の音声モデル"
           },
           {
@@ -2532,7 +2510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "アプリ": "[Weesper Neon Flow](/ja/power-local-llm/weesper-neon-flow-review)",
-            "料金形態": "試用後有料",
+            "料金形態": "15日間の試用後、有料または制限付き無料",
             "対応OS": "macOS・Windows",
             "主な違い": "開発元によると認識はPC上"
           },
@@ -2570,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "どのAIモデルを使いますか？",
-            a: "音声入力とコマンドにはモデル不要です。質問や文章作成には、HeyNixiがダウンロードするモデル、自分のローカルサーバー、オンラインのアカウントを使えます。オンラインモデルでは依頼がそのサービスに送られます。"
+            a: "音声入力とコマンドにはモデル不要です。質問や文章作成には、HeyNixiがダウンロードするモデル、自分のローカルサーバーを使え、Windowsのエージェントではオンラインのアカウントも使えます。オンラインモデルでは依頼がそのサービスに送られます。"
           },
           {
             q: "対応言語は？",
@@ -2587,11 +2565,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "出典",
         items: [
-          "[HeyNixi公式サイト](https://heynixi.app/)（2027年1月1日確認）と[blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)（2026年12月28日確認）。",
+          "[HeyNixi公式サイト](https://heynixi.app/)（2027年1月1日確認）と[blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)（2027年1月1日確認）。",
           "[プライバシーポリシー](https://heynixi.app/privacy)（2026年12月28日更新）。",
           "[GitHubリリース0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)のノートとファイル（2026年12月31日）。",
           "開発元からのメール（2026年12月28日・30日）：クローズドソース、Blackwood Research、トロント、訂正と開発元のメモ。",
-          "[ライセンス契約](https://heynixi.app/eula)、2026年12月30日閲覧。"
+          "[ライセンス契約](https://heynixi.app/eula)、2027年1月1日閲覧。"
         ]
       },
       relatedReading: {
@@ -2638,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "HeyNixi 免费吗？",
         answer: "是的。据开发商称，听写没有字数限制，免费版中的内容会一直免费。将来可能推出订阅，增加功能或算力。",
         bullets: [
-          "按住右 Alt 说话，文字输入到当前输入框。",
+          "按住右 Alt（Mac 为右 Option） 说话，文字输入到当前输入框。",
           "0.7 版新增语音点击、输入和滚动。",
           "据开发商邮件，闭源。"
         ],
@@ -2752,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 HeyNixi 之前",
         content: "**请先确认安装程序未签名、每日联网检查以及闭源许可这几点。**",
         items: [
-          "下载：[heynixi.app](https://heynixi.app/) 提供 Windows、Mac 和 Linux 版本，[v0.7.0 发布页](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) 列出三个文件；下载 Windows 版前网站会要求填写邮箱。",
+          "下载：[heynixi.app](https://heynixi.app/) 提供 Windows、Mac 和 Linux 版本，[v0.7.0 发布页](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) 列出三个文件；下载前网站会要求填写邮箱。",
           "发布说明称安装程序未签名，因此 Windows 和 macOS 会弹出警告，Windows 的 Smart App Control 可能完全拦截安装程序。",
           "每天一次的联网检查会发送版本和系统信息；[隐私页面](https://heynixi.app/privacy) 未提供关闭选项，开发商也在邮件中确认。",
           "该应用为闭源软件，开发商公布了[许可协议](https://heynixi.app/eula)。",
@@ -2765,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "HeyNixi 是什么",
         content: [
           "**HeyNixi 是桌面上的一层语音交互，位于屏幕顶部。**[开发商官网](https://heynixi.app/)介绍了向任意光标所在的输入框听写、起草模式，以及打开应用和网站、设置计时器和提醒、记清单、查找文件、控制音乐和音量的指令。",
-          "官网称该产品为 Nixi，并说明它无法操作所有应用，也不能理解所有请求。0.7 版可以在当前打开的窗口中逐步完成整项任务。"
+          "官网称该产品为 Nixi，并说明它无法操作所有应用，也不能理解所有请求。在 Windows 上，0.7 版可以在当前打开的窗口中逐步完成整项任务。"
         ]
       },
       getIt: {
@@ -2855,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "从 [heynixi.app](https://heynixi.app/) 或 [v0.7.0 发布页](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) 下载对应系统的文件，并核对 SHA-256。",
           "Windows：运行安装程序，如有警告点 More info 和 Run anyway。Mac：把 heynixi 拖入“应用程序”，用“仍要打开”放行。",
           "Linux：运行 `sudo apt install ./heynixi-linux.deb`，注销后在登录界面选择 Ubuntu on Xorg。",
-          "允许麦克风，按住右 Alt 对任意输入框说话。",
+          "允许麦克风，按住右 Alt（Mac 为右 Option） 对任意输入框说话。",
           "提问和写作时，在设置中选择一个模型。"
         ]
       },
@@ -2866,8 +2844,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**依据官网和 0.7 发布说明；部分功能先在 Windows 上提供。**"
         ],
         items: [
-          "**听写。** 按住右 Alt 说话，文字进入当前输入框；开发商称免费且无字数限制。",
-          "**语音操控。** 在打开的应用中点击、输入、滚动，或交给它整项任务。按下支付、购买或预订按钮前会询问，但你让它发送或删除时它会照做。",
+          "**听写。** 按住右 Alt（Mac 为右 Option） 说话，文字进入当前输入框；开发商称免费且无字数限制。",
+          "**语音操控。** 在打开的应用中点击、输入、滚动，在 Windows 上还可以交给它整项任务。按下支付、购买或预订按钮前会询问，但你让它发送或删除时它会照做。",
           "**语音命令。** 打开应用和网站、设置计时器和提醒、记清单、查找文件、控制音乐和音量。",
           "**Explain this。** 就屏幕内容提问。",
           "**会议记录与面试辅助（测试版）。** 记录写在你的电脑上；开始前请告知在场所有人。",
@@ -2880,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**语音。** 听写在本机运行；可选的 Whisper 下载增加语言。",
           "**按显存选模型。** 官网建议 4 GB 以内用 Qwen3.5 0.8B，6 到 10 GB 用 Qwen3.5 2B，11 GB 起用 Bonsai 27B。",
-          "**Mac。** 内存 16 GB 及以上时官网建议 Bonsai 27B。",
+          "**Mac。** 内存 16 GB 及以上时官网通常建议 Bonsai 27B。",
           "**自有服务器。** 可以连接自己的本地模型服务器。"
         ]
       },
@@ -2888,7 +2866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "使用示例",
         items: [
-          "**听写。** 按住右 Alt，把邮件或笔记说进当前输入框。",
+          "**听写。** 按住右 Alt（Mac 为右 Option），把邮件或笔记说进当前输入框。",
           "**操控应用。** 说“click File”、“type hello there”或“scroll down”。",
           "**询问屏幕内容。** 说“explain this”。",
           "**免手唤醒。** 说“Hey Nixi”，可在设置中关闭。"
@@ -2937,7 +2915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "应用": "[VoiceInk](/zh/power-local-llm/voiceink-review)",
             "收费方式": "付费，一次性",
-            "平台": "macOS",
+            "平台": "macOS, iOS",
             "主要区别": "公开源代码，使用本地语音模型"
           },
           {
@@ -2948,7 +2926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "应用": "[Weesper Neon Flow](/zh/power-local-llm/weesper-neon-flow-review)",
-            "收费方式": "试用后付费",
+            "收费方式": "15 天试用后付费，或使用受限免费版",
             "平台": "macOS、Windows",
             "主要区别": "开发商称识别在你的电脑上运行"
           },
@@ -2986,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "它用哪个 AI 模型？",
-            a: "听写和命令不需要模型。提问和写作可用 HeyNixi 下载的模型、自己的本地服务器或在线账户；使用在线模型时，请求会发给该服务。"
+            a: "听写和命令不需要模型。提问和写作可用 HeyNixi 下载的模型、自己的本地服务器，Windows 上的代理还可使用在线账户；使用在线模型时，请求会发给该服务。"
           },
           {
             q: "支持哪些语言？",
@@ -3003,11 +2981,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "来源",
         items: [
-          "[HeyNixi 官网](https://heynixi.app/)（2027 年 1 月 1 日查阅）及其[blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)（2026 年 12 月 28 日查阅）。",
+          "[HeyNixi 官网](https://heynixi.app/)（2027 年 1 月 1 日查阅）及其[blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)（2027 年 1 月 1 日查阅）。",
           "[隐私政策](https://heynixi.app/privacy)，2026 年 12 月 28 日更新。",
           "[GitHub 0.7.0 发布页](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)的说明与文件，2026 年 12 月 31 日。",
           "开发商2026年12月28日和30日的邮件：闭源，Blackwood Research，多伦多，更正和开发商留言。",
-          "[许可协议](https://heynixi.app/eula)，2026年12月30日查阅。"
+          "[许可协议](https://heynixi.app/eula)，2027年1月1日查阅。"
         ]
       },
       relatedReading: {
@@ -3054,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "هل HeyNixi مجاني؟",
         answer: "نعم، بحسب المطوّر: الإملاء بلا حدّ للكلمات وكل ما في النسخة المجانية يبقى مجانيًا. وقد يضيف اشتراك مستقبلي ميزات أو قدرة حوسبة.",
         bullets: [
-          "اضغط Alt الأيمن وتحدّث فيُكتب النص في الحقل النشط.",
+          "اضغط Alt الأيمن (على Mac: ‏Option الأيمن) وتحدّث فيُكتب النص في الحقل النشط.",
           "يضيف الإصدار 0.7 النقر والكتابة والتمرير بالصوت.",
           "مغلق المصدر، وفق رسالة المطوّر."
         ],
@@ -3168,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت HeyNixi",
         content: "**تحقّق أولًا من المثبّتين غير الموقّعين والفحص اليومي والترخيص مغلق المصدر.**",
         items: [
-          "التنزيل: يوفّر [heynixi.app](https://heynixi.app/) نسخ Windows وMac وLinux، ويضم [إصدار v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) الملفات الثلاثة؛ ويطلب الموقع بريدك قبل تنزيل نسخة Windows.",
+          "التنزيل: يوفّر [heynixi.app](https://heynixi.app/) نسخ Windows وMac وLinux، ويضم [إصدار v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) الملفات الثلاثة؛ ويطلب الموقع بريدك قبل التنزيل.",
           "المثبّتات غير موقّعة بحسب ملاحظات الإصدار، لذا يعرض Windows وmacOS تحذيرات، وقد يحظر Smart App Control المثبّت تمامًا.",
           "يُرسل فحص يومي الإصدار والنظام؛ ولا تذكر [صفحة الخصوصية](https://heynixi.app/privacy) خيارًا لإيقافه، وقد أكد المطوّر ذلك بالبريد.",
           "التطبيق مغلق المصدر، وينشر المطوّر [اتفاقية ترخيص](https://heynixi.app/eula).",
@@ -3181,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "ما هو HeyNixi؟",
         content: [
           "**HeyNixi طبقة صوتية لسطح المكتب تظهر في أعلى الشاشة.** يصف [موقع المطوّر](https://heynixi.app/) الإملاء في أي حقل نصي نشط، ووضع صياغة، وأوامر لفتح التطبيقات والمواقع وضبط المؤقتات والتذكيرات وحفظ قائمة والبحث عن الملفات والتحكم بالموسيقى والصوت.",
-          "يسمّي الموقع المنتج Nixi ويقول إنه لا يستطيع تشغيل كل تطبيق ولا فهم كل طلب. ويمكن للإصدار 0.7 إنجاز مهمة كاملة خطوة بخطوة في النافذة المفتوحة."
+          "يسمّي الموقع المنتج Nixi ويقول إنه لا يستطيع تشغيل كل تطبيق ولا فهم كل طلب. وعلى Windows يمكن للإصدار 0.7 إنجاز مهمة كاملة خطوة بخطوة في النافذة المفتوحة."
         ]
       },
       getIt: {
@@ -3271,7 +3249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "نزّل ملف نظامك من [heynixi.app](https://heynixi.app/) أو [إصدار v0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) وقارن بصمة SHA-256.",
           "Windows: شغّل المثبّت، وعند التحذير اختر More info ثم Run anyway. وعلى Mac اسحب heynixi إلى التطبيقات واسمح به عبر «فتح على أي حال».",
           "Linux: نفّذ `sudo apt install ./heynixi-linux.deb` ثم سجّل الخروج واختر Ubuntu on Xorg في شاشة الدخول.",
-          "اسمح بالميكروفون، واضغط Alt الأيمن وتحدّث في أي حقل نصي.",
+          "اسمح بالميكروفون، واضغط Alt الأيمن (على Mac: ‏Option الأيمن) وتحدّث في أي حقل نصي.",
           "للأسئلة والكتابة اختر نموذجًا من الإعدادات."
         ]
       },
@@ -3282,8 +3260,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**من الموقع وملاحظات الإصدار 0.7؛ بعض الميزات تصل إلى Windows أولًا.**"
         ],
         items: [
-          "**الإملاء.** اضغط Alt الأيمن وتحدّث فيصل النص إلى الحقل النشط؛ ويقول المطوّر إنه مجاني بلا حدّ للكلمات.",
-          "**التحكم بالصوت.** انقر واكتب ومرّر في التطبيق المفتوح، أو سلّمه مهمة كاملة. يسأل قبل الضغط على زر دفع أو شراء أو حجز، لكنه يرسل أو يحذف متى طلبت.",
+          "**الإملاء.** اضغط Alt الأيمن (على Mac: ‏Option الأيمن) وتحدّث فيصل النص إلى الحقل النشط؛ ويقول المطوّر إنه مجاني بلا حدّ للكلمات.",
+          "**التحكم بالصوت.** انقر واكتب ومرّر في التطبيق المفتوح، أو سلّمه على Windows مهمة كاملة. يسأل قبل الضغط على زر دفع أو شراء أو حجز، لكنه يرسل أو يحذف متى طلبت.",
           "**الأوامر الصوتية.** فتح التطبيقات والمواقع، المؤقتات والتذكيرات، القوائم، البحث عن الملفات، التحكم في الموسيقى والصوت.",
           "**Explain this.** اسأل عمّا يظهر على الشاشة.",
           "**محاضر الاجتماعات ومساعدة المقابلات (تجريبي).** تُكتب على حاسوبك؛ أبلغ الجميع قبل البدء.",
@@ -3296,7 +3274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**الكلام.** يعمل الإملاء على حاسوبك، ويضيف تنزيل Whisper الاختياري لغات.",
           "**النموذج حسب ذاكرة الرسوميات.** يقترح الموقع Qwen3.5 0.8B حتى 4 GB، وQwen3.5 2B من 6 إلى 10 GB، وBonsai 27B من 11 GB.",
-          "**Mac.** مع 16 GB من الذاكرة أو أكثر يقترح الموقع Bonsai 27B.",
+          "**Mac.** مع 16 GB من الذاكرة أو أكثر يقترح الموقع عادةً Bonsai 27B.",
           "**خادمك الخاص.** يمكنك ربط خادم نماذج محلي خاص بك."
         ]
       },
@@ -3304,7 +3282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "أمثلة الاستخدام",
         items: [
-          "**الإملاء.** اضغط Alt الأيمن وأملِ بريدًا أو ملاحظة في الحقل النشط.",
+          "**الإملاء.** اضغط Alt الأيمن (على Mac: ‏Option الأيمن) وأملِ بريدًا أو ملاحظة في الحقل النشط.",
           "**التحكم في تطبيق.** قل \"click File\" أو \"type hello there\" أو \"scroll down\".",
           "**السؤال عن الشاشة.** قل \"explain this\".",
           "**الإيقاظ دون يدين.** قل \"Hey Nixi\"، ويمكن إيقاف ذلك."
@@ -3353,7 +3331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "التطبيق": "[VoiceInk](/ar/power-local-llm/voiceink-review)",
             "نموذج السعر": "مدفوع، مرة واحدة",
-            "المنصات": "macOS",
+            "المنصات": "macOS, iOS",
             "الفرق الأبرز": "شيفرة منشورة ونماذج كلام على الجهاز"
           },
           {
@@ -3364,7 +3342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "التطبيق": "[Weesper Neon Flow](/ar/power-local-llm/weesper-neon-flow-review)",
-            "نموذج السعر": "مدفوع بعد تجربة",
+            "نموذج السعر": "تجربة 15 يومًا ثم مدفوع أو خطة مجانية محدودة",
             "المنصات": "macOS وWindows",
             "الفرق الأبرز": "يقول المطوّر إن التعرف يعمل على حاسوبك"
           },
@@ -3402,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "أي نموذج ذكاء اصطناعي يستخدم؟",
-            a: "لا يحتاج الإملاء والأوامر إلى أي نموذج. وللأسئلة والكتابة يمكنك استخدام نموذج ينزّله HeyNixi أو خادمك المحلي أو حساب عبر الإنترنت؛ ومع النموذج عبر الإنترنت تذهب طلباتك إلى تلك الخدمة."
+            a: "لا يحتاج الإملاء والأوامر إلى أي نموذج. وللأسئلة والكتابة يمكنك استخدام نموذج ينزّله HeyNixi أو خادمك المحلي، أو حسابًا عبر الإنترنت للوكيل على Windows؛ ومع النموذج عبر الإنترنت تذهب طلباتك إلى تلك الخدمة."
           },
           {
             q: "ما اللغات التي يفهمها؟",
@@ -3419,11 +3397,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "المصادر",
         items: [
-          "[موقع HeyNixi](https://heynixi.app/)، قُرئ في 1 يناير 2027، و[blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)، قُرئت في 28 ديسمبر 2026.",
+          "[موقع HeyNixi](https://heynixi.app/)، قُرئ في 1 يناير 2027، و[blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)، قُرئت في 1 يناير 2027.",
           "[سياسة الخصوصية](https://heynixi.app/privacy)، محدّثة في 28 ديسمبر 2026.",
           "[إصدار GitHub 0.7.0](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)، الملاحظات والملفات، 31 ديسمبر 2026.",
           "رسائل بريد من المطوّر، 28 و30 ديسمبر 2026: مغلق المصدر، Blackwood Research، تورنتو، تصحيحات وملاحظات المطوّر.",
-          "[اتفاقية الترخيص](https://heynixi.app/eula)، قُرئت في 30 ديسمبر 2026."
+          "[اتفاقية الترخيص](https://heynixi.app/eula)، قُرئت في 1 يناير 2027."
         ]
       },
       relatedReading: {
@@ -3470,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "HeyNixi는 무료입니까?",
         answer: "네. 개발사에 따르면 받아쓰기에 단어 수 제한이 없고 무료 버전에 있는 것은 계속 무료입니다. 향후 구독이 기능이나 연산 능력을 추가할 수 있습니다.",
         bullets: [
-          "오른쪽 Alt를 누른 채 말하면 현재 입력란에 글이 입력됩니다.",
+          "오른쪽 Alt(Mac은 오른쪽 Option)를 누른 채 말하면 현재 입력란에 글이 입력됩니다.",
           "0.7은 음성 클릭, 입력, 스크롤을 추가합니다.",
           "개발사 이메일에 따르면 클로즈드 소스입니다."
         ],
@@ -3584,7 +3562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "HeyNixi 설치 전에",
         content: "**먼저 서명되지 않은 설치 파일, 하루 한 번의 확인 통신, 클로즈드 소스 라이선스를 확인하십시오.**",
         items: [
-          "다운로드: [heynixi.app](https://heynixi.app/)에서 Windows·Mac·Linux 버전을 제공하며 [v0.7.0 릴리스](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)에 세 파일이 있습니다. Windows 다운로드 전에 사이트가 이메일을 요청합니다.",
+          "다운로드: [heynixi.app](https://heynixi.app/)에서 Windows·Mac·Linux 버전을 제공하며 [v0.7.0 릴리스](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)에 세 파일이 있습니다. 다운로드 전에 사이트가 이메일을 요청합니다.",
           "릴리스 노트에 따르면 설치 파일은 서명되지 않아 Windows와 macOS가 경고를 표시하며, Smart App Control이 설치를 완전히 차단할 수 있습니다.",
           "하루 한 번 버전과 시스템을 전송합니다. [개인정보 페이지](https://heynixi.app/privacy)에는 끄는 설정이 없고 개발사도 이메일로 확인했습니다.",
           "앱은 클로즈드 소스이며 개발사는 [라이선스 계약](https://heynixi.app/eula)을 공개합니다.",
@@ -3597,7 +3575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "HeyNixi란?",
         content: [
           "**HeyNixi는 화면 상단에 자리 잡는 데스크톱용 음성 계층입니다.** [개발사 사이트](https://heynixi.app/)는 포커스된 모든 입력란에 받아쓰기, 초안 작성 모드, 앱과 웹사이트 열기, 타이머와 알림 설정, 목록 관리, 파일 검색, 음악과 볼륨 제어 명령을 설명합니다.",
-          "사이트는 제품을 Nixi라고 부르며 모든 앱을 조작하거나 모든 요청을 이해하지는 못한다고 밝힙니다. 0.7은 열린 창에서 작업 전체를 단계별로 진행할 수 있습니다."
+          "사이트는 제품을 Nixi라고 부르며 모든 앱을 조작하거나 모든 요청을 이해하지는 못한다고 밝힙니다. Windows에서 0.7은 열린 창에서 작업 전체를 단계별로 진행할 수 있습니다."
         ]
       },
       getIt: {
@@ -3687,7 +3665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[heynixi.app](https://heynixi.app/) 또는 [v0.7.0 릴리스](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0)에서 시스템에 맞는 파일을 받고 SHA-256을 비교합니다.",
           "Windows: 설치 파일을 실행하고 경고가 나오면 More info, Run anyway. Mac: heynixi를 응용 프로그램으로 옮기고 \"그래도 열기\"로 허용합니다.",
           "Linux: `sudo apt install ./heynixi-linux.deb`를 실행하고 로그아웃한 뒤 로그인 화면에서 Ubuntu on Xorg를 선택합니다.",
-          "마이크를 허용하고 오른쪽 Alt를 누른 채 입력란에 말합니다.",
+          "마이크를 허용하고 오른쪽 Alt(Mac은 오른쪽 Option)를 누른 채 입력란에 말합니다.",
           "질문과 글쓰기를 하려면 설정에서 모델을 고릅니다."
         ]
       },
@@ -3698,8 +3676,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**공식 사이트와 0.7 릴리스 노트 기준이며, 일부 기능은 Windows에 먼저 제공됩니다.**"
         ],
         items: [
-          "**받아쓰기.** 오른쪽 Alt를 누른 채 말하면 현재 입력란에 입력됩니다. 개발사에 따르면 무료이며 단어 수 제한이 없습니다.",
-          "**음성 조작.** 열린 앱에서 클릭, 입력, 스크롤하거나 작업 전체를 맡깁니다. 결제·구매·예약 버튼은 누르기 전에 묻지만, 보내거나 삭제하라고 하면 실행합니다.",
+          "**받아쓰기.** 오른쪽 Alt(Mac은 오른쪽 Option)를 누른 채 말하면 현재 입력란에 입력됩니다. 개발사에 따르면 무료이며 단어 수 제한이 없습니다.",
+          "**음성 조작.** 열린 앱에서 클릭, 입력, 스크롤하며, Windows에서는 작업 전체를 맡길 수도 있습니다. 결제·구매·예약 버튼은 누르기 전에 묻지만, 보내거나 삭제하라고 하면 실행합니다.",
           "**음성 명령.** 앱과 웹사이트 열기, 타이머와 알림, 목록, 파일 찾기, 음악과 볼륨 조절.",
           "**Explain this.** 화면 내용을 질문합니다.",
           "**회의 메모와 면접 도움(베타).** 메모는 내 컴퓨터에 작성됩니다. 시작 전에 모두에게 알리십시오.",
@@ -3712,7 +3690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**음성.** 받아쓰기는 내 컴퓨터에서 실행되며 선택 Whisper 다운로드가 언어를 늘립니다.",
           "**그래픽 메모리별 모델.** 사이트는 4 GB까지 Qwen3.5 0.8B, 6~10 GB는 Qwen3.5 2B, 11 GB 이상은 Bonsai 27B를 권합니다.",
-          "**Mac.** 메모리 16 GB 이상이면 Bonsai 27B를 권합니다.",
+          "**Mac.** 메모리 16 GB 이상이면 대개 Bonsai 27B를 권합니다.",
           "**내 서버.** 자체 로컬 모델 서버를 연결할 수 있습니다."
         ]
       },
@@ -3720,7 +3698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage-examples",
         title: "사용 예",
         items: [
-          "**받아쓰기.** 오른쪽 Alt를 누른 채 이메일이나 메모를 입력란에 말합니다.",
+          "**받아쓰기.** 오른쪽 Alt(Mac은 오른쪽 Option)를 누른 채 이메일이나 메모를 입력란에 말합니다.",
           "**앱 조작.** \"click File\", \"type hello there\", \"scroll down\"이라고 말합니다.",
           "**화면에 대해 묻기.** \"explain this\"라고 말합니다.",
           "**손 없이 깨우기.** \"Hey Nixi\"라고 부릅니다. 설정에서 끌 수 있습니다."
@@ -3769,7 +3747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "앱": "[VoiceInk](/ko/power-local-llm/voiceink-review)",
             "요금 방식": "유료(1회 결제)",
-            "플랫폼": "macOS",
+            "플랫폼": "macOS, iOS",
             "주요 차이": "공개된 소스 코드와 로컬 음성 모델"
           },
           {
@@ -3780,7 +3758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "앱": "[Weesper Neon Flow](/ko/power-local-llm/weesper-neon-flow-review)",
-            "요금 방식": "체험 후 유료",
+            "요금 방식": "15일 체험 후 유료 또는 제한된 무료 플랜",
             "플랫폼": "macOS·Windows",
             "주요 차이": "개발사에 따르면 컴퓨터에서 인식"
           },
@@ -3818,7 +3796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "어떤 AI 모델을 사용합니까?",
-            a: "받아쓰기와 명령에는 모델이 필요 없습니다. 질문과 글쓰기에는 HeyNixi가 내려받는 모델, 내 로컬 서버, 온라인 계정을 쓸 수 있습니다. 온라인 모델을 쓰면 요청이 해당 서비스로 전송됩니다."
+            a: "받아쓰기와 명령에는 모델이 필요 없습니다. 질문과 글쓰기에는 HeyNixi가 내려받는 모델, 내 로컬 서버를 쓸 수 있고, Windows의 에이전트는 온라인 계정도 쓸 수 있습니다. 온라인 모델을 쓰면 요청이 해당 서비스로 전송됩니다."
           },
           {
             q: "어떤 언어를 이해합니까?",
@@ -3835,11 +3813,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "sources",
         title: "출처",
         items: [
-          "[HeyNixi 웹사이트](https://heynixi.app/)(2027년 1월 1일 확인)와 [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)(2026년 12월 28일 확인).",
+          "[HeyNixi 웹사이트](https://heynixi.app/)(2027년 1월 1일 확인)와 [blog](https://heynixi.app/blog/why-nixi-runs-on-your-pc)(2027년 1월 1일 확인).",
           "[개인정보 처리방침](https://heynixi.app/privacy), 2026년 12월 28일 갱신.",
           "[GitHub 0.7.0 릴리스](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.7.0) 노트와 파일, 2026년 12월 31일.",
           "2026년 12월 28일·30일 개발사의 이메일: 클로즈드 소스, Blackwood Research, 토론토, 정정과 개발사 메모.",
-          "[라이선스 계약](https://heynixi.app/eula), 2026년 12월 30일 확인."
+          "[라이선스 계약](https://heynixi.app/eula), 2027년 1월 1일 확인."
         ]
       },
       relatedReading: {
