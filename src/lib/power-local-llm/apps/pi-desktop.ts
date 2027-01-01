@@ -27,7 +27,7 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://aiuo.net', github: 'https://github.com/vastsa/PI-Desktop' },
   installEffort: 'installer',
   installEvidence: 'github.com/vastsa/PI-Desktop/releases/tag/v0.25.1, checked 2026-12-25: assets include arm64 and x64 .dmg (macOS), PI-Desktop-Setup-0.25.1.exe and portable .exe/.zip (Windows x64) and AppImage/.deb/.rpm (Linux x64/arm64).',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/vastsa/PI-Desktop/commits/main',
   mcpSupport: true, // README lists MCP servers; not tested
   pqReview: { date: '2026-12-25', version: '0.25.1', versionSourceUrl: 'https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1' },

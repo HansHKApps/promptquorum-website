@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: 'v0.4.7', versionSourceUrl: 'https://github.com/PersonalClaw/PersonalClaw/releases/tag/v0.4.7' },
   compare: { localLlm: true, ollama: true, memory: true, toolUse: true, codeExecution: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/PersonalClaw/PersonalClaw/releases/tag/v0.4.7',
+  lastUpstreamUpdate: '2026-12-27',
+  lastUpstreamUpdateSource: 'https://github.com/PersonalClaw/PersonalClaw/commits/main',
 }

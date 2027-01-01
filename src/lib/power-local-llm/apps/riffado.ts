@@ -9,7 +9,7 @@
 // - Hardware: no RAM/VRAM figure stated.
 // - HQ: the hosted service is operated by PERIER sp. z o.o., Szczecin, Poland; terms governed by the laws of Poland (legal constants in the repo).
 // - riffado.com/privacy answered 404 on 2026-12-25; the policy text was read from the repository.
-// Last upstream update: 2026-11-24 (substantive commit on main; latest release v0.7.1 2026-11-21) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (commit on main; latest release v0.7.1 2026-11-21) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installEvidence: 'README Quick start: `curl -fsSL https://riffado.com/install.sh | sh` for Linux/macOS with Docker (or manual docker compose); a Plaud account is also needed. Checked 2026-12-25.',
-  lastUpstreamUpdate: '2026-11-24',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/riffado/riffado/commits/main',
   pqReview: { date: '2026-12-25', version: '0.7.1', versionSourceUrl: 'https://github.com/riffado/riffado/releases/tag/v0.7.1' },
   tagline: {
