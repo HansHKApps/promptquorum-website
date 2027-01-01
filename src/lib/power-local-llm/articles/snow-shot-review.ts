@@ -358,9 +358,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "5 Min. Lesezeit",
     educationalLevel: "Beginner",
     affiliateDisclosure: false,
-    primaryTerm: "Snow Shot Test",
+    primaryTerm: "Snow Shot Rezension",
     targetKeywords: [
-      "Snow Shot Test",
+      "Snow Shot Rezension",
       "snow shot download",
       "snowshot ocr",
       "snow shot screenshot programm",

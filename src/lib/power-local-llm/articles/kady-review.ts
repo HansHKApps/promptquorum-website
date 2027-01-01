@@ -426,18 +426,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-23",
     theme: "Overview & Reference",
     heroImage: "/images/kady-review-hero-de.webp",
-    title: "Kady Review: KI-Forschungsassistent mit Laborjournal",
-    seoTitle: "Kady Review: KI-Forschungsassistent mit Laborjournal",
-    intro: "Kady ist der KI-Forschungsassistent in K-Dense BYOK, einer kostenlosen Open-Source-App (MIT), die auf Ihrem Rechner läuft und die Modellkonten oder Schlüssel nutzt, die Sie wählen, auch lokale Modelle über Ollama. Sie ist als Beta gekennzeichnet. Dieser Test zeigt Installation, lokale Modelleinrichtung, was das Projekt zum Datenabfluss sagt und was sich zu vergleichen lohnt.",
-    metaDescription: "Kady Review: Open-Source-Forschungsassistent mit Laborjournal und Protokoll der Ausführung. Lokal über Ollama oder gehostet, Einrichtung, Datenfluss.",
-    twitterDescription: "Kady Review: Open-Source-Forschungsassistent (K-Dense BYOK) mit Laborjournal und separatem Protokoll dessen, was tatsächlich lief.",
+    title: "Kady Rezension: KI-Forschungsassistent mit Laborjournal",
+    seoTitle: "Kady Rezension: KI-Forschungsassistent mit Laborjournal",
+    intro: "Kady ist der KI-Forschungsassistent in K-Dense BYOK, einer kostenlosen Open-Source-App (MIT), die auf Ihrem Rechner läuft und die Modellkonten oder Schlüssel nutzt, die Sie wählen, auch lokale Modelle über Ollama. Sie ist als Beta gekennzeichnet. Diese Rezension zeigt Installation, lokale Modelleinrichtung, was das Projekt zum Datenabfluss sagt und was sich zu vergleichen lohnt.",
+    metaDescription: "Kady Rezension: Open-Source-Forschungsassistent mit Laborjournal und Protokoll der Ausführung. Lokal über Ollama oder gehostet, Einrichtung, Datenfluss.",
+    twitterDescription: "Kady Rezension: Open-Source-Forschungsassistent (K-Dense BYOK) mit Laborjournal und separatem Protokoll dessen, was tatsächlich lief.",
     audience: "Forschende und Entwickler, die einen Open-Source-KI-Assistenten für Analysen und Texte auf dem eigenen Rechner wollen, ein Terminal nutzen können und wissen müssen, was an Modellanbieter gesendet wird.",
     readTime: "5 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
     primaryTerm: "kady review",
     targetKeywords: [
-      "kady test",
+      "kady rezension",
       "k-dense byok",
       "kady ollama",
       "open source ki forschungsassistent",
@@ -581,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[Releases](https://github.com/K-Dense-AI/k-dense-byok/releases)"
           }
         ],
-        note: "Es gibt keinen Installer: Die README startet die App aus dem geklonten Repository, mit optionaler `.env`-Datei für einen OpenRouter-Schlüssel oder andere Einstellungen. Unter Windows wird zusätzlich Git for Windows gebraucht. Die Release-Seite bietet keine Download-Dateien. K-Dense betreibt außerdem eine eigene gehostete Plattform, K-Dense Web, die dieser Test nicht behandelt."
+        note: "Es gibt keinen Installer: Die README startet die App aus dem geklonten Repository, mit optionaler `.env`-Datei für einen OpenRouter-Schlüssel oder andere Einstellungen. Unter Windows wird zusätzlich Git for Windows gebraucht. Die Release-Seite bietet keine Download-Dateien. K-Dense betreibt außerdem eine eigene gehostete Plattform, K-Dense Web, die diese Rezension nicht behandelt."
       },
       hardware: {
         id: "requirements",
@@ -816,8 +816,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[GPT Researcher Test](/de/power-local-llm/gpt-researcher-review) — Open-Source-Agent für Recherche-Berichte.",
-          "[Local Deep Research Test](/de/power-local-llm/local-deep-research-review) — selbst gehostete belegte Recherche.",
+          "[GPT Researcher Rezension](/de/power-local-llm/gpt-researcher-review) — Open-Source-Agent für Recherche-Berichte.",
+          "[Local Deep Research Rezension](/de/power-local-llm/local-deep-research-review) — selbst gehostete belegte Recherche.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: "/images/kady-review-hero-fr.webp",
     title: "Kady Avis : assistant de recherche avec carnet de labo",
     seoTitle: "Kady Avis : assistant de recherche avec carnet de labo",
-    intro: "Kady est l’assistant de recherche IA de K-Dense BYOK, une application gratuite et open source (MIT) qui s’exécute sur votre ordinateur et utilise les comptes ou clés de modèles que vous choisissez, y compris des modèles locaux via Ollama. Elle est signalée comme bêta. Ce test couvre l’installation, la configuration locale, ce que le projet dit des données qui quittent votre machine et quoi comparer.",
+    intro: "Kady est l’assistant de recherche IA de K-Dense BYOK, une application gratuite et open source (MIT) qui s’exécute sur votre ordinateur et utilise les comptes ou clés de modèles que vous choisissez, y compris des modèles locaux via Ollama. Elle est signalée comme bêta. Cet avis couvre l’installation, la configuration locale, ce que le projet dit des données qui quittent votre machine et quoi comparer.",
     metaDescription: "Avis Kady : assistant de recherche open source avec carnet de laboratoire et journal des exécutions. Ollama ou modèles hébergés, installation, données.",
     twitterDescription: "Avis Kady : un assistant de recherche open source (K-Dense BYOK) avec carnet de laboratoire et trace séparée de ce qui a réellement tourné.",
     audience: "Chercheurs et développeurs qui veulent un assistant IA open source pour leurs analyses et textes sur leur propre ordinateur, savent utiliser un terminal et doivent savoir ce qui est envoyé aux fournisseurs de modèles.",
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: "kady review",
     targetKeywords: [
-      "test kady",
+      "avis kady",
       "k-dense byok",
       "kady ollama",
       "assistant de recherche ia open source",
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Lien: "[Versions](https://github.com/K-Dense-AI/k-dense-byok/releases)"
           }
         ],
-        note: "Il n’y a pas d’installeur : le README lance l’application depuis le dépôt cloné, avec un fichier `.env` facultatif pour une clé OpenRouter ou d’autres réglages. Sous Windows, Git for Windows est aussi nécessaire. La page des versions ne propose aucun fichier à télécharger. K-Dense exploite aussi une plateforme hébergée distincte, K-Dense Web, que ce test ne couvre pas."
+        note: "Il n’y a pas d’installeur : le README lance l’application depuis le dépôt cloné, avec un fichier `.env` facultatif pour une clé OpenRouter ou d’autres réglages. Sous Windows, Git for Windows est aussi nécessaire. La page des versions ne propose aucun fichier à télécharger. K-Dense exploite aussi une plateforme hébergée distincte, K-Dense Web, que cet avis ne couvre pas."
       },
       hardware: {
         id: "requirements",
@@ -1626,8 +1626,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "À lire aussi",
         items: [
-          "[Test de GPT Researcher](/fr/power-local-llm/gpt-researcher-review) — agent open source de rapports de recherche.",
-          "[Test de Local Deep Research](/fr/power-local-llm/local-deep-research-review) — recherche citée auto-hébergée.",
+          "[Avis sur GPT Researcher](/fr/power-local-llm/gpt-researcher-review) — agent open source de rapports de recherche.",
+          "[Avis sur Local Deep Research](/fr/power-local-llm/local-deep-research-review) — recherche citée auto-hébergée.",
           "[Annuaire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -3261,8 +3261,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-23",
     theme: "Overview & Reference",
     heroImage: "/images/kady-review-hero-ko.webp",
-    title: "Kady Review: 연구 노트를 갖춘 AI 연구 도우미",
-    seoTitle: "Kady Review: 연구 노트를 갖춘 AI 연구 도우미",
+    title: "Kady 리뷰: 연구 노트를 갖춘 AI 연구 도우미",
+    seoTitle: "Kady 리뷰: 연구 노트를 갖춘 AI 연구 도우미",
     intro: "Kady는 K-Dense BYOK에 들어 있는 AI 연구 어시스턴트입니다. K-Dense BYOK는 내 컴퓨터에서 실행되는 무료 오픈소스(MIT) 앱으로, 직접 고른 모델 계정이나 키를 쓰고 Ollama를 통한 로컬 모델도 지원합니다. 베타로 표시되어 있습니다. 이 리뷰는 설치, 로컬 모델 설정, 내 기기 밖으로 나가는 데이터에 대해 프로젝트가 밝힌 내용, 비교할 도구를 다룹니다.",
     metaDescription: "Kady 리뷰: 연구 노트와 실행 기록을 남기는 오픈소스 연구 어시스턴트. Ollama 로컬 모델이나 호스팅 모델, 설치 단계와 데이터 흐름을 정리했습니다.",
     twitterDescription: "Kady 리뷰: 연구 노트와 실제 실행 내용의 별도 기록을 남기는 오픈소스 연구 어시스턴트(K-Dense BYOK).",

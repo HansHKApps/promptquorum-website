@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: "notegen review",
     targetKeywords: [
-      "notegen test",
+      "notegen rezension",
       "notegen ki notizen",
       "lokale markdown notiz app",
       "markdown notizen mit ollama",

@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: "pipeshub review",
     targetKeywords: [
-      "pipeshub test",
+      "pipeshub rezension",
       "pipeshub selbst hosten",
       "pipeshub ollama",
       "open source unternehmenssuche",

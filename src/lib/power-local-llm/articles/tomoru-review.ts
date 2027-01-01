@@ -454,18 +454,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Tomoru Review: Zweisprachige Live-Untertitel für alles",
-    seoTitle: "Tomoru Review: Zweisprachige Live-Untertitel für alles",
+    title: "Tomoru Rezension: Zweisprachige Live-Untertitel für alles",
+    seoTitle: "Tomoru Rezension: Zweisprachige Live-Untertitel für alles",
     intro: "Tomoru ist eine kostenlose Open-Source-App (GPL-3.0) für den Desktop, die mithört, was der Computer abspielt, und live zweisprachige Untertitel in einem schwebenden Fenster zeigt, unter macOS, Windows und Linux. Diese Rezension behandelt Einrichtung, lokale Modelle, häufige Fehler und Alternativen.",
-    metaDescription: "Tomoru Review: zweisprachige Live-Untertitel für den Computerton, mit Vorab-Entwurf vor dem Satzende. Lokale oder Cloud-Engines, Start, Bedarf.",
-    twitterDescription: "Tomoru Review: zweisprachige Live-Untertitel für Streams, Spiele und Anrufe, mit Vorab-Übersetzung, lokalen oder Cloud-Engines und Meeting-Panel.",
+    metaDescription: "Tomoru Rezension: zweisprachige Live-Untertitel für den Computerton, mit Vorab-Entwurf vor dem Satzende. Lokale oder Cloud-Engines, Start, Bedarf.",
+    twitterDescription: "Tomoru Rezension: zweisprachige Live-Untertitel für Streams, Spiele und Anrufe, mit Vorab-Übersetzung, lokalen oder Cloud-Engines und Meeting-Panel.",
     audience: "Zuschauer fremdsprachiger Streams, Spieler und Meeting-Teilnehmer, die Live-Untertitel wollen und wissen möchten, wohin Ton und Text gehen.",
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Beginner",
     affiliateDisclosure: false,
-    primaryTerm: "Tomoru Test",
+    primaryTerm: "Tomoru Rezension",
     targetKeywords: [
-      "Tomoru Test",
+      "Tomoru Rezension",
       "Tomoru App",
       "Live-Untertitel Computerton",
       "lokale Echtzeit-Übersetzung",
@@ -600,7 +600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Übersetzt wird laut [Seite zu den Modellen](https://tomoru.acane.dev/en/help/offline/) standardmäßig über die kostenlose Index-Translate-Cloud; wechseln Sie die Engine, wenn der Text lokal bleiben muss.",
           "Laut [Installationsseite](https://tomoru.acane.dev/en/help/install/) werden Intel-Macs nicht unterstützt, und unter Linux wird der gesamte Systemton erfasst, nicht eine einzelne App.",
           "Die Installer sind weder von Apple notarisiert noch für Windows signiert, daher warnen macOS und Windows beim ersten Start.",
-          "Alternativen: [Buzz](/power-local-llm/buzz-captions-review) für die Offline-Transkription von Dateien oder [TranscriptionSuite](/power-local-llm/transcriptionsuite-review) für Transkription mit Sprechertrennung."
+          "Alternativen: [Buzz](/de/power-local-llm/buzz-captions-review) für die Offline-Transkription von Dateien oder [TranscriptionSuite](/de/power-local-llm/transcriptionsuite-review) für Transkription mit Sprechertrennung."
         ]
       },
       overview: {
@@ -964,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La traducción usa por defecto la nube gratuita de Index-Translate, según la [página de modelos](https://tomoru.acane.dev/en/help/offline/); cambia de motor si el texto debe quedarse en local.",
           "Según la [página de instalación](https://tomoru.acane.dev/en/help/install/), los Mac con Intel no son compatibles y Linux capta todo el sonido del sistema, no una sola app.",
           "Los instaladores no están notarizados por Apple ni firmados para Windows, así que macOS y Windows avisan en el primer arranque.",
-          "Alternativas: [Buzz](/power-local-llm/buzz-captions-review) para transcribir archivos sin conexión, o [TranscriptionSuite](/power-local-llm/transcriptionsuite-review) con separación de hablantes."
+          "Alternativas: [Buzz](/es/power-local-llm/buzz-captions-review) para transcribir archivos sin conexión, o [TranscriptionSuite](/es/power-local-llm/transcriptionsuite-review) con separación de hablantes."
         ]
       },
       overview: {
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La traduction passe par défaut par le cloud gratuit Index-Translate, selon la [page des modèles](https://tomoru.acane.dev/en/help/offline/) ; changez de moteur si le texte doit rester local.",
           "Selon la [page d’installation](https://tomoru.acane.dev/en/help/install/), les Mac Intel ne sont pas pris en charge, et Linux capte tout le son du système plutôt qu’une seule application.",
           "Les installateurs ne sont ni notarisés par Apple ni signés pour Windows : macOS et Windows avertissent au premier lancement.",
-          "Alternatives : [Buzz](/power-local-llm/buzz-captions-review) pour transcrire des fichiers hors ligne, ou [TranscriptionSuite](/power-local-llm/transcriptionsuite-review) avec séparation des interlocuteurs."
+          "Alternatives : [Buzz](/fr/power-local-llm/buzz-captions-review) pour transcrire des fichiers hors ligne, ou [TranscriptionSuite](/fr/power-local-llm/transcriptionsuite-review) avec séparation des interlocuteurs."
         ]
       },
       overview: {
@@ -1692,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[モデルのページ](https://tomoru.acane.dev/en/help/offline/)によると、翻訳の初期設定は無料のIndex-Translateクラウドです。テキストを手元に留めるならエンジンを切り替えてください。",
           "[インストールページ](https://tomoru.acane.dev/en/help/install/)によると、Intel Macは非対応で、Linuxでは単一アプリではなくシステム全体の音声を取り込みます。",
           "インストーラーはAppleの公証もWindowsの署名もないため、初回起動時にmacOSとWindowsが警告します。",
-          "代替：ファイルのオフライン文字起こしなら[Buzz](/power-local-llm/buzz-captions-review)、話者分離付きなら[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)。"
+          "代替：ファイルのオフライン文字起こしなら[Buzz](/ja/power-local-llm/buzz-captions-review)、話者分離付きなら[TranscriptionSuite](/ja/power-local-llm/transcriptionsuite-review)。"
         ]
       },
       overview: {
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A tradução usa por padrão a nuvem gratuita do Index-Translate, segundo a [página de modelos](https://tomoru.acane.dev/en/help/offline/); troque o motor se o texto precisar ficar local.",
           "Segundo a [página de instalação](https://tomoru.acane.dev/en/help/install/), Macs com Intel não são compatíveis e o Linux capta todo o som do sistema, não um único app.",
           "Os instaladores não são notarizados pela Apple nem assinados para o Windows, por isso macOS e Windows avisam na primeira abertura.",
-          "Alternativas: [Buzz](/power-local-llm/buzz-captions-review) para transcrever arquivos offline, ou [TranscriptionSuite](/power-local-llm/transcriptionsuite-review) com separação de falantes."
+          "Alternativas: [Buzz](/pt/power-local-llm/buzz-captions-review) para transcrever arquivos offline, ou [TranscriptionSuite](/pt/power-local-llm/transcriptionsuite-review) com separação de falantes."
         ]
       },
       overview: {
@@ -2420,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تستخدم الترجمة افتراضيًا سحابة Index-Translate المجانية وفق [صفحة النماذج](https://tomoru.acane.dev/en/help/offline/)؛ بدّل المحرك إن كان يجب أن يبقى النص محليًا.",
           "وفق [صفحة التثبيت](https://tomoru.acane.dev/en/help/install/)، أجهزة Mac بمعالج Intel غير مدعومة، ويلتقط Linux صوت النظام كله لا تطبيقًا واحدًا.",
           "المثبتات غير موثقة من Apple وغير موقعة لنظام Windows، فيحذّر النظامان عند التشغيل الأول.",
-          "بدائل: [Buzz](/power-local-llm/buzz-captions-review) لتفريغ الملفات دون اتصال، أو [TranscriptionSuite](/power-local-llm/transcriptionsuite-review) مع تمييز المتحدثين."
+          "بدائل: [Buzz](/ar/power-local-llm/buzz-captions-review) لتفريغ الملفات دون اتصال، أو [TranscriptionSuite](/ar/power-local-llm/transcriptionsuite-review) مع تمييز المتحدثين."
         ]
       },
       overview: {
@@ -2784,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据[模型页面](https://tomoru.acane.dev/en/help/offline/)，翻译默认使用免费的 Index-Translate 云端；如果文本必须留在本机，请切换引擎。",
           "据[安装页面](https://tomoru.acane.dev/en/help/install/)，不支持 Intel Mac；Linux 上采集的是全部系统声音，而非单个应用。",
           "安装包未经 Apple 公证、没有 Windows 签名，首次启动时 macOS 和 Windows 会弹出警告。",
-          "替代方案：离线转写文件可用 [Buzz](/power-local-llm/buzz-captions-review)，需要区分说话人可用 [TranscriptionSuite](/power-local-llm/transcriptionsuite-review)。"
+          "替代方案：离线转写文件可用 [Buzz](/zh/power-local-llm/buzz-captions-review)，需要区分说话人可用 [TranscriptionSuite](/zh/power-local-llm/transcriptionsuite-review)。"
         ]
       },
       overview: {
@@ -3002,8 +3002,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Tomoru Review: 모든 소리에 이중 언어 실시간 자막",
-    seoTitle: "Tomoru Review: 모든 소리에 이중 언어 실시간 자막",
+    title: "Tomoru 리뷰: 모든 소리에 이중 언어 실시간 자막",
+    seoTitle: "Tomoru 리뷰: 모든 소리에 이중 언어 실시간 자막",
     intro: "Tomoru는 컴퓨터에서 재생되는 소리를 듣고 떠 있는 창에 이중 언어 자막을 실시간으로 보여 주는 무료 오픈소스(GPL-3.0) 데스크톱 앱으로, macOS, Windows, Linux를 지원합니다. 이 리뷰는 설치, 로컬 모델, 흔한 실수, 대안을 다룹니다.",
     metaDescription: "Tomoru 리뷰: 컴퓨터 소리에 이중 언어 실시간 자막을 달고 문장이 끝나기 전 초벌 번역을 보여 줍니다. 로컬·클라우드 엔진, 설치 방법과 요구 사양.",
     twitterDescription: "Tomoru 리뷰: 방송, 게임, 통화에 이중 언어 실시간 자막. 초벌 번역, 로컬 또는 클라우드 엔진, 회의 모드.",
@@ -3148,7 +3148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[모델 페이지](https://tomoru.acane.dev/en/help/offline/)에 따르면 번역 기본값은 무료 Index-Translate 클라우드입니다. 텍스트가 밖으로 나가면 안 된다면 엔진을 바꾸십시오.",
           "[설치 페이지](https://tomoru.acane.dev/en/help/install/)에 따르면 Intel Mac은 지원하지 않으며 Linux는 앱 하나가 아닌 시스템 전체 소리를 받습니다.",
           "설치 파일에 Apple 공증과 Windows 서명이 없어 첫 실행 때 macOS와 Windows가 경고합니다.",
-          "대안: 파일의 오프라인 받아쓰기는 [Buzz](/power-local-llm/buzz-captions-review), 화자 분리가 필요하면 [TranscriptionSuite](/power-local-llm/transcriptionsuite-review)."
+          "대안: 파일의 오프라인 받아쓰기는 [Buzz](/ko/power-local-llm/buzz-captions-review), 화자 분리가 필요하면 [TranscriptionSuite](/ko/power-local-llm/transcriptionsuite-review)."
         ]
       },
       overview: {

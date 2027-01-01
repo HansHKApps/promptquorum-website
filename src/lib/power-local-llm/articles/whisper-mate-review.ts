@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Read the price and the privacy entries on the App Store page first.**",
         items: [
           "The [App Store listing](https://apps.apple.com/us/app/whisper-mate/id6450404233) shows a Lifetime Plans purchase at $19.99; some features are marked Pro in the [changelog](https://whisper.marksdo.com/en/changelog/), so check what you need before paying.",
-          "It is a macOS app; no Windows or Linux version is listed.",
+          "It is a macOS app; no Windows or Linux version is listed. No public source code repository was found.",
           "The [privacy policy](https://whisper.marksdo.com/en/privacy/) says no user data is collected, while the App Store label lists usage data and diagnostics for analytics and app functionality, not linked to you.",
           "Alternatives: [MacWhisper](/power-local-llm/macwhisper-review), [Vibe](/power-local-llm/vibe-transcribe-review) or [Buzz](/power-local-llm/buzz-captions-review)."
         ]
@@ -429,18 +429,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Whisper Mate Review: zweisprachige Untertitel am Mac",
-    seoTitle: "Whisper Mate Review: zweisprachige Untertitel am Mac",
+    title: "Whisper Mate Rezension: zweisprachige Untertitel am Mac",
+    seoTitle: "Whisper Mate Rezension: zweisprachige Untertitel am Mac",
     intro: "Whisper Mate ist eine Mac-App von Marksdo, die Dateien, Mikrofon und den Ton anderer Apps transkribiert und Untertitel bearbeitet. Diese Rezension behandelt Einrichtung, Engines und Modelle, Nutzung, häufige Fehler und Alternativen.",
-    metaDescription: "Whisper Mate Review: Mac-Transkription mit lokalen Engines, zweisprachiger Untertitel-Export und eine Sprachspur je Zeile. Start, Preis, Bedarf.",
-    twitterDescription: "Whisper Mate Review: Transkription und zweisprachige Untertitel am Mac mit lokalen Engines, dazu eine Sprachspur Zeile für Zeile.",
+    metaDescription: "Whisper Mate Rezension: Mac-Transkription mit lokalen Engines, zweisprachiger Untertitel-Export und eine Sprachspur je Zeile. Start, Preis, Bedarf.",
+    twitterDescription: "Whisper Mate Rezension: Transkription und zweisprachige Untertitel am Mac mit lokalen Engines, dazu eine Sprachspur Zeile für Zeile.",
     audience: "Mac-Nutzer, die Apps für Transkription und Untertitel vergleichen.",
     readTime: "5 Min. Lesezeit",
     educationalLevel: "Beginner",
     affiliateDisclosure: false,
-    primaryTerm: "Whisper Mate Test",
+    primaryTerm: "Whisper Mate Rezension",
     targetKeywords: [
-      "Whisper Mate Test",
+      "Whisper Mate Rezension",
       "whisper mate mac preis",
       "whisper mate datenschutz",
       "whisper mate untertitel",
@@ -565,10 +565,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Vor der Installation von Whisper Mate",
         content: "**Lesen Sie zuerst Preis und Datenschutzangaben im App Store.**",
         items: [
-          "Der [App-Store-Eintrag](https://apps.apple.com/us/app/whisper-mate/id6450404233) zeigt im deutschen Store den Kauf „Lifetime Plans“ für 22,99 €; das [Änderungsprotokoll](https://whisper.marksdo.com/en/changelog/) kennzeichnet einige Funktionen als Pro, prüfen Sie vor dem Kauf, was Sie brauchen.",
-          "Es ist eine macOS-App; eine Windows- oder Linux-Version ist nicht aufgeführt.",
+          "Der [App-Store-Eintrag](https://apps.apple.com/de/app/whisper-mate/id6450404233) zeigt im deutschen Store den Kauf „Lifetime Plans“ für 22,99 €; das [Änderungsprotokoll](https://whisper.marksdo.com/en/changelog/) kennzeichnet einige Funktionen als Pro, prüfen Sie vor dem Kauf, was Sie brauchen.",
+          "Es ist eine macOS-App; eine Windows- oder Linux-Version ist nicht aufgeführt. Ein öffentliches Quellcode-Repository wurde nicht gefunden.",
           "Die [Datenschutzerklärung](https://whisper.marksdo.com/en/privacy/) sagt, es würden keine Nutzerdaten erhoben; das App-Store-Label nennt Nutzungsdaten und Diagnosen für Analyse und App-Funktion, nicht mit Ihnen verknüpft.",
-          "Alternativen: [MacWhisper](/power-local-llm/macwhisper-review), [Vibe](/power-local-llm/vibe-transcribe-review) oder [Buzz](/power-local-llm/buzz-captions-review)."
+          "Alternativen: [MacWhisper](/de/power-local-llm/macwhisper-review), [Vibe](/de/power-local-llm/vibe-transcribe-review) oder [Buzz](/de/power-local-llm/buzz-captions-review)."
         ]
       },
       overview: {
@@ -633,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Die Schritte folgen Website, Store-Eintrag und Änderungsprotokoll.**"
         ],
         numberedItems: [
-          "Aus dem [Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) oder per [Universal-Download](https://marksdo.gumroad.com/l/whispermate) installieren.",
+          "Aus dem [Mac App Store](https://apps.apple.com/de/app/whisper-mate/id6450404233) oder per [Universal-Download](https://marksdo.gumroad.com/l/whispermate) installieren.",
           "Transkriptionsmodell und Sprache wählen und den Modell-Download bestätigen.",
           "Audio- oder Videodatei importieren oder eine App bzw. das Mikrofon aufnehmen.",
           "Die angefragte macOS-Berechtigung erteilen, wenn Sie andere Apps aufnehmen.",
@@ -751,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Quellen",
         items: [
           "[Whisper Mate](https://whisper.marksdo.com/en) — Produktseite, gelesen am 1. Januar 2027",
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) — Preis, Version, Datenschutzlabel, gelesen am 1. Januar 2027",
+          "[Mac App Store](https://apps.apple.com/de/app/whisper-mate/id6450404233) — Preis, Version, Datenschutzlabel, gelesen am 1. Januar 2027",
           "[Änderungsprotokoll](https://whisper.marksdo.com/en/changelog/) — Versionshinweise, gelesen am 1. Januar 2027",
           "[Datenschutzerklärung](https://whisper.marksdo.com/en/privacy/) — gelesen am 1. Januar 2027",
           "[Gumroad](https://marksdo.gumroad.com/l/whispermate) — Direktdownload, gelesen am 1. Januar 2027"
@@ -912,10 +912,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar Whisper Mate",
         content: "**Lee antes el precio y los apartados de privacidad de la App Store.**",
         items: [
-          "La [ficha de la App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) muestra “Lifetime Plans” a 22,99 € en la tienda española; el [registro de cambios](https://whisper.marksdo.com/en/changelog/) marca algunas funciones como Pro, así que revisa qué necesitas antes de pagar.",
-          "Es una app para macOS; no se indica versión para Windows ni Linux.",
+          "La [ficha de la App Store](https://apps.apple.com/es/app/whisper-mate/id6450404233) muestra “Lifetime Plans” a 22,99 € en la tienda española; el [registro de cambios](https://whisper.marksdo.com/en/changelog/) marca algunas funciones como Pro, así que revisa qué necesitas antes de pagar.",
+          "Es una app para macOS; no se indica versión para Windows ni Linux. No se encontró ningún repositorio público de código fuente.",
           "La [política de privacidad](https://whisper.marksdo.com/en/privacy/) dice que no se recogen datos del usuario, mientras la etiqueta de la App Store cita datos de uso y diagnósticos para analítica y funcionamiento, no vinculados a ti.",
-          "Alternativas: [MacWhisper](/power-local-llm/macwhisper-review), [Vibe](/power-local-llm/vibe-transcribe-review) o [Buzz](/power-local-llm/buzz-captions-review)."
+          "Alternativas: [MacWhisper](/es/power-local-llm/macwhisper-review), [Vibe](/es/power-local-llm/vibe-transcribe-review) o [Buzz](/es/power-local-llm/buzz-captions-review)."
         ]
       },
       overview: {
@@ -980,7 +980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Los pasos siguen la web, la ficha y el registro de cambios.**"
         ],
         numberedItems: [
-          "Instala desde la [Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) o la [descarga universal](https://marksdo.gumroad.com/l/whispermate).",
+          "Instala desde la [Mac App Store](https://apps.apple.com/es/app/whisper-mate/id6450404233) o la [descarga universal](https://marksdo.gumroad.com/l/whispermate).",
           "Elige un modelo y el idioma hablado y confirma la descarga del modelo.",
           "Importa un archivo de audio o vídeo, o captura una app o el micrófono.",
           "Concede el permiso de macOS que se pida al capturar otras apps.",
@@ -1098,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fuentes",
         items: [
           "[Whisper Mate](https://whisper.marksdo.com/en) — página del producto, consultada el 1 de enero de 2027",
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) — precio, versión y etiqueta de privacidad, consultados el 1 de enero de 2027",
+          "[Mac App Store](https://apps.apple.com/es/app/whisper-mate/id6450404233) — precio, versión y etiqueta de privacidad, consultados el 1 de enero de 2027",
           "[Registro de cambios](https://whisper.marksdo.com/en/changelog/) — notas de versión, consultadas el 1 de enero de 2027",
           "[Política de privacidad](https://whisper.marksdo.com/en/privacy/) — consultada el 1 de enero de 2027",
           "[Gumroad](https://marksdo.gumroad.com/l/whispermate) — descarga directa, consultada el 1 de enero de 2027"
@@ -1259,10 +1259,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer Whisper Mate",
         content: "**Lisez d’abord le prix et la partie confidentialité de la page App Store.**",
         items: [
-          "La [fiche App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) affiche « Lifetime Plans » à 22,99 € dans la boutique française ; le [journal des versions](https://whisper.marksdo.com/en/changelog/) marque certaines fonctions comme Pro : vérifiez ce qu’il vous faut avant de payer.",
-          "C’est une application macOS ; aucune version Windows ou Linux n’est indiquée.",
+          "La [fiche App Store](https://apps.apple.com/fr/app/whisper-mate/id6450404233) affiche « Lifetime Plans » à 22,99 € dans la boutique française ; le [journal des versions](https://whisper.marksdo.com/en/changelog/) marque certaines fonctions comme Pro : vérifiez ce qu’il vous faut avant de payer.",
+          "C’est une application macOS ; aucune version Windows ou Linux n’est indiquée. Aucun dépôt public de code source n’a été trouvé.",
           "La [politique de confidentialité](https://whisper.marksdo.com/en/privacy/) dit qu’aucune donnée utilisateur n’est collectée, tandis que l’étiquette App Store cite données d’utilisation et diagnostics pour l’analyse et le fonctionnement, non liés à vous.",
-          "Alternatives : [MacWhisper](/power-local-llm/macwhisper-review), [Vibe](/power-local-llm/vibe-transcribe-review) ou [Buzz](/power-local-llm/buzz-captions-review)."
+          "Alternatives : [MacWhisper](/fr/power-local-llm/macwhisper-review), [Vibe](/fr/power-local-llm/vibe-transcribe-review) ou [Buzz](/fr/power-local-llm/buzz-captions-review)."
         ]
       },
       overview: {
@@ -1327,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Les étapes suivent le site, la fiche et le journal des versions.**"
         ],
         numberedItems: [
-          "Installez depuis le [Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) ou le [téléchargement universel](https://marksdo.gumroad.com/l/whispermate).",
+          "Installez depuis le [Mac App Store](https://apps.apple.com/fr/app/whisper-mate/id6450404233) ou le [téléchargement universel](https://marksdo.gumroad.com/l/whispermate).",
           "Choisissez un modèle et la langue parlée, puis confirmez le téléchargement du modèle.",
           "Importez un fichier audio ou vidéo, ou capturez une application ou le micro.",
           "Accordez l’autorisation macOS demandée pour capturer d’autres applications.",
@@ -1445,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Sources",
         items: [
           "[Whisper Mate](https://whisper.marksdo.com/en) — page produit, consultée le 1er janvier 2027",
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) — prix, version, étiquette de confidentialité, consultés le 1er janvier 2027",
+          "[Mac App Store](https://apps.apple.com/fr/app/whisper-mate/id6450404233) — prix, version, étiquette de confidentialité, consultés le 1er janvier 2027",
           "[Journal des versions](https://whisper.marksdo.com/en/changelog/) — notes de version, consultées le 1er janvier 2027",
           "[Politique de confidentialité](https://whisper.marksdo.com/en/privacy/) — consultée le 1er janvier 2027",
           "[Gumroad](https://marksdo.gumroad.com/l/whispermate) — téléchargement direct, consulté le 1er janvier 2027"
@@ -1606,10 +1606,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Whisper Mateをインストールする前に",
         content: "**まずApp Storeの価格とプライバシー欄を読んでください。**",
         items: [
-          "[App Storeの掲載](https://apps.apple.com/us/app/whisper-mate/id6450404233)では日本のストアで「Lifetime Plans」が¥3,000です。[更新履歴](https://whisper.marksdo.com/en/changelog/)には一部の機能がProと記されているため、必要な機能を購入前に確認してください。",
-          "macOS向けアプリで、WindowsやLinux版の掲載はありません。",
+          "[App Storeの掲載](https://apps.apple.com/jp/app/whisper-mate/id6450404233)では日本のストアで「Lifetime Plans」が¥3,000です。[更新履歴](https://whisper.marksdo.com/en/changelog/)には一部の機能がProと記されているため、必要な機能を購入前に確認してください。",
+          "macOS向けアプリで、WindowsやLinux版の掲載はありません。公開されたソースコードのリポジトリは見つかりませんでした。",
           "[プライバシーポリシー](https://whisper.marksdo.com/en/privacy/)は利用者データを収集しないとし、App Storeの表示は分析とアプリ機能のための使用状況データと診断（個人に紐付かない）を挙げています。",
-          "代替：[MacWhisper](/power-local-llm/macwhisper-review)、[Vibe](/power-local-llm/vibe-transcribe-review)、[Buzz](/power-local-llm/buzz-captions-review)。"
+          "代替：[MacWhisper](/ja/power-local-llm/macwhisper-review)、[Vibe](/ja/power-local-llm/vibe-transcribe-review)、[Buzz](/ja/power-local-llm/buzz-captions-review)。"
         ]
       },
       overview: {
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**手順はサイト、ストア掲載、更新履歴に基づきます。**"
         ],
         numberedItems: [
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233)か[ユニバーサル版](https://marksdo.gumroad.com/l/whispermate)からインストールします。",
+          "[Mac App Store](https://apps.apple.com/jp/app/whisper-mate/id6450404233)か[ユニバーサル版](https://marksdo.gumroad.com/l/whispermate)からインストールします。",
           "文字起こしモデルと話される言語を選び、モデルのダウンロードを確認します。",
           "音声や動画ファイルを読み込むか、アプリやマイクを録音します。",
           "他のアプリを取り込む際はmacOSの権限を許可します。",
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "出典",
         items: [
           "[Whisper Mate](https://whisper.marksdo.com/en) — 製品ページ（2027年1月1日確認）",
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) — 価格、版、プライバシー表示（2027年1月1日確認）",
+          "[Mac App Store](https://apps.apple.com/jp/app/whisper-mate/id6450404233) — 価格、版、プライバシー表示（2027年1月1日確認）",
           "[更新履歴](https://whisper.marksdo.com/en/changelog/) — リリースノート（2027年1月1日確認）",
           "[プライバシーポリシー](https://whisper.marksdo.com/en/privacy/) — 2027年1月1日確認",
           "[Gumroad](https://marksdo.gumroad.com/l/whispermate) — 直接ダウンロード（2027年1月1日確認）"
@@ -1953,10 +1953,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o Whisper Mate",
         content: "**Leia antes o preço e a parte de privacidade na App Store.**",
         items: [
-          "A [página da App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) mostra “Lifetime Plans” por R$ 129,90 na loja brasileira; o [registro de alterações](https://whisper.marksdo.com/en/changelog/) marca alguns recursos como Pro, então confira o que você precisa antes de pagar.",
-          "É um app para macOS; não há versão para Windows ou Linux listada.",
+          "A [página da App Store](https://apps.apple.com/br/app/whisper-mate/id6450404233) mostra “Lifetime Plans” por R$ 129,90 na loja brasileira; o [registro de alterações](https://whisper.marksdo.com/en/changelog/) marca alguns recursos como Pro, então confira o que você precisa antes de pagar.",
+          "É um app para macOS; não há versão para Windows ou Linux listada. Não foi encontrado nenhum repositório público de código-fonte.",
           "A [política de privacidade](https://whisper.marksdo.com/en/privacy/) diz que nenhum dado de usuário é coletado, enquanto o rótulo da App Store cita dados de uso e diagnósticos para análise e funcionamento, não vinculados a você.",
-          "Alternativas: [MacWhisper](/power-local-llm/macwhisper-review), [Vibe](/power-local-llm/vibe-transcribe-review) ou [Buzz](/power-local-llm/buzz-captions-review)."
+          "Alternativas: [MacWhisper](/pt/power-local-llm/macwhisper-review), [Vibe](/pt/power-local-llm/vibe-transcribe-review) ou [Buzz](/pt/power-local-llm/buzz-captions-review)."
         ]
       },
       overview: {
@@ -2021,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Os passos seguem o site, a página da loja e o registro de alterações.**"
         ],
         numberedItems: [
-          "Instale pela [Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) ou pelo [download universal](https://marksdo.gumroad.com/l/whispermate).",
+          "Instale pela [Mac App Store](https://apps.apple.com/br/app/whisper-mate/id6450404233) ou pelo [download universal](https://marksdo.gumroad.com/l/whispermate).",
           "Escolha um modelo e o idioma falado e confirme o download do modelo.",
           "Importe um arquivo de áudio ou vídeo, ou capture um app ou o microfone.",
           "Conceda a permissão do macOS pedida ao capturar outros apps.",
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fontes",
         items: [
           "[Whisper Mate](https://whisper.marksdo.com/en) — página do produto, consultada em 1º de janeiro de 2027",
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) — preço, versão e rótulo de privacidade, consultados em 1º de janeiro de 2027",
+          "[Mac App Store](https://apps.apple.com/br/app/whisper-mate/id6450404233) — preço, versão e rótulo de privacidade, consultados em 1º de janeiro de 2027",
           "[Registro de alterações](https://whisper.marksdo.com/en/changelog/) — notas de versão, consultadas em 1º de janeiro de 2027",
           "[Política de privacidade](https://whisper.marksdo.com/en/privacy/) — consultada em 1º de janeiro de 2027",
           "[Gumroad](https://marksdo.gumroad.com/l/whispermate) — download direto, consultado em 1º de janeiro de 2027"
@@ -2301,9 +2301,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**اقرأ أولًا السعر وقسم الخصوصية في صفحة App Store.**",
         items: [
           "تعرض [صفحة App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) شراء Lifetime Plans بسعر 19.99$ في المتجر الأمريكي؛ ويصنّف [سجل التغييرات](https://whisper.marksdo.com/en/changelog/) بعض الميزات على أنها Pro، فتحقق مما تحتاجه قبل الدفع.",
-          "هو تطبيق لنظام macOS، ولا يُذكر إصدار لـ Windows أو Linux.",
+          "هو تطبيق لنظام macOS، ولا يُذكر إصدار لـ Windows أو Linux. ولم يُعثر على مستودع عام للشيفرة المصدرية.",
           "تقول [سياسة الخصوصية](https://whisper.marksdo.com/en/privacy/) إنه لا تُجمع أي بيانات مستخدم، بينما تذكر بطاقة App Store بيانات الاستخدام والتشخيص للتحليلات ووظائف التطبيق، غير المرتبطة بك.",
-          "بدائل: [MacWhisper](/power-local-llm/macwhisper-review) أو [Vibe](/power-local-llm/vibe-transcribe-review) أو [Buzz](/power-local-llm/buzz-captions-review)."
+          "بدائل: [MacWhisper](/ar/power-local-llm/macwhisper-review) أو [Vibe](/ar/power-local-llm/vibe-transcribe-review) أو [Buzz](/ar/power-local-llm/buzz-captions-review)."
         ]
       },
       overview: {
@@ -2648,9 +2648,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**先看 App Store 上的价格和隐私信息。**",
         items: [
           "[App Store 页面](https://apps.apple.com/us/app/whisper-mate/id6450404233)在美国商店显示 Lifetime Plans $19.99；[更新日志](https://whisper.marksdo.com/en/changelog/)把部分功能标为 Pro，付款前请确认你需要的功能。",
-          "这是 macOS 应用，未列出 Windows 或 Linux 版本。",
+          "这是 macOS 应用，未列出 Windows 或 Linux 版本。未找到公开的源代码仓库。",
           "[隐私政策](https://whisper.marksdo.com/en/privacy/)称不收集任何用户数据，而 App Store 标签列出用于分析和应用功能的使用数据与诊断信息（不与你的身份关联）。",
-          "替代方案：[MacWhisper](/power-local-llm/macwhisper-review)、[Vibe](/power-local-llm/vibe-transcribe-review) 或 [Buzz](/power-local-llm/buzz-captions-review)。"
+          "替代方案：[MacWhisper](/zh/power-local-llm/macwhisper-review)、[Vibe](/zh/power-local-llm/vibe-transcribe-review) 或 [Buzz](/zh/power-local-llm/buzz-captions-review)。"
         ]
       },
       overview: {
@@ -2858,8 +2858,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Whisper Mate Review: Mac 이중 자막과 음성 생성",
-    seoTitle: "Whisper Mate Review: Mac 이중 자막과 음성 생성",
+    title: "Whisper Mate 리뷰: Mac 이중 자막과 음성 생성",
+    seoTitle: "Whisper Mate 리뷰: Mac 이중 자막과 음성 생성",
     intro: "Whisper Mate는 파일, 마이크, 다른 앱의 소리를 받아쓰고 자막을 편집하는 Marksdo의 Mac 앱입니다. 이 리뷰는 설치, 엔진과 모델, 사용법, 흔한 실수, 대안을 다룹니다.",
     metaDescription: "Whisper Mate 리뷰: Mac 로컬 엔진 받아쓰기, 이중 언어 자막 내보내기, 자막 줄마다 음성 트랙 생성. 설치 방법, 가격, 요구 사양을 정리합니다.",
     twitterDescription: "Whisper Mate 리뷰: Mac 로컬 받아쓰기와 이중 언어 자막, 자막 줄마다 음성 생성.",
@@ -2994,10 +2994,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Whisper Mate 설치 전에 확인할 점",
         content: "**먼저 App Store의 가격과 개인정보 항목을 읽으십시오.**",
         items: [
-          "[App Store 페이지](https://apps.apple.com/us/app/whisper-mate/id6450404233)의 한국 스토어에는 Lifetime Plans가 ₩33,000으로 표시됩니다. [변경 기록](https://whisper.marksdo.com/en/changelog/)은 일부 기능을 Pro로 표시하므로 결제 전에 필요한 기능을 확인하십시오.",
-          "macOS 앱이며 Windows나 Linux 버전은 안내되어 있지 않습니다.",
+          "[App Store 페이지](https://apps.apple.com/kr/app/whisper-mate/id6450404233)의 한국 스토어에는 Lifetime Plans가 ₩33,000으로 표시됩니다. [변경 기록](https://whisper.marksdo.com/en/changelog/)은 일부 기능을 Pro로 표시하므로 결제 전에 필요한 기능을 확인하십시오.",
+          "macOS 앱이며 Windows나 Linux 버전은 안내되어 있지 않습니다. 공개된 소스 코드 저장소는 찾지 못했습니다.",
           "[개인정보 처리방침](https://whisper.marksdo.com/en/privacy/)은 사용자 데이터를 수집하지 않는다고 하고, App Store 표시는 분석과 앱 기능을 위한 사용 데이터와 진단(신원과 연결되지 않음)을 적고 있습니다.",
-          "대안: [MacWhisper](/power-local-llm/macwhisper-review), [Vibe](/power-local-llm/vibe-transcribe-review), [Buzz](/power-local-llm/buzz-captions-review)."
+          "대안: [MacWhisper](/ko/power-local-llm/macwhisper-review), [Vibe](/ko/power-local-llm/vibe-transcribe-review), [Buzz](/ko/power-local-llm/buzz-captions-review)."
         ]
       },
       overview: {
@@ -3062,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**단계는 사이트, 스토어 페이지, 변경 기록을 따릅니다.**"
         ],
         numberedItems: [
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233)나 [유니버설 다운로드](https://marksdo.gumroad.com/l/whispermate)로 설치합니다.",
+          "[Mac App Store](https://apps.apple.com/kr/app/whisper-mate/id6450404233)나 [유니버설 다운로드](https://marksdo.gumroad.com/l/whispermate)로 설치합니다.",
           "전사 모델과 말하는 언어를 고르고 모델 다운로드를 확인합니다.",
           "오디오·영상 파일을 가져오거나 앱 또는 마이크를 녹음합니다.",
           "다른 앱을 녹음할 때 요청되는 macOS 권한을 허용합니다.",
@@ -3180,7 +3180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "출처",
         items: [
           "[Whisper Mate](https://whisper.marksdo.com/en) — 제품 페이지, 2027년 1월 1일 확인",
-          "[Mac App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) — 가격, 버전, 개인정보 표시, 2027년 1월 1일 확인",
+          "[Mac App Store](https://apps.apple.com/kr/app/whisper-mate/id6450404233) — 가격, 버전, 개인정보 표시, 2027년 1월 1일 확인",
           "[변경 기록](https://whisper.marksdo.com/en/changelog/) — 릴리스 노트, 2027년 1월 1일 확인",
           "[개인정보 처리방침](https://whisper.marksdo.com/en/privacy/) — 2027년 1월 1일 확인",
           "[Gumroad](https://marksdo.gumroad.com/l/whispermate) — 직접 다운로드, 2027년 1월 1일 확인"

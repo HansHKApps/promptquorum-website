@@ -501,11 +501,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Freestyle Review: Diktat, das sich jeder App anpasst",
-    seoTitle: "Freestyle Review: Diktat, das sich jeder App anpasst",
+    title: "Freestyle Rezension: Diktat, das sich jeder App anpasst",
+    seoTitle: "Freestyle Rezension: Diktat, das sich jeder App anpasst",
     intro: "Freestyle ist eine Desktop-App unter MIT-Lizenz für macOS, Windows und Linux: Hotkey halten, sprechen, und der Text erscheint an der Cursorposition. Transkribiert wird von einem Modell auf Ihrem Rechner oder von einem Cloud-Dienst. Das neueste Release ist 0.9.5 vom 26. Oktober 2026.",
-    metaDescription: "Freestyle Review: MIT-Diktier-App, die Text an die aktive App anpasst, mit Whisper-Modellen auf dem eigenen Rechner. Einrichtung, Downloads und Tarife.",
-    twitterDescription: "Freestyle Review: Taste halten, sprechen und Text passend zur aktiven App erhalten, mit lokalen oder Cloud-Sprachmodellen.",
+    metaDescription: "Freestyle Rezension: MIT-Diktier-App, die Text an die aktive App anpasst, mit Whisper-Modellen auf dem eigenen Rechner. Einrichtung, Downloads und Tarife.",
+    twitterDescription: "Freestyle Rezension: Taste halten, sprechen und Text passend zur aktiven App erhalten, mit lokalen oder Cloud-Sprachmodellen.",
     audience: "Menschen, die am Rechner per Tastendruck diktieren möchten und wissen wollen, was lokal läuft, was ein Konto braucht und was der Gratistarif umfasst.",
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Beginner",
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Freestyle 是面向 macOS、Windows 和 Linux 的 MIT 许可桌面应用：按住快捷键说话，文字就粘贴到光标处。转写可由本机模型或云服务完成。最新版本是 2026 年 10 月 26 日的 0.9.5。",
     metaDescription: "Freestyle 评测：MIT 许可的听写应用，会根据当前应用整理文字，支持在本机运行 Whisper 模型，也可使用云端服务。本文介绍安装步骤、下载方式、系统要求与收费方案。",
     twitterDescription: "Freestyle 评测：按住快捷键说话，得到适合当前应用的文字，可选本地或云端语音模型。",
-    audience: "适合想在电脑上按键说话输入文字,并希望弄清哪些功能在本机运行、哪些需要账号、免费套餐包含什么的用户。",
+    audience: "适合想在电脑上按键说话输入文字，并希望弄清哪些功能在本机运行、哪些需要账号、免费套餐包含什么的用户。",
     readTime: "阅读约6分钟",
     educationalLevel: "Beginner",
     affiliateDisclosure: false,
@@ -2491,11 +2491,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Freestyle 能在本地运行吗?",
-        answer: "可以,只要选择设备端模型。它的长处是可以按你正在使用的应用来整理文字。隐私政策称,使用 whisper.cpp 或 Qwen3 ASR 等本地模型时,转写完全在你的电脑上进行,音频不会传给 Freestyle。云端转写和内置智能体的方式不同。",
+        answer: "可以，只要选择设备端模型。它的长处是可以按你正在使用的应用来整理文字。隐私政策称，使用 whisper.cpp 或 Qwen3 ASR 等本地模型时，转写完全在你的电脑上进行，音频不会传给 Freestyle。云端转写和内置智能体的方式不同。",
         bullets: [
           "版本 0.9.5,于 2026年10月26日发布。",
           "提供 macOS、Windows 和 Linux 安装包。",
-          "有免费与付费套餐,代码采用 MIT 许可证。"
+          "有免费与付费套餐，代码采用 MIT 许可证。"
         ],
         updatedDate: "2027-01"
       }
@@ -2582,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: "plain-terms",
-            text: "按住一个键说话,文字就出现在你正在输入的程序里;由本机模型还是在线服务来听写,由你决定。"
+            text: "按住一个键说话，文字就出现在你正在输入的程序里;由本机模型还是在线服务来听写，由你决定。"
           }
         ],
         items: [
@@ -2590,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "维护情况:最新版本是 2026年10月26日的 0.9.5,主分支最后一次改动也在同一天。",
           "本地语音模型:三种大小的 Whisper,Apple Silicon Mac 还可用 MLX 模型。",
           "云端方式:登录使用 Freestyle Cloud,或填入其他服务商的 API 密钥。",
-          "智能体功能:Remix 工作区、定时任务和外部账号连接,使用云端模型。",
+          "智能体功能:Remix 工作区、定时任务和外部账号连接，使用云端模型。",
           "许可证:MIT,代码在 GitHub 上公开。"
         ],
         callouts: [
@@ -2603,10 +2603,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       beforeYouInstall: {
         id: "before-you-install",
         title: "安装 Freestyle 之前",
-        content: "**先决定用本地还是云端转写,因为账号、数据流向和设置步骤都不同。**",
+        content: "**先决定用本地还是云端转写，因为账号、数据流向和设置步骤都不同。**",
         items: [
           "账号：[隐私政策](https://freestylevoice.com/privacy)称使用 Freestyle 需要免费账号，而[源码中的初始设置界面](https://github.com/freestyle-voice/freestyle/blob/main/apps/electron/src/renderer/src/pages/onboarding.tsx)提供本地模型或自有 API 密钥，并注明“No Freestyle account needed”。如果在意这一点，请在首次启动时确认。",
-          "已知限制:按[源代码](https://github.com/freestyle-voice/freestyle/blob/main/apps/server/src/lib/whisper/models.ts),Windows 会下载编译好的 Whisper 程序,其他系统在找不到时用 CMake 编译 whisper.cpp。",
+          "已知限制:按[源代码](https://github.com/freestyle-voice/freestyle/blob/main/apps/server/src/lib/whisper/models.ts),Windows 会下载编译好的 Whisper 程序，其他系统在找不到时用 CMake 编译 whisper.cpp。",
           "已知矛盾:[下载页面](https://freestylevoice.com/downloads)同时把 macOS 13 和 macOS 12 写作最低版本。",
           "需要留意:崩溃与性能诊断会发送给 Sentry;隐私政策称可在设置中关闭。",
           "替代方案:[Whispering](/zh/power-local-llm/whispering-review)、[OpenWhispr](/zh/power-local-llm/openwhispr-review) 或 [Hex](/zh/power-local-llm/hex-review)。"
@@ -2616,8 +2616,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "what-is-freestyle",
         title: "Freestyle 是什么",
         content: [
-          "**Freestyle 能在任意桌面应用中把语音变成文字,并附带一个助手。**[README](https://github.com/freestyle-voice/freestyle) 称它面向语音、写作和主动式工作:可以按计划检查已连接的服务,并准备好待你批准的操作。",
-          "文档首页主推厂商自己的云端转写服务,官网同时宣传设备端模型。项目称 iOS 和 Android 版本即将推出,目前尚未提供。"
+          "**Freestyle 能在任意桌面应用中把语音变成文字，并附带一个助手。**[README](https://github.com/freestyle-voice/freestyle) 称它面向语音、写作和主动式工作:可以按计划检查已连接的服务，并准备好待你批准的操作。",
+          "文档首页主推厂商自己的云端转写服务，官网同时宣传设备端模型。项目称 iOS 和 Android 版本即将推出，目前尚未提供。"
         ]
       },
       getIt: {
@@ -2660,7 +2660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[freestyle-voice/freestyle](https://github.com/freestyle-voice/freestyle),MIT"
           }
         ],
-        note: "版本 0.9.5,据 GitHub 于 2026年10月26日发布。免费套餐的每周字数上限是否也适用于本地模型,我们没有找到说明。"
+        note: "版本 0.9.5,据 GitHub 于 2026年10月26日发布。免费套餐的每周字数上限是否也适用于本地模型，我们没有找到说明。"
       },
       setup: {
         id: "setup",
@@ -2697,8 +2697,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**听写可以在本机运行；助手类功能使用云端模型。**"
         ],
         items: [
-          "**设备端模型。**Whisper 下载约 57 MB、181 MB 或 1.6 GB,标注内存约 1、2、6 GB。Qwen3 ASR、SenseVoice 和 Parakeet 通过 MLX 运行,仅限 Apple Silicon。",
-          "**润色。**可选的语言模型去掉口头语并修正标点,可用本地 LLM,或自带密钥的云端模型。"
+          "**设备端模型。**Whisper 下载约 57 MB、181 MB 或 1.6 GB,标注内存约 1、2、6 GB。Qwen3 ASR、SenseVoice 和 Parakeet 通过 MLX 运行，仅限 Apple Silicon。",
+          "**润色。**可选的语言模型去掉口头语并修正标点，可用本地 LLM,或自带密钥的云端模型。"
         ]
       },
       features: {
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "**快捷键听写。**按住说话或切换模式;默认键在 macOS 上是 Fn,在 Windows 和 Linux 上是 Ctrl+Alt+Space。结果可粘贴或复制到剪贴板。",
-          "**润色。**可选的语言模型去掉口头语并修正标点,可用本地 LLM,或自带密钥的云端模型。",
+          "**润色。**可选的语言模型去掉口头语并修正标点，可用本地 LLM,或自带密钥的云端模型。",
           "**词汇与格式。**自定义名称、替换规则和按应用区分的输出格式。",
           "**服务器与插件。**后端也可作为 Docker 容器在 4649 端口运行。[自托管说明](https://github.com/freestyle-voice/freestyle/blob/main/apps/docs/self-hosting.mdx)提醒它没有内置身份验证。"
         ]
@@ -2739,8 +2739,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "数据流向与隐私",
         content: [
-          "**音频去哪里取决于你选的模型。**据隐私政策,本地模型让音频留在电脑上;发给 Freestyle Cloud 的音频转写后即丢弃;使用自己的 API 密钥时,音频从你的设备发往该服务商。",
-          "助手部分则不同。政策称其模型请求经由 OpenRouter,账号连接由 Composio 处理,托管在 Cloudflare,笔记和对话保存在账号中直到你删除,并称用户内容不会用于训练模型。"
+          "**音频去哪里取决于你选的模型。**据隐私政策，本地模型让音频留在电脑上;发给 Freestyle Cloud 的音频转写后即丢弃;使用自己的 API 密钥时，音频从你的设备发往该服务商。",
+          "助手部分则不同。政策称其模型请求经由 OpenRouter,账号连接由 Composio 处理，托管在 Cloudflare,笔记和对话保存在账号中直到你删除，并称用户内容不会用于训练模型。"
         ]
       },
       whoShouldUse: {
@@ -2767,19 +2767,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "应用": "[Whispering](/zh/power-local-llm/whispering-review)",
             "平台": "macOS、Windows、Linux",
             "价格/许可证": "免费,AGPL-3.0",
-            "主要区别": "快捷键听写,可选本地模型或云服务"
+            "主要区别": "快捷键听写，可选本地模型或云服务"
           },
           {
             "应用": "[OpenWhispr](/zh/power-local-llm/openwhispr-review)",
             "平台": "macOS、Windows、Linux、iOS",
-            "价格/许可证": "本地听写免费,另有付费套餐;MIT",
+            "价格/许可证": "本地听写免费，另有付费套餐;MIT",
             "主要区别": "在听写之外加入会议笔记"
           },
           {
             "应用": "[Hex](/zh/power-local-llm/hex-review)",
             "平台": "macOS、Windows、Linux、iOS、Android",
             "价格/许可证": "免费,MIT",
-            "主要区别": "设备端按键说话,可选会议转写"
+            "主要区别": "设备端按键说话，可选会议转写"
           },
           {
             "应用": "[Vocalinux](/zh/power-local-llm/vocalinux-review)",
@@ -2796,33 +2796,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "Freestyle 能翻译我说的话吗?",
-            a: "README 称可以选择一种输出语言并开启翻译,但没有说明各种配置下由哪个模型完成。"
+            a: "README 称可以选择一种输出语言并开启翻译，但没有说明各种配置下由哪个模型完成。"
           },
           {
             q: "在 Mac 或 Linux 上需要哪些权限?",
-            a: "macOS 上粘贴需要辅助功能权限。Linux 用 xdotool 或 wtype 粘贴,按住说话需要访问输入设备,否则会改用切换模式。"
+            a: "macOS 上粘贴需要辅助功能权限。Linux 用 xdotool 或 wtype 粘贴，按住说话需要访问输入设备，否则会改用切换模式。"
           },
           {
             q: "界面支持哪些语言?",
-            a: "仓库中有英语、德语、西班牙语、法语、意大利语、日语和葡萄牙语的界面翻译,没有中文。这与语音模型能转写的语言是两回事。"
+            a: "仓库中有英语、德语、西班牙语、法语、意大利语、日语和葡萄牙语的界面翻译，没有中文。这与语音模型能转写的语言是两回事。"
           },
           {
             q: "Freestyle 由谁开发?",
-            a: "官网没有给出公司名称或地址,联系邮箱为 matt@freestylevoice.com,LICENSE 文件署名“Freestyle”。"
+            a: "官网没有给出公司名称或地址，联系邮箱为 matt@freestylevoice.com,LICENSE 文件署名“Freestyle”。"
           }
         ]
       },
       verdict: {
         id: "verdict",
         title: "结论",
-        content: "Freestyle 在一款持续发版的 MIT 应用中提供了真正的本地听写路径,也写明了处理云端请求的服务商。短板是账号要求的说法自相矛盾、每周额度是否涵盖本地模型没有交代,以及助手依赖云服务。如果你看重隐私,建议先试本地设置。"
+        content: "Freestyle 在一款持续发版的 MIT 应用中提供了真正的本地听写路径，也写明了处理云端请求的服务商。短板是账号要求的说法自相矛盾、每周额度是否涵盖本地模型没有交代，以及助手依赖云服务。如果你看重隐私，建议先试本地设置。"
       },
       sources: {
         id: "sources",
         title: "参考来源",
         items: [
-          "[Freestyle 官网](https://freestylevoice.com):首页、价格、下载、隐私政策、条款与联系页面,查阅于 2027 年 1 月 1 日。",
-          "[代码仓库](https://github.com/freestyle-voice/freestyle):README、许可证、文档与源文件,查阅于 2027 年 1 月 1 日。",
+          "[Freestyle 官网](https://freestylevoice.com):首页、价格、下载、隐私政策、条款与联系页面，查阅于 2027 年 1 月 1 日。",
+          "[代码仓库](https://github.com/freestyle-voice/freestyle):README、许可证、文档与源文件，查阅于 2027 年 1 月 1 日。",
           "[0.9.5 版本](https://github.com/freestyle-voice/freestyle/releases/tag/0.9.5),2026年10月26日。",
           "[界面翻译文件](https://github.com/freestyle-voice/freestyle/tree/main/apps/electron/src/renderer/src/locales)。"
         ]
@@ -3238,8 +3238,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Freestyle Review: 앱에 맞춰 다듬는 음성 입력",
-    seoTitle: "Freestyle Review: 앱에 맞춰 다듬는 음성 입력",
+    title: "Freestyle 리뷰: 앱에 맞춰 다듬는 음성 입력",
+    seoTitle: "Freestyle 리뷰: 앱에 맞춰 다듬는 음성 입력",
     intro: "Freestyle은 macOS, Windows, Linux용 MIT 라이선스 데스크톱 앱입니다. 단축키를 누른 채 말하면 커서 위치에 글이 붙여 넣어집니다. 전사는 내 컴퓨터의 모델이나 클라우드 서비스가 합니다. 최신 버전은 2026년 10월 26일의 0.9.5입니다.",
     metaDescription: "Freestyle 리뷰: 사용 중인 앱에 맞게 글을 다듬는 MIT 라이선스 받아쓰기 앱. 내 컴퓨터의 Whisper 모델을 지원하며 설치 단계, 다운로드, 요금제를 정리했습니다.",
     twitterDescription: "Freestyle 리뷰: 키를 누르고 말하면 사용 중인 앱에 맞는 글이 됩니다. 로컬과 클라우드를 고를 수 있습니다.",

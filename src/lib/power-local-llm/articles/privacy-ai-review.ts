@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Features Confirmed by the Sources",
+        label: "Key Features",
         anchor: "key-features"
       },
       {
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install Privacy AI",
         content: "**Privacy AI includes one model only, so check what the other models cost and how old the privacy policy is before you rely on it.**",
         items: [
-          "What the store text does not lead with: per the [FAQ](https://privacyai.app/frequently-asked-questions/), the app “comes by default with one LLM” and all others need a subscription or one-time payment.",
+          "Per the [FAQ](https://privacyai.app/frequently-asked-questions/), the app “comes by default with one LLM” and all others need a subscription or one-time payment.",
           "Known limit: the website’s [pricing page](https://privacyai.app/our-pricing-plans/) shows $0.99 monthly, $9.99 yearly and $14.99 one-time, while the US store lists PRO Monthly-Access at $1.99 and PRO Yearly-Access at $19.99, so confirm the price in the purchase dialog.",
           "Be careful: the [privacy policy](https://privacyai.app/privacypolicy/) is dated 17 August 2024, and the store rates the app 16+ (profanity or crude humor) while the policy says 13+.",
           "Alternatives: [Locally AI](/power-local-llm/locally-ai-review), [Pocket AI](/power-local-llm/pocket-ai-review), [Private Mind](/power-local-llm/private-mind-review) or [KernelAI](/power-local-llm/kernelai-review)."
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "Free download; in-app purchases from $1.99 per the listing"
           }
         ],
-        note: "Version reviewed: 4.2.6, dated 12 October 2026 per the App Store lookup, which is the latest upstream update at the time of checking. The app is about 1 GB per the listing, before any extra model. The store also lists a visionOS version; this review does not cover it."
+        note: "Version reviewed: 4.2.6, dated 12 October 2026 per the App Store lookup. The app is about 1 GB per the listing, before any extra model. The store also lists a visionOS version; this review does not cover it."
       },
       setup: {
         id: "setup",
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Features Confirmed by the Sources",
+        title: "Key Features",
         content: [
           "**The list follows the store listing and the maker’s website.**"
         ],
@@ -498,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-26",
     next_refresh_due: "2027-06-26",
     theme: "Mobile & Edge LLMs",
-    title: "Privacy AI Review: Offline-Chat mit eigenen Einstellungen",
-    seoTitle: "Privacy AI Review: Offline-Chat mit eigenen Einstellungen",
+    title: "Privacy AI Rezension: Offline-Chat mit eigenen Reglern",
+    seoTitle: "Privacy AI Rezension: Offline-Chat mit eigenen Reglern",
     intro: "Privacy AI ist eine Chat-App für iPhone, iPad und Mac, die laut Hersteller heruntergeladene offene Modelle auf dem Gerät ausführt und danach ohne Internet funktioniert. Version 4.2.6 ist laut [App Store](https://apps.apple.com/us/app/privacy-ai-offline-chat-bot/id6526463185) vom 12. Oktober 2026.",
-    metaDescription: "Privacy AI Review: Offline-Chat auf iPhone, iPad und Mac mit einstellbarer Temperatur, Top-p und System-Prompt. Ein Modell inklusive; Preise, Start.",
-    twitterDescription: "Privacy AI Review: Offline-Chat mit offenen Modellen auf iPhone, iPad und Mac, mit eigener Temperatur, Top-p und eigenem System-Prompt.",
+    metaDescription: "Privacy AI Rezension: Offline-Chat auf iPhone, iPad und Mac mit einstellbarer Temperatur, Top-p und System-Prompt. Ein Modell inklusive; Preise, Start.",
+    twitterDescription: "Privacy AI Rezension: Offline-Chat mit offenen Modellen auf iPhone, iPad und Mac, mit eigener Temperatur, Top-p und eigenem System-Prompt.",
     audience: "Besitzer von iPhone, iPad und Mac, die wissen wollen, was Privacy AI gratis enthält, was die weiteren Modelle kosten, was das Gerät verlässt und welche Aussagen die Quellen offenlassen.",
     readTime: "7 Min. Lesezeit",
     educationalLevel: "Intermediate",
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Von den Quellen bestätigte Funktionen",
+        label: "Wichtigste Funktionen",
         anchor: "key-features"
       },
       {
@@ -641,7 +641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Vor der Installation von Privacy AI",
         content: "**Privacy AI enthält nur ein Modell; prüfen Sie, was die anderen kosten und wie alt die Datenschutzerklärung ist, bevor Sie sich darauf verlassen.**",
         items: [
-          "Was der Store-Text nicht voranstellt: Laut [FAQ](https://privacyai.app/frequently-asked-questions/) kommt die App „standardmäßig mit einem LLM“, alle weiteren brauchen ein Abo oder eine Einmalzahlung.",
+          "Laut [FAQ](https://privacyai.app/frequently-asked-questions/) kommt die App „standardmäßig mit einem LLM“, alle weiteren brauchen ein Abo oder eine Einmalzahlung.",
           "Bekannte Grenze: Die [Preisseite](https://privacyai.app/our-pricing-plans/) der Website nennt $0.99 monatlich, $9.99 jährlich und $14.99 einmalig, während der deutsche Store PRO Monthly-Access für 1,49 € listet; prüfen Sie den Preis daher im Kaufdialog.",
           "Vorsicht: Die [Datenschutzerklärung](https://privacyai.app/privacypolicy/) trägt das Datum 17. August 2024, und der Store stuft die App ab 16 ein (Kraftausdrücke oder derber Humor), während die Erklärung ab 13 sagt.",
           "Alternativen: [Locally AI](/de/power-local-llm/locally-ai-review), [Pocket AI](/de/power-local-llm/pocket-ai-review), [Private Mind](/de/power-local-llm/private-mind-review) oder [KernelAI](/de/power-local-llm/kernelai-review)."
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie sie": "Kostenloser Download; In-App-Käufe laut Eintrag ab 1,49 €"
           }
         ],
-        note: "Geprüfte Version: 4.2.6, laut App-Store-Abfrage vom 12. Oktober 2026; das ist zum Zeitpunkt der Prüfung das letzte Update des Herstellers. Die App ist laut Eintrag rund 1 GB groß, vor jedem zusätzlichen Modell. Der Store nennt auch eine visionOS-Version; diese Rezension behandelt sie nicht. Preise der Website in US-Dollar; die Preise in Deutschland können abweichen."
+        note: "Geprüfte Version: 4.2.6, laut App-Store-Abfrage vom 12. Oktober 2026. Die App ist laut Eintrag rund 1 GB groß, vor jedem zusätzlichen Modell. Der Store nennt auch eine visionOS-Version; diese Rezension behandelt sie nicht. Preise der Website in US-Dollar; die Preise in Deutschland können abweichen."
       },
       setup: {
         id: "setup",
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Von den Quellen bestätigte Funktionen",
+        title: "Wichtigste Funktionen",
         content: [
           "**Die Liste folgt dem Store-Eintrag und der Website des Herstellers.**"
         ],
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Erhebt Privacy AI meine Daten?",
-            a: "Laut Hersteller nein: Die Erklärung sagt, es würden keine Daten erhoben und kein Konto gebraucht, und das Store-Etikett lautet „Daten nicht erhoben“. August 2024 datiert. Die Erklärung ist auf den 17. August 2024 datiert."
+            a: "Laut Hersteller nein: Die Erklärung sagt, es würden keine Daten erhoben und kein Konto gebraucht, und das Store-Etikett lautet „Daten nicht erhoben“. Die Erklärung ist auf den 17. August 2024 datiert."
           },
           {
             q: "Auf welchen Geräten läuft Privacy AI?",
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Funciones confirmadas por las fuentes",
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar Privacy AI",
         content: "**Privacy AI incluye un solo modelo, así que comprueba cuánto cuestan los demás y qué antigüedad tiene la política de privacidad antes de fiarte.**",
         items: [
-          "Lo que el texto de la tienda no pone primero: según las [preguntas frecuentes](https://privacyai.app/frequently-asked-questions/), la app «viene por defecto con un LLM» y todos los demás exigen suscripción o pago único.",
+          "Según las [preguntas frecuentes](https://privacyai.app/frequently-asked-questions/), la app «viene por defecto con un LLM» y todos los demás exigen suscripción o pago único.",
           "Límite conocido: la [página de precios](https://privacyai.app/our-pricing-plans/) de la web muestra $0.99 al mes, $9.99 al año y $14.99 único, mientras que la tienda de España lista PRO Monthly-Access por 0,99 €; confirma el precio en el cuadro de compra.",
           "Ten cuidado: la [política de privacidad](https://privacyai.app/privacypolicy/) tiene fecha del 17 de agosto de 2024, y la tienda clasifica la app 16+ (lenguaje soez o humor grosero) mientras que la política dice 13+.",
           "Alternativas: [Locally AI](/es/power-local-llm/locally-ai-review), [Pocket AI](/es/power-local-llm/pocket-ai-review), [Private Mind](/es/power-local-llm/private-mind-review) o [KernelAI](/es/power-local-llm/kernelai-review)."
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "Descarga gratuita; compras dentro de la app desde 0,99 € según la ficha"
           }
         ],
-        note: "Versión revisada: 4.2.6, del 12 de octubre de 2026 según la consulta a la App Store, que es la última actualización del creador en el momento de la comprobación. La app pesa unos 1 GB según la ficha, antes de cualquier modelo adicional. La tienda también lista una versión para visionOS; esta reseña no la cubre. Los precios de la web están en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales."
+        note: "Versión revisada: 4.2.6, del 12 de octubre de 2026 según la consulta a la App Store. La app pesa unos 1 GB según la ficha, antes de cualquier modelo adicional. La tienda también lista una versión para visionOS; esta reseña no la cubre. Los precios de la web están en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales."
       },
       setup: {
         id: "setup",
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funciones confirmadas por las fuentes",
+        title: "Funciones principales",
         content: [
           "**La lista sigue la ficha de la tienda y la web del desarrollador.**"
         ],
@@ -1381,7 +1381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Fonctions confirmées par les sources",
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -1455,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer Privacy AI",
         content: "**Privacy AI n’inclut qu’un seul modèle : vérifiez ce que coûtent les autres et l’ancienneté de la politique de confidentialité avant de vous y fier.**",
         items: [
-          "Ce que le texte du store ne met pas en avant : selon la [FAQ](https://privacyai.app/frequently-asked-questions/), l’app « est livrée par défaut avec un LLM » et tous les autres exigent un abonnement ou un paiement unique.",
+          "Selon la [FAQ](https://privacyai.app/frequently-asked-questions/), l’app « est livrée par défaut avec un LLM » et tous les autres exigent un abonnement ou un paiement unique.",
           "Limite connue : la [page de tarifs](https://privacyai.app/our-pricing-plans/) du site affiche $0.99 par mois, $9.99 par an et $14.99 en une fois, alors que le store américain liste PRO Monthly-Access à $1.99 et PRO Yearly-Access à $19.99 ; confirmez donc le prix dans la fenêtre d’achat.",
           "À surveiller : la [politique de confidentialité](https://privacyai.app/privacypolicy/) est datée du 17 août 2024, et le store classe l’app 16+ (grossièretés ou humour cru) alors que la politique indique 13+.",
           "Alternatives : [Locally AI](/fr/power-local-llm/locally-ai-review), [Pocket AI](/fr/power-local-llm/pocket-ai-review), [Private Mind](/fr/power-local-llm/private-mind-review) ou [KernelAI](/fr/power-local-llm/kernelai-review)."
@@ -1501,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "Téléchargement gratuit ; achats intégrés à partir de $1.99 selon la fiche"
           }
         ],
-        note: "Version examinée : 4.2.6, datée du 12 octobre 2026 d’après la requête App Store, soit la dernière mise à jour du créateur au moment de la vérification. L’app fait environ 1 Go selon la fiche, avant tout modèle supplémentaire. Le store liste aussi une version visionOS ; cet avis ne la couvre pas. Prix en dollars US ; les prix en France peuvent varier."
+        note: "Version examinée : 4.2.6, datée du 12 octobre 2026 d’après la requête App Store. L’app fait environ 1 Go selon la fiche, avant tout modèle supplémentaire. Le store liste aussi une version visionOS ; cet avis ne la couvre pas. Prix en dollars US ; les prix en France peuvent varier."
       },
       setup: {
         id: "setup",
@@ -1569,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Fonctions confirmées par les sources",
+        title: "Fonctions principales",
         content: [
           "**La liste suit la fiche du store et le site de l’éditeur.**"
         ],
@@ -1788,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "情報源で確認できた機能",
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Privacy AI をインストールする前に",
         content: "**Privacy AI が含むモデルは1つだけです。頼る前に、他のモデルの料金とプライバシーポリシーの古さを確認してください。**",
         items: [
-          "ストアの説明が前面に出していない点：[FAQ](https://privacyai.app/frequently-asked-questions/)によると、アプリには標準でLLMが1つ付属し、他のすべてにはサブスクか一括払いが必要です。",
+          "[FAQ](https://privacyai.app/frequently-asked-questions/)によると、アプリには標準でLLMが1つ付属し、他のすべてにはサブスクか一括払いが必要です。",
           "既知の制限：公式サイトの[料金ページ](https://privacyai.app/our-pricing-plans/)は月額$0.99、年額$9.99、買い切り$14.99ですが、日本のストアはPRO Monthly-Accessを¥140で掲載しています。購入画面で価格を確認してください。",
           "注意点：[プライバシーポリシー](https://privacyai.app/privacypolicy/)は2024年8月17日付で、ストアの年齢区分は16+（不適切な表現や下品なユーモア）ですが、ポリシーは13歳以上としています。",
           "代替：[Locally AI](/ja/power-local-llm/locally-ai-review)、[Pocket AI](/ja/power-local-llm/pocket-ai-review)、[Private Mind](/ja/power-local-llm/private-mind-review)、[KernelAI](/ja/power-local-llm/kernelai-review)。"
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "ダウンロードは無料、アプリ内課金は掲載情報で¥140から"
           }
         ],
-        note: "確認したバージョン：4.2.6。App Storeの照会では2026年10月12日付で、確認時点での開発元の最新アップデートです。アプリ本体は掲載情報で約1 GBで、追加モデルは別です。ストアにはvisionOS版も掲載されていますが、このレビューでは扱いません。公式サイトの価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+        note: "確認したバージョン：4.2.6。App Storeの照会では2026年10月12日付です。アプリ本体は掲載情報で約1 GBで、追加モデルは別です。ストアにはvisionOS版も掲載されていますが、このレビューでは扱いません。公式サイトの価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
       setup: {
         id: "setup",
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "情報源で確認できた機能",
+        title: "主な機能",
         content: [
           "**以下はストア掲載と開発元の公式サイトに沿っています。**"
         ],
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Recursos confirmados pelas fontes",
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -2269,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o Privacy AI",
         content: "**O Privacy AI inclui só um modelo; confira quanto custam os outros e a idade da política de privacidade antes de confiar nele.**",
         items: [
-          "O que o texto da loja não destaca: segundo o [FAQ](https://privacyai.app/frequently-asked-questions/), o app «vem por padrão com um LLM» e todos os outros exigem assinatura ou pagamento único.",
+          "Segundo o [FAQ](https://privacyai.app/frequently-asked-questions/), o app «vem por padrão com um LLM» e todos os outros exigem assinatura ou pagamento único.",
           "Limite conhecido: a [página de preços](https://privacyai.app/our-pricing-plans/) do site mostra $0.99 por mês, $9.99 por ano e $14.99 únicos, enquanto a loja do Brasil lista o PRO Monthly-Access por R$ 1,90; confirme o preço na janela de compra.",
           "Cuidado: a [política de privacidade](https://privacyai.app/privacypolicy/) é datada de 17 de agosto de 2024, e a loja classifica o app como 16+ (palavrões ou humor grosseiro), enquanto a política diz 13+.",
           "Alternativas: [Locally AI](/pt/power-local-llm/locally-ai-review), [Pocket AI](/pt/power-local-llm/pocket-ai-review), [Private Mind](/pt/power-local-llm/private-mind-review) ou [KernelAI](/pt/power-local-llm/kernelai-review)."
@@ -2315,7 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "Download grátis; compras dentro do app a partir de R$ 1,90 segundo a página"
           }
         ],
-        note: "Versão analisada: 4.2.6, de 12 de outubro de 2026 segundo a consulta à App Store, que é a última atualização do criador no momento da verificação. O app tem cerca de 1 GB segundo a página, antes de qualquer modelo extra. A loja também lista uma versão para visionOS; esta análise não a cobre. Os preços do site estão em dólares americanos. Os preços no Brasil podem variar bastante devido a impostos de importação."
+        note: "Versão analisada: 4.2.6, de 12 de outubro de 2026 segundo a consulta à App Store. O app tem cerca de 1 GB segundo a página, antes de qualquer modelo extra. A loja também lista uma versão para visionOS; esta análise não a cobre. Os preços do site estão em dólares americanos. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
       setup: {
         id: "setup",
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Recursos confirmados pelas fontes",
+        title: "Principais recursos",
         content: [
           "**A lista segue a página da loja e o site do desenvolvedor.**"
         ],
@@ -2602,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "الميزات التي أكدتها المصادر",
+        label: "أبرز الميزات",
         anchor: "key-features"
       },
       {
@@ -2676,7 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت Privacy AI",
         content: "**يتضمن Privacy AI نموذجاً واحداً فقط، فتحقق من سعر النماذج الأخرى ومن قِدم سياسة الخصوصية قبل الاعتماد عليه.**",
         items: [
-          "ما لا يبرزه نص المتجر: بحسب [الأسئلة الشائعة](https://privacyai.app/frequently-asked-questions/) يأتي التطبيق افتراضياً بنموذج LLM واحد، وكل النماذج الأخرى تتطلب اشتراكاً أو دفعة واحدة.",
+          "بحسب [الأسئلة الشائعة](https://privacyai.app/frequently-asked-questions/) يأتي التطبيق افتراضياً بنموذج LLM واحد، وكل النماذج الأخرى تتطلب اشتراكاً أو دفعة واحدة.",
           "حد معروف: تعرض [صفحة الأسعار](https://privacyai.app/our-pricing-plans/) في الموقع $0.99 شهرياً و$9.99 سنوياً و$14.99 دفعة واحدة، بينما يسرد المتجر الأمريكي PRO Monthly-Access بسعر $1.99 وPRO Yearly-Access بسعر $19.99، فتأكد من السعر في نافذة الشراء.",
           "احذر: [سياسة الخصوصية](https://privacyai.app/privacypolicy/) مؤرخة في 17 أغسطس 2024، ويصنّف المتجر التطبيق بتقييم +16 (ألفاظ نابية أو فكاهة فجة) بينما تقول السياسة +13.",
           "البدائل: [Locally AI](/ar/power-local-llm/locally-ai-review) أو [Pocket AI](/ar/power-local-llm/pocket-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review) أو [KernelAI](/ar/power-local-llm/kernelai-review)."
@@ -2722,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "تنزيل مجاني؛ ومشتريات داخل التطبيق تبدأ من $1.99 بحسب الصفحة"
           }
         ],
-        note: "الإصدار الذي روجع: 4.2.6، مؤرخ في 12 أكتوبر 2026 بحسب استعلام App Store، وهو آخر تحديث من المطوّر وقت الفحص. حجم التطبيق نحو 1 GB بحسب الصفحة، قبل أي نموذج إضافي. ويسرد المتجر أيضاً إصداراً لـ visionOS؛ ولا تغطيه هذه المراجعة."
+        note: "الإصدار الذي روجع: 4.2.6، مؤرخ في 12 أكتوبر 2026 بحسب استعلام App Store. حجم التطبيق نحو 1 GB بحسب الصفحة، قبل أي نموذج إضافي. ويسرد المتجر أيضاً إصداراً لـ visionOS؛ ولا تغطيه هذه المراجعة."
       },
       setup: {
         id: "setup",
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "الميزات التي أكدتها المصادر",
+        title: "أبرز الميزات",
         content: [
           "**القائمة تتبع صفحة المتجر وموقع المطوّر.**"
         ],
@@ -3009,7 +3009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "来源已证实的功能",
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -3083,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 Privacy AI 之前",
         content: "**Privacy AI 只附带一个模型，所以在依赖它之前，请先看清其他模型的价格和隐私政策有多旧。**",
         items: [
-          "商店文字没有放在前面的信息：据[常见问题](https://privacyai.app/frequently-asked-questions/)，应用“默认附带一个 LLM”，其他所有模型都需要订阅或一次性付费。",
+          "据[常见问题](https://privacyai.app/frequently-asked-questions/)，应用“默认附带一个 LLM”，其他所有模型都需要订阅或一次性付费。",
           "已知局限：官网的[价格页](https://privacyai.app/our-pricing-plans/)显示月付 $0.99、年付 $9.99、一次性 $14.99，而美国商店列出 PRO Monthly-Access $1.99 和 PRO Yearly-Access $19.99，因此请以购买对话框中的价格为准。",
           "需要留意：[隐私政策](https://privacyai.app/privacypolicy/)的日期是2024年8月17日；商店把应用评为 16+（不雅用语或粗俗幽默），而政策说适合13岁以上。",
           "替代方案：[Locally AI](/zh/power-local-llm/locally-ai-review)、[Pocket AI](/zh/power-local-llm/pocket-ai-review)、[Private Mind](/zh/power-local-llm/private-mind-review) 或 [KernelAI](/zh/power-local-llm/kernelai-review)。"
@@ -3129,7 +3129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "免费下载；据页面，应用内购买从 $1.99 起"
           }
         ],
-        note: "评测版本：4.2.6，据 App Store 查询日期为2026年10月12日，是核查时开发方的最新更新。据页面，应用约1 GB，额外模型不计在内。商店还列出 visionOS 版本，本评测不涉及。"
+        note: "评测版本：4.2.6，据 App Store 查询日期为2026年10月12日。据页面，应用约1 GB，额外模型不计在内。商店还列出 visionOS 版本，本评测不涉及。"
       },
       setup: {
         id: "setup",
@@ -3197,7 +3197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "来源已证实的功能",
+        title: "主要功能",
         content: [
           "**以下内容依据商店页面和开发者官网。**"
         ],
@@ -3347,8 +3347,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-26",
     next_refresh_due: "2027-06-26",
     theme: "Mobile & Edge LLMs",
-    title: "Privacy AI Review: 설정을 조절하는 오프라인 AI",
-    seoTitle: "Privacy AI Review: 설정을 조절하는 오프라인 AI",
+    title: "Privacy AI 리뷰: 설정을 조절하는 오프라인 AI",
+    seoTitle: "Privacy AI 리뷰: 설정을 조절하는 오프라인 AI",
     intro: "Privacy AI는 iPhone, iPad, Mac용 채팅 앱입니다. 제작자에 따르면 내려받은 오픈 모델을 기기에서 실행하며 이후에는 인터넷 없이 작동합니다. [App Store](https://apps.apple.com/us/app/privacy-ai-offline-chat-bot/id6526463185)에 따르면 4.2.6 버전은 2026년 10월 12일자입니다.",
     metaDescription: "Privacy AI 리뷰: iPhone, iPad, Mac에서 오프라인 채팅. 온도, top-p, 시스템 프롬프트를 조절할 수 있고 모델 하나가 포함됩니다. 가격과 설정 단계.",
     twitterDescription: "Privacy AI 리뷰: iPhone, iPad, Mac에서 오픈 모델을 오프라인으로 실행하고 온도와 top-p를 직접 설정합니다.",
@@ -3416,7 +3416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "출처로 확인된 기능",
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
@@ -3490,7 +3490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Privacy AI를 설치하기 전에",
         content: "**Privacy AI에는 모델이 하나만 포함되어 있으므로, 의존하기 전에 다른 모델의 가격과 개인정보 처리방침의 날짜를 확인하십시오.**",
         items: [
-          "스토어 설명이 앞세우지 않는 점: [FAQ](https://privacyai.app/frequently-asked-questions/)에 따르면 앱에는 기본으로 LLM 하나가 포함되고, 나머지는 모두 구독이나 일회성 결제가 필요합니다.",
+          "[FAQ](https://privacyai.app/frequently-asked-questions/)에 따르면 앱에는 기본으로 LLM 하나가 포함되고, 나머지는 모두 구독이나 일회성 결제가 필요합니다.",
           "알려진 한계: 웹사이트의 [가격 페이지](https://privacyai.app/our-pricing-plans/)는 월 $0.99, 연 $9.99, 일회성 $14.99를 보여 주지만, 한국 스토어는 PRO Monthly-Access를 ₩3,300으로 표시합니다. 구매 창에서 가격을 확인하십시오.",
           "주의할 점: [개인정보 처리방침](https://privacyai.app/privacypolicy/)은 2024년 8월 17일자이고, 스토어는 연령 등급을 16+(비속어 또는 저속한 유머)로 표시하지만 방침은 13세 이상이라고 합니다.",
           "대안: [Locally AI](/ko/power-local-llm/locally-ai-review), [Pocket AI](/ko/power-local-llm/pocket-ai-review), [Private Mind](/ko/power-local-llm/private-mind-review), [KernelAI](/ko/power-local-llm/kernelai-review)."
@@ -3536,7 +3536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "다운로드 무료, 인앱 구매는 페이지 기준 ₩3,300부터"
           }
         ],
-        note: "확인한 버전: 4.2.6. App Store 조회로 2026년 10월 12일자이며, 확인 시점의 개발 측 최신 업데이트입니다. 앱 자체는 페이지에 따르면 약 1 GB이고 추가 모델은 별도입니다. 스토어에는 visionOS 버전도 표시되지만 이 리뷰에서는 다루지 않습니다. 웹사이트의 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+        note: "확인한 버전: 4.2.6. App Store 조회로 2026년 10월 12일자입니다. 앱 자체는 페이지에 따르면 약 1 GB이고 추가 모델은 별도입니다. 스토어에는 visionOS 버전도 표시되지만 이 리뷰에서는 다루지 않습니다. 웹사이트의 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
       setup: {
         id: "setup",
@@ -3604,7 +3604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "출처로 확인된 기능",
+        title: "주요 기능",
         content: [
           "**목록은 스토어 페이지와 제작자 웹사이트를 따릅니다.**"
         ],
@@ -3690,7 +3690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "오픈 모델을 내려받아 휴대폰에서 실행하는 채팅 앱"
           }
         ],
-        note: "경쟁 앱 정보는 자주 바뀝니다.현재 가격, 라이선스, 플랫폼은 각 앱의 자체 페이지에서 확인하십시오."
+        note: "경쟁 앱 정보는 자주 바뀝니다. 현재 가격, 라이선스, 플랫폼은 각 앱의 자체 페이지에서 확인하십시오."
       },
       faq: {
         id: "faq",

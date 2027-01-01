@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: "codepilot review",
     targetKeywords: [
-      "codepilot test",
+      "codepilot rezension",
       "codepilot ollama",
       "codepilot claude code desktop",
       "ki-agent desktop-client mehrere modelle",

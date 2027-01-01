@@ -447,10 +447,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "5 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "Nox Sicherheitsscanner Test",
+    primaryTerm: "Nox Sicherheitsscanner Rezension",
     targetKeywords: [
       "nox sicherheitsscanner",
-      "nox test",
+      "nox rezension",
       "nox-hq nox",
       "nox scan offline",
       "sicherheitsscanner ki app",

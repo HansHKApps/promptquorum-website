@@ -167,7 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install AskBotty",
         content: "**Per its website and privacy policy, AskBotty installs on iOS 17 but only chats on iOS 18 or later, limits the free plan to 3 messages a day and sends usage statistics and crash reports to Google.**",
         items: [
-          "What the store page does not lead with: the [website](https://ask-botty.com/) says the app installs on iOS 17 but Botty cannot answer until the device is updated to iOS 18 or later, and that the free plan is limited to 3 messages a day; the [App Store listing](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) shows Premium at $4.99 for one week and $52.00 for one year.",
+          "The [website](https://ask-botty.com/) says the app installs on iOS 17 but Botty cannot answer until the device is updated to iOS 18 or later, and that the free plan is limited to 3 messages a day; the [App Store listing](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) shows Premium at $4.99 for one week and $52.00 for one year.",
           "Known limits: per the website, Botty is a small model that does not browse the web, can make mistakes, and replies stop if you switch apps while it answers. Version 3.0 turned memory across chats off.",
           "Be careful: the [privacy policy](https://ask-botty.com/privacy.html) names Google Analytics for Firebase and Firebase Crashlytics, says crash reports have no in-app opt-out, and describes an update check to a server on Amazon Web Services in the US that reveals your IP address.",
           "Alternatives: [Locally AI](/power-local-llm/locally-ai-review), [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [fullmoon](/power-local-llm/fullmoon-review)."
@@ -221,7 +221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "Version reviewed: 3.0.0, updated on 7 December 2026 per the App Store listing, which is the latest upstream update at the time of checking. The app is 35 MB and the model about 1 GB, downloaded separately. Prices are US prices from the website and store listing; the store shows local currency."
+        note: "Version reviewed: 3.0.0, updated on 7 December 2026 per the App Store listing. The app is 35 MB and the model about 1 GB, downloaded separately. Prices are US prices from the website and store listing; the store shows local currency."
       },
       setup: {
         id: "setup",
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Who makes AskBotty?",
-            a: "Venus Cloud Ltd, a company registered in England and Wales, per the privacy policy and terms; the directory shows the United Kingdom as headquarters on that basis."
+            a: "Venus Cloud Ltd, a company registered in England and Wales, per the privacy policy and terms."
           },
           {
             q: "What is the latest version of AskBotty?",
@@ -502,11 +502,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-26",
     next_refresh_due: "2027-06-26",
     theme: "Mobile & Edge LLMs",
-    title: "AskBotty Review: Lokale iPhone-KI, die Chats sortiert",
-    seoTitle: "AskBotty Review: Lokale iPhone-KI, die Chats sortiert",
+    title: "AskBotty Rezension: Lokale iPhone-KI, die Chats sortiert",
+    seoTitle: "AskBotty Rezension: Lokale iPhone-KI, die Chats sortiert",
     intro: "AskBotty ist eine Chat-App für iPhone und iPad, die laut Hersteller jede Antwort mit einem lokalen KI-Modell auf dem Gerät schreibt und keine Nachrichten an einen KI-Dienst sendet. Version 3.0.0 wurde laut [App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) am 7. Dezember 2026 aktualisiert.",
-    metaDescription: "AskBotty Review: lokales KI-Modell auf dem iPhone, das Chats mit Kategorie, Tags und Kurzfassung sortiert. 3 Gratis-Nachrichten, Preise und iOS 18.",
-    twitterDescription: "AskBotty Review: ein kleines KI-Modell auf dem iPhone, das laut Hersteller jeden Chat mit Kategorie, Tags und Kurzfassung sortiert.",
+    metaDescription: "AskBotty Rezension: lokales KI-Modell auf dem iPhone, das Chats mit Kategorie, Tags und Kurzfassung sortiert. 3 Gratis-Nachrichten, Preise und iOS 18.",
+    twitterDescription: "AskBotty Rezension: ein kleines KI-Modell auf dem iPhone, das laut Hersteller jeden Chat mit Kategorie, Tags und Kurzfassung sortiert.",
     audience: "Menschen mit iPhone oder iPad, die wissen möchten, was AskBotty braucht, was der Gratis-Tarif und Premium kosten, was das Gerät verlässt und welche Angaben die Quellen unbestätigt lassen.",
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Intermediate",
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Bevor Sie AskBotty installieren",
         content: "**Laut Website und Datenschutzerklärung lässt sich AskBotty unter iOS 17 installieren, chattet aber erst ab iOS 18, begrenzt den Gratis-Tarif auf 3 Nachrichten am Tag und sendet Nutzungsstatistiken und Absturzberichte an Google.**",
         items: [
-          "Was die Store-Seite nicht in den Vordergrund stellt: Laut [Website](https://ask-botty.com/) lässt sich die App unter iOS 17 installieren, doch Botty antwortet erst nach einem Update auf iOS 18 oder neuer, und der Gratis-Tarif ist auf 3 Nachrichten am Tag begrenzt; der [App-Store-Eintrag](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) zeigt Premium mit 4,99 $ für eine Woche und 52,00 $ für ein Jahr.",
+          "Laut [Website](https://ask-botty.com/) lässt sich die App unter iOS 17 installieren, doch Botty antwortet erst nach einem Update auf iOS 18 oder neuer, und der Gratis-Tarif ist auf 3 Nachrichten am Tag begrenzt; der [App-Store-Eintrag](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) zeigt Premium mit 4,99 $ für eine Woche und 52,00 $ für ein Jahr.",
           "Bekannte Grenzen: Laut Website ist Botty ein kleines Modell, das nicht im Web sucht, Fehler machen kann, und Antworten brechen ab, wenn Sie währenddessen die App wechseln. Version 3.0 schaltete das Gedächtnis über Chats hinweg ab.",
           "Vorsicht: Die [Datenschutzerklärung](https://ask-botty.com/privacy.html) nennt Google Analytics for Firebase und Firebase Crashlytics, sagt, Absturzberichte ließen sich in der App nicht abschalten, und beschreibt eine Update-Prüfung bei einem Server auf Amazon Web Services in den USA, die Ihre IP-Adresse offenlegt.",
           "Alternativen: [Locally AI](/de/power-local-llm/locally-ai-review), [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [fullmoon](/de/power-local-llm/fullmoon-review)."
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie es": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "Geprüfte Version: 3.0.0, laut App-Store-Eintrag am 7. Dezember 2026 aktualisiert und damit das neueste Upstream-Update zum Prüfzeitpunkt. Die App ist 35 MB groß, das Modell etwa 1 GB und wird separat geladen. Die Preise sind US-Preise von Website und Store-Eintrag; der Store zeigt die Landeswährung. Preise in US-Dollar; die Preise in Deutschland können abweichen."
+        note: "Geprüfte Version: 3.0.0, laut App-Store-Eintrag am 7. Dezember 2026 aktualisiert. Die App ist 35 MB groß, das Modell etwa 1 GB und wird separat geladen. Die Preise sind US-Preise von Website und Store-Eintrag; der Store zeigt die Landeswährung. Preise in US-Dollar; die Preise in Deutschland können abweichen."
       },
       setup: {
         id: "setup",
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Wer steht hinter AskBotty?",
-            a: "Venus Cloud Ltd, laut Datenschutzerklärung und Bedingungen in England und Wales eingetragen; das Verzeichnis zeigt auf dieser Grundlage das Vereinigte Königreich als Sitz."
+            a: "Venus Cloud Ltd, laut Datenschutzerklärung und Bedingungen in England und Wales eingetragen."
           },
           {
             q: "Welche Version von AskBotty ist aktuell?",
@@ -1056,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar AskBotty",
         content: "**Según su sitio web y su política de privacidad, AskBotty se instala en iOS 17 pero solo chatea en iOS 18 o posterior, limita el plan gratuito a 3 mensajes al día y envía estadísticas de uso e informes de fallos a Google.**",
         items: [
-          "Lo que la página de la tienda no destaca: según la [web](https://ask-botty.com/), la app se instala en iOS 17 pero Botty no responde hasta actualizar a iOS 18 o posterior, y el plan gratuito se limita a 3 mensajes al día; la [ficha de la App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) muestra Premium a 4,99 $ por una semana y 52,00 $ por un año.",
+          "Según la [web](https://ask-botty.com/), la app se instala en iOS 17 pero Botty no responde hasta actualizar a iOS 18 o posterior, y el plan gratuito se limita a 3 mensajes al día; la [ficha de la App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) muestra Premium a 4,99 $ por una semana y 52,00 $ por un año.",
           "Límites conocidos: según la web, Botty es un modelo pequeño que no navega por la web, puede equivocarse, y las respuestas se detienen si cambias de app mientras responde. La versión 3.0 desactivó la memoria entre chats.",
           "Precaución: la [política de privacidad](https://ask-botty.com/privacy.html) nombra Google Analytics for Firebase y Firebase Crashlytics, dice que los informes de fallos no tienen opción de desactivarse en la app y describe una comprobación de actualizaciones en un servidor de Amazon Web Services en EE. UU. que revela tu dirección IP.",
           "Alternativas: [Locally AI](/es/power-local-llm/locally-ai-review), [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [fullmoon](/es/power-local-llm/fullmoon-review)."
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "Versión revisada: 3.0.0, actualizada el 7 de diciembre de 2026 según la ficha de la App Store, la última actualización del proyecto en el momento de la comprobación. La app pesa 35 MB y el modelo unos 1 GB, descargado aparte. Los precios son precios de EE. UU. de la web y la ficha; la tienda muestra la moneda local. Los precios en tu país pueden variar según impuestos locales."
+        note: "Versión revisada: 3.0.0, actualizada el 7 de diciembre de 2026 según la ficha de la App Store. La app pesa 35 MB y el modelo unos 1 GB, descargado aparte. Los precios son precios de EE. UU. de la web y la ficha; la tienda muestra la moneda local. Los precios en tu país pueden variar según impuestos locales."
       },
       setup: {
         id: "setup",
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Quién hace AskBotty?",
-            a: "Venus Cloud Ltd, registrada en Inglaterra y Gales según la política de privacidad y los términos; el directorio muestra el Reino Unido como sede sobre esa base."
+            a: "Venus Cloud Ltd, registrada en Inglaterra y Gales según la política de privacidad y los términos."
           },
           {
             q: "¿Cuál es la última versión de AskBotty?",
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer AskBotty",
         content: "**Selon son site web et sa politique de confidentialité, AskBotty s’installe sous iOS 17 mais ne discute que sous iOS 18 ou plus récent, limite l’offre gratuite à 3 messages par jour et envoie des statistiques d’usage et des rapports de plantage à Google.**",
         items: [
-          "Ce que la page du store ne met pas en avant : selon le [site](https://ask-botty.com/), l’application s’installe sous iOS 17 mais Botty ne répond qu’après une mise à jour vers iOS 18 ou plus récent, et l’offre gratuite est limitée à 3 messages par jour ; la [fiche App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) affiche Premium à 4,99 $ pour une semaine et 52,00 $ pour un an.",
+          "Selon le [site](https://ask-botty.com/), l’application s’installe sous iOS 17 mais Botty ne répond qu’après une mise à jour vers iOS 18 ou plus récent, et l’offre gratuite est limitée à 3 messages par jour ; la [fiche App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) affiche Premium à 4,99 $ pour une semaine et 52,00 $ pour un an.",
           "Limites connues : selon le site, Botty est un petit modèle qui ne navigue pas sur le web, peut se tromper, et les réponses s’interrompent si vous changez d’application pendant qu’il répond. La version 3.0 a désactivé la mémoire entre conversations.",
           "Prudence : la [politique de confidentialité](https://ask-botty.com/privacy.html) cite Google Analytics for Firebase et Firebase Crashlytics, indique que les rapports de plantage n’ont pas de désactivation dans l’application et décrit une vérification de mise à jour auprès d’un serveur d’Amazon Web Services aux États-Unis qui révèle votre adresse IP.",
           "Alternatives : [Locally AI](/fr/power-local-llm/locally-ai-review), [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [fullmoon](/fr/power-local-llm/fullmoon-review)."
@@ -1522,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "Version examinée : 3.0.0, mise à jour le 7 décembre 2026 selon la fiche App Store, soit la dernière mise à jour en amont au moment de la vérification. L’application pèse 35 Mo et le modèle environ 1 Go, téléchargé à part. Les prix sont les prix américains du site et de la fiche ; le store affiche la devise locale. Prix en dollars US ; les prix en France peuvent varier."
+        note: "Version examinée : 3.0.0, mise à jour le 7 décembre 2026 selon la fiche App Store. L’application pèse 35 Mo et le modèle environ 1 Go, téléchargé à part. Les prix sont les prix américains du site et de la fiche ; le store affiche la devise locale. Prix en dollars US ; les prix en France peuvent varier."
       },
       setup: {
         id: "setup",
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Qui édite AskBotty ?",
-            a: "Venus Cloud Ltd, immatriculée en Angleterre et au pays de Galles selon la politique de confidentialité et les conditions ; l’annuaire affiche le Royaume-Uni comme siège sur cette base."
+            a: "Venus Cloud Ltd, immatriculée en Angleterre et au pays de Galles selon la politique de confidentialité et les conditions."
           },
           {
             q: "Quelle est la dernière version d’AskBotty ?",
@@ -1880,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "AskBottyをインストールする前に",
         content: "**公式サイトとプライバシーポリシーによると、AskBottyはiOS 17にインストールできますが、チャットできるのはiOS 18以降で、無料プランは1日3通までに制限され、利用統計とクラッシュレポートがGoogleに送られます。**",
         items: [
-          "ストアのページが前面に出していない点：[公式サイト](https://ask-botty.com/)によると、アプリはiOS 17にインストールできますが、iOS 18以降に更新するまでBottyは回答できず、無料プランは1日3通までです。[App Storeの掲載情報](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)にはPremiumが1週間$4.99、1年$52.00と表示されています。",
+          "[公式サイト](https://ask-botty.com/)によると、アプリはiOS 17にインストールできますが、iOS 18以降に更新するまでBottyは回答できず、無料プランは1日3通までです。[App Storeの掲載情報](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)にはPremiumが1週間$4.99、1年$52.00と表示されています。",
           "既知の制約：公式サイトによると、Bottyは小さなモデルでウェブを閲覧せず、間違えることがあり、回答中にアプリを切り替えると返信が止まります。バージョン3.0でチャット間のメモリはオフになりました。",
           "注意点：[プライバシーポリシー](https://ask-botty.com/privacy.html)はGoogle Analytics for FirebaseとFirebase Crashlyticsを挙げ、クラッシュレポートにアプリ内のオプトアウトはないと述べ、米国のAmazon Web Servicesのサーバーへのアップデート確認でIPアドレスが分かると説明しています。",
           "代替：[Locally AI](/ja/power-local-llm/locally-ai-review)、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、[fullmoon](/ja/power-local-llm/fullmoon-review)。"
@@ -1934,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "確認したバージョン：3.0.0。App Storeの掲載情報では2026年12月7日に更新されており、確認時点での最新の更新です。アプリは35MB、モデルは約1GBで別にダウンロードします。料金は公式サイトとストア掲載の米国価格で、ストアでは現地通貨で表示されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+        note: "確認したバージョン：3.0.0。App Storeの掲載情報では2026年12月7日に更新されています。アプリは35MB、モデルは約1GBで別にダウンロードします。料金は公式サイトとストア掲載の米国価格で、ストアでは現地通貨で表示されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
       setup: {
         id: "setup",
@@ -2108,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "AskBottyを作っているのは誰ですか？",
-            a: "プライバシーポリシーと利用規約によれば、イングランド・ウェールズで登記されたVenus Cloud Ltdです。これを根拠に、ディレクトリでは本社を英国として表示しています。"
+            a: "プライバシーポリシーと利用規約によれば、イングランド・ウェールズで登記されたVenus Cloud Ltdです。"
           },
           {
             q: "AskBottyの最新バージョンは？",
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o AskBotty",
         content: "**Segundo seu site e sua política de privacidade, o AskBotty instala no iOS 17, mas só conversa no iOS 18 ou posterior, limita o plano grátis a 3 mensagens por dia e envia estatísticas de uso e relatórios de falhas ao Google.**",
         items: [
-          "O que a página da loja não destaca: segundo o [site](https://ask-botty.com/), o app instala no iOS 17, mas o Botty só responde depois da atualização para iOS 18 ou posterior, e o plano grátis é limitado a 3 mensagens por dia; a [página da App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) mostra o Premium a US$ 4,99 por uma semana e US$ 52,00 por um ano.",
+          "Segundo o [site](https://ask-botty.com/), o app instala no iOS 17, mas o Botty só responde depois da atualização para iOS 18 ou posterior, e o plano grátis é limitado a 3 mensagens por dia; a [página da App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) mostra o Premium a US$ 4,99 por uma semana e US$ 52,00 por um ano.",
           "Limites conhecidos: segundo o site, o Botty é um modelo pequeno que não navega na web, pode errar, e as respostas param se você trocar de app enquanto ele responde. A versão 3.0 desativou a memória entre conversas.",
           "Cuidado: a [política de privacidade](https://ask-botty.com/privacy.html) cita o Google Analytics for Firebase e o Firebase Crashlytics, diz que os relatórios de falhas não têm opção de desativar no app e descreve uma verificação de atualização em um servidor da Amazon Web Services nos EUA que revela seu endereço IP.",
           "Alternativas: [Locally AI](/pt/power-local-llm/locally-ai-review), [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou [fullmoon](/pt/power-local-llm/fullmoon-review)."
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "Versão analisada: 3.0.0, atualizada em 7 de dezembro de 2026 segundo a página da App Store, a atualização mais recente do projeto no momento da verificação. O app tem 35 MB e o modelo cerca de 1 GB, baixado à parte. Os preços são preços dos EUA do site e da página da loja; a loja mostra a moeda local. Os preços no Brasil podem variar bastante devido a impostos de importação."
+        note: "Versão analisada: 3.0.0, atualizada em 7 de dezembro de 2026 segundo a página da App Store. O app tem 35 MB e o modelo cerca de 1 GB, baixado à parte. Os preços são preços dos EUA do site e da página da loja; a loja mostra a moeda local. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
       setup: {
         id: "setup",
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Quem faz o AskBotty?",
-            a: "A Venus Cloud Ltd, registrada na Inglaterra e no País de Gales segundo a política de privacidade e os termos; o diretório mostra o Reino Unido como sede com base nisso."
+            a: "A Venus Cloud Ltd, registrada na Inglaterra e no País de Gales segundo a política de privacidade e os termos."
           },
           {
             q: "Qual é a versão mais recente do AskBotty?",
@@ -2704,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت AskBotty",
         content: "**بحسب موقعه وسياسة الخصوصية، يُثبَّت AskBotty على iOS 17 لكنه لا يدردش إلا على iOS 18 أو أحدث، ويحدّ الخطة المجانية بثلاث رسائل يوميًا، ويرسل إحصاءات الاستخدام وتقارير الأعطال إلى Google.**",
         items: [
-          "ما لا تبرزه صفحة المتجر: بحسب [الموقع](https://ask-botty.com/) يُثبَّت التطبيق على iOS 17 لكن Botty لا يجيب حتى يُحدَّث الجهاز إلى iOS 18 أو أحدث، والخطة المجانية محدودة بثلاث رسائل يوميًا؛ وتعرض [صفحة App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) سعر Premium ‏4.99 دولارًا للأسبوع و52.00 دولارًا للسنة.",
+          "بحسب [الموقع](https://ask-botty.com/) يُثبَّت التطبيق على iOS 17 لكن Botty لا يجيب حتى يُحدَّث الجهاز إلى iOS 18 أو أحدث، والخطة المجانية محدودة بثلاث رسائل يوميًا؛ وتعرض [صفحة App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254) سعر Premium ‏4.99 دولارًا للأسبوع و52.00 دولارًا للسنة.",
           "حدود معروفة: بحسب الموقع Botty نموذج صغير لا يتصفح الويب وقد يخطئ، وتتوقف الردود إذا بدّلت التطبيق أثناء إجابته. وعطّل الإصدار 3.0 الذاكرة بين المحادثات.",
           "تنبيه: تذكر [سياسة الخصوصية](https://ask-botty.com/privacy.html) أداتي Google Analytics for Firebase وFirebase Crashlytics، وتقول إن تقارير الأعطال لا يمكن إيقافها داخل التطبيق، وتصف فحص التحديث على خادم في Amazon Web Services بالولايات المتحدة يكشف عنوان IP الخاص بك.",
           "بدائل: [Locally AI](/ar/power-local-llm/locally-ai-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [fullmoon](/ar/power-local-llm/fullmoon-review)."
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "الإصدار الذي روجع: 3.0.0، وقد حُدّث في 7 ديسمبر 2026 بحسب صفحة App Store، وهو أحدث تحديث للمشروع عند الفحص. حجم التطبيق 35 ميجابايت والنموذج نحو 1 جيجابايت يُنزَّل منفصلًا. الأسعار أسعار الولايات المتحدة من الموقع وصفحة المتجر؛ ويعرض المتجر العملة المحلية."
+        note: "الإصدار الذي روجع: 3.0.0، وقد حُدّث في 7 ديسمبر 2026 بحسب صفحة App Store. حجم التطبيق 35 ميجابايت والنموذج نحو 1 جيجابايت يُنزَّل منفصلًا. الأسعار أسعار الولايات المتحدة من الموقع وصفحة المتجر؛ ويعرض المتجر العملة المحلية."
       },
       setup: {
         id: "setup",
@@ -2932,7 +2932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "من يصنع AskBotty؟",
-            a: "شركة Venus Cloud Ltd المسجلة في إنجلترا وويلز بحسب سياسة الخصوصية والشروط؛ وعلى هذا الأساس يعرض الدليل المملكة المتحدة مقرًّا."
+            a: "شركة Venus Cloud Ltd المسجلة في إنجلترا وويلز بحسب سياسة الخصوصية والشروط."
           },
           {
             q: "ما أحدث إصدار من AskBotty؟",
@@ -3116,7 +3116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装AskBotty之前",
         content: "**据其官网和隐私政策，AskBotty可以安装在iOS 17上，但只有iOS 18或更高版本才能聊天；免费版限每天3条消息，并会把使用统计和崩溃报告发给Google。**",
         items: [
-          "商店页面没有突出的信息：据[官网](https://ask-botty.com/)，应用可安装在iOS 17上，但设备更新到iOS 18或更高版本之前Botty无法回答，免费版限每天3条消息；[App Store页面](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)显示Premium一周$4.99、一年$52.00。",
+          "据[官网](https://ask-botty.com/)，应用可安装在iOS 17上，但设备更新到iOS 18或更高版本之前Botty无法回答，免费版限每天3条消息；[App Store页面](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)显示Premium一周$4.99、一年$52.00。",
           "已知限制：据官网，Botty是小模型，不能联网浏览，可能出错，回答过程中切换应用会使回复中断。3.0版关闭了跨聊天记忆。",
           "注意：[隐私政策](https://ask-botty.com/privacy.html)提到Google Analytics for Firebase和Firebase Crashlytics，称崩溃报告在应用内无法关闭，并描述了向美国Amazon Web Services服务器检查更新的过程，会暴露你的IP地址。",
           "替代选择：[Locally AI](/zh/power-local-llm/locally-ai-review)、[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)或[fullmoon](/zh/power-local-llm/fullmoon-review)。"
@@ -3170,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "评测版本：3.0.0，据App Store页面于2026年12月7日更新，是核对时的最新上游更新。应用35MB，模型约1GB，另行下载。价格为官网和商店页面的美国价格；商店显示本地货币。"
+        note: "评测版本：3.0.0，据App Store页面于2026年12月7日更新。应用35MB，模型约1GB，另行下载。价格为官网和商店页面的美国价格；商店显示本地货币。"
       },
       setup: {
         id: "setup",
@@ -3344,7 +3344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "AskBotty是谁做的？",
-            a: "Venus Cloud Ltd，据隐私政策和条款在英格兰和威尔士注册；目录据此显示英国为总部。"
+            a: "Venus Cloud Ltd，据隐私政策和条款在英格兰和威尔士注册。"
           },
           {
             q: "AskBotty的最新版本是多少？",
@@ -3386,8 +3386,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-26",
     next_refresh_due: "2027-06-26",
     theme: "Mobile & Edge LLMs",
-    title: "AskBotty Review: 대화를 자동 정리하는 iPhone AI",
-    seoTitle: "AskBotty Review: 대화를 자동 정리하는 iPhone AI",
+    title: "AskBotty 리뷰: 대화를 자동 정리하는 iPhone AI",
+    seoTitle: "AskBotty 리뷰: 대화를 자동 정리하는 iPhone AI",
     intro: "AskBotty는 iPhone과 iPad용 채팅 앱입니다. 개발사에 따르면 모든 답변을 기기의 로컬 AI 모델이 작성하고 메시지를 AI 서비스로 보내지 않습니다. [App Store](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)에 따르면 3.0.0 버전은 2026년 12월 7일에 업데이트되었습니다.",
     metaDescription: "AskBotty 리뷰: iPhone의 로컬 AI가 대화마다 분류, 태그, 요약을 붙여 정리합니다. 무료는 하루 3개 메시지이며 Premium 가격, iOS 18 조건, 설치 단계를 담았습니다.",
     twitterDescription: "AskBotty 리뷰: 개발사에 따르면 iPhone의 소형 AI 모델이 대화마다 분류, 태그, 요약을 붙입니다.",
@@ -3528,7 +3528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "AskBotty를 설치하기 전에",
         content: "**공식 사이트와 개인정보 처리방침에 따르면 AskBotty는 iOS 17에도 설치되지만 채팅은 iOS 18 이상에서만 되고, 무료 플랜은 하루 3건으로 제한되며, 사용 통계와 충돌 보고서가 Google로 전송됩니다.**",
         items: [
-          "스토어 페이지가 앞세우지 않는 점: [공식 웹사이트](https://ask-botty.com/)에 따르면 앱은 iOS 17에도 설치되지만 iOS 18 이상으로 업데이트하기 전에는 Botty가 답하지 못하며, 무료 플랜은 하루 3건으로 제한됩니다. [App Store 페이지](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)에는 Premium이 1주 $4.99, 1년 $52.00로 표시됩니다.",
+          "[공식 웹사이트](https://ask-botty.com/)에 따르면 앱은 iOS 17에도 설치되지만 iOS 18 이상으로 업데이트하기 전에는 Botty가 답하지 못하며, 무료 플랜은 하루 3건으로 제한됩니다. [App Store 페이지](https://apps.apple.com/us/app/askbotty-private-offline-ai/id6736393254)에는 Premium이 1주 $4.99, 1년 $52.00로 표시됩니다.",
           "알려진 한계: 공식 웹사이트에 따르면 Botty는 웹을 검색하지 않는 작은 모델이라 틀릴 수 있고, 답하는 동안 다른 앱으로 전환하면 응답이 멈춥니다. 버전 3.0에서 대화 간 메모리가 꺼졌습니다.",
           "주의할 점: [개인정보 처리방침](https://ask-botty.com/privacy.html)은 Google Analytics for Firebase와 Firebase Crashlytics를 언급하고, 충돌 보고서는 앱 안에서 끌 수 없다고 하며, 미국 Amazon Web Services 서버에 업데이트를 확인하면 IP 주소가 드러난다고 설명합니다.",
           "대안: [Locally AI](/ko/power-local-llm/locally-ai-review), [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), [fullmoon](/ko/power-local-llm/fullmoon-review)."
@@ -3582,7 +3582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "[ask-botty.com/privacy.html](https://ask-botty.com/privacy.html)"
           }
         ],
-        note: "확인한 버전: 3.0.0.App Store 페이지에 따르면 2026년 12월 7일에 업데이트되었으며 확인 시점의 최신 업스트림 업데이트입니다.앱은 35MB, 모델은 약 1GB로 따로 내려받습니다.요금은 웹사이트와 스토어 페이지의 미국 가격이며 스토어는 현지 통화로 표시합니다.가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+        note: "확인한 버전: 3.0.0. App Store 페이지에 따르면 2026년 12월 7일에 업데이트되었습니다. 앱은 35MB, 모델은 약 1GB로 따로 내려받습니다. 요금은 웹사이트와 스토어 페이지의 미국 가격이며 스토어는 현지 통화로 표시합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
       setup: {
         id: "setup",
@@ -3744,7 +3744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: "AskBotty는 오프라인에서 작동하나요?",
-            a: "개발사에 따르면 모델을 내려받은 뒤에는 비행기 모드에서도 Botty가 기기에서 답합니다.Premium 확인에는 가끔 인터넷 접속이 필요합니다."
+            a: "개발사에 따르면 모델을 내려받은 뒤에는 비행기 모드에서도 Botty가 기기에서 답합니다. Premium 확인에는 가끔 인터넷 접속이 필요합니다."
           },
           {
             q: "AskBotty Premium 요금은 얼마인가요?",
@@ -3756,7 +3756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "AskBotty는 누가 만드나요?",
-            a: "개인정보 처리방침과 약관에 따르면 잉글랜드와 웨일스에 등록된 Venus Cloud Ltd이며, 이를 근거로 디렉터리는 영국을 본사로 표시합니다."
+            a: "개인정보 처리방침과 약관에 따르면 잉글랜드와 웨일스에 등록된 Venus Cloud Ltd입니다."
           },
           {
             q: "AskBotty의 최신 버전은 무엇인가요?",
