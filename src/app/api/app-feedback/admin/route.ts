@@ -1,6 +1,6 @@
 import { revalidateTag } from 'next/cache'
 import { NextRequest, NextResponse } from 'next/server'
-import { cleanUp, createMakerCode, handleReport, markSentToMaker, overview, publishOne, setStatus, signedByOwner } from '@/lib/app-feedback/admin'
+import { EditRefused, cleanUp, createMakerCode, editEntry, handleReport, markSentToMaker, overview, publishOne, setStatus, signedByOwner } from '@/lib/app-feedback/admin'
 import { feedbackDb } from '@/lib/app-feedback/db'
 import { ALL_TAG, feedbackTag } from '@/lib/app-feedback/published'
 import { translateFeedback } from '@/lib/app-feedback/translate'
@@ -38,6 +38,11 @@ export async function POST(req: NextRequest) {
         if (app) refresh([app])
         return NextResponse.json({ ok: true, published: app !== null })
       }
+      case 'edit': {
+        const done = await editEntry(db, String(body.id), String(body.text ?? ''), translateFeedback)
+        if (done.published) refresh([done.app])
+        return NextResponse.json({ ok: true })
+      }
       case 'maker-code': {
         const page = localAiApps.find((a) => a.slug === body.app)?.reviewSlug
         if (!page) break
@@ -53,6 +58,7 @@ export async function POST(req: NextRequest) {
     }
     return NextResponse.json({ error: 'unknown action' }, { status: 400 })
   } catch (err) {
+    if (err instanceof EditRefused) return NextResponse.json({ error: err.message }, { status: 400 })
     console.error('[app-feedback admin]', err instanceof Error ? err.message : err)
     return NextResponse.json({ error: err instanceof Error ? err.message.slice(0, 200) : 'server' }, { status: 500 })
   }

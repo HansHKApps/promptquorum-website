@@ -3,6 +3,7 @@ import { randomBytes, verify } from 'node:crypto'
 import type { Pool } from 'pg'
 import { ADMIN_PUBLIC_KEY } from './admin-key'
 import { sha256 } from './submit'
+import { TEXT_MAX, hasLink } from './validate'
 
 const MAX_AGE_MS = 5 * 60_000
 
@@ -19,7 +20,7 @@ export function signedByOwner(timestamp: string | null, signature: string | null
 export async function overview(db: Pool) {
   const entries = await db.query(
     `SELECT id, app, kind, lang, detected_lang, name, works, answers, set_key, claims_maker, maker_verified, status,
-       text_original, text_en, ai_pass, ai_reason, ai_explanation, ai_flags, review_requested, sent_to_maker_at, reply_to,
+       text_original, text_en, ai_pass, ai_reason, ai_explanation, ai_flags, review_requested, sent_to_maker_at, reply_to, writer_text, edited_at,
        created_at, published_at
      FROM feedback ORDER BY (status IN ('pending','unchecked','held')) DESC, cardinality(ai_flags) DESC, created_at DESC LIMIT 500`)
   const counts = await db.query('SELECT status, count(*)::int AS n FROM feedback GROUP BY status')
@@ -35,7 +36,7 @@ export async function overview(db: Pool) {
      JOIN feedback f ON f.id = r.feedback_id WHERE NOT r.handled ORDER BY r.created_at`)
   const signals = await db.query('SELECT app, kind, count(*)::int AS n FROM feedback_signals GROUP BY app, kind ORDER BY n DESC LIMIT 200')
   const usage = await db.query('SELECT coalesce(sum(input_tokens),0)::int AS input, coalesce(sum(output_tokens),0)::int AS output FROM feedback')
-  return { entries: entries.rows, counts: counts.rows, form: form.rows, quit: quit.rows, ratings: ratings.rows, reports: reports.rows, signals: signals.rows, usage: usage.rows[0] }
+  return { can_edit: true, entries: entries.rows, counts: counts.rows, form: form.rows, quit: quit.rows, ratings: ratings.rows, reports: reports.rows, signals: signals.rows, usage: usage.rows[0] }
 }
 
 const ID = /^[0-9a-f-]{36}$/
@@ -53,6 +54,39 @@ export async function publishOne(db: Pool, id: string, translate: (text: string,
   const translations = await translate(rows[0].text_original, rows[0].lang)
   const done = await db.query("UPDATE feedback SET status = 'published', translations = $2, published_at = now() WHERE id = $1 AND status IN ('pending','unchecked')", [id, translations])
   return done.rowCount ? (rows[0].app as string) : null
+}
+
+/** A message the review screen shows as it is. */
+export class EditRefused extends Error {}
+
+/**
+ * The owner corrects the text of one entry. Translates first and writes once, so a failed translation changes nothing.
+ * The writer's own text is kept from before the first edit. Returns the app and whether the entry is public.
+ */
+export async function editEntry(
+  db: Pool, id: string, text: string,
+  translate: (text: string, lang: string, only?: readonly string[]) => Promise<Record<string, string>>,
+): Promise<{ app: string; published: boolean }> {
+  const next = text.trim()
+  if (!next || next.length > TEXT_MAX) throw new EditRefused(`The text must have 1 to ${TEXT_MAX} characters.`)
+  if (hasLink(next)) throw new EditRefused('Links are not allowed in the text.')
+  if (!ID.test(id)) throw new EditRefused('This entry does not exist.')
+  const { rows } = await db.query("SELECT app, status, text_original, coalesce(left(detected_lang, 2), lang) AS lang FROM feedback WHERE id = $1", [id])
+  const row = rows[0]
+  if (!row) throw new EditRefused('This entry does not exist.')
+  const published = row.status === 'published'
+  const english = row.lang === 'en'
+  // A public entry needs every language again; a waiting one only the English copy (publishing translates the rest).
+  const translations = published ? await translate(next, row.lang) : english ? {} : await translate(next, row.lang, ['en'])
+  const textEn = english ? next : translations.en
+  if (!textEn) throw new Error('translation missing: en')
+  const done = await db.query(
+    `UPDATE feedback SET writer_text = coalesce(writer_text, text_original), text_original = $2, text_en = $3,
+       translations = CASE WHEN $4 THEN $5::jsonb ELSE translations END, edited_at = now()
+     WHERE id = $1 AND status = $6 AND text_original = $7`,
+    [id, next, textEn, published, JSON.stringify(translations), row.status, row.text_original])
+  if (!done.rowCount) throw new EditRefused('The entry changed in the meantime. Reload and try again.')
+  return { app: row.app as string, published }
 }
 
 export async function createMakerCode(db: Pool, app: string): Promise<string> {
