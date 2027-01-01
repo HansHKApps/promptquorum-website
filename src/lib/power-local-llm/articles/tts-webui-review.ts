@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not hands-on tested TTS WebUI. Voice quality and speed come from no measurement of ours; facts are from the project repository and website."
+            "text": "PromptQuorum has not hands-on tested TTS WebUI. We have not measured voice quality or speed; facts are from the project repository and website."
           }
         ]
       },
@@ -489,7 +489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "TTS WebUI Review: 30+ Sprach- und Musikmodelle vereint",
     "seoTitle": "TTS WebUI Review: 30+ Sprach- und Musikmodelle vereint",
-    "intro": "[TTS WebUI](https://ttswebui.com/) ist eine kostenlose Weboberfläche, die Modelle für Sprachausgabe, Musik und Stimmumwandlung auf Ihrem eigenen Rechner installiert und ausführt. Der Code steht unter MIT-Lizenz; die Modellgewichte sind nicht alle für kommerzielle Nutzung frei. Diese Rezension stützt sich auf das Repository und die Website des Projekts, gelesen am 25. Diese Rezension stützt sich auf Repository und Website des Projekts, gelesen am 25. Dezember 2026 und 1. Januar 2027.",
+    "intro": "[TTS WebUI](https://ttswebui.com/) ist eine kostenlose Weboberfläche, die Modelle für Sprachausgabe, Musik und Stimmumwandlung auf Ihrem eigenen Rechner installiert und ausführt. Der Code steht unter MIT-Lizenz; die Modellgewichte sind nicht alle für kommerzielle Nutzung frei. Diese Rezension stützt sich auf das Repository und die Website des Projekts, gelesen am 25. Dezember 2026 und 1. Januar 2027.",
     "metaDescription": "TTS WebUI installiert über 30 Sprach- und Musikmodelle auf Ihrem Rechner, mit OpenAI-kompatibler API. Einrichtung, Hardware und Lizenzen.",
     "twitterDescription": "TTS WebUI Review: eine kostenlose Oberfläche für viele lokale Sprach- und Musikmodelle, mit Einrichtung, Hardware und Lizenzen.",
     "audience": "Alle, die Sprach- oder Musikmodelle zu Hause ausführen möchten und vorher Lizenz, Hardware und Installationsgrenzen kennen wollen.",
@@ -1886,10 +1886,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "方法": "ソースコード",
             "入手手順": "[rsxdalv/TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI)、MIT"
-          },
-          {
-            "方法": "プライバシーポリシー",
-            "入手手順": "Webサイトにページは見つからず"
           }
         ],
         "note": "READMEによると、アプリとは別に1モデルあたり2〜8 GBのディスク容量が必要です。"
@@ -2690,10 +2686,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "الخيار": "الشيفرة المصدرية",
             "طريقة الحصول عليه": "[rsxdalv/TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI)، MIT"
-          },
-          {
-            "الخيار": "سياسة الخصوصية",
-            "طريقة الحصول عليه": "لم نجد صفحة لها في الموقع"
           }
         ],
         "note": "وفق README يحتاج كل نموذج من 2 إلى 8 GB من مساحة القرص إضافة إلى التطبيق."

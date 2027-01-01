@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "License and price: CVAT Community is MIT-licensed and free; CVAT Online and Enterprise are commercial.",
-          "Maintenance: version 2.87.0 was released on 22 December 2026, and the repository had commits on 31 December 2026.",
+          "Maintenance: version 2.87.0 was released on 22 December 2026, and the main development branch had commits up to 29 December 2026.",
           "Teams: the free edition includes organizations, roles, task assignment and review.",
           "Maker: CVAT.ai Corporation, Wilmington, Delaware, United States."
         ],
@@ -634,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Lizenz und Preis: CVAT Community steht unter MIT-Lizenz und ist gratis; CVAT Online und Enterprise sind kommerziell.",
-          "Pflege: Version 2.87.0 erschien am 22. Dezember 2026, und das Repository hatte Commits am 31. Dezember 2026.",
+          "Pflege: Version 2.87.0 erschien am 22. Dezember 2026, und der Hauptentwicklungszweig hatte Commits bis zum 29. Dezember 2026.",
           "Teams: Die Gratis-Edition enthält Organisationen, Rollen, Aufgabenzuweisung und Review.",
           "Hersteller: CVAT.ai Corporation, Wilmington, Delaware, USA."
         ],
@@ -909,9 +909,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[FiftyOne-Test](/de/power-local-llm/fiftyone-review): die gelabelten Datensätze prüfen und kuratieren.",
-          "[Label-Studio-Test](/de/power-local-llm/label-studio-review): selbst gehostetes Labeling für gemischte Daten.",
-          "[Labelme-Test](/de/power-local-llm/labelme-review): Bildannotation am Desktop.",
+          "[FiftyOne-Rezension](/de/power-local-llm/fiftyone-review): die gelabelten Datensätze prüfen und kuratieren.",
+          "[Label-Studio-Rezension](/de/power-local-llm/label-studio-review): selbst gehostetes Labeling für gemischte Daten.",
+          "[Labelme-Rezension](/de/power-local-llm/labelme-review): Bildannotation am Desktop.",
           "[Verzeichnis lokaler KI-Software](/de/directory): der vollständige Katalog lokaler KI-Werkzeuge."
         ]
       }
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/cvat-review-hero-fr.webp",
     "title": "CVAT : avis, édition Community pour annoter en équipe",
     "seoTitle": "CVAT : avis, édition Community pour annoter en équipe",
-    "intro": "CVAT est une plateforme d’annotation open source pour images, vidéo, audio et nuages de points 3D, éditée par [CVAT.ai](https://www.cvat.ai). Son édition gratuite et auto-hébergée s’appelle CVAT Community. Cet avis repose sur la documentation officielle, le dépôt GitHub, les fichiers de configuration de la version 2.87.0 et les pages de tarifs et de politiques de l’éditeur, consultés le 25 décembre 2026 .",
+    "intro": "CVAT est une plateforme d’annotation open source pour images, vidéo, audio et nuages de points 3D, éditée par [CVAT.ai](https://www.cvat.ai). Son édition gratuite et auto-hébergée s’appelle CVAT Community. Cet avis repose sur la documentation officielle, le dépôt GitHub, les fichiers de configuration de la version 2.87.0 et les pages de tarifs et de politiques de l’éditeur, consultés le 25 décembre 2026.",
     "metaDescription": "CVAT Community : annotation auto-hébergée gratuite sous licence MIT pour images, vidéo, audio et 3D, avec rôles et relecture. Installation et limites.",
     "twitterDescription": "Avis CVAT : annotation d’équipe gratuite et auto-hébergée, avec installation, prérequis et auto-annotation de l’édition Community.",
     "audience": "Équipes et développeurs qui veulent annoter des données de vision par ordinateur sur leur propre serveur et connaître les limites de l’édition gratuite.",
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licence et prix : CVAT Community est sous licence MIT et gratuite ; CVAT Online et Enterprise sont payants.",
-          "Maintenance : la version 2.87.0 est sortie le 22 décembre 2026 et le dépôt a reçu des commits le 31 décembre 2026.",
+          "Maintenance : la version 2.87.0 est sortie le 22 décembre 2026 et la branche de développement principale a reçu des commits jusqu’au 29 décembre 2026.",
           "Équipes : l’édition gratuite inclut organisations, rôles, attribution des tâches et relecture.",
           "Éditeur : CVAT.ai Corporation, Wilmington, Delaware, États-Unis."
         ],
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licencia y precio: CVAT Community tiene licencia MIT y es gratis; CVAT Online y Enterprise son de pago.",
-          "Mantenimiento: la versión 2.87.0 salió el 22 de diciembre de 2026 y el repositorio tuvo commits el 31 de diciembre de 2026.",
+          "Mantenimiento: la versión 2.87.0 salió el 22 de diciembre de 2026 y la rama principal de desarrollo tuvo commits hasta el 29 de diciembre de 2026.",
           "Equipos: la edición gratuita incluye organizaciones, roles, asignación de tareas y revisión.",
           "Fabricante: CVAT.ai Corporation, Wilmington, Delaware, Estados Unidos."
         ],
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Licença e preço: o CVAT Community tem licença MIT e é gratuito; CVAT Online e Enterprise são pagos.",
-          "Manutenção: a versão 2.87.0 saiu em 22 de dezembro de 2026 e o repositório teve commits em 31 de dezembro de 2026.",
+          "Manutenção: a versão 2.87.0 saiu em 22 de dezembro de 2026 e o ramo principal de desenvolvimento teve commits até 29 de dezembro de 2026.",
           "Equipes: a edição gratuita inclui organizações, funções, atribuição de tarefas e revisão.",
           "Fabricante: CVAT.ai Corporation, Wilmington, Delaware, Estados Unidos."
         ],
@@ -2302,7 +2302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ライセンスと価格：CVAT CommunityはMITライセンスで無料、CVAT OnlineとEnterpriseは有料です。",
-          "更新状況：2.87.0 は2026年12月22日に公開され、2026年12月31日にもコミットがありました。",
+          "更新状況：2.87.0 は2026年12月22日に公開され、主要な開発ブランチには2026年12月29日までコミットがありました。",
           "チーム機能：無料版にも組織、ロール、タスク割り当て、レビューがあります。",
           "開発元：CVAT.ai Corporation（米国デラウェア州ウィルミントン）。"
         ],
@@ -2719,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "许可与价格：CVAT 社区版采用 MIT 许可证且免费；CVAT Online 和 Enterprise 为商业版本。",
-          "维护状况：2.87.0 版于 2026 年 12 月 22 日发布，仓库在 2026 年 12 月 31 日仍有提交。",
+          "维护状况：2.87.0 版于 2026 年 12 月 22 日发布，主开发分支的提交持续到 2026 年 12 月 29 日。",
           "团队功能：免费版包含组织、角色、任务分配和审核。",
           "开发商：CVAT.ai Corporation，位于美国特拉华州威尔明顿。"
         ],
@@ -3136,7 +3136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "الترخيص والسعر: CVAT Community مرخّصة بترخيص MIT ومجانية؛ أما CVAT Online وEnterprise فتجاريتان.",
-          "الصيانة: صدر الإصدار 2.87.0 في 22 ديسمبر 2026، وشهد المستودع إيداعات في 31 ديسمبر 2026.",
+          "الصيانة: صدر الإصدار 2.87.0 في 22 ديسمبر 2026، وشهد فرع التطوير الرئيسي إيداعات حتى 29 ديسمبر 2026.",
           "الفرق: تشمل النسخة المجانية المؤسسات والأدوار وتوزيع المهام والمراجعة.",
           "الجهة المطورة: CVAT.ai Corporation، ويلمنغتون، ديلاوير، الولايات المتحدة."
         ],
@@ -3553,7 +3553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "라이선스와 가격: CVAT Community는 MIT 라이선스이며 무료이고, CVAT Online과 Enterprise는 상용입니다.",
-          "유지 관리: 2.87.0은 2026년 12월 22일에 출시되었고 2026년 12월 31일에도 커밋이 있었습니다.",
+          "유지 관리: 2.87.0은 2026년 12월 22일에 출시되었고 주 개발 브랜치에는 2026년 12월 29일까지 커밋이 있었습니다.",
           "팀 기능: 무료판에도 조직, 역할, 작업 할당, 검토 기능이 있습니다.",
           "개발사: CVAT.ai Corporation, 미국 델라웨어주 윌밍턴."
         ],

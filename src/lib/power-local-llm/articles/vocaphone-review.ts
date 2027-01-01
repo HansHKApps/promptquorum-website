@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "Features Described by the Project",
         "anchor": "key-features"
       },
       {
@@ -304,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Features Described by the Project",
         "content": [
           "**These features are described on the website or in the README.**"
         ],
@@ -341,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Data Flow and Privacy",
         "content": [
           "**Per the website, audio and speech-to-text stay on the phone by default, and VocaHQ never receives your speech.** Successful recordings are deleted after the transcript is stored; failed ones are kept for a retry window you choose (1, 6 or 24 hours) on Android.",
-          "The [privacy page](https://vocaphone.vocahq.com/privacy/) says the Android keyboard reads up to 200 characters before the cursor and 8 after, never in password, PIN or private fields, and the README says it does not read surrounding field contents. Usage reporting in Play builds is optional and off by default, and F-Droid builds compile it out. With a gateway set, audio goes to that gateway."
+          "The [privacy page](https://vocaphone.vocahq.com/privacy/) says the Android keyboard reads up to 200 characters before the cursor and 8 after, never in password, PIN or private fields, while the README says it does not read surrounding field contents. Usage reporting in Play builds is optional and off by default, and F-Droid builds compile it out. With a gateway set, audio goes to that gateway."
         ]
       },
       "whoShouldUse": {
@@ -409,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Who makes VocaPhone?",
-            "a": "The website names VocaHQ as the developer and lists an email address; no company address or country is given, so the directory shows no headquarters flag."
+            "a": "The website names VocaHQ as the developer and lists an email address; no company address or country is given."
           },
           {
             "q": "What is the latest version of VocaPhone?",
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "VocaPhone Review: kostenlose Offline-Sprachtastatur",
     "seoTitle": "VocaPhone Review: kostenlose Offline-Sprachtastatur",
-    "intro": "VocaPhone ist eine kostenlose Sprachtastatur für Android und iPhone, die laut Entwickler VocaHQ nach einem einmaligen Modell-Download Sprache direkt auf dem Smartphone in Text umwandelt. Dieser Check beruht auf Website, Datenschutzseite, README und Release-Notes, gelesen am 26. Dezember 2026.",
+    "intro": "VocaPhone ist eine kostenlose Sprachtastatur für Android und iPhone, die laut Entwickler VocaHQ nach einem einmaligen Modell-Download Sprache direkt auf dem Smartphone in Text umwandelt. Diese Rezension beruht auf Website, Datenschutzseite, README und Release-Notes, gelesen am 26. Dezember 2026.",
     "metaDescription": "VocaPhone wandelt Sprache auf dem Smartphone in Text um, kostenlos und ohne Konto. Android ab 13, iPhone als Beta, Einrichtung und Hinweise.",
     "twitterDescription": "VocaPhone Review: kostenlose Sprachtastatur mit Erkennung auf dem Gerät für Android, iPhone als Beta.",
     "audience": "Menschen, die eine kostenlose Sprachtastatur mit Transkription auf dem Gerät suchen und wissen wollen, was die Android- und die iPhone-Version heute können und was nicht.",
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Von den Quellen bestätigte Funktionen",
+        "label": "Funktionen laut Projekt",
         "anchor": "key-features"
       },
       {
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Von den Quellen bestätigte Funktionen",
+        "title": "Funktionen laut Projekt",
         "content": [
           "**Diese Funktionen sind auf der Website oder im README beschrieben.**"
         ],
@@ -902,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wer entwickelt VocaPhone?",
-            "a": "Die Website nennt VocaHQ als Entwickler und eine E-Mail-Adresse; Firmenadresse und Land fehlen, daher zeigt das Verzeichnis keine Länderflagge."
+            "a": "Die Website nennt VocaHQ als Entwickler und eine E-Mail-Adresse; Firmenadresse und Land fehlen."
           },
           {
             "q": "Was ist die aktuelle Version von VocaPhone?",
@@ -930,10 +930,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[FUTO Voice Input im Check](/de/power-local-llm/futo-voice-input-review) — ein Diktier-Zusatz für Android mit Modellen auf dem Gerät.",
-          "[Dictate Keyboard im Check](/de/power-local-llm/dictate-keyboard-review) — eine Android-Tastatur mit Cloud- und Geräte-Optionen.",
-          "[VocaMac im Check](/de/power-local-llm/vocamac-review) — das Mac-Geschwister von VocaPhone.",
-          "[VocaLinux im Check](/de/power-local-llm/vocalinux-review) — das Linux-Geschwister.",
+          "[FUTO Voice Input: Rezension](/de/power-local-llm/futo-voice-input-review) — ein Diktier-Zusatz für Android mit Modellen auf dem Gerät.",
+          "[Dictate Keyboard: Rezension](/de/power-local-llm/dictate-keyboard-review) — eine Android-Tastatur mit Cloud- und Geräte-Optionen.",
+          "[VocaMac: Rezension](/de/power-local-llm/vocamac-review) — das Mac-Geschwister von VocaPhone.",
+          "[VocaLinux: Rezension](/de/power-local-llm/vocalinux-review) — das Linux-Geschwister.",
           "[Verzeichnis für lokale KI-Apps](/de/directory)"
         ]
       }
@@ -1014,7 +1014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones descritas por el proyecto",
         "anchor": "key-features"
       },
       {
@@ -1224,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones descritas por el proyecto",
         "content": [
           "**Estas funciones se describen en la web o en el README.**"
         ],
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Quién desarrolla VocaPhone?",
-            "a": "El sitio web nombra a VocaHQ como desarrollador y da un correo electrónico; no indica dirección de empresa ni país, así que el directorio no muestra bandera."
+            "a": "El sitio web nombra a VocaHQ como desarrollador y da un correo electrónico; no indica dirección de empresa ni país."
           },
           {
             "q": "¿Cuál es la última versión de VocaPhone?",
@@ -1375,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "VocaPhone : avis, clavier vocal gratuit hors ligne",
     "seoTitle": "VocaPhone : avis, clavier vocal gratuit hors ligne",
-    "intro": "VocaPhone est un clavier de dictée gratuit pour Android et iPhone qui, selon son éditeur VocaHQ, transforme la voix en texte sur le téléphone après un téléchargement unique de modèle. Cet avis s’appuie sur le site, la page de confidentialité, le README et les notes de version lus le 26 décembre 2026 .",
+    "intro": "VocaPhone est un clavier de dictée gratuit pour Android et iPhone qui, selon son éditeur VocaHQ, transforme la voix en texte sur le téléphone après un téléchargement unique de modèle. Cet avis s’appuie sur le site, la page de confidentialité, le README et les notes de version lus le 26 décembre 2026.",
     "metaDescription": "VocaPhone transforme la voix en texte sur le téléphone, gratuit et sans compte. Android 13+, bêta iPhone, installation et points à vérifier.",
     "twitterDescription": "Avis VocaPhone : clavier vocal gratuit avec reconnaissance sur l’appareil, Android et bêta iPhone.",
     "audience": "Personnes qui cherchent un clavier vocal gratuit transcrivant sur l’appareil et veulent savoir ce que les versions Android et iPhone peuvent faire aujourd’hui.",
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions décrites par le projet",
         "anchor": "key-features"
       },
       {
@@ -1651,7 +1651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions décrites par le projet",
         "content": [
           "**Ces fonctions sont décrites sur le site ou dans le README.**"
         ],
@@ -1688,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flux de données et confidentialité",
         "content": [
           "**Selon le site, l’audio et la reconnaissance vocale restent par défaut sur le téléphone, et VocaHQ ne reçoit jamais votre voix.** Les enregistrements réussis sont supprimés une fois le texte enregistré ; les échecs sont conservés sur Android pendant une durée au choix (1, 6 ou 24 heures) pour un nouvel essai.",
-          "La [page de confidentialité](https://vocaphone.vocahq.com/privacy/) indique que le clavier Android lit jusqu’à 200 caractères avant le curseur et 8 après, jamais dans les champs de mot de passe, de code PIN ou privés, alors que le README dit qu’il ne lit pas le contenu environnant . Le rapport d’usage des builds Play est optionnel et désactivé par défaut, et les builds F-Droid l’excluent. Si un gateway est configuré, l’audio va vers ce gateway."
+          "La [page de confidentialité](https://vocaphone.vocahq.com/privacy/) indique que le clavier Android lit jusqu’à 200 caractères avant le curseur et 8 après, jamais dans les champs de mot de passe, de code PIN ou privés, alors que le README dit qu’il ne lit pas le contenu environnant. Le rapport d’usage des builds Play est optionnel et désactivé par défaut, et les builds F-Droid l’excluent. Si un gateway est configuré, l’audio va vers ce gateway."
         ]
       },
       "whoShouldUse": {
@@ -1756,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Qui édite VocaPhone ?",
-            "a": "Le site nomme VocaHQ comme éditeur et donne une adresse e-mail ; ni adresse d’entreprise ni pays n’y figurent, donc l’annuaire n’affiche pas de drapeau."
+            "a": "Le site nomme VocaHQ comme éditeur et donne une adresse e-mail ; ni adresse d’entreprise ni pays n’y figurent."
           },
           {
             "q": "Quelle est la dernière version de VocaPhone ?",
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "VocaPhone レビュー：無料オフライン音声キーボード",
     "seoTitle": "VocaPhone レビュー：無料オフライン音声キーボード",
-    "intro": "VocaPhoneは、開発元VocaHQによると、モデルを一度ダウンロードすればスマホ上で音声をテキストに変換できる、AndroidとiPhone向けの無料の音声キーボードです。",
+    "intro": "VocaPhoneは、開発元VocaHQによると、モデルを一度ダウンロードすればスマホ上で音声をテキストに変換できる、AndroidとiPhone向けの無料の音声キーボードです。このレビューは、2026年12月26日に確認した公式サイト、プライバシーページ、README、リリースノートに基づきます。",
     "metaDescription": "VocaPhone はスマホ上で音声を文字にする無料キーボードで、アカウント不要。Android 13以上、iPhone はベータ。設定手順と注意点を解説。",
     "twitterDescription": "VocaPhone レビュー：端末内で認識する無料音声キーボード。Android 版と iPhone ベータ。",
     "audience": "端末上で文字起こしする無料の音声キーボードを探していて、AndroidとiPhone版が現時点で何ができ何ができないかを知りたい方。",
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できた機能",
+        "label": "プロジェクトが説明する機能",
         "anchor": "key-features"
       },
       {
@@ -1941,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "VocaPhoneをインストールする前に",
         "content": "**iPhone 版はベータで、端末内認識では本体アプリ側で録音します。また Android の一部ビルドはユーザー補助の権限を求めるため、どのビルドを使うか確認してください。**",
         "items": [
-          "//github.com/VocaHQ/vocaphone)によると、TestFlightビルドは90日で期限切れになり、ベータにはテスター数の上限があり、iOSのキーボードは録音できないため、録音は本体アプリで行われます。",
+          "[README](https://github.com/VocaHQ/vocaphone)によると、TestFlightビルドは90日で期限切れになり、ベータにはテスター数の上限があり、iOSのキーボードは録音できないため、録音は本体アプリで行われます。",
           "既知の問題：GitHubで開いているユーザー報告には、[画面が消えると音声入力が失われる件](https://github.com/VocaHQ/vocaphone/issues/403)や、[フローティングマイクからWhatsAppにテキストが入らない件](https://github.com/VocaHQ/vocaphone/issues/476)があります。いずれも2026年12月26日時点で未解決で、確認はされていません。",
           "注意：別ビルドのVocaPhoneXはアクセシビリティサービス経由で音声入力します。許可後に[銀行アプリがブロックされたままになった](https://github.com/VocaHQ/vocaphone/issues/525)というユーザー報告が開いています。READMEは、キーボードが欲しい場合は標準のAPKを入れるよう案内しています。",
           "代替：Androidでは[FUTO Voice Input](/ja/power-local-llm/futo-voice-input-review)や[Dictate Keyboard](/ja/power-local-llm/dictate-keyboard-review)、Macでは同じ開発元の[VocaMac](/ja/power-local-llm/vocamac-review)があります。"
@@ -2078,7 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できた機能",
+        "title": "プロジェクトが説明する機能",
         "content": [
           "**以下の機能は公式サイトか README に記載されています。**"
         ],
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "データの流れとプライバシー",
         "content": [
           "**公式サイトによると、音声と音声認識は既定でスマホ上にとどまり、VocaHQがあなたの音声を受け取ることはありません。** 成功した録音は文字起こし保存後に削除され、失敗した録音はAndroidで選んだ保持時間（1、6、24時間）だけ再試行用に残ります。",
-          "[プライバシーページ](https://vocaphone.vocahq.com/privacy/)によれば、Androidのキーボードはカーソルの前200文字・後ろ8文字まで読み取り、パスワード、PIN、非公開フィールドでは読み取りません。Play版の利用状況レポートは任意で既定はオフ、F-Droid版には含まれません。ゲートウェイを設定した場合、音声はそのゲートウェイに送られます。"
+          "[プライバシーページ](https://vocaphone.vocahq.com/privacy/)によれば、Androidのキーボードはカーソルの前200文字・後ろ8文字まで読み取り、パスワード、PIN、非公開フィールドでは読み取りません。一方、READMEは周囲の入力内容を読まないと書いています。Play版の利用状況レポートは任意で既定はオフ、F-Droid版には含まれません。ゲートウェイを設定した場合、音声はそのゲートウェイに送られます。"
         ]
       },
       "whoShouldUse": {
@@ -2183,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "VocaPhoneは誰が開発していますか？",
-            "a": "公式サイトは開発元としてVocaHQとメールアドレスを示していますが、会社の住所や国は書かれていないため、ディレクトリには国旗を表示していません。"
+            "a": "公式サイトは開発元としてVocaHQとメールアドレスを示していますが、会社の住所や国は書かれていません。"
           },
           {
             "q": "VocaPhoneの最新バージョンは？",
@@ -2295,7 +2295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Recursos descritos pelo projeto",
         "anchor": "key-features"
       },
       {
@@ -2505,7 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Recursos descritos pelo projeto",
         "content": [
           "**Estas funções são descritas no site ou no README.**"
         ],
@@ -2610,7 +2610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quem desenvolve o VocaPhone?",
-            "a": "O site nomeia a VocaHQ como desenvolvedora e traz um e-mail; não há endereço de empresa nem país, então o diretório não mostra bandeira."
+            "a": "O site nomeia a VocaHQ como desenvolvedora e traz um e-mail; não há endereço de empresa nem país."
           },
           {
             "q": "Qual é a versão mais recente do VocaPhone?",
@@ -2722,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "الميزات التي أكدتها المصادر",
+        "label": "الميزات كما يصفها المشروع",
         "anchor": "key-features"
       },
       {
@@ -2932,7 +2932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "الميزات التي أكدتها المصادر",
+        "title": "الميزات كما يصفها المشروع",
         "content": [
           "**هذه الميزات موصوفة في الموقع أو في ملف README.**"
         ],
@@ -3037,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "من يطوّر VocaPhone؟",
-            "a": "يذكر الموقع VocaHQ مطوّرًا وبريدًا إلكترونيًا؛ ولا يوجد عنوان شركة ولا بلد، لذلك لا يعرض الدليل علمًا."
+            "a": "يذكر الموقع VocaHQ مطوّرًا وبريدًا إلكترونيًا؛ ولا يوجد عنوان شركة ولا بلد."
           },
           {
             "q": "ما أحدث إصدار من VocaPhone؟",
@@ -3149,7 +3149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源已证实的功能",
+        "label": "项目说明的功能",
         "anchor": "key-features"
       },
       {
@@ -3222,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 VocaPhone 之前",
         "content": "**iPhone 版仍为测试版，端侧识别时由主应用录音；另有一个 Android 版本需要无障碍权限，请确认你要装哪个版本。**",
         "items": [
-          "//github.com/VocaHQ/vocaphone)，TestFlight 构建 90 天后过期，测试名额有上限，且 iOS 键盘无法录音，因此录音在主应用中进行。",
+          "据 [README](https://github.com/VocaHQ/vocaphone)，TestFlight 构建 90 天后过期，测试名额有上限，且 iOS 键盘无法录音，因此录音在主应用中进行。",
           "已知问题：GitHub 上未关闭的用户报告包括[屏幕熄灭时听写内容丢失](https://github.com/VocaHQ/vocaphone/issues/403)，以及[悬浮麦克风的文字无法插入 WhatsApp](https://github.com/VocaHQ/vocaphone/issues/476)；二者在 2026 年 12 月 26 日仍未关闭，且未经证实。",
           "注意：单独的 VocaPhoneX 构建通过无障碍服务听写，有一条未关闭的用户报告称授权后某[银行应用仍被阻止使用](https://github.com/VocaHQ/vocaphone/issues/525)；README 建议想用键盘的人安装标准 APK。",
           "替代方案：Android 上有 [FUTO Voice Input](/zh/power-local-llm/futo-voice-input-review) 和 [Dictate Keyboard](/zh/power-local-llm/dictate-keyboard-review)，Mac 上有同一开发方的 [VocaMac](/zh/power-local-llm/vocamac-review)。"
@@ -3359,7 +3359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源已证实的功能",
+        "title": "项目说明的功能",
         "content": [
           "**以下功能见官网或 README。**"
         ],
@@ -3464,7 +3464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "VocaPhone 是谁开发的？",
-            "a": "官网写明开发方为 VocaHQ，并提供一个邮箱；未给出公司地址或国家，因此目录不显示国旗。"
+            "a": "官网写明开发方为 VocaHQ，并提供一个邮箱；未给出公司地址或国家。"
           },
           {
             "q": "VocaPhone 的最新版本是什么？",
@@ -3510,7 +3510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "VocaPhone 리뷰: 무료 오프라인 음성 키보드",
     "seoTitle": "VocaPhone 리뷰: 무료 오프라인 음성 키보드",
-    "intro": "VocaPhone은 개발사 VocaHQ에 따르면 모델을 한 번 내려받은 뒤 휴대폰 안에서 음성을 텍스트로 바꿔 주는 Android·iPhone용 무료 음성 키보드입니다.",
+    "intro": "VocaPhone은 개발사 VocaHQ에 따르면 모델을 한 번 내려받은 뒤 휴대폰 안에서 음성을 텍스트로 바꿔 주는 Android·iPhone용 무료 음성 키보드입니다. 이 리뷰는 2026년 12월 26일에 읽은 웹사이트, 개인정보 페이지, README, 릴리스 노트를 바탕으로 합니다.",
     "metaDescription": "VocaPhone은 휴대폰에서 음성을 글자로 바꾸는 무료 키보드로 계정이 필요 없습니다. Android 13 이상, iPhone 베타, 설정 방법과 주의점.",
     "twitterDescription": "VocaPhone 리뷰: 기기에서 인식하는 무료 음성 키보드. Android와 iPhone 베타.",
     "audience": "기기 안에서 변환하는 무료 음성 키보드를 찾으며, Android와 iPhone 버전이 지금 무엇을 할 수 있고 없는지 알고 싶은 분.",
@@ -3576,7 +3576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인된 기능",
+        "label": "프로젝트가 설명하는 기능",
         "anchor": "key-features"
       },
       {
@@ -3786,7 +3786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인된 기능",
+        "title": "프로젝트가 설명하는 기능",
         "content": [
           "**아래 기능은 웹사이트나 README에 설명되어 있습니다.**"
         ],
@@ -3823,7 +3823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "데이터 흐름과 개인정보 보호",
         "content": [
           "**공식 사이트에 따르면 음성과 음성 인식은 기본적으로 휴대폰 안에 머물며 VocaHQ는 사용자의 음성을 받지 않습니다.** 성공한 녹음은 텍스트가 저장된 뒤 삭제되고, 실패한 녹음은 Android에서 선택한 시간(1, 6, 24시간) 동안 재시도용으로 보관됩니다.",
-          "Play 빌드의 사용 현황 보고는 선택 사항이며 기본적으로 꺼져 있고 F-Droid 빌드에는 포함되지 않습니다. 게이트웨이를 설정하면 음성이 해당 게이트웨이로 전송됩니다."
+          "[개인정보 페이지](https://vocaphone.vocahq.com/privacy/)는 Android 키보드가 커서 앞 최대 200자와 뒤 8자를 읽되 비밀번호, PIN, 비공개 필드에서는 읽지 않는다고 설명하는 반면, README는 주변 필드 내용을 읽지 않는다고 적고 있습니다. Play 빌드의 사용 현황 보고는 선택 사항이며 기본적으로 꺼져 있고 F-Droid 빌드에는 포함되지 않습니다. 게이트웨이를 설정하면 음성이 해당 게이트웨이로 전송됩니다."
         ]
       },
       "whoShouldUse": {
@@ -3891,7 +3891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "VocaPhone은 누가 만듭니까?",
-            "a": "공식 사이트는 개발사로 VocaHQ와 이메일 주소를 밝히지만 회사 주소나 국가는 없어서 디렉터리에는 국기를 표시하지 않았습니다."
+            "a": "공식 사이트는 개발사로 VocaHQ와 이메일 주소를 밝히지만 회사 주소나 국가는 밝히지 않습니다."
           },
           {
             "q": "VocaPhone의 최신 버전은 무엇입니까?",

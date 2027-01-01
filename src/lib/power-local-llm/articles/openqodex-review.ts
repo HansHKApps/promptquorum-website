@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Ist OpenQodex kostenlos?",
-            "a": "Der Code steht unter Apache 2.0 und ist kostenlos nutzbar. Ein Claude-Code- oder Codex-Login oder ein Modell-API-Schlüssel wird vom jeweiligen Anbieter abgerechnet. Qodex verkauft außerdem ein separates gehostetes Review; dieser Test behandelt nur das quelloffene Werkzeug."
+            "a": "Der Code steht unter Apache 2.0 und ist kostenlos nutzbar. Ein Claude-Code- oder Codex-Login oder ein Modell-API-Schlüssel wird vom jeweiligen Anbieter abgerechnet. Qodex verkauft außerdem ein separates gehostetes Review; diese Rezension behandelt nur das quelloffene Werkzeug."
           },
           {
             "q": "Ist es dasselbe wie Qodo?",
@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Après un push, `openqodex comment` peut publier sous votre compte un commentaire de contrôle public sur votre pull request GitHub ; `review.pr_comment: off` l'empêche.",
           "Sans relecteur capable de démarrer, `review` affiche « Full review unavailable » et enregistre seulement les résultats non vérifiés des scanners.",
           "Le projet indique que les commandes, les options et le fichier de configuration peuvent changer entre versions mineures.",
-          "Les chiffres de benchmark des pages du fabricant sont publiés par le fabricant lui-même .",
+          "Les chiffres de benchmark des pages du fabricant sont publiés par le fabricant lui-même.",
           "Les commentaires de revue sont des sorties de modèle : ils peuvent manquer des défauts ou en signaler d'inexistants, gardez donc un relecteur humain."
         ]
       },

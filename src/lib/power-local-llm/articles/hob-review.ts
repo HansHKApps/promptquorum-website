@@ -165,6 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Memory and disk: the former hob.chat website (read 25 December 2026) asked for at least 8 GB of RAM and 10 to 25 GB of free space, or about 75 GB for the largest model.",
           "Connectors: the [connector documentation](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md) says MCP servers are not sandboxed; add only servers you trust.",
+          "Windows sandbox, as a user report: an [open issue](https://github.com/FrigadeHQ/wainscot/issues/25) says the Python code sandbox can keep administrator rights when the app itself is started as administrator; do not run it that way.",
           "Windows: the former website said the app was not yet signed with a Microsoft certificate, so Windows may warn on first launch.",
           "Known problems, as user reports: open issues describe [chat errors on Windows 11](https://github.com/FrigadeHQ/wainscot/issues/18) and [web search failing on Windows 11](https://github.com/FrigadeHQ/wainscot/issues/24).",
           "Alternatives: [Jan](/power-local-llm/jan-review) for a chat app with local models, [GPT4All](/power-local-llm/gpt4all-review) for chat over local documents, [LM Studio](/power-local-llm/lm-studio-review) to choose and serve models yourself."
@@ -602,6 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Speicher: Die frühere Website hob.chat (gelesen am 25. Dezember 2026) verlangte mindestens 8 GB RAM und 10 bis 25 GB freien Platz, für das größte Modell etwa 75 GB.",
           "Konnektoren: Laut [Konnektor-Dokumentation](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md) laufen MCP-Server ohne Sandbox; binden Sie nur vertrauenswürdige an.",
+          "Windows-Sandbox, laut Nutzerbericht: Ein [offenes Issue](https://github.com/FrigadeHQ/wainscot/issues/25) meldet, dass die Python-Sandbox Administratorrechte behalten kann, wenn die App selbst als Administrator gestartet wird; starten Sie sie nicht so.",
           "Windows: Laut früherer Website war die App noch nicht mit einem Microsoft-Zertifikat signiert, sodass Windows beim ersten Start warnen kann.",
           "Bekannte Probleme laut Nutzerberichten: Offene Issues melden [Chatfehler unter Windows 11](https://github.com/FrigadeHQ/wainscot/issues/18) und eine [ausfallende Websuche unter Windows 11](https://github.com/FrigadeHQ/wainscot/issues/24).",
           "Alternativen: [Jan](/de/power-local-llm/jan-review) als Chat-App mit lokalen Modellen, [GPT4All](/de/power-local-llm/gpt4all-review) für Chat mit lokalen Dokumenten, [LM Studio](/de/power-local-llm/lm-studio-review), um Modelle selbst zu wählen und bereitzustellen."
@@ -976,6 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Mémoire et disque : l’ancien site hob.chat (consulté le 25 décembre 2026) demandait au moins 8 Go de RAM et 10 à 25 Go libres, environ 75 Go pour le plus gros modèle.",
           "Connecteurs : la [documentation des connecteurs](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md) indique que les serveurs MCP ne sont pas isolés ; n’ajoutez que des serveurs fiables.",
+          "Bac à sable sous Windows, selon un utilisateur : un [ticket ouvert](https://github.com/FrigadeHQ/wainscot/issues/25) signale que le bac à sable Python peut conserver les droits d’administrateur quand l’application est elle-même lancée en administrateur ; ne la lancez pas ainsi.",
           "Windows : l’ancien site indiquait que l’application n’était pas encore signée avec un certificat Microsoft ; Windows peut donc avertir au premier lancement.",
           "Problèmes connus, signalés par des utilisateurs : des tickets ouverts décrivent des [erreurs de conversation sous Windows 11](https://github.com/FrigadeHQ/wainscot/issues/18) et une [recherche web en échec sous Windows 11](https://github.com/FrigadeHQ/wainscot/issues/24).",
           "Alternatives : [Jan](/fr/power-local-llm/jan-review) pour discuter avec des modèles locaux, [GPT4All](/fr/power-local-llm/gpt4all-review) pour vos documents locaux, [LM Studio](/fr/power-local-llm/lm-studio-review) pour choisir et servir les modèles."
@@ -1350,6 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Memoria y disco: la antigua web hob.chat (consultada el 25 de diciembre de 2026) pedía al menos 8 GB de RAM y 10 a 25 GB libres, unos 75 GB para el modelo mayor.",
           "Conectores: la [documentación de conectores](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md) dice que los servidores MCP no van en sandbox; añade solo los de confianza.",
+          "Sandbox en Windows, según un usuario: una [incidencia abierta](https://github.com/FrigadeHQ/wainscot/issues/25) dice que el sandbox de Python puede conservar permisos de administrador si la propia app se inicia como administrador; no la ejecutes así.",
           "Windows: la antigua web indicaba que la app aún no estaba firmada con un certificado de Microsoft, por lo que Windows puede avisar al abrirla.",
           "Problemas conocidos, según usuarios: hay incidencias abiertas sobre [errores de chat en Windows 11](https://github.com/FrigadeHQ/wainscot/issues/18) y [fallos de la búsqueda web en Windows 11](https://github.com/FrigadeHQ/wainscot/issues/24).",
           "Alternativas: [Jan](/es/power-local-llm/jan-review) para chatear con modelos locales, [GPT4All](/es/power-local-llm/gpt4all-review) para tus documentos, [LM Studio](/es/power-local-llm/lm-studio-review) para elegir y servir modelos tú mismo."
@@ -1724,6 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Memória e disco: o antigo site hob.chat (lido em 25 de dezembro de 2026) pedia ao menos 8 GB de RAM e 10 a 25 GB livres, cerca de 75 GB para o maior modelo.",
           "Conectores: a [documentação de conectores](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md) diz que servidores MCP não rodam em sandbox; adicione só os confiáveis.",
+          "Sandbox no Windows, segundo um usuário: uma [issue aberta](https://github.com/FrigadeHQ/wainscot/issues/25) diz que o sandbox de Python pode manter privilégios de administrador quando o próprio app é iniciado como administrador; não o execute assim.",
           "Windows: o antigo site dizia que o app ainda não era assinado com certificado da Microsoft, então o Windows pode avisar na primeira execução.",
           "Problemas conhecidos, relatados por usuários: há issues abertas sobre [erros de chat no Windows 11](https://github.com/FrigadeHQ/wainscot/issues/18) e [falha na busca web no Windows 11](https://github.com/FrigadeHQ/wainscot/issues/24).",
           "Alternativas: [Jan](/pt/power-local-llm/jan-review) para conversar com modelos locais, [GPT4All](/pt/power-local-llm/gpt4all-review) para seus documentos, [LM Studio](/pt/power-local-llm/lm-studio-review) para escolher e servir modelos você mesmo."
@@ -2098,6 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "メモリと空き容量：以前の hob.chat（2026年12月25日確認）は RAM 8 GB 以上、空き 10〜25 GB（最大モデルは約75 GB）を求めていました。",
           "コネクタ：[コネクタの説明](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md)にはMCPサーバーはサンドボックス化されないとあります。信頼できるものだけ追加してください。",
+          "Windowsのサンドボックス（ユーザー報告）：[未解決のIssue](https://github.com/FrigadeHQ/wainscot/issues/25)によると、アプリを管理者として起動すると、Pythonのサンドボックスが管理者権限を引き継ぐ場合があります。管理者として実行しないでください。",
           "Windows：以前のサイトはアプリが Microsoft の証明書で署名されていないとしていたため、初回起動時に警告が出る場合があります。",
           "利用者報告の既知の問題：[Windows 11での会話エラー](https://github.com/FrigadeHQ/wainscot/issues/18)と[ウェブ検索の失敗](https://github.com/FrigadeHQ/wainscot/issues/24)が未解決です。",
           "代替：ローカルモデルと会話するなら[Jan](/ja/power-local-llm/jan-review)、手元の文書なら[GPT4All](/ja/power-local-llm/gpt4all-review)、モデルを自分で選んで配信するなら[LM Studio](/ja/power-local-llm/lm-studio-review)。"
@@ -2472,6 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "内存与磁盘：原 hob.chat 网站（2026 年 12 月 25 日查阅）要求至少 8 GB 内存和 10 至 25 GB 可用空间，最大模型约需 75 GB。",
           "连接器：[连接器文档](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md)称MCP服务器没有沙箱隔离，只添加可信的服务器。",
+          "Windows 沙箱（用户反馈）：一个[未关闭的 issue](https://github.com/FrigadeHQ/wainscot/issues/25)称，若以管理员身份启动应用，Python 沙箱可能保留管理员权限；请不要以管理员身份运行。",
           "Windows：原网站称应用尚未用 Microsoft 证书签名，首次启动时 Windows 可能提示警告。",
           "用户报告的已知问题：有未关闭的Issue描述[Windows 11上的聊天错误](https://github.com/FrigadeHQ/wainscot/issues/18)和[网页搜索失败](https://github.com/FrigadeHQ/wainscot/issues/24)。",
           "替代方案：与本地模型聊天可看[Jan](/zh/power-local-llm/jan-review)，处理本地文档看[GPT4All](/zh/power-local-llm/gpt4all-review)，自行挑选和部署模型看[LM Studio](/zh/power-local-llm/lm-studio-review)。"
@@ -2846,6 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "الذاكرة والقرص: طلب موقع hob.chat السابق (قُرئ في 25 ديسمبر 2026) 8 غيغابايت RAM على الأقل و10 إلى 25 غيغابايت فارغة، ونحو 75 غيغابايت لأكبر نموذج.",
           "الموصلات: يقول [توثيق الموصلات](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md) إن خوادم MCP لا تعمل ضمن عزل، فأضف الموثوقة فقط.",
+          "عزل Windows (بلاغ من مستخدم): تقول [مشكلة مفتوحة](https://github.com/FrigadeHQ/wainscot/issues/25) إن صندوق Python المعزول قد يحتفظ بصلاحيات المسؤول إذا شُغّل التطبيق نفسه كمسؤول؛ فلا تشغّله بهذه الطريقة.",
           "Windows: ذكر الموقع السابق أن التطبيق لم يُوقَّع بعد بشهادة من Microsoft، وقد يحذّر Windows عند أول تشغيل.",
           "مشكلات معروفة وفق مستخدمين: مسائل مفتوحة تصف [أخطاء المحادثة على Windows 11](https://github.com/FrigadeHQ/wainscot/issues/18) و[تعطل البحث على الويب](https://github.com/FrigadeHQ/wainscot/issues/24).",
           "البدائل: [Jan](/ar/power-local-llm/jan-review) للمحادثة مع نماذج محلية، و[GPT4All](/ar/power-local-llm/gpt4all-review) لمستنداتك، و[LM Studio](/ar/power-local-llm/lm-studio-review) لاختيار النماذج وتقديمها بنفسك."
@@ -3220,6 +3228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "메모리와 디스크: 이전 hob.chat(2026년 12월 25일 확인)은 RAM 8GB 이상과 여유 10~25GB(가장 큰 모델은 약 75GB)를 요구했습니다.",
           "커넥터: [커넥터 문서](https://github.com/FrigadeHQ/wainscot/blob/main/docs/plugins/connectors.md)는 MCP 서버가 샌드박스 처리되지 않는다고 밝힙니다. 신뢰하는 서버만 추가하십시오.",
+          "Windows 샌드박스(사용자 보고): [열린 이슈](https://github.com/FrigadeHQ/wainscot/issues/25)에 따르면 앱을 관리자 권한으로 실행하면 Python 샌드박스가 관리자 권한을 유지할 수 있습니다. 관리자 권한으로 실행하지 마십시오.",
           "Windows: 이전 사이트는 앱이 아직 Microsoft 인증서로 서명되지 않았다고 했으므로 첫 실행 때 경고가 뜰 수 있습니다.",
           "사용자가 보고한 알려진 문제: [Windows 11의 대화 오류](https://github.com/FrigadeHQ/wainscot/issues/18)와 [웹 검색 실패](https://github.com/FrigadeHQ/wainscot/issues/24)가 열린 이슈로 있습니다.",
           "대안: 로컬 모델 대화는 [Jan](/ko/power-local-llm/jan-review), 내 문서 대화는 [GPT4All](/ko/power-local-llm/gpt4all-review), 모델을 직접 고르고 서비스하려면 [LM Studio](/ko/power-local-llm/lm-studio-review)."

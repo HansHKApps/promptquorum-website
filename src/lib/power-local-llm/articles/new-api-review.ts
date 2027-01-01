@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is v1.0.0 stable?",
-            "a": "The release note calls it the first formal release but says the project does not yet consider it bug-free. Back up the database before upgrading."
+            "a": "Not yet, per the project: the release note calls it the official release but says they are not calling v1.0.0 stable yet. Back up the database before upgrading."
           }
         ]
       },
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist v1.0.0 stabil?",
-            "a": "Die Release-Notes nennen sie die erste offizielle Version, sagen aber, das Projekt halte sie noch nicht für fehlerfrei. Sichern Sie vor dem Upgrade die Datenbank."
+            "a": "Laut Projekt noch nicht: Die Release-Notes nennen sie die offizielle Version, bezeichnen v1.0.0 aber ausdrücklich noch nicht als stabil. Sichern Sie vor dem Upgrade die Datenbank."
           }
         ]
       },
@@ -805,9 +805,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[LiteLLM im Test](/de/power-local-llm/litellm-review) — ein Gateway für viele Modell-APIs.",
-          "[Olla im Test](/de/power-local-llm/olla-review) — ein Proxy für eigene Modellserver.",
-          "[LLM Router im Test](/de/power-local-llm/llm-router-review) — ein selbst betriebenes Gateway.",
+          "[LiteLLM: Rezension](/de/power-local-llm/litellm-review) — ein Gateway für viele Modell-APIs.",
+          "[Olla: Rezension](/de/power-local-llm/olla-review) — ein Proxy für eigene Modellserver.",
+          "[LLM Router: Rezension](/de/power-local-llm/llm-router-review) — ein selbst betriebenes Gateway.",
           "[Verzeichnis lokaler KI-Software](/de/directory) — alle Werkzeuge für lokale KI."
         ]
       }
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Es estable la v1.0.0?",
-            "a": "La nota la presenta como la primera versión oficial, pero dice que el proyecto aún no la considera libre de errores. Haz copia de la base de datos antes de actualizar."
+            "a": "Todavía no, según el proyecto: la nota la presenta como la versión oficial, pero dice que aún no consideran estable la v1.0.0. Haz copia de la base de datos antes de actualizar."
           }
         ]
       },
@@ -1189,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "New API : avis, une passerelle avec clés, quotas et logs",
     "seoTitle": "New API : avis, une passerelle avec clés, quotas et logs",
-    "intro": "New API est une passerelle d'IA open source et auto-hébergée de QuantumNous : vos applications lui envoient leurs requêtes, qu'elle transmet aux fournisseurs ou aux serveurs de modèles locaux configurés. Cette analyse s'appuie sur le site officiel, la documentation, le dépôt, ses avis de sécurité et le suivi des tickets, consultés le 25 décembre 2026 .",
+    "intro": "New API est une passerelle d'IA open source et auto-hébergée de QuantumNous : vos applications lui envoient leurs requêtes, qu'elle transmet aux fournisseurs ou aux serveurs de modèles locaux configurés. Cette analyse s'appuie sur le site officiel, la documentation, le dépôt, ses avis de sécurité et le suivi des tickets, consultés le 25 décembre 2026.",
     "metaDescription": "New API réunit modèles cloud et locaux derrière une adresse, avec clés par utilisateur, quotas et journaux. Docker, v1.0.0 et sécurité.",
     "twitterDescription": "Avis New API : passerelle AGPL gratuite pour modèles cloud et locaux avec clés, quotas et journaux.",
     "audience": "Ceux qui veulent une seule adresse, avec clés et journaux d'usage, devant plusieurs fournisseurs d'IA et serveurs de modèles locaux.",
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "La v1.0.0 est-elle stable ?",
-            "a": "La note de version la présente comme la première version officielle mais indique que le projet ne la considère pas encore exempte de bogues. Sauvegardez la base avant la mise à jour."
+            "a": "Pas encore, selon le projet : la note la présente comme la version officielle, mais précise que la v1.0.0 n’est pas encore qualifiée de stable. Sauvegardez la base avant la mise à jour."
           }
         ]
       },
@@ -1882,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "v1.0.0 は安定版ですか？",
-            "a": "リリースノートは初の正式版としつつ、まだ不具合がない状態とは考えていないと述べています。更新前にデータベースをバックアップしてください。"
+            "a": "プロジェクトによると、まだです。リリースノートは正式版としていますが、v1.0.0 はまだ安定版とは呼ばないと述べています。更新前にデータベースをバックアップしてください。"
           }
         ]
       },
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "A v1.0.0 é estável?",
-            "a": "A nota a apresenta como a primeira versão oficial, mas diz que o projeto ainda não a considera livre de bugs. Faça backup do banco antes de atualizar."
+            "a": "Ainda não, segundo o projeto: a nota a apresenta como a versão oficial, mas diz que a v1.0.0 ainda não é considerada estável. Faça backup do banco antes de atualizar."
           }
         ]
       },
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل v1.0.0 مستقر؟",
-            "a": "تصفه ملاحظة الإصدار بأنه أول إصدار رسمي لكنها تقول إن المشروع لا يعدّه بعد خالياً من الأخطاء. خذ نسخة احتياطية من قاعدة البيانات قبل الترقية."
+            "a": "ليس بعد وفق المشروع: تصفه ملاحظة الإصدار بأنه الإصدار الرسمي، لكنها تقول إنهم لا يعدّون v1.0.0 مستقراً بعد. خذ نسخة احتياطية من قاعدة البيانات قبل الترقية."
           }
         ]
       },
@@ -2983,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "v1.0.0 稳定吗？",
-            "a": "发布说明称其为首个正式版，但表示项目并不认为它已没有缺陷。升级前请备份数据库。"
+            "a": "据项目方称，还不是。发布说明称其为正式版，但明确表示 v1.0.0 目前还不是稳定版。升级前请备份数据库。"
           }
         ]
       },
@@ -3024,7 +3024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "New API 리뷰: 키·할당량·로그를 갖춘 게이트웨이",
     "seoTitle": "New API 리뷰: 키·할당량·로그를 갖춘 게이트웨이",
-    "intro": "New API는 QuantumNous가 만드는 오픈 소스 자체 호스팅 AI 게이트웨이입니다. 앱이 요청을 보내면 설정해 둔 제공업체나 로컬 모델 서버로 전달합니다.",
+    "intro": "New API는 QuantumNous가 만드는 오픈 소스 자체 호스팅 AI 게이트웨이입니다. 앱이 요청을 보내면 설정해 둔 제공업체나 로컬 모델 서버로 전달합니다. 이 리뷰는 2026년 12월 25일에 읽은 공식 웹사이트, 문서, 저장소, 보안 권고와 이슈 트래커를 바탕으로 합니다.",
     "metaDescription": "New API는 클라우드와 로컬 모델을 주소 하나로 묶고 사용자별 키, 할당량, 사용 로그를 제공합니다. Docker 설치, v1.0.0, 보안.",
     "twitterDescription": "New API 리뷰: 키, 할당량, 로그를 갖춘 무료 AGPL 게이트웨이.",
     "audience": "여러 AI 제공업체와 로컬 모델 서버 앞에 키와 사용 로그를 갖춘 하나의 주소를 두려는 분.",
@@ -3350,7 +3350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "v1.0.0은 안정 버전인가요?",
-            "a": "릴리스 노트는 첫 정식판이라 하면서도 아직 버그가 없다고 보지 않는다고 밝힙니다. 업그레이드 전에 데이터베이스를 백업하세요."
+            "a": "프로젝트에 따르면 아직 아닙니다. 릴리스 노트는 정식판이라 하면서도 v1.0.0을 아직 안정 버전이라고 부르지 않는다고 밝힙니다. 업그레이드 전에 데이터베이스를 백업하세요."
           }
         ]
       },

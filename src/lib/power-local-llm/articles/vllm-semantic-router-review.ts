@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Needs Docker or Podman and Python 3.10 or newer on Linux, macOS or WSL2.",
           "On a CPU the default decision model needs about 12 GiB of memory for the router.",
-          "Latest release found: 0.5.0 of 2 December 2026."
+          "Latest release: 0.5.0 of 2 December 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Benötigt Docker oder Podman und Python 3.10 oder neuer unter Linux, macOS oder WSL2.",
           "Auf der CPU braucht der Router mit dem Standardmodell etwa 12 GiB Arbeitsspeicher.",
-          "Neueste gefundene Version: 0.5.0 vom 2. Dezember 2026."
+          "Neueste Version: 0.5.0 vom 2. Dezember 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -769,9 +769,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[LiteLLM im Test](/de/power-local-llm/litellm-review) — Gateway zu vielen Modell-APIs",
-          "[LLM Router im Test](/de/power-local-llm/llm-router-review) — ein Endpunkt für Ollama, vLLM und Cloud",
-          "[Olla im Test](/de/power-local-llm/olla-review) — Lastverteilung für lokale Modellserver",
+          "[LiteLLM: Rezension](/de/power-local-llm/litellm-review) — Gateway zu vielen Modell-APIs",
+          "[LLM Router: Rezension](/de/power-local-llm/llm-router-review) — ein Endpunkt für Ollama, vLLM und Cloud",
+          "[Olla: Rezension](/de/power-local-llm/olla-review) — Lastverteilung für lokale Modellserver",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Werkzeuge für lokale KI"
         ]
       }
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Il faut Docker ou Podman et Python 3.10 ou plus sous Linux, macOS ou WSL2.",
           "Sur CPU, le modèle de décision par défaut demande environ 12 Gio de mémoire pour le routeur.",
-          "Dernière version trouvée : 0.5.0 du 2 décembre 2026."
+          "Dernière version : 0.5.0 du 2 décembre 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1161,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Requiere Docker o Podman y Python 3.10 o superior en Linux, macOS o WSL2.",
           "En CPU, el modelo de decisión por defecto necesita unos 12 GiB de memoria para el router.",
-          "Última versión encontrada: 0.5.0, del 2 de diciembre de 2026."
+          "Última versión: 0.5.0, del 2 de diciembre de 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1510,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Exige Docker ou Podman e Python 3.10 ou mais recente em Linux, macOS ou WSL2.",
           "Em CPU, o modelo de decisão padrão pede cerca de 12 GiB de memória para o roteador.",
-          "Versão mais recente encontrada: 0.5.0, de 2 de dezembro de 2026."
+          "Versão mais recente: 0.5.0, de 2 de dezembro de 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1859,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Linux、macOS、WSL2で、DockerかPodmanとPython 3.10以上が必要です。",
           "CPUで既定の判定モデルを使う場合、ルーターに約12GiBのメモリが必要です。",
-          "確認できた最新版は2026年12月2日の0.5.0です。"
+          "最新版は2026年12月2日の0.5.0です。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "需要在 Linux、macOS 或 WSL2 上安装 Docker 或 Podman，以及 Python 3.10 以上。",
           "在 CPU 上使用默认决策模型时，路由器约需 12 GiB 内存。",
-          "查到的最新版本是 2026年12月2日的 0.5.0。"
+          "最新版本是 2026年12月2日的 0.5.0。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2557,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "يحتاج إلى Docker أو Podman وPython 3.10 أو أحدث على Linux أو macOS أو WSL2.",
           "على المعالج يحتاج الموجّه مع نموذج القرار الافتراضي إلى نحو 12 GiB من الذاكرة.",
-          "أحدث إصدار وُجد: 0.5.0 بتاريخ 2 ديسمبر 2026."
+          "أحدث إصدار: 0.5.0 بتاريخ 2 ديسمبر 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -2906,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Linux, macOS, WSL2에서 Docker 또는 Podman과 Python 3.10 이상이 필요합니다.",
           "CPU에서 기본 판단 모델을 쓰면 라우터에 약 12GiB 메모리가 필요합니다.",
-          "확인한 최신 버전은 2026년 12월 2일의 0.5.0입니다."
+          "최신 버전은 2026년 12월 2일의 0.5.0입니다."
         ],
         "updatedDate": "2026-12"
       }
