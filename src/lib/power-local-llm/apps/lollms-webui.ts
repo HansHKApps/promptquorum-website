@@ -6,7 +6,7 @@
 // completely replaced"; lollms.com links to that repo. The old WebUI alone would fail the freshness gate (latest feature commit 2026-09-04; a 2026-09-29
 // commit only edits an author header; last release v14, 2024-11-11), so the tile follows the successor. Slug kept as lollms-webui (name people search).
 // HQ: no flag. lollms.com shows no privacy policy, impressum or company address (author "ParisNeo" only).
-// Last upstream update: 2026-12-24 (commit 5866cbe8a on main; latest release v2.3.1 on 2026-11-23) -> NOT stale.
+// Last upstream update: 2026-12-31 (commit on main, commits feed read 2027-01-01; latest release v2.3.1 on 2026-11-23) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   compare: { multiUser: true, ollama: true, customEndpoint: true, fileChat: true, mcp: true }, // README + help pages + OpenAI binding description, 2026-12-25; dockerDeploy not set (no Dockerfile found)
   verdict: 'Best for self-hosters who want one configurable multi-user chat server and will change the default network and key settings; limited by script-based setup, open security reports and no published hardware figures. The older Lollms WebUI has advisories with no listed patched version.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/ParisNeo/lollms/commits/main',
   pqReview: { date: '2026-12-25', version: '2.3.1', versionSourceUrl: 'https://github.com/ParisNeo/lollms/releases/tag/v2.3.1' },
   tagline: {

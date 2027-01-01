@@ -53,7 +53,7 @@ export const app: ToolRecord = {
   },
   compare: { codeExecution: true, },
   verdict: 'Best for SRE teams that want an open incident investigator across many data sources; test local models carefully, since the project calls Ollama support experimental.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/HolmesGPT/holmesgpt/commits/master',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-28',
+  lastUpstreamUpdateSource: 'https://github.com/HolmesGPT/holmesgpt/releases',
 }
