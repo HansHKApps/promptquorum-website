@@ -13,7 +13,8 @@
 // section renderer for this one slug) is a deliberately separate follow-up
 // step — this file only builds the UI in isolation.
 
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
+import { RenderNow } from './renderNow'
 import type { Language } from '@/lib/blog/blogContent'
 import type { ToolRecord } from '@/lib/power-local-llm/apps/types'
 import { McpConnectPanel } from './McpConnectPanel'
@@ -69,7 +70,12 @@ function filtersFromUrl(): FilterState {
 // page-redesign-v2.md §4 step 3: "24 cards, then 'Show 24 more · N remaining'"
 const PAGE_SIZE = 24
 
+const CLIENT_NOW = Date.now()
+const subscribeNever = () => () => {}
+
 interface Props {
+  /** Build time of the page, see renderNow.ts. */
+  renderedAt: number
   apps: ToolRecord[]
   lang: Language
   /** Resolved server-side via directory-i18n.ts's `resolveAll(lang)` (see page-helpers.tsx) —
@@ -77,7 +83,9 @@ interface Props {
   ui: DirUi
 }
 
-export function DirectoryClient({ apps, lang, ui }: Props) {
+export function DirectoryClient({ apps, lang, ui, renderedAt }: Props) {
+  // Server and hydration use the build time, the browser then moves to its own time (see renderNow.ts).
+  const now = useSyncExternalStore(subscribeNever, () => CLIENT_NOW, () => renderedAt)
   const MACHINE_LABEL = useMemo(() => machineLabelsFromUi(ui), [ui])
   const DEVICE_CATEGORY_LABEL = useMemo(() => deviceCategoryLabelsFromUi(ui), [ui])
   const [search, setSearch] = useState('')
@@ -264,302 +272,304 @@ export function DirectoryClient({ apps, lang, ui }: Props) {
   const remaining = sorted.length - shown
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-      {lang === 'en' && <McpConnectPanel />}
-      <section id="directory-goal" aria-labelledby="directory-goal-title" className="mb-12 scroll-mt-24">
-        <DirSectionHeading index={1} tone="azure" id="directory-goal-title" intro={t('secGoalIntro', ui)}>
-          {t('secGoalTitle', ui)}
-        </DirSectionHeading>
-        <div id="directory-toolbar" className="space-y-4 scroll-mt-24">
-          <WantChips counts={wantCounts} selected={want} onSelect={handleWant} ui={ui} />
-          {want && (
-            <SubcategoryChips
-              counts={countsByGroup.category.filter((c) => c.count > 0 || filters.category.has(c.value))}
-              selected={filters.category}
-              onToggle={(value) => toggleFilter('category', value)}
-              onClear={clearCategoryFilters}
-              lang={lang}
-              ui={ui}
-            />
-          )}
-        </div>
-      </section>
-
-      <CloudAlternativeLookup
-        apps={apps}
-        lang={lang}
-        ui={ui}
-        onOpenTool={setOpenSlug}
-        onBrowseApps={handleWant}
-      />
-
-      <div id="directory-all" className="scroll-mt-24">
-        <DirSectionHeading index={3} tone="indigo" intro={t('secAllIntro', ui)}>
-          {t('secAllTitle', ui)}
-        </DirSectionHeading>
-        <div className="mb-4">
-          <StatsBar total={apps.length} visible={sorted.length} byLocality={localityCounts} lang={lang} onShowAll={fitMyMachine ? () => { setFitMyMachine(false); resetPaging() } : undefined} />
-        </div>
-      </div>
-
-      {/* Sticky top filter bar — replaces the old left sidebar (audit item
-          #2). Collapsible panel + active-filter chips underneath. */}
-      <div className="sticky top-0 z-10 bg-white/95 backdrop-blur -mx-4 sm:-mx-6 px-4 sm:px-6 py-3 border-b border-hub-violet-edge">
-        <div className="flex flex-col min-[560px]:flex-row min-[560px]:flex-wrap gap-3">
-          <button
-            type="button"
-            onClick={() => setFiltersOpen((o) => !o)}
-            aria-expanded={filtersOpen}
-            aria-controls="local-ai-filter-panel"
-            className={cn(
-              'inline-flex items-center gap-1.5 rounded-[10px] border px-3 py-2 text-sm font-medium shrink-0',
-              filtersOpen ? 'bg-hub-violet text-white border-hub-violet' : 'bg-white text-text-primary border-hub-violet-edge hover:bg-hub-violet-tint'
-            )}
-          >
-            {t('filtersButton', ui)} {hasActiveFilters && !filtersOpen && <span className="text-xs">●</span>}
-          </button>
-
-          <div className="relative flex-1 min-w-[200px]">
-            <SearchIcon className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-text-secondary/60" />
-            <input
-              type="text"
-              aria-label={t('searchAriaLabel', ui)}
-              value={search}
-              onChange={(e) => handleSearch(e.target.value)}
-              placeholder={t('searchPlaceholder', ui)}
-              className="w-full rounded-[10px] border border-hub-violet-edge bg-white pl-9 pr-9 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30"
-            />
-            {search && (
-              <button
-                type="button"
-                onClick={() => handleSearch('')}
-                aria-label={t('clearSearchAriaLabel', ui)}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-text-secondary/60 hover:text-text-secondary"
-              >
-                <CloseIcon className="h-3.5 w-3.5" />
-              </button>
+    <RenderNow.Provider value={now}>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+        {lang === 'en' && <McpConnectPanel />}
+        <section id="directory-goal" aria-labelledby="directory-goal-title" className="mb-12 scroll-mt-24">
+          <DirSectionHeading index={1} tone="azure" id="directory-goal-title" intro={t('secGoalIntro', ui)}>
+            {t('secGoalTitle', ui)}
+          </DirSectionHeading>
+          <div id="directory-toolbar" className="space-y-4 scroll-mt-24">
+            <WantChips counts={wantCounts} selected={want} onSelect={handleWant} ui={ui} />
+            {want && (
+              <SubcategoryChips
+                counts={countsByGroup.category.filter((c) => c.count > 0 || filters.category.has(c.value))}
+                selected={filters.category}
+                onToggle={(value) => toggleFilter('category', value)}
+                onClear={clearCategoryFilters}
+                lang={lang}
+                ui={ui}
+              />
             )}
           </div>
+        </section>
 
-          <button
-            type="button"
-            onClick={() => setMobileOptionsOpen((o) => !o)}
-            aria-expanded={mobileOptionsOpen}
-            aria-controls="local-ai-mobile-options"
-            className="min-[560px]:hidden inline-flex items-center justify-between gap-1.5 rounded-[10px] border border-hub-violet-edge bg-white px-3 py-2 text-sm font-medium text-text-primary hover:bg-hub-violet-tint"
-          >
-            {t('moreOptionsButton', ui)}
-            <ChevronRightIcon className={cn('h-4 w-4 shrink-0 transition-transform', mobileOptionsOpen && 'rotate-90')} />
-          </button>
+        <CloudAlternativeLookup
+          apps={apps}
+          lang={lang}
+          ui={ui}
+          onOpenTool={setOpenSlug}
+          onBrowseApps={handleWant}
+        />
 
-          <div
-            id="local-ai-mobile-options"
-            className={cn(
-              mobileOptionsOpen ? 'flex' : 'hidden',
-              'flex-col gap-3 w-full min-[560px]:contents'
-            )}
-          >
-          <label className="flex items-center gap-2 text-sm">
-            <span className="text-text-secondary shrink-0">{t('deviceCategoryLabel', ui)}</span>
-            <div className="inline-flex rounded-[10px] border border-hub-violet-edge overflow-hidden shrink-0" role="group" aria-label={t('deviceCategoryLabel', ui)}>
-              {(['desktop', 'mobile'] as MachineCategory[]).map((cat) => (
-                <button
-                  key={cat}
-                  type="button"
-                  onClick={() => handleDeviceCategoryChange(cat)}
-                  aria-pressed={deviceCategory === cat}
-                  className={cn(
-                    'px-3 py-2 text-sm font-medium',
-                    cat === 'mobile' && 'border-s border-hub-violet-edge',
-                    deviceCategory === cat ? 'bg-hub-violet text-white' : 'bg-white text-text-secondary hover:bg-hub-violet-tint'
-                  )}
-                >
-                  {DEVICE_CATEGORY_LABEL[cat]}
-                </button>
-              ))}
-            </div>
-          </label>
+        <div id="directory-all" className="scroll-mt-24">
+          <DirSectionHeading index={3} tone="indigo" intro={t('secAllIntro', ui)}>
+            {t('secAllTitle', ui)}
+          </DirSectionHeading>
+          <div className="mb-4">
+            <StatsBar total={apps.length} visible={sorted.length} byLocality={localityCounts} lang={lang} onShowAll={fitMyMachine ? () => { setFitMyMachine(false); resetPaging() } : undefined} />
+          </div>
+        </div>
 
-          <label className="flex items-center gap-2 text-sm">
-            <span className="text-text-secondary shrink-0">
-              {t(deviceCategory === 'mobile' ? 'myPhoneLabel' : 'myMachineLabel', ui)}
-            </span>
-            <select
-              value={machine}
-              onChange={(e) => handleMachineChange(e.target.value as MachineType)}
-              className="rounded-[10px] border border-hub-violet-edge bg-white px-2.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30"
+        {/* Sticky top filter bar — replaces the old left sidebar (audit item
+            #2). Collapsible panel + active-filter chips underneath. */}
+        <div className="sticky top-0 z-10 bg-white/95 backdrop-blur -mx-4 sm:-mx-6 px-4 sm:px-6 py-3 border-b border-hub-violet-edge">
+          <div className="flex flex-col min-[560px]:flex-row min-[560px]:flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => setFiltersOpen((o) => !o)}
+              aria-expanded={filtersOpen}
+              aria-controls="local-ai-filter-panel"
+              className={cn(
+                'inline-flex items-center gap-1.5 rounded-[10px] border px-3 py-2 text-sm font-medium shrink-0',
+                filtersOpen ? 'bg-hub-violet text-white border-hub-violet' : 'bg-white text-text-primary border-hub-violet-edge hover:bg-hub-violet-tint'
+              )}
             >
-              {(deviceCategory === 'mobile' ? MOBILE_MACHINES : DESKTOP_MACHINES).map((m) => (
-                <option key={m} value={m}>{MACHINE_LABEL[m]}</option>
-              ))}
-            </select>
-          </label>
+              {t('filtersButton', ui)} {hasActiveFilters && !filtersOpen && <span className="text-xs">●</span>}
+            </button>
 
-          <label className="flex items-center gap-2 text-sm text-text-secondary cursor-pointer">
-            <input
-              type="checkbox"
-              checked={fitMyMachine}
-              onChange={(e) => { setFitMyMachine(e.target.checked); resetPaging() }}
-              className="h-4 w-4 accent-primary"
-            />
-            {t('fitMyMachineLabel', ui)}
-          </label>
+            <div className="relative flex-1 min-w-[200px]">
+              <SearchIcon className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-text-secondary/60" />
+              <input
+                type="text"
+                aria-label={t('searchAriaLabel', ui)}
+                value={search}
+                onChange={(e) => handleSearch(e.target.value)}
+                placeholder={t('searchPlaceholder', ui)}
+                className="w-full rounded-[10px] border border-hub-violet-edge bg-white pl-9 pr-9 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30"
+              />
+              {search && (
+                <button
+                  type="button"
+                  onClick={() => handleSearch('')}
+                  aria-label={t('clearSearchAriaLabel', ui)}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-text-secondary/60 hover:text-text-secondary"
+                >
+                  <CloseIcon className="h-3.5 w-3.5" />
+                </button>
+              )}
+            </div>
 
-          <HardwareProfileWidget
-            // Remount when the saved setup or desktop/mobile changes, so its inputs start from those values.
-            key={`${machineCategory(machine)}:${JSON.stringify(profile)}`}
-            machine={machine}
-            profile={profile}
-            onProfileChange={setProfile}
-            ui={ui}
-            expanded={hwWidgetExpanded}
-            onExpandedChange={setHwWidgetExpanded}
-          />
+            <button
+              type="button"
+              onClick={() => setMobileOptionsOpen((o) => !o)}
+              aria-expanded={mobileOptionsOpen}
+              aria-controls="local-ai-mobile-options"
+              className="min-[560px]:hidden inline-flex items-center justify-between gap-1.5 rounded-[10px] border border-hub-violet-edge bg-white px-3 py-2 text-sm font-medium text-text-primary hover:bg-hub-violet-tint"
+            >
+              {t('moreOptionsButton', ui)}
+              <ChevronRightIcon className={cn('h-4 w-4 shrink-0 transition-transform', mobileOptionsOpen && 'rotate-90')} />
+            </button>
 
-          {view === 'cards' && (
+            <div
+              id="local-ai-mobile-options"
+              className={cn(
+                mobileOptionsOpen ? 'flex' : 'hidden',
+                'flex-col gap-3 w-full min-[560px]:contents'
+              )}
+            >
             <label className="flex items-center gap-2 text-sm">
-              <span className="text-text-secondary shrink-0">{t('sortLabel', ui)}</span>
+              <span className="text-text-secondary shrink-0">{t('deviceCategoryLabel', ui)}</span>
+              <div className="inline-flex rounded-[10px] border border-hub-violet-edge overflow-hidden shrink-0" role="group" aria-label={t('deviceCategoryLabel', ui)}>
+                {(['desktop', 'mobile'] as MachineCategory[]).map((cat) => (
+                  <button
+                    key={cat}
+                    type="button"
+                    onClick={() => handleDeviceCategoryChange(cat)}
+                    aria-pressed={deviceCategory === cat}
+                    className={cn(
+                      'px-3 py-2 text-sm font-medium',
+                      cat === 'mobile' && 'border-s border-hub-violet-edge',
+                      deviceCategory === cat ? 'bg-hub-violet text-white' : 'bg-white text-text-secondary hover:bg-hub-violet-tint'
+                    )}
+                  >
+                    {DEVICE_CATEGORY_LABEL[cat]}
+                  </button>
+                ))}
+              </div>
+            </label>
+
+            <label className="flex items-center gap-2 text-sm">
+              <span className="text-text-secondary shrink-0">
+                {t(deviceCategory === 'mobile' ? 'myPhoneLabel' : 'myMachineLabel', ui)}
+              </span>
               <select
-                value={sortKey}
-                onChange={(e) => handleSort(e.target.value as SortKey)}
+                value={machine}
+                onChange={(e) => handleMachineChange(e.target.value as MachineType)}
                 className="rounded-[10px] border border-hub-violet-edge bg-white px-2.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30"
               >
-                <option value="category">{t('groupCategory', ui)}</option>
-                <option value="stars">{t('colStars', ui)}</option>
-                <option value="name">{t('sortName', ui)}</option>
-                <option value="added">{t('sortAdded', ui)}</option>
-                <option value="ram">{t('sortRam', ui)}</option>
-                <option value="status">{t('colStatus', ui)}</option>
+                {(deviceCategory === 'mobile' ? MOBILE_MACHINES : DESKTOP_MACHINES).map((m) => (
+                  <option key={m} value={m}>{MACHINE_LABEL[m]}</option>
+                ))}
               </select>
-              <button
-                type="button"
-                onClick={() => setSortDir((d) => (d === 'asc' ? 'desc' : 'asc'))}
-                className="text-text-secondary hover:text-primary"
-                aria-label={t('toggleSortDirAriaLabel', ui)}
-              >
-                {sortDir === 'asc' ? '↑' : '↓'}
-              </button>
             </label>
-          )}
 
-          <div className="inline-flex rounded-[10px] border border-hub-violet-edge overflow-hidden shrink-0" role="group" aria-label={t('viewModeAriaLabel', ui)}>
-            <button
-              type="button"
-              onClick={() => setView('cards')}
-              aria-pressed={view === 'cards'}
-              className={cn('flex items-center gap-1.5 px-3 py-2 text-sm font-medium', view === 'cards' ? 'bg-hub-violet text-white' : 'bg-white text-text-secondary hover:bg-hub-violet-tint')}
-            >
-              <GridIcon className="h-4 w-4" />
-              {t('viewCards', ui)}
-            </button>
-            <button
-              type="button"
-              onClick={() => setView('table')}
-              aria-pressed={view === 'table'}
-              className={cn('flex items-center gap-1.5 px-3 py-2 text-sm font-medium border-s border-hub-violet-edge', view === 'table' ? 'bg-hub-violet text-white' : 'bg-white text-text-secondary hover:bg-hub-violet-tint')}
-            >
-              <TableIcon className="h-4 w-4" />
-              {t('viewTable', ui)}
-            </button>
-          </div>
+            <label className="flex items-center gap-2 text-sm text-text-secondary cursor-pointer">
+              <input
+                type="checkbox"
+                checked={fitMyMachine}
+                onChange={(e) => { setFitMyMachine(e.target.checked); resetPaging() }}
+                className="h-4 w-4 accent-primary"
+              />
+              {t('fitMyMachineLabel', ui)}
+            </label>
 
-          <span className="hidden md:flex items-center text-sm text-text-secondary shrink-0">
-            {t('appsCountTemplate', ui, { visible: sorted.length, total: apps.length })}
-          </span>
-          </div>
-        </div>
-
-        <FilterBar
-          open={filtersOpen}
-          countsByGroup={countsByGroup}
-          filters={filters}
-          onToggle={toggleFilter}
-          onClearAll={clearAllFilters}
-          hasActiveFilters={hasActiveFilters}
-          lang={lang}
-          ui={ui}
-        />
-
-        <ActiveFilterChips
-          want={want}
-          filters={filters}
-          onClearWant={() => handleWant(null)}
-          onClearFilter={clearOneFilter}
-          lang={lang}
-          ui={ui}
-        />
-      </div>
-
-      <div className="mt-5">
-        {view === 'cards' && (
-          <>
-            {sorted.length === 0 ? (
-              <p className="text-sm text-text-secondary italic py-10 text-center">{t('noToolsMatch', ui)}</p>
-            ) : (
-              <>
-                {/* Breakpoints match page-redesign-v2.md §2 exactly (1180/860/560px),
-                    not Tailwind's default scale (1024/768/640) — arbitrary
-                    min-width variants so 4/3/2/1 columns land at the audited
-                    widths instead of a close-but-different default. */}
-                <div className="grid grid-cols-1 min-[560px]:grid-cols-2 min-[860px]:grid-cols-3 min-[1180px]:grid-cols-4 gap-4">
-                  {visibleRows.map((app) => (
-                    <ToolCard
-                      key={app.slug}
-                      app={app}
-                      lang={lang}
-                      machine={machine}
-                      profile={profile}
-                      onOpen={setOpenSlug}
-                      onRequestHardware={requestHardwareProfile}
-                    />
-                  ))}
-                </div>
-                {remaining > 0 && (
-                  <div className="flex justify-center mt-6">
-                    <button
-                      type="button"
-                      onClick={() => setShown((s) => s + PAGE_SIZE)}
-                      className="rounded-[10px] border border-hub-violet-edge bg-white px-5 py-2.5 text-sm font-medium text-text-primary hover:bg-hub-violet-tint"
-                    >
-                      {t('showMoreTemplate', ui, { n: Math.min(PAGE_SIZE, remaining), remaining })}
-                    </button>
-                  </div>
-                )}
-              </>
-            )}
-          </>
-        )}
-
-        {view === 'table' && (
-          sorted.length === 0 ? (
-            <p className="text-sm text-text-secondary italic py-10 text-center">{t('noToolsMatch', ui)}</p>
-          ) : (
-            <ToolTable
-              apps={visibleRows}
-              lang={lang}
+            <HardwareProfileWidget
+              // Remount when the saved setup or desktop/mobile changes, so its inputs start from those values.
+              key={`${machineCategory(machine)}:${JSON.stringify(profile)}`}
               machine={machine}
               profile={profile}
-              sortKey={sortKey}
-              sortDir={sortDir}
-              onSort={handleSort}
-              onOpen={setOpenSlug}
-              onRequestHardware={requestHardwareProfile}
+              onProfileChange={setProfile}
+              ui={ui}
+              expanded={hwWidgetExpanded}
+              onExpandedChange={setHwWidgetExpanded}
             />
-          )
-        )}
-      </div>
 
-      <ToolDrawer
-        app={openTool}
-        allApps={apps}
-        lang={lang}
-        ui={ui}
-        machine={machine}
-        profile={profile}
-        onClose={() => setOpenSlug(null)}
-        onOpenSlug={setOpenSlug}
-        onRequestHardware={requestHardwareProfile}
-      />
-    </div>
+            {view === 'cards' && (
+              <label className="flex items-center gap-2 text-sm">
+                <span className="text-text-secondary shrink-0">{t('sortLabel', ui)}</span>
+                <select
+                  value={sortKey}
+                  onChange={(e) => handleSort(e.target.value as SortKey)}
+                  className="rounded-[10px] border border-hub-violet-edge bg-white px-2.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30"
+                >
+                  <option value="category">{t('groupCategory', ui)}</option>
+                  <option value="stars">{t('colStars', ui)}</option>
+                  <option value="name">{t('sortName', ui)}</option>
+                  <option value="added">{t('sortAdded', ui)}</option>
+                  <option value="ram">{t('sortRam', ui)}</option>
+                  <option value="status">{t('colStatus', ui)}</option>
+                </select>
+                <button
+                  type="button"
+                  onClick={() => setSortDir((d) => (d === 'asc' ? 'desc' : 'asc'))}
+                  className="text-text-secondary hover:text-primary"
+                  aria-label={t('toggleSortDirAriaLabel', ui)}
+                >
+                  {sortDir === 'asc' ? '↑' : '↓'}
+                </button>
+              </label>
+            )}
+
+            <div className="inline-flex rounded-[10px] border border-hub-violet-edge overflow-hidden shrink-0" role="group" aria-label={t('viewModeAriaLabel', ui)}>
+              <button
+                type="button"
+                onClick={() => setView('cards')}
+                aria-pressed={view === 'cards'}
+                className={cn('flex items-center gap-1.5 px-3 py-2 text-sm font-medium', view === 'cards' ? 'bg-hub-violet text-white' : 'bg-white text-text-secondary hover:bg-hub-violet-tint')}
+              >
+                <GridIcon className="h-4 w-4" />
+                {t('viewCards', ui)}
+              </button>
+              <button
+                type="button"
+                onClick={() => setView('table')}
+                aria-pressed={view === 'table'}
+                className={cn('flex items-center gap-1.5 px-3 py-2 text-sm font-medium border-s border-hub-violet-edge', view === 'table' ? 'bg-hub-violet text-white' : 'bg-white text-text-secondary hover:bg-hub-violet-tint')}
+              >
+                <TableIcon className="h-4 w-4" />
+                {t('viewTable', ui)}
+              </button>
+            </div>
+
+            <span className="hidden md:flex items-center text-sm text-text-secondary shrink-0">
+              {t('appsCountTemplate', ui, { visible: sorted.length, total: apps.length })}
+            </span>
+            </div>
+          </div>
+
+          <FilterBar
+            open={filtersOpen}
+            countsByGroup={countsByGroup}
+            filters={filters}
+            onToggle={toggleFilter}
+            onClearAll={clearAllFilters}
+            hasActiveFilters={hasActiveFilters}
+            lang={lang}
+            ui={ui}
+          />
+
+          <ActiveFilterChips
+            want={want}
+            filters={filters}
+            onClearWant={() => handleWant(null)}
+            onClearFilter={clearOneFilter}
+            lang={lang}
+            ui={ui}
+          />
+        </div>
+
+        <div className="mt-5">
+          {view === 'cards' && (
+            <>
+              {sorted.length === 0 ? (
+                <p className="text-sm text-text-secondary italic py-10 text-center">{t('noToolsMatch', ui)}</p>
+              ) : (
+                <>
+                  {/* Breakpoints match page-redesign-v2.md §2 exactly (1180/860/560px),
+                      not Tailwind's default scale (1024/768/640) — arbitrary
+                      min-width variants so 4/3/2/1 columns land at the audited
+                      widths instead of a close-but-different default. */}
+                  <div className="grid grid-cols-1 min-[560px]:grid-cols-2 min-[860px]:grid-cols-3 min-[1180px]:grid-cols-4 gap-4">
+                    {visibleRows.map((app) => (
+                      <ToolCard
+                        key={app.slug}
+                        app={app}
+                        lang={lang}
+                        machine={machine}
+                        profile={profile}
+                        onOpen={setOpenSlug}
+                        onRequestHardware={requestHardwareProfile}
+                      />
+                    ))}
+                  </div>
+                  {remaining > 0 && (
+                    <div className="flex justify-center mt-6">
+                      <button
+                        type="button"
+                        onClick={() => setShown((s) => s + PAGE_SIZE)}
+                        className="rounded-[10px] border border-hub-violet-edge bg-white px-5 py-2.5 text-sm font-medium text-text-primary hover:bg-hub-violet-tint"
+                      >
+                        {t('showMoreTemplate', ui, { n: Math.min(PAGE_SIZE, remaining), remaining })}
+                      </button>
+                    </div>
+                  )}
+                </>
+              )}
+            </>
+          )}
+
+          {view === 'table' && (
+            sorted.length === 0 ? (
+              <p className="text-sm text-text-secondary italic py-10 text-center">{t('noToolsMatch', ui)}</p>
+            ) : (
+              <ToolTable
+                apps={visibleRows}
+                lang={lang}
+                machine={machine}
+                profile={profile}
+                sortKey={sortKey}
+                sortDir={sortDir}
+                onSort={handleSort}
+                onOpen={setOpenSlug}
+                onRequestHardware={requestHardwareProfile}
+              />
+            )
+          )}
+        </div>
+
+        <ToolDrawer
+          app={openTool}
+          allApps={apps}
+          lang={lang}
+          ui={ui}
+          machine={machine}
+          profile={profile}
+          onClose={() => setOpenSlug(null)}
+          onOpenSlug={setOpenSlug}
+          onRequestHardware={requestHardwareProfile}
+        />
+      </div>
+    </RenderNow.Provider>
   )
 }

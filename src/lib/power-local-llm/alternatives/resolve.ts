@@ -17,8 +17,8 @@ const TIER_RANK: Record<MatchTier, number> = { closest: 0, similar: 1, partial: 
  * The full list for one cloud app: hand-compared matches first (closest to partial), then every other app the
  * list rule selects (fully local before hybrid, then by stars, then name). Only recommendable apps are returned.
  */
-export function resolveMatches(cloudApp: CloudApp, tools: readonly ToolRecord[]): ResolvedMatch[] {
-  const eligible = new Map(tools.filter((t) => isRecommendable(t)).map((t) => [t.slug, t]))
+export function resolveMatches(cloudApp: CloudApp, tools: readonly ToolRecord[], now?: number): ResolvedMatch[] {
+  const eligible = new Map(tools.filter((t) => isRecommendable(t, now)).map((t) => [t.slug, t]))
 
   const curated = cloudApp.localMatches
     .map((m, i) => ({ m, i }))
