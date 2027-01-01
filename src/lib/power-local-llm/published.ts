@@ -1833,6 +1833,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voiceflow-review',
   'vocaldi-review',
   'ia-locale-facile-studio-review',
+  'oats-review',
+  'braina-review',
+  'penguinharness-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

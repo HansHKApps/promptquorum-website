@@ -1259,6 +1259,9 @@ import { app as app_local_transcriber } from './apps/local-transcriber'
 import { app as app_voiceflow } from './apps/voiceflow'
 import { app as app_vocaldi } from './apps/vocaldi'
 import { app as app_ia_locale_facile_studio } from './apps/ia-locale-facile-studio'
+import { app as app_oats } from './apps/oats'
+import { app as app_braina } from './apps/braina'
+import { app as app_penguinharness } from './apps/penguinharness'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2506,6 +2509,9 @@ export const localAiApps: ToolRecord[] = [
   app_voiceflow,
   app_vocaldi,
   app_ia_locale_facile_studio,
+  app_oats,
+  app_braina,
+  app_penguinharness,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

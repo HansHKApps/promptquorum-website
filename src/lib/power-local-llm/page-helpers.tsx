@@ -1283,6 +1283,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'penguinharness-review',
       'resident-review',
       'verzeta-studio-review',
       'ownai-review',
@@ -1905,6 +1906,8 @@ const HUB_THEMES: Array<{
       'fully-local-transcribe-review',
       'vocaldi-review',
       'voiceflow-review',
+      'braina-review',
+      'oats-review',
       'vocatim-review',
       'viska-review',
       'thoth-ai-scribe-review',

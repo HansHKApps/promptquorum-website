@@ -1667,4 +1667,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'voiceflow-review': 'voiceflow-review',
   'vocaldi-review': 'vocaldi-review',
   'ia-locale-facile-studio-review': 'ia-locale-facile-studio-review',
+  'oats-review': 'oats-review',
+  'braina-review': 'braina-review',
+  'penguinharness-review': 'penguinharness-review',
 }

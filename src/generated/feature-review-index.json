@@ -6174,19 +6174,19 @@
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
   },
-  "voiceflow": {
+  "oats": {
     "cluster": "power-local-llm",
-    "urlSlug": "voiceflow-review",
-    "url": "/power-local-llm/voiceflow-review"
+    "urlSlug": "oats-review",
+    "url": "/power-local-llm/oats-review"
   },
-  "vocaldi": {
+  "braina": {
     "cluster": "power-local-llm",
-    "urlSlug": "vocaldi-review",
-    "url": "/power-local-llm/vocaldi-review"
+    "urlSlug": "braina-review",
+    "url": "/power-local-llm/braina-review"
   },
-  "ia-locale-facile-studio": {
+  "penguinharness": {
     "cluster": "power-local-llm",
-    "urlSlug": "ia-locale-facile-studio-review",
-    "url": "/power-local-llm/ia-locale-facile-studio-review"
+    "urlSlug": "penguinharness-review",
+    "url": "/power-local-llm/penguinharness-review"
   }
 }
