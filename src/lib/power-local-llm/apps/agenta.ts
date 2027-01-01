@@ -30,7 +30,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/Agenta-AI/agenta',
   },
   installEffort: 'terminal-setup',
-  installEvidence: 'Self-host quick start (agenta.ai/docs/self-host/quick-start): git sparse clone, env file with eight secret keys, store-keys.sh, run.sh with Docker Compose; checked 2026-12-25',
+  installEvidence: 'Self-host quick start (agenta.ai/docs/self-host/quick-start): git sparse clone, env file with nine secret keys, store-keys.sh, run.sh with Docker Compose; checked 2027-01-01',
   hqCountry: 'DE',
   hqCountrySource: 'https://agenta.ai/imprint',
   tagline: {
@@ -45,12 +45,12 @@ export const app: ToolRecord = {
     ko: '팀용 오픈 소스 에이전트 작업 공간. Ollama로 자체 호스팅 가능하며 문서상 기본 로컬 실행은 격리되지 않습니다',
   },
   reviewSlug: 'agenta-review',
-  pqReview: { date: '2026-12-25', version: 'v0.133.9', versionSourceUrl: 'https://github.com/Agenta-AI/agenta/releases/tag/v0.133.9' },
+  pqReview: { date: '2027-01-01', version: 'v0.133.10', versionSourceUrl: 'https://github.com/Agenta-AI/agenta/releases/tag/v0.133.10' },
   // Comparison attributes from the README and docs on 2026-12-25; a missing key = not set, never false.
   // sandbox is left out: self-hosted local runs (the default) are unsandboxed; isolation needs a third-party Daytona sandbox.
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true },
   verdict: 'Best for teams that want shared, versioned agents on their own server with Docker; self-hosted defaults (open sign-ups, unsandboxed local runs) need configuration and versions before v0.133.6 should be upgraded.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // release v0.133.9
-  lastUpstreamUpdateSource: 'https://github.com/Agenta-AI/agenta/releases/tag/v0.133.9',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-29', // release v0.133.10, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/Agenta-AI/agenta/releases/tag/v0.133.10',
 }
