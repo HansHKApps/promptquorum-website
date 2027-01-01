@@ -20,6 +20,7 @@ import { AppLink as Link } from '@/components/AppLink'
 import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
+import { ReaderPromptLoader } from '@/components/reader-prompt/ReaderPromptLoader'
 import type { DirectoryFunnelData } from '@/lib/power-local-llm/directory-funnel'
 import Image from 'next/image'
 import { useLang } from '@/hooks/useLang'
@@ -1114,6 +1115,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
           </p>
         )}
         {directoryFunnel && <DirectoryPopupLoader popup={directoryFunnel.popup} dir={directoryFunnel.dir} />}
+        {directoryFunnel?.appSlug && <ReaderPromptLoader app={directoryFunnel.appSlug} lang={lang} dir={directoryFunnel.dir} />}
 
         {/* Quick Answer Block — AI-crawler-optimized featured snippet */}
         {article.quickAnswer && (

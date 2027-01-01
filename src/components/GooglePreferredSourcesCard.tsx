@@ -15,6 +15,7 @@ import { useEffect, useRef, useState, useCallback } from 'react'
 import { usePathname } from 'next/navigation'
 import { useLang } from '@/hooks/useLang'
 import { claimPromptSlot, releasePromptSlot } from '@/lib/promptSlot'
+import { otherPromptsHoldMs } from '@/lib/reader-prompt/hold'
 import { trackPrefSource } from '@/lib/preferredSource'
 import { PreferredSourceConfirmDialog } from './PreferredSourceConfirmDialog'
 
@@ -134,7 +135,13 @@ export function GooglePreferredSourcesCard() {
       return
     }
 
-    timerRef.current = setTimeout(() => {
+    const show = () => {
+      // On a review page the reader prompt goes first (lib/reader-prompt).
+      const hold = otherPromptsHoldMs()
+      if (hold > 0) {
+        timerRef.current = setTimeout(show, hold)
+        return
+      }
       // Re-check the cap right before showing — the localStorage read above ran when
       // this timer was armed, up to 30s ago. Another tab (e.g. several article links
       // middle-clicked from one search results page) can have shown the card and
@@ -159,7 +166,8 @@ export function GooglePreferredSourcesCard() {
         sessionShownFallback = true
       }
       trackPrefSource('shown', { surface: 'popup_card', lang })
-    }, SHOW_DELAY_MS)
+    }
+    timerRef.current = setTimeout(show, SHOW_DELAY_MS)
 
     return () => {
       if (timerRef.current) clearTimeout(timerRef.current)
