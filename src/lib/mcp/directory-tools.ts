@@ -416,7 +416,7 @@ export function findLocalAlternative(args: { cloudApp: string }) {
   return {
     matched: false,
     query: args.cloudApp,
-    coverage: 'Curated cloud→local mappings currently cover image generation and voice/audio tools only.',
+    coverage: 'Curated cloud→local mappings currently cover the products in supportedCloudApps only.',
     supportedCloudApps: ALL_CLOUD_APPS.map((c) => ({ name: c.name, category: c.category })),
     directorySearch: fallback && fallback.totalMatches > 0 ? { totalMatches: fallback.totalMatches, results: fallback.results } : null,
     disclaimer: DIRECTORY_DISCLAIMER,

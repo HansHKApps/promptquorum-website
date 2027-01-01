@@ -1,9 +1,9 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect, useMemo, useState, type FormEvent } from 'react'
+import { Fragment, useEffect, useMemo, useState, type FormEvent } from 'react'
 import type { Language } from '@/lib/blog/blogContent'
-import type { ToolRecord } from '@/lib/power-local-llm/apps/types'
+import type { ToolRecord, UseCaseKey } from '@/lib/power-local-llm/apps/types'
 import { resolveMatches } from '@/lib/power-local-llm/alternatives/resolve'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import { matchCloudApp, SUPPORTED_APPS, type MatchResult } from '@/lib/power-local-llm/alternatives/match'
@@ -17,12 +17,21 @@ interface Props {
   ui: DirUi
   /** Opens the existing ToolDrawer for a slug (pass setOpenSlug). */
   onOpenTool: (slug: string) => void
-  /** Applies the existing want-filter for a category ('image' or 'audio'). */
-  onBrowseApps: (want: 'image' | 'audio') => void
+  /** Applies the existing want-filter for a category. */
+  onBrowseApps: (want: UseCaseKey) => void
 }
 
 const STORAGE_KEY = 'pq_alt_lookup_open'
-const WANT_FOR: Record<CloudAppCategory, 'image' | 'audio'> = { image: 'image', voice: 'audio' }
+const WANT_FOR: Record<CloudAppCategory, UseCaseKey> = {
+  chat: 'chat', voice: 'audio', image: 'image', media: 'image', code: 'code', research: 'docs', writing: 'docs', automation: 'agent',
+}
+
+const GROUP_ORDER: readonly CloudAppCategory[] = ['chat', 'voice', 'image', 'media', 'code', 'research', 'writing', 'automation']
+const GROUP_LABEL = {
+  chat: 'altSectionChat', voice: 'altSectionVoice', image: 'altSectionImage', media: 'altSectionMedia',
+  code: 'altSectionCode', research: 'altSectionResearch', writing: 'altSectionWriting', automation: 'altSectionAutomation',
+} as const
+const SIDEBAR_APPS = GROUP_ORDER.flatMap((g) => SUPPORTED_APPS.filter((a) => a.category === g))
 
 const COLLAPSED_COUNT = 8
 
@@ -41,11 +50,11 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
   const [query, setQuery] = useState('')
   const [submitted, setSubmitted] = useState('')
   const [miss, setMiss] = useState(false)
-  const [selectedId, setSelectedId] = useState<string>(SUPPORTED_APPS[0]?.id ?? '')
+  const [selectedId, setSelectedId] = useState<string>(SIDEBAR_APPS[0]?.id ?? '')
   const [expanded, setExpanded] = useState(false)
   const [open, setOpen] = useState(true)
   const lists = useMemo(() => new Map(SUPPORTED_APPS.map((c) => [c.id, resolveMatches(c, apps)])), [apps])
-  const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SUPPORTED_APPS[0]
+  const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SIDEBAR_APPS[0]
 
   // Per-viewer convenience only: remember a collapsed panel. Storage may be unavailable, so it never gates rendering.
   useEffect(() => {
@@ -190,11 +199,16 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
               aria-label={t('altReplaceTitle', ui)}
               className="flex gap-1 overflow-x-auto border-b border-slate-200 bg-slate-50 p-2 md:w-64 md:shrink-0 md:flex-col md:overflow-y-auto md:border-b-0 md:border-e md:max-h-[34rem]"
             >
-              {SUPPORTED_APPS.map((app) => {
+              {SIDEBAR_APPS.map((app, index) => {
                 const active = app.id === selected.id
                 return (
+                  <Fragment key={app.id}>
+                  {app.category !== SIDEBAR_APPS[index - 1]?.category && (
+                    <p role="presentation" className="hidden px-3 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wide text-slate-500 md:block">
+                      {t(GROUP_LABEL[app.category], ui)}
+                    </p>
+                  )}
                   <button
-                    key={app.id}
                     type="button"
                     role="tab"
                     id={`alt-tab-${app.id}`}
@@ -208,7 +222,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                     <span
                       aria-hidden="true"
                       className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] text-sm font-bold ${
-                        app.category === 'image' ? 'bg-hub-orchid-tint text-hub-orchid-ink' : 'bg-hub-rose-tint text-hub-rose-ink'
+                        app.category === 'image' || app.category === 'media' ? 'bg-hub-orchid-tint text-hub-orchid-ink' : 'bg-hub-rose-tint text-hub-rose-ink'
                       }`}
                     >
                       {app.name.charAt(0).toUpperCase()}
@@ -220,6 +234,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                       </span>
                     </span>
                   </button>
+                  </Fragment>
                 )
               })}
             </div>
@@ -315,7 +330,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
               <p className="mt-1 text-xs text-slate-500">{t('altAutoNote', ui)}</p>
               <p className="mt-1 text-xs text-slate-500">{t('altDisclaimer', ui)}</p>
               <button type="button" onClick={() => onBrowseApps(WANT_FOR[selected.category])} className="mt-3 text-sm font-semibold text-hub-violet-ink underline">
-                {t(selected.category === 'image' ? 'altBrowseImage' : 'altBrowseAudio', ui)}
+                {t('altBrowseArea', ui)}
               </button>
             </div>
           </div>

@@ -23,7 +23,7 @@ export interface CloudAppSource {
   url: string
 }
 
-export type CloudAppCategory = 'image' | 'voice'
+export type CloudAppCategory = 'chat' | 'voice' | 'image' | 'media' | 'code' | 'research' | 'writing' | 'automation'
 
 export interface CloudApp {
   id: string
