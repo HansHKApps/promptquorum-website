@@ -402,6 +402,7 @@ export function AboutPageContent({ lang }: { lang: Language }) {
             </ul>
             <p className="text-text-primary font-semibold mt-6">{copy.believeClosing}</p>
             <p className={`${BODY} italic mt-4`}>{copy.believeItalic}</p>
+            <p className={`${BODY} mt-4`}>{copy.believeScope}</p>
           </section>
 
           {/* Ecosystem */}
@@ -509,6 +510,19 @@ export function AboutPageContent({ lang }: { lang: Language }) {
               </Part>
             </div>
 
+            <div className={`${CARD} mb-4`}>
+              <h3 className="text-lg font-bold text-text-primary mb-1">{copy.sharedH3}</h3>
+              <p className="text-sm text-text-secondary mb-4">{copy.sharedLead}</p>
+              <ul className="space-y-3">
+                {copy.sharedList.map((text) => (
+                  <li key={text} className="flex gap-3">
+                    <CheckIcon />
+                    <p className={BODY}>{text}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
             <div className={CARD}>
               <h3 className="text-lg font-bold text-text-primary mb-1">{copy.practiceH3}</h3>
               <p className="text-sm text-text-secondary mb-4">{copy.practiceIntro}</p>
@@ -527,41 +541,11 @@ export function AboutPageContent({ lang }: { lang: Language }) {
             </div>
           </section>
 
-          {/* Academy: basic idea + concept, outgoing link to the tool */}
+          {/* Academy: short summary and link; the six-part card above describes it */}
           <section id="academy" className="mb-20 scroll-mt-24">
             <h2 className={H2}>{copy.academyH2}</h2>
             <p className={LEAD}>{copy.academyLead}</p>
 
-            <h3 className="text-xl font-bold text-text-primary mb-2">{copy.academyIdeaH3}</h3>
-            <p className={`${BODY} mb-8`}>{copy.academyIdea}</p>
-
-            <div className={`${CARD} mb-8`}>
-              <h3 className="text-lg font-bold text-text-primary mb-4">{copy.academyHowH3}</h3>
-              <ol className="space-y-3">
-                {copy.academySteps.map(([lead, rest], i) => (
-                  <li key={lead} className="flex gap-3">
-                    <span className="shrink-0 w-7 h-7 rounded-full bg-hub-violet text-white text-sm font-bold flex items-center justify-center">
-                      {i + 1}
-                    </span>
-                    <p className={BODY}>
-                      <strong className="text-text-primary">{lead}</strong> {rest}
-                    </p>
-                  </li>
-                ))}
-              </ol>
-            </div>
-
-            <h3 className="text-xl font-bold text-text-primary mb-3">{copy.academyPrinciplesH3}</h3>
-            <ul className="space-y-3 mb-6">
-              {copy.academyPrinciples.map(([lead, rest]) => (
-                <li key={lead} className="flex gap-3">
-                  <CheckIcon />
-                  <p className={BODY}>
-                    <strong className="text-text-primary">{lead}</strong> {rest}
-                  </p>
-                </li>
-              ))}
-            </ul>
             <p className={`${BODY} italic mb-6`}>{copy.academyHonest}</p>
             <AboutTrackedLink href={lp('/academy')} via="academy" className="group inline-block max-w-full">
               <HomeCtaButton art="academy" wrap>{copy.ctaAcademy} {arrow}</HomeCtaButton>
@@ -633,6 +617,36 @@ export function AboutPageContent({ lang }: { lang: Language }) {
             </ul>
           </section>
 
+          {/* Numbers: all computed, never typed into the copy */}
+          <section className="mb-20">
+            <h2 className={H2}>{copy.factsH3}</h2>
+            <dl className="grid grid-cols-2 sm:grid-cols-5 gap-3 mt-6">
+              {[stats.totalApps, stats.totalArticles, stats.locales, stats.founderVerified, stats.handsOnTests].map((value, i) => (
+                <div key={copy.factsLabels[i]} className={`${CARD} !p-4 flex flex-col`}>
+                  <dt className="order-2 text-sm text-text-secondary">{copy.factsLabels[i]}</dt>
+                  <dd className="order-1 text-2xl font-bold text-text-primary">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+
+          {/* Makers */}
+          <section id="for-makers" className="mb-20 scroll-mt-24">
+            <h2 className={H2}>{copy.makersH2}</h2>
+            <p className={`${BODY} mb-4`}>{copy.makersLead}</p>
+            <ul className="space-y-3 mb-4">
+              {copy.makersList.map(([lead, rest]) => (
+                <li key={lead} className="flex gap-3">
+                  <CheckIcon />
+                  <p className={BODY}>
+                    <strong className="text-text-primary">{lead}</strong> {rest}
+                  </p>
+                </li>
+              ))}
+            </ul>
+            <a dir="ltr" href="mailto:hello@promptquorum.com" className={`${LINK} inline-block`}>hello@promptquorum.com</a>
+          </section>
+
           {/* Languages */}
           <section className="mb-20">
             <h2 className={H2}>{copy.languagesH2}</h2>
@@ -653,15 +667,10 @@ export function AboutPageContent({ lang }: { lang: Language }) {
           {/* MCP */}
           <section id="use-promptquorum-from-your-ai" className="mb-20 scroll-mt-24">
             <h2 className={H2}>{copy.mcpH2}</h2>
+            <p className={`${BODY} mb-4`}>{copy.mcpIntro}</p>
             <p className={`${BODY} mb-4`}>{copy.mcpFirstClaim}</p>
             <p className={`${BODY} mb-4`}>{copy.mcpBenefit}</p>
             <p className={`${BODY} mb-4`}>{copy.mcpExample}</p>
-            <ul className="list-disc pl-5 space-y-1 mb-4 text-sm text-text-secondary">
-              {copy.mcpBullets.map((b) => (
-                <li key={b}>{b}</li>
-              ))}
-            </ul>
-            <p className={`${BODY} mb-4`}>{copy.mcpLead}</p>
             <dl className="space-y-2 mb-4 text-sm">
               <div>
                 <dt className="inline font-semibold text-text-primary">{copy.mcpEndpointLabel} </dt>

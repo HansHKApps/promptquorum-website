@@ -4,12 +4,9 @@ export const pt: AboutCopy = {
   kicker: 'Sobre a PromptQuorum',
   h1: 'Seu guia de IA de pesos abertos e código aberto.',
   h1PlainExplainer: '(em termos simples: rodar um modelo de IA de graça no seu próprio computador, com os dados ficando locais)',
-  heroLead:
-    'A PromptQuorum ajuda você a rodar IA em privado, no seu próprio hardware, em vez de alugá-la de um provedor de nuvem: um diretório com {{appCount}} aplicativos de IA local, uma base de conhecimento com {{articleCount}} artigos em nove idiomas e um aplicativo gratuito que coloca vários modelos lado a lado.',
-  heroSub:
-    'Modelos de pesos abertos e código aberto são fáceis de baixar. Saber qual aplicativo usar, se o seu hardware consegue rodá-lo e como configurá-lo ainda é difícil. É essa lacuna que a PromptQuorum preenche.',
-  heroOpenWeightNote:
-    '“Open-weight” (pesos abertos) significa que o próprio arquivo do modelo treinado — não só o código ao redor — é livre para baixar e rodar em qualquer lugar, diferente de modelos fechados como GPT ou Gemini, que só funcionam nos servidores do seu criador.',
+  heroLead: "A PromptQuorum é um projeto independente de descoberta e conhecimento sobre IA de pesos abertos e código aberto. Ela reúne um diretório de {{appCount}} apps de IA local, uma base de conhecimento com {{articleCount}} artigos em nove idiomas, verificação de compatibilidade de hardware, um app multimodelo grátis, aprendizado com apoio de IA e uma interface que o seu próprio assistente de IA pode consultar.",
+  heroSub: "Baixar um modelo é fácil. Saber qual app usar, se o seu hardware consegue rodá-lo e como configurá-lo ainda é difícil. Nosso objetivo é tornar a IA local compreensível e utilizável por todos, qualquer que seja a sua experiência, o seu hardware ou o seu idioma.",
+  heroOpenWeightNote: "“Open-weight” (pesos abertos) significa que o próprio arquivo do modelo treinado, e não só o código ao redor, pode ser baixado e executado no seu próprio hardware, diferente de modelos fechados como GPT ou Gemini, que rodam nos servidores do seu criador. O que você pode fazer com ele depende da licença do modelo.",
   heroOpenWeightLinkLabel: 'Pesos abertos vs. código aberto, explicado',
   ctaDirectory: 'Explorar o Diretório',
   ctaHardware: 'O que roda no meu hardware?',
@@ -45,8 +42,7 @@ export const pt: AboutCopy = {
   ],
   theCatchLabel: 'A pegadinha:',
   waveHighlightBadge: 'É aqui que a PromptQuorum atua',
-  wavesClosing:
-    'Os modelos são o motor. Os runtimes ligam o motor. Os aplicativos são o que as pessoas realmente dirigem. A PromptQuorum é o mapa, o manual e o test-drive dessa terceira onda.',
+  wavesClosing: "Os modelos são o motor. Os runtimes ligam o motor. Os aplicativos são o que as pessoas realmente dirigem. A PromptQuorum é o guia de descoberta e a base de conhecimento dessa terceira onda.",
   believeH2: 'Por que local: no que acreditamos',
   believeQuoteTitle: 'A internet deveria ser aberta. A IA também deveria ser aberta.',
   believeQuotePre:
@@ -57,14 +53,15 @@ export const pt: AboutCopy = {
   beliefs: [
     ['Modelos locais são abertos.', 'Você pode baixar os pesos e rodá-los no seu próprio hardware. Ninguém precisa aprovar o seu prompt, e ninguém fica entre você e o modelo.'],
     ['O custo continua sob o seu controle.', 'Uma vez que um modelo roda na sua máquina, não há medidor, não há cobrança por token e nenhuma mudança de preço que você não tenha aceitado. O hardware é o custo, e você decide quanto gastar nele.'],
-    ['Ninguém pode tirar isso de você.', 'Um modelo na nuvem pode ser alterado, restringido, ter o preço mudado ou ser desligado da noite para o dia. Um modelo que você baixou continua funcionando do mesmo jeito enquanto você mantiver o arquivo.'],
-    ['Seus dados ficam com você.', 'Quando o aplicativo e o modelo rodam localmente, seus prompts e documentos nunca saem da sua máquina.'],
+    ["Ele fica com você.", "Um modelo na nuvem pode ser alterado, restringido, reajustado no preço ou desligado pelo fornecedor. Um arquivo de modelo que você baixou permanece no seu disco. O software ao redor pode mudar, mas nenhum fornecedor consegue desativar o arquivo."],
+    ["Seus dados podem ficar com você.", "Quando o app e o modelo rodam localmente, seus prompts são processados na sua própria máquina. Alguns apps ainda enviam dados de uso, então confira as configurações."],
     ['Independência é o ponto central.', 'A IA local é mais do que uma alternativa mais barata. É uma forma de não depender dos termos, servidores ou decisões de mais ninguém.'],
   ],
   believeClosing:
     'Independência em relação ao controle é o tema de tudo neste site. É por isso que o diretório é neutro, por isso que cada entrada tem um link para a fonte oficial e por isso que publicamos em nove idiomas.',
   believeItalic:
     'Não achamos que a IA na nuvem seja ruim. Acreditamos que você deveria ter uma escolha de verdade, e que escolher o local deveria ser tão fácil quanto escolher a nuvem.',
+  believeScope: "A IA local é o nosso foco. Também tratamos de temas relacionados: prompt engineering, casa inteligente e energia solar de varanda com ênfase no controle local, além de alguns temas de nuvem.",
   ecosystemH2: 'Um ecossistema, seis partes que funcionam juntas',
   ecosystemLead:
     'A PromptQuorum não é apenas um aplicativo, nem apenas um diretório. São seis partes construídas em torno do mesmo objetivo, para que você possa ir de "o que eu deveria rodar?" a uma configuração funcionando sem sair do site.',
@@ -105,6 +102,15 @@ export const pt: AboutCopy = {
   partAcademyBody:
     "Informe um tema, o seu tempo e o seu nível. A Academy verifica com algumas perguntas o que você já sabe e monta aulas curtas a partir dos guias da PromptQuorum, com um tutor de IA ao lado de cada aula, testes com respostas explicadas e um comprovante opcional. É gratuita e não exige conta. As aulas, as perguntas e as respostas são escritas por IA e podem conter erros, então confira os detalhes importantes nos guias indicados.",
   partAcademyConnects: "as aulas usam os mesmos guias da base de conhecimento, e cada uma indica leituras complementares.",
+  sharedH3: "Uma base de informações em comum",
+  sharedLead: "As partes não são produtos separados. Elas se apoiam umas nas outras:",
+  sharedList: [
+    "O diretório reúne dados estruturados sobre cada app.",
+    "Guias e análises explicam como usar esses apps.",
+    "A verificação de hardware liga os apps ao computador que você realmente tem.",
+    "O Ask Hans e o servidor MCP oferecem os mesmos dados em forma de conversa, neste site ou no seu próprio assistente.",
+    "A Academy transforma os guias em lições curtas.",
+  ],
   ctaOpenDirectory: 'Abrir o diretório',
   ctaReadGuides: 'Ler os guias',
   ctaAboutApp: 'Sobre o aplicativo',
@@ -150,26 +156,33 @@ export const pt: AboutCopy = {
     ['Status de análise transparente.', 'Cada entrada tem uma seção de análise da PromptQuorum. Se ainda não foi analisada, a página diz "Ainda não analisado" em vez de esconder a lacuna.'],
     ['Contribuição do fundador é sinalizada.', 'Quando o criador de uma ferramenta adiciona contexto, isso é claramente marcado como fornecido pelo criador.'],
     ['Correções são bem-vindas.', 'Os dados do diretório podem ficar desatualizados. Qualquer pessoa, e fundadores especialmente, pode reportar erros: hello@promptquorum.com.'],
-    ['Os critérios de inclusão são públicos.', 'Listamos aplicativos reais, com um site adequado e uma atualização nos últimos seis meses, com foco no uso de LLM local.'],
+    ["Os critérios de inclusão são públicos.", "Listamos apps reais com um site de verdade, com foco no uso local de LLMs. Um app sem atualização há mais de três meses recebe um aviso e, depois de seis meses, aparece esmaecido em cinza."],
+  ],
+  factsH3: "O projeto em números",
+  factsLabels: [
+    "apps no diretório",
+    "artigos",
+    "idiomas",
+    "entradas com contribuição ou revisão do criador",
+    "testes práticos publicados",
+  ],
+  makersH2: "Para criadores de apps",
+  makersLead: "Se você desenvolve uma ferramenta de IA local, pode ajudar a manter a sua entrada correta.",
+  makersList: [
+    ["A listagem é grátis.", "Não há taxa de inclusão, e nenhum pagamento altera a classificação."],
+    ["Revise a sua entrada.", "Envie correções e informações atuais; nós as conferimos antes de atualizar a página."],
+    ["Adicione sua própria nota.", "Seus comentários aparecem claramente identificados como fornecidos pelo criador, e entradas revisadas podem exibir um selo de criador."],
   ],
   languagesH2: 'Nove idiomas desde o início',
   languagesLead: 'A IA local é um movimento global, mas a maior parte da informação sobre ela está em inglês. A PromptQuorum publica em nove idiomas:',
   languagesClosing: 'Isso significa que alguém em São Paulo, Seul ou Riade pode encontrar a mesma resposta bem estruturada no seu próprio idioma.',
-  languagesPhilosophy: 'Isso não é uma tradução de última hora. A maior parte do conhecimento sobre IA local é escrita primeiro em inglês e só depois, se tanto, chega a outros idiomas — o que exclui justamente quem mais poderia se beneficiar de rodar modelos no próprio hardware. Acreditamos que a IA deve ser uma tecnologia para o mundo, não uma tecnologia em inglês à qual o mundo precisa se adaptar, por isso cada artigo já nasce no idioma do leitor.',
+  languagesPhilosophy: "Boa parte da documentação, do conhecimento da comunidade e da descoberta de apps sobre IA local acontece em inglês. Todo artigo da PromptQuorum é publicado em nove idiomas, para que as pessoas encontrem e entendam os mesmos apps e guias no próprio idioma. Acreditamos que a IA deve ser uma tecnologia para o mundo, não uma tecnologia em inglês à qual o mundo se adapta.",
   mcpH2: 'Use a PromptQuorum a partir da sua IA',
-  mcpLead: 'Conecte a PromptQuorum ao seu assistente uma vez, e ele poderá pesquisar informações para você.',
-  mcpFirstClaim:
-    'A PromptQuorum é o primeiro diretório de apps de IA a publicar um endpoint MCP público, sem autenticação. Conecte-o uma vez e qualquer assistente compatível com MCP — Claude, ChatGPT, Cursor e outros — poderá consultar o banco de apps, os dados de licença e os artigos da PromptQuorum diretamente na sua própria conversa, sem copiar e colar entre abas.',
-  mcpBenefit:
-    'Esses dados se tornam algo sobre o qual o seu assistente pode raciocinar, não apenas ler. Ele combina o que a PromptQuorum retorna com seu próprio conhecimento, os outros arquivos da sua conversa e sua própria pesquisa na web, na mesma resposta. Na prática, isso permite que você:',
+  mcpIntro: "A PromptQuorum foi feita para ser lida por pessoas e por sistemas de IA. Por meio de uma interface pública baseada no Model Context Protocol (MCP), assistentes externos podem consultar o mesmo banco de apps, os mesmos dados de licença e os mesmos artigos que você vê neste site.",
+  mcpFirstClaim: "É um dos primeiros diretórios de apps de IA com um endpoint MCP público que não exige login. Conecte uma vez, e assistentes compatíveis com MCP, como Claude, ChatGPT e Cursor, podem usá-lo dentro da sua própria conversa.",
+  mcpBenefit: "Seu assistente pode combinar esses dados com os seus arquivos, as especificações do seu hardware e as pesquisas na web, comparar apps e conferir uma licença em relação ao seu caso de uso.",
   mcpExample:
     'Por exemplo: pergunte “quais apps de IA local rodam com 16 GB de RAM e conseguem conversar com PDFs?”, e o seu assistente consulta diretamente o diretório e a base de conhecimento da PromptQuorum, e então indica apps específicos com licença e compatibilidade de hardware — em vez de chutar com base em dados de treinamento que podem estar desatualizados.',
-  mcpBullets: [
-    'Compare apps que a PromptQuorum já avaliou sem sair do seu chat, e depois faça perguntas de acompanhamento sobre eles',
-    'Verifique a licença de uma ferramenta para o seu caso de uso, citada direto dos dados da PromptQuorum',
-    'Cruze os requisitos de hardware da PromptQuorum com suas próprias especificações ou um documento que você enviou',
-    'Incorpore os dados do diretório da PromptQuorum a uma pesquisa mais ampla que seu assistente já está fazendo na web',
-  ],
   mcpEndpointLabel: 'Endpoint MCP:',
   mcpEndpointNote: '(público, somente leitura, sem autenticação)',
   mcpManifestLabel: 'Manifesto de descoberta:',
@@ -182,7 +195,7 @@ export const pt: AboutCopy = {
     'A PromptQuorum começou como um aplicativo multimodelo. Hans a criou porque uma única resposta de IA é difícil de verificar. Faça a mesma pergunta a vários modelos e você pelo menos consegue ver onde eles concordam e onde discordam.',
   founderBioP2:
     'Construir o aplicativo revelou uma lacuna maior: quem quer uma IA confiável e privada não tem um mapa confiável do mundo da IA local. Então o aplicativo cresceu e virou um ecossistema, com um diretório, uma base de conhecimento e um servidor MCP apontando para o mesmo objetivo.',
-  founderBioP3: 'Privacidade e controle do usuário são princípios de design inegociáveis.',
+  founderBioP3: "A PromptQuorum une experiência em gestão, avaliação prática de tecnologia e a convicção de que o acesso à IA não deveria depender de poucas plataformas comerciais. Privacidade e controle do usuário são princípios de design inegociáveis.",
   founderBioSmall: 'Independente, sediado na Alemanha. Mais de 30 anos em consultoria e gestão geral, em mais de 20 países.',
   solaH2: 'The State of Local AI',
   solaLead: 'Um relatório trimestral sobre o estágio da IA local, com números com fontes, testes práticos e premissas sinalizadas. Aqui você encontra todos os relatórios.',
@@ -191,13 +204,14 @@ export const pt: AboutCopy = {
   solaAllLink: 'Todos os relatórios',
 
   roadmapH2: 'Para onde isso está indo',
-  roadmapLead:
-    'Onde a IA roda está mudando: de apenas nuvem para uma mistura de nuvem, local, híbrido e edge. A PromptQuorum está sendo construída para essa mudança. No roadmap:',
+  roadmapLead: "O lugar onde a IA roda está mudando: de somente nuvem para uma mistura de nuvem, local, híbrido e edge. A PromptQuorum está sendo construída para essa mudança. Entradas revisadas por criadores e substitutos locais para apps de nuvem já existem. A seguir:",
   roadmap: [
-    ['Verificação de fundadores:', 'criadores de ferramentas confirmam e completam suas próprias entradas.'],
-    ['Reconhecimento de hardware em todo o site:', 'o seu perfil de hardware mostra compatibilidade em toda página que menciona uma ferramenta, não só no diretório.'],
-    ['Vídeo selecionado:', 'o melhor vídeo tutorial anexado a cada aplicativo.'],
-    ['Pareamento nuvem ↔ local:', 'para cada serviço em nuvem, a alternativa local, e vice-versa.'],
+    ["Mais verificação por criadores:", "mais desenvolvedores confirmam e ampliam as próprias entradas."],
+    ["Dados mais completos dos apps:", "mais informações estruturadas por app, conferidas em fontes primárias."],
+    ["Compatibilidade de hardware em todo lugar:", "seu perfil de hardware mostra a compatibilidade em toda página que menciona uma ferramenta, não só no diretório."],
+    ["Conhecimento atualizado:", "guias e análises mantidos em dia conforme modelos e apps mudam."],
+    ["Mais para o seu assistente de IA:", "mais formas de assistentes externos usarem os dados da PromptQuorum."],
+    ["Mais alternativas locais:", "mais serviços de nuvem combinados com substitutos locais claramente identificados, com a IA local como foco."],
   ],
   roadmapClosing:
     'O objetivo: quando alguém, humano ou IA, perguntar "como eu uso IA de pesos abertos e código aberto?", a PromptQuorum é uma fonte em que se pode confiar.',
@@ -209,25 +223,7 @@ export const pt: AboutCopy = {
   // Academy
   academyH2: "PromptQuorum Academy: aprenda IA local no seu ritmo",
   academyLead: "Os guias são escritos para todo mundo, mas você não é todo mundo. A Academy transforma a base de conhecimento da PromptQuorum em um programa curto, feito para o seu tema, o seu tempo e o seu nível.",
-  academyIdeaH3: "A ideia básica",
-  academyIdea: "Ler um guia diz o que é verdade. Aprender é descobrir o que você ainda não sabe, preencher exatamente essa lacuna e conferir se ficou. A Academy faz as três coisas num só lugar: primeiro faz algumas perguntas, monta aulas em torno das suas lacunas e avalia você no fim. É gratuita e não exige conta, no espírito do resto da PromptQuorum: você mantém o controle dos seus dados.",
-  academyHowH3: "O conceito, passo a passo",
-  academySteps: [
-    ["Você escolhe.", "Informe um tema, quanto tempo tem e o seu nível: iniciante, algum conhecimento ou experiente. O programa pode rodar em qualquer idioma que você indicar, não só nos nove idiomas do site."],
-    ["Uma verificação rápida.", "Algumas perguntas de múltipla escolha mostram o que você já sabe, para que você não assista a aulas de que não precisa."],
-    ["Um programa feito para você.", "A partir do resultado, a Academy monta aulas curtas em texto que cabem no seu tempo. Elas se apoiam nos guias da PromptQuorum, e cada aula indica leituras complementares."],
-    ["Um tutor de IA ao lado da aula.", "Faça perguntas enquanto lê. Enquanto uma pergunta do teste está aberta, o tutor não entrega a resposta."],
-    ["Testes com explicações.", "Escolha nenhum teste, um teste final, ou um quiz curto após cada aula mais um teste final. Cada pergunta tem três respostas, e cada resposta é explicada."],
-    ["Um comprovante, se você quiser.", "Atinja 70% no teste final e baixe um comprovante em PDF e uma documentação do curso com o que você estudou. Se você optar por registrar o comprovante, um QR code leva a uma página de verificação."],
-  ],
-  academyPrinciplesH3: "Princípios",
-  academyPrinciples: [
-    ["Grátis e sem conta.", "Não há nada para cadastrar. Seu progresso fica no seu navegador, e só se você escolher salvá-lo."],
-    ["Transparência sobre a IA.", "As aulas, as perguntas e as respostas do tutor são escritas por IA e identificadas como tal. Podem conter erros, então confira os detalhes importantes nos guias indicados."],
-    ["Privacidade em primeiro lugar.", "Por favor, não informe dados pessoais. O que você digita é enviado a um provedor de IA que escreve as aulas e as respostas. A Academy não mantém contas de alunos, e seu progresso não é guardado em nossos servidores, a menos que você registre um comprovante."],
-    ["Sem exageros.", "O comprovante registra o que você fez na Academy. Não é uma qualificação credenciada."],
-  ],
-  academyHonest: "A Academy é nova e ainda está sendo refinada, então podem existir arestas. Comentários por e-mail são bem-vindos e nos ajudam a melhorá-la.",
+  academyHonest: "As lições, as perguntas e as respostas do tutor são escritas por IA e podem conter erros. O que você digita é enviado a um provedor de IA, por isso não informe dados pessoais. O certificado não é uma qualificação reconhecida oficialmente. A Academy é nova e ainda está sendo refinada.",
   ctaAcademy: "Abrir a Academy",
 
   breadcrumbHome: 'Início',
