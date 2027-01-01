@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     originalSource: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/',
-    nugget: { angle: 'Clusters up to four', fact: 'ConnectX-7 at 200 Gbps; NVIDIA states clustering of up to four systems (four need a switch).', sourceUrl: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', readDate: '2027-01-01' },
+    nugget: { angle: 'Clusters up to four', fact: 'ConnectX-7 at 200 Gbps; NVIDIA states clustering of up to four systems (FAQ: four need a switch; its HPC Developer Kit links four in a ring).', sourceUrl: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', readDate: '2027-01-01' },
     theme: 'Overview & Reference',
     heroImage: '/images/nvidia-dgx-spark-local-ai-workstation-hero-en.webp',
     title: 'NVIDIA DGX Spark Price and Specs for Local AI',
@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Hardware: GB10, 20 Arm cores, 128 GB unified memory at 273 GB/s',
           'Price: $6,950 for 128 GB in the US (2026-10-03); 64 GB OEM models from $4,999; from €8,490 in Germany (2027-01-01)',
-          'StorageReview vLLM test (2026-07-06): Spark ahead of the Ryzen AI Halo in all 18 scenarios',
+          'StorageReview vLLM test (2026-07-06): Spark ahead of the Ryzen AI Halo in all 18 scenarios at batch 64',
           'NVIDIA lists DGX OS (Ubuntu-based) as the operating system; no Windows listed',
         ],
         updatedDate: '2027-01',
@@ -81,7 +81,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Memory: 128 GB of LPDDR5x on a 256-bit bus at 273 GB/s; NVIDIA states inference on models up to 200B parameters.',
           'Price: $6,950 for the 128 GB model in the US and from €8,490 in Germany; 64 GB OEM models start at $4,999.',
-          'Speed: in StorageReview\'s vLLM serving test the Spark beat the AMD Ryzen AI Halo in all 18 scenarios.',
+          'Speed: in StorageReview\'s vLLM serving test the Spark beat the AMD Ryzen AI Halo in all 18 scenarios at batch 64.',
           'Clustering: 200 Gbps ConnectX-7 with two QSFP ports links boxes; NVIDIA states 700B parameters across four systems.',
           'Software: NVIDIA lists DGX OS (Ubuntu-based) as the operating system. Buyers who need Windows should look at the alternatives below.',
         ],
@@ -130,15 +130,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Spec': 'Noise (ECMA-109)', 'Detail': '35 dB sound power at maximum GPU load, 19 dB idle' },
           { 'Spec': 'NVIDIA model-size claims', 'Detail': 'Inference up to 200B (128 GB) or 100B (64 GB); fine-tuning up to 70B; 400B across two 128 GB boxes; 700B across four' },
         ],
-        note: 'All rows come from [NVIDIA\'s DGX Spark product page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA states that clusters of two or three systems can use a direct QSFP cable and that four need an external 200 GbE switch. The page does not state a CUDA core count.',
+        note: 'All rows come from [NVIDIA\'s DGX Spark product page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA states that clusters of two or three systems can use a direct QSFP cable and that four need an external 200 GbE switch. The same page also offers an HPC Developer Kit that links four systems in a ring without a switch. The page does not state a CUDA core count.',
       },
       evidence: {
         id: 'evidence',
         title: 'What Independent Reports Show',
         content: [
           '**The head-to-head with published numbers that we found is [StorageReview\'s Ryzen AI Halo review](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), published 2026-07-06, where the Spark led in all 18 vLLM scenarios.** The test used online serving on Linux at batch 64 with six models, including GPT OSS 120B. The Spark was ahead by about 1.9x to 13.4x in 16 scenarios and by about 11-12% in two decode-heavy runs. The same review notes the Ryzen AI Halo has a single 10GbE port and no 200G fabric.',
-          '**[ServeTheHome\'s launch review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), published 2025-10-14, measured untuned Ollama at 14.48 tokens per second for gpt-oss 120B and often over 49 for gpt-oss 20B.** It describes an early sample, reports display and idle-power-state problems, and tested Linux only. Readers in its comments questioned the 120B figure, so treat it as an out-of-the-box number, not a ceiling.',
-          'Tom\'s Hardware published a [DGX Spark review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) whose headline says the Spark beats the Ryzen AI Max+ 395; we could read only the headline, so we cite no figures from it. Published results also move with runtime and software version.',
+          '**[ServeTheHome\'s launch review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), published 2025-10-14, measured untuned Ollama at 14.48 tokens per second for gpt-oss 120B and often over 49 for gpt-oss 20B.** It describes an early sample, reports display problems, and tested Linux only. Readers in its comments questioned the 120B figure, so treat it as an out-of-the-box number, not a ceiling.',
+          'Tom\'s Hardware published a [DGX Spark review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) whose headline says the Spark beats the Ryzen AI Max+ 395; we cite no figures from it. Published results also move with runtime and software version.',
         ],
       },
       fit: {
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Choose it if your workflow depends on CUDA or NVIDIA\'s AI software, and you can work in Linux.',
           'Choose it if you plan to link two boxes over the 200 Gbps ports for larger models.',
           'Choose it for fine-tuning experiments; NVIDIA states support up to 70B parameters.',
-          'Skip it if you need Windows or more than 128 GB; the Ryzen AI Halo lists Windows 11 Pro, and the Framework Desktop offers a 192 GB configuration on pre-order.',
+          'Skip it if you need Windows or more than 128 GB; the Ryzen AI Halo lists Windows 11, and the Framework Desktop offers a 192 GB configuration on pre-order.',
           'Skip it if price per gigabyte of memory decides the purchase; the sourced price table shows how far it has moved.',
         ],
       },
@@ -158,9 +158,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: 'Alternatives in the Same Class',
         items: [
-          '[Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMD\'s 128 GB developer platform with Windows 11 Pro or Linux, but a single 10GbE port and slower in StorageReview\'s serving test.',
+          '[Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMD\'s 128 GB developer platform with Windows 11 or Linux, but a single 10GbE port and slower in StorageReview\'s serving test.',
           '[Framework Desktop](/local-llms/framework-desktop-local-ai-workstation): offers a 192 GB configuration on pre-order in a 4.5 L chassis, per [Framework](https://frame.work/desktop); batch status is on its page.',
-          '[Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation): specs and dated prices are on its own page.',
           '[Local AI Workstations: Strix Halo vs. DGX Spark](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): the category comparison of all machines in this class.',
         ],
       },
@@ -172,8 +171,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Machine', 'Memory', 'Bandwidth', 'US price and date', 'Operating system'],
         rows: [
           { 'Machine': 'NVIDIA DGX Spark', 'Memory': '128 GB', 'Bandwidth': '273 GB/s', 'US price and date': '$6,950 (2026-10-03)', 'Operating system': 'DGX OS (Linux)' },
-          { 'Machine': 'AMD Ryzen AI Halo', 'Memory': '128 GB', 'Bandwidth': '256 GB/s', 'US price and date': '$3,999 (2026-07-06)', 'Operating system': 'Windows 11 Pro or Linux' },
-          { 'Machine': 'Framework Desktop', 'Memory': '192 GB', 'Bandwidth': '273 GB/s', 'US price and date': '[frame.work](https://frame.work/desktop)', 'Operating system': 'Linux; no Windows on 192 GB' },
+          { 'Machine': 'AMD Ryzen AI Halo', 'Memory': '128 GB', 'Bandwidth': '256 GB/s', 'US price and date': '$3,999 (2026-07-06)', 'Operating system': 'Windows 11 or Linux' },
+          { 'Machine': 'Framework Desktop', 'Memory': '192 GB', 'Bandwidth': '273 GB/s', 'US price and date': '$6,799 (2026-10-01)', 'Operating system': 'Linux; no Windows on 192 GB' },
         ],
       },
       buy: {
@@ -195,11 +194,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can two DGX Sparks be combined?',
-            a: 'Yes. NVIDIA states clusters of two or three systems can connect with a direct QSFP cable, and a four-system cluster needs an external 200 GbE switch.',
+            a: 'Yes. NVIDIA states clusters of two or three systems can connect with a direct QSFP cable, and a four-system cluster needs an external 200 GbE switch. The same page also offers an HPC Developer Kit that links four systems in a ring without a switch.',
           },
           {
             q: 'Who sells OEM versions of the DGX Spark?',
-            a: 'NVIDIA names Acer, ASUS, Dell, Gigabyte, HP and MSI as partners for the 64 GB model. NVIDIA\'s 2025 launch announcement also listed Lenovo; we did not verify a Lenovo 64 GB model.',
+            a: 'NVIDIA names Acer, ASUS, Dell, Gigabyte, HP and MSI as partners for the 64 GB model.',
           },
           {
             q: 'How loud is it?',
@@ -219,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can the DGX Spark run a 70B model?',
-            a: 'Yes by memory: NVIDIA states inference on up to 200B parameters on 128 GB and fine-tuning up to 70B. We found no measured 70B speed that we could verify, so we state none.',
+            a: 'Yes by memory: NVIDIA states inference on up to 200B parameters on 128 GB and fine-tuning up to 70B. PromptQuorum has not verified any measured 70B speed, so this page states none.',
           },
         ],
       },
@@ -233,8 +232,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Reported 2026-10-03: 128 GB at $6,950 and the 64 GB OEM start price.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — vLLM serving comparison published 2026-07-06.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Launch review published 2025-10-14 with untuned Ollama results.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Review whose headline compares the Spark with the Ryzen AI Max+ 395; only the headline was read.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Review whose headline compares the Spark with the Ryzen AI Max+ 395.',
           '[Geizhals: PNY NVIDIA DGX Spark Founders Edition](https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html) — German price, read 2027-01-01.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — 192 GB configuration price, published 2026-10-01.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -306,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Hardware: GB10, 20 Arm-Kerne, 128 GB Unified Memory mit 273 GB/s',
           'Preis: ab 8.490 € in Deutschland (2027-01-01); 6.950 $ für 128 GB in den USA (2026-10-03); OEM-Modelle mit 64 GB ab 4.999 $',
-          'vLLM-Test von StorageReview (2026-07-06): Spark in allen 18 Szenarien vor dem Ryzen AI Halo',
+          'vLLM-Test von StorageReview (2026-07-06): Spark in allen 18 Szenarien bei Batch 64 vor dem Ryzen AI Halo',
           'NVIDIA nennt DGX OS (Ubuntu-basiert) als Betriebssystem; Windows wird nicht aufgeführt',
         ],
         updatedDate: '2027-01',
@@ -337,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Speicher: 128 GB LPDDR5x an einem 256-Bit-Bus mit 273 GB/s; NVIDIA gibt Inferenz für Modelle bis 200B Parameter an.',
           'Preis: 128 GB ab 8.490 € in Deutschland und 6.950 $ in den USA; OEM-Modelle mit 64 GB ab 4.999 $.',
-          'Tempo: In StorageReviews vLLM-Serving-Test schlug die Spark den AMD Ryzen AI Halo in allen 18 Szenarien.',
+          'Tempo: In StorageReviews vLLM-Serving-Test schlug die Spark den AMD Ryzen AI Halo in allen 18 Szenarien bei Batch 64.',
           'Clustering: ConnectX-7 mit 200 Gbit/s und zwei QSFP-Anschlüssen koppelt Geräte; NVIDIA gibt 700B Parameter über vier Systeme an.',
           'Software: NVIDIA nennt DGX OS (Ubuntu-basiert) als Betriebssystem. Käufer, die Windows brauchen, sollten sich die Alternativen unten ansehen.',
         ],
@@ -386,15 +387,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Spezifikation': 'Lautstärke (ECMA-109)', 'Detail': '35 dB Schallleistung bei maximaler GPU-Last, 19 dB im Leerlauf' },
           { 'Spezifikation': 'Modellgrößen laut NVIDIA', 'Detail': 'Inferenz bis 200B (128 GB) bzw. 100B (64 GB); Fine-Tuning bis 70B; 400B über zwei Geräte mit 128 GB; 700B über vier' },
         ],
-        note: 'Alle Zeilen stammen von der [Produktseite der NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA gibt an, dass Cluster aus zwei oder drei Systemen ein direktes QSFP-Kabel nutzen können und vier Systeme einen externen 200-GbE-Switch brauchen. Die Seite nennt keine Anzahl der CUDA-Kerne.',
+        note: 'Alle Zeilen stammen von der [Produktseite der NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA gibt an, dass Cluster aus zwei oder drei Systemen ein direktes QSFP-Kabel nutzen können und vier Systeme einen externen 200-GbE-Switch brauchen. Dieselbe Seite bietet außerdem ein HPC Developer Kit an, das vier Systeme ohne Switch im Ring verbindet. Die Seite nennt keine Anzahl der CUDA-Kerne.',
       },
       evidence: {
         id: 'evidence',
         title: 'Was unabhängige Berichte zeigen',
         content: [
           '**Der Direktvergleich mit veröffentlichten Zahlen, den wir gefunden haben, ist der [Test des Ryzen AI Halo von StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), veröffentlicht am 2026-07-06; darin lag die Spark in allen 18 vLLM-Szenarien vorn.** Der Test nutzte Online-Serving unter Linux bei Batch 64 mit sechs Modellen, darunter GPT OSS 120B. In 16 Szenarien lag die Spark um etwa das 1,9- bis 13,4-Fache vorn, in zwei Decode-lastigen Läufen um rund 11–12 %. Derselbe Test vermerkt, dass der Ryzen AI Halo nur einen 10GbE-Anschluss und keine 200G-Fabric hat.',
-          '**Der [Launch-Test von ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), veröffentlicht am 2025-10-14, maß mit nicht optimiertem Ollama 14,48 Token pro Sekunde für gpt-oss 120B und oft über 49 für gpt-oss 20B.** Er beschreibt ein frühes Muster, berichtet von Problemen mit Display und Leerlauf-Energiezuständen und testete nur unter Linux. Leser stellten in den Kommentaren den Wert für 120B infrage; verstehen Sie ihn daher als Wert ab Werk, nicht als Obergrenze.',
-          'Tom\'s Hardware hat einen [Test der DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) veröffentlicht, dessen Überschrift besagt, dass die Spark den Ryzen AI Max+ 395 schlägt; wir konnten nur die Überschrift lesen und nennen daher keine Zahlen daraus. Veröffentlichte Ergebnisse verschieben sich außerdem mit Laufzeitumgebung und Softwareversion.',
+          '**Der [Launch-Test von ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), veröffentlicht am 2025-10-14, maß mit nicht optimiertem Ollama 14,48 Token pro Sekunde für gpt-oss 120B und oft über 49 für gpt-oss 20B.** Er beschreibt ein frühes Muster, berichtet von Problemen mit der Bildausgabe und testete nur unter Linux. Leser stellten in den Kommentaren den Wert für 120B infrage; verstehen Sie ihn daher als Wert ab Werk, nicht als Obergrenze.',
+          'Tom\'s Hardware hat einen [Test der DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) veröffentlicht, dessen Überschrift besagt, dass die Spark den Ryzen AI Max+ 395 schlägt; wir nennen keine Zahlen daraus. Veröffentlichte Ergebnisse verschieben sich außerdem mit Laufzeitumgebung und Softwareversion.',
         ],
       },
       fit: {
@@ -406,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Wählen Sie sie, wenn Ihr Workflow von CUDA oder NVIDIAs KI-Software abhängt und Sie unter Linux arbeiten können.',
           'Wählen Sie sie, wenn Sie zwei Geräte über die 200-Gbit/s-Anschlüsse für größere Modelle koppeln wollen.',
           'Wählen Sie sie für Fine-Tuning-Experimente; NVIDIA gibt Unterstützung bis 70B Parameter an.',
-          'Verzichten Sie, wenn Sie Windows oder mehr als 128 GB brauchen; der Ryzen AI Halo nennt Windows 11 Pro, und der Framework Desktop bietet eine Konfiguration mit 192 GB auf Vorbestellung.',
+          'Verzichten Sie, wenn Sie Windows oder mehr als 128 GB brauchen; der Ryzen AI Halo nennt Windows 11, und der Framework Desktop bietet eine Konfiguration mit 192 GB auf Vorbestellung.',
           'Verzichten Sie, wenn der Preis pro Gigabyte Speicher die Kaufentscheidung bestimmt; die belegte Preistabelle zeigt, wie weit er sich verschoben hat.',
         ],
       },
@@ -414,9 +415,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: 'Alternativen in derselben Klasse',
         items: [
-          '[Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMDs Entwicklerplattform mit 128 GB und Windows 11 Pro oder Linux, aber nur einem 10GbE-Anschluss und im Serving-Test von StorageReview langsamer.',
+          '[Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMDs Entwicklerplattform mit 128 GB und Windows 11 oder Linux, aber nur einem 10GbE-Anschluss und im Serving-Test von StorageReview langsamer.',
           '[Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation): bietet laut [Framework](https://frame.work/desktop) eine Konfiguration mit 192 GB auf Vorbestellung in einem Gehäuse mit 4,5 l; der Stand der Chargen steht auf der zugehörigen Seite.',
-          '[Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation): Daten und datierte Preise stehen auf der eigenen Seite.',
           '[Lokale KI-Workstations: Strix Halo vs. DGX Spark](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): der Kategorievergleich aller Geräte dieser Klasse.',
         ],
       },
@@ -424,12 +424,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Spark im Vergleich mit zwei Alternativen',
         content:
-          '**Die DGX Spark bringt einen 200-Gbit/s-Adapter zum Clustern mit; der AMD Ryzen AI Halo hat einen 10GbE-Anschluss und wurde im Juli 2026 mit 3.999 $ gemeldet.** Jeder Preis trägt das Datum der Meldung.',
+          '**Die DGX Spark bringt einen 200-Gbit/s-Adapter zum Clustern mit; der AMD Ryzen AI Halo hat einen 10GbE-Anschluss und wurde im Juli 2026 mit 3.999 $ gemeldet.** Jeder Preis trägt das Datum der Meldung. Für die beiden Alternativen haben wir keinen geprüften deutschen Preis gefunden, daher stehen sie in US-Dollar.',
         columns: ['Gerät', 'Speicher', 'Bandbreite', 'US-Preis und Datum', 'Betriebssystem'],
         rows: [
           { 'Gerät': 'NVIDIA DGX Spark', 'Speicher': '128 GB', 'Bandbreite': '273 GB/s', 'US-Preis und Datum': '6.950 $ (2026-10-03)', 'Betriebssystem': 'DGX OS (Linux)' },
-          { 'Gerät': 'AMD Ryzen AI Halo', 'Speicher': '128 GB', 'Bandbreite': '256 GB/s', 'US-Preis und Datum': '3.999 $ (2026-07-06)', 'Betriebssystem': 'Windows 11 Pro oder Linux' },
-          { 'Gerät': 'Framework Desktop', 'Speicher': '192 GB', 'Bandbreite': '273 GB/s', 'US-Preis und Datum': '[frame.work](https://frame.work/desktop)', 'Betriebssystem': 'Linux; 192 GB ohne Windows' },
+          { 'Gerät': 'AMD Ryzen AI Halo', 'Speicher': '128 GB', 'Bandbreite': '256 GB/s', 'US-Preis und Datum': '3.999 $ (2026-07-06)', 'Betriebssystem': 'Windows 11 oder Linux' },
+          { 'Gerät': 'Framework Desktop', 'Speicher': '192 GB', 'Bandbreite': '273 GB/s', 'US-Preis und Datum': '6.799 $ (2026-10-01)', 'Betriebssystem': 'Linux; 192 GB ohne Windows' },
         ],
       },
       buy: {
@@ -452,11 +452,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Lassen sich zwei DGX Spark kombinieren?',
-            a: 'Ja. NVIDIA gibt an, dass sich Cluster aus zwei oder drei Systemen mit einem direkten QSFP-Kabel verbinden lassen und ein Cluster aus vier Systemen einen externen 200-GbE-Switch braucht.',
+            a: 'Ja. NVIDIA gibt an, dass sich Cluster aus zwei oder drei Systemen mit einem direkten QSFP-Kabel verbinden lassen und ein Cluster aus vier Systemen einen externen 200-GbE-Switch braucht. Dieselbe Seite bietet außerdem ein HPC Developer Kit an, das vier Systeme ohne Switch im Ring verbindet.',
           },
           {
             q: 'Wer verkauft OEM-Versionen der DGX Spark?',
-            a: 'NVIDIA nennt Acer, ASUS, Dell, Gigabyte, HP und MSI als Partner für das Modell mit 64 GB. In der Ankündigung zum Marktstart 2025 war auch Lenovo aufgeführt; ein Lenovo-Modell mit 64 GB haben wir nicht verifiziert.',
+            a: 'NVIDIA nennt Acer, ASUS, Dell, Gigabyte, HP und MSI als Partner für das Modell mit 64 GB.',
           },
           {
             q: 'Wie laut ist sie?',
@@ -490,8 +490,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Gemeldet am 2026-10-03: 128 GB für 6.950 $ und der OEM-Startpreis für 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — vLLM-Serving-Vergleich, veröffentlicht am 2026-07-06.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Launch-Test vom 2025-10-14 mit Ergebnissen für nicht optimiertes Ollama.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test, dessen Überschrift die Spark mit dem Ryzen AI Max+ 395 vergleicht; nur die Überschrift wurde gelesen.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test, dessen Überschrift die Spark mit dem Ryzen AI Max+ 395 vergleicht.',
           '[Geizhals: PNY NVIDIA DGX Spark Founders Edition](https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html) — Preis in Deutschland, gelesen am 2027-01-01.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — Preis der 192-GB-Konfiguration, veröffentlicht am 2026-10-01.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -563,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Matériel : GB10, 20 cœurs Arm, 128 Go de mémoire unifiée à 273 Go/s',
           'Prix : dès 9 400 € TTC en France (2027-01-01) ; $6,950 pour 128 Go aux États-Unis (2026-10-03) ; modèles OEM 64 Go dès $4,999',
-          'Test vLLM de StorageReview (2026-07-06) : la Spark devant la Ryzen AI Halo dans les 18 scénarios',
+          'Test vLLM de StorageReview (2026-07-06) : la Spark devant la Ryzen AI Halo dans les 18 scénarios à un lot de 64',
           "NVIDIA indique DGX OS (basé sur Ubuntu) comme système d'exploitation ; Windows n'est pas mentionné",
         ],
         updatedDate: '2027-01',
@@ -594,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Mémoire : 128 Go de LPDDR5x sur un bus de 256 bits à 273 Go/s ; NVIDIA indique une inférence sur des modèles jusqu'à 200B de paramètres.",
           'Prix : 128 Go dès 9 400 € TTC en France et $6,950 aux États-Unis ; modèles OEM 64 Go dès $4,999.',
-          "Vitesse : dans le test de service vLLM de StorageReview, le Spark a devancé l'AMD Ryzen AI Halo dans les 18 scénarios.",
+          "Vitesse : dans le test de service vLLM de StorageReview, le Spark a devancé l'AMD Ryzen AI Halo dans les 18 scénarios à un lot de 64.",
           "Clustering : ConnectX-7 à 200 Gbit/s avec deux ports QSFP relie les machines ; NVIDIA indique 700B de paramètres sur quatre systèmes.",
           "Logiciel : NVIDIA indique DGX OS (basé sur Ubuntu) comme système d'exploitation. Les acheteurs qui ont besoin de Windows peuvent regarder les alternatives ci-dessous.",
         ],
@@ -643,15 +645,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Caractéristique': 'Bruit (ECMA-109)', 'Détail': '35 dB de puissance acoustique à pleine charge GPU, 19 dB au repos' },
           { 'Caractéristique': 'Taille de modèles annoncée par NVIDIA', 'Détail': "Inférence jusqu'à 200B (128 Go) ou 100B (64 Go) ; fine-tuning jusqu'à 70B ; 400B sur deux machines de 128 Go ; 700B sur quatre" },
         ],
-        note: "Toutes les lignes proviennent de [la page produit du DGX Spark de NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA indique que des grappes de deux ou trois systèmes peuvent utiliser un câble QSFP direct et que quatre systèmes nécessitent un commutateur 200 GbE externe. La page n'indique pas de nombre de cœurs CUDA.",
+        note: "Toutes les lignes proviennent de [la page produit du DGX Spark de NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA indique que des grappes de deux ou trois systèmes peuvent utiliser un câble QSFP direct et que quatre systèmes nécessitent un commutateur 200 GbE externe. La même page propose aussi un HPC Developer Kit qui relie quatre systèmes en anneau sans commutateur. La page n'indique pas de nombre de cœurs CUDA.",
       },
       evidence: {
         id: 'evidence',
         title: 'Ce que montrent les tests indépendants',
         content: [
           "**Le duel direct avec des chiffres publiés que nous avons trouvé est [le test du Ryzen AI Halo par StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publié le 2026-07-06, où le Spark a mené dans les 18 scénarios vLLM.** Le test a utilisé du service en ligne sous Linux avec un lot de 64 sur six modèles, dont GPT OSS 120B. Le Spark était devant d'environ 1.9x à 13.4x dans 16 scénarios et d'environ 11-12 % dans deux exécutions à décodage dominant. Le même test note que le Ryzen AI Halo n'a qu'un seul port 10GbE et aucune interconnexion 200G.",
-          "**[Le test de lancement de ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publié le 2025-10-14, a mesuré 14.48 tokens par seconde pour gpt-oss 120B avec Ollama non optimisé, et souvent plus de 49 pour gpt-oss 20B.** Il décrit un échantillon précoce, signale des problèmes d'affichage et d'états de veille, et n'a été réalisé que sous Linux. Des lecteurs ont mis en doute le chiffre du 120B dans les commentaires : voyez-y une valeur de sortie d'usine, pas un plafond.",
-          "Tom's Hardware a publié un [test du DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) dont le titre affirme que le Spark bat le Ryzen AI Max+ 395 ; nous n'avons pu lire que le titre et ne citons donc aucun chiffre qui en provienne. Les résultats publiés évoluent aussi avec le moteur d'exécution et la version du logiciel.",
+          "**[Le test de lancement de ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publié le 2025-10-14, a mesuré 14.48 tokens par seconde pour gpt-oss 120B avec Ollama non optimisé, et souvent plus de 49 pour gpt-oss 20B.** Il décrit un échantillon précoce, signale des problèmes d'affichage, et n'a été réalisé que sous Linux. Des lecteurs ont mis en doute le chiffre du 120B dans les commentaires : voyez-y une valeur de sortie d'usine, pas un plafond.",
+          "Tom's Hardware a publié un [test du DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) dont le titre affirme que le Spark bat le Ryzen AI Max+ 395 ; nous n'en citons aucun chiffre. Les résultats publiés évoluent aussi avec le moteur d'exécution et la version du logiciel.",
         ],
       },
       fit: {
@@ -663,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Choisissez-le si votre flux de travail dépend de CUDA ou du logiciel IA de NVIDIA, et si vous pouvez travailler sous Linux.",
           "Choisissez-le si vous comptez relier deux machines par les ports de 200 Gbit/s pour des modèles plus grands.",
           "Choisissez-le pour des expériences de fine-tuning ; NVIDIA indique une prise en charge jusqu'à 70B de paramètres.",
-          "Évitez-le si vous avez besoin de Windows ou de plus de 128 Go ; le Ryzen AI Halo indique Windows 11 Pro, et le Framework Desktop propose une configuration de 192 Go en précommande.",
+          "Évitez-le si vous avez besoin de Windows ou de plus de 128 Go ; le Ryzen AI Halo indique Windows 11, et le Framework Desktop propose une configuration de 192 Go en précommande.",
           "Évitez-le si le prix par gigaoctet de mémoire décide de l'achat ; le tableau des prix sourcés montre de combien il a bougé.",
         ],
       },
@@ -671,9 +673,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: 'Alternatives de la même classe',
         items: [
-          "[Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation) : plateforme développeur de 128 Go d'AMD avec Windows 11 Pro ou Linux, mais un seul port 10GbE et plus lente dans le test de service de StorageReview.",
+          "[Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation) : plateforme développeur de 128 Go d'AMD avec Windows 11 ou Linux, mais un seul port 10GbE et plus lente dans le test de service de StorageReview.",
           "[Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation) : propose une configuration de 192 Go en précommande dans un boîtier de 4.5 L, selon [Framework](https://frame.work/desktop) ; l'état des lots figure sur sa page.",
-          '[Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation): ses caractéristiques et prix datés figurent sur sa page.',
           "[Stations de travail IA locales : AMD Strix Halo contre NVIDIA DGX Spark](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) : le comparatif de catégorie de toutes les machines de cette classe.",
         ],
       },
@@ -681,12 +682,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Spark face à deux alternatives',
         content:
-          '**La DGX Spark embarque un adaptateur 200 Gbit/s pour le clustering ; l’AMD Ryzen AI Halo a un port 10GbE et était annoncée à $3,999 en juillet 2026.** Chaque prix porte sa date de publication.',
+          '**La DGX Spark embarque un adaptateur 200 Gbit/s pour le clustering ; l’AMD Ryzen AI Halo a un port 10GbE et était annoncée à $3,999 en juillet 2026.** Chaque prix porte sa date de publication. Pour les deux alternatives, nous n’avons trouvé aucun prix français vérifié : ils sont indiqués en dollars.',
         columns: ['Machine', 'Mémoire', 'Bande passante', 'Prix US et date', 'Système'],
         rows: [
           { 'Machine': 'NVIDIA DGX Spark', 'Mémoire': '128 Go', 'Bande passante': '273 Go/s', 'Prix US et date': '$6,950 (2026-10-03)', 'Système': 'DGX OS (Linux)' },
-          { 'Machine': 'AMD Ryzen AI Halo', 'Mémoire': '128 Go', 'Bande passante': '256 Go/s', 'Prix US et date': '$3,999 (2026-07-06)', 'Système': 'Windows 11 Pro ou Linux' },
-          { 'Machine': 'Framework Desktop', 'Mémoire': '192 Go', 'Bande passante': '273 Go/s', 'Prix US et date': '[frame.work](https://frame.work/desktop)', 'Système': 'Linux ; pas de Windows en 192 Go' },
+          { 'Machine': 'AMD Ryzen AI Halo', 'Mémoire': '128 Go', 'Bande passante': '256 Go/s', 'Prix US et date': '$3,999 (2026-07-06)', 'Système': 'Windows 11 ou Linux' },
+          { 'Machine': 'Framework Desktop', 'Mémoire': '192 Go', 'Bande passante': '273 Go/s', 'Prix US et date': '$6,799 (2026-10-01)', 'Système': 'Linux ; pas de Windows en 192 Go' },
         ],
       },
       buy: {
@@ -709,11 +710,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Peut-on combiner deux DGX Spark ?',
-            a: "Oui. NVIDIA indique que des grappes de deux ou trois systèmes peuvent se connecter par un câble QSFP direct, et qu'une grappe de quatre systèmes nécessite un commutateur 200 GbE externe.",
+            a: "Oui. NVIDIA indique que des grappes de deux ou trois systèmes peuvent se connecter par un câble QSFP direct, et qu'une grappe de quatre systèmes nécessite un commutateur 200 GbE externe. La même page propose aussi un HPC Developer Kit qui relie quatre systèmes en anneau sans commutateur.",
           },
           {
             q: 'Qui vend des versions OEM du DGX Spark ?',
-            a: "NVIDIA cite Acer, ASUS, Dell, Gigabyte, HP et MSI comme partenaires du modèle de 64 Go. L'annonce de lancement de NVIDIA en 2025 mentionnait aussi Lenovo ; nous n'avons pas vérifié l'existence d'un modèle Lenovo de 64 Go.",
+            a: "NVIDIA cite Acer, ASUS, Dell, Gigabyte, HP et MSI comme partenaires du modèle de 64 Go.",
           },
           {
             q: 'Est-il bruyant ?',
@@ -747,8 +748,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Signalé le 2026-10-03 : 128 Go à $6,950 et prix de départ des modèles OEM de 64 Go.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparaison de service vLLM publiée le 2026-07-06.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Test de lancement publié le 2025-10-14, avec des résultats Ollama non optimisés.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test dont le titre compare le Spark au Ryzen AI Max+ 395 ; seul le titre a été lu.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test dont le titre compare le Spark au Ryzen AI Max+ 395.',
           '[IAMNUC : DGX Spark Founders Edition](https://iamnuc.com/fr/dgx-spark/23810-dgx-spark-3760153658165.html) — prix en France, relevé le 2027-01-01.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — prix de la configuration 192 Go, publié le 2026-10-01.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -820,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'ハードウェア: GB10、Arm 20コア、273GB/sの128GBユニファイドメモリ',
           '価格：米国で128GB版$6,950（2026-10-03）、64GBのOEM版は$4,999から',
-          'StorageReviewのvLLMテスト（2026-07-06）：18シナリオすべてでSparkがRyzen AI Haloを上回る',
+          'StorageReviewのvLLMテスト（2026-07-06）：バッチ64の18シナリオすべてでSparkがRyzen AI Haloを上回る',
           'NVIDIAはOSとしてDGX OS（Ubuntuベース）を挙げており、Windowsの記載はなし',
         ],
         updatedDate: '2027-01',
@@ -851,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'メモリ: 256ビットバス上の128GB LPDDR5xで273GB/s。NVIDIAは最大200Bパラメータのモデルの推論に対応すると述べています。',
           '価格：米国で128GB版は$6,950、64GBのOEM版は$4,999から。',
-          '速度: StorageReviewのvLLMサービングテストでは、18シナリオすべてでSparkがAMD Ryzen AI Haloを上回りました。',
+          '速度: StorageReviewのvLLMサービングテストでは、バッチ64の18シナリオすべてでSparkがAMD Ryzen AI Haloを上回りました。',
           'クラスタリング: 2つのQSFPポートを備えた200GbpsのConnectX-7で機器を接続できます。NVIDIAは4台で700Bパラメータに対応すると述べています。',
           'ソフトウェア: NVIDIAはOSとしてDGX OS（Ubuntuベース）を挙げています。Windowsが必要な人は、下の代替機を検討してください。',
         ],
@@ -899,15 +902,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '騒音（ECMA-109）', '詳細': 'GPU最大負荷時の音響パワー35 dB、アイドル時19 dB' },
           { '項目': 'NVIDIAが示すモデルサイズ', '詳細': '推論は最大200B（128GB）または100B（64GB）、ファインチューニングは最大70B、128GB機2台で400B、4台で700B' },
         ],
-        note: 'すべての行は[NVIDIAのDGX Spark製品ページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)に基づいています。NVIDIAは、2台または3台のクラスタは直接QSFPケーブルで接続でき、4台には外部の200GbEスイッチが必要だと述べています。同ページにCUDAコア数の記載はありません。',
+        note: 'すべての行は[NVIDIAのDGX Spark製品ページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)に基づいています。NVIDIAは、2台または3台のクラスタは直接QSFPケーブルで接続でき、4台には外部の200GbEスイッチが必要だと述べています。同じページには、4台をスイッチなしでリング接続するHPC Developer Kitも掲載されています。同ページにCUDAコア数の記載はありません。',
       },
       evidence: {
         id: 'evidence',
         title: '独立した報道が示すこと',
         content: [
           '**数値が公開されている直接比較で確認できたのは、2026-07-06公開の[StorageReviewによるRyzen AI Haloのレビュー](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)のみで、vLLMの18シナリオすべてでSparkが上回りました。** テストはLinux上でバッチ64のオンラインサービングを行い、GPT OSS 120Bを含む6つのモデルを使用しています。Sparkは16シナリオで約1.9倍〜13.4倍、デコード中心の2つの実行では約11〜12%の差をつけました。同レビューは、Ryzen AI Haloには10GbEポートが1つしかなく、200Gのファブリックがないことにも触れています。',
-          '**2025-10-14公開の[ServeTheHomeのローンチ時レビュー](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)は、チューニングなしのOllamaでgpt-oss 120Bが毎秒14.48トークン、gpt-oss 20Bがしばしば49超と測定しています。** 初期サンプルによるテストで、ディスプレイとアイドル時の電源状態に問題があったと報告しており、テストはLinuxのみです。コメント欄では120Bの数値に疑問を呈する読者もいたため、上限ではなく、初期設定のままの数値として扱ってください。',
-          'Tom\'s Hardwareは、見出しでSparkがRyzen AI Max+ 395を上回るとする[DGX Sparkのレビュー](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)を公開していますが、読めたのは見出しだけだったため、数値は引用していません。公開されている結果は、ランタイムやソフトウェアのバージョンによっても変わります。',
+          '**2025-10-14公開の[ServeTheHomeのローンチ時レビュー](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)は、チューニングなしのOllamaでgpt-oss 120Bが毎秒14.48トークン、gpt-oss 20Bがしばしば49超と測定しています。** 初期サンプルによるテストで、ディスプレイ出力に問題があったと報告しており、テストはLinuxのみです。コメント欄では120Bの数値に疑問を呈する読者もいたため、上限ではなく、初期設定のままの数値として扱ってください。',
+          'Tom\'s Hardwareは、見出しでSparkがRyzen AI Max+ 395を上回るとする[DGX Sparkのレビュー](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)を公開していますが、数値は引用していません。公開されている結果は、ランタイムやソフトウェアのバージョンによっても変わります。',
         ],
       },
       fit: {
@@ -919,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ワークフローがCUDAやNVIDIAのAIソフトウェアに依存しており、Linuxで作業できるなら選んでください。',
           '大きなモデルのために、200Gbpsポートで2台を接続する予定があるなら選んでください。',
           'ファインチューニングの実験にも向いています。NVIDIAは最大70Bパラメータまで対応すると述べています。',
-          'Windowsが必要な場合や、128GBを超えるメモリが必要な場合は見送ってください。Ryzen AI HaloはWindows 11 Proに対応し、Framework Desktopは192GB構成を予約受付中です。',
+          'Windowsが必要な場合や、128GBを超えるメモリが必要な場合は見送ってください。Ryzen AI HaloはWindows 11に対応し、Framework Desktopは192GB構成を予約受付中です。',
           'メモリ容量あたりの価格が購入の決め手なら見送ってください。出典付きの価格表を見れば、どれだけ上昇したかがわかります。',
         ],
       },
@@ -927,9 +930,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: '同じクラスの代替機',
         items: [
-          '[Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMD自身の128GB開発者向けプラットフォーム。Windows 11 ProまたはLinuxに対応しますが、10GbEポートは1つで、StorageReviewのサービングテストではDGX Sparkより低速でした。',
+          '[Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation): AMD自身の128GB開発者向けプラットフォーム。Windows 11またはLinuxに対応しますが、10GbEポートは1つで、StorageReviewのサービングテストではDGX Sparkより低速でした。',
           '[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation): [Framework](https://frame.work/desktop)によると、4.5Lの筐体で192GB構成を予約受付中。バッチの状況は同ページに記載しています。',
-          '[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation)：仕様と日付入りの価格は専用ページをご覧ください。',
           '[ローカルAIワークステーション: Strix Halo vs. DGX Spark](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): このクラスの全機種を比較したカテゴリページ。',
         ],
       },
@@ -937,12 +939,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Sparkと代替2機種の比較',
         content:
-          '**DGX Sparkはクラスタ用の200Gbpsアダプタを備えています。AMD Ryzen AI Haloは10GbEポート1基で、2026年7月に$3,999と報じられました。** 各価格には報道日を付けています。',
+          '**DGX Sparkはクラスタ用の200Gbpsアダプタを備えています。AMD Ryzen AI Haloは10GbEポート1基で、2026年7月に$3,999と報じられました。** 各価格には報道日を付けています。代替2機種は日本での確認済み価格が見つからないため、米ドルで示しています。',
         columns: ['機種', 'メモリ', '帯域幅', '米国価格と日付', 'OS'],
         rows: [
           { '機種': 'NVIDIA DGX Spark', 'メモリ': '128GB', '帯域幅': '273GB/s', '米国価格と日付': '$6,950（2026-10-03）', 'OS': 'DGX OS（Linux）' },
-          { '機種': 'AMD Ryzen AI Halo', 'メモリ': '128GB', '帯域幅': '256GB/s', '米国価格と日付': '$3,999（2026-07-06）', 'OS': 'Windows 11 ProまたはLinux' },
-          { '機種': 'Framework Desktop', 'メモリ': '192GB', '帯域幅': '273GB/s', '米国価格と日付': '[frame.work](https://frame.work/desktop)', 'OS': 'Linux（192GB版はWindowsなし）' },
+          { '機種': 'AMD Ryzen AI Halo', 'メモリ': '128GB', '帯域幅': '256GB/s', '米国価格と日付': '$3,999（2026-07-06）', 'OS': 'Windows 11またはLinux' },
+          { '機種': 'Framework Desktop', 'メモリ': '192GB', '帯域幅': '273GB/s', '米国価格と日付': '$6,799（2026-10-01）', 'OS': 'Linux（192GB版はWindowsなし）' },
         ],
       },
       buy: {
@@ -964,11 +966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DGX Sparkを2台組み合わせられますか？',
-            a: 'はい。NVIDIAは、2台または3台のクラスタは直接QSFPケーブルで接続でき、4台のクラスタには外部の200GbEスイッチが必要だと述べています。',
+            a: 'はい。NVIDIAは、2台または3台のクラスタは直接QSFPケーブルで接続でき、4台のクラスタには外部の200GbEスイッチが必要だと述べています。同じページには、4台をスイッチなしでリング接続するHPC Developer Kitも掲載されています。',
           },
           {
             q: 'DGX SparkのOEM版はどこが販売していますか？',
-            a: 'NVIDIAは、64GBモデルのパートナーとしてAcer、ASUS、Dell、Gigabyte、HP、MSIを挙げています。2025年のローンチ発表ではLenovoも挙がっていましたが、Lenovoの64GBモデルは確認できていません。',
+            a: 'NVIDIAは、64GBモデルのパートナーとしてAcer、ASUS、Dell、Gigabyte、HP、MSIを挙げています。',
           },
           {
             q: '動作音はどれくらいですか？',
@@ -1002,8 +1004,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)：2026-10-03の報道: 128GB版$6,950とOEM 64GB版の開始価格。',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：2026-07-06公開のvLLMサービング比較。',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)：2025-10-14公開のローンチ時レビュー。チューニングなしのOllama結果を掲載。',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：見出しでSparkとRyzen AI Max+ 395を比較するレビュー。読めたのは見出しのみ。',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：見出しでSparkとRyzen AI Max+ 395を比較するレビュー。',
           '[ITmedia PC USER：DGX Sparkの64GB版と価格改定](https://www.itmedia.co.jp/pcuser/articles/2610/02/news072.html) — 2026-10-02。日本国内価格の改定は未発表と報道。',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — 192GB構成の価格、2026-10-01公開。',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -1015,8 +1019,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'datePublished': '2026-10-31',
       'dateModified': '2027-01-01',
       'author': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
+        '@type': 'Person',
+        'name': 'Hans Kuepper',
+        'sameAs': 'https://www.linkedin.com/in/hanskuepper/',
       },
       'publisher': {
         '@type': 'Organization',
@@ -1074,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '硬件：GB10，20个Arm核心，128 GB统一内存，273 GB/s',
           '价格：美国128 GB版$6,950（2026-10-03）；64 GB OEM版$4,999起',
-          'StorageReview的vLLM测试（2026-07-06）：Spark在全部18个场景中领先Ryzen AI Halo',
+          'StorageReview的vLLM测试（2026-07-06）：Spark在批量64的全部18个场景中领先Ryzen AI Halo',
           'NVIDIA将DGX OS（基于Ubuntu）列为操作系统，未列出Windows',
         ],
         updatedDate: '2027-01',
@@ -1105,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '内存：128 GB LPDDR5x，256位总线，273 GB/s；NVIDIA声明可推理最高200B参数的模型。',
           '价格：美国128 GB版$6,950；64 GB OEM版$4,999起。',
-          '速度：在StorageReview的vLLM服务测试中，Spark在全部18个场景中领先AMD Ryzen AI Halo。',
+          '速度：在StorageReview的vLLM服务测试中，Spark在批量64的全部18个场景中领先AMD Ryzen AI Halo。',
           '互联：200 Gbps 的 ConnectX-7（两个QSFP端口）可连接多台机器；NVIDIA声明四台系统可支持700B参数。',
           '软件：NVIDIA将DGX OS（基于Ubuntu）列为操作系统。需要Windows的买家应查看下方的替代品。',
         ],
@@ -1153,15 +1158,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '规格': '噪音 (ECMA-109)', '详情': 'GPU满载时声功率35 dB，空闲时19 dB' },
           { '规格': 'NVIDIA的模型规模声明', '详情': '推理最高200B（128 GB）或100B（64 GB）；微调最高70B；两台128 GB机器可达400B；四台可达700B' },
         ],
-        note: '所有行均来自[NVIDIA的DGX Spark产品页面](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)。NVIDIA声明，两台或三台系统组成的集群可使用直连QSFP线缆，四台则需要外置200 GbE交换机。该页面没有给出CUDA核心数量。',
+        note: '所有行均来自[NVIDIA的DGX Spark产品页面](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)。NVIDIA声明，两台或三台系统组成的集群可使用直连QSFP线缆，四台则需要外置200 GbE交换机。同一页面还提供一款HPC Developer Kit，可将四台系统以环形直连，无需交换机。该页面没有给出CUDA核心数量。',
       },
       evidence: {
         id: 'evidence',
         title: '独立报道显示了什么',
         content: [
           '**我们找到的、有公开数据的正面对比，是[StorageReview对Ryzen AI Halo的评测](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)（发布于2026-07-06），其中Spark在全部18个vLLM场景中领先。** 该测试在Linux上以批量64对六个模型（包括GPT OSS 120B）进行在线服务。Spark在16个场景中领先约1.9倍至13.4倍，在两个解码密集型运行中领先约11-12%。同一评测指出，Ryzen AI Halo只有一个10GbE端口，没有200G互联。',
-          '**[ServeTheHome的发布评测](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)（发布于2025-10-14）测得未调优的Ollama运行gpt-oss 120B为每秒14.48个token，运行gpt-oss 20B则常常超过49。** 该评测使用的是早期样机，报告了显示和空闲电源状态方面的问题，且仅在Linux上测试。评论区的读者对120B的数字提出了质疑，因此请把它视为开箱即用的数字，而不是上限。',
-          'Tom\'s Hardware发表了一篇[DGX Spark评测](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)，其标题称Spark胜过Ryzen AI Max+ 395；我们只能读到标题，因此不引用其中任何数字。已发布的结果也会随运行时和软件版本而变化。',
+          '**[ServeTheHome的发布评测](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)（发布于2025-10-14）测得未调优的Ollama运行gpt-oss 120B为每秒14.48个token，运行gpt-oss 20B则常常超过49。** 该评测使用的是早期样机，报告了显示方面的问题，且仅在Linux上测试。评论区的读者对120B的数字提出了质疑，因此请把它视为开箱即用的数字，而不是上限。',
+          'Tom\'s Hardware发表了一篇[DGX Spark评测](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)，其标题称Spark胜过Ryzen AI Max+ 395；本页不引用其中的数字。已发布的结果也会随运行时和软件版本而变化。',
         ],
       },
       fit: {
@@ -1173,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '如果你的工作流依赖CUDA或NVIDIA的AI软件，并且能在Linux下工作，就选它。',
           '如果你打算通过200 Gbps端口连接两台机器来运行更大的模型，就选它。',
           '如果要做微调实验，就选它；NVIDIA声明支持最高70B参数。',
-          '如果你需要Windows或超过128 GB的内存，就跳过它；Ryzen AI Halo可选Windows 11 Pro，Framework Desktop则提供可预订的192 GB配置。',
+          '如果你需要Windows或超过128 GB的内存，就跳过它；Ryzen AI Halo可选Windows 11，Framework Desktop则提供可预订的192 GB配置。',
           '如果每GB内存的价格是决定购买的因素，就跳过它；有来源的价格表显示了价格上涨的幅度。',
         ],
       },
@@ -1181,9 +1186,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: '同级别的替代品',
         items: [
-          '[Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)：AMD的128 GB开发者平台，可选Windows 11 Pro或Linux，但只有一个10GbE端口，在StorageReview的服务测试中速度较慢。',
+          '[Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)：AMD的128 GB开发者平台，可选Windows 11或Linux，但只有一个10GbE端口，在StorageReview的服务测试中速度较慢。',
           '[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)：据[Framework](https://frame.work/desktop)介绍，提供4.5升机箱的192 GB预订配置；批次状态见其页面。',
-          '[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)：规格与带日期的价格见其专页。',
           '[本地AI工作站：Strix Halo对比DGX Spark](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)：对这一类别所有机器的分类对比。',
         ],
       },
@@ -1191,12 +1195,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Spark与两款替代机型对比',
         content:
-          '**DGX Spark配有用于集群的200 Gbps网络适配器；AMD Ryzen AI Halo只有一个10GbE接口，2026年7月报道价格为$3,999。** 每个价格都标注了报道日期。',
+          '**DGX Spark配有用于集群的200 Gbps网络适配器；AMD Ryzen AI Halo只有一个10GbE接口，2026年7月报道价格为$3,999。** 每个价格都标注了报道日期。两款替代机型没有可核实的本地价格，因此以美元列出。',
         columns: ['机型', '内存', '带宽', '美国价格与日期', '操作系统'],
         rows: [
           { '机型': 'NVIDIA DGX Spark', '内存': '128 GB', '带宽': '273 GB/s', '美国价格与日期': '$6,950（2026-10-03）', '操作系统': 'DGX OS（Linux）' },
-          { '机型': 'AMD Ryzen AI Halo', '内存': '128 GB', '带宽': '256 GB/s', '美国价格与日期': '$3,999（2026-07-06）', '操作系统': 'Windows 11 Pro或Linux' },
-          { '机型': 'Framework Desktop', '内存': '192 GB', '带宽': '273 GB/s', '美国价格与日期': '[frame.work](https://frame.work/desktop)', '操作系统': 'Linux；192 GB版无Windows' },
+          { '机型': 'AMD Ryzen AI Halo', '内存': '128 GB', '带宽': '256 GB/s', '美国价格与日期': '$3,999（2026-07-06）', '操作系统': 'Windows 11或Linux' },
+          { '机型': 'Framework Desktop', '内存': '192 GB', '带宽': '273 GB/s', '美国价格与日期': '$6,799（2026-10-01）', '操作系统': 'Linux；192 GB版无Windows' },
         ],
       },
       buy: {
@@ -1218,11 +1222,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '两台DGX Spark可以组合使用吗？',
-            a: '可以。NVIDIA声明，两台或三台系统组成的集群可以通过直连QSFP线缆连接，四台系统的集群则需要外置200 GbE交换机。',
+            a: '可以。NVIDIA声明，两台或三台系统组成的集群可以通过直连QSFP线缆连接，四台系统的集群则需要外置200 GbE交换机。同一页面还提供一款HPC Developer Kit，可将四台系统以环形直连，无需交换机。',
           },
           {
             q: '谁在销售DGX Spark的OEM版本？',
-            a: 'NVIDIA将Acer、ASUS、Dell、Gigabyte、HP和MSI列为64 GB机型的合作伙伴。NVIDIA 2025年的发布公告中还列出了Lenovo；我们没有核实Lenovo是否有64 GB机型。',
+            a: 'NVIDIA将Acer、ASUS、Dell、Gigabyte、HP和MSI列为64 GB机型的合作伙伴。',
           },
           {
             q: '它的噪音大吗？',
@@ -1256,7 +1260,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)：2026-10-03报道：128 GB为$6,950，以及64 GB OEM起售价。',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：2026-07-06发布的vLLM服务对比。',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)：2025-10-14发布的发布评测，含未调优的Ollama结果。',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：标题将Spark与Ryzen AI Max+ 395对比的评测；仅阅读了标题。',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：标题将Spark与Ryzen AI Max+ 395对比的评测。',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — 192 GB配置价格，发布于2026-10-01。',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -1268,8 +1274,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'datePublished': '2026-10-31',
       'dateModified': '2027-01-01',
       'author': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
+        '@type': 'Person',
+        'name': 'Hans Kuepper',
+        'sameAs': 'https://www.linkedin.com/in/hanskuepper/',
       },
       'publisher': {
         '@type': 'Organization',
@@ -1327,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Hardware: GB10, 20 núcleos Arm, 128 GB de memoria unificada a 273 GB/s',
           'Precio: 7.999 € en España (2027-01-01); $6,950 por 128 GB en EE. UU. (2026-10-03); modelos OEM de 64 GB desde $4,999',
-          'Prueba vLLM de StorageReview (2026-07-06): la Spark por delante del Ryzen AI Halo en los 18 escenarios',
+          'Prueba vLLM de StorageReview (2026-07-06): la Spark por delante del Ryzen AI Halo en los 18 escenarios con batch 64',
           'NVIDIA indica DGX OS (basado en Ubuntu) como sistema operativo; no menciona Windows',
         ],
         updatedDate: '2027-01',
@@ -1358,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Memoria: 128 GB de LPDDR5x en un bus de 256 bits a 273 GB/s; NVIDIA indica inferencia con modelos de hasta 200B parámetros.',
           'Precio: 128 GB por 7.999 € en España y $6,950 en EE. UU.; modelos OEM de 64 GB desde $4,999.',
-          'Velocidad: en la prueba de servicio con vLLM de StorageReview, la Spark superó al AMD Ryzen AI Halo en los 18 escenarios.',
+          'Velocidad: en la prueba de servicio con vLLM de StorageReview, la Spark superó al AMD Ryzen AI Halo en los 18 escenarios con batch 64.',
           'Clustering: ConnectX-7 de 200 Gbps con dos puertos QSFP enlaza equipos; NVIDIA indica 700B parámetros con cuatro sistemas.',
           'Software: NVIDIA indica DGX OS (basado en Ubuntu) como sistema operativo. Quien necesite Windows debería mirar las alternativas de abajo.',
         ],
@@ -1407,15 +1414,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificación': 'Ruido (ECMA-109)', 'Detalle': '35 dB de potencia sonora con GPU a máxima carga, 19 dB en reposo' },
           { 'Especificación': 'Tamaños de modelo según NVIDIA', 'Detalle': 'Inferencia hasta 200B (128 GB) o 100B (64 GB); fine-tuning hasta 70B; 400B con dos cajas de 128 GB; 700B con cuatro' },
         ],
-        note: 'Todas las filas proceden de la [página de producto de la DGX Spark de NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA indica que los clústeres de dos o tres sistemas pueden usar un cable QSFP directo y que cuatro necesitan un switch externo de 200 GbE. La página no indica el número de núcleos CUDA.',
+        note: 'Todas las filas proceden de la [página de producto de la DGX Spark de NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA indica que los clústeres de dos o tres sistemas pueden usar un cable QSFP directo y que cuatro necesitan un switch externo de 200 GbE. La misma página ofrece además un HPC Developer Kit que une cuatro sistemas en anillo sin switch. La página no indica el número de núcleos CUDA.',
       },
       evidence: {
         id: 'evidence',
         title: 'Qué muestran los informes independientes',
         content: [
           '**El cara a cara con cifras publicadas que encontramos es la [reseña del Ryzen AI Halo de StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publicada el 2026-07-06, en la que la Spark ganó en los 18 escenarios de vLLM.** La prueba usó servicio en línea en Linux con batch 64 y seis modelos, entre ellos GPT OSS 120B. La Spark fue más rápida entre aproximadamente 1.9x y 13.4x en 16 escenarios y en torno a un 11-12% en dos ejecuciones centradas en la decodificación. La misma reseña señala que el Ryzen AI Halo tiene un único puerto 10GbE y ninguna red de 200G.',
-          '**La [reseña de lanzamiento de ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publicada el 2025-10-14, midió Ollama sin ajustes en 14.48 tokens por segundo con gpt-oss 120B y a menudo más de 49 con gpt-oss 20B.** Describe una muestra temprana, informa de problemas de pantalla y de estados de bajo consumo, y probó solo Linux. Lectores en sus comentarios cuestionaron la cifra del 120B, así que tómala como un valor de fábrica, no como un techo.',
-          'Tom\'s Hardware publicó una [reseña de la DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) cuyo titular dice que la Spark supera al Ryzen AI Max+ 395; solo pudimos leer el titular, así que no citamos ninguna cifra de ella. Los resultados publicados también cambian según el runtime y la versión del software.',
+          '**La [reseña de lanzamiento de ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publicada el 2025-10-14, midió Ollama sin ajustes en 14.48 tokens por segundo con gpt-oss 120B y a menudo más de 49 con gpt-oss 20B.** Describe una muestra temprana, informa de problemas de pantalla, y probó solo Linux. Lectores en sus comentarios cuestionaron la cifra del 120B, así que tómala como un valor de fábrica, no como un techo.',
+          'Tom\'s Hardware publicó una [reseña de la DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) cuyo titular dice que la Spark supera al Ryzen AI Max+ 395; no citamos ninguna cifra de ella. Los resultados publicados también cambian según el runtime y la versión del software.',
         ],
       },
       fit: {
@@ -1427,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Elígela si tu flujo de trabajo depende de CUDA o del software de IA de NVIDIA y puedes trabajar en Linux.',
           'Elígela si piensas enlazar dos cajas con los puertos de 200 Gbps para modelos más grandes.',
           'Elígela para experimentos de fine-tuning; NVIDIA indica compatibilidad hasta 70B parámetros.',
-          'Descártala si necesitas Windows o más de 128 GB; la Ryzen AI Halo incluye Windows 11 Pro y la Framework Desktop ofrece una configuración de 192 GB en reserva.',
+          'Descártala si necesitas Windows o más de 128 GB; la Ryzen AI Halo incluye Windows 11 y la Framework Desktop ofrece una configuración de 192 GB en reserva.',
           'Descártala si el precio por gigabyte de memoria decide la compra; la tabla de precios con fuentes muestra cuánto se ha movido.',
         ],
       },
@@ -1435,9 +1442,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: 'Alternativas de la misma clase',
         items: [
-          '[Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation): la plataforma de desarrollo de 128 GB de AMD con Windows 11 Pro o Linux, pero con un único puerto 10GbE y más lenta en la prueba de servicio de StorageReview.',
+          '[Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation): la plataforma de desarrollo de 128 GB de AMD con Windows 11 o Linux, pero con un único puerto 10GbE y más lenta en la prueba de servicio de StorageReview.',
           '[Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation): ofrece una configuración de 192 GB en reserva en un chasis de 4.5 L, según [Framework](https://frame.work/desktop); el estado de los lotes está en su página.',
-          '[Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation): sus especificaciones y precios con fecha están en su página.',
           '[Estaciones de trabajo de IA local: Strix Halo vs. DGX Spark](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): la comparativa de categoría con todas las máquinas de esta clase.',
         ],
       },
@@ -1445,12 +1451,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Spark frente a dos alternativas',
         content:
-          '**La DGX Spark incorpora un adaptador de 200 Gbps para clústeres; el AMD Ryzen AI Halo tiene un puerto 10GbE y se publicó a $3,999 en julio de 2026.** Cada precio indica su fecha de publicación.',
+          '**La DGX Spark incorpora un adaptador de 200 Gbps para clústeres; el AMD Ryzen AI Halo tiene un puerto 10GbE y se publicó a $3,999 en julio de 2026.** Cada precio indica su fecha de publicación. Para las dos alternativas no encontramos un precio verificado en España, por eso figuran en dólares.',
         columns: ['Equipo', 'Memoria', 'Ancho de banda', 'Precio EE. UU. y fecha', 'Sistema operativo'],
         rows: [
           { 'Equipo': 'NVIDIA DGX Spark', 'Memoria': '128 GB', 'Ancho de banda': '273 GB/s', 'Precio EE. UU. y fecha': '$6,950 (2026-10-03)', 'Sistema operativo': 'DGX OS (Linux)' },
-          { 'Equipo': 'AMD Ryzen AI Halo', 'Memoria': '128 GB', 'Ancho de banda': '256 GB/s', 'Precio EE. UU. y fecha': '$3,999 (2026-07-06)', 'Sistema operativo': 'Windows 11 Pro o Linux' },
-          { 'Equipo': 'Framework Desktop', 'Memoria': '192 GB', 'Ancho de banda': '273 GB/s', 'Precio EE. UU. y fecha': '[frame.work](https://frame.work/desktop)', 'Sistema operativo': 'Linux; sin Windows en 192 GB' },
+          { 'Equipo': 'AMD Ryzen AI Halo', 'Memoria': '128 GB', 'Ancho de banda': '256 GB/s', 'Precio EE. UU. y fecha': '$3,999 (2026-07-06)', 'Sistema operativo': 'Windows 11 o Linux' },
+          { 'Equipo': 'Framework Desktop', 'Memoria': '192 GB', 'Ancho de banda': '273 GB/s', 'Precio EE. UU. y fecha': '$6,799 (2026-10-01)', 'Sistema operativo': 'Linux; sin Windows en 192 GB' },
         ],
       },
       buy: {
@@ -1473,11 +1479,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Se pueden combinar dos DGX Spark?',
-            a: 'Sí. NVIDIA indica que los clústeres de dos o tres sistemas pueden conectarse con un cable QSFP directo y que un clúster de cuatro sistemas necesita un switch externo de 200 GbE.',
+            a: 'Sí. NVIDIA indica que los clústeres de dos o tres sistemas pueden conectarse con un cable QSFP directo y que un clúster de cuatro sistemas necesita un switch externo de 200 GbE. La misma página ofrece además un HPC Developer Kit que une cuatro sistemas en anillo sin switch.',
           },
           {
             q: '¿Quién vende versiones OEM de la DGX Spark?',
-            a: 'NVIDIA nombra a Acer, ASUS, Dell, Gigabyte, HP y MSI como socios del modelo de 64 GB. El anuncio de lanzamiento de NVIDIA de 2025 también incluía a Lenovo; no verificamos un modelo de 64 GB de Lenovo.',
+            a: 'NVIDIA nombra a Acer, ASUS, Dell, Gigabyte, HP y MSI como socios del modelo de 64 GB.',
           },
           {
             q: '¿Qué tan ruidosa es?',
@@ -1511,8 +1517,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Informado el 2026-10-03: 128 GB a $6,950 y precio inicial OEM de 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparación de servicio con vLLM publicada el 2026-07-06.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Reseña de lanzamiento publicada el 2025-10-14 con resultados de Ollama sin ajustes.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Reseña cuyo titular compara la Spark con el Ryzen AI Max+ 395; solo se leyó el titular.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Reseña cuyo titular compara la Spark con el Ryzen AI Max+ 395.',
           '[PcComponentes: NVIDIA DGX Spark](https://www.pccomponentes.com/mini-pc-pc-sobremesa-nvidia-dgx-spark-gb10-128gb-4tb-ssd-nvidia-blackwell-dgx-os-wifi7-bluetooth-54) — precio en España, leído el 2027-01-01.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — precio de la configuración de 192 GB, publicado el 2026-10-01.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -1584,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Hardware: GB10, 20 núcleos Arm, 128 GB de memória unificada a 273 GB/s',
           'Preço: $6,950 por 128 GB nos EUA (2026-10-03); modelos OEM de 64 GB a partir de $4,999',
-          'Teste vLLM da StorageReview (2026-07-06): a Spark à frente do Ryzen AI Halo nos 18 cenários',
+          'Teste vLLM da StorageReview (2026-07-06): a Spark à frente do Ryzen AI Halo nos 18 cenários em batch 64',
           'A NVIDIA lista o DGX OS (baseado em Ubuntu) como sistema operacional; Windows não consta',
         ],
         updatedDate: '2027-01',
@@ -1615,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Memória: 128 GB de LPDDR5x em um barramento de 256 bits a 273 GB/s; a NVIDIA indica inferência de modelos de até 200B parâmetros.',
           'Preço: 128 GB por $6,950 nos EUA; modelos OEM de 64 GB a partir de $4,999.',
-          'Velocidade: no teste de serving com vLLM da StorageReview, o Spark superou o AMD Ryzen AI Halo nos 18 cenários.',
+          'Velocidade: no teste de serving com vLLM da StorageReview, o Spark superou o AMD Ryzen AI Halo nos 18 cenários em batch 64.',
           'Clustering: ConnectX-7 de 200 Gbps com duas portas QSFP liga caixas entre si; a NVIDIA indica 700B parâmetros com quatro sistemas.',
           'Software: a NVIDIA lista o DGX OS (baseado em Ubuntu) como sistema operacional. Quem precisa de Windows deve olhar as alternativas abaixo.',
         ],
@@ -1663,15 +1671,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificação': 'Ruído (ECMA-109)', 'Detalhe': '35 dB de potência sonora com GPU em carga máxima, 19 dB em repouso' },
           { 'Especificação': 'Afirmações da NVIDIA sobre tamanho de modelo', 'Detalhe': 'Inferência até 200B (128 GB) ou 100B (64 GB); fine-tuning até 70B; 400B com duas caixas de 128 GB; 700B com quatro' },
         ],
-        note: 'Todas as linhas vêm da [página de produto do DGX Spark da NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). A NVIDIA indica que clusters de dois ou três sistemas podem usar um cabo QSFP direto e que quatro precisam de um switch externo de 200 GbE. A página não informa a quantidade de núcleos CUDA.',
+        note: 'Todas as linhas vêm da [página de produto do DGX Spark da NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). A NVIDIA indica que clusters de dois ou três sistemas podem usar um cabo QSFP direto e que quatro precisam de um switch externo de 200 GbE. A mesma página também oferece um HPC Developer Kit que liga quatro sistemas em anel sem switch. A página não informa a quantidade de núcleos CUDA.',
       },
       evidence: {
         id: 'evidence',
         title: 'O que mostram os relatos independentes',
         content: [
           '**O confronto direto com números publicados que encontramos é a [análise do Ryzen AI Halo da StorageReview](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark), publicada em 2026-07-06, na qual o Spark liderou os 18 cenários com vLLM.** O teste usou serving online no Linux em batch 64 com seis modelos, incluindo o GPT OSS 120B. O Spark ficou à frente por cerca de 1.9x a 13.4x em 16 cenários e por cerca de 11-12% em duas execuções com carga predominante de decode. A mesma análise observa que o Ryzen AI Halo tem uma única porta 10GbE e nenhuma malha de 200G.',
-          '**A [análise de lançamento da ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publicada em 2025-10-14, mediu o Ollama sem ajustes em 14.48 tokens por segundo para o gpt-oss 120B e, muitas vezes, mais de 49 para o gpt-oss 20B.** Ela descreve uma amostra inicial, relata problemas de vídeo e de estados de baixo consumo em repouso e testou apenas Linux. Leitores nos comentários questionaram o valor do 120B, então trate-o como um número de fábrica, não como um teto.',
-          'A Tom\'s Hardware publicou uma [análise do DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) cuja manchete diz que o Spark supera o Ryzen AI Max+ 395; só conseguimos ler a manchete, por isso não citamos nenhum número dela. Os resultados publicados também mudam conforme o runtime e a versão do software.',
+          '**A [análise de lançamento da ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/), publicada em 2025-10-14, mediu o Ollama sem ajustes em 14.48 tokens por segundo para o gpt-oss 120B e, muitas vezes, mais de 49 para o gpt-oss 20B.** Ela descreve uma amostra inicial, relata problemas de vídeo e testou apenas Linux. Leitores nos comentários questionaram o valor do 120B, então trate-o como um número de fábrica, não como um teto.',
+          'A Tom\'s Hardware publicou uma [análise do DGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) cuja manchete diz que o Spark supera o Ryzen AI Max+ 395; não citamos nenhum número dela. Os resultados publicados também mudam conforme o runtime e a versão do software.',
         ],
       },
       fit: {
@@ -1683,7 +1691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Escolha-o se o seu fluxo de trabalho depende de CUDA ou do software de IA da NVIDIA e você consegue trabalhar em Linux.',
           'Escolha-o se pretende ligar duas caixas pelas portas de 200 Gbps para rodar modelos maiores.',
           'Escolha-o para experimentos de fine-tuning; a NVIDIA indica suporte até 70B parâmetros.',
-          'Evite-o se precisa de Windows ou de mais de 128 GB; o Ryzen AI Halo lista Windows 11 Pro e o Framework Desktop oferece uma configuração de 192 GB em pré-encomenda.',
+          'Evite-o se precisa de Windows ou de mais de 128 GB; o Ryzen AI Halo lista Windows 11 e o Framework Desktop oferece uma configuração de 192 GB em pré-encomenda.',
           'Evite-o se o preço por gigabyte de memória decide a compra; a tabela de preços com fontes mostra o quanto ele subiu.',
         ],
       },
@@ -1691,9 +1699,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: 'Alternativas na mesma classe',
         items: [
-          '[Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation): a plataforma de 128 GB da AMD para desenvolvedores, com Windows 11 Pro ou Linux, mas com uma única porta 10GbE e mais lenta no teste de serving da StorageReview.',
+          '[Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation): a plataforma de 128 GB da AMD para desenvolvedores, com Windows 11 ou Linux, mas com uma única porta 10GbE e mais lenta no teste de serving da StorageReview.',
           '[Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation): oferece uma configuração de 192 GB em pré-encomenda em um gabinete de 4.5 L, segundo a [Framework](https://frame.work/desktop); o status do lote está na página dele.',
-          '[Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation): as especificações e preços com data estão na página própria.',
           '[Workstations de IA local: Strix Halo vs. DGX Spark](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): a comparação da categoria com todas as máquinas desta classe.',
         ],
       },
@@ -1701,12 +1708,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Spark comparada com duas alternativas',
         content:
-          '**A DGX Spark traz um adaptador de 200 Gbps para cluster; o AMD Ryzen AI Halo tem uma porta 10GbE e foi noticiado a $3,999 em julho de 2026.** Cada preço traz a data da publicação.',
+          '**A DGX Spark traz um adaptador de 200 Gbps para cluster; o AMD Ryzen AI Halo tem uma porta 10GbE e foi noticiado a $3,999 em julho de 2026.** Cada preço traz a data da publicação. Para as duas alternativas não encontramos preço verificado no Brasil, por isso aparecem em dólares.',
         columns: ['Máquina', 'Memória', 'Largura de banda', 'Preço EUA e data', 'Sistema'],
         rows: [
           { 'Máquina': 'NVIDIA DGX Spark', 'Memória': '128 GB', 'Largura de banda': '273 GB/s', 'Preço EUA e data': '$6,950 (2026-10-03)', 'Sistema': 'DGX OS (Linux)' },
-          { 'Máquina': 'AMD Ryzen AI Halo', 'Memória': '128 GB', 'Largura de banda': '256 GB/s', 'Preço EUA e data': '$3,999 (2026-07-06)', 'Sistema': 'Windows 11 Pro ou Linux' },
-          { 'Máquina': 'Framework Desktop', 'Memória': '192 GB', 'Largura de banda': '273 GB/s', 'Preço EUA e data': '[frame.work](https://frame.work/desktop)', 'Sistema': 'Linux; sem Windows em 192 GB' },
+          { 'Máquina': 'AMD Ryzen AI Halo', 'Memória': '128 GB', 'Largura de banda': '256 GB/s', 'Preço EUA e data': '$3,999 (2026-07-06)', 'Sistema': 'Windows 11 ou Linux' },
+          { 'Máquina': 'Framework Desktop', 'Memória': '192 GB', 'Largura de banda': '273 GB/s', 'Preço EUA e data': '$6,799 (2026-10-01)', 'Sistema': 'Linux; sem Windows em 192 GB' },
         ],
       },
       buy: {
@@ -1728,11 +1735,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dois DGX Spark podem ser combinados?',
-            a: 'Sim. A NVIDIA indica que clusters de dois ou três sistemas podem se conectar com um cabo QSFP direto, e um cluster de quatro sistemas precisa de um switch externo de 200 GbE.',
+            a: 'Sim. A NVIDIA indica que clusters de dois ou três sistemas podem se conectar com um cabo QSFP direto, e um cluster de quatro sistemas precisa de um switch externo de 200 GbE. A mesma página também oferece um HPC Developer Kit que liga quatro sistemas em anel sem switch.',
           },
           {
             q: 'Quem vende versões OEM do DGX Spark?',
-            a: 'A NVIDIA cita Acer, ASUS, Dell, Gigabyte, HP e MSI como parceiros do modelo de 64 GB. O anúncio de lançamento da NVIDIA em 2025 também listou a Lenovo; não verificamos um modelo de 64 GB da Lenovo.',
+            a: 'A NVIDIA cita Acer, ASUS, Dell, Gigabyte, HP e MSI como parceiros do modelo de 64 GB.',
           },
           {
             q: 'Ele faz muito barulho?',
@@ -1766,7 +1773,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Reportado em 2026-10-03: 128 GB a $6,950 e o preço inicial OEM de 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparação de serving com vLLM publicada em 2026-07-06.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Análise de lançamento publicada em 2025-10-14 com resultados do Ollama sem ajustes.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Análise cuja manchete compara o Spark com o Ryzen AI Max+ 395; só a manchete foi lida.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Análise cuja manchete compara o Spark com o Ryzen AI Max+ 395.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — preço da configuração de 192 GB, publicado em 2026-10-01.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -1838,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'العتاد: GB10، و20 نواة Arm، وذاكرة موحدة 128 GB بسرعة 273 GB/s',
           'السعر: $6,950 لنسخة 128 GB في أمريكا (2026-10-03)؛ نسخ OEM بسعة 64 GB من $4,999',
-          'اختبار vLLM من StorageReview (2026-07-06): تقدمت Spark على Ryzen AI Halo في السيناريوهات الـ18 كلها',
+          'اختبار vLLM من StorageReview (2026-07-06): تقدمت Spark على Ryzen AI Halo في السيناريوهات الـ18 كلها عند دفعة 64',
           'تذكر NVIDIA نظام DGX OS (القائم على Ubuntu) كنظام تشغيل؛ ولا تذكر ويندوز',
         ],
         updatedDate: '2027-01',
@@ -1869,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الذاكرة: 128 GB من LPDDR5x على ناقل بعرض 256 بت بسرعة 273 GB/s؛ وتذكر NVIDIA أنه يدعم الاستدلال على نماذج تصل إلى 200B معامل.',
           'السعر: $6,950 لنسخة 128 GB في أمريكا؛ ونسخ OEM بسعة 64 GB من $4,999.',
-          'السرعة: في اختبار خدمة vLLM من StorageReview تفوّق Spark على AMD Ryzen AI Halo في جميع السيناريوهات الـ18.',
+          'السرعة: في اختبار خدمة vLLM من StorageReview تفوّق Spark على AMD Ryzen AI Halo في جميع السيناريوهات الـ18 عند دفعة 64.',
           'الربط: يربط ConnectX-7 بسرعة 200 Gbps ومنفذي QSFP الأجهزة ببعضها؛ وتذكر NVIDIA نماذج بحجم 700B معامل عبر أربعة أنظمة.',
           'البرمجيات: تذكر NVIDIA نظام DGX OS (القائم على Ubuntu) كنظام تشغيل. على من يحتاج ويندوز أن ينظر في البدائل أدناه.',
         ],
@@ -1917,15 +1926,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المواصفة': 'الضوضاء (ECMA-109)', 'التفاصيل': 'قدرة صوتية 35 dB عند أقصى حمل للرسومات، و19 dB في وضع الخمول' },
           { 'المواصفة': 'ادعاءات NVIDIA لحجم النماذج', 'التفاصيل': 'استدلال حتى 200B (128 GB) أو 100B (64 GB)؛ ضبط دقيق حتى 70B؛ 400B عبر جهازين بذاكرة 128 GB؛ 700B عبر أربعة' },
         ],
-        note: 'جميع الصفوف مأخوذة من [صفحة منتج NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). تذكر NVIDIA أن مجموعات من جهازين أو ثلاثة يمكن ربطها بكابل QSFP مباشر، وأن أربعة أجهزة تحتاج إلى مبدّل 200 GbE خارجي. ولا تذكر الصفحة عدد أنوية CUDA.',
+        note: 'جميع الصفوف مأخوذة من [صفحة منتج NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). تذكر NVIDIA أن مجموعات من جهازين أو ثلاثة يمكن ربطها بكابل QSFP مباشر، وأن أربعة أجهزة تحتاج إلى مبدّل 200 GbE خارجي. وتعرض الصفحة نفسها أيضًا حزمة HPC Developer Kit تربط أربعة أجهزة في حلقة دون مبدّل. ولا تذكر الصفحة عدد أنوية CUDA.',
       },
       evidence: {
         id: 'evidence',
         title: 'ما الذي تُظهره التقارير المستقلة',
         content: [
           '**المواجهة المباشرة التي وجدنا لها أرقامًا منشورة هي [مراجعة StorageReview لـRyzen AI Halo](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)، المنشورة في 2026-07-06، حيث تقدّم Spark في جميع سيناريوهات vLLM الـ18.** استخدم الاختبار خدمة عبر الإنترنت على لينكس بدفعة 64 مع ستة نماذج، منها GPT OSS 120B. تقدّم Spark بنحو 1.9x إلى 13.4x في 16 سيناريو، وبنحو 11-12% في تشغيلين يعتمدان على فك الترميز (decode). وتذكر المراجعة نفسها أن Ryzen AI Halo يملك منفذ 10GbE واحدًا فقط ولا يملك نسيج 200G.',
-          '**[مراجعة ServeTheHome عند الإطلاق](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)، المنشورة في 2025-10-14، قاست Ollama دون ضبط عند 14.48 توكن في الثانية لنموذج gpt-oss 120B، وغالبًا فوق 49 لنموذج gpt-oss 20B.** تصف المراجعة عينة مبكرة، وتذكر مشكلات في الشاشة وفي حالة الطاقة أثناء الخمول، واختبرت لينكس فقط. وشكّك قراء في تعليقاتها في رقم 120B، فاعتبره رقمًا جاهزًا من العلبة وليس حدًا أعلى.',
-          'نشرت Tom\'s Hardware [مراجعة لـDGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) يقول عنوانها إن Spark يتفوق على Ryzen AI Max+ 395؛ ولم نستطع قراءة سوى العنوان، فلا نستشهد بأي أرقام منها. كما تتغير النتائج المنشورة بتغير بيئة التشغيل وإصدار البرنامج.',
+          '**[مراجعة ServeTheHome عند الإطلاق](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)، المنشورة في 2025-10-14، قاست Ollama دون ضبط عند 14.48 توكن في الثانية لنموذج gpt-oss 120B، وغالبًا فوق 49 لنموذج gpt-oss 20B.** تصف المراجعة عينة مبكرة، وتذكر مشكلات في العرض على الشاشة، واختبرت لينكس فقط. وشكّك قراء في تعليقاتها في رقم 120B، فاعتبره رقمًا جاهزًا من العلبة وليس حدًا أعلى.',
+          'نشرت Tom\'s Hardware [مراجعة لـDGX Spark](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) يقول عنوانها إن Spark يتفوق على Ryzen AI Max+ 395؛ ولا نستشهد بأي أرقام منها. كما تتغير النتائج المنشورة بتغير بيئة التشغيل وإصدار البرنامج.',
         ],
       },
       fit: {
@@ -1937,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'اختره إذا كان عملك يعتمد على CUDA أو برمجيات NVIDIA للذكاء الاصطناعي، وتستطيع العمل على لينكس.',
           'اختره إذا كنت تخطط لربط جهازين عبر منفذَي 200 Gbps لتشغيل نماذج أكبر.',
           'اختره لتجارب الضبط الدقيق (fine-tuning)؛ إذ تذكر NVIDIA دعمًا حتى 70B معامل.',
-          'تجاوزه إذا كنت تحتاج ويندوز أو أكثر من 128 GB؛ فـRyzen AI Halo يدعم ويندوز 11 Pro، ويقدّم Framework Desktop إعدادًا بذاكرة 192 GB بالطلب المسبق.',
+          'تجاوزه إذا كنت تحتاج ويندوز أو أكثر من 128 GB؛ فـRyzen AI Halo يدعم ويندوز 11، ويقدّم Framework Desktop إعدادًا بذاكرة 192 GB بالطلب المسبق.',
           'تجاوزه إذا كان سعر الغيغابايت من الذاكرة هو ما يحسم الشراء؛ فجدول الأسعار الموثق يُظهر مدى ارتفاعه.',
         ],
       },
@@ -1945,9 +1954,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: 'بدائل من الفئة نفسها',
         items: [
-          '[Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation): منصة المطورين من AMD بذاكرة 128 GB مع ويندوز 11 Pro أو لينكس، لكن بمنفذ 10GbE واحد، وأبطأ في اختبار الخدمة من StorageReview.',
+          '[Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation): منصة المطورين من AMD بذاكرة 128 GB مع ويندوز 11 أو لينكس، لكن بمنفذ 10GbE واحد، وأبطأ في اختبار الخدمة من StorageReview.',
           '[Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation): يقدّم إعدادًا بذاكرة 192 GB بالطلب المسبق في هيكل بسعة 4.5 L، بحسب [Framework](https://frame.work/desktop)؛ وتوجد حالة الدفعات في صفحته.',
-          '[Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation): المواصفات والأسعار المؤرخة في صفحته الخاصة.',
           '[محطات عمل الذكاء الاصطناعي المحلي: Strix Halo مقابل DGX Spark](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): المقارنة الشاملة لجميع الأجهزة في هذه الفئة.',
         ],
       },
@@ -1955,12 +1963,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'مقارنة NVIDIA DGX Spark ببديلين',
         content:
-          '**يأتي DGX Spark بمحوّل 200 Gbps لربط الأجهزة؛ أما AMD Ryzen AI Halo ففيه منفذ 10GbE واحد وذُكر سعره $3,999 في يوليو 2026.** يحمل كل سعر تاريخ نشره.',
+          '**يأتي DGX Spark بمحوّل 200 Gbps لربط الأجهزة؛ أما AMD Ryzen AI Halo ففيه منفذ 10GbE واحد وذُكر سعره $3,999 في يوليو 2026.** يحمل كل سعر تاريخ نشره. لم نجد سعرًا محليًا موثقًا للبديلين، لذلك يظهران بالدولار الأمريكي.',
         columns: ['الجهاز', 'الذاكرة', 'عرض النطاق', 'السعر الأمريكي والتاريخ', 'نظام التشغيل'],
         rows: [
           { 'الجهاز': 'NVIDIA DGX Spark', 'الذاكرة': '128 GB', 'عرض النطاق': '273 GB/s', 'السعر الأمريكي والتاريخ': '$6,950 (2026-10-03)', 'نظام التشغيل': 'DGX OS (Linux)' },
-          { 'الجهاز': 'AMD Ryzen AI Halo', 'الذاكرة': '128 GB', 'عرض النطاق': '256 GB/s', 'السعر الأمريكي والتاريخ': '$3,999 (2026-07-06)', 'نظام التشغيل': 'Windows 11 Pro أو Linux' },
-          { 'الجهاز': 'Framework Desktop', 'الذاكرة': '192 GB', 'عرض النطاق': '273 GB/s', 'السعر الأمريكي والتاريخ': '[frame.work](https://frame.work/desktop)', 'نظام التشغيل': 'Linux؛ بلا Windows في 192 GB' },
+          { 'الجهاز': 'AMD Ryzen AI Halo', 'الذاكرة': '128 GB', 'عرض النطاق': '256 GB/s', 'السعر الأمريكي والتاريخ': '$3,999 (2026-07-06)', 'نظام التشغيل': 'Windows 11 أو Linux' },
+          { 'الجهاز': 'Framework Desktop', 'الذاكرة': '192 GB', 'عرض النطاق': '273 GB/s', 'السعر الأمريكي والتاريخ': '$6,799 (2026-10-01)', 'نظام التشغيل': 'Linux؛ بلا Windows في 192 GB' },
         ],
       },
       buy: {
@@ -1982,11 +1990,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن الجمع بين جهازَي DGX Spark؟',
-            a: 'نعم. تذكر NVIDIA أن مجموعات من جهازين أو ثلاثة يمكن ربطها بكابل QSFP مباشر، وأن مجموعة من أربعة أجهزة تحتاج إلى مبدّل 200 GbE خارجي.',
+            a: 'نعم. تذكر NVIDIA أن مجموعات من جهازين أو ثلاثة يمكن ربطها بكابل QSFP مباشر، وأن مجموعة من أربعة أجهزة تحتاج إلى مبدّل 200 GbE خارجي. وتعرض الصفحة نفسها أيضًا حزمة HPC Developer Kit تربط أربعة أجهزة في حلقة دون مبدّل.',
           },
           {
             q: 'من يبيع إصدارات OEM من DGX Spark؟',
-            a: 'تسمّي NVIDIA كلًا من Acer وASUS وDell وGigabyte وHP وMSI شركاء لطراز 64 GB. وذكر إعلان إطلاق NVIDIA لعام 2025 شركة Lenovo أيضًا؛ لكننا لم نتحقق من وجود طراز 64 GB من Lenovo.',
+            a: 'تسمّي NVIDIA كلًا من Acer وASUS وDell وGigabyte وHP وMSI شركاء لطراز 64 GB.',
           },
           {
             q: 'ما مستوى ضجيجه؟',
@@ -2020,7 +2028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — أُفيد في 2026-10-03: طراز 128 GB بسعر $6,950 وسعر بداية طرازات OEM بذاكرة 64 GB.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — مقارنة في خدمة vLLM نُشرت في 2026-07-06.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — مراجعة الإطلاق المنشورة في 2025-10-14 مع نتائج Ollama دون ضبط.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — مراجعة يقارن عنوانها Spark بـRyzen AI Max+ 395؛ قُرئ العنوان فقط.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — مراجعة يقارن عنوانها Spark بـRyzen AI Max+ 395.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — سعر إعداد 192 GB، نُشر في 2026-10-01.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -2032,8 +2042,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'datePublished': '2026-10-31',
       'dateModified': '2027-01-01',
       'author': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
+        '@type': 'Person',
+        'name': 'Hans Kuepper',
+        'sameAs': 'https://www.linkedin.com/in/hanskuepper/',
       },
       'publisher': {
         '@type': 'Organization',
@@ -2091,7 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '하드웨어: GB10, Arm 코어 20개, 273 GB/s의 128GB 통합 메모리',
           '가격: 국내 최저 ₩12,500,000(2026-12-21 갱신), 미국 128GB $6,950(2026-10-03), 64GB OEM 모델 $4,999부터',
-          'StorageReview의 vLLM 테스트(2026-07-06): Spark가 18개 시나리오 모두에서 Ryzen AI Halo를 앞섰습니다',
+          'StorageReview의 vLLM 테스트(2026-07-06): Spark가 배치 64의 18개 시나리오 모두에서 Ryzen AI Halo를 앞섰습니다',
           'NVIDIA는 운영체제로 DGX OS(Ubuntu 기반)를 명시하며 Windows는 명시하지 않음',
         ],
         updatedDate: '2027-01',
@@ -2122,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '메모리: 256비트 버스에 273 GB/s의 LPDDR5x 128GB이며, NVIDIA는 최대 200B 파라미터 모델의 추론을 지원한다고 밝히고 있습니다.',
           '가격: 128GB는 국내 최저 ₩12,500,000, 미국 $6,950이며 64GB OEM 모델은 $4,999부터입니다.',
-          '속도: StorageReview의 vLLM 서빙 테스트에서 Spark는 18개 시나리오 모두에서 AMD Ryzen AI Halo를 앞섰습니다.',
+          '속도: StorageReview의 vLLM 서빙 테스트에서 Spark는 배치 64의 18개 시나리오 모두에서 AMD Ryzen AI Halo를 앞섰습니다.',
           '클러스터링: QSFP 포트 두 개를 갖춘 200Gbps ConnectX-7로 기기를 연결하며, NVIDIA는 시스템 네 대로 700B 파라미터를 지원한다고 밝히고 있습니다.',
           '소프트웨어: NVIDIA는 운영체제로 DGX OS(Ubuntu 기반)를 명시합니다. Windows가 필요한 구매자는 아래 대안을 확인하십시오.',
         ],
@@ -2171,15 +2182,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '사양': '소음(ECMA-109)', '세부 내용': 'GPU 최대 부하 시 음향 파워 35dB, 유휴 시 19dB' },
           { '사양': 'NVIDIA의 모델 크기 주장', '세부 내용': '추론 최대 200B(128GB) 또는 100B(64GB), 파인튜닝 최대 70B, 128GB 기기 2대로 400B, 4대로 700B' },
         ],
-        note: '모든 행은 [NVIDIA DGX Spark 제품 페이지](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)에서 가져왔습니다. NVIDIA는 시스템 두세 대의 클러스터는 QSFP 케이블로 직접 연결할 수 있고, 네 대는 외부 200GbE 스위치가 필요하다고 밝히고 있습니다. 이 페이지에는 CUDA 코어 수가 명시되어 있지 않습니다.',
+        note: '모든 행은 [NVIDIA DGX Spark 제품 페이지](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)에서 가져왔습니다. NVIDIA는 시스템 두세 대의 클러스터는 QSFP 케이블로 직접 연결할 수 있고, 네 대는 외부 200GbE 스위치가 필요하다고 밝히고 있습니다. 같은 페이지에는 네 대를 스위치 없이 링으로 연결하는 HPC Developer Kit도 소개되어 있습니다. 이 페이지에는 CUDA 코어 수가 명시되어 있지 않습니다.',
       },
       evidence: {
         id: 'evidence',
         title: '독립 보고서가 보여 주는 것',
         content: [
           '**저희가 찾은, 수치가 공개된 직접 비교는 2026-07-06에 게시된 [StorageReview의 Ryzen AI Halo 리뷰](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)이며, 여기서 Spark는 vLLM 18개 시나리오 모두에서 앞섰습니다.** 이 테스트는 Linux에서 배치 64로 GPT OSS 120B를 포함한 여섯 개 모델에 대해 온라인 서빙을 실행했습니다. Spark는 16개 시나리오에서 약 1.9배~13.4배 앞섰고, 디코드 중심의 두 실행에서는 약 11~12% 앞섰습니다. 같은 리뷰는 Ryzen AI Halo에 10GbE 포트가 하나뿐이며 200G 패브릭이 없다고 언급합니다.',
-          '**[ServeTheHome의 출시 리뷰](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)는 2025-10-14에 게시되었으며, 튜닝하지 않은 Ollama에서 gpt-oss 120B는 초당 14.48토큰, gpt-oss 20B는 종종 49토큰 이상을 측정했습니다.** 이 리뷰는 초기 샘플을 다루었고, 디스플레이와 유휴 전력 상태 문제를 보고했으며, Linux에서만 테스트했습니다. 댓글에서 독자들이 120B 수치에 의문을 제기했으므로, 상한이 아니라 기본 설정에서의 수치로 받아들이십시오.',
-          'Tom\'s Hardware는 헤드라인에서 Spark가 Ryzen AI Max+ 395를 앞선다고 밝힌 [DGX Spark 리뷰](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)를 게시했습니다. 저희는 헤드라인만 읽을 수 있었으므로 이 리뷰의 수치는 인용하지 않습니다. 공개된 결과는 런타임과 소프트웨어 버전에 따라서도 달라집니다.',
+          '**[ServeTheHome의 출시 리뷰](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)는 2025-10-14에 게시되었으며, 튜닝하지 않은 Ollama에서 gpt-oss 120B는 초당 14.48토큰, gpt-oss 20B는 종종 49토큰 이상을 측정했습니다.** 이 리뷰는 초기 샘플을 다루었고, 디스플레이 문제를 보고했으며, Linux에서만 테스트했습니다. 댓글에서 독자들이 120B 수치에 의문을 제기했으므로, 상한이 아니라 기본 설정에서의 수치로 받아들이십시오.',
+          'Tom\'s Hardware는 헤드라인에서 Spark가 Ryzen AI Max+ 395를 앞선다고 밝힌 [DGX Spark 리뷰](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)를 게시했습니다. 이 리뷰의 수치는 인용하지 않습니다. 공개된 결과는 런타임과 소프트웨어 버전에 따라서도 달라집니다.',
         ],
       },
       fit: {
@@ -2191,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '작업 흐름이 CUDA나 NVIDIA의 AI 소프트웨어에 의존하고 Linux에서 작업할 수 있다면 선택하십시오.',
           '더 큰 모델을 위해 200Gbps 포트로 두 대를 연결할 계획이라면 선택하십시오.',
           '파인튜닝 실험에는 선택하십시오. NVIDIA는 최대 70B 파라미터까지 지원한다고 밝히고 있습니다.',
-          'Windows가 필요하거나 128GB를 넘는 메모리가 필요하다면 피하십시오. Ryzen AI Halo는 Windows 11 Pro를 지원하고, Framework Desktop은 192GB 구성을 사전 주문으로 제공합니다.',
+          'Windows가 필요하거나 128GB를 넘는 메모리가 필요하다면 피하십시오. Ryzen AI Halo는 Windows 11를 지원하고, Framework Desktop은 192GB 구성을 사전 주문으로 제공합니다.',
           '기가바이트당 가격이 구매를 좌우한다면 피하십시오. 출처가 표기된 가격표에서 가격이 얼마나 움직였는지 확인할 수 있습니다.',
         ],
       },
@@ -2199,9 +2210,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives',
         title: '같은 범주의 대안',
         items: [
-          '[Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation): Windows 11 Pro 또는 Linux를 지원하는 AMD의 128GB 개발자 플랫폼이지만, 10GbE 포트가 하나뿐이고 StorageReview의 서빙 테스트에서 더 느렸습니다.',
+          '[Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation): Windows 11 또는 Linux를 지원하는 AMD의 128GB 개발자 플랫폼이지만, 10GbE 포트가 하나뿐이고 StorageReview의 서빙 테스트에서 더 느렸습니다.',
           '[Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation): [Framework](https://frame.work/desktop)에 따르면 4.5L 케이스에 192GB 구성을 사전 주문으로 제공합니다. 배치 상태는 해당 페이지에서 확인하십시오.',
-          '[Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation): 사양과 날짜가 표시된 가격은 해당 페이지에 있습니다.',
           '[로컬 AI 워크스테이션: Strix Halo 대 DGX Spark](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark): 이 범주의 모든 기기를 비교한 범주 비교 글입니다.',
         ],
       },
@@ -2209,12 +2219,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison',
         title: 'NVIDIA DGX Spark와 대안 2종 비교',
         content:
-          '**DGX Spark는 클러스터용 200Gbps 어댑터를 갖추었고, AMD Ryzen AI Halo는 10GbE 포트가 하나이며 2026년 7월 $3,999로 보도되었습니다.** 각 가격에는 보도일을 표시했습니다.',
+          '**DGX Spark는 클러스터용 200Gbps 어댑터를 갖추었고, AMD Ryzen AI Halo는 10GbE 포트가 하나이며 2026년 7월 $3,999로 보도되었습니다.** 각 가격에는 보도일을 표시했습니다. 두 대안은 확인된 국내 가격을 찾지 못해 미국 달러로 표시했습니다.',
         columns: ['기기', '메모리', '대역폭', '미국 가격 및 날짜', '운영체제'],
         rows: [
           { '기기': 'NVIDIA DGX Spark', '메모리': '128GB', '대역폭': '273GB/s', '미국 가격 및 날짜': '$6,950(2026-10-03)', '운영체제': 'DGX OS(Linux)' },
-          { '기기': 'AMD Ryzen AI Halo', '메모리': '128GB', '대역폭': '256GB/s', '미국 가격 및 날짜': '$3,999(2026-07-06)', '운영체제': 'Windows 11 Pro 또는 Linux' },
-          { '기기': 'Framework Desktop', '메모리': '192GB', '대역폭': '273GB/s', '미국 가격 및 날짜': '[frame.work](https://frame.work/desktop)', '운영체제': 'Linux(192GB는 Windows 미지원)' },
+          { '기기': 'AMD Ryzen AI Halo', '메모리': '128GB', '대역폭': '256GB/s', '미국 가격 및 날짜': '$3,999(2026-07-06)', '운영체제': 'Windows 11 또는 Linux' },
+          { '기기': 'Framework Desktop', '메모리': '192GB', '대역폭': '273GB/s', '미국 가격 및 날짜': '$6,799(2026-10-01)', '운영체제': 'Linux(192GB는 Windows 미지원)' },
         ],
       },
       buy: {
@@ -2237,11 +2247,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DGX Spark 두 대를 결합할 수 있습니까?',
-            a: '예. NVIDIA는 시스템 두세 대의 클러스터는 QSFP 케이블로 직접 연결할 수 있고, 네 대 클러스터는 외부 200GbE 스위치가 필요하다고 밝히고 있습니다.',
+            a: '예. NVIDIA는 시스템 두세 대의 클러스터는 QSFP 케이블로 직접 연결할 수 있고, 네 대 클러스터는 외부 200GbE 스위치가 필요하다고 밝히고 있습니다. 같은 페이지에는 네 대를 스위치 없이 링으로 연결하는 HPC Developer Kit도 소개되어 있습니다.',
           },
           {
             q: 'DGX Spark의 OEM 버전은 어디서 판매합니까?',
-            a: 'NVIDIA는 64GB 모델의 파트너로 Acer, ASUS, Dell, Gigabyte, HP, MSI를 꼽습니다. NVIDIA의 2025년 출시 발표에는 Lenovo도 포함되어 있었지만, Lenovo 64GB 모델은 확인하지 못했습니다.',
+            a: 'NVIDIA는 64GB 모델의 파트너로 Acer, ASUS, Dell, Gigabyte, HP, MSI를 꼽습니다.',
           },
           {
             q: '소음은 어느 정도입니까?',
@@ -2275,8 +2285,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — 2026-10-03 보도: 128GB $6,950와 64GB OEM 시작가.',
           '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — 2026-07-06에 게시된 vLLM 서빙 비교.',
           '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — 튜닝하지 않은 Ollama 결과가 포함된 2025-10-14 게시 출시 리뷰.',
-          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — 헤드라인에서 Spark를 Ryzen AI Max+ 395와 비교한 리뷰이며, 헤드라인만 읽었습니다.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — 헤드라인에서 Spark를 Ryzen AI Max+ 395와 비교한 리뷰입니다.',
           '[다나와: NVIDIA DGX Spark 128GB](https://prod.danawa.com/info/?pcode=122686466) — 국내 가격, 2026-12-21 갱신.',
+          '[BornCity: Framework Desktop 192 GB](https://borncity.com/news/framework-desktop-bis-zu-192-gb-ram-und-preise-ab-6-799-us-dollar/) — 192GB 구성 가격, 2026-10-01 게시.',
+          '[Framework Community: 192GB Framework Desktop open for pre-order](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) — 273 GB/s, Linux only, 2026-09-30.',
         ],
       },
     },
@@ -2288,8 +2300,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'datePublished': '2026-10-31',
       'dateModified': '2027-01-01',
       'author': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
+        '@type': 'Person',
+        'name': 'Hans Kuepper',
+        'sameAs': 'https://www.linkedin.com/in/hanskuepper/',
       },
       'publisher': {
         '@type': 'Organization',
