@@ -1754,10 +1754,6 @@
         {
           "url": "/images/best-budget-gpus-local-llm-model-speeds-hero-en.webp",
           "title": "Models that fit an RTX 3060 12GB at Q4_K_M, with approximate VRAM use."
-        },
-        {
-          "url": "/images/best-budget-gpus-local-llm-gpu-comparison-hero-en.webp",
-          "title": "Budget GPU comparison: VRAM, US sold and listed prices, and community-reported Llama 2 7B speed."
         }
       ]
     },

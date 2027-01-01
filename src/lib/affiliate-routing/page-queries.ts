@@ -46,7 +46,7 @@ export const PAGE_QUERIES: Readonly<Record<string, string>> = {
   '/prompt-bites/best-gpu-local-llm-japan-price': 'RTX 4060 Ti 16GB',
   '/prompt-bites/best-gpu-local-llm-uae-price': 'RTX 4060 Ti 16GB',
   '/prompt-bites/best-gpu-under-1000-local-llm': 'RTX 4070 Ti Super 16GB',
-  '/prompt-bites/best-gpu-under-300-local-llm': 'RTX 3060 12GB',
+  '/prompt-bites/best-gpu-under-300-local-llm': 'RTX 2060 12GB',
   '/prompt-bites/best-gpu-under-600-local-llm': 'RTX 4060 Ti 16GB',
   '/prompt-bites/best-intel-arc-gpu-local-llm': 'Intel Arc B580 12GB',
   '/prompt-bites/deepseek-r1-distill-vram-cheatsheet': 'RTX 3060 12GB',
