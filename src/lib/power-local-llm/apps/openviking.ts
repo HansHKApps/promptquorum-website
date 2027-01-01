@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, dockerDeploy: true, apiServer: true, ollama: true }, // verified 2026-12-25, rag-frameworks segment
   verdict: 'Best for developers who want a structured, self-hosted context store for agents; limited by the need for two capable models and by extra licence conditions beyond AGPL-3.0.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // commits on main
+  lastUpstreamUpdate: '2027-01-01', // commits on main
   lastUpstreamUpdateSource: 'https://github.com/volcengine/OpenViking/commits/main',
 }

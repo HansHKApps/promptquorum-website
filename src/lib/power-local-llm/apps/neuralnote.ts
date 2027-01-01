@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against neuralnote.co and github.com/DamRsn/NeuralNote (README, LICENSE Apache-2.0, releases,
 // commits, PR #291, v2.2.1 source), huggingface.co/DamRsn/muscriptor-gguf and the MuScriptor model card.
 // No privacy policy or imprint found -> hqCountry left unset.
-// Last upstream update: 2026-12-25 (commit on main); latest release v2.2.1 (2026-11-29) -> NOT stale.
+// Last upstream update: 2026-12-30 (commit on main, read 2027-01-01); latest release v2.2.1 (2026-11-29) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { desktopApp: true, dawPlugin: true, midi: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/DamRsn/NeuralNote/commits/main',
 }
