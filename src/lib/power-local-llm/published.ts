@@ -1827,6 +1827,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'why-local-llm-refuses-harmless-requests',
   'oats-review',
   'braina-review',
+  'penguinharness-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
