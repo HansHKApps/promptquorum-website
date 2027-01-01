@@ -6283,6 +6283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
         "url": "/power-local-llm/refto-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/audiosmith-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "separatevocals-review",
-        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
-        "url": "/power-local-llm/separatevocals-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 597,
+    "totalCount": 598,
     "capped": true
   },
   "Piper TTS": {
@@ -8438,7 +8438,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -46459,6 +46459,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
@@ -46480,17 +46488,9 @@
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crisp-video-review",
-        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
-        "url": "/power-local-llm/crisp-video-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 396,
     "capped": true
   },
   "AutoRAG": {
@@ -51173,6 +51173,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
@@ -51202,17 +51210,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocaldi-review",
-        "title": "Vocaldi Review: Replay a Dictation and Transcribe It Again",
-        "url": "/power-local-llm/vocaldi-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1078,
+    "totalCount": 1079,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55504,6 +55504,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "IA Locale Facile Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
       }
     ],
     "totalCount": 2,

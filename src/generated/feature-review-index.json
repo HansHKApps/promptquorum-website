@@ -6183,5 +6183,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "vocaldi-review",
     "url": "/power-local-llm/vocaldi-review"
+  },
+  "ia-locale-facile-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ia-locale-facile-studio-review",
+    "url": "/power-local-llm/ia-locale-facile-studio-review"
   }
 }

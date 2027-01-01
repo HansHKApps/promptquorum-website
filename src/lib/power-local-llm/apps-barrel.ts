@@ -1253,6 +1253,7 @@ import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 import { app as app_voiceflow } from './apps/voiceflow'
 import { app as app_vocaldi } from './apps/vocaldi'
+import { app as app_ia_locale_facile_studio } from './apps/ia-locale-facile-studio'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2494,6 +2495,7 @@ export const localAiApps: ToolRecord[] = [
   app_cedesk,
   app_voiceflow,
   app_vocaldi,
+  app_ia_locale_facile_studio,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
