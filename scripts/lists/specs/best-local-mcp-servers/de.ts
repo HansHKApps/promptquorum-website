@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste MCP-Server und Skills für lokale KI: 9 Empfehlungen für Dateien, Mail, Code und Browser',
-  seoTitle: 'Beste MCP-Server und Skills für lokale KI: 9 Tipps',
-  metaDescription: 'Neun MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.',
-  twitterDescription: 'Welche MCP-Server und Skills passen zu lokaler KI? Neun Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.',
-  intro: 'Neun Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: {app:caretaky}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} und {app:skillspector}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „MCP-Server und Skills“ auf.',
+  title: 'Beste MCP-Server und Skills für lokale KI: 10 Empfehlungen für Dateien, Mail, Code und Browser',
+  seoTitle: 'Beste MCP-Server und Skills für lokale KI: 10 Tipps',
+  metaDescription: 'Zehn MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.',
+  twitterDescription: 'Welche MCP-Server und Skills passen zu lokaler KI? Zehn Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.',
+  intro: 'Zehn Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} und {app:skillspector}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „MCP-Server und Skills“ auf.',
   audience: 'Menschen, die eine lokale KI-App oder einen Coding-Agenten betreiben, ihm Zugriff auf Dateien, Notizen, Mac-Daten, Code, Browser oder ein Gedächtnis geben und die geladenen Skills prüfen möchten',
-  readTime: '9 Min. Lesezeit',
+  readTime: '10 Min. Lesezeit',
   primaryTerm: 'beste MCP-Server für lokale KI',
   targetKeywords: ['beste mcp server', 'mcp server für lokale ki', 'lokaler mcp server', 'mcp server ollama', 'mcp server claude code', 'agent skills sicherheit', 'mcp server liste'],
   leadAnswerBlock: '**Wählen Sie nach dem benötigten Zugriff: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis, Browser MCP für Ihren angemeldeten Browser. ToolHive führt Server in Containern aus. Skills mit SkillSpector zu prüfen ist keine Sandbox.**',
@@ -16,6 +16,7 @@ export const copy: ListCopy = {
     answer: 'Den einen besten Server gibt es nicht, weil jeder etwas anderes erreicht. Beginnen Sie mit dem Server, der zu dem passt, was Ihr KI-Werkzeug lesen oder tun soll, geben Sie ihm den engsten Zugriff, der genügt, und ergänzen Sie einen zweiten erst bei Bedarf. ToolHive und SkillSpector sind keine Datenquellen: Sie helfen, Server und Skills vorsichtiger zu betreiben.',
     bullets: [
       'Speicherplatz und Systemzustand: Caretaky (kostenlose Mac-App, Pro für KI-Apps; Windows-Beta kostenlos).',
+      'Browser-RAM vor dem Laden eines Modells: Tabroost (Entladen kostenlos, Windows-Helfer).',
       'Notizen und Dokumente: QMD (kostenlos, MIT). Mail, Kalender und Notizen auf dem Mac: LocalMCP (kostenpflichtig, Einmalkauf).',
       'Code: Codanna (kostenlos, Apache-2.0). Gedächtnis über Sitzungen hinweg: Basic Memory (Freemium, AGPL-3.0).',
       'Ihr angemeldeter Browser: Browser MCP (kostenlos, Apache-2.0).',
@@ -24,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzt; ein MCP-Server ist das Programm, das sie bereitstellt. Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent lädt. Beide laufen mit dem Zugriff, den Sie ihnen geben, deshalb zählt mehr, was sie erreichen können, als ihr Name.',
     items: [
       'Daten: {app:qmd} für Notizen und Dokumente, {app:localmcp} für Mail und Kalender auf dem Mac, {app:basic-memory} als Gedächtnis über Sitzungen hinweg.',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**Wählen Sie zuerst danach, worauf Ihr KI-Werkzeug zugreifen soll, dann danach, wo der Server laufen soll.** Jede Zeile nennt das Werkzeug, das Sie zuerst ausprobieren sollten.',
     items: [
       '**Volle Festplatte oder langsamer Rechner:** {app:caretaky}.',
+      '**Ein Modell braucht den RAM, den Ihr Browser belegt (Windows):** {app:tabroost}.',
       '**Ihre Notizen und Dokumente:** {app:qmd}. **Mail, Kalender, Kontakte und Notizen auf dem Mac:** {app:localmcp}.',
       '**Eine Codebasis:** {app:codanna}. **Ein Gedächtnis, das Sitzungen überdauert:** {app:basic-memory}.',
       '**Ihr angemeldeter Browser:** {app:browser-mcp}; {app:tabpilot} ist die Alternative mit Freigaben pro Website und einem Prüfprotokoll.',
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Caretaky ist ein Cleaner für Mac und Windows mit eigenem MCP-Server: Ein KI-Client kann fragen, was die Festplatte füllt.** Laut [LM-Studio-Anleitung des Herstellers](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) gehen keine Dateidaten ins Netz, wenn das Modell auf Ihrem Computer läuft; es braucht Tool-Aufrufe und mindestens 16.384 Kontextlänge.',
       skip: 'Nichts für Sie, wenn Sie Linux nutzen oder Open-Source-Code wollen. Auf dem Mac braucht die KI-Anbindung Pro, die Windows-Version ist eine unsignierte kostenlose Beta, und mit „Let AI apps clean“ kann die KI löschen.',
     },
+    {
+      slug: 'tabroost',
+      role: 'Browser-RAM zurück, bevor ein Modell lädt',
+      bestFor: 'RAM unter Windows freimachen',
+      why: '**Tabroost entlädt ungenutzte Tabs, und sein Windows-Helfer ist zugleich ein MCP-Server: Ein KI-Client kann freien RAM anfordern, bevor er ein Modell oder ein Rendering startet.** Die [KI-Werkzeugseite des Herstellers](https://ohteq.com/tabroost/ai-tools/) beschreibt fünf Werkzeuge und eine Einrichtung für Claude Code mit einer Zeile; entladene Tabs laden beim Anklicken neu.',
+      skip: 'Nichts für Sie, wenn Grafikspeicher fehlt oder Sie keinen Windows-PC nutzen: Tabroost gibt keinen GPU-Speicher frei, der Helfer läuft nur unter Windows, das Verkleinern geladener Tabs kostet Geld und Quellcode ist nicht veröffentlicht.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

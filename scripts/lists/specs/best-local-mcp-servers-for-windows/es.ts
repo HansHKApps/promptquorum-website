@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores servidores MCP locales para Windows: 9 opciones para controlar el escritorio, memoria, código y contenedores',
-  seoTitle: 'Mejores servidores MCP para Windows: 9 de IA local',
-  metaDescription: 'Nueve servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna y más, según la instalación, la firma, los clientes y la licencia.',
-  twitterDescription: '¿Qué servidores MCP elegir en Windows? Nueve herramientas para controlar el escritorio, memoria, notas, código, reuniones y contenedores, según la instalación, la firma y los clientes que indica cada desarrollador.',
-  intro: 'Nueve herramientas cubren las principales formas de conectar un cliente de IA en Windows con tus apps de escritorio, una memoria, tus notas, tu código, tus reuniones y contenedores: {app:caretaky}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} y {app:toolhive}. Esta lista es para instalaciones en Windows, así que sigue la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica; la [lista para todos los sistemas](/power-local-llm/best-local-mcp-servers) cubre el resto. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps de Windows etiquetadas como servidores MCP y skills.',
+  title: 'Mejores servidores MCP locales para Windows: 10 opciones para controlar el escritorio, memoria, código y contenedores',
+  seoTitle: 'Mejores servidores MCP para Windows: 10 de IA local',
+  metaDescription: 'Diez servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna y más, según la instalación, la firma, los clientes y la licencia.',
+  twitterDescription: '¿Qué servidores MCP elegir en Windows? Diez herramientas para controlar el escritorio, memoria, notas, código, reuniones y contenedores, según la instalación, la firma y los clientes que indica cada desarrollador.',
+  intro: 'Diez herramientas cubren las principales formas de conectar un cliente de IA en Windows con tus apps de escritorio, una memoria, tus notas, tu código, tus reuniones y contenedores: {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} y {app:toolhive}. Esta lista es para instalaciones en Windows, así que sigue la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica; la [lista para todos los sistemas](/power-local-llm/best-local-mcp-servers) cubre el resto. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps de Windows etiquetadas como servidores MCP y skills.',
   audience: 'Usuarios de Windows que ejecutan una app de IA local o un agente de código y quieren darle acceso a apps de escritorio, a una memoria, a notas, a código o a reuniones',
-  readTime: '9 min de lectura',
+  readTime: '10 min de lectura',
   primaryTerm: 'mejores servidores MCP para Windows',
   targetKeywords: [
     'servidor mcp windows',
@@ -25,6 +25,7 @@ export const copy: ListCopy = {
     answer: 'Depende de a qué debe llegar tu cliente de IA y de cómo quieras instalar. DeskDive y Cua dejan que un agente maneje apps de Windows, Engram, Basic Memory, Codanna y Repomix cubren memoria, notas y código, Minutes cubre reuniones y ToolHive ejecuta servidores en contenedores.',
     bullets: [
       'Espacio en disco y salud del sistema: Caretaky (app Mac gratis, Pro para IA; beta de Windows gratis).',
+      'RAM del navegador antes de cargar un modelo: Tabroost (descarga gratis, asistente de Windows).',
       'Manejar apps de Windows: DeskDive (gratis, MIT o Apache-2.0, script de PowerShell o zip) o Cua Driver (freemium, MIT).',
       'Memoria para agentes de código: Engram (gratis, MIT, zip o go install). Notas en archivos Markdown: Basic Memory (freemium, AGPL-3.0, uv).',
       'Código: Codanna para búsqueda y grafos de llamadas (gratis, Apache-2.0) y Repomix para empaquetar un repositorio (gratis, MIT).',
@@ -34,7 +35,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Se eligen nueve servidores MCP para Windows según la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica, con el precio, las plataformas y la licencia leídos del registro de cada app.',
+    one: 'Se eligen diez servidores MCP para Windows según la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica, con el precio, las plataformas y la licencia leídos del registro de cada app.',
     plain: 'MCP (Model Context Protocol) es un estándar abierto que permite a una app de IA usar herramientas y datos externos, y un servidor MCP es el programa que los ofrece. En Windows, un servidor así puede venir de un script de PowerShell, un instalador, un zip con un exe, uv o npm, y Windows puede pedir una regla de firewall o bloquear un lanzador sin firmar. Un servidor funciona con el acceso que le das, así que importa más a qué puede llegar que cómo se llama.',
     items: [
       'Apps de Windows: {app:deskdive} y {app:cua} dejan que un agente las vea y las maneje; {app:minutes} graba reuniones y notas de voz.',
@@ -49,6 +50,7 @@ export const copy: ListCopy = {
     text: '**Elige tu vía de instalación y el cliente de IA que usas, y luego selecciona según a qué debe llegar el cliente.** Esta página es solo para Windows; la [lista para todos los sistemas](/power-local-llm/best-local-mcp-servers) cubre el resto, y cada línea de abajo nombra la herramienta que conviene probar primero.',
     items: [
       '**Disco lleno o equipo lento:** {app:caretaky}.',
+      '**Un modelo necesita la RAM que ocupa el navegador (Windows):** {app:tabroost}.',
       '**Un agente que ve y maneja apps de Windows:** {app:deskdive}, que pide confirmación en los pasos de riesgo, o {app:cua}, que cita apps Win32 y UI Automation; para el conjunto, consulta la [lista de agentes de uso del ordenador](/power-local-llm/best-local-computer-use-agents).',
       '**Tu propio navegador conectado:** {app:browser-mcp} cita en [su sitio](https://browsermcp.io) Chrome u otro navegador Chromium como Edge o Brave y Node.js 20 o posterior, pero ningún sistema operativo, y {app:tabpilot} dice en [su página](https://buildverse.fun/tabpilot) que su instalación automática aún no está lista para Windows; comprueba ambos antes de confiar en ellos.',
       '**Una memoria que dura de una sesión de agente a otra:** {app:engram}, instalado desde un zip o con go install. **Notas que el agente lee y escribe como archivos Markdown:** {app:basic-memory}, instalado con uv.',
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**Caretaky es un limpiador para Mac y Windows con su propio servidor MCP: un cliente de IA puede preguntar qué llena el disco.** Según la [guía de LM Studio del desarrollador](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), ningún dato de tus archivos sale a internet si el modelo se ejecuta en tu equipo; debe admitir llamadas a herramientas y un contexto de 16.384 o más.',
       skip: 'Descártalo si solo instalas software firmado: la [versión para Windows](https://www.caretaky.com/windows) es una beta gratuita sin certificado de firma, y el código no está publicado. Con «Let AI apps clean» la IA también puede borrar; déjalo desactivado al principio.',
     },
+    {
+      slug: 'tabroost',
+      role: 'Recuperar RAM antes de que cargue un modelo',
+      bestFor: 'Liberar RAM en Windows',
+      why: '**Tabroost suspende pestañas y su asistente de Windows es además un servidor MCP: un cliente de IA puede pedir RAM libre antes de arrancar un modelo o un renderizado.** La [página de herramientas de IA del desarrollador](https://ohteq.com/tabroost/ai-tools/) describe cinco herramientas y una configuración de una línea para Claude Code; las pestañas descargadas vuelven al hacer clic.',
+      skip: 'Descártalo si te falta memoria gráfica o no usas Windows: Tabroost no libera memoria de la GPU, el asistente es solo para Windows, reducir pestañas cargadas es de pago y no se publica el código fuente.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.',
   },
   how: {
