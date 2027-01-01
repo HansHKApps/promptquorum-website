@@ -96,6 +96,15 @@ Also set (only once verified — unset means "not yet checked", never "none"):
      URL and flag file.
   Report per app: country, source URL, or "no flag (not clear)".
 
+**Languages and smallest LLM (owner decision 2027-01-01).** Follow `CLAUDE.md` § App languages and smallest LLM:
+- `menuLanguages` and, where speech, translation or voices apply, `processingLanguages`, from the official site,
+  README, documentation or repository locale files. Nothing official = leave empty. Keep partial wording (`andMore`).
+- `smallestLlm`: the maker's stated minimum; else the smallest model the maker names (`'smallest-named'`, never
+  called a minimum); else `'not-stated'`. Apps without an LLM: `'not-applicable'`. Name external model servers in
+  `externalServers`. Never estimate.
+- Each block needs `sourceUrl` + `readDate`. The review page shows them by itself.
+- Report: languages DONE / NOT STATED; smallest LLM DONE / NOT STATED / NOT APPLICABLE.
+
 Register in:
 - `src/lib/power-local-llm/apps-slugs.ts`
 - `src/lib/power-local-llm/apps-barrel.ts`

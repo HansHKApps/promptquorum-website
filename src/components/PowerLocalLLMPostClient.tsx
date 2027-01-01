@@ -66,6 +66,8 @@ import { getCalloutLabel } from '@/lib/calloutLabels'
 import { StarIcon } from '@/components/local-ai-directory/icons'
 import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
+import { AppLanguageFactsBox } from '@/components/local-ai-directory/AppLanguageFactsBox'
+import type { AppLanguageFacts } from '@/lib/power-local-llm/app-language-facts'
 import { DirectoryHero } from '@/components/local-ai-directory/DirectoryHero'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
 import { ReaderPromptLoader } from '@/components/reader-prompt/ReaderPromptLoader'
@@ -114,6 +116,8 @@ interface Props {
   founderReviewed?: { appName: string; date: string; dates?: string[] }
   /** Maintenance warning for stale apps this article covers (owner rule 2026-10-16); built server-side by getStaleBanner(). */
   staleBanner?: { label: string; body: string }
+  /** Languages and smallest LLM of the reviewed app; undefined when the tile has no data. */
+  appLanguageFacts?: AppLanguageFacts
   /**
    * Resolved server-side via directory-i18n.ts's `resolveAll(lang)` (see
    * page-helpers.tsx) — only used for the `founderReviewed` banner's two
@@ -1459,7 +1463,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
   )
 }
 
-function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, inboundLinks, directoryFunnel, directoryLink, feedbackSlot }: Props) {
+function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, appLanguageFacts, compareData, categoryLinks, inboundLinks, directoryFunnel, directoryLink, feedbackSlot }: Props) {
   const devicePathname = usePathname() ?? ''
   const devicePlan = useMemo(() => {
     const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
@@ -1632,6 +1636,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
             </p>
           </div>
         )}
+
+        {appLanguageFacts && <AppLanguageFactsBox facts={appLanguageFacts} />}
 
         {/* Two-way link to this tool's category comparison guide + sibling reviews (English pages only:
             the block's copy is not translated yet). */}

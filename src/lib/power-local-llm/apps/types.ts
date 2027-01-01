@@ -137,6 +137,45 @@ export interface ToolRecordChangelogEntry {
   source: 'editorial' | 'founder' | 'user report'
 }
 
+// Languages and smallest LLM (owner decision 2027-01-01). Filled only when the app is next updated, never
+// by a backfill run. Every block carries the page it was read from and the date it was read. Unset = not
+// researched or not stated by an official source, never "unsupported".
+export interface ToolFactSource {
+  sourceUrl: string // official site, README, documentation or repository locale files
+  readDate: string // ISO 8601
+}
+
+// Give at least one of `codes` / `count`.
+export interface ToolLanguages extends ToolFactSource {
+  codes?: string[] // BCP 47, e.g. 'en', 'de', 'zh-Hans', 'pt-BR'; shown with localized names
+  count?: string // the number as the source words it, e.g. '99' or '50+'
+  andMore?: boolean // the source lists only some languages or says "and more"
+}
+
+export type ProcessingLanguageKind = 'speech' | 'translation' | 'voices'
+
+export interface ToolProcessingLanguages extends ToolLanguages {
+  kind: ProcessingLanguageKind
+}
+
+interface ToolLlmSize {
+  paramSize?: string // e.g. '1B'
+  downloadSize?: string // only if stated, e.g. '0.8 GB'
+  memoryNeed?: string // only if stated, e.g. '8 GB RAM'
+}
+
+export type ToolSmallestLlm = ToolFactSource & {
+  // External model servers the app connects to, e.g. ['Ollama']. The page then says that this does not
+  // mean every small model works well.
+  externalServers?: string[]
+} & (
+    | // 'stated-minimum' = the maker states a minimum; 'smallest-named' = smallest model the maker names as working.
+    (ToolLlmSize & { basis: 'stated-minimum' | 'smallest-named'; model: string })
+    | { basis: 'not-stated' }
+    // The app uses no LLM (only e.g. a speech or image model); `model` = the smallest one the maker names.
+    | (ToolLlmSize & { basis: 'not-applicable'; model?: string })
+  )
+
 export interface ToolRecord {
   slug: string
   name: string
@@ -244,6 +283,10 @@ export interface ToolRecord {
   // comparison table and the homepage comparison tool. Unset/missing key = "not yet researched",
   // never "verified absent" (same convention as `hardware`/`mcpSupport`).
   compare?: Record<string, CompareValue>
+  // Languages and smallest LLM, shown on the app's review page only when set (see ToolFactSource above).
+  menuLanguages?: ToolLanguages // the app's interface
+  processingLanguages?: ToolProcessingLanguages[] // speech recognition, translation or voices, where it applies
+  smallestLlm?: ToolSmallestLlm
   // Affiliate/referral link for this tool, only when a programme is actually enrolled.
   // Leave unset for every tool without one. Rendering must go through ToolAffiliateLink-style
   // markup (rel="sponsored nofollow" + disclosure marker), never a plain outbound link.

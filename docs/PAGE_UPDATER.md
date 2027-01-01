@@ -396,6 +396,8 @@ Cross-reference this with the GSC data from Step 0: are any of the new/supersede
 
 **For a FeatureAppPost or any page whose subject is an individual tool tracked in `src/lib/power-local-llm/apps/*.ts`:** check `npm run check-app-versions`'s output (`APP_VERSION_DRIFT_REPORT.md`, gitignored/generated — re-run it if stale) for that tool's slug. A `DRIFT` row means the tool's real current version has moved past `pqReview.version` — treat this exactly like a superseded model, and run this page through the full Type E checklist, not just a version-string bump. A `NEEDS_AGENT_CHECK` row means the tool has no public GitHub repo to auto-check — WebFetch its official site/changelog to confirm the current version before treating the page as up to date. See the `feature-app-post` skill's "Version accuracy" check for the field contract (`pqReview.version`/`.date`/`.versionSourceUrl`) and the real incident (a Cherry Studio maker flagging a review written against a superseded major version) that motivated it.
 
+**App languages and smallest LLM (owner decision 2027-01-01, MANDATORY on every app update).** For any page about a tool in `src/lib/power-local-llm/apps/*.ts`, follow `CLAUDE.md` § App languages and smallest LLM and fill `menuLanguages`, `processingLanguages` (where relevant) and `smallestLlm` on the tile, each with `sourceUrl` and `readDate`, from official sources only. Report in Step 6: menu languages DONE / NOT STATED; processing languages DONE / NOT STATED / NOT APPLICABLE; smallest LLM DONE / NOT STATED / NOT APPLICABLE. NOT STATED languages leave the field empty; a smallest LLM the maker does not state is recorded as `basis: 'not-stated'`. This applies to apps being updated only: no backfill, no batch job.
+
 ### Step 2.5: "Nothing to Update" Gate (two-pass rule + Freshness Expansion Block)
 
 **"Nothing to update" is never the end of a run.** `dateModified` may only move when readers see different information (Anti-Pattern #8) — so a no-change verdict must either be disproven by a deeper look, or converted into real new content that earns the fresh date. The site strategy requires visible freshness; a page stuck on a historic "Last updated" date is its own defect.
@@ -575,6 +577,8 @@ After completing the update, output a section-by-section report:
 
 ```
 ## Update Report: [page-slug]
+
+- App pages: menu languages [DONE / NOT STATED] · processing languages [DONE / NOT STATED / NOT APPLICABLE] · smallest LLM [DONE / NOT STATED / NOT APPLICABLE] (source URL + read date)
 - Risk gate: [PASS n/10 / REVIEW — HIGH items listed below / BLOCK → fixed, re-run PASS]
 - Top-200 (Step 0.2): [no | yes, rank, list date; checks 1-4 with result]
 - Claims checked (Step 0.6): [claim file path; each claim with its source] — no list, no new dateModified
