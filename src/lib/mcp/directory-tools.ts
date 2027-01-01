@@ -395,14 +395,14 @@ export function findLocalAlternative(args: { cloudApp: string }) {
       .map((lm) => {
         const app = localAiApps.find((a) => a.slug === lm.slug)
         if (!app || !isRecommendable(app)) return null
-        return { tier: lm.tier, basis: lm.basis, confidence: lm.confidence, app: summarize(app, 'unknown') }
+        return { tier: lm.tier, note: lm.note?.en ?? null, confidence: lm.confidence, app: summarize(app, 'unknown') }
       })
       .filter((x): x is NonNullable<typeof x> => x !== null)
     return {
       matched: true,
-      cloudApp: { name: c.name, vendor: c.vendor, category: c.category, summary: c.summary },
+      cloudApp: { name: c.name, vendor: c.vendor, category: c.category, summary: c.summary.en },
       alternatives,
-      gapNote: c.gapNote ?? null,
+      gapNote: c.gapNote?.en ?? null,
       verifiedAt: c.verifiedAt,
       sources: c.sources,
       tierMeaning: 'Tiers are editorial judgment about tool type and workflow (closest > similar > partial), not output quality. confidence "assumption" = not yet verified.',

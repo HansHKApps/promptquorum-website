@@ -237,7 +237,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
 
             <div role="tabpanel" id="alt-panel" aria-labelledby={`alt-tab-${selected.id}`} className="min-w-0 flex-1 p-4 sm:p-6">
               <h3 className="text-lg font-bold text-slate-900">{t('altAppAlternatives', ui, { name: selected.name })}</h3>
-              <p className="mt-1 text-sm text-slate-600">{selected.summary}</p>
+              <p className="mt-1 text-sm text-slate-600">{selected.summary[lang] ?? selected.summary.en}</p>
 
               {ranked.length === 0 && (
                 <p className="mt-4 text-sm font-medium text-slate-800">{t('altNoLocal', ui)}</p>
@@ -285,7 +285,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                               </Link>
                             )}
                           </div>
-                          <p className="mt-1 text-[11px] text-slate-500">{m.basis}</p>
+                          {m.note && <p className="mt-1 text-[11px] text-slate-500">{m.note[lang] ?? m.note.en}</p>}
                         </div>
                       </li>
                     )
@@ -306,7 +306,7 @@ export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApp
                 </button>
               )}
 
-              {selected.gapNote && <p className="mt-4 rounded-[10px] bg-slate-50 p-3 text-sm text-slate-700">{selected.gapNote}</p>}
+              {selected.gapNote && <p className="mt-4 rounded-[10px] bg-slate-50 p-3 text-sm text-slate-700">{selected.gapNote[lang] ?? selected.gapNote.en}</p>}
 
               <p className="mt-4 text-xs text-slate-500">
                 {t('altVerifiedOn', ui, { date: formatDisplayDate(selected.verifiedAt, lang) })} · {t('altSources', ui)}:{' '}

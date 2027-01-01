@@ -102,7 +102,7 @@ export async function GET(req: NextRequest) {
     mappedLocalTools: app.localMatches.length,
   })).sort((x, y) => y.count - x.count)
 
-  const knownGaps = ALL_CLOUD_APPS.filter((a) => a.localMatches.length === 0).map((a) => ({ appId: a.id, name: a.name, gapNote: a.gapNote ?? '' }))
+  const knownGaps = ALL_CLOUD_APPS.filter((a) => a.localMatches.length === 0).map((a) => ({ appId: a.id, name: a.name, gapNote: a.gapNote?.en ?? '' }))
 
   if (new URL(req.url).searchParams.get('format') === 'csv') {
     const lines = ['query,count,last_seen,status', ...misses.map((m) => [m.query, m.count, m.lastSeen, m.status].map(csvCell).join(','))]
