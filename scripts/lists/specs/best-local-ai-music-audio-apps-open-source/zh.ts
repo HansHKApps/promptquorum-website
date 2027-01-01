@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的8款',
-  seoTitle: '开源本地AI音乐与音频应用8款｜按许可证和适用范围选择',
-  metaDescription: '8款开源本地AI音乐与音频应用，从 Ultimate Vocal Remover 到 Remiqora、Mirli，按许可证、适用范围、平台和价格比较。',
-  twitterDescription: '音乐、分轨或音频修复，该选哪款开源的本地AI应用？按许可证及其适用范围挑选8款，平台和价格来自应用记录。',
-  intro: '下面8款应用基本覆盖了开源的本地AI音乐与音频：{app:ultimate-vocal-remover}、{app:remiqora}、{app:mirli}、{app:audiosmith}、{app:yovoice}、{app:neuralnote}、{app:neural-amp-modeler} 和 {app:openutau}。开源应用的许可证通常只适用于应用代码，而不适用于应用下载的模型，所以这份清单按许可证及其适用范围来整理。更广的范围见[适用于所有设备的清单](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台和最近更新来自每款应用在目录中的记录，末尾的表格列出了带 music-audio 或 stem-separation-cleanup 标签、免费且带开源许可证的全部 {N} 款应用。',
+  title: '开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的9款',
+  seoTitle: '开源本地AI音乐与音频应用9款｜按许可证和适用范围选择',
+  metaDescription: '9款开源本地AI音乐与音频应用，从 Ultimate Vocal Remover 到 Remiqora、Mirli，按许可证、适用范围、平台和价格比较。',
+  twitterDescription: '音乐、分轨或音频修复，该选哪款开源的本地AI应用？按许可证及其适用范围挑选9款，平台和价格来自应用记录。',
+  intro: '下面9款应用基本覆盖了开源的本地AI音乐与音频：{app:ultimate-vocal-remover}、{app:vocal2midi}、{app:remiqora}、{app:mirli}、{app:audiosmith}、{app:yovoice}、{app:neuralnote}、{app:neural-amp-modeler} 和 {app:openutau}。开源应用的许可证通常只适用于应用代码，而不适用于应用下载的模型，所以这份清单按许可证及其适用范围来整理。更广的范围见[适用于所有设备的清单](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台和最近更新来自每款应用在目录中的记录，末尾的表格列出了带 music-audio 或 stem-separation-cleanup 标签、免费且带开源许可证的全部 {N} 款应用。',
   audience: '想找源代码公开的音乐、分轨和音频应用，并想知道哪种许可证覆盖什么的用户',
   readTime: '阅读约7分钟',
   primaryTerm: '开源本地AI音乐应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按许可证挑选的8款开源本地AI音乐与音频应用，许可证的适用范围、平台和价格来自开发者的代码仓库与应用记录。',
+    one: '按许可证挑选的9款开源本地AI音乐与音频应用，许可证的适用范围、平台和价格来自开发者的代码仓库与应用记录。',
     plain: '这里的开源指应用代码以 MIT、Apache-2.0 或 AGPL-3.0 等许可证公开。该许可证适用于代码；应用下载的AI模型以及它生成的音乐可能有不同的条款。有些应用还提供在线选项，所以请查看“运行方式”一列。',
     items: [
       '分轨：{app:ultimate-vocal-remover}，代码采用 MIT 许可证，每个模型各有自己的许可证。',
@@ -104,9 +104,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau 是一款免费的编辑器，可用你写的音符生成歌声。** [代码仓库](https://github.com/openutau/OpenUtau)采用 MIT 许可证，[开发者的网站](https://www.openutau.com)提供 Windows（x64 和 arm64）安装程序和 Mac arm64 的 DMG，并列出对 DiffSinger 的支持。',
       skip: '如果你想用文字提示生成音乐，请跳过：声库需要你自己添加，每个声库各有自己的条款，发布歌曲前请先阅读。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '演唱转带歌词的 MIDI',
+      bestFor: '把演唱录音变成带词音符',
+      why: '**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。',
+      skip: '如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

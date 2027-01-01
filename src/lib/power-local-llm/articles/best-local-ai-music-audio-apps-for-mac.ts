@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Singing voice synthesis"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Turning a sung take into notes with lyrics"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Gesangssynthese"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Eine gesungene Aufnahme als Noten mit Text"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Synthèse de voix chantée"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformer une prise chantée en notes avec paroles"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "歌ったテイクを歌詞付きのノートにする"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "把演唱录音变成带词音符"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntesis de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Convertir una toma cantada en notas con letra"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntese de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformar um take cantado em notas com letra"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "تركيب صوت الغناء"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "تحويل أداء غنائي إلى نغمات مع الكلمات"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "노래 목소리 합성"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "부른 테이크를 가사가 있는 음표로 바꾸기"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins`,
-    seoTitle: `Best Local AI Music and Audio Apps for Mac: 9 Picks`,
-    intro: `Nine apps cover the main ways to make music, split stems or repair audio with local AI on a Mac: ${reviewLink('remiqora', 'en')}, ${reviewLink('audiosmith', 'en')}, ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('neuralnote', 'en')}, ${reviewLink('neural-amp-modeler', 'en')}, ${reviewLink('izotope-rx', 'en')} and ${reviewLink('openutau', 'en')}. This list is for the Mac, so it sorts by chip, macOS version and whether an app has its own window or runs as a plug-in in your music software; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged music-audio or stem-separation-cleanup.`,
-    metaDescription: `Nine local AI music and audio apps for your Mac: Remiqora, AudioSmith, Ultimate Vocal Remover and more. Chip, macOS, plug-in format, price and licence.`,
-    twitterDescription: `Which local AI app should you pick for music, stems or audio repair on a Mac? Nine apps by chip, macOS version and plug-in format, with price and licence from the app records.`,
+    title: `Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins`,
+    seoTitle: `Best Local AI Music and Audio Apps for Mac: 10 Picks`,
+    intro: `Ten apps cover the main ways to make music, split stems or repair audio with local AI on a Mac: ${reviewLink('remiqora', 'en')}, ${reviewLink('vocal2midi', 'en')}, ${reviewLink('audiosmith', 'en')}, ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('neuralnote', 'en')}, ${reviewLink('neural-amp-modeler', 'en')}, ${reviewLink('izotope-rx', 'en')} and ${reviewLink('openutau', 'en')}. This list is for the Mac, so it sorts by chip, macOS version and whether an app has its own window or runs as a plug-in in your music software; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged music-audio or stem-separation-cleanup.`,
+    metaDescription: `Ten local AI music and audio apps for your Mac: Remiqora, AudioSmith, Ultimate Vocal Remover and more. Chip, macOS, plug-in format, price and licence.`,
+    twitterDescription: `Which local AI app should you pick for music, stems or audio repair on a Mac? Ten apps by chip, macOS version and plug-in format, with price and licence from the app records.`,
     audience: `Mac users who want to generate music, split stems or repair recordings with models that run on their own Mac`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Free Guitar Amp Plug-In in AU and VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Paid Audio Repair With an Editor and Plug-Ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Free Editor for Sung Voices on Apple Silicon`, anchor: 'pick-openutau' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`, anchor: 'pick-vocal2midi' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by Chip, App or Plug-In, macOS Version and Licence`, anchor: 'how-to-choose' },
       { label: `All ${N} Music and Audio Apps for Mac in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine local AI music and audio apps are picked for the Mac by chip, macOS version and job, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten local AI music and audio apps are picked for the Mac by chip, macOS version and job, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `These apps do their work on your own Mac instead of on a web service. Stem separation splits a finished song into parts such as vocals and drums, and a plug-in runs inside your music software. Some apps also offer online options, so check the Runs column.` },
         ],
         items: [
@@ -666,9 +703,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you have an Intel Mac, because the site lists only an arm64 build for macOS, or if you want music from a text prompt: you add voicebanks yourself, so read each voicebank’s own terms before you publish a song.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`,
+        content: [
+          `**Vocal2Midi is a free desktop tool that turns a vocal recording into MIDI or a singing synthesis project with the lyrics aligned to the notes.** Its [README](https://github.com/Xiantaidu/Vocal2Midi) lists Chinese, Japanese, English and Cantonese lyrics, local models and exports including USTX, VSQX and SVP.`,
+          `${factsLine('vocal2midi', 'en', LABELS.en)}`,
+          `Skip it if you want a double-click installer: you set up Python and place the models yourself, and it expects a vocal recording, not a full mix.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -751,8 +797,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins`,
-      description: `Nine local AI music and audio apps for your Mac: Remiqora, AudioSmith, Ultimate Vocal Remover and more. Chip, macOS, plug-in format, price and licence.`,
+      headline: `Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins`,
+      description: `Ten local AI music and audio apps for your Mac: Remiqora, AudioSmith, Ultimate Vocal Remover and more. Chip, macOS, plug-in format, price and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -772,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -784,11 +830,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 9 Empfehlungen für Songs, Stems und Plug-ins`,
-    seoTitle: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 9 Tipps`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: ${reviewLink('remiqora', 'de')}, ${reviewLink('audiosmith', 'de')}, ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('neuralnote', 'de')}, ${reviewLink('neural-amp-modeler', 'de')}, ${reviewLink('izotope-rx', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste gilt für den Mac und sortiert deshalb nach Chip, macOS-Version und danach, ob eine App ein eigenes Fenster hat oder als Plug-in in Ihrer Musiksoftware läuft; die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
-    metaDescription: `Neun lokale KI-Musik- und Audio-Apps für Ihren Mac: Remiqora, AudioSmith, Ultimate Vocal Remover u. a. Chip, macOS, Plug-in-Format, Preis und Lizenz.`,
-    twitterDescription: `Welche lokale KI-App passt auf Ihren Mac, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Neun Apps nach Chip, macOS-Version und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.`,
+    title: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 10 Empfehlungen für Songs, Stems und Plug-ins`,
+    seoTitle: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 10 Tipps`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: ${reviewLink('remiqora', 'de')}, ${reviewLink('vocal2midi', 'de')}, ${reviewLink('audiosmith', 'de')}, ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('neuralnote', 'de')}, ${reviewLink('neural-amp-modeler', 'de')}, ${reviewLink('izotope-rx', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste gilt für den Mac und sortiert deshalb nach Chip, macOS-Version und danach, ob eine App ein eigenes Fenster hat oder als Plug-in in Ihrer Musiksoftware läuft; die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
+    metaDescription: `Zehn lokale KI-Musik- und Audio-Apps für Ihren Mac: Remiqora, AudioSmith, Ultimate Vocal Remover u. a. Chip, macOS, Plug-in-Format, Preis und Lizenz.`,
+    twitterDescription: `Welche lokale KI-App passt auf Ihren Mac, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Zehn Apps nach Chip, macOS-Version und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Mac-Nutzer, die mit Modellen auf dem eigenen Mac Musik erzeugen, Stems trennen oder Aufnahmen reparieren möchten`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -831,7 +877,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Kostenloses Gitarrenverstärker-Plug-in als AU und VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Kostenpflichtige Audio-Reparatur mit Editor und Plug-ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Kostenloser Editor für Gesangsstimmen auf Apple Silicon`, anchor: 'pick-openutau' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`, anchor: 'pick-vocal2midi' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Chip, App oder Plug-in, macOS-Version und Lizenz wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Musik- und Audio-Apps für den Mac im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -846,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun lokale KI-Musik- und Audio-Apps, für den Mac nach Chip, macOS-Version und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn lokale KI-Musik- und Audio-Apps, für den Mac nach Chip, macOS-Version und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Mac statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug, und ein Plug-in läuft innerhalb Ihrer Musiksoftware. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -952,9 +999,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie einen Intel-Mac haben, denn die Website nennt für macOS nur eine arm64-Version, oder wenn Sie Musik aus einem Textprompt wollen: Sie fügen Voicebanks selbst hinzu; lesen Sie daher die Bedingungen jeder Voicebank, bevor Sie einen Song veröffentlichen.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`,
+        content: [
+          `**Vocal2Midi ist ein kostenloses Desktop-Werkzeug, das eine Gesangsaufnahme in MIDI oder ein Gesangssynthese-Projekt mit zugeordnetem Text umwandelt.** Die [README](https://github.com/Xiantaidu/Vocal2Midi) nennt Liedtexte auf Chinesisch, Japanisch, Englisch und Kantonesisch, lokale Modelle und Exporte wie USTX, VSQX und SVP.`,
+          `${factsLine('vocal2midi', 'de', LABELS.de)}`,
+          `Weniger passend, wenn Sie einen Installer per Doppelklick wollen: Python und Modelle richten Sie selbst ein, und erwartet wird eine Gesangsaufnahme, keine ganze Mischung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1037,8 +1093,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 9 Empfehlungen für Songs, Stems und Plug-ins`,
-      description: `Neun lokale KI-Musik- und Audio-Apps für Ihren Mac: Remiqora, AudioSmith, Ultimate Vocal Remover u. a. Chip, macOS, Plug-in-Format, Preis und Lizenz.`,
+      headline: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 10 Empfehlungen für Songs, Stems und Plug-ins`,
+      description: `Zehn lokale KI-Musik- und Audio-Apps für Ihren Mac: Remiqora, AudioSmith, Ultimate Vocal Remover u. a. Chip, macOS, Plug-in-Format, Preis und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1058,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 9 Empfehlungen für Songs, Stems und Plug-ins`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps für den Mac: 10 Empfehlungen für Songs, Stems und Plug-ins`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -1070,11 +1126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de musique et d’audio en IA locale pour Mac : 9 choix pour chansons, stems et plug-ins`,
+    title: `Meilleures applications de musique et d’audio en IA locale pour Mac : 10 choix pour chansons, stems et plug-ins`,
     seoTitle: `Meilleures applications de musique en IA locale pour Mac`,
-    intro: `Neuf applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer l’audio avec une IA locale sur Mac : ${reviewLink('remiqora', 'fr')}, ${reviewLink('audiosmith', 'fr')}, ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('neuralnote', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')}, ${reviewLink('izotope-rx', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste concerne le Mac ; elle classe donc selon la puce, la version de macOS et selon qu’une application a sa propre fenêtre ou fonctionne comme plug-in dans votre logiciel de musique, et la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) donne le panorama complet. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications Mac marquées music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Neuf applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.`,
-    twitterDescription: `Quelle application d’IA locale choisir sur Mac pour créer de la musique, séparer des stems ou réparer l’audio ? Neuf applications selon la puce, la version de macOS et le format de plug-in, avec prix et licence tirés des fiches.`,
+    intro: `Dix applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer l’audio avec une IA locale sur Mac : ${reviewLink('remiqora', 'fr')}, ${reviewLink('vocal2midi', 'fr')}, ${reviewLink('audiosmith', 'fr')}, ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('neuralnote', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')}, ${reviewLink('izotope-rx', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste concerne le Mac ; elle classe donc selon la puce, la version de macOS et selon qu’une application a sa propre fenêtre ou fonctionne comme plug-in dans votre logiciel de musique, et la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) donne le panorama complet. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications Mac marquées music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Dix applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.`,
+    twitterDescription: `Quelle application d’IA locale choisir sur Mac pour créer de la musique, séparer des stems ou réparer l’audio ? Dix applications selon la puce, la version de macOS et le format de plug-in, avec prix et licence tirés des fiches.`,
     audience: `Utilisateurs de Mac qui veulent créer de la musique, séparer des stems ou réparer des enregistrements avec des modèles qui tournent sur leur propre Mac`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1117,7 +1173,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuit d’ampli de guitare en AU et VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Réparation audio payante avec éditeur et plug-ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Éditeur gratuit de voix chantées sur Apple silicon`, anchor: 'pick-openutau' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`, anchor: 'pick-vocal2midi' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la puce, application ou plug-in, version de macOS et licence`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de musique et d’audio pour Mac du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1132,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applications de musique et d’audio en IA locale sont choisies pour le Mac selon la puce, la version de macOS et la tâche, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix applications de musique et d’audio en IA locale sont choisies pour le Mac selon la puce, la version de macOS et la tâche, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Ces applications font leur travail sur votre propre Mac plutôt que sur un service web. La séparation de stems découpe une chanson terminée en parties comme la voix et la batterie, et un plug-in fonctionne à l’intérieur de votre logiciel de musique. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1238,9 +1295,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous avez un Mac Intel, car le site ne propose qu’une version arm64 pour macOS, ou si vous voulez de la musique à partir d’un texte : vous ajoutez vous-même des voicebanks ; lisez donc les conditions de chacune avant de publier un morceau.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`,
+        content: [
+          `**Vocal2Midi est un outil de bureau gratuit qui convertit un enregistrement vocal en MIDI ou en projet de synthèse vocale, paroles calées sur les notes.** Son [README](https://github.com/Xiantaidu/Vocal2Midi) annonce des paroles en chinois, japonais, anglais et cantonais, des modèles locaux et des exports comme USTX, VSQX et SVP.`,
+          `${factsLine('vocal2midi', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez un installateur en double-clic : vous configurez Python et placez les modèles vous-même, et l’outil attend une voix, pas un mixage complet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1323,8 +1389,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de musique et d’audio en IA locale pour Mac : 9 choix pour chansons, stems et plug-ins`,
-      description: `Neuf applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.`,
+      headline: `Meilleures applications de musique et d’audio en IA locale pour Mac : 10 choix pour chansons, stems et plug-ins`,
+      description: `Dix applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1344,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale pour Mac : 9 choix pour chansons, stems et plug-ins`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale pour Mac : 10 choix pour chansons, stems et plug-ins`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -1356,11 +1422,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac向けローカルAI音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・プラグイン`,
-    seoTitle: `Mac向けローカルAI音楽アプリおすすめ9選｜作曲・ステム分離`,
-    intro: `MacでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の9つのアプリでほぼカバーできます。${reviewLink('remiqora', 'ja')}、${reviewLink('audiosmith', 'ja')}、${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('neuralnote', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストはMac向けなので、チップ、macOSのバージョン、独立したウィンドウで使うアプリか音楽ソフト内のプラグインかで整理しています。ほかの端末は[全デバイス向けリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)を参照してください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたMac対応アプリ${N}個をすべて載せています。`,
-    metaDescription: `Macで音楽の生成、ステム分離、音声補修ができるローカルAIアプリ9つを紹介します。Remiqora、AudioSmithなどをチップ、macOS、プラグイン形式、価格、ライセンスで比較します。`,
-    twitterDescription: `Macで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。チップ、macOSのバージョン、プラグイン形式別に9つを紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `Mac向けローカルAI音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・プラグイン`,
+    seoTitle: `Mac向けローカルAI音楽アプリおすすめ10選｜作曲・ステム分離`,
+    intro: `MacでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の10のアプリでほぼカバーできます。${reviewLink('remiqora', 'ja')}、${reviewLink('vocal2midi', 'ja')}、${reviewLink('audiosmith', 'ja')}、${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('neuralnote', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストはMac向けなので、チップ、macOSのバージョン、独立したウィンドウで使うアプリか音楽ソフト内のプラグインかで整理しています。ほかの端末は[全デバイス向けリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)を参照してください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたMac対応アプリ${N}個をすべて載せています。`,
+    metaDescription: `Macで音楽の生成、ステム分離、音声補修ができるローカルAIアプリ10個を紹介します。Remiqora、AudioSmithなどをチップ、macOS、プラグイン形式、価格、ライセンスで比較します。`,
+    twitterDescription: `Macで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。チップ、macOSのバージョン、プラグイン形式別に10個を紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `自分のMac上で動くモデルで、音楽の生成、ステム分離、録音の補修をしたいMacユーザー`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1403,7 +1469,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: AUとVST3で使える無料のギターアンププラグイン`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: エディタとプラグインを備えた有料の音声補修ソフト`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Apple siliconで使える無料の歌声エディタ`, anchor: 'pick-openutau' },
-      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`, anchor: 'pick-vocal2midi' },
+      { label: `10の推奨アプリの比較`, anchor: 'picks-table' },
       { label: `チップ、アプリかプラグインか、macOSのバージョン、ライセンスで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向け音楽・オーディオアプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1418,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac向けのローカルAI音楽・オーディオアプリ9つを、チップ、macOSのバージョン、作業内容で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。` },
+          { type: 'one-sentence', text: `Mac向けのローカルAI音楽・オーディオアプリ10個を、チップ、macOSのバージョン、作業内容で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。` },
           { type: 'plain-terms', text: `これらのアプリは、Webサービスではなくお使いのMac上で処理を行います。ステム分離は完成した曲をボーカルやドラムなどのパートに分けることで、プラグインは音楽ソフトの中で動きます。オンラインの選択肢を持つアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1524,9 +1591,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `IntelのMacをお使いの場合は見送ってください。サイトにmacOS向けはarm64版しか載っていません。テキストから音楽を作りたい場合も向きません。ボイスバンクは自分で追加するため、曲を公開する前に各ボイスバンクの利用条件を読んでください。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`,
+        content: [
+          `**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。`,
+          `${factsLine('vocal2midi', 'ja', LABELS.ja)}`,
+          `ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの推奨アプリの比較`,
+        title: `10の推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1609,8 +1685,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けローカルAI音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・プラグイン`,
-      description: `Macで音楽の生成、ステム分離、音声補修ができるローカルAIアプリ9つを紹介します。Remiqora、AudioSmithなどをチップ、macOS、プラグイン形式、価格、ライセンスで比較します。`,
+      headline: `Mac向けローカルAI音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・プラグイン`,
+      description: `Macで音楽の生成、ステム分離、音声補修ができるローカルAIアプリ10個を紹介します。Remiqora、AudioSmithなどをチップ、macOS、プラグイン形式、価格、ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1630,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAI音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・プラグイン`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAI音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・プラグイン`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -1642,11 +1718,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac 本地AI音乐与音频应用推荐：9款适合作曲、分轨和插件的选择`,
-    seoTitle: `Mac 本地AI音乐与音频应用：作曲、分轨9款推荐`,
-    intro: `下面9款应用涵盖了在 Mac 上用本地AI生成音乐、分离分轨或修复音频的大多数方式：${reviewLink('remiqora', 'zh')}、${reviewLink('audiosmith', 'zh')}、${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('neuralnote', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')}、${reviewLink('izotope-rx', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表只针对 Mac，所以按芯片、macOS 版本，以及应用是独立窗口还是音乐软件里的插件来整理；其他设备请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签、支持 Mac 的全部 ${N} 款应用。`,
-    metaDescription: `本文介绍9款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。`,
-    twitterDescription: `在 Mac 上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按芯片、macOS 版本和插件格式介绍，价格与许可证来自应用记录。`,
+    title: `Mac 本地AI音乐与音频应用推荐：10款适合作曲、分轨和插件的选择`,
+    seoTitle: `Mac 本地AI音乐与音频应用：作曲、分轨10款推荐`,
+    intro: `下面10款应用涵盖了在 Mac 上用本地AI生成音乐、分离分轨或修复音频的大多数方式：${reviewLink('remiqora', 'zh')}、${reviewLink('vocal2midi', 'zh')}、${reviewLink('audiosmith', 'zh')}、${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('neuralnote', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')}、${reviewLink('izotope-rx', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表只针对 Mac，所以按芯片、macOS 版本，以及应用是独立窗口还是音乐软件里的插件来整理；其他设备请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签、支持 Mac 的全部 ${N} 款应用。`,
+    metaDescription: `本文介绍10款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。`,
+    twitterDescription: `在 Mac 上生成音乐、分轨或修复音频，该选哪款本地AI应用？10款应用按芯片、macOS 版本和插件格式介绍，价格与许可证来自应用记录。`,
     audience: `想用在自己 Mac 上运行的模型生成音乐、分离分轨或修复录音的 Mac 用户`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1689,7 +1765,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: 免费的吉他音箱插件，提供 AU 和 VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: 付费音频修复软件，含编辑器和插件`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: 适合 Apple silicon 的免费歌声编辑器`, anchor: 'pick-openutau' },
-      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`, anchor: 'pick-vocal2midi' },
+      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按芯片、应用还是插件、macOS 版本和许可证选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款支持 Mac 的音乐与音频应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1704,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `这9款适合 Mac 的本地AI音乐与音频应用按芯片、macOS 版本和用途挑选，价格、平台和许可证来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `这10款适合 Mac 的本地AI音乐与音频应用按芯片、macOS 版本和用途挑选，价格、平台和许可证来自各应用的目录记录。` },
           { type: 'plain-terms', text: `这些应用在你自己的 Mac 上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分，插件则在你的音乐软件里运行。有些应用还提供在线选项，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1810,9 +1887,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你用的是 Intel Mac，请跳过，因为网站只列出 macOS 的 arm64 版本；如果你想根据文字提示直接生成音乐，也请跳过：声库需要你自己添加，所以发布歌曲前请先阅读每个声库自己的条款。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`,
+        content: [
+          `**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。`,
+          `${factsLine('vocal2midi', 'zh', LABELS.zh)}`,
+          `如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9 款推荐应用对比`,
+        title: `10 款推荐应用对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1895,8 +1981,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 本地AI音乐与音频应用推荐：9款适合作曲、分轨和插件的选择`,
-      description: `本文介绍9款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。`,
+      headline: `Mac 本地AI音乐与音频应用推荐：10款适合作曲、分轨和插件的选择`,
+      description: `本文介绍10款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1916,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 本地AI音乐与音频应用推荐：9款适合作曲、分轨和插件的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 本地AI音乐与音频应用推荐：10款适合作曲、分轨和插件的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -1928,11 +2014,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de música y audio con IA local para Mac: 9 opciones para canciones, stems y plug-ins`,
+    title: `Mejores apps de música y audio con IA local para Mac: 10 opciones para canciones, stems y plug-ins`,
     seoTitle: `Mejores apps de música y audio con IA local para Mac`,
-    intro: `Nueve apps cubren las formas principales de crear música, separar stems o reparar audio con IA local en un Mac: ${reviewLink('remiqora', 'es')}, ${reviewLink('audiosmith', 'es')}, ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('neuralnote', 'es')}, ${reviewLink('neural-amp-modeler', 'es')}, ${reviewLink('izotope-rx', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista es para el Mac, así que ordena según el chip, la versión de macOS y si la app tiene su propia ventana o funciona como plug-in en tu software de música; la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) muestra el panorama completo. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps para Mac con la etiqueta music-audio o stem-separation-cleanup.`,
-    metaDescription: `Nueve apps de música y audio con IA local para tu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover y más. Chip, macOS, plug-in, precio y licencia.`,
-    twitterDescription: `¿Qué app de IA local elegir en un Mac para música, stems o reparar audio? Nueve apps según el chip, la versión de macOS y el formato de plug-in, con precio y licencia de los registros.`,
+    intro: `Diez apps cubren las formas principales de crear música, separar stems o reparar audio con IA local en un Mac: ${reviewLink('remiqora', 'es')}, ${reviewLink('vocal2midi', 'es')}, ${reviewLink('audiosmith', 'es')}, ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('neuralnote', 'es')}, ${reviewLink('neural-amp-modeler', 'es')}, ${reviewLink('izotope-rx', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista es para el Mac, así que ordena según el chip, la versión de macOS y si la app tiene su propia ventana o funciona como plug-in en tu software de música; la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) muestra el panorama completo. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps para Mac con la etiqueta music-audio o stem-separation-cleanup.`,
+    metaDescription: `Diez apps de música y audio con IA local para tu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover y más. Chip, macOS, plug-in, precio y licencia.`,
+    twitterDescription: `¿Qué app de IA local elegir en un Mac para música, stems o reparar audio? Diez apps según el chip, la versión de macOS y el formato de plug-in, con precio y licencia de los registros.`,
     audience: `Usuarios de Mac que quieren crear música, separar stems o reparar grabaciones con modelos que se ejecutan en su propio Mac`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1975,7 +2061,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuito de amplificador de guitarra en AU y VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Reparación de audio de pago con editor y plug-ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Editor gratuito de voces cantadas en Apple silicon`, anchor: 'pick-openutau' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elige según el chip, app o plug-in, versión de macOS y licencia`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de música y audio para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1990,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de música y audio con IA local elegidas para el Mac según el chip, la versión de macOS y la tarea, con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez apps de música y audio con IA local elegidas para el Mac según el chip, la versión de macOS y la tarea, con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `Estas apps hacen su trabajo en tu propio Mac en lugar de en un servicio web. La separación de stems divide una canción terminada en partes como la voz y la batería, y un plug-in funciona dentro de tu software de música. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2096,9 +2183,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si tienes un Mac Intel, porque el sitio solo indica una versión arm64 para macOS, o si quieres música a partir de un texto: los voicebanks los añades tú, así que lee las condiciones de cada voicebank antes de publicar una canción.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`,
+        content: [
+          `**Vocal2Midi es una herramienta de escritorio gratuita que convierte una grabación de voz en MIDI o en un proyecto de síntesis de canto, con la letra alineada a las notas.** Su [README](https://github.com/Xiantaidu/Vocal2Midi) indica letras en chino, japonés, inglés y cantonés, modelos locales y exportaciones como USTX, VSQX y SVP.`,
+          `${factsLine('vocal2midi', 'es', LABELS.es)}`,
+          `No es para ti si buscas un instalador de doble clic: tienes que preparar Python y colocar los modelos, y espera una grabación de voz, no una mezcla completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2181,8 +2277,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de música y audio con IA local para Mac: 9 opciones para canciones, stems y plug-ins`,
-      description: `Nueve apps de música y audio con IA local para tu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover y más. Chip, macOS, plug-in, precio y licencia.`,
+      headline: `Mejores apps de música y audio con IA local para Mac: 10 opciones para canciones, stems y plug-ins`,
+      description: `Diez apps de música y audio con IA local para tu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover y más. Chip, macOS, plug-in, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2202,7 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local para Mac: 9 opciones para canciones, stems y plug-ins`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local para Mac: 10 opciones para canciones, stems y plug-ins`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -2214,11 +2310,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de música e áudio com IA local para Mac: 9 opções para músicas, stems e plug-ins`,
+    title: `Melhores apps de música e áudio com IA local para Mac: 10 opções para músicas, stems e plug-ins`,
     seoTitle: `Melhores apps de música e áudio com IA local para Mac`,
-    intro: `Nove apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um Mac: ${reviewLink('remiqora', 'pt')}, ${reviewLink('audiosmith', 'pt')}, ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('neuralnote', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')}, ${reviewLink('izotope-rx', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista é para o Mac, então ela ordena pelo chip, pela versão do macOS e por o app ter a própria janela ou funcionar como plug-in no seu software de música; a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra o panorama completo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps para Mac com a etiqueta music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Nove apps de música e áudio com IA local para o seu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover e mais. Chip, macOS, plug-in, preço e licença.`,
-    twitterDescription: `Qual app de IA local escolher no Mac para música, stems ou reparo de áudio? Nove apps por chip, versão do macOS e formato de plug-in, com preço e licença dos registros.`,
+    intro: `Dez apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um Mac: ${reviewLink('remiqora', 'pt')}, ${reviewLink('vocal2midi', 'pt')}, ${reviewLink('audiosmith', 'pt')}, ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('neuralnote', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')}, ${reviewLink('izotope-rx', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista é para o Mac, então ela ordena pelo chip, pela versão do macOS e por o app ter a própria janela ou funcionar como plug-in no seu software de música; a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra o panorama completo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps para Mac com a etiqueta music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Dez apps de música e áudio com IA local para o seu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover e mais. Chip, macOS, plug-in, preço e licença.`,
+    twitterDescription: `Qual app de IA local escolher no Mac para música, stems ou reparo de áudio? Dez apps por chip, versão do macOS e formato de plug-in, com preço e licença dos registros.`,
     audience: `Usuários de Mac que querem criar música, separar stems ou reparar gravações com modelos que rodam no próprio Mac`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2261,7 +2357,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuito de amplificador de guitarra em AU e VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Reparo de áudio pago com editor e plug-ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Editor gratuito de vozes cantadas em Apple silicon`, anchor: 'pick-openutau' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo chip, app ou plug-in, versão do macOS e licença`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de música e áudio para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2276,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de música e áudio com IA local escolhidos para o Mac por chip, versão do macOS e tarefa, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez apps de música e áudio com IA local escolhidos para o Mac por chip, versão do macOS e tarefa, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Esses apps fazem o trabalho no seu próprio Mac, em vez de em um serviço web. A separação de stems divide uma música pronta em partes como voz e bateria, e um plug-in funciona dentro do seu software de música. Alguns apps também oferecem opções on-line, então confira a coluna «Execução».` },
         ],
         items: [
@@ -2382,9 +2479,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você tem um Mac Intel, porque o site só indica uma versão arm64 para macOS, ou se quer música a partir de um texto: você mesmo adiciona os voicebanks, então leia os termos de cada voicebank antes de publicar uma música.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`,
+        content: [
+          `**O Vocal2Midi é uma ferramenta gratuita para computador que converte uma gravação de voz em MIDI ou em um projeto de síntese de canto, com a letra alinhada às notas.** O [README](https://github.com/Xiantaidu/Vocal2Midi) informa letras em chinês, japonês, inglês e cantonês, modelos locais e exportações como USTX, VSQX e SVP.`,
+          `${factsLine('vocal2midi', 'pt', LABELS.pt)}`,
+          `Evite se você quer um instalador de duplo clique: é preciso preparar o Python e colocar os modelos, e a ferramenta espera uma voz, não uma mixagem completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2467,8 +2573,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de música e áudio com IA local para Mac: 9 opções para músicas, stems e plug-ins`,
-      description: `Nove apps de música e áudio com IA local para o seu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover e mais. Chip, macOS, plug-in, preço e licença.`,
+      headline: `Melhores apps de música e áudio com IA local para Mac: 10 opções para músicas, stems e plug-ins`,
+      description: `Dez apps de música e áudio com IA local para o seu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover e mais. Chip, macOS, plug-in, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2488,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local para Mac: 9 opções para músicas, stems e plug-ins`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local para Mac: 10 opções para músicas, stems e plug-ins`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -2500,11 +2606,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات للأغاني والمسارات والإضافات`,
-    seoTitle: `أفضل 9 تطبيقات موسيقى وصوت محلية لجهاز Mac`,
-    intro: `تسعة تطبيقات تغطي أهم طرق إنشاء الموسيقى أو فصل المسارات أو إصلاح الصوت بالذكاء الاصطناعي المحلي على جهاز Mac: ${reviewLink('remiqora', 'ar')} و${reviewLink('audiosmith', 'ar')} و${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('neuralnote', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('openutau', 'ar')}. هذه القائمة مخصصة لجهاز Mac، لذلك تُرتّب حسب الشريحة وإصدار macOS وحسب ما إذا كان للتطبيق نافذته الخاصة أو يعمل إضافةً داخل برنامج الموسيقى لديك؛ وتعرض [القائمة الشاملة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) الصورة الأوسع. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات Mac البالغ عددها ${N} الموسومة music-audio أو stem-separation-cleanup.`,
-    metaDescription: `تسعة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي لجهاز Mac: Remiqora وAudioSmith وغيرها. قارن الشريحة وإصدار macOS وصيغة الإضافة والسعر والترخيص.`,
-    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار على Mac للموسيقى أو فصل المسارات أو إصلاح الصوت؟ تسعة تطبيقات حسب الشريحة وإصدار macOS وصيغة الإضافة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 10 خيارات للأغاني والمسارات والإضافات`,
+    seoTitle: `أفضل 10 تطبيقات موسيقى وصوت محلية لجهاز Mac`,
+    intro: `عشرة تطبيقات تغطي أهم طرق إنشاء الموسيقى أو فصل المسارات أو إصلاح الصوت بالذكاء الاصطناعي المحلي على جهاز Mac: ${reviewLink('remiqora', 'ar')} و${reviewLink('vocal2midi', 'ar')} و${reviewLink('audiosmith', 'ar')} و${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('neuralnote', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('openutau', 'ar')}. هذه القائمة مخصصة لجهاز Mac، لذلك تُرتّب حسب الشريحة وإصدار macOS وحسب ما إذا كان للتطبيق نافذته الخاصة أو يعمل إضافةً داخل برنامج الموسيقى لديك؛ وتعرض [القائمة الشاملة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) الصورة الأوسع. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات Mac البالغ عددها ${N} الموسومة music-audio أو stem-separation-cleanup.`,
+    metaDescription: `عشرة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي لجهاز Mac: Remiqora وAudioSmith وغيرها. قارن الشريحة وإصدار macOS وصيغة الإضافة والسعر والترخيص.`,
+    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار على Mac للموسيقى أو فصل المسارات أو إصلاح الصوت؟ عشرة تطبيقات حسب الشريحة وإصدار macOS وصيغة الإضافة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `مستخدمو Mac الذين يريدون إنشاء الموسيقى أو فصل المسارات أو إصلاح التسجيلات بنماذج تعمل على جهازهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2547,6 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: إضافة مجانية لمضخم الغيتار بصيغتي AU وVST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: إصلاح صوتي مدفوع مع محرر وإضافات`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: محرر مجاني للأصوات المغنّاة على Apple silicon`, anchor: 'pick-openutau' },
+      { label: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`, anchor: 'pick-vocal2midi' },
       { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب الشريحة وتطبيق أم إضافة وإصدار macOS والترخيص`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الموسيقى والصوت لجهاز Mac في الدليل (${N})`, anchor: 'all-apps' },
@@ -2562,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي اخترناها لجهاز Mac حسب الشريحة وإصدار macOS والمهمة، مع السعر والمنصات والترخيص من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `عشرة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي اخترناها لجهاز Mac حسب الشريحة وإصدار macOS والمهمة، مع السعر والمنصات والترخيص من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `تنجز هذه التطبيقات عملها على جهاز Mac لديك بدلًا من خدمة ويب. فصل المسارات يقسّم أغنية جاهزة إلى أجزاء مثل الصوت والطبول، وتعمل الإضافة داخل برنامج الموسيقى لديك. وبعض التطبيقات تقدم خيارات عبر الإنترنت أيضًا، لذا راجع عمود «التشغيل».` },
         ],
         items: [
@@ -2668,6 +2775,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا كان لديك جهاز Mac بمعالج Intel، لأن الموقع يذكر إصدار arm64 فقط لنظام macOS، أو إذا أردت موسيقى من نص مكتوب: أنت تضيف حزم الأصوات (voicebanks) بنفسك، لذا اقرأ شروط كل حزمة قبل نشر أي أغنية.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`,
+        content: [
+          `**‏Vocal2Midi أداة مكتبية مجانية تحوّل تسجيلًا صوتيًا إلى MIDI أو مشروع غناء اصطناعي مع مطابقة الكلمات للنغمات.** يذكر ملف [README](https://github.com/Xiantaidu/Vocal2Midi) كلمات بالصينية واليابانية والإنجليزية والكانتونية ونماذج محلية وتصديرًا إلى USTX وVSQX وSVP.`,
+          `${factsLine('vocal2midi', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن أردت مثبّتًا بنقرة مزدوجة: عليك إعداد Python ووضع النماذج بنفسك، وهي تتوقع صوتًا غنائيًا لا مزيجًا كاملًا.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
         title: `مقارنة الخيارات التسعة`,
@@ -2753,8 +2869,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات للأغاني والمسارات والإضافات`,
-      description: `تسعة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي لجهاز Mac: Remiqora وAudioSmith وغيرها. قارن الشريحة وإصدار macOS وصيغة الإضافة والسعر والترخيص.`,
+      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 10 خيارات للأغاني والمسارات والإضافات`,
+      description: `عشرة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي لجهاز Mac: Remiqora وAudioSmith وغيرها. قارن الشريحة وإصدار macOS وصيغة الإضافة والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2774,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات للأغاني والمسارات والإضافات`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 10 خيارات للأغاني والمسارات والإضافات`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },
@@ -2786,11 +2902,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 9선`,
-    seoTitle: `Mac용 로컬 AI 음악·오디오 앱 추천: 9선 비교`,
-    intro: `Mac에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. ${reviewLink('remiqora', 'ko')}, ${reviewLink('audiosmith', 'ko')}, ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('neuralnote', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 Mac 전용이므로 칩, macOS 버전, 그리고 앱이 독립 창으로 쓰이는지 음악 소프트웨어 안의 플러그인으로 쓰이는지에 따라 정리했습니다. 다른 기기는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Mac 앱 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 9개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.`,
-    twitterDescription: `Mac에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 칩, macOS 버전, 플러그인 형식별 9개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.`,
+    title: `Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 10선`,
+    seoTitle: `Mac용 로컬 AI 음악·오디오 앱 추천: 10선 비교`,
+    intro: `Mac에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 10개 앱으로 대부분 해결됩니다. ${reviewLink('remiqora', 'ko')}, ${reviewLink('vocal2midi', 'ko')}, ${reviewLink('audiosmith', 'ko')}, ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('neuralnote', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 Mac 전용이므로 칩, macOS 버전, 그리고 앱이 독립 창으로 쓰이는지 음악 소프트웨어 안의 플러그인으로 쓰이는지에 따라 정리했습니다. 다른 기기는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Mac 앱 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 10개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.`,
+    twitterDescription: `Mac에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 칩, macOS 버전, 플러그인 형식별 10개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.`,
     audience: `자신의 Mac에서 실행되는 모델로 음악을 만들고 스템을 분리하거나 녹음을 복원하려는 Mac 사용자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2833,7 +2949,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neural-amp-modeler').name}: AU와 VST3로 쓰는 무료 기타 앰프 플러그인`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: 편집기와 플러그인을 갖춘 유료 오디오 복원 소프트웨어`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Apple silicon에서 쓰는 무료 노래 목소리 편집기`, anchor: 'pick-openutau' },
-      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`, anchor: 'pick-vocal2midi' },
+      { label: `추천 앱 10개 비교`, anchor: 'picks-table' },
       { label: `칩, 앱 또는 플러그인, macOS 버전, 라이선스로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac용 음악·오디오 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2848,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac용 로컬 AI 음악·오디오 앱 9개를 칩, macOS 버전, 작업에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Mac용 로컬 AI 음악·오디오 앱 10개를 칩, macOS 버전, 작업에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `이 앱들은 웹 서비스가 아니라 사용자의 Mac에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬, 드럼 같은 부분으로 나누는 것이고, 플러그인은 음악 소프트웨어 안에서 실행됩니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.` },
         ],
         items: [
@@ -2954,9 +3071,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Intel Mac을 쓰신다면 건너뛰십시오. 사이트는 macOS용으로 arm64 버전만 안내합니다. 텍스트 프롬프트로 음악을 만들고 싶은 경우에도 맞지 않습니다. 보이스뱅크는 직접 추가해야 하므로, 곡을 공개하기 전에 각 보이스뱅크의 이용 조건을 읽으십시오.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`,
+        content: [
+          `**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.`,
+          `${factsLine('vocal2midi', 'ko', LABELS.ko)}`,
+          `더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 9개 비교`,
+        title: `추천 앱 10개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3039,8 +3165,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 9선`,
-      description: `Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 9개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.`,
+      headline: `Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 10선`,
+      description: `Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 10개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3060,7 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 10선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-mac' },
       ],
     },
   },

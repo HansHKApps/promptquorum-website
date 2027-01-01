@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format',
-  seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Tipps',
-  metaDescription: 'Neun lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.',
-  twitterDescription: 'Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Neun Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} und {app:openutau}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
+  title: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 10 Empfehlungen nach Grafikkarte und Plug-in-Format',
+  seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 10 Tipps',
+  metaDescription: 'Zehn lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.',
+  twitterDescription: 'Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Zehn Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Zehn Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: {app:ultimate-vocal-remover}, {app:vocal2midi}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} und {app:openutau}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
   audience: 'Windows-Nutzer, die mit Modellen auf dem eigenen PC Musik erzeugen, Stems trennen oder Aufnahmen reparieren möchten',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'lokale KI-Musik-Apps für Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diese Apps erledigen ihre Arbeit auf Ihrem eigenen PC statt bei einem Webdienst. Eine Grafikkarte (GPU) macht manche von ihnen erst praktikabel, ein Plug-in läuft innerhalb Ihrer Musiksoftware, und Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Stems trennen: {app:ultimate-vocal-remover}, mit einem Windows-Installationspaket für jeden Grafikkartentyp.',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau ist ein kostenloser Editor unter MIT-Lizenz, der aus den Noten, die Sie schreiben, Gesangsstimmen erzeugt.** Die [Website des Herstellers](https://www.openutau.com) bietet Installationspakete für Windows (x64 und arm64) sowie eine portable Version und nennt DiffSinger-Unterstützung, und die [README](https://github.com/stakira/OpenUtau) beschreibt einen offenen UTAU-Nachfolger für Windows, macOS und Linux, der ENUNU-KI-Sänger unterstützt.',
       skip: 'Verzichten Sie darauf, wenn Sie Musik aus einem Textprompt wollen: Sie fügen Voicebanks selbst hinzu; lesen Sie daher die Bedingungen jeder Voicebank, bevor Sie einen Song veröffentlichen.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Gesang zu MIDI mit Liedtext',
+      bestFor: 'Eine gesungene Aufnahme als Noten mit Text',
+      why: '**Vocal2Midi ist ein kostenloses Desktop-Werkzeug, das eine Gesangsaufnahme in MIDI oder ein Gesangssynthese-Projekt mit zugeordnetem Text umwandelt.** Die [README](https://github.com/Xiantaidu/Vocal2Midi) nennt Liedtexte auf Chinesisch, Japanisch, Englisch und Kantonesisch, lokale Modelle und Exporte wie USTX, VSQX und SVP.',
+      skip: 'Weniger passend, wenn Sie einen Installer per Doppelklick wollen: Python und Modelle richten Sie selbst ein, und erwartet wird eine Gesangsaufnahme, keine ganze Mischung.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

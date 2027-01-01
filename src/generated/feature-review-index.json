@@ -5054,6 +5054,11 @@
     "urlSlug": "separatevocals-review",
     "url": "/power-local-llm/separatevocals-review"
   },
+  "vocal2midi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocal2midi-review",
+    "url": "/power-local-llm/vocal2midi-review"
+  },
   "crisp-video": {
     "cluster": "power-local-llm",
     "urlSlug": "crisp-video-review",

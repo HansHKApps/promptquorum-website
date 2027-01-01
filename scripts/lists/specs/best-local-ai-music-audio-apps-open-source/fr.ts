@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications open source de musique et d’audio en IA locale : 8 choix selon la licence et ce qu’elle couvre',
+  title: 'Meilleures applications open source de musique et d’audio en IA locale : 9 choix selon la licence et ce qu’elle couvre',
   seoTitle: 'Meilleures applis open source musique et audio IA locale',
-  metaDescription: 'Huit applis open source de musique et d’audio en IA locale, d’Ultimate Vocal Remover à Remiqora et Mirli. Licence, périmètre, plateformes et prix.',
-  twitterDescription: 'Quelle appli open source d’IA locale choisir pour la musique, les stems ou la réparation audio ? Huit applis selon la licence et ce qu’elle couvre, avec plateformes et prix des fiches.',
-  intro: 'Huit applications couvrent la musique et l’audio open source en IA locale : {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:audiosmith}, {app:yovoice}, {app:neuralnote}, {app:neural-amp-modeler} et {app:openutau}. Cette liste classe selon la licence et selon ce qu’elle couvre, car la licence d’une appli open source couvre en général le code de l’appli et non les modèles qu’elle télécharge. La [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes et la dernière mise à jour viennent de la fiche de chaque appli dans l’annuaire, et le tableau final répertorie les {N} applis gratuites étiquetées music-audio ou stem-separation-cleanup qui portent une licence open source.',
+  metaDescription: 'Neuf applis open source de musique et d’audio en IA locale, d’Ultimate Vocal Remover à Remiqora et Mirli. Licence, périmètre, plateformes et prix.',
+  twitterDescription: 'Quelle appli open source d’IA locale choisir pour la musique, les stems ou la réparation audio ? Neuf applis selon la licence et ce qu’elle couvre, avec plateformes et prix des fiches.',
+  intro: 'Neuf applications couvrent la musique et l’audio open source en IA locale : {app:ultimate-vocal-remover}, {app:vocal2midi}, {app:remiqora}, {app:mirli}, {app:audiosmith}, {app:yovoice}, {app:neuralnote}, {app:neural-amp-modeler} et {app:openutau}. Cette liste classe selon la licence et selon ce qu’elle couvre, car la licence d’une appli open source couvre en général le code de l’appli et non les modèles qu’elle télécharge. La [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes et la dernière mise à jour viennent de la fiche de chaque appli dans l’annuaire, et le tableau final répertorie les {N} applis gratuites étiquetées music-audio ou stem-separation-cleanup qui portent une licence open source.',
   audience: 'Utilisateurs qui veulent des applis de musique, de stems et d’audio au code source publié et savoir quelle licence couvre quoi',
   readTime: '7 min de lecture',
   primaryTerm: 'applis open source de musique en IA locale',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applis open source de musique et d’audio en IA locale, choisies selon la licence, avec ce qu’elle couvre, les plateformes et le prix tirés des dépôts des auteurs et des fiches.',
+    one: 'Neuf applis open source de musique et d’audio en IA locale, choisies selon la licence, avec ce qu’elle couvre, les plateformes et le prix tirés des dépôts des auteurs et des fiches.',
     plain: 'Open source signifie ici que le code de l’appli est publié sous une licence comme MIT, Apache-2.0 ou AGPL-3.0. Cette licence couvre le code ; les modèles d’IA que l’appli télécharge et la musique qu’elle produit peuvent avoir d’autres conditions. Certaines applis proposent aussi des options en ligne ; consultez donc la colonne « Exécution ».',
     items: [
       'Séparer les stems : {app:ultimate-vocal-remover}, licence MIT pour le code, chaque modèle sous sa propre licence.',
@@ -104,9 +104,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau est un éditeur gratuit qui crée des voix chantées à partir des notes que vous écrivez.** Son [dépôt](https://github.com/openutau/OpenUtau) porte la licence MIT, et le [site de l’auteur](https://www.openutau.com) propose des installateurs Windows (x64 et arm64) et un DMG Mac arm64 et indique la prise en charge de DiffSinger.',
       skip: 'Passez votre chemin si vous voulez de la musique à partir d’un texte : vous ajoutez vous-même des banques de voix, et chacune a ses propres conditions ; lisez-les avant de publier un morceau.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Du chant au MIDI avec les paroles',
+      bestFor: 'Transformer une prise chantée en notes avec paroles',
+      why: '**Vocal2Midi est un outil de bureau gratuit qui convertit un enregistrement vocal en MIDI ou en projet de synthèse vocale, paroles calées sur les notes.** Son [README](https://github.com/Xiantaidu/Vocal2Midi) annonce des paroles en chinois, japonais, anglais et cantonais, des modèles locaux et des exports comme USTX, VSQX et SVP.',
+      skip: 'À éviter si vous voulez un installateur en double-clic : vous configurez Python et placez les modèles vous-même, et l’outil attend une voix, pas un mixage complet.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

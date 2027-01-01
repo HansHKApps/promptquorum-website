@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 8선',
-  seoTitle: '오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스별 8선',
-  metaDescription: '오픈소스 로컬 AI 음악·오디오 앱 8개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 라이선스와 적용 범위, 플랫폼, 가격으로 비교합니다.',
-  twitterDescription: '음악, 스템, 오디오 복원에 어떤 오픈소스 로컬 AI 앱을 고를까요? 라이선스와 적용 범위별 8개 앱을 소개하며, 플랫폼과 가격은 앱 기록 기준입니다.',
-  intro: '오픈소스 로컬 AI 음악·오디오는 다음 8개 앱으로 대부분 해결됩니다. {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:audiosmith}, {app:yovoice}, {app:neuralnote}, {app:neural-amp-modeler}, {app:openutau}입니다. 오픈소스 앱의 라이선스는 보통 앱 코드에 적용될 뿐 앱이 내려받는 모델에는 적용되지 않으므로, 이 목록은 라이선스와 그 라이선스가 무엇을 다루는지에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 무료 앱 중 오픈소스 라이선스를 가진 {N}개가 모두 실려 있습니다.',
+  title: '오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 9선',
+  seoTitle: '오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스별 9선',
+  metaDescription: '오픈소스 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 라이선스와 적용 범위, 플랫폼, 가격으로 비교합니다.',
+  twitterDescription: '음악, 스템, 오디오 복원에 어떤 오픈소스 로컬 AI 앱을 고를까요? 라이선스와 적용 범위별 9개 앱을 소개하며, 플랫폼과 가격은 앱 기록 기준입니다.',
+  intro: '오픈소스 로컬 AI 음악·오디오는 다음 9개 앱으로 대부분 해결됩니다. {app:ultimate-vocal-remover}, {app:vocal2midi}, {app:remiqora}, {app:mirli}, {app:audiosmith}, {app:yovoice}, {app:neuralnote}, {app:neural-amp-modeler}, {app:openutau}입니다. 오픈소스 앱의 라이선스는 보통 앱 코드에 적용될 뿐 앱이 내려받는 모델에는 적용되지 않으므로, 이 목록은 라이선스와 그 라이선스가 무엇을 다루는지에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 무료 앱 중 오픈소스 라이선스를 가진 {N}개가 모두 실려 있습니다.',
   audience: '소스 코드가 공개된 음악, 스템, 오디오 앱을 찾고 어떤 라이선스가 무엇을 다루는지 알고 싶은 사용자',
   readTime: '7분 읽기',
   primaryTerm: '오픈소스 로컬 AI 음악 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '오픈소스 로컬 AI 음악·오디오 앱 8개를 라이선스에 따라 골랐으며, 라이선스가 다루는 범위, 플랫폼, 가격은 개발자의 저장소와 앱 기록에서 가져왔습니다.',
+    one: '오픈소스 로컬 AI 음악·오디오 앱 9개를 라이선스에 따라 골랐으며, 라이선스가 다루는 범위, 플랫폼, 가격은 개발자의 저장소와 앱 기록에서 가져왔습니다.',
     plain: '여기서 오픈소스는 앱 코드가 MIT, Apache-2.0, AGPL-3.0 같은 라이선스로 공개되어 있다는 뜻입니다. 이 라이선스는 코드에 적용되며, 앱이 내려받는 AI 모델과 앱이 만드는 음악에는 다른 조건이 있을 수 있습니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
       '스템 분리: {app:ultimate-vocal-remover}, 코드는 MIT 라이선스이고 각 모델은 자체 라이선스입니다.',
@@ -104,9 +104,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau는 직접 쓴 음표로 노래하는 목소리를 만드는 무료 편집기입니다.** [저장소](https://github.com/openutau/OpenUtau)는 MIT 라이선스이며, [개발자 사이트](https://www.openutau.com)는 Windows(x64와 arm64) 설치 파일과 Mac arm64 DMG를 제공하고 DiffSinger 지원을 명시합니다.',
       skip: '텍스트 프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 보이스뱅크는 직접 추가해야 하고 보이스뱅크마다 자체 조건이 있으므로, 곡을 공개하기 전에 읽으십시오.',
     },
+    {
+      slug: 'vocal2midi',
+      role: '노래를 가사 포함 MIDI로',
+      bestFor: '부른 테이크를 가사가 있는 음표로 바꾸기',
+      why: '**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.',
+      skip: '더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

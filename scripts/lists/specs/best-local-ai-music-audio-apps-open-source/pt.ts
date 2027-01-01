@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de código aberto de música e áudio com IA local: 8 opções por licença e o que ela cobre',
+  title: 'Melhores apps de código aberto de música e áudio com IA local: 9 opções por licença e o que ela cobre',
   seoTitle: 'Melhores apps open source de música e áudio com IA local',
-  metaDescription: 'Oito apps de código aberto de música e áudio com IA local, do Ultimate Vocal Remover ao Remiqora e ao Mirli. Licença, alcance, plataformas e preço.',
-  twitterDescription: 'Qual app de código aberto com IA local você escolhe para música, stems ou reparo de áudio? Oito apps por licença e pelo que ela cobre, com plataformas e preço das fichas.',
-  intro: 'Oito apps cobrem música e áudio de código aberto com IA local: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:audiosmith}, {app:yovoice}, {app:neuralnote}, {app:neural-amp-modeler} e {app:openutau}. Esta lista ordena por licença e pelo que a licença cobre, porque a licença de um app de código aberto costuma cobrir o código do app e não os modelos que ele baixa. A [lista para todos os dispositivos](/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas e última atualização vêm da ficha de cada app no diretório, e a tabela no fim lista os {N} apps gratuitos marcados com music-audio ou stem-separation-cleanup que têm uma licença de código aberto.',
+  metaDescription: 'Nove apps de código aberto de música e áudio com IA local, do Ultimate Vocal Remover ao Remiqora e ao Mirli. Licença, alcance, plataformas e preço.',
+  twitterDescription: 'Qual app de código aberto com IA local você escolhe para música, stems ou reparo de áudio? Nove apps por licença e pelo que ela cobre, com plataformas e preço das fichas.',
+  intro: 'Nove apps cobrem música e áudio de código aberto com IA local: {app:ultimate-vocal-remover}, {app:vocal2midi}, {app:remiqora}, {app:mirli}, {app:audiosmith}, {app:yovoice}, {app:neuralnote}, {app:neural-amp-modeler} e {app:openutau}. Esta lista ordena por licença e pelo que a licença cobre, porque a licença de um app de código aberto costuma cobrir o código do app e não os modelos que ele baixa. A [lista para todos os dispositivos](/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas e última atualização vêm da ficha de cada app no diretório, e a tabela no fim lista os {N} apps gratuitos marcados com music-audio ou stem-separation-cleanup que têm uma licença de código aberto.',
   audience: 'Usuários que querem apps de música, stems e áudio com o código-fonte publicado e querem saber qual licença cobre o quê',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de música com IA local de código aberto',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de código aberto de música e áudio com IA local, escolhidos por licença, com o que ela cobre, as plataformas e o preço lidos nos repositórios dos autores e nas fichas.',
+    one: 'Nove apps de código aberto de música e áudio com IA local, escolhidos por licença, com o que ela cobre, as plataformas e o preço lidos nos repositórios dos autores e nas fichas.',
     plain: 'Código aberto significa aqui que o código do app é publicado sob uma licença como MIT, Apache-2.0 ou AGPL-3.0. Essa licença cobre o código; os modelos de IA que o app baixa e a música que ele produz podem ter outras condições. Alguns apps também oferecem opções online, então confira a coluna «Execução».',
     items: [
       'Separar stems: {app:ultimate-vocal-remover}, licença MIT para o código e cada modelo com a sua própria licença.',
@@ -104,9 +104,16 @@ export const copy: ListCopy = {
       why: '**O OpenUtau é um editor gratuito que cria vozes cantadas a partir das notas que você escreve.** O [repositório](https://github.com/openutau/OpenUtau) tem a licença MIT, e o [site do autor](https://www.openutau.com) oferece instaladores para Windows (x64 e arm64) e um DMG de Mac arm64 e indica suporte a DiffSinger.',
       skip: 'Pule se você quer música a partir de um texto: você adiciona os bancos de vozes por conta própria, e cada um tem condições próprias; leia-as antes de publicar uma música.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Do canto ao MIDI com letra',
+      bestFor: 'Transformar um take cantado em notas com letra',
+      why: '**O Vocal2Midi é uma ferramenta gratuita para computador que converte uma gravação de voz em MIDI ou em um projeto de síntese de canto, com a letra alinhada às notas.** O [README](https://github.com/Xiantaidu/Vocal2Midi) informa letras em chinês, japonês, inglês e cantonês, modelos locais e exportações como USTX, VSQX e SVP.',
+      skip: 'Evite se você quer um instalador de duplo clique: é preciso preparar o Python e colocar os modelos, e a ferramenta espera uma voz, não uma mixagem completa.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de musique et d’audio en IA locale pour Mac : 9 choix pour chansons, stems et plug-ins',
+  title: 'Meilleures applications de musique et d’audio en IA locale pour Mac : 10 choix pour chansons, stems et plug-ins',
   seoTitle: 'Meilleures applications de musique en IA locale pour Mac',
-  metaDescription: 'Neuf applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.',
-  twitterDescription: 'Quelle application d’IA locale choisir sur Mac pour créer de la musique, séparer des stems ou réparer l’audio ? Neuf applications selon la puce, la version de macOS et le format de plug-in, avec prix et licence tirés des fiches.',
-  intro: 'Neuf applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer l’audio avec une IA locale sur Mac : {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} et {app:openutau}. Cette liste concerne le Mac ; elle classe donc selon la puce, la version de macOS et selon qu’une application a sa propre fenêtre ou fonctionne comme plug-in dans votre logiciel de musique, et la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) donne le panorama complet. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications Mac marquées music-audio ou stem-separation-cleanup.',
+  metaDescription: 'Dix applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.',
+  twitterDescription: 'Quelle application d’IA locale choisir sur Mac pour créer de la musique, séparer des stems ou réparer l’audio ? Dix applications selon la puce, la version de macOS et le format de plug-in, avec prix et licence tirés des fiches.',
+  intro: 'Dix applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer l’audio avec une IA locale sur Mac : {app:remiqora}, {app:vocal2midi}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} et {app:openutau}. Cette liste concerne le Mac ; elle classe donc selon la puce, la version de macOS et selon qu’une application a sa propre fenêtre ou fonctionne comme plug-in dans votre logiciel de musique, et la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) donne le panorama complet. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications Mac marquées music-audio ou stem-separation-cleanup.',
   audience: 'Utilisateurs de Mac qui veulent créer de la musique, séparer des stems ou réparer des enregistrements avec des modèles qui tournent sur leur propre Mac',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de musique en IA locale pour Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applications de musique et d’audio en IA locale sont choisies pour le Mac selon la puce, la version de macOS et la tâche, avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Dix applications de musique et d’audio en IA locale sont choisies pour le Mac selon la puce, la version de macOS et la tâche, avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'Ces applications font leur travail sur votre propre Mac plutôt que sur un service web. La séparation de stems découpe une chanson terminée en parties comme la voix et la batterie, et un plug-in fonctionne à l’intérieur de votre logiciel de musique. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Créer des chansons sur Apple silicon : {app:remiqora}, ou {app:audiosmith} comme studio réservé au Mac. Sur un Mac Intel : {app:mirli}. {app:waveprompt} ajoute des boucles et des phrases chantées sur Apple silicon.',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau est un éditeur gratuit sous licence MIT qui crée des voix chantées à partir des notes que vous écrivez.** [Le site de l’éditeur](https://www.openutau.com) propose un DMG pour macOS arm64 et mentionne la prise en charge de DiffSinger, et le [README](https://github.com/stakira/OpenUtau) décrit un successeur libre d’UTAU pour Windows, macOS et Linux qui prend en charge les chanteurs IA ENUNU.',
       skip: 'Passez votre chemin si vous avez un Mac Intel, car le site ne propose qu’une version arm64 pour macOS, ou si vous voulez de la musique à partir d’un texte : vous ajoutez vous-même des voicebanks ; lisez donc les conditions de chacune avant de publier un morceau.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Du chant au MIDI avec les paroles',
+      bestFor: 'Transformer une prise chantée en notes avec paroles',
+      why: '**Vocal2Midi est un outil de bureau gratuit qui convertit un enregistrement vocal en MIDI ou en projet de synthèse vocale, paroles calées sur les notes.** Son [README](https://github.com/Xiantaidu/Vocal2Midi) annonce des paroles en chinois, japonais, anglais et cantonais, des modèles locaux et des exports comme USTX, VSQX et SVP.',
+      skip: 'À éviter si vous voulez un installateur en double-clic : vous configurez Python et placez les modèles vous-même, et l’outil attend une voix, pas un mixage complet.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
