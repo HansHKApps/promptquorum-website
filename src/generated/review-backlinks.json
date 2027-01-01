@@ -530,6 +530,7 @@
   ],
   "basic-memory": [
     "agentmemory",
+    "akatheon",
     "engram",
     "everos",
     "hippo-memory",
@@ -747,6 +748,7 @@
     "codeburn"
   ],
   "claude-mem": [
+    "akatheon",
     "basic-memory",
     "captain-memo",
     "engram",
@@ -2926,6 +2928,7 @@
     "wafflenote"
   ],
   "mem0": [
+    "akatheon",
     "everos",
     "memmachine",
     "reme",
