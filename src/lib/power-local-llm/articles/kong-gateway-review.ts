@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Common Mistakes",
         "items": [
           "**Looking for a provider called `ollama`.** The open-source schema has none; use `llama2` with `llama2_format: ollama`.",
-          "**Leaving out port or path in `upstream_url`.** A [user report](https://github.com/Kong/kong/issues/12869) describes “An unexpected error occurred” in that case.",
+          "**Leaving out port or path in `upstream_url`.** A [user report](https://github.com/Kong/kong/issues/12869) describes “An unexpected error occurred” in that case. The report is closed.",
           "**Following documentation for a newer version.** Check that a page applies to the open-source release you run."
         ]
       },
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Häufige Fehler",
         "items": [
           "**Nach einem Provider namens `ollama` suchen.** Das Open-Source-Schema kennt keinen; nutzen Sie `llama2` mit `llama2_format: ollama`.",
-          "**Port oder Pfad in `upstream_url` weglassen.** Ein [Nutzerbericht](https://github.com/Kong/kong/issues/12869) beschreibt dann „An unexpected error occurred“.",
+          "**Port oder Pfad in `upstream_url` weglassen.** Ein [Nutzerbericht](https://github.com/Kong/kong/issues/12869) beschreibt dann „An unexpected error occurred“. Der Bericht ist geschlossen.",
           "**Dokumentation einer neueren Version folgen.** Prüfen Sie, ob eine Seite für Ihre Open-Source-Version gilt."
         ]
       },
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Erreurs fréquentes",
         "items": [
           "**Chercher un fournisseur nommé `ollama`.** Le schéma open source n’en a pas ; utilisez `llama2` avec `llama2_format: ollama`.",
-          "**Oublier le port ou le chemin dans `upstream_url`.** Un [signalement d’utilisateur](https://github.com/Kong/kong/issues/12869) décrit alors « An unexpected error occurred ».",
+          "**Oublier le port ou le chemin dans `upstream_url`.** Un [signalement d’utilisateur](https://github.com/Kong/kong/issues/12869) décrit alors « An unexpected error occurred ». Le signalement est clos.",
           "**Suivre la documentation d’une version plus récente.** Vérifiez qu’une page concerne votre version open source."
         ]
       },
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Errores comunes",
         "items": [
           "**Buscar un proveedor llamado `ollama`.** El esquema de código abierto no lo tiene; usa `llama2` con `llama2_format: ollama`.",
-          "**Omitir puerto o ruta en `upstream_url`.** Un [informe de usuario](https://github.com/Kong/kong/issues/12869) describe entonces «An unexpected error occurred».",
+          "**Omitir puerto o ruta en `upstream_url`.** Un [informe de usuario](https://github.com/Kong/kong/issues/12869) describe entonces «An unexpected error occurred». El informe está cerrado.",
           "**Seguir la documentación de una versión más nueva.** Comprueba que la página valga para tu versión de código abierto."
         ]
       },
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Erros comuns",
         "items": [
           "**Procurar um provedor chamado `ollama`.** O esquema aberto não tem; use `llama2` com `llama2_format: ollama`.",
-          "**Omitir porta ou caminho em `upstream_url`.** Um [relato de usuário](https://github.com/Kong/kong/issues/12869) descreve então “An unexpected error occurred”.",
+          "**Omitir porta ou caminho em `upstream_url`.** Um [relato de usuário](https://github.com/Kong/kong/issues/12869) descreve então “An unexpected error occurred”. O relato está encerrado.",
           "**Seguir a documentação de uma versão mais nova.** Confira se a página vale para a sua versão aberta."
         ]
       },
@@ -2118,7 +2118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "よくある間違い",
         "items": [
           "**`ollama`というプロバイダーを探す。** オープンソース版のスキーマにはありません。`llama2`と`llama2_format: ollama`を使います。",
-          "**`upstream_url`でポートやパスを省く。** その場合に「An unexpected error occurred」が出たという[利用者の報告](https://github.com/Kong/kong/issues/12869)があります。",
+          "**`upstream_url`でポートやパスを省く。** その場合に「An unexpected error occurred」が出たという[利用者の報告](https://github.com/Kong/kong/issues/12869)があります。この報告はクローズ済みです。",
           "**新しい版のドキュメントに従う。** 使っているオープンソース版に当てはまるか確認してください。"
         ]
       },
@@ -2474,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "常见错误",
         "items": [
           "**寻找名为 `ollama` 的提供方。** 开源版结构定义中没有；请用 `llama2` 加 `llama2_format: ollama`。",
-          "**`upstream_url` 省略端口或路径。** 有[用户报告](https://github.com/Kong/kong/issues/12869)称此时出现“An unexpected error occurred”。",
+          "**`upstream_url` 省略端口或路径。** 有[用户报告](https://github.com/Kong/kong/issues/12869)称此时出现“An unexpected error occurred”。该报告已关闭。",
           "**照搬新版本的文档。** 先确认该页面适用于你运行的开源版本。"
         ]
       },
@@ -2830,7 +2830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "أخطاء شائعة",
         "items": [
           "**البحث عن مزوّد باسم `ollama`.** مخطط النسخة المفتوحة لا يتضمنه؛ استخدم `llama2` مع `llama2_format: ollama`.",
-          "**إغفال المنفذ أو المسار في `upstream_url`.** يصف [بلاغ مستخدم](https://github.com/Kong/kong/issues/12869) ظهور «An unexpected error occurred» حينها.",
+          "**إغفال المنفذ أو المسار في `upstream_url`.** يصف [بلاغ مستخدم](https://github.com/Kong/kong/issues/12869) ظهور «An unexpected error occurred» حينها. وقد أُغلق هذا البلاغ.",
           "**اتباع توثيق إصدار أحدث.** تأكد من أن الصفحة تنطبق على نسختك المفتوحة."
         ]
       },
@@ -3186,7 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "자주 하는 실수",
         "items": [
           "**`ollama`라는 공급자를 찾기.** 오픈소스 스키마에는 없습니다. `llama2`와 `llama2_format: ollama`를 쓰십시오.",
-          "**`upstream_url`에서 포트나 경로를 빼기.** 이 경우 “An unexpected error occurred”가 난다는 [사용자 보고](https://github.com/Kong/kong/issues/12869)가 있습니다.",
+          "**`upstream_url`에서 포트나 경로를 빼기.** 이 경우 “An unexpected error occurred”가 난다는 [사용자 보고](https://github.com/Kong/kong/issues/12869)가 있습니다. 해당 보고는 종료되었습니다.",
           "**새 버전 문서를 그대로 따르기.** 실행 중인 오픈소스 버전에 해당하는지 확인하십시오."
         ]
       },

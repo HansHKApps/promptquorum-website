@@ -341,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Did older Vocalinux releases send data anywhere?",
-            "a": "According to the v0.19.0 release notes, the onnxruntime library reported to Microsoft by default when it was installed, and 0.19.0 turns that off."
+            "a": "According to the v0.19.0 release notes, the onnxruntime library reported to Microsoft by default when it was installed, and 0.19.0 turns that off. The notes say this sent the operating system name, CPU model, RAM and a device ID to a Microsoft server, even with voice activity detection off."
           },
           {
             "q": "Can Vocalinux use a speech server on my own network?",
@@ -792,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Haben ältere Vocalinux-Versionen Daten gesendet?",
-            "a": "Laut den Versionshinweisen zu 0.19.0 meldete die Bibliothek onnxruntime standardmäßig an Microsoft, sofern sie installiert war; 0.19.0 schaltet das ab."
+            "a": "Laut den Versionshinweisen zu 0.19.0 meldete die Bibliothek onnxruntime standardmäßig an Microsoft, sofern sie installiert war; 0.19.0 schaltet das ab. Laut den Hinweisen gingen dabei Betriebssystem, CPU-Modell, RAM und eine Geräte-ID an einen Microsoft-Server, auch bei ausgeschalteter Sprachaktivitätserkennung (VAD)."
           },
           {
             "q": "Kann Vocalinux einen Sprachserver im eigenen Netz nutzen?",
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Les anciennes versions de Vocalinux envoyaient-elles des données ?",
-            "a": "D’après les notes de la 0.19.0, la bibliothèque onnxruntime transmettait par défaut des informations à Microsoft lorsqu’elle était installée ; la 0.19.0 la désactive."
+            "a": "D’après les notes de la 0.19.0, la bibliothèque onnxruntime transmettait par défaut des informations à Microsoft lorsqu’elle était installée ; la 0.19.0 la désactive. Selon les notes, cela envoyait le système d’exploitation, le modèle de CPU, la RAM et un identifiant d’appareil à un serveur Microsoft, même avec la détection vocale (VAD) désactivée."
           },
           {
             "q": "Vocalinux peut-il utiliser un serveur vocal sur mon réseau ?",
@@ -1542,7 +1542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Las versiones antiguas de Vocalinux enviaban datos?",
-            "a": "Según las notas de la 0.19.0, la biblioteca onnxruntime informaba a Microsoft por defecto cuando estaba instalada, y la 0.19.0 lo desactiva."
+            "a": "Según las notas de la 0.19.0, la biblioteca onnxruntime informaba a Microsoft por defecto cuando estaba instalada, y la 0.19.0 lo desactiva. Según las notas, así se enviaban el sistema operativo, el modelo de CPU, la RAM y un ID de dispositivo a un servidor de Microsoft, incluso con la detección de voz (VAD) desactivada."
           },
           {
             "q": "¿Puede usar un servidor de voz de mi propia red?",
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "As versões antigas do Vocalinux enviavam dados?",
-            "a": "Segundo as notas da 0.19.0, a biblioteca onnxruntime informava à Microsoft por padrão quando estava instalada, e a 0.19.0 desliga isso."
+            "a": "Segundo as notas da 0.19.0, a biblioteca onnxruntime informava à Microsoft por padrão quando estava instalada, e a 0.19.0 desliga isso. Segundo as notas, isso enviava o sistema operacional, o modelo de CPU, a RAM e um ID do dispositivo a um servidor da Microsoft, mesmo com a detecção de voz (VAD) desligada."
           },
           {
             "q": "Dá para usar um servidor de voz na minha própria rede?",
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "古いVocalinuxはデータを送っていましたか。",
-            "a": "0.19.0のリリースノートによると、onnxruntimeがインストールされている場合は既定でMicrosoftに報告しており、0.19.0で無効化されました。"
+            "a": "0.19.0のリリースノートによると、onnxruntimeがインストールされている場合は既定でMicrosoftに報告しており、0.19.0で無効化されました。ノートによると、音声区間検出（VAD）がオフでも、OS名、CPUモデル、RAM、デバイスIDがMicrosoftのサーバーに送られていました。"
           },
           {
             "q": "自分のネットワーク内の音声サーバーを使えますか。",
@@ -2667,7 +2667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "旧版 Vocalinux 会发送数据吗？",
-            "a": "根据 0.19.0 版本说明，只要安装了 onnxruntime 库，它默认会向 Microsoft 上报数据，0.19.0 已将其关闭。"
+            "a": "根据 0.19.0 版本说明，只要安装了 onnxruntime 库，它默认会向 Microsoft 上报数据，0.19.0 已将其关闭。说明指出，即使关闭了语音活动检测（VAD），操作系统名称、CPU 型号、内存和设备 ID 也会发送到 Microsoft 服务器。"
           },
           {
             "q": "能使用局域网里的语音服务器吗？",
@@ -3042,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل كانت الإصدارات القديمة من Vocalinux ترسل بيانات؟",
-            "a": "وفق ملاحظات الإصدار 0.19.0، كانت مكتبة onnxruntime ترسل تقارير إلى Microsoft افتراضيًا إذا كانت مثبتة، وقد عطّل 0.19.0 ذلك."
+            "a": "وفق ملاحظات الإصدار 0.19.0، كانت مكتبة onnxruntime ترسل تقارير إلى Microsoft افتراضيًا إذا كانت مثبتة، وقد عطّل 0.19.0 ذلك. وتذكر الملاحظات أن ذلك كان يرسل اسم نظام التشغيل وطراز المعالج وحجم الذاكرة ومعرّف الجهاز إلى خادم تابع لـ Microsoft، حتى مع إيقاف كشف النشاط الصوتي (VAD)."
           },
           {
             "q": "هل يمكن استخدام خادم صوتي على شبكتي؟",
@@ -3417,7 +3417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "이전 Vocalinux는 데이터를 보냈습니까?",
-            "a": "0.19.0 릴리스 노트에 따르면 onnxruntime 라이브러리가 설치된 경우 기본으로 Microsoft에 보고했으며, 0.19.0에서 이를 껐습니다."
+            "a": "0.19.0 릴리스 노트에 따르면 onnxruntime 라이브러리가 설치된 경우 기본으로 Microsoft에 보고했으며, 0.19.0에서 이를 껐습니다. 노트에 따르면 음성 활동 감지(VAD)를 꺼 두어도 운영체제 이름, CPU 모델, RAM, 기기 ID가 Microsoft 서버로 전송되었습니다."
           },
           {
             "q": "내 네트워크의 음성 서버를 쓸 수 있습니까?",

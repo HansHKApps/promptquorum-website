@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "Key Features",
         "anchor": "key-features"
       },
       {
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on the sources listed below, read on 25 December 2026. PromptQuorum has not installed or tested Colossal-AI."
+            "text": "This review is based on the sources listed below. PromptQuorum has not installed or tested Colossal-AI."
           }
         ]
       },
@@ -162,8 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "What a quick start does not show: By default `pip install colossalai` builds no PyTorch extensions; CUDA kernels are compiled at run time when needed ([installation](https://github.com/hpcaitech/ColossalAI#installation)).",
           "Known limit: The same section says only Linux is supported for now.",
           "Be careful: The exact Transformers pin can clash with other projects; the [compatibility notes](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) cover migrating older models.",
-          "Alternatives: [DeepSpeed](/power-local-llm/deepspeed-review) for a comparable training library, or [Axolotl](/power-local-llm/axolotl-review) for fine-tuning from a configuration file.",
-          "What this page adds: Version pins, platform limits and release status in one place."
+          "Alternatives: [DeepSpeed](/power-local-llm/deepspeed-review) for a comparable training library, or [Axolotl](/power-local-llm/axolotl-review) for fine-tuning from a configuration file."
         ]
       },
       "overview": {
@@ -246,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Key Features",
         "items": [
           "**Parallelism.** Configuration-driven data, pipeline, tensor and sequence parallelism.",
           "**Memory.** ZeRO and heterogeneous memory management reduce what each device must hold.",
@@ -437,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Von den Quellen belegte Funktionen",
+        "label": "Wichtige Funktionen",
         "anchor": "key-features"
       },
       {
@@ -502,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf die unten genannten Quellen, gelesen am 25. Dezember 2026. PromptQuorum hat Colossal-AI weder installiert noch getestet."
+            "text": "Diese Rezension stützt sich auf die unten genannten Quellen. PromptQuorum hat Colossal-AI weder installiert noch getestet."
           }
         ]
       },
@@ -514,8 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Was der Schnellstart nicht zeigt: Standardmäßig baut `pip install colossalai` keine PyTorch-Erweiterungen; CUDA-Kernel entstehen bei Bedarf zur Laufzeit ([Installation](https://github.com/hpcaitech/ColossalAI#installation)).",
           "Bekannte Grenze: Laut demselben Abschnitt wird derzeit nur Linux unterstützt.",
           "Zu beachten: Die exakte Transformers-Vorgabe kann mit anderen Projekten kollidieren; die [Kompatibilitätshinweise](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) behandeln die Umstellung älterer Modelle.",
-          "Alternativen: [DeepSpeed](/de/power-local-llm/deepspeed-review) als vergleichbare Trainingsbibliothek oder [Axolotl](/de/power-local-llm/axolotl-review) für Fine-Tuning per Konfigurationsdatei.",
-          "Was diese Seite ergänzt: Versionsvorgaben, Plattformgrenzen und Release-Stand an einem Ort."
+          "Alternativen: [DeepSpeed](/de/power-local-llm/deepspeed-review) als vergleichbare Trainingsbibliothek oder [Axolotl](/de/power-local-llm/axolotl-review) für Fine-Tuning per Konfigurationsdatei."
         ]
       },
       "overview": {
@@ -598,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Von den Quellen belegte Funktionen",
+        "title": "Wichtige Funktionen",
         "items": [
           "**Parallelität.** Per Konfiguration gesteuerte Daten-, Pipeline-, Tensor- und Sequenzparallelität.",
           "**Speicher.** ZeRO und heterogene Speicherverwaltung verringern, was jedes Gerät halten muss.",
@@ -789,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones principales",
         "anchor": "key-features"
       },
       {
@@ -854,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Este análisis se basa en las fuentes indicadas abajo, leídas el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado Colossal-AI."
+            "text": "Este análisis se basa en las fuentes indicadas abajo. PromptQuorum no ha instalado ni probado Colossal-AI."
           }
         ]
       },
@@ -866,8 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lo que no muestra el inicio rápido: Por defecto `pip install colossalai` no compila extensiones de PyTorch; los kernels CUDA se compilan al ejecutar cuando hacen falta ([instalación](https://github.com/hpcaitech/ColossalAI#installation)).",
           "Límite conocido: La misma sección dice que por ahora solo se admite Linux.",
           "Atención: La versión exacta de Transformers puede chocar con otros proyectos; las [notas de compatibilidad](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) tratan la migración de modelos antiguos.",
-          "Alternativas: [DeepSpeed](/es/power-local-llm/deepspeed-review) como biblioteca de entrenamiento comparable, o [Axolotl](/es/power-local-llm/axolotl-review) para ajustar desde un archivo de configuración.",
-          "Lo que aporta esta página: Versiones fijadas, límites de plataforma y estado de las versiones en un solo sitio."
+          "Alternativas: [DeepSpeed](/es/power-local-llm/deepspeed-review) como biblioteca de entrenamiento comparable, o [Axolotl](/es/power-local-llm/axolotl-review) para ajustar desde un archivo de configuración."
         ]
       },
       "overview": {
@@ -950,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones principales",
         "items": [
           "**Paralelismo.** De datos, canalización, tensorial y de secuencia, controlado por configuración.",
           "**Memoria.** ZeRO y la gestión heterogénea reducen lo que debe guardar cada dispositivo.",
@@ -1141,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions principales",
         "anchor": "key-features"
       },
       {
@@ -1206,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cette analyse s’appuie sur les sources listées ci-dessous, consultées le 25 décembre 2026. PromptQuorum n’a ni installé ni testé Colossal-AI."
+            "text": "Cette analyse s’appuie sur les sources listées ci-dessous. PromptQuorum n’a ni installé ni testé Colossal-AI."
           }
         ]
       },
@@ -1218,8 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ce que le démarrage rapide ne montre pas : Par défaut, `pip install colossalai` ne compile aucune extension PyTorch ; les noyaux CUDA sont compilés à l’exécution au besoin ([installation](https://github.com/hpcaitech/ColossalAI#installation)).",
           "Limite connue : La même section indique que seul Linux est pris en charge pour l’instant.",
           "À surveiller : La version exacte de Transformers peut gêner d’autres projets ; les [notes de compatibilité](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) traitent la migration d’anciens modèles.",
-          "Alternatives : [DeepSpeed](/fr/power-local-llm/deepspeed-review), bibliothèque d’entraînement comparable, ou [Axolotl](/fr/power-local-llm/axolotl-review) pour affiner depuis un fichier de configuration.",
-          "Ce que cette page ajoute : Versions figées, limites de plateforme et état des versions au même endroit."
+          "Alternatives : [DeepSpeed](/fr/power-local-llm/deepspeed-review), bibliothèque d’entraînement comparable, ou [Axolotl](/fr/power-local-llm/axolotl-review) pour affiner depuis un fichier de configuration."
         ]
       },
       "overview": {
@@ -1302,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions principales",
         "items": [
           "**Parallélisme.** Données, pipeline, tenseurs et séquences, pilotés par configuration.",
           "**Mémoire.** ZeRO et la gestion hétérogène réduisent ce que chaque appareil doit porter.",
@@ -1493,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できる機能",
+        "label": "主な機能",
         "anchor": "key-features"
       },
       {
@@ -1558,7 +1554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、下記の情報源を2026年12月25日に確認してまとめたものです。PromptQuorumはColossal-AIをインストールもテストもしていません。"
+            "text": "このレビューは、下記の情報源をもとにまとめたものです。PromptQuorumはColossal-AIをインストールもテストもしていません。"
           }
         ]
       },
@@ -1570,8 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "クイックスタートでは分からない点： `pip install colossalai`は既定でPyTorch拡張をビルドせず、CUDAカーネルは必要時に実行中にビルドされます（[インストール](https://github.com/hpcaitech/ColossalAI#installation)）。",
           "既知の制限： 同じ欄には、現時点ではLinuxのみ対応とあります。",
           "注意点： Transformersの固定指定は他のプロジェクトと衝突し得ます。旧モデルの移行は[互換性メモ](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)にあります。",
-          "代替ツール： 近い学習ライブラリなら[DeepSpeed](/ja/power-local-llm/deepspeed-review)、設定ファイルで追加学習するなら[Axolotl](/ja/power-local-llm/axolotl-review)。",
-          "このページで補う内容： 固定依存、対応OSの制限、リリース状況を1か所にまとめています。"
+          "代替ツール： 近い学習ライブラリなら[DeepSpeed](/ja/power-local-llm/deepspeed-review)、設定ファイルで追加学習するなら[Axolotl](/ja/power-local-llm/axolotl-review)。"
         ]
       },
       "overview": {
@@ -1654,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できる機能",
+        "title": "主な機能",
         "items": [
           "**並列化。** 設定で指定するデータ、パイプライン、テンソル、シーケンスの並列。",
           "**メモリ。** ZeROと異種メモリ管理で各デバイスの保持量を減らします。",
@@ -1845,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Principais recursos",
         "anchor": "key-features"
       },
       {
@@ -1910,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia nas fontes listadas abaixo, lidas em 25 de dezembro de 2026. O PromptQuorum não instalou nem testou o Colossal-AI."
+            "text": "Esta análise se baseia nas fontes listadas abaixo. O PromptQuorum não instalou nem testou o Colossal-AI."
           }
         ]
       },
@@ -1922,8 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O que o início rápido não mostra: Por padrão, `pip install colossalai` não compila extensões do PyTorch; os kernels CUDA são compilados na execução quando necessário ([instalação](https://github.com/hpcaitech/ColossalAI#installation)).",
           "Limite conhecido: A mesma seção diz que por enquanto só Linux é suportado.",
           "Atenção: A versão exata do Transformers pode conflitar com outros projetos; as [notas de compatibilidade](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) tratam da migração de modelos antigos.",
-          "Alternativas: [DeepSpeed](/pt/power-local-llm/deepspeed-review) como biblioteca de treinamento comparável, ou [Axolotl](/pt/power-local-llm/axolotl-review) para ajuste por arquivo de configuração.",
-          "O que esta página acrescenta: Versões fixadas, limites de plataforma e situação das versões em um só lugar."
+          "Alternativas: [DeepSpeed](/pt/power-local-llm/deepspeed-review) como biblioteca de treinamento comparável, ou [Axolotl](/pt/power-local-llm/axolotl-review) para ajuste por arquivo de configuração."
         ]
       },
       "overview": {
@@ -2006,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Principais recursos",
         "items": [
           "**Paralelismo.** De dados, pipeline, tensor e sequência, definidos por configuração.",
           "**Memória.** ZeRO e o gerenciamento heterogêneo reduzem o que cada dispositivo precisa guardar.",
@@ -2197,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "الميزات التي تؤكدها المصادر",
+        "label": "أبرز الميزات",
         "anchor": "key-features"
       },
       {
@@ -2262,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى المصادر المذكورة أدناه، وقد اطلعنا عليها في 25 ديسمبر 2026. لم يثبّت PromptQuorum أداة Colossal-AI ولم يختبرها."
+            "text": "تستند هذه المراجعة إلى المصادر المذكورة أدناه. لم يثبّت PromptQuorum أداة Colossal-AI ولم يختبرها."
           }
         ]
       },
@@ -2274,8 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ما لا يظهره دليل البدء السريع: افتراضياً لا يبني الأمر `pip install colossalai` امتدادات PyTorch، وتُترجم أنوية CUDA وقت التشغيل عند الحاجة ([التثبيت](https://github.com/hpcaitech/ColossalAI#installation)).",
           "قيد معروف: يذكر القسم نفسه أن لينكس وحده مدعوم حالياً.",
           "انتبه: قد يتعارض تثبيت إصدار Transformers مع مشاريع أخرى، وتتناول [ملاحظات التوافق](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) ترحيل النماذج الأقدم.",
-          "البدائل: [DeepSpeed](/ar/power-local-llm/deepspeed-review) بوصفه مكتبة تدريب مشابهة، أو [Axolotl](/ar/power-local-llm/axolotl-review) للضبط الدقيق من ملف إعداد.",
-          "ما تضيفه هذه الصفحة: الإصدارات المثبتة وقيود المنصات وحالة الإصدارات في مكان واحد."
+          "البدائل: [DeepSpeed](/ar/power-local-llm/deepspeed-review) بوصفه مكتبة تدريب مشابهة، أو [Axolotl](/ar/power-local-llm/axolotl-review) للضبط الدقيق من ملف إعداد."
         ]
       },
       "overview": {
@@ -2358,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "الميزات التي تؤكدها المصادر",
+        "title": "أبرز الميزات",
         "items": [
           "**التوازي.** توازي البيانات وخط المعالجة والموترات والتسلسل بحسب الإعدادات.",
           "**الذاكرة.** يقلل ZeRO وإدارة الذاكرة غير المتجانسة ما يحمله كل جهاز.",
@@ -2549,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源确认的功能",
+        "label": "主要功能",
         "anchor": "key-features"
       },
       {
@@ -2614,7 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测基于下列来源（2026年12月25日查阅）。PromptQuorum 未安装也未测试 Colossal-AI。"
+            "text": "本评测基于下列来源。PromptQuorum 未安装也未测试 Colossal-AI。"
           }
         ]
       },
@@ -2626,8 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "快速上手没有说明的： 默认情况下 `pip install colossalai` 不编译 PyTorch 扩展，CUDA 内核在运行时按需编译（见[安装](https://github.com/hpcaitech/ColossalAI#installation)）。",
           "已知限制： 同一章节写明目前只支持 Linux。",
           "注意： 固定的 Transformers 版本可能与其他项目冲突；旧模型迁移见[兼容性说明](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)。",
-          "替代方案： 同类训练库可看 [DeepSpeed](/zh/power-local-llm/deepspeed-review)，用配置文件微调可看 [Axolotl](/zh/power-local-llm/axolotl-review)。",
-          "本页补充的内容： 把版本固定、平台限制和发布状态集中在一处。"
+          "替代方案： 同类训练库可看 [DeepSpeed](/zh/power-local-llm/deepspeed-review)，用配置文件微调可看 [Axolotl](/zh/power-local-llm/axolotl-review)。"
         ]
       },
       "overview": {
@@ -2710,7 +2702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源确认的功能",
+        "title": "主要功能",
         "items": [
           "**并行。** 通过配置使用数据、流水线、张量和序列并行。",
           "**显存。** ZeRO 与异构内存管理减少单个设备需要保存的内容。",
@@ -2901,7 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인된 기능",
+        "label": "주요 기능",
         "anchor": "key-features"
       },
       {
@@ -2966,7 +2958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 25일에 확인한 아래 출처를 바탕으로 합니다. PromptQuorum은 Colossal-AI를 설치하거나 테스트하지 않았습니다."
+            "text": "이 리뷰는 아래 출처를 바탕으로 합니다. PromptQuorum은 Colossal-AI를 설치하거나 테스트하지 않았습니다."
           }
         ]
       },
@@ -2978,8 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "빠른 시작에 나오지 않는 점: 기본적으로 `pip install colossalai`는 PyTorch 확장을 빌드하지 않으며 CUDA 커널은 필요할 때 실행 중에 컴파일됩니다([설치](https://github.com/hpcaitech/ColossalAI#installation)).",
           "알려진 제한: 같은 항목에 현재는 Linux만 지원한다고 적혀 있습니다.",
           "주의할 점: 고정된 Transformers 버전은 다른 프로젝트와 충돌할 수 있습니다. 이전 모델 이전 방법은 [호환성 안내](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)에 있습니다.",
-          "대안: 비슷한 학습 라이브러리는 [DeepSpeed](/ko/power-local-llm/deepspeed-review), 설정 파일 기반 미세 조정은 [Axolotl](/ko/power-local-llm/axolotl-review).",
-          "이 페이지가 더하는 내용: 버전 고정, 플랫폼 제한, 릴리스 현황을 한곳에 모았습니다."
+          "대안: 비슷한 학습 라이브러리는 [DeepSpeed](/ko/power-local-llm/deepspeed-review), 설정 파일 기반 미세 조정은 [Axolotl](/ko/power-local-llm/axolotl-review)."
         ]
       },
       "overview": {
@@ -3062,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인된 기능",
+        "title": "주요 기능",
         "items": [
           "**병렬화.** 설정으로 지정하는 데이터, 파이프라인, 텐서, 시퀀스 병렬.",
           "**메모리.** ZeRO와 이기종 메모리 관리가 장치당 부담을 줄입니다.",

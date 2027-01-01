@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Mirli fits people who want one local app for voices, music and effects and will read the licence on each model card. Do not assume that free means free to sell. It is not a fit if you need tested audio quality or only have a slow CPU."
+        "content": "Mirli fits people who want one local app for voices, music and effects and will read the licence on each model card. Do not assume that free means free to sell. With only a slow CPU, expect long waits."
       },
       "sources": {
         "id": "sources",
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Mirli passt zu Menschen, die eine lokale App für Stimmen, Musik und Effekte wollen und die Lizenz jeder Modellkarte lesen. Kostenlos heißt nicht, dass man das Ergebnis frei verkaufen darf. Wer geprüfte Klangqualität braucht oder nur eine langsame CPU hat, ist falsch."
+        "content": "Mirli passt zu Menschen, die eine lokale App für Stimmen, Musik und Effekte wollen und die Lizenz jeder Modellkarte lesen. Kostenlos heißt nicht, dass man das Ergebnis frei verkaufen darf. Mit nur einer langsamen CPU müssen Sie lange warten."
       },
       "sources": {
         "id": "sources",
@@ -1224,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Mirli convient à qui veut une seule application locale pour voix, musique et bruitages et lit la licence de chaque modèle. Gratuit ne veut pas dire libre à la vente. Ce n’est pas pour vous si vous exigez une qualité testée ou n’avez qu’un processeur lent."
+        "content": "Mirli convient à qui veut une seule application locale pour voix, musique et bruitages et lit la licence de chaque modèle. Gratuit ne veut pas dire libre à la vente. Avec un processeur lent seulement, l’attente sera longue."
       },
       "sources": {
         "id": "sources",
@@ -1614,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Mirli encaja si quieres una sola app local para voces, música y efectos y vas a leer la licencia de cada modelo. Gratis no significa libre para vender. No es para ti si necesitas calidad probada o solo tienes una CPU lenta."
+        "content": "Mirli encaja si quieres una sola app local para voces, música y efectos y vas a leer la licencia de cada modelo. Gratis no significa libre para vender. Con solo una CPU lenta, cuenta con esperas largas."
       },
       "sources": {
         "id": "sources",
@@ -2004,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Mirli serve para quem quer um app local para vozes, música e efeitos e vai ler a licença de cada modelo. Grátis não significa livre para vender. Não é para quem precisa de qualidade testada ou só tem uma CPU lenta."
+        "content": "O Mirli serve para quem quer um app local para vozes, música e efeitos e vai ler a licença de cada modelo. Grátis não significa livre para vender. Com apenas uma CPU lenta, espere bastante."
       },
       "sources": {
         "id": "sources",
@@ -2394,7 +2394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "声・音楽・効果音を1つのローカルアプリで扱い、各モデルのライセンスを読む人に向きます。無料だから自由に販売できるわけではありません。検証済みの音質が必要な人や、遅いCPUしかない人には向きません。"
+        "content": "声・音楽・効果音を1つのローカルアプリで扱い、各モデルのライセンスを読む人に向きます。無料だから自由に販売できるわけではありません。遅いCPUしかない場合は、生成に時間がかかります。"
       },
       "sources": {
         "id": "sources",
@@ -2424,8 +2424,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Mirli 评测：在本机生成语音、音乐与音效工作室",
-    "seoTitle": "Mirli 评测：在本机生成语音、音乐与音效工作室",
+    "title": "Mirli 评测：在本机生成语音、音乐与音效",
+    "seoTitle": "Mirli 评测：在本机生成语音、音乐与音效",
     "intro": "[Mirli](https://mirli.app)（原名Soundbox）是一款MIT许可的免费音频工作室，用开放权重模型在你自己的电脑上生成语音、克隆声音、音乐和音效。本文依据项目官网、文档和代码仓库撰写。",
     "metaDescription": "Mirli 是免费的 MIT 音频工作室，可在自己的电脑上生成语音、克隆声音、歌曲和音效，并提供给编程智能体使用的 MCP 服务器。本文介绍安装、硬件和模型许可。",
     "twitterDescription": "Mirli 是免费的 MIT 音频工作室，可在自己的电脑上生成语音、克隆声音、歌曲和音效，并提供给编程智能体使用的 MCP 服务器。本文介绍安装、硬件和模型许可。",
@@ -2784,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "想用一个本地应用处理语音、音乐和音效，并愿意阅读每个模型许可证的人适合Mirli。免费不代表可以随意出售。需要经过验证的音质或只有慢速CPU的人不适合。"
+        "content": "想用一个本地应用处理语音、音乐和音效，并愿意阅读每个模型许可证的人适合Mirli。免费不代表可以随意出售。如果只有慢速 CPU，生成会很慢。"
       },
       "sources": {
         "id": "sources",
@@ -3174,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يناسب Mirli من يريد تطبيقًا محليًا واحدًا للأصوات والموسيقى والمؤثرات ويقرأ ترخيص كل نموذج. المجانية لا تعني حرية البيع. لا يناسب من يحتاج جودة مختبرة أو لا يملك سوى معالج بطيء."
+        "content": "يناسب Mirli من يريد تطبيقًا محليًا واحدًا للأصوات والموسيقى والمؤثرات ويقرأ ترخيص كل نموذج. المجانية لا تعني حرية البيع. ومع معالج بطيء فقط ستنتظر طويلًا."
       },
       "sources": {
         "id": "sources",
@@ -3564,7 +3564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "음성, 음악, 효과음을 하나의 로컬 앱으로 다루고 각 모델의 라이선스를 읽을 사람에게 맞습니다. 무료라고 자유롭게 팔 수 있는 것은 아닙니다. 검증된 음질이 필요하거나 느린 CPU만 있다면 맞지 않습니다."
+        "content": "음성, 음악, 효과음을 하나의 로컬 앱으로 다루고 각 모델의 라이선스를 읽을 사람에게 맞습니다. 무료라고 자유롭게 팔 수 있는 것은 아닙니다. 느린 CPU만 있다면 오래 기다려야 합니다."
       },
       "sources": {
         "id": "sources",

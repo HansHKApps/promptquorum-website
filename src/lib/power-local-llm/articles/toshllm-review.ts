@@ -146,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Release: v0.89.0 was published on 8 December 2026 and the latest commit read dates from 7 December 2026.",
+          "Release: v0.89.0 was published on 8 December 2026; the latest commit dates from 7 December 2026.",
           "Licence: GPL-3.0, according to the repository.",
           "Requirements: macOS 14 or later, an Intel Mac with an AMD GPU that supports Metal, 16 GB of RAM or more.",
           "Extras: agent tools with per-step permission, MCP client, Whisper dictation and beta image generation.",
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Details": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm), GPL-3.0"
           }
         ],
-        "note": "The latest release read for this review was v0.89.0, published on 8 December 2026. No privacy policy page was found on the site."
+        "note": "The latest release is v0.89.0, published on 8 December 2026. No privacy policy page was found on the site."
       },
       "setup": {
         "id": "setup",
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Release: v0.89.0 erschien am 8. Dezember 2026, der letzte gelesene Commit stammt vom 7. Dezember 2026.",
+          "Release: v0.89.0 erschien am 8. Dezember 2026, der letzte Commit stammt vom 7. Dezember 2026.",
           "Lizenz: GPL-3.0, laut Repository.",
           "Voraussetzungen: macOS 14 oder neuer, ein Intel-Mac mit Metal-fähiger AMD-GPU, 16 GB RAM oder mehr.",
           "Extras: Agenten-Werkzeuge mit Freigabe pro Schritt, MCP-Client, Whisper-Diktat und Bildgenerierung (Beta).",
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Details": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm), GPL-3.0"
           }
         ],
-        "note": "Das neueste gelesene Release war v0.89.0 vom 8. Dezember 2026. Auf der Website wurde keine Datenschutzerklärung gefunden."
+        "note": "Das neueste Release ist v0.89.0 vom 8. Dezember 2026. Auf der Website wurde keine Datenschutzerklärung gefunden."
       },
       "setup": {
         "id": "setup",
@@ -960,7 +960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión: la v0.89.0 se publicó el 8 de diciembre de 2026 y el último commit leído es del 7 de diciembre de 2026.",
+          "Versión: la v0.89.0 se publicó el 8 de diciembre de 2026 y el último commit es del 7 de diciembre de 2026.",
           "Licencia: GPL-3.0, según el repositorio.",
           "Requisitos: macOS 14 o posterior, un Mac Intel con GPU AMD compatible con Metal y 16 GB de RAM o más.",
           "Extras: herramientas de agente con permiso paso a paso, cliente MCP, dictado con Whisper y generación de imágenes en beta.",
@@ -1026,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Detalles": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm), GPL-3.0"
           }
         ],
-        "note": "La última versión leída fue la v0.89.0, publicada el 8 de diciembre de 2026. No se encontró una página de política de privacidad en el sitio."
+        "note": "La última versión es la v0.89.0, publicada el 8 de diciembre de 2026. No se encontró una página de política de privacidad en el sitio."
       },
       "setup": {
         "id": "setup",
@@ -1333,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version : la v0.89.0 est sortie le 8 décembre 2026 et le dernier commit lu date du 7 décembre 2026.",
+          "Version : la v0.89.0 est sortie le 8 décembre 2026 et le dernier commit date du 7 décembre 2026.",
           "Licence : GPL-3.0, d’après le dépôt.",
           "Prérequis : macOS 14 ou plus, un Mac Intel avec GPU AMD compatible Metal, 16 Go de RAM ou plus.",
           "Extras : outils d’agent avec autorisation étape par étape, client MCP, dictée Whisper et génération d’images en bêta.",
@@ -1399,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Détails": "[GitHub : engeldlgado/toshllm](https://github.com/engeldlgado/toshllm), GPL-3.0"
           }
         ],
-        "note": "La dernière version lue était la v0.89.0, publiée le 8 décembre 2026. Aucune page de politique de confidentialité n’a été trouvée sur le site."
+        "note": "La dernière version est la v0.89.0, publiée le 8 décembre 2026. Aucune page de politique de confidentialité n’a été trouvée sur le site."
       },
       "setup": {
         "id": "setup",
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "リリース：v0.89.0は2026年12月8日公開、確認した最新コミットは12月7日です。",
+          "リリース：v0.89.0は2026年12月8日公開、最新コミットは12月7日です。",
           "ライセンス: リポジトリによればGPL-3.0です。",
           "要件: macOS 14以降、Metal対応のAMD GPUを搭載したIntel Mac、16 GB以上のRAM。",
           "追加機能: ステップごとに許可を求めるエージェントツール、MCPクライアント、Whisperによる音声入力、ベータ版の画像生成。",
@@ -1772,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "内容": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm)、GPL-3.0"
           }
         ],
-        "note": "確認した最新リリースは2026年12月8日公開のv0.89.0です。サイトにプライバシーポリシーのページは見つかりませんでした。"
+        "note": "最新リリースは2026年12月8日公開のv0.89.0です。サイトにプライバシーポリシーのページは見つかりませんでした。"
       },
       "setup": {
         "id": "setup",
@@ -2079,7 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão: a v0.89.0 saiu em 8 de dezembro de 2026 e o último commit lido é de 7 de dezembro de 2026.",
+          "Versão: a v0.89.0 saiu em 8 de dezembro de 2026 e o último commit é de 7 de dezembro de 2026.",
           "Licença: GPL-3.0, segundo o repositório.",
           "Requisitos: macOS 14 ou mais recente, um Mac Intel com GPU AMD compatível com Metal e 16 GB de RAM ou mais.",
           "Extras: ferramentas de agente com permissão a cada passo, cliente MCP, ditado com Whisper e geração de imagens em beta.",
@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Detalhes": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm), GPL-3.0"
           }
         ],
-        "note": "A última versão lida foi a v0.89.0, publicada em 8 de dezembro de 2026. Nenhuma página de política de privacidade foi encontrada no site."
+        "note": "A versão mais recente é a v0.89.0, publicada em 8 de dezembro de 2026. Nenhuma página de política de privacidade foi encontrada no site."
       },
       "setup": {
         "id": "setup",
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار: صدر v0.89.0 في 8 ديسمبر 2026 وآخر إيداع مقروء بتاريخ 7 ديسمبر 2026.",
+          "الإصدار: صدر v0.89.0 في 8 ديسمبر 2026 وآخر إيداع بتاريخ 7 ديسمبر 2026.",
           "الترخيص: GPL-3.0 بحسب المستودع.",
           "المتطلبات: macOS 14 أو أحدث، وجهاز Mac Intel بمعالج رسوميات AMD يدعم Metal، وذاكرة 16 جيجابايت أو أكثر.",
           "إضافات: أدوات وكيل بإذن عند كل خطوة، وعميل MCP، وإملاء بـ Whisper، وتوليد صور بنسخة بيتا.",
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التفاصيل": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm)، GPL-3.0"
           }
         ],
-        "note": "آخر إصدار قُرئ هو v0.89.0 المنشور في 8 ديسمبر 2026. لم تُعثر في الموقع على صفحة سياسة خصوصية."
+        "note": "أحدث إصدار هو v0.89.0 المنشور في 8 ديسمبر 2026. لم تُعثر في الموقع على صفحة سياسة خصوصية."
       },
       "setup": {
         "id": "setup",
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本：v0.89.0 于2026年12月8日发布，读到的最新提交为12月7日。",
+          "版本：v0.89.0 于2026年12月8日发布，最新提交为12月7日。",
           "许可证：据仓库为 GPL-3.0。",
           "需求：macOS 14 或更新版本、配备支持 Metal 的 AMD GPU 的 Intel Mac、16 GB 或更多内存。",
           "附加功能：逐步授权的智能体工具、MCP 客户端、Whisper 听写和测试版图像生成。",
@@ -2891,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "详情": "[GitHub：engeldlgado/toshllm](https://github.com/engeldlgado/toshllm)，GPL-3.0"
           }
         ],
-        "note": "所读最新发布为 2026 年 12 月 8 日发布的 v0.89.0。网站上没有找到隐私政策页面。"
+        "note": "最新版本为 2026 年 12 月 8 日发布的 v0.89.0。网站上没有找到隐私政策页面。"
       },
       "setup": {
         "id": "setup",
@@ -3198,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "릴리스: v0.89.0은 2026년 12월 8일 공개, 확인한 최신 커밋은 12월 7일입니다.",
+          "릴리스: v0.89.0은 2026년 12월 8일 공개, 최신 커밋은 12월 7일입니다.",
           "라이선스: 저장소에 따르면 GPL-3.0입니다.",
           "요구 사항: macOS 14 이상, Metal을 지원하는 AMD GPU를 단 Intel Mac, 16 GB 이상의 RAM.",
           "부가 기능: 단계별 허가를 묻는 에이전트 도구, MCP 클라이언트, Whisper 받아쓰기, 베타 이미지 생성.",
@@ -3264,7 +3264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "내용": "[GitHub: engeldlgado/toshllm](https://github.com/engeldlgado/toshllm), GPL-3.0"
           }
         ],
-        "note": "확인한 최신 릴리스는 2026년 12월 8일에 공개된 v0.89.0입니다. 사이트에서 개인정보 처리방침 페이지는 찾지 못했습니다."
+        "note": "최신 릴리스는 2026년 12월 8일에 공개된 v0.89.0입니다. 사이트에서 개인정보 처리방침 페이지는 찾지 못했습니다."
       },
       "setup": {
         "id": "setup",

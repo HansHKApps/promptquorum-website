@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/moltis-review-hero-de.webp",
     "title": "Moltis Review: Ihr KI-Agent als eine Rust-Binärdatei",
     "seoTitle": "Moltis Review: Ihr KI-Agent als eine Rust-Binärdatei",
-    "intro": "Moltis ist ein quelloffener, persönlicher KI-Agent-Server in Rust, der als einzelne Binärdatei kommt. Er bringt Sprachein- und -ausgabe, Langzeitgedächtnis, Befehle in einer Sandbox, MCP und Chat-Kanäle mit und kann lokale Modelle über Ollama, LM Studio oder eingebaute GGUF-Unterstützung nutzen. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
+    "intro": "Moltis ist ein quelloffener, persönlicher KI-Agent-Server in Rust, der als einzelne Binärdatei kommt. Er bringt Sprachein- und -ausgabe, Langzeitgedächtnis, Befehle in einer Sandbox, MCP und Chat-Kanäle mit und kann lokale Modelle über Ollama, LM Studio oder eingebaute GGUF-Unterstützung nutzen. Diese Rezension zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
     "metaDescription": "Moltis ist ein kostenloser Agent-Server unter MIT-Lizenz in einer Rust-Datei: GGUF-Modelle selbst ausführen oder Ollama nutzen, mit Sprache und Gedächtnis.",
     "twitterDescription": "Moltis ist ein kostenloser Agent-Server unter MIT-Lizenz in einer Rust-Datei: GGUF-Modelle selbst ausführen oder Ollama nutzen, mit Sprache und Gedächtnis.",
     "audience": "Menschen, die einen selbst gehosteten Server betreiben können und einen Agenten mit Sprache, Gedächtnis, Sandbox-Befehlen und Chat-Kanälen wollen und akzeptieren, dass sich das Projekt selbst als Alpha bezeichnet.",
@@ -782,8 +782,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Hermes Agent Test](/de/power-local-llm/hermes-agent-review) — ein selbstverbessernder Agent mit dauerhaftem Gedächtnis.",
-          "[Ollama Test](/de/power-local-llm/ollama-review) — eine Laufzeit, die Moltis nutzen kann.",
+          "[Hermes Agent Review](/de/power-local-llm/hermes-agent-review) — ein selbstverbessernder Agent mit dauerhaftem Gedächtnis.",
+          "[Ollama Review](/de/power-local-llm/ollama-review) — eine Laufzeit, die Moltis nutzen kann.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1187,7 +1187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/moltis-review-hero-fr.webp",
     "title": "Moltis Review : votre agent IA en un seul binaire Rust",
     "seoTitle": "Moltis Review : votre agent IA en un seul binaire Rust",
-    "intro": "Moltis est un serveur d’agent d’IA personnel open source, écrit en Rust et livré en un seul binaire. Il apporte la voix en entrée et en sortie, une mémoire à long terme, l’exécution de commandes en bac à sable, MCP et des canaux de messagerie, et peut utiliser des modèles locaux via Ollama, LM Studio ou la prise en charge GGUF intégrée. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
+    "intro": "Moltis est un serveur d’agent d’IA personnel open source, écrit en Rust et livré en un seul binaire. Il apporte la voix en entrée et en sortie, une mémoire à long terme, l’exécution de commandes en bac à sable, MCP et des canaux de messagerie, et peut utiliser des modèles locaux via Ollama, LM Studio ou la prise en charge GGUF intégrée. Cette analyse couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
     "metaDescription": "Moltis est un serveur d’agent gratuit sous licence MIT en un binaire Rust : il exécute des modèles GGUF ou utilise Ollama, avec voix et mémoire.",
     "twitterDescription": "Moltis est un serveur d’agent gratuit sous licence MIT en un binaire Rust : il exécute des modèles GGUF ou utilise Ollama, avec voix et mémoire.",
     "audience": "Les personnes à l’aise avec un serveur auto-hébergé qui veulent un agent avec voix, mémoire, commandes en bac à sable et canaux de messagerie, et acceptent que le projet se dise lui-même en alpha.",
@@ -1558,8 +1558,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent qui s’améliore seul, avec mémoire persistante.",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — un runtime que Moltis peut utiliser.",
+          "[Analyse de Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent qui s’améliore seul, avec mémoire persistante.",
+          "[Analyse d’Ollama](/fr/power-local-llm/ollama-review) — un runtime que Moltis peut utiliser.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

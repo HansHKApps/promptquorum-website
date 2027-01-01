@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Closed source; a personal licence for Macs you own or control, and an account is required.",
           "The website names macOS 26 or later and Apple silicon; no price or paid plan is stated.",
-          "Latest version read: 0.2.11, published on 21 December 2026."
+          "Version 0.2.11 was published on 21 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/vegaflow-review-hero-de.webp",
     "title": "Vegaflow Review: Leertaste drücken, der Mac erledigt es",
     "seoTitle": "Vegaflow Review: Leertaste drücken, der Mac erledigt es",
-    "intro": "Vegaflow ist ein Sprachagent für den Mac: Sie drücken die Leertaste, sagen, was Sie wollen, und er öffnet Apps, klickt, tippt und sucht für Sie. Laut Website laufen Spracherkennung, Bildschirmlesen und das eingebaute Modell auf Ihrem Mac, es gibt keine Telemetrie, und ein optionales größeres Modell braucht Ihren eigenen API-Schlüssel oder Server. Es ist proprietäre Software für macOS 26 oder neuer auf Apple Silicon. Der Test behandelt Modell, Datenfluss und Grenzen.",
+    "intro": "Vegaflow ist ein Sprachagent für den Mac: Sie drücken die Leertaste, sagen, was Sie wollen, und er öffnet Apps, klickt, tippt und sucht für Sie. Laut Website laufen Spracherkennung, Bildschirmlesen und das eingebaute Modell auf Ihrem Mac, es gibt keine Telemetrie, und ein optionales größeres Modell braucht Ihren eigenen API-Schlüssel oder Server. Es ist proprietäre Software für macOS 26 oder neuer auf Apple Silicon. Diese Rezension behandelt Modell, Datenfluss und Grenzen.",
     "metaDescription": "Vegaflow ist ein Sprachagent für den Mac: Leertaste drücken, Aufgabe sagen, und er öffnet Apps, klickt und tippt mit einem Modell auf dem Gerät.",
     "twitterDescription": "Vegaflow ist ein Sprachagent für den Mac: Leertaste drücken, Aufgabe sagen, und er öffnet Apps, klickt und tippt mit einem Modell auf dem Gerät.",
     "audience": "Mac-Nutzer mit Apple Silicon und macOS 26, die Apps per Sprache mit einem Modell auf dem Gerät steuern wollen und wissen müssen, was auf dem Mac bleibt, was ein Konto braucht und was Closed Source ist.",
@@ -416,7 +416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Closed Source; persönliche Lizenz für Macs, die Sie besitzen oder kontrollieren; Konto erforderlich.",
           "Die Website nennt macOS 26 oder neuer und Apple Silicon; ein Preis oder kostenpflichtiger Tarif wird nicht genannt.",
-          "Zuletzt gelesene Version: 0.2.11 vom 21. Dezember 2026."
+          "Version 0.2.11 erschien am 21. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[localdive im Test](/de/power-local-llm/localdive-review) — ein Open-Source-Sprachagent.",
+          "[localdive Review](/de/power-local-llm/localdive-review) — ein Open-Source-Sprachagent.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Código cerrado; licencia personal para Macs que posees o controlas; cuenta obligatoria.",
           "El sitio indica macOS 26 o posterior y Apple silicon; no se indica precio ni plan de pago.",
-          "Última versión leída: 0.2.11, publicada el 21 de diciembre de 2026."
+          "La versión 0.2.11 se publicó el 21 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1127,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/vegaflow-review-hero-fr.webp",
     "title": "Vegaflow Review : Espace, et votre Mac fait la tâche",
     "seoTitle": "Vegaflow Review : Espace, et votre Mac fait la tâche",
-    "intro": "Vegaflow est un agent vocal pour Mac : vous appuyez sur la barre d’espace, dites ce que vous voulez, et il ouvre des applis, clique, tape et cherche pour vous. Selon son site, la reconnaissance vocale, la lecture de l’écran et le modèle intégré tournent sur votre Mac, il n’y a pas de télémétrie, et un modèle plus gros en option exige votre propre clé d’API ou serveur. C’est un logiciel propriétaire pour macOS 26 ou plus récent sur Apple silicon. Ce test couvre le modèle, le flux de données et les limites.",
+    "intro": "Vegaflow est un agent vocal pour Mac : vous appuyez sur la barre d’espace, dites ce que vous voulez, et il ouvre des applis, clique, tape et cherche pour vous. Selon son site, la reconnaissance vocale, la lecture de l’écran et le modèle intégré tournent sur votre Mac, il n’y a pas de télémétrie, et un modèle plus gros en option exige votre propre clé d’API ou serveur. C’est un logiciel propriétaire pour macOS 26 ou plus récent sur Apple silicon. Cette analyse couvre le modèle, le flux de données et les limites.",
     "metaDescription": "Vegaflow est un agent vocal pour Mac : appuyez sur Espace, dites la tâche, il ouvre des applis, clique et tape avec un modèle intégré sur l’appareil.",
     "twitterDescription": "Vegaflow est un agent vocal pour Mac : appuyez sur Espace, dites la tâche, il ouvre des applis, clique et tape avec un modèle intégré sur l’appareil.",
     "audience": "Utilisateurs de Mac sur Apple silicon avec macOS 26 qui veulent piloter des applis à la voix avec un modèle sur l’appareil et ont besoin de savoir ce qui reste sur le Mac, ce qui exige un compte et ce qui est en code fermé.",
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Code fermé ; licence personnelle pour les Mac que vous possédez ou contrôlez ; compte obligatoire.",
           "Le site indique macOS 26 ou plus récent et Apple silicon ; aucun prix ni offre payante n’est mentionné.",
-          "Dernière version lue : 0.2.11, publiée le 21 décembre 2026."
+          "La version 0.2.11 a été publiée le 21 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1479,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de localdive](/fr/power-local-llm/localdive-review) — un agent vocal open source.",
+          "[Analyse de localdive](/fr/power-local-llm/localdive-review) — un agent vocal open source.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1520,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "クローズドソースで、所有または管理するMac向けの個人ライセンス、アカウントが必要です。",
           "サイトにはmacOS 26以降とApple siliconとあり、価格や有料プランの記載はありません。",
-          "確認した最新バージョン：0.2.11（2026年12月21日公開）。"
+          "バージョン0.2.11は2026年12月21日に公開されました。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "闭源；对你拥有或控制的 Mac 提供个人许可；需要账号。",
           "官网注明 macOS 26 或更高版本和 Apple silicon；未给出价格或付费方案。",
-          "已读取的最新版本：0.2.11，发布于 2026年12月21日。"
+          "0.2.11 版本发布于 2026年12月21日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2256,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Código fechado; licença pessoal para Macs que você possui ou controla; conta obrigatória.",
           "O site informa macOS 26 ou mais recente e Apple silicon; não há preço nem plano pago informado.",
-          "Última versão lida: 0.2.11, publicada em 21 de dezembro de 2026."
+          "A versão 0.2.11 foi publicada em 21 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مغلق المصدر؛ ترخيص شخصي لأجهزة Mac التي تملكها أو تتحكم فيها؛ الحساب مطلوب.",
           "يذكر الموقع macOS 26 أو أحدث وApple silicon؛ ولا يُذكر سعر ولا خطة مدفوعة.",
-          "آخر إصدار قُرئ: 0.2.11 نُشر في 21 ديسمبر 2026."
+          "نُشر الإصدار 0.2.11 في 21 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2992,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "비공개 소스이며, 소유하거나 관리하는 Mac용 개인 라이선스이고 계정이 필요합니다.",
           "사이트에는 macOS 26 이상과 Apple silicon이 나와 있고, 가격이나 유료 플랜은 나와 있지 않습니다.",
-          "확인한 최신 버전: 0.2.11(2026년 12월 21일 공개)."
+          "버전 0.2.11은 2026년 12월 21일에 공개되었습니다."
         ],
         "updatedDate": "2026-12-22"
       }

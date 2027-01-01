@@ -162,11 +162,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "Before You Install",
         "items": [
-          "**Not said up front:** according to the documentation, an Intel Mac can install the app but has no local engine; you choose a remote backend yourself in Settings.",
+          "**Intel Macs:** according to the documentation, an Intel Mac can install the app but has no local engine; you choose a remote backend yourself in Settings.",
           "**Arch Linux:** if the AUR package seems behind, the guide points to the AppImage or tar.gz on the releases page.",
           "**Reason for care:** signing in to the community hub turns on an anonymous analytics ping by default. You can switch it off.",
-          "**When an alternative fits:** choose [SillyTavern](/local-llms/sillytavern-review) if you want a very wide choice of backends.",
-          "**What this page adds:** the hardware limits, the online features and the closest alternatives in one place."
+          "**When an alternative fits:** choose [SillyTavern](/local-llms/sillytavern-review) if you want a very wide choice of backends."
         ]
       },
       "overview": {
@@ -655,11 +654,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "Vor der Installation",
         "items": [
-          "**Nicht vorab gesagt:** Laut Dokumentation lässt sich auf einem Intel-Mac die App installieren, aber ohne lokale Engine; das Remote-Backend wählen Sie selbst in den Einstellungen.",
+          "**Intel-Macs:** Laut Dokumentation lässt sich auf einem Intel-Mac die App installieren, aber ohne lokale Engine; das Remote-Backend wählen Sie selbst in den Einstellungen.",
           "**Arch Linux:** Hinkt das AUR-Paket nach, verweist die Anleitung auf AppImage oder tar.gz der Releases-Seite.",
           "**Grund zur Vorsicht:** Mit der Anmeldung am Community-Hub ist ein anonymer Analyse-Ping standardmäßig aktiv. Er lässt sich abschalten.",
-          "**Wann eine Alternative passt:** [SillyTavern](/de/local-llms/sillytavern-review), wenn Sie eine sehr breite Backend-Auswahl wollen.",
-          "**Was diese Seite ergänzt:** Hardwaregrenzen, Online-Funktionen und die nächsten Alternativen an einem Ort."
+          "**Wann eine Alternative passt:** [SillyTavern](/de/local-llms/sillytavern-review), wenn Sie eine sehr breite Backend-Auswahl wollen."
         ]
       },
       "overview": {
@@ -1058,11 +1056,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "Avant d’installer",
         "items": [
-          "**Non dit d’emblée :** selon la documentation, un Mac Intel peut installer l’application, mais sans moteur local ; vous choisissez vous-même un backend distant dans les réglages.",
+          "**Mac Intel :** selon la documentation, un Mac Intel peut installer l’application, mais sans moteur local ; vous choisissez vous-même un backend distant dans les réglages.",
           "**Arch Linux :** si le paquet AUR paraît en retard, le guide renvoie à l’AppImage ou au tar.gz de la page des versions.",
           "**Point de vigilance :** la connexion au hub communautaire active par défaut un signal d’analyse anonyme. Il peut être désactivé.",
-          "**Quand préférer une alternative :** [SillyTavern](/fr/local-llms/sillytavern-review) si vous voulez un très large choix de backends.",
-          "**Ce que cette page ajoute :** limites matérielles, fonctions en ligne et alternatives proches au même endroit."
+          "**Quand préférer une alternative :** [SillyTavern](/fr/local-llms/sillytavern-review) si vous voulez un très large choix de backends."
         ]
       },
       "overview": {
@@ -1461,11 +1458,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "Antes de instalar",
         "items": [
-          "**Lo que no se dice de entrada:** según la documentación, un Mac Intel puede instalar la app, pero sin motor local; tú eliges un backend remoto en los ajustes.",
+          "**Mac Intel:** según la documentación, un Mac Intel puede instalar la app, pero sin motor local; tú eliges un backend remoto en los ajustes.",
           "**Arch Linux:** si el paquete AUR va atrasado, la guía remite al AppImage o tar.gz de la página de versiones.",
           "**Motivo de cautela:** al iniciar sesión en el hub comunitario queda activo por defecto un ping de analítica anónima. Se puede desactivar.",
-          "**Cuándo conviene otra opción:** [SillyTavern](/es/local-llms/sillytavern-review) si quieres una gama muy amplia de backends.",
-          "**Lo que añade esta página:** límites de hardware, funciones en línea y alternativas cercanas en un solo lugar."
+          "**Cuándo conviene otra opción:** [SillyTavern](/es/local-llms/sillytavern-review) si quieres una gama muy amplia de backends."
         ]
       },
       "overview": {
@@ -1864,11 +1860,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "Antes de instalar",
         "items": [
-          "**O que não é dito de cara:** segundo a documentação, um Mac Intel instala o app, mas sem motor local; você mesmo escolhe um backend remoto nas configurações.",
+          "**Macs Intel:** segundo a documentação, um Mac Intel instala o app, mas sem motor local; você mesmo escolhe um backend remoto nas configurações.",
           "**Arch Linux:** se o pacote AUR parecer atrasado, o guia indica o AppImage ou tar.gz da página de versões.",
           "**Motivo de cuidado:** ao entrar no hub comunitário, um ping anônimo de análise fica ligado por padrão. Dá para desligar.",
-          "**Quando outra opção serve melhor:** o [SillyTavern](/pt/local-llms/sillytavern-review) se você quer uma variedade muito ampla de backends.",
-          "**O que esta página acrescenta:** limites de hardware, recursos online e alternativas próximas em um só lugar."
+          "**Quando outra opção serve melhor:** o [SillyTavern](/pt/local-llms/sillytavern-review) se você quer uma variedade muito ampla de backends."
         ]
       },
       "overview": {
@@ -2267,11 +2262,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "インストール前に",
         "items": [
-          "**最初に書かれていないこと：** ドキュメントによると、Intel Macにもインストールできますがローカルエンジンはなく、設定で自分でリモートバックエンドを選びます。",
+          "**Intel Mac：** ドキュメントによると、Intel Macにもインストールできますがローカルエンジンはなく、設定で自分でリモートバックエンドを選びます。",
           "**Arch Linux：** AURパッケージが遅れている場合、ガイドはリリースページのAppImageかtar.gzを案内しています。",
           "**注意点：** コミュニティハブにサインインすると、匿名の分析送信が初期状態で有効です。オフにできます。",
-          "**代替が向く場合：** 非常に幅広いバックエンドが必要なら[SillyTavern](/ja/local-llms/sillytavern-review)。",
-          "**このページの役割：** ハードウェア制限、オンライン機能、近い代替候補をまとめて確認できます。"
+          "**代替が向く場合：** 非常に幅広いバックエンドが必要なら[SillyTavern](/ja/local-llms/sillytavern-review)。"
         ]
       },
       "overview": {
@@ -2670,11 +2664,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "安装前须知",
         "items": [
-          "**官网没有先说的事：** 据官方文档，Intel Mac 可以安装应用，但没有本地引擎，需要自己在设置中选择远程后端。",
+          "**Intel Mac：** 据官方文档，Intel Mac 可以安装应用，但没有本地引擎，需要自己在设置中选择远程后端。",
           "**Arch Linux：** 若 AUR 软件包落后，指南建议使用发布页的 AppImage 或 tar.gz。",
           "**需要留意：** 登录社区中心后，匿名分析数据默认发送，可以关闭。",
-          "**何时选替代品：** 如果需要非常多的后端选择，可用 [SillyTavern](/zh/local-llms/sillytavern-review)。",
-          "**本页的补充：** 把硬件限制、联网功能和相近替代品集中在一处。"
+          "**何时选替代品：** 如果需要非常多的后端选择，可用 [SillyTavern](/zh/local-llms/sillytavern-review)。"
         ]
       },
       "overview": {
@@ -3073,11 +3066,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "قبل التثبيت",
         "items": [
-          "**ما لا يُقال أولًا:** وفق الوثائق، يمكن تثبيت التطبيق على Intel Mac لكن دون محرك محلي، وتختار أنت خلفية بعيدة من الإعدادات.",
+          "**أجهزة Intel Mac:** وفق الوثائق، يمكن تثبيت التطبيق على Intel Mac لكن دون محرك محلي، وتختار أنت خلفية بعيدة من الإعدادات.",
           "**Arch Linux:** إذا بدت حزمة AUR متأخرة، يشير الدليل إلى AppImage أو tar.gz في صفحة الإصدارات.",
           "**سبب للحذر:** عند تسجيل الدخول إلى المركز المجتمعي تكون إشارة تحليلية مجهولة مفعّلة افتراضيًا، ويمكن إيقافها.",
-          "**متى يناسبك بديل:** اختر [SillyTavern](/ar/local-llms/sillytavern-review) إن أردت تنوعًا واسعًا جدًا في الخلفيات.",
-          "**ما تضيفه هذه الصفحة:** حدود العتاد والميزات المتصلة بالإنترنت وأقرب البدائل في مكان واحد."
+          "**متى يناسبك بديل:** اختر [SillyTavern](/ar/local-llms/sillytavern-review) إن أردت تنوعًا واسعًا جدًا في الخلفيات."
         ]
       },
       "overview": {
@@ -3476,11 +3468,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "before-you-install",
         "title": "설치 전 확인",
         "items": [
-          "**먼저 알려 주지 않는 점:** 문서에 따르면 Intel Mac에도 설치되지만 로컬 엔진이 없으며, 설정에서 직접 원격 백엔드를 선택해야 합니다.",
+          "**Intel Mac:** 문서에 따르면 Intel Mac에도 설치되지만 로컬 엔진이 없으며, 설정에서 직접 원격 백엔드를 선택해야 합니다.",
           "**Arch Linux:** AUR 패키지가 뒤처진 듯하면 안내는 릴리스 페이지의 AppImage나 tar.gz를 권합니다.",
           "**주의할 점:** 커뮤니티 허브에 로그인하면 익명 분석 신호가 기본으로 켜지며 끌 수 있습니다.",
-          "**대안이 나은 경우:** 백엔드 선택 폭이 아주 넓어야 한다면 [SillyTavern](/ko/local-llms/sillytavern-review)이 맞습니다.",
-          "**이 페이지가 더하는 것:** 하드웨어 제한, 온라인 기능, 가까운 대안을 한곳에 정리했습니다."
+          "**대안이 나은 경우:** 백엔드 선택 폭이 아주 넓어야 한다면 [SillyTavern](/ko/local-llms/sillytavern-review)이 맞습니다."
         ]
       },
       "overview": {
