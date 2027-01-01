@@ -2696,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Mac",
-            "التفاصيل": "VST وVST3 وAU وAAX؛ macOS 10.14 وما بعده"
+            "التفاصيل": "VST وVST3 وAU وAAX؛ macOS 10.14 وما بعده، ودعم أصلي لـ Apple Silicon"
           },
           {
             "الخيار": "Windows",
@@ -3030,7 +3030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: "시작하기와 다운로드",
         content: [
-          "**pure:level은(는) sonible 스토어에서 판매되며 30일 체험판 링크는 이메일로 받습니다. 플러그인이므로 DAW 등 호스트가 필요합니다.**"
+          "**pure:level은 sonible 스토어에서 판매되며 30일 체험판 링크는 이메일로 받습니다. 플러그인이므로 DAW 등 호스트가 필요합니다.**"
         ],
         columns: [
           "항목",
@@ -3185,7 +3185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: "변경 내역에는 2026년 3월 18일 1.0.0과 1.0.1, 4월 21일 1.0.2, 10월 20일 1.1.0이 있습니다."
           },
           {
-            q: "pure:level은(는) DAW 없이 작동합니까?",
+            q: "pure:level은 DAW 없이 작동합니까?",
             a: "아니요. VST, VST3, AU, AAX 플러그인으로 제공되어 호스트가 필요하며 단독 실행 버전은 표시되어 있지 않습니다."
           },
           {
