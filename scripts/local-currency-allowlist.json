@@ -329,6 +329,9 @@
       "reason": "All dollar amounts are vendor-billed USD plan prices from GrowthX Group, LLC (Ghosty Notes free plan $0, Pro $5 a month or $54 a year, stated in US dollars on the maker's pricing page); no hardware or retail prices.",
       "date": "2026-12-29"
     },
+    "src/lib/power-local-llm/articles/caretaky-review.ts": {
+      "reason": "All amounts are vendor-billed Caretaky plan prices from the maker's own pages: USD $4.99, $29.99 and $69.99, with the maker's published euro prices shown in de, fr and es; no hardware or retail prices."
+    },
     "src/lib/power-local-llm/articles/dognugget-review.ts": {
       "reason": "The only price is the DogNugget office pack, billed by the vendor in US dollars ($199 once)."
     },

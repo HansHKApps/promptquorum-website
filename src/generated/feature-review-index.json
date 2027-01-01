@@ -6154,6 +6154,11 @@
     "urlSlug": "timesheetme-review",
     "url": "/power-local-llm/timesheetme-review"
   },
+  "caretaky": {
+    "cluster": "power-local-llm",
+    "urlSlug": "caretaky-review",
+    "url": "/power-local-llm/caretaky-review"
+  },
   "dognugget": {
     "cluster": "power-local-llm",
     "urlSlug": "dognugget-review",

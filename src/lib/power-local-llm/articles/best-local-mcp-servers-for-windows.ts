@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "Containing third-party servers"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "Finding what fills a disk"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "Fremde Server einsperren"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "Finden, was die Festplatte füllt"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "Isoler des serveurs tiers"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "Trouver ce qui remplit le disque"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "サードパーティのサーバーの隔離"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "ディスクを圧迫するものの特定"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "隔离第三方服务器"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "找出什么占满磁盘"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "Aislar servidores de terceros"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "Saber qué llena el disco"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "Isolar servidores de terceiros"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "Descobrir o que enche o disco"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "عزل خوادم الأطراف الثالثة"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "معرفة ما يملأ القرص"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "toolhive",
       "bestFor": "서드파티 서버 격리"
+    },
+    {
+      "slug": "caretaky",
+      "bestFor": "디스크를 채우는 항목 찾기"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers`,
-    seoTitle: `Best MCP Servers for Windows: 8 Picks for Local AI`,
-    intro: `Eight tools cover the main ways to connect an AI client on Windows to your desktop apps, memory, notes, code, meetings and containers: ${reviewLink('deskdive', 'en')}, ${reviewLink('cua', 'en')}, ${reviewLink('engram', 'en')}, ${reviewLink('basic-memory', 'en')}, ${reviewLink('codanna', 'en')}, ${reviewLink('repomix', 'en')}, ${reviewLink('minutes', 'en')} and ${reviewLink('toolhive', 'en')}. This list is for Windows installs, so it goes by install route, the signing and security notes the makers state and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged MCP servers and skills.`,
-    metaDescription: `Eight MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.`,
-    twitterDescription: `Which MCP servers should you pick on Windows? Eight tools for desktop control, memory, notes, code, meetings and containers, by install route, signing and the clients each maker names.`,
+    title: `Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers`,
+    seoTitle: `Best MCP Servers for Windows: 9 Picks for Local AI`,
+    intro: `Nine tools cover the main ways to connect an AI client on Windows to your desktop apps, memory, notes, code, meetings and containers: ${reviewLink('caretaky', 'en')}, ${reviewLink('deskdive', 'en')}, ${reviewLink('cua', 'en')}, ${reviewLink('engram', 'en')}, ${reviewLink('basic-memory', 'en')}, ${reviewLink('codanna', 'en')}, ${reviewLink('repomix', 'en')}, ${reviewLink('minutes', 'en')} and ${reviewLink('toolhive', 'en')}. This list is for Windows installs, so it goes by install route, the signing and security notes the makers state and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged MCP servers and skills.`,
+    metaDescription: `Nine MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.`,
+    twitterDescription: `Which MCP servers should you pick on Windows? Nine tools for desktop control, memory, notes, code, meetings and containers, by install route, signing and the clients each maker names.`,
     audience: `Windows users who run a local AI app or a coding agent and want to give it access to desktop apps, memory, notes, code or meetings`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -489,6 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Which MCP servers should I pick for Windows?`,
         answer: `It depends on what your AI client has to reach and on how you want to install it. DeskDive and Cua let an agent operate Windows apps, Engram, Basic Memory, Codanna and Repomix cover memory, notes and code, Minutes covers meetings, and ToolHive runs servers in containers.`,
         bullets: [
+          `Disk space and system health: Caretaky (free Mac app, Pro for AI apps; Windows beta free).`,
           `Operate Windows apps: DeskDive (free, MIT or Apache-2.0, PowerShell script or zip) or Cua Driver (freemium, MIT).`,
           `Memory for coding agents: Engram (free, MIT, zip or go install). Notes as Markdown files: Basic Memory (freemium, AGPL-3.0, uv).`,
           `Code: Codanna for search and call graphs (free, Apache-2.0) and Repomix to pack a repository (free, MIT).`,
@@ -508,7 +545,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: Pack a Repository Into One File, Installed With npx or npm`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Meetings and Voice Memos as Markdown Files, With a Windows Download`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Run Other MCP Servers in Containers From a Windows Installer`, anchor: 'pick-toolhive' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: Disk Cleanup and Health Checks From a Local Model`, anchor: 'pick-caretaky' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Install Route, Signing Note, Client and Access`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows MCP Server and Skill Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight MCP servers are picked for Windows by install route, the signing and security notes the makers state and the clients each maker names, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine MCP servers are picked for Windows by install route, the signing and security notes the makers state and the clients each maker names, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. On Windows the same kind of server can come from a PowerShell script, a setup file, a zip with an exe, uv or npm, and Windows may ask you to allow a firewall rule or may block an unsigned launcher. A server runs with the access you give it, so what it can reach matters more than its name.` },
         ],
         items: [
@@ -539,6 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Which Server for Which Windows Situation`,
         content: `**Check how you want to install and which AI client you use, then pick by what the client has to reach.** This page covers Windows only; the [list for all systems](/power-local-llm/best-local-mcp-servers) has the wider field, and each line below names the tool to try first.`,
         items: [
+          `**A full disk or a slow Mac or PC:** ${reviewLink('caretaky', 'en')}.`,
           `**An agent that sees and operates Windows apps:** ${reviewLink('deskdive', 'en')}, which asks you to confirm risky steps, or ${reviewLink('cua', 'en')}, which lists Win32 and UI Automation apps; for the wider field see the [computer-use agents list](/power-local-llm/best-local-computer-use-agents).`,
           `**Your own signed-in browser:** ${reviewLink('browser-mcp', 'en')} names Chrome or another Chromium browser such as Edge or Brave and Node.js 20 or later on [its site](https://browsermcp.io) but names no operating system, and ${reviewLink('tabpilot', 'en')} says on [its page](https://buildverse.fun/tabpilot) that its automatic setup is not ready for Windows, so check both before you rely on them.`,
           `**Memory that lasts between agent sessions:** ${reviewLink('engram', 'en')}, installed from a zip or with go install. **Notes the agent can read and write as Markdown files:** ${reviewLink('basic-memory', 'en')}, installed with uv.`,
@@ -619,9 +658,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you do not want to install a container runtime, or if Claude Desktop is your client, because the client table lists Claude Desktop as not auto-configurable. The install guide says Windows may ask you to allow firewall access, without which ToolHive cannot run MCP servers, and that error and performance data go to Sentry by default.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: Disk Cleanup and Health Checks From a Local Model`,
+        content: [
+          `**Caretaky is a Mac and Windows cleaner with its own MCP server, so an AI client can ask what is filling the disk.** The [maker’s LM Studio guide](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) says no file data goes online when the model runs on your computer; the model needs tool calling and a context length of 16,384 or more.`,
+          `${factsLine('caretaky', 'en', LABELS.en)}`,
+          `Skip it if you only install signed software: the [Windows version](https://www.caretaky.com/windows) is a free beta without a signing certificate, and no source code is published. With “Let AI apps clean” on, the AI can also delete items, so leave it off until you trust the setup.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -708,8 +756,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers`,
-      description: `Eight MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.`,
+      headline: `Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers`,
+      description: `Nine MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -729,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers`, item: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers`, item: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -741,11 +789,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste lokale MCP-Server für Windows: 8 Empfehlungen für Desktop-Steuerung, Gedächtnis, Code und Container`,
-    seoTitle: `Beste MCP-Server für Windows: 8 Tipps für lokale KI`,
-    intro: `Acht Werkzeuge decken die wichtigsten Wege ab, einen KI-Client unter Windows mit Ihren Desktop-Apps, Ihrem Gedächtnis, Ihren Notizen, Ihrem Code, Ihren Meetings und Containern zu verbinden: ${reviewLink('deskdive', 'de')}, ${reviewLink('cua', 'de')}, ${reviewLink('engram', 'de')}, ${reviewLink('basic-memory', 'de')}, ${reviewLink('codanna', 'de')}, ${reviewLink('repomix', 'de')}, ${reviewLink('minutes', 'de')} und ${reviewLink('toolhive', 'de')}. Diese Liste gilt für Windows-Installationen und richtet sich deshalb nach dem Installationsweg, den Signatur- und Sicherheitshinweisen der Hersteller und den Clients, die der jeweilige Hersteller nennt; die [Liste für alle Systeme](/de/power-local-llm/best-local-mcp-servers) behandelt das ganze Feld. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag MCP-Server und Skills auf.`,
-    metaDescription: `Acht MCP-Server für Windows: DeskDive, Cua, Engram, Basic Memory, Codanna u. a. nach Installationsweg, Signaturhinweisen, Clients und Lizenz.`,
-    twitterDescription: `Welche MCP-Server passen auf Ihren Windows-PC? Acht Werkzeuge für Desktop-Steuerung, Gedächtnis, Notizen, Code, Meetings und Container, nach Installationsweg, Signaturhinweisen und den Clients, die der Hersteller nennt.`,
+    title: `Beste lokale MCP-Server für Windows: 9 Empfehlungen für Desktop-Steuerung, Gedächtnis, Code und Container`,
+    seoTitle: `Beste MCP-Server für Windows: 9 Tipps für lokale KI`,
+    intro: `Neun Werkzeuge decken die wichtigsten Wege ab, einen KI-Client unter Windows mit Ihren Desktop-Apps, Ihrem Gedächtnis, Ihren Notizen, Ihrem Code, Ihren Meetings und Containern zu verbinden: ${reviewLink('caretaky', 'de')}, ${reviewLink('deskdive', 'de')}, ${reviewLink('cua', 'de')}, ${reviewLink('engram', 'de')}, ${reviewLink('basic-memory', 'de')}, ${reviewLink('codanna', 'de')}, ${reviewLink('repomix', 'de')}, ${reviewLink('minutes', 'de')} und ${reviewLink('toolhive', 'de')}. Diese Liste gilt für Windows-Installationen und richtet sich deshalb nach dem Installationsweg, den Signatur- und Sicherheitshinweisen der Hersteller und den Clients, die der jeweilige Hersteller nennt; die [Liste für alle Systeme](/de/power-local-llm/best-local-mcp-servers) behandelt das ganze Feld. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag MCP-Server und Skills auf.`,
+    metaDescription: `Neun MCP-Server für Windows: DeskDive, Cua, Engram, Basic Memory, Codanna u. a. nach Installationsweg, Signaturhinweisen, Clients und Lizenz.`,
+    twitterDescription: `Welche MCP-Server passen auf Ihren Windows-PC? Neun Werkzeuge für Desktop-Steuerung, Gedächtnis, Notizen, Code, Meetings und Container, nach Installationsweg, Signaturhinweisen und den Clients, die der Hersteller nennt.`,
     audience: `Windows-Nutzer, die eine lokale KI-App oder einen Coding-Agenten betreiben und ihm Zugriff auf Desktop-Apps, Gedächtnis, Notizen, Code oder Meetings geben möchten`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -768,6 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Welche MCP-Server sollte ich für Windows wählen?`,
         answer: `Das hängt davon ab, was Ihr KI-Client erreichen soll und wie Sie installieren möchten. DeskDive und Cua lassen einen Agenten Windows-Apps bedienen, Engram, Basic Memory, Codanna und Repomix decken Gedächtnis, Notizen und Code ab, Minutes deckt Meetings ab, und ToolHive führt Server in Containern aus.`,
         bullets: [
+          `Speicherplatz und Systemzustand: Caretaky (kostenlose Mac-App, Pro für KI-Apps; Windows-Beta kostenlos).`,
           `Windows-Apps bedienen: DeskDive (kostenlos, MIT oder Apache-2.0, PowerShell-Skript oder Zip) oder Cua Driver (Freemium, MIT).`,
           `Gedächtnis für Coding-Agenten: Engram (kostenlos, MIT, Zip oder go install). Notizen als Markdown-Dateien: Basic Memory (Freemium, AGPL-3.0, uv).`,
           `Code: Codanna für Suche und Aufrufgraphen (kostenlos, Apache-2.0) und Repomix, um ein Repository zu bündeln (kostenlos, MIT).`,
@@ -787,7 +836,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: Ein Repository in eine Datei bündeln, installiert mit npx oder npm`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Meetings und Sprachmemos als Markdown-Dateien, mit Windows-Download`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Andere MCP-Server in Containern ausführen, mit Windows-Installer`, anchor: 'pick-toolhive' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: Speicherplatz und Systemzustand per lokalem Modell prüfen`, anchor: 'pick-caretaky' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Installationsweg, Signaturhinweis, Client und Zugriff wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-Apps für MCP-Server und Skills im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -802,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht MCP-Server sind für Windows nach Installationsweg, den Signatur- und Sicherheitshinweisen der Hersteller und den vom Hersteller genannten Clients ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun MCP-Server sind für Windows nach Installationsweg, den Signatur- und Sicherheitshinweisen der Hersteller und den vom Hersteller genannten Clients ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzen kann, und ein MCP-Server ist das Programm, das sie bereitstellt. Unter Windows kann ein solcher Server aus einem PowerShell-Skript, einer Setup-Datei, einem Zip mit einer exe, uv oder npm kommen, und Windows kann eine Firewall-Freigabe verlangen oder einen unsignierten Starter blockieren. Ein Server läuft mit den Rechten, die Sie ihm geben; entscheidend ist daher, was er erreichen kann, nicht sein Name.` },
         ],
         items: [
@@ -818,6 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Welcher Server für welche Windows-Situation`,
         content: `**Prüfen Sie, wie Sie installieren möchten und welchen KI-Client Sie nutzen, und wählen Sie dann danach, was der Client erreichen soll.** Diese Seite gilt nur für Windows; die [Liste für alle Systeme](/de/power-local-llm/best-local-mcp-servers) zeigt das ganze Feld, und jede Zeile unten nennt das Werkzeug, das Sie zuerst ausprobieren sollten.`,
         items: [
+          `**Volle Festplatte oder langsamer Rechner:** ${reviewLink('caretaky', 'de')}.`,
           `**Ein Agent, der Windows-Apps sieht und bedient:** ${reviewLink('deskdive', 'de')}, das bei riskanten Schritten um Bestätigung bittet, oder ${reviewLink('cua', 'de')}, das Win32- und UI-Automation-Apps aufführt; für das ganze Feld siehe die [Liste der Computer-Use-Agenten](/de/power-local-llm/best-local-computer-use-agents).`,
           `**Ihr eigener angemeldeter Browser:** ${reviewLink('browser-mcp', 'de')} nennt auf [seiner Website](https://browsermcp.io) Chrome oder einen anderen Chromium-Browser wie Edge oder Brave sowie Node.js 20 oder neuer, aber kein Betriebssystem, und ${reviewLink('tabpilot', 'de')} sagt auf [seiner Seite](https://buildverse.fun/tabpilot), dass die automatische Einrichtung für Windows noch nicht bereit ist; prüfen Sie beides, bevor Sie sich darauf verlassen.`,
           `**Gedächtnis, das zwischen Agenten-Sitzungen erhalten bleibt:** ${reviewLink('engram', 'de')}, installiert aus einem Zip oder mit go install. **Notizen, die der Agent als Markdown-Dateien lesen und schreiben kann:** ${reviewLink('basic-memory', 'de')}, installiert mit uv.`,
@@ -898,9 +949,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie keine Container-Laufzeit installieren möchten oder Claude Desktop Ihr Client ist, denn die Client-Tabelle führt Claude Desktop als nicht automatisch konfigurierbar. Laut Installationsanleitung kann Windows um eine Firewall-Freigabe bitten, ohne die ToolHive keine MCP-Server ausführen kann, und Fehler- und Leistungsdaten gehen standardmäßig an Sentry.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: Speicherplatz und Systemzustand per lokalem Modell prüfen`,
+        content: [
+          `**Caretaky ist ein Cleaner für Mac und Windows mit eigenem MCP-Server: Ein KI-Client kann fragen, was die Festplatte füllt.** Laut [LM-Studio-Anleitung des Herstellers](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) gehen keine Dateidaten ins Netz, wenn das Modell auf Ihrem Computer läuft; es braucht Tool-Aufrufe und mindestens 16.384 Kontextlänge.`,
+          `${factsLine('caretaky', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie nur signierte Software installieren: Die [Windows-Version](https://www.caretaky.com/windows) ist eine kostenlose Beta ohne Signaturzertifikat, der Quellcode ist nicht veröffentlicht. Ist „Let AI apps clean“ an, kann die KI auch löschen; lassen Sie den Schalter zunächst aus.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -987,8 +1047,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale MCP-Server für Windows: 8 Empfehlungen für Desktop-Steuerung, Gedächtnis, Code und Container`,
-      description: `Acht MCP-Server für Windows: DeskDive, Cua, Engram, Basic Memory, Codanna u. a. nach Installationsweg, Signaturhinweisen, Clients und Lizenz.`,
+      headline: `Beste lokale MCP-Server für Windows: 9 Empfehlungen für Desktop-Steuerung, Gedächtnis, Code und Container`,
+      description: `Neun MCP-Server für Windows: DeskDive, Cua, Engram, Basic Memory, Codanna u. a. nach Installationsweg, Signaturhinweisen, Clients und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1008,7 +1068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale MCP-Server für Windows: 8 Empfehlungen für Desktop-Steuerung, Gedächtnis, Code und Container`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale MCP-Server für Windows: 9 Empfehlungen für Desktop-Steuerung, Gedächtnis, Code und Container`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -1020,11 +1080,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs serveurs MCP locaux pour Windows : 8 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs`,
-    seoTitle: `Meilleurs serveurs MCP pour Windows : 8 choix d’IA locale`,
-    intro: `Huit outils couvrent les principales façons de relier un client d’IA sous Windows à vos apps de bureau, à une mémoire, à vos notes, à votre code, à vos réunions et à des conteneurs : ${reviewLink('deskdive', 'fr')}, ${reviewLink('cua', 'fr')}, ${reviewLink('engram', 'fr')}, ${reviewLink('basic-memory', 'fr')}, ${reviewLink('codanna', 'fr')}, ${reviewLink('repomix', 'fr')}, ${reviewLink('minutes', 'fr')} et ${reviewLink('toolhive', 'fr')}. Cette liste concerne les installations Windows et suit donc la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique ; la [liste pour tous les systèmes](/fr/power-local-llm/best-local-mcp-servers) couvre l’ensemble. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} apps Windows étiquetées serveurs MCP et skills.`,
-    metaDescription: `Huit serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.`,
-    twitterDescription: `Quels serveurs MCP choisir sous Windows ? Huit outils pour piloter le bureau, la mémoire, les notes, le code, les réunions et les conteneurs, selon l’installation, la signature et les clients que chaque éditeur indique.`,
+    title: `Meilleurs serveurs MCP locaux pour Windows : 9 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs`,
+    seoTitle: `Meilleurs serveurs MCP pour Windows : 9 choix d’IA locale`,
+    intro: `Neuf outils couvrent les principales façons de relier un client d’IA sous Windows à vos apps de bureau, à une mémoire, à vos notes, à votre code, à vos réunions et à des conteneurs : ${reviewLink('caretaky', 'fr')}, ${reviewLink('deskdive', 'fr')}, ${reviewLink('cua', 'fr')}, ${reviewLink('engram', 'fr')}, ${reviewLink('basic-memory', 'fr')}, ${reviewLink('codanna', 'fr')}, ${reviewLink('repomix', 'fr')}, ${reviewLink('minutes', 'fr')} et ${reviewLink('toolhive', 'fr')}. Cette liste concerne les installations Windows et suit donc la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique ; la [liste pour tous les systèmes](/fr/power-local-llm/best-local-mcp-servers) couvre l’ensemble. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} apps Windows étiquetées serveurs MCP et skills.`,
+    metaDescription: `Neuf serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.`,
+    twitterDescription: `Quels serveurs MCP choisir sous Windows ? Neuf outils pour piloter le bureau, la mémoire, les notes, le code, les réunions et les conteneurs, selon l’installation, la signature et les clients que chaque éditeur indique.`,
     audience: `Utilisateurs de Windows qui font tourner une app d’IA locale ou un agent de code et veulent lui donner accès à des apps de bureau, à une mémoire, à des notes, à du code ou à des réunions`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1047,6 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Quels serveurs MCP choisir pour Windows ?`,
         answer: `Cela dépend de ce que votre client d’IA doit atteindre et de la manière dont vous voulez installer. DeskDive et Cua laissent un agent piloter des apps Windows, Engram, Basic Memory, Codanna et Repomix couvrent la mémoire, les notes et le code, Minutes couvre les réunions, et ToolHive fait tourner des serveurs dans des conteneurs.`,
         bullets: [
+          `Espace disque et santé du système : Caretaky (appli Mac gratuite, Pro pour l’IA ; bêta Windows gratuite).`,
           `Piloter des apps Windows : DeskDive (gratuit, MIT ou Apache-2.0, script PowerShell ou zip) ou Cua Driver (freemium, MIT).`,
           `Mémoire pour agents de code : Engram (gratuit, MIT, zip ou go install). Notes en fichiers Markdown : Basic Memory (freemium, AGPL-3.0, uv).`,
           `Code : Codanna pour la recherche et les graphes d’appels (gratuit, Apache-2.0) et Repomix pour regrouper un dépôt (gratuit, MIT).`,
@@ -1066,7 +1127,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: Regrouper un dépôt en un seul fichier, installé avec npx ou npm`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Réunions et mémos vocaux en fichiers Markdown, avec un téléchargement Windows`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Faire tourner d’autres serveurs MCP dans des conteneurs, depuis un installateur Windows`, anchor: 'pick-toolhive' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: Vérifier disque et système avec un modèle local`, anchor: 'pick-caretaky' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon l’installation, la note de signature, le client et l’accès`, anchor: 'how-to-choose' },
       { label: `Les ${N} apps Windows de serveurs MCP et skills du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1081,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit serveurs MCP sont choisis pour Windows selon la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf serveurs MCP sont choisis pour Windows selon la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) est un standard ouvert qui permet à une app d’IA d’utiliser des outils et des données extérieurs, et un serveur MCP est le programme qui les propose. Sous Windows, un tel serveur peut venir d’un script PowerShell, d’un fichier d’installation, d’un zip contenant un exe, d’uv ou de npm, et Windows peut demander une règle de pare-feu ou bloquer un lanceur non signé. Un serveur tourne avec l’accès que vous lui donnez ; ce qu’il peut atteindre compte donc plus que son nom.` },
         ],
         items: [
@@ -1097,6 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Quel serveur pour quelle situation sous Windows`,
         content: `**Choisissez votre méthode d’installation et le client d’IA que vous utilisez, puis sélectionnez selon ce que le client doit atteindre.** Cette page ne concerne que Windows ; la [liste pour tous les systèmes](/fr/power-local-llm/best-local-mcp-servers) couvre l’ensemble, et chaque ligne ci-dessous nomme l’outil à essayer en premier.`,
         items: [
+          `**Disque plein ou ordinateur lent :** ${reviewLink('caretaky', 'fr')}.`,
           `**Un agent qui voit et pilote des apps Windows :** ${reviewLink('deskdive', 'fr')}, qui demande confirmation avant les étapes risquées, ou ${reviewLink('cua', 'fr')}, qui cite les apps Win32 et UI Automation ; pour l’ensemble, voir la [liste des agents d’usage de l’ordinateur](/fr/power-local-llm/best-local-computer-use-agents).`,
           `**Votre propre navigateur connecté :** ${reviewLink('browser-mcp', 'fr')} cite sur [son site](https://browsermcp.io) Chrome ou un autre navigateur Chromium comme Edge ou Brave et Node.js 20 ou plus récent, mais aucun système d’exploitation, et ${reviewLink('tabpilot', 'fr')} indique sur [sa page](https://buildverse.fun/tabpilot) que son installation automatique n’est pas encore prête pour Windows ; vérifiez les deux avant de vous y fier.`,
           `**Une mémoire qui dure d’une session d’agent à l’autre :** ${reviewLink('engram', 'fr')}, installé depuis un zip ou avec go install. **Des notes que l’agent lit et écrit en fichiers Markdown :** ${reviewLink('basic-memory', 'fr')}, installé avec uv.`,
@@ -1177,9 +1240,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous ne voulez pas installer de moteur de conteneurs, ou si Claude Desktop est votre client, car le tableau des clients indique que Claude Desktop n’est pas configurable automatiquement. Selon le guide d’installation, Windows peut demander d’autoriser l’accès par le pare-feu, sans quoi ToolHive ne peut pas lancer de serveurs MCP, et des données d’erreur et de performance sont envoyées à Sentry par défaut.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: Vérifier disque et système avec un modèle local`,
+        content: [
+          `**Caretaky est un nettoyeur Mac et Windows avec son propre serveur MCP : un client IA peut demander ce qui remplit le disque.** Selon le [guide LM Studio de l’éditeur](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), aucune donnée de fichier ne part en ligne quand le modèle tourne sur votre ordinateur ; il doit gérer les appels d’outils avec un contexte d’au moins 16 384.`,
+          `${factsLine('caretaky', 'fr', LABELS.fr)}`,
+          `À éviter si vous n’installez que des logiciels signés : la [version Windows](https://www.caretaky.com/windows) est une bêta gratuite sans certificat de signature, et le code source n’est pas publié. Avec « Let AI apps clean », l’IA peut aussi supprimer ; laissez-le désactivé au début.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1266,8 +1338,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs serveurs MCP locaux pour Windows : 8 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs`,
-      description: `Huit serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.`,
+      headline: `Meilleurs serveurs MCP locaux pour Windows : 9 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs`,
+      description: `Neuf serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1287,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs serveurs MCP locaux pour Windows : 8 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs serveurs MCP locaux pour Windows : 9 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -1299,11 +1371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows向けローカルMCPサーバーおすすめ8選：デスクトップ操作・記憶・コード・コンテナをつなぐ`,
-    seoTitle: `Windows向けMCPサーバーおすすめ8選：ローカルAI`,
-    intro: `WindowsのAIクライアントを、Windowsのアプリ、記憶、メモ、コード、会議、コンテナにつなぐ主な方法を、次の8つのツールでカバーしています。${reviewLink('deskdive', 'ja')}、${reviewLink('cua', 'ja')}、${reviewLink('engram', 'ja')}、${reviewLink('basic-memory', 'ja')}、${reviewLink('codanna', 'ja')}、${reviewLink('repomix', 'ja')}、${reviewLink('minutes', 'ja')}、${reviewLink('toolhive', 'ja')}です。このリストはWindowsへの導入を前提に、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントで選んでいます。全システム共通の選択肢は[全システム向けリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはMCPサーバーとスキルのタグが付いたWindows対応アプリ${N}件を掲載しています。`,
-    metaDescription: `Windows向けのMCPサーバー8つを紹介します。DeskDive、Cua、Engram、Basic Memory、Codannaなど。導入方法、署名の注意点、対応クライアント、ライセンスを比較します。`,
-    twitterDescription: `WindowsではどのMCPサーバーを選べばよいか。デスクトップ操作、記憶、メモ、コード、会議、コンテナ向けの8つを、導入方法、署名の注意点、各開発元が挙げるクライアントで紹介します。`,
+    title: `Windows向けローカルMCPサーバーおすすめ9選：デスクトップ操作・記憶・コード・コンテナをつなぐ`,
+    seoTitle: `Windows向けMCPサーバーおすすめ9選：ローカルAI`,
+    intro: `WindowsのAIクライアントを、Windowsのアプリ、記憶、メモ、コード、会議、コンテナにつなぐ主な方法を、次の9つのツールでカバーしています。${reviewLink('caretaky', 'ja')}、${reviewLink('deskdive', 'ja')}、${reviewLink('cua', 'ja')}、${reviewLink('engram', 'ja')}、${reviewLink('basic-memory', 'ja')}、${reviewLink('codanna', 'ja')}、${reviewLink('repomix', 'ja')}、${reviewLink('minutes', 'ja')}、${reviewLink('toolhive', 'ja')}です。このリストはWindowsへの導入を前提に、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントで選んでいます。全システム共通の選択肢は[全システム向けリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはMCPサーバーとスキルのタグが付いたWindows対応アプリ${N}件を掲載しています。`,
+    metaDescription: `Windows向けのMCPサーバー9つを紹介します。DeskDive、Cua、Engram、Basic Memory、Codannaなど。導入方法、署名の注意点、対応クライアント、ライセンスを比較します。`,
+    twitterDescription: `WindowsではどのMCPサーバーを選べばよいか。デスクトップ操作、記憶、メモ、コード、会議、コンテナ向けの9つを、導入方法、署名の注意点、各開発元が挙げるクライアントで紹介します。`,
     audience: `ローカルAIアプリやコーディングエージェントをWindowsで動かし、デスクトップアプリ、記憶、メモ、コード、会議へのアクセスを与えたい方`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1326,6 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `WindowsではどのMCPサーバーを選べばよいですか。`,
         answer: `AIクライアントに何へ届かせたいか、そして導入方法で決まります。DeskDiveとCuaはエージェントにWindowsアプリを操作させ、Engram、Basic Memory、Codanna、Repomixは記憶、メモ、コードを担当し、Minutesは会議を、ToolHiveはサーバーをコンテナで動かします。`,
         bullets: [
+          `ディスク容量と状態確認：Caretaky（Macアプリは無料、AI接続はPro。Windowsベータは無料）。`,
           `Windowsアプリを操作する：DeskDive（無料、MITまたはApache-2.0、PowerShellのスクリプトまたはzip）、またはCua Driver（フリーミアム、MIT）。`,
           `コーディングエージェントの記憶：Engram（無料、MIT、zipまたはgo install）。Markdownファイルのメモ：Basic Memory（フリーミアム、AGPL-3.0、uv）。`,
           `コード：検索とコールグラフはCodanna（無料、Apache-2.0）、リポジトリを1ファイルにまとめるのはRepomix（無料、MIT）。`,
@@ -1345,7 +1418,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: npxまたはnpmで導入し、リポジトリを1ファイルにまとめる`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Windows用ダウンロードがある、会議と音声メモのMarkdownファイル化`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Windows用インストーラーから、ほかのMCPサーバーをコンテナで動かす`, anchor: 'pick-toolhive' },
-      { label: `8つの推奨ツールの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: ローカルモデルでディスクと状態を確認`, anchor: 'pick-caretaky' },
+      { label: `9つの推奨ツールの比較`, anchor: 'picks-table' },
       { label: `導入方法、署名の注意点、クライアント、アクセス範囲で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows対応のMCPサーバー・スキル系アプリ全${N}件`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1360,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windowsに合わせて、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントでMCPサーバー8つを選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録によります。` },
+          { type: 'one-sentence', text: `Windowsに合わせて、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントでMCPサーバー9つを選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録によります。` },
           { type: 'plain-terms', text: `MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。Windowsでは、このようなサーバーをPowerShellのスクリプト、インストーラー、exeを含むzip、uv、npmから入れることがあり、Windowsはファイアウォールの規則を求めたり、署名のないランチャーをブロックしたりすることがあります。サーバーは与えたアクセス権で動くため、名前よりも何に届くかが重要です。` },
         ],
         items: [
@@ -1376,6 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Windowsの状況別に選ぶサーバー`,
         content: `**導入方法と使っているAIクライアントを確認し、そのクライアントが何に届く必要があるかで選んでください。** このページはWindows専用です。全体像は[全システム向けリスト](/ja/power-local-llm/best-local-mcp-servers)にあり、以下の各行で最初に試すツールを挙げています。`,
         items: [
+          `**ディスクがいっぱい、動作が重い：**${reviewLink('caretaky', 'ja')}。`,
           `**エージェントにWindowsアプリを見て操作させる：**${reviewLink('deskdive', 'ja')}（危険な操作では確認を求めます）、または${reviewLink('cua', 'ja')}（Win32とUI Automationを挙げています）。全体像は[コンピューター操作エージェントのリスト](/ja/power-local-llm/best-local-computer-use-agents)をご覧ください。`,
           `**自分のブラウザーをつなぐ：**${reviewLink('browser-mcp', 'ja')}は[サイト](https://browsermcp.io)でChrome、またはEdgeやBraveなどのChromium系ブラウザーとNode.js 20以降を挙げていますが、OSは示していません。${reviewLink('tabpilot', 'ja')}は[ページ](https://buildverse.fun/tabpilot)で、自動セットアップはWindowsではまだ準備できていないと述べています。頼る前に両方を確認してください。`,
           `**エージェントのセッションをまたぐ記憶：**${reviewLink('engram', 'ja')}（zipまたはgo installで導入）。**エージェントがMarkdownファイルとして読み書きするメモ：**${reviewLink('basic-memory', 'ja')}（uvで導入）。`,
@@ -1456,9 +1531,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `コンテナ環境を入れたくない方や、Claude Desktopを使う方には向きません。クライアント対応表では、Claude Desktopは自動設定できないとされています。導入ガイドによると、Windowsがファイアウォールでのアクセス許可を求めることがあり、許可しないとToolHiveはMCPサーバーを実行できません。また、エラーとパフォーマンスのデータが既定でSentryに送られます。`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: ローカルモデルでディスクと状態を確認`,
+        content: [
+          `**CaretakyはMCPサーバーを内蔵したMac・Windows向けクリーナーで、AIクライアントがディスクを何が圧迫しているかを尋ねられます。**[開発元のLM Studioガイド](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)によると、モデルが手元で動けばファイル情報はネットに送られません。ツール呼び出しへの対応と16,384以上のコンテキスト長が必要です。`,
+          `${factsLine('caretaky', 'ja', LABELS.ja)}`,
+          `署名済みソフトだけを入れたい方には向きません。[Windows版](https://www.caretaky.com/windows)は署名のない無料ベータで、ソースコードは非公開です。「Let AI apps clean」をオンにするとAIは削除もできるため、最初はオフにしてください。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨ツールの比較`,
+        title: `9つの推奨ツールの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1534,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[ローカルAIアプリディレクトリ](/ja/directory)：すべてのローカルAIアプリをカテゴリで絞り込んで探せます。`,
           `[ローカルのコーディングアシスタント・エージェント・ワークフローツール比較](/ja/power-local-llm/local-llm-code-development-compared)：コーディングアシスタント、エージェントフレームワーク、ワークフローツールを比べるガイドで、MCPサーバーがつながる先を扱います。`,
-          `[ローカルAI向けMCPサーバーとスキルおすすめ8選](/ja/power-local-llm/best-local-mcp-servers)：すべてのシステムを対象にした親リスト。`,
+          `[ローカルAI向けMCPサーバーとスキルおすすめ9選](/ja/power-local-llm/best-local-mcp-servers)：すべてのシステムを対象にした親リスト。`,
           `[Mac向けローカルMCPサーバー](/ja/power-local-llm/best-local-mcp-servers-for-mac)、[Linux向け](/ja/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン](/ja/power-local-llm/best-local-mcp-servers-offline)：ほかのシステム向けと、インターネットなしで使う場合の姉妹リスト。`,
           `[ローカルAIエージェント](/ja/power-local-llm/best-local-ai-agents)、[ローカルのコンピューター操作エージェント](/ja/power-local-llm/best-local-computer-use-agents)、[ローカルのターミナル向けコーディングエージェント](/ja/power-local-llm/best-local-terminal-coding-agents)、[ローカルAIコードアシスタント](/ja/power-local-llm/best-local-ai-code-assistants)：これらのサーバーを使うツールの隣接リスト。`,
           `[OllamaとMCPのセットアップ：ローカルモデルをファイル・データベース・APIにつなぐ](/ja/power-local-llm/local-ai-agents-with-mcp)：MCPでローカルモデルをつなぐセットアップガイド。`,
@@ -1545,8 +1629,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルMCPサーバーおすすめ8選：デスクトップ操作・記憶・コード・コンテナをつなぐ`,
-      description: `Windows向けのMCPサーバー8つを紹介します。DeskDive、Cua、Engram、Basic Memory、Codannaなど。導入方法、署名の注意点、対応クライアント、ライセンスを比較します。`,
+      headline: `Windows向けローカルMCPサーバーおすすめ9選：デスクトップ操作・記憶・コード・コンテナをつなぐ`,
+      description: `Windows向けのMCPサーバー9つを紹介します。DeskDive、Cua、Engram、Basic Memory、Codannaなど。導入方法、署名の注意点、対応クライアント、ライセンスを比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1566,7 +1650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルMCPサーバーおすすめ8選：デスクトップ操作・記憶・コード・コンテナをつなぐ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルMCPサーバーおすすめ9選：デスクトップ操作・記憶・コード・コンテナをつなぐ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -1578,11 +1662,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows 本地 MCP 服务器推荐：8 款适合桌面操作、记忆、代码和容器的选择`,
-    seoTitle: `Windows 最佳 MCP 服务器：8 款本地 AI 工具推荐`,
-    intro: `下面 8 款工具覆盖了把 Windows 上的 AI 客户端连接到 Windows 应用、记忆、笔记、代码、会议和容器的主要方式：${reviewLink('deskdive', 'zh')}、${reviewLink('cua', 'zh')}、${reviewLink('engram', 'zh')}、${reviewLink('basic-memory', 'zh')}、${reviewLink('codanna', 'zh')}、${reviewLink('repomix', 'zh')}、${reviewLink('minutes', 'zh')} 和 ${reviewLink('toolhive', 'zh')}。本列表只针对 Windows 安装，所以按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/zh/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Windows 的全部 ${N} 款应用。`,
-    metaDescription: `为 Windows 精选 8 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。`,
-    twitterDescription: `Windows 上该选哪些 MCP 服务器？8 款分别适合桌面操作、记忆、笔记、代码、会议和容器，按安装方式、签名说明和各开发者列出的客户端挑选。`,
+    title: `Windows 本地 MCP 服务器推荐：9 款适合桌面操作、记忆、代码和容器的选择`,
+    seoTitle: `Windows 最佳 MCP 服务器：9 款本地 AI 工具推荐`,
+    intro: `下面 9 款工具覆盖了把 Windows 上的 AI 客户端连接到 Windows 应用、记忆、笔记、代码、会议和容器的主要方式：${reviewLink('caretaky', 'zh')}、${reviewLink('deskdive', 'zh')}、${reviewLink('cua', 'zh')}、${reviewLink('engram', 'zh')}、${reviewLink('basic-memory', 'zh')}、${reviewLink('codanna', 'zh')}、${reviewLink('repomix', 'zh')}、${reviewLink('minutes', 'zh')} 和 ${reviewLink('toolhive', 'zh')}。本列表只针对 Windows 安装，所以按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/zh/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Windows 的全部 ${N} 款应用。`,
+    metaDescription: `为 Windows 精选 9 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。`,
+    twitterDescription: `Windows 上该选哪些 MCP 服务器？9 款分别适合桌面操作、记忆、笔记、代码、会议和容器，按安装方式、签名说明和各开发者列出的客户端挑选。`,
     audience: `在 Windows 上运行本地 AI 应用或编程智能体，并希望让它访问桌面应用、记忆、笔记、代码或会议的用户`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1605,6 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Windows 上该选哪些 MCP 服务器？`,
         answer: `取决于你的 AI 客户端需要访问什么，以及你想怎么安装。DeskDive 和 Cua 让智能体操作 Windows 应用，Engram、Basic Memory、Codanna 和 Repomix 分别负责记忆、笔记和代码，Minutes 负责会议，ToolHive 则在容器中运行服务器。`,
         bullets: [
+          `磁盘空间与系统状况：Caretaky（Mac 应用免费，连接 AI 需 Pro；Windows 测试版免费）。`,
           `操作 Windows 应用：DeskDive（免费，MIT 或 Apache-2.0，PowerShell 脚本或 zip），或 Cua Driver（免费增值，MIT）。`,
           `编程智能体的记忆：Engram（免费，MIT，zip 或 go install）。Markdown 文件笔记：Basic Memory（免费增值，AGPL-3.0，uv）。`,
           `代码：搜索和调用图用 Codanna（免费，Apache-2.0），把代码仓库打包成一个文件用 Repomix（免费，MIT）。`,
@@ -1624,7 +1709,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: 把代码仓库打包成一个文件，用 npx 或 npm 安装`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: 把会议和语音备忘存成 Markdown 文件，提供 Windows 下载`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: 通过 Windows 安装程序，在容器中运行其他 MCP 服务器`, anchor: 'pick-toolhive' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: 用本地模型检查磁盘和系统状况`, anchor: 'pick-caretaky' },
+      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按安装方式、签名说明、客户端和访问范围来选`, anchor: 'how-to-choose' },
       { label: `目录中支持 Windows 的全部 ${N} 款 MCP 服务器与技能应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1639,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `这 8 款 MCP 服务器按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `这 9 款 MCP 服务器按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。` },
           { type: 'plain-terms', text: `MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。在 Windows 上，这类服务器可能来自 PowerShell 脚本、安装程序、带 exe 的 zip、uv 或 npm，Windows 可能要求添加防火墙规则，或阻止未签名的启动器。服务器按你给它的权限运行，所以它能访问什么，比名字更重要。` },
         ],
         items: [
@@ -1655,6 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `按 Windows 上的具体情况选服务器`,
         content: `**先确认安装方式和你使用的 AI 客户端，再按客户端需要访问的内容来选。** 本页只讨论 Windows；覆盖更多情况的选择见[全系统列表](/zh/power-local-llm/best-local-mcp-servers)，下面每一行都给出建议先试的工具。`,
         items: [
+          `**磁盘已满或电脑变慢：**${reviewLink('caretaky', 'zh')}。`,
           `**让智能体看见并操作 Windows 应用：**${reviewLink('deskdive', 'zh')}（遇到有风险的步骤会要求确认），或 ${reviewLink('cua', 'zh')}（列出 Win32 和 UI Automation）；整体选择见[电脑操作智能体列表](/zh/power-local-llm/best-local-computer-use-agents)。`,
           `**连接你自己的浏览器：**${reviewLink('browser-mcp', 'zh')} 在[其网站](https://browsermcp.io)上列出 Chrome 或 Edge、Brave 等 Chromium 浏览器，以及 Node.js 20 或更高版本，但没有列出操作系统；${reviewLink('tabpilot', 'zh')} 在[其页面](https://buildverse.fun/tabpilot)上说，自动安装在 Windows 上尚未就绪。依赖它们之前请先核实。`,
           `**在智能体的多个会话之间保留记忆：**${reviewLink('engram', 'zh')}（用 zip 或 go install 安装）。**让智能体以 Markdown 文件读写的笔记：**${reviewLink('basic-memory', 'zh')}（用 uv 安装）。`,
@@ -1735,9 +1822,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你不想安装容器运行环境，或你的客户端是 Claude Desktop，就不适合：客户端对照表说明，Claude Desktop 无法自动配置。安装指南说明，Windows 可能会要求允许防火墙访问，否则 ToolHive 无法运行 MCP 服务器；错误和性能数据默认会发送给 Sentry。`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: 用本地模型检查磁盘和系统状况`,
+        content: [
+          `**Caretaky 是内置 MCP 服务器的 Mac 与 Windows 清理工具，AI 客户端可以询问磁盘被什么占满。** 据[开发者的 LM Studio 指南](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)，模型在本机运行时不会上传文件信息；模型需支持工具调用，上下文长度不低于 16,384。`,
+          `${factsLine('caretaky', 'zh', LABELS.zh)}`,
+          `如果只安装已签名软件，可以跳过：[Windows 版](https://www.caretaky.com/windows)是没有签名证书的免费测试版，源代码未公开。开启“Let AI apps clean”后 AI 也能删除文件，起初请保持关闭。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `9 款推荐应用对比`,
         content: `横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1824,8 +1920,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 MCP 服务器推荐：8 款适合桌面操作、记忆、代码和容器的选择`,
-      description: `为 Windows 精选 8 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。`,
+      headline: `Windows 本地 MCP 服务器推荐：9 款适合桌面操作、记忆、代码和容器的选择`,
+      description: `为 Windows 精选 9 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1845,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 MCP 服务器推荐：8 款适合桌面操作、记忆、代码和容器的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 MCP 服务器推荐：9 款适合桌面操作、记忆、代码和容器的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -1857,11 +1953,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores servidores MCP locales para Windows: 8 opciones para controlar el escritorio, memoria, código y contenedores`,
-    seoTitle: `Mejores servidores MCP para Windows: 8 de IA local`,
-    intro: `Ocho herramientas cubren las principales formas de conectar un cliente de IA en Windows con tus apps de escritorio, una memoria, tus notas, tu código, tus reuniones y contenedores: ${reviewLink('deskdive', 'es')}, ${reviewLink('cua', 'es')}, ${reviewLink('engram', 'es')}, ${reviewLink('basic-memory', 'es')}, ${reviewLink('codanna', 'es')}, ${reviewLink('repomix', 'es')}, ${reviewLink('minutes', 'es')} y ${reviewLink('toolhive', 'es')}. Esta lista es para instalaciones en Windows, así que sigue la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica; la [lista para todos los sistemas](/es/power-local-llm/best-local-mcp-servers) cubre el resto. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps de Windows etiquetadas como servidores MCP y skills.`,
-    metaDescription: `Ocho servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna y más, según la instalación, la firma, los clientes y la licencia.`,
-    twitterDescription: `¿Qué servidores MCP elegir en Windows? Ocho herramientas para controlar el escritorio, memoria, notas, código, reuniones y contenedores, según la instalación, la firma y los clientes que indica cada desarrollador.`,
+    title: `Mejores servidores MCP locales para Windows: 9 opciones para controlar el escritorio, memoria, código y contenedores`,
+    seoTitle: `Mejores servidores MCP para Windows: 9 de IA local`,
+    intro: `Nueve herramientas cubren las principales formas de conectar un cliente de IA en Windows con tus apps de escritorio, una memoria, tus notas, tu código, tus reuniones y contenedores: ${reviewLink('caretaky', 'es')}, ${reviewLink('deskdive', 'es')}, ${reviewLink('cua', 'es')}, ${reviewLink('engram', 'es')}, ${reviewLink('basic-memory', 'es')}, ${reviewLink('codanna', 'es')}, ${reviewLink('repomix', 'es')}, ${reviewLink('minutes', 'es')} y ${reviewLink('toolhive', 'es')}. Esta lista es para instalaciones en Windows, así que sigue la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica; la [lista para todos los sistemas](/es/power-local-llm/best-local-mcp-servers) cubre el resto. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps de Windows etiquetadas como servidores MCP y skills.`,
+    metaDescription: `Nueve servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna y más, según la instalación, la firma, los clientes y la licencia.`,
+    twitterDescription: `¿Qué servidores MCP elegir en Windows? Nueve herramientas para controlar el escritorio, memoria, notas, código, reuniones y contenedores, según la instalación, la firma y los clientes que indica cada desarrollador.`,
     audience: `Usuarios de Windows que ejecutan una app de IA local o un agente de código y quieren darle acceso a apps de escritorio, a una memoria, a notas, a código o a reuniones`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1884,6 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `¿Qué servidores MCP elegir para Windows?`,
         answer: `Depende de a qué debe llegar tu cliente de IA y de cómo quieras instalar. DeskDive y Cua dejan que un agente maneje apps de Windows, Engram, Basic Memory, Codanna y Repomix cubren memoria, notas y código, Minutes cubre reuniones y ToolHive ejecuta servidores en contenedores.`,
         bullets: [
+          `Espacio en disco y salud del sistema: Caretaky (app Mac gratis, Pro para IA; beta de Windows gratis).`,
           `Manejar apps de Windows: DeskDive (gratis, MIT o Apache-2.0, script de PowerShell o zip) o Cua Driver (freemium, MIT).`,
           `Memoria para agentes de código: Engram (gratis, MIT, zip o go install). Notas en archivos Markdown: Basic Memory (freemium, AGPL-3.0, uv).`,
           `Código: Codanna para búsqueda y grafos de llamadas (gratis, Apache-2.0) y Repomix para empaquetar un repositorio (gratis, MIT).`,
@@ -1903,7 +2000,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: Empaquetar un repositorio en un solo archivo, instalado con npx o npm`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Reuniones y notas de voz como archivos Markdown, con descarga para Windows`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Ejecutar otros servidores MCP en contenedores, desde un instalador de Windows`, anchor: 'pick-toolhive' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: Revisar disco y sistema con un modelo local`, anchor: 'pick-caretaky' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elegir por instalación, nota de firma, cliente y acceso`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de servidores MCP y skills para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1918,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Se eligen ocho servidores MCP para Windows según la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica, con el precio, las plataformas y la licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Se eligen nueve servidores MCP para Windows según la vía de instalación, las notas de firma y seguridad de los desarrolladores y los clientes que cada uno indica, con el precio, las plataformas y la licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) es un estándar abierto que permite a una app de IA usar herramientas y datos externos, y un servidor MCP es el programa que los ofrece. En Windows, un servidor así puede venir de un script de PowerShell, un instalador, un zip con un exe, uv o npm, y Windows puede pedir una regla de firewall o bloquear un lanzador sin firmar. Un servidor funciona con el acceso que le das, así que importa más a qué puede llegar que cómo se llama.` },
         ],
         items: [
@@ -1934,6 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Qué servidor elegir para cada situación en Windows`,
         content: `**Elige tu vía de instalación y el cliente de IA que usas, y luego selecciona según a qué debe llegar el cliente.** Esta página es solo para Windows; la [lista para todos los sistemas](/es/power-local-llm/best-local-mcp-servers) cubre el resto, y cada línea de abajo nombra la herramienta que conviene probar primero.`,
         items: [
+          `**Disco lleno o equipo lento:** ${reviewLink('caretaky', 'es')}.`,
           `**Un agente que ve y maneja apps de Windows:** ${reviewLink('deskdive', 'es')}, que pide confirmación en los pasos de riesgo, o ${reviewLink('cua', 'es')}, que cita apps Win32 y UI Automation; para el conjunto, consulta la [lista de agentes de uso del ordenador](/es/power-local-llm/best-local-computer-use-agents).`,
           `**Tu propio navegador conectado:** ${reviewLink('browser-mcp', 'es')} cita en [su sitio](https://browsermcp.io) Chrome u otro navegador Chromium como Edge o Brave y Node.js 20 o posterior, pero ningún sistema operativo, y ${reviewLink('tabpilot', 'es')} dice en [su página](https://buildverse.fun/tabpilot) que su instalación automática aún no está lista para Windows; comprueba ambos antes de confiar en ellos.`,
           `**Una memoria que dura de una sesión de agente a otra:** ${reviewLink('engram', 'es')}, instalado desde un zip o con go install. **Notas que el agente lee y escribe como archivos Markdown:** ${reviewLink('basic-memory', 'es')}, instalado con uv.`,
@@ -2014,9 +2113,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si no quieres instalar un motor de contenedores, o si Claude Desktop es tu cliente, porque la tabla de clientes indica que Claude Desktop no se puede configurar automáticamente. Según la guía de instalación, Windows puede pedir permitir el acceso por el firewall, sin lo cual ToolHive no puede ejecutar servidores MCP, y los datos de errores y rendimiento se envían a Sentry por defecto.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: Revisar disco y sistema con un modelo local`,
+        content: [
+          `**Caretaky es un limpiador para Mac y Windows con su propio servidor MCP: un cliente de IA puede preguntar qué llena el disco.** Según la [guía de LM Studio del desarrollador](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), ningún dato de tus archivos sale a internet si el modelo se ejecuta en tu equipo; debe admitir llamadas a herramientas y un contexto de 16.384 o más.`,
+          `${factsLine('caretaky', 'es', LABELS.es)}`,
+          `Descártalo si solo instalas software firmado: la [versión para Windows](https://www.caretaky.com/windows) es una beta gratuita sin certificado de firma, y el código no está publicado. Con «Let AI apps clean» la IA también puede borrar; déjalo desactivado al principio.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2103,8 +2211,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores servidores MCP locales para Windows: 8 opciones para controlar el escritorio, memoria, código y contenedores`,
-      description: `Ocho servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna y más, según la instalación, la firma, los clientes y la licencia.`,
+      headline: `Mejores servidores MCP locales para Windows: 9 opciones para controlar el escritorio, memoria, código y contenedores`,
+      description: `Nueve servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna y más, según la instalación, la firma, los clientes y la licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2124,7 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores servidores MCP locales para Windows: 8 opciones para controlar el escritorio, memoria, código y contenedores`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores servidores MCP locales para Windows: 9 opciones para controlar el escritorio, memoria, código y contenedores`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -2136,11 +2244,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores servidores MCP locais para Windows: 8 opções para controlar a área de trabalho, memória, código e contêineres`,
-    seoTitle: `Melhores servidores MCP para Windows: 8 de IA local`,
-    intro: `Oito ferramentas cobrem as principais formas de conectar um cliente de IA no Windows aos seus apps de desktop, a uma memória, às suas notas, ao seu código, às suas reuniões e a contêineres: ${reviewLink('deskdive', 'pt')}, ${reviewLink('cua', 'pt')}, ${reviewLink('engram', 'pt')}, ${reviewLink('basic-memory', 'pt')}, ${reviewLink('codanna', 'pt')}, ${reviewLink('repomix', 'pt')}, ${reviewLink('minutes', 'pt')} e ${reviewLink('toolhive', 'pt')}. Esta lista é para instalações no Windows, então segue a via de instalação, as notas de assinatura e segurança dos desenvolvedores e os clientes que cada um indica; a [lista para todos os sistemas](/pt/power-local-llm/best-local-mcp-servers) cobre o restante. O preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps de Windows marcados como servidores MCP e skills.`,
-    metaDescription: `Oito servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna e mais, por via de instalação, assinatura, clientes e licença.`,
-    twitterDescription: `Quais servidores MCP escolher no Windows? Oito ferramentas para controlar a área de trabalho, memória, notas, código, reuniões e contêineres, conforme a instalação, a assinatura e os clientes que cada desenvolvedor indica.`,
+    title: `Melhores servidores MCP locais para Windows: 9 opções para controlar a área de trabalho, memória, código e contêineres`,
+    seoTitle: `Melhores servidores MCP para Windows: 9 de IA local`,
+    intro: `Nove ferramentas cobrem as principais formas de conectar um cliente de IA no Windows aos seus apps de desktop, a uma memória, às suas notas, ao seu código, às suas reuniões e a contêineres: ${reviewLink('caretaky', 'pt')}, ${reviewLink('deskdive', 'pt')}, ${reviewLink('cua', 'pt')}, ${reviewLink('engram', 'pt')}, ${reviewLink('basic-memory', 'pt')}, ${reviewLink('codanna', 'pt')}, ${reviewLink('repomix', 'pt')}, ${reviewLink('minutes', 'pt')} e ${reviewLink('toolhive', 'pt')}. Esta lista é para instalações no Windows, então segue a via de instalação, as notas de assinatura e segurança dos desenvolvedores e os clientes que cada um indica; a [lista para todos os sistemas](/pt/power-local-llm/best-local-mcp-servers) cobre o restante. O preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps de Windows marcados como servidores MCP e skills.`,
+    metaDescription: `Nove servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna e mais, por via de instalação, assinatura, clientes e licença.`,
+    twitterDescription: `Quais servidores MCP escolher no Windows? Nove ferramentas para controlar a área de trabalho, memória, notas, código, reuniões e contêineres, conforme a instalação, a assinatura e os clientes que cada desenvolvedor indica.`,
     audience: `Usuários de Windows que rodam um app de IA local ou um agente de código e querem dar a ele acesso a apps de desktop, a uma memória, a notas, a código ou a reuniões`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2163,6 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Quais servidores MCP escolher para o Windows?`,
         answer: `Depende do que o seu cliente de IA precisa alcançar e de como você quer instalar. DeskDive e Cua deixam um agente operar apps do Windows, Engram, Basic Memory, Codanna e Repomix cobrem memória, notas e código, Minutes cobre reuniões e ToolHive roda servidores em contêineres.`,
         bullets: [
+          `Espaço em disco e saúde do sistema: Caretaky (app Mac grátis, Pro para IA; beta do Windows grátis).`,
           `Operar apps do Windows: DeskDive (grátis, MIT ou Apache-2.0, script do PowerShell ou zip) ou Cua Driver (freemium, MIT).`,
           `Memória para agentes de código: Engram (grátis, MIT, zip ou go install). Notas em arquivos Markdown: Basic Memory (freemium, AGPL-3.0, uv).`,
           `Código: Codanna para busca e grafos de chamadas (grátis, Apache-2.0) e Repomix para empacotar um repositório (grátis, MIT).`,
@@ -2182,7 +2291,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: Empacotar um repositório em um único arquivo, instalado com npx ou npm`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Reuniões e memorandos de voz como arquivos Markdown, com download para Windows`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Rodar outros servidores MCP em contêineres, a partir de um instalador do Windows`, anchor: 'pick-toolhive' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: Checar disco e sistema com um modelo local`, anchor: 'pick-caretaky' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolher por instalação, nota de assinatura, cliente e acesso`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de servidores MCP e skills para Windows no diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2197,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito servidores MCP são escolhidos para o Windows pela via de instalação, pelas notas de assinatura e segurança dos desenvolvedores e pelos clientes que cada um indica, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove servidores MCP são escolhidos para o Windows pela via de instalação, pelas notas de assinatura e segurança dos desenvolvedores e pelos clientes que cada um indica, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) é um padrão aberto que permite a um app de IA usar ferramentas e dados externos, e um servidor MCP é o programa que os oferece. No Windows, um servidor assim pode vir de um script do PowerShell, de um instalador, de um zip com um exe, do uv ou do npm, e o Windows pode pedir uma regra de firewall ou bloquear um inicializador sem assinatura. Um servidor roda com o acesso que você dá a ele, então importa mais o que ele consegue alcançar do que o nome.` },
         ],
         items: [
@@ -2213,6 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Qual servidor para cada situação no Windows`,
         content: `**Escolha a sua via de instalação e o cliente de IA que você usa, e depois selecione conforme o que o cliente precisa alcançar.** Esta página é só para Windows; a [lista para todos os sistemas](/pt/power-local-llm/best-local-mcp-servers) cobre o restante, e cada linha abaixo nomeia a ferramenta para testar primeiro.`,
         items: [
+          `**Disco cheio ou computador lento:** ${reviewLink('caretaky', 'pt')}.`,
           `**Um agente que vê e opera apps do Windows:** ${reviewLink('deskdive', 'pt')}, que pede confirmação nos passos de risco, ou ${reviewLink('cua', 'pt')}, que cita apps Win32 e UI Automation; para o conjunto, veja a [lista de agentes de uso do computador](/pt/power-local-llm/best-local-computer-use-agents).`,
           `**O seu próprio navegador conectado:** ${reviewLink('browser-mcp', 'pt')} cita no [seu site](https://browsermcp.io) o Chrome ou outro navegador Chromium como Edge ou Brave e o Node.js 20 ou posterior, mas nenhum sistema operacional, e ${reviewLink('tabpilot', 'pt')} diz na [sua página](https://buildverse.fun/tabpilot) que a instalação automática ainda não está pronta para o Windows; confira os dois antes de confiar neles.`,
           `**Uma memória que dura de uma sessão de agente para outra:** ${reviewLink('engram', 'pt')}, instalado de um zip ou com go install. **Notas que o agente lê e escreve como arquivos Markdown:** ${reviewLink('basic-memory', 'pt')}, instalado com uv.`,
@@ -2293,9 +2404,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descarte-o se você não quer instalar um mecanismo de contêineres, ou se o Claude Desktop é o seu cliente, porque a tabela de clientes indica que o Claude Desktop não pode ser configurado automaticamente. Segundo o guia de instalação, o Windows pode pedir para permitir o acesso pelo firewall, sem o qual o ToolHive não consegue rodar servidores MCP, e dados de erros e desempenho são enviados ao Sentry por padrão.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: Checar disco e sistema com um modelo local`,
+        content: [
+          `**O Caretaky é um limpador para Mac e Windows com servidor MCP próprio: um cliente de IA pode perguntar o que enche o disco.** Segundo o [guia de LM Studio do desenvolvedor](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), nenhum dado de arquivos vai para a internet quando o modelo roda no seu computador; ele precisa suportar chamadas de ferramentas e contexto de 16.384 ou mais.`,
+          `${factsLine('caretaky', 'pt', LABELS.pt)}`,
+          `Não é para você se só instala software assinado: a [versão para Windows](https://www.caretaky.com/windows) é um beta grátis sem certificado de assinatura, e o código não é publicado. Com “Let AI apps clean”, a IA também pode apagar; deixe desligado no começo.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2382,8 +2502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores servidores MCP locais para Windows: 8 opções para controlar a área de trabalho, memória, código e contêineres`,
-      description: `Oito servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna e mais, por via de instalação, assinatura, clientes e licença.`,
+      headline: `Melhores servidores MCP locais para Windows: 9 opções para controlar a área de trabalho, memória, código e contêineres`,
+      description: `Nove servidores MCP para Windows: DeskDive, Cua, Engram, Basic Memory, Codanna e mais, por via de instalação, assinatura, clientes e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2403,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores servidores MCP locais para Windows: 8 opções para controlar a área de trabalho, memória, código e contêineres`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores servidores MCP locais para Windows: 9 opções para controlar a área de trabalho, memória, código e contêineres`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -2415,11 +2535,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل خوادم MCP المحلية لنظام Windows: 8 خيارات للتحكم بسطح المكتب والذاكرة والشيفرة والحاويات`,
-    seoTitle: `أفضل خوادم MCP لنظام Windows: 8 للذكاء الاصطناعي`,
-    intro: `تغطي ثماني أدوات الطرق الرئيسية لربط عميل ذكاء اصطناعي على Windows بتطبيقات سطح المكتب وبالذاكرة وبملاحظاتك وبشيفرتك وباجتماعاتك وبالحاويات: ${reviewLink('deskdive', 'ar')} و${reviewLink('cua', 'ar')} و${reviewLink('engram', 'ar')} و${reviewLink('basic-memory', 'ar')} و${reviewLink('codanna', 'ar')} و${reviewLink('repomix', 'ar')} و${reviewLink('minutes', 'ar')} و${reviewLink('toolhive', 'ar')}. هذه القائمة لتثبيتات Windows، لذلك تعتمد على طريقة التثبيت وملاحظات التوقيع والأمان التي يذكرها المطوّرون والعملاء الذين يذكرهم كل مطوّر؛ أما [القائمة لجميع الأنظمة](/ar/power-local-llm/best-local-mcp-servers) فتغطي المشهد الأوسع. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول في النهاية جميع تطبيقات Windows البالغ عددها ${N} الموسومة بخوادم MCP والمهارات.`,
-    metaDescription: `ثمانية خوادم MCP لنظام Windows: DeskDive وCua وEngram وBasic Memory وCodanna وغيرها، حسب طريقة التثبيت والتوقيع والعملاء المذكورين والرخصة.`,
-    twitterDescription: `أي خوادم MCP تختار على Windows؟ ثماني أدوات للتحكم بسطح المكتب والذاكرة والملاحظات والشيفرة والاجتماعات والحاويات، حسب طريقة التثبيت وملاحظات التوقيع والعملاء الذين يذكرهم كل مطوّر.`,
+    title: `أفضل خوادم MCP المحلية لنظام Windows: 9 خيارات للتحكم بسطح المكتب والذاكرة والشيفرة والحاويات`,
+    seoTitle: `أفضل خوادم MCP لنظام Windows: 9 للذكاء الاصطناعي`,
+    intro: `تغطي تسع أدوات الطرق الرئيسية لربط عميل ذكاء اصطناعي على Windows بتطبيقات سطح المكتب وبالذاكرة وبملاحظاتك وبشيفرتك وباجتماعاتك وبالحاويات: ${reviewLink('caretaky', 'ar')} و${reviewLink('deskdive', 'ar')} و${reviewLink('cua', 'ar')} و${reviewLink('engram', 'ar')} و${reviewLink('basic-memory', 'ar')} و${reviewLink('codanna', 'ar')} و${reviewLink('repomix', 'ar')} و${reviewLink('minutes', 'ar')} و${reviewLink('toolhive', 'ar')}. هذه القائمة لتثبيتات Windows، لذلك تعتمد على طريقة التثبيت وملاحظات التوقيع والأمان التي يذكرها المطوّرون والعملاء الذين يذكرهم كل مطوّر؛ أما [القائمة لجميع الأنظمة](/ar/power-local-llm/best-local-mcp-servers) فتغطي المشهد الأوسع. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول في النهاية جميع تطبيقات Windows البالغ عددها ${N} الموسومة بخوادم MCP والمهارات.`,
+    metaDescription: `تسعة خوادم MCP لنظام Windows: DeskDive وCua وEngram وBasic Memory وCodanna وغيرها، حسب طريقة التثبيت والتوقيع والعملاء المذكورين والرخصة.`,
+    twitterDescription: `أي خوادم MCP تختار على Windows؟ تسع أدوات للتحكم بسطح المكتب والذاكرة والملاحظات والشيفرة والاجتماعات والحاويات، حسب طريقة التثبيت وملاحظات التوقيع والعملاء الذين يذكرهم كل مطوّر.`,
     audience: `مستخدمو Windows الذين يشغّلون تطبيق ذكاء اصطناعي محليًا أو وكيل برمجة ويريدون منحه وصولًا إلى تطبيقات سطح المكتب أو الذاكرة أو الملاحظات أو الشيفرة أو الاجتماعات`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2442,6 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `أي خوادم MCP أختار لنظام Windows؟`,
         answer: `يعتمد ذلك على ما يجب أن يصل إليه عميل الذكاء الاصطناعي لديك وعلى طريقة التثبيت التي تريدها. يتيح DeskDive وCua لوكيل تشغيل تطبيقات Windows، وتغطي Engram وBasic Memory وCodanna وRepomix الذاكرة والملاحظات والشيفرة، ويغطي Minutes الاجتماعات، ويشغّل ToolHive الخوادم داخل حاويات.`,
         bullets: [
+          `مساحة القرص وحالة النظام: Caretaky (تطبيق Mac مجاني وPro لربط الذكاء الاصطناعي؛ Windows تجريبي مجاني).`,
           `تشغيل تطبيقات Windows: DeskDive (مجاني، MIT أو Apache-2.0، سكربت PowerShell أو ملف zip) أو Cua Driver (فريميوم، MIT).`,
           `ذاكرة لوكلاء البرمجة: Engram (مجاني، MIT، ملف zip أو go install). ملاحظات بملفات Markdown: Basic Memory (فريميوم، AGPL-3.0، uv).`,
           `الشيفرة: Codanna للبحث ورسوم الاستدعاء (مجاني، Apache-2.0) وRepomix لتجميع مستودع في ملف واحد (مجاني، MIT).`,
@@ -2461,7 +2582,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: تجميع مستودع في ملف واحد، يُثبَّت بـ npx أو npm`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: اجتماعات ومذكرات صوتية بملفات Markdown، مع تنزيل لنظام Windows`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: تشغيل خوادم MCP أخرى داخل حاويات، من مثبّت Windows`, anchor: 'pick-toolhive' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: فحص القرص وحالة النظام بنموذج محلي`, anchor: 'pick-caretaky' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `الاختيار حسب طريقة التثبيت وملاحظة التوقيع والعميل والصلاحيات`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات خوادم MCP والمهارات لنظام Windows في الدليل وعددها ${N}`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2476,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `اخترنا ثمانية خوادم MCP لنظام Windows حسب طريقة التثبيت وملاحظات التوقيع والأمان التي يذكرها المطوّرون والعملاء الذين يذكرهم كل مطوّر، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `اخترنا تسعة خوادم MCP لنظام Windows حسب طريقة التثبيت وملاحظات التوقيع والأمان التي يذكرها المطوّرون والعملاء الذين يذكرهم كل مطوّر، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) معيار مفتوح يتيح لتطبيق ذكاء اصطناعي استخدام أدوات وبيانات خارجية، وخادم MCP هو البرنامج الذي يوفّرها. على Windows قد يأتي هذا الخادم من سكربت PowerShell أو من مثبّت أو من ملف zip يحوي exe أو من uv أو من npm، وقد يطلب Windows قاعدة في جدار الحماية أو يحظر مشغّلًا غير موقّع. يعمل الخادم بالصلاحيات التي تمنحها له، لذلك ما يستطيع الوصول إليه أهم من اسمه.` },
         ],
         items: [
@@ -2492,6 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `أي خادم لأي حالة على Windows`,
         content: `**حدّد طريقة التثبيت وعميل الذكاء الاصطناعي الذي تستخدمه، ثم اختر حسب ما يجب أن يصل إليه العميل.** تتناول هذه الصفحة Windows فقط؛ وتغطي [القائمة لجميع الأنظمة](/ar/power-local-llm/best-local-mcp-servers) المشهد الأوسع، ويذكر كل سطر أدناه الأداة التي تجربها أولًا.`,
         items: [
+          `**قرص ممتلئ أو جهاز بطيء:** ${reviewLink('caretaky', 'ar')}.`,
           `**وكيل يرى تطبيقات Windows ويشغّلها:** ${reviewLink('deskdive', 'ar')}، الذي يطلب تأكيدًا قبل الخطوات الخطرة، أو ${reviewLink('cua', 'ar')}، الذي يذكر تطبيقات Win32 وUI Automation؛ وللمشهد الأوسع راجع [قائمة وكلاء التحكم بالحاسوب](/ar/power-local-llm/best-local-computer-use-agents).`,
           `**ربط متصفحك أنت:** يذكر ${reviewLink('browser-mcp', 'ar')} في [موقعه](https://browsermcp.io) متصفح Chrome أو متصفحًا آخر مبنيًا على Chromium مثل Edge أو Brave وNode.js 20 أو أحدث، دون أن يذكر نظام تشغيل، ويقول ${reviewLink('tabpilot', 'ar')} في [صفحته](https://buildverse.fun/tabpilot) إن إعداده التلقائي ليس جاهزًا بعد لنظام Windows؛ فتحقق من الاثنين قبل الاعتماد عليهما.`,
           `**ذاكرة تبقى من جلسة وكيل إلى أخرى:** ${reviewLink('engram', 'ar')}، يُثبَّت من ملف zip أو بأمر go install. **ملاحظات يقرؤها الوكيل ويكتبها بملفات Markdown:** ${reviewLink('basic-memory', 'ar')}، يُثبَّت بأداة uv.`,
@@ -2572,9 +2695,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كنت لا تريد تثبيت بيئة حاويات، أو كان Claude Desktop هو عميلك، لأن جدول العملاء يشير إلى أن Claude Desktop لا يُضبط تلقائيًا. ويقول دليل التثبيت إن Windows قد يطلب السماح بالوصول عبر جدار الحماية، وإلا فلا يستطيع ToolHive تشغيل خوادم MCP، وإن بيانات الأخطاء والأداء تُرسل إلى Sentry افتراضيًا.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: فحص القرص وحالة النظام بنموذج محلي`,
+        content: [
+          `**‏Caretaky منظّف لنظامي Mac وWindows بخادم MCP خاص، فيستطيع عميل الذكاء الاصطناعي أن يسأل عمّا يملأ القرص.** حسب [دليل LM Studio من المطوّر](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) لا تُرسل بيانات ملفاتك حين يعمل النموذج على جهازك؛ ويجب أن يدعم استدعاء الأدوات بطول سياق 16,384 أو أكثر.`,
+          `${factsLine('caretaky', 'ar', LABELS.ar)}`,
+          `لا يناسبك إن كنت تثبّت البرامج الموقّعة فقط: [نسخة Windows](https://www.caretaky.com/windows) تجريبية مجانية بلا شهادة توقيع، والشيفرة غير منشورة. عند تفعيل «Let AI apps clean» يستطيع الذكاء الاصطناعي الحذف أيضًا، فأبقه متوقفًا في البداية.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2661,8 +2793,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل خوادم MCP المحلية لنظام Windows: 8 خيارات للتحكم بسطح المكتب والذاكرة والشيفرة والحاويات`,
-      description: `ثمانية خوادم MCP لنظام Windows: DeskDive وCua وEngram وBasic Memory وCodanna وغيرها، حسب طريقة التثبيت والتوقيع والعملاء المذكورين والرخصة.`,
+      headline: `أفضل خوادم MCP المحلية لنظام Windows: 9 خيارات للتحكم بسطح المكتب والذاكرة والشيفرة والحاويات`,
+      description: `تسعة خوادم MCP لنظام Windows: DeskDive وCua وEngram وBasic Memory وCodanna وغيرها، حسب طريقة التثبيت والتوقيع والعملاء المذكورين والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2682,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل خوادم MCP المحلية لنظام Windows: 8 خيارات للتحكم بسطح المكتب والذاكرة والشيفرة والحاويات`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل خوادم MCP المحلية لنظام Windows: 9 خيارات للتحكم بسطح المكتب والذاكرة والشيفرة والحاويات`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },
@@ -2694,11 +2826,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows용 로컬 MCP 서버 추천 8선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기`,
-    seoTitle: `Windows용 MCP 서버 추천 8선: 로컬 AI 도구 정리`,
-    intro: `Windows의 AI 클라이언트를 Windows 앱, 메모리, 메모, 코드, 회의, 컨테이너에 연결하는 주요 방법을 다음 8가지 도구가 다룹니다. ${reviewLink('deskdive', 'ko')}, ${reviewLink('cua', 'ko')}, ${reviewLink('engram', 'ko')}, ${reviewLink('basic-memory', 'ko')}, ${reviewLink('codanna', 'ko')}, ${reviewLink('repomix', 'ko')}, ${reviewLink('minutes', 'ko')}, ${reviewLink('toolhive', 'ko')}입니다. 이 목록은 Windows 설치를 기준으로 하므로 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/ko/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Windows 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `Windows에서 쓸 MCP 서버 8가지를 소개합니다. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.`,
-    twitterDescription: `Windows에서는 어떤 MCP 서버를 고를까요? 데스크톱 제어, 메모리, 메모, 코드, 회의, 컨테이너를 위한 8가지 도구를 설치 방법, 서명 안내, 각 개발사가 밝힌 클라이언트별로 정리했습니다.`,
+    title: `Windows용 로컬 MCP 서버 추천 9선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기`,
+    seoTitle: `Windows용 MCP 서버 추천 9선: 로컬 AI 도구 정리`,
+    intro: `Windows의 AI 클라이언트를 Windows 앱, 메모리, 메모, 코드, 회의, 컨테이너에 연결하는 주요 방법을 다음 9가지 도구가 다룹니다. ${reviewLink('caretaky', 'ko')}, ${reviewLink('deskdive', 'ko')}, ${reviewLink('cua', 'ko')}, ${reviewLink('engram', 'ko')}, ${reviewLink('basic-memory', 'ko')}, ${reviewLink('codanna', 'ko')}, ${reviewLink('repomix', 'ko')}, ${reviewLink('minutes', 'ko')}, ${reviewLink('toolhive', 'ko')}입니다. 이 목록은 Windows 설치를 기준으로 하므로 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/ko/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Windows 앱 ${N}개를 모두 실었습니다.`,
+    metaDescription: `Windows에서 쓸 MCP 서버 9가지를 소개합니다. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.`,
+    twitterDescription: `Windows에서는 어떤 MCP 서버를 고를까요? 데스크톱 제어, 메모리, 메모, 코드, 회의, 컨테이너를 위한 9가지 도구를 설치 방법, 서명 안내, 각 개발사가 밝힌 클라이언트별로 정리했습니다.`,
     audience: `Windows에서 로컬 AI 앱이나 코딩 에이전트를 실행하며 데스크톱 앱, 메모리, 메모, 코드, 회의에 대한 접근 권한을 주고 싶은 사용자`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2721,6 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Windows에서는 어떤 MCP 서버를 골라야 합니까?`,
         answer: `AI 클라이언트가 무엇에 접근해야 하는지, 그리고 어떻게 설치하고 싶은지에 따라 달라집니다. DeskDive와 Cua는 에이전트가 Windows 앱을 조작하게 하고, Engram, Basic Memory, Codanna, Repomix는 메모리, 메모, 코드를 맡으며, Minutes는 회의를, ToolHive는 서버를 컨테이너에서 실행합니다.`,
         bullets: [
+          `디스크 공간과 시스템 상태: Caretaky(Mac 앱 무료, AI 연결은 Pro. Windows 베타 무료).`,
           `Windows 앱 조작: DeskDive(무료, MIT 또는 Apache-2.0, PowerShell 스크립트 또는 zip), 또는 Cua Driver(프리미엄, MIT).`,
           `코딩 에이전트의 메모리: Engram(무료, MIT, zip 또는 go install). Markdown 파일 메모: Basic Memory(프리미엄, AGPL-3.0, uv).`,
           `코드: 검색과 호출 그래프는 Codanna(무료, Apache-2.0), 저장소를 파일 하나로 묶기는 Repomix(무료, MIT).`,
@@ -2740,7 +2873,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('repomix').name}: npx 또는 npm으로 설치해 저장소를 파일 하나로 묶기`, anchor: 'pick-repomix' },
       { label: `${toolOf('minutes').name}: Windows 다운로드가 있는, 회의와 음성 메모의 Markdown 파일화`, anchor: 'pick-minutes' },
       { label: `${toolOf('toolhive').name}: Windows 설치 프로그램으로, 다른 MCP 서버를 컨테이너에서 실행하기`, anchor: 'pick-toolhive' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('caretaky').name}: 로컬 모델로 디스크와 시스템 상태 점검`, anchor: 'pick-caretaky' },
+      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
       { label: `설치 방법, 서명 안내, 클라이언트, 접근 범위로 고르기`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 MCP 서버·스킬 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2755,7 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows에 맞춰 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 8개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Windows에 맞춰 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 9개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓸 수 있게 하는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. Windows에서는 이런 서버를 PowerShell 스크립트, 설치 프로그램, exe가 든 zip, uv, npm으로 설치할 수 있으며, Windows가 방화벽 규칙을 요청하거나 서명되지 않은 실행기를 차단할 수 있습니다. 서버는 사용자가 준 권한으로 실행되므로 이름보다 무엇에 접근할 수 있는지가 더 중요합니다.` },
         ],
         items: [
@@ -2771,6 +2905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Windows 상황별로 고르는 서버`,
         content: `**설치 방법과 사용하는 AI 클라이언트를 확인한 뒤, 클라이언트가 무엇에 접근해야 하는지에 따라 고르십시오.** 이 페이지는 Windows만 다룹니다. 더 넓은 선택은 [전체 시스템 목록](/ko/power-local-llm/best-local-mcp-servers)에 있으며, 아래 각 줄은 가장 먼저 써 볼 도구를 알려 줍니다.`,
         items: [
+          `**디스크가 가득 찼거나 컴퓨터가 느릴 때:** ${reviewLink('caretaky', 'ko')}.`,
           `**에이전트가 Windows 앱을 보고 조작하게 하기:** ${reviewLink('deskdive', 'ko')}(위험한 단계에서 확인을 요청합니다) 또는 ${reviewLink('cua', 'ko')}(Win32와 UI Automation을 듭니다). 더 넓은 선택은 [컴퓨터 사용 에이전트 목록](/ko/power-local-llm/best-local-computer-use-agents)을 보십시오.`,
           `**내 브라우저 연결하기:** ${reviewLink('browser-mcp', 'ko')}는 [사이트](https://browsermcp.io)에서 Chrome이나 Edge, Brave 같은 Chromium 기반 브라우저와 Node.js 20 이상을 들지만 운영체제는 밝히지 않습니다. ${reviewLink('tabpilot', 'ko')}은 [페이지](https://buildverse.fun/tabpilot)에서 자동 설정이 Windows에서는 아직 준비되지 않았다고 밝힙니다. 의존하기 전에 둘 다 확인하십시오.`,
           `**에이전트 세션을 넘어 이어지는 메모리:** ${reviewLink('engram', 'ko')}(zip 또는 go install로 설치). **에이전트가 Markdown 파일로 읽고 쓰는 메모:** ${reviewLink('basic-memory', 'ko')}(uv로 설치).`,
@@ -2851,9 +2986,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `컨테이너 환경을 설치하고 싶지 않거나 Claude Desktop을 쓴다면 맞지 않습니다. 클라이언트 호환 표에는 Claude Desktop이 자동 설정되지 않는다고 나와 있습니다. 설치 안내에 따르면 Windows가 방화벽 접근 허용을 요청할 수 있으며 허용하지 않으면 ToolHive가 MCP 서버를 실행할 수 없고, 오류와 성능 데이터는 기본값으로 Sentry에 전송됩니다.`,
         ],
       },
+      pick_caretaky: {
+        id: 'pick-caretaky',
+        title: `${toolOf('caretaky').name}: 로컬 모델로 디스크와 시스템 상태 점검`,
+        content: [
+          `**Caretaky는 자체 MCP 서버를 갖춘 Mac·Windows 클리너로, AI 클라이언트가 무엇이 디스크를 채우는지 물을 수 있습니다.** [개발사의 LM Studio 안내서](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)에 따르면 모델이 내 컴퓨터에서 실행되면 파일 정보는 전송되지 않습니다. 도구 호출 지원과 16,384 이상의 컨텍스트 길이가 필요합니다.`,
+          `${factsLine('caretaky', 'ko', LABELS.ko)}`,
+          `서명된 소프트웨어만 설치한다면 맞지 않습니다. [Windows 버전](https://www.caretaky.com/windows)은 서명 인증서가 없는 무료 베타이며 소스 코드는 공개되지 않았습니다. “Let AI apps clean”을 켜면 AI가 삭제도 할 수 있으므로 처음에는 꺼 두십시오.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 9개 비교`,
         content: `행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2929,7 +3073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.`,
           `[로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교](/ko/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 비교하는 가이드로, MCP 서버가 연결되는 대상을 다룹니다.`,
-          `[로컬 AI용 MCP 서버·스킬 추천 8선](/ko/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.`,
+          `[로컬 AI용 MCP 서버·스킬 추천 9선](/ko/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.`,
           `[맥용 로컬 MCP 서버](/ko/power-local-llm/best-local-mcp-servers-for-mac), [Linux용](/ko/power-local-llm/best-local-mcp-servers-for-linux), [오프라인용](/ko/power-local-llm/best-local-mcp-servers-offline): 다른 시스템과 인터넷 없이 쓰는 경우를 위한 자매 목록.`,
           `[로컬 AI 에이전트](/ko/power-local-llm/best-local-ai-agents), [로컬 컴퓨터 사용 에이전트](/ko/power-local-llm/best-local-computer-use-agents), [로컬 터미널 코딩 에이전트](/ko/power-local-llm/best-local-terminal-coding-agents), [로컬 AI 코드 어시스턴트](/ko/power-local-llm/best-local-ai-code-assistants): 이 서버를 쓰는 도구의 인접 목록.`,
           `[Ollama와 MCP 설정: 로컬 모델을 파일·데이터베이스·API에 연결하기](/ko/power-local-llm/local-ai-agents-with-mcp): MCP로 로컬 모델을 연결하는 설정 가이드.`,
@@ -2940,8 +3084,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 MCP 서버 추천 8선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기`,
-      description: `Windows에서 쓸 MCP 서버 8가지를 소개합니다. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.`,
+      headline: `Windows용 로컬 MCP 서버 추천 9선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기`,
+      description: `Windows에서 쓸 MCP 서버 9가지를 소개합니다. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2961,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 MCP 서버 추천 8선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 MCP 서버 추천 9선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers-for-windows' },
       ],
     },
   },

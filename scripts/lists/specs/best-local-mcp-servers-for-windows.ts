@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-mcp-servers-for-windows/ko'
 // Own picks for Windows: install route (PowerShell script, setup file, zip, uv, npm), signing and antivirus notes the makers state, which clients each maker names, elevated apps and permission modes.
 // Each pick verified on the maker's own page, README or docs on 2026-12-26; Windows details read from the Windows sections of those pages.
 export const en: ListCopy = {
-  title: 'Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers',
-  seoTitle: 'Best MCP Servers for Windows: 8 Picks for Local AI',
-  metaDescription: 'Eight MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.',
-  twitterDescription: 'Which MCP servers should you pick on Windows? Eight tools for desktop control, memory, notes, code, meetings and containers, by install route, signing and the clients each maker names.',
-  intro: 'Eight tools cover the main ways to connect an AI client on Windows to your desktop apps, memory, notes, code, meetings and containers: {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} and {app:toolhive}. This list is for Windows installs, so it goes by install route, the signing and security notes the makers state and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged MCP servers and skills.',
+  title: 'Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers',
+  seoTitle: 'Best MCP Servers for Windows: 9 Picks for Local AI',
+  metaDescription: 'Nine MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.',
+  twitterDescription: 'Which MCP servers should you pick on Windows? Nine tools for desktop control, memory, notes, code, meetings and containers, by install route, signing and the clients each maker names.',
+  intro: 'Nine tools cover the main ways to connect an AI client on Windows to your desktop apps, memory, notes, code, meetings and containers: {app:caretaky}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} and {app:toolhive}. This list is for Windows installs, so it goes by install route, the signing and security notes the makers state and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged MCP servers and skills.',
   audience: 'Windows users who run a local AI app or a coding agent and want to give it access to desktop apps, memory, notes, code or meetings',
   readTime: '9 min read',
   primaryTerm: 'best mcp servers for windows',
@@ -26,6 +26,7 @@ export const en: ListCopy = {
     question: 'Which MCP servers should I pick for Windows?',
     answer: 'It depends on what your AI client has to reach and on how you want to install it. DeskDive and Cua let an agent operate Windows apps, Engram, Basic Memory, Codanna and Repomix cover memory, notes and code, Minutes covers meetings, and ToolHive runs servers in containers.',
     bullets: [
+      'Disk space and system health: Caretaky (free Mac app, Pro for AI apps; Windows beta free).',
       'Operate Windows apps: DeskDive (free, MIT or Apache-2.0, PowerShell script or zip) or Cua Driver (freemium, MIT).',
       'Memory for coding agents: Engram (free, MIT, zip or go install). Notes as Markdown files: Basic Memory (freemium, AGPL-3.0, uv).',
       'Code: Codanna for search and call graphs (free, Apache-2.0) and Repomix to pack a repository (free, MIT).',
@@ -35,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight MCP servers are picked for Windows by install route, the signing and security notes the makers state and the clients each maker names, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine MCP servers are picked for Windows by install route, the signing and security notes the makers state and the clients each maker names, with price, platforms and licence read from each app’s directory record.',
     plain: 'MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. On Windows the same kind of server can come from a PowerShell script, a setup file, a zip with an exe, uv or npm, and Windows may ask you to allow a firewall rule or may block an unsigned launcher. A server runs with the access you give it, so what it can reach matters more than its name.',
     items: [
       'Windows apps: {app:deskdive} and {app:cua} let an agent see and operate them; {app:minutes} records meetings and memos.',
@@ -49,6 +50,7 @@ export const en: ListCopy = {
     title: 'Which Server for Which Windows Situation',
     text: '**Check how you want to install and which AI client you use, then pick by what the client has to reach.** This page covers Windows only; the [list for all systems](/power-local-llm/best-local-mcp-servers) has the wider field, and each line below names the tool to try first.',
     items: [
+      '**A full disk or a slow Mac or PC:** {app:caretaky}.',
       '**An agent that sees and operates Windows apps:** {app:deskdive}, which asks you to confirm risky steps, or {app:cua}, which lists Win32 and UI Automation apps; for the wider field see the [computer-use agents list](/power-local-llm/best-local-computer-use-agents).',
       '**Your own signed-in browser:** {app:browser-mcp} names Chrome or another Chromium browser such as Edge or Brave and Node.js 20 or later on [its site](https://browsermcp.io) but names no operating system, and {app:tabpilot} says on [its page](https://buildverse.fun/tabpilot) that its automatic setup is not ready for Windows, so check both before you rely on them.',
       '**Memory that lasts between agent sessions:** {app:engram}, installed from a zip or with go install. **Notes the agent can read and write as Markdown files:** {app:basic-memory}, installed with uv.',
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**ToolHive is an Apache-2.0 platform from Stacklok that runs MCP servers in isolated containers and connects them to your AI client, from a desktop app or the command line.** Its [install guide](https://docs.stacklok.com/toolhive/guides-ui/install) lists Windows 10 or 11 (x64), a setup executable and a container runtime such as Docker Desktop, Podman Desktop or Rancher Desktop, and keeps its files under `%LOCALAPPDATA%\\ToolHive` and `%APPDATA%\\ToolHive`. Its [client table](https://docs.stacklok.com/toolhive/reference/client-compatibility) lists Claude Code, Cursor and LM Studio among the clients it can set up for you.',
       skip: 'Skip it if you do not want to install a container runtime, or if Claude Desktop is your client, because the client table lists Claude Desktop as not auto-configurable. The install guide says Windows may ask you to allow firewall access, without which ToolHive cannot run MCP servers, and that error and performance data go to Sentry by default.',
     },
+    {
+      slug: 'caretaky',
+      role: 'Disk Cleanup and Health Checks From a Local Model',
+      bestFor: 'Finding what fills a disk',
+      why: '**Caretaky is a Mac and Windows cleaner with its own MCP server, so an AI client can ask what is filling the disk.** The [maker’s LM Studio guide](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) says no file data goes online when the model runs on your computer; the model needs tool calling and a context length of 16,384 or more.',
+      skip: 'Skip it if you only install signed software: the [Windows version](https://www.caretaky.com/windows) is a free beta without a signing certificate, and no source code is published. With “Let AI apps clean” on, the AI can also delete items, so leave it off until you trust the setup.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

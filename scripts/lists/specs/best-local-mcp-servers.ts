@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-mcp-servers/ko'
 // List #5 (wave 1): MCP servers and skills. Question answered: "which MCP servers and skills should I pick to give my local AI tools and data access?"
 // The setup how-to (local-ai-agents-with-mcp), the concept page (mcp-vs-api-explained) and the spec news page are different jobs; this list is the choice between servers and skill tools.
 export const en: ListCopy = {
-  title: 'Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser',
-  seoTitle: 'Best MCP Servers and Skills for Local AI: 8 Picks',
-  metaDescription: 'Eight MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.',
-  twitterDescription: 'Which MCP servers and skills should you pick for local AI? Eight tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.',
-  intro: 'Eight tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} and {app:skillspector}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged MCP servers and skills.',
+  title: 'Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser',
+  seoTitle: 'Best MCP Servers and Skills for Local AI: 9 Picks',
+  metaDescription: 'Nine MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.',
+  twitterDescription: 'Which MCP servers and skills should you pick for local AI? Nine tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.',
+  intro: 'Nine tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: {app:caretaky}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} and {app:skillspector}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged MCP servers and skills.',
   audience: 'People who run a local AI app or a coding agent and want to give it access to their files, notes, Mac data, code, browser or memory, and to check the skills it loads',
   readTime: '9 min read',
   primaryTerm: 'best mcp servers for local ai',
@@ -25,6 +25,7 @@ export const en: ListCopy = {
     question: 'Which MCP servers should I pick for local AI?',
     answer: 'There is no single best server, because each one reaches something different. Start with the one that matches what your AI tool needs to read or do, give it the narrowest access that works, and add a second only when you need it. ToolHive and SkillSpector are not data sources: they help you run servers and skills more carefully.',
     bullets: [
+      'Disk space and system health: Caretaky (free Mac app, Pro for AI apps; Windows beta free).',
       'Notes and documents: QMD (free, MIT). Mac Mail, Calendar and Notes: LocalMCP (paid, one-time purchase).',
       'Code: Codanna (free, Apache-2.0). Memory between sessions: Basic Memory (freemium, AGPL-3.0).',
       'Your signed-in browser: Browser MCP (free, Apache-2.0).',
@@ -33,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.',
     plain: 'MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. A skill is a package of instructions, and sometimes code, that a coding agent loads. Both run with the access you give them, so what they can reach matters more than their name.',
     items: [
       'Data: {app:qmd} for notes and documents, {app:localmcp} for Mac Mail and Calendar, {app:basic-memory} for memory between sessions.',
@@ -47,6 +48,7 @@ export const en: ListCopy = {
     title: 'Which Server for Which Need',
     text: '**Pick by what your AI tool has to reach, then by where the server runs.** Each line names the tool to try first.',
     items: [
+      '**A full disk or a slow Mac or PC:** {app:caretaky}.',
       '**Your notes and documents:** {app:qmd}. **Your Mac Mail, Calendar, Contacts and Notes:** {app:localmcp}.',
       '**A codebase:** {app:codanna}. **Memory that lasts between sessions:** {app:basic-memory}.',
       '**Your signed-in browser:** {app:browser-mcp}; {app:tabpilot} is the alternative with per-site approvals and an audit log.',
@@ -113,9 +115,16 @@ export const en: ListCopy = {
       why: '**SkillSpector is NVIDIA’s free, Apache-2.0 command-line scanner that checks an agent skill for risky instructions and code before you install it.** It accepts Git repositories, ZIP files, folders and single files and reports a risk score. It runs from Python or Docker on Mac, Windows and Linux, and it can also run as an MCP server so an agent can scan before installing.',
       skip: 'Skip it if you expect a guarantee: it is not a sandbox, it does not run the skill, and a SAFE result is not proof. According to its [README](https://github.com/NVIDIA/SkillSpector#readme), the default scan sends eligible file contents to a model endpoint, so use the `--no-llm` option for static checks only, or set the provider to Ollama to keep that analysis on your machine.',
     },
+    {
+      slug: 'caretaky',
+      role: 'Disk Cleanup and Health Checks From a Local Model',
+      bestFor: 'Finding what fills a disk',
+      why: '**Caretaky is a Mac and Windows cleaner with its own MCP server, so an AI client can ask what is filling the disk.** The [maker’s LM Studio guide](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) says no file data goes online when the model runs on your computer; the model needs tool calling and a context length of 16,384 or more.',
+      skip: 'Skip it if you use Linux or want open-source code. On a Mac the AI connection needs Pro, the Windows version is an unsigned free beta, and with “Let AI apps clean” on the AI can delete items.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

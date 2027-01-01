@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores servidores MCP y skills para IA local: 8 opciones para archivos, correo, código y navegador',
-  seoTitle: 'Mejores servidores MCP y skills para IA local: 8 opciones',
-  metaDescription: 'Ocho servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.',
-  twitterDescription: '¿Qué servidores MCP y skills elegir para IA local? Ocho herramientas para notas, correo del Mac, código, memoria, navegador y revisión de skills, con precio, plataformas y licencia.',
-  intro: 'Ocho herramientas cubren las principales formas de dar a una app de IA local acceso a tus notas, a los datos de tu Mac, a tu código, a tu navegador y a una memoria, y de revisar los skills que carga: {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} y {app:skillspector}. Esta lista te dice cuál elegir según lo que tu herramienta de IA necesita alcanzar. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las {N} apps etiquetadas como servidores MCP y skills.',
+  title: 'Mejores servidores MCP y skills para IA local: 9 opciones para archivos, correo, código y navegador',
+  seoTitle: 'Mejores servidores MCP y skills para IA local: 9 opciones',
+  metaDescription: 'Nueve servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.',
+  twitterDescription: '¿Qué servidores MCP y skills elegir para IA local? Nueve herramientas para notas, correo del Mac, código, memoria, navegador y revisión de skills, con precio, plataformas y licencia.',
+  intro: 'Nueve herramientas cubren las principales formas de dar a una app de IA local acceso a tus notas, a los datos de tu Mac, a tu código, a tu navegador y a una memoria, y de revisar los skills que carga: {app:caretaky}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} y {app:skillspector}. Esta lista te dice cuál elegir según lo que tu herramienta de IA necesita alcanzar. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las {N} apps etiquetadas como servidores MCP y skills.',
   audience: 'Personas que usan una app de IA local o un agente de código y quieren darle acceso a sus archivos, notas, datos del Mac, código, navegador o memoria, y revisar los skills que carga',
   readTime: '9 min de lectura',
   primaryTerm: 'mejores servidores MCP para IA local',
@@ -15,6 +15,7 @@ export const copy: ListCopy = {
     question: '¿Qué servidores MCP elegir para IA local?',
     answer: 'No hay un único mejor servidor, porque cada uno alcanza algo distinto. Empieza por el que coincida con lo que tu herramienta de IA debe leer o hacer, dale el acceso más estrecho que baste y añade un segundo solo cuando lo necesites. ToolHive y SkillSpector no son fuentes de datos: te ayudan a ejecutar servidores y skills con más cuidado.',
     bullets: [
+      'Espacio en disco y salud del sistema: Caretaky (app Mac gratis, Pro para IA; beta de Windows gratis).',
       'Notas y documentos: QMD (gratis, MIT). Correo, calendario y notas del Mac: LocalMCP (de pago, compra única).',
       'Código: Codanna (gratis, Apache-2.0). Memoria entre sesiones: Basic Memory (freemium, AGPL-3.0).',
       'Tu navegador con sesión iniciada: Browser MCP (gratis, Apache-2.0).',
@@ -23,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho servidores MCP y herramientas de skills, elegidos según lo que dejan alcanzar a una app de IA local; el precio, las plataformas y la licencia salen del registro de cada app.',
+    one: 'Nueve servidores MCP y herramientas de skills, elegidos según lo que dejan alcanzar a una app de IA local; el precio, las plataformas y la licencia salen del registro de cada app.',
     plain: 'MCP (Model Context Protocol) es un estándar abierto que permite a una app de IA usar herramientas y datos externos, y un servidor MCP es el programa que los ofrece. Un skill es un paquete de instrucciones, a veces con código, que carga un agente de código. Ambos funcionan con el acceso que tú les das, así que importa más lo que pueden alcanzar que su nombre.',
     items: [
       'Datos: {app:qmd} para notas y documentos, {app:localmcp} para el correo y el calendario del Mac, {app:basic-memory} para la memoria entre sesiones.',
@@ -37,6 +38,7 @@ export const copy: ListCopy = {
     title: 'Qué servidor para cada necesidad',
     text: '**Elige primero según lo que tu herramienta de IA debe alcanzar y después según dónde debe ejecutarse el servidor.** Cada línea nombra la herramienta que conviene probar primero.',
     items: [
+      '**Disco lleno o equipo lento:** {app:caretaky}.',
       '**Tus notas y documentos:** {app:qmd}. **El correo, el calendario, los contactos y las notas del Mac:** {app:localmcp}.',
       '**Una base de código:** {app:codanna}. **Una memoria que dure entre sesiones:** {app:basic-memory}.',
       '**Tu navegador con sesión iniciada:** {app:browser-mcp}; {app:tabpilot} es la alternativa con aprobaciones por sitio y registro de auditoría.',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**SkillSpector es un analizador gratuito de línea de comandos de NVIDIA, con licencia Apache-2.0, que busca instrucciones y código arriesgados en un skill de agente antes de instalarlo.** Acepta repositorios Git, archivos ZIP, carpetas y archivos sueltos, e informa una puntuación de riesgo. Se ejecuta con Python o Docker en Mac, Windows y Linux, y también puede funcionar como servidor MCP para que un agente analice antes de instalar.',
       skip: 'Descártalo si esperas una garantía: no es un entorno aislado, no ejecuta el skill, y un resultado SAFE no es una prueba. Según su [README](https://github.com/NVIDIA/SkillSpector#readme), el análisis por defecto envía el contenido de los archivos aptos a un endpoint de modelo; usa la opción `--no-llm` para comprobaciones estáticas solamente, o fija el proveedor en Ollama para que el análisis quede en tu equipo.',
     },
+    {
+      slug: 'caretaky',
+      role: 'Revisar disco y sistema con un modelo local',
+      bestFor: 'Saber qué llena el disco',
+      why: '**Caretaky es un limpiador para Mac y Windows con su propio servidor MCP: un cliente de IA puede preguntar qué llena el disco.** Según la [guía de LM Studio del desarrollador](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), ningún dato de tus archivos sale a internet si el modelo se ejecuta en tu equipo; debe admitir llamadas a herramientas y un contexto de 16.384 o más.',
+      skip: 'Descártalo si usas Linux o quieres código abierto. En Mac la conexión con IA requiere Pro, la versión de Windows es una beta gratuita sin firma y con «Let AI apps clean» la IA puede borrar.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
