@@ -1922,3 +1922,8 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/wake-review,1513,1734,470,249,31.1,16.5,,d4d145702,b2382d098,not_run
 2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/weknora-review,1517,1804,509,222,33.6,14.6,,d4d145702,b2382d098,not_run
 2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/yap-dictation-review,1774,1901,395,268,22.3,15.1,,d4d145702,b2382d098,not_run
+2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/audiosmith-review,3209,3264,657,602,20.5,18.8,,d4d145702,b9c191004,not_run
+2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/ebook2audiobook-review,1641,1883,673,431,41.0,26.3,,d4d145702,b9c191004,not_run
+2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/nono-review,1622,1864,729,487,44.9,30.0,,d4d145702,b9c191004,not_run
+2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/rembg-review,1556,1783,601,374,38.6,24.0,,d4d145702,b9c191004,not_run
+2027-01-01,review-improve-b3,https://www.promptquorum.com/power-local-llm/shotcut-review,1677,1856,644,465,38.4,27.7,,d4d145702,b9c191004,not_run
