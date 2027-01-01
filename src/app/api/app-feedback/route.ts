@@ -35,7 +35,7 @@ export async function POST(req: NextRequest) {
   const app = { name: tool.name, tagline: tool.tagline.en ?? '', categories: [...tool.categories], set: SUB_SET[category] }
   try {
     const out = await submitFeedback(input, {
-      db: feedbackDb(),
+      db: await feedbackDb(),
       app,
       ipHash,
       check: (answers, text) => checkFeedback(app, input.kind, answers, text),

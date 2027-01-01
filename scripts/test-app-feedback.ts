@@ -1,8 +1,10 @@
 // Offline test of the submit pipeline against a real Postgres with a stand-in checker (no AI calls, no cost).
 // Usage: APP_FEEDBACK_TEST_DB=postgres://... npx -y tsx@4.21.0 scripts/test-app-feedback.ts
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
 import pg from 'pg'
+import { generateKeyPairSync, sign } from 'node:crypto'
+import { createMakerCode, overview, publishOne, setStatus, signedByOwner } from '../src/lib/app-feedback/admin'
+import { SCHEMA_SQL } from '../src/lib/app-feedback/schema'
 import type { CheckResult } from '../src/lib/app-feedback/check'
 import type { Deps } from '../src/lib/app-feedback/submit'
 import { SUB_SET, fieldsFor } from '../src/lib/app-feedback/forms'
@@ -13,7 +15,7 @@ async function main() {
 const url = process.env.APP_FEEDBACK_TEST_DB
 if (!url) throw new Error('set APP_FEEDBACK_TEST_DB to an empty throwaway database')
 const db = new pg.Pool({ connectionString: url })
-const schema = readFileSync('src/lib/app-feedback/schema.sql', 'utf8')
+const schema = SCHEMA_SQL
 await db.query(schema)
 await db.query(schema) // safe to run twice
 
@@ -68,4 +70,34 @@ assert.equal(calls, before)
 await db.end()
 console.log('app-feedback: all checks passed')
 }
-main().catch((e) => { console.error(e); process.exit(1) })
+main().then(reviewMain).catch((e) => { console.error(e); process.exit(1) })
+
+// ---- review and publishing (Heisenberg side of the website) ----
+async function reviewMain() {
+  const db = new pg.Pool({ connectionString: process.env.APP_FEEDBACK_TEST_DB })
+  await db.query('TRUNCATE feedback, feedback_maker_codes')
+  const { publicKey, privateKey } = generateKeyPairSync('ed25519')
+  const pem = publicKey.export({ type: 'spki', format: 'pem' }).toString()
+  const now = Date.now(), body = '{"action":"overview"}'
+  const sig = sign(null, Buffer.from(`${now}.${body}`), privateKey).toString('base64')
+  assert.ok(signedByOwner(String(now), sig, body, now, pem))
+  assert.ok(!signedByOwner(String(now), sig, body + ' ', now, pem), 'changed body')
+  assert.ok(!signedByOwner(String(now), sig, body, now + 600_000, pem), 'too old')
+  assert.ok(!signedByOwner(String(now), null, body, now, pem))
+  assert.ok(!signedByOwner(String(now), sig, body, now), 'another key')
+
+  const res = await submitFeedback(submitSchema.parse({ app: 'ollama', kind: 'feedback', lang: 'de', works: 'yes', accepted: true, elapsedMs: 9000, text: 'A concrete entry about speed on my sixteen gigabyte computer.' }),
+    { db, ipHash: 'h', check: null, app: { name: 'Ollama', tagline: 't', categories: ['inference-engines'], set: 'runtime' } })
+  assert.ok(res.result === 'unchecked')
+  await assert.rejects(publishOne(db, res.id, async () => { throw new Error('no translation') }))
+  assert.equal((await overview(db)).entries[0].status, 'unchecked', 'stays waiting when translation fails')
+  assert.deepEqual(await setStatus(db, [res.id], 'held'), ['ollama'])
+  assert.equal(await publishOne(db, res.id, async () => ({})), null, 'held is not published')
+  await setStatus(db, [res.id], 'pending')
+  assert.equal(await publishOne(db, res.id, async () => ({ de: 'x' })), 'ollama')
+  assert.equal(await publishOne(db, res.id, async () => ({})), null, 'not twice')
+  const code = await createMakerCode(db, 'ollama')
+  assert.ok(code.length >= 12)
+  await db.end()
+  console.log('app-feedback: review checks passed')
+}

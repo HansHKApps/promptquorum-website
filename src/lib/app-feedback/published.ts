@@ -1,10 +1,16 @@
-// Published feedback for one app page. Pages read the snapshot written at approval time, never the database,
-// so a database outage cannot remove published entries. Unset APP_FEEDBACK_SNAPSHOT_URL = nothing is shown.
+// Published feedback for app pages, the homepage and the feedback page. Read from the database through the Next data
+// cache; publishing refreshes it by tag, so nothing needs a deployment. A failed read throws, so a page is never
+// cached without its feedback (the previous version stays up).
+import { unstable_cache } from 'next/cache'
+import { dbUrl, feedbackDb } from './db'
+
 export interface PublishedEntry {
   id: string
+  app: string
   date: string
   kind: 'feedback' | 'maker_message' | 'maker_reply'
   fromMaker: boolean
+  replyTo: string | null
   name: string | null
   works: 'yes' | 'problems' | 'no' | null
   answers: Record<string, string>
@@ -13,14 +19,34 @@ export interface PublishedEntry {
   translations: Record<string, string>
 }
 
+export const ALL_TAG = 'app-feedback'
 export const feedbackTag = (app: string): string => `app-feedback:${app}`
 
+const COLUMNS = `id, app, to_char(published_at, 'YYYY-MM-DD') AS date, kind, maker_verified AS "fromMaker", reply_to AS "replyTo",
+  name, works, answers, coalesce(left(detected_lang, 2), lang) AS "originalLang", text_original AS original, translations`
+
+async function query(where: string, params: unknown[], limit: number): Promise<PublishedEntry[]> {
+  const db = await feedbackDb()
+  const { rows } = await db.query(`SELECT ${COLUMNS} FROM feedback WHERE status = 'published' ${where} ORDER BY published_at DESC LIMIT ${limit}`, params)
+  return rows
+}
+
+// While building, ask once which apps have feedback at all, instead of once for each of the 1,200 app pages.
+let building: Promise<Set<string>> | null = null
+async function appsWithFeedback(): Promise<Set<string>> {
+  building ??= feedbackDb().then((db) => db.query("SELECT DISTINCT app FROM feedback WHERE status = 'published'")).then((r) => new Set(r.rows.map((x) => x.app as string)))
+  return building
+}
+
 export async function getPublished(app: string): Promise<PublishedEntry[]> {
-  const base = process.env.APP_FEEDBACK_SNAPSHOT_URL
-  if (!base) return []
-  const res = await fetch(`${base.replace(/\/$/, '')}/${app}.json`, { cache: 'force-cache', next: { tags: [feedbackTag(app)] } })
-  if (res.status === 404) return [] // no feedback published for this app yet
-  // Fail the render rather than cache a page without its feedback: the previous page stays up.
-  if (!res.ok) throw new Error(`feedback snapshot ${app}: HTTP ${res.status}`)
-  return (await res.json()) as PublishedEntry[]
+  if (!dbUrl()) return []
+  return unstable_cache(async () => {
+    if (process.env.NEXT_PHASE === 'phase-production-build' && !(await appsWithFeedback()).has(app)) return []
+    return query('AND app = $1', [app], 200)
+  }, ['app-feedback', app], { tags: [feedbackTag(app)], revalidate: false })()
+}
+
+export async function getLatest(limit: number): Promise<PublishedEntry[]> {
+  if (!dbUrl()) return []
+  return unstable_cache(() => query('', [], limit), ['app-feedback-latest', String(limit)], { tags: [ALL_TAG], revalidate: false })()
 }
