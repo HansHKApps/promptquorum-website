@@ -147811,5 +147811,30 @@
       "t14": "2027-01-12",
       "t28": "2027-01-26"
     }
+  },
+  {
+    "id": "62cbd5b8-5252-4f2d-8511-6c2f28ae5793",
+    "slug": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+    "date": "2027-01-01T07:51:54.040Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "NVIDIA DGX Spark Price, Specs and Who Should Buy It",
+        "new": "NVIDIA DGX Spark Price: Local AI, Clusters Up to Four"
+      }
+    ],
+    "queries": [
+      "dgx spark price",
+      "nvidia dgx spark price"
+    ],
+    "angle": "Clusters up to four",
+    "baseline": {
+      "position": 8.64,
+      "impressions": 31973,
+      "clicks": 95,
+      "ctr": 0.0029712569980921404,
+      "period": "2026-12-05..2027-01-01"
+    },
+    "deployedAt": null
   }
 ]
