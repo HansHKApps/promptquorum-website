@@ -62,6 +62,7 @@ https://www.promptquorum.com/balcony-solar/where-balcony-solar-doesnt-exist-yet
 https://www.promptquorum.com/balcony-solar/yuma-balcony-solar
 https://www.promptquorum.com/balcony-solar/zendure-balcony-solar
 https://www.promptquorum.com/directory
+https://www.promptquorum.com/feedback/rules
 https://www.promptquorum.com/frameworks
 https://www.promptquorum.com/frameworks/ape
 https://www.promptquorum.com/frameworks/co-star
