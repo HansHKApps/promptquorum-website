@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   installEffort: 'terminal-setup',
   installEvidence:
     'docs/self-hosting.md checked 2026-12-25: Docker Compose plus own PostgreSQL, Redis/Valkey and RustFS, web app built from source. Release v0.9.140 also ships .dmg and Windows setup.exe, but the desktop app is a companion to a running Stella server or the hosted service.',
-  pqReview: { date: '2026-12-25', version: '0.9.140', versionSourceUrl: 'https://github.com/stella/stella/releases/tag/v0.9.140' },
+  pqReview: { date: '2027-01-01', version: '0.10.1', versionSourceUrl: 'https://github.com/stella/stella/releases/tag/v0.10.1' },
   hqCountry: 'CZ',
   hqCountrySource: 'https://stll.app/imprint/',
   tagline: {
@@ -50,8 +50,8 @@ export const app: ToolRecord = {
   // localLlm = OpenAI-compatible server setting; note: a PDF attached to a chat is refused on that route in v0.9.140 (other documents are converted to text).
   compare: { localLlm: true, multiFormat: true, citations: true, dockerDeploy: true, apiServer: true },
   verdict:
-    'Best for legal teams that can run a server stack and want an open-source workspace with their own model behind the agent; limited by beta status, several required services and, in v0.9.140, refused PDF chat attachments on an own model server.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // substantive commits on main 2026-12-25; release v0.9.140 2026-12-24
+    'Best for legal teams that can run a server stack and want an open-source workspace with their own model behind the agent; limited by beta status, several required services and, in v0.10.1, refused PDF chat attachments on an own model server.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01', // release v0.10.1 2027-01-01 (GitHub API)
   lastUpstreamUpdateSource: 'https://github.com/stella/stella/commits/main',
 }
