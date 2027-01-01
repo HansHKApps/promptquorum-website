@@ -90,6 +90,7 @@ PromptQuorum runs a live, public, read-only [Model Context Protocol](https://mod
   - `get_hands_on_test(slug?)` — PromptQuorum's own hands-on findings with evidence labels; reports untested apps as untested
   - `get_latest(type?, limit?, since?)` — recently added apps, updated articles, new tests
   - `list_clusters()` — every content section with a description
+  - `get_site_stats(lang?)` — current size of the site: apps, languages, articles, hands-on tests, usage totals
 - **Resources**: `promptquorum://categories`, `promptquorum://stacks`, `promptquorum://app/{slug}`, `promptquorum://article/{cluster}/{slug}`, `promptquorum://methodology`
 - **Prompts**: `recommend_local_ai_stack`, `compare_local_ai_tools`, `find_offline_alternative`, `check_commercial_license`
 - **Example client config** (Claude Desktop / any MCP client that accepts a URL):
