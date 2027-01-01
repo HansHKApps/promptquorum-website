@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheon gives Claude Code, Codex, Cursor and other agents one memory kept in files on your computer, and its Mac app adds notes, to-dos and agents that run on a schedule.** The app’s chat can use a local model through Ollama or LM Studio, or your own OpenRouter key. It is paid: $1 for the first week, then a Pro plan.`,
           `${factsLine('akatheon', 'en', LABELS.en)}`,
-          `Skip it if you use an Intel Mac, since the maker’s [download page](https://www.akatheon.com/download) says it cannot run it, or if you want a free or open-source app.`,
+          `Skip it if you use an Intel Mac, since the maker’s [download page](https://www.akatheon.com/download) says it cannot run it, or if you want a free or open-source app. The Mac app needs macOS 15 or later.`,
         ],
       },
       picksTable: {
@@ -952,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheon gibt Claude Code, Codex, Cursor und anderen Agenten ein gemeinsames Gedächtnis in Dateien auf Ihrem Rechner, und die Mac-App ergänzt Notizen, Aufgaben und Agenten nach Zeitplan.** Der Chat der App kann ein lokales Modell über Ollama oder LM Studio oder Ihren eigenen OpenRouter-Schlüssel nutzen. Es kostet Geld: 1 $ in der ersten Woche, danach ein Pro-Tarif.`,
           `${factsLine('akatheon', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Intel-Mac nutzen, denn laut [Download-Seite](https://www.akatheon.com/download) läuft es dort nicht, oder wenn Sie eine kostenlose oder quelloffene App wollen.`,
+          `Verzichten Sie darauf, wenn Sie einen Intel-Mac nutzen, denn laut [Download-Seite](https://www.akatheon.com/download) läuft es dort nicht, oder wenn Sie eine kostenlose oder quelloffene App wollen. Die Mac-App braucht macOS 15 oder neuer.`,
         ],
       },
       picksTable: {
@@ -1241,7 +1241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheon donne à Claude Code, Codex, Cursor et d’autres agents une mémoire commune en fichiers sur votre ordinateur, et son application Mac ajoute notes, tâches et agents programmés.** La discussion intégrée peut utiliser un modèle local via Ollama ou LM Studio, ou votre propre clé OpenRouter. Le logiciel est payant : 1 $ la première semaine, puis une offre Pro.`,
           `${factsLine('akatheon', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous avez un Mac Intel, que la [page de téléchargement](https://www.akatheon.com/download) dit non pris en charge, ou si vous voulez une application gratuite ou open source.`,
+          `Passez votre chemin si vous avez un Mac Intel, que la [page de téléchargement](https://www.akatheon.com/download) dit non pris en charge, ou si vous voulez une application gratuite ou open source. L’application Mac exige macOS 15 ou plus récent.`,
         ],
       },
       picksTable: {
@@ -1530,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheonは、Claude CodeやCodex、Cursorなどに手元のファイルで保存する共通の記憶を持たせ、MacアプリではメモやToDo、定期実行のエージェントも使えます。** アプリ内チャットはOllamaやLM Studioのローカルモデル、または自分のOpenRouterキーを利用できます。有料で、最初の1週間は1ドル、その後はProプランです。`,
           `${factsLine('akatheon', 'ja', LABELS.ja)}`,
-          `Intel Macでは[ダウンロードページ](https://www.akatheon.com/download)によれば動きません。無料やオープンソースを求める場合も向きません。`,
+          `Intel Macでは[ダウンロードページ](https://www.akatheon.com/download)によれば動きません。無料やオープンソースを求める場合も向きません。MacアプリにはmacOS 15以降が必要です。`,
         ],
       },
       picksTable: {
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheon 让 Claude Code、Codex、Cursor 等智能体共用一份以文件形式存在您电脑上的记忆，其 Mac 应用还提供笔记、待办和定时运行的智能体。** 应用内聊天可通过 Ollama 或 LM Studio 使用本地模型，也可用您自己的 OpenRouter 密钥。它需付费：首周 1 美元，之后为 Pro 方案。`,
           `${factsLine('akatheon', 'zh', LABELS.zh)}`,
-          `如果您使用 Intel Mac（[下载页面](https://www.akatheon.com/download)称无法运行），或想要免费或开源应用，请略过它。`,
+          `如果您使用 Intel Mac（[下载页面](https://www.akatheon.com/download)称无法运行），或想要免费或开源应用，请略过它。Mac 应用需要 macOS 15 或更高版本。`,
         ],
       },
       picksTable: {
@@ -2108,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheon da a Claude Code, Codex, Cursor y otros agentes una memoria común en archivos de tu equipo, y su app para Mac añade notas, tareas y agentes programados.** El chat de la app puede usar un modelo local con Ollama o LM Studio, o tu propia clave de OpenRouter. Es de pago: 1 $ la primera semana y después un plan Pro.`,
           `${factsLine('akatheon', 'es', LABELS.es)}`,
-          `Descártalo si usas un Mac con Intel, que según la [página de descarga](https://www.akatheon.com/download) no puede ejecutarlo, o si quieres una app gratuita o de código abierto.`,
+          `Descártalo si usas un Mac con Intel, que según la [página de descarga](https://www.akatheon.com/download) no puede ejecutarlo, o si quieres una app gratuita o de código abierto. La app para Mac necesita macOS 15 o posterior.`,
         ],
       },
       picksTable: {
@@ -2397,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Akatheon dá ao Claude Code, Codex, Cursor e outros agentes uma memória comum em arquivos no seu computador, e o app para Mac acrescenta notas, tarefas e agentes agendados.** O chat do app pode usar um modelo local pelo Ollama ou LM Studio, ou sua própria chave do OpenRouter. É pago: US$ 1 na primeira semana e depois um plano Pro.`,
           `${factsLine('akatheon', 'pt', LABELS.pt)}`,
-          `Deixe de lado se você usa um Mac com Intel, que segundo a [página de download](https://www.akatheon.com/download) não roda o app, ou se quer um app gratuito ou de código aberto.`,
+          `Deixe de lado se você usa um Mac com Intel, que segundo a [página de download](https://www.akatheon.com/download) não roda o app, ou se quer um app gratuito ou de código aberto. O app para Mac exige macOS 15 ou posterior.`,
         ],
       },
       picksTable: {
@@ -2686,7 +2686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**يمنح Akatheon أدوات Claude Code وCodex وCursor وغيرها ذاكرة مشتركة محفوظة في ملفات على حاسوبك، ويضيف تطبيقه على ماك الملاحظات والمهام ووكلاء مجدولين.** يمكن لمحادثة التطبيق استخدام نموذج محلي عبر Ollama أو LM Studio أو مفتاح OpenRouter الخاص بك. وهو مدفوع: دولار واحد للأسبوع الأول ثم خطة Pro.`,
           `${factsLine('akatheon', 'ar', LABELS.ar)}`,
-          `تجاوزه إن كان جهازك ماك بمعالج Intel، إذ تقول [صفحة التنزيل](https://www.akatheon.com/download) إنه لا يعمل عليه، أو إن أردت تطبيقًا مجانيًا أو مفتوح المصدر.`,
+          `تجاوزه إن كان جهازك ماك بمعالج Intel، إذ تقول [صفحة التنزيل](https://www.akatheon.com/download) إنه لا يعمل عليه، أو إن أردت تطبيقًا مجانيًا أو مفتوح المصدر. يحتاج تطبيق ماك إلى macOS 15 أو أحدث.`,
         ],
       },
       picksTable: {
@@ -2975,7 +2975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Akatheon은 Claude Code, Codex, Cursor 등에 내 컴퓨터의 파일로 저장되는 공유 기억을 제공하며, Mac 앱에는 메모, 할 일, 일정 실행 에이전트가 더해집니다.** 앱의 채팅은 Ollama나 LM Studio의 로컬 모델 또는 본인의 OpenRouter 키를 쓸 수 있습니다. 유료로, 첫 주 1달러 이후 Pro 요금제입니다.`,
           `${factsLine('akatheon', 'ko', LABELS.ko)}`,
-          `Intel Mac을 쓴다면 [다운로드 페이지](https://www.akatheon.com/download)에 따르면 실행되지 않으므로, 또는 무료나 오픈 소스 앱을 원한다면 건너뛰십시오.`,
+          `Intel Mac을 쓴다면 [다운로드 페이지](https://www.akatheon.com/download)에 따르면 실행되지 않으므로, 또는 무료나 오픈 소스 앱을 원한다면 건너뛰십시오. Mac 앱은 macOS 15 이상이 필요합니다.`,
         ],
       },
       picksTable: {

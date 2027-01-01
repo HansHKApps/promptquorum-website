@@ -109,7 +109,7 @@ export const copy: ListCopy = {
       role: 'Apple 실리콘용 코딩 에이전트 공유 기억',
       bestFor: '코딩 에이전트 공유 기억',
       why: '**Akatheon은 Claude Code, Codex, Cursor 등에 내 컴퓨터의 파일로 저장되는 공유 기억을 제공하며, Mac 앱에는 메모, 할 일, 일정 실행 에이전트가 더해집니다.** 앱의 채팅은 Ollama나 LM Studio의 로컬 모델 또는 본인의 OpenRouter 키를 쓸 수 있습니다. 유료로, 첫 주 1달러 이후 Pro 요금제입니다.',
-      skip: 'Intel Mac을 쓴다면 [다운로드 페이지](https://www.akatheon.com/download)에 따르면 실행되지 않으므로, 또는 무료나 오픈 소스 앱을 원한다면 건너뛰십시오.',
+      skip: 'Intel Mac을 쓴다면 [다운로드 페이지](https://www.akatheon.com/download)에 따르면 실행되지 않으므로, 또는 무료나 오픈 소스 앱을 원한다면 건너뛰십시오. Mac 앱은 macOS 15 이상이 필요합니다.',
     },
   ],
   table: {

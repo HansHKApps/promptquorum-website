@@ -109,7 +109,7 @@ export const copy: ListCopy = {
       role: 'Mémoire commune pour agents de code sur Apple silicon',
       bestFor: 'Une mémoire pour les agents de code',
       why: '**Akatheon donne à Claude Code, Codex, Cursor et d’autres agents une mémoire commune en fichiers sur votre ordinateur, et son application Mac ajoute notes, tâches et agents programmés.** La discussion intégrée peut utiliser un modèle local via Ollama ou LM Studio, ou votre propre clé OpenRouter. Le logiciel est payant : 1 $ la première semaine, puis une offre Pro.',
-      skip: 'Passez votre chemin si vous avez un Mac Intel, que la [page de téléchargement](https://www.akatheon.com/download) dit non pris en charge, ou si vous voulez une application gratuite ou open source.',
+      skip: 'Passez votre chemin si vous avez un Mac Intel, que la [page de téléchargement](https://www.akatheon.com/download) dit non pris en charge, ou si vous voulez une application gratuite ou open source. L’application Mac exige macOS 15 ou plus récent.',
     },
   ],
   table: {

@@ -109,7 +109,7 @@ export const copy: ListCopy = {
       role: 'Appleシリコン向けのコーディングエージェント共有記憶',
       bestFor: 'コーディングエージェントの共有記憶',
       why: '**Akatheonは、Claude CodeやCodex、Cursorなどに手元のファイルで保存する共通の記憶を持たせ、MacアプリではメモやToDo、定期実行のエージェントも使えます。** アプリ内チャットはOllamaやLM Studioのローカルモデル、または自分のOpenRouterキーを利用できます。有料で、最初の1週間は1ドル、その後はProプランです。',
-      skip: 'Intel Macでは[ダウンロードページ](https://www.akatheon.com/download)によれば動きません。無料やオープンソースを求める場合も向きません。',
+      skip: 'Intel Macでは[ダウンロードページ](https://www.akatheon.com/download)によれば動きません。無料やオープンソースを求める場合も向きません。MacアプリにはmacOS 15以降が必要です。',
     },
   ],
   table: {

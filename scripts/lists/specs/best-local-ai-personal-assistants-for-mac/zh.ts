@@ -109,7 +109,7 @@ export const copy: ListCopy = {
       role: 'Apple 芯片上的编程智能体共享记忆',
       bestFor: '编程智能体共用记忆',
       why: '**Akatheon 让 Claude Code、Codex、Cursor 等智能体共用一份以文件形式存在您电脑上的记忆，其 Mac 应用还提供笔记、待办和定时运行的智能体。** 应用内聊天可通过 Ollama 或 LM Studio 使用本地模型，也可用您自己的 OpenRouter 密钥。它需付费：首周 1 美元，之后为 Pro 方案。',
-      skip: '如果您使用 Intel Mac（[下载页面](https://www.akatheon.com/download)称无法运行），或想要免费或开源应用，请略过它。',
+      skip: '如果您使用 Intel Mac（[下载页面](https://www.akatheon.com/download)称无法运行），或想要免费或开源应用，请略过它。Mac 应用需要 macOS 15 或更高版本。',
     },
   ],
   table: {

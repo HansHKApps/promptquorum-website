@@ -109,7 +109,7 @@ export const copy: ListCopy = {
       role: 'Gemeinsames Gedächtnis für Coding-Agenten auf Apple Silicon',
       bestFor: 'Ein Gedächtnis für Coding-Agenten',
       why: '**Akatheon gibt Claude Code, Codex, Cursor und anderen Agenten ein gemeinsames Gedächtnis in Dateien auf Ihrem Rechner, und die Mac-App ergänzt Notizen, Aufgaben und Agenten nach Zeitplan.** Der Chat der App kann ein lokales Modell über Ollama oder LM Studio oder Ihren eigenen OpenRouter-Schlüssel nutzen. Es kostet Geld: 1 $ in der ersten Woche, danach ein Pro-Tarif.',
-      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac nutzen, denn laut [Download-Seite](https://www.akatheon.com/download) läuft es dort nicht, oder wenn Sie eine kostenlose oder quelloffene App wollen.',
+      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac nutzen, denn laut [Download-Seite](https://www.akatheon.com/download) läuft es dort nicht, oder wenn Sie eine kostenlose oder quelloffene App wollen. Die Mac-App braucht macOS 15 oder neuer.',
     },
   ],
   table: {

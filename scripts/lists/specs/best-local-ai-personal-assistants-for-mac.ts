@@ -120,7 +120,7 @@ export const en: ListCopy = {
       role: 'Shared Memory for Coding Agents on Apple Silicon',
       bestFor: 'One memory for coding agents',
       why: '**Akatheon gives Claude Code, Codex, Cursor and other agents one memory kept in files on your computer, and its Mac app adds notes, to-dos and agents that run on a schedule.** The app’s chat can use a local model through Ollama or LM Studio, or your own OpenRouter key. It is paid: $1 for the first week, then a Pro plan.',
-      skip: 'Skip it if you use an Intel Mac, since the maker’s [download page](https://www.akatheon.com/download) says it cannot run it, or if you want a free or open-source app.',
+      skip: 'Skip it if you use an Intel Mac, since the maker’s [download page](https://www.akatheon.com/download) says it cannot run it, or if you want a free or open-source app. The Mac app needs macOS 15 or later.',
     },
   ],
   table: {
