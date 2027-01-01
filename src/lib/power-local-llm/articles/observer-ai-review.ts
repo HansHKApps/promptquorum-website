@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Version 3.4.2, 18 December 2026; desktop, iOS and Android builds.",
           "Local models through the bundled llama.cpp or your own OpenAI-compatible server.",
-          "Alerts by email, Telegram, Discord, Pushover, SMS, WhatsApp or call.",
+          "Alerts by email, Telegram, Discord, Pushover, SMS, WhatsApp or call; SMS, WhatsApp and calls may need a paid plan.",
           "Paid hosted tiers add cloud credits and higher limits."
         ],
         callouts: [
@@ -426,8 +426,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    title: "Observer AI Review: Lokale Agenten behalten den Bildschirm",
-    seoTitle: "Observer AI Review: Lokale Agenten behalten den Bildschirm",
+    title: "Observer AI Review: Lokale Agenten für Ihren Bildschirm",
+    seoTitle: "Observer AI Review: Lokale Agenten für Ihren Bildschirm",
     intro: "[Observer AI](https://observer-ai.com) ist ein quelloffenes (AGPL-3.0) Gerüst für kleine Agenten, die Bildschirm, Kamera oder Mikrofon beobachten. Das neueste Release ist Version 3.4.2 vom 18. Dezember 2026, und im Hauptzweig gab es am 23. Dezember 2026 einen Commit.",
     metaDescription: "Observer AI: quelloffene Agenten beobachten Bildschirm, Kamera oder Mikrofon mit lokalem Modell und wecken per MCP einen Coding-Agenten. Einrichtung.",
     twitterDescription: "Observer AI: quelloffene Agenten beobachten Bildschirm, Kamera oder Mikrofon mit lokalem Modell und wecken per MCP einen Coding-Agenten. Einrichtung.",
@@ -548,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Version 3.4.2 vom 18. Dezember 2026; Desktop, iOS und Android.",
           "Lokale Modelle über das mitgelieferte llama.cpp oder einen eigenen OpenAI-kompatiblen Server.",
-          "Alarme per E-Mail, Telegram, Discord, Pushover, SMS, WhatsApp oder Anruf.",
+          "Alarme per E-Mail, Telegram, Discord, Pushover, SMS, WhatsApp oder Anruf; SMS, WhatsApp und Anrufe setzen womöglich einen Bezahltarif voraus.",
           "Bezahltarife bringen Cloud-Guthaben und höhere Grenzen."
         ],
         callouts: [
@@ -761,8 +761,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    title: "Observer AI Review : des agents locaux surveillent l’écran",
-    seoTitle: "Observer AI Review : des agents locaux surveillent l’écran",
+    title: "Avis sur Observer AI : des agents surveillent l’écran",
+    seoTitle: "Avis sur Observer AI : des agents surveillent l’écran",
     intro: "[Observer AI](https://observer-ai.com) est un cadre open source (AGPL-3.0) pour de petits agents qui observent un écran, une caméra ou un micro. La dernière version est la 3.4.2 du 18 décembre 2026, et la branche principale a reçu un commit le 23 décembre 2026.",
     metaDescription: "Observer AI, open source : des agents surveillent écran, caméra ou micro avec un modèle local et réveillent un agent de code via MCP. Installation.",
     twitterDescription: "Observer AI, open source : des agents surveillent écran, caméra ou micro avec un modèle local et réveillent un agent de code via MCP. Installation.",
@@ -883,7 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Version 3.4.2 du 18 décembre 2026 ; bureau, iOS et Android.",
           "Modèles locaux via llama.cpp intégré ou votre propre serveur compatible OpenAI.",
-          "Alertes par e-mail, Telegram, Discord, Pushover, SMS, WhatsApp ou appel.",
+          "Alertes par e-mail, Telegram, Discord, Pushover, SMS, WhatsApp ou appel ; les SMS, WhatsApp et appels peuvent exiger une offre payante.",
           "Les offres payantes ajoutent des crédits cloud et des limites plus hautes."
         ],
         callouts: [
@@ -1096,8 +1096,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    title: "Observer AI Review: agentes locales que miran la pantalla",
-    seoTitle: "Observer AI Review: agentes locales que miran la pantalla",
+    title: "Reseña de Observer AI: agentes que miran tu pantalla",
+    seoTitle: "Reseña de Observer AI: agentes que miran tu pantalla",
     intro: "[Observer AI](https://observer-ai.com) es un marco de código abierto (AGPL-3.0) para pequeños agentes que observan una pantalla, cámara o micrófono. La última versión es la 3.4.2 del 18 de diciembre de 2026, y la rama principal recibió un commit el 23 de diciembre de 2026.",
     metaDescription: "Observer AI, de código abierto: agentes que vigilan pantalla, cámara o micrófono con un modelo local y despiertan a un agente de código por MCP.",
     twitterDescription: "Observer AI, de código abierto: agentes que vigilan pantalla, cámara o micrófono con un modelo local y despiertan a un agente de código por MCP.",
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Versión 3.4.2, del 18 de diciembre de 2026; escritorio, iOS y Android.",
           "Modelos locales con el llama.cpp incluido o tu propio servidor compatible con OpenAI.",
-          "Alertas por correo, Telegram, Discord, Pushover, SMS, WhatsApp o llamada.",
+          "Alertas por correo, Telegram, Discord, Pushover, SMS, WhatsApp o llamada; SMS, WhatsApp y llamadas pueden exigir un plan de pago.",
           "Los planes de pago añaden créditos en la nube y límites más altos."
         ],
         callouts: [
@@ -1431,8 +1431,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    title: "Observer AI Review: agentes locais que observam a tela",
-    seoTitle: "Observer AI Review: agentes locais que observam a tela",
+    title: "Análise do Observer AI: agentes locais que observam a tela",
+    seoTitle: "Análise do Observer AI: agentes locais que observam a tela",
     intro: "O [Observer AI](https://observer-ai.com) é uma estrutura de código aberto (AGPL-3.0) para pequenos agentes que observam tela, câmera ou microfone. A versão mais recente é a 3.4.2, de 18 de dezembro de 2026, e o ramo principal recebeu um commit em 23 de dezembro de 2026.",
     metaDescription: "Observer AI, código aberto: agentes observam tela, câmera ou microfone com um modelo local e acordam um agente de código via MCP. Instalação.",
     twitterDescription: "Observer AI, código aberto: agentes observam tela, câmera ou microfone com um modelo local e acordam um agente de código via MCP. Instalação.",
@@ -1553,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Versão 3.4.2, de 18 de dezembro de 2026; desktop, iOS e Android.",
           "Modelos locais pelo llama.cpp incluído ou por um servidor seu compatível com OpenAI.",
-          "Alertas por e-mail, Telegram, Discord, Pushover, SMS, WhatsApp ou ligação.",
+          "Alertas por e-mail, Telegram, Discord, Pushover, SMS, WhatsApp ou ligação; SMS, WhatsApp e ligações podem exigir um plano pago.",
           "Planos pagos acrescentam créditos na nuvem e limites maiores."
         ],
         callouts: [
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "2026年12月18日の3.4.2版。デスクトップ、iOS、Androidに対応。",
           "同梱のllama.cppか、自前のOpenAI互換サーバーでローカルモデルを使用。",
-          "通知はメール、Telegram、Discord、Pushover、SMS、WhatsApp、通話。",
+          "通知はメール、Telegram、Discord、Pushover、SMS、WhatsApp、通話。SMS、WhatsApp、通話は有料プランが必要な場合があります。",
           "有料プランはクラウド利用枠と上限を拡大。"
         ],
         callouts: [
@@ -2223,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "3.4.2 版,发布于 2026年12月18日;支持桌面、iOS 和 Android。",
           "可用内置 llama.cpp 或自己的 OpenAI 兼容服务器运行本地模型。",
-          "提醒方式包括邮件、Telegram、Discord、Pushover、短信、WhatsApp 和电话。",
+          "提醒方式包括邮件、Telegram、Discord、Pushover、短信、WhatsApp 和电话；其中短信、WhatsApp 和电话可能需要付费套餐。",
           "付费档增加云端额度并提高上限。"
         ],
         callouts: [
@@ -2558,7 +2558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "الإصدار 3.4.2 بتاريخ 18 ديسمبر 2026؛ سطح المكتب وiOS وAndroid.",
           "نماذج محلية عبر llama.cpp المرفق أو خادم خاص متوافق مع OpenAI.",
-          "تنبيهات بالبريد أو Telegram أو Discord أو Pushover أو SMS أو WhatsApp أو مكالمة.",
+          "تنبيهات بالبريد أو Telegram أو Discord أو Pushover أو SMS أو WhatsApp أو مكالمة؛ وقد تتطلب رسائل SMS وWhatsApp والمكالمات خطة مدفوعة.",
           "تضيف الخطط المدفوعة أرصدة سحابية وحدوداً أعلى."
         ],
         callouts: [
@@ -2893,7 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "2026년 12월 18일의 3.4.2 버전, 데스크톱·iOS·Android 지원.",
           "포함된 llama.cpp 또는 직접 운영하는 OpenAI 호환 서버로 로컬 모델 사용.",
-          "이메일, Telegram, Discord, Pushover, SMS, WhatsApp, 통화 알림.",
+          "이메일, Telegram, Discord, Pushover, SMS, WhatsApp, 통화 알림. SMS, WhatsApp, 통화는 유료 요금제가 필요할 수 있습니다.",
           "유료 요금제는 클라우드 크레딧과 한도를 늘립니다."
         ],
         callouts: [

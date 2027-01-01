@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "On a 16 GB machine, start with a small model such as Nemotron 3 Nano 4B.",
           "macOS blocks the unsigned disk image: System Settings → Privacy & Security → Open Anyway, if you trust the download.",
           "The AppImage needs FUSE; without it, set `APPIMAGE_EXTRACT_AND_RUN=1`.",
-          "After updating to 1.6: choose Ollama again, re-enter Knowledge API keys, clear old logs in Settings → Diagnostics (they hold chat text) and, on Windows, make a new backup."
+          "After updating to 1.6: choose Ollama again, re-enter Knowledge API keys, clear old logs in Settings → Diagnostics and the debug logs in Settings → Privacy & data (old logs hold chat text) and, on Windows, make a new backup."
         ]
       },
       privacy: {
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Auf einem 16-GB-Rechner mit einem kleinen Modell wie Nemotron 3 Nano 4B beginnen.",
           "macOS blockiert das nicht signierte Disk-Image: Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“, wenn Sie dem Download trauen.",
           "Das AppImage braucht FUSE; ohne FUSE `APPIMAGE_EXTRACT_AND_RUN=1` setzen.",
-          "Nach dem Update auf 1.6: Ollama neu auswählen, Knowledge-API-Schlüssel neu eingeben, alte Logs unter Einstellungen → Diagnostics löschen (sie enthalten Chattext) und unter Windows ein neues Backup anlegen."
+          "Nach dem Update auf 1.6: Ollama neu auswählen, Knowledge-API-Schlüssel neu eingeben, alte Logs unter Einstellungen → Diagnostics und die Debug-Logs unter Einstellungen → Privacy & data löschen (alte Logs enthalten Chattext) und unter Windows ein neues Backup anlegen."
         ]
       },
       privacy: {
@@ -1021,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "En un equipo de 16 GB, empieza con un modelo pequeño como Nemotron 3 Nano 4B.",
           "macOS bloquea la imagen sin firmar: Ajustes del Sistema → Privacidad y seguridad → «Abrir igualmente», si confías en la descarga.",
           "El AppImage necesita FUSE; sin él, define `APPIMAGE_EXTRACT_AND_RUN=1`.",
-          "Tras actualizar a 1.6: vuelve a elegir Ollama, reintroduce las claves API de Knowledge, borra los registros antiguos en Ajustes → Diagnostics (contienen texto de chat) y, en Windows, haz una copia de seguridad nueva."
+          "Tras actualizar a 1.6: vuelve a elegir Ollama, reintroduce las claves API de Knowledge, borra los registros antiguos en Ajustes → Diagnostics y los de depuración en Ajustes → Privacy & data (contienen texto de chat) y, en Windows, haz una copia de seguridad nueva."
         ]
       },
       privacy: {
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sur une machine de 16 Go, commencez par un petit modèle comme Nemotron 3 Nano 4B.",
           "macOS bloque l’image disque non signée : Réglages Système → Confidentialité et sécurité → « Ouvrir quand même », si vous faites confiance au téléchargement.",
           "L’AppImage demande FUSE ; sinon, définissez `APPIMAGE_EXTRACT_AND_RUN=1`.",
-          "Après la mise à jour en 1.6 : resélectionnez Ollama, ressaisissez les clés API Knowledge, effacez les anciens journaux dans Réglages → Diagnostics (ils contiennent du texte de chat) et, sous Windows, refaites une sauvegarde."
+          "Après la mise à jour en 1.6 : resélectionnez Ollama, ressaisissez les clés API Knowledge, effacez les anciens journaux dans Réglages → Diagnostics et les journaux de débogage dans Réglages → Privacy & data (ils contiennent du texte de chat) et, sous Windows, refaites une sauvegarde."
         ]
       },
       privacy: {
@@ -1709,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Em um computador de 16 GB, comece com um modelo pequeno como o Nemotron 3 Nano 4B.",
           "O macOS bloqueia a imagem sem assinatura: Ajustes do Sistema → Privacidade e Segurança → “Abrir Mesmo Assim”, se você confia no download.",
           "O AppImage precisa de FUSE; sem ele, defina `APPIMAGE_EXTRACT_AND_RUN=1`.",
-          "Depois de atualizar para a 1.6: escolha o Ollama de novo, informe novamente as chaves de API do Knowledge, apague os logs antigos em Configurações → Diagnostics (eles contêm texto de chat) e, no Windows, faça um novo backup."
+          "Depois de atualizar para a 1.6: escolha o Ollama de novo, informe novamente as chaves de API do Knowledge, apague os logs antigos em Configurações → Diagnostics e os logs de depuração em Configurações → Privacy & data (eles contêm texto de chat) e, no Windows, faça um novo backup."
         ]
       },
       privacy: {
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "16 GBのマシンでは、Nemotron 3 Nano 4Bのような小さいモデルから始めます。",
           "macOSが未署名のディスクイメージを止める：ダウンロードを信頼できる場合は「システム設定」→「プライバシーとセキュリティ」→「このまま開く」。",
           "AppImageにはFUSEが必要です。ない場合は `APPIMAGE_EXTRACT_AND_RUN=1` を設定します。",
-          "1.6への更新後：Ollamaを選び直し、KnowledgeのAPIキーを再入力し、「Settings → Diagnostics」で古いログ（チャット本文を含む）を消し、Windowsでは新しいバックアップを作ります。"
+          "1.6への更新後：Ollamaを選び直し、KnowledgeのAPIキーを再入力し、「Settings → Diagnostics」の古いログと「Settings → Privacy & data」のデバッグログ（チャット本文を含む）を消し、Windowsでは新しいバックアップを作ります。"
         ]
       },
       privacy: {
@@ -2397,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "16 GB 内存的机器先用 Nemotron 3 Nano 4B 这类小模型。",
           "macOS 拦截未签名磁盘镜像：若信任下载来源，在“系统设置 → 隐私与安全性”中点“仍要打开”。",
           "AppImage 需要 FUSE；没有时设置 `APPIMAGE_EXTRACT_AND_RUN=1`。",
-          "升级到 1.6 后：重新选择 Ollama，重新输入 Knowledge API 密钥，在“Settings → Diagnostics”清除旧日志（含对话内容），Windows 上重新备份。"
+          "升级到 1.6 后：重新选择 Ollama，重新输入 Knowledge API 密钥，在“Settings → Diagnostics”清除旧日志、在“Settings → Privacy & data”清除调试日志（含对话内容），Windows 上重新备份。"
         ]
       },
       privacy: {
@@ -2741,7 +2741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "على جهاز بذاكرة 16 GB ابدأ بنموذج صغير مثل Nemotron 3 Nano 4B.",
           "يحظر macOS صورة القرص غير الموقعة: إعدادات النظام ← الخصوصية والأمن ← «فتح على أي حال» إن كنت تثق بالتنزيل.",
           "يحتاج AppImage إلى FUSE، وبدونه اضبط `APPIMAGE_EXTRACT_AND_RUN=1`.",
-          "بعد التحديث إلى 1.6: اختر Ollama مجددًا، وأعد إدخال مفاتيح Knowledge API، وامسح السجلات القديمة من Settings → Diagnostics (فيها نص المحادثات)، وعلى Windows أنشئ نسخة احتياطية جديدة."
+          "بعد التحديث إلى 1.6: اختر Ollama مجددًا، وأعد إدخال مفاتيح Knowledge API، وامسح السجلات القديمة من Settings → Diagnostics وسجلات التصحيح من Settings → Privacy & data (فيها نص المحادثات)، وعلى Windows أنشئ نسخة احتياطية جديدة."
         ]
       },
       privacy: {
@@ -3085,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "16 GB 컴퓨터에서는 Nemotron 3 Nano 4B 같은 작은 모델부터 시작합니다.",
           "macOS가 서명 없는 디스크 이미지를 막으면, 다운로드를 신뢰할 때 시스템 설정 → 개인정보 보호 및 보안 → ‘확인 없이 열기’를 선택합니다.",
           "AppImage는 FUSE가 필요하며 없으면 `APPIMAGE_EXTRACT_AND_RUN=1`을 설정합니다.",
-          "1.6으로 업데이트한 뒤에는 Ollama를 다시 선택하고 Knowledge API 키를 다시 입력하며, Settings → Diagnostics에서 오래된 로그(채팅 본문 포함)를 지우고 Windows에서는 새 백업을 만듭니다."
+          "1.6으로 업데이트한 뒤에는 Ollama를 다시 선택하고 Knowledge API 키를 다시 입력하며, Settings → Diagnostics에서 오래된 로그를, Settings → Privacy & data에서 디버그 로그를 지우고(채팅 본문 포함) Windows에서는 새 백업을 만듭니다."
         ]
       },
       privacy: {
