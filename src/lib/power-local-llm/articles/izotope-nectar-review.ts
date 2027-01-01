@@ -146,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Release: version 5.0.0, dated 23 November 2026, so no stale-project warning applies.",
           "Assistant: iZotope says Vocal Assistant analyses your sound and builds a chain; its FAQ calls the assistance AI-powered.",
-          "Moments: lyrics-based effects in ARA hosts; per the user guide the transcription runs on your computer.",
+          "Moments: lyrics-based effects in ARA hosts; per the user guide the transcription runs on your computer. Not in Ableton Live or FL Studio at launch.",
           "Price: $249 once, or through iZotope’s subscription at $25 a month (Pro)."
         ],
         "callouts": [
@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Operating system:** macOS Sequoia 15.8, Tahoe 26.7 or Golden Gate 27.2; Windows 10 22H2 or Windows 11 (the product page says 26H2, the release notes 24H2).",
           "**Formats:** AU, AAX and VST3, 64-bit only; the ARA formats exist for Moments.",
-          "**Moments hosts:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro and REAPER (VST3); per the [user guide](https://docs.izotope.com/nectar5/docs/moments/), Logic Pro runs ARA under Rosetta on Apple silicon Macs, or on Intel Macs.",
+          "**Moments hosts:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro and REAPER (VST3); per the [user guide](https://docs.izotope.com/nectar5/docs/moments/), Logic Pro runs ARA under Rosetta on Apple silicon Macs, or on Intel Macs. At launch, Moments is not supported in Ableton Live or FL Studio, per [iZotope’s blog](https://izotope.com/community/blog/text-based-vocal-effects).",
           "**Edition:** Elements has the assistant and core controls, but no Moments, Breath Control or component plug-ins.",
           "**Intel Mac:** check iZotope’s current requirements for Moments and try it in the 10-day trial first."
         ]
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "iZotope Nectar Test",
+    "primaryTerm": "iZotope Nectar Review",
     "targetKeywords": [
       "izotope nectar Test",
       "izotope nectar 5",
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Stand: Version 5.0.0 vom 23. November 2026, daher kein Warnhinweis für veraltete Software.",
           "Assistent: Laut iZotope analysiert Vocal Assistant den Klang und baut eine Kette; die FAQ nennt die Unterstützung KI-gestützt.",
-          "Moments: textbasierte Effekte in ARA-Hosts; laut Handbuch läuft die Transkription auf Ihrem Rechner.",
+          "Moments: textbasierte Effekte in ARA-Hosts; laut Handbuch läuft die Transkription auf Ihrem Rechner. Zum Start nicht in Ableton Live oder FL Studio.",
           "Preis: einmalig $249 oder über das Abo iZotope Pro für $25 im Monat."
         ],
         "callouts": [
@@ -622,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Betriebssystem:** macOS Sequoia 15.8, Tahoe 26.7 oder Golden Gate 27.2; Windows 10 22H2 oder Windows 11 (Produktseite: 26H2, Versionshinweise: 24H2).",
           "**Formate:** AU, AAX und VST3, nur 64 Bit; die ARA-Formate dienen Moments.",
-          "**Moments-Hosts:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro und REAPER (VST3); laut [Handbuch](https://docs.izotope.com/nectar5/docs/moments/) läuft ARA in Logic Pro auf Apple-Chips unter Rosetta, oder auf Intel-Macs.",
+          "**Moments-Hosts:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro und REAPER (VST3); laut [Handbuch](https://docs.izotope.com/nectar5/docs/moments/) läuft ARA in Logic Pro auf Apple-Chips unter Rosetta, oder auf Intel-Macs. Zum Start wird Moments laut [iZotope-Blog](https://izotope.com/community/blog/text-based-vocal-effects) in Ableton Live und FL Studio nicht unterstützt.",
           "**Edition:** Elements hat Assistent und Grundregler, aber weder Moments noch Breath Control noch Einzel-Plug-ins.",
           "**Intel-Mac:** Prüfen Sie die aktuellen Anforderungen von iZotope für Moments und testen Sie es zuerst in der 10-Tage-Testversion."
         ]
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Versión 5.0.0, del 23 de noviembre de 2026, así que no corresponde aviso de proyecto abandonado.",
           "Asistente: iZotope dice que Vocal Assistant analiza el sonido y crea una cadena; su FAQ lo describe como ayuda con IA.",
-          "Moments: efectos según la letra en hosts ARA; según el manual, la transcripción se ejecuta en tu ordenador.",
+          "Moments: efectos según la letra en hosts ARA; según el manual, la transcripción se ejecuta en tu ordenador. En el lanzamiento, no en Ableton Live ni FL Studio.",
           "Precio: $249 en un pago o con la suscripción iZotope Pro por $25 al mes."
         ],
         "callouts": [
@@ -981,7 +981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Sistema:** macOS Sequoia 15.8, Tahoe 26.7 o Golden Gate 27.2; Windows 10 22H2 o Windows 11 (la página del producto dice 26H2 y las notas de versión 24H2).",
           "**Formatos:** AU, AAX y VST3, solo 64 bits; los formatos ARA son para Moments.",
-          "**Hosts para Moments:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro y REAPER (VST3); según el [manual](https://docs.izotope.com/nectar5/docs/moments/), Logic Pro ejecuta ARA con Rosetta en Macs con chip de Apple, o en Macs Intel.",
+          "**Hosts para Moments:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro y REAPER (VST3); según el [manual](https://docs.izotope.com/nectar5/docs/moments/), Logic Pro ejecuta ARA con Rosetta en Macs con chip de Apple, o en Macs Intel. En el lanzamiento, Moments no es compatible con Ableton Live ni FL Studio, según el [blog de iZotope](https://izotope.com/community/blog/text-based-vocal-effects).",
           "**Edición:** Elements trae el asistente y los controles básicos, pero no Moments, Breath Control ni los plug-ins individuales.",
           "**Mac Intel:** consulta los requisitos actuales de iZotope para Moments y pruébalo antes con la prueba de 10 días."
         ]
@@ -1278,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Version 5.0.0 du 23 novembre 2026 : aucun avertissement de logiciel délaissé.",
           "Assistant : selon iZotope, Vocal Assistant analyse le son et construit une chaîne ; la FAQ parle d’assistance par IA.",
-          "Moments : effets pilotés par les paroles dans les hôtes ARA ; selon le manuel, la transcription s’exécute sur votre ordinateur.",
+          "Moments : effets pilotés par les paroles dans les hôtes ARA ; selon le manuel, la transcription s’exécute sur votre ordinateur. Pas dans Ableton Live ni FL Studio au lancement.",
           "Prix : $249 à l’achat ou via l’abonnement iZotope Pro à $25 par mois."
         ],
         "callouts": [
@@ -1340,7 +1340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Système :** macOS Sequoia 15.8, Tahoe 26.7 ou Golden Gate 27.2 ; Windows 10 22H2 ou Windows 11 (26H2 selon la page produit, 24H2 selon les notes de version).",
           "**Formats :** AU, AAX et VST3, en 64 bits uniquement ; les formats ARA servent à Moments.",
-          "**Hôtes Moments :** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro et REAPER (VST3) ; selon le [manuel](https://docs.izotope.com/nectar5/docs/moments/), Logic Pro exécute ARA sous Rosetta sur les Mac à puce Apple, ou sur les Mac Intel.",
+          "**Hôtes Moments :** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro et REAPER (VST3) ; selon le [manuel](https://docs.izotope.com/nectar5/docs/moments/), Logic Pro exécute ARA sous Rosetta sur les Mac à puce Apple, ou sur les Mac Intel. Au lancement, Moments n’est pas pris en charge dans Ableton Live ni FL Studio, selon le [blog d’iZotope](https://izotope.com/community/blog/text-based-vocal-effects).",
           "**Édition :** Elements comprend l’assistant et les réglages de base, sans Moments, Breath Control ni plug-ins séparés.",
           "**Mac Intel :** vérifiez la configuration actuelle d’iZotope pour Moments et essayez-le d’abord avec l’essai de 10 jours."
         ]
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "バージョン5.0.0は2026年11月23日付のため、更新停滞の警告は対象外です。",
           "アシスタント：Vocal Assistantは音を解析してチェーンを組むとされ、FAQはAIによる支援と説明しています。",
-          "Moments：ARAホストで歌詞ベースの効果。マニュアルによると文字起こしはパソコン上で実行されます。",
+          "Moments：ARAホストで歌詞ベースの効果。マニュアルによると文字起こしはパソコン上で実行されます。発売時点ではAbleton LiveとFL Studioは非対応です。",
           "価格：買い切り$249、またはサブスクiZotope Pro（月$25）。"
         ],
         "callouts": [
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**OS：**macOS Sequoia 15.8、Tahoe 26.7、Golden Gate 27.2。Windows 10 22H2またはWindows 11（製品ページは26H2、リリースノートは24H2）。",
           "**形式：**AU、AAX、VST3（64ビットのみ）。ARA形式はMoments用です。",
-          "**Momentsの対応ホスト：** Logic Pro、Pro Tools、Cubase、Nuendo、Fender Studio Pro、REAPER（VST3）。[マニュアル](https://docs.izotope.com/nectar5/docs/moments/)によると、Logic ProのARAはAppleシリコンではRosetta、またはIntel Macで動作します。",
+          "**Momentsの対応ホスト：** Logic Pro、Pro Tools、Cubase、Nuendo、Fender Studio Pro、REAPER（VST3）。[マニュアル](https://docs.izotope.com/nectar5/docs/moments/)によると、Logic ProのARAはAppleシリコンではRosetta、またはIntel Macで動作します。[iZotopeのブログ](https://izotope.com/community/blog/text-based-vocal-effects)によると、発売時点でMomentsはAbleton LiveとFL Studioに対応していません。",
           "**エディション：**Elementsはアシスタントと基本操作のみで、Moments、Breath Control、単体プラグインは含まれません。",
           "**Intel Mac：** Momentsの最新の動作条件をiZotopeで確認し、先に10日間の試用版で試してください。"
         ]
@@ -1996,7 +1996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Versão 5.0.0, de 23 de novembro de 2026; não cabe aviso de projeto parado.",
           "Assistente: a iZotope diz que o Vocal Assistant analisa o som e monta a cadeia; a FAQ fala em assistência com IA.",
-          "Moments: efeitos pela letra em hosts ARA; segundo o manual, a transcrição roda no seu computador.",
+          "Moments: efeitos pela letra em hosts ARA; segundo o manual, a transcrição roda no seu computador. No lançamento, não no Ableton Live nem no FL Studio.",
           "Preço: $249 à vista ou pela assinatura iZotope Pro por $25 ao mês."
         ],
         "callouts": [
@@ -2058,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Sistema:** macOS Sequoia 15.8, Tahoe 26.7 ou Golden Gate 27.2; Windows 10 22H2 ou Windows 11 (26H2 na página do produto, 24H2 nas notas de versão).",
           "**Formatos:** AU, AAX e VST3, apenas 64 bits; os formatos ARA servem ao Moments.",
-          "**Hosts do Moments:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro e REAPER (VST3); segundo o [manual](https://docs.izotope.com/nectar5/docs/moments/), o Logic Pro roda ARA com Rosetta em Macs com chip Apple, ou em Macs Intel.",
+          "**Hosts do Moments:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro e REAPER (VST3); segundo o [manual](https://docs.izotope.com/nectar5/docs/moments/), o Logic Pro roda ARA com Rosetta em Macs com chip Apple, ou em Macs Intel. No lançamento, o Moments não é compatível com Ableton Live nem FL Studio, segundo o [blog da iZotope](https://izotope.com/community/blog/text-based-vocal-effects).",
           "**Edição:** a Elements tem o assistente e os controles básicos, sem Moments, Breath Control nem plug-ins avulsos.",
           "**Mac Intel:** confira os requisitos atuais da iZotope para o Moments e teste antes no período de 10 dias."
         ]
@@ -2355,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "الإصدار 5.0.0 بتاريخ 23 نوفمبر 2026، فلا ينطبق تحذير البرامج المتوقفة.",
           "المساعد: تقول iZotope إن Vocal Assistant يحلل الصوت ويبني السلسلة، وتصف الأسئلة الشائعة المساعدة بأنها مدعومة بالذكاء الاصطناعي.",
-          "Moments: مؤثرات مبنية على الكلمات في مضيفات ARA؛ ووفق الدليل يجري النسخ على حاسوبك.",
+          "Moments: مؤثرات مبنية على الكلمات في مضيفات ARA؛ ووفق الدليل يجري النسخ على حاسوبك. ولا يعمل عند الإطلاق في Ableton Live أو FL Studio.",
           "السعر: $249 دفعة واحدة أو عبر اشتراك iZotope Pro مقابل $25 شهريًا."
         ],
         "callouts": [
@@ -2417,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**نظام التشغيل:** macOS Sequoia 15.8 أو Tahoe 26.7 أو Golden Gate 27.2؛ وWindows 10 22H2 أو Windows 11 (تذكر صفحة المنتج 26H2 وملاحظات الإصدار 24H2).",
           "**الصيغ:** AU وAAX وVST3 بمعمارية 64 بت فقط؛ وصيغ ARA مخصصة لـ Moments.",
-          "**مضيفات Moments:** ‏Logic Pro وPro Tools وCubase وNuendo وFender Studio Pro وREAPER (VST3)؛ ووفق [الدليل](https://docs.izotope.com/nectar5/docs/moments/) يشغّل Logic Pro امتدادات ARA عبر Rosetta على أجهزة Apple silicon أو على أجهزة Intel.",
+          "**مضيفات Moments:** ‏Logic Pro وPro Tools وCubase وNuendo وFender Studio Pro وREAPER (VST3)؛ ووفق [الدليل](https://docs.izotope.com/nectar5/docs/moments/) يشغّل Logic Pro امتدادات ARA عبر Rosetta على أجهزة Apple silicon أو على أجهزة Intel. ووفق [مدونة iZotope](https://izotope.com/community/blog/text-based-vocal-effects)، لا يدعم Moments عند الإطلاق Ableton Live ولا FL Studio.",
           "**النسخة:** تضم Elements المساعد والتحكمات الأساسية دون Moments أو Breath Control أو الإضافات المنفصلة.",
           "**أجهزة Mac بمعالج Intel:** تحقق من متطلبات iZotope الحالية لـ Moments وجرّبها أولًا خلال فترة 10 أيام."
         ]
@@ -2714,7 +2714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "版本 5.0.0，日期 2026年11月23日，不适用停更警告。",
           "助手：iZotope 称 Vocal Assistant 会分析声音并搭建处理链，常见问题中称其为 AI 辅助。",
-          "Moments：在 ARA 宿主中按歌词添加效果；手册称转写在你的电脑上进行。",
+          "Moments：在 ARA 宿主中按歌词添加效果；手册称转写在你的电脑上进行。发布时不支持 Ableton Live 和 FL Studio。",
           "价格：买断 $249，或订阅 iZotope Pro（每月 $25）。"
         ],
         "callouts": [
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**操作系统：**macOS Sequoia 15.8、Tahoe 26.7 或 Golden Gate 27.2；Windows 10 22H2 或 Windows 11（产品页写 26H2，版本说明写 24H2）。",
           "**格式：**AU、AAX、VST3，仅 64 位；ARA 格式供 Moments 使用。",
-          "**Moments 宿主：** Logic Pro、Pro Tools、Cubase、Nuendo、Fender Studio Pro、REAPER（VST3）；据[手册](https://docs.izotope.com/nectar5/docs/moments/)，Logic Pro 在 Apple 芯片 Mac 上经 Rosetta、或在 Intel Mac 上运行 ARA。",
+          "**Moments 宿主：** Logic Pro、Pro Tools、Cubase、Nuendo、Fender Studio Pro、REAPER（VST3）；据[手册](https://docs.izotope.com/nectar5/docs/moments/)，Logic Pro 在 Apple 芯片 Mac 上经 Rosetta、或在 Intel Mac 上运行 ARA。据 [iZotope 博客](https://izotope.com/community/blog/text-based-vocal-effects)，发布时 Moments 不支持 Ableton Live 和 FL Studio。",
           "**版本差异：**Elements 只有助手和基本控制，没有 Moments、Breath Control 和独立插件。",
           "**Intel Mac：** 请查看 iZotope 对 Moments 的最新要求，并先用 10 天试用版验证。"
         ]
@@ -3073,7 +3073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "버전 5.0.0, 2026년 11월 23일자이므로 방치 경고 대상이 아닙니다.",
           "어시스턴트: iZotope는 Vocal Assistant가 소리를 분석해 체인을 만든다고 하며, FAQ는 AI 기반 지원이라고 설명합니다.",
-          "Moments: ARA 호스트에서 가사 기반 효과. 설명서에 따르면 전사는 컴퓨터에서 실행됩니다.",
+          "Moments: ARA 호스트에서 가사 기반 효과. 설명서에 따르면 전사는 컴퓨터에서 실행됩니다. 출시 시점에는 Ableton Live와 FL Studio를 지원하지 않습니다.",
           "가격: $249 일시 구매 또는 iZotope Pro 구독 월 $25."
         ],
         "callouts": [
@@ -3135,7 +3135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**운영체제:** macOS Sequoia 15.8, Tahoe 26.7, Golden Gate 27.2. Windows 10 22H2 또는 Windows 11(제품 페이지는 26H2, 릴리스 노트는 24H2).",
           "**형식:** AU, AAX, VST3, 64비트 전용. ARA 형식은 Moments용입니다.",
-          "**Moments 호스트:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro, REAPER(VST3). [설명서](https://docs.izotope.com/nectar5/docs/moments/)에 따르면 Logic Pro의 ARA는 Apple 실리콘에서는 Rosetta로, 또는 Intel Mac에서 실행됩니다.",
+          "**Moments 호스트:** Logic Pro, Pro Tools, Cubase, Nuendo, Fender Studio Pro, REAPER(VST3). [설명서](https://docs.izotope.com/nectar5/docs/moments/)에 따르면 Logic Pro의 ARA는 Apple 실리콘에서는 Rosetta로, 또는 Intel Mac에서 실행됩니다. [iZotope 블로그](https://izotope.com/community/blog/text-based-vocal-effects)에 따르면 출시 시점의 Moments는 Ableton Live와 FL Studio를 지원하지 않습니다.",
           "**에디션:** Elements는 어시스턴트와 기본 조작만 있고 Moments, Breath Control, 개별 플러그인은 없습니다.",
           "**Intel Mac:** Moments의 최신 요구 사항을 iZotope에서 확인하고 10일 체험판으로 먼저 써 보십시오."
         ]

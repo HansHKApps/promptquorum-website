@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Hardware Requirements",
         "content": [
-          "****What the maker recommends for the larger local models:** 16 GB of RAM and 8 to 10 GB of NVIDIA graphics memory, per the [Pro documentation](https://transub.cc/docs/pro.html).**"
+          "**What the maker recommends for the larger local models:** 16 GB of RAM and 8 to 10 GB of NVIDIA graphics memory, per the [Pro documentation](https://transub.cc/docs/pro.html)."
         ],
         "items": [
           "**Entry level:** 8 GB of RAM with an integrated GPU or about 4 GB of graphics memory, per the same table.",
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "**The project says media does not need to be uploaded, because recognition and inference translation can run on your GPU.** Optional external translation and cloud language models are the exceptions, and Pro activation checks an order online and re-verifies the licence from time to time."
+          "**The project says media does not need to be uploaded, because recognition and inference translation can run on your GPU.** Optional external translation and cloud language models are the exceptions, and Pro activation checks an order online and re-verifies the licence from time to time. We found no privacy policy on transub.cc."
         ]
       },
       "whoShouldNotUse": {
@@ -468,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "Transub Test",
+    "primaryTerm": "Transub Review",
     "targetKeywords": [
       "Transub Test",
       "Transub Untertitel",
@@ -487,7 +487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel Arc"
     ],
-    "leadAnswerBlock": "**Transub macht laut Projekt aus Video- oder Audiodateien übersetzte Untertitel auf einem Windows-PC, die Spracherkennung läuft auf der eigenen Grafikkarte.** Die Gratisversion deckt den Weg von der Transkription bis zum Einbrennen ab; eine einmalige Pro-Lizenz ergänzt klügere Übersetzung.",
+    "leadAnswerBlock": "**Transub macht laut Projekt aus Video- oder Audiodateien übersetzte Untertitel auf einem Windows-PC, die Spracherkennung kann auf der eigenen Grafikkarte laufen.** Die Gratisversion deckt den Weg von der Transkription bis zum Einbrennen ab; eine einmalige Pro-Lizenz ergänzt klügere Übersetzung.",
     "quickAnswerTop": {
       "de": {
         "question": "Ist Transub kostenlos und läuft es offline?",
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Hardware-Anforderungen",
         "content": [
-          "****Empfehlung des Herstellers für größere lokale Modelle:** 16 GB RAM und 8 bis 10 GB NVIDIA-Grafikspeicher laut [Pro-Dokumentation](https://transub.cc/docs/pro.html).**"
+          "**Empfehlung des Herstellers für größere lokale Modelle:** 16 GB RAM und 8 bis 10 GB NVIDIA-Grafikspeicher laut [Pro-Dokumentation](https://transub.cc/docs/pro.html)."
         ],
         "items": [
           "**Einstieg:** 8 GB RAM mit integrierter GPU oder etwa 4 GB Grafikspeicher laut derselben Tabelle.",
@@ -725,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "**Laut Projekt müssen Medien nicht hochgeladen werden, weil Erkennung und Übersetzung auf Ihrer GPU laufen können.** Ausnahmen sind optionale externe Übersetzer und Cloud-Sprachmodelle; die Pro-Aktivierung prüft die Bestellung online und verifiziert die Lizenz gelegentlich erneut."
+          "**Laut Projekt müssen Medien nicht hochgeladen werden, weil Erkennung und Übersetzung auf Ihrer GPU laufen können.** Ausnahmen sind optionale externe Übersetzer und Cloud-Sprachmodelle; die Pro-Aktivierung prüft die Bestellung online und verifiziert die Lizenz gelegentlich erneut. Eine Datenschutzerklärung haben wir auf transub.cc nicht gefunden."
         ]
       },
       "whoShouldNotUse": {
@@ -856,7 +856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel Arc"
     ],
-    "leadAnswerBlock": "**Transub convierte, según el proyecto, vídeos o audios en subtítulos traducidos en un PC con Windows, con reconocimiento de voz en tu tarjeta gráfica.** La versión gratuita cubre desde la transcripción hasta el incrustado, y Transub Player muestra subtítulos en directo mientras ves la película.",
+    "leadAnswerBlock": "**Transub convierte, según el proyecto, vídeos o audios en subtítulos traducidos en un PC con Windows, con reconocimiento de voz que puede ejecutarse en tu tarjeta gráfica.** La versión gratuita cubre desde la transcripción hasta el incrustado, y una licencia Pro de pago único añade una traducción más inteligente.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Transub es gratis y funciona sin conexión?",
@@ -1052,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Requisitos de hardware",
         "content": [
-          "****Recomendación del autor para los modelos locales grandes:** 16 GB de RAM y 8 a 10 GB de memoria NVIDIA, según la [documentación Pro](https://transub.cc/docs/pro.html).**"
+          "**Recomendación del autor para los modelos locales grandes:** 16 GB de RAM y 8 a 10 GB de memoria NVIDIA, según la [documentación Pro](https://transub.cc/docs/pro.html)."
         ],
         "items": [
           "**Nivel de entrada:** 8 GB de RAM con GPU integrada o unos 4 GB de memoria gráfica, en la misma tabla.",
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "**El proyecto afirma que no hace falta subir los archivos, porque el reconocimiento y la traducción por inferencia pueden ejecutarse en tu GPU.** Las excepciones son los traductores externos y los modelos en la nube opcionales; la activación Pro comprueba el pedido en línea y revalida la licencia de vez en cuando."
+          "**El proyecto afirma que no hace falta subir los archivos, porque el reconocimiento y la traducción por inferencia pueden ejecutarse en tu GPU.** Las excepciones son los traductores externos y los modelos en la nube opcionales; la activación Pro comprueba el pedido en línea y revalida la licencia de vez en cuando. No encontramos una política de privacidad en transub.cc."
         ]
       },
       "whoShouldNotUse": {
@@ -1206,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "readTime": "6 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "test Transub",
+    "primaryTerm": "Transub Review",
     "targetKeywords": [
       "test Transub",
       "Transub sous-titres",
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Intel Arc"
     ],
-    "leadAnswerBlock": "**Transub transforme, selon le projet, des fichiers vidéo ou audio en sous-titres traduits sur un PC Windows, avec une reconnaissance vocale sur votre carte graphique.** La version gratuite couvre la chaîne de la transcription à l’incrustation ; une licence Pro à achat unique ajoute une traduction plus fine.",
+    "leadAnswerBlock": "**Transub transforme, selon le projet, des fichiers vidéo ou audio en sous-titres traduits sur un PC Windows, avec une reconnaissance vocale pouvant tourner sur votre carte graphique.** La version gratuite couvre la chaîne de la transcription à l’incrustation ; une licence Pro à achat unique ajoute une traduction plus fine.",
     "quickAnswerTop": {
       "fr": {
         "question": "Transub est-il gratuit et fonctionne-t-il hors ligne ?",
@@ -1421,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Configuration matérielle",
         "content": [
-          "****Conseil de l’éditeur pour les gros modèles locaux :** 16 Go de RAM et 8 à 10 Go de mémoire NVIDIA, selon la [documentation Pro](https://transub.cc/docs/pro.html).**"
+          "**Conseil de l’éditeur pour les gros modèles locaux :** 16 Go de RAM et 8 à 10 Go de mémoire NVIDIA, selon la [documentation Pro](https://transub.cc/docs/pro.html)."
         ],
         "items": [
           "**Entrée de gamme :** 8 Go de RAM avec GPU intégré ou environ 4 Go de mémoire graphique, même tableau.",
@@ -1463,7 +1463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "**Selon le projet, il n’est pas nécessaire d’envoyer les fichiers, la reconnaissance et la traduction pouvant tourner sur votre GPU.** Les traducteurs externes et les modèles cloud facultatifs font exception ; l’activation Pro vérifie la commande en ligne et revalide la licence de temps à autre."
+          "**Selon le projet, il n’est pas nécessaire d’envoyer les fichiers, la reconnaissance et la traduction pouvant tourner sur votre GPU.** Les traducteurs externes et les modèles cloud facultatifs font exception ; l’activation Pro vérifie la commande en ligne et revalide la licence de temps à autre. Nous n’avons pas trouvé de politique de confidentialité sur transub.cc."
         ]
       },
       "whoShouldNotUse": {
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "必要なハードウェア",
         "content": [
-          "****大きいローカルモデル向けの開発者推奨：** RAM 16GBとNVIDIAのVRAM 8〜10GB（[Proドキュメント](https://transub.cc/docs/pro.html)）。**"
+          "**大きいローカルモデル向けの開発者推奨：** RAM 16GBとNVIDIAのVRAM 8〜10GB（[Proドキュメント](https://transub.cc/docs/pro.html)）。"
         ],
         "items": [
           "**入門：** RAM 8GBと内蔵GPU、または約4GBのVRAM（同じ表）。",
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "**開発元は、認識と推論翻訳をGPUで実行できるため、素材をアップロードする必要はないとしています。** 任意の外部翻訳やクラウドのLLMは例外で、Proの認証は注文をオンラインで確認し、ときどきライセンスを再確認します。"
+          "**開発元は、認識と推論翻訳をGPUで実行できるため、素材をアップロードする必要はないとしています。** 任意の外部翻訳やクラウドのLLMは例外で、Proの認証は注文をオンラインで確認し、ときどきライセンスを再確認します。transub.ccにプライバシーポリシーは見つかりませんでした。"
         ]
       },
       "whoShouldNotUse": {
@@ -2159,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Requisitos de hardware",
         "content": [
-          "****Recomendação do autor para modelos locais grandes:** 16 GB de RAM e 8 a 10 GB de memória NVIDIA, segundo a [documentação Pro](https://transub.cc/docs/pro.html).**"
+          "**Recomendação do autor para modelos locais grandes:** 16 GB de RAM e 8 a 10 GB de memória NVIDIA, segundo a [documentação Pro](https://transub.cc/docs/pro.html)."
         ],
         "items": [
           "**Entrada:** 8 GB de RAM com GPU integrada ou cerca de 4 GB de memória de vídeo, na mesma tabela.",
@@ -2201,7 +2201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "**O projeto afirma que não é preciso enviar os arquivos, pois o reconhecimento e a tradução por inferência podem rodar na sua GPU.** Tradutores externos e modelos na nuvem, opcionais, são exceções; a ativação Pro confere o pedido online e revalida a licença de tempos em tempos."
+          "**O projeto afirma que não é preciso enviar os arquivos, pois o reconhecimento e a tradução por inferência podem rodar na sua GPU.** Tradutores externos e modelos na nuvem, opcionais, são exceções; a ativação Pro confere o pedido online e revalida a licença de tempos em tempos. Não encontramos política de privacidade em transub.cc."
         ]
       },
       "whoShouldNotUse": {
@@ -2528,7 +2528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "متطلبات العتاد",
         "content": [
-          "****توصية المطوّر للنماذج المحلية الأكبر:** ذاكرة 16 غيغابايت و8 إلى 10 غيغابايت من ذاكرة NVIDIA، وفق [توثيق Pro](https://transub.cc/docs/pro.html).**"
+          "**توصية المطوّر للنماذج المحلية الأكبر:** ذاكرة 16 غيغابايت و8 إلى 10 غيغابايت من ذاكرة NVIDIA، وفق [توثيق Pro](https://transub.cc/docs/pro.html)."
         ],
         "items": [
           "**الحد المبدئي:** 8 غيغابايت مع معالج رسومي مدمج أو نحو 4 غيغابايت، من الجدول نفسه.",
@@ -2570,7 +2570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
-          "**يقول المشروع إن رفع الملفات غير ضروري لأن التعرف والترجمة بالاستدلال يمكن أن يعملا على معالج الرسوميات لديك.** الاستثناءات هي المترجمات الخارجية والنماذج السحابية الاختيارية، ويتحقق تفعيل Pro من الطلب عبر الإنترنت ثم يعيد التحقق من الرخصة من حين لآخر."
+          "**يقول المشروع إن رفع الملفات غير ضروري لأن التعرف والترجمة بالاستدلال يمكن أن يعملا على معالج الرسوميات لديك.** الاستثناءات هي المترجمات الخارجية والنماذج السحابية الاختيارية، ويتحقق تفعيل Pro من الطلب عبر الإنترنت ثم يعيد التحقق من الرخصة من حين لآخر. لم نجد سياسة خصوصية على transub.cc."
         ]
       },
       "whoShouldNotUse": {
@@ -2897,7 +2897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "硬件要求",
         "content": [
-          "****开发者对较大本地模型的建议：** 16 GB 内存和 8～10 GB NVIDIA 显存，见 [Pro 文档](https://transub.cc/docs/pro.html)。**"
+          "**开发者对较大本地模型的建议：** 16 GB 内存和 8～10 GB NVIDIA 显存，见 [Pro 文档](https://transub.cc/docs/pro.html)。"
         ],
         "items": [
           "**入门：** 8 GB 内存配核显或约 4 GB 独显（同一表格）。",
@@ -2939,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "**项目称素材无需上传，因为识别和推理翻译可以在本机显卡上运行。** 可选的外部翻译和云端大模型属于例外；Pro 激活需在线核对订单，并不定期复核授权。"
+          "**项目称素材无需上传，因为识别和推理翻译可以在本机显卡上运行。** 可选的外部翻译和云端大模型属于例外；Pro 激活需在线核对订单，并不定期复核授权。我们未在 transub.cc 上找到隐私政策。"
         ]
       },
       "whoShouldNotUse": {
@@ -3266,7 +3266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "하드웨어 요구 사항",
         "content": [
-          "****더 큰 로컬 모델에 대한 개발자 권장:** RAM 16GB와 NVIDIA VRAM 8~10GB([Pro 문서](https://transub.cc/docs/pro.html)).**"
+          "**더 큰 로컬 모델에 대한 개발자 권장:** RAM 16GB와 NVIDIA VRAM 8~10GB([Pro 문서](https://transub.cc/docs/pro.html))."
         ],
         "items": [
           "**입문:** RAM 8GB와 내장 GPU 또는 약 4GB VRAM(같은 표).",
@@ -3308,7 +3308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "**프로젝트는 인식과 추론 번역을 GPU에서 돌릴 수 있어 파일을 업로드할 필요가 없다고 말합니다.** 선택형 외부 번역기와 클라우드 모델은 예외이며, Pro 활성화는 주문을 온라인으로 확인하고 라이선스를 가끔 다시 검증합니다."
+          "**프로젝트는 인식과 추론 번역을 GPU에서 돌릴 수 있어 파일을 업로드할 필요가 없다고 말합니다.** 선택형 외부 번역기와 클라우드 모델은 예외이며, Pro 활성화는 주문을 온라인으로 확인하고 라이선스를 가끔 다시 검증합니다. transub.cc에서 개인정보 처리방침은 찾지 못했습니다."
         ]
       },
       "whoShouldNotUse": {

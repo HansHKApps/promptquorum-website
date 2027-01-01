@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**What the project states about devices:**"
         ],
         "items": [
-          "**Phone:** Android 8.0 or later; no minimum specs are required by the on-device guide, which advises starting with a small model on older phones.",
+          "**Phone:** Android 8.0 or later; the on-device guide names no minimum specs and advises starting with a small model on older phones.",
           "**Storage:** offline models run from about 70 MB to about 730 MB per the [wiki](https://github.com/DevEmperor/DictateKeyboard/wiki/On-device-transcription).",
           "**Watch:** Wear OS 3 or later."
         ]
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Languages",
-            "What the project says": "Over a hundred (README)",
+            "What the project says": "About a hundred (README)",
             "Limit": "On-device models cover fewer"
           },
           {
@@ -443,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/dictate-keyboard-review-hero-de.webp",
     "title": "Dictate Keyboard Review: Offline diktieren in jeder App",
     "seoTitle": "Dictate Keyboard Review: Offline diktieren in jeder App",
-    "intro": "Dictate Keyboard ist eine Open-Source-Tastatur für Android, die laut Hersteller Gesprochenes tippt, entweder mit Sprachmodellen auf dem Handy oder über einen Anbieter Ihrer Wahl. Der Test behandelt Modi, Datenschutzgrenzen, Preis und Alternativen.",
+    "intro": "Dictate Keyboard ist eine Open-Source-Tastatur für Android, die laut Hersteller Gesprochenes tippt, entweder mit Sprachmodellen auf dem Handy oder über einen Anbieter Ihrer Wahl. Die Rezension behandelt Modi, Datenschutzgrenzen, Preis und Alternativen.",
     "metaDescription": "Dictate Keyboard tippt in jeder Android-App, was Sie sagen: mit Modellen auf dem Gerät oder eigenem Anbieter. Einrichtung, Preis und Datenschutz.",
     "twitterDescription": "Dictate Keyboard Review: offline diktieren in jeder Android-App. Einrichtung, Sprachmodelle, Preis und Datenschutz.",
     "audience": "Android-Nutzer, die in jede App diktieren möchten und anhand der Herstellerseiten wissen wollen, welche Modi die Audiodaten auf dem Handy lassen, was die kostenpflichtige Google-Play-App kostet und was eine Tastatur, die alles Getippte und Gesprochene verarbeitet, für den Datenschutz bedeutet.",
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Was das Projekt zu Geräten angibt:**"
         ],
         "items": [
-          "**Telefon:** Android 8.0 oder neuer; Mindestwerte nennt die Anleitung nicht vor, sie rät auf älteren Geräten zu einem kleinen Modell.",
+          "**Telefon:** Android 8.0 oder neuer; Mindestwerte nennt die Anleitung nicht; sie rät auf älteren Geräten zu einem kleinen Modell.",
           "**Speicher:** Offline-Modelle belegen laut [Wiki](https://github.com/DevEmperor/DictateKeyboard/wiki/On-device-transcription) rund 70 bis 730 MB.",
           "**Uhr:** Wear OS 3 oder neuer."
         ]
@@ -734,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Sprachen",
-            "Laut Projekt": "Über hundert (README)",
+            "Laut Projekt": "Rund hundert (README)",
             "Grenze": "Auf dem Gerät weniger"
           },
           {
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Idiomas",
-            "Según el proyecto": "Más de cien (README)",
+            "Según el proyecto": "Unos cien (README)",
             "Límite": "En el dispositivo, menos"
           },
           {
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/dictate-keyboard-review-hero-fr.webp",
     "title": "Dictate Keyboard Review : dictée hors ligne partout",
     "seoTitle": "Dictate Keyboard Review : dictée hors ligne partout",
-    "intro": "Dictate Keyboard est un clavier open source pour Android qui, selon l’éditeur, saisit ce que vous dites, soit avec des modèles vocaux sur le téléphone, soit via un fournisseur de votre choix. Ce test couvre les modes, les limites de confidentialité, le prix et les alternatives.",
+    "intro": "Dictate Keyboard est un clavier open source pour Android qui, selon l’éditeur, saisit ce que vous dites, soit avec des modèles vocaux sur le téléphone, soit via un fournisseur de votre choix. Cet article couvre les modes, les limites de confidentialité, le prix et les alternatives.",
     "metaDescription": "Dictate Keyboard écrit ce que vous dites dans toute appli Android, avec des modèles sur l’appareil ou votre fournisseur. Installation, prix et vie privée.",
     "twitterDescription": "Dictate Keyboard Review : dictée vocale hors ligne dans toute appli Android. Installation, modèles, prix et vie privée.",
     "audience": "Les utilisateurs Android qui veulent dicter dans n’importe quelle appli et doivent savoir, d’après les pages de l’éditeur lui-même, quels modes gardent l’audio sur le téléphone, combien coûte l’appli payante de Google Play et ce que signifie pour la confidentialité un clavier qui traite tout ce que vous tapez ou dites.",
@@ -1572,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Langues",
-            "Selon le projet": "Plus de cent (README)",
+            "Selon le projet": "Environ cent (README)",
             "Limite": "Moins sur l’appareil"
           },
           {
@@ -1991,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "言語",
-            "プロジェクトの説明": "100以上（README）",
+            "プロジェクトの説明": "約100（README）",
             "限界": "端末内は少なめ"
           },
           {
@@ -2410,7 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "语言",
-            "项目所述": "超过一百种（README）",
+            "项目所述": "约一百种（README）",
             "限制": "设备端更少"
           },
           {
@@ -2829,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Idiomas",
-            "Segundo o projeto": "Mais de cem (README)",
+            "Segundo o projeto": "Cerca de cem (README)",
             "Limite": "No aparelho, menos"
           },
           {
@@ -3248,7 +3248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "اللغات",
-            "بحسب المشروع": "أكثر من مئة (README)",
+            "بحسب المشروع": "نحو مئة (README)",
             "الحد": "أقل على الجهاز"
           },
           {
@@ -3667,7 +3667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "언어",
-            "프로젝트 설명": "100개 이상(README)",
+            "프로젝트 설명": "약 100개(README)",
             "한계": "기기 내는 더 적음"
           },
           {

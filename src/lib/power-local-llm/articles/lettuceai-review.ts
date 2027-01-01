@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "How to get it": "AppImage, .deb or .tar.gz (about 55 to 145 MB), standard or CUDA; also AUR, APT and Nix"
+            "How to get it": "AppImage, .deb or .tar.gz (standard about 55 to 145 MB, CUDA about 540 to 630 MB); also AUR, APT and Nix"
           },
           {
             "Option": "Android",
@@ -263,7 +263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Hardware Requirements",
         "content": [
-          "****Android:** a 64-bit device with Android 12 or newer and several GB of free storage, per the [installation docs](https://www.lettuceai.app/docs/installation).**"
+          "**Android:** a 64-bit device with Android 12 or newer and several GB of free storage, per the [installation docs](https://www.lettuceai.app/docs/installation)."
         ],
         "items": [
           "**macOS:** macOS 11 or newer.",
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "So bekommen Sie es": "AppImage, .deb oder .tar.gz (rund 55 bis 145 MB), Standard oder CUDA; auch AUR, APT und Nix"
+            "So bekommen Sie es": "AppImage, .deb oder .tar.gz (Standard rund 55 bis 145 MB, CUDA rund 540 bis 630 MB); auch AUR, APT und Nix"
           },
           {
             "Option": "Android",
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Hardware-Anforderungen",
         "content": [
-          "****Android:** 64-Bit-Gerät mit Android 12 oder neuer und mehreren GB freiem Speicher, laut [Installationsdoku](https://www.lettuceai.app/docs/installation).**"
+          "**Android:** 64-Bit-Gerät mit Android 12 oder neuer und mehreren GB freiem Speicher, laut [Installationsdoku](https://www.lettuceai.app/docs/installation)."
         ],
         "items": [
           "**macOS:** macOS 11 oder neuer.",
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Comment l’obtenir": "AppImage, .deb ou .tar.gz (environ 55 à 145 Mo), standard ou CUDA ; aussi AUR, APT et Nix"
+            "Comment l’obtenir": "AppImage, .deb ou .tar.gz (standard environ 55 à 145 Mo, CUDA environ 540 à 630 Mo) ; aussi AUR, APT et Nix"
           },
           {
             "Option": "Android",
@@ -1095,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Configuration matérielle",
         "content": [
-          "****Android :** appareil 64 bits avec Android 12 ou plus et plusieurs Go libres, selon la [doc d’installation](https://www.lettuceai.app/docs/installation).**"
+          "**Android :** appareil 64 bits avec Android 12 ou plus et plusieurs Go libres, selon la [doc d’installation](https://www.lettuceai.app/docs/installation)."
         ],
         "items": [
           "**macOS :** macOS 11 ou plus récent.",
@@ -1425,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Linux",
-            "Cómo conseguirlo": "AppImage, .deb o .tar.gz (unos 55 a 145 MB), estándar o CUDA; también AUR, APT y Nix"
+            "Cómo conseguirlo": "AppImage, .deb o .tar.gz (estándar unos 55 a 145 MB, CUDA unos 540 a 630 MB); también AUR, APT y Nix"
           },
           {
             "Opción": "Android",
@@ -1479,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Requisitos de hardware",
         "content": [
-          "****Android:** dispositivo de 64 bits con Android 12 o posterior y varios GB libres, según la [documentación de instalación](https://www.lettuceai.app/docs/installation).**"
+          "**Android:** dispositivo de 64 bits con Android 12 o posterior y varios GB libres, según la [documentación de instalación](https://www.lettuceai.app/docs/installation)."
         ],
         "items": [
           "**macOS:** macOS 11 o posterior.",
@@ -1809,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Linux",
-            "Como obter": "AppImage, .deb ou .tar.gz (cerca de 55 a 145 MB), padrão ou CUDA; também AUR, APT e Nix"
+            "Como obter": "AppImage, .deb ou .tar.gz (padrão cerca de 55 a 145 MB, CUDA cerca de 540 a 630 MB); também AUR, APT e Nix"
           },
           {
             "Opção": "Android",
@@ -1863,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "Requisitos de hardware",
         "content": [
-          "****Android:** aparelho 64 bits com Android 12 ou mais novo e vários GB livres, segundo a [documentação de instalação](https://www.lettuceai.app/docs/installation).**"
+          "**Android:** aparelho 64 bits com Android 12 ou mais novo e vários GB livres, segundo a [documentação de instalação](https://www.lettuceai.app/docs/installation)."
         ],
         "items": [
           "**macOS:** macOS 11 ou mais novo.",
@@ -2193,7 +2193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Linux",
-            "入手方法": "AppImage、.deb、.tar.gz（約55〜145MB）、標準版かCUDA版。AUR、APT、Nixも"
+            "入手方法": "AppImage、.deb、.tar.gz（標準版は約55〜145MB、CUDA版は約540〜630MB）。AUR、APT、Nixも"
           },
           {
             "項目": "Android",
@@ -2247,7 +2247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "必要なハードウェア",
         "content": [
-          "****Android：** Android 12以上の64ビット端末と数GBの空き（[導入ドキュメント](https://www.lettuceai.app/docs/installation)）。**"
+          "**Android：** Android 12以上の64ビット端末と数GBの空き（[導入ドキュメント](https://www.lettuceai.app/docs/installation)）。"
         ],
         "items": [
           "**macOS：** macOS 11以上。",
@@ -2577,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Linux",
-            "获取方式": "AppImage、.deb 或 .tar.gz（约 55～145 MB），标准版或 CUDA 版；另有 AUR、APT、Nix"
+            "获取方式": "AppImage、.deb 或 .tar.gz（标准版约 55～145 MB，CUDA 版约 540～630 MB）；另有 AUR、APT、Nix"
           },
           {
             "项目": "Android",
@@ -2631,7 +2631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "硬件要求",
         "content": [
-          "****Android：** Android 12 及以上的 64 位设备，数 GB 可用空间，见[安装文档](https://www.lettuceai.app/docs/installation)。**"
+          "**Android：** Android 12 及以上的 64 位设备，数 GB 可用空间，见[安装文档](https://www.lettuceai.app/docs/installation)。"
         ],
         "items": [
           "**macOS：** macOS 11 及以上。",
@@ -2961,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "لينكس",
-            "طريقة الحصول عليه": "AppImage أو .deb أو .tar.gz (نحو 55 إلى 145 ميغابايت) قياسية أو CUDA؛ وأيضًا AUR وAPT وNix"
+            "طريقة الحصول عليه": "AppImage أو .deb أو .tar.gz (القياسية نحو 55 إلى 145 ميغابايت وCUDA نحو 540 إلى 630 ميغابايت)؛ وأيضًا AUR وAPT وNix"
           },
           {
             "الخيار": "أندرويد",
@@ -3015,7 +3015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "متطلبات العتاد",
         "content": [
-          "****Android:** جهاز 64 بت بنظام Android 12 أو أحدث وعدة غيغابايت فارغة، وفق [توثيق التثبيت](https://www.lettuceai.app/docs/installation).**"
+          "**Android:** جهاز 64 بت بنظام Android 12 أو أحدث وعدة غيغابايت فارغة، وفق [توثيق التثبيت](https://www.lettuceai.app/docs/installation)."
         ],
         "items": [
           "**macOS:** الإصدار 11 أو أحدث.",
@@ -3345,7 +3345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Linux",
-            "받는 방법": "AppImage, .deb, .tar.gz(약 55~145MB), 기본 또는 CUDA, AUR·APT·Nix도 제공"
+            "받는 방법": "AppImage, .deb, .tar.gz(기본 약 55~145MB, CUDA 약 540~630MB), AUR·APT·Nix도 제공"
           },
           {
             "항목": "Android",
@@ -3399,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "hardware-requirements",
         "title": "하드웨어 요구 사항",
         "content": [
-          "****Android:** Android 12 이상 64비트 기기와 수 GB의 여유 공간([설치 문서](https://www.lettuceai.app/docs/installation)).**"
+          "**Android:** Android 12 이상 64비트 기기와 수 GB의 여유 공간([설치 문서](https://www.lettuceai.app/docs/installation))."
         ],
         "items": [
           "**macOS:** macOS 11 이상.",

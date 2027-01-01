@@ -409,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "SoftwareApplication",
           "name": "NextGenUp",
           "operatingSystem": "macOS, Windows, Linux, Android",
-          "softwareVersion": "1.3.0",
+          "softwareVersion": "1.4.1",
           "url": "https://matily.org/nextgenup/",
           "applicationCategory": "MultimediaApplication"
         }
@@ -811,9 +811,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Upscayl im Test](/de/power-local-llm/upscayl-review) — kostenloses KI-Upscaling für den Desktop",
-          "[LocalSR im Test](/de/power-local-llm/localsr-review) — kostenloser Upscaler für Desktop und Handy",
-          "[chaiNNer im Test](/de/power-local-llm/chainner-review) — knotenbasierte Bildverarbeitung",
+          "[Upscayl Review](/de/power-local-llm/upscayl-review) — kostenloses KI-Upscaling für den Desktop",
+          "[LocalSR Review](/de/power-local-llm/localsr-review) — kostenloser Upscaler für Desktop und Handy",
+          "[chaiNNer Review](/de/power-local-llm/chainner-review) — knotenbasierte Bildverarbeitung",
           "[Verzeichnis lokaler KI-Software](/de/directory) — alle lokalen KI-Werkzeuge im Überblick"
         ]
       }
@@ -1186,9 +1186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — agrandissement IA gratuit sur ordinateur",
-          "[Test de LocalSR](/fr/power-local-llm/localsr-review) — agrandisseur gratuit pour ordinateur et téléphone",
-          "[Test de chaiNNer](/fr/power-local-llm/chainner-review) — traitement d’images par nœuds",
+          "[Upscayl Review](/fr/power-local-llm/upscayl-review) — agrandissement IA gratuit sur ordinateur",
+          "[LocalSR Review](/fr/power-local-llm/localsr-review) — agrandisseur gratuit pour ordinateur et téléphone",
+          "[chaiNNer Review](/fr/power-local-llm/chainner-review) — traitement d’images par nœuds",
           "[Annuaire des logiciels d’IA locale](/fr/directory) — tout le catalogue des outils d’IA locale"
         ]
       }

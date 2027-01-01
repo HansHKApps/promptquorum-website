@@ -1349,9 +1349,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test d’OpenVINO](/fr/power-local-llm/openvino-review) — boîte à outils Intel.",
-          "[Test de Frigate](/fr/power-local-llm/frigate-review) — enregistreur avec détection locale.",
-          "[Test de PaddleOCR](/fr/power-local-llm/paddleocr-review) — reconnaissance de texte.",
+          "[OpenVINO Review](/fr/power-local-llm/openvino-review) — boîte à outils Intel.",
+          "[Frigate Review](/fr/power-local-llm/frigate-review) — enregistreur avec détection locale.",
+          "[PaddleOCR Review](/fr/power-local-llm/paddleocr-review) — reconnaissance de texte.",
           "[Annuaire des applications d’IA locale](/fr/directory) — tous les outils au même endroit."
         ]
       }
