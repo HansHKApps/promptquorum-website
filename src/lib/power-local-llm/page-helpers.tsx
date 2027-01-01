@@ -1595,6 +1595,7 @@ const HUB_THEMES: Array<{
       'sillytavern-vs-agnai-vs-risuai-roleplay',
       'local-llm-prompts-for-fiction-writers',
       'uncensored-local-llm-creative-writing-ethics',
+      'uncensored-ai-writing-cloud',
       'local-llm-screenwriting-and-novel-drafting',
       'koboldcpp-review',
       'metagpt-agnai-risuai-explained',

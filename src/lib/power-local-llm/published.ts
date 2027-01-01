@@ -125,6 +125,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Cat 9 — Voice, Speech & Multimodal
   'elevenlabs-vs-local-tts-piper-xtts',
   'voice-ai-writers-cloud-vs-local',
+  'uncensored-ai-writing-cloud',
   'local-whisper-stt-comparison',
   'local-vision-models-llava-ollama',
   'local-tts-voice-cloning-piper-coqui-xtts',

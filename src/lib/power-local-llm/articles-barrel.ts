@@ -620,6 +620,7 @@ import { article as a_animatediff_video_generation_guide_2026 } from './articles
 import { article as a_loci_ai_review_offline_local_ai } from './articles/loci-ai-review-offline-local-ai'
 import { article as a_backyard_ai_review_local_roleplay_2026 } from './articles/backyard-ai-review-local-roleplay-2026'
 import { article as a_voice_ai_writers_cloud_vs_local } from './articles/voice-ai-writers-cloud-vs-local'
+import { article as a_uncensored_ai_writing_cloud } from './articles/uncensored-ai-writing-cloud'
 import { article as a_deepseek_vs_qwen_coding_local_2026 } from './articles/deepseek-vs-qwen-coding-local-2026'
 import { article as a_best_workstation_build_local_ai_2026 } from './articles/best-workstation-build-local-ai-2026'
 import { article as a_best_local_llm_ide_plugins_2026 } from './articles/best-local-llm-ide-plugins-2026'
@@ -1559,6 +1560,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'build-local-voice-assistant-2026':                  a_build_local_voice_assistant_2026,
   'local-multimodal-pipeline-voice-vision-text':       a_local_multimodal_pipeline_voice_vision_text,
   'voice-ai-writers-cloud-vs-local':                   a_voice_ai_writers_cloud_vs_local,
+  'uncensored-ai-writing-cloud': a_uncensored_ai_writing_cloud,
   'best-affiliate-tools-ai-developers-2026':           a_best_affiliate_tools_ai_developers_2026,
   'apple-mlx-vs-nvidia-cuda-local-llm-2026':           a_apple_mlx_vs_nvidia_cuda_local_llm_2026,
   'cursor-vs-windsurf-vs-copilot-cline-2026':          a_cursor_vs_windsurf_vs_copilot_cline_2026,
