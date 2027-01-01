@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free', // no licence key or registration; DeepTempo sells optional support (Vigil Assured)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: null }, // docs/deployment minimum for a single VM; a local model needs more
-  stars: 855, // GitHub API 2026-12-25
+  stars: 928, // GitHub API 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['agent'],
@@ -44,11 +44,11 @@ export const app: ToolRecord = {
     ko: 'Apache 2.0 자체 호스팅 AI 보안 관제 플랫폼: 에이전트가 탐지 결과를 조사하고 사람이 조치를 승인하며 로컬 Ollama 모델 지원',
   },
   reviewSlug: 'vigil-soc-review',
-  pqReview: { date: '2026-12-25', version: 'v1.4.1', versionSourceUrl: 'https://github.com/Vigil-SOC/vigil/releases/tag/v1.4.1' },
+  pqReview: { date: '2027-01-01', version: 'v1.4.1', versionSourceUrl: 'https://github.com/Vigil-SOC/vigil/releases/tag/v1.4.1' },
   // Only explicitly documented attributes; a missing key = not stated or not checked, never false.
   compare: { localLlm: true, ollama: true, memory: true, mcp: true, webUi: true, cliTool: true, approvals: true },
   verdict: 'Best for teams that already run security tools, can operate containers and want agent help on their own infrastructure; limited by developer-style setup, a model you must choose yourself and integrations the project says were not all run against a live instance.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // latest non-bot commit on main (GitHub API 2026-12-25); latest release v1.4.1 2026-12-18
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01', // latest commit on main (GitHub API 2027-01-01); latest release v1.4.1 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/Vigil-SOC/vigil/commits/main',
 }
