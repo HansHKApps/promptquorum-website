@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-ai-search-apps/ko'
 // List #8 (wave 1): local search. Question answered: "which local AI search app should I pick to search my own files, notes and documents, or the web, on my own computer?"
 // Chatting with a few documents (the chat-with-your-data page), RAG frameworks and notes apps are different jobs; this list is for apps that index many sources and find things in them.
 export const en: ListCopy = {
-  title: 'Best Local AI Search Apps: 8 Picks for Files, Notes and the Web',
+  title: 'Best Local AI Search Apps: 9 Picks for Files, Notes and the Web',
   seoTitle: 'Best Local AI Search Apps for Files, Notes and the Web',
-  metaDescription: 'Eight local AI search apps for files, notes and the web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane and more. Platforms, price and licence.',
-  twitterDescription: 'Which local AI search app should you pick? Eight apps that search your files, notes, phone or the web, with price, platforms and licence from the app records.',
-  intro: 'Eight apps cover most ways to search your own files, notes and documents with local AI, or to get cited answers from the web: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx} and {app:media-search}. This list tells you which one to pick for your computer, your notes or your phone. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged local search.',
+  metaDescription: 'Nine local AI search apps for files, notes and the web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane and more. Platforms, price and licence.',
+  twitterDescription: 'Which local AI search app should you pick? Nine apps that search your files, notes, phone or the web, with price, platforms and licence from the app records.',
+  intro: 'Nine apps cover most ways to search your own files, notes and documents with local AI, or to get cited answers from the web: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto} and {app:media-search}. This list tells you which one to pick for your computer, your notes or your phone. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged local search.',
   audience: 'People who want to find things in their own files, notes and documents, or get cited answers from the web, with an app that runs on their own computer, phone or server',
   readTime: '8 min read',
   primaryTerm: 'local ai search apps',
@@ -33,13 +33,14 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI search apps are picked by what you search and where they run, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine local AI search apps are picked by what you search and where they run, with price, platforms and licence read from each app’s directory record.',
     plain: 'A local AI search app builds an index of your files, notes or sources and finds things by meaning as well as by exact words, sometimes with an answer that names its sources. “Local” means the app and its index run on your own computer, phone or server and can use a model you host. Some also use hosted models or web search, so check the Runs column.',
     items: [
       'Files by meaning: {app:omni} on a Mac, {app:pixafind} on Windows, Mac or Linux, {app:media-search} on Android.',
       'From a terminal: {app:gno} for notes, code and documents with cited answers, {app:qmd} for Markdown notes and coding agents.',
       'Inside Obsidian: {app:smart-connections}. Cited web answers from your own server: {app:vane}.',
       'A team that searches Slack, Drive and similar work apps: {app:onyx}.',
+      'Saved images, PDFs and web pages in one library, on Mac or Windows (beta): {app:refto}.',
       'Chatting with a few documents is a different job; the chat-with-your-data page covers it.',
     ],
   },
@@ -53,6 +54,7 @@ export const en: ListCopy = {
       '**Cited answers from the web, hosted by you:** {app:vane}; {app:morphic} is another AI search engine with cited answers that you can host yourself, and {app:searxng} is a metasearch engine you can host that Vane and Morphic can use for web search.',
       '**Files, mail and chats through one search agent:** {app:autorag}; its [site](https://dazziapp.com/) says your query and the retrieved excerpts go to the model provider you choose, which can be a local Ollama endpoint.',
       '**A team’s work apps such as Slack and Drive:** {app:onyx}. **An Android phone:** {app:media-search}.',
+      '**Saved images, PDFs and web pages in one library:** {app:refto}, a paid app for Mac and, in beta, Windows.',
       '**Chatting with a few documents, not searching a whole library:** see [Local AI Chat With Your Data: Apps Compared](/power-local-llm/local-ai-chat-with-data-compared). **Searching your screen history:** {app:screenpipe} and {app:screenmind} keep a searchable history of your screen, which is a different job.',
       '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) and [open-source apps](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**Media Search is a free, Apache-2.0 Android app that finds photos, videos, audio and documents by meaning with a model that runs on the phone.** Its [README](https://github.com/sohamw03/media-search) lists PDF, Word, Excel, text and Markdown files among the documents, and says the app does not use the network after a one-time model download.',
       skip: 'Skip it if you use an iPhone, since the README lists only Android. It offers GitHub Releases and Obtainium as install routes and mentions no app store, and the app asks for all-files access.',
     },
+    {
+      slug: 'refto',
+      role: 'One Library for Saved Media, PDFs and Web Pages',
+      bestFor: 'Saved references on Mac or Windows',
+      why: '**Refto is a paid, closed-source app that keeps images, videos, audio, PDFs, documents and web pages in one library and finds them by what they show and say.** The [download page](https://refto.one/app/download) lists macOS 15 or later on Apple silicon and, as a beta, Windows 10 (2004 or later) or 11, 64-bit. According to the [maker’s site](https://refto.one), the AI runs on your computer by default and the library stays there. Its [documentation](https://refto.one/app/docs/for-agents) describes a built-in local MCP server that is off by default. The [pricing page](https://refto.one/app/pricing) lists a 15-day free trial on each computer, then a one-time purchase with updates included.',
+      skip: 'Skip it if you want a free or open-source app, Linux or an Intel Mac: the Windows version is a beta, without speech-to-text yet and without some Mac features. The maker says the Windows installer is not code-signed yet, so Windows may warn you, and the download needs a free account. Its [privacy policy](https://refto.one/privacy) describes an optional Cloud AI (beta) that is off until you turn it on and then sends scaled-down copies of the items you choose to a cloud service. Read the privacy policy before you index sensitive files.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -157,10 +166,10 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best local AI search app?', a: 'It depends on what you search and on which system. On a Mac it is Omni, on Windows PixaFind, from a terminal GNO or QMD, in Obsidian Smart Connections, for cited web answers Vane and on Android Media Search.' },
       { q: 'What is the difference between local AI search and chatting with documents?', a: 'A search app builds an index over many files and finds the right file or passage, sometimes with an answer that cites its sources. A document chat is built around asking questions of one or a few documents you load. The [chat-with-your-data page](/power-local-llm/local-ai-chat-with-data-compared) covers chat, and the [knowledge-retrieval guide](/power-local-llm/local-llm-knowledge-retrieval-compared) covers both.' },
-      { q: 'Which apps search by meaning and not only by exact words?', a: 'Omni, PixaFind, GNO, QMD, Smart Connections and Media Search describe meaning-based search over your files, and {app:digup} finds files from a description. GNO and QMD also offer plain keyword search and a hybrid of both. PixaFind lists PDF, Word, PowerPoint, Excel, EPUB, source code, emails and images, so read each review for the file types it reads.' },
+      { q: 'Which apps search by meaning and not only by exact words?', a: 'Omni, PixaFind, GNO, QMD, Smart Connections and Media Search describe meaning-based search over your files, and {app:digup} finds files from a description. GNO and QMD also offer plain keyword search and a hybrid of both. PixaFind lists PDF, Word, PowerPoint, Excel, EPUB, source code, emails and images, so read each review for the file types it reads. Refto says it finds saved files and web pages by what they show and say.' },
       { q: 'Can I get answers with sources from my own files?', a: 'GNO’s [README](https://github.com/gmickel/gno) lists answers with citations from your own documents. {app:autorag}, {app:vow-ask-your-files} and {app:compunity} say on their own sites that answers show their sources ([Dazzi](https://dazziapp.com/), [Vow](https://vowapps.com/ask-your-files), [Compunity](https://compunity.ai/)), and Vane’s [README](https://github.com/ItzCrazyKns/Vane) describes cited sources for web answers. Check each review for how sources are shown before you rely on an answer.' },
       { q: 'Which apps can search the web with a local model?', a: 'Vane’s [README](https://github.com/ItzCrazyKns/Vane) says its web search is powered by SearXNG and lists local models through Ollama as well as cloud providers. {app:morphic}’s [README](https://github.com/miurla/morphic) lists SearXNG among its search providers and Ollama among its model providers, and {app:searxng} is a metasearch engine you can host yourself. The Runs column lists all three as Hybrid, so a question can leave your computer.' },
-      { q: 'Which apps work with a coding agent or MCP?', a: 'GNO and QMD offer an MCP server, Omni offers a command line, MCP and a local API, and {app:xerj} and {app:autorag} mention MCP as well. An assistant can then search your index instead of opening files one by one. If the assistant is hosted, what it reads through the index goes to its own service.' },
+      { q: 'Which apps work with a coding agent or MCP?', a: 'GNO and QMD offer an MCP server, Omni offers a command line, MCP and a local API, and {app:xerj} and {app:autorag} mention MCP as well. An assistant can then search your index instead of opening files one by one. If the assistant is hosted, what it reads through the index goes to its own service. Refto’s documentation describes a built-in local MCP server that is off by default.' },
       { q: 'What hardware does a local AI search app need?', a: 'Requirements differ: Omni needs a Mac with Apple silicon, Media Search runs on an Android phone, and PixaFind’s [page](https://pixafind.com/) lists a memory and disk requirement and says a GPU is not required. The models an app downloads and the size of your index also matter, so check the maker’s page before you index a large library. Hosted models or web search move part of the work off your computer.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
@@ -170,7 +179,7 @@ export const en: ListCopy = {
     items: [
       'Each app’s official website, README or store listing, linked from its PromptQuorum review.',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
-      'Maker pages used for the picks: [GNO](https://github.com/gmickel/gno), [Omni](https://hanxiao.io/omni), [PixaFind](https://pixafind.com/), [QMD](https://github.com/tobi/qmd), [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections), [Vane](https://github.com/ItzCrazyKns/Vane), [Onyx](https://github.com/onyx-dot-app/onyx) and [Media Search](https://github.com/sohamw03/media-search).',
+      'Maker pages used for the picks: [GNO](https://github.com/gmickel/gno), [Omni](https://hanxiao.io/omni), [PixaFind](https://pixafind.com/), [QMD](https://github.com/tobi/qmd), [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections), [Vane](https://github.com/ItzCrazyKns/Vane), [Onyx](https://github.com/onyx-dot-app/onyx) and [Media Search](https://github.com/sohamw03/media-search). Also used: [Refto](https://refto.one) and its [download page](https://refto.one/app/download).',
     ],
   },
   related: {
