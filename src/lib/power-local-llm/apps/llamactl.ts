@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT', // README + GitHub API license field, read 2026-12-25
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs name no hardware list; it depends on the backend and model
-  stars: 165, // github.com/lordmathis/llamactl via GitHub API, read 2026-12-25
+  stars: 167, // github.com/lordmathis/llamactl via GitHub API, read 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['serve'],
@@ -46,12 +46,12 @@ export const app: ToolRecord = {
   // Comparison attributes (routers-gateways + runtimes-managers segments) from the README on 2026-12-25; a missing key = not stated, never false.
   compare: { openaiApi: true, localModels: true, headless: true },
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '0.23.1',
     versionSourceUrl: 'https://github.com/lordmathis/llamactl/releases/tag/v0.23.1',
   },
   verdict: 'Best for people who already run local llama.cpp, MLX or vLLM servers and want one dashboard and one OpenAI-compatible endpoint for them; limited by no built-in engine, a default that listens on all network interfaces, management access that equals host access and behavior PromptQuorum has not tested.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-11-26', // v0.23.1 release, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/lordmathis/llamactl/releases/tag/v0.23.1',
+  lastUpstreamUpdate: '2026-12-28', // last push (GitHub), newer than the v0.23.1 release of 2026-11-26; read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/lordmathis/llamactl',
 }
