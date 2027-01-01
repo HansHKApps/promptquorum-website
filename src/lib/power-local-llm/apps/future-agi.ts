@@ -1,7 +1,7 @@
 // Local AI App Directory — Future AGI (layer: self-hosted LLM and agent observability, evals, simulation, gateway)
 // Added 2026-12-25 at the operator's request. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts read 2026-12-25 (no hands-on test) from future-agi/future-agi (README, INSTALLATION.md, LICENSE-EE, .env.example,
-// releases, commits) and futureagi.com (pricing, privacy, terms). Last upstream update: release v1.68.2, 2026-12-25 -> NOT stale.
+// releases, commits) and futureagi.com (pricing, privacy, terms). Last upstream update: last push 2027-01-01 (release v1.68.3, 2026-12-28) -> NOT stale.
 // No HQ flag: neither privacy policy nor an impressum names a country (the terms name Delaware law only).
 
 import type { ToolRecord } from './types'
@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0 (core), Future AGI Enterprise License for ee/ directories',
   price: 'freemium', // open-source core free; cloud plans and paid Enterprise self-host (futureagi.com/pricing)
   hardware: { ramGb: 4, vramGb: null, cpuOnly: true }, // Standalone: 2 vCPU, 4 GB Docker memory (INSTALLATION.md)
-  stars: 5674, // GitHub API 2026-12-25
+  stars: 8572, // GitHub API 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['build'],
@@ -41,11 +41,11 @@ export const app: ToolRecord = {
     ko: '자체 호스팅 가능한 AI 에이전트 추적·평가·시뮬레이션. 원격 측정이 기본으로 켜져 있음',
   },
   reviewSlug: 'future-agi-review',
-  pqReview: { date: '2026-12-25', version: '1.68.2', versionSourceUrl: 'https://github.com/future-agi/future-agi/releases/tag/v1.68.2' },
+  pqReview: { date: '2027-01-01', version: '1.68.3', versionSourceUrl: 'https://github.com/future-agi/future-agi/releases/tag/v1.68.3' },
   // Comparison attributes from the README and INSTALLATION.md on 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, dockerDeploy: true, tracing: true, evaluations: true, promptManagement: true, openTelemetry: true, promptInjection: true },
   verdict: 'Suits teams that want tracing, evals, simulation and a gateway in one self-hosted stack; turn telemetry off first if account emails must stay private, and check which features need the Enterprise key.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/future-agi/future-agi/releases/tag/v1.68.2',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/future-agi/future-agi/releases/tag/v1.68.3',
 }

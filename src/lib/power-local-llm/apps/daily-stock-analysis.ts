@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against dsa.zhulinsen.tech (repo homepage field) and github.com/ZhuLinsen/daily_stock_analysis
 // (README, docs, releases, commits). Not investment advice; no sample picks or performance figures are repeated.
 // HQ unset: the website has no privacy policy, terms or imprint.
-// Last upstream update: 2026-12-23 (commits on main; release v3.37.0 on 2026-12-20) -> NOT stale.
+// Last upstream update: 2027-01-01 (last push to main; release v3.37.0 on 2026-12-20) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -43,11 +43,11 @@ export const app: ToolRecord = {
     ko: '관심 종목 보고서를 일정에 따라 모델이 작성. 데스크톱, Docker, GitHub Actions, Ollama 지원. 투자 자문이 아님',
   },
   reviewSlug: 'daily-stock-analysis-review',
-  pqReview: { date: '2026-12-25', version: '3.37.0', versionSourceUrl: 'https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0' },
+  pqReview: { date: '2027-01-01', version: '3.37.0', versionSourceUrl: 'https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0' },
   verdict: 'Best for readers who want automated watchlist research notes and will check the data themselves; the Mac download is not notarized, and model ratings are not investment advice.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { ollama: true, dockerDeploy: true, scheduledReports: true },
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/ZhuLinsen/daily_stock_analysis/commits/main',
 }
