@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Models: Ollama, LM Studio, llama.cpp, vLLM and cloud providers; the README names about 20 providers besides Anthropic, OpenAI and Ollama, the website counts 70+.",
           "Channels: 30+ per the README, including Telegram, Discord, Matrix, email, voice and webhooks, plus a web dashboard and ACP for editors.",
           "Tools: shell, browser, HTTP, hardware and MCP servers, with approvals, workspace limits and optional tool receipts.",
-          "The latest release is v0.9.1 from 13 December 2026; the repository still received commits on 23 December 2026."
+          "The latest release is v0.9.1 from 13 December 2026; the repository still received commits on 1 January 2027."
         ],
         "callouts": [
           {
@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/zeroclaw-review-hero-de.webp",
     "title": "ZeroClaw Rezension: KI-Agent in Rust für lokale Modelle",
     "seoTitle": "ZeroClaw Rezension: KI-Agent in Rust für lokale Modelle",
-    "intro": "ZeroClaw ist eine quelloffene, persönliche KI-Agent-Laufzeit in Rust, die als einzelne Binärdatei kommt. Sie antwortet Ihnen über mehr als 30 Chat-Kanäle, handelt über Shell-, Browser- und HTTP-Werkzeuge hinter Freigaben und Sandboxes und kann lokale Modelle über Ollama, LM Studio, llama.cpp oder vLLM nutzen. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
+    "intro": "ZeroClaw ist eine quelloffene, persönliche KI-Agent-Laufzeit in Rust, die als einzelne Binärdatei kommt. Sie antwortet Ihnen über mehr als 30 Chat-Kanäle, handelt über Shell-, Browser- und HTTP-Werkzeuge hinter Freigaben und Sandboxes und kann lokale Modelle über Ollama, LM Studio, llama.cpp oder vLLM nutzen. Diese Rezension zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
     "metaDescription": "ZeroClaw: persönliche KI-Agent-Laufzeit (MIT oder Apache-2.0) in einer Rust-Datei: über 30 Chat-Kanäle, Tool-Freigaben und lokale Modelle via Ollama.",
     "twitterDescription": "ZeroClaw Rezension: quelloffene KI-Agent-Laufzeit in einer Rust-Binärdatei mit über 30 Chat-Kanälen und lokalen Modellen via Ollama.",
     "audience": "Menschen, die einen selbst gehosteten Agenten betreiben können und einen Assistenten über viele Chat-Apps wollen, mit Freigaben vor riskanten Shell- und Dateiaktionen, und die ein Projekt vor Version 1.0 akzeptieren.",
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelle: Ollama, LM Studio, llama.cpp, vLLM und Cloud-Anbieter; das README nennt neben Anthropic, OpenAI und Ollama etwa 20 weitere Anbieter, die Website zählt über 70.",
           "Kanäle: laut README über 30, darunter Telegram, Discord, Matrix, E-Mail, Sprache und Webhooks, dazu ein Web-Dashboard und ACP für Editoren.",
           "Werkzeuge: Shell, Browser, HTTP, Hardware und MCP-Server, mit Freigaben, Workspace-Grenzen und optionalen Tool-Receipts.",
-          "Das jüngste Release ist v0.9.1 vom 13. Dezember 2026; im Repository gab es am 23. Dezember 2026 weiter Commits."
+          "Das jüngste Release ist v0.9.1 vom 13. Dezember 2026; im Repository gab es am 1. Januar 2027 weiter Commits."
         ],
         "callouts": [
           {
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**ZeroClaw ist eine Agent-Laufzeit: eine einzelne Rust-Binärdatei, die mit einer TOML-Datei konfiguriert wird, mit Modellanbietern spricht, Sie über Chat-Kanäle erreicht und über Werkzeuge handelt.** Laut README läuft alles auf Ihrem Rechner, mit Ihren Schlüsseln, in Ihrem Workspace.",
           "Aufgeführt werden über 30 Kanäle (Discord, Telegram, Matrix, E-Mail, Sprache, Webhooks und eine CLI), ein HTTP- und WebSocket-Gateway mit Web-Dashboard für Chat, Gedächtnis-Ansicht, Konfiguration, Cron-Verwaltung und Werkzeug-Inspektion sowie das Agent Client Protocol für Editoren. Hardware-Peripherie (GPIO, I2C, SPI und USB auf Raspberry Pi, STM32, Arduino und ESP32) und ereignisgesteuerte Standard Operating Procedures stehen ebenfalls im README.",
-          "Das README nennt github.com/zeroclaw-labs/zeroclaw als einziges offizielles Repository und sagt, andere Repositories mit diesem Namen stünden in keiner Verbindung zum Projekt; dieser Test behandelt nur dieses Projekt."
+          "Das README nennt github.com/zeroclaw-labs/zeroclaw als einziges offizielles Repository und sagt, andere Repositories mit diesem Namen stünden in keiner Verbindung zum Projekt; diese Rezension behandelt nur dieses Projekt."
         ]
       },
       "details": {
@@ -751,8 +751,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Hermes Agent Test](/de/power-local-llm/hermes-agent-review) — ein selbstverbessernder Agent mit dauerhaftem Gedächtnis.",
-          "[Ollama Test](/de/power-local-llm/ollama-review) — eine Laufzeit, die ZeroClaw nutzen kann.",
+          "[Hermes Agent Rezension](/de/power-local-llm/hermes-agent-review) — ein selbstverbessernder Agent mit dauerhaftem Gedächtnis.",
+          "[Ollama Rezension](/de/power-local-llm/ollama-review) — eine Laufzeit, die ZeroClaw nutzen kann.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos: Ollama, LM Studio, llama.cpp, vLLM y proveedores en la nube; el README nombra unos 20 proveedores además de Anthropic, OpenAI y Ollama, y el sitio web cuenta más de 70.",
           "Canales: más de 30 según el README, entre ellos Telegram, Discord, Matrix, correo, voz y webhooks, además de un panel web y ACP para editores.",
           "Herramientas: shell, navegador, HTTP, hardware y servidores MCP, con aprobaciones, límites de workspace y recibos de herramientas opcionales.",
-          "La última versión es v0.9.1, del 13 de diciembre de 2026; el repositorio siguió recibiendo commits el 23 de diciembre de 2026."
+          "La última versión es v0.9.1, del 13 de diciembre de 2026; el repositorio siguió recibiendo commits el 1 de enero de 2027."
         ],
         "callouts": [
           {
@@ -1140,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/zeroclaw-review-hero-fr.webp",
     "title": "ZeroClaw Avis : agent d’IA en Rust pour modèles locaux",
     "seoTitle": "ZeroClaw Avis : agent d’IA en Rust pour modèles locaux",
-    "intro": "ZeroClaw est un environnement d’exécution d’agent d’IA personnel open source, écrit en Rust et livré en un seul binaire. Il vous répond sur plus de 30 canaux de messagerie, agit via des outils shell, navigateur et HTTP derrière des validations et des bacs à sable, et peut utiliser des modèles locaux avec Ollama, LM Studio, llama.cpp ou vLLM. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
+    "intro": "ZeroClaw est un environnement d’exécution d’agent d’IA personnel open source, écrit en Rust et livré en un seul binaire. Il vous répond sur plus de 30 canaux de messagerie, agit via des outils shell, navigateur et HTTP derrière des validations et des bacs à sable, et peut utiliser des modèles locaux avec Ollama, LM Studio, llama.cpp ou vLLM. Cet avis couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
     "metaDescription": "ZeroClaw : environnement d’agent d’IA personnel (MIT ou Apache-2.0) en un binaire Rust : 30+ canaux de chat, validations et modèles locaux via Ollama.",
     "twitterDescription": "Avis sur ZeroClaw : environnement d’agent d’IA personnel open source en un binaire Rust, plus de 30 canaux de messagerie et modèles locaux via Ollama.",
     "audience": "Les personnes à l’aise avec un agent auto-hébergé qui veulent un assistant sur de nombreuses applications de messagerie, avec validation avant les actions shell et fichiers à risque, et qui acceptent un projet antérieur à la version 1.0.",
@@ -1248,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modèles : Ollama, LM Studio, llama.cpp, vLLM et fournisseurs cloud ; le README cite une vingtaine de fournisseurs en plus d’Anthropic, d’OpenAI et d’Ollama, le site web en compte plus de 70.",
           "Canaux : plus de 30 selon le README, dont Telegram, Discord, Matrix, e-mail, voix et webhooks, plus un tableau de bord web et ACP pour les éditeurs.",
           "Outils : shell, navigateur, HTTP, matériel et serveurs MCP, avec validations, limites d’espace de travail et reçus d’outils en option.",
-          "La dernière version est la v0.9.1 du 13 décembre 2026 ; le dépôt recevait encore des commits le 23 décembre 2026."
+          "La dernière version est la v0.9.1 du 13 décembre 2026 ; le dépôt recevait encore des commits le 1er janvier 2027."
         ],
         "callouts": [
           {
@@ -1348,7 +1348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**ZeroClaw est un environnement d’exécution d’agents : un seul binaire Rust, configuré par un fichier TOML, qui dialogue avec des fournisseurs de modèles, vous joint par des canaux de messagerie et agit par des outils.** Selon le README, tout s’exécute sur votre machine, avec vos clés, dans votre espace de travail.",
           "Le README liste plus de 30 canaux (Discord, Telegram, Matrix, e-mail, voix, webhooks et une CLI), une passerelle HTTP et WebSocket avec tableau de bord web pour la conversation, la consultation de la mémoire, l’édition de la configuration, la gestion du cron et l’inspection des outils, ainsi que l’Agent Client Protocol pour les éditeurs. Il mentionne aussi des périphériques matériels (GPIO, I2C, SPI et USB sur Raspberry Pi, STM32, Arduino et ESP32) et des procédures opérationnelles standard déclenchées par des événements.",
-          "Le README désigne github.com/zeroclaw-labs/zeroclaw comme le seul dépôt officiel et indique que les autres dépôts qui revendiquent le nom ne sont pas affiliés ; ce test ne couvre que ce projet."
+          "Le README désigne github.com/zeroclaw-labs/zeroclaw comme le seul dépôt officiel et indique que les autres dépôts qui revendiquent le nom ne sont pas affiliés ; cet avis ne couvre que ce projet."
         ]
       },
       "details": {
@@ -1495,8 +1495,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent qui s’améliore seul, avec mémoire persistante.",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — un environnement que ZeroClaw peut utiliser.",
+          "[Avis sur Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent qui s’améliore seul, avec mémoire persistante.",
+          "[Avis sur Ollama](/fr/power-local-llm/ollama-review) — un environnement que ZeroClaw peut utiliser.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1620,7 +1620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "モデル：Ollama、LM Studio、llama.cpp、vLLM、クラウドのプロバイダー。READMEはAnthropic、OpenAI、Ollama以外に約20、公式サイトは70以上のプロバイダーを挙げています。",
           "チャンネル：READMEでは30以上で、Telegram、Discord、Matrix、メール、音声、Webhookなどに加え、Webダッシュボードとエディター向けのACPがあります。",
           "ツール：シェル、ブラウザ、HTTP、ハードウェア、MCPサーバー。承認、ワークスペース制限、任意のツールレシートを備えます。",
-          "最新リリースは2026年12月13日のv0.9.1で、リポジトリには2026年12月23日にもコミットがありました。"
+          "最新リリースは2026年12月13日のv0.9.1で、リポジトリには2027年1月1日にもコミットがありました。"
         ],
         "callouts": [
           {
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "模型：Ollama、LM Studio、llama.cpp、vLLM 和云端提供商；README 在 Anthropic、OpenAI、Ollama 之外列出约 20 个，官网称有 70 多个提供商。",
           "渠道：README 称 30 多个，包括 Telegram、Discord、Matrix、邮件、语音和 Webhook，另有网页仪表盘和面向编辑器的 ACP。",
           "工具：Shell、浏览器、HTTP、硬件和 MCP 服务器，带审批、工作区限制和可选的工具回执。",
-          "最新版本是 2026 年 12 月 13 日的 v0.9.1；仓库在 2026 年 12 月 23 日仍有提交。"
+          "最新版本是 2026 年 12 月 13 日的 v0.9.1；仓库在 2027 年 1 月 1 日仍有提交。"
         ],
         "callouts": [
           {
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos: Ollama, LM Studio, llama.cpp, vLLM e provedores na nuvem; o README cita cerca de 20 provedores além de Anthropic, OpenAI e Ollama, e o site conta mais de 70.",
           "Canais: mais de 30 segundo o README, incluindo Telegram, Discord, Matrix, e-mail, voz e webhooks, além de um painel web e ACP para editores.",
           "Ferramentas: shell, navegador, HTTP, hardware e servidores MCP, com aprovações, limites de workspace e recibos de ferramentas opcionais.",
-          "A versão mais recente é a v0.9.1, de 13 de dezembro de 2026; o repositório ainda recebeu commits em 23 de dezembro de 2026."
+          "A versão mais recente é a v0.9.1, de 13 de dezembro de 2026; o repositório ainda recebeu commits em 1 de janeiro de 2027."
         ],
         "callouts": [
           {
@@ -2736,7 +2736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "النماذج: Ollama وLM Studio وllama.cpp وvLLM ومزوّدو السحابة؛ يذكر README نحو 20 مزوّداً إضافة إلى Anthropic وOpenAI وOllama، ويعدّ الموقع أكثر من 70.",
           "القنوات: أكثر من 30 وفق README، منها Telegram وDiscord وMatrix والبريد والصوت وWebhook، إضافة إلى لوحة ويب وبروتوكول ACP للمحررات.",
           "الأدوات: الصدفة والمتصفح وHTTP والعتاد وخوادم MCP، مع موافقات وحدود لمساحة العمل وإيصالات أدوات اختيارية.",
-          "أحدث إصدار هو v0.9.1 بتاريخ 13 ديسمبر 2026؛ وما زال المستودع يتلقى إيداعات في 23 ديسمبر 2026."
+          "أحدث إصدار هو v0.9.1 بتاريخ 13 ديسمبر 2026؛ وما زال المستودع يتلقى إيداعات في 1 يناير 2027."
         ],
         "callouts": [
           {
@@ -3108,7 +3108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "모델: Ollama, LM Studio, llama.cpp, vLLM, 클라우드 제공업체. README는 Anthropic, OpenAI, Ollama 외에 약 20개, 웹사이트는 70개 이상을 소개합니다.",
           "채널: README 기준 30개 이상이며 Telegram, Discord, Matrix, 이메일, 음성, 웹훅 등이 있고, 웹 대시보드와 편집기용 ACP도 있습니다.",
           "도구: 셸, 브라우저, HTTP, 하드웨어, MCP 서버. 승인, 작업 공간 제한, 선택형 도구 영수증을 갖춥니다.",
-          "최신 릴리스는 2026년 12월 13일의 v0.9.1이며, 저장소에는 2026년 12월 23일에도 커밋이 있었습니다."
+          "최신 릴리스는 2026년 12월 13일의 v0.9.1이며, 저장소에는 2027년 1월 1일에도 커밋이 있었습니다."
         ],
         "callouts": [
           {

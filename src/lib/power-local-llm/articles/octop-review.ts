@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/octop-review-hero-de.webp",
     "title": "Octop Rezension: KI-Assistent mit Agententeam",
     "seoTitle": "Octop Rezension: Selbst gehosteter KI-Assistent",
-    "intro": "Octop ist ein quelloffener KI-Assistent, den Sie selbst betreiben, als Desktop-App, mit Docker oder über die Kommandozeile. Jeder Nutzer erhält ein Team aus Agenten, sogenannten Experten, mit Gedächtnis, Wissensdatenbank und Chat-App-Kanälen. Dieser Test behandelt Installation, Modellquellen, Datenverarbeitung und Alternativen.",
+    "intro": "Octop ist ein quelloffener KI-Assistent, den Sie selbst betreiben, als Desktop-App, mit Docker oder über die Kommandozeile. Jeder Nutzer erhält ein Team aus Agenten, sogenannten Experten, mit Gedächtnis, Wissensdatenbank und Chat-App-Kanälen. Diese Rezension behandelt Installation, Modellquellen, Datenverarbeitung und Alternativen.",
     "metaDescription": "Octop ist ein selbst gehosteter KI-Assistent unter MIT-Lizenz mit Mehrnutzer-Experten, Gedächtnis und Chat-Kanälen. Desktop-Installer, Docker und Ollama.",
     "twitterDescription": "Octop Rezension: selbst gehosteter KI-Assistent, der jedem Nutzer ein Agententeam gibt, mit Chat-App-Kanälen und lokalen Modellen über Ollama.",
     "audience": "Haushalte und kleine Teams, die einen selbst gehosteten Assistenten mit mehreren Agenten pro Nutzer, Chat-App-Kanälen und einem Ollama-Weg zu lokalen Modellen wollen.",
@@ -762,8 +762,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[QwenPaw Test](/de/power-local-llm/qwenpaw-review) — ein persönlicher Assistent mit eingebauter lokaler Laufzeit.",
-          "[Ollama Test](/de/power-local-llm/ollama-review) — eine Laufzeit, die Octop für lokale Modelle nutzen kann.",
+          "[QwenPaw Rezension](/de/power-local-llm/qwenpaw-review) — ein persönlicher Assistent mit eingebauter lokaler Laufzeit.",
+          "[Ollama Rezension](/de/power-local-llm/ollama-review) — eine Laufzeit, die Octop für lokale Modelle nutzen kann.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1156,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/octop-review-hero-fr.webp",
     "title": "Octop Avis : assistant IA multi-agents auto-hébergé",
     "seoTitle": "Octop Avis : assistant IA auto-hébergé avec Ollama",
-    "intro": "Octop est un assistant IA open source que vous hébergez vous-même, en application de bureau, avec Docker ou en ligne de commande. Il donne à chaque utilisateur une équipe d’agents, appelés experts, avec mémoire, base de connaissances et canaux d’applis de chat. Ce test couvre l’installation, les sources de modèles, le traitement des données et les alternatives.",
+    "intro": "Octop est un assistant IA open source que vous hébergez vous-même, en application de bureau, avec Docker ou en ligne de commande. Il donne à chaque utilisateur une équipe d’agents, appelés experts, avec mémoire, base de connaissances et canaux d’applis de chat. Cet avis couvre l’installation, les sources de modèles, le traitement des données et les alternatives.",
     "metaDescription": "Octop est un assistant IA auto-hébergé sous licence MIT : experts multi-utilisateurs, mémoire et canaux de chat. Installateurs de bureau, Docker, Ollama.",
     "twitterDescription": "Avis sur Octop : un assistant IA auto-hébergé qui donne à chaque utilisateur une équipe d’agents, avec applis de chat et modèles locaux via Ollama.",
     "audience": "Foyers et petites équipes qui veulent un assistant auto-hébergé avec plusieurs agents par utilisateur, des canaux d’applis de chat et une voie vers les modèles locaux avec Ollama.",
@@ -1516,8 +1516,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de QwenPaw](/fr/power-local-llm/qwenpaw-review) — un assistant personnel avec runtime local intégré.",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — un runtime qu’Octop peut utiliser pour les modèles locaux.",
+          "[Avis sur QwenPaw](/fr/power-local-llm/qwenpaw-review) — un assistant personnel avec runtime local intégré.",
+          "[Avis sur Ollama](/fr/power-local-llm/ollama-review) — un runtime qu’Octop peut utiliser pour les modèles locaux.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

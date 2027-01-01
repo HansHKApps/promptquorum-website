@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "title": "Ocak Review: Rust LLM Engine for AMD, NVIDIA and Intel",
     "seoTitle": "Ocak Review: Rust LLM Engine for AMD, NVIDIA and Intel",
-    "intro": "Ocak is a free, open-source LLM inference engine and API server written in Rust. Its gold point, according to the maker: it runs GGUF models on AMD, NVIDIA and Intel graphics cards through its own Vulkan code, without CUDA, ROCm or llama.cpp. This review is based on the [official site](https://ocak.mechres.dev/) and the [GitHub repository](https://github.com/Mechres/ocak), read on 1 January 2027.",
+    "intro": "Ocak is a free, open-source LLM inference engine and API server written in Rust. Its main strength, according to the maker: it runs GGUF models on AMD, NVIDIA and Intel graphics cards through its own Vulkan code, without CUDA, ROCm or llama.cpp. This review is based on the [official site](https://ocak.mechres.dev/) and the [GitHub repository](https://github.com/Mechres/ocak), read on 1 January 2027.",
     "metaDescription": "Ocak review: a free Rust LLM engine with its own Vulkan kernels that runs GGUF models on AMD, NVIDIA and Intel cards. Setup, hardware and limits.",
     "twitterDescription": "Ocak review: own Vulkan code instead of CUDA or ROCm, setup steps, hardware needs, model support and alternatives.",
     "audience": "People with an AMD, Intel or NVIDIA graphics card on Windows or Linux who want to know what Ocak needs, what it installs and which claims are the maker’s own.",

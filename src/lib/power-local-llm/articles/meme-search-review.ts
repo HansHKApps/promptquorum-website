@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/meme-search-review-hero-de.webp",
     "title": "Meme Search Rezension: Bildsuche mit lokaler KI",
     "seoTitle": "Meme Search Rezension: Bildsuche mit lokaler KI",
-    "intro": "Meme Search ist eine Open-Source-Suchmaschine für eigene Bildordner, gebaut für Memes. Kleine Bild-Sprach-Modelle in einem Docker-Stack schreiben zu jedem Bild eine Textbeschreibung, die Sie per Stichwort oder nach Bedeutung durchsuchen. Dieser Test behandelt Installation, Speicherbedarf, Datenschutzgrenzen und Alternativen.",
+    "intro": "Meme Search ist eine Open-Source-Suchmaschine für eigene Bildordner, gebaut für Memes. Kleine Bild-Sprach-Modelle in einem Docker-Stack schreiben zu jedem Bild eine Textbeschreibung, die Sie per Stichwort oder nach Bedeutung durchsuchen. Diese Rezension behandelt Installation, Speicherbedarf, Datenschutzgrenzen und Alternativen.",
     "metaDescription": "Meme Search ist eine Apache-2.0-Bildsuche für Docker Compose: lokale Bild-Sprach-Modelle beschreiben Ihre Memes, sodass Sie nach Inhalt und Text suchen.",
     "twitterDescription": "Meme Search Rezension: selbst gehosteter Meme-Finder mit lokalen KI-Beschreibungen und Vektorsuche. Einrichtung, Speicherbedarf und Alternativen.",
     "audience": "Selbsthoster und Meme-Sammler, die einen großen Bildordner danach durchsuchen wollen, was die Bilder zeigen oder sagen, ohne Cloud-Dienst und mit Docker Compose.",
@@ -814,8 +814,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Media Search Test](/de/power-local-llm/media-search-review) — On-Device-Suche für ein Android-Handy.",
-          "[Immich Test](/de/power-local-llm/immich-review) — selbst gehostete Foto-Sicherung mit Handy-Apps.",
+          "[Media Search Rezension](/de/power-local-llm/media-search-review) — On-Device-Suche für ein Android-Handy.",
+          "[Immich Rezension](/de/power-local-llm/immich-review) — selbst gehostete Foto-Sicherung mit Handy-Apps.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Tools für lokale KI."
         ]
       }
@@ -1234,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/meme-search-review-hero-fr.webp",
     "title": "Meme Search Avis : recherche d’images avec IA locale",
     "seoTitle": "Meme Search Avis : recherche d’images avec IA locale",
-    "intro": "Meme Search est un moteur de recherche open source pour vos propres dossiers d’images, conçu pour les mèmes. De petits modèles vision-langage, dans une pile Docker, rédigent une description de chaque image, que vous interrogez par mot-clé ou par sens. Ce test couvre l’installation, la mémoire nécessaire, les limites de confidentialité et les alternatives.",
+    "intro": "Meme Search est un moteur de recherche open source pour vos propres dossiers d’images, conçu pour les mèmes. De petits modèles vision-langage, dans une pile Docker, rédigent une description de chaque image, que vous interrogez par mot-clé ou par sens. Cet avis couvre l’installation, la mémoire nécessaire, les limites de confidentialité et les alternatives.",
     "metaDescription": "Meme Search est une recherche d’images Apache-2.0 pour Docker Compose : des modèles vision-langage locaux décrivent vos mèmes pour chercher par contenu.",
     "twitterDescription": "Avis sur Meme Search : un chercheur de mèmes auto-hébergé avec descriptions par IA locale et recherche vectorielle. Installation, mémoire et alternatives.",
     "audience": "Auto-hébergeurs et collectionneurs de mèmes qui veulent chercher dans un grand dossier d’images selon ce qu’elles montrent ou disent, sans service cloud, et qui savent utiliser Docker Compose.",
@@ -1620,8 +1620,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Media Search](/fr/power-local-llm/media-search-review) — recherche sur l’appareil pour un téléphone Android.",
-          "[Test d’Immich](/fr/power-local-llm/immich-review) — sauvegarde de photos auto-hébergée avec applications mobiles.",
+          "[Avis sur Media Search](/fr/power-local-llm/media-search-review) — recherche sur l’appareil pour un téléphone Android.",
+          "[Avis sur Immich](/fr/power-local-llm/immich-review) — sauvegarde de photos auto-hébergée avec applications mobiles.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

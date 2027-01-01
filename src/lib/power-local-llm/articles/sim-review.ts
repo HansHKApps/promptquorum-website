@@ -414,9 +414,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/sim-review-hero-de.webp",
     "title": "Sim Rezension: KI-Agenten selbst hosten",
     "seoTitle": "Sim Rezension: KI-Agenten selbst hosten",
-    "intro": "Sim ist eine Open-Source-Plattform, mit der Sie KI-Agenten-Workflows in einem visuellen Builder oder per Code bauen, mit über 280 Integrationen. Sie können es mit Docker selbst hosten und die Agent-Blöcke auf Ihren eigenen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server richten. Dieser Test trennt, was auf Ihrem Server läuft, von dem, was weiter einen Cloud-Dienst aufruft.",
+    "intro": "Sim ist eine Open-Source-Plattform, mit der Sie KI-Agenten-Workflows in einem visuellen Builder oder per Code bauen, mit über 280 Integrationen. Sie können es mit Docker selbst hosten und die Agent-Blöcke auf Ihren eigenen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server richten. Diese Rezension trennt, was auf Ihrem Server läuft, von dem, was weiter einen Cloud-Dienst aufruft.",
     "metaDescription": "Sim ist ein Apache-2.0-Builder für KI-Agenten, selbst hostbar mit Docker. Agent-Blöcke können lokal Ollama, vLLM, LM Studio oder LiteLLM nutzen.",
-    "twitterDescription": "Sim im Test: selbst hostbarer Builder für KI-Agenten-Workflows, dessen Agent-Blöcke einen lokalen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server nutzen können.",
+    "twitterDescription": "Sim Rezension: selbst hostbarer Builder für KI-Agenten-Workflows, dessen Agent-Blöcke einen lokalen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server nutzen können.",
     "audience": "Entwickler, die KI-Agenten-Workflows auf einem eigenen Server betreiben wollen und wissen müssen, welche Teile lokale Modelle nutzen können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Lizenztext](https://github.com/simstudioai/sim/blob/main/LICENSE)"
           }
         ],
-        "note": "Sim Cloud hat einen kostenlosen Tarif, und eine macOS-Desktop-App gibt es für Sim Cloud oder ein selbst gehostetes Sim; dieser Test konzentriert sich auf das Selbsthosting."
+        "note": "Sim Cloud hat einen kostenlosen Tarif, und eine macOS-Desktop-App gibt es für Sim Cloud oder ein selbst gehostetes Sim; diese Rezension konzentriert sich auf das Selbsthosting."
       },
       "setup": {
         "id": "setup",
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Sim macht aus Agenten-Workflows eine visuelle Fläche aus Blöcken mit Triggern, Modellen, Werkzeugen und Freigaben.** Laut README bietet es über 280 Integrationen, dazu MCP und HTTP für alles andere sowie einen Human-Block, der einen Lauf anhält, bis eine Person zustimmt.",
           "Dieselben Workflows lassen sich per Code ändern, über die Sim-CLI ausführen oder von Werkzeugen wie Claude Code und Codex über den MCP-Endpunkt von Sim erreichen.",
-          "Laut README gibt Sim Desktop Agenten einen Browser, ein Terminal und freigegebene Ordner für Systeme ohne API; dieser Test hat sich damit nicht weiter befasst."
+          "Laut README gibt Sim Desktop Agenten einen Browser, ein Terminal und freigegebene Ordner für Systeme ohne API; diese Rezension hat sich damit nicht weiter befasst."
         ]
       },
       "details": {
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Geht es auch ohne Selbsthosting?",
-            "a": "Ja. Sim Cloud hat einen kostenlosen Tarif und Bezahltarife, die dieser Test nicht im Detail behandelt."
+            "a": "Ja. Sim Cloud hat einen kostenlosen Tarif und Bezahltarife, die diese Rezension nicht im Detail behandelt."
           }
         ]
       },
@@ -786,8 +786,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[n8n Test](/de/power-local-llm/n8n-review) — Workflow-Automatisierung mit lokaler Modelloption.",
-          "[Dify Test](/de/power-local-llm/dify-ai-workflow-builder-review) — ein LLM-App-Builder mit Workflow-Canvas.",
+          "[n8n Rezension](/de/power-local-llm/n8n-review) — Workflow-Automatisierung mit lokaler Modelloption.",
+          "[Dify Rezension](/de/power-local-llm/dify-ai-workflow-builder-review) — ein LLM-App-Builder mit Workflow-Canvas.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1192,9 +1192,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/sim-review-hero-fr.webp",
     "title": "Sim Avis : des agents d’IA à auto-héberger",
     "seoTitle": "Sim Avis : des agents d’IA à auto-héberger",
-    "intro": "Sim est une plateforme open source pour créer des workflows d’agents IA dans un éditeur visuel ou en code, avec plus de 280 intégrations. Vous pouvez l’auto-héberger avec Docker et diriger ses blocs Agent vers votre propre serveur Ollama, vLLM, LM Studio ou LiteLLM. Ce test distingue ce qui tourne sur votre serveur de ce qui appelle encore un service cloud.",
+    "intro": "Sim est une plateforme open source pour créer des workflows d’agents IA dans un éditeur visuel ou en code, avec plus de 280 intégrations. Vous pouvez l’auto-héberger avec Docker et diriger ses blocs Agent vers votre propre serveur Ollama, vLLM, LM Studio ou LiteLLM. Cet avis distingue ce qui tourne sur votre serveur de ce qui appelle encore un service cloud.",
     "metaDescription": "Sim est un créateur d’agents IA Apache-2.0, auto-hébergeable avec Docker. Ses blocs Agent peuvent utiliser Ollama, vLLM, LM Studio ou LiteLLM en local.",
-    "twitterDescription": "Test de Sim : créateur de workflows d’agents IA auto-hébergeable dont les blocs Agent peuvent utiliser un serveur local Ollama, vLLM, LM Studio ou LiteLLM.",
+    "twitterDescription": "Avis sur Sim : créateur de workflows d’agents IA auto-hébergeable dont les blocs Agent peuvent utiliser un serveur local Ollama, vLLM, LM Studio ou LiteLLM.",
     "audience": "Développeurs qui veulent exécuter des workflows d’agents IA sur leur propre serveur et doivent savoir quelles parties peuvent utiliser des modèles locaux.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1349,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Texte de la licence](https://github.com/simstudioai/sim/blob/main/LICENSE)"
           }
         ],
-        "note": "Sim Cloud propose une offre gratuite, et une application de bureau macOS existe pour Sim Cloud ou un Sim auto-hébergé ; ce test se concentre sur l’auto-hébergement."
+        "note": "Sim Cloud propose une offre gratuite, et une application de bureau macOS existe pour Sim Cloud ou un Sim auto-hébergé ; cet avis se concentre sur l’auto-hébergement."
       },
       "setup": {
         "id": "setup",
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Sim transforme les workflows d’agents en une toile visuelle de blocs avec déclencheurs, modèles, outils et validations.** Selon son README, il propose plus de 280 intégrations, plus MCP et HTTP pour tout le reste, et un bloc Human qui suspend une exécution jusqu’à l’approbation d’une personne.",
           "Les mêmes workflows peuvent être modifiés en code, lancés depuis la CLI de Sim ou atteints via le point d’accès MCP de Sim depuis des outils comme Claude Code et Codex.",
-          "Le README indique que Sim Desktop donne aux agents un navigateur, un terminal et les dossiers que vous autorisez, pour les systèmes sans API ; ce test ne l’a pas approfondi."
+          "Le README indique que Sim Desktop donne aux agents un navigateur, un terminal et les dossiers que vous autorisez, pour les systèmes sans API ; cet avis ne l’a pas approfondi."
         ]
       },
       "details": {
@@ -1535,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je l’utiliser sans auto-hébergement ?",
-            "a": "Oui. Sim Cloud propose une offre gratuite et des offres payantes, que ce test ne détaille pas."
+            "a": "Oui. Sim Cloud propose une offre gratuite et des offres payantes, que cet avis ne détaille pas."
           }
         ]
       },
@@ -1564,8 +1564,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de n8n](/fr/power-local-llm/n8n-review) — automatisation de workflows avec option de modèle local.",
-          "[Test de Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) — un créateur d’applis LLM avec toile de workflows.",
+          "[Avis sur n8n](/fr/power-local-llm/n8n-review) — automatisation de workflows avec option de modèle local.",
+          "[Avis sur Dify](/fr/power-local-llm/dify-ai-workflow-builder-review) — un créateur d’applis LLM avec toile de workflows.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

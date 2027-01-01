@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist OpenVINO nur für Sprachmodelle?",
-            "a": "Nein. Die README nennt auch Computer Vision und automatische Spracherkennung."
+            "a": "Nein. Das README nennt auch Computer Vision und automatische Spracherkennung."
           },
           {
             "q": "Kann ich die Telemetrie wieder einschalten?",
