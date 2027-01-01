@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 에이전트 추천 8선: Mac에서 여러 단계 작업을 맡기는 방법',
-  seoTitle: 'Mac용 로컬 AI 에이전트 추천 8선: 칩과 설치 방법별 선택',
-  metaDescription: 'Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 8개를 소개합니다. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Mac에는 어떤 로컬 AI 에이전트가 맞을까요? 칩, 설치 방법, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 8개를 비교합니다.',
-  intro: 'Mac에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 8개로 정리했습니다: {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy}, {app:zeraix}. 이 목록은 내 Mac에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Mac 앱 {N}개가 모두 나와 있습니다.',
+  title: 'Mac용 로컬 AI 에이전트 추천 9선: Mac에서 여러 단계 작업을 맡기는 방법',
+  seoTitle: 'Mac용 로컬 AI 에이전트 추천 9선: 칩과 설치 방법별 선택',
+  metaDescription: 'Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 9개를 소개합니다. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Mac에는 어떤 로컬 AI 에이전트가 맞을까요? 칩, 설치 방법, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 9개를 비교합니다.',
+  intro: 'Mac에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 9개로 정리했습니다: {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy}, {app:zeraix}. 이 목록은 내 Mac에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Mac 앱 {N}개가 모두 나와 있습니다.',
   audience: '자기 Mac에서 여러 단계 작업을 해내는 에이전트를 찾고, 각 앱의 칩 요건, 설치 방법, 권한을 알고 싶은 Mac 사용자',
   readTime: '9분 읽기',
   primaryTerm: 'Mac용 로컬 AI 에이전트',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 로컬 AI 에이전트 8개를 칩, 설치 방법, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 로컬 AI 에이전트 9개를 칩, 설치 방법, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 사용하며, 작업이 끝날 때까지 계속 진행합니다. 채팅 창은 이렇게 하지 못합니다. “로컬”은 앱이 내 Mac에서 실행되고 직접 호스팅하는 모델도 쓸 수 있다는 뜻입니다. 호스팅 모델을 함께 제공하는 앱이 많으므로 ‘실행 방식’ 열을 확인하십시오.',
     items: [
       'macOS 샌드박스가 있는 오픈소스: {app:abu}. 셸 명령을 되돌릴 수 있는 무료 MIT 앱: {app:grux-ai}.',
       '내 Mac에서 오픈 모델 실행: {app:local-by-base-compute}. Mac App Store 앱: {app:coil}.',
       '예약 실행: {app:cogitae}. Apple silicon과 Intel에서 쓰는 에이전트 팀: {app:eigent}.',
       'macOS 샌드박스가 있는 터미널 에이전트: {app:agenvoy}. Apple silicon에서 GGUF 모델을 실행하는 작업 공간: {app:zeraix}.',
+      '내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: {app:voik}(비공개 소스, 7일 후 유료).',
       '실제 파일이나 계정을 연결하기 전에 각 앱의 승인과 샌드박스 설정을 읽으십시오. 코딩 에이전트, 브라우저 에이전트, 휴대폰 어시스턴트는 별도 용도이며 각각 전용 목록이 있습니다.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**계정 없이 내 Mac에서 오픈 모델을 실행하고, Mac의 메일, 캘린더, 메모, 미리 알림을 커넥터로 쓰기:** {app:local-by-base-compute}.',
       '**Mac App Store와 한 번 결제하는 가격:** {app:coil}. **예약 에이전트를 위한 무료 버전, 체험, 유료 라이선스:** {app:cogitae}.',
       '**파일, 브라우저, 터미널에서 일하는 에이전트 팀:** {app:eigent}. **Apple silicon에서 GGUF 모델을 내려받아 실행하며 하위 에이전트를 갖춘 무료 오픈소스 작업 공간:** {app:zeraix}.',
+      '**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** {app:voik}.',
       '**다른 용도나 다른 기기:** [Windows](/power-local-llm/best-local-ai-agents-for-windows)와 [오픈소스](/power-local-llm/best-local-ai-agents-open-source) 목록, [컴퓨터 제어 에이전트](/power-local-llm/best-local-computer-use-agents), [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [개인 어시스턴트](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Zeraix는 GGUF 모델을 내려받아 로컬에서 실행하고 파일 도구, 터미널 명령, 브라우저, 하위 에이전트를 더하는 Apache-2.0 라이선스의 무료 데스크톱 작업 공간입니다.** [README](https://github.com/zeraix/zeraix)에는 Apple silicon의 macOS 13 이상과 응용 프로그램으로 끌어다 놓는 DMG가 나와 있고, 로컬 핵심 기능에는 Zeraix 계정이 필요 없으며, Default, Full trust, Manual approval, Plan mode의 네 가지 승인 모드가 있다고 설명합니다.',
       skip: 'Intel Mac을 쓴다면 맞지 않습니다. README에 Intel 언급이 없습니다. 메모리는 16 GB 이상을 권장하고, 승인 모드는 동의를 관리할 뿐 샌드박스 격리를 대신하지 않으며, 클라우드 모델, 웹 검색, 원격 도구는 작업에 필요한 데이터를 해당 서비스로 보낸다고 README는 밝힙니다.',
     },
+    {
+      slug: 'voik',
+      role: '내 Ollama 모델이나 클라우드 키로 쓰는 음성 에이전트',
+      bestFor: '음성 제어, 내 모델이나 키',
+      why: '**Voik는 Apple silicon의 macOS 14 이상용 비공개 소스 음성 에이전트로, 요청하면 앱을 열고 클릭하고 입력합니다.** [웹사이트](https://voik.app/)에 따르면 Voik 요금제, 본인의 클라우드 키, 또는 Ollama 같은 호환 프로그램의 로컬 모델을 사용할 수 있고, 전송·삭제·게시 전에 묻도록 설계되었습니다.',
+      skip: '무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '한 행을 가로로 읽으면 앱 하나를, 한 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -146,10 +155,10 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Mac용 최고의 로컬 AI 에이전트는 무엇입니까?', a: 'Mac의 칩과 에이전트에게 맡길 범위에 따라 달라집니다. Abu는 macOS 샌드박스와 Intel 빌드를 갖춘 오픈소스, Grux AI는 셸 명령을 되돌릴 수 있는 Apple silicon용 무료 앱, Coil은 한 번 결제하는 Mac App Store 앱, Local은 개발사가 계정 없이 내 Mac에서 오픈 모델을 실행한다고 밝힌 앱입니다. 각 이유는 위 추천에 적었습니다.' },
-      { q: '이 로컬 AI 에이전트 중 Intel Mac에서 동작하는 것은 무엇입니까?', a: 'README와 다운로드 페이지에 따르면 Abu와 Eigent는 Intel 빌드를 따로 제공하고, Cogitae는 Intel Mac을 명시하지만 변경 내역은 MLX 모델을 Apple silicon용으로 적고 있습니다. Grux AI, Coil, Local, Zeraix는 Apple silicon으로 표기하며, Agenvoy의 README는 칩을 밝히지 않으므로 개발사 페이지에서 내 Mac에 맞는지 확인하십시오.' },
+      { q: '이 로컬 AI 에이전트 중 Intel Mac에서 동작하는 것은 무엇입니까?', a: 'README와 다운로드 페이지에 따르면 Abu와 Eigent는 Intel 빌드를 따로 제공하고, Cogitae는 Intel Mac을 명시하지만 변경 내역은 MLX 모델을 Apple silicon용으로 적고 있습니다. Grux AI, Coil, Local, Zeraix는 Apple silicon으로 표기하며, Agenvoy의 README는 칩을 밝히지 않으므로 개발사 페이지에서 내 Mac에 맞는지 확인하십시오. Voik 웹사이트는 Apple silicon만 명시합니다.' },
       { q: 'macOS 샌드박스가 있으면 로컬 AI 에이전트가 내 파일을 망가뜨리지 못합니까?', a: '피해를 줄일 수는 있지만 위험을 없애는 앱은 없습니다. 개발사에 따르면 Abu는 Seatbelt로 셸 명령의 파일 접근을 작업 공간으로 제한하고, Agenvoy는 sandbox-exec 아래에서 명령을 실행하며 승인하지 않으면 네트워크가 꺼져 있습니다. PromptQuorum은 이 보호 장치를 확인하지 않았습니다. Grux AI는 대신 되돌리기와 로그를 설명하므로, 어느 경우든 백업을 두십시오.' },
-      { q: '이 Mac 에이전트 중 모델을 Mac에서 직접 실행하는 것은 무엇입니까?', a: '여러 개가 가능합니다. 개발사에 따르면 Coil은 Apple silicon에서 오픈 웨이트 모델을, Local은 내 컴퓨터에서 오픈 모델을, Cogitae는 Apple silicon에서 MLX 모델을, Grux AI는 Ollama를 통한 로컬 모델을 실행하고, Zeraix는 GGUF 모델을 내려받아 실행하며, Abu, Agenvoy, Eigent는 Ollama를 쓸 수 있습니다. ‘실행 방식’ 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 에이전트는 호스팅 모델도 쓸 수 있습니다.' },
-      { q: '이 Mac 에이전트 중 무료이면서 오픈소스인 것은 무엇입니까?', a: 'Grux AI(MIT), Abu(Apache-2.0), Eigent(Apache-2.0), Zeraix(Apache-2.0), Agenvoy(AGPL-3.0)는 라이선스를 공개하고, Local, Coil, Cogitae는 비공개 소스입니다. Abu와 Eigent는 Enterprise 에디션과 유료 요금제가 있어 프리미엄으로 분류되며, Coil은 페이지에 따르면 한 번 결제하는 유료 앱입니다. 제한 사항과 선택적 유료 부분은 각 리뷰에서 확인하십시오.' },
+      { q: '이 Mac 에이전트 중 모델을 Mac에서 직접 실행하는 것은 무엇입니까?', a: '여러 개가 가능합니다. 개발사에 따르면 Coil은 Apple silicon에서 오픈 웨이트 모델을, Local은 내 컴퓨터에서 오픈 모델을, Cogitae는 Apple silicon에서 MLX 모델을, Grux AI는 Ollama를 통한 로컬 모델을 실행하고, Zeraix는 GGUF 모델을 내려받아 실행하며, Abu, Agenvoy, Eigent는 Ollama를 쓸 수 있습니다. ‘실행 방식’ 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 에이전트는 호스팅 모델도 쓸 수 있습니다. Voik 웹사이트에 따르면 Ollama 또는 호환 프로그램을 통해 로컬 모델을 사용할 수 있습니다.' },
+      { q: '이 Mac 에이전트 중 무료이면서 오픈소스인 것은 무엇입니까?', a: 'Grux AI(MIT), Abu(Apache-2.0), Eigent(Apache-2.0), Zeraix(Apache-2.0), Agenvoy(AGPL-3.0)는 라이선스를 공개하고, Local, Coil, Cogitae는 비공개 소스입니다. Abu와 Eigent는 Enterprise 에디션과 유료 요금제가 있어 프리미엄으로 분류되며, Coil은 페이지에 따르면 한 번 결제하는 유료 앱입니다. 제한 사항과 선택적 유료 부분은 각 리뷰에서 확인하십시오. Voik는 비공개 소스이며 본인 AI를 쓰면 7일 무료 후 유료입니다.' },
       { q: '이 로컬 AI 에이전트를 Mac App Store에서 받을 수 있습니까?', a: 'Coil의 개발사 페이지는 입수 경로로 Mac App Store를 밝힙니다. 이 목록을 위해 읽은 다른 페이지는 직접 다운로드, DMG, Homebrew, 한 줄 설치 명령을 설명하며, Cogitae 페이지는 배포 방식을 밝히지 않습니다. 스토어 등록 정보는 바뀌므로 현재 설치 방법은 각 추천에 링크한 개발사 페이지에서 확인하십시오.' },
       { q: '코드를 쓰거나, 웹을 탐색하거나, 개인 어시스턴트로 일하는 에이전트는 어디에 있습니까?', a: '각각 전용 목록이 있습니다. 터미널에서 코드를 쓰는 에이전트는 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents), 화면이나 브라우저를 제어하는 에이전트는 [컴퓨터 제어 에이전트 목록](/power-local-llm/best-local-computer-use-agents), 메일과 메모를 다루는 에이전트는 [개인 어시스턴트 목록](/power-local-llm/best-local-ai-personal-assistants)에 있습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

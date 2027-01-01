@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Which local AI agents are free or open source?`, a: `The table gives every app a Price label (Free, Freemium or Paid) and a Licence label, so you can read down either column. Free does not always mean open source: some free apps are closed source or have noncommercial licences, and some open-source apps have paid tiers. The models an agent calls can carry their own licences or fees.` },
           { q: `Do local AI agents work with Ollama or other local models?`, a: `Many say so, but some default to a hosted model, so check the maker’s page. The [Strix README](https://github.com/usestrix/strix) names Ollama and LM Studio, and [NanoClaw’s site](https://nanoclaw.dev) names Claude as the default model and local Ollama models as an option. The table has no column for model support, so read the review and the maker’s page before you rely on it.` },
           { q: `Can I use a local AI agent from my own code?`, a: `Yes, if it belongs to the library or server kinds: those are called from code, a terminal or an API. The [Browser Use README](https://github.com/browser-use/browser-use) describes a Python library with a command-line tool, and the [MetaGPT README](https://github.com/geekan/MetaGPT) describes a command-line tool and use as a Python library.` },
-          { q: `Which local AI agent should I pick?`, a: `This guide compares kinds and has no ranking. For eight picks with reasons, read the [list of local AI agents](/power-local-llm/best-local-ai-agents), or use the list for one system: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) or [open source](/power-local-llm/best-local-ai-agents-open-source).` },
+          { q: `Which local AI agent should I pick?`, a: `This guide compares kinds and has no ranking. For nine picks with reasons, read the [list of local AI agents](/power-local-llm/best-local-ai-agents), or use the list for one system: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) or [open source](/power-local-llm/best-local-ai-agents-open-source).` },
         ],
       },
       sources: {
@@ -184,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Related Reading`,
         items: [
-          `[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list with eight picks and reasons; this guide compares kinds and has no picks.`,
+          `[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list with nine picks and reasons; this guide compares kinds and has no picks.`,
           `[Best Local AI Agents for Mac](/power-local-llm/best-local-ai-agents-for-mac): a separate list with its own picks for one system.`,
           `[Best Local AI Agents for Windows](/power-local-llm/best-local-ai-agents-for-windows): a separate list with its own picks for one system.`,
           `[Best Open-Source Local AI Agents](/power-local-llm/best-local-ai-agents-open-source): a separate list with its own picks and a note on what each licence means.`,
@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche lokalen KI-Agenten sind kostenlos oder Open Source?`, a: `Die Tabelle gibt jeder App eine Preisbezeichnung (Kostenlos, Freemium oder Kostenpflichtig) und ein Lizenzlabel, sodass Sie beide Spalten von oben nach unten lesen können. Kostenlos heißt nicht immer Open Source: Manche kostenlosen Apps sind Closed Source oder haben nichtkommerzielle Lizenzen, und manche Open-Source-Apps haben bezahlte Stufen. Die Modelle, die ein Agent aufruft, können eigene Lizenzen oder Gebühren haben.` },
           { q: `Arbeiten lokale KI-Agenten mit Ollama oder anderen lokalen Modellen?`, a: `Viele geben das an, manche nutzen aber standardmäßig ein gehostetes Modell, prüfen Sie daher die Herstellerseite. Die [README von Strix](https://github.com/usestrix/strix) nennt Ollama und LM Studio, und [die Seite von NanoClaw](https://nanoclaw.dev) nennt Claude als Standardmodell und lokale Ollama-Modelle als Option. Die Tabelle hat keine Spalte für Modellunterstützung, lesen Sie daher die Rezension und die Herstellerseite, bevor Sie sich darauf verlassen.` },
           { q: `Kann ich einen lokalen KI-Agenten aus eigenem Code nutzen?`, a: `Ja, wenn er zu den Bibliotheks- oder Server-Arten gehört: Diese rufen Sie aus Code, im Terminal oder über eine API auf. Die [README von Browser Use](https://github.com/browser-use/browser-use) beschreibt eine Python-Bibliothek mit Kommandozeilen-Werkzeug, die [README von MetaGPT](https://github.com/geekan/MetaGPT) ein Kommandozeilen-Werkzeug und die Nutzung als Python-Bibliothek.` },
-          { q: `Welchen lokalen KI-Agenten soll ich wählen?`, a: `Dieser Vergleich ordnet nach Arten und hat keine Rangliste. Für acht Empfehlungen mit Begründung lesen Sie die [Liste der lokalen KI-Agenten](/de/power-local-llm/best-local-ai-agents) oder die Liste für ein System: [Mac](/de/power-local-llm/best-local-ai-agents-for-mac), [Windows](/de/power-local-llm/best-local-ai-agents-for-windows) oder [Open Source](/de/power-local-llm/best-local-ai-agents-open-source).` },
+          { q: `Welchen lokalen KI-Agenten soll ich wählen?`, a: `Dieser Vergleich ordnet nach Arten und hat keine Rangliste. Für neun Empfehlungen mit Begründung lesen Sie die [Liste der lokalen KI-Agenten](/de/power-local-llm/best-local-ai-agents) oder die Liste für ein System: [Mac](/de/power-local-llm/best-local-ai-agents-for-mac), [Windows](/de/power-local-llm/best-local-ai-agents-for-windows) oder [Open Source](/de/power-local-llm/best-local-ai-agents-open-source).` },
         ],
       },
       sources: {
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Weiterführende Artikel`,
         items: [
-          `[Beste lokale KI-Agenten](/de/power-local-llm/best-local-ai-agents): die Liste mit acht Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.`,
+          `[Beste lokale KI-Agenten](/de/power-local-llm/best-local-ai-agents): die Liste mit neun Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.`,
           `[Beste lokale KI-Agenten für den Mac](/de/power-local-llm/best-local-ai-agents-for-mac): eine eigene Liste mit eigenen Empfehlungen für ein System.`,
           `[Beste lokale KI-Agenten für Windows](/de/power-local-llm/best-local-ai-agents-for-windows): eine eigene Liste mit eigenen Empfehlungen für ein System.`,
           `[Beste lokale Open-Source-KI-Agenten](/de/power-local-llm/best-local-ai-agents-open-source): eine eigene Liste mit eigenen Empfehlungen und einem Hinweis, was jede Lizenz bedeutet.`,
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quels agents IA locaux sont gratuits ou open source ?`, a: `Le tableau donne à chaque application une mention de prix (Gratuit, Freemium ou Payant) et une étiquette de licence, ce qui permet de lire l’une ou l’autre colonne de haut en bas. Gratuit ne veut pas toujours dire open source : certaines applications gratuites sont à code fermé ou ont des licences non commerciales, et certaines applications open source ont des niveaux payants. Les modèles qu’un agent appelle peuvent avoir leurs propres licences ou frais.` },
           { q: `Les agents IA locaux fonctionnent-ils avec Ollama ou d’autres modèles locaux ?`, a: `Beaucoup l’indiquent, mais certains utilisent par défaut un modèle hébergé ; consultez donc la page de l’éditeur. Le [README de Strix](https://github.com/usestrix/strix) cite Ollama et LM Studio, et [le site de NanoClaw](https://nanoclaw.dev) cite Claude comme modèle par défaut et des modèles Ollama locaux en option. Le tableau n’a pas de colonne pour la prise en charge des modèles ; lisez l’avis et la page de l’éditeur avant de vous y fier.` },
           { q: `Puis-je utiliser un agent IA local depuis mon propre code ?`, a: `Oui, s’il relève des types bibliothèque ou serveur : on les appelle depuis du code, un terminal ou une API. Le [README de Browser Use](https://github.com/browser-use/browser-use) décrit une bibliothèque Python avec un outil en ligne de commande, et le [README de MetaGPT](https://github.com/geekan/MetaGPT) décrit un outil en ligne de commande et un usage comme bibliothèque Python.` },
-          { q: `Quel agent IA local choisir ?`, a: `Ce comparatif classe par types et n’a pas de classement. Pour huit choix argumentés, lisez la [liste des agents IA locaux](/fr/power-local-llm/best-local-ai-agents), ou la liste pour un système : [Mac](/fr/power-local-llm/best-local-ai-agents-for-mac), [Windows](/fr/power-local-llm/best-local-ai-agents-for-windows) ou [open source](/fr/power-local-llm/best-local-ai-agents-open-source).` },
+          { q: `Quel agent IA local choisir ?`, a: `Ce comparatif classe par types et n’a pas de classement. Pour neuf choix argumentés, lisez la [liste des agents IA locaux](/fr/power-local-llm/best-local-ai-agents), ou la liste pour un système : [Mac](/fr/power-local-llm/best-local-ai-agents-for-mac), [Windows](/fr/power-local-llm/best-local-ai-agents-for-windows) ou [open source](/fr/power-local-llm/best-local-ai-agents-open-source).` },
         ],
       },
       sources: {
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Lectures associées`,
         items: [
-          `[Meilleurs agents IA locaux](/fr/power-local-llm/best-local-ai-agents) : la liste avec huit choix argumentés ; ce comparatif classe par types et n’a pas de choix.`,
+          `[Meilleurs agents IA locaux](/fr/power-local-llm/best-local-ai-agents) : la liste avec neuf choix argumentés ; ce comparatif classe par types et n’a pas de choix.`,
           `[Meilleurs agents IA locaux pour Mac](/fr/power-local-llm/best-local-ai-agents-for-mac) : une liste distincte avec ses propres choix pour un système.`,
           `[Meilleurs agents IA locaux pour Windows](/fr/power-local-llm/best-local-ai-agents-for-windows) : une liste distincte avec ses propres choix pour un système.`,
           `[Meilleurs agents IA locaux open source](/fr/power-local-llm/best-local-ai-agents-open-source) : une liste distincte avec ses propres choix et une explication de ce que signifie chaque licence.`,
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `無料またはオープンソースのローカルAIエージェントはどれですか？`, a: `表では、すべてのアプリに価格表記（無料、フリーミアム、有料）とライセンス表記が付いているので、どちらの列も縦に読めます。無料がオープンソースを意味するとは限りません。無料でもクローズドソースや非商用ライセンスのアプリがあり、オープンソースでも有料プランを持つアプリがあります。エージェントが呼び出すモデルには別のライセンスや料金がかかることがあります。` },
           { q: `ローカルAIエージェントは Ollama などのローカルモデルで動きますか？`, a: `動くと説明しているものが多くありますが、初期設定ではホスト型モデルを使うものもあるため、開発元のページで確認してください。[Strix の README](https://github.com/usestrix/strix) は Ollama と LM Studio を挙げ、[NanoClaw のサイト](https://nanoclaw.dev)は初期モデルとして Claude、オプションとしてローカルの Ollama モデルを挙げています。表にはモデル対応の列がないので、頼る前にレビューと開発元のページをご覧ください。` },
           { q: `ローカルAIエージェントを自分のコードから使えますか？`, a: `ライブラリやサーバーの種類に属するものなら使えます。コード、ターミナル、APIから呼び出します。[Browser Use の README](https://github.com/browser-use/browser-use) はコマンドラインツール付きの Python ライブラリを、[MetaGPT の README](https://github.com/geekan/MetaGPT) はコマンドラインツールと Python ライブラリとしての利用を説明しています。` },
-          { q: `どのローカルAIエージェントを選べばよいですか？`, a: `このガイドは種類で比較するもので、ランキングはありません。理由付きの8つのおすすめは[ローカルAIエージェントの一覧](/ja/power-local-llm/best-local-ai-agents)に、システム別の一覧は[Mac](/ja/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/ja/power-local-llm/best-local-ai-agents-for-windows)、[オープンソース](/ja/power-local-llm/best-local-ai-agents-open-source)にあります。` },
+          { q: `どのローカルAIエージェントを選べばよいですか？`, a: `このガイドは種類で比較するもので、ランキングはありません。理由付きの9つのおすすめは[ローカルAIエージェントの一覧](/ja/power-local-llm/best-local-ai-agents)に、システム別の一覧は[Mac](/ja/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/ja/power-local-llm/best-local-ai-agents-for-windows)、[オープンソース](/ja/power-local-llm/best-local-ai-agents-open-source)にあります。` },
         ],
       },
       sources: {
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `関連記事`,
         items: [
-          `[ローカルAIエージェントおすすめ8選](/ja/power-local-llm/best-local-ai-agents)：理由付きで8つを紹介する一覧です。このガイドは種類を比べるもので、おすすめは載せていません。`,
+          `[ローカルAIエージェントおすすめ8選](/ja/power-local-llm/best-local-ai-agents)：理由付きで9つを紹介する一覧です。このガイドは種類を比べるもので、おすすめは載せていません。`,
           `[Mac向けローカルAIエージェントおすすめ8選](/ja/power-local-llm/best-local-ai-agents-for-mac)：システムごとに独自のおすすめを載せた別の一覧です。`,
           `[Windows向けローカルAIエージェントおすすめ8選](/ja/power-local-llm/best-local-ai-agents-for-windows)：システムごとに独自のおすすめを載せた別の一覧です。`,
           `[オープンソースのローカルAIエージェントおすすめ8選](/ja/power-local-llm/best-local-ai-agents-open-source)：独自のおすすめと、各ライセンスの意味を載せた別の一覧です。`,
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `哪些本地AI智能体是免费或开源的？`, a: `表为每款应用都标注了价格标签（免费、免费增值或付费）和许可证标签，你可以沿任一列从上往下读。免费并不总是意味着开源：有些免费应用是闭源的或采用非商业许可证，有些开源应用也有付费档。智能体所调用的模型可能有各自的许可证或费用。` },
           { q: `本地AI智能体能配合 Ollama 或其他本地模型使用吗？`, a: `许多智能体这样说明，但有些默认使用托管模型，所以请查看开发者页面。[Strix 的 README](https://github.com/usestrix/strix) 提到了 Ollama 和 LM Studio，[NanoClaw 的网站](https://nanoclaw.dev)把 Claude 列为默认模型，并把本地 Ollama 模型列为可选项。表中没有模型支持这一列，所以在依赖它之前，请先阅读点评和开发者页面。` },
           { q: `我能在自己的代码里使用本地AI智能体吗？`, a: `可以，如果它属于库或服务器类型：这些可以从代码、终端或 API 调用。[Browser Use 的 README](https://github.com/browser-use/browser-use) 介绍了带命令行工具的 Python 库，[MetaGPT 的 README](https://github.com/geekan/MetaGPT) 介绍了命令行工具以及作为 Python 库的用法。` },
-          { q: `我该选哪个本地AI智能体？`, a: `本指南按类型对比，没有排名。想看带理由的八个推荐，请阅读[本地AI智能体列表](/zh/power-local-llm/best-local-ai-agents)，或查看针对某个系统的列表：[Mac](/zh/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/zh/power-local-llm/best-local-ai-agents-for-windows) 或[开源](/zh/power-local-llm/best-local-ai-agents-open-source)。` },
+          { q: `我该选哪个本地AI智能体？`, a: `本指南按类型对比，没有排名。想看带理由的九个推荐，请阅读[本地AI智能体列表](/zh/power-local-llm/best-local-ai-agents)，或查看针对某个系统的列表：[Mac](/zh/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/zh/power-local-llm/best-local-ai-agents-for-windows) 或[开源](/zh/power-local-llm/best-local-ai-agents-open-source)。` },
         ],
       },
       sources: {
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `相关阅读`,
         items: [
-          `[最佳本地AI智能体](/zh/power-local-llm/best-local-ai-agents)：带八个推荐及理由的列表；本指南按类型对比，不提供推荐。`,
+          `[最佳本地AI智能体](/zh/power-local-llm/best-local-ai-agents)：带九个推荐及理由的列表；本指南按类型对比，不提供推荐。`,
           `[适合 Mac 的本地AI智能体](/zh/power-local-llm/best-local-ai-agents-for-mac)：针对一种系统、有自己推荐的独立列表。`,
           `[适合 Windows 的本地AI智能体](/zh/power-local-llm/best-local-ai-agents-for-windows)：针对一种系统、有自己推荐的独立列表。`,
           `[开源本地AI智能体](/zh/power-local-llm/best-local-ai-agents-open-source)：有自己的推荐，并说明各许可证含义的独立列表。`,
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Qué agentes de IA local son gratis o de código abierto?`, a: `La tabla da a cada app una etiqueta de precio (Gratis, Freemium o De pago) y una de licencia, así que puedes leer cualquiera de las dos columnas de arriba abajo. Gratis no siempre significa código abierto: algunas apps gratuitas son de código cerrado o tienen licencias no comerciales, y algunas apps de código abierto tienen niveles de pago. Los modelos que llama un agente pueden tener sus propias licencias o tarifas.` },
           { q: `¿Los agentes de IA local funcionan con Ollama u otros modelos locales?`, a: `Muchos lo indican, pero algunos usan por defecto un modelo alojado, así que consulta la página del desarrollador. El [README de Strix](https://github.com/usestrix/strix) nombra Ollama y LM Studio, y [el sitio de NanoClaw](https://nanoclaw.dev) nombra Claude como modelo predeterminado y modelos locales de Ollama como opción. La tabla no tiene una columna de compatibilidad de modelos; lee la reseña y la página del desarrollador antes de fiarte.` },
           { q: `¿Puedo usar un agente de IA local desde mi propio código?`, a: `Sí, si pertenece a los tipos de biblioteca o servidor: se llaman desde código, una terminal o una API. El [README de Browser Use](https://github.com/browser-use/browser-use) describe una biblioteca de Python con una herramienta de línea de comandos, y el [README de MetaGPT](https://github.com/geekan/MetaGPT) describe una herramienta de línea de comandos y el uso como biblioteca de Python.` },
-          { q: `¿Qué agente de IA local debería elegir?`, a: `Esta comparativa ordena por tipos y no tiene ranking. Para ocho recomendaciones con motivos, lee la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents), o la lista para un sistema: [Mac](/es/power-local-llm/best-local-ai-agents-for-mac), [Windows](/es/power-local-llm/best-local-ai-agents-for-windows) o [código abierto](/es/power-local-llm/best-local-ai-agents-open-source).` },
+          { q: `¿Qué agente de IA local debería elegir?`, a: `Esta comparativa ordena por tipos y no tiene ranking. Para nueve recomendaciones con motivos, lee la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents), o la lista para un sistema: [Mac](/es/power-local-llm/best-local-ai-agents-for-mac), [Windows](/es/power-local-llm/best-local-ai-agents-for-windows) o [código abierto](/es/power-local-llm/best-local-ai-agents-open-source).` },
         ],
       },
       sources: {
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Lecturas relacionadas`,
         items: [
-          `[Mejores agentes de IA local](/es/power-local-llm/best-local-ai-agents): la lista con ocho recomendaciones y motivos; esta comparativa ordena por tipos y no tiene recomendaciones.`,
+          `[Mejores agentes de IA local](/es/power-local-llm/best-local-ai-agents): la lista con nueve recomendaciones y motivos; esta comparativa ordena por tipos y no tiene recomendaciones.`,
           `[Mejores agentes de IA local para Mac](/es/power-local-llm/best-local-ai-agents-for-mac): una lista aparte con sus propias recomendaciones para un sistema.`,
           `[Mejores agentes de IA local para Windows](/es/power-local-llm/best-local-ai-agents-for-windows): una lista aparte con sus propias recomendaciones para un sistema.`,
           `[Mejores agentes de IA local de código abierto](/es/power-local-llm/best-local-ai-agents-open-source): una lista aparte con sus propias recomendaciones y una explicación de qué significa cada licencia.`,
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quais agentes de IA local são gratuitos ou de código aberto?`, a: `A tabela dá a cada app uma etiqueta de preço (Gratuito, Freemium ou Pago) e um rótulo de licença, então você pode ler qualquer uma das colunas de cima para baixo. Gratuito nem sempre significa código aberto: alguns apps gratuitos são de código fechado ou têm licenças não comerciais, e alguns apps de código aberto têm níveis pagos. Os modelos que um agente chama podem ter licenças ou taxas próprias.` },
           { q: `Os agentes de IA local funcionam com Ollama ou outros modelos locais?`, a: `Muitos dizem que sim, mas alguns usam um modelo hospedado por padrão, então confira a página do desenvolvedor. O [README do Strix](https://github.com/usestrix/strix) cita Ollama e LM Studio, e [o site do NanoClaw](https://nanoclaw.dev) cita o Claude como modelo padrão e modelos locais do Ollama como opção. A tabela não tem coluna de suporte a modelos; leia a análise e a página do desenvolvedor antes de confiar nisso.` },
           { q: `Posso usar um agente de IA local a partir do meu próprio código?`, a: `Sim, se ele pertencer aos tipos de biblioteca ou servidor: esses são chamados a partir de código, de um terminal ou de uma API. O [README do Browser Use](https://github.com/browser-use/browser-use) descreve uma biblioteca Python com uma ferramenta de linha de comando, e o [README do MetaGPT](https://github.com/geekan/MetaGPT) descreve uma ferramenta de linha de comando e o uso como biblioteca Python.` },
-          { q: `Qual agente de IA local devo escolher?`, a: `Esta comparação organiza por tipos e não tem ranking. Para oito recomendações com motivos, leia a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents), ou a lista para um sistema: [Mac](/pt/power-local-llm/best-local-ai-agents-for-mac), [Windows](/pt/power-local-llm/best-local-ai-agents-for-windows) ou [código aberto](/pt/power-local-llm/best-local-ai-agents-open-source).` },
+          { q: `Qual agente de IA local devo escolher?`, a: `Esta comparação organiza por tipos e não tem ranking. Para nove recomendações com motivos, leia a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents), ou a lista para um sistema: [Mac](/pt/power-local-llm/best-local-ai-agents-for-mac), [Windows](/pt/power-local-llm/best-local-ai-agents-for-windows) ou [código aberto](/pt/power-local-llm/best-local-ai-agents-open-source).` },
         ],
       },
       sources: {
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Leituras relacionadas`,
         items: [
-          `[Melhores agentes de IA local](/pt/power-local-llm/best-local-ai-agents): a lista com oito recomendações e motivos; esta comparação organiza por tipos e não tem recomendações.`,
+          `[Melhores agentes de IA local](/pt/power-local-llm/best-local-ai-agents): a lista com nove recomendações e motivos; esta comparação organiza por tipos e não tem recomendações.`,
           `[Melhores agentes de IA local para Mac](/pt/power-local-llm/best-local-ai-agents-for-mac): uma lista separada com recomendações próprias para um sistema.`,
           `[Melhores agentes de IA local para Windows](/pt/power-local-llm/best-local-ai-agents-for-windows): uma lista separada com recomendações próprias para um sistema.`,
           `[Melhores agentes de IA local de código aberto](/pt/power-local-llm/best-local-ai-agents-open-source): uma lista separada com recomendações próprias e uma explicação do que cada licença significa.`,
@@ -1639,7 +1639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `أي وكلاء الذكاء الاصطناعي المحليين مجانية أو مفتوحة المصدر؟`, a: `يعطي الجدول كل تطبيق وسم سعر (مجاني أو فريميوم أو مدفوع) ووسم ترخيص، فتستطيع قراءة أي من العمودين من أعلى إلى أسفل. «مجاني» لا يعني دائمًا مفتوح المصدر: بعض التطبيقات المجانية مغلقة المصدر أو بترخيص غير تجاري، وبعض التطبيقات المفتوحة المصدر لها مستويات مدفوعة. وقد تحمل النماذج التي يستدعيها الوكيل تراخيص أو رسومًا خاصة بها.` },
           { q: `هل يعمل وكلاء الذكاء الاصطناعي المحليون مع Ollama أو نماذج محلية أخرى؟`, a: `كثير منهم يذكر ذلك، لكن بعضهم يستخدم نموذجًا مستضافًا افتراضيًا، فراجع صفحة المطوّر. يذكر [ملف README لـ Strix](https://github.com/usestrix/strix) كلًّا من Ollama وLM Studio، ويذكر [موقع NanoClaw](https://nanoclaw.dev) نموذج Claude نموذجًا افتراضيًا ونماذج Ollama المحلية خيارًا. ليس في الجدول عمود لدعم النماذج، فاقرأ المراجعة وصفحة المطوّر قبل أن تعتمد على ذلك.` },
           { q: `هل أستطيع استخدام وكيل ذكاء اصطناعي محلي من شيفرتي؟`, a: `نعم، إذا كان من نوع المكتبات أو الخوادم: تُستدعى هذه من الشيفرة أو الطرفية أو واجهة برمجية. يصف [ملف README لـ Browser Use](https://github.com/browser-use/browser-use) مكتبة Python مع أداة لسطر الأوامر، ويصف [ملف README لـ MetaGPT](https://github.com/geekan/MetaGPT) أداة لسطر الأوامر واستخدامًا كمكتبة Python.` },
-          { q: `أي وكيل ذكاء اصطناعي محلي أختار؟`, a: `يقارن هذا الدليل الأنواع ولا يتضمن ترتيبًا. لثمانية ترشيحات مع أسبابها اقرأ [قائمة وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/best-local-ai-agents)، أو استخدم القائمة الخاصة بنظام واحد: [Mac](/ar/power-local-llm/best-local-ai-agents-for-mac) أو [Windows](/ar/power-local-llm/best-local-ai-agents-for-windows) أو [المفتوحة المصدر](/ar/power-local-llm/best-local-ai-agents-open-source).` },
+          { q: `أي وكيل ذكاء اصطناعي محلي أختار؟`, a: `يقارن هذا الدليل الأنواع ولا يتضمن ترتيبًا. لتسعة ترشيحات مع أسبابها اقرأ [قائمة وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/best-local-ai-agents)، أو استخدم القائمة الخاصة بنظام واحد: [Mac](/ar/power-local-llm/best-local-ai-agents-for-mac) أو [Windows](/ar/power-local-llm/best-local-ai-agents-for-windows) أو [المفتوحة المصدر](/ar/power-local-llm/best-local-ai-agents-open-source).` },
         ],
       },
       sources: {
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `قراءات ذات صلة`,
         items: [
-          `[أفضل وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/best-local-ai-agents): القائمة التي تضم ثمانية ترشيحات مع أسبابها؛ أما هذا الدليل فيقارن الأنواع ولا ترشيحات فيه.`,
+          `[أفضل وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/best-local-ai-agents): القائمة التي تضم تسعة ترشيحات مع أسبابها؛ أما هذا الدليل فيقارن الأنواع ولا ترشيحات فيه.`,
           `[أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac](/ar/power-local-llm/best-local-ai-agents-for-mac): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.`,
           `[أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Windows](/ar/power-local-llm/best-local-ai-agents-for-windows): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.`,
           `[أفضل وكلاء الذكاء الاصطناعي المحليين المفتوحة المصدر](/ar/power-local-llm/best-local-ai-agents-open-source): قائمة منفصلة بترشيحاتها الخاصة مع شرح لمعنى كل ترخيص.`,
@@ -1872,9 +1872,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `관련 글`,
         items: [
-          `[로컬 AI 에이전트 추천 8선](/ko/power-local-llm/best-local-ai-agents): 이유와 함께 여덟 가지를 추천하는 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.`,
-          `[Mac용 로컬 AI 에이전트 추천 8선](/ko/power-local-llm/best-local-ai-agents-for-mac): 시스템별로 자체 추천을 담은 별도 목록입니다.`,
-          `[Windows용 로컬 AI 에이전트 추천 8선](/ko/power-local-llm/best-local-ai-agents-for-windows): 시스템별로 자체 추천을 담은 별도 목록입니다.`,
+          `[로컬 AI 에이전트 추천 9선](/ko/power-local-llm/best-local-ai-agents): 이유와 함께 여덟 가지를 추천하는 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.`,
+          `[Mac용 로컬 AI 에이전트 추천 9선](/ko/power-local-llm/best-local-ai-agents-for-mac): 시스템별로 자체 추천을 담은 별도 목록입니다.`,
+          `[Windows용 로컬 AI 에이전트 추천 9선](/ko/power-local-llm/best-local-ai-agents-for-windows): 시스템별로 자체 추천을 담은 별도 목록입니다.`,
           `[오픈소스 로컬 AI 에이전트 추천 8선](/ko/power-local-llm/best-local-ai-agents-open-source): 자체 추천과 각 라이선스의 의미를 담은 별도 목록입니다.`,
           `[로컬 AI 개인 비서 비교](/ko/power-local-llm/local-ai-personal-assistants-compared): 메일, 일정, 메모, 채팅 채널을 다루는 비서에 대한 같은 형식의 비교입니다.`,
           `[로컬 AI 컴퓨터 사용 에이전트 비교](/ko/power-local-llm/local-ai-computer-use-agents-compared): 브라우저, 화면, 스마트폰을 조작하는 에이전트에 대한 같은 형식의 비교입니다.`,

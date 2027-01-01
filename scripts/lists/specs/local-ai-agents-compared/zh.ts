@@ -100,7 +100,7 @@ export const copy: GuideCopy = {
       { q: '哪些本地AI智能体是免费或开源的？', a: '表为每款应用都标注了价格标签（免费、免费增值或付费）和许可证标签，你可以沿任一列从上往下读。免费并不总是意味着开源：有些免费应用是闭源的或采用非商业许可证，有些开源应用也有付费档。智能体所调用的模型可能有各自的许可证或费用。' },
       { q: '本地AI智能体能配合 Ollama 或其他本地模型使用吗？', a: '许多智能体这样说明，但有些默认使用托管模型，所以请查看开发者页面。[Strix 的 README](https://github.com/usestrix/strix) 提到了 Ollama 和 LM Studio，[NanoClaw 的网站](https://nanoclaw.dev)把 Claude 列为默认模型，并把本地 Ollama 模型列为可选项。表中没有模型支持这一列，所以在依赖它之前，请先阅读点评和开发者页面。' },
       { q: '我能在自己的代码里使用本地AI智能体吗？', a: '可以，如果它属于库或服务器类型：这些可以从代码、终端或 API 调用。[Browser Use 的 README](https://github.com/browser-use/browser-use) 介绍了带命令行工具的 Python 库，[MetaGPT 的 README](https://github.com/geekan/MetaGPT) 介绍了命令行工具以及作为 Python 库的用法。' },
-      { q: '我该选哪个本地AI智能体？', a: '本指南按类型对比，没有排名。想看带理由的八个推荐，请阅读[本地AI智能体列表](/power-local-llm/best-local-ai-agents)，或查看针对某个系统的列表：[Mac](/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/power-local-llm/best-local-ai-agents-for-windows) 或[开源](/power-local-llm/best-local-ai-agents-open-source)。' },
+      { q: '我该选哪个本地AI智能体？', a: '本指南按类型对比，没有排名。想看带理由的九个推荐，请阅读[本地AI智能体列表](/power-local-llm/best-local-ai-agents)，或查看针对某个系统的列表：[Mac](/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/power-local-llm/best-local-ai-agents-for-windows) 或[开源](/power-local-llm/best-local-ai-agents-open-source)。' },
     ],
   },
   sources: {
@@ -120,7 +120,7 @@ export const copy: GuideCopy = {
   related: {
     title: '相关阅读',
     items: [
-      '[最佳本地AI智能体](/power-local-llm/best-local-ai-agents)：带八个推荐及理由的列表；本指南按类型对比，不提供推荐。',
+      '[最佳本地AI智能体](/power-local-llm/best-local-ai-agents)：带九个推荐及理由的列表；本指南按类型对比，不提供推荐。',
       '[适合 Mac 的本地AI智能体](/power-local-llm/best-local-ai-agents-for-mac)：针对一种系统、有自己推荐的独立列表。',
       '[适合 Windows 的本地AI智能体](/power-local-llm/best-local-ai-agents-for-windows)：针对一种系统、有自己推荐的独立列表。',
       '[开源本地AI智能体](/power-local-llm/best-local-ai-agents-open-source)：有自己的推荐，并说明各许可证含义的独立列表。',

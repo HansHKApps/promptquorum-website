@@ -140,7 +140,7 @@ export const en: GuideCopy = {
       '[Local MCP Servers Compared](/power-local-llm/local-mcp-servers-compared): the tool layer that agents call, including servers and gateways that several orchestration tools connect to.',
       '[Local AI Agent Memory Compared](/power-local-llm/local-ai-agent-memory-compared): the deeper comparison of tools that keep what agents learn between sessions.',
       '[Local LLM Routers and Gateways Compared](/power-local-llm/local-llm-routers-gateways-compared): the comparison of tools that route model requests, which is different from routing tasks between agents.',
-      '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list with eight picks among single agents; this guide compares kinds of orchestration tools and has no picks.',
+      '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the list with nine picks among single agents; this guide compares kinds of orchestration tools and has no picks.',
       '[Best Local Terminal Coding Agents](/power-local-llm/best-local-terminal-coding-agents): the list with picks among command-line coding agents.',
       '[Best Local AI Workflow Builders](/power-local-llm/best-local-ai-workflow-builders): the list with picks among visual and node-based workflow builders.',
       '[Best AI Agent Framework: LangGraph vs CrewAI vs n8n](/local-llms/best-ai-agent-framework): the page for choosing a framework when you write the agents in code.',

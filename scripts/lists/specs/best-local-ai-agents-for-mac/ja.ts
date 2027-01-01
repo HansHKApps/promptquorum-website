@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAIエージェントおすすめ8選：Mac上で複数ステップの作業を任せる',
-  seoTitle: 'Mac向けローカルAIエージェントおすすめ8選と選び方',
-  metaDescription: 'Macで複数ステップの作業を任せられるローカルAIエージェント8つを紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。',
-  twitterDescription: 'MacにはどのローカルAIエージェントが向いている？チップ、入手方法、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで8つを比較します。',
-  intro: 'MacでローカルAIエージェントに複数ステップの作業を任せる主な方法を、8つのアプリで押さえます：{app:abu}、{app:grux-ai}、{app:local-by-base-compute}、{app:coil}、{app:cogitae}、{app:eigent}、{app:agenvoy}、{app:zeraix}。このリストはMac上で作業を実行するエージェントが対象です。すべての端末を対象にした一覧は[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には「自律エージェント」タグが付いたMacアプリ{N}件を載せています。',
+  title: 'Mac向けローカルAIエージェントおすすめ9選：Mac上で複数ステップの作業を任せる',
+  seoTitle: 'Mac向けローカルAIエージェントおすすめ9選と選び方',
+  metaDescription: 'Macで複数ステップの作業を任せられるローカルAIエージェント9つを紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。',
+  twitterDescription: 'MacにはどのローカルAIエージェントが向いている？チップ、入手方法、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで9つを比較します。',
+  intro: 'MacでローカルAIエージェントに複数ステップの作業を任せる主な方法を、9つのアプリで押さえます：{app:voik}、{app:abu}、{app:grux-ai}、{app:local-by-base-compute}、{app:coil}、{app:cogitae}、{app:eigent}、{app:agenvoy}、{app:zeraix}。このリストはMac上で作業を実行するエージェントが対象です。すべての端末を対象にした一覧は[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には「自律エージェント」タグが付いたMacアプリ{N}件を載せています。',
   audience: '自分のMac上で複数ステップの作業をこなすエージェントを探し、各アプリのチップ、入手方法、権限を知りたいMacユーザー',
   readTime: '9分で読める',
   primaryTerm: 'Mac向けローカルAIエージェント',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けローカルAIエージェント8つを、チップ、入手方法、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録によります。',
+    one: 'Mac向けローカルAIエージェント9つを、チップ、入手方法、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録によります。',
     plain: 'ローカルAIエージェントは、目標を受け取って手順を計画し、ファイル、シェル、ブラウザなどのツールを使って作業が終わるまで進めます。チャット画面だけではできないことです。「ローカル」とは、アプリが自分のMac上で動き、自分でホストするモデルも使えるという意味です。クラウドのモデルも使えるアプリが多いので、「動作環境」列を確認してください。',
     items: [
       'macOSのサンドボックス付きオープンソース：{app:abu}。シェルコマンドを元に戻せる無料MITアプリ：{app:grux-ai}。',
       '自分のMac上のオープンモデル：{app:local-by-base-compute}。Mac App Storeアプリ：{app:coil}。',
       'スケジュール実行：{app:cogitae}。Apple siliconとIntelで使えるエージェントチーム：{app:eigent}。',
       'macOSのサンドボックス付きターミナルエージェント：{app:agenvoy}。Apple siliconでGGUFモデルを動かすワークスペース：{app:zeraix}。',
+      '自分のOllamaモデルやクラウドキーで、音声でアプリを操作：{app:voik}（クローズドソース、7日後は有料）。',
       '実際のファイルやアカウントをつなぐ前に、各アプリの承認とサンドボックスの設定を読んでください。コーディングエージェント、ブラウザエージェント、スマホ向けアシスタントは別の用途で、それぞれ専用のリストがあります。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**アカウント不要で自分のMac上のオープンモデルを使い、Macのメール、カレンダー、メモ、リマインダーをコネクタに使う：**{app:local-by-base-compute}。',
       '**Mac App Storeと買い切り価格：**{app:coil}。**無料版、試用、有料ライセンスでスケジュール実行のエージェントを使う：**{app:cogitae}。',
       '**ファイル、ブラウザ、ターミナルを使うエージェントチーム：**{app:eigent}。**Apple siliconでGGUFモデルをダウンロードして動かせる、サブエージェント付きの無料オープンソースワークスペース：**{app:zeraix}。',
+      '**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**{app:voik}。',
       '**別の用途や別の端末：**[Windows](/power-local-llm/best-local-ai-agents-for-windows)と[オープンソース](/power-local-llm/best-local-ai-agents-open-source)のリスト、[コンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ターミナル型コーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/power-local-llm/best-local-ai-personal-assistants)。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**ZeraixはApache-2.0の無料デスクトップワークスペースで、GGUFモデルをダウンロードしてローカルで動かし、ファイルツール、ターミナルコマンド、ブラウザ、サブエージェントを加えます。**[README](https://github.com/zeraix/zeraix)にはApple silicon上のmacOS 13以降と、DMGをアプリケーションにドラッグする手順があり、ローカルの中核機能にZeraixのアカウントは不要で、承認モードはDefault、Full trust、Manual approval、Plan modeの4つあると書かれています。',
       skip: 'Intel Macを使っている場合は向きません。READMEにIntelの記載はありません。メモリは16 GB以上を推奨し、承認モードは同意を管理するもので、サンドボックスによる分離の代わりにはならないと述べています。クラウドモデル、ウェブ検索、リモートツールは、操作に必要なデータをそれらのサービスに送ります。',
     },
+    {
+      slug: 'voik',
+      role: '自分のOllamaモデルやクラウドキーで使える音声エージェント',
+      bestFor: '音声操作、自分のモデルやキー',
+      why: '**Voikは、Apple siliconのmacOS 14以降向けのクローズドソース音声エージェントで、頼むとアプリを開き、クリックと入力を行います。**[公式サイト](https://voik.app/)によると、Voikのプラン、自分のクラウドキー、またはOllamaなどの互換プログラムのローカルモデルを使え、送信・削除・公開の前に確認する設計です。',
+      skip: '無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。',
+    },
   ],
   table: {
-    title: '8つのおすすめの比較',
+    title: '9つのおすすめの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューを開きます。情報はすべてディレクトリ記録によります。',
   },
   how: {
@@ -146,10 +155,10 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'Mac向けのおすすめローカルAIエージェントは？', a: 'Macのチップと、エージェントにどこまで任せるかで変わります。AbuはmacOSのサンドボックスとIntel版があるオープンソース、Grux AIはApple silicon向けでシェルコマンドを元に戻せる無料アプリ、CoilはMac App Storeの買い切りアプリ、Localは開発元がアカウント不要で自分のMac上でオープンモデルを動かすとしているアプリです。それぞれの理由は上のおすすめに書いています。' },
-      { q: 'これらのローカルAIエージェントのうち、Intel Macで動くものは？', a: 'AbuとEigentは、READMEとダウンロードページによればIntel向けビルドを別に提供しています。CogitaeはIntel Macを挙げていますが、変更履歴ではMLXモデルがApple silicon向けとされています。Grux AI、Coil、Local、ZeraixはApple siliconと記載し、AgenvoyのREADMEにはチップの記載がありません。お使いのMacについては開発元のページで確認してください。' },
+      { q: 'これらのローカルAIエージェントのうち、Intel Macで動くものは？', a: 'AbuとEigentは、READMEとダウンロードページによればIntel向けビルドを別に提供しています。CogitaeはIntel Macを挙げていますが、変更履歴ではMLXモデルがApple silicon向けとされています。Grux AI、Coil、Local、ZeraixはApple siliconと記載し、AgenvoyのREADMEにはチップの記載がありません。お使いのMacについては開発元のページで確認してください。Voikの公式サイトが対応としているのはApple siliconのみです。' },
       { q: 'macOSのサンドボックスがあれば、ローカルAIエージェントがファイルを壊すのを防げますか？', a: '被害を抑えられることはありますが、リスクをなくすアプリはありません。開発元によると、AbuはSeatbeltでシェルコマンドのファイルアクセスをワークスペースに限定し、Agenvoyはsandbox-execの下でコマンドを実行し、承認しない限りネットワークをオフにします。PromptQuorumはこれらの保護機能を確認していません。Grux AIは代わりに元に戻す機能とログを説明しています。いずれの場合もバックアップを取ってください。' },
-      { q: 'これらのMac向けエージェントのうち、Mac上でモデルを動かすものは？', a: '複数あります。開発元によると、CoilはApple silicon上でオープンウェイトのモデルを、Localは自分のコンピューター上でオープンモデルを、CogitaeはApple silicon上でMLXモデルを、Grux AIはOllama経由でローカルモデルを動かし、ZeraixはGGUFモデルをダウンロードして動かします。Abu、Agenvoy、EigentはOllamaを使えます。「動作環境」列にはローカルかハイブリッドかが出ており、ハイブリッドのエージェントはホスト型モデルも使えます。' },
-      { q: 'これらのMac向けエージェントのうち、無料でオープンソースのものは？', a: 'Grux AI（MIT）、Abu（Apache-2.0）、Eigent（Apache-2.0）、Zeraix（Apache-2.0）、Agenvoy（AGPL-3.0）はライセンスを公開しており、Local、Coil、Cogitaeはクローズドソースです。AbuとEigentはEnterprise版や有料プランがあるためフリーミアムと分類され、Coilはページによれば買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。' },
+      { q: 'これらのMac向けエージェントのうち、Mac上でモデルを動かすものは？', a: '複数あります。開発元によると、CoilはApple silicon上でオープンウェイトのモデルを、Localは自分のコンピューター上でオープンモデルを、CogitaeはApple silicon上でMLXモデルを、Grux AIはOllama経由でローカルモデルを動かし、ZeraixはGGUFモデルをダウンロードして動かします。Abu、Agenvoy、EigentはOllamaを使えます。「動作環境」列にはローカルかハイブリッドかが出ており、ハイブリッドのエージェントはホスト型モデルも使えます。Voikは公式サイトによると、Ollamaなどの互換プログラムでローカルモデルを利用できます。' },
+      { q: 'これらのMac向けエージェントのうち、無料でオープンソースのものは？', a: 'Grux AI（MIT）、Abu（Apache-2.0）、Eigent（Apache-2.0）、Zeraix（Apache-2.0）、Agenvoy（AGPL-3.0）はライセンスを公開しており、Local、Coil、Cogitaeはクローズドソースです。AbuとEigentはEnterprise版や有料プランがあるためフリーミアムと分類され、Coilはページによれば買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。' },
       { q: 'これらのローカルAIエージェントはMac App Storeで入手できますか？', a: 'Coilの開発元ページは、入手先としてMac App Storeを挙げています。このリストのために読んだほかのページは、直接ダウンロード、DMG、Homebrew、1行のインストールコマンドを説明しており、Cogitaeのページは配布方法を述べていません。ストアの掲載は変わるので、現在の入手方法は各おすすめにリンクした開発元のページで確認してください。' },
       { q: 'コードを書くエージェント、ウェブを操作するエージェント、パーソナルアシスタントはどこにありますか？', a: 'それぞれ専用のリストがあります。ターミナルでコードを書くエージェントは[ターミナル型コーディングエージェントのリスト](/power-local-llm/best-local-terminal-coding-agents)、画面やブラウザを操作するエージェントは[コンピューター操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)、メールやメモを扱うエージェントは[パーソナルアシスタントのリスト](/power-local-llm/best-local-ai-personal-assistants)にあります。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクは報酬を生みません。' },
