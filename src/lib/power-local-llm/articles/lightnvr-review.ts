@@ -1194,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿lightNVR detecta objetos sin más configuración?",
-        answer: "No solo con el archivo Compose por defecto: añades un modelo para el motor SOD integrado o un servicio como light-object-detect o DOODS2. La grabación sí es ligera: 256 MB de RAM se consideran suficientes para pocos flujos sin detección.",
+        answer: "No con el archivo Compose por defecto por sí solo: añades un modelo para el motor SOD integrado o un servicio como light-object-detect o DOODS2. La grabación sí es ligera: 256 MB de RAM se consideran suficientes para pocos flujos sin detección.",
         bullets: [
           "Licencia: GPL-3.0.",
           "Detección: prevé 1 GB de RAM o más.",
@@ -1552,7 +1552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O lightNVR detecta objetos sem configuração extra?",
-        answer: "Não só com o arquivo Compose padrão: você adiciona um modelo para o motor SOD embutido ou um serviço como light-object-detect ou DOODS2. A gravação continua leve: 256 MB de RAM são considerados suficientes para poucos fluxos sem detecção.",
+        answer: "Não com o arquivo Compose padrão sozinho: você adiciona um modelo para o motor SOD embutido ou um serviço como light-object-detect ou DOODS2. A gravação continua leve: 256 MB de RAM são considerados suficientes para poucos fluxos sem detecção.",
         bullets: [
           "Licença: GPL-3.0.",
           "Detecção: reserve 1 GB de RAM ou mais.",

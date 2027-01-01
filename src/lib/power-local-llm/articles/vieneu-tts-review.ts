@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Features the Sources Describe",
+        label: "Features",
         anchor: "key-features"
       },
       {
@@ -251,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Features the Sources Describe",
+        title: "Features",
         content: [
           "**The README and model card describe these functions.**"
         ],
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Funktionen laut den Quellen",
+        label: "Funktionen",
         anchor: "key-features"
       },
       {
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funktionen laut den Quellen",
+        title: "Funktionen",
         content: [
           "**README und Modellkarte beschreiben diese Funktionen.**"
         ],
@@ -898,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Fonctions décrites par les sources",
+        label: "Fonctions",
         anchor: "key-features"
       },
       {
@@ -1057,7 +1057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Fonctions décrites par les sources",
+        title: "Fonctions",
         content: [
           "**Le README et la fiche du modèle décrivent ces fonctions.**"
         ],
@@ -1256,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Funciones que describen las fuentes",
+        label: "Funciones",
         anchor: "key-features"
       },
       {
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funciones que describen las fuentes",
+        title: "Funciones",
         content: [
           "**El README y la ficha del modelo describen estas funciones.**"
         ],
@@ -1614,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Recursos descritos pelas fontes",
+        label: "Recursos",
         anchor: "key-features"
       },
       {
@@ -1773,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Recursos descritos pelas fontes",
+        title: "Recursos",
         content: [
           "**O README e a ficha do modelo descrevem estas funções.**"
         ],
@@ -1972,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "情報源が説明する機能",
+        label: "機能",
         anchor: "key-features"
       },
       {
@@ -2131,7 +2131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "情報源が説明する機能",
+        title: "機能",
         content: [
           "**READMEとモデルカードが説明する機能です。**"
         ],
@@ -2330,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "资料中描述的功能",
+        label: "功能",
         anchor: "key-features"
       },
       {
@@ -2489,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "资料中描述的功能",
+        title: "功能",
         content: [
           "**README 和模型卡介绍了以下功能。**"
         ],
@@ -2688,7 +2688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "الميزات التي تصفها المصادر",
+        label: "الميزات",
         anchor: "key-features"
       },
       {
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "الميزات التي تصفها المصادر",
+        title: "الميزات",
         content: [
           "**يصف ملف README وبطاقة النموذج هذه الوظائف.**"
         ],
@@ -3046,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "자료에 설명된 기능",
+        label: "기능",
         anchor: "key-features"
       },
       {
@@ -3205,7 +3205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "자료에 설명된 기능",
+        title: "기능",
         content: [
           "**README와 모델 카드가 설명하는 기능입니다.**"
         ],

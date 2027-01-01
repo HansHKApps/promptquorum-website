@@ -53,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does PictoPy keep photos on your computer?",
-        answer: "Yes for tagging and search, according to the project: analysis runs on your device, including face search from a photo or webcam. Photos of an album you choose to share in the 1.3.0 beta are sent to whoever opens your link.",
+        answer: "Yes for tagging and search, according to the project: analysis runs on your device, including face search from a photo or webcam. Photos of an album you choose to share in the 1.3.0 beta are sent to whoever opens your link, through a third-party relay if you choose internet mode.",
         bullets: [
           "Free under GPL-3.0.",
           "Windows, macOS (Apple Silicon build) and Linux (.deb).",
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Features Confirmed by the Sources",
+        label: "Features",
         anchor: "key-features"
       },
       {
@@ -233,31 +233,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "What the sources say"
+          "What the project says"
         ],
         rows: [
           {
             Item: "Operating system",
-            "What the sources say": "Windows, macOS, Linux"
+            "What the project says": "Windows, macOS, Linux"
           },
           {
             Item: "Memory and GPU",
-            "What the sources say": "No minimum stated"
+            "What the project says": "No minimum stated"
           },
           {
             Item: "Extra download",
-            "What the sources say": "About 1.5 GB for semantic search, if enabled"
+            "What the project says": "About 1.5 GB for semantic search, if enabled"
           },
           {
             Item: "Internet",
-            "What the sources say": "Needed to fetch the app and models"
+            "What the project says": "Needed to fetch the app and models"
           }
         ],
         note: "Large libraries take longer to analyse; the project gives no figures."
       },
       features: {
         id: "key-features",
-        title: "Features Confirmed by the Sources",
+        title: "Features",
         content: [
           "**The functions below are listed on the project’s own pages and repository.**"
         ],
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Using guest Wi-Fi for a network share: such networks often block device-to-device traffic.",
           "Expecting metadata export for JPEG or HEIC: it writes PNG files only, and reading it back is not built yet.",
           "User report: [metadata export changes the file modification date](https://github.com/AOSSIE-Org/PictoPy/issues/1788); keep a backup first.",
-          "User reports: the model manager can stay stuck after a failed download, and plural search words can return nothing."
+          "User reports: the model manager can stay stuck after a failed download, live sync can stop on an unreadable folder, and plural search words can return nothing."
         ]
       },
       privacy: {
@@ -482,9 +482,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Beginner",
     affiliateDisclosure: false,
-    primaryTerm: "pictopy testbericht",
+    primaryTerm: "pictopy review",
     targetKeywords: [
-      "pictopy testbericht",
+      "pictopy review",
       "pictopy",
       "pictopy aossie",
       "offline fotogalerie ki",
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Bleiben Fotos bei PictoPy auf Ihrem Rechner?",
-        answer: "Bei Verschlagwortung und Suche ja, laut Projekt: Die Analyse läuft auf Ihrem Gerät, auch die Gesichtssuche per Foto oder Webcam. Fotos eines Albums, das Sie in der Beta 1.3.0 teilen, gehen an alle, die Ihren Link öffnen.",
+        answer: "Bei Verschlagwortung und Suche ja, laut Projekt: Die Analyse läuft auf Ihrem Gerät, auch die Gesichtssuche per Foto oder Webcam. Fotos eines Albums, das Sie in der Beta 1.3.0 teilen, gehen an alle, die Ihren Link öffnen, im Internetmodus über das Relay eines Dritten.",
         bullets: [
           "Kostenlos unter GPL-3.0.",
           "Windows, macOS (Build für Apple Silicon) und Linux (.deb).",
@@ -537,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Von den Quellen bestätigte Funktionen",
+        label: "Funktionen",
         anchor: "key-features"
       },
       {
@@ -681,31 +681,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Punkt",
-          "Angaben der Quellen"
+          "Angaben des Projekts"
         ],
         rows: [
           {
             Punkt: "Betriebssystem",
-            "Angaben der Quellen": "Windows, macOS, Linux"
+            "Angaben des Projekts": "Windows, macOS, Linux"
           },
           {
             Punkt: "Speicher und GPU",
-            "Angaben der Quellen": "Kein Minimum angegeben"
+            "Angaben des Projekts": "Kein Minimum angegeben"
           },
           {
             Punkt: "Zusatzdownload",
-            "Angaben der Quellen": "Rund 1,5 GB für die semantische Suche, falls aktiviert"
+            "Angaben des Projekts": "Rund 1,5 GB für die semantische Suche, falls aktiviert"
           },
           {
             Punkt: "Internet",
-            "Angaben der Quellen": "Für App und Modelle erforderlich"
+            "Angaben des Projekts": "Für App und Modelle erforderlich"
           }
         ],
         note: "Große Sammlungen brauchen länger; Zahlen nennt das Projekt nicht."
       },
       features: {
         id: "key-features",
-        title: "Von den Quellen bestätigte Funktionen",
+        title: "Funktionen",
         content: [
           "**Die folgenden Funktionen nennen die Projektseiten und das Repository.**"
         ],
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Für die Netzwerkfreigabe ein Gäste-WLAN nutzen: Solche Netze blockieren oft den Verkehr zwischen Geräten.",
           "Metadatenexport für JPEG oder HEIC erwarten: Geschrieben werden nur PNG-Dateien, das Zurücklesen ist noch nicht gebaut.",
           "Nutzermeldung: [Der Metadatenexport ändert das Änderungsdatum der Datei](https://github.com/AOSSIE-Org/PictoPy/issues/1788); legen Sie vorher eine Sicherung an.",
-          "Nutzermeldungen: Der Modell-Manager kann nach fehlgeschlagenem Download hängen, und Suchwörter im Plural können ohne Treffer bleiben."
+          "Nutzermeldungen: Der Modell-Manager kann nach fehlgeschlagenem Download hängen, die Live-Synchronisierung kann bei einem nicht lesbaren Ordner stoppen, und Suchwörter im Plural können ohne Treffer bleiben."
         ]
       },
       privacy: {
@@ -841,10 +841,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterführende Artikel",
         items: [
-          "[Testbericht Immich](/de/power-local-llm/immich-review) — selbst gehostetes Foto-Backup mit Handy-Apps.",
-          "[Testbericht PhotoPrism](/de/power-local-llm/photoprism-review) — selbst gehostete Bibliothek für den eigenen Server.",
-          "[Testbericht digiKam](/de/power-local-llm/digikam-review) — Desktop-Fotomanager mit lokaler KI.",
-          "[Testbericht Tonfotos](/de/power-local-llm/tonfotos-review) — Desktop-Archiv mit Gesichtserkennung.",
+          "[Immich Review](/de/power-local-llm/immich-review) — selbst gehostetes Foto-Backup mit Handy-Apps.",
+          "[PhotoPrism Review](/de/power-local-llm/photoprism-review) — selbst gehostete Bibliothek für den eigenen Server.",
+          "[digiKam Review](/de/power-local-llm/digikam-review) — Desktop-Fotomanager mit lokaler KI.",
+          "[Tonfotos Review](/de/power-local-llm/tonfotos-review) — Desktop-Archiv mit Gesichtserkennung.",
           "[Verzeichnis lokaler KI-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge"
         ]
       }
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "ListItem",
           position: 3,
-          name: "PictoPy Testbericht",
+          name: "PictoPy Review",
           item: "https://www.promptquorum.com/de/power-local-llm/pictopy-review"
         }
       ]
@@ -949,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "PictoPy garde-t-il les photos sur votre ordinateur ?",
-        answer: "Pour l'étiquetage et la recherche, oui, selon le projet : l'analyse se fait sur votre appareil, y compris la recherche par un visage issu d'une photo ou de la webcam. Les photos d'un album que vous partagez dans la bêta 1.3.0 sont envoyées à qui ouvre votre lien.",
+        answer: "Pour l'étiquetage et la recherche, oui, selon le projet : l'analyse se fait sur votre appareil, y compris la recherche par un visage issu d'une photo ou de la webcam. Les photos d'un album que vous partagez dans la bêta 1.3.0 sont envoyées à qui ouvre votre lien, via un relais tiers en mode internet.",
         bullets: [
           "Gratuit sous GPL-3.0.",
           "Windows, macOS (version Apple Silicon) et Linux (.deb).",
@@ -985,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Fonctions confirmées par les sources",
+        label: "Fonctions",
         anchor: "key-features"
       },
       {
@@ -1129,31 +1129,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Élément",
-          "Ce que disent les sources"
+          "Ce que dit le projet"
         ],
         rows: [
           {
             "Élément": "Système",
-            "Ce que disent les sources": "Windows, macOS, Linux"
+            "Ce que dit le projet": "Windows, macOS, Linux"
           },
           {
             "Élément": "Mémoire et GPU",
-            "Ce que disent les sources": "Aucun minimum indiqué"
+            "Ce que dit le projet": "Aucun minimum indiqué"
           },
           {
             "Élément": "Téléchargement en plus",
-            "Ce que disent les sources": "Environ 1,5 Go pour la recherche sémantique, si activée"
+            "Ce que dit le projet": "Environ 1,5 Go pour la recherche sémantique, si activée"
           },
           {
             "Élément": "Internet",
-            "Ce que disent les sources": "Nécessaire pour l’application et les modèles"
+            "Ce que dit le projet": "Nécessaire pour l’application et les modèles"
           }
         ],
         note: "Les grandes photothèques prennent plus de temps à analyser ; aucun chiffre n’est donné."
       },
       features: {
         id: "key-features",
-        title: "Fonctions confirmées par les sources",
+        title: "Fonctions",
         content: [
           "**Les fonctions ci-dessous figurent sur les pages et le dépôt du projet.**"
         ],
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Utiliser un Wi-Fi invité pour un partage réseau : il bloque souvent les échanges entre appareils.",
           "Attendre un export de métadonnées en JPEG ou HEIC : seuls les PNG sont écrits, et la relecture n'est pas encore codée.",
           "Signalement d'utilisateur : [l'export de métadonnées modifie la date du fichier](https://github.com/AOSSIE-Org/PictoPy/issues/1788) ; sauvegardez d'abord.",
-          "Signalements : le gestionnaire de modèles peut rester bloqué après un téléchargement raté, et les mots au pluriel peuvent ne rien renvoyer."
+          "Signalements : le gestionnaire de modèles peut rester bloqué après un téléchargement raté, la synchronisation en direct peut s'arrêter sur un dossier illisible, et les mots au pluriel peuvent ne rien renvoyer."
         ]
       },
       privacy: {
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "PictoPyは写真を手元に保ちますか。",
-        answer: "プロジェクトによると、タグ付けと検索については保ちます。写真やウェブカメラの顔を使う検索も含め、解析は端末上で行われます。1.3.0ベータで共有を選んだアルバムの写真は、リンクを開いた相手に送られます。",
+        answer: "プロジェクトによると、タグ付けと検索については、はい。写真やウェブカメラの顔を使う検索も含め、解析は端末上で行われます。1.3.0ベータで共有を選んだアルバムの写真は、リンクを開いた相手に送られ、インターネットモードでは第三者の中継サービスを経由します。",
         bullets: [
           "GPL-3.0で無料。",
           "Windows、macOS（Apple Silicon版）、Linux（.deb）。",
@@ -1433,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "情報源で確認できた機能",
+        label: "機能",
         anchor: "key-features"
       },
       {
@@ -1577,31 +1577,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "項目",
-          "情報源の記載"
+          "プロジェクトの記載"
         ],
         rows: [
           {
             "項目": "OS",
-            "情報源の記載": "Windows、macOS、Linux"
+            "プロジェクトの記載": "Windows、macOS、Linux"
           },
           {
             "項目": "メモリとGPU",
-            "情報源の記載": "下限の記載なし"
+            "プロジェクトの記載": "下限の記載なし"
           },
           {
             "項目": "追加ダウンロード",
-            "情報源の記載": "意味検索を有効にする場合は約1.5GB"
+            "プロジェクトの記載": "意味検索を有効にする場合は約1.5GB"
           },
           {
             "項目": "インターネット",
-            "情報源の記載": "アプリとモデルの取得に必要"
+            "プロジェクトの記載": "アプリとモデルの取得に必要"
           }
         ],
         note: "大きなライブラリほど解析に時間がかかりますが、数値は示されていません。"
       },
       features: {
         id: "key-features",
-        title: "情報源で確認できた機能",
+        title: "機能",
         content: [
           "**次の機能はプロジェクトのページとリポジトリに掲載されています。**"
         ],
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ゲスト用Wi-Fiでネットワーク共有する。端末間の通信が遮断されることがよくあります。",
           "JPEGやHEICにもメタデータを書き出せると思う。書き込むのはPNGのみで、読み戻し機能は未実装です。",
           "利用者の報告：[メタデータ書き出しでファイルの更新日時が変わる](https://github.com/AOSSIE-Org/PictoPy/issues/1788)。先にバックアップしてください。",
-          "利用者の報告：ダウンロード失敗後にモデルマネージャーが止まったままになる、複数形の検索語で結果が出ないことがあります。"
+          "利用者の報告：ダウンロード失敗後にモデルマネージャーが止まったままになる、読み取れないフォルダがあるとライブ同期が停止する、複数形の検索語で結果が出ないことがあります。"
         ]
       },
       privacy: {
@@ -1845,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "PictoPy 会把照片留在本机吗？",
-        answer: "据项目说明，打标签和搜索会：分析在你的设备上进行，包括用照片或摄像头中的脸搜索。你在 1.3.0 测试版中选择分享的相册，照片会发送给打开链接的人。",
+        answer: "据项目说明，打标签和搜索时照片留在本机：分析在你的设备上进行，包括用照片或摄像头中的脸搜索。你在 1.3.0 测试版中选择分享的相册，照片会发送给打开链接的人，互联网模式下经由第三方中继。",
         bullets: [
           "GPL-3.0 免费。",
           "支持 Windows、macOS（Apple 芯片版）和 Linux（.deb）。",
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "资料中确认的功能",
+        label: "功能",
         anchor: "key-features"
       },
       {
@@ -2025,31 +2025,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "项目",
-          "资料说明"
+          "项目说明"
         ],
         rows: [
           {
             "项目": "操作系统",
-            "资料说明": "Windows、macOS、Linux"
+            "项目说明": "Windows、macOS、Linux"
           },
           {
             "项目": "内存与显卡",
-            "资料说明": "未说明最低要求"
+            "项目说明": "未说明最低要求"
           },
           {
             "项目": "额外下载",
-            "资料说明": "启用语义搜索时约 1.5 GB"
+            "项目说明": "启用语义搜索时约 1.5 GB"
           },
           {
             "项目": "网络",
-            "资料说明": "下载应用和模型时需要"
+            "项目说明": "下载应用和模型时需要"
           }
         ],
         note: "照片越多分析越久，项目未给出数据。"
       },
       features: {
         id: "key-features",
-        title: "资料中确认的功能",
+        title: "功能",
         content: [
           "**以下功能列于项目页面和代码仓库。**"
         ],
@@ -2082,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "用访客 Wi-Fi 做局域网分享：这类网络常阻止设备间通信。",
           "期待向 JPEG 或 HEIC 导出元数据：目前只写入 PNG，读回功能尚未实现。",
           "用户反馈：[元数据导出会改变文件修改时间](https://github.com/AOSSIE-Org/PictoPy/issues/1788)，请先备份。",
-          "用户反馈：下载失败后模型管理器可能一直卡住，复数搜索词可能无结果。"
+          "用户反馈：下载失败后模型管理器可能一直卡住，遇到无法读取的文件夹时实时同步可能停止，复数搜索词可能无结果。"
         ]
       },
       privacy: {
@@ -2293,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿PictoPy mantiene las fotos en tu ordenador?",
-        answer: "En el etiquetado y la búsqueda, sí, según el proyecto: el análisis se hace en tu equipo, incluida la búsqueda por un rostro de foto o webcam. Las fotos de un álbum que decidas compartir en la beta 1.3.0 se envían a quien abra tu enlace.",
+        answer: "En el etiquetado y la búsqueda, sí, según el proyecto: el análisis se hace en tu equipo, incluida la búsqueda por un rostro de foto o webcam. Las fotos de un álbum que decidas compartir en la beta 1.3.0 se envían a quien abra tu enlace, en el modo internet a través de un relé de terceros.",
         bullets: [
           "Gratis con licencia GPL-3.0.",
           "Windows, macOS (versión para Apple Silicon) y Linux (.deb).",
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Funciones confirmadas por las fuentes",
+        label: "Funciones",
         anchor: "key-features"
       },
       {
@@ -2473,31 +2473,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Elemento",
-          "Lo que dicen las fuentes"
+          "Lo que dice el proyecto"
         ],
         rows: [
           {
             Elemento: "Sistema operativo",
-            "Lo que dicen las fuentes": "Windows, macOS, Linux"
+            "Lo que dice el proyecto": "Windows, macOS, Linux"
           },
           {
             Elemento: "Memoria y GPU",
-            "Lo que dicen las fuentes": "No se indica mínimo"
+            "Lo que dice el proyecto": "No se indica mínimo"
           },
           {
             Elemento: "Descarga extra",
-            "Lo que dicen las fuentes": "Unos 1,5 GB para la búsqueda semántica, si se activa"
+            "Lo que dice el proyecto": "Unos 1,5 GB para la búsqueda semántica, si se activa"
           },
           {
             Elemento: "Internet",
-            "Lo que dicen las fuentes": "Necesaria para descargar la app y los modelos"
+            "Lo que dice el proyecto": "Necesaria para descargar la app y los modelos"
           }
         ],
         note: "Las bibliotecas grandes tardan más en analizarse; no se dan cifras."
       },
       features: {
         id: "key-features",
-        title: "Funciones confirmadas por las fuentes",
+        title: "Funciones",
         content: [
           "**Las funciones siguientes aparecen en las páginas y el repositorio del proyecto.**"
         ],
@@ -2530,7 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Usar una wifi de invitados para compartir en red: suelen bloquear el tráfico entre dispositivos.",
           "Esperar exportar metadatos en JPEG o HEIC: solo escribe PNG, y volver a leerlos aún no está hecho.",
           "Aviso de un usuario: [la exportación de metadatos cambia la fecha de modificación](https://github.com/AOSSIE-Org/PictoPy/issues/1788); haz antes una copia.",
-          "Avisos de usuarios: el gestor de modelos puede quedarse bloqueado tras una descarga fallida y las palabras en plural pueden no dar resultados."
+          "Avisos de usuarios: el gestor de modelos puede quedarse bloqueado tras una descarga fallida, la sincronización en vivo puede detenerse ante una carpeta ilegible y las palabras en plural pueden no dar resultados."
         ]
       },
       privacy: {
@@ -2741,7 +2741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O PictoPy mantém as fotos no seu computador?",
-        answer: "Na marcação e na busca, sim, segundo o projeto: a análise roda no seu aparelho, inclusive a busca por um rosto de foto ou webcam. As fotos de um álbum que você decidir compartilhar na beta 1.3.0 são enviadas a quem abrir o link.",
+        answer: "Na marcação e na busca, sim, segundo o projeto: a análise roda no seu aparelho, inclusive a busca por um rosto de foto ou webcam. As fotos de um álbum que você decidir compartilhar na beta 1.3.0 são enviadas a quem abrir o link, no modo internet por um relay de terceiros.",
         bullets: [
           "Grátis sob GPL-3.0.",
           "Windows, macOS (versão para Apple Silicon) e Linux (.deb).",
@@ -2777,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Recursos confirmados pelas fontes",
+        label: "Recursos",
         anchor: "key-features"
       },
       {
@@ -2921,31 +2921,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "O que dizem as fontes"
+          "O que diz o projeto"
         ],
         rows: [
           {
             Item: "Sistema",
-            "O que dizem as fontes": "Windows, macOS, Linux"
+            "O que diz o projeto": "Windows, macOS, Linux"
           },
           {
             Item: "Memória e GPU",
-            "O que dizem as fontes": "Sem mínimo informado"
+            "O que diz o projeto": "Sem mínimo informado"
           },
           {
             Item: "Download extra",
-            "O que dizem as fontes": "Cerca de 1,5 GB para a busca semântica, se ativada"
+            "O que diz o projeto": "Cerca de 1,5 GB para a busca semântica, se ativada"
           },
           {
             Item: "Internet",
-            "O que dizem as fontes": "Necessária para baixar o app e os modelos"
+            "O que diz o projeto": "Necessária para baixar o app e os modelos"
           }
         ],
         note: "Bibliotecas grandes levam mais tempo para analisar; não há números."
       },
       features: {
         id: "key-features",
-        title: "Recursos confirmados pelas fontes",
+        title: "Recursos",
         content: [
           "**Os recursos abaixo constam nas páginas e no repositório do projeto.**"
         ],
@@ -2978,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Usar Wi-Fi de visitantes para compartilhar na rede: ele costuma bloquear o tráfego entre aparelhos.",
           "Esperar exportar metadados em JPEG ou HEIC: só arquivos PNG são gravados, e a leitura de volta ainda não existe.",
           "Relato de usuário: [a exportação de metadados muda a data de modificação](https://github.com/AOSSIE-Org/PictoPy/issues/1788); faça backup antes.",
-          "Relatos de usuários: o gerenciador de modelos pode travar após um download com falha, e palavras no plural podem não retornar nada."
+          "Relatos de usuários: o gerenciador de modelos pode travar após um download com falha, a sincronização ao vivo pode parar em uma pasta ilegível, e palavras no plural podem não retornar nada."
         ]
       },
       privacy: {
@@ -3189,7 +3189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل تبقى الصور على حاسوبك مع PictoPy؟",
-        answer: "نعم في الوسم والبحث، بحسب المشروع: يجري التحليل على جهازك، بما فيه البحث بوجه من صورة أو كاميرا ويب. أما صور ألبوم تختار مشاركته في النسخة التجريبية 1.3.0 فتُرسل إلى من يفتح رابطك.",
+        answer: "نعم في الوسم والبحث، بحسب المشروع: يجري التحليل على جهازك، بما فيه البحث بوجه من صورة أو كاميرا ويب. أما صور ألبوم تختار مشاركته في النسخة التجريبية 1.3.0 فتُرسل إلى من يفتح رابطك، وعبر خدمة ترحيل تابعة لطرف ثالث في وضع الإنترنت.",
         bullets: [
           "مجاني برخصة GPL-3.0.",
           "Windows وmacOS (إصدار Apple Silicon) وLinux (.deb).",
@@ -3225,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "ميزات تؤكدها المصادر",
+        label: "الميزات",
         anchor: "key-features"
       },
       {
@@ -3369,31 +3369,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "البند",
-          "ما تقوله المصادر"
+          "ما يقوله المشروع"
         ],
         rows: [
           {
             "البند": "نظام التشغيل",
-            "ما تقوله المصادر": "Windows وmacOS وLinux"
+            "ما يقوله المشروع": "Windows وmacOS وLinux"
           },
           {
             "البند": "الذاكرة وبطاقة الرسوميات",
-            "ما تقوله المصادر": "لا حد أدنى مذكور"
+            "ما يقوله المشروع": "لا حد أدنى مذكور"
           },
           {
             "البند": "تنزيل إضافي",
-            "ما تقوله المصادر": "نحو 1.5 GB للبحث الدلالي عند تفعيله"
+            "ما يقوله المشروع": "نحو 1.5 GB للبحث الدلالي عند تفعيله"
           },
           {
             "البند": "الإنترنت",
-            "ما تقوله المصادر": "لازم لتنزيل التطبيق والنماذج"
+            "ما يقوله المشروع": "لازم لتنزيل التطبيق والنماذج"
           }
         ],
         note: "المكتبات الكبيرة تستغرق وقتًا أطول، ولا يقدم المشروع أرقامًا."
       },
       features: {
         id: "key-features",
-        title: "ميزات تؤكدها المصادر",
+        title: "الميزات",
         content: [
           "**المزايا التالية مذكورة في صفحات المشروع ومستودعه.**"
         ],
@@ -3426,7 +3426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "استخدام شبكة Wi-Fi للضيوف للمشاركة: غالبًا ما تمنع الاتصال بين الأجهزة.",
           "توقع تصدير البيانات الوصفية إلى JPEG أو HEIC: لا تُكتب إلا ملفات PNG، وقراءتها مجددًا لم تُبنَ بعد.",
           "بلاغ مستخدم: [تصدير البيانات الوصفية يغيّر تاريخ تعديل الملف](https://github.com/AOSSIE-Org/PictoPy/issues/1788)؛ خذ نسخة احتياطية أولًا.",
-          "بلاغات مستخدمين: قد يبقى مدير النماذج عالقًا بعد فشل التنزيل، وقد لا تعيد الكلمات بصيغة الجمع نتائج."
+          "بلاغات مستخدمين: قد يبقى مدير النماذج عالقًا بعد فشل التنزيل، وقد تتوقف المزامنة الحية عند مجلد تتعذر قراءته، وقد لا تعيد الكلمات بصيغة الجمع نتائج."
         ]
       },
       privacy: {
@@ -3637,7 +3637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "PictoPy는 사진을 내 컴퓨터에 보관합니까?",
-        answer: "프로젝트에 따르면 태그와 검색은 그렇습니다. 사진이나 웹캠 얼굴 검색을 포함해 분석은 기기에서 이루어집니다. 1.3.0 베타에서 공유하기로 한 앨범의 사진은 링크를 여는 사람에게 전송됩니다.",
+        answer: "프로젝트에 따르면 태그와 검색은 그렇습니다. 사진이나 웹캠 얼굴 검색을 포함해 분석은 기기에서 이루어집니다. 1.3.0 베타에서 공유하기로 한 앨범의 사진은 링크를 여는 사람에게 전송되며, 인터넷 모드에서는 제3자 릴레이를 거칩니다.",
         bullets: [
           "GPL-3.0 무료.",
           "Windows, macOS(Apple Silicon 빌드), Linux(.deb).",
@@ -3673,7 +3673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "자료에서 확인한 기능",
+        label: "기능",
         anchor: "key-features"
       },
       {
@@ -3817,31 +3817,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "항목",
-          "자료의 설명"
+          "프로젝트의 설명"
         ],
         rows: [
           {
             "항목": "운영체제",
-            "자료의 설명": "Windows, macOS, Linux"
+            "프로젝트의 설명": "Windows, macOS, Linux"
           },
           {
             "항목": "메모리와 GPU",
-            "자료의 설명": "최소 사양 미기재"
+            "프로젝트의 설명": "최소 사양 미기재"
           },
           {
             "항목": "추가 다운로드",
-            "자료의 설명": "의미 검색을 켜면 약 1.5GB"
+            "프로젝트의 설명": "의미 검색을 켜면 약 1.5GB"
           },
           {
             "항목": "인터넷",
-            "자료의 설명": "앱과 모델을 받을 때 필요"
+            "프로젝트의 설명": "앱과 모델을 받을 때 필요"
           }
         ],
         note: "라이브러리가 클수록 분석이 오래 걸리지만 수치는 제공되지 않습니다."
       },
       features: {
         id: "key-features",
-        title: "자료에서 확인한 기능",
+        title: "기능",
         content: [
           "**다음 기능은 프로젝트 페이지와 저장소에 나와 있습니다.**"
         ],
@@ -3874,7 +3874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "게스트 Wi-Fi로 네트워크 공유를 하는 것. 기기 간 통신을 막는 경우가 많습니다.",
           "JPEG나 HEIC에도 메타데이터를 내보낼 수 있다고 여기는 것. PNG만 기록하며 다시 읽는 기능은 아직 없습니다.",
           "사용자 보고: [메타데이터 내보내기가 파일 수정 날짜를 바꿉니다](https://github.com/AOSSIE-Org/PictoPy/issues/1788). 먼저 백업하십시오.",
-          "사용자 보고: 다운로드 실패 후 모델 관리자가 멈춰 있거나, 복수형 검색어는 결과가 없을 수 있습니다."
+          "사용자 보고: 다운로드 실패 후 모델 관리자가 멈춰 있거나, 읽을 수 없는 폴더가 있으면 실시간 동기화가 중단되거나, 복수형 검색어는 결과가 없을 수 있습니다."
         ]
       },
       privacy: {

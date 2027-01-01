@@ -395,10 +395,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "ECA im Test",
+    primaryTerm: "ECA Review",
     targetKeywords: [
       "eca review",
-      "ECA im Test",
+      "ECA Review",
       "ECA Ollama",
       "ECA lokale KI"
     ],

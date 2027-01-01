@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "Linux support is community maintained; the download page recommends Hyprland and says support is limited on X11 and on Plasma, GNOME or Niri under Wayland."
+        note: "Linux support is community maintained; the download page recommends Hyprland and says support is limited on X11 and on Plasma, GNOME or Niri under Wayland; other Wayland desktops are unsupported."
       },
       setup: {
         id: "getting-started",
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "Die Linux-Unterstützung wird von der Community gepflegt; die Download-Seite empfiehlt Hyprland und nennt die Unterstützung unter X11 sowie unter Plasma, GNOME oder Niri mit Wayland eingeschränkt."
+        note: "Die Linux-Unterstützung wird von der Community gepflegt; die Download-Seite empfiehlt Hyprland und nennt die Unterstützung unter X11 sowie unter Plasma, GNOME oder Niri mit Wayland eingeschränkt; andere Wayland-Desktops werden nicht unterstützt."
       },
       setup: {
         id: "getting-started",
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Enlace: "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "El soporte para Linux lo mantiene la comunidad; la página de descarga recomienda Hyprland y indica que el soporte es limitado en X11 y en Plasma, GNOME o Niri con Wayland."
+        note: "El soporte para Linux lo mantiene la comunidad; la página de descarga recomienda Hyprland y indica que el soporte es limitado en X11 y en Plasma, GNOME o Niri con Wayland; otros escritorios Wayland no son compatibles."
       },
       setup: {
         id: "getting-started",
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Lien: "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "La prise en charge de Linux est assurée par la communauté ; la page de téléchargement recommande Hyprland et indique un support limité sous X11 et sous Plasma, GNOME ou Niri avec Wayland."
+        note: "La prise en charge de Linux est assurée par la communauté ; la page de téléchargement recommande Hyprland et indique un support limité sous X11 et sous Plasma, GNOME ou Niri avec Wayland ; les autres bureaux Wayland ne sont pas pris en charge."
       },
       setup: {
         id: "getting-started",
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "Linuxの対応はコミュニティが保守しており、ダウンロードページはHyprlandを推奨し、X11やWaylandのPlasma・GNOME・Niriでは対応が限定的としています。"
+        note: "Linuxの対応はコミュニティが保守しており、ダウンロードページはHyprlandを推奨し、X11やWaylandのPlasma・GNOME・Niriでは対応が限定的としています。それ以外のWaylandデスクトップは非対応です。"
       },
       setup: {
         id: "getting-started",
@@ -2215,7 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "Linux 支持由社区维护；下载页推荐 Hyprland，并称在 X11 以及 Wayland 下的 Plasma、GNOME 或 Niri 上支持有限。"
+        note: "Linux 支持由社区维护；下载页推荐 Hyprland，并称在 X11 以及 Wayland 下的 Plasma、GNOME 或 Niri 上支持有限；其他 Wayland 桌面不受支持。"
       },
       setup: {
         id: "getting-started",
@@ -2622,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "O suporte a Linux é mantido pela comunidade; a página de download recomenda o Hyprland e diz que o suporte é limitado no X11 e no Plasma, GNOME ou Niri com Wayland."
+        note: "O suporte a Linux é mantido pela comunidade; a página de download recomenda o Hyprland e diz que o suporte é limitado no X11 e no Plasma, GNOME ou Niri com Wayland; outros desktops Wayland não são suportados."
       },
       setup: {
         id: "getting-started",
@@ -3029,7 +3029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "دعم Linux بصيانة المجتمع؛ وتوصي صفحة التنزيل بـ Hyprland وتذكر أن الدعم محدود على X11 وعلى Plasma وGNOME وNiri تحت Wayland."
+        note: "دعم Linux بصيانة المجتمع؛ وتوصي صفحة التنزيل بـ Hyprland وتذكر أن الدعم محدود على X11 وعلى Plasma وGNOME وNiri تحت Wayland، وأن بيئات Wayland الأخرى غير مدعومة."
       },
       setup: {
         id: "getting-started",
@@ -3436,7 +3436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[Data and telemetry reference](https://github.com/Sylinko/Everywhere/blob/main/DATA_AND_PRIVACY.md)"
           }
         ],
-        note: "Linux 지원은 커뮤니티가 관리하며, 다운로드 페이지는 Hyprland를 권장하고 X11과 Wayland의 Plasma, GNOME, Niri에서는 지원이 제한적이라고 안내합니다."
+        note: "Linux 지원은 커뮤니티가 관리하며, 다운로드 페이지는 Hyprland를 권장하고 X11과 Wayland의 Plasma, GNOME, Niri에서는 지원이 제한적이라고 안내합니다. 그 밖의 Wayland 데스크톱은 지원하지 않습니다."
       },
       setup: {
         id: "getting-started",

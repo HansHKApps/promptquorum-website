@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does CoWork OS ask before it runs commands?",
-        answer: "Yes, by default: with the “Ask for approval” profile its own agent reads and edits files in your folder and asks before every terminal command, before network use and before it leaves the folder. Other agents you plug in need Full access.",
+        answer: "Yes, by default: with the “Ask for approval” profile its own agent reads and edits files in your folder and asks before every terminal command, before network use and before it leaves the folder. Agents you plug in, apart from Claude Code, need Full access.",
         bullets: [
           "Free and MIT-licensed; model providers may charge for usage.",
           "macOS 13 or later on Apple Silicon, 64-bit Windows and Linux (.deb, .rpm).",
@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Features the Sources Describe",
+        label: "Features",
         anchor: "key-features"
       },
       {
@@ -231,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**The hardware you need depends on the local model you choose.**"
         ],
         items: [
-          "The project publishes no minimum RAM figure for local models on the pages read.",
+          "The project publishes no minimum RAM figure for local models.",
           "CoWork asks Ollama for a 32,768-token context by default, which raises memory use compared with a short chat context.",
           "The project’s Ollama guide says small models find tool-heavy tasks harder.",
           "Downloading the app and models needs a connection; web search and cloud services need one while running."
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Features the Sources Describe",
+        title: "Features",
         content: [
           "**These functions come from the project’s own pages.**"
         ],
@@ -268,7 +268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Points from the project’s docs that are easy to miss.**",
         items: [
           "Assuming every command is sandboxed: Windows and Linux have no built-in sandbox, and Full access turns it off on macOS.",
-          "Treating plugged-in agents like the built-in one: they need Full access and run outside CoWork’s sandbox.",
+          "Treating plugged-in agents like the built-in one: all run outside CoWork’s sandbox, and all but Claude Code need Full access.",
           "Choosing a cloud provider and expecting data to stay local: the provider gets what the task needs.",
           "Renting a GPU and closing the app: closing CoWork does not stop the charges.",
           "Expecting a browser download to open at once: macOS needs “Open Anyway” and Windows “Run anyway”."
@@ -332,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is there a Linux desktop app?",
-            a: "Yes, from release 0.5.70: a `.deb` for Ubuntu and Debian and an `.rpm` for Fedora, both 64-bit. Computer use and live sessions stay on macOS and Windows or macOS only."
+            a: "Yes, from release 0.5.70: a `.deb` for Ubuntu and Debian and an `.rpm` for Fedora, both 64-bit. Live sessions and dictation are macOS only, and computer use is limited in Wayland sessions."
           }
         ]
       },
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Fragt CoWork OS, bevor es Befehle ausführt?",
-        answer: "Ja, standardmäßig: Mit dem Profil „Ask for approval“ liest und bearbeitet der eigene Agent Dateien in Ihrem Ordner und fragt vor jedem Terminalbefehl, vor Netzwerkzugriff und vor dem Verlassen des Ordners. Eingebundene fremde Agenten brauchen Vollzugriff.",
+        answer: "Ja, standardmäßig: Mit dem Profil „Ask for approval“ liest und bearbeitet der eigene Agent Dateien in Ihrem Ordner und fragt vor jedem Terminalbefehl, vor Netzwerkzugriff und vor dem Verlassen des Ordners. Eingebundene fremde Agenten außer Claude Code brauchen Vollzugriff.",
         bullets: [
           "Kostenlos unter MIT; Modellanbieter können die Nutzung berechnen.",
           "macOS 13 oder neuer auf Apple Silicon, 64-Bit-Windows und Linux (.deb, .rpm).",
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Funktionen laut den Quellen",
+        label: "Funktionen",
         anchor: "key-features"
       },
       {
@@ -669,7 +669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Die nötige Hardware hängt vom gewählten lokalen Modell ab.**"
         ],
         items: [
-          "Auf den gelesenen Seiten steht keine Mindestangabe zum Arbeitsspeicher für lokale Modelle.",
+          "Das Projekt nennt keine Mindestangabe zum Arbeitsspeicher für lokale Modelle.",
           "CoWork fordert von Ollama standardmäßig einen Kontext von 32.768 Tokens an, was mehr Speicher braucht als ein kurzer Chat-Kontext.",
           "Laut Ollama-Anleitung des Projekts tun sich kleine Modelle mit werkzeugreichen Aufgaben schwerer.",
           "App und Modelle müssen heruntergeladen werden; Websuche und Cloud-Dienste brauchen im Betrieb eine Verbindung."
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funktionen laut den Quellen",
+        title: "Funktionen",
         content: [
           "**Diese Funktionen stammen von den Seiten des Projekts.**"
         ],
@@ -706,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Punkte aus der Projektdoku, die leicht untergehen.**",
         items: [
           "Annehmen, jeder Befehl laufe in einer Sandbox: Windows und Linux haben keine eingebaute, und „Full access“ schaltet sie unter macOS ab.",
-          "Eingebundene Agenten wie den eigenen behandeln: Sie brauchen Vollzugriff und laufen außerhalb der Sandbox.",
+          "Eingebundene Agenten wie den eigenen behandeln: Alle laufen außerhalb der Sandbox, und alle außer Claude Code brauchen Vollzugriff.",
           "Einen Cloud-Anbieter wählen und lokale Daten erwarten: Der Anbieter erhält, was die Aufgabe braucht.",
           "Eine GPU mieten und die App schließen: Das Schließen stoppt die Kosten nicht.",
           "Erwarten, dass ein Browser-Download sofort startet: macOS verlangt „Open Anyway“, Windows „Run anyway“."
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Gibt es eine Linux-Desktop-App?",
-            a: "Ja, ab Release 0.5.70: ein `.deb` für Ubuntu und Debian und ein `.rpm` für Fedora, beide 64-Bit. Computer-Steuerung und Live-Sitzungen bleiben macOS und Windows beziehungsweise macOS vorbehalten."
+            a: "Ja, ab Release 0.5.70: ein `.deb` für Ubuntu und Debian und ein `.rpm` für Fedora, beide 64-Bit. Live-Sitzungen und Diktat gibt es nur unter macOS, und die Computer-Steuerung ist in Wayland-Sitzungen eingeschränkt."
           }
         ]
       },
@@ -840,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "CoWork OS demande-t-il avant d'exécuter des commandes ?",
-        answer: "Oui, par défaut : avec le profil « Ask for approval », son agent lit et modifie les fichiers de votre dossier et demande avant chaque commande de terminal, avant tout accès réseau et avant de quitter le dossier. Les agents externes exigent l'accès complet.",
+        answer: "Oui, par défaut : avec le profil « Ask for approval », son agent lit et modifie les fichiers de votre dossier et demande avant chaque commande de terminal, avant tout accès réseau et avant de quitter le dossier. Les agents externes, sauf Claude Code, exigent l'accès complet.",
         bullets: [
           "Gratuit sous MIT ; les fournisseurs de modèles peuvent facturer l'usage.",
           "macOS 13 ou plus récent sur Apple Silicon, Windows 64 bits et Linux (.deb, .rpm).",
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Fonctions décrites par les sources",
+        label: "Fonctions",
         anchor: "key-features"
       },
       {
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Le matériel nécessaire dépend du modèle local choisi.**"
         ],
         items: [
-          "Les pages lues ne donnent aucune RAM minimale pour les modèles locaux.",
+          "Le projet ne donne aucune RAM minimale pour les modèles locaux.",
           "CoWork demande par défaut à Ollama un contexte de 32 768 tokens, ce qui consomme plus de mémoire qu’un contexte de chat court.",
           "Le guide Ollama du projet indique que les petits modèles peinent sur les tâches riches en outils.",
           "Le téléchargement de l’application et des modèles exige une connexion ; recherche web et services cloud aussi pendant l’usage."
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Fonctions décrites par les sources",
+        title: "Fonctions",
         content: [
           "**Ces fonctions proviennent des pages du projet.**"
         ],
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Des points de la documentation faciles à manquer.**",
         items: [
           "Croire que chaque commande est isolée : Windows et Linux n'ont pas de bac à sable, et l'accès complet le désactive sur macOS.",
-          "Traiter les agents branchés comme l'agent intégré : ils exigent l'accès complet et tournent hors bac à sable.",
+          "Traiter les agents branchés comme l'agent intégré : tous tournent hors bac à sable et tous, sauf Claude Code, exigent l'accès complet.",
           "Choisir un fournisseur cloud en pensant garder les données en local : il reçoit ce que la tâche demande.",
           "Louer un GPU puis fermer l'application : la fermeture n'arrête pas la facturation.",
           "Attendre qu'un téléchargement s'ouvre directement : macOS exige « Open Anyway », Windows « Run anyway »."
@@ -1118,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Existe-t-il une application Linux de bureau ?",
-            a: "Oui, depuis la version 0.5.70 : un `.deb` pour Ubuntu et Debian et un `.rpm` pour Fedora, en 64 bits. Le pilotage de l'ordinateur et les sessions en direct restent réservés à macOS et Windows, ou à macOS."
+            a: "Oui, depuis la version 0.5.70 : un `.deb` pour Ubuntu et Debian et un `.rpm` pour Fedora, en 64 bits. Les sessions en direct et la dictée sont réservées à macOS, et le pilotage de l'ordinateur est limité sous Wayland."
           }
         ]
       },
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿CoWork OS pregunta antes de ejecutar comandos?",
-        answer: "Sí, por defecto: con el perfil “Ask for approval”, su agente lee y edita archivos de tu carpeta y pregunta antes de cada comando de terminal, antes de usar la red y antes de salir de la carpeta. Los agentes externos necesitan acceso total.",
+        answer: "Sí, por defecto: con el perfil “Ask for approval”, su agente lee y edita archivos de tu carpeta y pregunta antes de cada comando de terminal, antes de usar la red y antes de salir de la carpeta. Los agentes externos, salvo Claude Code, necesitan acceso total.",
         bullets: [
           "Gratuito con MIT; los proveedores de modelos pueden cobrar el uso.",
           "macOS 13 o posterior en Apple Silicon, Windows de 64 bits y Linux (.deb, .rpm).",
@@ -1224,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Funciones descritas por las fuentes",
+        label: "Funciones",
         anchor: "key-features"
       },
       {
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**El hardware necesario depende del modelo local que elijas.**"
         ],
         items: [
-          "Las páginas leídas no indican una RAM mínima para modelos locales.",
+          "El proyecto no indica una RAM mínima para modelos locales.",
           "CoWork pide a Ollama por defecto un contexto de 32.768 tokens, que consume más memoria que un contexto de chat corto.",
           "La guía de Ollama del proyecto dice que a los modelos pequeños les cuestan más las tareas con muchas herramientas.",
           "Descargar la app y los modelos requiere conexión; la búsqueda web y los servicios en la nube también durante el uso."
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funciones descritas por las fuentes",
+        title: "Funciones",
         content: [
           "**Estas funciones provienen de las páginas del proyecto.**"
         ],
@@ -1402,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Detalles de la documentación que se pasan por alto.**",
         items: [
           "Suponer que todo comando va en sandbox: Windows y Linux no traen uno, y el acceso total lo desactiva en macOS.",
-          "Tratar a los agentes conectados como al propio: necesitan acceso total y corren fuera del sandbox.",
+          "Tratar a los agentes conectados como al propio: todos corren fuera del sandbox y todos salvo Claude Code necesitan acceso total.",
           "Elegir un proveedor en la nube y esperar que los datos se queden en local: el proveedor recibe lo que pida la tarea.",
           "Alquilar una GPU y cerrar la app: cerrar CoWork no detiene los cargos.",
           "Esperar que una descarga del navegador se abra sin más: macOS pide “Open Anyway” y Windows “Run anyway”."
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Hay app de escritorio para Linux?",
-            a: "Sí, desde la versión 0.5.70: un `.deb` para Ubuntu y Debian y un `.rpm` para Fedora, ambos de 64 bits. El control del equipo y las sesiones en vivo siguen solo en macOS y Windows, o solo en macOS."
+            a: "Sí, desde la versión 0.5.70: un `.deb` para Ubuntu y Debian y un `.rpm` para Fedora, ambos de 64 bits. Las sesiones en vivo y el dictado son solo para macOS, y el control del equipo es limitado en sesiones Wayland."
           }
         ]
       },
@@ -1536,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O CoWork OS pergunta antes de rodar comandos?",
-        answer: "Sim, por padrão: no perfil “Ask for approval”, o agente lê e edita arquivos da sua pasta e pergunta antes de cada comando de terminal, antes de usar a rede e antes de sair da pasta. Agentes externos precisam de acesso total.",
+        answer: "Sim, por padrão: no perfil “Ask for approval”, o agente lê e edita arquivos da sua pasta e pergunta antes de cada comando de terminal, antes de usar a rede e antes de sair da pasta. Agentes externos, exceto o Claude Code, precisam de acesso total.",
         bullets: [
           "Grátis sob MIT; provedores de modelos podem cobrar pelo uso.",
           "macOS 13 ou mais novo em Apple Silicon, Windows 64 bits e Linux (.deb, .rpm).",
@@ -1572,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Recursos descritos pelas fontes",
+        label: "Recursos",
         anchor: "key-features"
       },
       {
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O hardware necessário depende do modelo local escolhido.**"
         ],
         items: [
-          "As páginas lidas não informam RAM mínima para modelos locais.",
+          "O projeto não informa RAM mínima para modelos locais.",
           "O CoWork pede ao Ollama, por padrão, um contexto de 32.768 tokens, o que usa mais memória que um contexto curto de chat.",
           "O guia de Ollama do projeto diz que modelos pequenos sofrem mais em tarefas com muitas ferramentas.",
           "Baixar o app e os modelos exige conexão; busca na web e serviços de nuvem também durante o uso."
@@ -1721,7 +1721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Recursos descritos pelas fontes",
+        title: "Recursos",
         content: [
           "**Estas funções vêm das páginas do próprio projeto.**"
         ],
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Pontos da documentação que passam despercebidos.**",
         items: [
           "Achar que todo comando roda em sandbox: Windows e Linux não têm uma embutida, e o acesso total a desliga no macOS.",
-          "Tratar agentes conectados como o próprio: eles precisam de acesso total e rodam fora da sandbox.",
+          "Tratar agentes conectados como o próprio: todos rodam fora da sandbox e todos, exceto o Claude Code, precisam de acesso total.",
           "Escolher um provedor na nuvem esperando que os dados fiquem locais: ele recebe o que a tarefa exigir.",
           "Alugar uma GPU e fechar o app: fechar o CoWork não para a cobrança.",
           "Esperar que um download do navegador abra direto: o macOS pede “Open Anyway” e o Windows “Run anyway”."
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Existe app de desktop para Linux?",
-            a: "Sim, a partir da versão 0.5.70: um `.deb` para Ubuntu e Debian e um `.rpm` para Fedora, ambos de 64 bits. O controle do computador e as sessões ao vivo continuam no macOS e Windows, ou só no macOS."
+            a: "Sim, a partir da versão 0.5.70: um `.deb` para Ubuntu e Debian e um `.rpm` para Fedora, ambos de 64 bits. Sessões ao vivo e ditado são só para macOS, e o controle do computador é limitado em sessões Wayland."
           }
         ]
       },
@@ -1884,7 +1884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "CoWork OSはコマンド実行前に確認しますか。",
-        answer: "はい、標準設定では確認します。「Ask for approval」プロファイルでは、内蔵エージェントがフォルダ内のファイルを読み書きし、ターミナルコマンド、ネットワーク利用、フォルダ外への操作の前に毎回確認します。外部エージェントにはフルアクセスが必要です。",
+        answer: "はい、標準設定では確認します。「Ask for approval」プロファイルでは、内蔵エージェントがフォルダ内のファイルを読み書きし、ターミナルコマンド、ネットワーク利用、フォルダ外への操作の前に毎回確認します。Claude Code以外の外部エージェントにはフルアクセスが必要です。",
         bullets: [
           "MITで無料。モデル事業者の利用料はかかる場合があります。",
           "Apple SiliconのmacOS 13以降、64ビット版WindowsとLinux（.deb、.rpm）。",
@@ -1920,7 +1920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "情報源に記載された機能",
+        label: "機能",
         anchor: "key-features"
       },
       {
@@ -2061,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**必要なハードウェアは、選ぶローカルモデルで変わります。**"
         ],
         items: [
-          "確認したページにローカルモデル用の最小RAMの記載はありません。",
+          "プロジェクトはローカルモデル用の最小RAMを示していません。",
           "CoWorkは既定でOllamaに32,768トークンのコンテキストを要求するため、短いチャットより多くのメモリを使います。",
           "公式のOllamaガイドは、小型モデルはツールを多く使う作業が苦手だとしています。",
           "アプリとモデルの取得には通信が必要で、Web検索やクラウドサービスは利用時にも必要です。"
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "情報源に記載された機能",
+        title: "機能",
         content: [
           "**以下はプロジェクト自身のページにある機能です。**"
         ],
@@ -2098,7 +2098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**ドキュメントにある見落としやすい点です。**",
         items: [
           "すべてのコマンドがサンドボックス内で動くと思う。WindowsとLinuxには内蔵がなく、macOSでもフルアクセスで無効になります。",
-          "接続した外部エージェントを内蔵と同じと考える。フルアクセスが必要で、サンドボックス外で動きます。",
+          "接続した外部エージェントを内蔵と同じと考える。いずれもサンドボックス外で動き、Claude Code以外はフルアクセスが必要です。",
           "クラウド事業者を選んでデータが手元に残ると思う。タスクに必要な内容は事業者に送られます。",
           "GPUを借りてアプリを閉じる。CoWorkを閉じても課金は止まりません。",
           "ブラウザーで落としたファイルがすぐ開くと思う。macOSは「Open Anyway」、Windowsは「Run anyway」が必要です。"
@@ -2162,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Linuxのデスクトップ版はありますか。",
-            a: "はい。0.5.70から、Ubuntu／Debian向けの`.deb`とFedora向けの`.rpm`（いずれも64ビット）があります。コンピューター操作とライブセッションはmacOSとWindows、またはmacOSのみです。"
+            a: "はい。0.5.70から、Ubuntu／Debian向けの`.deb`とFedora向けの`.rpm`（いずれも64ビット）があります。ライブセッションと音声入力はmacOSのみで、コンピューター操作はWaylandセッションでは制限されます。"
           }
         ]
       },
@@ -2232,7 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "CoWork OS 运行命令前会询问吗？",
-        answer: "会，默认如此：在“Ask for approval”配置下，内置智能体在你的文件夹内读写文件，在每次终端命令、联网和离开文件夹前都会询问。接入的外部智能体需要完全访问权限。",
+        answer: "会，默认如此：在“Ask for approval”配置下，内置智能体在你的文件夹内读写文件，在每次终端命令、联网和离开文件夹前都会询问。除 Claude Code 外，接入的外部智能体需要完全访问权限。",
         bullets: [
           "MIT 许可、免费；模型服务商可能按用量收费。",
           "支持 Apple 芯片的 macOS 13 及以上、64 位 Windows 和 Linux（.deb、.rpm）。",
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "资料中记载的功能",
+        label: "功能",
         anchor: "key-features"
       },
       {
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**需要什么硬件取决于你选的本地模型。**"
         ],
         items: [
-          "所读页面没有给出本地模型的最低内存要求。",
+          "项目没有给出本地模型的最低内存要求。",
           "CoWork 默认向 Ollama 请求 32,768 token 的上下文，比短对话占用更多内存。",
           "项目的 Ollama 指南称小模型处理大量调用工具的任务较吃力。",
           "下载应用和模型需要联网；网页搜索和云端服务在使用时也需要。"
@@ -2417,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "资料中记载的功能",
+        title: "功能",
         content: [
           "**以下功能来自项目自己的页面。**"
         ],
@@ -2446,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**文档中容易忽略的几点。**",
         items: [
           "以为所有命令都在沙盒里：Windows 和 Linux 没有内置沙盒，macOS 开启完全访问后也会关闭。",
-          "把接入的智能体当作内置智能体：它们需要完全访问权限，且在沙盒之外运行。",
+          "把接入的智能体当作内置智能体：它们都在沙盒之外运行，除 Claude Code 外都需要完全访问权限。",
           "选了云端服务商却以为数据留在本地：任务所需内容会发给服务商。",
           "租用 GPU 后直接关闭应用：关闭 CoWork 不会停止计费。",
           "以为浏览器下载后能直接打开：macOS 需点“Open Anyway”，Windows 需点“Run anyway”。"
@@ -2510,7 +2510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "有 Linux 桌面版吗？",
-            a: "有，自 0.5.70 起：Ubuntu 和 Debian 用 `.deb`，Fedora 用 `.rpm`，均为 64 位。电脑操控和实时会话仍仅限 macOS 和 Windows，或仅限 macOS。"
+            a: "有，自 0.5.70 起：Ubuntu 和 Debian 用 `.deb`，Fedora 用 `.rpm`，均为 64 位。实时会话和听写仅限 macOS，Wayland 会话中的电脑操控功能受限。"
           }
         ]
       },
@@ -2580,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يستأذن CoWork OS قبل تنفيذ الأوامر؟",
-        answer: "نعم، افتراضيًا: في ملف «Ask for approval» يقرأ وكيله ملفات مجلدك ويعدّلها، ويستأذن قبل كل أمر طرفية وقبل استخدام الشبكة وقبل مغادرة المجلد. أما الوكلاء الخارجيون فيحتاجون إلى وصول كامل.",
+        answer: "نعم، افتراضيًا: في ملف «Ask for approval» يقرأ وكيله ملفات مجلدك ويعدّلها، ويستأذن قبل كل أمر طرفية وقبل استخدام الشبكة وقبل مغادرة المجلد. أما الوكلاء الخارجيون، باستثناء Claude Code، فيحتاجون إلى وصول كامل.",
         bullets: [
           "مجاني برخصة MIT؛ وقد يحاسبك مزود النموذج على الاستخدام.",
           "macOS 13 أو أحدث على Apple Silicon، وWindows 64-bit وLinux (.deb و.rpm).",
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "الميزات كما تصفها المصادر",
+        label: "الميزات",
         anchor: "key-features"
       },
       {
@@ -2757,7 +2757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**يعتمد العتاد المطلوب على النموذج المحلي الذي تختاره.**"
         ],
         items: [
-          "لا تذكر الصفحات المقروءة حداً أدنى للذاكرة للنماذج المحلية.",
+          "لا يذكر المشروع حداً أدنى للذاكرة للنماذج المحلية.",
           "يطلب CoWork من Ollama افتراضياً سياقاً من 32768 رمزاً، ما يستهلك ذاكرة أكبر من سياق محادثة قصير.",
           "يذكر دليل Ollama الخاص بالمشروع أن النماذج الصغيرة تتعثر أكثر في المهام كثيرة الأدوات.",
           "يحتاج تنزيل التطبيق والنماذج إلى اتصال، وكذلك البحث في الويب والخدمات السحابية أثناء العمل."
@@ -2765,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "الميزات كما تصفها المصادر",
+        title: "الميزات",
         content: [
           "**هذه الوظائف مأخوذة من صفحات المشروع نفسه.**"
         ],
@@ -2794,7 +2794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**نقاط من وثائق المشروع يسهل إغفالها.**",
         items: [
           "الظن أن كل أمر يعمل في بيئة معزولة: لا توجد بيئة مدمجة على Windows وLinux، والوصول الكامل يعطّلها على macOS.",
-          "معاملة الوكلاء الموصولين كالوكيل المدمج: يحتاجون إلى وصول كامل ويعملون خارج العزل.",
+          "معاملة الوكلاء الموصولين كالوكيل المدمج: كلهم يعملون خارج العزل، وكلهم باستثناء Claude Code يحتاجون إلى وصول كامل.",
           "اختيار مزود سحابي وتوقع بقاء البيانات محليًا: يتلقى المزود ما تحتاجه المهمة.",
           "استئجار GPU ثم إغلاق التطبيق: إغلاق CoWork لا يوقف الرسوم.",
           "توقع فتح الملف المنزَّل بالمتصفح مباشرة: يحتاج macOS إلى «Open Anyway» وWindows إلى «Run anyway»."
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل توجد نسخة مكتبية لنظام Linux؟",
-            a: "نعم، منذ الإصدار 0.5.70: حزمة `.deb` لـ Ubuntu وDebian وحزمة `.rpm` لـ Fedora، وكلتاهما 64 بت. يبقى التحكم بالحاسوب والجلسات الحية على macOS وWindows أو على macOS وحده."
+            a: "نعم، منذ الإصدار 0.5.70: حزمة `.deb` لـ Ubuntu وDebian وحزمة `.rpm` لـ Fedora، وكلتاهما 64 بت. الجلسات الحية والإملاء على macOS وحده، والتحكم بالحاسوب محدود في جلسات Wayland."
           }
         ]
       },
@@ -2928,7 +2928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "CoWork OS는 명령을 실행하기 전에 묻습니까?",
-        answer: "예, 기본값이 그렇습니다. “Ask for approval” 프로필에서 내장 에이전트는 폴더 안의 파일을 읽고 고치며, 모든 터미널 명령, 네트워크 사용, 폴더 밖 작업 전에 묻습니다. 연결한 외부 에이전트는 전체 접근이 필요합니다.",
+        answer: "예, 기본값이 그렇습니다. “Ask for approval” 프로필에서 내장 에이전트는 폴더 안의 파일을 읽고 고치며, 모든 터미널 명령, 네트워크 사용, 폴더 밖 작업 전에 묻습니다. Claude Code를 제외한 외부 에이전트는 전체 접근이 필요합니다.",
         bullets: [
           "MIT로 무료이며, 모델 제공업체는 사용료를 청구할 수 있습니다.",
           "Apple Silicon의 macOS 13 이상, 64비트 Windows와 Linux(.deb, .rpm).",
@@ -2964,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "자료에 기재된 기능",
+        label: "기능",
         anchor: "key-features"
       },
       {
@@ -3105,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**필요한 하드웨어는 선택한 로컬 모델에 따라 달라집니다.**"
         ],
         items: [
-          "읽은 페이지에는 로컬 모델용 최소 RAM 수치가 없습니다.",
+          "프로젝트는 로컬 모델용 최소 RAM 수치를 제시하지 않습니다.",
           "CoWork는 기본적으로 Ollama에 32,768토큰 컨텍스트를 요청하므로 짧은 채팅보다 메모리를 더 씁니다.",
           "프로젝트의 Ollama 안내는 작은 모델이 도구를 많이 쓰는 작업에 약하다고 설명합니다.",
           "앱과 모델을 내려받으려면 연결이 필요하며, 웹 검색과 클라우드 서비스는 사용 중에도 필요합니다."
@@ -3113,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "자료에 기재된 기능",
+        title: "기능",
         content: [
           "**다음 기능은 프로젝트 페이지에 나온 내용입니다.**"
         ],
@@ -3142,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**문서에서 놓치기 쉬운 점입니다.**",
         items: [
           "모든 명령이 샌드박스에서 돈다고 여기는 것. Windows와 Linux에는 내장 샌드박스가 없고 macOS도 전체 접근이면 꺼집니다.",
-          "연결한 에이전트를 내장 에이전트처럼 여기는 것. 전체 접근이 필요하며 샌드박스 밖에서 실행됩니다.",
+          "연결한 에이전트를 내장 에이전트처럼 여기는 것. 모두 샌드박스 밖에서 실행되며, Claude Code를 제외하면 전체 접근이 필요합니다.",
           "클라우드 제공업체를 고르고 데이터가 로컬에 남는다고 기대하는 것. 작업에 필요한 내용은 업체로 갑니다.",
           "GPU를 빌리고 앱을 닫는 것. CoWork를 닫아도 요금은 멈추지 않습니다.",
           "브라우저로 받은 파일이 바로 열린다고 기대하는 것. macOS는 “Open Anyway”, Windows는 “Run anyway”가 필요합니다."
@@ -3206,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Linux 데스크톱 앱이 있습니까?",
-            a: "예, 0.5.70부터입니다. Ubuntu와 Debian용 `.deb`, Fedora용 `.rpm`이 있으며 모두 64비트입니다. 컴퓨터 제어와 라이브 세션은 macOS와 Windows 또는 macOS에만 있습니다."
+            a: "예, 0.5.70부터입니다. Ubuntu와 Debian용 `.deb`, Fedora용 `.rpm`이 있으며 모두 64비트입니다. 라이브 세션과 받아쓰기는 macOS에서만 되며, 컴퓨터 제어는 Wayland 세션에서 제한됩니다."
           }
         ]
       },

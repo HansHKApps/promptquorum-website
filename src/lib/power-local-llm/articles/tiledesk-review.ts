@@ -25,8 +25,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    title: "Tiledesk Review: Self-Host AI Chat With Human Handover",
-    seoTitle: "Tiledesk Review: Self-Host AI Chat With Human Handover",
+    title: "Tiledesk Review: AI Chat Agents With Human Handover",
+    seoTitle: "Tiledesk Review: AI Chat Agents With Human Handover",
     intro: "Tiledesk is a platform for AI agents and live chat from Tiledesk S.r.l. in Italy. You can use the company's cloud or host it yourself. This review draws on the website, developer documentation and npm package, read on 1 January 2027; details from the GitHub files were read on 25 December 2026.",
     metaDescription: "Tiledesk pairs a visual AI agent builder with human handover on web and WhatsApp. The maker says on-premises setups can use Llama or Mistral models.",
     twitterDescription: "Tiledesk review: AI agents and human staff in one system, cloud or self-hosted, with open models according to the maker.",
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk is an open-source AI agent and live chat platform that you can host yourself with Docker."
+            text: "Tiledesk is an AI agent and live chat platform that you can use in the cloud or host yourself."
           },
           {
             type: "plain-terms",
@@ -137,7 +137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Maintenance: server package 3.9.1 published on npm on 28 December 2026.",
           "Licences: the server package 3.9.1 declares AGPL-3.0 in package.json but ships an MIT LICENSE file, so confirm which applies. Deployment files, dashboard and Design Studio carried MIT licences when read on 25 December 2026.",
-          "Cost: self-hosting the open code is free of licence fees; the cloud Pro plan is €149 per month, or €124 per month billed yearly.",
+          "Cost: the server package on npm can be downloaded without a fee; the cloud Pro plan is €149 per month, or €124 per month billed yearly.",
           "Maker: Tiledesk S.r.l., Soleto (Lecce), Italy."
         ],
         callouts: [
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Get It",
         content: [
-          "**Use the cloud, or self-host with Docker or Helm; self-hosting needs a terminal.**"
+          "**Use the cloud, or self-host in a terminal with Docker or Helm once Tiledesk gives you the files.**"
         ],
         columns: [
           "Option",
@@ -310,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Can I offer Tiledesk to my own clients under my brand?",
-            a: "Tiledesk sells a white-label option. If you run the open code instead, have someone qualified confirm the server licence and its duties; this is not legal advice."
+            a: "Tiledesk sells a white-label option. If you run the server package yourself instead, have someone qualified confirm the server licence and its duties; this is not legal advice."
           },
           {
             q: "Do I need Kubernetes?",
@@ -347,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      headline: "Tiledesk Review: Self-Host AI Chat With Human Handover",
+      headline: "Tiledesk Review: AI Chat Agents With Human Handover",
       description: "Tiledesk pairs a visual AI agent builder with human handover on web and WhatsApp. The maker says on-premises setups can use Llama or Mistral models.",
       url: "https://www.promptquorum.com/power-local-llm/tiledesk-review",
       inLanguage: "en",
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk ist eine Open-Source-Plattform für KI-Agenten und Live-Chat, die Sie per Docker selbst hosten können."
+            text: "Tiledesk ist eine Plattform für KI-Agenten und Live-Chat, die Sie in der Cloud nutzen oder selbst hosten können."
           },
           {
             type: "plain-terms",
@@ -532,7 +532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Pflege: Server-Paket 3.9.1 am 28. Dezember 2026 auf npm veröffentlicht.",
           "Lizenzen: Das Server-Paket 3.9.1 nennt in package.json AGPL-3.0, liefert aber eine MIT-LICENSE-Datei mit; klären Sie, was gilt. Deployment-Dateien, Dashboard und Design Studio standen beim Lesen am 25. Dezember 2026 unter MIT.",
-          "Kosten: Selbsthosting des offenen Codes ohne Lizenzgebühr; Cloud-Tarif Pro 149 € pro Monat, bei jährlicher Zahlung 124 € pro Monat.",
+          "Kosten: Das Server-Paket auf npm ist ohne Gebühr herunterladbar; Cloud-Tarif Pro 149 € pro Monat, bei jährlicher Zahlung 124 € pro Monat.",
           "Anbieter: Tiledesk S.r.l., Soleto (Lecce), Italien."
         ],
         callouts: [
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Bezug und Installation",
         content: [
-          "**Cloud nutzen oder selbst mit Docker oder Helm hosten; fürs Selbsthosting brauchen Sie ein Terminal.**"
+          "**Cloud nutzen oder selbst im Terminal mit Docker oder Helm hosten, sobald Sie die Dateien von Tiledesk haben.**"
         ],
         columns: [
           "Option",
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Kann ich Tiledesk unter eigener Marke an Kunden anbieten?",
-            a: "Tiledesk verkauft eine White-Label-Option. Wenn Sie stattdessen den offenen Code betreiben, lassen Sie Lizenz und Pflichten des Servers fachkundig prüfen; dies ist keine Rechtsberatung."
+            a: "Tiledesk verkauft eine White-Label-Option. Wenn Sie stattdessen das Server-Paket selbst betreiben, lassen Sie Lizenz und Pflichten des Servers fachkundig prüfen; dies ist keine Rechtsberatung."
           },
           {
             q: "Brauche ich Kubernetes?",
@@ -849,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk es una plataforma de código abierto de agentes de IA y chat en vivo que puedes alojar con Docker."
+            text: "Tiledesk es una plataforma de agentes de IA y chat en vivo que puedes usar en la nube o alojar tú mismo."
           },
           {
             type: "plain-terms",
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Mantenimiento: paquete del servidor 3.9.1 publicado en npm el 28 de diciembre de 2026.",
           "Licencias: el paquete del servidor 3.9.1 declara AGPL-3.0 en package.json pero incluye un archivo LICENSE MIT; confirma cuál se aplica. Los archivos de despliegue, el panel y Design Studio tenían licencia MIT al leerlos el 25 de diciembre de 2026.",
-          "Coste: alojar el código abierto no tiene cuota de licencia; el plan en la nube Pro cuesta 149 € al mes, o 124 € al mes con pago anual.",
+          "Coste: el paquete de servidor en npm se descarga sin pago; el plan en la nube Pro cuesta 149 € al mes, o 124 € al mes con pago anual.",
           "Empresa: Tiledesk S.r.l., Soleto (Lecce), Italia."
         ],
         callouts: [
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Cómo conseguirlo",
         content: [
-          "**Usa la nube o aloja con Docker o Helm; para autoalojar necesitas una terminal.**"
+          "**Usa la nube o aloja desde la terminal con Docker o Helm cuando Tiledesk te dé los archivos.**"
         ],
         columns: [
           "Opción",
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Puedo ofrecer Tiledesk a mis clientes con mi marca?",
-            a: "Tiledesk vende una opción de marca blanca. Si prefieres el código abierto, consulta con un profesional la licencia del servidor y sus obligaciones; esto no es asesoramiento legal."
+            a: "Tiledesk vende una opción de marca blanca. Si prefieres ejecutar tú el paquete de servidor, consulta con un profesional la licencia del servidor y sus obligaciones; esto no es asesoramiento legal."
           },
           {
             q: "¿Necesito Kubernetes?",
@@ -1176,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk est une plateforme open source d'agents IA et de chat en direct que vous pouvez héberger avec Docker."
+            text: "Tiledesk est une plateforme d'agents IA et de chat en direct, utilisable dans le cloud ou auto-hébergée."
           },
           {
             type: "plain-terms",
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Maintenance : paquet serveur 3.9.1 publié sur npm le 28 décembre 2026.",
           "Licences : le paquet serveur 3.9.1 déclare AGPL-3.0 dans package.json mais fournit un fichier LICENSE MIT ; vérifiez laquelle s'applique. Les fichiers de déploiement, le tableau de bord et Design Studio étaient sous licence MIT à la lecture du 25 décembre 2026.",
-          "Coût : auto-héberger le code ouvert sans frais de licence ; l'offre cloud Pro coûte 149 € par mois, ou 124 € par mois en paiement annuel.",
+          "Coût : le paquet serveur sur npm se télécharge gratuitement ; l'offre cloud Pro coûte 149 € par mois, ou 124 € par mois en paiement annuel.",
           "Éditeur : Tiledesk S.r.l., Soleto (Lecce), Italie."
         ],
         callouts: [
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Se le procurer",
         content: [
-          "**Utilisez le cloud ou hébergez avec Docker ou Helm ; l'auto-hébergement exige un terminal.**"
+          "**Utilisez le cloud ou hébergez dans un terminal avec Docker ou Helm, une fois les fichiers obtenus auprès de Tiledesk.**"
         ],
         columns: [
           "Option",
@@ -1359,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Puis-je proposer Tiledesk à mes clients sous ma marque ?",
-            a: "Tiledesk vend une option en marque blanche. Si vous exploitez plutôt le code ouvert, faites vérifier la licence du serveur et ses obligations par un professionnel ; ceci n'est pas un conseil juridique."
+            a: "Tiledesk vend une option en marque blanche. Si vous exploitez plutôt vous-même le paquet serveur, faites vérifier la licence du serveur et ses obligations par un professionnel ; ceci n'est pas un conseil juridique."
           },
           {
             q: "Faut-il Kubernetes ?",
@@ -1503,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "TiledeskはDockerで自前運用できる、AIエージェントとライブチャットのオープンソース基盤です。"
+            text: "TiledeskはAIエージェントとライブチャットの基盤で、クラウドでも自前運用でも使えます。"
           },
           {
             type: "plain-terms",
@@ -1513,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "保守状況：サーバーパッケージ3.9.1が2026年12月28日にnpmで公開されました。",
           "ライセンス：サーバーパッケージ3.9.1はpackage.jsonでAGPL-3.0を宣言していますが、LICENSEファイルはMITです。どちらが適用されるか確認してください。デプロイ用ファイル、ダッシュボード、Design Studioは2026年12月25日の確認時点でMITでした。",
-          "費用：公開コードの自前運用にライセンス料はありません。クラウドのProは月149ユーロ、年払いなら月124ユーロです。",
+          "費用：npmのサーバーパッケージは無料でダウンロードできます。クラウドのProは月149ユーロ、年払いなら月124ユーロです。",
           "提供元：Tiledesk S.r.l.（イタリア、レッチェ県ソレート）。",
           "日本向けの補足：ダッシュボードの連携一覧にはWhatsApp、Messenger、Telegram、SMSなどがありますが、LINEは見当たりませんでした。"
         ],
@@ -1549,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "入手方法",
         content: [
-          "**クラウドを使うか、DockerまたはHelmで自社運用します。自社運用にはターミナル操作が必要です。**"
+          "**クラウドを使うか、Tiledeskからファイルを入手してからターミナルでDockerまたはHelmにより自社運用します。**"
         ],
         columns: [
           "方法",
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "自社ブランドで顧客に提供できますか？",
-            a: "Tiledeskはホワイトラベルを販売しています。公開コードを使う場合は、サーバーのライセンスと義務を専門家に確認してください。本記事は法的助言ではありません。"
+            a: "Tiledeskはホワイトラベルを販売しています。サーバーパッケージを自分で運用する場合は、サーバーのライセンスと義務を専門家に確認してください。本記事は法的助言ではありません。"
           },
           {
             q: "Kubernetesは必須ですか？",
@@ -1831,7 +1831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "O Tiledesk é uma plataforma open source de agentes de IA e chat ao vivo que você pode hospedar com Docker."
+            text: "O Tiledesk é uma plataforma de agentes de IA e chat ao vivo que você pode usar na nuvem ou hospedar."
           },
           {
             type: "plain-terms",
@@ -1841,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Manutenção: pacote do servidor 3.9.1 publicado no npm em 28 de dezembro de 2026.",
           "Licenças: o pacote do servidor 3.9.1 declara AGPL-3.0 no package.json, mas traz um arquivo LICENSE MIT; confirme qual vale. Arquivos de implantação, painel e Design Studio tinham licença MIT na leitura de 25 de dezembro de 2026.",
-          "Custo: hospedar o código aberto não tem taxa de licença; o plano em nuvem Pro custa 149 € por mês, ou 124 € por mês no pagamento anual.",
+          "Custo: o pacote do servidor no npm pode ser baixado sem pagar; o plano em nuvem Pro custa 149 € por mês, ou 124 € por mês no pagamento anual.",
           "Empresa: Tiledesk S.r.l., Soleto (Lecce), Itália."
         ],
         callouts: [
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "Como obter",
         content: [
-          "**Use a nuvem ou hospede com Docker ou Helm; a auto-hospedagem exige terminal.**"
+          "**Use a nuvem ou hospede pelo terminal com Docker ou Helm depois de obter os arquivos com a Tiledesk.**"
         ],
         columns: [
           "Opção",
@@ -2014,7 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Posso oferecer o Tiledesk a clientes com minha marca?",
-            a: "A Tiledesk vende uma opção white label. Se usar o código aberto, peça a um profissional que avalie a licença do servidor e suas obrigações; isto não é aconselhamento jurídico."
+            a: "A Tiledesk vende uma opção white label. Se rodar você mesmo o pacote do servidor, peça a um profissional que avalie a licença do servidor e suas obrigações; isto não é aconselhamento jurídico."
           },
           {
             q: "Preciso de Kubernetes?",
@@ -2158,7 +2158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk منصة مفتوحة المصدر لوكلاء الذكاء الاصطناعي والدردشة المباشرة يمكنك استضافتها عبر Docker."
+            text: "Tiledesk منصة لوكلاء الذكاء الاصطناعي والدردشة المباشرة يمكنك استخدامها سحابيًا أو استضافتها بنفسك."
           },
           {
             type: "plain-terms",
@@ -2168,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "الصيانة: نُشرت حزمة الخادم 3.9.1 على npm في 28 ديسمبر 2026.",
           "التراخيص: تعلن حزمة الخادم 3.9.1 ترخيص AGPL-3.0 في package.json لكنها تتضمن ملف LICENSE بترخيص MIT، فتأكد من الساري. وكانت ملفات النشر ولوحة التحكم وDesign Studio بترخيص MIT عند قراءتها في 25 ديسمبر 2026.",
-          "التكلفة: لا رسوم ترخيص لاستضافة الشيفرة المفتوحة، وخطة Pro السحابية بسعر 149 يورو شهريًا، أو 124 يورو شهريًا عند الدفع سنويًا.",
+          "التكلفة: يمكن تنزيل حزمة الخادم من npm دون رسوم، وخطة Pro السحابية بسعر 149 يورو شهريًا، أو 124 يورو شهريًا عند الدفع سنويًا.",
           "الشركة: Tiledesk S.r.l. في سوليتو (ليتشي)، إيطاليا."
         ],
         callouts: [
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "طريقة الحصول عليه",
         content: [
-          "**استخدم السحابة أو استضفه عبر Docker أو Helm؛ تتطلب الاستضافة الذاتية سطر الأوامر.**"
+          "**استخدم السحابة، أو استضفه بنفسك عبر Docker أو Helm من سطر الأوامر بعد الحصول على الملفات من Tiledesk.**"
         ],
         columns: [
           "الخيار",
@@ -2341,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل يمكنني تقديمه لعملائي بعلامتي التجارية؟",
-            a: "تبيع Tiledesk خيار العلامة البيضاء. وإن استخدمت الشيفرة المفتوحة فاستشر مختصًا في ترخيص الخادم والتزاماته، فهذه ليست استشارة قانونية."
+            a: "تبيع Tiledesk خيار العلامة البيضاء. وإن شغّلت حزمة الخادم بنفسك فاستشر مختصًا في ترخيص الخادم والتزاماته، فهذه ليست استشارة قانونية."
           },
           {
             q: "هل أحتاج إلى Kubernetes؟",
@@ -2485,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk 是可以用 Docker 自托管的开源 AI 智能体与在线客服平台。"
+            text: "Tiledesk 是 AI 智能体与在线客服平台，可用云服务，也可自行托管。"
           },
           {
             type: "plain-terms",
@@ -2495,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "维护情况：服务器包 3.9.1 于 2026年12月28日发布到 npm。",
           "许可证：服务器包 3.9.1 在 package.json 中声明 AGPL-3.0，但附带 MIT 的 LICENSE 文件，请确认适用哪一个。部署文件、控制台和 Design Studio 在 2026年12月25日查阅时为 MIT。",
-          "费用：自托管开源代码无许可费；云端 Pro 套餐每月 149 欧元，按年支付为每月 124 欧元。",
+          "费用：npm 上的服务器包可免费下载；云端 Pro 套餐每月 149 欧元，按年支付为每月 124 欧元。",
           "开发方：Tiledesk S.r.l.，位于意大利莱切省索莱托。"
         ],
         callouts: [
@@ -2530,7 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "获取方式",
         content: [
-          "**可使用云服务，或用 Docker、Helm 自行托管；自托管需要使用终端。**"
+          "**可使用云服务；或向 Tiledesk 取得文件后，在终端用 Docker、Helm 自行托管。**"
         ],
         columns: [
           "方式",
@@ -2668,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "可以用自己的品牌把它提供给客户吗？",
-            a: "Tiledesk 出售白标方案。若直接使用开源代码，请让专业人士核查服务器的许可证及相应义务；本文不构成法律意见。"
+            a: "Tiledesk 出售白标方案。若自行运行服务器包，请让专业人士核查服务器的许可证及相应义务；本文不构成法律意见。"
           },
           {
             q: "必须用 Kubernetes 吗？",
@@ -2812,7 +2812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: "one-sentence",
-            text: "Tiledesk는 Docker로 직접 호스팅할 수 있는 오픈 소스 AI 에이전트·라이브 채팅 플랫폼입니다."
+            text: "Tiledesk는 클라우드로 쓰거나 직접 호스팅할 수 있는 AI 에이전트·라이브 채팅 플랫폼입니다."
           },
           {
             type: "plain-terms",
@@ -2822,7 +2822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "유지보수: 서버 패키지 3.9.1이 2026년 12월 28일 npm에 게시되었습니다.",
           "라이선스: 서버 패키지 3.9.1은 package.json에 AGPL-3.0을 선언하지만 LICENSE 파일은 MIT이므로 어느 것이 적용되는지 확인해야 합니다. 배포 파일, 대시보드, Design Studio는 2026년 12월 25일 확인 시 MIT였습니다.",
-          "비용: 공개 코드를 직접 호스팅하면 라이선스 비용이 없으며, 클라우드 Pro는 월 149유로, 연간 결제 시 월 124유로입니다.",
+          "비용: npm의 서버 패키지는 무료로 내려받을 수 있으며, 클라우드 Pro는 월 149유로, 연간 결제 시 월 124유로입니다.",
           "개발사: Tiledesk S.r.l., 이탈리아 레체 주 솔레토.",
           "한국 사용자 참고: 대시보드 연동 목록에는 WhatsApp, Messenger, Telegram, SMS 등이 있으며 카카오톡은 찾지 못했습니다."
         ],
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "get-it",
         title: "설치 방법",
         content: [
-          "**클라우드를 쓰거나 Docker 또는 Helm으로 직접 호스팅합니다. 자체 호스팅에는 터미널이 필요합니다.**"
+          "**클라우드를 쓰거나, Tiledesk에서 파일을 받은 뒤 터미널에서 Docker 또는 Helm으로 직접 호스팅합니다.**"
         ],
         columns: [
           "방식",
@@ -2996,7 +2996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "내 브랜드로 고객에게 제공할 수 있습니까?",
-            a: "Tiledesk는 화이트 라벨 옵션을 판매합니다. 공개 코드를 직접 쓴다면 서버의 라이선스와 의무를 전문가에게 확인받으십시오. 이 글은 법률 자문이 아닙니다."
+            a: "Tiledesk는 화이트 라벨 옵션을 판매합니다. 서버 패키지를 직접 운영한다면 서버의 라이선스와 의무를 전문가에게 확인받으십시오. 이 글은 법률 자문이 아닙니다."
           },
           {
             q: "Kubernetes가 필요합니까?",
