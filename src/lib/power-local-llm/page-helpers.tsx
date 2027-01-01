@@ -1184,6 +1184,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'local-studio-review',
       'inferpal-review',
       'dodaios-review',
       'draggy-review',

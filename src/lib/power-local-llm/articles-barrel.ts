@@ -1497,6 +1497,7 @@ import { article as a_why_local_llm_refuses_harmless_requests } from './articles
 import { article as a_huiyi_review } from './articles/huiyi-review'
 import { article as a_resume_matcher_review } from './articles/resume-matcher-review'
 import { article as a_ostt_review } from './articles/ostt-review'
+import { article as a_local_studio_review } from './articles/local-studio-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3031,6 +3032,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'huiyi-review': a_huiyi_review,
   'resume-matcher-review': a_resume_matcher_review,
   'ostt-review': a_ostt_review,
+  'local-studio-review': a_local_studio_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

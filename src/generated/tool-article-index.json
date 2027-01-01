@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 115,
+    "totalCount": 116,
     "capped": true
   },
   "MaxKB": {
@@ -18671,6 +18671,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-studio-review",
+        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
+        "url": "/power-local-llm/local-studio-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -18702,7 +18710,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Paperclip": {
@@ -38231,6 +38239,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-studio-review",
+        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
+        "url": "/power-local-llm/local-studio-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "magnitude-review",
         "title": "Magnitude LLM Review: Run Models Bigger Than Your GPU",
         "url": "/power-local-llm/magnitude-review",
@@ -38238,7 +38254,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "AionUi": {
@@ -42674,7 +42690,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 216,
+    "totalCount": 217,
     "capped": true
   },
   "DeerFlow": {
@@ -46435,6 +46451,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-studio-review",
+        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
+        "url": "/power-local-llm/local-studio-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -46480,17 +46504,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cedesk-review",
-        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
-        "url": "/power-local-llm/cedesk-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 396,
+    "totalCount": 397,
     "capped": true
   },
   "AutoRAG": {
@@ -51203,6 +51219,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-studio-review",
+        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
+        "url": "/power-local-llm/local-studio-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -51256,17 +51280,9 @@
         "url": "/power-local-llm/inboxly-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
-        "url": "/power-local-llm/refto-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1080,
+    "totalCount": 1081,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55580,6 +55596,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Local Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-studio-review",
+        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
+        "url": "/power-local-llm/local-studio-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
     "totalCount": 2,

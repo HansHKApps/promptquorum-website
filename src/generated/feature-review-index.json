@@ -6193,5 +6193,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "ostt-review",
     "url": "/power-local-llm/ostt-review"
+  },
+  "local-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-studio-review",
+    "url": "/power-local-llm/local-studio-review"
   }
 }
