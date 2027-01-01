@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-en.webp",
-    "title": "Terax Review: Terminal-First AI Workspace with Local Model Support",
-    "seoTitle": "Terax Review: AI Terminal Workspace for Local Models",
-    "intro": "Terax is a free, open-source desktop app that combines a terminal, code editor, file explorer, Git tools and an AI side panel. The panel can use your own API keys or local models served by LM Studio, MLX or Ollama. This review covers installation, the AI setup, what the developer says about privacy and what to compare.",
-    "metaDescription": "Terax is an Apache-2.0 desktop terminal with an editor and AI agent panel. It works with your own API keys or local models via LM Studio, MLX or Ollama.",
-    "twitterDescription": "Terax review: open-source terminal workspace with an AI panel that can use local models. Sources checked, not hands-on tested.",
+    "title": "Terax Review: Run Claude Code and Codex in One Terminal",
+    "seoTitle": "Terax Review: Run Claude Code and Codex in One Terminal",
+    "intro": "Terax is a free, open-source desktop terminal for working with several coding agents at once. Claude Code and Codex run in it as they are, and a built-in assistant can use your own API keys or local models served by LM Studio, MLX or Ollama.",
+    "metaDescription": "Terax review: a free Apache-2.0 terminal where Claude Code and Codex hand each other work, with code review, editor and local models for its assistant.",
+    "twitterDescription": "Terax review: an open-source terminal for running several coding agents at once, with review beside the terminal.",
     "audience": "Developers who want a free, lightweight terminal with an optional AI agent panel and the choice of local models or their own API keys.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax is a terminal-first desktop workspace with an AI agent panel that can run against local models.** It installs from a desktop package, and the AI features are optional. This review is based on the website, documentation and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**In Terax, Claude Code and Codex can start each other as real sessions, hand over work and report back, according to the [README](https://github.com/crynta/terax-ai).** Their changes are reviewed right beside the terminal. The app is free under Apache-2.0 for macOS, Windows and Linux.",
     "quickAnswerTop": {
       "en": {
-        "question": "Can Terax use local models?",
-        "answer": "Yes, according to the developer: the AI panel can point at an LM Studio, MLX or Ollama endpoint, or at cloud providers with your own key.",
+        "question": "What makes Terax worth trying?",
+        "answer": "One window for several coding agents: Claude Code and Codex can hand each other work, and you review each change next to the terminal. Its own assistant can run on LM Studio, MLX or Ollama.",
         "bullets": [
-          "Apache-2.0 and free, with no account.",
+          "Apache-2.0, free, no account and no telemetry, per the developer.",
           "Installers for macOS, Windows and Linux.",
-          "Terax also works as a plain terminal if you skip the AI panel."
+          "Any command line agent runs in it; Claude Code and Codex are fully tracked."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -65,8 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "How to Set Up Terax",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AI and Local Models",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -101,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax is an open-source desktop app that puts a terminal, code editor, Git tools, web preview and AI agent panel in one window."
+            "text": "Terax is an open-source desktop terminal for running coding agents, reviewing their changes and editing code in one window."
           },
           {
             "type": "plain-terms",
@@ -109,18 +125,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "The AI panel offers plans, sub-agents, file edits shown as diffs, and shell commands that need your approval.",
-          "Local models connect through LM Studio, MLX or Ollama; cloud models need your own API key.",
+          "Claude Code and Codex can start each other and hand over work on macOS and Linux.",
+          "Ask Terax, the built-in assistant, uses your own key or a local model via LM Studio, MLX or Ollama.",
           "The developer states there is no account and no telemetry; see Privacy and Limits.",
-          "Version 0.9.0 was released on 16 October 2026; the last repository commit was on 21 December 2026.",
-          "The app is about 7 MB on disk and is built with Tauri and Rust, according to the README."
+          "Version 1.0.2 was released on 29 December 2026; the last repository commit was on 30 December 2026.",
+          "The app is about 25 MB on disk and is built with Tauri and Rust, according to the README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Terax. This review rests on the project’s own documentation, repository and releases."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get Terax",
         "content": [
-          "**Download the installer for your system from the GitHub Releases page, run it, then open Settings > AI to connect a provider.** Terax checks GitHub for signed updates; the developer says this can be switched off."
+          "**Download the installer for your system from the GitHub Releases page and run it; the terminal works without sign-in.** Connect a provider later under Settings > Models and keys."
         ],
         "columns": [
           "Item",
@@ -137,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Releases",
-            "Link": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "Link": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "Item": "Documentation",
@@ -148,7 +170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "Release 0.9.0 lists a macOS DMG (Apple silicon and Intel), a Windows setup and MSI, and Linux AppImage, DEB and RPM files; the README also names an Arch (AUR) package and a Nix flake. The website footer labels the app a preview and still shows version 0.8.6."
+        "note": "Release 1.0.2 lists DMG files for Apple silicon and Intel Macs, a Windows setup and MSI, and Linux AppImage, DEB and RPM files for x86_64 and arm64. The documentation also names an Arch (AUR) package and a Nix flake."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -160,11 +182,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "Attribute": "Last updated",
-            "Terax": "21 December 2026"
+            "Terax": "30 December 2026"
           },
           {
             "Attribute": "License",
@@ -184,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Price",
-            "Terax": "Free; the About page says there is no paid product"
+            "Terax": "Free and open source (Apache-2.0)"
           },
           {
             "Attribute": "Company",
@@ -196,17 +218,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "What Terax Does",
         "content": [
-          "**Terax packs the tools of a small development environment into one window of about 7 MB.** The README lists a terminal with split panels, a CodeMirror 6 editor, a file explorer, source control with a commit graph and a web preview for local dev servers.",
-          "The developer calls it not a full IDE: there is no debugger interface and no refactoring tools. The About page says it can be used as a plain terminal with the AI side ignored.",
-          "It is mostly built by one person, who goes by crynta on GitHub, according to the About page."
+          "**Terax keeps a terminal, editor, file explorer, Git tools and web preview around your coding agents.** All Claude Code and Codex sessions appear in one list by project, with search.",
+          "Changes can be reviewed per turn, uncommitted or on the whole branch; you can comment on a line, send it to the agent or go back to before a turn.",
+          "The Git panel handles branches, worktrees and pull requests through your own `gh` sign-in."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Terax",
+        "content": [
+          "**These steps follow the official documentation.**"
+        ],
+        "numberedItems": [
+          "Download the file for your system and install it; on macOS drag Terax to Applications.",
+          "Start Terax; it opens a terminal with your login shell, or PowerShell on Windows.",
+          "Open Settings > Agents and set up Claude Code or Codex; the screen shows every line it will change.",
+          "For the assistant, open Settings > Models and keys and add a provider.",
+          "For a local model, enter the server address and model ID, for example Ollama at `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**macOS:** 13 or later, Apple silicon or Intel.",
+          "**Windows:** x64; the installer downloads WebView2 if it is missing.",
+          "**Linux:** x86_64 or arm64; the AppImage needs FUSE.",
+          "**Local models:** memory needs depend on the model your LM Studio, MLX or Ollama server runs."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "AI Panel and Local Models",
         "content": [
-          "**The AI panel can run against your own keys or against local models, according to the README.** In Settings > AI you pick a provider and paste a key, or point Terax at a local endpoint.",
-          "The README and docs name LM Studio, MLX and Ollama for local inference, while the privacy policy and About page mention only LM Studio, so check the docs for the backend you plan to use."
+          "**The built-in assistant, Ask Terax, runs on your own keys or on local models.** You add a provider under Settings > Models and keys. Claude Code and Codex use their own sign-in instead.",
+          "For local inference the documentation lists LM Studio (`http://localhost:1234/v1`), MLX (`http://127.0.0.1:8080/v1`) and Ollama (`http://localhost:11434/v1`), plus any OpenAI-compatible server."
         ],
         "columns": [
           "Area",
@@ -215,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Area": "Cloud providers",
-            "What the README lists": "OpenAI, Anthropic, Google, Groq, xAI, OpenRouter and others"
+            "What the README lists": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "Area": "Local models",
@@ -231,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Area": "Terminal agents",
-            "What the README lists": "Can start Claude Code and send it follow-up work"
+            "What the README lists": "Claude Code and Codex start each other and report back"
           },
           {
             "Area": "Memory",
@@ -239,19 +285,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Hand over a task.** Ask one agent to start the other, then open that session and take over if needed.",
+          "**Review before you keep.** See what changed since you last looked and undo a piece.",
+          "**Ask about your project.** Press Cmd+I (Ctrl+Shift+I on Windows and Linux) to open Ask Terax."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting agent handover on Windows.** On native Windows agents cannot start each other yet.",
+          "**AppImage will not start.** Install FUSE or run it with `--appimage-extract-and-run`.",
+          "**Rendering glitches on Wayland.** The docs suggest `WEBKIT_DISABLE_DMABUF_RENDERER=1` or the DEB or RPM package."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The developer says Terax has no account, no analytics and no backend, and that network requests happen only when you trigger them.** PromptQuorum did not inspect the traffic."
+          "**The developer says Terax has no account and no telemetry; what leaves your computer depends on the features you use.**"
         ],
         "items": [
-          "The privacy policy says AI requests go directly to the provider you configured and are not proxied; that provider receives your prompt.",
-          "The policy advises using a local model through LM Studio if retention matters, because then nothing leaves your machine.",
-          "Update checks contact GitHub Releases; the policy says they can be disabled in the settings.",
-          "API keys are stored in the operating system keychain, according to the README and the policy.",
-          "The security page says file writes and shell commands from the agent need your approval, and that local model endpoints are trusted at the network level, so point Terax only at servers you control.",
-          "Terax runs commands with your permissions, and the terms put responsibility for what you run and send to providers on you."
+          "Ask Terax, code completion and voice input send requests straight to the provider you chose; with a local model, the developer says, nothing leaves your computer for the assistant.",
+          "Claude Code, Codex and other agents talk to their own services under their own terms.",
+          "By itself Terax contacts GitHub: an update check at start, which the [data page](https://terax.app/docs/reference/data) says cannot be turned off, and repository lookups if you use `gh`.",
+          "API keys are kept in the system keychain on macOS and Windows and in a file only your user can read on Linux.",
+          "Ask Terax needs approval before it changes files or runs commands; an approved command is not sandboxed.",
+          "Terax replaces text that looks like a key or token before sending terminal output, but the developer says pattern matching can miss things."
         ]
       },
       "vsAlternatives": {
@@ -269,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Tool": "Terax",
-            "Pick it when": "You want a terminal, editor and AI agent panel in one small app, with local model support",
+            "Pick it when": "You want several coding agents, review and an editor in one app, with local models for the assistant",
             "Price": "Free; paid cloud keys are your own"
           },
           {
@@ -295,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Is Terax free?",
-            "a": "Yes. The About page says it is not a paid product and the code is Apache-2.0. Any cloud provider you connect with your own key bills you separately."
+            "a": "Yes. The website and README call it free and open source under Apache-2.0. Any cloud provider you connect bills you separately."
           },
           {
             "q": "Does it work without the AI panel?",
@@ -303,11 +367,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which Linux packages exist?",
-            "a": "Release 0.9.0 lists AppImage, DEB and RPM files. The README also names the Arch package terax-bin and a Nix flake, and says the AppImage needs FUSE."
+            "a": "Release 1.0.2 lists AppImage, DEB and RPM files for x86_64 and arm64. The docs also name the Arch package terax-bin and a Nix flake, and say the AppImage needs FUSE."
           },
           {
             "q": "Can it run fully offline?",
-            "a": "The policy points to a local model through LM Studio for keeping prompts on your machine. Update checks need a network connection unless you disable them."
+            "a": "The assistant can run on a local model. The update check at start still contacts GitHub, and cloud agents need a connection."
           }
         ]
       },
@@ -315,8 +379,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "Terax suits developers who want a small, free terminal workspace with an optional AI panel and the choice of local models.",
-          "The reservations: it is mostly one person's project, the website still shows older version numbers than GitHub, local models need a separate server such as LM Studio or Ollama, and PromptQuorum has not tested it."
+          "Terax suits developers who run Claude Code or Codex and want to hand work between them and check every change in one place.",
+          "Keep in mind: agent handover does not work on native Windows yet, local models need a separate server such as LM Studio or Ollama, and version 1.0 is recent."
         ]
       },
       "sources": {
@@ -326,9 +390,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README, license and install options.",
           "[Terax website](https://terax.app/) — product overview and downloads.",
           "[Documentation](https://terax.app/docs) — workspace, AI providers and settings.",
-          "[Privacy policy](https://terax.app/privacy) and [terms](https://terax.app/terms) — data flow and responsibilities.",
+          "[Privacy policy](https://terax.app/privacy) and [data page](https://terax.app/docs/reference/data) — data flow and storage.",
           "[Security page](https://terax.app/security) — approvals and trust notes.",
-          "[Release 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — version, date and assets."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — version, date and assets."
         ]
       },
       "relatedReading": {
@@ -340,9 +404,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/crynta/terax-ai",
+    "nugget": {
+      "angle": "Claude Code and Codex hand each other work",
+      "fact": "The README says Claude Code and Codex start each other as real sessions, hand over work and report back (not on native Windows yet).",
+      "sourceUrl": "https://github.com/crynta/terax-ai",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -350,11 +421,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-de.webp",
-    "title": "Terax Test: KI-Arbeitsplatz im Terminal mit Unterstützung für lokale Modelle",
-    "seoTitle": "Terax Test: KI-Terminal-Workspace für lokale Modelle",
-    "intro": "Terax ist eine kostenlose Open-Source-Desktop-App, die Terminal, Code-Editor, Dateimanager, Git-Werkzeuge und ein KI-Seitenpanel vereint. Das Panel nutzt eigene API-Schlüssel oder lokale Modelle über LM Studio, MLX oder Ollama. Dieser Test behandelt Installation, KI-Einrichtung, die Datenschutzangaben des Entwicklers und Vergleichsoptionen.",
-    "metaDescription": "Terax ist ein Apache-2.0-Desktop-Terminal mit Editor und KI-Agent-Panel. Es nutzt eigene API-Schlüssel oder lokale Modelle über LM Studio, MLX oder Ollama.",
-    "twitterDescription": "Terax im Test: Open-Source-Terminal mit KI-Panel, das lokale Modelle nutzen kann. Quellen geprüft, nicht praktisch getestet.",
+    "title": "Terax Review: Claude Code und Codex in einem Terminal",
+    "seoTitle": "Terax Review: Claude Code und Codex in einem Terminal",
+    "intro": "Terax ist ein kostenloses Open-Source-Terminal für den Desktop, um mit mehreren Coding-Agenten gleichzeitig zu arbeiten. Claude Code und Codex laufen darin unverändert, und ein eingebauter Assistent nutzt eigene API-Schlüssel oder lokale Modelle über LM Studio, MLX oder Ollama.",
+    "metaDescription": "Terax Review: kostenloses Apache-2.0-Terminal, in dem Claude Code und Codex sich Aufgaben übergeben, mit Review, Editor und lokalen Modellen.",
+    "twitterDescription": "Terax: Open-Source-Terminal für mehrere Coding-Agenten gleichzeitig, mit Review direkt daneben.",
     "audience": "Entwickler, die ein kostenloses, schlankes Terminal mit optionalem KI-Agent-Panel wollen und lokale Modelle oder eigene API-Schlüssel nutzen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -369,15 +440,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax ist ein Desktop-Arbeitsplatz mit Terminal im Mittelpunkt und einem KI-Agent-Panel, das mit lokalen Modellen arbeiten kann.** Es wird über ein Desktop-Paket installiert, die KI-Funktionen sind optional. Dieser Test beruht auf Website, Dokumentation und Repository, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**In Terax können Claude Code und Codex sich gegenseitig als echte Sitzungen starten, Arbeit übergeben und zurückmelden, so die [README](https://github.com/crynta/terax-ai).** Ihre Änderungen prüfen Sie direkt neben dem Terminal. Die App ist unter Apache-2.0 kostenlos für macOS, Windows und Linux.",
     "quickAnswerTop": {
       "de": {
-        "question": "Kann Terax lokale Modelle nutzen?",
-        "answer": "Ja, laut Entwickler: Das KI-Panel kann auf einen Endpunkt von LM Studio, MLX oder Ollama zeigen oder mit eigenem Schlüssel auf Cloud-Anbieter.",
+        "question": "Warum lohnt sich Terax?",
+        "answer": "Ein Fenster für mehrere Coding-Agenten: Claude Code und Codex übergeben sich Aufgaben, und Sie prüfen jede Änderung neben dem Terminal. Der eigene Assistent läuft auch mit LM Studio, MLX oder Ollama.",
         "bullets": [
-          "Apache-2.0 und kostenlos, ohne Konto.",
-          "Installer für macOS, Windows und Linux.",
-          "Terax funktioniert auch als reines Terminal, wenn Sie das KI-Panel auslassen."
+          "Apache-2.0, kostenlos, laut Entwickler ohne Konto und ohne Telemetrie.",
+          "Installationsdateien für macOS, Windows und Linux.",
+          "Jeder Kommandozeilen-Agent läuft darin; Claude Code und Codex werden vollständig verfolgt."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -400,8 +471,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Terax einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "KI und lokale Modelle",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -436,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax ist eine Open-Source-Desktop-App, die Terminal, Code-Editor, Git-Werkzeuge, Webvorschau und KI-Agent-Panel in einem Fenster vereint."
+            "text": "Terax ist ein Open-Source-Desktop-Terminal, um Coding-Agenten auszuführen, ihre Änderungen zu prüfen und Code in einem Fenster zu bearbeiten."
           },
           {
             "type": "plain-terms",
@@ -444,18 +531,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Das KI-Panel bietet Pläne, Sub-Agenten, Dateiänderungen als Diff und Shell-Befehle, die Ihre Freigabe brauchen.",
-          "Lokale Modelle werden über LM Studio, MLX oder Ollama angebunden; Cloud-Modelle brauchen Ihren eigenen API-Schlüssel.",
-          "Der Entwickler gibt an, es gebe kein Konto und keine Telemetrie; siehe Datenschutz und Grenzen.",
-          "Version 0.9.0 erschien am 16. Oktober 2026; der letzte Commit im Repository stammt vom 21. Dezember 2026.",
-          "Laut README belegt die App rund 7 MB und basiert auf Tauri und Rust."
+          "Claude Code und Codex können sich unter macOS und Linux gegenseitig starten und Arbeit übergeben.",
+          "Der eingebaute Assistent Ask Terax nutzt Ihren Schlüssel oder ein lokales Modell über LM Studio, MLX oder Ollama.",
+          "Laut Entwickler gibt es kein Konto und keine Telemetrie; siehe Datenschutz und Grenzen.",
+          "Version 1.0.2 erschien am 29. Dezember 2026; der letzte Commit im Repository ist vom 30. Dezember 2026.",
+          "Die App belegt laut README etwa 25 MB und basiert auf Tauri und Rust."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Terax nicht selbst ausprobiert. Diese Rezension stützt sich auf Dokumentation, Repository und Releases des Projekts."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Terax herunterladen",
         "content": [
-          "**Laden Sie den Installer für Ihr System von der GitHub-Releases-Seite, führen Sie ihn aus und öffnen Sie dann Einstellungen > KI, um einen Anbieter zu verbinden.** Terax prüft GitHub auf signierte Updates; laut Entwickler lässt sich das abschalten."
+          "**Laden Sie die Installationsdatei für Ihr System von GitHub Releases und starten Sie sie; das Terminal funktioniert ohne Anmeldung.** Einen Anbieter verbinden Sie später unter Settings > Models and keys."
         ],
         "columns": [
           "Angebot",
@@ -472,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Angebot": "Releases",
-            "Link": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "Link": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "Angebot": "Dokumentation",
@@ -483,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "Release 0.9.0 nennt ein macOS-DMG (Apple Silicon und Intel), ein Windows-Setup samt MSI sowie Linux-Dateien als AppImage, DEB und RPM; das README nennt zudem ein Arch-Paket (AUR) und ein Nix-Flake. Die Website-Fußzeile bezeichnet die App als Vorschau und zeigt noch Version 0.8.6."
+        "note": "Release 1.0.2 enthält DMG-Dateien für Macs mit Apple Silicon und Intel, Windows-Setup und MSI sowie AppImage, DEB und RPM für Linux (x86_64 und arm64). Die Dokumentation nennt außerdem ein Arch-Paket (AUR) und ein Nix-Flake."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -495,11 +588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "Merkmal": "Letztes Update",
-            "Terax": "21. Dezember 2026"
+            "Terax": "30. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -519,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Preis",
-            "Terax": "Kostenlos; laut Über-Seite gibt es kein Bezahlprodukt"
+            "Terax": "Kostenlos und quelloffen (Apache-2.0)"
           },
           {
             "Merkmal": "Firma",
@@ -531,17 +624,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "Was Terax macht",
         "content": [
-          "**Terax packt die Werkzeuge einer kleinen Entwicklungsumgebung in ein Fenster von rund 7 MB.** Das README nennt ein Terminal mit geteilten Bereichen, einen CodeMirror-6-Editor, einen Dateimanager, Versionskontrolle mit Commit-Graph und eine Webvorschau für lokale Entwicklungsserver.",
-          "Der Entwickler sagt, es sei keine vollständige IDE: Es gibt keine Debugger-Oberfläche und keine Refactoring-Werkzeuge. Laut Über-Seite lässt es sich als reines Terminal nutzen, während die KI-Seite ignoriert wird.",
-          "Laut Über-Seite wird es überwiegend von einer Person entwickelt, die auf GitHub als crynta auftritt."
+          "**Terax legt Terminal, Editor, Dateimanager, Git-Werkzeuge und Webvorschau um Ihre Coding-Agenten.** Alle Sitzungen von Claude Code und Codex erscheinen in einer durchsuchbaren Liste nach Projekt.",
+          "Änderungen lassen sich pro Runde, uncommitted oder für den ganzen Branch prüfen; Sie können eine Zeile kommentieren, an den Agenten senden oder vor eine Runde zurückgehen.",
+          "Das Git-Panel verwaltet Branches, Worktrees und Pull Requests über Ihre eigene `gh`-Anmeldung."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Terax einrichten",
+        "content": [
+          "**Die Schritte folgen der offiziellen Dokumentation.**"
+        ],
+        "numberedItems": [
+          "Laden Sie die Datei für Ihr System und installieren Sie sie; unter macOS ziehen Sie Terax in die Programme.",
+          "Starten Sie Terax; es öffnet ein Terminal mit Ihrer Login-Shell, unter Windows PowerShell.",
+          "Richten Sie unter Settings > Agents Claude Code oder Codex ein; der Bildschirm zeigt jede Zeile, die geändert wird.",
+          "Für den Assistenten öffnen Sie Settings > Models and keys und fügen einen Anbieter hinzu.",
+          "Für ein lokales Modell tragen Sie Serveradresse und Modell-ID ein, etwa Ollama unter `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**macOS:** ab Version 13, Apple Silicon oder Intel.",
+          "**Windows:** x64; das Setup lädt WebView2 nach, falls es fehlt.",
+          "**Linux:** x86_64 oder arm64; das AppImage braucht FUSE.",
+          "**Lokale Modelle:** Der Speicherbedarf hängt vom Modell auf Ihrem LM-Studio-, MLX- oder Ollama-Server ab."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "KI-Panel und lokale Modelle",
         "content": [
-          "**Das KI-Panel kann laut README mit eigenen Schlüsseln oder mit lokalen Modellen arbeiten.** Unter Einstellungen > KI wählen Sie einen Anbieter und fügen einen Schlüssel ein oder richten Terax auf einen lokalen Endpunkt.",
-          "README und Dokumentation nennen für lokale Inferenz LM Studio, MLX und Ollama, die Datenschutzerklärung und die Über-Seite dagegen nur LM Studio; prüfen Sie die Dokumentation für das Backend, das Sie verwenden wollen."
+          "**Der eingebaute Assistent Ask Terax läuft mit eigenen Schlüsseln oder lokalen Modellen.** Einen Anbieter fügen Sie unter Settings > Models and keys hinzu. Claude Code und Codex nutzen ihre eigene Anmeldung.",
+          "Für lokale Inferenz nennt die Dokumentation LM Studio (`http://localhost:1234/v1`), MLX (`http://127.0.0.1:8080/v1`) und Ollama (`http://localhost:11434/v1`) sowie jeden OpenAI-kompatiblen Server."
         ],
         "columns": [
           "Bereich",
@@ -550,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Bereich": "Cloud-Anbieter",
-            "Laut README": "OpenAI, Anthropic, Google, Groq, xAI, OpenRouter u. a."
+            "Laut README": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "Bereich": "Lokale Modelle",
@@ -566,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Bereich": "Terminal-Agenten",
-            "Laut README": "Kann Claude Code starten und Folgeaufgaben senden"
+            "Laut README": "Claude Code und Codex starten sich gegenseitig und berichten zurück"
           },
           {
             "Bereich": "Gedächtnis",
@@ -574,19 +691,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Aufgabe übergeben.** Lassen Sie einen Agenten den anderen starten, öffnen Sie diese Sitzung und übernehmen Sie bei Bedarf.",
+          "**Vor dem Behalten prüfen.** Sehen Sie, was sich seit dem letzten Blick geändert hat, und machen Sie Teile rückgängig.",
+          "**Zum Projekt fragen.** Cmd+I (Ctrl+Shift+I unter Windows und Linux) öffnet Ask Terax."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Übergabe unter Windows erwarten.** Unter nativem Windows können Agenten sich noch nicht gegenseitig starten.",
+          "**AppImage startet nicht.** Installieren Sie FUSE oder nutzen Sie `--appimage-extract-and-run`.",
+          "**Darstellungsfehler unter Wayland.** Die Dokumentation rät zu `WEBKIT_DISABLE_DMABUF_RENDERER=1` oder zum DEB- bzw. RPM-Paket."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Entwickler hat Terax kein Konto, keine Analyse und kein Backend; Netzwerkanfragen entstehen nur, wenn Sie sie auslösen.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Entwickler hat Terax kein Konto und keine Telemetrie; was Ihren Rechner verlässt, hängt von den genutzten Funktionen ab.**"
         ],
         "items": [
-          "Die Datenschutzerklärung sagt, KI-Anfragen gehen direkt an den konfigurierten Anbieter und werden nicht über einen Proxy geleitet; dieser Anbieter erhält Ihren Prompt.",
-          "Die Erklärung rät zu einem lokalen Modell über LM Studio, wenn die Speicherung eine Rolle spielt, weil dann nichts Ihren Rechner verlässt.",
-          "Update-Prüfungen kontaktieren GitHub Releases; laut Erklärung lassen sie sich in den Einstellungen abschalten.",
-          "API-Schlüssel liegen laut README und Erklärung im Schlüsselbund des Betriebssystems.",
-          "Laut Sicherheitsseite brauchen Dateischreibvorgänge und Shell-Befehle des Agenten Ihre Freigabe, und Endpunkte lokaler Modelle gelten auf Netzwerkebene als vertrauenswürdig; richten Sie Terax daher nur auf Server, die Sie kontrollieren.",
-          "Terax führt Befehle mit Ihren Rechten aus, und die Nutzungsbedingungen legen die Verantwortung für das, was Sie ausführen und an Anbieter senden, bei Ihnen."
+          "Ask Terax, Code-Vervollständigung und Spracheingabe senden direkt an den gewählten Anbieter; mit lokalem Modell verlässt laut Entwickler für den Assistenten nichts den Rechner.",
+          "Claude Code, Codex und andere Agenten sprechen mit ihren eigenen Diensten zu deren Bedingungen.",
+          "Von sich aus kontaktiert Terax GitHub: eine Update-Prüfung beim Start, die sich laut [Datenseite](https://terax.app/docs/reference/data) nicht abschalten lässt, und Repository-Abfragen, wenn Sie `gh` nutzen.",
+          "API-Schlüssel liegen unter macOS und Windows im Schlüsselbund des Systems, unter Linux in einer nur für Ihr Konto lesbaren Datei.",
+          "Ask Terax braucht Ihre Freigabe, bevor es Dateien ändert oder Befehle ausführt; ein freigegebener Befehl läuft nicht in einer Sandbox.",
+          "Text, der wie ein Schlüssel oder Token aussieht, ersetzt Terax vor dem Senden von Terminalausgaben, laut Entwickler kann die Mustererkennung aber etwas übersehen."
         ]
       },
       "vsAlternatives": {
@@ -604,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Werkzeug": "Terax",
-            "Sinnvoll, wenn": "Sie wollen Terminal, Editor und KI-Agent-Panel in einer kleinen App, mit Unterstützung für lokale Modelle",
+            "Sinnvoll, wenn": "Sie wollen mehrere Coding-Agenten, Review und Editor in einer App, mit lokalen Modellen für den Assistenten",
             "Preis": "Kostenlos; Cloud-Schlüssel zahlen Sie selbst"
           },
           {
@@ -630,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Ist Terax kostenlos?",
-            "a": "Ja. Laut Über-Seite ist es kein Bezahlprodukt, und der Code steht unter Apache-2.0. Cloud-Anbieter, die Sie mit eigenem Schlüssel anbinden, berechnen Ihnen separat."
+            "a": "Ja. Website und README nennen es kostenlos und quelloffen unter Apache-2.0. Ein verbundener Cloud-Anbieter rechnet separat ab."
           },
           {
             "q": "Funktioniert es ohne das KI-Panel?",
@@ -638,11 +773,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Linux-Pakete gibt es?",
-            "a": "Release 0.9.0 nennt AppImage-, DEB- und RPM-Dateien. Das README nennt außerdem das Arch-Paket terax-bin und ein Nix-Flake und sagt, das AppImage brauche FUSE."
+            "a": "Release 1.0.2 enthält AppImage, DEB und RPM für x86_64 und arm64. Die Dokumentation nennt auch das Arch-Paket terax-bin und ein Nix-Flake und sagt, dass das AppImage FUSE braucht."
           },
           {
             "q": "Läuft es komplett offline?",
-            "a": "Die Erklärung verweist auf ein lokales Modell über LM Studio, damit Prompts auf Ihrem Rechner bleiben. Update-Prüfungen brauchen eine Netzverbindung, sofern Sie sie nicht abschalten."
+            "a": "Der Assistent kann mit einem lokalen Modell laufen. Die Update-Prüfung beim Start kontaktiert dennoch GitHub, und Cloud-Agenten brauchen eine Verbindung."
           }
         ]
       },
@@ -650,8 +785,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "Terax passt zu Entwicklern, die einen kleinen, kostenlosen Terminal-Arbeitsplatz mit optionalem KI-Panel und der Wahl lokaler Modelle wollen.",
-          "Die Vorbehalte: Es ist überwiegend das Projekt einer Person, die Website zeigt noch ältere Versionsnummern als GitHub, lokale Modelle brauchen einen separaten Server wie LM Studio oder Ollama, und PromptQuorum hat es nicht getestet."
+          "Terax passt zu Entwicklern, die Claude Code oder Codex nutzen, Aufgaben zwischen beiden weitergeben und jede Änderung an einem Ort prüfen wollen.",
+          "Zu beachten: Die Übergabe zwischen Agenten geht unter nativem Windows noch nicht, lokale Modelle brauchen einen eigenen Server wie LM Studio oder Ollama, und Version 1.0 ist neu."
         ]
       },
       "sources": {
@@ -661,9 +796,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README, Lizenz und Installationsoptionen.",
           "[Terax-Website](https://terax.app/) — Produktüberblick und Downloads.",
           "[Dokumentation](https://terax.app/docs) — Arbeitsbereich, KI-Anbieter und Einstellungen.",
-          "[Datenschutzerklärung](https://terax.app/privacy) und [Nutzungsbedingungen](https://terax.app/terms) — Datenfluss und Verantwortlichkeiten.",
+          "[Datenschutzerklärung](https://terax.app/privacy) und [Datenseite](https://terax.app/docs/reference/data) — Datenfluss und Speicherorte.",
           "[Sicherheitsseite](https://terax.app/security) — Freigaben und Vertrauenshinweise.",
-          "[Release 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — Version, Datum und Dateien."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — Version, Datum und Dateien."
         ]
       },
       "relatedReading": {
@@ -677,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -685,11 +820,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-es.webp",
-    "title": "Reseña de Terax: espacio de trabajo con IA en la terminal y soporte de modelos locales",
-    "seoTitle": "Terax: terminal con IA para modelos locales, reseña",
-    "intro": "Terax es una app de escritorio gratuita y de código abierto que reúne terminal, editor de código, explorador de archivos, herramientas de Git y un panel lateral de IA. El panel puede usar tus propias claves de API o modelos locales servidos por LM Studio, MLX u Ollama. Esta reseña cubre la instalación, la configuración de IA, lo que dice el desarrollador sobre privacidad y con qué comparar.",
-    "metaDescription": "Terax es una terminal de escritorio Apache-2.0 con editor y panel de agente de IA. Usa tus claves de API o modelos locales con LM Studio, MLX u Ollama.",
-    "twitterDescription": "Reseña de Terax: terminal de código abierto con panel de IA que puede usar modelos locales. Fuentes revisadas, sin pruebas prácticas.",
+    "title": "Reseña de Terax: Claude Code y Codex en una sola terminal",
+    "seoTitle": "Reseña de Terax: Claude Code y Codex en una sola terminal",
+    "intro": "Terax es una terminal de escritorio gratuita y de código abierto para trabajar con varios agentes de código a la vez. Claude Code y Codex funcionan en ella tal cual, y un asistente integrado puede usar tus claves de API o modelos locales con LM Studio, MLX u Ollama.",
+    "metaDescription": "Reseña de Terax: terminal gratis Apache-2.0 donde Claude Code y Codex se pasan trabajo, con revisión de código, editor Git y modelos locales.",
+    "twitterDescription": "Terax: terminal de código abierto para usar varios agentes de código a la vez, con la revisión al lado.",
     "audience": "Desarrolladores que quieren una terminal gratuita y ligera con un panel de agente de IA opcional y la opción de usar modelos locales o sus propias claves de API.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -704,15 +839,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax es un espacio de trabajo de escritorio centrado en la terminal, con un panel de agente de IA que puede funcionar con modelos locales.** Se instala desde un paquete de escritorio y las funciones de IA son opcionales. Esta reseña se basa en el sitio web, la documentación y el repositorio, no en pruebas prácticas.",
+    "leadAnswerBlock": "**En Terax, Claude Code y Codex pueden iniciarse entre sí como sesiones reales, pasarse trabajo e informar, según el [README](https://github.com/crynta/terax-ai).** Sus cambios se revisan junto a la terminal. La app es gratis bajo Apache-2.0 para macOS, Windows y Linux.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Puede Terax usar modelos locales?",
-        "answer": "Sí, según el desarrollador: el panel de IA puede apuntar a un endpoint de LM Studio, MLX u Ollama, o a proveedores en la nube con tu propia clave.",
+        "question": "¿Por qué merece la pena probar Terax?",
+        "answer": "Una ventana para varios agentes: Claude Code y Codex se pasan tareas y revisas cada cambio junto a la terminal. Su asistente puede funcionar con LM Studio, MLX u Ollama.",
         "bullets": [
-          "Apache-2.0 y gratis, sin cuenta.",
+          "Apache-2.0, gratis, sin cuenta ni telemetría según el desarrollador.",
           "Instaladores para macOS, Windows y Linux.",
-          "Terax también funciona como terminal simple si no usas el panel de IA."
+          "Cualquier agente de línea de comandos funciona; Claude Code y Codex tienen seguimiento completo."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -735,8 +870,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Cómo configurar Terax",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "IA y modelos locales",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -771,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax es una app de escritorio de código abierto que reúne terminal, editor de código, herramientas de Git, vista previa web y panel de agente de IA en una sola ventana."
+            "text": "Terax es una terminal de escritorio de código abierto para ejecutar agentes de código, revisar sus cambios y editar en una sola ventana."
           },
           {
             "type": "plain-terms",
@@ -779,18 +930,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "El panel de IA ofrece planes, subagentes, ediciones de archivos mostradas como diffs y comandos de shell que requieren tu aprobación.",
-          "Los modelos locales se conectan mediante LM Studio, MLX u Ollama; los modelos en la nube necesitan tu propia clave de API.",
+          "En macOS y Linux, Claude Code y Codex pueden iniciarse el uno al otro y pasarse trabajo.",
+          "Ask Terax, el asistente integrado, usa tu clave o un modelo local con LM Studio, MLX u Ollama.",
           "El desarrollador afirma que no hay cuenta ni telemetría; consulta Privacidad y límites.",
-          "La versión 0.9.0 se publicó el 16 de octubre de 2026; el último commit del repositorio es del 21 de diciembre de 2026.",
-          "Según el README, la app ocupa unos 7 MB en disco y está hecha con Tauri y Rust."
+          "La versión 1.0.2 salió el 29 de diciembre de 2026; el último commit es del 30 de diciembre de 2026.",
+          "La app ocupa unos 25 MB y está hecha con Tauri y Rust, según el README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Terax de forma práctica. Esta reseña se basa en la documentación, el repositorio y las versiones publicadas del proyecto."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtener Terax",
         "content": [
-          "**Descarga el instalador para tu sistema desde la página de Releases de GitHub, ejecútalo y abre Ajustes > IA para conectar un proveedor.** Terax consulta GitHub en busca de actualizaciones firmadas; el desarrollador dice que esto se puede desactivar."
+          "**Descarga el instalador de tu sistema desde GitHub Releases y ejecútalo; la terminal funciona sin iniciar sesión.** El proveedor se conecta después en Settings > Models and keys."
         ],
         "columns": [
           "Elemento",
@@ -807,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Versiones",
-            "Enlace": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "Enlace": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "Elemento": "Documentación",
@@ -818,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "La versión 0.9.0 incluye un DMG para macOS (Apple silicon e Intel), un instalador y MSI para Windows y archivos AppImage, DEB y RPM para Linux; el README menciona además un paquete de Arch (AUR) y un flake de Nix. El pie del sitio web califica la app de vista previa y aún muestra la versión 0.8.6."
+        "note": "La versión 1.0.2 incluye DMG para Mac con Apple Silicon e Intel, instalador y MSI de Windows, y AppImage, DEB y RPM de Linux (x86_64 y arm64). La documentación cita además un paquete de Arch (AUR) y un flake de Nix."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -830,11 +987,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "Atributo": "Última actualización",
-            "Terax": "21 de diciembre de 2026"
+            "Terax": "30 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -854,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Precio",
-            "Terax": "Gratis; la página Acerca de dice que no hay producto de pago"
+            "Terax": "Gratis y de código abierto (Apache-2.0)"
           },
           {
             "Atributo": "Empresa",
@@ -866,17 +1023,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "Qué hace Terax",
         "content": [
-          "**Terax reúne las herramientas de un pequeño entorno de desarrollo en una ventana de unos 7 MB.** El README menciona una terminal con paneles divididos, un editor CodeMirror 6, un explorador de archivos, control de versiones con grafo de commits y una vista previa web para servidores de desarrollo locales.",
-          "El desarrollador dice que no es un IDE completo: no tiene interfaz de depuración ni herramientas de refactorización. Según la página Acerca de, puede usarse como terminal simple ignorando la parte de IA.",
-          "Según la página Acerca de, lo desarrolla sobre todo una sola persona, que figura como crynta en GitHub."
+          "**Terax rodea a tus agentes con terminal, editor, explorador de archivos, herramientas de Git y vista previa web.** Todas las sesiones de Claude Code y Codex aparecen en una lista por proyecto, con búsqueda.",
+          "Puedes revisar los cambios por turno, sin confirmar o de toda la rama; comentar una línea, enviarla al agente o volver a antes de un turno.",
+          "El panel de Git gestiona ramas, worktrees y pull requests con tu propia sesión de `gh`."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Terax",
+        "content": [
+          "**Los pasos siguen la documentación oficial.**"
+        ],
+        "numberedItems": [
+          "Descarga el archivo de tu sistema e instálalo; en macOS arrastra Terax a Aplicaciones.",
+          "Abre Terax; muestra una terminal con tu shell de inicio, o PowerShell en Windows.",
+          "En Settings > Agents configura Claude Code o Codex; la pantalla muestra cada línea que cambiará.",
+          "Para el asistente, abre Settings > Models and keys y añade un proveedor.",
+          "Para un modelo local, indica la dirección del servidor y el ID del modelo, por ejemplo Ollama en `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**macOS:** 13 o posterior, Apple Silicon o Intel.",
+          "**Windows:** x64; el instalador descarga WebView2 si falta.",
+          "**Linux:** x86_64 o arm64; el AppImage necesita FUSE.",
+          "**Modelos locales:** la memoria depende del modelo que ejecute tu servidor LM Studio, MLX u Ollama."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "Panel de IA y modelos locales",
         "content": [
-          "**Según el README, el panel de IA puede funcionar con tus propias claves o con modelos locales.** En Ajustes > IA eliges un proveedor y pegas una clave, o apuntas Terax a un endpoint local.",
-          "El README y la documentación citan LM Studio, MLX y Ollama para la inferencia local, mientras que la política de privacidad y la página Acerca de solo mencionan LM Studio; consulta la documentación del backend que quieras usar."
+          "**El asistente integrado, Ask Terax, usa tus claves o modelos locales.** El proveedor se añade en Settings > Models and keys. Claude Code y Codex usan su propio inicio de sesión.",
+          "Para inferencia local la documentación cita LM Studio (`http://localhost:1234/v1`), MLX (`http://127.0.0.1:8080/v1`) y Ollama (`http://localhost:11434/v1`), además de cualquier servidor compatible con OpenAI."
         ],
         "columns": [
           "Área",
@@ -885,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Área": "Proveedores en la nube",
-            "Qué indica el README": "OpenAI, Anthropic, Google, Groq, xAI, OpenRouter y otros"
+            "Qué indica el README": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "Área": "Modelos locales",
@@ -901,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Área": "Agentes en terminal",
-            "Qué indica el README": "Puede iniciar Claude Code y enviarle tareas"
+            "Qué indica el README": "Claude Code y Codex se inician entre sí e informan"
           },
           {
             "Área": "Memoria",
@@ -909,19 +1090,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Delegar una tarea.** Pide a un agente que inicie al otro, abre esa sesión y toma el control si hace falta.",
+          "**Revisar antes de conservar.** Mira qué cambió desde la última vez y deshaz una parte.",
+          "**Preguntar por tu proyecto.** Cmd+I (Ctrl+Shift+I en Windows y Linux) abre Ask Terax."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Esperar el relevo en Windows.** En Windows nativo los agentes aún no pueden iniciarse entre sí.",
+          "**El AppImage no arranca.** Instala FUSE o usa `--appimage-extract-and-run`.",
+          "**Fallos gráficos en Wayland.** La documentación sugiere `WEBKIT_DISABLE_DMABUF_RENDERER=1` o el paquete DEB o RPM."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**El desarrollador afirma que Terax no tiene cuenta, analítica ni backend, y que las solicitudes de red solo ocurren cuando tú las activas.** PromptQuorum no inspeccionó el tráfico."
+          "**El desarrollador afirma que Terax no tiene cuenta ni telemetría; lo que sale de tu equipo depende de las funciones que uses.**"
         ],
         "items": [
-          "La política de privacidad dice que las solicitudes de IA van directamente al proveedor configurado y no pasan por un proxy; ese proveedor recibe tu prompt.",
-          "La política aconseja usar un modelo local mediante LM Studio si la retención importa, porque así nada sale de tu equipo.",
-          "Las comprobaciones de actualización contactan con GitHub Releases; según la política, se pueden desactivar en los ajustes.",
-          "Las claves de API se guardan en el llavero del sistema operativo, según el README y la política.",
-          "La página de seguridad dice que las escrituras de archivos y los comandos de shell del agente requieren tu aprobación, y que los endpoints de modelos locales se consideran de confianza a nivel de red, así que apunta Terax solo a servidores que controles.",
-          "Terax ejecuta comandos con tus permisos, y los términos te atribuyen la responsabilidad de lo que ejecutas y envías a los proveedores."
+          "Ask Terax, el autocompletado y la voz envían las peticiones al proveedor elegido; con un modelo local, según el desarrollador, el asistente no saca nada de tu equipo.",
+          "Claude Code, Codex y otros agentes hablan con sus propios servicios según sus condiciones.",
+          "Por sí sola, Terax contacta con GitHub: comprueba actualizaciones al arrancar, algo que según la [página de datos](https://terax.app/docs/reference/data) no se puede desactivar, y consulta repositorios si usas `gh`.",
+          "Las claves de API se guardan en el llavero del sistema en macOS y Windows y en un archivo que solo tu usuario puede leer en Linux.",
+          "Ask Terax necesita tu aprobación para cambiar archivos o ejecutar comandos; un comando aprobado no corre en un entorno aislado.",
+          "Terax sustituye el texto que parece una clave o token antes de enviar salida de la terminal, pero el desarrollador advierte que el patrón puede fallar."
         ]
       },
       "vsAlternatives": {
@@ -939,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Herramienta": "Terax",
-            "Elígela si": "Quieres terminal, editor y panel de agente de IA en una app pequeña, con soporte de modelos locales",
+            "Elígela si": "Quieres varios agentes, revisión y editor en una app, con modelos locales para el asistente",
             "Precio": "Gratis; las claves de la nube las pagas tú"
           },
           {
@@ -965,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Terax es gratis?",
-            "a": "Sí. La página Acerca de dice que no es un producto de pago y el código es Apache-2.0. Los proveedores en la nube que conectes con tu propia clave te facturan aparte."
+            "a": "Sí. La web y el README la presentan como gratuita y de código abierto bajo Apache-2.0. Los proveedores en la nube cobran aparte."
           },
           {
             "q": "¿Funciona sin el panel de IA?",
@@ -973,11 +1172,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué paquetes hay para Linux?",
-            "a": "La versión 0.9.0 incluye archivos AppImage, DEB y RPM. El README también cita el paquete de Arch terax-bin y un flake de Nix, y dice que el AppImage necesita FUSE."
+            "a": "La versión 1.0.2 incluye AppImage, DEB y RPM para x86_64 y arm64. La documentación cita también el paquete terax-bin de Arch y un flake de Nix, y dice que el AppImage necesita FUSE."
           },
           {
             "q": "¿Puede funcionar sin conexión?",
-            "a": "La política remite a un modelo local mediante LM Studio para que los prompts se queden en tu equipo. Las comprobaciones de actualización necesitan red salvo que las desactives."
+            "a": "El asistente puede funcionar con un modelo local. La comprobación de actualizaciones al arrancar sigue contactando con GitHub y los agentes en la nube necesitan conexión."
           }
         ]
       },
@@ -985,8 +1184,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "Terax encaja con desarrolladores que quieren un espacio de trabajo de terminal pequeño y gratuito, con panel de IA opcional y la opción de usar modelos locales.",
-          "Las reservas: es sobre todo el proyecto de una persona, el sitio web aún muestra números de versión más antiguos que GitHub, los modelos locales necesitan un servidor aparte como LM Studio u Ollama, y PromptQuorum no lo ha probado."
+          "Terax encaja con desarrolladores que usan Claude Code o Codex y quieren repartir trabajo entre ambos y revisar cada cambio en un mismo sitio.",
+          "Ten presente: el relevo entre agentes aún no funciona en Windows nativo, los modelos locales necesitan un servidor aparte como LM Studio u Ollama y la versión 1.0 es reciente."
         ]
       },
       "sources": {
@@ -996,9 +1195,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README, licencia y opciones de instalación.",
           "[Sitio de Terax](https://terax.app/) — resumen del producto y descargas.",
           "[Documentación](https://terax.app/docs) — espacio de trabajo, proveedores de IA y ajustes.",
-          "[Política de privacidad](https://terax.app/privacy) y [términos](https://terax.app/terms) — flujo de datos y responsabilidades.",
+          "[Política de privacidad](https://terax.app/privacy) y [página de datos](https://terax.app/docs/reference/data) — flujo y almacenamiento de datos.",
           "[Página de seguridad](https://terax.app/security) — aprobaciones y notas de confianza.",
-          "[Versión 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — versión, fecha y archivos."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — versión, fecha y archivos."
         ]
       },
       "relatedReading": {
@@ -1012,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1020,11 +1219,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-fr.webp",
-    "title": "Test de Terax : espace de travail IA dans le terminal, avec modèles locaux",
-    "seoTitle": "Test de Terax : un terminal IA pour modèles locaux",
-    "intro": "Terax est une application de bureau gratuite et open source qui réunit terminal, éditeur de code, explorateur de fichiers, outils Git et panneau latéral d’IA. Le panneau peut utiliser vos propres clés d’API ou des modèles locaux servis par LM Studio, MLX ou Ollama. Ce test couvre l’installation, la configuration de l’IA, ce que dit le développeur sur la confidentialité et les points de comparaison.",
-    "metaDescription": "Terax est un terminal de bureau Apache-2.0 avec éditeur et agent IA. Il utilise vos clés d’API ou des modèles locaux via LM Studio, MLX ou Ollama.",
-    "twitterDescription": "Test de Terax : terminal open source avec panneau d’IA pouvant utiliser des modèles locaux. Sources vérifiées, non testé en pratique.",
+    "title": "Avis Terax : Claude Code et Codex dans un seul terminal",
+    "seoTitle": "Avis Terax : Claude Code et Codex dans un seul terminal",
+    "intro": "Terax est un terminal de bureau gratuit et open source pour travailler avec plusieurs agents de code à la fois. Claude Code et Codex y tournent tels quels, et un assistant intégré peut utiliser vos clés d’API ou des modèles locaux via LM Studio, MLX ou Ollama.",
+    "metaDescription": "Avis Terax : terminal gratuit Apache-2.0 où Claude Code et Codex se passent le travail, avec revue de code, éditeur Git et des modèles locaux.",
+    "twitterDescription": "Terax : terminal open source pour plusieurs agents de code à la fois, avec la revue juste à côté.",
     "audience": "Les développeurs qui veulent un terminal gratuit et léger avec un panneau d’agent IA facultatif, et le choix entre modèles locaux et leurs propres clés d’API.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1039,15 +1238,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax est un espace de travail de bureau centré sur le terminal, avec un panneau d’agent IA capable de fonctionner avec des modèles locaux.** Il s’installe depuis un paquet de bureau et les fonctions d’IA sont facultatives. Ce test s’appuie sur le site, la documentation et le dépôt, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Dans Terax, Claude Code et Codex peuvent se lancer l’un l’autre comme de vraies sessions, se transmettre du travail et rendre compte, selon le [README](https://github.com/crynta/terax-ai).** Leurs changements se relisent à côté du terminal. L’appli est gratuite sous Apache-2.0 pour macOS, Windows et Linux.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Terax peut-il utiliser des modèles locaux ?",
-        "answer": "Oui, selon le développeur : le panneau d’IA peut pointer vers un point d’accès LM Studio, MLX ou Ollama, ou vers des fournisseurs cloud avec votre propre clé.",
+        "question": "Pourquoi essayer Terax ?",
+        "answer": "Une fenêtre pour plusieurs agents : Claude Code et Codex se passent des tâches et vous relisez chaque changement à côté du terminal. Son assistant peut tourner sur LM Studio, MLX ou Ollama.",
         "bullets": [
-          "Apache-2.0 et gratuit, sans compte.",
+          "Apache-2.0, gratuit, sans compte ni télémétrie selon le développeur.",
           "Installateurs pour macOS, Windows et Linux.",
-          "Terax fonctionne aussi comme simple terminal si vous ignorez le panneau d’IA."
+          "Tout agent en ligne de commande y fonctionne ; Claude Code et Codex sont entièrement suivis."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -1070,8 +1269,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Installer et configurer Terax",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "IA et modèles locaux",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1106,7 +1321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax est une application de bureau open source qui réunit terminal, éditeur de code, outils Git, aperçu web et panneau d’agent IA dans une seule fenêtre."
+            "text": "Terax est un terminal de bureau open source pour lancer des agents de code, relire leurs changements et éditer dans une seule fenêtre."
           },
           {
             "type": "plain-terms",
@@ -1114,18 +1329,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Le panneau d’IA propose des plans, des sous-agents, des modifications de fichiers affichées en diff et des commandes shell soumises à votre accord.",
-          "Les modèles locaux se connectent via LM Studio, MLX ou Ollama ; les modèles cloud demandent votre propre clé d’API.",
-          "Le développeur affirme qu’il n’y a ni compte ni télémétrie ; voir Confidentialité et limites.",
-          "La version 0.9.0 est sortie le 16 octobre 2026 ; le dernier commit du dépôt date du 21 décembre 2026.",
-          "Selon le README, l’application occupe environ 7 Mo et repose sur Tauri et Rust."
+          "Sous macOS et Linux, Claude Code et Codex peuvent se lancer l’un l’autre et se passer du travail.",
+          "Ask Terax, l’assistant intégré, utilise votre clé ou un modèle local via LM Studio, MLX ou Ollama.",
+          "Le développeur indique qu’il n’y a ni compte ni télémétrie ; voir Confidentialité et limites.",
+          "La version 1.0.2 est sortie le 29 décembre 2026 ; le dernier commit date du 30 décembre 2026.",
+          "L’appli pèse environ 25 Mo et repose sur Tauri et Rust, selon le README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas essayé Terax en pratique. Cet avis repose sur la documentation, le dépôt et les versions publiées par le projet."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obtenir Terax",
         "content": [
-          "**Téléchargez l’installateur de votre système depuis la page Releases de GitHub, lancez-le, puis ouvrez Réglages > IA pour connecter un fournisseur.** Terax interroge GitHub pour les mises à jour signées ; le développeur dit que cela peut être désactivé."
+          "**Téléchargez l’installateur de votre système depuis GitHub Releases et lancez-le ; le terminal fonctionne sans connexion à un compte.** Le fournisseur se configure ensuite dans Settings > Models and keys."
         ],
         "columns": [
           "Élément",
@@ -1142,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Versions",
-            "Lien": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "Lien": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "Élément": "Documentation",
@@ -1153,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "La version 0.9.0 propose un DMG macOS (Apple silicon et Intel), un installateur et un MSI Windows, ainsi que des fichiers AppImage, DEB et RPM pour Linux ; le README cite aussi un paquet Arch (AUR) et un flake Nix. Le pied de page du site qualifie l’application d’aperçu et affiche encore la version 0.8.6."
+        "note": "La version 1.0.2 fournit des DMG pour Mac Apple Silicon et Intel, un installateur et un MSI Windows, ainsi qu’AppImage, DEB et RPM pour Linux (x86_64 et arm64). La documentation cite aussi un paquet Arch (AUR) et un flake Nix."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1165,11 +1386,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Terax": "21 décembre 2026"
+            "Terax": "30 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1189,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Prix",
-            "Terax": "Gratuit ; la page À propos indique qu’il n’y a pas de produit payant"
+            "Terax": "Gratuit et open source (Apache-2.0)"
           },
           {
             "Critère": "Société",
@@ -1201,17 +1422,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "Ce que fait Terax",
         "content": [
-          "**Terax range les outils d’un petit environnement de développement dans une fenêtre d’environ 7 Mo.** Le README cite un terminal à panneaux divisés, un éditeur CodeMirror 6, un explorateur de fichiers, un contrôle de version avec graphe de commits et un aperçu web pour les serveurs de développement locaux.",
-          "Le développeur précise que ce n’est pas un IDE complet : pas d’interface de débogage ni d’outils de refactorisation. Selon la page À propos, on peut l’utiliser comme simple terminal en ignorant la partie IA.",
-          "Selon la page À propos, il est surtout développé par une seule personne, qui apparaît sous le nom crynta sur GitHub."
+          "**Terax entoure vos agents d’un terminal, d’un éditeur, d’un explorateur de fichiers, d’outils Git et d’un aperçu web.** Toutes les sessions Claude Code et Codex figurent dans une liste par projet, avec recherche.",
+          "Les changements se relisent par tour, non validés ou sur toute la branche ; vous pouvez commenter une ligne, l’envoyer à l’agent ou revenir avant un tour.",
+          "Le panneau Git gère branches, worktrees et pull requests via votre propre connexion `gh`."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer Terax",
+        "content": [
+          "**Les étapes suivent la documentation officielle.**"
+        ],
+        "numberedItems": [
+          "Téléchargez le fichier de votre système et installez-le ; sous macOS, glissez Terax dans Applications.",
+          "Lancez Terax ; il ouvre un terminal avec votre shell de connexion, ou PowerShell sous Windows.",
+          "Dans Settings > Agents, configurez Claude Code ou Codex ; l’écran montre chaque ligne qui sera modifiée.",
+          "Pour l’assistant, ouvrez Settings > Models and keys et ajoutez un fournisseur.",
+          "Pour un modèle local, saisissez l’adresse du serveur et l’identifiant du modèle, par exemple Ollama sur `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**macOS :** 13 ou plus récent, Apple Silicon ou Intel.",
+          "**Windows :** x64 ; l’installateur télécharge WebView2 s’il manque.",
+          "**Linux :** x86_64 ou arm64 ; l’AppImage nécessite FUSE.",
+          "**Modèles locaux :** la mémoire dépend du modèle exécuté par votre serveur LM Studio, MLX ou Ollama."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "Panneau d’IA et modèles locaux",
         "content": [
-          "**Selon le README, le panneau d’IA peut fonctionner avec vos propres clés ou avec des modèles locaux.** Dans Réglages > IA, vous choisissez un fournisseur et collez une clé, ou vous pointez Terax vers un point d’accès local.",
-          "Le README et la documentation citent LM Studio, MLX et Ollama pour l’inférence locale, alors que la politique de confidentialité et la page À propos ne mentionnent que LM Studio ; consultez la documentation du moteur que vous comptez utiliser."
+          "**L’assistant intégré, Ask Terax, fonctionne avec vos clés ou des modèles locaux.** On ajoute un fournisseur dans Settings > Models and keys. Claude Code et Codex utilisent leur propre connexion.",
+          "Pour l’inférence locale, la documentation cite LM Studio (`http://localhost:1234/v1`), MLX (`http://127.0.0.1:8080/v1`) et Ollama (`http://localhost:11434/v1`), ainsi que tout serveur compatible OpenAI."
         ],
         "columns": [
           "Domaine",
@@ -1220,7 +1465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Domaine": "Fournisseurs cloud",
-            "Ce que liste le README": "OpenAI, Anthropic, Google, Groq, xAI, OpenRouter et autres"
+            "Ce que liste le README": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "Domaine": "Modèles locaux",
@@ -1236,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Domaine": "Agents en terminal",
-            "Ce que liste le README": "Peut lancer Claude Code et lui envoyer des tâches"
+            "Ce que liste le README": "Claude Code et Codex se lancent l’un l’autre et rendent compte"
           },
           {
             "Domaine": "Mémoire",
@@ -1244,19 +1489,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Déléguer une tâche.** Demandez à un agent de lancer l’autre, ouvrez cette session et reprenez la main au besoin.",
+          "**Relire avant de garder.** Voyez ce qui a changé depuis votre dernier passage et annulez un morceau.",
+          "**Interroger votre projet.** Cmd+I (Ctrl+Shift+I sous Windows et Linux) ouvre Ask Terax."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Attendre le relais sous Windows.** Sous Windows natif, les agents ne peuvent pas encore se lancer l’un l’autre.",
+          "**L’AppImage ne démarre pas.** Installez FUSE ou utilisez `--appimage-extract-and-run`.",
+          "**Défauts d’affichage sous Wayland.** La documentation conseille `WEBKIT_DISABLE_DMABUF_RENDERER=1` ou le paquet DEB ou RPM."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon le développeur, Terax n’a ni compte, ni analytique, ni backend, et les requêtes réseau n’ont lieu que lorsque vous les déclenchez.** PromptQuorum n’a pas inspecté le trafic."
+          "**Selon le développeur, Terax n’a ni compte ni télémétrie ; ce qui quitte votre ordinateur dépend des fonctions utilisées.**"
         ],
         "items": [
-          "La politique de confidentialité indique que les requêtes d’IA vont directement au fournisseur configuré, sans passer par un proxy ; ce fournisseur reçoit votre prompt.",
-          "La politique conseille un modèle local via LM Studio si la conservation des données compte, car rien ne quitte alors votre machine.",
-          "Les vérifications de mise à jour contactent GitHub Releases ; selon la politique, elles peuvent être désactivées dans les réglages.",
-          "Les clés d’API sont stockées dans le trousseau du système, selon le README et la politique.",
-          "La page de sécurité indique que les écritures de fichiers et les commandes shell de l’agent demandent votre accord, et que les points d’accès de modèles locaux sont considérés comme fiables au niveau du réseau ; ne pointez donc Terax que vers des serveurs que vous contrôlez.",
-          "Terax exécute des commandes avec vos droits, et les conditions vous attribuent la responsabilité de ce que vous exécutez et envoyez aux fournisseurs."
+          "Ask Terax, la complétion et la voix envoient les requêtes au fournisseur choisi ; avec un modèle local, selon le développeur, l’assistant ne fait rien sortir de votre machine.",
+          "Claude Code, Codex et les autres agents parlent à leurs propres services, à leurs conditions.",
+          "De lui-même, Terax contacte GitHub : une vérification des mises à jour au démarrage, que la [page des données](https://terax.app/docs/reference/data) dit impossible à désactiver, et des requêtes sur le dépôt si vous utilisez `gh`.",
+          "Les clés d’API sont dans le trousseau du système sous macOS et Windows et dans un fichier lisible par vous seul sous Linux.",
+          "Ask Terax demande votre accord avant de modifier des fichiers ou d’exécuter des commandes ; une commande approuvée n’est pas isolée.",
+          "Terax remplace le texte ressemblant à une clé ou un jeton avant d’envoyer la sortie du terminal, mais le développeur prévient que des cas peuvent échapper."
         ]
       },
       "vsAlternatives": {
@@ -1274,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Outil": "Terax",
-            "À choisir si": "Vous voulez terminal, éditeur et panneau d’agent IA dans une petite application, avec prise en charge de modèles locaux",
+            "À choisir si": "Vous voulez plusieurs agents, la revue et un éditeur dans une appli, avec des modèles locaux pour l’assistant",
             "Prix": "Gratuit ; les clés cloud sont à votre charge"
           },
           {
@@ -1300,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Terax est-il gratuit ?",
-            "a": "Oui. La page À propos dit que ce n’est pas un produit payant et le code est sous Apache-2.0. Les fournisseurs cloud connectés avec votre propre clé vous facturent séparément."
+            "a": "Oui. Le site et le README le présentent comme gratuit et open source sous Apache-2.0. Un fournisseur cloud connecté facture de son côté."
           },
           {
             "q": "Fonctionne-t-il sans le panneau d’IA ?",
@@ -1308,11 +1571,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quels paquets existent pour Linux ?",
-            "a": "La version 0.9.0 propose des fichiers AppImage, DEB et RPM. Le README cite aussi le paquet Arch terax-bin et un flake Nix, et précise que l’AppImage nécessite FUSE."
+            "a": "La version 1.0.2 fournit AppImage, DEB et RPM pour x86_64 et arm64. La documentation cite aussi le paquet Arch terax-bin et un flake Nix, et précise que l’AppImage nécessite FUSE."
           },
           {
             "q": "Peut-il fonctionner entièrement hors ligne ?",
-            "a": "La politique renvoie à un modèle local via LM Studio pour garder les prompts sur votre machine. Les vérifications de mise à jour demandent une connexion, sauf si vous les désactivez."
+            "a": "L’assistant peut tourner sur un modèle local. La vérification des mises à jour au démarrage contacte tout de même GitHub, et les agents cloud ont besoin d’une connexion."
           }
         ]
       },
@@ -1320,8 +1583,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "Terax convient aux développeurs qui veulent un petit espace de travail de terminal gratuit, avec un panneau d’IA facultatif et le choix de modèles locaux.",
-          "Les réserves : c’est surtout le projet d’une seule personne, le site affiche encore des numéros de version plus anciens que GitHub, les modèles locaux demandent un serveur distinct comme LM Studio ou Ollama, et PromptQuorum ne l’a pas testé."
+          "Terax convient aux développeurs qui utilisent Claude Code ou Codex et veulent répartir le travail entre eux et relire chaque changement au même endroit.",
+          "À garder en tête : le relais entre agents ne marche pas encore sous Windows natif, les modèles locaux demandent un serveur séparé comme LM Studio ou Ollama, et la version 1.0 est récente."
         ]
       },
       "sources": {
@@ -1331,9 +1594,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README, licence et options d’installation.",
           "[Site de Terax](https://terax.app/) — présentation du produit et téléchargements.",
           "[Documentation](https://terax.app/docs) — espace de travail, fournisseurs d’IA et réglages.",
-          "[Politique de confidentialité](https://terax.app/privacy) et [conditions](https://terax.app/terms) — flux de données et responsabilités.",
+          "[Politique de confidentialité](https://terax.app/privacy) et [page des données](https://terax.app/docs/reference/data) — flux et stockage des données.",
           "[Page de sécurité](https://terax.app/security) — accords et notes de confiance.",
-          "[Version 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — version, date et fichiers."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — version, date et fichiers."
         ]
       },
       "relatedReading": {
@@ -1347,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1355,11 +1618,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-ja.webp",
-    "title": "Teraxレビュー：ローカルモデルに対応するターミナル中心のAIワークスペース",
-    "seoTitle": "Teraxレビュー：ローカルモデル対応のAIターミナルとワークスペース",
-    "intro": "Teraxは、ターミナル、コードエディター、ファイルエクスプローラー、Gitツール、AIサイドパネルを1つにまとめた無料のオープンソース・デスクトップアプリです。AIパネルは自分のAPIキー、またはLM Studio・MLX・Ollamaで動かすローカルモデルを使えます。このレビューでは、導入方法、AIの設定、開発者のプライバシーに関する説明、比較の観点を扱います。",
-    "metaDescription": "TeraxはApache-2.0のデスクトップ用ターミナルで、エディターとAIエージェントパネルを備えます。自分のAPIキーか、LM Studio・MLX・Ollama経由のローカルモデルで使えます。",
-    "twitterDescription": "Teraxレビュー：ローカルモデルを使えるAIパネル付きのオープンソース端末。出典を確認、実機検証なし。",
+    "title": "Teraxレビュー：AIエージェントを1つの端末で",
+    "seoTitle": "Teraxレビュー：AIエージェントを1つの端末で",
+    "intro": "Teraxは、複数のコーディングエージェントを同時に使うための無料のオープンソース・デスクトップターミナルです。Claude CodeとCodexはそのまま動き、内蔵アシスタントは自分のAPIキーやLM Studio・MLX・Ollamaのローカルモデルを使えます。",
+    "metaDescription": "Teraxレビュー：Claude CodeとCodexが仕事を引き継げる無料のApache-2.0ターミナル。コードレビュー、エディタ、ローカルモデル対応の補助機能も。",
+    "twitterDescription": "Terax：複数のコーディングエージェントを同時に使い、横でレビューできるオープンソースのターミナル。",
     "audience": "無料で軽量なターミナルと、任意で使えるAIエージェントパネルが欲しく、ローカルモデルか自分のAPIキーを選びたい開発者。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1374,15 +1637,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Teraxは、ローカルモデルでも動かせるAIエージェントパネルを備えた、ターミナル中心のデスクトップワークスペースです。** デスクトップ用パッケージで導入し、AI機能は任意です。このレビューは公式サイト、ドキュメント、リポジトリに基づいており、実機検証は行っていません。",
+    "leadAnswerBlock": "**Teraxでは、Claude CodeとCodexが互いを実際のセッションとして起動し、作業を引き継いで報告できます（[README](https://github.com/crynta/terax-ai)による）。** 変更はターミナルの横で確認できます。Apache-2.0で無料、macOS・Windows・Linuxに対応します。",
     "quickAnswerTop": {
       "ja": {
-        "question": "Teraxはローカルモデルを使えますか。",
-        "answer": "開発者によれば使えます。AIパネルはLM Studio、MLX、Ollamaのエンドポイント、または自分のキーを使ったクラウド事業者に接続できます。",
+        "question": "Teraxを試す理由は？",
+        "answer": "複数のエージェントを1画面で扱えることです。Claude CodeとCodexが作業を引き継ぎ、変更はターミナルの横で確認できます。内蔵アシスタントはLM Studio、MLX、Ollamaでも動きます。",
         "bullets": [
-          "Apache-2.0で無料、アカウント不要。",
-          "macOS、Windows、Linux用のインストーラーあり。",
-          "AIパネルを使わなければ、通常のターミナルとしても動作。"
+          "Apache-2.0で無料。開発者によるとアカウントもテレメトリもありません。",
+          "macOS・Windows・Linux向けインストーラーあり。",
+          "どのコマンドライン型エージェントも動き、Claude CodeとCodexは完全に追跡されます。"
         ],
         "updatedDate": "2026-12-23"
       }
@@ -1405,8 +1668,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Teraxのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AIとローカルモデル",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1441,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Teraxは、ターミナル、コードエディター、Gitツール、Webプレビュー、AIエージェントパネルを1つのウィンドウにまとめたオープンソースのデスクトップアプリです。"
+            "text": "Teraxは、コーディングエージェントの実行、変更の確認、コード編集を1画面で行えるオープンソースのデスクトップターミナルです。"
           },
           {
             "type": "plain-terms",
@@ -1449,18 +1728,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "AIパネルには、計画、サブエージェント、差分表示のファイル編集、承認が必要なシェルコマンドがあります。",
-          "ローカルモデルはLM Studio、MLX、Ollama経由で接続し、クラウドモデルには自分のAPIキーが必要です。",
-          "開発者はアカウントもテレメトリーもないと述べています。「プライバシーと制限」を参照してください。",
-          "バージョン0.9.0は2026年10月16日に公開され、リポジトリの最新コミットは2026年12月21日です。",
-          "READMEによると、アプリはディスク上で約7MBで、TauriとRustで作られています。"
+          "macOSとLinuxでは、Claude CodeとCodexが互いを起動して作業を引き継げます。",
+          "内蔵アシスタントのAsk Teraxは、自分のキーかLM Studio・MLX・Ollamaのローカルモデルを使います。",
+          "開発者はアカウントもテレメトリもないとしています。「プライバシーと制限」を参照してください。",
+          "バージョン1.0.2は2026年12月29日公開。最終コミットは2026年12月30日です。",
+          "READMEによるとアプリ容量は約25 MBで、TauriとRust製です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはTeraxを実機で検証していません。本レビューは公式ドキュメント、リポジトリ、リリース情報に基づいています。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Teraxの入手方法",
         "content": [
-          "**GitHubのReleasesページから使用中のOS向けインストーラーをダウンロードして実行し、設定 > AIでプロバイダーを接続します。** Teraxは署名付き更新をGitHubで確認します。開発者によれば、これは無効にできます。"
+          "**GitHub ReleasesからOSに合うインストーラーを入手して実行します。サインインなしでターミナルが使えます。** プロバイダーは後からSettings > Models and keysで接続します。"
         ],
         "columns": [
           "項目",
@@ -1477,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "リリース",
-            "リンク": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "リンク": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "項目": "ドキュメント",
@@ -1488,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "リリース0.9.0には、macOS用DMG（Apple siliconとIntel）、WindowsのセットアップとMSI、LinuxのAppImage・DEB・RPMが載っています。READMEにはArch（AUR）パッケージとNix flakeも記載があります。サイトのフッターはプレビュー版と表示し、バージョンはまだ0.8.6のままです。"
+        "note": "1.0.2にはApple SiliconとIntel向けのDMG、WindowsのセットアップとMSI、Linux（x86_64とarm64）のAppImage・DEB・RPMがあります。ドキュメントにはArch（AUR）パッケージとNix flakeも載っています。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1500,11 +1785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "項目": "最終更新",
-            "Terax": "2026年12月21日"
+            "Terax": "2026年12月30日"
           },
           {
             "項目": "ライセンス",
@@ -1524,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "料金",
-            "Terax": "無料。Aboutページによれば有料製品はない"
+            "Terax": "無料のオープンソース（Apache-2.0）"
           },
           {
             "項目": "運営会社",
@@ -1536,17 +1821,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "Teraxでできること",
         "content": [
-          "**Teraxは、小さな開発環境の道具を約7MBの1ウィンドウにまとめています。** READMEには、分割パネル付きターミナル、CodeMirror 6のエディター、ファイルエクスプローラー、コミットグラフ付きのソース管理、ローカル開発サーバー用のWebプレビューが挙げられています。",
-          "開発者は、完全なIDEではなくデバッガーUIもリファクタリングツールもないと説明しています。Aboutページによれば、AI側を使わず通常のターミナルとして使うことも可能です。",
-          "Aboutページによると、主に1人で開発されており、GitHub上ではcryntaの名前です。"
+          "**Teraxはエージェントの周りにターミナル、エディタ、ファイル一覧、Gitツール、Webプレビューを備えます。** Claude CodeとCodexの全セッションがプロジェクト別の一覧に並び、検索できます。",
+          "変更はターンごと、未コミット分、ブランチ全体で確認できます。行にコメントしてエージェントへ送ったり、ターン前に戻したりできます。",
+          "Gitパネルは自分の`gh`ログインでブランチ、ワークツリー、プルリクエストを扱います。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Teraxのセットアップ手順",
+        "content": [
+          "**手順は公式ドキュメントに沿っています。**"
+        ],
+        "numberedItems": [
+          "OSに合うファイルを入手してインストールします。macOSはアプリケーションへドラッグします。",
+          "起動するとログインシェル（WindowsではPowerShell）のターミナルが開きます。",
+          "Settings > AgentsでClaude CodeかCodexを設定します。変更される行がすべて表示されます。",
+          "アシスタントはSettings > Models and keysでプロバイダーを追加します。",
+          "ローカルモデルはサーバーのアドレスとモデルIDを入力します（例：Ollamaは`http://localhost:11434/v1`）。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**macOS：** 13以降、Apple SiliconまたはIntel。",
+          "**Windows：** x64。WebView2がない場合はインストーラーが取得します。",
+          "**Linux：** x86_64またはarm64。AppImageにはFUSEが必要です。",
+          "**ローカルモデル：** 必要メモリはLM Studio・MLX・Ollamaで動かすモデル次第です。"
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "AIパネルとローカルモデル",
         "content": [
-          "**READMEによれば、AIパネルは自分のキーでもローカルモデルでも動作します。** 設定 > AIでプロバイダーを選んでキーを貼り付けるか、Teraxをローカルのエンドポイントに向けます。",
-          "READMEとドキュメントはローカル推論にLM Studio、MLX、Ollamaを挙げていますが、プライバシーポリシーとAboutページはLM Studioのみです。使いたいバックエンドはドキュメントで確認してください。"
+          "**内蔵アシスタントのAsk Teraxは自分のキーかローカルモデルで動きます。** Settings > Models and keysでプロバイダーを追加します。Claude CodeとCodexはそれぞれのサインインを使います。",
+          "ローカル推論についてドキュメントはLM Studio（`http://localhost:1234/v1`）、MLX（`http://127.0.0.1:8080/v1`）、Ollama（`http://localhost:11434/v1`）とOpenAI互換サーバーを挙げています。"
         ],
         "columns": [
           "項目",
@@ -1555,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "クラウド事業者",
-            "READMEの記載": "OpenAI、Anthropic、Google、Groq、xAI、OpenRouterなど"
+            "READMEの記載": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "項目": "ローカルモデル",
@@ -1571,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ターミナルのエージェント",
-            "READMEの記載": "Claude Codeを起動し追加作業を送れる"
+            "READMEの記載": "Claude CodeとCodexが互いを起動して報告"
           },
           {
             "項目": "メモリ",
@@ -1579,19 +1888,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**作業を任せる。** 一方のエージェントにもう一方を起動させ、必要ならそのセッションを引き取ります。",
+          "**採用前に確認。** 前回から変わった箇所を見て、一部を取り消します。",
+          "**プロジェクトに質問。** Cmd+I（WindowsとLinuxはCtrl+Shift+I）でAsk Teraxを開きます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**Windowsで引き継ぎを期待する。** ネイティブWindowsではエージェント同士の起動は未対応です。",
+          "**AppImageが起動しない。** FUSEを入れるか`--appimage-extract-and-run`で実行します。",
+          "**Waylandで表示が崩れる。** ドキュメントは`WEBKIT_DISABLE_DMABUF_RENDERER=1`かDEB・RPMを勧めています。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**開発者によれば、Teraxにはアカウント、分析、バックエンドがなく、ネットワーク通信はユーザーが操作したときだけ発生します。** PromptQuorumは通信内容を調べていません。"
+          "**開発者によるとTeraxにはアカウントもテレメトリもありません。外部へ出る内容は使う機能次第です。**"
         ],
         "items": [
-          "プライバシーポリシーによると、AIへのリクエストは設定したプロバイダーに直接送られ、プロキシは経由しません。そのプロバイダーがプロンプトを受け取ります。",
-          "ポリシーは、データの保持が気になる場合はLM Studio経由のローカルモデルを勧めています。その場合、データはマシンの外に出ません。",
-          "更新確認はGitHub Releasesに接続します。ポリシーによれば、設定で無効にできます。",
-          "APIキーは、READMEとポリシーによると、OSのキーチェーンに保存されます。",
-          "セキュリティのページによると、エージェントのファイル書き込みとシェルコマンドには承認が必要で、ローカルモデルのエンドポイントはネットワーク上で信頼されるため、自分が管理するサーバーにのみ接続してください。",
-          "Teraxはあなたの権限でコマンドを実行し、利用規約は、実行する内容とプロバイダーに送る内容の責任を利用者に負わせています。"
+          "Ask Terax、コード補完、音声入力は選んだプロバイダーへ直接送ります。開発者によると、ローカルモデルならアシスタント分は手元から出ません。",
+          "Claude CodeやCodexなどのエージェントは、それぞれの規約のもとで自社サービスと通信します。",
+          "Terax自体はGitHubに接続します。起動時の更新確認は[データのページ](https://terax.app/docs/reference/data)によると無効化できず、`gh`を使う場合はリポジトリ照会も行います。",
+          "APIキーはmacOSとWindowsではOSのキーチェーン、Linuxでは本人だけが読めるファイルに保存されます。",
+          "Ask Teraxはファイル変更やコマンド実行の前に承認を求めます。承認したコマンドはサンドボックス化されません。",
+          "端末出力の送信前に鍵やトークンらしき文字列は置き換えられますが、開発者は見落としがあり得るとしています。"
         ]
       },
       "vsAlternatives": {
@@ -1609,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "ツール": "Terax",
-            "向いている場合": "ターミナル、エディター、AIエージェントパネルを小さな1つのアプリで使いたく、ローカルモデルにも対応させたい",
+            "向いている場合": "複数エージェント、レビュー、エディタを1つにまとめ、アシスタントはローカルモデルを使いたい",
             "料金": "無料。クラウドのキー費用は自己負担"
           },
           {
@@ -1635,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Teraxは無料ですか。",
-            "a": "はい。Aboutページによれば有料製品ではなく、コードはApache-2.0です。自分のキーで接続したクラウド事業者の料金は別途かかります。"
+            "a": "はい。公式サイトとREADMEはApache-2.0の無料オープンソースとしています。接続したクラウド事業者の料金は別です。"
           },
           {
             "q": "AIパネルなしでも使えますか。",
@@ -1643,11 +1970,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Linux用のパッケージは何がありますか。",
-            "a": "リリース0.9.0にはAppImage、DEB、RPMがあります。READMEにはArchのterax-binとNix flakeも載っており、AppImageにはFUSEが必要とあります。"
+            "a": "1.0.2にはx86_64とarm64向けのAppImage・DEB・RPMがあります。Archのterax-binとNix flakeもあり、AppImageにはFUSEが必要とされています。"
           },
           {
             "q": "完全オフラインで使えますか。",
-            "a": "ポリシーは、プロンプトをマシン内にとどめるにはLM Studio経由のローカルモデルを使うよう示しています。更新確認は、無効にしない限りネットワーク接続が必要です。"
+            "a": "アシスタントはローカルモデルで動かせます。ただし起動時の更新確認はGitHubに接続し、クラウドのエージェントには通信が必要です。"
           }
         ]
       },
@@ -1655,8 +1982,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "Teraxは、小さく無料のターミナルワークスペースに、任意のAIパネルとローカルモデルの選択肢を求める開発者に向いています。",
-          "留意点は、主に1人のプロジェクトであること、サイトのバージョン表記がGitHubより古いこと、ローカルモデルにはLM StudioやOllamaなど別のサーバーが必要なこと、そしてPromptQuorumが検証していないことです。"
+          "TeraxはClaude CodeやCodexを使い、両者で作業を分けて変更を1か所で確認したい開発者に向いています。",
+          "留意点：ネイティブWindowsではエージェント間の引き継ぎが未対応で、ローカルモデルにはLM StudioやOllamaなどの別サーバーが必要です。1.0系は登場したばかりです。"
         ]
       },
       "sources": {
@@ -1666,9 +1993,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README、ライセンス、導入方法。",
           "[Terax公式サイト](https://terax.app/) — 製品概要とダウンロード。",
           "[ドキュメント](https://terax.app/docs) — ワークスペース、AIプロバイダー、設定。",
-          "[プライバシーポリシー](https://terax.app/privacy)と[利用規約](https://terax.app/terms) — データの流れと責任。",
+          "[プライバシーポリシー](https://terax.app/privacy)と[データのページ](https://terax.app/docs/reference/data) — データの流れと保存先。",
           "[セキュリティのページ](https://terax.app/security) — 承認と信頼に関する注記。",
-          "[リリース0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — バージョン、日付、ファイル。"
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — バージョン、日付、配布ファイル。"
         ]
       },
       "relatedReading": {
@@ -1682,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1690,11 +2017,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-zh.webp",
-    "title": "Terax 评测：支持本地模型的终端优先 AI 工作区",
-    "seoTitle": "Terax 评测：支持本地模型的 AI 终端与工作区，免费开源",
-    "intro": "Terax 是一款免费开源的桌面应用，把终端、代码编辑器、文件浏览器、Git 工具和 AI 侧边栏合在一起。AI 面板可使用你自己的 API 密钥，或通过 LM Studio、MLX、Ollama 提供的本地模型。本评测涵盖安装、AI 设置、开发者关于隐私的说明以及可比较的选项。",
-    "metaDescription": "Terax 是 Apache-2.0 许可的桌面终端，带编辑器和 AI 智能体面板，可使用你自己的 API 密钥，或通过 LM Studio、MLX、Ollama 使用本地模型。",
-    "twitterDescription": "Terax 评测：带 AI 面板、可用本地模型的开源终端。已核对来源，未实测。",
+    "title": "Terax 评测：一个终端运行多个 AI 编程智能体",
+    "seoTitle": "Terax 评测：一个终端运行多个 AI 编程智能体",
+    "intro": "Terax 是一款免费开源的桌面终端，用于同时使用多个编程智能体。Claude Code 和 Codex 可原样运行，内置助手可使用你自己的 API 密钥，或通过 LM Studio、MLX、Ollama 使用本地模型。",
+    "metaDescription": "Terax 评测：免费的 Apache-2.0 终端，Claude Code 与 Codex 可互相交接任务，附代码审查、编辑器，内置助手支持本地模型。",
+    "twitterDescription": "Terax：同时使用多个编程智能体、在旁边审查改动的开源终端。",
     "audience": "想要免费轻量的终端、可选 AI 智能体面板，并希望在本地模型和自有 API 密钥之间选择的开发者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1709,15 +2036,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax 是以终端为核心的桌面工作区，其 AI 智能体面板可以接入本地模型。** 通过桌面安装包安装，AI 功能为可选。本评测依据官网、文档和代码仓库，并非实际测试。",
+    "leadAnswerBlock": "**据 [README](https://github.com/crynta/terax-ai)，在 Terax 中，Claude Code 和 Codex 可以互相启动为真实会话、交接工作并汇报。** 它们的改动就在终端旁审查。应用按 Apache-2.0 免费提供，支持 macOS、Windows 和 Linux。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Terax 能使用本地模型吗？",
-        "answer": "据开发者说明可以：AI 面板可指向 LM Studio、MLX 或 Ollama 的端点，也可用你自己的密钥连接云端服务商。",
+        "question": "Terax 为什么值得一试？",
+        "answer": "一个窗口管理多个智能体：Claude Code 和 Codex 能互相交接任务，每处改动都在终端旁审查。内置助手也能用 LM Studio、MLX 或 Ollama。",
         "bullets": [
-          "Apache-2.0 许可，免费，无需账号。",
+          "Apache-2.0，免费；开发者称无需账户、没有遥测。",
           "提供 macOS、Windows 和 Linux 安装包。",
-          "不使用 AI 面板时，也可当作普通终端。"
+          "任何命令行智能体都能运行；Claude Code 和 Codex 可完整跟踪。"
         ],
         "updatedDate": "2026-12-23"
       }
@@ -1740,8 +2067,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Terax 设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AI 与本地模型",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1776,7 +2119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax 是开源桌面应用，把终端、代码编辑器、Git 工具、网页预览和 AI 智能体面板放进同一个窗口。"
+            "text": "Terax 是一款开源桌面终端，在一个窗口里运行编程智能体、审查改动并编辑代码。"
           },
           {
             "type": "plain-terms",
@@ -1784,18 +2127,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "AI 面板提供计划、子智能体、以差异形式显示的文件修改，以及需要你批准的 Shell 命令。",
-          "本地模型通过 LM Studio、MLX 或 Ollama 接入；云端模型需要你自己的 API 密钥。",
-          "开发者称没有账号也没有遥测，详见“隐私与限制”。",
-          "0.9.0 版发布于 2026 年 10 月 16 日；仓库最近一次提交在 2026 年 12 月 21 日。",
-          "据 README，应用约占 7 MB 磁盘空间，基于 Tauri 和 Rust 构建。"
+          "在 macOS 和 Linux 上，Claude Code 与 Codex 可以相互启动并交接工作。",
+          "内置助手 Ask Terax 使用你的密钥，或经 LM Studio、MLX、Ollama 使用本地模型。",
+          "开发者称没有账户和遥测；见“隐私与限制”。",
+          "1.0.2 版发布于2026年12月29日；仓库最后一次提交为2026年12月30日。",
+          "据 README，应用约占 25 MB，基于 Tauri 和 Rust 构建。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Terax 进行实机测试。本文依据该项目的官方文档、代码仓库和版本发布信息。"
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "如何获取 Terax",
         "content": [
-          "**从 GitHub 发布页下载适合你系统的安装包并运行，然后打开“设置 > AI”连接服务商。** Terax 会向 GitHub 检查已签名的更新；开发者表示可以关闭。"
+          "**从 GitHub Releases 下载对应系统的安装包并运行；无需登录即可使用终端。** 模型提供商之后在 Settings > Models and keys 中添加。"
         ],
         "columns": [
           "项目",
@@ -1812,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "发布页",
-            "链接": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "链接": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "项目": "文档",
@@ -1823,7 +2172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "0.9.0 版列出 macOS 的 DMG（Apple 芯片和 Intel）、Windows 的安装程序和 MSI，以及 Linux 的 AppImage、DEB 和 RPM 文件；README 还提到 Arch（AUR）软件包和 Nix flake。官网页脚把应用标为预览版，且仍显示 0.8.6 版。"
+        "note": "1.0.2 版提供 Apple Silicon 与 Intel Mac 的 DMG、Windows 安装程序和 MSI，以及 x86_64 与 arm64 的 Linux AppImage、DEB、RPM。文档还提到 Arch（AUR）软件包和 Nix flake。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1835,11 +2184,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "项目": "最后更新",
-            "Terax": "2026年12月21日"
+            "Terax": "2026年12月30日"
           },
           {
             "项目": "许可证",
@@ -1859,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "价格",
-            "Terax": "免费；“关于”页称没有付费产品"
+            "Terax": "免费开源（Apache-2.0）"
           },
           {
             "项目": "公司",
@@ -1871,17 +2220,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "Terax 的功能",
         "content": [
-          "**Terax 把一个小型开发环境的工具装进约 7 MB 的单个窗口。** README 列出带分屏的终端、CodeMirror 6 编辑器、文件浏览器、带提交图的源码管理，以及用于本地开发服务器的网页预览。",
-          "开发者说明它不是完整的 IDE：没有调试器界面，也没有重构工具。据“关于”页，可以忽略 AI 部分，当作普通终端使用。",
-          "据“关于”页，它主要由一个人开发，在 GitHub 上的名字是 crynta。"
+          "**Terax 在你的智能体周围配备终端、编辑器、文件浏览器、Git 工具和网页预览。** 所有 Claude Code 和 Codex 会话按项目列出，可搜索。",
+          "可按回合、未提交或整个分支审查改动；可以对某行评论并发给智能体，或回到某回合之前。",
+          "Git 面板通过你自己的 `gh` 登录处理分支、工作树和拉取请求。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Terax 设置步骤",
+        "content": [
+          "**步骤依据官方文档。**"
+        ],
+        "numberedItems": [
+          "下载对应系统的文件并安装；macOS 上将 Terax 拖入“应用程序”。",
+          "启动后会打开使用登录 shell 的终端，Windows 上为 PowerShell。",
+          "在 Settings > Agents 中设置 Claude Code 或 Codex；界面会显示将要修改的每一行。",
+          "要用助手，打开 Settings > Models and keys 添加提供商。",
+          "本地模型需填写服务器地址和模型 ID，例如 Ollama 为 `http://localhost:11434/v1`。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**macOS：**13 或更高版本，Apple Silicon 或 Intel。",
+          "**Windows：**x64；缺少 WebView2 时安装程序会自动下载。",
+          "**Linux：**x86_64 或 arm64；AppImage 需要 FUSE。",
+          "**本地模型：**内存需求取决于 LM Studio、MLX 或 Ollama 运行的模型。"
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "AI 面板与本地模型",
         "content": [
-          "**据 README，AI 面板既可用你自己的密钥，也可用本地模型。** 在“设置 > AI”中选择服务商并粘贴密钥，或让 Terax 指向本地端点。",
-          "README 和文档在本地推理方面列出 LM Studio、MLX 和 Ollama，而隐私政策和“关于”页只提到 LM Studio；请查阅文档，确认你打算使用的后端。"
+          "**内置助手 Ask Terax 使用你自己的密钥或本地模型。** 在 Settings > Models and keys 中添加提供商。Claude Code 和 Codex 使用各自的登录。",
+          "本地推理方面，文档列出 LM Studio（`http://localhost:1234/v1`）、MLX（`http://127.0.0.1:8080/v1`）、Ollama（`http://localhost:11434/v1`），以及任何兼容 OpenAI 的服务器。"
         ],
         "columns": [
           "方面",
@@ -1890,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "方面": "云端服务商",
-            "README 列出的内容": "OpenAI、Anthropic、Google、Groq、xAI、OpenRouter 等"
+            "README 列出的内容": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "方面": "本地模型",
@@ -1906,7 +2279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "方面": "终端智能体",
-            "README 列出的内容": "可启动 Claude Code 并发送后续任务"
+            "README 列出的内容": "Claude Code 与 Codex 可互相启动并汇报"
           },
           {
             "方面": "记忆",
@@ -1914,19 +2287,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**交接任务。**让一个智能体启动另一个，必要时打开该会话接手。",
+          "**保留前先审查。**查看自上次以来的改动，撤销其中一部分。",
+          "**就项目提问。**按 Cmd+I（Windows 和 Linux 为 Ctrl+Shift+I）打开 Ask Terax。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**在 Windows 上指望智能体交接。**原生 Windows 上智能体还不能互相启动。",
+          "**AppImage 无法启动。**安装 FUSE，或用 `--appimage-extract-and-run` 运行。",
+          "**Wayland 下显示异常。**文档建议设置 `WEBKIT_DISABLE_DMABUF_RENDERER=1`，或改用 DEB、RPM 包。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**开发者称 Terax 没有账号、分析和后端，只有在你触发时才会发起网络请求。** PromptQuorum 没有检查网络流量。"
+          "**开发者称 Terax 没有账户和遥测；哪些内容离开你的电脑取决于你使用的功能。**"
         ],
         "items": [
-          "隐私政策称，AI 请求直接发往你配置的服务商，不经过代理；该服务商会收到你的提示词。",
-          "政策建议，若在意数据留存，可通过 LM Studio 使用本地模型，这样数据不会离开你的机器。",
-          "更新检查会连接 GitHub Releases；据政策，可在设置中关闭。",
-          "据 README 和政策，API 密钥保存在操作系统的钥匙串中。",
-          "安全页称，智能体写入文件和执行 Shell 命令需要你批准，并且本地模型端点在网络层面被视为可信，因此只应让 Terax 连接你自己控制的服务器。",
-          "Terax 以你的权限执行命令，服务条款把你所运行内容及发送给服务商内容的责任归于用户。"
+          "Ask Terax、代码补全和语音输入把请求直接发给你选的提供商；开发者称，使用本地模型时，助手的数据不离开本机。",
+          "Claude Code、Codex 等智能体按各自条款与自己的服务通信。",
+          "Terax 自身会连接 GitHub：启动时检查更新，据[数据页面](https://terax.app/docs/reference/data)该检查无法关闭；若使用 `gh`，还会查询仓库。",
+          "API 密钥在 macOS 和 Windows 上存于系统钥匙串，在 Linux 上存于仅本人可读的文件。",
+          "Ask Terax 修改文件或执行命令前需要你批准；批准后的命令不在沙箱中运行。",
+          "发送终端输出前，Terax 会替换形似密钥或令牌的文本，但开发者称模式匹配可能有遗漏。"
         ]
       },
       "vsAlternatives": {
@@ -1944,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "工具": "Terax",
-            "适合场景": "想在一个小型应用里同时拥有终端、编辑器和 AI 智能体面板，并支持本地模型",
+            "适合场景": "希望在一个应用里用多个智能体、做审查和编辑，并让助手使用本地模型",
             "价格": "免费；云端密钥费用自理"
           },
           {
@@ -1970,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Terax 免费吗？",
-            "a": "免费。“关于”页称它不是付费产品，代码为 Apache-2.0。你用自己的密钥接入的云端服务商会另行计费。"
+            "a": "是的。官网和 README 称其为 Apache-2.0 免费开源软件。所连接的云服务商另行收费。"
           },
           {
             "q": "不用 AI 面板也能用吗？",
@@ -1978,11 +2369,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Linux 有哪些安装包？",
-            "a": "0.9.0 版列出 AppImage、DEB 和 RPM 文件。README 还提到 Arch 软件包 terax-bin 和 Nix flake，并说明 AppImage 需要 FUSE。"
+            "a": "1.0.2 版提供 x86_64 与 arm64 的 AppImage、DEB 和 RPM。文档还提到 Arch 的 terax-bin 包和 Nix flake，并称 AppImage 需要 FUSE。"
           },
           {
             "q": "能完全离线使用吗？",
-            "a": "政策建议通过 LM Studio 使用本地模型，让提示词留在本机。更新检查需要联网，除非你把它关闭。"
+            "a": "助手可以运行本地模型。但启动时的更新检查仍会连接 GitHub，云端智能体也需要联网。"
           }
         ]
       },
@@ -1990,8 +2381,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "Terax 适合想要小巧免费的终端工作区、可选 AI 面板，并希望使用本地模型的开发者。",
-          "需要留意：它主要是一个人的项目，官网显示的版本号比 GitHub 旧，本地模型需要 LM Studio 或 Ollama 之类的独立服务器，而且 PromptQuorum 没有实测。"
+          "Terax 适合使用 Claude Code 或 Codex、希望在两者间分配工作并在一处检查每项改动的开发者。",
+          "需要注意：原生 Windows 上智能体交接尚不可用，本地模型需要 LM Studio 或 Ollama 等独立服务器，1.0 版本刚发布不久。"
         ]
       },
       "sources": {
@@ -2001,9 +2392,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README、许可证和安装方式。",
           "[Terax 官网](https://terax.app/) — 产品概述与下载。",
           "[文档](https://terax.app/docs) — 工作区、AI 服务商与设置。",
-          "[隐私政策](https://terax.app/privacy)和[服务条款](https://terax.app/terms) — 数据流向与责任。",
+          "[隐私政策](https://terax.app/privacy)和[数据页面](https://terax.app/docs/reference/data) — 数据流向与存储。",
           "[安全页面](https://terax.app/security) — 审批与信任说明。",
-          "[0.9.0 发布页](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — 版本、日期和文件。"
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — 版本、日期和安装文件。"
         ]
       },
       "relatedReading": {
@@ -2017,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2025,11 +2416,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-pt.webp",
-    "title": "Análise do Terax: workspace de IA no terminal com suporte a modelos locais",
-    "seoTitle": "Análise do Terax: terminal com IA para modelos locais",
-    "intro": "O Terax é um app de desktop gratuito e de código aberto que reúne terminal, editor de código, explorador de arquivos, ferramentas de Git e um painel lateral de IA. O painel pode usar suas próprias chaves de API ou modelos locais servidos por LM Studio, MLX ou Ollama. Esta análise cobre a instalação, a configuração da IA, o que o desenvolvedor diz sobre privacidade e com o que comparar.",
-    "metaDescription": "O Terax é um terminal de desktop Apache-2.0 com editor e painel de agente de IA. Usa suas chaves de API ou modelos locais via LM Studio, MLX ou Ollama.",
-    "twitterDescription": "Análise do Terax: terminal de código aberto com painel de IA que pode usar modelos locais. Fontes verificadas, sem teste prático.",
+    "title": "Análise do Terax: Claude Code e Codex em um só terminal",
+    "seoTitle": "Análise do Terax: Claude Code e Codex em um só terminal",
+    "intro": "O Terax é um terminal de desktop gratuito e de código aberto para trabalhar com vários agentes de código ao mesmo tempo. Claude Code e Codex rodam nele como são, e um assistente integrado pode usar suas chaves de API ou modelos locais via LM Studio, MLX ou Ollama.",
+    "metaDescription": "Análise do Terax: terminal grátis Apache-2.0 em que Claude Code e Codex passam trabalho um ao outro, com revisão, editor Git e modelos locais.",
+    "twitterDescription": "Terax: terminal de código aberto para vários agentes de código ao mesmo tempo, com a revisão ao lado.",
     "audience": "Desenvolvedores que querem um terminal gratuito e leve com painel de agente de IA opcional e a escolha entre modelos locais ou suas próprias chaves de API.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2044,15 +2435,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Terax é um workspace de desktop centrado no terminal, com um painel de agente de IA que pode funcionar com modelos locais.** Instala-se por um pacote de desktop e os recursos de IA são opcionais. Esta análise se baseia no site, na documentação e no repositório, não em testes práticos.",
+    "leadAnswerBlock": "**No Terax, Claude Code e Codex podem iniciar um ao outro como sessões reais, passar trabalho e reportar, segundo o [README](https://github.com/crynta/terax-ai).** As mudanças são revisadas ao lado do terminal. O app é grátis sob Apache-2.0 para macOS, Windows e Linux.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Terax pode usar modelos locais?",
-        "answer": "Sim, segundo o desenvolvedor: o painel de IA pode apontar para um endpoint do LM Studio, MLX ou Ollama, ou para provedores na nuvem com sua própria chave.",
+        "question": "Por que vale a pena testar o Terax?",
+        "answer": "Uma janela para vários agentes: Claude Code e Codex passam tarefas entre si e você revisa cada mudança ao lado do terminal. O assistente pode rodar com LM Studio, MLX ou Ollama.",
         "bullets": [
-          "Apache-2.0 e gratuito, sem conta.",
+          "Apache-2.0, grátis, sem conta nem telemetria segundo o desenvolvedor.",
           "Instaladores para macOS, Windows e Linux.",
-          "O Terax também funciona como terminal comum se você ignorar o painel de IA."
+          "Qualquer agente de linha de comando funciona; Claude Code e Codex têm acompanhamento completo."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -2075,8 +2466,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Como configurar o Terax",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "IA e modelos locais",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2111,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "O Terax é um app de desktop de código aberto que reúne terminal, editor de código, ferramentas de Git, prévia web e painel de agente de IA em uma só janela."
+            "text": "O Terax é um terminal de desktop de código aberto para rodar agentes de código, revisar as mudanças e editar em uma só janela."
           },
           {
             "type": "plain-terms",
@@ -2119,18 +2526,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "O painel de IA oferece planos, subagentes, edições de arquivos exibidas como diffs e comandos de shell que exigem sua aprovação.",
-          "Modelos locais se conectam por LM Studio, MLX ou Ollama; modelos na nuvem exigem sua própria chave de API.",
+          "No macOS e no Linux, Claude Code e Codex podem iniciar um ao outro e passar trabalho.",
+          "O Ask Terax, assistente integrado, usa sua chave ou um modelo local via LM Studio, MLX ou Ollama.",
           "O desenvolvedor afirma que não há conta nem telemetria; veja Privacidade e limites.",
-          "A versão 0.9.0 foi lançada em 16 de outubro de 2026; o último commit do repositório é de 21 de dezembro de 2026.",
-          "Segundo o README, o app ocupa cerca de 7 MB em disco e é feito com Tauri e Rust."
+          "A versão 1.0.2 saiu em 29 de dezembro de 2026; o último commit é de 30 de dezembro de 2026.",
+          "O app ocupa cerca de 25 MB e é feito com Tauri e Rust, segundo o README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Terax na prática. Esta análise se baseia na documentação, no repositório e nas versões publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Obter o Terax",
         "content": [
-          "**Baixe o instalador do seu sistema na página de Releases do GitHub, execute-o e abra Configurações > IA para conectar um provedor.** O Terax consulta o GitHub em busca de atualizações assinadas; o desenvolvedor diz que isso pode ser desativado."
+          "**Baixe o instalador do seu sistema no GitHub Releases e execute; o terminal funciona sem login.** O provedor é conectado depois em Settings > Models and keys."
         ],
         "columns": [
           "Item",
@@ -2147,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Versões",
-            "Link": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "Link": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "Item": "Documentação",
@@ -2158,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "A versão 0.9.0 lista um DMG para macOS (Apple silicon e Intel), um instalador e MSI para Windows e arquivos AppImage, DEB e RPM para Linux; o README cita também um pacote do Arch (AUR) e um flake do Nix. O rodapé do site classifica o app como prévia e ainda mostra a versão 0.8.6."
+        "note": "A versão 1.0.2 traz DMG para Macs Apple Silicon e Intel, instalador e MSI para Windows e AppImage, DEB e RPM para Linux (x86_64 e arm64). A documentação cita ainda um pacote Arch (AUR) e um flake Nix."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2170,11 +2583,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "Atributo": "Última atualização",
-            "Terax": "21 de dezembro de 2026"
+            "Terax": "30 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2194,7 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Preço",
-            "Terax": "Gratuito; a página Sobre diz que não há produto pago"
+            "Terax": "Grátis e de código aberto (Apache-2.0)"
           },
           {
             "Atributo": "Empresa",
@@ -2206,17 +2619,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "O que o Terax faz",
         "content": [
-          "**O Terax reúne as ferramentas de um pequeno ambiente de desenvolvimento em uma janela de cerca de 7 MB.** O README cita um terminal com painéis divididos, um editor CodeMirror 6, um explorador de arquivos, controle de versão com gráfico de commits e uma prévia web para servidores de desenvolvimento locais.",
-          "O desenvolvedor diz que não é uma IDE completa: não há interface de depuração nem ferramentas de refatoração. Segundo a página Sobre, ele pode ser usado como terminal comum, ignorando a parte de IA.",
-          "Segundo a página Sobre, é desenvolvido principalmente por uma pessoa, que aparece como crynta no GitHub."
+          "**O Terax coloca terminal, editor, explorador de arquivos, ferramentas Git e prévia web em volta dos seus agentes.** Todas as sessões do Claude Code e do Codex aparecem em uma lista por projeto, com busca.",
+          "Dá para revisar mudanças por rodada, sem commit ou do branch inteiro; comentar uma linha, enviar ao agente ou voltar para antes de uma rodada.",
+          "O painel Git cuida de branches, worktrees e pull requests com seu próprio login do `gh`."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Terax",
+        "content": [
+          "**Os passos seguem a documentação oficial.**"
+        ],
+        "numberedItems": [
+          "Baixe o arquivo do seu sistema e instale; no macOS, arraste o Terax para Aplicativos.",
+          "Abra o Terax; ele mostra um terminal com seu shell de login, ou PowerShell no Windows.",
+          "Em Settings > Agents, configure o Claude Code ou o Codex; a tela mostra cada linha que será alterada.",
+          "Para o assistente, abra Settings > Models and keys e adicione um provedor.",
+          "Para um modelo local, informe o endereço do servidor e o ID do modelo, por exemplo Ollama em `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**macOS:** 13 ou superior, Apple Silicon ou Intel.",
+          "**Windows:** x64; o instalador baixa o WebView2 se faltar.",
+          "**Linux:** x86_64 ou arm64; o AppImage precisa de FUSE.",
+          "**Modelos locais:** a memória depende do modelo rodando no seu servidor LM Studio, MLX ou Ollama."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "Painel de IA e modelos locais",
         "content": [
-          "**Segundo o README, o painel de IA pode funcionar com suas próprias chaves ou com modelos locais.** Em Configurações > IA você escolhe um provedor e cola uma chave, ou aponta o Terax para um endpoint local.",
-          "O README e a documentação citam LM Studio, MLX e Ollama para inferência local, enquanto a política de privacidade e a página Sobre mencionam apenas o LM Studio; consulte a documentação do backend que pretende usar."
+          "**O assistente integrado, Ask Terax, usa suas chaves ou modelos locais.** O provedor é adicionado em Settings > Models and keys. Claude Code e Codex usam o próprio login.",
+          "Para inferência local, a documentação lista LM Studio (`http://localhost:1234/v1`), MLX (`http://127.0.0.1:8080/v1`) e Ollama (`http://localhost:11434/v1`), além de qualquer servidor compatível com OpenAI."
         ],
         "columns": [
           "Área",
@@ -2225,7 +2662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Área": "Provedores na nuvem",
-            "O que o README lista": "OpenAI, Anthropic, Google, Groq, xAI, OpenRouter e outros"
+            "O que o README lista": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "Área": "Modelos locais",
@@ -2241,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Área": "Agentes no terminal",
-            "O que o README lista": "Pode iniciar o Claude Code e enviar tarefas"
+            "O que o README lista": "Claude Code e Codex iniciam um ao outro e reportam"
           },
           {
             "Área": "Memória",
@@ -2249,19 +2686,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Delegar uma tarefa.** Peça a um agente que inicie o outro, abra essa sessão e assuma se precisar.",
+          "**Revisar antes de manter.** Veja o que mudou desde a última vez e desfaça um trecho.",
+          "**Perguntar sobre o projeto.** Cmd+I (Ctrl+Shift+I no Windows e Linux) abre o Ask Terax."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar a passagem no Windows.** No Windows nativo os agentes ainda não iniciam um ao outro.",
+          "**O AppImage não abre.** Instale o FUSE ou use `--appimage-extract-and-run`.",
+          "**Falhas gráficas no Wayland.** A documentação sugere `WEBKIT_DISABLE_DMABUF_RENDERER=1` ou o pacote DEB ou RPM."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O desenvolvedor afirma que o Terax não tem conta, análise nem backend, e que as requisições de rede só ocorrem quando você as aciona.** A PromptQuorum não inspecionou o tráfego."
+          "**Segundo o desenvolvedor, o Terax não tem conta nem telemetria; o que sai do seu computador depende dos recursos usados.**"
         ],
         "items": [
-          "A política de privacidade diz que as requisições de IA vão direto ao provedor configurado, sem proxy; esse provedor recebe o seu prompt.",
-          "A política aconselha usar um modelo local via LM Studio se a retenção importa, pois assim nada sai da sua máquina.",
-          "As verificações de atualização contatam o GitHub Releases; segundo a política, podem ser desativadas nas configurações.",
-          "As chaves de API ficam no chaveiro do sistema operacional, segundo o README e a política.",
-          "A página de segurança diz que gravações de arquivos e comandos de shell do agente exigem sua aprovação, e que endpoints de modelos locais são considerados confiáveis na camada de rede, então aponte o Terax apenas para servidores que você controla.",
-          "O Terax executa comandos com as suas permissões, e os termos atribuem a você a responsabilidade pelo que executa e envia aos provedores."
+          "Ask Terax, autocompletar e voz enviam os pedidos direto ao provedor escolhido; com modelo local, segundo o desenvolvedor, o assistente não envia nada para fora.",
+          "Claude Code, Codex e outros agentes falam com os próprios serviços, sob os termos deles.",
+          "Por conta própria, o Terax acessa o GitHub: uma checagem de atualização na inicialização, que segundo a [página de dados](https://terax.app/docs/reference/data) não pode ser desligada, e consultas ao repositório se você usa `gh`.",
+          "As chaves de API ficam no chaveiro do sistema no macOS e no Windows e em um arquivo legível só pelo seu usuário no Linux.",
+          "O Ask Terax pede aprovação antes de alterar arquivos ou rodar comandos; um comando aprovado não roda em sandbox.",
+          "O Terax substitui textos que parecem chave ou token antes de enviar a saída do terminal, mas o desenvolvedor avisa que o padrão pode falhar."
         ]
       },
       "vsAlternatives": {
@@ -2279,7 +2734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Ferramenta": "Terax",
-            "Escolha se": "Você quer terminal, editor e painel de agente de IA em um app pequeno, com suporte a modelos locais",
+            "Escolha se": "Você quer vários agentes, revisão e editor em um app, com modelos locais no assistente",
             "Preço": "Gratuito; as chaves da nuvem você paga"
           },
           {
@@ -2305,7 +2760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Terax é gratuito?",
-            "a": "Sim. A página Sobre diz que não é um produto pago e o código é Apache-2.0. Provedores na nuvem que você conecta com sua própria chave cobram à parte."
+            "a": "Sim. O site e o README o apresentam como grátis e de código aberto sob Apache-2.0. Provedores na nuvem cobram à parte."
           },
           {
             "q": "Funciona sem o painel de IA?",
@@ -2313,11 +2768,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais pacotes existem para Linux?",
-            "a": "A versão 0.9.0 lista arquivos AppImage, DEB e RPM. O README também cita o pacote do Arch terax-bin e um flake do Nix, e diz que o AppImage precisa do FUSE."
+            "a": "A versão 1.0.2 traz AppImage, DEB e RPM para x86_64 e arm64. A documentação cita também o pacote terax-bin do Arch e um flake Nix, e diz que o AppImage precisa de FUSE."
           },
           {
             "q": "Funciona totalmente offline?",
-            "a": "A política indica um modelo local via LM Studio para manter os prompts na sua máquina. As verificações de atualização precisam de rede, a menos que você as desative."
+            "a": "O assistente pode rodar com um modelo local. A checagem de atualização na inicialização ainda acessa o GitHub, e agentes na nuvem precisam de conexão."
           }
         ]
       },
@@ -2325,8 +2780,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O Terax serve a desenvolvedores que querem um workspace de terminal pequeno e gratuito, com painel de IA opcional e a opção de modelos locais.",
-          "As ressalvas: é principalmente o projeto de uma pessoa, o site ainda mostra números de versão mais antigos que o GitHub, modelos locais exigem um servidor separado como LM Studio ou Ollama, e a PromptQuorum não o testou."
+          "O Terax serve a desenvolvedores que usam Claude Code ou Codex e querem dividir o trabalho entre eles e conferir cada mudança no mesmo lugar.",
+          "Considere: a passagem entre agentes ainda não funciona no Windows nativo, modelos locais exigem um servidor à parte como LM Studio ou Ollama e a versão 1.0 é recente."
         ]
       },
       "sources": {
@@ -2336,9 +2791,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README, licença e opções de instalação.",
           "[Site do Terax](https://terax.app/) — visão geral do produto e downloads.",
           "[Documentação](https://terax.app/docs) — workspace, provedores de IA e configurações.",
-          "[Política de privacidade](https://terax.app/privacy) e [termos](https://terax.app/terms) — fluxo de dados e responsabilidades.",
+          "[Política de privacidade](https://terax.app/privacy) e [página de dados](https://terax.app/docs/reference/data) — fluxo e armazenamento de dados.",
           "[Página de segurança](https://terax.app/security) — aprovações e notas de confiança.",
-          "[Versão 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — versão, data e arquivos."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — versão, data e arquivos."
         ]
       },
       "relatedReading": {
@@ -2352,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2360,11 +2815,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-ar.webp",
-    "title": "مراجعة Terax: مساحة عمل بالذكاء الاصطناعي في الطرفية مع دعم النماذج المحلية",
-    "seoTitle": "مراجعة Terax: طرفية ذكاء اصطناعي للنماذج المحلية",
-    "intro": "Terax تطبيق مكتبي مجاني ومفتوح المصدر يجمع الطرفية ومحرر الأكواد ومستكشف الملفات وأدوات Git ولوحة جانبية للذكاء الاصطناعي. يمكن للوحة استخدام مفاتيح API الخاصة بك أو نماذج محلية تقدمها LM Studio أو MLX أو Ollama. تتناول هذه المراجعة التثبيت وإعداد الذكاء الاصطناعي وما يقوله المطوّر عن الخصوصية وما يمكن المقارنة به.",
-    "metaDescription": "Terax طرفية مكتبية بترخيص Apache-2.0 مع محرر ولوحة وكيل ذكاء اصطناعي، تعمل بمفاتيح API الخاصة بك أو بنماذج محلية عبر LM Studio أو MLX أو Ollama.",
-    "twitterDescription": "مراجعة Terax: طرفية مفتوحة المصدر بلوحة ذكاء اصطناعي تستخدم نماذج محلية. المصادر مفحوصة دون اختبار عملي.",
+    "title": "مراجعة Terax: تشغيل Claude Code وCodex في طرفية واحدة",
+    "seoTitle": "مراجعة Terax: تشغيل Claude Code وCodex في طرفية واحدة",
+    "intro": "Terax طرفية مكتبية مجانية ومفتوحة المصدر للعمل مع عدة وكلاء برمجة في آن واحد. يعمل فيها Claude Code وCodex كما هما، ويمكن لمساعدها المدمج استخدام مفاتيح API الخاصة بك أو نماذج محلية عبر LM Studio أو MLX أو Ollama.",
+    "metaDescription": "مراجعة Terax: طرفية مجانية برخصة Apache-2.0 يتبادل فيها Claude Code وCodex المهام، مع مراجعة الكود ومحرر ونماذج محلية.",
+    "twitterDescription": "Terax: طرفية مفتوحة المصدر لتشغيل عدة وكلاء برمجة معاً مع مراجعة التغييرات بجانبها.",
     "audience": "المطورون الذين يريدون طرفية مجانية وخفيفة مع لوحة وكيل ذكاء اصطناعي اختيارية، والاختيار بين النماذج المحلية ومفاتيح API الخاصة بهم.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2379,15 +2834,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax مساحة عمل مكتبية تتمحور حول الطرفية، ولوحة وكيل الذكاء الاصطناعي فيها تعمل مع نماذج محلية.** يُثبَّت من حزمة مكتبية، وميزات الذكاء الاصطناعي اختيارية. تعتمد هذه المراجعة على الموقع والتوثيق والمستودع، وليس على اختبار عملي.",
+    "leadAnswerBlock": "**في Terax يستطيع Claude Code وCodex أن يشغّل أحدهما الآخر كجلسة حقيقية ويسلّمه العمل ويستلم التقرير، وفق [ملف README](https://github.com/crynta/terax-ai).** وتُراجَع تغييراتهما بجانب الطرفية مباشرة. التطبيق مجاني برخصة Apache-2.0 على macOS وWindows وLinux.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يستطيع Terax استخدام النماذج المحلية؟",
-        "answer": "نعم بحسب المطوّر: يمكن للوحة الذكاء الاصطناعي الاتصال بنقطة نهاية من LM Studio أو MLX أو Ollama، أو بمزودي السحابة بمفتاحك الخاص.",
+        "question": "لماذا يستحق Terax التجربة؟",
+        "answer": "نافذة واحدة لعدة وكلاء: يتبادل Claude Code وCodex المهام وتراجع كل تغيير بجانب الطرفية. ويمكن لمساعده المدمج العمل مع LM Studio أو MLX أو Ollama.",
         "bullets": [
-          "ترخيص Apache-2.0 ومجاني دون حساب.",
+          "رخصة Apache-2.0، مجاني، وبلا حساب أو قياس عن بُعد وفق المطوّر.",
           "مثبّتات لأنظمة macOS وWindows وLinux.",
-          "يعمل Terax أيضًا كطرفية عادية إذا تجاهلت لوحة الذكاء الاصطناعي."
+          "يعمل فيه أي وكيل سطر أوامر؛ ويُتابَع Claude Code وCodex بالكامل."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -2410,8 +2865,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "خطوات إعداد Terax",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "الذكاء الاصطناعي والنماذج المحلية",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2446,7 +2917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax تطبيق مكتبي مفتوح المصدر يضع الطرفية ومحرر الأكواد وأدوات Git ومعاينة الويب ولوحة وكيل الذكاء الاصطناعي في نافذة واحدة."
+            "text": "Terax طرفية مكتبية مفتوحة المصدر لتشغيل وكلاء البرمجة ومراجعة تغييراتهم وتحرير الكود في نافذة واحدة."
           },
           {
             "type": "plain-terms",
@@ -2454,18 +2925,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "تقدّم لوحة الذكاء الاصطناعي خططًا ووكلاء فرعيين وتعديلات ملفات تظهر كفروق وأوامر shell تحتاج موافقتك.",
-          "تُربط النماذج المحلية عبر LM Studio أو MLX أو Ollama، أما نماذج السحابة فتحتاج مفتاح API الخاص بك.",
-          "يذكر المطوّر أنه لا حساب ولا قياس عن بُعد؛ راجع الخصوصية والقيود.",
-          "صدر الإصدار 0.9.0 في 16 أكتوبر 2026، وكان آخر التزام في المستودع في 21 ديسمبر 2026.",
-          "بحسب README يشغل التطبيق نحو 7 MB على القرص ويعتمد على Tauri وRust."
+          "على macOS وLinux يستطيع Claude Code وCodex تشغيل أحدهما الآخر وتمرير العمل.",
+          "يستخدم المساعد المدمج Ask Terax مفتاحك أو نموذجاً محلياً عبر LM Studio أو MLX أو Ollama.",
+          "يقول المطوّر إنه لا حساب ولا قياس عن بُعد؛ انظر الخصوصية والقيود.",
+          "صدر الإصدار 1.0.2 في 29 ديسمبر 2026، وآخر commit في 30 ديسمبر 2026.",
+          "حجم التطبيق نحو 25 MB وهو مبني بـ Tauri وRust وفق ملف README."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum Terax عملياً. تستند هذه المراجعة إلى وثائق المشروع ومستودعه وإصداراته."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "الحصول على Terax",
         "content": [
-          "**نزّل المثبّت المناسب لنظامك من صفحة Releases على GitHub ثم شغّله وافتح الإعدادات > الذكاء الاصطناعي لربط مزوّد.** يتحقق Terax من GitHub بحثًا عن تحديثات موقّعة، ويقول المطوّر إنه يمكن إيقاف ذلك."
+          "**نزّل مثبّت نظامك من GitHub Releases وشغّله؛ تعمل الطرفية دون تسجيل دخول.** وتضيف المزوّد لاحقاً من Settings > Models and keys."
         ],
         "columns": [
           "البند",
@@ -2482,7 +2959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "الإصدارات",
-            "الرابط": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "الرابط": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "البند": "التوثيق",
@@ -2493,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "يعرض الإصدار 0.9.0 ملف DMG لنظام macOS (Apple silicon وIntel) ومثبّت Windows وMSI وملفات AppImage وDEB وRPM لنظام Linux، ويذكر README أيضًا حزمة Arch (AUR) وNix flake. يصف تذييل الموقع التطبيق بأنه نسخة معاينة ولا يزال يعرض الإصدار 0.8.6."
+        "note": "يضم الإصدار 1.0.2 ملفات DMG لأجهزة Apple Silicon وIntel، ومثبّت Windows وملف MSI، وحزم AppImage وDEB وRPM لنظام Linux (x86_64 وarm64). وتذكر الوثائق أيضاً حزمة Arch (AUR) وflake لـ Nix."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2505,11 +2982,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "البند": "آخر تحديث",
-            "Terax": "21 ديسمبر 2026"
+            "Terax": "30 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2529,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "السعر",
-            "Terax": "مجاني؛ تقول صفحة «حول» إنه لا يوجد منتج مدفوع"
+            "Terax": "مجاني ومفتوح المصدر (Apache-2.0)"
           },
           {
             "البند": "الشركة",
@@ -2541,17 +3018,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "ماذا يفعل Terax",
         "content": [
-          "**يجمع Terax أدوات بيئة تطوير صغيرة في نافذة واحدة بحجم نحو 7 MB.** يذكر README طرفية بألواح مقسّمة ومحرر CodeMirror 6 ومستكشف ملفات وإدارة إصدارات برسم بياني للالتزامات ومعاينة ويب لخوادم التطوير المحلية.",
-          "يقول المطوّر إنه ليس بيئة تطوير متكاملة كاملة: لا توجد واجهة لتصحيح الأخطاء ولا أدوات إعادة هيكلة. وبحسب صفحة «حول» يمكن استخدامه كطرفية عادية مع تجاهل جانب الذكاء الاصطناعي.",
-          "بحسب صفحة «حول» يطوّره في الغالب شخص واحد يظهر باسم crynta على GitHub."
+          "**يحيط Terax وكلاءك بطرفية ومحرر ومستكشف ملفات وأدوات Git ومعاينة ويب.** وتظهر كل جلسات Claude Code وCodex في قائمة حسب المشروع مع بحث.",
+          "يمكن مراجعة التغييرات لكل دور أو غير المودَعة أو للفرع كله، والتعليق على سطر وإرساله إلى الوكيل، أو الرجوع إلى ما قبل الدور.",
+          "تدير لوحة Git الفروع وأشجار العمل وطلبات الدمج عبر تسجيل دخولك في `gh`."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد Terax",
+        "content": [
+          "**تتبع هذه الخطوات الوثائق الرسمية.**"
+        ],
+        "numberedItems": [
+          "نزّل ملف نظامك وثبّته؛ وعلى macOS اسحب Terax إلى مجلد التطبيقات.",
+          "شغّل Terax لتظهر طرفية بالصدفة الافتراضية، أو PowerShell على Windows.",
+          "من Settings > Agents أعدّ Claude Code أو Codex؛ تعرض الشاشة كل سطر سيتغير.",
+          "للمساعد افتح Settings > Models and keys وأضف مزوّداً.",
+          "للنموذج المحلي أدخل عنوان الخادم ومعرّف النموذج، مثل Ollama على `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**macOS:** الإصدار 13 أو أحدث، Apple Silicon أو Intel.",
+          "**Windows:** x64؛ ينزّل المثبّت WebView2 إن لم يكن موجوداً.",
+          "**Linux:** x86_64 أو arm64؛ ويحتاج AppImage إلى FUSE.",
+          "**النماذج المحلية:** تتوقف الذاكرة على النموذج الذي يشغّله خادم LM Studio أو MLX أو Ollama."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "لوحة الذكاء الاصطناعي والنماذج المحلية",
         "content": [
-          "**بحسب README تعمل لوحة الذكاء الاصطناعي بمفاتيحك الخاصة أو بنماذج محلية.** من الإعدادات > الذكاء الاصطناعي تختار مزوّدًا وتلصق مفتاحًا، أو توجّه Terax إلى نقطة نهاية محلية.",
-          "يذكر README والتوثيق LM Studio وMLX وOllama للاستدلال المحلي، بينما تذكر سياسة الخصوصية وصفحة «حول» LM Studio فقط؛ راجع التوثيق للواجهة الخلفية التي تنوي استخدامها."
+          "**يعمل المساعد المدمج Ask Terax بمفاتيحك أو بنماذج محلية.** تضيف المزوّد من Settings > Models and keys. أما Claude Code وCodex فيستخدمان تسجيل دخولهما.",
+          "للاستدلال المحلي تذكر الوثائق LM Studio (`http://localhost:1234/v1`) وMLX (`http://127.0.0.1:8080/v1`) وOllama (`http://localhost:11434/v1`) وأي خادم متوافق مع OpenAI."
         ],
         "columns": [
           "المجال",
@@ -2560,7 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "المجال": "مزودو السحابة",
-            "ما يذكره README": "OpenAI وAnthropic وGoogle وGroq وxAI وOpenRouter وغيرها"
+            "ما يذكره README": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "المجال": "النماذج المحلية",
@@ -2576,7 +3077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "المجال": "وكلاء الطرفية",
-            "ما يذكره README": "يشغّل Claude Code ويرسل إليه مهام لاحقة"
+            "ما يذكره README": "Claude Code وCodex يشغّل أحدهما الآخر ويقدّم تقريراً"
           },
           {
             "المجال": "الذاكرة",
@@ -2584,19 +3085,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تفويض مهمة.** اطلب من وكيل تشغيل الآخر، ثم افتح تلك الجلسة وتولَّها عند الحاجة.",
+          "**راجع قبل الاعتماد.** اطّلع على ما تغيّر منذ آخر مرة وتراجع عن جزء منه.",
+          "**اسأل عن مشروعك.** اضغط Cmd+I (أو Ctrl+Shift+I على Windows وLinux) لفتح Ask Terax."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**توقّع التسليم على Windows.** على Windows الأصلي لا يستطيع الوكلاء بعد تشغيل بعضهم.",
+          "**AppImage لا يعمل.** ثبّت FUSE أو شغّله بالخيار `--appimage-extract-and-run`.",
+          "**خلل العرض على Wayland.** تقترح الوثائق `WEBKIT_DISABLE_DMABUF_RENDERER=1` أو حزمة DEB أو RPM."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يقول المطوّر إن Terax بلا حساب وبلا تحليلات وبلا خادم خلفي، وإن طلبات الشبكة لا تحدث إلا عندما تُطلقها أنت.** لم تفحص PromptQuorum حركة الشبكة."
+          "**يقول المطوّر إن Terax بلا حساب ولا قياس عن بُعد؛ وما يغادر جهازك يتوقف على الميزات التي تستخدمها.**"
         ],
         "items": [
-          "تقول سياسة الخصوصية إن طلبات الذكاء الاصطناعي تذهب مباشرة إلى المزوّد الذي ضبطته دون وسيط، وإن هذا المزوّد يتلقى موجّهك.",
-          "تنصح السياسة باستخدام نموذج محلي عبر LM Studio إذا كان الاحتفاظ بالبيانات مهمًا، لأن شيئًا لن يغادر جهازك حينها.",
-          "تتصل فحوصات التحديث بـ GitHub Releases، وبحسب السياسة يمكن إيقافها من الإعدادات.",
-          "تُخزَّن مفاتيح API في سلسلة مفاتيح نظام التشغيل بحسب README والسياسة.",
-          "تقول صفحة الأمان إن كتابة الملفات وأوامر shell من الوكيل تحتاج موافقتك، وإن نقاط نهاية النماذج المحلية موثوقة على مستوى الشبكة، لذا وجّه Terax فقط إلى خوادم تتحكم بها.",
-          "ينفّذ Terax الأوامر بصلاحياتك، وتحمّلك الشروط مسؤولية ما تشغّله وما ترسله إلى المزودين."
+          "يرسل Ask Terax والإكمال التلقائي والإدخال الصوتي الطلبات مباشرة إلى المزوّد الذي اخترته؛ ومع نموذج محلي، وفق المطوّر، لا يخرج شيء من جهازك عبر المساعد.",
+          "يتصل Claude Code وCodex والوكلاء الآخرون بخدماتهم وفق شروطها.",
+          "يتصل Terax من تلقاء نفسه بـ GitHub: فحص للتحديثات عند التشغيل لا يمكن إيقافه وفق [صفحة البيانات](https://terax.app/docs/reference/data)، واستعلامات عن المستودع إن كنت تستخدم `gh`.",
+          "تُحفظ مفاتيح API في سلسلة مفاتيح النظام على macOS وWindows، وفي ملف لا يقرؤه إلا مستخدمك على Linux.",
+          "يطلب Ask Terax موافقتك قبل تعديل الملفات أو تشغيل الأوامر؛ والأمر الموافَق عليه لا يعمل في بيئة معزولة.",
+          "يستبدل Terax النصوص التي تشبه المفاتيح أو الرموز قبل إرسال مخرجات الطرفية، لكن المطوّر يقول إن المطابقة قد تفوّت بعضها."
         ]
       },
       "vsAlternatives": {
@@ -2614,7 +3133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الأداة": "Terax",
-            "اخترها إذا": "تريد طرفية ومحررًا ولوحة وكيل ذكاء اصطناعي في تطبيق صغير مع دعم النماذج المحلية",
+            "اخترها إذا": "تريد عدة وكلاء ومراجعة ومحرراً في تطبيق واحد، مع نماذج محلية للمساعد",
             "السعر": "مجاني؛ مفاتيح السحابة على حسابك"
           },
           {
@@ -2640,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل Terax مجاني؟",
-            "a": "نعم. تقول صفحة «حول» إنه ليس منتجًا مدفوعًا، والكود بترخيص Apache-2.0. أما مزودو السحابة الذين تربطهم بمفتاحك فيحاسبونك على حدة."
+            "a": "نعم. يصفه الموقع وملف README بأنه مجاني ومفتوح المصدر برخصة Apache-2.0. ويحاسبك أي مزوّد سحابي تربطه على حدة."
           },
           {
             "q": "هل يعمل دون لوحة الذكاء الاصطناعي؟",
@@ -2648,11 +3167,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما حزم Linux المتاحة؟",
-            "a": "يعرض الإصدار 0.9.0 ملفات AppImage وDEB وRPM. ويذكر README أيضًا حزمة Arch باسم terax-bin وNix flake، ويقول إن AppImage يحتاج FUSE."
+            "a": "يضم الإصدار 1.0.2 حزم AppImage وDEB وRPM لمعماريتي x86_64 وarm64. وتذكر الوثائق حزمة terax-bin في Arch وflake لـ Nix، وتقول إن AppImage يحتاج FUSE."
           },
           {
             "q": "هل يعمل دون اتصال بالكامل؟",
-            "a": "تشير السياسة إلى نموذج محلي عبر LM Studio لإبقاء الموجّهات على جهازك. تحتاج فحوصات التحديث إلى شبكة ما لم توقفها."
+            "a": "يمكن تشغيل المساعد بنموذج محلي. لكن فحص التحديث عند التشغيل يتصل بـ GitHub، وتحتاج الوكلاء السحابية إلى اتصال."
           }
         ]
       },
@@ -2660,8 +3179,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يناسب Terax المطورين الذين يريدون مساحة عمل طرفية صغيرة ومجانية مع لوحة ذكاء اصطناعي اختيارية وخيار النماذج المحلية.",
-          "التحفظات: هو في الغالب مشروع شخص واحد، ويعرض الموقع أرقام إصدارات أقدم من GitHub، وتحتاج النماذج المحلية إلى خادم منفصل مثل LM Studio أو Ollama، ولم تختبره PromptQuorum."
+          "يناسب Terax المطورين الذين يستخدمون Claude Code أو Codex ويريدون توزيع العمل بينهما ومراجعة كل تغيير في مكان واحد.",
+          "ضع في اعتبارك: تسليم العمل بين الوكلاء لا يعمل بعد على Windows الأصلي، والنماذج المحلية تحتاج خادماً منفصلاً مثل LM Studio أو Ollama، والإصدار 1.0 حديث."
         ]
       },
       "sources": {
@@ -2671,9 +3190,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README والترخيص وخيارات التثبيت.",
           "[موقع Terax](https://terax.app/) — نظرة عامة على المنتج والتنزيلات.",
           "[التوثيق](https://terax.app/docs) — مساحة العمل ومزودو الذكاء الاصطناعي والإعدادات.",
-          "[سياسة الخصوصية](https://terax.app/privacy) و[الشروط](https://terax.app/terms) — تدفق البيانات والمسؤوليات.",
+          "[سياسة الخصوصية](https://terax.app/privacy) و[صفحة البيانات](https://terax.app/docs/reference/data) — تدفق البيانات وتخزينها.",
           "[صفحة الأمان](https://terax.app/security) — الموافقات وملاحظات الثقة.",
-          "[الإصدار 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — الإصدار والتاريخ والملفات."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — الإصدار والتاريخ والملفات."
         ]
       },
       "relatedReading": {
@@ -2687,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2695,11 +3214,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/terax-review-hero-ko.webp",
-    "title": "Terax 리뷰: 로컬 모델을 지원하는 터미널 중심 AI 워크스페이스",
-    "seoTitle": "Terax 리뷰: 로컬 모델을 지원하는 AI 터미널 워크스페이스",
-    "intro": "Terax는 터미널, 코드 편집기, 파일 탐색기, Git 도구, AI 사이드 패널을 하나로 묶은 무료 오픈소스 데스크톱 앱입니다. 패널은 직접 발급한 API 키나 LM Studio, MLX, Ollama가 제공하는 로컬 모델을 사용할 수 있습니다. 이 리뷰는 설치, AI 설정, 개발자의 개인정보 관련 설명, 비교 대상을 다룹니다.",
-    "metaDescription": "Terax는 편집기와 AI 에이전트 패널을 갖춘 Apache-2.0 데스크톱 터미널입니다. 직접 만든 API 키 또는 LM Studio, MLX, Ollama의 로컬 모델로 동작합니다.",
-    "twitterDescription": "Terax 리뷰: 로컬 모델을 쓸 수 있는 AI 패널의 오픈소스 터미널. 출처 확인, 직접 테스트 안 함.",
+    "title": "Terax 리뷰: Claude Code와 Codex를 한 터미널에서",
+    "seoTitle": "Terax 리뷰: Claude Code와 Codex를 한 터미널에서",
+    "intro": "Terax는 여러 코딩 에이전트를 동시에 쓰기 위한 무료 오픈소스 데스크톱 터미널입니다. Claude Code와 Codex가 그대로 실행되며, 내장 도우미는 내 API 키나 LM Studio, MLX, Ollama의 로컬 모델을 쓸 수 있습니다.",
+    "metaDescription": "Terax 리뷰: Claude Code와 Codex가 작업을 주고받는 무료 Apache-2.0 터미널. 코드 검토, 에디터, 로컬 모델을 쓰는 도우미를 갖췄습니다.",
+    "twitterDescription": "Terax: 여러 코딩 에이전트를 동시에 돌리고 바로 옆에서 검토하는 오픈소스 터미널.",
     "audience": "무료이고 가벼운 터미널과 선택형 AI 에이전트 패널을 원하며, 로컬 모델이나 자신의 API 키 중에서 고르려는 개발자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2714,15 +3233,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Terax는 터미널 중심의 데스크톱 워크스페이스이며, AI 에이전트 패널은 로컬 모델로도 동작할 수 있습니다.** 데스크톱 패키지로 설치하고 AI 기능은 선택 사항입니다. 이 리뷰는 웹사이트, 문서, 저장소를 바탕으로 하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**[README](https://github.com/crynta/terax-ai)에 따르면 Terax에서는 Claude Code와 Codex가 서로를 실제 세션으로 실행해 작업을 넘기고 보고받을 수 있습니다.** 변경 내용은 터미널 바로 옆에서 검토합니다. Apache-2.0 무료 앱이며 macOS, Windows, Linux를 지원합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Terax는 로컬 모델을 쓸 수 있습니까?",
-        "answer": "개발자에 따르면 가능합니다. AI 패널은 LM Studio, MLX, Ollama 엔드포인트나 본인 키를 쓰는 클라우드 제공업체에 연결할 수 있습니다.",
+        "question": "Terax를 써 볼 이유는?",
+        "answer": "여러 에이전트를 한 창에서 다루는 점입니다. Claude Code와 Codex가 작업을 주고받고, 변경은 터미널 옆에서 검토합니다. 내장 도우미는 LM Studio, MLX, Ollama로도 동작합니다.",
         "bullets": [
-          "Apache-2.0, 무료이며 계정 불필요.",
-          "macOS, Windows, Linux용 설치 파일 제공.",
-          "AI 패널을 쓰지 않으면 일반 터미널로도 동작."
+          "Apache-2.0 무료이며, 개발자에 따르면 계정과 원격 수집이 없습니다.",
+          "macOS, Windows, Linux 설치 파일 제공.",
+          "어떤 명령줄 에이전트도 실행되며 Claude Code와 Codex는 완전히 추적됩니다."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -2745,8 +3264,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-terax"
       },
       {
+        "label": "Terax 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AI와 로컬 모델",
         "anchor": "ai-and-local-models"
+      },
+      {
+        "label": "활용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2781,7 +3316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Terax는 터미널, 코드 편집기, Git 도구, 웹 미리보기, AI 에이전트 패널을 한 창에 담은 오픈소스 데스크톱 앱입니다."
+            "text": "Terax는 코딩 에이전트를 실행하고 변경을 검토하며 코드를 편집하는 오픈소스 데스크톱 터미널입니다."
           },
           {
             "type": "plain-terms",
@@ -2789,18 +3324,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "AI 패널은 계획, 하위 에이전트, 차이(diff)로 보이는 파일 수정, 승인이 필요한 셸 명령을 제공합니다.",
-          "로컬 모델은 LM Studio, MLX, Ollama로 연결하고 클라우드 모델에는 본인의 API 키가 필요합니다.",
-          "개발자는 계정도 텔레메트리도 없다고 밝힙니다. 「개인정보와 한계」를 참고하세요.",
-          "버전 0.9.0은 2026년 10월 16일에 공개되었고, 저장소의 마지막 커밋은 2026년 12월 21일입니다.",
-          "README에 따르면 앱은 디스크에서 약 7MB이며 Tauri와 Rust로 만들어졌습니다."
+          "macOS와 Linux에서는 Claude Code와 Codex가 서로를 실행해 작업을 넘길 수 있습니다.",
+          "내장 도우미 Ask Terax는 내 키나 LM Studio, MLX, Ollama의 로컬 모델을 씁니다.",
+          "개발자는 계정과 원격 수집이 없다고 밝힙니다. 개인정보와 제한 사항을 참고하세요.",
+          "1.0.2 버전은 2026년 12월 29일에 나왔고 마지막 커밋은 2026년 12월 30일입니다.",
+          "README에 따르면 앱 크기는 약 25 MB이며 Tauri와 Rust로 만들었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Terax를 직접 사용해 검증하지 않았습니다. 이 리뷰는 프로젝트의 공식 문서, 저장소, 릴리스를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Terax 받기",
         "content": [
-          "**GitHub Releases 페이지에서 사용 중인 시스템용 설치 파일을 받아 실행한 뒤, 설정 > AI에서 제공업체를 연결합니다.** Terax는 서명된 업데이트를 GitHub에서 확인하며, 개발자는 이를 끌 수 있다고 말합니다."
+          "**GitHub Releases에서 내 OS용 설치 파일을 받아 실행하면 로그인 없이 터미널을 쓸 수 있습니다.** 모델 제공업체는 나중에 Settings > Models and keys에서 연결합니다."
         ],
         "columns": [
           "항목",
@@ -2817,7 +3358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "릴리스",
-            "링크": "[Terax 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0)"
+            "링크": "[Terax 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2)"
           },
           {
             "항목": "문서",
@@ -2828,7 +3369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[terax.app/privacy](https://terax.app/privacy)"
           }
         ],
-        "note": "릴리스 0.9.0에는 macOS용 DMG(Apple 실리콘과 Intel), Windows 설치 파일과 MSI, Linux용 AppImage·DEB·RPM 파일이 있으며, README에는 Arch(AUR) 패키지와 Nix flake도 언급됩니다. 웹사이트 하단은 앱을 미리보기로 표시하고 아직 버전 0.8.6을 보여 줍니다."
+        "note": "1.0.2에는 Apple Silicon·Intel Mac용 DMG, Windows 설치 파일과 MSI, Linux(x86_64, arm64)용 AppImage·DEB·RPM이 있습니다. 문서에는 Arch(AUR) 패키지와 Nix flake도 있습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2840,11 +3381,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Terax": "0.9.0"
+            "Terax": "1.0.2"
           },
           {
             "항목": "최근 업데이트",
-            "Terax": "2026년 12월 21일"
+            "Terax": "2026년 12월 30일"
           },
           {
             "항목": "라이선스",
@@ -2864,7 +3405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "가격",
-            "Terax": "무료. 소개 페이지에 따르면 유료 제품 없음"
+            "Terax": "무료 오픈소스(Apache-2.0)"
           },
           {
             "항목": "회사",
@@ -2876,17 +3417,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "what-is-terax",
         "title": "Terax의 기능",
         "content": [
-          "**Terax는 작은 개발 환경의 도구를 약 7MB의 창 하나에 담았습니다.** README에는 분할 패널 터미널, CodeMirror 6 편집기, 파일 탐색기, 커밋 그래프가 있는 소스 관리, 로컬 개발 서버용 웹 미리보기가 나와 있습니다.",
-          "개발자는 완전한 IDE가 아니며 디버거 화면과 리팩터링 도구가 없다고 설명합니다. 소개 페이지에 따르면 AI 쪽을 무시하고 일반 터미널로 쓸 수 있습니다.",
-          "소개 페이지에 따르면 주로 한 사람이 만들고 있으며, GitHub에서는 crynta라는 이름을 씁니다."
+          "**Terax는 에이전트 주변에 터미널, 에디터, 파일 탐색기, Git 도구, 웹 미리보기를 갖췄습니다.** 모든 Claude Code·Codex 세션이 프로젝트별 목록에 표시되며 검색할 수 있습니다.",
+          "턴별, 미커밋, 브랜치 전체 단위로 변경을 검토할 수 있고, 줄에 댓글을 달아 에이전트에 보내거나 턴 이전으로 되돌릴 수 있습니다.",
+          "Git 패널은 내 `gh` 로그인으로 브랜치, 워크트리, 풀 리퀘스트를 다룹니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Terax 설정 방법",
+        "content": [
+          "**아래 순서는 공식 문서를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "내 OS용 파일을 받아 설치합니다. macOS에서는 Terax를 응용 프로그램으로 끌어다 놓습니다.",
+          "Terax를 실행하면 로그인 셸(Windows는 PowerShell) 터미널이 열립니다.",
+          "Settings > Agents에서 Claude Code나 Codex를 설정합니다. 바뀔 줄이 모두 표시됩니다.",
+          "도우미를 쓰려면 Settings > Models and keys에서 제공업체를 추가합니다.",
+          "로컬 모델은 서버 주소와 모델 ID를 입력합니다. 예: Ollama `http://localhost:11434/v1`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**macOS:** 13 이상, Apple Silicon 또는 Intel.",
+          "**Windows:** x64. WebView2가 없으면 설치 파일이 내려받습니다.",
+          "**Linux:** x86_64 또는 arm64. AppImage에는 FUSE가 필요합니다.",
+          "**로컬 모델:** 필요한 메모리는 LM Studio, MLX, Ollama에서 돌리는 모델에 따라 다릅니다."
         ]
       },
       "details": {
         "id": "ai-and-local-models",
         "title": "AI 패널과 로컬 모델",
         "content": [
-          "**README에 따르면 AI 패널은 본인 키나 로컬 모델로 동작합니다.** 설정 > AI에서 제공업체를 고르고 키를 붙여 넣거나, Terax를 로컬 엔드포인트로 지정합니다.",
-          "README와 문서는 로컬 추론에 LM Studio, MLX, Ollama를 들지만 개인정보 처리방침과 소개 페이지는 LM Studio만 언급합니다. 사용할 백엔드는 문서에서 확인하세요."
+          "**내장 도우미 Ask Terax는 내 키나 로컬 모델로 동작합니다.** Settings > Models and keys에서 제공업체를 추가합니다. Claude Code와 Codex는 각자의 로그인을 씁니다.",
+          "로컬 추론으로 문서는 LM Studio(`http://localhost:1234/v1`), MLX(`http://127.0.0.1:8080/v1`), Ollama(`http://localhost:11434/v1`)와 OpenAI 호환 서버를 안내합니다."
         ],
         "columns": [
           "영역",
@@ -2895,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "영역": "클라우드 제공업체",
-            "README 기재 내용": "OpenAI, Anthropic, Google, Groq, xAI, OpenRouter 등"
+            "README 기재 내용": "OpenAI, Anthropic, Google, xAI, Cerebras, Groq, DeepSeek, Mistral, OpenRouter"
           },
           {
             "영역": "로컬 모델",
@@ -2911,7 +3476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "영역": "터미널 에이전트",
-            "README 기재 내용": "Claude Code를 실행하고 후속 작업 전달"
+            "README 기재 내용": "Claude Code와 Codex가 서로를 실행하고 보고"
           },
           {
             "영역": "메모리",
@@ -2919,19 +3484,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "활용 예시",
+        "items": [
+          "**작업 넘기기.** 한 에이전트에게 다른 에이전트를 실행하게 하고, 필요하면 그 세션을 이어받습니다.",
+          "**반영 전 검토.** 마지막 확인 이후 바뀐 부분을 보고 일부를 되돌립니다.",
+          "**프로젝트 질문.** Cmd+I(Windows·Linux는 Ctrl+Shift+I)로 Ask Terax를 엽니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Windows에서 작업 인계 기대.** 네이티브 Windows에서는 에이전트끼리 아직 실행하지 못합니다.",
+          "**AppImage가 안 켜짐.** FUSE를 설치하거나 `--appimage-extract-and-run`으로 실행합니다.",
+          "**Wayland 화면 깨짐.** 문서는 `WEBKIT_DISABLE_DMABUF_RENDERER=1` 설정이나 DEB·RPM 패키지를 권합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개발자는 Terax에 계정, 분석, 백엔드가 없고 네트워크 요청은 사용자가 실행할 때만 발생한다고 밝힙니다.** PromptQuorum은 트래픽을 확인하지 않았습니다."
+          "**개발자에 따르면 Terax에는 계정과 원격 수집이 없으며, 컴퓨터 밖으로 나가는 내용은 사용하는 기능에 달려 있습니다.**"
         ],
         "items": [
-          "개인정보 처리방침에 따르면 AI 요청은 설정한 제공업체로 프록시 없이 직접 전달되며, 그 제공업체가 프롬프트를 받습니다.",
-          "방침은 데이터 보관이 걱정된다면 LM Studio의 로컬 모델을 쓰라고 권하며, 그러면 데이터가 기기 밖으로 나가지 않습니다.",
-          "업데이트 확인은 GitHub Releases에 접속하며, 방침에 따르면 설정에서 끌 수 있습니다.",
-          "README와 방침에 따르면 API 키는 운영체제 키체인에 저장됩니다.",
-          "보안 페이지에 따르면 에이전트의 파일 쓰기와 셸 명령에는 승인이 필요하고 로컬 모델 엔드포인트는 네트워크 수준에서 신뢰되므로, 직접 관리하는 서버에만 연결해야 합니다.",
-          "Terax는 사용자의 권한으로 명령을 실행하며, 이용 약관은 실행하는 내용과 제공업체에 보내는 내용에 대한 책임을 사용자에게 둡니다."
+          "Ask Terax, 코드 자동 완성, 음성 입력은 선택한 제공업체로 바로 요청을 보냅니다. 개발자에 따르면 로컬 모델이면 도우미 관련 데이터는 밖으로 나가지 않습니다.",
+          "Claude Code, Codex 등 에이전트는 각자의 약관에 따라 자체 서비스와 통신합니다.",
+          "Terax 자체는 GitHub에 접속합니다. 시작 시 업데이트 확인은 [데이터 문서](https://terax.app/docs/reference/data)에 따르면 끌 수 없고, `gh`를 쓰면 저장소도 조회합니다.",
+          "API 키는 macOS와 Windows에서는 시스템 키체인에, Linux에서는 본인만 읽는 파일에 저장됩니다.",
+          "Ask Terax는 파일 수정이나 명령 실행 전에 승인을 요구합니다. 승인한 명령은 샌드박스 없이 실행됩니다.",
+          "터미널 출력을 보내기 전에 키나 토큰처럼 보이는 문자열을 바꾸지만, 개발자는 놓칠 수 있다고 밝힙니다."
         ]
       },
       "vsAlternatives": {
@@ -2949,7 +3532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "도구": "Terax",
-            "이럴 때 선택": "터미널, 편집기, AI 에이전트 패널을 작은 앱 하나로 쓰고 싶고 로컬 모델도 지원받고 싶을 때",
+            "이럴 때 선택": "여러 에이전트와 검토, 에디터를 한 앱에 두고 도우미는 로컬 모델로 쓰고 싶을 때",
             "가격": "무료. 클라우드 키 비용은 본인 부담"
           },
           {
@@ -2975,7 +3558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Terax는 무료입니까?",
-            "a": "네. 소개 페이지에 따르면 유료 제품이 아니며 코드는 Apache-2.0입니다. 본인 키로 연결한 클라우드 제공업체는 별도로 청구합니다."
+            "a": "네. 웹사이트와 README는 Apache-2.0 무료 오픈소스라고 소개합니다. 연결한 클라우드 제공업체 요금은 별도입니다."
           },
           {
             "q": "AI 패널 없이도 쓸 수 있습니까?",
@@ -2983,11 +3566,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Linux 패키지는 무엇이 있습니까?",
-            "a": "릴리스 0.9.0에는 AppImage, DEB, RPM 파일이 있습니다. README는 Arch 패키지 terax-bin과 Nix flake도 언급하며, AppImage에는 FUSE가 필요하다고 합니다."
+            "a": "1.0.2에는 x86_64와 arm64용 AppImage, DEB, RPM이 있습니다. 문서는 Arch의 terax-bin과 Nix flake도 안내하며 AppImage에는 FUSE가 필요하다고 합니다."
           },
           {
             "q": "완전히 오프라인으로 쓸 수 있습니까?",
-            "a": "방침은 프롬프트를 기기 안에 두려면 LM Studio의 로컬 모델을 쓰라고 안내합니다. 업데이트 확인은 끄지 않는 한 네트워크 연결이 필요합니다."
+            "a": "도우미는 로컬 모델로 돌릴 수 있습니다. 다만 시작 시 업데이트 확인은 GitHub에 접속하고, 클라우드 에이전트는 연결이 필요합니다."
           }
         ]
       },
@@ -2995,8 +3578,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "Terax는 작고 무료인 터미널 워크스페이스에 선택형 AI 패널과 로컬 모델 선택지를 원하는 개발자에게 맞습니다.",
-          "유의할 점은 주로 한 사람의 프로젝트라는 것, 웹사이트의 버전 표기가 GitHub보다 오래되었다는 것, 로컬 모델에는 LM Studio나 Ollama 같은 별도 서버가 필요하다는 것, 그리고 PromptQuorum이 직접 테스트하지 않았다는 것입니다."
+          "Terax는 Claude Code나 Codex를 쓰면서 둘에게 일을 나누고 모든 변경을 한곳에서 확인하려는 개발자에게 맞습니다.",
+          "알아 둘 점: 네이티브 Windows에서는 에이전트 간 작업 인계가 아직 안 되고, 로컬 모델에는 LM Studio나 Ollama 같은 별도 서버가 필요하며, 1.0 버전은 나온 지 얼마 안 됐습니다."
         ]
       },
       "sources": {
@@ -3006,9 +3589,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/crynta/terax-ai) — README, 라이선스, 설치 방법.",
           "[Terax 웹사이트](https://terax.app/) — 제품 개요와 다운로드.",
           "[문서](https://terax.app/docs) — 워크스페이스, AI 제공업체, 설정.",
-          "[개인정보 처리방침](https://terax.app/privacy)과 [약관](https://terax.app/terms) — 데이터 흐름과 책임.",
+          "[개인정보 처리방침](https://terax.app/privacy)과 [데이터 문서](https://terax.app/docs/reference/data) — 데이터 흐름과 저장 위치.",
           "[보안 페이지](https://terax.app/security) — 승인과 신뢰 관련 안내.",
-          "[릴리스 0.9.0](https://github.com/crynta/terax-ai/releases/tag/v0.9.0) — 버전, 날짜, 파일."
+          "[Release 1.0.2](https://github.com/crynta/terax-ai/releases/tag/v1.0.2) — 버전, 날짜, 배포 파일."
         ]
       },
       "relatedReading": {
@@ -3021,5 +3604,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

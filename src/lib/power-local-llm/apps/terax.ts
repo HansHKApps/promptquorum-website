@@ -6,7 +6,7 @@
 // locality 'hybrid': AI requests go to the provider the user configures (cloud with own key) or to a local server (LM Studio / MLX / Ollama); Terax itself has no backend
 //   (developer's privacy policy: "no accounts, no analytics, no backend"). The website footer still shows v0.8.6 "Preview"; GitHub releases are at v0.9.0.
 // HQ: not clear — privacy policy, terms, about and security pages name no company, address or governing law (individual maintainer "crynta", info@terax.app) -> no flag.
-// Last upstream update: 2026-12-21 (last commit on main; latest release v0.9.0 on 2026-10-16) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-30 (last commit; latest release v1.0.2 on 2026-12-29, read 2027-01-01) -> NOT stale (3-month rule).
 // installEffort 'installer': release v0.9.0 ships .dmg, setup .exe, .msi, .AppImage, .deb and .rpm assets (checked 2026-12-23).
 // compare (coding-assistants segment): localLlm/ollama <- README "Local / offline: LM Studio, MLX, Ollama"; agentMode <- README "Agentic workflow: plans, sub-agents, ... file edit";
 //   autocomplete <- README "Inline AI autocomplete with local model support". mcp, vscode, jetbrains omitted: not stated ("—", never "no").
@@ -32,10 +32,10 @@ export const app: ToolRecord = {
   url: 'terax.app',
   storeLinks: { web: 'https://terax.app', github: 'https://github.com/crynta/terax-ai' },
   installEffort: 'installer',
-  installEvidence: 'github.com/crynta/terax-ai/releases/tag/v0.9.0, checked 2026-12-23: assets include Terax_0.9.0_aarch64.dmg and Terax_0.9.0_x64.dmg (macOS), Terax_0.9.0_x64-setup.exe and Terax_0.9.0_x64_en-US.msi (Windows), Terax_0.9.0_amd64.AppImage, Terax_0.9.0_amd64.deb and Terax-0.9.0-1.x86_64.rpm (Linux); README also names an AUR package and a Nix flake.',
-  lastUpstreamUpdate: '2026-12-21',
-  lastUpstreamUpdateSource: 'https://github.com/crynta/terax-ai',
-  pqReview: { date: '2026-12-23', version: '0.9.0', versionSourceUrl: 'https://github.com/crynta/terax-ai/releases/tag/v0.9.0' },
+  installEvidence: 'github.com/crynta/terax-ai/releases/tag/v1.0.2, checked 2027-01-01: assets include .dmg (macOS aarch64 and x64), x64-setup.exe and .msi (Windows), AppImage, .deb and .rpm (Linux).',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/crynta/terax-ai/commits',
+  pqReview: { date: '2027-01-01', version: '1.0.2', versionSourceUrl: 'https://github.com/crynta/terax-ai/releases/tag/v1.0.2' },
   compare: { localLlm: true, ollama: true, agentMode: true, autocomplete: true },
   tagline: {
     en: 'Free, open-source (Apache-2.0) terminal-first desktop workspace with editor, Git and an AI agent panel that works with your own API keys or local models via LM Studio, MLX or Ollama',

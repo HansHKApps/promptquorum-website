@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-en.webp",
-    "title": "GPT Researcher Review: Research Reports with a Local LLM",
-    "seoTitle": "GPT Researcher Review: Research Agent with Ollama",
+    "title": "GPT Researcher Review: Cited Research Reports With Ollama",
+    "seoTitle": "GPT Researcher Review: Cited Research Reports With Ollama",
     "intro": "GPT Researcher is a free, open-source agent that searches sources and writes a report with citations. It can use a local model through Ollama. This review covers the setup, what still goes over the internet and which tools to compare.",
-    "metaDescription": "GPT Researcher writes cited research reports and can run on a local model with Ollama. See the setup, what still leaves your computer and alternatives.",
-    "twitterDescription": "GPT Researcher review: cited research reports with a local model. Sources checked, not hands-on tested.",
+    "metaDescription": "GPT Researcher review: free open-source agent that writes cited reports from the web and your documents, with support for local models through Ollama.",
+    "twitterDescription": "GPT Researcher: cited research reports from the web and your own files, with Ollama support.",
     "audience": "People comfortable with a terminal who want research reports from their own model setup.",
     "readTime": "4 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher is an open-source research agent that gathers sources and writes a cited report, using cloud models by default or a local model through Ollama.** This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**GPT Researcher writes research reports with citations from the web and your own documents, and it can do the model work in Ollama.** It is free and open source under Apache-2.0; cloud models and the Tavily search service are the default.",
     "quickAnswerTop": {
       "en": {
-        "question": "Can GPT Researcher run with a local LLM?",
-        "answer": "Yes, the model and the embeddings can run in Ollama. Web research still needs the internet, so it is a hybrid setup, not an offline one.",
+        "question": "What makes GPT Researcher worth trying?",
+        "answer": "You get a cited report from web pages and your own files, and both the language model and the embeddings can run in Ollama. Since 3.9.0 there is also an optional citation check and a cost budget. Web research still needs the internet.",
         "bullets": [
           "The default setup uses OpenAI and the Tavily search service, both with API keys.",
           "Local documents can be researched as well as the web.",
@@ -65,8 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "How to Set Up GPT Researcher",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Local Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "What Leaves Your Computer",
@@ -113,7 +129,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Supports Ollama and OpenAI-compatible local servers such as LM Studio or vLLM.",
           "Researches the web, your own documents or both.",
           "No hosted subscription is sold on gptr.dev, per its pricing page.",
-          "Version 3.8.1 was released on 16 December 2026."
+          "Version 3.9.1 was released on 27 December 2026; 3.9.0, one day earlier, added security fixes."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested GPT Researcher. This review rests on the project’s own documentation, repository and releases."
+          }
         ]
       },
       "getIt": {
@@ -160,11 +182,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "Attribute": "Last updated",
-            "GPT Researcher": "16 December 2026"
+            "GPT Researcher": "27 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -194,7 +216,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcher plans questions about your topic, collects pages or documents, filters them and writes a report with citations.** It also offers a deeper research mode that takes longer.",
           "Local files in formats such as PDF, Word, Excel and Markdown can be used as sources. The project also ships an interface in the browser and a Python library.",
-          "The quality of a report depends strongly on the model. PromptQuorum did not test how well small local models handle the long instructions."
+          "Since version 3.9.0, `researcher.verify_citations(report)` lists links that did not come from the research, and `MAX_RESEARCH_COST` sets a spending limit. The quality of a report depends strongly on the model."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up GPT Researcher",
+        "content": [
+          "**The steps follow the repository README.**"
+        ],
+        "numberedItems": [
+          "Install Python 3.12 or later.",
+          "Clone the repository with `git clone https://github.com/assafelovic/gpt-researcher.git`.",
+          "Put your API keys, or the Ollama settings shown below, in a `.env` file.",
+          "Run `pip install -r requirements.txt`; for Ollama also `pip install langchain-ollama`.",
+          "Start it with `python -m uvicorn main:app --reload` and open `http://localhost:8000`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Software:** Python 3.12 or later, or Docker.",
+          "**Local models:** memory needs depend on the models your Ollama server loads.",
+          "**Cloud setup:** the models run at the provider you pay."
         ]
       },
       "details": {
@@ -234,11 +279,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Web report.** Ask a question in the browser interface and export the report to PDF, Word or Markdown.",
+          "**Your own files.** Set `DOC_PATH` to a folder and choose My Documents as the report source (PDF, text, CSV, Excel, Markdown, PowerPoint, Word).",
+          "**From Python.** Install `gpt-researcher`, then call `conduct_research()` and `write_report()`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Missing Ollama package.** Without `langchain-ollama`, the Ollama setup is incomplete, especially with Docker.",
+          "**No search key.** Tavily is the default search engine and needs a key.",
+          "**Documents missing in Docker.** Since 3.9.0 images no longer include local data or `.env` files; mount and pass them at run time.",
+          "**Web UI on another host.** Add its address to `ALLOWED_WS_ORIGINS`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "What Leaves Your Computer",
         "content": [
-          "**A local model keeps the model calls on your machine; research itself can still go online.** PromptQuorum did not inspect the traffic."
+          "**A local model keeps the model calls on your machine; research itself can still go online.**"
         ],
         "items": [
           "The chosen search engine receives your search queries, including DuckDuckGo.",
@@ -247,6 +311,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "If you set a TypeSafe key, text passages go to that cloud filter; without one a local keyword ranking is used.",
           "For web research without a commercial search service, the site suggests a self-hosted SearXNG.",
           "Ollama needs the extra `langchain-ollama` package, especially with Docker."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "If you run the web interface, use 3.9.0 or later: it fixes a [script injection flaw](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw) rated high that could run commands on the host, and a template injection in PDF export."
+          }
         ]
       },
       "vsAlternatives": {
@@ -264,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Tool": "GPT Researcher",
-            "Pick it when": "You want long cited reports from a scriptable agent",
+            "Pick it when": "You want long cited reports from a scriptable agent that also reads your files",
             "Price": "Free"
           },
           {
@@ -311,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "GPT Researcher suits people who want written, cited research and are willing to configure it.",
-          "The reservations: cloud services are the default, local use takes several settings and report quality with small models is unproven here."
+          "Keep in mind: cloud services are the default, local use takes several settings, and older versions of the web interface need the 3.9.0 security fixes."
         ]
       },
       "sources": {
@@ -321,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — features, install and licence.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — Ollama and local server settings.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — retrievers and API keys.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — version 3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — versions 3.9.0 and 3.9.1.",
           "[Pricing](https://gptr.dev/pricing.md) — price and hosting."
         ]
       },
@@ -334,9 +404,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/assafelovic/gpt-researcher",
+    "nugget": {
+      "angle": "cited reports from the web and your own documents with Ollama",
+      "fact": "The README and docs describe cited research reports from web and local documents; the LLM docs support Ollama for both LLMs and embeddings.",
+      "sourceUrl": "https://github.com/assafelovic/gpt-researcher",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -344,11 +421,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-de.webp",
-    "title": "GPT Researcher Test: Recherche-Berichte mit lokalem LLM",
-    "seoTitle": "GPT Researcher Test: Recherche-Agent mit Ollama nutzen",
-    "intro": "GPT Researcher ist ein kostenloser Open-Source-Agent, der Quellen durchsucht und einen Bericht mit Belegen schreibt. Er kann ein lokales Modell über Ollama nutzen. Dieser Test zeigt Einrichtung, Datenverkehr und Vergleichswerkzeuge.",
-    "metaDescription": "GPT Researcher schreibt belegte Recherche-Berichte und läuft auch mit lokalem Modell über Ollama. Einrichtung, was Ihren Rechner verlässt und Alternativen.",
-    "twitterDescription": "GPT Researcher im Test: belegte Berichte mit lokalem Modell. Quellen geprüft, nicht selbst getestet.",
+    "title": "GPT Researcher Review: Berichte mit Quellen per Ollama",
+    "seoTitle": "GPT Researcher Review: Berichte mit Quellen per Ollama",
+    "intro": "GPT Researcher ist ein kostenloser Open-Source-Agent, der Quellen durchsucht und einen Bericht mit Belegen schreibt. Er kann ein lokales Modell über Ollama nutzen. Diese Rezension zeigt Einrichtung, Datenverkehr und Vergleichswerkzeuge.",
+    "metaDescription": "GPT Researcher: kostenloser Open-Source-Agent, der Berichte mit Quellen aus dem Web und eigenen Dokumenten schreibt, auch mit lokalen Ollama-Modellen.",
+    "twitterDescription": "GPT Researcher: Recherche-Berichte mit Quellen aus Web und eigenen Dateien, mit Ollama-Unterstützung.",
     "audience": "Terminalerfahrene Anwender, die Recherche-Berichte mit eigener Modellumgebung erstellen möchten.",
     "readTime": "4 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -363,11 +440,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher ist ein Open-Source-Agent, der Quellen sammelt und einen belegten Bericht schreibt, standardmäßig mit Cloud-Modellen oder lokal über Ollama.** Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**GPT Researcher schreibt Recherche-Berichte mit Quellenangaben aus dem Web und Ihren eigenen Dokumenten und kann die Modellarbeit in Ollama erledigen.** Er ist unter Apache-2.0 kostenlos und quelloffen; Cloud-Modelle und der Suchdienst Tavily sind voreingestellt.",
     "quickAnswerTop": {
       "de": {
-        "question": "Läuft GPT Researcher mit einem lokalen LLM?",
-        "answer": "Ja, Modell und Embeddings können in Ollama laufen. Die Webrecherche braucht weiterhin Internet, es ist also ein hybrider und kein Offline-Betrieb.",
+        "question": "Warum lohnt sich GPT Researcher?",
+        "answer": "Sie erhalten einen Bericht mit Quellen aus Webseiten und eigenen Dateien, und Sprachmodell wie Embeddings können in Ollama laufen. Seit 3.9.0 gibt es optional eine Zitatprüfung und ein Kostenlimit. Web-Recherche braucht weiterhin Internet.",
         "bullets": [
           "Standardmäßig kommen OpenAI und der Suchdienst Tavily zum Einsatz, beide mit API-Schlüssel.",
           "Neben dem Web lassen sich auch eigene Dokumente auswerten.",
@@ -394,8 +471,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "GPT Researcher einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Lokale Einrichtung",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Was den Rechner verlässt",
@@ -442,7 +535,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unterstützt Ollama und OpenAI-kompatible lokale Server wie LM Studio oder vLLM.",
           "Recherchiert im Web, in eigenen Dokumenten oder in beidem.",
           "Laut Preisseite verkauft gptr.dev kein gehostetes Abo.",
-          "Version 3.8.1 erschien am 16. Dezember 2026."
+          "Version 3.9.1 erschien am 27. Dezember 2026; 3.9.0 brachte einen Tag zuvor Sicherheitskorrekturen."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat GPT Researcher nicht selbst ausprobiert. Diese Rezension stützt sich auf Dokumentation, Repository und Releases des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -489,11 +588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "Merkmal": "Letztes Update",
-            "GPT Researcher": "16. Dezember 2026"
+            "GPT Researcher": "27. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -523,7 +622,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcher plant Teilfragen zum Thema, sammelt Seiten oder Dokumente, filtert sie und schreibt einen Bericht mit Belegen.** Außerdem gibt es einen ausführlicheren Recherchemodus, der länger dauert.",
           "Lokale Dateien wie PDF, Word, Excel und Markdown können als Quellen dienen. Zum Projekt gehören auch eine Browser-Oberfläche und eine Python-Bibliothek.",
-          "Die Berichtsqualität hängt stark vom Modell ab. PromptQuorum hat nicht getestet, wie gut kleine lokale Modelle mit den langen Anweisungen zurechtkommen."
+          "Seit Version 3.9.0 listet `researcher.verify_citations(report)` Links, die nicht aus der Recherche stammen, und `MAX_RESEARCH_COST` setzt eine Ausgabengrenze. Die Qualität des Berichts hängt stark vom Modell ab."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "GPT Researcher einrichten",
+        "content": [
+          "**Die Schritte folgen der README des Repositorys.**"
+        ],
+        "numberedItems": [
+          "Installieren Sie Python 3.12 oder neuer.",
+          "Klonen Sie das Repository mit `git clone https://github.com/assafelovic/gpt-researcher.git`.",
+          "Tragen Sie Ihre API-Schlüssel oder die unten gezeigten Ollama-Einstellungen in eine `.env`-Datei ein.",
+          "Führen Sie `pip install -r requirements.txt` aus; für Ollama zusätzlich `pip install langchain-ollama`.",
+          "Starten Sie mit `python -m uvicorn main:app --reload` und öffnen Sie `http://localhost:8000`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Software:** Python 3.12 oder neuer, oder Docker.",
+          "**Lokale Modelle:** Der Speicherbedarf hängt von den Modellen ab, die Ihr Ollama-Server lädt.",
+          "**Cloud-Betrieb:** Die Modelle laufen beim Anbieter, den Sie bezahlen."
         ]
       },
       "details": {
@@ -563,11 +685,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Web-Bericht.** Stellen Sie eine Frage in der Browser-Oberfläche und exportieren Sie als PDF, Word oder Markdown.",
+          "**Eigene Dateien.** Setzen Sie `DOC_PATH` auf einen Ordner und wählen Sie My Documents als Quelle (PDF, Text, CSV, Excel, Markdown, PowerPoint, Word).",
+          "**Aus Python.** Installieren Sie `gpt-researcher` und rufen Sie `conduct_research()` und `write_report()` auf."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Ollama-Paket fehlt.** Ohne `langchain-ollama` ist die Einrichtung unvollständig, besonders mit Docker.",
+          "**Kein Suchschlüssel.** Tavily ist voreingestellt und braucht einen Schlüssel.",
+          "**Dokumente fehlen in Docker.** Seit 3.9.0 enthalten Images keine lokalen Daten oder `.env`-Dateien; binden Sie sie beim Start ein.",
+          "**Oberfläche auf anderem Host.** Tragen Sie dessen Adresse in `ALLOWED_WS_ORIGINS` ein."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Was Ihren Rechner verlässt",
         "content": [
-          "**Ein lokales Modell hält die Modellaufrufe auf Ihrem Rechner, die Recherche selbst kann trotzdem online gehen.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Ein lokales Modell hält die Modellaufrufe auf Ihrem Rechner; die Recherche selbst kann online gehen.**"
         ],
         "items": [
           "Die gewählte Suchmaschine erhält Ihre Suchanfragen, auch DuckDuckGo.",
@@ -576,6 +717,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mit einem TypeSafe-Schlüssel gehen Textpassagen an diesen Cloud-Filter; ohne ihn greift eine lokale Stichwort-Sortierung.",
           "Für Webrecherche ohne kommerziellen Suchdienst empfiehlt die Website ein selbst gehostetes SearXNG.",
           "Für Ollama braucht es das Zusatzpaket `langchain-ollama`, besonders mit Docker."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Wenn Sie die Weboberfläche betreiben, nutzen Sie 3.9.0 oder neuer: Das behebt eine als hoch eingestufte [Script-Injection-Lücke](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw), über die Befehle auf dem Host laufen konnten, und eine Template-Injection im PDF-Export."
+          }
         ]
       },
       "vsAlternatives": {
@@ -593,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Werkzeug": "GPT Researcher",
-            "Sinnvoll, wenn": "Sie lange belegte Berichte per Skript wollen",
+            "Sinnvoll, wenn": "Sie wollen lange Berichte mit Quellen von einem skriptbaren Agenten, der auch Ihre Dateien liest",
             "Preis": "Kostenlos"
           },
           {
@@ -627,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was kostet ein Bericht über die Cloud?",
-            "a": "Der Entwickler nennt rund 0,08 USD und eine Minute je Bericht mit den Standardmodellen, zahlbar an die Anbieter."
+            "a": "Der Entwickler nennt rund 0,08 USD und eine Minute je Bericht mit den Standardmodellen, zahlbar an die Anbieter. Preise in Deutschland können abweichen."
           },
           {
             "q": "Gibt es eine gehostete Version?",
@@ -639,8 +786,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "GPT Researcher passt zu allen, die schriftliche, belegte Recherche wollen und Konfiguration nicht scheuen.",
-          "Die Vorbehalte: Cloud-Dienste sind Standard, der lokale Betrieb braucht mehrere Einstellungen, und die Qualität mit kleinen Modellen ist hier nicht belegt."
+          "GPT Researcher passt zu Menschen, die schriftliche Recherche mit Quellen wollen und bereit sind, ihn einzurichten.",
+          "Zu beachten: Cloud-Dienste sind voreingestellt, der lokale Betrieb braucht mehrere Einstellungen, und ältere Versionen der Weboberfläche brauchen die Sicherheitskorrekturen aus 3.9.0."
         ]
       },
       "sources": {
@@ -650,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — Funktionen, Installation und Lizenz.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — Ollama und lokale Server.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — Retriever und API-Schlüssel.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — Version 3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — Versionen 3.9.0 und 3.9.1.",
           "[Pricing](https://gptr.dev/pricing.md) — Preis und Hosting."
         ]
       },
@@ -665,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -673,11 +820,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-es.webp",
-    "title": "GPT Researcher: informes de investigación con LLM local",
-    "seoTitle": "GPT Researcher: agente de investigación con Ollama",
+    "title": "Reseña de GPT Researcher: informes con citas y Ollama",
+    "seoTitle": "Reseña de GPT Researcher: informes con citas y Ollama",
     "intro": "GPT Researcher es un agente gratuito y de código abierto que busca fuentes y escribe un informe con citas. Puede usar un modelo local con Ollama. Aquí ves la configuración, qué sigue saliendo a internet y con qué compararlo.",
-    "metaDescription": "GPT Researcher redacta informes con citas y puede usar un modelo local con Ollama. Configuración, qué sale de tu equipo y alternativas disponibles.",
-    "twitterDescription": "Análisis de GPT Researcher: informes con citas y modelo local. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Reseña de GPT Researcher: agente gratuito de código abierto que redacta informes con citas de la web y tus documentos, con modelos locales en Ollama.",
+    "twitterDescription": "GPT Researcher: informes de investigación con citas de la web y tus archivos, compatible con Ollama.",
     "audience": "Personas cómodas con la terminal que quieren informes usando su propio entorno de modelos.",
     "readTime": "4 min de lectura",
     "educationalLevel": "Intermediate",
@@ -692,11 +839,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher es un agente de código abierto que reúne fuentes y escribe un informe con citas, con modelos en la nube por defecto o con un modelo local mediante Ollama.** Este análisis se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**GPT Researcher redacta informes de investigación con citas a partir de la web y de tus propios documentos, y puede hacer el trabajo del modelo en Ollama.** Es gratis y de código abierto bajo Apache-2.0; por defecto usa modelos en la nube y el buscador Tavily.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Puede GPT Researcher funcionar con un LLM local?",
-        "answer": "Sí, el modelo y los embeddings pueden correr en Ollama. La investigación web sigue necesitando internet, así que es un montaje híbrido y no sin conexión.",
+        "question": "¿Por qué merece la pena probar GPT Researcher?",
+        "answer": "Obtienes un informe con citas de páginas web y de tus archivos, y tanto el modelo como los embeddings pueden ejecutarse en Ollama. Desde la 3.9.0 hay además verificación de citas y límite de gasto opcionales. La búsqueda web sigue necesitando internet.",
         "bullets": [
           "Por defecto usa OpenAI y el buscador Tavily, ambos con clave de API.",
           "Además de la web puede investigar tus documentos.",
@@ -723,8 +870,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "Cómo configurar GPT Researcher",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Configuración local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Qué sale de tu equipo",
@@ -771,7 +934,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Admite Ollama y servidores locales compatibles con OpenAI como LM Studio o vLLM.",
           "Investiga en la web, en tus documentos o en ambos.",
           "Según su página de precios, gptr.dev no vende suscripción alojada.",
-          "La versión 3.8.1 se publicó el 16 de diciembre de 2026."
+          "La versión 3.9.1 salió el 27 de diciembre de 2026; la 3.9.0, un día antes, trajo correcciones de seguridad."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado GPT Researcher de forma práctica. Esta reseña se basa en la documentación, el repositorio y las versiones publicadas del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -818,11 +987,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "Atributo": "Última actualización",
-            "GPT Researcher": "16 de diciembre de 2026"
+            "GPT Researcher": "27 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -852,7 +1021,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcher planifica preguntas sobre tu tema, recoge páginas o documentos, los filtra y escribe un informe con citas.** También tiene un modo de investigación más profunda que tarda más.",
           "Archivos locales como PDF, Word, Excel y Markdown pueden servir de fuentes. El proyecto incluye además una interfaz web y una biblioteca de Python.",
-          "La calidad del informe depende mucho del modelo. PromptQuorum no ha probado cómo manejan los modelos locales pequeños las instrucciones largas."
+          "Desde la versión 3.9.0, `researcher.verify_citations(report)` lista los enlaces que no proceden de la investigación y `MAX_RESEARCH_COST` fija un límite de gasto. La calidad del informe depende mucho del modelo."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar GPT Researcher",
+        "content": [
+          "**Los pasos siguen el README del repositorio.**"
+        ],
+        "numberedItems": [
+          "Instala Python 3.12 o posterior.",
+          "Clona el repositorio con `git clone https://github.com/assafelovic/gpt-researcher.git`.",
+          "Pon tus claves de API, o los ajustes de Ollama de abajo, en un archivo `.env`.",
+          "Ejecuta `pip install -r requirements.txt`; para Ollama, además `pip install langchain-ollama`.",
+          "Arranca con `python -m uvicorn main:app --reload` y abre `http://localhost:8000`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Software:** Python 3.12 o posterior, o Docker.",
+          "**Modelos locales:** la memoria depende de los modelos que cargue tu servidor Ollama.",
+          "**Uso en la nube:** los modelos se ejecutan en el proveedor que pagas."
         ]
       },
       "details": {
@@ -892,11 +1084,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Informe web.** Haz una pregunta en la interfaz del navegador y exporta a PDF, Word o Markdown.",
+          "**Tus archivos.** Apunta `DOC_PATH` a una carpeta y elige My Documents como fuente (PDF, texto, CSV, Excel, Markdown, PowerPoint, Word).",
+          "**Desde Python.** Instala `gpt-researcher` y llama a `conduct_research()` y `write_report()`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Falta el paquete de Ollama.** Sin `langchain-ollama` la configuración queda incompleta, sobre todo con Docker.",
+          "**Sin clave de búsqueda.** Tavily es el buscador por defecto y necesita clave.",
+          "**Faltan documentos en Docker.** Desde la 3.9.0 las imágenes no incluyen datos locales ni `.env`; móntalos al ejecutar.",
+          "**Interfaz en otro equipo.** Añade su dirección a `ALLOWED_WS_ORIGINS`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Qué sale de tu equipo",
         "content": [
-          "**Con un modelo local las llamadas al modelo se quedan en tu equipo, pero la investigación puede seguir en línea.** PromptQuorum no ha inspeccionado el tráfico."
+          "**Un modelo local mantiene las llamadas al modelo en tu equipo; la investigación en sí puede salir a internet.**"
         ],
         "items": [
           "El buscador elegido recibe tus consultas, también DuckDuckGo.",
@@ -905,6 +1116,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Con una clave de TypeSafe, fragmentos de texto van a ese filtro en la nube; sin ella se usa una clasificación local por palabras.",
           "Para investigar en la web sin un buscador comercial, el sitio sugiere un SearXNG autoalojado.",
           "Ollama necesita el paquete adicional `langchain-ollama`, sobre todo con Docker."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Si usas la interfaz web, instala la 3.9.0 o posterior: corrige una [inyección de scripts](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw) de gravedad alta que podía ejecutar comandos en el servidor y una inyección de plantillas al exportar PDF."
+          }
         ]
       },
       "vsAlternatives": {
@@ -922,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Herramienta": "GPT Researcher",
-            "Elígela si": "Quieres informes largos con citas y automatizables",
+            "Elígela si": "Quieres informes largos con citas de un agente programable que también lea tus archivos",
             "Precio": "Gratis"
           },
           {
@@ -956,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cuánto cuesta un informe en la nube?",
-            "a": "El desarrollador indica unos 0,08 USD y un minuto por informe con los modelos por defecto, pagados a los proveedores."
+            "a": "El desarrollador indica unos 0,08 USD y un minuto por informe con los modelos por defecto, pagados a los proveedores. Los precios en tu país pueden variar según impuestos locales."
           },
           {
             "q": "¿Hay versión alojada?",
@@ -968,8 +1185,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "GPT Researcher encaja con quien quiere investigación escrita y citada y no teme configurar.",
-          "Las reservas: la nube es la opción por defecto, el uso local exige varios ajustes y la calidad con modelos pequeños no está probada aquí."
+          "GPT Researcher encaja con quien quiere investigación escrita y citada y está dispuesto a configurarlo.",
+          "Ten presente: los servicios en la nube son el valor por defecto, el uso local requiere varios ajustes y las versiones antiguas de la interfaz web necesitan las correcciones de la 3.9.0."
         ]
       },
       "sources": {
@@ -979,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — funciones, instalación y licencia.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — ajustes de Ollama y servidores locales.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — buscadores y claves.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — versión 3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — versiones 3.9.0 y 3.9.1.",
           "[Pricing](https://gptr.dev/pricing.md) — precio y alojamiento."
         ]
       },
@@ -994,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1002,11 +1219,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-fr.webp",
-    "title": "GPT Researcher : des rapports de recherche avec un LLM local",
-    "seoTitle": "GPT Researcher : un agent de recherche avec Ollama",
+    "title": "Avis GPT Researcher : des rapports sourcés avec Ollama",
+    "seoTitle": "Avis GPT Researcher : des rapports sourcés avec Ollama",
     "intro": "GPT Researcher est un agent gratuit et open source qui cherche des sources et rédige un rapport avec citations. Il peut utiliser un modèle local avec Ollama. Voici la configuration, ce qui part sur internet et les outils à comparer.",
-    "metaDescription": "GPT Researcher rédige des rapports sourcés et fonctionne avec un modèle local via Ollama. Configuration, ce qui quitte votre ordinateur et alternatives.",
-    "twitterDescription": "Avis sur GPT Researcher : rapports sourcés avec un modèle local. Sources vérifiées, sans test pratique.",
+    "metaDescription": "Avis GPT Researcher : agent gratuit et open source qui rédige des rapports sourcés à partir du web et de vos documents, avec des modèles locaux Ollama.",
+    "twitterDescription": "GPT Researcher : des rapports de recherche sourcés depuis le web et vos fichiers, avec Ollama.",
     "audience": "Utilisateurs à l’aise avec le terminal qui veulent des rapports avec leur propre environnement de modèles.",
     "readTime": "4 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1021,11 +1238,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher est un agent open source qui rassemble des sources et rédige un rapport avec citations, avec des modèles cloud par défaut ou un modèle local via Ollama.** Cet avis s’appuie sur le dépôt et la documentation, sans test pratique.",
+    "leadAnswerBlock": "**GPT Researcher rédige des rapports de recherche avec sources à partir du web et de vos propres documents, et peut confier le travail du modèle à Ollama.** Il est gratuit et open source sous Apache-2.0 ; les modèles cloud et le moteur Tavily sont utilisés par défaut.",
     "quickAnswerTop": {
       "fr": {
-        "question": "GPT Researcher fonctionne-t-il avec un LLM local ?",
-        "answer": "Oui, le modèle et les embeddings peuvent tourner dans Ollama. La recherche web a toujours besoin d’internet : c’est un montage hybride, pas hors ligne.",
+        "question": "Pourquoi essayer GPT Researcher ?",
+        "answer": "Vous obtenez un rapport sourcé à partir de pages web et de vos fichiers, et le modèle comme les embeddings peuvent tourner dans Ollama. Depuis la 3.9.0, une vérification des citations et un budget de dépense sont proposés en option. La recherche web nécessite toujours internet.",
         "bullets": [
           "Par défaut : OpenAI et le moteur Tavily, tous deux avec clé d’API.",
           "Il peut aussi analyser vos documents.",
@@ -1052,8 +1269,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "Installer et configurer GPT Researcher",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Configuration locale",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Ce qui quitte votre machine",
@@ -1100,7 +1333,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prend en charge Ollama et les serveurs locaux compatibles OpenAI comme LM Studio ou vLLM.",
           "Recherche sur le web, dans vos documents ou les deux.",
           "Selon sa page tarifaire, gptr.dev ne vend pas d’abonnement hébergé.",
-          "La version 3.8.1 est sortie le 16 décembre 2026."
+          "La version 3.9.1 est sortie le 27 décembre 2026 ; la 3.9.0, la veille, a apporté des correctifs de sécurité."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas essayé GPT Researcher en pratique. Cet avis repose sur la documentation, le dépôt et les versions publiées par le projet."
+          }
         ]
       },
       "getIt": {
@@ -1147,11 +1386,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "Critère": "Dernière mise à jour",
-            "GPT Researcher": "16 décembre 2026"
+            "GPT Researcher": "27 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1181,7 +1420,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcher planifie des questions sur votre sujet, collecte des pages ou documents, les filtre et rédige un rapport avec citations.** Un mode de recherche approfondie, plus long, existe aussi.",
           "Des fichiers locaux (PDF, Word, Excel, Markdown) peuvent servir de sources. Le projet fournit aussi une interface web et une bibliothèque Python.",
-          "La qualité dépend fortement du modèle. PromptQuorum n’a pas testé la tenue des petits modèles locaux face à de longues consignes."
+          "Depuis la version 3.9.0, `researcher.verify_citations(report)` liste les liens absents de la recherche et `MAX_RESEARCH_COST` fixe un plafond de dépense. La qualité du rapport dépend fortement du modèle."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer GPT Researcher",
+        "content": [
+          "**Les étapes suivent le README du dépôt.**"
+        ],
+        "numberedItems": [
+          "Installez Python 3.12 ou plus récent.",
+          "Clonez le dépôt avec `git clone https://github.com/assafelovic/gpt-researcher.git`.",
+          "Placez vos clés d’API, ou les réglages Ollama ci-dessous, dans un fichier `.env`.",
+          "Exécutez `pip install -r requirements.txt` ; pour Ollama, ajoutez `pip install langchain-ollama`.",
+          "Lancez `python -m uvicorn main:app --reload` et ouvrez `http://localhost:8000`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Logiciel :** Python 3.12 ou plus récent, ou Docker.",
+          "**Modèles locaux :** la mémoire dépend des modèles chargés par votre serveur Ollama.",
+          "**Usage cloud :** les modèles tournent chez le fournisseur que vous payez."
         ]
       },
       "details": {
@@ -1221,11 +1483,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Rapport web.** Posez une question dans l’interface du navigateur et exportez en PDF, Word ou Markdown.",
+          "**Vos fichiers.** Pointez `DOC_PATH` vers un dossier et choisissez My Documents comme source (PDF, texte, CSV, Excel, Markdown, PowerPoint, Word).",
+          "**Depuis Python.** Installez `gpt-researcher`, puis appelez `conduct_research()` et `write_report()`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Paquet Ollama manquant.** Sans `langchain-ollama`, la configuration est incomplète, surtout avec Docker.",
+          "**Pas de clé de recherche.** Tavily est le moteur par défaut et demande une clé.",
+          "**Documents absents dans Docker.** Depuis la 3.9.0, les images n’incluent plus les données locales ni `.env` ; montez-les à l’exécution.",
+          "**Interface sur un autre hôte.** Ajoutez son adresse à `ALLOWED_WS_ORIGINS`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Ce qui quitte votre machine",
         "content": [
-          "**Un modèle local garde les appels au modèle sur votre machine, mais la recherche peut rester en ligne.** PromptQuorum n’a pas analysé le trafic."
+          "**Un modèle local garde les appels au modèle sur votre machine ; la recherche elle-même peut passer par internet.**"
         ],
         "items": [
           "Le moteur choisi reçoit vos requêtes, y compris DuckDuckGo.",
@@ -1234,6 +1515,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Avec une clé TypeSafe, des passages partent vers ce filtre cloud ; sinon un classement local par mots-clés est utilisé.",
           "Pour chercher sur le web sans service commercial, le site suggère un SearXNG auto-hébergé.",
           "Ollama demande le paquet `langchain-ollama`, surtout avec Docker."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Si vous utilisez l’interface web, installez la 3.9.0 ou plus : elle corrige une [injection de script](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw) de gravité élevée qui pouvait exécuter des commandes sur l’hôte, ainsi qu’une injection de modèle à l’export PDF."
+          }
         ]
       },
       "vsAlternatives": {
@@ -1251,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Outil": "GPT Researcher",
-            "À choisir si": "Vous voulez de longs rapports sourcés et scriptables",
+            "À choisir si": "Vous voulez de longs rapports sourcés d’un agent scriptable qui lit aussi vos fichiers",
             "Prix": "Gratuit"
           },
           {
@@ -1285,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Combien coûte un rapport dans le cloud ?",
-            "a": "Le développeur annonce environ 0,08 USD et une minute par rapport avec les modèles par défaut, payés aux fournisseurs."
+            "a": "Le développeur annonce environ 0,08 USD et une minute par rapport avec les modèles par défaut, payés aux fournisseurs. Les prix en France peuvent varier."
           },
           {
             "q": "Existe-t-il une version hébergée ?",
@@ -1297,8 +1584,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "GPT Researcher convient à qui veut une recherche écrite et sourcée et accepte de la configurer.",
-          "Les réserves : le cloud est le réglage par défaut, le local demande plusieurs réglages et la qualité avec de petits modèles n’est pas établie ici."
+          "GPT Researcher convient à ceux qui veulent une recherche rédigée et sourcée et acceptent de le configurer.",
+          "À garder en tête : les services cloud sont le réglage par défaut, l’usage local demande plusieurs réglages et les anciennes versions de l’interface web ont besoin des correctifs de la 3.9.0."
         ]
       },
       "sources": {
@@ -1308,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — fonctions, installation et licence.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — réglages Ollama et serveurs locaux.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — moteurs et clés d’API.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — version 3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — versions 3.9.0 et 3.9.1.",
           "[Pricing](https://gptr.dev/pricing.md) — prix et hébergement."
         ]
       },
@@ -1323,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1331,11 +1618,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-ja.webp",
-    "title": "GPT Researcherレビュー：ローカルLLMで調査レポート",
-    "seoTitle": "GPT Researcherレビュー：Ollama対応",
+    "title": "GPT Researcherレビュー：出典付きAI調査",
+    "seoTitle": "GPT Researcherレビュー：出典付きAI調査",
     "intro": "GPT Researcherは、情報源を検索して出典付きレポートを書く無料のオープンソースエージェントです。Ollama経由でローカルモデルも使えます。設定方法、外部に送られる情報、比較すべきツールを説明します。",
-    "metaDescription": "GPT Researcherは出典付きの調査レポートを作成し、Ollamaのローカルモデルでも動きます。設定、外部に送られる情報、代替ツールを解説します。",
-    "twitterDescription": "GPT Researcherレビュー：ローカルモデルで出典付きレポート。出典確認済み、実機テストなし。",
+    "metaDescription": "GPT Researcherレビュー：Webと手元の文書から出典付きレポートを書く無料のオープンソースエージェント。Ollamaのローカルモデルも使えます。",
+    "twitterDescription": "GPT Researcher：Webと自分のファイルから出典付きの調査レポート。Ollama対応。",
     "audience": "ターミナル操作に慣れ、自分のモデル環境で調査レポートを作りたい方。",
     "readTime": "4分で読める",
     "educationalLevel": "Intermediate",
@@ -1350,11 +1637,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcherは情報を集めて出典付きレポートを書くオープンソースの調査エージェントで、既定はクラウドモデル、Ollamaならローカルモデルも使えます。** 本記事はリポジトリと文書に基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**GPT ResearcherはWebと自分の文書から出典付きの調査レポートを書き、モデルの処理をOllamaに任せることもできます。** Apache-2.0の無料オープンソースで、初期設定はクラウドモデルと検索サービスTavilyです。",
     "quickAnswerTop": {
       "ja": {
-        "question": "GPT ResearcherはローカルLLMで動きますか？",
-        "answer": "はい。モデルと埋め込みはOllamaで実行できます。Web調査にはインターネットが必要なため、完全なオフラインではなくハイブリッド構成です。",
+        "question": "GPT Researcherを試す理由は？",
+        "answer": "Webページと自分のファイルから出典付きレポートが作れ、言語モデルも埋め込みもOllamaで動かせます。3.9.0からは引用チェックと費用上限も任意で使えます。Web調査にはインターネットが必要です。",
         "bullets": [
           "既定ではOpenAIと検索サービスTavilyを使い、どちらもAPIキーが必要です。",
           "Webだけでなく手元の文書も調査できます。",
@@ -1381,8 +1668,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "GPT Researcherのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ローカル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "外部に送られる情報",
@@ -1429,7 +1732,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollamaと、LM StudioやvLLMなどOpenAI互換のローカルサーバーに対応します。",
           "Web、手元の文書、またはその両方を調査します。",
           "料金ページによると、gptr.devはホスト型の定額プランを販売していません。",
-          "バージョン3.8.1は2026年12月16日に公開されました。"
+          "バージョン3.9.1は2026年12月27日公開。前日の3.9.0でセキュリティ修正が入りました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはGPT Researcherを実機で検証していません。本レビューは公式ドキュメント、リポジトリ、リリース情報に基づいています。"
+          }
         ]
       },
       "getIt": {
@@ -1476,11 +1785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "項目": "最終更新",
-            "GPT Researcher": "2026年12月16日"
+            "GPT Researcher": "2026年12月27日"
           },
           {
             "項目": "ライセンス",
@@ -1510,7 +1819,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcherはテーマについて問いを立て、ページや文書を集めて選別し、出典付きレポートを書きます。** 時間をかけるより深い調査モードもあります。",
           "PDF、Word、Excel、Markdownなどのローカルファイルも情報源にできます。ブラウザ画面とPythonライブラリも用意されています。",
-          "レポートの質はモデルに大きく左右されます。小型のローカルモデルが長い指示をどこまで扱えるかは、PromptQuorumは検証していません。"
+          "3.9.0以降は`researcher.verify_citations(report)`で調査に由来しないリンクを一覧でき、`MAX_RESEARCH_COST`で費用上限を設定できます。レポートの質はモデルに大きく左右されます。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "GPT Researcherのセットアップ手順",
+        "content": [
+          "**手順はリポジトリのREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "Python 3.12以降をインストールします。",
+          "`git clone https://github.com/assafelovic/gpt-researcher.git`でリポジトリを取得します。",
+          "APIキー、または下記のOllama設定を`.env`ファイルに書きます。",
+          "`pip install -r requirements.txt`を実行し、Ollamaなら`pip install langchain-ollama`も追加します。",
+          "`python -m uvicorn main:app --reload`で起動し、`http://localhost:8000`を開きます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**ソフトウェア：** Python 3.12以降、またはDocker。",
+          "**ローカルモデル：** 必要メモリはOllamaが読み込むモデル次第です。",
+          "**クラウド利用：** モデルは料金を払う事業者側で動きます。"
         ]
       },
       "details": {
@@ -1550,11 +1882,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**Web調査。** ブラウザ画面で質問し、PDF・Word・Markdownに出力します。",
+          "**手元のファイル。** `DOC_PATH`でフォルダーを指定し、ソースにMy Documentsを選びます（PDF、テキスト、CSV、Excel、Markdown、PowerPoint、Word）。",
+          "**Pythonから。** `gpt-researcher`を入れ、`conduct_research()`と`write_report()`を呼びます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**Ollamaパッケージ不足。** `langchain-ollama`がないと設定が不完全です（特にDocker）。",
+          "**検索キーがない。** 初期の検索はTavilyでキーが必要です。",
+          "**Dockerに文書がない。** 3.9.0からイメージにローカルデータや`.env`は含まれません。実行時にマウントします。",
+          "**別ホストから画面を開く。** そのアドレスを`ALLOWED_WS_ORIGINS`に追加します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "外部に送られる情報",
         "content": [
-          "**ローカルモデルならモデル呼び出しは手元にとどまりますが、調査そのものはオンラインになり得ます。** PromptQuorumは通信を調査していません。"
+          "**ローカルモデルならモデル呼び出しは手元で完結しますが、調査そのものはオンラインに出ることがあります。**"
         ],
         "items": [
           "DuckDuckGoを含め、選んだ検索エンジンに検索語が送られます。",
@@ -1563,6 +1914,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "TypeSafeのキーを設定すると文章がそのクラウドフィルターに送られ、未設定ならローカルのキーワード順位付けになります。",
           "商用検索を使わないWeb調査には、公式サイトが自己ホストのSearXNGを挙げています。",
           "Ollamaには追加パッケージ`langchain-ollama`が必要で、Dockerでは特に注意します。"
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Web画面を使うなら3.9.0以降にしてください。ホストでコマンドを実行され得る深刻度「高」の[スクリプト挿入の脆弱性](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw)と、PDF出力のテンプレート挿入が修正されています。"
+          }
         ]
       },
       "vsAlternatives": {
@@ -1580,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "ツール": "GPT Researcher",
-            "向いている場合": "長い出典付きレポートを自動化したい",
+            "向いている場合": "自分のファイルも読めるスクリプト対応エージェントで、出典付きの長いレポートが欲しい",
             "価格": "無料"
           },
           {
@@ -1614,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "クラウドでの1件あたりの費用は？",
-            "a": "開発者は既定モデルで約0.08米ドル、約1分としており、支払先は各事業者です。"
+            "a": "開発者は既定モデルで約0.08米ドル、約1分としており、支払先は各事業者です。 日本での価格は地域や販売店によって異なります。"
           },
           {
             "q": "ホスト版はありますか？",
@@ -1626,8 +1983,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "GPT Researcherは、出典付きの文章による調査が欲しく、設定をいとわない人に向きます。",
-          "留意点は、クラウドが既定であること、ローカル利用に複数の設定が必要なこと、小型モデルでの品質が未確認であることです。"
+          "GPT Researcherは、出典付きの調査文書が欲しく、設定をいとわない人に向いています。",
+          "留意点：初期設定はクラウドサービスで、ローカル利用には複数の設定が必要です。古いWeb画面には3.9.0のセキュリティ修正が必要です。"
         ]
       },
       "sources": {
@@ -1637,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — 機能、導入、ライセンス.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — Ollamaとローカルサーバーの設定.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — 検索手段とAPIキー.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — バージョン3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — バージョン3.9.0と3.9.1。",
           "[Pricing](https://gptr.dev/pricing.md) — 料金とホスティング."
         ]
       },
@@ -1652,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1660,11 +2017,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-zh.webp",
-    "title": "GPT Researcher评测：用本地大模型生成研究报告",
-    "seoTitle": "GPT Researcher评测：搭配Ollama的研究智能体",
+    "title": "GPT Researcher 评测：生成带引用的研究报告",
+    "seoTitle": "GPT Researcher 评测：生成带引用的研究报告",
     "intro": "GPT Researcher是一款免费开源的智能体，可检索资料并撰写带引用的报告，也能通过Ollama使用本地模型。本文介绍配置方法、哪些内容仍会联网，以及可对比的工具。",
-    "metaDescription": "GPT Researcher可撰写带引用的研究报告，也能通过Ollama使用本地模型。本文介绍具体配置方法、哪些数据会离开你的电脑，以及值得对比的替代工具。",
-    "twitterDescription": "GPT Researcher评测：用本地模型生成带引用的报告。已核对来源，未亲自实测。",
+    "metaDescription": "GPT Researcher 评测：免费开源的研究智能体，从网页和你自己的文档中检索资料，撰写附带引用来源的研究报告；语言模型和嵌入模型都可通过 Ollama 在本地运行。",
+    "twitterDescription": "GPT Researcher：从网页和自有文件生成带引用的研究报告，支持 Ollama。",
     "audience": "熟悉命令行、想用自己的模型环境生成研究报告的用户。",
     "readTime": "阅读约4分钟",
     "educationalLevel": "Intermediate",
@@ -1679,11 +2036,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher是一款开源研究智能体，收集资料并撰写带引用的报告，默认使用云端模型，也可通过Ollama使用本地模型。** 本文依据代码仓库和文档撰写，未做实机测试。",
+    "leadAnswerBlock": "**GPT Researcher 能从网页和你自己的文档撰写带引用的研究报告，模型部分可以交给 Ollama 完成。** 它按 Apache-2.0 免费开源；默认使用云端模型和 Tavily 搜索服务。",
     "quickAnswerTop": {
       "zh": {
-        "question": "GPT Researcher能用本地大模型吗？",
-        "answer": "可以，模型和嵌入都能在Ollama中运行。网络调研仍需联网，因此属于混合部署，而非离线。",
+        "question": "GPT Researcher 为什么值得一试？",
+        "answer": "可以用网页和自有文件生成带引用的报告，语言模型和向量嵌入都能在 Ollama 中运行。3.9.0 起还提供可选的引用检查和费用上限。网络研究仍需联网。",
         "bullets": [
           "默认使用OpenAI和Tavily搜索服务，两者都需要API密钥。",
           "除网页外，也能研究你自己的文档。",
@@ -1710,8 +2067,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "GPT Researcher 设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "本地配置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "哪些内容会离开电脑",
@@ -1758,7 +2131,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "支持Ollama以及LM Studio、vLLM等兼容OpenAI的本地服务器。",
           "可研究网页、自有文档或两者兼顾。",
           "其价格页称gptr.dev不出售托管订阅。",
-          "3.8.1版于2026年12月16日发布。"
+          "3.9.1 版发布于2026年12月27日；前一天的 3.9.0 带来了安全修复。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 GPT Researcher 进行实机测试。本文依据该项目的官方文档、代码仓库和版本发布信息。"
+          }
         ]
       },
       "getIt": {
@@ -1805,11 +2184,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "项目": "最近更新",
-            "GPT Researcher": "2026年12月16日"
+            "GPT Researcher": "2026年12月27日"
           },
           {
             "项目": "许可证",
@@ -1839,7 +2218,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcher会围绕主题规划问题，收集网页或文档，筛选后撰写带引用的报告。** 另有耗时更长的深度研究模式。",
           "PDF、Word、Excel、Markdown等本地文件可作为资料来源。项目还提供网页界面和Python库。",
-          "报告质量很大程度取决于模型。小型本地模型能否处理好长指令，PromptQuorum未做测试。"
+          "自 3.9.0 起，`researcher.verify_citations(report)` 会列出并非来自本次研究的链接，`MAX_RESEARCH_COST` 可设费用上限。报告质量很大程度取决于模型。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "GPT Researcher 设置步骤",
+        "content": [
+          "**步骤依据仓库 README。**"
+        ],
+        "numberedItems": [
+          "安装 Python 3.12 或更高版本。",
+          "用 `git clone https://github.com/assafelovic/gpt-researcher.git` 克隆仓库。",
+          "把 API 密钥或下方的 Ollama 设置写入 `.env` 文件。",
+          "运行 `pip install -r requirements.txt`；使用 Ollama 时另加 `pip install langchain-ollama`。",
+          "用 `python -m uvicorn main:app --reload` 启动，打开 `http://localhost:8000`。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**软件：**Python 3.12 或更高版本，或 Docker。",
+          "**本地模型：**内存需求取决于 Ollama 服务器加载的模型。",
+          "**云端用法：**模型运行在你付费的服务商处。"
         ]
       },
       "details": {
@@ -1879,11 +2281,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**网络报告。**在浏览器界面提问，导出为 PDF、Word 或 Markdown。",
+          "**自有文件。**将 `DOC_PATH` 指向文件夹，报告来源选 My Documents（PDF、文本、CSV、Excel、Markdown、PowerPoint、Word）。",
+          "**用 Python。**安装 `gpt-researcher`，调用 `conduct_research()` 和 `write_report()`。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**缺少 Ollama 包。**没有 `langchain-ollama` 时配置不完整，Docker 下尤其如此。",
+          "**没有搜索密钥。**默认搜索引擎 Tavily 需要密钥。",
+          "**Docker 里找不到文档。**3.9.0 起镜像不再包含本地数据和 `.env`，运行时需挂载和传入。",
+          "**从其他主机访问界面。**把其地址加入 `ALLOWED_WS_ORIGINS`。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "哪些内容会离开电脑",
         "content": [
-          "**使用本地模型时模型调用留在本机，但调研过程仍可能联网。** PromptQuorum未检查其流量。"
+          "**使用本地模型时，模型调用留在本机；研究过程本身仍可能联网。**"
         ],
         "items": [
           "所选搜索引擎会收到你的查询词，DuckDuckGo也不例外。",
@@ -1892,6 +2313,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "若设置TypeSafe密钥，文本片段会发送到该云端过滤器；未设置则用本地关键词排序。",
           "想不依赖商业搜索服务做网络调研，官网建议自建SearXNG。",
           "使用Ollama需额外安装`langchain-ollama`包，Docker环境尤其如此。"
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "如果运行网页界面，请使用 3.9.0 或更高版本：它修复了一个高危[脚本注入漏洞](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw)（可能在主机上执行命令），以及 PDF 导出中的模板注入。"
+          }
         ]
       },
       "vsAlternatives": {
@@ -1909,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "工具": "GPT Researcher",
-            "适合的情况": "想要可脚本化的长篇引用报告",
+            "适合的情况": "想用可编程、还能读取本地文件的智能体生成带引用的长报告",
             "价格": "免费"
           },
           {
@@ -1955,8 +2382,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "GPT Researcher适合想要成文且带引用的调研、又愿意动手配置的人。",
-          "保留意见：默认走云端、本地使用需多项设置，小模型下的质量在此未经验证。"
+          "GPT Researcher 适合需要带引用的书面研究、并愿意动手配置的人。",
+          "需要注意：默认走云服务，本地使用要改多项设置，旧版网页界面需要 3.9.0 的安全修复。"
         ]
       },
       "sources": {
@@ -1966,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — 功能、安装与许可证.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — Ollama与本地服务器设置.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — 检索器与API密钥.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — 3.8.1版.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — 3.9.0 和 3.9.1 版本。",
           "[Pricing](https://gptr.dev/pricing.md) — 价格与托管."
         ]
       },
@@ -1981,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1989,11 +2416,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-pt.webp",
-    "title": "GPT Researcher: relatórios de pesquisa com LLM local",
-    "seoTitle": "GPT Researcher: agente de pesquisa local com Ollama",
+    "title": "Análise do GPT Researcher: relatórios com fontes e Ollama",
+    "seoTitle": "Análise do GPT Researcher: relatórios com fontes e Ollama",
     "intro": "O GPT Researcher é um agente gratuito e de código aberto que busca fontes e escreve um relatório com citações. Ele pode usar um modelo local pelo Ollama. Veja a configuração, o que ainda vai para a internet e com o que comparar.",
-    "metaDescription": "O GPT Researcher escreve relatórios com citações e pode usar um modelo local pelo Ollama. Configuração, o que sai do computador e alternativas.",
-    "twitterDescription": "Análise do GPT Researcher: relatórios com citações e modelo local. Fontes conferidas, sem teste próprio.",
+    "metaDescription": "Análise do GPT Researcher: agente gratuito de código aberto que escreve relatórios com citações da web e dos seus documentos, com modelos no Ollama.",
+    "twitterDescription": "GPT Researcher: relatórios de pesquisa com citações da web e dos seus arquivos, com suporte a Ollama.",
     "audience": "Quem se vira no terminal e quer relatórios usando o próprio ambiente de modelos.",
     "readTime": "4 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2008,11 +2435,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O GPT Researcher é um agente de código aberto que reúne fontes e escreve um relatório com citações, com modelos na nuvem por padrão ou um modelo local pelo Ollama.** Esta análise se baseia no repositório e na documentação, sem teste próprio.",
+    "leadAnswerBlock": "**O GPT Researcher escreve relatórios de pesquisa com citações a partir da web e dos seus próprios documentos, e pode fazer o trabalho do modelo no Ollama.** É grátis e de código aberto sob Apache-2.0; por padrão usa modelos na nuvem e o buscador Tavily.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O GPT Researcher roda com um LLM local?",
-        "answer": "Sim, o modelo e os embeddings podem rodar no Ollama. A pesquisa na web ainda exige internet, então é um arranjo híbrido, não offline.",
+        "question": "Por que vale a pena testar o GPT Researcher?",
+        "answer": "Você recebe um relatório com citações de páginas web e dos seus arquivos, e o modelo e os embeddings podem rodar no Ollama. Desde a 3.9.0 há também checagem de citações e limite de gasto opcionais. A pesquisa na web ainda exige internet.",
         "bullets": [
           "Por padrão usa OpenAI e o buscador Tavily, ambos com chave de API.",
           "Também pesquisa nos seus documentos.",
@@ -2039,8 +2466,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "Como configurar o GPT Researcher",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Configuração local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "O que sai do computador",
@@ -2087,7 +2530,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Aceita Ollama e servidores locais compatíveis com OpenAI, como LM Studio ou vLLM.",
           "Pesquisa na web, nos seus documentos ou em ambos.",
           "Segundo a página de preços, o gptr.dev não vende assinatura hospedada.",
-          "A versão 3.8.1 saiu em 16 de dezembro de 2026."
+          "A versão 3.9.1 saiu em 27 de dezembro de 2026; a 3.9.0, um dia antes, trouxe correções de segurança."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o GPT Researcher na prática. Esta análise se baseia na documentação, no repositório e nas versões publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
@@ -2134,11 +2583,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "Atributo": "Última atualização",
-            "GPT Researcher": "16 de dezembro de 2026"
+            "GPT Researcher": "27 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2168,7 +2617,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**O GPT Researcher planeja perguntas sobre o tema, coleta páginas ou documentos, filtra e escreve um relatório com citações.** Há também um modo de pesquisa mais profunda, mais demorado.",
           "Arquivos locais como PDF, Word, Excel e Markdown podem servir de fonte. O projeto traz ainda interface web e biblioteca Python.",
-          "A qualidade depende muito do modelo. A PromptQuorum não testou como modelos locais pequenos lidam com instruções longas."
+          "Desde a versão 3.9.0, `researcher.verify_citations(report)` lista links que não vieram da pesquisa e `MAX_RESEARCH_COST` define um teto de gasto. A qualidade do relatório depende muito do modelo."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o GPT Researcher",
+        "content": [
+          "**Os passos seguem o README do repositório.**"
+        ],
+        "numberedItems": [
+          "Instale o Python 3.12 ou superior.",
+          "Clone o repositório com `git clone https://github.com/assafelovic/gpt-researcher.git`.",
+          "Coloque suas chaves de API, ou os ajustes do Ollama abaixo, em um arquivo `.env`.",
+          "Rode `pip install -r requirements.txt`; para o Ollama, também `pip install langchain-ollama`.",
+          "Inicie com `python -m uvicorn main:app --reload` e abra `http://localhost:8000`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Software:** Python 3.12 ou superior, ou Docker.",
+          "**Modelos locais:** a memória depende dos modelos que seu servidor Ollama carrega.",
+          "**Uso na nuvem:** os modelos rodam no provedor que você paga."
         ]
       },
       "details": {
@@ -2208,11 +2680,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Relatório da web.** Faça uma pergunta na interface do navegador e exporte para PDF, Word ou Markdown.",
+          "**Seus arquivos.** Aponte `DOC_PATH` para uma pasta e escolha My Documents como fonte (PDF, texto, CSV, Excel, Markdown, PowerPoint, Word).",
+          "**Pelo Python.** Instale `gpt-researcher` e chame `conduct_research()` e `write_report()`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Falta o pacote do Ollama.** Sem `langchain-ollama` a configuração fica incompleta, especialmente com Docker.",
+          "**Sem chave de busca.** O Tavily é o padrão e precisa de chave.",
+          "**Documentos sumidos no Docker.** Desde a 3.9.0 as imagens não trazem dados locais nem `.env`; monte-os ao executar.",
+          "**Interface em outro host.** Adicione o endereço em `ALLOWED_WS_ORIGINS`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "O que sai do computador",
         "content": [
-          "**Com um modelo local as chamadas ao modelo ficam na máquina, mas a pesquisa pode seguir online.** A PromptQuorum não inspecionou o tráfego."
+          "**Um modelo local mantém as chamadas ao modelo no seu computador; a pesquisa em si pode ir para a internet.**"
         ],
         "items": [
           "O buscador escolhido recebe suas consultas, inclusive o DuckDuckGo.",
@@ -2221,6 +2712,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Com uma chave da TypeSafe, trechos vão para esse filtro na nuvem; sem ela, vale um ranqueamento local por palavras-chave.",
           "Para pesquisar na web sem buscador comercial, o site sugere um SearXNG próprio.",
           "O Ollama exige o pacote extra `langchain-ollama`, principalmente com Docker."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "Se você usa a interface web, instale a 3.9.0 ou posterior: ela corrige uma [injeção de script](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw) de gravidade alta que podia executar comandos no servidor e uma injeção de template na exportação em PDF."
+          }
         ]
       },
       "vsAlternatives": {
@@ -2238,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Ferramenta": "GPT Researcher",
-            "Escolha quando": "Você quer relatórios longos com citações e automatizáveis",
+            "Escolha quando": "Você quer relatórios longos com citações de um agente programável que também lê seus arquivos",
             "Preço": "Gratuito"
           },
           {
@@ -2272,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quanto custa um relatório na nuvem?",
-            "a": "O desenvolvedor informa cerca de US$ 0,08 e um minuto por relatório com os modelos padrão, pagos aos provedores."
+            "a": "O desenvolvedor informa cerca de US$ 0,08 e um minuto por relatório com os modelos padrão, pagos aos provedores. Os preços no Brasil podem variar."
           },
           {
             "q": "Existe versão hospedada?",
@@ -2284,8 +2781,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O GPT Researcher combina com quem quer pesquisa escrita e citada e aceita configurar.",
-          "As ressalvas: a nuvem é o padrão, o uso local exige vários ajustes e a qualidade com modelos pequenos não está comprovada aqui."
+          "O GPT Researcher serve a quem quer pesquisa escrita e citada e está disposto a configurá-lo.",
+          "Considere: serviços na nuvem são o padrão, o uso local exige vários ajustes e versões antigas da interface web precisam das correções da 3.9.0."
         ]
       },
       "sources": {
@@ -2295,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — recursos, instalação e licença.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — ajustes do Ollama e servidores locais.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — buscadores e chaves.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — versão 3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — versões 3.9.0 e 3.9.1.",
           "[Pricing](https://gptr.dev/pricing.md) — preço e hospedagem."
         ]
       },
@@ -2310,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2318,11 +2815,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-ar.webp",
-    "title": "مراجعة GPT Researcher: تقارير بحثية بنموذج محلي",
-    "seoTitle": "مراجعة GPT Researcher: وكيل بحث يعمل مع Ollama",
+    "title": "مراجعة GPT Researcher: تقارير موثقة المصادر مع Ollama",
+    "seoTitle": "مراجعة GPT Researcher: تقارير موثقة المصادر مع Ollama",
     "intro": "GPT Researcher وكيل مجاني مفتوح المصدر يبحث في المصادر ويكتب تقريرًا موثقًا، ويمكنه استخدام نموذج محلي عبر Ollama. تشرح المراجعة الإعداد وما يخرج إلى الإنترنت والأدوات الجديرة بالمقارنة.",
-    "metaDescription": "يكتب GPT Researcher تقارير موثقة بالمراجع ويعمل بنموذج محلي عبر Ollama. تعرّف على الإعداد وما يغادر جهازك والبدائل المتاحة.",
-    "twitterDescription": "مراجعة GPT Researcher: تقارير موثقة بنموذج محلي. المصادر مدققة دون اختبار عملي.",
+    "metaDescription": "مراجعة GPT Researcher: وكيل مجاني مفتوح المصدر يكتب تقارير موثقة من الويب ومستنداتك، ويدعم النماذج المحلية عبر Ollama.",
+    "twitterDescription": "GPT Researcher: تقارير بحثية موثقة من الويب وملفاتك، مع دعم Ollama.",
     "audience": "من يجيدون استخدام الطرفية ويريدون تقارير بحثية ببيئة نماذج خاصة بهم.",
     "readTime": "4 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2337,11 +2834,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher وكيل بحث مفتوح المصدر يجمع المصادر ويكتب تقريرًا موثقًا، بنماذج سحابية افتراضيًا أو بنموذج محلي عبر Ollama.** تعتمد المراجعة على المستودع والوثائق دون اختبار عملي.",
+    "leadAnswerBlock": "**يكتب GPT Researcher تقارير بحثية موثقة المصادر من الويب ومن مستنداتك، ويمكنه تنفيذ عمل النموذج في Ollama.** وهو مجاني ومفتوح المصدر برخصة Apache-2.0؛ والإعداد الافتراضي نماذج سحابية وخدمة البحث Tavily.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل GPT Researcher مع نموذج LLM محلي؟",
-        "answer": "نعم، يمكن تشغيل النموذج والتضمينات في Ollama. أما البحث على الويب فيحتاج إلى الإنترنت، فالإعداد هجين وليس دون اتصال.",
+        "question": "لماذا يستحق GPT Researcher التجربة؟",
+        "answer": "تحصل على تقرير موثق من صفحات الويب وملفاتك، ويمكن تشغيل النموذج والتضمينات في Ollama. ومنذ 3.9.0 يتوفر اختيارياً فحص للاستشهادات وحد للإنفاق. ويظل البحث على الويب بحاجة إلى الإنترنت.",
         "bullets": [
           "يستخدم افتراضيًا OpenAI وخدمة البحث Tavily، وكلاهما بمفتاح API.",
           "يمكنه البحث في مستنداتك أيضًا.",
@@ -2368,8 +2865,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "خطوات إعداد GPT Researcher",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "الإعداد المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "ما يغادر جهازك",
@@ -2416,7 +2929,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يدعم Ollama والخوادم المحلية المتوافقة مع OpenAI مثل LM Studio و vLLM.",
           "يبحث في الويب أو في مستنداتك أو كليهما.",
           "بحسب صفحة الأسعار، لا يبيع gptr.dev اشتراكًا مستضافًا.",
-          "صدر الإصدار 3.8.1 في 16 ديسمبر 2026."
+          "صدر الإصدار 3.9.1 في 27 ديسمبر 2026؛ وقبله بيوم أضاف 3.9.0 إصلاحات أمنية."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum GPT Researcher عملياً. تستند هذه المراجعة إلى وثائق المشروع ومستودعه وإصداراته."
+          }
         ]
       },
       "getIt": {
@@ -2463,11 +2982,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "السمة": "الإصدار",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "السمة": "آخر تحديث",
-            "GPT Researcher": "16 ديسمبر 2026"
+            "GPT Researcher": "27 ديسمبر 2026"
           },
           {
             "السمة": "الترخيص",
@@ -2497,7 +3016,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**يخطط GPT Researcher أسئلة حول موضوعك ويجمع الصفحات أو المستندات ويصفيها ثم يكتب تقريرًا بالمراجع.** ويتوفر وضع بحث أعمق يستغرق وقتًا أطول.",
           "يمكن استخدام ملفات محلية مثل PDF و Word و Excel و Markdown كمصادر. ويتضمن المشروع واجهة ويب ومكتبة Python.",
-          "تعتمد جودة التقرير كثيرًا على النموذج. لم تختبر PromptQuorum مدى تعامل النماذج المحلية الصغيرة مع التعليمات الطويلة."
+          "منذ الإصدار 3.9.0 يسرد `researcher.verify_citations(report)` الروابط التي لم تأتِ من البحث، ويحدد `MAX_RESEARCH_COST` سقف الإنفاق. وتتوقف جودة التقرير كثيراً على النموذج."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد GPT Researcher",
+        "content": [
+          "**تتبع الخطوات ملف README في المستودع.**"
+        ],
+        "numberedItems": [
+          "ثبّت Python 3.12 أو أحدث.",
+          "انسخ المستودع بالأمر `git clone https://github.com/assafelovic/gpt-researcher.git`.",
+          "ضع مفاتيح API أو إعدادات Ollama أدناه في ملف `.env`.",
+          "نفّذ `pip install -r requirements.txt`، ومع Ollama نفّذ أيضاً `pip install langchain-ollama`.",
+          "شغّله بالأمر `python -m uvicorn main:app --reload` وافتح `http://localhost:8000`."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**البرمجيات:** Python 3.12 أو أحدث، أو Docker.",
+          "**النماذج المحلية:** تتوقف الذاكرة على النماذج التي يحمّلها خادم Ollama.",
+          "**الاستخدام السحابي:** تعمل النماذج لدى المزوّد الذي تدفع له."
         ]
       },
       "details": {
@@ -2537,11 +3079,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تقرير من الويب.** اطرح سؤالاً في واجهة المتصفح وصدّر إلى PDF أو Word أو Markdown.",
+          "**ملفاتك.** وجّه `DOC_PATH` إلى مجلد واختر My Documents مصدراً (PDF ونص وCSV وExcel وMarkdown وPowerPoint وWord).",
+          "**من Python.** ثبّت `gpt-researcher` ثم استدعِ `conduct_research()` و`write_report()`."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**حزمة Ollama مفقودة.** دون `langchain-ollama` يبقى الإعداد ناقصاً، خصوصاً مع Docker.",
+          "**لا مفتاح بحث.** Tavily هو الافتراضي ويحتاج مفتاحاً.",
+          "**المستندات غائبة في Docker.** منذ 3.9.0 لا تتضمن الصور البيانات المحلية أو `.env`؛ اربطها عند التشغيل.",
+          "**الواجهة على جهاز آخر.** أضف عنوانه إلى `ALLOWED_WS_ORIGINS`."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "ما يغادر جهازك",
         "content": [
-          "**يُبقي النموذج المحلي استدعاءات النموذج على جهازك، لكن البحث نفسه قد يبقى متصلًا.** لم تفحص PromptQuorum حركة البيانات."
+          "**النموذج المحلي يبقي استدعاءات النموذج على جهازك؛ أما البحث نفسه فقد يتصل بالإنترنت.**"
         ],
         "items": [
           "يستلم محرك البحث المختار استعلاماتك، بما في ذلك DuckDuckGo.",
@@ -2550,6 +3111,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "عند ضبط مفتاح TypeSafe تُرسَل مقاطع نصية إلى ذلك المرشح السحابي، ودونه يُستخدم ترتيب محلي بالكلمات المفتاحية.",
           "للبحث على الويب دون خدمة تجارية يقترح الموقع استضافة SearXNG بنفسك.",
           "يحتاج Ollama إلى الحزمة الإضافية `langchain-ollama`، خصوصًا مع Docker."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "إذا كنت تشغّل واجهة الويب فاستخدم 3.9.0 أو أحدث: فهو يعالج [ثغرة حقن نصوص برمجية](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw) عالية الخطورة كانت قد تشغّل أوامر على الخادم، وحقن قوالب في تصدير PDF."
+          }
         ]
       },
       "vsAlternatives": {
@@ -2567,7 +3134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الأداة": "GPT Researcher",
-            "اخترها عندما": "تريد تقارير طويلة موثقة قابلة للأتمتة",
+            "اخترها عندما": "تريد تقارير طويلة موثقة من وكيل قابل للبرمجة يقرأ ملفاتك أيضاً",
             "السعر": "مجاني"
           },
           {
@@ -2613,8 +3180,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الحكم",
         "content": [
-          "يناسب GPT Researcher من يريد بحثًا مكتوبًا موثقًا ولا يمانع الإعداد.",
-          "التحفظات: السحابة هي الخيار الافتراضي، والاستخدام المحلي يتطلب عدة إعدادات، والجودة مع النماذج الصغيرة غير مثبتة هنا."
+          "يناسب GPT Researcher من يريد بحثاً مكتوباً وموثقاً وهو مستعد لإعداده.",
+          "ضع في اعتبارك: الخدمات السحابية هي الافتراضية، والاستخدام المحلي يتطلب عدة إعدادات، والإصدارات القديمة من واجهة الويب تحتاج إصلاحات 3.9.0."
         ]
       },
       "sources": {
@@ -2624,7 +3191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — الميزات والتثبيت والترخيص.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — إعدادات Ollama والخوادم المحلية.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — محركات البحث ومفاتيح API.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — الإصدار 3.8.1.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — الإصداران 3.9.0 و3.9.1.",
           "[Pricing](https://gptr.dev/pricing.md) — السعر والاستضافة."
         ]
       },
@@ -2639,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2647,11 +3214,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/gpt-researcher-review-hero-ko.webp",
-    "title": "GPT Researcher 리뷰: 로컬 LLM으로 만드는 조사 보고서",
-    "seoTitle": "GPT Researcher 리뷰: Ollama 연동 조사 에이전트",
+    "title": "GPT Researcher 리뷰: Ollama로 출처 있는 보고서",
+    "seoTitle": "GPT Researcher 리뷰: Ollama로 출처 있는 보고서",
     "intro": "GPT Researcher는 자료를 검색해 출처가 있는 보고서를 작성하는 무료 오픈소스 에이전트로, Ollama를 통해 로컬 모델도 쓸 수 있습니다. 설정 방법, 인터넷으로 나가는 정보, 비교할 도구를 설명합니다.",
-    "metaDescription": "GPT Researcher는 출처가 있는 조사 보고서를 작성하며 Ollama 로컬 모델로도 실행됩니다. 설정 방법, 외부로 나가는 정보, 대안을 정리했습니다.",
-    "twitterDescription": "GPT Researcher 리뷰: 로컬 모델로 만드는 출처 있는 보고서. 출처를 확인했으며 직접 테스트하지 않았습니다.",
+    "metaDescription": "GPT Researcher 리뷰: 웹과 내 문서에서 출처가 달린 보고서를 쓰는 무료 오픈소스 에이전트. Ollama 로컬 모델을 지원합니다.",
+    "twitterDescription": "GPT Researcher: 웹과 내 파일로 만드는 출처 있는 조사 보고서, Ollama 지원.",
     "audience": "터미널에 익숙하고 자체 모델 환경으로 조사 보고서를 만들려는 사용자.",
     "readTime": "4분 읽기",
     "educationalLevel": "Intermediate",
@@ -2666,11 +3233,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**GPT Researcher는 자료를 모아 출처가 있는 보고서를 쓰는 오픈소스 조사 에이전트로, 기본은 클라우드 모델이며 Ollama로 로컬 모델도 사용할 수 있습니다.** 이 리뷰는 직접 테스트가 아니라 저장소와 문서를 바탕으로 합니다.",
+    "leadAnswerBlock": "**GPT Researcher는 웹과 내 문서에서 출처가 달린 조사 보고서를 작성하며, 모델 작업을 Ollama에서 처리할 수 있습니다.** Apache-2.0 무료 오픈소스이며 기본값은 클라우드 모델과 Tavily 검색 서비스입니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "GPT Researcher를 로컬 LLM으로 실행할 수 있습니까?",
-        "answer": "예, 모델과 임베딩을 Ollama에서 실행할 수 있습니다. 웹 조사에는 여전히 인터넷이 필요하므로 오프라인이 아닌 하이브리드 구성입니다.",
+        "question": "GPT Researcher를 써 볼 이유는?",
+        "answer": "웹 페이지와 내 파일로 출처 있는 보고서를 만들고, 언어 모델과 임베딩 모두 Ollama에서 돌릴 수 있습니다. 3.9.0부터는 인용 점검과 비용 한도도 선택할 수 있습니다. 웹 조사에는 인터넷이 필요합니다.",
         "bullets": [
           "기본 설정은 API 키가 필요한 OpenAI와 Tavily 검색 서비스를 사용합니다.",
           "웹뿐 아니라 내 문서도 조사할 수 있습니다.",
@@ -2697,8 +3264,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-gpt-researcher"
       },
       {
+        "label": "GPT Researcher 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "로컬 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "활용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "컴퓨터 밖으로 나가는 정보",
@@ -2745,7 +3328,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ollama와 LM Studio, vLLM 같은 OpenAI 호환 로컬 서버를 지원합니다.",
           "웹, 내 문서, 또는 둘 다 조사합니다.",
           "가격 페이지에 따르면 gptr.dev는 호스팅 구독을 판매하지 않습니다.",
-          "3.8.1 버전은 2026년 12월 16일에 나왔습니다."
+          "3.9.1 버전은 2026년 12월 27일에 나왔고, 하루 전 3.9.0에 보안 수정이 들어갔습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 GPT Researcher를 직접 사용해 검증하지 않았습니다. 이 리뷰는 프로젝트의 공식 문서, 저장소, 릴리스를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2792,11 +3381,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "GPT Researcher": "v3.8.1"
+            "GPT Researcher": "v3.9.1"
           },
           {
             "항목": "최종 업데이트",
-            "GPT Researcher": "2026년 12월 16일"
+            "GPT Researcher": "2026년 12월 27일"
           },
           {
             "항목": "라이선스",
@@ -2826,7 +3415,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**GPT Researcher는 주제에 대한 질문을 계획하고 웹페이지나 문서를 모아 선별한 뒤 출처가 있는 보고서를 씁니다.** 시간이 더 걸리는 심층 조사 모드도 있습니다.",
           "PDF, Word, Excel, Markdown 같은 로컬 파일을 자료로 쓸 수 있습니다. 브라우저 화면과 Python 라이브러리도 제공합니다.",
-          "보고서 품질은 모델에 크게 좌우됩니다. 작은 로컬 모델이 긴 지시를 얼마나 잘 처리하는지는 PromptQuorum이 시험하지 않았습니다."
+          "3.9.0부터 `researcher.verify_citations(report)`가 조사에서 나오지 않은 링크를 보여 주고, `MAX_RESEARCH_COST`로 비용 한도를 정합니다. 보고서 품질은 모델에 크게 좌우됩니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "GPT Researcher 설정 방법",
+        "content": [
+          "**순서는 저장소 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Python 3.12 이상을 설치합니다.",
+          "`git clone https://github.com/assafelovic/gpt-researcher.git`으로 저장소를 받습니다.",
+          "API 키 또는 아래의 Ollama 설정을 `.env` 파일에 넣습니다.",
+          "`pip install -r requirements.txt`를 실행하고, Ollama를 쓰면 `pip install langchain-ollama`도 설치합니다.",
+          "`python -m uvicorn main:app --reload`로 실행하고 `http://localhost:8000`을 엽니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**소프트웨어:** Python 3.12 이상 또는 Docker.",
+          "**로컬 모델:** 필요한 메모리는 Ollama 서버가 불러오는 모델에 따라 다릅니다.",
+          "**클라우드 사용:** 모델은 비용을 내는 제공업체에서 실행됩니다."
         ]
       },
       "details": {
@@ -2866,11 +3478,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "활용 예시",
+        "items": [
+          "**웹 보고서.** 브라우저 화면에서 질문하고 PDF, Word, Markdown으로 내보냅니다.",
+          "**내 파일.** `DOC_PATH`에 폴더를 지정하고 출처로 My Documents를 고릅니다(PDF, 텍스트, CSV, Excel, Markdown, PowerPoint, Word).",
+          "**Python에서.** `gpt-researcher`를 설치하고 `conduct_research()`와 `write_report()`를 호출합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Ollama 패키지 누락.** `langchain-ollama`가 없으면 설정이 불완전합니다(특히 Docker).",
+          "**검색 키 없음.** 기본 검색 Tavily는 키가 필요합니다.",
+          "**Docker에 문서가 없음.** 3.9.0부터 이미지에 로컬 데이터와 `.env`가 빠집니다. 실행 시 마운트하세요.",
+          "**다른 호스트에서 접속.** 그 주소를 `ALLOWED_WS_ORIGINS`에 추가합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "컴퓨터 밖으로 나가는 정보",
         "content": [
-          "**로컬 모델을 쓰면 모델 호출은 내 컴퓨터에 남지만 조사 자체는 온라인일 수 있습니다.** PromptQuorum은 통신을 검사하지 않았습니다."
+          "**로컬 모델을 쓰면 모델 호출은 내 컴퓨터에 남지만, 조사 자체는 온라인에 접속할 수 있습니다.**"
         ],
         "items": [
           "DuckDuckGo를 포함해 선택한 검색 엔진에 검색어가 전달됩니다.",
@@ -2879,6 +3510,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "TypeSafe 키를 설정하면 글 일부가 그 클라우드 필터로 전송되고, 없으면 로컬 키워드 순위를 사용합니다.",
           "상용 검색 없이 웹을 조사하려면 웹사이트는 직접 호스팅한 SearXNG를 권합니다.",
           "Ollama에는 추가 패키지 `langchain-ollama`가 필요하며 Docker에서 특히 그렇습니다."
+        ],
+        "callouts": [
+          {
+            "type": "warning",
+            "text": "웹 화면을 운영한다면 3.9.0 이상을 쓰세요. 호스트에서 명령이 실행될 수 있었던 심각도 높음의 [스크립트 삽입 취약점](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw)과 PDF 내보내기의 템플릿 삽입이 수정되었습니다."
+          }
         ]
       },
       "vsAlternatives": {
@@ -2896,7 +3533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "도구": "GPT Researcher",
-            "이럴 때 선택": "자동화 가능한 긴 출처 보고서를 원할 때",
+            "이럴 때 선택": "내 파일도 읽는 스크립트형 에이전트로 출처 있는 긴 보고서를 원할 때",
             "가격": "무료"
           },
           {
@@ -2930,7 +3567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "클라우드 보고서 비용은 얼마입니까?",
-            "a": "개발자는 기본 모델로 보고서당 약 0.08달러, 약 1분이라고 밝히며 비용은 사업자에게 지불합니다."
+            "a": "개발자는 기본 모델로 보고서당 약 0.08달러, 약 1분이라고 밝히며 비용은 사업자에게 지불합니다. 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
           },
           {
             "q": "호스팅 버전이 있습니까?",
@@ -2942,8 +3579,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "GPT Researcher는 출처가 있는 글 형태의 조사를 원하고 설정을 감수할 수 있는 사람에게 맞습니다.",
-          "유의할 점은 클라우드가 기본값이고, 로컬 사용에는 여러 설정이 필요하며, 작은 모델의 품질이 여기서는 확인되지 않았다는 것입니다."
+          "GPT Researcher는 출처가 있는 조사 문서를 원하고 설정할 의향이 있는 사람에게 맞습니다.",
+          "알아 둘 점: 기본값이 클라우드 서비스이고 로컬 사용에는 여러 설정이 필요하며, 이전 버전의 웹 화면은 3.9.0 보안 수정이 필요합니다."
         ]
       },
       "sources": {
@@ -2953,7 +3590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub](https://github.com/assafelovic/gpt-researcher) — 기능, 설치, 라이선스.",
           "[LLM configuration](https://docs.gptr.dev/docs/gpt-researcher/llms) — Ollama와 로컬 서버 설정.",
           "[Search engines](https://docs.gptr.dev/docs/gpt-researcher/search-engines) — 검색기와 API 키.",
-          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — 3.8.1 버전.",
+          "[Releases](https://github.com/assafelovic/gpt-researcher/releases) — 3.9.0과 3.9.1 버전.",
           "[Pricing](https://gptr.dev/pricing.md) — 가격과 호스팅."
         ]
       },
@@ -2967,5 +3604,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

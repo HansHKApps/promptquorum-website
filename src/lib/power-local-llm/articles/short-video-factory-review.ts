@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-en.webp",
-    "title": "AI Short Video Factory Review: Open-Source Short Video Maker with Local or Cloud Script Models",
-    "seoTitle": "AI Short Video Factory Review: Free AGPL-3.0 App",
+    "title": "AI Short Video Factory Review: Batch Videos From Clips",
+    "seoTitle": "AI Short Video Factory Review: Batch Videos From Clips",
     "intro": "AI Short Video Factory is an open-source desktop app that turns a prompt and your own video clips into short videos with an AI-written script, a voice-over and subtitles. It runs on Windows, macOS and Linux and is free under AGPL-3.0. This review covers the AI services it uses, privacy and limits.",
-    "metaDescription": "AI Short Video Factory is a free AGPL-3.0 desktop app for Windows, macOS and Linux that builds short videos from a prompt and clips. Script models, voices and privacy checked.",
-    "twitterDescription": "AI Short Video Factory review: free open-source desktop app for short videos with cloud or local script models (Ollama, LM Studio). Sources checked, not hands-on tested.",
+    "metaDescription": "AI Short Video Factory review: free AGPL-3.0 desktop app that batch-renders short videos from your own clips, with Ollama or LM Studio scripts.",
+    "twitterDescription": "AI Short Video Factory review: batch short videos from your own clips, with a local or cloud script model.",
     "audience": "Creators who want to batch-produce short videos from their own clips, and who want to know which parts run on their machine and which call outside AI services.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory is an open-source desktop app that builds short videos from a prompt and your own clips.** It writes a script with an LLM you configure, adds a voice-over and subtitles, mixes the clips and can render batches. The code is AGPL-3.0 and the app runs on Windows, macOS and Linux. This review rests on the website, the repository and release notes, not on hands-on testing.",
+    "leadAnswerBlock": "**AI Short Video Factory can keep producing short videos from your own clips: in batch mode it asks your language model for a new script after each video, according to the user guide.** That model can run locally through Ollama or LM Studio. The app is free under AGPL-3.0 for Windows, macOS and Linux; the voice-over uses EdgeTTS, an online service.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does AI Short Video Factory run fully on my own machine?",
-        "answer": "Only in part. According to the project, video processing runs locally and script generation can use locally hosted models through the Ollama and LM Studio presets. Cloud provider presets and the EdgeTTS voice-over service are outside services.",
+        "question": "What makes AI Short Video Factory worth trying?",
+        "answer": "Batch rendering from your own footage: the app writes the next script and renders the next video until you stop it. According to the project, video processing runs locally and scripts can come from Ollama or LM Studio; cloud presets and EdgeTTS are outside services.",
         "bullets": [
           "AGPL-3.0, no paid plan listed; installers for Windows, macOS and Linux.",
           "Script models: 30+ provider presets plus Ollama and LM Studio.",
@@ -65,8 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "How to Set Up AI Short Video Factory",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AI Services",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,8 +128,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence: AGPL-3.0; the website and README list no paid plan, only donation links.",
           "Script generation uses an LLM through the OpenAI-compatible API format, with 30+ provider presets and Ollama and LM Studio presets for local models.",
           "Voice-over uses EdgeTTS; the credited edge-tts libraries are clients for a Microsoft online service, according to their README.",
-          "The website says video processing runs locally; PromptQuorum found no privacy policy or terms page.",
-          "Latest release read: 1.5.0, published on 12 December 2026; last commit on 18 December 2026."
+          "The website says video processing runs locally.",
+          "Latest release read: 1.5.0, published on 12 December 2026; last commit on 29 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested AI Short Video Factory. This review rests on the project’s own documentation, repository and releases."
+          }
         ]
       },
       "getIt": {
@@ -168,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "AI Short Video Factory": "Last commit 18 December 2026"
+            "AI Short Video Factory": "Last commit 29 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -197,12 +219,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Release 1.5.0 added a cover editor with text layers and a provider settings screen that saves several AI configurations."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up AI Short Video Factory",
+        "content": [
+          "**The order follows the project’s user guide.**"
+        ],
+        "numberedItems": [
+          "Install the file for your system from [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases).",
+          "In the LLM panel click Configure, pick the Ollama or LM Studio preset or enter an API URL, key and model name, then test and save.",
+          "Enter a prompt that describes the topic and audience, generate the script and edit it.",
+          "Select a folder with your .mp4 clips.",
+          "Choose language, voice and speaking rate and preview the voice.",
+          "Set resolution (default 1080×1920), file name and output folder, then click Start Rendering."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Windows:** 7, 8, 10 or 11 (x64); the installer is 106.8 MB.",
+          "**macOS:** Intel or Apple Silicon; the universal disk image is 267.4 MB.",
+          "**Linux:** x64; the AppImage is 147.9 MB.",
+          "**Local scripts:** Ollama or LM Studio runs the model, so its memory use comes on top of the app."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "AI Services: Cloud and Local Script Models",
         "content": [
           "**The app has no model of its own: you connect an LLM for the script and use EdgeTTS for the voice.** Release 1.5.0 added more than 30 provider presets, with DeepSeek, Qwen, Doubao, GLM, Kimi, OpenAI and Gemini named.",
-          "It also added presets for Ollama and LM Studio, so scripts can be generated with locally hosted models. PromptQuorum did not test any model."
+          "It also added presets for Ollama and LM Studio, so scripts can be generated with locally hosted models."
         ],
         "columns": [
           "Part",
@@ -231,11 +278,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**A series of videos.** Enable Automatic Batch Rendering; the app numbers the output files and continues until you click Stop Rendering.",
+          "**Your own script.** If the script field already has text, the app uses it instead of calling the model.",
+          "**Fixed clip order.** Release 1.4.1 stitches clips in filename order, for example with the prefixes 01- and 02-."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Wrong file type.** The user guide asks for .mp4 files with a lowercase extension.",
+          "**Mixed aspect ratios.** The guide says they can cause black bars or cropping.",
+          "**Voice synthesis fails.** EdgeTTS needs a network connection; a [user report](https://github.com/YILS-LIN/short-video-factory/issues/80) shows this error, and the maintainer asked users to update to the latest version."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**What stays on your machine depends on the script model and the voice service you choose, and PromptQuorum found no privacy policy.** The website and README have no privacy or terms page, and PromptQuorum did not inspect network traffic."
+          "**What stays on your machine depends on the script model and the voice service you choose, and we found no privacy policy on the website or in the repository.**"
         ],
         "items": [
           "The website says video processing runs locally and that configured AI services receive the requests needed for their features.",
@@ -286,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can it use local AI models?",
-            "a": "Release 1.5.0 added Ollama and LM Studio presets for generating scripts with locally hosted models. PromptQuorum did not test them, and the voice-over uses EdgeTTS."
+            "a": "Yes, for the script: release 1.5.0 added Ollama and LM Studio presets for locally hosted models. The voice-over uses EdgeTTS."
           },
           {
             "q": "Which platforms does it support?",
@@ -303,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "AI Short Video Factory suits creators who want a free desktop tool to batch-produce short videos from their own clips, with the choice of a local or cloud script model.",
-          "The reservations: no privacy policy or terms page, voice-over through an online service, no company or country information, and it was not hands-on tested."
+          "Check before you rely on it: we found no privacy policy or terms page, the voice-over uses an online service and no company or country is named."
         ]
       },
       "sources": {
@@ -325,9 +390,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/YILS-LIN/short-video-factory",
+    "nugget": {
+      "angle": "batch rendering from your own clips",
+      "fact": "The user guide says that in automatic batch rendering the app calls the LLM for the next script after each video; release 1.5.0 adds Ollama and LM Studio presets.",
+      "sourceUrl": "https://short-video-factory.yils.blog/en/manual/basic/render-batch.html",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -335,11 +407,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-de.webp",
-    "title": "AI Short Video Factory im Test: Quelloffener Kurzvideo-Generator mit lokalem oder Cloud-Skriptmodell",
-    "seoTitle": "AI Short Video Factory im Test: Gratis-App, AGPL-3.0",
-    "intro": "AI Short Video Factory ist eine quelloffene Desktop-App, die aus einem Prompt und Ihren eigenen Videoclips Kurzvideos mit KI-Skript, Sprechertext und Untertiteln erstellt. Sie läuft unter Windows, macOS und Linux und ist unter AGPL-3.0 kostenlos. Der Test behandelt die genutzten KI-Dienste, Datenschutz und Grenzen.",
-    "metaDescription": "AI Short Video Factory: kostenlose AGPL-3.0-Desktop-App für Windows, macOS und Linux, die aus Prompt und Clips Kurzvideos baut. Skriptmodelle, Stimmen, Datenschutz geprüft.",
-    "twitterDescription": "AI Short Video Factory im Test: kostenlose quelloffene Desktop-App für Kurzvideos mit Cloud- oder lokalen Skriptmodellen (Ollama, LM Studio). Quellen geprüft, nicht praktisch getestet.",
+    "title": "AI Short Video Factory Review: Videos in Serie aus eigenen Clips",
+    "seoTitle": "AI Short Video Factory Review: Videos in Serie aus Clips",
+    "intro": "AI Short Video Factory ist eine quelloffene Desktop-App, die aus einem Prompt und Ihren eigenen Videoclips Kurzvideos mit KI-Skript, Sprechertext und Untertiteln erstellt. Sie läuft unter Windows, macOS und Linux und ist unter AGPL-3.0 kostenlos. Diese Rezension behandelt die genutzten KI-Dienste, Datenschutz und Grenzen.",
+    "metaDescription": "AI Short Video Factory: kostenlose AGPL-3.0-Desktop-App, die Kurzvideos aus eigenen Clips in Serie rendert, mit Skripten aus Ollama oder LM Studio.",
+    "twitterDescription": "AI Short Video Factory: Kurzvideos in Serie aus eigenen Clips, mit lokalem oder Cloud-Skriptmodell.",
     "audience": "Kreative, die aus eigenen Clips Kurzvideos im Stapel erzeugen wollen und wissen möchten, was auf dem eigenen Rechner läuft und was externe KI-Dienste aufruft.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -354,11 +426,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory ist eine quelloffene Desktop-App, die aus einem Prompt und Ihren eigenen Clips Kurzvideos baut.** Sie schreibt ein Skript mit einem von Ihnen eingerichteten LLM, fügt Sprechertext und Untertitel hinzu, schneidet die Clips zusammen und kann Stapel rendern. Der Code steht unter AGPL-3.0, die App läuft unter Windows, macOS und Linux. Der Test beruht auf Website, Repository und Release Notes, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**AI Short Video Factory kann aus Ihren eigenen Clips fortlaufend Kurzvideos erzeugen: Im Stapelbetrieb fragt die App laut Handbuch nach jedem Video ein neues Skript beim Sprachmodell an.** Das Modell kann lokal über Ollama oder LM Studio laufen. Die App ist unter AGPL-3.0 kostenlos für Windows, macOS und Linux; der Sprechertext kommt von EdgeTTS, einem Online-Dienst.",
     "quickAnswerTop": {
       "de": {
-        "question": "Läuft AI Short Video Factory komplett auf meinem eigenen Rechner?",
-        "answer": "Nur teilweise. Laut Projekt läuft die Videoverarbeitung lokal, und die Skripterstellung kann über die Presets für Ollama und LM Studio lokal gehostete Modelle nutzen. Cloud-Anbieter-Presets und der EdgeTTS-Sprachdienst sind externe Dienste.",
+        "question": "Warum lohnt sich AI Short Video Factory?",
+        "answer": "Serienrendering aus eigenem Material: Die App schreibt das nächste Skript und rendert das nächste Video, bis Sie stoppen. Laut Projekt läuft die Videoverarbeitung lokal und Skripte können aus Ollama oder LM Studio kommen; Cloud-Vorlagen und EdgeTTS sind externe Dienste.",
         "bullets": [
           "AGPL-3.0, kein kostenpflichtiger Tarif genannt; Installer für Windows, macOS und Linux.",
           "Skriptmodelle: über 30 Anbieter-Presets sowie Ollama und LM Studio.",
@@ -385,8 +457,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "AI Short Video Factory einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "KI-Dienste",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -432,8 +520,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lizenz: AGPL-3.0; Website und README nennen keinen kostenpflichtigen Tarif, nur Spendenlinks.",
           "Die Skripterstellung nutzt ein LLM über das OpenAI-kompatible API-Format, mit über 30 Anbieter-Presets sowie Presets für Ollama und LM Studio für lokale Modelle.",
           "Der Sprechertext nutzt EdgeTTS; die genannten edge-tts-Bibliotheken sind laut ihrem README Clients für einen Online-Dienst von Microsoft.",
-          "Laut Website läuft die Videoverarbeitung lokal; PromptQuorum fand weder Datenschutzerklärung noch Nutzungsbedingungen.",
-          "Zuletzt gelesenes Release: 1.5.0 vom 12. Dezember 2026; letzter Commit am 18. Dezember 2026."
+          "Laut Website läuft die Videoverarbeitung lokal.",
+          "Geprüftes Release: 1.5.0 vom 12. Dezember 2026; letzter Commit am 29. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat AI Short Video Factory nicht selbst ausprobiert. Diese Rezension stützt sich auf Dokumentation, Repository und Releases des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -488,7 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "AI Short Video Factory": "Letzter Commit am 18. Dezember 2026"
+            "AI Short Video Factory": "Letzter Commit 29. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -517,12 +611,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Release 1.5.0 brachte einen Cover-Editor mit Textebenen und einen Anbieter-Bildschirm, der mehrere KI-Konfigurationen speichert."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "AI Short Video Factory einrichten",
+        "content": [
+          "**Die Reihenfolge folgt dem Benutzerhandbuch des Projekts.**"
+        ],
+        "numberedItems": [
+          "Installieren Sie die Datei für Ihr System von [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases).",
+          "Klicken Sie im LLM-Bereich auf die Konfiguration, wählen Sie die Vorlage Ollama oder LM Studio oder tragen Sie API-URL, Schlüssel und Modellname ein, testen und speichern Sie.",
+          "Beschreiben Sie Thema und Zielgruppe, erzeugen Sie das Skript und überarbeiten Sie es.",
+          "Wählen Sie einen Ordner mit Ihren .mp4-Clips.",
+          "Wählen Sie Sprache, Stimme und Sprechtempo und hören Sie eine Vorschau.",
+          "Legen Sie Auflösung (Standard 1080×1920), Dateiname und Ausgabeordner fest und starten Sie das Rendern."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Windows:** 7, 8, 10 oder 11 (x64); Installationsdatei 106,8 MB.",
+          "**macOS:** Intel oder Apple Silicon; universelles Disk-Image 267,4 MB.",
+          "**Linux:** x64; AppImage 147,9 MB.",
+          "**Lokale Skripte:** Ollama oder LM Studio führt das Modell aus, dessen Speicherbedarf kommt zur App hinzu."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "KI-Dienste: Cloud- und lokale Skriptmodelle",
         "content": [
           "**Die App hat kein eigenes Modell: Sie binden ein LLM für das Skript an und nutzen EdgeTTS für die Stimme.** Release 1.5.0 brachte mehr als 30 Anbieter-Presets, genannt werden DeepSeek, Qwen, Doubao, GLM, Kimi, OpenAI und Gemini.",
-          "Hinzu kamen Presets für Ollama und LM Studio, sodass Skripte mit lokal gehosteten Modellen entstehen können. PromptQuorum hat kein Modell getestet."
+          "Außerdem kamen Vorlagen für Ollama und LM Studio hinzu, sodass Skripte mit lokal betriebenen Modellen entstehen können."
         ],
         "columns": [
           "Baustein",
@@ -551,11 +670,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Eine Videoserie.** Aktivieren Sie das automatische Stapelrendern; die App nummeriert die Dateien und läuft, bis Sie stoppen.",
+          "**Eigenes Skript.** Steht bereits Text im Skriptfeld, verwendet die App ihn, ohne das Modell aufzurufen.",
+          "**Feste Reihenfolge.** Release 1.4.1 fügt Clips in Dateinamen-Reihenfolge zusammen, etwa mit den Präfixen 01- und 02-."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Falsches Format.** Das Handbuch verlangt .mp4-Dateien mit kleingeschriebener Endung.",
+          "**Gemischte Seitenverhältnisse.** Laut Handbuch können schwarze Balken oder Beschnitt entstehen.",
+          "**Sprachausgabe schlägt fehl.** EdgeTTS braucht eine Netzverbindung; eine [Nutzermeldung](https://github.com/YILS-LIN/short-video-factory/issues/80) zeigt diesen Fehler, der Entwickler bat um Update auf die neueste Version."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Was auf Ihrem Rechner bleibt, hängt vom gewählten Skriptmodell und Sprachdienst ab, und PromptQuorum fand keine Datenschutzerklärung.** Website und README haben weder eine Datenschutz- noch eine Nutzungsbedingungen-Seite, und PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**Was auf Ihrem Rechner bleibt, hängt vom Skriptmodell und vom Sprachdienst ab, und auf der Website und im Repository fanden wir keine Datenschutzerklärung.**"
         ],
         "items": [
           "Laut Website läuft die Videoverarbeitung lokal, und eingerichtete KI-Dienste erhalten die Anfragen, die ihre Funktionen brauchen.",
@@ -606,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann es lokale KI-Modelle nutzen?",
-            "a": "Release 1.5.0 brachte Presets für Ollama und LM Studio, um Skripte mit lokal gehosteten Modellen zu erzeugen. PromptQuorum hat sie nicht getestet, und der Sprechertext nutzt EdgeTTS."
+            "a": "Ja, für das Skript: Release 1.5.0 brachte Vorlagen für Ollama und LM Studio mit lokalen Modellen. Der Sprechertext nutzt EdgeTTS."
           },
           {
             "q": "Welche Plattformen unterstützt es?",
@@ -623,7 +760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "AI Short Video Factory eignet sich für Kreative, die mit einem kostenlosen Desktop-Tool Kurzvideos aus eigenen Clips im Stapel erzeugen wollen und dabei ein lokales oder ein Cloud-Skriptmodell wählen.",
-          "Die Vorbehalte: keine Datenschutzerklärung und keine Nutzungsbedingungen, Sprechertext über einen Online-Dienst, keine Firmen- oder Länderangabe, und es wurde nicht praktisch getestet."
+          "Vor dem Einsatz prüfen: Wir fanden keine Datenschutz- oder Nutzungsbedingungen-Seite, die Stimme kommt von einem Online-Dienst und es wird weder Firma noch Land genannt."
         ]
       },
       "sources": {
@@ -647,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -655,11 +792,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-es.webp",
-    "title": "Reseña de AI Short Video Factory: creador de vídeos cortos de código abierto con modelo de guion local o en la nube",
-    "seoTitle": "AI Short Video Factory: reseña de la app gratis AGPL-3.0",
+    "title": "AI Short Video Factory reseña: vídeos en serie de clips",
+    "seoTitle": "AI Short Video Factory reseña: vídeos en serie de clips",
     "intro": "AI Short Video Factory es una aplicación de escritorio de código abierto que convierte un prompt y tus propios clips en vídeos cortos con guion escrito por IA, voz en off y subtítulos. Funciona en Windows, macOS y Linux y es gratis bajo AGPL-3.0. Esta reseña cubre los servicios de IA que usa, la privacidad y los límites.",
-    "metaDescription": "AI Short Video Factory es una app de escritorio gratis (AGPL-3.0) para Windows, macOS y Linux que crea vídeos cortos con un prompt y clips. Modelos, voces y privacidad revisados.",
-    "twitterDescription": "Reseña de AI Short Video Factory: app de escritorio gratis y de código abierto para vídeos cortos con modelos de guion en la nube o locales (Ollama, LM Studio). Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Reseña de AI Short Video Factory: app de escritorio gratis AGPL-3.0 que genera vídeos cortos en serie con tus clips y guiones de Ollama o LM Studio.",
+    "twitterDescription": "AI Short Video Factory: vídeos cortos en serie con tus propios clips, con modelo de guion local o en la nube.",
     "audience": "Creadores que quieren producir vídeos cortos por lotes con sus propios clips y saber qué se ejecuta en su equipo y qué llama a servicios de IA externos.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -674,11 +811,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory es una aplicación de escritorio de código abierto que crea vídeos cortos a partir de un prompt y tus propios clips.** Escribe un guion con un LLM que configures, añade voz en off y subtítulos, monta los clips y puede renderizar lotes. El código es AGPL-3.0 y la app funciona en Windows, macOS y Linux. Esta reseña se basa en el sitio web, el repositorio y las notas de versión, no en pruebas prácticas.",
+    "leadAnswerBlock": "**AI Short Video Factory puede producir vídeos cortos en serie con tus propios clips: en el modo por lotes pide a tu modelo de lenguaje un guion nuevo tras cada vídeo, según la guía de usuario.** Ese modelo puede ejecutarse en local con Ollama o LM Studio. La app es gratis bajo AGPL-3.0 para Windows, macOS y Linux; la voz usa EdgeTTS, un servicio en línea.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿AI Short Video Factory funciona por completo en mi equipo?",
-        "answer": "Solo en parte. Según el proyecto, el procesamiento de vídeo es local y el guion puede generarse con modelos alojados en local mediante los ajustes preestablecidos de Ollama y LM Studio. Los proveedores en la nube y el servicio de voz EdgeTTS son servicios externos.",
+        "question": "¿Por qué merece la pena probar AI Short Video Factory?",
+        "answer": "Por el renderizado por lotes con tu material: la app escribe el siguiente guion y genera el siguiente vídeo hasta que la detengas. Según el proyecto, el vídeo se procesa en local y los guiones pueden salir de Ollama o LM Studio; los ajustes en la nube y EdgeTTS son servicios externos.",
         "bullets": [
           "AGPL-3.0, sin plan de pago listado; instaladores para Windows, macOS y Linux.",
           "Modelos de guion: más de 30 proveedores preestablecidos, además de Ollama y LM Studio.",
@@ -705,8 +842,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "Cómo configurar AI Short Video Factory",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Servicios de IA",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -752,8 +905,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licencia: AGPL-3.0; el sitio web y el README no listan ningún plan de pago, solo enlaces de donación.",
           "El guion usa un LLM con el formato de API compatible con OpenAI, con más de 30 proveedores preestablecidos y ajustes de Ollama y LM Studio para modelos locales.",
           "La voz en off usa EdgeTTS; las bibliotecas edge-tts citadas son clientes de un servicio en línea de Microsoft, según su README.",
-          "Según el sitio web, el procesamiento de vídeo es local; PromptQuorum no encontró política de privacidad ni condiciones de uso.",
-          "Última versión leída: 1.5.0, del 12 de diciembre de 2026; último commit el 18 de diciembre de 2026."
+          "Según el sitio web, el procesamiento de vídeo es local.",
+          "Versión consultada: 1.5.0, publicada el 12 de diciembre de 2026; último commit el 29 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado AI Short Video Factory de forma práctica. Esta reseña se basa en la documentación, el repositorio y las versiones publicadas del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -808,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "AI Short Video Factory": "Último commit el 18 de diciembre de 2026"
+            "AI Short Video Factory": "Último commit 29 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -837,12 +996,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La versión 1.5.0 añadió un editor de portadas con capas de texto y una pantalla de proveedores que guarda varias configuraciones de IA."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar AI Short Video Factory",
+        "content": [
+          "**El orden sigue la guía de usuario del proyecto.**"
+        ],
+        "numberedItems": [
+          "Instala el archivo de tu sistema desde [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases).",
+          "En el panel del LLM pulsa configurar, elige el ajuste de Ollama o LM Studio o escribe URL de la API, clave y nombre del modelo; prueba y guarda.",
+          "Describe el tema y el público, genera el guion y edítalo.",
+          "Selecciona una carpeta con tus clips .mp4.",
+          "Elige idioma, voz y velocidad y escucha una muestra.",
+          "Define resolución (por defecto 1080×1920), nombre y carpeta de salida y pulsa iniciar renderizado."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Windows:** 7, 8, 10 u 11 (x64); el instalador ocupa 106,8 MB.",
+          "**macOS:** Intel o Apple Silicon; la imagen de disco universal ocupa 267,4 MB.",
+          "**Linux:** x64; el AppImage ocupa 147,9 MB.",
+          "**Guiones en local:** Ollama o LM Studio ejecutan el modelo, cuya memoria se suma a la de la app."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Servicios de IA: modelos de guion en la nube y locales",
         "content": [
           "**La app no tiene modelo propio: conectas un LLM para el guion y usas EdgeTTS para la voz.** La versión 1.5.0 añadió más de 30 proveedores preestablecidos; se citan DeepSeek, Qwen, Doubao, GLM, Kimi, OpenAI y Gemini.",
-          "También añadió ajustes de Ollama y LM Studio, de modo que los guiones pueden generarse con modelos alojados en local. PromptQuorum no probó ningún modelo."
+          "También añadió ajustes para Ollama y LM Studio, así que los guiones pueden generarse con modelos alojados en local."
         ],
         "columns": [
           "Parte",
@@ -871,11 +1055,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Una serie de vídeos.** Activa el renderizado automático por lotes; la app numera los archivos y sigue hasta que la detengas.",
+          "**Tu propio guion.** Si el campo de guion ya tiene texto, la app lo usa sin llamar al modelo.",
+          "**Orden fijo.** La versión 1.4.1 une los clips por orden de nombre, por ejemplo con los prefijos 01- y 02-."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Formato incorrecto.** La guía pide archivos .mp4 con la extensión en minúsculas.",
+          "**Relaciones de aspecto mezcladas.** Según la guía pueden aparecer barras negras o recortes.",
+          "**Falla la voz.** EdgeTTS necesita conexión; un [informe de usuario](https://github.com/YILS-LIN/short-video-factory/issues/80) muestra este error y el desarrollador pidió actualizar a la última versión."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Lo que se queda en tu equipo depende del modelo de guion y del servicio de voz que elijas, y PromptQuorum no encontró política de privacidad.** El sitio web y el README no tienen página de privacidad ni de condiciones, y PromptQuorum no inspeccionó el tráfico de red."
+          "**Lo que permanece en tu equipo depende del modelo de guion y del servicio de voz que elijas, y no encontramos política de privacidad en la web ni en el repositorio.**"
         ],
         "items": [
           "El sitio web dice que el procesamiento de vídeo es local y que los servicios de IA configurados reciben las peticiones que necesitan sus funciones.",
@@ -926,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puede usar modelos de IA locales?",
-            "a": "La versión 1.5.0 añadió ajustes de Ollama y LM Studio para generar guiones con modelos alojados en local. PromptQuorum no los probó, y la voz en off usa EdgeTTS."
+            "a": "Sí, para el guion: la versión 1.5.0 añadió ajustes de Ollama y LM Studio para modelos locales. La voz usa EdgeTTS."
           },
           {
             "q": "¿Qué plataformas admite?",
@@ -943,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "AI Short Video Factory encaja con creadores que quieren una herramienta de escritorio gratuita para producir por lotes vídeos cortos con sus propios clips, con modelo de guion local o en la nube a elegir.",
-          "Las reservas: sin política de privacidad ni condiciones, voz en off mediante un servicio en línea, sin datos de empresa ni país y sin pruebas prácticas."
+          "Antes de depender de ella, ten en cuenta que no encontramos política de privacidad ni términos, que la voz usa un servicio en línea y que no se indica empresa ni país."
         ]
       },
       "sources": {
@@ -967,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -975,11 +1177,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-fr.webp",
-    "title": "Test d’AI Short Video Factory : créateur de vidéos courtes open source avec modèle de script local ou cloud",
-    "seoTitle": "AI Short Video Factory : test de l’appli gratuite AGPL-3.0",
-    "intro": "AI Short Video Factory est une application de bureau open source qui transforme un prompt et vos propres clips en vidéos courtes avec script écrit par IA, voix off et sous-titres. Elle fonctionne sous Windows, macOS et Linux et est gratuite sous AGPL-3.0. Ce test couvre les services d’IA utilisés, la confidentialité et les limites.",
-    "metaDescription": "AI Short Video Factory : appli de bureau gratuite (AGPL-3.0) pour Windows, macOS et Linux qui crée des vidéos courtes depuis un prompt et des clips. Modèles, voix, confidentialité.",
-    "twitterDescription": "Test d’AI Short Video Factory : appli de bureau gratuite et open source pour vidéos courtes avec modèles de script cloud ou locaux (Ollama, LM Studio). Sources vérifiées, pas de test pratique.",
+    "title": "Avis AI Short Video Factory : vidéos en série de vos clips",
+    "seoTitle": "Avis AI Short Video Factory : vidéos en série de vos clips",
+    "intro": "AI Short Video Factory est une application de bureau open source qui transforme un prompt et vos propres clips en vidéos courtes avec script écrit par IA, voix off et sous-titres. Elle fonctionne sous Windows, macOS et Linux et est gratuite sous AGPL-3.0. Cet avis couvre les services d’IA utilisés, la confidentialité et les limites.",
+    "metaDescription": "Avis AI Short Video Factory : appli gratuite AGPL-3.0 qui génère des vidéos courtes en série depuis vos clips, scripts via Ollama ou LM Studio.",
+    "twitterDescription": "AI Short Video Factory : des vidéos courtes en série depuis vos clips, avec un modèle de script local ou cloud.",
     "audience": "Créateurs qui veulent produire des vidéos courtes par lots à partir de leurs propres clips et savoir ce qui tourne sur leur machine et ce qui appelle des services d’IA externes.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -994,11 +1196,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory est une application de bureau open source qui crée des vidéos courtes à partir d’un prompt et de vos propres clips.** Elle écrit un script avec un LLM que vous configurez, ajoute voix off et sous-titres, monte les clips et peut rendre des lots. Le code est sous AGPL-3.0 et l’appli fonctionne sous Windows, macOS et Linux. Ce test s’appuie sur le site web, le dépôt et les notes de version, pas sur un test pratique.",
+    "leadAnswerBlock": "**AI Short Video Factory peut enchaîner des vidéos courtes à partir de vos propres clips : en mode par lots, l’appli demande à votre modèle de langage un nouveau script après chaque vidéo, selon le guide.** Ce modèle peut tourner en local avec Ollama ou LM Studio. L’appli est gratuite sous AGPL-3.0 pour Windows, macOS et Linux ; la voix passe par EdgeTTS, un service en ligne.",
     "quickAnswerTop": {
       "fr": {
-        "question": "AI Short Video Factory fonctionne-t-il entièrement sur ma machine ?",
-        "answer": "En partie seulement. Selon le projet, le traitement vidéo est local et le script peut être généré avec des modèles hébergés en local grâce aux préréglages Ollama et LM Studio. Les fournisseurs cloud et le service vocal EdgeTTS sont des services externes.",
+        "question": "Pourquoi essayer AI Short Video Factory ?",
+        "answer": "Pour le rendu par lots avec vos images : l’appli écrit le script suivant et rend la vidéo suivante jusqu’à l’arrêt. Selon le projet, le traitement vidéo est local et les scripts peuvent venir d’Ollama ou de LM Studio ; les préréglages cloud et EdgeTTS sont des services externes.",
         "bullets": [
           "AGPL-3.0, aucune formule payante listée ; installateurs pour Windows, macOS et Linux.",
           "Modèles de script : plus de 30 fournisseurs préréglés, plus Ollama et LM Studio.",
@@ -1025,8 +1227,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "Installer et configurer AI Short Video Factory",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Services d’IA",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1072,8 +1290,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence : AGPL-3.0 ; le site et le README ne listent aucune formule payante, seulement des liens de don.",
           "Le script utilise un LLM via le format d’API compatible OpenAI, avec plus de 30 fournisseurs préréglés et des préréglages Ollama et LM Studio pour les modèles locaux.",
           "La voix off utilise EdgeTTS ; les bibliothèques edge-tts citées sont des clients d’un service en ligne de Microsoft, selon leur README.",
-          "Selon le site, le traitement vidéo est local ; PromptQuorum n’a trouvé ni politique de confidentialité ni conditions d’utilisation.",
-          "Dernière version lue : 1.5.0, du 12 décembre 2026 ; dernier commit le 18 décembre 2026."
+          "Selon le site, le traitement vidéo est local.",
+          "Version consultée : 1.5.0, publiée le 12 décembre 2026 ; dernier commit le 29 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas essayé AI Short Video Factory en pratique. Cet avis repose sur la documentation, le dépôt et les versions publiées par le projet."
+          }
         ]
       },
       "getIt": {
@@ -1128,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "AI Short Video Factory": "Dernier commit le 18 décembre 2026"
+            "AI Short Video Factory": "Dernier commit 29 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1157,12 +1381,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La version 1.5.0 a ajouté un éditeur de couverture avec calques de texte et un écran de fournisseurs qui enregistre plusieurs configurations d’IA."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer AI Short Video Factory",
+        "content": [
+          "**L’ordre suit le guide utilisateur du projet.**"
+        ],
+        "numberedItems": [
+          "Installez le fichier de votre système depuis [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases).",
+          "Dans le panneau LLM, ouvrez la configuration, choisissez le préréglage Ollama ou LM Studio ou saisissez URL d’API, clé et nom du modèle, puis testez et enregistrez.",
+          "Décrivez le sujet et le public, générez le script et corrigez-le.",
+          "Sélectionnez un dossier contenant vos clips .mp4.",
+          "Choisissez langue, voix et débit, puis écoutez un aperçu.",
+          "Réglez la résolution (1080×1920 par défaut), le nom et le dossier de sortie, puis lancez le rendu."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Windows :** 7, 8, 10 ou 11 (x64) ; installateur de 106,8 Mo.",
+          "**macOS :** Intel ou Apple Silicon ; image disque universelle de 267,4 Mo.",
+          "**Linux :** x64 ; AppImage de 147,9 Mo.",
+          "**Scripts en local :** Ollama ou LM Studio exécute le modèle, dont la mémoire s’ajoute à celle de l’appli."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Services d’IA : modèles de script cloud et locaux",
         "content": [
           "**L’appli n’a pas de modèle propre : vous branchez un LLM pour le script et utilisez EdgeTTS pour la voix.** La version 1.5.0 a ajouté plus de 30 fournisseurs préréglés ; DeepSeek, Qwen, Doubao, GLM, Kimi, OpenAI et Gemini sont cités.",
-          "Elle a aussi ajouté des préréglages Ollama et LM Studio, afin de générer les scripts avec des modèles hébergés en local. PromptQuorum n’a testé aucun modèle."
+          "Elle a aussi ajouté des préréglages Ollama et LM Studio, pour générer les scripts avec des modèles hébergés en local."
         ],
         "columns": [
           "Élément",
@@ -1191,11 +1440,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Une série de vidéos.** Activez le rendu automatique par lots ; l’appli numérote les fichiers et continue jusqu’à l’arrêt.",
+          "**Votre propre script.** Si le champ contient déjà un texte, l’appli l’utilise sans appeler le modèle.",
+          "**Ordre fixe.** La version 1.4.1 assemble les clips dans l’ordre des noms de fichiers, par exemple avec les préfixes 01- et 02-."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Mauvais format.** Le guide demande des fichiers .mp4 avec une extension en minuscules.",
+          "**Formats d’image mélangés.** Selon le guide, cela peut créer des bandes noires ou un recadrage.",
+          "**La synthèse vocale échoue.** EdgeTTS a besoin du réseau ; un [signalement d’utilisateur](https://github.com/YILS-LIN/short-video-factory/issues/80) montre cette erreur et le développeur a demandé de passer à la dernière version."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Ce qui reste sur votre machine dépend du modèle de script et du service vocal choisis, et PromptQuorum n’a trouvé aucune politique de confidentialité.** Le site et le README n’ont ni page de confidentialité ni conditions d’utilisation, et PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Ce qui reste sur votre machine dépend du modèle de script et du service vocal choisis, et nous n’avons trouvé aucune politique de confidentialité sur le site ou dans le dépôt.**"
         ],
         "items": [
           "Le site dit que le traitement vidéo est local et que les services d’IA configurés reçoivent les requêtes nécessaires à leurs fonctions.",
@@ -1246,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Peut-il utiliser des modèles d’IA locaux ?",
-            "a": "La version 1.5.0 a ajouté des préréglages Ollama et LM Studio pour générer des scripts avec des modèles hébergés en local. PromptQuorum ne les a pas testés, et la voix off utilise EdgeTTS."
+            "a": "Oui, pour le script : la version 1.5.0 a ajouté les préréglages Ollama et LM Studio pour des modèles locaux. La voix utilise EdgeTTS."
           },
           {
             "q": "Quelles plateformes prend-il en charge ?",
@@ -1263,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "AI Short Video Factory convient aux créateurs qui veulent un outil de bureau gratuit pour produire par lots des vidéos courtes à partir de leurs clips, avec un modèle de script local ou cloud au choix.",
-          "Les réserves : pas de politique de confidentialité ni de conditions, voix off via un service en ligne, aucune information sur l’entreprise ou le pays, et pas de test pratique."
+          "À vérifier avant de vous y fier : nous n’avons trouvé ni page de confidentialité ni conditions, la voix passe par un service en ligne et aucune société ni pays n’est indiqué."
         ]
       },
       "sources": {
@@ -1287,7 +1554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1295,11 +1562,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-ja.webp",
-    "title": "AI Short Video Factory レビュー：台本モデルをローカルでもクラウドでも選べるオープンソースのショート動画作成アプリ",
-    "seoTitle": "AI Short Video Factory レビュー：無料のAGPL-3.0アプリ",
+    "title": "AI Short Video Factoryレビュー：一括生成",
+    "seoTitle": "AI Short Video Factoryレビュー：一括生成",
     "intro": "AI Short Video Factoryは、プロンプトと手持ちの動画クリップから、AIが書いた台本・ナレーション・字幕付きのショート動画を作るオープンソースのデスクトップアプリです。Windows、macOS、Linuxで動き、AGPL-3.0で無料です。このレビューでは、利用するAIサービス、プライバシー、制約を確認します。",
-    "metaDescription": "AI Short Video FactoryはWindows・macOS・Linux対応の無料デスクトップアプリ（AGPL-3.0）。プロンプトとクリップからショート動画を作成。モデル、音声、プライバシーを確認。",
-    "twitterDescription": "AI Short Video Factoryのレビュー：クラウドまたはローカル（Ollama、LM Studio）の台本モデルを使える無料のオープンソースアプリ。出典確認済み、実機検証なし。",
+    "metaDescription": "AI Short Video Factoryレビュー：手持ちのクリップからショート動画を連続レンダリングする無料のAGPL-3.0アプリ。台本はOllamaやLM Studioでも生成できます。",
+    "twitterDescription": "AI Short Video Factory：手持ちのクリップからショート動画を連続生成。台本モデルはローカルでもクラウドでも。",
     "audience": "手持ちのクリップからショート動画をまとめて作りたい人で、どこまでが自分のPC内で動き、どこから外部のAIサービスを呼ぶのかを知りたい人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1314,11 +1581,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factoryは、プロンプトと手持ちのクリップからショート動画を作るオープンソースのデスクトップアプリです。** 設定したLLMで台本を書き、ナレーションと字幕を付けてクリップをつなぎ、一括レンダリングもできます。コードはAGPL-3.0で、Windows、macOS、Linuxで動作します。このレビューはWebサイト、リポジトリ、リリースノートに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**AI Short Video Factoryは手持ちのクリップからショート動画を連続して作れます。ユーザーガイドによると、バッチ処理では動画1本ごとに言語モデルへ次の台本を依頼します。** モデルはOllamaやLM Studioでローカル実行できます。AGPL-3.0で無料、Windows・macOS・Linuxに対応し、音声はオンラインサービスのEdgeTTSを使います。",
     "quickAnswerTop": {
       "ja": {
-        "question": "AI Short Video Factoryはすべて自分のPC内で動きますか？",
-        "answer": "一部のみです。プロジェクトによると動画処理はローカルで動き、台本生成はOllamaとLM Studioのプリセットでローカルのモデルも使えます。クラウド事業者のプリセットとEdgeTTSの音声サービスは外部サービスです。",
+        "question": "AI Short Video Factoryを試す理由は？",
+        "answer": "自分の素材からのバッチ生成です。停止するまで次の台本を作り、次の動画を書き出します。開発元によると動画処理はローカルで、台本はOllamaやLM Studioでも作れます。クラウドのプリセットとEdgeTTSは外部サービスです。",
         "bullets": [
           "AGPL-3.0で、有料プランの記載なし。Windows、macOS、Linux用インストーラーあり。",
           "台本モデル：30以上の事業者プリセットに加え、OllamaとLM Studio。",
@@ -1345,8 +1612,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "AI Short Video Factoryのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AIサービス",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1392,8 +1675,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ライセンスはAGPL-3.0。WebサイトとREADMEに有料プランの記載はなく、寄付のリンクのみです。",
           "台本はOpenAI互換のAPI形式でLLMを呼び出して生成します。30以上の事業者プリセットと、ローカルモデル用のOllama・LM Studioプリセットがあります。",
           "ナレーションにはEdgeTTSを使います。READMEで挙げられているedge-ttsライブラリは、そのREADMEによるとMicrosoftのオンラインサービスのクライアントです。",
-          "Webサイトによると動画処理はローカルで行われます。プライバシーポリシーや利用規約のページは見つかりませんでした。",
-          "確認した最新リリースは2026年12月12日公開の1.5.0で、最終コミットは2026年12月18日です。"
+          "Webサイトによると動画処理はローカルで行われます。",
+          "確認したリリース：1.5.0（2026年12月12日公開）。最終コミットは2026年12月29日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはAI Short Video Factoryを実機で検証していません。本レビューは公式ドキュメント、リポジトリ、リリース情報に基づいています。"
+          }
         ]
       },
       "getIt": {
@@ -1448,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "AI Short Video Factory": "最終コミット 2026年12月18日"
+            "AI Short Video Factory": "最終コミット 2026年12月29日"
           },
           {
             "項目": "ライセンス",
@@ -1477,12 +1766,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "リリース1.5.0では、テキストレイヤー付きのカバーエディターと、複数のAI設定を保存できる事業者設定画面が加わりました。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "AI Short Video Factoryのセットアップ手順",
+        "content": [
+          "**手順はプロジェクトのユーザーガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "[GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases)から自分のOS用ファイルをインストールします。",
+          "LLMパネルの設定を開き、OllamaかLM Studioのプリセットを選ぶか、API URL・キー・モデル名を入力して、テスト後に保存します。",
+          "テーマと視聴者を書いたプロンプトを入力し、台本を生成して手直しします。",
+          ".mp4クリップを入れたフォルダーを選びます。",
+          "言語・音声・話速を選び、試聴します。",
+          "解像度（初期値1080×1920）、ファイル名、出力先を設定して書き出しを開始します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**Windows：** 7・8・10・11（x64）。インストーラーは106.8 MB。",
+          "**macOS：** IntelまたはApple Silicon。ユニバーサルDMGは267.4 MB。",
+          "**Linux：** x64。AppImageは147.9 MB。",
+          "**ローカル台本：** モデルはOllamaやLM Studioが実行するため、そのメモリがアプリ分に加わります。"
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "AIサービス：クラウドとローカルの台本モデル",
         "content": [
           "**アプリ自体にはモデルがなく、台本用のLLMを接続し、音声にはEdgeTTSを使います。** リリース1.5.0で30以上の事業者プリセットが加わり、DeepSeek、Qwen、Doubao、GLM、Kimi、OpenAI、Geminiが挙げられています。",
-          "OllamaとLM Studioのプリセットも加わり、ローカルでホストしたモデルで台本を生成できます。PromptQuorumはどのモデルも試していません。"
+          "OllamaとLM Studioのプリセットも追加され、ローカルで動かすモデルで台本を生成できます。"
         ],
         "columns": [
           "項目",
@@ -1511,11 +1825,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**動画のシリーズ制作。** 自動バッチレンダリングを有効にすると、連番を付けながら停止するまで続きます。",
+          "**自作の台本。** 台本欄に文章があれば、モデルを呼ばずにそれを使います。",
+          "**順番の固定。** 1.4.1ではファイル名順に結合できます（例：01-、02-の接頭辞）。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**形式違い。** ユーザーガイドは拡張子が小文字の.mp4を指定しています。",
+          "**縦横比の混在。** ガイドによると黒帯やトリミングが出ることがあります。",
+          "**音声合成の失敗。** EdgeTTSにはネット接続が必要です。[ユーザー報告](https://github.com/YILS-LIN/short-video-factory/issues/80)があり、開発者は最新版への更新を案内しました。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**PC内に残るデータは、選ぶ台本モデルと音声サービスによって変わります。PromptQuorumはプライバシーポリシーを見つけられませんでした。** WebサイトとREADMEにプライバシーや利用規約のページはなく、ネットワーク通信の確認も行っていません。"
+          "**何が手元に残るかは選ぶ台本モデルと音声サービス次第で、公式サイトとリポジトリにプライバシーポリシーは見つかりませんでした。**"
         ],
         "items": [
           "Webサイトによると、動画処理はローカルで行われ、設定したAIサービスにはその機能に必要なリクエストが送られます。",
@@ -1566,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ローカルのAIモデルを使えますか？",
-            "a": "リリース1.5.0で、ローカルでホストしたモデルで台本を生成するためのOllamaとLM Studioのプリセットが加わりました。PromptQuorumは試しておらず、ナレーションにはEdgeTTSを使います。"
+            "a": "台本については可能です。1.5.0でローカルモデル向けのOllamaとLM Studioのプリセットが追加されました。音声はEdgeTTSです。"
           },
           {
             "q": "対応プラットフォームは？",
@@ -1583,7 +1915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "AI Short Video Factoryは、手持ちのクリップからショート動画をまとめて作る無料のデスクトップツールがほしく、ローカルかクラウドの台本モデルを選びたい人に向いています。",
-          "留保点：プライバシーポリシーと利用規約がないこと、ナレーションがオンラインサービス経由であること、会社や国の情報がないこと、実機での検証を行っていないこと。"
+          "利用前の確認点：プライバシーポリシーや利用規約のページは見つからず、音声はオンラインサービスで、会社名や国の記載もありません。"
         ]
       },
       "sources": {
@@ -1607,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1615,11 +1947,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-zh.webp",
-    "title": "AI Short Video Factory 评测：文案模型可本地可云端的开源短视频制作应用",
-    "seoTitle": "AI Short Video Factory 评测：免费 AGPL-3.0 应用",
+    "title": "AI Short Video Factory 评测：批量生成",
+    "seoTitle": "AI Short Video Factory 评测：批量生成",
     "intro": "AI Short Video Factory 是一款开源桌面应用，可根据提示词和你自己的视频素材，生成带 AI 文案、配音和字幕的短视频。它支持 Windows、macOS 和 Linux，采用 AGPL-3.0 许可，免费使用。本评测涵盖它用到的 AI 服务、隐私和限制。",
-    "metaDescription": "AI Short Video Factory 是支持 Windows、macOS、Linux 的免费桌面应用（AGPL-3.0），根据提示词和素材生成短视频。已核查文案模型、配音与隐私。",
-    "twitterDescription": "AI Short Video Factory 评测：免费开源桌面应用，文案模型可用云端或本地（Ollama、LM Studio）。已核查来源，未实机测试。",
+    "metaDescription": "AI Short Video Factory 评测：免费的 AGPL-3.0 桌面应用，用自己的素材批量渲染短视频，文案可由 Ollama 或 LM Studio 生成。",
+    "twitterDescription": "AI Short Video Factory：用自己的素材批量生成短视频，文案模型可本地可云端。",
     "audience": "想用自己的素材批量制作短视频的创作者，以及想弄清哪些环节在本机运行、哪些会调用外部 AI 服务的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1634,11 +1966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory 是一款开源桌面应用，可根据提示词和你自己的素材制作短视频。** 它用你配置的 LLM 撰写文案，加入配音和字幕，混剪素材，并能批量渲染。代码采用 AGPL-3.0，应用支持 Windows、macOS 和 Linux。本评测依据网站、代码仓库和发行说明，未做实机测试。",
+    "leadAnswerBlock": "**AI Short Video Factory 能用你自己的素材持续产出短视频：用户指南称，批量模式下每完成一条视频，应用就向语言模型请求下一段文案。** 模型可以通过 Ollama 或 LM Studio 在本地运行。应用按 AGPL-3.0 免费提供，支持 Windows、macOS 和 Linux；配音使用在线服务 EdgeTTS。",
     "quickAnswerTop": {
       "zh": {
-        "question": "AI Short Video Factory 能完全在我的电脑上运行吗？",
-        "answer": "只能部分做到。据项目介绍，视频处理在本地运行，文案生成可通过 Ollama 和 LM Studio 预设使用本地部署的模型。云端服务商预设和 EdgeTTS 语音服务属于外部服务。",
+        "question": "AI Short Video Factory 为什么值得一试？",
+        "answer": "在于用自有素材批量渲染：应用不断写出下一段文案并渲染下一条视频，直到你停止。项目方称视频处理在本地完成，文案可来自 Ollama 或 LM Studio；云端预设和 EdgeTTS 属于外部服务。",
         "bullets": [
           "AGPL-3.0，未列出付费方案；提供 Windows、macOS、Linux 安装包。",
           "文案模型：30 多个服务商预设，另有 Ollama 和 LM Studio。",
@@ -1665,8 +1997,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "AI Short Video Factory 设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AI 服务",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1712,8 +2060,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "许可证：AGPL-3.0；网站和 README 未列出付费方案，只有捐赠链接。",
           "文案通过 OpenAI 兼容的 API 格式调用 LLM，内置 30 多个服务商预设，以及用于本地模型的 Ollama 和 LM Studio 预设。",
           "配音使用 EdgeTTS；据 README 所述，所致谢的 edge-tts 库是微软在线服务的客户端。",
-          "据网站介绍，视频处理在本地运行；PromptQuorum 未找到隐私政策或服务条款页面。",
-          "已查看的最新版本为 2026 年 12 月 12 日发布的 1.5.0，最后一次提交在 2026 年 12 月 18 日。"
+          "据网站介绍，视频处理在本地运行。",
+          "查阅的版本：1.5.0，发布于2026年12月12日；最后一次提交为2026年12月29日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 AI Short Video Factory 进行实机测试。本文依据该项目的官方文档、代码仓库和版本发布信息。"
+          }
         ]
       },
       "getIt": {
@@ -1768,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最近更新",
-            "AI Short Video Factory": "最后一次提交：2026 年 12 月 18 日"
+            "AI Short Video Factory": "最后提交 2026年12月29日"
           },
           {
             "项目": "许可证",
@@ -1797,12 +2151,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "1.5.0 版新增带文字图层的封面编辑器，以及可保存多套 AI 配置的服务商设置界面。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "AI Short Video Factory 设置步骤",
+        "content": [
+          "**步骤顺序依据项目的用户指南。**"
+        ],
+        "numberedItems": [
+          "从 [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases) 下载并安装对应系统的文件。",
+          "在 LLM 面板点击配置，选择 Ollama 或 LM Studio 预设，或填写 API 地址、密钥和模型名，测试后保存。",
+          "输入说明主题和受众的提示词，生成文案并修改。",
+          "选择存放 .mp4 素材的文件夹。",
+          "选择语言、音色和语速并试听。",
+          "设置分辨率（默认 1080×1920）、文件名和输出文件夹，然后开始渲染。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**Windows：**7、8、10 或 11（x64）；安装包 106.8 MB。",
+          "**macOS：**Intel 或 Apple Silicon；通用 DMG 267.4 MB。",
+          "**Linux：**x64；AppImage 147.9 MB。",
+          "**本地文案：**模型由 Ollama 或 LM Studio 运行，其内存占用要在应用之外另算。"
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "AI 服务：云端与本地文案模型",
         "content": [
           "**应用本身不带模型：你需要接入一个 LLM 来写文案，并用 EdgeTTS 生成语音。** 1.5.0 版新增 30 多个服务商预设，其中提到 DeepSeek、通义千问、豆包、智谱、Kimi、OpenAI 和 Gemini。",
-          "它还新增了 Ollama 和 LM Studio 预设，可用本地部署的模型生成文案。PromptQuorum 未测试任何模型。"
+          "该版本还新增了 Ollama 和 LM Studio 预设，可用本地部署的模型生成文案。"
         ],
         "columns": [
           "环节",
@@ -1831,11 +2210,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**系列视频。**启用自动批量渲染，应用会给文件编号并持续运行，直到你点击停止。",
+          "**自写文案。**文案框中已有内容时，应用直接使用，不调用模型。",
+          "**固定顺序。**1.4.1 版支持按文件名顺序拼接，例如用 01-、02- 前缀。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**格式不符。**用户指南要求使用扩展名为小写的 .mp4 文件。",
+          "**画面比例混用。**指南称可能出现黑边或裁切。",
+          "**语音合成失败。**EdgeTTS 需要联网；有[用户反馈](https://github.com/YILS-LIN/short-video-factory/issues/80)过此错误，开发者建议更新到最新版。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**哪些数据留在本机，取决于你选的文案模型和语音服务；PromptQuorum 未找到隐私政策。** 网站和 README 都没有隐私或服务条款页面，PromptQuorum 也未检查网络流量。"
+          "**哪些数据留在本机，取决于你选择的文案模型和语音服务；我们在官网和代码仓库中未找到隐私政策。**"
         ],
         "items": [
           "网站称视频处理在本地运行，已配置的 AI 服务会收到其功能所需的请求。",
@@ -1886,7 +2283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "能使用本地 AI 模型吗？",
-            "a": "1.5.0 版新增了 Ollama 和 LM Studio 预设，可用本地部署的模型生成文案。PromptQuorum 未测试，配音使用 EdgeTTS。"
+            "a": "可以，用于生成文案：1.5.0 版新增了面向本地模型的 Ollama 和 LM Studio 预设。配音使用 EdgeTTS。"
           },
           {
             "q": "支持哪些平台？",
@@ -1903,7 +2300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "AI Short Video Factory 适合想用免费桌面工具、基于自己素材批量制作短视频，并想在本地或云端文案模型之间选择的创作者。",
-          "需要保留的地方：没有隐私政策和服务条款，配音走在线服务，没有公司或国家信息，也未做实机测试。"
+          "使用前请留意：我们未找到隐私政策或服务条款页面，配音依赖在线服务，也未注明公司或国家。"
         ]
       },
       "sources": {
@@ -1927,7 +2324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1935,11 +2332,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-pt.webp",
-    "title": "Análise do AI Short Video Factory: criador de vídeos curtos de código aberto com modelo de roteiro local ou na nuvem",
-    "seoTitle": "AI Short Video Factory: análise do app grátis AGPL-3.0",
+    "title": "Análise do AI Short Video Factory: vídeos em lote com seus clipes",
+    "seoTitle": "AI Short Video Factory análise: vídeos em lote com clipes",
     "intro": "O AI Short Video Factory é um aplicativo de desktop de código aberto que transforma um prompt e seus próprios clipes em vídeos curtos com roteiro escrito por IA, narração e legendas. Funciona no Windows, macOS e Linux e é gratuito sob AGPL-3.0. Esta análise cobre os serviços de IA que ele usa, a privacidade e os limites.",
-    "metaDescription": "O AI Short Video Factory é um app de desktop grátis (AGPL-3.0) para Windows, macOS e Linux que cria vídeos curtos a partir de prompt e clipes. Modelos, vozes e privacidade verificados.",
-    "twitterDescription": "Análise do AI Short Video Factory: app de desktop grátis e de código aberto para vídeos curtos com modelos de roteiro na nuvem ou locais (Ollama, LM Studio). Fontes verificadas, sem testes práticos.",
+    "metaDescription": "Análise do AI Short Video Factory: app de desktop grátis AGPL-3.0 que gera vídeos curtos em lote com seus clipes e roteiros do Ollama ou LM Studio.",
+    "twitterDescription": "AI Short Video Factory: vídeos curtos em lote com seus clipes, com modelo de roteiro local ou na nuvem.",
     "audience": "Criadores que querem produzir vídeos curtos em lote com seus próprios clipes e saber o que roda na própria máquina e o que chama serviços de IA externos.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1954,11 +2351,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O AI Short Video Factory é um aplicativo de desktop de código aberto que cria vídeos curtos a partir de um prompt e dos seus próprios clipes.** Ele escreve um roteiro com um LLM que você configura, adiciona narração e legendas, monta os clipes e pode renderizar lotes. O código é AGPL-3.0 e o app roda no Windows, macOS e Linux. Esta análise se baseia no site, no repositório e nas notas de versão, não em testes práticos.",
+    "leadAnswerBlock": "**O AI Short Video Factory consegue produzir vídeos curtos em sequência com seus próprios clipes: no modo em lote, ele pede ao seu modelo de linguagem um novo roteiro após cada vídeo, segundo o guia.** Esse modelo pode rodar localmente com Ollama ou LM Studio. O app é grátis sob AGPL-3.0 para Windows, macOS e Linux; a narração usa o EdgeTTS, um serviço online.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O AI Short Video Factory roda totalmente na minha máquina?",
-        "answer": "Só em parte. Segundo o projeto, o processamento de vídeo é local e o roteiro pode ser gerado com modelos hospedados localmente pelos presets de Ollama e LM Studio. Os provedores na nuvem e o serviço de voz EdgeTTS são serviços externos.",
+        "question": "Por que vale a pena testar o AI Short Video Factory?",
+        "answer": "Pela renderização em lote com seu material: o app escreve o próximo roteiro e gera o próximo vídeo até você parar. Segundo o projeto, o vídeo é processado localmente e os roteiros podem vir do Ollama ou do LM Studio; predefinições na nuvem e o EdgeTTS são serviços externos.",
         "bullets": [
           "AGPL-3.0, sem plano pago listado; instaladores para Windows, macOS e Linux.",
           "Modelos de roteiro: mais de 30 provedores predefinidos, além de Ollama e LM Studio.",
@@ -1985,8 +2382,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "Como configurar o AI Short Video Factory",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Serviços de IA",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2032,8 +2445,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licença: AGPL-3.0; o site e o README não listam plano pago, apenas links de doação.",
           "O roteiro usa um LLM pelo formato de API compatível com a OpenAI, com mais de 30 provedores predefinidos e presets de Ollama e LM Studio para modelos locais.",
           "A narração usa EdgeTTS; as bibliotecas edge-tts citadas são clientes de um serviço online da Microsoft, segundo o README delas.",
-          "Segundo o site, o processamento de vídeo é local; a PromptQuorum não encontrou política de privacidade nem termos de uso.",
-          "Última versão lida: 1.5.0, de 12 de dezembro de 2026; último commit em 18 de dezembro de 2026."
+          "Segundo o site, o processamento de vídeo é local.",
+          "Versão consultada: 1.5.0, publicada em 12 de dezembro de 2026; último commit em 29 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o AI Short Video Factory na prática. Esta análise se baseia na documentação, no repositório e nas versões publicadas pelo projeto."
+          }
         ]
       },
       "getIt": {
@@ -2088,7 +2507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "AI Short Video Factory": "Último commit em 18 de dezembro de 2026"
+            "AI Short Video Factory": "Último commit em 29 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2117,12 +2536,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A versão 1.5.0 acrescentou um editor de capas com camadas de texto e uma tela de provedores que salva várias configurações de IA."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o AI Short Video Factory",
+        "content": [
+          "**A ordem segue o guia do usuário do projeto.**"
+        ],
+        "numberedItems": [
+          "Instale o arquivo do seu sistema a partir do [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases).",
+          "No painel do LLM, abra a configuração, escolha a predefinição Ollama ou LM Studio ou informe URL da API, chave e nome do modelo; teste e salve.",
+          "Descreva o tema e o público, gere o roteiro e edite.",
+          "Selecione uma pasta com seus clipes .mp4.",
+          "Escolha idioma, voz e velocidade e ouça uma prévia.",
+          "Defina resolução (padrão 1080×1920), nome e pasta de saída e inicie a renderização."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Windows:** 7, 8, 10 ou 11 (x64); instalador de 106,8 MB.",
+          "**macOS:** Intel ou Apple Silicon; imagem de disco universal de 267,4 MB.",
+          "**Linux:** x64; AppImage de 147,9 MB.",
+          "**Roteiros locais:** o Ollama ou o LM Studio executa o modelo, e a memória dele se soma à do app."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "Serviços de IA: modelos de roteiro na nuvem e locais",
         "content": [
           "**O app não tem modelo próprio: você conecta um LLM para o roteiro e usa o EdgeTTS para a voz.** A versão 1.5.0 acrescentou mais de 30 provedores predefinidos; são citados DeepSeek, Qwen, Doubao, GLM, Kimi, OpenAI e Gemini.",
-          "Também acrescentou presets de Ollama e LM Studio, de modo que os roteiros podem ser gerados com modelos hospedados localmente. A PromptQuorum não testou nenhum modelo."
+          "Também trouxe predefinições para Ollama e LM Studio, então os roteiros podem ser gerados com modelos hospedados localmente."
         ],
         "columns": [
           "Parte",
@@ -2151,11 +2595,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Série de vídeos.** Ative a renderização automática em lote; o app numera os arquivos e continua até você parar.",
+          "**Roteiro próprio.** Se o campo já tiver texto, o app o usa sem chamar o modelo.",
+          "**Ordem fixa.** A versão 1.4.1 junta os clipes pela ordem dos nomes, por exemplo com os prefixos 01- e 02-."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Formato errado.** O guia pede arquivos .mp4 com extensão em minúsculas.",
+          "**Proporções misturadas.** Segundo o guia, podem surgir barras pretas ou cortes.",
+          "**A voz falha.** O EdgeTTS precisa de internet; um [relato de usuário](https://github.com/YILS-LIN/short-video-factory/issues/80) mostra esse erro e o desenvolvedor pediu a atualização para a versão mais recente."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O que fica na sua máquina depende do modelo de roteiro e do serviço de voz escolhidos, e a PromptQuorum não encontrou política de privacidade.** O site e o README não têm página de privacidade nem de termos, e a PromptQuorum não inspecionou o tráfego de rede."
+          "**O que fica no seu computador depende do modelo de roteiro e do serviço de voz escolhidos, e não encontramos política de privacidade no site nem no repositório.**"
         ],
         "items": [
           "O site diz que o processamento de vídeo é local e que os serviços de IA configurados recebem os pedidos de que suas funções precisam.",
@@ -2206,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ele pode usar modelos de IA locais?",
-            "a": "A versão 1.5.0 acrescentou presets de Ollama e LM Studio para gerar roteiros com modelos hospedados localmente. A PromptQuorum não os testou, e a narração usa EdgeTTS."
+            "a": "Sim, para o roteiro: a versão 1.5.0 adicionou predefinições de Ollama e LM Studio para modelos locais. A narração usa o EdgeTTS."
           },
           {
             "q": "Quais plataformas ele suporta?",
@@ -2223,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O AI Short Video Factory serve a criadores que querem uma ferramenta de desktop gratuita para produzir vídeos curtos em lote com seus próprios clipes, escolhendo entre modelo de roteiro local ou na nuvem.",
-          "As ressalvas: sem política de privacidade nem termos, narração por um serviço online, sem informação de empresa ou país e sem testes práticos."
+          "Antes de depender dele, note: não encontramos política de privacidade nem termos, a voz usa um serviço online e nenhuma empresa ou país é informado."
         ]
       },
       "sources": {
@@ -2247,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2255,11 +2717,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-ar.webp",
-    "title": "مراجعة AI Short Video Factory: تطبيق مفتوح المصدر لصناعة الفيديوهات القصيرة بنموذج نص محلي أو سحابي",
-    "seoTitle": "مراجعة AI Short Video Factory: تطبيق مجاني AGPL-3.0",
+    "title": "مراجعة AI Short Video Factory: فيديوهات من مقاطعك",
+    "seoTitle": "مراجعة AI Short Video Factory: فيديوهات من مقاطعك",
     "intro": "AI Short Video Factory تطبيق مكتبي مفتوح المصدر يحوّل موجّهًا ومقاطع الفيديو الخاصة بك إلى فيديوهات قصيرة بنص كتبه الذكاء الاصطناعي وتعليق صوتي وترجمة نصية. يعمل على Windows وmacOS وLinux وهو مجاني برخصة AGPL-3.0. تغطي المراجعة خدمات الذكاء الاصطناعي التي يستخدمها والخصوصية والحدود.",
-    "metaDescription": "AI Short Video Factory تطبيق مكتبي مجاني (AGPL-3.0) لأنظمة Windows وmacOS وLinux ينشئ فيديوهات قصيرة من موجّه ومقاطع. راجعنا النماذج والأصوات والخصوصية.",
-    "twitterDescription": "مراجعة AI Short Video Factory: تطبيق مكتبي مجاني ومفتوح المصدر للفيديوهات القصيرة بنماذج نص سحابية أو محلية (Ollama وLM Studio). المصادر مراجعة ولم يُجرَّب عمليًا.",
+    "metaDescription": "مراجعة AI Short Video Factory: تطبيق مجاني برخصة AGPL-3.0 ينتج فيديوهات قصيرة على دفعات من مقاطعك، بنصوص من Ollama أو LM Studio.",
+    "twitterDescription": "AI Short Video Factory: فيديوهات قصيرة على دفعات من مقاطعك، بنموذج نص محلي أو سحابي.",
     "audience": "صنّاع المحتوى الذين يريدون إنتاج فيديوهات قصيرة بالدفعات من مقاطعهم الخاصة ومعرفة ما يعمل على جهازهم وما يستدعي خدمات ذكاء اصطناعي خارجية.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2274,11 +2736,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory تطبيق مكتبي مفتوح المصدر ينشئ فيديوهات قصيرة من موجّه ومقاطعك الخاصة.** يكتب نصًا بنموذج لغوي تضبطه أنت، ويضيف تعليقًا صوتيًا وترجمة نصية، ويركّب المقاطع، ويمكنه معالجة دفعات. الشيفرة برخصة AGPL-3.0 ويعمل التطبيق على Windows وmacOS وLinux. تستند المراجعة إلى الموقع والمستودع وملاحظات الإصدار، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يستطيع AI Short Video Factory إنتاج فيديوهات قصيرة متتالية من مقاطعك: ففي وضع الدفعات يطلب من نموذج اللغة نصاً جديداً بعد كل فيديو، وفق دليل المستخدم.** ويمكن تشغيل النموذج محلياً عبر Ollama أو LM Studio. التطبيق مجاني برخصة AGPL-3.0 على Windows وmacOS وLinux؛ أما التعليق الصوتي فيستخدم EdgeTTS، وهي خدمة عبر الإنترنت.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل AI Short Video Factory بالكامل على جهازي؟",
-        "answer": "جزئيًا فقط. بحسب المشروع، تتم معالجة الفيديو محليًا، ويمكن توليد النص بنماذج مستضافة محليًا عبر إعدادات Ollama وLM Studio. أما إعدادات المزوّدين السحابيين وخدمة الصوت EdgeTTS فهي خدمات خارجية.",
+        "question": "لماذا يستحق AI Short Video Factory التجربة؟",
+        "answer": "بسبب الإنتاج على دفعات من لقطاتك: يكتب النص التالي وينتج الفيديو التالي حتى توقفه. وبحسب المشروع تجري معالجة الفيديو محلياً ويمكن أن تأتي النصوص من Ollama أو LM Studio؛ أما الإعدادات السحابية وEdgeTTS فخدمات خارجية.",
         "bullets": [
           "AGPL-3.0 ولا توجد خطة مدفوعة مذكورة؛ مثبّتات لـ Windows وmacOS وLinux.",
           "نماذج النص: أكثر من 30 إعدادًا مسبقًا لمزوّدين، إضافةً إلى Ollama وLM Studio.",
@@ -2305,8 +2767,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "خطوات إعداد AI Short Video Factory",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "خدمات الذكاء الاصطناعي",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2352,8 +2830,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الرخصة: AGPL-3.0؛ لا يذكر الموقع ولا ملف README خطة مدفوعة، بل روابط تبرّع فقط.",
           "يولّد النص عبر نموذج لغوي بصيغة واجهة برمجية متوافقة مع OpenAI، مع أكثر من 30 إعدادًا مسبقًا لمزوّدين وإعدادات Ollama وLM Studio للنماذج المحلية.",
           "يستخدم التعليق الصوتي EdgeTTS؛ ومكتبات edge-tts المذكورة هي عملاء لخدمة مايكروسوفت عبر الإنترنت بحسب README الخاص بها.",
-          "بحسب الموقع تتم معالجة الفيديو محليًا؛ ولم تجد PromptQuorum سياسة خصوصية أو شروط استخدام.",
-          "آخر إصدار قُرئ هو 1.5.0 المنشور في 12 ديسمبر 2026، وآخر commit في 18 ديسمبر 2026."
+          "بحسب الموقع تتم معالجة الفيديو محليًا.",
+          "الإصدار المطّلع عليه: 1.5.0 بتاريخ 12 ديسمبر 2026؛ وآخر commit في 29 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum AI Short Video Factory عملياً. تستند هذه المراجعة إلى وثائق المشروع ومستودعه وإصداراته."
+          }
         ]
       },
       "getIt": {
@@ -2408,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر تحديث",
-            "AI Short Video Factory": "آخر commit في 18 ديسمبر 2026"
+            "AI Short Video Factory": "آخر commit في 29 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2437,12 +2921,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أضاف الإصدار 1.5.0 محرّر أغلفة بطبقات نصية وشاشة مزوّدين تحفظ عدة إعدادات للذكاء الاصطناعي."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد AI Short Video Factory",
+        "content": [
+          "**يتبع الترتيب دليل المستخدم الخاص بالمشروع.**"
+        ],
+        "numberedItems": [
+          "ثبّت الملف المناسب لنظامك من [GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases).",
+          "في لوحة LLM افتح الإعداد واختر Ollama أو LM Studio، أو أدخل عنوان API والمفتاح واسم النموذج، ثم اختبر واحفظ.",
+          "اكتب موجّهاً يصف الموضوع والجمهور، وولّد النص ثم عدّله.",
+          "اختر مجلداً يحوي مقاطع .mp4.",
+          "اختر اللغة والصوت وسرعة الكلام واستمع إلى معاينة.",
+          "حدّد الدقة (الافتراضي 1080×1920) واسم الملف ومجلد الإخراج، ثم ابدأ المعالجة."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**Windows:** 7 أو 8 أو 10 أو 11 (x64)؛ حجم المثبّت 106.8 MB.",
+          "**macOS:** Intel أو Apple Silicon؛ صورة القرص العامة 267.4 MB.",
+          "**Linux:** x64؛ حجم AppImage هو 147.9 MB.",
+          "**النصوص المحلية:** يشغّل Ollama أو LM Studio النموذج، فتُضاف ذاكرته إلى ذاكرة التطبيق."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "خدمات الذكاء الاصطناعي: نماذج نص سحابية ومحلية",
         "content": [
           "**لا يملك التطبيق نموذجًا خاصًا به: تربط نموذجًا لغويًا لكتابة النص وتستخدم EdgeTTS للصوت.** أضاف الإصدار 1.5.0 أكثر من 30 إعدادًا مسبقًا لمزوّدين، ويُذكر منها DeepSeek وQwen وDoubao وGLM وKimi وOpenAI وGemini.",
-          "وأضاف أيضًا إعدادات Ollama وLM Studio، فيمكن توليد النصوص بنماذج مستضافة محليًا. لم تجرّب PromptQuorum أي نموذج."
+          "كما أضاف إعدادات جاهزة لـ Ollama وLM Studio، فيمكن توليد النصوص بنماذج مستضافة محلياً."
         ],
         "columns": [
           "الجزء",
@@ -2471,11 +2980,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**سلسلة فيديوهات.** فعّل المعالجة التلقائية على دفعات؛ يرقّم التطبيق الملفات ويستمر حتى توقفه.",
+          "**نصك الخاص.** إذا كان حقل النص ممتلئاً يستخدمه التطبيق دون استدعاء النموذج.",
+          "**ترتيب ثابت.** يدمج الإصدار 1.4.1 المقاطع بترتيب أسماء الملفات، مثل البادئتين 01- و02-."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**صيغة غير مناسبة.** يطلب دليل المستخدم ملفات .mp4 بامتداد بأحرف صغيرة.",
+          "**خلط نسب الأبعاد.** قد يسبب أشرطة سوداء أو قصّاً وفق الدليل.",
+          "**فشل توليد الصوت.** يحتاج EdgeTTS إلى الإنترنت؛ ويوجد [بلاغ مستخدم](https://github.com/YILS-LIN/short-video-factory/issues/80) بهذا الخطأ، وطلب المطوّر التحديث إلى أحدث إصدار."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**ما يبقى على جهازك يتوقف على نموذج النص وخدمة الصوت اللذين تختارهما، ولم تجد PromptQuorum سياسة خصوصية.** ليس في الموقع ولا في README صفحة للخصوصية أو الشروط، ولم تفحص PromptQuorum حركة الشبكة."
+          "**ما يبقى على جهازك يتوقف على نموذج النص وخدمة الصوت التي تختارها، ولم نجد سياسة خصوصية في الموقع أو المستودع.**"
         ],
         "items": [
           "يقول الموقع إن معالجة الفيديو تتم محليًا وإن خدمات الذكاء الاصطناعي المضبوطة تتلقى الطلبات التي تحتاجها ميزاتها.",
@@ -2526,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يستطيع استخدام نماذج ذكاء اصطناعي محلية؟",
-            "a": "أضاف الإصدار 1.5.0 إعدادات Ollama وLM Studio لتوليد النصوص بنماذج مستضافة محليًا. لم تجرّبها PromptQuorum، ويستخدم التعليق الصوتي EdgeTTS."
+            "a": "نعم، للنص: أضاف الإصدار 1.5.0 إعدادات Ollama وLM Studio للنماذج المحلية. ويستخدم التعليق الصوتي EdgeTTS."
           },
           {
             "q": "ما المنصات المدعومة؟",
@@ -2543,7 +3070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب AI Short Video Factory صنّاع المحتوى الذين يريدون أداة مكتبية مجانية لإنتاج فيديوهات قصيرة بالدفعات من مقاطعهم الخاصة، مع اختيار نموذج نص محلي أو سحابي.",
-          "التحفظات: لا سياسة خصوصية ولا شروط، والتعليق الصوتي عبر خدمة على الإنترنت، ولا معلومات عن الشركة أو البلد، ولم يُجرَّب عمليًا."
+          "قبل الاعتماد عليه لاحظ: لم نجد صفحة خصوصية أو شروط، والصوت يأتي من خدمة عبر الإنترنت، ولا تُذكر شركة أو دولة."
         ]
       },
       "sources": {
@@ -2567,7 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2575,11 +3102,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/short-video-factory-review-hero-ko.webp",
-    "title": "AI Short Video Factory 리뷰: 로컬 또는 클라우드 대본 모델을 고를 수 있는 오픈소스 숏폼 제작 앱",
-    "seoTitle": "AI Short Video Factory 리뷰: 무료 AGPL-3.0 앱",
+    "title": "AI Short Video Factory 리뷰: 영상 연속 제작",
+    "seoTitle": "AI Short Video Factory 리뷰: 영상 연속 제작",
     "intro": "AI Short Video Factory는 프롬프트와 직접 가진 영상 클립으로 AI가 쓴 대본, 음성 해설, 자막이 들어간 숏폼 영상을 만들어 주는 오픈소스 데스크톱 앱입니다. Windows, macOS, Linux에서 실행되며 AGPL-3.0으로 무료입니다. 이 리뷰는 사용하는 AI 서비스, 개인정보, 한계를 다룹니다.",
-    "metaDescription": "AI Short Video Factory는 Windows·macOS·Linux용 무료 데스크톱 앱(AGPL-3.0)으로 프롬프트와 클립에서 숏폼 영상을 만듭니다. 대본 모델, 음성, 개인정보를 확인했습니다.",
-    "twitterDescription": "AI Short Video Factory 리뷰: 클라우드 또는 로컬(Ollama, LM Studio) 대본 모델을 쓰는 무료 오픈소스 앱. 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "AI Short Video Factory 리뷰: 내 클립으로 숏폼 영상을 일괄 렌더링하는 무료 AGPL-3.0 앱. 대본은 Ollama나 LM Studio로도 만들 수 있습니다.",
+    "twitterDescription": "AI Short Video Factory: 내 클립으로 숏폼을 연속 제작, 대본 모델은 로컬 또는 클라우드.",
     "audience": "직접 가진 클립으로 숏폼 영상을 일괄 제작하려는 크리에이터, 그리고 어디까지 내 컴퓨터에서 실행되고 어디서 외부 AI 서비스를 호출하는지 알고 싶은 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2594,11 +3121,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AI Short Video Factory는 프롬프트와 직접 가진 클립으로 숏폼 영상을 만드는 오픈소스 데스크톱 앱입니다.** 사용자가 설정한 LLM으로 대본을 쓰고, 음성 해설과 자막을 붙여 클립을 편집하며, 일괄 렌더링도 할 수 있습니다. 코드는 AGPL-3.0이고 Windows, macOS, Linux에서 실행됩니다. 이 리뷰는 웹사이트, 저장소, 릴리스 노트를 근거로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**AI Short Video Factory는 내 클립으로 숏폼 영상을 연속해서 만들 수 있습니다. 사용자 가이드에 따르면 일괄 모드에서는 영상 하나를 마칠 때마다 언어 모델에 다음 대본을 요청합니다.** 모델은 Ollama나 LM Studio로 로컬에서 실행할 수 있습니다. AGPL-3.0 무료 앱이며 Windows·macOS·Linux를 지원하고, 음성 해설은 온라인 서비스인 EdgeTTS를 씁니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "AI Short Video Factory는 전부 내 컴퓨터에서 실행됩니까?",
-        "answer": "일부만 그렇습니다. 프로젝트에 따르면 영상 처리는 로컬에서 실행되고, 대본 생성은 Ollama와 LM Studio 프리셋으로 로컬에 호스팅한 모델도 쓸 수 있습니다. 클라우드 제공업체 프리셋과 EdgeTTS 음성 서비스는 외부 서비스입니다.",
+        "question": "AI Short Video Factory를 써 볼 이유는?",
+        "answer": "내 영상 소재로 일괄 렌더링하는 기능입니다. 중지할 때까지 다음 대본을 쓰고 다음 영상을 만듭니다. 개발사에 따르면 영상 처리는 로컬에서 하며 대본은 Ollama나 LM Studio에서 받을 수 있고, 클라우드 프리셋과 EdgeTTS는 외부 서비스입니다.",
         "bullets": [
           "AGPL-3.0이며 유료 플랜은 나와 있지 않습니다. Windows, macOS, Linux 설치 파일이 있습니다.",
           "대본 모델: 30개 이상의 제공업체 프리셋과 Ollama, LM Studio.",
@@ -2625,8 +3152,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-short-video-factory"
       },
       {
+        "label": "AI Short Video Factory 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "AI 서비스",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "활용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2672,8 +3215,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "라이선스는 AGPL-3.0이며, 웹사이트와 README에는 유료 플랜 없이 후원 링크만 있습니다.",
           "대본은 OpenAI 호환 API 형식으로 LLM을 호출해 생성합니다. 30개 이상의 제공업체 프리셋과 로컬 모델용 Ollama·LM Studio 프리셋이 있습니다.",
           "음성 해설은 EdgeTTS를 씁니다. README에 언급된 edge-tts 라이브러리는 해당 README에 따르면 Microsoft 온라인 서비스의 클라이언트입니다.",
-          "웹사이트에 따르면 영상 처리는 로컬에서 실행됩니다. 개인정보 처리방침이나 이용약관 페이지는 찾지 못했습니다.",
-          "확인한 최신 릴리스는 2026년 12월 12일 공개된 1.5.0이며, 마지막 커밋은 2026년 12월 18일입니다."
+          "웹사이트에 따르면 영상 처리는 로컬에서 실행됩니다.",
+          "확인한 릴리스: 1.5.0(2026년 12월 12일 공개). 마지막 커밋은 2026년 12월 29일."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 AI Short Video Factory를 직접 사용해 검증하지 않았습니다. 이 리뷰는 프로젝트의 공식 문서, 저장소, 릴리스를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2728,7 +3277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "AI Short Video Factory": "마지막 커밋 2026년 12월 18일"
+            "AI Short Video Factory": "마지막 커밋 2026년 12월 29일"
           },
           {
             "항목": "라이선스",
@@ -2757,12 +3306,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "릴리스 1.5.0에서는 텍스트 레이어가 있는 커버 편집기와 여러 AI 설정을 저장하는 제공업체 설정 화면이 추가되었습니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "AI Short Video Factory 설정 방법",
+        "content": [
+          "**순서는 프로젝트 사용자 가이드를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "[GitHub Releases](https://github.com/YILS-LIN/short-video-factory/releases)에서 내 OS용 파일을 설치합니다.",
+          "LLM 패널에서 설정을 열고 Ollama 또는 LM Studio 프리셋을 고르거나 API URL, 키, 모델명을 입력한 뒤 테스트하고 저장합니다.",
+          "주제와 대상을 설명하는 프롬프트를 입력해 대본을 만들고 다듬습니다.",
+          ".mp4 클립이 있는 폴더를 선택합니다.",
+          "언어, 목소리, 말하기 속도를 고르고 미리 들어 봅니다.",
+          "해상도(기본 1080×1920), 파일 이름, 출력 폴더를 정하고 렌더링을 시작합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**Windows:** 7, 8, 10, 11(x64). 설치 파일 106.8 MB.",
+          "**macOS:** Intel 또는 Apple Silicon. 유니버설 DMG 267.4 MB.",
+          "**Linux:** x64. AppImage 147.9 MB.",
+          "**로컬 대본:** 모델은 Ollama나 LM Studio가 실행하므로 그 메모리가 앱과 별도로 필요합니다."
+        ]
+      },
       "details": {
         "id": "ai-and-limits",
         "title": "AI 서비스: 클라우드와 로컬 대본 모델",
         "content": [
           "**앱에는 자체 모델이 없습니다. 대본용 LLM을 연결하고 음성에는 EdgeTTS를 씁니다.** 릴리스 1.5.0에서 30개 이상의 제공업체 프리셋이 추가되었고, DeepSeek, Qwen, Doubao, GLM, Kimi, OpenAI, Gemini가 언급됩니다.",
-          "Ollama와 LM Studio 프리셋도 추가되어 로컬에 호스팅한 모델로 대본을 생성할 수 있습니다. PromptQuorum은 어떤 모델도 테스트하지 않았습니다."
+          "Ollama와 LM Studio 프리셋도 추가되어 로컬에서 운영하는 모델로 대본을 만들 수 있습니다."
         ],
         "columns": [
           "항목",
@@ -2791,11 +3365,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "활용 예시",
+        "items": [
+          "**영상 시리즈.** 자동 일괄 렌더링을 켜면 파일에 번호를 붙이며 중지할 때까지 계속합니다.",
+          "**직접 쓴 대본.** 대본 칸에 글이 있으면 모델을 부르지 않고 그대로 씁니다.",
+          "**순서 고정.** 1.4.1부터 파일명 순서로 이어 붙일 수 있습니다(예: 01-, 02- 접두어)."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**형식 오류.** 사용자 가이드는 확장자가 소문자인 .mp4 파일을 요구합니다.",
+          "**화면비 혼용.** 가이드에 따르면 검은 여백이나 잘림이 생길 수 있습니다.",
+          "**음성 합성 실패.** EdgeTTS는 네트워크가 필요합니다. [사용자 보고](https://github.com/YILS-LIN/short-video-factory/issues/80)가 있었고 개발자는 최신 버전 업데이트를 안내했습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**내 컴퓨터에 남는 데이터는 선택한 대본 모델과 음성 서비스에 따라 달라지며, PromptQuorum은 개인정보 처리방침을 찾지 못했습니다.** 웹사이트와 README에 개인정보나 이용약관 페이지가 없고, PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다."
+          "**무엇이 내 컴퓨터에 남는지는 선택한 대본 모델과 음성 서비스에 달려 있으며, 웹사이트와 저장소에서 개인정보 처리방침을 찾지 못했습니다.**"
         ],
         "items": [
           "웹사이트는 영상 처리가 로컬에서 실행되고, 설정한 AI 서비스는 해당 기능에 필요한 요청을 받는다고 설명합니다.",
@@ -2846,7 +3438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "로컬 AI 모델을 쓸 수 있습니까?",
-            "a": "릴리스 1.5.0에서 로컬에 호스팅한 모델로 대본을 생성하는 Ollama와 LM Studio 프리셋이 추가되었습니다. PromptQuorum은 테스트하지 않았고, 음성 해설은 EdgeTTS를 씁니다."
+            "a": "네, 대본에 쓸 수 있습니다. 1.5.0에서 로컬 모델용 Ollama·LM Studio 프리셋이 추가되었습니다. 음성은 EdgeTTS를 씁니다."
           },
           {
             "q": "어떤 플랫폼을 지원합니까?",
@@ -2863,7 +3455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "AI Short Video Factory는 직접 가진 클립으로 숏폼 영상을 일괄 제작할 무료 데스크톱 도구를 원하고, 로컬 또는 클라우드 대본 모델을 고르고 싶은 크리에이터에게 맞습니다.",
-          "유의할 점: 개인정보 처리방침과 이용약관이 없고, 음성 해설이 온라인 서비스를 거치며, 회사나 국가 정보가 없고, 직접 테스트하지 않았습니다."
+          "사용 전에 확인하세요. 개인정보 처리방침이나 이용약관 페이지를 찾지 못했고, 음성은 온라인 서비스를 쓰며, 회사나 국가가 표기되어 있지 않습니다."
         ]
       },
       "sources": {
@@ -2886,5 +3478,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

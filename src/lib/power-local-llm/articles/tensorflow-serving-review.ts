@@ -8,7 +8,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -17,16 +17,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "originalSource": "https://www.tensorflow.org/tfx/guide/serving",
     "nugget": {
-      "angle": "unencrypted gRPC by default",
-      "fact": "In the model server source, gRPC uses insecure server credentials unless an SSL config file or ALTS is set, and no API key option appears among the flags read.",
-      "sourceUrl": "https://github.com/tensorflow/serving/blob/master/tensorflow_serving/model_servers/main.cc",
-      "readDate": "2026-12-25"
+      "angle": "several model versions side by side over gRPC and REST",
+      "fact": "The README and guide describe serving multiple models or model versions concurrently over gRPC and HTTP, with canary rollouts and A/B tests, without changing client code.",
+      "sourceUrl": "https://github.com/tensorflow/serving",
+      "readDate": "2027-01-01"
     },
-    "title": "TensorFlow Serving Review: Unencrypted gRPC by Default",
-    "seoTitle": "TensorFlow Serving Review: Unencrypted gRPC by Default",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) is an Apache-2.0 server that puts trained models behind gRPC and HTTP endpoints. This review rests on the official guide, the repository, its documentation, the 2.22.0 release notes and part of the server source, read on 25 December 2026. PromptQuorum has not installed or tested it.",
-    "metaDescription": "TensorFlow Serving hosts SavedModels on your own servers. Its gRPC port is unencrypted unless you configure SSL. Setup, limits and alternatives.",
-    "twitterDescription": "TensorFlow Serving review: model serving on your own hardware, with a gRPC port that is unencrypted until you configure SSL.",
+    "title": "TensorFlow Serving Review: Versioned gRPC and REST Serving",
+    "seoTitle": "TensorFlow Serving Review: Versioned gRPC and REST Serving",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) is an Apache-2.0 server that puts trained models behind gRPC and HTTP endpoints. This review draws on the official guide, the repository, its documentation, the 2.22.0 release notes and part of the server source.",
+    "metaDescription": "TensorFlow Serving review: serve several model versions over gRPC and REST on your own servers. Docker and APT setup, security and alternatives.",
+    "twitterDescription": "TensorFlow Serving: several model versions side by side, gRPC and REST, request batching, on your own hardware.",
     "audience": "Developers and platform teams who need to serve trained TensorFlow models on their own machines or clusters.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -42,11 +42,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving runs trained TensorFlow models as a network service on hardware you control.** **Secure it before exposing it: the server source uses unencrypted gRPC unless you supply SSL or ALTS settings.**",
+    "leadAnswerBlock": "**TensorFlow Serving can serve several versions of a model side by side over gRPC and REST, so you can roll out a new version while clients keep the same interface.** It runs on hardware you control. Secure it before exposing it: gRPC is unencrypted unless you supply SSL or ALTS settings.",
     "quickAnswerTop": {
       "en": {
-        "question": "Is TensorFlow Serving a local ChatGPT-style app?",
-        "answer": "No. It is a model server for developers. The sources we read describe no chat window, no GGUF loading and no OpenAI-compatible API.",
+        "question": "What makes TensorFlow Serving worth using?",
+        "answer": "Versioned model serving: canary rollouts, A/B tests and request batching over gRPC or REST. It is a model server for developers, not a chat app, and it does not offer an OpenAI-compatible API in the sources we read.",
         "bullets": [
           "Takes models exported in the SavedModel format.",
           "Docker is the route the project recommends.",
@@ -73,8 +73,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up TensorFlow Serving",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "What the Sources Confirm",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Care Points",
@@ -121,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 2.22.0 was released on 16 December 2026, and the latest commit read is dated 22 December 2026.",
+          "Maintenance: version 2.22.0 was released on 16 December 2026, and the latest commit read is dated 1 January 2027.",
           "Serving: several models or versions side by side, canary rollouts and request batching.",
           "GPU: a separate Docker image for NVIDIA cards.",
           "Models: SavedModel files from TensorFlow, extendable to other model types."
@@ -129,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Based on the official guide, repository and part of the source, read on 25 December 2026. PromptQuorum ran no server, so speed and latency are not assessed."
+            "text": "PromptQuorum has not hands-on tested TensorFlow Serving. This review rests on the project’s own documentation, repository and releases."
           }
         ]
       },
@@ -182,6 +202,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Free and open source. The Docker images expose port 8500 for gRPC and 8501 for REST. GPU use also needs current NVIDIA drivers and the NVIDIA container tooling."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up TensorFlow Serving",
+        "content": [
+          "**The order follows the project’s Docker guide.**"
+        ],
+        "numberedItems": [
+          "Install Docker.",
+          "Pull the image with `docker pull tensorflow/serving`.",
+          "Export your trained model in the SavedModel format into a numbered version folder.",
+          "Start the server: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "Send a prediction request to `http://localhost:8501/v1/models/my_model:predict`.",
+          "Before opening the ports to a network, configure SSL or ALTS, or put a proxy with access control in front."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**CPU:** the standard Docker image; a universal APT package covers processors without the optimised instructions.",
+          "**GPU:** the `latest-gpu` image needs NVIDIA drivers and the NVIDIA container tooling.",
+          "**Platform:** APT packages are built for amd64 Linux.",
+          "**Memory:** depends on the models you load."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "items": [
+          "**Format:** SavedModel exports from TensorFlow run entirely on your own machine or cluster.",
+          "**Several models:** list them in a model configuration file, which the server can reload at an interval.",
+          "**Other model types:** possible through extensions that you write or add."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "What the Sources Confirm",
@@ -192,6 +246,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Old CPUs.** A universal APT package exists for processors without the optimised instructions."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Single model test.** Serve one SavedModel in Docker and query it with `curl` over REST.",
+          "**Rolling out a new version.** Add the new version next to the old one and shift traffic gradually.",
+          "**Busy endpoint.** Start with `--enable_batching` to group requests, especially on GPUs."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Open ports.** Without SSL or ALTS, gRPC is unencrypted.",
+          "**Expecting batching by default.** It is off until you pass `--enable_batching`.",
+          "**Wrong image for the task.** The [Docker guide](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) warns that GPU-bound operations will not run on the CPU.",
+          "**Deeply nested REST input.** Since 2.22.0, JSON nested deeper than 256 levels is rejected."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Care Points",
@@ -199,12 +272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Requests go to the server you run, so prediction data stays on that machine or cluster unless your own setup forwards it.** Who can reach the server is for you to decide.",
           "For gRPC the server offers an SSL configuration file and Google ALTS. Without either, keep the ports on a private network or behind a proxy that handles encryption and access."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum read the flag handling in one source file. It did not audit the code or inspect traffic."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -289,13 +357,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "TensorFlow Serving Review: Unencrypted gRPC by Default",
-      "description": "TensorFlow Serving hosts SavedModels on your own servers. Its gRPC port is unencrypted unless you configure SSL. Setup, limits and alternatives.",
+      "headline": "TensorFlow Serving Review: Versioned gRPC and REST Serving",
+      "description": "TensorFlow Serving review: serve several model versions over gRPC and REST on your own servers. Docker and APT setup, security and alternatives.",
       "url": "https://www.promptquorum.com/power-local-llm/tensorflow-serving-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -338,18 +428,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "TensorFlow Serving Rezension: gRPC ohne Verschlüsselung",
-    "seoTitle": "TensorFlow Serving Rezension: gRPC ohne Verschlüsselung",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) ist ein Server unter Apache-2.0, der trainierte Modelle über gRPC- und HTTP-Endpunkte bereitstellt. Grundlage sind der offizielle Leitfaden, das Repository, die Dokumentation, die Release-Notes zu 2.22.0 und Teile des Servercodes, gelesen am 25. Dezember 2026. PromptQuorum hat die Software weder installiert noch getestet.",
-    "metaDescription": "TensorFlow Serving stellt SavedModels auf eigenen Servern bereit. Der gRPC-Port ist ohne SSL-Konfiguration unverschlüsselt. Einrichtung und Alternativen.",
-    "twitterDescription": "TensorFlow Serving: Modell-Serving auf eigener Hardware, dessen gRPC-Port erst nach SSL-Konfiguration verschlüsselt ist.",
+    "title": "TensorFlow Serving Review: Modellversionen bereitstellen",
+    "seoTitle": "TensorFlow Serving Review: Modellversionen bereitstellen",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) ist ein Apache-2.0-Server, der trainierte Modelle hinter gRPC- und HTTP-Endpunkten bereitstellt. Diese Rezension stützt sich auf den offiziellen Leitfaden, Repository, Dokumentation, die Release Notes 2.22.0 und Teile des Servercodes.",
+    "metaDescription": "TensorFlow Serving: mehrere Modellversionen per gRPC und REST auf eigenen Servern bereitstellen. Mit Docker, APT, Sicherheit und Alternativen.",
+    "twitterDescription": "TensorFlow Serving: mehrere Modellversionen nebeneinander, gRPC und REST, Request-Batching, auf eigener Hardware.",
     "audience": "Entwickler und Plattformteams, die trainierte TensorFlow-Modelle auf eigenen Rechnern oder Clustern bereitstellen wollen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -365,11 +455,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving betreibt trainierte TensorFlow-Modelle als Netzwerkdienst auf Hardware, die Sie selbst kontrollieren.** **Sichern Sie ihn vor einer Freigabe ab: Laut Servercode ist gRPC unverschlüsselt, solange keine SSL- oder ALTS-Einstellung vorliegt.**",
+    "leadAnswerBlock": "**TensorFlow Serving stellt mehrere Versionen eines Modells nebeneinander per gRPC und REST bereit, sodass Sie eine neue Version ausrollen, während Clients dieselbe Schnittstelle behalten.** Es läuft auf Ihrer eigenen Hardware. Sichern Sie es vor dem Öffnen ab: gRPC ist ohne SSL- oder ALTS-Einstellungen unverschlüsselt.",
     "quickAnswerTop": {
       "de": {
-        "question": "Ist TensorFlow Serving eine lokale Chat-App wie ChatGPT?",
-        "answer": "Nein. Es ist ein Modellserver für Entwickler. Die gelesenen Quellen beschreiben kein Chatfenster, kein Laden von GGUF-Dateien und keine OpenAI-kompatible API.",
+        "question": "Warum lohnt sich TensorFlow Serving?",
+        "answer": "Versioniertes Model Serving: Canary-Rollouts, A/B-Tests und Request-Batching per gRPC oder REST. Es ist ein Modellserver für Entwickler, keine Chat-App, und die gelesenen Quellen nennen keine OpenAI-kompatible API.",
         "bullets": [
           "Nimmt Modelle im SavedModel-Format entgegen.",
           "Das Projekt empfiehlt den Weg über Docker.",
@@ -396,8 +486,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "TensorFlow Serving einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Was die Quellen belegen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Vorsichtspunkte",
@@ -444,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 2.22.0 erschien am 16. Dezember 2026, der neueste gelesene Commit stammt vom 22. Dezember 2026.",
+          "Pflege: Version 2.22.0 erschien am 16. Dezember 2026, der neueste gelesene Commit stammt vom 1. Januar 2027.",
           "Betrieb: mehrere Modelle oder Versionen nebeneinander, Canary-Ausrollen und Bündeln von Anfragen.",
           "GPU: ein eigenes Docker-Image für NVIDIA-Karten.",
           "Modelle: SavedModel-Dateien aus TensorFlow, auf andere Modelltypen erweiterbar."
@@ -452,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage sind Leitfaden, Repository und Teile des Quellcodes, gelesen am 25. Dezember 2026. PromptQuorum hat keinen Server betrieben, Tempo und Latenz sind daher nicht bewertet."
+            "text": "PromptQuorum hat TensorFlow Serving nicht selbst ausprobiert. Diese Rezension stützt sich auf Dokumentation, Repository und Releases des Projekts."
           }
         ]
       },
@@ -505,6 +615,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Kostenlos und quelloffen. Die Docker-Images nutzen Port 8500 für gRPC und 8501 für REST. Für die GPU braucht es zusätzlich aktuelle NVIDIA-Treiber und die NVIDIA-Container-Werkzeuge."
       },
+      "setup": {
+        "id": "setup",
+        "title": "TensorFlow Serving einrichten",
+        "content": [
+          "**Die Reihenfolge folgt dem Docker-Leitfaden des Projekts.**"
+        ],
+        "numberedItems": [
+          "Installieren Sie Docker.",
+          "Laden Sie das Image mit `docker pull tensorflow/serving`.",
+          "Exportieren Sie Ihr Modell im SavedModel-Format in einen nummerierten Versionsordner.",
+          "Starten Sie den Server: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "Senden Sie eine Vorhersageanfrage an `http://localhost:8501/v1/models/my_model:predict`.",
+          "Bevor Sie die Ports ins Netz öffnen: SSL oder ALTS einrichten oder einen Proxy mit Zugriffskontrolle vorschalten."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**CPU:** das Standard-Docker-Image; ein Universal-APT-Paket deckt Prozessoren ohne die optimierten Befehle ab.",
+          "**GPU:** Das Image `latest-gpu` braucht NVIDIA-Treiber und die NVIDIA-Container-Werkzeuge.",
+          "**Plattform:** APT-Pakete gibt es für amd64-Linux.",
+          "**Speicher:** hängt von den geladenen Modellen ab."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "items": [
+          "**Format:** SavedModel-Exporte aus TensorFlow laufen vollständig auf Ihrem Rechner oder Cluster.",
+          "**Mehrere Modelle:** in einer Modellkonfigurationsdatei auflisten, die der Server regelmäßig neu laden kann.",
+          "**Andere Modelltypen:** über Erweiterungen möglich, die Sie schreiben oder ergänzen."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Was die Quellen belegen",
@@ -515,6 +659,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Ältere CPUs.** Ein universelles APT-Paket ist für Prozessoren ohne die optimierten Befehlssätze gedacht."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Test mit einem Modell.** Ein SavedModel in Docker bereitstellen und per `curl` über REST abfragen.",
+          "**Neue Version ausrollen.** Neue neben alter Version laden und den Verkehr schrittweise umlenken.",
+          "**Viel Last.** Mit `--enable_batching` Anfragen bündeln, besonders auf GPUs."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Offene Ports.** Ohne SSL oder ALTS ist gRPC unverschlüsselt.",
+          "**Batching erwarten.** Es ist aus, bis Sie `--enable_batching` setzen.",
+          "**Falsches Image.** Der [Docker-Leitfaden](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) warnt, dass GPU-gebundene Operationen nicht auf der CPU laufen.",
+          "**Tief verschachtelte REST-Eingaben.** Seit 2.22.0 wird JSON mit mehr als 256 Ebenen abgelehnt."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Vorsichtspunkte",
@@ -522,12 +685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Anfragen gehen an den Server, den Sie selbst betreiben; die Daten bleiben auf diesem Rechner oder Cluster, sofern Ihr Aufbau sie nicht weiterleitet.** Wer den Server erreicht, legen Sie fest.",
           "Für gRPC bietet der Server eine SSL-Konfigurationsdatei und Google ALTS. Ohne beides sollten die Ports in einem privaten Netz bleiben oder hinter einem Proxy liegen, der Verschlüsselung und Zugriff regelt."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum hat die Verarbeitung der Schalter in einer Quelldatei gelesen, den Code aber nicht geprüft und keinen Netzwerkverkehr untersucht."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -610,18 +768,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Avis sur TensorFlow Serving : gRPC non chiffré par défaut",
-    "seoTitle": "Avis sur TensorFlow Serving : gRPC non chiffré par défaut",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) est un serveur sous licence Apache-2.0 qui expose des modèles entraînés via des points d’accès gRPC et HTTP. Cette analyse s’appuie sur le guide officiel, le dépôt, sa documentation, les notes de la version 2.22.0 et une partie du code du serveur, lus le 25 décembre 2026. PromptQuorum ne l’a ni installé ni testé.",
-    "metaDescription": "TensorFlow Serving sert des SavedModels sur vos propres serveurs. Son port gRPC n’est pas chiffré sans configuration SSL. Installation et alternatives.",
-    "twitterDescription": "TensorFlow Serving : servir des modèles sur votre matériel, avec un port gRPC non chiffré tant que SSL n’est pas configuré.",
+    "title": "Avis TensorFlow Serving : versions via gRPC et REST",
+    "seoTitle": "Avis TensorFlow Serving : versions via gRPC et REST",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) est un serveur Apache-2.0 qui expose des modèles entraînés en gRPC et HTTP. Cet avis s’appuie sur le guide officiel, le dépôt, sa documentation, les notes de la version 2.22.0 et une partie du code du serveur.",
+    "metaDescription": "Avis TensorFlow Serving : servir plusieurs versions de modèles en gRPC et REST sur vos serveurs. Avec Docker, APT, sécurité et alternatives.",
+    "twitterDescription": "TensorFlow Serving : plusieurs versions côte à côte, gRPC et REST, regroupement des requêtes, sur votre matériel.",
     "audience": "Développeurs et équipes plateforme qui doivent servir des modèles TensorFlow entraînés sur leurs propres machines ou clusters.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -637,11 +795,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving fait tourner des modèles TensorFlow entraînés comme service réseau sur un matériel que vous contrôlez.** **Sécurisez-le avant de l’exposer : d’après le code du serveur, gRPC n’est pas chiffré sans réglage SSL ou ALTS.**",
+    "leadAnswerBlock": "**TensorFlow Serving sert plusieurs versions d’un modèle côte à côte en gRPC et REST : vous déployez une nouvelle version sans changer l’interface des clients.** Il tourne sur votre matériel. Sécurisez-le avant de l’exposer : gRPC n’est pas chiffré sans réglages SSL ou ALTS.",
     "quickAnswerTop": {
       "fr": {
-        "question": "TensorFlow Serving est-il une application de chat locale façon ChatGPT ?",
-        "answer": "Non. C’est un serveur de modèles destiné aux développeurs. Les sources lues ne décrivent ni fenêtre de chat, ni chargement de fichiers GGUF, ni API compatible OpenAI.",
+        "question": "Pourquoi utiliser TensorFlow Serving ?",
+        "answer": "Le service de modèles versionnés : déploiements canari, tests A/B et regroupement des requêtes en gRPC ou REST. C’est un serveur de modèles pour développeurs, pas une appli de chat, et les sources lues ne décrivent pas d’API compatible OpenAI.",
         "bullets": [
           "Accepte des modèles exportés au format SavedModel.",
           "Le projet recommande de passer par Docker.",
@@ -668,8 +826,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer et configurer TensorFlow Serving",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Ce que confirment les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et précautions",
@@ -716,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 2.22.0 est sortie le 16 décembre 2026 et le dernier commit lu date du 22 décembre 2026.",
+          "Maintenance : la version 2.22.0 est sortie le 16 décembre 2026 et le dernier commit lu date du 1er janvier 2027.",
           "Service : plusieurs modèles ou versions en parallèle, déploiements progressifs et regroupement des requêtes.",
           "GPU : une image Docker distincte pour les cartes NVIDIA.",
           "Modèles : fichiers SavedModel de TensorFlow, extensible à d’autres types."
@@ -724,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Analyse fondée sur le guide, le dépôt et une partie du code, lus le 25 décembre 2026. PromptQuorum n’a lancé aucun serveur : vitesse et latence ne sont pas évaluées."
+            "text": "PromptQuorum n’a pas essayé TensorFlow Serving en pratique. Cet avis repose sur la documentation, le dépôt et les versions publiées par le projet."
           }
         ]
       },
@@ -777,6 +955,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gratuit et open source. Les images Docker exposent le port 8500 pour gRPC et 8501 pour REST. L’usage du GPU demande aussi des pilotes NVIDIA à jour et les outils NVIDIA pour conteneurs."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer TensorFlow Serving",
+        "content": [
+          "**L’ordre suit le guide Docker du projet.**"
+        ],
+        "numberedItems": [
+          "Installez Docker.",
+          "Téléchargez l’image avec `docker pull tensorflow/serving`.",
+          "Exportez votre modèle au format SavedModel dans un dossier de version numéroté.",
+          "Démarrez le serveur : `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "Envoyez une requête de prédiction à `http://localhost:8501/v1/models/my_model:predict`.",
+          "Avant d’ouvrir les ports au réseau, configurez SSL ou ALTS, ou placez un proxy avec contrôle d’accès."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**CPU :** l’image Docker standard ; un paquet APT universel couvre les processeurs sans les instructions optimisées.",
+          "**GPU :** l’image `latest-gpu` demande les pilotes NVIDIA et les outils de conteneur NVIDIA.",
+          "**Plateforme :** les paquets APT visent Linux amd64.",
+          "**Mémoire :** selon les modèles chargés."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "items": [
+          "**Format :** les exports SavedModel de TensorFlow tournent entièrement sur votre machine ou cluster.",
+          "**Plusieurs modèles :** listez-les dans un fichier de configuration que le serveur peut recharger à intervalle.",
+          "**Autres types de modèles :** possibles via des extensions à écrire ou ajouter."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Ce que confirment les sources",
@@ -787,6 +999,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Anciens processeurs.** Un paquet APT universel existe pour les processeurs sans les instructions optimisées."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Test d’un modèle.** Servez un SavedModel dans Docker et interrogez-le avec `curl` en REST.",
+          "**Déployer une version.** Ajoutez la nouvelle à côté de l’ancienne et basculez le trafic progressivement.",
+          "**Point d’accès chargé.** Activez `--enable_batching` pour regrouper les requêtes, surtout sur GPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Ports ouverts.** Sans SSL ni ALTS, gRPC n’est pas chiffré.",
+          "**Attendre le regroupement par défaut.** Il est désactivé sans `--enable_batching`.",
+          "**Mauvaise image.** Le [guide Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) avertit que les opérations liées au GPU ne tournent pas sur CPU.",
+          "**Entrée REST très imbriquée.** Depuis la 2.22.0, un JSON de plus de 256 niveaux est refusé."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et précautions",
@@ -794,12 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Les requêtes vont au serveur que vous exploitez : les données restent sur cette machine ou ce cluster, sauf si votre installation les transmet.** À vous de décider qui peut l’atteindre.",
           "Pour gRPC, le serveur propose un fichier de configuration SSL et Google ALTS. Sans l’un ni l’autre, gardez les ports sur un réseau privé ou derrière un proxy qui gère chiffrement et accès."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum a lu le traitement des paramètres dans un fichier source, sans auditer le code ni inspecter le trafic."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -882,18 +1108,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Análisis de TensorFlow Serving: gRPC sin cifrar de serie",
-    "seoTitle": "Análisis de TensorFlow Serving: gRPC sin cifrar de serie",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) es un servidor con licencia Apache-2.0 que expone modelos entrenados mediante puntos de acceso gRPC y HTTP. Este análisis se basa en la guía oficial, el repositorio, su documentación, las notas de la versión 2.22.0 y parte del código del servidor, leídos el 25 de diciembre de 2026. PromptQuorum no lo ha instalado ni probado.",
-    "metaDescription": "TensorFlow Serving sirve SavedModels en tus propios servidores. Su puerto gRPC va sin cifrar si no configuras SSL. Instalación, límites y alternativas.",
-    "twitterDescription": "TensorFlow Serving: sirve modelos en tu propio hardware, con un puerto gRPC sin cifrar hasta que configures SSL.",
+    "title": "Análisis de TensorFlow Serving: versiones por gRPC y REST",
+    "seoTitle": "Análisis de TensorFlow Serving: versiones por gRPC y REST",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) es un servidor Apache-2.0 que expone modelos entrenados mediante gRPC y HTTP. Este análisis se basa en la guía oficial, el repositorio, su documentación, las notas de la versión 2.22.0 y parte del código del servidor.",
+    "metaDescription": "Análisis de TensorFlow Serving: sirve varias versiones de modelos por gRPC y REST en tus servidores. Con Docker, APT, seguridad y alternativas.",
+    "twitterDescription": "TensorFlow Serving: varias versiones de modelo a la vez, gRPC y REST, agrupación de peticiones, en tu hardware.",
     "audience": "Desarrolladores y equipos de plataforma que necesitan servir modelos TensorFlow entrenados en sus propios equipos o clústeres.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -909,11 +1135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving ejecuta modelos TensorFlow entrenados como servicio de red en hardware que tú controlas.** **Protégelo antes de exponerlo: según el código del servidor, gRPC va sin cifrar si no indicas ajustes de SSL o ALTS.**",
+    "leadAnswerBlock": "**TensorFlow Serving sirve varias versiones de un modelo a la vez por gRPC y REST, así que puedes desplegar una nueva mientras los clientes usan la misma interfaz.** Funciona en tu propio hardware. Protégelo antes de exponerlo: gRPC va sin cifrar salvo que configures SSL o ALTS.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Es TensorFlow Serving una app de chat local como ChatGPT?",
-        "answer": "No. Es un servidor de modelos para desarrolladores. Las fuentes leídas no describen ventana de chat, carga de archivos GGUF ni API compatible con OpenAI.",
+        "question": "¿Por qué merece la pena usar TensorFlow Serving?",
+        "answer": "Por el servicio de modelos con versiones: despliegues canario, pruebas A/B y agrupación de peticiones por gRPC o REST. Es un servidor de modelos para desarrolladores, no una app de chat, y las fuentes leídas no describen una API compatible con OpenAI.",
         "bullets": [
           "Admite modelos exportados en formato SavedModel.",
           "El proyecto recomienda usar Docker.",
@@ -940,8 +1166,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo configurar TensorFlow Serving",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Soporte de modelos locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Lo que confirman las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y precauciones",
@@ -988,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 2.22.0 salió el 16 de diciembre de 2026 y el último commit leído es del 22 de diciembre de 2026.",
+          "Mantenimiento: la versión 2.22.0 salió el 16 de diciembre de 2026 y el último commit leído es del 1 de enero de 2027.",
           "Servicio: varios modelos o versiones a la vez, despliegues graduales y agrupación de peticiones.",
           "GPU: una imagen Docker aparte para tarjetas NVIDIA.",
           "Modelos: archivos SavedModel de TensorFlow, ampliable a otros tipos."
@@ -996,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Basado en la guía, el repositorio y parte del código, leídos el 25 de diciembre de 2026. PromptQuorum no ejecutó ningún servidor, así que no evalúa velocidad ni latencia."
+            "text": "PromptQuorum no ha probado TensorFlow Serving de forma práctica. Esta reseña se basa en la documentación, el repositorio y las versiones publicadas del proyecto."
           }
         ]
       },
@@ -1049,6 +1295,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gratuito y de código abierto. Las imágenes Docker exponen el puerto 8500 para gRPC y el 8501 para REST. Para usar GPU hacen falta además controladores NVIDIA actuales y las herramientas de contenedores de NVIDIA."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar TensorFlow Serving",
+        "content": [
+          "**El orden sigue la guía Docker del proyecto.**"
+        ],
+        "numberedItems": [
+          "Instala Docker.",
+          "Descarga la imagen con `docker pull tensorflow/serving`.",
+          "Exporta tu modelo en formato SavedModel a una carpeta de versión numerada.",
+          "Arranca el servidor: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "Envía una petición de predicción a `http://localhost:8501/v1/models/my_model:predict`.",
+          "Antes de abrir los puertos a la red, configura SSL o ALTS o pon delante un proxy con control de acceso."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**CPU:** la imagen Docker estándar; un paquete APT universal cubre procesadores sin las instrucciones optimizadas.",
+          "**GPU:** la imagen `latest-gpu` necesita drivers NVIDIA y las herramientas de contenedores de NVIDIA.",
+          "**Plataforma:** los paquetes APT son para Linux amd64.",
+          "**Memoria:** depende de los modelos cargados."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Soporte de modelos locales",
+        "items": [
+          "**Formato:** las exportaciones SavedModel de TensorFlow se ejecutan por completo en tu equipo o clúster.",
+          "**Varios modelos:** enuméralos en un archivo de configuración que el servidor puede recargar cada cierto tiempo.",
+          "**Otros tipos de modelo:** posibles con extensiones que escribas o añadas."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Lo que confirman las fuentes",
@@ -1059,6 +1339,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**CPU antiguas.** Hay un paquete APT universal para procesadores sin las instrucciones optimizadas."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Prueba con un modelo.** Sirve un SavedModel en Docker y consúltalo con `curl` por REST.",
+          "**Nueva versión.** Añádela junto a la anterior y mueve el tráfico poco a poco.",
+          "**Mucha carga.** Activa `--enable_batching` para agrupar peticiones, sobre todo en GPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Puertos abiertos.** Sin SSL ni ALTS, gRPC va sin cifrar.",
+          "**Esperar agrupación por defecto.** Está desactivada sin `--enable_batching`.",
+          "**Imagen equivocada.** La [guía Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) avisa de que las operaciones ligadas a GPU no se ejecutan en CPU.",
+          "**JSON muy anidado.** Desde la 2.22.0 se rechazan entradas REST con más de 256 niveles."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y precauciones",
@@ -1066,12 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Las peticiones van al servidor que tú gestionas, así que los datos se quedan en ese equipo o clúster salvo que tu montaje los reenvíe.** Tú decides quién puede llegar a él.",
           "Para gRPC el servidor ofrece un archivo de configuración SSL y Google ALTS. Sin ninguno de los dos, deja los puertos en una red privada o detrás de un proxy que gestione cifrado y acceso."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum leyó el tratamiento de las opciones en un archivo fuente; no auditó el código ni inspeccionó el tráfico."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -1154,18 +1448,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Análise do TensorFlow Serving: gRPC sem criptografia",
-    "seoTitle": "Análise do TensorFlow Serving: gRPC sem criptografia",
-    "intro": "O [TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) é um servidor sob a licença Apache-2.0 que disponibiliza modelos treinados em endpoints gRPC e HTTP. Esta análise se baseia no guia oficial, no repositório, na documentação, nas notas da versão 2.22.0 e em parte do código do servidor, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou nem testou o software.",
-    "metaDescription": "O TensorFlow Serving serve SavedModels nos seus próprios servidores. A porta gRPC fica sem criptografia se você não configurar SSL. Veja alternativas.",
-    "twitterDescription": "TensorFlow Serving: sirva modelos no seu próprio hardware, com a porta gRPC sem criptografia até você configurar SSL.",
+    "title": "Análise do TensorFlow Serving: versões via gRPC e REST",
+    "seoTitle": "Análise do TensorFlow Serving: versões via gRPC e REST",
+    "intro": "O [TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) é um servidor Apache-2.0 que expõe modelos treinados por gRPC e HTTP. Esta análise se baseia no guia oficial, no repositório, na documentação, nas notas da versão 2.22.0 e em parte do código do servidor.",
+    "metaDescription": "Análise do TensorFlow Serving: sirva várias versões de modelos via gRPC e REST nos seus servidores. Com Docker, APT, segurança e alternativas.",
+    "twitterDescription": "TensorFlow Serving: várias versões de modelo lado a lado, gRPC e REST, agrupamento de requisições, no seu hardware.",
     "audience": "Desenvolvedores e equipes de plataforma que precisam servir modelos TensorFlow treinados nas próprias máquinas ou clusters.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1181,11 +1475,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**O TensorFlow Serving executa modelos TensorFlow treinados como serviço de rede em hardware que você controla.** **Proteja-o antes de expor: segundo o código do servidor, o gRPC fica sem criptografia se não houver ajustes de SSL ou ALTS.**",
+    "leadAnswerBlock": "**O TensorFlow Serving serve várias versões de um modelo lado a lado via gRPC e REST, então você publica uma nova versão enquanto os clientes mantêm a mesma interface.** Ele roda no seu hardware. Proteja antes de expor: o gRPC fica sem criptografia se você não configurar SSL ou ALTS.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O TensorFlow Serving é um app de chat local como o ChatGPT?",
-        "answer": "Não. É um servidor de modelos para desenvolvedores. As fontes lidas não descrevem janela de chat, carregamento de arquivos GGUF nem API compatível com a OpenAI.",
+        "question": "Por que vale a pena usar o TensorFlow Serving?",
+        "answer": "Pelo serviço de modelos versionados: lançamentos canário, testes A/B e agrupamento de requisições via gRPC ou REST. É um servidor de modelos para desenvolvedores, não um app de chat, e as fontes lidas não descrevem API compatível com OpenAI.",
         "bullets": [
           "Aceita modelos exportados no formato SavedModel.",
           "O projeto recomenda usar o Docker.",
@@ -1212,8 +1506,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o TensorFlow Serving",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "O que as fontes confirmam",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e cuidados",
@@ -1260,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 2.22.0 saiu em 16 de dezembro de 2026 e o último commit lido é de 22 de dezembro de 2026.",
+          "Manutenção: a versão 2.22.0 saiu em 16 de dezembro de 2026 e o último commit lido é de 1º de janeiro de 2027.",
           "Serviço: vários modelos ou versões ao mesmo tempo, liberação gradual e agrupamento de requisições.",
           "GPU: uma imagem Docker separada para placas NVIDIA.",
           "Modelos: arquivos SavedModel do TensorFlow, com extensão para outros tipos."
@@ -1268,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Baseado no guia, no repositório e em parte do código, lidos em 25 de dezembro de 2026. A PromptQuorum não rodou nenhum servidor, então velocidade e latência não foram avaliadas."
+            "text": "A PromptQuorum não testou o TensorFlow Serving na prática. Esta análise se baseia na documentação, no repositório e nas versões publicadas pelo projeto."
           }
         ]
       },
@@ -1321,6 +1635,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gratuito e de código aberto. As imagens Docker expõem a porta 8500 para gRPC e a 8501 para REST. Para usar a GPU também são necessários drivers NVIDIA atuais e as ferramentas de contêiner da NVIDIA."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o TensorFlow Serving",
+        "content": [
+          "**A ordem segue o guia Docker do projeto.**"
+        ],
+        "numberedItems": [
+          "Instale o Docker.",
+          "Baixe a imagem com `docker pull tensorflow/serving`.",
+          "Exporte seu modelo no formato SavedModel para uma pasta de versão numerada.",
+          "Inicie o servidor: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "Envie uma requisição de previsão para `http://localhost:8501/v1/models/my_model:predict`.",
+          "Antes de abrir as portas para a rede, configure SSL ou ALTS ou coloque um proxy com controle de acesso na frente."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**CPU:** a imagem Docker padrão; um pacote APT universal cobre processadores sem as instruções otimizadas.",
+          "**GPU:** a imagem `latest-gpu` exige drivers NVIDIA e as ferramentas de contêiner da NVIDIA.",
+          "**Plataforma:** os pacotes APT são para Linux amd64.",
+          "**Memória:** depende dos modelos carregados."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "items": [
+          "**Formato:** exportações SavedModel do TensorFlow rodam inteiramente na sua máquina ou cluster.",
+          "**Vários modelos:** liste-os em um arquivo de configuração que o servidor pode recarregar em intervalos.",
+          "**Outros tipos de modelo:** possíveis com extensões que você escreve ou adiciona."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "O que as fontes confirmam",
@@ -1331,6 +1679,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**CPUs antigas.** Há um pacote APT universal para processadores sem as instruções otimizadas."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Teste com um modelo.** Sirva um SavedModel no Docker e consulte com `curl` via REST.",
+          "**Nova versão.** Adicione ao lado da antiga e mude o tráfego aos poucos.",
+          "**Muita carga.** Use `--enable_batching` para agrupar requisições, sobretudo em GPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Portas abertas.** Sem SSL ou ALTS, o gRPC não é criptografado.",
+          "**Esperar agrupamento por padrão.** Fica desligado sem `--enable_batching`.",
+          "**Imagem errada.** O [guia Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) avisa que operações presas à GPU não rodam na CPU.",
+          "**JSON muito aninhado.** Desde a 2.22.0, entradas REST com mais de 256 níveis são rejeitadas."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e cuidados",
@@ -1338,12 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**As requisições vão para o servidor que você opera, então os dados ficam nessa máquina ou cluster, a menos que sua montagem os repasse.** Quem alcança o servidor é decisão sua.",
           "Para gRPC, o servidor oferece um arquivo de configuração SSL e o Google ALTS. Sem nenhum dos dois, mantenha as portas em uma rede privada ou atrás de um proxy que cuide de criptografia e acesso."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "A PromptQuorum leu o tratamento das opções em um arquivo-fonte; não auditou o código nem inspecionou o tráfego."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -1426,18 +1788,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "TensorFlow Servingレビュー：gRPCは標準で非暗号化",
-    "seoTitle": "TensorFlow Servingレビュー：gRPCは標準で非暗号化",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving)は、学習済みモデルをgRPCとHTTPのエンドポイントで提供するApache-2.0のサーバーです。本レビューは2026年12月25日に読んだ公式ガイド、リポジトリ、ドキュメント、2.22.0のリリースノート、サーバーのソースの一部に基づきます。PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "TensorFlow Servingは自分のサーバーでSavedModelを配信します。SSLを設定しないとgRPCは暗号化されません。導入方法、制限、代替ツールを解説。",
-    "twitterDescription": "TensorFlow Serving：自前の機器でモデルを配信。gRPCポートはSSLを設定するまで暗号化されません。",
+    "title": "TensorFlow Servingレビュー：版管理配信",
+    "seoTitle": "TensorFlow Servingレビュー：版管理配信",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving)は学習済みモデルをgRPCとHTTPのエンドポイントで公開するApache-2.0のサーバーです。本レビューは公式ガイド、リポジトリ、ドキュメント、2.22.0のリリースノート、サーバーのソースの一部に基づきます。",
+    "metaDescription": "TensorFlow Servingレビュー：複数のモデル版を自分のサーバーでgRPCとRESTから配信。DockerとAPTの導入手順、セキュリティ、代替ツール。",
+    "twitterDescription": "TensorFlow Serving：複数のモデル版を並行配信。gRPCとREST、バッチ処理、自分のハードウェアで。",
     "audience": "学習済みのTensorFlowモデルを自社のマシンやクラスターで配信したい開発者とプラットフォーム担当者。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1453,11 +1815,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Servingは、学習済みのTensorFlowモデルを自分で管理する機器上のネットワークサービスとして動かします。** **公開する前に保護してください。サーバーのソースでは、SSLかALTSを設定しない限りgRPCは暗号化されません。**",
+    "leadAnswerBlock": "**TensorFlow Servingはモデルの複数版をgRPCとRESTで並行配信でき、クライアントの接続方法を変えずに新しい版へ切り替えられます。** 自分のハードウェアで動きます。公開前に保護してください。SSLかALTSを設定しないとgRPCは暗号化されません。",
     "quickAnswerTop": {
       "ja": {
-        "question": "TensorFlow ServingはChatGPTのようなローカルチャットアプリですか？",
-        "answer": "いいえ。開発者向けのモデルサーバーです。読んだ資料には、チャット画面、GGUFの読み込み、OpenAI互換APIの記載はありません。",
+        "question": "TensorFlow Servingを使う理由は？",
+        "answer": "版管理されたモデル配信です。カナリアリリース、A/Bテスト、リクエストのバッチ処理をgRPCかRESTで行えます。開発者向けのモデルサーバーでチャットアプリではなく、参照した資料にOpenAI互換APIの記載はありません。",
         "bullets": [
           "SavedModel形式で書き出したモデルを扱います。",
           "プロジェクトはDockerでの利用を推奨しています。",
@@ -1484,8 +1846,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "TensorFlow Servingのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源で確認できること",
         "anchor": "key-features"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れと注意点",
@@ -1532,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：2.22.0は2026年12月16日に公開され、確認した最新コミットは2026年12月22日付です。",
+          "メンテナンス：2.22.0は2026年12月16日に公開され、確認した最新コミットは2027年1月1日付です。",
           "配信：複数のモデルやバージョンの同時提供、段階的な公開、リクエストのまとめ処理。",
           "GPU：NVIDIA向けの専用Dockerイメージがあります。",
           "モデル：TensorFlowのSavedModel。他の形式にも拡張できます。"
@@ -1540,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "2026年12月25日に読んだガイド、リポジトリ、ソースの一部に基づきます。サーバーは動かしていないため、速度や遅延は評価していません。"
+            "text": "PromptQuorumはTensorFlow Servingを実機で検証していません。本レビューは公式ドキュメント、リポジトリ、リリース情報に基づいています。"
           }
         ]
       },
@@ -1593,6 +1975,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "無料のオープンソースです。DockerイメージはgRPCに8500番、RESTに8501番ポートを使います。GPU利用には最新のNVIDIAドライバーとNVIDIAのコンテナ用ツールも必要です。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "TensorFlow Servingのセットアップ手順",
+        "content": [
+          "**手順はプロジェクトのDockerガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "Dockerをインストールします。",
+          "`docker pull tensorflow/serving`でイメージを取得します。",
+          "学習済みモデルをSavedModel形式で番号付きの版フォルダーに書き出します。",
+          "サーバーを起動します：`docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`。",
+          "`http://localhost:8501/v1/models/my_model:predict`に推論リクエストを送ります。",
+          "ネットワークに公開する前にSSLかALTSを設定するか、アクセス制御付きのプロキシを置きます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**CPU：** 標準のDockerイメージ。最適化命令のないCPU向けにはuniversal版APTパッケージがあります。",
+          "**GPU：** `latest-gpu`イメージにはNVIDIAドライバーとコンテナ用ツールが必要です。",
+          "**対応環境：** APTパッケージはamd64のLinux向けです。",
+          "**メモリ：** 読み込むモデル次第です。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "items": [
+          "**形式：** TensorFlowのSavedModelは自分のマシンやクラスタ内で完結して動きます。",
+          "**複数モデル：** モデル設定ファイルに列挙でき、一定間隔で再読み込みできます。",
+          "**他の形式：** 拡張を自作または追加すれば対応できます。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できること",
@@ -1603,6 +2019,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**古いCPU。** 最適化命令を持たないプロセッサー向けの汎用APTパッケージがあります。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**単体の動作確認。** DockerでSavedModelを配信し、`curl`でREST問い合わせをします。",
+          "**新版の投入。** 旧版と並べて読み込み、徐々に切り替えます。",
+          "**負荷が高い場合。** `--enable_batching`でまとめて処理します（特にGPU）。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**ポートを開けたまま。** SSLやALTSがないとgRPCは非暗号化です。",
+          "**バッチが標準で有効と思う。** `--enable_batching`を付けるまで無効です。",
+          "**イメージの選び間違い。** [Dockerガイド](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md)はGPU向け演算がCPUで動かないと注意しています。",
+          "**深い入れ子のREST入力。** 2.22.0以降、256階層を超えるJSONは拒否されます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れと注意点",
@@ -1610,12 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**リクエストは自分が運用するサーバーに届くため、構成側で転送しない限り、データはそのマシンやクラスター内にとどまります。** 誰がアクセスできるかは自分で決めます。",
           "gRPCにはSSL設定ファイルとGoogle ALTSが使えます。どちらも使わない場合は、ポートを社内ネットワークに限るか、暗号化とアクセス制御を行うプロキシの背後に置いてください。"
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorumは1つのソースファイルで指定項目の扱いを読んだだけで、コード監査も通信の確認もしていません。"
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -1698,18 +2128,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "TensorFlow Serving 评测：gRPC 默认未加密",
-    "seoTitle": "TensorFlow Serving 评测：gRPC 默认未加密",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) 是采用 Apache-2.0 许可证的服务器，通过 gRPC 和 HTTP 接口提供已训练模型。本文依据 2026 年 12 月 25 日阅读的官方指南、代码仓库、文档、2.22.0 发布说明和部分服务器源码。PromptQuorum 未安装也未测试。",
-    "metaDescription": "TensorFlow Serving 在你自己的服务器上提供 SavedModel 推理服务。如不配置 SSL，gRPC 端口不加密。本文介绍安装方式、使用限制、安全注意事项和替代工具。",
-    "twitterDescription": "TensorFlow Serving：在自有硬件上部署模型，配置 SSL 之前 gRPC 端口不加密。",
+    "title": "TensorFlow Serving 评测：模型版本服务",
+    "seoTitle": "TensorFlow Serving 评测：模型版本服务",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) 是一款 Apache-2.0 服务器，通过 gRPC 和 HTTP 接口提供训练好的模型。本文依据官方指南、代码仓库、文档、2.22.0 版本说明和部分服务端源码。",
+    "metaDescription": "TensorFlow Serving 评测：在自有服务器上经 gRPC 和 REST 提供多版本模型服务。含 Docker 与 APT 部署、安全设置与替代方案。",
+    "twitterDescription": "TensorFlow Serving：多版本模型并行服务，支持 gRPC、REST 和请求批处理，运行在自有硬件上。",
     "audience": "需要在自有机器或集群上提供 TensorFlow 模型服务的开发者和平台团队。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -1725,11 +2155,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving 把训练好的 TensorFlow 模型作为网络服务运行在你掌控的硬件上。** **对外开放前请先做好防护：源码显示，未提供 SSL 或 ALTS 设置时 gRPC 不加密。**",
+    "leadAnswerBlock": "**TensorFlow Serving 可经 gRPC 和 REST 同时提供同一模型的多个版本，上线新版本时客户端接口保持不变。** 它运行在你自己的硬件上。对外开放前务必加固：未配置 SSL 或 ALTS 时，gRPC 不加密。",
     "quickAnswerTop": {
       "zh": {
-        "question": "TensorFlow Serving 是类似 ChatGPT 的本地聊天应用吗？",
-        "answer": "不是。它是面向开发者的模型服务器。所读资料没有提到聊天窗口、GGUF 加载或 OpenAI 兼容接口。",
+        "question": "TensorFlow Serving 为什么值得用？",
+        "answer": "胜在带版本管理的模型服务：灰度发布、A/B 测试和请求批处理，支持 gRPC 或 REST。它是面向开发者的模型服务器而非聊天应用，所查资料未提到兼容 OpenAI 的 API。",
         "bullets": [
           "接收以 SavedModel 格式导出的模型。",
           "项目推荐使用 Docker 部署。",
@@ -1756,8 +2186,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "TensorFlow Serving 设置步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "来源可确认的内容",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与注意事项",
@@ -1804,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：2.22.0 版本于 2026 年 12 月 16 日发布，所读最新提交日期为 2026 年 12 月 22 日。",
+          "维护情况：2.22.0 版本于 2026 年 12 月 16 日发布，所读最新提交日期为 2027 年 1 月 1 日。",
           "服务能力：多个模型或版本并行、灰度发布、请求批处理。",
           "GPU：为 NVIDIA 显卡提供单独的 Docker 镜像。",
           "模型：TensorFlow 的 SavedModel，可扩展到其他类型。"
@@ -1812,7 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "依据 2026 年 12 月 25 日阅读的指南、仓库和部分源码。PromptQuorum 未运行任何服务器，因此不评价速度和延迟。"
+            "text": "PromptQuorum 未对 TensorFlow Serving 进行实机测试。本文依据该项目的官方文档、代码仓库和版本发布信息。"
           }
         ]
       },
@@ -1865,6 +2315,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "免费开源。Docker 镜像用 8500 端口提供 gRPC，8501 端口提供 REST。使用 GPU 还需要较新的 NVIDIA 驱动和 NVIDIA 容器工具。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "TensorFlow Serving 设置步骤",
+        "content": [
+          "**步骤依据项目的 Docker 指南。**"
+        ],
+        "numberedItems": [
+          "安装 Docker。",
+          "用 `docker pull tensorflow/serving` 拉取镜像。",
+          "把训练好的模型以 SavedModel 格式导出到带编号的版本文件夹。",
+          "启动服务器：`docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`。",
+          "向 `http://localhost:8501/v1/models/my_model:predict` 发送预测请求。",
+          "向网络开放端口前，配置 SSL 或 ALTS，或在前面放带访问控制的代理。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**CPU：**标准 Docker 镜像；universal APT 包支持缺少优化指令的处理器。",
+          "**GPU：**`latest-gpu` 镜像需要 NVIDIA 驱动和 NVIDIA 容器工具。",
+          "**平台：**APT 包面向 amd64 Linux。",
+          "**内存：**取决于加载的模型。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "items": [
+          "**格式：**TensorFlow 导出的 SavedModel 完全在本机或自有集群运行。",
+          "**多个模型：**写入模型配置文件，服务器可按间隔重新加载。",
+          "**其他模型类型：**可通过自行编写或添加扩展实现。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源可确认的内容",
@@ -1875,6 +2359,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**老款 CPU。** 针对缺少优化指令集的处理器提供通用 APT 包。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**单模型测试。**在 Docker 中提供一个 SavedModel，用 `curl` 走 REST 查询。",
+          "**上线新版本。**与旧版本并存，逐步切换流量。",
+          "**高负载。**加 `--enable_batching` 合并请求，GPU 上尤其有用。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**端口裸露。**没有 SSL 或 ALTS 时 gRPC 不加密。",
+          "**以为默认批处理。**需传入 `--enable_batching` 才启用。",
+          "**镜像选错。**[Docker 指南](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md)提醒，绑定 GPU 的运算无法在 CPU 上执行。",
+          "**REST 输入嵌套过深。**2.22.0 起拒绝超过 256 层的 JSON。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与注意事项",
@@ -1882,12 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**请求发送到你自己运行的服务器，除非你的架构另行转发，数据留在该机器或集群内。** 谁能访问服务器由你决定。",
           "gRPC 支持 SSL 配置文件和 Google ALTS。两者都不用时，请把端口限制在内网，或放在负责加密和访问控制的代理之后。"
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum 只阅读了一个源文件中的参数处理逻辑，未做代码审计，也未检查网络流量。"
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -1970,18 +2468,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "مراجعة TensorFlow Serving: منفذ gRPC بلا تشفير افتراضياً",
-    "seoTitle": "مراجعة TensorFlow Serving: منفذ gRPC بلا تشفير افتراضياً",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) خادم برخصة Apache-2.0 يقدّم النماذج المدرَّبة عبر واجهات gRPC وHTTP. تستند هذه المراجعة إلى الدليل الرسمي والمستودع ووثائقه وملاحظات الإصدار 2.22.0 وجزء من شيفرة الخادم، وقد قُرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum البرنامج ولم تختبره.",
-    "metaDescription": "يقدّم TensorFlow Serving نماذج SavedModel على خوادمك، ويبقى منفذ gRPC بلا تشفير ما لم تضبط SSL. التثبيت والقيود والبدائل.",
-    "twitterDescription": "TensorFlow Serving: قدّم النماذج على عتادك، مع منفذ gRPC غير مشفَّر إلى أن تضبط SSL.",
+    "title": "مراجعة TensorFlow Serving: إصدارات النماذج",
+    "seoTitle": "مراجعة TensorFlow Serving: إصدارات النماذج",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving) خادم برخصة Apache-2.0 يقدّم النماذج المدرَّبة عبر واجهات gRPC وHTTP. تستند هذه المراجعة إلى الدليل الرسمي والمستودع ووثائقه وملاحظات الإصدار 2.22.0 وجزء من شيفرة الخادم.",
+    "metaDescription": "مراجعة TensorFlow Serving: قدّم عدة إصدارات من النماذج عبر gRPC وREST على خوادمك، مع إعداد Docker وAPT والأمان والبدائل.",
+    "twitterDescription": "TensorFlow Serving: عدة إصدارات من النموذج جنباً إلى جنب، وgRPC وREST وتجميع الطلبات، على عتادك.",
     "audience": "المطورون وفرق المنصات الذين يحتاجون إلى تقديم نماذج TensorFlow مدرَّبة على أجهزتهم أو عناقيدهم.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -1997,11 +2495,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**يشغّل TensorFlow Serving نماذج TensorFlow المدرَّبة خدمةً شبكية على عتاد تتحكم فيه.** **أمّنه قبل إتاحته: تُظهر شيفرة الخادم أن gRPC غير مشفَّر ما لم تُحدَّد إعدادات SSL أو ALTS.**",
+    "leadAnswerBlock": "**يقدّم TensorFlow Serving عدة إصدارات من النموذج جنباً إلى جنب عبر gRPC وREST، فتطرح إصداراً جديداً مع بقاء واجهة العملاء نفسها.** ويعمل على عتادك. أمّنه قبل إتاحته: فـ gRPC غير مشفّر ما لم تضبط SSL أو ALTS.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل TensorFlow Serving تطبيق دردشة محلي مثل ChatGPT؟",
-        "answer": "لا، بل هو خادم نماذج للمطورين. لا تذكر المصادر التي قرأناها نافذة دردشة ولا تحميل ملفات GGUF ولا واجهة متوافقة مع OpenAI.",
+        "question": "لماذا يستحق TensorFlow Serving الاستخدام؟",
+        "answer": "لأنه يقدّم النماذج بإصدارات: طرح تدريجي واختبارات A/B وتجميع الطلبات عبر gRPC أو REST. وهو خادم نماذج للمطورين لا تطبيق دردشة، ولا تذكر المصادر التي قرأناها واجهة متوافقة مع OpenAI.",
         "bullets": [
           "يستقبل النماذج المصدَّرة بصيغة SavedModel.",
           "يوصي المشروع باستخدام Docker.",
@@ -2028,8 +2526,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "خطوات إعداد TensorFlow Serving",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "ما تؤكده المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات ونقاط الحذر",
@@ -2076,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 2.22.0 في 16 ديسمبر 2026، وتاريخ أحدث التزام قرأناه 22 ديسمبر 2026.",
+          "الصيانة: صدر الإصدار 2.22.0 في 16 ديسمبر 2026، وتاريخ أحدث التزام قرأناه 1 يناير 2027.",
           "الخدمة: عدة نماذج أو إصدارات معاً، وطرح تدريجي، وتجميع الطلبات.",
           "GPU: صورة Docker منفصلة لبطاقات NVIDIA.",
           "النماذج: ملفات SavedModel من TensorFlow، ويمكن توسيعه لأنواع أخرى."
@@ -2084,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "استناداً إلى الدليل والمستودع وجزء من الشيفرة المقروءة في 25 ديسمبر 2026. لم تشغّل PromptQuorum أي خادم، لذا لا تقيّم السرعة أو زمن الاستجابة."
+            "text": "لم تختبر PromptQuorum TensorFlow Serving عملياً. تستند هذه المراجعة إلى وثائق المشروع ومستودعه وإصداراته."
           }
         ]
       },
@@ -2137,6 +2655,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "مجاني ومفتوح المصدر. تفتح صور Docker المنفذ 8500 لـ gRPC والمنفذ 8501 لـ REST. ويحتاج استخدام GPU أيضاً إلى تعريفات NVIDIA حديثة وأدوات الحاويات من NVIDIA."
       },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد TensorFlow Serving",
+        "content": [
+          "**يتبع الترتيب دليل Docker الخاص بالمشروع.**"
+        ],
+        "numberedItems": [
+          "ثبّت Docker.",
+          "نزّل الصورة بالأمر `docker pull tensorflow/serving`.",
+          "صدّر نموذجك بصيغة SavedModel إلى مجلد إصدار مرقّم.",
+          "شغّل الخادم: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "أرسل طلب تنبؤ إلى `http://localhost:8501/v1/models/my_model:predict`.",
+          "قبل فتح المنافذ على الشبكة اضبط SSL أو ALTS، أو ضع أمامه وسيطاً يتحكم في الوصول."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**المعالج:** صورة Docker القياسية؛ وتغطي حزمة APT العامة المعالجات التي تفتقر إلى التعليمات المحسّنة.",
+          "**GPU:** تحتاج صورة `latest-gpu` تعريفات NVIDIA وأدوات حاويات NVIDIA.",
+          "**المنصة:** حزم APT مبنية لنظام Linux بمعمارية amd64.",
+          "**الذاكرة:** تتوقف على النماذج المحمّلة."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "items": [
+          "**الصيغة:** تعمل صادرات SavedModel من TensorFlow بالكامل على جهازك أو عنقودك.",
+          "**عدة نماذج:** اذكرها في ملف إعداد النماذج، ويمكن للخادم إعادة تحميله دورياً.",
+          "**أنواع أخرى:** ممكنة عبر إضافات تكتبها أو تضيفها."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "ما تؤكده المصادر",
@@ -2147,6 +2699,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**المعالجات القديمة.** تتوفر حزمة APT عامة للمعالجات التي تفتقر إلى التعليمات المحسّنة."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**اختبار نموذج واحد.** قدّم SavedModel في Docker واستعلم عنه بـ `curl` عبر REST.",
+          "**طرح إصدار جديد.** أضفه بجانب القديم وانقل الحركة تدريجياً.",
+          "**ضغط مرتفع.** استخدم `--enable_batching` لتجميع الطلبات، خصوصاً على GPU."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**منافذ مكشوفة.** دون SSL أو ALTS يبقى gRPC غير مشفّر.",
+          "**توقّع التجميع افتراضياً.** يبقى متوقفاً حتى تمرّر `--enable_batching`.",
+          "**صورة غير مناسبة.** يحذّر [دليل Docker](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md) من أن العمليات المرتبطة بـ GPU لا تعمل على المعالج.",
+          "**مدخلات REST متداخلة بعمق.** منذ 2.22.0 يُرفض JSON الذي يتجاوز 256 مستوى."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات ونقاط الحذر",
@@ -2154,12 +2725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**تذهب الطلبات إلى الخادم الذي تديره أنت، فتبقى البيانات على ذلك الجهاز أو العنقود ما لم تُعِد بنيتك توجيهها.** وأنت من يقرر من يصل إليه.",
           "يوفر الخادم لـ gRPC ملف إعدادات SSL وآلية Google ALTS. وإن لم تستخدم أياً منهما فأبقِ المنافذ داخل شبكة خاصة أو خلف وكيل يتولى التشفير والوصول."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "قرأت PromptQuorum معالجة الخيارات في ملف مصدري واحد، ولم تدقق الشيفرة ولم تفحص حركة الشبكة."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -2242,18 +2808,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "TensorFlow Serving 리뷰: 기본 gRPC는 비암호화",
-    "seoTitle": "TensorFlow Serving 리뷰: 기본 gRPC는 비암호화",
-    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving)은 학습된 모델을 gRPC와 HTTP 엔드포인트로 제공하는 Apache-2.0 서버입니다. 이 리뷰는 2026년 12월 25일에 읽은 공식 가이드, 저장소, 문서, 2.22.0 릴리스 노트, 서버 소스 일부를 근거로 합니다. PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "TensorFlow Serving은 내 서버에서 SavedModel을 제공합니다. SSL을 설정하지 않으면 gRPC 포트가 암호화되지 않습니다. 설치 방법과 대안.",
-    "twitterDescription": "TensorFlow Serving: 내 하드웨어에서 모델을 제공합니다. SSL을 설정하기 전까지 gRPC 포트는 암호화되지 않습니다.",
+    "title": "TensorFlow Serving 리뷰: 모델 버전 서빙",
+    "seoTitle": "TensorFlow Serving 리뷰: 모델 버전 서빙",
+    "intro": "[TensorFlow Serving](https://www.tensorflow.org/tfx/guide/serving)은 학습된 모델을 gRPC와 HTTP 엔드포인트로 제공하는 Apache-2.0 서버입니다. 이 리뷰는 공식 가이드, 저장소와 문서, 2.22.0 릴리스 노트, 서버 소스 일부를 바탕으로 합니다.",
+    "metaDescription": "TensorFlow Serving 리뷰: 내 서버에서 여러 모델 버전을 gRPC와 REST로 서빙. Docker·APT 설치, 보안 설정과 대안.",
+    "twitterDescription": "TensorFlow Serving: 여러 모델 버전 동시 서빙, gRPC와 REST, 요청 배칭을 내 하드웨어에서.",
     "audience": "학습된 TensorFlow 모델을 자체 장비나 클러스터에서 제공해야 하는 개발자와 플랫폼 팀.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2269,11 +2835,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA GPU"
     ],
-    "leadAnswerBlock": "**TensorFlow Serving은 학습된 TensorFlow 모델을 직접 관리하는 하드웨어에서 네트워크 서비스로 실행합니다.** **외부에 열기 전에 보호해야 합니다. 서버 소스상 SSL이나 ALTS를 설정하지 않으면 gRPC는 암호화되지 않습니다.**",
+    "leadAnswerBlock": "**TensorFlow Serving은 한 모델의 여러 버전을 gRPC와 REST로 동시에 서빙할 수 있어, 클라이언트 인터페이스는 그대로 두고 새 버전을 배포할 수 있습니다.** 내 하드웨어에서 동작합니다. 외부에 열기 전에 보호하세요. SSL이나 ALTS를 설정하지 않으면 gRPC는 암호화되지 않습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "TensorFlow Serving은 ChatGPT 같은 로컬 채팅 앱인가요?",
-        "answer": "아닙니다. 개발자용 모델 서버입니다. 확인한 자료에는 채팅 창, GGUF 불러오기, OpenAI 호환 API에 대한 설명이 없습니다.",
+        "question": "TensorFlow Serving을 쓸 이유는?",
+        "answer": "버전을 관리하는 모델 서빙입니다. 카나리 배포, A/B 테스트, 요청 배칭을 gRPC나 REST로 할 수 있습니다. 개발자용 모델 서버이지 채팅 앱이 아니며, 확인한 자료에는 OpenAI 호환 API가 없습니다.",
         "bullets": [
           "SavedModel 형식으로 내보낸 모델을 받습니다.",
           "프로젝트는 Docker 사용을 권장합니다.",
@@ -2300,8 +2866,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "TensorFlow Serving 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "출처로 확인한 내용",
         "anchor": "key-features"
+      },
+      {
+        "label": "활용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 주의점",
@@ -2348,7 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 2.22.0 버전은 2026년 12월 16일에 출시되었고, 확인한 최신 커밋은 2026년 12월 22일자입니다.",
+          "유지 관리: 2.22.0 버전은 2026년 12월 16일에 출시되었고, 확인한 최신 커밋은 2027년 1월 1일자입니다.",
           "서비스: 여러 모델과 버전 동시 제공, 점진적 배포, 요청 묶음 처리.",
           "GPU: NVIDIA 카드용 별도 Docker 이미지가 있습니다.",
           "모델: TensorFlow SavedModel이며 다른 유형으로 확장할 수 있습니다."
@@ -2356,7 +2942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "2026년 12월 25일에 읽은 가이드, 저장소, 소스 일부에 근거합니다. PromptQuorum은 서버를 실행하지 않았으므로 속도와 지연 시간은 평가하지 않았습니다."
+            "text": "PromptQuorum은 TensorFlow Serving를 직접 사용해 검증하지 않았습니다. 이 리뷰는 프로젝트의 공식 문서, 저장소, 릴리스를 바탕으로 합니다."
           }
         ]
       },
@@ -2409,6 +2995,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "무료 오픈 소스입니다. Docker 이미지는 gRPC에 8500번, REST에 8501번 포트를 엽니다. GPU를 쓰려면 최신 NVIDIA 드라이버와 NVIDIA 컨테이너 도구도 필요합니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "TensorFlow Serving 설정 방법",
+        "content": [
+          "**순서는 프로젝트의 Docker 가이드를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Docker를 설치합니다.",
+          "`docker pull tensorflow/serving`으로 이미지를 받습니다.",
+          "학습한 모델을 SavedModel 형식으로 번호가 붙은 버전 폴더에 내보냅니다.",
+          "서버를 시작합니다: `docker run -p 8501:8501 -v \"/path/to/my_model:/models/my_model\" -e MODEL_NAME=my_model tensorflow/serving`.",
+          "`http://localhost:8501/v1/models/my_model:predict`로 예측 요청을 보냅니다.",
+          "포트를 네트워크에 열기 전에 SSL이나 ALTS를 설정하거나 접근 제어가 있는 프록시를 앞에 둡니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**CPU:** 표준 Docker 이미지. 최적화 명령어가 없는 프로세서는 universal APT 패키지를 씁니다.",
+          "**GPU:** `latest-gpu` 이미지에는 NVIDIA 드라이버와 컨테이너 도구가 필요합니다.",
+          "**플랫폼:** APT 패키지는 amd64 Linux용입니다.",
+          "**메모리:** 불러오는 모델에 따라 다릅니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "items": [
+          "**형식:** TensorFlow의 SavedModel은 내 컴퓨터나 클러스터 안에서 실행됩니다.",
+          "**여러 모델:** 모델 설정 파일에 나열하면 서버가 주기적으로 다시 읽을 수 있습니다.",
+          "**다른 모델 유형:** 직접 작성하거나 추가한 확장으로 가능합니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인한 내용",
@@ -2419,6 +3039,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**구형 CPU.** 최적화 명령어가 없는 프로세서용 범용 APT 패키지가 있습니다."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "활용 예시",
+        "items": [
+          "**모델 하나 시험.** Docker로 SavedModel을 서빙하고 `curl`로 REST 요청을 보냅니다.",
+          "**새 버전 배포.** 기존 버전과 함께 올리고 트래픽을 천천히 옮깁니다.",
+          "**부하가 큰 경우.** `--enable_batching`으로 요청을 묶습니다(특히 GPU)."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**포트 노출.** SSL이나 ALTS가 없으면 gRPC는 암호화되지 않습니다.",
+          "**배칭이 기본이라고 가정.** `--enable_batching`을 줘야 켜집니다.",
+          "**이미지 선택 오류.** [Docker 가이드](https://github.com/tensorflow/serving/blob/master/tensorflow_serving/g3doc/docker.md)는 GPU에 묶인 연산이 CPU에서 실행되지 않는다고 경고합니다.",
+          "**깊게 중첩된 REST 입력.** 2.22.0부터 256단계를 넘는 JSON은 거부됩니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 주의점",
@@ -2426,12 +3065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**요청은 직접 운영하는 서버로 가므로, 구성에서 전달하지 않는 한 데이터는 해당 장비나 클러스터에 남습니다.** 누가 접속할 수 있는지는 직접 정해야 합니다.",
           "gRPC에는 SSL 설정 파일과 Google ALTS를 쓸 수 있습니다. 둘 다 없다면 포트를 사설망에 두거나 암호화와 접근을 처리하는 프록시 뒤에 두세요."
         ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum은 소스 파일 하나의 옵션 처리 부분만 읽었으며, 코드 감사나 통신 확인은 하지 않았습니다."
-          }
-        ]
+        "callouts": []
       },
       "whoShouldUse": {
         "id": "who-should-use",
@@ -2513,5 +3147,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
