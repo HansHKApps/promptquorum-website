@@ -69,7 +69,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "Features the Sources Describe",
+        label: "Get It",
+        anchor: "get-it"
+      },
+      {
+        label: "Main Features",
         anchor: "key-features"
       },
       {
@@ -97,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limits and What We Could Not Verify",
+        label: "Limits to Know",
         anchor: "limits"
       },
       {
@@ -119,10 +123,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Related Reading",
         anchor: "related-reading"
-      },
-      {
-        label: "Get It",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -171,6 +171,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive is a non-linear editor with multiple tracks, proxies, nested sequences, multicam and colour tools.** It builds on the MLT framework and KDE Frameworks, and the project says releases come about every three months.",
           "Its AI parts are optional plugins: speech recognition with VOSK or Whisper, and object masking based on Meta’s SAM2 model."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "Get It",
+        content: [
+          "**Download the installer for your system from the official page; no account is mentioned.**"
+        ],
+        columns: [
+          "Option",
+          "How to get it"
+        ],
+        rows: [
+          {
+            Option: "Windows",
+            "How to get it": "Installer or standalone version, Windows 10 or newer"
+          },
+          {
+            Option: "Linux",
+            "How to get it": "AppImage or [Flathub](https://flathub.org/apps/org.kde.kdenlive) Flatpak"
+          },
+          {
+            Option: "macOS",
+            "How to get it": "Separate Apple Silicon and Intel downloads, 14.4 or newer"
+          },
+          {
+            Option: "Website",
+            "How to get it": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            Option: "Privacy policy",
+            "How to get it": "[KDE software privacy policy](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            Option: "Source code",
+            "How to get it": "[KDE GitHub mirror](https://github.com/KDE/kdenlive), GPL-3.0"
+          }
+        ],
+        note: "Version 26.12.0 was announced on 15 December 2026. The daily builds on the same page are meant for testing and can damage project files."
       },
       features: {
         id: "key-features",
@@ -372,44 +410,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local LLM Software Directory](/directory) — the catalogue of local AI tools."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "Get It",
-        content: [
-          "**Download the installer for your system from the official page; no account is mentioned.**"
-        ],
-        columns: [
-          "Option",
-          "How to get it"
-        ],
-        rows: [
-          {
-            Option: "Windows",
-            "How to get it": "Installer or standalone version, Windows 10 or newer"
-          },
-          {
-            Option: "Linux",
-            "How to get it": "AppImage or [Flathub](https://flathub.org/apps/org.kde.kdenlive) Flatpak"
-          },
-          {
-            Option: "macOS",
-            "How to get it": "Separate Apple Silicon and Intel downloads, 14.4 or newer"
-          },
-          {
-            Option: "Website",
-            "How to get it": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            Option: "Privacy policy",
-            "How to get it": "[KDE software privacy policy](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            Option: "Source code",
-            "How to get it": "[KDE GitHub mirror](https://github.com/KDE/kdenlive), GPL-3.0"
-          }
-        ],
-        note: "Version 26.12.0 was announced on 15 December 2026. The daily builds on the same page are meant for testing and can damage project files."
-      }
     },
     schema: {
       "@context": "https://schema.org",
@@ -531,7 +531,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "Funktionen laut den Quellen",
+        label: "Bezugsquelle",
+        anchor: "get-it"
+      },
+      {
+        label: "Wichtigste Funktionen",
         anchor: "key-features"
       },
       {
@@ -559,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Grenzen und Ungeprüftes",
+        label: "Grenzen, die Sie kennen sollten",
         anchor: "limits"
       },
       {
@@ -581,10 +585,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Weiterführende Artikel",
         anchor: "related-reading"
-      },
-      {
-        label: "Bezugsquelle",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -633,6 +633,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive ist ein nichtlinearer Editor mit mehreren Spuren, Proxys, verschachtelten Sequenzen, Multicam und Farbwerkzeugen.** Er baut auf MLT und den KDE Frameworks auf; laut Projekt erscheinen Versionen etwa alle drei Monate.",
           "Die KI-Teile sind optionale Plug-ins: Spracherkennung mit VOSK oder Whisper und Objektmasken auf Basis des SAM2-Modells von Meta."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "Bezugsquelle",
+        content: [
+          "**Laden Sie das passende Paket von der offiziellen Seite; ein Konto wird nicht erwähnt.**"
+        ],
+        columns: [
+          "Option",
+          "Bezug"
+        ],
+        rows: [
+          {
+            Option: "Windows",
+            Bezug: "Installer oder Standalone-Version, ab Windows 10"
+          },
+          {
+            Option: "Linux",
+            Bezug: "AppImage oder Flatpak über [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
+          },
+          {
+            Option: "macOS",
+            Bezug: "Getrennte Downloads für Apple Silicon und Intel, ab 14.4"
+          },
+          {
+            Option: "Website",
+            Bezug: "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            Option: "Datenschutzerklärung",
+            Bezug: "[KDE-Datenschutzerklärung für Software](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            Option: "Quellcode",
+            Bezug: "[KDE-Spiegel auf GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
+          }
+        ],
+        note: "Version 26.12.0 wurde am 15. Dezember 2026 angekündigt. Die täglichen Builds auf derselben Seite sind zum Testen gedacht und können Projektdateien beschädigen."
       },
       features: {
         id: "key-features",
@@ -834,44 +872,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der Katalog für lokale KI-Werkzeuge."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "Bezugsquelle",
-        content: [
-          "**Laden Sie das passende Paket von der offiziellen Seite; ein Konto wird nicht erwähnt.**"
-        ],
-        columns: [
-          "Option",
-          "Bezug"
-        ],
-        rows: [
-          {
-            Option: "Windows",
-            Bezug: "Installer oder Standalone-Version, ab Windows 10"
-          },
-          {
-            Option: "Linux",
-            Bezug: "AppImage oder Flatpak über [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
-          },
-          {
-            Option: "macOS",
-            Bezug: "Getrennte Downloads für Apple Silicon und Intel, ab 14.4"
-          },
-          {
-            Option: "Website",
-            Bezug: "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            Option: "Datenschutzerklärung",
-            Bezug: "[KDE-Datenschutzerklärung für Software](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            Option: "Quellcode",
-            Bezug: "[KDE-Spiegel auf GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
-          }
-        ],
-        note: "Version 26.12.0 wurde am 15. Dezember 2026 angekündigt. Die täglichen Builds auf derselben Seite sind zum Testen gedacht und können Projektdateien beschädigen."
-      }
     }
   },
   fr: {
@@ -929,7 +929,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "Fonctions décrites par les sources",
+        label: "Où l’obtenir",
+        anchor: "get-it"
+      },
+      {
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -957,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limites et points non vérifiés",
+        label: "Limites à connaître",
         anchor: "limits"
       },
       {
@@ -979,10 +983,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "À lire aussi",
         anchor: "related-reading"
-      },
-      {
-        label: "Où l’obtenir",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -1031,6 +1031,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive est un éditeur non linéaire avec plusieurs pistes, proxys, séquences imbriquées, multicaméra et outils d’étalonnage.** Il s’appuie sur MLT et KDE Frameworks ; le projet annonce une version environ tous les trois mois.",
           "Les parties IA sont des modules facultatifs : reconnaissance vocale avec VOSK ou Whisper et masque d’objet fondé sur le modèle SAM2 de Meta."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "Où l’obtenir",
+        content: [
+          "**Téléchargez le paquet pour votre système sur la page officielle ; aucun compte n’est mentionné.**"
+        ],
+        columns: [
+          "Option",
+          "Comment l’obtenir"
+        ],
+        rows: [
+          {
+            Option: "Windows",
+            "Comment l’obtenir": "Installateur ou version autonome, Windows 10 ou plus"
+          },
+          {
+            Option: "Linux",
+            "Comment l’obtenir": "AppImage ou Flatpak sur [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
+          },
+          {
+            Option: "macOS",
+            "Comment l’obtenir": "Téléchargements Apple Silicon et Intel séparés, 14.4 ou plus"
+          },
+          {
+            Option: "Site web",
+            "Comment l’obtenir": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            Option: "Politique de confidentialité",
+            "Comment l’obtenir": "[Politique de confidentialité des logiciels KDE](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            Option: "Code source",
+            "Comment l’obtenir": "[Miroir KDE sur GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
+          }
+        ],
+        note: "La version 26.12.0 a été annoncée le 15 décembre 2026. Les versions quotidiennes de la même page servent aux tests et peuvent abîmer des projets."
       },
       features: {
         id: "key-features",
@@ -1232,44 +1270,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue des outils d’IA locale."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "Où l’obtenir",
-        content: [
-          "**Téléchargez le paquet pour votre système sur la page officielle ; aucun compte n’est mentionné.**"
-        ],
-        columns: [
-          "Option",
-          "Comment l’obtenir"
-        ],
-        rows: [
-          {
-            Option: "Windows",
-            "Comment l’obtenir": "Installateur ou version autonome, Windows 10 ou plus"
-          },
-          {
-            Option: "Linux",
-            "Comment l’obtenir": "AppImage ou Flatpak sur [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
-          },
-          {
-            Option: "macOS",
-            "Comment l’obtenir": "Téléchargements Apple Silicon et Intel séparés, 14.4 ou plus"
-          },
-          {
-            Option: "Site web",
-            "Comment l’obtenir": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            Option: "Politique de confidentialité",
-            "Comment l’obtenir": "[Politique de confidentialité des logiciels KDE](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            Option: "Code source",
-            "Comment l’obtenir": "[Miroir KDE sur GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
-          }
-        ],
-        note: "La version 26.12.0 a été annoncée le 15 décembre 2026. Les versions quotidiennes de la même page servent aux tests et peuvent abîmer des projets."
-      }
     }
   },
   es: {
@@ -1327,7 +1327,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "Funciones que describen las fuentes",
+        label: "Cómo conseguirlo",
+        anchor: "get-it"
+      },
+      {
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -1355,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Límites y lo que no pudimos verificar",
+        label: "Límites que conviene conocer",
         anchor: "limits"
       },
       {
@@ -1377,10 +1381,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Lecturas relacionadas",
         anchor: "related-reading"
-      },
-      {
-        label: "Cómo conseguirlo",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -1429,6 +1429,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive es un editor no lineal con varias pistas, proxys, secuencias anidadas, multicámara y herramientas de color.** Se basa en MLT y KDE Frameworks, y el proyecto habla de una versión cada tres meses aproximadamente.",
           "Las partes de IA son complementos opcionales: reconocimiento de voz con VOSK o Whisper y máscaras de objetos basadas en el modelo SAM2 de Meta."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "Cómo conseguirlo",
+        content: [
+          "**Descarga el paquete de tu sistema en la página oficial; no se menciona ninguna cuenta.**"
+        ],
+        columns: [
+          "Opción",
+          "Cómo conseguirlo"
+        ],
+        rows: [
+          {
+            "Opción": "Windows",
+            "Cómo conseguirlo": "Instalador o versión portátil, Windows 10 o posterior"
+          },
+          {
+            "Opción": "Linux",
+            "Cómo conseguirlo": "AppImage o Flatpak en [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
+          },
+          {
+            "Opción": "macOS",
+            "Cómo conseguirlo": "Descargas separadas para Apple Silicon e Intel, 14.4 o posterior"
+          },
+          {
+            "Opción": "Sitio web",
+            "Cómo conseguirlo": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            "Opción": "Política de privacidad",
+            "Cómo conseguirlo": "[Política de privacidad del software de KDE](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            "Opción": "Código fuente",
+            "Cómo conseguirlo": "[Espejo de KDE en GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
+          }
+        ],
+        note: "La versión 26.12.0 se anunció el 15 de diciembre de 2026. Las compilaciones diarias de la misma página son para pruebas y pueden dañar proyectos."
       },
       features: {
         id: "key-features",
@@ -1630,44 +1668,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Directorio de software LLM local](/es/directory) — el catálogo de herramientas de IA local."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "Cómo conseguirlo",
-        content: [
-          "**Descarga el paquete de tu sistema en la página oficial; no se menciona ninguna cuenta.**"
-        ],
-        columns: [
-          "Opción",
-          "Cómo conseguirlo"
-        ],
-        rows: [
-          {
-            "Opción": "Windows",
-            "Cómo conseguirlo": "Instalador o versión portátil, Windows 10 o posterior"
-          },
-          {
-            "Opción": "Linux",
-            "Cómo conseguirlo": "AppImage o Flatpak en [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
-          },
-          {
-            "Opción": "macOS",
-            "Cómo conseguirlo": "Descargas separadas para Apple Silicon e Intel, 14.4 o posterior"
-          },
-          {
-            "Opción": "Sitio web",
-            "Cómo conseguirlo": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            "Opción": "Política de privacidad",
-            "Cómo conseguirlo": "[Política de privacidad del software de KDE](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            "Opción": "Código fuente",
-            "Cómo conseguirlo": "[Espejo de KDE en GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
-          }
-        ],
-        note: "La versión 26.12.0 se anunció el 15 de diciembre de 2026. Las compilaciones diarias de la misma página son para pruebas y pueden dañar proyectos."
-      }
     }
   },
   pt: {
@@ -1725,7 +1725,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "Recursos descritos nas fontes",
+        label: "Como obter",
+        anchor: "get-it"
+      },
+      {
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -1753,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Limites e o que não verificamos",
+        label: "Limites para conhecer",
         anchor: "limits"
       },
       {
@@ -1775,10 +1779,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "Leitura relacionada",
         anchor: "related-reading"
-      },
-      {
-        label: "Como obter",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -1827,6 +1827,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O Kdenlive é um editor não linear com várias trilhas, proxies, sequências aninhadas, multicâmera e ferramentas de cor.** Ele usa o MLT e o KDE Frameworks, e o projeto fala em uma versão a cada três meses, aproximadamente.",
           "As partes de IA são complementos opcionais: reconhecimento de fala com VOSK ou Whisper e máscara de objetos baseada no modelo SAM2 da Meta."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "Como obter",
+        content: [
+          "**Baixe o pacote do seu sistema na página oficial; nenhuma conta é mencionada.**"
+        ],
+        columns: [
+          "Opção",
+          "Como obter"
+        ],
+        rows: [
+          {
+            "Opção": "Windows",
+            "Como obter": "Instalador ou versão portátil, Windows 10 ou mais recente"
+          },
+          {
+            "Opção": "Linux",
+            "Como obter": "AppImage ou Flatpak no [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
+          },
+          {
+            "Opção": "macOS",
+            "Como obter": "Downloads separados para Apple Silicon e Intel, 14.4 ou mais recente"
+          },
+          {
+            "Opção": "Site",
+            "Como obter": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            "Opção": "Política de privacidade",
+            "Como obter": "[Política de privacidade dos programas KDE](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            "Opção": "Código-fonte",
+            "Como obter": "[Espelho do KDE no GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
+          }
+        ],
+        note: "A versão 26.12.0 foi anunciada em 15 de dezembro de 2026. As compilações diárias da mesma página servem para testes e podem danificar projetos."
       },
       features: {
         id: "key-features",
@@ -2028,44 +2066,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Diretório de software LLM local](/pt/directory) — o catálogo de ferramentas de IA local."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "Como obter",
-        content: [
-          "**Baixe o pacote do seu sistema na página oficial; nenhuma conta é mencionada.**"
-        ],
-        columns: [
-          "Opção",
-          "Como obter"
-        ],
-        rows: [
-          {
-            "Opção": "Windows",
-            "Como obter": "Instalador ou versão portátil, Windows 10 ou mais recente"
-          },
-          {
-            "Opção": "Linux",
-            "Como obter": "AppImage ou Flatpak no [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
-          },
-          {
-            "Opção": "macOS",
-            "Como obter": "Downloads separados para Apple Silicon e Intel, 14.4 ou mais recente"
-          },
-          {
-            "Opção": "Site",
-            "Como obter": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            "Opção": "Política de privacidade",
-            "Como obter": "[Política de privacidade dos programas KDE](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            "Opção": "Código-fonte",
-            "Como obter": "[Espelho do KDE no GitHub](https://github.com/KDE/kdenlive), GPL-3.0"
-          }
-        ],
-        note: "A versão 26.12.0 foi anunciada em 15 de dezembro de 2026. As compilações diárias da mesma página servem para testes e podem danificar projetos."
-      }
     }
   },
   ja: {
@@ -2123,7 +2123,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "情報源が示す機能",
+        label: "入手方法",
+        anchor: "get-it"
+      },
+      {
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -2151,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "制約と未確認の点",
+        label: "知っておきたい制限",
         anchor: "limits"
       },
       {
@@ -2173,10 +2177,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "関連記事",
         anchor: "related-reading"
-      },
-      {
-        label: "入手方法",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -2225,6 +2225,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenliveは、複数トラック、プロキシ、入れ子シーケンス、マルチカム、カラー機能を備えたノンリニア編集ソフトです。** MLTとKDE Frameworksを基盤とし、約3か月ごとにリリースされるとされます。",
           "AI部分は任意のプラグインで、VOSKまたはWhisperによる音声認識と、MetaのSAM2モデルによるオブジェクトマスクです。"
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "入手方法",
+        content: [
+          "**公式ページからOSに合うファイルを取得します。アカウント登録の記載はありません。**"
+        ],
+        columns: [
+          "項目",
+          "入手方法"
+        ],
+        rows: [
+          {
+            "項目": "Windows",
+            "入手方法": "インストーラー版またはスタンドアロン版、Windows 10以降"
+          },
+          {
+            "項目": "Linux",
+            "入手方法": "AppImageまたは[Flathub](https://flathub.org/apps/org.kde.kdenlive)のFlatpak"
+          },
+          {
+            "項目": "macOS",
+            "入手方法": "Apple SiliconとIntelで別々、14.4以降"
+          },
+          {
+            "項目": "公式サイト",
+            "入手方法": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            "項目": "プライバシーポリシー",
+            "入手方法": "[KDEソフトウェアのプライバシーポリシー](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            "項目": "ソースコード",
+            "入手方法": "[GitHubのKDEミラー](https://github.com/KDE/kdenlive)、GPL-3.0"
+          }
+        ],
+        note: "26.12.0は2026年12月15日に発表されました。同じページの日次ビルドは検証用で、プロジェクトが壊れる恐れがあります。"
       },
       features: {
         id: "key-features",
@@ -2426,44 +2464,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ローカルLLMソフトウェア一覧](/ja/directory) — ローカルAIツールのカタログ。"
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "入手方法",
-        content: [
-          "**公式ページからOSに合うファイルを取得します。アカウント登録の記載はありません。**"
-        ],
-        columns: [
-          "項目",
-          "入手方法"
-        ],
-        rows: [
-          {
-            "項目": "Windows",
-            "入手方法": "インストーラー版またはスタンドアロン版、Windows 10以降"
-          },
-          {
-            "項目": "Linux",
-            "入手方法": "AppImageまたは[Flathub](https://flathub.org/apps/org.kde.kdenlive)のFlatpak"
-          },
-          {
-            "項目": "macOS",
-            "入手方法": "Apple SiliconとIntelで別々、14.4以降"
-          },
-          {
-            "項目": "公式サイト",
-            "入手方法": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            "項目": "プライバシーポリシー",
-            "入手方法": "[KDEソフトウェアのプライバシーポリシー](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            "項目": "ソースコード",
-            "入手方法": "[GitHubのKDEミラー](https://github.com/KDE/kdenlive)、GPL-3.0"
-          }
-        ],
-        note: "26.12.0は2026年12月15日に発表されました。同じページの日次ビルドは検証用で、プロジェクトが壊れる恐れがあります。"
-      }
     }
   },
   zh: {
@@ -2521,7 +2521,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "资料中描述的功能",
+        label: "获取方式",
+        anchor: "get-it"
+      },
+      {
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -2549,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "局限与未能核实的内容",
+        label: "需要了解的限制",
         anchor: "limits"
       },
       {
@@ -2571,10 +2575,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "相关阅读",
         anchor: "related-reading"
-      },
-      {
-        label: "获取方式",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -2623,6 +2623,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive 是非线性剪辑软件，支持多轨道、代理文件、嵌套序列、多机位和调色工具。** 它基于 MLT 和 KDE Frameworks，项目称约每三个月发布一版。",
           "AI 部分是可选插件：VOSK 或 Whisper 语音识别，以及基于 Meta SAM2 模型的物体蒙版。"
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "获取方式",
+        content: [
+          "**从官方页面下载对应系统的安装包，未提及需要账号。**"
+        ],
+        columns: [
+          "项目",
+          "获取方式"
+        ],
+        rows: [
+          {
+            "项目": "Windows",
+            "获取方式": "安装版或独立版，Windows 10 或更高"
+          },
+          {
+            "项目": "Linux",
+            "获取方式": "AppImage 或 [Flathub](https://flathub.org/apps/org.kde.kdenlive) 上的 Flatpak"
+          },
+          {
+            "项目": "macOS",
+            "获取方式": "Apple 芯片与 Intel 分别下载，14.4 或更高"
+          },
+          {
+            "项目": "官网",
+            "获取方式": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            "项目": "隐私政策",
+            "获取方式": "[KDE 软件隐私政策](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            "项目": "源代码",
+            "获取方式": "[GitHub 上的 KDE 镜像](https://github.com/KDE/kdenlive)，GPL-3.0"
+          }
+        ],
+        note: "26.12.0 于 2026 年 12 月 15 日发布。同一页面的每日构建仅供测试，可能损坏工程文件。"
       },
       features: {
         id: "key-features",
@@ -2824,44 +2862,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具合集。"
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "获取方式",
-        content: [
-          "**从官方页面下载对应系统的安装包，未提及需要账号。**"
-        ],
-        columns: [
-          "项目",
-          "获取方式"
-        ],
-        rows: [
-          {
-            "项目": "Windows",
-            "获取方式": "安装版或独立版，Windows 10 或更高"
-          },
-          {
-            "项目": "Linux",
-            "获取方式": "AppImage 或 [Flathub](https://flathub.org/apps/org.kde.kdenlive) 上的 Flatpak"
-          },
-          {
-            "项目": "macOS",
-            "获取方式": "Apple 芯片与 Intel 分别下载，14.4 或更高"
-          },
-          {
-            "项目": "官网",
-            "获取方式": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            "项目": "隐私政策",
-            "获取方式": "[KDE 软件隐私政策](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            "项目": "源代码",
-            "获取方式": "[GitHub 上的 KDE 镜像](https://github.com/KDE/kdenlive)，GPL-3.0"
-          }
-        ],
-        note: "26.12.0 于 2026 年 12 月 15 日发布。同一页面的每日构建仅供测试，可能损坏工程文件。"
-      }
     }
   },
   ar: {
@@ -2919,7 +2919,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "الميزات كما تصفها المصادر",
+        label: "طريقة الحصول عليه",
+        anchor: "get-it"
+      },
+      {
+        label: "الميزات الرئيسية",
         anchor: "key-features"
       },
       {
@@ -2947,7 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "الحدود وما لم نتمكن من التحقق منه",
+        label: "قيود ينبغي معرفتها",
         anchor: "limits"
       },
       {
@@ -2969,10 +2973,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "قراءات ذات صلة",
         anchor: "related-reading"
-      },
-      {
-        label: "طريقة الحصول عليه",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -3021,6 +3021,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive محرر غير خطي يدعم عدة مسارات وملفات وكيلة وتسلسلات متداخلة وتعدد الكاميرات وأدوات الألوان.** يعتمد على MLT وKDE Frameworks، ويقول المشروع إن الإصدارات تصدر كل ثلاثة أشهر تقريباً.",
           "أجزاء الذكاء الاصطناعي إضافات اختيارية: التعرف على الكلام بمحرك VOSK أو Whisper، وقناع الأجسام المبني على نموذج SAM2 من Meta."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "طريقة الحصول عليه",
+        content: [
+          "**نزّل الحزمة المناسبة لنظامك من الصفحة الرسمية؛ ولا يُذكر أي حساب.**"
+        ],
+        columns: [
+          "البند",
+          "طريقة الحصول"
+        ],
+        rows: [
+          {
+            "البند": "Windows",
+            "طريقة الحصول": "مثبّت أو نسخة مستقلة، Windows 10 أو أحدث"
+          },
+          {
+            "البند": "Linux",
+            "طريقة الحصول": "AppImage أو Flatpak من [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
+          },
+          {
+            "البند": "macOS",
+            "طريقة الحصول": "تنزيلان منفصلان لـ Apple Silicon وIntel، الإصدار 14.4 أو أحدث"
+          },
+          {
+            "البند": "الموقع",
+            "طريقة الحصول": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            "البند": "سياسة الخصوصية",
+            "طريقة الحصول": "[سياسة خصوصية برامج KDE](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            "البند": "الشيفرة المصدرية",
+            "طريقة الحصول": "[نسخة KDE على GitHub](https://github.com/KDE/kdenlive)، GPL-3.0"
+          }
+        ],
+        note: "أُعلن الإصدار 26.12.0 في 15 ديسمبر 2026. النسخ اليومية في الصفحة نفسها للاختبار وقد تتلف المشاريع."
       },
       features: {
         id: "key-features",
@@ -3222,44 +3260,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[دليل برمجيات LLM المحلية](/ar/directory) — فهرس أدوات الذكاء الاصطناعي المحلي."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "طريقة الحصول عليه",
-        content: [
-          "**نزّل الحزمة المناسبة لنظامك من الصفحة الرسمية؛ ولا يُذكر أي حساب.**"
-        ],
-        columns: [
-          "البند",
-          "طريقة الحصول"
-        ],
-        rows: [
-          {
-            "البند": "Windows",
-            "طريقة الحصول": "مثبّت أو نسخة مستقلة، Windows 10 أو أحدث"
-          },
-          {
-            "البند": "Linux",
-            "طريقة الحصول": "AppImage أو Flatpak من [Flathub](https://flathub.org/apps/org.kde.kdenlive)"
-          },
-          {
-            "البند": "macOS",
-            "طريقة الحصول": "تنزيلان منفصلان لـ Apple Silicon وIntel، الإصدار 14.4 أو أحدث"
-          },
-          {
-            "البند": "الموقع",
-            "طريقة الحصول": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            "البند": "سياسة الخصوصية",
-            "طريقة الحصول": "[سياسة خصوصية برامج KDE](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            "البند": "الشيفرة المصدرية",
-            "طريقة الحصول": "[نسخة KDE على GitHub](https://github.com/KDE/kdenlive)، GPL-3.0"
-          }
-        ],
-        note: "أُعلن الإصدار 26.12.0 في 15 ديسمبر 2026. النسخ اليومية في الصفحة نفسها للاختبار وقد تتلف المشاريع."
-      }
     }
   },
   ko: {
@@ -3317,7 +3317,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "what-is"
       },
       {
-        label: "자료에서 설명하는 기능",
+        label: "받는 방법",
+        anchor: "get-it"
+      },
+      {
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
@@ -3345,7 +3349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "한계와 확인하지 못한 점",
+        label: "알아 둘 제한",
         anchor: "limits"
       },
       {
@@ -3367,10 +3371,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         label: "관련 글",
         anchor: "related-reading"
-      },
-      {
-        label: "받는 방법",
-        anchor: "get-it"
       }
     ],
     sections: {
@@ -3419,6 +3419,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kdenlive는 다중 트랙, 프록시, 중첩 시퀀스, 멀티캠, 색 보정 도구를 갖춘 비선형 편집기입니다.** MLT와 KDE Frameworks를 기반으로 하며 약 3개월마다 릴리스된다고 합니다.",
           "AI 기능은 선택형 플러그인입니다. VOSK 또는 Whisper 음성 인식과 Meta의 SAM2 모델 기반 객체 마스크입니다."
         ]
+      },
+      getIt: {
+        id: "get-it",
+        title: "받는 방법",
+        content: [
+          "**공식 페이지에서 운영체제에 맞는 파일을 받습니다. 계정 요구는 언급되지 않습니다.**"
+        ],
+        columns: [
+          "항목",
+          "받는 방법"
+        ],
+        rows: [
+          {
+            "항목": "Windows",
+            "받는 방법": "설치판 또는 독립 실행판, Windows 10 이상"
+          },
+          {
+            "항목": "Linux",
+            "받는 방법": "AppImage 또는 [Flathub](https://flathub.org/apps/org.kde.kdenlive)의 Flatpak"
+          },
+          {
+            "항목": "macOS",
+            "받는 방법": "Apple Silicon과 Intel 별도 다운로드, 14.4 이상"
+          },
+          {
+            "항목": "웹사이트",
+            "받는 방법": "[kdenlive.org](https://kdenlive.org/download/)"
+          },
+          {
+            "항목": "개인정보 처리방침",
+            "받는 방법": "[KDE 소프트웨어 개인정보 처리방침](https://kde.org/privacypolicy-apps/)"
+          },
+          {
+            "항목": "소스 코드",
+            "받는 방법": "[GitHub의 KDE 미러](https://github.com/KDE/kdenlive), GPL-3.0"
+          }
+        ],
+        note: "26.12.0은 2026년 12월 15일에 발표되었습니다. 같은 페이지의 일일 빌드는 시험용이며 프로젝트가 손상될 수 있습니다."
       },
       features: {
         id: "key-features",
@@ -3620,44 +3658,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 목록입니다."
         ]
       },
-      getIt: {
-        id: "get-it",
-        title: "받는 방법",
-        content: [
-          "**공식 페이지에서 운영체제에 맞는 파일을 받습니다. 계정 요구는 언급되지 않습니다.**"
-        ],
-        columns: [
-          "항목",
-          "받는 방법"
-        ],
-        rows: [
-          {
-            "항목": "Windows",
-            "받는 방법": "설치판 또는 독립 실행판, Windows 10 이상"
-          },
-          {
-            "항목": "Linux",
-            "받는 방법": "AppImage 또는 [Flathub](https://flathub.org/apps/org.kde.kdenlive)의 Flatpak"
-          },
-          {
-            "항목": "macOS",
-            "받는 방법": "Apple Silicon과 Intel 별도 다운로드, 14.4 이상"
-          },
-          {
-            "항목": "웹사이트",
-            "받는 방법": "[kdenlive.org](https://kdenlive.org/download/)"
-          },
-          {
-            "항목": "개인정보 처리방침",
-            "받는 방법": "[KDE 소프트웨어 개인정보 처리방침](https://kde.org/privacypolicy-apps/)"
-          },
-          {
-            "항목": "소스 코드",
-            "받는 방법": "[GitHub의 KDE 미러](https://github.com/KDE/kdenlive), GPL-3.0"
-          }
-        ],
-        note: "26.12.0은 2026년 12월 15일에 발표되었습니다. 같은 페이지의 일일 빌드는 시험용이며 프로젝트가 손상될 수 있습니다."
-      }
     }
   }
 }

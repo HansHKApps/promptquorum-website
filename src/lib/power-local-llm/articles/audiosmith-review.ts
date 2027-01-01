@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "verdict",
         title: "Verdict",
         content: [
-          "AudioSmith is worth testing if you have an Apple silicon Mac and want one local app for speech, voice cloning, dubbing and transcription, and you accept that it is young: the first stable release dates from 16 December 2026. The maker says everything runs on your Mac; and check the model licences, because one of them is non-commercial.",
+          "AudioSmith is worth testing if you have an Apple silicon Mac and want one local app for speech, voice cloning, dubbing and transcription, and you accept that it is young: the first stable release dates from 16 December 2026. The maker says everything runs on your Mac. Check the model licences, because one of them is non-commercial.",
           "Clone only voices you have consent for. If you need Windows or Linux, compare [Voicebox](/power-local-llm/voicebox-review) or [VoiceStudio](/power-local-llm/voicestudio-review); for a developer toolkit on a Mac, see [MLX-Audio](/power-local-llm/mlx-audio-review)."
         ]
       },

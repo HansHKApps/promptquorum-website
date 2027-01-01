@@ -601,7 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[Lizenztext](https://github.com/baptisteArno/typebot.io/blob/main/LICENSE)"
           }
         ],
-        note: "Typebot bietet auch einen gehosteten Dienst mit kostenlosem Tarif; dieser Test konzentriert sich auf das Selbsthosting."
+        note: "Typebot bietet auch einen gehosteten Dienst mit kostenlosem Tarif; diese Rezension konzentriert sich auf das Selbsthosting."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Geht es auch ohne Selbsthosting?",
-            a: "Ja. Typebot bietet einen gehosteten Dienst mit kostenlosem Tarif, den dieser Test nicht im Detail behandelt."
+            a: "Ja. Typebot bietet einen gehosteten Dienst mit kostenlosem Tarif, den diese Rezension nicht im Detail behandelt."
           },
           {
             q: "Kann Typebot ein lokales Modell nutzen?",
@@ -1431,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Lien: "[Texte de la licence](https://github.com/baptisteArno/typebot.io/blob/main/LICENSE)"
           }
         ],
-        note: "Typebot propose aussi un service hébergé avec une offre gratuite ; ce test se concentre sur l’auto-hébergement."
+        note: "Typebot propose aussi un service hébergé avec une offre gratuite ; cet avis se concentre sur l’auto-hébergement."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -1635,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Peut-on l’utiliser sans auto-hébergement ?",
-            a: "Oui. Typebot propose un service hébergé avec une offre gratuite, que ce test ne détaille pas."
+            a: "Oui. Typebot propose un service hébergé avec une offre gratuite, que cet avis ne détaille pas."
           },
           {
             q: "Typebot peut-il utiliser un modèle local ?",

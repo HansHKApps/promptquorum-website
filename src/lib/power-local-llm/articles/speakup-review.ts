@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Read the list of network connections before you rely on the app for confidential work.**",
         items: [
           "Licence check: activation sends your key and your computer’s name, which on a Mac often includes your first name, to the SpeakUp server and on to the payment provider Creem ([privacy policy](https://getspeakup.app/privacy)).",
-          "Voice demo: the demo on the website sends audio to the maker’s server for transcription; this is separate from the apps.",
+          "Voice demo: the demo on the website sends audio to Cloudflare for transcription; this is separate from the apps.",
           "Usage signals: the apps send anonymous event counts without audio, text or device ID; the [privacy policy](https://getspeakup.app/privacy) says they cannot currently be turned off.",
           "Accuracy: the [terms](https://getspeakup.app/terms) say transcription can contain errors, so check the text before you rely on it, especially for medical, legal or financial work.",
           "Alternatives: [Handy](/power-local-llm/handy-review) if you want open source, [VoiceInk](/power-local-llm/voiceink-review) for a GPL-licensed Mac app."
@@ -306,7 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Data and Privacy",
         content: [
           "**According to the privacy policy, audio stays on the device and is discarded after processing; the Mac app stores no transcript.**",
-          "The Mac app connects for a one-time model download (from getspeakup.app, with Hugging Face as fallback), update checks that you can turn off, license checks and usage signals. The Windows app connects similarly and keeps a diagnostic log without dictated text, which includes the name of the app you pasted into and is sent only if you send it; its optional feedback messages are summarised with an AI service and stored at Cloudflare. On iPhone, a diagnostic log on the device holds the first 50 characters of each dictation of the current day, which the [policy](https://getspeakup.app/privacy) says is never transmitted."
+          "The Mac app connects for a one-time model download (from getspeakup.app, with Hugging Face as fallback), update checks that you can turn off, license checks and usage signals. The Windows app connects similarly and keeps a diagnostic log without dictated text, which includes the name of the app you pasted into and is sent only if you send it; its optional feedback messages are summarised with an AI service and stored at Cloudflare. On iPhone, a diagnostic log on the device holds the first 50 characters of each dictation of the current day and, after automatic cleanup or word-list corrections, the text before and after the change. The [policy](https://getspeakup.app/privacy) says it is never transmitted, but it can be part of an iPhone backup."
         ]
       },
       vsAlternatives: {
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Lesen Sie die Liste der Netzverbindungen, bevor Sie die App für Vertrauliches nutzen.**",
         items: [
           "Lizenzprüfung: Bei der Aktivierung gehen Schlüssel und Rechnername, am Mac oft mit Ihrem Vornamen, an den SpeakUp-Server und weiter an den Zahlungsanbieter Creem ([Datenschutzerklärung](https://getspeakup.app/privacy)).",
-          "Sprachdemo: Die Demo auf der Website schickt Audio zur Transkription an den Server des Herstellers; das ist von den Apps getrennt.",
+          "Sprachdemo: Die Demo auf der Website schickt Audio zur Transkription an Cloudflare; das ist von den Apps getrennt.",
           "Nutzungssignale: Die Apps senden anonyme Ereigniszähler ohne Audio, Text oder Geräte-ID; laut [Datenschutzerklärung](https://getspeakup.app/privacy) lassen sie sich derzeit nicht abschalten.",
           "Genauigkeit: Laut [Nutzungsbedingungen](https://getspeakup.app/terms) kann die Transkription Fehler enthalten. Prüfen Sie den Text, bevor Sie sich darauf verlassen, besonders bei medizinischen, rechtlichen oder finanziellen Inhalten.",
           "Alternativen: [Handy](/de/power-local-llm/handy-review) für Open Source, [VoiceInk](/de/power-local-llm/voiceink-review) als Mac-App unter GPL."
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Daten und Datenschutz",
         content: [
           "**Laut Datenschutzerklärung bleibt Audio auf dem Gerät und wird nach der Verarbeitung verworfen; die Mac-App speichert kein Transkript.**",
-          "Die Mac-App verbindet sich für den einmaligen Modell-Download (von getspeakup.app, ersatzweise Hugging Face), abschaltbare Update-Prüfungen, Lizenzprüfung und Nutzungssignale. Die Windows-App verbindet sich ähnlich und führt ein Diagnoseprotokoll ohne diktierten Text, das den Namen der Ziel-App enthält und nur gesendet wird, wenn Sie es senden; freiwillige Feedback-Nachrichten werden mit einem KI-Dienst zusammengefasst und bei Cloudflare gespeichert. Am iPhone enthält ein Diagnoseprotokoll auf dem Gerät die ersten 50 Zeichen jedes Diktats des laufenden Tages; laut [Erklärung](https://getspeakup.app/privacy) wird es nie übertragen."
+          "Die Mac-App verbindet sich für den einmaligen Modell-Download (von getspeakup.app, ersatzweise Hugging Face), abschaltbare Update-Prüfungen, Lizenzprüfung und Nutzungssignale. Die Windows-App verbindet sich ähnlich und führt ein Diagnoseprotokoll ohne diktierten Text, das den Namen der Ziel-App enthält und nur gesendet wird, wenn Sie es senden; freiwillige Feedback-Nachrichten werden mit einem KI-Dienst zusammengefasst und bei Cloudflare gespeichert. Am iPhone enthält ein Diagnoseprotokoll auf dem Gerät die ersten 50 Zeichen jedes Diktats des laufenden Tages und nach automatischer Bereinigung oder Wortlisten-Korrektur auch den Text vor und nach der Änderung. Laut [Erklärung](https://getspeakup.app/privacy) wird es nie übertragen, kann aber Teil eines iPhone-Backups sein."
         ]
       },
       vsAlternatives: {
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Lisez la liste des connexions réseau avant d’y confier un travail confidentiel.**",
         items: [
           "Licence : l’activation envoie la clé et le nom de l’ordinateur, qui sur Mac contient souvent votre prénom, au serveur SpeakUp puis au prestataire de paiement Creem ([politique de confidentialité](https://getspeakup.app/privacy)).",
-          "Démo vocale : la démo du site envoie l’audio au serveur de l’éditeur pour transcription ; elle est distincte des applications.",
+          "Démo vocale : la démo du site envoie l’audio à Cloudflare pour transcription ; elle est distincte des applications.",
           "Signaux d’usage : les applications envoient des compteurs d’événements anonymes, sans audio, texte ni identifiant d’appareil ; la [politique de confidentialité](https://getspeakup.app/privacy) indique qu’ils ne peuvent pas être désactivés pour l’instant.",
           "Précision : les [conditions](https://getspeakup.app/terms) précisent que la transcription peut contenir des erreurs ; relisez le texte avant de vous y fier, surtout en matière médicale, juridique ou financière.",
           "Alternatives : [Handy](/fr/power-local-llm/handy-review) pour l’open source, [VoiceInk](/fr/power-local-llm/voiceink-review) pour une app Mac sous GPL."
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Données et confidentialité",
         content: [
           "**Selon la politique de confidentialité, l’audio reste sur l’appareil puis est effacé ; l’app Mac ne conserve pas de transcription.**",
-          "L’app Mac se connecte pour le téléchargement unique du modèle (getspeakup.app, Hugging Face en secours), des recherches de mise à jour désactivables, la licence et les signaux d’usage. L’app Windows se connecte de manière comparable et tient un journal de diagnostic sans texte dicté, qui contient le nom de l’application cible et n’est envoyé que si vous l’envoyez ; les retours facultatifs sont résumés par un service d’IA et stockés chez Cloudflare. Sur iPhone, un journal de diagnostic garde sur l’appareil les 50 premiers caractères de chaque dictée du jour, jamais transmis selon la [politique](https://getspeakup.app/privacy)."
+          "L’app Mac se connecte pour le téléchargement unique du modèle (getspeakup.app, Hugging Face en secours), des recherches de mise à jour désactivables, la licence et les signaux d’usage. L’app Windows se connecte de manière comparable et tient un journal de diagnostic sans texte dicté, qui contient le nom de l’application cible et n’est envoyé que si vous l’envoyez ; les retours facultatifs sont résumés par un service d’IA et stockés chez Cloudflare. Sur iPhone, un journal de diagnostic garde sur l’appareil les 50 premiers caractères de chaque dictée du jour et, après nettoyage automatique ou correction par la liste de mots, le texte avant et après la modification. Selon la [politique](https://getspeakup.app/privacy), il n’est jamais transmis, mais il peut figurer dans une sauvegarde de l’iPhone."
         ]
       },
       vsAlternatives: {
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Lee la lista de conexiones de red antes de usarla para trabajo confidencial.**",
         items: [
           "Licencia: la activación envía la clave y el nombre del equipo, que en Mac suele incluir tu nombre de pila, al servidor de SpeakUp y después al proveedor de pagos Creem ([política de privacidad](https://getspeakup.app/privacy)).",
-          "Demo de voz: la demostración de la web envía audio al servidor del fabricante para transcribirlo; es distinta de las apps.",
+          "Demo de voz: la demostración de la web envía audio a Cloudflare para transcribirlo; es distinta de las apps.",
           "Señales de uso: las apps envían recuentos anónimos de eventos, sin audio, texto ni identificador de dispositivo; la [política de privacidad](https://getspeakup.app/privacy) dice que por ahora no se pueden desactivar.",
           "Precisión: los [términos](https://getspeakup.app/terms) indican que la transcripción puede contener errores; revisa el texto antes de confiar en él, sobre todo en asuntos médicos, legales o financieros.",
           "Alternativas: [Handy](/es/power-local-llm/handy-review) si quieres código abierto, [VoiceInk](/es/power-local-llm/voiceink-review) como app de Mac bajo GPL."
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Datos y privacidad",
         content: [
           "**Según la política de privacidad, el audio no sale del dispositivo y se descarta tras procesarlo; la app de Mac no guarda transcripciones.**",
-          "La app de Mac se conecta para la descarga única del modelo (de getspeakup.app, con Hugging Face como alternativa), la búsqueda de actualizaciones que puedes desactivar, la licencia y las señales de uso. La app de Windows se conecta de forma parecida y guarda un registro de diagnóstico sin texto dictado, que incluye el nombre de la app de destino y solo se envía si tú lo envías; los comentarios voluntarios se resumen con un servicio de IA y se almacenan en Cloudflare. En iPhone, un registro en el dispositivo guarda los primeros 50 caracteres de cada dictado del día, que según la [política](https://getspeakup.app/privacy) nunca se transmiten."
+          "La app de Mac se conecta para la descarga única del modelo (de getspeakup.app, con Hugging Face como alternativa), la búsqueda de actualizaciones que puedes desactivar, la licencia y las señales de uso. La app de Windows se conecta de forma parecida y guarda un registro de diagnóstico sin texto dictado, que incluye el nombre de la app de destino y solo se envía si tú lo envías; los comentarios voluntarios se resumen con un servicio de IA y se almacenan en Cloudflare. En iPhone, un registro en el dispositivo guarda los primeros 50 caracteres de cada dictado del día y, tras la limpieza automática o las correcciones de la lista de palabras, el texto antes y después del cambio. Según la [política](https://getspeakup.app/privacy) nunca se transmite, pero puede formar parte de una copia de seguridad del iPhone."
         ]
       },
       vsAlternatives: {
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**Leia a lista de conexões de rede antes de usar o app em trabalho confidencial.**",
         items: [
           "Licença: a ativação envia a chave e o nome do computador, que no Mac costuma incluir seu primeiro nome, ao servidor do SpeakUp e depois ao provedor de pagamentos Creem ([política de privacidade](https://getspeakup.app/privacy)).",
-          "Demo de voz: a demonstração do site envia áudio ao servidor do desenvolvedor para transcrição; ela é separada dos apps.",
+          "Demo de voz: a demonstração do site envia áudio à Cloudflare para transcrição; ela é separada dos apps.",
           "Sinais de uso: os apps enviam contagens anônimas de eventos, sem áudio, texto ou ID do aparelho; a [política de privacidade](https://getspeakup.app/privacy) diz que por enquanto não dá para desativá-las.",
           "Precisão: os [termos](https://getspeakup.app/terms) dizem que a transcrição pode conter erros; revise o texto antes de confiar nele, principalmente em assuntos médicos, jurídicos ou financeiros.",
           "Alternativas: [Handy](/pt/power-local-llm/handy-review) para código aberto, [VoiceInk](/pt/power-local-llm/voiceink-review) como app de Mac sob GPL."
@@ -1904,7 +1904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Dados e privacidade",
         content: [
           "**Segundo a política de privacidade, o áudio não sai do aparelho e é descartado após o processamento; o app de Mac não guarda transcrições.**",
-          "O app para Mac se conecta para o download único do modelo (de getspeakup.app, com Hugging Face como reserva), verificações de atualização que você pode desligar, licença e sinais de uso. O app para Windows se conecta de forma parecida e mantém um registro de diagnóstico sem texto ditado, que inclui o nome do app de destino e só é enviado se você enviar; comentários opcionais são resumidos por um serviço de IA e armazenados na Cloudflare. No iPhone, um registro no aparelho guarda os primeiros 50 caracteres de cada ditado do dia, que segundo a [política](https://getspeakup.app/privacy) nunca são transmitidos."
+          "O app para Mac se conecta para o download único do modelo (de getspeakup.app, com Hugging Face como reserva), verificações de atualização que você pode desligar, licença e sinais de uso. O app para Windows se conecta de forma parecida e mantém um registro de diagnóstico sem texto ditado, que inclui o nome do app de destino e só é enviado se você enviar; comentários opcionais são resumidos por um serviço de IA e armazenados na Cloudflare. No iPhone, um registro no aparelho guarda os primeiros 50 caracteres de cada ditado do dia e, após limpeza automática ou correções da lista de palavras, o texto antes e depois da alteração. Segundo a [política](https://getspeakup.app/privacy), ele nunca é transmitido, mas pode fazer parte de um backup do iPhone."
         ]
       },
       vsAlternatives: {
@@ -2140,7 +2140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**機密の仕事に使う前に、通信の一覧を読んでください。**",
         items: [
           "ライセンス確認：有効化の際、キーとコンピューター名（Macでは下の名前を含むことが多い）がSpeakUpのサーバーを経て決済事業者Creemに送られます（[プライバシーポリシー](https://getspeakup.app/privacy)）。",
-          "音声デモ：公式サイトのデモは文字起こしのため音声を開発元のサーバーに送ります。アプリとは別です。",
+          "音声デモ：公式サイトのデモは文字起こしのため音声をCloudflareに送ります。アプリとは別です。",
           "利用シグナル：アプリは音声・テキスト・端末IDを含まない匿名のイベント件数を送信します。[プライバシーポリシー](https://getspeakup.app/privacy)によると、現在は無効にできません。",
           "精度：[利用規約](https://getspeakup.app/terms)は文字起こしに誤りが含まれる場合があるとしています。特に医療・法律・金融の内容は、確認してから使ってください。",
           "代替：オープンソースなら[Handy](/ja/power-local-llm/handy-review)、GPLのMacアプリなら[VoiceInk](/ja/power-local-llm/voiceink-review)。"
@@ -2281,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "データとプライバシー",
         content: [
           "**プライバシーポリシーによると、音声は端末から出ず処理後に破棄され、Mac版は文字起こしを保存しません。**",
-          "Mac版は初回のモデルダウンロード（getspeakup.app、予備はHugging Face）、オフにできる更新確認、ライセンス確認、利用シグナルのために接続します。Windows版も同様に接続し、入力先アプリ名を含み入力テキストは含まない診断ログを保持します。ログは利用者が送信した場合のみ送られます。任意のフィードバックはAIサービスで要約され、Cloudflareに保存されます。iPhoneでは端末内の診断ログに当日の各音声入力の最初の50文字が残り、[ポリシー](https://getspeakup.app/privacy)によると送信されません。"
+          "Mac版は初回のモデルダウンロード（getspeakup.app、予備はHugging Face）、オフにできる更新確認、ライセンス確認、利用シグナルのために接続します。Windows版も同様に接続し、入力先アプリ名を含み入力テキストは含まない診断ログを保持します。ログは利用者が送信した場合のみ送られます。任意のフィードバックはAIサービスで要約され、Cloudflareに保存されます。iPhoneでは端末内の診断ログに当日の各音声入力の最初の50文字と、自動整形や単語リストで修正された場合は変更前後の文章が残ります。[ポリシー](https://getspeakup.app/privacy)によると送信されませんが、iPhoneのバックアップに含まれることがあります。"
         ]
       },
       vsAlternatives: {
@@ -2517,7 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**用于保密工作前，请先看完联网项目清单。**",
         items: [
           "许可证验证：激活时会把密钥和电脑名称（Mac 上常含您的名字）发送到 SpeakUp 服务器，再转给支付商 Creem（[隐私政策](https://getspeakup.app/privacy)）。",
-          "语音演示：官网的演示会把音频发送到开发者服务器转写，与应用本身无关。",
+          "语音演示：官网的演示会把音频发送到 Cloudflare 转写，与应用本身无关。",
           "使用信号：应用发送匿名事件计数，不含音频、文字或设备 ID；[隐私政策](https://getspeakup.app/privacy)称目前无法关闭。",
           "准确性：[服务条款](https://getspeakup.app/terms)称转写可能有错误，依赖前请核对文字，尤其是医疗、法律或财务内容。",
           "替代方案：想要开源可看 [Handy](/zh/power-local-llm/handy-review)，GPL 许可的 Mac 应用可看 [VoiceInk](/zh/power-local-llm/voiceink-review)。"
@@ -2658,7 +2658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "数据与隐私",
         content: [
           "**据隐私政策，音频不离开设备，处理后即丢弃；Mac 应用不保存转写内容。**",
-          "Mac 版为一次性模型下载（getspeakup.app，备用 Hugging Face）、可关闭的更新检查、许可证验证和使用信号而联网。Windows 版联网方式类似，并保留不含听写文字的诊断日志，其中包含目标应用名称，只有您主动发送才会传出；可选的反馈信息会用 AI 服务做摘要并存储在 Cloudflare。iPhone 上的设备内诊断日志保存当天每次听写的前 50 个字符，[政策](https://getspeakup.app/privacy)称从不传输。"
+          "Mac 版为一次性模型下载（getspeakup.app，备用 Hugging Face）、可关闭的更新检查、许可证验证和使用信号而联网。Windows 版联网方式类似，并保留不含听写文字的诊断日志，其中包含目标应用名称，只有您主动发送才会传出；可选的反馈信息会用 AI 服务做摘要并存储在 Cloudflare。iPhone 上的设备内诊断日志保存当天每次听写的前 50 个字符；若经过自动整理或词表修正，还会保存修改前后的文字。[政策](https://getspeakup.app/privacy)称从不传输，但它可能包含在 iPhone 备份中。"
         ]
       },
       vsAlternatives: {
@@ -2894,7 +2894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**اقرأ قائمة اتصالات الشبكة قبل الاعتماد على التطبيق في العمل السرّي.**",
         items: [
           "فحص الترخيص: يرسل التفعيل المفتاح واسم الحاسوب، الذي يتضمن على Mac غالبًا اسمك الأول، إلى خادم SpeakUp ثم إلى مزوّد الدفع Creem ([سياسة الخصوصية](https://getspeakup.app/privacy)).",
-          "العرض الصوتي: العرض التجريبي في الموقع يرسل الصوت إلى خادم المطوّر لتحويله، وهو منفصل عن التطبيقات.",
+          "العرض الصوتي: العرض التجريبي في الموقع يرسل الصوت إلى Cloudflare لتحويله، وهو منفصل عن التطبيقات.",
           "إشارات الاستخدام: ترسل التطبيقات أعداد أحداث مجهولة دون صوت أو نص أو معرّف جهاز، وتقول [سياسة الخصوصية](https://getspeakup.app/privacy) إنه لا يمكن إيقافها حاليًا.",
           "الدقة: تنص [الشروط](https://getspeakup.app/terms) على أن التحويل قد يحتوي أخطاء، فراجع النص قبل الاعتماد عليه، خصوصًا في الأمور الطبية أو القانونية أو المالية.",
           "بدائل: [Handy](/ar/power-local-llm/handy-review) إن أردت المصدر المفتوح، و[VoiceInk](/ar/power-local-llm/voiceink-review) كتطبيق Mac برخصة GPL."
@@ -3035,7 +3035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "البيانات والخصوصية",
         content: [
           "**وفق سياسة الخصوصية يبقى الصوت على الجهاز ويُتلف بعد المعالجة، ولا يحفظ تطبيق Mac نصوصًا.**",
-          "يتصل تطبيق Mac لتنزيل النموذج مرة واحدة (من getspeakup.app مع Hugging Face احتياطًا)، وفحص التحديثات الذي يمكن إيقافه، وفحص الترخيص، وإشارات الاستخدام. ويتصل تطبيق Windows بطريقة مشابهة ويحتفظ بسجل تشخيص دون النص المُملى، يتضمن اسم التطبيق المستهدف ولا يُرسل إلا إذا أرسلته، أما رسائل الملاحظات الاختيارية فتُلخَّص بخدمة ذكاء اصطناعي وتُخزَّن لدى Cloudflare. وعلى iPhone يحتفظ سجل تشخيص على الجهاز بأول 50 حرفًا من كل إملاء في اليوم الحالي، وتقول [السياسة](https://getspeakup.app/privacy) إنه لا يُرسل أبدًا."
+          "يتصل تطبيق Mac لتنزيل النموذج مرة واحدة (من getspeakup.app مع Hugging Face احتياطًا)، وفحص التحديثات الذي يمكن إيقافه، وفحص الترخيص، وإشارات الاستخدام. ويتصل تطبيق Windows بطريقة مشابهة ويحتفظ بسجل تشخيص دون النص المُملى، يتضمن اسم التطبيق المستهدف ولا يُرسل إلا إذا أرسلته، أما رسائل الملاحظات الاختيارية فتُلخَّص بخدمة ذكاء اصطناعي وتُخزَّن لدى Cloudflare. وعلى iPhone يحتفظ سجل تشخيص على الجهاز بأول 50 حرفًا من كل إملاء في اليوم الحالي، وبالنص قبل التعديل وبعده عند التنقيح التلقائي أو التصحيح بقائمة الكلمات. وتقول [السياسة](https://getspeakup.app/privacy) إنه لا يُرسل أبدًا، لكنه قد يُضمَّن في النسخة الاحتياطية لجهاز iPhone."
         ]
       },
       vsAlternatives: {
@@ -3271,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: "**기밀 업무에 쓰기 전에 네트워크 연결 목록을 확인하세요.**",
         items: [
           "라이선스 확인: 활성화 때 키와 컴퓨터 이름(Mac에서는 이름이 포함되는 경우가 많음)이 SpeakUp 서버를 거쳐 결제사 Creem에 전달됩니다([개인정보 처리방침](https://getspeakup.app/privacy)).",
-          "음성 데모: 웹사이트 데모는 받아쓰기를 위해 오디오를 개발자 서버로 보내며, 앱과는 별개입니다.",
+          "음성 데모: 웹사이트 데모는 받아쓰기를 위해 오디오를 Cloudflare로 보내며, 앱과는 별개입니다.",
           "사용 신호: 앱은 오디오, 텍스트, 기기 ID 없이 익명 이벤트 횟수를 보냅니다. [개인정보 처리방침](https://getspeakup.app/privacy)에 따르면 현재 끌 수 없습니다.",
           "정확도: [이용약관](https://getspeakup.app/terms)은 받아쓰기에 오류가 있을 수 있다고 밝힙니다. 특히 의료, 법률, 금융 내용은 확인한 뒤 사용하세요.",
           "대안: 오픈소스라면 [Handy](/ko/power-local-llm/handy-review), GPL Mac 앱은 [VoiceInk](/ko/power-local-llm/voiceink-review)."
@@ -3412,7 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "데이터와 개인정보",
         content: [
           "**개인정보 처리방침에 따르면 오디오는 기기를 벗어나지 않고 처리 후 폐기되며, Mac 앱은 받아쓴 내용을 저장하지 않습니다.**",
-          "Mac 앱은 최초 모델 다운로드(getspeakup.app, 대체 경로 Hugging Face), 끌 수 있는 업데이트 확인, 라이선스, 사용 신호를 위해 연결합니다. Windows 앱도 비슷하게 연결하며, 받아쓴 글은 없고 대상 앱 이름이 담긴 진단 로그를 보관합니다. 로그는 사용자가 보낼 때만 전송됩니다. 선택 사항인 의견 메시지는 AI 서비스로 요약되어 Cloudflare에 저장됩니다. iPhone의 기기 내 진단 로그에는 당일 받아쓰기마다 앞 50자가 남으며, [정책](https://getspeakup.app/privacy)에 따르면 전송되지 않습니다."
+          "Mac 앱은 최초 모델 다운로드(getspeakup.app, 대체 경로 Hugging Face), 끌 수 있는 업데이트 확인, 라이선스, 사용 신호를 위해 연결합니다. Windows 앱도 비슷하게 연결하며, 받아쓴 글은 없고 대상 앱 이름이 담긴 진단 로그를 보관합니다. 로그는 사용자가 보낼 때만 전송됩니다. 선택 사항인 의견 메시지는 AI 서비스로 요약되어 Cloudflare에 저장됩니다. iPhone의 기기 내 진단 로그에는 당일 받아쓰기마다 앞 50자가 남고, 자동 정리나 단어 목록으로 수정된 경우에는 변경 전후의 글도 남습니다. [정책](https://getspeakup.app/privacy)에 따르면 전송되지 않지만 iPhone 백업에 포함될 수 있습니다."
         ]
       },
       vsAlternatives: {

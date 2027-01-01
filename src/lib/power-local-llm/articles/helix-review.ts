@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install Helix",
         content: "**Check the licence, the memory budget and the version check before you install.**",
         items: [
-          "Not up front: the [README](https://github.com/helixml/helix) describes free use for small users, while the [install docs](https://helix.ml/docs/deploy-linux-kubernetes) require a licence key.",
+          "Licence: the [README](https://github.com/helixml/helix) describes free use for small users, while the [install docs](https://helix.ml/docs/deploy-linux-kubernetes) require a licence key.",
           "Known problems, as open user reports: one asks for a [private security contact](https://github.com/helixml/helix/issues/3520), another says finished [task workspaces filled a disk](https://github.com/helixml/helix/issues/3461).",
           "Be careful: the [ping source code](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go) sends version, app count, user count and a deployment ID to the maker every hour unless disabled.",
           "Alternatives: [OpenHands](/power-local-llm/openhands-review), [Goose](/power-local-llm/goose-review) or [Agent Zero](/power-local-llm/agent-zero-review) if you want one free agent rather than a fleet platform."
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Vor der Installation von Helix",
         content: "**Prüfen Sie vor der Installation Lizenz, Speicherbedarf und Versionscheck.**",
         items: [
-          "Nicht sofort sichtbar: Das [README](https://github.com/helixml/helix) beschreibt kostenlose Nutzung für kleine Anwender, die [Installationsanleitung](https://helix.ml/docs/deploy-linux-kubernetes) verlangt einen Lizenzschlüssel.",
+          "Lizenz: Das [README](https://github.com/helixml/helix) beschreibt kostenlose Nutzung für kleine Anwender, die [Installationsanleitung](https://helix.ml/docs/deploy-linux-kubernetes) verlangt einen Lizenzschlüssel.",
           "Bekannte Probleme als offene Nutzermeldungen: Eine bittet um einen [privaten Sicherheitskontakt](https://github.com/helixml/helix/issues/3520), eine andere berichtet, dass [Aufgaben-Arbeitsverzeichnisse eine Festplatte füllten](https://github.com/helixml/helix/issues/3461).",
           "Vorsicht: Der [Ping-Quellcode](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go) sendet stündlich Version, App-Anzahl, Nutzeranzahl und eine Deployment-ID an den Hersteller, sofern nicht deaktiviert.",
           "Alternativen: [OpenHands](/de/power-local-llm/openhands-review), [Goose](/de/power-local-llm/goose-review) oder [Agent Zero](/de/power-local-llm/agent-zero-review), wenn Sie einen kostenlosen Einzelagenten statt einer Flottenplattform wollen."
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer Helix",
         content: "**Vérifiez la licence, la mémoire nécessaire et la vérification de version avant d’installer.**",
         items: [
-          "Pas visible d’emblée : le [README](https://github.com/helixml/helix) décrit un usage gratuit pour les petits utilisateurs, tandis que la [documentation d’installation](https://helix.ml/docs/deploy-linux-kubernetes) exige une clé de licence.",
+          "Licence : le [README](https://github.com/helixml/helix) décrit un usage gratuit pour les petits utilisateurs, tandis que la [documentation d’installation](https://helix.ml/docs/deploy-linux-kubernetes) exige une clé de licence.",
           "Problèmes connus, sous forme de signalements ouverts d’utilisateurs : l’un demande un [contact de sécurité privé](https://github.com/helixml/helix/issues/3520), un autre dit que des [espaces de travail terminés ont rempli un disque](https://github.com/helixml/helix/issues/3461).",
           "Prudence : le [code du ping](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go) envoie chaque heure à l’éditeur la version, le nombre d’apps et d’utilisateurs et un identifiant de déploiement, sauf désactivation.",
           "Alternatives : [OpenHands](/fr/power-local-llm/openhands-review), [Goose](/fr/power-local-llm/goose-review) ou [Agent Zero](/fr/power-local-llm/agent-zero-review) si vous voulez un agent gratuit plutôt qu’une plateforme de flotte."
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar Helix",
         content: "**Revisa la licencia, la memoria necesaria y la comprobación de versión antes de instalar.**",
         items: [
-          "No se ve de entrada: el [README](https://github.com/helixml/helix) describe uso gratuito para usuarios pequeños, pero la [documentación de instalación](https://helix.ml/docs/deploy-linux-kubernetes) exige una clave de licencia.",
+          "Licencia: el [README](https://github.com/helixml/helix) describe uso gratuito para usuarios pequeños, pero la [documentación de instalación](https://helix.ml/docs/deploy-linux-kubernetes) exige una clave de licencia.",
           "Problemas conocidos, como avisos abiertos de usuarios: uno pide un [contacto privado de seguridad](https://github.com/helixml/helix/issues/3520) y otro dice que [espacios de trabajo terminados llenaron un disco](https://github.com/helixml/helix/issues/3461).",
           "Cuidado: el [código del ping](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go) envía cada hora al fabricante la versión, el número de apps y usuarios y un identificador de despliegue, salvo que se desactive.",
           "Alternativas: [OpenHands](/es/power-local-llm/openhands-review), [Goose](/es/power-local-llm/goose-review) o [Agent Zero](/es/power-local-llm/agent-zero-review) si quieres un agente gratuito en vez de una plataforma de flota."
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o Helix",
         content: "**Confira a licença, a memória necessária e a checagem de versão antes de instalar.**",
         items: [
-          "Não aparece de cara: o [README](https://github.com/helixml/helix) descreve uso gratuito para pequenos usuários, mas a [documentação de instalação](https://helix.ml/docs/deploy-linux-kubernetes) exige uma chave de licença.",
+          "Licença: o [README](https://github.com/helixml/helix) descreve uso gratuito para pequenos usuários, mas a [documentação de instalação](https://helix.ml/docs/deploy-linux-kubernetes) exige uma chave de licença.",
           "Problemas conhecidos, como relatos abertos de usuários: um pede um [contato privado de segurança](https://github.com/helixml/helix/issues/3520) e outro diz que [áreas de trabalho concluídas encheram um disco](https://github.com/helixml/helix/issues/3461).",
           "Cuidado: o [código do ping](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go) envia de hora em hora ao fabricante a versão, o número de apps e usuários e um ID de implantação, a menos que seja desativado.",
           "Alternativas: [OpenHands](/pt/power-local-llm/openhands-review), [Goose](/pt/power-local-llm/goose-review) ou [Agent Zero](/pt/power-local-llm/agent-zero-review) se você quer um agente gratuito em vez de uma plataforma de frota."
@@ -2183,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Helixを入れる前に",
         content: "**導入前にライセンス、必要メモリ、バージョン確認の設定を確認してください。**",
         items: [
-          "見落としやすい点：[README](https://github.com/helixml/helix)は小規模利用を無料と説明していますが、[導入文書](https://helix.ml/docs/deploy-linux-kubernetes)はライセンスキーを求めています。",
+          "ライセンス：[README](https://github.com/helixml/helix)は小規模利用を無料と説明していますが、[導入文書](https://helix.ml/docs/deploy-linux-kubernetes)はライセンスキーを求めています。",
           "既知の問題（利用者の未解決の報告）：[非公開のセキュリティ連絡先](https://github.com/helixml/helix/issues/3520)を求めるものと、[完了したタスクの作業領域でディスクが埋まった](https://github.com/helixml/helix/issues/3461)とするものがあります。",
           "注意：[ping のソースコード](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go)は、無効にしない限り、バージョン、アプリ数、利用者数、デプロイIDを1時間ごとに開発元へ送ります。",
           "代替候補：群管理基盤ではなく無料の単体エージェントが欲しいなら、[OpenHands](/ja/power-local-llm/openhands-review)、[Goose](/ja/power-local-llm/goose-review)、[Agent Zero](/ja/power-local-llm/agent-zero-review)があります。"
@@ -2574,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 Helix 之前",
         content: "**安装前请确认许可证、内存需求和版本检查设置。**",
         items: [
-          "容易忽略：[README](https://github.com/helixml/helix) 说小型用户可免费使用，而[安装文档](https://helix.ml/docs/deploy-linux-kubernetes)要求许可证密钥。",
+          "许可证：[README](https://github.com/helixml/helix) 说小型用户可免费使用，而[安装文档](https://helix.ml/docs/deploy-linux-kubernetes)要求许可证密钥。",
           "已知问题（用户提交、尚未关闭）：一条要求[私密安全联系方式](https://github.com/helixml/helix/issues/3520)，另一条称[已完成任务的工作目录占满了磁盘](https://github.com/helixml/helix/issues/3461)。",
           "注意：[ping 源代码](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go)显示，除非关闭，否则每小时向厂商发送版本、应用数量、用户数量和部署 ID。",
           "替代方案：如果只需要一个免费的单体智能体而非集群平台，可看 [OpenHands](/zh/power-local-llm/openhands-review)、[Goose](/zh/power-local-llm/goose-review) 或 [Agent Zero](/zh/power-local-llm/agent-zero-review)。"
@@ -2965,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت Helix",
         content: "**تحقق من الرخصة والذاكرة المطلوبة وفحص الإصدار قبل التثبيت.**",
         items: [
-          "ما لا يظهر أولا: يصف ملف [README](https://github.com/helixml/helix) استخداما مجانيا للمستخدمين الصغار، بينما يشترط [توثيق التثبيت](https://helix.ml/docs/deploy-linux-kubernetes) مفتاح رخصة.",
+          "الترخيص: يصف ملف [README](https://github.com/helixml/helix) استخداما مجانيا للمستخدمين الصغار، بينما يشترط [توثيق التثبيت](https://helix.ml/docs/deploy-linux-kubernetes) مفتاح رخصة.",
           "مشكلات معروفة على شكل بلاغات مفتوحة من مستخدمين: أحدها يطلب [قناة أمنية خاصة](https://github.com/helixml/helix/issues/3520)، وآخر يقول إن [مجلدات عمل المهام المنتهية ملأت القرص](https://github.com/helixml/helix/issues/3461).",
           "تنبيه: تُظهر [شيفرة الـ ping](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go) إرسال الإصدار وعدد التطبيقات والمستخدمين ومعرّف النشر إلى الشركة كل ساعة ما لم يُعطَّل.",
           "البدائل: [OpenHands](/ar/power-local-llm/openhands-review) أو [Goose](/ar/power-local-llm/goose-review) أو [Agent Zero](/ar/power-local-llm/agent-zero-review) إن أردت وكيلا مجانيا واحدا بدلا من منصة لإدارة مجموعة وكلاء."
@@ -3356,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Helix 설치 전에",
         content: "**설치 전에 라이선스, 필요한 메모리, 버전 확인 설정을 점검하십시오.**",
         items: [
-          "처음에 드러나지 않는 점: [README](https://github.com/helixml/helix)는 소규모 사용자의 무료 이용을 설명하지만 [설치 문서](https://helix.ml/docs/deploy-linux-kubernetes)는 라이선스 키를 요구합니다.",
+          "라이선스: [README](https://github.com/helixml/helix)는 소규모 사용자의 무료 이용을 설명하지만 [설치 문서](https://helix.ml/docs/deploy-linux-kubernetes)는 라이선스 키를 요구합니다.",
           "알려진 문제(해결되지 않은 사용자 신고): 하나는 [비공개 보안 연락처](https://github.com/helixml/helix/issues/3520)를 요청하고, 다른 하나는 [완료된 작업 폴더가 디스크를 채웠다](https://github.com/helixml/helix/issues/3461)고 합니다.",
           "주의: [ping 소스 코드](https://github.com/helixml/helix/blob/main/api/pkg/version/ping.go)에 따르면 끄지 않는 한 버전, 앱 수, 사용자 수, 배포 ID가 매시간 개발사로 전송됩니다.",
           "대안: 플릿 플랫폼 대신 무료 단일 에이전트를 원하면 [OpenHands](/ko/power-local-llm/openhands-review), [Goose](/ko/power-local-llm/goose-review), [Agent Zero](/ko/power-local-llm/agent-zero-review)가 있습니다."

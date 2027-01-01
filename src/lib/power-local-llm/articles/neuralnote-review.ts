@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Features the Sources Describe",
+        label: "Features",
         anchor: "key-features"
       },
       {
@@ -219,7 +219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Details: "None found"
           }
         ],
-        note: "Release 2.2.1 of 29 November 2026. Changes on the main branch after it were not in a release when this was read."
+        note: "Release 2.2.1 of 29 November 2026. Later changes on the main branch are not part of it."
       },
       setup: {
         id: "setup",
@@ -544,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Funktionen laut den Quellen",
+        label: "Funktionen",
         anchor: "key-features"
       },
       {
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Angaben: "Keine gefunden"
           }
         ],
-        note: "Release 2.2.1 vom 29. November 2026. Spätere Änderungen im Hauptzweig waren beim Lesen noch nicht veröffentlicht."
+        note: "Release 2.2.1 vom 29. November 2026. Spätere Änderungen im Hauptzweig sind darin nicht enthalten."
       },
       setup: {
         id: "setup",
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Fonctions décrites par les sources",
+        label: "Fonctionnalités",
         anchor: "key-features"
       },
       {
@@ -1043,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Détails": "Aucune trouvée"
           }
         ],
-        note: "Version 2.2.1 du 29 novembre 2026. Les changements ultérieurs de la branche principale n’étaient pas encore publiés."
+        note: "Version 2.2.1 du 29 novembre 2026. Les changements ultérieurs de la branche principale n’en font pas partie."
       },
       setup: {
         id: "setup",
@@ -1278,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Funciones que describen las fuentes",
+        label: "Funciones",
         anchor: "key-features"
       },
       {
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Detalles: "No se encontró ninguna"
           }
         ],
-        note: "Versión 2.2.1 del 29 de noviembre de 2026. Los cambios posteriores de la rama principal aún no estaban publicados."
+        note: "Versión 2.2.1 del 29 de noviembre de 2026. Los cambios posteriores de la rama principal no están incluidos."
       },
       setup: {
         id: "setup",
@@ -1645,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Recursos descritos pelas fontes",
+        label: "Recursos",
         anchor: "key-features"
       },
       {
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Detalhes: "Nenhuma encontrada"
           }
         ],
-        note: "Versão 2.2.1 de 29 de novembro de 2026. Mudanças posteriores do ramo principal ainda não tinham sido lançadas."
+        note: "Versão 2.2.1 de 29 de novembro de 2026. Mudanças posteriores do ramo principal não fazem parte dela."
       },
       setup: {
         id: "setup",
@@ -2012,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "情報源が説明する機能",
+        label: "機能",
         anchor: "key-features"
       },
       {
@@ -2144,7 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "内容": "見つかりません"
           }
         ],
-        note: "2.2.1は2026年11月29日公開です。以後のmainブランチの変更は確認時点で未リリースでした。"
+        note: "2.2.1は2026年11月29日公開です。以後のmainブランチの変更は含まれていません。"
       },
       setup: {
         id: "setup",
@@ -2379,7 +2379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "资料中描述的功能",
+        label: "功能",
         anchor: "key-features"
       },
       {
@@ -2511,7 +2511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "说明": "未找到"
           }
         ],
-        note: "2.2.1 发布于 2026 年 11 月 29 日。此后主分支的改动在查阅时尚未发布。"
+        note: "2.2.1 发布于 2026 年 11 月 29 日。此后主分支的改动不包含在其中。"
       },
       setup: {
         id: "setup",
@@ -2746,7 +2746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "الميزات التي تصفها المصادر",
+        label: "الميزات",
         anchor: "key-features"
       },
       {
@@ -2878,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التفاصيل": "لم توجد"
           }
         ],
-        note: "الإصدار 2.2.1 بتاريخ 29 نوفمبر 2026. تغييرات الفرع الرئيسي اللاحقة لم تكن قد صدرت وقت القراءة."
+        note: "الإصدار 2.2.1 بتاريخ 29 نوفمبر 2026. ولا يتضمن تغييرات الفرع الرئيسي اللاحقة."
       },
       setup: {
         id: "setup",
@@ -3113,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "자료에 설명된 기능",
+        label: "기능",
         anchor: "key-features"
       },
       {
@@ -3245,7 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "내용": "찾지 못함"
           }
         ],
-        note: "2.2.1은 2026년 11월 29일 출시입니다. 이후 메인 브랜치 변경은 확인 시점에 아직 출시되지 않았습니다."
+        note: "2.2.1은 2026년 11월 29일 출시입니다. 이후 메인 브랜치의 변경 사항은 포함되어 있지 않습니다."
       },
       setup: {
         id: "setup",

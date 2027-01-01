@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot is a free, open-source desktop app where named AI Bots work on your computer, and its Android app lets you start tasks, approve steps and see results from the phone.** [The maker’s site](https://pibot.space) lists a local model through Ollama among its options and links an Android APK on its download page, and the [README](https://github.com/pibotspace/PiBot) names the Apache License 2.0.`,
           `${factsLine('pibot', 'en', LABELS.en)}`,
-          `Skip it if you want an assistant that lives on the phone: the Android app links to the PiBot desktop app on your computer. The [release notes](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) describe an optional phone-control mode, off by default, in which a Bot can see the screen, tap and type, and the site says Windows commands are not isolated, so every command is confirmed.`,
+          `Skip it if you want an assistant that lives on the phone: the Android app links to the PiBot desktop app on your computer. The [release notes](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) describe an optional phone-control mode, off by default, in which a Bot can see the screen, tap and type. On a Windows desktop, command isolation through WSL2 or the native Windows sandbox has to be switched on, per the [user guide](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows).`,
         ],
       },
       picksTable: {
@@ -898,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot ist eine kostenlose, quelloffene Desktop-App, in der benannte KI-Bots auf Ihrem Computer arbeiten, und mit der Android-App starten Sie Aufgaben, geben Schritte frei und sehen Ergebnisse auf dem Smartphone.** [Die Website des Herstellers](https://pibot.space) führt ein lokales Modell über Ollama unter den Optionen auf und verlinkt auf der Download-Seite eine Android-APK, und die [README](https://github.com/pibotspace/PiBot) nennt die Apache License 2.0.`,
           `${factsLine('pibot', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Assistenten wollen, der auf dem Smartphone lebt: Die Android-App verbindet sich mit der PiBot-Desktop-App auf Ihrem Computer. Die [Versionshinweise](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) beschreiben einen optionalen Smartphone-Steuerungsmodus, standardmäßig aus, in dem ein Bot den Bildschirm sehen, tippen und schreiben kann, und die Website sagt, Windows-Befehle seien nicht isoliert, daher werde jeder Befehl bestätigt.`,
+          `Verzichten Sie darauf, wenn Sie einen Assistenten wollen, der auf dem Smartphone lebt: Die Android-App verbindet sich mit der PiBot-Desktop-App auf Ihrem Computer. Die [Versionshinweise](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) beschreiben einen optionalen Smartphone-Steuerungsmodus, standardmäßig aus, in dem ein Bot den Bildschirm sehen, tippen und schreiben kann. Auf einem Windows-Rechner muss die Befehlsisolation über WSL2 oder die native Windows-Sandbox laut [Benutzerhandbuch](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows) eingeschaltet werden.`,
         ],
       },
       picksTable: {
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot est une application de bureau gratuite et open source où des bots IA nommés travaillent sur votre ordinateur, et son application Android vous permet de lancer des tâches, de valider des étapes et de voir les résultats depuis le téléphone.** [Le site de l’éditeur](https://pibot.space) cite un modèle local via Ollama parmi ses options et lie un APK Android sur sa page de téléchargement, et le [README](https://github.com/pibotspace/PiBot) cite l’Apache License 2.0.`,
           `${factsLine('pibot', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un assistant qui vit sur le téléphone : l’application Android se relie à l’application de bureau PiBot sur votre ordinateur. Les [notes de version](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) décrivent un mode optionnel de contrôle du téléphone, désactivé par défaut, où un bot peut voir l’écran, toucher et saisir du texte, et le site indique que les commandes Windows ne sont pas isolées, donc chaque commande est confirmée.`,
+          `Passez votre chemin si vous voulez un assistant qui vit sur le téléphone : l’application Android se relie à l’application de bureau PiBot sur votre ordinateur. Les [notes de version](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) décrivent un mode optionnel de contrôle du téléphone, désactivé par défaut, où un bot peut voir l’écran, toucher et saisir du texte. Sur un ordinateur Windows, l’isolation des commandes via WSL2 ou le bac à sable Windows natif doit être activée, selon le [guide d’utilisation](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows).`,
         ],
       },
       picksTable: {
@@ -1458,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBotは、名前を付けたAI Botがパソコン上で動く無料のオープンソースのデスクトップアプリで、AndroidアプリからはスマホでタスクをBotに指示し、手順を承認し、結果を確認できます。** [開発元のサイト](https://pibot.space)は選択肢の1つとしてOllama経由のローカルモデルを挙げ、ダウンロードページにAndroidのAPKをリンクしており、[README](https://github.com/pibotspace/PiBot)にはApache License 2.0と記載されています。`,
           `${factsLine('pibot', 'ja', LABELS.ja)}`,
-          `スマホの中で動くアシスタントがほしい場合は向きません。Androidアプリは、パソコン上のPiBotデスクトップアプリとつながって使います。[リリースノート](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0)には、Botが画面を見て、タップし、入力できる任意のスマホ操作モード（既定ではオフ）が書かれており、サイトによるとWindowsのコマンドは分離されないため、すべてのコマンドが確認されます。`,
+          `スマホの中で動くアシスタントがほしい場合は向きません。Androidアプリは、パソコン上のPiBotデスクトップアプリとつながって使います。[リリースノート](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0)には、Botが画面を見て、タップし、入力できる任意のスマホ操作モード（既定ではオフ）が書かれており。[ユーザーガイド](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows)によると、WindowsのパソコンではWSL2またはWindows標準サンドボックスによるコマンド分離を自分で有効にする必要があります。`,
         ],
       },
       picksTable: {
@@ -1738,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot 是一款免费的开源桌面应用，多个有名字的 AI Bot 在你的电脑上工作，而它的安卓应用让你在手机上发起任务、批准步骤并查看结果。** [开发者网站](https://pibot.space)把通过 Ollama 使用本地模型列为选项之一，并在下载页面链接了安卓 APK，[README](https://github.com/pibotspace/PiBot) 标明 Apache License 2.0。`,
           `${factsLine('pibot', 'zh', LABELS.zh)}`,
-          `如果你想要一个住在手机里的助手，就不适合：安卓应用要连接你电脑上的 PiBot 桌面应用。[发布说明](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0)描述了一个可选的手机控制模式（默认关闭），开启后 Bot 可以查看屏幕、点按和输入；网站还说 Windows 上的命令没有隔离，所以每条命令都会请你确认。`,
+          `如果你想要一个住在手机里的助手，就不适合：安卓应用要连接你电脑上的 PiBot 桌面应用。[发布说明](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0)描述了一个可选的手机控制模式（默认关闭），开启后 Bot 可以查看屏幕、点按和输入。据[用户指南](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows)，在 Windows 电脑上，需要你手动开启通过 WSL2 或 Windows 原生沙盒实现的命令隔离。`,
         ],
       },
       picksTable: {
@@ -2018,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot es una app de escritorio gratuita y de código abierto en la que bots de IA con nombre trabajan en tu ordenador, y su app de Android te permite iniciar tareas, aprobar pasos y ver resultados desde el móvil.** [El sitio del fabricante](https://pibot.space) incluye un modelo local mediante Ollama entre sus opciones y enlaza un APK de Android en su página de descarga, y el [README](https://github.com/pibotspace/PiBot) indica la Apache License 2.0.`,
           `${factsLine('pibot', 'es', LABELS.es)}`,
-          `Descártala si quieres un asistente que viva en el móvil: la app de Android se enlaza con la app de escritorio de PiBot en tu ordenador. Las [notas de la versión](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) describen un modo opcional de control del teléfono, desactivado por defecto, en el que un bot puede ver la pantalla, tocar y escribir, y el sitio dice que los comandos de Windows no están aislados, por lo que cada comando se confirma.`,
+          `Descártala si quieres un asistente que viva en el móvil: la app de Android se enlaza con la app de escritorio de PiBot en tu ordenador. Las [notas de la versión](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) describen un modo opcional de control del teléfono, desactivado por defecto, en el que un bot puede ver la pantalla, tocar y escribir. En un equipo con Windows, el aislamiento de comandos mediante WSL2 o el entorno aislado nativo de Windows hay que activarlo, según la [guía de usuario](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows).`,
         ],
       },
       picksTable: {
@@ -2298,7 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O PiBot é um app de desktop gratuito e de código aberto em que bots de IA com nome trabalham no seu computador, e seu app de Android permite iniciar tarefas, aprovar etapas e ver resultados pelo celular.** [O site do fabricante](https://pibot.space) lista um modelo local via Ollama entre as opções e liga um APK de Android na página de download, e o [README](https://github.com/pibotspace/PiBot) indica a Apache License 2.0.`,
           `${factsLine('pibot', 'pt', LABELS.pt)}`,
-          `Fique de fora se você quer um assistente que viva no celular: o app de Android se liga ao app de desktop do PiBot no seu computador. As [notas da versão](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) descrevem um modo opcional de controle do celular, desativado por padrão, em que um bot pode ver a tela, tocar e digitar, e o site diz que os comandos no Windows não são isolados, então cada comando é confirmado.`,
+          `Fique de fora se você quer um assistente que viva no celular: o app de Android se liga ao app de desktop do PiBot no seu computador. As [notas da versão](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) descrevem um modo opcional de controle do celular, desativado por padrão, em que um bot pode ver a tela, tocar e digitar. Em um computador com Windows, o isolamento de comandos via WSL2 ou o sandbox nativo do Windows precisa ser ativado, segundo o [guia do usuário](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows).`,
         ],
       },
       picksTable: {
@@ -2578,7 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot تطبيق مكتبي مجاني ومفتوح المصدر تعمل فيه بوتات ذكاء اصطناعي مسمّاة على حاسوبك، ويتيح تطبيقه على Android أن تبدأ المهام وتوافق على الخطوات وترى النتائج من الهاتف.** يذكر [موقع المطوّر](https://pibot.space) نموذجًا محليًا عبر Ollama ضمن خياراته ويربط ملف APK لنظام Android في صفحة التنزيل، ويذكر [ملف README](https://github.com/pibotspace/PiBot) رخصة Apache License 2.0.`,
           `${factsLine('pibot', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت مساعدًا يعيش على الهاتف: يرتبط تطبيق Android بتطبيق PiBot المكتبي على حاسوبك. تصف [ملاحظات الإصدار](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) وضعًا اختياريًا للتحكم بالهاتف، معطّلًا افتراضيًا، يستطيع فيه البوت رؤية الشاشة والنقر والكتابة، ويقول الموقع إن أوامر Windows غير معزولة، لذا يُطلب تأكيد كل أمر.`,
+          `تجاوزه إن أردت مساعدًا يعيش على الهاتف: يرتبط تطبيق Android بتطبيق PiBot المكتبي على حاسوبك. تصف [ملاحظات الإصدار](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0) وضعًا اختياريًا للتحكم بالهاتف، معطّلًا افتراضيًا، يستطيع فيه البوت رؤية الشاشة والنقر والكتابة. وعلى حاسوب Windows يجب تفعيل عزل الأوامر عبر WSL2 أو بيئة العزل الأصلية في Windows، بحسب [دليل المستخدم](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows).`,
         ],
       },
       picksTable: {
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PiBot은 이름이 붙은 AI Bot이 내 컴퓨터에서 일하는 무료 오픈소스 데스크톱 앱이며, Android 앱으로 휴대폰에서 작업을 시작하고 단계를 승인하고 결과를 확인할 수 있습니다.** [개발자 사이트](https://pibot.space)는 Ollama를 통한 로컬 모델을 선택지로 들고 다운로드 페이지에 Android APK를 연결하며, [README](https://github.com/pibotspace/PiBot)에는 Apache License 2.0이 명시되어 있습니다.`,
           `${factsLine('pibot', 'ko', LABELS.ko)}`,
-          `휴대폰 안에서 동작하는 비서를 원한다면 맞지 않습니다. Android 앱은 내 컴퓨터의 PiBot 데스크톱 앱에 연결해서 사용합니다. [릴리스 노트](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0)에는 Bot이 화면을 보고 탭하고 입력할 수 있는 선택적 휴대폰 제어 모드(기본값은 꺼짐)가 설명되어 있으며, 사이트에 따르면 Windows 명령은 격리되지 않으므로 모든 명령을 확인합니다.`,
+          `휴대폰 안에서 동작하는 비서를 원한다면 맞지 않습니다. Android 앱은 내 컴퓨터의 PiBot 데스크톱 앱에 연결해서 사용합니다. [릴리스 노트](https://github.com/pibotspace/PiBot/releases/tag/v0.3.0)에는 Bot이 화면을 보고 탭하고 입력할 수 있는 선택적 휴대폰 제어 모드(기본값은 꺼짐)가 설명되어 있습니다. [사용자 가이드](https://github.com/pibotspace/PiBot/blob/main/docs/guide/en/05-approvals-and-permissions.md#command-isolation-on-windows)에 따르면 Windows PC에서는 WSL2 또는 Windows 기본 샌드박스를 이용한 명령 격리를 직접 켜야 합니다.`,
         ],
       },
       picksTable: {

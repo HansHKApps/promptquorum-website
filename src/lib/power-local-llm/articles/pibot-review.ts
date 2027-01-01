@@ -91,7 +91,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Features Confirmed by the Sources",
+        label: "Features",
         anchor: "key-features"
       },
       {
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Von den Quellen bestätigte Funktionen",
+        label: "Funktionen",
         anchor: "key-features"
       },
       {
@@ -979,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Funciones confirmadas por las fuentes",
+        label: "Funciones",
         anchor: "key-features"
       },
       {
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Fonctions confirmées par les sources",
+        label: "Fonctionnalités",
         anchor: "key-features"
       },
       {
@@ -1799,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "情報源で確認できた機能",
+        label: "機能",
         anchor: "key-features"
       },
       {
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "Recursos confirmados pelas fontes",
+        label: "Recursos",
         anchor: "key-features"
       },
       {
@@ -2619,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "الميزات المؤكدة من المصادر",
+        label: "الميزات",
         anchor: "key-features"
       },
       {
@@ -3029,7 +3029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "资料证实的功能",
+        label: "功能",
         anchor: "key-features"
       },
       {
@@ -3439,7 +3439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "setup"
       },
       {
-        label: "출처로 확인된 기능",
+        label: "기능",
         anchor: "key-features"
       },
       {

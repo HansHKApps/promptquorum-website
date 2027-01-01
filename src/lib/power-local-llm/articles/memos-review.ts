@@ -91,7 +91,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "What the Sources Confirm",
+        label: "Main Features",
         anchor: "key-features"
       },
       {
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Was die Quellen belegen",
+        label: "Wichtigste Funktionen",
         anchor: "key-features"
       },
       {
@@ -957,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Ce que les sources confirment",
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -1347,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "Lo que confirman las fuentes",
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "O que as fontes confirmam",
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -2127,7 +2127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "情報源で確認できること",
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -2517,7 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "资料可以确认的内容",
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -2907,7 +2907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "ما تؤكده المصادر",
+        label: "الميزات الرئيسية",
         anchor: "key-features"
       },
       {
@@ -3231,7 +3231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: "Local AI Agents & Tool Use",
     title: "MemOS 리뷰: AI 에이전트 장기 기억을 내 컴퓨터에",
     seoTitle: "MemOS 리뷰: 직접 운영하는 AI 에이전트 장기 기억",
-    intro: "MemOS는 MemTensor가 Apache-2.0으로 공개한 AI 에이전트용 메모리 계층으로, [웹사이트](https://memos.memtensor.com/en/)와 [GitHub](https://github.com/MemTensor/MemOS) 코드를 제공합니다. 클라우드 서비스, 직접 운영하는 서버, 에이전트 도구용 로컬 플러그인의 세 가지 형태가 있습니다. 이 리뷰는 2026년 12월 25일에 확인한 자료를 근거로 하며..",
+    intro: "MemOS는 MemTensor가 Apache-2.0으로 공개한 AI 에이전트용 메모리 계층으로, [웹사이트](https://memos.memtensor.com/en/)와 [GitHub](https://github.com/MemTensor/MemOS) 코드를 제공합니다. 클라우드 서비스, 직접 운영하는 서버, 에이전트 도구용 로컬 플러그인의 세 가지 형태가 있습니다. 이 리뷰는 2026년 12월 25일에 확인한 자료를 근거로 합니다.",
     metaDescription: "MemOS는 AI 에이전트에 장기 기억을 줍니다. 로컬 플러그인, 직접 운영 서버, 클라우드 중에서 고를 수 있습니다. 설치, 요구 사항, 데이터 흐름.",
     twitterDescription: "MemOS는 AI 에이전트에 장기 기억을 주며, 로컬 플러그인은 그 기억을 내 컴퓨터의 SQLite 파일에 저장합니다.",
     audience: "자신의 장비에 지속 메모리를 두고 싶고 무엇이 노출되고 무엇이 외부로 나가는지 알아야 하는 개발자와 에이전트 사용자.",
@@ -3297,7 +3297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "requirements"
       },
       {
-        label: "자료에서 확인되는 내용",
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
