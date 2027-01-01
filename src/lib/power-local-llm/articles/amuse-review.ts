@@ -1431,9 +1431,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de ComfyUI](/fr/power-local-llm/comfyui-review) — l’alternative à nœuds sous Windows, Mac et Linux.",
-          "[Test d’InvokeAI](/fr/power-local-llm/invokeai-review) — un studio d’images à canevas pour Windows, Mac et Linux.",
-          "[Test d’Easy Diffusion](/fr/power-local-llm/easy-diffusion-review) — un installateur Stable Diffusion en un clic avec interface dans le navigateur.",
+          "[ComfyUI Review](/fr/power-local-llm/comfyui-review) — l’alternative à nœuds sous Windows, Mac et Linux.",
+          "[InvokeAI Review](/fr/power-local-llm/invokeai-review) — un studio d’images à canevas pour Windows, Mac et Linux.",
+          "[Easy Diffusion Review](/fr/power-local-llm/easy-diffusion-review) — un installateur Stable Diffusion en un clic avec interface dans le navigateur.",
           "[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

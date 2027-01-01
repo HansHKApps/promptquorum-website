@@ -3,6 +3,7 @@
 // Facts read 2026-12-25: github.com/mw00/project-maya (README, SECURITY.md, licence files, releases), mayaengine.dev. Not installed or tested.
 // Latest release v1.2.41 (2026-12-25) -> NOT stale (3-month rule).
 // 2027-01-01: re-read for v2.0.0 (published 2026-12-31, repo now mw00/MayaEngine): installers, no macOS build, Apache-2.0 engine + MIT app.
+// 2027-01-01: v2.0.1 (published 2027-01-01) release notes read.
 // HQ: the website has no privacy or imprint page (those URLs return the home page) -> no flag.
 
 import type { ToolRecord } from './types'
@@ -30,7 +31,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/mw00/MayaEngine',
   },
   installEffort: 'installer',
-  installEvidence: 'Release v2.0.0 carries maya-engine-2.0.0-linux-x86_64.sh and MayaEngine-Setup-2.0.0-win-x64.exe; checked 2027-01-01',
+  installEvidence: 'Release v2.0.1 carries maya-engine-2.0.1-linux-x86_64.sh and MayaEngine-Setup-2.0.1-win-x64.exe; checked 2027-01-01',
   tagline: {
     en: 'Local inference engine that says it runs very large open models by streaming weights between VRAM, system RAM and disk',
     de: 'Lokale Inferenz-Engine, die laut Projekt sehr große offene Modelle ausführt, indem sie Gewichte zwischen VRAM, Arbeitsspeicher und SSD verteilt',
@@ -43,10 +44,10 @@ export const app: ToolRecord = {
     ko: 'VRAM, 시스템 RAM, 디스크 사이에서 가중치를 스트리밍해 초대형 공개 모델을 실행한다는 로컬 추론 엔진',
   },
   reviewSlug: 'project-maya-review',
-  pqReview: { date: '2027-01-01', version: '2.0.0', versionSourceUrl: 'https://github.com/mw00/MayaEngine/releases/tag/v2.0.0' },
+  pqReview: { date: '2027-01-01', version: '2.0.1', versionSourceUrl: 'https://github.com/mw00/MayaEngine/releases/tag/v2.0.1' },
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: false, amdGpu: true, cpuInference: true, distributed: true },
   verdict: 'Best for people with plenty of memory and fast NVMe storage who want to run very large open models on their own PC, with installers for Linux and Windows.',
   lastVerifiedDate: '2027-01-01',
-  lastUpstreamUpdate: '2026-12-31',
-  lastUpstreamUpdateSource: 'https://github.com/mw00/MayaEngine/releases/tag/v2.0.0',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/mw00/MayaEngine/releases/tag/v2.0.1',
 }

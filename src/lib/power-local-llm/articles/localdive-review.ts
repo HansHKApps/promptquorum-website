@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Browser Use im Test](/de/power-local-llm/browser-use-review) — eine Bibliothek für Browser-Agenten.",
+          "[Browser Use Review](/de/power-local-llm/browser-use-review) — eine Bibliothek für Browser-Agenten.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
@@ -1503,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque pour agents de navigateur.",
+          "[Browser Use Review](/fr/power-local-llm/browser-use-review) — une bibliothèque pour agents de navigateur.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

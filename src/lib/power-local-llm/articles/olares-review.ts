@@ -769,8 +769,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Olares One Test](/de/power-local-llm/olares-one-local-ai-review) — der kompakte Desktop, der mit Olares OS kommt.",
-          "[OpenClaw Test](/de/power-local-llm/openclaw-review) — ein Agent, der unter Olares lokale Modelle nutzen kann.",
+          "[Olares One Review](/de/power-local-llm/olares-one-local-ai-review) — der kompakte Desktop, der mit Olares OS kommt.",
+          "[OpenClaw Review](/de/power-local-llm/openclaw-review) — ein Agent, der unter Olares lokale Modelle nutzen kann.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1531,8 +1531,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Olares One](/fr/power-local-llm/olares-one-local-ai-review) — l’ordinateur de bureau compact livré avec Olares OS.",
-          "[Test d’OpenClaw](/fr/power-local-llm/openclaw-review) — un agent qui peut utiliser des modèles locaux sur Olares.",
+          "[Olares One Review](/fr/power-local-llm/olares-one-local-ai-review) — l’ordinateur de bureau compact livré avec Olares OS.",
+          "[OpenClaw Review](/fr/power-local-llm/openclaw-review) — un agent qui peut utiliser des modèles locaux sur Olares.",
           "[Annuaire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

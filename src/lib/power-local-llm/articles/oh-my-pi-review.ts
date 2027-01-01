@@ -823,9 +823,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[OpenCode im Check](/de/power-local-llm/opencode-review) — ein Terminal-Agent mit Desktop-App.",
-          "[Aider im Check](/de/power-local-llm/aider-review) — Git-basiertes Pair Programming im Terminal.",
-          "[Cline im Check](/de/power-local-llm/cline-review) — ein Agent in Ihrem Editor.",
+          "[OpenCode Review](/de/power-local-llm/opencode-review) — ein Terminal-Agent mit Desktop-App.",
+          "[Aider Review](/de/power-local-llm/aider-review) — Git-basiertes Pair Programming im Terminal.",
+          "[Cline Review](/de/power-local-llm/cline-review) — ein Agent in Ihrem Editor.",
           "[Verzeichnis für lokale KI-Software](/de/directory) — der komplette Katalog lokaler KI-Werkzeuge."
         ]
       }

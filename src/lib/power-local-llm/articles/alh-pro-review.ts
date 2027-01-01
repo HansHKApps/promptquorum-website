@@ -1840,9 +1840,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — un upscaler d’images de bureau gratuit pour IA locale.",
-          "[Test de Real-ESRGAN](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review) — l’une des familles d’upscalers citées par ALH Pro.",
-          "[Test de chaiNNer](/fr/power-local-llm/chainner-review) — un éditeur de nœuds pour enchaîner des étapes d’agrandissement en IA locale.",
+          "[Upscayl Review](/fr/power-local-llm/upscayl-review) — un upscaler d’images de bureau gratuit pour IA locale.",
+          "[Real-ESRGAN Review](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review) — l’une des familles d’upscalers citées par ALH Pro.",
+          "[chaiNNer Review](/fr/power-local-llm/chainner-review) — un éditeur de nœuds pour enchaîner des étapes d’agrandissement en IA locale.",
           "[LLM locaux pour l’image et la vidéo comparés](/fr/power-local-llm/local-llm-images-video-compared) — outils image et vidéo côte à côte.",
           "[Le répertoire complet des logiciels LLM locaux](/fr/directory) — d’autres outils d’IA locale."
         ]

@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/topaz-video-review-hero-de.webp",
     "title": "Topaz Video Review: KI-Upscaling auf der eigenen GPU",
     "seoTitle": "Topaz Video Review: KI-Upscaling auf der eigenen GPU",
-    "intro": "Topaz Video ist eine Desktop-App für Windows und Mac, die Videos mit KI-Modellen hochskaliert und aufbereitet. Laut Hersteller rendert sie auf Ihrer eigenen GPU und bietet zusätzlich Cloud-Rendering gegen Credits. Der Test behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt oder online geht.",
+    "intro": "Topaz Video ist eine Desktop-App für Windows und Mac, die Videos mit KI-Modellen hochskaliert und aufbereitet. Laut Hersteller rendert sie auf Ihrer eigenen GPU und bietet zusätzlich Cloud-Rendering gegen Credits. Diese Rezension behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt oder online geht.",
     "metaDescription": "Topaz Video skaliert und entrauscht laut Hersteller auf der eigenen GPU. Einrichtung, Hardware, lokale und Cloud-Modelle, Tarife ab 299 US-Dollar.",
     "twitterDescription": "Topaz Video Review: KI-Upscaling auf der eigenen GPU mit laut Hersteller unbegrenztem lokalem Rendering, optionaler Cloud und Abo.",
     "audience": "Menschen, die unter Windows oder Mac Videos hochskalieren, entrauschen oder restaurieren und wissen wollen, welche Topaz-Video-Modelle auf der eigenen GPU rendern, welche Cloud-Credits brauchen und was die Tarife kosten.",
@@ -873,17 +873,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[LocalSR](/de/power-local-llm/localsr-review)",
             "Wählen, wenn": "Sie einen quelloffenen Bild- und Video-Upscaler wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[Upscayl](/de/power-local-llm/upscayl-review)",
             "Wählen, wenn": "Sie einen quelloffenen Bild-Upscaler für den Desktop wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[Real-ESRGAN](/de/power-local-llm/real-esrgan-ai-image-upscaler-review)",
             "Wählen, wenn": "Sie einen Bild-Upscaler für die Kommandozeile wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           }
         ]
       },
@@ -1425,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/topaz-video-review-hero-fr.webp",
     "title": "Topaz Video Review: upscaling IA sur votre propre GPU",
     "seoTitle": "Topaz Video Review: upscaling IA sur votre propre GPU",
-    "intro": "Topaz Video est une application de bureau pour Windows et Mac qui agrandit et nettoie la vidéo avec des modèles d’IA. Selon l’éditeur, elle effectue le rendu sur votre propre GPU et propose aussi un rendu cloud payé en crédits. Ce test couvre les plateformes, les prix et ce qui reste sur votre ordinateur ou part en ligne.",
+    "intro": "Topaz Video est une application de bureau pour Windows et Mac qui agrandit et nettoie la vidéo avec des modèles d’IA. Selon l’éditeur, elle effectue le rendu sur votre propre GPU et propose aussi un rendu cloud payé en crédits. Cette review couvre les plateformes, les prix et ce qui reste sur votre ordinateur ou part en ligne.",
     "metaDescription": "Topaz Video agrandit et débruite sur votre propre GPU, selon l’éditeur. Installation, configuration, modèles locaux et cloud, dès 299 dollars.",
     "twitterDescription": "Topaz Video Review : upscaling IA sur votre GPU avec rendu local illimité selon l’éditeur, cloud en option et abonnement.",
     "audience": "Les personnes qui agrandissent, débruitent ou restaurent de la vidéo sous Windows ou Mac et veulent savoir quels modèles de Topaz Video effectuent le rendu sur leur propre GPU, lesquels utilisent des crédits cloud et ce que coûtent les offres.",
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a pas testé Topaz Video en pratique. Ce test s’appuie sur le site, la documentation, l’annonce de version et les textes juridiques de l’éditeur."
+            "text": "PromptQuorum n’a pas testé Topaz Video en pratique. Cette review s’appuie sur le site, la documentation, l’annonce de version et les textes juridiques de l’éditeur."
           }
         ]
       },
@@ -1807,17 +1807,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[LocalSR](/fr/power-local-llm/localsr-review)",
             "À choisir si": "Vous voulez un upscaler d’images et de vidéo open source",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           },
           {
             "Outil": "[Upscayl](/fr/power-local-llm/upscayl-review)",
             "À choisir si": "Vous voulez un upscaler d’images open source pour le bureau",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           },
           {
             "Outil": "[Real-ESRGAN](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review)",
             "À choisir si": "Vous voulez un upscaler d’images en ligne de commande",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           }
         ]
       },

@@ -2280,9 +2280,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test d’OpenChatCut](/fr/power-local-llm/openchatcut-review) — un éditeur vidéo IA avec agent de chat.",
-          "[Test d’Orcah Studio](/fr/power-local-llm/orcah-studio-review) — recherche vidéo pour Mac et Docker.",
-          "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images de bureau.",
+          "[OpenChatCut Review](/fr/power-local-llm/openchatcut-review) — un éditeur vidéo IA avec agent de chat.",
+          "[Orcah Studio Review](/fr/power-local-llm/orcah-studio-review) — recherche vidéo pour Mac et Docker.",
+          "[Upscayl Review](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images de bureau.",
           "[Outils locaux d’image, vidéo et vision comparés](/fr/power-local-llm/local-llm-images-video-compared) — la comparaison de la catégorie.",
           "[Répertoire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]

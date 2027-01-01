@@ -407,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/wren-ai-review-hero-de.webp",
     "title": "Wren AI Rezension: Kennzahlen in Git für KI-Agenten",
     "seoTitle": "Wren AI Rezension: Kennzahlen in Git für KI-Agenten",
-    "intro": "Wren AI ist eine quelloffene Kontextebene für die KI-Agenten, die Sie bereits nutzen: Sie beschreibt Ihre Daten in einem semantischen Modell, führt SQL gegen mehr als 20 Datenquellen aus und bietet einen MCP-Server, eine Kommandozeile und Python-SDKs. Eine eigene Chat-App ist es nicht mehr. Der Test zeigt, was der quelloffene Teil leistet, wie Sie ihn installieren, wohin Ihre Daten gehen und was kostenpflichtig ist.",
+    "intro": "Wren AI ist eine quelloffene Kontextebene für die KI-Agenten, die Sie bereits nutzen: Sie beschreibt Ihre Daten in einem semantischen Modell, führt SQL gegen mehr als 20 Datenquellen aus und bietet einen MCP-Server, eine Kommandozeile und Python-SDKs. Eine eigene Chat-App ist es nicht mehr. Diese Rezension zeigt, was der quelloffene Teil leistet, wie Sie ihn installieren, wohin Ihre Daten gehen und was kostenpflichtig ist.",
     "metaDescription": "Wren AI Rezension: Kennzahlen als Dateien in Git pflegen und eigene KI-Agenten 20+ Datenquellen abfragen lassen. Einrichtung, Fehler und Alternativen.",
     "twitterDescription": "Wren AI Rezension: Kennzahlen als Dateien in Git pflegen und eigene KI-Agenten 20+ Datenquellen abfragen lassen. Einrichtung, Fehler und Alternativen.",
     "audience": "Dateningenieure, Analysten und Agenten-Entwickler, die ihre KI-Agenten über gemeinsame Kennzahlendefinitionen auf Firmendatenbanken zugreifen lassen wollen und Python sowie die Kommandozeile beherrschen.",
@@ -772,9 +772,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Test: Chat2DB](/de/power-local-llm/chat2db-review) — ein SQL-Client mit KI-Assistent.",
-          "[Test: dux](/de/power-local-llm/dux-review) — eine DuckDB-Desktop-App mit lokalem Modell.",
-          "[Test: BambooAI](/de/power-local-llm/bambooai-review) — eine Umgebung für KI-Datenanalyse.",
+          "[Chat2DB Review](/de/power-local-llm/chat2db-review) — ein SQL-Client mit KI-Assistent.",
+          "[dux Review](/de/power-local-llm/dux-review) — eine DuckDB-Desktop-App mit lokalem Modell.",
+          "[BambooAI Review](/de/power-local-llm/bambooai-review) — eine Umgebung für KI-Datenanalyse.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/wren-ai-review-hero-fr.webp",
     "title": "Wren AI : avis sur les définitions de données dans Git",
     "seoTitle": "Wren AI : avis sur les définitions de données dans Git",
-    "intro": "Wren AI est une couche de contexte open source pour les agents IA que vous utilisez déjà : elle décrit vos données dans un modèle sémantique, exécute du SQL sur plus de 20 sources de données et propose un serveur MCP, une ligne de commande et des SDK Python. Ce n’est plus une application de chat à part entière. Ce test couvre ce que fait la partie open source, son installation, la destination de vos données et ce qui est payant.",
+    "intro": "Wren AI est une couche de contexte open source pour les agents IA que vous utilisez déjà : elle décrit vos données dans un modèle sémantique, exécute du SQL sur plus de 20 sources de données et propose un serveur MCP, une ligne de commande et des SDK Python. Ce n’est plus une application de chat à part entière. Cette review couvre ce que fait la partie open source, son installation, la destination de vos données et ce qui est payant.",
     "metaDescription": "Wren AI, avis : vos indicateurs en fichiers dans Git, interrogés par vos agents IA sur 20+ sources. Installation, erreurs fréquentes et alternatives.",
     "twitterDescription": "Wren AI, avis : vos indicateurs en fichiers dans Git, interrogés par vos agents IA sur 20+ sources. Installation, erreurs fréquentes et alternatives.",
     "audience": "Ingénieurs données, analystes et développeurs d’agents qui veulent que leurs agents IA interrogent les bases de l’entreprise via des définitions de métriques partagées et qui maîtrisent Python et la ligne de commande.",
@@ -1538,9 +1538,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Chat2DB](/fr/power-local-llm/chat2db-review) — un client SQL avec assistant IA.",
-          "[Test de dux](/fr/power-local-llm/dux-review) — une appli de bureau DuckDB avec un modèle local.",
-          "[Test de BambooAI](/fr/power-local-llm/bambooai-review) — un atelier d’analyse de données par IA.",
+          "[Chat2DB Review](/fr/power-local-llm/chat2db-review) — un client SQL avec assistant IA.",
+          "[dux Review](/fr/power-local-llm/dux-review) — une appli de bureau DuckDB avec un modèle local.",
+          "[BambooAI Review](/fr/power-local-llm/bambooai-review) — un atelier d’analyse de données par IA.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

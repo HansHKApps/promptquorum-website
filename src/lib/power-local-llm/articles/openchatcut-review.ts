@@ -808,7 +808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[FableCut im Test](/de/power-local-llm/fablecut-review) — ein kostenloser Browser-Videoeditor, den KI-Agenten über MCP steuern.",
+          "[FableCut Review](/de/power-local-llm/fablecut-review) — ein kostenloser Browser-Videoeditor, den KI-Agenten über MCP steuern.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de FableCut](/fr/power-local-llm/fablecut-review) — un éditeur vidéo gratuit dans le navigateur piloté par des agents IA via MCP.",
+          "[FableCut Review](/fr/power-local-llm/fablecut-review) — un éditeur vidéo gratuit dans le navigateur piloté par des agents IA via MCP.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

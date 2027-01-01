@@ -769,9 +769,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Letta im Test](/de/power-local-llm/letta-review) — Agenten mit Langzeitgedächtnis.",
-          "[cognee im Test](/de/power-local-llm/cognee-review) — eine selbst betriebene Gedächtnis-Engine.",
-          "[LongMemory im Test](/de/power-local-llm/longmemory-review) — ein weiteres Gedächtniswerkzeug für Agenten.",
+          "[Letta Review](/de/power-local-llm/letta-review) — Agenten mit Langzeitgedächtnis.",
+          "[cognee Review](/de/power-local-llm/cognee-review) — eine selbst betriebene Gedächtnis-Engine.",
+          "[LongMemory Review](/de/power-local-llm/longmemory-review) — ein weiteres Gedächtniswerkzeug für Agenten.",
           "[Verzeichnis lokaler KI-Software](/de/directory) — alle Werkzeuge für lokale KI."
         ]
       }

@@ -790,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[AFFiNE im Test](/de/power-local-llm/affine-review) — ein weiterer quelloffener Arbeitsbereich mit Datenbanken.",
+          "[AFFiNE Review](/de/power-local-llm/affine-review) — ein weiterer quelloffener Arbeitsbereich mit Datenbanken.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[AFFiNE : test](/fr/power-local-llm/affine-review) — un autre espace de travail open source avec bases de données.",
+          "[AFFiNE Review](/fr/power-local-llm/affine-review) — un autre espace de travail open source avec bases de données.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

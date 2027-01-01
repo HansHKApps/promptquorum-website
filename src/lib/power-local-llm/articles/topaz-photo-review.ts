@@ -1554,8 +1554,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Topaz Photo Review : Wonder 4 en local, prix, config",
     "seoTitle": "Topaz Photo Review : Wonder 4 en local, prix, config",
     "intro": "Topaz Photo est un logiciel d’amélioration de photos par IA de Topaz Labs pour Mac et Windows, à code fermé et vendu uniquement par abonnement. Selon Topaz Labs, il peut effectuer le rendu des images sur votre propre ordinateur et, en option, dans le cloud de Topaz, et il fonctionne seul ou comme plug-in d’éditeurs tels que Photoshop et Lightroom Classic. Cet article reflète la page produit, la documentation, la page de confidentialité et les notes de version de l’éditeur telles qu’elles ont été consultées le 24 décembre 2026 ; la version la plus récente, v1.8.3, a été publiée le 17 décembre 2026.",
-    "metaDescription": "Test de Topaz Photo : Wonder 4 calcule désormais sur votre GPU ou un Mac Apple Silicon, selon Topaz. Abonnements, configuration requise et installation.",
-    "twitterDescription": "Test de Topaz Photo : depuis la v1.8.2, Wonder 4 peut restaurer des photos en basse résolution sur votre ordinateur, selon Topaz Labs.",
+    "metaDescription": "Topaz Photo Review : Wonder 4 calcule désormais sur votre GPU ou un Mac Apple Silicon, selon Topaz. Abonnements, configuration requise et installation.",
+    "twitterDescription": "Topaz Photo Review : depuis la v1.8.2, Wonder 4 peut restaurer des photos en basse résolution sur votre ordinateur, selon Topaz Labs.",
     "audience": "Photographes sous Mac ou Windows qui veulent savoir quels outils de Topaz Photo effectuent leur rendu sur leur propre ordinateur selon Topaz Labs, lesquels peuvent utiliser son cloud et ce qu’implique l’abonnement.",
     "readTime": "8 min de lecture",
     "educationalLevel": "Beginner",
@@ -2044,9 +2044,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images par IA open source pour le bureau.",
-          "[Test de chaiNNer](/fr/power-local-llm/chainner-review) — un éditeur d’images à nœuds qui enchaîne agrandissement par IA et restauration.",
-          "[Test d’ACDSee Photo Studio Ultimate](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un gestionnaire de photos pour Windows avec des fonctions d’IA locales et cloud.",
+          "[Upscayl Review](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images par IA open source pour le bureau.",
+          "[chaiNNer Review](/fr/power-local-llm/chainner-review) — un éditeur d’images à nœuds qui enchaîne agrandissement par IA et restauration.",
+          "[ACDSee Photo Studio Ultimate Review](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un gestionnaire de photos pour Windows avec des fonctions d’IA locales et cloud.",
           "[Annuaire des logiciels de LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }

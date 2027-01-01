@@ -1912,9 +1912,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — un upscaler d’images de bureau que son éditeur décrit comme gratuit.",
-          "[Test de Real-ESRGAN](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review) — la famille de modèles d’agrandissement sur laquelle reposent de nombreux outils.",
-          "[Test d’ALH Pro](/fr/power-local-llm/alh-pro-review) — outils d’image, de vidéo et d’audio pour Windows.",
+          "[Upscayl Review](/fr/power-local-llm/upscayl-review) — un upscaler d’images de bureau que son éditeur décrit comme gratuit.",
+          "[Real-ESRGAN Review](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review) — la famille de modèles d’agrandissement sur laquelle reposent de nombreux outils.",
+          "[ALH Pro Review](/fr/power-local-llm/alh-pro-review) — outils d’image, de vidéo et d’audio pour Windows.",
           "[Images et vidéo avec des LLM locaux : comparatif](/fr/power-local-llm/local-llm-images-video-compared) — outils d’image et de vidéo côte à côte.",
           "[Annuaire des applications d’IA locale](/fr/directory) — plus d’outils d’IA locale."
         ]

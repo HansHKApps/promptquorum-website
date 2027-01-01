@@ -777,9 +777,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Handy im Test](/de/power-local-llm/handy-review): quelloffenes Push-to-Talk-Diktieren.",
-          "[OpenWhispr im Test](/de/power-local-llm/openwhispr-review): Diktat und Meeting-Notizen.",
-          "[MacParakeet im Test](/de/power-local-llm/macparakeet-review): lokales Diktieren auf dem Mac.",
+          "[Handy Review](/de/power-local-llm/handy-review): quelloffenes Push-to-Talk-Diktieren.",
+          "[OpenWhispr Review](/de/power-local-llm/openwhispr-review): Diktat und Meeting-Notizen.",
+          "[MacParakeet Review](/de/power-local-llm/macparakeet-review): lokales Diktieren auf dem Mac.",
           "[Verzeichnis lokaler KI-Software](/de/directory): weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1117,9 +1117,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Handy](/fr/power-local-llm/handy-review) : dictée open source à touche maintenue.",
-          "[Test d'OpenWhispr](/fr/power-local-llm/openwhispr-review) : dictée et notes de réunion.",
-          "[Test de MacParakeet](/fr/power-local-llm/macparakeet-review) : dictée locale sur Mac.",
+          "[Handy Review](/fr/power-local-llm/handy-review) : dictée open source à touche maintenue.",
+          "[OpenWhispr Review](/fr/power-local-llm/openwhispr-review) : dictée et notes de réunion.",
+          "[MacParakeet Review](/fr/power-local-llm/macparakeet-review) : dictée locale sur Mac.",
           "[Annuaire des logiciels d'IA locale](/fr/directory) : d'autres outils d'IA locale."
         ]
       }

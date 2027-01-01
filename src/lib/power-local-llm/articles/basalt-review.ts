@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
-          "[Der zweite neue Engine-Test](/de/power-local-llm/splash-review)",
+          "[Die zweite neue Engine-Rezension](/de/power-local-llm/splash-review)",
           "[Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm)"
         ]
       }
@@ -1659,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "À lire aussi",
         "items": [
           "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
-          "[L'autre nouveau test de moteur](/fr/power-local-llm/splash-review)",
+          "[L'autre nouvelle review de moteur](/fr/power-local-llm/splash-review)",
           "[Combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm)"
         ]
       }

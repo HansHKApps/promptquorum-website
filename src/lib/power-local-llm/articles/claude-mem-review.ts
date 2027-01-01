@@ -909,9 +909,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Screenpipe im Test](/de/power-local-llm/screenpipe-review)",
-          "[Ollama im Test](/de/power-local-llm/ollama-review)",
-          "[LM Studio im Test](/de/power-local-llm/lm-studio-review)",
+          "[Screenpipe Review](/de/power-local-llm/screenpipe-review)",
+          "[Ollama Review](/de/power-local-llm/ollama-review)",
+          "[LM Studio Review](/de/power-local-llm/lm-studio-review)",
           "[Verzeichnis für lokale KI-Software](/de/directory)"
         ]
       }
@@ -1721,9 +1721,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Screenpipe](/fr/power-local-llm/screenpipe-review)",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review)",
-          "[Test de LM Studio](/fr/power-local-llm/lm-studio-review)",
+          "[Screenpipe Review](/fr/power-local-llm/screenpipe-review)",
+          "[Ollama Review](/fr/power-local-llm/ollama-review)",
+          "[LM Studio Review](/fr/power-local-llm/lm-studio-review)",
           "[Annuaire des logiciels d’IA locale](/fr/directory)"
         ]
       }

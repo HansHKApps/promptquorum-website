@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "ON1 Photo RAW Review: KI-RAW-Editor zum Einmalkauf",
     "seoTitle": "ON1 Photo RAW Review: KI-RAW-Editor zum Einmalkauf",
-    "intro": "ON1 Photo RAW ist ein RAW-Fotoeditor mit Bildverwaltung für Mac und Windows mit KI-Werkzeugen wie NoNoise AI und Resize AI. Laut Hersteller laufen die KI-Engines auf Ihrem Rechner, einige Funktionen der MAX-Edition nutzen die Cloud. Der Test behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt.",
+    "intro": "ON1 Photo RAW ist ein RAW-Fotoeditor mit Bildverwaltung für Mac und Windows mit KI-Werkzeugen wie NoNoise AI und Resize AI. Laut Hersteller laufen die KI-Engines auf Ihrem Rechner, einige Funktionen der MAX-Edition nutzen die Cloud. Diese Rezension behandelt Plattformen, Preise und was auf Ihrem Rechner bleibt.",
     "metaDescription": "ON1 Photo RAW Review: RAW-Editor und Fotoverwaltung für Mac und Windows zum Einmalkauf, mit KI-Entrauschen und Masken, die laut Hersteller lokal laufen.",
     "twitterDescription": "ON1 Photo RAW Review: einmal kaufen und die Version behalten, mit KI-Werkzeugen, die laut Hersteller auf Ihrem Rechner laufen. Einrichtung, Anforderungen, Preise.",
     "audience": "Fotografinnen und Fotografen, die RAW-Dateien auf Mac oder Windows bearbeiten und wissen wollen, welche KI-Werkzeuge von ON1 Photo RAW laut Hersteller auf dem eigenen Rechner laufen, welche die Cloud nutzen und was die Editionen kosten.",
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[on1.com Download](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
-        "note": "Anforderungen laut Produktseite des Herstellers: macOS 13 oder neuer oder Windows 11 (x86 oder ARM), nur 64 Bit; Speicher- und GPU-Werte stehen im Abschnitt Anforderungen. Der Hersteller bietet außerdem eine eigene App ON1 Photo RAW for Mobile an, die dieser Test nicht behandelt."
+        "note": "Anforderungen laut Produktseite des Herstellers: macOS 13 oder neuer oder Windows 11 (x86 oder ARM), nur 64 Bit; Speicher- und GPU-Werte stehen im Abschnitt Anforderungen. Der Hersteller bietet außerdem eine eigene App ON1 Photo RAW for Mobile an, die diese Rezension nicht behandelt."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -744,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "plans",
         "title": "Tarife und Preise",
         "content": [
-          "**Laut Hersteller ist Photo RAW 2027 ein Einmalkauf für 99,99 $, Photo RAW MAX 2027 kostet 169,99 $ einmalig oder 89,99 $ im Jahr, und ON1 Photo Studio kostet 179,99 $ im Jahr.** Die Einmalpreise stammen aus der Pressemitteilung des Herstellers vom 2. November 2026; die Jahrespreise sind die regulären Preise auf seiner Kaufseite, gelesen am 24. Dezember 2026 und in US-Dollar berechnet. Die Kaufseite zeigte damals auch eine befristete Aktion, die dieser Test nicht auflistet."
+          "**Laut Hersteller ist Photo RAW 2027 ein Einmalkauf für 99,99 $, Photo RAW MAX 2027 kostet 169,99 $ einmalig oder 89,99 $ im Jahr, und ON1 Photo Studio kostet 179,99 $ im Jahr.** Die Einmalpreise stammen aus der Pressemitteilung des Herstellers vom 2. November 2026; die Jahrespreise sind die regulären Preise auf seiner Kaufseite, gelesen am 24. Dezember 2026 und in US-Dollar berechnet. Die Kaufseite zeigte damals auch eine befristete Aktion, die diese Rezension nicht auflistet."
         ],
         "columns": [
           "Tarif",
@@ -832,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[Upscayl](/de/power-local-llm/upscayl-review)",
             "Wählen, wenn": "Sie nur einen quelloffenen Bild-Upscaler brauchen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           }
         ]
       },
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "title": "ON1 Photo RAW Review : éditeur RAW à IA en achat unique",
     "seoTitle": "ON1 Photo RAW Review : éditeur RAW à IA en achat unique",
-    "intro": "ON1 Photo RAW est un éditeur et organiseur de photos RAW pour Mac et Windows, doté d’outils d’IA comme NoNoise AI et Resize AI. Selon l’éditeur, ses moteurs d’IA tournent sur votre ordinateur, tandis que certaines fonctions de l’édition MAX passent par le cloud. Ce test couvre les plateformes, les prix et ce qui reste sur votre machine.",
+    "intro": "ON1 Photo RAW est un éditeur et organiseur de photos RAW pour Mac et Windows, doté d’outils d’IA comme NoNoise AI et Resize AI. Selon l’éditeur, ses moteurs d’IA tournent sur votre ordinateur, tandis que certaines fonctions de l’édition MAX passent par le cloud. Cette review couvre les plateformes, les prix et ce qui reste sur votre machine.",
     "metaDescription": "ON1 Photo RAW Review : éditeur RAW et gestion de photos Mac et Windows en achat unique, avec débruitage et masques IA exécutés en local, selon l’éditeur.",
     "twitterDescription": "ON1 Photo RAW Review : achetez une fois et gardez la version, avec des outils IA qui tournent sur votre machine selon l’éditeur. Installation, configuration, prix.",
     "audience": "Photographes qui retouchent des fichiers RAW sur Mac ou Windows et veulent savoir quels outils d’IA d’ON1 Photo RAW tournent, selon l’éditeur, sur leur propre ordinateur, lesquels passent par le cloud et combien coûtent les éditions.",
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Téléchargement on1.com](https://www.on1.com/products/photo-raw/download/)"
           }
         ],
-        "note": "Configuration requise d’après la page produit de l’éditeur : macOS 13 ou plus récent ou Windows 11 (x86 ou ARM), 64 bits uniquement ; les valeurs de mémoire et de GPU figurent dans la section Configuration requise. L’éditeur propose aussi une appli distincte, ON1 Photo RAW for Mobile, que ce test ne couvre pas."
+        "note": "Configuration requise d’après la page produit de l’éditeur : macOS 13 ou plus récent ou Windows 11 (x86 ou ARM), 64 bits uniquement ; les valeurs de mémoire et de GPU figurent dans la section Configuration requise. L’éditeur propose aussi une appli distincte, ON1 Photo RAW for Mobile, que cette review ne couvre pas."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "plans",
         "title": "Offres et prix",
         "content": [
-          "**Selon l’éditeur, Photo RAW 2027 est un achat unique à 99,99 $, Photo RAW MAX 2027 coûte 169,99 $ en achat unique ou 89,99 $ par an, et ON1 Photo Studio coûte 179,99 $ par an.** Les prix d’achat unique viennent du communiqué de l’éditeur du 2 novembre 2026 ; les prix annuels sont les prix normaux de sa page d’achat, lus le 24 décembre 2026 et facturés en dollars américains. La page d’achat affichait aussi une promotion limitée dans le temps, que ce test n’indique pas."
+          "**Selon l’éditeur, Photo RAW 2027 est un achat unique à 99,99 $, Photo RAW MAX 2027 coûte 169,99 $ en achat unique ou 89,99 $ par an, et ON1 Photo Studio coûte 179,99 $ par an.** Les prix d’achat unique viennent du communiqué de l’éditeur du 2 novembre 2026 ; les prix annuels sont les prix normaux de sa page d’achat, lus le 24 décembre 2026 et facturés en dollars américains. La page d’achat affichait aussi une promotion limitée dans le temps, que cette review n’indique pas."
         ],
         "columns": [
           "Offre",
@@ -1718,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[Upscayl](/fr/power-local-llm/upscayl-review)",
             "À choisir si": "Il vous faut seulement un upscaler d’images open source",
-            "Prix": "Voir le test"
+            "Prix": "Voir la review"
           }
         ]
       },

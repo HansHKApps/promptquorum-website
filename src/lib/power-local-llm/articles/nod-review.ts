@@ -1185,9 +1185,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Hermes Agent](/fr/power-local-llm/hermes-agent-review) — un agent personnel avec application de bureau et ligne de commande.",
-          "[Test d’Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent autonome avec interface web.",
-          "[Test de Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque Python pour agents de navigateur.",
+          "[Hermes Agent Review](/fr/power-local-llm/hermes-agent-review) — un agent personnel avec application de bureau et ligne de commande.",
+          "[Agent Zero Review](/fr/power-local-llm/agent-zero-review) — un agent autonome avec interface web.",
+          "[Browser Use Review](/fr/power-local-llm/browser-use-review) — une bibliothèque Python pour agents de navigateur.",
           "[Agents locaux autonomes : ce qui marche vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) — ce que les modèles locaux savent faire dans des agents autonomes."
         ]
       }

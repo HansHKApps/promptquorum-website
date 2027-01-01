@@ -857,8 +857,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[OCRmyPDF im Test](/de/power-local-llm/ocrmypdf-review) — durchsuchbare Scans.",
-          "[Docling im Test](/de/power-local-llm/docling-review) — Dokumentumwandlung.",
+          "[OCRmyPDF Review](/de/power-local-llm/ocrmypdf-review) — durchsuchbare Scans.",
+          "[Docling Review](/de/power-local-llm/docling-review) — Dokumentumwandlung.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge."
         ]
       }

@@ -1434,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Image & Video Generation",
     "title": "Photomator Review : Auto Enhance, 20 M de photos pro",
     "seoTitle": "Photomator Review : Auto Enhance, 20 M de photos pro",
-    "intro": "Photomator est un éditeur photo pour Mac, iPhone, iPad et Apple Vision Pro. Selon l’éditeur, ses outils de machine learning (Auto Enhance, Super Resolution, Denoise, Smart Deband, sélections, ML Crop et Match Colors) reposent sur des technologies comme Core ML et Apple silicon. Il est à code fermé et vendu via l’App Store, en abonnement ou en licence unique. Ce test reflète les pages de l’éditeur et la fiche de l’App Store consultées le 24 décembre 2026 ; la version la plus récente indiquée, la 3.4.15, date du 27 août 2026.",
+    "intro": "Photomator est un éditeur photo pour Mac, iPhone, iPad et Apple Vision Pro. Selon l’éditeur, ses outils de machine learning (Auto Enhance, Super Resolution, Denoise, Smart Deband, sélections, ML Crop et Match Colors) reposent sur des technologies comme Core ML et Apple silicon. Il est à code fermé et vendu via l’App Store, en abonnement ou en licence unique. Cette review reflète les pages de l’éditeur et la fiche de l’App Store consultées le 24 décembre 2026 ; la version la plus récente indiquée, la 3.4.15, date du 27 août 2026.",
     "metaDescription": "Photomator Review : retouche Auto Enhance en un geste, formée sur 20 millions de photos pro selon l’éditeur, Super Resolution et retouche par lots.",
     "twitterDescription": "Photomator Review : Auto Enhance en un geste, formé sur 20 millions de photos pro selon l’éditeur, avec des réglages modifiables. Installation, prix, alternatives.",
     "audience": "Photographes sur Mac, iPhone et iPad qui veulent savoir sur quoi reposent les outils de ML de Photomator selon l’éditeur, combien coûtent les formules et quelles questions les pages de l’éditeur laissent ouvertes.",
@@ -1545,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit 119 jours avant ce test, donc l’alerte de maintenance est activée.",
+          "Maintenance : la version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit 119 jours avant cette review, donc l’alerte de maintenance est activée.",
           "Éditeur : le pied de page de la page Photomator indique Apple Inc., Cupertino, Californie, comme adresse de l’entreprise et porte une mention de copyright d’Apple Inc.",
           "Périmètre : retouche et gestion de photos avec des outils assistés par ML ; ce n’est pas un assistant de chat ni de modèle de langage.",
           "Plateformes : Mac, iPhone, iPad et Apple Vision Pro ; l’éditeur n’indique aucune version Windows ou Android.",
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "note",
-            "text": "Ce test s’appuie sur la page Photomator, les pages d’assistance de l’éditeur et les fiches de l’App Store, consultées le 24 décembre 2026. PromptQuorum n’a ni installé ni testé Photomator : la qualité de retouche, la vitesse et le comportement réseau réel ne sont pas évalués."
+            "text": "Cette review s’appuie sur la page Photomator, les pages d’assistance de l’éditeur et les fiches de l’App Store, consultées le 24 décembre 2026. PromptQuorum n’a ni installé ni testé Photomator : la qualité de retouche, la vitesse et le comportement réseau réel ne sont pas évalués."
           }
         ]
       },
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Est-il toujours maintenu ?",
-            "a": "La version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit plus de 90 jours avant ce test, donc l’alerte de maintenance est activée. L’historique des versions cite aussi la 3.4.14 (9 avril 2026) et la 3.4.13 (28 janvier 2026)."
+            "a": "La version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit plus de 90 jours avant cette review, donc l’alerte de maintenance est activée. L’historique des versions cite aussi la 3.4.14 (9 avril 2026) et la 3.4.13 (28 janvier 2026)."
           }
         ]
       },
@@ -1856,9 +1856,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’ACDSee Photo Studio Ultimate](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — gestionnaire de photos et éditeur RAW pour Windows avec IA locale et cloud.",
-          "[Test d’Excire Foto](/fr/power-local-llm/excire-foto-review) — gestionnaire de photos pour Windows et Mac avec recherche et tri par IA.",
-          "[Test de Mylio Photos](/fr/power-local-llm/mylio-photos-review) — photothèque pour ordinateur et mobile avec reconnaissance des visages et du texte.",
+          "[ACDSee Photo Studio Ultimate Review](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — gestionnaire de photos et éditeur RAW pour Windows avec IA locale et cloud.",
+          "[Excire Foto Review](/fr/power-local-llm/excire-foto-review) — gestionnaire de photos pour Windows et Mac avec recherche et tri par IA.",
+          "[Mylio Photos Review](/fr/power-local-llm/mylio-photos-review) — photothèque pour ordinateur et mobile avec reconnaissance des visages et du texte.",
           "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }

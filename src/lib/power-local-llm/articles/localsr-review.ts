@@ -1,7 +1,7 @@
 // LocalSR Review: free open-source AI image and video upscaler that runs offline on your computer
 // Slug: localsr-review
-// Facts read 2026-12-22 from localsr.com (home, download, models, privacy, terms and licence, release notes, help, mobile page) and github.com/HerRei/local-upscale (README, LICENSE statement, GitHub API, releases v0.7.4-beta to v0.6.3-beta and mobile-v1.1.0, commits), App Store lookup (LocalSR: AI Image Upscaler). Re-read 2027-01-01 (releases up to v0.8.3-beta, README, download, guide, privacy, known limitations). Not hands-on tested.
-// Stale-project warning is OFF (desktop release v0.8.3-beta on 2026-12-30). HQ flag CH: the privacy page names "Hermes Reisner, Basel, Switzerland" as the responsible party. Star count not typed (tile only). Not an LLM chat app: image upscaling networks, so no platform roundup.
+// Facts read 2026-12-22 from localsr.com (home, download, models, privacy, terms and licence, release notes, help, mobile page) and github.com/HerRei/local-upscale (README, LICENSE statement, GitHub API, releases v0.7.4-beta to v0.6.3-beta and mobile-v1.1.0, commits), App Store lookup (LocalSR: AI Image Upscaler). Re-read 2027-01-01 (releases up to v0.8.3-beta, README, download, guide, privacy, known limitations). v0.8.4-beta release notes and assets read 2027-01-01. Not hands-on tested.
+// Stale-project warning is OFF (desktop release v0.8.4-beta on 2027-01-01, read on the GitHub releases page the same day). HQ flag CH: the privacy page names "Hermes Reisner, Basel, Switzerland" as the responsible party. Star count not typed (tile only). Not an LLM chat app: image upscaling networks, so no platform roundup.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR upscales and restores your photos and video on your own computer, free: no account, no upload, and models that keep working offline once downloaded.** It is an open-source (AGPL-3.0) desktop app for macOS, Windows and Linux by Hermes Reisner, with a small phone app for iPhone and Android. The current release, v0.8.3-beta, is labelled beta, and some models carry their own licences.",
+    "leadAnswerBlock": "**LocalSR upscales and restores your photos and video on your own computer, free: no account, no upload, and models that keep working offline once downloaded.** It is an open-source (AGPL-3.0) desktop app for macOS, Windows and Linux by Hermes Reisner, with a small phone app for iPhone and Android. The current release, v0.8.4-beta, is labelled beta, and some models carry their own licences.",
     "quickAnswerTop": {
       "en": {
         "question": "Does LocalSR upload my photos?",
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Free and open source under AGPL-3.0 from version 0.7.0; versions up to 0.6.4 and the phone app are under MIT.",
           "Desktop: macOS 14+ (Apple silicon; Intel Macs get a processor-only Labs build), Windows 10 or 11 and 64-bit x86 Linux; phone: iPhone (iOS 27 or later) and Android 10 or later.",
-          "Latest desktop release: v0.8.3-beta, published on 30 December 2026."
+          "Latest desktop release: v0.8.4-beta, published on 1 January 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -181,15 +181,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Attribute": "Released",
-            "LocalSR": "30 December 2026"
+            "LocalSR": "1 January 2027"
           },
           {
             "Attribute": "Last updated",
-            "LocalSR": "Latest desktop release 30 December 2026"
+            "LocalSR": "Latest desktop release 1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -365,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Terms and licence](https://localsr.com/terms/) — AGPL-3.0 licence, model licences and terms of use.",
           "[Privacy page](https://localsr.com/privacy/) — documented network connections and responsible party.",
           "[GitHub repository and README](https://github.com/HerRei/local-upscale) — source, licence statement and limits.",
-          "[GitHub releases](https://github.com/HerRei/local-upscale/releases) — version v0.8.3-beta and its release date."
+          "[GitHub releases](https://github.com/HerRei/local-upscale/releases) — version v0.8.4-beta and its release date."
         ]
       },
       "relatedReading": {
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR vergrößert und restauriert Fotos und Videos kostenlos auf Ihrem eigenen Rechner: ohne Konto, ohne Upload, und heruntergeladene Modelle arbeiten offline weiter.** Es ist eine quelloffene Desktop-App (AGPL-3.0) für macOS, Windows und Linux von Hermes Reisner, mit einer kleinen Handy-App für iPhone und Android. Die aktuelle Version v0.8.3-beta ist als Beta gekennzeichnet, und manche Modelle haben eigene Lizenzen.",
+    "leadAnswerBlock": "**LocalSR vergrößert und restauriert Fotos und Videos kostenlos auf Ihrem eigenen Rechner: ohne Konto, ohne Upload, und heruntergeladene Modelle arbeiten offline weiter.** Es ist eine quelloffene Desktop-App (AGPL-3.0) für macOS, Windows und Linux von Hermes Reisner, mit einer kleinen Handy-App für iPhone und Android. Die aktuelle Version v0.8.4-beta ist als Beta gekennzeichnet, und manche Modelle haben eigene Lizenzen.",
     "quickAnswerTop": {
       "de": {
         "question": "Lädt LocalSR meine Fotos hoch?",
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Kostenlos und Open Source unter AGPL-3.0 ab Version 0.7.0; Versionen bis 0.6.4 und die Handy-App stehen unter MIT.",
           "Desktop: macOS 14+ (Apple Silicon; Intel-Macs erhalten einen reinen Prozessor-Build aus den Labs), Windows 10 oder 11 und 64-Bit-x86-Linux; Handy: iPhone (iOS 27 oder neuer) und Android 10 oder neuer.",
-          "Neueste Desktop-Version: v0.8.3-beta, veröffentlicht am 30. Dezember 2026."
+          "Neueste Desktop-Version: v0.8.4-beta, veröffentlicht am 1. Januar 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -559,15 +559,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "LocalSR": "30. Dezember 2026"
+            "LocalSR": "1. Januar 2027"
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "LocalSR": "Letzte Desktop-Version 30. Dezember 2026"
+            "LocalSR": "Letzte Desktop-Version 1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Bedingungen und Lizenz](https://localsr.com/terms/) — AGPL-3.0-Lizenz, Modelllizenzen und Nutzungsbedingungen.",
           "[Datenschutzseite](https://localsr.com/privacy/) — dokumentierte Netzwerkverbindungen und Verantwortlicher.",
           "[GitHub-Repository und README](https://github.com/HerRei/local-upscale) — Quellcode, Lizenzangabe und Grenzen.",
-          "[GitHub-Releases](https://github.com/HerRei/local-upscale/releases) — Version v0.8.3-beta und Datum."
+          "[GitHub-Releases](https://github.com/HerRei/local-upscale/releases) — Version v0.8.4-beta und Datum."
         ]
       },
       "relatedReading": {
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR amplía y restaura tus fotos y vídeos gratis en tu propio ordenador: sin cuenta, sin subidas, y los modelos ya descargados siguen funcionando sin conexión.** Es una aplicación de escritorio de código abierto (AGPL-3.0) para macOS, Windows y Linux, creada por Hermes Reisner, con una pequeña app para iPhone y Android. La versión actual, v0.8.3-beta, figura como beta y algunos modelos tienen licencias propias.",
+    "leadAnswerBlock": "**LocalSR amplía y restaura tus fotos y vídeos gratis en tu propio ordenador: sin cuenta, sin subidas, y los modelos ya descargados siguen funcionando sin conexión.** Es una aplicación de escritorio de código abierto (AGPL-3.0) para macOS, Windows y Linux, creada por Hermes Reisner, con una pequeña app para iPhone y Android. La versión actual, v0.8.4-beta, figura como beta y algunos modelos tienen licencias propias.",
     "quickAnswerTop": {
       "es": {
         "question": "¿LocalSR sube mis fotos?",
@@ -791,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratis y de código abierto bajo AGPL-3.0 desde la versión 0.7.0; las versiones hasta la 0.6.4 y la app móvil están bajo MIT.",
           "Escritorio: macOS 14+ (Apple silicon; los Mac Intel reciben una versión Labs solo de procesador), Windows 10 u 11 y Linux x86 de 64 bits; móvil: iPhone (iOS 27 o posterior) y Android 10 o posterior.",
-          "Última versión de escritorio: v0.8.3-beta, publicada el 30 de diciembre de 2026."
+          "Última versión de escritorio: v0.8.4-beta, publicada el 1 de enero de 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -930,15 +930,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Atributo": "Publicada",
-            "LocalSR": "30 de diciembre de 2026"
+            "LocalSR": "1 de enero de 2027"
           },
           {
             "Atributo": "Última actualización",
-            "LocalSR": "Última versión de escritorio 30 de diciembre de 2026"
+            "LocalSR": "Última versión de escritorio 1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Términos y licencia](https://localsr.com/terms/) — licencia AGPL-3.0, licencias de modelos y términos de uso.",
           "[Página de privacidad](https://localsr.com/privacy/) — conexiones de red documentadas y responsable.",
           "[Repositorio de GitHub y README](https://github.com/HerRei/local-upscale) — código fuente, declaración de licencia y límites.",
-          "[Versiones en GitHub](https://github.com/HerRei/local-upscale/releases) — versión v0.8.3-beta y fecha."
+          "[Versiones en GitHub](https://github.com/HerRei/local-upscale/releases) — versión v0.8.4-beta y fecha."
         ]
       },
       "relatedReading": {
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR agrandit et restaure vos photos et vidéos gratuitement sur votre propre ordinateur : sans compte, sans envoi, et les modèles téléchargés fonctionnent ensuite hors ligne.** C’est une application de bureau open source (AGPL-3.0) pour macOS, Windows et Linux, créée par Hermes Reisner, avec une petite application mobile pour iPhone et Android. La version actuelle, v0.8.3-beta, est marquée bêta et certains modèles ont leurs propres licences.",
+    "leadAnswerBlock": "**LocalSR agrandit et restaure vos photos et vidéos gratuitement sur votre propre ordinateur : sans compte, sans envoi, et les modèles téléchargés fonctionnent ensuite hors ligne.** C’est une application de bureau open source (AGPL-3.0) pour macOS, Windows et Linux, créée par Hermes Reisner, avec une petite application mobile pour iPhone et Android. La version actuelle, v0.8.4-beta, est marquée bêta et certains modèles ont leurs propres licences.",
     "quickAnswerTop": {
       "fr": {
         "question": "LocalSR envoie-t-il mes photos ?",
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratuit et open source sous AGPL-3.0 depuis la version 0.7.0 ; les versions jusqu’à 0.6.4 et l’appli mobile sont sous MIT.",
           "Bureau : macOS 14+ (Apple silicon ; les Mac Intel reçoivent une version Labs sur processeur seul), Windows 10 ou 11 et Linux x86 64 bits ; mobile : iPhone (iOS 27 ou plus) et Android 10 ou plus.",
-          "Dernière version de bureau : v0.8.3-beta, publiée le 30 décembre 2026."
+          "Dernière version de bureau : v0.8.4-beta, publiée le 1er janvier 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1301,15 +1301,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Critère": "Publiée le",
-            "LocalSR": "30 décembre 2026"
+            "LocalSR": "1er janvier 2027"
           },
           {
             "Critère": "Dernière mise à jour",
-            "LocalSR": "Dernière version de bureau 30 décembre 2026"
+            "LocalSR": "Dernière version de bureau 1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1485,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Conditions et licence](https://localsr.com/terms/) — licence AGPL-3.0, licences des modèles et conditions d’utilisation.",
           "[Page de confidentialité](https://localsr.com/privacy/) — connexions réseau documentées et responsable.",
           "[Dépôt GitHub et README](https://github.com/HerRei/local-upscale) — code source, mention de licence et limites.",
-          "[Versions GitHub](https://github.com/HerRei/local-upscale/releases) — version v0.8.3-beta et date."
+          "[Versions GitHub](https://github.com/HerRei/local-upscale/releases) — version v0.8.4-beta et date."
         ]
       },
       "relatedReading": {
@@ -1525,7 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSRは、写真や動画を自分のPCで無料で拡大・修復します。アカウント不要でアップロードもなく、ダウンロード済みのモデルはオフラインで使い続けられます。** Hermes Reisner氏によるmacOS、Windows、Linux向けのオープンソース（AGPL-3.0）デスクトップアプリで、iPhoneとAndroid向けの小さなアプリもあります。現行版v0.8.3-betaはベータ表記で、一部のモデルには独自ライセンスがあります。",
+    "leadAnswerBlock": "**LocalSRは、写真や動画を自分のPCで無料で拡大・修復します。アカウント不要でアップロードもなく、ダウンロード済みのモデルはオフラインで使い続けられます。** Hermes Reisner氏によるmacOS、Windows、Linux向けのオープンソース（AGPL-3.0）デスクトップアプリで、iPhoneとAndroid向けの小さなアプリもあります。現行版v0.8.4-betaはベータ表記で、一部のモデルには独自ライセンスがあります。",
     "quickAnswerTop": {
       "ja": {
         "question": "LocalSRは写真をアップロードしますか？",
@@ -1533,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "バージョン0.7.0以降はAGPL-3.0の無料オープンソースで、0.6.4までのバージョンとスマホアプリはMITです。",
           "デスクトップ：macOS 14以降（Apple silicon。Intel MacはCPUのみのLabs版）、Windows 10または11、64ビットx86のLinux。スマホ：iPhone（iOS 27以降）とAndroid 10以降。",
-          "最新のデスクトップ版：v0.8.3-beta（2026年12月30日公開）。"
+          "最新のデスクトップ版：v0.8.4-beta（2027年1月1日公開）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1672,15 +1672,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "項目": "公開日",
-            "LocalSR": "2026年12月30日"
+            "LocalSR": "2027年1月1日"
           },
           {
             "項目": "最終更新",
-            "LocalSR": "デスクトップ版の最新リリース 2026年12月30日"
+            "LocalSR": "デスクトップ版の最新リリース 2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1856,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[利用条件とライセンス](https://localsr.com/terms/) — AGPL-3.0ライセンス、モデルのライセンス、利用条件。",
           "[プライバシーのページ](https://localsr.com/privacy/) — 文書化されたネットワーク接続と責任者。",
           "[GitHubリポジトリとREADME](https://github.com/HerRei/local-upscale) — ソース、ライセンス表記、制約。",
-          "[GitHubリリース](https://github.com/HerRei/local-upscale/releases) — バージョンv0.8.3-betaと公開日。"
+          "[GitHubリリース](https://github.com/HerRei/local-upscale/releases) — バージョンv0.8.4-betaと公開日。"
         ]
       },
       "relatedReading": {
@@ -1896,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR 免费在你自己的电脑上放大和修复照片与视频：无需账号、不上传，下载好的模型可离线继续使用。** 它是 Hermes Reisner 开发的开源（AGPL-3.0）桌面应用，支持 macOS、Windows 和 Linux，另有 iPhone 与 Android 小应用。当前版本 v0.8.3-beta 标注为测试版，部分模型有各自的许可证。",
+    "leadAnswerBlock": "**LocalSR 免费在你自己的电脑上放大和修复照片与视频：无需账号、不上传，下载好的模型可离线继续使用。** 它是 Hermes Reisner 开发的开源（AGPL-3.0）桌面应用，支持 macOS、Windows 和 Linux，另有 iPhone 与 Android 小应用。当前版本 v0.8.4-beta 标注为测试版，部分模型有各自的许可证。",
     "quickAnswerTop": {
       "zh": {
         "question": "LocalSR 会上传我的照片吗？",
@@ -1904,7 +1904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "自 0.7.0 版起免费并基于 AGPL-3.0 开源；0.6.4 及更早版本和手机应用采用 MIT。",
           "桌面：macOS 14+（Apple 芯片；Intel Mac 为仅 CPU 的 Labs 版本）、Windows 10 或 11、64 位 x86 Linux；手机：iPhone（iOS 27 或更高）和 Android 10 或更高。",
-          "最新桌面版本：v0.8.3-beta，发布于2026年12月30日。"
+          "最新桌面版本：v0.8.4-beta，发布于2027年1月1日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2043,15 +2043,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "项目": "发布日期",
-            "LocalSR": "2026年12月30日"
+            "LocalSR": "2027年1月1日"
           },
           {
             "项目": "最近更新",
-            "LocalSR": "桌面版最新版本 2026年12月30日"
+            "LocalSR": "桌面版最新版本 2027年1月1日"
           },
           {
             "项目": "许可证",
@@ -2227,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[条款与许可](https://localsr.com/terms/) — AGPL-3.0 许可、模型许可和使用条款。",
           "[隐私页面](https://localsr.com/privacy/) — 文档说明的网络连接和责任方。",
           "[GitHub 仓库与 README](https://github.com/HerRei/local-upscale) — 源代码、许可声明和局限。",
-          "[GitHub 发布页](https://github.com/HerRei/local-upscale/releases)——版本 v0.8.3-beta 及发布日期。"
+          "[GitHub 发布页](https://github.com/HerRei/local-upscale/releases)——版本 v0.8.4-beta 及发布日期。"
         ]
       },
       "relatedReading": {
@@ -2267,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O LocalSR amplia e restaura suas fotos e vídeos de graça no seu próprio computador: sem conta, sem envio, e os modelos baixados continuam funcionando offline.** É um aplicativo de desktop de código aberto (AGPL-3.0) para macOS, Windows e Linux, feito por Hermes Reisner, com um pequeno app para iPhone e Android. A versão atual, v0.8.3-beta, é marcada como beta e alguns modelos têm licenças próprias.",
+    "leadAnswerBlock": "**O LocalSR amplia e restaura suas fotos e vídeos de graça no seu próprio computador: sem conta, sem envio, e os modelos baixados continuam funcionando offline.** É um aplicativo de desktop de código aberto (AGPL-3.0) para macOS, Windows e Linux, feito por Hermes Reisner, com um pequeno app para iPhone e Android. A versão atual, v0.8.4-beta, é marcada como beta e alguns modelos têm licenças próprias.",
     "quickAnswerTop": {
       "pt": {
         "question": "O LocalSR envia minhas fotos?",
@@ -2275,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Grátis e de código aberto sob AGPL-3.0 desde a versão 0.7.0; as versões até a 0.6.4 e o app de celular estão sob MIT.",
           "Desktop: macOS 14+ (Apple silicon; Macs Intel recebem uma versão Labs só em processador), Windows 10 ou 11 e Linux x86 de 64 bits; celular: iPhone (iOS 27 ou posterior) e Android 10 ou posterior.",
-          "Versão de desktop mais recente: v0.8.3-beta, publicada em 30 de dezembro de 2026."
+          "Versão de desktop mais recente: v0.8.4-beta, publicada em 1 de janeiro de 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2414,15 +2414,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "Atributo": "Publicada em",
-            "LocalSR": "30 de dezembro de 2026"
+            "LocalSR": "1 de janeiro de 2027"
           },
           {
             "Atributo": "Última atualização",
-            "LocalSR": "Versão de desktop mais recente 30 de dezembro de 2026"
+            "LocalSR": "Versão de desktop mais recente 1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2598,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Termos e licença](https://localsr.com/terms/) — licença AGPL-3.0, licenças dos modelos e termos de uso.",
           "[Página de privacidade](https://localsr.com/privacy/) — conexões de rede documentadas e responsável.",
           "[Repositório do GitHub e README](https://github.com/HerRei/local-upscale) — código-fonte, declaração de licença e limites.",
-          "[Versões no GitHub](https://github.com/HerRei/local-upscale/releases) — versão v0.8.3-beta e data."
+          "[Versões no GitHub](https://github.com/HerRei/local-upscale/releases) — versão v0.8.4-beta e data."
         ]
       },
       "relatedReading": {
@@ -2638,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**يكبّر LocalSR صورك ومقاطعك ويرممها مجانًا على حاسوبك: دون حساب ولا رفع للملفات، وتواصل النماذج المنزّلة عملها دون إنترنت.** وهو تطبيق مكتبي مفتوح المصدر (AGPL-3.0) لأنظمة macOS وWindows وLinux من Hermes Reisner، مع تطبيق صغير لـ iPhone وAndroid. الإصدار الحالي v0.8.3-beta مصنّف تجريبيًا، ولبعض النماذج تراخيص خاصة.",
+    "leadAnswerBlock": "**يكبّر LocalSR صورك ومقاطعك ويرممها مجانًا على حاسوبك: دون حساب ولا رفع للملفات، وتواصل النماذج المنزّلة عملها دون إنترنت.** وهو تطبيق مكتبي مفتوح المصدر (AGPL-3.0) لأنظمة macOS وWindows وLinux من Hermes Reisner، مع تطبيق صغير لـ iPhone وAndroid. الإصدار الحالي v0.8.4-beta مصنّف تجريبيًا، ولبعض النماذج تراخيص خاصة.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرفع LocalSR صوري؟",
@@ -2646,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مجاني ومفتوح المصدر بترخيص AGPL-3.0 منذ الإصدار 0.7.0؛ والإصدارات حتى 0.6.4 وتطبيق الهاتف بترخيص MIT.",
           "سطح المكتب: macOS 14 فأحدث (معالجات Apple؛ ولأجهزة ماك بإنتل نسخة Labs على المعالج فقط)، وWindows 10 أو 11، وLinux x86 بنظام 64 بت؛ الهاتف: iPhone (iOS 27 فأحدث) وAndroid 10 فأحدث.",
-          "أحدث إصدار لسطح المكتب: v0.8.3-beta، نُشر في 30 ديسمبر 2026."
+          "أحدث إصدار لسطح المكتب: v0.8.4-beta، نُشر في 1 يناير 2027."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2785,15 +2785,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "البند": "تاريخ النشر",
-            "LocalSR": "30 ديسمبر 2026"
+            "LocalSR": "1 يناير 2027"
           },
           {
             "البند": "آخر تحديث",
-            "LocalSR": "أحدث إصدار لسطح المكتب 30 ديسمبر 2026"
+            "LocalSR": "أحدث إصدار لسطح المكتب 1 يناير 2027"
           },
           {
             "البند": "الترخيص",
@@ -2969,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[الشروط والترخيص](https://localsr.com/terms/) — ترخيص AGPL-3.0 وتراخيص النماذج وشروط الاستخدام.",
           "[صفحة الخصوصية](https://localsr.com/privacy/) — اتصالات الشبكة الموثّقة والمسؤول.",
           "[مستودع GitHub وREADME](https://github.com/HerRei/local-upscale) — المصدر وبيان الترخيص والحدود.",
-          "[إصدارات GitHub](https://github.com/HerRei/local-upscale/releases) — الإصدار v0.8.3-beta وتاريخه."
+          "[إصدارات GitHub](https://github.com/HerRei/local-upscale/releases) — الإصدار v0.8.4-beta وتاريخه."
         ]
       },
       "relatedReading": {
@@ -3009,7 +3009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LocalSR은 사진과 동영상을 내 컴퓨터에서 무료로 확대·복원합니다. 계정이 필요 없고 업로드도 없으며, 내려받은 모델은 오프라인에서도 계속 작동합니다.** Hermes Reisner가 만든 macOS, Windows, Linux용 오픈소스(AGPL-3.0) 데스크톱 앱이며 iPhone과 Android용 작은 앱도 있습니다. 현재 버전 v0.8.3-beta는 베타로 표시되며 일부 모델에는 자체 라이선스가 있습니다.",
+    "leadAnswerBlock": "**LocalSR은 사진과 동영상을 내 컴퓨터에서 무료로 확대·복원합니다. 계정이 필요 없고 업로드도 없으며, 내려받은 모델은 오프라인에서도 계속 작동합니다.** Hermes Reisner가 만든 macOS, Windows, Linux용 오픈소스(AGPL-3.0) 데스크톱 앱이며 iPhone과 Android용 작은 앱도 있습니다. 현재 버전 v0.8.4-beta는 베타로 표시되며 일부 모델에는 자체 라이선스가 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "LocalSR은 내 사진을 업로드하나요?",
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "버전 0.7.0부터 AGPL-3.0 무료 오픈소스이며, 0.6.4까지의 버전과 휴대폰 앱은 MIT입니다.",
           "데스크톱: macOS 14 이상(Apple 실리콘, Intel Mac은 CPU 전용 Labs 빌드), Windows 10 또는 11, 64비트 x86 Linux. 휴대폰: iPhone(iOS 27 이상)과 Android 10 이상.",
-          "최신 데스크톱 버전: v0.8.3-beta, 2026년 12월 30일 공개."
+          "최신 데스크톱 버전: v0.8.4-beta, 2027년 1월 1일 공개."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -3156,15 +3156,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "LocalSR": "v0.8.3-beta"
+            "LocalSR": "v0.8.4-beta"
           },
           {
             "항목": "공개일",
-            "LocalSR": "2026년 12월 30일"
+            "LocalSR": "2027년 1월 1일"
           },
           {
             "항목": "최근 업데이트",
-            "LocalSR": "데스크톱 최신 릴리스 2026년 12월 30일"
+            "LocalSR": "데스크톱 최신 릴리스 2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -3340,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[약관과 라이선스](https://localsr.com/terms/) — AGPL-3.0 라이선스, 모델 라이선스, 이용 약관.",
           "[개인정보 페이지](https://localsr.com/privacy/) — 문서화된 네트워크 연결과 책임자.",
           "[GitHub 저장소와 README](https://github.com/HerRei/local-upscale) — 소스, 라이선스 표기, 한계.",
-          "[GitHub 릴리스](https://github.com/HerRei/local-upscale/releases) — 버전 v0.8.3-beta와 공개일."
+          "[GitHub 릴리스](https://github.com/HerRei/local-upscale/releases) — 버전 v0.8.4-beta와 공개일."
         ]
       },
       "relatedReading": {

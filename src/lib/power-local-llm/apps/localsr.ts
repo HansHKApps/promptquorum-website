@@ -9,8 +9,8 @@
 // - Licence: AGPL-3.0 (desktop, from 0.7.0, with LICENSE-EXCEPTIONS for GPU runtimes; GitHub API spdx AGPL-3.0). Versions up to 0.6.4, the phone app and Lightroom/Photoshop plugins MIT. Models keep their own licences (PolyForm Shield, FLUX Kommunity for one edit model).
 // - Price: free (website, terms; phone apps have no in-app purchases).
 // - HQ: CH. Privacy page: "Hermes Reisner, Basel, Switzerland ... is responsible for the processing described here".
-// - Desktop labelled beta (v0.8.3-beta); Windows installers not code-signed (download page, help). Repository created 2026-08-06.
-// Last upstream update: 2026-12-30 (newest release; latest desktop release v0.8.3-beta 2026-12-30) -> NOT stale.
+// - Desktop labelled beta (v0.8.4-beta); Windows installers not code-signed (download page, help). Repository created 2026-08-06.
+// Last upstream update: 2027-01-01 (latest desktop release v0.8.4-beta, GitHub releases read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -41,9 +41,9 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux', 'ios', 'android'],
   installEvidence: 'localsr.com/download (read 2026-12-22): macOS .dmg (Apple silicon, macOS 14+, also brew install --cask localsr), Windows .exe (not code-signed), Linux AppImage or .deb; the app then offers a GPU engine as a second download. Phone apps: App Store (iOS 27+) and Android .apk (Android 10+).',
-  lastUpstreamUpdate: '2026-12-30',
-  lastUpstreamUpdateSource: 'https://github.com/HerRei/local-upscale/commits/main',
-  pqReview: { date: '2027-01-01', version: '0.8.3-beta', versionSourceUrl: 'https://github.com/HerRei/local-upscale/releases/tag/v0.8.3-beta' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/HerRei/local-upscale/releases/tag/v0.8.4-beta',
+  pqReview: { date: '2027-01-01', version: '0.8.4-beta', versionSourceUrl: 'https://github.com/HerRei/local-upscale/releases/tag/v0.8.4-beta' },
   tagline: {
     en: 'Free open-source AI image and video upscaler for Mac, Windows and Linux (AGPL-3.0, beta) with iPhone and Android apps; models run offline on your own computer, no account and no upload according to the maker',
     de: 'Kostenloser Open-Source-KI-Upscaler für Bild und Video unter Mac, Windows und Linux (AGPL-3.0, Beta) mit Apps für iPhone und Android; die Modelle laufen offline auf Ihrem Computer, laut Entwickler ohne Konto und ohne Upload',

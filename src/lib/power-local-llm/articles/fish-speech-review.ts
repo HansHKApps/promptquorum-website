@@ -420,11 +420,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-de.webp",
-    "title": "Fish Speech Test: Fish-Audio-Stimmklon auf eigener GPU",
-    "seoTitle": "Fish Speech Test: Fish-Audio-Stimmklon auf eigener GPU",
-    "intro": "Fish Speech ist ein Text-to-Speech-Projekt mit Voice Cloning, dessen Modelle auf Ihrer eigenen GPU laufen können. Dieser Test behandelt Hardwarebedarf, Lizenzgrenzen, den Unterschied zum gehosteten Dienst Fish Audio und Alternativen.",
+    "title": "Fish Speech Review: Fish-Audio-Stimmklon auf eigener GPU",
+    "seoTitle": "Fish Speech Review: Fish-Audio-Stimmklon auf eigener GPU",
+    "intro": "Fish Speech ist ein Text-to-Speech-Projekt mit Voice Cloning, dessen Modelle auf Ihrer eigenen GPU laufen können. Diese Rezension behandelt Hardwarebedarf, Lizenzgrenzen, den Unterschied zum gehosteten Dienst Fish Audio und Alternativen.",
     "metaDescription": "Fish Speech klont laut Fish Audio eine Stimme aus 10–30 Sekunden Audio auf Ihrer eigenen GPU. VRAM-Bedarf, Einrichtung, Lizenz und Alternativen.",
-    "twitterDescription": "Fish Speech im Test: Laut Fish Audio reichen 10–30 Sekunden Audio, um eine Stimme auf der eigenen GPU zu klonen. Hardware, Einrichtung und Lizenz.",
+    "twitterDescription": "Fish Speech Review: Laut Fish Audio reichen 10–30 Sekunden Audio, um eine Stimme auf der eigenen GPU zu klonen. Hardware, Einrichtung und Lizenz.",
     "audience": "Entwickler und Hobbyanwender mit NVIDIA-GPU, die Sprache auf eigener Hardware erzeugen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Nicht selbst getestet: Dieser Test stützt sich auf Repository, Lizenzen und Dokumentation."
+            "text": "Nicht selbst getestet: Diese Rezension stützt sich auf Repository, Lizenzen und Dokumentation."
           }
         ]
       },
@@ -1218,11 +1218,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-fr.webp",
-    "title": "Fish Speech Test : clonage vocal Fish Audio sur votre GPU",
-    "seoTitle": "Fish Speech Test : clonage vocal Fish Audio sur votre GPU",
+    "title": "Fish Speech Review : clonage vocal Fish Audio sur GPU",
+    "seoTitle": "Fish Speech Review : clonage vocal Fish Audio sur GPU",
     "intro": "Fish Speech est un projet de synthèse vocale avec clonage dont les modèles peuvent tourner sur votre propre GPU. Voici le matériel requis, ce que permet la licence, la différence avec le service hébergé Fish Audio et les alternatives.",
     "metaDescription": "Selon Fish Audio, Fish Speech clone une voix à partir de 10 à 30 s d’audio sur votre GPU. VRAM requise, installation, licence et alternatives.",
-    "twitterDescription": "Test de Fish Speech : selon Fish Audio, 10 à 30 secondes d’audio suffisent pour cloner une voix sur votre GPU. Matériel, installation et licence.",
+    "twitterDescription": "Fish Speech Review : selon Fish Audio, 10 à 30 secondes d’audio suffisent pour cloner une voix sur votre GPU. Matériel, installation et licence.",
     "audience": "Développeurs et amateurs disposant d’un GPU NVIDIA qui veulent générer de la parole sur leur matériel.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",

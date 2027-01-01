@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[Lokale Sprach- und Audio-Tools im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) — Sprach-Tools nebeneinander.",
-          "[Rowboat-Test](/de/power-local-llm/rowboat-review) — ein Open-Source-Assistent für Mail und Meetings.",
+          "[Rowboat Review](/de/power-local-llm/rowboat-review) — ein Open-Source-Assistent für Mail und Meetings.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
@@ -1714,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Pour aller plus loin",
         "items": [
           "[Outils locaux de voix et d’audio comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — les outils vocaux côte à côte.",
-          "[Test de Rowboat](/fr/power-local-llm/rowboat-review) — un assistant open source pour e-mails et réunions.",
+          "[Rowboat Review](/fr/power-local-llm/rowboat-review) — un assistant open source pour e-mails et réunions.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

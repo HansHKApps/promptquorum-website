@@ -1423,9 +1423,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Pinokio](/fr/power-local-llm/pinokio-review) — l’autre lanceur pour installer des apps d’IA open source.",
-          "[Test de ComfyUI](/fr/power-local-llm/comfyui-review) — l’interface à nœuds que Stability Matrix peut installer.",
-          "[Test d’Automatic1111](/fr/power-local-llm/automatic1111-review) — l’interface web classique que Stability Matrix peut installer.",
+          "[Pinokio Review](/fr/power-local-llm/pinokio-review) — l’autre lanceur pour installer des apps d’IA open source.",
+          "[ComfyUI Review](/fr/power-local-llm/comfyui-review) — l’interface à nœuds que Stability Matrix peut installer.",
+          "[Automatic1111 Review](/fr/power-local-llm/automatic1111-review) — l’interface web classique que Stability Matrix peut installer.",
           "[Le répertoire complet des logiciels LLM locaux](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

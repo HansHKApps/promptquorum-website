@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Fils de code avec worktrees git"
           }
         ],
-        "note": "Notes brèves tirées de nos propres tests."
+        "note": "Notes brèves tirées de nos propres reviews."
       },
       "faq": {
         "id": "faq",

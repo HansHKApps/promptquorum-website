@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/mtplx-review-hero-de.webp",
     "title": "MTPLX Review: LLM-Tempo, abgestimmt auf Ihren eigenen Mac",
     "seoTitle": "MTPLX Review: LLM-Tempo, abgestimmt auf Ihren eigenen Mac",
-    "intro": "MTPLX ist eine kostenlose Open-Source-App samt Kommandozeilenwerkzeug, die Sprachmodelle auf Apple Silicon ausführt. Dieser Test zeigt die Installation, den Speicherbedarf der Modelle, was auf Ihrem Mac bleibt und welche Alternativen es gibt.",
+    "intro": "MTPLX ist eine kostenlose Open-Source-App samt Kommandozeilenwerkzeug, die Sprachmodelle auf Apple Silicon ausführt. Diese Rezension zeigt die Installation, den Speicherbedarf der Modelle, was auf Ihrem Mac bleibt und welche Alternativen es gibt.",
     "metaDescription": "MTPLX Review: kostenlose Mac-App und CLI, die Ihren Mac vermisst und die schnellste Vorhersagetiefe wählt. Version 3.2.1, Einrichtung und Speicherbedarf.",
     "twitterDescription": "MTPLX Review: kostenlose Mac-App und CLI, die Ihren Mac vermisst und die schnellste Vorhersagetiefe wählt. Version 3.2.1, Einrichtung und Speicherbedarf.",
     "audience": "Mac-Nutzer mit Apple Silicon, die lokale Modelle für Chat oder Coding-Agenten einsetzen möchten.",
@@ -804,7 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[Die besten lokalen LLM-Apps für den Mac](/de/power-local-llm/best-local-llm-apps-mac) — welche App sich lohnt und wie viel Speicher Sie brauchen.",
-          "[oMLX Test](/de/power-local-llm/omlx-review) — ein weiterer Server auf MLX-Basis.",
+          "[oMLX Review](/de/power-local-llm/omlx-review) — ein weiterer Server auf MLX-Basis.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }

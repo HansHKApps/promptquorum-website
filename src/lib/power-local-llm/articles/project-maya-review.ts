@@ -1,4 +1,4 @@
-// Project Maya Review: local inference engine for large MoE models. Slug: project-maya-review. Sources read 2027-01-01 (v2.0.0), no hands-on testing: mayaengine.dev, GitHub README, SECURITY.md, LICENSES.md, releases.
+// Project Maya Review: local inference engine for large MoE models. Slug: project-maya-review. Sources read 2027-01-01 (v2.0.0, then v2.0.1 release notes), no hands-on testing: mayaengine.dev, GitHub README, SECURITY.md, LICENSES.md, releases.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya runs open models of up to 748 billion parameters on your own GPU: according to the project, it keeps the busiest parts of a model on the graphics card, the next ones in RAM and the rest on an NVMe SSD.** Version 2.0.0 (31 December 2026), published as MayaEngine, is free and comes with installers for Linux and Windows.",
+    "leadAnswerBlock": "**Project Maya runs open models of up to 748 billion parameters on your own GPU: according to the project, it keeps the busiest parts of a model on the graphics card, the next ones in RAM and the rest on an NVMe SSD.** Version 2.0.1 (1 January 2027), published as MayaEngine, is free and comes with installers for Linux and Windows.",
     "quickAnswerTop": {
       "en": {
         "question": "Is an 8 GB graphics card enough for Project Maya?",
@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 2.0.0 was published on 31 December 2026.",
+          "Maintenance: version 2.0.1 was published on 1 January 2027.",
           "Hardware: NVIDIA and AMD are the main targets; Intel Arc is a preview.",
           "Licence: engine and model modules Apache-2.0, app MIT; model weights keep their own terms.",
           "Price: free; the maker asks for sponsorship and offers optional paid services."
@@ -186,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Download",
-            "How to get it": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh or MayaEngine-Setup-2.0.0-win-x64.exe"
+            "How to get it": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.1-linux-x86_64.sh or MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "Option": "Price",
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "Supported Local Models",
         "content": [
-          "**Version 2.0.0 runs six model families on your own hardware.**"
+          "**Version 2.0.1 runs six model families on your own hardware.**"
         ],
         "items": [
           "GLM-5.3-Flash (321B) and DeepSeek-V4.1-Flash (748B).",
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Does Project Maya run on a Mac?",
-            "a": "Not in version 2.0.0: macOS Metal is not included. The legacy experimental build for Apple Silicon is in v1.2.48."
+            "a": "Not in version 2.0.1: macOS Metal is not included. The legacy experimental build for Apple Silicon is in v1.2.48."
           },
           {
             "q": "Can it run on a CPU alone?",
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How do I update it?",
-            "a": "Version 2.0.0 updates from the command line with ./maya.sh update --index URL, or from an offline bundle with ./setup.sh --from bundle.zip."
+            "a": "Version 2.0.1 updates from the command line with ./maya.sh update --index URL, or from an offline bundle with ./setup.sh --from bundle.zip."
           },
           {
             "q": "How do I report a slow or wrong answer?",
@@ -507,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya führt offene Modelle mit bis zu 748 Milliarden Parametern auf Ihrer eigenen GPU aus: Laut Projekt bleiben die meistgenutzten Teile auf der Grafikkarte, die nächsten im RAM und der Rest auf einer NVMe-SSD.** Version 2.0.0 (31. Dezember 2026), als MayaEngine veröffentlicht, ist kostenlos und bringt Installer für Linux und Windows mit.",
+    "leadAnswerBlock": "**Project Maya führt offene Modelle mit bis zu 748 Milliarden Parametern auf Ihrer eigenen GPU aus: Laut Projekt bleiben die meistgenutzten Teile auf der Grafikkarte, die nächsten im RAM und der Rest auf einer NVMe-SSD.** Version 2.0.1 (1. Januar 2027), als MayaEngine veröffentlicht, ist kostenlos und bringt Installer für Linux und Windows mit.",
     "quickAnswerTop": {
       "de": {
         "question": "Reicht eine Grafikkarte mit 8 GB für Project Maya?",
@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 2.0.0 erschien am 31. Dezember 2026.",
+          "Pflege: Version 2.0.1 erschien am 1. Januar 2027.",
           "Hardware: NVIDIA und AMD sind die Hauptziele; Intel Arc ist eine Vorschau.",
           "Lizenz: Engine und Modellmodule Apache-2.0, App MIT; Modellgewichte behalten eigene Bedingungen.",
           "Preis: kostenlos; der Entwickler bittet um Sponsoring und bietet optionale Bezahldienste."
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Download",
-            "So bekommen Sie es": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh oder MayaEngine-Setup-2.0.0-win-x64.exe"
+            "So bekommen Sie es": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.1-linux-x86_64.sh oder MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "Option": "Preis",
@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "Unterstützte lokale Modelle",
         "content": [
-          "**Version 2.0.0 führt sechs Modellfamilien auf eigener Hardware aus.**"
+          "**Version 2.0.1 führt sechs Modellfamilien auf eigener Hardware aus.**"
         ],
         "items": [
           "GLM-5.3-Flash (321B) und DeepSeek-V4.1-Flash (748B).",
@@ -809,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Läuft Project Maya auf dem Mac?",
-            "a": "Nicht in Version 2.0.0: macOS Metal ist nicht enthalten. Der ältere experimentelle Build für Apple Silicon steckt in v1.2.48."
+            "a": "Nicht in Version 2.0.1: macOS Metal ist nicht enthalten. Der ältere experimentelle Build für Apple Silicon steckt in v1.2.48."
           },
           {
             "q": "Läuft es nur auf der CPU?",
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wie aktualisiere ich es?",
-            "a": "Version 2.0.0 wird per Kommandozeile mit ./maya.sh update --index URL oder aus einem Offline-Paket mit ./setup.sh --from bundle.zip aktualisiert."
+            "a": "Version 2.0.1 wird per Kommandozeile mit ./maya.sh update --index URL oder aus einem Offline-Paket mit ./setup.sh --from bundle.zip aktualisiert."
           },
           {
             "q": "Wie melde ich eine langsame oder falsche Antwort?",
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya exécute sur votre propre GPU des modèles ouverts allant jusqu’à 748 milliards de paramètres : selon le projet, les parties les plus sollicitées restent sur la carte graphique, les suivantes en RAM et le reste sur un SSD NVMe.** La version 2.0.0 (31 décembre 2026), publiée sous le nom MayaEngine, est gratuite et fournit des installateurs Linux et Windows.",
+    "leadAnswerBlock": "**Project Maya exécute sur votre propre GPU des modèles ouverts allant jusqu’à 748 milliards de paramètres : selon le projet, les parties les plus sollicitées restent sur la carte graphique, les suivantes en RAM et le reste sur un SSD NVMe.** La version 2.0.1 (1er janvier 2027), publiée sous le nom MayaEngine, est gratuite et fournit des installateurs Linux et Windows.",
     "quickAnswerTop": {
       "fr": {
         "question": "Une carte graphique de 8 Go suffit-elle pour Project Maya ?",
@@ -1063,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 2.0.0 est parue le 31 décembre 2026.",
+          "Maintenance : la version 2.0.1 est parue le 1er janvier 2027.",
           "Matériel : NVIDIA et AMD sont les cibles principales ; Intel Arc est en préversion.",
           "Licence : moteur et modules de modèles Apache-2.0, application MIT ; les poids gardent leurs propres conditions.",
           "Prix : gratuit ; l’auteur sollicite du parrainage et propose des services payants facultatifs."
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Téléchargement",
-            "Comment l’obtenir": "[Releases](https://github.com/mw00/MayaEngine/releases) : maya-engine-2.0.0-linux-x86_64.sh ou MayaEngine-Setup-2.0.0-win-x64.exe"
+            "Comment l’obtenir": "[Releases](https://github.com/mw00/MayaEngine/releases) : maya-engine-2.0.1-linux-x86_64.sh ou MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "Option": "Prix",
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "Modèles locaux pris en charge",
         "content": [
-          "**La version 2.0.0 exécute six familles de modèles sur votre matériel.**"
+          "**La version 2.0.1 exécute six familles de modèles sur votre matériel.**"
         ],
         "items": [
           "GLM-5.3-Flash (321B) et DeepSeek-V4.1-Flash (748B).",
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Project Maya fonctionne-t-il sur Mac ?",
-            "a": "Pas en version 2.0.0 : macOS Metal n’est pas inclus. L’ancienne version expérimentale Apple Silicon est dans la v1.2.48."
+            "a": "Pas en version 2.0.1 : macOS Metal n’est pas inclus. L’ancienne version expérimentale Apple Silicon est dans la v1.2.48."
           },
           {
             "q": "Peut-il tourner sur le seul CPU ?",
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Comment le mettre à jour ?",
-            "a": "La 2.0.0 se met à jour en ligne de commande avec ./maya.sh update --index URL, ou depuis un paquet hors ligne avec ./setup.sh --from bundle.zip."
+            "a": "La 2.0.1 se met à jour en ligne de commande avec ./maya.sh update --index URL, ou depuis un paquet hors ligne avec ./setup.sh --from bundle.zip."
           },
           {
             "q": "Comment signaler une réponse lente ou fausse ?",
@@ -1427,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya ejecuta en tu propia GPU modelos abiertos de hasta 748.000 millones de parámetros: según el proyecto, las partes más usadas quedan en la tarjeta gráfica, las siguientes en la RAM y el resto en un SSD NVMe.** La versión 2.0.0 (31 de diciembre de 2026), publicada como MayaEngine, es gratuita e incluye instaladores para Linux y Windows.",
+    "leadAnswerBlock": "**Project Maya ejecuta en tu propia GPU modelos abiertos de hasta 748.000 millones de parámetros: según el proyecto, las partes más usadas quedan en la tarjeta gráfica, las siguientes en la RAM y el resto en un SSD NVMe.** La versión 2.0.1 (1 de enero de 2027), publicada como MayaEngine, es gratuita e incluye instaladores para Linux y Windows.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Basta una tarjeta de 8 GB para Project Maya?",
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 2.0.0 se publicó el 31 de diciembre de 2026.",
+          "Mantenimiento: la versión 2.0.1 se publicó el 1 de enero de 2027.",
           "Hardware: NVIDIA y AMD son los objetivos principales; Intel Arc está en vista previa.",
           "Licencia: motor y módulos de modelos Apache-2.0, aplicación MIT; los pesos mantienen sus condiciones.",
           "Precio: gratis; el autor pide patrocinio y ofrece servicios de pago opcionales."
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opción": "Descarga",
-            "Cómo obtenerlo": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh o MayaEngine-Setup-2.0.0-win-x64.exe"
+            "Cómo obtenerlo": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.1-linux-x86_64.sh o MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "Opción": "Precio",
@@ -1638,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "Modelos locales compatibles",
         "content": [
-          "**La versión 2.0.0 ejecuta seis familias de modelos en tu hardware.**"
+          "**La versión 2.0.1 ejecuta seis familias de modelos en tu hardware.**"
         ],
         "items": [
           "GLM-5.3-Flash (321B) y DeepSeek-V4.1-Flash (748B).",
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Funciona Project Maya en Mac?",
-            "a": "No en la versión 2.0.0: no incluye macOS Metal. La compilación experimental antigua para Apple Silicon está en la v1.2.48."
+            "a": "No en la versión 2.0.1: no incluye macOS Metal. La compilación experimental antigua para Apple Silicon está en la v1.2.48."
           },
           {
             "q": "¿Puede funcionar solo con CPU?",
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cómo se actualiza?",
-            "a": "La 2.0.0 se actualiza por consola con ./maya.sh update --index URL, o desde un paquete sin conexión con ./setup.sh --from bundle.zip."
+            "a": "La 2.0.1 se actualiza por consola con ./maya.sh update --index URL, o desde un paquete sin conexión con ./setup.sh --from bundle.zip."
           },
           {
             "q": "¿Cómo informo de una respuesta lenta o errónea?",
@@ -1887,7 +1887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**O Project Maya roda na sua própria GPU modelos abertos de até 748 bilhões de parâmetros: segundo o projeto, as partes mais usadas ficam na placa de vídeo, as seguintes na RAM e o restante num SSD NVMe.** A versão 2.0.0 (31 de dezembro de 2026), publicada como MayaEngine, é gratuita e traz instaladores para Linux e Windows.",
+    "leadAnswerBlock": "**O Project Maya roda na sua própria GPU modelos abertos de até 748 bilhões de parâmetros: segundo o projeto, as partes mais usadas ficam na placa de vídeo, as seguintes na RAM e o restante num SSD NVMe.** A versão 2.0.1 (1 de janeiro de 2027), publicada como MayaEngine, é gratuita e traz instaladores para Linux e Windows.",
     "quickAnswerTop": {
       "pt": {
         "question": "Uma placa de 8 GB é suficiente para o Project Maya?",
@@ -1983,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 2.0.0 saiu em 31 de dezembro de 2026.",
+          "Manutenção: a versão 2.0.1 saiu em 1 de janeiro de 2027.",
           "Hardware: NVIDIA e AMD são os alvos principais; Intel Arc está em prévia.",
           "Licença: motor e módulos de modelo Apache-2.0, aplicativo MIT; os pesos mantêm seus próprios termos.",
           "Preço: gratuito; o autor pede patrocínio e oferece serviços pagos opcionais."
@@ -2026,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opção": "Download",
-            "Como obter": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh ou MayaEngine-Setup-2.0.0-win-x64.exe"
+            "Como obter": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.1-linux-x86_64.sh ou MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "Opção": "Preço",
@@ -2098,7 +2098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "Modelos locais compatíveis",
         "content": [
-          "**A versão 2.0.0 roda seis famílias de modelos no seu hardware.**"
+          "**A versão 2.0.1 roda seis famílias de modelos no seu hardware.**"
         ],
         "items": [
           "GLM-5.3-Flash (321B) e DeepSeek-V4.1-Flash (748B).",
@@ -2189,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Project Maya roda no Mac?",
-            "a": "Não na versão 2.0.0: o macOS Metal não está incluído. A antiga versão experimental para Apple Silicon está na v1.2.48."
+            "a": "Não na versão 2.0.1: o macOS Metal não está incluído. A antiga versão experimental para Apple Silicon está na v1.2.48."
           },
           {
             "q": "Roda só com CPU?",
@@ -2197,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Como atualizar?",
-            "a": "A 2.0.0 é atualizada pela linha de comando com ./maya.sh update --index URL, ou por um pacote offline com ./setup.sh --from bundle.zip."
+            "a": "A 2.0.1 é atualizada pela linha de comando com ./maya.sh update --index URL, ou por um pacote offline com ./setup.sh --from bundle.zip."
           },
           {
             "q": "Como relatar uma resposta lenta ou errada?",
@@ -2347,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Mayaは、最大7480億パラメータのオープンモデルを自分のGPUで動かします。プロジェクトによると、よく使う部分をグラフィックカードに、次をRAMに、残りをNVMe SSDに置きます。** MayaEngineとして公開されたバージョン2.0.0（2026年12月31日）は無料で、LinuxとWindows用のインストーラーがあります。",
+    "leadAnswerBlock": "**Project Mayaは、最大7480億パラメータのオープンモデルを自分のGPUで動かします。プロジェクトによると、よく使う部分をグラフィックカードに、次をRAMに、残りをNVMe SSDに置きます。** MayaEngineとして公開されたバージョン2.0.1（2027年1月1日）は無料で、LinuxとWindows用のインストーラーがあります。",
     "quickAnswerTop": {
       "ja": {
         "question": "8GBのグラフィックカードでProject Mayaは動きますか？",
@@ -2443,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン2.0.0は2026年12月31日に公開されました。",
+          "メンテナンス：バージョン2.0.1は2027年1月1日に公開されました。",
           "ハードウェア：NVIDIAとAMDが主な対象で、Intel Arcはプレビューです。",
           "ライセンス：エンジンとモデルモジュールはApache-2.0、アプリはMIT。モデルの重みは各自の条件に従います。",
           "価格：無料。作者はスポンサーを募り、任意の有料サービスもあります。"
@@ -2486,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "ダウンロード",
-            "入手方法": "[Releases](https://github.com/mw00/MayaEngine/releases)：maya-engine-2.0.0-linux-x86_64.sh または MayaEngine-Setup-2.0.0-win-x64.exe"
+            "入手方法": "[Releases](https://github.com/mw00/MayaEngine/releases)：maya-engine-2.0.1-linux-x86_64.sh または MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "項目": "料金",
@@ -2558,7 +2558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "対応ローカルモデル",
         "content": [
-          "**バージョン2.0.0は6つのモデルファミリーを手元のハードウェアで動かします。**"
+          "**バージョン2.0.1は6つのモデルファミリーを手元のハードウェアで動かします。**"
         ],
         "items": [
           "GLM-5.3-Flash（321B）とDeepSeek-V4.1-Flash（748B）。",
@@ -2649,7 +2649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "MacでProject Mayaは動きますか？",
-            "a": "バージョン2.0.0ではmacOS Metalは含まれません。Apple Silicon向けの旧実験版はv1.2.48にあります。"
+            "a": "バージョン2.0.1ではmacOS Metalは含まれません。Apple Silicon向けの旧実験版はv1.2.48にあります。"
           },
           {
             "q": "CPUだけで動きますか？",
@@ -2657,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "更新方法は？",
-            "a": "2.0.0はコマンドの./maya.sh update --index URL、またはオフラインパッケージと./setup.sh --from bundle.zipで更新します。"
+            "a": "2.0.1はコマンドの./maya.sh update --index URL、またはオフラインパッケージと./setup.sh --from bundle.zipで更新します。"
           },
           {
             "q": "遅い・誤った回答はどう報告しますか？",
@@ -2807,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya可在你自己的GPU上运行最高7480亿参数的开源模型：据项目介绍，最常用的部分放在显卡，其次放在内存，其余放在NVMe固态硬盘。** 以MayaEngine发布的2.0.0版（2026年12月31日）免费，提供Linux和Windows安装包。",
+    "leadAnswerBlock": "**Project Maya可在你自己的GPU上运行最高7480亿参数的开源模型：据项目介绍，最常用的部分放在显卡，其次放在内存，其余放在NVMe固态硬盘。** 以MayaEngine发布的2.0.1版（2027年1月1日）免费，提供Linux和Windows安装包。",
     "quickAnswerTop": {
       "zh": {
         "question": "8GB显存的显卡够用Project Maya吗？",
@@ -2903,7 +2903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护：2.0.0版于2026年12月31日发布。",
+          "维护：2.0.1版于2027年1月1日发布。",
           "硬件：以NVIDIA和AMD为主，Intel Arc为预览。",
           "许可证：引擎和模型模块为Apache-2.0，应用为MIT；模型权重保留各自条款。",
           "价格：免费；作者接受赞助，并提供可选的付费服务。"
@@ -2946,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "下载",
-            "获取方式": "[Releases](https://github.com/mw00/MayaEngine/releases)：maya-engine-2.0.0-linux-x86_64.sh或MayaEngine-Setup-2.0.0-win-x64.exe"
+            "获取方式": "[Releases](https://github.com/mw00/MayaEngine/releases)：maya-engine-2.0.1-linux-x86_64.sh或MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "项目": "价格",
@@ -3018,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "支持的本地模型",
         "content": [
-          "**2.0.0版可在自己的硬件上运行六个模型系列。**"
+          "**2.0.1版可在自己的硬件上运行六个模型系列。**"
         ],
         "items": [
           "GLM-5.3-Flash（321B）与DeepSeek-V4.1-Flash（748B）。",
@@ -3109,7 +3109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Project Maya能在Mac上运行吗？",
-            "a": "2.0.0版不含macOS Metal。旧版Apple芯片实验构建在v1.2.48中。"
+            "a": "2.0.1版不含macOS Metal。旧版Apple芯片实验构建在v1.2.48中。"
           },
           {
             "q": "只用CPU能运行吗？",
@@ -3117,7 +3117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "如何更新？",
-            "a": "2.0.0用命令./maya.sh update --index URL更新，或用离线包配合./setup.sh --from bundle.zip。"
+            "a": "2.0.1用命令./maya.sh update --index URL更新，或用离线包配合./setup.sh --from bundle.zip。"
           },
           {
             "q": "回答慢或错误如何反馈？",
@@ -3267,7 +3267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**يشغّل Project Maya نماذج مفتوحة تصل إلى 748 مليار معامل على معالجك الرسومي: وفق المشروع، تبقى الأجزاء الأكثر استخدامًا على بطاقة الرسوم، والتالية في RAM، والباقي على قرص NVMe SSD.** الإصدار 2.0.0 (31 ديسمبر 2026) المنشور باسم MayaEngine مجاني ويأتي بمثبتات لـ Linux وWindows.",
+    "leadAnswerBlock": "**يشغّل Project Maya نماذج مفتوحة تصل إلى 748 مليار معامل على معالجك الرسومي: وفق المشروع، تبقى الأجزاء الأكثر استخدامًا على بطاقة الرسوم، والتالية في RAM، والباقي على قرص NVMe SSD.** الإصدار 2.0.1 (1 يناير 2027) المنشور باسم MayaEngine مجاني ويأتي بمثبتات لـ Linux وWindows.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل تكفي بطاقة رسوم بسعة 8 GB لتشغيل Project Maya؟",
@@ -3363,7 +3363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 2.0.0 في 31 ديسمبر 2026.",
+          "الصيانة: صدر الإصدار 2.0.1 في 1 يناير 2027.",
           "العتاد: NVIDIA وAMD هما الهدف الرئيسي، وIntel Arc معاينة.",
           "الترخيص: المحرك ووحدات النماذج Apache-2.0 والتطبيق MIT، وأوزان النماذج لها شروطها.",
           "السعر: مجاني؛ يطلب المطور الرعاية ويقدم خدمات مدفوعة اختيارية."
@@ -3406,7 +3406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخيار": "التنزيل",
-            "طريقة الحصول عليه": "[Releases](https://github.com/mw00/MayaEngine/releases): ‏maya-engine-2.0.0-linux-x86_64.sh أو MayaEngine-Setup-2.0.0-win-x64.exe"
+            "طريقة الحصول عليه": "[Releases](https://github.com/mw00/MayaEngine/releases): ‏maya-engine-2.0.1-linux-x86_64.sh أو MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "الخيار": "السعر",
@@ -3478,7 +3478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "النماذج المحلية المدعومة",
         "content": [
-          "**يشغّل الإصدار 2.0.0 ست عائلات نماذج على عتادك.**"
+          "**يشغّل الإصدار 2.0.1 ست عائلات نماذج على عتادك.**"
         ],
         "items": [
           "GLM-5.3-Flash ‏(321B) وDeepSeek-V4.1-Flash ‏(748B).",
@@ -3569,7 +3569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل يعمل Project Maya على Mac؟",
-            "a": "ليس في الإصدار 2.0.0: لا يتضمن macOS Metal. البناء التجريبي القديم لـ Apple Silicon موجود في v1.2.48."
+            "a": "ليس في الإصدار 2.0.1: لا يتضمن macOS Metal. البناء التجريبي القديم لـ Apple Silicon موجود في v1.2.48."
           },
           {
             "q": "هل يعمل على المعالج المركزي وحده؟",
@@ -3577,7 +3577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كيف أحدّثه؟",
-            "a": "يُحدَّث 2.0.0 من سطر الأوامر بـ ./maya.sh update --index URL أو من حزمة دون اتصال مع ./setup.sh --from bundle.zip."
+            "a": "يُحدَّث 2.0.1 من سطر الأوامر بـ ./maya.sh update --index URL أو من حزمة دون اتصال مع ./setup.sh --from bundle.zip."
           },
           {
             "q": "كيف أبلّغ عن إجابة بطيئة أو خاطئة؟",
@@ -3727,7 +3727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya는 최대 7,480억 파라미터의 오픈 모델을 사용자의 GPU에서 실행합니다. 프로젝트에 따르면 가장 자주 쓰는 부분은 그래픽 카드, 그다음은 RAM, 나머지는 NVMe SSD에 둡니다.** MayaEngine으로 공개된 2.0.0 버전(2026년 12월 31일)은 무료이며 Linux와 Windows 설치 파일을 제공합니다.",
+    "leadAnswerBlock": "**Project Maya는 최대 7,480억 파라미터의 오픈 모델을 사용자의 GPU에서 실행합니다. 프로젝트에 따르면 가장 자주 쓰는 부분은 그래픽 카드, 그다음은 RAM, 나머지는 NVMe SSD에 둡니다.** MayaEngine으로 공개된 2.0.1 버전(2027년 1월 1일)은 무료이며 Linux와 Windows 설치 파일을 제공합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "8GB 그래픽 카드로 Project Maya를 쓸 수 있나요?",
@@ -3823,7 +3823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 2.0.0 버전이 2026년 12월 31일에 공개되었습니다.",
+          "유지 관리: 2.0.1 버전이 2027년 1월 1일에 공개되었습니다.",
           "하드웨어: NVIDIA와 AMD가 주요 대상이며 Intel Arc는 프리뷰입니다.",
           "라이선스: 엔진과 모델 모듈은 Apache-2.0, 앱은 MIT이며 모델 가중치는 각자의 조건을 따릅니다.",
           "가격: 무료. 제작자는 후원을 요청하며 선택형 유료 서비스가 있습니다."
@@ -3866,7 +3866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "다운로드",
-            "받는 방법": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh 또는 MayaEngine-Setup-2.0.0-win-x64.exe"
+            "받는 방법": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.1-linux-x86_64.sh 또는 MayaEngine-Setup-2.0.1-win-x64.exe"
           },
           {
             "항목": "가격",
@@ -3938,7 +3938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "local-models",
         "title": "지원하는 로컬 모델",
         "content": [
-          "**2.0.0 버전은 6개 모델 계열을 내 하드웨어에서 실행합니다.**"
+          "**2.0.1 버전은 6개 모델 계열을 내 하드웨어에서 실행합니다.**"
         ],
         "items": [
           "GLM-5.3-Flash(321B)와 DeepSeek-V4.1-Flash(748B).",
@@ -4029,7 +4029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Project Maya는 Mac에서 실행되나요?",
-            "a": "2.0.0에는 macOS Metal이 포함되지 않습니다. Apple Silicon용 이전 실험 빌드는 v1.2.48에 있습니다."
+            "a": "2.0.1에는 macOS Metal이 포함되지 않습니다. Apple Silicon용 이전 실험 빌드는 v1.2.48에 있습니다."
           },
           {
             "q": "CPU만으로 실행할 수 있나요?",
@@ -4037,7 +4037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "업데이트는 어떻게 하나요?",
-            "a": "2.0.0은 ./maya.sh update --index URL 명령이나 오프라인 패키지와 ./setup.sh --from bundle.zip으로 업데이트합니다."
+            "a": "2.0.1은 ./maya.sh update --index URL 명령이나 오프라인 패키지와 ./setup.sh --from bundle.zip으로 업데이트합니다."
           },
           {
             "q": "느리거나 틀린 답은 어떻게 신고하나요?",

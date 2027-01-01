@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/onetrainer-review-hero-de.webp",
     "title": "OneTrainer Review: LoRA-Training mit Auto-Captioning",
     "seoTitle": "OneTrainer Review: LoRA-Training mit Auto-Captioning",
-    "intro": "OneTrainer ist ein quelloffenes Programm zum Training von Bild- und Video-Diffusionsmodellen: LoRAs, komplettes Fine-Tuning und Embeddings. Es läuft auf Ihrem eigenen Rechner mit Desktop-Oberfläche oder über die Kommandozeile. Dieser Test behandelt Installation, Grafikhardware, abfließende Daten und vergleichbare Werkzeuge.",
+    "intro": "OneTrainer ist ein quelloffenes Programm zum Training von Bild- und Video-Diffusionsmodellen: LoRAs, komplettes Fine-Tuning und Embeddings. Es läuft auf Ihrem eigenen Rechner mit Desktop-Oberfläche oder über die Kommandozeile. Diese Rezension behandelt Installation, Grafikhardware, abfließende Daten und vergleichbare Werkzeuge.",
     "metaDescription": "Bilder beschriften, Masken erzeugen und eine LoRA trainieren – in einem freien Werkzeug. OneTrainer: Einrichtung, VRAM, Modelle und Alternativen.",
     "twitterDescription": "OneTrainer Review: freier AGPL-3.0-Trainer mit eingebautem Captioning, Masken und Vorlagen für SDXL, FLUX und mehr.",
     "audience": "Bildschaffende und Hobbyanwender, die eigene LoRAs oder Embeddings trainieren wollen und ein Repository klonen und ein Skript starten können.",

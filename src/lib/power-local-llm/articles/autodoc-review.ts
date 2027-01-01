@@ -1812,10 +1812,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Meetily](/fr/power-local-llm/meetily-review) — un assistant de réunion local avec transcription en direct et résumés Ollama.",
-          "[Test d’Anarlog](/fr/power-local-llm/anarlog-review) — un bloc-notes de réunion open source, sans robot.",
-          "[Test de MacParakeet](/fr/power-local-llm/macparakeet-review) — une application Mac gratuite de dictée et d’enregistrement de réunions.",
-          "[Test de Hovor](/fr/power-local-llm/hovor-review) — une application de dictée avec modèles facultatifs sur l’appareil.",
+          "[Meetily Review](/fr/power-local-llm/meetily-review) — un assistant de réunion local avec transcription en direct et résumés Ollama.",
+          "[Anarlog Review](/fr/power-local-llm/anarlog-review) — un bloc-notes de réunion open source, sans robot.",
+          "[MacParakeet Review](/fr/power-local-llm/macparakeet-review) — une application Mac gratuite de dictée et d’enregistrement de réunions.",
+          "[Hovor Review](/fr/power-local-llm/hovor-review) — une application de dictée avec modèles facultatifs sur l’appareil.",
           "[Voix et audio avec LLM locaux : comparatif](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de la catégorie des outils vocaux."
         ]
       }

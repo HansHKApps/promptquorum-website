@@ -1904,9 +1904,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’ACDSee Photo Studio Ultimate](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un gestionnaire de photos et éditeur RAW pour Windows avec IA locale et cloud.",
-          "[Test d’Excire Foto](/fr/power-local-llm/excire-foto-review) — un gestionnaire de photos pour Windows et Mac avec recherche et tri par IA locaux.",
-          "[Test de Facet](/fr/power-local-llm/facet-review) — une galerie open source de notation et de tri de photos avec reconnaissance faciale locale.",
+          "[ACDSee Photo Studio Ultimate Review](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un gestionnaire de photos et éditeur RAW pour Windows avec IA locale et cloud.",
+          "[Excire Foto Review](/fr/power-local-llm/excire-foto-review) — un gestionnaire de photos pour Windows et Mac avec recherche et tri par IA locaux.",
+          "[Facet Review](/fr/power-local-llm/facet-review) — une galerie open source de notation et de tri de photos avec reconnaissance faciale locale.",
           "[Annuaire des logiciels de LLM local](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }

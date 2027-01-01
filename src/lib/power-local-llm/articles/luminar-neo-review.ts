@@ -2019,9 +2019,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’ACDSee Photo Studio Ultimate](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un éditeur photo Windows avec partage entre IA sur PC et cloud.",
-          "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images open source pour le bureau.",
-          "[Test de pcAI Photo Retouch](/fr/power-local-llm/pcai-photo-retouch-review) — une appli de retouche photo sur l’appareil pour les appareils Apple.",
+          "[ACDSee Photo Studio Ultimate Review](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un éditeur photo Windows avec partage entre IA sur PC et cloud.",
+          "[Upscayl Review](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images open source pour le bureau.",
+          "[pcAI Photo Retouch Review](/fr/power-local-llm/pcai-photo-retouch-review) — une appli de retouche photo sur l’appareil pour les appareils Apple.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       },

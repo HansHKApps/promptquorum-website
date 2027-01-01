@@ -803,8 +803,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Ollama Test](/de/power-local-llm/ollama-review) — die Laufzeit der lokalen Einrichtung.",
-          "[BrowserOS Test](/de/power-local-llm/browseros-review) — ein quelloffener KI-Browser.",
+          "[Ollama Review](/de/power-local-llm/ollama-review) — die Laufzeit der lokalen Einrichtung.",
+          "[BrowserOS Review](/de/power-local-llm/browseros-review) — ein quelloffener KI-Browser.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1599,8 +1599,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — l’environnement d’exécution de la configuration locale.",
-          "[Test de BrowserOS](/fr/power-local-llm/browseros-review) — un navigateur d’IA open source.",
+          "[Ollama Review](/fr/power-local-llm/ollama-review) — l’environnement d’exécution de la configuration locale.",
+          "[BrowserOS Review](/fr/power-local-llm/browseros-review) — un navigateur d’IA open source.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

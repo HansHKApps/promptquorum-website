@@ -1534,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Pixelmator Pro Review : achat unique Mac et outils IA",
     "intro": "Pixelmator Pro est un éditeur d’images pour Mac et iPad que vend désormais Apple ; les pages d’Apple ne renvoient à aucun code source. Selon la fiche d’Apple sur l’App Store, il comprend des outils d’apprentissage automatique pour supprimer les arrière-plans, augmenter la résolution et réduire le bruit, et aucune des pages d’Apple lues n’indique où ces outils s’exécutent. Selon Apple Support, ses fonctions génératives (Generate Image, Generate Shape, Generate Fill) reposent sur des fournisseurs tiers et leur transmettent votre requête et votre contenu. Cet article reflète les pages et fiches d’Apple vérifiées le 24 décembre 2026 ; la version 5.0 est sortie le 18 novembre 2026.",
     "metaDescription": "Pixelmator Pro Review : achat unique sur Mac, suppression d’arrière-plan et Super Resolution, selon Apple. Creator Studio, configuration, installation.",
-    "twitterDescription": "Test de Pixelmator Pro : à acheter une fois sur Mac ou via Apple Creator Studio ; ce que chaque formule comprend, selon Apple.",
+    "twitterDescription": "Pixelmator Pro Review : à acheter une fois sur Mac ou via Apple Creator Studio ; ce que chaque formule comprend, selon Apple.",
     "audience": "Utilisateurs de Mac et d’iPad qui cherchent un éditeur d’images doté d’outils d’apprentissage automatique et qui doivent savoir lesquelles de ses fonctions envoient des images à un fournisseur cloud selon Apple, et lesquelles Apple ne décrit pas.",
     "readTime": "8 min de lecture",
     "educationalLevel": "Beginner",
@@ -1992,9 +1992,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test d’ACDSee Photo Studio Ultimate](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un éditeur photo Windows avec IA locale et cloud.",
-          "[Test d’Aftershoot](/fr/power-local-llm/aftershoot-review) — tri, retouche et édition par IA pour Mac et Windows.",
-          "[Test d’Excire Foto](/fr/power-local-llm/excire-foto-review) — un gestionnaire de photos Windows et Mac avec recherche et tri par IA locale.",
+          "[ACDSee Photo Studio Ultimate Review](/fr/power-local-llm/acdsee-photo-studio-ultimate-review) — un éditeur photo Windows avec IA locale et cloud.",
+          "[Aftershoot Review](/fr/power-local-llm/aftershoot-review) — tri, retouche et édition par IA pour Mac et Windows.",
+          "[Excire Foto Review](/fr/power-local-llm/excire-foto-review) — un gestionnaire de photos Windows et Mac avec recherche et tri par IA locale.",
           "[Répertoire des logiciels de LLM local](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }

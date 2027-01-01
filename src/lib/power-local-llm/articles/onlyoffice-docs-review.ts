@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[GenOffice Test](/de/power-local-llm/genoffice-review) — eine Desktop-Office-Suite mit eingebautem KI-Agenten.",
+          "[GenOffice Review](/de/power-local-llm/genoffice-review) — eine Desktop-Office-Suite mit eingebautem KI-Agenten.",
           "[Presenton-Rezension](/de/power-local-llm/presenton-review) — KI-Foliensätze mit lokalen Modellen.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
@@ -1559,7 +1559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau avec agent d’IA intégré.",
+          "[GenOffice Review](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau avec agent d’IA intégré.",
           "[Avis sur Presenton](/fr/power-local-llm/presenton-review) — présentations générées par IA avec des modèles locaux.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
